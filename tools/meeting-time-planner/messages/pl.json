@@ -1,0 +1,22 @@
+{
+  "date": "Data spotkania",
+  "dateZone": "Data w strefie {zone}",
+  "duration": "Czas trwania spotkania",
+  "minutes": "{count} min",
+  "zones": "Strefy czasowe i godziny pracy",
+  "zone": "Strefa czasowa",
+  "searchZone": "Szukaj miast lub stref czasowych",
+  "noZones": "Brak pasujących stref czasowych",
+  "addZone": "Dodaj strefę czasową",
+  "removeZone": "Usuń {zone}",
+  "workStart": "Od",
+  "workEnd": "Do",
+  "suggestions": "Proponowane godziny spotkania",
+  "localTimes": "Czas lokalny",
+  "noOverlap": "W tym dniu żadne spotkanie nie mieści się w godzinach wszystkich osób. Spróbuj skrócić spotkanie, zmienić godziny lub wybrać inny dzień.",
+  "invalidHours": "Dla każdej lokalizacji podaj różne godziny rozpoczęcia i zakończenia.",
+  "more": "Pokaż więcej godzin",
+  "copy": "Kopiuj godziny spotkania",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

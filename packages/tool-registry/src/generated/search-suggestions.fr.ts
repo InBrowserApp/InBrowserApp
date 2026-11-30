@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "time",
+    name: "Planificateur de réunion par fuseau horaire",
+    slug: "meeting-time-planner",
+  },
+  {
     category: "diagram",
     name: "Aperçu Mermaid",
     slug: "mermaid-previewer",

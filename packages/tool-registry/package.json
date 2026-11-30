@@ -289,6 +289,7 @@
     "@tool/md4-hash-text-or-file": "workspace:*",
     "@tool/md5-hash-text-or-file": "workspace:*",
     "@tool/media-info-viewer": "workspace:*",
+    "@tool/meeting-time-planner": "workspace:*",
     "@tool/mermaid-previewer": "workspace:*",
     "@tool/mermaid-to-image-converter": "workspace:*",
     "@tool/mermaid-to-pdf-converter": "workspace:*",

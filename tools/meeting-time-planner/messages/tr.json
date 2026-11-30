@@ -1,0 +1,22 @@
+{
+  "date": "Toplantı tarihi",
+  "dateZone": "{zone} için yerel tarih",
+  "duration": "Toplantı süresi",
+  "minutes": "{count} dk",
+  "zones": "Saat dilimleri ve çalışma saatleri",
+  "zone": "Saat dilimi",
+  "searchZone": "Şehir veya saat dilimi ara",
+  "noZones": "Eşleşen saat dilimi yok",
+  "addZone": "Saat dilimi ekle",
+  "removeZone": "{zone} seçimini kaldır",
+  "workStart": "Başlangıç",
+  "workEnd": "Bitiş",
+  "suggestions": "Önerilen toplantı saatleri",
+  "localTimes": "Yerel saatler",
+  "noOverlap": "Bu tarihte herkese uyan bir toplantı saati bulunamadı. Süreyi kısaltın, çalışma saatlerini değiştirin veya başka bir tarih seçin.",
+  "invalidHours": "Her konumda başlangıç ve bitiş saatleri birbirinden farklı olmalı.",
+  "more": "Daha fazla seçenek göster",
+  "copy": "Toplantı saatlerini kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

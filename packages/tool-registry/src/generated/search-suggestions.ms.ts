@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "time",
+    name: "Perancang Waktu Mesyuarat",
+    slug: "meeting-time-planner",
+  },
+  {
     category: "diagram",
     name: "Pratonton Mermaid",
     slug: "mermaid-previewer",

@@ -1,0 +1,22 @@
+{
+  "date": "Møtedato",
+  "dateZone": "Dato i {zone}",
+  "duration": "Møtets varighet",
+  "minutes": "{count} min",
+  "zones": "Tidssoner og arbeidstid",
+  "zone": "Tidssone",
+  "searchZone": "Søk etter byer eller tidssoner",
+  "noZones": "Ingen tidssoner samsvarer med søket",
+  "addZone": "Legg til tidssone",
+  "removeZone": "Fjern {zone}",
+  "workStart": "Fra",
+  "workEnd": "Til",
+  "suggestions": "Foreslåtte møtetider",
+  "localTimes": "Lokale klokkeslett",
+  "noOverlap": "På denne datoen finnes det ingen tid der alle er tilgjengelige under hele møtet. Prøv et kortere møte, endre arbeidstiden eller velg en annen dato.",
+  "invalidHours": "Start- og sluttid må være forskjellige på hvert sted.",
+  "more": "Vis flere tider",
+  "copy": "Kopier møtetider",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

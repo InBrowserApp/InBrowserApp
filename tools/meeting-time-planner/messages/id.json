@@ -1,0 +1,22 @@
+{
+  "date": "Tanggal rapat",
+  "dateZone": "Tanggal di {zone}",
+  "duration": "Durasi rapat",
+  "minutes": "{count} menit",
+  "zones": "Zona waktu dan jam kerja",
+  "zone": "Zona waktu",
+  "searchZone": "Cari kota atau zona waktu",
+  "noZones": "Tidak ada zona waktu yang cocok",
+  "addZone": "Tambahkan zona waktu",
+  "removeZone": "Hapus {zone}",
+  "workStart": "Mulai",
+  "workEnd": "Selesai",
+  "suggestions": "Saran waktu rapat",
+  "localTimes": "Waktu setempat",
+  "noOverlap": "Pada tanggal ini, tidak ada waktu yang memungkinkan semua peserta mengikuti rapat dari awal hingga akhir. Coba persingkat rapat, sesuaikan jam, atau pilih tanggal lain.",
+  "invalidHours": "Jam mulai dan jam selesai harus berbeda di setiap lokasi.",
+  "more": "Tampilkan opsi waktu lainnya",
+  "copy": "Salin waktu rapat",
+  "copied": "Tersalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

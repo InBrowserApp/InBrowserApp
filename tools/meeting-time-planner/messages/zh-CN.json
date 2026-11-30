@@ -1,0 +1,22 @@
+{
+  "date": "会议日期",
+  "dateZone": "日期以 {zone} 为准",
+  "duration": "会议时长",
+  "minutes": "{count} 分钟",
+  "zones": "时区和工作时间",
+  "zone": "时区",
+  "searchZone": "搜索城市或时区",
+  "noZones": "没有匹配的时区",
+  "addZone": "添加时区",
+  "removeZone": "移除 {zone}",
+  "workStart": "开始",
+  "workEnd": "结束",
+  "suggestions": "建议的会议时间",
+  "localTimes": "当地时间",
+  "noOverlap": "此日期没有适合所有人工作时间的会议时段。请缩短会议时长、调整时间或选择其他日期。",
+  "invalidHours": "请为每个地点输入不同的开始和结束时间。",
+  "more": "显示更多时间",
+  "copy": "复制会议时间",
+  "copied": "已复制",
+  "copyFailed": "无法复制"
+}

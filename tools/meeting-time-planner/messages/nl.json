@@ -1,0 +1,22 @@
+{
+  "date": "Vergaderdatum",
+  "dateZone": "Datum in {zone}",
+  "duration": "Vergaderduur",
+  "minutes": "{count} min",
+  "zones": "Tijdzones en werktijden",
+  "zone": "Tijdzone",
+  "searchZone": "Zoek steden of tijdzones",
+  "noZones": "Geen passende tijdzones",
+  "addZone": "Tijdzone toevoegen",
+  "removeZone": "{zone} verwijderen",
+  "workStart": "Van",
+  "workEnd": "Tot",
+  "suggestions": "Voorgestelde vergadertijden",
+  "localTimes": "Lokale tijden",
+  "noOverlap": "Op deze datum past geen vergadering binnen de tijden van iedereen. Probeer een kortere vergadering, wijzig de tijden of kies een andere datum.",
+  "invalidHours": "Voer voor elke locatie verschillende begin- en eindtijden in.",
+  "more": "Meer tijden tonen",
+  "copy": "Vergadertijden kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

@@ -1,0 +1,22 @@
+{
+  "date": "Termindatum",
+  "dateZone": "Datum in {zone}",
+  "duration": "Termindauer",
+  "minutes": "{count} Min.",
+  "zones": "Zeitzonen und Arbeitszeiten",
+  "zone": "Zeitzone",
+  "searchZone": "Städte oder Zeitzonen suchen",
+  "noZones": "Keine passende Zeitzone gefunden",
+  "addZone": "Zeitzone hinzufügen",
+  "removeZone": "{zone} entfernen",
+  "workStart": "Von",
+  "workEnd": "Bis",
+  "suggestions": "Terminvorschläge",
+  "localTimes": "Ortszeiten",
+  "noOverlap": "An diesem Datum passt kein Termin in die Arbeitszeiten aller Beteiligten. Verkürzen Sie die Dauer, passen Sie die Zeiten an oder wählen Sie ein anderes Datum.",
+  "invalidHours": "Start- und Endzeit müssen sich an jedem Standort unterscheiden.",
+  "more": "Weitere Zeiten anzeigen",
+  "copy": "Zeiten kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

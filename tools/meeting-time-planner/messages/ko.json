@@ -1,0 +1,22 @@
+{
+  "date": "회의 날짜",
+  "dateZone": "{zone} 기준 날짜",
+  "duration": "회의 소요 시간",
+  "minutes": "{count}분",
+  "zones": "시간대 및 근무 시간",
+  "zone": "시간대",
+  "searchZone": "도시 또는 시간대 검색",
+  "noZones": "일치하는 시간대가 없습니다",
+  "addZone": "시간대 추가",
+  "removeZone": "{zone} 제거",
+  "workStart": "시작 시간",
+  "workEnd": "종료 시간",
+  "suggestions": "추천 회의 시간",
+  "localTimes": "현지 시간",
+  "noOverlap": "이 날짜에는 모두의 근무 시간에 맞는 회의 시간이 없습니다. 회의 소요 시간을 줄이거나 근무 시간 또는 날짜를 바꿔 보세요.",
+  "invalidHours": "각 지역의 시작 시간과 종료 시간을 다르게 입력하세요.",
+  "more": "시간 더 보기",
+  "copy": "회의 시간 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사할 수 없습니다"
+}

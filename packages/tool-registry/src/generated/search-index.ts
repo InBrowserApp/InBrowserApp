@@ -35970,6 +35970,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "meeting-time-planner",
+    category: "time",
+    icon: "clock3",
+    tags: [
+      "meeting",
+      "schedule",
+      "planner",
+      "timezone",
+      "working hours",
+      "availability",
+      "overlap",
+      "DST",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط مواعيد الاجتماعات",
+        description:
+          "اعثر على موعد مناسب للاجتماع عبر مناطق زمنية مختلفة. حدّد مدة الاجتماع وساعات العمل في كل موقع، ثم قارن الأوقات المحلية وانسخها مع مراعاة التوقيت الصيفي.",
+      },
+      de: {
+        name: "Terminplaner für mehrere Zeitzonen",
+        description:
+          "Finden Sie passende Besprechungszeiten über Zeitzonen hinweg. Legen Sie Arbeitszeiten und Dauer fest, vergleichen und kopieren Sie Ortszeiten inklusive Sommerzeit.",
+      },
+      en: {
+        name: "Meeting Time Planner",
+        description:
+          "Find meeting times across time zones. Set each location’s working hours and meeting length, then compare and copy the local times with daylight saving applied.",
+      },
+      es: {
+        name: "Planificador de reuniones por zona horaria",
+        description:
+          "Busca horas de reunión entre zonas horarias según el horario laboral y la duración. Compara y copia las horas locales con los ajustes de horario de verano.",
+      },
+      fr: {
+        name: "Planificateur de réunion par fuseau horaire",
+        description:
+          "Trouvez un horaire de réunion entre plusieurs fuseaux horaires. Définissez les heures de travail et la durée, puis comparez et copiez les heures locales en tenant compte de l’heure d’été.",
+      },
+      he: {
+        name: "תכנון פגישות בין אזורי זמן",
+        description:
+          "מצאו מועד לפגישה בין אזורי זמן לפי שעות העבודה בכל מקום ומשך הפגישה. השוו והעתיקו את השעות המקומיות עם התאמה לשעון קיץ.",
+      },
+      hi: {
+        name: "मीटिंग का समय तय करें",
+        description:
+          "अलग-अलग समय क्षेत्रों में मीटिंग का समय खोजें। हर जगह के काम के घंटे और मीटिंग की अवधि तय करें। डेलाइट सेविंग के हिसाब से स्थानीय समय की तुलना करें और उसे कॉपी करें।",
+      },
+      id: {
+        name: "Perencana Rapat Lintas Zona Waktu",
+        description:
+          "Temukan waktu rapat lintas zona waktu. Tetapkan durasi rapat dan jam kerja tiap lokasi, lalu bandingkan dan salin waktu setempat dengan penyesuaian waktu musim panas.",
+      },
+      it: {
+        name: "Pianificatore di riunioni tra fusi orari",
+        description:
+          "Trova un orario comune per la riunione. Imposta la durata e gli orari di lavoro per ogni fuso, poi confronta e copia gli orari locali tenendo conto dell’ora legale.",
+      },
+      ja: {
+        name: "時差を考慮した会議時間調整",
+        description:
+          "タイムゾーンをまたぐ会議の候補を探します。各地域の勤務時間と会議の所要時間を指定すると、夏時間を反映した現地時刻を比較してコピーできます。",
+      },
+      ko: {
+        name: "여러 시간대의 회의 시간 찾기",
+        description:
+          "여러 시간대에서 모두가 참석할 수 있는 회의 시간을 찾으세요. 지역별 근무 시간과 회의 소요 시간을 설정하면 서머타임이 반영된 현지 시간을 비교하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Perancang Waktu Mesyuarat",
+        description:
+          "Cari waktu mesyuarat merentas zon masa berdasarkan waktu kerja dan tempoh. Bandingkan dan salin waktu tempatan dengan mengambil kira waktu musim panas.",
+      },
+      nl: {
+        name: "Vergadertijd plannen tussen tijdzones",
+        description:
+          "Vind vergadertijden voor verschillende tijdzones. Stel per locatie de werktijden en de vergaderduur in en vergelijk en kopieer de lokale tijden met zomertijd meegerekend.",
+      },
+      no: {
+        name: "Møteplanlegger for flere tidssoner",
+        description:
+          "Finn møtetider på tvers av tidssoner. Angi arbeidstid for hvert sted og velg møtets varighet. Sammenlign og kopier lokale klokkeslett med sommertid tatt med i beregningen.",
+      },
+      pl: {
+        name: "Planowanie spotkań w różnych strefach czasowych",
+        description:
+          "Znajdź godzinę spotkania dla różnych stref czasowych. Ustaw godziny pracy i czas trwania, a następnie porównaj i skopiuj lokalne godziny z uwzględnieniem czasu letniego.",
+      },
+      pt: {
+        name: "Planejador de horários para reuniões",
+        description:
+          "Encontre horários de reunião em fusos diferentes. Defina o horário de trabalho de cada local e a duração da reunião. Compare e copie os horários locais com ajuste de horário de verão.",
+      },
+      ru: {
+        name: "Планирование встреч в разных часовых поясах",
+        description:
+          "Найдите время встречи для разных часовых поясов. Укажите рабочие часы и длительность, затем сравните и скопируйте местное время с учётом перехода на летнее время.",
+      },
+      sv: {
+        name: "Mötesplanerare för olika tidszoner",
+        description:
+          "Hitta mötestider över tidszoner. Ange arbetstider för varje plats och välj mötets längd. Jämför och kopiera lokala tider med hänsyn till sommartid.",
+      },
+      th: {
+        name: "วางแผนเวลาประชุมข้ามเขตเวลา",
+        description:
+          "หาเวลาประชุมสำหรับหลายเขตเวลา กำหนดเวลาทำงานของแต่ละสถานที่และระยะเวลาประชุม แล้วเปรียบเทียบและคัดลอกเวลาท้องถิ่นโดยคำนึงถึงเวลาออมแสง",
+      },
+      tr: {
+        name: "Toplantı Saati Planlayıcısı",
+        description:
+          "Farklı saat dilimlerinde toplantı saati bulun. Çalışma saatlerini ve süreyi girip yerel saatleri karşılaştırın ve kopyalayın. Yaz saati hesaba katılır.",
+      },
+      vi: {
+        name: "Tìm thời gian họp theo múi giờ",
+        description:
+          "Tìm giờ họp phù hợp giữa nhiều múi giờ. Nhập giờ làm việc ở từng nơi và thời lượng họp để so sánh và sao chép giờ địa phương đã tính đến giờ mùa hè.",
+      },
+      "zh-CN": {
+        name: "跨时区会议时间规划",
+        description:
+          "查找适合不同时区的会议时间。设置各地点的工作时间和会议时长，对比并复制考虑夏令时后的当地时间。",
+      },
+      "zh-TW": {
+        name: "跨時區會議時間規劃工具",
+        description:
+          "找出適合各時區的會議時間。設定各地的工作時段和會議長度，即可比較並複製各地時間。工具會自動套用夏令時間。",
+      },
+    },
+  },
+  {
     slug: "mermaid-previewer",
     category: "diagram",
     secondaryCategories: ["developer"],
