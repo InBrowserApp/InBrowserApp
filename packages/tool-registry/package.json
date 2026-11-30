@@ -297,6 +297,7 @@
     "@tool/monitor-gradient-test": "workspace:*",
     "@tool/morse-code-converter": "workspace:*",
     "@tool/mouse-tester": "workspace:*",
+    "@tool/mp3-tag-editor": "workspace:*",
     "@tool/murmurhash3-x64-128-hash-text-or-file": "workspace:*",
     "@tool/murmurhash3-x86-128-hash-text-or-file": "workspace:*",
     "@tool/murmurhash3-x86-32-hash-text-or-file": "workspace:*",

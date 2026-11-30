@@ -26682,6 +26682,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mp3-tag-editor",
+    language: "ar",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "de",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "en",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "es",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "fr",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "he",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "hi",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "id",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "it",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "ja",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "ko",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "ms",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "nl",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "no",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "pl",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "pt",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "ru",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "sv",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "th",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "tr",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "vi",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "murmurhash3-x64-128-hash-text-or-file",
     language: "ar",
   },

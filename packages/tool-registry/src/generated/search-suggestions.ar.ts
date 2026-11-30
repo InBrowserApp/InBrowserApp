@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mouse-tester",
   },
   {
+    category: "audio",
+    name: "محرّر وسوم MP3",
+    slug: "mp3-tag-editor",
+  },
+  {
     category: "crypto",
     name: "تجزئة MurmurHash3 (x64 128-bit) للنص أو الملف",
     slug: "murmurhash3-x64-128-hash-text-or-file",
