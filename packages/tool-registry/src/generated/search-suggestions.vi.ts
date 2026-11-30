@@ -614,6 +614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Trình chuyển đổi DWG sang DXF",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Trình xem DWG",
     slug: "dwg-viewer",
   },

@@ -1,0 +1,11 @@
+{
+  "chooseFile": "选择 DWG 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将 DWG 图纸拖放到此处",
+  "privacy": "图纸始终保留在此设备上。",
+  "example": "试用示例",
+  "working": "正在转换为 DXF…",
+  "failed": "无法转换此 DWG 图纸。请在 CAD 软件中另存一份后重试，或选择其他图纸。",
+  "ready": "DXF 转换完成",
+  "download": "下载 DXF"
+}

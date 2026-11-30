@@ -10,4 +10,4 @@ Przeciągnij rysunek, aby przesunąć widok. Zmieniaj powiększenie kółkiem my
 
 DWG to format rysunków CAD używany przez AutoCAD i inne programy do rysowania technicznego. Przeglądarka wyświetla typowe elementy 2D z obszaru modelu, między innymi linie, łuki, okręgi, polilinie, bloki i obsługiwany tekst. Przeglądarka używa czcionek zastępczych, więc napisy mogą wyglądać inaczej niż w oryginale. Użyj programu CAD, jeśli potrzebujesz układów w obszarze papieru, odnośników zewnętrznych, oryginalnych czcionek lub brył 3D.
 
-Jeśli program CAD umożliwia eksport kopii do pliku DXF w formacie ASCII, możesz otworzyć ją w [przeglądarce plików DXF](../dxf-viewer/) lub wybrać warstwy do eksportu wektorowego za pomocą [konwertera DXF na SVG](../dxf-to-svg-converter/).
+Utwórz kopię w formacie ASCII DXF za pomocą [konwertera DWG na DXF](../dwg-to-dxf-converter/). Otwórz ją w [przeglądarce plików DXF](../dxf-viewer/) lub wybierz warstwy do eksportu wektorowego za pomocą [konwertera DXF na SVG](../dxf-to-svg-converter/).

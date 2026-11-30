@@ -1,0 +1,11 @@
+{
+  "chooseFile": "Choose DWG file",
+  "changeFile": "Change file",
+  "dropHint": "or drop a DWG drawing here",
+  "privacy": "Your drawing stays on this device.",
+  "example": "Try an example",
+  "working": "Converting to DXF…",
+  "failed": "Could not convert this DWG. Try a fresh copy from your CAD app or choose another drawing.",
+  "ready": "DXF ready",
+  "download": "Download DXF"
+}

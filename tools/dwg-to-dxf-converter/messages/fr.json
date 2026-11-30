@@ -1,0 +1,11 @@
+{
+  "chooseFile": "Choisir un fichier DWG",
+  "changeFile": "Changer de fichier",
+  "dropHint": "ou déposez un dessin DWG ici",
+  "privacy": "Votre dessin reste sur votre appareil.",
+  "example": "Essayer un exemple",
+  "working": "Conversion en DXF…",
+  "failed": "Impossible de convertir ce fichier DWG. Enregistrez une nouvelle copie dans votre logiciel de CAO ou choisissez un autre dessin.",
+  "ready": "Fichier DXF prêt",
+  "download": "Télécharger le DXF"
+}

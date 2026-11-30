@@ -1,0 +1,4 @@
+{
+  "name": "DWG → DXF 変換",
+  "description": "AutoCAD の DWG 図面をブラウザーで ASCII DXF に変換してダウンロードできます。対応する図形と画層を保持し、図面は端末内で処理します。"
+}

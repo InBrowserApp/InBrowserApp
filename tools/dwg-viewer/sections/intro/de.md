@@ -10,4 +10,4 @@ Ziehe zum Verschieben und zoome mit dem Mausrad oder mit zwei Fingern. Mit **Zei
 
 DWG ist ein CAD-Zeichnungsformat, das AutoCAD und andere Zeichenprogramme verwenden. Der Betrachter zeigt gängige 2D-Objekte aus dem Modellbereich an, darunter Linien, Bögen, Kreise, Polylinien, Blöcke und unterstützte Texte. Da Ersatzschriften verwendet werden, können Beschriftungen anders aussehen als im Original. Verwende dein CAD-Programm für Layouts im Papierbereich, externe Referenzen, die Originalschriften oder 3D-Volumenkörper.
 
-Wenn dein CAD-Programm eine Zeichnung als ASCII-DXF exportieren kann, öffne diese Kopie im [DXF-Betrachter](../dxf-viewer/). Im [DXF-zu-SVG-Konverter](../dxf-to-svg-converter/) kannst du ausgewählte Layer als Vektorgrafik exportieren.
+Erstelle mit dem [DWG-zu-DXF-Konverter](../dwg-to-dxf-converter/) eine ASCII-DXF-Kopie. Öffne sie im [DXF-Betrachter](../dxf-viewer/) oder wähle im [DXF-zu-SVG-Konverter](../dxf-to-svg-converter/) Layer für den Vektorexport aus.

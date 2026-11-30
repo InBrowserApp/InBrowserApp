@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi DWG sang DXF",
+  "description": "Chuyển bản vẽ AutoCAD DWG sang tệp DXF ASCII để tải xuống ngay trong trình duyệt. Các đối tượng hình học và lớp được hỗ trợ sẽ được giữ lại. Bản vẽ được xử lý ngay trên thiết bị của bạn."
+}

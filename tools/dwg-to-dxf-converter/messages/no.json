@@ -1,0 +1,11 @@
+{
+  "chooseFile": "Velg DWG-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "eller slipp en DWG-tegning her",
+  "privacy": "Tegningen blir på enheten din.",
+  "example": "Prøv et eksempel",
+  "working": "Konverterer til DXF …",
+  "failed": "Kunne ikke konvertere DWG-filen. Prøv med en ny kopi fra CAD-programmet ditt, eller velg en annen tegning.",
+  "ready": "DXF-filen er klar",
+  "download": "Last ned DXF"
+}

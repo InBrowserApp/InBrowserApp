@@ -1,0 +1,4 @@
+{
+  "name": "DWG 轉 DXF 轉換器",
+  "description": "在瀏覽器中將 AutoCAD DWG 圖面轉換為可下載的 ASCII DXF 檔案。轉換時保留支援的幾何圖形與圖層，圖面會留在你的裝置上。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "DWG till DXF-konverterare",
+  "description": "Konvertera DWG-ritningar från AutoCAD till ASCII-DXF-filer i webbläsaren och ladda ner resultatet. Geometri och lager som stöds följer med. Ritningen stannar på din enhet."
+}
