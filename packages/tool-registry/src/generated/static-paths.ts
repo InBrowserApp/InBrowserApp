@@ -25762,6 +25762,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "meeting-time-planner",
+    language: "ar",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "de",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "en",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "es",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "fr",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "he",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "hi",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "id",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "it",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "ja",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "ko",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "ms",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "nl",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "no",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "pl",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "pt",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "ru",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "sv",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "th",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "tr",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "vi",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "zh-CN",
+  },
+  {
+    slug: "meeting-time-planner",
+    language: "zh-TW",
+  },
+  {
     slug: "mermaid-previewer",
     language: "ar",
   },

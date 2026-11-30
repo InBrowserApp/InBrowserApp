@@ -1,0 +1,22 @@
+{
+  "date": "Fecha de la reunión",
+  "dateZone": "Fecha en {zone}",
+  "duration": "Duración de la reunión",
+  "minutes": "{count} min",
+  "zones": "Zonas horarias y horarios laborales",
+  "zone": "Zona horaria",
+  "searchZone": "Buscar ciudades o zonas horarias",
+  "noZones": "No hay zonas horarias que coincidan",
+  "addZone": "Añadir zona horaria",
+  "removeZone": "Quitar {zone}",
+  "workStart": "Desde",
+  "workEnd": "Hasta",
+  "suggestions": "Horarios de reunión sugeridos",
+  "localTimes": "Horas locales",
+  "noOverlap": "En esta fecha no hay un horario que encaje en la disponibilidad de todos. Prueba con una reunión más corta, ajusta los horarios o elige otra fecha.",
+  "invalidHours": "Introduce horas de inicio y de fin distintas para cada lugar.",
+  "more": "Mostrar más horarios",
+  "copy": "Copiar horarios de la reunión",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

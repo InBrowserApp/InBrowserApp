@@ -1,0 +1,22 @@
+{
+  "date": "Ngày họp",
+  "dateZone": "Ngày theo {zone}",
+  "duration": "Thời lượng họp",
+  "minutes": "{count} phút",
+  "zones": "Múi giờ và giờ làm việc",
+  "zone": "Múi giờ",
+  "searchZone": "Tìm thành phố hoặc múi giờ",
+  "noZones": "Không tìm thấy múi giờ phù hợp",
+  "addZone": "Thêm múi giờ",
+  "removeZone": "Bỏ {zone}",
+  "workStart": "Từ",
+  "workEnd": "Đến",
+  "suggestions": "Giờ họp đề xuất",
+  "localTimes": "Giờ địa phương",
+  "noOverlap": "Không có khung giờ họp phù hợp với mọi người vào ngày này. Hãy rút ngắn cuộc họp, điều chỉnh giờ làm việc hoặc chọn ngày khác.",
+  "invalidHours": "Giờ bắt đầu và giờ kết thúc phải khác nhau ở mỗi địa điểm.",
+  "more": "Xem thêm giờ họp",
+  "copy": "Sao chép giờ họp",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép"
+}

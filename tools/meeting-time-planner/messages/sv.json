@@ -1,0 +1,22 @@
+{
+  "date": "Mötesdatum",
+  "dateZone": "Datum i {zone}",
+  "duration": "Mötets längd",
+  "minutes": "{count} min",
+  "zones": "Tidszoner och arbetstider",
+  "zone": "Tidszon",
+  "searchZone": "Sök efter städer eller tidszoner",
+  "noZones": "Inga matchande tidszoner",
+  "addZone": "Lägg till tidszon",
+  "removeZone": "Ta bort {zone}",
+  "workStart": "Från",
+  "workEnd": "Till",
+  "suggestions": "Föreslagna mötestider",
+  "localTimes": "Lokala tider",
+  "noOverlap": "Ingen tid på det här datumet rymmer hela mötet inom allas arbetstider. Prova ett kortare möte, ändra arbetstiderna eller välj ett annat datum.",
+  "invalidHours": "Start- och sluttiden måste vara olika på varje plats.",
+  "more": "Visa fler tider",
+  "copy": "Kopiera mötestider",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

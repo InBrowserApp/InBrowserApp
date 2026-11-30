@@ -1,0 +1,22 @@
+{
+  "date": "會議日期",
+  "dateZone": "日期以 {zone} 為準",
+  "duration": "會議長度",
+  "minutes": "{count} 分鐘",
+  "zones": "時區與工作時段",
+  "zone": "時區",
+  "searchZone": "搜尋城市或時區",
+  "noZones": "找不到符合的時區",
+  "addZone": "新增時區",
+  "removeZone": "移除 {zone}",
+  "workStart": "開始",
+  "workEnd": "結束",
+  "suggestions": "建議的會議時間",
+  "localTimes": "各地時間",
+  "noOverlap": "這一天沒有能讓所有人參加整場會議的時段。請縮短會議、調整時段，或選擇其他日期。",
+  "invalidHours": "每個地點的開始與結束時間必須不同。",
+  "more": "顯示更多時段",
+  "copy": "複製會議時間",
+  "copied": "已複製",
+  "copyFailed": "無法複製"
+}

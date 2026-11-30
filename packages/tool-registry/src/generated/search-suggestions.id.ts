@@ -1403,6 +1403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "time",
+    name: "Perencana Rapat Lintas Zona Waktu",
+    slug: "meeting-time-planner",
+  },
+  {
     category: "diagram",
     name: "Pratinjau Mermaid",
     slug: "mermaid-previewer",

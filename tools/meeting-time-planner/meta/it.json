@@ -1,0 +1,4 @@
+{
+  "name": "Pianificatore di riunioni tra fusi orari",
+  "description": "Trova un orario comune per la riunione. Imposta la durata e gli orari di lavoro per ogni fuso, poi confronta e copia gli orari locali tenendo conto dell’ora legale."
+}

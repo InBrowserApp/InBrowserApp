@@ -1,0 +1,22 @@
+{
+  "date": "Tarikh mesyuarat",
+  "dateZone": "Tarikh bagi {zone}",
+  "duration": "Tempoh mesyuarat",
+  "minutes": "{count} min",
+  "zones": "Zon masa dan waktu kerja",
+  "zone": "Zon masa",
+  "searchZone": "Cari bandar atau zon masa",
+  "noZones": "Tiada zon masa yang sepadan",
+  "addZone": "Tambah zon masa",
+  "removeZone": "Buang {zone}",
+  "workStart": "Dari",
+  "workEnd": "Hingga",
+  "suggestions": "Cadangan waktu mesyuarat",
+  "localTimes": "Waktu tempatan",
+  "noOverlap": "Tiada waktu yang sesuai dengan jadual semua peserta pada tarikh ini. Cuba pendekkan tempoh mesyuarat, ubah waktu kerja atau pilih tarikh lain.",
+  "invalidHours": "Masukkan waktu mula dan tamat yang berbeza bagi setiap lokasi.",
+  "more": "Tunjukkan lebih banyak waktu",
+  "copy": "Salin waktu mesyuarat",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

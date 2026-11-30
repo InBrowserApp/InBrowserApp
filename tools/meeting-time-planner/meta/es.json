@@ -1,0 +1,4 @@
+{
+  "name": "Planificador de reuniones por zona horaria",
+  "description": "Busca horas de reunión entre zonas horarias según el horario laboral y la duración. Compara y copia las horas locales con los ajustes de horario de verano."
+}

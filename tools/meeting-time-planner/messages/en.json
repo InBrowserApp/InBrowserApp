@@ -1,0 +1,22 @@
+{
+  "date": "Meeting date",
+  "dateZone": "Date in {zone}",
+  "duration": "Meeting length",
+  "minutes": "{count} min",
+  "zones": "Time zones and working hours",
+  "zone": "Time zone",
+  "searchZone": "Search cities or time zones",
+  "noZones": "No matching time zones",
+  "addZone": "Add time zone",
+  "removeZone": "Remove {zone}",
+  "workStart": "From",
+  "workEnd": "To",
+  "suggestions": "Suggested meeting times",
+  "localTimes": "Local times",
+  "noOverlap": "No meeting fits everyone’s hours on this date. Try a shorter meeting, change the hours, or choose another date.",
+  "invalidHours": "Enter different start and end times for every location.",
+  "more": "Show more times",
+  "copy": "Copy meeting times",
+  "copied": "Copied",
+  "copyFailed": "Could not copy"
+}
