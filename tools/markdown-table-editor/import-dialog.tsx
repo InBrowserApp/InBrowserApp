@@ -12,7 +12,7 @@ import {
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Upload } from "@workspace/ui/icons"
 import { importTable, type InputFormat, type Table } from "./core/table"
-import type { Messages } from "./client"
+import type { Messages } from "./types"
 
 const formats = {
   markdown: "markdown",

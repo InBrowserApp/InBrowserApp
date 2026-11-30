@@ -4,7 +4,7 @@
   "addColumn": "Spalte hinzufügen",
   "deleteRow": "Zeile {row} löschen",
   "deleteColumn": "Spalte {column} löschen",
-  "header": "Überschrift für Spalte {column}",
+  "header": "Spaltenkopf {column}",
   "cell": "Zeile {row}, Spalte {column}",
   "alignment": "Ausrichtung für Spalte {column}",
   "defaultAlignment": "Standard",

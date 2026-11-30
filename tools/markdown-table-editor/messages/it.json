@@ -4,7 +4,7 @@
   "addColumn": "Aggiungi colonna",
   "deleteRow": "Elimina riga {row}",
   "deleteColumn": "Elimina colonna {column}",
-  "header": "Intestazione della colonna {column}",
+  "header": "Intestazione {column}",
   "cell": "Riga {row}, colonna {column}",
   "alignment": "Allineamento della colonna {column}",
   "defaultAlignment": "Predefinito",

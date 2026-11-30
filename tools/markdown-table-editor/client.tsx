@@ -13,9 +13,7 @@ import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Columns2, Rows2, Trash2 } from "@workspace/ui/icons"
 import { ImportDialog } from "./import-dialog"
 import { formatTable, type Alignment, type Table } from "./core/table"
-import type english from "./messages/en.json"
-
-export type Messages = typeof english
+import type { Messages } from "./types"
 
 const initialTable: Table = {
   alignments: ["default", "default"],
@@ -74,6 +72,9 @@ export default function MarkdownTableEditor({
   const [table, setTable] = useState(initialTable)
   const { rows, header, alignments } = table
   const output = formatTable(table)
+  const inputAlignment = alignments.map((value) =>
+    value === "default" ? undefined : value
+  )
   const alignmentChoices = Object.entries(alignmentOptions).map(
     ([value, label]) => (
       <option key={value} value={value}>
@@ -150,11 +151,7 @@ export default function MarkdownTableEditor({
           </CardAction>
         </CardHeader>
         <CardContent>
-          <div
-            role="region"
-            aria-labelledby={`${id}-grid`}
-            className="max-h-[60vh] overflow-auto rounded-lg border"
-          >
+          <div className="max-h-[60vh] overflow-auto rounded-lg border">
             <table
               aria-labelledby={`${id}-grid`}
               className="w-full border-separate border-spacing-0"
@@ -181,6 +178,7 @@ export default function MarkdownTableEditor({
                             aria-label={headerLabel}
                             placeholder={headerLabel}
                             value={header[column]}
+                            style={{ textAlign: inputAlignment[column] }}
                             onChange={(event) =>
                               setTable({
                                 ...table,
@@ -243,6 +241,7 @@ export default function MarkdownTableEditor({
                             .replace("{row}", String(index + 1))
                             .replace("{column}", String(column + 1))}
                           value={cell}
+                          style={{ textAlign: inputAlignment[column] }}
                           onChange={(event) =>
                             setCell(index, column, event.target.value)
                           }

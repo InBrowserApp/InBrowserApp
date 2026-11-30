@@ -4,7 +4,7 @@
   "addColumn": "Ajouter une colonne",
   "deleteRow": "Supprimer la ligne {row}",
   "deleteColumn": "Supprimer la colonne {column}",
-  "header": "En-tête de la colonne {column}",
+  "header": "En-tête {column}",
   "cell": "Ligne {row}, colonne {column}",
   "alignment": "Alignement de la colonne {column}",
   "defaultAlignment": "Par défaut",

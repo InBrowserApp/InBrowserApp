@@ -4,7 +4,7 @@
   "addColumn": "Añadir columna",
   "deleteRow": "Eliminar fila {row}",
   "deleteColumn": "Eliminar columna {column}",
-  "header": "Encabezado de la columna {column}",
+  "header": "Encabezado {column}",
   "cell": "Fila {row}, columna {column}",
   "alignment": "Alineación de la columna {column}",
   "defaultAlignment": "Predeterminada",
