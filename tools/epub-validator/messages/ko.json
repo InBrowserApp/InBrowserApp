@@ -1,0 +1,17 @@
+{
+  "chooseFile": "EPUB 파일 선택",
+  "changeFile": "다른 EPUB 검증",
+  "dropHint": "또는 여기에 파일 놓기",
+  "privacy": "전자책을 업로드하지 않고 이 브라우저에서 검증합니다.",
+  "checking": "EPUB 검증 중…",
+  "cancel": "취소",
+  "failed": "EPUB 검증을 완료하지 못했습니다. 파일을 다시 열어 보세요.",
+  "noIssues": "오류나 경고가 없습니다",
+  "warningsOnly": "경고가 발견되었습니다",
+  "errorsFound": "오류가 발견되었습니다",
+  "fatal": "치명적인 오류",
+  "error": "오류",
+  "warning": "경고",
+  "download": "JSON 보고서 다운로드",
+  "showMore": "검사 결과 더 보기"
+}

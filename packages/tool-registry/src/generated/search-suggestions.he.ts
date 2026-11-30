@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "epub-to-word-converter",
   },
   {
+    category: "document",
+    name: "בודק תקינות EPUB",
+    slug: "epub-validator",
+  },
+  {
     category: "text",
     name: 'מאמת מספרי מע"מ של האיחוד האירופי',
     slug: "eu-vat-number-validator",

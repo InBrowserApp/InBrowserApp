@@ -1,0 +1,17 @@
+{
+  "chooseFile": "選擇 EPUB 檔案",
+  "changeFile": "檢查另一個 EPUB",
+  "dropHint": "或將檔案拖放至此",
+  "privacy": "電子書會在此瀏覽器中檢查，無須上傳。",
+  "checking": "正在檢查 EPUB…",
+  "cancel": "取消",
+  "failed": "無法完成 EPUB 檢查，請嘗試重新開啟檔案。",
+  "noIssues": "未發現錯誤或警告",
+  "warningsOnly": "發現警告",
+  "errorsFound": "發現錯誤",
+  "fatal": "嚴重錯誤",
+  "error": "錯誤",
+  "warning": "警告",
+  "download": "下載 JSON 報告",
+  "showMore": "顯示更多檢查結果"
+}

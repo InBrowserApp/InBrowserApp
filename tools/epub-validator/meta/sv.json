@@ -1,0 +1,4 @@
+{
+  "name": "EPUB-validerare",
+  "description": "Kontrollera EPUB 2- och EPUB 3-filer före publicering. Hitta fel och varningar med fil- och radangivelser och ladda ner en rapport. E-boken stannar i webbläsaren."
+}
