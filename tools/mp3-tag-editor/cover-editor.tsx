@@ -1,21 +1,30 @@
 import { useEffect, useRef, useState } from "react"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
-import { FileImage, ImageUp, Trash2, TriangleAlert } from "@workspace/ui/icons"
+import {
+  FileImage,
+  ImageUp,
+  LoaderCircle,
+  Trash2,
+  TriangleAlert,
+} from "@workspace/ui/icons"
 
 import { readCoverImage } from "./cover"
 import type englishMessages from "./messages/en.json"
+import type { Cover } from "./mp3"
 
 export function CoverEditor({
   cover,
-  hasCover,
   messages: m,
   onChange,
+  pending,
+  onPendingChange,
 }: {
-  cover: Blob | null
-  hasCover: boolean
+  cover: Cover
   messages: typeof englishMessages
   onChange: (cover: Blob | null) => void
+  pending: boolean
+  onPendingChange: (pending: boolean) => void
 }) {
   const input = useRef<HTMLInputElement>(null)
   const choice = useRef(0)
@@ -23,7 +32,7 @@ export function CoverEditor({
   const [error, setError] = useState(false)
 
   useEffect(() => {
-    if (!cover) {
+    if (!(cover instanceof Blob)) {
       setUrl("")
       return
     }
@@ -35,18 +44,18 @@ export function CoverEditor({
   async function choose(file: File) {
     const current = ++choice.current
     setError(false)
-    try {
-      const image = await readCoverImage(file)
-      if (current === choice.current) onChange(image)
-    } catch {
-      if (current === choice.current) setError(true)
-    }
+    onPendingChange(true)
+    const image = await readCoverImage(file).catch(() => null)
+    if (current !== choice.current) return
+    if (image) onChange(image)
+    else setError(true)
+    onPendingChange(false)
   }
 
   return (
-    <section className="grid content-start gap-3">
+    <section className="grid content-start gap-3" aria-busy={pending}>
       <h2 className="text-sm font-semibold">{m.cover}</h2>
-      <div className="grid aspect-square w-full max-w-48 place-items-center justify-self-center overflow-hidden rounded-lg border bg-muted/45">
+      <div className="grid aspect-square w-full max-w-36 place-items-center justify-self-center overflow-hidden rounded-lg border bg-muted/45 sm:max-w-48">
         {url ? (
           <img
             src={url}
@@ -59,7 +68,7 @@ export function CoverEditor({
         ) : (
           <div className="grid justify-items-center gap-2 p-3 text-center text-sm text-muted-foreground">
             <FileImage className="size-7" aria-hidden="true" />
-            {m.noCover}
+            {cover ? null : m.noCover}
           </div>
         )}
       </div>
@@ -81,16 +90,25 @@ export function CoverEditor({
           className="min-h-11"
           onClick={() => input.current?.click()}
         >
-          <ImageUp aria-hidden="true" data-icon="inline-start" />
-          {hasCover ? m.replaceCover : m.chooseCover}
+          {pending ? (
+            <LoaderCircle
+              aria-hidden="true"
+              data-icon="inline-start"
+              className="motion-safe:animate-spin"
+            />
+          ) : (
+            <ImageUp aria-hidden="true" data-icon="inline-start" />
+          )}
+          {cover ? m.replaceCover : m.chooseCover}
         </Button>
-        {hasCover && (
+        {cover && (
           <Button
             type="button"
             variant="ghost"
             className="min-h-11"
             onClick={() => {
               choice.current++
+              onPendingChange(false)
               setError(false)
               onChange(null)
             }}

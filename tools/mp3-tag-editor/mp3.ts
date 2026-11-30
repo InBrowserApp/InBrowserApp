@@ -1,7 +1,7 @@
 import { BlobSource, Input, MP3 } from "mediabunny"
 import MP3Tag from "mp3tag.js"
 
-import { fieldNames } from "./mp3-fields"
+import { fieldNames, framesByField } from "./mp3-fields"
 import type { Fields } from "./mp3-fields"
 
 type Tags = Awaited<ReturnType<typeof MP3Tag.readBlob>>
@@ -12,15 +12,7 @@ type Picture = {
   data: number[]
 }
 
-const framesByField = {
-  title: "TIT2",
-  artist: "TPE1",
-  album: "TALB",
-  albumArtist: "TPE2",
-  track: "TRCK",
-  year: "TYER",
-  genre: "TCON",
-} as const
+export type Cover = Blob | "unpreviewable" | null
 
 function readFields(tags: Tags): Fields {
   return {
@@ -41,9 +33,10 @@ function coverIndex(pictures: Picture[]) {
     : front
 }
 
-function readCover(picture: Picture | undefined) {
-  if (!picture || !/^image\/(jpeg|png|gif|webp|bmp)$/i.test(picture.format))
-    return null
+function readCover(picture: Picture | undefined): Cover {
+  if (!picture) return null
+  if (!/^image\/(jpeg|png|gif|webp|bmp)$/i.test(picture.format))
+    return "unpreviewable"
   return new Blob([Uint8Array.from(picture.data)], { type: picture.format })
 }
 
@@ -73,7 +66,6 @@ export async function readMp3(file: File) {
   return {
     fields,
     cover: readCover(pictures[index]),
-    hasCover: index !== -1,
     async save(updated: Fields, cover: Blob | null | undefined) {
       const v1 = tags.v1 ? { ...tags.v1 } : undefined
       const v2 = { ...tags.v2 }

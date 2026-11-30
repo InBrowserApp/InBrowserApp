@@ -62,7 +62,7 @@ async function unchangedAudio(output: Blob) {
 it("creates ID3 tags for an untagged file while retaining the encoded MP3 frames", async () => {
   const input = await readMp3(file([frames]))
   expect(input.fields.title).toBe("")
-  expect(input.hasCover).toBe(false)
+  expect(input.cover).toBeNull()
   const output = await input.save(
     { ...input.fields, title: "曲名", artist: "Example Artist" },
     undefined
@@ -93,7 +93,8 @@ it("updates v2.4 tags, keeps custom frames and the back cover, and strips the ol
   const input = await readMp3(file([tag, footer, frames]))
   expect(input.fields.title).toBe("Existing")
   expect(input.fields.track).toBe("2/10")
-  expect(input.cover?.size).toBe(front.data.length)
+  expect(input.cover).toBeInstanceOf(Blob)
+  expect((input.cover as Blob).size).toBe(front.data.length)
   const fresh = new Blob([Uint8Array.of(10, 20, 30)], { type: "image/png" })
   const saved = await input.save(
     { ...input.fields, title: "", albumArtist: "Album Band", year: "2023" },

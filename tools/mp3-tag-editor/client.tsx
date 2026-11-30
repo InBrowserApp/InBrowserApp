@@ -29,6 +29,7 @@ function Editor({ track, messages: m }: { track: Track; messages: Messages }) {
   const id = useId()
   const [fields, setFields] = useState(data.fields)
   const [cover, setCover] = useState<Blob | null>()
+  const [coverPending, setCoverPending] = useState(false)
   const [status, setStatus] = useState<"idle" | "saving" | "saved" | "error">(
     "idle"
   )
@@ -56,13 +57,13 @@ function Editor({ track, messages: m }: { track: Track; messages: Messages }) {
             <h2 id={id + "-title"} className="text-sm font-semibold">
               {m.tags}
             </h2>
-            <div className="grid gap-3 sm:grid-cols-2">
+            <div className="grid gap-3 min-[360px]:grid-cols-2">
               {fieldNames.map((field) => (
                 <div
                   key={field}
                   className={
                     field === "title"
-                      ? "grid min-w-0 gap-1.5 sm:col-span-2"
+                      ? "grid min-w-0 gap-1.5 min-[360px]:col-span-2"
                       : "grid min-w-0 gap-1.5"
                   }
                 >
@@ -87,16 +88,17 @@ function Editor({ track, messages: m }: { track: Track; messages: Messages }) {
           </section>
           <CoverEditor
             cover={cover === undefined ? data.cover : cover}
-            hasCover={cover === undefined ? data.hasCover : Boolean(cover)}
             messages={m}
             onChange={setCover}
+            pending={coverPending}
+            onPendingChange={setCoverPending}
           />
         </div>
         <div className="flex flex-wrap items-center gap-3 border-t pt-4">
           <Button
             type="button"
             className="min-h-11 w-full sm:w-auto"
-            disabled={saving}
+            disabled={saving || coverPending}
             onClick={() => void save()}
           >
             {saving ? (

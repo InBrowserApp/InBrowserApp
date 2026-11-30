@@ -33,7 +33,6 @@ const data = {
     genre: "",
   },
   cover: null,
-  hasCover: false,
   save,
 }
 
@@ -137,4 +136,26 @@ it("ignores a replaced file whose tags finish reading later", async () => {
   await screen.findByText("new.mp3")
   await act(async () => finish(data))
   expect(screen.queryByText("old.mp3")).toBeNull()
+})
+
+it("waits for the selected cover to finish decoding before saving", async () => {
+  let finish!: (value: Blob) => void
+  vi.mocked(readCoverImage).mockReturnValueOnce(
+    new Promise((resolve) => {
+      finish = resolve
+    })
+  )
+  const { upload } = setup()
+  upload(0, "song.mp3")
+  const download = await screen.findByRole<HTMLButtonElement>("button", {
+    name: messages.download,
+  })
+  upload(1, "cover.png")
+  expect(download.disabled).toBe(true)
+  fireEvent.click(download)
+  expect(save).not.toHaveBeenCalled()
+  await act(async () => finish(cover))
+  expect(download.disabled).toBe(false)
+  fireEvent.click(download)
+  await waitFor(() => expect(save).toHaveBeenCalledWith(data.fields, cover))
 })
