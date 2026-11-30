@@ -1,0 +1,15 @@
+{
+  "input": "Markdown-dokument",
+  "inputPlaceholder": "Lim inn Markdown-teksten her",
+  "openFile": "Åpne fil",
+  "example": "Prøv et eksempel",
+  "readError": "Kunne ikke lese filen. Åpne den på nytt eller lim inn Markdown-teksten.",
+  "output": "Innholdsfortegnelse",
+  "outputPlaceholder": "Innholdsfortegnelsen med lenker vises her",
+  "noHeadings": "Ingen Markdown-overskrifter på de valgte nivåene.",
+  "includeTitle": "Ta med H1-overskrifter",
+  "deepestHeading": "Dypeste overskriftsnivå",
+  "copy": "Kopier innholdsfortegnelsen",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

@@ -1,0 +1,15 @@
+{
+  "input": "Markdown-document",
+  "inputPlaceholder": "Plak hier je Markdown",
+  "openFile": "Bestand openen",
+  "example": "Voorbeeld proberen",
+  "readError": "Het bestand kon niet worden gelezen. Open het opnieuw of plak de Markdown-tekst.",
+  "output": "Inhoudsopgave",
+  "outputPlaceholder": "Je inhoudsopgave met links verschijnt hier",
+  "noHeadings": "Geen Markdown-koppen op de gekozen niveaus.",
+  "includeTitle": "H1-koppen opnemen",
+  "deepestHeading": "Diepste kopniveau",
+  "copy": "Inhoudsopgave kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

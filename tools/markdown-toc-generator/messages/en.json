@@ -1,0 +1,15 @@
+{
+  "input": "Markdown document",
+  "inputPlaceholder": "Paste your Markdown here",
+  "openFile": "Open file",
+  "example": "Try an example",
+  "readError": "Could not read the file. Open it again or paste its Markdown.",
+  "output": "Table of contents",
+  "outputPlaceholder": "Your linked table of contents appears here",
+  "noHeadings": "No Markdown headings in the selected levels.",
+  "includeTitle": "Include H1 headings",
+  "deepestHeading": "Deepest heading",
+  "copy": "Copy contents",
+  "copied": "Copied",
+  "copyFailed": "Could not copy"
+}

@@ -1,0 +1,15 @@
+{
+  "input": "Markdown-Dokument",
+  "inputPlaceholder": "Markdown hier einfügen",
+  "openFile": "Datei öffnen",
+  "example": "Beispiel ausprobieren",
+  "readError": "Die Datei konnte nicht gelesen werden. Öffne sie erneut oder füge den Markdown-Text direkt ein.",
+  "output": "Inhaltsverzeichnis",
+  "outputPlaceholder": "Hier erscheint dein verlinktes Inhaltsverzeichnis",
+  "noHeadings": "Keine Markdown-Überschriften auf den ausgewählten Ebenen.",
+  "includeTitle": "H1-Überschriften aufnehmen",
+  "deepestHeading": "Tiefste Überschriftenebene",
+  "copy": "Inhaltsverzeichnis kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

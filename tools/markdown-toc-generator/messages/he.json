@@ -1,0 +1,15 @@
+{
+  "input": "מסמך Markdown",
+  "inputPlaceholder": "הדביקו כאן את ה-Markdown",
+  "openFile": "פתיחת קובץ",
+  "example": "נסו דוגמה",
+  "readError": "קריאת הקובץ נכשלה. פתחו אותו שוב או הדביקו את תוכן ה-Markdown שלו.",
+  "output": "תוכן עניינים",
+  "outputPlaceholder": "תוכן העניינים עם הקישורים יופיע כאן",
+  "noHeadings": "אין כותרות Markdown ברמות שנבחרו.",
+  "includeTitle": "לכלול כותרות H1",
+  "deepestHeading": "רמת כותרת מרבית",
+  "copy": "העתקת תוכן העניינים",
+  "copied": "הועתק",
+  "copyFailed": "ההעתקה נכשלה"
+}

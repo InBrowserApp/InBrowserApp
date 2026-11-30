@@ -1,0 +1,15 @@
+{
+  "input": "Markdown 文档",
+  "inputPlaceholder": "在此粘贴 Markdown",
+  "openFile": "打开文件",
+  "example": "试用示例",
+  "readError": "无法读取文件。请重新打开文件，或直接粘贴 Markdown 内容。",
+  "output": "目录",
+  "outputPlaceholder": "生成的带链接目录会显示在这里",
+  "noHeadings": "所选层级中没有 Markdown 标题。",
+  "includeTitle": "包含 H1 标题",
+  "deepestHeading": "目录收录至",
+  "copy": "复制目录",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}

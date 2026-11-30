@@ -1,0 +1,4 @@
+{
+  "name": "Markdown 目次ジェネレーター",
+  "description": "GitHub の README やドキュメント向けに、リンク付きの Markdown 目次を作成できます。Markdown を貼り付けるかファイルを開き、見出しレベルを選んで階層付きのリストをコピーします。"
+}

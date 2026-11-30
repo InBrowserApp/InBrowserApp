@@ -1,0 +1,15 @@
+{
+  "input": "마크다운 문서",
+  "inputPlaceholder": "여기에 마크다운을 붙여넣으세요",
+  "openFile": "파일 열기",
+  "example": "예제 사용하기",
+  "readError": "파일을 읽을 수 없습니다. 파일을 다시 열거나 마크다운을 붙여넣으세요.",
+  "output": "목차",
+  "outputPlaceholder": "링크가 달린 목차가 여기에 표시됩니다",
+  "noHeadings": "선택한 수준에 해당하는 마크다운 제목이 없습니다.",
+  "includeTitle": "H1 제목 포함",
+  "deepestHeading": "목차 깊이",
+  "copy": "목차 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사할 수 없습니다"
+}

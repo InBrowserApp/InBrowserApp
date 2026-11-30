@@ -1,0 +1,4 @@
+{
+  "name": "Markdown Table of Contents Generator",
+  "description": "Generate a linked Markdown table of contents for a GitHub README or documentation. Paste Markdown or open a file, choose heading levels, and copy the nested list."
+}

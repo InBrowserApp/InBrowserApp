@@ -1,0 +1,15 @@
+{
+  "input": "Markdown 文件",
+  "inputPlaceholder": "在此貼上 Markdown",
+  "openFile": "開啟檔案",
+  "example": "試用範例",
+  "readError": "無法讀取檔案。請重新開啟檔案或直接貼上 Markdown 內容。",
+  "output": "目錄",
+  "outputPlaceholder": "附連結的目錄會顯示在這裡",
+  "noHeadings": "沒有符合所選層級的 Markdown 標題。",
+  "includeTitle": "包含 H1 標題",
+  "deepestHeading": "最深標題層級",
+  "copy": "複製目錄",
+  "copied": "已複製",
+  "copyFailed": "無法複製"
+}

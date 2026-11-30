@@ -1,0 +1,15 @@
+{
+  "input": "Document Markdown",
+  "inputPlaceholder": "Collez votre Markdown ici",
+  "openFile": "Ouvrir un fichier",
+  "example": "Essayer un exemple",
+  "readError": "Impossible de lire le fichier. Rouvrez-le ou collez son contenu Markdown.",
+  "output": "Table des matières",
+  "outputPlaceholder": "La table des matières avec ses liens s’affichera ici",
+  "noHeadings": "Aucun titre Markdown aux niveaux sélectionnés.",
+  "includeTitle": "Inclure les titres H1",
+  "deepestHeading": "Niveau de titre maximal",
+  "copy": "Copier la table des matières",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie"
+}

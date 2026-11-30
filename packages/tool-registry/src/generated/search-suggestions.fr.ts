@@ -1333,6 +1333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Générateur de tables des matières Markdown",
+    slug: "markdown-toc-generator",
+  },
+  {
     category: "document",
     name: "Convertisseur MBOX en EML",
     slug: "mbox-to-eml-converter",

@@ -1,0 +1,4 @@
+{
+  "name": "Generator spisu treści Markdown",
+  "description": "Wygeneruj spis treści Markdown z klikalnymi odnośnikami do użycia w pliku README na GitHubie lub w dokumentacji. Wklej Markdown albo otwórz plik, wybierz poziomy nagłówków i skopiuj zagnieżdżoną listę."
+}

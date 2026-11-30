@@ -1,0 +1,4 @@
+{
+  "name": "Generador de tablas de contenido Markdown",
+  "description": "Genera una tabla de contenido Markdown con enlaces para un README de GitHub o tu documentación. Pega Markdown o abre un archivo, elige los niveles de encabezado y copia la lista anidada."
+}

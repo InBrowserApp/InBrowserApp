@@ -1333,6 +1333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "마크다운 목차 생성기",
+    slug: "markdown-toc-generator",
+  },
+  {
     category: "document",
     name: "MBOX를 EML로 변환",
     slug: "mbox-to-eml-converter",

@@ -24474,6 +24474,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "markdown-toc-generator",
+    language: "ar",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "de",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "en",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "es",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "fr",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "he",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "hi",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "id",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "it",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "ja",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "ko",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "ms",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "nl",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "no",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "pl",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "pt",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "ru",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "sv",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "th",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "tr",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "vi",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "markdown-toc-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "mbox-to-eml-converter",
     language: "ar",
   },

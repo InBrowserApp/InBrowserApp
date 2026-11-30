@@ -1,0 +1,15 @@
+{
+  "input": "Documento Markdown",
+  "inputPlaceholder": "Incolla il Markdown qui",
+  "openFile": "Apri file",
+  "example": "Prova un esempio",
+  "readError": "Impossibile leggere il file. Aprilo di nuovo o incolla il contenuto Markdown.",
+  "output": "Indice",
+  "outputPlaceholder": "Qui apparirà l’indice con i link",
+  "noHeadings": "Nessuna intestazione Markdown ai livelli selezionati.",
+  "includeTitle": "Includi le intestazioni H1",
+  "deepestHeading": "Livello massimo delle intestazioni",
+  "copy": "Copia indice",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare"
+}

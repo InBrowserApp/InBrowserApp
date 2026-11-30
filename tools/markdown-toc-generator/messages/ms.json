@@ -1,0 +1,15 @@
+{
+  "input": "Dokumen Markdown",
+  "inputPlaceholder": "Tampal Markdown anda di sini",
+  "openFile": "Buka fail",
+  "example": "Cuba contoh",
+  "readError": "Fail tidak dapat dibaca. Buka semula fail atau tampal kandungan Markdown.",
+  "output": "Isi kandungan",
+  "outputPlaceholder": "Isi kandungan dengan pautan akan dipaparkan di sini",
+  "noHeadings": "Tiada tajuk Markdown pada aras yang dipilih.",
+  "includeTitle": "Sertakan tajuk H1",
+  "deepestHeading": "Aras tajuk paling dalam",
+  "copy": "Salin isi kandungan",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

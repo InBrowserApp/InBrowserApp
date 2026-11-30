@@ -6,10 +6,12 @@ export function ToolOpenTextFile({
   accept,
   label,
   onFile,
+  size,
 }: {
   accept: string
   label: string
   onFile: (file: File) => void
+  size?: "default" | "sm"
 }) {
   const input = useRef<HTMLInputElement>(null)
   return (
@@ -28,6 +30,7 @@ export function ToolOpenTextFile({
       <Button
         type="button"
         variant="outline"
+        size={size}
         onClick={() => input.current?.click()}
       >
         <FolderInput data-icon="inline-start" aria-hidden="true" />

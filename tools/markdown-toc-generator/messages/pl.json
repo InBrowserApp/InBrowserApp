@@ -1,0 +1,15 @@
+{
+  "input": "Dokument Markdown",
+  "inputPlaceholder": "Wklej tutaj tekst Markdown",
+  "openFile": "Otwórz plik",
+  "example": "Wypróbuj przykład",
+  "readError": "Nie udało się odczytać pliku. Otwórz go ponownie lub wklej jego treść w formacie Markdown.",
+  "output": "Spis treści",
+  "outputPlaceholder": "Tutaj pojawi się spis treści z odnośnikami",
+  "noHeadings": "Brak nagłówków Markdown na wybranych poziomach.",
+  "includeTitle": "Uwzględnij nagłówki H1",
+  "deepestHeading": "Najniższy poziom nagłówka",
+  "copy": "Skopiuj spis treści",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

@@ -1333,6 +1333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Markdown 目錄產生器",
+    slug: "markdown-toc-generator",
+  },
+  {
     category: "document",
     name: "MBOX 轉 EML 轉換器",
     slug: "mbox-to-eml-converter",

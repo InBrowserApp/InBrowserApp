@@ -1,0 +1,4 @@
+{
+  "name": "Markdown 目录生成器",
+  "description": "为 GitHub README 或文档生成可点击的 Markdown 目录。粘贴 Markdown 或打开本地文件，选择要收录的标题层级，再复制生成的嵌套列表。"
+}

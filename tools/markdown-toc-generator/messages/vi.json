@@ -1,0 +1,15 @@
+{
+  "input": "Tài liệu Markdown",
+  "inputPlaceholder": "Dán nội dung Markdown vào đây",
+  "openFile": "Mở tệp",
+  "example": "Thử ví dụ",
+  "readError": "Không thể đọc tệp. Hãy mở lại tệp hoặc dán nội dung Markdown.",
+  "output": "Mục lục",
+  "outputPlaceholder": "Mục lục có liên kết sẽ xuất hiện tại đây",
+  "noHeadings": "Không có tiêu đề Markdown nào ở các cấp đã chọn.",
+  "includeTitle": "Hiện tiêu đề H1",
+  "deepestHeading": "Cấp tiêu đề sâu nhất",
+  "copy": "Sao chép mục lục",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép"
+}
