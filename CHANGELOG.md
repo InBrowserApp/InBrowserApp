@@ -1,5 +1,57 @@
 # Changelog
 
+## [2.16.0](https://github.com/InBrowserApp/InBrowserApp/compare/v2.15.0...v2.16.0) (2026-11-30)
+
+
+### Features
+
+* add a 3D printing cost calculator ([#1815](https://github.com/InBrowserApp/InBrowserApp/issues/1815)) ([a841afe](https://github.com/InBrowserApp/InBrowserApp/commit/a841afe88eb4ace1f41ef761307947cccf99e9e9))
+* add a browser-based DWG viewer ([#1766](https://github.com/InBrowserApp/InBrowserApp/issues/1766)) ([6dcffcc](https://github.com/InBrowserApp/InBrowserApp/commit/6dcffcc71ea2ced22ac634ff4b5f788e97cb1834))
+* add a browser-local DWG to DXF converter ([#1777](https://github.com/InBrowserApp/InBrowserApp/issues/1777)) ([deb2bb2](https://github.com/InBrowserApp/InBrowserApp/commit/deb2bb22d97b639295a6faa2955626833c217214))
+* add a browser-local DXF to PDF converter ([#1788](https://github.com/InBrowserApp/InBrowserApp/issues/1788)) ([113ada3](https://github.com/InBrowserApp/InBrowserApp/commit/113ada36498ecaf64e59fe31a3d353ce203c4883))
+* add a browser-local G-code viewer for 3D printing ([#1807](https://github.com/InBrowserApp/InBrowserApp/issues/1807)) ([e2b5041](https://github.com/InBrowserApp/InBrowserApp/commit/e2b5041dcd3e1e7a7239ca63fc806012e5ed77dc))
+* add a browser-local STEP to GLB converter ([#1799](https://github.com/InBrowserApp/InBrowserApp/issues/1799)) ([0047d1e](https://github.com/InBrowserApp/InBrowserApp/commit/0047d1e8eac88afcd26c7e9d8644434d1dc0d683))
+* add a browser-only animated AVIF converter ([#1783](https://github.com/InBrowserApp/InBrowserApp/issues/1783)) ([a788900](https://github.com/InBrowserApp/InBrowserApp/commit/a7889004b84a3a8954608be4e6850d7f9b204ea3))
+* add a Chinese text formatter ([#1811](https://github.com/InBrowserApp/InBrowserApp/issues/1811)) ([4712230](https://github.com/InBrowserApp/InBrowserApp/commit/4712230d8c1ae5d069cb4625303e270e638db067))
+* add a CSV to Parquet converter ([#1762](https://github.com/InBrowserApp/InBrowserApp/issues/1762)) ([cdd437c](https://github.com/InBrowserApp/InBrowserApp/commit/cdd437c99dbdf558ef77afb3025b94a4fbab3e61))
+* add a JSONL viewer and NDJSON validator ([#1760](https://github.com/InBrowserApp/InBrowserApp/issues/1760)) ([f5293ba](https://github.com/InBrowserApp/InBrowserApp/commit/f5293ba45f09241f1e2c1978267fa5283e2dbe1b))
+* add a kana and romaji converter ([#1816](https://github.com/InBrowserApp/InBrowserApp/issues/1816)) ([c1bca4b](https://github.com/InBrowserApp/InBrowserApp/commit/c1bca4b801a1cc7692b864abc0f99cd8355c7f72))
+* add a local GLB compressor ([#1836](https://github.com/InBrowserApp/InBrowserApp/issues/1836)) ([6fffab7](https://github.com/InBrowserApp/InBrowserApp/commit/6fffab7f72ac861d24b8dd7daafd9e317e9ecf2f))
+* add a local Markdown link checker ([#1797](https://github.com/InBrowserApp/InBrowserApp/issues/1797)) ([36f8fdf](https://github.com/InBrowserApp/InBrowserApp/commit/36f8fdfb1444cf61eee224e0f946af453e297755))
+* add a local STL and OBJ mesh simplifier ([#1834](https://github.com/InBrowserApp/InBrowserApp/issues/1834)) ([0be3aee](https://github.com/InBrowserApp/InBrowserApp/commit/0be3aee0add09254b70c65e085c76d1430e7a0d1))
+* add a local STL cut and scale tool ([#1832](https://github.com/InBrowserApp/InBrowserApp/issues/1832)) ([66cea5d](https://github.com/InBrowserApp/InBrowserApp/commit/66cea5d742c45be72f068410106aeb09f52fcca5))
+* add a lossless audio converter ([#1776](https://github.com/InBrowserApp/InBrowserApp/issues/1776)) ([60b6953](https://github.com/InBrowserApp/InBrowserApp/commit/60b69531b5b094c6dd26a30c37e8e518d2db1abb))
+* add a Markdown table editor ([#1772](https://github.com/InBrowserApp/InBrowserApp/issues/1772)) ([d9f9ab3](https://github.com/InBrowserApp/InBrowserApp/commit/d9f9ab30cf88fd93055230c2155426157dc2e012))
+* add a Markdown table of contents generator ([#1786](https://github.com/InBrowserApp/InBrowserApp/issues/1786)) ([72fbc95](https://github.com/InBrowserApp/InBrowserApp/commit/72fbc959f0737298ead77eaf1b92d2306430baff))
+* add a meeting planner for multiple time zones ([#1826](https://github.com/InBrowserApp/InBrowserApp/issues/1826)) ([d3434be](https://github.com/InBrowserApp/InBrowserApp/commit/d3434be7ba1d82732bf09e514c19f18799a985ff))
+* add a PLY viewer for meshes and point clouds ([#1830](https://github.com/InBrowserApp/InBrowserApp/issues/1830)) ([c0918b6](https://github.com/InBrowserApp/InBrowserApp/commit/c0918b668eb307aab2dee15749dc83d03dd77391))
+* add a rich text paste cleaner ([#1806](https://github.com/InBrowserApp/InBrowserApp/issues/1806)) ([316e190](https://github.com/InBrowserApp/InBrowserApp/commit/316e1906a3f52ae621bdc5ce7a7154f0481b4037))
+* add a stereo to mono converter ([#1764](https://github.com/InBrowserApp/InBrowserApp/issues/1764)) ([cea7894](https://github.com/InBrowserApp/InBrowserApp/commit/cea7894bf8945dbba70de215bb58f93bd1a36107))
+* add a VCF merger with duplicate removal ([#1812](https://github.com/InBrowserApp/InBrowserApp/issues/1812)) ([01deb92](https://github.com/InBrowserApp/InBrowserApp/commit/01deb92f64af51ae2edb500c007cb63a4cbcdae3))
+* add an MBOX to EML converter ([#1773](https://github.com/InBrowserApp/InBrowserApp/issues/1773)) ([074258d](https://github.com/InBrowserApp/InBrowserApp/commit/074258d1a599c5484999c334a2a045c4d25ab7fc))
+* add an MP3 tag and album cover editor ([#1784](https://github.com/InBrowserApp/InBrowserApp/issues/1784)) ([a87cf94](https://github.com/InBrowserApp/InBrowserApp/commit/a87cf94c9bef441ea39b39007a75f69322e4a3dc))
+* add APNG and animated WebP conversion in both directions ([#1765](https://github.com/InBrowserApp/InBrowserApp/issues/1765)) ([fe1c36f](https://github.com/InBrowserApp/InBrowserApp/commit/fe1c36f3e3d2a139a2a89a1e0931479e05d3a4a4))
+* add local audio noise reduction ([#1792](https://github.com/InBrowserApp/InBrowserApp/issues/1792)) ([b51ccfb](https://github.com/InBrowserApp/InBrowserApp/commit/b51ccfb0b1c0bdfbb36c4e9ca88a833fa602f1d2))
+* add side-by-side 3D model comparison ([#1821](https://github.com/InBrowserApp/InBrowserApp/issues/1821)) ([4bf11aa](https://github.com/InBrowserApp/InBrowserApp/commit/4bf11aaa496fd9cf0a7519dbab997fcd9fddb160))
+* **archive:** add AES-256 password protection to ZIP Creator ([#1802](https://github.com/InBrowserApp/InBrowserApp/issues/1802)) ([f471c61](https://github.com/InBrowserApp/InBrowserApp/commit/f471c61de0ebb0dfe39ac515aadd2022fe8c88ea))
+* **archive:** convert RAR and 7z to ZIP ([#1795](https://github.com/InBrowserApp/InBrowserApp/issues/1795)) ([2ccefec](https://github.com/InBrowserApp/InBrowserApp/commit/2ccefec098dd3f065ceff01b351025d66141d510))
+* **archive:** split RAR and 7z ZIP converters ([#1825](https://github.com/InBrowserApp/InBrowserApp/issues/1825)) ([749608f](https://github.com/InBrowserApp/InBrowserApp/commit/749608f73c59dd53a2f50a11fbdf02203afefbb9))
+* batch export attachments from MBOX archives ([#1800](https://github.com/InBrowserApp/InBrowserApp/issues/1800)) ([154809e](https://github.com/InBrowserApp/InBrowserApp/commit/154809efc10ce48e9dfb58fcde4d0987b2df945e))
+* connect related animation conversions across locales ([#1793](https://github.com/InBrowserApp/InBrowserApp/issues/1793)) ([15ecd77](https://github.com/InBrowserApp/InBrowserApp/commit/15ecd77aa1e94cd1874333aaa209f649468ff78d))
+* convert LaTeX formulas to MathML ([#1829](https://github.com/InBrowserApp/InBrowserApp/issues/1829)) ([6896701](https://github.com/InBrowserApp/InBrowserApp/commit/6896701526331a0f9411bbb781fea61849bda1e3))
+* convert MSG and EMLX email to EML ([#1787](https://github.com/InBrowserApp/InBrowserApp/issues/1787)) ([4cb739f](https://github.com/InBrowserApp/InBrowserApp/commit/4cb739f645f3ba2dfc2543fbd6333820df23618d))
+* **ebook:** add a local EPUB validator ([#1771](https://github.com/InBrowserApp/InBrowserApp/issues/1771)) ([9157ece](https://github.com/InBrowserApp/InBrowserApp/commit/9157eceea00cb0ef2ddcaa8239140eba7b7b4d55))
+* **ebook:** convert Markdown and HTML to EPUB ([#1785](https://github.com/InBrowserApp/InBrowserApp/issues/1785)) ([ab33e34](https://github.com/InBrowserApp/InBrowserApp/commit/ab33e3409f535b5e42a5397bde3cd7bffdeae28e))
+* export conversations from the MBOX Viewer ([#1808](https://github.com/InBrowserApp/InBrowserApp/issues/1808)) ([5e65889](https://github.com/InBrowserApp/InBrowserApp/commit/5e65889389678dfcd3b46a47b287e2085c0a01b9))
+* format bibliographies in APA, MLA, and Chicago ([#1822](https://github.com/InBrowserApp/InBrowserApp/issues/1822)) ([efad1aa](https://github.com/InBrowserApp/InBrowserApp/commit/efad1aa6bf1dd98301a83d6dff813ea5179b06e1))
+* link animation conversions from GIF to APNG results ([#1758](https://github.com/InBrowserApp/InBrowserApp/issues/1758)) ([2d12c29](https://github.com/InBrowserApp/InBrowserApp/commit/2d12c29e5b9939a482e6fe7ecdaf13125324b110))
+* merge ICS calendars and event revisions ([#1819](https://github.com/InBrowserApp/InBrowserApp/issues/1819)) ([872c8de](https://github.com/InBrowserApp/InBrowserApp/commit/872c8de7a6b81ff6c1e20e2f44cf31512b26f701))
+
+
+### Bug Fixes
+
+* **seo:** improve the Traditional Chinese amount converter snippet ([#1757](https://github.com/InBrowserApp/InBrowserApp/issues/1757)) ([d945651](https://github.com/InBrowserApp/InBrowserApp/commit/d9456511e4a459f9d147fbc56dd1d72e27501e4b))
+
 ## [2.15.0](https://github.com/InBrowserApp/InBrowserApp/compare/v2.14.0...v2.15.0) (2026-11-25)
 
 
