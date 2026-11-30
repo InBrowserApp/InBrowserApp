@@ -256,3 +256,32 @@ test("rejects a scheduling action whose meaning depends on the calendar METHOD",
     "Expected a calendar export"
   )
 })
+
+test("checks timezone definitions used by exported recurrence IDs", () => {
+  const edited = event(
+    "UID:series",
+    "DTSTAMP:20260502T090000Z",
+    "RECURRENCE-ID;TZID=Office/Local:20260511T090000",
+    "DTSTART:20260511T100000Z"
+  )
+  const master = event(
+    "UID:series",
+    "DTSTAMP:20260502T090000Z",
+    "DTSTART:20260504T080000Z",
+    "RRULE:FREQ=WEEKLY;COUNT=3"
+  )
+  const unrelated = event(
+    "UID:another",
+    "DTSTAMP:20260502T090000Z",
+    "DTSTART;TZID=Office/Local:20260512T090000"
+  )
+  const fromFirst = readMergeCalendar(calendar(zone("+0100"), edited))
+  const fromSecond = readMergeCalendar(
+    calendar(zone("+0200"), master, unrelated)
+  )
+  const result = mergeCalendars([...fromFirst, ...fromSecond])
+  expect(result.conflict).toBeUndefined()
+  expect(result.output).toContain("RECURRENCE-ID:20260511T080000Z")
+  expect(result.output).toContain("TZOFFSETTO:+0200")
+  expect(result.output).not.toContain("TZOFFSETTO:+0100")
+})

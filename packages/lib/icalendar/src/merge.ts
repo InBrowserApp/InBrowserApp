@@ -138,44 +138,55 @@ function coalesceOccurrenceTimes(selected: Map<Identity["key"], Selected>) {
   }
 }
 
-function referencedZones(component: Component, found = new Set<string>()) {
+function* referencedZones(
+  component: Component,
+  source: number,
+  recurrenceSource = source
+): Generator<{ id: string; source: number }> {
   for (const property of component.getAllProperties()) {
     const id = property.getParameter("tzid")
-    if (typeof id === "string" && id) found.add(id)
+    if (typeof id === "string" && id) {
+      yield {
+        id,
+        source: property.name === "recurrence-id" ? recurrenceSource : source,
+      }
+    }
   }
   for (const child of component.getAllSubcomponents()) {
-    referencedZones(child, found)
+    yield* referencedZones(child, source)
   }
-  return found
 }
 
 function exportEntry(item: Selected, selected: Map<Identity["key"], Selected>) {
-  const { component, occurrence } = item
-  const master = occurrence && selected.get(occurrence.series)?.component
-  const start = master?.getFirstProperty("dtstart")
-  const startZone = String(start?.getParameter("tzid") ?? "")
-  if (!start || !occurrence || startZone === occurrence.zone) {
-    return new ICAL.Component(component.toJSON())
+  const { component, occurrence, source } = item
+  const entry = {
+    component: new ICAL.Component(component.toJSON()),
+    source,
+    recurrenceSource: source,
   }
+  const master = occurrence && selected.get(occurrence.series)
+  const start = master?.component.getFirstProperty("dtstart")
+  const startZone = String(start?.getParameter("tzid") ?? "")
+  if (!master || !start || startZone === occurrence?.zone) return entry
   const time = start.getFirstValue()
   if (
     !(time instanceof ICAL.Time) ||
     time.isDate ||
     time.zone === ICAL.Timezone.localTimezone
   ) {
-    return new ICAL.Component(component.toJSON())
+    return entry
   }
-  const copy = new ICAL.Component(structuredClone(component.toJSON()))
-  const occurrenceId = copy.getFirstProperty("recurrence-id")!
   const original = component.getFirstPropertyValue(
     "recurrence-id"
   ) as InstanceType<typeof ICAL.Time>
   const converted = original.convertToZone(time.zone)
-  if (converted.toUnixTime() !== original.toUnixTime()) return copy
+  if (converted.toUnixTime() !== original.toUnixTime()) return entry
+  const copy = new ICAL.Component(structuredClone(component.toJSON()))
+  const occurrenceId = copy.getFirstProperty("recurrence-id")!
   occurrenceId.setValue(converted)
   if (startZone) occurrenceId.setParameter("tzid", startZone)
   else occurrenceId.removeParameter("tzid")
-  return copy
+  return { component: copy, source, recurrenceSource: master.source }
 }
 
 export function mergeCalendars(sources: readonly Source[]) {
@@ -199,11 +210,17 @@ export function mergeCalendars(sources: readonly Source[]) {
   coalesceOccurrenceTimes(selected)
   const duplicates = order - selected.size
 
+  const entries = Array.from(selected.values(), (item) =>
+    exportEntry(item, selected)
+  )
   const definitions = new Map<string, { zone?: Zone; source: number }>()
-  for (const { component, source } of selected.values()) {
-    const { zones } = sources[source]!
-    for (const id of referencedZones(component)) {
-      const zone = zones.get(id)
+  for (const entry of entries) {
+    for (const { id, source } of referencedZones(
+      entry.component,
+      entry.source,
+      entry.recurrenceSource
+    )) {
+      const zone = sources[source]!.zones.get(id)
       const previous = definitions.get(id)
       if (previous && previous.zone?.definition !== zone?.definition) {
         return {
@@ -225,8 +242,8 @@ export function mergeCalendars(sources: readonly Source[]) {
     if (zone)
       output.addSubcomponent(new ICAL.Component(zone.component.toJSON()))
   }
-  for (const item of selected.values()) {
-    output.addSubcomponent(exportEntry(item, selected))
+  for (const { component } of entries) {
+    output.addSubcomponent(component)
   }
   return {
     count: selected.size,
