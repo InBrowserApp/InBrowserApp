@@ -1,0 +1,11 @@
+{
+  "chooseFile": "Wybierz plik DWG",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj rysunek DWG",
+  "privacy": "Rysunek pozostaje na Twoim urządzeniu.",
+  "example": "Wypróbuj przykład",
+  "working": "Konwertowanie na DXF…",
+  "failed": "Nie udało się przekonwertować pliku DWG. Spróbuj z nową kopią z programu CAD lub wybierz inny rysunek.",
+  "ready": "Plik DXF jest gotowy",
+  "download": "Pobierz DXF"
+}

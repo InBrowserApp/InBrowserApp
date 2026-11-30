@@ -10,4 +10,4 @@ Seret untuk mengalih pandangan. Tatal, cubit atau renggangkan dua jari untuk zum
 
 DWG ialah format lukisan CAD yang digunakan oleh AutoCAD dan perisian lukisan teknikal lain. Pemapar ini memaparkan bentuk geometri 2D yang lazim dalam ruang model (Model Space), seperti garis, lengkok, bulatan, garis bersambung (polyline), blok dan teks yang disokong. Pemapar menggunakan fon gantian, jadi label mungkin kelihatan berbeza daripada yang asal. Gunakan perisian CAD anda apabila anda memerlukan susun atur ruang kertas (Paper Space), rujukan luaran, fon asal atau pepejal 3D.
 
-Jika perisian CAD anda boleh mengeksport salinan DXF ASCII, buka salinan itu dalam [Pemapar DXF](../dxf-viewer/) atau pilih lapisan untuk dieksport sebagai vektor dengan [Penukar DXF kepada SVG](../dxf-to-svg-converter/).
+Hasilkan salinan DXF ASCII dengan [Penukar DWG kepada DXF](../dwg-to-dxf-converter/). Buka salinan itu dalam [Pemapar DXF](../dxf-viewer/) atau pilih lapisan untuk dieksport sebagai vektor dengan [Penukar DXF kepada SVG](../dxf-to-svg-converter/).

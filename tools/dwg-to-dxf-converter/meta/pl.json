@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter DWG na DXF",
+  "description": "Konwertuj rysunki AutoCAD z DWG na pliki DXF w formacie ASCII i pobieraj wyniki z przeglądarki. Obsługiwane elementy geometrii i warstwy są zachowywane. Rysunek pozostaje na urządzeniu."
+}

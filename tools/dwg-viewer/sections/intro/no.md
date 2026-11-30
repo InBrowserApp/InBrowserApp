@@ -10,4 +10,4 @@ Dra for å panorere. Rull med musehjulet eller knip med to fingre for å zoome. 
 
 DWG er et CAD-tegningsformat som brukes i AutoCAD og andre tegneprogrammer. Viseren gjengir vanlig 2D-geometri i modellområdet, som linjer, buer, sirkler, polylinjer og blokker, samt tekst der det støttes. Viseren bruker erstatningsskrifter, så merknadene kan se annerledes ut enn i originalen. Bruk CAD-programmet ditt hvis du trenger oppsett i papirområdet, eksterne referanser, de opprinnelige skrifttypene eller solide 3D-objekter.
 
-Hvis CAD-programmet kan eksportere en kopi som ASCII-DXF, kan du åpne den i [DXF-viseren](../dxf-viewer/) eller velge lag for vektoreksport med [DXF til SVG-konvertereren](../dxf-to-svg-converter/).
+Lag en ASCII-DXF-kopi med [DWG til DXF-konvertereren](../dwg-to-dxf-converter/). Åpne den i [DXF-viseren](../dxf-viewer/) eller velg lag for vektoreksport med [DXF til SVG-konvertereren](../dxf-to-svg-converter/).

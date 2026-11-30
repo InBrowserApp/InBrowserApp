@@ -10,4 +10,4 @@
 
 DWG 是 AutoCAD 等制图软件使用的 CAD 图纸格式。此查看器可显示模型空间中常见的二维图形，包括直线、圆弧、圆、多段线、块和受支持的文字。查看器会使用替代字体，标注外观可能有所变化。需要查看图纸空间布局、外部参照、原始字体或三维实体时，请使用 CAD 软件。
 
-如果 CAD 软件支持导出 ASCII DXF 副本，可用 [DXF 查看器](../dxf-viewer/)打开，也可用 [DXF 转 SVG 转换器](../dxf-to-svg-converter/)选择图层并导出矢量图。
+使用 [DWG 转 DXF 转换器](../dwg-to-dxf-converter/)生成 ASCII DXF 副本。可以用 [DXF 查看器](../dxf-viewer/)打开，也可以用 [DXF 转 SVG 转换器](../dxf-to-svg-converter/)选择图层并导出矢量图。

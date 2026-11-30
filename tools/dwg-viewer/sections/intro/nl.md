@@ -10,4 +10,4 @@ Sleep om de weergave te verschuiven en scroll of knijp om te zoomen. Kies **Hele
 
 DWG is een CAD-tekenformaat dat AutoCAD en andere tekenprogramma’s gebruiken. De viewer toont gebruikelijke 2D-elementen uit de modelruimte, zoals lijnen, bogen, cirkels, polylijnen, blokken en ondersteunde tekst. De viewer vervangt lettertypen, waardoor labels er anders uit kunnen zien dan in het origineel. Gebruik je CAD-programma voor lay-outs in de papierruimte, externe verwijzingen, de originele lettertypen of 3D-volumemodellen.
 
-Als je CAD-programma een kopie in ASCII DXF kan exporteren, open die dan in de [DXF-viewer](../dxf-viewer/). Met de [DXF naar SVG-converter](../dxf-to-svg-converter/) kun je afzonderlijke lagen selecteren en exporteren als vectorafbeelding.
+Maak een kopie in ASCII DXF met de [DWG naar DXF-converter](../dwg-to-dxf-converter/). Open die in de [DXF-viewer](../dxf-viewer/) of selecteer lagen om als vectorafbeelding te exporteren met de [DXF naar SVG-converter](../dxf-to-svg-converter/).

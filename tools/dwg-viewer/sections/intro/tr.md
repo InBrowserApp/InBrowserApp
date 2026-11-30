@@ -10,4 +10,4 @@ Görünümü kaydırmak için sürükleyin. Yakınlaştırmak veya uzaklaştırm
 
 DWG, AutoCAD ve diğer teknik çizim programlarında kullanılan bir CAD çizim biçimidir. Görüntüleyici model alanındaki çizgiler, yaylar, daireler, çoklu çizgiler, bloklar ve desteklenen metinler gibi yaygın 2B öğeleri gösterir. Yerine başka yazı tipleri kullanıldığı için etiketler özgün çizimdekinden farklı görünebilir. Kağıt alanındaki yerleşimler, dış referanslar, özgün yazı tipleri veya 3B katılar gerekiyorsa CAD programınızı kullanın.
 
-CAD programınız çizimin bir kopyasını ASCII DXF olarak dışa aktarabiliyorsa bu kopyayı [DXF Görüntüleyici](../dxf-viewer/) ile açabilir ya da [DXF’ten SVG’ye Dönüştürücü](../dxf-to-svg-converter/) ile vektör olarak dışa aktaracağınız katmanları seçebilirsiniz.
+[DWG’den DXF’e Dönüştürücü](../dwg-to-dxf-converter/) ile çizimin ASCII DXF kopyasını oluşturun. Bu kopyayı [DXF Görüntüleyici](../dxf-viewer/) ile açabilir veya [DXF’ten SVG’ye Dönüştürücü](../dxf-to-svg-converter/) ile vektör olarak dışa aktaracağınız katmanları seçebilirsiniz.

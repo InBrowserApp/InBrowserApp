@@ -1,0 +1,11 @@
+{
+  "chooseFile": "DWG ファイルを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "または DWG 図面をここにドロップ",
+  "privacy": "図面はこのデバイス内に留まります。",
+  "example": "サンプルを試す",
+  "working": "DXF に変換しています…",
+  "failed": "この DWG 図面を変換できませんでした。CAD ソフトで保存し直したファイルを試すか、別の図面を選んでください。",
+  "ready": "DXF に変換しました",
+  "download": "DXF をダウンロード"
+}

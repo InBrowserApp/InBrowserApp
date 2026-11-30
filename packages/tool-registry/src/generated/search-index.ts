@@ -15921,6 +15921,130 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "dwg-to-dxf-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "arrow-left-right",
+    tags: ["dwg", "dxf", "dwg to dxf", "autocad", "cad", "drawing", "convert"],
+    locales: {
+      ar: {
+        name: "محوّل DWG إلى DXF",
+        description:
+          "حوّل رسومات AutoCAD بصيغة DWG إلى ملفات DXF نصية (ASCII) قابلة للتنزيل من متصفحك. احتفظ بالأشكال الهندسية والطبقات المدعومة من دون رفع الرسم.",
+      },
+      de: {
+        name: "DWG-zu-DXF-Konverter",
+        description:
+          "Wandle AutoCAD-Zeichnungen im Browser von DWG in ASCII-DXF um und lade die Datei herunter. Unterstützte Geometrie und Layer bleiben erhalten. Deine Zeichnung bleibt auf deinem Gerät.",
+      },
+      en: {
+        name: "DWG to DXF Converter",
+        description:
+          "Convert AutoCAD DWG drawings to downloadable ASCII DXF files in your browser. Keep supported geometry and layers without uploading your drawing.",
+      },
+      es: {
+        name: "Conversor de DWG a DXF",
+        description:
+          "Convierte dibujos de AutoCAD de DWG a DXF ASCII en tu navegador y descarga el resultado. Conserva la geometría y las capas compatibles sin subir el dibujo.",
+      },
+      fr: {
+        name: "Convertisseur DWG en DXF",
+        description:
+          "Convertissez vos dessins AutoCAD du format DWG au format DXF ASCII dans votre navigateur, puis téléchargez le fichier. La géométrie et les calques pris en charge sont conservés. Votre dessin reste sur votre appareil.",
+      },
+      he: {
+        name: "ממיר DWG ל־DXF",
+        description:
+          "המירו שרטוטי AutoCAD בפורמט DWG לקובצי DXF טקסטואליים (ASCII) והורידו אותם מהדפדפן. הגאומטריה והשכבות הנתמכות נשמרות והשרטוט נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "DWG से DXF कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में AutoCAD की DWG ड्रॉइंग को डाउनलोड करने योग्य ASCII DXF फ़ाइलों में बदलें। ड्रॉइंग अपलोड किए बिना समर्थित ज्यामिति और लेयर बरकरार रखें।",
+      },
+      id: {
+        name: "Konverter DWG ke DXF",
+        description:
+          "Konversi gambar teknik AutoCAD berformat DWG ke file DXF ASCII yang dapat diunduh lewat browser. Pertahankan geometri dan lapisan yang didukung tanpa mengunggah gambar.",
+      },
+      it: {
+        name: "Convertitore da DWG a DXF",
+        description:
+          "Converti i disegni AutoCAD da DWG a DXF ASCII nel browser e scarica il risultato. Conserva la geometria e i layer supportati senza caricare il disegno online.",
+      },
+      ja: {
+        name: "DWG → DXF 変換",
+        description:
+          "AutoCAD の DWG 図面をブラウザーで ASCII DXF に変換してダウンロードできます。対応する図形と画層を保持し、図面は端末内で処理します。",
+      },
+      ko: {
+        name: "DWG → DXF 변환기",
+        description:
+          "브라우저에서 AutoCAD DWG 도면을 ASCII DXF 파일로 변환하여 다운로드하세요. 지원되는 형상과 도면층을 유지하며 도면은 기기 내에서 처리합니다.",
+      },
+      ms: {
+        name: "Penukar DWG kepada DXF",
+        description:
+          "Tukar lukisan AutoCAD berformat DWG kepada fail DXF ASCII yang boleh dimuat turun dalam pelayar. Kekalkan geometri dan lapisan yang disokong tanpa memuat naik lukisan.",
+      },
+      nl: {
+        name: "DWG naar DXF-converter",
+        description:
+          "Converteer AutoCAD-tekeningen van DWG naar ASCII DXF in je browser en download het resultaat. Ondersteunde geometrie en lagen blijven behouden. Je tekening blijft op je apparaat.",
+      },
+      no: {
+        name: "DWG til DXF-konverterer",
+        description:
+          "Konverter DWG-tegninger fra AutoCAD til ASCII-DXF i nettleseren og last ned resultatet. Geometri og lag som støttes, blir bevart. Tegningen blir på enheten din.",
+      },
+      pl: {
+        name: "Konwerter DWG na DXF",
+        description:
+          "Konwertuj rysunki AutoCAD z DWG na pliki DXF w formacie ASCII i pobieraj wyniki z przeglądarki. Obsługiwane elementy geometrii i warstwy są zachowywane. Rysunek pozostaje na urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de DWG para DXF",
+        description:
+          "Converta desenhos do AutoCAD de DWG para DXF ASCII no navegador e baixe o resultado. Preserve a geometria e as camadas compatíveis sem enviar o desenho.",
+      },
+      ru: {
+        name: "Конвертер DWG в DXF",
+        description:
+          "Конвертируйте чертежи AutoCAD из DWG в текстовый DXF (ASCII) и скачивайте результат прямо в браузере. Поддерживаемая геометрия и слои сохраняются, а чертёж остаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "DWG till DXF-konverterare",
+        description:
+          "Konvertera DWG-ritningar från AutoCAD till ASCII-DXF-filer i webbläsaren och ladda ner resultatet. Geometri och lager som stöds följer med. Ritningen stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DWG เป็น DXF",
+        description:
+          "แปลงแบบเขียน DWG ของ AutoCAD เป็นไฟล์ DXF แบบ ASCII ในเบราว์เซอร์และดาวน์โหลดได้ทันที คงรูปทรงและเลเยอร์ที่รองรับไว้โดยไม่ต้องอัปโหลดแบบเขียน",
+      },
+      tr: {
+        name: "DWG’den DXF’e Dönüştürücü",
+        description:
+          "AutoCAD DWG çizimlerini tarayıcınızda indirilebilir ASCII DXF dosyalarına dönüştürün. Desteklenen geometri ve katmanlar korunur. Çiziminiz cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DWG sang DXF",
+        description:
+          "Chuyển bản vẽ AutoCAD DWG sang tệp DXF ASCII để tải xuống ngay trong trình duyệt. Các đối tượng hình học và lớp được hỗ trợ sẽ được giữ lại. Bản vẽ được xử lý ngay trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "DWG 转 DXF 转换器",
+        description:
+          "在浏览器中将 AutoCAD DWG 图纸转换为可下载的 ASCII DXF 文件。转换时保留受支持的几何图形和图层，图纸始终在本地处理。",
+      },
+      "zh-TW": {
+        name: "DWG 轉 DXF 轉換器",
+        description:
+          "在瀏覽器中將 AutoCAD DWG 圖面轉換為可下載的 ASCII DXF 檔案。轉換時保留支援的幾何圖形與圖層，圖面會留在你的裝置上。",
+      },
+    },
+  },
+  {
     slug: "dwg-viewer",
     category: "3d-cad",
     secondaryCategories: ["diagram"],

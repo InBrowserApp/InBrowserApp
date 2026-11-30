@@ -1,0 +1,11 @@
+{
+  "chooseFile": "Pilih file DWG",
+  "changeFile": "Ganti file",
+  "dropHint": "atau letakkan gambar DWG di sini",
+  "privacy": "Gambar tetap di perangkat Anda.",
+  "example": "Coba contoh",
+  "working": "Mengonversi ke DXF…",
+  "failed": "Gambar DWG ini tidak dapat dikonversi. Coba salinan baru dari aplikasi CAD Anda atau pilih gambar lain.",
+  "ready": "DXF siap diunduh",
+  "download": "Unduh DXF"
+}

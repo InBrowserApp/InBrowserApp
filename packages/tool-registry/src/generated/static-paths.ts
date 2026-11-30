@@ -11410,6 +11410,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dwg-to-dxf-converter",
+    language: "ar",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "de",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "en",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "es",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "fr",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "he",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "hi",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "id",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "it",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "ja",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "ko",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "ms",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "nl",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "no",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "pl",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "pt",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "ru",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "sv",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "th",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "tr",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "vi",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "dwg-viewer",
     language: "ar",
   },

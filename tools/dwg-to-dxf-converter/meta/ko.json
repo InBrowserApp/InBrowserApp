@@ -1,0 +1,4 @@
+{
+  "name": "DWG → DXF 변환기",
+  "description": "브라우저에서 AutoCAD DWG 도면을 ASCII DXF 파일로 변환하여 다운로드하세요. 지원되는 형상과 도면층을 유지하며 도면은 기기 내에서 처리합니다."
+}
