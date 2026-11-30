@@ -1308,6 +1308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Konwerter Markdown i HTML na EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Podgląd Markdown",
     slug: "markdown-previewer",

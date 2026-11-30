@@ -1,0 +1,23 @@
+{
+  "format": "Kaynak biçimi",
+  "source": "Kitap taslağı",
+  "openFile": "Metin dosyası aç",
+  "fileError": "Dosya açılamadı. UTF-8 kodlamalı bir Markdown veya HTML dosyası deneyin.",
+  "title": "Kitap adı",
+  "author": "Yazar",
+  "language": "Kitabın dili",
+  "titleHint": "Boş bırakılırsa kaynak başlığı kullanılır",
+  "untitled": "Adsız kitap",
+  "convert": "EPUB’a dönüştür",
+  "converting": "EPUB oluşturuluyor…",
+  "cancel": "İptal",
+  "empty": "Taslağa okunabilir metin veya gömülü bir görsel ekleyin.",
+  "failed": "EPUB oluşturulamadı. Kaynağı kontrol edip yeniden deneyin.",
+  "ready": "EPUB hazır",
+  "chapterCount": "Bölümler",
+  "contents": "İçindekiler",
+  "download": "EPUB’u indir",
+  "missingImages": "Bazı görseller eklenemedi. Varsa alternatif metinleri korundu.",
+  "unresolvedLinks": "Bazı bağlantıların işaret ettiği başlıklar bulunamadı. Bağlantı metinleri korundu.",
+  "privacy": "Dönüştürme tarayıcınızda yapılır. Kitap taslağınız cihazınızda kalır."
+}

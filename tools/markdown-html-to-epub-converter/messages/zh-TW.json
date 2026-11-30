@@ -1,0 +1,23 @@
+{
+  "format": "來源格式",
+  "source": "書稿",
+  "openFile": "開啟文字檔",
+  "fileError": "無法開啟此檔案，請試用 UTF-8 編碼的 Markdown 或 HTML 檔案。",
+  "title": "書名",
+  "author": "作者",
+  "language": "書籍語言",
+  "titleHint": "留空時使用來源標題",
+  "untitled": "未命名書籍",
+  "convert": "轉成 EPUB",
+  "converting": "正在建立 EPUB…",
+  "cancel": "取消",
+  "empty": "請在書稿中加入可閱讀的文字或嵌入圖片。",
+  "failed": "無法建立 EPUB，請檢查來源內容後再試一次。",
+  "ready": "EPUB 已建立",
+  "chapterCount": "章節",
+  "contents": "目錄",
+  "download": "下載 EPUB",
+  "missingImages": "部分圖片無法加入；若有替代文字，會予以保留。",
+  "unresolvedLinks": "部分指向標題的連結無法解析，其文字會予以保留。",
+  "privacy": "轉換在瀏覽器中進行，書稿會留在您的裝置上。"
+}

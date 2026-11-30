@@ -1,0 +1,23 @@
+{
+  "format": "Format sumber",
+  "source": "Naskah",
+  "openFile": "Buka berkas teks",
+  "fileError": "Berkas ini tidak bisa dibuka. Coba buka berkas Markdown atau HTML dengan penyandian UTF-8.",
+  "title": "Judul buku",
+  "author": "Penulis",
+  "language": "Bahasa buku",
+  "titleHint": "Kosongkan untuk memakai judul dari naskah",
+  "untitled": "Buku tanpa judul",
+  "convert": "Konversi ke EPUB",
+  "converting": "Membuat EPUB…",
+  "cancel": "Batalkan",
+  "empty": "Tambahkan teks yang dapat dibaca atau gambar tersemat ke naskah.",
+  "failed": "EPUB tidak dapat dibuat. Periksa naskah dan coba lagi.",
+  "ready": "EPUB siap",
+  "chapterCount": "Bab",
+  "contents": "Daftar isi",
+  "download": "Unduh EPUB",
+  "missingImages": "Beberapa gambar tidak dapat disertakan. Teks alternatifnya dipertahankan jika tersedia.",
+  "unresolvedLinks": "Judul tujuan beberapa tautan tidak ditemukan. Teks tautannya tetap ada.",
+  "privacy": "Konversi berjalan di browser. Naskah tetap di perangkat Anda."
+}

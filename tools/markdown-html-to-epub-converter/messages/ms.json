@@ -1,0 +1,23 @@
+{
+  "format": "Format sumber",
+  "source": "Manuskrip",
+  "openFile": "Buka fail teks",
+  "fileError": "Fail ini tidak dapat dibuka. Cuba fail Markdown atau HTML dengan pengekodan UTF-8.",
+  "title": "Tajuk buku",
+  "author": "Pengarang",
+  "language": "Bahasa buku",
+  "titleHint": "Biarkan kosong untuk menggunakan tajuk daripada sumber",
+  "untitled": "Buku tanpa tajuk",
+  "convert": "Tukar kepada EPUB",
+  "converting": "Sedang mencipta EPUB…",
+  "cancel": "Batal",
+  "empty": "Tambahkan teks yang boleh dibaca atau imej terbenam pada manuskrip.",
+  "failed": "EPUB tidak dapat dicipta. Semak manuskrip dan cuba lagi.",
+  "ready": "EPUB sedia",
+  "chapterCount": "Bab",
+  "contents": "Isi kandungan",
+  "download": "Muat turun EPUB",
+  "missingImages": "Sesetengah imej tidak dapat disertakan. Teks alternatifnya dikekalkan jika tersedia.",
+  "unresolvedLinks": "Tajuk sasaran bagi sesetengah pautan tidak ditemui. Teks pautan dikekalkan.",
+  "privacy": "Penukaran dijalankan dalam pelayar. Manuskrip kekal pada peranti anda."
+}
