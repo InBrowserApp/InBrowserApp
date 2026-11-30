@@ -300,6 +300,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "jwk-pem-converter": () => import("@tool/jwk-pem-converter/page"),
   "jwt-decoder-verifier": () => import("@tool/jwt-decoder-verifier/page"),
   "jwt-signer": () => import("@tool/jwt-signer/page"),
+  "kana-romaji-converter": () => import("@tool/kana-romaji-converter/page"),
   "keccak-hash-text-or-file": () =>
     import("@tool/keccak-hash-text-or-file/page"),
   "keyboard-tester": () => import("@tool/keyboard-tester/page"),

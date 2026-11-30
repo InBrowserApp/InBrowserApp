@@ -1238,6 +1238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "jwt-signer",
   },
   {
+    category: "text",
+    name: "محوّل الكانا والروماجي",
+    slug: "kana-romaji-converter",
+  },
+  {
     category: "crypto",
     name: "تجزئة Keccak للنص أو الملف",
     slug: "keccak-hash-text-or-file",

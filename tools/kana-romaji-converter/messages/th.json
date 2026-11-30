@@ -1,0 +1,19 @@
+{
+  "direction": "ทิศทางการแปลง",
+  "toRomaji": "คานะเป็นโรมาจิ",
+  "toHiragana": "โรมาจิเป็นฮิรางานะ",
+  "toKatakana": "โรมาจิเป็นคาตากานะ",
+  "kanaInput": "ฮิรางานะหรือคาตากานะ",
+  "romajiInput": "โรมาจิ",
+  "kanaPlaceholder": "พิมพ์หรือวางคานะที่นี่",
+  "romajiPlaceholder": "พิมพ์หรือวางโรมาจิที่นี่",
+  "romajiOutput": "โรมาจิ",
+  "hiraganaOutput": "ฮิรางานะ",
+  "katakanaOutput": "คาตากานะ",
+  "outputPlaceholder": "ผลลัพธ์จะแสดงที่นี่",
+  "example": "ลองใช้ตัวอย่าง",
+  "clear": "ล้างข้อความ",
+  "copy": "คัดลอกผลลัพธ์",
+  "copied": "คัดลอกแล้ว",
+  "copyFailed": "คัดลอกไม่ได้"
+}

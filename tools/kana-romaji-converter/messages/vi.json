@@ -1,0 +1,19 @@
+{
+  "direction": "Chiều chuyển đổi",
+  "toRomaji": "Kana sang romaji",
+  "toHiragana": "Romaji sang hiragana",
+  "toKatakana": "Romaji sang katakana",
+  "kanaInput": "Hiragana hoặc katakana",
+  "romajiInput": "Romaji",
+  "kanaPlaceholder": "Nhập hoặc dán kana vào đây",
+  "romajiPlaceholder": "Nhập hoặc dán romaji vào đây",
+  "romajiOutput": "Romaji",
+  "hiraganaOutput": "Hiragana",
+  "katakanaOutput": "Katakana",
+  "outputPlaceholder": "Kết quả sẽ xuất hiện tại đây",
+  "example": "Thử ví dụ",
+  "clear": "Xóa nội dung",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép"
+}

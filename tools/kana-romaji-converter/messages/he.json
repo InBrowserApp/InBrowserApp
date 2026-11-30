@@ -1,0 +1,19 @@
+{
+  "direction": "כיוון ההמרה",
+  "toRomaji": "מקאנה לרומאג׳י",
+  "toHiragana": "מרומאג׳י להיראגנה",
+  "toKatakana": "מרומאג׳י לקטקנה",
+  "kanaInput": "היראגנה או קטקנה",
+  "romajiInput": "רומאג׳י",
+  "kanaPlaceholder": "הקלידו או הדביקו כאן קאנה",
+  "romajiPlaceholder": "הקלידו או הדביקו כאן רומאג׳י",
+  "romajiOutput": "רומאג׳י",
+  "hiraganaOutput": "היראגנה",
+  "katakanaOutput": "קטקנה",
+  "outputPlaceholder": "התוצאה תופיע כאן",
+  "example": "נסו דוגמה",
+  "clear": "ניקוי",
+  "copy": "העתקת התוצאה",
+  "copied": "הועתק",
+  "copyFailed": "ההעתקה נכשלה"
+}
