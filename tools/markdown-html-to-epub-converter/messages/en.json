@@ -1,0 +1,23 @@
+{
+  "format": "Source format",
+  "source": "Manuscript",
+  "openFile": "Open text file",
+  "fileError": "Could not open this file. Try a UTF-8 Markdown or HTML file.",
+  "title": "Book title",
+  "author": "Author",
+  "language": "Book language",
+  "titleHint": "Use the source title if left blank",
+  "untitled": "Untitled book",
+  "convert": "Convert to EPUB",
+  "converting": "Creating EPUB…",
+  "cancel": "Cancel",
+  "empty": "Add some readable text or an embedded image to the manuscript.",
+  "failed": "Could not create the EPUB. Check the source and try again.",
+  "ready": "EPUB ready",
+  "chapterCount": "Chapters",
+  "contents": "Contents",
+  "download": "Download EPUB",
+  "missingImages": "Some images could not be included. Their alternative text is kept when available.",
+  "unresolvedLinks": "Some links to headings could not be resolved. Their text is kept.",
+  "privacy": "Conversion runs in your browser. Your manuscript stays on your device."
+}

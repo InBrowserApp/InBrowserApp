@@ -1,0 +1,4 @@
+{
+  "name": "Markdown・HTML EPUB 変換",
+  "description": "Markdown や HTML をブラウザーで EPUB に変換します。テキストの貼り付けやファイルの読み込み後、見出しから章を作り、リフロー型の電子書籍をダウンロードできます。"
+}

@@ -33011,6 +33011,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "markdown-html-to-epub-converter",
+    category: "document",
+    icon: "book-open",
+    tags: ["markdown", "html", "epub", "ebook", "chapters", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل Markdown وHTML إلى EPUB",
+        description:
+          "حوّل Markdown أو HTML إلى EPUB في متصفحك. الصق نصًا أو افتح ملفًا، وحوّل العناوين إلى فصول، ثم نزّل كتابًا إلكترونيًا يتكيّف نصّه مع الشاشة.",
+      },
+      de: {
+        name: "Markdown- und HTML-zu-EPUB-Konverter",
+        description:
+          "Wandle Markdown oder HTML im Browser in EPUB um. Füge Text ein oder öffne eine Datei, mache Überschriften zu Kapiteln und lade dein E-Book herunter.",
+      },
+      en: {
+        name: "Markdown & HTML to EPUB Converter",
+        description:
+          "Convert Markdown or HTML to EPUB in your browser. Paste text or open a file, turn headings into chapters, and download a reflowable ebook.",
+      },
+      es: {
+        name: "Convertidor de Markdown y HTML a EPUB",
+        description:
+          "Convierte Markdown o HTML a EPUB en tu navegador. Pega el texto o abre un archivo, convierte los encabezados en capítulos y descarga el libro electrónico.",
+      },
+      fr: {
+        name: "Convertisseur de Markdown et HTML en EPUB",
+        description:
+          "Convertissez du Markdown ou du HTML en EPUB dans votre navigateur. Collez un texte ou ouvrez un fichier, créez des chapitres et téléchargez le livre numérique.",
+      },
+      he: {
+        name: "ממיר Markdown ו־HTML ל־EPUB",
+        description:
+          "המירו Markdown או HTML ל־EPUB בדפדפן. הדביקו טקסט או פתחו קובץ, הפכו כותרות לפרקים והורידו ספר דיגיטלי עם פריסה גמישה.",
+      },
+      hi: {
+        name: "Markdown और HTML से EPUB कन्वर्टर",
+        description:
+          "ब्राउज़र में Markdown या HTML को EPUB में बदलें। टेक्स्ट पेस्ट करें या फ़ाइल खोलें, शीर्षकों से अध्याय बनाएँ और स्क्रीन के अनुसार ढलने वाली ई-बुक डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Markdown dan HTML ke EPUB",
+        description:
+          "Konversi Markdown atau HTML ke EPUB di browser. Tempel teks atau buka berkas, jadikan judul bagian sebagai bab, lalu unduh buku dengan tata letak yang menyesuaikan layar.",
+      },
+      it: {
+        name: "Convertitore da Markdown e HTML a EPUB",
+        description:
+          "Converti Markdown o HTML in EPUB nel browser. Incolla il testo o apri un file, crea capitoli a partire dai titoli e scarica l’ebook.",
+      },
+      ja: {
+        name: "Markdown・HTML EPUB 変換",
+        description:
+          "Markdown や HTML をブラウザーで EPUB に変換します。テキストの貼り付けやファイルの読み込み後、見出しから章を作り、リフロー型の電子書籍をダウンロードできます。",
+      },
+      ko: {
+        name: "Markdown 및 HTML EPUB 변환기",
+        description:
+          "브라우저에서 Markdown 또는 HTML을 EPUB으로 변환하세요. 텍스트를 붙여 넣거나 파일을 열고 제목으로 장을 만든 뒤 리플로우형 전자책을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Markdown dan HTML kepada EPUB",
+        description:
+          "Tukar Markdown atau HTML kepada EPUB dalam pelayar. Tampal teks atau buka fail, jadikan tajuk bahagian sebagai bab dan muat turun e-buku dengan reka letak yang menyesuaikan diri dengan skrin.",
+      },
+      nl: {
+        name: "Markdown en HTML naar EPUB converteren",
+        description:
+          "Zet Markdown of HTML in je browser om naar EPUB. Plak tekst of open een bestand, maak hoofdstukken van koppen en download een e-boek met aanpasbare indeling.",
+      },
+      no: {
+        name: "Konverter Markdown og HTML til EPUB",
+        description:
+          "Konverter Markdown eller HTML til EPUB i nettleseren. Lim inn tekst eller åpne en fil, gjør overskrifter om til kapitler og last ned en e-bok med flytende tekst.",
+      },
+      pl: {
+        name: "Konwerter Markdown i HTML na EPUB",
+        description:
+          "Konwertuj Markdown lub HTML na EPUB w przeglądarce. Wklej tekst lub otwórz plik, utwórz rozdziały z nagłówków i pobierz e-book dopasowujący się do ekranu.",
+      },
+      pt: {
+        name: "Conversor de Markdown e HTML para EPUB",
+        description:
+          "Converta Markdown ou HTML para EPUB no navegador. Cole o texto ou abra um arquivo, crie capítulos a partir dos títulos e baixe o livro digital.",
+      },
+      ru: {
+        name: "Конвертер Markdown и HTML в EPUB",
+        description:
+          "Преобразуйте Markdown или HTML в EPUB в браузере. Вставьте текст или откройте файл, превратите заголовки в главы и скачайте книгу с адаптивной вёрсткой.",
+      },
+      sv: {
+        name: "Konverterare från Markdown och HTML till EPUB",
+        description:
+          "Konvertera Markdown eller HTML till EPUB i webbläsaren. Klistra in text eller öppna en fil, skapa kapitel av rubriker och ladda ner en e-bok med flödande text.",
+      },
+      th: {
+        name: "ตัวแปลง Markdown และ HTML เป็น EPUB",
+        description:
+          "แปลง Markdown หรือ HTML เป็น EPUB ในเบราว์เซอร์ วางข้อความหรือเปิดไฟล์ แบ่งบทตามหัวข้อ แล้วดาวน์โหลดอีบุ๊กที่ปรับการจัดหน้าได้ตามขนาดหน้าจอ",
+      },
+      tr: {
+        name: "Markdown ve HTML’den EPUB’a Dönüştürücü",
+        description:
+          "Markdown veya HTML içeriğini tarayıcınızda EPUB’a dönüştürün. Metin yapıştırın ya da dosya açın, başlıklardan bölümler oluşturun ve ekrana uyarlanan bir e-kitap indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi Markdown và HTML sang EPUB",
+        description:
+          "Chuyển Markdown hoặc HTML sang EPUB trong trình duyệt. Dán văn bản hoặc mở tệp, chia chương theo đề mục rồi tải xuống sách có bố cục tự điều chỉnh theo màn hình.",
+      },
+      "zh-CN": {
+        name: "Markdown 和 HTML 转 EPUB",
+        description:
+          "在浏览器中将 Markdown 或 HTML 转换为 EPUB。粘贴文本或打开文件，按标题生成章节，然后下载可重排版的电子书。",
+      },
+      "zh-TW": {
+        name: "Markdown 和 HTML 轉 EPUB",
+        description:
+          "在瀏覽器中將 Markdown 或 HTML 轉成 EPUB。貼上文字或開啟檔案，依標題產生章節，再下載可重排版面的電子書。",
+      },
+    },
+  },
+  {
     slug: "markdown-previewer",
     category: "text",
     icon: "file-text",

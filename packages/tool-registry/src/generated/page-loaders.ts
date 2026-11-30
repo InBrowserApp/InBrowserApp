@@ -321,6 +321,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mac-to-ipv6-eui-64-converter": () =>
     import("@tool/mac-to-ipv6-eui-64-converter/page"),
   "magnet-link-viewer": () => import("@tool/magnet-link-viewer/page"),
+  "markdown-html-to-epub-converter": () =>
+    import("@tool/markdown-html-to-epub-converter/page"),
   "markdown-previewer": () => import("@tool/markdown-previewer/page"),
   "markdown-table-editor": () => import("@tool/markdown-table-editor/page"),
   "markdown-to-html-converter": () =>

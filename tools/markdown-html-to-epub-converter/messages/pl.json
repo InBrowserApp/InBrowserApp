@@ -1,0 +1,23 @@
+{
+  "format": "Format źródłowy",
+  "source": "Manuskrypt",
+  "openFile": "Otwórz plik tekstowy",
+  "fileError": "Nie udało się otworzyć pliku. Spróbuj użyć pliku Markdown lub HTML w kodowaniu UTF-8.",
+  "title": "Tytuł książki",
+  "author": "Autor",
+  "language": "Język książki",
+  "titleHint": "Pozostaw puste, aby użyć tytułu ze źródła",
+  "untitled": "Książka bez tytułu",
+  "convert": "Konwertuj na EPUB",
+  "converting": "Tworzenie pliku EPUB…",
+  "cancel": "Anuluj",
+  "empty": "Dodaj do manuskryptu czytelny tekst lub osadzony obraz.",
+  "failed": "Nie udało się utworzyć pliku EPUB. Sprawdź źródło i spróbuj ponownie.",
+  "ready": "Plik EPUB jest gotowy",
+  "chapterCount": "Rozdziały",
+  "contents": "Spis treści",
+  "download": "Pobierz EPUB",
+  "missingImages": "Nie udało się dołączyć części obrazów. Ich tekst alternatywny jest zachowywany, jeśli jest dostępny.",
+  "unresolvedLinks": "Nie znaleziono nagłówków, do których prowadzą niektóre linki. Zachowano treść linków.",
+  "privacy": "Konwersja odbywa się w przeglądarce. Manuskrypt pozostaje na Twoim urządzeniu."
+}

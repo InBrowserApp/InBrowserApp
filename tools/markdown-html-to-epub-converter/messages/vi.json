@@ -1,0 +1,23 @@
+{
+  "format": "Định dạng nguồn",
+  "source": "Bản thảo",
+  "openFile": "Mở tệp văn bản",
+  "fileError": "Không mở được tệp này. Hãy thử dùng tệp Markdown hoặc HTML mã hóa UTF-8.",
+  "title": "Tên sách",
+  "author": "Tác giả",
+  "language": "Ngôn ngữ sách",
+  "titleHint": "Để trống để dùng tiêu đề từ bản thảo",
+  "untitled": "Sách chưa có tên",
+  "convert": "Chuyển sang EPUB",
+  "converting": "Đang tạo EPUB…",
+  "cancel": "Hủy",
+  "empty": "Hãy thêm văn bản có thể đọc được hoặc ảnh nhúng vào bản thảo.",
+  "failed": "Không tạo được EPUB. Hãy kiểm tra bản thảo rồi thử lại.",
+  "ready": "EPUB đã sẵn sàng",
+  "chapterCount": "Chương",
+  "contents": "Mục lục",
+  "download": "Tải EPUB xuống",
+  "missingImages": "Không thể đưa một số ảnh vào EPUB. Văn bản thay thế của ảnh vẫn được giữ nếu có.",
+  "unresolvedLinks": "Không tìm thấy đề mục đích của một số liên kết. Văn bản liên kết vẫn được giữ.",
+  "privacy": "Quá trình chuyển đổi diễn ra trong trình duyệt. Bản thảo vẫn nằm trên thiết bị của bạn."
+}

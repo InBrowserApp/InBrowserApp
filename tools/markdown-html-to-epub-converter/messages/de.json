@@ -1,0 +1,23 @@
+{
+  "format": "Quellformat",
+  "source": "Manuskript",
+  "openFile": "Textdatei öffnen",
+  "fileError": "Die Datei konnte nicht geöffnet werden. Verwende eine Markdown- oder HTML-Datei mit UTF-8-Kodierung.",
+  "title": "Buchtitel",
+  "author": "Autor",
+  "language": "Sprache des Buchs",
+  "titleHint": "Leer lassen, um den Titel aus der Quelle zu übernehmen",
+  "untitled": "Buch ohne Titel",
+  "convert": "In EPUB umwandeln",
+  "converting": "EPUB wird erstellt…",
+  "cancel": "Abbrechen",
+  "empty": "Füge lesbaren Text oder ein eingebettetes Bild zum Manuskript hinzu.",
+  "failed": "Das EPUB konnte nicht erstellt werden. Prüfe den Quelltext und versuche es erneut.",
+  "ready": "EPUB fertig",
+  "chapterCount": "Kapitel",
+  "contents": "Inhaltsverzeichnis",
+  "download": "EPUB herunterladen",
+  "missingImages": "Einige Bilder konnten nicht übernommen werden. Vorhandene Alternativtexte bleiben erhalten.",
+  "unresolvedLinks": "Einige Links zu Überschriften konnten nicht aufgelöst werden. Der Linktext bleibt erhalten.",
+  "privacy": "Die Umwandlung läuft im Browser. Dein Manuskript bleibt auf deinem Gerät."
+}

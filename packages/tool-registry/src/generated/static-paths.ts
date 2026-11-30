@@ -23830,6 +23830,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "markdown-html-to-epub-converter",
+    language: "ar",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "de",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "en",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "es",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "fr",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "he",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "hi",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "id",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "it",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "ja",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "ko",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "ms",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "nl",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "no",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "pl",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "pt",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "ru",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "sv",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "th",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "tr",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "vi",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "markdown-previewer",
     language: "ar",
   },

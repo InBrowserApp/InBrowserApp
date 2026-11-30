@@ -1,0 +1,23 @@
+{
+  "format": "원본 형식",
+  "source": "원고",
+  "openFile": "텍스트 파일 열기",
+  "fileError": "파일을 열 수 없습니다. UTF-8 Markdown 또는 HTML 파일을 사용해 보세요.",
+  "title": "책 제목",
+  "author": "저자",
+  "language": "책 언어",
+  "titleHint": "비워 두면 원본 제목 사용",
+  "untitled": "제목 없는 책",
+  "convert": "EPUB으로 변환",
+  "converting": "EPUB 생성 중…",
+  "cancel": "취소",
+  "empty": "원고에 읽을 수 있는 텍스트나 삽입된 이미지를 추가하세요.",
+  "failed": "EPUB을 만들 수 없습니다. 원본을 확인하고 다시 시도하세요.",
+  "ready": "EPUB 준비 완료",
+  "chapterCount": "장",
+  "contents": "목차",
+  "download": "EPUB 다운로드",
+  "missingImages": "일부 이미지를 포함할 수 없습니다. 대체 텍스트가 있으면 유지됩니다.",
+  "unresolvedLinks": "일부 제목 링크의 대상을 찾을 수 없습니다. 링크 텍스트는 유지됩니다.",
+  "privacy": "변환은 브라우저에서 이루어지며 원고는 기기에 남습니다."
+}

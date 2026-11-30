@@ -1,0 +1,4 @@
+{
+  "name": "Markdown 和 HTML 转 EPUB",
+  "description": "在浏览器中将 Markdown 或 HTML 转换为 EPUB。粘贴文本或打开文件，按标题生成章节，然后下载可重排版的电子书。"
+}
