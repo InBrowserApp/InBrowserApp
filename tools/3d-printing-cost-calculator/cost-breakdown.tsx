@@ -6,6 +6,8 @@ import {
   CardTitle,
 } from "@workspace/ui/components/ui/card"
 
+import { formatCost } from "./core/format"
+
 import type { calculatePrintCost } from "./core/cost"
 import type Messages from "./messages/en.json"
 
@@ -41,20 +43,23 @@ export function CostBreakdown({
 
   const amounts = estimate
     ? [
-        { label: m.filamentCost, value: money.format(estimate.filamentCost) },
+        {
+          label: m.filamentCost,
+          value: formatCost(estimate.filamentCost, money),
+        },
         {
           label: m.electricityCost,
           value:
             estimate.electricityCost === undefined
               ? undefined
-              : money.format(estimate.electricityCost),
+              : formatCost(estimate.electricityCost, money),
         },
         {
           label: m.machineCost,
           value:
             estimate.machineCost === undefined
               ? undefined
-              : money.format(estimate.machineCost),
+              : formatCost(estimate.machineCost, money),
         },
         {
           label: m.energyUsed,
@@ -67,7 +72,7 @@ export function CostBreakdown({
     : []
 
   return (
-    <Card className="lg:sticky lg:top-6">
+    <Card className="min-w-0 lg:sticky lg:top-6 lg:col-start-2 lg:row-span-2 lg:row-start-1">
       <CardHeader>
         <CardTitle>{m.result}</CardTitle>
       </CardHeader>
@@ -77,7 +82,7 @@ export function CostBreakdown({
             <dl className="rounded-lg bg-muted/65 p-4">
               <dt className="text-sm font-medium">{m.total}</dt>
               <dd className="mt-1 text-3xl font-semibold wrap-anywhere tabular-nums">
-                <bdi>{money.format(estimate.total)}</bdi>
+                <bdi>{formatCost(estimate.total, money)}</bdi>
               </dd>
             </dl>
           ) : (
@@ -90,7 +95,7 @@ export function CostBreakdown({
               <dl className="flex flex-wrap items-baseline justify-between gap-2 px-1 text-sm">
                 <dt>{m.perPart}</dt>
                 <dd className="font-semibold wrap-anywhere tabular-nums">
-                  <bdi>{money.format(estimate.perPart)}</bdi>
+                  <bdi>{formatCost(estimate.perPart, money)}</bdi>
                 </dd>
               </dl>
             )}

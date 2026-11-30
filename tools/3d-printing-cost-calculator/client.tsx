@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from "react"
+import { useId, useState } from "react"
 import { parseNumber } from "@workspace/localized-number"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
@@ -48,45 +48,13 @@ const units: Partial<Record<FieldName, string>> = {
   spoolWeight: "g",
   averagePower: "W",
 }
-const currencies = [
-  "AED",
-  "ARS",
-  "AUD",
-  "BRL",
-  "CAD",
-  "CHF",
-  "CLP",
-  "CNY",
-  "COP",
-  "DKK",
-  "EGP",
-  "EUR",
-  "GBP",
-  "HKD",
-  "IDR",
-  "ILS",
-  "INR",
-  "JPY",
-  "KRW",
-  "MXN",
-  "MYR",
-  "NOK",
-  "NZD",
-  "PEN",
-  "PHP",
-  "PLN",
-  "RUB",
-  "SAR",
-  "SEK",
-  "SGD",
-  "THB",
-  "TRY",
-  "TWD",
-  "UAH",
-  "USD",
-  "VND",
-  "ZAR",
-]
+const runningFields = [
+  "hours",
+  "minutes",
+  "averagePower",
+  "electricityRate",
+  "machineRate",
+] as const
 
 function formattedFields(
   lang: string,
@@ -176,18 +144,20 @@ function evaluate(input: Fields, lang: string, messages: typeof Messages) {
 
 export default function Calculator({
   lang,
+  currencies,
   messages: m,
 }: {
   lang: string
+  currencies: string[]
   messages: typeof Messages
 }) {
   const id = useId()
-  const details = useRef<HTMLDetailsElement>(null)
   const [input, setInput] = useState(() =>
     formattedFields(lang, { spoolWeight: 1000, parts: 1 })
   )
   const [currency, setCurrency] = useState("")
   const { errors, estimate, parts, status } = evaluate(input, lang, m)
+  const runningError = runningFields.find((name) => errors[name])
 
   function field(name: FieldName) {
     const fieldId = `${id}-${name}`
@@ -231,70 +201,41 @@ export default function Calculator({
 
   return (
     <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
-      <div className="grid min-w-0 gap-4">
-        <Card>
-          <CardHeader className="flex flex-wrap items-center justify-between gap-2">
-            <CardTitle>{m.job}</CardTitle>
-            <Button
-              type="button"
-              variant="outline"
-              className="min-h-11 sm:min-h-0"
-              onClick={() => {
-                setInput(formattedFields(lang, example))
-                if (details.current) details.current.open = true
-              }}
-            >
-              {m.example}
-            </Button>
-          </CardHeader>
-          <CardContent className="grid gap-4">
-            <div className="grid grid-cols-2 items-end gap-4">
-              {field("filamentUsed")}
-              {field("spoolPrice")}
-              {field("spoolWeight")}
-              {field("parts")}
-            </div>
-            <Field className="gap-2">
-              <FieldLabel htmlFor={`${id}-currency`}>{m.currency}</FieldLabel>
-              <select
-                id={`${id}-currency`}
-                value={currency}
-                className="min-h-11 w-full rounded-lg border border-input bg-background px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 sm:max-w-xs"
-                onChange={(event) => setCurrency(event.currentTarget.value)}
-              >
-                <option value="">{m.noCurrency}</option>
-                {currencies.map((code) => (
-                  <option key={code}>{code}</option>
-                ))}
-              </select>
-            </Field>
-          </CardContent>
-        </Card>
-        <details ref={details} className="group rounded-xl border bg-card">
-          <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 rounded-xl px-4 py-3 text-sm font-medium focus-visible:outline-2 focus-visible:outline-ring [&::-webkit-details-marker]:hidden">
-            {m.runningCosts}
-            <ChevronDown
-              aria-hidden="true"
-              className="size-4 shrink-0 text-muted-foreground group-open:rotate-180"
-            />
-          </summary>
-          <div className="grid gap-4 border-t p-4">
-            <p className="text-sm text-muted-foreground">{m.runningHint}</p>
-            <fieldset className="grid min-w-0 grid-cols-2 gap-3">
-              <legend className="mb-2 text-sm font-medium">
-                {m.printTime}
-              </legend>
-              {field("hours")}
-              {field("minutes")}
-            </fieldset>
-            <div className="grid items-start gap-4 sm:grid-cols-2">
-              {field("averagePower")}
-              {field("electricityRate")}
-              {field("machineRate")}
-            </div>
+      <Card className="min-w-0 lg:col-start-1">
+        <CardHeader className="flex flex-wrap items-center justify-between gap-2">
+          <CardTitle>{m.job}</CardTitle>
+          <Button
+            type="button"
+            variant="outline"
+            className="min-h-11 sm:min-h-0"
+            onClick={() => setInput(formattedFields(lang, example))}
+          >
+            {m.example}
+          </Button>
+        </CardHeader>
+        <CardContent className="grid gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
+            {field("filamentUsed")}
+            {field("spoolPrice")}
+            {field("spoolWeight")}
+            {field("parts")}
           </div>
-        </details>
-      </div>
+          <Field className="gap-2">
+            <FieldLabel htmlFor={`${id}-currency`}>{m.currency}</FieldLabel>
+            <select
+              id={`${id}-currency`}
+              value={currency}
+              className="min-h-11 w-full rounded-lg border border-input bg-background px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 sm:max-w-xs"
+              onChange={(event) => setCurrency(event.currentTarget.value)}
+            >
+              <option value="">{m.noCurrency}</option>
+              {currencies.map((code) => (
+                <option key={code}>{code}</option>
+              ))}
+            </select>
+          </Field>
+        </CardContent>
+      </Card>
       <CostBreakdown
         estimate={estimate}
         parts={parts}
@@ -303,6 +244,35 @@ export default function Calculator({
         lang={lang}
         messages={m}
       />
+      <details className="group rounded-xl border bg-card lg:col-start-1">
+        <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 rounded-xl px-4 py-3 text-sm font-medium focus-visible:outline-2 focus-visible:outline-ring [&::-webkit-details-marker]:hidden">
+          <span>
+            {m.runningCosts}
+            {runningError && (
+              <span className="mt-1 block text-xs text-destructive group-open:hidden">
+                {m[runningError]} · {errors[runningError]}
+              </span>
+            )}
+          </span>
+          <ChevronDown
+            aria-hidden="true"
+            className="size-4 shrink-0 text-muted-foreground group-open:rotate-180"
+          />
+        </summary>
+        <div className="grid gap-4 border-t p-4">
+          <p className="text-sm text-muted-foreground">{m.runningHint}</p>
+          <fieldset className="grid min-w-0 grid-cols-2 gap-3">
+            <legend className="mb-2 text-sm font-medium">{m.printTime}</legend>
+            {field("hours")}
+            {field("minutes")}
+          </fieldset>
+          <div className="grid items-start gap-4 sm:grid-cols-2">
+            {field("averagePower")}
+            {field("electricityRate")}
+            {field("machineRate")}
+          </div>
+        </div>
+      </details>
     </div>
   )
 }

@@ -13,6 +13,7 @@ interface Props {
 }
 
 const { lang } = Astro.props
+const currencies = Intl.supportedValuesOf("currency")
 const meta = resolveLocale<ToolMeta>(
   import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
   lang
@@ -28,6 +29,6 @@ const Intro = resolveLocale<AstroComponentFactory>(
 ---
 
 <ToolPageShell title={meta.name} description={meta.description}>
-  <Client client:load messages={messages} lang={lang} />
+  <Client client:load messages={messages} lang={lang} currencies={currencies} />
   <ToolArticle><Intro /></ToolArticle>
 </ToolPageShell>

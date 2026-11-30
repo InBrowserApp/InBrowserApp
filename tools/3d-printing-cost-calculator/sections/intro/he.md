@@ -14,4 +14,4 @@
 
 בחרו **פתיחת דוגמה** להדפסה שצורכת <bdi dir="ltr">120 g</bdi> מסליל של <bdi dir="ltr">1,000 g</bdi> שעולה <bdi dir="ltr">25</bdi>. עלות הפילמנט היא <bdi dir="ltr">3.00</bdi>. בהספק ממוצע של <bdi dir="ltr">100 W</bdi>, הדפסה של ארבע שעות צורכת <bdi dir="ltr">0.4 kWh</bdi>. בתעריף של <bdi dir="ltr">0.25</bdi> לקוט״ש, עלות החשמל היא <bdi dir="ltr">0.10</bdi>. עלות שימוש במדפסת של <bdi dir="ltr">0.50</bdi> לשעה מוסיפה <bdi dir="ltr">2.00</bdi>. העלות הכוללת היא <bdi dir="ltr">5.10</bdi>, או <bdi dir="ltr">2.55</bdi> לחלק אם מדפיסים שני חלקים על המשטח.
 
-כדי לבדוק את ההדפסה לאחר החיתוך ואת מסלולי ההדפסה, פתחו את [מציג G-code](../gcode-viewer/).
+כדי לבדוק את ההדפסה לאחר החיתוך ואת מסלולי ההדפסה, פתחו את [מציג <bdi dir="ltr" class="whitespace-nowrap">G-code</bdi>](../gcode-viewer/).
