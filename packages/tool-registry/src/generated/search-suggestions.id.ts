@@ -394,6 +394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Pemformat Teks Bahasa Mandarin",
+    slug: "chinese-text-formatter",
+  },
+  {
+    category: "text",
     name: "Konverter Hanzi ke Pinyin",
     slug: "chinese-to-pinyin",
   },

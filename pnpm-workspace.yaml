@@ -326,6 +326,8 @@ catalog:
   lint-staged: ^17.6.1
   lucide-react: ^1.74.0
   marked: ^18.2.1
+  micromark: ^4.0.3
+  micromark-extension-gfm-task-list-item: ^2.1.0
   mermaid: 12.3.0
   mhtml-to-html: 2.2.1
   midi-file: 1.2.4

@@ -394,6 +394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Chinese Text Formatter",
+    slug: "chinese-text-formatter",
+  },
+  {
+    category: "text",
     name: "Chinese to Pinyin Converter",
     slug: "chinese-to-pinyin",
   },

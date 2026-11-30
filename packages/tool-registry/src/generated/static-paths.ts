@@ -7178,6 +7178,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chinese-text-formatter",
+    language: "ar",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "de",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "en",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "es",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "fr",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "he",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "hi",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "id",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "it",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "ja",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "ko",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "ms",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "nl",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "no",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "pl",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "pt",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "ru",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "sv",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "th",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "tr",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "vi",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "zh-CN",
+  },
+  {
+    slug: "chinese-text-formatter",
+    language: "zh-TW",
+  },
+  {
     slug: "chinese-to-pinyin",
     language: "ar",
   },

@@ -1,0 +1,12 @@
+{
+  "input": "Oorspronkelijke tekst",
+  "inputPlaceholder": "Plak hier Chinese tekst",
+  "example": "Voorbeeld proberen",
+  "output": "Opgemaakte tekst",
+  "outputPlaceholder": "Hier verschijnt de opgemaakte tekst",
+  "mixedSpacing": "Spaties tussen Chinese tekens en Latijnse letters of cijfers",
+  "punctuationSpacing": "Spaties rond Chinese leestekens opschonen",
+  "copy": "Opgemaakte tekst kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

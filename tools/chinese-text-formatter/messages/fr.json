@@ -1,0 +1,12 @@
+{
+  "input": "Texte d’origine",
+  "inputPlaceholder": "Collez votre texte chinois ici",
+  "example": "Essayer un exemple",
+  "output": "Texte mis en forme",
+  "outputPlaceholder": "Le texte mis en forme s’affichera ici",
+  "mixedSpacing": "Espacer les caractères chinois, les lettres latines et les chiffres",
+  "punctuationSpacing": "Ajuster les espaces autour de la ponctuation chinoise",
+  "copy": "Copier le texte mis en forme",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie"
+}

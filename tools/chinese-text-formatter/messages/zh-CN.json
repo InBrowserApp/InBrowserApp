@@ -1,0 +1,12 @@
+{
+  "input": "原文",
+  "inputPlaceholder": "在此粘贴中文文本",
+  "example": "试用示例",
+  "output": "排版结果",
+  "outputPlaceholder": "排版后的文本会显示在这里",
+  "mixedSpacing": "在汉字与拉丁字母或数字之间加空格",
+  "punctuationSpacing": "清理中文标点周围的空格",
+  "copy": "复制排版结果",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}

@@ -394,6 +394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "منسّق النصوص الصينية",
+    slug: "chinese-text-formatter",
+  },
+  {
+    category: "text",
     name: "محوّل الصينية إلى البينيين",
     slug: "chinese-to-pinyin",
   },

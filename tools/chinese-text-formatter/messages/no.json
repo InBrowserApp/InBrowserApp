@@ -1,0 +1,12 @@
+{
+  "input": "Originaltekst",
+  "inputPlaceholder": "Lim inn kinesisk tekst her",
+  "example": "Prøv et eksempel",
+  "output": "Formatert tekst",
+  "outputPlaceholder": "Den formaterte teksten vises her",
+  "mixedSpacing": "Mellomrom mellom kinesiske tegn og latinske bokstaver eller sifre",
+  "punctuationSpacing": "Rydd opp i mellomrom rundt kinesiske skilletegn",
+  "copy": "Kopier formatert tekst",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

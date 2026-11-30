@@ -1,0 +1,12 @@
+{
+  "input": "Originaltext",
+  "inputPlaceholder": "Klistra in kinesisk text här",
+  "example": "Prova ett exempel",
+  "output": "Formaterad text",
+  "outputPlaceholder": "Här visas den formaterade texten",
+  "mixedSpacing": "Mellanslag mellan kinesiska tecken och latinska bokstäver eller siffror",
+  "punctuationSpacing": "Rensa mellanslag runt kinesiska skiljetecken",
+  "copy": "Kopiera formaterad text",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

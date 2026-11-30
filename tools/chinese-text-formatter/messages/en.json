@@ -1,0 +1,12 @@
+{
+  "input": "Original text",
+  "inputPlaceholder": "Paste Chinese text here",
+  "example": "Try an example",
+  "output": "Formatted text",
+  "outputPlaceholder": "Formatted text appears here",
+  "mixedSpacing": "Space Chinese and Latin text or digits",
+  "punctuationSpacing": "Tidy spaces around Chinese punctuation",
+  "copy": "Copy formatted text",
+  "copied": "Copied",
+  "copyFailed": "Could not copy"
+}

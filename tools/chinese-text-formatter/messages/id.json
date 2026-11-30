@@ -1,0 +1,12 @@
+{
+  "input": "Teks asli",
+  "inputPlaceholder": "Tempel teks Mandarin di sini",
+  "example": "Coba contoh",
+  "output": "Teks terformat",
+  "outputPlaceholder": "Teks terformat akan muncul di sini",
+  "mixedSpacing": "Beri spasi antara aksara Han dan huruf Latin atau angka",
+  "punctuationSpacing": "Rapikan spasi di sekitar tanda baca Mandarin",
+  "copy": "Salin teks terformat",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}
