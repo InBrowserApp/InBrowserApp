@@ -31,4 +31,13 @@ describe("convertKana", () => {
       "ラーメン, コーヒー, コンピューター 🍜\n東京"
     )
   })
+
+  it("accepts macrons and leaves a separator hyphen after the syllabic n", () => {
+    expect(
+      convertKana("Tōkyō, kyo\u0304to, sūpā, kēki, oosaka", "hiragana")
+    ).toBe("とうきょう, きょうと, すうぱあ, けえき, おおさか")
+    expect(convertKana("rāmen, sūpā, kōhī, shin-Osaka", "katakana")).toBe(
+      "ラーメン, スーパー, コーヒー, シン-オサカ"
+    )
+  })
 })

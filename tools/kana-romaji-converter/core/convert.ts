@@ -1,10 +1,11 @@
 import { toHiragana, toKatakana, toRomaji } from "wanakana"
 
-export type Conversion = "romaji" | "hiragana" | "katakana"
+type Conversion = "romaji" | "hiragana" | "katakana"
 
 const kana =
   /[\p{Script=Hiragana}\p{Script=Katakana}\u3099\u309a\uff66-\uff9fー]+/gu
-const romaji = /[a-z](?:[a-z]|(?<=n)['’](?=[aeiouy])|-(?!-))*/gi
+const romaji =
+  /[a-zāīūēō](?:[a-zāīūēō]|(?<=[aeiou])(?:\u0304|-(?!-))|(?<=n)['’](?=[aeiouyāīūēō]))*/gi
 const options = {
   customKanaMapping: {
     tcha: "っちゃ",
@@ -21,7 +22,16 @@ export function convertKana(input: string, conversion: Conversion) {
   }
 
   const convert = conversion === "hiragana" ? toHiragana : toKatakana
-  return input.replace(romaji, (text) =>
-    convert(text.replaceAll("’", "'"), options)
-  )
+  return input.replace(romaji, (text) => {
+    const spelling = text
+      .toLowerCase()
+      .normalize("NFD")
+      .replaceAll("’", "'")
+      .replace(/([aeiou])\u0304/g, (_, vowel: string) => {
+        const ending =
+          conversion === "katakana" ? "-" : vowel === "o" ? "u" : vowel
+        return vowel + ending
+      })
+    return convert(spelling, options)
+  })
 }

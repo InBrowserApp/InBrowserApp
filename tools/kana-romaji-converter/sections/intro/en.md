@@ -11,3 +11,5 @@ ra-men → ラーメン
 ## Long vowels, doubled consonants, and kanji
 
 Type the vowel sequence as it is written in kana, such as ou or oo. A hyphen gives the long-vowel mark ー, as in ra-men → ラーメン. Use an apostrophe in shin'you → しんよう to keep ん separate from the next syllable. The converter keeps kanji and spaces as entered. For words written with kanji, enter the reading in kana first.
+
+A macron marks a long vowel, as in rāmen → ラーメン. In hiragana mode, ō gives おう and ē gives ええ. Type the vowel sequence directly when you know the spelling, for example oosaka → おおさか.

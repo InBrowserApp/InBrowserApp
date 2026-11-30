@@ -11,3 +11,5 @@ ra-men → ラーメン
 ## Uzun ünlüler, çift ünsüzler ve kanji
 
 Ünlüleri kana yazımındaki sırayla girin. Örneğin ou veya oo yazın. Kısa çizgi, ra-men → ラーメン örneğindeki gibi ー uzun ünlü işaretine dönüşür. ん karakterini sonraki heceden ayırmak için shin'you → しんよう örneğindeki gibi kesme işareti kullanın. Kanji karakterleri ve boşluklar olduğu gibi kalır. Kanjiyle yazılan sözcüklerin okunuşunu önce kanayla girin.
+
+Makron, ünlünün üzerindeki uzunluk çizgisidir. Örneğin rāmen → ラーメン. Hiragana modunda ō, おう olarak, ē ise ええ olarak yazılır. Kana yazımını biliyorsanız ünlüleri doğrudan sırasıyla girin. Örneğin oosaka → おおさか.

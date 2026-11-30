@@ -4,26 +4,29 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent } from "@workspace/ui/components/ui/card"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Eraser, FileText } from "@workspace/ui/icons"
-import { convertKana, type Conversion } from "./core/convert"
+import { convertKana } from "./core/convert"
 import type { Messages } from "./types"
 
-const directions = {
-  romaji: {
+const directions = [
+  {
+    value: "romaji",
     label: "toRomaji",
     output: "romajiOutput",
     example: "がっこうに いきます。\nコンピューターを つかいます。",
   },
-  hiragana: {
+  {
+    value: "hiragana",
     label: "toHiragana",
     output: "hiraganaOutput",
     example: "nihongo, matcha, shin'you",
   },
-  katakana: {
+  {
+    value: "katakana",
     label: "toKatakana",
     output: "katakanaOutput",
     example: "ra-men, ko-hi-, konpyu-ta-",
   },
-} as const
+] as const
 
 export default function KanaRomajiConverter({
   messages,
@@ -31,12 +34,14 @@ export default function KanaRomajiConverter({
   const id = useId()
   const inputRef = useRef<HTMLTextAreaElement>(null)
   const [input, setInput] = useState("")
-  const [conversion, setConversion] = useState<Conversion>("romaji")
+  const [direction, setDirection] = useState<(typeof directions)[number]>(
+    directions[0]
+  )
+  const conversion = direction.value
   const output = useMemo(
     () => convertKana(input, conversion),
     [input, conversion]
   )
-  const direction = directions[conversion]
   const kanaInput = conversion === "romaji"
 
   return (
@@ -47,18 +52,18 @@ export default function KanaRomajiConverter({
             {messages.direction}
           </legend>
           <div className="grid gap-1 rounded-lg border bg-muted/40 p-1 min-[380px]:grid-cols-3">
-            {Object.entries(directions).map(([value, option]) => (
+            {directions.map((option) => (
               <label
-                key={value}
-                className="grid min-h-10 min-w-0 cursor-pointer place-items-center rounded-md px-2 py-1.5 text-center text-xs font-medium break-words text-muted-foreground hover:bg-muted has-checked:bg-background has-checked:text-foreground has-checked:shadow-sm has-focus-visible:ring-2 has-focus-visible:ring-ring sm:px-3 sm:text-sm"
+                key={option.value}
+                className="grid min-h-10 min-w-0 cursor-pointer place-items-center rounded-md px-2 py-1.5 text-center text-xs font-medium wrap-break-word break-keep text-muted-foreground hover:bg-muted has-checked:bg-background has-checked:text-foreground has-checked:shadow-sm has-focus-visible:ring-2 has-focus-visible:ring-ring sm:px-3 sm:text-sm"
               >
                 <input
                   className="sr-only"
                   type="radio"
                   name={`${id}-conversion`}
-                  value={value}
-                  checked={conversion === value}
-                  onChange={() => setConversion(value as Conversion)}
+                  value={option.value}
+                  checked={conversion === option.value}
+                  onChange={() => setDirection(option)}
                 />
                 {messages[option.label]}
               </label>
