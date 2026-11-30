@@ -1,0 +1,4 @@
+{
+  "name": "DWG-Betrachter",
+  "description": "Öffne AutoCAD-Zeichnungen im DWG-Format im Browser. Verschiebe die Ansicht, zoome, schalte CAD-Layer um und speichere die aktuelle 2D-Ansicht als PNG. Deine Datei bleibt auf deinem Gerät."
+}

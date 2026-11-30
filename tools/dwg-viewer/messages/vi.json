@@ -1,0 +1,6 @@
+{
+  "open": "Mở tệp DWG",
+  "drop": "Thả bản vẽ DWG vào đây",
+  "invalid": "Không mở được bản vẽ DWG này. Hãy thử mở bản vẽ khác hoặc dùng phần mềm CAD để lưu một bản sao DWG mới rồi thử lại.",
+  "drawing": "Bản vẽ DWG"
+}

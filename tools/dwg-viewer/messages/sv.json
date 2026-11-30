@@ -1,0 +1,6 @@
+{
+  "open": "Öppna DWG-fil",
+  "drop": "Släpp en DWG-ritning här",
+  "invalid": "Det gick inte att öppna DWG-filen. Försök med en annan ritning eller spara en ny DWG-kopia i ditt CAD-program.",
+  "drawing": "DWG-ritning"
+}

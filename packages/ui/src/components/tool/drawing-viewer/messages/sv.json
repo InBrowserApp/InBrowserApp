@@ -1,0 +1,19 @@
+{
+  "example": "Prova ett exempel",
+  "privacy": "Din ritning stannar på den här enheten.",
+  "opening": "Öppnar ritningen…",
+  "empty": "Det gick inte att visa någon geometri från modellutrymmet.",
+  "webgl": "Det gick inte att starta ritningsvisaren. Prova en webbläsare där WebGL 2 är tillgängligt.",
+  "previous": "Föregående ritning",
+  "fit": "Visa hela ritningen",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut",
+  "layers": "Lager",
+  "controls": "Dra för att panorera · Rulla för att zooma",
+  "touchControls": "Dra för att panorera · Nyp för att zooma",
+  "keyboardControls": "Använd piltangenterna för att panorera och + eller − för att zooma.",
+  "focus": "Öppna helskärmsvyn",
+  "exitFocus": "Lämna helskärmsvyn",
+  "save": "Spara PNG",
+  "exportError": "Det gick inte att spara PNG-bilden. Försök igen."
+}

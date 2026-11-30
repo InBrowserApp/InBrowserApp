@@ -1,0 +1,6 @@
+{
+  "open": "打开 DWG 文件",
+  "drop": "将 DWG 图纸拖放到此处",
+  "invalid": "无法打开此 DWG 图纸。请试试其他图纸，或在 CAD 软件中另存一份 DWG 后再试。",
+  "drawing": "DWG 图纸"
+}

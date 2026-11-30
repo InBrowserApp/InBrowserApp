@@ -1,0 +1,6 @@
+{
+  "open": "開啟 DWG 檔案",
+  "drop": "將 DWG 圖面拖放到這裡",
+  "invalid": "無法開啟此 DWG 圖面。請試試其他圖面，或在 CAD 軟體中另存一份 DWG 後再試。",
+  "drawing": "DWG 圖面"
+}

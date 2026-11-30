@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Trình xem DWG",
+    slug: "dwg-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Trình chuyển đổi DXF sang SVG",
     slug: "dxf-to-svg-converter",
   },

@@ -1,0 +1,6 @@
+{
+  "open": "Open DWG file",
+  "drop": "Drop a DWG drawing here",
+  "invalid": "Could not open this DWG. Try opening another drawing or save a fresh DWG copy in your CAD app.",
+  "drawing": "DWG drawing"
+}

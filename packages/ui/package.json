@@ -31,7 +31,9 @@
     "world-atlas": "catalog:",
     "@workspace/model-mesh": "workspace:*",
     "three": "catalog:",
-    "@workspace/legacy-doc": "workspace:*"
+    "@workspace/legacy-doc": "workspace:*",
+    "@workspace/dxf-drawing": "workspace:*",
+    "dxf-viewer": "catalog:"
   },
   "peerDependencies": {
     "react": "catalog:",
@@ -63,6 +65,7 @@
     "./mesh-converter-messages": "./src/components/tool/mesh-converter/messages.ts",
     "./mesh-inspector-messages": "./src/components/tool/mesh-inspector/messages.ts",
     "./mesh-repair-messages": "./src/components/tool/mesh-repair/messages.ts",
-    "./gltf-converter-messages": "./src/components/tool/gltf-converter/messages.ts"
+    "./gltf-converter-messages": "./src/components/tool/gltf-converter/messages.ts",
+    "./drawing-viewer-messages": "./src/components/tool/drawing-viewer/messages.ts"
   }
 }

@@ -1,0 +1,6 @@
+{
+  "open": "DWG dosyası aç",
+  "drop": "DWG çizimini buraya bırakın",
+  "invalid": "DWG dosyası açılamadı. Başka bir çizim açmayı deneyin veya CAD programınızda yeni bir DWG kopyası kaydedin.",
+  "drawing": "DWG çizimi"
+}

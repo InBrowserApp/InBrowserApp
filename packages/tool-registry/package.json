@@ -128,6 +128,7 @@
     "@tool/docx-to-epub-converter": "workspace:*",
     "@tool/docx-to-markdown-converter": "workspace:*",
     "@tool/duration-calculator": "workspace:*",
+    "@tool/dwg-viewer": "workspace:*",
     "@tool/dxf-to-svg-converter": "workspace:*",
     "@tool/dxf-viewer": "workspace:*",
     "@tool/ebook-text-html-export": "workspace:*",

@@ -10,7 +10,6 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "dxf-viewer": "catalog:",
     "@workspace/dxf-drawing": "workspace:*"
   },
   "peerDependencies": {

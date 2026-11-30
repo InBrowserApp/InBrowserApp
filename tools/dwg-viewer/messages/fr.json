@@ -1,0 +1,6 @@
+{
+  "open": "Ouvrir un fichier DWG",
+  "drop": "Déposez un dessin DWG ici",
+  "invalid": "Impossible d’ouvrir ce fichier DWG. Essayez un autre dessin ou enregistrez une nouvelle copie au format DWG dans votre logiciel de CAO.",
+  "drawing": "Dessin DWG"
+}

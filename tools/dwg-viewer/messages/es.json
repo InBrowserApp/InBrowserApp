@@ -1,0 +1,6 @@
+{
+  "open": "Abrir archivo DWG",
+  "drop": "Suelta aquí un dibujo DWG",
+  "invalid": "No se pudo abrir el archivo DWG. Prueba con otro dibujo o guarda una nueva copia en formato DWG desde tu programa CAD.",
+  "drawing": "Dibujo DWG"
+}

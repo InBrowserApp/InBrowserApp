@@ -1,0 +1,10 @@
+{
+  "name": "@workspace/dwg-conversion",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/convert.ts",
+    "./example": "./src/example.ts"
+  }
+}
