@@ -9,7 +9,7 @@ import { Ruler } from "@workspace/ui/icons"
 import { useMeshWorker } from "@workspace/ui/lib/use-mesh-worker"
 import { PlotPanel } from "./plot-panel"
 import type { DrawingResult } from "@workspace/dxf-drawing/worker"
-import type { PaperSize } from "./plot"
+import type { PaperSize } from "@workspace/svg-pdf/svg"
 import type English from "./messages/en.json"
 
 export default function DxfToPdf({

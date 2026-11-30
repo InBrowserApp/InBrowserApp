@@ -2,9 +2,12 @@ import { jsPDF } from "jspdf"
 // The package's default entry is UMD, while its ESM build also works in Node tests.
 import { svg2pdf } from "svg2pdf.js/dist/svg2pdf.es.min.js"
 import { embeddedRaster, pageLayout } from "./svg"
-import type { PageSize, SvgArtwork } from "./svg"
+import type { PaperSize, SvgArtwork } from "./svg"
 
-export async function createPdf(artwork: SvgArtwork, size: PageSize) {
+export async function createPdf(
+  artwork: SvgArtwork,
+  size: PaperSize | "original"
+) {
   const layout = pageLayout(artwork, size)
   const pdf = new jsPDF({
     unit: "px",

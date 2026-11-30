@@ -10,7 +10,8 @@ import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { plotLayout, plotPdf } from "./plot"
-import type { PaperSize, PlotDrawing } from "./plot"
+import type { PaperSize } from "@workspace/svg-pdf/svg"
+import type { PlotDrawing } from "./plot"
 import type English from "./messages/en.json"
 
 export function PlotPanel({

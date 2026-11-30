@@ -1,9 +1,8 @@
 import { millimeters, pageLayout, prepareArtwork } from "@workspace/svg-pdf/svg"
-import type { PageSize } from "@workspace/svg-pdf/svg"
+import type { PaperSize } from "@workspace/svg-pdf/svg"
 import type { exportSvg } from "@workspace/dxf-drawing/vector"
 
 export type PlotDrawing = NonNullable<ReturnType<typeof exportSvg>>
-export type PaperSize = Exclude<PageSize, "original">
 
 export function plotLayout(drawing: PlotDrawing, size: PaperSize) {
   return pageLayout(
