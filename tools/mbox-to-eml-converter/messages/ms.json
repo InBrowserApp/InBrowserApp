@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih fail MBOX",
+  "changeFile": "Pilih fail lain",
+  "dropHint": "atau seret dan lepaskan fail peti mel di sini",
+  "privacy": "Peti mel kekal pada peranti anda.",
+  "sample": "Cuba fail contoh",
+  "indexing": "Membaca peti mel…",
+  "converting": "Mencipta ZIP…",
+  "cancel": "Batal",
+  "ready": "ZIP sudah sedia",
+  "messageCount": "Bilangan mesej dalam ZIP",
+  "download": "Muat turun ZIP",
+  "invalid": "Tiada mesej MBOX ditemui. Jika peti mel anda berada dalam ZIP, ekstrak kandungannya dahulu dan pilih fail MBOX di dalamnya.",
+  "failed": "ZIP tidak dapat dicipta. Cuba peti mel yang lebih kecil atau tutup tab lain dan cuba lagi."
+}

@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Velg MBOX-fil",
+  "changeFile": "Velg en annen fil",
+  "dropHint": "eller slipp filen her",
+  "privacy": "Postkassefilen blir på enheten din.",
+  "sample": "Prøv et eksempel",
+  "indexing": "Leser inn postkassen…",
+  "converting": "Lager ZIP-fil…",
+  "cancel": "Avbryt",
+  "ready": "ZIP-filen er klar",
+  "messageCount": "Meldinger i ZIP-filen",
+  "download": "Last ned ZIP",
+  "invalid": "Fant ingen MBOX-meldinger. Hvis postkassen ligger i en ZIP-fil, pakk ut arkivet først og velg MBOX-filen som ligger inni.",
+  "failed": "Kunne ikke lage ZIP-filen. Prøv med en mindre postkasse, eller lukk andre faner og prøv igjen."
+}

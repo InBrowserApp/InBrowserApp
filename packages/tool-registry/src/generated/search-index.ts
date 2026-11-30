@@ -32480,6 +32480,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mbox-to-eml-converter",
+    category: "document",
+    icon: "split",
+    tags: [
+      "mbox",
+      "eml",
+      "email",
+      "gmail",
+      "google takeout",
+      "thunderbird",
+      "apple mail",
+      "mailbox",
+      "split",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "محول MBOX إلى EML",
+        description:
+          "حوّل أرشيفات MBOX من Gmail ‏(Google Takeout) أو Thunderbird أو Apple Mail إلى ملفات EML منفصلة. نزّلها في ملف ZIP مع الاحتفاظ بالمرفقات.",
+      },
+      de: {
+        name: "MBOX in EML umwandeln",
+        description:
+          "Wandle MBOX-Archive aus Gmail (Google Takeout), Thunderbird oder Apple Mail in einzelne EML-Dateien um. Lade die E-Mails samt Anhängen als ZIP herunter.",
+      },
+      en: {
+        name: "MBOX to EML Converter",
+        description:
+          "Convert MBOX archives from Gmail (Google Takeout), Thunderbird or Apple Mail into individual EML files. Download them as a ZIP with attachments intact.",
+      },
+      es: {
+        name: "Convertidor de MBOX a EML",
+        description:
+          "Convierte archivos MBOX de Gmail (Google Takeout), Thunderbird o Apple Mail en archivos EML individuales. Descárgalos en un ZIP con sus adjuntos.",
+      },
+      fr: {
+        name: "Convertisseur MBOX en EML",
+        description:
+          "Convertissez les archives MBOX de Gmail (Google Takeout), Thunderbird ou Apple Mail en fichiers EML individuels. Téléchargez-les dans un ZIP en conservant les pièces jointes.",
+      },
+      he: {
+        name: "ממיר MBOX ל־EML",
+        description:
+          "המירו ארכיוני MBOX מ־Gmail (באמצעות Google Takeout),‏ Thunderbird או Apple Mail לקובצי EML נפרדים. הורידו אותם בקובץ ZIP יחד עם הקבצים המצורפים.",
+      },
+      hi: {
+        name: "MBOX से EML कन्वर्टर",
+        description:
+          "Gmail (Google Takeout), Thunderbird या Apple Mail के MBOX आर्काइव को अलग-अलग EML फ़ाइलों में बदलें। अटैचमेंट समेत सभी फ़ाइलें एक ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter MBOX ke EML",
+        description:
+          "Ubah arsip MBOX dari Gmail (Google Takeout), Thunderbird, atau Apple Mail menjadi file EML terpisah. Unduh semuanya sebagai ZIP, lengkap dengan lampiran.",
+      },
+      it: {
+        name: "Convertitore da MBOX a EML",
+        description:
+          "Converti gli archivi MBOX di Gmail (Google Takeout), Thunderbird o Apple Mail in singoli file EML. Scaricali in un archivio ZIP, con tutti gli allegati.",
+      },
+      ja: {
+        name: "MBOX から EML への変換ツール",
+        description:
+          "Gmail（Google Takeout）、Thunderbird、Apple Mail の MBOX ファイルを、メールごとに個別の EML ファイルへ変換します。添付ファイルを保持したまま ZIP でまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "MBOX를 EML로 변환",
+        description:
+          "Gmail(Google Takeout), Thunderbird 또는 Apple Mail에서 내보낸 MBOX를 개별 EML 파일로 변환하세요. 변환한 이메일은 첨부 파일을 유지한 채 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MBOX ke EML",
+        description:
+          "Tukar arkib MBOX daripada Gmail (Google Takeout), Thunderbird atau Apple Mail kepada fail EML berasingan. Muat turun semuanya dalam satu ZIP bersama lampiran asal.",
+      },
+      nl: {
+        name: "MBOX naar EML-converter",
+        description:
+          "Zet MBOX-archieven van Gmail (Google Takeout), Thunderbird of Apple Mail om in losse EML-bestanden. Download ze als ZIP-bestand met de bijlagen erbij.",
+      },
+      no: {
+        name: "Konverterer fra MBOX til EML",
+        description:
+          "Konverter MBOX-arkiver fra Gmail (Google Takeout), Thunderbird eller Apple Mail til separate EML-filer. Last ned meldingene samlet i en ZIP-fil med vedleggene i behold.",
+      },
+      pl: {
+        name: "Konwerter MBOX na EML",
+        description:
+          "Konwertuj archiwa MBOX z Gmaila (Google Takeout), Thunderbirda lub Apple Mail na osobne pliki EML. Pobierz je w jednym archiwum ZIP z zachowanymi załącznikami.",
+      },
+      pt: {
+        name: "Conversor de MBOX para EML",
+        description:
+          "Converta arquivos MBOX do Gmail (Google Takeout), Thunderbird ou Apple Mail em arquivos EML individuais. Baixe todas as mensagens em um ZIP com os anexos preservados.",
+      },
+      ru: {
+        name: "Конвертер MBOX в EML",
+        description:
+          "Преобразуйте архивы MBOX из Gmail (Google Takeout), Thunderbird или Apple Mail в отдельные файлы EML. Скачайте письма с вложениями одним ZIP-архивом.",
+      },
+      sv: {
+        name: "Konverterare från MBOX till EML",
+        description:
+          "Konvertera MBOX-arkiv från Gmail (Google Takeout), Thunderbird eller Apple Mail till separata EML-filer. Ladda ner alla meddelanden i en ZIP-fil med bilagorna kvar.",
+      },
+      th: {
+        name: "แปลง MBOX เป็น EML",
+        description:
+          "แปลงไฟล์ MBOX จาก Gmail (Google Takeout), Thunderbird หรือ Apple Mail เป็นไฟล์ EML แยกแต่ละข้อความ แล้วดาวน์โหลดเป็น ZIP พร้อมไฟล์แนบครบถ้วน",
+      },
+      tr: {
+        name: "MBOX’tan EML’ye Dönüştürücü",
+        description:
+          "Gmail (Google Takeout), Thunderbird veya Apple Mail’den aldığınız MBOX arşivlerini, ekleriyle birlikte ayrı EML dosyalarına dönüştürün ve ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển MBOX sang EML",
+        description:
+          "Tách tệp MBOX từ Gmail (Google Takeout), Thunderbird hoặc Apple Mail thành từng tệp EML. Giữ nguyên tệp đính kèm và tải tất cả dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "MBOX 转 EML 转换器",
+        description:
+          "将来自 Gmail（Google Takeout）、Thunderbird 或 Apple Mail 的 MBOX 邮件归档转换为独立的 EML 文件，保留附件并打包为 ZIP 下载。",
+      },
+      "zh-TW": {
+        name: "MBOX 轉 EML 轉換器",
+        description:
+          "將 Gmail（Google 匯出）、Thunderbird 或 Apple Mail 的 MBOX 郵件備份轉成個別 EML 檔案，保留附件並打包成 ZIP 下載。",
+      },
+    },
+  },
+  {
     slug: "mbox-viewer",
     category: "document",
     icon: "mails",

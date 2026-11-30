@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển MBOX sang EML",
+  "description": "Tách tệp MBOX từ Gmail (Google Takeout), Thunderbird hoặc Apple Mail thành từng tệp EML. Giữ nguyên tệp đính kèm và tải tất cả dưới dạng ZIP."
+}

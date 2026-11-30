@@ -1,0 +1,15 @@
+{
+  "chooseFile": "選擇 MBOX 檔案",
+  "changeFile": "選擇其他檔案",
+  "dropHint": "或將信箱檔案拖放至此",
+  "privacy": "信箱檔案會留在您的裝置上。",
+  "sample": "試用範例",
+  "indexing": "正在讀取信箱…",
+  "converting": "正在建立 ZIP…",
+  "cancel": "取消",
+  "ready": "ZIP 已就緒",
+  "messageCount": "ZIP 內的郵件數",
+  "download": "下載 ZIP",
+  "invalid": "找不到 MBOX 郵件。如果您下載的是 ZIP 檔，請先解壓縮，再選擇其中的 MBOX 檔案。",
+  "failed": "無法建立 ZIP。請換用較小的信箱檔案，或關閉其他分頁後再試一次。"
+}

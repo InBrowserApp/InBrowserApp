@@ -1,0 +1,4 @@
+{
+  "name": "MBOX naar EML-converter",
+  "description": "Zet MBOX-archieven van Gmail (Google Takeout), Thunderbird of Apple Mail om in losse EML-bestanden. Download ze als ZIP-bestand met de bijlagen erbij."
+}

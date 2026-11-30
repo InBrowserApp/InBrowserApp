@@ -23462,6 +23462,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mbox-to-eml-converter",
+    language: "ar",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "de",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "en",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "es",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "fr",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "he",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "hi",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "id",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "it",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "ja",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "ko",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "ms",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "nl",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "no",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "pl",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "pt",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "ru",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "sv",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "th",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "tr",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "vi",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mbox-to-eml-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "mbox-viewer",
     language: "ar",
   },

@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Scegli un file MBOX",
+  "changeFile": "Scegli un altro file",
+  "dropHint": "oppure trascina qui il file della casella di posta",
+  "privacy": "La casella di posta rimane sul tuo dispositivo.",
+  "sample": "Prova un esempio",
+  "indexing": "Lettura della casella di posta…",
+  "converting": "Creazione del file ZIP…",
+  "cancel": "Annulla",
+  "ready": "File ZIP pronto",
+  "messageCount": "Messaggi nel file ZIP",
+  "download": "Scarica ZIP",
+  "invalid": "Nessun messaggio MBOX trovato. Se hai ricevuto un file ZIP, estrailo e poi scegli il file MBOX al suo interno.",
+  "failed": "Impossibile creare il file ZIP. Prova con un file MBOX più piccolo, oppure chiudi le altre schede e riprova."
+}

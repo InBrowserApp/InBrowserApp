@@ -1,0 +1,4 @@
+{
+  "name": "MBOX in EML umwandeln",
+  "description": "Wandle MBOX-Archive aus Gmail (Google Takeout), Thunderbird oder Apple Mail in einzelne EML-Dateien um. Lade die E-Mails samt Anhängen als ZIP herunter."
+}

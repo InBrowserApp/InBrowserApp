@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { indexMbox, readMboxMessage } from "./mbox"
+import { indexMbox, readMboxEml, readMboxMessage } from "./mbox"
 
 describe("MBOX indexing and reading", () => {
   it("streams CRLF mailboxes and preserves encoded headers, body text, and attachments", async () => {
@@ -118,6 +118,28 @@ describe("MBOX indexing and reading", () => {
       from: entry!.from,
       subject: entry!.subject,
     })
+  })
+
+  it("removes MBOX padding without removing the EML header separator", async () => {
+    const separator = "From - Sat Jan  1 12:30:00 2022\r\n"
+    const messages = [
+      "Subject: First\r\n\r\nBody\r\n\r\n",
+      "Subject: Empty\r\n\r\n",
+      "Subject: Last\r\n\r\nEnd\r\n\r\n\r\n",
+    ]
+    const file = new Blob(messages.map((message) => separator + message))
+    const entries = await indexMbox(file)
+    const decoder = new TextDecoder()
+    const emls = await Promise.all(
+      entries.map(async (entry) =>
+        decoder.decode(await readMboxEml(file, entry))
+      )
+    )
+    expect(emls).toEqual([
+      "Subject: First\r\n\r\nBody\r\n",
+      "Subject: Empty\r\n\r\n",
+      "Subject: Last\r\n\r\nEnd\r\n\r\n",
+    ])
   })
 
   it("rejects input that does not contain an MBOX message", async () => {

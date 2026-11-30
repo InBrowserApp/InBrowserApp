@@ -1,0 +1,15 @@
+{
+  "chooseFile": "MBOX-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een postvakbestand hierheen",
+  "privacy": "Je postvak blijft op je apparaat.",
+  "sample": "Voorbeeld proberen",
+  "indexing": "Postvak lezen…",
+  "converting": "ZIP-bestand maken…",
+  "cancel": "Annuleren",
+  "ready": "ZIP-bestand klaar",
+  "messageCount": "Berichten in het ZIP-bestand",
+  "download": "ZIP downloaden",
+  "invalid": "Geen MBOX-berichten gevonden. Zit je postvak in een ZIP-bestand? Pak dat eerst uit en kies het MBOX-bestand dat erin zit.",
+  "failed": "Het ZIP-bestand kon niet worden gemaakt. Probeer een kleiner postvakbestand of sluit andere tabbladen en probeer het opnieuw."
+}

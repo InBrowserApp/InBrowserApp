@@ -1,0 +1,4 @@
+{
+  "name": "MBOX から EML への変換ツール",
+  "description": "Gmail（Google Takeout）、Thunderbird、Apple Mail の MBOX ファイルを、メールごとに個別の EML ファイルへ変換します。添付ファイルを保持したまま ZIP でまとめてダウンロードできます。"
+}
