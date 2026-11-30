@@ -89,6 +89,7 @@ export {
   List,
   ListTree,
   ListMusic,
+  Merge,
   Mic,
   Mouse,
   Music,

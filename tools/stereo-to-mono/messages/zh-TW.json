@@ -1,0 +1,18 @@
+{
+  "chooseFile": "選擇立體聲音訊",
+  "changeFile": "更換檔案",
+  "dropHint": "或將音訊檔案拖放到這裡",
+  "privacy": "音訊不會離開你的裝置。",
+  "reading": "正在讀取音訊…",
+  "rendering": "正在建立單聲道音訊…",
+  "ready": "單聲道音訊已就緒。",
+  "readError": "無法開啟此音訊檔案。請嘗試立體聲 WAV 或其他支援的格式。",
+  "channelError": "請選擇包含兩個聲道的立體聲錄音。",
+  "renderError": "無法建立單聲道檔案。請嘗試較短的錄音。",
+  "source": "要使用的聲道",
+  "mix": "混合左右聲道",
+  "left": "僅左聲道",
+  "right": "僅右聲道",
+  "preview": "單聲道音訊預覽",
+  "download": "下載單聲道 WAV"
+}

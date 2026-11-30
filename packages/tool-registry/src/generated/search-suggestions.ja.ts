@@ -2023,6 +2023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stereo-channel-splitter",
   },
   {
+    category: "audio",
+    name: "ステレオ・モノラル変換",
+    slug: "stereo-to-mono",
+  },
+  {
     category: "3d-cad",
     name: "STL メッシュ修復",
     slug: "stl-mesh-repair",

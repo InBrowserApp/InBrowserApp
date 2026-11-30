@@ -1,0 +1,4 @@
+{
+  "name": "Konverter stereolyd til mono",
+  "description": "Gjør stereolyd om til en WAV-fil med én kanal. Miks venstre og høyre kanal eller behold bare én. Lytt til og last ned resultatet i nettleseren."
+}

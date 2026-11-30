@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih file audio stereo",
+  "changeFile": "Ganti file",
+  "dropHint": "Atau seret dan lepas file audio di sini",
+  "privacy": "Audio Anda tetap berada di perangkat.",
+  "reading": "Membaca file audio…",
+  "rendering": "Membuat audio mono…",
+  "ready": "Audio mono siap digunakan.",
+  "readError": "File audio ini tidak dapat dibuka. Coba file WAV stereo atau format lain yang didukung.",
+  "channelError": "Pilih rekaman stereo dengan dua kanal.",
+  "renderError": "File mono gagal dibuat. Coba rekaman yang lebih pendek.",
+  "source": "Kanal yang digunakan",
+  "mix": "Campur kedua kanal",
+  "left": "Kanal kiri saja",
+  "right": "Kanal kanan saja",
+  "preview": "Pratinjau audio mono",
+  "download": "Unduh WAV mono"
+}

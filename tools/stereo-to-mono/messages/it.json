@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Scegli un file audio stereo",
+  "changeFile": "Cambia file",
+  "dropHint": "Oppure trascina qui un file audio",
+  "privacy": "L’audio resta sul tuo dispositivo.",
+  "reading": "Lettura del file audio…",
+  "rendering": "Creazione dell’audio mono…",
+  "ready": "L’audio mono è pronto.",
+  "readError": "Impossibile aprire questo file audio. Prova con un WAV stereo o con un altro formato supportato.",
+  "channelError": "Scegli una registrazione stereo a due canali.",
+  "renderError": "Impossibile creare il file mono. Prova con una registrazione più breve.",
+  "source": "Canali da usare",
+  "mix": "Mixa entrambi",
+  "left": "Solo sinistro",
+  "right": "Solo destro",
+  "preview": "Anteprima dell’audio mono",
+  "download": "Scarica il WAV mono"
+}

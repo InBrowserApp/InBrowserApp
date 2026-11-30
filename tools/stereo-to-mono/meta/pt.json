@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de áudio estéreo para mono",
+  "description": "Converta áudio estéreo num WAV mono. Misture os canais esquerdo e direito ou mantenha apenas um. Ouça e transfira o resultado no navegador."
+}

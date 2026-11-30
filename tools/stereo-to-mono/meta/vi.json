@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển âm thanh stereo sang mono",
+  "description": "Chuyển âm thanh stereo thành một tệp WAV mono. Trộn kênh trái và phải hoặc chỉ giữ một kênh, rồi nghe thử và tải xuống ngay trong trình duyệt."
+}

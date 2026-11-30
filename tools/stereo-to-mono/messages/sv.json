@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Välj stereofil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en ljudfil här",
+  "privacy": "Ljudfilen stannar på din enhet.",
+  "reading": "Läser in ljudet…",
+  "rendering": "Skapar monoljud…",
+  "ready": "Monoljudet är klart.",
+  "readError": "Det gick inte att öppna ljudfilen. Prova en WAV-fil i stereo eller ett annat format som webbläsaren stöder.",
+  "channelError": "Välj en stereoinspelning med två kanaler.",
+  "renderError": "Det gick inte att skapa monofilen. Prova en kortare inspelning.",
+  "source": "Kanalval",
+  "mix": "Mixa båda",
+  "left": "Bara vänster",
+  "right": "Bara höger",
+  "preview": "Spelare för monoljudet",
+  "download": "Ladda ner WAV i mono"
+}

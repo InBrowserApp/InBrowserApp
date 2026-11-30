@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter audio ze stereo na mono",
+  "description": "Przekonwertuj dźwięk stereo na jednokanałowy plik WAV. Zmiksuj lewy i prawy kanał albo zachowaj jeden z nich. Odsłuchaj i pobierz wynik w przeglądarce."
+}

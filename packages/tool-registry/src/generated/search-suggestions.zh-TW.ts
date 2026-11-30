@@ -2023,6 +2023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stereo-channel-splitter",
   },
   {
+    category: "audio",
+    name: "立體聲轉單聲道轉換器",
+    slug: "stereo-to-mono",
+  },
+  {
     category: "3d-cad",
     name: "STL 網格修復",
     slug: "stl-mesh-repair",

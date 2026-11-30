@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Stereo dosya seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya bir ses dosyasını buraya bırakın",
+  "privacy": "Ses dosyanız cihazınızda kalır.",
+  "reading": "Ses dosyası okunuyor…",
+  "rendering": "Mono ses hazırlanıyor…",
+  "ready": "Mono ses hazır.",
+  "readError": "Bu ses dosyası açılamadı. Stereo WAV veya desteklenen başka bir biçim deneyin.",
+  "channelError": "İki kanallı bir stereo kayıt seçin.",
+  "renderError": "Mono dosya oluşturulamadı. Daha kısa bir kayıt deneyin.",
+  "source": "Kullanılacak kanallar",
+  "mix": "İkisini birleştir",
+  "left": "Yalnızca sol",
+  "right": "Yalnızca sağ",
+  "preview": "Mono sesi önizle",
+  "download": "Mono WAV indir"
+}

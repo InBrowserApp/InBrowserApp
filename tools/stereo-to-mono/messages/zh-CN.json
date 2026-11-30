@@ -1,0 +1,18 @@
+{
+  "chooseFile": "选择立体声音频",
+  "changeFile": "更换文件",
+  "dropHint": "或将音频文件拖放到此处",
+  "privacy": "音频始终保留在您的设备上。",
+  "reading": "正在读取音频…",
+  "rendering": "正在生成单声道音频…",
+  "ready": "单声道音频已生成。",
+  "readError": "无法打开此音频文件。请尝试立体声 WAV 或其他受支持的格式。",
+  "channelError": "请选择包含两个声道的立体声录音。",
+  "renderError": "无法生成单声道文件。请尝试较短的录音。",
+  "source": "选择声道",
+  "mix": "混合两个声道",
+  "left": "仅左声道",
+  "right": "仅右声道",
+  "preview": "单声道音频预览",
+  "download": "下载单声道 WAV"
+}

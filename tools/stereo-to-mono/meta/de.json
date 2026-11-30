@@ -1,0 +1,4 @@
+{
+  "name": "Stereo in Mono umwandeln",
+  "description": "Wandle Stereo-Audio in eine Mono-WAV um. Mische den linken und rechten Kanal oder behalte einen davon. Höre das Ergebnis im Browser an und lade es herunter."
+}
