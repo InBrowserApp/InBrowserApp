@@ -12,4 +12,4 @@ O conversor mantém a duração dos quadros e a quantidade de reproduções dent
 
 ## Arquivos animados e extensões
 
-Uma imagem estática também pode ter extensão AVIF, PNG ou WebP. Escolha um arquivo com pelo menos dois quadros. O APNG exportado usa a extensão `.png`. A saída usa profundidade de cor padrão de 8 bits. O tamanho do arquivo depende da animação e do formato de saída.
+Uma imagem estática também pode ter extensão AVIF, PNG ou WebP. Escolha um arquivo com pelo menos dois quadros. O APNG exportado usa a extensão `.png`. A saída usa profundidade de cor padrão de 8 bits. As cores de gama ampla e as cores HDR podem mudar. O tamanho do arquivo depende da animação e do formato de saída.

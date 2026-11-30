@@ -12,4 +12,4 @@ The converter carries over animation timing and playback counts within each outp
 
 ## Animated files and file extensions
 
-An AVIF, PNG, or WebP extension can also belong to a still image. Choose a file with at least two frames. The exported APNG uses the `.png` extension. Output uses standard 8-bit color. File size depends on the animation and the output format.
+An AVIF, PNG, or WebP extension can also belong to a still image. Choose a file with at least two frames. The exported APNG uses the `.png` extension. Output uses standard 8-bit color. Wide-gamut and HDR colors may change. File size depends on the animation and the output format.

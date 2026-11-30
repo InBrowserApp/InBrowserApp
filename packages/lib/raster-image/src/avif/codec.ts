@@ -1,7 +1,7 @@
 import { WASI, File, OpenFile, ConsoleStdout } from "@bjorn3/browser_wasi_shim"
 import codecUrl from "./codec.wasm?url"
 
-type Codec = {
+export type Codec = {
   memory: WebAssembly.Memory
   malloc(size: number): number
   free(address: number): void

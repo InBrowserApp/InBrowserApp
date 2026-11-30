@@ -10,7 +10,8 @@ export const animationFormats = [
 export async function detectAnimationFormat(
   file: Blob
 ): Promise<AnimationFormat | undefined> {
-  const header = new Uint8Array(await file.slice(0, 32).arrayBuffer())
+  // The UI only sniffs the header. The worker validates the complete file.
+  const header = new Uint8Array(await file.slice(0, 4096).arrayBuffer())
   const fourcc = (offset: number) =>
     String.fromCharCode(...header.subarray(offset, offset + 4))
   const signature = String.fromCharCode(...header.subarray(0, 6))
@@ -27,10 +28,15 @@ export async function detectAnimationFormat(
   if (size < 16 || size > file.size || size % 4) return
   if (["avif", "avis"].includes(fourcc(8))) return "avif"
   // AVIF can also be declared as a compatible brand, after the minor version.
-  const brands = new Uint8Array(await file.slice(16, size).arrayBuffer())
-  for (let offset = 0; offset < brands.length; offset += 4) {
-    const brand = String.fromCharCode(...brands.subarray(offset, offset + 4))
+  for (
+    let offset = 16;
+    offset + 4 <= Math.min(size, header.length);
+    offset += 4
+  ) {
+    const brand = fourcc(offset)
     if (brand === "avif" || brand === "avis") return "avif"
   }
-  return undefined
+  return ["image/avif", "image/avif-sequence"].includes(file.type)
+    ? "avif"
+    : undefined
 }

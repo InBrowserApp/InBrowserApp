@@ -12,4 +12,4 @@ El convertidor conserva la duración de los fotogramas y el número de reproducc
 
 ## Archivos animados y extensiones
 
-Una imagen fija también puede tener una extensión AVIF, PNG o WebP. Elige un archivo con al menos dos fotogramas. Al exportar en APNG, el archivo lleva la extensión `.png`. La salida usa color estándar de 8 bits. El tamaño del archivo depende de la animación y del formato de salida.
+Una imagen fija también puede tener una extensión AVIF, PNG o WebP. Elige un archivo con al menos dos fotogramas. Al exportar en APNG, el archivo lleva la extensión `.png`. La salida usa color estándar de 8 bits. Los colores de gama amplia y los colores HDR pueden cambiar. El tamaño del archivo depende de la animación y del formato de salida.

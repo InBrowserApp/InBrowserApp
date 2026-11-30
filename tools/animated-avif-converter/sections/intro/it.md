@@ -12,4 +12,4 @@ Il convertitore mantiene la durata dei fotogrammi e il numero di riproduzioni ne
 
 ## File animati ed estensioni
 
-Le estensioni AVIF, PNG e WebP si usano anche per le immagini statiche. Scegli un file con almeno due fotogrammi. Il file esportato in formato APNG ha l’estensione `.png`. Il risultato usa una profondità di colore standard di 8 bit. La dimensione del file dipende dall’animazione e dal formato di output.
+Le estensioni AVIF, PNG e WebP si usano anche per le immagini statiche. Scegli un file con almeno due fotogrammi. Il file esportato in formato APNG ha l’estensione `.png`. Il risultato usa una profondità di colore standard di 8 bit. I colori ad ampia gamma cromatica e i colori HDR possono cambiare. La dimensione del file dipende dall’animazione e dal formato di output.

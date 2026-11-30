@@ -1,4 +1,5 @@
 {
   "outputFormat": "轉換為",
-  "invalidAnimation": "請選擇至少包含兩個影格的動態 AVIF、GIF、APNG 或 WebP 檔案。"
+  "invalidAnimation": "請選擇至少包含兩個影格的動態 AVIF、GIF、APNG 或 WebP 檔案。",
+  "codecLicenses": "編解碼器授權條款"
 }

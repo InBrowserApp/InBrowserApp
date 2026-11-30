@@ -113,6 +113,27 @@ test("detects the actual source and applies a linked output format", async () =>
     ])
 
     fireEvent.change(picker, { target: { value: "apng" } })
+    const input = container.querySelector('input[type="file"]')!
+    fireEvent.change(input, {
+      target: {
+        files: [
+          new File(
+            [Uint8Array.of(137, 80, 78, 71, 13, 10, 26, 10)],
+            "sequence.png"
+          ),
+        ],
+      },
+    })
+    const fallback = await screen.findByRole<HTMLSelectElement>("combobox", {
+      name: "Convert to",
+    })
+    expect(fallback.value).toBe("avif")
+    fireEvent.change(input, { target: { files: [file] } })
+    const restored = await screen.findByRole<HTMLSelectElement>("combobox", {
+      name: "Convert to",
+    })
+    expect(restored.value).toBe("apng")
+
     await act(async () => {
       fireEvent.click(screen.getByRole("button", { name: "Create APNG" }))
     })

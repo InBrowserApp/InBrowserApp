@@ -1,4 +1,5 @@
 {
   "outputFormat": "Tukar kepada",
-  "invalidAnimation": "Pilih fail animasi dalam format AVIF, GIF, APNG atau WebP yang mempunyai sekurang-kurangnya dua bingkai."
+  "invalidAnimation": "Pilih fail animasi dalam format AVIF, GIF, APNG atau WebP yang mempunyai sekurang-kurangnya dua bingkai.",
+  "codecLicenses": "Lesen kodek"
 }

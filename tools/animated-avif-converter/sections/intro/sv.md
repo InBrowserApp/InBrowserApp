@@ -12,4 +12,4 @@ Konverteraren bevarar bildrutornas visningstid och antalet uppspelningar inom ut
 
 ## Animerade filer och filändelser
 
-Filändelserna för AVIF, PNG och WebP används även för stillbilder. Välj en fil med minst två bildrutor. En exporterad APNG-fil får ändelsen `.png`. Utdatafilen använder standardfärg med 8 bitar. Filstorleken beror på animationen och utdataformatet.
+Filändelserna för AVIF, PNG och WebP används även för stillbilder. Välj en fil med minst två bildrutor. En exporterad APNG-fil får ändelsen `.png`. Utdatafilen använder standardfärg med 8 bitar. Färger i bilder med brett färgomfång eller HDR kan förändras. Filstorleken beror på animationen och utdataformatet.

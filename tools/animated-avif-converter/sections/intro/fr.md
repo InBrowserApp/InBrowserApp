@@ -12,4 +12,4 @@ Le convertisseur conserve la durée d’affichage des images et le nombre de lec
 
 ## Fichiers animés et extensions
 
-Une image fixe peut également porter une extension AVIF, PNG ou WebP. Choisissez un fichier qui contient au moins deux images. L’animation exportée en APNG porte l’extension `.png`. Le résultat utilise une profondeur de couleur standard de 8 bits. Le poids du fichier dépend de l’animation et du format de sortie.
+Une image fixe peut également porter une extension AVIF, PNG ou WebP. Choisissez un fichier qui contient au moins deux images. L’animation exportée en APNG porte l’extension `.png`. Le résultat utilise une profondeur de couleur standard de 8 bits. Les couleurs des espaces colorimétriques étendus et les couleurs HDR peuvent changer. Le poids du fichier dépend de l’animation et du format de sortie.

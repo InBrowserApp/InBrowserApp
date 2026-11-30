@@ -4,7 +4,7 @@ import type { DecodedAnimation } from "./types"
 export function readGif(buffer: ArrayBuffer): DecodedAnimation {
   const gif = parseGIF(buffer)
   const { signature, version } = gif.header
-  const { width, height, backgroundColorIndex } = gif.lsd
+  const { width, height } = gif.lsd
   const frames = gif.frames.filter((frame) => "image" in frame)
   if (
     signature !== "GIF" ||
@@ -30,19 +30,12 @@ export function readGif(buffer: ArrayBuffer): DecodedAnimation {
   const repeats = blocks ? blocks[1]! + blocks[2]! * 256 : undefined
   const plays = repeats === 0 ? 0 : (repeats ?? 0) + 1
 
-  const color = gif.gct?.[backgroundColorIndex]
-  const background =
-    color && !frames.some((frame) => frame.gce?.extras.transparentColorGiven)
-      ? `rgb(${color.join(",")})`
-      : undefined
-
   return {
     width,
     height,
     plays,
     count: frames.length,
     orientation: 1,
-    background,
     frames: {
       *[Symbol.iterator]() {
         for (const source of frames) {

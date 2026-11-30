@@ -12,4 +12,4 @@ Dönüştürücü, kare sürelerini ve oynatma sayılarını seçilen çıkış 
 
 ## Animasyon dosyaları ve dosya uzantıları
 
-AVIF, PNG ve WebP uzantıları durağan görsellerde de kullanılabilir. En az iki kare içeren bir dosya seçin. APNG çıktısı `.png` uzantısıyla kaydedilir. Çıktılar standart 8 bit renk kullanır. Dosya boyutu animasyona ve çıkış biçimine göre değişir.
+AVIF, PNG ve WebP uzantıları durağan görsellerde de kullanılabilir. En az iki kare içeren bir dosya seçin. APNG çıktısı `.png` uzantısıyla kaydedilir. Çıktılar standart 8 bit renk kullanır. Geniş renk gamına sahip veya HDR görüntülerde renkler değişebilir. Dosya boyutu animasyona ve çıkış biçimine göre değişir.

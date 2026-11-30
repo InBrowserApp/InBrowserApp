@@ -1,4 +1,5 @@
 {
   "outputFormat": "פורמט היעד",
-  "invalidAnimation": "יש לבחור קובץ AVIF, GIF, APNG או WebP מונפש עם שני פריימים לפחות."
+  "invalidAnimation": "יש לבחור קובץ AVIF, GIF, APNG או WebP מונפש עם שני פריימים לפחות.",
+  "codecLicenses": "רישיונות רכיבי הקידוד"
 }

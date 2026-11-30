@@ -15,8 +15,6 @@ Use an absolute path to the SDK directory.
 bash packages/lib/raster-image/avif-wasm/build.sh /path/to/wasi-sdk-34.0
 ```
 
-The [libavif license](licenses/libavif-LICENSE), [libaom license](licenses/libaom-LICENSE),
-and [libaom patent license](licenses/PATENTS) are included here. The linked
-WASI libc and LLVM compiler runtime use their respective
-[WASI libc license](licenses/wasi-libc-LICENSE)
-and [LLVM license](licenses/compiler-rt-LICENSE).
+The [distributed notices](../../../../apps/web/public/animated-avif-licenses.txt)
+include libavif, libaom, the libaom patent license, WASI libc, and the LLVM
+compiler runtime.

@@ -29,6 +29,7 @@ function gifEncoder(width: number, height: number, plays: number) {
   const maxDelay = 655350
   return {
     addFrame(context: OffscreenCanvasRenderingContext2D, duration: number) {
+      if (duration > 0x7fff_ffff) throw new Error("failed")
       const pixels = context.getImageData(0, 0, width, height).data
       let delay = Math.max(20, Math.round(duration / 10) * 10)
       // GIF fields store unsigned 16-bit centiseconds.
@@ -157,7 +158,7 @@ export async function encodeAnimation(
   requireAnimation = false
 ): Promise<ConversionResult> {
   const input = await readAnimation(await file.arrayBuffer(), format)
-  const { width, height, plays, frames, count, background, orientation } = input
+  const { width, height, plays, frames, count, orientation } = input
   const limit = limits[target]
   let encoder: Encoder | undefined
   try {
@@ -171,10 +172,6 @@ export async function encodeAnimation(
     }
     const canvas = new OffscreenCanvas(width, height)
     const context = canvasContext(canvas)
-    if (background) {
-      context.fillStyle = background
-      context.fillRect(0, 0, width, height)
-    }
     const outputWidth = orientation >= 5 ? height : width
     const outputHeight = orientation >= 5 ? width : height
     const output =
@@ -213,7 +210,6 @@ export async function encodeAnimation(
       if (previous) context.putImageData(previous, x, y)
       if (frame.dispose === "background") {
         context.clearRect(...bounds)
-        if (background) context.fillRect(...bounds)
       }
     }
 

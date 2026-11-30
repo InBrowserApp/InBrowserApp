@@ -12,4 +12,4 @@ Penukar ini mengekalkan tempoh setiap bingkai dan bilangan kali animasi dimainka
 
 ## Fail animasi dan sambungan fail
 
-Sambungan AVIF, PNG atau WebP turut digunakan untuk imej statik. Pilih fail yang mempunyai sekurang-kurangnya dua bingkai. Fail APNG yang dieksport menggunakan sambungan `.png`. Hasil menggunakan warna 8 bit standard. Saiz fail bergantung pada animasi dan format hasil.
+Sambungan AVIF, PNG atau WebP turut digunakan untuk imej statik. Pilih fail yang mempunyai sekurang-kurangnya dua bingkai. Fail APNG yang dieksport menggunakan sambungan `.png`. Hasil menggunakan warna 8 bit standard. Warna dalam gamut luas dan warna HDR mungkin berubah. Saiz fail bergantung pada animasi dan format hasil.

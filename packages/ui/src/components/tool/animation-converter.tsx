@@ -43,7 +43,8 @@ export function AnimationConverter(props: ConverterProps) {
   const { language } = props
   const [file, setFile] = useState<File>()
   const [detected, setDetected] = useState<AnimationFormat>()
-  const [selectedTarget, setSelectedTarget] = useState<OutputFormat>("avif")
+  const [preferredTarget, setPreferredTarget] = useState<OutputFormat>()
+  const [linkedTarget, setLinkedTarget] = useState<OutputFormat>()
   const [reply, setReply] = useState<ConversionReply>()
   const [busy, setBusy] = useState(false)
   const [dragOver, setDragOver] = useState(false)
@@ -52,10 +53,16 @@ export function AnimationConverter(props: ConverterProps) {
   const cancelButton = useRef<HTMLButtonElement>(null)
   const active = useRef<AbortController | null>(null)
   const selection = useRef(0)
-  const targetEdited = useRef(false)
   const { accept, extensions } = inputs[props.format]
   const format = props.format === "auto" ? detected : props.format
-  const target = props.format === "auto" ? selectedTarget : props.target
+  const requestedTarget = preferredTarget ?? linkedTarget
+  const fallbackTarget = format === "avif" ? "webp" : "avif"
+  const target =
+    props.format !== "auto"
+      ? props.target
+      : requestedTarget && requestedTarget !== format
+        ? requestedTarget
+        : fallbackTarget
   const m = props.format === "auto" ? props.targets[target] : props.messages
 
   useEffect(() => () => active.current?.abort(), [])
@@ -93,14 +100,7 @@ export function AnimationConverter(props: ConverterProps) {
       return
     }
     const preset = new URLSearchParams(window.location.search).get("to")
-    const linkedTarget = animationFormats.find(
-      (choice) => choice === preset && choice !== source
-    )
-    setSelectedTarget((current) => {
-      if (!targetEdited.current && linkedTarget) return linkedTarget
-      if (targetEdited.current && current !== source) return current
-      return source === "avif" ? "webp" : "avif"
-    })
+    setLinkedTarget(animationFormats.find((choice) => choice === preset))
     setDetected(source)
   }
 
@@ -196,8 +196,7 @@ export function AnimationConverter(props: ConverterProps) {
                 value={target}
                 onChange={(event) => {
                   stopConversion()
-                  targetEdited.current = true
-                  setSelectedTarget(event.currentTarget.value as OutputFormat)
+                  setPreferredTarget(event.currentTarget.value as OutputFormat)
                   setReply(undefined)
                 }}
               >

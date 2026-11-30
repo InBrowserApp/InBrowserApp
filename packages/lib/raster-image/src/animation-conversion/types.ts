@@ -26,7 +26,6 @@ export type Animation = {
 export type DecodedAnimation = Omit<Animation, "frames"> & {
   count: number
   frames: Iterable<Frame<Blob | ImageData>>
-  background?: string
   close?: () => void
 }
 

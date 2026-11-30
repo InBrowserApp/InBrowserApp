@@ -1,4 +1,5 @@
 {
   "outputFormat": "Umwandeln in",
-  "invalidAnimation": "Wähle eine animierte AVIF-, GIF-, APNG- oder WebP-Datei mit mindestens zwei Einzelbildern."
+  "invalidAnimation": "Wähle eine animierte AVIF-, GIF-, APNG- oder WebP-Datei mit mindestens zwei Einzelbildern.",
+  "codecLicenses": "Codec-Lizenzen"
 }

@@ -1,4 +1,5 @@
 {
   "outputFormat": "Konversi ke",
-  "invalidAnimation": "Pilih file animasi dalam format AVIF, GIF, APNG, atau WebP dengan setidaknya dua frame."
+  "invalidAnimation": "Pilih file animasi dalam format AVIF, GIF, APNG, atau WebP dengan setidaknya dua frame.",
+  "codecLicenses": "Lisensi kodek"
 }

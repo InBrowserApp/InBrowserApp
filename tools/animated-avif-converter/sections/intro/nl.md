@@ -12,4 +12,4 @@ De converter neemt de weergaveduur van de frames en het aantal afspeelbeurten ov
 
 ## Geanimeerde bestanden en bestandsextensies
 
-De extensie AVIF, PNG of WebP kan ook bij een stilstaande afbeelding horen. Kies een bestand met minstens twee frames. Het geëxporteerde APNG-bestand heeft de extensie `.png`. De uitvoer gebruikt standaard 8-bits kleur. De bestandsgrootte hangt af van de animatie en het gekozen formaat.
+De extensie AVIF, PNG of WebP kan ook bij een stilstaande afbeelding horen. Kies een bestand met minstens twee frames. Het geëxporteerde APNG-bestand heeft de extensie `.png`. De uitvoer gebruikt standaard 8-bits kleur. Kleuren in beelden met een breed kleurengamma of HDR kunnen veranderen. De bestandsgrootte hangt af van de animatie en het gekozen formaat.

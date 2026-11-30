@@ -12,4 +12,4 @@ Konwerter zachowuje czas wyświetlania klatek i liczbę odtworzeń w granicach d
 
 ## Pliki animowane i ich rozszerzenia
 
-Rozszerzenia AVIF, PNG i WebP mogą też oznaczać obraz statyczny. Wybierz plik z co najmniej dwiema klatkami. Wyeksportowany plik APNG ma rozszerzenie `.png`. Plik wyjściowy używa standardowej 8-bitowej głębi koloru. Rozmiar pliku zależy od animacji i wybranego formatu wyjściowego.
+Rozszerzenia AVIF, PNG i WebP mogą też oznaczać obraz statyczny. Wybierz plik z co najmniej dwiema klatkami. Wyeksportowany plik APNG ma rozszerzenie `.png`. Plik wyjściowy używa standardowej 8-bitowej głębi koloru. W obrazach z szeroką gamą barw lub w HDR kolory mogą się zmienić. Rozmiar pliku zależy od animacji i wybranego formatu wyjściowego.

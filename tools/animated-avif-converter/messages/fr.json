@@ -1,4 +1,5 @@
 {
   "outputFormat": "Convertir en",
-  "invalidAnimation": "Choisissez un fichier AVIF, GIF, APNG ou WebP animé contenant au moins deux images."
+  "invalidAnimation": "Choisissez un fichier AVIF, GIF, APNG ou WebP animé contenant au moins deux images.",
+  "codecLicenses": "Licences des codecs"
 }

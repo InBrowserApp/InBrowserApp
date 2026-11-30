@@ -12,4 +12,4 @@ Công cụ giữ thời lượng khung hình và số lượt phát trong phạm
 
 ## Tệp ảnh động và phần mở rộng
 
-Phần mở rộng AVIF, PNG hoặc WebP cũng có thể dùng cho ảnh tĩnh. Hãy chọn tệp có ít nhất hai khung hình. Tệp APNG xuất ra dùng đuôi `.png`. Ảnh xuất ra dùng màu 8 bit tiêu chuẩn. Dung lượng tệp phụ thuộc vào ảnh động và định dạng đầu ra.
+Phần mở rộng AVIF, PNG hoặc WebP cũng có thể dùng cho ảnh tĩnh. Hãy chọn tệp có ít nhất hai khung hình. Tệp APNG xuất ra dùng đuôi `.png`. Ảnh xuất ra dùng màu 8 bit tiêu chuẩn. Màu sắc của ảnh có dải màu rộng hoặc HDR có thể thay đổi. Dung lượng tệp phụ thuộc vào ảnh động và định dạng đầu ra.

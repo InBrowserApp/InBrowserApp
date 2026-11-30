@@ -12,4 +12,4 @@ Die Umwandlung übernimmt die Anzeigedauer der Einzelbilder und die Anzahl der D
 
 ## Animationen und Dateiendungen
 
-Auch Standbilder können die Endung AVIF, PNG oder WebP haben. Wähle eine Datei mit mindestens zwei Einzelbildern. Eine exportierte APNG-Datei hat die Endung `.png`. Die Ausgabe verwendet 8-Bit-Farbtiefe. Die Dateigröße hängt von der Animation und dem Ausgabeformat ab.
+Auch Standbilder können die Endung AVIF, PNG oder WebP haben. Wähle eine Datei mit mindestens zwei Einzelbildern. Eine exportierte APNG-Datei hat die Endung `.png`. Die Ausgabe verwendet 8-Bit-Farbtiefe. Farben aus erweiterten Farbräumen und HDR-Farben können sich ändern. Die Dateigröße hängt von der Animation und dem Ausgabeformat ab.

@@ -12,4 +12,4 @@ Konverter mempertahankan durasi tiap frame dan jumlah putaran sesuai presisi dan
 
 ## File animasi dan ekstensi file
 
-Ekstensi AVIF, PNG, atau WebP juga digunakan untuk gambar statis. Pilih file dengan setidaknya dua frame. File APNG hasil konversi memakai ekstensi `.png`. Hasil menggunakan warna 8 bit standar. Ukuran file bergantung pada animasi dan format hasil.
+Ekstensi AVIF, PNG, atau WebP juga digunakan untuk gambar statis. Pilih file dengan setidaknya dua frame. File APNG hasil konversi memakai ekstensi `.png`. Hasil menggunakan warna 8 bit standar. Warna dalam gamut lebar dan warna HDR dapat berubah. Ukuran file bergantung pada animasi dan format hasil.
