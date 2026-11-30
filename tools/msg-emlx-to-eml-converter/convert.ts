@@ -1,4 +1,4 @@
-import { Buffer } from "buffer"
+import { Base64 } from "js-base64"
 import { readCompleteEmlx } from "@workspace/email/mime"
 import { readMsg } from "@workspace/email/msg"
 import { createMimeMessage } from "mimetext/browser"
@@ -10,7 +10,7 @@ function encodedWords(value: string) {
   // Eleven code points fit in an RFC 2047 encoded word even at four bytes each.
   for (let offset = 0; offset < characters.length; offset += 11) {
     const text = characters.slice(offset, offset + 11).join("")
-    words.push(`=?UTF-8?B?${Buffer.from(text).toString("base64")}?=`)
+    words.push(`=?UTF-8?B?${Base64.encode(text)}?=`)
   }
   return words.join("\r\n ")
 }
@@ -27,8 +27,7 @@ function mailboxes(values: Address[]) {
 
 function wrappedBase64(bytes: Uint8Array) {
   return (
-    Buffer.from(bytes)
-      .toString("base64")
+    Base64.fromUint8Array(bytes)
       .match(/.{1,76}/g)
       ?.join("\r\n") ?? ""
   )

@@ -956,6 +956,9 @@ catalogs:
     jpeg-lossless-decoder-js:
       specifier: ^2.1.2
       version: 2.1.2
+    js-base64:
+      specifier: 3.9.8
+      version: 3.9.8
     js-yaml:
       specifier: ^5.5.0
       version: 5.5.0
@@ -11980,9 +11983,9 @@ importers:
       astro:
         specifier: 'catalog:'
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
-      buffer:
+      js-base64:
         specifier: 'catalog:'
-        version: 6.0.3
+        version: 3.9.8
       mimetext:
         specifier: 'catalog:'
         version: 3.0.28

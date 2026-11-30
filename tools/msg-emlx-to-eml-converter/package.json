@@ -13,7 +13,7 @@
     "@workspace/ui": "workspace:*",
     "mimetext": "catalog:",
     "postal-mime": "catalog:",
-    "buffer": "catalog:"
+    "js-base64": "catalog:"
   },
   "peerDependencies": {
     "astro": "catalog:",
