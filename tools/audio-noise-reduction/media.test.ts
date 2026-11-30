@@ -21,7 +21,7 @@ beforeEach(() => {
 
 it("uses the actual sample rate for filtering and releases the worker", async () => {
   fake.ffmpeg.readFile
-    .mockResolvedValueOnce('{"streams":[{"sample_rate":"48000"}]}')
+    .mockResolvedValueOnce("48000\n")
     .mockResolvedValueOnce(Uint8Array.of(1, 2, 3))
   const result = await reduceNoise(file, "medium", signal)
   expect(result.type).toBe("audio/wav")
@@ -41,10 +41,10 @@ it("uses the actual sample rate for filtering and releases the worker", async ()
 })
 
 it.each([
-  ["{}", "Missing audio sample rate"],
-  ['{"streams":[{}]}', "Missing audio sample rate"],
-  ['{"streams":[{"sample_rate":"0"}]}', "Missing audio sample rate"],
-  ['{"streams":[{"sample_rate":"48000"}]}', "Audio filtering failed"],
+  ["", "Missing audio sample rate"],
+  ["unknown", "Missing audio sample rate"],
+  ["0", "Missing audio sample rate"],
+  ["48000", "Audio filtering failed"],
 ])("releases the worker if the probe or filter fails", async (probe, error) => {
   fake.ffmpeg.readFile.mockResolvedValueOnce(probe)
   fake.ffmpeg.exec.mockResolvedValueOnce(1)

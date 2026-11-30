@@ -35,6 +35,7 @@ it("defaults to medium, exports a cleaned WAV, and keeps the preview position wh
   ).toBe(true)
   fireEvent.click(screen.getByRole("button", { name: messages.reduce }))
   const download = await screen.findByRole("link", { name: messages.download })
+  expect(screen.queryByRole("button", { name: messages.reduce })).toBeNull()
   expect(download.getAttribute("download")).toBe(
     "interview.v2-noise-reduced.wav"
   )

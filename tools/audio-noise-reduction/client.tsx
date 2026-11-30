@@ -37,17 +37,12 @@ export default function AudioNoiseReduction({
     const current = new AbortController()
     active.current = current
     setSelection({ ...source, result: "processing" })
-    try {
-      const { reduceNoise } = await import("./media")
-      const output = await reduceNoise(
-        source.file,
-        source.strength,
-        current.signal
+    const result = await import("./media")
+      .then(({ reduceNoise }) =>
+        reduceNoise(source.file, source.strength, current.signal)
       )
-      if (!current.signal.aborted) setSelection({ ...source, result: output })
-    } catch {
-      if (!current.signal.aborted) setSelection({ ...source, result: "error" })
-    }
+      .catch(() => "error" as const)
+    if (!current.signal.aborted) setSelection({ ...source, result })
   }
 
   const busy = selection?.result === "processing"
@@ -68,7 +63,7 @@ export default function AudioNoiseReduction({
           <ToolPanelCardContent className="gap-4">
             <fieldset disabled={busy} className="min-w-0">
               <legend className="mb-2 text-sm font-medium">{m.strength}</legend>
-              <div className="grid gap-2 sm:grid-cols-3">
+              <div className="grid gap-2 min-[360px]:grid-cols-3">
                 {strengths.map((strength) => (
                   <label
                     key={strength}
@@ -92,36 +87,38 @@ export default function AudioNoiseReduction({
                 ))}
               </div>
             </fieldset>
-            <div className="flex flex-wrap items-center gap-2 border-t pt-4">
-              <Button
-                type="button"
-                className="min-h-11 w-full sm:w-auto"
-                disabled={busy}
-                onClick={() => void process(selection)}
-              >
-                {busy && (
-                  <LoaderCircle
-                    data-icon="inline-start"
-                    className="motion-safe:animate-spin"
-                    aria-hidden="true"
-                  />
-                )}
-                {busy ? m.processing : m.reduce}
-              </Button>
-              {busy && (
+            {!output && (
+              <div className="flex flex-wrap items-center gap-2 border-t pt-4">
                 <Button
                   type="button"
-                  variant="outline"
                   className="min-h-11 w-full sm:w-auto"
-                  onClick={() => {
-                    active.current?.abort()
-                    setSelection({ ...selection, result: undefined })
-                  }}
+                  disabled={busy}
+                  onClick={() => void process(selection)}
                 >
-                  {m.cancel}
+                  {busy && (
+                    <LoaderCircle
+                      data-icon="inline-start"
+                      className="motion-safe:animate-spin"
+                      aria-hidden="true"
+                    />
+                  )}
+                  {busy ? m.processing : m.reduce}
                 </Button>
-              )}
-            </div>
+                {busy && (
+                  <Button
+                    type="button"
+                    variant="outline"
+                    className="min-h-11 w-full sm:w-auto"
+                    onClick={() => {
+                      active.current?.abort()
+                      setSelection({ ...selection, result: undefined })
+                    }}
+                  >
+                    {m.cancel}
+                  </Button>
+                )}
+              </div>
+            )}
             {selection.result === "error" && (
               <Alert variant="destructive">
                 <TriangleAlert aria-hidden="true" />

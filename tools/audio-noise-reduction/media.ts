@@ -10,7 +10,7 @@ export async function reduceNoise(
 ) {
   const { ffmpeg, input, close } = await openLocalMedia(file, signal)
   try {
-    const probe = "audio.json"
+    const probe = "sample-rate.txt"
     await ffmpeg.ffprobe([
       "-v",
       "error",
@@ -19,17 +19,12 @@ export async function reduceNoise(
       "-show_entries",
       "stream=sample_rate",
       "-of",
-      "json",
+      "default=noprint_wrappers=1:nokey=1",
       input,
       "-o",
       probe,
     ])
-    const details = JSON.parse(
-      (await ffmpeg.readFile(probe, "utf8")) as string
-    ) as {
-      streams?: Array<{ sample_rate?: string }>
-    }
-    const sampleRate = Number(details.streams?.[0]?.sample_rate)
+    const sampleRate = Number(await ffmpeg.readFile(probe, "utf8"))
     if (!Number.isInteger(sampleRate) || sampleRate < 80)
       throw new Error("Missing audio sample rate")
 
