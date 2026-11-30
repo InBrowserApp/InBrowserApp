@@ -1,4 +1,4 @@
 {
   "name": "Creatore di ZIP",
-  "description": "Crea uno ZIP da file e cartelle direttamente nel browser. Trascina le cartelle, mantieni la loro struttura, scegli la compressione e scarica senza caricare nulla."
+  "description": "Crea uno ZIP da file e cartelle sul tuo dispositivo. Scegli la compressione, aggiungi una password con crittografia AES-256 se vuoi e scarica lo ZIP senza caricare file."
 }

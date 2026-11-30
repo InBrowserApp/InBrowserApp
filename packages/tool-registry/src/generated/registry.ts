@@ -63979,122 +63979,132 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     slug: "zip-creator",
     category: "developer",
     icon: "archive",
-    tags: ["zip", "archive", "compress", "pack", "folder", "offline"],
+    tags: [
+      "zip",
+      "archive",
+      "compress",
+      "pack",
+      "folder",
+      "offline",
+      "password",
+      "encryption",
+      "aes-256",
+    ],
     locales: {
       ar: {
         name: "منشئ ZIP",
         description:
-          "اجمع الملفات والمجلدات في ملف ZIP محليًا داخل متصفحك. اسحب المجلدات وأفلتها، واحتفظ ببنيتها، واختر الضغط، ثم نزّل الملف دون رفع أي شيء.",
+          "أنشئ ملف ZIP من الملفات والمجلدات على جهازك. اختر الضغط، وأضف حماية بكلمة مرور بتشفير AES-256 عند الحاجة، ثم نزّل الملف دون رفع ملفاتك.",
       },
       de: {
         name: "ZIP-Ersteller",
         description:
-          "Packe Dateien und Ordner lokal in deinem Browser in eine ZIP-Datei. Füge Ordner per Drag-and-drop hinzu, behalte ihre Struktur bei, wähle die Komprimierung und lade das Archiv ohne Upload herunter.",
+          "Erstelle ein ZIP aus Dateien und Ordnern auf deinem Gerät. Wähle die Komprimierung, nutze bei Bedarf den Passwortschutz mit AES-256 und lade das ZIP ohne Upload herunter.",
       },
       en: {
         name: "ZIP Creator",
         description:
-          "Pack files and folders into a ZIP locally in your browser. Drag and drop folders, keep their structure, choose compression, and download without uploading.",
+          "Create a ZIP from local files and folders. Choose compression, add optional AES-256 password protection, and download without uploading.",
       },
       es: {
         name: "Creador de ZIP",
         description:
-          "Empaqueta archivos y carpetas en un ZIP localmente en tu navegador. Arrastra y suelta carpetas, conserva su estructura, elige la compresión y descarga sin subir nada.",
+          "Crea un ZIP con archivos y carpetas de tu dispositivo. Elige la compresión y, si quieres, añade una contraseña con cifrado AES-256. Descarga el ZIP sin subir archivos.",
       },
       fr: {
         name: "Créateur de ZIP",
         description:
-          "Regroupez fichiers et dossiers dans un ZIP localement dans votre navigateur. Glissez-déposez des dossiers, conservez leur arborescence, choisissez la compression et téléchargez sans envoi sur un serveur.",
+          "Créez un ZIP avec vos fichiers et dossiers. Choisissez la compression et ajoutez un mot de passe avec chiffrement AES-256 si besoin. Téléchargez sans envoi sur un serveur.",
       },
       he: {
         name: "יוצר ZIP",
         description:
-          "ארזו קבצים ותיקיות בקובץ ZIP מקומית בדפדפן. גררו תיקיות, שמרו על המבנה שלהן, בחרו דחיסה והורידו בלי להעלות קבצים לשרת.",
+          "צרו קובץ ZIP מקבצים ותיקיות במכשיר. בחרו דחיסה, הוסיפו הגנה אופציונלית בסיסמה עם הצפנת AES-256 והורידו בלי להעלות קבצים.",
       },
       hi: {
         name: "ZIP निर्माता",
         description:
-          "अपने ब्राउज़र में ही फ़ाइलों और फ़ोल्डरों को ZIP में पैक करें। फ़ोल्डर खींचकर छोड़ें, उनकी संरचना बनाए रखें, संपीड़न चुनें और बिना अपलोड किए डाउनलोड करें।",
+          "अपने डिवाइस की फ़ाइलों और फ़ोल्डरों से ZIP बनाएँ। संपीड़न चुनें, चाहें तो AES-256 से पासवर्ड सुरक्षा जोड़ें और बिना अपलोड किए डाउनलोड करें।",
       },
       id: {
         name: "Pembuat ZIP",
         description:
-          "Kemas file dan folder menjadi ZIP secara lokal di browser. Seret dan lepas folder, pertahankan strukturnya, pilih kompresi, lalu unduh tanpa mengunggah.",
+          "Buat ZIP dari file dan folder di perangkat Anda. Pilih kompresi, tambahkan perlindungan kata sandi AES-256 jika diperlukan, lalu unduh ZIP tanpa mengunggah file.",
       },
       it: {
         name: "Creatore di ZIP",
         description:
-          "Crea uno ZIP da file e cartelle direttamente nel browser. Trascina le cartelle, mantieni la loro struttura, scegli la compressione e scarica senza caricare nulla.",
+          "Crea uno ZIP da file e cartelle sul tuo dispositivo. Scegli la compressione, aggiungi una password con crittografia AES-256 se vuoi e scarica lo ZIP senza caricare file.",
       },
       ja: {
         name: "ZIP作成ツール",
         description:
-          "ファイルやフォルダーをブラウザー内でZIPにまとめます。フォルダーをドラッグ＆ドロップし、構成を保ったまま圧縮方法を選び、アップロードせずにダウンロードできます。",
+          "端末内のファイルやフォルダーから ZIP を作成します。圧縮方法を選び、必要に応じて AES-256 のパスワード保護を設定して、アップロードせずにダウンロードできます。",
       },
       ko: {
         name: "ZIP 생성기",
         description:
-          "브라우저에서 파일과 폴더를 ZIP으로 묶으세요. 폴더를 끌어다 놓고, 폴더 구조를 유지하며 압축 방식을 선택하고, 업로드 없이 다운로드하세요.",
+          "기기의 파일과 폴더로 ZIP을 만드세요. 압축 방식을 선택하고 AES-256 암호 보호를 선택적으로 적용한 뒤 업로드 없이 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Pencipta ZIP",
         description:
-          "Bungkus fail dan folder ke dalam ZIP secara setempat dalam pelayar anda. Seret dan lepas folder, kekalkan strukturnya, pilih pemampatan dan muat turun tanpa memuat naik.",
+          "Cipta ZIP daripada fail dan folder pada peranti anda. Pilih pemampatan, tambah perlindungan kata laluan AES-256 jika perlu dan muat turun ZIP tanpa memuat naik fail.",
       },
       nl: {
         name: "ZIP-maker",
         description:
-          "Bundel bestanden en mappen lokaal in je browser in een ZIP. Sleep mappen, behoud hun structuur, kies de compressie en download zonder te uploaden.",
+          "Maak een ZIP van lokale bestanden en mappen. Kies de compressie, voeg desgewenst wachtwoordbeveiliging met AES-256 toe en download zonder te uploaden.",
       },
       no: {
         name: "ZIP-oppretter",
         description:
-          "Pakk filer og mapper i en ZIP-fil lokalt i nettleseren. Dra og slipp mapper, behold strukturen, velg komprimering og last ned uten å laste opp.",
+          "Lag en ZIP-fil av lokale filer og mapper. Velg komprimering, legg til passordbeskyttelse med AES-256 hvis du ønsker det, og last ned uten å laste opp noe.",
       },
       pl: {
         name: "Kreator ZIP",
         description:
-          "Pakuj pliki i foldery do archiwum ZIP lokalnie w przeglądarce. Przeciągaj foldery, zachowuj ich strukturę, wybieraj kompresję i pobieraj bez wysyłania plików na serwer.",
+          "Utwórz archiwum ZIP z lokalnych plików i folderów. Wybierz kompresję, opcjonalnie zabezpiecz archiwum hasłem za pomocą AES-256 i pobierz je bez wysyłania plików na serwer.",
       },
       pt: {
         name: "Criador de ZIP",
         description:
-          "Empacote arquivos e pastas em um ZIP localmente no navegador. Arraste e solte pastas, mantenha sua estrutura, escolha a compactação e baixe sem enviar seus arquivos a um servidor.",
+          "Crie um ZIP com arquivos e pastas do seu dispositivo. Escolha a compactação, adicione proteção por senha com AES-256 se quiser e baixe o ZIP sem enviar arquivos.",
       },
       ru: {
         name: "Создание ZIP",
         description:
-          "Упаковывайте файлы и папки в ZIP локально в браузере. Перетаскивайте папки, сохраняйте их структуру, выбирайте сжатие и скачивайте архив без отправки файлов на сервер.",
+          "Создайте ZIP из локальных файлов и папок. Выберите сжатие, при желании защитите архив паролем с шифрованием AES-256 и скачайте его без отправки файлов на сервер.",
       },
       sv: {
         name: "ZIP-skapare",
         description:
-          "Packa filer och mappar i en ZIP-fil lokalt i webbläsaren. Dra och släpp mappar, behåll strukturen, välj komprimering och ladda ned utan att ladda upp.",
+          "Skapa en ZIP-fil av lokala filer och mappar. Välj komprimering, lägg vid behov till lösenordsskydd med AES-256 och ladda ned utan att ladda upp något.",
       },
       th: {
         name: "เครื่องมือสร้าง ZIP",
         description:
-          "รวมไฟล์และโฟลเดอร์เป็น ZIP ภายในเบราว์เซอร์ ลากและวางโฟลเดอร์ คงโครงสร้างเดิม เลือกการบีบอัด และดาวน์โหลดได้โดยไม่ต้องอัปโหลด",
+          "สร้าง ZIP จากไฟล์และโฟลเดอร์บนอุปกรณ์ เลือกการบีบอัด ตั้งรหัสผ่านเพื่อเข้ารหัสด้วย AES-256 ได้ตามต้องการ แล้วดาวน์โหลดโดยไม่ต้องอัปโหลดไฟล์",
       },
       tr: {
         name: "ZIP Oluşturucu",
         description:
-          "Dosya ve klasörleri tarayıcınızda yerel olarak bir ZIP dosyasında paketleyin. Klasörleri sürükleyip bırakın, yapılarını koruyun, sıkıştırmayı seçin ve yüklemeden indirin.",
+          "Cihazınızdaki dosya ve klasörlerden ZIP oluşturun. Sıkıştırmayı seçin, isterseniz AES-256 ile parola koruması ekleyin ve dosyaları yüklemeden arşivi indirin.",
       },
       vi: {
         name: "Trình tạo ZIP",
         description:
-          "Đóng gói tệp và thư mục thành ZIP ngay trong trình duyệt. Kéo thả thư mục, giữ nguyên cấu trúc, chọn mức nén và tải xuống mà không cần tải lên.",
+          "Tạo ZIP từ các tệp và thư mục trên thiết bị. Chọn mức nén, đặt mật khẩu để mã hóa AES-256 nếu cần rồi tải ZIP xuống mà không cần tải tệp lên.",
       },
       "zh-CN": {
         name: "ZIP 打包工具",
         description:
-          "在浏览器本地将文件和文件夹打包为 ZIP。支持拖放文件夹、保留目录结构、选择压缩方式并下载，全程无需上传。",
+          "将本地文件和文件夹打包为 ZIP。选择压缩方式，可选用 AES-256 密码保护，无需上传即可下载。",
       },
       "zh-TW": {
         name: "ZIP 建立器",
         description:
-          "直接在瀏覽器中將檔案與資料夾打包成 ZIP。拖放資料夾、保留目錄結構、選擇壓縮方式，無須上傳即可下載。",
+          "將本機檔案和資料夾打包成 ZIP。選擇壓縮方式，可選用 AES-256 密碼保護，無須上傳即可下載。",
       },
     },
   },
@@ -128079,122 +128089,132 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     slug: "zip-creator",
     category: "developer",
     icon: "archive",
-    tags: ["zip", "archive", "compress", "pack", "folder", "offline"],
+    tags: [
+      "zip",
+      "archive",
+      "compress",
+      "pack",
+      "folder",
+      "offline",
+      "password",
+      "encryption",
+      "aes-256",
+    ],
     locales: {
       ar: {
         name: "منشئ ZIP",
         description:
-          "اجمع الملفات والمجلدات في ملف ZIP محليًا داخل متصفحك. اسحب المجلدات وأفلتها، واحتفظ ببنيتها، واختر الضغط، ثم نزّل الملف دون رفع أي شيء.",
+          "أنشئ ملف ZIP من الملفات والمجلدات على جهازك. اختر الضغط، وأضف حماية بكلمة مرور بتشفير AES-256 عند الحاجة، ثم نزّل الملف دون رفع ملفاتك.",
       },
       de: {
         name: "ZIP-Ersteller",
         description:
-          "Packe Dateien und Ordner lokal in deinem Browser in eine ZIP-Datei. Füge Ordner per Drag-and-drop hinzu, behalte ihre Struktur bei, wähle die Komprimierung und lade das Archiv ohne Upload herunter.",
+          "Erstelle ein ZIP aus Dateien und Ordnern auf deinem Gerät. Wähle die Komprimierung, nutze bei Bedarf den Passwortschutz mit AES-256 und lade das ZIP ohne Upload herunter.",
       },
       en: {
         name: "ZIP Creator",
         description:
-          "Pack files and folders into a ZIP locally in your browser. Drag and drop folders, keep their structure, choose compression, and download without uploading.",
+          "Create a ZIP from local files and folders. Choose compression, add optional AES-256 password protection, and download without uploading.",
       },
       es: {
         name: "Creador de ZIP",
         description:
-          "Empaqueta archivos y carpetas en un ZIP localmente en tu navegador. Arrastra y suelta carpetas, conserva su estructura, elige la compresión y descarga sin subir nada.",
+          "Crea un ZIP con archivos y carpetas de tu dispositivo. Elige la compresión y, si quieres, añade una contraseña con cifrado AES-256. Descarga el ZIP sin subir archivos.",
       },
       fr: {
         name: "Créateur de ZIP",
         description:
-          "Regroupez fichiers et dossiers dans un ZIP localement dans votre navigateur. Glissez-déposez des dossiers, conservez leur arborescence, choisissez la compression et téléchargez sans envoi sur un serveur.",
+          "Créez un ZIP avec vos fichiers et dossiers. Choisissez la compression et ajoutez un mot de passe avec chiffrement AES-256 si besoin. Téléchargez sans envoi sur un serveur.",
       },
       he: {
         name: "יוצר ZIP",
         description:
-          "ארזו קבצים ותיקיות בקובץ ZIP מקומית בדפדפן. גררו תיקיות, שמרו על המבנה שלהן, בחרו דחיסה והורידו בלי להעלות קבצים לשרת.",
+          "צרו קובץ ZIP מקבצים ותיקיות במכשיר. בחרו דחיסה, הוסיפו הגנה אופציונלית בסיסמה עם הצפנת AES-256 והורידו בלי להעלות קבצים.",
       },
       hi: {
         name: "ZIP निर्माता",
         description:
-          "अपने ब्राउज़र में ही फ़ाइलों और फ़ोल्डरों को ZIP में पैक करें। फ़ोल्डर खींचकर छोड़ें, उनकी संरचना बनाए रखें, संपीड़न चुनें और बिना अपलोड किए डाउनलोड करें।",
+          "अपने डिवाइस की फ़ाइलों और फ़ोल्डरों से ZIP बनाएँ। संपीड़न चुनें, चाहें तो AES-256 से पासवर्ड सुरक्षा जोड़ें और बिना अपलोड किए डाउनलोड करें।",
       },
       id: {
         name: "Pembuat ZIP",
         description:
-          "Kemas file dan folder menjadi ZIP secara lokal di browser. Seret dan lepas folder, pertahankan strukturnya, pilih kompresi, lalu unduh tanpa mengunggah.",
+          "Buat ZIP dari file dan folder di perangkat Anda. Pilih kompresi, tambahkan perlindungan kata sandi AES-256 jika diperlukan, lalu unduh ZIP tanpa mengunggah file.",
       },
       it: {
         name: "Creatore di ZIP",
         description:
-          "Crea uno ZIP da file e cartelle direttamente nel browser. Trascina le cartelle, mantieni la loro struttura, scegli la compressione e scarica senza caricare nulla.",
+          "Crea uno ZIP da file e cartelle sul tuo dispositivo. Scegli la compressione, aggiungi una password con crittografia AES-256 se vuoi e scarica lo ZIP senza caricare file.",
       },
       ja: {
         name: "ZIP作成ツール",
         description:
-          "ファイルやフォルダーをブラウザー内でZIPにまとめます。フォルダーをドラッグ＆ドロップし、構成を保ったまま圧縮方法を選び、アップロードせずにダウンロードできます。",
+          "端末内のファイルやフォルダーから ZIP を作成します。圧縮方法を選び、必要に応じて AES-256 のパスワード保護を設定して、アップロードせずにダウンロードできます。",
       },
       ko: {
         name: "ZIP 생성기",
         description:
-          "브라우저에서 파일과 폴더를 ZIP으로 묶으세요. 폴더를 끌어다 놓고, 폴더 구조를 유지하며 압축 방식을 선택하고, 업로드 없이 다운로드하세요.",
+          "기기의 파일과 폴더로 ZIP을 만드세요. 압축 방식을 선택하고 AES-256 암호 보호를 선택적으로 적용한 뒤 업로드 없이 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Pencipta ZIP",
         description:
-          "Bungkus fail dan folder ke dalam ZIP secara setempat dalam pelayar anda. Seret dan lepas folder, kekalkan strukturnya, pilih pemampatan dan muat turun tanpa memuat naik.",
+          "Cipta ZIP daripada fail dan folder pada peranti anda. Pilih pemampatan, tambah perlindungan kata laluan AES-256 jika perlu dan muat turun ZIP tanpa memuat naik fail.",
       },
       nl: {
         name: "ZIP-maker",
         description:
-          "Bundel bestanden en mappen lokaal in je browser in een ZIP. Sleep mappen, behoud hun structuur, kies de compressie en download zonder te uploaden.",
+          "Maak een ZIP van lokale bestanden en mappen. Kies de compressie, voeg desgewenst wachtwoordbeveiliging met AES-256 toe en download zonder te uploaden.",
       },
       no: {
         name: "ZIP-oppretter",
         description:
-          "Pakk filer og mapper i en ZIP-fil lokalt i nettleseren. Dra og slipp mapper, behold strukturen, velg komprimering og last ned uten å laste opp.",
+          "Lag en ZIP-fil av lokale filer og mapper. Velg komprimering, legg til passordbeskyttelse med AES-256 hvis du ønsker det, og last ned uten å laste opp noe.",
       },
       pl: {
         name: "Kreator ZIP",
         description:
-          "Pakuj pliki i foldery do archiwum ZIP lokalnie w przeglądarce. Przeciągaj foldery, zachowuj ich strukturę, wybieraj kompresję i pobieraj bez wysyłania plików na serwer.",
+          "Utwórz archiwum ZIP z lokalnych plików i folderów. Wybierz kompresję, opcjonalnie zabezpiecz archiwum hasłem za pomocą AES-256 i pobierz je bez wysyłania plików na serwer.",
       },
       pt: {
         name: "Criador de ZIP",
         description:
-          "Empacote arquivos e pastas em um ZIP localmente no navegador. Arraste e solte pastas, mantenha sua estrutura, escolha a compactação e baixe sem enviar seus arquivos a um servidor.",
+          "Crie um ZIP com arquivos e pastas do seu dispositivo. Escolha a compactação, adicione proteção por senha com AES-256 se quiser e baixe o ZIP sem enviar arquivos.",
       },
       ru: {
         name: "Создание ZIP",
         description:
-          "Упаковывайте файлы и папки в ZIP локально в браузере. Перетаскивайте папки, сохраняйте их структуру, выбирайте сжатие и скачивайте архив без отправки файлов на сервер.",
+          "Создайте ZIP из локальных файлов и папок. Выберите сжатие, при желании защитите архив паролем с шифрованием AES-256 и скачайте его без отправки файлов на сервер.",
       },
       sv: {
         name: "ZIP-skapare",
         description:
-          "Packa filer och mappar i en ZIP-fil lokalt i webbläsaren. Dra och släpp mappar, behåll strukturen, välj komprimering och ladda ned utan att ladda upp.",
+          "Skapa en ZIP-fil av lokala filer och mappar. Välj komprimering, lägg vid behov till lösenordsskydd med AES-256 och ladda ned utan att ladda upp något.",
       },
       th: {
         name: "เครื่องมือสร้าง ZIP",
         description:
-          "รวมไฟล์และโฟลเดอร์เป็น ZIP ภายในเบราว์เซอร์ ลากและวางโฟลเดอร์ คงโครงสร้างเดิม เลือกการบีบอัด และดาวน์โหลดได้โดยไม่ต้องอัปโหลด",
+          "สร้าง ZIP จากไฟล์และโฟลเดอร์บนอุปกรณ์ เลือกการบีบอัด ตั้งรหัสผ่านเพื่อเข้ารหัสด้วย AES-256 ได้ตามต้องการ แล้วดาวน์โหลดโดยไม่ต้องอัปโหลดไฟล์",
       },
       tr: {
         name: "ZIP Oluşturucu",
         description:
-          "Dosya ve klasörleri tarayıcınızda yerel olarak bir ZIP dosyasında paketleyin. Klasörleri sürükleyip bırakın, yapılarını koruyun, sıkıştırmayı seçin ve yüklemeden indirin.",
+          "Cihazınızdaki dosya ve klasörlerden ZIP oluşturun. Sıkıştırmayı seçin, isterseniz AES-256 ile parola koruması ekleyin ve dosyaları yüklemeden arşivi indirin.",
       },
       vi: {
         name: "Trình tạo ZIP",
         description:
-          "Đóng gói tệp và thư mục thành ZIP ngay trong trình duyệt. Kéo thả thư mục, giữ nguyên cấu trúc, chọn mức nén và tải xuống mà không cần tải lên.",
+          "Tạo ZIP từ các tệp và thư mục trên thiết bị. Chọn mức nén, đặt mật khẩu để mã hóa AES-256 nếu cần rồi tải ZIP xuống mà không cần tải tệp lên.",
       },
       "zh-CN": {
         name: "ZIP 打包工具",
         description:
-          "在浏览器本地将文件和文件夹打包为 ZIP。支持拖放文件夹、保留目录结构、选择压缩方式并下载，全程无需上传。",
+          "将本地文件和文件夹打包为 ZIP。选择压缩方式，可选用 AES-256 密码保护，无需上传即可下载。",
       },
       "zh-TW": {
         name: "ZIP 建立器",
         description:
-          "直接在瀏覽器中將檔案與資料夾打包成 ZIP。拖放資料夾、保留目錄結構、選擇壓縮方式，無須上傳即可下載。",
+          "將本機檔案和資料夾打包成 ZIP。選擇壓縮方式，可選用 AES-256 密碼保護，無須上傳即可下載。",
       },
     },
   },

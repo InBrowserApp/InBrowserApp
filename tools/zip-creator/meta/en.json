@@ -1,4 +1,4 @@
 {
   "name": "ZIP Creator",
-  "description": "Pack files and folders into a ZIP locally in your browser. Drag and drop folders, keep their structure, choose compression, and download without uploading."
+  "description": "Create a ZIP from local files and folders. Choose compression, add optional AES-256 password protection, and download without uploading."
 }

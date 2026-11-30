@@ -1,4 +1,4 @@
 {
   "name": "ZIP-maker",
-  "description": "Bundel bestanden en mappen lokaal in je browser in een ZIP. Sleep mappen, behoud hun structuur, kies de compressie en download zonder te uploaden."
+  "description": "Maak een ZIP van lokale bestanden en mappen. Kies de compressie, voeg desgewenst wachtwoordbeveiliging met AES-256 toe en download zonder te uploaden."
 }

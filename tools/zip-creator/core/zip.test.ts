@@ -1,5 +1,11 @@
 // @vitest-environment node
-import { BlobReader, Uint8ArrayWriter, ZipReader } from "@zip.js/zip.js"
+import {
+  BlobReader,
+  ERR_ENCRYPTED,
+  ERR_INVALID_PASSWORD,
+  Uint8ArrayWriter,
+  ZipReader,
+} from "@zip.js/zip.js"
 import { describe, expect, it } from "vitest"
 
 import { createZip } from "./zip"
@@ -91,3 +97,54 @@ describe("real ZIP output", () => {
     ).rejects.toBeDefined()
   })
 })
+
+it.each([0, 6])(
+  "writes interoperable AES-256 ZIP entries at level %s",
+  async (level) => {
+    const bytes = Uint8Array.of(0, 1, 2, 17, 128, 255)
+    const password = "  Café sample  "
+    const archive = await createZip(
+      [
+        { path: "work", file: null },
+        { path: "work/report.bin", file: new File([bytes], "report.bin") },
+        { path: "work/empty.txt", file: new File([], "empty.txt") },
+      ],
+      level,
+      new AbortController().signal,
+      () => {},
+      password
+    )
+    const reader = new ZipReader(new BlobReader(archive))
+    try {
+      const [folder, encrypted, empty] = await reader.getEntries()
+      expect(folder).toMatchObject({
+        filename: "work/",
+        directory: true,
+        encrypted: false,
+      })
+      expect(encrypted).toMatchObject({
+        filename: "work/report.bin",
+        encrypted: true,
+        zipCrypto: false,
+        extraFieldAES: { strength: 3 },
+      })
+      if (!encrypted || encrypted.directory || !empty || empty.directory)
+        throw new Error("Expected two file entries")
+      await expect(encrypted.getData(new Uint8ArrayWriter())).rejects.toThrow(
+        ERR_ENCRYPTED
+      )
+      await expect(
+        encrypted.getData(new Uint8ArrayWriter(), { password: password.trim() })
+      ).rejects.toThrow(ERR_INVALID_PASSWORD)
+      await expect(
+        encrypted.getData(new Uint8ArrayWriter(), { password })
+      ).resolves.toEqual(bytes)
+      expect(empty.encrypted).toBe(true)
+      await expect(
+        empty.getData(new Uint8ArrayWriter(), { password })
+      ).resolves.toEqual(new Uint8Array())
+    } finally {
+      await reader.close()
+    }
+  }
+)

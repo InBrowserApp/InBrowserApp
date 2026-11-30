@@ -1,4 +1,4 @@
 {
   "name": "Trình tạo ZIP",
-  "description": "Đóng gói tệp và thư mục thành ZIP ngay trong trình duyệt. Kéo thả thư mục, giữ nguyên cấu trúc, chọn mức nén và tải xuống mà không cần tải lên."
+  "description": "Tạo ZIP từ các tệp và thư mục trên thiết bị. Chọn mức nén, đặt mật khẩu để mã hóa AES-256 nếu cần rồi tải ZIP xuống mà không cần tải tệp lên."
 }

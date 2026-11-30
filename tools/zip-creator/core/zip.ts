@@ -4,7 +4,8 @@ export async function createZip(
   items: readonly ZipItem[],
   level: number,
   signal: AbortSignal,
-  onProgress: (progress: Progress) => void
+  onProgress: (progress: Progress) => void,
+  password?: string
 ) {
   signal.throwIfAborted()
   const { ZipWriter, BlobWriter, BlobReader } = await import("@zip.js/zip.js")
@@ -28,6 +29,8 @@ export async function createZip(
         item.file ? new BlobReader(item.file) : undefined,
         {
           directory: item.file === null,
+          password: item.file ? password : undefined,
+          encryptionStrength: 3,
           lastModDate: item.file ? new Date(item.file.lastModified) : undefined,
           signal,
           onprogress: (loaded) => {
