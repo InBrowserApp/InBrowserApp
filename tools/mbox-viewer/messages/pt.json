@@ -5,5 +5,6 @@
   "releaseFile": "Solte para abrir a caixa de correio",
   "drop": "Solte um arquivo MBOX aqui",
   "formats": "Abra uma caixa de correio exportada do Gmail, Thunderbird ou Apple Mail.",
-  "invalid": "Nenhuma mensagem MBOX encontrada. Se você baixou um arquivo ZIP, extraia o conteúdo e abra o arquivo MBOX."
+  "invalid": "Nenhuma mensagem MBOX encontrada. Se você baixou um arquivo ZIP, extraia o conteúdo e abra o arquivo MBOX.",
+  "downloadConversation": "Baixar conversa ({count})"
 }

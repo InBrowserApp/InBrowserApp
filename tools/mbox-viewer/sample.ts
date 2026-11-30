@@ -3,6 +3,9 @@ Date: Wed, 17 Jun 2026 14:42:00 +0000
 From: Sam Rivera <sam@example.test>
 To: Avery Chen <avery@example.test>
 Subject: Field notes from the coast
+Message-ID: <field-notes@example.test>
+In-Reply-To: <survey-plan@example.test>
+References: <survey-plan@example.test>
 MIME-Version: 1.0
 Content-Type: multipart/mixed; boundary="field-notes"
 
@@ -29,6 +32,7 @@ Date: Tue, 16 Jun 2026 09:10:00 +0000
 From: Avery Chen <avery@example.test>
 To: Sam Rivera <sam@example.test>
 Subject: Tomorrow’s trail survey
+Message-ID: <survey-plan@example.test>
 Content-Type: text/plain; charset=utf-8
 
 I’ll meet you at the north entrance at 9. I’m bringing the camera and the

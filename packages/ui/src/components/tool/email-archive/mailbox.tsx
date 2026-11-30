@@ -11,7 +11,7 @@ import type {
   MailSummary,
 } from "@workspace/email/archive"
 import type { Failure } from "@workspace/email"
-import { ReadMessage } from "./read-message"
+import { SelectedMessage } from "./read-message"
 import type { ArchiveMessages, FolderMessages } from "./copy"
 import { FolderSelect } from "./folder-select"
 import { MailboxPager } from "./mailbox-pager"
@@ -270,24 +270,12 @@ export function Mailbox({
                 {m.back}
               </Button>
             </div>
-            {selection.result ? (
-              "email" in selection.result ? (
-                <ReadMessage
-                  key={selection.id}
-                  email={selection.result.email}
-                  lang={lang}
-                  messages={m}
-                />
-              ) : (
-                <MailboxStatus error>
-                  {selection.result.error === "protected"
-                    ? m.protected
-                    : m.messageError}
-                </MailboxStatus>
-              )
-            ) : (
-              <MailboxStatus>{m.loading}</MailboxStatus>
-            )}
+            <SelectedMessage
+              key={selection.id}
+              result={selection.result}
+              lang={lang}
+              messages={m}
+            />
           </>
         ) : (
           <div className="m-auto flex flex-col items-center gap-3 p-6 text-center text-sm text-muted-foreground">

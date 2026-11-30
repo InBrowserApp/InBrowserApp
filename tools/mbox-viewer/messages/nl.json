@@ -5,5 +5,6 @@
   "releaseFile": "Laat los om het postvak te openen",
   "drop": "Sleep een MBOX-bestand hierheen",
   "formats": "Open een postvak dat is geëxporteerd uit Gmail, Thunderbird of Apple Mail.",
-  "invalid": "Geen MBOX-berichten gevonden. Heb je een ZIP-bestand gedownload? Pak het eerst uit en open het MBOX-bestand dat erin zit."
+  "invalid": "Geen MBOX-berichten gevonden. Heb je een ZIP-bestand gedownload? Pak het eerst uit en open het MBOX-bestand dat erin zit.",
+  "downloadConversation": "Gesprek downloaden ({count})"
 }

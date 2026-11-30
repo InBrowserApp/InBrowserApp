@@ -4,9 +4,11 @@ import type { Email } from "@workspace/email"
 import Client from "./client"
 import own from "./messages/en.json"
 import { archiveMessages } from "@workspace/ui/email-archive-messages"
+import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import type { ArchiveReply } from "@workspace/email/archive"
 
 const m = { ...archiveMessages("en"), ...own }
+vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 
 let instances: TestWorker[]
 class TestWorker {
@@ -91,3 +93,23 @@ test("recovers from an invalid mailbox by choosing an extensionless file", async
   expect(first.terminate).toHaveBeenCalledOnce()
   expect(instances[1]!.postMessage).toHaveBeenCalledWith({ file })
 })
+
+test.each([
+  ["preview succeeds", { email }],
+  ["preview is protected", { error: "protected" as const }],
+] as const)(
+  "downloads linked emails when the %s",
+  async (_description, message) => {
+    renderTool()
+    const worker = openSample()
+    worker.reply({ messages: entries.slice(0, 2) })
+    fireEvent.click(await screen.findByRole("button", { name: /Report 1/ }))
+    const file = new File(["saved conversation"], "sample-conversation-1.mbox")
+    worker.reply({ id: 0, ...message, conversation: { file, count: 2 } })
+    const download = await screen.findByRole("button", {
+      name: m.downloadConversation.replace("{count}", "2"),
+    })
+    fireEvent.click(download)
+    expect(downloadBlob).toHaveBeenCalledWith(file, file.name)
+  }
+)

@@ -1,4 +1,4 @@
 {
   "name": "Visor MBOX",
-  "description": "Abre archivos de correo MBOX de Gmail (Google Takeout), Thunderbird o Apple Mail. Busca y lee mensajes y descarga adjuntos desde tu navegador."
+  "description": "Abre archivos MBOX de Gmail (Google Takeout), Thunderbird o Apple Mail. Busca y lee correos, descarga adjuntos o guarda una conversación como MBOX."
 }

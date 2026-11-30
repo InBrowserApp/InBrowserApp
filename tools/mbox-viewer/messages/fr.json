@@ -5,5 +5,6 @@
   "releaseFile": "Relâchez pour ouvrir la boîte aux lettres",
   "drop": "Déposez un fichier MBOX ici",
   "formats": "Ouvrez une boîte aux lettres exportée depuis Gmail, Thunderbird ou Apple Mail.",
-  "invalid": "Aucun message MBOX trouvé. Si vous avez téléchargé un fichier ZIP, décompressez-le puis ouvrez le fichier MBOX qu’il contient."
+  "invalid": "Aucun message MBOX trouvé. Si vous avez téléchargé un fichier ZIP, décompressez-le puis ouvrez le fichier MBOX qu’il contient.",
+  "downloadConversation": "Télécharger la conversation ({count})"
 }

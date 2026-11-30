@@ -1,5 +1,6 @@
-import { useEffect, useState } from "react"
+import { type ReactNode, useEffect, useState } from "react"
 import type { Email } from "@workspace/email"
+import type { ArchiveMessage } from "@workspace/email/archive"
 import { MessageFrame } from "@workspace/ui/components/tool/email-message-frame"
 import { preparePreview } from "@workspace/ui/lib/email-preview"
 import { fileSizeFormatter } from "@workspace/ui/lib/format-file-size"
@@ -7,13 +8,60 @@ import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download, Paperclip } from "@workspace/ui/icons"
 import type { ArchiveMessages } from "./copy"
+import { MailboxStatus } from "./mailbox-status"
 
-export function ReadMessage({
+export function SelectedMessage({
+  result,
+  lang,
+  messages: m,
+}: {
+  result: ArchiveMessage | null
+  lang: string
+  messages: ArchiveMessages
+}) {
+  if (!result) return <MailboxStatus>{m.loading}</MailboxStatus>
+  const { conversation } = result
+  const download = conversation && m.downloadConversation && (
+    <Button
+      variant="outline"
+      size="sm"
+      className="h-auto min-h-11 max-w-full whitespace-normal sm:min-h-8"
+      onClick={() => downloadBlob(conversation.file, conversation.file.name)}
+    >
+      <Download aria-hidden="true" data-icon="inline-start" />
+      {m.downloadConversation.replace(
+        "{count}",
+        conversation.count.toLocaleString(lang)
+      )}
+    </Button>
+  )
+  if ("email" in result)
+    return (
+      <ReadMessage
+        email={result.email}
+        actions={download}
+        lang={lang}
+        messages={m}
+      />
+    )
+  return (
+    <>
+      {download && <div className="border-b px-4 py-3 sm:px-5">{download}</div>}
+      <MailboxStatus error>
+        {result.error === "protected" ? m.protected : m.messageError}
+      </MailboxStatus>
+    </>
+  )
+}
+
+function ReadMessage({
   email,
+  actions,
   lang,
   messages: m,
 }: {
   email: Email
+  actions?: ReactNode
   lang: string
   messages: ArchiveMessages
 }) {
@@ -53,6 +101,7 @@ export function ReadMessage({
         >
           {email.subject || m.subjectFallback}
         </h2>
+        {actions}
         <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-1 text-xs">
           {(["from", "to", "cc", "bcc", "date"] as const)
             .filter((field) => email[field])

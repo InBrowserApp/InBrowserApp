@@ -34554,123 +34554,125 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "thunderbird",
       "apple mail",
       "archive",
+      "conversation",
+      "thread",
       "viewer",
     ],
     locales: {
       ar: {
         name: "عارض MBOX",
         description:
-          "افتح أرشيفات البريد الإلكتروني بتنسيق MBOX من Gmail ‏(Google Takeout) أو Thunderbird أو Apple Mail. ابحث عن الرسائل واقرأها ونزّل المرفقات في متصفحك.",
+          "افتح أرشيفات البريد الإلكتروني بتنسيق MBOX من Gmail ‏(Google Takeout) أو Thunderbird أو Apple Mail. ابحث عن الرسائل واقرأها، ونزّل المرفقات أو احفظ محادثة بتنسيق MBOX.",
       },
       de: {
         name: "MBOX-Betrachter",
         description:
-          "Öffne MBOX-Dateien aus Gmail (Google Takeout), Thunderbird oder Apple Mail. Durchsuche und lies E-Mails und lade Anhänge direkt im Browser herunter.",
+          "Öffne MBOX-Dateien aus Gmail (Google Takeout), Thunderbird oder Apple Mail. Durchsuche und lies E-Mails, lade Anhänge herunter oder speichere einen Verlauf als MBOX.",
       },
       en: {
         name: "MBOX Viewer",
         description:
-          "Open MBOX email archives from Gmail (Google Takeout), Thunderbird, or Apple Mail. Search messages, read email, and download attachments in your browser.",
+          "Open MBOX archives from Gmail (Google Takeout), Thunderbird, or Apple Mail. Search and read email, download attachments, or save a conversation as MBOX.",
       },
       es: {
         name: "Visor MBOX",
         description:
-          "Abre archivos de correo MBOX de Gmail (Google Takeout), Thunderbird o Apple Mail. Busca y lee mensajes y descarga adjuntos desde tu navegador.",
+          "Abre archivos MBOX de Gmail (Google Takeout), Thunderbird o Apple Mail. Busca y lee correos, descarga adjuntos o guarda una conversación como MBOX.",
       },
       fr: {
         name: "Visionneuse MBOX",
         description:
-          "Ouvrez les archives d’e-mails MBOX de Gmail (Google Takeout), Thunderbird ou Apple Mail. Recherchez et lisez vos messages, puis téléchargez les pièces jointes dans votre navigateur.",
+          "Ouvrez les archives MBOX de Gmail (Google Takeout), Thunderbird ou Apple Mail. Recherchez et lisez vos e-mails, téléchargez les pièces jointes ou enregistrez une conversation en MBOX.",
       },
       he: {
         name: "מציג MBOX",
         description:
-          "פתחו בדפדפן ארכיוני דוא״ל בפורמט MBOX מ־Gmail (באמצעות Google Takeout),‏ Thunderbird או Apple Mail. אפשר לחפש ולקרוא הודעות ולהוריד קבצים מצורפים.",
+          "פתחו ארכיוני דוא״ל בפורמט MBOX מ־Gmail (באמצעות Google Takeout),‏ Thunderbird או Apple Mail. חפשו וקראו הודעות, הורידו קבצים מצורפים או שמרו שיחה כקובץ MBOX.",
       },
       hi: {
         name: "MBOX व्यूअर",
         description:
-          "Gmail (Google Takeout), Thunderbird या Apple Mail से निर्यात किए गए MBOX ईमेल आर्काइव खोलें। ब्राउज़र में संदेश खोजें, ईमेल पढ़ें और अटैचमेंट डाउनलोड करें।",
+          "Gmail (Google Takeout), Thunderbird या Apple Mail के MBOX आर्काइव खोलें। ईमेल खोजें और पढ़ें, अटैचमेंट डाउनलोड करें या बातचीत को MBOX में सहेजें।",
       },
       id: {
         name: "Penampil MBOX",
         description:
-          "Buka arsip email MBOX dari Gmail (Google Takeout), Thunderbird, atau Apple Mail. Cari dan baca pesan serta unduh lampiran langsung di browser.",
+          "Buka arsip MBOX dari Gmail (Google Takeout), Thunderbird, atau Apple Mail. Cari dan baca pesan, unduh lampiran, atau simpan percakapan sebagai MBOX.",
       },
       it: {
         name: "Visualizzatore MBOX",
         description:
-          "Apri nel browser gli archivi di posta MBOX di Gmail (Google Takeout), Thunderbird o Apple Mail. Cerca e leggi i messaggi e scarica gli allegati.",
+          "Apri gli archivi MBOX di Gmail (Google Takeout), Thunderbird o Apple Mail. Cerca e leggi le email, scarica gli allegati o salva una conversazione in formato MBOX.",
       },
       ja: {
         name: "MBOX ビューアー",
         description:
-          "Gmail（Google Takeout）、Thunderbird、Apple Mail の MBOX ファイルを開けます。メールの検索、本文の閲覧、添付ファイルのダウンロードがブラウザーでできます。",
+          "Gmail（Google Takeout）、Thunderbird、Apple Mail の MBOX ファイルを開けます。メールの検索や閲覧、添付ファイルのダウンロード、メールスレッドの MBOX 形式での保存ができます。",
       },
       ko: {
         name: "MBOX 뷰어",
         description:
-          "Gmail(Google Takeout), Thunderbird 또는 Apple Mail에서 내보낸 MBOX 이메일 보관 파일을 여세요. 브라우저에서 메시지를 검색하고 읽고 첨부 파일을 다운로드할 수 있습니다.",
+          "Gmail(Google Takeout), Thunderbird 또는 Apple Mail에서 내보낸 MBOX 보관 파일을 여세요. 이메일을 검색해 읽고, 첨부 파일을 다운로드하거나 대화를 MBOX로 저장할 수 있습니다.",
       },
       ms: {
         name: "Pemapar MBOX",
         description:
-          "Buka arkib e-mel MBOX daripada Gmail (Google Takeout), Thunderbird atau Apple Mail. Cari dan baca mesej serta muat turun lampiran dalam pelayar anda.",
+          "Buka arkib MBOX daripada Gmail (Google Takeout), Thunderbird atau Apple Mail. Cari dan baca e-mel, muat turun lampiran atau simpan perbualan sebagai MBOX.",
       },
       nl: {
         name: "MBOX-viewer",
         description:
-          "Open MBOX-e-mailarchieven van Gmail (Google Takeout), Thunderbird of Apple Mail. Zoek en lees berichten en download bijlagen in je browser.",
+          "Open MBOX-archieven van Gmail (Google Takeout), Thunderbird of Apple Mail. Zoek en lees berichten, download bijlagen of sla een gesprek op als MBOX.",
       },
       no: {
         name: "MBOX-viser",
         description:
-          "Åpne MBOX-arkiver fra Gmail (Google Takeout), Thunderbird eller Apple Mail. Søk etter meldinger, les e-post og last ned vedlegg i nettleseren.",
+          "Åpne MBOX-arkiver fra Gmail (Google Takeout), Thunderbird eller Apple Mail. Søk i e-posten, les meldinger, last ned vedlegg eller lagre en e-posttråd som MBOX.",
       },
       pl: {
         name: "Przeglądarka MBOX",
         description:
-          "Otwieraj archiwa poczty MBOX z Gmaila (Google Takeout), Thunderbirda lub Apple Mail. Wyszukuj i czytaj wiadomości oraz pobieraj załączniki w przeglądarce.",
+          "Otwieraj archiwa MBOX z Gmaila (Google Takeout), Thunderbirda lub Apple Mail. Wyszukuj i czytaj wiadomości, pobieraj załączniki lub zapisuj wątki jako pliki MBOX.",
       },
       pt: {
         name: "Visualizador MBOX",
         description:
-          "Abra arquivos MBOX do Gmail (Google Takeout), Thunderbird ou Apple Mail. Pesquise e leia e-mails e baixe anexos no navegador.",
+          "Abra arquivos MBOX do Gmail (Google Takeout), Thunderbird ou Apple Mail. Pesquise e leia e-mails, baixe anexos ou salve uma conversa no formato MBOX.",
       },
       ru: {
         name: "Просмотр MBOX",
         description:
-          "Открывайте почтовые архивы MBOX из Gmail (Google Takeout), Thunderbird или Apple Mail. Ищите и читайте письма, скачивайте вложения прямо в браузере.",
+          "Открывайте архивы MBOX из Gmail (Google Takeout), Thunderbird или Apple Mail. Ищите и читайте письма, скачивайте вложения и сохраняйте переписку в MBOX.",
       },
       sv: {
         name: "MBOX-visare",
         description:
-          "Öppna MBOX-arkiv från Gmail (Google Takeout), Thunderbird eller Apple Mail. Sök och läs e-post och ladda ner bilagor i webbläsaren.",
+          "Öppna MBOX-arkiv från Gmail (Google Takeout), Thunderbird eller Apple Mail. Sök och läs e-post, ladda ner bilagor eller spara en konversation som MBOX.",
       },
       th: {
         name: "โปรแกรมดู MBOX",
         description:
-          "เปิดไฟล์อีเมล MBOX จาก Gmail (Google Takeout), Thunderbird หรือ Apple Mail ค้นหาและอ่านอีเมล พร้อมดาวน์โหลดไฟล์แนบได้ในเบราว์เซอร์",
+          "เปิดไฟล์ MBOX จาก Gmail (Google Takeout), Thunderbird หรือ Apple Mail ค้นหาและอ่านอีเมล ดาวน์โหลดไฟล์แนบ หรือบันทึกการสนทนาเป็น MBOX",
       },
       tr: {
         name: "MBOX Görüntüleyici",
         description:
-          "Gmail (Google Takeout), Thunderbird veya Apple Mail’den gelen MBOX e-posta arşivlerini tarayıcınızda açın. İletileri arayın, okuyun ve ekleri indirin.",
+          "Gmail (Google Takeout), Thunderbird veya Apple Mail’den gelen MBOX arşivlerini açın. İletileri arayın, okuyun, ekleri indirin veya yazışmaları MBOX olarak kaydedin.",
       },
       vi: {
         name: "Trình xem MBOX",
         description:
-          "Mở tệp lưu trữ email MBOX từ Gmail (Google Takeout), Thunderbird hoặc Apple Mail. Tìm kiếm, đọc thư và tải tệp đính kèm ngay trong trình duyệt.",
+          "Mở tệp MBOX từ Gmail (Google Takeout), Thunderbird hoặc Apple Mail. Tìm và đọc thư, tải tệp đính kèm hoặc lưu một cuộc trao đổi dưới dạng MBOX.",
       },
       "zh-CN": {
         name: "MBOX 查看器",
         description:
-          "打开来自 Gmail（Google Takeout）、Thunderbird 或 Apple Mail 的 MBOX 邮件归档。在浏览器中搜索和阅读邮件，并下载附件。",
+          "打开来自 Gmail（Google Takeout）、Thunderbird 或 Apple Mail 的 MBOX 邮件归档。搜索和阅读邮件、下载附件，或将会话保存为 MBOX 文件。",
       },
       "zh-TW": {
         name: "MBOX 檢視器",
         description:
-          "在瀏覽器中開啟 Gmail（Google 匯出）、Thunderbird 或 Apple Mail 的 MBOX 郵件備份，搜尋及閱讀郵件，並下載附件。",
+          "開啟 Gmail（Google 匯出）、Thunderbird 或 Apple Mail 的 MBOX 郵件備份。搜尋及閱讀郵件、下載附件，或將郵件討論串另存為 MBOX。",
       },
     },
   },
@@ -98654,123 +98656,125 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "thunderbird",
       "apple mail",
       "archive",
+      "conversation",
+      "thread",
       "viewer",
     ],
     locales: {
       ar: {
         name: "عارض MBOX",
         description:
-          "افتح أرشيفات البريد الإلكتروني بتنسيق MBOX من Gmail ‏(Google Takeout) أو Thunderbird أو Apple Mail. ابحث عن الرسائل واقرأها ونزّل المرفقات في متصفحك.",
+          "افتح أرشيفات البريد الإلكتروني بتنسيق MBOX من Gmail ‏(Google Takeout) أو Thunderbird أو Apple Mail. ابحث عن الرسائل واقرأها، ونزّل المرفقات أو احفظ محادثة بتنسيق MBOX.",
       },
       de: {
         name: "MBOX-Betrachter",
         description:
-          "Öffne MBOX-Dateien aus Gmail (Google Takeout), Thunderbird oder Apple Mail. Durchsuche und lies E-Mails und lade Anhänge direkt im Browser herunter.",
+          "Öffne MBOX-Dateien aus Gmail (Google Takeout), Thunderbird oder Apple Mail. Durchsuche und lies E-Mails, lade Anhänge herunter oder speichere einen Verlauf als MBOX.",
       },
       en: {
         name: "MBOX Viewer",
         description:
-          "Open MBOX email archives from Gmail (Google Takeout), Thunderbird, or Apple Mail. Search messages, read email, and download attachments in your browser.",
+          "Open MBOX archives from Gmail (Google Takeout), Thunderbird, or Apple Mail. Search and read email, download attachments, or save a conversation as MBOX.",
       },
       es: {
         name: "Visor MBOX",
         description:
-          "Abre archivos de correo MBOX de Gmail (Google Takeout), Thunderbird o Apple Mail. Busca y lee mensajes y descarga adjuntos desde tu navegador.",
+          "Abre archivos MBOX de Gmail (Google Takeout), Thunderbird o Apple Mail. Busca y lee correos, descarga adjuntos o guarda una conversación como MBOX.",
       },
       fr: {
         name: "Visionneuse MBOX",
         description:
-          "Ouvrez les archives d’e-mails MBOX de Gmail (Google Takeout), Thunderbird ou Apple Mail. Recherchez et lisez vos messages, puis téléchargez les pièces jointes dans votre navigateur.",
+          "Ouvrez les archives MBOX de Gmail (Google Takeout), Thunderbird ou Apple Mail. Recherchez et lisez vos e-mails, téléchargez les pièces jointes ou enregistrez une conversation en MBOX.",
       },
       he: {
         name: "מציג MBOX",
         description:
-          "פתחו בדפדפן ארכיוני דוא״ל בפורמט MBOX מ־Gmail (באמצעות Google Takeout),‏ Thunderbird או Apple Mail. אפשר לחפש ולקרוא הודעות ולהוריד קבצים מצורפים.",
+          "פתחו ארכיוני דוא״ל בפורמט MBOX מ־Gmail (באמצעות Google Takeout),‏ Thunderbird או Apple Mail. חפשו וקראו הודעות, הורידו קבצים מצורפים או שמרו שיחה כקובץ MBOX.",
       },
       hi: {
         name: "MBOX व्यूअर",
         description:
-          "Gmail (Google Takeout), Thunderbird या Apple Mail से निर्यात किए गए MBOX ईमेल आर्काइव खोलें। ब्राउज़र में संदेश खोजें, ईमेल पढ़ें और अटैचमेंट डाउनलोड करें।",
+          "Gmail (Google Takeout), Thunderbird या Apple Mail के MBOX आर्काइव खोलें। ईमेल खोजें और पढ़ें, अटैचमेंट डाउनलोड करें या बातचीत को MBOX में सहेजें।",
       },
       id: {
         name: "Penampil MBOX",
         description:
-          "Buka arsip email MBOX dari Gmail (Google Takeout), Thunderbird, atau Apple Mail. Cari dan baca pesan serta unduh lampiran langsung di browser.",
+          "Buka arsip MBOX dari Gmail (Google Takeout), Thunderbird, atau Apple Mail. Cari dan baca pesan, unduh lampiran, atau simpan percakapan sebagai MBOX.",
       },
       it: {
         name: "Visualizzatore MBOX",
         description:
-          "Apri nel browser gli archivi di posta MBOX di Gmail (Google Takeout), Thunderbird o Apple Mail. Cerca e leggi i messaggi e scarica gli allegati.",
+          "Apri gli archivi MBOX di Gmail (Google Takeout), Thunderbird o Apple Mail. Cerca e leggi le email, scarica gli allegati o salva una conversazione in formato MBOX.",
       },
       ja: {
         name: "MBOX ビューアー",
         description:
-          "Gmail（Google Takeout）、Thunderbird、Apple Mail の MBOX ファイルを開けます。メールの検索、本文の閲覧、添付ファイルのダウンロードがブラウザーでできます。",
+          "Gmail（Google Takeout）、Thunderbird、Apple Mail の MBOX ファイルを開けます。メールの検索や閲覧、添付ファイルのダウンロード、メールスレッドの MBOX 形式での保存ができます。",
       },
       ko: {
         name: "MBOX 뷰어",
         description:
-          "Gmail(Google Takeout), Thunderbird 또는 Apple Mail에서 내보낸 MBOX 이메일 보관 파일을 여세요. 브라우저에서 메시지를 검색하고 읽고 첨부 파일을 다운로드할 수 있습니다.",
+          "Gmail(Google Takeout), Thunderbird 또는 Apple Mail에서 내보낸 MBOX 보관 파일을 여세요. 이메일을 검색해 읽고, 첨부 파일을 다운로드하거나 대화를 MBOX로 저장할 수 있습니다.",
       },
       ms: {
         name: "Pemapar MBOX",
         description:
-          "Buka arkib e-mel MBOX daripada Gmail (Google Takeout), Thunderbird atau Apple Mail. Cari dan baca mesej serta muat turun lampiran dalam pelayar anda.",
+          "Buka arkib MBOX daripada Gmail (Google Takeout), Thunderbird atau Apple Mail. Cari dan baca e-mel, muat turun lampiran atau simpan perbualan sebagai MBOX.",
       },
       nl: {
         name: "MBOX-viewer",
         description:
-          "Open MBOX-e-mailarchieven van Gmail (Google Takeout), Thunderbird of Apple Mail. Zoek en lees berichten en download bijlagen in je browser.",
+          "Open MBOX-archieven van Gmail (Google Takeout), Thunderbird of Apple Mail. Zoek en lees berichten, download bijlagen of sla een gesprek op als MBOX.",
       },
       no: {
         name: "MBOX-viser",
         description:
-          "Åpne MBOX-arkiver fra Gmail (Google Takeout), Thunderbird eller Apple Mail. Søk etter meldinger, les e-post og last ned vedlegg i nettleseren.",
+          "Åpne MBOX-arkiver fra Gmail (Google Takeout), Thunderbird eller Apple Mail. Søk i e-posten, les meldinger, last ned vedlegg eller lagre en e-posttråd som MBOX.",
       },
       pl: {
         name: "Przeglądarka MBOX",
         description:
-          "Otwieraj archiwa poczty MBOX z Gmaila (Google Takeout), Thunderbirda lub Apple Mail. Wyszukuj i czytaj wiadomości oraz pobieraj załączniki w przeglądarce.",
+          "Otwieraj archiwa MBOX z Gmaila (Google Takeout), Thunderbirda lub Apple Mail. Wyszukuj i czytaj wiadomości, pobieraj załączniki lub zapisuj wątki jako pliki MBOX.",
       },
       pt: {
         name: "Visualizador MBOX",
         description:
-          "Abra arquivos MBOX do Gmail (Google Takeout), Thunderbird ou Apple Mail. Pesquise e leia e-mails e baixe anexos no navegador.",
+          "Abra arquivos MBOX do Gmail (Google Takeout), Thunderbird ou Apple Mail. Pesquise e leia e-mails, baixe anexos ou salve uma conversa no formato MBOX.",
       },
       ru: {
         name: "Просмотр MBOX",
         description:
-          "Открывайте почтовые архивы MBOX из Gmail (Google Takeout), Thunderbird или Apple Mail. Ищите и читайте письма, скачивайте вложения прямо в браузере.",
+          "Открывайте архивы MBOX из Gmail (Google Takeout), Thunderbird или Apple Mail. Ищите и читайте письма, скачивайте вложения и сохраняйте переписку в MBOX.",
       },
       sv: {
         name: "MBOX-visare",
         description:
-          "Öppna MBOX-arkiv från Gmail (Google Takeout), Thunderbird eller Apple Mail. Sök och läs e-post och ladda ner bilagor i webbläsaren.",
+          "Öppna MBOX-arkiv från Gmail (Google Takeout), Thunderbird eller Apple Mail. Sök och läs e-post, ladda ner bilagor eller spara en konversation som MBOX.",
       },
       th: {
         name: "โปรแกรมดู MBOX",
         description:
-          "เปิดไฟล์อีเมล MBOX จาก Gmail (Google Takeout), Thunderbird หรือ Apple Mail ค้นหาและอ่านอีเมล พร้อมดาวน์โหลดไฟล์แนบได้ในเบราว์เซอร์",
+          "เปิดไฟล์ MBOX จาก Gmail (Google Takeout), Thunderbird หรือ Apple Mail ค้นหาและอ่านอีเมล ดาวน์โหลดไฟล์แนบ หรือบันทึกการสนทนาเป็น MBOX",
       },
       tr: {
         name: "MBOX Görüntüleyici",
         description:
-          "Gmail (Google Takeout), Thunderbird veya Apple Mail’den gelen MBOX e-posta arşivlerini tarayıcınızda açın. İletileri arayın, okuyun ve ekleri indirin.",
+          "Gmail (Google Takeout), Thunderbird veya Apple Mail’den gelen MBOX arşivlerini açın. İletileri arayın, okuyun, ekleri indirin veya yazışmaları MBOX olarak kaydedin.",
       },
       vi: {
         name: "Trình xem MBOX",
         description:
-          "Mở tệp lưu trữ email MBOX từ Gmail (Google Takeout), Thunderbird hoặc Apple Mail. Tìm kiếm, đọc thư và tải tệp đính kèm ngay trong trình duyệt.",
+          "Mở tệp MBOX từ Gmail (Google Takeout), Thunderbird hoặc Apple Mail. Tìm và đọc thư, tải tệp đính kèm hoặc lưu một cuộc trao đổi dưới dạng MBOX.",
       },
       "zh-CN": {
         name: "MBOX 查看器",
         description:
-          "打开来自 Gmail（Google Takeout）、Thunderbird 或 Apple Mail 的 MBOX 邮件归档。在浏览器中搜索和阅读邮件，并下载附件。",
+          "打开来自 Gmail（Google Takeout）、Thunderbird 或 Apple Mail 的 MBOX 邮件归档。搜索和阅读邮件、下载附件，或将会话保存为 MBOX 文件。",
       },
       "zh-TW": {
         name: "MBOX 檢視器",
         description:
-          "在瀏覽器中開啟 Gmail（Google 匯出）、Thunderbird 或 Apple Mail 的 MBOX 郵件備份，搜尋及閱讀郵件，並下載附件。",
+          "開啟 Gmail（Google 匯出）、Thunderbird 或 Apple Mail 的 MBOX 郵件備份。搜尋及閱讀郵件、下載附件，或將郵件討論串另存為 MBOX。",
       },
     },
   },

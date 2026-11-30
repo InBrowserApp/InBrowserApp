@@ -5,5 +5,6 @@
   "releaseFile": "Lepaskan untuk membuka peti mel",
   "drop": "Seret dan lepaskan fail MBOX di sini",
   "formats": "Buka peti mel yang dieksport daripada Gmail, Thunderbird atau Apple Mail.",
-  "invalid": "Tiada mesej MBOX ditemui. Jika anda memuat turun fail ZIP, ekstrak fail itu dahulu, kemudian buka fail MBOX di dalamnya."
+  "invalid": "Tiada mesej MBOX ditemui. Jika anda memuat turun fail ZIP, ekstrak fail itu dahulu, kemudian buka fail MBOX di dalamnya.",
+  "downloadConversation": "Muat turun perbualan ({count})"
 }

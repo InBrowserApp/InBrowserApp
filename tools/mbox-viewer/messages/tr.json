@@ -5,5 +5,6 @@
   "releaseFile": "Posta kutusunu açmak için dosyayı bırakın",
   "drop": "MBOX dosyasını buraya bırakın",
   "formats": "Gmail, Thunderbird veya Apple Mail’den dışa aktarılan bir posta kutusunu açın.",
-  "invalid": "MBOX iletisi bulunamadı. ZIP dosyası indirdiyseniz önce arşivi açın, ardından içindeki MBOX dosyasını seçin."
+  "invalid": "MBOX iletisi bulunamadı. ZIP dosyası indirdiyseniz önce arşivi açın, ardından içindeki MBOX dosyasını seçin.",
+  "downloadConversation": "Yazışmayı indir ({count})"
 }

@@ -5,5 +5,6 @@
   "releaseFile": "Loslassen, um das Postfach zu öffnen",
   "drop": "MBOX-Datei hier ablegen",
   "formats": "Öffne ein exportiertes Postfach aus Gmail, Thunderbird oder Apple Mail.",
-  "invalid": "Keine Nachrichten im MBOX-Format gefunden. Wenn du eine ZIP-Datei heruntergeladen hast, entpacke sie zuerst und öffne die darin enthaltene MBOX-Datei."
+  "invalid": "Keine Nachrichten im MBOX-Format gefunden. Wenn du eine ZIP-Datei heruntergeladen hast, entpacke sie zuerst und öffne die darin enthaltene MBOX-Datei.",
+  "downloadConversation": "Verlauf herunterladen ({count})"
 }

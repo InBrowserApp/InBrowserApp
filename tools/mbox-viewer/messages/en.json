@@ -5,5 +5,6 @@
   "releaseFile": "Release to open the mailbox",
   "drop": "Drop an MBOX file here",
   "formats": "Open a mailbox export from Gmail, Thunderbird, or Apple Mail.",
-  "invalid": "No MBOX messages found. If you downloaded a ZIP file, extract it first and open the MBOX file inside."
+  "invalid": "No MBOX messages found. If you downloaded a ZIP file, extract it first and open the MBOX file inside.",
+  "downloadConversation": "Download conversation ({count})"
 }

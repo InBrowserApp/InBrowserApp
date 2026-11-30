@@ -1,4 +1,4 @@
 {
   "name": "Trình xem MBOX",
-  "description": "Mở tệp lưu trữ email MBOX từ Gmail (Google Takeout), Thunderbird hoặc Apple Mail. Tìm kiếm, đọc thư và tải tệp đính kèm ngay trong trình duyệt."
+  "description": "Mở tệp MBOX từ Gmail (Google Takeout), Thunderbird hoặc Apple Mail. Tìm và đọc thư, tải tệp đính kèm hoặc lưu một cuộc trao đổi dưới dạng MBOX."
 }

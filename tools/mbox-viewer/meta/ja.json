@@ -1,4 +1,4 @@
 {
   "name": "MBOX ビューアー",
-  "description": "Gmail（Google Takeout）、Thunderbird、Apple Mail の MBOX ファイルを開けます。メールの検索、本文の閲覧、添付ファイルのダウンロードがブラウザーでできます。"
+  "description": "Gmail（Google Takeout）、Thunderbird、Apple Mail の MBOX ファイルを開けます。メールの検索や閲覧、添付ファイルのダウンロード、メールスレッドの MBOX 形式での保存ができます。"
 }
