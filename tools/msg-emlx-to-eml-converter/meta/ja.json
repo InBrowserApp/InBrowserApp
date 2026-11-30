@@ -1,0 +1,4 @@
+{
+  "name": "MSG・EMLX を EML に変換",
+  "description": "Outlook の MSG や Apple Mail の EMLX を、埋め込み添付ファイルごと EML に変換します。メールを 1 通ずつ保存し、別のメールアプリで開いたり、アーカイブに保管したりできます。"
+}

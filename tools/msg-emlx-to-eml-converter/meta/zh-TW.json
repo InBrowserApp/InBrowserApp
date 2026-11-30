@@ -1,0 +1,4 @@
+{
+  "name": "MSG／EMLX 轉 EML 轉換器",
+  "description": "將 Outlook 的 MSG 或 Apple Mail 的 EMLX 郵件轉成 EML，保留隨郵件儲存的附件。可用其他郵件應用程式開啟單封郵件，或另存備份。"
+}

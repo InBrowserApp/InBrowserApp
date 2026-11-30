@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Choisir un fichier MSG ou EMLX",
+  "changeFile": "Choisir un autre fichier",
+  "dropHint": "ou déposez un e-mail ici",
+  "privacy": "Votre e-mail reste sur votre appareil.",
+  "sample": "Essayer un exemple EMLX",
+  "converting": "Conversion de l’e-mail…",
+  "cancel": "Annuler",
+  "ready": "EML prêt",
+  "download": "Télécharger l’EML",
+  "invalid": "Choisissez un fichier d’e-mail MSG ou EMLX lisible.",
+  "incomplete": "Une partie de cet e-mail ou une pièce jointe manque. Enregistrez une copie complète dans votre application de messagerie, puis réessayez.",
+  "unsupported": "Ce type de fichier MSG nécessite Outlook. Ouvrez-le dans Outlook et enregistrez-le au format EML si cette option est disponible.",
+  "failed": "Impossible de convertir l’e-mail. Rechargez la page et réessayez."
+}

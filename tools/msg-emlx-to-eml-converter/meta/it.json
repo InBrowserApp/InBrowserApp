@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da MSG ed EMLX a EML",
+  "description": "Converti i messaggi MSG di Outlook ed EMLX di Apple Mail in EML, conservando gli allegati incorporati. Salva una singola email per aprirla in un’altra app di posta o archiviarla."
+}

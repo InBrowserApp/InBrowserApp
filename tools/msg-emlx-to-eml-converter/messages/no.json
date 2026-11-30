@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Velg MSG- eller EMLX-fil",
+  "changeFile": "Velg en annen fil",
+  "dropHint": "eller slipp en e-postfil her",
+  "privacy": "E-posten blir på enheten din.",
+  "sample": "Prøv en EMLX-eksempelfil",
+  "converting": "Konverterer e-posten…",
+  "cancel": "Avbryt",
+  "ready": "EML-filen er klar",
+  "download": "Last ned EML",
+  "invalid": "Velg en lesbar e-postfil i MSG- eller EMLX-format.",
+  "incomplete": "En del av e-posten eller et vedlegg mangler. Lagre en fullstendig kopi i e-postprogrammet ditt, og prøv igjen.",
+  "unsupported": "Åpne denne typen MSG-fil i Outlook, og lagre som EML hvis alternativet er tilgjengelig.",
+  "failed": "Kunne ikke konvertere e-posten. Last inn siden på nytt og prøv igjen."
+}

@@ -1498,6 +1498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "document",
+    name: "Конвертер MSG и EMLX в EML",
+    slug: "msg-emlx-to-eml-converter",
+  },
+  {
     category: "crypto",
     name: "MurmurHash3 (x64 128-bit)-хеш текста или файла",
     slug: "murmurhash3-x64-128-hash-text-or-file",

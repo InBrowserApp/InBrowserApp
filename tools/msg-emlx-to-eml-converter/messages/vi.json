@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Chọn tệp MSG hoặc EMLX",
+  "changeFile": "Chọn tệp khác",
+  "dropHint": "hoặc kéo thả tệp email vào đây",
+  "privacy": "Email của bạn vẫn ở trên thiết bị.",
+  "sample": "Thử với tệp EMLX mẫu",
+  "converting": "Đang chuyển đổi email…",
+  "cancel": "Hủy",
+  "ready": "Tệp EML đã sẵn sàng",
+  "download": "Tải xuống EML",
+  "invalid": "Hãy chọn tệp email MSG hoặc EMLX có thể đọc được.",
+  "incomplete": "Thư hoặc tệp đính kèm bị thiếu một phần. Hãy lưu một bản đầy đủ từ ứng dụng email rồi thử lại.",
+  "unsupported": "Loại tệp MSG này cần Outlook. Hãy mở tệp trong Outlook và lưu dưới dạng EML nếu có tùy chọn này.",
+  "failed": "Không thể chuyển đổi email. Hãy tải lại trang rồi thử lại."
+}

@@ -1,6 +1,7 @@
-import MsgReader from "@kenjiuno/msgreader"
+import MsgReaderModule from "@kenjiuno/msgreader"
 import type { FieldsData } from "@kenjiuno/msgreader"
 import PostalMime from "postal-mime"
+import type { Address } from "postal-mime"
 import {
   address,
   checkDate,
@@ -11,10 +12,21 @@ import {
 } from "./content"
 import type { Attachment, Email, Notice, ParseOptions } from "./types"
 
+// Browser worker bundles can expose this CommonJS module's default wrapper.
+type MsgReaderConstructor = typeof MsgReaderModule
+const MsgReader =
+  typeof MsgReaderModule === "function"
+    ? MsgReaderModule
+    : (MsgReaderModule as { default: MsgReaderConstructor }).default
+
 export async function parseMsg(
   buffer: ArrayBuffer,
   options?: ParseOptions
 ): Promise<Email> {
+  return (await readMsg(buffer, options)).email
+}
+
+export async function readMsg(buffer: ArrayBuffer, options?: ParseOptions) {
   let reader = new MsgReader(buffer)
   reader.parserConfig = { ansiEncoding: "windows-1252" }
   let data = reader.getFileData()
@@ -58,17 +70,29 @@ export async function parseMsg(
   )
   if (!dateHeader && date) notices.push("utcDate")
   checkDate(date, notices)
-  const person = (item: FieldsData) =>
-    cleanLabel(
-      item.name && (item.smtpAddress || item.email)
-        ? `${item.name} <${item.smtpAddress || item.email}>`
-        : item.name || item.smtpAddress || item.email || ""
-    )
+  const person = (
+    item: Pick<FieldsData, "name" | "smtpAddress" | "email">
+  ): Address => ({
+    name: cleanLabel(item.name || ""),
+    address: cleanLabel(item.smtpAddress || item.email || ""),
+  })
   const recipients = (kind: "to" | "cc" | "bcc") =>
     (data.recipients || [])
       .filter((item) => item.recipType === kind)
       .map(person)
-      .join(", ")
+  const envelope = {
+    from:
+      headers.from ??
+      person({
+        name: data.senderName,
+        smtpAddress: data.senderSmtpAddress,
+        email: data.senderEmail,
+      }),
+    to: headers.to?.length ? headers.to : recipients("to"),
+    cc: headers.cc?.length ? headers.cc : recipients("cc"),
+    bcc: headers.bcc?.length ? headers.bcc : recipients("bcc"),
+    messageId: cleanLabel(headers.messageId || ""),
+  }
   let html = data.bodyHtml || ""
   if (!html && data.html) {
     const prefix = new TextDecoder("latin1").decode(data.html)
@@ -113,7 +137,7 @@ export async function parseMsg(
       size: item.contentLength ?? null,
       kind: item.innerMsgContent ? "nested" : inline ? "inline" : "attachment",
     }
-    if (image) result.cid = cid
+    if (cid && (image || options?.attachmentBytes === "all")) result.cid = cid
     if (image || options?.attachmentBytes === "all") {
       try {
         if (
@@ -140,7 +164,7 @@ export async function parseMsg(
   })
   if (attachments.some((item) => /pkcs7-signature/i.test(item.type)))
     notices.push("signed")
-  return {
+  const email: Email = {
     format: "MSG",
     subject: cleanLabel(data.subject || headers.subject || ""),
     from:
@@ -150,13 +174,14 @@ export async function parseMsg(
           .filter(Boolean)
           .join(" ")
       ),
-    to: (headers.to || []).map(address).join(", ") || recipients("to"),
-    cc: (headers.cc || []).map(address).join(", ") || recipients("cc"),
-    bcc: (headers.bcc || []).map(address).join(", ") || recipients("bcc"),
+    to: envelope.to.map(address).join(", "),
+    cc: envelope.cc.map(address).join(", "),
+    bcc: envelope.bcc.map(address).join(", "),
     date,
     html,
     text: data.body || "",
     attachments,
     notices: [...new Set(notices)],
   }
+  return { email, envelope }
 }

@@ -38149,6 +38149,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "msg-emlx-to-eml-converter",
+    category: "document",
+    icon: "mail",
+    tags: ["msg", "emlx", "eml", "email", "outlook", "apple mail", "convert"],
+    locales: {
+      ar: {
+        name: "محول MSG وEMLX إلى EML",
+        description:
+          "حوّل رسائل MSG من Outlook ورسائل EMLX من Apple Mail إلى EML مع مرفقاتها المضمّنة. احفظ كل رسالة لاستخدامها في تطبيق بريد آخر أو لأرشفتها.",
+      },
+      de: {
+        name: "MSG und EMLX in EML umwandeln",
+        description:
+          "Wandle MSG aus Outlook und EMLX aus Apple Mail samt Anhängen in EML um. Speichere einzelne E-Mails für ein anderes Mailprogramm oder dein Archiv.",
+      },
+      en: {
+        name: "MSG and EMLX to EML Converter",
+        description:
+          "Convert Outlook MSG and Apple Mail EMLX messages to EML with their embedded attachments. Save an individual email for another mail app or your archive.",
+      },
+      es: {
+        name: "Convertidor de MSG y EMLX a EML",
+        description:
+          "Convierte mensajes MSG de Outlook y EMLX de Apple Mail a EML con sus adjuntos. Guarda cada correo para abrirlo en otra aplicación o archivarlo.",
+      },
+      fr: {
+        name: "Convertisseur MSG et EMLX en EML",
+        description:
+          "Convertissez les messages MSG d’Outlook et EMLX d’Apple Mail en EML avec leurs pièces jointes intégrées. Enregistrez un e-mail pour une autre application ou pour vos archives.",
+      },
+      he: {
+        name: "ממיר MSG ו־EMLX ל־EML",
+        description:
+          "המירו הודעות MSG מ־Outlook והודעות EMLX מ־Apple Mail לקובצי EML עם הקבצים המצורפים המשובצים בהן. שמרו הודעה לשימוש ביישום דואר אחר או לארכיון.",
+      },
+      hi: {
+        name: "MSG और EMLX से EML कन्वर्टर",
+        description:
+          "Outlook की MSG और Apple Mail की EMLX फ़ाइलों को उनके अटैचमेंट समेत EML में बदलें। ईमेल को दूसरे मेल ऐप में खोलने या आर्काइव में रखने के लिए सहेजें।",
+      },
+      id: {
+        name: "Konverter MSG dan EMLX ke EML",
+        description:
+          "Ubah pesan MSG dari Outlook dan EMLX dari Apple Mail menjadi EML, lengkap dengan lampiran yang tersimpan di dalam pesan. Simpan satu email untuk dibuka di aplikasi lain atau diarsipkan.",
+      },
+      it: {
+        name: "Convertitore da MSG ed EMLX a EML",
+        description:
+          "Converti i messaggi MSG di Outlook ed EMLX di Apple Mail in EML, conservando gli allegati incorporati. Salva una singola email per aprirla in un’altra app di posta o archiviarla.",
+      },
+      ja: {
+        name: "MSG・EMLX を EML に変換",
+        description:
+          "Outlook の MSG や Apple Mail の EMLX を、埋め込み添付ファイルごと EML に変換します。メールを 1 通ずつ保存し、別のメールアプリで開いたり、アーカイブに保管したりできます。",
+      },
+      ko: {
+        name: "MSG·EMLX를 EML로 변환",
+        description:
+          "Outlook MSG와 Apple Mail EMLX 이메일을 첨부 파일과 함께 EML로 변환하세요. 이메일을 하나씩 저장해 다른 메일 앱에서 열거나 따로 보관할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MSG dan EMLX ke EML",
+        description:
+          "Tukar fail MSG daripada Outlook dan EMLX daripada Apple Mail kepada EML bersama lampirannya. Simpan e-mel untuk dibuka dalam aplikasi lain atau diarkibkan.",
+      },
+      nl: {
+        name: "MSG en EMLX naar EML-converter",
+        description:
+          "Zet MSG-berichten uit Outlook en EMLX-berichten uit Apple Mail om naar EML, inclusief ingesloten bijlagen. Bewaar een losse e-mail voor een ander e-mailprogramma of je archief.",
+      },
+      no: {
+        name: "Konverterer fra MSG og EMLX til EML",
+        description:
+          "Konverter MSG fra Outlook og EMLX fra Apple Mail til EML med vedleggene i behold. Lagre en e-post for bruk i et annet e-postprogram eller til arkivering.",
+      },
+      pl: {
+        name: "Konwerter MSG i EMLX na EML",
+        description:
+          "Konwertuj wiadomości MSG z Outlooka i EMLX z Apple Mail na pliki EML z załącznikami. Zapisz wybraną wiadomość do archiwum lub otwórz ją w innym programie pocztowym.",
+      },
+      pt: {
+        name: "Conversor de MSG e EMLX para EML",
+        description:
+          "Converta mensagens MSG do Outlook e EMLX do Apple Mail em EML com os anexos incorporados. Salve um e-mail individual para abrir em outro aplicativo ou guardar no seu arquivo.",
+      },
+      ru: {
+        name: "Конвертер MSG и EMLX в EML",
+        description:
+          "Преобразуйте письма MSG из Outlook и EMLX из Apple Mail в EML с сохранением вложений. Сохраните нужное письмо для другой почтовой программы или архива.",
+      },
+      sv: {
+        name: "Konverterare från MSG och EMLX till EML",
+        description:
+          "Konvertera MSG-meddelanden från Outlook och EMLX-meddelanden från Apple Mail till EML med bilagorna kvar. Spara enskilda e-postmeddelanden för en annan e-postapp eller för arkivering.",
+      },
+      th: {
+        name: "แปลง MSG และ EMLX เป็น EML",
+        description:
+          "แปลงอีเมล MSG จาก Outlook และ EMLX จาก Apple Mail เป็น EML พร้อมไฟล์แนบที่อยู่ในข้อความ เพื่อบันทึกอีเมลแต่ละฉบับไว้ใช้ในแอปอื่นหรือเก็บถาวร",
+      },
+      tr: {
+        name: "MSG ve EMLX Dosyalarını EML’ye Dönüştür",
+        description:
+          "Outlook MSG ve Apple Mail EMLX iletilerini, içlerindeki eklerle birlikte EML’ye dönüştürün. E-postaları başka bir posta uygulaması veya arşiviniz için kaydedin.",
+      },
+      vi: {
+        name: "Chuyển MSG và EMLX sang EML",
+        description:
+          "Chuyển thư MSG từ Outlook hoặc EMLX từ Apple Mail sang EML và giữ các tệp đính kèm. Tải từng thư xuống để mở bằng ứng dụng email khác hoặc lưu trữ.",
+      },
+      "zh-CN": {
+        name: "MSG 和 EMLX 转 EML 转换器",
+        description:
+          "将 Outlook MSG 和 Apple Mail EMLX 邮件转换为 EML，保留邮件内嵌的附件。保存单封邮件，供其他邮件应用使用或归档。",
+      },
+      "zh-TW": {
+        name: "MSG／EMLX 轉 EML 轉換器",
+        description:
+          "將 Outlook 的 MSG 或 Apple Mail 的 EMLX 郵件轉成 EML，保留隨郵件儲存的附件。可用其他郵件應用程式開啟單封郵件，或另存備份。",
+      },
+    },
+  },
+  {
     slug: "murmurhash3-x64-128-hash-text-or-file",
     category: "crypto",
     icon: "lock",

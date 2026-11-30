@@ -1,0 +1,15 @@
+{
+  "chooseFile": "MSG- of EMLX-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep hier een e-mailbestand naartoe",
+  "privacy": "Je e-mail blijft op je apparaat.",
+  "sample": "EMLX-voorbeeld proberen",
+  "converting": "E-mail omzetten…",
+  "cancel": "Annuleren",
+  "ready": "EML-bestand klaar",
+  "download": "EML downloaden",
+  "invalid": "Kies een leesbaar MSG- of EMLX-bestand.",
+  "incomplete": "Een deel van het bericht of een bijlage ontbreekt. Sla in je e-mailprogramma een volledige kopie op en probeer het opnieuw.",
+  "unsupported": "Voor dit type MSG-bestand heb je Outlook nodig. Open het daarin en sla het op als EML als die optie beschikbaar is.",
+  "failed": "De e-mail kon niet worden omgezet. Laad de pagina opnieuw en probeer het nog eens."
+}

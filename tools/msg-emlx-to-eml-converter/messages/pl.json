@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Wybierz plik MSG lub EMLX",
+  "changeFile": "Wybierz inny plik",
+  "dropHint": "lub przeciągnij i upuść tutaj plik wiadomości",
+  "privacy": "Wiadomość pozostaje na Twoim urządzeniu.",
+  "sample": "Wypróbuj przykład EMLX",
+  "converting": "Konwertowanie wiadomości…",
+  "cancel": "Anuluj",
+  "ready": "Plik EML gotowy",
+  "download": "Pobierz EML",
+  "invalid": "Wybierz prawidłowy plik wiadomości MSG lub EMLX.",
+  "incomplete": "Brakuje części wiadomości lub załącznika. Zapisz pełną kopię w programie pocztowym i spróbuj ponownie.",
+  "unsupported": "Ten typ pliku MSG otwórz w Outlooku. Zapisz go jako EML, jeśli ta opcja jest dostępna.",
+  "failed": "Nie udało się przekonwertować wiadomości. Odśwież stronę i spróbuj ponownie."
+}

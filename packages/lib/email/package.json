@@ -6,6 +6,8 @@
   "exports": {
     ".": "./src/index.ts",
     "./document": "./src/document.ts",
+    "./mime": "./src/mime.ts",
+    "./msg": "./src/msg.ts",
     "./mbox": "./src/mbox.ts",
     "./archive": "./src/archive.ts",
     "./pst": "./src/pst.ts"

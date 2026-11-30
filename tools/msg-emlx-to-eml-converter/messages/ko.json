@@ -1,0 +1,15 @@
+{
+  "chooseFile": "MSG 또는 EMLX 파일 선택",
+  "changeFile": "다른 파일 선택",
+  "dropHint": "또는 여기에 이메일 파일을 놓으세요",
+  "privacy": "이메일은 기기 밖으로 전송되지 않습니다.",
+  "sample": "EMLX 샘플 사용해 보기",
+  "converting": "이메일 변환 중…",
+  "cancel": "취소",
+  "ready": "EML 준비 완료",
+  "download": "EML 다운로드",
+  "invalid": "열 수 있는 MSG 또는 EMLX 이메일 파일을 선택하세요.",
+  "incomplete": "이메일의 일부 또는 첨부 파일이 누락되었습니다. 메일 앱에서 메시지 전체와 첨부 파일이 담긴 사본을 저장한 뒤 다시 시도하세요.",
+  "unsupported": "이 유형의 MSG는 Outlook에서 열어야 합니다. Outlook에서 파일을 연 뒤 EML 저장 옵션이 있으면 사용하세요.",
+  "failed": "이메일을 변환할 수 없습니다. 페이지를 새로고침한 뒤 다시 시도하세요."
+}
