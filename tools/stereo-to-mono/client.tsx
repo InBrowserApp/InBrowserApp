@@ -15,7 +15,7 @@ import type { Request, Response } from "./workers/convert"
 type State =
   | { status: "idle" | "reading" }
   | { status: "error"; key: "readError" | "channelError" | "renderError" }
-  | { status: "ready"; mode: Mode; result: Response | null }
+  | { status: "ready"; mode: Mode; wav?: ArrayBuffer | null }
 
 const modes = ["mix", "left", "right"] as const
 
@@ -57,11 +57,11 @@ export default function StereoToMonoConverter({
       workerRef.current = worker
       worker.onerror = () => fail("renderError")
       worker.onmessageerror = () => fail("renderError")
-      worker.onmessage = ({ data }: MessageEvent<Response>) => {
+      worker.onmessage = ({ data: { mode, wav } }: MessageEvent<Response>) => {
         if (workerRef.current !== worker) return
         setState((current) =>
-          current.status === "ready" && current.mode === data.mode
-            ? { ...current, result: data }
+          current.status === "ready" && current.mode === mode
+            ? { ...current, wav }
             : current
         )
       }
@@ -80,7 +80,7 @@ export default function StereoToMonoConverter({
         mode: "mix",
         channels: { left, right, sampleRate: audio.sampleRate },
       }
-      setState({ status: "ready", mode: "mix", result: null })
+      setState({ status: "ready", mode: "mix" })
       worker.postMessage(request, [left.buffer, right.buffer])
     } catch {
       fail("readError")
@@ -88,22 +88,22 @@ export default function StereoToMonoConverter({
   }
 
   function changeMode(mode: Mode) {
-    setState({ status: "ready", mode, result: null })
+    setState({ status: "ready", mode })
     const request: Request = { mode }
     workerRef.current?.postMessage(request)
   }
 
-  const result = state.status === "ready" ? state.result : null
+  const wav = state.status === "ready" ? state.wav : undefined
   const progress =
     state.status === "reading"
       ? m.reading
-      : state.status === "ready" && !result
+      : state.status === "ready" && wav === undefined
         ? m.rendering
         : null
   const error =
     state.status === "error"
       ? m[state.key]
-      : result && !result.wav
+      : wav === null
         ? m.renderError
         : null
 
@@ -138,9 +138,9 @@ export default function StereoToMonoConverter({
                 ))}
               </div>
             </fieldset>
-            {result?.wav && (
+            {wav && (
               <AudioPreviewDownload
-                wav={result.wav}
+                wav={wav}
                 filename={`${name.replace(/\.[^.]+$/, "")}-mono.wav`}
                 previewLabel={m.preview}
                 downloadLabel={m.download}
@@ -161,7 +161,7 @@ export default function StereoToMonoConverter({
             />
             {progress}
           </>
-        ) : result?.wav ? (
+        ) : wav ? (
           m.ready
         ) : null}
       </div>
