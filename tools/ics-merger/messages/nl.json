@@ -1,0 +1,17 @@
+{
+  "choose": "ICS-bestanden kiezen",
+  "drop": "of sleep agendabestanden hierheen",
+  "example": "Voorbeeldbestanden proberen",
+  "add": "Bestanden toevoegen",
+  "files": "Agendabestanden",
+  "fileItems": "Agenda-items",
+  "reading": "Agenda’s lezen…",
+  "unreadable": "Dit ICS-bestand kon niet worden gelezen. Exporteer de agenda opnieuw of verwijder het bestand.",
+  "remove": "{name} verwijderen",
+  "outputItems": "Items om te downloaden",
+  "duplicates": "Duplicaten verwijderd",
+  "excluded": "Bestanden uitgesloten",
+  "zoneConflict": "De geselecteerde bestanden gebruiken verschillende definities voor {zone}. Verwijder een van de conflicterende bestanden om de oorspronkelijke afspraaktijden te behouden.",
+  "download": "Samengevoegde ICS downloaden",
+  "privacy": "Je agenda’s blijven op dit apparaat."
+}

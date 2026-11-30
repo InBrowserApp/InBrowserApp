@@ -1,0 +1,17 @@
+{
+  "choose": "ICS-Dateien auswählen",
+  "drop": "oder Kalenderdateien hier ablegen",
+  "example": "Beispieldateien ausprobieren",
+  "add": "Dateien hinzufügen",
+  "files": "Kalenderdateien",
+  "fileItems": "Kalendereinträge",
+  "reading": "Kalender werden gelesen …",
+  "unreadable": "Die ICS-Datei konnte nicht gelesen werden. Exportieren Sie den Kalender erneut oder entfernen Sie die Datei.",
+  "remove": "{name} entfernen",
+  "outputItems": "Einträge zum Herunterladen",
+  "duplicates": "Entfernte Duplikate",
+  "excluded": "Ausgeschlossene Dateien",
+  "zoneConflict": "Die ausgewählten Dateien enthalten unterschiedliche Definitionen für {zone}. Entfernen Sie eine der betreffenden Dateien, damit die ursprünglichen Terminzeiten erhalten bleiben.",
+  "download": "Zusammengeführte ICS-Datei herunterladen",
+  "privacy": "Ihre Kalender bleiben auf diesem Gerät."
+}

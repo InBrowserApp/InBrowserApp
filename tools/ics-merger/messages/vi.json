@@ -1,0 +1,17 @@
+{
+  "choose": "Chọn tệp ICS",
+  "drop": "hoặc thả tệp lịch vào đây",
+  "example": "Thử tệp mẫu",
+  "add": "Thêm tệp",
+  "files": "Tệp lịch",
+  "fileItems": "Số mục lịch",
+  "reading": "Đang đọc lịch…",
+  "unreadable": "Không đọc được tệp ICS này. Hãy xuất lại lịch hoặc bỏ tệp khỏi danh sách.",
+  "remove": "Bỏ tệp {name}",
+  "outputItems": "Số mục trong tệp kết quả",
+  "duplicates": "Mục trùng đã loại bỏ",
+  "excluded": "Tệp không được gộp",
+  "zoneConflict": "Các tệp đã chọn có định nghĩa khác nhau cho múi giờ {zone}. Hãy bỏ một tệp gây xung đột để giữ nguyên giờ gốc của các sự kiện.",
+  "download": "Tải tệp ICS đã gộp",
+  "privacy": "Các tệp lịch vẫn ở trên thiết bị này."
+}

@@ -1,0 +1,17 @@
+{
+  "choose": "Välj ICS-filer",
+  "drop": "eller släpp kalenderfiler här",
+  "example": "Prova exempelfilerna",
+  "add": "Lägg till filer",
+  "files": "Kalenderfiler",
+  "fileItems": "Kalenderposter",
+  "reading": "Läser in kalendrar…",
+  "unreadable": "Det gick inte att läsa ICS-filen. Exportera kalendern på nytt eller ta bort filen från listan.",
+  "remove": "Ta bort {name}",
+  "outputItems": "Poster att ladda ner",
+  "duplicates": "Borttagna dubbletter",
+  "excluded": "Utelämnade filer",
+  "zoneConflict": "De valda filerna använder olika definitioner för {zone}. Ta bort en av de berörda filerna för att behålla händelsernas ursprungliga tider.",
+  "download": "Ladda ner sammanslagen ICS-fil",
+  "privacy": "Dina kalendrar stannar på den här enheten."
+}

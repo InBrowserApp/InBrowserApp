@@ -1,0 +1,17 @@
+{
+  "choose": "Selecionar arquivos ICS",
+  "drop": "ou arraste os arquivos de calendário para cá",
+  "example": "Testar com arquivos de exemplo",
+  "add": "Adicionar arquivos",
+  "files": "Arquivos de calendário",
+  "fileItems": "Itens do calendário",
+  "reading": "Lendo calendários…",
+  "unreadable": "Não foi possível ler este arquivo ICS. Exporte o calendário novamente ou remova o arquivo da lista.",
+  "remove": "Remover {name}",
+  "outputItems": "Itens para baixar",
+  "duplicates": "Cópias removidas",
+  "excluded": "Arquivos excluídos da exportação",
+  "zoneConflict": "Os arquivos selecionados usam definições diferentes para {zone}. Remova um dos arquivos em conflito para preservar os horários originais dos eventos.",
+  "download": "Baixar ICS mesclado",
+  "privacy": "Seus calendários ficam neste dispositivo."
+}

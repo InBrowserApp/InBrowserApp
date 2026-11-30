@@ -1,0 +1,17 @@
+{
+  "choose": "Wybierz pliki ICS",
+  "drop": "lub upuść tutaj pliki kalendarza",
+  "example": "Wypróbuj przykładowe pliki",
+  "add": "Dodaj pliki",
+  "files": "Pliki kalendarza",
+  "fileItems": "Wpisy w kalendarzu",
+  "reading": "Wczytywanie kalendarzy…",
+  "unreadable": "Nie udało się odczytać pliku ICS. Wyeksportuj kalendarz ponownie lub usuń plik z listy.",
+  "remove": "Usuń {name}",
+  "outputItems": "Wpisy do pobrania",
+  "duplicates": "Usunięte duplikaty",
+  "excluded": "Pominięte pliki",
+  "zoneConflict": "Wybrane pliki zawierają różne definicje strefy czasowej {zone}. Usuń jeden z plików powodujących konflikt, aby zachować pierwotne godziny wydarzeń.",
+  "download": "Pobierz scalony plik ICS",
+  "privacy": "Kalendarze pozostają na tym urządzeniu."
+}

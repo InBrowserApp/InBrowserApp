@@ -1,0 +1,17 @@
+{
+  "choose": "Pilih fail ICS",
+  "drop": "atau seret dan lepaskan fail kalendar di sini",
+  "example": "Cuba fail contoh",
+  "add": "Tambah fail",
+  "files": "Fail kalendar",
+  "fileItems": "Entri kalendar",
+  "reading": "Membaca kalendar…",
+  "unreadable": "Fail ICS ini tidak dapat dibaca. Eksport semula kalendar atau keluarkan fail daripada senarai.",
+  "remove": "Buang {name}",
+  "outputItems": "Entri untuk dimuat turun",
+  "duplicates": "Pendua dibuang",
+  "excluded": "Fail dikecualikan",
+  "zoneConflict": "Fail yang dipilih menggunakan takrif zon masa yang berbeza bagi {zone}. Keluarkan salah satu fail yang bercanggah untuk mengekalkan waktu asal acara.",
+  "download": "Muat turun ICS gabungan",
+  "privacy": "Kalendar anda kekal pada peranti ini."
+}

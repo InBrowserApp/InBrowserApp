@@ -1,0 +1,17 @@
+{
+  "choose": "Choose ICS files",
+  "drop": "or drop calendar files here",
+  "example": "Try example files",
+  "add": "Add files",
+  "files": "Calendar files",
+  "fileItems": "Calendar entries",
+  "reading": "Reading calendars…",
+  "unreadable": "Could not read this ICS file. Export the calendar again or remove the file.",
+  "remove": "Remove {name}",
+  "outputItems": "Entries to download",
+  "duplicates": "Duplicates removed",
+  "excluded": "Files excluded",
+  "zoneConflict": "The selected files use different definitions for {zone}. Remove one of the conflicting files to keep the original event times.",
+  "download": "Download merged ICS",
+  "privacy": "Your calendars stay on this device."
+}

@@ -1,0 +1,17 @@
+{
+  "choose": "Pilih file ICS",
+  "drop": "atau seret file kalender ke sini",
+  "example": "Coba file contoh",
+  "add": "Tambahkan file",
+  "files": "File kalender",
+  "fileItems": "Entri kalender",
+  "reading": "Membaca kalender…",
+  "unreadable": "File ICS ini tidak dapat dibaca. Ekspor ulang kalender atau hapus file dari daftar.",
+  "remove": "Keluarkan {name} dari daftar",
+  "outputItems": "Entri yang akan diunduh",
+  "duplicates": "Duplikat yang dihapus",
+  "excluded": "File yang tidak disertakan",
+  "zoneConflict": "File yang dipilih memiliki definisi berbeda untuk zona waktu {zone}. Keluarkan salah satu file yang bertentangan agar waktu acara tetap seperti aslinya.",
+  "download": "Unduh ICS gabungan",
+  "privacy": "Kalender Anda tetap di perangkat ini."
+}

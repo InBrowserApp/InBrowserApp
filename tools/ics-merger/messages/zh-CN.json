@@ -1,0 +1,17 @@
+{
+  "choose": "选择 ICS 文件",
+  "drop": "或将日历文件拖放到此处",
+  "example": "试用示例文件",
+  "add": "添加文件",
+  "files": "日历文件",
+  "fileItems": "日历条目",
+  "reading": "正在读取日历…",
+  "unreadable": "无法读取此 ICS 文件。请重新导出日历或移除此文件。",
+  "remove": "移除 {name}",
+  "outputItems": "待下载的条目",
+  "duplicates": "已移除的重复条目",
+  "excluded": "已排除的文件",
+  "zoneConflict": "所选文件对时区 {zone} 使用了不同的定义。请移除其中一个冲突文件，以保留原始日程时间。",
+  "download": "下载合并后的 ICS",
+  "privacy": "您的日历始终保留在此设备上。"
+}

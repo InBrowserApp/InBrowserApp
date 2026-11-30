@@ -978,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ics-csv-converter",
   },
   {
+    category: "time",
+    name: "Mesclar calendários ICS",
+    slug: "ics-merger",
+  },
+  {
     category: "3d-cad",
     name: "Visualizador de IGES",
     slug: "iges-viewer",

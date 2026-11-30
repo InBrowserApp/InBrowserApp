@@ -1,0 +1,4 @@
+{
+  "name": "Gộp tệp lịch ICS",
+  "description": "Gộp các tệp iCalendar thành một tệp ICS trong trình duyệt. Loại bỏ sự kiện trùng lặp, giữ phiên bản mới nhất, sự kiện lặp lại và múi giờ."
+}

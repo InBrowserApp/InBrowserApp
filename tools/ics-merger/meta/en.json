@@ -1,0 +1,4 @@
+{
+  "name": "ICS Calendar Merger",
+  "description": "Combine iCalendar files into one ICS. Remove duplicate events, keep the latest revisions, and preserve repeating events and time zones in your browser."
+}

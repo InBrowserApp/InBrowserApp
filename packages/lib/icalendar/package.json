@@ -6,6 +6,7 @@
   "exports": {
     ".": "./src/index.ts",
     "./example": "./src/example.ts",
+    "./merge": "./src/merge.ts",
     "./write": "./src/write.ts"
   },
   "dependencies": {
