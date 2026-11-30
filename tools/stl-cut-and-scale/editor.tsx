@@ -36,7 +36,7 @@ export default function Editor({
 }) {
   const id = useId()
   const format = new Intl.NumberFormat(lang, {
-    maximumSignificantDigits: 12,
+    maximumSignificantDigits: 17,
     useGrouping: false,
   })
   const [mode, setMode] = useState<"cut" | "scale">("cut")
@@ -58,8 +58,7 @@ export default function Editor({
   const max = source.max[axis]
   const parsedPlane = parseNumber(position, lang)
   const plane = parsedPlane.kind === "valid" ? parsedPlane.value : undefined
-  const validPlane =
-    plane !== undefined && max > min && plane >= min && plane <= max
+  const validPlane = plane !== undefined && plane > min && plane < max
   const parsedPercent = parseNumber(percent, lang)
   const factor = parsedPercent.kind === "valid" ? parsedPercent.value / 100 : 0
   const validScale =
@@ -253,7 +252,7 @@ export default function Editor({
             (status === "failed" ||
               output?.kind === "notSolid" ||
               output?.kind === "noSplit") && (
-              <Alert variant="destructive" role="alert">
+              <Alert variant="destructive" className="text-start">
                 <AlertDescription>
                   {output?.kind === "notSolid"
                     ? m.notSolid

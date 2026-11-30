@@ -1,3 +1,4 @@
+import { cutStl } from "./cut"
 import { openStl, previewSource, scaleStl } from "./geometry"
 import type { Options } from "./geometry"
 
@@ -16,13 +17,8 @@ self.addEventListener(
         self.postMessage(scaleStl(mesh, settings.factor))
         return
       }
-      const [{ default: createManifold }, { default: wasm }, { cutStl }] =
-        await Promise.all([
-          import("manifold-3d"),
-          import("manifold-3d/manifold.wasm?url"),
-          import("./cut"),
-        ])
-      const kernel = await createManifold({ locateFile: () => wasm })
+      const { default: createManifold } = await import("manifold-3d")
+      const kernel = await createManifold()
       kernel.setup()
       const result = cutStl(kernel, mesh, settings.axis, settings.position)
       const transfer =

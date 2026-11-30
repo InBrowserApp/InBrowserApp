@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react"
+import { disposeModel } from "@workspace/model-mesh/dispose"
 import { Scan } from "@workspace/ui/icons"
 import { createModelViewport } from "@workspace/ui/model-viewport"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -17,6 +18,13 @@ import { axisIndexes, midpoint } from "./geometry"
 import type { Axis, Operation, Source } from "./geometry"
 import type Messages from "./messages/en.json"
 
+const arrows: Record<string, [number, number]> = {
+  ArrowLeft: [0.14, 0],
+  ArrowRight: [-0.14, 0],
+  ArrowUp: [0, -0.14],
+  ArrowDown: [0, 0.14],
+}
+
 function createPreview(
   host: HTMLElement,
   source: Source,
@@ -28,25 +36,19 @@ function createPreview(
     ...axisIndexes.map((index) => source.max[index] - source.min[index])
   )
   const span = Math.max(size.x, size.y, size.z, 1e-8)
-  const geometries: BufferGeometry[] = []
-  const materials: (MeshStandardMaterial | MeshBasicMaterial)[] = []
-  const pieces = new Group()
-  scene.add(pieces)
 
   function addPart(positions: Float32Array, color: number, offset = 0) {
     const geometry = new BufferGeometry()
     geometry.setAttribute("position", new BufferAttribute(positions, 3))
     geometry.computeVertexNormals()
-    geometries.push(geometry)
     const material = new MeshStandardMaterial({
       color,
       side: DoubleSide,
       roughness: 0.75,
     })
-    materials.push(material)
     const part = new Mesh(geometry, material)
     part.position.setComponent(axis, offset)
-    pieces.add(part)
+    scene.add(part)
   }
 
   if (cut) {
@@ -62,16 +64,10 @@ function createPreview(
     side: DoubleSide,
     depthWrite: false,
   })
-  geometries.push(surface)
-  materials.push(blue)
   const plane = new Mesh(surface, blue)
   plane.visible = false
   scene.add(plane)
 
-  function release() {
-    geometries.forEach((geometry) => geometry.dispose())
-    materials.forEach((material) => material.dispose())
-  }
   try {
     const viewport = createModelViewport(host, {
       object: scene,
@@ -101,11 +97,11 @@ function createPreview(
       },
       dispose() {
         viewport.dispose()
-        release()
+        disposeModel(scene)
       },
     }
   } catch (error) {
-    release()
+    disposeModel(scene)
     throw error
   }
 }
@@ -153,19 +149,17 @@ export default function Preview({
         ref={host}
         role="region"
         aria-label={m.preview}
-        aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight"
+        aria-keyshortcuts={
+          failed ? undefined : "ArrowUp ArrowDown ArrowLeft ArrowRight"
+        }
         // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The preview supports keyboard orbit controls.
-        tabIndex={0}
+        tabIndex={failed ? -1 : 0}
         dir="ltr"
         onKeyDown={(event) => {
-          const x =
-            Number(event.key === "ArrowRight") -
-            Number(event.key === "ArrowLeft")
-          const y =
-            Number(event.key === "ArrowDown") - Number(event.key === "ArrowUp")
-          if (!x && !y) return
+          const direction = arrows[event.key]
+          if (!viewport.current || !direction) return
           event.preventDefault()
-          viewport.current?.rotate(0.18 * x, 0.18 * y)
+          viewport.current.rotate(...direction)
         }}
         className="relative h-64 touch-none outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset md:h-96"
       />

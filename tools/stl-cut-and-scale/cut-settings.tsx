@@ -84,6 +84,9 @@ export function CutSettings({
             .replace("{min}", () => format.format(min))
             .replace("{max}", () => format.format(max))}
         </p>
+        {(plane === min || plane === max) && (
+          <p className="text-xs text-muted-foreground">{m.noSplit}</p>
+        )}
       </div>
     </>
   )

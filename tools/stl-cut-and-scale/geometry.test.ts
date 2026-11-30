@@ -2,7 +2,15 @@ import createKernel from "manifold-3d"
 import { analyzeMesh } from "@workspace/model-mesh/inspect"
 import { readMeshFile } from "@workspace/model-mesh/mesh-file"
 import { exportAsciiStl, exportStl } from "@workspace/model-mesh/stl-export"
-import { BoxGeometry, ExtrudeGeometry, Mesh, Path, Shape } from "three"
+import {
+  BoxGeometry,
+  BufferGeometry,
+  ExtrudeGeometry,
+  Float32BufferAttribute,
+  Mesh,
+  Path,
+  Shape,
+} from "three"
 import { beforeAll, expect, test } from "vitest"
 import { cutStl } from "./cut"
 import { openStl, previewSource, scaleStl } from "./geometry"
@@ -127,4 +135,53 @@ test("the built-in mounting bracket splits at its default cut position", async (
     expect(report.boundaryEdges).toBe(0)
     expect(report.nonManifoldEdges).toBe(0)
   }
+})
+
+test("exports a thin off-origin binary STL cut in ASCII when float32 would collapse it", async () => {
+  const box = new Mesh(new BoxGeometry(1, 1, 1).translate(5000.5, 0.5, 0.5))
+  const input = await openStl(new File([exportStl(box)], "offset.stl"))
+  const result = cutStl(kernel, input, 0, 5000.0001)
+  if (result.kind !== "cut") throw new Error("Missing thin cut")
+  const thin = await inspect(result.negative.blob)
+  expect(thin.box.binary).toBe(false)
+  expect(thin.box.max[0]).toBeCloseTo(5000.0001, 7)
+  expect(thin.report).toMatchObject({
+    boundaryEdges: 0,
+    nonManifoldEdges: 0,
+    degenerateFaces: 0,
+  })
+})
+
+test("keeps both faces of a distant thin wall when scaling would round them together", async () => {
+  const box = new Mesh(
+    new BoxGeometry(0.0078125, 1, 1).translate(100000.01171875, 0.5, 0.5)
+  )
+  const input = await openStl(new File([exportStl(box)], "wall.stl"))
+  const result = scaleStl(input, 0.7)
+  if (result.kind !== "scale") throw new Error("Missing scale")
+  const scaled = await inspect(result.blob)
+  expect(scaled.box.binary).toBe(false)
+  expect(scaled.box.max[0] - scaled.box.min[0]).toBeCloseTo(0.0078125 * 0.7, 8)
+  expect(scaled.report.degenerateFaces).toBe(0)
+})
+
+test("keeps the winding of a narrow face when float32 rounding would flip it", async () => {
+  const coordinates = [
+    5000, 5000, 0, 5000.0009765625, 5000.00146484375, 0, 5000.00146484375,
+    5000.00244140625, 0,
+  ]
+  const mesh = new Mesh(
+    new BufferGeometry().setAttribute(
+      "position",
+      new Float32BufferAttribute(coordinates, 3)
+    )
+  )
+  const result = scaleStl(
+    await openStl(new File([exportStl(mesh)], "face.stl")),
+    0.9
+  )
+  if (result.kind !== "scale") throw new Error("Missing scale")
+  const stl = await result.blob.text()
+  expect(stl).toContain("facet normal 0 0 1")
+  expect(stl).toContain("vertex 4500 4500 0")
 })

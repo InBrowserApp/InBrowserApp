@@ -2,6 +2,7 @@ import { readMeshFile } from "@workspace/model-mesh/mesh-file"
 import { isBinaryStl } from "@workspace/model-mesh/stl"
 import { exportAsciiStl, exportStl } from "@workspace/model-mesh/stl-export"
 import { Box3, BufferAttribute, BufferGeometry, Mesh, Vector3 } from "three"
+import { canWriteBinary } from "./stl-precision"
 import type { Mesh as ManifoldMesh } from "manifold-3d"
 
 export type Axis = 0 | 1 | 2
@@ -61,7 +62,9 @@ function stlBlob(positions: Float64Array<ArrayBuffer>, binary: boolean) {
   const geometry = new BufferGeometry()
   geometry.setAttribute("position", new BufferAttribute(positions, 3))
   const mesh = new Mesh(geometry)
-  return binary ? exportStl(mesh) : exportAsciiStl(mesh)
+  return binary && canWriteBinary(positions)
+    ? exportStl(mesh)
+    : exportAsciiStl(mesh)
 }
 
 export function scaleStl(
@@ -76,10 +79,7 @@ export function scaleStl(
   )
   if (positions.some((value) => !Number.isFinite(value)))
     throw new Error("STL coordinates out of range")
-  const binary =
-    input.binary &&
-    positions.every((value) => Number.isFinite(Math.fround(value)))
-  return { kind: "scale", blob: stlBlob(positions, binary) }
+  return { kind: "scale", blob: stlBlob(positions, input.binary) }
 }
 
 export function exportPart(
