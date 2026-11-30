@@ -31650,6 +31650,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "lossless-audio-converter",
+    category: "audio",
+    icon: "file-music",
+    tags: [
+      "audio",
+      "lossless",
+      "converter",
+      "flac",
+      "wav",
+      "alac",
+      "m4a",
+      "pcm",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل صيغ الصوت دون فقدان",
+        description:
+          "حوّل ملفات FLAC وWAV وALAC (M4A) في متصفحك. حافظ على عينات الصوت ومعدلها والقنوات في تسجيلات بعمق 16 أو 24 بت.",
+      },
+      de: {
+        name: "Verlustfreier Audiokonverter",
+        description:
+          "Konvertiere FLAC, WAV und ALAC (M4A) im Browser. Abtastwerte, Abtastrate und Kanäle von Aufnahmen mit 16 oder 24 Bit bleiben erhalten.",
+      },
+      en: {
+        name: "Lossless Audio Converter",
+        description:
+          "Convert FLAC, WAV, and ALAC (M4A) files in your browser. Preserve the audio samples, sample rate, and channels of 16-bit or 24-bit recordings.",
+      },
+      es: {
+        name: "Conversor de audio sin pérdida",
+        description:
+          "Convierte archivos FLAC, WAV y ALAC (M4A) en el navegador. Conserva las muestras, la frecuencia de muestreo y los canales de grabaciones de 16 o 24 bits.",
+      },
+      fr: {
+        name: "Convertisseur audio sans perte",
+        description:
+          "Convertissez vos fichiers FLAC, WAV et ALAC (M4A) dans votre navigateur. Conservez les échantillons, la fréquence d’échantillonnage et les canaux des enregistrements en 16 ou 24 bits.",
+      },
+      he: {
+        name: "ממיר אודיו ללא אובדן נתונים",
+        description:
+          "המירו בדפדפן בין FLAC, WAV ו־ALAC (M4A). דגימות האודיו, קצב הדגימה והערוצים נשמרים בהקלטות בעומק של 16 או 24 ביט.",
+      },
+      hi: {
+        name: "लॉसलेस ऑडियो कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में FLAC, WAV और ALAC (M4A) फ़ाइलें बदलें। 16-बिट या 24-बिट रिकॉर्डिंग के ऑडियो सैंपल, सैंपल दर और चैनल बनाए रखें।",
+      },
+      id: {
+        name: "Konverter Audio Lossless",
+        description:
+          "Konversi file FLAC, WAV, dan ALAC (M4A) di browser. Pertahankan sampel audio, laju sampel, dan kanal rekaman 16-bit atau 24-bit.",
+      },
+      it: {
+        name: "Convertitore audio lossless",
+        description:
+          "Converti file FLAC, WAV e ALAC (M4A) nel browser. Mantieni i campioni audio, la frequenza di campionamento e i canali delle registrazioni a 16 o 24 bit.",
+      },
+      ja: {
+        name: "ロスレス音声変換",
+        description:
+          "FLAC、WAV、ALAC（M4A）ファイルをブラウザーで変換します。16ビットまたは24ビット録音の音声サンプル、サンプルレート、チャンネルを保持します。",
+      },
+      ko: {
+        name: "무손실 오디오 변환기",
+        description:
+          "브라우저에서 FLAC, WAV, ALAC(M4A) 파일을 변환합니다. 16비트 또는 24비트 녹음의 오디오 샘플, 샘플률, 채널을 유지합니다.",
+      },
+      ms: {
+        name: "Penukar Audio Lossless",
+        description:
+          "Tukar fail FLAC, WAV dan ALAC (M4A) dalam pelayar anda. Kekalkan sampel audio, kadar sampel dan saluran rakaman 16-bit atau 24-bit.",
+      },
+      nl: {
+        name: "Audio verliesloos converteren",
+        description:
+          "Converteer FLAC, WAV en ALAC (M4A) in je browser. Behoud de audiosamples, samplefrequentie en kanalen van opnamen in 16 of 24 bits.",
+      },
+      no: {
+        name: "Tapsfri lydkonvertering",
+        description:
+          "Konverter FLAC, WAV og ALAC (M4A) i nettleseren. Behold lydprøvene, samplingsfrekvensen og kanalene i opptak med 16 eller 24 bit.",
+      },
+      pl: {
+        name: "Bezstratna konwersja audio",
+        description:
+          "Konwertuj pliki FLAC, WAV i ALAC (M4A) w przeglądarce. Zachowaj próbki, częstotliwość próbkowania i kanały nagrań 16- lub 24-bitowych.",
+      },
+      pt: {
+        name: "Conversor de áudio sem perdas",
+        description:
+          "Converta ficheiros FLAC, WAV e ALAC (M4A) no navegador. Preserve as amostras, a frequência de amostragem e os canais de gravações de 16 ou 24 bits.",
+      },
+      ru: {
+        name: "Конвертер аудио без потерь",
+        description:
+          "Конвертируйте FLAC, WAV и ALAC (M4A) в браузере. Сохраняйте звуковые отсчёты, частоту дискретизации и каналы 16- и 24-битных записей.",
+      },
+      sv: {
+        name: "Förlustfri ljudkonverterare",
+        description:
+          "Konvertera FLAC, WAV och ALAC (M4A) i webbläsaren. Ljudsamplingar, samplingsfrekvens och kanaler bevaras för inspelningar med 16 eller 24 bitar.",
+      },
+      th: {
+        name: "ตัวแปลงเสียงแบบ Lossless",
+        description:
+          "แปลงไฟล์ FLAC, WAV และ ALAC (M4A) ในเบราว์เซอร์ โดยคงตัวอย่างเสียง อัตราสุ่มสัญญาณ และช่องสัญญาณของไฟล์บันทึก 16 บิตหรือ 24 บิตไว้",
+      },
+      tr: {
+        name: "Kayıpsız Ses Dönüştürücü",
+        description:
+          "FLAC, WAV ve ALAC (M4A) dosyalarını tarayıcınızda dönüştürün. 16 veya 24 bit kayıtların ses örneklerini, örnekleme hızını ve kanallarını koruyun.",
+      },
+      vi: {
+        name: "Trình chuyển đổi âm thanh lossless",
+        description:
+          "Chuyển đổi tệp FLAC, WAV và ALAC (M4A) ngay trong trình duyệt. Giữ nguyên mẫu âm thanh, tần số lấy mẫu và các kênh của bản ghi 16-bit hoặc 24-bit.",
+      },
+      "zh-CN": {
+        name: "无损音频转换器",
+        description:
+          "在浏览器中转换 FLAC、WAV 和 ALAC（M4A）文件，保留 16 位或 24 位录音的音频采样值、采样率和声道。",
+      },
+      "zh-TW": {
+        name: "無損音訊轉換器",
+        description:
+          "在瀏覽器中轉換 FLAC、WAV 和 ALAC（M4A）檔案，保留 16 位元或 24 位元錄音的音訊取樣值、取樣頻率和聲道。",
+      },
+    },
+  },
+  {
     slug: "mac-address-block-lookup",
     category: "network",
     icon: "blocks",
@@ -93441,6 +93573,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "Lorem Ipsum 產生器",
         description:
           "產生 Lorem Ipsum 佔位文字，可設定單詞、句子或段落數量，支援多種語言。",
+      },
+    },
+  },
+  "lossless-audio-converter": {
+    slug: "lossless-audio-converter",
+    category: "audio",
+    icon: "file-music",
+    tags: [
+      "audio",
+      "lossless",
+      "converter",
+      "flac",
+      "wav",
+      "alac",
+      "m4a",
+      "pcm",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل صيغ الصوت دون فقدان",
+        description:
+          "حوّل ملفات FLAC وWAV وALAC (M4A) في متصفحك. حافظ على عينات الصوت ومعدلها والقنوات في تسجيلات بعمق 16 أو 24 بت.",
+      },
+      de: {
+        name: "Verlustfreier Audiokonverter",
+        description:
+          "Konvertiere FLAC, WAV und ALAC (M4A) im Browser. Abtastwerte, Abtastrate und Kanäle von Aufnahmen mit 16 oder 24 Bit bleiben erhalten.",
+      },
+      en: {
+        name: "Lossless Audio Converter",
+        description:
+          "Convert FLAC, WAV, and ALAC (M4A) files in your browser. Preserve the audio samples, sample rate, and channels of 16-bit or 24-bit recordings.",
+      },
+      es: {
+        name: "Conversor de audio sin pérdida",
+        description:
+          "Convierte archivos FLAC, WAV y ALAC (M4A) en el navegador. Conserva las muestras, la frecuencia de muestreo y los canales de grabaciones de 16 o 24 bits.",
+      },
+      fr: {
+        name: "Convertisseur audio sans perte",
+        description:
+          "Convertissez vos fichiers FLAC, WAV et ALAC (M4A) dans votre navigateur. Conservez les échantillons, la fréquence d’échantillonnage et les canaux des enregistrements en 16 ou 24 bits.",
+      },
+      he: {
+        name: "ממיר אודיו ללא אובדן נתונים",
+        description:
+          "המירו בדפדפן בין FLAC, WAV ו־ALAC (M4A). דגימות האודיו, קצב הדגימה והערוצים נשמרים בהקלטות בעומק של 16 או 24 ביט.",
+      },
+      hi: {
+        name: "लॉसलेस ऑडियो कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में FLAC, WAV और ALAC (M4A) फ़ाइलें बदलें। 16-बिट या 24-बिट रिकॉर्डिंग के ऑडियो सैंपल, सैंपल दर और चैनल बनाए रखें।",
+      },
+      id: {
+        name: "Konverter Audio Lossless",
+        description:
+          "Konversi file FLAC, WAV, dan ALAC (M4A) di browser. Pertahankan sampel audio, laju sampel, dan kanal rekaman 16-bit atau 24-bit.",
+      },
+      it: {
+        name: "Convertitore audio lossless",
+        description:
+          "Converti file FLAC, WAV e ALAC (M4A) nel browser. Mantieni i campioni audio, la frequenza di campionamento e i canali delle registrazioni a 16 o 24 bit.",
+      },
+      ja: {
+        name: "ロスレス音声変換",
+        description:
+          "FLAC、WAV、ALAC（M4A）ファイルをブラウザーで変換します。16ビットまたは24ビット録音の音声サンプル、サンプルレート、チャンネルを保持します。",
+      },
+      ko: {
+        name: "무손실 오디오 변환기",
+        description:
+          "브라우저에서 FLAC, WAV, ALAC(M4A) 파일을 변환합니다. 16비트 또는 24비트 녹음의 오디오 샘플, 샘플률, 채널을 유지합니다.",
+      },
+      ms: {
+        name: "Penukar Audio Lossless",
+        description:
+          "Tukar fail FLAC, WAV dan ALAC (M4A) dalam pelayar anda. Kekalkan sampel audio, kadar sampel dan saluran rakaman 16-bit atau 24-bit.",
+      },
+      nl: {
+        name: "Audio verliesloos converteren",
+        description:
+          "Converteer FLAC, WAV en ALAC (M4A) in je browser. Behoud de audiosamples, samplefrequentie en kanalen van opnamen in 16 of 24 bits.",
+      },
+      no: {
+        name: "Tapsfri lydkonvertering",
+        description:
+          "Konverter FLAC, WAV og ALAC (M4A) i nettleseren. Behold lydprøvene, samplingsfrekvensen og kanalene i opptak med 16 eller 24 bit.",
+      },
+      pl: {
+        name: "Bezstratna konwersja audio",
+        description:
+          "Konwertuj pliki FLAC, WAV i ALAC (M4A) w przeglądarce. Zachowaj próbki, częstotliwość próbkowania i kanały nagrań 16- lub 24-bitowych.",
+      },
+      pt: {
+        name: "Conversor de áudio sem perdas",
+        description:
+          "Converta ficheiros FLAC, WAV e ALAC (M4A) no navegador. Preserve as amostras, a frequência de amostragem e os canais de gravações de 16 ou 24 bits.",
+      },
+      ru: {
+        name: "Конвертер аудио без потерь",
+        description:
+          "Конвертируйте FLAC, WAV и ALAC (M4A) в браузере. Сохраняйте звуковые отсчёты, частоту дискретизации и каналы 16- и 24-битных записей.",
+      },
+      sv: {
+        name: "Förlustfri ljudkonverterare",
+        description:
+          "Konvertera FLAC, WAV och ALAC (M4A) i webbläsaren. Ljudsamplingar, samplingsfrekvens och kanaler bevaras för inspelningar med 16 eller 24 bitar.",
+      },
+      th: {
+        name: "ตัวแปลงเสียงแบบ Lossless",
+        description:
+          "แปลงไฟล์ FLAC, WAV และ ALAC (M4A) ในเบราว์เซอร์ โดยคงตัวอย่างเสียง อัตราสุ่มสัญญาณ และช่องสัญญาณของไฟล์บันทึก 16 บิตหรือ 24 บิตไว้",
+      },
+      tr: {
+        name: "Kayıpsız Ses Dönüştürücü",
+        description:
+          "FLAC, WAV ve ALAC (M4A) dosyalarını tarayıcınızda dönüştürün. 16 veya 24 bit kayıtların ses örneklerini, örnekleme hızını ve kanallarını koruyun.",
+      },
+      vi: {
+        name: "Trình chuyển đổi âm thanh lossless",
+        description:
+          "Chuyển đổi tệp FLAC, WAV và ALAC (M4A) ngay trong trình duyệt. Giữ nguyên mẫu âm thanh, tần số lấy mẫu và các kênh của bản ghi 16-bit hoặc 24-bit.",
+      },
+      "zh-CN": {
+        name: "无损音频转换器",
+        description:
+          "在浏览器中转换 FLAC、WAV 和 ALAC（M4A）文件，保留 16 位或 24 位录音的音频采样值、采样率和声道。",
+      },
+      "zh-TW": {
+        name: "無損音訊轉換器",
+        description:
+          "在瀏覽器中轉換 FLAC、WAV 和 ALAC（M4A）檔案，保留 16 位元或 24 位元錄音的音訊取樣值、取樣頻率和聲道。",
       },
     },
   },

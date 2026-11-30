@@ -1,0 +1,13 @@
+{
+  "name": "@workspace/local-media",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@ffmpeg/core": "catalog:",
+    "@ffmpeg/ffmpeg": "catalog:"
+  }
+}

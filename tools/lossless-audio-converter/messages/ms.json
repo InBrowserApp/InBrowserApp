@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih fail audio lossless",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau letakkan fail audio di sini",
+  "privacy": "Audio anda kekal pada peranti anda.",
+  "reading": "Membaca format audio…",
+  "unsupported": "Pilih fail PCM WAV, FLAC atau ALAC 16-bit atau 24-bit. Fail M4A dengan AAC tidak disokong.",
+  "readError": "Fail ini tidak dapat dibuka. Cuba fail audio lain.",
+  "convertError": "Fail ini tidak dapat ditukar. Cuba format output lain.",
+  "source": "Audio sumber",
+  "format": "Format",
+  "sampleRate": "Kadar sampel",
+  "bitDepth": "Kedalaman bit",
+  "channels": "Saluran",
+  "depthValue": "{bits}-bit",
+  "outputFormat": "Tukar kepada",
+  "convert": "Tukar audio",
+  "converting": "Menukar audio…",
+  "ready": "Fail anda sedia.",
+  "download": "Muat turun {format}"
+}

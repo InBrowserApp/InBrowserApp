@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn tệp âm thanh lossless",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp âm thanh vào đây",
+  "privacy": "Âm thanh của bạn luôn ở trên thiết bị.",
+  "reading": "Đang đọc định dạng âm thanh…",
+  "unsupported": "Chọn tệp PCM WAV, FLAC hoặc ALAC 16-bit hoặc 24-bit. Không hỗ trợ tệp M4A chứa AAC.",
+  "readError": "Không thể mở tệp này. Hãy thử tệp âm thanh khác.",
+  "convertError": "Không thể chuyển đổi tệp này. Hãy thử định dạng đầu ra khác.",
+  "source": "Âm thanh nguồn",
+  "format": "Định dạng",
+  "sampleRate": "Tần số lấy mẫu",
+  "bitDepth": "Độ sâu bit",
+  "channels": "Kênh",
+  "depthValue": "{bits}-bit",
+  "outputFormat": "Chuyển đổi sang",
+  "convert": "Chuyển đổi âm thanh",
+  "converting": "Đang chuyển đổi âm thanh…",
+  "ready": "Tệp của bạn đã sẵn sàng.",
+  "download": "Tải xuống {format}"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir audio sin pérdida",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "o arrastra un archivo de audio aquí",
+  "privacy": "Tu audio se queda en tu dispositivo.",
+  "reading": "Identificando el formato de audio…",
+  "unsupported": "Elige un archivo WAV PCM, FLAC o ALAC de 16 o 24 bits. Los archivos M4A con audio AAC no son compatibles.",
+  "readError": "No se pudo abrir este archivo. Prueba con otro archivo de audio.",
+  "convertError": "No se pudo convertir este archivo. Prueba con otro formato de salida.",
+  "source": "Audio original",
+  "format": "Formato",
+  "sampleRate": "Frecuencia de muestreo",
+  "bitDepth": "Profundidad de bits",
+  "channels": "Canales",
+  "depthValue": "{bits} bits",
+  "outputFormat": "Convertir a",
+  "convert": "Convertir audio",
+  "converting": "Convirtiendo el audio…",
+  "ready": "Tu archivo está listo.",
+  "download": "Descargar {format}"
+}
