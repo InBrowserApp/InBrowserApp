@@ -12,4 +12,4 @@ Muat turun laporan JSON lengkap untuk dikongsi dengan penyunting atau disimpan s
 
 Laporan tanpa ralat atau amaran berguna sebagai semakan awal. Alat ini menggunakan EPUBCheck-TS yang berjalan dalam pelayar. Untuk pengesahan pematuhan format secara rasmi, semak syarat pengedar anda dan jalankan [EPUBCheck rasmi W3C](https://www.w3.org/publishing/epubcheck/).
 
-Pengesahan menyemak format EPUB. Nilai kebolehcapaian secara berasingan dan teliti reka letak serta turutan bacaan buku dengan [Pembaca EPUB](/tools/epub-reader/).
+Pengesahan menyemak format EPUB. Nilai kebolehcapaian secara berasingan dan teliti reka letak serta turutan bacaan buku dengan [Pembaca EPUB](/{guide.stem}/tools/epub-reader/).

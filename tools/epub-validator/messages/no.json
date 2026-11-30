@@ -6,7 +6,6 @@
   "checking": "Kontrollerer EPUB…",
   "cancel": "Avbryt",
   "failed": "EPUB-kontrollen kunne ikke fullføres. Prøv å åpne filen på nytt.",
-  "complete": "Kontrollen er fullført",
   "noIssues": "Ingen feil eller advarsler funnet",
   "warningsOnly": "Advarsler funnet",
   "errorsFound": "Feil funnet",

@@ -6,7 +6,6 @@
   "checking": "正在检查 EPUB…",
   "cancel": "取消",
   "failed": "无法完成 EPUB 检查，请尝试重新打开文件。",
-  "complete": "检查完成",
   "noIssues": "未发现错误或警告",
   "warningsOnly": "发现警告",
   "errorsFound": "发现错误",

@@ -6,7 +6,6 @@
   "checking": "Đang kiểm tra EPUB…",
   "cancel": "Hủy",
   "failed": "Không thể hoàn tất kiểm tra EPUB. Hãy thử mở lại tệp.",
-  "complete": "Đã kiểm tra xong",
   "noIssues": "Không phát hiện lỗi hoặc cảnh báo",
   "warningsOnly": "Phát hiện cảnh báo",
   "errorsFound": "Phát hiện lỗi",

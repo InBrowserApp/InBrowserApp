@@ -6,7 +6,6 @@
   "checking": "EPUB を検証中…",
   "cancel": "キャンセル",
   "failed": "EPUB の検証を完了できませんでした。ファイルをもう一度開いてください。",
-  "complete": "検証完了",
   "noIssues": "エラーや警告はありません",
   "warningsOnly": "警告が見つかりました",
   "errorsFound": "エラーが見つかりました",

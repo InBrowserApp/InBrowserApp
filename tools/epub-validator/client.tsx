@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useCallback, useEffect, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Alert, AlertTitle } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -14,54 +14,61 @@ export default function Client({
   messages: Messages
   lang: string
 }) {
-  const [file, setFile] = useState<File | null>(null)
-  const [completed, setCompleted] = useState<{
+  const [selection, setSelection] = useState<{
     file: File
-    reply: WorkerReply
+    reply?: WorkerReply
   } | null>(null)
+  const activeWorker = useRef<Worker | null>(null)
+  const { file, reply } = selection ?? {}
+  const checking = Boolean(file && !reply)
+  const result = reply === "failed" ? null : reply
+  const headline = result
+    ? !result.report.valid
+      ? messages.errorsFound
+      : result.report.warningCount
+        ? messages.warningsOnly
+        : messages.noIssues
+    : ""
 
-  useEffect(() => {
-    if (!file) return
-    let worker: Worker | undefined
-    let active = true
+  const stopWorker = useCallback(() => {
+    activeWorker.current?.terminate()
+    activeWorker.current = null
+  }, [])
+  useEffect(() => stopWorker, [stopWorker])
 
-    function stop() {
-      active = false
-      worker?.terminate()
-      worker = undefined
-    }
-
-    const finish = (reply: WorkerReply) => {
-      if (!active) return
-      stop()
-      setCompleted({ file, reply })
+  function selectFile(file: File | null) {
+    stopWorker()
+    if (!file) {
+      setSelection(null)
+      return
     }
 
     try {
-      worker = new Worker(new URL("./worker.ts", import.meta.url), {
+      const worker = new Worker(new URL("./worker.ts", import.meta.url), {
         type: "module",
       })
+      activeWorker.current = worker
+
+      const finish = (reply: WorkerReply) => {
+        if (activeWorker.current !== worker) return
+        stopWorker()
+        setSelection({ file, reply })
+      }
       worker.onmessage = ({ data }: MessageEvent<WorkerReply>) => finish(data)
       worker.onerror = (event) => {
         event.preventDefault()
         finish("failed")
       }
+      setSelection({ file })
       worker.postMessage(file)
     } catch {
-      finish("failed")
+      stopWorker()
+      setSelection({ file, reply: "failed" })
     }
-    return stop
-  }, [file])
-
-  function selectFile(nextFile: File | null) {
-    setCompleted(null)
-    setFile(nextFile)
   }
 
-  const reply = completed?.file === file ? completed.reply : null
-
   return (
-    <div className="space-y-4">
+    <div className="grid gap-4">
       <FileDropPicker
         name={file?.name ?? ""}
         accept=".epub,application/epub+zip"
@@ -70,13 +77,20 @@ export default function Client({
         labels={messages}
         onFile={selectFile}
       />
-      {file && !reply && (
+      <p role="status" className="sr-only">
+        {checking ? messages.checking : headline}
+      </p>
+      {checking && (
         <div className="flex flex-wrap items-center gap-3 rounded-lg border p-4">
-          <p role="status" className="flex items-center gap-2 text-sm">
+          <p aria-hidden="true" className="flex items-center gap-2 text-sm">
             <Spinner aria-hidden="true" />
             {messages.checking}
           </p>
-          <Button variant="outline" onClick={() => selectFile(null)}>
+          <Button
+            variant="outline"
+            className="min-h-11 sm:min-h-0"
+            onClick={() => selectFile(null)}
+          >
             {messages.cancel}
           </Button>
         </div>
@@ -87,10 +101,11 @@ export default function Client({
           <AlertTitle>{messages.failed}</AlertTitle>
         </Alert>
       )}
-      {file && reply && reply !== "failed" && (
+      {file && result && (
         <Report
           fileName={file.name}
-          validation={reply}
+          validation={result}
+          headline={headline}
           messages={messages}
           lang={lang}
         />

@@ -10,4 +10,4 @@
 
 ## 배포할 EPUB 준비하기
 
-브라우저에서 문제가 발견되지 않은 보고서는 유용한 첫 검사 결과입니다. 이 도구는 브라우저 기반 EPUBCheck-TS 구현을 사용합니다. 공식적인 규격 적합성 검사를 위해서는 [W3C 공식 EPUBCheck](https://www.w3.org/publishing/epubcheck/)를 실행하고 배포처의 요구 사항도 확인하세요. 검증은 EPUB 형식을 검사합니다. [EPUB 리더](/tools/epub-reader/)에서 책을 열어 레이아웃과 읽기 순서를 확인하고 접근성도 별도로 검토하세요.
+브라우저에서 문제가 발견되지 않은 보고서는 유용한 첫 검사 결과입니다. 이 도구는 브라우저 기반 EPUBCheck-TS 구현을 사용합니다. 공식적인 규격 적합성 검사를 위해서는 [W3C 공식 EPUBCheck](https://www.w3.org/publishing/epubcheck/)를 실행하고 배포처의 요구 사항도 확인하세요. 검증은 EPUB 형식을 검사합니다. [EPUB 리더](/{guide.stem}/tools/epub-reader/)에서 책을 열어 레이아웃과 읽기 순서를 확인하고 접근성도 별도로 검토하세요.

@@ -6,7 +6,6 @@
   "checking": "EPUB wordt gecontroleerd…",
   "cancel": "Annuleren",
   "failed": "De EPUB-controle kon niet worden voltooid. Probeer het bestand opnieuw te openen.",
-  "complete": "Controle voltooid",
   "noIssues": "Geen fouten of waarschuwingen gevonden",
   "warningsOnly": "Waarschuwingen gevonden",
   "errorsFound": "Fouten gevonden",

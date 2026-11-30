@@ -6,7 +6,6 @@
   "checking": "Sprawdzanie pliku EPUB…",
   "cancel": "Anuluj",
   "failed": "Nie udało się ukończyć sprawdzania pliku EPUB. Spróbuj otworzyć go ponownie.",
-  "complete": "Sprawdzanie zakończone",
   "noIssues": "Nie wykryto błędów ani ostrzeżeń",
   "warningsOnly": "Wykryto ostrzeżenia",
   "errorsFound": "Wykryto błędy",

@@ -6,7 +6,6 @@
   "checking": "جارٍ فحص EPUB…",
   "cancel": "إلغاء",
   "failed": "تعذّر إكمال فحص EPUB. جرّب فتح الملف مرة أخرى.",
-  "complete": "اكتمل الفحص",
   "noIssues": "لم تظهر أخطاء أو تحذيرات",
   "warningsOnly": "ظهرت تحذيرات",
   "errorsFound": "ظهرت أخطاء",

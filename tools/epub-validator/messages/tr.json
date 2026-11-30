@@ -6,7 +6,6 @@
   "checking": "EPUB denetleniyor…",
   "cancel": "İptal",
   "failed": "EPUB denetimi tamamlanamadı. Dosyayı yeniden açmayı deneyin.",
-  "complete": "Denetim tamamlandı",
   "noIssues": "Hata veya uyarı bulunamadı",
   "warningsOnly": "Uyarılar bulundu",
   "errorsFound": "Hatalar bulundu",

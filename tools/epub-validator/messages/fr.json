@@ -6,7 +6,6 @@
   "checking": "Vérification de l’EPUB…",
   "cancel": "Annuler",
   "failed": "La vérification de l’EPUB a été interrompue. Essayez de rouvrir le fichier.",
-  "complete": "Validation terminée",
   "noIssues": "Aucune erreur ni aucun avertissement détecté",
   "warningsOnly": "Avertissements détectés",
   "errorsFound": "Erreurs détectées",

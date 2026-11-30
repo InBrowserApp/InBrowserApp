@@ -10,4 +10,4 @@ Pobierz pełny raport JSON, aby przekazać go redaktorowi lub zachować wyniki k
 
 ## Przygotuj plik EPUB do dystrybucji
 
-Raport bez błędów i ostrzeżeń to dobry wynik wstępnej kontroli. Narzędzie korzysta z EPUBCheck-TS, implementacji działającej w przeglądarce. Do formalnej weryfikacji zgodności ze specyfikacją użyj [oficjalnego narzędzia W3C EPUBCheck](https://www.w3.org/publishing/epubcheck/) i sprawdź wymagania dystrybutora. Walidacja dotyczy formatu EPUB. Otwórz książkę w narzędziu [Czytnik EPUB](/tools/epub-reader/), aby ocenić układ i kolejność czytania. Dostępność sprawdź osobno.
+Raport bez błędów i ostrzeżeń to dobry wynik wstępnej kontroli. Narzędzie korzysta z EPUBCheck-TS, implementacji działającej w przeglądarce. Do formalnej weryfikacji zgodności ze specyfikacją użyj [oficjalnego narzędzia W3C EPUBCheck](https://www.w3.org/publishing/epubcheck/) i sprawdź wymagania dystrybutora. Walidacja dotyczy formatu EPUB. Otwórz książkę w narzędziu [Czytnik EPUB](/{guide.stem}/tools/epub-reader/), aby ocenić układ i kolejność czytania. Dostępność sprawdź osobno.

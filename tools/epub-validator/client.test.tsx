@@ -80,7 +80,9 @@ it("shows actionable findings and downloads a full report", async () => {
   }
   worker.finish(invalid)
 
-  expect(screen.getByText(messages.errorsFound)).toBeTruthy()
+  expect(
+    screen.getByRole("heading", { name: messages.errorsFound })
+  ).toBeTruthy()
   expect(screen.getByRole("list").textContent).toContain("chapter.xhtml:4:6")
   expect(screen.queryByText("Check this")).toBeNull()
   fireEvent.click(screen.getByRole("button", { name: messages.showMore }))
@@ -104,17 +106,47 @@ it("cancels obsolete work and validates a revised file after failure", () => {
   fireEvent.click(screen.getByRole("button", { name: messages.cancel }))
   expect(canceled.terminate).toHaveBeenCalledOnce()
   canceled.finish(clean)
-  expect(screen.queryByText(messages.complete)).toBeNull()
+  expect(screen.getByRole("status").textContent).toBe("")
 
   const failed = openFile(input, "broken.epub")
   act(() => failed.onerror(new Event("error", { cancelable: true })))
   expect(screen.getByRole("alert").textContent).toBe(messages.failed)
   expect(screen.getByText("broken.epub")).toBeTruthy()
 
+  const obsolete = openFile(input, "another.epub")
+  expect(screen.queryByRole("alert")).toBeNull()
   const revised = openFile(input, "revised.epub")
+  expect(obsolete.terminate).toHaveBeenCalledOnce()
+  obsolete.finish("failed")
   expect(screen.queryByRole("alert")).toBeNull()
   revised.finish(clean)
-  expect(screen.getByText(messages.noIssues)).toBeTruthy()
+  expect(screen.getByRole("heading", { name: messages.noIssues })).toBeTruthy()
+})
+
+it("shows when an informational finding limits validation coverage", () => {
+  const { container } = render(<Client messages={messages} lang="en" />)
+  const input = container.querySelector<HTMLInputElement>('input[type="file"]')!
+  const worker = openFile(input, "encrypted.epub")
+  worker.finish({
+    ...clean,
+    report: {
+      ...clean.report,
+      infoCount: 1,
+      messages: [
+        {
+          id: "RSC-004",
+          severity: "info",
+          message: "The encrypted resource could not be checked.",
+        },
+      ],
+    },
+  })
+
+  expect(screen.getByRole("status").textContent).toBe(messages.noIssues)
+  expect(screen.getByRole("heading", { name: messages.noIssues })).toBeTruthy()
+  expect(
+    screen.getByText("The encrypted resource could not be checked.")
+  ).toBeTruthy()
 })
 
 it("shows a worker startup failure beside the selected filename", () => {

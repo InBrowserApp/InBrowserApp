@@ -6,7 +6,6 @@
   "checking": "Memeriksa EPUB…",
   "cancel": "Batalkan",
   "failed": "Pemeriksaan EPUB tidak selesai. Coba buka kembali berkasnya.",
-  "complete": "Validasi selesai",
   "noIssues": "Tidak ada kesalahan atau peringatan",
   "warningsOnly": "Ada peringatan",
   "errorsFound": "Ada kesalahan",

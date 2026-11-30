@@ -6,7 +6,6 @@
   "checking": "Comprobando el EPUB…",
   "cancel": "Cancelar",
   "failed": "No se pudo completar la comprobación. Intenta abrir el EPUB de nuevo.",
-  "complete": "Validación completada",
   "noIssues": "No se encontraron errores ni advertencias",
   "warningsOnly": "Se encontraron advertencias",
   "errorsFound": "Se encontraron errores",

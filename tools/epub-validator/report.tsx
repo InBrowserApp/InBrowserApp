@@ -11,21 +11,28 @@ import {
   Check,
   ChevronDown,
   Download,
+  FileText,
   TriangleAlert,
 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import type { Messages, Validation } from "./types"
 
 const pageSize = 40
+const findingSeverities = ["fatal", "error", "warning", "info"] as const
+type Finding = Validation["report"]["messages"][number] & {
+  severity: (typeof findingSeverities)[number]
+}
 
 export function Report({
   fileName,
   validation,
+  headline,
   messages,
   lang,
 }: {
   fileName: string
   validation: Validation
+  headline: string
   messages: Messages
   lang: string
 }) {
@@ -37,17 +44,17 @@ export function Report({
     { severity: "warning", count: report.warningCount },
   ] as const
   const number = new Intl.NumberFormat(lang)
-  const findings = counts.flatMap(({ severity }) =>
-    report.messages
-      .filter((message) => message.severity === severity)
-      .map((finding) => ({ finding, severity }))
+  const findings = findingSeverities.flatMap((severity) =>
+    report.messages.filter(
+      (finding): finding is Finding => finding.severity === severity
+    )
   )
-  const headline = !report.valid
-    ? messages.errorsFound
-    : report.warningCount
-      ? messages.warningsOnly
-      : messages.noIssues
-  const Icon = findings.length ? TriangleAlert : Check
+  const Icon =
+    !report.valid || report.warningCount
+      ? TriangleAlert
+      : findings.length
+        ? FileText
+        : Check
 
   function downloadReport() {
     const content = JSON.stringify(
@@ -65,19 +72,15 @@ export function Report({
     <Card>
       <CardHeader className="gap-3 sm:flex sm:items-start sm:justify-between">
         <div className="min-w-0 space-y-2">
-          <p role="status" className="text-sm text-muted-foreground">
-            {messages.complete}
-          </p>
-          <CardTitle className="flex items-center gap-2 text-lg">
+          <CardTitle
+            role="heading"
+            aria-level={2}
+            className="flex items-center gap-2 text-lg"
+          >
             <Icon aria-hidden="true" className="size-5 shrink-0" />
             {headline}
           </CardTitle>
           <div className="flex flex-wrap gap-2">
-            {report.version && (
-              <Badge variant="outline">
-                <bdi>EPUB {report.version}</bdi>
-              </Badge>
-            )}
             {counts.map(({ severity, count }) => (
               <Badge
                 key={severity}
@@ -90,7 +93,11 @@ export function Report({
             ))}
           </div>
         </div>
-        <Button variant="outline" onClick={downloadReport}>
+        <Button
+          variant="outline"
+          className="min-h-11 whitespace-normal sm:min-h-0"
+          onClick={downloadReport}
+        >
           <Download data-icon="inline-start" aria-hidden="true" />
           {messages.download}
         </Button>
@@ -100,18 +107,19 @@ export function Report({
           <ul className="divide-y rounded-lg border">
             {findings
               .slice(0, visibleCount)
-              .map(({ finding, severity }, index) => {
-                const { id, message, location } = finding
+              .map(({ id, message, location, severity }, index) => {
                 return (
                   <li key={index} className="min-w-0 space-y-1.5 p-3 text-sm">
                     <div className="flex flex-wrap items-center gap-2">
-                      <Badge
-                        variant={
-                          severity === "warning" ? "secondary" : "destructive"
-                        }
-                      >
-                        {messages[severity]}
-                      </Badge>
+                      {severity !== "info" && (
+                        <Badge
+                          variant={
+                            severity === "warning" ? "secondary" : "destructive"
+                          }
+                        >
+                          {messages[severity]}
+                        </Badge>
+                      )}
                       <code dir="ltr" className="text-xs">
                         {id}
                       </code>
@@ -134,9 +142,9 @@ export function Report({
           </ul>
           {findings.length > visibleCount && (
             <Button
-              className="mt-3"
+              className="mt-3 min-h-11 whitespace-normal sm:min-h-0"
               variant="outline"
-              onClick={() => setVisibleCount(visibleCount + pageSize)}
+              onClick={() => setVisibleCount((count) => count + pageSize)}
             >
               <ChevronDown data-icon="inline-start" aria-hidden="true" />
               {messages.showMore}
