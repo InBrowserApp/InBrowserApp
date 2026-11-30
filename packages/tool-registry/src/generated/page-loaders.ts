@@ -327,6 +327,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "magnet-link-viewer": () => import("@tool/magnet-link-viewer/page"),
   "markdown-html-to-epub-converter": () =>
     import("@tool/markdown-html-to-epub-converter/page"),
+  "markdown-local-link-checker": () =>
+    import("@tool/markdown-local-link-checker/page"),
   "markdown-previewer": () => import("@tool/markdown-previewer/page"),
   "markdown-table-editor": () => import("@tool/markdown-table-editor/page"),
   "markdown-to-html-converter": () =>

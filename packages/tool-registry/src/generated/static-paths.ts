@@ -24290,6 +24290,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "markdown-local-link-checker",
+    language: "ar",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "de",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "en",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "es",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "fr",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "he",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "hi",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "id",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "it",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "ja",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "ko",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "ms",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "nl",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "no",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "pl",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "pt",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "ru",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "sv",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "th",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "tr",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "vi",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "markdown-local-link-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "markdown-previewer",
     language: "ar",
   },

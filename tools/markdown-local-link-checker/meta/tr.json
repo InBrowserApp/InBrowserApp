@@ -1,0 +1,4 @@
+{
+  "name": "Markdown Yerel Bağlantı Denetleyicisi",
+  "description": "Markdown’daki bozuk dosya ve görsel bağlantılarını, ayrıca GitHub biçimindeki geçersiz başlık bağlantılarını bulun. Yerel proje klasörünü seçip bağlantıları tarayıcınızda denetleyin."
+}

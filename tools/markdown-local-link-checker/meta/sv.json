@@ -1,0 +1,4 @@
+{
+  "name": "Kontroll av lokala Markdown-länkar",
+  "description": "Hitta trasiga länkar till filer, bilder och rubrikankare i GitHub-stil i dina Markdown-filer. Välj en lokal projektmapp och kontrollera länkarna i webbläsaren."
+}

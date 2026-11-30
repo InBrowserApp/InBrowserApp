@@ -1324,6 +1324,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Pemeriksa Tautan Lokal Markdown",
+    slug: "markdown-local-link-checker",
+  },
+  {
+    category: "text",
     name: "Pratinjau Markdown",
     slug: "markdown-previewer",
   },

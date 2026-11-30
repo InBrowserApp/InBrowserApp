@@ -1,0 +1,4 @@
+{
+  "name": "Vérificateur de liens locaux Markdown",
+  "description": "Repérez les liens rompus vers des fichiers, des images et des ancres de titres au format GitHub dans vos documents Markdown. Sélectionnez un dossier de projet local pour vérifier ses liens dans votre navigateur."
+}

@@ -1324,6 +1324,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Penyemak Pautan Setempat Markdown",
+    slug: "markdown-local-link-checker",
+  },
+  {
+    category: "text",
     name: "Pratonton Markdown",
     slug: "markdown-previewer",
   },

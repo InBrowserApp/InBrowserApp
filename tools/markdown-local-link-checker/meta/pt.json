@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de links locais em Markdown",
+  "description": "Encontre links quebrados para arquivos, imagens e âncoras de títulos no estilo do GitHub em Markdown. Selecione uma pasta de projeto local e verifique os links no navegador."
+}

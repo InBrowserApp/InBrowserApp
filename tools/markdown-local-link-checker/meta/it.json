@@ -1,0 +1,4 @@
+{
+  "name": "Verifica dei link locali in Markdown",
+  "description": "Trova i link interrotti a file, immagini e ancore delle intestazioni in stile GitHub nei documenti Markdown. Seleziona una cartella di progetto locale e controlla i link nel browser."
+}

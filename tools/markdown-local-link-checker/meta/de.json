@@ -1,0 +1,4 @@
+{
+  "name": "Prüfung lokaler Markdown-Links",
+  "description": "Finde defekte Dateilinks, Bildverweise und Überschriftenanker im GitHub-Stil in Markdown. Wähle einen lokalen Projektordner und prüfe seine Links im Browser."
+}
