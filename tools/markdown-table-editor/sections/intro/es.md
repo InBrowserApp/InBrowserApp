@@ -15,4 +15,4 @@ Copia un rango de Excel o Google Sheets, abre «Importar tabla» y selecciona «
 
 ## Formato y alineación
 
-Las celdas admiten formato Markdown en línea, como negritas, enlaces y código. El editor escapa las barras verticales para que sigan formando parte del contenido de la celda. Los saltos de línea en las celdas importadas desde CSV o una hoja de cálculo se convierten en saltos de línea HTML. Con la opción predeterminada, la alineación depende de dónde se muestre la tabla.
+Las celdas admiten formato Markdown en línea, como negritas, enlaces y código. El editor escapa las barras verticales para que sigan formando parte del contenido de la celda. Los saltos de línea en las celdas importadas desde CSV o una hoja de cálculo se convierten en saltos de línea HTML. Con la opción predeterminada, la alineación depende de dónde se muestre la tabla. Si pasas la tabla a otro documento, copia también las definiciones de los enlaces por referencia que use.

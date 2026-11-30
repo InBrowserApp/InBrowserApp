@@ -30,14 +30,6 @@ const alignmentOptions = {
   right: "rightAlignment",
 } as const
 
-function numberedLabel(
-  template: string,
-  kind: "row" | "column",
-  index: number
-) {
-  return template.replace(`{${kind}}`, String(index + 1))
-}
-
 function replaceAt<T>(items: T[], index: number, value: T) {
   const next = [...items]
   next[index] = value
@@ -49,12 +41,19 @@ function removeAt<T>(items: T[], index: number) {
 }
 
 function DeleteButton({
+  id,
   label,
   onClick,
   disabled,
-}: Readonly<{ label: string; onClick: () => void; disabled?: boolean }>) {
+}: Readonly<{
+  id: string
+  label: string
+  onClick: () => void
+  disabled?: boolean
+}>) {
   return (
     <Button
+      id={id}
       type="button"
       variant="ghost"
       size="icon"
@@ -75,6 +74,47 @@ export default function MarkdownTableEditor({
   const [table, setTable] = useState(initialTable)
   const { rows, header, alignments } = table
   const output = formatTable(table)
+  const alignmentChoices = Object.entries(alignmentOptions).map(
+    ([value, label]) => (
+      <option key={value} value={value}>
+        {messages[label]}
+      </option>
+    )
+  )
+
+  function addRow() {
+    setTable({ ...table, rows: [...rows, alignments.map(() => "")] })
+  }
+
+  function addColumn() {
+    setTable({
+      alignments: [...alignments, "default"],
+      header: [...header, ""],
+      rows: rows.map((row) => [...row, ""]),
+    })
+  }
+
+  function deleteColumn(column: number) {
+    if (alignments.length === 2) {
+      document.getElementById(`${id}-header-0`)?.focus()
+    } else if (column === alignments.length - 1) {
+      document.getElementById(`${id}-delete-column-${column - 1}`)?.focus()
+    }
+    setTable({
+      alignments: removeAt(alignments, column),
+      header: removeAt(header, column),
+      rows: rows.map((row) => removeAt(row, column)),
+    })
+  }
+
+  function deleteRow(row: number) {
+    if (rows.length === 1) {
+      document.getElementById(`${id}-add-row`)?.focus()
+    } else if (row === rows.length - 1) {
+      document.getElementById(`${id}-delete-row-${row - 1}`)?.focus()
+    }
+    setTable({ ...table, rows: removeAt(rows, row) })
+  }
 
   function setCell(row: number, column: number, value: string) {
     const nextRow = replaceAt(rows[row]!, column, value)
@@ -88,15 +128,11 @@ export default function MarkdownTableEditor({
           <CardTitle id={`${id}-grid`}>{messages.grid}</CardTitle>
           <CardAction>
             <Button
+              id={`${id}-add-row`}
               type="button"
               variant="outline"
               size="sm"
-              onClick={() =>
-                setTable({
-                  ...table,
-                  rows: [...rows, alignments.map(() => "")],
-                })
-              }
+              onClick={addRow}
             >
               <Rows2 data-icon="inline-start" aria-hidden="true" />
               {messages.addRow}
@@ -105,13 +141,7 @@ export default function MarkdownTableEditor({
               type="button"
               variant="outline"
               size="sm"
-              onClick={() =>
-                setTable({
-                  alignments: [...alignments, "default"],
-                  header: [...header, ""],
-                  rows: rows.map((row) => [...row, ""]),
-                })
-              }
+              onClick={addColumn}
             >
               <Columns2 data-icon="inline-start" aria-hidden="true" />
               {messages.addColumn}
@@ -132,10 +162,10 @@ export default function MarkdownTableEditor({
               <thead className="sticky top-0 z-10 bg-muted">
                 <tr>
                   {alignments.map((alignment, column) => {
-                    const headerLabel = numberedLabel(
-                      messages.header,
-                      "column",
-                      column
+                    const columnNumber = String(column + 1)
+                    const headerLabel = messages.header.replace(
+                      "{column}",
+                      columnNumber
                     )
                     return (
                       <th
@@ -145,6 +175,7 @@ export default function MarkdownTableEditor({
                       >
                         <div className="grid gap-2">
                           <Input
+                            id={`${id}-header-${column}`}
                             type="text"
                             dir="auto"
                             aria-label={headerLabel}
@@ -164,10 +195,9 @@ export default function MarkdownTableEditor({
                           />
                           <div className="flex items-center gap-1">
                             <select
-                              aria-label={numberedLabel(
-                                messages.alignment,
-                                "column",
-                                column
+                              aria-label={messages.alignment.replace(
+                                "{column}",
+                                columnNumber
                               )}
                               className="h-8 min-w-0 flex-1 rounded-lg border border-input bg-background px-1.5 text-sm font-normal"
                               value={alignment}
@@ -182,30 +212,16 @@ export default function MarkdownTableEditor({
                                 })
                               }
                             >
-                              {Object.entries(alignmentOptions).map(
-                                ([value, label]) => (
-                                  <option key={value} value={value}>
-                                    {messages[label]}
-                                  </option>
-                                )
-                              )}
+                              {alignmentChoices}
                             </select>
                             <DeleteButton
+                              id={`${id}-delete-column-${column}`}
                               disabled={alignments.length === 1}
-                              label={numberedLabel(
-                                messages.deleteColumn,
-                                "column",
-                                column
+                              label={messages.deleteColumn.replace(
+                                "{column}",
+                                columnNumber
                               )}
-                              onClick={() =>
-                                setTable({
-                                  alignments: removeAt(alignments, column),
-                                  header: removeAt(header, column),
-                                  rows: rows.map((row) =>
-                                    removeAt(row, column)
-                                  ),
-                                })
-                              }
+                              onClick={() => deleteColumn(column)}
                             />
                           </div>
                         </div>
@@ -235,13 +251,12 @@ export default function MarkdownTableEditor({
                     ))}
                     <td className="w-px border-b px-1">
                       <DeleteButton
-                        label={numberedLabel(messages.deleteRow, "row", index)}
-                        onClick={() =>
-                          setTable({
-                            ...table,
-                            rows: removeAt(rows, index),
-                          })
-                        }
+                        id={`${id}-delete-row-${index}`}
+                        label={messages.deleteRow.replace(
+                          "{row}",
+                          String(index + 1)
+                        )}
+                        onClick={() => deleteRow(index)}
                       />
                     </td>
                   </tr>

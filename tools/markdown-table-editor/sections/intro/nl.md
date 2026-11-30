@@ -15,4 +15,4 @@ Kopieer een celbereik uit Excel of Google Spreadsheets, open ‘Tabel importeren
 
 ## Opmaak en uitlijning
 
-Gebruik Markdown-opmaak in cellen, zoals vette tekst, links en code. De editor zet een backslash voor verticale strepen zodat ze binnen de cel blijven. Regelafbrekingen uit CSV-gegevens of spreadsheetcellen worden HTML-regeleinden. Bij ‘Standaard’ bepaalt het programma waarin je de tabel bekijkt de uitlijning.
+Gebruik Markdown-opmaak in cellen, zoals vette tekst, links en code. De editor zet een backslash voor verticale strepen zodat ze binnen de cel blijven. Regelafbrekingen uit CSV-gegevens of spreadsheetcellen worden HTML-regeleinden. Bij ‘Standaard’ bepaalt het programma waarin je de tabel bekijkt de uitlijning. Als je de tabel naar een ander document verplaatst, kopieer dan ook de definities van de referentielinks in de tabel.

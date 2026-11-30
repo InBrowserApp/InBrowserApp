@@ -16,3 +16,5 @@ Excel veya Google E-Tablolar’dan bir hücre aralığını kopyalayın, “Tabl
 ## Biçimlendirme ve hizalama
 
 Hücrelerde kalın yazı, bağlantı ve satır içi kod gibi Markdown biçimlendirmelerini kullanabilirsiniz. Düzenleyici, dikey çizgilerin hücre içinde kalması için önlerine kaçış karakteri ekler. CSV verisinden veya elektronik tablodan aktarılan hücrelerdeki satır sonları HTML satır sonlarına dönüşür. Varsayılan hizalamayı Markdown’u görüntüleyen uygulama belirler.
+
+Tabloyu başka bir belgeye taşırken tabloda kullanılan referans türü bağlantıların tanımlarını da kopyalayın.

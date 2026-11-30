@@ -16,3 +16,5 @@ Salin rentang sel dari Excel atau Google Spreadsheet, buka Impor tabel, lalu pil
 ## Pemformatan dan perataan
 
 Sel mendukung sintaks Markdown sebaris seperti teks tebal, tautan, dan kode. Editor menyisipkan karakter escape sebelum garis vertikal (|) agar karakter tersebut tetap berada di dalam sel. Baris baru pada sel yang diimpor dari CSV atau spreadsheet diubah menjadi tag pemisah baris HTML. Jika memilih Bawaan, perataan ditentukan oleh perender Markdown.
+
+Saat memindahkan tabel ke dokumen lain, salin juga definisi tautan referensi yang digunakan di tabel.

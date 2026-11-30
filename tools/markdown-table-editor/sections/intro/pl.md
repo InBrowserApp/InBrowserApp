@@ -16,3 +16,5 @@ Skopiuj zakres z Excela lub Arkuszy Google, otwórz „Importuj tabelę” i wyb
 ## Formatowanie i wyrównanie
 
 W komórkach możesz stosować składnię Markdown, w tym pogrubienia, odnośniki i kod w wierszu. Edytor dodaje znak ucieczki przed pionowymi kreskami, dzięki czemu pozostają częścią komórki. Znaki nowego wiersza w komórkach z pliku CSV lub arkusza stają się znacznikami łamania wiersza HTML. Domyślne wyrównanie zależy od programu wyświetlającego Markdown.
+
+Przenosząc tabelę do innego dokumentu, skopiuj też definicje odnośników referencyjnych użytych w tabeli.

@@ -16,3 +16,5 @@ Copy a range from Excel or Google Sheets, open Import table, and select Spreadsh
 ## Formatting and alignment
 
 Cells accept inline Markdown such as bold text, links, and code. The editor escapes pipe characters so they stay inside the cell. Line breaks in imported CSV or spreadsheet cells become HTML line breaks. Default alignment leaves alignment up to the renderer.
+
+When moving a table to another document, copy any reference-style link definitions the table uses as well.

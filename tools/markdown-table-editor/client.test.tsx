@@ -66,4 +66,24 @@ describe("Markdown Table Editor", () => {
     expect(screen.queryByRole("dialog")).toBeNull()
     expect(output()).toBe("| Item | Quantity |\n| --- | --- |\n| Pen | 2 |")
   })
+
+  it("keeps focus within the editor when deleting the last controls", () => {
+    render(<MarkdownTableEditor messages={messages} />)
+    const addRow = screen.getByRole("button", { name: messages.addRow })
+    fireEvent.click(addRow)
+    fireEvent.click(screen.getByRole("button", { name: "Delete row 2" }))
+    const lastRow = screen.getByRole("button", { name: "Delete row 1" })
+    expect(document.activeElement).toBe(lastRow)
+    fireEvent.click(lastRow)
+    expect(document.activeElement).toBe(addRow)
+
+    fireEvent.click(screen.getByRole("button", { name: messages.addColumn }))
+    fireEvent.click(screen.getByRole("button", { name: "Delete column 3" }))
+    const lastColumn = screen.getByRole("button", { name: "Delete column 2" })
+    expect(document.activeElement).toBe(lastColumn)
+    fireEvent.click(lastColumn)
+    expect(document.activeElement).toBe(
+      screen.getByRole("textbox", { name: "Column 1 header" })
+    )
+  })
 })

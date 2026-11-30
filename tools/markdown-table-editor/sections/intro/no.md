@@ -15,4 +15,4 @@ Kopier et celleområde fra Excel eller Google Regneark, åpne «Importer tabell�
 
 ## Formatering og justering
 
-Bruk Markdown-formatering som fet skrift, lenker og kode i cellene. Redigeringsverktøyet setter en omvendt skråstrek foran loddrette streker, slik at de blir værende i cellen. Linjeskift i importerte CSV- eller regnearkceller blir til HTML-linjeskift. Med «Standard» bestemmer programmet som viser tabellen hvordan teksten justeres.
+Bruk Markdown-formatering som fet skrift, lenker og kode i cellene. Redigeringsverktøyet setter en omvendt skråstrek foran loddrette streker, slik at de blir værende i cellen. Linjeskift i importerte CSV- eller regnearkceller blir til HTML-linjeskift. Med «Standard» bestemmer programmet som viser tabellen hvordan teksten justeres. Når du flytter tabellen til et annet dokument, må du også kopiere definisjonene for eventuelle referanselenker i tabellen.

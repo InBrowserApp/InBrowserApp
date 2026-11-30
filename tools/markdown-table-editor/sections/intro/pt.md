@@ -15,4 +15,4 @@ Copie um intervalo do Excel ou do Google Sheets, abra “Importar tabela” e se
 
 ## Formatação e alinhamento
 
-As células aceitam formatação Markdown em linha, como negrito, links e código. O editor insere um caractere de escape antes das barras verticais para mantê-las dentro da célula. As quebras de linha nas células importadas de um CSV ou de uma planilha são convertidas em quebras de linha HTML. Na opção padrão, o alinhamento depende do aplicativo que exibe a tabela.
+As células aceitam formatação Markdown em linha, como negrito, links e código. O editor insere um caractere de escape antes das barras verticais para mantê-las dentro da célula. As quebras de linha nas células importadas de um CSV ou de uma planilha são convertidas em quebras de linha HTML. Na opção padrão, o alinhamento depende do aplicativo que exibe a tabela. Ao mover a tabela para outro documento, copie também as definições dos links por referência que ela usa.

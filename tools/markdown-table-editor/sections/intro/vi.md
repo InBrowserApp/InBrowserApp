@@ -16,3 +16,5 @@ Sao chép một vùng ô từ Excel hoặc Google Sheets, mở mục Nhập bả
 ## Định dạng và căn lề
 
 Các ô hỗ trợ Markdown nội dòng như chữ đậm, liên kết và mã. Trình chỉnh sửa thêm ký tự thoát trước dấu gạch đứng (|) để dấu này nằm trong cùng một ô. Các dấu xuống dòng trong ô được nhập từ CSV hoặc bảng tính sẽ trở thành thẻ xuống dòng HTML. Khi chọn Mặc định, công cụ hiển thị Markdown sẽ quyết định cách căn lề.
+
+Khi chuyển bảng sang tài liệu khác, hãy sao chép cả các định nghĩa của liên kết kiểu tham chiếu mà bảng sử dụng.

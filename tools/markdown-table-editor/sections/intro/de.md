@@ -15,4 +15,4 @@ Kopiere einen Zellbereich aus Excel oder Google Sheets, öffne „Tabelle import
 
 ## Formatierung und Ausrichtung
 
-Zellen unterstützen Markdown-Formatierung wie Fettschrift, Links und Code. Der Editor maskiert senkrechte Striche, damit sie innerhalb der Zelle bleiben. Zeilenumbrüche aus CSV-Daten oder kopierten Tabellenzellen werden zu HTML-Zeilenumbrüchen. Bei „Standard“ bestimmt die Anwendung, die die Tabelle anzeigt, die Ausrichtung.
+Zellen unterstützen Markdown-Formatierung wie Fettschrift, Links und Code. Der Editor maskiert senkrechte Striche, damit sie innerhalb der Zelle bleiben. Zeilenumbrüche aus CSV-Daten oder kopierten Tabellenzellen werden zu HTML-Zeilenumbrüchen. Bei „Standard“ bestimmt die Anwendung, die die Tabelle anzeigt, die Ausrichtung. Wenn du die Tabelle in ein anderes Dokument übernimmst, kopiere auch die Linkdefinitionen für die darin verwendeten Referenzlinks.

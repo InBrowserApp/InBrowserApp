@@ -30,7 +30,7 @@ const Guide = resolveLocale<AstroComponentFactory>(
 <ToolPageShell title={meta.name} description={meta.description}>
   <MarkdownTableEditor client:load messages={messages} />
 
-  <ToolArticle>
+  <ToolArticle className="[&_pre]:[direction:ltr]">
     <Guide />
   </ToolArticle>
 </ToolPageShell>

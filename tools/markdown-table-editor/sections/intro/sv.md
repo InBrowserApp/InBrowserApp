@@ -15,4 +15,4 @@ Kopiera ett cellområde från Excel eller Google Kalkylark, öppna ”Importera 
 
 ## Formatering och justering
 
-I cellerna kan du använda Markdown-formatering som fetstil, länkar och kod. Redigeraren sätter ett omvänt snedstreck före lodstreck så att de stannar i samma cell. Radbrytningar från CSV eller kalkylblad omvandlas till HTML-radbrytningar. Med ”Standard” avgör programmet som visar tabellen hur texten justeras.
+I cellerna kan du använda Markdown-formatering som fetstil, länkar och kod. Redigeraren sätter ett omvänt snedstreck före lodstreck så att de stannar i samma cell. Radbrytningar från CSV eller kalkylblad omvandlas till HTML-radbrytningar. Med ”Standard” avgör programmet som visar tabellen hur texten justeras. När du flyttar tabellen till ett annat dokument behöver du också kopiera definitionerna för eventuella referenslänkar i tabellen.

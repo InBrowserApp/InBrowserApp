@@ -20,8 +20,6 @@ const formats = {
   tsv: "spreadsheet",
 } as const
 
-type ImportError = "emptyImport" | "invalidMarkdown" | "invalidDelimited"
-
 export function ImportDialog({
   messages,
   onImport,
@@ -30,7 +28,7 @@ export function ImportDialog({
   const [open, setOpen] = useState(false)
   const [format, setFormat] = useState<InputFormat>("markdown")
   const [source, setSource] = useState("")
-  const [error, setError] = useState<ImportError>()
+  const [error, setError] = useState<ReturnType<typeof importTable>["error"]>()
 
   function loadTable() {
     const result = importTable(source, format)

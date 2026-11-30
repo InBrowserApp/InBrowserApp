@@ -47,7 +47,7 @@ describe("importTable", () => {
 
   it("keeps wider spreadsheet rows and treats commas as cell text", () => {
     expect(
-      importTable("Item\tQuantity\t\nPens, blue\t12\tIn stock\n", "tsv")
+      importTable("Item\tQuantity\nPens, blue\t12\tIn stock\n", "tsv")
     ).toEqual({
       table: {
         alignments: ["default", "default", "default"],
@@ -57,9 +57,23 @@ describe("importTable", () => {
     })
   })
 
+  it("preserves blank CSV records and escapes spreadsheet text as Markdown", () => {
+    const result = importTable('Name\n""\n*plain* \\| text\n', "csv")
+    expect(result).toEqual({
+      table: {
+        alignments: ["default"],
+        header: ["Name"],
+        rows: [[""], ["\\*plain\\* \\\\| text"]],
+      },
+    })
+    const slashes = "\\".repeat(3)
+    expect(formatTable(result.table!)).toBe(
+      "| Name |\n| --- |\n|  |\n| \\*plain\\* " + slashes + "| text |"
+    )
+  })
+
   it("reports invalid and empty inputs before replacing the grid", () => {
     expect(importTable("  \r\n", "markdown")).toEqual({ error: "emptyImport" })
-    expect(importTable('""', "csv")).toEqual({ error: "emptyImport" })
     expect(importTable("# Supplies", "markdown")).toEqual({
       error: "invalidMarkdown",
     })

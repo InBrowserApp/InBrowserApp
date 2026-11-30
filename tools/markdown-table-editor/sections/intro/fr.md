@@ -15,4 +15,4 @@ Copiez une plage de cellules depuis Excel ou Google Sheets, ouvrez « Importer u
 
 ## Mise en forme et alignement
 
-Les cellules acceptent la syntaxe Markdown en ligne, par exemple le gras, les liens et le code. L’éditeur ajoute un caractère d’échappement devant les barres verticales pour les conserver dans la cellule. Les retours à la ligne dans les cellules importées depuis un CSV ou un tableur sont convertis en sauts de ligne HTML. Avec l’option par défaut, l’alignement dépend de l’application qui affiche le tableau.
+Les cellules acceptent la syntaxe Markdown en ligne, par exemple le gras, les liens et le code. L’éditeur ajoute un caractère d’échappement devant les barres verticales pour les conserver dans la cellule. Les retours à la ligne dans les cellules importées depuis un CSV ou un tableur sont convertis en sauts de ligne HTML. Avec l’option par défaut, l’alignement dépend de l’application qui affiche le tableau. Si vous transférez le tableau dans un autre document, copiez aussi les définitions des liens par référence qu’il utilise.

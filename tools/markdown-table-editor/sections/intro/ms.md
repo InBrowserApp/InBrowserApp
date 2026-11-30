@@ -16,3 +16,5 @@ Salin julat sel daripada Excel atau Google Sheets, buka Import jadual, kemudian 
 ## Pemformatan dan penjajaran
 
 Sel menyokong sintaks Markdown sebaris seperti teks tebal, pautan dan kod. Penyunting menambah aksara lepas sebelum garis menegak (|) supaya garis itu kekal di dalam sel. Baris baharu dalam sel yang diimport daripada CSV atau hamparan ditukar kepada tag pemisah baris HTML. Jika Lalai dipilih, penjajaran ditentukan oleh pemapar Markdown.
+
+Apabila memindahkan jadual ke dokumen lain, salin juga takrif pautan jenis rujukan yang digunakan dalam jadual.
