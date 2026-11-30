@@ -23,10 +23,13 @@ export function makeGlb(
     " ".repeat(paddedJson - json.length),
   ]
   if (length) {
-    parts.push(
-      header(paddedBinary, 0x004e4942),
-      ...contents,
-      new Uint8Array(paddedBinary - length)
+    return new Blob(
+      parts.concat(
+        header(paddedBinary, 0x004e4942),
+        contents,
+        new Uint8Array(paddedBinary - length)
+      ),
+      { type: "model/gltf-binary" }
     )
   }
   return new Blob(parts, { type: "model/gltf-binary" })

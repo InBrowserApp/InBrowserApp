@@ -77,34 +77,25 @@ function Editor({
           }}
         >
           <fieldset className="grid gap-0.5" disabled={working}>
-            <label className="flex min-h-10 cursor-pointer items-center gap-2.5 text-sm font-medium">
-              <input
-                type="checkbox"
-                checked={settings.geometry}
-                onChange={(event) =>
-                  setSettings({
-                    ...settings,
-                    geometry: event.currentTarget.checked,
-                  })
-                }
-                className="size-4 accent-primary"
-              />
-              {m.geometry}
-            </label>
-            <label className="flex min-h-10 cursor-pointer items-center gap-2.5 text-sm font-medium">
-              <input
-                type="checkbox"
-                checked={settings.textures}
-                onChange={(event) =>
-                  setSettings({
-                    ...settings,
-                    textures: event.currentTarget.checked,
-                  })
-                }
-                className="size-4 accent-primary"
-              />
-              {m.textures}
-            </label>
+            {(["geometry", "textures"] as const).map((key) => (
+              <label
+                key={key}
+                className="flex min-h-10 cursor-pointer items-center gap-2.5 text-sm font-medium"
+              >
+                <input
+                  type="checkbox"
+                  checked={settings[key]}
+                  onChange={(event) =>
+                    setSettings({
+                      ...settings,
+                      [key]: event.currentTarget.checked,
+                    })
+                  }
+                  className="size-4 accent-primary"
+                />
+                {m[key]}
+              </label>
+            ))}
             {settings.textures && (
               <div className="grid min-w-0 gap-3 border-s ps-4 sm:grid-cols-2 sm:items-start">
                 <div className="grid gap-1.5">

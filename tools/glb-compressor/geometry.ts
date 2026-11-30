@@ -57,10 +57,7 @@ export function geometryLayouts(document: GlbDocument) {
     const view = document.bufferViews?.[index]
     if (!view || !users.every(({ accessor }) => !accessor.sparse)) continue
     const usedByVertices = users.some(({ index }) => vertices.has(index))
-    const [{ accessor, index: first }] = users as [
-      (typeof users)[number],
-      ...typeof users,
-    ]
+    const { accessor, index: first } = users[0]!
     const mode =
       users.length === 1 && indices.has(first) && !usedByVertices
         ? "INDICES"

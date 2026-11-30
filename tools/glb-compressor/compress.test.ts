@@ -2,6 +2,7 @@ import { align4, makeGlb, readGlb } from "@workspace/model-mesh/glb-container"
 import { MeshoptDecoder } from "meshoptimizer/decoder"
 import { expect, test, vi } from "vitest"
 import { compressGlb } from "./compress"
+import { storedRaster } from "./texture-metadata"
 import type { BufferRange, GlbDocument, Settings } from "./types"
 
 const settings: Settings = {
@@ -19,7 +20,7 @@ type Compressed = BufferRange & {
   mode: string
 }
 
-function fixture() {
+function fixture(additional: object = {}) {
   const parts: BlobPart[] = []
   const views: BufferRange[] = []
   let length = 0
@@ -98,6 +99,7 @@ function fixture() {
           animations: [
             { name: "Turn", samplers: [{ input: 2, output: 2 }], channels: [] },
           ],
+          ...additional,
         },
         parts,
         length
@@ -127,7 +129,7 @@ test("round trips vertex and index bytes and keeps animation and data textures",
   })
   expect(output.blob.size).toBeLessThan(file.size)
   expect(encoder).toHaveBeenCalledTimes(1)
-  expect(encoder).toHaveBeenCalledWith(expect.any(Blob), settings)
+  expect(encoder).toHaveBeenCalledWith(expect.any(Blob), settings, false)
   const source = readGlb(await file.arrayBuffer())
   const result = readGlb(await output.blob.arrayBuffer())
   const sourceJson = source.document as GlbDocument & { animations: unknown }
@@ -224,4 +226,46 @@ test("distinguishes malformed files, external resources and unmapped extensions"
       settings
     )
   ).toEqual({ kind: "unmapped" })
+})
+
+test("does not encode a color texture also referenced by extension data", async () => {
+  const model = fixture({
+    extensions: {
+      EXT_structural_metadata: {
+        propertyTextures: [{ properties: { Id: { index: 0, channels: [0] } } }],
+      },
+    },
+  })
+  const encode = vi.fn(async () => renderImage())
+  const result = await compressGlb(model, settings, encode)
+  expect(result).toMatchObject({
+    kind: "ready",
+    textures: 0,
+    extensions: [meshopt],
+  })
+  expect(encode).not.toHaveBeenCalled()
+})
+
+test("removes JPEG Exif metadata without altering the stored raster stream", async () => {
+  const jpeg = new Uint8Array([
+    0xff, 0xd8, 0xff, 0xe1, 0, 10, 69, 120, 105, 102, 0, 0, 10, 20, 0xff, 0xda,
+    30, 40, 0xff, 0xd9,
+  ])
+  const decoded = storedRaster(jpeg, "image/jpeg")
+  expect(decoded.hasAlpha).toBe(false)
+  expect(new Uint8Array(await decoded.blob.arrayBuffer())).toEqual(
+    new Uint8Array([0xff, 0xd8, 0xff, 0xda, 30, 40, 0xff, 0xd9])
+  )
+})
+
+test("removes PNG eXIf while detecting a transparent palette", async () => {
+  const signature = new Uint8Array([137, 80, 78, 71, 13, 10, 26, 10])
+  const exif = new Uint8Array([0, 0, 0, 0, 101, 88, 73, 102, 0, 0, 0, 0])
+  const alpha = new Uint8Array([0, 0, 0, 1, 116, 82, 78, 83, 0, 0, 0, 0, 0])
+  const png = new Uint8Array([...signature, ...exif, ...alpha])
+  const decoded = storedRaster(png, "image/png")
+  expect(decoded.hasAlpha).toBe(true)
+  expect(new Uint8Array(await decoded.blob.arrayBuffer())).toEqual(
+    new Uint8Array([...signature, ...alpha])
+  )
 })

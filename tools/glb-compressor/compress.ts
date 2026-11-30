@@ -111,12 +111,12 @@ export async function compressGlb(
         layout.byteStride,
         layout.mode,
         0
-      )
+      ) as Uint8Array<ArrayBuffer>
       if (packed.byteLength + 160 < raw.byteLength) {
         view.extensions = {
           [meshoptExtension]: {
             buffer: 0,
-            byteOffset: append(new Uint8Array(packed)),
+            byteOffset: append(packed),
             byteLength: packed.byteLength,
             ...layout,
           },
