@@ -1,51 +1,20 @@
-import type { FFmpeg } from "@ffmpeg/ffmpeg"
-// oxlint-disable-next-line import/default -- Vite returns the emitted worker URL.
-import classWorkerURL from "@ffmpeg/ffmpeg/worker?worker&url"
-import coreURL from "@ffmpeg/core?url"
-import compressedWasmURL from "@ffmpeg/core/wasm?gzip-url"
+import { openLocalMedia } from "@workspace/local-media"
 import { SAMPLE_RATE } from "@workspace/local-speech"
 import type { VideoFormat } from "./types"
 
 async function openMedia<T>(
   file: File,
   signal: AbortSignal,
-  run: (ffmpeg: FFmpeg, input: string) => Promise<T>
+  run: (
+    ffmpeg: Awaited<ReturnType<typeof openLocalMedia>>["ffmpeg"],
+    input: string
+  ) => Promise<T>
 ) {
-  if (import.meta.env.SSR)
-    throw new Error("Video processing requires a browser")
-  const { FFmpeg, FFFSType } = await import("@ffmpeg/ffmpeg")
-  signal.throwIfAborted()
-  const ffmpeg = new FFmpeg()
-  const stop = () => ffmpeg.terminate()
-  signal.addEventListener("abort", stop, { once: true })
-  let wasmURL: string | undefined
+  const { ffmpeg, input, close } = await openLocalMedia(file, signal)
   try {
-    const response = await fetch(compressedWasmURL, { signal })
-    if (!response.ok || !response.body)
-      throw new Error("FFmpeg download failed")
-    const wasm = response.body.pipeThrough(new DecompressionStream("gzip"))
-    wasmURL = URL.createObjectURL(
-      await new Response(wasm, {
-        headers: { "Content-Type": "application/wasm" },
-      }).blob()
-    )
-    signal.throwIfAborted()
-    await ffmpeg.load({ classWorkerURL, coreURL, wasmURL })
-    await ffmpeg.createDir("/input")
-    const input = "source-video"
-    const mounted = await ffmpeg.mount(
-      FFFSType.WORKERFS,
-      {
-        blobs: [{ name: input, data: file }],
-      },
-      "/input"
-    )
-    if (!mounted) throw new Error("Could not open video")
-    return await run(ffmpeg, `/input/${input}`)
+    return await run(ffmpeg, input)
   } finally {
-    signal.removeEventListener("abort", stop)
-    stop()
-    if (wasmURL) URL.revokeObjectURL(wasmURL)
+    close()
   }
 }
 

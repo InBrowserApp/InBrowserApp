@@ -1258,6 +1258,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "ตัวแปลงเสียงแบบ Lossless",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "ค้นหาบล็อกที่อยู่ MAC",
     slug: "mac-address-block-lookup",

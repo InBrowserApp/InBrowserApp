@@ -1,0 +1,21 @@
+{
+  "chooseFile": "무손실 오디오 파일 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 오디오 파일을 놓으세요",
+  "privacy": "오디오는 기기 내에서 처리됩니다.",
+  "reading": "오디오 포맷을 읽는 중…",
+  "unsupported": "16비트 또는 24비트 PCM WAV, FLAC, ALAC 파일을 선택하세요. AAC가 포함된 M4A 파일은 지원하지 않습니다.",
+  "readError": "이 파일을 열 수 없습니다. 다른 오디오 파일을 사용해 보세요.",
+  "convertError": "이 파일을 변환할 수 없습니다. 다른 출력 포맷을 사용해 보세요.",
+  "source": "원본 오디오",
+  "format": "포맷",
+  "sampleRate": "샘플률",
+  "bitDepth": "비트 심도",
+  "channels": "채널",
+  "depthValue": "{bits}비트",
+  "outputFormat": "변환할 포맷",
+  "convert": "오디오 변환",
+  "converting": "오디오 변환 중…",
+  "ready": "파일이 준비되었습니다.",
+  "download": "{format} 다운로드"
+}

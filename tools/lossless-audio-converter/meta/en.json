@@ -1,0 +1,4 @@
+{
+  "name": "Lossless Audio Converter",
+  "description": "Convert FLAC, WAV, and ALAC (M4A) files in your browser. Preserve the audio samples, sample rate, and channels of 16-bit or 24-bit recordings."
+}

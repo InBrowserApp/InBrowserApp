@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz bezstratny plik audio",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj plik audio",
+  "privacy": "Nagranie pozostaje na Twoim urządzeniu.",
+  "reading": "Rozpoznawanie formatu audio…",
+  "unsupported": "Wybierz 16- lub 24-bitowy plik WAV PCM, FLAC albo ALAC. Pliki M4A z dźwiękiem AAC nie są obsługiwane.",
+  "readError": "Nie udało się otworzyć pliku. Spróbuj użyć innego pliku audio.",
+  "convertError": "Nie udało się przekonwertować pliku. Wybierz inny format docelowy.",
+  "source": "Plik źródłowy",
+  "format": "Format",
+  "sampleRate": "Częstotliwość próbkowania",
+  "bitDepth": "Głębia bitowa",
+  "channels": "Kanały",
+  "depthValue": "{bits} bit",
+  "outputFormat": "Konwertuj na",
+  "convert": "Konwertuj audio",
+  "converting": "Konwertowanie nagrania…",
+  "ready": "Plik jest gotowy.",
+  "download": "Pobierz {format}"
+}

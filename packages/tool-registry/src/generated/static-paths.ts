@@ -23094,6 +23094,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "lossless-audio-converter",
+    language: "ar",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "de",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "en",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "es",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "fr",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "he",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "hi",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "id",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "it",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "ja",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "ko",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "ms",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "nl",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "no",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "pl",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "pt",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "ru",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "sv",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "th",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "tr",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "vi",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "mac-address-block-lookup",
     language: "ar",
   },

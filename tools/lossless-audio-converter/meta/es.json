@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de audio sin pérdida",
+  "description": "Convierte archivos FLAC, WAV y ALAC (M4A) en el navegador. Conserva las muestras, la frecuencia de muestreo y los canales de grabaciones de 16 o 24 bits."
+}

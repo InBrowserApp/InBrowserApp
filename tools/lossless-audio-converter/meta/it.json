@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore audio lossless",
+  "description": "Converti file FLAC, WAV e ALAC (M4A) nel browser. Mantieni i campioni audio, la frequenza di campionamento e i canali delle registrazioni a 16 o 24 bit."
+}
