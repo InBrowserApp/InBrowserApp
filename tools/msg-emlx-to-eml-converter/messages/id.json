@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih file MSG atau EMLX",
+  "changeFile": "Pilih file lain",
+  "dropHint": "atau seret file email ke sini",
+  "privacy": "Email Anda tetap di perangkat ini.",
+  "sample": "Coba contoh EMLX",
+  "converting": "Mengonversi email…",
+  "cancel": "Batal",
+  "ready": "File EML siap diunduh",
+  "download": "Unduh EML",
+  "invalid": "Pilih file email MSG atau EMLX yang dapat dibaca.",
+  "incomplete": "Ada bagian pesan atau lampiran yang hilang. Simpan salinan lengkap di aplikasi email Anda, lalu coba lagi.",
+  "unsupported": "File MSG jenis ini perlu dibuka di Outlook. Buka file di Outlook dan simpan sebagai EML jika opsi itu tersedia.",
+  "failed": "Email tidak dapat dikonversi. Muat ulang halaman dan coba lagi."
+}

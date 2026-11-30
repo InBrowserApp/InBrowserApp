@@ -1448,6 +1448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mouse-tester",
   },
   {
+    category: "document",
+    name: "Konverterer fra MSG og EMLX til EML",
+    slug: "msg-emlx-to-eml-converter",
+  },
+  {
     category: "crypto",
     name: "MurmurHash3 (x64 128-bit): hash tekst eller fil",
     slug: "murmurhash3-x64-128-hash-text-or-file",

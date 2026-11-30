@@ -1448,6 +1448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mouse-tester",
   },
   {
+    category: "document",
+    name: "MSG・EMLX を EML に変換",
+    slug: "msg-emlx-to-eml-converter",
+  },
+  {
     category: "crypto",
     name: "MurmurHash3 (x64 128-bit) テキストまたはファイルのハッシュ生成",
     slug: "murmurhash3-x64-128-hash-text-or-file",

@@ -1,0 +1,15 @@
+{
+  "chooseFile": "MSG veya EMLX dosyası seç",
+  "changeFile": "Başka dosya seç",
+  "dropHint": "veya e-posta dosyasını buraya bırakın",
+  "privacy": "E-postanız cihazınızda kalır.",
+  "sample": "Örnek EMLX dosyasını dene",
+  "converting": "E-posta dönüştürülüyor…",
+  "cancel": "İptal et",
+  "ready": "EML hazır",
+  "download": "EML indir",
+  "invalid": "Okunabilir bir MSG veya EMLX e-posta dosyası seçin.",
+  "incomplete": "Bu e-postanın veya bir ekinin bir bölümü eksik. E-posta uygulamanızda eksiksiz bir kopya kaydedip yeniden deneyin.",
+  "unsupported": "Bu MSG türü için Outlook gerekir. Dosyayı Outlook’ta açın ve seçenek varsa EML olarak kaydedin.",
+  "failed": "E-posta dönüştürülemedi. Sayfayı yenileyip yeniden deneyin."
+}

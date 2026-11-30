@@ -1,0 +1,15 @@
+{
+  "chooseFile": "选择 MSG 或 EMLX 文件",
+  "changeFile": "选择其他文件",
+  "dropHint": "或将邮件文件拖放到此处",
+  "privacy": "您的邮件始终保留在设备上。",
+  "sample": "试用 EMLX 示例",
+  "converting": "正在转换邮件…",
+  "cancel": "取消",
+  "ready": "EML 已准备好",
+  "download": "下载 EML",
+  "invalid": "请选择可读取的 MSG 或 EMLX 邮件文件。",
+  "incomplete": "邮件内容或附件不完整。请在邮件应用中保存完整副本后重试。",
+  "unsupported": "此类 MSG 文件需要使用 Outlook。请在 Outlook 中打开，并在支持时另存为 EML。",
+  "failed": "无法转换邮件。请刷新页面后重试。"
+}

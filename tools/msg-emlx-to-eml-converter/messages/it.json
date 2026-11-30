@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Scegli un file MSG o EMLX",
+  "changeFile": "Scegli un altro file",
+  "dropHint": "oppure trascina qui un file email",
+  "privacy": "La tua email rimane sul tuo dispositivo.",
+  "sample": "Prova un esempio EMLX",
+  "converting": "Conversione dell’email…",
+  "cancel": "Annulla",
+  "ready": "File EML pronto",
+  "download": "Scarica EML",
+  "invalid": "Scegli un file email MSG o EMLX leggibile.",
+  "incomplete": "Manca una parte del messaggio o un allegato. Salva una copia completa nell’app di posta e riprova.",
+  "unsupported": "Per aprire questo tipo di MSG serve Outlook. Aprilo in Outlook e salvalo come EML, se l’opzione è disponibile.",
+  "failed": "Impossibile convertire l’email. Ricarica la pagina e riprova."
+}

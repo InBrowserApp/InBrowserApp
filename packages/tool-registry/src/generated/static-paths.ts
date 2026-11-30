@@ -26590,6 +26590,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "msg-emlx-to-eml-converter",
+    language: "ar",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "de",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "en",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "es",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "fr",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "he",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "hi",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "id",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "it",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "ja",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "ko",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "ms",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "nl",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "no",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "pl",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "pt",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "ru",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "sv",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "th",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "tr",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "vi",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "msg-emlx-to-eml-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "murmurhash3-x64-128-hash-text-or-file",
     language: "ar",
   },

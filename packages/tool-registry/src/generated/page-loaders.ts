@@ -356,6 +356,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "monitor-gradient-test": () => import("@tool/monitor-gradient-test/page"),
   "morse-code-converter": () => import("@tool/morse-code-converter/page"),
   "mouse-tester": () => import("@tool/mouse-tester/page"),
+  "msg-emlx-to-eml-converter": () =>
+    import("@tool/msg-emlx-to-eml-converter/page"),
   "murmurhash3-x64-128-hash-text-or-file": () =>
     import("@tool/murmurhash3-x64-128-hash-text-or-file/page"),
   "murmurhash3-x86-128-hash-text-or-file": () =>

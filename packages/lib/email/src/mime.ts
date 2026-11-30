@@ -9,22 +9,19 @@ import {
   referencedImage,
 } from "./content"
 
-export async function parseMime(
-  bytes: Uint8Array,
-  format: "EML" | "EMLX",
-  options?: ParseOptions
-): Promise<Email> {
-  const notices: Notice[] = []
-  if (format === "EMLX") {
-    const end = bytes.indexOf(10)
-    const count = new TextDecoder().decode(bytes.subarray(0, end)).trim()
-    if (end < 0 || !/^\d+$/.test(count) || !Number.isSafeInteger(Number(count)))
-      throw new Error("invalid")
-    const length = Number(count)
-    if (length > bytes.length - end - 1) notices.push("partial")
-    bytes = bytes.subarray(end + 1, end + 1 + length)
+function emlxPayload(bytes: Uint8Array<ArrayBuffer>) {
+  const end = bytes.indexOf(10)
+  const count = new TextDecoder().decode(bytes.subarray(0, end)).trim()
+  if (end < 0 || !/^\d+$/.test(count) || !Number.isSafeInteger(Number(count)))
+    throw new Error("invalid")
+  const length = Number(count)
+  return {
+    bytes: bytes.subarray(end + 1, end + 1 + length),
+    truncated: length > bytes.length - end - 1,
   }
-  const source = new TextDecoder("latin1").decode(bytes)
+}
+
+function validateEmailHeader(source: string) {
   const header = source.split(/\r?\n\r?\n/, 1)[0]!
   if (
     !/^(?:subject|from|sender|to|date|mime-version|content-type|received|message-id):/im.test(
@@ -32,7 +29,12 @@ export async function parseMime(
     )
   )
     throw new Error("invalid")
-  if (/^x-apple-content-length:/im.test(source)) notices.push("partial")
+}
+
+function incompleteMime(bytes: Uint8Array) {
+  const source = new TextDecoder("latin1").decode(bytes)
+  validateEmailHeader(source)
+  if (/^x-apple-content-length:/im.test(source)) return true
   // A forgiving MIME parser can recover a truncated multipart, but should not
   // make a missing closing boundary look like a complete message.
   const unfolded = source.replace(/\r?\n[\t ]+/g, " ")
@@ -43,8 +45,67 @@ export async function parseMime(
     /^content-type:\s*multipart\/[^\r\n]+?\bboundary\s*=\s*(?:"([^"]+)"|([^;\s]+))/gim
   )) {
     const boundary = match[1] || match[2]!
-    if (!endings.has(`--${boundary}--`)) notices.push("partial")
+    if (!endings.has(`--${boundary}--`)) return true
   }
+  return false
+}
+
+function incompleteEmlx(source: string) {
+  const pending = [source]
+  while (pending.length) {
+    const part = pending.pop()!
+    const divider = /\r?\n\r?\n/.exec(part)
+    const header = (divider ? part.slice(0, divider.index) : part).replace(
+      /\r?\n[\t ]+/g,
+      " "
+    )
+    if (/^x-apple-content-length:/im.test(header)) return true
+    const multipart = /^content-type:\s*multipart\/[^\r\n]+/im.exec(header)
+    if (!multipart) continue
+    const boundary = /;\s*boundary\s*=\s*(?:"([^"]+)"|([^;\s]+))/i.exec(
+      multipart[0]
+    )
+    if (!boundary || !divider) return true
+    const marker = `--${boundary[1] || boundary[2]}`
+    const body = part.slice(divider.index + divider[0].length)
+    let start: number | undefined
+    let closed = false
+    for (const line of body.matchAll(/^--[^\r\n]*(?:\r?\n|$)/gm)) {
+      const delimiter = line[0].trimEnd()
+      if (delimiter !== marker && delimiter !== marker + "--") continue
+      if (start !== undefined) pending.push(body.slice(start, line.index))
+      if (delimiter === marker + "--") {
+        closed = true
+        break
+      }
+      start = line.index + line[0].length
+    }
+    if (!closed) return true
+  }
+  return false
+}
+
+export function readCompleteEmlx(bytes: Uint8Array<ArrayBuffer>) {
+  const message = emlxPayload(bytes)
+  if (message.truncated) throw new Error("incomplete")
+  const source = new TextDecoder("latin1").decode(message.bytes)
+  validateEmailHeader(source)
+  if (incompleteEmlx(source)) throw new Error("incomplete")
+  return message.bytes
+}
+
+export async function parseMime(
+  bytes: Uint8Array<ArrayBuffer>,
+  format: "EML" | "EMLX",
+  options?: ParseOptions
+): Promise<Email> {
+  const notices: Notice[] = []
+  if (format === "EMLX") {
+    const message = emlxPayload(bytes)
+    if (message.truncated) notices.push("partial")
+    bytes = message.bytes
+  }
+  if (incompleteMime(bytes)) notices.push("partial")
   const parsed = await PostalMime.parse(bytes, {
     forceRfc822Attachments: true,
     maxHeadersSize: Number.MAX_SAFE_INTEGER,

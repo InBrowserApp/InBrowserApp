@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih fail MSG atau EMLX",
+  "changeFile": "Pilih fail lain",
+  "dropHint": "atau seret dan lepaskan fail e-mel di sini",
+  "privacy": "E-mel kekal pada peranti anda.",
+  "sample": "Cuba fail contoh EMLX",
+  "converting": "Menukar e-mel…",
+  "cancel": "Batal",
+  "ready": "Fail EML sudah sedia",
+  "download": "Muat turun EML",
+  "invalid": "Pilih fail e-mel MSG atau EMLX yang boleh dibaca.",
+  "incomplete": "Sebahagian daripada e-mel ini atau lampirannya tiada. Simpan salinan lengkap dalam aplikasi e-mel anda dan cuba lagi.",
+  "unsupported": "Buka fail MSG jenis ini dalam Outlook dan simpan sebagai EML jika pilihan itu tersedia.",
+  "failed": "E-mel tidak dapat ditukar. Muat semula halaman ini dan cuba lagi."
+}
