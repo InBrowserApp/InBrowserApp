@@ -8,6 +8,7 @@
   },
   "dependencies": {
     "@tool/2fa-authenticator": "workspace:*",
+    "@tool/3d-model-comparison": "workspace:*",
     "@tool/3d-printing-cost-calculator": "workspace:*",
     "@tool/3mf-to-stl-converter": "workspace:*",
     "@tool/3mf-viewer": "workspace:*",

@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Perbandingan Model 3D",
+    slug: "3d-model-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "Kalkulator Kos Cetakan 3D",
     slug: "3d-printing-cost-calculator",
   },

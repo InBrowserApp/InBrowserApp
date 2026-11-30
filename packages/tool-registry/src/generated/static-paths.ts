@@ -94,6 +94,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "3d-model-comparison",
+    language: "ar",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "de",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "en",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "es",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "fr",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "he",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "hi",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "id",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "it",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "ja",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "ko",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "ms",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "nl",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "no",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "pl",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "pt",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "ru",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "sv",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "th",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "tr",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "vi",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "zh-CN",
+  },
+  {
+    slug: "3d-model-comparison",
+    language: "zh-TW",
+  },
+  {
     slug: "3d-printing-cost-calculator",
     language: "ar",
   },

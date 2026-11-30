@@ -136,6 +136,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "3d-model-comparison",
+    category: "3d-cad",
+    icon: "columns-2",
+    tags: [
+      "3d model",
+      "compare",
+      "mesh",
+      "stl",
+      "obj",
+      "glb",
+      "3mf",
+      "dimensions",
+      "triangle count",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة النماذج ثلاثية الأبعاد",
+        description:
+          "قارن نماذج STL وOBJ وGLB و3MF جنبًا إلى جنب. دوّر النموذجين وكبّرهما بالمقياس نفسه وقارن الأبعاد وعدد المثلثات وحجم كل ملف.",
+      },
+      de: {
+        name: "3D-Modellvergleich",
+        description:
+          "Vergleiche STL-, OBJ-, GLB- und 3MF-Modelle nebeneinander. Drehe und zoome beide im gleichen Maßstab und prüfe Abmessungen, Dreiecksanzahl und Dateigröße.",
+      },
+      en: {
+        name: "3D Model Comparison",
+        description:
+          "Compare STL, OBJ, GLB, and 3MF models side by side. Rotate and zoom both at the same scale, and check dimensions, triangle counts, and file sizes.",
+      },
+      es: {
+        name: "Comparación de modelos 3D",
+        description:
+          "Compara modelos STL, OBJ, GLB y 3MF en paralelo. Gira y amplía ambos a la misma escala y comprueba las dimensiones, el número de triángulos y el tamaño de los archivos.",
+      },
+      fr: {
+        name: "Comparaison de modèles 3D",
+        description:
+          "Comparez vos modèles STL, OBJ, GLB et 3MF côte à côte. Faites pivoter les deux modèles et zoomez à la même échelle, puis vérifiez leurs dimensions, le nombre de triangles et la taille des fichiers.",
+      },
+      he: {
+        name: "השוואת מודלים תלת־ממדיים",
+        description:
+          "השוו מודלים בפורמט STL, OBJ, GLB ו־3MF זה לצד זה. סובבו את שניהם ושנו את הזום באותו קנה מידה, ובדקו מידות, מספר משולשים וגודל קבצים.",
+      },
+      hi: {
+        name: "3D मॉडल की तुलना",
+        description:
+          "STL, OBJ, GLB और 3MF मॉडल की साथ-साथ तुलना करें। दोनों को एक ही स्केल पर घुमाएँ और ज़ूम करें, और उनके आयाम, त्रिभुजों की संख्या और फ़ाइल साइज़ जाँचें।",
+      },
+      id: {
+        name: "Perbandingan Model 3D",
+        description:
+          "Bandingkan model STL, OBJ, GLB, dan 3MF secara berdampingan. Putar dan perbesar kedua model dengan skala yang sama, lalu periksa dimensi, jumlah segitiga, dan ukuran file.",
+      },
+      it: {
+        name: "Confronto di modelli 3D",
+        description:
+          "Confronta modelli STL, OBJ, GLB e 3MF affiancati. Ruota entrambi e regola lo zoom alla stessa scala, poi controlla dimensioni, numero di triangoli e dimensione dei file.",
+      },
+      ja: {
+        name: "3D モデル比較",
+        description:
+          "STL、OBJ、GLB、3MF のモデルを並べて比較できます。同じスケールで両方のモデルを回転・拡大縮小し、寸法、三角形の数、ファイルサイズを確認できます。",
+      },
+      ko: {
+        name: "3D 모델 비교",
+        description:
+          "STL, OBJ, GLB, 3MF 모델을 나란히 비교하세요. 두 모델을 같은 배율에서 함께 회전하고 확대·축소하며, 치수, 삼각형 개수, 파일 크기를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Perbandingan Model 3D",
+        description:
+          "Bandingkan model STL, OBJ, GLB dan 3MF secara sebelah menyebelah. Putar dan zum kedua-duanya pada skala yang sama, serta semak dimensi, bilangan segi tiga dan saiz fail.",
+      },
+      nl: {
+        name: "3D-modellen vergelijken",
+        description:
+          "Vergelijk STL-, OBJ-, GLB- en 3MF-modellen naast elkaar. Draai beide modellen en zoom op dezelfde schaal. Controleer afmetingen, aantallen driehoeken en bestandsgroottes.",
+      },
+      no: {
+        name: "Sammenligning av 3D-modeller",
+        description:
+          "Sammenlign STL-, OBJ-, GLB- og 3MF-modeller side om side. Roter og zoom begge i samme målestokk, og sjekk mål, antall trekanter og filstørrelse.",
+      },
+      pl: {
+        name: "Porównanie modeli 3D",
+        description:
+          "Porównuj modele STL, OBJ, GLB i 3MF obok siebie. Obracaj i powiększaj oba w tej samej skali oraz sprawdzaj wymiary, liczbę trójkątów i rozmiar pliku.",
+      },
+      pt: {
+        name: "Comparação de modelos 3D",
+        description:
+          "Compare modelos STL, OBJ, GLB e 3MF lado a lado. Gire e amplie os dois na mesma escala e confira as dimensões, a contagem de triângulos e o tamanho dos arquivos.",
+      },
+      ru: {
+        name: "Сравнение 3D-моделей",
+        description:
+          "Сравнивайте модели STL, OBJ, GLB и 3MF рядом. Вращайте и масштабируйте их синхронно, проверяйте габариты, количество треугольников и размер файлов.",
+      },
+      sv: {
+        name: "Jämför 3D-modeller",
+        description:
+          "Jämför STL-, OBJ-, GLB- och 3MF-modeller sida vid sida. Rotera och zooma i samma skala och granska mått, antal trianglar och filstorlek.",
+      },
+      th: {
+        name: "เปรียบเทียบโมเดล 3 มิติ",
+        description:
+          "เปรียบเทียบโมเดล STL, OBJ, GLB และ 3MF แบบเคียงข้างกัน หมุนและซูมทั้งสองโมเดลด้วยมาตราส่วนเดียวกัน แล้วตรวจสอบขนาด จำนวนสามเหลี่ยม และขนาดไฟล์",
+      },
+      tr: {
+        name: "3B Model Karşılaştırma",
+        description:
+          "STL, OBJ, GLB ve 3MF modellerini yan yana karşılaştırın. İki modeli aynı ölçekte döndürüp yakınlaştırın. Boyutları, üçgen sayılarını ve dosya boyutlarını inceleyin.",
+      },
+      vi: {
+        name: "So sánh mô hình 3D",
+        description:
+          "Đặt các mô hình STL, OBJ, GLB và 3MF cạnh nhau để so sánh. Xoay và thu phóng cả hai theo cùng tỷ lệ, rồi kiểm tra kích thước, số tam giác và dung lượng tệp.",
+      },
+      "zh-CN": {
+        name: "3D 模型对比",
+        description:
+          "并排对比 STL、OBJ、GLB 和 3MF 模型。以相同比例同步旋转和缩放两个模型，并检查尺寸、三角面数和文件大小。",
+      },
+      "zh-TW": {
+        name: "3D 模型比較",
+        description:
+          "並排比較 STL、OBJ、GLB 和 3MF 模型。以相同比例同步旋轉及縮放兩個模型，並檢查尺寸、三角面數和檔案大小。",
+      },
+    },
+  },
+  {
     slug: "3d-printing-cost-calculator",
     category: "3d-cad",
     icon: "calculator",
@@ -65161,6 +65294,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "2FA 驗證器（TOTP/HOTP）",
         description:
           "使用設定金鑰、QR 碼或 Google Authenticator 匯出資料，在瀏覽器中產生兩步驟驗證的一次性驗證碼。",
+      },
+    },
+  },
+  "3d-model-comparison": {
+    slug: "3d-model-comparison",
+    category: "3d-cad",
+    icon: "columns-2",
+    tags: [
+      "3d model",
+      "compare",
+      "mesh",
+      "stl",
+      "obj",
+      "glb",
+      "3mf",
+      "dimensions",
+      "triangle count",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة النماذج ثلاثية الأبعاد",
+        description:
+          "قارن نماذج STL وOBJ وGLB و3MF جنبًا إلى جنب. دوّر النموذجين وكبّرهما بالمقياس نفسه وقارن الأبعاد وعدد المثلثات وحجم كل ملف.",
+      },
+      de: {
+        name: "3D-Modellvergleich",
+        description:
+          "Vergleiche STL-, OBJ-, GLB- und 3MF-Modelle nebeneinander. Drehe und zoome beide im gleichen Maßstab und prüfe Abmessungen, Dreiecksanzahl und Dateigröße.",
+      },
+      en: {
+        name: "3D Model Comparison",
+        description:
+          "Compare STL, OBJ, GLB, and 3MF models side by side. Rotate and zoom both at the same scale, and check dimensions, triangle counts, and file sizes.",
+      },
+      es: {
+        name: "Comparación de modelos 3D",
+        description:
+          "Compara modelos STL, OBJ, GLB y 3MF en paralelo. Gira y amplía ambos a la misma escala y comprueba las dimensiones, el número de triángulos y el tamaño de los archivos.",
+      },
+      fr: {
+        name: "Comparaison de modèles 3D",
+        description:
+          "Comparez vos modèles STL, OBJ, GLB et 3MF côte à côte. Faites pivoter les deux modèles et zoomez à la même échelle, puis vérifiez leurs dimensions, le nombre de triangles et la taille des fichiers.",
+      },
+      he: {
+        name: "השוואת מודלים תלת־ממדיים",
+        description:
+          "השוו מודלים בפורמט STL, OBJ, GLB ו־3MF זה לצד זה. סובבו את שניהם ושנו את הזום באותו קנה מידה, ובדקו מידות, מספר משולשים וגודל קבצים.",
+      },
+      hi: {
+        name: "3D मॉडल की तुलना",
+        description:
+          "STL, OBJ, GLB और 3MF मॉडल की साथ-साथ तुलना करें। दोनों को एक ही स्केल पर घुमाएँ और ज़ूम करें, और उनके आयाम, त्रिभुजों की संख्या और फ़ाइल साइज़ जाँचें।",
+      },
+      id: {
+        name: "Perbandingan Model 3D",
+        description:
+          "Bandingkan model STL, OBJ, GLB, dan 3MF secara berdampingan. Putar dan perbesar kedua model dengan skala yang sama, lalu periksa dimensi, jumlah segitiga, dan ukuran file.",
+      },
+      it: {
+        name: "Confronto di modelli 3D",
+        description:
+          "Confronta modelli STL, OBJ, GLB e 3MF affiancati. Ruota entrambi e regola lo zoom alla stessa scala, poi controlla dimensioni, numero di triangoli e dimensione dei file.",
+      },
+      ja: {
+        name: "3D モデル比較",
+        description:
+          "STL、OBJ、GLB、3MF のモデルを並べて比較できます。同じスケールで両方のモデルを回転・拡大縮小し、寸法、三角形の数、ファイルサイズを確認できます。",
+      },
+      ko: {
+        name: "3D 모델 비교",
+        description:
+          "STL, OBJ, GLB, 3MF 모델을 나란히 비교하세요. 두 모델을 같은 배율에서 함께 회전하고 확대·축소하며, 치수, 삼각형 개수, 파일 크기를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Perbandingan Model 3D",
+        description:
+          "Bandingkan model STL, OBJ, GLB dan 3MF secara sebelah menyebelah. Putar dan zum kedua-duanya pada skala yang sama, serta semak dimensi, bilangan segi tiga dan saiz fail.",
+      },
+      nl: {
+        name: "3D-modellen vergelijken",
+        description:
+          "Vergelijk STL-, OBJ-, GLB- en 3MF-modellen naast elkaar. Draai beide modellen en zoom op dezelfde schaal. Controleer afmetingen, aantallen driehoeken en bestandsgroottes.",
+      },
+      no: {
+        name: "Sammenligning av 3D-modeller",
+        description:
+          "Sammenlign STL-, OBJ-, GLB- og 3MF-modeller side om side. Roter og zoom begge i samme målestokk, og sjekk mål, antall trekanter og filstørrelse.",
+      },
+      pl: {
+        name: "Porównanie modeli 3D",
+        description:
+          "Porównuj modele STL, OBJ, GLB i 3MF obok siebie. Obracaj i powiększaj oba w tej samej skali oraz sprawdzaj wymiary, liczbę trójkątów i rozmiar pliku.",
+      },
+      pt: {
+        name: "Comparação de modelos 3D",
+        description:
+          "Compare modelos STL, OBJ, GLB e 3MF lado a lado. Gire e amplie os dois na mesma escala e confira as dimensões, a contagem de triângulos e o tamanho dos arquivos.",
+      },
+      ru: {
+        name: "Сравнение 3D-моделей",
+        description:
+          "Сравнивайте модели STL, OBJ, GLB и 3MF рядом. Вращайте и масштабируйте их синхронно, проверяйте габариты, количество треугольников и размер файлов.",
+      },
+      sv: {
+        name: "Jämför 3D-modeller",
+        description:
+          "Jämför STL-, OBJ-, GLB- och 3MF-modeller sida vid sida. Rotera och zooma i samma skala och granska mått, antal trianglar och filstorlek.",
+      },
+      th: {
+        name: "เปรียบเทียบโมเดล 3 มิติ",
+        description:
+          "เปรียบเทียบโมเดล STL, OBJ, GLB และ 3MF แบบเคียงข้างกัน หมุนและซูมทั้งสองโมเดลด้วยมาตราส่วนเดียวกัน แล้วตรวจสอบขนาด จำนวนสามเหลี่ยม และขนาดไฟล์",
+      },
+      tr: {
+        name: "3B Model Karşılaştırma",
+        description:
+          "STL, OBJ, GLB ve 3MF modellerini yan yana karşılaştırın. İki modeli aynı ölçekte döndürüp yakınlaştırın. Boyutları, üçgen sayılarını ve dosya boyutlarını inceleyin.",
+      },
+      vi: {
+        name: "So sánh mô hình 3D",
+        description:
+          "Đặt các mô hình STL, OBJ, GLB và 3MF cạnh nhau để so sánh. Xoay và thu phóng cả hai theo cùng tỷ lệ, rồi kiểm tra kích thước, số tam giác và dung lượng tệp.",
+      },
+      "zh-CN": {
+        name: "3D 模型对比",
+        description:
+          "并排对比 STL、OBJ、GLB 和 3MF 模型。以相同比例同步旋转和缩放两个模型，并检查尺寸、三角面数和文件大小。",
+      },
+      "zh-TW": {
+        name: "3D 模型比較",
+        description:
+          "並排比較 STL、OBJ、GLB 和 3MF 模型。以相同比例同步旋轉及縮放兩個模型，並檢查尺寸、三角面數和檔案大小。",
       },
     },
   },

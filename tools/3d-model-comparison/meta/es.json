@@ -1,0 +1,4 @@
+{
+  "name": "Comparación de modelos 3D",
+  "description": "Compara modelos STL, OBJ, GLB y 3MF en paralelo. Gira y amplía ambos a la misma escala y comprueba las dimensiones, el número de triángulos y el tamaño de los archivos."
+}

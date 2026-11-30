@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "השוואת מודלים תלת־ממדיים",
+    slug: "3d-model-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "מחשבון עלות הדפסת תלת־ממד",
     slug: "3d-printing-cost-calculator",
   },

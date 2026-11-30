@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D 모델 비교",
+    slug: "3d-model-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "3D 프린팅 비용 계산기",
     slug: "3d-printing-cost-calculator",
   },

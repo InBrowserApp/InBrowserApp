@@ -1,0 +1,4 @@
+{
+  "name": "3D Model Comparison",
+  "description": "Compare STL, OBJ, GLB, and 3MF models side by side. Rotate and zoom both at the same scale, and check dimensions, triangle counts, and file sizes."
+}

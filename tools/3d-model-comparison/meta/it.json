@@ -1,0 +1,4 @@
+{
+  "name": "Confronto di modelli 3D",
+  "description": "Confronta modelli STL, OBJ, GLB e 3MF affiancati. Ruota entrambi e regola lo zoom alla stessa scala, poi controlla dimensioni, numero di triangoli e dimensione dei file."
+}

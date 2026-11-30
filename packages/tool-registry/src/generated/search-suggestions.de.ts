@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D-Modellvergleich",
+    slug: "3d-model-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "3D-Druckkostenrechner",
     slug: "3d-printing-cost-calculator",
   },
