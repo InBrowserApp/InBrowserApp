@@ -1,0 +1,15 @@
+{
+  "chooseFile": "MBOX dosyası seç",
+  "changeFile": "Başka dosya seç",
+  "dropHint": "veya posta kutusu dosyasını buraya bırakın",
+  "privacy": "Posta kutunuz cihazınızda kalır.",
+  "sample": "Örnek dosyayı dene",
+  "indexing": "Posta kutusu okunuyor…",
+  "converting": "ZIP dosyası oluşturuluyor…",
+  "cancel": "İptal et",
+  "ready": "ZIP hazır",
+  "messageCount": "ZIP dosyasındaki ileti sayısı",
+  "download": "ZIP indir",
+  "invalid": "MBOX iletisi bulunamadı. Posta kutunuz bir ZIP arşivindeyse önce arşivi açın, ardından içindeki MBOX dosyasını seçin.",
+  "failed": "ZIP dosyası oluşturulamadı. Daha küçük bir posta kutusu seçin veya diğer sekmeleri kapatıp yeniden deneyin."
+}

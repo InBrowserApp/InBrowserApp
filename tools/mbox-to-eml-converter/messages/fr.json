@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Choisir un fichier MBOX",
+  "changeFile": "Choisir un autre fichier",
+  "dropHint": "ou déposez une boîte aux lettres ici",
+  "privacy": "Votre boîte aux lettres reste sur votre appareil.",
+  "sample": "Essayer un exemple",
+  "indexing": "Lecture de la boîte aux lettres…",
+  "converting": "Création du ZIP…",
+  "cancel": "Annuler",
+  "ready": "ZIP prêt",
+  "messageCount": "Messages dans le ZIP",
+  "download": "Télécharger le ZIP",
+  "invalid": "Aucun message MBOX trouvé. Si votre boîte aux lettres se trouve dans un fichier ZIP, décompressez-le d’abord, puis choisissez le fichier MBOX qu’il contient.",
+  "failed": "Impossible de créer le ZIP. Essayez une boîte aux lettres plus petite ou fermez d’autres onglets avant de réessayer."
+}

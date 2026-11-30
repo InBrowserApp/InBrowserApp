@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Välj MBOX-fil",
+  "changeFile": "Välj en annan fil",
+  "dropHint": "eller släpp filen här",
+  "privacy": "Brevlådefilen stannar på din enhet.",
+  "sample": "Prova ett exempel",
+  "indexing": "Läser in brevlådan…",
+  "converting": "Skapar ZIP-fil…",
+  "cancel": "Avbryt",
+  "ready": "ZIP-filen är klar",
+  "messageCount": "Meddelanden i ZIP-filen",
+  "download": "Ladda ner ZIP",
+  "invalid": "Inga MBOX-meddelanden hittades. Om brevlådan finns i en ZIP-fil, packa upp den först och välj MBOX-filen i arkivet.",
+  "failed": "Det gick inte att skapa ZIP-filen. Prova med en mindre brevlåda eller stäng andra flikar och försök igen."
+}

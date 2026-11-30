@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Selecionar arquivo MBOX",
+  "changeFile": "Selecionar outro arquivo",
+  "dropHint": "ou arraste o arquivo para cá",
+  "privacy": "Sua caixa de correio fica no seu dispositivo.",
+  "sample": "Testar com um exemplo",
+  "indexing": "Lendo a caixa de correio…",
+  "converting": "Criando o ZIP…",
+  "cancel": "Cancelar",
+  "ready": "ZIP pronto",
+  "messageCount": "Mensagens no ZIP",
+  "download": "Baixar ZIP",
+  "invalid": "Nenhuma mensagem MBOX encontrada. Se a caixa de correio veio em um arquivo ZIP, extraia o conteúdo e selecione o arquivo MBOX.",
+  "failed": "Não foi possível criar o ZIP. Tente usar uma caixa de correio menor ou feche outras abas e tente novamente."
+}

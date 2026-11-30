@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih file MBOX",
+  "changeFile": "Pilih file lain",
+  "dropHint": "atau seret file kotak surat ke sini",
+  "privacy": "Kotak surat Anda tetap di perangkat ini.",
+  "sample": "Coba file contoh",
+  "indexing": "Membaca kotak surat…",
+  "converting": "Membuat file ZIP…",
+  "cancel": "Batal",
+  "ready": "File ZIP siap diunduh",
+  "messageCount": "Pesan dalam ZIP",
+  "download": "Unduh ZIP",
+  "invalid": "Tidak ada pesan MBOX yang ditemukan. Jika kotak surat Anda ada dalam file ZIP, ekstrak dahulu lalu pilih file MBOX di dalamnya.",
+  "failed": "File ZIP gagal dibuat. Coba gunakan file kotak surat yang lebih kecil atau tutup tab lain, lalu coba lagi."
+}

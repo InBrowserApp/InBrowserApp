@@ -1,0 +1,4 @@
+{
+  "name": "MBOX 转 EML 转换器",
+  "description": "将来自 Gmail（Google Takeout）、Thunderbird 或 Apple Mail 的 MBOX 邮件归档转换为独立的 EML 文件，保留附件并打包为 ZIP 下载。"
+}

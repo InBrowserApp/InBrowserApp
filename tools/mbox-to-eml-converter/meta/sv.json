@@ -1,0 +1,4 @@
+{
+  "name": "Konverterare från MBOX till EML",
+  "description": "Konvertera MBOX-arkiv från Gmail (Google Takeout), Thunderbird eller Apple Mail till separata EML-filer. Ladda ner alla meddelanden i en ZIP-fil med bilagorna kvar."
+}

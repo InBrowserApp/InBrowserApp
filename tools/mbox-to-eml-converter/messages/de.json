@@ -1,0 +1,15 @@
+{
+  "chooseFile": "MBOX-Datei auswählen",
+  "changeFile": "Andere Datei auswählen",
+  "dropHint": "oder eine Postfachdatei hier ablegen",
+  "privacy": "Dein Postfach bleibt auf deinem Gerät.",
+  "sample": "Beispiel ausprobieren",
+  "indexing": "Postfach wird eingelesen …",
+  "converting": "ZIP-Datei wird erstellt …",
+  "cancel": "Abbrechen",
+  "ready": "ZIP-Datei ist fertig",
+  "messageCount": "E-Mails in der ZIP-Datei",
+  "download": "ZIP herunterladen",
+  "invalid": "Keine Nachrichten im MBOX-Format gefunden. Entpacke ein ZIP-Archiv zuerst und wähle dann die darin enthaltene MBOX-Datei aus.",
+  "failed": "Die ZIP-Datei konnte nicht erstellt werden. Versuche es mit einem kleineren Postfach oder schließe andere Tabs und versuche es erneut."
+}

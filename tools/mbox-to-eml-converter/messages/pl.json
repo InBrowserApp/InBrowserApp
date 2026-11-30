@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Wybierz plik MBOX",
+  "changeFile": "Wybierz inny plik",
+  "dropHint": "lub przeciągnij i upuść tutaj plik skrzynki",
+  "privacy": "Plik skrzynki pozostaje na Twoim urządzeniu.",
+  "sample": "Wypróbuj na przykładzie",
+  "indexing": "Odczytywanie skrzynki pocztowej…",
+  "converting": "Tworzenie archiwum ZIP…",
+  "cancel": "Anuluj",
+  "ready": "Archiwum ZIP gotowe",
+  "messageCount": "Wiadomości w archiwum",
+  "download": "Pobierz ZIP",
+  "invalid": "Nie znaleziono wiadomości w formacie MBOX. Jeśli skrzynka jest w archiwum ZIP, najpierw je rozpakuj i wybierz znajdujący się w nim plik MBOX.",
+  "failed": "Nie udało się utworzyć archiwum ZIP. Wybierz mniejszy plik skrzynki lub zamknij inne karty i spróbuj ponownie."
+}

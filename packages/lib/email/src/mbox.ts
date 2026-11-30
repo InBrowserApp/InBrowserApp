@@ -148,11 +148,19 @@ export async function indexMbox(file: Blob) {
 }
 
 export async function readMboxMessage(file: Blob, entry: Entry) {
+  const raw = await readMboxBytes(file, entry, false)
+  return parseMime(raw, "EML", { attachmentBytes: "all" })
+}
+
+export function readMboxEml(file: Blob, entry: Entry) {
+  return readMboxBytes(file, entry, true)
+}
+
+async function readMboxBytes(file: Blob, entry: Entry, trimPadding: boolean) {
   const raw = new Uint8Array(
     await file.slice(entry.start, entry.end).arrayBuffer()
   )
-  if (entry.byteCounted)
-    return parseMime(raw, "EML", { attachmentBytes: "all" })
+  if (entry.byteCounted) return raw
   let preserved = 0
   let cursor = 0
   let body = false
@@ -172,13 +180,14 @@ export async function readMboxMessage(file: Blob, entry: Entry) {
     if (
       (end === cursor + 1 && raw[cursor] === 10) ||
       (end === cursor + 2 && raw[cursor] === 13 && raw[cursor + 1] === 10)
-    )
+    ) {
+      // MBOX adds a blank line after each message. Keep the header separator.
+      if (trimPadding && body && end === raw.length) break
       body = true
+    }
     if (lineStart !== preserved) raw.copyWithin(preserved, lineStart, end)
     preserved += end - lineStart
     cursor = end
   }
-  return parseMime(raw.subarray(0, preserved), "EML", {
-    attachmentBytes: "all",
-  })
+  return raw.subarray(0, preserved)
 }

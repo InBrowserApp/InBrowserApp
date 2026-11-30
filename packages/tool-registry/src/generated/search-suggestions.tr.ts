@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "MBOX’tan EML’ye Dönüştürücü",
+    slug: "mbox-to-eml-converter",
+  },
+  {
+    category: "document",
     name: "MBOX Görüntüleyici",
     slug: "mbox-viewer",
   },

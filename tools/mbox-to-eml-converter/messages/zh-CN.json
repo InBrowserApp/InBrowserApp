@@ -1,0 +1,15 @@
+{
+  "chooseFile": "选择 MBOX 文件",
+  "changeFile": "选择其他文件",
+  "dropHint": "或将邮箱文件拖放到此处",
+  "privacy": "您的邮箱文件始终保留在设备上。",
+  "sample": "试用示例",
+  "indexing": "正在读取邮箱…",
+  "converting": "正在创建 ZIP…",
+  "cancel": "取消",
+  "ready": "ZIP 已准备好",
+  "messageCount": "ZIP 中的邮件数",
+  "download": "下载 ZIP",
+  "invalid": "未找到 MBOX 邮件。如果邮箱包含在 ZIP 文件中，请先解压，再选择其中的 MBOX 文件。",
+  "failed": "无法创建 ZIP。请尝试使用较小的邮箱文件，或关闭其他标签页后重试。"
+}

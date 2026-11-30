@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Choose MBOX file",
+  "changeFile": "Choose another file",
+  "dropHint": "or drop a mailbox here",
+  "privacy": "Your mailbox stays on your device.",
+  "sample": "Try a sample",
+  "indexing": "Reading mailbox…",
+  "converting": "Creating ZIP…",
+  "cancel": "Cancel",
+  "ready": "ZIP ready",
+  "messageCount": "Messages in ZIP",
+  "download": "Download ZIP",
+  "invalid": "No MBOX messages found. If your mailbox came in a ZIP file, extract it first and choose the MBOX file inside.",
+  "failed": "The ZIP could not be created. Try a smaller mailbox or close other tabs and try again."
+}

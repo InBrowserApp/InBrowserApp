@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Elegir archivo MBOX",
+  "changeFile": "Elegir otro archivo",
+  "dropHint": "o suelta aquí un buzón",
+  "privacy": "Tu buzón permanece en tu dispositivo.",
+  "sample": "Probar con un ejemplo",
+  "indexing": "Leyendo el buzón…",
+  "converting": "Creando el ZIP…",
+  "cancel": "Cancelar",
+  "ready": "ZIP listo",
+  "messageCount": "Mensajes en el ZIP",
+  "download": "Descargar ZIP",
+  "invalid": "No se encontraron mensajes MBOX. Si el buzón venía en un ZIP, descomprímelo y selecciona el archivo MBOX que contiene.",
+  "failed": "No se pudo crear el ZIP. Prueba con un buzón más pequeño o cierra otras pestañas y vuelve a intentarlo."
+}
