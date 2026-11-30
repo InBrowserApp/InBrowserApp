@@ -10,4 +10,4 @@
 
 ## 为发行准备 EPUB
 
-浏览器中没有发现问题的报告可作为有用的初步检查。此工具使用基于浏览器的 EPUBCheck-TS 实现。如需进行正式的合规性检查，请运行 [W3C 官方 EPUBCheck](https://www.w3.org/publishing/epubcheck/)，并查看发行商的要求。格式检查针对 EPUB 格式。请在 [EPUB 阅读器](/{guide.stem}/tools/epub-reader/)中打开电子书，检查排版和阅读顺序，并另行检查无障碍支持。
+浏览器中没有发现问题的报告可作为有用的初步检查。此工具使用基于浏览器的 EPUBCheck-TS 实现。如需进行正式的合规性检查，请运行 [W3C 官方 EPUBCheck](https://www.w3.org/publishing/epubcheck/)，并查看发行商的要求。格式检查针对 EPUB 格式。请在 [EPUB 阅读器](/zh-CN/tools/epub-reader/)中打开电子书，检查排版和阅读顺序，并另行检查无障碍支持。

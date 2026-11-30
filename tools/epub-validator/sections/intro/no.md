@@ -10,4 +10,4 @@ Last ned hele JSON-rapporten for å dele den med en redaktør eller ta vare på 
 
 ## Gjør en EPUB klar til distribusjon
 
-En rapport uten feil eller advarsler er en god første sjekk. Verktøyet bruker EPUBCheck-TS, en implementasjon som kjører i nettleseren. Bruk [W3Cs offisielle EPUBCheck](https://www.w3.org/publishing/epubcheck/) for å kontrollere formelt at filen følger spesifikasjonen, og undersøk kravene hos distributøren din. Valideringen gjelder EPUB-formatet. Åpne boken i en [EPUB-leser](/{guide.stem}/tools/epub-reader/) for å se over layouten og leserekkefølgen, og kontroller tilgjengeligheten separat.
+En rapport uten feil eller advarsler er en god første sjekk. Verktøyet bruker EPUBCheck-TS, en implementasjon som kjører i nettleseren. Bruk [W3Cs offisielle EPUBCheck](https://www.w3.org/publishing/epubcheck/) for å kontrollere formelt at filen følger spesifikasjonen, og undersøk kravene hos distributøren din. Valideringen gjelder EPUB-formatet. Åpne boken i en [EPUB-leser](/no/tools/epub-reader/) for å se over layouten og leserekkefølgen, og kontroller tilgjengeligheten separat.

@@ -12,4 +12,4 @@ Unduh laporan JSON lengkap untuk dibagikan kepada penyunting atau disimpan sebag
 
 Laporan tanpa kesalahan atau peringatan berguna sebagai pemeriksaan awal. Alat ini menggunakan EPUBCheck-TS yang berjalan di browser. Untuk pemeriksaan kesesuaian standar secara formal, periksa persyaratan distributor dan jalankan [EPUBCheck resmi dari W3C](https://www.w3.org/publishing/epubcheck/).
 
-Validasi memeriksa format EPUB. Tinjau aksesibilitas secara terpisah, lalu lihat tata letak dan urutan baca buku dengan [Pembaca EPUB](/{guide.stem}/tools/epub-reader/).
+Validasi memeriksa format EPUB. Tinjau aksesibilitas secara terpisah, lalu lihat tata letak dan urutan baca buku dengan [Pembaca EPUB](/id/tools/epub-reader/).

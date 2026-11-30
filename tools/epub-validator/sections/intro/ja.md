@@ -10,4 +10,4 @@
 
 ## 配信用に EPUB を準備する
 
-ブラウザーで問題が見つからなかったレポートは、最初の確認として役立ちます。このツールはブラウザー上で動作する EPUBCheck-TS 実装を使用しています。正式な適合性検証には [W3C 公式 EPUBCheck](https://www.w3.org/publishing/epubcheck/) を実行し、配信先の要件も確認してください。検証の対象は EPUB の形式です。[EPUB リーダー](/{guide.stem}/tools/epub-reader/)で本を開いてレイアウトと読書順序を確認し、アクセシビリティも別途確認してください。
+ブラウザーで問題が見つからなかったレポートは、最初の確認として役立ちます。このツールはブラウザー上で動作する EPUBCheck-TS 実装を使用しています。正式な適合性検証には [W3C 公式 EPUBCheck](https://www.w3.org/publishing/epubcheck/) を実行し、配信先の要件も確認してください。検証の対象は EPUB の形式です。[EPUB リーダー](/ja/tools/epub-reader/)で本を開いてレイアウトと読書順序を確認し、アクセシビリティも別途確認してください。

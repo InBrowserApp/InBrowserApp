@@ -12,4 +12,4 @@ Tải báo cáo JSON đầy đủ xuống để gửi cho biên tập viên ho�
 
 Báo cáo trên trình duyệt không ghi nhận lỗi hay cảnh báo là kết quả kiểm tra bước đầu. Công cụ này sử dụng EPUBCheck-TS chạy ngay trong trình duyệt. Khi cần kiểm tra chính thức xem tệp có tuân thủ tiêu chuẩn EPUB hay không, hãy xem yêu cầu của nhà phân phối và chạy [EPUBCheck chính thức của W3C](https://www.w3.org/publishing/epubcheck/).
 
-Công cụ kiểm tra định dạng EPUB. Đánh giá khả năng tiếp cận riêng và mở sách để xem bố cục và thứ tự đọc bằng [Trình đọc EPUB](/{guide.stem}/tools/epub-reader/).
+Công cụ kiểm tra định dạng EPUB. Đánh giá khả năng tiếp cận riêng và mở sách để xem bố cục và thứ tự đọc bằng [Trình đọc EPUB](/vi/tools/epub-reader/).
