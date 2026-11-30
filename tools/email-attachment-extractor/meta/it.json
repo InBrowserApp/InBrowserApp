@@ -1,4 +1,4 @@
 {
   "name": "Estrattore di allegati email",
-  "description": "Estrai file incorporati da email EML, EMLX e MSG nel browser. Scarica singoli allegati o i file selezionati in formato ZIP, senza caricare la tua email."
+  "description": "Estrai allegati da email EML, EMLX e MSG o esportali in blocco da un archivio MBOX di Gmail scaricato con Google Takeout. Scarica singoli file o uno ZIP dal browser."
 }

@@ -34,23 +34,6 @@ function validateEmailHeader(source: string) {
 function incompleteMime(bytes: Uint8Array) {
   const source = new TextDecoder("latin1").decode(bytes)
   validateEmailHeader(source)
-  if (/^x-apple-content-length:/im.test(source)) return true
-  // A forgiving MIME parser can recover a truncated multipart, but should not
-  // make a missing closing boundary look like a complete message.
-  const unfolded = source.replace(/\r?\n[\t ]+/g, " ")
-  const endings = new Set(
-    Array.from(source.matchAll(/^--[^\r\n]+/gm), (match) => match[0].trimEnd())
-  )
-  for (const match of unfolded.matchAll(
-    /^content-type:\s*multipart\/[^\r\n]+?\bboundary\s*=\s*(?:"([^"]+)"|([^;\s]+))/gim
-  )) {
-    const boundary = match[1] || match[2]!
-    if (!endings.has(`--${boundary}--`)) return true
-  }
-  return false
-}
-
-function incompleteEmlx(source: string) {
   const pending = [source]
   while (pending.length) {
     const part = pending.pop()!
@@ -60,11 +43,14 @@ function incompleteEmlx(source: string) {
       " "
     )
     if (/^x-apple-content-length:/im.test(header)) return true
-    const multipart = /^content-type:\s*multipart\/[^\r\n]+/im.exec(header)
-    if (!multipart) continue
-    const boundary = /;\s*boundary\s*=\s*(?:"([^"]+)"|([^;\s]+))/i.exec(
-      multipart[0]
-    )
+    const type = /^content-type:\s*([^\r\n]+)/im.exec(header)?.[1] ?? ""
+    if (divider && /^message\/rfc822(?:[;\s]|$)/i.test(type)) {
+      const encoding = /^content-transfer-encoding:\s*(\S+)/im.exec(header)?.[1]
+      if (!encoding || /^(?:7bit|8bit|binary)$/i.test(encoding))
+        pending.push(part.slice(divider.index + divider[0].length))
+    }
+    if (!/^multipart\//i.test(type)) continue
+    const boundary = /;\s*boundary\s*=\s*(?:"([^"]+)"|([^;\s]+))/i.exec(type)
     if (!boundary || !divider) return true
     const marker = `--${boundary[1] || boundary[2]}`
     const body = part.slice(divider.index + divider[0].length)
@@ -88,9 +74,7 @@ function incompleteEmlx(source: string) {
 export function readCompleteEmlx(bytes: Uint8Array<ArrayBuffer>) {
   const message = emlxPayload(bytes)
   if (message.truncated) throw new Error("incomplete")
-  const source = new TextDecoder("latin1").decode(message.bytes)
-  validateEmailHeader(source)
-  if (incompleteEmlx(source)) throw new Error("incomplete")
+  if (incompleteMime(message.bytes)) throw new Error("incomplete")
   return message.bytes
 }
 

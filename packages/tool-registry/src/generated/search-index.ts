@@ -16959,122 +16959,132 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     slug: "email-attachment-extractor",
     category: "document",
     icon: "mail",
-    tags: ["email", "eml", "emlx", "msg", "attachment", "extract", "zip"],
+    tags: [
+      "email",
+      "eml",
+      "emlx",
+      "msg",
+      "mbox",
+      "google takeout",
+      "attachment",
+      "extract",
+      "zip",
+    ],
     locales: {
       ar: {
         name: "مستخرج مرفقات البريد الإلكتروني",
         description:
-          "استخرج الملفات المضمّنة في رسائل EML وEMLX وMSG في متصفحك. نزّل المرفقات كلًا على حدة أو الملفات المحددة كملف ZIP، دون رفع رسالتك.",
+          "استخرج مرفقات رسائل EML وEMLX وMSG أو صدّر الملفات دفعة واحدة من صندوق بريد MBOX في Gmail Takeout. نزّل الملفات منفردة أو في ملف ZIP من متصفحك.",
       },
       de: {
         name: "E-Mail-Anhang-Extraktor",
         description:
-          "Extrahiere eingebettete Dateien aus EML-, EMLX- und MSG-E-Mails in deinem Browser. Lade einzelne Anhänge oder ausgewählte Dateien als ZIP herunter, ohne deine E-Mail hochzuladen.",
+          "Extrahiere Anhänge aus EML-, EMLX- und MSG-Dateien oder gesammelt aus einem MBOX-Archiv von Gmail (Google Takeout). Lade einzelne Dateien oder ein ZIP im Browser herunter.",
       },
       en: {
         name: "Email Attachment Extractor",
         description:
-          "Extract embedded files from EML, EMLX and MSG emails in your browser. Download individual attachments or selected files as ZIP, without uploading your email.",
+          "Extract attachments from EML, EMLX and MSG emails or batch export files from a Gmail Takeout MBOX. Download individual files or a ZIP in your browser.",
       },
       es: {
         name: "Extractor de adjuntos de correo electrónico",
         description:
-          "Extrae archivos incrustados de correos EML, EMLX y MSG en tu navegador. Descarga adjuntos individuales o los archivos seleccionados como ZIP, sin subir tu correo.",
+          "Extrae adjuntos de EML, EMLX y MSG o expórtalos en lote de un MBOX de Gmail (Google Takeout). Descarga archivos individuales o un ZIP desde tu navegador.",
       },
       fr: {
         name: "Extracteur de pièces jointes d’e-mails",
         description:
-          "Extrayez les fichiers intégrés aux e-mails EML, EMLX et MSG dans votre navigateur. Téléchargez chaque pièce jointe ou les fichiers sélectionnés dans un ZIP, sans envoyer votre e-mail.",
+          "Extrayez les pièces jointes des e-mails EML, EMLX et MSG ou exportez par lot les fichiers d’un MBOX Gmail Takeout. Téléchargez les fichiers individuellement ou en ZIP dans votre navigateur.",
       },
       he: {
         name: "מחלץ קבצים מצורפים לדוא״ל",
         description:
-          "חילוץ קבצים מוטמעים מהודעות EML, EMLX ו־MSG בדפדפן. הורדת קבצים מצורפים בנפרד או קבצים נבחרים כ־ZIP, ללא העלאת ההודעה.",
+          "חילוץ קבצים מצורפים מהודעות EML, EMLX ו־MSG או ייצוא קבצים באצווה מתיבת MBOX של Gmail Takeout. הורדת קבצים בנפרד או כקובץ ZIP בדפדפן.",
       },
       hi: {
         name: "ईमेल अटैचमेंट निकालने का टूल",
         description:
-          "अपने ब्राउज़र में EML, EMLX और MSG ईमेल से एम्बेड की गई फ़ाइलें निकालें। ईमेल अपलोड किए बिना अटैचमेंट अलग-अलग डाउनलोड करें या चुनी हुई फ़ाइलों की ZIP डाउनलोड करें।",
+          "EML, EMLX और MSG ईमेल के अटैचमेंट निकालें या Google Takeout से मिले Gmail MBOX के अटैचमेंट एक साथ निर्यात करें। ब्राउज़र से अलग-अलग फ़ाइलें या ZIP डाउनलोड करें।",
       },
       id: {
         name: "Pengekstrak Lampiran Email",
         description:
-          "Ekstrak file tersemat dari email EML, EMLX, dan MSG di browser Anda. Unduh lampiran satu per satu atau file pilihan sebagai ZIP tanpa mengunggah email Anda.",
+          "Ekstrak lampiran dari email EML, EMLX, dan MSG atau ekspor sekaligus dari arsip MBOX Gmail (Google Takeout). Unduh file satu per satu atau sebagai ZIP di browser.",
       },
       it: {
         name: "Estrattore di allegati email",
         description:
-          "Estrai file incorporati da email EML, EMLX e MSG nel browser. Scarica singoli allegati o i file selezionati in formato ZIP, senza caricare la tua email.",
+          "Estrai allegati da email EML, EMLX e MSG o esportali in blocco da un archivio MBOX di Gmail scaricato con Google Takeout. Scarica singoli file o uno ZIP dal browser.",
       },
       ja: {
         name: "メール添付ファイル抽出ツール",
         description:
-          "ブラウザー内で EML、EMLX、MSG メールから埋め込みファイルを抽出。メールをアップロードせずに、添付ファイルを個別にダウンロードしたり、選択したファイルを ZIP にまとめたりできます。",
+          "EML、EMLX、MSG メールから添付ファイルを抽出し、Gmail の Google Takeout で保存した MBOX からまとめて書き出せます。ブラウザーで個別のファイルや ZIP をダウンロードできます。",
       },
       ko: {
         name: "이메일 첨부 파일 추출기",
         description:
-          "브라우저에서 EML, EMLX 및 MSG 이메일에 포함된 파일을 추출하세요. 이메일을 업로드하지 않고 첨부 파일을 개별적으로 다운로드하거나 선택한 파일을 ZIP으로 다운로드할 수 있습니다.",
+          "EML, EMLX, MSG 이메일에서 첨부 파일을 추출하거나 Gmail(Google Takeout)의 MBOX에서 한꺼번에 내보내세요. 브라우저에서 개별 파일이나 ZIP을 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Pengekstrak Lampiran E-mel",
         description:
-          "Ekstrak fail terbenam daripada e-mel EML, EMLX dan MSG dalam pelayar anda. Muat turun lampiran satu demi satu atau fail pilihan sebagai ZIP tanpa memuat naik e-mel anda.",
+          "Ekstrak lampiran EML, EMLX dan MSG atau eksport secara pukal daripada MBOX Gmail (Google Takeout). Muat turun fail satu demi satu atau sebagai ZIP dalam pelayar.",
       },
       nl: {
         name: "E-mailbijlagen uitpakken",
         description:
-          "Pak ingesloten bestanden uit EML-, EMLX- en MSG-e-mails uit in je browser. Download afzonderlijke bijlagen of geselecteerde bestanden als ZIP, zonder je e-mail te uploaden.",
+          "Haal bijlagen uit EML-, EMLX- en MSG-berichten of exporteer ze in één keer uit een MBOX-archief van Gmail (Google Takeout). Download losse bestanden of een ZIP in je browser.",
       },
       no: {
         name: "Uttrekk av e-postvedlegg",
         description:
-          "Trekk ut innebygde filer fra EML-, EMLX- og MSG-e-poster i nettleseren. Last ned enkeltvedlegg eller valgte filer som ZIP uten å laste opp e-posten din.",
+          "Trekk ut vedlegg fra EML-, EMLX- og MSG-filer, eller eksporter vedlegg samlet fra et MBOX-arkiv hentet fra Gmail med Google Takeout. Last ned enkeltfiler eller en ZIP-fil i nettleseren.",
       },
       pl: {
         name: "Ekstraktor załączników e-mail",
         description:
-          "Wyodrębnij osadzone pliki z e-maili EML, EMLX i MSG w przeglądarce. Pobierz pojedyncze załączniki lub wybrane pliki jako ZIP, bez przesyłania e-maila.",
+          "Wyodrębnij załączniki z e-maili EML, EMLX i MSG lub zbiorczo z archiwum MBOX z Gmaila (Google Takeout). Pobierz pliki pojedynczo lub jako ZIP w przeglądarce.",
       },
       pt: {
         name: "Extrator de anexos de e-mail",
         description:
-          "Extraia arquivos incorporados de e-mails EML, EMLX e MSG no seu navegador. Baixe anexos individuais ou os arquivos selecionados em ZIP, sem enviar seu e-mail.",
+          "Extraia anexos de e-mails EML, EMLX e MSG ou exporte em lote os anexos de um MBOX do Gmail baixado pelo Google Takeout. Baixe arquivos individuais ou um ZIP no navegador.",
       },
       ru: {
         name: "Извлечение вложений из писем",
         description:
-          "Извлекайте встроенные файлы из писем EML, EMLX и MSG в браузере. Скачивайте отдельные вложения или выбранные файлы в ZIP без отправки письма на сервер.",
+          "Извлекайте вложения из писем EML, EMLX и MSG или выгружайте их сразу из архива Gmail в формате MBOX (Google Takeout). Скачивайте файлы по отдельности или как ZIP в браузере.",
       },
       sv: {
         name: "Extraherare för e-postbilagor",
         description:
-          "Extrahera inbäddade filer från EML-, EMLX- och MSG-meddelanden i webbläsaren. Ladda ner enskilda bilagor eller valda filer som ZIP utan att ladda upp ditt e-postmeddelande.",
+          "Extrahera bilagor från EML-, EMLX- och MSG-meddelanden eller exportera flera bilagor samtidigt ur ett MBOX-arkiv från Gmail (Google Takeout). Ladda ner enskilda filer eller en ZIP-fil i webbläsaren.",
       },
       th: {
         name: "โปรแกรมดึงไฟล์แนบอีเมล",
         description:
-          "ดึงไฟล์ที่ฝังไว้จากอีเมล EML, EMLX และ MSG ในเบราว์เซอร์ ดาวน์โหลดไฟล์แนบทีละไฟล์หรือรวมไฟล์ที่เลือกเป็น ZIP โดยไม่อัปโหลดอีเมลของคุณ",
+          "ดึงไฟล์แนบจากอีเมล EML, EMLX และ MSG หรือส่งออกไฟล์เป็นชุดจาก MBOX ของ Gmail Takeout แล้วดาวน์โหลดทีละไฟล์หรือเป็น ZIP ในเบราว์เซอร์",
       },
       tr: {
         name: "E-posta Eki Çıkarıcı",
         description:
-          "EML, EMLX ve MSG e-postalarından gömülü dosyaları tarayıcınızda çıkarın. E-postanızı yüklemeden ekleri tek tek veya seçtiğiniz dosyaları ZIP olarak indirin.",
+          "EML, EMLX ve MSG eklerini çıkarın veya Google Takeout’tan aldığınız Gmail MBOX arşivindeki ekleri topluca dışa aktarın. Dosyaları tarayıcıda tek tek ya da ZIP olarak indirin.",
       },
       vi: {
         name: "Trình trích xuất tệp đính kèm email",
         description:
-          "Trích xuất các tệp được nhúng trong email EML, EMLX và MSG ngay trong trình duyệt. Tải xuống từng tệp đính kèm hoặc các tệp đã chọn dưới dạng ZIP mà không tải email lên.",
+          "Trích xuất tệp đính kèm từ EML, EMLX và MSG hoặc xuất hàng loạt từ tệp MBOX của Gmail qua Google Takeout. Tải từng tệp hoặc ZIP ngay trong trình duyệt.",
       },
       "zh-CN": {
         name: "邮件附件提取器",
         description:
-          "在浏览器中从 EML、EMLX 和 MSG 邮件提取嵌入文件。逐个下载附件，或将所选文件打包为 ZIP，无需上传邮件。",
+          "从 EML、EMLX 和 MSG 邮件中提取附件，或从 Gmail Takeout 的 MBOX 邮箱中批量导出附件。在浏览器中逐个下载文件或打包为 ZIP。",
       },
       "zh-TW": {
         name: "電子郵件附件擷取器",
         description:
-          "在瀏覽器中從 EML、EMLX 與 MSG 郵件擷取內嵌檔案。逐一下載附件，或將所選檔案下載為 ZIP，無須上傳郵件。",
+          "從 EML、EMLX 或 MSG 郵件擷取附件，也可從 Gmail（Google 匯出）的 MBOX 檔案批次匯出附件。在瀏覽器中下載個別檔案或 ZIP。",
       },
     },
   },

@@ -1,4 +1,4 @@
 {
   "name": "Extractor de adjuntos de correo electrónico",
-  "description": "Extrae archivos incrustados de correos EML, EMLX y MSG en tu navegador. Descarga adjuntos individuales o los archivos seleccionados como ZIP, sin subir tu correo."
+  "description": "Extrae adjuntos de EML, EMLX y MSG o expórtalos en lote de un MBOX de Gmail (Google Takeout). Descarga archivos individuales o un ZIP desde tu navegador."
 }

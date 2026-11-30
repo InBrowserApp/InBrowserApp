@@ -8,6 +8,12 @@ Ordinary attachments, inline message resources and attached emails have distinct
 
 Attached RFC 822 emails are downloaded as EML files. Attached Outlook messages are saved as standalone MSG files. Attachments are downloaded as files; their contents are not previewed or executed by this tool.
 
+## Export attachments from an MBOX archive
+
+Open an `.mbox` file from Google Takeout (Gmail), Thunderbird, or Apple Mail. If the download is a ZIP, extract the MBOX first. The tool reads the whole mailbox and puts each message’s attached files in its own folder in the ZIP. Folder names include the message's position and subject so that files with the same name in different messages stay distinct.
+
+The ZIP includes ordinary attachments and attached emails. Inline resources such as signature images stay with the original message. The result shows how many emails were skipped because they could not be read completely. To check individual messages first, open the archive in the [MBOX Viewer](../mbox-viewer/).
+
 ## Supported emails and limits
 
 Use a complete, unencrypted email with its attachments embedded. Detached Apple Mail resources, externally linked files, incomplete messages and unreadable attachments cannot be extracted. An unreadable email body does not prevent extraction when its attachments can be read. Sender identity, delivery and digital signatures are not verified.

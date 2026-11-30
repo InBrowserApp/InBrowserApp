@@ -57,7 +57,7 @@ afterEach(() => {
 const ready = () => screen.findByRole("link", { name: "Download _data.bin" })
 
 test("lists inert individually downloadable files with explicit roles, original names and empty-file metadata", async () => {
-  render(<Client messages={m} />)
+  render(<Client lang="en" messages={m} />)
   expect(screen.getByText(m.drop)).toBeTruthy()
   upload()
   await ready()
@@ -81,7 +81,7 @@ test("lists inert individually downloadable files with explicit roles, original 
   expect(URL.revokeObjectURL).toHaveBeenCalledTimes(3)
 })
 test("archives only the selection and immediately withdraws obsolete ZIP downloads after toggles", async () => {
-  render(<Client messages={m} />)
+  render(<Client lang="en" messages={m} />)
   upload()
   await ready()
   fireEvent.click(screen.getByRole("button", { name: m.prepareZip }))
@@ -111,7 +111,7 @@ test("cancels ZIP generation, ignores late completion and reports packaging erro
         resolve = done
       })
   )
-  render(<Client messages={m} />)
+  render(<Client lang="en" messages={m} />)
   upload()
   await ready()
   fireEvent.click(screen.getByRole("button", { name: m.prepareZip }))
@@ -134,7 +134,7 @@ test("selection changes and close abort pending ZIPs and discard late failures",
         reject = fail
       })
   )
-  render(<Client messages={m} />)
+  render(<Client lang="en" messages={m} />)
   upload()
   await ready()
   fireEvent.click(screen.getByRole("button", { name: m.prepareZip }))
@@ -147,7 +147,7 @@ test("selection changes and close abort pending ZIPs and discard late failures",
   expect(screen.queryByRole("link")).toBeNull()
 })
 test("invalid replacement removes every old export; parser and resource errors are actionable", async () => {
-  render(<Client messages={m} />)
+  render(<Client lang="en" messages={m} />)
   upload()
   await ready()
   upload("wrong.pdf")
@@ -170,7 +170,7 @@ test("cancels parsing and ignores both late success and late failure, then recov
         resolve = done
       })
   )
-  render(<Client messages={m} />)
+  render(<Client lang="en" messages={m} />)
   upload()
   await waitFor(() => expect(mock.convert).toHaveBeenCalledOnce())
   fireEvent.click(screen.getByRole("button", { name: m.cancel }))
@@ -194,7 +194,7 @@ test("cancels parsing and ignores both late success and late failure, then recov
 })
 test("empty attachment lists remain a successful result with fallback headers", async () => {
   mock.convert.mockResolvedValueOnce({ subject: "", from: "", attachments: [] })
-  render(<Client messages={m} />)
+  render(<Client lang="en" messages={m} />)
   upload()
   await screen.findByText(m.noAttachments)
   expect(screen.getByText(m.subjectFallback)).toBeTruthy()

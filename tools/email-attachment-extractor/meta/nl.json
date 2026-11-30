@@ -1,4 +1,4 @@
 {
   "name": "E-mailbijlagen uitpakken",
-  "description": "Pak ingesloten bestanden uit EML-, EMLX- en MSG-e-mails uit in je browser. Download afzonderlijke bijlagen of geselecteerde bestanden als ZIP, zonder je e-mail te uploaden."
+  "description": "Haal bijlagen uit EML-, EMLX- en MSG-berichten of exporteer ze in één keer uit een MBOX-archief van Gmail (Google Takeout). Download losse bestanden of een ZIP in je browser."
 }

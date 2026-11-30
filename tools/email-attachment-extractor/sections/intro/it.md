@@ -8,6 +8,12 @@ Gli allegati ordinari, le risorse incorporate nel messaggio e le email allegate 
 
 Le email RFC 822 allegate vengono scaricate come file EML. I messaggi Outlook allegati vengono salvati come file MSG autonomi. Gli allegati vengono scaricati come file; questo strumento non ne visualizza il contenuto in anteprima e non lo esegue.
 
+## Esporta gli allegati da un archivio MBOX
+
+Apri un file `.mbox` esportato da Gmail con Google Takeout, da Thunderbird o da Apple Mail. Se hai scaricato un file ZIP, estrai prima il file MBOX. Lo strumento legge l’intera casella di posta e inserisce gli allegati di ogni messaggio in una cartella separata nello ZIP. Il nome di ciascuna cartella indica la posizione del messaggio nell’archivio e il suo oggetto, così puoi distinguere i file con lo stesso nome provenienti da messaggi diversi.
+
+Lo ZIP include gli allegati ordinari e le email allegate. Le risorse incorporate nel messaggio, come le immagini della firma, restano nel messaggio originale. Il risultato indica quanti messaggi sono stati saltati perché non è stato possibile leggerli per intero. Per controllare prima i singoli messaggi, apri l’archivio nel [Visualizzatore MBOX](../mbox-viewer/).
+
 ## Email supportate e limiti
 
 Usa un’email completa, non crittografata e con gli allegati incorporati. Le risorse separate di Apple Mail, i file collegati esternamente, i messaggi incompleti e gli allegati illeggibili non possono essere estratti. Un corpo dell’email illeggibile non impedisce l’estrazione se gli allegati possono essere letti. L’identità del mittente, la consegna e le firme digitali non vengono verificate.
