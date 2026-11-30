@@ -21,5 +21,12 @@
   "byMetadata": "Cùng tiêu đề, năm và tác giả đầu tiên",
   "entries": "Số mục: {count}",
   "duplicateEntries": "Các mục {numbers}",
-  "fidelity": "Một số trường chỉ có ở một định dạng nên có thể thay đổi hoặc bị bỏ qua khi chuyển đổi. Mọi mục đều được giữ lại, kể cả các mục có thể trùng lặp."
+  "fidelity": "Một số trường chỉ có ở một định dạng nên có thể thay đổi hoặc bị bỏ qua khi chuyển đổi. Mọi mục đều được giữ lại, kể cả các mục có thể trùng lặp.",
+  "dataFormats": "Dữ liệu tài liệu tham khảo",
+  "styleFormats": "Kiểu trình bày danh mục",
+  "chicago": "Chicago 18 (tác giả–ngày)",
+  "bibliography": "Danh mục tài liệu tham khảo đã định dạng",
+  "styleCount": "Hiển thị {shown} trên {count} mục",
+  "styleFidelity": "Tài liệu tham khảo được sắp xếp và định dạng theo kiểu đã chọn. Một số loại tài liệu tham khảo có thể bị bỏ qua.",
+  "copyFailed": "Không thể sao chép"
 }

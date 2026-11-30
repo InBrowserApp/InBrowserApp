@@ -12,9 +12,13 @@ Plak je referenties of kies **Bestand openen**. Laat **Invoerformaat** op **Auto
 
 Open bijvoorbeeld een RIS-export uit Zotero, kies BibTeX en download een `.bib`-bestand voor je Overleaf-project. Heb je alleen een opgemaakte literatuurlijst die je uit Word hebt gekopieerd? Exporteer dan eerst de referenties uit het referentiebeheerprogramma waarmee de lijst is gemaakt. Volg de [importhandleiding van Zotero](https://www.zotero.org/support/kb/importing_standardized_formats) om het geconverteerde bestand in Zotero te importeren.
 
+## Hoe maak ik een literatuurlijst in APA-, MLA- of Chicago-stijl?
+
+Kies APA 7, MLA 9 of Chicago 18 (auteur-jaar) als uitvoerformaat. Voer de conversie uit om een voorbeeld van de literatuurlijst te bekijken. Plak het resultaat in een editor die opgemaakte tekst ondersteunt om cursivering te behouden, of download het HTML-bestand. De stijl bepaalt de volgorde en gebruikt Engelse termen voor de opmaak. Controleer de titel, auteurs en datum in je invoer voordat je het resultaat gebruikt.
+
 ## Wat betekent een mogelijke dubbele vermelding?
 
-Het overzicht groepeert vermeldingen met dezelfde DOI, ook als die als `doi.org`-link is geschreven. Ontbreekt een DOI, dan kan het overzicht vermeldingen ook groeperen op dezelfde titel, hetzelfde publicatiejaar en dezelfde achternaam en voorletter bij de eerstgenoemde auteur. De nummers komen overeen met de volgorde in de invoer. Kies **Voorbeeld laden** om te zien hoe twee vermeldingen voor hetzelfde artikel in het overzicht verschijnen. Controleer elke groep voordat je vermeldingen samenvoegt in je referentiebeheerprogramma. Het gedownloade bestand bevat alle vermeldingen.
+Het overzicht groepeert vermeldingen met dezelfde DOI, ook als die als `doi.org`-link is geschreven. Ontbreekt een DOI, dan kan het overzicht vermeldingen ook groeperen op dezelfde titel, hetzelfde publicatiejaar en dezelfde achternaam en voorletter bij de eerstgenoemde auteur. De nummers komen overeen met de volgorde in de invoer. Kies **Voorbeeld laden** om te zien hoe twee vermeldingen voor hetzelfde artikel in het overzicht verschijnen. Controleer elke groep voordat je vermeldingen samenvoegt in je referentiebeheerprogramma. Downloads in BibTeX, RIS en CSL JSON bevatten alle vermeldingen.
 
 ## Welke velden blijven behouden?
 

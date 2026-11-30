@@ -21,5 +21,12 @@
   "byMetadata": "Samma titel, år och försteförfattare",
   "entries": "Poster: {count}",
   "duplicateEntries": "Poster {numbers}",
-  "fidelity": "Vissa fält finns bara i ett format och kan ändras eller utelämnas vid konverteringen. Alla poster behålls, även möjliga dubbletter."
+  "fidelity": "Vissa fält finns bara i ett format och kan ändras eller utelämnas vid konverteringen. Alla poster behålls, även möjliga dubbletter.",
+  "dataFormats": "Referensdata",
+  "styleFormats": "Referensstilar",
+  "chicago": "Chicago 18 (författare–år)",
+  "bibliography": "Formaterad referenslista",
+  "styleCount": "Visas: {shown} av {count}",
+  "styleFidelity": "Den valda stilen styr referensernas ordning och formatering. Vissa källtyper kan utelämnas.",
+  "copyFailed": "Det gick inte att kopiera"
 }

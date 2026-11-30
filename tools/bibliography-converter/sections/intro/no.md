@@ -12,9 +12,13 @@ Lim inn referansene eller velg **Åpne fil**. La **Inndataformat** stå på **Gj
 
 Du kan for eksempel åpne en RIS-eksport fra Zotero, velge BibTeX og laste ned en `.bib`-fil til Overleaf-prosjektet ditt. Hvis du bare har en formatert litteraturliste som er kopiert fra Word, må du først eksportere referanseoppføringene fra referanseverktøyet som opprettet listen. Se [Zoteros importveiledning](https://www.zotero.org/support/kb/importing_standardized_formats) for å importere den konverterte filen til Zotero.
 
+## Hvordan formaterer jeg en litteraturliste i APA-, MLA- eller Chicago-stil?
+
+Velg APA 7, MLA 9 eller Chicago 18 (forfatter–år) som utdataformat. Konverter for å forhåndsvise litteraturlisten. Lim inn resultatet i et redigeringsprogram som støtter formatert tekst for å beholde kursiv, eller last ned HTML-filen. Stilen bestemmer rekkefølgen og bruker engelske termer i formateringen. Sjekk tittel, forfattere og dato i inndataene før du bruker resultatet.
+
 ## Hva betyr et mulig duplikat?
 
-Rapporten grupperer oppføringer med samme DOI, også hvis DOI-en er skrevet som en `doi.org`-lenke. Hvis en DOI mangler, kan rapporten også finne oppføringer med samme tittel, utgivelsesår, etternavn og forbokstav i fornavnet til førsteforfatteren. Numrene viser rekkefølgen i inndataene. Velg **Last inn eksempel** for å se hvordan rapporten viser to oppføringer for samme artikkel. Sjekk hver gruppe før du slår sammen oppføringene i referanseverktøyet ditt. Den nedlastede filen inneholder alle oppføringene.
+Rapporten grupperer oppføringer med samme DOI, også hvis DOI-en er skrevet som en `doi.org`-lenke. Hvis en DOI mangler, kan rapporten også finne oppføringer med samme tittel, utgivelsesår, etternavn og forbokstav i fornavnet til førsteforfatteren. Numrene viser rekkefølgen i inndataene. Velg **Last inn eksempel** for å se hvordan rapporten viser to oppføringer for samme artikkel. Sjekk hver gruppe før du slår sammen oppføringene i referanseverktøyet ditt. Filer som lastes ned i BibTeX, RIS eller CSL JSON, inneholder alle oppføringene.
 
 ## Hvilke felt blir med?
 

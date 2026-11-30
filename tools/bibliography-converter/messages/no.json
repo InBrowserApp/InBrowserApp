@@ -21,5 +21,12 @@
   "byMetadata": "Samme tittel, år og førsteforfatter",
   "entries": "Oppføringer: {count}",
   "duplicateEntries": "Oppføringer {numbers}",
-  "fidelity": "Noen felt finnes bare i ett format og kan bli endret eller utelatt ved konvertering. Alle oppføringer beholdes, også mulige duplikater."
+  "fidelity": "Noen felt finnes bare i ett format og kan bli endret eller utelatt ved konvertering. Alle oppføringer beholdes, også mulige duplikater.",
+  "dataFormats": "Referansedata",
+  "styleFormats": "Referansestiler",
+  "chicago": "Chicago 18 (forfatter–år)",
+  "bibliography": "Formatert litteraturliste",
+  "styleCount": "Viser {shown} av {count}",
+  "styleFidelity": "Den valgte stilen bestemmer rekkefølgen og formateringen av referansene. Noen kildetyper kan bli utelatt.",
+  "copyFailed": "Kunne ikke kopiere"
 }

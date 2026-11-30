@@ -12,9 +12,13 @@ Pega las referencias o selecciona **Abrir archivo**. Deja **Formato de entrada**
 
 Por ejemplo, abre un archivo RIS exportado desde Zotero, elige BibTeX y descarga un archivo `.bib` para tu proyecto en Overleaf. Si solo tienes una bibliografía con formato copiada de Word, exporta primero las referencias desde el gestor bibliográfico con el que la creaste. Para importar el archivo convertido en Zotero, sigue la [guía de importación de Zotero](https://www.zotero.org/support/kb/importing_standardized_formats).
 
+## ¿Cómo doy formato a una bibliografía en estilo APA, MLA o Chicago?
+
+Elige APA 7, MLA 9 o Chicago 18 (autor-fecha) como formato de salida. Selecciona «Convertir y revisar» para ver la bibliografía. Pega el resultado en un editor que admita texto con formato para conservar las cursivas o descarga el archivo HTML. El estilo determina el orden de las referencias y emplea términos de formato en inglés. Comprueba el título, los autores y la fecha en las referencias originales antes de usar el resultado.
+
 ## ¿Qué significa «posible duplicado»?
 
-El informe agrupa las entradas con el mismo DOI, aunque esté escrito como enlace de `doi.org`. Si falta un DOI, también puede detectar coincidencias según el título, el año de publicación y el apellido y la inicial del nombre del primer autor. La numeración indica el orden en que se introdujeron las referencias. Selecciona **Cargar ejemplo** para ver cómo aparecen en el informe dos registros del mismo artículo. Revisa cada grupo antes de fusionar las referencias en tu gestor bibliográfico. La descarga incluye todas las entradas.
+El informe agrupa las entradas con el mismo DOI, aunque esté escrito como enlace de `doi.org`. Si falta un DOI, también puede detectar coincidencias según el título, el año de publicación y el apellido y la inicial del nombre del primer autor. La numeración indica el orden en que se introdujeron las referencias. Selecciona **Cargar ejemplo** para ver cómo aparecen en el informe dos registros del mismo artículo. Revisa cada grupo antes de fusionar las referencias en tu gestor bibliográfico. Las descargas en BibTeX, RIS y CSL JSON incluyen todas las entradas.
 
 ## ¿Qué campos se conservan?
 

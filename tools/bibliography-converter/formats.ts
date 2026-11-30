@@ -13,6 +13,16 @@ export type InputFormat = Format | "auto"
 
 export const formatOptions = Object.entries(formats)
 
+export const bibliographyStyles = ["apa", "mla", "chicago"] as const
+export type BibliographyStyle = (typeof bibliographyStyles)[number]
+export type OutputFormat = Format | BibliographyStyle
+
+export function isBibliographyStyle(
+  format: OutputFormat
+): format is BibliographyStyle {
+  return bibliographyStyles.some((style) => style === format)
+}
+
 export const example = `@article{lovelace1843,
   author = {Lovelace, Ada},
   title = {Notes on the Analytical Engine},

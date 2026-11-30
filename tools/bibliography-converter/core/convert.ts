@@ -15,6 +15,7 @@ export type Conversion =
       output: string
       count: number
       duplicates: Duplicate[]
+      bibliography?: { html: string; count: number }
     }
 
 function detectFormat(text: string): Format {
@@ -65,23 +66,26 @@ function formatBibtex(entries: CSL[]) {
   return plugins.output.format("bibtex", keyed)
 }
 
+export function readReferences(input: string, source: InputFormat) {
+  const text = input.trim()
+  const format = source === "auto" ? detectFormat(text) : source
+  try {
+    const entries = parse(text, format)
+    if (!entries.length) return null
+    return { text, format, entries, duplicates: findDuplicates(entries) }
+  } catch {
+    return null
+  }
+}
+
 export function convertReferences(
   input: string,
   source: InputFormat,
   target: Format
 ): Conversion {
-  const text = input.trim()
-  const format = source === "auto" ? detectFormat(text) : source
-  let entries: CSL[]
-  let duplicates: Duplicate[]
-  try {
-    entries = parse(text, format)
-    if (!entries.length) return { state: "inputError" }
-    duplicates = findDuplicates(entries)
-  } catch {
-    return { state: "inputError" }
-  }
-
+  const parsed = readReferences(input, source)
+  if (!parsed) return { state: "inputError" }
+  const { text, format, entries, duplicates } = parsed
   try {
     let output: string
     if (format === target) output = text

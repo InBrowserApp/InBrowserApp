@@ -7,6 +7,7 @@ import { Check, Copy } from "@workspace/ui/icons"
 
 type ToolCopyButtonProps = Readonly<{
   value: string
+  html?: string
   copyLabel: string
   copiedLabel: string
   failedLabel?: string
@@ -21,6 +22,7 @@ function ToolCopyButton({
   ariaLabel,
   className,
   value,
+  html,
   copyLabel,
   copiedLabel,
   failedLabel = copyLabel,
@@ -56,7 +58,20 @@ function ToolCopyButton({
     }
 
     try {
-      await navigator.clipboard.writeText(value)
+      if (
+        html &&
+        typeof ClipboardItem === "function" &&
+        navigator.clipboard.write
+      ) {
+        await navigator.clipboard.write([
+          new ClipboardItem({
+            "text/plain": new Blob([value], { type: "text/plain" }),
+            "text/html": new Blob([html], { type: "text/html" }),
+          }),
+        ])
+      } else {
+        await navigator.clipboard.writeText(value)
+      }
       setStatus("copied")
     } catch {
       setStatus("failed")

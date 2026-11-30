@@ -21,5 +21,12 @@
   "byMetadata": "标题、年份和第一作者相同",
   "entries": "条目数：{count}",
   "duplicateEntries": "条目 {numbers}",
-  "fidelity": "部分字段为特定格式所独有，转换时可能变化或省略。转换结果会保留所有条目，包括疑似重复项。"
+  "fidelity": "部分字段为特定格式所独有，转换时可能变化或省略。转换结果会保留所有条目，包括疑似重复项。",
+  "dataFormats": "参考文献数据",
+  "styleFormats": "参考文献样式",
+  "chicago": "Chicago 18（作者—日期）",
+  "bibliography": "排版后的参考文献",
+  "styleCount": "共 {count} 条，显示 {shown} 条",
+  "styleFidelity": "参考文献会按所选样式排序和排版。部分类型的条目可能会被省略。",
+  "copyFailed": "复制失败"
 }

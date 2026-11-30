@@ -21,5 +21,12 @@
   "byMetadata": "Titel, Jahr und Erstautor stimmen überein",
   "entries": "Einträge: {count}",
   "duplicateEntries": "Einträge {numbers}",
-  "fidelity": "Manche Felder gibt es nur in einem Format. Sie können sich bei der Konvertierung ändern oder entfallen. Alle Einträge bleiben erhalten, auch mögliche Duplikate."
+  "fidelity": "Manche Felder gibt es nur in einem Format. Sie können sich bei der Konvertierung ändern oder entfallen. Alle Einträge bleiben erhalten, auch mögliche Duplikate.",
+  "dataFormats": "Literaturdaten",
+  "styleFormats": "Zitierstile",
+  "chicago": "Chicago 18 (Autor-Jahr-System)",
+  "bibliography": "Formatiertes Literaturverzeichnis",
+  "styleCount": "Angezeigt: {shown} von {count}",
+  "styleFidelity": "Der gewählte Stil bestimmt die Reihenfolge und Formatierung der Einträge. Manche Quellentypen werden möglicherweise nicht angezeigt.",
+  "copyFailed": "Kopieren fehlgeschlagen"
 }

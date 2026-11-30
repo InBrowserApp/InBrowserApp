@@ -21,5 +21,12 @@
   "byMetadata": "標題、年份和第一作者相同",
   "entries": "項目數：{count}",
   "duplicateEntries": "項目 {numbers}",
-  "fidelity": "部分欄位為特定格式所獨有，轉換時可能變更或省略。轉換結果會保留所有項目，包括可能重複的項目。"
+  "fidelity": "部分欄位為特定格式所獨有，轉換時可能變更或省略。轉換結果會保留所有項目，包括可能重複的項目。",
+  "dataFormats": "文獻資料格式",
+  "styleFormats": "參考文獻樣式",
+  "chicago": "Chicago 18（作者–日期）",
+  "bibliography": "排版後的參考文獻清單",
+  "styleCount": "顯示 {shown} 筆，共 {count} 筆",
+  "styleFidelity": "工具會依所選樣式排序並排版參考文獻。部分類型的文獻可能會略過。",
+  "copyFailed": "無法複製"
 }

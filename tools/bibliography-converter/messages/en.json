@@ -21,5 +21,12 @@
   "byMetadata": "Matching title, year, and first author",
   "entries": "Entries: {count}",
   "duplicateEntries": "Entries {numbers}",
-  "fidelity": "Some fields are specific to one format and may change or be omitted during conversion. All entries are kept, including possible duplicates."
+  "fidelity": "Some fields are specific to one format and may change or be omitted during conversion. All entries are kept, including possible duplicates.",
+  "dataFormats": "Reference data",
+  "styleFormats": "Bibliography styles",
+  "chicago": "Chicago 18 (author–date)",
+  "bibliography": "Formatted bibliography",
+  "styleCount": "Shown: {shown} of {count}",
+  "styleFidelity": "The selected style sorts and formats the references. Some reference types may be omitted.",
+  "copyFailed": "Could not copy"
 }

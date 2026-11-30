@@ -1,4 +1,4 @@
 {
   "name": "Konwerter bibliografii",
-  "description": "Konwertuj pozycje bibliograficzne między formatami BibTeX, RIS i CSL JSON oraz wykrywaj możliwe duplikaty. Wklej tekst lub otwórz plik, aby przekonwertować go w przeglądarce."
+  "description": "Konwertuj pozycje bibliograficzne między formatami BibTeX, RIS i CSL JSON, sprawdzaj możliwe duplikaty lub utwórz bibliografię w stylu APA, MLA albo Chicago. Skopiuj lub pobierz wynik."
 }

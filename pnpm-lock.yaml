@@ -215,6 +215,9 @@ catalogs:
     '@citation-js/plugin-bibtex':
       specifier: 0.9.0
       version: 0.9.0
+    '@citation-js/plugin-csl':
+      specifier: 0.9.0
+      version: 0.9.0
     '@citation-js/plugin-ris':
       specifier: 0.9.0
       version: 0.9.0
@@ -5429,6 +5432,9 @@ importers:
       '@citation-js/plugin-bibtex':
         specifier: 'catalog:'
         version: 0.9.0(@citation-js/core@0.9.0)
+      '@citation-js/plugin-csl':
+        specifier: 'catalog:'
+        version: 0.9.0(@citation-js/core@0.9.0)
       '@citation-js/plugin-ris':
         specifier: 'catalog:'
         version: 0.9.0(@citation-js/core@0.9.0)
@@ -5441,6 +5447,9 @@ importers:
       astro:
         specifier: 'catalog:'
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      dompurify:
+        specifier: 'catalog:'
+        version: 3.4.18
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -19000,6 +19009,12 @@ packages:
     peerDependencies:
       '@citation-js/core': ^0.9.0
 
+  '@citation-js/plugin-csl@0.9.0':
+    resolution: {integrity: sha512-P0uxGr/rE9LaT5mY0T+Xh6JqDc+rdA7U3HDR/tLkiJ1ITRszQVhV9wBaOLc7vwCD+vuwh+m0Bha13hlgZEB7Ng==}
+    engines: {node: '>=22.12.0'}
+    peerDependencies:
+      '@citation-js/core': ^0.9.0
+
   '@citation-js/plugin-ris@0.9.0':
     resolution: {integrity: sha512-cqnZtV5C260xFYnwzu5fnrH/RDOUPuCLH9JOtkIgwUZvGtSbsBJ3sDrBtSXoH1h3/r2Aa1lCiWanVqv6jDRegQ==}
     engines: {node: '>=22.12.0'}
@@ -23244,6 +23259,9 @@ packages:
   ci-info@4.5.0:
     resolution: {integrity: sha512-d1uM8k5UZEyPza1n/MG3ko8nKupKN0KJpFsipgPcgaCCvV+IqIfJ+NzTjetlLM+UcXZx3+cLrNr76+eAO7G1Mw==}
     engines: {node: '>=8'}
+
+  citeproc@2.4.63:
+    resolution: {integrity: sha512-68F95Bp4UbgZU/DBUGQn0qV3HDZLCdI9+Bb2ByrTaNJDL5VEm9LqaiNaxljsvoaExSLEXe1/r6n2Z06SCzW3/Q==}
 
   class-variance-authority@0.7.1:
     resolution: {integrity: sha512-Ka+9Trutv7G8M6WT6SeiRWz792K5qEqIGEGzXKhAE6xOWAY6pPH8U+9IY3oCMv6kqTmLsv7Xh/2w2RigkePMsg==}
@@ -28547,6 +28565,12 @@ snapshots:
       '@citation-js/name': 0.4.2
       moo: 0.5.3
 
+  '@citation-js/plugin-csl@0.9.0(@citation-js/core@0.9.0)':
+    dependencies:
+      '@citation-js/core': 0.9.0
+      '@citation-js/date': 0.5.1
+      citeproc: 2.4.63
+
   '@citation-js/plugin-ris@0.9.0(@citation-js/core@0.9.0)':
     dependencies:
       '@citation-js/core': 0.9.0
@@ -32482,6 +32506,8 @@ snapshots:
       block-iterator: 1.1.2
 
   ci-info@4.5.0: {}
+
+  citeproc@2.4.63: {}
 
   class-variance-authority@0.7.1:
     dependencies:

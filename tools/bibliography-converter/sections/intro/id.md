@@ -12,9 +12,13 @@ Tempel referensi atau pilih **Buka file**. Biarkan **Format input** pada **Detek
 
 Misalnya, buka file RIS hasil ekspor dari Zotero, pilih BibTeX, lalu unduh file `.bib` untuk proyek Overleaf Anda. Jika yang Anda miliki hanya daftar pustaka terformat yang disalin dari Word, ekspor dulu data referensi dari pengelola referensi yang membuatnya. Untuk mengimpor file hasil konversi ke Zotero, ikuti [panduan impor Zotero](https://www.zotero.org/support/kb/importing_standardized_formats).
 
+## Bagaimana cara memformat daftar pustaka dengan gaya APA, MLA, atau Chicago?
+
+Pilih APA 7, MLA 9, atau Chicago 18 (penulis–tanggal) sebagai format output. Klik Konversi dan periksa untuk melihat pratinjau daftar pustaka. Untuk mempertahankan huruf miring, tempel ke editor yang mendukung teks berformat atau unduh file HTML. Gaya yang dipilih menentukan urutan entri dan menggunakan istilah pemformatan dalam bahasa Inggris. Periksa judul, penulis, dan tanggal di data input sebelum menggunakan hasilnya.
+
 ## Apa arti kemungkinan duplikat?
 
-Laporan mengelompokkan entri dengan DOI yang sama, termasuk DOI yang ditulis sebagai tautan `doi.org`. Jika DOI tidak ada, alat ini juga dapat mencocokkan entri berdasarkan judul, tahun terbit, serta nama keluarga dan inisial nama depan penulis pertama. Nomor entri mengikuti urutan pada input. Pilih **Coba contoh** untuk melihat bagaimana dua entri untuk artikel yang sama ditampilkan dalam laporan. Tinjau setiap kelompok sebelum menggabungkannya di pengelola referensi Anda. File unduhan memuat semua entri.
+Laporan mengelompokkan entri dengan DOI yang sama, termasuk DOI yang ditulis sebagai tautan `doi.org`. Jika DOI tidak ada, alat ini juga dapat mencocokkan entri berdasarkan judul, tahun terbit, serta nama keluarga dan inisial nama depan penulis pertama. Nomor entri mengikuti urutan pada input. Pilih **Coba contoh** untuk melihat bagaimana dua entri untuk artikel yang sama ditampilkan dalam laporan. Tinjau setiap kelompok sebelum menggabungkannya di pengelola referensi Anda. File unduhan dalam format BibTeX, RIS, dan CSL JSON memuat semua entri.
 
 ## Bidang data apa yang dipertahankan?
 

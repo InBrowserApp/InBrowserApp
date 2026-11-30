@@ -21,5 +21,12 @@
   "byMetadata": "Même titre, même année et même premier auteur",
   "entries": "Entrées : {count}",
   "duplicateEntries": "Entrées {numbers}",
-  "fidelity": "Certains champs propres à un format peuvent être modifiés ou omis lors de la conversion. Toutes les entrées sont conservées, y compris les doublons possibles."
+  "fidelity": "Certains champs propres à un format peuvent être modifiés ou omis lors de la conversion. Toutes les entrées sont conservées, y compris les doublons possibles.",
+  "dataFormats": "Données bibliographiques",
+  "styleFormats": "Styles bibliographiques",
+  "chicago": "Chicago 18 (auteur-date)",
+  "bibliography": "Bibliographie mise en forme",
+  "styleCount": "Références affichées : {shown} sur {count}",
+  "styleFidelity": "Le style sélectionné trie les références et les met en forme. Certains types de références peuvent être omis.",
+  "copyFailed": "Échec de la copie"
 }

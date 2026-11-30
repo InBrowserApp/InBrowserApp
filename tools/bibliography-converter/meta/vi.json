@@ -1,4 +1,4 @@
 {
   "name": "Trình chuyển đổi tài liệu tham khảo",
-  "description": "Chuyển đổi tài liệu tham khảo giữa BibTeX, RIS và CSL JSON, đồng thời tìm các mục có thể trùng lặp. Dán văn bản hoặc mở tệp để chuyển đổi ngay trong trình duyệt."
+  "description": "Chuyển đổi giữa BibTeX, RIS và CSL JSON, kiểm tra tài liệu tham khảo trùng lặp hoặc tạo danh mục theo kiểu APA, MLA hay Chicago. Sao chép hoặc tải xuống kết quả."
 }
