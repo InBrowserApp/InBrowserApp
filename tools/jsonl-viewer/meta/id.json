@@ -1,0 +1,4 @@
+{
+  "name": "Penampil dan Validator JSONL",
+  "description": "Buka, cari, dan validasi file JSON Lines (JSONL) dan NDJSON langsung di browser. Buka detail tiap rekaman dan temukan kesalahan sintaks berdasarkan nomor baris."
+}

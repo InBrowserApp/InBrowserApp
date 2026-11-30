@@ -1,0 +1,17 @@
+import { defineTool } from "@workspace/tool-sdk"
+
+export const tool = defineTool({
+  category: "json",
+  icon: "list-tree",
+  tags: [
+    "json",
+    "jsonl",
+    "json lines",
+    "ndjson",
+    "newline-delimited json",
+    "viewer",
+    "validator",
+    "logs",
+    "records",
+  ],
+})

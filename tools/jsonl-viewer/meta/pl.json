@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka i walidator JSONL",
+  "description": "Otwieraj i przeszukuj pliki JSON Lines (JSONL) i NDJSON w przeglądarce. Rozwijaj rekordy i sprawdzaj składnię, by znaleźć błędy według numerów wierszy."
+}

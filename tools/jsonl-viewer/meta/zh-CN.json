@@ -1,0 +1,4 @@
+{
+  "name": "JSONL 查看器与校验工具",
+  "description": "打开、搜索和校验 JSON Lines（JSONL）及 NDJSON 文件。在浏览器中展开单条记录，并通过行号定位语法错误。"
+}

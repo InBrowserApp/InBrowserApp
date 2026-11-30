@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem và kiểm tra JSONL",
+  "description": "Mở, tìm kiếm và kiểm tra tệp JSON Lines (JSONL) và NDJSON ngay trong trình duyệt. Mở rộng từng bản ghi và tìm lỗi cú pháp theo số dòng."
+}

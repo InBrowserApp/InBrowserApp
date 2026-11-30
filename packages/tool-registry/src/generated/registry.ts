@@ -29452,6 +29452,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "jsonl-viewer",
+    category: "json",
+    icon: "list-tree",
+    tags: [
+      "json",
+      "jsonl",
+      "json lines",
+      "ndjson",
+      "newline-delimited json",
+      "viewer",
+      "validator",
+      "logs",
+      "records",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ومدقّق JSONL",
+        description:
+          "افتح ملفات JSON Lines ‏(JSONL) وNDJSON وابحث فيها وتحقق من صحتها. وسّع السجلات واحدًا تلو الآخر وحدّد أخطاء الصياغة بأرقام أسطرها، مباشرة في متصفحك.",
+      },
+      de: {
+        name: "JSONL-Betrachter und -Validator",
+        description:
+          "JSON Lines (JSONL) und NDJSON-Dateien öffnen, durchsuchen und validieren. Einzelne Datensätze aufklappen und Syntaxfehler anhand der Zeilennummer finden – direkt im Browser.",
+      },
+      en: {
+        name: "JSONL Viewer & Validator",
+        description:
+          "Open, search, and validate JSON Lines (JSONL) and NDJSON files. Expand individual records and find syntax errors by line number, right in your browser.",
+      },
+      es: {
+        name: "Visor y validador de JSONL",
+        description:
+          "Abre, busca y valida archivos JSON Lines (JSONL) y NDJSON en tu navegador. Despliega registros individuales y encuentra errores de sintaxis por número de línea.",
+      },
+      fr: {
+        name: "Visionneuse et validateur JSONL",
+        description:
+          "Ouvrez et validez des fichiers JSON Lines (JSONL) ou NDJSON dans votre navigateur. Recherchez et dépliez les enregistrements, puis repérez les erreurs de syntaxe par numéro de ligne.",
+      },
+      he: {
+        name: "מציג JSONL ובודק תקינות",
+        description:
+          "פתחו קובצי JSON Lines‏ (JSONL) ו־NDJSON, חפשו בהם ובדקו את תקינותם. הרחיבו רשומות בודדות ואתרו שגיאות תחביר לפי מספרי השורות, ישירות בדפדפן.",
+      },
+      hi: {
+        name: "JSONL व्यूअर और वैलिडेटर",
+        description:
+          "JSON Lines (JSONL) और NDJSON फ़ाइलें अपने ब्राउज़र में खोलें, खोजें और जाँचें। अलग-अलग रिकॉर्ड खोलकर देखें और पंक्ति नंबर से सिंटैक्स की गड़बड़ियाँ ढूँढें।",
+      },
+      id: {
+        name: "Penampil dan Validator JSONL",
+        description:
+          "Buka, cari, dan validasi file JSON Lines (JSONL) dan NDJSON langsung di browser. Buka detail tiap rekaman dan temukan kesalahan sintaks berdasarkan nomor baris.",
+      },
+      it: {
+        name: "Visualizzatore e validatore JSONL",
+        description:
+          "Apri file JSON Lines (JSONL) e NDJSON, cerca nei record e convalida ogni riga. Espandi i record e individua gli errori di sintassi per numero di riga.",
+      },
+      ja: {
+        name: "JSONL ビューアー・検証ツール",
+        description:
+          "JSON Lines（JSONL）や NDJSON ファイルをブラウザーで開き、検索・検証できます。レコードを個別に展開し、構文エラーのある行を行番号で特定できます。",
+      },
+      ko: {
+        name: "JSONL 뷰어 및 검증기",
+        description:
+          "브라우저에서 JSON Lines(JSONL)와 NDJSON 파일을 열고 검색하고 검증하세요. 레코드를 하나씩 펼쳐 보고 문법 오류가 있는 줄 번호를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar dan Pengesah JSONL",
+        description:
+          "Buka, cari dan sahkan fail JSON Lines (JSONL) dan NDJSON dalam pelayar. Kembangkan setiap rekod dan cari ralat sintaks mengikut nombor baris.",
+      },
+      nl: {
+        name: "JSONL-viewer en -validator",
+        description:
+          "Open, doorzoek en valideer bestanden in JSON Lines (JSONL) en NDJSON in je browser. Klap records afzonderlijk uit en vind syntaxisfouten aan de hand van regelnummers.",
+      },
+      no: {
+        name: "JSONL-viser og validator",
+        description:
+          "Åpne, søk i og valider JSON Lines-filer (JSONL) og NDJSON-filer i nettleseren. Utvid enkeltoppføringer og finn syntaksfeil ved hjelp av linjenumre.",
+      },
+      pl: {
+        name: "Przeglądarka i walidator JSONL",
+        description:
+          "Otwieraj i przeszukuj pliki JSON Lines (JSONL) i NDJSON w przeglądarce. Rozwijaj rekordy i sprawdzaj składnię, by znaleźć błędy według numerów wierszy.",
+      },
+      pt: {
+        name: "Visualizador e validador de JSONL",
+        description:
+          "Abra arquivos JSON Lines (JSONL) e NDJSON, pesquise e valide o conteúdo. Expanda registros e encontre erros de sintaxe pelo número da linha, no navegador.",
+      },
+      ru: {
+        name: "Просмотр и проверка JSONL",
+        description:
+          "Открывайте файлы JSON Lines (JSONL) и NDJSON в браузере, ищите и разворачивайте записи, находите синтаксические ошибки по номерам строк.",
+      },
+      sv: {
+        name: "JSONL-visare och validerare",
+        description:
+          "Öppna, sök i och validera JSON Lines-filer (JSONL) och NDJSON-filer direkt i webbläsaren. Fäll ut enskilda poster och hitta syntaxfel med hjälp av radnummer.",
+      },
+      th: {
+        name: "โปรแกรมดูและตรวจสอบ JSONL",
+        description:
+          "เปิด ค้นหา และตรวจสอบไฟล์ JSON Lines (JSONL) และ NDJSON ในเบราว์เซอร์ ขยายดูทีละระเบียนและค้นหาข้อผิดพลาดทางไวยากรณ์จากหมายเลขบรรทัด",
+      },
+      tr: {
+        name: "JSONL Görüntüleyici ve Doğrulayıcı",
+        description:
+          "JSON Lines (JSONL) ve NDJSON dosyalarını tarayıcınızda açıp doğrulayın. Kayıtları arayın, tek tek genişletin ve satır numarasına göre söz dizimi hatalarını bulun.",
+      },
+      vi: {
+        name: "Trình xem và kiểm tra JSONL",
+        description:
+          "Mở, tìm kiếm và kiểm tra tệp JSON Lines (JSONL) và NDJSON ngay trong trình duyệt. Mở rộng từng bản ghi và tìm lỗi cú pháp theo số dòng.",
+      },
+      "zh-CN": {
+        name: "JSONL 查看器与校验工具",
+        description:
+          "打开、搜索和校验 JSON Lines（JSONL）及 NDJSON 文件。在浏览器中展开单条记录，并通过行号定位语法错误。",
+      },
+      "zh-TW": {
+        name: "JSONL 檢視器與驗證工具",
+        description:
+          "直接在瀏覽器中開啟、搜尋及驗證 JSON Lines（JSONL）與 NDJSON 檔案。逐筆展開記錄，依行號找出語法錯誤。",
+      },
+    },
+  },
+  {
     slug: "jsonpath-tester",
     category: "json",
     icon: "search",
@@ -90853,6 +90986,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "JSON 轉 YAML 轉換器",
         description:
           "將 JSON 轉為 YAML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
+      },
+    },
+  },
+  "jsonl-viewer": {
+    slug: "jsonl-viewer",
+    category: "json",
+    icon: "list-tree",
+    tags: [
+      "json",
+      "jsonl",
+      "json lines",
+      "ndjson",
+      "newline-delimited json",
+      "viewer",
+      "validator",
+      "logs",
+      "records",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ومدقّق JSONL",
+        description:
+          "افتح ملفات JSON Lines ‏(JSONL) وNDJSON وابحث فيها وتحقق من صحتها. وسّع السجلات واحدًا تلو الآخر وحدّد أخطاء الصياغة بأرقام أسطرها، مباشرة في متصفحك.",
+      },
+      de: {
+        name: "JSONL-Betrachter und -Validator",
+        description:
+          "JSON Lines (JSONL) und NDJSON-Dateien öffnen, durchsuchen und validieren. Einzelne Datensätze aufklappen und Syntaxfehler anhand der Zeilennummer finden – direkt im Browser.",
+      },
+      en: {
+        name: "JSONL Viewer & Validator",
+        description:
+          "Open, search, and validate JSON Lines (JSONL) and NDJSON files. Expand individual records and find syntax errors by line number, right in your browser.",
+      },
+      es: {
+        name: "Visor y validador de JSONL",
+        description:
+          "Abre, busca y valida archivos JSON Lines (JSONL) y NDJSON en tu navegador. Despliega registros individuales y encuentra errores de sintaxis por número de línea.",
+      },
+      fr: {
+        name: "Visionneuse et validateur JSONL",
+        description:
+          "Ouvrez et validez des fichiers JSON Lines (JSONL) ou NDJSON dans votre navigateur. Recherchez et dépliez les enregistrements, puis repérez les erreurs de syntaxe par numéro de ligne.",
+      },
+      he: {
+        name: "מציג JSONL ובודק תקינות",
+        description:
+          "פתחו קובצי JSON Lines‏ (JSONL) ו־NDJSON, חפשו בהם ובדקו את תקינותם. הרחיבו רשומות בודדות ואתרו שגיאות תחביר לפי מספרי השורות, ישירות בדפדפן.",
+      },
+      hi: {
+        name: "JSONL व्यूअर और वैलिडेटर",
+        description:
+          "JSON Lines (JSONL) और NDJSON फ़ाइलें अपने ब्राउज़र में खोलें, खोजें और जाँचें। अलग-अलग रिकॉर्ड खोलकर देखें और पंक्ति नंबर से सिंटैक्स की गड़बड़ियाँ ढूँढें।",
+      },
+      id: {
+        name: "Penampil dan Validator JSONL",
+        description:
+          "Buka, cari, dan validasi file JSON Lines (JSONL) dan NDJSON langsung di browser. Buka detail tiap rekaman dan temukan kesalahan sintaks berdasarkan nomor baris.",
+      },
+      it: {
+        name: "Visualizzatore e validatore JSONL",
+        description:
+          "Apri file JSON Lines (JSONL) e NDJSON, cerca nei record e convalida ogni riga. Espandi i record e individua gli errori di sintassi per numero di riga.",
+      },
+      ja: {
+        name: "JSONL ビューアー・検証ツール",
+        description:
+          "JSON Lines（JSONL）や NDJSON ファイルをブラウザーで開き、検索・検証できます。レコードを個別に展開し、構文エラーのある行を行番号で特定できます。",
+      },
+      ko: {
+        name: "JSONL 뷰어 및 검증기",
+        description:
+          "브라우저에서 JSON Lines(JSONL)와 NDJSON 파일을 열고 검색하고 검증하세요. 레코드를 하나씩 펼쳐 보고 문법 오류가 있는 줄 번호를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar dan Pengesah JSONL",
+        description:
+          "Buka, cari dan sahkan fail JSON Lines (JSONL) dan NDJSON dalam pelayar. Kembangkan setiap rekod dan cari ralat sintaks mengikut nombor baris.",
+      },
+      nl: {
+        name: "JSONL-viewer en -validator",
+        description:
+          "Open, doorzoek en valideer bestanden in JSON Lines (JSONL) en NDJSON in je browser. Klap records afzonderlijk uit en vind syntaxisfouten aan de hand van regelnummers.",
+      },
+      no: {
+        name: "JSONL-viser og validator",
+        description:
+          "Åpne, søk i og valider JSON Lines-filer (JSONL) og NDJSON-filer i nettleseren. Utvid enkeltoppføringer og finn syntaksfeil ved hjelp av linjenumre.",
+      },
+      pl: {
+        name: "Przeglądarka i walidator JSONL",
+        description:
+          "Otwieraj i przeszukuj pliki JSON Lines (JSONL) i NDJSON w przeglądarce. Rozwijaj rekordy i sprawdzaj składnię, by znaleźć błędy według numerów wierszy.",
+      },
+      pt: {
+        name: "Visualizador e validador de JSONL",
+        description:
+          "Abra arquivos JSON Lines (JSONL) e NDJSON, pesquise e valide o conteúdo. Expanda registros e encontre erros de sintaxe pelo número da linha, no navegador.",
+      },
+      ru: {
+        name: "Просмотр и проверка JSONL",
+        description:
+          "Открывайте файлы JSON Lines (JSONL) и NDJSON в браузере, ищите и разворачивайте записи, находите синтаксические ошибки по номерам строк.",
+      },
+      sv: {
+        name: "JSONL-visare och validerare",
+        description:
+          "Öppna, sök i och validera JSON Lines-filer (JSONL) och NDJSON-filer direkt i webbläsaren. Fäll ut enskilda poster och hitta syntaxfel med hjälp av radnummer.",
+      },
+      th: {
+        name: "โปรแกรมดูและตรวจสอบ JSONL",
+        description:
+          "เปิด ค้นหา และตรวจสอบไฟล์ JSON Lines (JSONL) และ NDJSON ในเบราว์เซอร์ ขยายดูทีละระเบียนและค้นหาข้อผิดพลาดทางไวยากรณ์จากหมายเลขบรรทัด",
+      },
+      tr: {
+        name: "JSONL Görüntüleyici ve Doğrulayıcı",
+        description:
+          "JSON Lines (JSONL) ve NDJSON dosyalarını tarayıcınızda açıp doğrulayın. Kayıtları arayın, tek tek genişletin ve satır numarasına göre söz dizimi hatalarını bulun.",
+      },
+      vi: {
+        name: "Trình xem và kiểm tra JSONL",
+        description:
+          "Mở, tìm kiếm và kiểm tra tệp JSON Lines (JSONL) và NDJSON ngay trong trình duyệt. Mở rộng từng bản ghi và tìm lỗi cú pháp theo số dòng.",
+      },
+      "zh-CN": {
+        name: "JSONL 查看器与校验工具",
+        description:
+          "打开、搜索和校验 JSON Lines（JSONL）及 NDJSON 文件。在浏览器中展开单条记录，并通过行号定位语法错误。",
+      },
+      "zh-TW": {
+        name: "JSONL 檢視器與驗證工具",
+        description:
+          "直接在瀏覽器中開啟、搜尋及驗證 JSON Lines（JSONL）與 NDJSON 檔案。逐筆展開記錄，依行號找出語法錯誤。",
       },
     },
   },

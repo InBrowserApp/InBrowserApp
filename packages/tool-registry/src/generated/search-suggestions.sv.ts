@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSONL-visare och validerare",
+    slug: "jsonl-viewer",
+  },
+  {
+    category: "json",
     name: "JSONPath-testare",
     slug: "jsonpath-tester",
   },

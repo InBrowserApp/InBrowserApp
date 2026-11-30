@@ -21254,6 +21254,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "jsonl-viewer",
+    language: "ar",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "de",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "en",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "es",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "fr",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "he",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "hi",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "id",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "it",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "ja",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "ko",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "ms",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "nl",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "no",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "pl",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "pt",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "ru",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "sv",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "th",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "tr",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "vi",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "jsonl-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "jsonpath-tester",
     language: "ar",
   },
