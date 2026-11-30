@@ -113,6 +113,37 @@ describe("Markdown local links", () => {
     expect(readImage).not.toHaveBeenCalled()
   })
 
+  it("checks HTML destinations and headings without mistaking source line links for heading links", async () => {
+    const report = await checkLinks(
+      [
+        file(
+          "README.md",
+          [
+            "[HTML heading](guide.md#raw-heading)",
+            "[Lines](guide.md?plain=1#L3-L4)",
+            "[Missing source](missing.md?plain=1#L3)",
+            "[Missing heading](guide.md?plain=1#missing)",
+            "",
+            '<p>Read <a href=" guide.md#raw-heading ">the guide</a>.</p>',
+            '<img src="missing.png" alt="Project diagram">',
+            "",
+            '<!-- <img src="ignored.png"> -->',
+          ].join("\n")
+        ),
+        file("guide.md", "<h2>Raw <em>heading</em></h2>\n\n# Project\nText"),
+      ],
+      new AbortController().signal
+    )
+    expect(report?.links).toBe(6)
+    expect(
+      report?.issues.map(({ target, reason }) => [target, reason])
+    ).toEqual([
+      ["missing.md?plain=1#L3", "missingTarget"],
+      ["guide.md?plain=1#missing", "missingAnchor"],
+      ["missing.png", "missingTarget"],
+    ])
+  })
+
   it("stops reading files when the folder selection changes", async () => {
     const controller = new AbortController()
     const read = vi.fn(async () => {

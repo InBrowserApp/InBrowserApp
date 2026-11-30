@@ -1,6 +1,7 @@
 import { decodeHTMLStrict } from "entities/decode"
 import GitHubSlugger from "github-slugger"
 import { Marked, Parser, type Tokens } from "marked"
+import { parseFragment, type DefaultTreeAdapterTypes } from "parse5"
 
 type GitHubHeading = Readonly<{
   level: number
@@ -20,29 +21,28 @@ textRenderer.text = (token) =>
     ? token.text
     : decodeHTMLStrict(token.text)
 
-function addHtmlAnchors(raw: string, anchors: Set<string>) {
-  const tags = raw
-    .replace(/<!--[\s\S]*?(?:-->|$)/g, "")
-    .matchAll(/<([a-z][\w:-]*)\b((?:[^'"<>]|"[^"]*"|'[^']*')*)>/gi)
-  for (const [, tag, attributes] of tags) {
-    for (const [
-      ,
-      key,
-      doubleQuoted,
-      singleQuoted,
-      unquoted,
-    ] of attributes!.matchAll(
-      /([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>]+)))?/g
-    )) {
-      const name = key!.toLowerCase()
-      const value = doubleQuoted ?? singleQuoted ?? unquoted
-      if (
-        value &&
-        (name === "id" || (name === "name" && tag!.toLowerCase() === "a"))
-      ) {
-        anchors.add(decodeHTMLStrict(value))
-      }
+function htmlText(element: DefaultTreeAdapterTypes.Element): string {
+  return element.childNodes
+    .map((child) =>
+      "value" in child ? child.value : "tagName" in child ? htmlText(child) : ""
+    )
+    .join("")
+}
+
+function visitHtml(
+  root: DefaultTreeAdapterTypes.ParentNode,
+  visit: (element: DefaultTreeAdapterTypes.Element) => void
+) {
+  for (const child of root.childNodes) {
+    if (
+      !("tagName" in child) ||
+      /^(script|style|template)$/.test(child.tagName)
+    ) {
+      continue
     }
+
+    visit(child)
+    visitHtml(child, visit)
   }
 }
 
@@ -73,7 +73,23 @@ function readGitHubMarkdown(source: string) {
     if (token.type === "link" || token.type === "image") {
       links.push(decodeHTMLStrict((token as Tokens.Link | Tokens.Image).href))
     } else if (token.type === "html") {
-      addHtmlAnchors(token.raw, anchors)
+      visitHtml(parseFragment(token.raw), (element) => {
+        for (const { name, value } of element.attrs) {
+          if (name === "id" || (element.tagName === "a" && name === "name")) {
+            if (value) anchors.add(value)
+          } else if (
+            (element.tagName === "a" && name === "href") ||
+            (element.tagName === "img" && name === "src")
+          ) {
+            links.push(value.trim())
+          }
+        }
+
+        if (/^h[1-6]$/.test(element.tagName)) {
+          const anchor = slugger.slug(htmlText(element))
+          if (anchor) anchors.add(anchor)
+        }
+      })
     } else if (token.type === "heading") {
       const { depth, tokens } = token as Tokens.Heading
       const renderedText = parser

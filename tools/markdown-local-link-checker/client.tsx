@@ -17,6 +17,7 @@ import {
   TableRow,
 } from "@workspace/ui/components/ui/table"
 import { FileText, FolderInput } from "@workspace/ui/icons"
+import { cn } from "@workspace/ui/lib/utils"
 import {
   checkLinks,
   type LinkReport,
@@ -34,6 +35,35 @@ function reportMessage(report: LinkReport, messages: Messages) {
   if (report.documents === 0) return messages.noDocuments
   if (report.links === 0) return messages.noLinks
   return messages.allValid
+}
+
+function IssueCell({
+  label,
+  value,
+  path = false,
+}: Readonly<{ label: string; value: string; path?: boolean }>) {
+  return (
+    <TableCell
+      className={cn(
+        "whitespace-normal max-sm:grid max-sm:grid-cols-[5rem_minmax(0,1fr)] max-sm:gap-2 max-sm:p-0",
+        !path && "wrap-break-word"
+      )}
+    >
+      <span
+        aria-hidden="true"
+        className="text-xs text-muted-foreground sm:hidden"
+      >
+        {label}
+      </span>
+      {path ? (
+        <bdi dir="ltr" className="font-mono break-all">
+          {value}
+        </bdi>
+      ) : (
+        value
+      )}
+    </TableCell>
+  )
 }
 
 function ScanResults({
@@ -108,28 +138,13 @@ function ScanResults({
                   key={index}
                   className="max-sm:grid max-sm:gap-2 max-sm:py-3"
                 >
-                  <TableCell className="whitespace-normal max-sm:grid max-sm:grid-cols-[5rem_minmax(0,1fr)] max-sm:gap-2 max-sm:p-0">
-                    <span className="text-xs text-muted-foreground sm:hidden">
-                      {messages.origin}
-                    </span>
-                    <bdi dir="ltr" className="font-mono break-all">
-                      {source}
-                    </bdi>
-                  </TableCell>
-                  <TableCell className="whitespace-normal max-sm:grid max-sm:grid-cols-[5rem_minmax(0,1fr)] max-sm:gap-2 max-sm:p-0">
-                    <span className="text-xs text-muted-foreground sm:hidden">
-                      {messages.target}
-                    </span>
-                    <bdi dir="ltr" className="font-mono break-all">
-                      {target || "—"}
-                    </bdi>
-                  </TableCell>
-                  <TableCell className="wrap-break-word whitespace-normal max-sm:grid max-sm:grid-cols-[5rem_minmax(0,1fr)] max-sm:gap-2 max-sm:p-0">
-                    <span className="text-xs text-muted-foreground sm:hidden">
-                      {messages.reason}
-                    </span>
-                    {messages[reason]}
-                  </TableCell>
+                  <IssueCell label={messages.origin} value={source} path />
+                  <IssueCell
+                    label={messages.target}
+                    value={target || "—"}
+                    path
+                  />
+                  <IssueCell label={messages.reason} value={messages[reason]} />
                 </TableRow>
               ))}
             </TableBody>

@@ -29,17 +29,24 @@ function resolveTarget(source: string, href: string) {
   const hash = href.indexOf("#")
   const address = hash === -1 ? href : href.slice(0, hash)
   const rawFragment = hash === -1 ? "" : href.slice(hash + 1)
+  const queryStart = address.indexOf("?")
+  const rawPath = queryStart === -1 ? address : address.slice(0, queryStart)
+  const params = new URLSearchParams(
+    queryStart === -1 ? "" : address.slice(queryStart + 1)
+  )
 
   let path: string
   let fragment: string
   try {
-    path = decodeURIComponent(address.split("?")[0]!)
+    path = decodeURIComponent(rawPath)
     fragment = decodeURIComponent(rawFragment)
   } catch {
     return { reason: "invalidEncoding" } as const
   }
 
-  if (!path) return { path: source, fragment, directory: false }
+  const lineReference =
+    params.get("plain") === "1" && /^L\d+(?:-L\d+)?$/.test(fragment)
+  if (!path) return { path: source, fragment, directory: false, lineReference }
 
   const resolved = path.startsWith("/") ? [] : source.split("/").slice(0, -1)
   for (const segment of path.split("/")) {
@@ -51,7 +58,12 @@ function resolveTarget(source: string, href: string) {
       resolved.push(segment)
     }
   }
-  return { path: resolved.join("/"), fragment, directory: path.endsWith("/") }
+  return {
+    path: resolved.join("/"),
+    fragment,
+    directory: path.endsWith("/"),
+    lineReference,
+  }
 }
 
 export async function checkLinks(
@@ -104,7 +116,7 @@ export async function checkLinks(
       const isFile = !target.directory && paths.has(target.path)
       if (!isFile && !directories.has(target.path)) {
         issues.push({ source, target: href, reason: "missingTarget" })
-      } else if (isFile && target.fragment) {
+      } else if (isFile && target.fragment && !target.lineReference) {
         const destination = markdown.get(target.path)
         if (destination && !destination.anchors.has(target.fragment)) {
           issues.push({ source, target: href, reason: "missingAnchor" })

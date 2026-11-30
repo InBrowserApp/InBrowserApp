@@ -1726,6 +1726,9 @@ importers:
       marked:
         specifier: 'catalog:'
         version: 18.2.1
+      parse5:
+        specifier: 'catalog:'
+        version: 8.1.1
     devDependencies:
       vitest:
         specifier: 'catalog:'
