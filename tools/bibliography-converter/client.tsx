@@ -1,6 +1,4 @@
 import { useId, useRef, useState, type ChangeEvent } from "react"
-import { DocumentDownload } from "@workspace/ui/components/tool/document-download"
-import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   Card,
@@ -9,30 +7,24 @@ import {
   CardHeader,
 } from "@workspace/ui/components/ui/card"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
-import { ArrowLeftRight, Download, FolderInput } from "@workspace/ui/icons"
+import { ArrowLeftRight, FolderInput } from "@workspace/ui/icons"
 
 import {
   example,
   formatOptions,
   formats,
-  type Format,
+  isBibliographyStyle,
   type InputFormat,
+  type OutputFormat,
 } from "./formats"
 import type { Conversion } from "./core/convert"
-import type en from "./messages/en.json"
-
-export type Messages = typeof en
+import { OutputCard, editorClass, selectClass } from "./components/output-card"
+import type { Messages, Result } from "./types"
 
 type View =
   | { state: "converting" | "fileError" | "inputError" | "outputError" }
-  | (Extract<Conversion, { state: "converted" }> & { file: Blob })
+  | Result
   | null
-
-const selectClass =
-  "h-9 w-full rounded-md border border-input bg-background px-3 text-sm focus-visible:outline-2 focus-visible:outline-ring"
-
-const editorClass =
-  "field-sizing-fixed h-52 resize-y font-mono text-sm leading-relaxed sm:h-64 lg:h-72"
 
 export default function Client({
   messages: m,
@@ -46,10 +38,11 @@ export default function Client({
   const revision = useRef(0)
   const [input, setInput] = useState("")
   const [source, setSource] = useState<InputFormat>("auto")
-  const [target, setTarget] = useState<Format>("ris")
+  const [target, setTarget] = useState<OutputFormat>("ris")
   const [view, setView] = useState<View>(null)
 
   const result = view?.state === "converted" ? view : null
+  const styled = isBibliographyStyle(target)
   const busy = view?.state === "converting"
   const error =
     view && view.state !== "converted" && view.state !== "converting"
@@ -82,13 +75,24 @@ export default function Client({
     const current = ++revision.current
     setView({ state: "converting" })
     try {
-      const { convertReferences } = await import("./core/convert")
-      if (revision.current !== current) return
-      const conversion = convertReferences(input, source, target)
+      let conversion: Conversion
+      if (styled) {
+        const { styleReferences } = await import("./core/bibliography")
+        if (revision.current !== current) return
+        conversion = styleReferences(input, source, target)
+      } else {
+        const { convertReferences } = await import("./core/convert")
+        if (revision.current !== current) return
+        conversion = convertReferences(input, source, target)
+      }
       if (conversion.state === "converted") {
-        const file = new Blob([conversion.output], {
-          type: formats[target].mime,
-        })
+        let file: Blob | null = null
+        if (!styled) {
+          file = new Blob([conversion.output], { type: formats[target].mime })
+        } else if (conversion.bibliography?.count) {
+          const document = `<!doctype html><meta charset="utf-8"><title>Bibliography</title>${conversion.bibliography.html}`
+          file = new Blob([document], { type: "text/html;charset=utf-8" })
+        }
         setView({ ...conversion, file })
       } else {
         setView(conversion)
@@ -189,69 +193,17 @@ export default function Client({
           </CardFooter>
         </Card>
 
-        <Card className="min-w-0">
-          <CardHeader className="gap-2">
-            <label htmlFor={`${id}-target`} className="text-sm font-medium">
-              {m.output}
-            </label>
-            <select
-              id={`${id}-target`}
-              className={selectClass}
-              value={target}
-              onChange={(event) => {
-                setTarget(event.target.value as Format)
-                invalidate()
-              }}
-            >
-              {formatOptions.map(([key, { label }]) => (
-                <option key={key} value={key}>
-                  {label}
-                </option>
-              ))}
-            </select>
-          </CardHeader>
-          <CardContent className="grid flex-1">
-            <Textarea
-              aria-label={m.converted}
-              className={editorClass}
-              dir="ltr"
-              spellCheck={false}
-              readOnly
-              value={result?.output ?? ""}
-              placeholder={m.empty}
-            />
-          </CardContent>
-          <CardFooter className="flex-wrap justify-end gap-2 border-t">
-            <span
-              role="status"
-              className="me-auto text-sm text-muted-foreground"
-            >
-              {result &&
-                m.entries.replace("{count}", number.format(result.count))}
-            </span>
-            <div className="flex flex-wrap justify-end gap-2">
-              <ToolCopyButton
-                key={result ? "result" : "empty"}
-                size="default"
-                value={result?.output ?? ""}
-                copyLabel={m.copy}
-                copiedLabel={m.copied}
-              />
-              {result ? (
-                <DocumentDownload
-                  file={result.file}
-                  filename={`references.${formats[target].extension}`}
-                  label={m.download}
-                />
-              ) : (
-                <Button type="button" disabled>
-                  <Download data-icon="inline-start" aria-hidden="true" />
-                  {m.download}
-                </Button>
-              )}
-            </div>
-          </CardFooter>
-        </Card>
+        <OutputCard
+          id={id}
+          target={target}
+          result={result}
+          messages={m}
+          number={number}
+          onChange={(format) => {
+            setTarget(format)
+            invalidate()
+          }}
+        />
       </div>
 
       {result && (
@@ -294,7 +246,7 @@ export default function Client({
         </Card>
       )}
       <p className="text-sm leading-relaxed text-muted-foreground">
-        {m.fidelity}
+        {styled ? m.styleFidelity : m.fidelity}
       </p>
     </div>
   )

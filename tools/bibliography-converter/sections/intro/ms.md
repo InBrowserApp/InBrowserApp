@@ -12,9 +12,13 @@ Tampal rujukan atau pilih **Buka fail**. Biarkan **Format input** pada **Kesan s
 
 Sebagai contoh, buka fail RIS yang dieksport daripada Zotero, pilih BibTeX dan muat turun fail `.bib` untuk projek Overleaf anda. Jika anda hanya mempunyai senarai rujukan terformat yang disalin daripada Word, eksport dahulu rekod rujukan daripada pengurus rujukan yang menghasilkan senarai itu. Untuk mengimport fail yang sudah ditukar ke dalam Zotero, ikuti [panduan import Zotero](https://www.zotero.org/support/kb/importing_standardized_formats).
 
+## Bagaimanakah cara memformat bibliografi dalam gaya APA, MLA atau Chicago?
+
+Pilih APA 7, MLA 9 atau Chicago 18 (pengarang–tarikh) sebagai format output. Tekan Tukar dan semak untuk melihat pratonton bibliografi. Untuk mengekalkan huruf condong, tampal hasil ke penyunting yang menyokong teks berformat atau muat turun fail HTML. Gaya yang dipilih menetapkan susunan entri dan menggunakan istilah pemformatan bahasa Inggeris. Semak tajuk, pengarang dan tarikh dalam input sebelum menggunakan hasilnya.
+
 ## Apakah maksud kemungkinan pendua?
 
-Laporan mengumpulkan entri yang mempunyai DOI yang sama, termasuk DOI yang ditulis sebagai pautan `doi.org`. Jika DOI tiada, alat ini juga boleh memadankan entri berdasarkan tajuk, tahun penerbitan serta nama keluarga dan huruf awal nama pertama pengarang pertama. Nombor entri mengikut susunannya dalam input. Pilih **Cuba contoh** untuk melihat cara dua rekod bagi artikel yang sama dipaparkan dalam laporan. Semak setiap kumpulan sebelum menggabungkan entri dalam pengurus rujukan anda. Fail muat turun merangkumi semua entri.
+Laporan mengumpulkan entri yang mempunyai DOI yang sama, termasuk DOI yang ditulis sebagai pautan `doi.org`. Jika DOI tiada, alat ini juga boleh memadankan entri berdasarkan tajuk, tahun penerbitan serta nama keluarga dan huruf awal nama pertama pengarang pertama. Nombor entri mengikut susunannya dalam input. Pilih **Cuba contoh** untuk melihat cara dua rekod bagi artikel yang sama dipaparkan dalam laporan. Semak setiap kumpulan sebelum menggabungkan entri dalam pengurus rujukan anda. Fail muat turun dalam format BibTeX, RIS dan CSL JSON merangkumi semua entri.
 
 ## Medan manakah yang dikekalkan?
 

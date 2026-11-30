@@ -21,5 +21,12 @@
   "byMetadata": "Dezelfde titel, hetzelfde jaar en dezelfde eerste auteur",
   "entries": "Vermeldingen: {count}",
   "duplicateEntries": "Vermeldingen {numbers}",
-  "fidelity": "Sommige velden komen maar in één formaat voor en kunnen bij de conversie veranderen of wegvallen. Alle vermeldingen blijven behouden, ook mogelijke dubbele vermeldingen."
+  "fidelity": "Sommige velden komen maar in één formaat voor en kunnen bij de conversie veranderen of wegvallen. Alle vermeldingen blijven behouden, ook mogelijke dubbele vermeldingen.",
+  "dataFormats": "Referentiegegevens",
+  "styleFormats": "Citatiestijlen",
+  "chicago": "Chicago 18 (auteur-jaar)",
+  "bibliography": "Opgemaakte literatuurlijst",
+  "styleCount": "Getoond: {shown} van {count}",
+  "styleFidelity": "De gekozen stijl sorteert de referenties en bepaalt de opmaak. Sommige brontypen kunnen wegvallen.",
+  "copyFailed": "Kopiëren mislukt"
 }

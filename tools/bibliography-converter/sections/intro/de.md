@@ -12,9 +12,13 @@ Fügen Sie die Literaturangaben ein oder wählen Sie **Datei öffnen**. Lassen S
 
 Öffnen Sie zum Beispiel einen RIS-Export aus Zotero, wählen Sie BibTeX und laden Sie für Ihr Overleaf-Projekt eine `.bib`-Datei herunter. Wenn Sie nur ein formatiertes Literaturverzeichnis aus Word haben, exportieren Sie die einzelnen Einträge zuerst aus dem Literaturverwaltungsprogramm, mit dem Sie das Verzeichnis erstellt haben. Hinweise zum Import der konvertierten Datei finden Sie in der [Importanleitung von Zotero](https://www.zotero.org/support/kb/importing_standardized_formats).
 
+## Wie formatiere ich ein Literaturverzeichnis nach APA, MLA oder Chicago?
+
+Wählen Sie APA 7, MLA 9 oder Chicago 18 (Autor-Jahr-System) als Ausgabeformat. Starten Sie die Konvertierung, um das Literaturverzeichnis in der Vorschau zu sehen. Damit die Kursivschrift erhalten bleibt, fügen Sie das Ergebnis in einem Editor für formatierten Text ein oder laden Sie die HTML-Datei herunter. Der Stil bestimmt die Reihenfolge der Einträge und verwendet englische Begriffe bei der Formatierung. Prüfen Sie Titel, Namen der Verfassenden und Datum in der Eingabe, bevor Sie das Ergebnis verwenden.
+
 ## Was bedeutet ein mögliches Duplikat?
 
-Der Bericht gruppiert Einträge mit derselben DOI. Dabei erkennt er auch DOI-Angaben in Form eines `doi.org`-Links. Fehlt eine DOI, vergleicht der Bericht Titel und Erscheinungsjahr sowie den Nachnamen und den ersten Buchstaben des Vornamens der zuerst genannten Person. Die Nummern entsprechen der Reihenfolge in der Eingabe. Wählen Sie **Beispiel laden**, um zu sehen, wie der Bericht zwei Einträge für denselben Artikel anzeigt. Prüfen Sie jede Gruppe, bevor Sie die Einträge in Ihrer Literaturverwaltung zusammenführen. Die heruntergeladene Datei enthält alle Einträge.
+Der Bericht gruppiert Einträge mit derselben DOI. Dabei erkennt er auch DOI-Angaben in Form eines `doi.org`-Links. Fehlt eine DOI, vergleicht der Bericht Titel und Erscheinungsjahr sowie den Nachnamen und den ersten Buchstaben des Vornamens der zuerst genannten Person. Die Nummern entsprechen der Reihenfolge in der Eingabe. Wählen Sie **Beispiel laden**, um zu sehen, wie der Bericht zwei Einträge für denselben Artikel anzeigt. Prüfen Sie jede Gruppe, bevor Sie die Einträge in Ihrer Literaturverwaltung zusammenführen. Beim Download in BibTeX, RIS oder CSL JSON enthält die Datei alle Einträge.
 
 ## Welche Felder bleiben erhalten?
 

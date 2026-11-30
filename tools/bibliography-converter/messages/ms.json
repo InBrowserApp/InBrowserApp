@@ -21,5 +21,12 @@
   "byMetadata": "Tajuk, tahun dan pengarang pertama sepadan",
   "entries": "Bilangan entri: {count}",
   "duplicateEntries": "Entri {numbers}",
-  "fidelity": "Sesetengah medan khusus untuk format tertentu dan mungkin berubah atau digugurkan semasa penukaran. Semua entri dikekalkan, termasuk entri yang mungkin pendua."
+  "fidelity": "Sesetengah medan khusus untuk format tertentu dan mungkin berubah atau digugurkan semasa penukaran. Semua entri dikekalkan, termasuk entri yang mungkin pendua.",
+  "dataFormats": "Data rujukan",
+  "styleFormats": "Gaya bibliografi",
+  "chicago": "Chicago 18 (pengarang–tarikh)",
+  "bibliography": "Bibliografi terformat",
+  "styleCount": "Dipaparkan: {shown} daripada {count} entri",
+  "styleFidelity": "Rujukan disusun dan diformat mengikut gaya yang dipilih. Sesetengah jenis rujukan mungkin tidak disertakan.",
+  "copyFailed": "Tidak dapat menyalin"
 }

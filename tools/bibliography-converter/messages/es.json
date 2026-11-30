@@ -21,5 +21,12 @@
   "byMetadata": "Mismo título, año y primer autor",
   "entries": "Entradas: {count}",
   "duplicateEntries": "Entradas {numbers}",
-  "fidelity": "Algunos campos son exclusivos de un formato y pueden modificarse u omitirse durante la conversión. Se conservan todas las entradas, incluidos los posibles duplicados."
+  "fidelity": "Algunos campos son exclusivos de un formato y pueden modificarse u omitirse durante la conversión. Se conservan todas las entradas, incluidos los posibles duplicados.",
+  "dataFormats": "Datos bibliográficos",
+  "styleFormats": "Estilos bibliográficos",
+  "chicago": "Chicago 18 (autor-fecha)",
+  "bibliography": "Bibliografía con formato",
+  "styleCount": "Se muestran {shown} de {count}",
+  "styleFidelity": "El estilo seleccionado ordena y da formato a las referencias. Puede omitir algunos tipos de referencias.",
+  "copyFailed": "No se pudo copiar"
 }

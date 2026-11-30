@@ -21,5 +21,12 @@
   "byMetadata": "Stesso titolo, anno e primo autore",
   "entries": "Voci: {count}",
   "duplicateEntries": "Voci {numbers}",
-  "fidelity": "Alcuni campi sono specifici di un formato e possono cambiare o essere omessi durante la conversione. Tutte le voci vengono mantenute, compresi i possibili duplicati."
+  "fidelity": "Alcuni campi sono specifici di un formato e possono cambiare o essere omessi durante la conversione. Tutte le voci vengono mantenute, compresi i possibili duplicati.",
+  "dataFormats": "Dati bibliografici",
+  "styleFormats": "Stili bibliografici",
+  "chicago": "Chicago 18 (autore-data)",
+  "bibliography": "Bibliografia formattata",
+  "styleCount": "Voci mostrate: {shown} di {count}",
+  "styleFidelity": "Lo stile selezionato ordina e formatta i riferimenti. Alcuni tipi di riferimenti potrebbero essere omessi.",
+  "copyFailed": "Impossibile copiare"
 }

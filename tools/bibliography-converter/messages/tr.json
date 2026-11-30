@@ -21,5 +21,12 @@
   "byMetadata": "Başlık, yıl ve ilk yazar eşleşiyor",
   "entries": "Kayıt sayısı: {count}",
   "duplicateEntries": "Kayıt numaraları: {numbers}",
-  "fidelity": "Bazı alanlar tek bir biçime özgüdür. Dönüştürme sırasında bu alanlar değişebilir veya atlanabilir. Yinelenmiş olabilecekler dahil tüm kayıtlar korunur."
+  "fidelity": "Bazı alanlar tek bir biçime özgüdür. Dönüştürme sırasında bu alanlar değişebilir veya atlanabilir. Yinelenmiş olabilecekler dahil tüm kayıtlar korunur.",
+  "dataFormats": "Kaynakça verileri",
+  "styleFormats": "Kaynakça stilleri",
+  "chicago": "Chicago 18 (yazar–tarih)",
+  "bibliography": "Biçimlendirilmiş kaynakça",
+  "styleCount": "{count} kayıttan {shown} tanesi gösteriliyor",
+  "styleFidelity": "Kaynakça kayıtları seçilen stile göre sıralanır ve biçimlendirilir. Bazı kayıt türleri atlanabilir.",
+  "copyFailed": "Kopyalanamadı"
 }

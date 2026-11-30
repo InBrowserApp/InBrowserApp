@@ -12,9 +12,13 @@ Collez vos références ou sélectionnez **Ouvrir un fichier**. Laissez **Format
 
 Par exemple, ouvrez un fichier RIS exporté depuis Zotero, choisissez BibTeX et téléchargez un fichier `.bib` pour votre projet dans Overleaf. Si vous disposez uniquement d’une bibliographie mise en forme et copiée depuis Word, exportez d’abord les références depuis le gestionnaire bibliographique qui a servi à la créer. Pour importer le fichier converti dans Zotero, suivez le [guide d’importation de Zotero](https://www.zotero.org/support/kb/importing_standardized_formats).
 
+## Comment mettre en forme une bibliographie au style APA, MLA ou Chicago ?
+
+Choisissez APA 7, MLA 9 ou Chicago 18 (auteur-date) comme format de sortie. Sélectionnez « Convertir et vérifier » pour afficher l’aperçu de la bibliographie. Collez le résultat dans un éditeur qui accepte le texte mis en forme pour conserver les italiques ou téléchargez le fichier HTML. Le style détermine l’ordre des références et emploie des termes de mise en forme en anglais. Vérifiez le titre, les auteurs et la date dans les références d’origine avant d’utiliser le résultat.
+
 ## Qu’est-ce qu’un doublon possible ?
 
-Le rapport regroupe les entrées qui ont le même DOI, y compris lorsque celui-ci se présente sous la forme d’un lien `doi.org`. En l’absence de DOI, il peut aussi rapprocher des entrées selon leur titre, leur année de publication, ainsi que le nom de famille et l’initiale du prénom du premier auteur. Les numéros des entrées correspondent à leur ordre dans les données d’entrée. Sélectionnez **Charger un exemple** pour voir comment le rapport affiche deux entrées qui décrivent le même article. Vérifiez chaque groupe avant de fusionner les références dans votre gestionnaire bibliographique. Le téléchargement contient toutes les entrées.
+Le rapport regroupe les entrées qui ont le même DOI, y compris lorsque celui-ci se présente sous la forme d’un lien `doi.org`. En l’absence de DOI, il peut aussi rapprocher des entrées selon leur titre, leur année de publication, ainsi que le nom de famille et l’initiale du prénom du premier auteur. Les numéros des entrées correspondent à leur ordre dans les données d’entrée. Sélectionnez **Charger un exemple** pour voir comment le rapport affiche deux entrées qui décrivent le même article. Vérifiez chaque groupe avant de fusionner les références dans votre gestionnaire bibliographique. Les téléchargements aux formats BibTeX, RIS et CSL JSON contiennent toutes les entrées.
 
 ## Quels champs sont conservés ?
 

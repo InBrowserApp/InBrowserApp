@@ -1,4 +1,4 @@
 {
   "name": "Conversor de referencias bibliográficas",
-  "description": "Convierte referencias entre BibTeX, RIS y CSL JSON y detecta posibles duplicados. Pega texto o abre un archivo para convertirlo en tu navegador."
+  "description": "Convierte referencias entre BibTeX, RIS y CSL JSON, detecta posibles duplicados o genera una bibliografía en estilo APA, MLA o Chicago. Copia o descarga el resultado."
 }

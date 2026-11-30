@@ -1,4 +1,4 @@
 {
   "name": "Bibliografieconverter",
-  "description": "Converteer referenties tussen BibTeX, RIS en CSL JSON en spoor mogelijke dubbele vermeldingen op. Plak tekst of open een bestand om het in je browser te converteren."
+  "description": "Converteer referenties tussen BibTeX, RIS en CSL JSON, controleer op dubbele vermeldingen of maak een literatuurlijst in APA-, MLA- of Chicago-stijl. Kopieer of download het resultaat."
 }

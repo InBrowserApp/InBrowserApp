@@ -1,4 +1,4 @@
 {
   "name": "Referenskonverterare",
-  "description": "Konvertera referenser mellan BibTeX, RIS och CSL JSON och hitta möjliga dubbletter. Klistra in text eller öppna en fil och konvertera direkt i webbläsaren."
+  "description": "Konvertera referenser mellan BibTeX, RIS och CSL JSON, kontrollera om det finns dubbletter eller skapa en referenslista enligt APA, MLA eller Chicago. Kopiera eller ladda ned resultatet."
 }

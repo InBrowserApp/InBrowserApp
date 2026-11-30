@@ -6611,6 +6611,9 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "bibtex",
       "ris",
       "csl json",
+      "apa",
+      "mla",
+      "chicago",
       "doi",
       "duplicates",
       "converter",
@@ -6619,117 +6622,117 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ar: {
         name: "محوّل صيغ المراجع",
         description:
-          "حوّل المراجع بين صيغ BibTeX وRIS وCSL JSON واكتشف السجلات التي يُحتمل تكرارها. الصق النص أو افتح ملفًا لتحويله في متصفحك.",
+          "حوّل المراجع بين BibTeX وRIS وCSL JSON، أو افحص التكرار، أو أنشئ قائمة مراجع بنمط APA أو MLA أو Chicago. انسخ النتيجة أو نزّلها.",
       },
       de: {
         name: "Literaturangaben konvertieren",
         description:
-          "Konvertieren Sie Literaturangaben zwischen BibTeX, RIS und CSL JSON und finden Sie mögliche Duplikate. Fügen Sie Text ein oder öffnen Sie eine Datei, um sie im Browser zu konvertieren.",
+          "Konvertieren Sie Literaturangaben zwischen BibTeX, RIS und CSL JSON, prüfen Sie auf Duplikate oder erstellen Sie ein Literaturverzeichnis nach APA, MLA oder Chicago. Kopieren Sie das Ergebnis oder laden Sie es herunter.",
       },
       en: {
         name: "Bibliography Converter",
         description:
-          "Convert references between BibTeX, RIS, and CSL JSON, and find possible duplicate entries. Paste text or open a file to convert it in your browser.",
+          "Convert BibTeX, RIS, and CSL JSON, check for duplicate references, or generate an APA, MLA, or Chicago bibliography. Copy or download the result.",
       },
       es: {
         name: "Conversor de referencias bibliográficas",
         description:
-          "Convierte referencias entre BibTeX, RIS y CSL JSON y detecta posibles duplicados. Pega texto o abre un archivo para convertirlo en tu navegador.",
+          "Convierte referencias entre BibTeX, RIS y CSL JSON, detecta posibles duplicados o genera una bibliografía en estilo APA, MLA o Chicago. Copia o descarga el resultado.",
       },
       fr: {
         name: "Convertisseur de références bibliographiques",
         description:
-          "Convertissez vos références entre BibTeX, RIS et CSL JSON et repérez les doublons possibles. Collez du texte ou ouvrez un fichier pour le convertir dans votre navigateur.",
+          "Convertissez vos références entre BibTeX, RIS et CSL JSON, repérez les doublons ou générez une bibliographie au style APA, MLA ou Chicago. Copiez ou téléchargez le résultat.",
       },
       he: {
         name: "ממיר רשומות ביבליוגרפיות",
         description:
-          "המרת מקורות ביבליוגרפיים בין הפורמטים BibTeX, RIS ו-CSL JSON ואיתור כפילויות אפשריות. אפשר להדביק טקסט או לפתוח קובץ ולהמיר אותו בדפדפן.",
+          "המירו מקורות בין BibTeX, RIS ו-CSL JSON, בדקו כפילויות או צרו ביבליוגרפיה בסגנון APA, MLA או Chicago. העתיקו או הורידו את התוצאה.",
       },
       hi: {
         name: "संदर्भ सूची कन्वर्टर",
         description:
-          "संदर्भों को BibTeX, RIS और CSL JSON के बीच बदलें और संभावित डुप्लिकेट प्रविष्टियाँ ढूँढें। ब्राउज़र में बदलने के लिए टेक्स्ट पेस्ट करें या फ़ाइल खोलें।",
+          "संदर्भों को BibTeX, RIS और CSL JSON के बीच बदलें, डुप्लिकेट जाँचें या APA, MLA या Chicago शैली की संदर्भ सूची बनाएँ। नतीजा कॉपी या डाउनलोड करें।",
       },
       id: {
         name: "Konverter Format Referensi",
         description:
-          "Konversi referensi dari dan ke format BibTeX, RIS, atau CSL JSON, sekaligus temukan entri yang mungkin duplikat. Tempel teks atau buka file untuk mengonversinya di browser.",
+          "Konversi antara BibTeX, RIS, dan CSL JSON, periksa referensi duplikat, atau buat daftar pustaka bergaya APA, MLA, atau Chicago. Salin atau unduh hasilnya.",
       },
       it: {
         name: "Convertitore di riferimenti bibliografici",
         description:
-          "Converti i riferimenti tra BibTeX, RIS e CSL JSON e individua i possibili duplicati. Incolla il testo o apri un file per convertirlo nel browser.",
+          "Converti riferimenti tra BibTeX, RIS e CSL JSON, cerca possibili duplicati o genera una bibliografia in stile APA, MLA o Chicago. Copia o scarica il risultato.",
       },
       ja: {
         name: "参考文献コンバーター",
         description:
-          "BibTeX、RIS、CSL JSON の間で参考文献を変換し、重複の可能性がある項目を検出できます。テキストを貼り付けるかファイルを開くと、ブラウザーで変換できます。",
+          "参考文献を BibTeX、RIS、CSL JSON で相互変換し、重複を確認できます。APA・MLA・Chicago 形式の参考文献リストも作成でき、結果はコピーまたはダウンロードできます。",
       },
       ko: {
         name: "참고문헌 형식 변환기",
         description:
-          "BibTeX, RIS, CSL JSON 간에 참고문헌을 변환하고 중복 가능성이 있는 항목을 찾으세요. 텍스트를 붙여넣거나 파일을 열어 브라우저에서 변환할 수 있습니다.",
+          "BibTeX, RIS, CSL JSON 간에 참고문헌을 변환하고 중복 가능성이 있는 항목을 확인하거나, APA, MLA, Chicago 양식의 참고문헌 목록을 만드세요. 결과를 복사하거나 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Penukar Format Rujukan",
         description:
-          "Tukar format rujukan antara BibTeX, RIS dan CSL JSON serta cari entri yang mungkin pendua. Tampal teks atau buka fail untuk menukarnya dalam pelayar anda.",
+          "Tukar antara BibTeX, RIS dan CSL JSON, semak rujukan pendua atau jana bibliografi gaya APA, MLA atau Chicago. Salin atau muat turun hasilnya.",
       },
       nl: {
         name: "Bibliografieconverter",
         description:
-          "Converteer referenties tussen BibTeX, RIS en CSL JSON en spoor mogelijke dubbele vermeldingen op. Plak tekst of open een bestand om het in je browser te converteren.",
+          "Converteer referenties tussen BibTeX, RIS en CSL JSON, controleer op dubbele vermeldingen of maak een literatuurlijst in APA-, MLA- of Chicago-stijl. Kopieer of download het resultaat.",
       },
       no: {
         name: "Referansekonverterer",
         description:
-          "Konverter referanser mellom BibTeX, RIS og CSL JSON, og finn mulige duplikater. Lim inn tekst eller åpne en fil for å konvertere den i nettleseren.",
+          "Konverter referanser mellom BibTeX, RIS og CSL JSON, se etter duplikater eller lag en litteraturliste i APA-, MLA- eller Chicago-stil. Kopier eller last ned resultatet.",
       },
       pl: {
         name: "Konwerter bibliografii",
         description:
-          "Konwertuj pozycje bibliograficzne między formatami BibTeX, RIS i CSL JSON oraz wykrywaj możliwe duplikaty. Wklej tekst lub otwórz plik, aby przekonwertować go w przeglądarce.",
+          "Konwertuj pozycje bibliograficzne między formatami BibTeX, RIS i CSL JSON, sprawdzaj możliwe duplikaty lub utwórz bibliografię w stylu APA, MLA albo Chicago. Skopiuj lub pobierz wynik.",
       },
       pt: {
         name: "Conversor de referências bibliográficas",
         description:
-          "Converta referências entre BibTeX, RIS e CSL JSON e encontre possíveis duplicatas. Cole o texto ou abra um arquivo para convertê-lo no navegador.",
+          "Converta referências entre BibTeX, RIS e CSL JSON, encontre possíveis duplicatas ou gere uma bibliografia nos estilos APA, MLA ou Chicago. Copie ou baixe o resultado.",
       },
       ru: {
         name: "Конвертер библиографии",
         description:
-          "Преобразуйте библиографические записи между форматами BibTeX, RIS и CSL JSON и находите возможные дубликаты. Вставьте текст или откройте файл для конвертации в браузере.",
+          "Преобразуйте записи между форматами BibTeX, RIS и CSL JSON, ищите возможные дубликаты или создавайте списки литературы в стиле APA, MLA или Chicago. Результат можно скопировать или скачать.",
       },
       sv: {
         name: "Referenskonverterare",
         description:
-          "Konvertera referenser mellan BibTeX, RIS och CSL JSON och hitta möjliga dubbletter. Klistra in text eller öppna en fil och konvertera direkt i webbläsaren.",
+          "Konvertera referenser mellan BibTeX, RIS och CSL JSON, kontrollera om det finns dubbletter eller skapa en referenslista enligt APA, MLA eller Chicago. Kopiera eller ladda ned resultatet.",
       },
       th: {
         name: "เครื่องมือแปลงรูปแบบรายการอ้างอิง",
         description:
-          "แปลงรายการอ้างอิงระหว่าง BibTeX, RIS และ CSL JSON พร้อมค้นหารายการที่อาจซ้ำกัน วางข้อความหรือเปิดไฟล์เพื่อแปลงในเบราว์เซอร์ของคุณ",
+          "แปลงระหว่าง BibTeX, RIS และ CSL JSON ตรวจหารายการอ้างอิงซ้ำ หรือสร้างบรรณานุกรมตามรูปแบบ APA, MLA หรือ Chicago แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
       },
       tr: {
         name: "Kaynakça Dönüştürücüsü",
         description:
-          "Kaynakça kayıtlarını BibTeX, RIS ve CSL JSON biçimleri arasında dönüştürün ve olası yinelenen kayıtları bulun. Tarayıcınızda dönüştürmek için metni yapıştırın veya bir dosya açın.",
+          "BibTeX, RIS ve CSL JSON arasında dönüşüm yapın, olası yinelenen kayıtları denetleyin veya APA, MLA ya da Chicago biçiminde kaynakça oluşturun. Sonucu kopyalayın veya indirin.",
       },
       vi: {
         name: "Trình chuyển đổi tài liệu tham khảo",
         description:
-          "Chuyển đổi tài liệu tham khảo giữa BibTeX, RIS và CSL JSON, đồng thời tìm các mục có thể trùng lặp. Dán văn bản hoặc mở tệp để chuyển đổi ngay trong trình duyệt.",
+          "Chuyển đổi giữa BibTeX, RIS và CSL JSON, kiểm tra tài liệu tham khảo trùng lặp hoặc tạo danh mục theo kiểu APA, MLA hay Chicago. Sao chép hoặc tải xuống kết quả.",
       },
       "zh-CN": {
         name: "参考文献格式转换器",
         description:
-          "在 BibTeX、RIS 和 CSL JSON 之间转换参考文献，并查找疑似重复条目。粘贴文本或打开文件，即可在浏览器中转换。",
+          "转换 BibTeX、RIS 和 CSL JSON，检查疑似重复条目，或生成 APA、MLA、Chicago 格式的参考文献列表。可复制或下载结果。",
       },
       "zh-TW": {
         name: "參考文獻格式轉換器",
         description:
-          "在 BibTeX、RIS 和 CSL JSON 之間轉換參考文獻，並找出可能重複的項目。貼上文字或開啟檔案，即可在瀏覽器中轉換。",
+          "轉換 BibTeX、RIS 和 CSL JSON，找出可能重複的參考文獻，或產生 APA、MLA 或 Chicago 格式的參考文獻清單。可複製或下載結果。",
       },
     },
   },
@@ -71508,6 +71511,9 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "bibtex",
       "ris",
       "csl json",
+      "apa",
+      "mla",
+      "chicago",
       "doi",
       "duplicates",
       "converter",
@@ -71516,117 +71522,117 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ar: {
         name: "محوّل صيغ المراجع",
         description:
-          "حوّل المراجع بين صيغ BibTeX وRIS وCSL JSON واكتشف السجلات التي يُحتمل تكرارها. الصق النص أو افتح ملفًا لتحويله في متصفحك.",
+          "حوّل المراجع بين BibTeX وRIS وCSL JSON، أو افحص التكرار، أو أنشئ قائمة مراجع بنمط APA أو MLA أو Chicago. انسخ النتيجة أو نزّلها.",
       },
       de: {
         name: "Literaturangaben konvertieren",
         description:
-          "Konvertieren Sie Literaturangaben zwischen BibTeX, RIS und CSL JSON und finden Sie mögliche Duplikate. Fügen Sie Text ein oder öffnen Sie eine Datei, um sie im Browser zu konvertieren.",
+          "Konvertieren Sie Literaturangaben zwischen BibTeX, RIS und CSL JSON, prüfen Sie auf Duplikate oder erstellen Sie ein Literaturverzeichnis nach APA, MLA oder Chicago. Kopieren Sie das Ergebnis oder laden Sie es herunter.",
       },
       en: {
         name: "Bibliography Converter",
         description:
-          "Convert references between BibTeX, RIS, and CSL JSON, and find possible duplicate entries. Paste text or open a file to convert it in your browser.",
+          "Convert BibTeX, RIS, and CSL JSON, check for duplicate references, or generate an APA, MLA, or Chicago bibliography. Copy or download the result.",
       },
       es: {
         name: "Conversor de referencias bibliográficas",
         description:
-          "Convierte referencias entre BibTeX, RIS y CSL JSON y detecta posibles duplicados. Pega texto o abre un archivo para convertirlo en tu navegador.",
+          "Convierte referencias entre BibTeX, RIS y CSL JSON, detecta posibles duplicados o genera una bibliografía en estilo APA, MLA o Chicago. Copia o descarga el resultado.",
       },
       fr: {
         name: "Convertisseur de références bibliographiques",
         description:
-          "Convertissez vos références entre BibTeX, RIS et CSL JSON et repérez les doublons possibles. Collez du texte ou ouvrez un fichier pour le convertir dans votre navigateur.",
+          "Convertissez vos références entre BibTeX, RIS et CSL JSON, repérez les doublons ou générez une bibliographie au style APA, MLA ou Chicago. Copiez ou téléchargez le résultat.",
       },
       he: {
         name: "ממיר רשומות ביבליוגרפיות",
         description:
-          "המרת מקורות ביבליוגרפיים בין הפורמטים BibTeX, RIS ו-CSL JSON ואיתור כפילויות אפשריות. אפשר להדביק טקסט או לפתוח קובץ ולהמיר אותו בדפדפן.",
+          "המירו מקורות בין BibTeX, RIS ו-CSL JSON, בדקו כפילויות או צרו ביבליוגרפיה בסגנון APA, MLA או Chicago. העתיקו או הורידו את התוצאה.",
       },
       hi: {
         name: "संदर्भ सूची कन्वर्टर",
         description:
-          "संदर्भों को BibTeX, RIS और CSL JSON के बीच बदलें और संभावित डुप्लिकेट प्रविष्टियाँ ढूँढें। ब्राउज़र में बदलने के लिए टेक्स्ट पेस्ट करें या फ़ाइल खोलें।",
+          "संदर्भों को BibTeX, RIS और CSL JSON के बीच बदलें, डुप्लिकेट जाँचें या APA, MLA या Chicago शैली की संदर्भ सूची बनाएँ। नतीजा कॉपी या डाउनलोड करें।",
       },
       id: {
         name: "Konverter Format Referensi",
         description:
-          "Konversi referensi dari dan ke format BibTeX, RIS, atau CSL JSON, sekaligus temukan entri yang mungkin duplikat. Tempel teks atau buka file untuk mengonversinya di browser.",
+          "Konversi antara BibTeX, RIS, dan CSL JSON, periksa referensi duplikat, atau buat daftar pustaka bergaya APA, MLA, atau Chicago. Salin atau unduh hasilnya.",
       },
       it: {
         name: "Convertitore di riferimenti bibliografici",
         description:
-          "Converti i riferimenti tra BibTeX, RIS e CSL JSON e individua i possibili duplicati. Incolla il testo o apri un file per convertirlo nel browser.",
+          "Converti riferimenti tra BibTeX, RIS e CSL JSON, cerca possibili duplicati o genera una bibliografia in stile APA, MLA o Chicago. Copia o scarica il risultato.",
       },
       ja: {
         name: "参考文献コンバーター",
         description:
-          "BibTeX、RIS、CSL JSON の間で参考文献を変換し、重複の可能性がある項目を検出できます。テキストを貼り付けるかファイルを開くと、ブラウザーで変換できます。",
+          "参考文献を BibTeX、RIS、CSL JSON で相互変換し、重複を確認できます。APA・MLA・Chicago 形式の参考文献リストも作成でき、結果はコピーまたはダウンロードできます。",
       },
       ko: {
         name: "참고문헌 형식 변환기",
         description:
-          "BibTeX, RIS, CSL JSON 간에 참고문헌을 변환하고 중복 가능성이 있는 항목을 찾으세요. 텍스트를 붙여넣거나 파일을 열어 브라우저에서 변환할 수 있습니다.",
+          "BibTeX, RIS, CSL JSON 간에 참고문헌을 변환하고 중복 가능성이 있는 항목을 확인하거나, APA, MLA, Chicago 양식의 참고문헌 목록을 만드세요. 결과를 복사하거나 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Penukar Format Rujukan",
         description:
-          "Tukar format rujukan antara BibTeX, RIS dan CSL JSON serta cari entri yang mungkin pendua. Tampal teks atau buka fail untuk menukarnya dalam pelayar anda.",
+          "Tukar antara BibTeX, RIS dan CSL JSON, semak rujukan pendua atau jana bibliografi gaya APA, MLA atau Chicago. Salin atau muat turun hasilnya.",
       },
       nl: {
         name: "Bibliografieconverter",
         description:
-          "Converteer referenties tussen BibTeX, RIS en CSL JSON en spoor mogelijke dubbele vermeldingen op. Plak tekst of open een bestand om het in je browser te converteren.",
+          "Converteer referenties tussen BibTeX, RIS en CSL JSON, controleer op dubbele vermeldingen of maak een literatuurlijst in APA-, MLA- of Chicago-stijl. Kopieer of download het resultaat.",
       },
       no: {
         name: "Referansekonverterer",
         description:
-          "Konverter referanser mellom BibTeX, RIS og CSL JSON, og finn mulige duplikater. Lim inn tekst eller åpne en fil for å konvertere den i nettleseren.",
+          "Konverter referanser mellom BibTeX, RIS og CSL JSON, se etter duplikater eller lag en litteraturliste i APA-, MLA- eller Chicago-stil. Kopier eller last ned resultatet.",
       },
       pl: {
         name: "Konwerter bibliografii",
         description:
-          "Konwertuj pozycje bibliograficzne między formatami BibTeX, RIS i CSL JSON oraz wykrywaj możliwe duplikaty. Wklej tekst lub otwórz plik, aby przekonwertować go w przeglądarce.",
+          "Konwertuj pozycje bibliograficzne między formatami BibTeX, RIS i CSL JSON, sprawdzaj możliwe duplikaty lub utwórz bibliografię w stylu APA, MLA albo Chicago. Skopiuj lub pobierz wynik.",
       },
       pt: {
         name: "Conversor de referências bibliográficas",
         description:
-          "Converta referências entre BibTeX, RIS e CSL JSON e encontre possíveis duplicatas. Cole o texto ou abra um arquivo para convertê-lo no navegador.",
+          "Converta referências entre BibTeX, RIS e CSL JSON, encontre possíveis duplicatas ou gere uma bibliografia nos estilos APA, MLA ou Chicago. Copie ou baixe o resultado.",
       },
       ru: {
         name: "Конвертер библиографии",
         description:
-          "Преобразуйте библиографические записи между форматами BibTeX, RIS и CSL JSON и находите возможные дубликаты. Вставьте текст или откройте файл для конвертации в браузере.",
+          "Преобразуйте записи между форматами BibTeX, RIS и CSL JSON, ищите возможные дубликаты или создавайте списки литературы в стиле APA, MLA или Chicago. Результат можно скопировать или скачать.",
       },
       sv: {
         name: "Referenskonverterare",
         description:
-          "Konvertera referenser mellan BibTeX, RIS och CSL JSON och hitta möjliga dubbletter. Klistra in text eller öppna en fil och konvertera direkt i webbläsaren.",
+          "Konvertera referenser mellan BibTeX, RIS och CSL JSON, kontrollera om det finns dubbletter eller skapa en referenslista enligt APA, MLA eller Chicago. Kopiera eller ladda ned resultatet.",
       },
       th: {
         name: "เครื่องมือแปลงรูปแบบรายการอ้างอิง",
         description:
-          "แปลงรายการอ้างอิงระหว่าง BibTeX, RIS และ CSL JSON พร้อมค้นหารายการที่อาจซ้ำกัน วางข้อความหรือเปิดไฟล์เพื่อแปลงในเบราว์เซอร์ของคุณ",
+          "แปลงระหว่าง BibTeX, RIS และ CSL JSON ตรวจหารายการอ้างอิงซ้ำ หรือสร้างบรรณานุกรมตามรูปแบบ APA, MLA หรือ Chicago แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
       },
       tr: {
         name: "Kaynakça Dönüştürücüsü",
         description:
-          "Kaynakça kayıtlarını BibTeX, RIS ve CSL JSON biçimleri arasında dönüştürün ve olası yinelenen kayıtları bulun. Tarayıcınızda dönüştürmek için metni yapıştırın veya bir dosya açın.",
+          "BibTeX, RIS ve CSL JSON arasında dönüşüm yapın, olası yinelenen kayıtları denetleyin veya APA, MLA ya da Chicago biçiminde kaynakça oluşturun. Sonucu kopyalayın veya indirin.",
       },
       vi: {
         name: "Trình chuyển đổi tài liệu tham khảo",
         description:
-          "Chuyển đổi tài liệu tham khảo giữa BibTeX, RIS và CSL JSON, đồng thời tìm các mục có thể trùng lặp. Dán văn bản hoặc mở tệp để chuyển đổi ngay trong trình duyệt.",
+          "Chuyển đổi giữa BibTeX, RIS và CSL JSON, kiểm tra tài liệu tham khảo trùng lặp hoặc tạo danh mục theo kiểu APA, MLA hay Chicago. Sao chép hoặc tải xuống kết quả.",
       },
       "zh-CN": {
         name: "参考文献格式转换器",
         description:
-          "在 BibTeX、RIS 和 CSL JSON 之间转换参考文献，并查找疑似重复条目。粘贴文本或打开文件，即可在浏览器中转换。",
+          "转换 BibTeX、RIS 和 CSL JSON，检查疑似重复条目，或生成 APA、MLA、Chicago 格式的参考文献列表。可复制或下载结果。",
       },
       "zh-TW": {
         name: "參考文獻格式轉換器",
         description:
-          "在 BibTeX、RIS 和 CSL JSON 之間轉換參考文獻，並找出可能重複的項目。貼上文字或開啟檔案，即可在瀏覽器中轉換。",
+          "轉換 BibTeX、RIS 和 CSL JSON，找出可能重複的參考文獻，或產生 APA、MLA 或 Chicago 格式的參考文獻清單。可複製或下載結果。",
       },
     },
   },

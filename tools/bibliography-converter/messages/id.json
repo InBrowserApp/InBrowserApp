@@ -21,5 +21,12 @@
   "byMetadata": "Judul, tahun, dan penulis pertama sama",
   "entries": "Jumlah entri: {count}",
   "duplicateEntries": "Entri {numbers}",
-  "fidelity": "Sebagian bidang data hanya ada pada satu format sehingga dapat berubah atau tidak ikut dikonversi. Semua entri tetap disertakan, termasuk yang mungkin duplikat."
+  "fidelity": "Sebagian bidang data hanya ada pada satu format sehingga dapat berubah atau tidak ikut dikonversi. Semua entri tetap disertakan, termasuk yang mungkin duplikat.",
+  "dataFormats": "Data referensi",
+  "styleFormats": "Gaya daftar pustaka",
+  "chicago": "Chicago 18 (penulis–tanggal)",
+  "bibliography": "Daftar pustaka terformat",
+  "styleCount": "Ditampilkan: {shown} dari {count} entri",
+  "styleFidelity": "Referensi diurutkan dan diformat sesuai gaya yang dipilih. Beberapa jenis referensi mungkin tidak disertakan.",
+  "copyFailed": "Gagal menyalin"
 }

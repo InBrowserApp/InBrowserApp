@@ -21,5 +21,12 @@
   "byMetadata": "Ten sam tytuł, rok i pierwszy autor",
   "entries": "Liczba pozycji: {count}",
   "duplicateEntries": "Pozycje {numbers}",
-  "fidelity": "Niektóre pola występują tylko w jednym formacie. Konwersja może je zmienić lub pominąć. Wszystkie pozycje, w tym możliwe duplikaty, pozostają w wyniku."
+  "fidelity": "Niektóre pola występują tylko w jednym formacie. Konwersja może je zmienić lub pominąć. Wszystkie pozycje, w tym możliwe duplikaty, pozostają w wyniku.",
+  "dataFormats": "Dane bibliograficzne",
+  "styleFormats": "Style bibliografii",
+  "chicago": "Chicago 18 (autor–data)",
+  "bibliography": "Sformatowana bibliografia",
+  "styleCount": "Wyświetlono {shown} z {count}",
+  "styleFidelity": "Wybrany styl określa sposób sortowania i formatowania pozycji. Niektóre typy pozycji mogą zostać pominięte.",
+  "copyFailed": "Nie udało się skopiować"
 }

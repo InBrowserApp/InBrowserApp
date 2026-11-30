@@ -1,4 +1,4 @@
 {
   "name": "參考文獻格式轉換器",
-  "description": "在 BibTeX、RIS 和 CSL JSON 之間轉換參考文獻，並找出可能重複的項目。貼上文字或開啟檔案，即可在瀏覽器中轉換。"
+  "description": "轉換 BibTeX、RIS 和 CSL JSON，找出可能重複的參考文獻，或產生 APA、MLA 或 Chicago 格式的參考文獻清單。可複製或下載結果。"
 }

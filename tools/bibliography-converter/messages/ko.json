@@ -21,5 +21,12 @@
   "byMetadata": "제목, 발행 연도, 제1저자 일치",
   "entries": "항목 수: {count}",
   "duplicateEntries": "항목 {numbers}",
-  "fidelity": "특정 형식에만 있는 필드는 변환 과정에서 바뀌거나 생략될 수 있습니다. 중복 가능성이 있는 항목을 포함하여 모든 항목을 유지합니다."
+  "fidelity": "특정 형식에만 있는 필드는 변환 과정에서 바뀌거나 생략될 수 있습니다. 중복 가능성이 있는 항목을 포함하여 모든 항목을 유지합니다.",
+  "dataFormats": "참고문헌 데이터",
+  "styleFormats": "참고문헌 양식",
+  "chicago": "Chicago 18(저자–연도)",
+  "bibliography": "서식이 적용된 참고문헌 목록",
+  "styleCount": "전체 {count}개 중 {shown}개 표시",
+  "styleFidelity": "선택한 양식에 따라 참고문헌의 순서와 표기가 정해집니다. 일부 자료 유형은 목록에서 빠질 수 있습니다.",
+  "copyFailed": "복사할 수 없습니다"
 }
