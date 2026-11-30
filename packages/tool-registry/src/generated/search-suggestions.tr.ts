@@ -1468,6 +1468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mouse-tester",
   },
   {
+    category: "audio",
+    name: "MP3 Etiket Düzenleyici",
+    slug: "mp3-tag-editor",
+  },
+  {
     category: "crypto",
     name: "MurmurHash3 (x64 128-bit) Metin veya Dosya Hash'i",
     slug: "murmurhash3-x64-128-hash-text-or-file",

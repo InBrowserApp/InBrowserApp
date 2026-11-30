@@ -37377,6 +37377,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mp3-tag-editor",
+    category: "audio",
+    icon: "file-pen-line",
+    tags: [
+      "mp3",
+      "id3",
+      "audio",
+      "tags",
+      "metadata",
+      "album",
+      "cover",
+      "editor",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر وسوم MP3",
+        description:
+          "حرّر وسوم ID3 وصور أغلفة الألبومات في ملفات MP3 من متصفحك. عدّل العنوان والفنان والألبوم وغيرها من التفاصيل مع الحفاظ على ترميز الصوت الأصلي.",
+      },
+      de: {
+        name: "MP3-Tag-Editor",
+        description:
+          "Bearbeite ID3-Tags und Albumcover von MP3-Dateien im Browser. Ändere Titel, Interpret, Album und weitere Angaben. Die MP3-Audiodaten bleiben unverändert.",
+      },
+      en: {
+        name: "MP3 Tag Editor",
+        description:
+          "Edit MP3 ID3 tags and album cover art in your browser. Update the title, artist, album, and other details without re-encoding the audio.",
+      },
+      es: {
+        name: "Editor de etiquetas MP3",
+        description:
+          "Edita las etiquetas ID3 y las carátulas de tus MP3 en el navegador. Cambia el título, el artista, el álbum y otros datos sin volver a codificar el audio.",
+      },
+      fr: {
+        name: "Éditeur de tags MP3",
+        description:
+          "Modifiez les tags ID3 et la pochette de vos MP3 dans votre navigateur. Corrigez le titre, l’artiste, l’album et d’autres informations sans réencoder l’audio.",
+      },
+      he: {
+        name: "עורך תגיות MP3",
+        description:
+          "ערכו בדפדפן תגיות ID3 ותמונות עטיפת אלבום בקובצי MP3. עדכנו את שם הרצועה, האמן, האלבום ופרטים נוספים תוך שמירה על האודיו המקורי.",
+      },
+      hi: {
+        name: "MP3 टैग एडिटर",
+        description:
+          "अपने ब्राउज़र में MP3 के ID3 टैग और एल्बम कवर आर्ट संपादित करें। ऑडियो को दोबारा एन्कोड किए बिना शीर्षक, कलाकार, एल्बम और अन्य विवरण बदलें।",
+      },
+      id: {
+        name: "Editor Tag MP3",
+        description:
+          "Edit tag ID3 dan gambar sampul album MP3 di browser. Perbarui judul, artis, album, dan detail lainnya tanpa mengodekan ulang audio.",
+      },
+      it: {
+        name: "Editor di tag MP3",
+        description:
+          "Modifica i tag ID3 e la copertina dei file MP3 nel browser. Aggiorna titolo, artista, album e altri dati senza ricodificare l’audio.",
+      },
+      ja: {
+        name: "MP3タグ編集",
+        description:
+          "ブラウザーでMP3のID3タグとアルバムアートワークを編集します。音声を再エンコードせずに、タイトル、アーティスト、アルバムなどの情報を変更できます。",
+      },
+      ko: {
+        name: "MP3 태그 편집기",
+        description:
+          "브라우저에서 MP3 ID3 태그와 앨범 표지를 편집하세요. 오디오를 다시 인코딩하지 않고 제목, 아티스트, 앨범 등의 정보를 수정할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Tag MP3",
+        description:
+          "Sunting tag ID3 dan gambar kulit album MP3 dalam pelayar anda. Kemas kini tajuk, artis, album dan butiran lain tanpa mengekod semula audio.",
+      },
+      nl: {
+        name: "MP3-tags bewerken",
+        description:
+          "Bewerk ID3-tags en albumhoezen van MP3-bestanden in je browser. Pas de titel, artiest, het album en andere gegevens aan zonder de audio opnieuw te coderen.",
+      },
+      no: {
+        name: "Rediger MP3-tagger",
+        description:
+          "Rediger ID3-tagger og albumomslag i MP3-filer i nettleseren. Endre tittel, artist, album og andre opplysninger uten å kode lyden på nytt.",
+      },
+      pl: {
+        name: "Edytor tagów MP3",
+        description:
+          "Edytuj tagi ID3 i okładki albumów w plikach MP3 w przeglądarce. Zmień tytuł, wykonawcę, album i inne dane bez ponownego kodowania dźwięku.",
+      },
+      pt: {
+        name: "Editor de etiquetas MP3",
+        description:
+          "Edite etiquetas ID3 e capas de álbuns de ficheiros MP3 no navegador. Altere o título, o intérprete, o álbum e outros dados sem voltar a codificar o áudio.",
+      },
+      ru: {
+        name: "Редактор тегов MP3",
+        description:
+          "Редактируйте теги ID3 и обложки MP3 прямо в браузере. Меняйте название, исполнителя, альбом и другие сведения без перекодирования звука.",
+      },
+      sv: {
+        name: "MP3-taggredigerare",
+        description:
+          "Redigera ID3-taggar och albumomslag för MP3-filer i webbläsaren. Ändra titel, artist, album och andra uppgifter utan att koda om ljudet.",
+      },
+      th: {
+        name: "ตัวแก้ไขแท็ก MP3",
+        description:
+          "แก้ไขแท็ก ID3 และภาพปกอัลบั้มของ MP3 ในเบราว์เซอร์ อัปเดตชื่อเพลง ศิลปิน อัลบั้ม และรายละเอียดอื่นโดยไม่ต้องเข้ารหัสเสียงใหม่",
+      },
+      tr: {
+        name: "MP3 Etiket Düzenleyici",
+        description:
+          "MP3 dosyalarının ID3 etiketlerini ve albüm kapaklarını tarayıcınızda düzenleyin. Sesi yeniden kodlamadan başlığı, sanatçıyı, albümü ve diğer bilgileri değiştirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa thẻ MP3",
+        description:
+          "Chỉnh sửa thẻ ID3 và ảnh bìa album của MP3 trong trình duyệt. Cập nhật tên bài, nghệ sĩ, album và thông tin khác mà không mã hóa lại âm thanh.",
+      },
+      "zh-CN": {
+        name: "MP3 标签编辑器",
+        description:
+          "在浏览器中编辑 MP3 的 ID3 标签和专辑封面，修改标题、艺术家、专辑等信息，无需重新编码音频。",
+      },
+      "zh-TW": {
+        name: "MP3 標籤編輯器",
+        description:
+          "在瀏覽器中編輯 MP3 ID3 標籤和專輯封面，更新標題、藝人、專輯等資訊，無須重新編碼音訊。",
+      },
+    },
+  },
+  {
     slug: "murmurhash3-x64-128-hash-text-or-file",
     category: "crypto",
     icon: "lock",
