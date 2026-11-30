@@ -23,6 +23,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "developer",
+    name: "ตัวแปลง 7z เป็น ZIP",
+    slug: "7z-to-zip-converter",
+  },
+  {
     category: "music",
     name: "โปรแกรมดูตัวอย่างโน้ต ABC",
     slug: "abc-notation-previewer",
@@ -1904,8 +1909,8 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
-    name: "ตัวแปลง RAR และ 7z เป็น ZIP",
-    slug: "rar-7z-to-zip-converter",
+    name: "ตัวแปลง RAR เป็น ZIP",
+    slug: "rar-to-zip-converter",
   },
   {
     category: "misc",

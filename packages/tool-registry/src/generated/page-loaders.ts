@@ -9,6 +9,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/3d-printing-cost-calculator/page"),
   "3mf-to-stl-converter": () => import("@tool/3mf-to-stl-converter/page"),
   "3mf-viewer": () => import("@tool/3mf-viewer/page"),
+  "7z-to-zip-converter": () => import("@tool/7z-to-zip-converter/page"),
   "abc-notation-previewer": () => import("@tool/abc-notation-previewer/page"),
   "abc-notation-to-image-converter": () =>
     import("@tool/abc-notation-to-image-converter/page"),
@@ -468,7 +469,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/random-postal-code-generator/page"),
   "random-upc-generator": () => import("@tool/random-upc-generator/page"),
   "random-vin-generator": () => import("@tool/random-vin-generator/page"),
-  "rar-7z-to-zip-converter": () => import("@tool/rar-7z-to-zip-converter/page"),
+  "rar-to-zip-converter": () => import("@tool/rar-to-zip-converter/page"),
   "refresh-rate-test": () => import("@tool/refresh-rate-test/page"),
   "regex-tester-replacer": () => import("@tool/regex-tester-replacer/page"),
   "remove-pdf-owner-password": () =>

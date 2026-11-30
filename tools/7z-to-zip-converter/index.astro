@@ -1,0 +1,18 @@
+---
+import { resolveLocale, type ToolMeta } from "@workspace/tool-sdk"
+import type { AstroComponentFactory } from "astro/runtime/server/index.js"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ArchiveToZip, type ArchiveToZipMessages } from "@workspace/ui/components/tool/archive-to-zip"
+
+interface Props { lang: string }
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(import.meta.glob("./meta/*.json", { eager: true, import: "default" }), lang)!
+const messages = resolveLocale<ArchiveToZipMessages>(import.meta.glob("./messages/*.json", { eager: true, import: "default" }), lang)!
+const Intro = resolveLocale<AstroComponentFactory>(import.meta.glob("./sections/intro/*.md", { eager: true, import: "default" }), lang)!
+---
+<ToolPageShell title={meta.name} description={meta.description}>
+  <ArchiveToZip client:load format="7z" messages={messages} lang={lang} />
+  <ToolArticle><Intro /></ToolArticle>
+  <p class="text-xs text-muted-foreground"><a href="/licenses/archive-viewer.txt">libarchive</a></p>
+</ToolPageShell>

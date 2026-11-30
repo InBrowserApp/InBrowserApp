@@ -1,0 +1,17 @@
+{
+  "chooseFile": "RAR 파일 선택",
+  "changeFile": "다른 압축 파일 선택",
+  "dropHint": "또는 여기에 파일 놓기",
+  "privacy": "변환하는 동안 압축 파일은 기기에 남습니다.",
+  "convert": "ZIP으로 변환",
+  "converting": "ZIP 생성 중…",
+  "cancel": "취소",
+  "ready": "ZIP 준비 완료",
+  "files": "파일",
+  "download": "ZIP 다운로드",
+  "unsupported": "RAR 압축 파일을 선택하세요.",
+  "unreadable": "압축 파일 전체를 읽을 수 없습니다. 암호화되지 않은 단일 파일 압축본을 사용해 보세요.",
+  "unsafePath": "압축 파일에 ZIP으로 안전하게 저장할 수 없는 경로가 있습니다.",
+  "failed": "ZIP을 만들 수 없습니다. 다시 시도하세요.",
+  "skipped": "심볼릭 링크와 기타 특수 항목은 제외되었습니다."
+}

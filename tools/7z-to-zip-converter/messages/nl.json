@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Kies een 7z-bestand",
+  "changeFile": "Kies een ander archief",
+  "dropHint": "of sleep het hierheen",
+  "privacy": "Het archief blijft tijdens de conversie op je apparaat.",
+  "convert": "Omzetten naar ZIP",
+  "converting": "ZIP wordt gemaakt…",
+  "cancel": "Annuleren",
+  "ready": "ZIP is klaar",
+  "files": "Bestanden",
+  "download": "ZIP downloaden",
+  "unsupported": "Kies een 7z-archief.",
+  "unreadable": "Het archief kon niet volledig worden gelezen. Probeer een onversleutelde versie die uit één bestand bestaat.",
+  "unsafePath": "Het archief bevat een pad dat niet veilig kan worden opgeslagen in een ZIP.",
+  "failed": "De ZIP kon niet worden gemaakt. Probeer het opnieuw.",
+  "skipped": "Symbolische koppelingen en andere speciale items zijn weggelaten."
+}

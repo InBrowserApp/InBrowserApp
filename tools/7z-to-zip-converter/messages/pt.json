@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Escolher arquivo 7z",
+  "changeFile": "Escolher outro arquivo compactado",
+  "dropHint": "ou arraste-o para cá",
+  "privacy": "O arquivo permanece no seu dispositivo durante a conversão.",
+  "convert": "Converter para ZIP",
+  "converting": "Criando ZIP…",
+  "cancel": "Cancelar",
+  "ready": "ZIP pronto",
+  "files": "Arquivos",
+  "download": "Baixar ZIP",
+  "unsupported": "Escolha um arquivo compactado 7z.",
+  "unreadable": "Não foi possível ler todo o arquivo. Tente uma cópia sem criptografia em um único volume.",
+  "unsafePath": "O arquivo compactado contém um caminho que não pode ser mantido com segurança em um ZIP.",
+  "failed": "Não foi possível criar o ZIP. Tente novamente.",
+  "skipped": "Links simbólicos e outras entradas especiais foram omitidos."
+}

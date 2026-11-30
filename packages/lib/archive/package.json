@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     "./archive": "./src/core/archive.ts",
+    "./convert-to-zip": "./src/core/convert-to-zip.ts",
     "./formats": "./src/core/formats.ts",
     "./mime": "./src/core/mime.ts",
     "./path": "./src/core/path.ts",

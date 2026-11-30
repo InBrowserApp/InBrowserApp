@@ -26,6 +26,7 @@ type ArchiveErrorCode =
   | "file-only"
   | "gzip-unsupported"
   | "tar-truncated"
+  | "unsafe-path"
   | "unsupported-format"
 
 class ArchiveError extends Error {

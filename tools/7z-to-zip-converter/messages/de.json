@@ -1,0 +1,17 @@
+{
+  "chooseFile": "7z-Datei auswählen",
+  "changeFile": "Anderes Archiv auswählen",
+  "dropHint": "oder hier ablegen",
+  "privacy": "Das Archiv bleibt bei der Umwandlung auf deinem Gerät.",
+  "convert": "In ZIP umwandeln",
+  "converting": "ZIP wird erstellt…",
+  "cancel": "Abbrechen",
+  "ready": "ZIP fertig",
+  "files": "Dateien",
+  "download": "ZIP herunterladen",
+  "unsupported": "Wähle ein 7z-Archiv.",
+  "unreadable": "Das Archiv konnte nicht vollständig gelesen werden. Verwende eine unverschlüsselte Kopie, die aus einer einzigen Datei besteht.",
+  "unsafePath": "Das Archiv enthält einen Pfad, der sich nicht sicher in einem ZIP speichern lässt.",
+  "failed": "Die ZIP-Datei konnte nicht erstellt werden. Versuche es erneut.",
+  "skipped": "Symbolische Links und andere besondere Einträge wurden ausgelassen."
+}
