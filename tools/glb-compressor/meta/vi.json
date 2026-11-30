@@ -1,0 +1,4 @@
+{
+  "name": "Trình nén GLB",
+  "description": "Giảm dung lượng mô hình GLB ngay trong trình duyệt. Nén hình học bằng Meshopt, chuyển họa tiết màu nhúng sang WebP và so sánh dung lượng tệp trước khi tải xuống."
+}

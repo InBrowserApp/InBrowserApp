@@ -1,0 +1,4 @@
+{
+  "name": "Compresor de GLB",
+  "description": "Reduce el tamaño de un modelo GLB en tu navegador. Comprime la geometría con Meshopt, convierte las texturas de color integradas a WebP y compara los tamaños antes de descargar."
+}

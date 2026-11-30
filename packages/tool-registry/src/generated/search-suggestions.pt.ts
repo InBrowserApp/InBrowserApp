@@ -874,6 +874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Compressor de GLB",
+    slug: "glb-compressor",
+  },
+  {
+    category: "3d-cad",
     name: "Conversor de glTF para GLB",
     slug: "gltf-to-glb-converter",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Pemampat GLB",
+  "description": "Kecilkan fail model GLB dalam pelayar. Mampatkan geometri dengan Meshopt, tukar tekstur warna terbenam kepada WebP dan bandingkan saiz fail sebelum memuat turun."
+}
