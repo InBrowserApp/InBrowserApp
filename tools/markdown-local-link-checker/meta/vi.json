@@ -1,0 +1,4 @@
+{
+  "name": "Trình kiểm tra liên kết cục bộ trong Markdown",
+  "description": "Tìm liên kết hỏng đến tệp, ảnh và mã neo tiêu đề kiểu GitHub trong Markdown. Chọn thư mục dự án trên thiết bị để kiểm tra liên kết ngay trong trình duyệt."
+}

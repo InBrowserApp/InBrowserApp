@@ -1,0 +1,4 @@
+{
+  "name": "Markdown 本地链接检查器",
+  "description": "找出 Markdown 中失效的文件链接、图片链接和 GitHub 风格的标题锚点。选择本地项目文件夹，即可在浏览器中检查链接。"
+}

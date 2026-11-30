@@ -1,0 +1,4 @@
+{
+  "name": "Markdown Local Link Checker",
+  "description": "Find broken file links, images, and GitHub-style heading anchors in Markdown. Select a local project folder and check its links in your browser."
+}

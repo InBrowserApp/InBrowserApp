@@ -1,0 +1,4 @@
+{
+  "name": "Comprobador de enlaces locales en Markdown",
+  "description": "Detecta enlaces rotos a archivos, imágenes y encabezados con anclas al estilo de GitHub en Markdown. Selecciona la carpeta de un proyecto y comprueba los enlaces en el navegador."
+}

@@ -33381,6 +33381,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "markdown-local-link-checker",
+    category: "text",
+    icon: "link-2",
+    tags: [
+      "markdown",
+      "broken links",
+      "link checker",
+      "anchors",
+      "github",
+      "readme",
+    ],
+    locales: {
+      ar: {
+        name: "فاحص الروابط المحلية في Markdown",
+        description:
+          "اعثر على روابط الملفات والصور المعطّلة ومعرّفات العناوين المفقودة بأسلوب GitHub في Markdown. اختر مجلد المشروع من جهازك وافحص روابطه في متصفحك.",
+      },
+      de: {
+        name: "Prüfung lokaler Markdown-Links",
+        description:
+          "Finde defekte Dateilinks, Bildverweise und Überschriftenanker im GitHub-Stil in Markdown. Wähle einen lokalen Projektordner und prüfe seine Links im Browser.",
+      },
+      en: {
+        name: "Markdown Local Link Checker",
+        description:
+          "Find broken file links, images, and GitHub-style heading anchors in Markdown. Select a local project folder and check its links in your browser.",
+      },
+      es: {
+        name: "Comprobador de enlaces locales en Markdown",
+        description:
+          "Detecta enlaces rotos a archivos, imágenes y encabezados con anclas al estilo de GitHub en Markdown. Selecciona la carpeta de un proyecto y comprueba los enlaces en el navegador.",
+      },
+      fr: {
+        name: "Vérificateur de liens locaux Markdown",
+        description:
+          "Repérez les liens rompus vers des fichiers, des images et des ancres de titres au format GitHub dans vos documents Markdown. Sélectionnez un dossier de projet local pour vérifier ses liens dans votre navigateur.",
+      },
+      he: {
+        name: "בודק קישורים מקומיים ב-Markdown",
+        description:
+          "מצאו קישורים שבורים לקבצים, לתמונות ולעוגני כותרות בסגנון GitHub ב-Markdown. בחרו תיקיית פרויקט מקומית ובדקו את הקישורים בדפדפן.",
+      },
+      hi: {
+        name: "Markdown लोकल लिंक चेकर",
+        description:
+          "Markdown में टूटे हुए फ़ाइल और इमेज लिंक, साथ ही GitHub शैली के शीर्षक ऐंकर ढूँढें। अपने डिवाइस से प्रोजेक्ट फ़ोल्डर चुनें और ब्राउज़र में उसके लिंक जाँचें।",
+      },
+      id: {
+        name: "Pemeriksa Tautan Lokal Markdown",
+        description:
+          "Temukan tautan file, gambar, dan jangkar judul bergaya GitHub yang rusak di Markdown. Pilih folder proyek di perangkat untuk memeriksa tautannya di browser.",
+      },
+      it: {
+        name: "Verifica dei link locali in Markdown",
+        description:
+          "Trova i link interrotti a file, immagini e ancore delle intestazioni in stile GitHub nei documenti Markdown. Seleziona una cartella di progetto locale e controlla i link nel browser.",
+      },
+      ja: {
+        name: "Markdown ローカルリンクチェッカー",
+        description:
+          "Markdown のファイルリンク、画像リンク、GitHub 形式の見出しアンカーにリンク切れがないか確認できます。端末上のプロジェクトフォルダーを選び、ブラウザー内でチェックします。",
+      },
+      ko: {
+        name: "마크다운 로컬 링크 검사기",
+        description:
+          "브라우저에서 로컬 프로젝트 폴더를 선택해 마크다운의 깨진 파일 링크, 이미지 링크, GitHub 방식 제목 앵커를 찾으세요.",
+      },
+      ms: {
+        name: "Penyemak Pautan Setempat Markdown",
+        description:
+          "Cari pautan fail, imej dan sauh tajuk gaya GitHub yang rosak dalam Markdown. Pilih folder projek pada peranti untuk menyemak pautannya dalam pelayar.",
+      },
+      nl: {
+        name: "Controle van lokale Markdown-links",
+        description:
+          "Vind in je Markdown-bestanden gebroken links naar bestanden, afbeeldingen en kopankers in GitHub-stijl. Kies een lokale projectmap en controleer de links in je browser.",
+      },
+      no: {
+        name: "Kontroll av lokale Markdown-lenker",
+        description:
+          "Finn ødelagte lenker til filer, bilder og overskriftsankre i GitHub-format i Markdown-filene dine. Velg en lokal prosjektmappe og sjekk lenkene i nettleseren.",
+      },
+      pl: {
+        name: "Sprawdzanie lokalnych linków w Markdown",
+        description:
+          "Znajdź niedziałające linki do plików, obrazów i kotwic nagłówków zgodnych z GitHubem. Wybierz lokalny folder projektu i sprawdź linki Markdown w przeglądarce.",
+      },
+      pt: {
+        name: "Verificador de links locais em Markdown",
+        description:
+          "Encontre links quebrados para arquivos, imagens e âncoras de títulos no estilo do GitHub em Markdown. Selecione uma pasta de projeto local e verifique os links no navegador.",
+      },
+      ru: {
+        name: "Проверка локальных ссылок в Markdown",
+        description:
+          "Находите неработающие ссылки на файлы, изображения и якоря заголовков в стиле GitHub. Выберите локальную папку проекта и проверьте ссылки Markdown в браузере.",
+      },
+      sv: {
+        name: "Kontroll av lokala Markdown-länkar",
+        description:
+          "Hitta trasiga länkar till filer, bilder och rubrikankare i GitHub-stil i dina Markdown-filer. Välj en lokal projektmapp och kontrollera länkarna i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือตรวจลิงก์ในเครื่องสำหรับ Markdown",
+        description:
+          "ค้นหาลิงก์ไฟล์ รูปภาพ และจุดอ้างอิงหัวข้อแบบ GitHub ที่ใช้ไม่ได้ใน Markdown เลือกโฟลเดอร์โปรเจกต์บนอุปกรณ์เพื่อตรวจลิงก์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Markdown Yerel Bağlantı Denetleyicisi",
+        description:
+          "Markdown’daki bozuk dosya ve görsel bağlantılarını, ayrıca GitHub biçimindeki geçersiz başlık bağlantılarını bulun. Yerel proje klasörünü seçip bağlantıları tarayıcınızda denetleyin.",
+      },
+      vi: {
+        name: "Trình kiểm tra liên kết cục bộ trong Markdown",
+        description:
+          "Tìm liên kết hỏng đến tệp, ảnh và mã neo tiêu đề kiểu GitHub trong Markdown. Chọn thư mục dự án trên thiết bị để kiểm tra liên kết ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Markdown 本地链接检查器",
+        description:
+          "找出 Markdown 中失效的文件链接、图片链接和 GitHub 风格的标题锚点。选择本地项目文件夹，即可在浏览器中检查链接。",
+      },
+      "zh-TW": {
+        name: "Markdown 本機連結檢查器",
+        description:
+          "找出 Markdown 中失效的檔案連結、圖片路徑與 GitHub 風格的標題錨點。選取本機專案資料夾，即可在瀏覽器中檢查連結。",
+      },
+    },
+  },
+  {
     slug: "markdown-previewer",
     category: "text",
     icon: "file-text",

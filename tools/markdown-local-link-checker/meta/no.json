@@ -1,0 +1,4 @@
+{
+  "name": "Kontroll av lokale Markdown-lenker",
+  "description": "Finn ødelagte lenker til filer, bilder og overskriftsankre i GitHub-format i Markdown-filene dine. Velg en lokal prosjektmappe og sjekk lenkene i nettleseren."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Sprawdzanie lokalnych linków w Markdown",
+  "description": "Znajdź niedziałające linki do plików, obrazów i kotwic nagłówków zgodnych z GitHubem. Wybierz lokalny folder projektu i sprawdź linki Markdown w przeglądarce."
+}

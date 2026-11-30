@@ -1314,6 +1314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Markdown लोकल लिंक चेकर",
+    slug: "markdown-local-link-checker",
+  },
+  {
+    category: "text",
     name: "Markdown प्रीव्यूअर",
     slug: "markdown-previewer",
   },

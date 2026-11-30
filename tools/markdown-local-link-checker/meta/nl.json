@@ -1,0 +1,4 @@
+{
+  "name": "Controle van lokale Markdown-links",
+  "description": "Vind in je Markdown-bestanden gebroken links naar bestanden, afbeeldingen en kopankers in GitHub-stijl. Kies een lokale projectmap en controleer de links in je browser."
+}

@@ -20,6 +20,32 @@ textRenderer.text = (token) =>
     ? token.text
     : decodeHTMLStrict(token.text)
 
+function addHtmlAnchors(raw: string, anchors: Set<string>) {
+  const tags = raw
+    .replace(/<!--[\s\S]*?(?:-->|$)/g, "")
+    .matchAll(/<([a-z][\w:-]*)\b((?:[^'"<>]|"[^"]*"|'[^']*')*)>/gi)
+  for (const [, tag, attributes] of tags) {
+    for (const [
+      ,
+      key,
+      doubleQuoted,
+      singleQuoted,
+      unquoted,
+    ] of attributes!.matchAll(
+      /([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>]+)))?/g
+    )) {
+      const name = key!.toLowerCase()
+      const value = doubleQuoted ?? singleQuoted ?? unquoted
+      if (
+        value &&
+        (name === "id" || (name === "name" && tag!.toLowerCase() === "a"))
+      ) {
+        anchors.add(decodeHTMLStrict(value))
+      }
+    }
+  }
+}
+
 function markdownBody(source: string) {
   const document = source.replace(/^\uFEFF/, "")
   const block = /^---[ \t]*\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/.exec(
@@ -37,24 +63,36 @@ function markdownBody(source: string) {
     : document
 }
 
-function extractGitHubHeadings(source: string): GitHubHeading[] {
+function readGitHubMarkdown(source: string) {
   const slugger = new GitHubSlugger()
   const headings: GitHubHeading[] = []
+  const links: string[] = []
+  const anchors = new Set<string>()
 
   markdown.walkTokens(markdown.lexer(markdownBody(source)), (token) => {
-    if (token.type !== "heading") return
+    if (token.type === "link" || token.type === "image") {
+      links.push(decodeHTMLStrict((token as Tokens.Link | Tokens.Image).href))
+    } else if (token.type === "html") {
+      addHtmlAnchors(token.raw, anchors)
+    } else if (token.type === "heading") {
+      const { depth, tokens } = token as Tokens.Heading
+      const renderedText = parser
+        .parseInline(tokens, textRenderer)
+        .replace(/\r?\n/g, " ")
+      const anchor = slugger.slug(renderedText)
+      if (anchor) anchors.add(anchor)
 
-    const { depth, tokens } = token as Tokens.Heading
-    const renderedText = parser
-      .parseInline(tokens, textRenderer)
-      .replace(/\r?\n/g, " ")
-    const anchor = slugger.slug(renderedText)
-    const text = renderedText.trim()
-    if (anchor && text) headings.push({ level: depth, text, anchor })
+      const text = renderedText.trim()
+      if (anchor && text) headings.push({ level: depth, text, anchor })
+    }
   })
 
-  return headings
+  return { anchors, headings, links }
 }
 
-export { extractGitHubHeadings }
+function extractGitHubHeadings(source: string) {
+  return readGitHubMarkdown(source).headings
+}
+
+export { extractGitHubHeadings, readGitHubMarkdown }
 export type { GitHubHeading }

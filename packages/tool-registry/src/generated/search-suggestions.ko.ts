@@ -1314,6 +1314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "마크다운 로컬 링크 검사기",
+    slug: "markdown-local-link-checker",
+  },
+  {
+    category: "text",
     name: "Markdown 미리보기",
     slug: "markdown-previewer",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Markdown 本機連結檢查器",
+  "description": "找出 Markdown 中失效的檔案連結、圖片路徑與 GitHub 風格的標題錨點。選取本機專案資料夾，即可在瀏覽器中檢查連結。"
+}
