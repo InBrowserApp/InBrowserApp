@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "애니메이션 AVIF 변환기",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "움직이는 WebP 만들기",
     slug: "animated-webp-maker",
   },

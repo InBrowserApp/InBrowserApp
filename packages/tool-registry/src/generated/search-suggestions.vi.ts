@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Trình chuyển đổi AVIF động",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Trình tạo WebP động",
     slug: "animated-webp-maker",
   },

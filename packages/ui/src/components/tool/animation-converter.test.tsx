@@ -7,7 +7,10 @@ import { afterEach, expect, test, vi } from "vitest"
 import { animationConversionMessages } from "../../lib/animation-to-gif-messages"
 import { AnimationConverter } from "./animation-converter"
 
-vi.mock("@workspace/raster-image/animation-conversion", () => ({
+vi.mock("@workspace/raster-image/animation-conversion", async (original) => ({
+  ...(await original<
+    typeof import("@workspace/raster-image/animation-conversion")
+  >()),
   convertAnimation: vi.fn(),
 }))
 
@@ -70,3 +73,78 @@ test.each(["cancellation", "completion"])(
     expect(document.activeElement).toBe(create)
   }
 )
+
+test("detects the actual source and applies a linked output format", async () => {
+  convert.mockResolvedValueOnce({ error: "invalid" })
+  const before = window.location.href
+  window.history.replaceState(null, "", "?to=gif")
+  try {
+    const { container } = render(
+      <AnimationConverter
+        format="auto"
+        language="en"
+        copy={{
+          outputFormat: "Convert to",
+          invalidAnimation: "Choose an animation",
+        }}
+        targets={{
+          apng: animationConversionMessages("en", "apng"),
+          avif: animationConversionMessages("en", "avif"),
+          gif: messages,
+          webp: animationConversionMessages("en", "webp"),
+        }}
+      />
+    )
+    const file = new File(
+      [Uint8Array.of(0, 0, 0, 16), "ftypavis", Uint8Array.of(0, 0, 0, 0)],
+      "animation.bin"
+    )
+    fireEvent.change(container.querySelector('input[type="file"]')!, {
+      target: { files: [file] },
+    })
+    const picker = await screen.findByRole<HTMLSelectElement>("combobox", {
+      name: "Convert to",
+    })
+    expect(picker.value).toBe("gif")
+    expect([...picker.options].map(({ value }) => value)).toEqual([
+      "gif",
+      "apng",
+      "webp",
+    ])
+
+    fireEvent.change(picker, { target: { value: "apng" } })
+    const input = container.querySelector('input[type="file"]')!
+    fireEvent.change(input, {
+      target: {
+        files: [
+          new File(
+            [Uint8Array.of(137, 80, 78, 71, 13, 10, 26, 10)],
+            "sequence.png"
+          ),
+        ],
+      },
+    })
+    const fallback = await screen.findByRole<HTMLSelectElement>("combobox", {
+      name: "Convert to",
+    })
+    expect(fallback.value).toBe("avif")
+    fireEvent.change(input, { target: { files: [file] } })
+    const restored = await screen.findByRole<HTMLSelectElement>("combobox", {
+      name: "Convert to",
+    })
+    expect(restored.value).toBe("apng")
+
+    await act(async () => {
+      fireEvent.click(screen.getByRole("button", { name: "Create APNG" }))
+    })
+    expect(convert).toHaveBeenCalledWith(
+      file,
+      "avif",
+      "apng",
+      expect.any(AbortSignal),
+      true
+    )
+  } finally {
+    window.history.replaceState(null, "", before)
+  }
+})

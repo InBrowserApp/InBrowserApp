@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Konvertera animerad AVIF",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Skapa animerad WebP",
     slug: "animated-webp-maker",
   },

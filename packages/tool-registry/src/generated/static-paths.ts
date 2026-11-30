@@ -1014,6 +1014,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "animated-avif-converter",
+    language: "ar",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "de",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "en",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "es",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "fr",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "he",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "hi",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "id",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "it",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "ja",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "ko",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "ms",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "nl",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "no",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "pl",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "pt",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "ru",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "sv",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "th",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "tr",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "vi",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "animated-webp-maker",
     language: "ar",
   },

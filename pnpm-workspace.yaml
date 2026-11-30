@@ -20,6 +20,7 @@ catalog:
   parse-torrent: 11.0.24
   path-browserify: 1.0.1
   webtorrent: 3.0.21
+  "@bjorn3/browser_wasi_shim": 0.4.2
   "@ffmpeg/core": 0.12.10
   "@ffmpeg/ffmpeg": 0.12.15
   "@ipld/car": ^6.2.0

@@ -1,10 +1,10 @@
 import type { AnimationResult } from "../animation-worker"
 import type { Orientation } from "./orientation"
 
-export type AnimationFormat = "apng" | "webp"
-export type OutputFormat = AnimationFormat | "gif"
+export type AnimationFormat = "apng" | "avif" | "gif" | "webp"
+export type OutputFormat = AnimationFormat
 
-export type Frame = {
+export type Frame<Media = Blob> = {
   x: number
   y: number
   width: number
@@ -12,7 +12,7 @@ export type Frame = {
   delay: number
   blend: boolean
   dispose: "keep" | "background" | "previous"
-  image: () => Blob
+  image: () => Media
 }
 
 export type Animation = {
@@ -21,6 +21,12 @@ export type Animation = {
   plays: number
   frames: Frame[]
   orientation: Orientation
+}
+
+export type DecodedAnimation = Omit<Animation, "frames"> & {
+  count: number
+  frames: Iterable<Frame<Blob | ImageData>>
+  close?: () => void
 }
 
 export type ConversionResult = AnimationResult & {

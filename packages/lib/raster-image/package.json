@@ -21,10 +21,12 @@
     "./video": "./src/video.ts"
   },
   "dependencies": {
+    "@bjorn3/browser_wasi_shim": "catalog:",
     "@imagemagick/magick-wasm": "catalog:",
     "@libwebp-wasm/img2webp": "catalog:",
     "fflate": "catalog:",
-    "gifenc": "catalog:"
+    "gifenc": "catalog:",
+    "gifuct-js": "catalog:"
   },
   "devDependencies": {
     "vitest": "catalog:"

@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ממיר AVIF מונפש",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "יוצר WebP מונפש",
     slug: "animated-webp-maker",
   },
