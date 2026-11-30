@@ -1,0 +1,15 @@
+{
+  "input": "Documento Markdown",
+  "inputPlaceholder": "Cole seu Markdown aqui",
+  "openFile": "Abrir arquivo",
+  "example": "Testar com um exemplo",
+  "readError": "Não foi possível ler o arquivo. Abra-o novamente ou cole seu conteúdo em Markdown.",
+  "output": "Sumário",
+  "outputPlaceholder": "O sumário com links aparecerá aqui",
+  "noHeadings": "Não há títulos Markdown nos níveis selecionados.",
+  "includeTitle": "Incluir títulos H1",
+  "deepestHeading": "Nível máximo dos títulos",
+  "copy": "Copiar sumário",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar"
+}

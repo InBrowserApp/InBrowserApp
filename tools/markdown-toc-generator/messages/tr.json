@@ -1,0 +1,15 @@
+{
+  "input": "Markdown belgesi",
+  "inputPlaceholder": "Markdown metnini buraya yapıştırın",
+  "openFile": "Dosya aç",
+  "example": "Örneği dene",
+  "readError": "Dosya okunamadı. Dosyayı yeniden açın ya da Markdown içeriğini yapıştırın.",
+  "output": "İçindekiler",
+  "outputPlaceholder": "Bağlantılı içindekiler listesi burada görünür",
+  "noHeadings": "Seçili düzeylerde Markdown başlığı bulunamadı.",
+  "includeTitle": "H1 başlıklarını dahil et",
+  "deepestHeading": "En alt başlık düzeyi",
+  "copy": "İçindekileri kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

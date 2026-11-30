@@ -33381,6 +33381,136 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "markdown-toc-generator",
+    category: "text",
+    icon: "list-tree",
+    tags: [
+      "markdown",
+      "toc",
+      "table of contents",
+      "headings",
+      "github",
+      "readme",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد جدول محتويات Markdown",
+        description:
+          "أنشئ جدول محتويات Markdown بروابط لملف README على GitHub أو لمستند توثيق. الصق نص Markdown أو افتح ملفًا، واختر مستويات العناوين، ثم انسخ القائمة المتداخلة.",
+      },
+      de: {
+        name: "Markdown-Inhaltsverzeichnis-Generator",
+        description:
+          "Erstelle ein verlinktes Markdown-Inhaltsverzeichnis für eine GitHub-README oder Dokumentation. Füge Markdown ein oder öffne eine Datei, wähle die Überschriftenebenen und kopiere die verschachtelte Liste.",
+      },
+      en: {
+        name: "Markdown Table of Contents Generator",
+        description:
+          "Generate a linked Markdown table of contents for a GitHub README or documentation. Paste Markdown or open a file, choose heading levels, and copy the nested list.",
+      },
+      es: {
+        name: "Generador de tablas de contenido Markdown",
+        description:
+          "Genera una tabla de contenido Markdown con enlaces para un README de GitHub o tu documentación. Pega Markdown o abre un archivo, elige los niveles de encabezado y copia la lista anidada.",
+      },
+      fr: {
+        name: "Générateur de tables des matières Markdown",
+        description:
+          "Créez une table des matières Markdown avec des liens pour un README GitHub ou une documentation. Collez du Markdown ou ouvrez un fichier, choisissez les niveaux de titre et copiez la liste imbriquée.",
+      },
+      he: {
+        name: "מחולל תוכן עניינים ל-Markdown",
+        description:
+          "צרו תוכן עניינים עם קישורים בפורמט Markdown לקובץ README ב-GitHub או למסמך תיעוד. הדביקו Markdown או פתחו קובץ, בחרו את רמות הכותרות והעתיקו את הרשימה המדורגת.",
+      },
+      hi: {
+        name: "Markdown विषय-सूची जनरेटर",
+        description:
+          "GitHub की README फ़ाइल या दस्तावेज़ के लिए लिंक वाली Markdown विषय-सूची बनाएँ। Markdown पेस्ट करें या फ़ाइल खोलें, शीर्षक के स्तर चुनें और स्तरवार बनी सूची कॉपी करें।",
+      },
+      id: {
+        name: "Pembuat Daftar Isi Markdown",
+        description:
+          "Buat daftar isi Markdown dengan tautan untuk README GitHub atau dokumentasi. Tempel Markdown atau buka file, pilih tingkat judul, lalu salin daftar bertingkat.",
+      },
+      it: {
+        name: "Generatore di indici per Markdown",
+        description:
+          "Genera un indice Markdown con link per un README su GitHub o per la documentazione. Incolla il Markdown o apri un file, scegli i livelli delle intestazioni e copia l’elenco annidato.",
+      },
+      ja: {
+        name: "Markdown 目次ジェネレーター",
+        description:
+          "GitHub の README やドキュメント向けに、リンク付きの Markdown 目次を作成できます。Markdown を貼り付けるかファイルを開き、見出しレベルを選んで階層付きのリストをコピーします。",
+      },
+      ko: {
+        name: "마크다운 목차 생성기",
+        description:
+          "GitHub README나 문서에 넣을 마크다운 목차를 만드세요. 마크다운을 붙여넣거나 파일을 열고 제목 수준을 선택한 뒤, 링크가 달린 계층형 목차를 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Isi Kandungan Markdown",
+        description:
+          "Jana isi kandungan Markdown dengan pautan untuk README di GitHub atau dokumentasi. Tampal Markdown atau buka fail, pilih aras tajuk dan salin senarai berlapis.",
+      },
+      nl: {
+        name: "Generator voor Markdown-inhoudsopgaven",
+        description:
+          "Maak een Markdown-inhoudsopgave met links voor een GitHub-README of documentatie. Plak Markdown of open een bestand, kies de kopniveaus en kopieer de geneste lijst.",
+      },
+      no: {
+        name: "Generator for Markdown-innholdsfortegnelser",
+        description:
+          "Lag en innholdsfortegnelse med Markdown-lenker for en GitHub-README eller annen dokumentasjon. Lim inn Markdown eller åpne en fil, velg overskriftsnivåer og kopier listen med undernivåer.",
+      },
+      pl: {
+        name: "Generator spisu treści Markdown",
+        description:
+          "Wygeneruj spis treści Markdown z klikalnymi odnośnikami do użycia w pliku README na GitHubie lub w dokumentacji. Wklej Markdown albo otwórz plik, wybierz poziomy nagłówków i skopiuj zagnieżdżoną listę.",
+      },
+      pt: {
+        name: "Gerador de sumário Markdown",
+        description:
+          "Gere um sumário Markdown com links para um README no GitHub ou uma documentação. Cole o Markdown ou abra um arquivo, escolha os níveis dos títulos e copie a lista hierárquica.",
+      },
+      ru: {
+        name: "Генератор оглавления Markdown",
+        description:
+          "Создайте оглавление со ссылками для README на GitHub или документации. Вставьте Markdown или откройте файл, выберите уровни заголовков и скопируйте вложенный список.",
+      },
+      sv: {
+        name: "Generator för Markdown-innehållsförteckningar",
+        description:
+          "Skapa en länkad innehållsförteckning i Markdown för en README på GitHub eller annan dokumentation. Klistra in Markdown eller öppna en fil, välj rubriknivåer och kopiera den nästlade listan.",
+      },
+      th: {
+        name: "เครื่องมือสร้างสารบัญ Markdown",
+        description:
+          "สร้างสารบัญ Markdown พร้อมลิงก์สำหรับ README บน GitHub หรือเอกสาร วาง Markdown หรือเปิดไฟล์ เลือกระดับหัวข้อ แล้วคัดลอกรายการแบบซ้อน",
+      },
+      tr: {
+        name: "Markdown İçindekiler Oluşturucusu",
+        description:
+          "GitHub README dosyanız veya dokümantasyonunuz için bağlantılı bir Markdown içindekiler listesi oluşturun. Markdown yapıştırın ya da dosya açın, başlık düzeylerini seçin ve iç içe listeyi kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo mục lục Markdown",
+        description:
+          "Tạo mục lục Markdown có liên kết cho README trên GitHub hoặc tài liệu. Dán Markdown hoặc mở tệp, chọn các cấp tiêu đề rồi sao chép danh sách lồng nhau.",
+      },
+      "zh-CN": {
+        name: "Markdown 目录生成器",
+        description:
+          "为 GitHub README 或文档生成可点击的 Markdown 目录。粘贴 Markdown 或打开本地文件，选择要收录的标题层级，再复制生成的嵌套列表。",
+      },
+      "zh-TW": {
+        name: "Markdown 目錄產生器",
+        description:
+          "為 GitHub README 或說明文件產生附連結的 Markdown 目錄。貼上 Markdown 或開啟檔案，選擇標題層級，再複製巢狀清單。",
+      },
+    },
+  },
+  {
     slug: "mbox-to-eml-converter",
     category: "document",
     icon: "split",
@@ -95940,6 +96070,136 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "Markdown 轉 PDF 轉換器",
         description:
           "將本機 Markdown 文件轉換為 PDF，並預覽頁面與下載檔案。處理過程皆在瀏覽器中完成。",
+      },
+    },
+  },
+  "markdown-toc-generator": {
+    slug: "markdown-toc-generator",
+    category: "text",
+    icon: "list-tree",
+    tags: [
+      "markdown",
+      "toc",
+      "table of contents",
+      "headings",
+      "github",
+      "readme",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد جدول محتويات Markdown",
+        description:
+          "أنشئ جدول محتويات Markdown بروابط لملف README على GitHub أو لمستند توثيق. الصق نص Markdown أو افتح ملفًا، واختر مستويات العناوين، ثم انسخ القائمة المتداخلة.",
+      },
+      de: {
+        name: "Markdown-Inhaltsverzeichnis-Generator",
+        description:
+          "Erstelle ein verlinktes Markdown-Inhaltsverzeichnis für eine GitHub-README oder Dokumentation. Füge Markdown ein oder öffne eine Datei, wähle die Überschriftenebenen und kopiere die verschachtelte Liste.",
+      },
+      en: {
+        name: "Markdown Table of Contents Generator",
+        description:
+          "Generate a linked Markdown table of contents for a GitHub README or documentation. Paste Markdown or open a file, choose heading levels, and copy the nested list.",
+      },
+      es: {
+        name: "Generador de tablas de contenido Markdown",
+        description:
+          "Genera una tabla de contenido Markdown con enlaces para un README de GitHub o tu documentación. Pega Markdown o abre un archivo, elige los niveles de encabezado y copia la lista anidada.",
+      },
+      fr: {
+        name: "Générateur de tables des matières Markdown",
+        description:
+          "Créez une table des matières Markdown avec des liens pour un README GitHub ou une documentation. Collez du Markdown ou ouvrez un fichier, choisissez les niveaux de titre et copiez la liste imbriquée.",
+      },
+      he: {
+        name: "מחולל תוכן עניינים ל-Markdown",
+        description:
+          "צרו תוכן עניינים עם קישורים בפורמט Markdown לקובץ README ב-GitHub או למסמך תיעוד. הדביקו Markdown או פתחו קובץ, בחרו את רמות הכותרות והעתיקו את הרשימה המדורגת.",
+      },
+      hi: {
+        name: "Markdown विषय-सूची जनरेटर",
+        description:
+          "GitHub की README फ़ाइल या दस्तावेज़ के लिए लिंक वाली Markdown विषय-सूची बनाएँ। Markdown पेस्ट करें या फ़ाइल खोलें, शीर्षक के स्तर चुनें और स्तरवार बनी सूची कॉपी करें।",
+      },
+      id: {
+        name: "Pembuat Daftar Isi Markdown",
+        description:
+          "Buat daftar isi Markdown dengan tautan untuk README GitHub atau dokumentasi. Tempel Markdown atau buka file, pilih tingkat judul, lalu salin daftar bertingkat.",
+      },
+      it: {
+        name: "Generatore di indici per Markdown",
+        description:
+          "Genera un indice Markdown con link per un README su GitHub o per la documentazione. Incolla il Markdown o apri un file, scegli i livelli delle intestazioni e copia l’elenco annidato.",
+      },
+      ja: {
+        name: "Markdown 目次ジェネレーター",
+        description:
+          "GitHub の README やドキュメント向けに、リンク付きの Markdown 目次を作成できます。Markdown を貼り付けるかファイルを開き、見出しレベルを選んで階層付きのリストをコピーします。",
+      },
+      ko: {
+        name: "마크다운 목차 생성기",
+        description:
+          "GitHub README나 문서에 넣을 마크다운 목차를 만드세요. 마크다운을 붙여넣거나 파일을 열고 제목 수준을 선택한 뒤, 링크가 달린 계층형 목차를 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Isi Kandungan Markdown",
+        description:
+          "Jana isi kandungan Markdown dengan pautan untuk README di GitHub atau dokumentasi. Tampal Markdown atau buka fail, pilih aras tajuk dan salin senarai berlapis.",
+      },
+      nl: {
+        name: "Generator voor Markdown-inhoudsopgaven",
+        description:
+          "Maak een Markdown-inhoudsopgave met links voor een GitHub-README of documentatie. Plak Markdown of open een bestand, kies de kopniveaus en kopieer de geneste lijst.",
+      },
+      no: {
+        name: "Generator for Markdown-innholdsfortegnelser",
+        description:
+          "Lag en innholdsfortegnelse med Markdown-lenker for en GitHub-README eller annen dokumentasjon. Lim inn Markdown eller åpne en fil, velg overskriftsnivåer og kopier listen med undernivåer.",
+      },
+      pl: {
+        name: "Generator spisu treści Markdown",
+        description:
+          "Wygeneruj spis treści Markdown z klikalnymi odnośnikami do użycia w pliku README na GitHubie lub w dokumentacji. Wklej Markdown albo otwórz plik, wybierz poziomy nagłówków i skopiuj zagnieżdżoną listę.",
+      },
+      pt: {
+        name: "Gerador de sumário Markdown",
+        description:
+          "Gere um sumário Markdown com links para um README no GitHub ou uma documentação. Cole o Markdown ou abra um arquivo, escolha os níveis dos títulos e copie a lista hierárquica.",
+      },
+      ru: {
+        name: "Генератор оглавления Markdown",
+        description:
+          "Создайте оглавление со ссылками для README на GitHub или документации. Вставьте Markdown или откройте файл, выберите уровни заголовков и скопируйте вложенный список.",
+      },
+      sv: {
+        name: "Generator för Markdown-innehållsförteckningar",
+        description:
+          "Skapa en länkad innehållsförteckning i Markdown för en README på GitHub eller annan dokumentation. Klistra in Markdown eller öppna en fil, välj rubriknivåer och kopiera den nästlade listan.",
+      },
+      th: {
+        name: "เครื่องมือสร้างสารบัญ Markdown",
+        description:
+          "สร้างสารบัญ Markdown พร้อมลิงก์สำหรับ README บน GitHub หรือเอกสาร วาง Markdown หรือเปิดไฟล์ เลือกระดับหัวข้อ แล้วคัดลอกรายการแบบซ้อน",
+      },
+      tr: {
+        name: "Markdown İçindekiler Oluşturucusu",
+        description:
+          "GitHub README dosyanız veya dokümantasyonunuz için bağlantılı bir Markdown içindekiler listesi oluşturun. Markdown yapıştırın ya da dosya açın, başlık düzeylerini seçin ve iç içe listeyi kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo mục lục Markdown",
+        description:
+          "Tạo mục lục Markdown có liên kết cho README trên GitHub hoặc tài liệu. Dán Markdown hoặc mở tệp, chọn các cấp tiêu đề rồi sao chép danh sách lồng nhau.",
+      },
+      "zh-CN": {
+        name: "Markdown 目录生成器",
+        description:
+          "为 GitHub README 或文档生成可点击的 Markdown 目录。粘贴 Markdown 或打开本地文件，选择要收录的标题层级，再复制生成的嵌套列表。",
+      },
+      "zh-TW": {
+        name: "Markdown 目錄產生器",
+        description:
+          "為 GitHub README 或說明文件產生附連結的 Markdown 目錄。貼上 Markdown 或開啟檔案，選擇標題層級，再複製巢狀清單。",
       },
     },
   },

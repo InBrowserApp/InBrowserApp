@@ -1,0 +1,4 @@
+{
+  "name": "Generator för Markdown-innehållsförteckningar",
+  "description": "Skapa en länkad innehållsförteckning i Markdown för en README på GitHub eller annan dokumentation. Klistra in Markdown eller öppna en fil, välj rubriknivåer och kopiera den nästlade listan."
+}

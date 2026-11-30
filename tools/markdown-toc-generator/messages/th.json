@@ -1,0 +1,15 @@
+{
+  "input": "เอกสาร Markdown",
+  "inputPlaceholder": "วาง Markdown ของคุณที่นี่",
+  "openFile": "เปิดไฟล์",
+  "example": "ลองใช้ตัวอย่าง",
+  "readError": "อ่านไฟล์ไม่ได้ ลองเปิดไฟล์อีกครั้งหรือวางเนื้อหา Markdown",
+  "output": "สารบัญ",
+  "outputPlaceholder": "สารบัญพร้อมลิงก์จะแสดงที่นี่",
+  "noHeadings": "ไม่มีหัวข้อ Markdown ในระดับที่เลือก",
+  "includeTitle": "รวมหัวข้อ H1",
+  "deepestHeading": "ระดับหัวข้อย่อยสุด",
+  "copy": "คัดลอกสารบัญ",
+  "copied": "คัดลอกแล้ว",
+  "copyFailed": "คัดลอกไม่ได้"
+}

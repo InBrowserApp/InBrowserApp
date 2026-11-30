@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di indici per Markdown",
+  "description": "Genera un indice Markdown con link per un README su GitHub o per la documentazione. Incolla il Markdown o apri un file, scegli i livelli delle intestazioni e copia l’elenco annidato."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Markdown 目錄產生器",
+  "description": "為 GitHub README 或說明文件產生附連結的 Markdown 目錄。貼上 Markdown 或開啟檔案，選擇標題層級，再複製巢狀清單。"
+}

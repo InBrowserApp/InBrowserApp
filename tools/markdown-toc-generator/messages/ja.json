@@ -1,0 +1,15 @@
+{
+  "input": "Markdown 文書",
+  "inputPlaceholder": "ここに Markdown を貼り付け",
+  "openFile": "ファイルを開く",
+  "example": "サンプルを試す",
+  "readError": "ファイルを読み込めませんでした。もう一度開くか、Markdown を貼り付けてください。",
+  "output": "目次",
+  "outputPlaceholder": "ここにリンク付きの目次が表示されます",
+  "noHeadings": "選択したレベルに該当する Markdown の見出しがありません。",
+  "includeTitle": "H1 見出しを含める",
+  "deepestHeading": "最も深い見出しレベル",
+  "copy": "目次をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした"
+}

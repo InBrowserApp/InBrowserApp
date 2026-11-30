@@ -5,11 +5,14 @@
   "type": "module",
   "exports": {
     ".": "./src/markdown-preview.ts",
+    "./github-headings": "./src/github-headings.ts",
     "./sanitize": "./src/sanitize.ts",
     "./styles": "./src/export-styles.ts",
     "./types": "./src/preview-options.ts"
   },
   "dependencies": {
+    "entities": "catalog:",
+    "github-slugger": "catalog:",
     "marked": "catalog:",
     "dompurify": "catalog:"
   },

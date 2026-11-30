@@ -1,0 +1,15 @@
+{
+  "input": "Documento Markdown",
+  "inputPlaceholder": "Pega aquí tu Markdown",
+  "openFile": "Abrir archivo",
+  "example": "Probar con un ejemplo",
+  "readError": "No se pudo leer el archivo. Vuelve a abrirlo o pega su contenido en Markdown.",
+  "output": "Tabla de contenido",
+  "outputPlaceholder": "Aquí aparecerá la tabla de contenido con enlaces",
+  "noHeadings": "No hay encabezados Markdown en los niveles seleccionados.",
+  "includeTitle": "Incluir encabezados H1",
+  "deepestHeading": "Nivel máximo de encabezado",
+  "copy": "Copiar tabla de contenido",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

@@ -1313,6 +1313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Markdown विषय-सूची जनरेटर",
+    slug: "markdown-toc-generator",
+  },
+  {
     category: "document",
     name: "MBOX से EML कन्वर्टर",
     slug: "mbox-to-eml-converter",

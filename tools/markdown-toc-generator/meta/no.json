@@ -1,0 +1,4 @@
+{
+  "name": "Generator for Markdown-innholdsfortegnelser",
+  "description": "Lag en innholdsfortegnelse med Markdown-lenker for en GitHub-README eller annen dokumentasjon. Lim inn Markdown eller åpne en fil, velg overskriftsnivåer og kopier listen med undernivåer."
+}

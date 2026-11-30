@@ -1,0 +1,15 @@
+{
+  "input": "مستند Markdown",
+  "inputPlaceholder": "الصق نص Markdown هنا",
+  "openFile": "فتح ملف",
+  "example": "جرّب مثالًا",
+  "readError": "تعذّرت قراءة الملف. أعد فتحه أو الصق نص Markdown منه.",
+  "output": "جدول المحتويات",
+  "outputPlaceholder": "يظهر هنا جدول المحتويات مع روابطه",
+  "noHeadings": "لا توجد عناوين Markdown في المستويات المحددة.",
+  "includeTitle": "تضمين عناوين H1",
+  "deepestHeading": "أقصى مستوى للعناوين",
+  "copy": "نسخ جدول المحتويات",
+  "copied": "تم النسخ",
+  "copyFailed": "تعذّر النسخ"
+}

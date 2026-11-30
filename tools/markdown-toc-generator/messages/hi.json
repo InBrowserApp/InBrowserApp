@@ -1,0 +1,15 @@
+{
+  "input": "Markdown दस्तावेज़",
+  "inputPlaceholder": "अपना Markdown यहाँ पेस्ट करें",
+  "openFile": "फ़ाइल खोलें",
+  "example": "उदाहरण आज़माएँ",
+  "readError": "फ़ाइल पढ़ी नहीं जा सकी। उसे दोबारा खोलें या उसका Markdown पेस्ट करें।",
+  "output": "विषय-सूची",
+  "outputPlaceholder": "लिंक वाली विषय-सूची यहाँ दिखेगी",
+  "noHeadings": "चुने गए स्तरों पर कोई Markdown शीर्षक नहीं मिला।",
+  "includeTitle": "H1 शीर्षक शामिल करें",
+  "deepestHeading": "शीर्षकों का अधिकतम स्तर",
+  "copy": "विषय-सूची कॉपी करें",
+  "copied": "कॉपी हो गया",
+  "copyFailed": "कॉपी नहीं हो सका"
+}

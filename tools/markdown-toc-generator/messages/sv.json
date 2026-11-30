@@ -1,0 +1,15 @@
+{
+  "input": "Markdown-dokument",
+  "inputPlaceholder": "Klistra in din Markdown här",
+  "openFile": "Öppna fil",
+  "example": "Prova ett exempel",
+  "readError": "Det gick inte att läsa filen. Öppna den igen eller klistra in Markdown-texten.",
+  "output": "Innehållsförteckning",
+  "outputPlaceholder": "Här visas din innehållsförteckning med länkar",
+  "noHeadings": "Inga Markdown-rubriker på de valda nivåerna.",
+  "includeTitle": "Ta med H1-rubriker",
+  "deepestHeading": "Djupaste rubriknivå",
+  "copy": "Kopiera innehållsförteckningen",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

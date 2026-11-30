@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de sumário Markdown",
+  "description": "Gere um sumário Markdown com links para um README no GitHub ou uma documentação. Cole o Markdown ou abra um arquivo, escolha os níveis dos títulos e copie a lista hierárquica."
+}

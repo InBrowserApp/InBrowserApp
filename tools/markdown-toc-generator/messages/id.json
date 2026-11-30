@@ -1,0 +1,15 @@
+{
+  "input": "Dokumen Markdown",
+  "inputPlaceholder": "Tempel Markdown di sini",
+  "openFile": "Buka file",
+  "example": "Coba contoh",
+  "readError": "File tidak dapat dibaca. Buka lagi atau tempel konten Markdown-nya.",
+  "output": "Daftar isi",
+  "outputPlaceholder": "Daftar isi dengan tautan akan muncul di sini",
+  "noHeadings": "Tidak ada judul Markdown pada tingkat yang dipilih.",
+  "includeTitle": "Sertakan judul H1",
+  "deepestHeading": "Tingkat judul terdalam",
+  "copy": "Salin daftar isi",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}
