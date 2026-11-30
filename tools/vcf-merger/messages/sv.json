@@ -1,0 +1,18 @@
+{
+  "choose": "Välj VCF-filer",
+  "drop": "eller släpp kontaktfiler här",
+  "example": "Prova exempelfilerna",
+  "add": "Lägg till filer",
+  "files": "Kontaktfiler",
+  "fileCards": "Kontaktkort i filen",
+  "reading": "Läser in…",
+  "unreadable": "Det gick inte att läsa VCF-filen. Exportera kontakterna på nytt eller ta bort filen från listan.",
+  "remove": "Ta bort {name}",
+  "deduplicate": "Ta bort identiska kopior",
+  "deduplicateHelp": "Kort med olika uppgifter följer med i exporten.",
+  "outputCards": "Kort att ladda ner",
+  "duplicates": "Borttagna dubbletter",
+  "excluded": "Utelämnade filer",
+  "download": "Ladda ner sammanslagen VCF-fil",
+  "privacy": "Dina kontaktfiler stannar på den här enheten."
+}

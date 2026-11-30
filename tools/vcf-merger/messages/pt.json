@@ -1,0 +1,18 @@
+{
+  "choose": "Selecionar arquivos VCF",
+  "drop": "ou arraste os arquivos de contatos para cá",
+  "example": "Testar com arquivos de exemplo",
+  "add": "Adicionar arquivos",
+  "files": "Arquivos de contatos",
+  "fileCards": "Cartões no arquivo",
+  "reading": "Lendo…",
+  "unreadable": "Não foi possível ler este VCF. Exporte os contatos novamente ou remova o arquivo da lista.",
+  "remove": "Remover {name}",
+  "deduplicate": "Remover cópias idênticas",
+  "deduplicateHelp": "Cartões com dados diferentes continuam no arquivo exportado.",
+  "outputCards": "Cartões para baixar",
+  "duplicates": "Cópias removidas",
+  "excluded": "Arquivos excluídos da exportação",
+  "download": "Baixar VCF mesclado",
+  "privacy": "Seus arquivos de contatos ficam neste dispositivo."
+}

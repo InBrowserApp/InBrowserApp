@@ -44162,6 +44162,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "vcf-merger",
+    language: "ar",
+  },
+  {
+    slug: "vcf-merger",
+    language: "de",
+  },
+  {
+    slug: "vcf-merger",
+    language: "en",
+  },
+  {
+    slug: "vcf-merger",
+    language: "es",
+  },
+  {
+    slug: "vcf-merger",
+    language: "fr",
+  },
+  {
+    slug: "vcf-merger",
+    language: "he",
+  },
+  {
+    slug: "vcf-merger",
+    language: "hi",
+  },
+  {
+    slug: "vcf-merger",
+    language: "id",
+  },
+  {
+    slug: "vcf-merger",
+    language: "it",
+  },
+  {
+    slug: "vcf-merger",
+    language: "ja",
+  },
+  {
+    slug: "vcf-merger",
+    language: "ko",
+  },
+  {
+    slug: "vcf-merger",
+    language: "ms",
+  },
+  {
+    slug: "vcf-merger",
+    language: "nl",
+  },
+  {
+    slug: "vcf-merger",
+    language: "no",
+  },
+  {
+    slug: "vcf-merger",
+    language: "pl",
+  },
+  {
+    slug: "vcf-merger",
+    language: "pt",
+  },
+  {
+    slug: "vcf-merger",
+    language: "ru",
+  },
+  {
+    slug: "vcf-merger",
+    language: "sv",
+  },
+  {
+    slug: "vcf-merger",
+    language: "th",
+  },
+  {
+    slug: "vcf-merger",
+    language: "tr",
+  },
+  {
+    slug: "vcf-merger",
+    language: "vi",
+  },
+  {
+    slug: "vcf-merger",
+    language: "zh-CN",
+  },
+  {
+    slug: "vcf-merger",
+    language: "zh-TW",
+  },
+  {
     slug: "video-audio-extractor",
     language: "ar",
   },

@@ -594,6 +594,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "uuid-validator": () => import("@tool/uuid-validator/page"),
   "vcard-csv-converter": () => import("@tool/vcard-csv-converter/page"),
   "vcard-generator": () => import("@tool/vcard-generator/page"),
+  "vcf-merger": () => import("@tool/vcf-merger/page"),
   "video-audio-extractor": () => import("@tool/video-audio-extractor/page"),
   "video-frame-extractor": () => import("@tool/video-frame-extractor/page"),
   "video-subtitle-generator": () =>

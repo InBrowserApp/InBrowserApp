@@ -1,0 +1,18 @@
+{
+  "choose": "VCF-bestanden kiezen",
+  "drop": "of sleep contactbestanden hierheen",
+  "example": "Voorbeeldbestanden proberen",
+  "add": "Bestanden toevoegen",
+  "files": "Contactbestanden",
+  "fileCards": "Kaarten in bestand",
+  "reading": "Bezig met lezen…",
+  "unreadable": "Dit VCF-bestand kon niet worden gelezen. Exporteer de contacten opnieuw of verwijder het bestand.",
+  "remove": "{name} verwijderen",
+  "deduplicate": "Identieke kaarten verwijderen",
+  "deduplicateHelp": "Kaarten met verschillende gegevens blijven afzonderlijk in het exportbestand staan.",
+  "outputCards": "Kaarten om te downloaden",
+  "duplicates": "Duplicaten verwijderd",
+  "excluded": "Bestanden uitgesloten",
+  "download": "Samengevoegde VCF downloaden",
+  "privacy": "Je contactbestanden blijven op dit apparaat."
+}

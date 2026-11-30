@@ -1,0 +1,18 @@
+{
+  "choose": "VCF 파일 선택",
+  "drop": "또는 여기에 연락처 파일을 놓으세요",
+  "example": "예제 파일 사용",
+  "add": "파일 추가",
+  "files": "연락처 파일",
+  "fileCards": "파일 내 연락처 수",
+  "reading": "읽는 중…",
+  "unreadable": "이 VCF 파일을 읽을 수 없습니다. 연락처를 다시 내보내거나 목록에서 이 파일을 제거하세요.",
+  "remove": "{name} 제거",
+  "deduplicate": "동일한 연락처만 중복 제거",
+  "deduplicateHelp": "내용이 다른 연락처는 별도 항목으로 내보냅니다.",
+  "outputCards": "다운로드할 연락처 수",
+  "duplicates": "제거한 중복 항목 수",
+  "excluded": "제외된 파일 수",
+  "download": "합친 VCF 다운로드",
+  "privacy": "연락처 파일은 이 기기 밖으로 전송되지 않습니다."
+}

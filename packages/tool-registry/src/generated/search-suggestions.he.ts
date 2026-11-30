@@ -2403,6 +2403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcard-generator",
   },
   {
+    category: "document",
+    name: "מיזוג קובצי VCF",
+    slug: "vcf-merger",
+  },
+  {
     category: "video",
     name: "חילוץ שמע מווידאו",
     slug: "video-audio-extractor",

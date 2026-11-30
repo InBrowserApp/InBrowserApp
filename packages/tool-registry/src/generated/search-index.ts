@@ -61289,6 +61289,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "vcf-merger",
+    category: "document",
+    icon: "contact-round",
+    tags: [
+      "vcf",
+      "vcard",
+      "contacts",
+      "address book",
+      "merge",
+      "combine",
+      "deduplicate",
+    ],
+    locales: {
+      ar: {
+        name: "دمج ملفات VCF",
+        description:
+          "ادمج ملفات جهات الاتصال بصيغة vCard في ملف VCF واحد وأزل البطاقات المكررة. احتفظ بالصور وأرقام الهواتف والحقول المخصّصة. تبقى جهات اتصالك على جهازك.",
+      },
+      de: {
+        name: "VCF-Dateien zusammenführen",
+        description:
+          "Führen Sie vCards in einer VCF zusammen und entfernen Sie identische Karten. Fotos, Telefonnummern und eigene Felder bleiben erhalten. Alles bleibt auf Ihrem Gerät.",
+      },
+      en: {
+        name: "VCF Merger",
+        description:
+          "Combine vCard contact files into one VCF and remove duplicate cards. Keep photos, phone numbers, and custom fields. Your contacts stay on your device.",
+      },
+      es: {
+        name: "Combinador de archivos VCF",
+        description:
+          "Combina contactos vCard en un solo VCF y elimina tarjetas idénticas. Conserva fotos, teléfonos y campos personalizados. Los contactos quedan en tu dispositivo.",
+      },
+      fr: {
+        name: "Fusion de fichiers VCF",
+        description:
+          "Regroupez vos fichiers de contacts vCard dans un VCF et supprimez les fiches identiques. Conservez les photos, numéros de téléphone et champs personnalisés. Vos contacts restent sur votre appareil.",
+      },
+      he: {
+        name: "מיזוג קובצי VCF",
+        description:
+          "מזגו קובצי אנשי קשר בפורמט vCard לקובץ VCF אחד והסירו כרטיסים כפולים. התמונות, מספרי הטלפון והשדות המותאמים נשמרים. אנשי הקשר נשארים במכשיר שלכם.",
+      },
+      hi: {
+        name: "VCF मर्जर",
+        description:
+          "vCard संपर्क फ़ाइलों को एक VCF में जोड़ें और एक जैसे कार्ड हटाएँ। फ़ोटो, फ़ोन नंबर और कस्टम फ़ील्ड बने रहते हैं। संपर्क आपके डिवाइस पर ही रहते हैं।",
+      },
+      id: {
+        name: "Penggabung File VCF",
+        description:
+          "Gabungkan file kontak vCard menjadi satu VCF dan hapus kartu duplikat. Foto, nomor telepon, dan kolom khusus tetap tersimpan. Kontak Anda tetap di perangkat ini.",
+      },
+      it: {
+        name: "Unione di file VCF",
+        description:
+          "Unisci i file di contatti vCard in un unico VCF e rimuovi le schede duplicate. Conserva foto, numeri di telefono e campi personalizzati. I contatti restano sul tuo dispositivo.",
+      },
+      ja: {
+        name: "VCF 結合ツール",
+        description:
+          "vCard の連絡先ファイルを 1 つの VCF にまとめ、同一カードの重複を取り除きます。写真、電話番号、カスタム項目を保持したまま、端末内で処理できます。",
+      },
+      ko: {
+        name: "VCF 연락처 합치기",
+        description:
+          "vCard 연락처 파일을 하나의 VCF로 합치고 중복 항목을 제거하세요. 사진, 전화번호, 사용자 지정 필드가 유지되며 연락처는 기기 밖으로 전송되지 않습니다.",
+      },
+      ms: {
+        name: "Penggabung VCF",
+        description:
+          "Gabungkan fail kenalan vCard menjadi satu VCF dan buang kad pendua. Kekalkan foto, nombor telefon dan medan tersuai. Kenalan kekal pada peranti anda.",
+      },
+      nl: {
+        name: "VCF-bestanden samenvoegen",
+        description:
+          "Voeg vCard-bestanden met contacten samen tot één VCF en verwijder identieke kaarten. Behoud foto’s, telefoonnummers en aangepaste velden. Je contacten blijven op je apparaat.",
+      },
+      no: {
+        name: "Slå sammen VCF-filer",
+        description:
+          "Slå sammen vCard-kontaktfiler til én VCF-fil og fjern duplikater. Behold bilder, telefonnumre og egendefinerte felt. Kontaktene blir på enheten din.",
+      },
+      pl: {
+        name: "Scalanie plików VCF",
+        description:
+          "Połącz wizytówki vCard w jeden plik VCF i usuń identyczne kopie. Zachowaj zdjęcia, numery telefonów i pola niestandardowe. Kontakty pozostają na urządzeniu.",
+      },
+      pt: {
+        name: "Mesclar arquivos VCF",
+        description:
+          "Combine arquivos de contatos vCard em um único VCF e remova cartões duplicados. Preserve fotos, telefones e campos personalizados. Os contatos ficam no seu dispositivo.",
+      },
+      ru: {
+        name: "Объединение файлов VCF",
+        description:
+          "Объедините файлы контактов vCard в один VCF и удалите одинаковые карточки. Сохраните фотографии, номера телефонов и пользовательские поля. Контакты останутся на вашем устройстве.",
+      },
+      sv: {
+        name: "Slå samman VCF-filer",
+        description:
+          "Slå samman kontaktfiler i vCard-format till en VCF-fil och ta bort dubbletter. Behåll foton, telefonnummer och egna fält. Kontakterna stannar på din enhet.",
+      },
+      th: {
+        name: "รวมไฟล์รายชื่อติดต่อ VCF",
+        description:
+          "รวมไฟล์รายชื่อติดต่อ vCard เป็น VCF ไฟล์เดียวและลบบัตรรายชื่อที่เหมือนกันทุกประการ พร้อมเก็บรูปภาพ หมายเลขโทรศัพท์ และช่องข้อมูลที่กำหนดเอง รายชื่อติดต่อจะอยู่ในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "VCF Dosyalarını Birleştir",
+        description:
+          "vCard dosyalarını tek bir VCF dosyasında birleştirin ve tamamen aynı kartları kaldırın. Fotoğraflar, telefon numaraları ve özel alanlar korunur. Kişileriniz cihazınızda kalır.",
+      },
+      vi: {
+        name: "Gộp tệp VCF",
+        description:
+          "Gộp các tệp danh bạ vCard thành một tệp VCF và loại bỏ thẻ trùng lặp. Giữ nguyên ảnh, số điện thoại và trường tùy chỉnh. Danh bạ vẫn ở trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "VCF 联系人合并工具",
+        description:
+          "将多个 vCard 联系人文件合并为一个 VCF，并移除完全相同的名片。保留照片、电话号码和自定义字段，联系人始终留在您的设备上。",
+      },
+      "zh-TW": {
+        name: "VCF 聯絡人合併工具",
+        description:
+          "將多個 vCard 聯絡人檔案合併為一個 VCF，並移除重複名片。保留照片、電話號碼和自訂欄位，聯絡資料會留在您的裝置上。",
+      },
+    },
+  },
+  {
     slug: "video-audio-extractor",
     category: "video",
     secondaryCategories: ["audio"],

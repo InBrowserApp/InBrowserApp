@@ -1,0 +1,4 @@
+{
+  "name": "Slå samman VCF-filer",
+  "description": "Slå samman kontaktfiler i vCard-format till en VCF-fil och ta bort dubbletter. Behåll foton, telefonnummer och egna fält. Kontakterna stannar på din enhet."
+}

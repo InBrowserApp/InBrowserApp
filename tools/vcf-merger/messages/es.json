@@ -1,0 +1,18 @@
+{
+  "choose": "Elegir archivos VCF",
+  "drop": "o suelta aquí tus archivos de contactos",
+  "example": "Probar archivos de ejemplo",
+  "add": "Añadir archivos",
+  "files": "Archivos de contactos",
+  "fileCards": "Tarjetas en el archivo",
+  "reading": "Leyendo…",
+  "unreadable": "No se pudo leer este VCF. Vuelve a exportar los contactos o quita el archivo.",
+  "remove": "Quitar {name}",
+  "deduplicate": "Eliminar tarjetas idénticas",
+  "deduplicateHelp": "La exportación conserva las tarjetas con datos distintos.",
+  "outputCards": "Tarjetas para descargar",
+  "duplicates": "Duplicados eliminados",
+  "excluded": "Archivos excluidos",
+  "download": "Descargar VCF combinado",
+  "privacy": "Tus archivos de contactos permanecen en este dispositivo."
+}

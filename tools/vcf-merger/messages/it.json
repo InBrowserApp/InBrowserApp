@@ -1,0 +1,18 @@
+{
+  "choose": "Scegli file VCF",
+  "drop": "oppure trascina qui i file dei contatti",
+  "example": "Prova i file di esempio",
+  "add": "Aggiungi file",
+  "files": "File dei contatti",
+  "fileCards": "Schede nel file",
+  "reading": "Lettura in corso…",
+  "unreadable": "Impossibile leggere questo VCF. Esporta di nuovo i contatti o rimuovi il file.",
+  "remove": "Rimuovi {name}",
+  "deduplicate": "Rimuovi schede identiche",
+  "deduplicateHelp": "Le schede con dati diversi restano nel file esportato.",
+  "outputCards": "Schede da scaricare",
+  "duplicates": "Duplicati rimossi",
+  "excluded": "File esclusi",
+  "download": "Scarica il VCF unificato",
+  "privacy": "I file dei contatti restano su questo dispositivo."
+}
