@@ -1,0 +1,4 @@
+{
+  "name": "STL Cut and Scale",
+  "description": "Split an STL model into two closed pieces or resize it by percentage. Preview the cut, check dimensions, and download the STL files for 3D printing."
+}

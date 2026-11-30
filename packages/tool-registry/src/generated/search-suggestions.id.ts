@@ -2184,6 +2184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Potong dan Ubah Ukuran STL",
+    slug: "stl-cut-and-scale",
+  },
+  {
+    category: "3d-cad",
     name: "Perbaikan Mesh STL",
     slug: "stl-mesh-repair",
   },

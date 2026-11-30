@@ -2184,6 +2184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Potong dan Ubah Saiz STL",
+    slug: "stl-cut-and-scale",
+  },
+  {
+    category: "3d-cad",
     name: "Pembaikan Jejaring STL",
     slug: "stl-mesh-repair",
   },

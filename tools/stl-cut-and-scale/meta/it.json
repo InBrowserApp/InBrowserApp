@@ -1,0 +1,4 @@
+{
+  "name": "Tagliare e ridimensionare STL",
+  "description": "Dividi un modello STL in due parti chiuse o ridimensionalo con una percentuale. Controlla il taglio in anteprima e verifica le dimensioni, poi scarica i file STL per la stampa 3D."
+}

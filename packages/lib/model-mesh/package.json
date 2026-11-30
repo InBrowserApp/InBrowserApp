@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     "./stl": "./src/stl.ts",
+    "./stl-export": "./src/stl-export.ts",
     "./obj": "./src/obj.ts",
     "./ply": "./src/ply.ts",
     "./dispose": "./src/dispose.ts",

@@ -2184,6 +2184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "STL 切割與縮放",
+    slug: "stl-cut-and-scale",
+  },
+  {
+    category: "3d-cad",
     name: "STL 網格修復",
     slug: "stl-mesh-repair",
   },

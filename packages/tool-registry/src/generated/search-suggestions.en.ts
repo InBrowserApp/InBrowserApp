@@ -2184,6 +2184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "STL Cut and Scale",
+    slug: "stl-cut-and-scale",
+  },
+  {
+    category: "3d-cad",
     name: "STL Mesh Repair",
     slug: "stl-mesh-repair",
   },

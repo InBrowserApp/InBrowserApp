@@ -2184,6 +2184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "قصّ نموذج STL وتغيير حجمه",
+    slug: "stl-cut-and-scale",
+  },
+  {
+    category: "3d-cad",
     name: "إصلاح شبكة STL",
     slug: "stl-mesh-repair",
   },
