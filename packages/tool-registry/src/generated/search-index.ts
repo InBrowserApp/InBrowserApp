@@ -16178,6 +16178,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "dxf-to-pdf-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram", "pdf"],
+    icon: "arrow-left-right",
+    tags: [
+      "dxf",
+      "pdf",
+      "dxf to pdf",
+      "cad",
+      "print",
+      "plot",
+      "drawing",
+      "vector",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل DXF إلى PDF",
+        description:
+          "حوّل رسم DXF نصيًا (ASCII) إلى PDF متجهي في متصفحك. عاين الرسم ملائمًا لورقة A4 أو A3 أو US Letter، ثم نزّل الملف لمشاركته أو طباعته.",
+      },
+      de: {
+        name: "DXF-zu-PDF-Konverter",
+        description:
+          "Wandle eine ASCII-DXF-Zeichnung im Browser in ein Vektor-PDF um. Prüfe die Vorschau auf A4, A3 oder US-Letter und lade die Seite zum Teilen oder Drucken herunter.",
+      },
+      en: {
+        name: "DXF to PDF Converter",
+        description:
+          "Convert an ASCII DXF drawing to a vector PDF in your browser. Preview a fitted A4, A3, or US Letter sheet and download it for sharing or printing.",
+      },
+      es: {
+        name: "Conversor de DXF a PDF",
+        description:
+          "Convierte un dibujo DXF ASCII a PDF vectorial en tu navegador. Revisa cómo encaja en una hoja A4, A3 o Carta (EE. UU.) y descarga el PDF para compartirlo o imprimirlo.",
+      },
+      fr: {
+        name: "Convertisseur DXF en PDF",
+        description:
+          "Convertissez un dessin DXF ASCII en PDF vectoriel dans votre navigateur. Vérifiez la mise en page au format A4, A3 ou Lettre US, puis téléchargez le PDF pour le partager ou l’imprimer.",
+      },
+      he: {
+        name: "ממיר DXF ל־PDF",
+        description:
+          "המירו שרטוט DXF טקסטואלי (ASCII) לקובץ PDF וקטורי בדפדפן. בדקו איך השרטוט נראה כשהוא מותאם לדף A4, A3 או US Letter והורידו אותו לשיתוף או להדפסה.",
+      },
+      hi: {
+        name: "DXF से PDF कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में ASCII DXF ड्रॉइंग को वेक्टर PDF में बदलें। उसे A4, A3 या US Letter पन्ने पर फ़िट करके देखें और साझा करने या प्रिंट करने के लिए डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DXF ke PDF",
+        description:
+          "Konversi gambar DXF ASCII ke PDF vektor di browser. Pratinjau gambar yang disesuaikan dengan kertas A4, A3, atau US Letter, lalu unduh untuk dibagikan atau dicetak.",
+      },
+      it: {
+        name: "Convertitore da DXF a PDF",
+        description:
+          "Converti un disegno DXF ASCII in PDF vettoriale nel browser. Controlla l’adattamento del disegno su un foglio A4, A3 o Lettera USA e scarica il PDF per condividerlo o stamparlo.",
+      },
+      ja: {
+        name: "DXF → PDF 変換",
+        description:
+          "ASCII DXF 図面をブラウザーでベクター PDF に変換します。A4、A3、US レターの用紙に収めた図面をプレビューし、共有や印刷用にダウンロードできます。",
+      },
+      ko: {
+        name: "DXF → PDF 변환기",
+        description:
+          "브라우저에서 ASCII DXF 도면을 벡터 PDF로 변환하세요. A4, A3, 미국 레터 용지에 맞춘 도면을 미리 보고 공유하거나 인쇄할 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar DXF kepada PDF",
+        description:
+          "Tukar lukisan DXF ASCII kepada PDF vektor dalam pelayar. Pratonton lukisan yang dimuatkan pada kertas A4, A3 atau US Letter, kemudian muat turun untuk dikongsi atau dicetak.",
+      },
+      nl: {
+        name: "DXF naar PDF-converter",
+        description:
+          "Converteer een ASCII DXF-tekening naar een vector-pdf in je browser. Bekijk hoe de tekening op A4, A3 of US Letter past en download de pdf om te delen of af te drukken.",
+      },
+      no: {
+        name: "DXF til PDF-konverterer",
+        description:
+          "Konverter en ASCII-DXF-tegning til en vektorbasert PDF i nettleseren. Se tegningen tilpasset et ark i A4, A3 eller US Letter, og last ned PDF-en for deling eller utskrift.",
+      },
+      pl: {
+        name: "Konwerter DXF na PDF",
+        description:
+          "Konwertuj rysunki DXF w formacie ASCII na wektorowy PDF w przeglądarce. Sprawdź podgląd na arkuszu A4, A3 lub US Letter i pobierz plik do udostępnienia lub druku.",
+      },
+      pt: {
+        name: "Conversor de DXF para PDF",
+        description:
+          "Converta um desenho DXF ASCII em PDF vetorial no navegador. Confira o ajuste em uma folha A4, A3 ou Carta (EUA) e baixe o PDF para compartilhar ou imprimir.",
+      },
+      ru: {
+        name: "Конвертер DXF в PDF",
+        description:
+          "Преобразуйте чертёж ASCII DXF в векторный PDF прямо в браузере. Проверьте размещение на листе A4, A3 или US Letter и скачайте файл для отправки или печати.",
+      },
+      sv: {
+        name: "DXF till PDF-konverterare",
+        description:
+          "Konvertera en ASCII-DXF-ritning till vektor-PDF i webbläsaren. Förhandsgranska ritningen på A4, A3 eller US Letter och ladda ner PDF-filen för delning eller utskrift.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DXF เป็น PDF",
+        description:
+          "แปลงแบบเขียน DXF แบบ ASCII เป็น PDF แบบเวกเตอร์ในเบราว์เซอร์ ดูตัวอย่างแบบเขียนที่จัดให้พอดีกับกระดาษ A4, A3 หรือ US Letter แล้วดาวน์โหลดเพื่อแชร์หรือพิมพ์",
+      },
+      tr: {
+        name: "DXF’ten PDF’ye Dönüştürücü",
+        description:
+          "ASCII DXF çizimlerini tarayıcınızda vektörel PDF’ye dönüştürün. Çizimin A4, A3 veya US Letter sayfasına nasıl sığdığını önizleyin, paylaşmak veya yazdırmak için PDF’yi indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DXF sang PDF",
+        description:
+          "Chuyển bản vẽ DXF ASCII sang PDF vector ngay trong trình duyệt. Xem trước bản vẽ trên khổ giấy A4, A3 hoặc Letter (Mỹ), rồi tải xuống để chia sẻ hoặc in.",
+      },
+      "zh-CN": {
+        name: "DXF 转 PDF 转换器",
+        description:
+          "在浏览器中将 ASCII DXF 图纸转换为矢量 PDF。预览适配 A4、A3 或美式 Letter 纸张的效果，并下载用于分享或打印。",
+      },
+      "zh-TW": {
+        name: "DXF 轉 PDF 轉換器",
+        description:
+          "在瀏覽器中將 ASCII DXF 圖面轉換為向量 PDF。預覽圖面排在 A4、A3 或美規 Letter 紙張上的效果，並下載以便分享或列印。",
+      },
+    },
+  },
+  {
     slug: "dxf-to-svg-converter",
     category: "3d-cad",
     secondaryCategories: ["diagram"],

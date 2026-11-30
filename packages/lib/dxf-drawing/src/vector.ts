@@ -60,6 +60,8 @@ export function exportSvg(
   )
   return {
     svg: new Blob([start, ...groups, "</svg>\n"], { type: "image/svg+xml" }),
+    viewBoxWidth: w,
+    viewBoxHeight: h,
     width: width * scale,
     height: height * scale,
   }

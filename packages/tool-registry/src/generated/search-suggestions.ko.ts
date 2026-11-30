@@ -634,6 +634,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DXF → PDF 변환기",
+    slug: "dxf-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DXF → SVG 변환기",
     slug: "dxf-to-svg-converter",
   },

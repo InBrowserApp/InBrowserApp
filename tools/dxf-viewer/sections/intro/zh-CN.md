@@ -17,3 +17,5 @@ DXF 将图纸信息存储为实体和相关表。详情请参阅 [Autodesk DXF �
 如果有原始 STEP 或 STP 文件，可使用 [STEP 查看器](../step-viewer/)以 3D 方式检查实体零件或装配体。
 
 使用 [DXF 转 SVG 转换器](../dxf-to-svg-converter/)将选中的模型空间图层导出为 SVG，用于文档、网页或矢量编辑器。
+
+如需制作可在 A4、A3 或美式 Letter 纸张上打印的副本，请使用 [DXF 转 PDF 转换器](../dxf-to-pdf-converter/)。

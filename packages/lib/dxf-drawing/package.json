@@ -8,7 +8,8 @@
     "./example": "./src/example.ts",
     "./fonts": "./src/fonts.ts",
     "./reader": "./src/reader.ts",
-    "./vector": "./src/vector.ts"
+    "./vector": "./src/vector.ts",
+    "./worker": "./src/worker.ts"
   },
   "dependencies": {
     "@workspace/libreoffice": "workspace:*",

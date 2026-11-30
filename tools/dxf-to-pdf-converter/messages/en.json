@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choose DXF file",
+  "changeFile": "Change file",
+  "dropHint": "or drop an ASCII DXF drawing here",
+  "privacy": "Your drawing stays on this device.",
+  "example": "Try an example",
+  "reading": "Reading drawing…",
+  "failed": "Could not open this DXF. Try exporting a fresh ASCII DXF from your CAD app.",
+  "binary": "This drawing uses binary DXF. Export it as ASCII DXF and try again.",
+  "empty": "No visible 2D model-space geometry was found.",
+  "preview": "Drawing preview on paper",
+  "paperSize": "Paper size",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "The drawing is fitted to one sheet.",
+  "download": "Download PDF",
+  "working": "Creating PDF…",
+  "saveFailed": "Could not create the PDF. Try downloading again."
+}

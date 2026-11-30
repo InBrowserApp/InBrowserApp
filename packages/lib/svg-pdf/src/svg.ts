@@ -16,6 +16,7 @@ const PIXELS_PER_UNIT: Readonly<Record<string, number>> = {
 
 const PAPER_SIZES = {
   a4: [210, 297],
+  a3: [297, 420],
   letter: [215.9, 279.4],
 } as const
 

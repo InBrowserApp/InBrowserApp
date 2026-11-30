@@ -1,0 +1,19 @@
+{
+  "chooseFile": "选择 DXF 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将 ASCII DXF 图纸拖放到此处",
+  "privacy": "图纸始终保留在此设备上。",
+  "example": "试用示例",
+  "reading": "正在读取图纸…",
+  "failed": "无法打开此 DXF 图纸。请在 CAD 软件中重新导出为 ASCII DXF 后重试。",
+  "binary": "此图纸使用二进制 DXF 格式。请导出为 ASCII DXF 后重试。",
+  "empty": "未找到可见的二维模型空间图形。",
+  "preview": "图纸打印预览",
+  "paperSize": "纸张大小",
+  "letter": "美式 Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "图纸已缩放至一页纸内。",
+  "download": "下载 PDF",
+  "working": "正在生成 PDF…",
+  "saveFailed": "无法生成 PDF。请重新下载。"
+}

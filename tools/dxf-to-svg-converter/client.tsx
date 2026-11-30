@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react"
 import { exampleDrawing } from "@workspace/dxf-drawing/example"
 import { exportSvg } from "@workspace/dxf-drawing/vector"
+import { createVectorDrawingWorker } from "@workspace/dxf-drawing/worker"
 import { DocumentDownload } from "@workspace/ui/components/tool/document-download"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
@@ -9,7 +10,7 @@ import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { Layers, Ruler } from "@workspace/ui/icons"
 import { useMeshWorker } from "@workspace/ui/lib/use-mesh-worker"
 import type { VectorDrawing } from "@workspace/dxf-drawing/vector"
-import type { DrawingResult } from "./dxf.worker"
+import type { DrawingResult } from "@workspace/dxf-drawing/worker"
 import type English from "./messages/en.json"
 
 type Messages = typeof English
@@ -179,10 +180,7 @@ export default function DxfToSvg({
 }) {
   const { result, status, run } = useMeshWorker<DrawingResult>(
     exampleDrawing,
-    () =>
-      new Worker(new URL("./dxf.worker.ts", import.meta.url), {
-        type: "module",
-      }),
+    createVectorDrawingWorker,
     (file) => ({ file, lang })
   )
   const [focusOnReady, setFocusOnReady] = useState(false)

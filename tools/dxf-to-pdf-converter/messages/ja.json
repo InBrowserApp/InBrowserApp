@@ -1,0 +1,19 @@
+{
+  "chooseFile": "DXF ファイルを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "または ASCII DXF 図面をここにドロップ",
+  "privacy": "図面はこのデバイス内に留まります。",
+  "example": "サンプルを試す",
+  "reading": "図面を読み取っています…",
+  "failed": "この DXF 図面を開けませんでした。CAD ソフトで ASCII DXF として書き出し直してお試しください。",
+  "binary": "この図面はバイナリ DXF 形式です。ASCII DXF として書き出してからお試しください。",
+  "empty": "モデル空間に表示できる 2D 図形が見つかりません。",
+  "preview": "用紙上の図面プレビュー",
+  "paperSize": "用紙サイズ",
+  "letter": "US レター",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "図面は用紙 1 枚に収まるように調整されています。",
+  "download": "PDF をダウンロード",
+  "working": "PDF を作成しています…",
+  "saveFailed": "PDF を作成できませんでした。もう一度ダウンロードをお試しください。"
+}

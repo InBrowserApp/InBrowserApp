@@ -1,0 +1,19 @@
+{
+  "chooseFile": "選擇 DXF 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將 ASCII DXF 圖面拖放到這裡",
+  "privacy": "圖面會留在此裝置上。",
+  "example": "試用範例",
+  "reading": "正在讀取圖面…",
+  "failed": "無法開啟此 DXF 圖面。請在 CAD 軟體中重新匯出 ASCII DXF 後再試。",
+  "binary": "此圖面採用二進位 DXF 格式。請匯出成 ASCII DXF 後再試。",
+  "empty": "找不到可見的 2D 模型空間圖形。",
+  "preview": "圖面列印預覽",
+  "paperSize": "紙張大小",
+  "letter": "美規 Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "圖面已縮放至一張紙內。",
+  "download": "下載 PDF",
+  "working": "正在產生 PDF…",
+  "saveFailed": "無法產生 PDF。請再試一次下載。"
+}

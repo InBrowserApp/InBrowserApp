@@ -2717,6 +2717,9 @@ importers:
       '@tool/dwg-viewer':
         specifier: workspace:*
         version: link:../../tools/dwg-viewer
+      '@tool/dxf-to-pdf-converter':
+        specifier: workspace:*
+        version: link:../../tools/dxf-to-pdf-converter
       '@tool/dxf-to-svg-converter':
         specifier: workspace:*
         version: link:../../tools/dxf-to-svg-converter
@@ -7363,6 +7366,30 @@ importers:
       '@workspace/dwg-conversion':
         specifier: workspace:*
         version: link:../../packages/lib/dwg-conversion
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+
+  tools/dxf-to-pdf-converter:
+    dependencies:
+      '@workspace/dxf-drawing':
+        specifier: workspace:*
+        version: link:../../packages/lib/dxf-drawing
+      '@workspace/svg-pdf':
+        specifier: workspace:*
+        version: link:../../packages/lib/svg-pdf
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk

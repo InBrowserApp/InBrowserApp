@@ -1,0 +1,4 @@
+{
+  "name": "DXF til PDF-konverterer",
+  "description": "Konverter en ASCII-DXF-tegning til en vektorbasert PDF i nettleseren. Se tegningen tilpasset et ark i A4, A3 eller US Letter, og last ned PDF-en for deling eller utskrift."
+}

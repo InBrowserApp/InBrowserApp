@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choisir un fichier DXF",
+  "changeFile": "Changer de fichier",
+  "dropHint": "ou déposez un dessin DXF ASCII ici",
+  "privacy": "Votre dessin reste sur votre appareil.",
+  "example": "Essayer un exemple",
+  "reading": "Lecture du dessin…",
+  "failed": "Impossible d’ouvrir ce fichier DXF. Exportez une nouvelle copie au format DXF ASCII dans votre logiciel de CAO.",
+  "binary": "Ce dessin est au format DXF binaire. Exportez-le au format DXF ASCII, puis réessayez.",
+  "empty": "Aucune géométrie 2D visible n’a été trouvée dans l’espace objet.",
+  "preview": "Aperçu du dessin sur la page",
+  "paperSize": "Format de papier",
+  "letter": "Lettre US",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Le dessin est ajusté à une seule page.",
+  "download": "Télécharger le PDF",
+  "working": "Création du PDF…",
+  "saveFailed": "Impossible de créer le PDF. Réessayez de le télécharger."
+}

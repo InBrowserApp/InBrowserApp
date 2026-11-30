@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Escolher arquivo DXF",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "ou solte aqui um desenho DXF ASCII",
+  "privacy": "Seu desenho fica neste dispositivo.",
+  "example": "Experimentar um exemplo",
+  "reading": "Lendo o desenho…",
+  "failed": "Não foi possível abrir o arquivo DXF. Exporte uma nova cópia em DXF ASCII no seu programa CAD.",
+  "binary": "Este desenho está em DXF binário. Exporte-o em DXF ASCII e tente novamente.",
+  "empty": "Nenhuma geometria 2D visível foi encontrada no espaço do modelo.",
+  "preview": "Prévia do desenho no papel",
+  "paperSize": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "O desenho é ajustado a uma única folha.",
+  "download": "Baixar PDF",
+  "working": "Criando PDF…",
+  "saveFailed": "Não foi possível criar o PDF. Tente baixar novamente."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "DXF 转 PDF 转换器",
+  "description": "在浏览器中将 ASCII DXF 图纸转换为矢量 PDF。预览适配 A4、A3 或美式 Letter 纸张的效果，并下载用于分享或打印。"
+}

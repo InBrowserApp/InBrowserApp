@@ -1,0 +1,4 @@
+{
+  "name": "DXF-zu-PDF-Konverter",
+  "description": "Wandle eine ASCII-DXF-Zeichnung im Browser in ein Vektor-PDF um. Prüfe die Vorschau auf A4, A3 oder US-Letter und lade die Seite zum Teilen oder Drucken herunter."
+}

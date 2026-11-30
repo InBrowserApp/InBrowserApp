@@ -133,6 +133,7 @@
     "@tool/duration-calculator": "workspace:*",
     "@tool/dwg-to-dxf-converter": "workspace:*",
     "@tool/dwg-viewer": "workspace:*",
+    "@tool/dxf-to-pdf-converter": "workspace:*",
     "@tool/dxf-to-svg-converter": "workspace:*",
     "@tool/dxf-viewer": "workspace:*",
     "@tool/ebook-text-html-export": "workspace:*",

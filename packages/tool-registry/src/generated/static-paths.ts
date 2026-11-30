@@ -11594,6 +11594,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dxf-to-pdf-converter",
+    language: "ar",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "de",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "en",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "es",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "fr",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "he",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "hi",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "id",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "it",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "ja",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "ko",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "ms",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "nl",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "no",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "pl",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "pt",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "ru",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "sv",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "th",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "tr",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "vi",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "dxf-to-pdf-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "dxf-to-svg-converter",
     language: "ar",
   },

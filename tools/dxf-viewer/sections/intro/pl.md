@@ -17,3 +17,5 @@ DXF przechowuje informacje o rysunku jako obiekty i powiązane tabele. Szczegó�
 Jeśli masz oryginalny plik STEP lub STP, możesz obejrzeć model bryłowy części lub zespół w 3D w [przeglądarce plików STEP](../step-viewer/).
 
 Użyj [konwertera DXF na SVG](../dxf-to-svg-converter/), aby wyeksportować wybrane warstwy z obszaru modelu jako SVG do dokumentu, strony internetowej lub edytora wektorowego.
+
+Aby utworzyć kopię do druku na papierze A4, A3 lub US Letter, użyj [konwertera DXF na PDF](../dxf-to-pdf-converter/).

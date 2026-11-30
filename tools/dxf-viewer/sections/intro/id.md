@@ -17,3 +17,5 @@ DXF menyimpan informasi gambar sebagai entitas dan tabel terkait. Lihat [referen
 Jika Anda memiliki file STEP atau STP asli, gunakan [Penampil STEP](../step-viewer/) untuk memeriksa komponen solid atau rakitan dalam 3D.
 
 Gunakan [Konverter DXF ke SVG](../dxf-to-svg-converter/) untuk mengekspor lapisan ruang model yang dipilih menjadi SVG bagi dokumen, halaman web, atau editor vektor.
+
+Untuk membuat salinan yang bisa dicetak pada kertas A4, A3, atau US Letter, gunakan [Konverter DXF ke PDF](../dxf-to-pdf-converter/).

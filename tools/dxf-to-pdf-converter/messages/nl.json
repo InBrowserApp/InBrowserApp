@@ -1,0 +1,19 @@
+{
+  "chooseFile": "DXF-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een ASCII DXF-tekening hierheen",
+  "privacy": "Je tekening blijft op dit apparaat.",
+  "example": "Voorbeeld proberen",
+  "reading": "Tekening wordt gelezen…",
+  "failed": "Het DXF-bestand kon niet worden geopend. Exporteer een nieuwe kopie als ASCII DXF vanuit je CAD-programma.",
+  "binary": "Deze tekening gebruikt binair DXF. Exporteer als ASCII DXF en probeer het opnieuw.",
+  "empty": "Er is geen zichtbare 2D-geometrie in de modelruimte gevonden.",
+  "preview": "Voorbeeld van de tekening op papier",
+  "paperSize": "Papierformaat",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "De tekening wordt passend gemaakt op één vel.",
+  "download": "PDF downloaden",
+  "working": "PDF wordt gemaakt…",
+  "saveFailed": "De pdf kon niet worden gemaakt. Probeer opnieuw te downloaden."
+}

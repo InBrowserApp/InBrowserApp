@@ -17,3 +17,5 @@ DXF stores drawing information as entities and related tables. See the [Autodesk
 Use the [STEP Viewer](../step-viewer/) to inspect a solid part or assembly in 3D when you have the original STEP or STP file.
 
 Use the [DXF to SVG Converter](../dxf-to-svg-converter/) to export selected model-space layers as an SVG for a document, a web page or a vector editor.
+
+For a printable copy on A4, A3, or US Letter, use the [DXF to PDF Converter](../dxf-to-pdf-converter/).
