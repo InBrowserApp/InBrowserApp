@@ -17,7 +17,7 @@ import {
   EmptyMedia,
   EmptyTitle,
 } from "@workspace/ui/components/ui/empty"
-import { Download, ImageIcon } from "@workspace/ui/icons"
+import { Download, Film, ImageIcon, Undo2 } from "@workspace/ui/icons"
 
 import { APNG_ZIP_NAME } from "../core/apng-conversion"
 import { useObjectUrl } from "./object-url"
@@ -40,6 +40,7 @@ function ResultsCard({
   messages,
 }: ResultsCardProps) {
   const zipUrl = useObjectUrl(batchResult?.zipBlob ?? null)
+  const toolsPath = locale === "en" ? "/tools" : `/${locale}/tools`
   const results = batchResult?.results ?? []
   const totalOutputBytes = results.reduce(
     (total, result) => total + result.blob.size,
@@ -104,6 +105,25 @@ function ResultsCard({
           </Button>
         </ToolPanelCardFooter>
       ) : null}
+      <ToolPanelCardFooter className="flex-wrap gap-x-5 gap-y-1 px-4 py-2">
+        <a
+          className="inline-flex min-h-10 items-center gap-2 rounded-sm underline underline-offset-4 hover:text-muted-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+          href={`${toolsPath}/apng-to-gif-converter/`}
+        >
+          <Undo2
+            aria-hidden="true"
+            className="size-4 shrink-0 rtl:-scale-x-100"
+          />
+          <bdi dir="ltr">APNG → GIF</bdi>
+        </a>
+        <a
+          className="inline-flex min-h-10 items-center gap-2 rounded-sm underline underline-offset-4 hover:text-muted-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+          href={`${toolsPath}/gif-to-animated-webp-converter/`}
+        >
+          <Film aria-hidden="true" className="size-4 shrink-0" />
+          <bdi dir="ltr">GIF → WebP</bdi>
+        </a>
+      </ToolPanelCardFooter>
     </ToolPanelCard>
   )
 }

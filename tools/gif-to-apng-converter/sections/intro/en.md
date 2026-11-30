@@ -1,17 +1,13 @@
-## What does GIF to APNG conversion do?
+## How to convert GIF to APNG
 
-This tool turns animated GIF files into APNG files, which are PNG files that can contain animation frames. It keeps the work local in the browser, so the original GIFs do not need to be uploaded to a server.
+Choose or drop one or more GIFs. Adjust the size, playback speed, or loop count if needed, then select **Convert to APNG**. Preview each animation and download its `.png` file. If you convert several GIFs, you can download the results together as a ZIP. Your files stay on your device throughout the conversion.
 
-## Good use cases
+## When to use animated PNG
 
-- Moving short GIF animations into a PNG-based workflow.
-- Exporting a batch of GIF assets as APNG files for testing.
-- Adjusting animation speed, scale, or loop behavior before sharing an output.
+APNG is an animated PNG. It stores a sequence of frames in a single PNG file and supports full-color frames with partial transparency. Use it for animated stickers, interface graphics, or assets for a PNG-based workflow that supports animation. Converting a GIF preserves its motion, but cannot recover colors or transparency absent from the source.
 
-## What to watch for
+## Compatibility and file size
 
-- APNG outputs use the `.png` extension even though they remain animated.
-- Large or high-frame-count GIFs can take time and may produce larger files than the source.
-- Some older apps and platforms still show only the first frame of an APNG.
+The downloaded file has a `.png` extension and can be larger than the input GIF. Some apps show only the first frame or flatten the animation during upload, so preview it on the destination platform before sharing.
 
-Have an animated PNG? Use [APNG to GIF](/tools/apng-to-gif-converter/) to convert it in the other direction.
+If your destination requires GIF, use [APNG to GIF](/tools/apng-to-gif-converter/). If it supports animated WebP, try [GIF to Animated WebP](/tools/gif-to-animated-webp-converter/) with your original GIF and compare the file sizes.
