@@ -9,4 +9,4 @@ Bir README dosyasından, makaleden veya nottan Çince metin yapıştırıp biçi
 
 ## Markdown biçimlendirme notları
 
-Araç URL’leri, yaygın Markdown bağlantılarının hedeflerini, ayraçlarla çevrili kod bloklarını ve tek satırlık satır içi kodu korur. Özgün satır sonları ve Markdown’da zorunlu satır sonu oluşturan satır sonu boşlukları da korunur. Boşluklar istediğiniz gibi göründüğünde sonucu belgenize kopyalayın. Metin tarayıcınızda işlenir.
+Araç URL’leri, yaygın Markdown bağlantılarının hedeflerini, kod bloklarını ve satır içi kodu korur. Özgün satır sonları ve Markdown’da zorunlu satır sonu oluşturan satır sonu boşlukları da korunur. Boşluklar istediğiniz gibi göründüğünde sonucu belgenize kopyalayın. Metin tarayıcınızda işlenir.

@@ -9,4 +9,4 @@ Paste Chinese prose from a README, article, or note and review the formatted cop
 
 ## Formatting notes for Markdown
 
-The formatter protects URLs, common Markdown link destinations, fenced code, and single-line inline code. It keeps original line breaks and Markdown hard-break spaces at the end of a line. Copy the result into your document when the spacing looks right. The text is processed in your browser.
+The formatter protects URLs, common Markdown link destinations, code blocks, and inline code. It keeps original line breaks and Markdown hard-break spaces at the end of a line. Copy the result into your document when the spacing looks right. The text is processed in your browser.

@@ -9,4 +9,4 @@ Klistra in kinesisk text från en README, artikel eller anteckning och jämför 
 
 ## Formatering i Markdown
 
-Verktyget lämnar webbadresser, vanliga länkmål i Markdown, avgränsade kodblock och kod på en enda rad i löptext oförändrade. Det behåller de ursprungliga radbrytningarna och de avslutande mellanslag som ger tvingade radbrytningar i Markdown. Kopiera resultatet till ditt dokument när avstånden ser rätt ut. Texten bearbetas i webbläsaren.
+Verktyget lämnar webbadresser, vanliga länkmål i Markdown, kodblock och kod i löptext oförändrade. Det behåller de ursprungliga radbrytningarna och de avslutande mellanslag som ger tvingade radbrytningar i Markdown. Kopiera resultatet till ditt dokument när avstånden ser rätt ut. Texten bearbetas i webbläsaren.

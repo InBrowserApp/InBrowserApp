@@ -9,4 +9,4 @@ Plak Chinese tekst uit een README, artikel of notitie en vergelijk de opgemaakte
 
 ## Opmaak in Markdown
 
-De tool laat URL’s, gangbare Markdown-linkdoelen, afgebakende codeblokken en inlinecode op één regel ongemoeid. Bestaande regeleinden en de spaties aan het einde van een regel die in Markdown een hard regeleinde aangeven, blijven behouden. Kopieer het resultaat naar je document zodra de spatiëring klopt. De tekst wordt in je browser verwerkt.
+De tool laat URL’s, gangbare Markdown-linkdoelen, codeblokken en inlinecode ongemoeid. Bestaande regeleinden en de spaties aan het einde van een regel die in Markdown een hard regeleinde aangeven, blijven behouden. Kopieer het resultaat naar je document zodra de spatiëring klopt. De tekst wordt in je browser verwerkt.

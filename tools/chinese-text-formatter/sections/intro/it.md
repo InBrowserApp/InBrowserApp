@@ -9,4 +9,4 @@ Incolla un testo in cinese da un README, un articolo o una nota e confronta il r
 
 ## Note sulla formattazione in Markdown
 
-Il formattatore preserva gli URL, le destinazioni dei link Markdown più comuni, i blocchi di codice delimitati e il codice in linea su una sola riga. Mantiene le interruzioni di riga originali e gli spazi a fine riga che generano un’interruzione in Markdown. Quando la spaziatura è come la vuoi, copia il risultato nel documento. Il testo viene elaborato nel browser.
+Il formattatore preserva gli URL, le destinazioni dei link Markdown più comuni, i blocchi di codice e il codice in linea. Mantiene le interruzioni di riga originali e gli spazi a fine riga che generano un’interruzione in Markdown. Quando la spaziatura è come la vuoi, copia il risultato nel documento. Il testo viene elaborato nel browser.

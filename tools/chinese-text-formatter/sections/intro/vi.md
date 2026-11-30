@@ -9,4 +9,4 @@ Dán nội dung tiếng Trung từ README, bài viết hoặc ghi chú rồi đ�
 
 ## Lưu ý khi định dạng Markdown
 
-Công cụ giữ nguyên URL, đích liên kết Markdown thông dụng, các khối mã có dấu phân cách mở và đóng, và mã nội dòng trên một dòng. Dấu xuống dòng gốc và các khoảng trắng ở cuối dòng dùng để ngắt dòng trong Markdown cũng được giữ nguyên. Khi khoảng cách đã phù hợp, hãy sao chép kết quả vào tài liệu. Văn bản được xử lý ngay trong trình duyệt của bạn.
+Công cụ giữ nguyên URL, đích liên kết Markdown thông dụng, các khối mã và mã nội dòng. Dấu xuống dòng gốc và các khoảng trắng ở cuối dòng dùng để ngắt dòng trong Markdown cũng được giữ nguyên. Khi khoảng cách đã phù hợp, hãy sao chép kết quả vào tài liệu. Văn bản được xử lý ngay trong trình duyệt của bạn.

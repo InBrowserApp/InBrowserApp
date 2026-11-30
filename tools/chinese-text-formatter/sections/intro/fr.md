@@ -9,4 +9,4 @@ Collez un texte chinois tiré d’un README, d’un article ou d’une note et c
 
 ## Conseils de mise en forme pour Markdown
 
-L’outil préserve les URL, les destinations des liens Markdown usuels, les blocs de code délimités et le code intégré sur une seule ligne. Il conserve les sauts de ligne d’origine et les espaces de fin de ligne qui forcent un saut en Markdown. Une fois l’espacement vérifié, copiez le résultat dans votre document. Le texte est traité dans votre navigateur.
+L’outil préserve les URL, les destinations des liens Markdown usuels, les blocs de code et le code en ligne. Il conserve les sauts de ligne d’origine et les espaces de fin de ligne qui forcent un saut en Markdown. Une fois l’espacement vérifié, copiez le résultat dans votre document. Le texte est traité dans votre navigateur.

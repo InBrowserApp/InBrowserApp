@@ -9,4 +9,4 @@ Wklej chiński tekst z pliku README, artykułu lub notatki i porównaj sformatow
 
 ## Formatowanie w Markdown
 
-Narzędzie zachowuje adresy URL, cele typowych linków Markdown, bloki kodu oddzielone znacznikami oraz jednowierszowy kod w tekście. Zachowuje też pierwotne podziały wierszy i spacje na końcu wiersza wymuszające przejście do nowej linii w Markdown. Gdy odstępy wyglądają zgodnie z oczekiwaniami, skopiuj wynik do dokumentu. Tekst jest przetwarzany w przeglądarce.
+Narzędzie zachowuje adresy URL, cele typowych linków Markdown, bloki kodu oraz kod w tekście. Zachowuje też pierwotne podziały wierszy i spacje na końcu wiersza wymuszające przejście do nowej linii w Markdown. Gdy odstępy wyglądają zgodnie z oczekiwaniami, skopiuj wynik do dokumentu. Tekst jest przetwarzany w przeglądarce.

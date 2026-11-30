@@ -9,4 +9,4 @@ Füge einen chinesischen Text aus einer README, einem Artikel oder einer Notiz e
 
 ## Hinweise zur Markdown-Formatierung
 
-Das Tool lässt URLs, gängige Markdown-Linkziele, abgegrenzte Codeblöcke und einzeiligen Inlinecode unverändert. Es behält ursprüngliche Zeilenumbrüche und die Leerzeichen am Zeilenende für harte Umbrüche in Markdown bei. Wenn die Abstände passen, kopiere das Ergebnis in dein Dokument. Der Text wird in deinem Browser verarbeitet.
+Das Tool lässt URLs, gängige Markdown-Linkziele, Codeblöcke und Inlinecode unverändert. Es behält ursprüngliche Zeilenumbrüche und die Leerzeichen am Zeilenende für harte Umbrüche in Markdown bei. Wenn die Abstände passen, kopiere das Ergebnis in dein Dokument. Der Text wird in deinem Browser verarbeitet.

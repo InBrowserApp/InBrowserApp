@@ -9,4 +9,4 @@ Tampal teks Cina daripada README, rencana atau nota, kemudian bandingkan hasilny
 
 ## Nota pemformatan Markdown
 
-Pemformat mengekalkan URL, destinasi pautan Markdown yang lazim, blok kod dengan penanda pembuka dan penutup, serta kod sebaris yang muat dalam satu baris. Pemisah baris asal dan ruang di hujung baris yang digunakan untuk memaksa baris baharu dalam Markdown turut dikekalkan. Apabila jarak sudah sesuai, salin hasilnya ke dalam dokumen anda. Teks diproses dalam pelayar anda.
+Pemformat mengekalkan URL, destinasi pautan Markdown yang lazim, blok kod, serta kod sebaris. Pemisah baris asal dan ruang di hujung baris yang digunakan untuk memaksa baris baharu dalam Markdown turut dikekalkan. Apabila jarak sudah sesuai, salin hasilnya ke dalam dokumen anda. Teks diproses dalam pelayar anda.

@@ -9,4 +9,4 @@ Lim inn kinesisk tekst fra en README, artikkel eller notat, og sammenlign den fo
 
 ## Formatering i Markdown
 
-Verktøyet lar nettadresser, vanlige lenkemål i Markdown, avgrensede kodeblokker og kode på én linje i løpende tekst være urørt. Det beholder opprinnelige linjeskift og mellomrommene på slutten av en linje som gir tvungne linjeskift i Markdown. Kopier resultatet til dokumentet ditt når mellomrommene ser riktige ut. Teksten bearbeides i nettleseren din.
+Verktøyet lar nettadresser, vanlige lenkemål i Markdown, kodeblokker og kode i løpende tekst være urørt. Det beholder opprinnelige linjeskift og mellomrommene på slutten av en linje som gir tvungne linjeskift i Markdown. Kopier resultatet til dokumentet ditt når mellomrommene ser riktige ut. Teksten bearbeides i nettleseren din.

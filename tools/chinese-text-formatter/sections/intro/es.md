@@ -9,4 +9,4 @@ Pega texto en chino de un README, un artículo o una nota y compara el resultado
 
 ## Notas de formato para Markdown
 
-El formateador protege las URL, los destinos de enlaces en la sintaxis Markdown habitual, los bloques de código delimitados y el código en línea que ocupa una sola línea. Conserva los saltos de línea originales y los espacios al final de línea que fuerzan un salto en Markdown. Cuando el espaciado quede como quieres, copia el resultado en tu documento. El texto se procesa en tu navegador.
+El formateador protege las URL, los destinos de enlaces en la sintaxis Markdown habitual, los bloques de código y el código en línea. Conserva los saltos de línea originales y los espacios al final de línea que fuerzan un salto en Markdown. Cuando el espaciado quede como quieres, copia el resultado en tu documento. El texto se procesa en tu navegador.

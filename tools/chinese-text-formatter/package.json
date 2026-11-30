@@ -9,7 +9,9 @@
   },
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*"
+    "@workspace/ui": "workspace:*",
+    "micromark": "catalog:",
+    "micromark-extension-gfm-task-list-item": "catalog:"
   },
   "peerDependencies": {
     "astro": "catalog:",

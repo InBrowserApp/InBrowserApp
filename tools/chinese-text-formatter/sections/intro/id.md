@@ -9,4 +9,4 @@ Tempel teks Mandarin dari README, artikel, atau catatan, lalu bandingkan hasil p
 
 ## Catatan pemformatan Markdown
 
-Pemformat mempertahankan URL, tujuan tautan Markdown yang umum, blok kode dengan penanda pembuka dan penutup, serta kode sebaris yang berada dalam satu baris. Pemformat juga mempertahankan pergantian baris asli dan spasi akhir baris yang digunakan untuk memaksa pergantian baris di Markdown. Jika spasi sudah sesuai, salin hasilnya ke dokumen Anda. Teks diproses di browser Anda.
+Pemformat mempertahankan URL, tujuan tautan Markdown yang umum, blok kode, serta kode sebaris. Pemformat juga mempertahankan pergantian baris asli dan spasi akhir baris yang digunakan untuk memaksa pergantian baris di Markdown. Jika spasi sudah sesuai, salin hasilnya ke dokumen Anda. Teks diproses di browser Anda.

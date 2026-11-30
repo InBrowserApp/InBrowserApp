@@ -9,4 +9,4 @@ Cole texto em chinês de um README, artigo ou anotação e compare o resultado c
 
 ## Notas de formatação para Markdown
 
-O formatador preserva URLs, destinos de links Markdown comuns, blocos de código delimitados e código em linha que ocupa uma única linha. As quebras de linha originais e os espaços no fim da linha que forçam uma quebra em Markdown são mantidos. Quando o espaçamento estiver como você quer, copie o resultado para o seu documento. O texto é processado no navegador.
+O formatador preserva URLs, destinos de links Markdown comuns, blocos de código e código em linha. As quebras de linha originais e os espaços no fim da linha que forçam uma quebra em Markdown são mantidos. Quando o espaçamento estiver como você quer, copie o resultado para o seu documento. O texto é processado no navegador.
