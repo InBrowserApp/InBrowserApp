@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Kalkulator Kos Cetakan 3D",
+    slug: "3d-printing-cost-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "Penukar 3MF kepada STL",
     slug: "3mf-to-stl-converter",
   },

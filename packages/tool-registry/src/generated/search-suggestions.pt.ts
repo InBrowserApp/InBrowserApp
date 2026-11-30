@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Calculadora de custo de impressão 3D",
+    slug: "3d-printing-cost-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "Conversor de 3MF para STL",
     slug: "3mf-to-stl-converter",
   },

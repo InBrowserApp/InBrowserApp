@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de custo de impressão 3D",
+  "description": "Estime o custo de impressão 3D com base no filamento usado, no preço da bobina, no tempo de impressão e na eletricidade. Veja o custo total e o custo médio por peça."
+}

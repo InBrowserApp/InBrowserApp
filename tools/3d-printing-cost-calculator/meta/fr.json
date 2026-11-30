@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de coût d’impression 3D",
+  "description": "Estimez le coût d’une impression 3D selon le filament consommé, le prix de la bobine, la durée d’impression et l’électricité. Consultez le total et le coût moyen par pièce."
+}

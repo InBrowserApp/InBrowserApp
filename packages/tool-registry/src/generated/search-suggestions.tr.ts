@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3B Baskı Maliyeti Hesaplayıcı",
+    slug: "3d-printing-cost-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "3MF’den STL’ye Dönüştürücü",
     slug: "3mf-to-stl-converter",
   },

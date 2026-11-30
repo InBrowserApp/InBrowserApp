@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D प्रिंटिंग लागत कैलकुलेटर",
+    slug: "3d-printing-cost-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "3MF से STL कन्वर्टर",
     slug: "3mf-to-stl-converter",
   },

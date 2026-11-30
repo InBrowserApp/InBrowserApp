@@ -1,0 +1,4 @@
+{
+  "name": "Kostnadskalkylator för 3D-utskrift",
+  "description": "Uppskatta kostnaden för en 3D-utskrift utifrån filamentförbrukning, spolpris, utskriftstid och el. Se totalkostnaden för utskriften och den genomsnittliga kostnaden per del."
+}

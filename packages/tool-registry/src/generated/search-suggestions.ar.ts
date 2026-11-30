@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "حاسبة تكلفة الطباعة ثلاثية الأبعاد",
+    slug: "3d-printing-cost-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "محوّل 3MF إلى STL",
     slug: "3mf-to-stl-converter",
   },
