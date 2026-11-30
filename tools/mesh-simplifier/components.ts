@@ -20,8 +20,8 @@ export function componentRoots(faces: Uint32Array, vertexCount: number) {
 export function restoreMissingComponents(
   roots: Uint32Array,
   original: Uint32Array,
-  simplified: Uint32Array
-) {
+  simplified: Uint32Array<ArrayBuffer>
+): Uint32Array<ArrayBuffer> {
   const present = new Set<number>()
   for (let i = 0; i < simplified.length; i += 3) {
     present.add(roots[simplified[i]!]!)
