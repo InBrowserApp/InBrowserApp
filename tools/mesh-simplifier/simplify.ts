@@ -1,5 +1,5 @@
-import { readMeshFile } from "@workspace/model-mesh/mesh-file"
-import { isBinaryStl } from "@workspace/model-mesh/stl"
+import { parseObjForProcessing } from "@workspace/model-mesh/obj"
+import { isBinaryStl, parseStlForProcessing } from "@workspace/model-mesh/stl"
 import { exportAsciiStl, exportStl } from "@workspace/model-mesh/stl-export"
 import { Box3, BufferAttribute, BufferGeometry, Mesh, Vector3 } from "three"
 import { triangleTarget } from "./model"
@@ -7,41 +7,46 @@ import { reduceTriangles } from "./topology"
 import type { MeshFormat, MeshSource, Simplified } from "./model"
 
 export async function readSource(file: File) {
-  const format: MeshFormat = file.name.toLowerCase().endsWith(".obj")
-    ? "obj"
-    : "stl"
+  const extension = file.name.split(".").at(-1)?.toLowerCase()
+  if (extension !== "stl" && extension !== "obj")
+    throw new Error("Unexpected mesh format")
+  const format: MeshFormat = extension
   const data = format === "stl" ? await file.arrayBuffer() : undefined
-  const object = await readMeshFile(file, format, data)
-  const bounds = new Box3().setFromObject(object, true)
-  const dimensions = bounds.getSize(new Vector3())
-  const extent = Math.max(dimensions.x, dimensions.y, dimensions.z)
-  if (extent === 0) throw new Error("Empty mesh dimensions")
-  const scale = 2 ** Math.ceil(Math.log2(extent))
-  const center = bounds.getCenter(new Vector3()).toArray()
+  const { geometry } = data
+    ? parseStlForProcessing(data)
+    : parseObjForProcessing(await file.text())
+  const input = geometry.getAttribute("position")
+  const indices = geometry.index
+  const length = indices?.count ?? input.count
+  if (!length || length % 3) throw new Error("Missing mesh triangles")
+
+  const bounds = new Box3()
   const coordinates: number[] = []
-  const faces: number[] = []
+  const faces = new Uint32Array(length)
   const known = new Map<string, number>()
   const position = new Vector3()
-  object.traverse((node) => {
-    const mesh = node as Mesh
-    if (!mesh.isMesh) return
-    const input = mesh.geometry.getAttribute("position")
-    const indices = mesh.geometry.index
-    for (let i = 0; i < (indices?.count ?? input.count); i++) {
-      position
-        .fromBufferAttribute(input, indices?.getX(i) ?? i)
-        .applyMatrix4(mesh.matrixWorld)
-      const { x, y, z } = position
-      const key = `${x}/${y}/${z}`
-      let index = known.get(key)
-      if (index === undefined) {
-        index = coordinates.length / 3
-        known.set(key, index)
-        coordinates.push(x, y, z)
-      }
-      faces.push(index)
+  for (let i = 0; i < length; i++) {
+    position.fromBufferAttribute(input, indices?.getX(i) ?? i)
+    const { x, y, z } = position
+    if (!Number.isFinite(x) || !Number.isFinite(y) || !Number.isFinite(z)) {
+      throw new Error("Invalid vertex coordinate")
     }
-  })
+    const key = `${x}/${y}/${z}`
+    let index = known.get(key)
+    if (index === undefined) {
+      index = coordinates.length / 3
+      known.set(key, index)
+      coordinates.push(x, y, z)
+      bounds.expandByPoint(position)
+    }
+    faces[i] = index
+  }
+  const dimensions = bounds.getSize(new Vector3())
+  const extent = Math.max(dimensions.x, dimensions.y, dimensions.z)
+  const scale = 2 ** Math.ceil(Math.log2(extent))
+  if (!(scale > 0) || !Number.isFinite(scale))
+    throw new Error("Invalid mesh dimensions")
+  const center = bounds.min.clone().addScaledVector(dimensions, 0.5).toArray()
   const source: MeshSource = {
     format,
     size: dimensions.divideScalar(scale).toArray(),
@@ -49,7 +54,7 @@ export async function readSource(file: File) {
       coordinates,
       (value, i) => (value - center[i % 3]!) / scale
     ),
-    indices: new Uint32Array(faces),
+    indices: faces,
   }
   return {
     source,

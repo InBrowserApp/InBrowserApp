@@ -1,8 +1,10 @@
+import { restoreMissingComponents, componentRoots } from "./components"
 import type { MeshoptSimplifier } from "meshoptimizer/simplifier"
 import type { MeshSource } from "./model"
 
 function cleanTriangles(indices: Uint32Array, coordinates: number[]) {
-  const clean: number[] = []
+  const clean = new Uint32Array(indices.length)
+  let written = 0
   const seen = new Set<string>()
   for (let i = 0; i < indices.length; i += 3) {
     const a = indices[i]!
@@ -23,9 +25,11 @@ function cleanTriangles(indices: Uint32Array, coordinates: number[]) {
     const key = `${first}/${a + b + c - first - last}/${last}`
     if (seen.has(key)) continue
     seen.add(key)
-    clean.push(a, b, c)
+    clean[written++] = a
+    clean[written++] = b
+    clean[written++] = c
   }
-  return Uint32Array.from(clean)
+  return clean.subarray(0, written)
 }
 
 function irregularEdges(indices: Uint32Array, vertices: number) {
@@ -78,6 +82,7 @@ export function reduceTriangles(
   if (faces.length <= target) return faces
   const vertices = coordinates.length / 3
   const original = irregularEdges(faces, vertices)
+  const components = componentRoots(faces, vertices)
   const locks = new Uint8Array(vertices)
   const noAttributes = new Float32Array()
   // If a local collapse creates defects, protect the surrounding triangles.
@@ -96,7 +101,11 @@ export function reduceTriangles(
       0.01,
       ["LockBorder"]
     )
-    const candidate = cleanTriangles(indices, coordinates)
+    const candidate = restoreMissingComponents(
+      components,
+      faces,
+      cleanTriangles(indices, coordinates)
+    )
     const changes = changedVertices(
       original,
       irregularEdges(candidate, vertices),

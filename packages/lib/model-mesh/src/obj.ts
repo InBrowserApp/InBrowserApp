@@ -1,8 +1,15 @@
 import { findLocalFile, localFolder } from "./local-files"
-import { DoubleSide, LoadingManager, Texture } from "three"
+import {
+  BufferAttribute,
+  BufferGeometry,
+  DoubleSide,
+  LoadingManager,
+  Mesh,
+  Texture,
+} from "three"
 import { MTLLoader } from "three/addons/loaders/MTLLoader.js"
 import { OBJLoader } from "three/addons/loaders/OBJLoader.js"
-import type { Group, Material, Mesh } from "three"
+import type { Group, Material } from "three"
 import { triangulateObj } from "./triangulate-obj"
 
 const emptyTexture =
@@ -12,6 +19,37 @@ export function parseObj(source: string, meshOnly = false) {
   return new OBJLoader().parse(triangulateObj(source, meshOnly)) as Group & {
     materialLibraries: string[]
   }
+}
+
+export function parseObjForProcessing(source: string) {
+  const vertices: number[] = []
+  const indices: number[] = []
+  for (const line of triangulateObj(source, true).split("\n")) {
+    if (!/^[fv]\s/.test(line)) continue
+    const [kind, ...values] = line.trimEnd().split(/\s+/)
+    if (kind === "v") {
+      const [x, y, z] = values
+      vertices.push(Number(x), Number(y), Number(z))
+      continue
+    }
+    if (values.length !== 3) throw new Error("Invalid OBJ triangle")
+    for (const value of values) {
+      const index = Number(value.split("/", 1)[0])
+      const count = vertices.length / 3
+      const vertex = index < 0 ? count + index : index - 1
+      if (!Number.isInteger(vertex) || vertex < 0 || vertex >= count) {
+        throw new Error("Invalid OBJ vertex reference")
+      }
+      indices.push(vertex)
+    }
+  }
+  const geometry = new BufferGeometry()
+  geometry.setAttribute(
+    "position",
+    new BufferAttribute(new Float64Array(vertices), 3)
+  )
+  geometry.setIndex(new BufferAttribute(new Uint32Array(indices), 1))
+  return new Mesh(geometry)
 }
 
 export async function loadObj(model: File, companions: File[]) {

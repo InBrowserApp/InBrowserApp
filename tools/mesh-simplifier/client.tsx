@@ -1,6 +1,6 @@
 import { lazy, Suspense, useId, useState } from "react"
-import { Download, Layers } from "@workspace/ui/icons"
-import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { Layers } from "@workspace/ui/icons"
+import { DocumentDownload } from "@workspace/ui/components/tool/document-download"
 import { useMeshWorker } from "@workspace/ui/lib/use-mesh-worker"
 import { MeshFileInput } from "@workspace/ui/components/tool/mesh-file-input/input"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -36,13 +36,14 @@ function Editor({
 }) {
   const id = useId()
   const [keep, setKeep] = useState(50)
-  const [currentResult, setCurrentResult] = useState(false)
+  const [requestedKeep, setRequestedKeep] = useState<number>()
   const { result, status, run } = useMeshWorker<Simplified, number>(
     sample,
     worker,
     (file, keep) => ({ file, keep })
   )
   const working = status === "working"
+  const currentResult = keep === requestedKeep
   const output = currentResult && !status ? result?.data : undefined
   const count = source.indices.length / 3
   const after = output?.indices ? output.indices.length / 3 : undefined
@@ -71,6 +72,7 @@ function Editor({
           <Preview
             source={source}
             reduced={output?.indices ?? undefined}
+            resultId={result?.id}
             messages={m}
           />
         </Suspense>
@@ -97,10 +99,7 @@ function Editor({
               aria-describedby={`${id}-target`}
               className="h-8 w-full accent-primary"
               disabled={working}
-              onChange={(event) => {
-                setKeep(event.currentTarget.valueAsNumber)
-                setCurrentResult(false)
-              }}
+              onChange={(event) => setKeep(event.currentTarget.valueAsNumber)}
             />
             <p id={`${id}-target`} className="text-xs text-muted-foreground">
               {m.target.replace("{count}", () => number.format(target))}
@@ -141,9 +140,11 @@ function Editor({
           <Button
             type="button"
             variant={output?.indices ? "outline" : "default"}
-            disabled={working}
+            className="aria-disabled:opacity-50"
+            aria-disabled={working || undefined}
             onClick={() => {
-              setCurrentResult(true)
+              if (working) return
+              setRequestedKeep(keep)
               void run(file, keep)
             }}
           >
@@ -158,15 +159,11 @@ function Editor({
             {working ? m.working : output?.indices ? m.ready : ""}
           </p>
           {output?.indices && (
-            <Button
-              type="button"
-              onClick={() =>
-                downloadBlob(output.blob, `${stem}-simplified.${source.format}`)
-              }
-            >
-              <Download data-icon="inline-start" aria-hidden="true" />
-              {m.download.replace("{format}", format)}
-            </Button>
+            <DocumentDownload
+              file={output.blob}
+              filename={`${stem}-simplified.${source.format}`}
+              label={m.download.replace("{format}", format)}
+            />
           )}
           {currentResult &&
             (status === "failed" || output?.indices === null) && (

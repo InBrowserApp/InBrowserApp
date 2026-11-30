@@ -30,10 +30,10 @@ function openPreview(host: HTMLElement, source: MeshSource) {
     side: DoubleSide,
     flatShading: true,
   })
-  // Each geometry owns its GPU attributes so switching results may dispose it independently.
+  const positions = new BufferAttribute(source.positions, 3)
   function mesh(indices: Uint32Array) {
     const geometry = new BufferGeometry()
-    geometry.setAttribute("position", new BufferAttribute(source.positions, 3))
+    geometry.setAttribute("position", positions)
     geometry.setIndex(new BufferAttribute(indices, 1))
     return new Mesh(geometry, material)
   }
@@ -51,6 +51,8 @@ function openPreview(host: HTMLElement, source: MeshSource) {
       ...view,
       setReduced(indices: Uint32Array | undefined) {
         simplified?.removeFromParent()
+        // The original mesh still owns the shared position buffer.
+        simplified?.geometry.deleteAttribute("position")
         simplified?.geometry.dispose()
         simplified = indices ? mesh(indices) : undefined
         if (simplified) object.add(simplified)
@@ -74,18 +76,20 @@ function openPreview(host: HTMLElement, source: MeshSource) {
 export default function Preview({
   source,
   reduced,
+  resultId,
   messages: m,
 }: {
   source: MeshSource
   reduced?: Uint32Array
+  resultId?: number
   messages: typeof Messages
 }) {
   const host = useRef<HTMLDivElement>(null)
   const [view, setView] = useState<ReturnType<typeof openPreview>>()
   const [failed, setFailed] = useState(false)
-  const [originalSelection, setOriginalSelection] = useState<Uint32Array>()
+  const [originalSelection, setOriginalSelection] = useState<number>()
   const [wireframe, setWireframe] = useState(false)
-  const showReduced = reduced !== undefined && originalSelection !== reduced
+  const showReduced = reduced !== undefined && originalSelection !== resultId
 
   useEffect(() => {
     if (!host.current) return
@@ -117,7 +121,7 @@ export default function Preview({
                 size="sm"
                 variant={showReduced ? "ghost" : "outline"}
                 aria-pressed={!showReduced}
-                onClick={() => setOriginalSelection(reduced)}
+                onClick={() => setOriginalSelection(resultId)}
               >
                 {m.original}
               </Button>

@@ -2,7 +2,13 @@ import { analyzeMesh } from "@workspace/model-mesh/inspect"
 import { readMeshFile } from "@workspace/model-mesh/mesh-file"
 import { isBinaryStl } from "@workspace/model-mesh/stl"
 import { exportAsciiStl } from "@workspace/model-mesh/stl-export"
-import { Mesh, PlaneGeometry } from "three"
+import {
+  BoxGeometry,
+  Group,
+  IcosahedronGeometry,
+  Mesh,
+  PlaneGeometry,
+} from "three"
 import { OBJExporter } from "three/addons/exporters/OBJExporter.js"
 import { expect, test } from "vitest"
 import { example } from "./example"
@@ -119,4 +125,38 @@ test("locks the surrounding vertices and rejects a collapse that opens a closed 
   expect(result).toEqual(indices)
   expect(exposed[0]).toEqual(new Uint8Array(4))
   expect(exposed[1]).toEqual(new Uint8Array([1, 1, 1, 1]))
+})
+
+test("keeps a narrow distant OBJ surface through triangulation and export", async () => {
+  const plane = new Mesh(new PlaneGeometry(8, 8, 8, 8))
+  const outer = new OBJExporter()
+    .parse(plane)
+    .replace(/^v (\S+) /gm, (_, x: string) => `v ${2500000 + Number(x)} `)
+  const strip =
+    "\nv 2500005.02 -1 0\nv 2500005.09 -1 0\nv 2500005.09 1 0\nv 2500005.02 1 0\nf -4 -3 -2 -1\n"
+  const input = await readSource(new File([outer, strip], "panels.obj"))
+  const result = await simplifyMesh(input, 50)
+  if (!result.indices) throw new Error("Expected to simplify the larger panel")
+  const text = await result.blob.text()
+  expect(text).toContain("v 2500005.02 ")
+  expect(text).toContain("v 2500005.09 ")
+  expect(result.indices.length).toBeLessThan(input.source.indices.length)
+})
+
+test("keeps a separate closed part smaller than the mesh-wide error limit", async () => {
+  const model = new Group()
+  model.add(new Mesh(new IcosahedronGeometry(100, 8)))
+  model.add(new Mesh(new BoxGeometry(1, 1, 1).translate(0, 0, 120)))
+  const input = await readSource(new File([exportAsciiStl(model)], "parts.stl"))
+  const result = await simplifyMesh(input, 50)
+  if (!result.indices) throw new Error("Expected to simplify the larger part")
+  const output = new File([result.blob], "reduced.stl")
+  const after = await inspect(output, "stl")
+  expect(after).toMatchObject({
+    shells: 2,
+    boundaryEdges: 0,
+    nonManifoldEdges: 0,
+  })
+  expect(after.triangles).toBeLessThan(input.source.indices.length / 3)
+  expect(await result.blob.text()).toContain("120.5")
 })
