@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Åpne G-kodefil",
+  "changeFile": "Bytt fil",
+  "dropHint": "eller slipp en G-kodefil her",
+  "privacy": "Filen blir på enheten din.",
+  "example": "Prøv et eksempel",
+  "loading": "Gjør klar forhåndsvisningen …",
+  "readError": "Kunne ikke lese filen. Åpne en G-kode- eller BGCODE-fil fra slicerprogrammet ditt.",
+  "emptyFile": "Fant ingen ekstruderingsbaner. Velg en 3D-utskriftsfil fra slicerprogrammet ditt.",
+  "displayError": "Kunne ikke starte 3D-visningen. Prøv en nettleser med WebGL aktivert.",
+  "partial": "Noen utskriftsbaner mangler i forhåndsvisningen.",
+  "layersUnavailable": "Fant ingen utskriftslag i disse banene.",
+  "preview": "Forhåndsvisning av banene for 3D-utskrift",
+  "topView": "Sett ovenfra",
+  "orbitView": "3D-visning",
+  "fitView": "Vis hele utskriften",
+  "layer": "Utskriftslag",
+  "layerCount": "{layer} av {total}",
+  "onlyCurrent": "Bare valgt lag",
+  "travel": "Vis forflytninger"
+}

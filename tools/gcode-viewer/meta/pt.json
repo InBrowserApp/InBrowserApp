@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de G-code",
+  "description": "Veja arquivos G-code e BGCODE de impressão 3D no navegador. Confira cada camada, as trajetórias de extrusão e os deslocamentos sem extrusão em 3D ou na vista superior."
+}

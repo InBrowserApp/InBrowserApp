@@ -1,0 +1,21 @@
+{
+  "chooseFile": "G-codebestand openen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een G-codebestand hierheen",
+  "privacy": "Je bestand blijft op je apparaat.",
+  "example": "Voorbeeld proberen",
+  "loading": "Voorbeeld van de printbanen wordt voorbereid…",
+  "readError": "Het bestand kon niet worden gelezen. Open een G-code- of BGCODE-bestand uit je slicer.",
+  "emptyFile": "Er zijn geen extrusiebanen gevonden. Kies een printbestand dat door je slicer is gemaakt.",
+  "displayError": "Het 3D-voorbeeld kon niet worden gestart. Probeer een browser waarin WebGL is ingeschakeld.",
+  "partial": "Sommige printbanen ontbreken in dit voorbeeld.",
+  "layersUnavailable": "In deze printbanen zijn geen printlagen gedetecteerd.",
+  "preview": "Voorbeeld van de 3D-printbanen",
+  "topView": "Bovenaanzicht",
+  "orbitView": "3D-weergave",
+  "fitView": "Hele print tonen",
+  "layer": "Printlaag",
+  "layerCount": "{layer} van {total}",
+  "onlyCurrent": "Alleen huidige laag",
+  "travel": "Verplaatsingen zonder extrusie tonen"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore G-code",
+  "description": "Apri file G-code e BGCODE per la stampa 3D nel browser. Esamina ogni strato, i percorsi di estrusione e gli spostamenti senza estrusione in 3D o dall’alto."
+}

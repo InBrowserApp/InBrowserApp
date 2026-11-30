@@ -1,0 +1,4 @@
+{
+  "name": "G-code Viewer",
+  "description": "Preview 3D printing G-code and BGCODE files in your browser. Inspect each print layer, extrusion paths, and travel moves in 3D or from above."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "G-Code-Betrachter",
+  "description": "Öffne G-Code- und BGCODE-Dateien für den 3D-Druck im Browser. Prüfe einzelne Druckschichten, Extrusionsbahnen und Leerfahrten in 3D oder in der Draufsicht."
+}

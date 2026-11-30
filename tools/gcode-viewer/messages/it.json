@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Apri file G-code",
+  "changeFile": "Cambia file",
+  "dropHint": "oppure trascina qui un file G-code",
+  "privacy": "Il file resta sul tuo dispositivo.",
+  "example": "Prova un esempio",
+  "loading": "Preparazione dell’anteprima dei percorsi…",
+  "readError": "Impossibile leggere il file. Apri un file G-code o BGCODE esportato dallo slicer.",
+  "emptyFile": "Nessun percorso di estrusione trovato. Scegli un file di stampa 3D generato dallo slicer.",
+  "displayError": "Impossibile avviare l’anteprima 3D. Prova con un browser che abbia WebGL attivo.",
+  "partial": "Alcuni percorsi mancano in questa anteprima.",
+  "layersUnavailable": "Non è stato rilevato alcuno strato di stampa in questi percorsi.",
+  "preview": "Anteprima dei percorsi di stampa 3D",
+  "topView": "Vista dall’alto",
+  "orbitView": "Vista 3D",
+  "fitView": "Inquadra la stampa",
+  "layer": "Strato di stampa",
+  "layerCount": "{layer} di {total}",
+  "onlyCurrent": "Solo lo strato corrente",
+  "travel": "Mostra spostamenti senza estrusione"
+}

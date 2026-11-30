@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem G-code",
+  "description": "Xem trước tệp G-code và BGCODE dùng để in 3D ngay trong trình duyệt. Kiểm tra từng lớp in, đường đùn và đường di chuyển không đùn ở chế độ 3D hoặc từ trên xuống."
+}

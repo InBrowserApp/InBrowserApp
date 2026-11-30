@@ -1,0 +1,4 @@
+{
+  "name": "Penampil G-code",
+  "description": "Pratinjau file G-code dan BGCODE untuk pencetakan 3D di browser. Periksa setiap lapisan cetak, jalur ekstrusi, dan gerakan tanpa ekstrusi dalam tampilan 3D atau dari atas."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Öppna G-kodsfil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en G-kodsfil här",
+  "privacy": "Din fil stannar på den här enheten.",
+  "example": "Prova ett exempel",
+  "loading": "Förbereder förhandsvisningen…",
+  "readError": "Det gick inte att läsa filen. Öppna en G-kods- eller BGCODE-fil som du har exporterat från ditt slicerprogram.",
+  "emptyFile": "Inga extruderingsbanor hittades. Välj en 3D-utskriftsfil från ditt slicerprogram.",
+  "displayError": "Det gick inte att starta 3D-vyn. Prova en webbläsare med WebGL aktiverat.",
+  "partial": "Vissa utskriftsbanor saknas i förhandsvisningen.",
+  "layersUnavailable": "Inga utskriftslager hittades i de här banorna.",
+  "preview": "Förhandsvisning av banorna för 3D-utskrift",
+  "topView": "Vy ovanifrån",
+  "orbitView": "3D-vy",
+  "fitView": "Visa hela utskriften",
+  "layer": "Utskriftslager",
+  "layerCount": "{layer} av {total}",
+  "onlyCurrent": "Bara valt lager",
+  "travel": "Visa förflyttningar"
+}

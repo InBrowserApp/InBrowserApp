@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Open G-code file",
+  "changeFile": "Change file",
+  "dropHint": "or drop a G-code file here",
+  "privacy": "Your file stays on your device.",
+  "example": "Try an example",
+  "loading": "Preparing the toolpath preview…",
+  "readError": "Could not read this file. Open a G-code or BGCODE file exported from your slicer.",
+  "emptyFile": "No extrusion paths found. Choose a sliced 3D printing file.",
+  "displayError": "The 3D preview could not start. Try a browser with WebGL enabled.",
+  "partial": "Some toolpaths are missing from this preview.",
+  "layersUnavailable": "This toolpath has no detected print layers.",
+  "preview": "3D printing toolpath preview",
+  "topView": "Top view",
+  "orbitView": "3D view",
+  "fitView": "Fit view",
+  "layer": "Print layer",
+  "layerCount": "{layer} of {total}",
+  "onlyCurrent": "Current layer only",
+  "travel": "Show travel moves"
+}

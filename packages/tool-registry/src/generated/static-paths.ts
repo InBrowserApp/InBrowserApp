@@ -14722,6 +14722,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gcode-viewer",
+    language: "ar",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "de",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "en",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "es",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "fr",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "he",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "hi",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "id",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "it",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "ja",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "ko",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "ms",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "nl",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "no",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "pl",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "pt",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "ru",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "sv",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "th",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "tr",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "vi",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "gcode-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "geojson-validator",
     language: "ar",
   },

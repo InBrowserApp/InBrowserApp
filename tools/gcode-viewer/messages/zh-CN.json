@@ -1,0 +1,21 @@
+{
+  "chooseFile": "打开 G-code 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将 G-code 文件拖放到此处",
+  "privacy": "文件始终保留在你的设备上。",
+  "example": "试用示例",
+  "loading": "正在准备打印路径预览…",
+  "readError": "无法读取此文件。请打开从切片软件导出的 G-code 或 BGCODE 文件。",
+  "emptyFile": "未找到挤出路径。请选择切片软件生成的 3D 打印文件。",
+  "displayError": "无法启动三维预览。请尝试使用已启用 WebGL 的浏览器。",
+  "partial": "预览中缺少部分打印路径。",
+  "layersUnavailable": "在此打印路径中未检测到打印层。",
+  "preview": "3D 打印路径预览",
+  "topView": "顶视图",
+  "orbitView": "三维视图",
+  "fitView": "适合视图",
+  "layer": "打印层",
+  "layerCount": "第 {layer} 层，共 {total} 层",
+  "onlyCurrent": "仅显示当前层",
+  "travel": "显示空移"
+}

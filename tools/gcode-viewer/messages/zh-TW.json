@@ -1,0 +1,21 @@
+{
+  "chooseFile": "開啟 G-code 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將 G-code 檔案拖放到這裡",
+  "privacy": "檔案會留在你的裝置上。",
+  "example": "試用範例",
+  "loading": "正在準備列印路徑預覽…",
+  "readError": "無法讀取此檔案。請開啟從切片軟體匯出的 G-code 或 BGCODE 檔案。",
+  "emptyFile": "找不到擠出路徑。請選擇切片軟體產生的 3D 列印檔案。",
+  "displayError": "無法啟動 3D 預覽。請試用已啟用 WebGL 的瀏覽器。",
+  "partial": "此預覽缺少部分列印路徑。",
+  "layersUnavailable": "在此列印路徑中未偵測到列印層。",
+  "preview": "3D 列印路徑預覽",
+  "topView": "俯視圖",
+  "orbitView": "3D 視圖",
+  "fitView": "符合視窗",
+  "layer": "列印層",
+  "layerCount": "第 {layer} 層，共 {total} 層",
+  "onlyCurrent": "僅顯示目前層",
+  "travel": "顯示空移"
+}

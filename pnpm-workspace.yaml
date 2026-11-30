@@ -32,6 +32,9 @@ catalog:
   "@aws-sdk/s3-request-presigner": 3.1174.0
   "@huggingface/transformers": 3.8.1
   occt-import-js: 0.0.23
+  "@chestnutlabs/gcode-parser": 0.24.0
+  "@chestnutlabs/gcode-preview-react": 0.24.0
+  "@chestnutlabs/toolpath-core": 0.24.0
   three: 0.187.0
   "@types/three": 0.187.0
   world-atlas: ^2.0.2
@@ -442,6 +445,7 @@ patchedDependencies:
   hyparquet@1.33.1: patches/hyparquet@1.33.1.patch
   pst-extractor@1.12.0: patches/pst-extractor@1.12.0.patch
   dxf-viewer@1.0.51: patches/dxf-viewer@1.0.51.patch
+  "@chestnutlabs/gcode-parser@0.24.0": patches/@chestnutlabs__gcode-parser@0.24.0.patch
 
 minimumReleaseAgeExclude:
   - lint-staged@17.6.1
