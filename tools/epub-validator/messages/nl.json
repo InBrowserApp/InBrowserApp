@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Kies een EPUB-bestand",
+  "changeFile": "Controleer een andere EPUB",
+  "dropHint": "of sleep het hierheen",
+  "privacy": "Je e-boek wordt in deze browser gecontroleerd, zonder het te uploaden.",
+  "checking": "EPUB wordt gecontroleerd…",
+  "cancel": "Annuleren",
+  "failed": "De EPUB-controle kon niet worden voltooid. Probeer het bestand opnieuw te openen.",
+  "complete": "Controle voltooid",
+  "noIssues": "Geen fouten of waarschuwingen gevonden",
+  "warningsOnly": "Waarschuwingen gevonden",
+  "errorsFound": "Fouten gevonden",
+  "fatal": "Kritieke fouten",
+  "error": "Fouten",
+  "warning": "Waarschuwingen",
+  "download": "Download JSON-rapport",
+  "showMore": "Toon meer meldingen"
+}

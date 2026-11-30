@@ -17457,6 +17457,129 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "epub-validator",
+    category: "document",
+    icon: "file-check",
+    tags: ["epub", "epubcheck", "ebook", "validator", "publishing"],
+    locales: {
+      ar: {
+        name: "مدقق EPUB",
+        description:
+          "افحص ملفات EPUB 2 وEPUB 3 لاكتشاف الأخطاء والتحذيرات قبل النشر. حدّد الملفات والأسطر المعنية ونزّل التقرير. يبقى كتابك في متصفحك.",
+      },
+      de: {
+        name: "EPUB-Validator",
+        description:
+          "Prüfe EPUB 2 und EPUB 3 auf Fehler und Warnungen. Finde die betroffenen Dateien und Zeilen und lade den Bericht herunter. Dein E-Book bleibt im Browser.",
+      },
+      en: {
+        name: "EPUB Validator",
+        description:
+          "Check EPUB 2 and EPUB 3 files for publishing errors and warnings. Find the affected files and lines, and download a report. Your ebook stays in your browser.",
+      },
+      es: {
+        name: "Validador de EPUB",
+        description:
+          "Valida EPUB 2 y EPUB 3 antes de publicar. Localiza errores y advertencias por archivo y línea, y descarga el informe. Tu libro se queda en el navegador.",
+      },
+      fr: {
+        name: "Validateur EPUB",
+        description:
+          "Validez vos fichiers EPUB 2 et EPUB 3 dans votre navigateur. Repérez les erreurs et les avertissements par fichier et par ligne, puis téléchargez le rapport.",
+      },
+      he: {
+        name: "בודק תקינות EPUB",
+        description:
+          "בדקו קובצי EPUB 2 ו־EPUB 3 לפני פרסום. אתרו שגיאות ואזהרות לפי קובץ ושורה והורידו דוח. הספר הדיגיטלי נשאר בדפדפן שלכם.",
+      },
+      hi: {
+        name: "EPUB वैलिडेटर",
+        description:
+          "प्रकाशन से पहले EPUB 2 और EPUB 3 फ़ाइलों में त्रुटियाँ और चेतावनियाँ देखें। संबंधित फ़ाइल और पंक्ति ढूँढें और रिपोर्ट डाउनलोड करें। ई-बुक आपके ब्राउज़र में ही रहती है।",
+      },
+      id: {
+        name: "Validator EPUB",
+        description:
+          "Periksa berkas EPUB 2 dan EPUB 3 sebelum diterbitkan. Temukan kesalahan dan peringatan beserta berkas dan barisnya, lalu unduh laporan. Buku tetap di browser Anda.",
+      },
+      it: {
+        name: "Validatore EPUB",
+        description:
+          "Controlla EPUB 2 ed EPUB 3 prima di pubblicare. Trova errori e avvisi con file e numeri di riga, poi scarica il rapporto. L’ebook rimane nel browser.",
+      },
+      ja: {
+        name: "EPUB 検証ツール",
+        description:
+          "EPUB 2 と EPUB 3 の出版に関するエラーや警告を確認し、該当するファイルと行を特定してレポートをダウンロードできます。電子書籍はブラウザー内に保持されます。",
+      },
+      ko: {
+        name: "EPUB 검증 도구",
+        description:
+          "EPUB 2 및 EPUB 3 파일의 출판 관련 오류와 경고를 확인하고 해당 파일과 줄을 찾아 보고서를 다운로드하세요. 전자책은 브라우저에 그대로 남습니다.",
+      },
+      ms: {
+        name: "Pengesah EPUB",
+        description:
+          "Semak fail EPUB 2 dan EPUB 3 sebelum penerbitan. Kenal pasti ralat dan amaran mengikut fail dan baris, kemudian muat turun laporan. E-buku kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "EPUB-validator",
+        description:
+          "Controleer EPUB 2- en EPUB 3-bestanden op fouten en waarschuwingen vóór publicatie. Vind de betrokken bestanden en regels en download een rapport. Je e-boek blijft in je browser.",
+      },
+      no: {
+        name: "EPUB-validator",
+        description:
+          "Kontroller EPUB 2- og EPUB 3-filer før publisering. Se feil og advarsler med fil- og linjeangivelser, og last ned en rapport. E-boken blir i nettleseren.",
+      },
+      pl: {
+        name: "Walidator EPUB",
+        description:
+          "Sprawdź pliki EPUB 2 i EPUB 3 przed publikacją. Zobacz błędy i ostrzeżenia ze wskazaniem plików i wierszy oraz pobierz raport. E-book pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Validador de EPUB",
+        description:
+          "Verifique EPUB 2 e EPUB 3 antes de publicar. Localize erros e avisos por arquivo e linha e baixe o relatório. Seu livro fica no navegador.",
+      },
+      ru: {
+        name: "Проверка EPUB",
+        description:
+          "Проверьте файлы EPUB 2 и EPUB 3 перед публикацией. Найдите ошибки и предупреждения с указанием файлов и строк и скачайте отчёт. Книга остаётся в браузере.",
+      },
+      sv: {
+        name: "EPUB-validerare",
+        description:
+          "Kontrollera EPUB 2- och EPUB 3-filer före publicering. Hitta fel och varningar med fil- och radangivelser och ladda ner en rapport. E-boken stannar i webbläsaren.",
+      },
+      th: {
+        name: "ตัวตรวจสอบ EPUB",
+        description:
+          "ตรวจสอบข้อผิดพลาดและคำเตือนในไฟล์ EPUB 2 และ EPUB 3 ก่อนเผยแพร่ ดูชื่อไฟล์และบรรทัดที่มีปัญหา แล้วดาวน์โหลดรายงานได้โดยไม่ต้องอัปโหลดหนังสือ",
+      },
+      tr: {
+        name: "EPUB Doğrulayıcı",
+        description:
+          "EPUB 2 ve EPUB 3 dosyalarını yayımlamadan önce hataları ve uyarıları denetleyin. İlgili dosya ve satırları bulun, raporu indirin. E-kitabınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình kiểm tra EPUB",
+        description:
+          "Kiểm tra tệp EPUB 2 và EPUB 3 trước khi xuất bản. Xem lỗi và cảnh báo kèm tệp và dòng liên quan, rồi tải báo cáo xuống. Sách chỉ được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "EPUB 格式检查",
+        description:
+          "检查 EPUB 2 和 EPUB 3 文件中的出版错误和警告，定位相关文件和行号，并下载报告。电子书始终留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "EPUB 格式檢查",
+        description:
+          "檢查 EPUB 2 和 EPUB 3 檔案中的出版錯誤與警告，找出相關檔案和行號，並下載報告。電子書會留在瀏覽器中。",
+      },
+    },
+  },
+  {
     slug: "eu-vat-number-validator",
     category: "text",
     icon: "file-text",
@@ -78858,6 +78981,129 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "EPUB 轉 Word（DOCX）",
         description:
           "在瀏覽器中將 EPUB 轉成可編輯的 Word DOCX 文件。保留章節文字、標題、清單、表格、連結與支援的插圖。",
+      },
+    },
+  },
+  "epub-validator": {
+    slug: "epub-validator",
+    category: "document",
+    icon: "file-check",
+    tags: ["epub", "epubcheck", "ebook", "validator", "publishing"],
+    locales: {
+      ar: {
+        name: "مدقق EPUB",
+        description:
+          "افحص ملفات EPUB 2 وEPUB 3 لاكتشاف الأخطاء والتحذيرات قبل النشر. حدّد الملفات والأسطر المعنية ونزّل التقرير. يبقى كتابك في متصفحك.",
+      },
+      de: {
+        name: "EPUB-Validator",
+        description:
+          "Prüfe EPUB 2 und EPUB 3 auf Fehler und Warnungen. Finde die betroffenen Dateien und Zeilen und lade den Bericht herunter. Dein E-Book bleibt im Browser.",
+      },
+      en: {
+        name: "EPUB Validator",
+        description:
+          "Check EPUB 2 and EPUB 3 files for publishing errors and warnings. Find the affected files and lines, and download a report. Your ebook stays in your browser.",
+      },
+      es: {
+        name: "Validador de EPUB",
+        description:
+          "Valida EPUB 2 y EPUB 3 antes de publicar. Localiza errores y advertencias por archivo y línea, y descarga el informe. Tu libro se queda en el navegador.",
+      },
+      fr: {
+        name: "Validateur EPUB",
+        description:
+          "Validez vos fichiers EPUB 2 et EPUB 3 dans votre navigateur. Repérez les erreurs et les avertissements par fichier et par ligne, puis téléchargez le rapport.",
+      },
+      he: {
+        name: "בודק תקינות EPUB",
+        description:
+          "בדקו קובצי EPUB 2 ו־EPUB 3 לפני פרסום. אתרו שגיאות ואזהרות לפי קובץ ושורה והורידו דוח. הספר הדיגיטלי נשאר בדפדפן שלכם.",
+      },
+      hi: {
+        name: "EPUB वैलिडेटर",
+        description:
+          "प्रकाशन से पहले EPUB 2 और EPUB 3 फ़ाइलों में त्रुटियाँ और चेतावनियाँ देखें। संबंधित फ़ाइल और पंक्ति ढूँढें और रिपोर्ट डाउनलोड करें। ई-बुक आपके ब्राउज़र में ही रहती है।",
+      },
+      id: {
+        name: "Validator EPUB",
+        description:
+          "Periksa berkas EPUB 2 dan EPUB 3 sebelum diterbitkan. Temukan kesalahan dan peringatan beserta berkas dan barisnya, lalu unduh laporan. Buku tetap di browser Anda.",
+      },
+      it: {
+        name: "Validatore EPUB",
+        description:
+          "Controlla EPUB 2 ed EPUB 3 prima di pubblicare. Trova errori e avvisi con file e numeri di riga, poi scarica il rapporto. L’ebook rimane nel browser.",
+      },
+      ja: {
+        name: "EPUB 検証ツール",
+        description:
+          "EPUB 2 と EPUB 3 の出版に関するエラーや警告を確認し、該当するファイルと行を特定してレポートをダウンロードできます。電子書籍はブラウザー内に保持されます。",
+      },
+      ko: {
+        name: "EPUB 검증 도구",
+        description:
+          "EPUB 2 및 EPUB 3 파일의 출판 관련 오류와 경고를 확인하고 해당 파일과 줄을 찾아 보고서를 다운로드하세요. 전자책은 브라우저에 그대로 남습니다.",
+      },
+      ms: {
+        name: "Pengesah EPUB",
+        description:
+          "Semak fail EPUB 2 dan EPUB 3 sebelum penerbitan. Kenal pasti ralat dan amaran mengikut fail dan baris, kemudian muat turun laporan. E-buku kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "EPUB-validator",
+        description:
+          "Controleer EPUB 2- en EPUB 3-bestanden op fouten en waarschuwingen vóór publicatie. Vind de betrokken bestanden en regels en download een rapport. Je e-boek blijft in je browser.",
+      },
+      no: {
+        name: "EPUB-validator",
+        description:
+          "Kontroller EPUB 2- og EPUB 3-filer før publisering. Se feil og advarsler med fil- og linjeangivelser, og last ned en rapport. E-boken blir i nettleseren.",
+      },
+      pl: {
+        name: "Walidator EPUB",
+        description:
+          "Sprawdź pliki EPUB 2 i EPUB 3 przed publikacją. Zobacz błędy i ostrzeżenia ze wskazaniem plików i wierszy oraz pobierz raport. E-book pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Validador de EPUB",
+        description:
+          "Verifique EPUB 2 e EPUB 3 antes de publicar. Localize erros e avisos por arquivo e linha e baixe o relatório. Seu livro fica no navegador.",
+      },
+      ru: {
+        name: "Проверка EPUB",
+        description:
+          "Проверьте файлы EPUB 2 и EPUB 3 перед публикацией. Найдите ошибки и предупреждения с указанием файлов и строк и скачайте отчёт. Книга остаётся в браузере.",
+      },
+      sv: {
+        name: "EPUB-validerare",
+        description:
+          "Kontrollera EPUB 2- och EPUB 3-filer före publicering. Hitta fel och varningar med fil- och radangivelser och ladda ner en rapport. E-boken stannar i webbläsaren.",
+      },
+      th: {
+        name: "ตัวตรวจสอบ EPUB",
+        description:
+          "ตรวจสอบข้อผิดพลาดและคำเตือนในไฟล์ EPUB 2 และ EPUB 3 ก่อนเผยแพร่ ดูชื่อไฟล์และบรรทัดที่มีปัญหา แล้วดาวน์โหลดรายงานได้โดยไม่ต้องอัปโหลดหนังสือ",
+      },
+      tr: {
+        name: "EPUB Doğrulayıcı",
+        description:
+          "EPUB 2 ve EPUB 3 dosyalarını yayımlamadan önce hataları ve uyarıları denetleyin. İlgili dosya ve satırları bulun, raporu indirin. E-kitabınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình kiểm tra EPUB",
+        description:
+          "Kiểm tra tệp EPUB 2 và EPUB 3 trước khi xuất bản. Xem lỗi và cảnh báo kèm tệp và dòng liên quan, rồi tải báo cáo xuống. Sách chỉ được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "EPUB 格式检查",
+        description:
+          "检查 EPUB 2 和 EPUB 3 文件中的出版错误和警告，定位相关文件和行号，并下载报告。电子书始终留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "EPUB 格式檢查",
+        description:
+          "檢查 EPUB 2 和 EPUB 3 檔案中的出版錯誤與警告，找出相關檔案和行號，並下載報告。電子書會留在瀏覽器中。",
       },
     },
   },

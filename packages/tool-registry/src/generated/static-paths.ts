@@ -12514,6 +12514,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "epub-validator",
+    language: "ar",
+  },
+  {
+    slug: "epub-validator",
+    language: "de",
+  },
+  {
+    slug: "epub-validator",
+    language: "en",
+  },
+  {
+    slug: "epub-validator",
+    language: "es",
+  },
+  {
+    slug: "epub-validator",
+    language: "fr",
+  },
+  {
+    slug: "epub-validator",
+    language: "he",
+  },
+  {
+    slug: "epub-validator",
+    language: "hi",
+  },
+  {
+    slug: "epub-validator",
+    language: "id",
+  },
+  {
+    slug: "epub-validator",
+    language: "it",
+  },
+  {
+    slug: "epub-validator",
+    language: "ja",
+  },
+  {
+    slug: "epub-validator",
+    language: "ko",
+  },
+  {
+    slug: "epub-validator",
+    language: "ms",
+  },
+  {
+    slug: "epub-validator",
+    language: "nl",
+  },
+  {
+    slug: "epub-validator",
+    language: "no",
+  },
+  {
+    slug: "epub-validator",
+    language: "pl",
+  },
+  {
+    slug: "epub-validator",
+    language: "pt",
+  },
+  {
+    slug: "epub-validator",
+    language: "ru",
+  },
+  {
+    slug: "epub-validator",
+    language: "sv",
+  },
+  {
+    slug: "epub-validator",
+    language: "th",
+  },
+  {
+    slug: "epub-validator",
+    language: "tr",
+  },
+  {
+    slug: "epub-validator",
+    language: "vi",
+  },
+  {
+    slug: "epub-validator",
+    language: "zh-CN",
+  },
+  {
+    slug: "epub-validator",
+    language: "zh-TW",
+  },
+  {
     slug: "eu-vat-number-validator",
     language: "ar",
   },

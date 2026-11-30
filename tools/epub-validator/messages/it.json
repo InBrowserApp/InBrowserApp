@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Scegli un file EPUB",
+  "changeFile": "Controlla un altro EPUB",
+  "dropHint": "oppure trascinalo qui",
+  "privacy": "Il controllo dell’ebook avviene nel browser, senza caricare il file.",
+  "checking": "Controllo dell’EPUB in corso…",
+  "cancel": "Annulla",
+  "failed": "Impossibile completare il controllo dell’EPUB. Prova ad aprire di nuovo il file.",
+  "complete": "Convalida completata",
+  "noIssues": "Nessun errore o avviso rilevato",
+  "warningsOnly": "Avvisi rilevati",
+  "errorsFound": "Errori rilevati",
+  "fatal": "Errori fatali",
+  "error": "Errori",
+  "warning": "Avvisi",
+  "download": "Scarica il rapporto JSON",
+  "showMore": "Mostra altri messaggi"
+}

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "EPUB ファイルを選択",
+  "changeFile": "別の EPUB を検証",
+  "dropHint": "またはここにドロップ",
+  "privacy": "電子書籍をアップロードせず、このブラウザーで検証します。",
+  "checking": "EPUB を検証中…",
+  "cancel": "キャンセル",
+  "failed": "EPUB の検証を完了できませんでした。ファイルをもう一度開いてください。",
+  "complete": "検証完了",
+  "noIssues": "エラーや警告はありません",
+  "warningsOnly": "警告が見つかりました",
+  "errorsFound": "エラーが見つかりました",
+  "fatal": "致命的なエラー",
+  "error": "エラー",
+  "warning": "警告",
+  "download": "JSON レポートをダウンロード",
+  "showMore": "検出結果をさらに表示"
+}

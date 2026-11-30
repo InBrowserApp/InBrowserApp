@@ -263,6 +263,9 @@ catalogs:
     '@libwebp-wasm/img2webp':
       specifier: ^1.0.0
       version: 1.0.0
+    '@likecoin/epubcheck-ts':
+      specifier: 0.7.1
+      version: 0.7.1
     '@matbee/libreoffice-converter':
       specifier: 2.7.2
       version: 2.7.2
@@ -2724,6 +2727,9 @@ importers:
       '@tool/epub-to-word-converter':
         specifier: workspace:*
         version: link:../../tools/epub-to-word-converter
+      '@tool/epub-validator':
+        specifier: workspace:*
+        version: link:../../tools/epub-validator
       '@tool/eu-vat-number-validator':
         specifier: workspace:*
         version: link:../../tools/eu-vat-number-validator
@@ -7613,6 +7619,34 @@ importers:
       react-dom:
         specifier: 'catalog:'
         version: 19.3.1(react@19.3.1)
+
+  tools/epub-validator:
+    dependencies:
+      '@likecoin/epubcheck-ts':
+        specifier: 'catalog:'
+        version: 0.7.1
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@testing-library/react':
+        specifier: 'catalog:'
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
   tools/eu-vat-number-validator:
     dependencies:
@@ -18856,6 +18890,11 @@ packages:
     resolution: {integrity: sha512-rJft3WktWVj8bqEsdYrzHkyp0R+JbwJECLCsCm5gzex8PJhGwTtArQS+DbRnPjo0w4lB0I9mN0UQIz79xXsEcg==}
     engines: {node: '>=20.17.0', pnpm: '>=10.4.1'}
 
+  '@likecoin/epubcheck-ts@0.7.1':
+    resolution: {integrity: sha512-+G6O5i4xN4AU9CCKDOF1KPMZYVwfXYhMxTlAYcQ+C9KKGALzSxj/ezYRSPpNo9L4ZYyIEgFFD5nEqK0YyRi94g==}
+    engines: {node: '>=18'}
+    hasBin: true
+
   '@matbee/libreoffice-converter@2.7.2':
     resolution: {integrity: sha512-62S8uLiFvwbXiCu3IfkO1cDjTyZWUy5nlMsTrmj3l+G5zf5fQcgpvzfRDR9wId+bduarrv11ZDb8Olz5zj4zJA==}
     engines: {node: '>=18.0.0'}
@@ -23990,6 +24029,10 @@ packages:
   lerc@3.0.0:
     resolution: {integrity: sha512-Rm4J/WaHhRa93nCN2mwWDZFoRVF18G1f47C+kvQWyHGEZxFpTUi73p7lMVSAndyxGt6lJ2/CFbOcf9ra5p8aww==}
 
+  libxml2-wasm@0.6.0:
+    resolution: {integrity: sha512-CQ6bJT10o49FkL6O/zLYNf4DAm2eE6LH+ELMLf1z9842CXjgWejfOc5Fu/Yn/d6EnqTPrJbuB4i3D0MaYJ92Og==}
+    engines: {node: '>=18'}
+
   lie@3.3.0:
     resolution: {integrity: sha512-UaiMJzeWRlEujzAuw5LokY1L5ecNQYZKfmyZ9L7wDHb/p5etKaxXhohBcrw0EYby+G/NA52vRSN4N39dxHAIwQ==}
 
@@ -28153,6 +28196,12 @@ snapshots:
   '@libwebp-wasm/gif2webp@1.0.8': {}
 
   '@libwebp-wasm/img2webp@1.0.0': {}
+
+  '@likecoin/epubcheck-ts@0.7.1':
+    dependencies:
+      css-tree: 3.2.1
+      fflate: 0.8.3
+      libxml2-wasm: 0.6.0
 
   '@matbee/libreoffice-converter@2.7.2(patch_hash=952404a2b37db15a156290b4fe621c0fbc76f77277d91ab2d9f09a2145385dde)(jszip@3.10.2)(sharp@0.35.5(@types/node@26.6.6))':
     dependencies:
@@ -33182,6 +33231,8 @@ snapshots:
   leaflet@1.9.4: {}
 
   lerc@3.0.0: {}
+
+  libxml2-wasm@0.6.0: {}
 
   lie@3.3.0:
     dependencies:

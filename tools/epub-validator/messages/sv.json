@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Välj EPUB-fil",
+  "changeFile": "Kontrollera en annan EPUB",
+  "dropHint": "eller dra och släpp filen här",
+  "privacy": "E-boken kontrolleras i webbläsaren utan att laddas upp.",
+  "checking": "Kontrollerar EPUB…",
+  "cancel": "Avbryt",
+  "failed": "Det gick inte att slutföra EPUB-kontrollen. Försök öppna filen igen.",
+  "complete": "Kontrollen är klar",
+  "noIssues": "Inga fel eller varningar hittades",
+  "warningsOnly": "Varningar hittades",
+  "errorsFound": "Fel hittades",
+  "fatal": "Kritiska fel",
+  "error": "Fel",
+  "warning": "Varningar",
+  "download": "Ladda ner JSON-rapport",
+  "showMore": "Visa fler meddelanden"
+}

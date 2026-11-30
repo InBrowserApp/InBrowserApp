@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Chọn tệp EPUB",
+  "changeFile": "Kiểm tra EPUB khác",
+  "dropHint": "hoặc kéo thả vào đây",
+  "privacy": "Sách được kiểm tra ngay trong trình duyệt mà không cần tải lên.",
+  "checking": "Đang kiểm tra EPUB…",
+  "cancel": "Hủy",
+  "failed": "Không thể hoàn tất kiểm tra EPUB. Hãy thử mở lại tệp.",
+  "complete": "Đã kiểm tra xong",
+  "noIssues": "Không phát hiện lỗi hoặc cảnh báo",
+  "warningsOnly": "Phát hiện cảnh báo",
+  "errorsFound": "Phát hiện lỗi",
+  "fatal": "Lỗi nghiêm trọng",
+  "error": "Lỗi",
+  "warning": "Cảnh báo",
+  "download": "Tải xuống báo cáo JSON",
+  "showMore": "Xem thêm kết quả"
+}

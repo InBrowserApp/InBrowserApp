@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "epub-to-word-converter",
   },
   {
+    category: "document",
+    name: "Validador de EPUB",
+    slug: "epub-validator",
+  },
+  {
     category: "text",
     name: "Validador de Número de IVA da UE",
     slug: "eu-vat-number-validator",

@@ -1,0 +1,4 @@
+{
+  "name": "EPUB-Validator",
+  "description": "Prüfe EPUB 2 und EPUB 3 auf Fehler und Warnungen. Finde die betroffenen Dateien und Zeilen und lade den Bericht herunter. Dein E-Book bleibt im Browser."
+}
