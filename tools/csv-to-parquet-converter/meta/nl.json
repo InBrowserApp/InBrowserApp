@@ -1,0 +1,4 @@
+{
+  "name": "CSV-naar-Parquet-converter",
+  "description": "Converteer CSV naar Apache Parquet in je browser. Controleer en wijzig kolomtypen, behoud voorloopnullen in identificatiecodes en download een gecomprimeerd Parquet-bestand."
+}

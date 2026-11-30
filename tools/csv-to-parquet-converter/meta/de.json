@@ -1,0 +1,4 @@
+{
+  "name": "CSV-zu-Parquet-Konverter",
+  "description": "CSV im Browser in Apache Parquet umwandeln. Spaltentypen prüfen und ändern, führende Nullen in IDs erhalten und eine komprimierte Parquet-Datei herunterladen."
+}

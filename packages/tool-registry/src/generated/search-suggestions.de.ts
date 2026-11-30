@@ -503,6 +503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "developer",
+    name: "CSV-zu-Parquet-Konverter",
+    slug: "csv-to-parquet-converter",
+  },
+  {
     category: "spreadsheet",
     name: "CSV/TSV-zu-XLSX-Konverter",
     slug: "csv-to-xlsx-converter",

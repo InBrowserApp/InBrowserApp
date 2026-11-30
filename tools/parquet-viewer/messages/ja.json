@@ -7,6 +7,7 @@
   "focus": "集中表示",
   "exitFocus": "集中表示を終了",
   "releaseFile": "ドロップしてファイルを開く",
+  "csvConverter": "CSV を Parquet に変換",
   "drop": "Parquet ファイルをここにドロップ",
   "hint": "フィールドの型の確認、行の閲覧、CSV・JSON へのエクスポートができます。",
   "sample": "サンプルを試す",

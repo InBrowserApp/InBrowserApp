@@ -7,6 +7,7 @@
   "focus": "Fokusvy",
   "exitFocus": "Avsluta fokusvy",
   "releaseFile": "Släpp för att öppna filen",
+  "csvConverter": "Konvertera CSV till Parquet",
   "drop": "Släpp en Parquet-fil här",
   "hint": "Granska fälttyper, bläddra bland rader och exportera CSV eller JSON.",
   "sample": "Prova exempelfil",

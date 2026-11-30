@@ -7,6 +7,7 @@
   "focus": "Odaklanmış görünüm",
   "exitFocus": "Odaklanmış görünümden çık",
   "releaseFile": "Bu dosyayı açmak için bırakın",
+  "csvConverter": "CSV dosyasını Parquet’e dönüştür",
   "drop": "Parquet dosyasını buraya bırakın",
   "hint": "Alan türlerini inceleyin, satırlara göz atın ve CSV veya JSON olarak dışa aktarın.",
   "sample": "Örnek dosyayı dene",

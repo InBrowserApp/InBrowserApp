@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react"
 import { DocumentDownload } from "@workspace/ui/components/tool/document-download"
 import { Button } from "@workspace/ui/components/ui/button"
+import { ChevronDown, Download } from "@workspace/ui/icons"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { createReader } from "../reader"
 import type { Format, Info, Messages, Output } from "../types"
@@ -68,8 +69,15 @@ export function DataExport({
     }
   }
   return (
-    <details className="max-h-64 shrink-0 overflow-auto border-t p-3 text-sm">
-      <summary className="cursor-pointer font-medium">{m.exportTitle}</summary>
+    <details className="group/export max-h-64 shrink-0 overflow-auto border-t px-3 py-2 text-sm">
+      <summary className="flex min-h-9 cursor-pointer list-none items-center gap-2 rounded-md bg-muted/50 px-2.5 py-1.5 font-medium hover:bg-muted [&::-webkit-details-marker]:hidden">
+        <Download aria-hidden="true" className="size-4" />
+        {m.exportTitle}
+        <ChevronDown
+          aria-hidden="true"
+          className="ms-auto size-4 group-open/export:rotate-180"
+        />
+      </summary>
       <div className="mt-3 flex flex-wrap items-end gap-3">
         <label htmlFor={`${id}-format`} className="flex flex-col gap-1 text-xs">
           {m.format}

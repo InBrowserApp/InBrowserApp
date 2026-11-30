@@ -9202,6 +9202,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-to-parquet-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-parquet-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-xlsx-converter",
     language: "ar",
   },

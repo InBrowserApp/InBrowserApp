@@ -7,6 +7,7 @@
   "focus": "Modo de foco",
   "exitFocus": "Sair do modo de foco",
   "releaseFile": "Solte para abrir este arquivo",
+  "csvConverter": "Converter CSV para Parquet",
   "drop": "Solte um arquivo Parquet aqui",
   "hint": "Inspecione tipos de campos, navegue pelas linhas e exporte CSV ou JSON.",
   "sample": "Experimentar arquivo de exemplo",

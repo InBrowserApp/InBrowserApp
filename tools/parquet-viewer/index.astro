@@ -4,6 +4,8 @@ import type { ToolMeta } from "@workspace/tool-sdk"
 import type { AstroComponentFactory } from "astro/runtime/server/index.js"
 import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
 import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { buttonVariants } from "@workspace/ui/components/ui/button"
+import { FileText } from "@workspace/ui/icons"
 import Client from "./client"
 import type { Messages } from "./types"
 
@@ -12,8 +14,12 @@ const { lang } = Astro.props
 const meta = resolveLocale<ToolMeta>(import.meta.glob("./meta/*.json", { eager: true, import: "default" }), lang)!
 const messages = resolveLocale<Messages>(import.meta.glob("./messages/*.json", { eager: true, import: "default" }), lang)!
 const Intro = resolveLocale<AstroComponentFactory>(import.meta.glob("./sections/intro/*.md", { eager: true, import: "default" }), lang)!
+const converter = `${lang === "en" ? "" : `/${lang}`}/tools/csv-to-parquet-converter/`
 ---
 <ToolPageShell title={meta.name} description={meta.description}>
+  <a slot="action" href={converter} class={buttonVariants({ variant: "outline" })}>
+    <FileText data-icon="inline-start" aria-hidden="true" />{messages.csvConverter}
+  </a>
   <Client client:load messages={messages} lang={lang} />
   <ToolArticle><Intro /></ToolArticle>
 </ToolPageShell>

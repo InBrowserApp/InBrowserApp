@@ -1,0 +1,4 @@
+{
+  "name": "Penukar CSV ke Parquet",
+  "description": "Tukar CSV kepada Apache Parquet dalam pelayar anda. Semak dan ubah jenis lajur, kekalkan sifar di hadapan pada ID dan muat turun fail Parquet termampat."
+}

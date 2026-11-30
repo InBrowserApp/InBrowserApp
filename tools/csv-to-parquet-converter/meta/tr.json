@@ -1,0 +1,4 @@
+{
+  "name": "CSV’den Parquet’e Dönüştürücü",
+  "description": "Tarayıcınızda CSV dosyalarını Apache Parquet biçimine dönüştürün. Sütun türlerini inceleyip düzenleyin, tanımlayıcıların başındaki sıfırları koruyun ve sıkıştırılmış Parquet dosyasını indirin."
+}

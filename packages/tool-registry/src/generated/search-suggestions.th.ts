@@ -503,6 +503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "developer",
+    name: "โปรแกรมแปลง CSV เป็น Parquet",
+    slug: "csv-to-parquet-converter",
+  },
+  {
     category: "spreadsheet",
     name: "โปรแกรมแปลง CSV / TSV เป็น XLSX",
     slug: "csv-to-xlsx-converter",

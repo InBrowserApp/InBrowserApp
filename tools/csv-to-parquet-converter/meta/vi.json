@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi CSV sang Parquet",
+  "description": "Chuyển đổi CSV sang Apache Parquet ngay trong trình duyệt. Kiểm tra và chỉnh kiểu dữ liệu của từng cột, giữ các số 0 ở đầu mã định danh và tải tệp Parquet đã nén xuống."
+}

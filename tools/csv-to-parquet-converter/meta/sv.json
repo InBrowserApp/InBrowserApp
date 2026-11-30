@@ -1,0 +1,4 @@
+{
+  "name": "Konverterare från CSV till Parquet",
+  "description": "Konvertera CSV till Apache Parquet i webbläsaren. Granska och ändra kolumntyper, bevara inledande nollor i identifierare och ladda ned en komprimerad Parquet-fil."
+}

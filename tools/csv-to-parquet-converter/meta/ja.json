@@ -1,0 +1,4 @@
+{
+  "name": "CSV から Parquet への変換ツール",
+  "description": "ブラウザーで CSV を Apache Parquet に変換できます。列のデータ型を確認・変更し、ID の先頭のゼロを保持したまま、圧縮した Parquet ファイルをダウンロードできます。"
+}

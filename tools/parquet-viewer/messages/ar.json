@@ -7,6 +7,7 @@
   "focus": "عرض التركيز",
   "exitFocus": "الخروج من عرض التركيز",
   "releaseFile": "أفلت لفتح هذا الملف",
+  "csvConverter": "تحويل CSV إلى Parquet",
   "drop": "أفلت ملف Parquet هنا",
   "hint": "افحص أنواع الحقول، وتصفح الصفوف، وصدّر بصيغة CSV أو JSON.",
   "sample": "تجربة ملف نموذجي",
