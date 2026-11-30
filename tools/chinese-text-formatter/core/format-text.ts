@@ -81,8 +81,10 @@ export function formatText(source: string, options = defaultOptions) {
       return match
     }
 
-    while (ranges[rangeIndex] && ranges[rangeIndex].end <= offset) rangeIndex++
-    const range = ranges[rangeIndex]
+    let range = ranges[rangeIndex]
+    while (range && range.end <= offset) {
+      range = ranges[++rangeIndex]
+    }
     if (range && range.start < offset + match.length) return match
 
     return mixed ? match + " " : ""
