@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react"
+import { DocumentIconButton } from "@workspace/ui/components/tool/document-icon-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Scan, ZoomIn, ZoomOut } from "@workspace/ui/icons"
 import { createComparisonViewport } from "./viewport"
@@ -33,6 +34,7 @@ export default function Preview({
       return () => viewport.dispose()
     } catch {
       setFailed(true)
+      return undefined
     }
   }, [])
   useEffect(() => view?.setModels(sides), [view, sides])
@@ -67,30 +69,26 @@ export default function Preview({
             >
               <Scan aria-hidden="true" /> {m.fit}
             </Button>
-            <Button
+            <DocumentIconButton
               className="min-h-11 min-w-11 sm:min-h-0 sm:min-w-0"
               type="button"
               variant="outline"
-              size="icon"
-              aria-label={m.zoomIn}
-              title={m.zoomIn}
+              label={m.zoomIn}
               disabled={!view}
               onClick={() => view?.zoom(0.8)}
             >
               <ZoomIn aria-hidden="true" />
-            </Button>
-            <Button
+            </DocumentIconButton>
+            <DocumentIconButton
               className="min-h-11 min-w-11 sm:min-h-0 sm:min-w-0"
               type="button"
               variant="outline"
-              size="icon"
-              aria-label={m.zoomOut}
-              title={m.zoomOut}
+              label={m.zoomOut}
               disabled={!view}
               onClick={() => view?.zoom(1.25)}
             >
               <ZoomOut aria-hidden="true" />
-            </Button>
+            </DocumentIconButton>
           </div>
           <div className="grid grid-cols-2 divide-x divide-border border-b text-center text-sm font-medium">
             <div className="min-w-0 px-2 py-2 wrap-anywhere">{m.original}</div>

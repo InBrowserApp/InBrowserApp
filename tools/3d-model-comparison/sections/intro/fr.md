@@ -8,6 +8,6 @@ Faites glisser l’une des vues pour faire pivoter les deux modèles ensemble. U
 
 ## Lire les dimensions et les statistiques des maillages
 
-Les mesures indiquent les dimensions hors tout en millimètres selon les axes X, Y et Z de la visionneuse. L’axe Y pointe vers le haut. Les formats GLB et 3MF contiennent des informations d’échelle. Pour un STL ou un OBJ, choisissez l’unité d’exportation dans **Unités d’origine**. Les millimètres sont utilisés par défaut.
+Les mesures indiquent les dimensions hors tout en millimètres selon les axes X, Y et Z de la visionneuse. L’axe Y pointe vers le haut. Les formats GLB et 3MF contiennent des informations d’échelle. Pour un STL ou un OBJ, choisissez l’unité d’exportation dans **Unités d’origine**. Dans **Axe vertical d’origine**, choisissez l’axe qui pointait vers le haut lors de l’exportation. Les millimètres sont utilisés par défaut.
 
 Le **Nombre de triangles** indique la finesse de chaque maillage. La **Taille du fichier** tient compte de toutes les données enregistrées, y compris les éventuelles textures. Pour mesurer le volume ou vérifier la présence de trous et l’orientation des faces, ouvrez le [Vérificateur de volume et de topologie de maillage](../mesh-inspector/).

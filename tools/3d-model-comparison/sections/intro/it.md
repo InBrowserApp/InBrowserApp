@@ -8,6 +8,6 @@ Trascina in una delle due viste per ruotare entrambi i modelli. Usa la rotellina
 
 ## Leggere dimensioni e statistiche delle mesh
 
-Le dimensioni indicano l’ingombro totale in millimetri lungo gli assi X, Y e Z del visualizzatore, con Y rivolto verso l’alto. GLB e 3MF includono informazioni sulla scala nel file. Per STL o OBJ, scegli l’unità usata nell’esportazione in **Unità di origine**. L’unità predefinita è il millimetro.
+Le dimensioni indicano l’ingombro totale in millimetri lungo gli assi X, Y e Z del visualizzatore, con Y rivolto verso l’alto. GLB e 3MF includono informazioni sulla scala nel file. Per STL o OBJ, scegli l’unità usata nell’esportazione in **Unità di origine**. In **Asse verticale di origine**, scegli l’asse che puntava verso l’alto durante l’esportazione. L’unità predefinita è il millimetro.
 
 Il **Numero di triangoli** indica quanto è fitta la triangolazione di ogni mesh. La **Dimensione del file** comprende tutti i dati memorizzati, incluse le eventuali texture. Per misurare il volume o controllare se una mesh presenta fori o facce con orientamento incoerente, apri lo strumento [Verifica del volume e della topologia della mesh](../mesh-inspector/).

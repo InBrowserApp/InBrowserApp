@@ -1,6 +1,6 @@
 import { loadModel } from "@workspace/ui/model-viewer-loader"
 
-import type { InstancedMesh, Mesh, Object3D } from "three"
+import { measureModel } from "./measure-model"
 import type { ModelFormat, OpenModel } from "@workspace/ui/model-viewer-loader"
 
 export type ComparisonModel = OpenModel & { bytes: number; triangles: number }
@@ -10,26 +10,6 @@ const formats: Readonly<Record<string, ModelFormat>> = {
   obj: "obj",
   glb: "gltf",
   "3mf": "3mf",
-}
-
-  .map((type) => `.${type}`)
-  .join(",")
-
-function countTriangles(object: Object3D) {
-  let count = 0
-  object.traverseVisible((node) => {
-    const mesh = node as Mesh
-    if (!mesh.isMesh) return
-    const position = mesh.geometry.getAttribute("position")
-    const { start, count: length } = mesh.geometry.drawRange
-    const available = mesh.geometry.index?.count ?? position?.count ?? 0
-    const triangles = Math.floor(
-      Math.min(Math.max(0, available - start), length) / 3
-    )
-    const instances = node as InstancedMesh
-    count += triangles * (instances.isInstancedMesh ? instances.count : 1)
-  })
-  return count
 }
 
 export async function loadComparison(
@@ -42,11 +22,22 @@ export async function loadComparison(
       ? formats[extension]
       : undefined
   if (!format) throw new Error("Unsupported model")
-  const model = await loadModel([file], format, signal, { preciseBounds: true })
-  if (signal.aborted || (format === "gltf" && model.missingResources)) {
-    model.dispose()
+  const model = await loadModel([file], format, signal)
+  try {
     signal.throwIfAborted()
-    throw new Error("Missing GLB resources")
+    if (format === "gltf" && model.missingResources)
+      throw new Error("Missing GLB resources")
+    const metrics = measureModel(model.object)
+    if (
+      !(metrics.size.lengthSq() > 0) ||
+      !Number.isFinite(metrics.size.lengthSq()) ||
+      !Number.isFinite(metrics.center.lengthSq())
+    ) {
+      throw new Error("Invalid drawn model bounds")
+    }
+    return { ...model, ...metrics, bytes: file.size }
+  } catch (error) {
+    model.dispose()
+    throw error
   }
-  return { ...model, bytes: file.size, triangles: countTriangles(model.object) }
 }

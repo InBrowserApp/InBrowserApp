@@ -9,6 +9,7 @@
   "loading": "Apertura del modello…",
   "invalid": "Impossibile aprire il modello. Scegli un file STL, OBJ, GLB con dati incorporati o 3MF.",
   "sourceUnits": "Unità di origine",
+  "upAxis": "Asse verticale di origine",
   "millimeter": "Millimetri (mm)",
   "centimeter": "Centimetri (cm)",
   "meter": "Metri (m)",

@@ -9,6 +9,7 @@
   "loading": "Modell wird geöffnet …",
   "invalid": "Das Modell ließ sich nicht öffnen. Wähle eine STL-, OBJ- oder 3MF-Datei oder eine GLB-Datei mit eingebetteten Daten.",
   "sourceUnits": "Einheiten der Quelldatei",
+  "upAxis": "Vertikale Achse im Original",
   "millimeter": "Millimeter (mm)",
   "centimeter": "Zentimeter (cm)",
   "meter": "Meter (m)",

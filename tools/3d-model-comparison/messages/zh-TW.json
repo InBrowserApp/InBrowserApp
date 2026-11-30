@@ -9,6 +9,7 @@
   "loading": "正在開啟模型…",
   "invalid": "無法開啟此模型。請選擇 STL、OBJ、包含所有資源的 GLB 或 3MF 檔案。",
   "sourceUnits": "來源單位",
+  "upAxis": "來源向上軸",
   "millimeter": "毫米（mm）",
   "centimeter": "公分（cm）",
   "meter": "公尺（m）",

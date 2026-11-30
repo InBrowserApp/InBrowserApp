@@ -17,14 +17,21 @@ export default function Comparison({
 }) {
   const original = useSide()
   const revised = useSide()
-  const { model: originalModel, unit: originalUnit } = original
-  const { model: revisedModel, unit: revisedUnit } = revised
+  const { model: originalModel, unit: originalUnit, zUp: originalUp } = original
+  const { model: revisedModel, unit: revisedUnit, zUp: revisedUp } = revised
   const sides = useMemo<ComparisonPair>(
     () => [
-      { model: originalModel, unit: originalUnit },
-      { model: revisedModel, unit: revisedUnit },
+      { model: originalModel, unit: originalUnit, zUp: originalUp },
+      { model: revisedModel, unit: revisedUnit, zUp: revisedUp },
     ],
-    [originalModel, originalUnit, revisedModel, revisedUnit]
+    [
+      originalModel,
+      originalUnit,
+      originalUp,
+      revisedModel,
+      revisedUnit,
+      revisedUp,
+    ]
   )
 
   function example() {

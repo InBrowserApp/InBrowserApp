@@ -8,6 +8,6 @@ Kéo trên một trong hai khung nhìn để xoay cả hai mô hình cùng lúc.
 
 ## Xem kích thước và thống kê lưới
 
-Kích thước tổng thể được hiển thị bằng milimét theo các trục X, Y và Z của trình xem, với trục Y hướng lên. Định dạng GLB và 3MF cung cấp thông tin về tỷ lệ trong tệp. Với STL hoặc OBJ, chọn đơn vị khi xuất tệp trong mục **Đơn vị gốc**. Công cụ dùng milimét làm mặc định.
+Kích thước tổng thể được hiển thị bằng milimét theo các trục X, Y và Z của trình xem, với trục Y hướng lên. Định dạng GLB và 3MF cung cấp thông tin về tỷ lệ trong tệp. Với STL hoặc OBJ, chọn đơn vị khi xuất tệp trong mục **Đơn vị gốc** và chọn trục hướng lên khi xuất tệp trong mục **Trục hướng lên ban đầu**. Công cụ dùng milimét làm mặc định.
 
 Dùng **Số tam giác** để xem các tam giác trong từng lưới được chia dày hay thưa. **Dung lượng tệp** tính toàn bộ dữ liệu lưu trong tệp, có thể bao gồm cả họa tiết. Để đo thể tích hoặc tìm lỗ hổng và vấn đề về hướng đỉnh của các mặt lưới, hãy mở [Công cụ kiểm tra thể tích và tô pô lưới](../mesh-inspector/).

@@ -8,6 +8,6 @@ Sleep in een van de weergaven om beide modellen tegelijk te draaien. Scroll of k
 
 ## Afmetingen en gegevens van de netten bekijken
 
-De afmetingen geven de totale omvang in millimeters langs de X-, Y- en Z-as van de viewer aan. De Y-as wijst omhoog. GLB en 3MF slaan schaalinformatie op in het bestand. Selecteer voor STL of OBJ bij **Oorspronkelijke eenheden** de eenheid van de export. Standaard worden millimeters gebruikt.
+De afmetingen geven de totale omvang in millimeters langs de X-, Y- en Z-as van de viewer aan. De Y-as wijst omhoog. GLB en 3MF slaan schaalinformatie op in het bestand. Selecteer voor STL of OBJ bij **Oorspronkelijke eenheden** de eenheid van de export. Kies bij **Oorspronkelijke verticale as** welke as bij de export omhoog wees. Standaard worden millimeters gebruikt.
 
 Het **Aantal driehoeken** geeft aan hoe fijn elk net is opgedeeld. De **Bestandsgrootte** telt alle opgeslagen gegevens mee, inclusief eventuele texturen. Om het volume te meten of te controleren op gaten en inconsistent georiënteerde vlakken, open je [Volume en topologie van 3D-netten controleren](../mesh-inspector/).

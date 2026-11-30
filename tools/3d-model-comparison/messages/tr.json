@@ -9,6 +9,7 @@
   "loading": "Model açılıyor…",
   "invalid": "Model açılamadı. Bir STL, OBJ, 3MF veya tüm verileri içinde barındıran GLB dosyası seçin.",
   "sourceUnits": "Kaynak ölçü birimi",
+  "upAxis": "Kaynak dikey ekseni",
   "millimeter": "Milimetre (mm)",
   "centimeter": "Santimetre (cm)",
   "meter": "Metre (m)",

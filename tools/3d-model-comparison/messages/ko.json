@@ -9,6 +9,7 @@
   "loading": "모델을 여는 중…",
   "invalid": "이 모델을 열 수 없습니다. STL, OBJ, 필요한 데이터가 포함된 GLB 또는 3MF 파일을 선택하세요.",
   "sourceUnits": "원본 단위",
+  "upAxis": "원본의 위쪽 축",
   "millimeter": "밀리미터(mm)",
   "centimeter": "센티미터(cm)",
   "meter": "미터(m)",

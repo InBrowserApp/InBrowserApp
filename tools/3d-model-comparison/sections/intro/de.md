@@ -8,6 +8,6 @@ Ziehe in einer beliebigen Ansicht, um beide Modelle gleichzeitig zu drehen. Zoom
 
 ## Abmessungen und Netzdaten ablesen
 
-Die Abmessungen geben die Gesamtausdehnung in Millimetern entlang der X-, Y- und Z-Achse der Ansicht an. Die Y-Achse zeigt nach oben. GLB und 3MF enthalten Angaben zum Maßstab. Wähle bei STL oder OBJ unter **Einheiten der Quelldatei** die Einheit, in der das Modell exportiert wurde. Die Voreinstellung ist Millimeter.
+Die Abmessungen geben die Gesamtausdehnung in Millimetern entlang der X-, Y- und Z-Achse der Ansicht an. Die Y-Achse zeigt nach oben. GLB und 3MF enthalten Angaben zum Maßstab. Wähle bei STL oder OBJ unter **Einheiten der Quelldatei** die Einheit, in der das Modell exportiert wurde. Wähle unter **Vertikale Achse im Original** die Achse, die beim Export nach oben zeigte. Die Voreinstellung ist Millimeter.
 
 An der **Dreiecksanzahl** erkennst du, wie fein das jeweilige Netz trianguliert ist. Die **Dateigröße** umfasst alle gespeicherten Daten, gegebenenfalls auch Texturen. Mit [Netzvolumen und Topologie prüfen](../mesh-inspector/) kannst du das Volumen messen oder ein Netz auf Löcher und uneinheitlich orientierte Flächen prüfen.

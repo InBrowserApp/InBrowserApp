@@ -9,6 +9,7 @@
   "loading": "Model wordt geopend…",
   "invalid": "Het model kon niet worden geopend. Kies een STL-, OBJ- of 3MF-bestand of een GLB met ingesloten gegevens.",
   "sourceUnits": "Oorspronkelijke eenheden",
+  "upAxis": "Oorspronkelijke verticale as",
   "millimeter": "Millimeter (mm)",
   "centimeter": "Centimeter (cm)",
   "meter": "Meter (m)",

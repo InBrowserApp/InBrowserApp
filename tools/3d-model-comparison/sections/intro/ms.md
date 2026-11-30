@@ -8,6 +8,6 @@ Seret salah satu paparan untuk memutar kedua-dua model serentak. Tatal, cubit at
 
 ## Baca dimensi dan statistik jejaring
 
-Dimensi menunjukkan julat penuh model dalam milimeter sepanjang paksi X, Y dan Z pemapar, dengan paksi Y menghala ke atas. Format GLB dan 3MF mengandungi maklumat skala dalam fail. Bagi STL atau OBJ, pilih unit yang digunakan semasa eksport di bawah **Unit dalam fail**. Milimeter digunakan sehingga anda memilih unit lain.
+Dimensi menunjukkan julat penuh model dalam milimeter sepanjang paksi X, Y dan Z pemapar, dengan paksi Y menghala ke atas. Format GLB dan 3MF mengandungi maklumat skala dalam fail. Bagi STL atau OBJ, pilih unit yang digunakan semasa eksport di bawah **Unit dalam fail** dan pilih paksi yang menghala ke atas semasa eksport di bawah **Paksi menegak dalam fail**. Milimeter digunakan sehingga anda memilih unit lain.
 
 Semak **Bilangan segi tiga** untuk mengetahui ketumpatan segi tiga bagi setiap jejaring. **Saiz fail** meliputi semua data yang disimpan dalam fail, termasuk tekstur jika ada. Untuk mengukur isi padu atau mengesan lubang dan orientasi muka yang tidak konsisten, buka [Penyemak Isi Padu dan Topologi Jejaring](../mesh-inspector/).

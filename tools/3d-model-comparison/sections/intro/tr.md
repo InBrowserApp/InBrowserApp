@@ -8,6 +8,6 @@
 
 ## Model boyutlarını ve ağ verilerini okuma
 
-Genel boyutlar, görünümün X, Y ve Z eksenleri boyunca milimetre cinsinden verilir. Y ekseni yukarıyı gösterir. GLB ve 3MF biçimleri ölçek bilgisini dosyada saklar. STL veya OBJ için dışa aktarımda kullanılan ölçü birimini **Kaynak ölçü birimi** alanından seçin. Varsayılan birim milimetredir.
+Genel boyutlar, görünümün X, Y ve Z eksenleri boyunca milimetre cinsinden verilir. Y ekseni yukarıyı gösterir. GLB ve 3MF biçimleri ölçek bilgisini dosyada saklar. STL veya OBJ için dışa aktarımda kullanılan ölçü birimini **Kaynak ölçü birimi** alanından seçin. **Kaynak dikey ekseni** alanında dışa aktarım sırasında yukarıyı gösteren ekseni, Y veya Z’yi seçin. Varsayılan birim milimetredir.
 
 **Üçgen sayısı** ile her ağın ne kadar sık üçgenlere bölündüğünü görebilirsiniz. **Dosya boyutu**, varsa dokular da dahil olmak üzere dosyada saklanan tüm verileri kapsar. Hacmi ölçmek veya ağdaki delikleri ve tutarsız yüz yönlerini denetlemek için [Ağ Hacmi ve Topoloji Denetleyici](../mesh-inspector/) aracını açın.

@@ -8,6 +8,6 @@ Dra i någon av vyerna för att rotera båda modellerna samtidigt. Rulla med mus
 
 ## Läs av mått och nätstatistik
 
-Yttermåtten anges i millimeter längs X-, Y- och Z-axeln i vyn. Y-axeln pekar uppåt. GLB och 3MF lagrar information om skalan i filen. För STL och OBJ väljer du den enhet som användes vid exporten under **Ursprunglig måttenhet**. Millimeter används som standard.
+Yttermåtten anges i millimeter längs X-, Y- och Z-axeln i vyn. Y-axeln pekar uppåt. GLB och 3MF lagrar information om skalan i filen. För STL och OBJ väljer du den enhet som användes vid exporten under **Ursprunglig måttenhet**. Under **Ursprunglig uppaxel** väljer du den axel som pekade uppåt vid exporten, Y eller Z. Millimeter används som standard.
 
 Med **Antal trianglar** kan du se hur fint varje nät har delats in i trianglar. **Filstorlek** omfattar allt som lagras i filen, även eventuella texturer. Om du vill mäta volym eller hitta hål och ytor med avvikande orientering öppnar du verktyget [Kontrollera nätets volym och topologi](../mesh-inspector/).

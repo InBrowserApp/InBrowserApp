@@ -8,6 +8,6 @@ Seret salah satu tampilan untuk memutar kedua model sekaligus. Gulir, cubit, ata
 
 ## Baca dimensi dan statistik mesh
 
-Dimensi menunjukkan rentang penuh model dalam milimeter di sepanjang sumbu X, Y, dan Z penampil, dengan sumbu Y mengarah ke atas. Format GLB dan 3MF menyertakan informasi skala di dalam file. Untuk STL atau OBJ, pilih satuan saat ekspor pada **Satuan sumber**. Milimeter digunakan sampai Anda memilih satuan lain.
+Dimensi menunjukkan rentang penuh model dalam milimeter di sepanjang sumbu X, Y, dan Z penampil, dengan sumbu Y mengarah ke atas. Format GLB dan 3MF menyertakan informasi skala di dalam file. Untuk STL atau OBJ, pilih satuan saat ekspor pada **Satuan sumber**, lalu pilih sumbu yang mengarah ke atas saat ekspor pada **Sumbu vertikal sumber**. Milimeter digunakan sampai Anda memilih satuan lain.
 
 Lihat **Jumlah segitiga** untuk memeriksa kerapatan segitiga pada tiap mesh. **Ukuran file** mencakup semua data yang tersimpan, termasuk tekstur jika ada. Untuk mengukur volume atau mencari lubang dan orientasi muka yang tidak konsisten, buka [Pemeriksa Volume dan Topologi Mesh](../mesh-inspector/).

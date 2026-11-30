@@ -9,16 +9,25 @@ import type Messages from "./messages/en.json"
 
 const acceptModels = ".stl,.obj,.glb,.3mf"
 const units = Object.keys(millimetersPerUnit) as SourceUnit[]
+const selectClass =
+  "min-h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 py-1 text-sm font-normal outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 sm:min-h-9"
 
 type Entry =
   | { kind: "loading" | "invalid"; name?: string }
-  | { kind: "ready"; name: string; model: ComparisonModel; unit: SourceUnit }
+  | {
+      kind: "ready"
+      name: string
+      model: ComparisonModel
+      unit: SourceUnit
+      zUp: boolean
+    }
 
 export function useSide() {
   const [entry, setEntry] = useState<Entry>()
   const active = useRef<AbortController>(null)
   const model = entry?.kind === "ready" ? entry.model : undefined
   const unit = entry?.kind === "ready" ? entry.unit : "millimeter"
+  const zUp = entry?.kind === "ready" && entry.zUp
   useEffect(() => () => active.current?.abort(), [])
   useEffect(() => model?.dispose, [model])
 
@@ -43,6 +52,7 @@ export function useSide() {
         name,
         model: next,
         unit: next.unit ?? "millimeter",
+        zUp: next.zUp,
       })
     } catch {
       if (!request.signal.aborted) setEntry({ kind: "invalid", name })
@@ -57,7 +67,13 @@ export function useSide() {
     )
   }
 
-  return { entry, model, unit, open, setUnit }
+  function setZUp(value: boolean) {
+    setEntry((previous) =>
+      previous?.kind === "ready" ? { ...previous, zUp: value } : previous
+    )
+  }
+
+  return { entry, model, unit, zUp, open, setUnit, setZUp }
 }
 
 export function SideInput({
@@ -88,27 +104,42 @@ export function SideInput({
         onFile={(file) => void side.open(file)}
       />
       {model && !model.unit && (
-        <div className="grid gap-1.5">
-          <label className="text-sm font-medium" htmlFor={`${id}-unit`}>
+        <div className="grid grid-cols-2 items-end gap-2 sm:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
+          <label className="grid min-w-0 gap-1.5 text-sm font-medium wrap-anywhere">
             {m.sourceUnits}
+            <select
+              value={side.unit}
+              className={selectClass}
+              onChange={(event) =>
+                side.setUnit(event.currentTarget.value as SourceUnit)
+              }
+            >
+              {units.map((unit) => (
+                <option key={unit} value={unit}>
+                  {m[unit]}
+                </option>
+              ))}
+            </select>
           </label>
-          <select
-            id={`${id}-unit`}
-            value={side.unit}
-            className="min-h-10 w-full rounded-lg border border-input bg-background px-2 py-1 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 sm:max-w-xs"
-            onChange={(event) =>
-              side.setUnit(event.currentTarget.value as SourceUnit)
-            }
-          >
-            {units.map((unit) => (
-              <option key={unit} value={unit}>
-                {m[unit]}
-              </option>
-            ))}
-          </select>
+          <label className="grid min-w-0 gap-1.5 text-sm font-medium wrap-anywhere">
+            {m.upAxis}
+            <select
+              value={side.zUp ? "Z" : "Y"}
+              className={selectClass}
+              onChange={(event) =>
+                side.setZUp(event.currentTarget.value === "Z")
+              }
+            >
+              <option value="Y">Y</option>
+              <option value="Z">Z</option>
+            </select>
+          </label>
         </div>
       )}
-      <div role="status" className="text-sm text-muted-foreground empty:hidden">
+      <div
+        role="status"
+        className="text-sm text-muted-foreground empty:sr-only"
+      >
         {entry?.kind === "loading"
           ? m.loading
           : entry?.kind === "invalid"

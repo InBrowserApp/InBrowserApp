@@ -9,6 +9,7 @@
   "loading": "Đang mở mô hình…",
   "invalid": "Không mở được mô hình này. Hãy chọn tệp STL, OBJ, GLB có đủ dữ liệu bên trong hoặc 3MF.",
   "sourceUnits": "Đơn vị gốc",
+  "upAxis": "Trục hướng lên ban đầu",
   "millimeter": "Milimét (mm)",
   "centimeter": "Centimét (cm)",
   "meter": "Mét (m)",

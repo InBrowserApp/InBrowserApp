@@ -9,6 +9,7 @@
   "loading": "Membuka model…",
   "invalid": "Model ini tidak dapat dibuka. Pilih fail STL, OBJ, GLB yang lengkap atau 3MF.",
   "sourceUnits": "Unit dalam fail",
+  "upAxis": "Paksi menegak dalam fail",
   "millimeter": "Milimeter (mm)",
   "centimeter": "Sentimeter (cm)",
   "meter": "Meter (m)",

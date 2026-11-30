@@ -9,6 +9,7 @@
   "loading": "המודל נפתח…",
   "invalid": "לא ניתן לפתוח את המודל. בחרו קובץ STL, OBJ, GLB עצמאי או 3MF.",
   "sourceUnits": "יחידות המקור",
+  "upAxis": "ציר אנכי במקור",
   "millimeter": "מילימטרים (mm)",
   "centimeter": "סנטימטרים (cm)",
   "meter": "מטרים (m)",

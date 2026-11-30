@@ -8,6 +8,6 @@ Przeciągnij w dowolnym widoku, aby obrócić oba modele jednocześnie. Zmieniaj
 
 ## Odczytywanie wymiarów i danych siatki
 
-Wymiary całkowite są podawane w milimetrach wzdłuż osi X, Y i Z widoku. Oś Y jest skierowana w górę. Pliki GLB i 3MF zapisują informacje o skali. W przypadku STL i OBJ wybierz jednostkę użytą przy eksporcie w polu **Jednostka źródłowa**. Domyślnie są to milimetry.
+Wymiary całkowite są podawane w milimetrach wzdłuż osi X, Y i Z widoku. Oś Y jest skierowana w górę. Pliki GLB i 3MF zapisują informacje o skali. W przypadku STL i OBJ wybierz jednostkę użytą przy eksporcie w polu **Jednostka źródłowa**. W polu **Źródłowa oś pionowa** wskaż oś skierowaną w górę podczas eksportu, Y lub Z. Domyślnie jednostką są milimetry.
 
 **Liczba trójkątów** pozwala sprawdzić gęstość podziału każdej siatki na trójkąty. **Rozmiar pliku** obejmuje wszystkie zapisane w nim dane, w tym ewentualne tekstury. Aby zmierzyć objętość lub wykryć otwory i niespójnie zorientowane ściany, wybierz narzędzie [Analiza objętości i topologii siatki](../mesh-inspector/).

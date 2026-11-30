@@ -9,6 +9,7 @@
   "loading": "Otwieranie modelu…",
   "invalid": "Nie udało się otworzyć modelu. Wybierz plik STL, OBJ, 3MF lub plik GLB zawierający wszystkie dane.",
   "sourceUnits": "Jednostka źródłowa",
+  "upAxis": "Źródłowa oś pionowa",
   "millimeter": "Milimetry (mm)",
   "centimeter": "Centymetry (cm)",
   "meter": "Metry (m)",

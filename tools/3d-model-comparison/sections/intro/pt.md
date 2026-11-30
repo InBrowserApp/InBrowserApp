@@ -8,6 +8,6 @@ Arraste em qualquer uma das vistas para girar os dois modelos ao mesmo tempo. Us
 
 ## Conferir dimensões e estatísticas da malha
 
-As dimensões mostram a extensão total em milímetros nos eixos X, Y e Z do visualizador. O eixo Y aponta para cima. GLB e 3MF guardam informações de escala no arquivo. Para STL ou OBJ, escolha a unidade usada na exportação em **Unidades de origem**. O padrão é milímetros.
+As dimensões mostram a extensão total em milímetros nos eixos X, Y e Z do visualizador. O eixo Y aponta para cima. GLB e 3MF guardam informações de escala no arquivo. Para STL ou OBJ, escolha a unidade usada na exportação em **Unidades de origem**. Em **Eixo vertical de origem**, escolha o eixo que apontava para cima na exportação. O padrão é milímetros.
 
 A **Contagem de triângulos** indica o nível de detalhe da triangulação de cada malha. O **Tamanho do arquivo** inclui tudo o que está armazenado, inclusive texturas, quando houver. Para medir o volume ou verificar se uma malha tem furos ou faces com orientação incoerente, abra o [Verificador de volume e topologia da malha](../mesh-inspector/).

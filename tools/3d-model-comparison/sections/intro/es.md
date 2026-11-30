@@ -8,6 +8,6 @@ Arrastra en cualquiera de las vistas para girar los dos modelos a la vez. Usa la
 
 ## Consultar dimensiones y estadísticas de malla
 
-Las dimensiones indican la extensión total en milímetros a lo largo de los ejes X, Y y Z del visor. El eje Y apunta hacia arriba. GLB y 3MF guardan información de escala en el archivo. Si usas STL u OBJ, selecciona la unidad de exportación original en **Unidades de origen**. Se usan milímetros de forma predeterminada.
+Las dimensiones indican la extensión total en milímetros a lo largo de los ejes X, Y y Z del visor. El eje Y apunta hacia arriba. GLB y 3MF guardan información de escala en el archivo. Si usas STL u OBJ, selecciona la unidad de exportación original en **Unidades de origen**. En **Eje vertical de origen**, elige el eje que apuntaba hacia arriba al exportar. Se usan milímetros de forma predeterminada.
 
 El **Número de triángulos** indica lo fina que es la triangulación de cada malla. El **Tamaño del archivo** incluye todo lo que se almacena en él, como las texturas si las hay. Para medir el volumen o comprobar si una malla tiene agujeros o caras con orientación incoherente, abre el [Comprobador de volumen y topología de mallas](../mesh-inspector/).

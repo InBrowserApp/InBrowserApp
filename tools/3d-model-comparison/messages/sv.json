@@ -9,6 +9,7 @@
   "loading": "Öppnar modellen…",
   "invalid": "Det gick inte att öppna modellen. Välj en STL-, OBJ- eller 3MF-fil eller en fristående GLB-fil.",
   "sourceUnits": "Ursprunglig måttenhet",
+  "upAxis": "Ursprunglig uppaxel",
   "millimeter": "Millimeter (mm)",
   "centimeter": "Centimeter (cm)",
   "meter": "Meter (m)",

@@ -29,10 +29,10 @@ export function Measurements({
     maximumSignificantDigits: 5,
   })
   const integer = new Intl.NumberFormat(lang)
-  const columns = sides.map(({ model, unit }) =>
+  const columns = sides.map(({ model, unit, zUp }) =>
     model
       ? [
-          ...dimensionsInMillimeters(model.size, model.zUp, unit).map((value) =>
+          ...dimensionsInMillimeters(model.size, zUp, unit).map((value) =>
             length.format(value)
           ),
           integer.format(model.triangles),

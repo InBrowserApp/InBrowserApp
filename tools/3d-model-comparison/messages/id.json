@@ -9,6 +9,7 @@
   "loading": "Membuka model…",
   "invalid": "Model ini tidak dapat dibuka. Pilih file STL, OBJ, GLB yang lengkap, atau 3MF.",
   "sourceUnits": "Satuan sumber",
+  "upAxis": "Sumbu vertikal sumber",
   "millimeter": "Milimeter (mm)",
   "centimeter": "Sentimeter (cm)",
   "meter": "Meter (m)",

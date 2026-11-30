@@ -9,6 +9,7 @@
   "loading": "Åpner modellen …",
   "invalid": "Kunne ikke åpne modellen. Velg en STL-, OBJ- eller 3MF-fil, eller en GLB-fil med alle data inkludert.",
   "sourceUnits": "Opprinnelig måleenhet",
+  "upAxis": "Opprinnelig oppakse",
   "millimeter": "Millimeter (mm)",
   "centimeter": "Centimeter (cm)",
   "meter": "Meter (m)",

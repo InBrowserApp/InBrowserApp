@@ -7,12 +7,16 @@ import {
   WebGLRenderer,
 } from "three"
 import { OrbitControls } from "three/addons/controls/OrbitControls.js"
-import { dimensionsInMillimeters, millimetersPerUnit } from "./core/scale"
+import { millimetersPerUnit } from "./core/scale"
 
 import type { SourceUnit } from "./core/scale"
 import type { ComparisonModel } from "./load-comparison"
 
-export type ComparisonSide = { model?: ComparisonModel; unit: SourceUnit }
+export type ComparisonSide = {
+  model?: ComparisonModel
+  unit: SourceUnit
+  zUp: boolean
+}
 export type ComparisonPair = [ComparisonSide, ComparisonSide]
 
 function createStage() {
@@ -72,7 +76,6 @@ export function createComparisonViewport(host: HTMLElement) {
     camera.left = -halfHeight * aspect
     camera.right = halfHeight * aspect
     camera.updateProjectionMatrix()
-    render()
   }
 
   function resize() {
@@ -81,6 +84,7 @@ export function createComparisonViewport(host: HTMLElement) {
     if (!width || !height) return
     renderer.setSize(width, height, false)
     frameProjection()
+    render()
   }
 
   function fit() {
@@ -91,7 +95,7 @@ export function createComparisonViewport(host: HTMLElement) {
     camera.far = radius * 60
     camera.zoom = 1
     frameProjection()
-    controls.update()
+    if (!controls.update()) render()
   }
 
   controls.addEventListener("change", render)
@@ -104,18 +108,15 @@ export function createComparisonViewport(host: HTMLElement) {
     setModels(sides: ComparisonPair) {
       radius = 0
       stages.forEach(({ frame, content }, index) => {
-        const { model, unit } = sides[index]!
+        const { model, unit, zUp } = sides[index]!
         content.clear()
         if (!model) return
         content.position.copy(model.center).negate()
         content.add(model.object)
-        frame.rotation.x = model.zUp ? -Math.PI / 2 : 0
-        frame.scale.setScalar(millimetersPerUnit[unit])
-        radius = Math.max(
-          radius,
-          Math.hypot(...dimensionsInMillimeters(model.size, model.zUp, unit)) /
-            2
-        )
+        frame.rotation.x = zUp ? -Math.PI / 2 : 0
+        const scale = millimetersPerUnit[unit]
+        frame.scale.setScalar(scale)
+        radius = Math.max(radius, (model.size.length() * scale) / 2)
       })
       if (radius === 0) radius = 1
       fit()

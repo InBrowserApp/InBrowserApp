@@ -9,6 +9,7 @@
   "loading": "モデルを開いています…",
   "invalid": "このモデルを開けませんでした。STL、OBJ、必要なデータを内包する GLB、または 3MF を選んでください。",
   "sourceUnits": "元の単位",
+  "upAxis": "元の上方向の軸",
   "millimeter": "ミリメートル（mm）",
   "centimeter": "センチメートル（cm）",
   "meter": "メートル（m）",

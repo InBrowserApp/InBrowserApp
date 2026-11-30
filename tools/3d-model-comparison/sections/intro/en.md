@@ -8,6 +8,6 @@ Drag either view to rotate both models together. Scroll or pinch to zoom, and us
 
 ## Read dimensions and mesh statistics
 
-The dimensions show the overall extents in millimeters along the viewer’s X, Y, and Z axes, with Y pointing up. GLB and 3MF provide scale information in the file format. For STL or OBJ, choose the original export unit under **Source units**. Millimeters are assumed until you choose another unit.
+The dimensions show the overall extents in millimeters along the viewer’s X, Y, and Z axes, with Y pointing up. GLB and 3MF provide scale information in the file format. For STL or OBJ, choose the original export unit under **Source units** and which axis points up in the file under **Source up axis**. Millimeters are assumed until you choose another unit.
 
 Use **Triangle count** to see how densely each mesh is tessellated. **File size** includes everything stored in the file, which can also include textures. To measure volume or check a mesh for holes and winding issues, open the [Mesh Volume & Topology Checker](../mesh-inspector/).

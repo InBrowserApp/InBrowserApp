@@ -8,6 +8,6 @@ Dra i én av visningene for å rotere begge modellene samtidig. Rull med musehju
 
 ## Les av mål og data for nettet
 
-Yttermålene vises i millimeter langs X-, Y- og Z-aksen i visningen. Y-aksen peker opp. GLB- og 3MF-filene inneholder informasjon om målestokk. For STL og OBJ velger du enheten som ble brukt ved eksport, under **Opprinnelig måleenhet**. Millimeter brukes som standard.
+Yttermålene vises i millimeter langs X-, Y- og Z-aksen i visningen. Y-aksen peker opp. GLB- og 3MF-filene inneholder informasjon om målestokk. For STL og OBJ velger du enheten som ble brukt ved eksport, under **Opprinnelig måleenhet**. Under **Opprinnelig oppakse** velger du aksen som pekte opp ved eksport, Y eller Z. Millimeter brukes som standard.
 
 Bruk **Antall trekanter** for å se hvor tett hvert nett er delt inn i trekanter. **Filstørrelse** omfatter alt som er lagret i filen, også eventuelle teksturer. Åpne [Sjekk volum og topologi i 3D-nett](../mesh-inspector/) for å måle volum eller se etter hull og avvikende orientering av flater.
