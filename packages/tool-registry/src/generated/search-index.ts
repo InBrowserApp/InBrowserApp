@@ -48495,6 +48495,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "rich-text-cleaner",
+    category: "text",
+    icon: "eraser",
+    tags: [
+      "rich text",
+      "paste",
+      "formatting",
+      "clipboard",
+      "clean",
+      "plain text",
+    ],
+    locales: {
+      ar: {
+        name: "تنظيف تنسيق النص الملصق",
+        description:
+          "أزل الخطوط والألوان وتنسيقات التخطيط من النص المنسّق الملصق. احتفظ بالعناوين والقوائم والروابط والتنسيقات التي تبرز النص، ثم انسخ الناتج كنص منسّق أو عادي.",
+      },
+      de: {
+        name: "Formatbereinigung für eingefügten Text",
+        description:
+          "Entferne beim Einfügen Schriftarten, Farben und Layoutstile aus formatiertem Text. Überschriften, Listen, Links und Hervorhebungen bleiben erhalten. Kopiere das Ergebnis mit oder ohne Formatierung.",
+      },
+      en: {
+        name: "Rich Text Paste Cleaner",
+        description:
+          "Remove fonts, colors, and layout styles from pasted rich text. Keep headings, lists, links, and emphasis, then copy clean rich text or plain text.",
+      },
+      es: {
+        name: "Limpiador de formato al pegar",
+        description:
+          "Quita fuentes, colores y estilos de diseño del texto con formato que pegues. Conserva encabezados, listas, enlaces y énfasis, y copia el resultado con formato o como texto sin formato.",
+      },
+      fr: {
+        name: "Nettoyage de la mise en forme du texte collé",
+        description:
+          "Supprimez les polices, les couleurs et les styles de mise en page du texte collé. Conservez les titres, listes, liens et mises en évidence, puis copiez le résultat en texte mis en forme ou brut.",
+      },
+      he: {
+        name: "ניקוי עיצוב מטקסט מודבק",
+        description:
+          "הסירו גופנים, צבעים ועיצוב פריסה מטקסט מודבק. שמרו על הכותרות, הרשימות, הקישורים וההדגשות והעתיקו את התוצאה כטקסט מעוצב או פשוט.",
+      },
+      hi: {
+        name: "पेस्ट किए गए टेक्स्ट की फ़ॉर्मैटिंग साफ़ करें",
+        description:
+          "पेस्ट किए गए रिच टेक्स्ट से फ़ॉन्ट, रंग और लेआउट की स्टाइल हटाएँ। शीर्षक, सूचियाँ, लिंक और ज़ोर देने वाली फ़ॉर्मैटिंग बनाए रखें, फिर परिणाम को फ़ॉर्मैट किए गए या सादे टेक्स्ट के रूप में कॉपी करें।",
+      },
+      id: {
+        name: "Pembersih Format Teks yang Ditempel",
+        description:
+          "Hapus font, warna, dan gaya tata letak dari teks berformat yang ditempel. Pertahankan judul, daftar, tautan, dan penekanan, lalu salin sebagai teks berformat atau teks biasa.",
+      },
+      it: {
+        name: "Pulizia della formattazione del testo incollato",
+        description:
+          "Rimuovi caratteri, colori e stili di impaginazione dal testo formattato che incolli. Mantieni titoli, elenchi, link ed enfasi e copia il risultato con o senza formattazione.",
+      },
+      ja: {
+        name: "貼り付けたテキストの書式整理",
+        description:
+          "貼り付けたリッチテキストからフォント、色、レイアウトの指定を取り除きます。見出し、リスト、リンク、強調は残し、リッチテキストまたはプレーンテキストとしてコピーできます。",
+      },
+      ko: {
+        name: "붙여넣기 서식 정리 도구",
+        description:
+          "붙여넣은 텍스트에서 글꼴, 색상, 레이아웃 스타일을 제거하세요. 제목, 목록, 링크, 강조는 유지한 채 서식 있는 텍스트나 일반 텍스트로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembersih Format Teks yang Ditampal",
+        description:
+          "Buang fon, warna dan gaya susun atur daripada teks berformat yang ditampal. Kekalkan tajuk, senarai, pautan dan penegasan, kemudian salin sebagai teks berformat atau teks biasa.",
+      },
+      nl: {
+        name: "Opmaak van geplakte tekst opschonen",
+        description:
+          "Verwijder lettertypen, kleuren en lay-outstijlen uit geplakte tekst. Behoud koppen, lijsten, links en nadruk en kopieer het resultaat met of zonder opmaak.",
+      },
+      no: {
+        name: "Rydd opp i innlimt tekst",
+        description:
+          "Fjern skrifttyper, farger og layoutstiler fra innlimt tekst. Behold overskrifter, lister, lenker og utheving, og kopier resultatet med eller uten formatering.",
+      },
+      pl: {
+        name: "Czyszczenie formatowania wklejanego tekstu",
+        description:
+          "Usuń czcionki, kolory i style układu z wklejonego tekstu. Zachowaj nagłówki, listy, linki i wyróżnienia, a następnie skopiuj wynik z formatowaniem lub jako zwykły tekst.",
+      },
+      pt: {
+        name: "Limpador de formatação de texto colado",
+        description:
+          "Remova fontes, cores e estilos de layout de textos formatados que você colar. Preserve títulos, listas, links e destaques e copie o resultado como texto formatado ou simples.",
+      },
+      ru: {
+        name: "Очистка форматирования при вставке",
+        description:
+          "Удалите настройки шрифтов, цвета и стили оформления из вставленного текста. Сохраните заголовки, списки, ссылки и выделение, затем скопируйте результат с форматированием или без него.",
+      },
+      sv: {
+        name: "Rensa formatering i inklistrad text",
+        description:
+          "Ta bort teckensnitt, färger och layoutstilar från inklistrad text. Behåll rubriker, listor, länkar och betoning och kopiera resultatet med eller utan formatering.",
+      },
+      th: {
+        name: "เครื่องมือล้างรูปแบบข้อความที่วาง",
+        description:
+          "ลบแบบอักษร สี และรูปแบบเค้าโครงจากข้อความที่วาง เก็บหัวข้อ รายการ ลิงก์ และรูปแบบเน้นข้อความไว้ แล้วคัดลอกเป็นข้อความพร้อมรูปแบบหรือข้อความธรรมดา",
+      },
+      tr: {
+        name: "Yapıştırılan Metnin Biçimini Temizleme",
+        description:
+          "Yapıştırılan biçimli metinden yazı tiplerini, renkleri ve düzen stillerini kaldırın. Başlıkları, listeleri, bağlantıları ve vurguları koruyup sonucu biçimli veya düz metin olarak kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ làm sạch định dạng khi dán văn bản",
+        description:
+          "Loại bỏ phông chữ, màu sắc và kiểu bố cục khỏi văn bản có định dạng khi dán. Giữ tiêu đề, danh sách, liên kết và kiểu nhấn mạnh, rồi sao chép dưới dạng văn bản có định dạng hoặc văn bản thuần.",
+      },
+      "zh-CN": {
+        name: "富文本粘贴清理器",
+        description:
+          "清除粘贴内容中的字体、颜色和布局样式，保留标题、列表、链接和强调格式。清理后可复制富文本或纯文本。",
+      },
+      "zh-TW": {
+        name: "富文字格式清理工具",
+        description:
+          "清除貼上文字的字型、色彩與版面樣式，保留標題、清單、連結和強調格式。清理後可複製為富文字或純文字。",
+      },
+    },
+  },
+  {
     slug: "ripemd128-hash-text-or-file",
     category: "crypto",
     icon: "lock",

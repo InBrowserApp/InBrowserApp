@@ -1,0 +1,15 @@
+{
+  "editor": "文字編輯區",
+  "placeholder": "在這裡貼上從文件或網頁複製的內容",
+  "example": "試用範例",
+  "exampleTitle": "專案筆記",
+  "exampleFirst": "審閱草稿",
+  "exampleSecond": "分享最終版本",
+  "clear": "清空",
+  "copyRich": "複製富文字",
+  "copyPlain": "複製純文字",
+  "copied": "已複製",
+  "copyFailed": "無法複製",
+  "richFailed": "無法複製富文字。請試著複製純文字。",
+  "noText": "剪貼簿中沒有可貼上的文字。"
+}

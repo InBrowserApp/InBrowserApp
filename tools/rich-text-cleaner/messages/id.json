@@ -1,0 +1,15 @@
+{
+  "editor": "Editor teks",
+  "placeholder": "Tempel dari dokumen atau halaman web di sini",
+  "example": "Coba contoh",
+  "exampleTitle": "Catatan proyek",
+  "exampleFirst": "Tinjau draf",
+  "exampleSecond": "Bagikan versi akhir",
+  "clear": "Kosongkan",
+  "copyRich": "Salin teks berformat",
+  "copyPlain": "Salin teks biasa",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "richFailed": "Teks berformat tidak dapat disalin. Coba salin teks biasa.",
+  "noText": "Tidak ada teks di papan klip untuk ditempel."
+}

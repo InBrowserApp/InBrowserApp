@@ -1,0 +1,15 @@
+{
+  "editor": "Teksteditor",
+  "placeholder": "Plak hier tekst uit een document of webpagina",
+  "example": "Voorbeeld proberen",
+  "exampleTitle": "Projectnotities",
+  "exampleFirst": "Concept nakijken",
+  "exampleSecond": "Definitieve versie delen",
+  "clear": "Wissen",
+  "copyRich": "Opgemaakte tekst kopiëren",
+  "copyPlain": "Platte tekst kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "richFailed": "De opgemaakte tekst kon niet worden gekopieerd. Probeer het als platte tekst.",
+  "noText": "Er stond geen tekst op het klembord om te plakken."
+}

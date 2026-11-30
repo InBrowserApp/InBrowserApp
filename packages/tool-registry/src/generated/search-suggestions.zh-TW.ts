@@ -1903,6 +1903,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-ip-lookup",
   },
   {
+    category: "text",
+    name: "富文字格式清理工具",
+    slug: "rich-text-cleaner",
+  },
+  {
     category: "crypto",
     name: "RIPEMD-128 雜湊文字或檔案",
     slug: "ripemd128-hash-text-or-file",

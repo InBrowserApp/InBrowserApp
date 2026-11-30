@@ -1,0 +1,15 @@
+{
+  "editor": "텍스트 편집기",
+  "placeholder": "문서나 웹페이지에서 복사한 내용을 여기에 붙여넣으세요",
+  "example": "예제 사용하기",
+  "exampleTitle": "프로젝트 메모",
+  "exampleFirst": "초안 검토하기",
+  "exampleSecond": "최종본 공유하기",
+  "clear": "지우기",
+  "copyRich": "서식 있는 텍스트 복사",
+  "copyPlain": "일반 텍스트 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사할 수 없습니다",
+  "richFailed": "서식 있는 텍스트를 복사할 수 없습니다. 일반 텍스트로 복사해 보세요.",
+  "noText": "클립보드에 붙여넣을 텍스트가 없습니다."
+}

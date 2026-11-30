@@ -1,0 +1,15 @@
+{
+  "editor": "Edytor tekstu",
+  "placeholder": "Wklej tutaj tekst z dokumentu lub strony internetowej",
+  "example": "Wypróbuj przykład",
+  "exampleTitle": "Notatki projektowe",
+  "exampleFirst": "Sprawdź wersję roboczą",
+  "exampleSecond": "Udostępnij wersję końcową",
+  "clear": "Wyczyść",
+  "copyRich": "Skopiuj z formatowaniem",
+  "copyPlain": "Skopiuj zwykły tekst",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "richFailed": "Nie udało się skopiować tekstu z formatowaniem. Spróbuj skopiować zwykły tekst.",
+  "noText": "W schowku nie ma tekstu do wklejenia."
+}

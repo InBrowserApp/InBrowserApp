@@ -1,0 +1,15 @@
+{
+  "editor": "Text editor",
+  "placeholder": "Paste from a document or webpage here",
+  "example": "Try an example",
+  "exampleTitle": "Project notes",
+  "exampleFirst": "Review the draft",
+  "exampleSecond": "Share the final version",
+  "clear": "Clear",
+  "copyRich": "Copy rich text",
+  "copyPlain": "Copy plain text",
+  "copied": "Copied",
+  "copyFailed": "Could not copy",
+  "richFailed": "Could not copy rich text. Try copying plain text.",
+  "noText": "The clipboard had no text to paste."
+}

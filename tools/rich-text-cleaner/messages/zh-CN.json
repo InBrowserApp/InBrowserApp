@@ -1,0 +1,15 @@
+{
+  "editor": "文本编辑区",
+  "placeholder": "将文档或网页内容粘贴到这里",
+  "example": "试用示例",
+  "exampleTitle": "项目笔记",
+  "exampleFirst": "审阅草稿",
+  "exampleSecond": "分享定稿",
+  "clear": "清空",
+  "copyRich": "复制富文本",
+  "copyPlain": "复制纯文本",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "richFailed": "无法复制富文本。请尝试复制纯文本。",
+  "noText": "剪贴板中没有可粘贴的文本。"
+}

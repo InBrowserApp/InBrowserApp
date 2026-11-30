@@ -1,0 +1,15 @@
+{
+  "editor": "Textredigerare",
+  "placeholder": "Klistra in text från ett dokument eller en webbsida här",
+  "example": "Prova ett exempel",
+  "exampleTitle": "Projektanteckningar",
+  "exampleFirst": "Granska utkastet",
+  "exampleSecond": "Dela den slutliga versionen",
+  "clear": "Rensa",
+  "copyRich": "Kopiera formaterad text",
+  "copyPlain": "Kopiera oformaterad text",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera",
+  "richFailed": "Det gick inte att kopiera formaterad text. Prova att kopiera oformaterad text.",
+  "noText": "Urklipp innehöll ingen text att klistra in."
+}
