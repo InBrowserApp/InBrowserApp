@@ -1,6 +1,6 @@
 ## Convert STEP or STP to GLB
 
-Choose **Open file** or drop a `.step` or `.stp` model onto the converter. The conversion runs in your browser and keeps the file on your device. Choose **Try an example** to convert the mounting bracket, then select **Download GLB** and open the result in the [GLB / glTF Viewer](../gltf-viewer/).
+Choose **Open file** or drop a `.step` or `.stp` model onto the converter. The conversion runs in your browser and keeps the file on your device. Export an assembly as a single STEP file with all its parts included. Choose **Try an example** to convert the mounting bracket, then select **Download GLB** and open the result in the [GLB / glTF Viewer](../gltf-viewer/).
 
 ## Check scale and orientation
 

@@ -1,6 +1,6 @@
 ## Tukar STEP atau STP kepada GLB
 
-Pilih **Buka fail** atau seret dan lepaskan model `.step` atau `.stp` ke penukar. Penukaran dilakukan dalam pelayar dan fail kekal pada peranti anda. Pilih **Cuba contoh** untuk menukar model pendakap pemasangan, kemudian pilih **Muat turun GLB** dan buka hasilnya dalam [Pemapar GLB / glTF](../gltf-viewer/).
+Pilih **Buka fail** atau seret dan lepaskan model `.step` atau `.stp` ke penukar. Penukaran dilakukan dalam pelayar dan fail kekal pada peranti anda. Eksport pemasangan bersama semua komponennya dalam satu fail STEP. Pilih **Cuba contoh** untuk menukar model pendakap pemasangan, kemudian pilih **Muat turun GLB** dan buka hasilnya dalam [Pemapar GLB / glTF](../gltf-viewer/).
 
 ## Semak skala dan orientasi
 

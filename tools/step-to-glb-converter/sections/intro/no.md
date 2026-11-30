@@ -1,6 +1,6 @@
 ## Konverter STEP eller STP til GLB
 
-Velg **Åpne fil**, eller slipp en `.step`- eller `.stp`-modell i konvertereren. Konverteringen skjer i nettleseren, og filen blir på enheten din. Velg **Prøv et eksempel** for å konvertere monteringsbraketten. Velg deretter **Last ned GLB**, og åpne resultatet i [GLB- og glTF-viseren](../gltf-viewer/).
+Velg **Åpne fil**, eller slipp en `.step`- eller `.stp`-modell i konvertereren. Konverteringen skjer i nettleseren, og filen blir på enheten din. Eksporter sammenstillingen som én STEP-fil som inneholder alle delene. Velg **Prøv et eksempel** for å konvertere monteringsbraketten. Velg deretter **Last ned GLB**, og åpne resultatet i [GLB- og glTF-viseren](../gltf-viewer/).
 
 ## Kontroller målestokk og orientering
 

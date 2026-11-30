@@ -1,6 +1,6 @@
 ## STEP oder STP in GLB umwandeln
 
-Wähle **Datei öffnen** oder ziehe ein `.step`- oder `.stp`-Modell in den Konverter. Die Umwandlung läuft im Browser und die Datei bleibt auf deinem Gerät. Mit **Beispiel ausprobieren** wandelst du den Montagewinkel um. Wähle dann **GLB herunterladen** und öffne das Ergebnis im [GLB- und glTF-Betrachter](../gltf-viewer/).
+Wähle **Datei öffnen** oder ziehe ein `.step`- oder `.stp`-Modell in den Konverter. Die Umwandlung läuft im Browser und die Datei bleibt auf deinem Gerät. Exportiere eine Baugruppe mitsamt allen Bauteilen in eine einzige STEP-Datei. Mit **Beispiel ausprobieren** wandelst du den Montagewinkel um. Wähle dann **GLB herunterladen** und öffne das Ergebnis im [GLB- und glTF-Betrachter](../gltf-viewer/).
 
 ## Maßstab und Ausrichtung prüfen
 

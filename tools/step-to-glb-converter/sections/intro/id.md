@@ -1,6 +1,6 @@
 ## Konversi STEP atau STP ke GLB
 
-Pilih **Buka file** atau seret model `.step` atau `.stp` ke konverter. Konversi berlangsung di browser dan file tetap di perangkat Anda. Pilih **Coba contoh** untuk mengonversi braket pemasangan, lalu pilih **Unduh GLB** dan buka hasilnya di [Penampil GLB / glTF](../gltf-viewer/).
+Pilih **Buka file** atau seret model `.step` atau `.stp` ke konverter. Konversi berlangsung di browser dan file tetap di perangkat Anda. Ekspor rakitan beserta semua komponennya dalam satu file STEP. Pilih **Coba contoh** untuk mengonversi braket pemasangan, lalu pilih **Unduh GLB** dan buka hasilnya di [Penampil GLB / glTF](../gltf-viewer/).
 
 ## Periksa skala dan orientasi
 

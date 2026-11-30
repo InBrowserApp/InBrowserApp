@@ -1,6 +1,6 @@
 ## Konvertera STEP eller STP till GLB
 
-Välj **Öppna fil** eller släpp en modell med filändelsen `.step` eller `.stp` i konverteraren. Konverteringen sker i webbläsaren och filen stannar på din enhet. Välj **Prova ett exempel** för att konvertera monteringsbeslaget. Välj sedan **Ladda ner GLB** och öppna resultatet i [GLB- och glTF-visaren](../gltf-viewer/).
+Välj **Öppna fil** eller släpp en modell med filändelsen `.step` eller `.stp` i konverteraren. Konverteringen sker i webbläsaren och filen stannar på din enhet. Exportera sammanställningen som en enda STEP-fil som innehåller alla delar. Välj **Prova ett exempel** för att konvertera monteringsbeslaget. Välj sedan **Ladda ner GLB** och öppna resultatet i [GLB- och glTF-visaren](../gltf-viewer/).
 
 ## Kontrollera skala och orientering
 

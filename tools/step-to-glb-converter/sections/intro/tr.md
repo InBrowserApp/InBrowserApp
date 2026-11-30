@@ -1,6 +1,6 @@
 ## STEP veya STP dosyası GLB’ye nasıl dönüştürülür?
 
-**Dosya aç** düğmesine tıklayın veya `.step` ya da `.stp` modelini dönüştürücüye bırakın. Dönüştürme tarayıcınızda yapılır ve dosya cihazınızda kalır. Montaj braketini dönüştürmek için **Örnek dene** düğmesine tıklayın. Ardından **GLB indir** düğmesine tıklayın ve sonucu [GLB / glTF Görüntüleyici](../gltf-viewer/) ile açın.
+**Dosya aç** düğmesine tıklayın veya `.step` ya da `.stp` modelini dönüştürücüye bırakın. Dönüştürme tarayıcınızda yapılır ve dosya cihazınızda kalır. Montajı tüm parçalarını içeren tek bir STEP dosyası olarak dışa aktarın. Montaj braketini dönüştürmek için **Örnek dene** düğmesine tıklayın. Ardından **GLB indir** düğmesine tıklayın ve sonucu [GLB / glTF Görüntüleyici](../gltf-viewer/) ile açın.
 
 ## Ölçeği ve yönü kontrol etme
 

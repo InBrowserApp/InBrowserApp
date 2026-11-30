@@ -1,6 +1,6 @@
 ## STEP of STP naar GLB converteren
 
-Kies **Bestand openen** of sleep een `.step`- of `.stp`-model naar de converter. De conversie gebeurt in je browser en het bestand blijft op je apparaat. Kies **Voorbeeld proberen** om de montagebeugel te converteren. Kies daarna **GLB downloaden** en open het resultaat in de [GLB- en glTF-viewer](../gltf-viewer/).
+Kies **Bestand openen** of sleep een `.step`- of `.stp`-model naar de converter. De conversie gebeurt in je browser en het bestand blijft op je apparaat. Exporteer een samenstelling met alle onderdelen in één STEP-bestand. Kies **Voorbeeld proberen** om de montagebeugel te converteren. Kies daarna **GLB downloaden** en open het resultaat in de [GLB- en glTF-viewer](../gltf-viewer/).
 
 ## Schaal en oriëntatie controleren
 

@@ -1,6 +1,6 @@
 ## Convertir STEP o STP a GLB
 
-Pulsa **Abrir archivo** o suelta un modelo `.step` o `.stp` en el conversor. La conversión se realiza en tu navegador y el archivo permanece en tu dispositivo. Pulsa **Probar un ejemplo** para convertir el soporte de montaje. Después, pulsa **Descargar GLB** y abre el resultado en el [Visor de GLB / glTF](../gltf-viewer/).
+Pulsa **Abrir archivo** o suelta un modelo `.step` o `.stp` en el conversor. La conversión se realiza en tu navegador y el archivo permanece en tu dispositivo. Exporta el ensamblaje con todas sus piezas en un único archivo STEP. Pulsa **Probar un ejemplo** para convertir el soporte de montaje. Después, pulsa **Descargar GLB** y abre el resultado en el [Visor de GLB / glTF](../gltf-viewer/).
 
 ## Comprobar la escala y la orientación
 

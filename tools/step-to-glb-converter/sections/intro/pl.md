@@ -1,6 +1,6 @@
 ## Jak przekonwertować STEP lub STP na GLB
 
-Kliknij **Otwórz plik** lub upuść model `.step` albo `.stp` w obszarze konwertera. Konwersja odbywa się w przeglądarce, a plik pozostaje na urządzeniu. Kliknij **Wypróbuj przykład**, aby przekonwertować model wspornika montażowego. Następnie kliknij **Pobierz GLB** i otwórz wynik w [przeglądarce plików GLB i glTF](../gltf-viewer/).
+Kliknij **Otwórz plik** lub upuść model `.step` albo `.stp` w obszarze konwertera. Konwersja odbywa się w przeglądarce, a plik pozostaje na urządzeniu. Wyeksportuj zespół jako jeden plik STEP zawierający wszystkie części. Kliknij **Wypróbuj przykład**, aby przekonwertować model wspornika montażowego. Następnie kliknij **Pobierz GLB** i otwórz wynik w [przeglądarce plików GLB i glTF](../gltf-viewer/).
 
 ## Sprawdzanie skali i orientacji
 

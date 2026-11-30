@@ -1,6 +1,6 @@
 ## Chuyển STEP hoặc STP sang GLB
 
-Chọn **Mở tệp** hoặc thả mô hình `.step` hay `.stp` vào trình chuyển đổi. Quá trình chuyển đổi diễn ra ngay trong trình duyệt và tệp được giữ trên thiết bị của bạn. Chọn **Thử ví dụ** để chuyển đổi mô hình giá đỡ mẫu, sau đó chọn **Tải xuống GLB** và mở kết quả bằng [Trình xem GLB / glTF](../gltf-viewer/).
+Chọn **Mở tệp** hoặc thả mô hình `.step` hay `.stp` vào trình chuyển đổi. Quá trình chuyển đổi diễn ra ngay trong trình duyệt và tệp được giữ trên thiết bị của bạn. Khi xuất cụm lắp ráp, hãy đưa tất cả chi tiết vào cùng một tệp STEP. Chọn **Thử ví dụ** để chuyển đổi mô hình giá đỡ mẫu, sau đó chọn **Tải xuống GLB** và mở kết quả bằng [Trình xem GLB / glTF](../gltf-viewer/).
 
 ## Kiểm tra tỷ lệ và hướng
 
