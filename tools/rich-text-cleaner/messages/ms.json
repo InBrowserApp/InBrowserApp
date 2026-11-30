@@ -1,0 +1,15 @@
+{
+  "editor": "Penyunting teks",
+  "placeholder": "Tampal teks daripada dokumen atau laman web di sini",
+  "example": "Cuba contoh",
+  "exampleTitle": "Nota projek",
+  "exampleFirst": "Semak draf",
+  "exampleSecond": "Kongsi versi akhir",
+  "clear": "Kosongkan",
+  "copyRich": "Salin teks berformat",
+  "copyPlain": "Salin teks biasa",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "richFailed": "Teks berformat tidak dapat disalin. Cuba salin teks biasa.",
+  "noText": "Tiada teks dalam papan klip untuk ditampal."
+}

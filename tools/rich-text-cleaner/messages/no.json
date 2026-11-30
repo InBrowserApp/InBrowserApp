@@ -1,0 +1,15 @@
+{
+  "editor": "Tekstredigering",
+  "placeholder": "Lim inn tekst fra et dokument eller en nettside her",
+  "example": "Prøv et eksempel",
+  "exampleTitle": "Prosjektnotater",
+  "exampleFirst": "Se gjennom utkastet",
+  "exampleSecond": "Del den endelige versjonen",
+  "clear": "Tøm",
+  "copyRich": "Kopier formatert tekst",
+  "copyPlain": "Kopier ren tekst",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "richFailed": "Kunne ikke kopiere formatert tekst. Prøv å kopiere ren tekst.",
+  "noText": "Utklippstavlen inneholdt ingen tekst å lime inn."
+}

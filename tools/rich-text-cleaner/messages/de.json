@@ -1,0 +1,15 @@
+{
+  "editor": "Texteditor",
+  "placeholder": "Text aus einem Dokument oder einer Webseite hier einfügen",
+  "example": "Beispiel ausprobieren",
+  "exampleTitle": "Projektnotizen",
+  "exampleFirst": "Entwurf prüfen",
+  "exampleSecond": "Endfassung teilen",
+  "clear": "Leeren",
+  "copyRich": "Formatierten Text kopieren",
+  "copyPlain": "Reinen Text kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "richFailed": "Der formatierte Text konnte nicht kopiert werden. Versuche es mit reinem Text.",
+  "noText": "Die Zwischenablage enthielt keinen Text zum Einfügen."
+}

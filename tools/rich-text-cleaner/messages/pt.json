@@ -1,0 +1,15 @@
+{
+  "editor": "Editor de texto",
+  "placeholder": "Cole aqui o texto de um documento ou de uma página da web",
+  "example": "Testar com um exemplo",
+  "exampleTitle": "Anotações do projeto",
+  "exampleFirst": "Revisar o rascunho",
+  "exampleSecond": "Compartilhar a versão final",
+  "clear": "Limpar",
+  "copyRich": "Copiar texto formatado",
+  "copyPlain": "Copiar texto simples",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar",
+  "richFailed": "Não foi possível copiar o texto formatado. Tente copiar o texto simples.",
+  "noText": "Não havia texto na área de transferência para colar."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Czyszczenie formatowania wklejanego tekstu",
+  "description": "Usuń czcionki, kolory i style układu z wklejonego tekstu. Zachowaj nagłówki, listy, linki i wyróżnienia, a następnie skopiuj wynik z formatowaniem lub jako zwykły tekst."
+}

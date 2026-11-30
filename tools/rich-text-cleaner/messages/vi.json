@@ -1,0 +1,15 @@
+{
+  "editor": "Trình chỉnh sửa văn bản",
+  "placeholder": "Dán nội dung từ tài liệu hoặc trang web vào đây",
+  "example": "Thử ví dụ",
+  "exampleTitle": "Ghi chú dự án",
+  "exampleFirst": "Xem lại bản nháp",
+  "exampleSecond": "Chia sẻ bản cuối cùng",
+  "clear": "Xóa nội dung",
+  "copyRich": "Sao chép văn bản có định dạng",
+  "copyPlain": "Sao chép văn bản thuần",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép",
+  "richFailed": "Không thể sao chép văn bản có định dạng. Hãy thử sao chép văn bản thuần.",
+  "noText": "Bộ nhớ tạm không có văn bản để dán."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Rich Text Paste Cleaner",
+  "description": "Remove fonts, colors, and layout styles from pasted rich text. Keep headings, lists, links, and emphasis, then copy clean rich text or plain text."
+}

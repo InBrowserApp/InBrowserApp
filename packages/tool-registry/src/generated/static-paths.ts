@@ -34962,6 +34962,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rich-text-cleaner",
+    language: "ar",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "de",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "en",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "es",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "fr",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "he",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "hi",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "id",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "it",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "ja",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "ko",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "ms",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "nl",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "no",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "pl",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "pt",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "ru",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "sv",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "th",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "tr",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "vi",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "zh-CN",
+  },
+  {
+    slug: "rich-text-cleaner",
+    language: "zh-TW",
+  },
+  {
     slug: "ripemd128-hash-text-or-file",
     language: "ar",
   },

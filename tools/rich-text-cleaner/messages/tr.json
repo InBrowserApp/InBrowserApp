@@ -1,0 +1,15 @@
+{
+  "editor": "Metin düzenleyici",
+  "placeholder": "Belge veya web sayfasındaki metni buraya yapıştırın",
+  "example": "Örneği dene",
+  "exampleTitle": "Proje notları",
+  "exampleFirst": "Taslağı gözden geçir",
+  "exampleSecond": "Son sürümü paylaş",
+  "clear": "Temizle",
+  "copyRich": "Biçimli metni kopyala",
+  "copyPlain": "Düz metni kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "richFailed": "Biçimli metin kopyalanamadı. Düz metni kopyalamayı deneyin.",
+  "noText": "Panoda yapıştırılacak metin yok."
+}

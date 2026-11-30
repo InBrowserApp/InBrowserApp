@@ -1,0 +1,15 @@
+{
+  "editor": "Éditeur de texte",
+  "placeholder": "Collez ici le texte d’un document ou d’une page web",
+  "example": "Essayer un exemple",
+  "exampleTitle": "Notes du projet",
+  "exampleFirst": "Relire le brouillon",
+  "exampleSecond": "Partager la version finale",
+  "clear": "Effacer",
+  "copyRich": "Copier avec la mise en forme",
+  "copyPlain": "Copier le texte brut",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie",
+  "richFailed": "Impossible de copier avec la mise en forme. Essayez de copier le texte brut.",
+  "noText": "Le presse-papiers ne contenait aucun texte à coller."
+}

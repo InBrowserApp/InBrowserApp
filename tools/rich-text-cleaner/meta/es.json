@@ -1,0 +1,4 @@
+{
+  "name": "Limpiador de formato al pegar",
+  "description": "Quita fuentes, colores y estilos de diseño del texto con formato que pegues. Conserva encabezados, listas, enlaces y énfasis, y copia el resultado con formato o como texto sin formato."
+}

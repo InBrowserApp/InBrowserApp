@@ -1,0 +1,15 @@
+{
+  "editor": "Editor di testo",
+  "placeholder": "Incolla qui il testo di un documento o di una pagina web",
+  "example": "Prova un esempio",
+  "exampleTitle": "Note del progetto",
+  "exampleFirst": "Rivedi la bozza",
+  "exampleSecond": "Condividi la versione finale",
+  "clear": "Cancella",
+  "copyRich": "Copia con formattazione",
+  "copyPlain": "Copia senza formattazione",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare",
+  "richFailed": "Impossibile copiare con formattazione. Prova a copiare senza formattazione.",
+  "noText": "Negli appunti non c’era testo da incollare."
+}

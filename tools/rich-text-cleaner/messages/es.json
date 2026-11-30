@@ -1,0 +1,15 @@
+{
+  "editor": "Editor de texto",
+  "placeholder": "Pega aquí texto de un documento o una página web",
+  "example": "Probar con un ejemplo",
+  "exampleTitle": "Notas del proyecto",
+  "exampleFirst": "Revisar el borrador",
+  "exampleSecond": "Compartir la versión final",
+  "clear": "Borrar",
+  "copyRich": "Copiar con formato",
+  "copyPlain": "Copiar sin formato",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "richFailed": "No se pudo copiar con formato. Prueba a copiar sin formato.",
+  "noText": "El portapapeles no contenía texto para pegar."
+}
