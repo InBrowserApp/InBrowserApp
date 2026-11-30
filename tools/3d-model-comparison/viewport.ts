@@ -12,7 +12,7 @@ import { millimetersPerUnit } from "./core/scale"
 import type { SourceUnit } from "./core/scale"
 import type { ComparisonModel } from "./load-comparison"
 
-export type ComparisonSide = {
+type ComparisonSide = {
   model?: ComparisonModel
   unit: SourceUnit
   zUp: boolean

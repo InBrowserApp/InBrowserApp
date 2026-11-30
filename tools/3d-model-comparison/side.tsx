@@ -1,14 +1,19 @@
 import { useEffect, useId, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Box } from "@workspace/ui/icons"
-import { millimetersPerUnit } from "./core/scale"
 
 import type { SourceUnit } from "./core/scale"
 import type { ComparisonModel } from "./load-comparison"
 import type Messages from "./messages/en.json"
 
 const acceptModels = ".stl,.obj,.glb,.3mf"
-const units = Object.keys(millimetersPerUnit) as SourceUnit[]
+const units = {
+  millimeter: "mm",
+  centimeter: "cm",
+  meter: "m",
+  inch: "in",
+} satisfies Record<SourceUnit, string>
+const unitOptions = Object.entries(units) as [SourceUnit, string][]
 const selectClass =
   "min-h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 py-1 text-sm font-normal outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 sm:min-h-9"
 
@@ -109,14 +114,15 @@ export function SideInput({
             {m.sourceUnits}
             <select
               value={side.unit}
+              title={m[side.unit]}
               className={selectClass}
               onChange={(event) =>
                 side.setUnit(event.currentTarget.value as SourceUnit)
               }
             >
-              {units.map((unit) => (
-                <option key={unit} value={unit}>
-                  {m[unit]}
+              {unitOptions.map(([unit, symbol]) => (
+                <option key={unit} value={unit} aria-label={m[unit]}>
+                  {symbol}
                 </option>
               ))}
             </select>
