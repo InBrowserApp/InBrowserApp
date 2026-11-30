@@ -23,8 +23,7 @@ type Ready = {
   status: "ready"
   source: LosslessAudio
   target: Format
-  work?: "converting" | "failed"
-  output?: Blob
+  result?: "converting" | "failed" | Blob
 }
 
 type State =
@@ -32,7 +31,7 @@ type State =
   | { status: "error"; key: "readError" | "unsupported" }
   | Ready
 
-const formatOrder = ["flac", "wav", "alac"] as const
+const formatOrder = Object.keys(formats) as Format[]
 
 export default function LosslessAudioConverter({
   messages: m,
@@ -74,28 +73,24 @@ export default function LosslessAudioConverter({
 
   async function convert(ready: Ready) {
     const signal = request.current!.signal
-    const next = {
-      status: "ready",
-      source: ready.source,
-      target: ready.target,
-    } as const
-    setState({ ...next, work: "converting" })
+    setState({ ...ready, result: "converting" })
     try {
       const output = await ready.source.convert(ready.target)
-      if (!signal.aborted) setState({ ...next, output })
+      if (!signal.aborted) setState({ ...ready, result: output })
     } catch {
-      if (!signal.aborted) setState({ ...next, work: "failed" })
+      if (!signal.aborted) setState({ ...ready, result: "failed" })
     }
   }
 
   const ready = state.status === "ready" ? state : null
-  const converting = ready?.work === "converting"
+  const converting = ready?.result === "converting"
+  const output = ready?.result instanceof Blob ? ready.result : null
   const progress =
     state.status === "reading" ? m.reading : converting ? m.converting : null
   const error =
     state.status === "error"
       ? m[state.key]
-      : ready?.work === "failed"
+      : ready?.result === "failed"
         ? m.convertError
         : null
   const number = new Intl.NumberFormat(lang)
@@ -166,9 +161,9 @@ export default function LosslessAudioConverter({
                         checked={ready.target === format}
                         onChange={() =>
                           setState({
-                            status: "ready",
-                            source: ready.source,
+                            ...ready,
                             target: format,
+                            result: undefined,
                           })
                         }
                         className="size-4 shrink-0 accent-primary"
@@ -179,14 +174,14 @@ export default function LosslessAudioConverter({
               </div>
             </fieldset>
             <div className="flex flex-wrap gap-2 border-t pt-4">
-              {ready.output ? (
+              {output ? (
                 <Button
                   type="button"
                   className="min-h-11 w-full sm:w-auto"
                   onClick={() => {
                     const { extension } = formats[ready.target]
                     downloadBlob(
-                      ready.output!,
+                      output,
                       `${name.replace(/\.[^.]+$/, "")}.${extension}`
                     )
                   }}
@@ -220,7 +215,7 @@ export default function LosslessAudioConverter({
             />
             {progress}
           </>
-        ) : ready?.output ? (
+        ) : output ? (
           m.ready
         ) : null}
       </div>
