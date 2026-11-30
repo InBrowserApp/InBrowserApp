@@ -134,6 +134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Подавление шума в аудио",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "Аудиорекордер",
     slug: "audio-recorder",
   },

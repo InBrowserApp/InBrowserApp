@@ -134,6 +134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Pengurangan Kebisingan Audio",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "Perekam Audio",
     slug: "audio-recorder",
   },

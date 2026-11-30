@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Elegir archivo de audio",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "o arrastra un archivo de audio aquí",
+  "privacy": "Tu audio se queda en tu dispositivo.",
+  "strength": "Intensidad de la reducción",
+  "light": "Suave",
+  "medium": "Media",
+  "strong": "Fuerte",
+  "reduce": "Reducir ruido",
+  "cancel": "Cancelar",
+  "processing": "Reduciendo el ruido de fondo…",
+  "ready": "El audio procesado está listo.",
+  "error": "No se pudo procesar el audio. Prueba con un WAV u otro archivo de audio.",
+  "listen": "Comparar audio",
+  "original": "Original",
+  "cleaned": "Con menos ruido",
+  "download": "Descargar WAV con menos ruido"
+}

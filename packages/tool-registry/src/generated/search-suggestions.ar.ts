@@ -134,6 +134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "تقليل ضجيج الخلفية في الصوت",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "مسجل الصوت",
     slug: "audio-recorder",
   },

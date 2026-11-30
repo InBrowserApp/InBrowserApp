@@ -134,6 +134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "הפחתת רעשי רקע מהקלטות",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "מקליט שמע",
     slug: "audio-recorder",
   },

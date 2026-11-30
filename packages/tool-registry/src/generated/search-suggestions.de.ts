@@ -134,6 +134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Hintergrundrauschen reduzieren",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "Audiorecorder",
     slug: "audio-recorder",
   },

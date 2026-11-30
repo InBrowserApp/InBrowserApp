@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Chọn tệp âm thanh",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp âm thanh vào đây",
+  "privacy": "Âm thanh của bạn luôn ở trên thiết bị.",
+  "strength": "Mức giảm nhiễu",
+  "light": "Nhẹ",
+  "medium": "Trung bình",
+  "strong": "Mạnh",
+  "reduce": "Giảm nhiễu",
+  "cancel": "Hủy",
+  "processing": "Đang giảm nhiễu nền…",
+  "ready": "Âm thanh đã xử lý sẵn sàng.",
+  "error": "Không thể xử lý âm thanh này. Hãy thử tệp WAV hoặc tệp âm thanh khác.",
+  "listen": "So sánh âm thanh",
+  "original": "Bản gốc",
+  "cleaned": "Đã giảm nhiễu",
+  "download": "Tải xuống WAV đã xử lý"
+}

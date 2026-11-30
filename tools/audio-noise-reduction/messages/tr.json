@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Ses dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya bir ses dosyasını buraya bırakın",
+  "privacy": "Ses dosyanız cihazınızda kalır.",
+  "strength": "Gürültü azaltma düzeyi",
+  "light": "Hafif",
+  "medium": "Orta",
+  "strong": "Güçlü",
+  "reduce": "Gürültüyü azalt",
+  "cancel": "İptal et",
+  "processing": "Arka plan gürültüsü azaltılıyor…",
+  "ready": "İşlenmiş ses hazır.",
+  "error": "Bu ses dosyası işlenemedi. Bir WAV dosyası veya başka bir ses dosyası deneyin.",
+  "listen": "Sesleri karşılaştır",
+  "original": "Özgün kayıt",
+  "cleaned": "Gürültüsü azaltılmış",
+  "download": "İşlenmiş WAV’ı indir"
+}

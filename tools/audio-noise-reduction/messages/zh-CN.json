@@ -1,0 +1,19 @@
+{
+  "chooseFile": "选择音频文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将音频文件拖放到此处",
+  "privacy": "音频始终保留在您的设备上。",
+  "strength": "降噪强度",
+  "light": "轻度",
+  "medium": "中度",
+  "strong": "强力",
+  "reduce": "开始降噪",
+  "cancel": "取消",
+  "processing": "正在降低背景噪声…",
+  "ready": "降噪后的音频已准备就绪。",
+  "error": "无法处理此音频。请尝试 WAV 或其他音频文件。",
+  "listen": "对比音频",
+  "original": "原始音频",
+  "cleaned": "降噪后",
+  "download": "下载降噪后的 WAV"
+}

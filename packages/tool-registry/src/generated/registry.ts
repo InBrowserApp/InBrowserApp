@@ -3344,6 +3344,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "audio-noise-reduction",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "audio",
+      "noise",
+      "reduction",
+      "denoise",
+      "background",
+      "hiss",
+      "wav",
+    ],
+    locales: {
+      ar: {
+        name: "تقليل ضجيج الخلفية في الصوت",
+        description:
+          "خفّف الأزيز المستمر وصوت المراوح في التسجيلات. قارن الأصل بالتسجيل بعد المعالجة عند نقطة التشغيل نفسها، ثم نزّل النتيجة بصيغة WAV.",
+      },
+      de: {
+        name: "Hintergrundrauschen reduzieren",
+        description:
+          "Dämpfe gleichmäßiges Rauschen und Lüftergeräusche in Audioaufnahmen. Vergleiche Original und Ergebnis an derselben Stelle und lade die bearbeitete WAV herunter.",
+      },
+      en: {
+        name: "Audio Noise Reduction",
+        description:
+          "Reduce steady background hiss and fan noise in audio. Compare the original and cleaned recording at the same playback position, then download a WAV.",
+      },
+      es: {
+        name: "Reducción de ruido en audio",
+        description:
+          "Reduce el siseo constante y el ruido de ventiladores. Compara la grabación original y la procesada desde el mismo punto y descarga el resultado en WAV.",
+      },
+      fr: {
+        name: "Réduction du bruit audio",
+        description:
+          "Atténuez le souffle et le bruit de ventilation dans vos enregistrements. Comparez l’original et l’audio traité au même point de lecture, puis téléchargez le WAV.",
+      },
+      he: {
+        name: "הפחתת רעשי רקע מהקלטות",
+        description:
+          "הפחיתו רחשים קבועים ורעשי מאוורר בהקלטות. השוו בין המקור לתוצאה מאותה נקודה בהשמעה, ואז הורידו קובץ WAV.",
+      },
+      hi: {
+        name: "ऑडियो शोर कम करें",
+        description:
+          "ऑडियो में लगातार आने वाली सिसकारी और पंखे का शोर कम करें। मूल और साफ़ की गई रिकॉर्डिंग को एक ही स्थान से सुनकर तुलना करें, फिर WAV डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengurangan Kebisingan Audio",
+        description:
+          "Kurangi desis latar dan suara kipas yang konstan dalam audio. Bandingkan rekaman asli dan yang telah dibersihkan pada posisi pemutaran yang sama, lalu unduh WAV.",
+      },
+      it: {
+        name: "Riduci il rumore di fondo",
+        description:
+          "Attenua fruscii e rumori costanti come quelli delle ventole. Confronta l’originale e l’audio filtrato dallo stesso punto, poi scarica il WAV.",
+      },
+      ja: {
+        name: "音声ノイズ軽減",
+        description:
+          "音声に含まれる一定のヒスノイズやファンの音を軽減します。元の録音と処理後の音声を同じ位置から比較し、WAVをダウンロードできます。",
+      },
+      ko: {
+        name: "오디오 노이즈 감소",
+        description:
+          "오디오에서 일정하게 이어지는 히스 노이즈와 팬 소음을 줄입니다. 원본과 처리한 녹음을 같은 재생 위치에서 비교한 다음 WAV를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengurangan Hingar Audio",
+        description:
+          "Kurangkan desiran latar dan bunyi kipas yang berterusan dalam audio. Bandingkan rakaman asal dan yang telah dibersihkan pada kedudukan main balik yang sama, kemudian muat turun WAV.",
+      },
+      nl: {
+        name: "Ruisonderdrukking voor audio",
+        description:
+          "Verminder aanhoudende ruis en ventilatorgeluid in opnamen. Vergelijk de originele en bewerkte opname vanaf hetzelfde afspeelpunt en download het resultaat als WAV.",
+      },
+      no: {
+        name: "Støyreduksjon for lydfiler",
+        description:
+          "Demp jevnt bakgrunnssus og viftestøy. Sammenlign originalen med det behandlede opptaket fra samme sted, og last ned resultatet som WAV.",
+      },
+      pl: {
+        name: "Redukcja szumu w nagraniach",
+        description:
+          "Ogranicz jednostajny szum tła i hałas wentylatora. Porównaj oryginał z wersją odszumioną od tego samego momentu i pobierz wynik w formacie WAV.",
+      },
+      pt: {
+        name: "Redução de ruído em áudio",
+        description:
+          "Atenue o ruído constante de fundo, como o chiado ou o som de ventoinhas. Compare o original e o áudio tratado no mesmo ponto e transfira o WAV.",
+      },
+      ru: {
+        name: "Подавление шума в аудио",
+        description:
+          "Уменьшите постоянное шипение и шум вентилятора в аудио. Прослушайте один и тот же фрагмент до и после обработки, затем скачайте WAV.",
+      },
+      sv: {
+        name: "Brusreducering för ljudfiler",
+        description:
+          "Dämpa jämnt bakgrundsbrus och fläktljud. Jämför originalet med det bearbetade ljudet från samma punkt i inspelningen och ladda ner resultatet som WAV.",
+      },
+      th: {
+        name: "ลดเสียงรบกวนในไฟล์เสียง",
+        description:
+          "ลดเสียงซ่าและเสียงพัดลมที่ดังต่อเนื่องในไฟล์เสียง เปรียบเทียบเสียงต้นฉบับกับเสียงที่ลดเสียงรบกวนแล้ว ณ จุดเล่นเดียวกัน แล้วดาวน์โหลดเป็น WAV",
+      },
+      tr: {
+        name: "Ses Kaydında Gürültü Azaltma",
+        description:
+          "Ses kaydındaki sürekli tıslama ve fan sesini azaltın. Özgün kaydı ve işlenmiş sesi aynı noktadan dinleyerek karşılaştırın, ardından WAV olarak indirin.",
+      },
+      vi: {
+        name: "Giảm nhiễu âm thanh",
+        description:
+          "Giảm tiếng xì nền và tiếng quạt đều đặn trong âm thanh. So sánh bản gốc và bản đã xử lý tại cùng vị trí phát, rồi tải xuống tệp WAV.",
+      },
+      "zh-CN": {
+        name: "音频降噪",
+        description:
+          "降低音频中持续的背景嘶声和风扇噪声。在同一播放位置对比原始录音和降噪效果，然后下载 WAV。",
+      },
+      "zh-TW": {
+        name: "音訊降噪",
+        description:
+          "降低音訊中持續的嘶嘶聲和風扇噪音。在相同播放位置比較原始與降噪後的錄音，再下載 WAV。",
+      },
+    },
+  },
+  {
     slug: "audio-recorder",
     category: "audio",
     icon: "mic",
@@ -66282,6 +66413,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "音訊響度標準化",
         description:
           "將 Podcast、音樂或廣播音訊的響度調整至目標 LUFS。在瀏覽器中比較響度和真峰值、預聽結果並下載 WAV。",
+      },
+    },
+  },
+  "audio-noise-reduction": {
+    slug: "audio-noise-reduction",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "audio",
+      "noise",
+      "reduction",
+      "denoise",
+      "background",
+      "hiss",
+      "wav",
+    ],
+    locales: {
+      ar: {
+        name: "تقليل ضجيج الخلفية في الصوت",
+        description:
+          "خفّف الأزيز المستمر وصوت المراوح في التسجيلات. قارن الأصل بالتسجيل بعد المعالجة عند نقطة التشغيل نفسها، ثم نزّل النتيجة بصيغة WAV.",
+      },
+      de: {
+        name: "Hintergrundrauschen reduzieren",
+        description:
+          "Dämpfe gleichmäßiges Rauschen und Lüftergeräusche in Audioaufnahmen. Vergleiche Original und Ergebnis an derselben Stelle und lade die bearbeitete WAV herunter.",
+      },
+      en: {
+        name: "Audio Noise Reduction",
+        description:
+          "Reduce steady background hiss and fan noise in audio. Compare the original and cleaned recording at the same playback position, then download a WAV.",
+      },
+      es: {
+        name: "Reducción de ruido en audio",
+        description:
+          "Reduce el siseo constante y el ruido de ventiladores. Compara la grabación original y la procesada desde el mismo punto y descarga el resultado en WAV.",
+      },
+      fr: {
+        name: "Réduction du bruit audio",
+        description:
+          "Atténuez le souffle et le bruit de ventilation dans vos enregistrements. Comparez l’original et l’audio traité au même point de lecture, puis téléchargez le WAV.",
+      },
+      he: {
+        name: "הפחתת רעשי רקע מהקלטות",
+        description:
+          "הפחיתו רחשים קבועים ורעשי מאוורר בהקלטות. השוו בין המקור לתוצאה מאותה נקודה בהשמעה, ואז הורידו קובץ WAV.",
+      },
+      hi: {
+        name: "ऑडियो शोर कम करें",
+        description:
+          "ऑडियो में लगातार आने वाली सिसकारी और पंखे का शोर कम करें। मूल और साफ़ की गई रिकॉर्डिंग को एक ही स्थान से सुनकर तुलना करें, फिर WAV डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengurangan Kebisingan Audio",
+        description:
+          "Kurangi desis latar dan suara kipas yang konstan dalam audio. Bandingkan rekaman asli dan yang telah dibersihkan pada posisi pemutaran yang sama, lalu unduh WAV.",
+      },
+      it: {
+        name: "Riduci il rumore di fondo",
+        description:
+          "Attenua fruscii e rumori costanti come quelli delle ventole. Confronta l’originale e l’audio filtrato dallo stesso punto, poi scarica il WAV.",
+      },
+      ja: {
+        name: "音声ノイズ軽減",
+        description:
+          "音声に含まれる一定のヒスノイズやファンの音を軽減します。元の録音と処理後の音声を同じ位置から比較し、WAVをダウンロードできます。",
+      },
+      ko: {
+        name: "오디오 노이즈 감소",
+        description:
+          "오디오에서 일정하게 이어지는 히스 노이즈와 팬 소음을 줄입니다. 원본과 처리한 녹음을 같은 재생 위치에서 비교한 다음 WAV를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengurangan Hingar Audio",
+        description:
+          "Kurangkan desiran latar dan bunyi kipas yang berterusan dalam audio. Bandingkan rakaman asal dan yang telah dibersihkan pada kedudukan main balik yang sama, kemudian muat turun WAV.",
+      },
+      nl: {
+        name: "Ruisonderdrukking voor audio",
+        description:
+          "Verminder aanhoudende ruis en ventilatorgeluid in opnamen. Vergelijk de originele en bewerkte opname vanaf hetzelfde afspeelpunt en download het resultaat als WAV.",
+      },
+      no: {
+        name: "Støyreduksjon for lydfiler",
+        description:
+          "Demp jevnt bakgrunnssus og viftestøy. Sammenlign originalen med det behandlede opptaket fra samme sted, og last ned resultatet som WAV.",
+      },
+      pl: {
+        name: "Redukcja szumu w nagraniach",
+        description:
+          "Ogranicz jednostajny szum tła i hałas wentylatora. Porównaj oryginał z wersją odszumioną od tego samego momentu i pobierz wynik w formacie WAV.",
+      },
+      pt: {
+        name: "Redução de ruído em áudio",
+        description:
+          "Atenue o ruído constante de fundo, como o chiado ou o som de ventoinhas. Compare o original e o áudio tratado no mesmo ponto e transfira o WAV.",
+      },
+      ru: {
+        name: "Подавление шума в аудио",
+        description:
+          "Уменьшите постоянное шипение и шум вентилятора в аудио. Прослушайте один и тот же фрагмент до и после обработки, затем скачайте WAV.",
+      },
+      sv: {
+        name: "Brusreducering för ljudfiler",
+        description:
+          "Dämpa jämnt bakgrundsbrus och fläktljud. Jämför originalet med det bearbetade ljudet från samma punkt i inspelningen och ladda ner resultatet som WAV.",
+      },
+      th: {
+        name: "ลดเสียงรบกวนในไฟล์เสียง",
+        description:
+          "ลดเสียงซ่าและเสียงพัดลมที่ดังต่อเนื่องในไฟล์เสียง เปรียบเทียบเสียงต้นฉบับกับเสียงที่ลดเสียงรบกวนแล้ว ณ จุดเล่นเดียวกัน แล้วดาวน์โหลดเป็น WAV",
+      },
+      tr: {
+        name: "Ses Kaydında Gürültü Azaltma",
+        description:
+          "Ses kaydındaki sürekli tıslama ve fan sesini azaltın. Özgün kaydı ve işlenmiş sesi aynı noktadan dinleyerek karşılaştırın, ardından WAV olarak indirin.",
+      },
+      vi: {
+        name: "Giảm nhiễu âm thanh",
+        description:
+          "Giảm tiếng xì nền và tiếng quạt đều đặn trong âm thanh. So sánh bản gốc và bản đã xử lý tại cùng vị trí phát, rồi tải xuống tệp WAV.",
+      },
+      "zh-CN": {
+        name: "音频降噪",
+        description:
+          "降低音频中持续的背景嘶声和风扇噪声。在同一播放位置对比原始录音和降噪效果，然后下载 WAV。",
+      },
+      "zh-TW": {
+        name: "音訊降噪",
+        description:
+          "降低音訊中持續的嘶嘶聲和風扇噪音。在相同播放位置比較原始與降噪後的錄音，再下載 WAV。",
       },
     },
   },

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Velg en lydfil",
+  "changeFile": "Bytt fil",
+  "dropHint": "eller slipp en lydfil her",
+  "privacy": "Lydfilen blir på enheten din.",
+  "strength": "Styrke på støyreduksjonen",
+  "light": "Lett",
+  "medium": "Middels",
+  "strong": "Kraftig",
+  "reduce": "Demp støy",
+  "cancel": "Avbryt",
+  "processing": "Demper bakgrunnsstøy…",
+  "ready": "Det behandlede opptaket er klart.",
+  "error": "Kunne ikke behandle opptaket. Prøv en WAV-fil eller en annen lydfil.",
+  "listen": "Sammenlign opptak",
+  "original": "Original",
+  "cleaned": "Støyredusert",
+  "download": "Last ned støyredusert WAV"
+}

@@ -134,6 +134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "ऑडियो शोर कम करें",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "ऑडियो रिकॉर्डर",
     slug: "audio-recorder",
   },

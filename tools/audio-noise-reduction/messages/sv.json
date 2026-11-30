@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Välj en ljudfil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en ljudfil här",
+  "privacy": "Ljudfilen stannar på din enhet.",
+  "strength": "Brusreduceringens styrka",
+  "light": "Låg",
+  "medium": "Medel",
+  "strong": "Hög",
+  "reduce": "Dämpa brus",
+  "cancel": "Avbryt",
+  "processing": "Dämpar bakgrundsbruset…",
+  "ready": "Det bearbetade ljudet är klart.",
+  "error": "Det gick inte att bearbeta ljudet. Prova en WAV-fil eller en annan ljudfil.",
+  "listen": "Jämför ljudet",
+  "original": "Original",
+  "cleaned": "Med brusreducering",
+  "download": "Ladda ner bearbetad WAV"
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choose an audio file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop an audio file here",
+  "privacy": "Your audio stays on your device.",
+  "strength": "Reduction strength",
+  "light": "Light",
+  "medium": "Medium",
+  "strong": "Strong",
+  "reduce": "Reduce noise",
+  "cancel": "Cancel",
+  "processing": "Reducing background noise…",
+  "ready": "The cleaned audio is ready.",
+  "error": "Could not process this audio. Try a WAV or another audio file.",
+  "listen": "Compare audio",
+  "original": "Original",
+  "cleaned": "Noise reduced",
+  "download": "Download cleaned WAV"
+}

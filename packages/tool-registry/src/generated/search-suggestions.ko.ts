@@ -134,6 +134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "오디오 노이즈 감소",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "오디오 녹음기",
     slug: "audio-recorder",
   },

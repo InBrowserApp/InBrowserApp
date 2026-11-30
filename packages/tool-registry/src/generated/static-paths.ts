@@ -2394,6 +2394,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-noise-reduction",
+    language: "ar",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "de",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "en",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "es",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "fr",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "he",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "hi",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "id",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "it",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "ja",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "ko",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "ms",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "nl",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "no",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "pl",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "pt",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "ru",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "sv",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "th",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "tr",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "vi",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-noise-reduction",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-recorder",
     language: "ar",
   },

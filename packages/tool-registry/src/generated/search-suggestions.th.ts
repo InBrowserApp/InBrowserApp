@@ -134,6 +134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "ลดเสียงรบกวนในไฟล์เสียง",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "เครื่องบันทึกเสียง",
     slug: "audio-recorder",
   },

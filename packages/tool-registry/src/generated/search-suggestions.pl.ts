@@ -134,6 +134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Redukcja szumu w nagraniach",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "Rejestrator audio",
     slug: "audio-recorder",
   },

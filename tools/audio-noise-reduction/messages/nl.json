@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Kies een audiobestand",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een audiobestand hierheen",
+  "privacy": "Je audiobestand blijft op je apparaat.",
+  "strength": "Sterkte van ruisonderdrukking",
+  "light": "Licht",
+  "medium": "Gemiddeld",
+  "strong": "Sterk",
+  "reduce": "Ruis verminderen",
+  "cancel": "Annuleren",
+  "processing": "Achtergrondruis verminderen…",
+  "ready": "De bewerkte audio is klaar.",
+  "error": "Dit audiobestand kan niet worden verwerkt. Probeer een WAV-bestand of een ander audiobestand.",
+  "listen": "Audio vergelijken",
+  "original": "Origineel",
+  "cleaned": "Met ruisonderdrukking",
+  "download": "Bewerkte WAV downloaden"
+}

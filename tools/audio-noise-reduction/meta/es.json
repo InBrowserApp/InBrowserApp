@@ -1,0 +1,4 @@
+{
+  "name": "Reducción de ruido en audio",
+  "description": "Reduce el siseo constante y el ruido de ventiladores. Compara la grabación original y la procesada desde el mismo punto y descarga el resultado en WAV."
+}
