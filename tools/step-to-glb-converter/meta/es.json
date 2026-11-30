@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de STEP a GLB",
+  "description": "Convierte piezas y ensamblajes CAD en formato STEP o STP a GLB en tu navegador. Conserva la posición de las piezas, la escala y los colores compatibles para visores web y 3D."
+}

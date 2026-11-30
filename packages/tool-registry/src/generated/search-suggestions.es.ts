@@ -2099,6 +2099,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Conversor de STEP a GLB",
+    slug: "step-to-glb-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Conversor de STEP a STL",
     slug: "step-to-stl-converter",
   },

@@ -19,3 +19,5 @@ Atur sudut pandang dan tingkat perbesaran sesuai kebutuhan, lalu pilih **Simpan 
 Gunakan [Konverter STEP ke STL](../step-to-stl-converter/) untuk menyiapkan STL biner dengan koordinat dalam milimeter bagi aplikasi slicer.
 
 Buka file CAD `.igs` atau `.iges` di [Penampil IGES](../iges-viewer/) untuk memeriksa permukaan, mengukur jarak, dan menyimpan PNG.
+
+Gunakan [Konverter STEP ke GLB](../step-to-glb-converter/) untuk membagikan model agar dapat dibuka di penampil web atau glTF.

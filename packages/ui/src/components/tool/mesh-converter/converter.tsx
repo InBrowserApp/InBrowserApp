@@ -24,9 +24,11 @@ import type { MeshConverterMessages } from "./messages"
 export default function MeshConverter({
   format,
   messages: m,
+  output,
   units,
 }: {
   format: MeshConversionInput
+  output?: "glb"
   messages: MeshConverterMessages & { unitHint?: string }
   units?: { label: string; options: { value: ThreeMfUnit; label: string }[] }
 }) {
@@ -34,6 +36,7 @@ export default function MeshConverter({
   const selection = useRef<{ file?: File }>(null)
   const [unit, setUnit] = useState<ThreeMfUnit>("millimeter")
   const [dragging, setDragging] = useState(false)
+  const target = output ?? (units ? "3mf" : format === "stl" ? "obj" : "stl")
   const { result, status, run } = useMeshWorker<Blob, ThreeMfUnit>(
     async () =>
       format === "step"
@@ -43,10 +46,14 @@ export default function MeshConverter({
     (file, unit) => ({
       file,
       format,
-      options: units && { target: "3mf", unit },
+      options:
+        target === "glb"
+          ? { target }
+          : target === "3mf"
+            ? { target, unit }
+            : undefined,
     })
   )
-  const target = units ? "3mf" : format === "stl" ? "obj" : "stl"
   const outputName = `${result?.file.name.replace(/\.[^.]*$/, "") || "model"}.${target}`
 
   function convert(file?: File) {

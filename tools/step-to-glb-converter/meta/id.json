@@ -1,0 +1,4 @@
+{
+  "name": "Konverter STEP ke GLB",
+  "description": "Konversi komponen dan rakitan CAD dari STEP atau STP ke model GLB di browser. Pertahankan posisi komponen, skala, dan warna yang didukung untuk penampil web dan 3D."
+}

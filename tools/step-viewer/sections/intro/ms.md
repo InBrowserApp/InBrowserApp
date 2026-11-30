@@ -19,3 +19,5 @@ Tetapkan sudut pandangan dan aras zum yang dikehendaki, kemudian pilih **Simpan 
 Gunakan [Penukar STEP kepada STL](../step-to-stl-converter/) untuk menyediakan STL binari dengan koordinat dalam milimeter bagi perisian penghiris.
 
 Buka fail CAD `.igs` atau `.iges` dalam [Pemapar IGES](../iges-viewer/) untuk memeriksa permukaan, mengukur jarak dan menyimpan imej PNG.
+
+Gunakan [Penukar STEP kepada GLB](../step-to-glb-converter/) untuk berkongsi model agar boleh dibuka dalam pemapar web atau glTF.

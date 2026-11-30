@@ -1,0 +1,4 @@
+{
+  "failed": "Bu dosya dönüştürülemedi. 3B yüzeyler içeren bir STEP veya STP modeli açın.",
+  "unitHint": "GLB, metre birimini kullanır. STEP modelinin Z ekseni GLB modelinde yukarı yönü belirler."
+}

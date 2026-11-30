@@ -1,0 +1,4 @@
+{
+  "failed": "無法轉換此檔案。請開啟包含 3D 曲面的 STEP 或 STP 模型。",
+  "unitHint": "GLB 以公尺為單位。STEP 的 Z 軸在 GLB 中對應朝上的 Y 軸。"
+}

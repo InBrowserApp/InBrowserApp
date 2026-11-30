@@ -1,0 +1,4 @@
+{
+  "name": "STEP-zu-GLB-Konverter",
+  "description": "Wandle STEP- oder STP-Bauteile und -Baugruppen im Browser in ein GLB-Modell um. Teilepositionen, Maßstab und unterstützte Farben bleiben für Web- und 3D-Betrachter erhalten."
+}
