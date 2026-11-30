@@ -17,7 +17,7 @@ import {
   EmptyMedia,
   EmptyTitle,
 } from "@workspace/ui/components/ui/empty"
-import { Download, Film, ImageIcon, Undo2 } from "@workspace/ui/icons"
+import { ArrowLeftRight, Download, Film, ImageIcon } from "@workspace/ui/icons"
 
 import { APNG_ZIP_NAME } from "../core/apng-conversion"
 import { useObjectUrl } from "./object-url"
@@ -32,6 +32,11 @@ type ResultsCardProps = Readonly<{
   locale: string
   messages: GifToApngMessages
 }>
+
+const relatedConversions = [
+  { slug: "apng-to-gif-converter", label: "APNG → GIF", Icon: ArrowLeftRight },
+  { slug: "gif-to-animated-webp-converter", label: "GIF → WebP", Icon: Film },
+] as const
 
 function ResultsCard({
   batchResult,
@@ -95,34 +100,27 @@ function ResultsCard({
           </Empty>
         )}
       </ToolPanelCardContent>
-      {zipUrl && results.length > 1 ? (
-        <ToolPanelCardFooter className="justify-end border-t p-4">
-          <Button asChild>
+      <ToolPanelCardFooter className="flex-col items-stretch gap-2 px-4 py-2">
+        {zipUrl ? (
+          <Button asChild className="self-end">
             <a download={APNG_ZIP_NAME} href={zipUrl}>
               <Download aria-hidden="true" data-icon="inline-start" />
               {messages.downloadZipLabel}
             </a>
           </Button>
-        </ToolPanelCardFooter>
-      ) : null}
-      <ToolPanelCardFooter className="flex-wrap gap-x-5 gap-y-1 px-4 py-2">
-        <a
-          className="inline-flex min-h-10 items-center gap-2 rounded-sm underline underline-offset-4 hover:text-muted-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
-          href={`${toolsPath}/apng-to-gif-converter/`}
-        >
-          <Undo2
-            aria-hidden="true"
-            className="size-4 shrink-0 rtl:-scale-x-100"
-          />
-          <bdi dir="ltr">APNG → GIF</bdi>
-        </a>
-        <a
-          className="inline-flex min-h-10 items-center gap-2 rounded-sm underline underline-offset-4 hover:text-muted-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
-          href={`${toolsPath}/gif-to-animated-webp-converter/`}
-        >
-          <Film aria-hidden="true" className="size-4 shrink-0" />
-          <bdi dir="ltr">GIF → WebP</bdi>
-        </a>
+        ) : null}
+        <div className="flex flex-wrap gap-x-5 gap-y-1">
+          {relatedConversions.map(({ slug, label, Icon }) => (
+            <a
+              className="inline-flex min-h-11 items-center gap-2 rounded-sm underline underline-offset-4 hover:text-muted-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+              href={`${toolsPath}/${slug}/`}
+              key={slug}
+            >
+              <Icon aria-hidden="true" className="size-4 shrink-0" />
+              <bdi dir="ltr">{label}</bdi>
+            </a>
+          ))}
+        </div>
       </ToolPanelCardFooter>
     </ToolPanelCard>
   )
