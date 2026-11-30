@@ -1,4 +1,4 @@
-import MsgReader from "@kenjiuno/msgreader"
+import MsgReaderModule from "@kenjiuno/msgreader"
 import type { FieldsData } from "@kenjiuno/msgreader"
 import PostalMime from "postal-mime"
 import type { Address } from "postal-mime"
@@ -11,6 +11,13 @@ import {
   referencedImage,
 } from "./content"
 import type { Attachment, Email, Notice, ParseOptions } from "./types"
+
+// Browser worker bundles can expose this CommonJS module's default wrapper.
+type MsgReaderConstructor = typeof MsgReaderModule
+const MsgReader =
+  typeof MsgReaderModule === "function"
+    ? MsgReaderModule
+    : (MsgReaderModule as { default: MsgReaderConstructor }).default
 
 export async function parseMsg(
   buffer: ArrayBuffer,
