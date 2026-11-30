@@ -1,0 +1,4 @@
+{
+  "failed": "Could not convert this file. Open a STEP or STP model with 3D surfaces.",
+  "unitHint": "GLB uses meters. The STEP Z axis becomes the up axis in the GLB."
+}

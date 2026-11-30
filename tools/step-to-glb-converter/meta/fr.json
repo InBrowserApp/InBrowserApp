@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur STEP en GLB",
+  "description": "Convertissez vos pièces et assemblages CAO STEP ou STP en modèle GLB dans le navigateur. Conservez la position des pièces, l’échelle et les couleurs prises en charge pour les visionneuses web et 3D."
+}

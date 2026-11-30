@@ -1,0 +1,4 @@
+{
+  "failed": "Het bestand kon niet worden geconverteerd. Open een STEP- of STP-model met 3D-oppervlakken.",
+  "unitHint": "GLB gebruikt meters. De Z-as van het STEP-model wordt de verticale as in het GLB-bestand."
+}

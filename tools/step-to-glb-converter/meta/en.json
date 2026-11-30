@@ -1,0 +1,4 @@
+{
+  "name": "STEP to GLB Converter",
+  "description": "Convert STEP or STP CAD parts and assemblies to a GLB model in your browser. Keep part placement, scale, and supported colors for web and 3D viewers."
+}

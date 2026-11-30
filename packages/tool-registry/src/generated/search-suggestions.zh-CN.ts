@@ -2084,6 +2084,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "STEP 转 GLB 转换器",
+    slug: "step-to-glb-converter",
+  },
+  {
+    category: "3d-cad",
     name: "STEP 转 STL 转换器",
     slug: "step-to-stl-converter",
   },

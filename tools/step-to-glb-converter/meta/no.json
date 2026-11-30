@@ -1,0 +1,4 @@
+{
+  "name": "STEP til GLB-konverterer",
+  "description": "Konverter CAD-deler og sammenstillinger i STEP- eller STP-format til GLB i nettleseren. Behold delenes plassering, målestokken og fargene som støttes, for visning på nett og i 3D-visere."
+}

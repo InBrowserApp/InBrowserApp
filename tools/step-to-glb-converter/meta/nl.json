@@ -1,0 +1,4 @@
+{
+  "name": "STEP naar GLB-converter",
+  "description": "Converteer CAD-onderdelen en -samenstellingen van STEP of STP naar een GLB-model in je browser. Behoud de plaatsing van onderdelen, de schaal en ondersteunde kleuren voor web- en 3D-viewers."
+}

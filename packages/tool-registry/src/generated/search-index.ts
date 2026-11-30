@@ -53131,6 +53131,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "step-to-glb-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "step",
+      "stp",
+      "glb",
+      "gltf",
+      "step to glb",
+      "cad",
+      "mesh",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل STEP إلى GLB",
+        description:
+          "حوّل قطع CAD وتجميعاتها بصيغة STEP أو STP إلى نموذج GLB في متصفحك. احتفظ بمواضع القطع ومقياسها والألوان المدعومة لعرض النموذج على الويب وفي برامج العرض ثلاثية الأبعاد.",
+      },
+      de: {
+        name: "STEP-zu-GLB-Konverter",
+        description:
+          "Wandle STEP- oder STP-Bauteile und -Baugruppen im Browser in ein GLB-Modell um. Teilepositionen, Maßstab und unterstützte Farben bleiben für Web- und 3D-Betrachter erhalten.",
+      },
+      en: {
+        name: "STEP to GLB Converter",
+        description:
+          "Convert STEP or STP CAD parts and assemblies to a GLB model in your browser. Keep part placement, scale, and supported colors for web and 3D viewers.",
+      },
+      es: {
+        name: "Conversor de STEP a GLB",
+        description:
+          "Convierte piezas y ensamblajes CAD en formato STEP o STP a GLB en tu navegador. Conserva la posición de las piezas, la escala y los colores compatibles para visores web y 3D.",
+      },
+      fr: {
+        name: "Convertisseur STEP en GLB",
+        description:
+          "Convertissez vos pièces et assemblages CAO STEP ou STP en modèle GLB dans le navigateur. Conservez la position des pièces, l’échelle et les couleurs prises en charge pour les visionneuses web et 3D.",
+      },
+      he: {
+        name: "ממיר STEP ל־GLB",
+        description:
+          "המירו חלקים ומכלולי CAD בפורמט STEP או STP למודל GLB בדפדפן. שמרו על מיקום החלקים, קנה המידה והצבעים הנתמכים כדי להציג את המודל באינטרנט ובמציגי תלת־ממד.",
+      },
+      hi: {
+        name: "STEP से GLB कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में STEP या STP फ़ॉर्मैट वाले CAD पुर्ज़ों और असेंबली को GLB मॉडल में बदलें। वेब और 3D व्यूअर के लिए पुर्ज़ों की जगह, स्केल और समर्थित रंग बरकरार रखें।",
+      },
+      id: {
+        name: "Konverter STEP ke GLB",
+        description:
+          "Konversi komponen dan rakitan CAD dari STEP atau STP ke model GLB di browser. Pertahankan posisi komponen, skala, dan warna yang didukung untuk penampil web dan 3D.",
+      },
+      it: {
+        name: "Convertitore da STEP a GLB",
+        description:
+          "Converti in GLB parti e assiemi CAD in formato STEP o STP nel browser. Mantieni la posizione delle parti, la scala e i colori supportati per i visualizzatori web e 3D.",
+      },
+      ja: {
+        name: "STEP → GLB 変換",
+        description:
+          "STEP・STP 形式の CAD 部品とアセンブリをブラウザーで GLB モデルに変換します。部品の配置、スケール、対応する色を保持し、ウェブや 3D ビューアーで使えます。",
+      },
+      ko: {
+        name: "STEP → GLB 변환기",
+        description:
+          "브라우저에서 STEP 또는 STP 형식의 CAD 부품과 조립품을 GLB 모델로 변환하세요. 부품 배치, 모델 크기, 지원되는 색상을 유지하여 웹과 3D 뷰어에서 사용할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar STEP kepada GLB",
+        description:
+          "Tukar komponen dan pemasangan CAD daripada STEP atau STP kepada model GLB dalam pelayar. Kekalkan kedudukan komponen, skala dan warna yang disokong untuk pemapar web dan 3D.",
+      },
+      nl: {
+        name: "STEP naar GLB-converter",
+        description:
+          "Converteer CAD-onderdelen en -samenstellingen van STEP of STP naar een GLB-model in je browser. Behoud de plaatsing van onderdelen, de schaal en ondersteunde kleuren voor web- en 3D-viewers.",
+      },
+      no: {
+        name: "STEP til GLB-konverterer",
+        description:
+          "Konverter CAD-deler og sammenstillinger i STEP- eller STP-format til GLB i nettleseren. Behold delenes plassering, målestokken og fargene som støttes, for visning på nett og i 3D-visere.",
+      },
+      pl: {
+        name: "Konwerter STEP na GLB",
+        description:
+          "Konwertuj części i zespoły CAD z formatu STEP lub STP na GLB w przeglądarce. Zachowaj rozmieszczenie części, skalę modelu i obsługiwane kolory do wyświetlania w przeglądarkach modeli 3D.",
+      },
+      pt: {
+        name: "Conversor de STEP para GLB",
+        description:
+          "Converta peças e montagens CAD em formato STEP ou STP para GLB no navegador. Preserve a posição das peças, a escala e as cores compatíveis para visualizadores web e 3D.",
+      },
+      ru: {
+        name: "Конвертер STEP в GLB",
+        description:
+          "Преобразуйте детали и сборки САПР из STEP или STP в GLB прямо в браузере. Сохраняйте расположение деталей, масштаб и поддерживаемые цвета для просмотра в браузере и других 3D-программах.",
+      },
+      sv: {
+        name: "STEP till GLB-konverterare",
+        description:
+          "Konvertera CAD-delar och sammanställningar från STEP eller STP till GLB i webbläsaren. Delarnas placering, modellens skala och färger som stöds följer med till webbvisare och andra 3D-visare.",
+      },
+      th: {
+        name: "โปรแกรมแปลง STEP เป็น GLB",
+        description:
+          "แปลงชิ้นส่วนหรือชุดประกอบ CAD จาก STEP หรือ STP เป็นโมเดล GLB ในเบราว์เซอร์ คงตำแหน่ง ขนาดตามมาตราส่วน และสีที่รองรับไว้สำหรับดูบนเว็บและในโปรแกรมดู 3 มิติ",
+      },
+      tr: {
+        name: "STEP’ten GLB’ye Dönüştürücü",
+        description:
+          "STEP veya STP biçimindeki CAD parçalarını ve montajlarını tarayıcınızda GLB modeline dönüştürün. Web ve 3B görüntüleyiciler için parçaların konumu, modelin ölçeği ve desteklenen renkler korunur.",
+      },
+      vi: {
+        name: "Trình chuyển đổi STEP sang GLB",
+        description:
+          "Chuyển chi tiết và cụm lắp ráp CAD từ STEP hoặc STP sang mô hình GLB ngay trong trình duyệt. Giữ vị trí các chi tiết, tỷ lệ và màu được hỗ trợ để dùng trên web hoặc trong trình xem 3D.",
+      },
+      "zh-CN": {
+        name: "STEP 转 GLB 转换器",
+        description:
+          "在浏览器中将 STEP 或 STP 格式的 CAD 零件和装配体转换为 GLB 模型。保留零件位置、模型比例和受支持的颜色，便于在网页和 3D 查看器中使用。",
+      },
+      "zh-TW": {
+        name: "STEP 轉 GLB 轉換器",
+        description:
+          "在瀏覽器中將 STEP 或 STP 格式的 CAD 零件及組合件轉換為 GLB 模型。保留零件配置、模型比例和支援的色彩，以便在網頁和 3D 檢視器中使用。",
+      },
+    },
+  },
+  {
     slug: "step-to-stl-converter",
     category: "3d-cad",
     icon: "arrow-left-right",

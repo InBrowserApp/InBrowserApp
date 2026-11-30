@@ -1,0 +1,4 @@
+{
+  "failed": "Fail ini tidak dapat ditukar. Buka model STEP atau STP yang mempunyai permukaan 3D.",
+  "unitHint": "GLB menggunakan unit meter. Paksi Z dalam STEP menjadi paksi yang menghala ke atas dalam GLB."
+}

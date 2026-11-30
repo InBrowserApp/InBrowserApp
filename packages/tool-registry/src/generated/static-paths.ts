@@ -38274,6 +38274,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "step-to-glb-converter",
+    language: "ar",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "de",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "en",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "es",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "fr",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "he",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "hi",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "id",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "it",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "ja",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "ko",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "ms",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "nl",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "no",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "pl",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "pt",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "ru",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "sv",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "th",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "tr",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "vi",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "step-to-glb-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "step-to-stl-converter",
     language: "ar",
   },

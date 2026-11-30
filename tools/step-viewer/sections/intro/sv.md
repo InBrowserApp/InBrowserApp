@@ -19,3 +19,5 @@ Ställ in vinkel och zoomnivå och välj **Spara PNG**. Bilden visar modellen so
 Använd [STEP till STL-konverteraren](../step-to-stl-converter/) för att skapa en binär STL-fil med koordinater i millimeter för ditt slicerprogram.
 
 Öppna en `.igs`- eller `.iges`-version av en CAD-modell i [IGES-visaren](../iges-viewer/) för att granska ytorna, mäta avstånd och spara en PNG-bild.
+
+Använd [STEP till GLB-konverteraren](../step-to-glb-converter/) för att dela modellen så att den går att öppna på webben eller i en glTF-visare.

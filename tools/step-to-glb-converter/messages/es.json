@@ -1,0 +1,4 @@
+{
+  "failed": "No se pudo convertir el archivo. Abre un modelo STEP o STP con superficies 3D.",
+  "unitHint": "GLB usa metros. El eje Z del modelo STEP pasa a ser el eje vertical en el GLB."
+}

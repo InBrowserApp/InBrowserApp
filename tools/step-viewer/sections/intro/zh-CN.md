@@ -19,3 +19,5 @@
 使用 [STEP 转 STL 转换器](../step-to-stl-converter/)为切片软件准备以毫米为坐标单位的二进制 STL。
 
 在 [IGES 查看器](../iges-viewer/)中打开 CAD 模型的 `.igs` 或 `.iges` 版本，可检查曲面、测量并保存 PNG。
+
+使用 [STEP 转 GLB 转换器](../step-to-glb-converter/)，在网页或 glTF 查看器中分享模型。

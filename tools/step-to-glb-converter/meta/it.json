@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da STEP a GLB",
+  "description": "Converti in GLB parti e assiemi CAD in formato STEP o STP nel browser. Mantieni la posizione delle parti, la scala e i colori supportati per i visualizzatori web e 3D."
+}

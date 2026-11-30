@@ -1,0 +1,4 @@
+{
+  "failed": "Impossibile convertire il file. Apri un modello STEP o STP con superfici 3D.",
+  "unitHint": "Il formato GLB usa i metri. L’asse Z del modello STEP diventa l’asse verticale nel GLB."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi STEP sang GLB",
+  "description": "Chuyển chi tiết và cụm lắp ráp CAD từ STEP hoặc STP sang mô hình GLB ngay trong trình duyệt. Giữ vị trí các chi tiết, tỷ lệ và màu được hỗ trợ để dùng trên web hoặc trong trình xem 3D."
+}

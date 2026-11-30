@@ -1,0 +1,4 @@
+{
+  "failed": "Nie udało się przekonwertować pliku. Otwórz model STEP lub STP zawierający powierzchnie 3D.",
+  "unitHint": "Jednostką w GLB jest metr. Oś Z modelu STEP wyznacza kierunek do góry w modelu GLB."
+}

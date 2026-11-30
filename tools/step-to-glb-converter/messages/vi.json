@@ -1,0 +1,4 @@
+{
+  "failed": "Không chuyển đổi được tệp này. Hãy mở mô hình STEP hoặc STP có bề mặt 3D.",
+  "unitHint": "GLB dùng đơn vị mét. Trục Z trong STEP trở thành trục hướng lên trong GLB."
+}

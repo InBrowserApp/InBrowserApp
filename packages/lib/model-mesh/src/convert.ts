@@ -30,12 +30,18 @@ function writeObj(mesh: Mesh) {
 }
 
 export type MeshConversionInput = MeshFormat | "step" | "3mf"
-export type MeshConversionOptions = { target?: "3mf"; unit?: ThreeMfUnit }
+export type MeshConversionOptions =
+  | { target?: "3mf"; unit?: ThreeMfUnit }
+  | { target: "glb" }
 
-async function convertStep(file: File) {
+async function convertStep(file: File, toGlb: boolean) {
   const { readStep } = await import("./cad")
   const meshes = await readStep(await file.arrayBuffer())
   if (!meshes) throw new Error("No STEP surfaces")
+  if (toGlb) {
+    const { exportCadGlb } = await import("./cad-to-glb")
+    return exportCadGlb(meshes)
+  }
 
   const assembly = new Group()
   for (const { attributes, index } of meshes) {
@@ -57,7 +63,7 @@ export async function convertMesh(
   format: MeshConversionInput,
   options?: MeshConversionOptions
 ) {
-  if (format === "step") return convertStep(file)
+  if (format === "step") return convertStep(file, options?.target === "glb")
   if (format === "3mf") {
     const { read3mfGeometry } = await import("./three-mf-geometry")
     return exportStl(read3mfGeometry(await file.arrayBuffer()))

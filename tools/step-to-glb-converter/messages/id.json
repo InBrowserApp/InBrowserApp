@@ -1,0 +1,4 @@
+{
+  "failed": "File ini tidak dapat dikonversi. Buka model STEP atau STP yang memiliki permukaan 3D.",
+  "unitHint": "GLB menggunakan satuan meter. Sumbu Z pada STEP menjadi sumbu vertikal pada GLB."
+}

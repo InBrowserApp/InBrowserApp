@@ -19,3 +19,5 @@ Modeli döndürmek için sürükleyin. Yakınlaştırıp uzaklaştırmak için f
 Dilimleme yazılımı için koordinatları milimetre cinsinden olan ikili bir STL dosyası oluşturmak üzere [STEP’ten STL’ye Dönüştürücü](../step-to-stl-converter/) aracını kullanın.
 
 Yüzeyleri incelemek, mesafeleri ölçmek ve PNG olarak kaydetmek için CAD modelinin `.igs` veya `.iges` sürümünü [IGES Görüntüleyici](../iges-viewer/) aracında açın.
+
+Modeli, web veya glTF görüntüleyicisinde açılabilecek biçimde paylaşmak için [STEP’ten GLB’ye Dönüştürücü](../step-to-glb-converter/) aracını kullanın.

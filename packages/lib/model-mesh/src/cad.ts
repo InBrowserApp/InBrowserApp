@@ -2,6 +2,7 @@ import initialize from "occt-import-js"
 import wasmUrl from "occt-import-js/dist/occt-import-js.wasm?url"
 
 export type ImportedMesh = {
+  name?: string
   attributes: { position: { array: number[] }; normal?: { array: number[] } }
   index: { array: number[] }
   color?: [number, number, number]
