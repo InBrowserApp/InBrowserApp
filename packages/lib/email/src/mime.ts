@@ -43,11 +43,14 @@ function incompleteMime(bytes: Uint8Array) {
       " "
     )
     if (/^x-apple-content-length:/im.test(header)) return true
-    const multipart = /^content-type:\s*multipart\/[^\r\n]+/im.exec(header)
-    if (!multipart) continue
-    const boundary = /;\s*boundary\s*=\s*(?:"([^"]+)"|([^;\s]+))/i.exec(
-      multipart[0]
-    )
+    const type = /^content-type:\s*([^\r\n]+)/im.exec(header)?.[1] ?? ""
+    if (divider && /^message\/rfc822(?:[;\s]|$)/i.test(type)) {
+      const encoding = /^content-transfer-encoding:\s*(\S+)/im.exec(header)?.[1]
+      if (!encoding || /^(?:7bit|8bit|binary)$/i.test(encoding))
+        pending.push(part.slice(divider.index + divider[0].length))
+    }
+    if (!/^multipart\//i.test(type)) continue
+    const boundary = /;\s*boundary\s*=\s*(?:"([^"]+)"|([^;\s]+))/i.exec(type)
     if (!boundary || !divider) return true
     const marker = `--${boundary[1] || boundary[2]}`
     const body = part.slice(divider.index + divider[0].length)

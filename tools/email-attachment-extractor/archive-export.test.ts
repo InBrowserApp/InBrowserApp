@@ -93,3 +93,26 @@ test("keeps named standalone files that are displayed inline", async () => {
   const result = await exportArchive(new Blob([message]), vi.fn())
   expect(result).toMatchObject({ count: 1, skipped: 0 })
 })
+
+test("counts an unencoded attached email with missing parts as skipped", async () => {
+  const message = [
+    envelope + "Subject: Attached email",
+    'Content-Type: multipart/mixed; boundary="outer"',
+    "",
+    "--outer",
+    "Content-Type: message/rfc822",
+    'Content-Disposition: attachment; filename="attached.eml"',
+    "",
+    "Subject: Incomplete original",
+    "X-Apple-Content-Length: 99",
+    "",
+    "Partially downloaded",
+    "--outer--",
+    "",
+  ].join("\n")
+  await expect(exportArchive(new Blob([message]), vi.fn())).resolves.toEqual({
+    zip: null,
+    count: 0,
+    skipped: 1,
+  })
+})
