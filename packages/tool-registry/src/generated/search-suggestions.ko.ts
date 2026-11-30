@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ics-csv-converter",
   },
   {
+    category: "time",
+    name: "ICS 캘린더 합치기",
+    slug: "ics-merger",
+  },
+  {
     category: "3d-cad",
     name: "IGES 뷰어",
     slug: "iges-viewer",

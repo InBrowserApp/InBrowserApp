@@ -18034,6 +18034,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ics-merger",
+    language: "ar",
+  },
+  {
+    slug: "ics-merger",
+    language: "de",
+  },
+  {
+    slug: "ics-merger",
+    language: "en",
+  },
+  {
+    slug: "ics-merger",
+    language: "es",
+  },
+  {
+    slug: "ics-merger",
+    language: "fr",
+  },
+  {
+    slug: "ics-merger",
+    language: "he",
+  },
+  {
+    slug: "ics-merger",
+    language: "hi",
+  },
+  {
+    slug: "ics-merger",
+    language: "id",
+  },
+  {
+    slug: "ics-merger",
+    language: "it",
+  },
+  {
+    slug: "ics-merger",
+    language: "ja",
+  },
+  {
+    slug: "ics-merger",
+    language: "ko",
+  },
+  {
+    slug: "ics-merger",
+    language: "ms",
+  },
+  {
+    slug: "ics-merger",
+    language: "nl",
+  },
+  {
+    slug: "ics-merger",
+    language: "no",
+  },
+  {
+    slug: "ics-merger",
+    language: "pl",
+  },
+  {
+    slug: "ics-merger",
+    language: "pt",
+  },
+  {
+    slug: "ics-merger",
+    language: "ru",
+  },
+  {
+    slug: "ics-merger",
+    language: "sv",
+  },
+  {
+    slug: "ics-merger",
+    language: "th",
+  },
+  {
+    slug: "ics-merger",
+    language: "tr",
+  },
+  {
+    slug: "ics-merger",
+    language: "vi",
+  },
+  {
+    slug: "ics-merger",
+    language: "zh-CN",
+  },
+  {
+    slug: "ics-merger",
+    language: "zh-TW",
+  },
+  {
     slug: "iges-viewer",
     language: "ar",
   },

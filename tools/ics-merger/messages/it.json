@@ -1,0 +1,17 @@
+{
+  "choose": "Scegli file ICS",
+  "drop": "oppure trascina qui i file dei calendari",
+  "example": "Prova i file di esempio",
+  "add": "Aggiungi file",
+  "files": "File dei calendari",
+  "fileItems": "Voci del calendario",
+  "reading": "Lettura dei calendari…",
+  "unreadable": "Impossibile leggere questo file ICS. Esporta di nuovo il calendario o rimuovi il file.",
+  "remove": "Rimuovi {name}",
+  "outputItems": "Voci da scaricare",
+  "duplicates": "Duplicati rimossi",
+  "excluded": "File esclusi",
+  "zoneConflict": "I file selezionati usano definizioni diverse per il fuso orario {zone}. Rimuovi uno dei file in conflitto per mantenere gli orari originali degli eventi.",
+  "download": "Scarica il file ICS unificato",
+  "privacy": "I calendari restano su questo dispositivo."
+}

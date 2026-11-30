@@ -1,0 +1,4 @@
+{
+  "name": "ICS-agenda’s samenvoegen",
+  "description": "Voeg iCalendar-bestanden samen tot één ICS. Verwijder dubbele afspraken, behoud de nieuwste revisies en bewaar terugkerende afspraken en tijdzones in je browser."
+}

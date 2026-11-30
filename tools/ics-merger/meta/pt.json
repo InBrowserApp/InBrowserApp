@@ -1,0 +1,4 @@
+{
+  "name": "Mesclar calendários ICS",
+  "description": "Combine arquivos iCalendar em um único ICS. Remova eventos duplicados, mantenha as versões mais recentes e preserve eventos recorrentes e fusos horários no navegador."
+}

@@ -1,0 +1,17 @@
+{
+  "choose": "Velg ICS-filer",
+  "drop": "eller slipp kalenderfiler her",
+  "example": "Prøv eksempelfilene",
+  "add": "Legg til filer",
+  "files": "Kalenderfiler",
+  "fileItems": "Kalenderoppføringer",
+  "reading": "Leser inn kalendere…",
+  "unreadable": "Kunne ikke lese ICS-filen. Eksporter kalenderen på nytt, eller fjern filen fra listen.",
+  "remove": "Fjern {name}",
+  "outputItems": "Oppføringer til nedlasting",
+  "duplicates": "Duplikater fjernet",
+  "excluded": "Utelatte filer",
+  "zoneConflict": "De valgte filene bruker ulike definisjoner for {zone}. Fjern en av filene det gjelder for å beholde hendelsenes opprinnelige klokkeslett.",
+  "download": "Last ned sammenslått ICS-fil",
+  "privacy": "Kalenderne blir på denne enheten."
+}

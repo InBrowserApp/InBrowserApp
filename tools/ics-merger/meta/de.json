@@ -1,0 +1,4 @@
+{
+  "name": "ICS-Kalender zusammenführen",
+  "description": "Führen Sie iCalendar-Dateien im Browser zu einer ICS-Datei zusammen. Entfernen Sie doppelte Termine und behalten Sie die neuesten Fassungen, Terminserien und Zeitzonen."
+}

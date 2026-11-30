@@ -1,0 +1,17 @@
+{
+  "choose": "ICS dosyalarını seç",
+  "drop": "veya takvim dosyalarını buraya bırakın",
+  "example": "Örnek dosyaları dene",
+  "add": "Dosya ekle",
+  "files": "Takvim dosyaları",
+  "fileItems": "Takvim kayıtları",
+  "reading": "Takvimler okunuyor…",
+  "unreadable": "Bu ICS dosyası okunamadı. Takvimi yeniden dışa aktarın veya dosyayı kaldırın.",
+  "remove": "{name} dosyasını kaldır",
+  "outputItems": "İndirilecek kayıt sayısı",
+  "duplicates": "Kaldırılan kopyalar",
+  "excluded": "Hariç tutulan dosyalar",
+  "zoneConflict": "Seçilen dosyalarda {zone} saat dilimi farklı tanımlanmış. Etkinliklerin özgün saatlerini korumak için çakışan dosyalardan birini kaldırın.",
+  "download": "Birleştirilmiş ICS dosyasını indir",
+  "privacy": "Takvimleriniz bu cihazda kalır."
+}

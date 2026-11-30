@@ -95,14 +95,18 @@ function readEvent(
   }
 }
 
-export function readCalendar(source: string): CalendarEvent[] {
+export function readCalendarComponents(source: string) {
   const parsed = ICAL.parse(source.trim()) as unknown[]
   const entries = (Array.isArray(parsed[0]) ? parsed : [parsed]) as unknown[][]
   const components = entries
     .map((component) => new ICAL.Component(component))
     .filter((component) => component.name === "vcalendar")
   if (!components.length) throw new Error("Expected an iCalendar file")
-  return components.flatMap((calendar) => {
+  return components
+}
+
+export function readCalendar(source: string): CalendarEvent[] {
+  return readCalendarComponents(source).flatMap((calendar) => {
     const zones = new Map(
       calendar
         .getAllSubcomponents("vtimezone")

@@ -1,0 +1,4 @@
+{
+  "name": "Slå samman ICS-kalendrar",
+  "description": "Slå samman iCalendar-filer till en ICS-fil i webbläsaren. Ta bort dubbletter, behåll de senaste versionerna och bevara återkommande händelser och tidszoner."
+}

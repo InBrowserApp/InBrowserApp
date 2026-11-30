@@ -25114,6 +25114,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "ics-merger",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "ics",
+      "ical",
+      "icalendar",
+      "calendar",
+      "events",
+      "merge",
+      "combine",
+      "deduplicate",
+    ],
+    locales: {
+      ar: {
+        name: "دمج تقويمات ICS",
+        description:
+          "ادمج ملفات iCalendar في ملف ICS واحد. أزل الأحداث المكررة واحتفظ بأحدث المراجعات والأحداث المتكررة والمناطق الزمنية في متصفحك.",
+      },
+      de: {
+        name: "ICS-Kalender zusammenführen",
+        description:
+          "Führen Sie iCalendar-Dateien im Browser zu einer ICS-Datei zusammen. Entfernen Sie doppelte Termine und behalten Sie die neuesten Fassungen, Terminserien und Zeitzonen.",
+      },
+      en: {
+        name: "ICS Calendar Merger",
+        description:
+          "Combine iCalendar files into one ICS. Remove duplicate events, keep the latest revisions, and preserve repeating events and time zones in your browser.",
+      },
+      es: {
+        name: "Combinador de calendarios ICS",
+        description:
+          "Combina calendarios iCalendar en un solo ICS desde tu navegador. Elimina duplicados y conserva las últimas revisiones, las repeticiones y las zonas horarias.",
+      },
+      fr: {
+        name: "Fusion de calendriers ICS",
+        description:
+          "Regroupez des fichiers iCalendar dans un seul ICS. Supprimez les événements en double, gardez les dernières révisions et conservez les événements récurrents et les fuseaux horaires dans votre navigateur.",
+      },
+      he: {
+        name: "מיזוג קובצי לוח שנה בפורמט ICS",
+        description:
+          "מזגו קובצי iCalendar לקובץ ICS אחד. הסירו אירועים כפולים ושמרו את הגרסאות העדכניות, האירועים החוזרים ואזורי הזמן. המיזוג מתבצע בדפדפן.",
+      },
+      hi: {
+        name: "ICS कैलेंडर मर्जर",
+        description:
+          "अपने ब्राउज़र में iCalendar फ़ाइलों को एक ICS में जोड़ें। डुप्लिकेट इवेंट हटाएँ और सबसे नए संशोधन, दोहराए जाने वाले इवेंट और समय क्षेत्र बनाए रखें।",
+      },
+      id: {
+        name: "Penggabung Kalender ICS",
+        description:
+          "Gabungkan file iCalendar menjadi satu ICS di browser. Hapus acara duplikat dan pertahankan versi terbaru, acara berulang, serta zona waktu aslinya.",
+      },
+      it: {
+        name: "Unione di calendari ICS",
+        description:
+          "Unisci più file iCalendar in un unico ICS. Elimina gli eventi duplicati, conserva le versioni più recenti e mantieni gli eventi ricorrenti e i fusi orari, direttamente nel browser.",
+      },
+      ja: {
+        name: "ICS カレンダー結合ツール",
+        description:
+          "複数の iCalendar ファイルを 1 つの ICS に結合します。重複する予定を整理して最新の版を残し、繰り返し予定やタイムゾーンもブラウザー内で保持します。",
+      },
+      ko: {
+        name: "ICS 캘린더 합치기",
+        description:
+          "브라우저에서 iCalendar 파일을 하나의 ICS로 합치세요. 중복 일정은 제거하고 최신 수정본을 남깁니다. 반복 일정과 시간대는 그대로 유지됩니다.",
+      },
+      ms: {
+        name: "Penggabung Kalendar ICS",
+        description:
+          "Gabungkan fail iCalendar menjadi satu ICS dalam pelayar. Buang acara pendua dan kekalkan versi terkini, acara berulang dan zon masa.",
+      },
+      nl: {
+        name: "ICS-agenda’s samenvoegen",
+        description:
+          "Voeg iCalendar-bestanden samen tot één ICS. Verwijder dubbele afspraken, behoud de nieuwste revisies en bewaar terugkerende afspraken en tijdzones in je browser.",
+      },
+      no: {
+        name: "Slå sammen ICS-kalendere",
+        description:
+          "Slå sammen iCalendar-filer til én ICS-fil i nettleseren. Fjern duplikater, behold de nyeste versjonene og bevar gjentakende hendelser og tidssoner.",
+      },
+      pl: {
+        name: "Scalanie kalendarzy ICS",
+        description:
+          "Połącz pliki iCalendar w jeden plik ICS w przeglądarce. Usuń duplikaty i zachowaj najnowsze wersje wydarzeń, reguły ich powtarzania i strefy czasowe.",
+      },
+      pt: {
+        name: "Mesclar calendários ICS",
+        description:
+          "Combine arquivos iCalendar em um único ICS. Remova eventos duplicados, mantenha as versões mais recentes e preserve eventos recorrentes e fusos horários no navegador.",
+      },
+      ru: {
+        name: "Объединение календарей ICS",
+        description:
+          "Объединяйте файлы iCalendar в один ICS прямо в браузере. Удаляйте дубликаты и сохраняйте последние версии событий, правила повторения и часовые пояса.",
+      },
+      sv: {
+        name: "Slå samman ICS-kalendrar",
+        description:
+          "Slå samman iCalendar-filer till en ICS-fil i webbläsaren. Ta bort dubbletter, behåll de senaste versionerna och bevara återkommande händelser och tidszoner.",
+      },
+      th: {
+        name: "รวมไฟล์ปฏิทิน ICS",
+        description:
+          "รวมไฟล์ iCalendar เป็น ICS ไฟล์เดียว ลบกิจกรรมที่ซ้ำ เก็บฉบับแก้ไขล่าสุด พร้อมรักษากิจกรรมที่เกิดซ้ำและเขตเวลาไว้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "ICS Takvimlerini Birleştir",
+        description:
+          "iCalendar dosyalarını tarayıcınızda tek bir ICS dosyasında birleştirin. Etkinlik kopyalarını kaldırın, en yeni sürümleri, tekrarları ve saat dilimlerini koruyun.",
+      },
+      vi: {
+        name: "Gộp tệp lịch ICS",
+        description:
+          "Gộp các tệp iCalendar thành một tệp ICS trong trình duyệt. Loại bỏ sự kiện trùng lặp, giữ phiên bản mới nhất, sự kiện lặp lại và múi giờ.",
+      },
+      "zh-CN": {
+        name: "ICS 日历合并工具",
+        description:
+          "在浏览器中将多个 iCalendar 文件合并为一个 ICS，移除重复日程、保留最新修订，并保留重复日程和时区。",
+      },
+      "zh-TW": {
+        name: "ICS 行事曆合併工具",
+        description:
+          "在瀏覽器中將 iCalendar 檔案合併為一個 ICS。移除重複的行程副本，保留最新版本、週期性行程和時區設定。",
+      },
+    },
+  },
+  {
     slug: "iges-viewer",
     category: "3d-cad",
     icon: "box",
@@ -90007,6 +90139,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "ICS 與 CSV 互轉",
         description:
           "將 iCalendar（.ics）行程匯出為 CSV 試算表，或將 CSV 資料列轉成行事曆檔案。兩種格式都可在瀏覽器中預覽與下載。",
+      },
+    },
+  },
+  "ics-merger": {
+    slug: "ics-merger",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "ics",
+      "ical",
+      "icalendar",
+      "calendar",
+      "events",
+      "merge",
+      "combine",
+      "deduplicate",
+    ],
+    locales: {
+      ar: {
+        name: "دمج تقويمات ICS",
+        description:
+          "ادمج ملفات iCalendar في ملف ICS واحد. أزل الأحداث المكررة واحتفظ بأحدث المراجعات والأحداث المتكررة والمناطق الزمنية في متصفحك.",
+      },
+      de: {
+        name: "ICS-Kalender zusammenführen",
+        description:
+          "Führen Sie iCalendar-Dateien im Browser zu einer ICS-Datei zusammen. Entfernen Sie doppelte Termine und behalten Sie die neuesten Fassungen, Terminserien und Zeitzonen.",
+      },
+      en: {
+        name: "ICS Calendar Merger",
+        description:
+          "Combine iCalendar files into one ICS. Remove duplicate events, keep the latest revisions, and preserve repeating events and time zones in your browser.",
+      },
+      es: {
+        name: "Combinador de calendarios ICS",
+        description:
+          "Combina calendarios iCalendar en un solo ICS desde tu navegador. Elimina duplicados y conserva las últimas revisiones, las repeticiones y las zonas horarias.",
+      },
+      fr: {
+        name: "Fusion de calendriers ICS",
+        description:
+          "Regroupez des fichiers iCalendar dans un seul ICS. Supprimez les événements en double, gardez les dernières révisions et conservez les événements récurrents et les fuseaux horaires dans votre navigateur.",
+      },
+      he: {
+        name: "מיזוג קובצי לוח שנה בפורמט ICS",
+        description:
+          "מזגו קובצי iCalendar לקובץ ICS אחד. הסירו אירועים כפולים ושמרו את הגרסאות העדכניות, האירועים החוזרים ואזורי הזמן. המיזוג מתבצע בדפדפן.",
+      },
+      hi: {
+        name: "ICS कैलेंडर मर्जर",
+        description:
+          "अपने ब्राउज़र में iCalendar फ़ाइलों को एक ICS में जोड़ें। डुप्लिकेट इवेंट हटाएँ और सबसे नए संशोधन, दोहराए जाने वाले इवेंट और समय क्षेत्र बनाए रखें।",
+      },
+      id: {
+        name: "Penggabung Kalender ICS",
+        description:
+          "Gabungkan file iCalendar menjadi satu ICS di browser. Hapus acara duplikat dan pertahankan versi terbaru, acara berulang, serta zona waktu aslinya.",
+      },
+      it: {
+        name: "Unione di calendari ICS",
+        description:
+          "Unisci più file iCalendar in un unico ICS. Elimina gli eventi duplicati, conserva le versioni più recenti e mantieni gli eventi ricorrenti e i fusi orari, direttamente nel browser.",
+      },
+      ja: {
+        name: "ICS カレンダー結合ツール",
+        description:
+          "複数の iCalendar ファイルを 1 つの ICS に結合します。重複する予定を整理して最新の版を残し、繰り返し予定やタイムゾーンもブラウザー内で保持します。",
+      },
+      ko: {
+        name: "ICS 캘린더 합치기",
+        description:
+          "브라우저에서 iCalendar 파일을 하나의 ICS로 합치세요. 중복 일정은 제거하고 최신 수정본을 남깁니다. 반복 일정과 시간대는 그대로 유지됩니다.",
+      },
+      ms: {
+        name: "Penggabung Kalendar ICS",
+        description:
+          "Gabungkan fail iCalendar menjadi satu ICS dalam pelayar. Buang acara pendua dan kekalkan versi terkini, acara berulang dan zon masa.",
+      },
+      nl: {
+        name: "ICS-agenda’s samenvoegen",
+        description:
+          "Voeg iCalendar-bestanden samen tot één ICS. Verwijder dubbele afspraken, behoud de nieuwste revisies en bewaar terugkerende afspraken en tijdzones in je browser.",
+      },
+      no: {
+        name: "Slå sammen ICS-kalendere",
+        description:
+          "Slå sammen iCalendar-filer til én ICS-fil i nettleseren. Fjern duplikater, behold de nyeste versjonene og bevar gjentakende hendelser og tidssoner.",
+      },
+      pl: {
+        name: "Scalanie kalendarzy ICS",
+        description:
+          "Połącz pliki iCalendar w jeden plik ICS w przeglądarce. Usuń duplikaty i zachowaj najnowsze wersje wydarzeń, reguły ich powtarzania i strefy czasowe.",
+      },
+      pt: {
+        name: "Mesclar calendários ICS",
+        description:
+          "Combine arquivos iCalendar em um único ICS. Remova eventos duplicados, mantenha as versões mais recentes e preserve eventos recorrentes e fusos horários no navegador.",
+      },
+      ru: {
+        name: "Объединение календарей ICS",
+        description:
+          "Объединяйте файлы iCalendar в один ICS прямо в браузере. Удаляйте дубликаты и сохраняйте последние версии событий, правила повторения и часовые пояса.",
+      },
+      sv: {
+        name: "Slå samman ICS-kalendrar",
+        description:
+          "Slå samman iCalendar-filer till en ICS-fil i webbläsaren. Ta bort dubbletter, behåll de senaste versionerna och bevara återkommande händelser och tidszoner.",
+      },
+      th: {
+        name: "รวมไฟล์ปฏิทิน ICS",
+        description:
+          "รวมไฟล์ iCalendar เป็น ICS ไฟล์เดียว ลบกิจกรรมที่ซ้ำ เก็บฉบับแก้ไขล่าสุด พร้อมรักษากิจกรรมที่เกิดซ้ำและเขตเวลาไว้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "ICS Takvimlerini Birleştir",
+        description:
+          "iCalendar dosyalarını tarayıcınızda tek bir ICS dosyasında birleştirin. Etkinlik kopyalarını kaldırın, en yeni sürümleri, tekrarları ve saat dilimlerini koruyun.",
+      },
+      vi: {
+        name: "Gộp tệp lịch ICS",
+        description:
+          "Gộp các tệp iCalendar thành một tệp ICS trong trình duyệt. Loại bỏ sự kiện trùng lặp, giữ phiên bản mới nhất, sự kiện lặp lại và múi giờ.",
+      },
+      "zh-CN": {
+        name: "ICS 日历合并工具",
+        description:
+          "在浏览器中将多个 iCalendar 文件合并为一个 ICS，移除重复日程、保留最新修订，并保留重复日程和时区。",
+      },
+      "zh-TW": {
+        name: "ICS 行事曆合併工具",
+        description:
+          "在瀏覽器中將 iCalendar 檔案合併為一個 ICS。移除重複的行程副本，保留最新版本、週期性行程和時區設定。",
       },
     },
   },
