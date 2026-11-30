@@ -44,7 +44,29 @@ describe("extractGitHubHeadings", () => {
       { level: 2, text: "Référence_介绍-1", anchor: "référence_介绍-1-1" },
       { level: 2, text: "API & C++ examples", anchor: "api--c-examples" },
       { level: 2, text: "A B", anchor: "a-b" },
-      { level: 2, text: "Project", anchor: "project" },
+      { level: 2, text: "Project", anchor: "-project" },
+    ])
+  })
+
+  it("keeps the spaces left by inline comments and linked badges in anchors", () => {
+    expect(
+      extractGitHubHeadings(
+        "## Docs <!-- omit in toc -->\n## Project [![Status](status.svg)](status) [![License](license.svg)](license)"
+      )
+    ).toEqual([
+      { level: 2, text: "Docs", anchor: "docs-" },
+      { level: 2, text: "Project", anchor: "project--" },
+    ])
+  })
+
+  it("skips YAML front matter and keeps real headings after a leading rule", () => {
+    expect(
+      extractGitHubHeadings(
+        "\uFEFF---\r\n# Page metadata\r\ntitle: Guide\r\npermalink: /guide/\r\n---\r\n\r\n## Setup"
+      )
+    ).toEqual([{ level: 2, text: "Setup", anchor: "setup" }])
+    expect(extractGitHubHeadings("---\n\nSetext title\n---")).toEqual([
+      { level: 2, text: "Setext title", anchor: "setext-title" },
     ])
   })
 

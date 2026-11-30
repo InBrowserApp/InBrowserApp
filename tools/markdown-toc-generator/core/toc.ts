@@ -9,9 +9,9 @@ export function formatToc(
   const items: string[] = []
 
   for (const { level, text, anchor } of headings) {
+    while (parents.length && parents.at(-1)! >= level) parents.pop()
     if (level < minimumLevel || level > maximumLevel) continue
 
-    while (parents.length && parents.at(-1)! >= level) parents.pop()
     const label = text.replace(/[\\`*_[\]<>~&]/g, "\\$&")
     items.push(`${"  ".repeat(parents.length)}- [${label}](#${anchor})`)
     parents.push(level)

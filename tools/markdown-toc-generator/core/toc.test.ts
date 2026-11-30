@@ -2,6 +2,21 @@ import { describe, expect, it } from "vitest"
 import { formatToc } from "./toc"
 
 describe("formatToc", () => {
+  it("resets indentation when a hidden H1 starts a new section", () => {
+    expect(
+      formatToc(
+        [
+          { level: 1, text: "First", anchor: "first" },
+          { level: 2, text: "Install", anchor: "install" },
+          { level: 1, text: "Second", anchor: "second" },
+          { level: 3, text: "Configure", anchor: "configure" },
+        ],
+        2,
+        6
+      )
+    ).toBe("- [Install](#install)\n- [Configure](#configure)")
+  })
+
   it("preserves anchors and nests headings under the nearest shallower entry", () => {
     expect(
       formatToc(

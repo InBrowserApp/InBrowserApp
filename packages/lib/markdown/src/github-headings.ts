@@ -20,24 +20,38 @@ textRenderer.text = (token) =>
     ? token.text
     : decodeHTMLStrict(token.text)
 
+function markdownBody(source: string) {
+  const document = source.replace(/^\uFEFF/, "")
+  const block = /^---[ \t]*\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/.exec(
+    document
+  )
+  if (!block) return document
+
+  const firstContentLine = block[1]!
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .find((line) => line && !line.startsWith("#"))
+  const yamlProperty = /^(?:[\w.-]+|"[^"]+"|'[^']+'):(?:[ \t]|$)/
+  return firstContentLine && yamlProperty.test(firstContentLine)
+    ? document.slice(block[0].length)
+    : document
+}
+
 function extractGitHubHeadings(source: string): GitHubHeading[] {
   const slugger = new GitHubSlugger()
   const headings: GitHubHeading[] = []
 
-  markdown.walkTokens(
-    markdown.lexer(source.replace(/^\uFEFF/, "")),
-    (token) => {
-      if (token.type !== "heading") return
+  markdown.walkTokens(markdown.lexer(markdownBody(source)), (token) => {
+    if (token.type !== "heading") return
 
-      const { depth, tokens } = token as Tokens.Heading
-      const text = parser
-        .parseInline(tokens, textRenderer)
-        .replace(/\r?\n/g, " ")
-        .trim()
-      const anchor = slugger.slug(text)
-      if (anchor) headings.push({ level: depth, text, anchor })
-    }
-  )
+    const { depth, tokens } = token as Tokens.Heading
+    const renderedText = parser
+      .parseInline(tokens, textRenderer)
+      .replace(/\r?\n/g, " ")
+    const anchor = slugger.slug(renderedText)
+    const text = renderedText.trim()
+    if (anchor && text) headings.push({ level: depth, text, anchor })
+  })
 
   return headings
 }

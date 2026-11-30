@@ -24,6 +24,7 @@ describe("Markdown TOC Generator", () => {
   it("generates a live outline and applies heading controls", () => {
     render(<MarkdownTocGenerator messages={messages} />)
     fireEvent.click(screen.getByRole("button", { name: messages.example }))
+    expect(document.activeElement).toBe(input())
     expect(output().value).toContain("  - [Install](#install)")
     fireEvent.change(input(), {
       target: { value: "# Install\n## Install\n### Windows\n## Upgrading" },

@@ -1,6 +1,10 @@
 import { useId, useMemo, useRef, useState } from "react"
 import { extractGitHubHeadings } from "@workspace/markdown/github-headings"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
+import {
+  ToolOpenTextFile,
+  useTextFileImport,
+} from "@workspace/ui/components/tool/tool-open-text-file"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   Card,
@@ -11,7 +15,7 @@ import {
 } from "@workspace/ui/components/ui/card"
 import { Checkbox } from "@workspace/ui/components/ui/checkbox"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
-import { FileText, FolderInput } from "@workspace/ui/icons"
+import { FileText } from "@workspace/ui/icons"
 import { formatToc } from "./core/toc"
 import type { Messages } from "./types"
 
@@ -31,8 +35,8 @@ export default function MarkdownTocGenerator({
   messages,
 }: Readonly<{ messages: Messages }>) {
   const id = useId()
-  const fileInput = useRef<HTMLInputElement>(null)
-  const inputRevision = useRef(0)
+  const importer = useTextFileImport()
+  const sourceField = useRef<HTMLTextAreaElement>(null)
   const [source, setSource] = useState("")
   const [readError, setReadError] = useState(false)
   const [includeTitle, setIncludeTitle] = useState(false)
@@ -41,21 +45,14 @@ export default function MarkdownTocGenerator({
   const output = formatToc(headings, includeTitle ? 1 : 2, deepestHeading)
 
   function updateSource(value: string) {
-    inputRevision.current++
+    importer.cancel()
     setReadError(false)
     setSource(value)
   }
 
-  async function openFile(file: File) {
-    const revision = ++inputRevision.current
+  function openFile(file: File) {
     setReadError(false)
-
-    try {
-      const text = await file.text()
-      if (revision === inputRevision.current) setSource(text)
-    } catch {
-      if (revision === inputRevision.current) setReadError(true)
-    }
+    void importer.read(file, setSource, () => setReadError(true))
   }
 
   return (
@@ -71,38 +68,27 @@ export default function MarkdownTocGenerator({
                 type="button"
                 variant="ghost"
                 size="sm"
-                onClick={() => updateSource(example)}
+                onClick={() => {
+                  updateSource(example)
+                  sourceField.current?.focus()
+                }}
               >
                 <FileText data-icon="inline-start" aria-hidden="true" />
                 {messages.example}
               </Button>
             )}
-            <Button
-              type="button"
-              variant="outline"
+            <ToolOpenTextFile
               size="sm"
-              onClick={() => fileInput.current?.click()}
-            >
-              <FolderInput data-icon="inline-start" aria-hidden="true" />
-              {messages.openFile}
-            </Button>
-            <input
-              ref={fileInput}
-              aria-label={messages.openFile}
-              type="file"
               accept=".md,.markdown,.mdown,.txt,text/markdown,text/plain"
-              hidden
-              onChange={(event) => {
-                const file = event.currentTarget.files?.[0]
-                event.currentTarget.value = ""
-                if (file) void openFile(file)
-              }}
+              label={messages.openFile}
+              onFile={openFile}
             />
           </CardAction>
         </CardHeader>
         <CardContent className="grid gap-2">
           <Textarea
             id={`${id}-source`}
+            ref={sourceField}
             dir="ltr"
             rows={6}
             spellCheck={false}
