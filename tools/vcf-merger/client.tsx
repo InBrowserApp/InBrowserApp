@@ -167,7 +167,8 @@ export default function Client({
                         m.unreadable
                       ) : cards ? (
                         <>
-                          {m.fileCards} <bdi>{format.format(cards.length)}</bdi>
+                          {m.fileCards} <span aria-hidden="true">·</span>{" "}
+                          <bdi>{format.format(cards.length)}</bdi>
                         </>
                       ) : (
                         m.reading
@@ -253,7 +254,7 @@ export default function Client({
               ref={picker}
               variant="ghost"
               aria-label={m.choose}
-              className="h-auto min-h-44 w-full flex-col gap-2 rounded-lg border border-dashed bg-muted/25 px-4 py-7 whitespace-normal"
+              className="h-auto min-h-44 w-full flex-col gap-2 rounded-lg border border-dashed border-border bg-muted/25 px-4 py-7 whitespace-normal"
               onClick={() => input.current?.click()}
             >
               <Upload
