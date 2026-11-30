@@ -1,0 +1,284 @@
+import { useId, useState } from "react"
+import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
+import { Button } from "@workspace/ui/components/ui/button"
+import {
+  Card,
+  CardAction,
+  CardContent,
+  CardHeader,
+  CardTitle,
+} from "@workspace/ui/components/ui/card"
+import { Input } from "@workspace/ui/components/ui/input"
+import { Textarea } from "@workspace/ui/components/ui/textarea"
+import { Columns2, Rows2, Trash2 } from "@workspace/ui/icons"
+import { ImportDialog } from "./import-dialog"
+import { formatTable, type Alignment, type Table } from "./core/table"
+import type english from "./messages/en.json"
+
+export type Messages = typeof english
+
+const initialTable: Table = {
+  alignments: ["default", "default"],
+  header: ["", ""],
+  rows: [["", ""]],
+}
+
+const alignmentOptions = {
+  default: "defaultAlignment",
+  left: "leftAlignment",
+  center: "centerAlignment",
+  right: "rightAlignment",
+} as const
+
+function numberedLabel(
+  template: string,
+  kind: "row" | "column",
+  index: number
+) {
+  return template.replace(`{${kind}}`, String(index + 1))
+}
+
+function replaceAt<T>(items: T[], index: number, value: T) {
+  const next = [...items]
+  next[index] = value
+  return next
+}
+
+function removeAt<T>(items: T[], index: number) {
+  return items.filter((_, position) => position !== index)
+}
+
+function DeleteButton({
+  label,
+  onClick,
+  disabled,
+}: Readonly<{ label: string; onClick: () => void; disabled?: boolean }>) {
+  return (
+    <Button
+      type="button"
+      variant="ghost"
+      size="icon"
+      aria-label={label}
+      title={label}
+      disabled={disabled}
+      onClick={onClick}
+    >
+      <Trash2 aria-hidden="true" />
+    </Button>
+  )
+}
+
+export default function MarkdownTableEditor({
+  messages,
+}: Readonly<{ messages: Messages }>) {
+  const id = useId()
+  const [table, setTable] = useState(initialTable)
+  const { rows, header, alignments } = table
+  const output = formatTable(table)
+
+  function setCell(row: number, column: number, value: string) {
+    const nextRow = replaceAt(rows[row]!, column, value)
+    setTable({ ...table, rows: replaceAt(rows, row, nextRow) })
+  }
+
+  return (
+    <div className="grid min-w-0 gap-4">
+      <Card>
+        <CardHeader className="items-center">
+          <CardTitle id={`${id}-grid`}>{messages.grid}</CardTitle>
+          <CardAction>
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              onClick={() =>
+                setTable({
+                  ...table,
+                  rows: [...rows, alignments.map(() => "")],
+                })
+              }
+            >
+              <Rows2 data-icon="inline-start" aria-hidden="true" />
+              {messages.addRow}
+            </Button>
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              onClick={() =>
+                setTable({
+                  alignments: [...alignments, "default"],
+                  header: [...header, ""],
+                  rows: rows.map((row) => [...row, ""]),
+                })
+              }
+            >
+              <Columns2 data-icon="inline-start" aria-hidden="true" />
+              {messages.addColumn}
+            </Button>
+            <ImportDialog messages={messages} onImport={setTable} />
+          </CardAction>
+        </CardHeader>
+        <CardContent>
+          <div
+            role="region"
+            aria-labelledby={`${id}-grid`}
+            className="max-h-[60vh] overflow-auto rounded-lg border"
+          >
+            <table
+              aria-labelledby={`${id}-grid`}
+              className="w-full border-separate border-spacing-0"
+            >
+              <thead className="sticky top-0 z-10 bg-muted">
+                <tr>
+                  {alignments.map((alignment, column) => {
+                    const headerLabel = numberedLabel(
+                      messages.header,
+                      "column",
+                      column
+                    )
+                    return (
+                      <th
+                        key={column}
+                        scope="col"
+                        className="min-w-28 border-e border-b p-2 align-top"
+                      >
+                        <div className="grid gap-2">
+                          <Input
+                            type="text"
+                            dir="auto"
+                            aria-label={headerLabel}
+                            placeholder={headerLabel}
+                            value={header[column]}
+                            onChange={(event) =>
+                              setTable({
+                                ...table,
+                                header: replaceAt(
+                                  header,
+                                  column,
+                                  event.target.value
+                                ),
+                              })
+                            }
+                            className="bg-background"
+                          />
+                          <div className="flex items-center gap-1">
+                            <select
+                              aria-label={numberedLabel(
+                                messages.alignment,
+                                "column",
+                                column
+                              )}
+                              className="h-8 min-w-0 flex-1 rounded-lg border border-input bg-background px-1.5 text-sm font-normal"
+                              value={alignment}
+                              onChange={(event) =>
+                                setTable({
+                                  ...table,
+                                  alignments: replaceAt(
+                                    alignments,
+                                    column,
+                                    event.target.value as Alignment
+                                  ),
+                                })
+                              }
+                            >
+                              {Object.entries(alignmentOptions).map(
+                                ([value, label]) => (
+                                  <option key={value} value={value}>
+                                    {messages[label]}
+                                  </option>
+                                )
+                              )}
+                            </select>
+                            <DeleteButton
+                              disabled={alignments.length === 1}
+                              label={numberedLabel(
+                                messages.deleteColumn,
+                                "column",
+                                column
+                              )}
+                              onClick={() =>
+                                setTable({
+                                  alignments: removeAt(alignments, column),
+                                  header: removeAt(header, column),
+                                  rows: rows.map((row) =>
+                                    removeAt(row, column)
+                                  ),
+                                })
+                              }
+                            />
+                          </div>
+                        </div>
+                      </th>
+                    )
+                  })}
+                  <td className="border-b" />
+                </tr>
+              </thead>
+              <tbody>
+                {rows.map((row, index) => (
+                  <tr key={index} className="[&:last-child>td]:border-b-0">
+                    {row.map((cell, column) => (
+                      <td key={column} className="border-e border-b p-2">
+                        <Input
+                          type="text"
+                          dir="auto"
+                          aria-label={messages.cell
+                            .replace("{row}", String(index + 1))
+                            .replace("{column}", String(column + 1))}
+                          value={cell}
+                          onChange={(event) =>
+                            setCell(index, column, event.target.value)
+                          }
+                        />
+                      </td>
+                    ))}
+                    <td className="w-px border-b px-1">
+                      <DeleteButton
+                        label={numberedLabel(messages.deleteRow, "row", index)}
+                        onClick={() =>
+                          setTable({
+                            ...table,
+                            rows: removeAt(rows, index),
+                          })
+                        }
+                      />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </CardContent>
+      </Card>
+
+      <Card>
+        <CardHeader className="items-center">
+          <CardTitle>
+            <label htmlFor={`${id}-output`}>{messages.output}</label>
+          </CardTitle>
+          <CardAction>
+            <ToolCopyButton
+              value={output}
+              variant="default"
+              copyLabel={messages.copy}
+              copiedLabel={messages.copied}
+              failedLabel={messages.copyFailed}
+            />
+          </CardAction>
+        </CardHeader>
+        <CardContent>
+          <Textarea
+            id={`${id}-output`}
+            dir="ltr"
+            className="[field-sizing:fixed] min-h-24 resize-y font-mono"
+            wrap="off"
+            rows={Math.min(12, Math.max(3, rows.length + 2))}
+            readOnly
+            value={output}
+          />
+        </CardContent>
+      </Card>
+    </div>
+  )
+}

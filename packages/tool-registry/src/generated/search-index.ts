@@ -32233,6 +32233,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "markdown-table-editor",
+    category: "text",
+    icon: "table-2",
+    tags: ["markdown", "table", "spreadsheet", "csv", "tsv", "gfm"],
+    locales: {
+      ar: {
+        name: "محرّر جداول Markdown",
+        description:
+          "أنشئ جداول Markdown وحرّرها خليةً بخلية. استورد جدول Markdown أو بيانات CSV أو خلايا من جدول بيانات، واضبط محاذاة الأعمدة، ثم انسخ الناتج بصيغة Markdown بأسلوب GitHub.",
+      },
+      de: {
+        name: "Markdown-Tabelleneditor",
+        description:
+          "Erstelle und bearbeite Markdown-Tabellen Zelle für Zelle. Importiere Markdown, CSV oder kopierte Tabellenzellen, richte die Spalten aus und kopiere das Ergebnis als GitHub Flavored Markdown.",
+      },
+      en: {
+        name: "Markdown Table Editor",
+        description:
+          "Create and edit Markdown tables in a grid. Import Markdown, CSV, or spreadsheet cells, set column alignment, and copy GitHub Flavored Markdown.",
+      },
+      es: {
+        name: "Editor de tablas Markdown",
+        description:
+          "Crea y edita tablas Markdown en una cuadrícula. Importa tablas Markdown, datos CSV o celdas de una hoja de cálculo, ajusta las columnas y copia el resultado en GitHub Flavored Markdown.",
+      },
+      fr: {
+        name: "Éditeur de tableaux Markdown",
+        description:
+          "Créez et modifiez des tableaux Markdown dans une grille. Importez du Markdown, du CSV ou des cellules d’un tableur, alignez les colonnes et copiez le résultat au format GitHub Flavored Markdown.",
+      },
+      he: {
+        name: "עורך טבלאות Markdown",
+        description:
+          "צרו וערכו טבלאות Markdown ישירות בתאים. ייבאו טבלת Markdown, נתוני CSV או תאים מגיליון אלקטרוני, הגדירו יישור לעמודות והעתיקו את הפלט בפורמט Markdown של GitHub.",
+      },
+      hi: {
+        name: "Markdown तालिका संपादक",
+        description:
+          "ग्रिड में Markdown तालिकाएँ बनाएँ और संपादित करें। Markdown, CSV या स्प्रेडशीट के सेल आयात करें, कॉलम का संरेखण चुनें और GitHub शैली का Markdown कॉपी करें।",
+      },
+      id: {
+        name: "Editor Tabel Markdown",
+        description:
+          "Buat dan edit tabel Markdown langsung di kisi. Impor Markdown, CSV, atau sel spreadsheet, atur perataan kolom, lalu salin kode GitHub Flavored Markdown.",
+      },
+      it: {
+        name: "Editor di tabelle Markdown",
+        description:
+          "Crea e modifica tabelle Markdown in una griglia. Importa Markdown, CSV o celle da un foglio di calcolo, allinea le colonne e copia il risultato in GitHub Flavored Markdown.",
+      },
+      ja: {
+        name: "Markdown テーブル編集ツール",
+        description:
+          "Markdown の表をセル単位で作成・編集できます。Markdown、CSV、表計算ソフトからコピーしたセルを取り込み、列の揃え方を指定して GitHub Flavored Markdown 形式でコピーできます。",
+      },
+      ko: {
+        name: "마크다운 표 편집기",
+        description:
+          "셀을 직접 편집해 마크다운 표를 만드세요. 마크다운 표, CSV, 스프레드시트 셀을 가져와 열별 정렬을 설정하고 GitHub Flavored Markdown으로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Jadual Markdown",
+        description:
+          "Cipta dan sunting jadual Markdown dalam grid. Import Markdown, CSV atau sel hamparan, laraskan penjajaran lajur dan salin kod GitHub Flavored Markdown.",
+      },
+      nl: {
+        name: "Markdown-tabeleditor",
+        description:
+          "Maak en bewerk Markdown-tabellen per cel. Importeer Markdown, CSV of cellen uit een spreadsheet, stel de kolomuitlijning in en kopieer als GitHub Flavored Markdown.",
+      },
+      no: {
+        name: "Markdown-tabellredigering",
+        description:
+          "Lag og rediger Markdown-tabeller celle for celle. Importer Markdown, CSV eller celler fra et regneark, velg kolonnejustering og kopier som GitHub Flavored Markdown.",
+      },
+      pl: {
+        name: "Edytor tabel Markdown",
+        description:
+          "Twórz i edytuj tabele Markdown w siatce. Wklej istniejącą tabelę, dane CSV lub komórki arkusza, ustaw wyrównanie kolumn i skopiuj wynik w formacie GitHub Flavored Markdown.",
+      },
+      pt: {
+        name: "Editor de tabelas Markdown",
+        description:
+          "Crie e edite tabelas Markdown em uma grade. Importe Markdown, CSV ou células de uma planilha, ajuste o alinhamento das colunas e copie o resultado em GitHub Flavored Markdown.",
+      },
+      ru: {
+        name: "Редактор таблиц Markdown",
+        description:
+          "Создавайте и редактируйте таблицы Markdown. Вставляйте готовые таблицы, данные CSV или ячейки из электронной таблицы, настраивайте выравнивание столбцов и копируйте результат в формате GitHub Flavored Markdown.",
+      },
+      sv: {
+        name: "Markdown-tabellredigerare",
+        description:
+          "Skapa och redigera Markdown-tabeller cell för cell. Importera Markdown, CSV eller celler från ett kalkylblad, ställ in kolumnjustering och kopiera som GitHub Flavored Markdown.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขตาราง Markdown",
+        description:
+          "สร้างและแก้ไขตาราง Markdown ทีละเซลล์ นำเข้า Markdown, CSV หรือเซลล์จากสเปรดชีต จัดแนวแต่ละคอลัมน์ แล้วคัดลอกโค้ด GitHub Flavored Markdown",
+      },
+      tr: {
+        name: "Markdown Tablo Düzenleyicisi",
+        description:
+          "Markdown tablolarını hücre hücre oluşturun ve düzenleyin. Markdown tablosu, CSV verisi veya elektronik tablo hücreleri içe aktarın, sütunları hizalayın ve sonucu GitHub Flavored Markdown biçiminde kopyalayın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bảng Markdown",
+        description:
+          "Tạo và chỉnh sửa bảng Markdown trong lưới ô. Nhập Markdown, CSV hoặc ô từ bảng tính, căn lề từng cột rồi sao chép mã GitHub Flavored Markdown.",
+      },
+      "zh-CN": {
+        name: "Markdown 表格编辑器",
+        description:
+          "在网格中创建和编辑 Markdown 表格。导入现有的 Markdown 表格、CSV 或电子表格单元格，设置各列的对齐方式，一键复制 GitHub Flavored Markdown 源码。",
+      },
+      "zh-TW": {
+        name: "Markdown 表格編輯器",
+        description:
+          "用格狀介面建立和編輯 Markdown 表格。匯入 Markdown、CSV 或試算表儲存格，調整各欄的對齊方式，再複製 GitHub Flavored Markdown 原始碼。",
+      },
+    },
+  },
+  {
     slug: "markdown-to-html-converter",
     category: "developer",
     icon: "file-text",

@@ -1268,6 +1268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-previewer",
   },
   {
+    category: "text",
+    name: "Trình chỉnh sửa bảng Markdown",
+    slug: "markdown-table-editor",
+  },
+  {
     category: "developer",
     name: "Trình chuyển Markdown → HTML",
     slug: "markdown-to-html-converter",
