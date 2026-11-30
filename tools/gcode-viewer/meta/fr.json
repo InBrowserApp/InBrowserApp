@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de G-code",
+  "description": "Prévisualisez des fichiers G-code et BGCODE d’impression 3D dans votre navigateur. Inspectez chaque couche, les trajectoires d’extrusion et les déplacements à vide, en 3D ou en vue de dessus."
+}

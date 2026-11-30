@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Mở tệp G-code",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả tệp G-code vào đây",
+  "privacy": "Tệp được giữ trên thiết bị của bạn.",
+  "example": "Thử ví dụ",
+  "loading": "Đang chuẩn bị bản xem trước đường chạy đầu in…",
+  "readError": "Không đọc được tệp này. Hãy mở tệp G-code hoặc BGCODE do phần mềm cắt lớp xuất ra.",
+  "emptyFile": "Không tìm thấy đường đùn. Hãy chọn tệp in 3D đã qua cắt lớp.",
+  "displayError": "Không khởi động được bản xem trước 3D. Hãy thử dùng trình duyệt đã bật WebGL.",
+  "partial": "Bản xem trước chỉ hiển thị các đường chạy đầu in đọc được.",
+  "preview": "Xem trước đường chạy đầu in 3D",
+  "topView": "Nhìn từ trên",
+  "orbitView": "Chế độ 3D",
+  "fitView": "Vừa khung xem",
+  "layer": "Lớp in",
+  "layerCount": "Lớp {layer} trên {total}",
+  "onlyCurrent": "Chỉ lớp hiện tại",
+  "travel": "Hiện đường chạy không đùn"
+}

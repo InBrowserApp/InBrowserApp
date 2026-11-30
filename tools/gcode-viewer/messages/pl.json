@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Otwórz plik G-code",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj plik G-code",
+  "privacy": "Plik pozostaje na Twoim urządzeniu.",
+  "example": "Wypróbuj przykład",
+  "loading": "Przygotowywanie podglądu ścieżek…",
+  "readError": "Nie udało się odczytać pliku. Otwórz plik G-code lub BGCODE wyeksportowany z programu do cięcia modeli.",
+  "emptyFile": "Brak ścieżek ekstruzji. Wybierz plik przygotowany do druku 3D.",
+  "displayError": "Nie udało się uruchomić widoku 3D. Spróbuj w przeglądarce z włączonym WebGL.",
+  "partial": "Podgląd pokazuje tylko ścieżki, które udało się odczytać.",
+  "preview": "Podgląd ścieżek druku 3D",
+  "topView": "Widok z góry",
+  "orbitView": "Widok 3D",
+  "fitView": "Pokaż cały wydruk",
+  "layer": "Warstwa wydruku",
+  "layerCount": "{layer} z {total}",
+  "onlyCurrent": "Tylko wybrana warstwa",
+  "travel": "Pokaż ruchy jałowe"
+}

@@ -803,6 +803,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "3d-cad",
+    name: "Visualizador de G-code",
+    slug: "gcode-viewer",
+  },
+  {
     category: "geo",
     name: "Validador de GeoJSON",
     slug: "geojson-validator",

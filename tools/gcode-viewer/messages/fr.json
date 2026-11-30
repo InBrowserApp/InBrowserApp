@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Ouvrir un fichier G-code",
+  "changeFile": "Changer de fichier",
+  "dropHint": "ou déposez un fichier G-code ici",
+  "privacy": "Votre fichier reste sur votre appareil.",
+  "example": "Essayer un exemple",
+  "loading": "Préparation de l’aperçu des trajectoires…",
+  "readError": "Impossible de lire ce fichier. Ouvrez un fichier G-code ou BGCODE exporté par votre logiciel de tranchage.",
+  "emptyFile": "Aucune trajectoire d’extrusion trouvée. Choisissez un fichier d’impression 3D issu du tranchage.",
+  "displayError": "Impossible de démarrer l’aperçu 3D. Essayez un navigateur où WebGL est activé.",
+  "partial": "L’aperçu affiche uniquement les trajectoires qui ont pu être lues.",
+  "preview": "Aperçu des trajectoires d’impression 3D",
+  "topView": "Vue de dessus",
+  "orbitView": "Vue 3D",
+  "fitView": "Cadrer l’impression",
+  "layer": "Couche d’impression",
+  "layerCount": "{layer} sur {total}",
+  "onlyCurrent": "Couche actuelle uniquement",
+  "travel": "Afficher les déplacements à vide"
+}

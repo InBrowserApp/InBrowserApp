@@ -1,0 +1,20 @@
+{
+  "chooseFile": "G-code ファイルを開く",
+  "changeFile": "ファイルを変更",
+  "dropHint": "または G-code ファイルをここにドロップ",
+  "privacy": "ファイルはこのデバイス内に留まります。",
+  "example": "サンプルを試す",
+  "loading": "ツールパスのプレビューを準備しています…",
+  "readError": "このファイルを読み取れませんでした。スライサーで出力した G-code または BGCODE ファイルを開いてください。",
+  "emptyFile": "押し出し経路が見つかりません。スライス済みの 3D プリント用ファイルを選んでください。",
+  "displayError": "3D プレビューを開始できませんでした。WebGL が有効なブラウザーをお試しください。",
+  "partial": "読み取れたツールパスのみをプレビューに表示しています。",
+  "preview": "3D プリントのツールパスプレビュー",
+  "topView": "上面図",
+  "orbitView": "3D ビュー",
+  "fitView": "全体を表示",
+  "layer": "印刷レイヤー",
+  "layerCount": "{total} 層中 {layer} 層目",
+  "onlyCurrent": "現在のレイヤーのみ",
+  "travel": "トラベルを表示"
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Abrir archivo de código G",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "o suelta aquí un archivo de código G",
+  "privacy": "El archivo permanece en tu dispositivo.",
+  "example": "Probar un ejemplo",
+  "loading": "Preparando la vista previa de las trayectorias…",
+  "readError": "No se pudo leer el archivo. Abre un archivo de código G o BGCODE exportado desde tu laminador.",
+  "emptyFile": "No se encontraron trayectorias de extrusión. Elige un archivo de impresión 3D generado por el laminador.",
+  "displayError": "No se pudo iniciar la vista previa 3D. Prueba con un navegador que tenga WebGL activado.",
+  "partial": "La vista previa solo muestra las trayectorias que se han podido leer.",
+  "preview": "Vista previa de las trayectorias de impresión 3D",
+  "topView": "Vista superior",
+  "orbitView": "Vista 3D",
+  "fitView": "Encuadrar impresión",
+  "layer": "Capa de impresión",
+  "layerCount": "{layer} de {total}",
+  "onlyCurrent": "Solo la capa actual",
+  "travel": "Mostrar desplazamientos sin extrusión"
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "G-code dosyası aç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya G-code dosyasını buraya bırakın",
+  "privacy": "Dosyanız cihazınızda kalır.",
+  "example": "Örnek dene",
+  "loading": "Baskı yollarının önizlemesi hazırlanıyor…",
+  "readError": "Bu dosya okunamadı. Dilimleme yazılımınızdan dışa aktardığınız bir G-code veya BGCODE dosyası açın.",
+  "emptyFile": "Ekstrüzyon yolu bulunamadı. 3B baskı için dilimlenmiş bir dosya seçin.",
+  "displayError": "3B önizleme açılamadı. WebGL’nin etkin olduğu bir tarayıcı deneyin.",
+  "partial": "Önizlemede yalnızca okunabilen baskı yolları gösterilir.",
+  "preview": "3B baskı yollarının önizlemesi",
+  "topView": "Üstten görünüm",
+  "orbitView": "3B görünüm",
+  "fitView": "Ekrana sığdır",
+  "layer": "Baskı katmanı",
+  "layerCount": "{layer} / {total}",
+  "onlyCurrent": "Yalnızca seçili katman",
+  "travel": "Boşta hareketleri göster"
+}

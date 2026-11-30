@@ -1,0 +1,20 @@
+{
+  "chooseFile": "G-Code-Datei öffnen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "oder eine G-Code-Datei hier ablegen",
+  "privacy": "Deine Datei bleibt auf deinem Gerät.",
+  "example": "Beispiel ausprobieren",
+  "loading": "Vorschau der Druckbahnen wird vorbereitet …",
+  "readError": "Die Datei ließ sich nicht lesen. Öffne eine G-Code- oder BGCODE-Datei aus deinem Slicer.",
+  "emptyFile": "Es wurden keine Extrusionsbahnen gefunden. Wähle eine vom Slicer erzeugte Druckdatei.",
+  "displayError": "Die 3D-Vorschau ließ sich nicht starten. Versuche es mit einem Browser, in dem WebGL aktiviert ist.",
+  "partial": "Die Vorschau zeigt nur die Druckbahnen, die gelesen werden konnten.",
+  "preview": "Vorschau der Druckbahnen für den 3D-Druck",
+  "topView": "Draufsicht",
+  "orbitView": "3D-Ansicht",
+  "fitView": "Gesamten Druck anzeigen",
+  "layer": "Druckschicht",
+  "layerCount": "{layer} von {total}",
+  "onlyCurrent": "Nur aktuelle Schicht",
+  "travel": "Leerfahrten anzeigen"
+}

@@ -20542,6 +20542,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gcode-viewer",
+    category: "3d-cad",
+    icon: "route",
+    tags: [
+      "gcode",
+      "g-code",
+      "bgcode",
+      "3d printing",
+      "toolpath",
+      "slicer",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض G-code",
+        description:
+          "عاين ملفات G-code وBGCODE للطباعة ثلاثية الأبعاد في متصفحك. افحص كل طبقة ومسارات البثق وحركات الفوهة دون بثق في عرض ثلاثي الأبعاد أو من الأعلى.",
+      },
+      de: {
+        name: "G-Code-Betrachter",
+        description:
+          "Öffne G-Code- und BGCODE-Dateien für den 3D-Druck im Browser. Prüfe einzelne Druckschichten, Extrusionsbahnen und Leerfahrten in 3D oder in der Draufsicht.",
+      },
+      en: {
+        name: "G-code Viewer",
+        description:
+          "Preview 3D printing G-code and BGCODE files in your browser. Inspect each print layer, extrusion paths, and travel moves in 3D or from above.",
+      },
+      es: {
+        name: "Visor de código G",
+        description:
+          "Abre archivos de código G y BGCODE para impresión 3D en tu navegador. Inspecciona cada capa, las trayectorias de extrusión y los desplazamientos sin extrusión en 3D o desde arriba.",
+      },
+      fr: {
+        name: "Visionneuse de G-code",
+        description:
+          "Prévisualisez des fichiers G-code et BGCODE d’impression 3D dans votre navigateur. Inspectez chaque couche, les trajectoires d’extrusion et les déplacements à vide, en 3D ou en vue de dessus.",
+      },
+      he: {
+        name: "מציג G-code",
+        description:
+          "בדקו בדפדפן קובצי G-code ו־BGCODE להדפסת תלת־ממד. הציגו כל שכבת הדפסה, מסלולי שיחול ותנועות ללא שיחול בתלת־ממד או במבט מלמעלה.",
+      },
+      hi: {
+        name: "G-code व्यूअर",
+        description:
+          "अपने ब्राउज़र में 3D प्रिंटिंग की G-code और BGCODE फ़ाइलों का प्रीव्यू देखें। हर प्रिंट लेयर, एक्सट्रूज़न पाथ और बिना एक्सट्रूज़न वाली चालों को 3D में या ऊपर से जाँचें।",
+      },
+      id: {
+        name: "Penampil G-code",
+        description:
+          "Pratinjau file G-code dan BGCODE untuk pencetakan 3D di browser. Periksa setiap lapisan cetak, jalur ekstrusi, dan gerakan tanpa ekstrusi dalam tampilan 3D atau dari atas.",
+      },
+      it: {
+        name: "Visualizzatore G-code",
+        description:
+          "Apri file G-code e BGCODE per la stampa 3D nel browser. Esamina ogni strato, i percorsi di estrusione e gli spostamenti senza estrusione in 3D o dall’alto.",
+      },
+      ja: {
+        name: "G-code ビューアー",
+        description:
+          "3D プリント用の G-code や BGCODE ファイルをブラウザーでプレビューします。各レイヤーの押し出し経路やトラベル移動を立体表示や上面図で確認できます。",
+      },
+      ko: {
+        name: "G-code 뷰어",
+        description:
+          "브라우저에서 3D 프린팅용 G-code와 BGCODE 파일을 미리 보세요. 각 출력 레이어의 압출 경로와 압출 없는 이동 경로를 3D 보기 또는 평면도로 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar G-code",
+        description:
+          "Pratonton fail G-code dan BGCODE untuk cetakan 3D dalam pelayar. Periksa setiap lapisan cetakan, laluan penyemperitan dan gerakan tanpa penyemperitan dalam pandangan 3D atau dari atas.",
+      },
+      nl: {
+        name: "G-code-viewer",
+        description:
+          "Open G-code- en BGCODE-bestanden voor 3D-printen in je browser. Bekijk elke printlaag, de extrusiebanen en de verplaatsingen zonder extrusie in 3D of van bovenaf.",
+      },
+      no: {
+        name: "G-kodeviser",
+        description:
+          "Forhåndsvis G-kode- og BGCODE-filer for 3D-utskrift i nettleseren. Se utskriftslagene, ekstruderingsbanene og dysens forflytninger i 3D eller ovenfra.",
+      },
+      pl: {
+        name: "Przeglądarka plików G-code",
+        description:
+          "Otwieraj w przeglądarce pliki G-code i BGCODE do druku 3D. Sprawdzaj warstwy wydruku, ścieżki ekstruzji i ruchy jałowe w widoku 3D lub z góry.",
+      },
+      pt: {
+        name: "Visualizador de G-code",
+        description:
+          "Veja arquivos G-code e BGCODE de impressão 3D no navegador. Confira cada camada, as trajetórias de extrusão e os deslocamentos sem extrusão em 3D ou na vista superior.",
+      },
+      ru: {
+        name: "Просмотр G-кода",
+        description:
+          "Открывайте файлы G-кода и BGCODE для 3D-печати прямо в браузере. Проверяйте слои, траектории экструзии и холостые перемещения в 3D или на виде сверху.",
+      },
+      sv: {
+        name: "G-kodsvisare",
+        description:
+          "Förhandsgranska G-kods- och BGCODE-filer för 3D-utskrift i webbläsaren. Granska utskriftslager, extruderingsbanor och förflyttningar i 3D eller ovanifrån.",
+      },
+      th: {
+        name: "โปรแกรมดู G-code",
+        description:
+          "ดูตัวอย่างไฟล์ G-code และ BGCODE สำหรับงานพิมพ์ 3 มิติในเบราว์เซอร์ ตรวจสอบแต่ละชั้น เส้นทางการจ่ายเส้น และการเคลื่อนหัวฉีดโดยไม่จ่ายเส้นในมุมมอง 3 มิติหรือจากด้านบน",
+      },
+      tr: {
+        name: "G-code Görüntüleyici",
+        description:
+          "3B baskı için G-code ve BGCODE dosyalarını tarayıcınızda önizleyin. Baskı katmanlarını, ekstrüzyon yollarını ve boşta hareketleri 3B veya üstten görünümde inceleyin.",
+      },
+      vi: {
+        name: "Trình xem G-code",
+        description:
+          "Xem trước tệp G-code và BGCODE dùng để in 3D ngay trong trình duyệt. Kiểm tra từng lớp in, đường đùn và đường di chuyển không đùn ở chế độ 3D hoặc từ trên xuống.",
+      },
+      "zh-CN": {
+        name: "G-code 查看器",
+        description:
+          "在浏览器中预览用于 3D 打印的 G-code 和 BGCODE 文件。可通过三维视图或顶视图检查各打印层、挤出路径和空移路径。",
+      },
+      "zh-TW": {
+        name: "G-code 檢視器",
+        description:
+          "在瀏覽器中預覽 3D 列印用的 G-code 與 BGCODE 檔案。透過 3D 視圖或俯視圖檢查各列印層、擠出路徑和空移路徑。",
+      },
+    },
+  },
+  {
     slug: "geojson-validator",
     category: "geo",
     secondaryCategories: ["json"],

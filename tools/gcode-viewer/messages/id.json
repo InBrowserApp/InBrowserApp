@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka file G-code",
+  "changeFile": "Ganti file",
+  "dropHint": "atau letakkan file G-code di sini",
+  "privacy": "File tetap di perangkat Anda.",
+  "example": "Coba contoh",
+  "loading": "Menyiapkan pratinjau jalur cetak…",
+  "readError": "File ini tidak dapat dibaca. Buka file G-code atau BGCODE dari aplikasi slicer Anda.",
+  "emptyFile": "Tidak ditemukan jalur ekstrusi. Pilih file pencetakan 3D yang sudah diproses dengan slicer.",
+  "displayError": "Pratinjau 3D tidak dapat dimulai. Coba browser dengan WebGL aktif.",
+  "partial": "Pratinjau hanya menampilkan jalur cetak yang bisa dibaca.",
+  "preview": "Pratinjau jalur pencetakan 3D",
+  "topView": "Tampilan atas",
+  "orbitView": "Tampilan 3D",
+  "fitView": "Paskan tampilan",
+  "layer": "Lapisan cetak",
+  "layerCount": "{layer} dari {total}",
+  "onlyCurrent": "Hanya lapisan saat ini",
+  "travel": "Tampilkan gerakan tanpa ekstrusi"
+}

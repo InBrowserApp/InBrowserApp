@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Abrir arquivo G-code",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "ou solte aqui um arquivo G-code",
+  "privacy": "Seu arquivo fica neste dispositivo.",
+  "example": "Experimentar um exemplo",
+  "loading": "Preparando a prévia das trajetórias…",
+  "readError": "Não foi possível ler o arquivo. Abra um arquivo G-code ou BGCODE exportado pelo seu fatiador.",
+  "emptyFile": "Nenhuma trajetória de extrusão encontrada. Escolha um arquivo de impressão 3D gerado pelo fatiador.",
+  "displayError": "Não foi possível iniciar a prévia 3D. Experimente um navegador com WebGL ativado.",
+  "partial": "A prévia mostra apenas as trajetórias que puderam ser lidas.",
+  "preview": "Prévia das trajetórias de impressão 3D",
+  "topView": "Vista superior",
+  "orbitView": "Vista 3D",
+  "fitView": "Enquadrar impressão",
+  "layer": "Camada de impressão",
+  "layerCount": "{layer} de {total}",
+  "onlyCurrent": "Somente a camada atual",
+  "travel": "Mostrar deslocamentos sem extrusão"
+}

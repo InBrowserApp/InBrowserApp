@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka fail G-code",
+  "changeFile": "Ganti fail",
+  "dropHint": "atau letakkan fail G-code di sini",
+  "privacy": "Fail kekal pada peranti anda.",
+  "example": "Cuba contoh",
+  "loading": "Menyediakan pratonton laluan cetakan…",
+  "readError": "Fail ini tidak dapat dibaca. Buka fail G-code atau BGCODE yang dieksport daripada perisian penghiris anda.",
+  "emptyFile": "Tiada laluan penyemperitan ditemui. Pilih fail cetakan 3D yang telah dihiris.",
+  "displayError": "Pratonton 3D tidak dapat dimulakan. Cuba pelayar yang mendayakan WebGL.",
+  "partial": "Pratonton hanya menunjukkan laluan cetakan yang dapat dibaca.",
+  "preview": "Pratonton laluan cetakan 3D",
+  "topView": "Pandangan atas",
+  "orbitView": "Pandangan 3D",
+  "fitView": "Papar seluruh cetakan",
+  "layer": "Lapisan cetakan",
+  "layerCount": "{layer} daripada {total}",
+  "onlyCurrent": "Lapisan semasa sahaja",
+  "travel": "Papar gerakan tanpa penyemperitan"
+}
