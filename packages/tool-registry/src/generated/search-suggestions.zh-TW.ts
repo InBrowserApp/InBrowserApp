@@ -379,7 +379,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "國字大寫轉換器",
+    name: "金額大寫轉換器｜數字轉國字",
     slug: "chinese-uppercase-number-converter",
   },
   {
