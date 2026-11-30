@@ -1,0 +1,4 @@
+{
+  "name": "Simplificador de malha",
+  "description": "Reduza a quantidade de triângulos de uma malha STL ou OBJ. Compare as formas original e simplificada, confira a contagem final de triângulos e baixe o resultado no navegador."
+}

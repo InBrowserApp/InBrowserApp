@@ -1,0 +1,4 @@
+{
+  "name": "Đơn giản hóa lưới 3D",
+  "description": "Giảm số tam giác trong lưới STL hoặc OBJ. So sánh hình dạng gốc và hình dạng đã đơn giản hóa, kiểm tra số tam giác thực tế rồi tải kết quả xuống ngay trong trình duyệt."
+}

@@ -1443,6 +1443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mesh-inspector",
   },
   {
+    category: "3d-cad",
+    name: "Penyederhana Mesh",
+    slug: "mesh-simplifier",
+  },
+  {
     category: "music",
     name: "Metronom Online",
     slug: "metronome",

@@ -1,0 +1,4 @@
+{
+  "name": "Simplificateur de maillage",
+  "description": "Réduisez le nombre de triangles d’un maillage STL ou OBJ. Comparez les formes originale et simplifiée, vérifiez le nombre réel de triangles et téléchargez le résultat dans votre navigateur."
+}

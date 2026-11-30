@@ -1,0 +1,4 @@
+{
+  "name": "Netz vereinfachen",
+  "description": "Reduziere die Dreiecksanzahl eines STL- oder OBJ-Netzes. Vergleiche die ursprüngliche und die vereinfachte Form, prüfe die tatsächliche Dreiecksanzahl und lade das Ergebnis direkt im Browser herunter."
+}

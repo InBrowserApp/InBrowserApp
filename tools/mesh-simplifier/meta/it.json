@@ -1,0 +1,4 @@
+{
+  "name": "Semplificatore di mesh",
+  "description": "Riduci il numero di triangoli di una mesh STL o OBJ. Confronta la forma originale con quella semplificata, verifica il conteggio effettivo dei triangoli e scarica il risultato nel browser."
+}

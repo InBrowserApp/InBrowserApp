@@ -1,0 +1,4 @@
+{
+  "name": "Penyederhana Mesh",
+  "description": "Kurangi jumlah segitiga pada mesh STL atau OBJ. Bandingkan bentuk asli dan hasil penyederhanaan, periksa jumlah segitiga sebenarnya, lalu unduh hasilnya di browser."
+}

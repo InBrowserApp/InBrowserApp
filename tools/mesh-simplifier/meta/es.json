@@ -1,0 +1,4 @@
+{
+  "name": "Simplificador de mallas",
+  "description": "Reduce el número de triángulos de una malla STL u OBJ. Compara la forma original y la simplificada, comprueba el recuento final de triángulos y descarga el resultado desde tu navegador."
+}
