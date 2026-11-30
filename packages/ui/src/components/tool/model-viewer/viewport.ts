@@ -8,6 +8,8 @@ import {
   Group,
   HemisphereLight,
   OrthographicCamera,
+  Points,
+  PointsMaterial,
   Scene,
   Vector3,
   WebGLRenderer,
@@ -22,7 +24,7 @@ export function createModelViewport(
   host: HTMLElement,
   { object, size, center, zUp, animations }: OpenModel
 ) {
-  const initialRadius = size.length() / 2
+  const initialRadius = size.length() / 2 || 1
   let radius = initialRadius
   const renderer = new WebGLRenderer({ antialias: true, alpha: true })
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
@@ -157,6 +159,15 @@ export function createModelViewport(
         }
       })
       render()
+    },
+    setPointSize(size: number) {
+      if (
+        object instanceof Points &&
+        object.material instanceof PointsMaterial
+      ) {
+        object.material.size = size
+        render()
+      }
     },
     setPlayback(index: number, playing: boolean) {
       const clip = animations?.[index]

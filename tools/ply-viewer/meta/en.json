@@ -1,0 +1,4 @@
+{
+  "name": "PLY Viewer",
+  "description": "Open ASCII and binary PLY files in your browser. View colored point clouds and polygon meshes, adjust point size, and check model dimensions."
+}

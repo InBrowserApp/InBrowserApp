@@ -33030,6 +33030,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ply-viewer",
+    language: "ar",
+  },
+  {
+    slug: "ply-viewer",
+    language: "de",
+  },
+  {
+    slug: "ply-viewer",
+    language: "en",
+  },
+  {
+    slug: "ply-viewer",
+    language: "es",
+  },
+  {
+    slug: "ply-viewer",
+    language: "fr",
+  },
+  {
+    slug: "ply-viewer",
+    language: "he",
+  },
+  {
+    slug: "ply-viewer",
+    language: "hi",
+  },
+  {
+    slug: "ply-viewer",
+    language: "id",
+  },
+  {
+    slug: "ply-viewer",
+    language: "it",
+  },
+  {
+    slug: "ply-viewer",
+    language: "ja",
+  },
+  {
+    slug: "ply-viewer",
+    language: "ko",
+  },
+  {
+    slug: "ply-viewer",
+    language: "ms",
+  },
+  {
+    slug: "ply-viewer",
+    language: "nl",
+  },
+  {
+    slug: "ply-viewer",
+    language: "no",
+  },
+  {
+    slug: "ply-viewer",
+    language: "pl",
+  },
+  {
+    slug: "ply-viewer",
+    language: "pt",
+  },
+  {
+    slug: "ply-viewer",
+    language: "ru",
+  },
+  {
+    slug: "ply-viewer",
+    language: "sv",
+  },
+  {
+    slug: "ply-viewer",
+    language: "th",
+  },
+  {
+    slug: "ply-viewer",
+    language: "tr",
+  },
+  {
+    slug: "ply-viewer",
+    language: "vi",
+  },
+  {
+    slug: "ply-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "ply-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "png-optimizer",
     language: "ar",
   },

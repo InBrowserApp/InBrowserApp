@@ -1,0 +1,4 @@
+{
+  "name": "PLY-Betrachter",
+  "description": "Öffne ASCII- und binäre PLY-Dateien im Browser. Betrachte farbige Punktwolken und Polygonnetze, passe die Punktgröße an und prüfe die Modellmaße."
+}

@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "3d-cad",
+    name: "PLY 檢視器",
+    slug: "ply-viewer",
+  },
+  {
     category: "image",
     name: "PNG 最佳化工具",
     slug: "png-optimizer",

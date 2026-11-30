@@ -1,10 +1,12 @@
 import type { AnimationClip, Object3D, Vector3 } from "three"
+import type { PlySummary } from "@workspace/model-mesh/ply"
 import type { LengthUnit } from "../../../lib/model-length-format"
 
 type ParsedModel = {
   object: Object3D
   missingResources?: boolean
   animations?: AnimationClip[]
+  ply?: PlySummary
 }
 
 type FormatOptions = {
@@ -50,6 +52,18 @@ const formats = {
         file,
         files.filter((candidate) => candidate !== file)
       )
+    },
+  },
+  ply: {
+    extensions: [".ply"],
+    example: {
+      name: "colored-terrain.ply",
+      read: async () => (await import("./ply-example")).terrainExample(),
+    },
+    zUp: false,
+    async parse(file, _files, signal) {
+      const { loadPly } = await import("@workspace/model-mesh/ply")
+      return loadPly(file, signal)
     },
   },
   gltf: {
@@ -124,6 +138,7 @@ export type OpenModel = {
   size: Vector3
   missingResources?: boolean
   animations?: AnimationClip[]
+  ply?: PlySummary
   zUp: boolean
   unit?: LengthUnit
   dispose: () => void
@@ -152,7 +167,7 @@ export async function loadModel(
   if (!file) throw new Error("Missing model")
 
   const [
-    { object, missingResources, animations },
+    { object, missingResources, animations, ply },
     { Box3, Vector3 },
     { disposeModel },
   ] = await Promise.all([
@@ -165,7 +180,7 @@ export async function loadModel(
   const center = bounds.getCenter(new Vector3())
   if (
     bounds.isEmpty() ||
-    size.lengthSq() === 0 ||
+    (size.lengthSq() === 0 && ply?.pointSize === undefined) ||
     !Number.isFinite(size.lengthSq()) ||
     !Number.isFinite(center.lengthSq())
   ) {
@@ -179,6 +194,7 @@ export async function loadModel(
     center,
     missingResources,
     animations,
+    ply,
     zUp: options.zUp,
     unit: options.unit,
     dispose: () => disposeModel(object),
