@@ -66,6 +66,30 @@ describe("Rich Text Paste Cleaner", () => {
     expect(editor.textContent).toBe("Typed text")
   })
 
+  it("inserts already-cleaned HTML through the native editor when available", () => {
+    const editor = setup()
+    editor.focus()
+    const insert = vi.fn((_command: string, _showUI: boolean, html: string) => {
+      editor.innerHTML = html
+      return true
+    })
+    Object.defineProperty(document, "execCommand", {
+      configurable: true,
+      value: insert,
+    })
+    try {
+      paste(editor, '<p style="color: red"><b>Notes</b></p>')
+      expect(insert).toHaveBeenCalledWith(
+        "insertHTML",
+        false,
+        "<p><b>Notes</b></p>"
+      )
+      expect(editor.innerHTML).toBe("<p><b>Notes</b></p>")
+    } finally {
+      Reflect.deleteProperty(document, "execCommand")
+    }
+  })
+
   it("writes formatted and plain representations and reports a blocked copy", async () => {
     const editor = setup()
     class TestClipboardItem {

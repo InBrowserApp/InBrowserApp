@@ -33,6 +33,15 @@ describe("cleanHtml", () => {
         "<p><strong>Strong</strong> <u>Line</u></p>"
     )
   })
+
+  it("keeps an explicitly normal-weight Docs wrapper from making every word bold", () => {
+    expect(
+      cleanHtml(
+        '<b style="font-weight: normal" id="docs-guid"><p><span style="font-weight: 400">Normal</span> <span style="font-weight: 700">Bold</span></p></b>' +
+          '<strong style="font-weight: 500" dir="rtl">عنوان</strong>'
+      )
+    ).toBe('<p>Normal <strong>Bold</strong></p><span dir="rtl">عنوان</span>')
+  })
 })
 
 describe("textAsHtml", () => {

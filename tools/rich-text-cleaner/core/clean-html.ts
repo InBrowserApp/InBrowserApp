@@ -55,8 +55,21 @@ function keepEmphasis(element: HTMLElement) {
   ] as const
 
   element.removeAttribute("style")
+  let target = element
   if (
-    element.querySelector(
+    /^(b|strong)$/.test(element.localName) &&
+    /^(normal|[1-5]\d\d)$/.test(fontWeight)
+  ) {
+    target = element.ownerDocument.createElement("span")
+    for (const { name, value } of element.attributes) {
+      target.setAttribute(name, value)
+    }
+    target.append(...element.childNodes)
+    element.replaceWith(target)
+  }
+
+  if (
+    target.querySelector(
       "blockquote,caption,div,h1,h2,h3,h4,h5,h6,hr,li,ol,p,pre,table,tbody,td,tfoot,th,thead,tr,ul"
     )
   ) {
@@ -64,10 +77,10 @@ function keepEmphasis(element: HTMLElement) {
   }
 
   for (const [tag, keep] of marks) {
-    if (!keep || element.localName === tag) continue
-    const mark = element.ownerDocument.createElement(tag)
-    mark.append(...element.childNodes)
-    element.append(mark)
+    if (!keep || target.localName === tag) continue
+    const mark = target.ownerDocument.createElement(tag)
+    mark.append(...target.childNodes)
+    target.append(mark)
   }
 }
 
@@ -94,7 +107,9 @@ export function cleanHtml(source: string) {
   for (const element of body.querySelectorAll<HTMLElement>("[style]")) {
     keepEmphasis(element)
   }
-  for (const span of body.querySelectorAll("span")) {
+  for (const span of body.querySelectorAll(
+    "span:not([dir]):not([lang]):not([title])"
+  )) {
     span.replaceWith(...span.childNodes)
   }
 

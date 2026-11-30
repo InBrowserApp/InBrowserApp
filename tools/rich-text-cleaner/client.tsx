@@ -60,8 +60,15 @@ export default function RichTextCleaner({
       return
     }
 
-    insertAtSelection(event.currentTarget, template.content)
-    updateResult(event.currentTarget)
+    const element = event.currentTarget
+    // The native editing command keeps undo history and normalizes pasted blocks.
+    if (
+      document.activeElement !== element ||
+      !document.execCommand?.("insertHTML", false, template.innerHTML)
+    ) {
+      insertAtSelection(element, template.content)
+    }
+    updateResult(element)
   }
 
   function replaceText(html: string) {
@@ -73,9 +80,9 @@ export default function RichTextCleaner({
 
   function loadExample() {
     replaceText(
-      cleanHtml(
-        `<h2 style="color: teal">${textAsHtml(messages.exampleTitle)}</h2><ul><li><span style="font-weight: 700">${textAsHtml(messages.exampleFirst)}</span></li><li>${textAsHtml(messages.exampleSecond)}</li></ul>`
-      )
+      `<h2>${textAsHtml(messages.exampleTitle)}</h2><ul>` +
+        `<li><strong>${textAsHtml(messages.exampleFirst)}</strong></li>` +
+        `<li>${textAsHtml(messages.exampleSecond)}</li></ul>`
     )
   }
 
@@ -95,33 +102,24 @@ export default function RichTextCleaner({
     }
   }
 
+  const editorAction = hasText
+    ? { Icon: Trash2, label: messages.clear, run: () => replaceText("") }
+    : { Icon: FileText, label: messages.example, run: loadExample }
+
   return (
     <Card>
       <CardHeader className="items-center">
         <CardTitle>{messages.editor}</CardTitle>
         <CardAction>
-          {!hasText && (
-            <Button
-              type="button"
-              variant="ghost"
-              size="sm"
-              onClick={loadExample}
-            >
-              <FileText data-icon="inline-start" aria-hidden="true" />
-              {messages.example}
-            </Button>
-          )}
-          {hasText && (
-            <Button
-              type="button"
-              variant="ghost"
-              size="sm"
-              onClick={() => replaceText("")}
-            >
-              <Trash2 data-icon="inline-start" aria-hidden="true" />
-              {messages.clear}
-            </Button>
-          )}
+          <Button
+            type="button"
+            variant="ghost"
+            size="sm"
+            onClick={editorAction.run}
+          >
+            <editorAction.Icon data-icon="inline-start" aria-hidden="true" />
+            {editorAction.label}
+          </Button>
         </CardAction>
       </CardHeader>
       <CardContent className="grid gap-4">
