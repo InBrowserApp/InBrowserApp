@@ -83,20 +83,20 @@ export function parsePly(buffer: ArrayBuffer): PlyData {
   const { encoding, elements, start } = readPlyHeader(bytes)
   const body = bytes.subarray(start)
   const ascii = encoding === "ascii"
-  const minimums = elements.map(({ count, properties }) => {
+  const minimum = elements.reduce((total, { count, properties }) => {
     if (count && !properties.length)
       throw new Error("PLY element has no properties")
     return (
+      total +
       count *
-      properties.reduce(
-        (sum, { type, countType }) =>
-          sum + (ascii ? 1 : binary[countType ?? type][0]),
-        0
-      )
+        properties.reduce(
+          (sum, { type, countType }) =>
+            sum + (ascii ? 1 : binary[countType ?? type][0]),
+          0
+        )
     )
-  })
-  if (minimums.reduce((sum, value) => sum + value, 0) > body.length)
-    throw new Error("Truncated PLY data")
+  }, 0)
+  if (minimum > body.length) throw new Error("Truncated PLY data")
   const vertex = elements.find(({ name }) => name === "vertex")
   if (!vertex?.count) throw new Error("Missing PLY vertices")
   const coordinates = propertyIndexes(vertex, [["x"], ["y"], ["z"]])

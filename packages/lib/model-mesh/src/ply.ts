@@ -17,9 +17,7 @@ export type PlySummary = {
   pointSize?: number
 }
 
-async function readPly(file: File, signal: AbortSignal) {
-  signal.throwIfAborted()
-  const buffer = await file.arrayBuffer()
+function readPly(file: File, signal: AbortSignal) {
   signal.throwIfAborted()
   const worker = new Worker(new URL("./ply.worker.ts", import.meta.url), {
     type: "module",
@@ -38,7 +36,7 @@ async function readPly(file: File, signal: AbortSignal) {
       event.preventDefault()
       reject(event.error ?? new Error(event.message))
     }
-    worker.postMessage(buffer, [buffer])
+    worker.postMessage(file)
   }).finally(() => {
     signal.removeEventListener("abort", abort)
     worker.terminate()

@@ -1,8 +1,8 @@
 import { parsePly } from "./ply-data"
 
-self.addEventListener("message", ({ data }: MessageEvent<ArrayBuffer>) => {
+self.addEventListener("message", async ({ data }: MessageEvent<File>) => {
   try {
-    const result = parsePly(data)
+    const result = parsePly(await data.arrayBuffer())
     const transfer = [
       result.positions,
       result.normals,

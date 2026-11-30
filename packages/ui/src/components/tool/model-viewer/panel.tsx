@@ -264,7 +264,7 @@ export default function ModelPanel({
         role="region"
         aria-label={m.viewport}
         aria-describedby={helpId}
-        aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Shift+ArrowUp Shift+ArrowDown Shift+ArrowLeft Shift+ArrowRight Enter"
+        aria-keyshortcuts={`ArrowUp ArrowDown ArrowLeft ArrowRight Shift+ArrowUp Shift+ArrowDown Shift+ArrowLeft Shift+ArrowRight${viewport?.canMeasure ? " Enter" : ""}`}
         dir="ltr"
         // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The viewport supports keyboard camera and measurement controls.
         tabIndex={0}

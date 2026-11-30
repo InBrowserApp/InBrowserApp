@@ -60,7 +60,7 @@ const formats = {
       name: "colored-terrain.ply",
       read: async () => (await import("./ply-example")).terrainExample(),
     },
-    zUp: true,
+    zUp: false,
     async parse(file, _files, signal) {
       const { loadPly } = await import("@workspace/model-mesh/ply")
       return loadPly(file, signal)
