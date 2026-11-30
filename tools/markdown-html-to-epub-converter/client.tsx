@@ -43,6 +43,7 @@ export default function Client({
   const [pending, setPending] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const active = useRef<AbortController | null>(null)
+  const submitButton = useRef<HTMLButtonElement>(null)
   const fileImport = useTextFileImport()
 
   useEffect(() => () => active.current?.abort(), [])
@@ -61,6 +62,8 @@ export default function Client({
   }
 
   function openFile(file: File) {
+    stop()
+    setError(null)
     void fileImport.read(
       file,
       (source) =>
@@ -74,6 +77,7 @@ export default function Client({
 
   async function convert(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (active.current) return
     fileImport.cancel()
     const job = new AbortController()
     active.current = job
@@ -185,9 +189,11 @@ export default function Client({
             )}
             <div className="flex flex-wrap items-center gap-3">
               <Button
+                ref={submitButton}
                 type="submit"
-                disabled={pending || !manuscript.source.trim()}
-                className="min-h-11 sm:min-h-8"
+                disabled={!manuscript.source.trim()}
+                aria-disabled={pending || undefined}
+                className="min-h-11 aria-disabled:opacity-50 sm:min-h-8"
               >
                 {pending ? (
                   <Spinner aria-hidden="true" />
@@ -200,7 +206,10 @@ export default function Client({
                 <Button
                   type="button"
                   variant="outline"
-                  onClick={stop}
+                  onClick={() => {
+                    stop()
+                    submitButton.current?.focus()
+                  }}
                   className="min-h-11 sm:min-h-8"
                 >
                   {m.cancel}

@@ -1,4 +1,11 @@
-import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react"
 import { afterEach, expect, it, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import Client from "./client"
@@ -43,6 +50,16 @@ it("imports HTML, downloads the book, and clears the old result when edited", as
   expect(screen.getByText(messages.missingImages)).toBeTruthy()
   fireEvent.click(screen.getByRole("button", { name: messages.download }))
   expect(downloadBlob).toHaveBeenCalledWith(file, "Field Notes.epub")
+
+  const unreadable = new File([], "unreadable.md")
+  vi.spyOn(unreadable, "text").mockRejectedValueOnce(new Error("Read failed"))
+  fireEvent.change(input, { target: { files: [unreadable] } })
+  expect((await screen.findByRole("alert")).textContent).toBe(
+    messages.fileError
+  )
+  expect(editor.value).toBe(content)
+  expect(screen.getByRole("heading", { name: messages.ready })).toBeTruthy()
+
   fireEvent.change(editor, { target: { value: "Revised notes." } })
   expect(screen.queryByRole("heading", { name: messages.ready })).toBeNull()
 })
@@ -63,4 +80,56 @@ it("preserves source when conversion fails and allows a retry", async () => {
   expect(editor.value).toBe("<!-- note -->")
   fireEvent.click(convert)
   expect((await screen.findByRole("alert")).textContent).toBe(messages.failed)
+})
+
+it("keeps focus during conversion and stops obsolete work when a new file is selected", async () => {
+  let finishConversion!: (
+    output: Awaited<ReturnType<typeof convertManuscript>>
+  ) => void
+  vi.mocked(convertManuscript).mockReturnValueOnce(
+    new Promise((resolve) => {
+      finishConversion = resolve
+    })
+  )
+  const { container } = render(<Client messages={messages} lang="en" />)
+  const editor = screen.getByRole<HTMLTextAreaElement>("textbox", {
+    name: messages.source,
+  })
+  fireEvent.change(editor, { target: { value: "# Old manuscript" } })
+  const submit = screen.getByRole<HTMLButtonElement>("button", {
+    name: messages.convert,
+  })
+  submit.focus()
+  fireEvent.click(submit)
+  expect(document.activeElement).toBe(submit)
+  expect(submit.getAttribute("aria-disabled")).toBe("true")
+  await waitFor(() => expect(convertManuscript).toHaveBeenCalledTimes(1))
+  fireEvent.submit(submit.form!)
+
+  let finishImport!: (source: string) => void
+  const replacement = new File([], "next.md")
+  vi.spyOn(replacement, "text").mockReturnValueOnce(
+    new Promise((resolve) => {
+      finishImport = resolve
+    })
+  )
+  const input = container.querySelector<HTMLInputElement>('input[type="file"]')!
+  fireEvent.change(input, { target: { files: [replacement] } })
+  expect(vi.mocked(convertManuscript).mock.lastCall?.[1].aborted).toBe(true)
+  expect(editor.value).toBe("# Old manuscript")
+  await act(async () => {
+    finishConversion({
+      file: new Blob(),
+      filename: "Old manuscript.epub",
+      title: "Old manuscript",
+      chapterCount: 1,
+      missing: false,
+      unresolved: false,
+    })
+    finishImport("# Replacement")
+  })
+
+  expect(convertManuscript).toHaveBeenCalledTimes(1)
+  expect(editor.value).toBe("# Replacement")
+  expect(screen.queryByRole("heading", { name: messages.ready })).toBeNull()
 })
