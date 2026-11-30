@@ -12,10 +12,10 @@ type RuntimeModule = {
 
 const engine = "/dwg-engine/v1/dotnet.js"
 
-self.onmessage = async ({ data: file }: MessageEvent<File>) => {
+// The .NET loader uses an unset onmessage to identify a standalone worker.
+self.addEventListener("message", async ({ data: file }: MessageEvent<File>) => {
   try {
-    const input = new Uint8Array(await file.arrayBuffer())
-    const header = new TextDecoder().decode(input.subarray(0, 6))
+    const header = await file.slice(0, 6).text()
     if (!/^AC10\d\d$/.test(header)) throw new Error("Invalid DWG header")
 
     const { dotnet }: RuntimeModule = await import(/* @vite-ignore */ engine)
@@ -23,9 +23,10 @@ self.onmessage = async ({ data: file }: MessageEvent<File>) => {
     const { DwgEngine } = await runtime.getAssemblyExports(
       runtime.getConfig().mainAssemblyName
     )
-    const dxf = DwgEngine.Convert(input).slice().buffer
+    const input = new Uint8Array(await file.arrayBuffer())
+    const dxf = DwgEngine.Convert(input).buffer
     self.postMessage(dxf, { transfer: [dxf] })
   } catch {
     self.postMessage(null)
   }
-}
+})
