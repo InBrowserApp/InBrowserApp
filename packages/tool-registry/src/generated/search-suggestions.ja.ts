@@ -614,6 +614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG ビューアー",
+    slug: "dwg-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "DXF → SVG 変換",
     slug: "dxf-to-svg-converter",
   },

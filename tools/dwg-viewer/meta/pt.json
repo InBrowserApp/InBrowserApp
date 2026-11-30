@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de DWG",
+  "description": "Abra desenhos DWG do AutoCAD no navegador. Desloque a vista, ajuste o zoom, mostre ou oculte camadas CAD e salve a vista 2D atual em PNG. O arquivo fica no seu dispositivo."
+}

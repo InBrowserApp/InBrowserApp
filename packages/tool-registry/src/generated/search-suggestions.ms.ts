@@ -614,6 +614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Pemapar DWG",
+    slug: "dwg-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Penukar DXF kepada SVG",
     slug: "dxf-to-svg-converter",
   },

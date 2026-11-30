@@ -1,0 +1,19 @@
+{
+  "example": "Cuba contoh",
+  "privacy": "Lukisan kekal pada peranti anda.",
+  "opening": "Membuka lukisan…",
+  "empty": "Tiada geometri ruang model yang dapat dipaparkan.",
+  "webgl": "Pemapar lukisan tidak dapat dimulakan. Cuba pelayar dengan sokongan WebGL 2.",
+  "previous": "Lukisan sebelumnya",
+  "fit": "Papar seluruh lukisan",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar",
+  "layers": "Lapisan",
+  "controls": "Seret untuk alih pandangan · Tatal untuk zum",
+  "touchControls": "Seret untuk alih pandangan · Cubit untuk zum",
+  "keyboardControls": "Gunakan kekunci anak panah untuk mengalih pandangan dan + atau − untuk zum.",
+  "focus": "Buka paparan skrin penuh",
+  "exitFocus": "Keluar daripada skrin penuh",
+  "save": "Simpan PNG",
+  "exportError": "PNG tidak dapat disimpan. Cuba lagi."
+}

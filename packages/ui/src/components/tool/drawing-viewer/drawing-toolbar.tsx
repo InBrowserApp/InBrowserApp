@@ -3,7 +3,7 @@ import { ViewportFocusButton } from "@workspace/ui/components/tool/viewport-focu
 import { Button } from "@workspace/ui/components/ui/button"
 import { Camera, Layers, Scan, ZoomIn, ZoomOut } from "@workspace/ui/icons"
 import type { useWorkspaceFocus } from "@workspace/ui/lib/use-workspace-focus"
-import type Messages from "./messages/en.json"
+import type { DrawingViewerMessages } from "./messages"
 
 export function DrawingToolbar({
   messages: m,
@@ -15,7 +15,7 @@ export function DrawingToolbar({
   onLayers,
   onSave,
 }: {
-  messages: typeof Messages
+  messages: DrawingViewerMessages
   focus: ReturnType<typeof useWorkspaceFocus>
   onFit: () => void
   onZoom: (factor: number) => void

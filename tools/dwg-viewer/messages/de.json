@@ -1,0 +1,6 @@
+{
+  "open": "DWG-Datei öffnen",
+  "drop": "DWG-Zeichnung hier ablegen",
+  "invalid": "Die DWG-Datei ließ sich nicht öffnen. Versuche es mit einer anderen Zeichnung oder speichere in deinem CAD-Programm eine neue DWG-Kopie.",
+  "drawing": "DWG-Zeichnung"
+}

@@ -11226,6 +11226,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dwg-viewer",
+    language: "ar",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "de",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "en",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "es",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "fr",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "he",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "hi",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "id",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "it",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "ja",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "ko",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "ms",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "nl",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "no",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "pl",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "pt",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "ru",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "sv",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "th",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "tr",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "vi",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "dwg-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "dxf-to-svg-converter",
     language: "ar",
   },

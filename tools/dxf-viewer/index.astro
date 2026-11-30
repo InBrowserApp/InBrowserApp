@@ -2,6 +2,7 @@
 import { resolveLocale } from "@workspace/tool-sdk"
 import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
 import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import { getDrawingViewerMessages } from "@workspace/ui/drawing-viewer-messages"
 import Client from "./client"
 
 import type { AstroComponentFactory } from "astro/runtime/server/index.js"
@@ -28,7 +29,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 ---
 
 <ToolPageShell title={meta.name} description={meta.description}>
-  <Client client:load messages={messages} lang={lang} />
+  <Client client:load messages={{ ...await getDrawingViewerMessages(lang), ...messages }} lang={lang} />
   <ToolArticle><Intro /></ToolArticle>
   <p class="text-xs text-muted-foreground"><a href="/licenses/dxf-viewer.txt">dxf-viewer · DejaVu Sans · Noto</a></p>
 </ToolPageShell>

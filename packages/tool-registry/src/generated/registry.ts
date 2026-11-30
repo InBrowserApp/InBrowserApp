@@ -15675,6 +15675,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "dwg-viewer",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "ruler",
+    tags: [
+      "dwg",
+      "autocad",
+      "cad",
+      "drawing",
+      "layers",
+      "model space",
+      "2d",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض DWG",
+        description:
+          "افتح رسومات AutoCAD بصيغة DWG في متصفحك. حرّك عرض الرسم وكبّره أو صغّره، وأظهر طبقات CAD أو أخفِها، واحفظ صورة PNG للعرض الحالي ثنائي الأبعاد. يبقى ملفك على جهازك.",
+      },
+      de: {
+        name: "DWG-Betrachter",
+        description:
+          "Öffne AutoCAD-Zeichnungen im DWG-Format im Browser. Verschiebe die Ansicht, zoome, schalte CAD-Layer um und speichere die aktuelle 2D-Ansicht als PNG. Deine Datei bleibt auf deinem Gerät.",
+      },
+      en: {
+        name: "DWG Viewer",
+        description:
+          "Open AutoCAD DWG drawings in your browser. Pan, zoom, switch CAD layers on or off, and save a PNG of the current 2D view. Your file stays on your device.",
+      },
+      es: {
+        name: "Visor de DWG",
+        description:
+          "Abre dibujos DWG de AutoCAD en tu navegador. Desplaza la vista, ajusta el zoom, muestra u oculta capas de CAD y guarda la vista 2D actual como PNG. Tu archivo se queda en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse DWG",
+        description:
+          "Ouvrez vos dessins AutoCAD au format DWG dans le navigateur. Déplacez la vue, zoomez, affichez ou masquez les calques et enregistrez la vue 2D en PNG. Votre fichier reste sur votre appareil.",
+      },
+      he: {
+        name: "מציג DWG",
+        description:
+          "פתחו שרטוטי AutoCAD בפורמט DWG בדפדפן. הזיזו את התצוגה, שנו את הזום, הציגו או הסתירו שכבות CAD ושמרו את התצוגה הדו־ממדית הנוכחית כ־PNG. הקובץ נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "DWG व्यूअर",
+        description:
+          "अपने ब्राउज़र में AutoCAD की DWG ड्रॉइंग खोलें। दृश्य खिसकाएँ, ज़ूम करें, CAD लेयर दिखाएँ या छिपाएँ और मौजूदा 2D दृश्य को PNG में सहेजें। फ़ाइल आपके डिवाइस पर ही रहती है।",
+      },
+      id: {
+        name: "Penampil DWG",
+        description:
+          "Buka gambar teknik AutoCAD berformat DWG di browser. Geser tampilan, ubah tingkat pembesaran, tampilkan atau sembunyikan lapisan CAD, dan simpan tampilan 2D sebagai PNG. File tetap di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore DWG",
+        description:
+          "Apri disegni DWG di AutoCAD nel browser. Sposta la vista, regola lo zoom, mostra o nascondi i layer CAD e salva la vista 2D corrente in PNG. Il file resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "DWG ビューアー",
+        description:
+          "AutoCAD の DWG 図面をブラウザーで開けます。表示範囲の移動や拡大縮小、CAD 画層の表示切り替えができ、現在の 2D 表示を PNG で保存できます。ファイルは端末内で処理します。",
+      },
+      ko: {
+        name: "DWG 뷰어",
+        description:
+          "브라우저에서 AutoCAD DWG 도면을 열어 보세요. 화면을 이동하거나 확대·축소하고, CAD 도면층을 표시하거나 숨기고, 현재 2D 화면을 PNG로 저장할 수 있습니다. 파일은 기기 내에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar DWG",
+        description:
+          "Buka lukisan AutoCAD berformat DWG dalam pelayar. Alih pandangan, zum, papar atau sembunyikan lapisan CAD, dan simpan paparan 2D semasa sebagai PNG. Fail kekal pada peranti anda.",
+      },
+      nl: {
+        name: "DWG-viewer",
+        description:
+          "Open DWG-tekeningen van AutoCAD in je browser. Verschuif de weergave, zoom in of uit, toon of verberg CAD-lagen en sla de huidige 2D-weergave op als PNG. Je bestand blijft op je apparaat.",
+      },
+      no: {
+        name: "DWG-viser",
+        description:
+          "Åpne AutoCAD-tegninger i DWG-format i nettleseren. Panorer, zoom, vis eller skjul CAD-lag og lagre 2D-visningen som PNG. Filen blir på enheten din.",
+      },
+      pl: {
+        name: "Przeglądarka plików DWG",
+        description:
+          "Otwieraj rysunki AutoCAD w formacie DWG w przeglądarce. Przesuwaj widok, zmieniaj powiększenie, przełączaj warstwy CAD i zapisuj widok 2D jako PNG. Plik pozostaje na urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador de DWG",
+        description:
+          "Abra desenhos DWG do AutoCAD no navegador. Desloque a vista, ajuste o zoom, mostre ou oculte camadas CAD e salve a vista 2D atual em PNG. O arquivo fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр DWG",
+        description:
+          "Открывайте чертежи AutoCAD в формате DWG в браузере. Перемещайте чертёж, меняйте масштаб, переключайте слои и сохраняйте текущий 2D-вид в PNG. Файл остаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "DWG-visare",
+        description:
+          "Öppna AutoCAD-ritningar i DWG-format i webbläsaren. Panorera, zooma, visa eller dölj CAD-lager och spara 2D-vyn som PNG. Filen stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมดู DWG",
+        description:
+          "เปิดไฟล์แบบเขียน DWG ของ AutoCAD ในเบราว์เซอร์ เลื่อน ซูม เปิดหรือปิดเลเยอร์ CAD และบันทึกมุมมอง 2 มิติปัจจุบันเป็น PNG ไฟล์จะอยู่ในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "DWG Görüntüleyici",
+        description:
+          "AutoCAD DWG çizimlerini tarayıcınızda açın. Görünümü kaydırın, yakınlaştırıp uzaklaştırın, CAD katmanlarını açıp kapatın ve 2B görünümü PNG olarak kaydedin. Dosyanız cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem DWG",
+        description:
+          "Mở bản vẽ AutoCAD DWG trong trình duyệt. Bạn có thể di chuyển, thu phóng, bật tắt các lớp CAD và lưu khung nhìn 2D hiện tại dưới dạng PNG. Tệp được giữ trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "DWG 查看器",
+        description:
+          "在浏览器中打开 AutoCAD DWG 图纸。可以平移、缩放、显示或隐藏 CAD 图层，并将当前二维视图保存为 PNG。文件始终保留在你的设备上。",
+      },
+      "zh-TW": {
+        name: "DWG 檢視器",
+        description:
+          "在瀏覽器中開啟 AutoCAD DWG 圖面。可平移、縮放、顯示或隱藏 CAD 圖層，並將目前的 2D 視圖儲存為 PNG。檔案會留在你的裝置上。",
+      },
+    },
+  },
+  {
     slug: "dxf-to-svg-converter",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -77466,6 +77599,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "zh-TW": {
         name: "時長加減計算器",
         description: "在任何時區，從基準時間加減 ISO 8601 時長，精確到毫秒。",
+      },
+    },
+  },
+  "dwg-viewer": {
+    slug: "dwg-viewer",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "ruler",
+    tags: [
+      "dwg",
+      "autocad",
+      "cad",
+      "drawing",
+      "layers",
+      "model space",
+      "2d",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض DWG",
+        description:
+          "افتح رسومات AutoCAD بصيغة DWG في متصفحك. حرّك عرض الرسم وكبّره أو صغّره، وأظهر طبقات CAD أو أخفِها، واحفظ صورة PNG للعرض الحالي ثنائي الأبعاد. يبقى ملفك على جهازك.",
+      },
+      de: {
+        name: "DWG-Betrachter",
+        description:
+          "Öffne AutoCAD-Zeichnungen im DWG-Format im Browser. Verschiebe die Ansicht, zoome, schalte CAD-Layer um und speichere die aktuelle 2D-Ansicht als PNG. Deine Datei bleibt auf deinem Gerät.",
+      },
+      en: {
+        name: "DWG Viewer",
+        description:
+          "Open AutoCAD DWG drawings in your browser. Pan, zoom, switch CAD layers on or off, and save a PNG of the current 2D view. Your file stays on your device.",
+      },
+      es: {
+        name: "Visor de DWG",
+        description:
+          "Abre dibujos DWG de AutoCAD en tu navegador. Desplaza la vista, ajusta el zoom, muestra u oculta capas de CAD y guarda la vista 2D actual como PNG. Tu archivo se queda en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse DWG",
+        description:
+          "Ouvrez vos dessins AutoCAD au format DWG dans le navigateur. Déplacez la vue, zoomez, affichez ou masquez les calques et enregistrez la vue 2D en PNG. Votre fichier reste sur votre appareil.",
+      },
+      he: {
+        name: "מציג DWG",
+        description:
+          "פתחו שרטוטי AutoCAD בפורמט DWG בדפדפן. הזיזו את התצוגה, שנו את הזום, הציגו או הסתירו שכבות CAD ושמרו את התצוגה הדו־ממדית הנוכחית כ־PNG. הקובץ נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "DWG व्यूअर",
+        description:
+          "अपने ब्राउज़र में AutoCAD की DWG ड्रॉइंग खोलें। दृश्य खिसकाएँ, ज़ूम करें, CAD लेयर दिखाएँ या छिपाएँ और मौजूदा 2D दृश्य को PNG में सहेजें। फ़ाइल आपके डिवाइस पर ही रहती है।",
+      },
+      id: {
+        name: "Penampil DWG",
+        description:
+          "Buka gambar teknik AutoCAD berformat DWG di browser. Geser tampilan, ubah tingkat pembesaran, tampilkan atau sembunyikan lapisan CAD, dan simpan tampilan 2D sebagai PNG. File tetap di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore DWG",
+        description:
+          "Apri disegni DWG di AutoCAD nel browser. Sposta la vista, regola lo zoom, mostra o nascondi i layer CAD e salva la vista 2D corrente in PNG. Il file resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "DWG ビューアー",
+        description:
+          "AutoCAD の DWG 図面をブラウザーで開けます。表示範囲の移動や拡大縮小、CAD 画層の表示切り替えができ、現在の 2D 表示を PNG で保存できます。ファイルは端末内で処理します。",
+      },
+      ko: {
+        name: "DWG 뷰어",
+        description:
+          "브라우저에서 AutoCAD DWG 도면을 열어 보세요. 화면을 이동하거나 확대·축소하고, CAD 도면층을 표시하거나 숨기고, 현재 2D 화면을 PNG로 저장할 수 있습니다. 파일은 기기 내에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar DWG",
+        description:
+          "Buka lukisan AutoCAD berformat DWG dalam pelayar. Alih pandangan, zum, papar atau sembunyikan lapisan CAD, dan simpan paparan 2D semasa sebagai PNG. Fail kekal pada peranti anda.",
+      },
+      nl: {
+        name: "DWG-viewer",
+        description:
+          "Open DWG-tekeningen van AutoCAD in je browser. Verschuif de weergave, zoom in of uit, toon of verberg CAD-lagen en sla de huidige 2D-weergave op als PNG. Je bestand blijft op je apparaat.",
+      },
+      no: {
+        name: "DWG-viser",
+        description:
+          "Åpne AutoCAD-tegninger i DWG-format i nettleseren. Panorer, zoom, vis eller skjul CAD-lag og lagre 2D-visningen som PNG. Filen blir på enheten din.",
+      },
+      pl: {
+        name: "Przeglądarka plików DWG",
+        description:
+          "Otwieraj rysunki AutoCAD w formacie DWG w przeglądarce. Przesuwaj widok, zmieniaj powiększenie, przełączaj warstwy CAD i zapisuj widok 2D jako PNG. Plik pozostaje na urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador de DWG",
+        description:
+          "Abra desenhos DWG do AutoCAD no navegador. Desloque a vista, ajuste o zoom, mostre ou oculte camadas CAD e salve a vista 2D atual em PNG. O arquivo fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр DWG",
+        description:
+          "Открывайте чертежи AutoCAD в формате DWG в браузере. Перемещайте чертёж, меняйте масштаб, переключайте слои и сохраняйте текущий 2D-вид в PNG. Файл остаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "DWG-visare",
+        description:
+          "Öppna AutoCAD-ritningar i DWG-format i webbläsaren. Panorera, zooma, visa eller dölj CAD-lager och spara 2D-vyn som PNG. Filen stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมดู DWG",
+        description:
+          "เปิดไฟล์แบบเขียน DWG ของ AutoCAD ในเบราว์เซอร์ เลื่อน ซูม เปิดหรือปิดเลเยอร์ CAD และบันทึกมุมมอง 2 มิติปัจจุบันเป็น PNG ไฟล์จะอยู่ในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "DWG Görüntüleyici",
+        description:
+          "AutoCAD DWG çizimlerini tarayıcınızda açın. Görünümü kaydırın, yakınlaştırıp uzaklaştırın, CAD katmanlarını açıp kapatın ve 2B görünümü PNG olarak kaydedin. Dosyanız cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem DWG",
+        description:
+          "Mở bản vẽ AutoCAD DWG trong trình duyệt. Bạn có thể di chuyển, thu phóng, bật tắt các lớp CAD và lưu khung nhìn 2D hiện tại dưới dạng PNG. Tệp được giữ trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "DWG 查看器",
+        description:
+          "在浏览器中打开 AutoCAD DWG 图纸。可以平移、缩放、显示或隐藏 CAD 图层，并将当前二维视图保存为 PNG。文件始终保留在你的设备上。",
+      },
+      "zh-TW": {
+        name: "DWG 檢視器",
+        description:
+          "在瀏覽器中開啟 AutoCAD DWG 圖面。可平移、縮放、顯示或隱藏 CAD 圖層，並將目前的 2D 視圖儲存為 PNG。檔案會留在你的裝置上。",
       },
     },
   },

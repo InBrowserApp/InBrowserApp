@@ -614,6 +614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "โปรแกรมดู DWG",
+    slug: "dwg-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมแปลง DXF เป็น SVG",
     slug: "dxf-to-svg-converter",
   },

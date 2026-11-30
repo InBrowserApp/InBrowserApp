@@ -1,0 +1,19 @@
+{
+  "example": "Experimentar um exemplo",
+  "privacy": "Seu desenho fica neste dispositivo.",
+  "opening": "Abrindo o desenho…",
+  "empty": "Não foi possível exibir a geometria do espaço do modelo.",
+  "webgl": "Não foi possível iniciar o visualizador. Experimente um navegador com suporte a WebGL 2.",
+  "previous": "Desenho anterior",
+  "fit": "Enquadrar desenho",
+  "zoomIn": "Ampliar",
+  "zoomOut": "Reduzir",
+  "layers": "Camadas",
+  "controls": "Arraste para deslocar a vista · Use a roda do mouse para dar zoom",
+  "touchControls": "Arraste para deslocar a vista · Faça o gesto de pinça para dar zoom",
+  "keyboardControls": "Use as setas para deslocar a vista e + ou − para ajustar o zoom.",
+  "focus": "Abrir em tela cheia",
+  "exitFocus": "Sair da tela cheia",
+  "save": "Salvar PNG",
+  "exportError": "Não foi possível salvar o PNG. Tente novamente."
+}

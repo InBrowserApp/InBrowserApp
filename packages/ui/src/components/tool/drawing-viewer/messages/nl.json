@@ -1,0 +1,19 @@
+{
+  "example": "Voorbeeld proberen",
+  "privacy": "Je tekening blijft op dit apparaat.",
+  "opening": "Tekening wordt geopend…",
+  "empty": "Er kon geen geometrie uit de modelruimte worden weergegeven.",
+  "webgl": "De DXF-viewer kon niet worden gestart. Probeer een browser waarin WebGL 2 beschikbaar is.",
+  "previous": "Vorige tekening",
+  "fit": "Hele tekening tonen",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen",
+  "layers": "Lagen",
+  "controls": "Slepen om te verschuiven · Scrollen om te zoomen",
+  "touchControls": "Slepen om te verschuiven · Knijpen om te zoomen",
+  "keyboardControls": "Gebruik de pijltoetsen om de weergave te verschuiven en + of − om te zoomen.",
+  "focus": "Volledig scherm openen",
+  "exitFocus": "Volledig scherm verlaten",
+  "save": "PNG opslaan",
+  "exportError": "De PNG kon niet worden opgeslagen. Probeer het opnieuw."
+}

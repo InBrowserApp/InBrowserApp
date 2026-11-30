@@ -1,0 +1,4 @@
+{
+  "name": "DWG 檢視器",
+  "description": "在瀏覽器中開啟 AutoCAD DWG 圖面。可平移、縮放、顯示或隱藏 CAD 圖層，並將目前的 2D 視圖儲存為 PNG。檔案會留在你的裝置上。"
+}

@@ -20,6 +20,7 @@
     "coverage/",
     "tools/html-viewer/fixtures/",
     "tools/html-to-pdf-converter/fixtures/",
+    "apps/web/public/dwg-engine/**",
     "tools/pdf-to-pdfa-converter/engine/generated/fynepdf.mjs",
     "tools/github-actions-workflow-validator/engine/vendor/wasm_exec.js",
     "pnpm-lock.yaml",
