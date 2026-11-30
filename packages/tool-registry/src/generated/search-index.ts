@@ -15749,7 +15749,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       no: {
         name: "DWG til DXF-konverterer",
         description:
-          "Konverter DWG-tegninger fra AutoCAD til ASCII-DXF-filer du kan laste ned. Geometri og lag som støttes, blir bevart. Tegningen blir på enheten din.",
+          "Konverter DWG-tegninger fra AutoCAD til ASCII-DXF i nettleseren og last ned resultatet. Geometri og lag som støttes, blir bevart. Tegningen blir på enheten din.",
       },
       pl: {
         name: "Konwerter DWG na DXF",
@@ -15764,7 +15764,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ru: {
         name: "Конвертер DWG в DXF",
         description:
-          "Конвертируйте чертежи AutoCAD из DWG в текстовый DXF и скачивайте результат прямо в браузере. Поддерживаемая геометрия и слои сохраняются, а сам чертёж остаётся на вашем устройстве.",
+          "Конвертируйте чертежи AutoCAD из DWG в текстовый DXF (ASCII) и скачивайте результат прямо в браузере. Поддерживаемая геометрия и слои сохраняются, а чертёж остаётся на вашем устройстве.",
       },
       sv: {
         name: "DWG till DXF-konverterare",
