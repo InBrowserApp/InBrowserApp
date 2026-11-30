@@ -16,7 +16,12 @@ function validateLine(raw: string): LineError | null {
     JSON.parse(raw)
     return null
   } catch (error) {
-    return { kind: "syntax", message: (error as SyntaxError).message }
+    // The parser sees an isolated record. The viewer supplies the source line.
+    const message = (error as SyntaxError).message.replace(
+      /(?: \(line \d+ column \d+\)| at line \d+ column \d+ of the JSON data)$/,
+      ""
+    )
+    return { kind: "syntax", message }
   }
 }
 

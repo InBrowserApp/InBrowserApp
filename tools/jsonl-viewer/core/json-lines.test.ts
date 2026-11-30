@@ -32,6 +32,9 @@ describe("parseJsonLines", () => {
       [4, "blank"],
     ])
     expect(invalid[2]?.error).toMatchObject({ message: expect.any(String) })
+    expect(invalid[2]?.error).not.toMatchObject({
+      message: expect.stringMatching(/line \d+ column \d+/),
+    })
     expect(lines[4]).toEqual({ number: 5, raw: "42", error: null })
   })
 

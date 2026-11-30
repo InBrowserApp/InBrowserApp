@@ -86,14 +86,14 @@ export function RecordList({
       role="region"
       aria-labelledby={headingId}
       aria-busy={busy || query !== deferredQuery}
-      className="min-w-0"
+      className={cn("min-w-0", !lines.length && "lg:self-stretch")}
     >
       <CardHeader>
         <CardTitle id={headingId} role="heading" aria-level={2}>
           {m.records}
         </CardTitle>
       </CardHeader>
-      <CardContent className={cn("grid gap-3", busy && "opacity-60")}>
+      <CardContent className={cn("grid flex-1 gap-3", busy && "opacity-60")}>
         {lines.length > 0 && (
           <>
             <dl
@@ -174,7 +174,10 @@ export function RecordList({
         {matches.length ? (
           <div
             ref={viewport}
-            className="max-h-[28rem] overflow-auto rounded-lg border"
+            className={cn(
+              "overflow-auto rounded-lg border",
+              end - start > 8 && "max-h-[28rem]"
+            )}
           >
             {matches.slice(start, end).map((line) => (
               <RecordRow
@@ -203,49 +206,48 @@ export function RecordList({
             </p>
           </div>
         )}
-        {matches.length > 0 &&
-          (hasPages || deferredQuery.trim() || errorsOnly) && (
-            <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
-              <p aria-live="polite" className="tabular-nums">
-                {m.range
-                  .replace("{start}", formatNumber(start + 1))
-                  .replace("{end}", formatNumber(end))
-                  .replace("{total}", formatNumber(matches.length))}
-              </p>
-              {hasPages && (
-                <div className="flex flex-wrap gap-1.5">
-                  <Button
-                    type="button"
-                    variant="outline"
-                    size="sm"
-                    disabled={currentPage === 0}
-                    onClick={() => goToPage(currentPage - 1)}
-                  >
-                    <ChevronLeft
-                      aria-hidden="true"
-                      data-icon="inline-start"
-                      className="rtl:rotate-180"
-                    />
-                    {m.previous}
-                  </Button>
-                  <Button
-                    type="button"
-                    variant="outline"
-                    size="sm"
-                    disabled={end === matches.length}
-                    onClick={() => goToPage(currentPage + 1)}
-                  >
-                    {m.next}
-                    <ChevronRight
-                      aria-hidden="true"
-                      data-icon="inline-end"
-                      className="rtl:rotate-180"
-                    />
-                  </Button>
-                </div>
-              )}
-            </div>
-          )}
+        {matches.length > 0 && (hasPages || deferredQuery.trim()) && (
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
+            <p aria-live="polite" className="tabular-nums">
+              {m.range
+                .replace("{start}", formatNumber(start + 1))
+                .replace("{end}", formatNumber(end))
+                .replace("{total}", formatNumber(matches.length))}
+            </p>
+            {hasPages && (
+              <div className="flex flex-wrap gap-1.5">
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  disabled={currentPage === 0}
+                  onClick={() => goToPage(currentPage - 1)}
+                >
+                  <ChevronLeft
+                    aria-hidden="true"
+                    data-icon="inline-start"
+                    className="rtl:rotate-180"
+                  />
+                  {m.previous}
+                </Button>
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  disabled={end === matches.length}
+                  onClick={() => goToPage(currentPage + 1)}
+                >
+                  {m.next}
+                  <ChevronRight
+                    aria-hidden="true"
+                    data-icon="inline-end"
+                    className="rtl:rotate-180"
+                  />
+                </Button>
+              </div>
+            )}
+          </div>
+        )}
       </CardContent>
     </Card>
   )
