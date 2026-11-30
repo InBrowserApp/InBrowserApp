@@ -1,4 +1,5 @@
-import { useId, useRef, useState, type ChangeEvent } from "react"
+import { useId, useRef, useState } from "react"
+import { ToolOpenTextFile } from "@workspace/ui/components/tool/tool-open-text-file"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   Card,
@@ -7,7 +8,7 @@ import {
   CardHeader,
 } from "@workspace/ui/components/ui/card"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
-import { ArrowLeftRight, FolderInput } from "@workspace/ui/icons"
+import { ArrowLeftRight } from "@workspace/ui/icons"
 
 import {
   example,
@@ -34,7 +35,6 @@ export default function Client({
   lang: string
 }) {
   const id = useId()
-  const picker = useRef<HTMLInputElement>(null)
   const revision = useRef(0)
   const [input, setInput] = useState("")
   const [source, setSource] = useState<InputFormat>("auto")
@@ -56,10 +56,7 @@ export default function Client({
     return ++revision.current
   }
 
-  async function openFile(event: ChangeEvent<HTMLInputElement>) {
-    const file = event.currentTarget.files?.[0]
-    event.currentTarget.value = ""
-    if (!file) return
+  async function openFile(file: File) {
     const current = invalidate()
     try {
       const text = await file.text()
@@ -85,18 +82,19 @@ export default function Client({
         if (revision.current !== current) return
         conversion = convertReferences(input, source, target)
       }
-      if (conversion.state === "converted") {
-        let file: Blob | null = null
-        if (!styled) {
-          file = new Blob([conversion.output], { type: formats[target].mime })
-        } else if (conversion.bibliography?.count) {
-          const document = `<!doctype html><meta charset="utf-8"><title>Bibliography</title>${conversion.bibliography.html}`
-          file = new Blob([document], { type: "text/html;charset=utf-8" })
-        }
-        setView({ ...conversion, file })
-      } else {
+      if (conversion.state !== "converted") {
         setView(conversion)
+        return
       }
+
+      let file: Blob | null = null
+      if (!styled) {
+        file = new Blob([conversion.output], { type: formats[target].mime })
+      } else if (conversion.bibliography?.count) {
+        const document = `<!doctype html><meta charset="utf-8"><title>Bibliography</title>${conversion.bibliography.html}`
+        file = new Blob([document], { type: "text/html;charset=utf-8" })
+      }
+      setView({ ...conversion, file })
     } catch {
       if (revision.current === current) setView({ state: "outputError" })
     }
@@ -153,22 +151,12 @@ export default function Client({
             )}
           </CardContent>
           <CardFooter className="flex-wrap gap-2 border-t">
-            <input
-              ref={picker}
-              type="file"
-              accept=".bib,.ris,.json,.txt,text/plain,application/json"
-              hidden
-              onChange={(event) => void openFile(event)}
-            />
             <div className="flex flex-wrap gap-2">
-              <Button
-                type="button"
-                variant="outline"
-                onClick={() => picker.current?.click()}
-              >
-                <FolderInput data-icon="inline-start" aria-hidden="true" />
-                {m.open}
-              </Button>
+              <ToolOpenTextFile
+                accept=".bib,.ris,.json,.txt,text/plain,application/json"
+                label={m.open}
+                onFile={(file) => void openFile(file)}
+              />
               <Button
                 type="button"
                 variant="ghost"
