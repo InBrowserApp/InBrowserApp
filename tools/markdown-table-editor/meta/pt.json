@@ -1,0 +1,4 @@
+{
+  "name": "Editor de tabelas Markdown",
+  "description": "Crie e edite tabelas Markdown em uma grade. Importe Markdown, CSV ou células de uma planilha, ajuste o alinhamento das colunas e copie o resultado em GitHub Flavored Markdown."
+}

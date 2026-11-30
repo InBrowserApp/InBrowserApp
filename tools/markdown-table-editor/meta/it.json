@@ -1,0 +1,4 @@
+{
+  "name": "Editor di tabelle Markdown",
+  "description": "Crea e modifica tabelle Markdown in una griglia. Importa Markdown, CSV o celle da un foglio di calcolo, allinea le colonne e copia il risultato in GitHub Flavored Markdown."
+}

@@ -23830,6 +23830,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "markdown-table-editor",
+    language: "ar",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "de",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "en",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "es",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "fr",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "he",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "hi",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "id",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "it",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "ja",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "ko",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "ms",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "nl",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "no",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "pl",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "pt",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "ru",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "sv",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "th",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "tr",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "vi",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "markdown-to-html-converter",
     language: "ar",
   },

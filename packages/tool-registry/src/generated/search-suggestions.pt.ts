@@ -1298,6 +1298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-previewer",
   },
   {
+    category: "text",
+    name: "Editor de tabelas Markdown",
+    slug: "markdown-table-editor",
+  },
+  {
     category: "developer",
     name: "Conversor Markdown → HTML",
     slug: "markdown-to-html-converter",

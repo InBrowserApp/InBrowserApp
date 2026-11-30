@@ -266,6 +266,7 @@
     "@tool/mac-to-ipv6-eui-64-converter": "workspace:*",
     "@tool/magnet-link-viewer": "workspace:*",
     "@tool/markdown-previewer": "workspace:*",
+    "@tool/markdown-table-editor": "workspace:*",
     "@tool/markdown-to-html-converter": "workspace:*",
     "@tool/markdown-to-pdf-converter": "workspace:*",
     "@tool/mbox-to-eml-converter": "workspace:*",

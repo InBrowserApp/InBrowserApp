@@ -1298,6 +1298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-previewer",
   },
   {
+    category: "text",
+    name: "Penyunting Jadual Markdown",
+    slug: "markdown-table-editor",
+  },
+  {
     category: "developer",
     name: "Penukar Markdown → HTML",
     slug: "markdown-to-html-converter",

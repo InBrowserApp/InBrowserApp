@@ -1,0 +1,4 @@
+{
+  "name": "Markdown テーブル編集ツール",
+  "description": "Markdown の表をセル単位で作成・編集できます。Markdown、CSV、表計算ソフトからコピーしたセルを取り込み、列の揃え方を指定して GitHub Flavored Markdown 形式でコピーできます。"
+}

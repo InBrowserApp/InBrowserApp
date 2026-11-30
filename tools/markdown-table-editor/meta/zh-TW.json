@@ -1,0 +1,4 @@
+{
+  "name": "Markdown 表格編輯器",
+  "description": "用格狀介面建立和編輯 Markdown 表格。匯入 Markdown、CSV 或試算表儲存格，調整各欄的對齊方式，再複製 GitHub Flavored Markdown 原始碼。"
+}

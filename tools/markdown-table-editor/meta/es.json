@@ -1,0 +1,4 @@
+{
+  "name": "Editor de tablas Markdown",
+  "description": "Crea y edita tablas Markdown en una cuadrícula. Importa tablas Markdown, datos CSV o celdas de una hoja de cálculo, ajusta las columnas y copia el resultado en GitHub Flavored Markdown."
+}
