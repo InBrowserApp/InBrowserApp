@@ -1,5 +1,6 @@
 ---
 import { resolveLocale } from "@workspace/tool-sdk"
+import AnimationConversionLinks from "@workspace/ui/astro/animation-conversion-links"
 import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
 import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
 import GifToAnimatedWebpClient from "./client"
@@ -83,6 +84,7 @@ const messages = { meta, ...localizedMessages }
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <GifToAnimatedWebpClient client:load messages={messages} />
+  <AnimationConversionLinks language={lang} source="webp" />
 
   {
     IntroSection ? (

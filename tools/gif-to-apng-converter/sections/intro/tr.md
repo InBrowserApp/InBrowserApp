@@ -1,15 +1,13 @@
-## GIF'ten APNG'ye dönüşüm ne yapar?
+## GIF'i APNG'ye dönüştürme
 
-Bu araç, animasyonlu GIF dosyalarını animasyon kareleri içerebilen PNG dosyaları olan APNG dosyalarına dönüştürür. Çalışmayı tarayıcıda yerel tutar, bu nedenle özgün GIF'lerin bir sunucuya yüklenmesi gerekmez.
+Bir veya daha fazla GIF seçin ya da sürükleyip bırakın. Gerekirse boyutu, oynatma hızını veya döngü sayısını ayarlayın ve **APNG'ye dönüştür** düğmesine basın. Her animasyonu önizleyin ve `.png` dosyasını indirin. Birden çok GIF dönüştürürseniz sonuçların tamamını tek bir ZIP dosyası olarak indirebilirsiniz. Dönüştürme boyunca dosyalarınız cihazınızda kalır.
 
-## İyi kullanım durumları
+## Animasyonlu PNG ne zaman kullanılır?
 
-- Kısa GIF animasyonlarını PNG tabanlı bir iş akışına taşımak.
-- Test için bir grup GIF varlığını APNG dosyaları olarak dışa aktarmak.
-- Çıktıyı paylaşmadan önce animasyon hızını, ölçeğini veya döngü davranışını ayarlamak.
+APNG, PNG'nin animasyonlu biçimidir. Kare dizisini tek bir PNG dosyasında saklar ve kısmi saydamlığa sahip tam renkli kareleri destekler. Animasyonlu çıkartmalar, arayüz grafikleri veya animasyonu destekleyen PNG tabanlı iş akışları için uygundur. GIF dönüştürüldüğünde hareket korunur, ancak kaynakta eksik olan renkler veya saydamlık düzeyleri geri getirilemez.
 
-## Dikkat edilmesi gerekenler
+## Uyumluluk ve dosya boyutu
 
-- APNG çıktıları animasyonlu kalmalarına rağmen `.png` uzantısını kullanır.
-- Büyük veya yüksek kare sayılı GIF'ler zaman alabilir ve kaynaktan daha büyük dosyalar üretebilir.
-- Bazı eski uygulamalar ve platformlar APNG'nin hâlâ yalnızca ilk karesini gösterir.
+İndirilen dosya `.png` uzantısını kullanır ve girdi olarak verdiğiniz GIF'ten daha büyük olabilir. Bazı uygulamalar yalnızca ilk kareyi gösterir veya yükleme sırasında animasyonu durağan bir görsele dönüştürür. Paylaşmadan önce kullanacağınız platformda animasyonu önizleyin.
+
+APNG dosyanızı indirin, ardından sonucun yanındaki bağlantılardan GIF, animasyonlu WebP veya animasyonlu AVIF dönüştürücüsünü açıp indirdiğiniz dosyayı seçin. Kaynak GIF elinizdeyse aracın altındaki dönüştürme seçeneklerini kullanarak doğrudan WebP veya AVIF oluşturmayı deneyin. Karar vermeden önce paylaşacağınız platformun hangi animasyon biçimlerini kabul ettiğini kontrol edin.

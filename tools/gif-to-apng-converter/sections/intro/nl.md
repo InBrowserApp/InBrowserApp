@@ -1,15 +1,13 @@
-## Wat doet conversie van GIF naar APNG?
+## Zo zet je GIF om naar APNG
 
-Deze tool zet geanimeerde GIF-bestanden om naar APNG-bestanden. Dat zijn PNG-bestanden die animatieframes kunnen bevatten. Het werk blijft lokaal in de browser, dus de oorspronkelijke GIF's hoeven niet naar een server te worden geüpload.
+Kies een of meer GIF-bestanden of sleep ze naar het venster. Pas zo nodig de afmetingen, de afspeelsnelheid of het aantal herhalingen aan en klik op **Omzetten naar APNG**. Bekijk elke animatie en download het bijbehorende `.png`-bestand. Zet je meerdere GIF-bestanden om, dan kun je de resultaten samen in één ZIP-bestand downloaden. Je bestanden blijven tijdens het omzetten op je apparaat.
 
-## Goede gebruikssituaties
+## Wanneer gebruik je geanimeerde PNG?
 
-- Korte GIF-animaties verplaatsen naar een PNG-gebaseerde workflow.
-- Een batch GIF-assets exporteren als APNG-bestanden om te testen.
-- Animatiesnelheid, schaal of lusgedrag aanpassen voordat je uitvoer deelt.
+APNG is een geanimeerde PNG. Het formaat bewaart een reeks frames in één PNG-bestand en ondersteunt frames in volle kleur met gedeeltelijke transparantie. Gebruik het bijvoorbeeld voor geanimeerde stickers, afbeeldingen voor een interface of bestanden voor een PNG-werkproces dat animatie ondersteunt. Bij het omzetten blijft de beweging van de GIF behouden. Kleuren of transparantie die in het bronbestand ontbreken, komen er niet bij.
 
-## Waar je op moet letten
+## Compatibiliteit en bestandsgrootte
 
-- APNG-uitvoer gebruikt de extensie `.png`, ook al blijft de uitvoer geanimeerd.
-- Grote GIF's of GIF's met veel frames kunnen tijd kosten en grotere bestanden opleveren dan de bron.
-- Sommige oudere apps en platforms tonen nog steeds alleen het eerste frame van een APNG.
+Het gedownloade bestand heeft de extensie `.png` en kan groter zijn dan het oorspronkelijke GIF-bestand. Sommige apps tonen alleen het eerste frame of maken bij het uploaden een stilstaande afbeelding van de animatie. Speel het bestand daarom af op het platform waar je het wilt delen.
+
+Download het APNG-bestand, open via een link naast het resultaat de converter voor GIF, geanimeerde WebP of geanimeerde AVIF en selecteer het gedownloade bestand. Heb je het oorspronkelijke GIF-bestand nog? Probeer dan via de andere conversies onder het venster rechtstreeks naar WebP of AVIF om te zetten. Controleer eerst welke animatieformaten je platform ondersteunt.

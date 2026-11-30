@@ -8,5 +8,6 @@
   "invalidWebp": "Välj en giltig animerad WebP-fil (.webp). En stillbild i WebP-format innehåller ingen animation.",
   "limit": "Animationens mått eller antal uppspelningar överskrider gränserna för {format}.",
   "failed": "Det gick inte att skapa GIF-filen. Prova en mindre animation eller exportera källfilen igen.",
-  "ready": "Din GIF är klar."
+  "ready": "Din GIF är klar.",
+  "relatedTitle": "Relaterade konverteringar för animationer"
 }

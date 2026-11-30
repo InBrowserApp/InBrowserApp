@@ -1,4 +1,4 @@
 {
   "name": "GIF 轉 APNG 轉換器",
-  "description": "將動畫 GIF 檔轉換為 APNG PNG 動畫，支援本機批次匯出、縮放、播放速度與循環控制。"
+  "description": "在瀏覽器中將 GIF 轉換為動態 PNG（APNG）。調整尺寸、播放速度與循環次數，預覽動畫，下載 PNG 檔案或批次 ZIP。"
 }

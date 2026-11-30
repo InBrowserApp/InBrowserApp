@@ -1,15 +1,13 @@
-## Co robi konwersja GIF na APNG?
+## Jak przekonwertować GIF na APNG
 
-To narzędzie zamienia animowane pliki GIF na pliki APNG, czyli pliki PNG, które mogą zawierać klatki animacji. Praca odbywa się lokalnie w przeglądarce, więc oryginalne GIF nie muszą być przesyłane na serwer.
+Wybierz co najmniej jeden plik GIF lub przeciągnij pliki do narzędzia. W razie potrzeby dostosuj rozmiar, prędkość odtwarzania lub liczbę powtórzeń i kliknij **Konwertuj na APNG**. Obejrzyj podgląd każdej animacji i pobierz jej plik `.png`. Jeśli konwertujesz kilka GIF-ów, możesz pobrać wszystkie wyniki w jednym archiwum ZIP. Pliki pozostają na Twoim urządzeniu przez cały czas konwersji.
 
-## Dobre zastosowania
+## Kiedy wybrać animowany PNG
 
-- Przenoszenie krótkich animacji GIF do procesu pracy opartego na PNG.
-- Eksportowanie zestawu zasobów GIF jako plików APNG do testowania.
-- Dostosowanie prędkości animacji, skali lub zachowania pętli przed udostępnieniem wyniku.
+APNG to animowany PNG. Zapisuje sekwencję klatek w pojedynczym pliku PNG w pełnym kolorze i z częściową przezroczystością. Sprawdza się w animowanych naklejkach, grafikach interfejsu i projektach wykorzystujących pliki PNG z obsługą animacji. Konwersja zachowuje ruch z GIF-u. Nie przywróci kolorów ani przezroczystości, których brakowało w pliku źródłowym.
 
-## Na co uważać
+## Zgodność i rozmiar pliku
 
-- Wyniki APNG używają rozszerzenia `.png`, mimo że pozostają animowane.
-- Duże GIF lub GIF o dużej liczbie klatek mogą wymagać czasu i tworzyć większe pliki niż źródło.
-- Niektóre starsze aplikacje i platformy nadal pokazują tylko pierwszą klatkę APNG.
+Pobrany plik ma rozszerzenie `.png` i może być większy od oryginalnego GIF-u. Niektóre aplikacje pokazują tylko pierwszą klatkę lub zamieniają animację w statyczny obraz podczas przesyłania. Sprawdź, jak plik się odtwarza na platformie, na której chcesz go udostępnić.
+
+Pobierz plik APNG, następnie otwórz konwerter na GIF, animowany WebP lub animowany AVIF za pomocą łącza obok wyniku i wybierz pobrany plik. Jeśli masz jeszcze źródłowy GIF, skorzystaj z konwerterów pod narzędziem, aby wypróbować bezpośrednią konwersję na WebP lub AVIF. Przed wyborem sprawdź, które formaty animacji obsługuje docelowa platforma.

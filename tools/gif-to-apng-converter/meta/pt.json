@@ -1,4 +1,4 @@
 {
   "name": "Conversor de GIF para APNG",
-  "description": "Converta arquivos GIF animados em animações APNG PNG com exportação local em lote, escala, velocidade de reprodução e controles de loop."
+  "description": "Converta GIF em PNG animado (APNG) no navegador. Ajuste o tamanho, a velocidade e as repetições, reproduza a prévia e baixe os PNGs separados ou em um ZIP."
 }

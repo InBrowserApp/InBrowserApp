@@ -8,5 +8,6 @@
   "invalidWebp": "Pilih WebP animasi yang valid (.webp). WebP statis tidak memiliki animasi untuk dikonversi.",
   "limit": "Animasi ini melampaui batas dimensi atau jumlah putaran {format}.",
   "failed": "GIF tidak dapat dibuat. Coba gunakan animasi yang lebih kecil atau ekspor ulang file sumber.",
-  "ready": "GIF Anda sudah siap."
+  "ready": "GIF Anda sudah siap.",
+  "relatedTitle": "Konversi animasi terkait"
 }

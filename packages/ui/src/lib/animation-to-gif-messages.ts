@@ -1,3 +1,4 @@
+import { animationFormatNames } from "./animation-conversion-links"
 import { animationMakerMessages } from "./animation-maker-messages"
 import en from "./animation-to-gif-messages/en.json"
 
@@ -11,11 +12,18 @@ const catalogs = (import.meta.glob as unknown as CatalogGlob)(
   { eager: true, import: "default" }
 )
 
+function animationCopy(language: string) {
+  return catalogs[`./animation-to-gif-messages/${language}.json`] ?? en
+}
+
+export function relatedAnimationConversionsTitle(language: string) {
+  return animationCopy(language).relatedTitle
+}
+
 export function animationConversionMessages(
   language: string,
   target: "apng" | "avif" | "gif" | "webp" = "gif"
 ) {
-  const names = { apng: "APNG", avif: "AVIF", gif: "GIF", webp: "WebP" }
   const {
     createAnimation,
     creatingAnimation,
@@ -24,12 +32,11 @@ export function animationConversionMessages(
     stop,
     download,
     encodeError,
-  } = animationMakerMessages(language, names[target])
-  const messages =
-    catalogs[`./animation-to-gif-messages/${language}.json`] ?? en
+  } = animationMakerMessages(language, animationFormatNames[target])
+  const messages = animationCopy(language)
   return {
     ...messages,
-    limit: messages.limit.replace("{format}", names[target]),
+    limit: messages.limit.replace("{format}", animationFormatNames[target]),
     ...(target === "gif"
       ? {}
       : {

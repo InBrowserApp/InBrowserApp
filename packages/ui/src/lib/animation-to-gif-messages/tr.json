@@ -8,5 +8,6 @@
   "invalidWebp": "Geçerli bir animasyonlu WebP (.webp) seçin. Durağan WebP dosyalarında dönüştürülecek animasyon yoktur.",
   "limit": "Animasyonun boyutları veya döngü sayısı {format} biçiminin sınırlarını aşıyor.",
   "failed": "GIF oluşturulamadı. Daha küçük bir animasyon deneyin veya kaynak dosyayı yeniden dışa aktarın.",
-  "ready": "GIF’iniz hazır."
+  "ready": "GIF’iniz hazır.",
+  "relatedTitle": "Diğer animasyon dönüştürme seçenekleri"
 }

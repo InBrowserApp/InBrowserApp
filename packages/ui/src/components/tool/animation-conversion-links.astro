@@ -1,0 +1,15 @@
+---
+import { AnimationRelatedLinks } from "./animation-related-links"
+import { relatedAnimationConversionsTitle } from "../../lib/animation-to-gif-messages"
+import type { AnimationFormat } from "@workspace/raster-image/animation-conversion"
+
+interface Props {
+  language: string
+  source: AnimationFormat
+  exclude?: AnimationFormat
+}
+
+const { language, source, exclude } = Astro.props
+---
+
+<AnimationRelatedLinks language={language} title={relatedAnimationConversionsTitle(language)} source={source} exclude={exclude} />

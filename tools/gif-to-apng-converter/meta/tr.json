@@ -1,4 +1,4 @@
 {
   "name": "GIF'ten APNG'ye Dönüştürücü",
-  "description": "Animasyonlu GIF dosyalarını yerel toplu dışa aktarma, ölçekleme, oynatma hızı ve döngü kontrolleriyle APNG PNG animasyonlarına dönüştürün."
+  "description": "GIF dosyalarını tarayıcınızda animasyonlu PNG'ye (APNG) dönüştürün. Boyutu, oynatma hızını ve döngüleri ayarlayın, animasyonu önizleyin ve PNG dosyalarını ayrı ayrı ya da tek bir ZIP olarak indirin."
 }

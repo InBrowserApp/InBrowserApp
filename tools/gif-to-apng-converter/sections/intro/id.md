@@ -1,15 +1,13 @@
-## Apa yang Dilakukan Konversi GIF ke APNG?
+## Cara mengonversi GIF ke APNG
 
-Alat ini mengubah file GIF animasi menjadi file APNG, yaitu file PNG yang dapat berisi frame animasi. Pekerjaan tetap berlangsung secara lokal di browser, sehingga GIF asli tidak perlu diunggah ke server.
+Pilih satu atau beberapa file GIF, atau seret file ke area unggah. Sesuaikan ukuran, kecepatan pemutaran, atau jumlah putaran jika perlu, lalu pilih **Konversi ke APNG**. Putar pratinjau tiap animasi dan unduh file `.png`-nya. Jika mengonversi beberapa GIF, Anda bisa mengunduh semua hasilnya dalam satu ZIP. Seluruh proses berlangsung di perangkat Anda.
 
-## Kasus Penggunaan yang Baik
+## Kapan sebaiknya menggunakan PNG animasi
 
-- Memindahkan animasi GIF pendek ke alur kerja berbasis PNG.
-- Mengekspor batch aset GIF sebagai file APNG untuk pengujian.
-- Menyesuaikan kecepatan animasi, skala, atau perilaku pengulangan sebelum membagikan output.
+APNG menyimpan rangkaian frame dalam satu file PNG dan mendukung warna penuh serta transparansi parsial. Gunakan APNG untuk stiker animasi, grafis antarmuka, atau aset dalam alur kerja berbasis PNG yang mendukung animasi. Konversi mempertahankan gerakan GIF. Warna dan transparansi hasilnya bergantung pada informasi yang tersedia di file sumber.
 
-## Hal yang Perlu Diperhatikan
+## Kompatibilitas dan ukuran file
 
-- Output APNG menggunakan ekstensi `.png` meskipun tetap berupa animasi.
-- GIF berukuran besar atau dengan jumlah frame tinggi dapat memerlukan waktu dan mungkin menghasilkan file yang lebih besar daripada sumbernya.
-- Beberapa aplikasi dan platform lama masih hanya menampilkan frame pertama dari APNG.
+File hasil unduhan memakai ekstensi `.png` dan bisa lebih besar dari GIF sumber. Beberapa aplikasi hanya menampilkan frame pertama atau mengubah animasi menjadi gambar statis saat diunggah. Uji pemutarannya di platform tujuan sebelum membagikan file.
+
+Unduh file APNG terlebih dahulu, lalu buka konverter GIF, WebP animasi, atau AVIF animasi lewat tautan di samping hasil dan pilih file yang sudah diunduh. Jika masih memiliki GIF sumber, gunakan tautan konversi terkait di bawah alat untuk mencoba WebP atau AVIF langsung dari GIF tersebut. Periksa format animasi yang didukung platform tujuan sebelum memilih.
