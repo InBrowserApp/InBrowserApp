@@ -789,7 +789,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "GIF to APNG 변환기",
+    name: "GIF를 APNG로 변환",
     slug: "gif-to-apng-converter",
   },
   {

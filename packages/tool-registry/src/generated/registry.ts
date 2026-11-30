@@ -20191,7 +20191,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       en: {
         name: "GIF to APNG Converter",
         description:
-          "Convert animated GIF files to APNG PNG animations with local batch export, scaling, playback speed, and loop controls.",
+          "Convert GIF to animated PNG (APNG) in your browser. Adjust size, playback speed, and loops, preview the animation, and download PNG files or a batch ZIP.",
       },
       es: {
         name: "Convertidor de GIF a APNG",
@@ -20224,14 +20224,14 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Converti file GIF animati in animazioni APNG PNG con esportazione batch locale, ridimensionamento, velocita di riproduzione e controlli di ripetizione.",
       },
       ja: {
-        name: "GIF から APNG へのコンバーター",
+        name: "GIFをAPNGに変換",
         description:
-          "アニメーション GIF ファイルを APNG PNG アニメーションに変換し、ローカルでの一括書き出し、拡大縮小、再生速度、ループを制御できます。",
+          "アニメーションGIFをAPNGに変換。サイズ、再生速度、ループを調整し、ブラウザ内で一括書き出しできます。",
       },
       ko: {
-        name: "GIF to APNG 변환기",
+        name: "GIF를 APNG로 변환",
         description:
-          "애니메이션 GIF 파일을 로컬 일괄 내보내기, 크기 조절, 재생 속도, 반복 제어 기능을 갖춘 APNG PNG 애니메이션으로 변환하세요.",
+          "브라우저에서 GIF를 애니메이션 PNG(APNG)로 변환하세요. 크기, 재생 속도, 반복 방식을 조절하고 결과를 미리 본 뒤, PNG 파일을 하나씩 또는 ZIP으로 묶어 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Penukar GIF kepada APNG",
@@ -81596,7 +81596,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       en: {
         name: "GIF to APNG Converter",
         description:
-          "Convert animated GIF files to APNG PNG animations with local batch export, scaling, playback speed, and loop controls.",
+          "Convert GIF to animated PNG (APNG) in your browser. Adjust size, playback speed, and loops, preview the animation, and download PNG files or a batch ZIP.",
       },
       es: {
         name: "Convertidor de GIF a APNG",
@@ -81629,14 +81629,14 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Converti file GIF animati in animazioni APNG PNG con esportazione batch locale, ridimensionamento, velocita di riproduzione e controlli di ripetizione.",
       },
       ja: {
-        name: "GIF から APNG へのコンバーター",
+        name: "GIFをAPNGに変換",
         description:
-          "アニメーション GIF ファイルを APNG PNG アニメーションに変換し、ローカルでの一括書き出し、拡大縮小、再生速度、ループを制御できます。",
+          "アニメーションGIFをAPNGに変換。サイズ、再生速度、ループを調整し、ブラウザ内で一括書き出しできます。",
       },
       ko: {
-        name: "GIF to APNG 변환기",
+        name: "GIF를 APNG로 변환",
         description:
-          "애니메이션 GIF 파일을 로컬 일괄 내보내기, 크기 조절, 재생 속도, 반복 제어 기능을 갖춘 APNG PNG 애니메이션으로 변환하세요.",
+          "브라우저에서 GIF를 애니메이션 PNG(APNG)로 변환하세요. 크기, 재생 속도, 반복 방식을 조절하고 결과를 미리 본 뒤, PNG 파일을 하나씩 또는 ZIP으로 묶어 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Penukar GIF kepada APNG",
