@@ -2024,7 +2024,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
-    name: "立體聲轉單聲道轉換器",
+    name: "立體聲轉單聲道",
     slug: "stereo-to-mono",
   },
   {

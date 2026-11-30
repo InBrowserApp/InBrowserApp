@@ -51716,12 +51716,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Chuyển âm thanh stereo thành một tệp WAV mono. Trộn kênh trái và phải hoặc chỉ giữ một kênh, rồi nghe thử và tải xuống ngay trong trình duyệt.",
       },
       "zh-CN": {
-        name: "立体声转单声道转换器",
+        name: "立体声转单声道",
         description:
           "将立体声音频转换为单声道 WAV。混合左右声道或仅保留一个声道，然后在浏览器中预览并下载结果。",
       },
       "zh-TW": {
-        name: "立體聲轉單聲道轉換器",
+        name: "立體聲轉單聲道",
         description:
           "將立體聲音訊轉換為單聲道 WAV。混合左右聲道或只保留其中一個，直接在瀏覽器中預覽並下載結果。",
       },
@@ -113244,12 +113244,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Chuyển âm thanh stereo thành một tệp WAV mono. Trộn kênh trái và phải hoặc chỉ giữ một kênh, rồi nghe thử và tải xuống ngay trong trình duyệt.",
       },
       "zh-CN": {
-        name: "立体声转单声道转换器",
+        name: "立体声转单声道",
         description:
           "将立体声音频转换为单声道 WAV。混合左右声道或仅保留一个声道，然后在浏览器中预览并下载结果。",
       },
       "zh-TW": {
-        name: "立體聲轉單聲道轉換器",
+        name: "立體聲轉單聲道",
         description:
           "將立體聲音訊轉換為單聲道 WAV。混合左右聲道或只保留其中一個，直接在瀏覽器中預覽並下載結果。",
       },

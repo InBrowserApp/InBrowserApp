@@ -116,7 +116,7 @@ export default function StereoToMonoConverter({
       />
       {state.status === "ready" && (
         <ToolPanelCard>
-          <ToolPanelCardContent>
+          <ToolPanelCardContent className="gap-3">
             <fieldset className="min-w-0">
               <legend className="mb-2 text-sm font-medium">{m.source}</legend>
               <div className="grid gap-2 sm:grid-cols-3">
