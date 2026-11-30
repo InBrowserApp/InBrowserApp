@@ -1,5 +1,5 @@
 import { expect, test } from "vitest"
-import { webpAnimationBlob } from "./animation"
+import { webpAnimationBlob } from "./webp-container"
 
 // libwebp's lossless still output for two identical red pixels.
 const stillWebp = new Uint8Array([

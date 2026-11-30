@@ -23,7 +23,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <AnimationConverter client:load target="webp" format="apng" language={lang} messages={animationConversionMessages(lang, "webp")} />
-  <ToolArticle className="rtl:[&_ol]:mr-6 rtl:[&_ol]:ml-0">
+  <ToolArticle>
     <Intro />
   </ToolArticle>
 </ToolPageShell>

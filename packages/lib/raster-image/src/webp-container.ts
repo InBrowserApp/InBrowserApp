@@ -52,6 +52,7 @@ export function webpAnimationBlob(
   new DataView(loop.buffer).setUint16(4, plays, true)
   const frameSize = 16 + image.length
   const riffSize = 4 + 18 + 14 + durations.length * (8 + frameSize)
+  if (riffSize > 0xffff_ffff) throw new Error("limit")
   const parts: BlobPart[] = [
     chunkHeader("RIFF", riffSize),
     ascii.encode("WEBP"),

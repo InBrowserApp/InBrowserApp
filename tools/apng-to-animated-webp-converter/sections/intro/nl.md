@@ -1,4 +1,4 @@
-## APNG omzetten naar geanimeerde WebP
+## Zo zet je APNG om naar geanimeerd WebP
 
 Kies een geanimeerd PNG-bestand (.png of .apng) of sleep het naar het venster en klik op **WebP maken**. Speel de voorvertoning af en download het .webp-bestand. De conversie draait op je eigen apparaat, zodat ook privéanimaties daar blijven.
 

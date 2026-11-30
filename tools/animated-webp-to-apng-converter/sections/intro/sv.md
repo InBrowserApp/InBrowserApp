@@ -1,4 +1,4 @@
-## Konvertera animerad WebP till APNG
+## Så konverterar du animerad WebP till APNG
 
 Välj eller släpp en animerad `.webp`-fil i verktyget och klicka på **Skapa APNG**. Spela upp förhandsvisningen och hämta `.png`-filen med animationen inbyggd. Konverteringen sker på din enhet, där originalfilen också stannar.
 

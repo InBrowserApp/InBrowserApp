@@ -6,7 +6,7 @@
   "cancel": "Abbrechen",
   "invalidApng": "Wähle eine gültige animierte PNG-Datei (.apng oder .png). Ein statisches PNG enthält keine Animation.",
   "invalidWebp": "Wähle eine gültige animierte WebP-Datei (.webp). Ein statisches WebP enthält keine Animation.",
-  "limit": "Die Abmessungen oder die Anzahl der Wiedergaben überschreiten die Grenzen des GIF-Formats.",
+  "limit": "Die Abmessungen oder die Anzahl der Wiedergaben überschreiten die Grenzen des {format}-Formats.",
   "failed": "Das GIF konnte nicht erstellt werden. Versuche es mit einer kleineren Animation oder exportiere die Quelldatei erneut.",
   "ready": "Dein GIF ist fertig."
 }

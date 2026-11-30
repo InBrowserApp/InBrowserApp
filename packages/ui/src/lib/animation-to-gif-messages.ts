@@ -29,10 +29,10 @@ export function animationConversionMessages(
     catalogs[`./animation-to-gif-messages/${language}.json`] ?? en
   return {
     ...messages,
+    limit: messages.limit.replace("{format}", names[target]),
     ...(target === "gif"
       ? {}
       : {
-          limit: encodeError,
           failed: encodeError,
           ready: preview,
         }),
