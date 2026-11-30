@@ -2184,6 +2184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Cortar e redimensionar STL",
+    slug: "stl-cut-and-scale",
+  },
+  {
+    category: "3d-cad",
     name: "Reparo de malhas STL",
     slug: "stl-mesh-repair",
   },

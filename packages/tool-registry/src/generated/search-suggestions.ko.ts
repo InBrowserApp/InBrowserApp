@@ -2184,6 +2184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "STL 자르기 및 크기 조절",
+    slug: "stl-cut-and-scale",
+  },
+  {
+    category: "3d-cad",
     name: "STL 메시 복구",
     slug: "stl-mesh-repair",
   },

@@ -22,7 +22,13 @@ import type { OpenModel } from "./load-model"
 
 export function createModelViewport(
   host: HTMLElement,
-  { object, size, center, zUp, animations }: OpenModel
+  {
+    object,
+    size,
+    center,
+    zUp,
+    animations,
+  }: Pick<OpenModel, "object" | "size" | "center" | "zUp" | "animations">
 ) {
   const initialRadius = size.length() / 2 || 1
   let radius = initialRadius
@@ -119,6 +125,7 @@ export function createModelViewport(
   applyTheme()
   return {
     canMeasure: measurement.canMeasure,
+    refresh: render,
     fit() {
       const direction = camera.position.clone().sub(controls.target)
       controls.target.set(0, 0, 0)

@@ -40114,6 +40114,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "stl-cut-and-scale",
+    language: "ar",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "de",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "en",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "es",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "fr",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "he",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "hi",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "id",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "it",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "ja",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "ko",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "ms",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "nl",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "no",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "pl",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "pt",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "ru",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "sv",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "th",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "tr",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "vi",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "zh-CN",
+  },
+  {
+    slug: "stl-cut-and-scale",
+    language: "zh-TW",
+  },
+  {
     slug: "stl-mesh-repair",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Cortar y escalar STL",
+  "description": "Divide un modelo STL en dos piezas cerradas o cambia su tamaño mediante un porcentaje. Previsualiza el corte, comprueba las dimensiones y descarga los archivos STL para impresión 3D."
+}

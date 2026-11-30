@@ -55742,6 +55742,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "stl-cut-and-scale",
+    category: "3d-cad",
+    icon: "scissors",
+    tags: [
+      "stl",
+      "cut",
+      "split",
+      "scale",
+      "resize",
+      "3d printing",
+      "cutting plane",
+    ],
+    locales: {
+      ar: {
+        name: "قصّ نموذج STL وتغيير حجمه",
+        description:
+          "قسّم نموذج STL إلى جزأين مغلقين أو غيّر حجمه بنسبة مئوية. عاين القصّ وتحقّق من الأبعاد ونزّل ملفات STL للطباعة ثلاثية الأبعاد.",
+      },
+      de: {
+        name: "STL schneiden und skalieren",
+        description:
+          "Teile ein STL-Modell in zwei geschlossene Teile oder ändere seine Größe prozentual. Prüfe den Schnitt und die Abmessungen und lade die STL-Dateien für den 3D-Druck herunter.",
+      },
+      en: {
+        name: "STL Cut and Scale",
+        description:
+          "Split an STL model into two closed pieces or resize it by percentage. Preview the cut, check dimensions, and download the STL files for 3D printing.",
+      },
+      es: {
+        name: "Cortar y escalar STL",
+        description:
+          "Divide un modelo STL en dos piezas cerradas o cambia su tamaño mediante un porcentaje. Previsualiza el corte, comprueba las dimensiones y descarga los archivos STL para impresión 3D.",
+      },
+      fr: {
+        name: "Découper et redimensionner un STL",
+        description:
+          "Découpez un modèle STL en deux pièces fermées ou redimensionnez-le en pourcentage. Vérifiez la coupe et les dimensions, puis téléchargez les fichiers STL pour l’impression 3D.",
+      },
+      he: {
+        name: "חיתוך ושינוי קנה מידה של STL",
+        description:
+          "פצלו מודל STL לשני חלקים סגורים או שנו את גודלו לפי אחוזים. בדקו את החיתוך ואת המידות, והורידו את קובצי ה־STL להדפסת תלת־ממד.",
+      },
+      hi: {
+        name: "STL काटें और स्केल करें",
+        description:
+          "STL मॉडल को दो बंद हिस्सों में बाँटें या प्रतिशत से उसका आकार बदलें। कट का प्रीव्यू देखें, आयाम जाँचें और 3D प्रिंटिंग के लिए STL फ़ाइलें डाउनलोड करें।",
+      },
+      id: {
+        name: "Potong dan Ubah Ukuran STL",
+        description:
+          "Bagi model STL menjadi dua bagian tertutup atau ubah ukurannya dengan persentase. Pratinjau potongan, periksa dimensi, dan unduh STL untuk pencetakan 3D.",
+      },
+      it: {
+        name: "Tagliare e ridimensionare STL",
+        description:
+          "Dividi un modello STL in due parti chiuse o ridimensionalo con una percentuale. Controlla il taglio in anteprima e verifica le dimensioni, poi scarica i file STL per la stampa 3D.",
+      },
+      ja: {
+        name: "STL カット・拡大縮小",
+        description:
+          "STL モデルを 2 つの閉じたパーツに分割したり、パーセント指定で拡大縮小したりできます。切断結果や寸法を確認し、3D プリント用に STL をダウンロードできます。",
+      },
+      ko: {
+        name: "STL 자르기 및 크기 조절",
+        description:
+          "STL 모델을 두 개의 닫힌 조각으로 나누거나 백분율로 크기를 조절하세요. 자른 결과를 미리 보고 치수를 확인한 다음 3D 프린팅용 STL 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Potong dan Ubah Saiz STL",
+        description:
+          "Pisahkan model STL kepada dua bahagian tertutup atau ubah saiznya mengikut peratus. Pratonton potongan, semak dimensi dan muat turun fail STL untuk cetakan 3D.",
+      },
+      nl: {
+        name: "STL snijden en schalen",
+        description:
+          "Splits een STL-model in twee gesloten delen of schaal het met een percentage. Bekijk de snede, controleer de afmetingen en download de STL-bestanden voor 3D-printen.",
+      },
+      no: {
+        name: "Del og skaler STL",
+        description:
+          "Del en STL-modell i to lukkede deler, eller endre størrelsen i prosent. Se snittet, kontroller målene og last ned STL-filene til 3D-utskrift.",
+      },
+      pl: {
+        name: "Cięcie i skalowanie STL",
+        description:
+          "Podziel model STL na dwie zamknięte części lub zmień jego rozmiar procentowo. Obejrzyj podgląd cięcia, sprawdź wymiary i pobierz pliki STL do druku 3D.",
+      },
+      pt: {
+        name: "Cortar e redimensionar STL",
+        description:
+          "Divida um modelo STL em duas peças fechadas ou redimensione por porcentagem. Confira a prévia do corte e as dimensões e baixe os arquivos STL para impressão 3D.",
+      },
+      ru: {
+        name: "Разрезание и масштабирование STL",
+        description:
+          "Разделите STL-модель на две замкнутые части или измените её размер в процентах. Проверьте разрез и габариты, затем скачайте STL для 3D-печати.",
+      },
+      sv: {
+        name: "Dela och skala STL",
+        description:
+          "Dela en STL-modell i två slutna delar eller ändra storleken i procent. Förhandsgranska snittet, kontrollera måtten och ladda ner STL-filerna för 3D-utskrift.",
+      },
+      th: {
+        name: "ตัดและปรับขนาด STL",
+        description:
+          "ตัดโมเดล STL เป็นชิ้นปิดสองชิ้นหรือปรับขนาดด้วยเปอร์เซ็นต์ ดูตัวอย่างรอยตัด ตรวจสอบขนาด และดาวน์โหลด STL สำหรับพิมพ์ 3 มิติ",
+      },
+      tr: {
+        name: "STL Kesme ve Ölçeklendirme",
+        description:
+          "STL modelini iki kapalı parçaya ayırın veya yüzdeyle yeniden boyutlandırın. Kesimi önizleyin, boyutları kontrol edin ve STL dosyalarını 3B baskı için indirin.",
+      },
+      vi: {
+        name: "Cắt và đổi kích thước STL",
+        description:
+          "Tách mô hình STL thành hai phần kín hoặc đổi kích thước theo phần trăm. Xem trước kết quả cắt, kiểm tra kích thước và tải tệp STL xuống để in 3D.",
+      },
+      "zh-CN": {
+        name: "STL 切割与缩放",
+        description:
+          "将 STL 模型切成两个封闭部分，或按百分比调整大小。预览切割结果、检查尺寸，并下载 STL 文件用于 3D 打印。",
+      },
+      "zh-TW": {
+        name: "STL 切割與縮放",
+        description:
+          "將 STL 模型切成兩個封閉部分，或依百分比調整大小。預覽切割結果、檢查尺寸，並下載 STL 檔案供 3D 列印。",
+      },
+    },
+  },
+  {
     slug: "stl-mesh-repair",
     category: "3d-cad",
     icon: "wrench",
@@ -121421,6 +121552,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "立體聲轉單聲道",
         description:
           "將立體聲音訊轉換為單聲道 WAV。混合左右聲道或只保留其中一個，直接在瀏覽器中預覽並下載結果。",
+      },
+    },
+  },
+  "stl-cut-and-scale": {
+    slug: "stl-cut-and-scale",
+    category: "3d-cad",
+    icon: "scissors",
+    tags: [
+      "stl",
+      "cut",
+      "split",
+      "scale",
+      "resize",
+      "3d printing",
+      "cutting plane",
+    ],
+    locales: {
+      ar: {
+        name: "قصّ نموذج STL وتغيير حجمه",
+        description:
+          "قسّم نموذج STL إلى جزأين مغلقين أو غيّر حجمه بنسبة مئوية. عاين القصّ وتحقّق من الأبعاد ونزّل ملفات STL للطباعة ثلاثية الأبعاد.",
+      },
+      de: {
+        name: "STL schneiden und skalieren",
+        description:
+          "Teile ein STL-Modell in zwei geschlossene Teile oder ändere seine Größe prozentual. Prüfe den Schnitt und die Abmessungen und lade die STL-Dateien für den 3D-Druck herunter.",
+      },
+      en: {
+        name: "STL Cut and Scale",
+        description:
+          "Split an STL model into two closed pieces or resize it by percentage. Preview the cut, check dimensions, and download the STL files for 3D printing.",
+      },
+      es: {
+        name: "Cortar y escalar STL",
+        description:
+          "Divide un modelo STL en dos piezas cerradas o cambia su tamaño mediante un porcentaje. Previsualiza el corte, comprueba las dimensiones y descarga los archivos STL para impresión 3D.",
+      },
+      fr: {
+        name: "Découper et redimensionner un STL",
+        description:
+          "Découpez un modèle STL en deux pièces fermées ou redimensionnez-le en pourcentage. Vérifiez la coupe et les dimensions, puis téléchargez les fichiers STL pour l’impression 3D.",
+      },
+      he: {
+        name: "חיתוך ושינוי קנה מידה של STL",
+        description:
+          "פצלו מודל STL לשני חלקים סגורים או שנו את גודלו לפי אחוזים. בדקו את החיתוך ואת המידות, והורידו את קובצי ה־STL להדפסת תלת־ממד.",
+      },
+      hi: {
+        name: "STL काटें और स्केल करें",
+        description:
+          "STL मॉडल को दो बंद हिस्सों में बाँटें या प्रतिशत से उसका आकार बदलें। कट का प्रीव्यू देखें, आयाम जाँचें और 3D प्रिंटिंग के लिए STL फ़ाइलें डाउनलोड करें।",
+      },
+      id: {
+        name: "Potong dan Ubah Ukuran STL",
+        description:
+          "Bagi model STL menjadi dua bagian tertutup atau ubah ukurannya dengan persentase. Pratinjau potongan, periksa dimensi, dan unduh STL untuk pencetakan 3D.",
+      },
+      it: {
+        name: "Tagliare e ridimensionare STL",
+        description:
+          "Dividi un modello STL in due parti chiuse o ridimensionalo con una percentuale. Controlla il taglio in anteprima e verifica le dimensioni, poi scarica i file STL per la stampa 3D.",
+      },
+      ja: {
+        name: "STL カット・拡大縮小",
+        description:
+          "STL モデルを 2 つの閉じたパーツに分割したり、パーセント指定で拡大縮小したりできます。切断結果や寸法を確認し、3D プリント用に STL をダウンロードできます。",
+      },
+      ko: {
+        name: "STL 자르기 및 크기 조절",
+        description:
+          "STL 모델을 두 개의 닫힌 조각으로 나누거나 백분율로 크기를 조절하세요. 자른 결과를 미리 보고 치수를 확인한 다음 3D 프린팅용 STL 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Potong dan Ubah Saiz STL",
+        description:
+          "Pisahkan model STL kepada dua bahagian tertutup atau ubah saiznya mengikut peratus. Pratonton potongan, semak dimensi dan muat turun fail STL untuk cetakan 3D.",
+      },
+      nl: {
+        name: "STL snijden en schalen",
+        description:
+          "Splits een STL-model in twee gesloten delen of schaal het met een percentage. Bekijk de snede, controleer de afmetingen en download de STL-bestanden voor 3D-printen.",
+      },
+      no: {
+        name: "Del og skaler STL",
+        description:
+          "Del en STL-modell i to lukkede deler, eller endre størrelsen i prosent. Se snittet, kontroller målene og last ned STL-filene til 3D-utskrift.",
+      },
+      pl: {
+        name: "Cięcie i skalowanie STL",
+        description:
+          "Podziel model STL na dwie zamknięte części lub zmień jego rozmiar procentowo. Obejrzyj podgląd cięcia, sprawdź wymiary i pobierz pliki STL do druku 3D.",
+      },
+      pt: {
+        name: "Cortar e redimensionar STL",
+        description:
+          "Divida um modelo STL em duas peças fechadas ou redimensione por porcentagem. Confira a prévia do corte e as dimensões e baixe os arquivos STL para impressão 3D.",
+      },
+      ru: {
+        name: "Разрезание и масштабирование STL",
+        description:
+          "Разделите STL-модель на две замкнутые части или измените её размер в процентах. Проверьте разрез и габариты, затем скачайте STL для 3D-печати.",
+      },
+      sv: {
+        name: "Dela och skala STL",
+        description:
+          "Dela en STL-modell i två slutna delar eller ändra storleken i procent. Förhandsgranska snittet, kontrollera måtten och ladda ner STL-filerna för 3D-utskrift.",
+      },
+      th: {
+        name: "ตัดและปรับขนาด STL",
+        description:
+          "ตัดโมเดล STL เป็นชิ้นปิดสองชิ้นหรือปรับขนาดด้วยเปอร์เซ็นต์ ดูตัวอย่างรอยตัด ตรวจสอบขนาด และดาวน์โหลด STL สำหรับพิมพ์ 3 มิติ",
+      },
+      tr: {
+        name: "STL Kesme ve Ölçeklendirme",
+        description:
+          "STL modelini iki kapalı parçaya ayırın veya yüzdeyle yeniden boyutlandırın. Kesimi önizleyin, boyutları kontrol edin ve STL dosyalarını 3B baskı için indirin.",
+      },
+      vi: {
+        name: "Cắt và đổi kích thước STL",
+        description:
+          "Tách mô hình STL thành hai phần kín hoặc đổi kích thước theo phần trăm. Xem trước kết quả cắt, kiểm tra kích thước và tải tệp STL xuống để in 3D.",
+      },
+      "zh-CN": {
+        name: "STL 切割与缩放",
+        description:
+          "将 STL 模型切成两个封闭部分，或按百分比调整大小。预览切割结果、检查尺寸，并下载 STL 文件用于 3D 打印。",
+      },
+      "zh-TW": {
+        name: "STL 切割與縮放",
+        description:
+          "將 STL 模型切成兩個封閉部分，或依百分比調整大小。預覽切割結果、檢查尺寸，並下載 STL 檔案供 3D 列印。",
       },
     },
   },

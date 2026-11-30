@@ -65,6 +65,7 @@
     "./comic-reader/*": "./src/components/tool/comic-reader/*.ts",
     "./model-viewer-messages": "./src/components/tool/model-viewer/messages.ts",
     "./model-viewer-loader": "./src/components/tool/model-viewer/load-model.ts",
+    "./model-viewport": "./src/components/tool/model-viewer/viewport.ts",
     "./mesh-converter-messages": "./src/components/tool/mesh-converter/messages.ts",
     "./mesh-inspector-messages": "./src/components/tool/mesh-inspector/messages.ts",
     "./mesh-repair-messages": "./src/components/tool/mesh-repair/messages.ts",
