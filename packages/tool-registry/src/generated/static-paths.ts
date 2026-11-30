@@ -1106,6 +1106,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "animated-webp-to-apng-converter",
+    language: "ar",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "de",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "en",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "es",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "fr",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "he",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "hi",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "id",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "it",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "ja",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "ko",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "ms",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "nl",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "no",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "pl",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "pt",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "ru",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "sv",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "th",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "tr",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "vi",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "animated-webp-to-apng-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "animated-webp-to-gif-converter",
     language: "ar",
   },
@@ -1379,6 +1471,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "apng-maker",
+    language: "zh-TW",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "ar",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "de",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "en",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "es",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "fr",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "he",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "hi",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "id",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "it",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "ja",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "ko",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "ms",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "nl",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "no",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "pl",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "pt",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "ru",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "sv",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "th",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "tr",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "vi",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
     language: "zh-TW",
   },
   {

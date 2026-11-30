@@ -1,0 +1,4 @@
+{
+  "name": "APNG 转动态 WebP",
+  "description": "在浏览器中将动态 PNG（.png 或 .apng）转换为动态 WebP，保留帧时长、循环设置和透明度。播放预览后即可下载。"
+}

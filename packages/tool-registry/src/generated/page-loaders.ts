@@ -20,10 +20,14 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "aes-encryptor": () => import("@tool/aes-encryptor/page"),
   "ai-image-upscaler": () => import("@tool/ai-image-upscaler/page"),
   "animated-webp-maker": () => import("@tool/animated-webp-maker/page"),
+  "animated-webp-to-apng-converter": () =>
+    import("@tool/animated-webp-to-apng-converter/page"),
   "animated-webp-to-gif-converter": () =>
     import("@tool/animated-webp-to-gif-converter/page"),
   "apk-manifest-viewer": () => import("@tool/apk-manifest-viewer/page"),
   "apng-maker": () => import("@tool/apng-maker/page"),
+  "apng-to-animated-webp-converter": () =>
+    import("@tool/apng-to-animated-webp-converter/page"),
   "apng-to-gif-converter": () => import("@tool/apng-to-gif-converter/page"),
   "archive-viewer": () => import("@tool/archive-viewer/page"),
   "argon2-hash-password": () => import("@tool/argon2-hash-password/page"),

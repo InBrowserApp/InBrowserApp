@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Trình chuyển đổi WebP động sang APNG",
+    slug: "animated-webp-to-apng-converter",
+  },
+  {
+    category: "image",
     name: "Trình chuyển đổi WebP động sang GIF",
     slug: "animated-webp-to-gif-converter",
   },
@@ -76,6 +81,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Trình tạo APNG",
     slug: "apng-maker",
+  },
+  {
+    category: "image",
+    name: "Trình chuyển đổi APNG sang WebP động",
+    slug: "apng-to-animated-webp-converter",
   },
   {
     category: "image",

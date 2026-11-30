@@ -1,0 +1,4 @@
+{
+  "name": "動態 WebP 轉 APNG",
+  "description": "在瀏覽器中將動態 WebP 轉為動態 PNG（APNG），保留影格播放時間、循環設定和透明度，預覽後即可下載。"
+}

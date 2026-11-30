@@ -1576,6 +1576,129 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "animated-webp-to-apng-converter",
+    category: "image",
+    icon: "film",
+    tags: ["image", "animation", "apng", "png", "webp", "converter", "offline"],
+    locales: {
+      ar: {
+        name: "محوّل WebP متحرك إلى APNG",
+        description:
+          "حوّل WebP المتحرك إلى PNG متحرك (APNG) في متصفحك. احتفظ بمدد عرض الإطارات وعدد مرات التشغيل والشفافية، ثم عاين النتيجة ونزّلها.",
+      },
+      de: {
+        name: "Animiertes WebP in APNG umwandeln",
+        description:
+          "Wandle animierte WebP-Dateien im Browser in animiertes PNG (APNG) um. Einzelbilddauer, Wiederholungen und Transparenz bleiben erhalten. Spiele die Vorschau ab und lade die Datei herunter.",
+      },
+      en: {
+        name: "Animated WebP to APNG Converter",
+        description:
+          "Convert animated WebP to animated PNG (APNG) in your browser. Keep the frame timing, loops, and transparency, then preview and download the result.",
+      },
+      es: {
+        name: "Convertidor de WebP animado a APNG",
+        description:
+          "Convierte WebP animado a PNG animado (APNG) en tu navegador. Conserva la duración de los fotogramas, los bucles y la transparencia. Reproduce la vista previa y descarga el resultado.",
+      },
+      fr: {
+        name: "Convertisseur WebP animé en APNG",
+        description:
+          "Convertissez un WebP animé en PNG animé (APNG) dans votre navigateur. Conservez la durée des images, les boucles et la transparence, puis prévisualisez et téléchargez le résultat.",
+      },
+      he: {
+        name: "ממיר WebP מונפש ל־APNG",
+        description:
+          "המרת WebP מונפש ל־PNG מונפש (APNG) בדפדפן. זמני התצוגה של הפריימים, מספר ההפעלות והשקיפות נשמרים. אפשר לצפות בתוצאה ולהוריד אותה.",
+      },
+      hi: {
+        name: "ऐनिमेटेड WebP से APNG कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में ऐनिमेटेड WebP को ऐनिमेटेड PNG (APNG) में बदलें। फ़्रेम की अवधि, लूप और पारदर्शिता बनाए रखें, फिर प्रीव्यू देखें और फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter WebP Animasi ke APNG",
+        description:
+          "Konversi WebP animasi ke PNG animasi (APNG) di browser. Pertahankan durasi tiap frame, jumlah putaran, dan transparansi, lalu putar pratinjau dan unduh hasilnya.",
+      },
+      it: {
+        name: "Convertitore da WebP animato a APNG",
+        description:
+          "Converti un WebP animato in PNG animato (APNG) nel browser. Mantieni la durata dei fotogrammi, le ripetizioni e la trasparenza, poi guarda l’anteprima e scarica il risultato.",
+      },
+      ja: {
+        name: "アニメーションWebPをAPNGに変換",
+        description:
+          "アニメーションWebPをブラウザ内でAPNG（アニメーションPNG）に変換。フレームの表示時間、ループ、透明度を保ち、プレビューとダウンロードができます。",
+      },
+      ko: {
+        name: "애니메이션 WebP를 APNG로 변환",
+        description:
+          "브라우저에서 애니메이션 WebP를 애니메이션 PNG(APNG)로 변환하세요. 프레임별 표시 시간, 반복 횟수, 투명도를 유지한 결과를 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar WebP Beranimasi kepada APNG",
+        description:
+          "Tukar WebP beranimasi kepada PNG beranimasi (APNG) dalam pelayar. Kekalkan tempoh setiap bingkai, bilangan kali dimainkan dan kelutsinaran, kemudian pratonton dan muat turun hasilnya.",
+      },
+      nl: {
+        name: "Geanimeerde WebP omzetten naar APNG",
+        description:
+          "Zet geanimeerde WebP in je browser om naar geanimeerde PNG (APNG) met behoud van de weergaveduur per frame, het aantal afspeelbeurten en de transparantie. Bekijk en download het resultaat.",
+      },
+      no: {
+        name: "Animert WebP til APNG",
+        description:
+          "Konverter animert WebP til animert PNG (APNG) i nettleseren. Behold visningstiden for hver bilderute, antallet avspillinger og gjennomsiktigheten. Forhåndsvis og last ned resultatet.",
+      },
+      pl: {
+        name: "Konwerter animowanego WebP na APNG",
+        description:
+          "Konwertuj animowany WebP na animowany PNG (APNG) w przeglądarce. Zachowaj czas wyświetlania klatek, liczbę odtworzeń i przezroczystość, a następnie zobacz podgląd i pobierz wynik.",
+      },
+      pt: {
+        name: "Conversor de WebP animado para APNG",
+        description:
+          "Converta WebP animado para PNG animado (APNG) no navegador. Mantenha a duração dos quadros, as repetições e a transparência, confira a prévia e baixe o resultado.",
+      },
+      ru: {
+        name: "Конвертер анимированного WebP в APNG",
+        description:
+          "Преобразуйте анимированный WebP в анимированный PNG (APNG) в браузере. Сохраните длительность кадров, число воспроизведений и прозрачность, затем просмотрите и скачайте результат.",
+      },
+      sv: {
+        name: "Konvertera animerad WebP till APNG",
+        description:
+          "Konvertera animerad WebP till animerad PNG (APNG) i webbläsaren. Behåll bildrutornas visningstider, antalet uppspelningar och transparensen. Förhandsvisa och hämta resultatet.",
+      },
+      th: {
+        name: "ตัวแปลง WebP แบบเคลื่อนไหวเป็น APNG",
+        description:
+          "แปลง WebP แบบเคลื่อนไหวเป็น PNG แบบเคลื่อนไหว (APNG) ในเบราว์เซอร์ คงระยะเวลาของแต่ละเฟรม จำนวนรอบที่เล่น และความโปร่งใส พร้อมดูตัวอย่างและดาวน์โหลด",
+      },
+      tr: {
+        name: "Animasyonlu WebP'den APNG'ye Dönüştürücü",
+        description:
+          "Animasyonlu WebP dosyalarını tarayıcınızda animasyonlu PNG'ye (APNG) dönüştürün. Kare sürelerini, döngü sayısını ve saydamlığı koruyarak sonucu önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi WebP động sang APNG",
+        description:
+          "Chuyển ảnh WebP động sang PNG động (APNG) ngay trong trình duyệt. Giữ thời lượng từng khung hình, số lượt phát và độ trong suốt, rồi xem trước và tải kết quả xuống.",
+      },
+      "zh-CN": {
+        name: "动态 WebP 转 APNG",
+        description:
+          "在浏览器中将动态 WebP 转换为动态 PNG（APNG），保留帧时长、循环设置和透明度。播放预览后即可下载。",
+      },
+      "zh-TW": {
+        name: "動態 WebP 轉 APNG",
+        description:
+          "在瀏覽器中將動態 WebP 轉為動態 PNG（APNG），保留影格播放時間、循環設定和透明度，預覽後即可下載。",
+      },
+    },
+  },
+  {
     slug: "animated-webp-to-gif-converter",
     category: "image",
     icon: "film",
@@ -1957,6 +2080,129 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         name: "APNG 製作器",
         description:
           "在瀏覽器中將圖片合成 APNG 動畫。可調整影格順序、每個影格的顯示時間和循環次數，匯出時保留透明度。",
+      },
+    },
+  },
+  {
+    slug: "apng-to-animated-webp-converter",
+    category: "image",
+    icon: "film",
+    tags: ["image", "animation", "apng", "png", "webp", "converter", "offline"],
+    locales: {
+      ar: {
+        name: "محوّل APNG إلى WebP متحرك",
+        description:
+          "حوّل صور PNG المتحركة (.png أو .apng) إلى WebP متحرك في متصفحك. احتفظ بمدد عرض الإطارات وعدد مرات التشغيل والشفافية، وعاين النتيجة ونزّلها.",
+      },
+      de: {
+        name: "APNG in animiertes WebP umwandeln",
+        description:
+          "Wandle animierte PNG-Dateien (.png oder .apng) im Browser in animiertes WebP um. Teste die Vorschau und lade die Animation mit Einzelbilddauer, Wiederholungen und Transparenz herunter.",
+      },
+      en: {
+        name: "APNG to Animated WebP Converter",
+        description:
+          "Convert animated PNG (.png or .apng) to animated WebP in your browser. Preview and download it with its frame timing, loops, and transparency.",
+      },
+      es: {
+        name: "Convertidor de APNG a WebP animado",
+        description:
+          "Convierte PNG animados (.png o .apng) a WebP animado en tu navegador. Conserva la duración de los fotogramas, los bucles y la transparencia. Reproduce la vista previa y descarga el resultado.",
+      },
+      fr: {
+        name: "Convertisseur APNG en WebP animé",
+        description:
+          "Convertissez un PNG animé (.png ou .apng) en WebP animé dans votre navigateur. Conservez la durée des images, les boucles et la transparence, puis prévisualisez et téléchargez le résultat.",
+      },
+      he: {
+        name: "ממיר APNG ל־WebP מונפש",
+        description:
+          "המרת PNG מונפש (.png או .apng) ל־WebP מונפש בדפדפן. אפשר לצפות בתוצאה ולהוריד אותה עם זמני התצוגה של הפריימים, מספר ההפעלות והשקיפות.",
+      },
+      hi: {
+        name: "APNG से ऐनिमेटेड WebP कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में ऐनिमेटेड PNG (.png या .apng) को ऐनिमेटेड WebP में बदलें। फ़्रेम की अवधि, लूप और पारदर्शिता बनाए रखते हुए प्रीव्यू देखें और फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter APNG ke WebP Animasi",
+        description:
+          "Konversi PNG animasi (.png atau .apng) ke WebP animasi di browser. Putar pratinjau dan unduh hasil dengan durasi tiap frame, jumlah putaran, dan transparansi yang tetap terjaga.",
+      },
+      it: {
+        name: "Convertitore da APNG a WebP animato",
+        description:
+          "Converti un PNG animato (.png o .apng) in WebP animato nel browser. Guarda l’anteprima e scarica il file mantenendo la durata dei fotogrammi, le ripetizioni e la trasparenza.",
+      },
+      ja: {
+        name: "APNGをアニメーションWebPに変換",
+        description:
+          "アニメーションPNG（.pngまたは.apng）をブラウザ内でアニメーションWebPに変換。フレームの表示時間、ループ、透明度を保ち、プレビューとダウンロードができます。",
+      },
+      ko: {
+        name: "APNG를 애니메이션 WebP로 변환",
+        description:
+          "브라우저에서 애니메이션 PNG(.png 또는 .apng)를 애니메이션 WebP로 변환하세요. 프레임별 표시 시간, 반복 횟수, 투명도를 유지한 결과를 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar APNG kepada WebP Beranimasi",
+        description:
+          "Tukar PNG beranimasi (.png atau .apng) kepada WebP beranimasi dalam pelayar. Pratonton dan muat turun hasilnya dengan tempoh setiap bingkai, bilangan kali dimainkan dan kelutsinaran yang dikekalkan.",
+      },
+      nl: {
+        name: "APNG omzetten naar geanimeerde WebP",
+        description:
+          "Zet geanimeerde PNG (.png of .apng) in je browser om naar geanimeerde WebP. Speel het resultaat af en download het met behoud van de weergaveduur per frame, het aantal afspeelbeurten en de transparantie.",
+      },
+      no: {
+        name: "APNG til animert WebP",
+        description:
+          "Konverter animert PNG (.png eller .apng) til animert WebP i nettleseren. Behold visningstiden for hver bilderute, antallet avspillinger og gjennomsiktigheten. Forhåndsvis og last ned resultatet.",
+      },
+      pl: {
+        name: "Konwerter APNG na animowany WebP",
+        description:
+          "Konwertuj animowane pliki PNG (.png lub .apng) na animowany WebP w przeglądarce. Zobacz podgląd i pobierz plik z zachowanym czasem wyświetlania klatek, liczbą odtworzeń i przezroczystością.",
+      },
+      pt: {
+        name: "Conversor de APNG para WebP animado",
+        description:
+          "Converta PNG animado (.png ou .apng) para WebP animado no navegador. Confira a prévia e baixe o resultado com a duração dos quadros, as repetições e a transparência.",
+      },
+      ru: {
+        name: "Конвертер APNG в анимированный WebP",
+        description:
+          "Преобразуйте анимированный PNG (.png или .apng) в WebP в браузере. Просмотрите и скачайте анимацию с сохранением длительности кадров, числа воспроизведений и прозрачности.",
+      },
+      sv: {
+        name: "Konvertera APNG till animerad WebP",
+        description:
+          "Konvertera animerad PNG (.png eller .apng) till animerad WebP i webbläsaren. Behåll bildrutornas visningstider, antalet uppspelningar och transparensen. Förhandsvisa och hämta resultatet.",
+      },
+      th: {
+        name: "ตัวแปลง APNG เป็น WebP แบบเคลื่อนไหว",
+        description:
+          "แปลง PNG แบบเคลื่อนไหว (.png หรือ .apng) เป็น WebP แบบเคลื่อนไหวในเบราว์เซอร์ ดูตัวอย่างและดาวน์โหลดโดยคงระยะเวลาของแต่ละเฟรม จำนวนรอบที่เล่น และความโปร่งใส",
+      },
+      tr: {
+        name: "APNG'den Animasyonlu WebP'ye Dönüştürücü",
+        description:
+          "Animasyonlu PNG (.png veya .apng) dosyalarını tarayıcınızda animasyonlu WebP'ye dönüştürün. Kare süreleri, döngü sayısı ve saydamlık korunur. Sonucu önizleyip indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi APNG sang WebP động",
+        description:
+          "Chuyển ảnh PNG động (.png hoặc .apng) sang WebP động ngay trong trình duyệt. Giữ thời lượng từng khung hình, số lượt phát và độ trong suốt, rồi xem trước và tải kết quả xuống.",
+      },
+      "zh-CN": {
+        name: "APNG 转动态 WebP",
+        description:
+          "在浏览器中将动态 PNG（.png 或 .apng）转换为动态 WebP，保留帧时长、循环设置和透明度。播放预览后即可下载。",
+      },
+      "zh-TW": {
+        name: "APNG 轉動態 WebP",
+        description:
+          "在瀏覽器中將動態 PNG（.png 或 .apng）轉為動態 WebP，保留影格播放時間、循環設定和透明度，預覽後即可下載。",
       },
     },
   },
@@ -63503,6 +63749,129 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
   },
+  "animated-webp-to-apng-converter": {
+    slug: "animated-webp-to-apng-converter",
+    category: "image",
+    icon: "film",
+    tags: ["image", "animation", "apng", "png", "webp", "converter", "offline"],
+    locales: {
+      ar: {
+        name: "محوّل WebP متحرك إلى APNG",
+        description:
+          "حوّل WebP المتحرك إلى PNG متحرك (APNG) في متصفحك. احتفظ بمدد عرض الإطارات وعدد مرات التشغيل والشفافية، ثم عاين النتيجة ونزّلها.",
+      },
+      de: {
+        name: "Animiertes WebP in APNG umwandeln",
+        description:
+          "Wandle animierte WebP-Dateien im Browser in animiertes PNG (APNG) um. Einzelbilddauer, Wiederholungen und Transparenz bleiben erhalten. Spiele die Vorschau ab und lade die Datei herunter.",
+      },
+      en: {
+        name: "Animated WebP to APNG Converter",
+        description:
+          "Convert animated WebP to animated PNG (APNG) in your browser. Keep the frame timing, loops, and transparency, then preview and download the result.",
+      },
+      es: {
+        name: "Convertidor de WebP animado a APNG",
+        description:
+          "Convierte WebP animado a PNG animado (APNG) en tu navegador. Conserva la duración de los fotogramas, los bucles y la transparencia. Reproduce la vista previa y descarga el resultado.",
+      },
+      fr: {
+        name: "Convertisseur WebP animé en APNG",
+        description:
+          "Convertissez un WebP animé en PNG animé (APNG) dans votre navigateur. Conservez la durée des images, les boucles et la transparence, puis prévisualisez et téléchargez le résultat.",
+      },
+      he: {
+        name: "ממיר WebP מונפש ל־APNG",
+        description:
+          "המרת WebP מונפש ל־PNG מונפש (APNG) בדפדפן. זמני התצוגה של הפריימים, מספר ההפעלות והשקיפות נשמרים. אפשר לצפות בתוצאה ולהוריד אותה.",
+      },
+      hi: {
+        name: "ऐनिमेटेड WebP से APNG कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में ऐनिमेटेड WebP को ऐनिमेटेड PNG (APNG) में बदलें। फ़्रेम की अवधि, लूप और पारदर्शिता बनाए रखें, फिर प्रीव्यू देखें और फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter WebP Animasi ke APNG",
+        description:
+          "Konversi WebP animasi ke PNG animasi (APNG) di browser. Pertahankan durasi tiap frame, jumlah putaran, dan transparansi, lalu putar pratinjau dan unduh hasilnya.",
+      },
+      it: {
+        name: "Convertitore da WebP animato a APNG",
+        description:
+          "Converti un WebP animato in PNG animato (APNG) nel browser. Mantieni la durata dei fotogrammi, le ripetizioni e la trasparenza, poi guarda l’anteprima e scarica il risultato.",
+      },
+      ja: {
+        name: "アニメーションWebPをAPNGに変換",
+        description:
+          "アニメーションWebPをブラウザ内でAPNG（アニメーションPNG）に変換。フレームの表示時間、ループ、透明度を保ち、プレビューとダウンロードができます。",
+      },
+      ko: {
+        name: "애니메이션 WebP를 APNG로 변환",
+        description:
+          "브라우저에서 애니메이션 WebP를 애니메이션 PNG(APNG)로 변환하세요. 프레임별 표시 시간, 반복 횟수, 투명도를 유지한 결과를 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar WebP Beranimasi kepada APNG",
+        description:
+          "Tukar WebP beranimasi kepada PNG beranimasi (APNG) dalam pelayar. Kekalkan tempoh setiap bingkai, bilangan kali dimainkan dan kelutsinaran, kemudian pratonton dan muat turun hasilnya.",
+      },
+      nl: {
+        name: "Geanimeerde WebP omzetten naar APNG",
+        description:
+          "Zet geanimeerde WebP in je browser om naar geanimeerde PNG (APNG) met behoud van de weergaveduur per frame, het aantal afspeelbeurten en de transparantie. Bekijk en download het resultaat.",
+      },
+      no: {
+        name: "Animert WebP til APNG",
+        description:
+          "Konverter animert WebP til animert PNG (APNG) i nettleseren. Behold visningstiden for hver bilderute, antallet avspillinger og gjennomsiktigheten. Forhåndsvis og last ned resultatet.",
+      },
+      pl: {
+        name: "Konwerter animowanego WebP na APNG",
+        description:
+          "Konwertuj animowany WebP na animowany PNG (APNG) w przeglądarce. Zachowaj czas wyświetlania klatek, liczbę odtworzeń i przezroczystość, a następnie zobacz podgląd i pobierz wynik.",
+      },
+      pt: {
+        name: "Conversor de WebP animado para APNG",
+        description:
+          "Converta WebP animado para PNG animado (APNG) no navegador. Mantenha a duração dos quadros, as repetições e a transparência, confira a prévia e baixe o resultado.",
+      },
+      ru: {
+        name: "Конвертер анимированного WebP в APNG",
+        description:
+          "Преобразуйте анимированный WebP в анимированный PNG (APNG) в браузере. Сохраните длительность кадров, число воспроизведений и прозрачность, затем просмотрите и скачайте результат.",
+      },
+      sv: {
+        name: "Konvertera animerad WebP till APNG",
+        description:
+          "Konvertera animerad WebP till animerad PNG (APNG) i webbläsaren. Behåll bildrutornas visningstider, antalet uppspelningar och transparensen. Förhandsvisa och hämta resultatet.",
+      },
+      th: {
+        name: "ตัวแปลง WebP แบบเคลื่อนไหวเป็น APNG",
+        description:
+          "แปลง WebP แบบเคลื่อนไหวเป็น PNG แบบเคลื่อนไหว (APNG) ในเบราว์เซอร์ คงระยะเวลาของแต่ละเฟรม จำนวนรอบที่เล่น และความโปร่งใส พร้อมดูตัวอย่างและดาวน์โหลด",
+      },
+      tr: {
+        name: "Animasyonlu WebP'den APNG'ye Dönüştürücü",
+        description:
+          "Animasyonlu WebP dosyalarını tarayıcınızda animasyonlu PNG'ye (APNG) dönüştürün. Kare sürelerini, döngü sayısını ve saydamlığı koruyarak sonucu önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi WebP động sang APNG",
+        description:
+          "Chuyển ảnh WebP động sang PNG động (APNG) ngay trong trình duyệt. Giữ thời lượng từng khung hình, số lượt phát và độ trong suốt, rồi xem trước và tải kết quả xuống.",
+      },
+      "zh-CN": {
+        name: "动态 WebP 转 APNG",
+        description:
+          "在浏览器中将动态 WebP 转换为动态 PNG（APNG），保留帧时长、循环设置和透明度。播放预览后即可下载。",
+      },
+      "zh-TW": {
+        name: "動態 WebP 轉 APNG",
+        description:
+          "在瀏覽器中將動態 WebP 轉為動態 PNG（APNG），保留影格播放時間、循環設定和透明度，預覽後即可下載。",
+      },
+    },
+  },
   "animated-webp-to-gif-converter": {
     slug: "animated-webp-to-gif-converter",
     category: "image",
@@ -63885,6 +64254,129 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "APNG 製作器",
         description:
           "在瀏覽器中將圖片合成 APNG 動畫。可調整影格順序、每個影格的顯示時間和循環次數，匯出時保留透明度。",
+      },
+    },
+  },
+  "apng-to-animated-webp-converter": {
+    slug: "apng-to-animated-webp-converter",
+    category: "image",
+    icon: "film",
+    tags: ["image", "animation", "apng", "png", "webp", "converter", "offline"],
+    locales: {
+      ar: {
+        name: "محوّل APNG إلى WebP متحرك",
+        description:
+          "حوّل صور PNG المتحركة (.png أو .apng) إلى WebP متحرك في متصفحك. احتفظ بمدد عرض الإطارات وعدد مرات التشغيل والشفافية، وعاين النتيجة ونزّلها.",
+      },
+      de: {
+        name: "APNG in animiertes WebP umwandeln",
+        description:
+          "Wandle animierte PNG-Dateien (.png oder .apng) im Browser in animiertes WebP um. Teste die Vorschau und lade die Animation mit Einzelbilddauer, Wiederholungen und Transparenz herunter.",
+      },
+      en: {
+        name: "APNG to Animated WebP Converter",
+        description:
+          "Convert animated PNG (.png or .apng) to animated WebP in your browser. Preview and download it with its frame timing, loops, and transparency.",
+      },
+      es: {
+        name: "Convertidor de APNG a WebP animado",
+        description:
+          "Convierte PNG animados (.png o .apng) a WebP animado en tu navegador. Conserva la duración de los fotogramas, los bucles y la transparencia. Reproduce la vista previa y descarga el resultado.",
+      },
+      fr: {
+        name: "Convertisseur APNG en WebP animé",
+        description:
+          "Convertissez un PNG animé (.png ou .apng) en WebP animé dans votre navigateur. Conservez la durée des images, les boucles et la transparence, puis prévisualisez et téléchargez le résultat.",
+      },
+      he: {
+        name: "ממיר APNG ל־WebP מונפש",
+        description:
+          "המרת PNG מונפש (.png או .apng) ל־WebP מונפש בדפדפן. אפשר לצפות בתוצאה ולהוריד אותה עם זמני התצוגה של הפריימים, מספר ההפעלות והשקיפות.",
+      },
+      hi: {
+        name: "APNG से ऐनिमेटेड WebP कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में ऐनिमेटेड PNG (.png या .apng) को ऐनिमेटेड WebP में बदलें। फ़्रेम की अवधि, लूप और पारदर्शिता बनाए रखते हुए प्रीव्यू देखें और फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter APNG ke WebP Animasi",
+        description:
+          "Konversi PNG animasi (.png atau .apng) ke WebP animasi di browser. Putar pratinjau dan unduh hasil dengan durasi tiap frame, jumlah putaran, dan transparansi yang tetap terjaga.",
+      },
+      it: {
+        name: "Convertitore da APNG a WebP animato",
+        description:
+          "Converti un PNG animato (.png o .apng) in WebP animato nel browser. Guarda l’anteprima e scarica il file mantenendo la durata dei fotogrammi, le ripetizioni e la trasparenza.",
+      },
+      ja: {
+        name: "APNGをアニメーションWebPに変換",
+        description:
+          "アニメーションPNG（.pngまたは.apng）をブラウザ内でアニメーションWebPに変換。フレームの表示時間、ループ、透明度を保ち、プレビューとダウンロードができます。",
+      },
+      ko: {
+        name: "APNG를 애니메이션 WebP로 변환",
+        description:
+          "브라우저에서 애니메이션 PNG(.png 또는 .apng)를 애니메이션 WebP로 변환하세요. 프레임별 표시 시간, 반복 횟수, 투명도를 유지한 결과를 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar APNG kepada WebP Beranimasi",
+        description:
+          "Tukar PNG beranimasi (.png atau .apng) kepada WebP beranimasi dalam pelayar. Pratonton dan muat turun hasilnya dengan tempoh setiap bingkai, bilangan kali dimainkan dan kelutsinaran yang dikekalkan.",
+      },
+      nl: {
+        name: "APNG omzetten naar geanimeerde WebP",
+        description:
+          "Zet geanimeerde PNG (.png of .apng) in je browser om naar geanimeerde WebP. Speel het resultaat af en download het met behoud van de weergaveduur per frame, het aantal afspeelbeurten en de transparantie.",
+      },
+      no: {
+        name: "APNG til animert WebP",
+        description:
+          "Konverter animert PNG (.png eller .apng) til animert WebP i nettleseren. Behold visningstiden for hver bilderute, antallet avspillinger og gjennomsiktigheten. Forhåndsvis og last ned resultatet.",
+      },
+      pl: {
+        name: "Konwerter APNG na animowany WebP",
+        description:
+          "Konwertuj animowane pliki PNG (.png lub .apng) na animowany WebP w przeglądarce. Zobacz podgląd i pobierz plik z zachowanym czasem wyświetlania klatek, liczbą odtworzeń i przezroczystością.",
+      },
+      pt: {
+        name: "Conversor de APNG para WebP animado",
+        description:
+          "Converta PNG animado (.png ou .apng) para WebP animado no navegador. Confira a prévia e baixe o resultado com a duração dos quadros, as repetições e a transparência.",
+      },
+      ru: {
+        name: "Конвертер APNG в анимированный WebP",
+        description:
+          "Преобразуйте анимированный PNG (.png или .apng) в WebP в браузере. Просмотрите и скачайте анимацию с сохранением длительности кадров, числа воспроизведений и прозрачности.",
+      },
+      sv: {
+        name: "Konvertera APNG till animerad WebP",
+        description:
+          "Konvertera animerad PNG (.png eller .apng) till animerad WebP i webbläsaren. Behåll bildrutornas visningstider, antalet uppspelningar och transparensen. Förhandsvisa och hämta resultatet.",
+      },
+      th: {
+        name: "ตัวแปลง APNG เป็น WebP แบบเคลื่อนไหว",
+        description:
+          "แปลง PNG แบบเคลื่อนไหว (.png หรือ .apng) เป็น WebP แบบเคลื่อนไหวในเบราว์เซอร์ ดูตัวอย่างและดาวน์โหลดโดยคงระยะเวลาของแต่ละเฟรม จำนวนรอบที่เล่น และความโปร่งใส",
+      },
+      tr: {
+        name: "APNG'den Animasyonlu WebP'ye Dönüştürücü",
+        description:
+          "Animasyonlu PNG (.png veya .apng) dosyalarını tarayıcınızda animasyonlu WebP'ye dönüştürün. Kare süreleri, döngü sayısı ve saydamlık korunur. Sonucu önizleyip indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi APNG sang WebP động",
+        description:
+          "Chuyển ảnh PNG động (.png hoặc .apng) sang WebP động ngay trong trình duyệt. Giữ thời lượng từng khung hình, số lượt phát và độ trong suốt, rồi xem trước và tải kết quả xuống.",
+      },
+      "zh-CN": {
+        name: "APNG 转动态 WebP",
+        description:
+          "在浏览器中将动态 PNG（.png 或 .apng）转换为动态 WebP，保留帧时长、循环设置和透明度。播放预览后即可下载。",
+      },
+      "zh-TW": {
+        name: "APNG 轉動態 WebP",
+        description:
+          "在瀏覽器中將動態 PNG（.png 或 .apng）轉為動態 WebP，保留影格播放時間、循環設定和透明度，預覽後即可下載。",
       },
     },
   },

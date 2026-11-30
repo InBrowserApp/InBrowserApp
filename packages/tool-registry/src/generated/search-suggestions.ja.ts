@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "アニメーションWebPをAPNGに変換",
+    slug: "animated-webp-to-apng-converter",
+  },
+  {
+    category: "image",
     name: "アニメーション WebP から GIF への変換ツール",
     slug: "animated-webp-to-gif-converter",
   },
@@ -76,6 +81,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "APNG 作成ツール",
     slug: "apng-maker",
+  },
+  {
+    category: "image",
+    name: "APNGをアニメーションWebPに変換",
+    slug: "apng-to-animated-webp-converter",
   },
   {
     category: "image",

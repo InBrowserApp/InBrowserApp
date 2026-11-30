@@ -35,7 +35,7 @@ type ResultsCardProps = Readonly<{
 
 const relatedConversions = [
   { slug: "apng-to-gif-converter", label: "APNG → GIF", Icon: ArrowLeftRight },
-  { slug: "gif-to-animated-webp-converter", label: "GIF → WebP", Icon: Film },
+  { slug: "apng-to-animated-webp-converter", label: "APNG → WebP", Icon: Film },
 ] as const
 
 function ResultsCard({

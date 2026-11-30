@@ -7,7 +7,7 @@ import {
   type PngAnimationFrame,
 } from "@workspace/raster-image/img2webp-encoder"
 
-import { webpAnimationBlob } from "./core/animation"
+import { webpAnimationBlob } from "@workspace/raster-image/webp-container"
 
 serveAnimationEncoder(async (request) => {
   const frames: PngAnimationFrame[] = []

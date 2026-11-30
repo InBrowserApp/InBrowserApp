@@ -1,7 +1,7 @@
 ---
 import { resolveLocale, type ToolMeta } from "@workspace/tool-sdk"
-import { AnimationToGif } from "@workspace/ui/components/tool/animation-to-gif"
-import { animationToGifMessages } from "@workspace/ui/lib/animation-to-gif-messages"
+import { AnimationConverter } from "@workspace/ui/components/tool/animation-converter"
+import { animationConversionMessages } from "@workspace/ui/lib/animation-to-gif-messages"
 import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
 import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
 import type { AstroComponentFactory } from "astro/runtime/server/index.js"
@@ -22,7 +22,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 ---
 
 <ToolPageShell title={meta.name} description={meta.description}>
-  <AnimationToGif client:load format="webp" language={lang} messages={animationToGifMessages(lang)} />
+  <AnimationConverter client:load target="gif" format="webp" language={lang} messages={animationConversionMessages(lang)} />
   <ToolArticle className="rtl:[&_ol]:mr-6 rtl:[&_ol]:ml-0">
     <Intro />
   </ToolArticle>

@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Animated WebP to APNG Converter",
+    slug: "animated-webp-to-apng-converter",
+  },
+  {
+    category: "image",
     name: "Animated WebP to GIF Converter",
     slug: "animated-webp-to-gif-converter",
   },
@@ -76,6 +81,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "APNG Maker",
     slug: "apng-maker",
+  },
+  {
+    category: "image",
+    name: "APNG to Animated WebP Converter",
+    slug: "apng-to-animated-webp-converter",
   },
   {
     category: "image",
