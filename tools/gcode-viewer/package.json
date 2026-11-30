@@ -13,6 +13,10 @@
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*"
   },
+  "devDependencies": {
+    "@chestnutlabs/gcode-parser": "catalog:",
+    "vitest": "catalog:"
+  },
   "peerDependencies": {
     "astro": "catalog:",
     "react": "catalog:",

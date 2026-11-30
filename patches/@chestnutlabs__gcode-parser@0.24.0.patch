@@ -1,0 +1,24 @@
+diff --git a/dist/parse.js b/dist/parse.js
+index 52eb973c9c550cc6ebc1f178048915bb724a590d..7f4f0ac2bc10287ac2fbea040589fac184aea020 100644
+--- a/dist/parse.js
++++ b/dist/parse.js
+@@ -477,11 +477,14 @@ export function createEngine(input, opts) {
+         if (layersActive) {
+             // Non-planar check: extrusion path with a consecutive z step beyond tolerance.
+             if (path.type === 'extrusion' && path.nonPlanar) {
+-                // NonPlanarExtrusionError semantics: clear the layer index entirely.
+-                layers.length = 0;
+-                layersActive = false;
+-                layersCleared = true;
+-                warn('layers-cleared-non-planar', 'Non-planar extrusion detected; layer index cleared.', currentSrcByte);
++                // A slicer's initial purge line can extrude while lowering the nozzle.
++                // Preserve that path without letting it invalidate the following planar layers.
++                if (layers.length > 0) {
++                    layers.length = 0;
++                    layersActive = false;
++                    layersCleared = true;
++                    warn('layers-cleared-non-planar', 'Non-planar extrusion detected; layer index cleared.', currentSrcByte);
++                }
+             }
+             else {
+                 if (path.type === 'extrusion') {

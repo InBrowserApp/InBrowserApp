@@ -200,6 +200,9 @@ catalogs:
     '@bjorn3/browser_wasi_shim':
       specifier: 0.4.2
       version: 0.4.2
+    '@chestnutlabs/gcode-parser':
+      specifier: 0.24.0
+      version: 0.24.0
     '@chestnutlabs/gcode-preview-react':
       specifier: 0.24.0
       version: 0.24.0
@@ -1290,6 +1293,7 @@ overrides:
   minimatch@>=7 <11.0.8: ^11.0.8
 
 patchedDependencies:
+  '@chestnutlabs/gcode-parser@0.24.0': e248776ab33ade51e53fe9f9944fa3b401c9a745d48c64be1421d33e3d36fbc2
   '@extend-ai/react-pptx@0.6.0': d17f19e4e5a44fcf55c5938db46c36c97a92c20a367089e95a08fa6595a34cc8
   '@file-viewer/doc@3.3.4': 11f9feb663d021e371fd235095277e21e321dac4509c3b5a3b929d3feaf7b649
   '@file-viewer/renderer-chm@3.3.4': f3b152073e61239eac3ff1d13086cf8514bc9324f0a1a402af2e9c6cab39212c
@@ -8378,6 +8382,13 @@ importers:
       react-dom:
         specifier: 'catalog:'
         version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@chestnutlabs/gcode-parser':
+        specifier: 'catalog:'
+        version: 0.24.0(patch_hash=e248776ab33ade51e53fe9f9944fa3b401c9a745d48c64be1421d33e3d36fbc2)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
   tools/geojson-validator:
     dependencies:
@@ -28137,7 +28148,7 @@ snapshots:
       '@chestnutlabs/toolpath-core': 0.24.0
       three: 0.178.0
 
-  '@chestnutlabs/gcode-parser@0.24.0':
+  '@chestnutlabs/gcode-parser@0.24.0(patch_hash=e248776ab33ade51e53fe9f9944fa3b401c9a745d48c64be1421d33e3d36fbc2)':
     dependencies:
       '@chestnutlabs/gcode-bgcode': 0.24.0
       '@chestnutlabs/gcode-containers': 0.24.0
@@ -28146,7 +28157,7 @@ snapshots:
 
   '@chestnutlabs/gcode-preview-core@0.24.0(three@0.178.0)':
     dependencies:
-      '@chestnutlabs/gcode-parser': 0.24.0
+      '@chestnutlabs/gcode-parser': 0.24.0(patch_hash=e248776ab33ade51e53fe9f9944fa3b401c9a745d48c64be1421d33e3d36fbc2)
       '@chestnutlabs/gcode-renderer-2d': 0.24.0
       '@chestnutlabs/gcode-renderer-three': 0.24.0(three@0.178.0)
       '@chestnutlabs/toolpath-core': 0.24.0
@@ -28156,7 +28167,7 @@ snapshots:
   '@chestnutlabs/gcode-preview-react@0.24.0(react@19.3.1)(three@0.178.0)':
     dependencies:
       '@chestnutlabs/gcode-model-renderer': 0.24.0(three@0.178.0)
-      '@chestnutlabs/gcode-parser': 0.24.0
+      '@chestnutlabs/gcode-parser': 0.24.0(patch_hash=e248776ab33ade51e53fe9f9944fa3b401c9a745d48c64be1421d33e3d36fbc2)
       '@chestnutlabs/gcode-preview-core': 0.24.0(three@0.178.0)
       '@chestnutlabs/gcode-renderer-three': 0.24.0(three@0.178.0)
       '@chestnutlabs/toolpath-core': 0.24.0
