@@ -5,5 +5,6 @@
   "releaseFile": "Släpp filen för att öppna brevlådan",
   "drop": "Släpp en MBOX-fil här",
   "formats": "Öppna en brevlåda som exporterats från Gmail, Thunderbird eller Apple Mail.",
-  "invalid": "Inga MBOX-meddelanden hittades. Om du laddade ner en ZIP-fil, packa upp den först och öppna MBOX-filen som ligger i den."
+  "invalid": "Inga MBOX-meddelanden hittades. Om du laddade ner en ZIP-fil, packa upp den först och öppna MBOX-filen som ligger i den.",
+  "downloadConversation": "Ladda ner konversationen ({count})"
 }

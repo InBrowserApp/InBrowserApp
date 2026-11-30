@@ -5,5 +5,6 @@
   "releaseFile": "Slipp filen for å åpne postkassen",
   "drop": "Slipp en MBOX-fil her",
   "formats": "Åpne en postkasse eksportert fra Gmail, Thunderbird eller Apple Mail.",
-  "invalid": "Fant ingen MBOX-meldinger. Hvis du lastet ned en ZIP-fil, pakk den ut først og åpne MBOX-filen som ligger inni."
+  "invalid": "Fant ingen MBOX-meldinger. Hvis du lastet ned en ZIP-fil, pakk den ut først og åpne MBOX-filen som ligger inni.",
+  "downloadConversation": "Last ned tråden ({count})"
 }

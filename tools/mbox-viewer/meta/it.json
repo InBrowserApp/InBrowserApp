@@ -1,4 +1,4 @@
 {
   "name": "Visualizzatore MBOX",
-  "description": "Apri nel browser gli archivi di posta MBOX di Gmail (Google Takeout), Thunderbird o Apple Mail. Cerca e leggi i messaggi e scarica gli allegati."
+  "description": "Apri gli archivi MBOX di Gmail (Google Takeout), Thunderbird o Apple Mail. Cerca e leggi le email, scarica gli allegati o salva una conversazione in formato MBOX."
 }

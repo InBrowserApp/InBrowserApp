@@ -23,7 +23,7 @@ export type ArchiveMessages = Shared &
   Record<
     "open" | "replace" | "releaseFile" | "drop" | "formats" | "invalid",
     string
-  > & { sample?: string }
+  > & { sample?: string; downloadConversation?: string }
 
 export type FolderMessages = Record<
   "folders" | "empty" | "allFolders" | "emptyFolder",

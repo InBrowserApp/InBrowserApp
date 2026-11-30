@@ -3,8 +3,29 @@ import { address, cleanLabel } from "./content"
 import { parseMime } from "./mime"
 import type { MailSummary } from "./archive"
 
-type Entry = MailSummary & { start: number; end: number; byteCounted: boolean }
-type Header = keyof Omit<MailSummary, "folder" | "cc" | "bcc">
+type Entry = MailSummary & {
+  start: number
+  end: number
+  recordStart: number
+  recordEnd: number
+  byteCounted: boolean
+  messageId?: string
+  replyIds?: string[]
+}
+
+function emptyHeaders(threadHeaders: boolean) {
+  return {
+    subject: "",
+    from: "",
+    to: "",
+    date: "",
+    ...(threadHeaders
+      ? { "message-id": "", references: "", "in-reply-to": "" }
+      : {}),
+  }
+}
+
+type Header = keyof ReturnType<typeof emptyHeaders>
 
 const envelope =
   /^From [^\s]+\s+(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{1,2}\s+\d{1,2}:\d{2}(?::\d{2})?\s+(?:(?:[+-]\d{4}|[A-Z]{1,5})\s+)?\d{4}(?:\s.*)?\s*$/
@@ -39,10 +60,32 @@ function decodeAddresses(value: string) {
   return cleanLabel(addressParser(value).map(address).join(", "))
 }
 
-export async function indexMbox(file: Blob) {
+function messageIds(value: string) {
+  const ids: string[] = []
+  const id = /<[^<>\s]+@[^<>\s]+>/y
+  let depth = 0
+  for (let index = 0; index < value.length; index++) {
+    const character = value[index]
+    if (depth && character === "\\") index++
+    else if (character === "(") depth++
+    else if (depth && character === ")") depth--
+    else if (!depth && character === "<") {
+      id.lastIndex = index
+      const match = id.exec(value)
+      if (match) {
+        ids.push(match[0])
+        index = id.lastIndex - 1
+      }
+    }
+  }
+  return ids
+}
+
+export async function indexMbox(file: Blob, { threadHeaders = false } = {}) {
   const entries: Entry[] = []
+  let recordStart = 0
   let start = -1
-  let headers: MailSummary = { subject: "", from: "", to: "", date: "" }
+  let headers = emptyHeaders(threadHeaders)
   let header: Header | undefined
   let hasHeaders = false
   let contentLength: number | undefined
@@ -56,7 +99,18 @@ export async function indexMbox(file: Blob) {
       date: cleanLabel(headers.date),
       start,
       end: bodyEnd || end,
+      recordStart,
+      recordEnd: end,
       byteCounted: bodyEnd > 0,
+      ...(threadHeaders
+        ? {
+            messageId: messageIds(headers["message-id"] ?? "")[0],
+            replyIds: [
+              ...messageIds(headers.references ?? ""),
+              ...messageIds(headers["in-reply-to"] ?? ""),
+            ],
+          }
+        : {}),
     })
   }
   let readingHeaders = false
@@ -67,8 +121,9 @@ export async function indexMbox(file: Blob) {
       bytes[0] === 70 && envelope.test(latin1.decode(bytes.subarray(0, 512)))
     if (separator) {
       finish(offset)
+      recordStart = offset
       start = offset + length
-      headers = { subject: "", from: "", to: "", date: "" }
+      headers = emptyHeaders(threadHeaders)
       header = undefined
       hasHeaders = false
       contentLength = undefined
@@ -89,7 +144,7 @@ export async function indexMbox(file: Blob) {
         : offset + length + contentLength
     }
     if (header && /^[ \t]/.test(line)) {
-      headers[header] += " " + line.trim()
+      headers[header] = (headers[header] ?? "") + " " + line.trim()
       return
     }
     const match = field.exec(line)

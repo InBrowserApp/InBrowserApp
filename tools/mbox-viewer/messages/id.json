@@ -5,5 +5,6 @@
   "releaseFile": "Lepaskan untuk membuka kotak surat",
   "drop": "Seret dan lepas file MBOX di sini",
   "formats": "Buka kotak surat yang diekspor dari Gmail, Thunderbird, atau Apple Mail.",
-  "invalid": "Tidak ada pesan MBOX yang ditemukan. Jika Anda mengunduh file ZIP, ekstrak dahulu lalu buka file MBOX di dalamnya."
+  "invalid": "Tidak ada pesan MBOX yang ditemukan. Jika Anda mengunduh file ZIP, ekstrak dahulu lalu buka file MBOX di dalamnya.",
+  "downloadConversation": "Unduh percakapan ({count})"
 }

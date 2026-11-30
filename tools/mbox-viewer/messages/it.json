@@ -5,5 +5,6 @@
   "releaseFile": "Rilascia il file per aprire la casella di posta",
   "drop": "Trascina qui un file MBOX",
   "formats": "Apri una casella di posta esportata da Gmail, Thunderbird o Apple Mail.",
-  "invalid": "Nessun messaggio MBOX trovato. Se hai scaricato un file ZIP, estrailo e poi apri il file MBOX al suo interno."
+  "invalid": "Nessun messaggio MBOX trovato. Se hai scaricato un file ZIP, estrailo e poi apri il file MBOX al suo interno.",
+  "downloadConversation": "Scarica conversazione ({count})"
 }

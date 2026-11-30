@@ -5,5 +5,6 @@
   "releaseFile": "Upuść plik, aby otworzyć skrzynkę",
   "drop": "Upuść tutaj plik MBOX",
   "formats": "Otwórz skrzynkę pocztową wyeksportowaną z Gmaila, Thunderbirda lub Apple Mail.",
-  "invalid": "Nie znaleziono wiadomości w formacie MBOX. Jeśli masz pobrane archiwum ZIP, rozpakuj je i otwórz znajdujący się w nim plik MBOX."
+  "invalid": "Nie znaleziono wiadomości w formacie MBOX. Jeśli masz pobrane archiwum ZIP, rozpakuj je i otwórz znajdujący się w nim plik MBOX.",
+  "downloadConversation": "Pobierz wątek ({count})"
 }

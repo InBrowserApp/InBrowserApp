@@ -5,5 +5,6 @@
   "releaseFile": "יש לשחרר את הקובץ כדי לפתוח את תיבת הדואר",
   "drop": "גררו קובץ MBOX לכאן",
   "formats": "פתחו תיבת דואר שיוצאה מ־Gmail,‏ Thunderbird או Apple Mail.",
-  "invalid": "לא נמצאו הודעות MBOX. אם הורדתם קובץ ZIP, חלצו אותו ופתחו את קובץ ה־MBOX שבתוכו."
+  "invalid": "לא נמצאו הודעות MBOX. אם הורדתם קובץ ZIP, חלצו אותו ופתחו את קובץ ה־MBOX שבתוכו.",
+  "downloadConversation": "הורדת השיחה ({count})"
 }

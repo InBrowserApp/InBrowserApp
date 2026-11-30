@@ -11,10 +11,11 @@ export type MailSummary = {
 }
 
 export type ArchiveRequest = { file: File } | { id: number }
-export type ArchiveMessage = { id: number } & (
-  | { email: Email }
-  | { error: Failure }
-)
+export type ArchiveConversation = { file: File; count: number }
+export type ArchiveMessage = {
+  id: number
+  conversation?: ArchiveConversation
+} & ({ email: Email } | { error: Failure })
 export type ArchiveReply =
   | { messages: MailSummary[]; folders?: string[] }
   | { error: Failure }

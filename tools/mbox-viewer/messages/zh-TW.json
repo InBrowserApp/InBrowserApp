@@ -5,5 +5,6 @@
   "releaseFile": "放開滑鼠以開啟信箱",
   "drop": "將 MBOX 檔案拖放至此",
   "formats": "開啟從 Gmail、Thunderbird 或 Apple Mail 匯出的信箱檔案。",
-  "invalid": "找不到 MBOX 郵件。如果下載的是 ZIP 檔，請先解壓縮，再開啟其中的 MBOX 檔案。"
+  "invalid": "找不到 MBOX 郵件。如果下載的是 ZIP 檔，請先解壓縮，再開啟其中的 MBOX 檔案。",
+  "downloadConversation": "下載討論串（{count} 封）"
 }

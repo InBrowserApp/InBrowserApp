@@ -12,6 +12,8 @@ export const tool = defineTool({
     "thunderbird",
     "apple mail",
     "archive",
+    "conversation",
+    "thread",
     "viewer",
   ],
 })
