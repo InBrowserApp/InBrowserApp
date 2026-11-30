@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stereo-channel-splitter",
   },
   {
+    category: "audio",
+    name: "Penukar Audio Stereo ke Mono",
+    slug: "stereo-to-mono",
+  },
+  {
     category: "3d-cad",
     name: "Pembaikan Jejaring STL",
     slug: "stl-mesh-repair",

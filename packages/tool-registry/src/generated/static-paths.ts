@@ -37354,6 +37354,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "stereo-to-mono",
+    language: "ar",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "de",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "en",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "es",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "fr",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "he",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "hi",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "id",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "it",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "ja",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "ko",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "ms",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "nl",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "no",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "pl",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "pt",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "ru",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "sv",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "th",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "tr",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "vi",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "zh-CN",
+  },
+  {
+    slug: "stereo-to-mono",
+    language: "zh-TW",
+  },
+  {
     slug: "stl-mesh-repair",
     language: "ar",
   },

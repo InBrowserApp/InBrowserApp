@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur stéréo vers mono",
+  "description": "Convertissez un fichier audio stéréo en WAV mono. Mixez les canaux gauche et droit ou gardez un seul canal, puis écoutez et téléchargez le résultat dans votre navigateur."
+}

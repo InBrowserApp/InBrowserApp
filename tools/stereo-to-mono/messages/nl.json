@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Kies een stereobestand",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een audiobestand hierheen",
+  "privacy": "Je audiobestand blijft op je apparaat.",
+  "reading": "Audiobestand lezen…",
+  "rendering": "Monobestand maken…",
+  "ready": "Het monobestand is klaar.",
+  "readError": "Dit audiobestand kan niet worden geopend. Probeer een stereo-WAV of een ander ondersteund formaat.",
+  "channelError": "Kies een stereo-opname met twee kanalen.",
+  "renderError": "Het monobestand kon niet worden gemaakt. Probeer een kortere opname.",
+  "source": "Te gebruiken kanalen",
+  "mix": "Beide mengen",
+  "left": "Alleen links",
+  "right": "Alleen rechts",
+  "preview": "Monoresultaat beluisteren",
+  "download": "Mono-WAV downloaden"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera stereo till mono",
+  "description": "Gör om stereoljud till en WAV-fil i mono. Mixa vänster och höger kanal eller behåll bara en. Lyssna på och ladda ner resultatet i webbläsaren."
+}

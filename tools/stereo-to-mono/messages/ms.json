@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih fail audio stereo",
+  "changeFile": "Tukar fail",
+  "dropHint": "atau lepaskan fail audio di sini",
+  "privacy": "Audio anda kekal pada peranti anda.",
+  "reading": "Membaca fail audio…",
+  "rendering": "Menghasilkan audio mono…",
+  "ready": "Audio mono sudah sedia.",
+  "readError": "Fail audio ini tidak dapat dibuka. Cuba fail WAV stereo atau format lain yang disokong.",
+  "channelError": "Pilih rakaman stereo dengan dua saluran.",
+  "renderError": "Fail mono tidak dapat dihasilkan. Cuba rakaman yang lebih pendek.",
+  "source": "Pilihan saluran",
+  "mix": "Campur kedua-dua saluran",
+  "left": "Kiri sahaja",
+  "right": "Kanan sahaja",
+  "preview": "Pratonton audio mono",
+  "download": "Muat turun WAV mono"
+}

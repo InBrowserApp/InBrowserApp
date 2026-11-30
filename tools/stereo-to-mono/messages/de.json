@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Stereo-Audiodatei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder ziehe eine Audiodatei hierher",
+  "privacy": "Deine Audiodatei bleibt auf deinem Gerät.",
+  "reading": "Audiodatei wird gelesen …",
+  "rendering": "Monodatei wird erstellt …",
+  "ready": "Die Monodatei ist bereit.",
+  "readError": "Die Audiodatei konnte nicht geöffnet werden. Versuche es mit einer Stereo-WAV oder einem anderen unterstützten Format.",
+  "channelError": "Wähle eine Stereoaufnahme mit zwei Kanälen aus.",
+  "renderError": "Die Monodatei konnte nicht erstellt werden. Versuche es mit einer kürzeren Aufnahme.",
+  "source": "Kanalauswahl",
+  "mix": "Beide mischen",
+  "left": "Nur links",
+  "right": "Nur rechts",
+  "preview": "Mono-Vorschau",
+  "download": "Mono-WAV herunterladen"
+}

@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stereo-channel-splitter",
   },
   {
+    category: "audio",
+    name: "แปลงเสียงสเตอริโอเป็นโมโน",
+    slug: "stereo-to-mono",
+  },
+  {
     category: "3d-cad",
     name: "เครื่องมือซ่อมเมช STL",
     slug: "stl-mesh-repair",

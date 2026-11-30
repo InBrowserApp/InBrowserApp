@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Velg stereofil",
+  "changeFile": "Bytt fil",
+  "dropHint": "eller slipp en lydfil her",
+  "privacy": "Lydfilen blir på enheten din.",
+  "reading": "Leser lydfilen…",
+  "rendering": "Lager monolyd…",
+  "ready": "Monolyden er klar.",
+  "readError": "Kunne ikke åpne lydfilen. Prøv en WAV-fil i stereo eller et annet format nettleseren støtter.",
+  "channelError": "Velg et stereoopptak med to kanaler.",
+  "renderError": "Kunne ikke lage monofilen. Prøv et kortere opptak.",
+  "source": "Velg kanal",
+  "mix": "Miks begge",
+  "left": "Bare venstre",
+  "right": "Bare høyre",
+  "preview": "Avspiller for monolyd",
+  "download": "Last ned WAV i mono"
+}

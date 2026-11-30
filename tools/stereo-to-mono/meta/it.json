@@ -1,0 +1,4 @@
+{
+  "name": "Converti l’audio da stereo a mono",
+  "description": "Converti un file audio stereo in un WAV mono. Mixa i canali sinistro e destro oppure tienine uno solo, poi ascolta e scarica il risultato nel browser."
+}

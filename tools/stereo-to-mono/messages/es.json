@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Elegir audio estéreo",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "o arrastra un archivo de audio aquí",
+  "privacy": "Tu audio se queda en tu dispositivo.",
+  "reading": "Leyendo el audio…",
+  "rendering": "Creando el audio mono…",
+  "ready": "El audio mono está listo.",
+  "readError": "No se pudo abrir el archivo de audio. Prueba con un WAV estéreo u otro formato compatible.",
+  "channelError": "Elige una grabación estéreo de dos canales.",
+  "renderError": "No se pudo crear el archivo mono. Prueba con una grabación más corta.",
+  "source": "Canal que quieres usar",
+  "mix": "Mezclar ambos",
+  "left": "Solo el izquierdo",
+  "right": "Solo el derecho",
+  "preview": "Reproductor de audio mono",
+  "download": "Descargar WAV mono"
+}

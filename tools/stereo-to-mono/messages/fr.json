@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Choisir un fichier stéréo",
+  "changeFile": "Changer de fichier",
+  "dropHint": "ou déposez un fichier audio ici",
+  "privacy": "Votre audio reste sur votre appareil.",
+  "reading": "Lecture du fichier audio…",
+  "rendering": "Création du fichier mono…",
+  "ready": "Le fichier mono est prêt.",
+  "readError": "Impossible d’ouvrir ce fichier audio. Essayez un fichier WAV stéréo ou un autre format pris en charge.",
+  "channelError": "Choisissez un enregistrement stéréo à deux canaux.",
+  "renderError": "Impossible de créer le fichier mono. Essayez un enregistrement plus court.",
+  "source": "Canaux à utiliser",
+  "mix": "Mixer les deux",
+  "left": "Gauche uniquement",
+  "right": "Droite uniquement",
+  "preview": "Écoute du résultat en mono",
+  "download": "Télécharger le WAV mono"
+}

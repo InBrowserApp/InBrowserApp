@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Chọn tệp âm thanh stereo",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp âm thanh vào đây",
+  "privacy": "Âm thanh chỉ được xử lý trên thiết bị của bạn.",
+  "reading": "Đang đọc tệp âm thanh…",
+  "rendering": "Đang tạo âm thanh mono…",
+  "ready": "Âm thanh mono đã sẵn sàng.",
+  "readError": "Không mở được tệp âm thanh này. Hãy thử tệp WAV stereo hoặc một định dạng khác được hỗ trợ.",
+  "channelError": "Hãy chọn bản ghi stereo có hai kênh âm thanh.",
+  "renderError": "Không tạo được tệp mono. Hãy thử một bản ghi ngắn hơn.",
+  "source": "Kênh âm thanh cần dùng",
+  "mix": "Trộn cả hai",
+  "left": "Chỉ kênh trái",
+  "right": "Chỉ kênh phải",
+  "preview": "Nghe thử âm thanh mono",
+  "download": "Tải tệp WAV mono"
+}

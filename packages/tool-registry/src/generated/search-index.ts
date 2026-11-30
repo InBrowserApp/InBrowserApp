@@ -51872,6 +51872,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "stereo-to-mono",
+    category: "audio",
+    icon: "merge",
+    tags: ["audio", "stereo", "mono", "downmix", "channel", "wav", "convert"],
+    locales: {
+      ar: {
+        name: "تحويل الستيريو إلى مونو",
+        description:
+          "حوّل صوت الستيريو إلى ملف WAV أحادي القناة. امزج القناتين اليسرى واليمنى أو احتفظ بإحداهما، ثم استمع إلى النتيجة ونزّلها من متصفحك.",
+      },
+      de: {
+        name: "Stereo in Mono umwandeln",
+        description:
+          "Wandle Stereo-Audio in eine Mono-WAV um. Mische den linken und rechten Kanal oder behalte einen davon. Höre das Ergebnis im Browser an und lade es herunter.",
+      },
+      en: {
+        name: "Stereo to Mono Converter",
+        description:
+          "Convert stereo audio to a single mono WAV. Mix the left and right channels or keep just one, then preview and download the result in your browser.",
+      },
+      es: {
+        name: "Conversor de audio estéreo a mono",
+        description:
+          "Convierte audio estéreo en un WAV mono. Mezcla los canales izquierdo y derecho o conserva uno solo. Escucha y descarga el resultado en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur stéréo vers mono",
+        description:
+          "Convertissez un fichier audio stéréo en WAV mono. Mixez les canaux gauche et droit ou gardez un seul canal, puis écoutez et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "המרת סטריאו למונו",
+        description:
+          "המירו אודיו בסטריאו לקובץ WAV במונו. שלבו את הערוץ השמאלי והערוץ הימני או שמרו רק אחד מהם, ואז האזינו לתוצאה והורידו אותה ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "स्टीरियो से मोनो कन्वर्टर",
+        description:
+          "स्टीरियो ऑडियो से एक मोनो WAV बनाएँ। बाएँ और दाएँ चैनल को मिलाएँ या सिर्फ़ एक चैनल रखें, फिर अपने ब्राउज़र में सुनें और डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Audio Stereo ke Mono",
+        description:
+          "Ubah audio stereo menjadi satu file WAV mono. Campur kanal kiri dan kanan atau gunakan salah satunya, lalu dengarkan dan unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Converti l’audio da stereo a mono",
+        description:
+          "Converti un file audio stereo in un WAV mono. Mixa i canali sinistro e destro oppure tienine uno solo, poi ascolta e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "ステレオ・モノラル変換",
+        description:
+          "ステレオ音声を1つのモノラルWAVに変換します。左右のチャンネルをミックスするか片方を選び、ブラウザーでプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "스테레오 모노 변환기",
+        description:
+          "스테레오 오디오를 하나의 모노 WAV 파일로 변환합니다. 왼쪽과 오른쪽 채널을 믹스하거나 한쪽만 선택한 다음 브라우저에서 결과를 미리 듣고 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar Audio Stereo ke Mono",
+        description:
+          "Tukar audio stereo kepada fail WAV mono. Campurkan saluran kiri dan kanan atau kekalkan satu sahaja, kemudian dengar pratonton dan muat turun hasilnya daripada pelayar anda.",
+      },
+      nl: {
+        name: "Stereo naar mono converteren",
+        description:
+          "Zet stereogeluid om naar één mono-WAV. Meng het linker- en rechterkanaal of behoud één kant. Beluister en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Konverter stereolyd til mono",
+        description:
+          "Gjør stereolyd om til en WAV-fil med én kanal. Miks venstre og høyre kanal eller behold bare én. Lytt til og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter audio ze stereo na mono",
+        description:
+          "Przekonwertuj dźwięk stereo na jednokanałowy plik WAV. Zmiksuj lewy i prawy kanał albo zachowaj jeden z nich. Odsłuchaj i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de áudio estéreo para mono",
+        description:
+          "Converta áudio estéreo num WAV mono. Misture os canais esquerdo e direito ou mantenha apenas um. Ouça e transfira o resultado no navegador.",
+      },
+      ru: {
+        name: "Конвертер стерео в моно",
+        description:
+          "Преобразуйте стереозапись в монофайл WAV. Сведите левый и правый каналы или оставьте один, затем прослушайте и скачайте результат в браузере.",
+      },
+      sv: {
+        name: "Konvertera stereo till mono",
+        description:
+          "Gör om stereoljud till en WAV-fil i mono. Mixa vänster och höger kanal eller behåll bara en. Lyssna på och ladda ner resultatet i webbläsaren.",
+      },
+      th: {
+        name: "แปลงเสียงสเตอริโอเป็นโมโน",
+        description:
+          "แปลงเสียงสเตอริโอเป็นไฟล์ WAV โมโนไฟล์เดียว มิกซ์ช่องซ้ายและขวาหรือเก็บเพียงช่องเดียว แล้วฟังตัวอย่างและดาวน์โหลดได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Stereodan Monoya Dönüştürücü",
+        description:
+          "Stereo sesi tek kanallı bir WAV dosyasına dönüştürün. Sol ve sağ kanalları birleştirin veya birini koruyun, ardından sonucu tarayıcıda dinleyip indirin.",
+      },
+      vi: {
+        name: "Chuyển âm thanh stereo sang mono",
+        description:
+          "Chuyển âm thanh stereo thành một tệp WAV mono. Trộn kênh trái và phải hoặc chỉ giữ một kênh, rồi nghe thử và tải xuống ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "立体声转单声道",
+        description:
+          "将立体声音频转换为单声道 WAV。混合左右声道或仅保留一个声道，然后在浏览器中预览并下载结果。",
+      },
+      "zh-TW": {
+        name: "立體聲轉單聲道",
+        description:
+          "將立體聲音訊轉換為單聲道 WAV。混合左右聲道或只保留其中一個，直接在瀏覽器中預覽並下載結果。",
+      },
+    },
+  },
+  {
     slug: "stl-mesh-repair",
     category: "3d-cad",
     icon: "wrench",

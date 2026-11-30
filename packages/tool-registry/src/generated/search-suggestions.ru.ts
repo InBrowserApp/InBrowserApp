@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stereo-channel-splitter",
   },
   {
+    category: "audio",
+    name: "Конвертер стерео в моно",
+    slug: "stereo-to-mono",
+  },
+  {
     category: "3d-cad",
     name: "Исправление сетки STL",
     slug: "stl-mesh-repair",
