@@ -45,7 +45,7 @@ export function Conversion({
   const error = status === "readError" || status === "writeError"
 
   return (
-    <div className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto p-4 sm:p-5">
+    <div className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto p-3 sm:p-5">
       <div className="flex flex-wrap items-end gap-x-6 gap-y-2">
         <label className="flex flex-col gap-1.5 text-sm font-medium">
           {m.delimiter}
@@ -124,62 +124,82 @@ export function Conversion({
                 <tr>
                   <th
                     scope="col"
-                    className="w-[29%] px-3 py-2 text-start font-medium"
+                    className="px-3 py-2 text-start font-medium sm:w-[29%]"
                   >
                     {m.column}
                   </th>
                   <th
                     scope="col"
-                    className="w-[35%] px-3 py-2 text-start font-medium sm:w-[28%]"
+                    className="w-[58%] px-3 py-2 text-start font-medium sm:w-[28%]"
                   >
                     {m.type}
                   </th>
-                  <th scope="col" className="px-3 py-2 text-start font-medium">
+                  <th
+                    scope="col"
+                    className="hidden px-3 py-2 text-start font-medium sm:table-cell"
+                  >
                     {m.examples}
                   </th>
                 </tr>
               </thead>
               <tbody>
-                {preview.columns.map(({ name, examples, choices }, index) => (
-                  <tr key={name} className="border-t even:bg-muted/30">
-                    <th
-                      scope="row"
-                      className="truncate px-3 py-2 text-start font-mono text-xs font-medium"
-                      title={name}
-                    >
-                      <bdi>{name}</bdi>
-                    </th>
-                    <td className="p-2">
-                      <select
-                        aria-label={m.columnType.replace(
-                          "{column}",
-                          () => `\u2068${name}\u2069`
+                {preview.columns.map(({ name, examples, choices }, index) => {
+                  const sample = examples.join(" · ") || "—"
+                  return (
+                    <tr key={name} className="border-t even:bg-muted/30">
+                      <th
+                        scope="row"
+                        className="px-3 py-2 text-start font-mono text-xs font-medium"
+                      >
+                        <bdi className="block truncate" title={name}>
+                          {name}
+                        </bdi>
+                        <div
+                          dir="auto"
+                          className="mt-0.5 truncate font-normal text-muted-foreground sm:hidden"
+                          title={sample}
+                        >
+                          {sample}
+                        </div>
+                      </th>
+                      <td className="p-2">
+                        {choices.length === 1 ? (
+                          <span className="inline-flex min-h-9 items-center px-2">
+                            {m.text}
+                          </span>
+                        ) : (
+                          <select
+                            aria-label={m.columnType.replace(
+                              "{column}",
+                              () => `\u2068${name}\u2069`
+                            )}
+                            className={`${selectClass} w-full max-w-48`}
+                            value={kinds[index]}
+                            disabled={writing}
+                            onChange={(event) =>
+                              setKind(index, event.currentTarget.value as Kind)
+                            }
+                          >
+                            {choices.map((kind) => (
+                              <option key={kind} value={kind}>
+                                {m[kind]}
+                              </option>
+                            ))}
+                          </select>
                         )}
-                        className={`${selectClass} w-full max-w-48`}
-                        value={kinds[index]}
-                        disabled={writing}
-                        onChange={(event) =>
-                          setKind(index, event.currentTarget.value as Kind)
-                        }
-                      >
-                        {choices.map((kind) => (
-                          <option key={kind} value={kind}>
-                            {m[kind]}
-                          </option>
-                        ))}
-                      </select>
-                    </td>
-                    <td className="px-3 py-2">
-                      <div
-                        dir="auto"
-                        className="truncate font-mono text-xs text-muted-foreground"
-                        title={examples.join(" · ")}
-                      >
-                        {examples.join(" · ") || "—"}
-                      </div>
-                    </td>
-                  </tr>
-                ))}
+                      </td>
+                      <td className="hidden px-3 py-2 sm:table-cell">
+                        <div
+                          dir="auto"
+                          className="truncate font-mono text-xs text-muted-foreground"
+                          title={sample}
+                        >
+                          {sample}
+                        </div>
+                      </td>
+                    </tr>
+                  )
+                })}
               </tbody>
             </table>
           </div>
