@@ -112,7 +112,7 @@ export function PlotPanel({
               <option value="letter">{m.letter}</option>
             </select>
             <p className="text-sm text-muted-foreground">
-              <bdi>{dimensions}</bdi>
+              <bdi dir="ltr">{dimensions}</bdi>
               <span className="block">{m.fitPaper}</span>
             </p>
           </div>

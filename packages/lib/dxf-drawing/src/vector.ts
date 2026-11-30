@@ -33,9 +33,11 @@ function escapeAttribute(value: string) {
 
 export function exportSvg(
   drawing: VectorDrawing,
-  selected: ReadonlySet<string>
+  selected?: ReadonlySet<string>
 ) {
-  const layers = drawing.layers.filter((layer) => selected.has(layer.name))
+  const layers = drawing.layers.filter(
+    (layer) => selected?.has(layer.name) ?? layer.visible
+  )
   if (!layers.length) return undefined
 
   const bounds = emptyBounds()

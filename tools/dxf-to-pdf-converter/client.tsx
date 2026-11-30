@@ -29,11 +29,7 @@ export default function DxfToPdf({
   const kind = status ?? result?.data.kind
   const source =
     !status && result?.data.kind === "ready" ? result.data.drawing : undefined
-  const drawing = useMemo(() => {
-    if (!source) return undefined
-    const visible = source.layers.filter((layer) => layer.visible)
-    return exportSvg(source, new Set(visible.map((layer) => layer.name)))
-  }, [source])
+  const drawing = useMemo(() => source && exportSvg(source), [source])
   const error =
     kind === "ready" && !drawing
       ? m.empty
