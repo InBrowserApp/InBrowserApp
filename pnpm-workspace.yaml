@@ -307,6 +307,7 @@ catalog:
   js-yaml: ^5.5.0
   jsbarcode: ^3.12.3
   jsdom: ^31.0.1
+  jsonc-parser: ^3.3.1
   jsonpath-plus: ^11.3.0
   jsqr: ^1.4.0
   jspdf: ^4.2.1

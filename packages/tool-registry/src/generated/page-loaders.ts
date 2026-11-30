@@ -281,6 +281,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "json-to-typescript-zod": () => import("@tool/json-to-typescript-zod/page"),
   "json-to-xml-converter": () => import("@tool/json-to-xml-converter/page"),
   "json-to-yaml-converter": () => import("@tool/json-to-yaml-converter/page"),
+  "jsonl-viewer": () => import("@tool/jsonl-viewer/page"),
   "jsonpath-tester": () => import("@tool/jsonpath-tester/page"),
   "jwk-pem-converter": () => import("@tool/jwk-pem-converter/page"),
   "jwt-decoder-verifier": () => import("@tool/jwt-decoder-verifier/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "JSONL 檢視器與驗證工具",
+  "description": "直接在瀏覽器中開啟、搜尋及驗證 JSON Lines（JSONL）與 NDJSON 檔案。逐筆展開記錄，依行號找出語法錯誤。"
+}

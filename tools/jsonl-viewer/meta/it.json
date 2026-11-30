@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore e validatore JSONL",
+  "description": "Apri file JSON Lines (JSONL) e NDJSON, cerca nei record e convalida ogni riga. Espandi i record e individua gli errori di sintassi per numero di riga."
+}

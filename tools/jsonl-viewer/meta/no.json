@@ -1,0 +1,4 @@
+{
+  "name": "JSONL-viser og validator",
+  "description": "Åpne, søk i og valider JSON Lines-filer (JSONL) og NDJSON-filer i nettleseren. Utvid enkeltoppføringer og finn syntaksfeil ved hjelp av linjenumre."
+}

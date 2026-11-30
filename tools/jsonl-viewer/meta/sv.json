@@ -1,0 +1,4 @@
+{
+  "name": "JSONL-visare och validerare",
+  "description": "Öppna, sök i och validera JSON Lines-filer (JSONL) och NDJSON-filer direkt i webbläsaren. Fäll ut enskilda poster och hitta syntaxfel med hjälp av radnummer."
+}

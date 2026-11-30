@@ -1,0 +1,4 @@
+{
+  "name": "JSONL 뷰어 및 검증기",
+  "description": "브라우저에서 JSON Lines(JSONL)와 NDJSON 파일을 열고 검색하고 검증하세요. 레코드를 하나씩 펼쳐 보고 문법 오류가 있는 줄 번호를 확인할 수 있습니다."
+}

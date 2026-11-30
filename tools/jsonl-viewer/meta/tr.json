@@ -1,0 +1,4 @@
+{
+  "name": "JSONL Görüntüleyici ve Doğrulayıcı",
+  "description": "JSON Lines (JSONL) ve NDJSON dosyalarını tarayıcınızda açıp doğrulayın. Kayıtları arayın, tek tek genişletin ve satır numarasına göre söz dizimi hatalarını bulun."
+}

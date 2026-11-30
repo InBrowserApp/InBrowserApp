@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse et validateur JSONL",
+  "description": "Ouvrez et validez des fichiers JSON Lines (JSONL) ou NDJSON dans votre navigateur. Recherchez et dépliez les enregistrements, puis repérez les erreurs de syntaxe par numéro de ligne."
+}
