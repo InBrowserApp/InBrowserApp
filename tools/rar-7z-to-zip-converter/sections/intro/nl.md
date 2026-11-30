@@ -10,6 +10,6 @@ De nieuwe ZIP kan groter of kleiner zijn dan het origineel, omdat ZIP een ander 
 
 ## Welke archieven kan ik omzetten?
 
-Gebruik een volledig, onversleuteld RAR- of 7z-archief dat uit één bestand bestaat. Pak archieven met wachtwoordbeveiliging en archieven die over meerdere delen zijn verdeeld eerst uit. Kan de converter een bestand niet lezen of het pad ervan niet veilig behouden, dan stopt de conversie voordat er een download wordt aangeboden.
+Gebruik een volledig, onversleuteld RAR- of 7z-archief dat uit één bestand bestaat. Het laatste blok van een RAR-bestand moet een intacte eindmarkering voor het archief zijn. Pak archieven met wachtwoordbeveiliging en archieven die over meerdere delen zijn verdeeld eerst uit. Kan de converter een bestand niet lezen of het pad ervan niet veilig behouden, dan stopt de conversie voordat er een download wordt aangeboden.
 
 Blader door een archief en download losse bestanden met de [Archiefviewer](/nl/tools/archive-viewer/). Maak met de [ZIP-maker](/nl/tools/zip-creator/) een ZIP van bestanden en mappen op je apparaat.

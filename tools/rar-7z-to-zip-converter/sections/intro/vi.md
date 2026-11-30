@@ -10,6 +10,6 @@ Dung lượng ZIP có thể lớn hơn hoặc nhỏ hơn tệp nén nguồn do d
 
 ## Có thể chuyển đổi những tệp nén nào?
 
-Dùng tệp nén RAR hoặc 7z đầy đủ, không mã hóa và được lưu trong một tệp duy nhất. Hãy giải nén trước nếu tệp nén được bảo vệ bằng mật khẩu hoặc chia thành nhiều phần. Nếu không đọc được một tệp cần thiết hoặc không thể giữ đường dẫn của tệp đó an toàn, công cụ sẽ dừng và không cung cấp bản tải xuống.
+Dùng tệp nén RAR hoặc 7z đầy đủ, không mã hóa và được lưu trong một tệp duy nhất. Khối cuối của tệp RAR phải là bản ghi kết thúc tệp nén còn nguyên vẹn. Hãy giải nén trước nếu tệp nén được bảo vệ bằng mật khẩu hoặc chia thành nhiều phần. Nếu không đọc được một tệp cần thiết hoặc không thể giữ đường dẫn của tệp đó an toàn, công cụ sẽ dừng và không cung cấp bản tải xuống.
 
 Để duyệt nội dung và tải xuống từng tệp, dùng [Trình xem tệp nén](/vi/tools/archive-viewer/). Để tạo ZIP từ các tệp và thư mục trên thiết bị, dùng [Trình tạo ZIP](/vi/tools/zip-creator/).

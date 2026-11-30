@@ -10,6 +10,6 @@ Den nya filen kan bli större eller mindre än originalet eftersom ZIP använder
 
 ## Vilka arkiv kan jag konvertera?
 
-Använd ett komplett, okrypterat RAR- eller 7z-arkiv som består av en enda fil. Lösenordsskyddade arkiv och arkiv uppdelade i flera delar behöver packas upp först. Om en fil inte kan läsas eller sökvägen inte kan bevaras säkert avbryts konverteringen innan en nedladdning blir tillgänglig.
+Använd ett komplett, okrypterat RAR- eller 7z-arkiv som består av en enda fil. Det sista blocket i en RAR-fil måste vara en intakt slutpost för arkivet. Lösenordsskyddade arkiv och arkiv uppdelade i flera delar behöver packas upp först. Om en fil inte kan läsas eller sökvägen inte kan bevaras säkert avbryts konverteringen innan en nedladdning blir tillgänglig.
 
 Använd [Arkivvisaren](/sv/tools/archive-viewer/) för att bläddra i ett arkiv och ladda ner enskilda filer. Med [ZIP-skaparen](/sv/tools/zip-creator/) kan du skapa en ZIP-fil av filer och mappar på din enhet.

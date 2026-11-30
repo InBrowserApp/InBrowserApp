@@ -10,6 +10,6 @@ Nowe archiwum może być większe lub mniejsze od oryginału, ponieważ ZIP uży
 
 ## Jakie archiwa można konwertować?
 
-Użyj kompletnego, niezaszyfrowanego archiwum RAR lub 7z zapisanego w jednym pliku. Archiwa zabezpieczone hasłem oraz archiwa wieloczęściowe trzeba najpierw rozpakować. Jeśli nie da się odczytać pliku lub bezpiecznie zachować jego ścieżki, konwersja zostanie przerwana i opcja pobrania nie pojawi się.
+Użyj kompletnego, niezaszyfrowanego archiwum RAR lub 7z zapisanego w jednym pliku. Ostatnim blokiem pliku RAR musi być nieuszkodzony rekord końca archiwum. Archiwa zabezpieczone hasłem oraz archiwa wieloczęściowe trzeba najpierw rozpakować. Jeśli nie da się odczytać pliku lub bezpiecznie zachować jego ścieżki, konwersja zostanie przerwana i opcja pobrania nie pojawi się.
 
 Aby przejrzeć zawartość archiwum i pobrać pojedyncze pliki, otwórz [przeglądarkę archiwów](/pl/tools/archive-viewer/). Jeśli chcesz spakować pliki i foldery ze swojego urządzenia, użyj [kreatora ZIP](/pl/tools/zip-creator/).

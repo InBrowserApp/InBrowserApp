@@ -10,6 +10,6 @@ La taille du ZIP peut être supérieure ou inférieure à celle de l’archive d
 
 ## Quelles archives peut-on convertir ?
 
-Utilisez une archive RAR ou 7z complète, non chiffrée et stockée dans un seul fichier. Une archive protégée par un mot de passe ou répartie sur plusieurs volumes doit d’abord être extraite. Si le convertisseur ne peut pas lire un fichier nécessaire ou conserver son chemin en toute sécurité, il interrompt la conversion avant le téléchargement.
+Utilisez une archive RAR ou 7z complète, non chiffrée et stockée dans un seul fichier. Le dernier bloc d’un fichier RAR doit être un enregistrement de fin d’archive intact. Une archive protégée par un mot de passe ou répartie sur plusieurs volumes doit d’abord être extraite. Si le convertisseur ne peut pas lire un fichier nécessaire ou conserver son chemin en toute sécurité, il interrompt la conversion avant le téléchargement.
 
 Utilisez la [Visionneuse d'archives](/fr/tools/archive-viewer/) pour parcourir une archive et télécharger des fichiers individuellement. Pour créer un ZIP à partir de fichiers et de dossiers sur votre appareil, utilisez le [Créateur de ZIP](/fr/tools/zip-creator/).

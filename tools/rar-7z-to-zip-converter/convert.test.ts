@@ -1,3 +1,4 @@
+import { readFile } from "node:fs/promises"
 import { archiveFormats } from "@workspace/archive/formats"
 import type { ArchiveEntry } from "@workspace/archive/types"
 import { openWorkerArchive } from "@workspace/archive/worker"
@@ -14,7 +15,7 @@ function entry(
   return {
     path,
     kind,
-    size: 0,
+    size: kind === "file" ? new TextEncoder().encode(path).length : 0,
     compressedSize: null,
     modifiedAt: null,
     extension: "",
@@ -33,7 +34,35 @@ function decoder(entries: ArchiveEntry[]) {
 }
 
 function input(name: string, format: "rar" | "7z" = "rar") {
-  return new File([new Uint8Array(archiveFormats[format].signatures[0])], name)
+  // Minimal unencrypted RAR 4 main and complete end headers. The worker is
+  // mocked in these tests; real compressed fixtures cover the parser boundary.
+  const bytes =
+    format === "rar"
+      ? Uint8Array.of(
+          ...archiveFormats.rar.signatures[0],
+          0xcf,
+          0x90,
+          0x73,
+          0,
+          0,
+          13,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0xc4,
+          0x3d,
+          0x7b,
+          0,
+          0x40,
+          7,
+          0
+        )
+      : new Uint8Array(archiveFormats["7z"].signatures[0])
+  return new File([bytes], name)
 }
 
 function convert(file: File, progress = vi.fn()) {
@@ -90,11 +119,34 @@ it("produces a valid ZIP for an empty source archive", async () => {
   expect(result).toMatchObject({ files: 0, skipped: false })
 })
 
-it.each([["../example"], ["/example"], ["C:/example"], ["folder//file"]])(
-  "rejects an unsafe output path %s before extracting files",
-  async (path) => {
-    const archive = decoder([entry(path)])
-    await expect(convert(input("archive.rar"))).rejects.toMatchObject({
+it.each([
+  ["../example"],
+  ["/example"],
+  ["C:/example"],
+  ["folder//file"],
+  ["folder/.. /file"],
+  ["notes."],
+  ["CON.txt"],
+  ["file?.txt"],
+])("rejects an unsafe output path %s before extracting files", async (path) => {
+  const archive = decoder([entry(path)])
+  await expect(convert(input("archive.rar"))).rejects.toMatchObject({
+    code: "unsafePath",
+  })
+  expect(archive.readEntry).not.toHaveBeenCalled()
+  expect(archive.dispose).toHaveBeenCalledOnce()
+})
+
+it.each([
+  ["folder", "folder/file.txt"],
+  ["Report.txt", "report.txt"],
+  ["One/report.txt", "one/notes.txt"],
+  ["café.txt", "café.txt"],
+])(
+  "rejects collisions between %s and %s before writing",
+  async (first, second) => {
+    const archive = decoder([entry(first), entry(second)])
+    await expect(convert(input("conflict.rar"))).rejects.toMatchObject({
       code: "unsafePath",
     })
     expect(archive.readEntry).not.toHaveBeenCalled()
@@ -102,19 +154,10 @@ it.each([["../example"], ["/example"], ["C:/example"], ["folder//file"]])(
   }
 )
 
-it("rejects file and directory collisions before writing", async () => {
-  const archive = decoder([entry("folder"), entry("folder/file.txt")])
-  await expect(convert(input("conflict.rar"))).rejects.toMatchObject({
-    code: "unsafePath",
-  })
-  expect(archive.readEntry).not.toHaveBeenCalled()
-  expect(archive.dispose).toHaveBeenCalledOnce()
-})
-
 it("refuses to expose a partial ZIP when an entry cannot be read", async () => {
   const archive = decoder([entry("first.txt"), entry("locked.txt")])
   archive.readEntry
-    .mockResolvedValueOnce(new Blob(["first"]))
+    .mockResolvedValueOnce(new Blob(["first.txt"]))
     .mockRejectedValueOnce(new Error("Entry is encrypted"))
   await expect(convert(input("encrypted.rar"))).rejects.toMatchObject({
     code: "unreadable",
@@ -147,3 +190,39 @@ it("releases the decoder if conversion is canceled", async () => {
   expect(archive.readEntry).toHaveBeenCalledOnce()
   expect(archive.dispose).toHaveBeenCalledOnce()
 })
+
+it("rejects a short extraction even when the decoder returns it without error", async () => {
+  const archive = decoder([entry("incomplete.txt")])
+  archive.readEntry.mockResolvedValueOnce(new Blob([""]))
+  await expect(convert(input("archive.rar"))).rejects.toMatchObject({
+    code: "unreadable",
+  })
+  expect(archive.dispose).toHaveBeenCalledOnce()
+})
+
+it.each([
+  ["rar4.rar", 90],
+  ["rar5-solid.rar", 68],
+])(
+  "rejects %s truncated at byte %d before decoding",
+  async (filename, length) => {
+    const bytes = await readFile(
+      "packages/lib/archive/src/fixtures/" + filename
+    )
+    const file = new File([new Uint8Array(bytes.subarray(0, length))], filename)
+    await expect(convert(file)).rejects.toMatchObject({ code: "unreadable" })
+    expect(openWorkerArchive).not.toHaveBeenCalled()
+  }
+)
+
+it.each(["rar4.rar", "rar5-solid.rar"])(
+  "accepts the closing record of %s",
+  async (filename) => {
+    const bytes = await readFile(
+      "packages/lib/archive/src/fixtures/" + filename
+    )
+    decoder([])
+    const result = await convert(new File([new Uint8Array(bytes)], filename))
+    expect(result.files).toBe(0)
+  }
+)

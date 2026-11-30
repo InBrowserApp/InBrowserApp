@@ -10,6 +10,6 @@ Ukuran ZIP bisa lebih besar atau lebih kecil daripada arsip sumber karena format
 
 ## Arsip apa saja yang bisa dikonversi?
 
-Gunakan arsip RAR atau 7z yang lengkap, tidak dienkripsi, dan tersimpan dalam satu berkas. Ekstrak dahulu arsip yang dilindungi kata sandi atau terbagi menjadi beberapa bagian. Jika ada berkas yang tidak dapat dibaca atau jalurnya tidak bisa dipertahankan dengan aman, konversi berhenti sebelum unduhan tersedia.
+Gunakan arsip RAR atau 7z yang lengkap, tidak dienkripsi, dan tersimpan dalam satu berkas. Blok terakhir berkas RAR harus berupa catatan akhir arsip yang utuh. Ekstrak dahulu arsip yang dilindungi kata sandi atau terbagi menjadi beberapa bagian. Jika ada berkas yang tidak dapat dibaca atau jalurnya tidak bisa dipertahankan dengan aman, konversi berhenti sebelum unduhan tersedia.
 
 Untuk melihat isi arsip dan mengunduh berkas satu per satu, gunakan [Penampil Arsip](/id/tools/archive-viewer/). Untuk membuat ZIP dari berkas dan folder di perangkat Anda, gunakan [Pembuat ZIP](/id/tools/zip-creator/).

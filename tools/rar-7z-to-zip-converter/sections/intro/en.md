@@ -10,6 +10,6 @@ The output may be larger or smaller than the source because ZIP uses a different
 
 ## Which archives can I convert?
 
-Use a complete, unencrypted RAR or 7z archive stored in one file. Password-protected archives and archives split across several volumes need to be extracted first. If a required file cannot be read or its path cannot be safely preserved, the converter stops before offering a download.
+Use a complete, unencrypted RAR or 7z archive stored in one file. A RAR file must have an intact end-of-archive record as its last block. Password-protected archives and archives split across several volumes need to be extracted first. If a required file cannot be read or its path cannot be safely preserved, the converter stops before offering a download.
 
 To browse an archive and download individual files, use the [Archive Viewer](/tools/archive-viewer/). To create a ZIP from files and folders on your device, use the [ZIP Creator](/tools/zip-creator/).

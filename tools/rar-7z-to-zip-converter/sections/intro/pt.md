@@ -10,6 +10,6 @@ O ZIP pode ficar maior ou menor que o original porque usa outro formato de compa
 
 ## Quais arquivos compactados posso converter?
 
-Use um RAR ou 7z completo, sem criptografia e armazenado em um único arquivo. Extraia primeiro os arquivos protegidos por senha ou divididos em vários volumes. Se o conversor não conseguir ler algum arquivo necessário ou preservar seu caminho com segurança, a conversão é interrompida antes do download.
+Use um RAR ou 7z completo, sem criptografia e armazenado em um único arquivo. O último bloco de um arquivo RAR deve ser um registro de fim de arquivo intacto. Extraia primeiro os arquivos protegidos por senha ou divididos em vários volumes. Se o conversor não conseguir ler algum arquivo necessário ou preservar seu caminho com segurança, a conversão é interrompida antes do download.
 
 Para navegar pelo conteúdo e baixar arquivos individuais, use o [Visualizador de arquivos compactados](/pt/tools/archive-viewer/). Para criar um ZIP com arquivos e pastas do seu dispositivo, use o [Criador de ZIP](/pt/tools/zip-creator/).

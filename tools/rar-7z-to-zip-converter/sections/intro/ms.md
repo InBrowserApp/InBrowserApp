@@ -10,6 +10,6 @@ Saiz ZIP mungkin lebih besar atau lebih kecil daripada arkib asal kerana format 
 
 ## Arkib manakah yang boleh ditukar?
 
-Gunakan arkib RAR atau 7z yang lengkap, tidak disulitkan dan disimpan dalam satu fail. Ekstrak dahulu arkib yang dilindungi kata laluan atau dibahagikan kepada beberapa bahagian. Jika ada fail yang tidak boleh dibaca atau laluannya tidak dapat dikekalkan dengan selamat, penukaran berhenti sebelum muat turun tersedia.
+Gunakan arkib RAR atau 7z yang lengkap, tidak disulitkan dan disimpan dalam satu fail. Blok terakhir fail RAR mestilah rekod akhir arkib yang lengkap. Ekstrak dahulu arkib yang dilindungi kata laluan atau dibahagikan kepada beberapa bahagian. Jika ada fail yang tidak boleh dibaca atau laluannya tidak dapat dikekalkan dengan selamat, penukaran berhenti sebelum muat turun tersedia.
 
 Untuk menyemak imbas arkib dan memuat turun fail satu demi satu, gunakan [Pemapar Arkib](/ms/tools/archive-viewer/). Untuk mencipta ZIP daripada fail dan folder pada peranti anda, gunakan [Pencipta ZIP](/ms/tools/zip-creator/).

@@ -90,7 +90,12 @@ async function openWorkerArchive(
     // even when duplicate or empty paths are skipped.
     const indexByPath = new Map<string, number>()
     const entries = result.listing.entries.filter(({ path, kind }, index) => {
-      if (!path) return false
+      if (preservePaths && (kind === "symlink" || kind === "other")) return true
+      if (!path) {
+        if (preservePaths && kind === "file")
+          throw new ArchiveError("archive-read-failed", "Empty archive path.")
+        return false
+      }
       if (indexByPath.has(path)) {
         if (preservePaths && kind === "file") {
           throw new ArchiveError(

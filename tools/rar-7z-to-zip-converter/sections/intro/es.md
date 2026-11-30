@@ -10,6 +10,6 @@ El ZIP resultante puede ser más grande o más pequeño que el original porque u
 
 ## Qué archivos comprimidos puedes convertir
 
-Usa un archivo RAR o 7z completo, sin cifrar y guardado en un único volumen. Los archivos protegidos con contraseña y los que están divididos en varios volúmenes deben extraerse primero. Si el convertidor no puede leer un archivo necesario o conservar su ruta de forma segura, detiene la conversión antes de ofrecer la descarga.
+Usa un archivo RAR o 7z completo, sin cifrar y guardado en un único volumen. El último bloque de un archivo RAR debe ser un registro de fin de archivo intacto. Los archivos protegidos con contraseña y los que están divididos en varios volúmenes deben extraerse primero. Si el convertidor no puede leer un archivo necesario o conservar su ruta de forma segura, detiene la conversión antes de ofrecer la descarga.
 
 Para explorar un archivo comprimido y descargar archivos individuales, usa el [Visor de archivos comprimidos](/es/tools/archive-viewer/). Para crear un ZIP con archivos y carpetas de tu dispositivo, usa el [Creador de ZIP](/es/tools/zip-creator/).

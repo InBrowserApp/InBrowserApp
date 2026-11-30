@@ -27,6 +27,7 @@ export default function Client({
   const [error, setError] = useState<string | null>(null)
   const active = useRef<AbortController | null>(null)
   const convertButton = useRef<HTMLButtonElement>(null)
+  const focusDownload = useRef(false)
   const busy = progress !== null
 
   useEffect(() => () => active.current?.abort(), [])
@@ -55,7 +56,10 @@ export default function Client({
       const zip = await convertArchive(file, job.signal, (value) => {
         if (!job.signal.aborted) setProgress(value)
       })
-      if (!job.signal.aborted) setResult(zip)
+      if (!job.signal.aborted) {
+        focusDownload.current = convertButton.current === document.activeElement
+        setResult(zip)
+      }
     } catch (reason) {
       if (!job.signal.aborted)
         setError(reason instanceof ConversionError ? m[reason.code] : m.failed)
@@ -100,11 +104,18 @@ export default function Client({
           {busy && (
             <>
               {progress > 0 && (
-                <bdi className="text-sm text-muted-foreground tabular-nums">
-                  {new Intl.NumberFormat(lang, { style: "percent" }).format(
-                    progress
-                  )}
-                </bdi>
+                <span
+                  role="progressbar"
+                  aria-label={m.converting}
+                  aria-valuenow={Math.round(progress * 100)}
+                  className="text-sm text-muted-foreground tabular-nums"
+                >
+                  <bdi>
+                    {new Intl.NumberFormat(lang, { style: "percent" }).format(
+                      progress
+                    )}
+                  </bdi>
+                </span>
               )}
               <Button
                 variant="outline"
@@ -139,6 +150,12 @@ export default function Client({
               </dl>
             </div>
             <Button
+              ref={(button) => {
+                if (button && focusDownload.current) {
+                  focusDownload.current = false
+                  button.focus()
+                }
+              }}
               className="min-h-11 sm:min-h-8"
               onClick={() => downloadBlob(result.file, result.name)}
             >

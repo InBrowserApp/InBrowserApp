@@ -170,3 +170,48 @@ test("can list entries in physical archive order for sequential extraction", asy
   ])
   await archive.dispose()
 })
+
+test("rejects an empty regular path when preserving an archive's paths", async () => {
+  const result = openWorkerArchive(
+    new File([], "unnamed.7z"),
+    "7z",
+    undefined,
+    {
+      preservePaths: true,
+    }
+  )
+  const worker = ArchiveWorker.instance
+  worker.reply({
+    id: 0,
+    type: "opened",
+    listing: { entries: [makeEntry("")], tarWrapped: false },
+  })
+  await expect(result).rejects.toMatchObject({ code: "archive-read-failed" })
+  expect(worker.terminate).toHaveBeenCalledOnce()
+})
+
+test("retains special entries for omission reporting in preserve-path mode", async () => {
+  const result = openWorkerArchive(new File([], "links.7z"), "7z", undefined, {
+    preservePaths: true,
+    entryOrder: "archive",
+  })
+  const worker = ArchiveWorker.instance
+  const entries = [
+    makeEntry("document.txt", "symlink"),
+    makeEntry("document.txt"),
+    makeEntry("", "other"),
+  ]
+  worker.reply({
+    id: 0,
+    type: "opened",
+    listing: { entries, tarWrapped: false },
+  })
+  const archive = await result
+  expect(archive.entries).toEqual(entries)
+  const read = archive.readEntry("document.txt")
+  expect(worker.requests[1]).toMatchObject({ index: 1 })
+  const data = new Blob(["document"])
+  worker.reply({ id: 1, type: "extracted", blob: data })
+  await expect(read).resolves.toBe(data)
+  await archive.dispose()
+})

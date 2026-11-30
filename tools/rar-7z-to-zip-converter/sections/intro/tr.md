@@ -10,6 +10,6 @@ ZIP farklı bir sıkıştırma biçimi kullandığı için yeni arşiv kaynaktan
 
 ## Hangi arşivleri dönüştürebilirim?
 
-Tek dosyadan oluşan, eksiksiz ve şifrelenmemiş bir RAR veya 7z arşivi kullanın. Parola korumalı ya da birden fazla parçaya bölünmüş arşivleri önce açıp içeriğini çıkarın. Gerekli bir dosya okunamaz veya yolu güvenli biçimde korunamazsa dönüştürme durur ve indirme seçeneği sunulmaz.
+Tek dosyadan oluşan, eksiksiz ve şifrelenmemiş bir RAR veya 7z arşivi kullanın. RAR dosyasının son bloğu, arşivin sonunu belirten sağlam bir kayıt olmalıdır. Parola korumalı ya da birden fazla parçaya bölünmüş arşivleri önce açıp içeriğini çıkarın. Gerekli bir dosya okunamaz veya yolu güvenli biçimde korunamazsa dönüştürme durur ve indirme seçeneği sunulmaz.
 
 Bir arşive göz atmak ve dosyaları tek tek indirmek için [Arşiv Görüntüleyici](/tr/tools/archive-viewer/) aracını kullanın. Cihazınızdaki dosya ve klasörlerden ZIP oluşturmak için [ZIP Oluşturucu](/tr/tools/zip-creator/) aracını kullanın.

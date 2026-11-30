@@ -2,46 +2,52 @@ import { archiveFormats } from "@workspace/archive/formats"
 import type { ArchiveEntry } from "@workspace/archive/types"
 import { openWorkerArchive } from "@workspace/archive/worker"
 import { BlobReader, BlobWriter, ZipWriter } from "@zip.js/zip.js"
+import { hasCompleteRar } from "./rar-completion"
 import { ConversionError } from "./types"
 import type { ZipResult } from "./types"
 
 const formats = ["rar", "7z"] as const
 
 async function identify(file: File) {
-  const prefix = new Uint8Array(await file.slice(0, 8).arrayBuffer())
+  const prefix = new Uint8Array(await file.slice(0, 64).arrayBuffer())
   const format = formats.find((type) =>
     archiveFormats[type].signatures.some((signature) =>
       signature.every((byte, position) => prefix[position] === byte)
     )
   )
   if (!format) throw new ConversionError("unsupported")
+  if (format === "rar" && !(await hasCompleteRar(file, prefix)))
+    throw new ConversionError("unreadable")
   return format
 }
 
+// Require names that common desktop extractors can recreate without aliases.
+// oxlint-disable-next-line no-control-regex
+const unsafeName = /[<>:"\\|?*\u0000-\u001f\u007f]|[. ]$/
+const reservedName = /^(?:con|prn|aux|nul|com[1-9¹²³]|lpt[1-9¹²³])(?:\.|$)/i
+
 function targetEntries(entries: readonly ArchiveEntry[]) {
   const regular = entries.filter(
-    ({ kind }) => kind === "file" || kind === "directory"
+    ({ kind, path }) =>
+      kind === "file" || (kind === "directory" && path !== "./")
   )
-  const paths = new Set<string>()
-  const files = new Set<string>()
+  const names = new Map<string, { path: string; directory: boolean }>()
   for (const entry of regular) {
-    const path = entry.path.replace(/\/$/, "")
-    const pieces = path.split("/")
-    if (
-      paths.has(path) ||
-      /[:\0]/.test(path) ||
-      pieces.some((part) => part === "" || part === "." || part === "..")
-    )
-      throw new ConversionError("unsafePath")
-    paths.add(path)
-    if (entry.kind === "file") files.add(path)
-  }
-  for (const path of paths) {
-    let separator = path.lastIndexOf("/")
-    while (separator > 0) {
-      if (files.has(path.slice(0, separator)))
+    const parts = entry.path.replace(/\/$/, "").split("/")
+    let path = ""
+    for (const [index, part] of parts.entries()) {
+      if (!part || unsafeName.test(part) || reservedName.test(part))
         throw new ConversionError("unsafePath")
-      separator = path.lastIndexOf("/", separator - 1)
+      path = path ? path + "/" + part : part
+      const key = path.normalize("NFC").toLowerCase()
+      const directory = index < parts.length - 1 || entry.kind === "directory"
+      const previous = names.get(key)
+      if (
+        previous &&
+        (previous.path !== path || !previous.directory || !directory)
+      )
+        throw new ConversionError("unsafePath")
+      names.set(key, { path, directory })
     }
   }
   return regular
@@ -79,6 +85,7 @@ export async function convertArchive(
         const bytes = directory
           ? undefined
           : await archive.readEntry(entry.path).catch(() => unreadable(signal))
+        if (bytes && bytes.size !== entry.size) unreadable(signal)
         await zip.add(entry.path, bytes && new BlobReader(bytes), {
           directory,
           lastModDate: entry.modifiedAt ?? undefined,
@@ -93,7 +100,9 @@ export async function convertArchive(
         file: output,
         name: file.name.replace(/\.(?:rar|7z)$/i, "") + ".zip",
         files,
-        skipped: entries.length !== archive.entries.length,
+        skipped: archive.entries.some(
+          ({ kind }) => kind === "symlink" || kind === "other"
+        ),
       }
     } catch (error) {
       await zip.close().catch(() => {})
