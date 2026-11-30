@@ -23,13 +23,9 @@ export default function Client({
   messages: typeof messages
 }) {
   const [job, setJob] = useState<Job | null>(null)
-  const file = job?.file
-  const busyLabel =
-    job?.kind === "indexing"
-      ? m.indexing
-      : job?.kind === "converting"
-        ? m.converting
-        : ""
+  const busy = job?.kind === "indexing" || job?.kind === "converting"
+  const busyFile = busy ? job.file : undefined
+  const busyLabel = busy ? m[job.kind] : ""
   const messageCount =
     job?.kind === "ready"
       ? `${m.messageCount} (${new Intl.NumberFormat(lang).format(job.count)})`
@@ -39,7 +35,8 @@ export default function Client({
   }
 
   useEffect(() => {
-    if (!file) return
+    if (!busyFile) return
+    const file = busyFile
     const worker = new Worker(new URL("./worker.ts", import.meta.url), {
       type: "module",
     })
@@ -47,13 +44,12 @@ export default function Client({
       setJob((current) =>
         current?.file === file ? { file, ...reply } : current
       )
-      if (reply.kind !== "converting") worker.terminate()
     }
     worker.onmessage = ({ data }: MessageEvent<Reply>) => update(data)
     worker.onerror = () => update({ kind: "failed" })
     worker.postMessage(file)
     return () => worker.terminate()
-  }, [file])
+  }, [busyFile])
 
   return (
     <div className="grid gap-3">
@@ -61,7 +57,7 @@ export default function Client({
         {messageCount ? `${m.ready}. ${messageCount}` : busyLabel}
       </p>
       <FileDropPicker
-        name={file?.name ?? ""}
+        name={job?.file.name ?? ""}
         accept=""
         formats=".mbox"
         icon={Mails}
@@ -69,7 +65,7 @@ export default function Client({
         example={{ label: m.sample, onClick: () => choose(sampleMailbox()) }}
         onFile={choose}
       />
-      {job?.kind === "indexing" || job?.kind === "converting" ? (
+      {busy ? (
         <ToolPanelCard>
           <ToolPanelCardContent className="gap-3">
             <div className="flex flex-wrap items-center justify-between gap-3">

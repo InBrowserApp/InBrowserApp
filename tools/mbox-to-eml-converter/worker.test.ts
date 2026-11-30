@@ -57,14 +57,17 @@ Body
       "4 - Trail survey follow-up_ July _ August.eml",
       "5 - Trail survey follow-up_ July _ August.eml",
     ])
-    const bytes = await files[0]!.getData!(new Uint8ArrayWriter())
+    const [first, , third] = files
+    if (!first || first.directory || !third || third.directory)
+      throw new Error("expected EML files")
+    const bytes = await first.getData(new Uint8ArrayWriter())
     const eml = new TextDecoder().decode(bytes)
     expect(eml).toMatch(/^Date: Tue, 16 Jun 2026/)
     expect(eml).toContain('filename="survey-stops.txt"')
     expect(eml).toContain("2. Boardwalk overlook")
-    const third = await files[2]!.getData!(new Uint8ArrayWriter())
-    expect(new TextDecoder().decode(third)).toContain("\nFrom a quoted line\n")
-    expect(third.slice(-4)).toEqual(Uint8Array.of(0, 127, 255, 10))
+    const binary = await third.getData(new Uint8ArrayWriter())
+    expect(new TextDecoder().decode(binary)).toContain("\nFrom a quoted line\n")
+    expect(binary.slice(-4)).toEqual(Uint8Array.of(0, 127, 255, 10))
   } finally {
     await zip.close()
   }
