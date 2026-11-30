@@ -133,14 +133,16 @@ export function writeParquet(csv: ReturnType<typeof readCsv>, kinds: Kind[]) {
   ]
   const columnData: ColumnSource[] = csv.columns.map(
     ({ name, values }, index) => {
-      const kind = kinds[index]!
+      const kind = csv.preview.columns[index]!.choices.find(
+        (choice) => choice === kinds[index]
+      )
+      if (kind === undefined) throw new Error("Invalid output column type")
       schema.push({ name, ...parquetTypes[kind], repetition_type: "OPTIONAL" })
-      const data =
-        kind === "text"
-          ? values
-          : values.map((value) =>
-              value === null ? null : read[kind](value.trim())!
-            )
+      if (kind === "text") return { name, data: values }
+      const parse = read[kind]
+      const data = values.map((value) =>
+        value === null ? null : parse(value.trim())!
+      )
       return { name, data }
     }
   )

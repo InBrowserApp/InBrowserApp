@@ -126,3 +126,10 @@ test("handles ragged data, optional headers, and duplicate or blank names", () =
   ])
   expect(() => readCsv('id\n"001', options)).toThrow("Invalid CSV")
 })
+
+test("rejects an output type unavailable for the parsed column", () => {
+  const csv = readCsv("code\nABC123", options)
+  expect(() => writeParquet(csv, ["integer"])).toThrow(
+    "Invalid output column type"
+  )
+})
