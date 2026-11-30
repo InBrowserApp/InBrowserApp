@@ -57,6 +57,8 @@ export function CreateCard({
   const id = useId()
   const [showPassword, setShowPassword] = useState(false)
   const disabled = c.status !== null
+  const passwordId = `zip-password-${id}`
+  const needsFile = c.index.files === 0
   return (
     <Card>
       <CardHeader>
@@ -136,19 +138,24 @@ export function CreateCard({
             </Field>
             {c.password !== null && (
               <Field data-disabled={disabled}>
-                <FieldLabel htmlFor={"zip-password-" + id}>
-                  {m.password}
-                </FieldLabel>
+                <FieldLabel htmlFor={passwordId}>{m.password}</FieldLabel>
                 <div className="flex gap-2">
                   <Input
-                    id={"zip-password-" + id}
+                    id={passwordId}
                     autoComplete="off"
+                    autoCapitalize="none"
+                    autoCorrect="off"
                     spellCheck={false}
                     type={showPassword ? "text" : "password"}
-                    dir="ltr"
+                    dir={showPassword ? "auto" : "ltr"}
                     value={c.password}
                     disabled={disabled}
-                    aria-describedby={"zip-password-help-" + id}
+                    className="min-h-11 sm:min-h-0"
+                    aria-describedby={
+                      needsFile
+                        ? `${passwordId}-help ${passwordId}-files`
+                        : `${passwordId}-help`
+                    }
                     onChange={(event) =>
                       c.changePassword(event.currentTarget.value)
                     }
@@ -157,8 +164,9 @@ export function CreateCard({
                     type="button"
                     variant="outline"
                     size="icon"
+                    className="size-11 sm:size-8"
                     aria-label={showPassword ? m.hidePassword : m.showPassword}
-                    onClick={() => setShowPassword(!showPassword)}
+                    onClick={() => setShowPassword((shown) => !shown)}
                   >
                     {showPassword ? (
                       <EyeOff aria-hidden="true" />
@@ -167,11 +175,13 @@ export function CreateCard({
                     )}
                   </Button>
                 </div>
-                <FieldDescription id={"zip-password-help-" + id}>
+                <FieldDescription id={`${passwordId}-help`}>
                   {m.passwordHint}
                 </FieldDescription>
-                {!c.index.files && (
-                  <FieldDescription>{m.passwordNeedsFile}</FieldDescription>
+                {needsFile && (
+                  <FieldDescription id={`${passwordId}-files`}>
+                    {m.passwordNeedsFile}
+                  </FieldDescription>
                 )}
               </Field>
             )}
