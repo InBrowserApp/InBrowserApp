@@ -1,0 +1,18 @@
+{
+  "input": "صيغة LaTeX",
+  "inputPlaceholder": "اكتب صيغة LaTeX واحدة أو الصقها",
+  "example": "جرّب مثالًا",
+  "clear": "مسح",
+  "layout": "طريقة عرض الصيغة",
+  "inline": "ضمن السطر",
+  "display": "في سطر مستقل",
+  "output": "شيفرة MathML",
+  "outputPlaceholder": "تظهر شيفرة MathML هنا",
+  "copy": "نسخ MathML",
+  "copied": "تم النسخ",
+  "copyFailed": "تعذّر النسخ",
+  "download": "تنزيل ملف ⁦.mml⁩",
+  "preview": "معاينة الصيغة",
+  "previewPlaceholder": "تظهر الصيغة هنا",
+  "invalid": "تحقّق من بناء جملة LaTeX وأدخل صيغة واحدة."
+}

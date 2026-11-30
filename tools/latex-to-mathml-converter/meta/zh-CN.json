@@ -1,0 +1,4 @@
+{
+  "name": "LaTeX 公式转 MathML",
+  "description": "将 LaTeX 公式转换为 MathML。在浏览器中预览分式、根式或矩阵，再复制标记代码或下载 .mml 文件。"
+}

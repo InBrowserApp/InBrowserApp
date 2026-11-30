@@ -1,0 +1,18 @@
+{
+  "input": "LaTeX-formel",
+  "inputPlaceholder": "Skriv eller lim inn én LaTeX-formel",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "layout": "Formelplassering",
+  "inline": "I løpende tekst",
+  "display": "På egen linje",
+  "output": "MathML-kode",
+  "outputPlaceholder": "MathML-koden vises her",
+  "copy": "Kopier MathML",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "download": "Last ned .mml",
+  "preview": "Forhåndsvisning av formelen",
+  "previewPlaceholder": "Formelen din vises her",
+  "invalid": "Sjekk LaTeX-syntaksen og skriv inn én formel."
+}

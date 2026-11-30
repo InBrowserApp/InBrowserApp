@@ -1,0 +1,18 @@
+{
+  "input": "LaTeX-Formel",
+  "inputPlaceholder": "Eine LaTeX-Formel eingeben oder einfügen",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "layout": "Formelplatzierung",
+  "inline": "Im Text",
+  "display": "Eigene Zeile",
+  "output": "MathML-Code",
+  "outputPlaceholder": "Hier erscheint der MathML-Code",
+  "copy": "MathML kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": ".mml herunterladen",
+  "preview": "Formelvorschau",
+  "previewPlaceholder": "Hier erscheint deine Formel",
+  "invalid": "Prüfe die LaTeX-Syntax und gib eine einzelne Formel ein."
+}

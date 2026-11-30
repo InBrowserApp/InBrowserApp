@@ -1,0 +1,18 @@
+{
+  "input": "Công thức LaTeX",
+  "inputPlaceholder": "Nhập hoặc dán một công thức LaTeX",
+  "example": "Thử ví dụ",
+  "clear": "Xóa nội dung",
+  "layout": "Cách hiển thị công thức",
+  "inline": "Trong dòng",
+  "display": "Dòng riêng",
+  "output": "Mã đánh dấu MathML",
+  "outputPlaceholder": "Mã đánh dấu MathML sẽ xuất hiện tại đây",
+  "copy": "Sao chép MathML",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép",
+  "download": "Tải .mml xuống",
+  "preview": "Xem trước công thức",
+  "previewPlaceholder": "Công thức sẽ xuất hiện tại đây",
+  "invalid": "Kiểm tra cú pháp LaTeX và nhập một công thức."
+}

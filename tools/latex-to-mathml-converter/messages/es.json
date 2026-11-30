@@ -1,0 +1,18 @@
+{
+  "input": "Fórmula en LaTeX",
+  "inputPlaceholder": "Escribe o pega una fórmula en LaTeX",
+  "example": "Probar con un ejemplo",
+  "clear": "Borrar",
+  "layout": "Modo de la fórmula",
+  "inline": "En línea",
+  "display": "En bloque",
+  "output": "Código MathML",
+  "outputPlaceholder": "Aquí aparecerá el código MathML",
+  "copy": "Copiar MathML",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "download": "Descargar .mml",
+  "preview": "Vista previa de la fórmula",
+  "previewPlaceholder": "Aquí aparecerá la fórmula",
+  "invalid": "Comprueba la sintaxis de LaTeX e introduce una sola fórmula."
+}

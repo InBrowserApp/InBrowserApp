@@ -1,0 +1,18 @@
+{
+  "input": "LaTeX-formel",
+  "inputPlaceholder": "Skriv eller klistra in en LaTeX-formel",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "layout": "Formelplacering",
+  "inline": "I löptext",
+  "display": "På egen rad",
+  "output": "MathML-kod",
+  "outputPlaceholder": "Här visas MathML-koden",
+  "copy": "Kopiera MathML",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera",
+  "download": "Ladda ned .mml",
+  "preview": "Förhandsgranskning av formeln",
+  "previewPlaceholder": "Här visas din formel",
+  "invalid": "Kontrollera syntaxen i LaTeX och ange en enda formel."
+}

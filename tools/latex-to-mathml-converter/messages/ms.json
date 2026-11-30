@@ -1,0 +1,18 @@
+{
+  "input": "Formula LaTeX",
+  "inputPlaceholder": "Taip atau tampal satu formula LaTeX",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "layout": "Susun atur formula",
+  "inline": "Sebaris",
+  "display": "Baris berasingan",
+  "output": "Kod penanda MathML",
+  "outputPlaceholder": "Kod penanda MathML dipaparkan di sini",
+  "copy": "Salin MathML",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "download": "Muat turun .mml",
+  "preview": "Pratonton formula",
+  "previewPlaceholder": "Formula dipaparkan di sini",
+  "invalid": "Semak sintaks LaTeX dan masukkan satu formula."
+}

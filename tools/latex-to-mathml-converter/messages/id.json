@@ -1,0 +1,18 @@
+{
+  "input": "Rumus LaTeX",
+  "inputPlaceholder": "Ketik atau tempel satu rumus LaTeX",
+  "example": "Coba contoh",
+  "clear": "Kosongkan",
+  "layout": "Tata letak rumus",
+  "inline": "Sebaris",
+  "display": "Baris terpisah",
+  "output": "Markup MathML",
+  "outputPlaceholder": "Markup MathML akan muncul di sini",
+  "copy": "Salin MathML",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Unduh .mml",
+  "preview": "Pratinjau rumus",
+  "previewPlaceholder": "Rumus akan muncul di sini",
+  "invalid": "Periksa sintaks LaTeX dan masukkan satu rumus."
+}

@@ -1,0 +1,18 @@
+{
+  "input": "LaTeX formülü",
+  "inputPlaceholder": "Bir LaTeX formülü yazın veya yapıştırın",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "layout": "Formül düzeni",
+  "inline": "Satır içi",
+  "display": "Ayrı satır",
+  "output": "MathML kodu",
+  "outputPlaceholder": "MathML kodu burada görünür",
+  "copy": "MathML’yi kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "download": ".mml indir",
+  "preview": "Formül önizlemesi",
+  "previewPlaceholder": "Formül burada görünür",
+  "invalid": "LaTeX sözdizimini kontrol edip tek bir formül girin."
+}

@@ -1,0 +1,18 @@
+{
+  "input": "LaTeX सूत्र",
+  "inputPlaceholder": "एक LaTeX सूत्र टाइप या पेस्ट करें",
+  "example": "उदाहरण आज़माएँ",
+  "clear": "मिटाएँ",
+  "layout": "सूत्र का लेआउट",
+  "inline": "पंक्ति के भीतर",
+  "display": "अलग पंक्ति में",
+  "output": "MathML मार्कअप",
+  "outputPlaceholder": "MathML मार्कअप यहाँ दिखेगा",
+  "copy": "MathML कॉपी करें",
+  "copied": "कॉपी हो गया",
+  "copyFailed": "कॉपी नहीं हो सका",
+  "download": ".mml डाउनलोड करें",
+  "preview": "सूत्र का पूर्वावलोकन",
+  "previewPlaceholder": "आपका सूत्र यहाँ दिखेगा",
+  "invalid": "LaTeX सिंटैक्स जाँचें और एक ही सूत्र दर्ज करें।"
+}

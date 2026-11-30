@@ -1,0 +1,18 @@
+{
+  "input": "LaTeX-formule",
+  "inputPlaceholder": "Typ of plak één LaTeX-formule",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "layout": "Plaatsing van de formule",
+  "inline": "In de tekst",
+  "display": "Op een eigen regel",
+  "output": "MathML-opmaakcode",
+  "outputPlaceholder": "Hier verschijnt de MathML-opmaakcode",
+  "copy": "MathML kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "download": ".mml downloaden",
+  "preview": "Formulevoorbeeld",
+  "previewPlaceholder": "Hier verschijnt je formule",
+  "invalid": "Controleer de LaTeX-syntaxis en voer één formule in."
+}

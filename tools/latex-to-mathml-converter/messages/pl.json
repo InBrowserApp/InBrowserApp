@@ -1,0 +1,18 @@
+{
+  "input": "Wzór LaTeX",
+  "inputPlaceholder": "Wpisz lub wklej jeden wzór LaTeX",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "layout": "Układ wzoru",
+  "inline": "W tekście",
+  "display": "W osobnym wierszu",
+  "output": "Kod MathML",
+  "outputPlaceholder": "Tutaj pojawi się kod MathML",
+  "copy": "Skopiuj MathML",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "download": "Pobierz .mml",
+  "preview": "Podgląd wzoru",
+  "previewPlaceholder": "Tutaj pojawi się wzór",
+  "invalid": "Sprawdź składnię LaTeX i wpisz jeden wzór."
+}

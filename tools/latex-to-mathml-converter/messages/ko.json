@@ -1,0 +1,18 @@
+{
+  "input": "LaTeX 수식",
+  "inputPlaceholder": "LaTeX 수식 한 개를 입력하거나 붙여넣으세요",
+  "example": "예제 사용하기",
+  "clear": "지우기",
+  "layout": "수식 표시 방식",
+  "inline": "인라인",
+  "display": "별도 줄",
+  "output": "MathML 마크업",
+  "outputPlaceholder": "MathML 마크업이 여기에 표시됩니다",
+  "copy": "MathML 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사할 수 없습니다",
+  "download": ".mml 파일 다운로드",
+  "preview": "수식 미리보기",
+  "previewPlaceholder": "입력한 수식이 여기에 표시됩니다",
+  "invalid": "LaTeX 문법을 확인하고 수식 한 개를 입력하세요."
+}

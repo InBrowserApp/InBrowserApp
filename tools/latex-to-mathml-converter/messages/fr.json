@@ -1,0 +1,18 @@
+{
+  "input": "Formule LaTeX",
+  "inputPlaceholder": "Saisissez ou collez une formule LaTeX",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "layout": "Mode d’affichage",
+  "inline": "En ligne",
+  "display": "En bloc",
+  "output": "Code MathML",
+  "outputPlaceholder": "Le code MathML s’affichera ici",
+  "copy": "Copier le MathML",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie",
+  "download": "Télécharger le .mml",
+  "preview": "Aperçu de la formule",
+  "previewPlaceholder": "Votre formule s’affichera ici",
+  "invalid": "Vérifiez la syntaxe LaTeX et saisissez une seule formule."
+}

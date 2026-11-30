@@ -1,0 +1,4 @@
+{
+  "name": "LaTeX → MathML Dönüştürücüsü",
+  "description": "LaTeX formüllerini MathML’ye dönüştürün. Kesirleri, kökleri veya matrisleri önizleyin, ardından kodu kopyalayın ya da tarayıcınızda .mml dosyasını indirin."
+}

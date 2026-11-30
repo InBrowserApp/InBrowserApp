@@ -1,0 +1,4 @@
+{
+  "name": "Konverter LaTeX til MathML",
+  "description": "Konverter en LaTeX-formel til MathML. Forhåndsvis brøker, røtter eller matriser og kopier koden eller last ned en .mml-fil i nettleseren."
+}

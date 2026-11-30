@@ -1,0 +1,18 @@
+{
+  "input": "สูตร LaTeX",
+  "inputPlaceholder": "พิมพ์หรือวางสูตร LaTeX หนึ่งสูตร",
+  "example": "ลองใช้ตัวอย่าง",
+  "clear": "ล้างข้อความ",
+  "layout": "การจัดวางสูตร",
+  "inline": "ในบรรทัด",
+  "display": "แยกบรรทัด",
+  "output": "มาร์กอัป MathML",
+  "outputPlaceholder": "มาร์กอัป MathML จะแสดงที่นี่",
+  "copy": "คัดลอก MathML",
+  "copied": "คัดลอกแล้ว",
+  "copyFailed": "คัดลอกไม่ได้",
+  "download": "ดาวน์โหลด .mml",
+  "preview": "ตัวอย่างสูตร",
+  "previewPlaceholder": "สูตรจะแสดงที่นี่",
+  "invalid": "ตรวจสอบไวยากรณ์ LaTeX แล้วป้อนสูตรหนึ่งสูตร"
+}

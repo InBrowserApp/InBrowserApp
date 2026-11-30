@@ -1293,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-previewer",
   },
   {
+    category: "text",
+    name: "Omvandla LaTeX till MathML",
+    slug: "latex-to-mathml-converter",
+  },
+  {
     category: "network",
     name: "Generator för äldre Motorola-systemnycklar",
     slug: "legacy-motorola-system-key-generator",
