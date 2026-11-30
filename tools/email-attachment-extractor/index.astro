@@ -14,6 +14,6 @@ const messages = resolveLocale<Messages>(import.meta.glob("./messages/*.json", {
 const Intro = resolveLocale<AstroComponentFactory>(import.meta.glob("./sections/intro/*.md", { eager: true, import: "default" }), lang)!
 ---
 <ToolPageShell title={meta.name} description={meta.description}>
-  <Client client:load messages={messages} />
-  <ToolArticle><Intro /></ToolArticle>
+  <Client client:load lang={lang} messages={messages} />
+  <ToolArticle className="rtl:[&_ul]:ml-0 rtl:[&_ul]:mr-6 [&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]"><Intro /></ToolArticle>
 </ToolPageShell>

@@ -1,4 +1,4 @@
 {
   "name": "E-posta Eki Çıkarıcı",
-  "description": "EML, EMLX ve MSG e-postalarından gömülü dosyaları tarayıcınızda çıkarın. E-postanızı yüklemeden ekleri tek tek veya seçtiğiniz dosyaları ZIP olarak indirin."
+  "description": "EML, EMLX ve MSG eklerini çıkarın veya Google Takeout’tan aldığınız Gmail MBOX arşivindeki ekleri topluca dışa aktarın. Dosyaları tarayıcıda tek tek ya da ZIP olarak indirin."
 }

@@ -1,4 +1,4 @@
 {
   "name": "Ekstraktor załączników e-mail",
-  "description": "Wyodrębnij osadzone pliki z e-maili EML, EMLX i MSG w przeglądarce. Pobierz pojedyncze załączniki lub wybrane pliki jako ZIP, bez przesyłania e-maila."
+  "description": "Wyodrębnij załączniki z e-maili EML, EMLX i MSG lub zbiorczo z archiwum MBOX z Gmaila (Google Takeout). Pobierz pliki pojedynczo lub jako ZIP w przeglądarce."
 }

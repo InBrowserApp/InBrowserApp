@@ -1,4 +1,4 @@
 {
   "name": "Email Attachment Extractor",
-  "description": "Extract embedded files from EML, EMLX and MSG emails in your browser. Download individual attachments or selected files as ZIP, without uploading your email."
+  "description": "Extract attachments from EML, EMLX and MSG emails or batch export files from a Gmail Takeout MBOX. Download individual files or a ZIP in your browser."
 }

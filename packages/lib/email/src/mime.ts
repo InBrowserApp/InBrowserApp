@@ -34,23 +34,6 @@ function validateEmailHeader(source: string) {
 function incompleteMime(bytes: Uint8Array) {
   const source = new TextDecoder("latin1").decode(bytes)
   validateEmailHeader(source)
-  if (/^x-apple-content-length:/im.test(source)) return true
-  // A forgiving MIME parser can recover a truncated multipart, but should not
-  // make a missing closing boundary look like a complete message.
-  const unfolded = source.replace(/\r?\n[\t ]+/g, " ")
-  const endings = new Set(
-    Array.from(source.matchAll(/^--[^\r\n]+/gm), (match) => match[0].trimEnd())
-  )
-  for (const match of unfolded.matchAll(
-    /^content-type:\s*multipart\/[^\r\n]+?\bboundary\s*=\s*(?:"([^"]+)"|([^;\s]+))/gim
-  )) {
-    const boundary = match[1] || match[2]!
-    if (!endings.has(`--${boundary}--`)) return true
-  }
-  return false
-}
-
-function incompleteEmlx(source: string) {
   const pending = [source]
   while (pending.length) {
     const part = pending.pop()!
@@ -88,9 +71,7 @@ function incompleteEmlx(source: string) {
 export function readCompleteEmlx(bytes: Uint8Array<ArrayBuffer>) {
   const message = emlxPayload(bytes)
   if (message.truncated) throw new Error("incomplete")
-  const source = new TextDecoder("latin1").decode(message.bytes)
-  validateEmailHeader(source)
-  if (incompleteEmlx(source)) throw new Error("incomplete")
+  if (incompleteMime(message.bytes)) throw new Error("incomplete")
   return message.bytes
 }
 

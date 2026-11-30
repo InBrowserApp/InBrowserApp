@@ -1,4 +1,4 @@
 {
   "name": "電子郵件附件擷取器",
-  "description": "在瀏覽器中從 EML、EMLX 與 MSG 郵件擷取內嵌檔案。逐一下載附件，或將所選檔案下載為 ZIP，無須上傳郵件。"
+  "description": "從 EML、EMLX 或 MSG 郵件擷取附件，也可從 Gmail（Google 匯出）的 MBOX 檔案批次匯出附件。在瀏覽器中下載個別檔案或 ZIP。"
 }

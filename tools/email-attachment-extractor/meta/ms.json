@@ -1,4 +1,4 @@
 {
   "name": "Pengekstrak Lampiran E-mel",
-  "description": "Ekstrak fail terbenam daripada e-mel EML, EMLX dan MSG dalam pelayar anda. Muat turun lampiran satu demi satu atau fail pilihan sebagai ZIP tanpa memuat naik e-mel anda."
+  "description": "Ekstrak lampiran EML, EMLX dan MSG atau eksport secara pukal daripada MBOX Gmail (Google Takeout). Muat turun fail satu demi satu atau sebagai ZIP dalam pelayar."
 }
