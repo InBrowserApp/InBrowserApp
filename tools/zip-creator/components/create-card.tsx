@@ -1,4 +1,4 @@
-import { useId } from "react"
+import { useId, useState } from "react"
 
 import {
   Alert,
@@ -6,6 +6,7 @@ import {
   AlertTitle,
 } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
+import { Checkbox } from "@workspace/ui/components/ui/checkbox"
 import {
   Card,
   CardContent,
@@ -30,7 +31,14 @@ import {
   SelectValue,
 } from "@workspace/ui/components/ui/select"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
-import { Download, FileArchive, TriangleAlert } from "@workspace/ui/icons"
+import {
+  Download,
+  Eye,
+  EyeOff,
+  FileArchive,
+  Lock,
+  TriangleAlert,
+} from "@workspace/ui/icons"
 
 import { formatBytes } from "../format"
 
@@ -47,6 +55,7 @@ export function CreateCard({
   lang: string
 }) {
   const id = useId()
+  const [showPassword, setShowPassword] = useState(false)
   const disabled = c.status !== null
   return (
     <Card>
@@ -109,6 +118,64 @@ export function CreateCard({
               <FieldDescription>{m.compressionHint}</FieldDescription>
             </Field>
           </FieldGroup>
+          <FieldGroup className="gap-3">
+            <Field orientation="horizontal" data-disabled={disabled}>
+              <Checkbox
+                id={"zip-protect-" + id}
+                checked={c.password !== null}
+                disabled={disabled}
+                onCheckedChange={(checked) => {
+                  setShowPassword(false)
+                  c.changePassword(checked === true ? "" : null)
+                }}
+              />
+              <FieldLabel htmlFor={"zip-protect-" + id}>
+                <Lock className="size-4" aria-hidden="true" />
+                {m.protectZip}
+              </FieldLabel>
+            </Field>
+            {c.password !== null && (
+              <Field data-disabled={disabled}>
+                <FieldLabel htmlFor={"zip-password-" + id}>
+                  {m.password}
+                </FieldLabel>
+                <div className="flex gap-2">
+                  <Input
+                    id={"zip-password-" + id}
+                    autoComplete="off"
+                    spellCheck={false}
+                    type={showPassword ? "text" : "password"}
+                    dir="ltr"
+                    value={c.password}
+                    disabled={disabled}
+                    aria-describedby={"zip-password-help-" + id}
+                    onChange={(event) =>
+                      c.changePassword(event.currentTarget.value)
+                    }
+                  />
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="icon"
+                    aria-label={showPassword ? m.hidePassword : m.showPassword}
+                    onClick={() => setShowPassword(!showPassword)}
+                  >
+                    {showPassword ? (
+                      <EyeOff aria-hidden="true" />
+                    ) : (
+                      <Eye aria-hidden="true" />
+                    )}
+                  </Button>
+                </div>
+                <FieldDescription id={"zip-password-help-" + id}>
+                  {m.passwordHint}
+                </FieldDescription>
+                {!c.index.files && (
+                  <FieldDescription>{m.passwordNeedsFile}</FieldDescription>
+                )}
+              </Field>
+            )}
+          </FieldGroup>
           {disabled ? (
             <div className="flex flex-col gap-2">
               <div
@@ -154,7 +221,12 @@ export function CreateCard({
             <Button
               type="submit"
               variant={c.result ? "outline" : "default"}
-              disabled={disabled || !c.items.length || !c.validName}
+              disabled={
+                disabled ||
+                !c.items.length ||
+                !c.validName ||
+                !c.validProtection
+              }
             >
               <FileArchive aria-hidden="true" data-icon="inline-start" />
               {m.create}
@@ -172,6 +244,12 @@ export function CreateCard({
             >
               <div className="min-w-0">
                 <p className="font-medium">{m.ready}</p>
+                {c.result.protected && (
+                  <p className="flex items-center gap-2 text-sm">
+                    <Lock className="size-4" aria-hidden="true" />
+                    {m.protectedZip}
+                  </p>
+                )}
                 <p className="truncate text-sm" title={c.result.filename}>
                   {c.result.filename}
                 </p>

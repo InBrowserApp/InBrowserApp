@@ -1,4 +1,4 @@
 {
   "name": "Kreator ZIP",
-  "description": "Pakuj pliki i foldery do archiwum ZIP lokalnie w przeglądarce. Przeciągaj foldery, zachowuj ich strukturę, wybieraj kompresję i pobieraj bez wysyłania plików na serwer."
+  "description": "Utwórz archiwum ZIP z lokalnych plików i folderów. Wybierz kompresję, opcjonalnie zabezpiecz archiwum hasłem za pomocą AES-256 i pobierz je bez wysyłania plików na serwer."
 }

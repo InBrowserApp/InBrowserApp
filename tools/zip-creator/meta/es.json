@@ -1,4 +1,4 @@
 {
   "name": "Creador de ZIP",
-  "description": "Empaqueta archivos y carpetas en un ZIP localmente en tu navegador. Arrastra y suelta carpetas, conserva su estructura, elige la compresión y descarga sin subir nada."
+  "description": "Crea un ZIP con archivos y carpetas de tu dispositivo. Elige la compresión y, si quieres, añade una contraseña con cifrado AES-256. Descarga el ZIP sin subir archivos."
 }

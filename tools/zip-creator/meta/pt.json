@@ -1,4 +1,4 @@
 {
   "name": "Criador de ZIP",
-  "description": "Empacote arquivos e pastas em um ZIP localmente no navegador. Arraste e solte pastas, mantenha sua estrutura, escolha a compactação e baixe sem enviar seus arquivos a um servidor."
+  "description": "Crie um ZIP com arquivos e pastas do seu dispositivo. Escolha a compactação, adicione proteção por senha com AES-256 se quiser e baixe o ZIP sem enviar arquivos."
 }

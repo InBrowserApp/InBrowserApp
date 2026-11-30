@@ -18,7 +18,12 @@ import type {
   ZipItem,
 } from "./types"
 
-type Result = Readonly<{ url: string; filename: string; bytes: number }>
+type Result = Readonly<{
+  url: string
+  filename: string
+  bytes: number
+  protected: boolean
+}>
 type Status = "reading" | "creating" | null
 
 export function useZipCreator(m: Messages) {
@@ -30,6 +35,7 @@ export function useZipCreator(m: Messages) {
   } | null>(null)
   const [filename, setFilename] = useState("archive")
   const [level, setLevel] = useState(6)
+  const [password, setPassword] = useState<string | null>(null)
   const [status, setStatus] = useState<Status>(null)
   const [progress, setProgress] = useState<Progress | null>(null)
   const [error, setError] = useState("")
@@ -39,6 +45,7 @@ export function useZipCreator(m: Messages) {
   const resultUrl = useRef<string | null>(null)
   const index = useMemo(() => indexItems(items), [items])
   const current = hasDirectory(items, directory) ? directory : ""
+  const validProtection = password === null || Boolean(password && index.files)
 
   function clearResult() {
     if (resultUrl.current) URL.revokeObjectURL(resultUrl.current)
@@ -98,18 +105,29 @@ export function useZipCreator(m: Messages) {
 
   async function create() {
     const name = zipFilename(filename)
-    if (!items.length || !name) return
+    if (!items.length || !name || !validProtection) return
     const controller = start("creating")
     if (!controller) return
     clearResult()
     try {
-      const blob = await createZip(items, level, controller.signal, (value) => {
-        if (active.current === controller) setProgress(value)
-      })
+      const blob = await createZip(
+        items,
+        level,
+        controller.signal,
+        (value) => {
+          if (active.current === controller) setProgress(value)
+        },
+        password ?? undefined
+      )
       controller.signal.throwIfAborted()
       const url = URL.createObjectURL(blob)
       resultUrl.current = url
-      setResult({ url, filename: name, bytes: blob.size })
+      setResult({
+        url,
+        filename: name,
+        bytes: blob.size,
+        protected: password !== null,
+      })
     } catch {
       if (!controller.signal.aborted) setError(m.createError)
     } finally {
@@ -174,12 +192,19 @@ export function useZipCreator(m: Messages) {
     setLevel(Number(value))
   }
 
+  function changePassword(value: string | null) {
+    clearResult()
+    setPassword(value)
+  }
+
   return {
     items,
     directory: current,
     index,
     filename,
     level,
+    password,
+    validProtection,
     status,
     progress,
     error,
@@ -196,6 +221,7 @@ export function useZipCreator(m: Messages) {
     navigate,
     changeFilename,
     changeLevel,
+    changePassword,
   }
 }
 

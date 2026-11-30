@@ -102,7 +102,8 @@ it("supports a modern folder picker with an entirely empty directory", async () 
     [{ path: "Empty", file: null }],
     6,
     expect.any(AbortSignal),
-    expect.any(Function)
+    expect.any(Function),
+    undefined
   )
 })
 
@@ -466,4 +467,26 @@ it("rejects dragging a folder onto itself, clears cancelled feedback and prevent
   expect(dropZone().className).toContain("border-primary")
   fireEvent.dragEnd(row)
   expect(dropZone().className).not.toContain("border-primary")
+})
+
+it("masks the password by default and clears the protected result when the setting changes", async () => {
+  mount()
+  add(source("notes.txt"))
+  await screen.findByText("notes.txt")
+  const checkbox = screen.getByRole("checkbox", { name: m.protectZip })
+  fireEvent.click(checkbox)
+  const password = screen.getByLabelText(m.password)
+  expect(password.getAttribute("type")).toBe("password")
+  expect(button(m.create)).toHaveProperty("disabled", true)
+  fireEvent.change(password, { target: { value: "sample password" } })
+  fireEvent.click(button(m.showPassword))
+  expect(password.getAttribute("type")).toBe("text")
+  fireEvent.click(button(m.hidePassword))
+  expect(password.getAttribute("type")).toBe("password")
+  fireEvent.click(button(m.create))
+  await screen.findByRole("link", { name: m.download })
+  expect(screen.getByText(m.protectedZip)).toBeTruthy()
+  fireEvent.click(checkbox)
+  expect(screen.queryByRole("link", { name: m.download })).toBeNull()
+  expect(screen.queryByLabelText(m.password)).toBeNull()
 })

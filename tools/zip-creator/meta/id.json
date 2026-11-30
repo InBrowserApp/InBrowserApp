@@ -1,4 +1,4 @@
 {
   "name": "Pembuat ZIP",
-  "description": "Kemas file dan folder menjadi ZIP secara lokal di browser. Seret dan lepas folder, pertahankan strukturnya, pilih kompresi, lalu unduh tanpa mengunggah."
+  "description": "Buat ZIP dari file dan folder di perangkat Anda. Pilih kompresi, tambahkan perlindungan kata sandi AES-256 jika diperlukan, lalu unduh ZIP tanpa mengunggah file."
 }

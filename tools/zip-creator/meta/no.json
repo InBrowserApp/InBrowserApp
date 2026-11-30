@@ -1,4 +1,4 @@
 {
   "name": "ZIP-oppretter",
-  "description": "Pakk filer og mapper i en ZIP-fil lokalt i nettleseren. Dra og slipp mapper, behold strukturen, velg komprimering og last ned uten å laste opp."
+  "description": "Lag en ZIP-fil av lokale filer og mapper. Velg komprimering, legg til passordbeskyttelse med AES-256 hvis du ønsker det, og last ned uten å laste opp noe."
 }
