@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "动态 WebP 转 APNG",
+    slug: "animated-webp-to-apng-converter",
+  },
+  {
+    category: "image",
     name: "动态 WebP 转 GIF 转换器",
     slug: "animated-webp-to-gif-converter",
   },
@@ -76,6 +81,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "APNG 制作器",
     slug: "apng-maker",
+  },
+  {
+    category: "image",
+    name: "APNG 转动态 WebP",
+    slug: "apng-to-animated-webp-converter",
   },
   {
     category: "image",

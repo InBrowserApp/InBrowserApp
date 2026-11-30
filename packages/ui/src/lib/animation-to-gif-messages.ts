@@ -11,11 +11,31 @@ const catalogs = (import.meta.glob as unknown as CatalogGlob)(
   { eager: true, import: "default" }
 )
 
-export function animationToGifMessages(language: string) {
-  const { createAnimation, creatingAnimation, preview, play, stop, download } =
-    animationMakerMessages(language, "GIF")
+export function animationConversionMessages(
+  language: string,
+  target: "apng" | "gif" | "webp" = "gif"
+) {
+  const names = { apng: "APNG", gif: "GIF", webp: "WebP" }
+  const {
+    createAnimation,
+    creatingAnimation,
+    preview,
+    play,
+    stop,
+    download,
+    encodeError,
+  } = animationMakerMessages(language, names[target])
+  const messages =
+    catalogs[`./animation-to-gif-messages/${language}.json`] ?? en
   return {
-    ...(catalogs[`./animation-to-gif-messages/${language}.json`] ?? en),
+    ...messages,
+    ...(target === "gif"
+      ? {}
+      : {
+          limit: encodeError,
+          failed: encodeError,
+          ready: preview,
+        }),
     createAnimation,
     creatingAnimation,
     preview,

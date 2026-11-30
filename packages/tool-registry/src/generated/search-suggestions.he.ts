@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ממיר WebP מונפש ל־APNG",
+    slug: "animated-webp-to-apng-converter",
+  },
+  {
+    category: "image",
     name: "ממיר WebP מונפש ל־GIF",
     slug: "animated-webp-to-gif-converter",
   },
@@ -76,6 +81,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "יוצר APNG",
     slug: "apng-maker",
+  },
+  {
+    category: "image",
+    name: "ממיר APNG ל־WebP מונפש",
+    slug: "apng-to-animated-webp-converter",
   },
   {
     category: "image",

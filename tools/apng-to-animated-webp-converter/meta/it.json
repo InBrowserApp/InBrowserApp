@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da APNG a WebP animato",
+  "description": "Converti un PNG animato (.png o .apng) in WebP animato nel browser. Guarda l’anteprima e scarica il file mantenendo la durata dei fotogrammi, le ripetizioni e la trasparenza."
+}

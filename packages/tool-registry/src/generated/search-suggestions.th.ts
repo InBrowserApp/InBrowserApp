@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ตัวแปลง WebP แบบเคลื่อนไหวเป็น APNG",
+    slug: "animated-webp-to-apng-converter",
+  },
+  {
+    category: "image",
     name: "ตัวแปลง WebP แบบเคลื่อนไหวเป็น GIF",
     slug: "animated-webp-to-gif-converter",
   },
@@ -76,6 +81,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "เครื่องมือสร้าง APNG",
     slug: "apng-maker",
+  },
+  {
+    category: "image",
+    name: "ตัวแปลง APNG เป็น WebP แบบเคลื่อนไหว",
+    slug: "apng-to-animated-webp-converter",
   },
   {
     category: "image",
