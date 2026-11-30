@@ -8,5 +8,6 @@
   "invalidWebp": "Kies een geldig geanimeerd WebP-bestand (.webp). Een stilstaande WebP bevat geen animatie.",
   "limit": "De afmetingen of het aantal afspeelbeurten overschrijden de limieten van {format}.",
   "failed": "Kan de GIF niet maken. Probeer een kleinere animatie of exporteer het bronbestand opnieuw.",
-  "ready": "Je GIF is klaar."
+  "ready": "Je GIF is klaar.",
+  "relatedTitle": "Gerelateerde animatieconversies"
 }

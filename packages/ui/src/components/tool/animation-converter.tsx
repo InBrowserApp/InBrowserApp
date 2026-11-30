@@ -12,6 +12,7 @@ import { Button } from "../ui/button"
 import { Spinner } from "../ui/spinner"
 import { Preview } from "./animation-maker/preview"
 import { cn } from "../../lib/utils"
+import { animationFormatNames } from "../../lib/animation-conversion-links"
 import type { animationConversionMessages } from "../../lib/animation-to-gif-messages"
 
 type Messages = ReturnType<typeof animationConversionMessages>
@@ -27,8 +28,6 @@ const inputs = {
     extensions: ".avif, .gif, .apng, .png, .webp",
   },
 }
-
-const formatNames = { avif: "AVIF", gif: "GIF", apng: "APNG", webp: "WebP" }
 
 type ConverterProps = { language: string } & (
   | { format: "apng" | "webp"; target: OutputFormat; messages: Messages }
@@ -166,7 +165,7 @@ export function AnimationConverter(props: ConverterProps) {
             <bdi>{file.name}</bdi>
             {props.format === "auto" && detected && (
               <span className="ms-2 text-xs text-muted-foreground">
-                {formatNames[detected]}
+                {animationFormatNames[detected]}
               </span>
             )}
           </p>
@@ -204,7 +203,7 @@ export function AnimationConverter(props: ConverterProps) {
                   .filter((choice) => choice !== format)
                   .map((choice) => (
                     <option key={choice} value={choice}>
-                      {formatNames[choice]}
+                      {animationFormatNames[choice]}
                     </option>
                   ))}
               </select>

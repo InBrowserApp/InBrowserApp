@@ -1,15 +1,13 @@
-## Chuyển đổi GIF sang APNG làm gì?
+## Cách chuyển GIF sang APNG
 
-Công cụ này biến tệp GIF động thành tệp APNG, tức là tệp PNG có thể chứa các khung hình động. Công việc được giữ cục bộ trong trình duyệt, nên các GIF gốc không cần tải lên máy chủ.
+Chọn hoặc kéo thả một hay nhiều tệp GIF. Điều chỉnh kích thước, tốc độ phát hoặc số lần lặp nếu cần, rồi chọn **Chuyển đổi sang APNG**. Xem trước từng ảnh động và tải tệp `.png` tương ứng xuống. Nếu chuyển nhiều tệp GIF, bạn có thể tải tất cả kết quả trong một tệp ZIP. Các tệp luôn ở trên thiết bị của bạn trong suốt quá trình chuyển đổi.
 
-## Trường hợp sử dụng phù hợp
+## Khi nào nên dùng PNG động?
 
-- Đưa ảnh động GIF ngắn vào quy trình làm việc dựa trên PNG.
-- Xuất hàng loạt tài nguyên GIF thành tệp APNG để kiểm thử.
-- Điều chỉnh tốc độ ảnh động, tỷ lệ hoặc cách lặp trước khi chia sẻ đầu ra.
+APNG là PNG động. Định dạng này lưu một chuỗi khung hình trong một tệp PNG và hỗ trợ khung hình đầy đủ màu sắc với độ trong suốt một phần. APNG phù hợp với nhãn dán động, đồ họa giao diện và các quy trình dùng PNG có hỗ trợ ảnh động. Khi chuyển GIF, chuyển động được giữ lại, nhưng màu sắc hay độ trong suốt không có trong ảnh nguồn sẽ không được khôi phục.
 
-## Điều cần lưu ý
+## Khả năng tương thích và dung lượng tệp
 
-- Đầu ra APNG dùng phần mở rộng `.png` dù vẫn là ảnh động.
-- GIF lớn hoặc có nhiều khung hình có thể mất thời gian và tạo tệp lớn hơn nguồn.
-- Một số ứng dụng và nền tảng cũ vẫn chỉ hiển thị khung hình đầu tiên của APNG.
+Tệp tải xuống có đuôi `.png` và có thể lớn hơn tệp GIF ban đầu. Một số ứng dụng chỉ hiển thị khung hình đầu tiên hoặc biến ảnh động thành ảnh tĩnh khi tải lên. Hãy kiểm tra ảnh trên nền tảng bạn định dùng trước khi chia sẻ.
+
+Dùng các liên kết cạnh kết quả để chuyển APNG sang GIF, WebP động hoặc AVIF động. Nếu còn giữ tệp GIF nguồn, bạn có thể dùng các công cụ chuyển đổi ở bên dưới để chuyển thẳng sang WebP hoặc AVIF. Trước khi chọn định dạng, hãy kiểm tra xem nền tảng bạn định dùng chấp nhận những định dạng ảnh động nào.

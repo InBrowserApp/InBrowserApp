@@ -1,15 +1,13 @@
-## Hva gjør konvertering fra GIF til APNG?
+## Slik konverterer du GIF til APNG
 
-Dette verktøyet gjør animerte GIF-filer om til APNG-filer, som er PNG-filer som kan inneholde animasjonsrammer. Arbeidet skjer lokalt i nettleseren, så de opprinnelige GIF-ene trenger ikke å lastes opp til en server.
+Velg én eller flere GIF-filer eller slipp dem i verktøyet. Juster størrelse, avspillingshastighet eller antall gjentakelser ved behov, og klikk på **Konverter til APNG**. Forhåndsvis hver animasjon og last ned den tilhørende `.png`-filen. Hvis du konverterer flere GIF-filer, kan du laste ned resultatene samlet i en ZIP-fil. Filene blir på enheten din under hele konverteringen.
 
-## Gode bruksområder
+## Når passer animert PNG?
 
-- Flytte korte GIF-animasjoner inn i en PNG-basert arbeidsflyt.
-- Eksportere en gruppe GIF-ressurser som APNG-filer for testing.
-- Justere animasjonshastighet, skalering eller løkkeatferd før du deler et resultat.
+APNG er en animert PNG. Formatet lagrer flere bilderuter i én PNG-fil og støtter bilderuter i full farge med delvis gjennomsiktighet. Bruk APNG til animerte klistremerker, grafikk i brukergrensesnitt eller filer til en PNG-basert arbeidsflyt med støtte for animasjon. Konverteringen bevarer bevegelsen i GIF-filen. Farger eller gjennomsiktighet som mangler i kildefilen, kan ikke gjenopprettes.
 
-## Ting å være oppmerksom på
+## Kompatibilitet og filstørrelse
 
-- APNG-resultater bruker filendelsen `.png` selv om de fortsatt er animerte.
-- Store GIF-er eller GIF-er med mange bilderammer kan ta tid og kan gi større filer enn kilden.
-- Noen eldre apper og plattformer viser fortsatt bare den første bilderammen i en APNG.
+Filen du laster ned, har endelsen `.png` og kan være større enn GIF-filen du startet med. Noen apper viser bare den første bilderuten eller gjør animasjonen om til et stillbilde ved opplasting. Prøv å spille den av på plattformen der du vil dele den.
+
+Lenkene ved resultatet lar deg konvertere APNG-filen til GIF, animert WebP eller animert AVIF. Hvis du fortsatt har GIF-filen, kan du bruke konverteringene under verktøyet til å prøve WebP eller AVIF direkte. Sjekk hvilke animasjonsformater plattformen støtter før du velger.

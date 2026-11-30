@@ -1,15 +1,13 @@
-## Was macht die Konvertierung von GIF zu APNG?
+## So wandelst du GIF in APNG um
 
-Dieses Tool wandelt animierte GIF-Dateien in APNG-Dateien um. Das sind PNG-Dateien, die Animationsbilder enthalten können. Die Verarbeitung bleibt lokal im Browser, sodass die ursprünglichen GIFs nicht auf einen Server hochgeladen werden müssen.
+Wähle ein oder mehrere GIFs aus oder ziehe sie in den Dateibereich. Passe bei Bedarf die Größe, die Wiedergabegeschwindigkeit oder die Anzahl der Durchläufe an und wähle **In APNG konvertieren**. Spiele die Vorschau jeder Animation ab und lade die jeweilige `.png`-Datei herunter. Wenn du mehrere GIFs umwandelst, kannst du die Ergebnisse gemeinsam als ZIP herunterladen. Deine Dateien bleiben während der gesamten Umwandlung auf deinem Gerät.
 
-## Gute Anwendungsfälle
+## Wann sich animiertes PNG eignet
 
-- Kurze GIF-Animationen in einen PNG-basierten Workflow übernehmen.
-- Eine Reihe von GIF-Assets als APNG-Dateien zum Testen exportieren.
-- Animationsgeschwindigkeit, Skalierung oder Schleifenverhalten vor dem Teilen einer Ausgabe anpassen.
+APNG speichert eine Folge von Einzelbildern in einer PNG-Datei und unterstützt Einzelbilder in voller Farbtiefe und teilweise transparente Pixel. Nutze es für animierte Sticker, Grafiken für Benutzeroberflächen oder Projekte, die animierte PNGs unterstützen. Bei der Umwandlung eines GIFs bleibt die Bewegung erhalten. Farben und Transparenzstufen, die im Original fehlen, lassen sich dabei nicht wiederherstellen.
 
-## Worauf du achten solltest
+## Kompatibilität und Dateigröße
 
-- APNG-Ausgaben verwenden die Erweiterung `.png`, auch wenn sie animiert bleiben.
-- Große GIFs oder GIFs mit vielen Einzelbildern können Zeit benötigen und größere Dateien als die Quelle erzeugen.
-- Einige ältere Apps und Plattformen zeigen bei einem APNG weiterhin nur das erste Einzelbild an.
+Die heruntergeladene Datei hat die Endung `.png` und kann größer als das ursprüngliche GIF sein. Manche Apps zeigen nur das erste Einzelbild an oder machen beim Hochladen ein Standbild aus der Animation. Teste die Wiedergabe auf der Zielplattform, bevor du die Datei teilst.
+
+Über die Links neben dem Ergebnis kannst du das APNG in GIF, animiertes WebP oder animiertes AVIF umwandeln. Wenn du das ursprüngliche GIF noch hast, findest du unterhalb des Tools weitere Animationskonverter für die direkte Umwandlung in WebP oder AVIF. Prüfe vor der Auswahl, welche Animationsformate die Zielplattform unterstützt.

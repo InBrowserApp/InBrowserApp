@@ -8,5 +8,6 @@
   "invalidWebp": "Pilih fail WebP beranimasi yang sah (.webp). WebP pegun tiada animasi untuk ditukar.",
   "limit": "Animasi ini melebihi had dimensi atau bilangan main balik {format}.",
   "failed": "GIF tidak dapat dicipta. Cuba gunakan animasi yang lebih kecil atau eksport semula fail sumber.",
-  "ready": "GIF anda sudah sedia."
+  "ready": "GIF anda sudah sedia.",
+  "relatedTitle": "Penukaran animasi berkaitan"
 }

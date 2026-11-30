@@ -18,6 +18,7 @@ import {
   EmptyTitle,
 } from "@workspace/ui/components/ui/empty"
 import { ArrowLeftRight, Download, Film, ImageIcon } from "@workspace/ui/icons"
+import { animationConversionLinks } from "@workspace/ui/lib/animation-conversion-links"
 
 import { APNG_ZIP_NAME } from "../core/apng-conversion"
 import { useObjectUrl } from "./object-url"
@@ -33,11 +34,6 @@ type ResultsCardProps = Readonly<{
   messages: GifToApngMessages
 }>
 
-const relatedConversions = [
-  { slug: "apng-to-gif-converter", label: "APNG → GIF", Icon: ArrowLeftRight },
-  { slug: "apng-to-animated-webp-converter", label: "APNG → WebP", Icon: Film },
-] as const
-
 function ResultsCard({
   batchResult,
   isConverting,
@@ -45,7 +41,6 @@ function ResultsCard({
   messages,
 }: ResultsCardProps) {
   const zipUrl = useObjectUrl(batchResult?.zipBlob ?? null)
-  const toolsPath = locale === "en" ? "/tools" : `/${locale}/tools`
   const results = batchResult?.results ?? []
   const totalOutputBytes = results.reduce(
     (total, result) => total + result.blob.size,
@@ -110,16 +105,21 @@ function ResultsCard({
           </Button>
         ) : null}
         <div className="flex flex-wrap gap-x-5 gap-y-1">
-          {relatedConversions.map(({ slug, label, Icon }) => (
-            <a
-              className="inline-flex min-h-11 items-center gap-2 rounded-sm underline underline-offset-4 hover:text-muted-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
-              href={`${toolsPath}/${slug}/`}
-              key={slug}
-            >
-              <Icon aria-hidden="true" className="size-4 shrink-0" />
-              <bdi dir="ltr">{label}</bdi>
-            </a>
-          ))}
+          {animationConversionLinks(locale, "apng").map(
+            ({ target, label, href }) => {
+              const Icon = target === "gif" ? ArrowLeftRight : Film
+              return (
+                <a
+                  className="inline-flex min-h-11 items-center gap-2 rounded-sm underline underline-offset-4 hover:text-muted-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+                  href={href}
+                  key={target}
+                >
+                  <Icon aria-hidden="true" className="size-4 shrink-0" />
+                  <bdi dir="ltr">{label}</bdi>
+                </a>
+              )
+            }
+          )}
         </div>
       </ToolPanelCardFooter>
     </ToolPanelCard>

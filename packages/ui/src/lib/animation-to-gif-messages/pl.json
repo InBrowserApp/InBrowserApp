@@ -8,5 +8,6 @@
   "invalidWebp": "Wybierz poprawny animowany plik WebP (.webp). Statyczny plik WebP nie zawiera animacji.",
   "limit": "Wymiary animacji lub liczba odtworzeń przekraczają ograniczenia formatu {format}.",
   "failed": "Nie udało się utworzyć GIF-u. Spróbuj użyć mniejszej animacji lub ponownie wyeksportuj plik źródłowy.",
-  "ready": "Twój GIF jest gotowy."
+  "ready": "Twój GIF jest gotowy.",
+  "relatedTitle": "Powiązane konwersje animacji"
 }

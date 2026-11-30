@@ -8,5 +8,6 @@
   "invalidWebp": "Choisissez un WebP animé valide (.webp). Un WebP fixe ne contient aucune animation à convertir.",
   "limit": "Cette animation dépasse les limites du format {format} en matière de dimensions ou de boucles.",
   "failed": "Impossible de créer le GIF. Essayez avec une animation plus petite ou exportez à nouveau le fichier source.",
-  "ready": "Votre GIF est prêt."
+  "ready": "Votre GIF est prêt.",
+  "relatedTitle": "Autres conversions d’animations"
 }

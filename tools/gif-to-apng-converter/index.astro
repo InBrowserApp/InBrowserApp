@@ -1,5 +1,6 @@
 ---
 import { resolveLocale } from "@workspace/tool-sdk"
+import AnimationConversionLinks from "@workspace/ui/astro/animation-conversion-links"
 import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
 import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
 import GifToApngClient from "./client"
@@ -36,10 +37,11 @@ const messages = { meta, ...localizedMessages }
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <GifToApngClient client:load language={lang} messages={messages} />
+  <AnimationConversionLinks language={lang} source="gif" exclude="apng" />
 
   {
     IntroSection ? (
-      <ToolArticle>
+      <ToolArticle className="[&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]">
         <IntroSection />
       </ToolArticle>
     ) : null

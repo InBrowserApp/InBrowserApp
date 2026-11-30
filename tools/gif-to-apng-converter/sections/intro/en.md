@@ -10,4 +10,4 @@ APNG is an animated PNG. It stores a sequence of frames in a single PNG file and
 
 The downloaded file has a `.png` extension and can be larger than the input GIF. Some apps show only the first frame or flatten the animation during upload, so preview it on the destination platform before sharing.
 
-If your destination requires GIF, use [APNG to GIF](/tools/apng-to-gif-converter/). If it supports animated WebP, try [GIF to Animated WebP](/tools/gif-to-animated-webp-converter/) with your original GIF and compare the file sizes.
+The links beside the result let you convert the APNG to GIF, animated WebP, or animated AVIF. If you still have the source GIF, use the related conversions below the tool to try WebP or AVIF directly. Check which animation formats your destination accepts before choosing.

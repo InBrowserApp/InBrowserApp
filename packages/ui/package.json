@@ -54,6 +54,7 @@
     "./icons": "./src/icons/index.ts",
     "./lib/*": "./src/lib/*.ts",
     "./components/*": "./src/components/*.tsx",
+    "./astro/animation-conversion-links": "./src/components/tool/animation-conversion-links.astro",
     "./astro/torrent-page": "./src/components/tool/torrent-page.astro",
     "./email-archive-messages": "./src/components/tool/email-archive/copy.ts",
     "./torrent-messages": "./src/components/tool/torrent-messages.ts",

@@ -21064,12 +21064,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ar: {
         name: "محول GIF إلى APNG",
         description:
-          "حوّل ملفات GIF المتحركة إلى رسوم APNG PNG متحركة مع تصدير دفعات محلي، والتحجيم، وسرعة التشغيل، وعناصر التحكم في التكرار.",
+          "حوّل GIF إلى PNG متحرك (APNG) في متصفحك. اضبط الحجم وسرعة التشغيل والتكرار، وعاين النتيجة، ثم نزّل ملفات PNG منفردة أو مجمّعة في ملف ZIP.",
       },
       de: {
         name: "GIF zu APNG Converter",
         description:
-          "Konvertiere animierte GIF-Dateien zu APNG PNG-Animationen mit lokalem Batchexport, Skalierung, Wiedergabegeschwindigkeit und Schleifensteuerung.",
+          "Wandle GIFs im Browser in animierte PNGs (APNG) um. Passe Größe, Wiedergabegeschwindigkeit und Wiederholungen an. Spiele die Vorschau ab und lade einzelne PNGs oder alle Dateien als ZIP herunter.",
       },
       en: {
         name: "GIF to APNG Converter",
@@ -21079,37 +21079,37 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       es: {
         name: "Convertidor de GIF a APNG",
         description:
-          "Convierte archivos GIF animados a animaciones APNG PNG con exportación local por lotes, escalado, velocidad de reproducción y controles de bucle.",
+          "Convierte GIF a PNG animado (APNG) en tu navegador. Ajusta el tamaño, la velocidad y los bucles, reproduce la vista previa y descarga los PNG por separado o en un ZIP.",
       },
       fr: {
         name: "Convertisseur GIF en APNG",
         description:
-          "Convertissez des fichiers GIF animés en animations APNG PNG avec export local par lot, mise à l'échelle, vitesse de lecture et contrôles de boucle.",
+          "Convertissez un GIF en PNG animé (APNG) dans votre navigateur. Réglez la taille, la vitesse et les boucles, puis lancez l’aperçu et téléchargez les PNG ou une archive ZIP.",
       },
       he: {
         name: "ממיר GIF ל-APNG",
         description:
-          "המר קובצי GIF מונפשים לאנימציות APNG PNG עם ייצוא אצווה מקומי, שינוי גודל, מהירות הפעלה ובקרות לולאה.",
+          "המרת קובצי GIF ל־PNG מונפש (APNG) בדפדפן. אפשר לשנות את הגודל, מהירות ההפעלה ומספר ההפעלות, לצפות בתצוגה מקדימה ולהוריד קובצי PNG בנפרד או יחד בקובץ ZIP.",
       },
       hi: {
         name: "GIF से APNG कन्वर्टर",
         description:
-          "लोकल बैच एक्सपोर्ट, स्केलिंग, प्लेबैक स्पीड और लूप नियंत्रणों के साथ animated GIF फाइलों को APNG PNG animations में बदलें।",
+          "ब्राउज़र में GIF को ऐनिमेटेड PNG (APNG) में बदलें। आकार, चलने की रफ़्तार और लूप की संख्या तय करें, प्रीव्यू देखें और PNG फ़ाइलें अलग-अलग या एक ZIP में डाउनलोड करें।",
       },
       id: {
         name: "Konverter GIF ke APNG",
         description:
-          "Konversi file GIF animasi ke animasi APNG PNG dengan ekspor batch lokal, penskalaan, kecepatan pemutaran, dan kontrol pengulangan.",
+          "Konversi GIF ke PNG animasi (APNG) di browser. Sesuaikan ukuran, kecepatan pemutaran, dan pengulangan. Putar pratinjau, lalu unduh file PNG satu per satu atau sekaligus dalam satu ZIP.",
       },
       it: {
         name: "Convertitore da GIF ad APNG",
         description:
-          "Converti file GIF animati in animazioni APNG PNG con esportazione batch locale, ridimensionamento, velocita di riproduzione e controlli di ripetizione.",
+          "Converti GIF in PNG animati (APNG) nel browser. Regola dimensioni, velocità e ripetizioni, riproduci l’anteprima e scarica i PNG separatamente o in un archivio ZIP.",
       },
       ja: {
         name: "GIFをAPNGに変換",
         description:
-          "アニメーションGIFをAPNGに変換。サイズ、再生速度、ループを調整し、ブラウザ内で一括書き出しできます。",
+          "アニメーション GIF をブラウザで APNG（アニメーション PNG）に変換。サイズ、再生速度、ループを調整し、プレビューして PNG ファイルまたは一括 ZIP をダウンロードできます。",
       },
       ko: {
         name: "GIF를 APNG로 변환",
@@ -21119,62 +21119,62 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ms: {
         name: "Penukar GIF kepada APNG",
         description:
-          "Tukar fail GIF animasi kepada animasi APNG PNG dengan eksport kelompok setempat, penskalaan, kelajuan main balik, dan kawalan gelung.",
+          "Tukar GIF kepada PNG beranimasi (APNG) dalam pelayar. Laraskan saiz, kelajuan main balik dan ulangan, mainkan pratonton, kemudian muat turun fail PNG satu demi satu atau dalam satu ZIP.",
       },
       nl: {
         name: "GIF naar APNG converter",
         description:
-          "Zet geanimeerde GIF-bestanden om naar APNG PNG-animaties met lokale batchexport, schalen, afspeelsnelheid en lusinstellingen.",
+          "Zet GIF om naar geanimeerde PNG (APNG) in je browser. Pas de afmetingen, de afspeelsnelheid en het aantal herhalingen aan, bekijk de animatie en download losse PNG-bestanden of één ZIP-bestand.",
       },
       no: {
         name: "GIF til APNG-konverterer",
         description:
-          "Konverter animerte GIF-filer til APNG PNG-animasjoner med lokal gruppeeksport, skalering, avspillingshastighet og løkkekontroller.",
+          "Konverter GIF til animert PNG (APNG) i nettleseren. Juster størrelse, avspillingshastighet og gjentakelser, forhåndsvis animasjonen og last ned PNG-filer enkeltvis eller i en ZIP-fil.",
       },
       pl: {
         name: "Konwerter GIF na APNG",
         description:
-          "Konwertuj animowane pliki GIF na animacje APNG PNG z lokalnym eksportem wsadowym, skalowaniem, kontrolą prędkości odtwarzania i pętli.",
+          "Konwertuj GIF na animowany PNG (APNG) w przeglądarce. Dostosuj rozmiar, prędkość odtwarzania i liczbę powtórzeń, obejrzyj podgląd i pobierz pliki PNG osobno lub w archiwum ZIP.",
       },
       pt: {
         name: "Conversor de GIF para APNG",
         description:
-          "Converta arquivos GIF animados em animações APNG PNG com exportação local em lote, escala, velocidade de reprodução e controles de loop.",
+          "Converta GIF em PNG animado (APNG) no navegador. Ajuste o tamanho, a velocidade e as repetições, reproduza a prévia e baixe os PNGs separados ou em um ZIP.",
       },
       ru: {
         name: "Конвертер GIF в APNG",
         description:
-          "Конвертируйте анимированные GIF-файлы в APNG-анимации PNG с локальным пакетным экспортом, масштабированием, настройкой скорости воспроизведения и параметрами повтора.",
+          "Конвертируйте GIF в анимированный PNG (APNG) в браузере. Настройте размер, скорость и повторы, просмотрите анимации и скачайте файлы PNG или один ZIP-архив.",
       },
       sv: {
         name: "GIF till APNG-konverterare",
         description:
-          "Konvertera animerade GIF-filer till APNG PNG-animationer med lokal batchexport, skalning, uppspelningshastighet och loopkontroller.",
+          "Konvertera GIF till animerad PNG (APNG) i webbläsaren. Justera storlek, uppspelningshastighet och upprepningar, förhandsvisa animationen och hämta PNG-filer enskilt eller som en ZIP-fil.",
       },
       th: {
         name: "ตัวแปลง GIF เป็น APNG",
         description:
-          "แปลงไฟล์ GIF แบบเคลื่อนไหวเป็นภาพเคลื่อนไหว APNG PNG พร้อมการส่งออกแบบชุดในเครื่อง การปรับขนาด ความเร็วในการเล่น และการควบคุมการวนซ้ำ",
+          "แปลง GIF เป็น PNG แบบเคลื่อนไหว (APNG) ในเบราว์เซอร์ ปรับขนาด ความเร็วในการเล่น และการวนซ้ำ ดูตัวอย่าง แล้วดาวน์โหลดไฟล์ PNG ทีละไฟล์หรือรวมเป็น ZIP",
       },
       tr: {
         name: "GIF'ten APNG'ye Dönüştürücü",
         description:
-          "Animasyonlu GIF dosyalarını yerel toplu dışa aktarma, ölçekleme, oynatma hızı ve döngü kontrolleriyle APNG PNG animasyonlarına dönüştürün.",
+          "GIF dosyalarını tarayıcınızda animasyonlu PNG'ye (APNG) dönüştürün. Boyutu, oynatma hızını ve döngüleri ayarlayın, animasyonu önizleyin ve PNG dosyalarını ayrı ayrı ya da tek bir ZIP olarak indirin.",
       },
       vi: {
         name: "Trình chuyển đổi GIF sang APNG",
         description:
-          "Chuyển đổi tệp GIF động thành ảnh động APNG PNG với xuất hàng loạt cục bộ, cùng các tùy chọn tỷ lệ, tốc độ phát và vòng lặp.",
+          "Chuyển GIF sang PNG động (APNG) ngay trong trình duyệt. Chỉnh kích thước, tốc độ phát và số lần lặp, rồi xem trước và tải từng tệp PNG hoặc một tệp ZIP chứa tất cả kết quả.",
       },
       "zh-CN": {
         name: "GIF 转 APNG 转换器",
         description:
-          "将动画 GIF 文件转换为 APNG PNG 动画，支持本地批量导出、缩放、播放速度和循环控制。",
+          "在浏览器中将 GIF 转换为动态 PNG（APNG）。调整尺寸、播放速度和循环次数，预览动画，下载 PNG 文件或批量 ZIP。",
       },
       "zh-TW": {
         name: "GIF 轉 APNG 轉換器",
         description:
-          "將動畫 GIF 檔轉換為 APNG PNG 動畫，支援本機批次匯出、縮放、播放速度與循環控制。",
+          "在瀏覽器中將 GIF 轉換為動態 PNG（APNG）。調整尺寸、播放速度與循環次數，預覽動畫，下載 PNG 檔案或批次 ZIP。",
       },
     },
   },

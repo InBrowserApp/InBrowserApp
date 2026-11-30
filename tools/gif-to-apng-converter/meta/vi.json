@@ -1,4 +1,4 @@
 {
   "name": "Trình chuyển đổi GIF sang APNG",
-  "description": "Chuyển đổi tệp GIF động thành ảnh động APNG PNG với xuất hàng loạt cục bộ, cùng các tùy chọn tỷ lệ, tốc độ phát và vòng lặp."
+  "description": "Chuyển GIF sang PNG động (APNG) ngay trong trình duyệt. Chỉnh kích thước, tốc độ phát và số lần lặp, rồi xem trước và tải từng tệp PNG hoặc một tệp ZIP chứa tất cả kết quả."
 }
