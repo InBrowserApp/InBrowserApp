@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Brusreducering för ljudfiler",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "Ljudinspelare",
     slug: "audio-recorder",
   },

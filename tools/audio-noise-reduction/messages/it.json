@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Scegli un file audio",
+  "changeFile": "Cambia file",
+  "dropHint": "Oppure trascina qui un file audio",
+  "privacy": "L’audio resta sul tuo dispositivo.",
+  "strength": "Intensità della riduzione",
+  "light": "Leggera",
+  "medium": "Media",
+  "strong": "Intensa",
+  "reduce": "Riduci il rumore",
+  "cancel": "Annulla",
+  "processing": "Riduzione del rumore di fondo…",
+  "ready": "L’audio filtrato è pronto.",
+  "error": "Impossibile elaborare l’audio. Prova con un WAV o un altro file audio.",
+  "listen": "Confronta l’audio",
+  "original": "Originale",
+  "cleaned": "Audio filtrato",
+  "download": "Scarica il WAV filtrato"
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih fail audio",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau letakkan fail audio di sini",
+  "privacy": "Audio anda kekal pada peranti anda.",
+  "strength": "Tahap pengurangan",
+  "light": "Ringan",
+  "medium": "Sederhana",
+  "strong": "Kuat",
+  "reduce": "Kurangkan hingar",
+  "cancel": "Batal",
+  "processing": "Mengurangkan hingar latar…",
+  "ready": "Audio yang dibersihkan sudah sedia.",
+  "error": "Audio ini tidak dapat diproses. Cuba WAV atau fail audio lain.",
+  "listen": "Bandingkan audio",
+  "original": "Asal",
+  "cleaned": "Hingar dikurangkan",
+  "download": "Muat turun WAV yang dibersihkan"
+}

@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ses Kaydında Gürültü Azaltma",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "Ses Kaydedici",
     slug: "audio-recorder",
   },

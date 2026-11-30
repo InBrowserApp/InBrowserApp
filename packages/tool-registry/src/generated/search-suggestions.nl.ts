@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ruisonderdrukking voor audio",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "Audiorecorder",
     slug: "audio-recorder",
   },

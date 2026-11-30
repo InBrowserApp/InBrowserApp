@@ -42,6 +42,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "asciidoc-viewer": () => import("@tool/asciidoc-viewer/page"),
   "audio-loudness-normalizer": () =>
     import("@tool/audio-loudness-normalizer/page"),
+  "audio-noise-reduction": () => import("@tool/audio-noise-reduction/page"),
   "audio-recorder": () => import("@tool/audio-recorder/page"),
   "audio-silence-remover": () => import("@tool/audio-silence-remover/page"),
   "audio-spectrum-analyzer": () => import("@tool/audio-spectrum-analyzer/page"),

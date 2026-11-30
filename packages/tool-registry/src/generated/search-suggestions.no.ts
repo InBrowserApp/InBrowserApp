@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Støyreduksjon for lydfiler",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "Lydopptaker",
     slug: "audio-recorder",
   },

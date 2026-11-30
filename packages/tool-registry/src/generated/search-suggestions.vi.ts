@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Giảm nhiễu âm thanh",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "Trình ghi âm",
     slug: "audio-recorder",
   },

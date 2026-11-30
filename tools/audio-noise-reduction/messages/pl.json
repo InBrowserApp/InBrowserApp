@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Wybierz plik audio",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj plik audio",
+  "privacy": "Nagranie pozostaje na Twoim urządzeniu.",
+  "strength": "Intensywność redukcji szumu",
+  "light": "Łagodna",
+  "medium": "Średnia",
+  "strong": "Silna",
+  "reduce": "Zredukuj szum",
+  "cancel": "Anuluj",
+  "processing": "Redukowanie szumu tła…",
+  "ready": "Odszumione nagranie jest gotowe.",
+  "error": "Nie udało się przetworzyć nagrania. Spróbuj użyć pliku WAV lub innego pliku audio.",
+  "listen": "Porównaj nagrania",
+  "original": "Oryginał",
+  "cleaned": "Po redukcji",
+  "download": "Pobierz odszumiony WAV"
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih file audio",
+  "changeFile": "Ganti file",
+  "dropHint": "Atau letakkan file audio di sini",
+  "privacy": "Audio Anda tetap berada di perangkat Anda.",
+  "strength": "Tingkat pengurangan",
+  "light": "Ringan",
+  "medium": "Sedang",
+  "strong": "Kuat",
+  "reduce": "Kurangi kebisingan",
+  "cancel": "Batal",
+  "processing": "Mengurangi kebisingan latar…",
+  "ready": "Audio yang dibersihkan siap.",
+  "error": "Audio ini tidak dapat diproses. Coba WAV atau file audio lain.",
+  "listen": "Bandingkan audio",
+  "original": "Asli",
+  "cleaned": "Kebisingan dikurangi",
+  "download": "Unduh WAV yang dibersihkan"
+}

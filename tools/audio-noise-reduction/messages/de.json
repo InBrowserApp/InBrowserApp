@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Audiodatei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder ziehe eine Audiodatei hierher",
+  "privacy": "Deine Audiodatei bleibt auf deinem Gerät.",
+  "strength": "Stärke der Rauschminderung",
+  "light": "Leicht",
+  "medium": "Mittel",
+  "strong": "Stark",
+  "reduce": "Rauschen reduzieren",
+  "cancel": "Abbrechen",
+  "processing": "Hintergrundrauschen wird reduziert …",
+  "ready": "Die bearbeitete Aufnahme ist bereit.",
+  "error": "Die Aufnahme konnte nicht verarbeitet werden. Versuche es mit einer WAV-Datei oder einer anderen Audiodatei.",
+  "listen": "Aufnahmen vergleichen",
+  "original": "Original",
+  "cleaned": "Mit Rauschminderung",
+  "download": "Bearbeitete WAV herunterladen"
+}

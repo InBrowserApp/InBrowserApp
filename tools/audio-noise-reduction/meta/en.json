@@ -1,0 +1,4 @@
+{
+  "name": "Audio Noise Reduction",
+  "description": "Reduce steady background hiss and fan noise in audio. Compare the original and cleaned recording at the same playback position, then download a WAV."
+}

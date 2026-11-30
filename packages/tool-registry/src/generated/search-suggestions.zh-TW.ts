@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音訊降噪",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "音訊錄音機",
     slug: "audio-recorder",
   },

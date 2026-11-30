@@ -1,0 +1,4 @@
+{
+  "name": "Redução de ruído em áudio",
+  "description": "Atenue o ruído constante de fundo, como o chiado ou o som de ventoinhas. Compare o original e o áudio tratado no mesmo ponto e transfira o WAV."
+}

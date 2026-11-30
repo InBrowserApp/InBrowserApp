@@ -1,0 +1,19 @@
+{
+  "chooseFile": "오디오 파일 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 오디오 파일을 놓으세요",
+  "privacy": "오디오는 기기 내에서 처리됩니다.",
+  "strength": "노이즈 감소 강도",
+  "light": "약하게",
+  "medium": "보통",
+  "strong": "강하게",
+  "reduce": "노이즈 줄이기",
+  "cancel": "취소",
+  "processing": "배경 노이즈를 줄이는 중…",
+  "ready": "처리한 오디오가 준비되었습니다.",
+  "error": "이 오디오를 처리할 수 없습니다. WAV 또는 다른 오디오 파일을 사용해 보세요.",
+  "listen": "오디오 비교",
+  "original": "원본",
+  "cleaned": "노이즈 감소 후",
+  "download": "처리한 WAV 다운로드"
+}

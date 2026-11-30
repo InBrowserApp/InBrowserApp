@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Riduci il rumore di fondo",
+    slug: "audio-noise-reduction",
+  },
+  {
+    category: "audio",
     name: "Registratore audio",
     slug: "audio-recorder",
   },

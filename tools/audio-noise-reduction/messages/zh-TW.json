@@ -1,0 +1,19 @@
+{
+  "chooseFile": "選擇音訊檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將音訊檔案拖放到這裡",
+  "privacy": "音訊不會離開你的裝置。",
+  "strength": "降噪強度",
+  "light": "輕度",
+  "medium": "中度",
+  "strong": "強度",
+  "reduce": "降低噪音",
+  "cancel": "取消",
+  "processing": "正在降低背景噪音…",
+  "ready": "降噪後的音訊已就緒。",
+  "error": "無法處理此音訊。請嘗試 WAV 或其他音訊檔案。",
+  "listen": "比較音訊",
+  "original": "原始音訊",
+  "cleaned": "降噪後",
+  "download": "下載降噪後的 WAV"
+}
