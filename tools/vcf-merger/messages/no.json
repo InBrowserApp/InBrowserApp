@@ -1,0 +1,18 @@
+{
+  "choose": "Velg VCF-filer",
+  "drop": "eller slipp kontaktfiler her",
+  "example": "Prøv eksempelfiler",
+  "add": "Legg til filer",
+  "files": "Kontaktfiler",
+  "fileCards": "Kontaktkort i filen",
+  "reading": "Leser…",
+  "unreadable": "Kunne ikke lese denne VCF-filen. Eksporter kontaktene på nytt eller fjern filen fra listen.",
+  "remove": "Fjern {name}",
+  "deduplicate": "Fjern identiske kontaktkort",
+  "deduplicateHelp": "Kontaktkort med ulike opplysninger beholdes i resultatet.",
+  "outputCards": "Kontaktkort til nedlasting",
+  "duplicates": "Duplikater fjernet",
+  "excluded": "Utelatte filer",
+  "download": "Last ned sammenslått VCF",
+  "privacy": "Kontaktfilene blir på denne enheten."
+}

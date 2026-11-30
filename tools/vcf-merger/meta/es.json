@@ -1,0 +1,4 @@
+{
+  "name": "Combinador de archivos VCF",
+  "description": "Combina contactos vCard en un solo VCF y elimina tarjetas idénticas. Conserva fotos, teléfonos y campos personalizados. Los contactos quedan en tu dispositivo."
+}

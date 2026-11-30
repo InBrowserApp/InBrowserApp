@@ -1,0 +1,18 @@
+{
+  "choose": "VCF dosyalarını seç",
+  "drop": "veya kişi dosyalarını buraya bırakın",
+  "example": "Örnek dosyaları dene",
+  "add": "Dosya ekle",
+  "files": "Kişi dosyaları",
+  "fileCards": "Dosyadaki kart sayısı",
+  "reading": "Okunuyor…",
+  "unreadable": "Bu VCF dosyası okunamadı. Kişileri yeniden dışa aktarın veya dosyayı kaldırın.",
+  "remove": "{name} dosyasını kaldır",
+  "deduplicate": "Tamamen aynı kartları kaldır",
+  "deduplicateHelp": "Bilgileri farklı olan kartlar, dışa aktarılan dosyada kalır.",
+  "outputCards": "İndirilecek kart sayısı",
+  "duplicates": "Kaldırılan kopyalar",
+  "excluded": "Hariç tutulan dosyalar",
+  "download": "Birleştirilmiş VCF dosyasını indir",
+  "privacy": "Kişi dosyalarınız bu cihazda kalır."
+}

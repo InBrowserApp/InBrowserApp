@@ -2393,6 +2393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcard-generator",
   },
   {
+    category: "document",
+    name: "Slå sammen VCF-filer",
+    slug: "vcf-merger",
+  },
+  {
     category: "video",
     name: "Hent ut lyd fra video",
     slug: "video-audio-extractor",

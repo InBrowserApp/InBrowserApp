@@ -1,0 +1,18 @@
+{
+  "choose": "Pilih fail VCF",
+  "drop": "atau seret dan lepaskan fail kenalan di sini",
+  "example": "Cuba fail contoh",
+  "add": "Tambah fail",
+  "files": "Fail kenalan",
+  "fileCards": "Kad dalam fail",
+  "reading": "Membaca fail…",
+  "unreadable": "Fail VCF ini tidak dapat dibaca. Eksport semula kenalan atau keluarkan fail daripada senarai.",
+  "remove": "Buang {name}",
+  "deduplicate": "Buang kad yang sama",
+  "deduplicateHelp": "Kad dengan butiran berbeza kekal dalam fail hasil eksport.",
+  "outputCards": "Kad untuk dimuat turun",
+  "duplicates": "Pendua dibuang",
+  "excluded": "Fail dikecualikan",
+  "download": "Muat turun VCF gabungan",
+  "privacy": "Fail kenalan kekal pada peranti ini."
+}

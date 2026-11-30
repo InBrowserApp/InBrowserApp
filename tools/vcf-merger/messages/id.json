@@ -1,0 +1,18 @@
+{
+  "choose": "Pilih file VCF",
+  "drop": "atau seret file kontak ke sini",
+  "example": "Coba file contoh",
+  "add": "Tambahkan file",
+  "files": "File kontak",
+  "fileCards": "Kartu dalam file",
+  "reading": "Membaca file…",
+  "unreadable": "File VCF ini tidak dapat dibaca. Ekspor ulang kontak atau hapus file dari daftar.",
+  "remove": "Keluarkan {name} dari daftar",
+  "deduplicate": "Hapus kartu yang identik",
+  "deduplicateHelp": "Kartu dengan detail berbeda tetap disertakan dalam hasil ekspor.",
+  "outputCards": "Kartu yang akan diunduh",
+  "duplicates": "Duplikat yang dihapus",
+  "excluded": "File yang tidak disertakan",
+  "download": "Unduh VCF gabungan",
+  "privacy": "File kontak Anda tetap di perangkat ini."
+}

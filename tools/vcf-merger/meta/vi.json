@@ -1,0 +1,4 @@
+{
+  "name": "Gộp tệp VCF",
+  "description": "Gộp các tệp danh bạ vCard thành một tệp VCF và loại bỏ thẻ trùng lặp. Giữ nguyên ảnh, số điện thoại và trường tùy chỉnh. Danh bạ vẫn ở trên thiết bị của bạn."
+}

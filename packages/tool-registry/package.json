@@ -485,6 +485,7 @@
     "@tool/uuid-validator": "workspace:*",
     "@tool/vcard-csv-converter": "workspace:*",
     "@tool/vcard-generator": "workspace:*",
+    "@tool/vcf-merger": "workspace:*",
     "@tool/video-audio-extractor": "workspace:*",
     "@tool/video-frame-extractor": "workspace:*",
     "@tool/video-subtitle-generator": "workspace:*",

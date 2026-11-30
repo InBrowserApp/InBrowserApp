@@ -1,0 +1,18 @@
+{
+  "choose": "选择 VCF 文件",
+  "drop": "或将联系人文件拖放到此处",
+  "example": "试用示例文件",
+  "add": "添加文件",
+  "files": "联系人文件",
+  "fileCards": "文件中的名片数",
+  "reading": "正在读取…",
+  "unreadable": "无法读取此 VCF 文件。请重新导出联系人或移除此文件。",
+  "remove": "移除 {name}",
+  "deduplicate": "移除完全相同的名片",
+  "deduplicateHelp": "信息不同的名片会分别保留在导出文件中。",
+  "outputCards": "待下载的名片数",
+  "duplicates": "已移除的重复名片",
+  "excluded": "已排除的文件",
+  "download": "下载合并后的 VCF",
+  "privacy": "您的联系人文件始终留在此设备上。"
+}

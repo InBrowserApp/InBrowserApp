@@ -1,0 +1,18 @@
+{
+  "choose": "Chọn tệp VCF",
+  "drop": "hoặc thả tệp danh bạ vào đây",
+  "example": "Thử tệp mẫu",
+  "add": "Thêm tệp",
+  "files": "Tệp danh bạ",
+  "fileCards": "Số thẻ trong tệp",
+  "reading": "Đang đọc…",
+  "unreadable": "Không đọc được tệp VCF này. Hãy xuất lại danh bạ hoặc bỏ tệp khỏi danh sách.",
+  "remove": "Bỏ tệp {name}",
+  "deduplicate": "Loại bỏ thẻ giống hệt nhau",
+  "deduplicateHelp": "Các thẻ có thông tin khác nhau vẫn được xuất.",
+  "outputCards": "Số thẻ trong tệp kết quả",
+  "duplicates": "Bản trùng đã loại bỏ",
+  "excluded": "Tệp không được gộp",
+  "download": "Tải tệp VCF đã gộp",
+  "privacy": "Các tệp danh bạ vẫn ở trên thiết bị này."
+}

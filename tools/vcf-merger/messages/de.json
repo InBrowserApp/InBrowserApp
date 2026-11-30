@@ -1,0 +1,18 @@
+{
+  "choose": "VCF-Dateien auswählen",
+  "drop": "oder Kontaktdateien hier ablegen",
+  "example": "Beispieldateien ausprobieren",
+  "add": "Dateien hinzufügen",
+  "files": "Kontaktdateien",
+  "fileCards": "Kontaktkarten in der Datei",
+  "reading": "Datei wird gelesen …",
+  "unreadable": "Die VCF-Datei konnte nicht gelesen werden. Exportieren Sie die Kontakte erneut oder entfernen Sie die Datei.",
+  "remove": "{name} entfernen",
+  "deduplicate": "Identische Kontaktkarten entfernen",
+  "deduplicateHelp": "Karten mit unterschiedlichen Angaben bleiben im Export erhalten.",
+  "outputCards": "Kontaktkarten zum Herunterladen",
+  "duplicates": "Entfernte Duplikate",
+  "excluded": "Ausgeschlossene Dateien",
+  "download": "Zusammengeführte VCF-Datei herunterladen",
+  "privacy": "Ihre Kontaktdateien bleiben auf diesem Gerät."
+}

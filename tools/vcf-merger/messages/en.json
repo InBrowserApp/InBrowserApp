@@ -1,0 +1,18 @@
+{
+  "choose": "Choose VCF files",
+  "drop": "or drop contact files here",
+  "example": "Try example files",
+  "add": "Add files",
+  "files": "Contact files",
+  "fileCards": "Cards in file",
+  "reading": "Reading…",
+  "unreadable": "Could not read this VCF. Export the contacts again or remove the file.",
+  "remove": "Remove {name}",
+  "deduplicate": "Remove identical cards",
+  "deduplicateHelp": "Cards with different details stay in the export.",
+  "outputCards": "Cards to download",
+  "duplicates": "Duplicates removed",
+  "excluded": "Files excluded",
+  "download": "Download merged VCF",
+  "privacy": "Your contact files stay on this device."
+}

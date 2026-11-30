@@ -1,0 +1,18 @@
+{
+  "choose": "Wybierz pliki VCF",
+  "drop": "lub upuść tutaj pliki z kontaktami",
+  "example": "Wypróbuj przykładowe pliki",
+  "add": "Dodaj pliki",
+  "files": "Pliki z kontaktami",
+  "fileCards": "Wizytówki w pliku",
+  "reading": "Wczytywanie…",
+  "unreadable": "Nie udało się odczytać pliku VCF. Wyeksportuj kontakty ponownie lub usuń plik z listy.",
+  "remove": "Usuń {name}",
+  "deduplicate": "Usuń identyczne wizytówki",
+  "deduplicateHelp": "Wizytówki z różnymi danymi pozostaną w pliku wynikowym.",
+  "outputCards": "Wizytówki do pobrania",
+  "duplicates": "Usunięte duplikaty",
+  "excluded": "Pominięte pliki",
+  "download": "Pobierz scalony plik VCF",
+  "privacy": "Pliki z kontaktami pozostają na tym urządzeniu."
+}
