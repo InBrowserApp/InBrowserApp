@@ -34042,6 +34042,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rar-7z-to-zip-converter",
+    language: "ar",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "de",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "en",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "es",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "fr",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "he",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "hi",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "id",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "it",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "ja",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "ko",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "ms",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "nl",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "no",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "pl",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "pt",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "ru",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "sv",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "th",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "tr",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "vi",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "rar-7z-to-zip-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "refresh-rate-test",
     language: "ar",
   },

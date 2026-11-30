@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih berkas RAR atau 7z",
+  "changeFile": "Pilih arsip lain",
+  "dropHint": "atau seret ke sini",
+  "privacy": "Arsip tetap di perangkat Anda selama konversi.",
+  "convert": "Konversi ke ZIP",
+  "converting": "Membuat ZIP…",
+  "cancel": "Batalkan",
+  "ready": "ZIP siap",
+  "files": "Berkas",
+  "download": "Unduh ZIP",
+  "unsupported": "Pilih arsip RAR atau 7z.",
+  "unreadable": "Arsip tidak dapat dibaca sepenuhnya. Coba salinan yang tidak dienkripsi dan tersimpan dalam satu berkas.",
+  "unsafePath": "Arsip berisi jalur berkas yang tidak dapat disimpan dengan aman dalam ZIP.",
+  "failed": "ZIP tidak dapat dibuat. Coba lagi.",
+  "skipped": "Tautan simbolis dan entri khusus lainnya tidak disertakan."
+}

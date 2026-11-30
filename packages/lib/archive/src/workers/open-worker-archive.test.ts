@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest"
 
 import { openArchive } from "../core/archive"
+import { openWorkerArchive } from "./open-worker-archive"
 import type { ArchiveEntry } from "../core/types"
 import type { ArchiveRequest, ArchiveResponse } from "./protocol"
 
@@ -137,4 +138,35 @@ describe("worker archive handle", () => {
     await expect(result).rejects.toMatchObject({ code: "archive-read-failed" })
     expect(worker.terminate).toHaveBeenCalledTimes(1)
   })
+})
+
+test("can list entries in physical archive order for sequential extraction", async () => {
+  const result = openWorkerArchive(
+    new File([], "ordered.7z"),
+    "7z",
+    undefined,
+    {
+      entryOrder: "archive",
+    }
+  )
+  const worker = ArchiveWorker.instance
+  worker.reply({
+    id: 0,
+    type: "opened",
+    listing: {
+      entries: [
+        makeEntry("z.txt"),
+        makeEntry("a.txt"),
+        makeEntry("folder/", "directory"),
+      ],
+      tarWrapped: false,
+    },
+  })
+  const archive = await result
+  expect(archive.entries.map(({ path }) => path)).toEqual([
+    "z.txt",
+    "a.txt",
+    "folder/",
+  ])
+  await archive.dispose()
 })

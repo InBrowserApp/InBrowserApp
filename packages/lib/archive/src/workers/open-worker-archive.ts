@@ -16,7 +16,12 @@ async function openWorkerArchive(
   {
     preservePaths,
     sequentialReads,
-  }: { preservePaths?: boolean; sequentialReads?: boolean } = {}
+    entryOrder,
+  }: {
+    preservePaths?: boolean
+    sequentialReads?: boolean
+    entryOrder?: "archive"
+  } = {}
 ): Promise<ArchiveHandle> {
   signal?.throwIfAborted()
   const worker = new Worker(new URL("./archive.worker.ts", import.meta.url), {
@@ -100,7 +105,7 @@ async function openWorkerArchive(
     })
     return {
       format,
-      entries: sortEntries(entries),
+      entries: entryOrder === "archive" ? entries : sortEntries(entries),
       tarWrapped: result.listing.tarWrapped,
       async readEntry(path) {
         const normalized = preservePaths ? path : normalizeArchivePath(path)

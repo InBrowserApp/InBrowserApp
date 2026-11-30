@@ -1853,6 +1853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "random-vin-generator",
   },
   {
+    category: "developer",
+    name: "Penukar RAR dan 7z kepada ZIP",
+    slug: "rar-7z-to-zip-converter",
+  },
+  {
     category: "misc",
     name: "Ujian Kadar Segar Semula Skrin",
     slug: "refresh-rate-test",

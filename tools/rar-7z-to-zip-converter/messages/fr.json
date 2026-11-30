@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Choisir un fichier RAR ou 7z",
+  "changeFile": "Choisir une autre archive",
+  "dropHint": "ou déposez-le ici",
+  "privacy": "L’archive reste sur votre appareil pendant la conversion.",
+  "convert": "Convertir en ZIP",
+  "converting": "Création du ZIP…",
+  "cancel": "Annuler",
+  "ready": "ZIP prêt",
+  "files": "Fichiers",
+  "download": "Télécharger le ZIP",
+  "unsupported": "Choisissez une archive RAR ou 7z.",
+  "unreadable": "Impossible de lire toute l’archive. Essayez avec une copie non chiffrée en un seul volume.",
+  "unsafePath": "L’archive contient un chemin qui ne peut pas être conservé en toute sécurité dans un ZIP.",
+  "failed": "Impossible de créer le ZIP. Réessayez.",
+  "skipped": "Les liens symboliques et les autres entrées spéciales ont été omis."
+}

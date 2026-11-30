@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih fail RAR atau 7z",
+  "changeFile": "Pilih arkib lain",
+  "dropHint": "atau seret ke sini",
+  "privacy": "Arkib kekal pada peranti anda semasa penukaran.",
+  "convert": "Tukar kepada ZIP",
+  "converting": "Sedang mencipta ZIP…",
+  "cancel": "Batal",
+  "ready": "ZIP sedia",
+  "files": "Fail",
+  "download": "Muat turun ZIP",
+  "unsupported": "Pilih arkib RAR atau 7z.",
+  "unreadable": "Arkib tidak dapat dibaca sepenuhnya. Cuba salinan yang tidak disulitkan dan disimpan dalam satu fail.",
+  "unsafePath": "Arkib mengandungi laluan fail yang tidak boleh disimpan dengan selamat dalam ZIP.",
+  "failed": "ZIP tidak dapat dicipta. Cuba lagi.",
+  "skipped": "Pautan simbolik dan entri khas lain tidak disertakan."
+}
