@@ -141,7 +141,8 @@ export async function exampleFile(format: ModelFormat) {
 export async function loadModel(
   files: File[],
   format: ModelFormat,
-  signal: AbortSignal
+  signal: AbortSignal,
+  { preciseBounds = false }: { preciseBounds?: boolean } = {}
 ): Promise<OpenModel> {
   signal.throwIfAborted()
   const options = getModelFormat(format)
@@ -160,7 +161,7 @@ export async function loadModel(
     import("three"),
     import("@workspace/model-mesh/dispose"),
   ])
-  const bounds = new Box3().setFromObject(object)
+  const bounds = new Box3().setFromObject(object, preciseBounds)
   const size = bounds.getSize(new Vector3())
   const center = bounds.getCenter(new Vector3())
   if (

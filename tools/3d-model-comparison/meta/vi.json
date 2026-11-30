@@ -1,0 +1,4 @@
+{
+  "name": "So sánh mô hình 3D",
+  "description": "Đặt các mô hình STL, OBJ, GLB và 3MF cạnh nhau để so sánh. Xoay và thu phóng cả hai theo cùng tỷ lệ, rồi kiểm tra kích thước, số tam giác và dung lượng tệp."
+}

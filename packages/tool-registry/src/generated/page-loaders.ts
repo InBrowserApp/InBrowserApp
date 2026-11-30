@@ -5,6 +5,7 @@ type ToolPageLoader = () => Promise<ToolPageModule>
 
 export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "2fa-authenticator": () => import("@tool/2fa-authenticator/page"),
+  "3d-model-comparison": () => import("@tool/3d-model-comparison/page"),
   "3d-printing-cost-calculator": () =>
     import("@tool/3d-printing-cost-calculator/page"),
   "3mf-to-stl-converter": () => import("@tool/3mf-to-stl-converter/page"),

@@ -11,7 +11,7 @@ type Labels = {
   chooseFile: string
   changeFile: string
   dropHint: string
-  privacy: string
+  privacy?: string
 }
 
 export function FileDropPicker({
@@ -124,9 +124,11 @@ export function FileDropPicker({
             {example.label}
           </Button>
         )}
-        <p className="text-center text-xs text-muted-foreground">
-          {labels.privacy}
-        </p>
+        {labels.privacy && (
+          <p className="text-center text-xs text-muted-foreground">
+            {labels.privacy}
+          </p>
+        )}
       </ToolPanelCardContent>
     </ToolPanelCard>
   )
