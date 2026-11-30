@@ -1,0 +1,19 @@
+{
+  "direction": "変換方向",
+  "toRomaji": "かな → ローマ字",
+  "toHiragana": "ローマ字 → ひらがな",
+  "toKatakana": "ローマ字 → カタカナ",
+  "kanaInput": "ひらがな・カタカナ",
+  "romajiInput": "ローマ字",
+  "kanaPlaceholder": "ここにかなを入力または貼り付け",
+  "romajiPlaceholder": "ここにローマ字を入力または貼り付け",
+  "romajiOutput": "ローマ字",
+  "hiraganaOutput": "ひらがな",
+  "katakanaOutput": "カタカナ",
+  "outputPlaceholder": "ここに変換結果が表示されます",
+  "example": "サンプルを試す",
+  "clear": "消去",
+  "copy": "変換結果をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした"
+}

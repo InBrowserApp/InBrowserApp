@@ -1,0 +1,19 @@
+{
+  "direction": "किसमें बदलें",
+  "toRomaji": "काना से रोमाजी",
+  "toHiragana": "रोमाजी से हिरागाना",
+  "toKatakana": "रोमाजी से काताकाना",
+  "kanaInput": "हिरागाना या काताकाना",
+  "romajiInput": "रोमाजी",
+  "kanaPlaceholder": "यहाँ काना टाइप या पेस्ट करें",
+  "romajiPlaceholder": "यहाँ रोमाजी टाइप या पेस्ट करें",
+  "romajiOutput": "रोमाजी",
+  "hiraganaOutput": "हिरागाना",
+  "katakanaOutput": "काताकाना",
+  "outputPlaceholder": "नतीजा यहाँ दिखेगा",
+  "example": "उदाहरण आज़माएँ",
+  "clear": "मिटाएँ",
+  "copy": "नतीजा कॉपी करें",
+  "copied": "कॉपी हो गया",
+  "copyFailed": "कॉपी नहीं हो सका"
+}

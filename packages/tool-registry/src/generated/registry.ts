@@ -31527,6 +31527,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "kana-romaji-converter",
+    category: "text",
+    icon: "languages",
+    tags: [
+      "japanese",
+      "kana",
+      "romaji",
+      "hiragana",
+      "katakana",
+      "hepburn",
+      "transliteration",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل الكانا والروماجي",
+        description:
+          "حوّل الهيراغانا والكاتاكانا اليابانية إلى روماجي، أو اكتب روماجي لتحويله إلى هيراغانا أو كاتاكانا. جرّب الأمثلة وانسخ الناتج في متصفحك.",
+      },
+      de: {
+        name: "Kana-Romaji-Konverter",
+        description:
+          "Wandle japanische Hiragana und Katakana in Romaji um oder tippe Romaji, um Hiragana oder Katakana zu erhalten. Probiere Beispiele aus und kopiere das Ergebnis im Browser.",
+      },
+      en: {
+        name: "Kana and Romaji Converter",
+        description:
+          "Convert Japanese hiragana and katakana to romaji, or type romaji to get hiragana or katakana. Try examples and copy the result in your browser.",
+      },
+      es: {
+        name: "Conversor de kana y romaji",
+        description:
+          "Convierte hiragana y katakana del japonés a romaji, o escribe en romaji para obtener hiragana o katakana. Prueba los ejemplos y copia el resultado en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur kana et romaji",
+        description:
+          "Convertissez les hiragana et katakana japonais en romaji, ou saisissez du romaji pour obtenir des hiragana ou des katakana. Essayez les exemples et copiez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר קאנה ורומאג׳י",
+        description:
+          "המירו היראגנה וקטקנה יפניות לרומאג׳י, או הקלידו רומאג׳י כדי לקבל היראגנה או קטקנה. נסו דוגמאות והעתיקו את התוצאה בדפדפן.",
+      },
+      hi: {
+        name: "काना और रोमाजी कनवर्टर",
+        description:
+          "जापानी हिरागाना और काताकाना को रोमाजी में बदलें या रोमाजी टाइप करके हिरागाना या काताकाना पाएँ। ब्राउज़र में उदाहरण आज़माएँ और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Kana dan Romaji",
+        description:
+          "Ubah hiragana atau katakana Jepang menjadi romaji, atau ketik romaji untuk mendapatkan hiragana atau katakana. Coba contoh dan salin hasilnya di browser.",
+      },
+      it: {
+        name: "Convertitore kana e romaji",
+        description:
+          "Converti hiragana e katakana giapponesi in romaji oppure scrivi in romaji per ottenere hiragana o katakana. Prova gli esempi e copia il risultato nel browser.",
+      },
+      ja: {
+        name: "かな・ローマ字変換",
+        description:
+          "ひらがな・カタカナをローマ字に変換したり、ローマ字入力をひらがな・カタカナに変換したりできます。ブラウザーでサンプルを試し、変換結果をコピーできます。",
+      },
+      ko: {
+        name: "가나·로마자 변환",
+        description:
+          "일본어 히라가나와 가타카나를 로마자로 변환하거나, 로마자를 입력해 히라가나나 가타카나로 바꾸세요. 브라우저에서 예제를 사용해 보고 변환 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Kana dan Romaji",
+        description:
+          "Tukar hiragana atau katakana Jepun kepada romaji, atau taip romaji untuk mendapatkan hiragana atau katakana. Cuba contoh dan salin hasilnya dalam pelayar.",
+      },
+      nl: {
+        name: "Kana en romaji omzetten",
+        description:
+          "Zet Japanse hiragana en katakana om in romaji of typ romaji om hiragana of katakana te krijgen. Probeer voorbeelden en kopieer het resultaat in je browser.",
+      },
+      no: {
+        name: "Konverter mellom kana og romaji",
+        description:
+          "Konverter japansk hiragana og katakana til romaji, eller skriv romaji for å få hiragana eller katakana. Prøv eksempler og kopier resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter kany i romaji",
+        description:
+          "Zamień japońską hiraganę lub katakanę na romaji albo wpisz romaji, aby uzyskać hiraganę lub katakanę. Wypróbuj przykłady i skopiuj wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de kana e romaji",
+        description:
+          "Converta hiragana e katakana do japonês para romaji ou digite em romaji para obter hiragana ou katakana. Teste os exemplos e copie o resultado no navegador.",
+      },
+      ru: {
+        name: "Конвертер каны и ромадзи",
+        description:
+          "Преобразуйте японскую хирагану или катакану в ромадзи и обратно. Попробуйте примеры и скопируйте результат прямо в браузере.",
+      },
+      sv: {
+        name: "Omvandlare för kana och romaji",
+        description:
+          "Omvandla japansk hiragana och katakana till romaji eller skriv romaji för att få hiragana eller katakana. Prova exempel och kopiera resultatet i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแปลงคานะและโรมาจิ",
+        description:
+          "แปลงฮิรางานะหรือคาตากานะภาษาญี่ปุ่นเป็นโรมาจิ หรือพิมพ์โรมาจิเพื่อแปลงเป็นฮิรางานะหรือคาตากานะ ลองใช้ตัวอย่างและคัดลอกผลลัพธ์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Kana ve Romaji Dönüştürücüsü",
+        description:
+          "Japonca hiragana ve katakanayı romajiye dönüştürün ya da romaji yazarak hiragana veya katakana elde edin. Örnekleri deneyin ve sonucu tarayıcınızda kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi kana và romaji tiếng Nhật",
+        description:
+          "Chuyển hiragana hoặc katakana tiếng Nhật sang romaji, hoặc nhập romaji để nhận hiragana hoặc katakana. Thử ví dụ và sao chép kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "日语假名与罗马字转换器",
+        description:
+          "将日语平假名或片假名转成罗马字，也可输入罗马字转成平假名或片假名。在浏览器中试用示例并复制结果。",
+      },
+      "zh-TW": {
+        name: "日文假名與羅馬字轉換器",
+        description:
+          "將日文平假名或片假名轉成羅馬字，也可輸入羅馬字轉成平假名或片假名。在瀏覽器中試用範例並複製結果。",
+      },
+    },
+  },
+  {
     slug: "keccak-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -96027,6 +96158,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "JSON Web Token (JWT) 簽署器",
         description:
           "使用 HMAC 秘密或 PEM/JWK 私密金鑰在本機簽署 JWT，方便進行 API 測試與驗證偵錯。",
+      },
+    },
+  },
+  "kana-romaji-converter": {
+    slug: "kana-romaji-converter",
+    category: "text",
+    icon: "languages",
+    tags: [
+      "japanese",
+      "kana",
+      "romaji",
+      "hiragana",
+      "katakana",
+      "hepburn",
+      "transliteration",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل الكانا والروماجي",
+        description:
+          "حوّل الهيراغانا والكاتاكانا اليابانية إلى روماجي، أو اكتب روماجي لتحويله إلى هيراغانا أو كاتاكانا. جرّب الأمثلة وانسخ الناتج في متصفحك.",
+      },
+      de: {
+        name: "Kana-Romaji-Konverter",
+        description:
+          "Wandle japanische Hiragana und Katakana in Romaji um oder tippe Romaji, um Hiragana oder Katakana zu erhalten. Probiere Beispiele aus und kopiere das Ergebnis im Browser.",
+      },
+      en: {
+        name: "Kana and Romaji Converter",
+        description:
+          "Convert Japanese hiragana and katakana to romaji, or type romaji to get hiragana or katakana. Try examples and copy the result in your browser.",
+      },
+      es: {
+        name: "Conversor de kana y romaji",
+        description:
+          "Convierte hiragana y katakana del japonés a romaji, o escribe en romaji para obtener hiragana o katakana. Prueba los ejemplos y copia el resultado en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur kana et romaji",
+        description:
+          "Convertissez les hiragana et katakana japonais en romaji, ou saisissez du romaji pour obtenir des hiragana ou des katakana. Essayez les exemples et copiez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר קאנה ורומאג׳י",
+        description:
+          "המירו היראגנה וקטקנה יפניות לרומאג׳י, או הקלידו רומאג׳י כדי לקבל היראגנה או קטקנה. נסו דוגמאות והעתיקו את התוצאה בדפדפן.",
+      },
+      hi: {
+        name: "काना और रोमाजी कनवर्टर",
+        description:
+          "जापानी हिरागाना और काताकाना को रोमाजी में बदलें या रोमाजी टाइप करके हिरागाना या काताकाना पाएँ। ब्राउज़र में उदाहरण आज़माएँ और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Kana dan Romaji",
+        description:
+          "Ubah hiragana atau katakana Jepang menjadi romaji, atau ketik romaji untuk mendapatkan hiragana atau katakana. Coba contoh dan salin hasilnya di browser.",
+      },
+      it: {
+        name: "Convertitore kana e romaji",
+        description:
+          "Converti hiragana e katakana giapponesi in romaji oppure scrivi in romaji per ottenere hiragana o katakana. Prova gli esempi e copia il risultato nel browser.",
+      },
+      ja: {
+        name: "かな・ローマ字変換",
+        description:
+          "ひらがな・カタカナをローマ字に変換したり、ローマ字入力をひらがな・カタカナに変換したりできます。ブラウザーでサンプルを試し、変換結果をコピーできます。",
+      },
+      ko: {
+        name: "가나·로마자 변환",
+        description:
+          "일본어 히라가나와 가타카나를 로마자로 변환하거나, 로마자를 입력해 히라가나나 가타카나로 바꾸세요. 브라우저에서 예제를 사용해 보고 변환 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Kana dan Romaji",
+        description:
+          "Tukar hiragana atau katakana Jepun kepada romaji, atau taip romaji untuk mendapatkan hiragana atau katakana. Cuba contoh dan salin hasilnya dalam pelayar.",
+      },
+      nl: {
+        name: "Kana en romaji omzetten",
+        description:
+          "Zet Japanse hiragana en katakana om in romaji of typ romaji om hiragana of katakana te krijgen. Probeer voorbeelden en kopieer het resultaat in je browser.",
+      },
+      no: {
+        name: "Konverter mellom kana og romaji",
+        description:
+          "Konverter japansk hiragana og katakana til romaji, eller skriv romaji for å få hiragana eller katakana. Prøv eksempler og kopier resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter kany i romaji",
+        description:
+          "Zamień japońską hiraganę lub katakanę na romaji albo wpisz romaji, aby uzyskać hiraganę lub katakanę. Wypróbuj przykłady i skopiuj wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de kana e romaji",
+        description:
+          "Converta hiragana e katakana do japonês para romaji ou digite em romaji para obter hiragana ou katakana. Teste os exemplos e copie o resultado no navegador.",
+      },
+      ru: {
+        name: "Конвертер каны и ромадзи",
+        description:
+          "Преобразуйте японскую хирагану или катакану в ромадзи и обратно. Попробуйте примеры и скопируйте результат прямо в браузере.",
+      },
+      sv: {
+        name: "Omvandlare för kana och romaji",
+        description:
+          "Omvandla japansk hiragana och katakana till romaji eller skriv romaji för att få hiragana eller katakana. Prova exempel och kopiera resultatet i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแปลงคานะและโรมาจิ",
+        description:
+          "แปลงฮิรางานะหรือคาตากานะภาษาญี่ปุ่นเป็นโรมาจิ หรือพิมพ์โรมาจิเพื่อแปลงเป็นฮิรางานะหรือคาตากานะ ลองใช้ตัวอย่างและคัดลอกผลลัพธ์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Kana ve Romaji Dönüştürücüsü",
+        description:
+          "Japonca hiragana ve katakanayı romajiye dönüştürün ya da romaji yazarak hiragana veya katakana elde edin. Örnekleri deneyin ve sonucu tarayıcınızda kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi kana và romaji tiếng Nhật",
+        description:
+          "Chuyển hiragana hoặc katakana tiếng Nhật sang romaji, hoặc nhập romaji để nhận hiragana hoặc katakana. Thử ví dụ và sao chép kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "日语假名与罗马字转换器",
+        description:
+          "将日语平假名或片假名转成罗马字，也可输入罗马字转成平假名或片假名。在浏览器中试用示例并复制结果。",
+      },
+      "zh-TW": {
+        name: "日文假名與羅馬字轉換器",
+        description:
+          "將日文平假名或片假名轉成羅馬字，也可輸入羅馬字轉成平假名或片假名。在瀏覽器中試用範例並複製結果。",
       },
     },
   },

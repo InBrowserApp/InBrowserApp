@@ -1,0 +1,19 @@
+{
+  "direction": "轉換方向",
+  "toRomaji": "假名轉羅馬字",
+  "toHiragana": "羅馬字轉平假名",
+  "toKatakana": "羅馬字轉片假名",
+  "kanaInput": "平假名或片假名",
+  "romajiInput": "羅馬字",
+  "kanaPlaceholder": "在這裡輸入或貼上假名",
+  "romajiPlaceholder": "在這裡輸入或貼上羅馬字",
+  "romajiOutput": "羅馬字",
+  "hiraganaOutput": "平假名",
+  "katakanaOutput": "片假名",
+  "outputPlaceholder": "轉換結果會顯示在這裡",
+  "example": "試用範例",
+  "clear": "清空",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "copyFailed": "無法複製"
+}

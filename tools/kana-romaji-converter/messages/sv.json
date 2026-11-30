@@ -1,0 +1,19 @@
+{
+  "direction": "Omvandlingsriktning",
+  "toRomaji": "Kana → romaji",
+  "toHiragana": "Romaji → hiragana",
+  "toKatakana": "Romaji → katakana",
+  "kanaInput": "Hiragana eller katakana",
+  "romajiInput": "Romaji",
+  "kanaPlaceholder": "Skriv eller klistra in kana här",
+  "romajiPlaceholder": "Skriv eller klistra in romaji här",
+  "romajiOutput": "Romaji",
+  "hiraganaOutput": "Hiragana",
+  "katakanaOutput": "Katakana",
+  "outputPlaceholder": "Här visas resultatet",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultatet",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

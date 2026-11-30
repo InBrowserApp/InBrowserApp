@@ -1,0 +1,19 @@
+{
+  "direction": "اتجاه التحويل",
+  "toRomaji": "من الكانا إلى الروماجي",
+  "toHiragana": "من الروماجي إلى الهيراغانا",
+  "toKatakana": "من الروماجي إلى الكاتاكانا",
+  "kanaInput": "هيراغانا أو كاتاكانا",
+  "romajiInput": "روماجي",
+  "kanaPlaceholder": "اكتب حروف الكانا أو الصقها هنا",
+  "romajiPlaceholder": "اكتب الروماجي أو الصقه هنا",
+  "romajiOutput": "روماجي",
+  "hiraganaOutput": "هيراغانا",
+  "katakanaOutput": "كاتاكانا",
+  "outputPlaceholder": "تظهر نتيجة التحويل هنا",
+  "example": "جرّب مثالًا",
+  "clear": "مسح",
+  "copy": "نسخ النتيجة",
+  "copied": "تم النسخ",
+  "copyFailed": "تعذّر النسخ"
+}

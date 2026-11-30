@@ -1,0 +1,19 @@
+{
+  "direction": "Dönüştürme yönü",
+  "toRomaji": "Kana → romaji",
+  "toHiragana": "Romaji → hiragana",
+  "toKatakana": "Romaji → katakana",
+  "kanaInput": "Hiragana veya katakana",
+  "romajiInput": "Romaji",
+  "kanaPlaceholder": "Kana metnini buraya yazın veya yapıştırın",
+  "romajiPlaceholder": "Romaji metnini buraya yazın veya yapıştırın",
+  "romajiOutput": "Romaji",
+  "hiraganaOutput": "Hiragana",
+  "katakanaOutput": "Katakana",
+  "outputPlaceholder": "Sonuç burada görünür",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

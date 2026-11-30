@@ -1,0 +1,19 @@
+{
+  "direction": "Направление преобразования",
+  "toRomaji": "Кана → ромадзи",
+  "toHiragana": "Ромадзи → хирагана",
+  "toKatakana": "Ромадзи → катакана",
+  "kanaInput": "Хирагана или катакана",
+  "romajiInput": "Ромадзи",
+  "kanaPlaceholder": "Введите или вставьте кану",
+  "romajiPlaceholder": "Введите или вставьте ромадзи",
+  "romajiOutput": "Ромадзи",
+  "hiraganaOutput": "Хирагана",
+  "katakanaOutput": "Катакана",
+  "outputPlaceholder": "Здесь появится результат",
+  "example": "Попробовать пример",
+  "clear": "Очистить",
+  "copy": "Копировать результат",
+  "copied": "Скопировано",
+  "copyFailed": "Не удалось скопировать"
+}

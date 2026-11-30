@@ -1,0 +1,19 @@
+{
+  "direction": "변환 방향",
+  "toRomaji": "가나를 로마자로",
+  "toHiragana": "로마자를 히라가나로",
+  "toKatakana": "로마자를 가타카나로",
+  "kanaInput": "히라가나 또는 가타카나",
+  "romajiInput": "로마자",
+  "kanaPlaceholder": "가나를 입력하거나 붙여넣으세요",
+  "romajiPlaceholder": "로마자를 입력하거나 붙여넣으세요",
+  "romajiOutput": "로마자",
+  "hiraganaOutput": "히라가나",
+  "katakanaOutput": "가타카나",
+  "outputPlaceholder": "변환 결과가 여기에 표시됩니다",
+  "example": "예제 사용하기",
+  "clear": "지우기",
+  "copy": "결과 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사할 수 없습니다"
+}

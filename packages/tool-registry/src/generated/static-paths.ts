@@ -22726,6 +22726,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "kana-romaji-converter",
+    language: "ar",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "de",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "en",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "es",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "fr",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "he",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "hi",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "id",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "it",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "ja",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "ko",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "ms",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "nl",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "no",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "pl",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "pt",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "ru",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "sv",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "th",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "tr",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "vi",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "kana-romaji-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "keccak-hash-text-or-file",
     language: "ar",
   },

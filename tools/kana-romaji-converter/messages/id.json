@@ -1,0 +1,19 @@
+{
+  "direction": "Arah konversi",
+  "toRomaji": "Kana ke romaji",
+  "toHiragana": "Romaji ke hiragana",
+  "toKatakana": "Romaji ke katakana",
+  "kanaInput": "Hiragana atau katakana",
+  "romajiInput": "Romaji",
+  "kanaPlaceholder": "Ketik atau tempel kana di sini",
+  "romajiPlaceholder": "Ketik atau tempel romaji di sini",
+  "romajiOutput": "Romaji",
+  "hiraganaOutput": "Hiragana",
+  "katakanaOutput": "Katakana",
+  "outputPlaceholder": "Hasil akan muncul di sini",
+  "example": "Coba contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

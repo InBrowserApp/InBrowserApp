@@ -1,0 +1,19 @@
+{
+  "direction": "Omzettingsrichting",
+  "toRomaji": "Kana → romaji",
+  "toHiragana": "Romaji → hiragana",
+  "toKatakana": "Romaji → katakana",
+  "kanaInput": "Hiragana of katakana",
+  "romajiInput": "Romaji",
+  "kanaPlaceholder": "Typ of plak hier kana",
+  "romajiPlaceholder": "Typ of plak hier romaji",
+  "romajiOutput": "Romaji",
+  "hiraganaOutput": "Hiragana",
+  "katakanaOutput": "Katakana",
+  "outputPlaceholder": "Hier verschijnt je resultaat",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

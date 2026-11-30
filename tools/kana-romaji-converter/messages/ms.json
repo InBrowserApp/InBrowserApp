@@ -1,0 +1,19 @@
+{
+  "direction": "Arah penukaran",
+  "toRomaji": "Kana kepada romaji",
+  "toHiragana": "Romaji kepada hiragana",
+  "toKatakana": "Romaji kepada katakana",
+  "kanaInput": "Hiragana atau katakana",
+  "romajiInput": "Romaji",
+  "kanaPlaceholder": "Taip atau tampal kana di sini",
+  "romajiPlaceholder": "Taip atau tampal romaji di sini",
+  "romajiOutput": "Romaji",
+  "hiraganaOutput": "Hiragana",
+  "katakanaOutput": "Katakana",
+  "outputPlaceholder": "Hasil akan dipaparkan di sini",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

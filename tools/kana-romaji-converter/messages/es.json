@@ -1,0 +1,19 @@
+{
+  "direction": "Dirección de conversión",
+  "toRomaji": "De kana a romaji",
+  "toHiragana": "De romaji a hiragana",
+  "toKatakana": "De romaji a katakana",
+  "kanaInput": "Hiragana o katakana",
+  "romajiInput": "Romaji",
+  "kanaPlaceholder": "Escribe o pega aquí el texto en kana",
+  "romajiPlaceholder": "Escribe o pega aquí el texto en romaji",
+  "romajiOutput": "Romaji",
+  "hiraganaOutput": "Hiragana",
+  "katakanaOutput": "Katakana",
+  "outputPlaceholder": "Aquí aparecerá el resultado",
+  "example": "Probar con un ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

@@ -1,0 +1,19 @@
+{
+  "direction": "Konverteringsretning",
+  "toRomaji": "Kana → romaji",
+  "toHiragana": "Romaji → hiragana",
+  "toKatakana": "Romaji → katakana",
+  "kanaInput": "Hiragana eller katakana",
+  "romajiInput": "Romaji",
+  "kanaPlaceholder": "Skriv eller lim inn kana her",
+  "romajiPlaceholder": "Skriv eller lim inn romaji her",
+  "romajiOutput": "Romaji",
+  "hiraganaOutput": "Hiragana",
+  "katakanaOutput": "Katakana",
+  "outputPlaceholder": "Resultatet vises her",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultatet",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

@@ -254,6 +254,7 @@
     "@tool/jwk-pem-converter": "workspace:*",
     "@tool/jwt-decoder-verifier": "workspace:*",
     "@tool/jwt-signer": "workspace:*",
+    "@tool/kana-romaji-converter": "workspace:*",
     "@tool/keccak-hash-text-or-file": "workspace:*",
     "@tool/keyboard-tester": "workspace:*",
     "@tool/kml-geojson-converter": "workspace:*",
