@@ -16,5 +16,7 @@ const Intro = resolveLocale<AstroComponentFactory>(import.meta.glob("./sections/
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <Client client:load lang={lang} messages={copy} />
-  <ToolArticle><Intro /></ToolArticle>
+  <ToolArticle className="max-w-[75ch] rtl:[&_ul]:ml-0 rtl:[&_ul]:mr-6 [&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]">
+    <Intro />
+  </ToolArticle>
 </ToolPageShell>
