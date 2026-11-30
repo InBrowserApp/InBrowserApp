@@ -1,0 +1,4 @@
+{
+  "name": "3D-net vereenvoudigen",
+  "description": "Verminder het aantal driehoeken in een STL- of OBJ-net. Vergelijk de oorspronkelijke en vereenvoudigde vorm, controleer het werkelijke aantal driehoeken en download het resultaat in je browser."
+}

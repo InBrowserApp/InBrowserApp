@@ -36767,6 +36767,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "mesh-simplifier",
+    category: "3d-cad",
+    icon: "layers",
+    tags: [
+      "stl",
+      "obj",
+      "mesh decimation",
+      "polygon reduction",
+      "triangle count",
+      "3d printing",
+      "simplify mesh",
+    ],
+    locales: {
+      ar: {
+        name: "تبسيط الشبكات ثلاثية الأبعاد",
+        description:
+          "قلّل عدد المثلثات في شبكة STL أو OBJ. قارن الشكل الأصلي بالشكل المبسّط وتحقّق من العدد الفعلي للمثلثات ونزّل النتيجة من متصفحك.",
+      },
+      de: {
+        name: "Netz vereinfachen",
+        description:
+          "Reduziere die Dreiecksanzahl eines STL- oder OBJ-Netzes. Vergleiche die ursprüngliche und die vereinfachte Form, prüfe die tatsächliche Dreiecksanzahl und lade das Ergebnis direkt im Browser herunter.",
+      },
+      en: {
+        name: "Mesh Simplifier",
+        description:
+          "Reduce triangles in an STL or OBJ mesh. Compare the original and simplified shapes, check the actual triangle count, and download the result in your browser.",
+      },
+      es: {
+        name: "Simplificador de mallas",
+        description:
+          "Reduce el número de triángulos de una malla STL u OBJ. Compara la forma original y la simplificada, comprueba el recuento final de triángulos y descarga el resultado desde tu navegador.",
+      },
+      fr: {
+        name: "Simplificateur de maillage",
+        description:
+          "Réduisez le nombre de triangles d’un maillage STL ou OBJ. Comparez les formes originale et simplifiée, vérifiez le nombre réel de triangles et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "פישוט רשתות תלת־ממד",
+        description:
+          "הפחיתו את מספר המשולשים ברשת STL או OBJ. השוו את הצורה המקורית לצורה המפושטת, בדקו את מספר המשולשים בפועל והורידו את התוצאה בדפדפן.",
+      },
+      hi: {
+        name: "मेश सिंप्लिफ़ायर",
+        description:
+          "STL या OBJ मेश में त्रिकोणों की संख्या घटाएँ। मूल और सरल किए गए आकार की तुलना करें, त्रिकोणों की वास्तविक संख्या जाँचें और ब्राउज़र से नतीजा डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyederhana Mesh",
+        description:
+          "Kurangi jumlah segitiga pada mesh STL atau OBJ. Bandingkan bentuk asli dan hasil penyederhanaan, periksa jumlah segitiga sebenarnya, lalu unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Semplificatore di mesh",
+        description:
+          "Riduci il numero di triangoli di una mesh STL o OBJ. Confronta la forma originale con quella semplificata, verifica il conteggio effettivo dei triangoli e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "メッシュ簡略化",
+        description:
+          "STL や OBJ メッシュの三角形を減らします。元の形状と簡略化後の形状を比較し、実際の三角形数を確認して、ブラウザーから結果をダウンロードできます。",
+      },
+      ko: {
+        name: "메시 간소화",
+        description:
+          "STL 또는 OBJ 메시의 삼각형 수를 줄이세요. 원본과 간소화한 형상을 비교하고 실제 삼각형 개수를 확인한 뒤 브라우저에서 결과를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Permudahan Jejaring 3D",
+        description:
+          "Kurangkan bilangan segi tiga dalam jejaring STL atau OBJ. Bandingkan bentuk asal dengan bentuk yang dipermudah, semak bilangan segi tiga sebenar dan muat turun hasilnya dalam pelayar.",
+      },
+      nl: {
+        name: "3D-net vereenvoudigen",
+        description:
+          "Verminder het aantal driehoeken in een STL- of OBJ-net. Vergelijk de oorspronkelijke en vereenvoudigde vorm, controleer het werkelijke aantal driehoeken en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Forenkle 3D-nett",
+        description:
+          "Reduser antallet trekanter i et STL- eller OBJ-nett. Sammenlign den opprinnelige og den forenklede formen, sjekk antallet trekanter og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Upraszczanie siatki 3D",
+        description:
+          "Zmniejsz liczbę trójkątów w siatce STL lub OBJ. Porównaj kształt przed i po uproszczeniu, sprawdź liczbę trójkątów i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Simplificador de malha",
+        description:
+          "Reduza a quantidade de triângulos de uma malha STL ou OBJ. Compare as formas original e simplificada, confira a contagem final de triângulos e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Упрощение полигональной сетки",
+        description:
+          "Сократите число треугольников в сетке STL или OBJ. Сравните исходную и упрощённую формы, проверьте число треугольников и скачайте результат из браузера.",
+      },
+      sv: {
+        name: "Förenkla 3D-nät",
+        description:
+          "Minska antalet trianglar i ett STL- eller OBJ-nät. Jämför originalformen med den förenklade formen, kontrollera antalet trianglar och ladda ner resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ลดจำนวนหน้าเมช",
+        description:
+          "ลดจำนวนสามเหลี่ยมในเมช STL หรือ OBJ เปรียบเทียบรูปทรงเดิมกับรูปทรงหลังลดหน้า ตรวจสอบจำนวนสามเหลี่ยมจริง แล้วดาวน์โหลดผลลัพธ์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "3B Ağ Sadeleştirme",
+        description:
+          "STL veya OBJ ağındaki üçgen sayısını azaltın. Özgün ve sadeleştirilmiş şekilleri karşılaştırın, sonuçtaki üçgen sayısını kontrol edin ve dosyayı tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Đơn giản hóa lưới 3D",
+        description:
+          "Giảm số tam giác trong lưới STL hoặc OBJ. So sánh hình dạng gốc và hình dạng đã đơn giản hóa, kiểm tra số tam giác thực tế rồi tải kết quả xuống ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "3D 网格简化",
+        description:
+          "在浏览器中为 STL 或 OBJ 网格减面。对比简化前后的形状，查看实际三角面数，并下载结果。",
+      },
+      "zh-TW": {
+        name: "3D 網格簡化",
+        description:
+          "在瀏覽器中為 STL 或 OBJ 網格減面。比較簡化前後的形狀，查看實際三角面數，並下載結果。",
+      },
+    },
+  },
+  {
     slug: "metronome",
     category: "music",
     icon: "music",
@@ -102577,6 +102708,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "網格體積與拓撲檢查器",
         description:
           "在瀏覽器中檢查 STL 和 OBJ 網格。量測表面積與封閉體積，找出孔洞、非流形邊和不一致的面繞序。",
+      },
+    },
+  },
+  "mesh-simplifier": {
+    slug: "mesh-simplifier",
+    category: "3d-cad",
+    icon: "layers",
+    tags: [
+      "stl",
+      "obj",
+      "mesh decimation",
+      "polygon reduction",
+      "triangle count",
+      "3d printing",
+      "simplify mesh",
+    ],
+    locales: {
+      ar: {
+        name: "تبسيط الشبكات ثلاثية الأبعاد",
+        description:
+          "قلّل عدد المثلثات في شبكة STL أو OBJ. قارن الشكل الأصلي بالشكل المبسّط وتحقّق من العدد الفعلي للمثلثات ونزّل النتيجة من متصفحك.",
+      },
+      de: {
+        name: "Netz vereinfachen",
+        description:
+          "Reduziere die Dreiecksanzahl eines STL- oder OBJ-Netzes. Vergleiche die ursprüngliche und die vereinfachte Form, prüfe die tatsächliche Dreiecksanzahl und lade das Ergebnis direkt im Browser herunter.",
+      },
+      en: {
+        name: "Mesh Simplifier",
+        description:
+          "Reduce triangles in an STL or OBJ mesh. Compare the original and simplified shapes, check the actual triangle count, and download the result in your browser.",
+      },
+      es: {
+        name: "Simplificador de mallas",
+        description:
+          "Reduce el número de triángulos de una malla STL u OBJ. Compara la forma original y la simplificada, comprueba el recuento final de triángulos y descarga el resultado desde tu navegador.",
+      },
+      fr: {
+        name: "Simplificateur de maillage",
+        description:
+          "Réduisez le nombre de triangles d’un maillage STL ou OBJ. Comparez les formes originale et simplifiée, vérifiez le nombre réel de triangles et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "פישוט רשתות תלת־ממד",
+        description:
+          "הפחיתו את מספר המשולשים ברשת STL או OBJ. השוו את הצורה המקורית לצורה המפושטת, בדקו את מספר המשולשים בפועל והורידו את התוצאה בדפדפן.",
+      },
+      hi: {
+        name: "मेश सिंप्लिफ़ायर",
+        description:
+          "STL या OBJ मेश में त्रिकोणों की संख्या घटाएँ। मूल और सरल किए गए आकार की तुलना करें, त्रिकोणों की वास्तविक संख्या जाँचें और ब्राउज़र से नतीजा डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyederhana Mesh",
+        description:
+          "Kurangi jumlah segitiga pada mesh STL atau OBJ. Bandingkan bentuk asli dan hasil penyederhanaan, periksa jumlah segitiga sebenarnya, lalu unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Semplificatore di mesh",
+        description:
+          "Riduci il numero di triangoli di una mesh STL o OBJ. Confronta la forma originale con quella semplificata, verifica il conteggio effettivo dei triangoli e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "メッシュ簡略化",
+        description:
+          "STL や OBJ メッシュの三角形を減らします。元の形状と簡略化後の形状を比較し、実際の三角形数を確認して、ブラウザーから結果をダウンロードできます。",
+      },
+      ko: {
+        name: "메시 간소화",
+        description:
+          "STL 또는 OBJ 메시의 삼각형 수를 줄이세요. 원본과 간소화한 형상을 비교하고 실제 삼각형 개수를 확인한 뒤 브라우저에서 결과를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Permudahan Jejaring 3D",
+        description:
+          "Kurangkan bilangan segi tiga dalam jejaring STL atau OBJ. Bandingkan bentuk asal dengan bentuk yang dipermudah, semak bilangan segi tiga sebenar dan muat turun hasilnya dalam pelayar.",
+      },
+      nl: {
+        name: "3D-net vereenvoudigen",
+        description:
+          "Verminder het aantal driehoeken in een STL- of OBJ-net. Vergelijk de oorspronkelijke en vereenvoudigde vorm, controleer het werkelijke aantal driehoeken en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Forenkle 3D-nett",
+        description:
+          "Reduser antallet trekanter i et STL- eller OBJ-nett. Sammenlign den opprinnelige og den forenklede formen, sjekk antallet trekanter og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Upraszczanie siatki 3D",
+        description:
+          "Zmniejsz liczbę trójkątów w siatce STL lub OBJ. Porównaj kształt przed i po uproszczeniu, sprawdź liczbę trójkątów i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Simplificador de malha",
+        description:
+          "Reduza a quantidade de triângulos de uma malha STL ou OBJ. Compare as formas original e simplificada, confira a contagem final de triângulos e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Упрощение полигональной сетки",
+        description:
+          "Сократите число треугольников в сетке STL или OBJ. Сравните исходную и упрощённую формы, проверьте число треугольников и скачайте результат из браузера.",
+      },
+      sv: {
+        name: "Förenkla 3D-nät",
+        description:
+          "Minska antalet trianglar i ett STL- eller OBJ-nät. Jämför originalformen med den förenklade formen, kontrollera antalet trianglar och ladda ner resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ลดจำนวนหน้าเมช",
+        description:
+          "ลดจำนวนสามเหลี่ยมในเมช STL หรือ OBJ เปรียบเทียบรูปทรงเดิมกับรูปทรงหลังลดหน้า ตรวจสอบจำนวนสามเหลี่ยมจริง แล้วดาวน์โหลดผลลัพธ์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "3B Ağ Sadeleştirme",
+        description:
+          "STL veya OBJ ağındaki üçgen sayısını azaltın. Özgün ve sadeleştirilmiş şekilleri karşılaştırın, sonuçtaki üçgen sayısını kontrol edin ve dosyayı tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Đơn giản hóa lưới 3D",
+        description:
+          "Giảm số tam giác trong lưới STL hoặc OBJ. So sánh hình dạng gốc và hình dạng đã đơn giản hóa, kiểm tra số tam giác thực tế rồi tải kết quả xuống ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "3D 网格简化",
+        description:
+          "在浏览器中为 STL 或 OBJ 网格减面。对比简化前后的形状，查看实际三角面数，并下载结果。",
+      },
+      "zh-TW": {
+        name: "3D 網格簡化",
+        description:
+          "在瀏覽器中為 STL 或 OBJ 網格減面。比較簡化前後的形狀，查看實際三角面數，並下載結果。",
       },
     },
   },

@@ -1443,6 +1443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mesh-inspector",
   },
   {
+    category: "3d-cad",
+    name: "تبسيط الشبكات ثلاثية الأبعاد",
+    slug: "mesh-simplifier",
+  },
+  {
     category: "music",
     name: "مترونوم على الإنترنت",
     slug: "metronome",

@@ -26498,6 +26498,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mesh-simplifier",
+    language: "ar",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "de",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "en",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "es",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "fr",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "he",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "hi",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "id",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "it",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "ja",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "ko",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "ms",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "nl",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "no",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "pl",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "pt",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "ru",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "sv",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "th",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "tr",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "vi",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "zh-CN",
+  },
+  {
+    slug: "mesh-simplifier",
+    language: "zh-TW",
+  },
+  {
     slug: "metronome",
     language: "ar",
   },

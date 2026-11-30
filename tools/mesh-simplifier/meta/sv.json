@@ -1,0 +1,4 @@
+{
+  "name": "Förenkla 3D-nät",
+  "description": "Minska antalet trianglar i ett STL- eller OBJ-nät. Jämför originalformen med den förenklade formen, kontrollera antalet trianglar och ladda ner resultatet i webbläsaren."
+}

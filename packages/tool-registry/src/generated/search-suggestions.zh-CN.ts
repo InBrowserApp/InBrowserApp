@@ -1443,6 +1443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mesh-inspector",
   },
   {
+    category: "3d-cad",
+    name: "3D 网格简化",
+    slug: "mesh-simplifier",
+  },
+  {
     category: "music",
     name: "在线节拍器",
     slug: "metronome",

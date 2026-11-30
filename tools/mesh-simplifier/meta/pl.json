@@ -1,0 +1,4 @@
+{
+  "name": "Upraszczanie siatki 3D",
+  "description": "Zmniejsz liczbę trójkątów w siatce STL lub OBJ. Porównaj kształt przed i po uproszczeniu, sprawdź liczbę trójkątów i pobierz wynik w przeglądarce."
+}
