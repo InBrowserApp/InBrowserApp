@@ -9,6 +9,7 @@
     "./obj": "./src/obj.ts",
     "./ply": "./src/ply.ts",
     "./dispose": "./src/dispose.ts",
+    "./glb-container": "./src/glb-container.ts",
     "./gltf": "./src/gltf.ts",
     "./three-mf": "./src/three-mf.ts",
     "./convert": "./src/convert.ts",

@@ -16010,6 +16010,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "glb-compressor",
+    language: "ar",
+  },
+  {
+    slug: "glb-compressor",
+    language: "de",
+  },
+  {
+    slug: "glb-compressor",
+    language: "en",
+  },
+  {
+    slug: "glb-compressor",
+    language: "es",
+  },
+  {
+    slug: "glb-compressor",
+    language: "fr",
+  },
+  {
+    slug: "glb-compressor",
+    language: "he",
+  },
+  {
+    slug: "glb-compressor",
+    language: "hi",
+  },
+  {
+    slug: "glb-compressor",
+    language: "id",
+  },
+  {
+    slug: "glb-compressor",
+    language: "it",
+  },
+  {
+    slug: "glb-compressor",
+    language: "ja",
+  },
+  {
+    slug: "glb-compressor",
+    language: "ko",
+  },
+  {
+    slug: "glb-compressor",
+    language: "ms",
+  },
+  {
+    slug: "glb-compressor",
+    language: "nl",
+  },
+  {
+    slug: "glb-compressor",
+    language: "no",
+  },
+  {
+    slug: "glb-compressor",
+    language: "pl",
+  },
+  {
+    slug: "glb-compressor",
+    language: "pt",
+  },
+  {
+    slug: "glb-compressor",
+    language: "ru",
+  },
+  {
+    slug: "glb-compressor",
+    language: "sv",
+  },
+  {
+    slug: "glb-compressor",
+    language: "th",
+  },
+  {
+    slug: "glb-compressor",
+    language: "tr",
+  },
+  {
+    slug: "glb-compressor",
+    language: "vi",
+  },
+  {
+    slug: "glb-compressor",
+    language: "zh-CN",
+  },
+  {
+    slug: "glb-compressor",
+    language: "zh-TW",
+  },
+  {
     slug: "gltf-to-glb-converter",
     language: "ar",
   },

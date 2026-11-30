@@ -874,6 +874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "GLB 壓縮器",
+    slug: "glb-compressor",
+  },
+  {
+    category: "3d-cad",
     name: "glTF 轉 GLB 轉換器",
     slug: "gltf-to-glb-converter",
   },

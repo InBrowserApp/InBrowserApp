@@ -221,6 +221,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "github-actions-workflow-validator": () =>
     import("@tool/github-actions-workflow-validator/page"),
   "gitignore-generator": () => import("@tool/gitignore-generator/page"),
+  "glb-compressor": () => import("@tool/glb-compressor/page"),
   "gltf-to-glb-converter": () => import("@tool/gltf-to-glb-converter/page"),
   "gltf-viewer": () => import("@tool/gltf-viewer/page"),
   "gpu-information": () => import("@tool/gpu-information/page"),

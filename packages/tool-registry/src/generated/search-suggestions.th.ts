@@ -874,6 +874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "เครื่องมือบีบอัด GLB",
+    slug: "glb-compressor",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมแปลง glTF เป็น GLB",
     slug: "gltf-to-glb-converter",
   },

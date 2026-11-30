@@ -1,0 +1,4 @@
+{
+  "name": "GLB comprimeren",
+  "description": "Maak een GLB-model kleiner in je browser. Comprimeer de geometrie met Meshopt, zet ingesloten kleurtexturen om naar WebP en vergelijk de bestandsgroottes voordat je downloadt."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "GLB-komprimerare",
+  "description": "Gör en GLB-modell mindre i webbläsaren. Komprimera geometrin med Meshopt, konvertera inbäddade färgtexturer till WebP och jämför filstorlekarna före nedladdning."
+}

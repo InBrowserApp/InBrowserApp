@@ -22353,6 +22353,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "glb-compressor",
+    category: "3d-cad",
+    icon: "archive",
+    tags: [
+      "glb",
+      "gltf",
+      "meshopt",
+      "mesh compression",
+      "texture compression",
+      "webp",
+      "3d model",
+    ],
+    locales: {
+      ar: {
+        name: "ضاغط GLB",
+        description:
+          "قلّل حجم نموذج GLB في متصفحك. اضغط بيانات الشكل باستخدام Meshopt، وحوّل صور الخامات الملونة المضمّنة إلى WebP، وقارن أحجام الملفات قبل التنزيل.",
+      },
+      de: {
+        name: "GLB-Kompressor",
+        description:
+          "Verkleinere ein GLB-Modell im Browser. Komprimiere die Geometrie mit Meshopt, wandle eingebettete Farbtexturen in WebP um und vergleiche die Dateigrößen vor dem Download.",
+      },
+      en: {
+        name: "GLB Compressor",
+        description:
+          "Make a GLB model smaller in your browser. Compress geometry with Meshopt, convert embedded color textures to WebP, and compare file sizes before downloading.",
+      },
+      es: {
+        name: "Compresor de GLB",
+        description:
+          "Reduce el tamaño de un modelo GLB en tu navegador. Comprime la geometría con Meshopt, convierte las texturas de color integradas a WebP y compara los tamaños antes de descargar.",
+      },
+      fr: {
+        name: "Compresseur de GLB",
+        description:
+          "Réduisez la taille d’un modèle GLB dans votre navigateur. Compressez la géométrie avec Meshopt, convertissez les textures de couleur intégrées en WebP et comparez les tailles avant de télécharger.",
+      },
+      he: {
+        name: "דחיסת GLB",
+        description:
+          "הקטינו את קובץ ה־GLB בדפדפן. דחסו גאומטריה בעזרת Meshopt, המירו מרקמי צבע מוטמעים ל־WebP והשוו את גודלי הקבצים לפני ההורדה.",
+      },
+      hi: {
+        name: "GLB कंप्रेसर",
+        description:
+          "अपने ब्राउज़र में GLB मॉडल का फ़ाइल साइज़ घटाएँ। Meshopt से ज्यामिति कंप्रेस करें, एम्बेड किए गए रंगीन टेक्सचर को WebP में बदलें और डाउनलोड से पहले फ़ाइल साइज़ की तुलना करें।",
+      },
+      id: {
+        name: "Kompresor GLB",
+        description:
+          "Perkecil ukuran model GLB di browser. Kompres geometri dengan Meshopt, konversi tekstur warna yang tertanam ke WebP, dan bandingkan ukuran file sebelum mengunduh.",
+      },
+      it: {
+        name: "Compressore di GLB",
+        description:
+          "Riduci le dimensioni di un modello GLB nel browser. Comprimi la geometria con Meshopt, converti le texture di colore incorporate in WebP e confronta le dimensioni prima di scaricare.",
+      },
+      ja: {
+        name: "GLB 圧縮",
+        description:
+          "GLB モデルのファイルをブラウザーで小さくします。Meshopt で形状データを圧縮し、埋め込みカラーテクスチャを WebP に変換して、ダウンロード前にファイルサイズを比較できます。",
+      },
+      ko: {
+        name: "GLB 압축기",
+        description:
+          "브라우저에서 GLB 모델의 파일 크기를 줄이세요. Meshopt로 형상 데이터를 압축하고 내장 색상 텍스처를 WebP로 변환한 뒤, 다운로드하기 전에 파일 크기를 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemampat GLB",
+        description:
+          "Kecilkan fail model GLB dalam pelayar. Mampatkan geometri dengan Meshopt, tukar tekstur warna terbenam kepada WebP dan bandingkan saiz fail sebelum memuat turun.",
+      },
+      nl: {
+        name: "GLB comprimeren",
+        description:
+          "Maak een GLB-model kleiner in je browser. Comprimeer de geometrie met Meshopt, zet ingesloten kleurtexturen om naar WebP en vergelijk de bestandsgroottes voordat je downloadt.",
+      },
+      no: {
+        name: "GLB-komprimerer",
+        description:
+          "Gjør GLB-modellen mindre i nettleseren. Komprimer geometrien med Meshopt, konverter innebygde fargeteksturer til WebP og sammenlign filstørrelsene før nedlasting.",
+      },
+      pl: {
+        name: "Kompresja GLB",
+        description:
+          "Zmniejsz rozmiar modelu GLB w przeglądarce. Kompresuj geometrię za pomocą Meshopt, konwertuj osadzone tekstury kolorów na WebP i porównuj rozmiary plików przed pobraniem.",
+      },
+      pt: {
+        name: "Compressor de GLB",
+        description:
+          "Reduza o tamanho de um modelo GLB no navegador. Comprima a geometria com Meshopt, converta texturas de cor incorporadas para WebP e compare os tamanhos antes de baixar.",
+      },
+      ru: {
+        name: "Сжатие GLB",
+        description:
+          "Уменьшите размер модели GLB в браузере. Сжимайте геометрию с помощью Meshopt, преобразуйте встроенные цветовые текстуры в WebP и сравнивайте размеры файлов перед скачиванием.",
+      },
+      sv: {
+        name: "GLB-komprimerare",
+        description:
+          "Gör en GLB-modell mindre i webbläsaren. Komprimera geometrin med Meshopt, konvertera inbäddade färgtexturer till WebP och jämför filstorlekarna före nedladdning.",
+      },
+      th: {
+        name: "เครื่องมือบีบอัด GLB",
+        description:
+          "ลดขนาดไฟล์โมเดล GLB ในเบราว์เซอร์ บีบอัดข้อมูลรูปทรงด้วย Meshopt แปลงเท็กซ์เจอร์สีที่ฝังไว้เป็น WebP และเปรียบเทียบขนาดไฟล์ก่อนดาวน์โหลด",
+      },
+      tr: {
+        name: "GLB Sıkıştırıcı",
+        description:
+          "GLB modelini tarayıcınızda küçültün. Geometriyi Meshopt ile sıkıştırın, gömülü renk dokularını WebP’ye dönüştürün ve indirmeden önce dosya boyutlarını karşılaştırın.",
+      },
+      vi: {
+        name: "Trình nén GLB",
+        description:
+          "Giảm dung lượng mô hình GLB ngay trong trình duyệt. Nén hình học bằng Meshopt, chuyển họa tiết màu nhúng sang WebP và so sánh dung lượng tệp trước khi tải xuống.",
+      },
+      "zh-CN": {
+        name: "GLB 压缩器",
+        description:
+          "在浏览器中减小 GLB 模型文件。使用 Meshopt 压缩几何数据，将内嵌颜色纹理转换为 WebP，并在下载前对比文件大小。",
+      },
+      "zh-TW": {
+        name: "GLB 壓縮器",
+        description:
+          "在瀏覽器中縮小 GLB 模型檔案。使用 Meshopt 壓縮幾何資料，將內嵌色彩貼圖轉成 WebP，並在下載前比較檔案大小。",
+      },
+    },
+  },
+  {
     slug: "gltf-to-glb-converter",
     category: "3d-cad",
     icon: "arrow-left-right",
@@ -88294,6 +88425,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "zh-TW": {
         name: ".gitignore 產生器",
         description: "透過選擇模板為您的專案產生 .gitignore 檔案",
+      },
+    },
+  },
+  "glb-compressor": {
+    slug: "glb-compressor",
+    category: "3d-cad",
+    icon: "archive",
+    tags: [
+      "glb",
+      "gltf",
+      "meshopt",
+      "mesh compression",
+      "texture compression",
+      "webp",
+      "3d model",
+    ],
+    locales: {
+      ar: {
+        name: "ضاغط GLB",
+        description:
+          "قلّل حجم نموذج GLB في متصفحك. اضغط بيانات الشكل باستخدام Meshopt، وحوّل صور الخامات الملونة المضمّنة إلى WebP، وقارن أحجام الملفات قبل التنزيل.",
+      },
+      de: {
+        name: "GLB-Kompressor",
+        description:
+          "Verkleinere ein GLB-Modell im Browser. Komprimiere die Geometrie mit Meshopt, wandle eingebettete Farbtexturen in WebP um und vergleiche die Dateigrößen vor dem Download.",
+      },
+      en: {
+        name: "GLB Compressor",
+        description:
+          "Make a GLB model smaller in your browser. Compress geometry with Meshopt, convert embedded color textures to WebP, and compare file sizes before downloading.",
+      },
+      es: {
+        name: "Compresor de GLB",
+        description:
+          "Reduce el tamaño de un modelo GLB en tu navegador. Comprime la geometría con Meshopt, convierte las texturas de color integradas a WebP y compara los tamaños antes de descargar.",
+      },
+      fr: {
+        name: "Compresseur de GLB",
+        description:
+          "Réduisez la taille d’un modèle GLB dans votre navigateur. Compressez la géométrie avec Meshopt, convertissez les textures de couleur intégrées en WebP et comparez les tailles avant de télécharger.",
+      },
+      he: {
+        name: "דחיסת GLB",
+        description:
+          "הקטינו את קובץ ה־GLB בדפדפן. דחסו גאומטריה בעזרת Meshopt, המירו מרקמי צבע מוטמעים ל־WebP והשוו את גודלי הקבצים לפני ההורדה.",
+      },
+      hi: {
+        name: "GLB कंप्रेसर",
+        description:
+          "अपने ब्राउज़र में GLB मॉडल का फ़ाइल साइज़ घटाएँ। Meshopt से ज्यामिति कंप्रेस करें, एम्बेड किए गए रंगीन टेक्सचर को WebP में बदलें और डाउनलोड से पहले फ़ाइल साइज़ की तुलना करें।",
+      },
+      id: {
+        name: "Kompresor GLB",
+        description:
+          "Perkecil ukuran model GLB di browser. Kompres geometri dengan Meshopt, konversi tekstur warna yang tertanam ke WebP, dan bandingkan ukuran file sebelum mengunduh.",
+      },
+      it: {
+        name: "Compressore di GLB",
+        description:
+          "Riduci le dimensioni di un modello GLB nel browser. Comprimi la geometria con Meshopt, converti le texture di colore incorporate in WebP e confronta le dimensioni prima di scaricare.",
+      },
+      ja: {
+        name: "GLB 圧縮",
+        description:
+          "GLB モデルのファイルをブラウザーで小さくします。Meshopt で形状データを圧縮し、埋め込みカラーテクスチャを WebP に変換して、ダウンロード前にファイルサイズを比較できます。",
+      },
+      ko: {
+        name: "GLB 압축기",
+        description:
+          "브라우저에서 GLB 모델의 파일 크기를 줄이세요. Meshopt로 형상 데이터를 압축하고 내장 색상 텍스처를 WebP로 변환한 뒤, 다운로드하기 전에 파일 크기를 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemampat GLB",
+        description:
+          "Kecilkan fail model GLB dalam pelayar. Mampatkan geometri dengan Meshopt, tukar tekstur warna terbenam kepada WebP dan bandingkan saiz fail sebelum memuat turun.",
+      },
+      nl: {
+        name: "GLB comprimeren",
+        description:
+          "Maak een GLB-model kleiner in je browser. Comprimeer de geometrie met Meshopt, zet ingesloten kleurtexturen om naar WebP en vergelijk de bestandsgroottes voordat je downloadt.",
+      },
+      no: {
+        name: "GLB-komprimerer",
+        description:
+          "Gjør GLB-modellen mindre i nettleseren. Komprimer geometrien med Meshopt, konverter innebygde fargeteksturer til WebP og sammenlign filstørrelsene før nedlasting.",
+      },
+      pl: {
+        name: "Kompresja GLB",
+        description:
+          "Zmniejsz rozmiar modelu GLB w przeglądarce. Kompresuj geometrię za pomocą Meshopt, konwertuj osadzone tekstury kolorów na WebP i porównuj rozmiary plików przed pobraniem.",
+      },
+      pt: {
+        name: "Compressor de GLB",
+        description:
+          "Reduza o tamanho de um modelo GLB no navegador. Comprima a geometria com Meshopt, converta texturas de cor incorporadas para WebP e compare os tamanhos antes de baixar.",
+      },
+      ru: {
+        name: "Сжатие GLB",
+        description:
+          "Уменьшите размер модели GLB в браузере. Сжимайте геометрию с помощью Meshopt, преобразуйте встроенные цветовые текстуры в WebP и сравнивайте размеры файлов перед скачиванием.",
+      },
+      sv: {
+        name: "GLB-komprimerare",
+        description:
+          "Gör en GLB-modell mindre i webbläsaren. Komprimera geometrin med Meshopt, konvertera inbäddade färgtexturer till WebP och jämför filstorlekarna före nedladdning.",
+      },
+      th: {
+        name: "เครื่องมือบีบอัด GLB",
+        description:
+          "ลดขนาดไฟล์โมเดล GLB ในเบราว์เซอร์ บีบอัดข้อมูลรูปทรงด้วย Meshopt แปลงเท็กซ์เจอร์สีที่ฝังไว้เป็น WebP และเปรียบเทียบขนาดไฟล์ก่อนดาวน์โหลด",
+      },
+      tr: {
+        name: "GLB Sıkıştırıcı",
+        description:
+          "GLB modelini tarayıcınızda küçültün. Geometriyi Meshopt ile sıkıştırın, gömülü renk dokularını WebP’ye dönüştürün ve indirmeden önce dosya boyutlarını karşılaştırın.",
+      },
+      vi: {
+        name: "Trình nén GLB",
+        description:
+          "Giảm dung lượng mô hình GLB ngay trong trình duyệt. Nén hình học bằng Meshopt, chuyển họa tiết màu nhúng sang WebP và so sánh dung lượng tệp trước khi tải xuống.",
+      },
+      "zh-CN": {
+        name: "GLB 压缩器",
+        description:
+          "在浏览器中减小 GLB 模型文件。使用 Meshopt 压缩几何数据，将内嵌颜色纹理转换为 WebP，并在下载前对比文件大小。",
+      },
+      "zh-TW": {
+        name: "GLB 壓縮器",
+        description:
+          "在瀏覽器中縮小 GLB 模型檔案。使用 Meshopt 壓縮幾何資料，將內嵌色彩貼圖轉成 WebP，並在下載前比較檔案大小。",
       },
     },
   },

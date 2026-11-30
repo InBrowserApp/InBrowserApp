@@ -1,3 +1,4 @@
+import { align4, makeGlb } from "./glb-container"
 import { localFolder, matchLocalFilePath } from "./local-files"
 
 type BufferSource = {
@@ -23,7 +24,6 @@ export type GltfPackResult =
   | { kind: "unsupported" }
 
 const meshopt = ["EXT_meshopt_compression", "KHR_meshopt_compression"]
-const align4 = (length: number) => Math.ceil(length / 4) * 4
 const isDataUri = (uri: string) => /^data:/i.test(uri)
 
 function findResource(files: File[], uri: string, model: File) {
@@ -50,7 +50,7 @@ function findResource(files: File[], uri: string, model: File) {
   }
 }
 
-function unsupportedExtension(value: unknown): boolean {
+export function unsupportedExtension(value: unknown): boolean {
   if (Array.isArray(value)) return value.some(unsupportedExtension)
   if (!value || typeof value !== "object") return false
   return Object.entries(value).some(([name, child]) => {
@@ -109,34 +109,6 @@ function setRange(range: BufferRange, placements: Placement[]) {
   }
   range.buffer = placement.buffer
   range.byteOffset = placement.offset + offset
-}
-
-function header(...words: number[]) {
-  const output = new DataView(new ArrayBuffer(words.length * 4))
-  words.forEach((word, index) => output.setUint32(index * 4, word, true))
-  return output
-}
-
-function makeGlb(document: GltfDocument, contents: BlobPart[], length: number) {
-  const json = new TextEncoder().encode(JSON.stringify(document))
-  const paddedJson = align4(json.length)
-  const paddedBinary = align4(length)
-  const size = 20 + paddedJson + (length ? 8 + paddedBinary : 0)
-  if (size > 0xffffffff) throw new Error("GLB exceeds the container size limit")
-
-  const parts: BlobPart[] = [
-    header(0x46546c67, 2, size, paddedJson, 0x4e4f534a),
-    json,
-    " ".repeat(paddedJson - json.length),
-  ]
-  if (length) {
-    parts.push(
-      header(paddedBinary, 0x004e4942),
-      ...contents,
-      new Uint8Array(paddedBinary - length)
-    )
-  }
-  return new Blob(parts, { type: "model/gltf-binary" })
 }
 
 export async function packGltf(
