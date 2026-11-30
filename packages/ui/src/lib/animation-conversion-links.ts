@@ -40,6 +40,7 @@ export function animationConversionLinks(
       const slug = fixedRoutes[source][target]
       return {
         target,
+        preset: !slug,
         label: `${animationFormatNames[source]} → ${animationFormatNames[target]}`,
         href: slug
           ? `${prefix}/${slug}/`

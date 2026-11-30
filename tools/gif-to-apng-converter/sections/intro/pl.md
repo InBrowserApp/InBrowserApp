@@ -10,4 +10,4 @@ APNG to animowany PNG. Zapisuje sekwencję klatek w pojedynczym pliku PNG w peł
 
 Pobrany plik ma rozszerzenie `.png` i może być większy od oryginalnego GIF-u. Niektóre aplikacje pokazują tylko pierwszą klatkę lub zamieniają animację w statyczny obraz podczas przesyłania. Sprawdź, jak plik się odtwarza na platformie, na której chcesz go udostępnić.
 
-Łącza obok wyniku pozwalają przekonwertować APNG na GIF, animowany WebP lub animowany AVIF. Jeśli masz jeszcze źródłowy GIF, skorzystaj z konwerterów pod narzędziem, aby wypróbować bezpośrednią konwersję na WebP lub AVIF. Przed wyborem sprawdź, które formaty animacji obsługuje docelowa platforma.
+Pobierz plik APNG, następnie otwórz konwerter na GIF, animowany WebP lub animowany AVIF za pomocą łącza obok wyniku i wybierz pobrany plik. Jeśli masz jeszcze źródłowy GIF, skorzystaj z konwerterów pod narzędziem, aby wypróbować bezpośrednią konwersję na WebP lub AVIF. Przed wyborem sprawdź, które formaty animacji obsługuje docelowa platforma.

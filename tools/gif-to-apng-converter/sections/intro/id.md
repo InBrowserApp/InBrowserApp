@@ -10,4 +10,4 @@ APNG menyimpan rangkaian frame dalam satu file PNG dan mendukung warna penuh ser
 
 File hasil unduhan memakai ekstensi `.png` dan bisa lebih besar dari GIF sumber. Beberapa aplikasi hanya menampilkan frame pertama atau mengubah animasi menjadi gambar statis saat diunggah. Uji pemutarannya di platform tujuan sebelum membagikan file.
 
-Gunakan tautan di samping hasil untuk mengonversi APNG ke GIF, WebP animasi, atau AVIF animasi. Jika masih memiliki GIF sumber, gunakan tautan konversi terkait di bawah alat untuk mencoba WebP atau AVIF langsung dari GIF tersebut. Periksa format animasi yang didukung platform tujuan sebelum memilih.
+Unduh file APNG terlebih dahulu, lalu buka konverter GIF, WebP animasi, atau AVIF animasi lewat tautan di samping hasil dan pilih file yang sudah diunduh. Jika masih memiliki GIF sumber, gunakan tautan konversi terkait di bawah alat untuk mencoba WebP atau AVIF langsung dari GIF tersebut. Periksa format animasi yang didukung platform tujuan sebelum memilih.

@@ -10,6 +10,7 @@ import {
 import { Film, ImageUp } from "@workspace/ui/icons"
 import { Button } from "../ui/button"
 import { Spinner } from "../ui/spinner"
+import { AnimationRelatedLinks } from "./animation-related-links"
 import { Preview } from "./animation-maker/preview"
 import { cn } from "../../lib/utils"
 import { animationFormatNames } from "../../lib/animation-conversion-links"
@@ -48,6 +49,7 @@ export function AnimationConverter(props: ConverterProps) {
   const [busy, setBusy] = useState(false)
   const [dragOver, setDragOver] = useState(false)
   const picker = useRef<HTMLInputElement>(null)
+  const targetPicker = useRef<HTMLSelectElement>(null)
   const createButton = useRef<HTMLButtonElement>(null)
   const cancelButton = useRef<HTMLButtonElement>(null)
   const active = useRef<AbortController | null>(null)
@@ -103,6 +105,13 @@ export function AnimationConverter(props: ConverterProps) {
     setDetected(source)
   }
 
+  function chooseTarget(next: OutputFormat) {
+    if (next === target) return
+    stopConversion()
+    setPreferredTarget(next)
+    setReply(undefined)
+  }
+
   async function convert() {
     if (!file || !format || active.current) return
     const operation = new AbortController()
@@ -125,7 +134,7 @@ export function AnimationConverter(props: ConverterProps) {
   const error = reply && "error" in reply ? reply.error : undefined
   const extension = target === "apng" ? "png" : target
 
-  return (
+  const converter = (
     <div className="grid min-w-0 gap-4">
       <div
         className={cn(
@@ -192,12 +201,11 @@ export function AnimationConverter(props: ConverterProps) {
               <span>{props.copy.outputFormat}</span>
               <select
                 className="h-11 min-w-28 rounded-md border border-input bg-background px-2.5 focus-visible:outline-2 focus-visible:outline-ring sm:h-9"
+                ref={targetPicker}
                 value={target}
-                onChange={(event) => {
-                  stopConversion()
-                  setPreferredTarget(event.currentTarget.value as OutputFormat)
-                  setReply(undefined)
-                }}
+                onChange={(event) =>
+                  chooseTarget(event.currentTarget.value as OutputFormat)
+                }
               >
                 {animationFormats
                   .filter((choice) => choice !== format)
@@ -261,5 +269,23 @@ export function AnimationConverter(props: ConverterProps) {
         />
       )}
     </div>
+  )
+
+  return (
+    <>
+      {converter}
+      {props.format === "auto" && (
+        <AnimationRelatedLinks
+          language={language}
+          title={m.relatedTitle}
+          onPreset={(source, next) => {
+            if (source !== format) return false
+            chooseTarget(next)
+            targetPicker.current?.focus()
+            return true
+          }}
+        />
+      )}
+    </>
   )
 }

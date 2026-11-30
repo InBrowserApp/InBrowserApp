@@ -1,7 +1,6 @@
 ---
 import { resolveLocale, type ToolMeta } from "@workspace/tool-sdk"
 import { AnimationConverter } from "@workspace/ui/components/tool/animation-converter"
-import AnimationConversionLinks from "@workspace/ui/astro/animation-conversion-links"
 import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
 import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
 import { animationConversionMessages } from "@workspace/ui/lib/animation-to-gif-messages"
@@ -35,7 +34,6 @@ const targets = {
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <AnimationConverter client:load format="auto" language={lang} copy={copy} targets={targets} />
-  <AnimationConversionLinks language={lang} />
   <ToolArticle className="[&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]">
     <Intro />
     <a class="text-sm" href="/animated-avif-licenses.txt">{copy.codecLicenses}</a>

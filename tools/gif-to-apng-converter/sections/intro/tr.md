@@ -10,4 +10,4 @@ APNG, PNG'nin animasyonlu biçimidir. Kare dizisini tek bir PNG dosyasında sakl
 
 İndirilen dosya `.png` uzantısını kullanır ve girdi olarak verdiğiniz GIF'ten daha büyük olabilir. Bazı uygulamalar yalnızca ilk kareyi gösterir veya yükleme sırasında animasyonu durağan bir görsele dönüştürür. Paylaşmadan önce kullanacağınız platformda animasyonu önizleyin.
 
-Sonucun yanındaki bağlantılarla APNG'yi GIF'e, animasyonlu WebP'ye veya animasyonlu AVIF'e dönüştürebilirsiniz. Kaynak GIF elinizdeyse aracın altındaki dönüştürme seçeneklerini kullanarak doğrudan WebP veya AVIF oluşturmayı deneyin. Karar vermeden önce paylaşacağınız platformun hangi animasyon biçimlerini kabul ettiğini kontrol edin.
+APNG dosyanızı indirin, ardından sonucun yanındaki bağlantılardan GIF, animasyonlu WebP veya animasyonlu AVIF dönüştürücüsünü açıp indirdiğiniz dosyayı seçin. Kaynak GIF elinizdeyse aracın altındaki dönüştürme seçeneklerini kullanarak doğrudan WebP veya AVIF oluşturmayı deneyin. Karar vermeden önce paylaşacağınız platformun hangi animasyon biçimlerini kabul ettiğini kontrol edin.

@@ -112,7 +112,11 @@ test("detects the actual source and applies a linked output format", async () =>
       "webp",
     ])
 
-    fireEvent.change(picker, { target: { value: "apng" } })
+    const related = screen.getByRole("link", { name: "AVIF → APNG" })
+    expect(fireEvent.click(related)).toBe(false)
+    expect(picker.value).toBe("apng")
+    expect(document.activeElement).toBe(picker)
+    expect(screen.getByText(file.name)).toBeTruthy()
     const input = container.querySelector('input[type="file"]')!
     fireEvent.change(input, {
       target: {

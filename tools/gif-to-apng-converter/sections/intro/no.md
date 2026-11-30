@@ -10,4 +10,4 @@ APNG er en animert PNG. Formatet lagrer flere bilderuter i én PNG-fil og støtt
 
 Filen du laster ned, har endelsen `.png` og kan være større enn GIF-filen du startet med. Noen apper viser bare den første bilderuten eller gjør animasjonen om til et stillbilde ved opplasting. Prøv å spille den av på plattformen der du vil dele den.
 
-Lenkene ved resultatet lar deg konvertere APNG-filen til GIF, animert WebP eller animert AVIF. Hvis du fortsatt har GIF-filen, kan du bruke konverteringene under verktøyet til å prøve WebP eller AVIF direkte. Sjekk hvilke animasjonsformater plattformen støtter før du velger.
+Last ned APNG-filen, åpne konvertereren for GIF, animert WebP eller animert AVIF via en lenke ved resultatet, og velg filen du lastet ned. Hvis du fortsatt har GIF-filen, kan du bruke konverteringene under verktøyet til å prøve WebP eller AVIF direkte. Sjekk hvilke animasjonsformater plattformen støtter før du velger.

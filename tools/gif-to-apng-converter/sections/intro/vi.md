@@ -10,4 +10,4 @@ APNG là PNG động. Định dạng này lưu một chuỗi khung hình trong m
 
 Tệp tải xuống có đuôi `.png` và có thể lớn hơn tệp GIF ban đầu. Một số ứng dụng chỉ hiển thị khung hình đầu tiên hoặc biến ảnh động thành ảnh tĩnh khi tải lên. Hãy kiểm tra ảnh trên nền tảng bạn định dùng trước khi chia sẻ.
 
-Dùng các liên kết cạnh kết quả để chuyển APNG sang GIF, WebP động hoặc AVIF động. Nếu còn giữ tệp GIF nguồn, bạn có thể dùng các công cụ chuyển đổi ở bên dưới để chuyển thẳng sang WebP hoặc AVIF. Trước khi chọn định dạng, hãy kiểm tra xem nền tảng bạn định dùng chấp nhận những định dạng ảnh động nào.
+Tải tệp APNG xuống, sau đó dùng liên kết cạnh kết quả để mở công cụ chuyển sang GIF, WebP động hoặc AVIF động và chọn tệp vừa tải. Nếu còn giữ tệp GIF nguồn, bạn có thể dùng các công cụ chuyển đổi ở bên dưới để chuyển thẳng sang WebP hoặc AVIF. Trước khi chọn định dạng, hãy kiểm tra xem nền tảng bạn định dùng chấp nhận những định dạng ảnh động nào.

@@ -10,4 +10,4 @@ APNG speichert eine Folge von Einzelbildern in einer PNG-Datei und unterstützt 
 
 Die heruntergeladene Datei hat die Endung `.png` und kann größer als das ursprüngliche GIF sein. Manche Apps zeigen nur das erste Einzelbild an oder machen beim Hochladen ein Standbild aus der Animation. Teste die Wiedergabe auf der Zielplattform, bevor du die Datei teilst.
 
-Über die Links neben dem Ergebnis kannst du das APNG in GIF, animiertes WebP oder animiertes AVIF umwandeln. Wenn du das ursprüngliche GIF noch hast, findest du unterhalb des Tools weitere Animationskonverter für die direkte Umwandlung in WebP oder AVIF. Prüfe vor der Auswahl, welche Animationsformate die Zielplattform unterstützt.
+Lade deine APNG-Datei herunter, öffne dann über einen Link neben dem Ergebnis den Konverter für GIF, animiertes WebP oder animiertes AVIF und wähle die heruntergeladene Datei aus. Wenn du das ursprüngliche GIF noch hast, findest du unterhalb des Tools weitere Animationskonverter für die direkte Umwandlung in WebP oder AVIF. Prüfe vor der Auswahl, welche Animationsformate die Zielplattform unterstützt.

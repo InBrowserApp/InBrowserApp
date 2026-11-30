@@ -10,4 +10,4 @@ APNG guarda una secuencia de fotogramas en un solo archivo PNG y admite fotogram
 
 El archivo descargado tiene la extensión `.png` y puede ser más grande que el GIF original. Algunas aplicaciones solo muestran el primer fotograma o convierten la animación en una imagen fija al subirla. Comprueba la reproducción en la plataforma de destino antes de compartirla.
 
-Los enlaces junto al resultado te permiten convertir el APNG a GIF, WebP animado o AVIF animado. Si aún tienes el GIF original, puedes probar la conversión directa a WebP o AVIF en la sección de otras conversiones de animaciones, debajo de la herramienta. Comprueba qué formatos animados admite la plataforma de destino antes de elegir.
+Descarga tu APNG, abre el convertidor a GIF, WebP animado o AVIF animado desde uno de los enlaces junto al resultado y selecciona el archivo que acabas de descargar. Si aún tienes el GIF original, puedes probar la conversión directa a WebP o AVIF en la sección de otras conversiones de animaciones, debajo de la herramienta. Comprueba qué formatos animados admite la plataforma de destino antes de elegir.

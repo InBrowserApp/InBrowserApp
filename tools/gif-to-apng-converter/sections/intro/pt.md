@@ -10,4 +10,4 @@ O APNG guarda uma sequência de quadros em um único arquivo PNG e aceita quadro
 
 O arquivo baixado usa a extensão `.png` e pode ser maior que o GIF original. Alguns aplicativos só exibem o primeiro quadro ou transformam a animação em uma imagem estática durante o envio. Confira a reprodução na plataforma de destino antes de compartilhar.
 
-Os links ao lado do resultado permitem converter o APNG para GIF, WebP animado ou AVIF animado. Se você ainda tiver o GIF original, use a seção de outras conversões de animações abaixo da ferramenta para experimentar a conversão direta para WebP ou AVIF. Antes de escolher, confira quais formatos de animação a plataforma de destino aceita.
+Baixe o APNG, abra o conversor para GIF, WebP animado ou AVIF animado pelo link ao lado do resultado e selecione o arquivo baixado. Se você ainda tiver o GIF original, use a seção de outras conversões de animações abaixo da ferramenta para experimentar a conversão direta para WebP ou AVIF. Antes de escolher, confira quais formatos de animação a plataforma de destino aceita.

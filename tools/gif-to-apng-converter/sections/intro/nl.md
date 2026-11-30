@@ -10,4 +10,4 @@ APNG is een geanimeerde PNG. Het formaat bewaart een reeks frames in één PNG-b
 
 Het gedownloade bestand heeft de extensie `.png` en kan groter zijn dan het oorspronkelijke GIF-bestand. Sommige apps tonen alleen het eerste frame of maken bij het uploaden een stilstaande afbeelding van de animatie. Speel het bestand daarom af op het platform waar je het wilt delen.
 
-Via de links naast het resultaat kun je de APNG omzetten naar GIF, geanimeerde WebP of geanimeerde AVIF. Heb je het oorspronkelijke GIF-bestand nog? Probeer dan via de andere conversies onder het venster rechtstreeks naar WebP of AVIF om te zetten. Controleer eerst welke animatieformaten je platform ondersteunt.
+Download het APNG-bestand, open via een link naast het resultaat de converter voor GIF, geanimeerde WebP of geanimeerde AVIF en selecteer het gedownloade bestand. Heb je het oorspronkelijke GIF-bestand nog? Probeer dan via de andere conversies onder het venster rechtstreeks naar WebP of AVIF om te zetten. Controleer eerst welke animatieformaten je platform ondersteunt.
