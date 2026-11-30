@@ -28,6 +28,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "developer",
+    name: "Trình chuyển đổi 7z sang ZIP",
+    slug: "7z-to-zip-converter",
+  },
+  {
     category: "music",
     name: "Trình xem trước ký âm ABC",
     slug: "abc-notation-previewer",
@@ -1909,8 +1914,8 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
-    name: "Trình chuyển đổi RAR và 7z sang ZIP",
-    slug: "rar-7z-to-zip-converter",
+    name: "Trình chuyển đổi RAR sang ZIP",
+    slug: "rar-to-zip-converter",
   },
   {
     category: "misc",

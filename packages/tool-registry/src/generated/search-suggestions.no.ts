@@ -28,6 +28,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "developer",
+    name: "Konverter 7z til ZIP",
+    slug: "7z-to-zip-converter",
+  },
+  {
     category: "music",
     name: "Forhåndsviser for ABC-notasjon",
     slug: "abc-notation-previewer",
@@ -1909,8 +1914,8 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
-    name: "Konverter RAR og 7z til ZIP",
-    slug: "rar-7z-to-zip-converter",
+    name: "Konverter RAR til ZIP",
+    slug: "rar-to-zip-converter",
   },
   {
     category: "misc",

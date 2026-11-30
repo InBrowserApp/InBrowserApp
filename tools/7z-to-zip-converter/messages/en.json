@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Choose 7z file",
+  "changeFile": "Choose another archive",
+  "dropHint": "or drop it here",
+  "privacy": "The archive stays on your device during conversion.",
+  "convert": "Convert to ZIP",
+  "converting": "Creating ZIP\u2026",
+  "cancel": "Cancel",
+  "ready": "ZIP ready",
+  "files": "Files",
+  "download": "Download ZIP",
+  "unsupported": "Choose a 7z archive.",
+  "unreadable": "Could not read the whole archive. Try an unencrypted, single-volume copy.",
+  "unsafePath": "The archive contains a path that cannot be safely stored in a ZIP.",
+  "failed": "Could not create the ZIP. Try again.",
+  "skipped": "Symbolic links and other special entries were left out."
+}

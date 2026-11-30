@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Välj 7z-fil",
+  "changeFile": "Välj ett annat arkiv",
+  "dropHint": "eller dra och släpp filen här",
+  "privacy": "Arkivet stannar på din enhet under konverteringen.",
+  "convert": "Konvertera till ZIP",
+  "converting": "Skapar ZIP…",
+  "cancel": "Avbryt",
+  "ready": "ZIP-filen är klar",
+  "files": "Filer",
+  "download": "Ladda ner ZIP",
+  "unsupported": "Välj ett arkiv i 7z-format.",
+  "unreadable": "Det gick inte att läsa hela arkivet. Prova en okrypterad kopia som består av en enda fil.",
+  "unsafePath": "Arkivet innehåller en sökväg som inte kan sparas säkert i en ZIP-fil.",
+  "failed": "Det gick inte att skapa ZIP-filen. Försök igen.",
+  "skipped": "Symboliska länkar och andra specialposter utelämnades."
+}

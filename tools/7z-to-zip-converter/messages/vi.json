@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Chọn tệp 7z",
+  "changeFile": "Chọn tệp nén khác",
+  "dropHint": "hoặc kéo thả vào đây",
+  "privacy": "Tệp nén vẫn nằm trên thiết bị của bạn trong suốt quá trình chuyển đổi.",
+  "convert": "Chuyển sang ZIP",
+  "converting": "Đang tạo ZIP…",
+  "cancel": "Hủy",
+  "ready": "ZIP đã sẵn sàng",
+  "files": "Tệp",
+  "download": "Tải ZIP xuống",
+  "unsupported": "Chọn tệp nén 7z.",
+  "unreadable": "Không đọc được toàn bộ tệp nén. Hãy thử bản không mã hóa, được lưu trong một tệp duy nhất.",
+  "unsafePath": "Tệp nén chứa đường dẫn không thể lưu an toàn trong ZIP.",
+  "failed": "Không tạo được ZIP. Hãy thử lại.",
+  "skipped": "Đã bỏ qua liên kết tượng trưng và các mục đặc biệt khác."
+}

@@ -28,6 +28,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "developer",
+    name: "7z’den ZIP’e Dönüştürücü",
+    slug: "7z-to-zip-converter",
+  },
+  {
     category: "music",
     name: "ABC Nota Önizleyicisi",
     slug: "abc-notation-previewer",
@@ -1909,8 +1914,8 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
-    name: "RAR ve 7z’den ZIP’e Dönüştürücü",
-    slug: "rar-7z-to-zip-converter",
+    name: "RAR’dan ZIP’e Dönüştürücü",
+    slug: "rar-to-zip-converter",
   },
   {
     category: "misc",

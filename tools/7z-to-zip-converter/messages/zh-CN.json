@@ -1,0 +1,17 @@
+{
+  "chooseFile": "选择 7z 文件",
+  "changeFile": "选择其他压缩包",
+  "dropHint": "或拖放到此处",
+  "privacy": "转换期间压缩包始终留在您的设备上。",
+  "convert": "转换为 ZIP",
+  "converting": "正在创建 ZIP…",
+  "cancel": "取消",
+  "ready": "ZIP 已生成",
+  "files": "文件",
+  "download": "下载 ZIP",
+  "unsupported": "请选择 7z 压缩包。",
+  "unreadable": "无法读取整个压缩包，请尝试使用未加密的单卷压缩包。",
+  "unsafePath": "压缩包中包含无法安全存入 ZIP 的路径。",
+  "failed": "无法创建 ZIP，请重试。",
+  "skipped": "符号链接和其他特殊条目已被省略。"
+}

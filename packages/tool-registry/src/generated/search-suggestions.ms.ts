@@ -28,6 +28,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "developer",
+    name: "Penukar 7z kepada ZIP",
+    slug: "7z-to-zip-converter",
+  },
+  {
     category: "music",
     name: "Pratonton Notasi ABC",
     slug: "abc-notation-previewer",
@@ -1909,8 +1914,8 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
-    name: "Penukar RAR dan 7z kepada ZIP",
-    slug: "rar-7z-to-zip-converter",
+    name: "Penukar RAR kepada ZIP",
+    slug: "rar-to-zip-converter",
   },
   {
     category: "misc",

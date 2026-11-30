@@ -28,6 +28,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "developer",
+    name: "7z ZIP 변환기",
+    slug: "7z-to-zip-converter",
+  },
+  {
     category: "music",
     name: "ABC 기보법 미리보기",
     slug: "abc-notation-previewer",
@@ -1909,8 +1914,8 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
-    name: "RAR 및 7z ZIP 변환기",
-    slug: "rar-7z-to-zip-converter",
+    name: "RAR ZIP 변환기",
+    slug: "rar-to-zip-converter",
   },
   {
     category: "misc",

@@ -1,0 +1,17 @@
+{
+  "chooseFile": "7z dosyası seç",
+  "changeFile": "Başka bir arşiv seç",
+  "dropHint": "veya dosyayı buraya bırakın",
+  "privacy": "Dönüştürme sırasında arşiv cihazınızda kalır.",
+  "convert": "ZIP’e dönüştür",
+  "converting": "ZIP oluşturuluyor…",
+  "cancel": "İptal",
+  "ready": "ZIP hazır",
+  "files": "Dosyalar",
+  "download": "ZIP’i indir",
+  "unsupported": "Bir 7z arşivi seçin.",
+  "unreadable": "Arşivin tamamı okunamadı. Şifrelenmemiş ve tek dosyadan oluşan bir kopya deneyin.",
+  "unsafePath": "Arşivde ZIP içinde güvenli biçimde saklanamayan bir yol var.",
+  "failed": "ZIP oluşturulamadı. Yeniden deneyin.",
+  "skipped": "Sembolik bağlantılar ve diğer özel girdiler atlandı."
+}

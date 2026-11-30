@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Elegir un archivo RAR",
+  "changeFile": "Elegir otro archivo comprimido",
+  "dropHint": "o arrástralo aquí",
+  "privacy": "El archivo se queda en tu dispositivo durante la conversión.",
+  "convert": "Convertir a ZIP",
+  "converting": "Creando el ZIP…",
+  "cancel": "Cancelar",
+  "ready": "ZIP listo",
+  "files": "Archivos",
+  "download": "Descargar ZIP",
+  "unsupported": "Elige un archivo comprimido RAR.",
+  "unreadable": "No se pudo leer el archivo completo. Prueba con una copia sin cifrar guardada en un solo volumen.",
+  "unsafePath": "El archivo comprimido contiene una ruta que no se puede guardar de forma segura en un ZIP.",
+  "failed": "No se pudo crear el ZIP. Inténtalo de nuevo.",
+  "skipped": "Se omitieron los enlaces simbólicos y otras entradas especiales."
+}
