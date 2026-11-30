@@ -7,6 +7,7 @@
   "focus": "Tampilan fokus",
   "exitFocus": "Keluar dari tampilan fokus",
   "releaseFile": "Lepaskan untuk membuka file ini",
+  "csvConverter": "Konversi CSV ke Parquet",
   "drop": "Letakkan file Parquet di sini",
   "hint": "Periksa tipe bidang, jelajahi baris, dan ekspor ke CSV atau JSON.",
   "sample": "Coba file contoh",

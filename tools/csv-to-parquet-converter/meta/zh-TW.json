@@ -1,0 +1,4 @@
+{
+  "name": "CSV 轉 Parquet",
+  "description": "在瀏覽器中將 CSV 轉為 Apache Parquet。檢查並調整欄位型別、保留識別碼的前導零，再下載壓縮後的 Parquet 檔案。"
+}

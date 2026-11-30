@@ -7,6 +7,7 @@
   "focus": "Focusweergave",
   "exitFocus": "Focusweergave verlaten",
   "releaseFile": "Laat los om dit bestand te openen",
+  "csvConverter": "CSV naar Parquet converteren",
   "drop": "Sleep hier een Parquet-bestand naartoe",
   "hint": "Inspecteer veldtypen, blader door rijen en exporteer CSV of JSON.",
   "sample": "Voorbeeldbestand proberen",

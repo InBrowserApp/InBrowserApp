@@ -7,6 +7,7 @@
   "focus": "Paparan fokus",
   "exitFocus": "Keluar paparan fokus",
   "releaseFile": "Lepaskan untuk membuka fail ini",
+  "csvConverter": "Tukar CSV kepada Parquet",
   "drop": "Lepaskan fail Parquet di sini",
   "hint": "Periksa jenis medan, semak imbas baris dan eksport CSV atau JSON.",
   "sample": "Cuba fail contoh",

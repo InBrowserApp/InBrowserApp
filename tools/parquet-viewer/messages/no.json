@@ -7,6 +7,7 @@
   "focus": "Fokusvisning",
   "exitFocus": "Avslutt fokusvisning",
   "releaseFile": "Slipp for å åpne denne filen",
+  "csvConverter": "Konverter CSV til Parquet",
   "drop": "Slipp en Parquet-fil her",
   "hint": "Undersøk felttyper, bla gjennom rader og eksporter CSV eller JSON.",
   "sample": "Prøv eksempelfil",

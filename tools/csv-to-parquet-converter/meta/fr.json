@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur CSV en Parquet",
+  "description": "Convertissez un CSV en Apache Parquet compressé dans votre navigateur. Ajustez les types de colonnes et conservez les zéros initiaux des identifiants."
+}

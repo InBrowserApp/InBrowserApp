@@ -1,0 +1,4 @@
+{
+  "name": "CSV → Parquet 변환기",
+  "description": "브라우저에서 CSV를 Apache Parquet로 변환하세요. 열 유형을 확인하고 수정하여 식별자의 앞자리 0을 보존하고 압축된 Parquet 파일을 다운로드할 수 있습니다."
+}

@@ -7,6 +7,7 @@
   "focus": "Chế độ tập trung",
   "exitFocus": "Thoát chế độ tập trung",
   "releaseFile": "Thả để mở tệp này",
+  "csvConverter": "Chuyển CSV sang Parquet",
   "drop": "Thả tệp Parquet vào đây",
   "hint": "Kiểm tra kiểu trường, duyệt các hàng và xuất CSV hoặc JSON.",
   "sample": "Thử tệp mẫu",

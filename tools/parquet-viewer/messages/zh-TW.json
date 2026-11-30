@@ -7,6 +7,7 @@
   "focus": "專注檢視",
   "exitFocus": "結束專注檢視",
   "releaseFile": "放開以開啟此檔案",
+  "csvConverter": "將 CSV 轉為 Parquet",
   "drop": "將 Parquet 檔案拖放至此",
   "hint": "檢查欄位型別、瀏覽資料列，並匯出 CSV 或 JSON。",
   "sample": "試用範例檔案",

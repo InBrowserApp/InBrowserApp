@@ -1,0 +1,4 @@
+{
+  "name": "Konverter CSV ke Parquet",
+  "description": "Konversi CSV ke Apache Parquet di browser. Periksa dan ubah tipe kolom, pertahankan nol di awal ID, lalu unduh file Parquet terkompresi."
+}

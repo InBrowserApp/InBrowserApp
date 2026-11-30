@@ -7,6 +7,7 @@
   "focus": "Vue concentrée",
   "exitFocus": "Quitter la vue concentrée",
   "releaseFile": "Relâchez pour ouvrir ce fichier",
+  "csvConverter": "Convertir CSV en Parquet",
   "drop": "Déposez un fichier Parquet ici",
   "hint": "Inspectez les types de champs, parcourez les lignes et exportez en CSV ou JSON.",
   "sample": "Essayer un exemple",

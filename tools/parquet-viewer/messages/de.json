@@ -7,6 +7,7 @@
   "focus": "Fokusansicht",
   "exitFocus": "Fokusansicht verlassen",
   "releaseFile": "Loslassen, um diese Datei zu öffnen",
+  "csvConverter": "CSV in Parquet umwandeln",
   "drop": "Parquet-Datei hier ablegen",
   "hint": "Feldtypen prüfen, Zeilen durchsehen und CSV oder JSON exportieren.",
   "sample": "Beispieldatei ausprobieren",

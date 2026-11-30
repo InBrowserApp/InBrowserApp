@@ -12879,6 +12879,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "csv-to-parquet-converter",
+    category: "developer",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "csv",
+      "parquet",
+      "apache",
+      "converter",
+      "data",
+      "schema",
+      "column types",
+      "leading zeros",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل CSV إلى Parquet",
+        description:
+          "حوّل CSV إلى Apache Parquet في متصفحك. راجع أنواع الأعمدة وعدّلها، واحتفظ بالأصفار البادئة في المعرّفات، ثم نزّل ملف Parquet مضغوطًا.",
+      },
+      de: {
+        name: "CSV-zu-Parquet-Konverter",
+        description:
+          "CSV im Browser in Apache Parquet umwandeln. Spaltentypen prüfen und ändern, führende Nullen in IDs erhalten und eine komprimierte Parquet-Datei herunterladen.",
+      },
+      en: {
+        name: "CSV to Parquet Converter",
+        description:
+          "Convert CSV to Apache Parquet in your browser. Review and edit column types, preserve leading zeros in IDs, and download a compressed Parquet file.",
+      },
+      es: {
+        name: "Conversor de CSV a Parquet",
+        description:
+          "Convierte CSV a Apache Parquet en tu navegador. Revisa y cambia los tipos de columna, conserva los ceros a la izquierda de los identificadores y descarga un archivo Parquet comprimido.",
+      },
+      fr: {
+        name: "Convertisseur CSV en Parquet",
+        description:
+          "Convertissez un CSV en Apache Parquet compressé dans votre navigateur. Ajustez les types de colonnes et conservez les zéros initiaux des identifiants.",
+      },
+      he: {
+        name: "ממיר CSV ל-Parquet",
+        description:
+          "המרת CSV ל-Apache Parquet בדפדפן. בדיקה ושינוי של סוגי עמודות, שמירה על אפסים מובילים במזהים והורדת קובץ Parquet דחוס.",
+      },
+      hi: {
+        name: "CSV से Parquet कन्वर्टर",
+        description:
+          "ब्राउज़र में CSV को Apache Parquet में बदलें। कॉलम के प्रकार जाँचें और बदलें, आईडी के शुरुआती शून्य बनाए रखें और कंप्रेस की गई Parquet फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke Parquet",
+        description:
+          "Konversi CSV ke Apache Parquet di browser. Periksa dan ubah tipe kolom, pertahankan nol di awal ID, lalu unduh file Parquet terkompresi.",
+      },
+      it: {
+        name: "Convertitore da CSV a Parquet",
+        description:
+          "Converti CSV in Apache Parquet nel browser. Controlla e modifica i tipi delle colonne, conserva gli zeri iniziali degli identificatori e scarica un file Parquet compresso.",
+      },
+      ja: {
+        name: "CSV から Parquet への変換ツール",
+        description:
+          "ブラウザーで CSV を Apache Parquet に変換できます。列のデータ型を確認・変更し、ID の先頭のゼロを保持したまま、圧縮した Parquet ファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "CSV → Parquet 변환기",
+        description:
+          "브라우저에서 CSV를 Apache Parquet로 변환하세요. 열 유형을 확인하고 수정하여 식별자의 앞자리 0을 보존하고 압축된 Parquet 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CSV ke Parquet",
+        description:
+          "Tukar CSV kepada Apache Parquet dalam pelayar anda. Semak dan ubah jenis lajur, kekalkan sifar di hadapan pada ID dan muat turun fail Parquet termampat.",
+      },
+      nl: {
+        name: "CSV-naar-Parquet-converter",
+        description:
+          "Converteer CSV naar Apache Parquet in je browser. Controleer en wijzig kolomtypen, behoud voorloopnullen in identificatiecodes en download een gecomprimeerd Parquet-bestand.",
+      },
+      no: {
+        name: "CSV-til-Parquet-konverterer",
+        description:
+          "Konverter CSV til Apache Parquet i nettleseren. Kontroller og endre kolonnetyper, behold innledende nuller i ID-er og last ned en komprimert Parquet-fil.",
+      },
+      pl: {
+        name: "Konwerter CSV na Parquet",
+        description:
+          "Konwertuj CSV na Apache Parquet w przeglądarce. Sprawdź i zmień typy kolumn, zachowaj zera wiodące w identyfikatorach i pobierz skompresowany plik Parquet.",
+      },
+      pt: {
+        name: "Conversor de CSV para Parquet",
+        description:
+          "Converta CSV para Apache Parquet no navegador. Revise e altere os tipos das colunas, preserve zeros à esquerda em identificadores e baixe um arquivo Parquet compactado.",
+      },
+      ru: {
+        name: "Конвертер CSV в Parquet",
+        description:
+          "Преобразуйте CSV в Apache Parquet в браузере. Проверяйте и меняйте типы столбцов, сохраняйте ведущие нули в идентификаторах и скачивайте сжатый файл Parquet.",
+      },
+      sv: {
+        name: "Konverterare från CSV till Parquet",
+        description:
+          "Konvertera CSV till Apache Parquet i webbläsaren. Granska och ändra kolumntyper, bevara inledande nollor i identifierare och ladda ned en komprimerad Parquet-fil.",
+      },
+      th: {
+        name: "โปรแกรมแปลง CSV เป็น Parquet",
+        description:
+          "แปลง CSV เป็น Apache Parquet ในเบราว์เซอร์ ตรวจสอบและแก้ไขชนิดคอลัมน์ คงเลขศูนย์นำหน้าในรหัสระบุ และดาวน์โหลดไฟล์ Parquet ที่บีบอัดแล้ว",
+      },
+      tr: {
+        name: "CSV’den Parquet’e Dönüştürücü",
+        description:
+          "Tarayıcınızda CSV dosyalarını Apache Parquet biçimine dönüştürün. Sütun türlerini inceleyip düzenleyin, tanımlayıcıların başındaki sıfırları koruyun ve sıkıştırılmış Parquet dosyasını indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi CSV sang Parquet",
+        description:
+          "Chuyển đổi CSV sang Apache Parquet ngay trong trình duyệt. Kiểm tra và chỉnh kiểu dữ liệu của từng cột, giữ các số 0 ở đầu mã định danh và tải tệp Parquet đã nén xuống.",
+      },
+      "zh-CN": {
+        name: "CSV 转 Parquet",
+        description:
+          "在浏览器中将 CSV 转换为 Apache Parquet。检查并修改列类型，保留标识符的前导零，并下载压缩后的 Parquet 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 Parquet",
+        description:
+          "在瀏覽器中將 CSV 轉為 Apache Parquet。檢查並調整欄位型別、保留識別碼的前導零，再下載壓縮後的 Parquet 檔案。",
+      },
+    },
+  },
+  {
     slug: "csv-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",
