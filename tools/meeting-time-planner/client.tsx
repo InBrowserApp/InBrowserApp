@@ -93,14 +93,14 @@ export default function Client({
           </CardTitle>
         </CardHeader>
         <ToolPanelCardContent className="gap-4">
-          <div className="grid gap-3 sm:grid-cols-2">
-            <div className="grid gap-2">
+          <div className="grid gap-3 min-[360px]:grid-cols-2">
+            <div className="grid min-w-0 gap-2">
               <Label htmlFor={`${id}-date`}>{m.date}</Label>
               <Input
                 type="date"
                 id={`${id}-date`}
                 aria-describedby={`${id}-date-zone`}
-                className="h-10 min-w-0"
+                className="h-10 min-w-0 dark:[color-scheme:dark]"
                 value={date}
                 onChange={(event) => setDate(event.target.value)}
               />
@@ -113,8 +113,10 @@ export default function Client({
                 {dateAfter}
               </p>
             </div>
-            <div className="grid content-start gap-2">
-              <Label htmlFor={`${id}-duration`}>{m.duration}</Label>
+            <div className="grid min-w-0 content-start gap-2">
+              <Label className="wrap-anywhere" htmlFor={`${id}-duration`}>
+                {m.duration}
+              </Label>
               <select
                 id={`${id}-duration`}
                 className="h-10 w-full min-w-0 rounded-lg border border-input bg-transparent px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 dark:bg-input/30"
@@ -165,7 +167,7 @@ export default function Client({
                       type="time"
                       value={row[field]}
                       aria-invalid={!toHours(row)}
-                      className="h-10 min-w-0"
+                      className="h-10 min-w-0 dark:[color-scheme:dark]"
                       onChange={(event) =>
                         update(row.id, { [field]: event.target.value })
                       }

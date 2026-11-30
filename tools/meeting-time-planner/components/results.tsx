@@ -5,7 +5,11 @@ import {
   ToolPanelCard,
   ToolPanelCardContent,
 } from "@workspace/ui/components/tool/tool-panel-card"
-import { CardHeader, CardTitle } from "@workspace/ui/components/ui/card"
+import {
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@workspace/ui/components/ui/card"
 import { ChevronDown } from "@workspace/ui/icons"
 import { meetingEnd } from "../overlap"
 import { zoneName, type CityNames } from "../zones"
@@ -18,8 +22,40 @@ function timeFormatter(lang: string, timeZone: string) {
     timeZone,
     hour: "numeric",
     minute: "2-digit",
+  })
+}
+
+function offsetFormatter(timeZone: string) {
+  return new Intl.DateTimeFormat("en", {
+    timeZone,
     timeZoneName: "shortOffset",
   })
+}
+
+function offsetAt(formatter: Intl.DateTimeFormat, instant: number) {
+  return formatter
+    .formatToParts(instant)
+    .find(({ type }) => type === "timeZoneName")?.value
+}
+
+type ClockLabel = { value: string; offset?: string }
+
+function Clock({ value, offset }: ClockLabel) {
+  return (
+    <span>
+      <bdi>{value}</bdi>
+      {offset && (
+        <>
+          {" "}
+          <bdi dir="ltr">{offset}</bdi>
+        </>
+      )}
+    </span>
+  )
+}
+
+function copyClock({ value, offset }: ClockLabel) {
+  return offset ? `${value} ${offset}` : value
 }
 
 function localTimes(lang: string, zone: string, start: number, end: number) {
@@ -31,10 +67,22 @@ function localTimes(lang: string, zone: string, start: number, end: number) {
     day: "numeric",
   })
   const clock = timeFormatter(lang, zone)
+  const offsets = offsetFormatter(zone)
   const date = calendar.format(start)
   const endDate = calendar.format(end)
-  const range = `${clock.format(start)} – ${endDate === date ? "" : endDate + ", "}${clock.format(end)}`
-  return { date, range }
+  const startOffset = offsetAt(offsets, start)
+  const endOffset = offsetAt(offsets, end)
+  return {
+    date,
+    from: {
+      value: clock.format(start),
+      offset: startOffset === endOffset ? undefined : startOffset,
+    },
+    to: {
+      value: (endDate === date ? "" : endDate + ", ") + clock.format(end),
+      offset: endOffset,
+    },
+  }
 }
 
 export function Results({
@@ -59,7 +107,17 @@ export function Results({
   const start =
     choice !== undefined && starts.includes(choice) ? choice : starts[0]
   const anchor = zones[0]!
-  const clock = useMemo(() => timeFormatter(lang, anchor), [lang, anchor])
+  const { clock, offsets, commonOffset } = useMemo(() => {
+    const here = offsetFormatter(anchor)
+    const offsets = new Map(starts.map((time) => [time, offsetAt(here, time)]))
+    const distinct = new Set(offsets.values())
+    return {
+      clock: timeFormatter(lang, anchor),
+      offsets,
+      commonOffset:
+        distinct.size === 1 ? distinct.values().next().value : undefined,
+    }
+  }, [lang, anchor, starts])
   const local =
     start === undefined
       ? []
@@ -68,7 +126,10 @@ export function Results({
           ...localTimes(lang, zone, start, meetingEnd(start, duration)),
         }))
   const copy = local
-    .map(({ name, date, range }) => `${name}, ${date}, ${range}`)
+    .map(
+      ({ name, date, from, to }) =>
+        `${name}, ${date}, ${copyClock(from)} – ${copyClock(to)}`
+    )
     .join("\n")
 
   return (
@@ -77,6 +138,17 @@ export function Results({
         <CardTitle>
           <h2>{m.suggestions}</h2>
         </CardTitle>
+        {start !== undefined && (
+          <CardDescription>
+            <bdi>{zoneName(anchor, cityNames)}</bdi>
+            {commonOffset && (
+              <>
+                {" "}
+                · <bdi dir="ltr">{commonOffset}</bdi>
+              </>
+            )}
+          </CardDescription>
+        )}
       </CardHeader>
       <ToolPanelCardContent className="gap-4">
         <div
@@ -101,7 +173,10 @@ export function Results({
                     className="min-h-10"
                     onClick={() => setChoice(time)}
                   >
-                    <bdi>{clock.format(time)}</bdi>
+                    <Clock
+                      value={clock.format(time)}
+                      offset={commonOffset ? undefined : offsets.get(time)}
+                    />
                   </Button>
                 </li>
               ))}
@@ -121,7 +196,7 @@ export function Results({
             <div className="space-y-2 border-t pt-4">
               <h3 className="font-medium">{m.localTimes}</h3>
               <dl className="divide-y rounded-lg border">
-                {local.map(({ name, date, range }, index) => (
+                {local.map(({ name, date, from, to }, index) => (
                   <div key={index} className="px-3 py-2">
                     <dt className="text-sm font-medium">
                       <bdi>{name}</bdi>
@@ -130,7 +205,9 @@ export function Results({
                       <bdi>{date}</bdi>
                     </dd>
                     <dd className="mt-0.5 text-sm font-medium wrap-anywhere">
-                      <bdi>{range}</bdi>
+                      <Clock {...from} />
+                      {" – "}
+                      <Clock {...to} />
                     </dd>
                   </div>
                 ))}

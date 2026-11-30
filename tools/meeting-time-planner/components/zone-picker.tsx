@@ -80,6 +80,7 @@ export function ZonePicker({
       </PopoverTrigger>
       <PopoverContent
         align="start"
+        collisionPadding={12}
         aria-label={m.searchZone}
         className="flex max-h-(--radix-popover-content-available-height) w-[min(22rem,calc(100vw-2rem))] flex-col gap-2 p-2"
       >
