@@ -394,6 +394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "עיצוב טקסט בסינית",
+    slug: "chinese-text-formatter",
+  },
+  {
+    category: "text",
     name: "ממיר מסינית לפיניין",
     slug: "chinese-to-pinyin",
   },

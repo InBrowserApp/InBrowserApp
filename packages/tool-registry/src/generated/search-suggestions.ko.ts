@@ -394,6 +394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "중국어 문장 서식 정리",
+    slug: "chinese-text-formatter",
+  },
+  {
+    category: "text",
     name: "중국어 병음 변환기",
     slug: "chinese-to-pinyin",
   },

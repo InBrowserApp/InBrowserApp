@@ -394,6 +394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Pemformat Teks Cina",
+    slug: "chinese-text-formatter",
+  },
+  {
+    category: "text",
     name: "Penukar Aksara Cina kepada Pinyin",
     slug: "chinese-to-pinyin",
   },

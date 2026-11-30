@@ -1,0 +1,12 @@
+{
+  "input": "Originaltext",
+  "inputPlaceholder": "Chinesischen Text hier einfügen",
+  "example": "Beispiel ausprobieren",
+  "output": "Formatierter Text",
+  "outputPlaceholder": "Hier erscheint der formatierte Text",
+  "mixedSpacing": "Leerzeichen zwischen chinesischen Zeichen und lateinischen Buchstaben oder Ziffern",
+  "punctuationSpacing": "Abstände an chinesischen Satzzeichen bereinigen",
+  "copy": "Formatierten Text kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

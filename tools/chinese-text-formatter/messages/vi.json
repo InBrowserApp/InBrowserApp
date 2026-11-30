@@ -1,0 +1,12 @@
+{
+  "input": "Văn bản gốc",
+  "inputPlaceholder": "Dán văn bản tiếng Trung vào đây",
+  "example": "Thử ví dụ",
+  "output": "Văn bản đã định dạng",
+  "outputPlaceholder": "Văn bản đã định dạng sẽ xuất hiện tại đây",
+  "mixedSpacing": "Thêm khoảng trắng giữa chữ Hán và chữ Latinh hoặc chữ số",
+  "punctuationSpacing": "Chỉnh khoảng trắng quanh dấu câu tiếng Trung",
+  "copy": "Sao chép văn bản đã định dạng",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép"
+}

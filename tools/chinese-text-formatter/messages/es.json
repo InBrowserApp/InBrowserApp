@@ -1,0 +1,12 @@
+{
+  "input": "Texto original",
+  "inputPlaceholder": "Pega aquí el texto en chino",
+  "example": "Probar con un ejemplo",
+  "output": "Texto formateado",
+  "outputPlaceholder": "Aquí aparecerá el texto formateado",
+  "mixedSpacing": "Separar caracteres chinos de letras latinas o cifras",
+  "punctuationSpacing": "Ajustar espacios alrededor de la puntuación china",
+  "copy": "Copiar texto formateado",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

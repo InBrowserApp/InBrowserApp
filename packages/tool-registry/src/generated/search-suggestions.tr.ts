@@ -394,6 +394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Çince Metin Biçimlendirici",
+    slug: "chinese-text-formatter",
+  },
+  {
+    category: "text",
     name: "Çinceden Pinyin’e Dönüştürücü",
     slug: "chinese-to-pinyin",
   },

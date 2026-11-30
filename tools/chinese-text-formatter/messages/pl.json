@@ -1,0 +1,12 @@
+{
+  "input": "Tekst oryginalny",
+  "inputPlaceholder": "Wklej tutaj tekst chiński",
+  "example": "Wypróbuj przykład",
+  "output": "Tekst po sformatowaniu",
+  "outputPlaceholder": "Tutaj pojawi się sformatowany tekst",
+  "mixedSpacing": "Dodaj spacje między chińskimi znakami a łacińskimi literami lub cyframi",
+  "punctuationSpacing": "Usuń zbędne spacje przy chińskich znakach interpunkcyjnych",
+  "copy": "Skopiuj sformatowany tekst",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

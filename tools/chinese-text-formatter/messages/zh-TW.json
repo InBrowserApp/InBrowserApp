@@ -1,0 +1,12 @@
+{
+  "input": "原始文字",
+  "inputPlaceholder": "在這裡貼上中文文字",
+  "example": "試用範例",
+  "output": "排版後的文字",
+  "outputPlaceholder": "排版後的文字會顯示在這裡",
+  "mixedSpacing": "在漢字與拉丁字母或數字之間加空格",
+  "punctuationSpacing": "整理中文標點周圍的空格",
+  "copy": "複製排版結果",
+  "copied": "已複製",
+  "copyFailed": "無法複製"
+}

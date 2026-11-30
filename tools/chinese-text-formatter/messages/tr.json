@@ -1,0 +1,12 @@
+{
+  "input": "Özgün metin",
+  "inputPlaceholder": "Çince metni buraya yapıştırın",
+  "example": "Örneği dene",
+  "output": "Biçimlendirilmiş metin",
+  "outputPlaceholder": "Biçimlendirilmiş metin burada görünür",
+  "mixedSpacing": "Çince karakterlerle Latin harfleri veya rakamlar arasına boşluk ekle",
+  "punctuationSpacing": "Çince noktalama işaretlerinin çevresindeki fazla boşlukları kaldır",
+  "copy": "Biçimlendirilmiş metni kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

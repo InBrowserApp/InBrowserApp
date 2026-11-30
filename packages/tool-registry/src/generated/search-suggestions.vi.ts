@@ -394,6 +394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Công cụ định dạng văn bản tiếng Trung",
+    slug: "chinese-text-formatter",
+  },
+  {
+    category: "text",
     name: "Chuyển chữ Hán sang Pinyin",
     slug: "chinese-to-pinyin",
   },

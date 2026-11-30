@@ -1,0 +1,12 @@
+{
+  "input": "元のテキスト",
+  "inputPlaceholder": "ここに中国語のテキストを貼り付け",
+  "example": "サンプルを試す",
+  "output": "整形後のテキスト",
+  "outputPlaceholder": "ここに整形後のテキストが表示されます",
+  "mixedSpacing": "漢字とラテン文字・数字の間に空白を入れる",
+  "punctuationSpacing": "中国語の句読点の前後の空白を整える",
+  "copy": "整形後のテキストをコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした"
+}

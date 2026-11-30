@@ -85,6 +85,7 @@
     "@tool/cbz-to-pdf-converter": "workspace:*",
     "@tool/certificate-public-key-parser": "workspace:*",
     "@tool/chinese-text-converter": "workspace:*",
+    "@tool/chinese-text-formatter": "workspace:*",
     "@tool/chinese-to-pinyin": "workspace:*",
     "@tool/chinese-uppercase-number-converter": "workspace:*",
     "@tool/chm-to-pdf-converter": "workspace:*",

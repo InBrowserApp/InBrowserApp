@@ -10060,6 +10060,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "chinese-text-formatter",
+    category: "text",
+    icon: "text",
+    tags: [
+      "chinese",
+      "typography",
+      "format",
+      "spacing",
+      "punctuation",
+      "markdown",
+      "hanzi",
+    ],
+    locales: {
+      ar: {
+        name: "منسّق النصوص الصينية",
+        description:
+          "أضف مسافات بين المحارف الصينية والحروف اللاتينية أو الأرقام، واضبط المسافات حول علامات الترقيم الصينية. عاين النص المنسّق وانسخه في متصفحك.",
+      },
+      de: {
+        name: "Chinesischen Text formatieren",
+        description:
+          "Setze Leerzeichen zwischen chinesische Schriftzeichen und lateinische Buchstaben oder Ziffern. Bereinige Abstände an chinesischen Satzzeichen. Das Ergebnis kannst du im Browser prüfen und kopieren.",
+      },
+      en: {
+        name: "Chinese Text Formatter",
+        description:
+          "Put spaces between Chinese characters and Latin letters or numbers, and tidy spaces around Chinese punctuation. Preview and copy formatted text in your browser.",
+      },
+      es: {
+        name: "Formateador de texto en chino",
+        description:
+          "Añade espacios entre caracteres chinos y letras latinas o números, y corrige el espaciado alrededor de la puntuación china. Revisa y copia el texto formateado en el navegador.",
+      },
+      fr: {
+        name: "Mise en forme du texte chinois",
+        description:
+          "Insérez des espaces entre les caractères chinois et les lettres latines ou les chiffres. Ajustez les espaces autour de la ponctuation chinoise, puis vérifiez et copiez le texte dans votre navigateur.",
+      },
+      he: {
+        name: "עיצוב טקסט בסינית",
+        description:
+          "הוסיפו רווחים בין תווים סיניים לאותיות לטיניות או לספרות, וסדרו את הריווח סביב סימני הפיסוק בסינית. בדקו והעתיקו את הטקסט המעוצב בדפדפן.",
+      },
+      hi: {
+        name: "चीनी टेक्स्ट फ़ॉर्मैटर",
+        description:
+          "चीनी वर्णों और लैटिन अक्षरों या अंकों के बीच स्पेस जोड़ें और चीनी विराम चिह्नों के आसपास की स्पेसिंग ठीक करें। अपने ब्राउज़र में फ़ॉर्मैट किया हुआ टेक्स्ट देखें और कॉपी करें।",
+      },
+      id: {
+        name: "Pemformat Teks Bahasa Mandarin",
+        description:
+          "Tambahkan spasi antara aksara Han dan huruf Latin atau angka, lalu rapikan spasi di sekitar tanda baca Mandarin. Pratinjau dan salin teks yang telah diformat di browser.",
+      },
+      it: {
+        name: "Formattatore di testo cinese",
+        description:
+          "Inserisci spazi tra i caratteri cinesi e le lettere latine o i numeri e sistema gli spazi intorno alla punteggiatura cinese. Controlla e copia il testo formattato nel browser.",
+      },
+      ja: {
+        name: "中国語テキスト整形ツール",
+        description:
+          "漢字とラテン文字・数字の間に空白を入れ、中国語の句読点の前後を整えます。整形後のテキストをブラウザー内で確認し、コピーできます。",
+      },
+      ko: {
+        name: "중국어 문장 서식 정리",
+        description:
+          "중국어 한자와 로마자 또는 숫자 사이에 공백을 넣고 중국어 문장부호 주변의 공백을 정리하세요. 브라우저에서 결과를 확인하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemformat Teks Cina",
+        description:
+          "Tambahkan ruang antara aksara Cina dengan huruf Latin atau angka, dan kemaskan ruang di sekitar tanda baca Cina. Pratonton dan salin teks berformat dalam pelayar.",
+      },
+      nl: {
+        name: "Chinese tekst opmaken",
+        description:
+          "Voeg spaties toe tussen Chinese tekens en Latijnse letters of cijfers. Verwijder overtollige spaties rond Chinese leestekens. Bekijk en kopieer het resultaat in je browser.",
+      },
+      no: {
+        name: "Formater kinesisk tekst",
+        description:
+          "Sett inn mellomrom mellom kinesiske tegn og latinske bokstaver eller sifre. Rydd opp i mellomrom rundt kinesiske skilletegn, se resultatet og kopier det i nettleseren.",
+      },
+      pl: {
+        name: "Formatowanie tekstu chińskiego",
+        description:
+          "Dodaj spacje między chińskimi znakami a literami łacińskimi lub cyframi i usuń nadmiarowe spacje wokół chińskiej interpunkcji. Sprawdź i skopiuj wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Formatador de texto em chinês",
+        description:
+          "Insira espaços entre caracteres chineses e letras latinas ou números e ajuste os espaços em torno da pontuação chinesa. Confira e copie o texto formatado no navegador.",
+      },
+      ru: {
+        name: "Форматирование китайского текста",
+        description:
+          "Добавляйте пробелы между китайскими иероглифами и латинскими буквами или цифрами. Убирайте лишние пробелы возле китайских знаков препинания, просматривайте и копируйте результат в браузере.",
+      },
+      sv: {
+        name: "Formatera kinesisk text",
+        description:
+          "Lägg till mellanslag mellan kinesiska tecken och latinska bokstäver eller siffror. Ta bort överflödiga mellanslag runt kinesiska skiljetecken. Granska och kopiera resultatet i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือจัดรูปแบบข้อความภาษาจีน",
+        description:
+          "เติมช่องว่างระหว่างอักษรจีนกับอักษรละตินหรือตัวเลข และจัดช่องว่างรอบเครื่องหมายวรรคตอนจีน ดูตัวอย่างและคัดลอกข้อความที่จัดรูปแบบแล้วในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Çince Metin Biçimlendirici",
+        description:
+          "Çince karakterlerle Latin harfleri veya rakamlar arasına boşluk ekleyin ve Çince noktalama işaretlerinin çevresindeki fazla boşlukları kaldırın. Sonucu tarayıcınızda önizleyip kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ định dạng văn bản tiếng Trung",
+        description:
+          "Thêm khoảng trắng giữa chữ Hán và chữ cái Latinh hoặc chữ số, đồng thời chỉnh khoảng trắng quanh dấu câu tiếng Trung. Xem trước và sao chép kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "中文排版工具",
+        description:
+          "在汉字与拉丁字母或数字之间添加空格，清理中文标点周围的多余空格。在浏览器中预览并复制排版后的文本。",
+      },
+      "zh-TW": {
+        name: "中文排版工具",
+        description:
+          "在漢字與拉丁字母或數字之間加空格，並整理中文標點周圍的空格。在瀏覽器中預覽並複製排版後的文字。",
+      },
+    },
+  },
+  {
     slug: "chinese-to-pinyin",
     category: "text",
     icon: "languages",
@@ -74296,6 +74427,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "繁簡轉換器",
         description:
           "在瀏覽器內將簡體轉繁體、繁體轉簡體。可選擇通用繁體、台灣字形（可一併轉換台灣用語）或香港字形。",
+      },
+    },
+  },
+  "chinese-text-formatter": {
+    slug: "chinese-text-formatter",
+    category: "text",
+    icon: "text",
+    tags: [
+      "chinese",
+      "typography",
+      "format",
+      "spacing",
+      "punctuation",
+      "markdown",
+      "hanzi",
+    ],
+    locales: {
+      ar: {
+        name: "منسّق النصوص الصينية",
+        description:
+          "أضف مسافات بين المحارف الصينية والحروف اللاتينية أو الأرقام، واضبط المسافات حول علامات الترقيم الصينية. عاين النص المنسّق وانسخه في متصفحك.",
+      },
+      de: {
+        name: "Chinesischen Text formatieren",
+        description:
+          "Setze Leerzeichen zwischen chinesische Schriftzeichen und lateinische Buchstaben oder Ziffern. Bereinige Abstände an chinesischen Satzzeichen. Das Ergebnis kannst du im Browser prüfen und kopieren.",
+      },
+      en: {
+        name: "Chinese Text Formatter",
+        description:
+          "Put spaces between Chinese characters and Latin letters or numbers, and tidy spaces around Chinese punctuation. Preview and copy formatted text in your browser.",
+      },
+      es: {
+        name: "Formateador de texto en chino",
+        description:
+          "Añade espacios entre caracteres chinos y letras latinas o números, y corrige el espaciado alrededor de la puntuación china. Revisa y copia el texto formateado en el navegador.",
+      },
+      fr: {
+        name: "Mise en forme du texte chinois",
+        description:
+          "Insérez des espaces entre les caractères chinois et les lettres latines ou les chiffres. Ajustez les espaces autour de la ponctuation chinoise, puis vérifiez et copiez le texte dans votre navigateur.",
+      },
+      he: {
+        name: "עיצוב טקסט בסינית",
+        description:
+          "הוסיפו רווחים בין תווים סיניים לאותיות לטיניות או לספרות, וסדרו את הריווח סביב סימני הפיסוק בסינית. בדקו והעתיקו את הטקסט המעוצב בדפדפן.",
+      },
+      hi: {
+        name: "चीनी टेक्स्ट फ़ॉर्मैटर",
+        description:
+          "चीनी वर्णों और लैटिन अक्षरों या अंकों के बीच स्पेस जोड़ें और चीनी विराम चिह्नों के आसपास की स्पेसिंग ठीक करें। अपने ब्राउज़र में फ़ॉर्मैट किया हुआ टेक्स्ट देखें और कॉपी करें।",
+      },
+      id: {
+        name: "Pemformat Teks Bahasa Mandarin",
+        description:
+          "Tambahkan spasi antara aksara Han dan huruf Latin atau angka, lalu rapikan spasi di sekitar tanda baca Mandarin. Pratinjau dan salin teks yang telah diformat di browser.",
+      },
+      it: {
+        name: "Formattatore di testo cinese",
+        description:
+          "Inserisci spazi tra i caratteri cinesi e le lettere latine o i numeri e sistema gli spazi intorno alla punteggiatura cinese. Controlla e copia il testo formattato nel browser.",
+      },
+      ja: {
+        name: "中国語テキスト整形ツール",
+        description:
+          "漢字とラテン文字・数字の間に空白を入れ、中国語の句読点の前後を整えます。整形後のテキストをブラウザー内で確認し、コピーできます。",
+      },
+      ko: {
+        name: "중국어 문장 서식 정리",
+        description:
+          "중국어 한자와 로마자 또는 숫자 사이에 공백을 넣고 중국어 문장부호 주변의 공백을 정리하세요. 브라우저에서 결과를 확인하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemformat Teks Cina",
+        description:
+          "Tambahkan ruang antara aksara Cina dengan huruf Latin atau angka, dan kemaskan ruang di sekitar tanda baca Cina. Pratonton dan salin teks berformat dalam pelayar.",
+      },
+      nl: {
+        name: "Chinese tekst opmaken",
+        description:
+          "Voeg spaties toe tussen Chinese tekens en Latijnse letters of cijfers. Verwijder overtollige spaties rond Chinese leestekens. Bekijk en kopieer het resultaat in je browser.",
+      },
+      no: {
+        name: "Formater kinesisk tekst",
+        description:
+          "Sett inn mellomrom mellom kinesiske tegn og latinske bokstaver eller sifre. Rydd opp i mellomrom rundt kinesiske skilletegn, se resultatet og kopier det i nettleseren.",
+      },
+      pl: {
+        name: "Formatowanie tekstu chińskiego",
+        description:
+          "Dodaj spacje między chińskimi znakami a literami łacińskimi lub cyframi i usuń nadmiarowe spacje wokół chińskiej interpunkcji. Sprawdź i skopiuj wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Formatador de texto em chinês",
+        description:
+          "Insira espaços entre caracteres chineses e letras latinas ou números e ajuste os espaços em torno da pontuação chinesa. Confira e copie o texto formatado no navegador.",
+      },
+      ru: {
+        name: "Форматирование китайского текста",
+        description:
+          "Добавляйте пробелы между китайскими иероглифами и латинскими буквами или цифрами. Убирайте лишние пробелы возле китайских знаков препинания, просматривайте и копируйте результат в браузере.",
+      },
+      sv: {
+        name: "Formatera kinesisk text",
+        description:
+          "Lägg till mellanslag mellan kinesiska tecken och latinska bokstäver eller siffror. Ta bort överflödiga mellanslag runt kinesiska skiljetecken. Granska och kopiera resultatet i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือจัดรูปแบบข้อความภาษาจีน",
+        description:
+          "เติมช่องว่างระหว่างอักษรจีนกับอักษรละตินหรือตัวเลข และจัดช่องว่างรอบเครื่องหมายวรรคตอนจีน ดูตัวอย่างและคัดลอกข้อความที่จัดรูปแบบแล้วในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Çince Metin Biçimlendirici",
+        description:
+          "Çince karakterlerle Latin harfleri veya rakamlar arasına boşluk ekleyin ve Çince noktalama işaretlerinin çevresindeki fazla boşlukları kaldırın. Sonucu tarayıcınızda önizleyip kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ định dạng văn bản tiếng Trung",
+        description:
+          "Thêm khoảng trắng giữa chữ Hán và chữ cái Latinh hoặc chữ số, đồng thời chỉnh khoảng trắng quanh dấu câu tiếng Trung. Xem trước và sao chép kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "中文排版工具",
+        description:
+          "在汉字与拉丁字母或数字之间添加空格，清理中文标点周围的多余空格。在浏览器中预览并复制排版后的文本。",
+      },
+      "zh-TW": {
+        name: "中文排版工具",
+        description:
+          "在漢字與拉丁字母或數字之間加空格，並整理中文標點周圍的空格。在瀏覽器中預覽並複製排版後的文字。",
       },
     },
   },

@@ -1,0 +1,12 @@
+{
+  "input": "Teks asal",
+  "inputPlaceholder": "Tampal teks Cina di sini",
+  "example": "Cuba contoh",
+  "output": "Teks yang telah diformat",
+  "outputPlaceholder": "Teks yang telah diformat dipaparkan di sini",
+  "mixedSpacing": "Letak ruang antara aksara Cina dengan huruf Latin atau angka",
+  "punctuationSpacing": "Kemaskan ruang di sekitar tanda baca Cina",
+  "copy": "Salin teks yang telah diformat",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}
