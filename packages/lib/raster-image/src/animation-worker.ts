@@ -11,6 +11,7 @@ export type AnimationRequest = {
 export type AnimationResult = {
   animation: Blob
   poster: Blob
+  playback?: Blob
 }
 
 export async function renderAnimationFrames(

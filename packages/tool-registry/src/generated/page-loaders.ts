@@ -19,6 +19,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "aes-decryptor": () => import("@tool/aes-decryptor/page"),
   "aes-encryptor": () => import("@tool/aes-encryptor/page"),
   "ai-image-upscaler": () => import("@tool/ai-image-upscaler/page"),
+  "animated-avif-converter": () => import("@tool/animated-avif-converter/page"),
   "animated-webp-maker": () => import("@tool/animated-webp-maker/page"),
   "animated-webp-to-apng-converter": () =>
     import("@tool/animated-webp-to-apng-converter/page"),

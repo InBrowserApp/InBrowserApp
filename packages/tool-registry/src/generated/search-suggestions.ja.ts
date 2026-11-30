@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "アニメーション AVIF 変換ツール",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "アニメーション WebP 作成ツール",
     slug: "animated-webp-maker",
   },

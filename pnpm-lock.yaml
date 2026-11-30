@@ -197,6 +197,9 @@ catalogs:
     '@aws-sdk/s3-request-presigner':
       specifier: 3.1174.0
       version: 3.1174.0
+    '@bjorn3/browser_wasi_shim':
+      specifier: 0.4.2
+      version: 0.4.2
     '@citation-js/core':
       specifier: 0.9.0
       version: 0.9.0
@@ -2179,6 +2182,9 @@ importers:
 
   packages/lib/raster-image:
     dependencies:
+      '@bjorn3/browser_wasi_shim':
+        specifier: 'catalog:'
+        version: 0.4.2
       '@imagemagick/magick-wasm':
         specifier: 'catalog:'
         version: 0.0.46
@@ -2191,6 +2197,9 @@ importers:
       gifenc:
         specifier: 'catalog:'
         version: 1.0.3
+      gifuct-js:
+        specifier: 'catalog:'
+        version: 2.1.2
     devDependencies:
       vitest:
         specifier: 'catalog:'
@@ -2360,6 +2369,9 @@ importers:
       '@tool/ai-image-upscaler':
         specifier: workspace:*
         version: link:../../tools/ai-image-upscaler
+      '@tool/animated-avif-converter':
+        specifier: workspace:*
+        version: link:../../tools/animated-avif-converter
       '@tool/animated-webp-maker':
         specifier: workspace:*
         version: link:../../tools/animated-webp-maker
@@ -4213,6 +4225,24 @@ importers:
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/animated-avif-converter:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
 
   tools/animated-webp-maker:
     dependencies:
@@ -18052,6 +18082,9 @@ packages:
     resolution: {integrity: sha512-6zABk/ECA/QYSCQ1NGiVwwbQerUCZ+TQbp64Q3AgmfNvurHH0j8TtXa1qbShXA6qqkpAj4V5W8pP6mLe1mcMqA==}
     engines: {node: '>=18'}
 
+  '@bjorn3/browser_wasi_shim@0.4.2':
+    resolution: {integrity: sha512-/iHkCVUG3VbcbmEHn5iIUpIrh7a7WPiwZ3sHy4HZKZzBdSadwdddYDZAII2zBvQYV0Lfi8naZngPCN7WPHI/hA==}
+
   '@borewit/text-codec@0.2.3':
     resolution: {integrity: sha512-49CycTz1aAZmvFcwkeFyhud1HUmRIB5Tabf7ALV+VA4Iu85MTfz2cUwzPagMFAdVBvrWdkCxG67I30tUwwpKsw==}
 
@@ -27459,6 +27492,8 @@ snapshots:
       '@babel/helper-validator-identifier': 7.29.7
 
   '@bcoe/v8-coverage@1.0.2': {}
+
+  '@bjorn3/browser_wasi_shim@0.4.2': {}
 
   '@borewit/text-codec@0.2.3': {}
 

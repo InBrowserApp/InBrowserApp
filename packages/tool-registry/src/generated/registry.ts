@@ -1444,6 +1444,129 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "animated-avif-converter",
+    category: "image",
+    icon: "film",
+    tags: ["image", "animation", "avif", "gif", "apng", "webp", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل AVIF المتحرك",
+        description:
+          "حوّل الصور المتحركة بين AVIF وGIF وAPNG وWebP في متصفحك. اختر صيغة الإخراج، ثم شغّل المعاينة ونزّل الملف.",
+      },
+      de: {
+        name: "Konverter für animiertes AVIF",
+        description:
+          "Wandle animiertes AVIF, GIF, APNG und animiertes WebP im Browser ineinander um. Wähle ein Ausgabeformat, spiele die Vorschau ab und lade die Animation herunter.",
+      },
+      en: {
+        name: "Animated AVIF Converter",
+        description:
+          "Convert between animated AVIF, GIF, APNG, and animated WebP in your browser. Choose an output format, preview the animation, and download it.",
+      },
+      es: {
+        name: "Convertidor de AVIF animado",
+        description:
+          "Convierte entre AVIF animado, GIF, APNG y WebP animado en tu navegador. Elige el formato de salida, reproduce la vista previa y descarga la animación.",
+      },
+      fr: {
+        name: "Convertisseur d’AVIF animé",
+        description:
+          "Convertissez des animations entre AVIF, GIF, APNG et WebP dans votre navigateur. Choisissez le format de sortie, lancez l’aperçu et téléchargez l’animation.",
+      },
+      he: {
+        name: "ממיר AVIF מונפש",
+        description:
+          "המרת אנימציות בין הפורמטים AVIF, GIF, APNG ו־WebP בדפדפן. בוחרים פורמט יעד, צופים בתצוגה המקדימה ומורידים את הקובץ.",
+      },
+      hi: {
+        name: "ऐनिमेटेड AVIF कन्वर्टर",
+        description:
+          "ब्राउज़र में ऐनिमेटेड AVIF, GIF, APNG और ऐनिमेटेड WebP के बीच कन्वर्ट करें। आउटपुट फ़ॉर्मैट चुनें, ऐनिमेशन का प्रीव्यू देखें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter AVIF Animasi",
+        description:
+          "Konversi antarformat AVIF animasi, GIF, APNG, dan WebP animasi di browser. Pilih format hasil, putar pratinjau, lalu unduh animasinya.",
+      },
+      it: {
+        name: "Convertitore per AVIF animati",
+        description:
+          "Converti animazioni tra AVIF, GIF, APNG e WebP nel browser. Scegli il formato di output, riproduci l’anteprima e scarica l’animazione.",
+      },
+      ja: {
+        name: "アニメーション AVIF 変換ツール",
+        description:
+          "アニメーション AVIF、GIF、APNG、アニメーション WebP をブラウザで相互変換。出力形式を選び、動きをプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "애니메이션 AVIF 변환기",
+        description:
+          "브라우저에서 애니메이션 AVIF, GIF, APNG, 애니메이션 WebP를 서로 변환하세요. 원하는 형식을 선택하고 애니메이션을 미리 본 뒤 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar AVIF Beranimasi",
+        description:
+          "Tukar antara AVIF beranimasi, GIF, APNG dan WebP beranimasi dalam pelayar. Pilih format hasil, mainkan pratonton dan muat turun animasi.",
+      },
+      nl: {
+        name: "Geanimeerde AVIF omzetten",
+        description:
+          "Zet geanimeerde AVIF, GIF, APNG en geanimeerde WebP in je browser naar elkaar om. Kies een uitvoerformaat, bekijk de animatie en download het resultaat.",
+      },
+      no: {
+        name: "Konverter animert AVIF",
+        description:
+          "Konverter mellom animert AVIF, GIF, APNG og animert WebP i nettleseren. Velg utdataformat, forhåndsvis animasjonen og last den ned.",
+      },
+      pl: {
+        name: "Konwerter animowanego AVIF",
+        description:
+          "Konwertuj animacje między formatami AVIF, GIF, APNG i WebP bezpośrednio w przeglądarce. Wybierz format wyjściowy, odtwórz podgląd i pobierz plik.",
+      },
+      pt: {
+        name: "Conversor de AVIF animado",
+        description:
+          "Converta entre AVIF animado, GIF, APNG e WebP animado no navegador. Escolha o formato de saída, reproduza a prévia e baixe a animação.",
+      },
+      ru: {
+        name: "Конвертер анимированного AVIF",
+        description:
+          "Преобразуйте анимированные изображения между AVIF, GIF, APNG и WebP прямо в браузере. Выберите выходной формат, просмотрите и скачайте анимацию.",
+      },
+      sv: {
+        name: "Konvertera animerad AVIF",
+        description:
+          "Konvertera mellan animerad AVIF, GIF, APNG och animerad WebP i webbläsaren. Välj utdataformat, förhandsvisa animationen och hämta filen.",
+      },
+      th: {
+        name: "ตัวแปลง AVIF แบบเคลื่อนไหว",
+        description:
+          "แปลงไฟล์ระหว่าง AVIF แบบเคลื่อนไหว, GIF, APNG และ WebP แบบเคลื่อนไหวในเบราว์เซอร์ เลือกรูปแบบผลลัพธ์ เล่นภาพตัวอย่าง แล้วดาวน์โหลดไฟล์",
+      },
+      tr: {
+        name: "Animasyonlu AVIF Dönüştürücü",
+        description:
+          "Animasyonlu AVIF, GIF, APNG ve animasyonlu WebP arasında tarayıcınızda dönüşüm yapın. Çıkış biçimini seçin, animasyonu önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi AVIF động",
+        description:
+          "Chuyển đổi qua lại giữa AVIF động, GIF, APNG và WebP động ngay trong trình duyệt. Chọn định dạng đầu ra, xem trước và tải ảnh động xuống.",
+      },
+      "zh-CN": {
+        name: "动态 AVIF 转换器",
+        description:
+          "在浏览器中互相转换动态 AVIF、GIF、APNG 和动态 WebP。选择输出格式，预览动画并下载。",
+      },
+      "zh-TW": {
+        name: "動態 AVIF 轉換器",
+        description:
+          "在瀏覽器中互相轉換動態 AVIF、GIF、APNG 和動態 WebP。選擇輸出格式、預覽動畫並下載。",
+      },
+    },
+  },
+  {
     slug: "animated-webp-maker",
     category: "image",
     icon: "film",
@@ -63614,6 +63737,129 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "AI 圖片放大",
         description:
           "使用 AI 將圖片解析度提高至 2 倍或 4 倍。在瀏覽器中放大 JPG、PNG 和 WebP 圖片，比較結果並下載為 PNG，無須上傳。",
+      },
+    },
+  },
+  "animated-avif-converter": {
+    slug: "animated-avif-converter",
+    category: "image",
+    icon: "film",
+    tags: ["image", "animation", "avif", "gif", "apng", "webp", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل AVIF المتحرك",
+        description:
+          "حوّل الصور المتحركة بين AVIF وGIF وAPNG وWebP في متصفحك. اختر صيغة الإخراج، ثم شغّل المعاينة ونزّل الملف.",
+      },
+      de: {
+        name: "Konverter für animiertes AVIF",
+        description:
+          "Wandle animiertes AVIF, GIF, APNG und animiertes WebP im Browser ineinander um. Wähle ein Ausgabeformat, spiele die Vorschau ab und lade die Animation herunter.",
+      },
+      en: {
+        name: "Animated AVIF Converter",
+        description:
+          "Convert between animated AVIF, GIF, APNG, and animated WebP in your browser. Choose an output format, preview the animation, and download it.",
+      },
+      es: {
+        name: "Convertidor de AVIF animado",
+        description:
+          "Convierte entre AVIF animado, GIF, APNG y WebP animado en tu navegador. Elige el formato de salida, reproduce la vista previa y descarga la animación.",
+      },
+      fr: {
+        name: "Convertisseur d’AVIF animé",
+        description:
+          "Convertissez des animations entre AVIF, GIF, APNG et WebP dans votre navigateur. Choisissez le format de sortie, lancez l’aperçu et téléchargez l’animation.",
+      },
+      he: {
+        name: "ממיר AVIF מונפש",
+        description:
+          "המרת אנימציות בין הפורמטים AVIF, GIF, APNG ו־WebP בדפדפן. בוחרים פורמט יעד, צופים בתצוגה המקדימה ומורידים את הקובץ.",
+      },
+      hi: {
+        name: "ऐनिमेटेड AVIF कन्वर्टर",
+        description:
+          "ब्राउज़र में ऐनिमेटेड AVIF, GIF, APNG और ऐनिमेटेड WebP के बीच कन्वर्ट करें। आउटपुट फ़ॉर्मैट चुनें, ऐनिमेशन का प्रीव्यू देखें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter AVIF Animasi",
+        description:
+          "Konversi antarformat AVIF animasi, GIF, APNG, dan WebP animasi di browser. Pilih format hasil, putar pratinjau, lalu unduh animasinya.",
+      },
+      it: {
+        name: "Convertitore per AVIF animati",
+        description:
+          "Converti animazioni tra AVIF, GIF, APNG e WebP nel browser. Scegli il formato di output, riproduci l’anteprima e scarica l’animazione.",
+      },
+      ja: {
+        name: "アニメーション AVIF 変換ツール",
+        description:
+          "アニメーション AVIF、GIF、APNG、アニメーション WebP をブラウザで相互変換。出力形式を選び、動きをプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "애니메이션 AVIF 변환기",
+        description:
+          "브라우저에서 애니메이션 AVIF, GIF, APNG, 애니메이션 WebP를 서로 변환하세요. 원하는 형식을 선택하고 애니메이션을 미리 본 뒤 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar AVIF Beranimasi",
+        description:
+          "Tukar antara AVIF beranimasi, GIF, APNG dan WebP beranimasi dalam pelayar. Pilih format hasil, mainkan pratonton dan muat turun animasi.",
+      },
+      nl: {
+        name: "Geanimeerde AVIF omzetten",
+        description:
+          "Zet geanimeerde AVIF, GIF, APNG en geanimeerde WebP in je browser naar elkaar om. Kies een uitvoerformaat, bekijk de animatie en download het resultaat.",
+      },
+      no: {
+        name: "Konverter animert AVIF",
+        description:
+          "Konverter mellom animert AVIF, GIF, APNG og animert WebP i nettleseren. Velg utdataformat, forhåndsvis animasjonen og last den ned.",
+      },
+      pl: {
+        name: "Konwerter animowanego AVIF",
+        description:
+          "Konwertuj animacje między formatami AVIF, GIF, APNG i WebP bezpośrednio w przeglądarce. Wybierz format wyjściowy, odtwórz podgląd i pobierz plik.",
+      },
+      pt: {
+        name: "Conversor de AVIF animado",
+        description:
+          "Converta entre AVIF animado, GIF, APNG e WebP animado no navegador. Escolha o formato de saída, reproduza a prévia e baixe a animação.",
+      },
+      ru: {
+        name: "Конвертер анимированного AVIF",
+        description:
+          "Преобразуйте анимированные изображения между AVIF, GIF, APNG и WebP прямо в браузере. Выберите выходной формат, просмотрите и скачайте анимацию.",
+      },
+      sv: {
+        name: "Konvertera animerad AVIF",
+        description:
+          "Konvertera mellan animerad AVIF, GIF, APNG och animerad WebP i webbläsaren. Välj utdataformat, förhandsvisa animationen och hämta filen.",
+      },
+      th: {
+        name: "ตัวแปลง AVIF แบบเคลื่อนไหว",
+        description:
+          "แปลงไฟล์ระหว่าง AVIF แบบเคลื่อนไหว, GIF, APNG และ WebP แบบเคลื่อนไหวในเบราว์เซอร์ เลือกรูปแบบผลลัพธ์ เล่นภาพตัวอย่าง แล้วดาวน์โหลดไฟล์",
+      },
+      tr: {
+        name: "Animasyonlu AVIF Dönüştürücü",
+        description:
+          "Animasyonlu AVIF, GIF, APNG ve animasyonlu WebP arasında tarayıcınızda dönüşüm yapın. Çıkış biçimini seçin, animasyonu önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi AVIF động",
+        description:
+          "Chuyển đổi qua lại giữa AVIF động, GIF, APNG và WebP động ngay trong trình duyệt. Chọn định dạng đầu ra, xem trước và tải ảnh động xuống.",
+      },
+      "zh-CN": {
+        name: "动态 AVIF 转换器",
+        description:
+          "在浏览器中互相转换动态 AVIF、GIF、APNG 和动态 WebP。选择输出格式，预览动画并下载。",
+      },
+      "zh-TW": {
+        name: "動態 AVIF 轉換器",
+        description:
+          "在瀏覽器中互相轉換動態 AVIF、GIF、APNG 和動態 WebP。選擇輸出格式、預覽動畫並下載。",
       },
     },
   },

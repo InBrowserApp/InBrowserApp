@@ -18,6 +18,7 @@
     "@tool/aes-decryptor": "workspace:*",
     "@tool/aes-encryptor": "workspace:*",
     "@tool/ai-image-upscaler": "workspace:*",
+    "@tool/animated-avif-converter": "workspace:*",
     "@tool/animated-webp-maker": "workspace:*",
     "@tool/animated-webp-to-apng-converter": "workspace:*",
     "@tool/animated-webp-to-gif-converter": "workspace:*",
