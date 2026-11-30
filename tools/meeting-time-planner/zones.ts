@@ -29,7 +29,7 @@ const renamed: Record<string, string> = {
   "Pacific/Truk": "Pacific/Chuuk",
 }
 
-export function zoneIdentifier(zone: string) {
+function zoneIdentifier(zone: string) {
   return renamed[zone] ?? zone
 }
 
