@@ -1873,6 +1873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "random-vin-generator",
   },
   {
+    category: "developer",
+    name: "Konverter RAR og 7z til ZIP",
+    slug: "rar-7z-to-zip-converter",
+  },
+  {
     category: "misc",
     name: "Test av skjermens oppdateringsfrekvens",
     slug: "refresh-rate-test",

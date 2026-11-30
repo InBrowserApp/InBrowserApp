@@ -1873,6 +1873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "random-vin-generator",
   },
   {
+    category: "developer",
+    name: "Trình chuyển đổi RAR và 7z sang ZIP",
+    slug: "rar-7z-to-zip-converter",
+  },
+  {
     category: "misc",
     name: "Kiểm tra tần số quét màn hình",
     slug: "refresh-rate-test",

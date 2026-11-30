@@ -16,7 +16,12 @@ async function openWorkerArchive(
   {
     preservePaths,
     sequentialReads,
-  }: { preservePaths?: boolean; sequentialReads?: boolean } = {}
+    entryOrder,
+  }: {
+    preservePaths?: boolean
+    sequentialReads?: boolean
+    entryOrder?: "archive"
+  } = {}
 ): Promise<ArchiveHandle> {
   signal?.throwIfAborted()
   const worker = new Worker(new URL("./archive.worker.ts", import.meta.url), {
@@ -85,7 +90,12 @@ async function openWorkerArchive(
     // even when duplicate or empty paths are skipped.
     const indexByPath = new Map<string, number>()
     const entries = result.listing.entries.filter(({ path, kind }, index) => {
-      if (!path) return false
+      if (preservePaths && (kind === "symlink" || kind === "other")) return true
+      if (!path) {
+        if (preservePaths && kind === "file")
+          throw new ArchiveError("archive-read-failed", "Empty archive path.")
+        return false
+      }
       if (indexByPath.has(path)) {
         if (preservePaths && kind === "file") {
           throw new ArchiveError(
@@ -100,7 +110,7 @@ async function openWorkerArchive(
     })
     return {
       format,
-      entries: sortEntries(entries),
+      entries: entryOrder === "archive" ? entries : sortEntries(entries),
       tarWrapped: result.listing.tarWrapped,
       async readEntry(path) {
         const normalized = preservePaths ? path : normalizeArchivePath(path)

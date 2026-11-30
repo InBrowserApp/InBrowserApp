@@ -47740,6 +47740,129 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "rar-7z-to-zip-converter",
+    category: "developer",
+    icon: "archive",
+    tags: ["rar", "7z", "7zip", "zip", "archive", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل RAR و7z إلى ZIP",
+        description:
+          "حوّل أرشيفات RAR و7z إلى ZIP في متصفحك. احتفظ بالملفات والمجلدات معًا في أرشيف ZIP جاهز للمشاركة دون رفع الأرشيف الأصلي.",
+      },
+      de: {
+        name: "RAR- und 7z-zu-ZIP-Konverter",
+        description:
+          "Wandle RAR- und 7z-Archive im Browser in ZIP um. Dateien und Ordner bleiben zusammen. Lade das neue ZIP zum Teilen herunter, ohne das Original hochzuladen.",
+      },
+      en: {
+        name: "RAR & 7z to ZIP Converter",
+        description:
+          "Convert RAR and 7z archives to ZIP in your browser. Keep files and folders together in a ZIP you can share without uploading your archive.",
+      },
+      es: {
+        name: "Convertidor de RAR y 7z a ZIP",
+        description:
+          "Convierte archivos RAR y 7z a ZIP en tu navegador. Conserva los archivos y las carpetas en un ZIP listo para compartir sin subir el original.",
+      },
+      fr: {
+        name: "Convertisseur de RAR et 7z en ZIP",
+        description:
+          "Convertissez vos archives RAR et 7z en ZIP dans le navigateur. Conservez les fichiers et leurs dossiers dans un ZIP à partager sans envoyer votre archive.",
+      },
+      he: {
+        name: "ממיר RAR ו־7z ל־ZIP",
+        description:
+          "המירו ארכיוני RAR ו־7z ל־ZIP בדפדפן. הקבצים והתיקיות נשמרים יחד בקובץ ZIP שאפשר לשתף בלי להעלות את הארכיון המקורי.",
+      },
+      hi: {
+        name: "RAR और 7z से ZIP कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में RAR और 7z आर्काइव को ZIP में बदलें। फ़ाइलें और फ़ोल्डर एक ही ZIP में रखें और मूल आर्काइव अपलोड किए बिना उसे शेयर करें।",
+      },
+      id: {
+        name: "Konverter RAR dan 7z ke ZIP",
+        description:
+          "Konversi arsip RAR atau 7z ke ZIP di browser. Pertahankan berkas dan susunan foldernya dalam satu ZIP yang bisa dibagikan, tanpa mengunggah arsip.",
+      },
+      it: {
+        name: "Convertitore da RAR e 7z a ZIP",
+        description:
+          "Converti archivi RAR e 7z in ZIP nel browser. Mantieni file e cartelle nello stesso ZIP e condividilo senza caricare l’archivio originale.",
+      },
+      ja: {
+        name: "RAR・7z ZIP 変換",
+        description:
+          "RAR や 7z のアーカイブをブラウザーで ZIP に変換します。アップロードせず、ファイルとフォルダーを共有しやすい ZIP にまとめられます。",
+      },
+      ko: {
+        name: "RAR 및 7z ZIP 변환기",
+        description:
+          "브라우저에서 RAR 및 7z 압축 파일을 ZIP으로 변환하세요. 압축 파일을 업로드하지 않고 파일과 폴더를 공유하기 좋은 ZIP으로 묶을 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar RAR dan 7z kepada ZIP",
+        description:
+          "Tukar arkib RAR atau 7z kepada ZIP dalam pelayar. Kekalkan fail dan susunan folder dalam satu ZIP yang boleh dikongsi tanpa memuat naik arkib.",
+      },
+      nl: {
+        name: "RAR en 7z naar ZIP converteren",
+        description:
+          "Zet RAR- en 7z-archieven in je browser om naar ZIP. Bewaar bestanden en mappen samen in een ZIP die je kunt delen, zonder je archief te uploaden.",
+      },
+      no: {
+        name: "Konverter RAR og 7z til ZIP",
+        description:
+          "Konverter RAR- og 7z-arkiver til ZIP i nettleseren. Behold filer og mapper samlet i en ZIP-fil du kan dele uten å laste opp arkivet.",
+      },
+      pl: {
+        name: "Konwerter RAR i 7z na ZIP",
+        description:
+          "Konwertuj archiwa RAR i 7z na ZIP w przeglądarce. Zachowaj pliki i foldery w jednym archiwum ZIP gotowym do udostępnienia, bez przesyłania danych na serwer.",
+      },
+      pt: {
+        name: "Conversor de RAR e 7z para ZIP",
+        description:
+          "Converta arquivos RAR e 7z para ZIP no navegador. Mantenha os arquivos nas pastas em um ZIP pronto para compartilhar, sem enviar o original.",
+      },
+      ru: {
+        name: "Конвертер RAR и 7z в ZIP",
+        description:
+          "Преобразуйте архивы RAR и 7z в ZIP прямо в браузере. Сохраните файлы и папки в одном ZIP для отправки. Загружать исходный архив на сервер не нужно.",
+      },
+      sv: {
+        name: "Konverterare från RAR och 7z till ZIP",
+        description:
+          "Konvertera RAR- och 7z-arkiv till ZIP i webbläsaren. Samla filer och mappar i en ZIP-fil som du kan dela utan att ladda upp arkivet.",
+      },
+      th: {
+        name: "ตัวแปลง RAR และ 7z เป็น ZIP",
+        description:
+          "แปลงไฟล์ RAR หรือ 7z เป็น ZIP ในเบราว์เซอร์ เก็บไฟล์และโครงสร้างโฟลเดอร์ไว้ใน ZIP ที่แชร์ได้โดยไม่ต้องอัปโหลดไฟล์ต้นฉบับ",
+      },
+      tr: {
+        name: "RAR ve 7z’den ZIP’e Dönüştürücü",
+        description:
+          "RAR ve 7z arşivlerini tarayıcınızda ZIP’e dönüştürün. Arşivi yüklemeden dosya ve klasörleri paylaşabileceğiniz bir ZIP’te bir arada tutun.",
+      },
+      vi: {
+        name: "Trình chuyển đổi RAR và 7z sang ZIP",
+        description:
+          "Chuyển tệp nén RAR hoặc 7z sang ZIP ngay trong trình duyệt. Giữ các tệp và thư mục trong một tệp ZIP dễ chia sẻ mà không cần tải tệp nén lên.",
+      },
+      "zh-CN": {
+        name: "RAR 和 7z 转 ZIP",
+        description:
+          "在浏览器中将 RAR 和 7z 压缩包转换为 ZIP。无需上传压缩包，即可将文件和文件夹保存在便于分享的 ZIP 中。",
+      },
+      "zh-TW": {
+        name: "RAR 和 7z 轉 ZIP",
+        description:
+          "在瀏覽器中將 RAR 和 7z 壓縮檔轉成 ZIP。無須上傳壓縮檔，即可將檔案和資料夾保存在方便分享的 ZIP 中。",
+      },
+    },
+  },
+  {
     slug: "refresh-rate-test",
     category: "misc",
     icon: "activity",
@@ -111441,6 +111564,129 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "隨機 VIN 產生器",
         description:
           "產生校驗碼相符的隨機 17 碼車輛識別號碼（VIN）供測試使用。批次複製 VIN 或下載 TXT 檔案。",
+      },
+    },
+  },
+  "rar-7z-to-zip-converter": {
+    slug: "rar-7z-to-zip-converter",
+    category: "developer",
+    icon: "archive",
+    tags: ["rar", "7z", "7zip", "zip", "archive", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل RAR و7z إلى ZIP",
+        description:
+          "حوّل أرشيفات RAR و7z إلى ZIP في متصفحك. احتفظ بالملفات والمجلدات معًا في أرشيف ZIP جاهز للمشاركة دون رفع الأرشيف الأصلي.",
+      },
+      de: {
+        name: "RAR- und 7z-zu-ZIP-Konverter",
+        description:
+          "Wandle RAR- und 7z-Archive im Browser in ZIP um. Dateien und Ordner bleiben zusammen. Lade das neue ZIP zum Teilen herunter, ohne das Original hochzuladen.",
+      },
+      en: {
+        name: "RAR & 7z to ZIP Converter",
+        description:
+          "Convert RAR and 7z archives to ZIP in your browser. Keep files and folders together in a ZIP you can share without uploading your archive.",
+      },
+      es: {
+        name: "Convertidor de RAR y 7z a ZIP",
+        description:
+          "Convierte archivos RAR y 7z a ZIP en tu navegador. Conserva los archivos y las carpetas en un ZIP listo para compartir sin subir el original.",
+      },
+      fr: {
+        name: "Convertisseur de RAR et 7z en ZIP",
+        description:
+          "Convertissez vos archives RAR et 7z en ZIP dans le navigateur. Conservez les fichiers et leurs dossiers dans un ZIP à partager sans envoyer votre archive.",
+      },
+      he: {
+        name: "ממיר RAR ו־7z ל־ZIP",
+        description:
+          "המירו ארכיוני RAR ו־7z ל־ZIP בדפדפן. הקבצים והתיקיות נשמרים יחד בקובץ ZIP שאפשר לשתף בלי להעלות את הארכיון המקורי.",
+      },
+      hi: {
+        name: "RAR और 7z से ZIP कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में RAR और 7z आर्काइव को ZIP में बदलें। फ़ाइलें और फ़ोल्डर एक ही ZIP में रखें और मूल आर्काइव अपलोड किए बिना उसे शेयर करें।",
+      },
+      id: {
+        name: "Konverter RAR dan 7z ke ZIP",
+        description:
+          "Konversi arsip RAR atau 7z ke ZIP di browser. Pertahankan berkas dan susunan foldernya dalam satu ZIP yang bisa dibagikan, tanpa mengunggah arsip.",
+      },
+      it: {
+        name: "Convertitore da RAR e 7z a ZIP",
+        description:
+          "Converti archivi RAR e 7z in ZIP nel browser. Mantieni file e cartelle nello stesso ZIP e condividilo senza caricare l’archivio originale.",
+      },
+      ja: {
+        name: "RAR・7z ZIP 変換",
+        description:
+          "RAR や 7z のアーカイブをブラウザーで ZIP に変換します。アップロードせず、ファイルとフォルダーを共有しやすい ZIP にまとめられます。",
+      },
+      ko: {
+        name: "RAR 및 7z ZIP 변환기",
+        description:
+          "브라우저에서 RAR 및 7z 압축 파일을 ZIP으로 변환하세요. 압축 파일을 업로드하지 않고 파일과 폴더를 공유하기 좋은 ZIP으로 묶을 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar RAR dan 7z kepada ZIP",
+        description:
+          "Tukar arkib RAR atau 7z kepada ZIP dalam pelayar. Kekalkan fail dan susunan folder dalam satu ZIP yang boleh dikongsi tanpa memuat naik arkib.",
+      },
+      nl: {
+        name: "RAR en 7z naar ZIP converteren",
+        description:
+          "Zet RAR- en 7z-archieven in je browser om naar ZIP. Bewaar bestanden en mappen samen in een ZIP die je kunt delen, zonder je archief te uploaden.",
+      },
+      no: {
+        name: "Konverter RAR og 7z til ZIP",
+        description:
+          "Konverter RAR- og 7z-arkiver til ZIP i nettleseren. Behold filer og mapper samlet i en ZIP-fil du kan dele uten å laste opp arkivet.",
+      },
+      pl: {
+        name: "Konwerter RAR i 7z na ZIP",
+        description:
+          "Konwertuj archiwa RAR i 7z na ZIP w przeglądarce. Zachowaj pliki i foldery w jednym archiwum ZIP gotowym do udostępnienia, bez przesyłania danych na serwer.",
+      },
+      pt: {
+        name: "Conversor de RAR e 7z para ZIP",
+        description:
+          "Converta arquivos RAR e 7z para ZIP no navegador. Mantenha os arquivos nas pastas em um ZIP pronto para compartilhar, sem enviar o original.",
+      },
+      ru: {
+        name: "Конвертер RAR и 7z в ZIP",
+        description:
+          "Преобразуйте архивы RAR и 7z в ZIP прямо в браузере. Сохраните файлы и папки в одном ZIP для отправки. Загружать исходный архив на сервер не нужно.",
+      },
+      sv: {
+        name: "Konverterare från RAR och 7z till ZIP",
+        description:
+          "Konvertera RAR- och 7z-arkiv till ZIP i webbläsaren. Samla filer och mappar i en ZIP-fil som du kan dela utan att ladda upp arkivet.",
+      },
+      th: {
+        name: "ตัวแปลง RAR และ 7z เป็น ZIP",
+        description:
+          "แปลงไฟล์ RAR หรือ 7z เป็น ZIP ในเบราว์เซอร์ เก็บไฟล์และโครงสร้างโฟลเดอร์ไว้ใน ZIP ที่แชร์ได้โดยไม่ต้องอัปโหลดไฟล์ต้นฉบับ",
+      },
+      tr: {
+        name: "RAR ve 7z’den ZIP’e Dönüştürücü",
+        description:
+          "RAR ve 7z arşivlerini tarayıcınızda ZIP’e dönüştürün. Arşivi yüklemeden dosya ve klasörleri paylaşabileceğiniz bir ZIP’te bir arada tutun.",
+      },
+      vi: {
+        name: "Trình chuyển đổi RAR và 7z sang ZIP",
+        description:
+          "Chuyển tệp nén RAR hoặc 7z sang ZIP ngay trong trình duyệt. Giữ các tệp và thư mục trong một tệp ZIP dễ chia sẻ mà không cần tải tệp nén lên.",
+      },
+      "zh-CN": {
+        name: "RAR 和 7z 转 ZIP",
+        description:
+          "在浏览器中将 RAR 和 7z 压缩包转换为 ZIP。无需上传压缩包，即可将文件和文件夹保存在便于分享的 ZIP 中。",
+      },
+      "zh-TW": {
+        name: "RAR 和 7z 轉 ZIP",
+        description:
+          "在瀏覽器中將 RAR 和 7z 壓縮檔轉成 ZIP。無須上傳壓縮檔，即可將檔案和資料夾保存在方便分享的 ZIP 中。",
       },
     },
   },
