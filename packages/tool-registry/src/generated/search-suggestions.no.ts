@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Konverter animert AVIF",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Lag animert WebP",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG til DXF-konverterer",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG-viser",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "Konverter EPUB til Word (DOCX)",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "EPUB-validator",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "Tapsfri lydkonvertering",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "Oppslag av MAC-adresseblokker",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Konverter Markdown og HTML til EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Markdown-forhåndsviser",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Markdown-tabellredigering",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Mustester",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "Rediger MP3-tagger",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

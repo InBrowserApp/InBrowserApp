@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih file audio lossless",
+  "changeFile": "Ganti file",
+  "dropHint": "Atau letakkan file audio di sini",
+  "privacy": "Audio Anda tetap berada di perangkat Anda.",
+  "reading": "Membaca format audio…",
+  "unsupported": "Pilih file PCM WAV, FLAC, atau ALAC 16-bit atau 24-bit. File M4A dengan AAC tidak didukung.",
+  "readError": "File ini tidak dapat dibuka. Coba file audio lain.",
+  "convertError": "File ini tidak dapat dikonversi. Coba format keluaran lain.",
+  "source": "Audio sumber",
+  "format": "Format",
+  "sampleRate": "Laju sampel",
+  "bitDepth": "Kedalaman bit",
+  "channels": "Kanal",
+  "depthValue": "{bits}-bit",
+  "outputFormat": "Konversi ke",
+  "convert": "Konversi audio",
+  "converting": "Mengonversi audio…",
+  "ready": "File Anda siap.",
+  "download": "Unduh {format}"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Kayıpsız ses dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya bir ses dosyasını buraya bırakın",
+  "privacy": "Ses dosyanız cihazınızda kalır.",
+  "reading": "Ses biçimi belirleniyor…",
+  "unsupported": "16 veya 24 bit PCM WAV, FLAC ya da ALAC dosyası seçin. AAC ses içeren M4A dosyaları desteklenmez.",
+  "readError": "Bu dosya açılamadı. Başka bir ses dosyası deneyin.",
+  "convertError": "Bu dosya dönüştürülemedi. Başka bir çıktı biçimi deneyin.",
+  "source": "Kaynak ses",
+  "format": "Biçim",
+  "sampleRate": "Örnekleme hızı",
+  "bitDepth": "Bit derinliği",
+  "channels": "Kanallar",
+  "depthValue": "{bits} bit",
+  "outputFormat": "Hedef biçim",
+  "convert": "Sesi dönüştür",
+  "converting": "Ses dönüştürülüyor…",
+  "ready": "Dosyanız hazır.",
+  "download": "{format} indir"
+}

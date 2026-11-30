@@ -1,0 +1,4 @@
+{
+  "name": "เครื่องมือแก้ไขตาราง Markdown",
+  "description": "สร้างและแก้ไขตาราง Markdown ทีละเซลล์ นำเข้า Markdown, CSV หรือเซลล์จากสเปรดชีต จัดแนวแต่ละคอลัมน์ แล้วคัดลอกโค้ด GitHub Flavored Markdown"
+}

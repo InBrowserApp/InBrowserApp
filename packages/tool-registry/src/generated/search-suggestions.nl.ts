@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Geanimeerde AVIF omzetten",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Maker voor geanimeerde WebP",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG naar DXF-converter",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG-viewer",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "EPUB naar Word (DOCX) converteren",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "EPUB-validator",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "Audio verliesloos converteren",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "MAC-adresblokken opzoeken",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Markdown en HTML naar EPUB converteren",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Markdown-voorvertoner",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Markdown-tabeleditor",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Muistester",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "MP3-tags bewerken",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

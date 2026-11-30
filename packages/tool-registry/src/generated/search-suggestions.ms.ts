@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Penukar AVIF Beranimasi",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Pembuat WebP Beranimasi",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Penukar DWG kepada DXF",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Pemapar DWG",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "Penukar EPUB kepada Word (DOCX)",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "Pengesah EPUB",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "Penukar Audio Lossless",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "Carian Blok Alamat MAC",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Penukar Markdown dan HTML kepada EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Pratonton Markdown",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Penyunting Jadual Markdown",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Penguji tetikus",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "Penyunting Tag MP3",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

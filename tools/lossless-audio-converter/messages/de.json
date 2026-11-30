@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Verlustfreie Audiodatei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder ziehe eine Audiodatei hierher",
+  "privacy": "Deine Audiodatei bleibt auf deinem Gerät.",
+  "reading": "Audioformat wird erkannt …",
+  "unsupported": "Wähle eine FLAC-, PCM-WAV- oder ALAC-Datei mit 16 oder 24 Bit. M4A-Dateien müssen ALAC enthalten. AAC ist verlustbehaftet.",
+  "readError": "Die Datei konnte nicht geöffnet werden. Versuche es mit einer anderen Audiodatei.",
+  "convertError": "Die Datei konnte nicht konvertiert werden. Wähle ein anderes Ausgabeformat.",
+  "source": "Quelldatei",
+  "format": "Format",
+  "sampleRate": "Abtastrate",
+  "bitDepth": "Bittiefe",
+  "channels": "Kanäle",
+  "depthValue": "{bits} Bit",
+  "outputFormat": "Konvertieren in",
+  "convert": "Audio konvertieren",
+  "converting": "Audiodatei wird konvertiert …",
+  "ready": "Deine Datei ist fertig.",
+  "download": "{format} herunterladen"
+}

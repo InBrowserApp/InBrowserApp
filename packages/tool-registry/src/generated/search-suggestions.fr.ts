@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Convertisseur d’AVIF animé",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Créateur de WebP animé",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Convertisseur DWG en DXF",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Visionneuse DWG",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "Convertisseur EPUB en Word (DOCX)",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "Validateur EPUB",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "Convertisseur audio sans perte",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "Recherche de blocs d’adresses MAC",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Convertisseur de Markdown et HTML en EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Aperçu Markdown",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Éditeur de tableaux Markdown",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Testeur de souris",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "Éditeur de tags MP3",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

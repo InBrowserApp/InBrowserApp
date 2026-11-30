@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Convertitore per AVIF animati",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Creatore di WebP animato",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Convertitore da DWG a DXF",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Visualizzatore DWG",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "Convertitore da EPUB a Word (DOCX)",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "Validatore EPUB",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "Convertitore audio lossless",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "Ricerca di blocchi di indirizzi MAC",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Convertitore da Markdown e HTML a EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Anteprima Markdown",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Editor di tabelle Markdown",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Test del mouse",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "Editor di tag MP3",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Конвертер анимированного AVIF",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Создание анимированного WebP",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Конвертер DWG в DXF",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Просмотр DWG",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "Конвертер EPUB в Word (DOCX)",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "Проверка EPUB",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "Конвертер аудио без потерь",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "Поиск блоков MAC-адресов",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Конвертер Markdown и HTML в EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Предпросмотр Markdown",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Редактор таблиц Markdown",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Тест мыши",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "Редактор тегов MP3",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

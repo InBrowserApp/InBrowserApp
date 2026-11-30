@@ -1,0 +1,11 @@
+{
+  "chooseFile": "Pilih fail DWG",
+  "changeFile": "Ganti fail",
+  "dropHint": "atau lepaskan lukisan DWG di sini",
+  "privacy": "Lukisan kekal pada peranti anda.",
+  "example": "Cuba contoh",
+  "working": "Sedang menukar kepada DXF…",
+  "failed": "Lukisan DWG ini tidak dapat ditukar. Cuba salinan baharu daripada perisian CAD anda atau pilih lukisan lain.",
+  "ready": "Fail DXF sedia dimuat turun",
+  "download": "Muat turun DXF"
+}

@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Convertidor de AVIF animado",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Creador de WebP animado",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Conversor de DWG a DXF",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Visor de DWG",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "Convertidor de EPUB a Word (DOCX)",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "Validador de EPUB",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "Conversor de audio sin pérdida",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "Consulta de bloques de direcciones MAC",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Convertidor de Markdown y HTML a EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Vista previa de Markdown",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Editor de tablas Markdown",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Comprobador de ratón",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "Editor de etiquetas MP3",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

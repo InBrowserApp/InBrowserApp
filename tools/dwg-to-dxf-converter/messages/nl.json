@@ -1,0 +1,11 @@
+{
+  "chooseFile": "DWG-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een DWG-tekening hierheen",
+  "privacy": "Je tekening blijft op dit apparaat.",
+  "example": "Voorbeeld proberen",
+  "working": "Bezig met converteren naar DXF…",
+  "failed": "Het DWG-bestand kon niet worden geconverteerd. Sla een nieuwe kopie op in je CAD-programma of kies een andere tekening.",
+  "ready": "DXF-bestand klaar",
+  "download": "DXF downloaden"
+}

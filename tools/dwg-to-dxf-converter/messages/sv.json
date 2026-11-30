@@ -1,0 +1,11 @@
+{
+  "chooseFile": "Välj DWG-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en DWG-ritning här",
+  "privacy": "Din ritning stannar på den här enheten.",
+  "example": "Prova ett exempel",
+  "working": "Konverterar till DXF…",
+  "failed": "Det gick inte att konvertera DWG-filen. Prova med en ny kopia från ditt CAD-program eller välj en annan ritning.",
+  "ready": "DXF-filen är klar",
+  "download": "Ladda ner DXF"
+}

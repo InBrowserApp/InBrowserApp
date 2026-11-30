@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react"
 import {
+  animationFormats,
   convertAnimation,
+  detectAnimationFormat,
   type AnimationFormat,
   type ConversionReply,
   type OutputFormat,
@@ -14,26 +16,35 @@ import type { animationConversionMessages } from "../../lib/animation-to-gif-mes
 
 type Messages = ReturnType<typeof animationConversionMessages>
 
-const formats = {
+const inputs = {
   apng: {
     accept: ".apng,.png,image/apng,image/png",
     extensions: ".apng, .png",
   },
   webp: { accept: ".webp,image/webp", extensions: ".webp" },
+  auto: {
+    accept: ".avif,.gif,.apng,.png,.webp",
+    extensions: ".avif, .gif, .apng, .png, .webp",
+  },
 }
 
-export function AnimationConverter({
-  format,
-  target,
-  language,
-  messages: m,
-}: {
-  format: AnimationFormat
-  target: OutputFormat
-  language: string
-  messages: Messages
-}) {
+const formatNames = { avif: "AVIF", gif: "GIF", apng: "APNG", webp: "WebP" }
+
+type ConverterProps = { language: string } & (
+  | { format: "apng" | "webp"; target: OutputFormat; messages: Messages }
+  | {
+      format: "auto"
+      targets: Record<OutputFormat, Messages>
+      copy: { outputFormat: string; invalidAnimation: string }
+    }
+)
+
+export function AnimationConverter(props: ConverterProps) {
+  const { language } = props
   const [file, setFile] = useState<File>()
+  const [detected, setDetected] = useState<AnimationFormat>()
+  const [preferredTarget, setPreferredTarget] = useState<OutputFormat>()
+  const [linkedTarget, setLinkedTarget] = useState<OutputFormat>()
   const [reply, setReply] = useState<ConversionReply>()
   const [busy, setBusy] = useState(false)
   const [dragOver, setDragOver] = useState(false)
@@ -41,7 +52,18 @@ export function AnimationConverter({
   const createButton = useRef<HTMLButtonElement>(null)
   const cancelButton = useRef<HTMLButtonElement>(null)
   const active = useRef<AbortController | null>(null)
-  const { accept, extensions } = formats[format]
+  const selection = useRef(0)
+  const { accept, extensions } = inputs[props.format]
+  const format = props.format === "auto" ? detected : props.format
+  const requestedTarget = preferredTarget ?? linkedTarget
+  const fallbackTarget = format === "avif" ? "webp" : "avif"
+  const target =
+    props.format !== "auto"
+      ? props.target
+      : requestedTarget && requestedTarget !== format
+        ? requestedTarget
+        : fallbackTarget
+  const m = props.format === "auto" ? props.targets[target] : props.messages
 
   useEffect(() => () => active.current?.abort(), [])
 
@@ -64,10 +86,26 @@ export function AnimationConverter({
     stopConversion()
     setFile(next)
     setReply(undefined)
+    if (props.format === "auto") {
+      setDetected(undefined)
+      void readSelection(next, ++selection.current)
+    }
+  }
+
+  async function readSelection(next: File, request: number) {
+    const source = await detectAnimationFormat(next).catch(() => undefined)
+    if (request !== selection.current) return
+    if (!source) {
+      setReply({ error: "invalid" })
+      return
+    }
+    const preset = new URLSearchParams(window.location.search).get("to")
+    setLinkedTarget(animationFormats.find((choice) => choice === preset))
+    setDetected(source)
   }
 
   async function convert() {
-    if (!file || active.current) return
+    if (!file || !format || active.current) return
     const operation = new AbortController()
     active.current = operation
     setReply(undefined)
@@ -76,7 +114,8 @@ export function AnimationConverter({
       file,
       format,
       target,
-      operation.signal
+      operation.signal,
+      props.format === "auto"
     ).catch(() => ({ error: "failed" }) as const)
     if (operation.signal.aborted) return
     finishConversion()
@@ -125,6 +164,11 @@ export function AnimationConverter({
         {file && (
           <p className="max-w-full font-medium break-all">
             <bdi>{file.name}</bdi>
+            {props.format === "auto" && detected && (
+              <span className="ms-2 text-xs text-muted-foreground">
+                {formatNames[detected]}
+              </span>
+            )}
           </p>
         )}
         <Button
@@ -142,8 +186,30 @@ export function AnimationConverter({
         </p>
       </div>
 
-      {file && (
-        <div className="flex flex-wrap items-center gap-2">
+      {file && format && (
+        <div className="flex flex-wrap items-end gap-2">
+          {props.format === "auto" && (
+            <label className="grid gap-1 text-sm font-medium">
+              <span>{props.copy.outputFormat}</span>
+              <select
+                className="h-11 min-w-28 rounded-md border border-input bg-background px-2.5 focus-visible:outline-2 focus-visible:outline-ring sm:h-9"
+                value={target}
+                onChange={(event) => {
+                  stopConversion()
+                  setPreferredTarget(event.currentTarget.value as OutputFormat)
+                  setReply(undefined)
+                }}
+              >
+                {animationFormats
+                  .filter((choice) => choice !== format)
+                  .map((choice) => (
+                    <option key={choice} value={choice}>
+                      {formatNames[choice]}
+                    </option>
+                  ))}
+              </select>
+            </label>
+          )}
           <Button
             ref={createButton}
             type="button"
@@ -177,9 +243,11 @@ export function AnimationConverter({
       {error && (
         <p role="alert" className="text-sm text-destructive">
           {error === "invalid"
-            ? format === "apng"
-              ? m.invalidApng
-              : m.invalidWebp
+            ? props.format === "auto"
+              ? props.copy.invalidAnimation
+              : props.format === "apng"
+                ? m.invalidApng
+                : m.invalidWebp
             : m[error]}
         </p>
       )}

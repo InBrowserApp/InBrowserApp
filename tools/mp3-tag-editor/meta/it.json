@@ -1,0 +1,4 @@
+{
+  "name": "Editor di tag MP3",
+  "description": "Modifica i tag ID3 e la copertina dei file MP3 nel browser. Aggiorna titolo, artista, album e altri dati senza ricodificare l’audio."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Kies een verliesloos audiobestand",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een audiobestand hierheen",
+  "privacy": "Je audiobestand blijft op je apparaat.",
+  "reading": "Audioformaat bepalen…",
+  "unsupported": "Kies een 16- of 24-bits PCM-WAV-, FLAC- of ALAC-bestand. M4A-bestanden met AAC worden niet ondersteund.",
+  "readError": "Dit bestand kan niet worden geopend. Probeer een ander audiobestand.",
+  "convertError": "Dit bestand kan niet worden geconverteerd. Probeer een ander uitvoerformaat.",
+  "source": "Bronbestand",
+  "format": "Formaat",
+  "sampleRate": "Samplefrequentie",
+  "bitDepth": "Bitdiepte",
+  "channels": "Kanalen",
+  "depthValue": "{bits} bits",
+  "outputFormat": "Converteren naar",
+  "convert": "Audio converteren",
+  "converting": "Audio converteren…",
+  "ready": "Je bestand is klaar.",
+  "download": "{format} downloaden"
+}

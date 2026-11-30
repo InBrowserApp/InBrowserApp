@@ -1,0 +1,4 @@
+{
+  "name": "Markdown 表格编辑器",
+  "description": "在网格中创建和编辑 Markdown 表格。导入现有的 Markdown 表格、CSV 或电子表格单元格，设置各列的对齐方式，一键复制 GitHub Flavored Markdown 源码。"
+}

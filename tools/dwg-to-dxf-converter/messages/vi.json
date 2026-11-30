@@ -1,0 +1,11 @@
+{
+  "chooseFile": "Chọn tệp DWG",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả bản vẽ DWG vào đây",
+  "privacy": "Bản vẽ được giữ trên thiết bị của bạn.",
+  "example": "Thử ví dụ",
+  "working": "Đang chuyển sang DXF…",
+  "failed": "Không chuyển đổi được bản vẽ DWG này. Hãy thử một bản sao mới lưu từ phần mềm CAD hoặc chọn bản vẽ khác.",
+  "ready": "Tệp DXF đã sẵn sàng",
+  "download": "Tải xuống DXF"
+}

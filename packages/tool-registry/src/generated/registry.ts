@@ -1444,6 +1444,129 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "animated-avif-converter",
+    category: "image",
+    icon: "film",
+    tags: ["image", "animation", "avif", "gif", "apng", "webp", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل AVIF المتحرك",
+        description:
+          "حوّل الصور المتحركة بين AVIF وGIF وAPNG وWebP في متصفحك. اختر صيغة الإخراج، ثم شغّل المعاينة ونزّل الملف.",
+      },
+      de: {
+        name: "Konverter für animiertes AVIF",
+        description:
+          "Wandle animiertes AVIF, GIF, APNG und animiertes WebP im Browser ineinander um. Wähle ein Ausgabeformat, spiele die Vorschau ab und lade die Animation herunter.",
+      },
+      en: {
+        name: "Animated AVIF Converter",
+        description:
+          "Convert between animated AVIF, GIF, APNG, and animated WebP in your browser. Choose an output format, preview the animation, and download it.",
+      },
+      es: {
+        name: "Convertidor de AVIF animado",
+        description:
+          "Convierte entre AVIF animado, GIF, APNG y WebP animado en tu navegador. Elige el formato de salida, reproduce la vista previa y descarga la animación.",
+      },
+      fr: {
+        name: "Convertisseur d’AVIF animé",
+        description:
+          "Convertissez des animations entre AVIF, GIF, APNG et WebP dans votre navigateur. Choisissez le format de sortie, lancez l’aperçu et téléchargez l’animation.",
+      },
+      he: {
+        name: "ממיר AVIF מונפש",
+        description:
+          "המרת אנימציות בין הפורמטים AVIF, GIF, APNG ו־WebP בדפדפן. בוחרים פורמט יעד, צופים בתצוגה המקדימה ומורידים את הקובץ.",
+      },
+      hi: {
+        name: "ऐनिमेटेड AVIF कन्वर्टर",
+        description:
+          "ब्राउज़र में ऐनिमेटेड AVIF, GIF, APNG और ऐनिमेटेड WebP के बीच कन्वर्ट करें। आउटपुट फ़ॉर्मैट चुनें, ऐनिमेशन का प्रीव्यू देखें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter AVIF Animasi",
+        description:
+          "Konversi antarformat AVIF animasi, GIF, APNG, dan WebP animasi di browser. Pilih format hasil, putar pratinjau, lalu unduh animasinya.",
+      },
+      it: {
+        name: "Convertitore per AVIF animati",
+        description:
+          "Converti animazioni tra AVIF, GIF, APNG e WebP nel browser. Scegli il formato di output, riproduci l’anteprima e scarica l’animazione.",
+      },
+      ja: {
+        name: "アニメーション AVIF 変換ツール",
+        description:
+          "アニメーション AVIF、GIF、APNG、アニメーション WebP をブラウザで相互変換。出力形式を選び、動きをプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "애니메이션 AVIF 변환기",
+        description:
+          "브라우저에서 애니메이션 AVIF, GIF, APNG, 애니메이션 WebP를 서로 변환하세요. 원하는 형식을 선택하고 애니메이션을 미리 본 뒤 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar AVIF Beranimasi",
+        description:
+          "Tukar antara AVIF beranimasi, GIF, APNG dan WebP beranimasi dalam pelayar. Pilih format hasil, mainkan pratonton dan muat turun animasi.",
+      },
+      nl: {
+        name: "Geanimeerde AVIF omzetten",
+        description:
+          "Zet geanimeerde AVIF, GIF, APNG en geanimeerde WebP in je browser naar elkaar om. Kies een uitvoerformaat, bekijk de animatie en download het resultaat.",
+      },
+      no: {
+        name: "Konverter animert AVIF",
+        description:
+          "Konverter mellom animert AVIF, GIF, APNG og animert WebP i nettleseren. Velg utdataformat, forhåndsvis animasjonen og last den ned.",
+      },
+      pl: {
+        name: "Konwerter animowanego AVIF",
+        description:
+          "Konwertuj animacje między formatami AVIF, GIF, APNG i WebP bezpośrednio w przeglądarce. Wybierz format wyjściowy, odtwórz podgląd i pobierz plik.",
+      },
+      pt: {
+        name: "Conversor de AVIF animado",
+        description:
+          "Converta entre AVIF animado, GIF, APNG e WebP animado no navegador. Escolha o formato de saída, reproduza a prévia e baixe a animação.",
+      },
+      ru: {
+        name: "Конвертер анимированного AVIF",
+        description:
+          "Преобразуйте анимированные изображения между AVIF, GIF, APNG и WebP прямо в браузере. Выберите выходной формат, просмотрите и скачайте анимацию.",
+      },
+      sv: {
+        name: "Konvertera animerad AVIF",
+        description:
+          "Konvertera mellan animerad AVIF, GIF, APNG och animerad WebP i webbläsaren. Välj utdataformat, förhandsvisa animationen och hämta filen.",
+      },
+      th: {
+        name: "ตัวแปลง AVIF แบบเคลื่อนไหว",
+        description:
+          "แปลงไฟล์ระหว่าง AVIF แบบเคลื่อนไหว, GIF, APNG และ WebP แบบเคลื่อนไหวในเบราว์เซอร์ เลือกรูปแบบผลลัพธ์ เล่นภาพตัวอย่าง แล้วดาวน์โหลดไฟล์",
+      },
+      tr: {
+        name: "Animasyonlu AVIF Dönüştürücü",
+        description:
+          "Animasyonlu AVIF, GIF, APNG ve animasyonlu WebP arasında tarayıcınızda dönüşüm yapın. Çıkış biçimini seçin, animasyonu önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi AVIF động",
+        description:
+          "Chuyển đổi qua lại giữa AVIF động, GIF, APNG và WebP động ngay trong trình duyệt. Chọn định dạng đầu ra, xem trước và tải ảnh động xuống.",
+      },
+      "zh-CN": {
+        name: "动态 AVIF 转换器",
+        description:
+          "在浏览器中互相转换动态 AVIF、GIF、APNG 和动态 WebP。选择输出格式，预览动画并下载。",
+      },
+      "zh-TW": {
+        name: "動態 AVIF 轉換器",
+        description:
+          "在瀏覽器中互相轉換動態 AVIF、GIF、APNG 和動態 WebP。選擇輸出格式、預覽動畫並下載。",
+      },
+    },
+  },
+  {
     slug: "animated-webp-maker",
     category: "image",
     icon: "film",
@@ -15921,6 +16044,130 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "dwg-to-dxf-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "arrow-left-right",
+    tags: ["dwg", "dxf", "dwg to dxf", "autocad", "cad", "drawing", "convert"],
+    locales: {
+      ar: {
+        name: "محوّل DWG إلى DXF",
+        description:
+          "حوّل رسومات AutoCAD بصيغة DWG إلى ملفات DXF نصية (ASCII) قابلة للتنزيل من متصفحك. احتفظ بالأشكال الهندسية والطبقات المدعومة من دون رفع الرسم.",
+      },
+      de: {
+        name: "DWG-zu-DXF-Konverter",
+        description:
+          "Wandle AutoCAD-Zeichnungen im Browser von DWG in ASCII-DXF um und lade die Datei herunter. Unterstützte Geometrie und Layer bleiben erhalten. Deine Zeichnung bleibt auf deinem Gerät.",
+      },
+      en: {
+        name: "DWG to DXF Converter",
+        description:
+          "Convert AutoCAD DWG drawings to downloadable ASCII DXF files in your browser. Keep supported geometry and layers without uploading your drawing.",
+      },
+      es: {
+        name: "Conversor de DWG a DXF",
+        description:
+          "Convierte dibujos de AutoCAD de DWG a DXF ASCII en tu navegador y descarga el resultado. Conserva la geometría y las capas compatibles sin subir el dibujo.",
+      },
+      fr: {
+        name: "Convertisseur DWG en DXF",
+        description:
+          "Convertissez vos dessins AutoCAD du format DWG au format DXF ASCII dans votre navigateur, puis téléchargez le fichier. La géométrie et les calques pris en charge sont conservés. Votre dessin reste sur votre appareil.",
+      },
+      he: {
+        name: "ממיר DWG ל־DXF",
+        description:
+          "המירו שרטוטי AutoCAD בפורמט DWG לקובצי DXF טקסטואליים (ASCII) והורידו אותם מהדפדפן. הגאומטריה והשכבות הנתמכות נשמרות והשרטוט נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "DWG से DXF कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में AutoCAD की DWG ड्रॉइंग को डाउनलोड करने योग्य ASCII DXF फ़ाइलों में बदलें। ड्रॉइंग अपलोड किए बिना समर्थित ज्यामिति और लेयर बरकरार रखें।",
+      },
+      id: {
+        name: "Konverter DWG ke DXF",
+        description:
+          "Konversi gambar teknik AutoCAD berformat DWG ke file DXF ASCII yang dapat diunduh lewat browser. Pertahankan geometri dan lapisan yang didukung tanpa mengunggah gambar.",
+      },
+      it: {
+        name: "Convertitore da DWG a DXF",
+        description:
+          "Converti i disegni AutoCAD da DWG a DXF ASCII nel browser e scarica il risultato. Conserva la geometria e i layer supportati senza caricare il disegno online.",
+      },
+      ja: {
+        name: "DWG → DXF 変換",
+        description:
+          "AutoCAD の DWG 図面をブラウザーで ASCII DXF に変換してダウンロードできます。対応する図形と画層を保持し、図面は端末内で処理します。",
+      },
+      ko: {
+        name: "DWG → DXF 변환기",
+        description:
+          "브라우저에서 AutoCAD DWG 도면을 ASCII DXF 파일로 변환하여 다운로드하세요. 지원되는 형상과 도면층을 유지하며 도면은 기기 내에서 처리합니다.",
+      },
+      ms: {
+        name: "Penukar DWG kepada DXF",
+        description:
+          "Tukar lukisan AutoCAD berformat DWG kepada fail DXF ASCII yang boleh dimuat turun dalam pelayar. Kekalkan geometri dan lapisan yang disokong tanpa memuat naik lukisan.",
+      },
+      nl: {
+        name: "DWG naar DXF-converter",
+        description:
+          "Converteer AutoCAD-tekeningen van DWG naar ASCII DXF in je browser en download het resultaat. Ondersteunde geometrie en lagen blijven behouden. Je tekening blijft op je apparaat.",
+      },
+      no: {
+        name: "DWG til DXF-konverterer",
+        description:
+          "Konverter DWG-tegninger fra AutoCAD til ASCII-DXF i nettleseren og last ned resultatet. Geometri og lag som støttes, blir bevart. Tegningen blir på enheten din.",
+      },
+      pl: {
+        name: "Konwerter DWG na DXF",
+        description:
+          "Konwertuj rysunki AutoCAD z DWG na pliki DXF w formacie ASCII i pobieraj wyniki z przeglądarki. Obsługiwane elementy geometrii i warstwy są zachowywane. Rysunek pozostaje na urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de DWG para DXF",
+        description:
+          "Converta desenhos do AutoCAD de DWG para DXF ASCII no navegador e baixe o resultado. Preserve a geometria e as camadas compatíveis sem enviar o desenho.",
+      },
+      ru: {
+        name: "Конвертер DWG в DXF",
+        description:
+          "Конвертируйте чертежи AutoCAD из DWG в текстовый DXF (ASCII) и скачивайте результат прямо в браузере. Поддерживаемая геометрия и слои сохраняются, а чертёж остаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "DWG till DXF-konverterare",
+        description:
+          "Konvertera DWG-ritningar från AutoCAD till ASCII-DXF-filer i webbläsaren och ladda ner resultatet. Geometri och lager som stöds följer med. Ritningen stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DWG เป็น DXF",
+        description:
+          "แปลงแบบเขียน DWG ของ AutoCAD เป็นไฟล์ DXF แบบ ASCII ในเบราว์เซอร์และดาวน์โหลดได้ทันที คงรูปทรงและเลเยอร์ที่รองรับไว้โดยไม่ต้องอัปโหลดแบบเขียน",
+      },
+      tr: {
+        name: "DWG’den DXF’e Dönüştürücü",
+        description:
+          "AutoCAD DWG çizimlerini tarayıcınızda indirilebilir ASCII DXF dosyalarına dönüştürün. Desteklenen geometri ve katmanlar korunur. Çiziminiz cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DWG sang DXF",
+        description:
+          "Chuyển bản vẽ AutoCAD DWG sang tệp DXF ASCII để tải xuống ngay trong trình duyệt. Các đối tượng hình học và lớp được hỗ trợ sẽ được giữ lại. Bản vẽ được xử lý ngay trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "DWG 转 DXF 转换器",
+        description:
+          "在浏览器中将 AutoCAD DWG 图纸转换为可下载的 ASCII DXF 文件。转换时保留受支持的几何图形和图层，图纸始终在本地处理。",
+      },
+      "zh-TW": {
+        name: "DWG 轉 DXF 轉換器",
+        description:
+          "在瀏覽器中將 AutoCAD DWG 圖面轉換為可下載的 ASCII DXF 檔案。轉換時保留支援的幾何圖形與圖層，圖面會留在你的裝置上。",
+      },
+    },
+  },
+  {
     slug: "dwg-viewer",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -17966,6 +18213,129 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         name: "EPUB 轉 Word（DOCX）",
         description:
           "在瀏覽器中將 EPUB 轉成可編輯的 Word DOCX 文件。保留章節文字、標題、清單、表格、連結與支援的插圖。",
+      },
+    },
+  },
+  {
+    slug: "epub-validator",
+    category: "document",
+    icon: "file-check",
+    tags: ["epub", "epubcheck", "ebook", "validator", "publishing"],
+    locales: {
+      ar: {
+        name: "مدقق EPUB",
+        description:
+          "افحص ملفات EPUB 2 وEPUB 3 لاكتشاف الأخطاء والتحذيرات قبل النشر. حدّد الملفات والأسطر المعنية ونزّل التقرير. يبقى كتابك في متصفحك.",
+      },
+      de: {
+        name: "EPUB-Validator",
+        description:
+          "Prüfe EPUB 2 und EPUB 3 auf Fehler und Warnungen. Finde die betroffenen Dateien und Zeilen und lade den Bericht herunter. Dein E-Book bleibt im Browser.",
+      },
+      en: {
+        name: "EPUB Validator",
+        description:
+          "Check EPUB 2 and EPUB 3 files for publishing errors and warnings. Find the affected files and lines, and download a report. Your ebook stays in your browser.",
+      },
+      es: {
+        name: "Validador de EPUB",
+        description:
+          "Valida EPUB 2 y EPUB 3 antes de publicar. Localiza errores y advertencias por archivo y línea, y descarga el informe. Tu libro se queda en el navegador.",
+      },
+      fr: {
+        name: "Validateur EPUB",
+        description:
+          "Validez vos fichiers EPUB 2 et EPUB 3 dans votre navigateur. Repérez les erreurs et les avertissements par fichier et par ligne, puis téléchargez le rapport.",
+      },
+      he: {
+        name: "בודק תקינות EPUB",
+        description:
+          "בדקו קובצי EPUB 2 ו־EPUB 3 לפני פרסום. אתרו שגיאות ואזהרות לפי קובץ ושורה והורידו דוח. הספר הדיגיטלי נשאר בדפדפן שלכם.",
+      },
+      hi: {
+        name: "EPUB वैलिडेटर",
+        description:
+          "प्रकाशन से पहले EPUB 2 और EPUB 3 फ़ाइलों में त्रुटियाँ और चेतावनियाँ देखें। संबंधित फ़ाइल और पंक्ति ढूँढें और रिपोर्ट डाउनलोड करें। ई-बुक आपके ब्राउज़र में ही रहती है।",
+      },
+      id: {
+        name: "Validator EPUB",
+        description:
+          "Periksa berkas EPUB 2 dan EPUB 3 sebelum diterbitkan. Temukan kesalahan dan peringatan beserta berkas dan barisnya, lalu unduh laporan. Buku tetap di browser Anda.",
+      },
+      it: {
+        name: "Validatore EPUB",
+        description:
+          "Controlla EPUB 2 ed EPUB 3 prima di pubblicare. Trova errori e avvisi con file e numeri di riga, poi scarica il rapporto. L’ebook rimane nel browser.",
+      },
+      ja: {
+        name: "EPUB 検証ツール",
+        description:
+          "EPUB 2 と EPUB 3 の出版に関するエラーや警告を確認し、該当するファイルと行を特定してレポートをダウンロードできます。電子書籍はブラウザー内に保持されます。",
+      },
+      ko: {
+        name: "EPUB 검증 도구",
+        description:
+          "EPUB 2 및 EPUB 3 파일의 출판 관련 오류와 경고를 확인하고 해당 파일과 줄을 찾아 보고서를 다운로드하세요. 전자책은 브라우저에 그대로 남습니다.",
+      },
+      ms: {
+        name: "Pengesah EPUB",
+        description:
+          "Semak fail EPUB 2 dan EPUB 3 sebelum penerbitan. Kenal pasti ralat dan amaran mengikut fail dan baris, kemudian muat turun laporan. E-buku kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "EPUB-validator",
+        description:
+          "Controleer EPUB 2- en EPUB 3-bestanden op fouten en waarschuwingen vóór publicatie. Vind de betrokken bestanden en regels en download een rapport. Je e-boek blijft in je browser.",
+      },
+      no: {
+        name: "EPUB-validator",
+        description:
+          "Kontroller EPUB 2- og EPUB 3-filer før publisering. Se feil og advarsler med fil- og linjeangivelser, og last ned en rapport. E-boken blir i nettleseren.",
+      },
+      pl: {
+        name: "Walidator EPUB",
+        description:
+          "Sprawdź pliki EPUB 2 i EPUB 3 przed publikacją. Zobacz błędy i ostrzeżenia ze wskazaniem plików i wierszy oraz pobierz raport. E-book pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Validador de EPUB",
+        description:
+          "Verifique EPUB 2 e EPUB 3 antes de publicar. Localize erros e avisos por arquivo e linha e baixe o relatório. Seu livro fica no navegador.",
+      },
+      ru: {
+        name: "Проверка EPUB",
+        description:
+          "Проверьте файлы EPUB 2 и EPUB 3 перед публикацией. Найдите ошибки и предупреждения с указанием файлов и строк и скачайте отчёт. Книга остаётся в браузере.",
+      },
+      sv: {
+        name: "EPUB-validerare",
+        description:
+          "Kontrollera EPUB 2- och EPUB 3-filer före publicering. Hitta fel och varningar med fil- och radangivelser och ladda ner en rapport. E-boken stannar i webbläsaren.",
+      },
+      th: {
+        name: "ตัวตรวจสอบ EPUB",
+        description:
+          "ตรวจสอบข้อผิดพลาดและคำเตือนในไฟล์ EPUB 2 และ EPUB 3 ก่อนเผยแพร่ ดูชื่อไฟล์และบรรทัดที่มีปัญหา แล้วดาวน์โหลดรายงานได้โดยไม่ต้องอัปโหลดหนังสือ",
+      },
+      tr: {
+        name: "EPUB Doğrulayıcı",
+        description:
+          "EPUB 2 ve EPUB 3 dosyalarını yayımlamadan önce hataları ve uyarıları denetleyin. İlgili dosya ve satırları bulun, raporu indirin. E-kitabınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình kiểm tra EPUB",
+        description:
+          "Kiểm tra tệp EPUB 2 và EPUB 3 trước khi xuất bản. Xem lỗi và cảnh báo kèm tệp và dòng liên quan, rồi tải báo cáo xuống. Sách chỉ được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "EPUB 格式检查",
+        description:
+          "检查 EPUB 2 和 EPUB 3 文件中的出版错误和警告，定位相关文件和行号，并下载报告。电子书始终留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "EPUB 格式檢查",
+        description:
+          "檢查 EPUB 2 和 EPUB 3 檔案中的出版錯誤與警告，找出相關檔案和行號，並下載報告。電子書會留在瀏覽器中。",
       },
     },
   },
@@ -32029,6 +32399,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "lossless-audio-converter",
+    category: "audio",
+    icon: "file-music",
+    tags: [
+      "audio",
+      "lossless",
+      "converter",
+      "flac",
+      "wav",
+      "alac",
+      "m4a",
+      "pcm",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل صيغ الصوت دون فقدان",
+        description:
+          "حوّل ملفات FLAC وWAV وALAC (M4A) في متصفحك. حافظ على عينات الصوت ومعدلها والقنوات في تسجيلات بعمق 16 أو 24 بت.",
+      },
+      de: {
+        name: "Verlustfreier Audiokonverter",
+        description:
+          "Konvertiere FLAC, WAV und ALAC (M4A) im Browser. Abtastwerte, Abtastrate und Kanäle von Aufnahmen mit 16 oder 24 Bit bleiben erhalten.",
+      },
+      en: {
+        name: "Lossless Audio Converter",
+        description:
+          "Convert FLAC, WAV, and ALAC (M4A) files in your browser. Preserve the audio samples, sample rate, and channels of 16-bit or 24-bit recordings.",
+      },
+      es: {
+        name: "Conversor de audio sin pérdida",
+        description:
+          "Convierte archivos FLAC, WAV y ALAC (M4A) en el navegador. Conserva las muestras, la frecuencia de muestreo y los canales de grabaciones de 16 o 24 bits.",
+      },
+      fr: {
+        name: "Convertisseur audio sans perte",
+        description:
+          "Convertissez vos fichiers FLAC, WAV et ALAC (M4A) dans votre navigateur. Conservez les échantillons, la fréquence d’échantillonnage et les canaux des enregistrements en 16 ou 24 bits.",
+      },
+      he: {
+        name: "ממיר אודיו ללא אובדן נתונים",
+        description:
+          "המירו בדפדפן בין FLAC, WAV ו־ALAC (M4A). דגימות האודיו, קצב הדגימה והערוצים נשמרים בהקלטות בעומק של 16 או 24 ביט.",
+      },
+      hi: {
+        name: "लॉसलेस ऑडियो कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में FLAC, WAV और ALAC (M4A) फ़ाइलें बदलें। 16-बिट या 24-बिट रिकॉर्डिंग के ऑडियो सैंपल, सैंपल दर और चैनल बनाए रखें।",
+      },
+      id: {
+        name: "Konverter Audio Lossless",
+        description:
+          "Konversi file FLAC, WAV, dan ALAC (M4A) di browser. Pertahankan sampel audio, laju sampel, dan kanal rekaman 16-bit atau 24-bit.",
+      },
+      it: {
+        name: "Convertitore audio lossless",
+        description:
+          "Converti file FLAC, WAV e ALAC (M4A) nel browser. Mantieni i campioni audio, la frequenza di campionamento e i canali delle registrazioni a 16 o 24 bit.",
+      },
+      ja: {
+        name: "ロスレス音声変換",
+        description:
+          "FLAC、WAV、ALAC（M4A）ファイルをブラウザーで変換します。16ビットまたは24ビット録音の音声サンプル、サンプルレート、チャンネルを保持します。",
+      },
+      ko: {
+        name: "무손실 오디오 변환기",
+        description:
+          "브라우저에서 FLAC, WAV, ALAC(M4A) 파일을 변환합니다. 16비트 또는 24비트 녹음의 오디오 샘플, 샘플률, 채널을 유지합니다.",
+      },
+      ms: {
+        name: "Penukar Audio Lossless",
+        description:
+          "Tukar fail FLAC, WAV dan ALAC (M4A) dalam pelayar anda. Kekalkan sampel audio, kadar sampel dan saluran rakaman 16-bit atau 24-bit.",
+      },
+      nl: {
+        name: "Audio verliesloos converteren",
+        description:
+          "Converteer FLAC, WAV en ALAC (M4A) in je browser. Behoud de audiosamples, samplefrequentie en kanalen van opnamen in 16 of 24 bits.",
+      },
+      no: {
+        name: "Tapsfri lydkonvertering",
+        description:
+          "Konverter FLAC, WAV og ALAC (M4A) i nettleseren. Behold lydprøvene, samplingsfrekvensen og kanalene i opptak med 16 eller 24 bit.",
+      },
+      pl: {
+        name: "Bezstratna konwersja audio",
+        description:
+          "Konwertuj pliki FLAC, WAV i ALAC (M4A) w przeglądarce. Zachowaj próbki, częstotliwość próbkowania i kanały nagrań 16- lub 24-bitowych.",
+      },
+      pt: {
+        name: "Conversor de áudio sem perdas",
+        description:
+          "Converta ficheiros FLAC, WAV e ALAC (M4A) no navegador. Preserve as amostras, a frequência de amostragem e os canais de gravações de 16 ou 24 bits.",
+      },
+      ru: {
+        name: "Конвертер аудио без потерь",
+        description:
+          "Конвертируйте FLAC, WAV и ALAC (M4A) в браузере. Сохраняйте звуковые отсчёты, частоту дискретизации и каналы 16- и 24-битных записей.",
+      },
+      sv: {
+        name: "Förlustfri ljudkonverterare",
+        description:
+          "Konvertera FLAC, WAV och ALAC (M4A) i webbläsaren. Ljudsamplingar, samplingsfrekvens och kanaler bevaras för inspelningar med 16 eller 24 bitar.",
+      },
+      th: {
+        name: "ตัวแปลงเสียงแบบ Lossless",
+        description:
+          "แปลงไฟล์ FLAC, WAV และ ALAC (M4A) ในเบราว์เซอร์ โดยคงตัวอย่างเสียง อัตราสุ่มสัญญาณ และช่องสัญญาณของไฟล์บันทึก 16 บิตหรือ 24 บิตไว้",
+      },
+      tr: {
+        name: "Kayıpsız Ses Dönüştürücü",
+        description:
+          "FLAC, WAV ve ALAC (M4A) dosyalarını tarayıcınızda dönüştürün. 16 veya 24 bit kayıtların ses örneklerini, örnekleme hızını ve kanallarını koruyun.",
+      },
+      vi: {
+        name: "Trình chuyển đổi âm thanh lossless",
+        description:
+          "Chuyển đổi tệp FLAC, WAV và ALAC (M4A) ngay trong trình duyệt. Giữ nguyên mẫu âm thanh, tần số lấy mẫu và các kênh của bản ghi 16-bit hoặc 24-bit.",
+      },
+      "zh-CN": {
+        name: "无损音频转换器",
+        description:
+          "在浏览器中转换 FLAC、WAV 和 ALAC（M4A）文件，保留 16 位或 24 位录音的音频采样值、采样率和声道。",
+      },
+      "zh-TW": {
+        name: "無損音訊轉換器",
+        description:
+          "在瀏覽器中轉換 FLAC、WAV 和 ALAC（M4A）檔案，保留 16 位元或 24 位元錄音的音訊取樣值、取樣頻率和聲道。",
+      },
+    },
+  },
+  {
     slug: "mac-address-block-lookup",
     category: "network",
     icon: "blocks",
@@ -32756,6 +33258,129 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "markdown-html-to-epub-converter",
+    category: "document",
+    icon: "book-open",
+    tags: ["markdown", "html", "epub", "ebook", "chapters", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل Markdown وHTML إلى EPUB",
+        description:
+          "حوّل Markdown أو HTML إلى EPUB في متصفحك. الصق نصًا أو افتح ملفًا، وحوّل العناوين إلى فصول، ثم نزّل كتابًا إلكترونيًا يتكيّف نصّه مع الشاشة.",
+      },
+      de: {
+        name: "Markdown- und HTML-zu-EPUB-Konverter",
+        description:
+          "Wandle Markdown oder HTML im Browser in EPUB um. Füge Text ein oder öffne eine Datei, mache Überschriften zu Kapiteln und lade dein E-Book herunter.",
+      },
+      en: {
+        name: "Markdown & HTML to EPUB Converter",
+        description:
+          "Convert Markdown or HTML to EPUB in your browser. Paste text or open a file, turn headings into chapters, and download a reflowable ebook.",
+      },
+      es: {
+        name: "Convertidor de Markdown y HTML a EPUB",
+        description:
+          "Convierte Markdown o HTML a EPUB en tu navegador. Pega el texto o abre un archivo, convierte los encabezados en capítulos y descarga el libro electrónico.",
+      },
+      fr: {
+        name: "Convertisseur de Markdown et HTML en EPUB",
+        description:
+          "Convertissez du Markdown ou du HTML en EPUB dans votre navigateur. Collez un texte ou ouvrez un fichier, créez des chapitres et téléchargez le livre numérique.",
+      },
+      he: {
+        name: "ממיר Markdown ו־HTML ל־EPUB",
+        description:
+          "המירו Markdown או HTML ל־EPUB בדפדפן. הדביקו טקסט או פתחו קובץ, הפכו כותרות לפרקים והורידו ספר דיגיטלי עם פריסה גמישה.",
+      },
+      hi: {
+        name: "Markdown और HTML से EPUB कन्वर्टर",
+        description:
+          "ब्राउज़र में Markdown या HTML को EPUB में बदलें। टेक्स्ट पेस्ट करें या फ़ाइल खोलें, शीर्षकों से अध्याय बनाएँ और स्क्रीन के अनुसार ढलने वाली ई-बुक डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Markdown dan HTML ke EPUB",
+        description:
+          "Konversi Markdown atau HTML ke EPUB di browser. Tempel teks atau buka berkas, jadikan judul bagian sebagai bab, lalu unduh buku dengan tata letak yang menyesuaikan layar.",
+      },
+      it: {
+        name: "Convertitore da Markdown e HTML a EPUB",
+        description:
+          "Converti Markdown o HTML in EPUB nel browser. Incolla il testo o apri un file, crea capitoli a partire dai titoli e scarica l’ebook.",
+      },
+      ja: {
+        name: "Markdown・HTML EPUB 変換",
+        description:
+          "Markdown や HTML をブラウザーで EPUB に変換します。テキストの貼り付けやファイルの読み込み後、見出しから章を作り、リフロー型の電子書籍をダウンロードできます。",
+      },
+      ko: {
+        name: "Markdown 및 HTML EPUB 변환기",
+        description:
+          "브라우저에서 Markdown 또는 HTML을 EPUB으로 변환하세요. 텍스트를 붙여 넣거나 파일을 열고 제목으로 장을 만든 뒤 리플로우형 전자책을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Markdown dan HTML kepada EPUB",
+        description:
+          "Tukar Markdown atau HTML kepada EPUB dalam pelayar. Tampal teks atau buka fail, jadikan tajuk bahagian sebagai bab dan muat turun e-buku dengan reka letak yang menyesuaikan diri dengan skrin.",
+      },
+      nl: {
+        name: "Markdown en HTML naar EPUB converteren",
+        description:
+          "Zet Markdown of HTML in je browser om naar EPUB. Plak tekst of open een bestand, maak hoofdstukken van koppen en download een e-boek met aanpasbare indeling.",
+      },
+      no: {
+        name: "Konverter Markdown og HTML til EPUB",
+        description:
+          "Konverter Markdown eller HTML til EPUB i nettleseren. Lim inn tekst eller åpne en fil, gjør overskrifter om til kapitler og last ned en e-bok med flytende tekst.",
+      },
+      pl: {
+        name: "Konwerter Markdown i HTML na EPUB",
+        description:
+          "Konwertuj Markdown lub HTML na EPUB w przeglądarce. Wklej tekst lub otwórz plik, utwórz rozdziały z nagłówków i pobierz e-book dopasowujący się do ekranu.",
+      },
+      pt: {
+        name: "Conversor de Markdown e HTML para EPUB",
+        description:
+          "Converta Markdown ou HTML para EPUB no navegador. Cole o texto ou abra um arquivo, crie capítulos a partir dos títulos e baixe o livro digital.",
+      },
+      ru: {
+        name: "Конвертер Markdown и HTML в EPUB",
+        description:
+          "Преобразуйте Markdown или HTML в EPUB в браузере. Вставьте текст или откройте файл, превратите заголовки в главы и скачайте книгу с адаптивной вёрсткой.",
+      },
+      sv: {
+        name: "Konverterare från Markdown och HTML till EPUB",
+        description:
+          "Konvertera Markdown eller HTML till EPUB i webbläsaren. Klistra in text eller öppna en fil, skapa kapitel av rubriker och ladda ner en e-bok med flödande text.",
+      },
+      th: {
+        name: "ตัวแปลง Markdown และ HTML เป็น EPUB",
+        description:
+          "แปลง Markdown หรือ HTML เป็น EPUB ในเบราว์เซอร์ วางข้อความหรือเปิดไฟล์ แบ่งบทตามหัวข้อ แล้วดาวน์โหลดอีบุ๊กที่ปรับการจัดหน้าได้ตามขนาดหน้าจอ",
+      },
+      tr: {
+        name: "Markdown ve HTML’den EPUB’a Dönüştürücü",
+        description:
+          "Markdown veya HTML içeriğini tarayıcınızda EPUB’a dönüştürün. Metin yapıştırın ya da dosya açın, başlıklardan bölümler oluşturun ve ekrana uyarlanan bir e-kitap indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi Markdown và HTML sang EPUB",
+        description:
+          "Chuyển Markdown hoặc HTML sang EPUB trong trình duyệt. Dán văn bản hoặc mở tệp, chia chương theo đề mục rồi tải xuống sách có bố cục tự điều chỉnh theo màn hình.",
+      },
+      "zh-CN": {
+        name: "Markdown 和 HTML 转 EPUB",
+        description:
+          "在浏览器中将 Markdown 或 HTML 转换为 EPUB。粘贴文本或打开文件，按标题生成章节，然后下载可重排版的电子书。",
+      },
+      "zh-TW": {
+        name: "Markdown 和 HTML 轉 EPUB",
+        description:
+          "在瀏覽器中將 Markdown 或 HTML 轉成 EPUB。貼上文字或開啟檔案，依標題產生章節，再下載可重排版面的電子書。",
+      },
+    },
+  },
+  {
     slug: "markdown-previewer",
     category: "text",
     icon: "file-text",
@@ -32875,6 +33500,129 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         name: "Markdown 預覽器",
         description:
           "在本機閱讀 Markdown，使用可收合的目錄、可調整的文字大小與寬度，以及專注模式。在瀏覽器中編輯已儲存的草稿、安全地預覽，並匯出或列印 HTML。",
+      },
+    },
+  },
+  {
+    slug: "markdown-table-editor",
+    category: "text",
+    icon: "table-2",
+    tags: ["markdown", "table", "spreadsheet", "csv", "tsv", "gfm"],
+    locales: {
+      ar: {
+        name: "محرّر جداول Markdown",
+        description:
+          "أنشئ جداول Markdown وحرّرها خليةً بخلية. استورد جدول Markdown أو بيانات CSV أو خلايا من جدول بيانات، واضبط محاذاة الأعمدة، ثم انسخ الناتج بصيغة Markdown بأسلوب GitHub.",
+      },
+      de: {
+        name: "Markdown-Tabelleneditor",
+        description:
+          "Erstelle und bearbeite Markdown-Tabellen Zelle für Zelle. Importiere Markdown, CSV oder kopierte Tabellenzellen, richte die Spalten aus und kopiere das Ergebnis als GitHub Flavored Markdown.",
+      },
+      en: {
+        name: "Markdown Table Editor",
+        description:
+          "Create and edit Markdown tables in a grid. Import Markdown, CSV, or spreadsheet cells, set column alignment, and copy GitHub Flavored Markdown.",
+      },
+      es: {
+        name: "Editor de tablas Markdown",
+        description:
+          "Crea y edita tablas Markdown en una cuadrícula. Importa tablas Markdown, datos CSV o celdas de una hoja de cálculo, ajusta las columnas y copia el resultado en GitHub Flavored Markdown.",
+      },
+      fr: {
+        name: "Éditeur de tableaux Markdown",
+        description:
+          "Créez et modifiez des tableaux Markdown dans une grille. Importez du Markdown, du CSV ou des cellules d’un tableur, alignez les colonnes et copiez le résultat au format GitHub Flavored Markdown.",
+      },
+      he: {
+        name: "עורך טבלאות Markdown",
+        description:
+          "צרו וערכו טבלאות Markdown ישירות בתאים. ייבאו טבלת Markdown, נתוני CSV או תאים מגיליון אלקטרוני, הגדירו יישור לעמודות והעתיקו את הפלט בפורמט Markdown של GitHub.",
+      },
+      hi: {
+        name: "Markdown तालिका संपादक",
+        description:
+          "ग्रिड में Markdown तालिकाएँ बनाएँ और संपादित करें। Markdown, CSV या स्प्रेडशीट के सेल आयात करें, कॉलम का संरेखण चुनें और GitHub शैली का Markdown कॉपी करें।",
+      },
+      id: {
+        name: "Editor Tabel Markdown",
+        description:
+          "Buat dan edit tabel Markdown langsung di kisi. Impor Markdown, CSV, atau sel spreadsheet, atur perataan kolom, lalu salin kode GitHub Flavored Markdown.",
+      },
+      it: {
+        name: "Editor di tabelle Markdown",
+        description:
+          "Crea e modifica tabelle Markdown in una griglia. Importa Markdown, CSV o celle da un foglio di calcolo, allinea le colonne e copia il risultato in GitHub Flavored Markdown.",
+      },
+      ja: {
+        name: "Markdown テーブル編集ツール",
+        description:
+          "Markdown の表をセル単位で作成・編集できます。Markdown、CSV、表計算ソフトからコピーしたセルを取り込み、列の揃え方を指定して GitHub Flavored Markdown 形式でコピーできます。",
+      },
+      ko: {
+        name: "마크다운 표 편집기",
+        description:
+          "셀을 직접 편집해 마크다운 표를 만드세요. 마크다운 표, CSV, 스프레드시트 셀을 가져와 열별 정렬을 설정하고 GitHub Flavored Markdown으로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Jadual Markdown",
+        description:
+          "Cipta dan sunting jadual Markdown dalam grid. Import Markdown, CSV atau sel hamparan, laraskan penjajaran lajur dan salin kod GitHub Flavored Markdown.",
+      },
+      nl: {
+        name: "Markdown-tabeleditor",
+        description:
+          "Maak en bewerk Markdown-tabellen per cel. Importeer Markdown, CSV of cellen uit een spreadsheet, stel de kolomuitlijning in en kopieer als GitHub Flavored Markdown.",
+      },
+      no: {
+        name: "Markdown-tabellredigering",
+        description:
+          "Lag og rediger Markdown-tabeller celle for celle. Importer Markdown, CSV eller celler fra et regneark, velg kolonnejustering og kopier som GitHub Flavored Markdown.",
+      },
+      pl: {
+        name: "Edytor tabel Markdown",
+        description:
+          "Twórz i edytuj tabele Markdown w siatce. Wklej istniejącą tabelę, dane CSV lub komórki arkusza, ustaw wyrównanie kolumn i skopiuj wynik w formacie GitHub Flavored Markdown.",
+      },
+      pt: {
+        name: "Editor de tabelas Markdown",
+        description:
+          "Crie e edite tabelas Markdown em uma grade. Importe Markdown, CSV ou células de uma planilha, ajuste o alinhamento das colunas e copie o resultado em GitHub Flavored Markdown.",
+      },
+      ru: {
+        name: "Редактор таблиц Markdown",
+        description:
+          "Создавайте и редактируйте таблицы Markdown. Вставляйте готовые таблицы, данные CSV или ячейки из электронной таблицы, настраивайте выравнивание столбцов и копируйте результат в формате GitHub Flavored Markdown.",
+      },
+      sv: {
+        name: "Markdown-tabellredigerare",
+        description:
+          "Skapa och redigera Markdown-tabeller cell för cell. Importera Markdown, CSV eller celler från ett kalkylblad, ställ in kolumnjustering och kopiera som GitHub Flavored Markdown.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขตาราง Markdown",
+        description:
+          "สร้างและแก้ไขตาราง Markdown ทีละเซลล์ นำเข้า Markdown, CSV หรือเซลล์จากสเปรดชีต จัดแนวแต่ละคอลัมน์ แล้วคัดลอกโค้ด GitHub Flavored Markdown",
+      },
+      tr: {
+        name: "Markdown Tablo Düzenleyicisi",
+        description:
+          "Markdown tablolarını hücre hücre oluşturun ve düzenleyin. Markdown tablosu, CSV verisi veya elektronik tablo hücreleri içe aktarın, sütunları hizalayın ve sonucu GitHub Flavored Markdown biçiminde kopyalayın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bảng Markdown",
+        description:
+          "Tạo và chỉnh sửa bảng Markdown trong lưới ô. Nhập Markdown, CSV hoặc ô từ bảng tính, căn lề từng cột rồi sao chép mã GitHub Flavored Markdown.",
+      },
+      "zh-CN": {
+        name: "Markdown 表格编辑器",
+        description:
+          "在网格中创建和编辑 Markdown 表格。导入现有的 Markdown 表格、CSV 或电子表格单元格，设置各列的对齐方式，一键复制 GitHub Flavored Markdown 源码。",
+      },
+      "zh-TW": {
+        name: "Markdown 表格編輯器",
+        description:
+          "用格狀介面建立和編輯 Markdown 表格。匯入 Markdown、CSV 或試算表儲存格，調整各欄的對齊方式，再複製 GitHub Flavored Markdown 原始碼。",
       },
     },
   },
@@ -36871,6 +37619,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         name: "滑鼠測試器",
         description:
           "測試滑鼠按鍵、側鍵、連按兩下、拖曳及水平或垂直捲動，並在瀏覽器中查看指標軌跡。",
+      },
+    },
+  },
+  {
+    slug: "mp3-tag-editor",
+    category: "audio",
+    icon: "file-pen-line",
+    tags: [
+      "mp3",
+      "id3",
+      "audio",
+      "tags",
+      "metadata",
+      "album",
+      "cover",
+      "editor",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر وسوم MP3",
+        description:
+          "حرّر وسوم ID3 وصور أغلفة الألبومات في ملفات MP3 من متصفحك. عدّل العنوان والفنان والألبوم وغيرها من التفاصيل مع الحفاظ على ترميز الصوت الأصلي.",
+      },
+      de: {
+        name: "MP3-Tag-Editor",
+        description:
+          "Bearbeite ID3-Tags und Albumcover von MP3-Dateien im Browser. Ändere Titel, Interpret, Album und weitere Angaben. Die MP3-Audiodaten bleiben unverändert.",
+      },
+      en: {
+        name: "MP3 Tag Editor",
+        description:
+          "Edit MP3 ID3 tags and album cover art in your browser. Update the title, artist, album, and other details without re-encoding the audio.",
+      },
+      es: {
+        name: "Editor de etiquetas MP3",
+        description:
+          "Edita las etiquetas ID3 y las carátulas de tus MP3 en el navegador. Cambia el título, el artista, el álbum y otros datos sin volver a codificar el audio.",
+      },
+      fr: {
+        name: "Éditeur de tags MP3",
+        description:
+          "Modifiez les tags ID3 et la pochette de vos MP3 dans votre navigateur. Corrigez le titre, l’artiste, l’album et d’autres informations sans réencoder l’audio.",
+      },
+      he: {
+        name: "עורך תגיות MP3",
+        description:
+          "ערכו בדפדפן תגיות ID3 ותמונות עטיפת אלבום בקובצי MP3. עדכנו את שם הרצועה, האמן, האלבום ופרטים נוספים תוך שמירה על האודיו המקורי.",
+      },
+      hi: {
+        name: "MP3 टैग एडिटर",
+        description:
+          "अपने ब्राउज़र में MP3 के ID3 टैग और एल्बम कवर आर्ट संपादित करें। ऑडियो को दोबारा एन्कोड किए बिना शीर्षक, कलाकार, एल्बम और अन्य विवरण बदलें।",
+      },
+      id: {
+        name: "Editor Tag MP3",
+        description:
+          "Edit tag ID3 dan gambar sampul album MP3 di browser. Perbarui judul, artis, album, dan detail lainnya tanpa mengodekan ulang audio.",
+      },
+      it: {
+        name: "Editor di tag MP3",
+        description:
+          "Modifica i tag ID3 e la copertina dei file MP3 nel browser. Aggiorna titolo, artista, album e altri dati senza ricodificare l’audio.",
+      },
+      ja: {
+        name: "MP3タグ編集",
+        description:
+          "ブラウザーでMP3のID3タグとアルバムアートワークを編集します。音声を再エンコードせずに、タイトル、アーティスト、アルバムなどの情報を変更できます。",
+      },
+      ko: {
+        name: "MP3 태그 편집기",
+        description:
+          "브라우저에서 MP3 ID3 태그와 앨범 표지를 편집하세요. 오디오를 다시 인코딩하지 않고 제목, 아티스트, 앨범 등의 정보를 수정할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Tag MP3",
+        description:
+          "Sunting tag ID3 dan gambar kulit album MP3 dalam pelayar anda. Kemas kini tajuk, artis, album dan butiran lain tanpa mengekod semula audio.",
+      },
+      nl: {
+        name: "MP3-tags bewerken",
+        description:
+          "Bewerk ID3-tags en albumhoezen van MP3-bestanden in je browser. Pas de titel, artiest, het album en andere gegevens aan zonder de audio opnieuw te coderen.",
+      },
+      no: {
+        name: "Rediger MP3-tagger",
+        description:
+          "Rediger ID3-tagger og albumomslag i MP3-filer i nettleseren. Endre tittel, artist, album og andre opplysninger uten å kode lyden på nytt.",
+      },
+      pl: {
+        name: "Edytor tagów MP3",
+        description:
+          "Edytuj tagi ID3 i okładki albumów w plikach MP3 w przeglądarce. Zmień tytuł, wykonawcę, album i inne dane bez ponownego kodowania dźwięku.",
+      },
+      pt: {
+        name: "Editor de etiquetas MP3",
+        description:
+          "Edite etiquetas ID3 e capas de álbuns de ficheiros MP3 no navegador. Altere o título, o intérprete, o álbum e outros dados sem voltar a codificar o áudio.",
+      },
+      ru: {
+        name: "Редактор тегов MP3",
+        description:
+          "Редактируйте теги ID3 и обложки MP3 прямо в браузере. Меняйте название, исполнителя, альбом и другие сведения без перекодирования звука.",
+      },
+      sv: {
+        name: "MP3-taggredigerare",
+        description:
+          "Redigera ID3-taggar och albumomslag för MP3-filer i webbläsaren. Ändra titel, artist, album och andra uppgifter utan att koda om ljudet.",
+      },
+      th: {
+        name: "ตัวแก้ไขแท็ก MP3",
+        description:
+          "แก้ไขแท็ก ID3 และภาพปกอัลบั้มของ MP3 ในเบราว์เซอร์ อัปเดตชื่อเพลง ศิลปิน อัลบั้ม และรายละเอียดอื่นโดยไม่ต้องเข้ารหัสเสียงใหม่",
+      },
+      tr: {
+        name: "MP3 Etiket Düzenleyici",
+        description:
+          "MP3 dosyalarının ID3 etiketlerini ve albüm kapaklarını tarayıcınızda düzenleyin. Sesi yeniden kodlamadan başlığı, sanatçıyı, albümü ve diğer bilgileri değiştirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa thẻ MP3",
+        description:
+          "Chỉnh sửa thẻ ID3 và ảnh bìa album của MP3 trong trình duyệt. Cập nhật tên bài, nghệ sĩ, album và thông tin khác mà không mã hóa lại âm thanh.",
+      },
+      "zh-CN": {
+        name: "MP3 标签编辑器",
+        description:
+          "在浏览器中编辑 MP3 的 ID3 标签和专辑封面，修改标题、艺术家、专辑等信息，无需重新编码音频。",
+      },
+      "zh-TW": {
+        name: "MP3 標籤編輯器",
+        description:
+          "在瀏覽器中編輯 MP3 ID3 標籤和專輯封面，更新標題、藝人、專輯等資訊，無須重新編碼音訊。",
       },
     },
   },
@@ -63874,6 +64754,129 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
   },
+  "animated-avif-converter": {
+    slug: "animated-avif-converter",
+    category: "image",
+    icon: "film",
+    tags: ["image", "animation", "avif", "gif", "apng", "webp", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل AVIF المتحرك",
+        description:
+          "حوّل الصور المتحركة بين AVIF وGIF وAPNG وWebP في متصفحك. اختر صيغة الإخراج، ثم شغّل المعاينة ونزّل الملف.",
+      },
+      de: {
+        name: "Konverter für animiertes AVIF",
+        description:
+          "Wandle animiertes AVIF, GIF, APNG und animiertes WebP im Browser ineinander um. Wähle ein Ausgabeformat, spiele die Vorschau ab und lade die Animation herunter.",
+      },
+      en: {
+        name: "Animated AVIF Converter",
+        description:
+          "Convert between animated AVIF, GIF, APNG, and animated WebP in your browser. Choose an output format, preview the animation, and download it.",
+      },
+      es: {
+        name: "Convertidor de AVIF animado",
+        description:
+          "Convierte entre AVIF animado, GIF, APNG y WebP animado en tu navegador. Elige el formato de salida, reproduce la vista previa y descarga la animación.",
+      },
+      fr: {
+        name: "Convertisseur d’AVIF animé",
+        description:
+          "Convertissez des animations entre AVIF, GIF, APNG et WebP dans votre navigateur. Choisissez le format de sortie, lancez l’aperçu et téléchargez l’animation.",
+      },
+      he: {
+        name: "ממיר AVIF מונפש",
+        description:
+          "המרת אנימציות בין הפורמטים AVIF, GIF, APNG ו־WebP בדפדפן. בוחרים פורמט יעד, צופים בתצוגה המקדימה ומורידים את הקובץ.",
+      },
+      hi: {
+        name: "ऐनिमेटेड AVIF कन्वर्टर",
+        description:
+          "ब्राउज़र में ऐनिमेटेड AVIF, GIF, APNG और ऐनिमेटेड WebP के बीच कन्वर्ट करें। आउटपुट फ़ॉर्मैट चुनें, ऐनिमेशन का प्रीव्यू देखें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter AVIF Animasi",
+        description:
+          "Konversi antarformat AVIF animasi, GIF, APNG, dan WebP animasi di browser. Pilih format hasil, putar pratinjau, lalu unduh animasinya.",
+      },
+      it: {
+        name: "Convertitore per AVIF animati",
+        description:
+          "Converti animazioni tra AVIF, GIF, APNG e WebP nel browser. Scegli il formato di output, riproduci l’anteprima e scarica l’animazione.",
+      },
+      ja: {
+        name: "アニメーション AVIF 変換ツール",
+        description:
+          "アニメーション AVIF、GIF、APNG、アニメーション WebP をブラウザで相互変換。出力形式を選び、動きをプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "애니메이션 AVIF 변환기",
+        description:
+          "브라우저에서 애니메이션 AVIF, GIF, APNG, 애니메이션 WebP를 서로 변환하세요. 원하는 형식을 선택하고 애니메이션을 미리 본 뒤 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar AVIF Beranimasi",
+        description:
+          "Tukar antara AVIF beranimasi, GIF, APNG dan WebP beranimasi dalam pelayar. Pilih format hasil, mainkan pratonton dan muat turun animasi.",
+      },
+      nl: {
+        name: "Geanimeerde AVIF omzetten",
+        description:
+          "Zet geanimeerde AVIF, GIF, APNG en geanimeerde WebP in je browser naar elkaar om. Kies een uitvoerformaat, bekijk de animatie en download het resultaat.",
+      },
+      no: {
+        name: "Konverter animert AVIF",
+        description:
+          "Konverter mellom animert AVIF, GIF, APNG og animert WebP i nettleseren. Velg utdataformat, forhåndsvis animasjonen og last den ned.",
+      },
+      pl: {
+        name: "Konwerter animowanego AVIF",
+        description:
+          "Konwertuj animacje między formatami AVIF, GIF, APNG i WebP bezpośrednio w przeglądarce. Wybierz format wyjściowy, odtwórz podgląd i pobierz plik.",
+      },
+      pt: {
+        name: "Conversor de AVIF animado",
+        description:
+          "Converta entre AVIF animado, GIF, APNG e WebP animado no navegador. Escolha o formato de saída, reproduza a prévia e baixe a animação.",
+      },
+      ru: {
+        name: "Конвертер анимированного AVIF",
+        description:
+          "Преобразуйте анимированные изображения между AVIF, GIF, APNG и WebP прямо в браузере. Выберите выходной формат, просмотрите и скачайте анимацию.",
+      },
+      sv: {
+        name: "Konvertera animerad AVIF",
+        description:
+          "Konvertera mellan animerad AVIF, GIF, APNG och animerad WebP i webbläsaren. Välj utdataformat, förhandsvisa animationen och hämta filen.",
+      },
+      th: {
+        name: "ตัวแปลง AVIF แบบเคลื่อนไหว",
+        description:
+          "แปลงไฟล์ระหว่าง AVIF แบบเคลื่อนไหว, GIF, APNG และ WebP แบบเคลื่อนไหวในเบราว์เซอร์ เลือกรูปแบบผลลัพธ์ เล่นภาพตัวอย่าง แล้วดาวน์โหลดไฟล์",
+      },
+      tr: {
+        name: "Animasyonlu AVIF Dönüştürücü",
+        description:
+          "Animasyonlu AVIF, GIF, APNG ve animasyonlu WebP arasında tarayıcınızda dönüşüm yapın. Çıkış biçimini seçin, animasyonu önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi AVIF động",
+        description:
+          "Chuyển đổi qua lại giữa AVIF động, GIF, APNG và WebP động ngay trong trình duyệt. Chọn định dạng đầu ra, xem trước và tải ảnh động xuống.",
+      },
+      "zh-CN": {
+        name: "动态 AVIF 转换器",
+        description:
+          "在浏览器中互相转换动态 AVIF、GIF、APNG 和动态 WebP。选择输出格式，预览动画并下载。",
+      },
+      "zh-TW": {
+        name: "動態 AVIF 轉換器",
+        description:
+          "在瀏覽器中互相轉換動態 AVIF、GIF、APNG 和動態 WebP。選擇輸出格式、預覽動畫並下載。",
+      },
+    },
+  },
   "animated-webp-maker": {
     slug: "animated-webp-maker",
     category: "image",
@@ -78351,6 +79354,130 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
   },
+  "dwg-to-dxf-converter": {
+    slug: "dwg-to-dxf-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "arrow-left-right",
+    tags: ["dwg", "dxf", "dwg to dxf", "autocad", "cad", "drawing", "convert"],
+    locales: {
+      ar: {
+        name: "محوّل DWG إلى DXF",
+        description:
+          "حوّل رسومات AutoCAD بصيغة DWG إلى ملفات DXF نصية (ASCII) قابلة للتنزيل من متصفحك. احتفظ بالأشكال الهندسية والطبقات المدعومة من دون رفع الرسم.",
+      },
+      de: {
+        name: "DWG-zu-DXF-Konverter",
+        description:
+          "Wandle AutoCAD-Zeichnungen im Browser von DWG in ASCII-DXF um und lade die Datei herunter. Unterstützte Geometrie und Layer bleiben erhalten. Deine Zeichnung bleibt auf deinem Gerät.",
+      },
+      en: {
+        name: "DWG to DXF Converter",
+        description:
+          "Convert AutoCAD DWG drawings to downloadable ASCII DXF files in your browser. Keep supported geometry and layers without uploading your drawing.",
+      },
+      es: {
+        name: "Conversor de DWG a DXF",
+        description:
+          "Convierte dibujos de AutoCAD de DWG a DXF ASCII en tu navegador y descarga el resultado. Conserva la geometría y las capas compatibles sin subir el dibujo.",
+      },
+      fr: {
+        name: "Convertisseur DWG en DXF",
+        description:
+          "Convertissez vos dessins AutoCAD du format DWG au format DXF ASCII dans votre navigateur, puis téléchargez le fichier. La géométrie et les calques pris en charge sont conservés. Votre dessin reste sur votre appareil.",
+      },
+      he: {
+        name: "ממיר DWG ל־DXF",
+        description:
+          "המירו שרטוטי AutoCAD בפורמט DWG לקובצי DXF טקסטואליים (ASCII) והורידו אותם מהדפדפן. הגאומטריה והשכבות הנתמכות נשמרות והשרטוט נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "DWG से DXF कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में AutoCAD की DWG ड्रॉइंग को डाउनलोड करने योग्य ASCII DXF फ़ाइलों में बदलें। ड्रॉइंग अपलोड किए बिना समर्थित ज्यामिति और लेयर बरकरार रखें।",
+      },
+      id: {
+        name: "Konverter DWG ke DXF",
+        description:
+          "Konversi gambar teknik AutoCAD berformat DWG ke file DXF ASCII yang dapat diunduh lewat browser. Pertahankan geometri dan lapisan yang didukung tanpa mengunggah gambar.",
+      },
+      it: {
+        name: "Convertitore da DWG a DXF",
+        description:
+          "Converti i disegni AutoCAD da DWG a DXF ASCII nel browser e scarica il risultato. Conserva la geometria e i layer supportati senza caricare il disegno online.",
+      },
+      ja: {
+        name: "DWG → DXF 変換",
+        description:
+          "AutoCAD の DWG 図面をブラウザーで ASCII DXF に変換してダウンロードできます。対応する図形と画層を保持し、図面は端末内で処理します。",
+      },
+      ko: {
+        name: "DWG → DXF 변환기",
+        description:
+          "브라우저에서 AutoCAD DWG 도면을 ASCII DXF 파일로 변환하여 다운로드하세요. 지원되는 형상과 도면층을 유지하며 도면은 기기 내에서 처리합니다.",
+      },
+      ms: {
+        name: "Penukar DWG kepada DXF",
+        description:
+          "Tukar lukisan AutoCAD berformat DWG kepada fail DXF ASCII yang boleh dimuat turun dalam pelayar. Kekalkan geometri dan lapisan yang disokong tanpa memuat naik lukisan.",
+      },
+      nl: {
+        name: "DWG naar DXF-converter",
+        description:
+          "Converteer AutoCAD-tekeningen van DWG naar ASCII DXF in je browser en download het resultaat. Ondersteunde geometrie en lagen blijven behouden. Je tekening blijft op je apparaat.",
+      },
+      no: {
+        name: "DWG til DXF-konverterer",
+        description:
+          "Konverter DWG-tegninger fra AutoCAD til ASCII-DXF i nettleseren og last ned resultatet. Geometri og lag som støttes, blir bevart. Tegningen blir på enheten din.",
+      },
+      pl: {
+        name: "Konwerter DWG na DXF",
+        description:
+          "Konwertuj rysunki AutoCAD z DWG na pliki DXF w formacie ASCII i pobieraj wyniki z przeglądarki. Obsługiwane elementy geometrii i warstwy są zachowywane. Rysunek pozostaje na urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de DWG para DXF",
+        description:
+          "Converta desenhos do AutoCAD de DWG para DXF ASCII no navegador e baixe o resultado. Preserve a geometria e as camadas compatíveis sem enviar o desenho.",
+      },
+      ru: {
+        name: "Конвертер DWG в DXF",
+        description:
+          "Конвертируйте чертежи AutoCAD из DWG в текстовый DXF (ASCII) и скачивайте результат прямо в браузере. Поддерживаемая геометрия и слои сохраняются, а чертёж остаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "DWG till DXF-konverterare",
+        description:
+          "Konvertera DWG-ritningar från AutoCAD till ASCII-DXF-filer i webbläsaren och ladda ner resultatet. Geometri och lager som stöds följer med. Ritningen stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DWG เป็น DXF",
+        description:
+          "แปลงแบบเขียน DWG ของ AutoCAD เป็นไฟล์ DXF แบบ ASCII ในเบราว์เซอร์และดาวน์โหลดได้ทันที คงรูปทรงและเลเยอร์ที่รองรับไว้โดยไม่ต้องอัปโหลดแบบเขียน",
+      },
+      tr: {
+        name: "DWG’den DXF’e Dönüştürücü",
+        description:
+          "AutoCAD DWG çizimlerini tarayıcınızda indirilebilir ASCII DXF dosyalarına dönüştürün. Desteklenen geometri ve katmanlar korunur. Çiziminiz cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DWG sang DXF",
+        description:
+          "Chuyển bản vẽ AutoCAD DWG sang tệp DXF ASCII để tải xuống ngay trong trình duyệt. Các đối tượng hình học và lớp được hỗ trợ sẽ được giữ lại. Bản vẽ được xử lý ngay trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "DWG 转 DXF 转换器",
+        description:
+          "在浏览器中将 AutoCAD DWG 图纸转换为可下载的 ASCII DXF 文件。转换时保留受支持的几何图形和图层，图纸始终在本地处理。",
+      },
+      "zh-TW": {
+        name: "DWG 轉 DXF 轉換器",
+        description:
+          "在瀏覽器中將 AutoCAD DWG 圖面轉換為可下載的 ASCII DXF 檔案。轉換時保留支援的幾何圖形與圖層，圖面會留在你的裝置上。",
+      },
+    },
+  },
   "dwg-viewer": {
     slug: "dwg-viewer",
     category: "3d-cad",
@@ -80397,6 +81524,129 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "EPUB 轉 Word（DOCX）",
         description:
           "在瀏覽器中將 EPUB 轉成可編輯的 Word DOCX 文件。保留章節文字、標題、清單、表格、連結與支援的插圖。",
+      },
+    },
+  },
+  "epub-validator": {
+    slug: "epub-validator",
+    category: "document",
+    icon: "file-check",
+    tags: ["epub", "epubcheck", "ebook", "validator", "publishing"],
+    locales: {
+      ar: {
+        name: "مدقق EPUB",
+        description:
+          "افحص ملفات EPUB 2 وEPUB 3 لاكتشاف الأخطاء والتحذيرات قبل النشر. حدّد الملفات والأسطر المعنية ونزّل التقرير. يبقى كتابك في متصفحك.",
+      },
+      de: {
+        name: "EPUB-Validator",
+        description:
+          "Prüfe EPUB 2 und EPUB 3 auf Fehler und Warnungen. Finde die betroffenen Dateien und Zeilen und lade den Bericht herunter. Dein E-Book bleibt im Browser.",
+      },
+      en: {
+        name: "EPUB Validator",
+        description:
+          "Check EPUB 2 and EPUB 3 files for publishing errors and warnings. Find the affected files and lines, and download a report. Your ebook stays in your browser.",
+      },
+      es: {
+        name: "Validador de EPUB",
+        description:
+          "Valida EPUB 2 y EPUB 3 antes de publicar. Localiza errores y advertencias por archivo y línea, y descarga el informe. Tu libro se queda en el navegador.",
+      },
+      fr: {
+        name: "Validateur EPUB",
+        description:
+          "Validez vos fichiers EPUB 2 et EPUB 3 dans votre navigateur. Repérez les erreurs et les avertissements par fichier et par ligne, puis téléchargez le rapport.",
+      },
+      he: {
+        name: "בודק תקינות EPUB",
+        description:
+          "בדקו קובצי EPUB 2 ו־EPUB 3 לפני פרסום. אתרו שגיאות ואזהרות לפי קובץ ושורה והורידו דוח. הספר הדיגיטלי נשאר בדפדפן שלכם.",
+      },
+      hi: {
+        name: "EPUB वैलिडेटर",
+        description:
+          "प्रकाशन से पहले EPUB 2 और EPUB 3 फ़ाइलों में त्रुटियाँ और चेतावनियाँ देखें। संबंधित फ़ाइल और पंक्ति ढूँढें और रिपोर्ट डाउनलोड करें। ई-बुक आपके ब्राउज़र में ही रहती है।",
+      },
+      id: {
+        name: "Validator EPUB",
+        description:
+          "Periksa berkas EPUB 2 dan EPUB 3 sebelum diterbitkan. Temukan kesalahan dan peringatan beserta berkas dan barisnya, lalu unduh laporan. Buku tetap di browser Anda.",
+      },
+      it: {
+        name: "Validatore EPUB",
+        description:
+          "Controlla EPUB 2 ed EPUB 3 prima di pubblicare. Trova errori e avvisi con file e numeri di riga, poi scarica il rapporto. L’ebook rimane nel browser.",
+      },
+      ja: {
+        name: "EPUB 検証ツール",
+        description:
+          "EPUB 2 と EPUB 3 の出版に関するエラーや警告を確認し、該当するファイルと行を特定してレポートをダウンロードできます。電子書籍はブラウザー内に保持されます。",
+      },
+      ko: {
+        name: "EPUB 검증 도구",
+        description:
+          "EPUB 2 및 EPUB 3 파일의 출판 관련 오류와 경고를 확인하고 해당 파일과 줄을 찾아 보고서를 다운로드하세요. 전자책은 브라우저에 그대로 남습니다.",
+      },
+      ms: {
+        name: "Pengesah EPUB",
+        description:
+          "Semak fail EPUB 2 dan EPUB 3 sebelum penerbitan. Kenal pasti ralat dan amaran mengikut fail dan baris, kemudian muat turun laporan. E-buku kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "EPUB-validator",
+        description:
+          "Controleer EPUB 2- en EPUB 3-bestanden op fouten en waarschuwingen vóór publicatie. Vind de betrokken bestanden en regels en download een rapport. Je e-boek blijft in je browser.",
+      },
+      no: {
+        name: "EPUB-validator",
+        description:
+          "Kontroller EPUB 2- og EPUB 3-filer før publisering. Se feil og advarsler med fil- og linjeangivelser, og last ned en rapport. E-boken blir i nettleseren.",
+      },
+      pl: {
+        name: "Walidator EPUB",
+        description:
+          "Sprawdź pliki EPUB 2 i EPUB 3 przed publikacją. Zobacz błędy i ostrzeżenia ze wskazaniem plików i wierszy oraz pobierz raport. E-book pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Validador de EPUB",
+        description:
+          "Verifique EPUB 2 e EPUB 3 antes de publicar. Localize erros e avisos por arquivo e linha e baixe o relatório. Seu livro fica no navegador.",
+      },
+      ru: {
+        name: "Проверка EPUB",
+        description:
+          "Проверьте файлы EPUB 2 и EPUB 3 перед публикацией. Найдите ошибки и предупреждения с указанием файлов и строк и скачайте отчёт. Книга остаётся в браузере.",
+      },
+      sv: {
+        name: "EPUB-validerare",
+        description:
+          "Kontrollera EPUB 2- och EPUB 3-filer före publicering. Hitta fel och varningar med fil- och radangivelser och ladda ner en rapport. E-boken stannar i webbläsaren.",
+      },
+      th: {
+        name: "ตัวตรวจสอบ EPUB",
+        description:
+          "ตรวจสอบข้อผิดพลาดและคำเตือนในไฟล์ EPUB 2 และ EPUB 3 ก่อนเผยแพร่ ดูชื่อไฟล์และบรรทัดที่มีปัญหา แล้วดาวน์โหลดรายงานได้โดยไม่ต้องอัปโหลดหนังสือ",
+      },
+      tr: {
+        name: "EPUB Doğrulayıcı",
+        description:
+          "EPUB 2 ve EPUB 3 dosyalarını yayımlamadan önce hataları ve uyarıları denetleyin. İlgili dosya ve satırları bulun, raporu indirin. E-kitabınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình kiểm tra EPUB",
+        description:
+          "Kiểm tra tệp EPUB 2 và EPUB 3 trước khi xuất bản. Xem lỗi và cảnh báo kèm tệp và dòng liên quan, rồi tải báo cáo xuống. Sách chỉ được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "EPUB 格式检查",
+        description:
+          "检查 EPUB 2 和 EPUB 3 文件中的出版错误和警告，定位相关文件和行号，并下载报告。电子书始终留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "EPUB 格式檢查",
+        description:
+          "檢查 EPUB 2 和 EPUB 3 檔案中的出版錯誤與警告，找出相關檔案和行號，並下載報告。電子書會留在瀏覽器中。",
       },
     },
   },
@@ -94459,6 +95709,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
   },
+  "lossless-audio-converter": {
+    slug: "lossless-audio-converter",
+    category: "audio",
+    icon: "file-music",
+    tags: [
+      "audio",
+      "lossless",
+      "converter",
+      "flac",
+      "wav",
+      "alac",
+      "m4a",
+      "pcm",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل صيغ الصوت دون فقدان",
+        description:
+          "حوّل ملفات FLAC وWAV وALAC (M4A) في متصفحك. حافظ على عينات الصوت ومعدلها والقنوات في تسجيلات بعمق 16 أو 24 بت.",
+      },
+      de: {
+        name: "Verlustfreier Audiokonverter",
+        description:
+          "Konvertiere FLAC, WAV und ALAC (M4A) im Browser. Abtastwerte, Abtastrate und Kanäle von Aufnahmen mit 16 oder 24 Bit bleiben erhalten.",
+      },
+      en: {
+        name: "Lossless Audio Converter",
+        description:
+          "Convert FLAC, WAV, and ALAC (M4A) files in your browser. Preserve the audio samples, sample rate, and channels of 16-bit or 24-bit recordings.",
+      },
+      es: {
+        name: "Conversor de audio sin pérdida",
+        description:
+          "Convierte archivos FLAC, WAV y ALAC (M4A) en el navegador. Conserva las muestras, la frecuencia de muestreo y los canales de grabaciones de 16 o 24 bits.",
+      },
+      fr: {
+        name: "Convertisseur audio sans perte",
+        description:
+          "Convertissez vos fichiers FLAC, WAV et ALAC (M4A) dans votre navigateur. Conservez les échantillons, la fréquence d’échantillonnage et les canaux des enregistrements en 16 ou 24 bits.",
+      },
+      he: {
+        name: "ממיר אודיו ללא אובדן נתונים",
+        description:
+          "המירו בדפדפן בין FLAC, WAV ו־ALAC (M4A). דגימות האודיו, קצב הדגימה והערוצים נשמרים בהקלטות בעומק של 16 או 24 ביט.",
+      },
+      hi: {
+        name: "लॉसलेस ऑडियो कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में FLAC, WAV और ALAC (M4A) फ़ाइलें बदलें। 16-बिट या 24-बिट रिकॉर्डिंग के ऑडियो सैंपल, सैंपल दर और चैनल बनाए रखें।",
+      },
+      id: {
+        name: "Konverter Audio Lossless",
+        description:
+          "Konversi file FLAC, WAV, dan ALAC (M4A) di browser. Pertahankan sampel audio, laju sampel, dan kanal rekaman 16-bit atau 24-bit.",
+      },
+      it: {
+        name: "Convertitore audio lossless",
+        description:
+          "Converti file FLAC, WAV e ALAC (M4A) nel browser. Mantieni i campioni audio, la frequenza di campionamento e i canali delle registrazioni a 16 o 24 bit.",
+      },
+      ja: {
+        name: "ロスレス音声変換",
+        description:
+          "FLAC、WAV、ALAC（M4A）ファイルをブラウザーで変換します。16ビットまたは24ビット録音の音声サンプル、サンプルレート、チャンネルを保持します。",
+      },
+      ko: {
+        name: "무손실 오디오 변환기",
+        description:
+          "브라우저에서 FLAC, WAV, ALAC(M4A) 파일을 변환합니다. 16비트 또는 24비트 녹음의 오디오 샘플, 샘플률, 채널을 유지합니다.",
+      },
+      ms: {
+        name: "Penukar Audio Lossless",
+        description:
+          "Tukar fail FLAC, WAV dan ALAC (M4A) dalam pelayar anda. Kekalkan sampel audio, kadar sampel dan saluran rakaman 16-bit atau 24-bit.",
+      },
+      nl: {
+        name: "Audio verliesloos converteren",
+        description:
+          "Converteer FLAC, WAV en ALAC (M4A) in je browser. Behoud de audiosamples, samplefrequentie en kanalen van opnamen in 16 of 24 bits.",
+      },
+      no: {
+        name: "Tapsfri lydkonvertering",
+        description:
+          "Konverter FLAC, WAV og ALAC (M4A) i nettleseren. Behold lydprøvene, samplingsfrekvensen og kanalene i opptak med 16 eller 24 bit.",
+      },
+      pl: {
+        name: "Bezstratna konwersja audio",
+        description:
+          "Konwertuj pliki FLAC, WAV i ALAC (M4A) w przeglądarce. Zachowaj próbki, częstotliwość próbkowania i kanały nagrań 16- lub 24-bitowych.",
+      },
+      pt: {
+        name: "Conversor de áudio sem perdas",
+        description:
+          "Converta ficheiros FLAC, WAV e ALAC (M4A) no navegador. Preserve as amostras, a frequência de amostragem e os canais de gravações de 16 ou 24 bits.",
+      },
+      ru: {
+        name: "Конвертер аудио без потерь",
+        description:
+          "Конвертируйте FLAC, WAV и ALAC (M4A) в браузере. Сохраняйте звуковые отсчёты, частоту дискретизации и каналы 16- и 24-битных записей.",
+      },
+      sv: {
+        name: "Förlustfri ljudkonverterare",
+        description:
+          "Konvertera FLAC, WAV och ALAC (M4A) i webbläsaren. Ljudsamplingar, samplingsfrekvens och kanaler bevaras för inspelningar med 16 eller 24 bitar.",
+      },
+      th: {
+        name: "ตัวแปลงเสียงแบบ Lossless",
+        description:
+          "แปลงไฟล์ FLAC, WAV และ ALAC (M4A) ในเบราว์เซอร์ โดยคงตัวอย่างเสียง อัตราสุ่มสัญญาณ และช่องสัญญาณของไฟล์บันทึก 16 บิตหรือ 24 บิตไว้",
+      },
+      tr: {
+        name: "Kayıpsız Ses Dönüştürücü",
+        description:
+          "FLAC, WAV ve ALAC (M4A) dosyalarını tarayıcınızda dönüştürün. 16 veya 24 bit kayıtların ses örneklerini, örnekleme hızını ve kanallarını koruyun.",
+      },
+      vi: {
+        name: "Trình chuyển đổi âm thanh lossless",
+        description:
+          "Chuyển đổi tệp FLAC, WAV và ALAC (M4A) ngay trong trình duyệt. Giữ nguyên mẫu âm thanh, tần số lấy mẫu và các kênh của bản ghi 16-bit hoặc 24-bit.",
+      },
+      "zh-CN": {
+        name: "无损音频转换器",
+        description:
+          "在浏览器中转换 FLAC、WAV 和 ALAC（M4A）文件，保留 16 位或 24 位录音的音频采样值、采样率和声道。",
+      },
+      "zh-TW": {
+        name: "無損音訊轉換器",
+        description:
+          "在瀏覽器中轉換 FLAC、WAV 和 ALAC（M4A）檔案，保留 16 位元或 24 位元錄音的音訊取樣值、取樣頻率和聲道。",
+      },
+    },
+  },
   "mac-address-block-lookup": {
     slug: "mac-address-block-lookup",
     category: "network",
@@ -95186,6 +96568,129 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
   },
+  "markdown-html-to-epub-converter": {
+    slug: "markdown-html-to-epub-converter",
+    category: "document",
+    icon: "book-open",
+    tags: ["markdown", "html", "epub", "ebook", "chapters", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل Markdown وHTML إلى EPUB",
+        description:
+          "حوّل Markdown أو HTML إلى EPUB في متصفحك. الصق نصًا أو افتح ملفًا، وحوّل العناوين إلى فصول، ثم نزّل كتابًا إلكترونيًا يتكيّف نصّه مع الشاشة.",
+      },
+      de: {
+        name: "Markdown- und HTML-zu-EPUB-Konverter",
+        description:
+          "Wandle Markdown oder HTML im Browser in EPUB um. Füge Text ein oder öffne eine Datei, mache Überschriften zu Kapiteln und lade dein E-Book herunter.",
+      },
+      en: {
+        name: "Markdown & HTML to EPUB Converter",
+        description:
+          "Convert Markdown or HTML to EPUB in your browser. Paste text or open a file, turn headings into chapters, and download a reflowable ebook.",
+      },
+      es: {
+        name: "Convertidor de Markdown y HTML a EPUB",
+        description:
+          "Convierte Markdown o HTML a EPUB en tu navegador. Pega el texto o abre un archivo, convierte los encabezados en capítulos y descarga el libro electrónico.",
+      },
+      fr: {
+        name: "Convertisseur de Markdown et HTML en EPUB",
+        description:
+          "Convertissez du Markdown ou du HTML en EPUB dans votre navigateur. Collez un texte ou ouvrez un fichier, créez des chapitres et téléchargez le livre numérique.",
+      },
+      he: {
+        name: "ממיר Markdown ו־HTML ל־EPUB",
+        description:
+          "המירו Markdown או HTML ל־EPUB בדפדפן. הדביקו טקסט או פתחו קובץ, הפכו כותרות לפרקים והורידו ספר דיגיטלי עם פריסה גמישה.",
+      },
+      hi: {
+        name: "Markdown और HTML से EPUB कन्वर्टर",
+        description:
+          "ब्राउज़र में Markdown या HTML को EPUB में बदलें। टेक्स्ट पेस्ट करें या फ़ाइल खोलें, शीर्षकों से अध्याय बनाएँ और स्क्रीन के अनुसार ढलने वाली ई-बुक डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Markdown dan HTML ke EPUB",
+        description:
+          "Konversi Markdown atau HTML ke EPUB di browser. Tempel teks atau buka berkas, jadikan judul bagian sebagai bab, lalu unduh buku dengan tata letak yang menyesuaikan layar.",
+      },
+      it: {
+        name: "Convertitore da Markdown e HTML a EPUB",
+        description:
+          "Converti Markdown o HTML in EPUB nel browser. Incolla il testo o apri un file, crea capitoli a partire dai titoli e scarica l’ebook.",
+      },
+      ja: {
+        name: "Markdown・HTML EPUB 変換",
+        description:
+          "Markdown や HTML をブラウザーで EPUB に変換します。テキストの貼り付けやファイルの読み込み後、見出しから章を作り、リフロー型の電子書籍をダウンロードできます。",
+      },
+      ko: {
+        name: "Markdown 및 HTML EPUB 변환기",
+        description:
+          "브라우저에서 Markdown 또는 HTML을 EPUB으로 변환하세요. 텍스트를 붙여 넣거나 파일을 열고 제목으로 장을 만든 뒤 리플로우형 전자책을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Markdown dan HTML kepada EPUB",
+        description:
+          "Tukar Markdown atau HTML kepada EPUB dalam pelayar. Tampal teks atau buka fail, jadikan tajuk bahagian sebagai bab dan muat turun e-buku dengan reka letak yang menyesuaikan diri dengan skrin.",
+      },
+      nl: {
+        name: "Markdown en HTML naar EPUB converteren",
+        description:
+          "Zet Markdown of HTML in je browser om naar EPUB. Plak tekst of open een bestand, maak hoofdstukken van koppen en download een e-boek met aanpasbare indeling.",
+      },
+      no: {
+        name: "Konverter Markdown og HTML til EPUB",
+        description:
+          "Konverter Markdown eller HTML til EPUB i nettleseren. Lim inn tekst eller åpne en fil, gjør overskrifter om til kapitler og last ned en e-bok med flytende tekst.",
+      },
+      pl: {
+        name: "Konwerter Markdown i HTML na EPUB",
+        description:
+          "Konwertuj Markdown lub HTML na EPUB w przeglądarce. Wklej tekst lub otwórz plik, utwórz rozdziały z nagłówków i pobierz e-book dopasowujący się do ekranu.",
+      },
+      pt: {
+        name: "Conversor de Markdown e HTML para EPUB",
+        description:
+          "Converta Markdown ou HTML para EPUB no navegador. Cole o texto ou abra um arquivo, crie capítulos a partir dos títulos e baixe o livro digital.",
+      },
+      ru: {
+        name: "Конвертер Markdown и HTML в EPUB",
+        description:
+          "Преобразуйте Markdown или HTML в EPUB в браузере. Вставьте текст или откройте файл, превратите заголовки в главы и скачайте книгу с адаптивной вёрсткой.",
+      },
+      sv: {
+        name: "Konverterare från Markdown och HTML till EPUB",
+        description:
+          "Konvertera Markdown eller HTML till EPUB i webbläsaren. Klistra in text eller öppna en fil, skapa kapitel av rubriker och ladda ner en e-bok med flödande text.",
+      },
+      th: {
+        name: "ตัวแปลง Markdown และ HTML เป็น EPUB",
+        description:
+          "แปลง Markdown หรือ HTML เป็น EPUB ในเบราว์เซอร์ วางข้อความหรือเปิดไฟล์ แบ่งบทตามหัวข้อ แล้วดาวน์โหลดอีบุ๊กที่ปรับการจัดหน้าได้ตามขนาดหน้าจอ",
+      },
+      tr: {
+        name: "Markdown ve HTML’den EPUB’a Dönüştürücü",
+        description:
+          "Markdown veya HTML içeriğini tarayıcınızda EPUB’a dönüştürün. Metin yapıştırın ya da dosya açın, başlıklardan bölümler oluşturun ve ekrana uyarlanan bir e-kitap indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi Markdown và HTML sang EPUB",
+        description:
+          "Chuyển Markdown hoặc HTML sang EPUB trong trình duyệt. Dán văn bản hoặc mở tệp, chia chương theo đề mục rồi tải xuống sách có bố cục tự điều chỉnh theo màn hình.",
+      },
+      "zh-CN": {
+        name: "Markdown 和 HTML 转 EPUB",
+        description:
+          "在浏览器中将 Markdown 或 HTML 转换为 EPUB。粘贴文本或打开文件，按标题生成章节，然后下载可重排版的电子书。",
+      },
+      "zh-TW": {
+        name: "Markdown 和 HTML 轉 EPUB",
+        description:
+          "在瀏覽器中將 Markdown 或 HTML 轉成 EPUB。貼上文字或開啟檔案，依標題產生章節，再下載可重排版面的電子書。",
+      },
+    },
+  },
   "markdown-previewer": {
     slug: "markdown-previewer",
     category: "text",
@@ -95306,6 +96811,129 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "Markdown 預覽器",
         description:
           "在本機閱讀 Markdown，使用可收合的目錄、可調整的文字大小與寬度，以及專注模式。在瀏覽器中編輯已儲存的草稿、安全地預覽，並匯出或列印 HTML。",
+      },
+    },
+  },
+  "markdown-table-editor": {
+    slug: "markdown-table-editor",
+    category: "text",
+    icon: "table-2",
+    tags: ["markdown", "table", "spreadsheet", "csv", "tsv", "gfm"],
+    locales: {
+      ar: {
+        name: "محرّر جداول Markdown",
+        description:
+          "أنشئ جداول Markdown وحرّرها خليةً بخلية. استورد جدول Markdown أو بيانات CSV أو خلايا من جدول بيانات، واضبط محاذاة الأعمدة، ثم انسخ الناتج بصيغة Markdown بأسلوب GitHub.",
+      },
+      de: {
+        name: "Markdown-Tabelleneditor",
+        description:
+          "Erstelle und bearbeite Markdown-Tabellen Zelle für Zelle. Importiere Markdown, CSV oder kopierte Tabellenzellen, richte die Spalten aus und kopiere das Ergebnis als GitHub Flavored Markdown.",
+      },
+      en: {
+        name: "Markdown Table Editor",
+        description:
+          "Create and edit Markdown tables in a grid. Import Markdown, CSV, or spreadsheet cells, set column alignment, and copy GitHub Flavored Markdown.",
+      },
+      es: {
+        name: "Editor de tablas Markdown",
+        description:
+          "Crea y edita tablas Markdown en una cuadrícula. Importa tablas Markdown, datos CSV o celdas de una hoja de cálculo, ajusta las columnas y copia el resultado en GitHub Flavored Markdown.",
+      },
+      fr: {
+        name: "Éditeur de tableaux Markdown",
+        description:
+          "Créez et modifiez des tableaux Markdown dans une grille. Importez du Markdown, du CSV ou des cellules d’un tableur, alignez les colonnes et copiez le résultat au format GitHub Flavored Markdown.",
+      },
+      he: {
+        name: "עורך טבלאות Markdown",
+        description:
+          "צרו וערכו טבלאות Markdown ישירות בתאים. ייבאו טבלת Markdown, נתוני CSV או תאים מגיליון אלקטרוני, הגדירו יישור לעמודות והעתיקו את הפלט בפורמט Markdown של GitHub.",
+      },
+      hi: {
+        name: "Markdown तालिका संपादक",
+        description:
+          "ग्रिड में Markdown तालिकाएँ बनाएँ और संपादित करें। Markdown, CSV या स्प्रेडशीट के सेल आयात करें, कॉलम का संरेखण चुनें और GitHub शैली का Markdown कॉपी करें।",
+      },
+      id: {
+        name: "Editor Tabel Markdown",
+        description:
+          "Buat dan edit tabel Markdown langsung di kisi. Impor Markdown, CSV, atau sel spreadsheet, atur perataan kolom, lalu salin kode GitHub Flavored Markdown.",
+      },
+      it: {
+        name: "Editor di tabelle Markdown",
+        description:
+          "Crea e modifica tabelle Markdown in una griglia. Importa Markdown, CSV o celle da un foglio di calcolo, allinea le colonne e copia il risultato in GitHub Flavored Markdown.",
+      },
+      ja: {
+        name: "Markdown テーブル編集ツール",
+        description:
+          "Markdown の表をセル単位で作成・編集できます。Markdown、CSV、表計算ソフトからコピーしたセルを取り込み、列の揃え方を指定して GitHub Flavored Markdown 形式でコピーできます。",
+      },
+      ko: {
+        name: "마크다운 표 편집기",
+        description:
+          "셀을 직접 편집해 마크다운 표를 만드세요. 마크다운 표, CSV, 스프레드시트 셀을 가져와 열별 정렬을 설정하고 GitHub Flavored Markdown으로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Jadual Markdown",
+        description:
+          "Cipta dan sunting jadual Markdown dalam grid. Import Markdown, CSV atau sel hamparan, laraskan penjajaran lajur dan salin kod GitHub Flavored Markdown.",
+      },
+      nl: {
+        name: "Markdown-tabeleditor",
+        description:
+          "Maak en bewerk Markdown-tabellen per cel. Importeer Markdown, CSV of cellen uit een spreadsheet, stel de kolomuitlijning in en kopieer als GitHub Flavored Markdown.",
+      },
+      no: {
+        name: "Markdown-tabellredigering",
+        description:
+          "Lag og rediger Markdown-tabeller celle for celle. Importer Markdown, CSV eller celler fra et regneark, velg kolonnejustering og kopier som GitHub Flavored Markdown.",
+      },
+      pl: {
+        name: "Edytor tabel Markdown",
+        description:
+          "Twórz i edytuj tabele Markdown w siatce. Wklej istniejącą tabelę, dane CSV lub komórki arkusza, ustaw wyrównanie kolumn i skopiuj wynik w formacie GitHub Flavored Markdown.",
+      },
+      pt: {
+        name: "Editor de tabelas Markdown",
+        description:
+          "Crie e edite tabelas Markdown em uma grade. Importe Markdown, CSV ou células de uma planilha, ajuste o alinhamento das colunas e copie o resultado em GitHub Flavored Markdown.",
+      },
+      ru: {
+        name: "Редактор таблиц Markdown",
+        description:
+          "Создавайте и редактируйте таблицы Markdown. Вставляйте готовые таблицы, данные CSV или ячейки из электронной таблицы, настраивайте выравнивание столбцов и копируйте результат в формате GitHub Flavored Markdown.",
+      },
+      sv: {
+        name: "Markdown-tabellredigerare",
+        description:
+          "Skapa och redigera Markdown-tabeller cell för cell. Importera Markdown, CSV eller celler från ett kalkylblad, ställ in kolumnjustering och kopiera som GitHub Flavored Markdown.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขตาราง Markdown",
+        description:
+          "สร้างและแก้ไขตาราง Markdown ทีละเซลล์ นำเข้า Markdown, CSV หรือเซลล์จากสเปรดชีต จัดแนวแต่ละคอลัมน์ แล้วคัดลอกโค้ด GitHub Flavored Markdown",
+      },
+      tr: {
+        name: "Markdown Tablo Düzenleyicisi",
+        description:
+          "Markdown tablolarını hücre hücre oluşturun ve düzenleyin. Markdown tablosu, CSV verisi veya elektronik tablo hücreleri içe aktarın, sütunları hizalayın ve sonucu GitHub Flavored Markdown biçiminde kopyalayın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bảng Markdown",
+        description:
+          "Tạo và chỉnh sửa bảng Markdown trong lưới ô. Nhập Markdown, CSV hoặc ô từ bảng tính, căn lề từng cột rồi sao chép mã GitHub Flavored Markdown.",
+      },
+      "zh-CN": {
+        name: "Markdown 表格编辑器",
+        description:
+          "在网格中创建和编辑 Markdown 表格。导入现有的 Markdown 表格、CSV 或电子表格单元格，设置各列的对齐方式，一键复制 GitHub Flavored Markdown 源码。",
+      },
+      "zh-TW": {
+        name: "Markdown 表格編輯器",
+        description:
+          "用格狀介面建立和編輯 Markdown 表格。匯入 Markdown、CSV 或試算表儲存格，調整各欄的對齊方式，再複製 GitHub Flavored Markdown 原始碼。",
       },
     },
   },
@@ -99302,6 +100930,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "滑鼠測試器",
         description:
           "測試滑鼠按鍵、側鍵、連按兩下、拖曳及水平或垂直捲動，並在瀏覽器中查看指標軌跡。",
+      },
+    },
+  },
+  "mp3-tag-editor": {
+    slug: "mp3-tag-editor",
+    category: "audio",
+    icon: "file-pen-line",
+    tags: [
+      "mp3",
+      "id3",
+      "audio",
+      "tags",
+      "metadata",
+      "album",
+      "cover",
+      "editor",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر وسوم MP3",
+        description:
+          "حرّر وسوم ID3 وصور أغلفة الألبومات في ملفات MP3 من متصفحك. عدّل العنوان والفنان والألبوم وغيرها من التفاصيل مع الحفاظ على ترميز الصوت الأصلي.",
+      },
+      de: {
+        name: "MP3-Tag-Editor",
+        description:
+          "Bearbeite ID3-Tags und Albumcover von MP3-Dateien im Browser. Ändere Titel, Interpret, Album und weitere Angaben. Die MP3-Audiodaten bleiben unverändert.",
+      },
+      en: {
+        name: "MP3 Tag Editor",
+        description:
+          "Edit MP3 ID3 tags and album cover art in your browser. Update the title, artist, album, and other details without re-encoding the audio.",
+      },
+      es: {
+        name: "Editor de etiquetas MP3",
+        description:
+          "Edita las etiquetas ID3 y las carátulas de tus MP3 en el navegador. Cambia el título, el artista, el álbum y otros datos sin volver a codificar el audio.",
+      },
+      fr: {
+        name: "Éditeur de tags MP3",
+        description:
+          "Modifiez les tags ID3 et la pochette de vos MP3 dans votre navigateur. Corrigez le titre, l’artiste, l’album et d’autres informations sans réencoder l’audio.",
+      },
+      he: {
+        name: "עורך תגיות MP3",
+        description:
+          "ערכו בדפדפן תגיות ID3 ותמונות עטיפת אלבום בקובצי MP3. עדכנו את שם הרצועה, האמן, האלבום ופרטים נוספים תוך שמירה על האודיו המקורי.",
+      },
+      hi: {
+        name: "MP3 टैग एडिटर",
+        description:
+          "अपने ब्राउज़र में MP3 के ID3 टैग और एल्बम कवर आर्ट संपादित करें। ऑडियो को दोबारा एन्कोड किए बिना शीर्षक, कलाकार, एल्बम और अन्य विवरण बदलें।",
+      },
+      id: {
+        name: "Editor Tag MP3",
+        description:
+          "Edit tag ID3 dan gambar sampul album MP3 di browser. Perbarui judul, artis, album, dan detail lainnya tanpa mengodekan ulang audio.",
+      },
+      it: {
+        name: "Editor di tag MP3",
+        description:
+          "Modifica i tag ID3 e la copertina dei file MP3 nel browser. Aggiorna titolo, artista, album e altri dati senza ricodificare l’audio.",
+      },
+      ja: {
+        name: "MP3タグ編集",
+        description:
+          "ブラウザーでMP3のID3タグとアルバムアートワークを編集します。音声を再エンコードせずに、タイトル、アーティスト、アルバムなどの情報を変更できます。",
+      },
+      ko: {
+        name: "MP3 태그 편집기",
+        description:
+          "브라우저에서 MP3 ID3 태그와 앨범 표지를 편집하세요. 오디오를 다시 인코딩하지 않고 제목, 아티스트, 앨범 등의 정보를 수정할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Tag MP3",
+        description:
+          "Sunting tag ID3 dan gambar kulit album MP3 dalam pelayar anda. Kemas kini tajuk, artis, album dan butiran lain tanpa mengekod semula audio.",
+      },
+      nl: {
+        name: "MP3-tags bewerken",
+        description:
+          "Bewerk ID3-tags en albumhoezen van MP3-bestanden in je browser. Pas de titel, artiest, het album en andere gegevens aan zonder de audio opnieuw te coderen.",
+      },
+      no: {
+        name: "Rediger MP3-tagger",
+        description:
+          "Rediger ID3-tagger og albumomslag i MP3-filer i nettleseren. Endre tittel, artist, album og andre opplysninger uten å kode lyden på nytt.",
+      },
+      pl: {
+        name: "Edytor tagów MP3",
+        description:
+          "Edytuj tagi ID3 i okładki albumów w plikach MP3 w przeglądarce. Zmień tytuł, wykonawcę, album i inne dane bez ponownego kodowania dźwięku.",
+      },
+      pt: {
+        name: "Editor de etiquetas MP3",
+        description:
+          "Edite etiquetas ID3 e capas de álbuns de ficheiros MP3 no navegador. Altere o título, o intérprete, o álbum e outros dados sem voltar a codificar o áudio.",
+      },
+      ru: {
+        name: "Редактор тегов MP3",
+        description:
+          "Редактируйте теги ID3 и обложки MP3 прямо в браузере. Меняйте название, исполнителя, альбом и другие сведения без перекодирования звука.",
+      },
+      sv: {
+        name: "MP3-taggredigerare",
+        description:
+          "Redigera ID3-taggar och albumomslag för MP3-filer i webbläsaren. Ändra titel, artist, album och andra uppgifter utan att koda om ljudet.",
+      },
+      th: {
+        name: "ตัวแก้ไขแท็ก MP3",
+        description:
+          "แก้ไขแท็ก ID3 และภาพปกอัลบั้มของ MP3 ในเบราว์เซอร์ อัปเดตชื่อเพลง ศิลปิน อัลบั้ม และรายละเอียดอื่นโดยไม่ต้องเข้ารหัสเสียงใหม่",
+      },
+      tr: {
+        name: "MP3 Etiket Düzenleyici",
+        description:
+          "MP3 dosyalarının ID3 etiketlerini ve albüm kapaklarını tarayıcınızda düzenleyin. Sesi yeniden kodlamadan başlığı, sanatçıyı, albümü ve diğer bilgileri değiştirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa thẻ MP3",
+        description:
+          "Chỉnh sửa thẻ ID3 và ảnh bìa album của MP3 trong trình duyệt. Cập nhật tên bài, nghệ sĩ, album và thông tin khác mà không mã hóa lại âm thanh.",
+      },
+      "zh-CN": {
+        name: "MP3 标签编辑器",
+        description:
+          "在浏览器中编辑 MP3 的 ID3 标签和专辑封面，修改标题、艺术家、专辑等信息，无需重新编码音频。",
+      },
+      "zh-TW": {
+        name: "MP3 標籤編輯器",
+        description:
+          "在瀏覽器中編輯 MP3 ID3 標籤和專輯封面，更新標題、藝人、專輯等資訊，無須重新編碼音訊。",
       },
     },
   },

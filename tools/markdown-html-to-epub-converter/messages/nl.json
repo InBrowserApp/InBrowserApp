@@ -1,0 +1,23 @@
+{
+  "format": "Bronformaat",
+  "source": "Manuscript",
+  "openFile": "Tekstbestand openen",
+  "fileError": "Dit bestand kon niet worden geopend. Probeer een Markdown- of HTML-bestand in UTF-8.",
+  "title": "Boektitel",
+  "author": "Auteur",
+  "language": "Taal van het boek",
+  "titleHint": "Laat leeg om de titel uit de bron te gebruiken",
+  "untitled": "Boek zonder titel",
+  "convert": "Omzetten naar EPUB",
+  "converting": "EPUB wordt gemaakt…",
+  "cancel": "Annuleren",
+  "empty": "Voeg leesbare tekst of een ingesloten afbeelding toe aan het manuscript.",
+  "failed": "De EPUB kon niet worden gemaakt. Controleer de bron en probeer het opnieuw.",
+  "ready": "EPUB is klaar",
+  "chapterCount": "Hoofdstukken",
+  "contents": "Inhoudsopgave",
+  "download": "EPUB downloaden",
+  "missingImages": "Sommige afbeeldingen konden niet worden opgenomen. Hun alternatieve tekst blijft behouden als die beschikbaar is.",
+  "unresolvedLinks": "Het doel van sommige links naar koppen kon niet worden gevonden. De linktekst blijft behouden.",
+  "privacy": "De conversie gebeurt in je browser. Je manuscript blijft op je apparaat."
+}

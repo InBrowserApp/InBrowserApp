@@ -1,0 +1,23 @@
+{
+  "format": "Format source",
+  "source": "Manuscrit",
+  "openFile": "Ouvrir un fichier texte",
+  "fileError": "Impossible d’ouvrir ce fichier. Essayez un fichier Markdown ou HTML encodé en UTF-8.",
+  "title": "Titre du livre",
+  "author": "Auteur",
+  "language": "Langue du livre",
+  "titleHint": "Laissez vide pour reprendre le titre du document source",
+  "untitled": "Livre sans titre",
+  "convert": "Convertir en EPUB",
+  "converting": "Création de l’EPUB…",
+  "cancel": "Annuler",
+  "empty": "Ajoutez du texte lisible ou une image incorporée au manuscrit.",
+  "failed": "Impossible de créer l’EPUB. Vérifiez le contenu source et réessayez.",
+  "ready": "EPUB prêt",
+  "chapterCount": "Chapitres",
+  "contents": "Table des matières",
+  "download": "Télécharger l’EPUB",
+  "missingImages": "Certaines images n’ont pas pu être incluses. Leur texte de remplacement est conservé s’il existe.",
+  "unresolvedLinks": "Certains liens vers des titres n’ont pas de destination valide. Le texte des liens est conservé.",
+  "privacy": "La conversion se fait dans votre navigateur. Votre manuscrit reste sur votre appareil."
+}

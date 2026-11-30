@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "動態 AVIF 轉換器",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "動態 WebP 製作器",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG 轉 DXF 轉換器",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG 檢視器",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "EPUB 轉 Word（DOCX）",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "EPUB 格式檢查",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "無損音訊轉換器",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "MAC 位址區塊查詢",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Markdown 和 HTML 轉 EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Markdown 預覽器",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Markdown 表格編輯器",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "滑鼠測試器",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "MP3 標籤編輯器",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

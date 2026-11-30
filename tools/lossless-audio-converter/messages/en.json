@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose a lossless audio file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop an audio file here",
+  "privacy": "Your audio stays on your device.",
+  "reading": "Reading audio format…",
+  "unsupported": "Choose a 16-bit or 24-bit PCM WAV, FLAC, or ALAC file. M4A files with AAC are not supported.",
+  "readError": "Could not open this file. Try another audio file.",
+  "convertError": "Could not convert this file. Try another output format.",
+  "source": "Source audio",
+  "format": "Format",
+  "sampleRate": "Sample rate",
+  "bitDepth": "Bit depth",
+  "channels": "Channels",
+  "depthValue": "{bits}-bit",
+  "outputFormat": "Convert to",
+  "convert": "Convert audio",
+  "converting": "Converting audio…",
+  "ready": "Your file is ready.",
+  "download": "Download {format}"
+}

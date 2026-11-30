@@ -19,6 +19,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "aes-decryptor": () => import("@tool/aes-decryptor/page"),
   "aes-encryptor": () => import("@tool/aes-encryptor/page"),
   "ai-image-upscaler": () => import("@tool/ai-image-upscaler/page"),
+  "animated-avif-converter": () => import("@tool/animated-avif-converter/page"),
   "animated-webp-maker": () => import("@tool/animated-webp-maker/page"),
   "animated-webp-to-apng-converter": () =>
     import("@tool/animated-webp-to-apng-converter/page"),
@@ -161,6 +162,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "docx-to-markdown-converter": () =>
     import("@tool/docx-to-markdown-converter/page"),
   "duration-calculator": () => import("@tool/duration-calculator/page"),
+  "dwg-to-dxf-converter": () => import("@tool/dwg-to-dxf-converter/page"),
   "dwg-viewer": () => import("@tool/dwg-viewer/page"),
   "dxf-to-svg-converter": () => import("@tool/dxf-to-svg-converter/page"),
   "dxf-viewer": () => import("@tool/dxf-viewer/page"),
@@ -179,6 +181,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "epub-to-kepub-converter": () => import("@tool/epub-to-kepub-converter/page"),
   "epub-to-pdf-converter": () => import("@tool/epub-to-pdf-converter/page"),
   "epub-to-word-converter": () => import("@tool/epub-to-word-converter/page"),
+  "epub-validator": () => import("@tool/epub-validator/page"),
   "eu-vat-number-validator": () => import("@tool/eu-vat-number-validator/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
   "favicon-assets-generator": () =>
@@ -308,6 +311,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "local-network-file-transfer": () =>
     import("@tool/local-network-file-transfer/page"),
   "lorem-ipsum-generator": () => import("@tool/lorem-ipsum-generator/page"),
+  "lossless-audio-converter": () =>
+    import("@tool/lossless-audio-converter/page"),
   "mac-address-block-lookup": () =>
     import("@tool/mac-address-block-lookup/page"),
   "mac-address-lookup": () => import("@tool/mac-address-lookup/page"),
@@ -318,7 +323,10 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mac-to-ipv6-eui-64-converter": () =>
     import("@tool/mac-to-ipv6-eui-64-converter/page"),
   "magnet-link-viewer": () => import("@tool/magnet-link-viewer/page"),
+  "markdown-html-to-epub-converter": () =>
+    import("@tool/markdown-html-to-epub-converter/page"),
   "markdown-previewer": () => import("@tool/markdown-previewer/page"),
+  "markdown-table-editor": () => import("@tool/markdown-table-editor/page"),
   "markdown-to-html-converter": () =>
     import("@tool/markdown-to-html-converter/page"),
   "markdown-to-pdf-converter": () =>
@@ -356,6 +364,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "monitor-gradient-test": () => import("@tool/monitor-gradient-test/page"),
   "morse-code-converter": () => import("@tool/morse-code-converter/page"),
   "mouse-tester": () => import("@tool/mouse-tester/page"),
+  "mp3-tag-editor": () => import("@tool/mp3-tag-editor/page"),
   "msg-emlx-to-eml-converter": () =>
     import("@tool/msg-emlx-to-eml-converter/page"),
   "murmurhash3-x64-128-hash-text-or-file": () =>

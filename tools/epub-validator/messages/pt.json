@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Escolher arquivo EPUB",
+  "changeFile": "Verificar outro EPUB",
+  "dropHint": "ou arraste-o para cá",
+  "privacy": "A verificação acontece no navegador, sem enviar seu livro.",
+  "checking": "Verificando EPUB…",
+  "cancel": "Cancelar",
+  "failed": "Não foi possível concluir a verificação do EPUB. Tente abrir o arquivo novamente.",
+  "noIssues": "Nenhum erro ou aviso encontrado",
+  "warningsOnly": "Avisos encontrados",
+  "errorsFound": "Erros encontrados",
+  "fatal": "Erros fatais",
+  "error": "Erros",
+  "warning": "Avisos",
+  "download": "Baixar relatório JSON",
+  "showMore": "Mostrar mais mensagens"
+}

@@ -10,4 +10,4 @@ Arrastra para desplazar la vista. Usa la rueda del ratón o el gesto de pinza pa
 
 DWG es un formato de dibujo CAD que utilizan AutoCAD y otros programas de dibujo técnico. El visor muestra elementos 2D habituales del espacio modelo, como líneas, arcos, círculos, polilíneas, bloques y los tipos de texto compatibles. El visor sustituye las fuentes, así que las etiquetas pueden verse distintas de las originales. Usa tu programa CAD si necesitas consultar presentaciones del espacio papel, referencias externas o sólidos 3D, o si necesitas ver las fuentes originales.
 
-Si tu programa CAD permite exportar una copia en formato DXF ASCII, ábrela en el [Visor de DXF](../dxf-viewer/) o selecciona las capas que quieras exportar como gráficos vectoriales con el [Conversor de DXF a SVG](../dxf-to-svg-converter/).
+Crea una copia en formato DXF ASCII con el [Conversor de DWG a DXF](../dwg-to-dxf-converter/). Ábrela en el [Visor de DXF](../dxf-viewer/) o selecciona las capas que quieras exportar como gráficos vectoriales con el [Conversor de DXF a SVG](../dxf-to-svg-converter/).

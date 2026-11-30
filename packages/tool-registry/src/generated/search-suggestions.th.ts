@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ตัวแปลง AVIF แบบเคลื่อนไหว",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "เครื่องมือสร้าง WebP แบบเคลื่อนไหว",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "โปรแกรมแปลง DWG เป็น DXF",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมดู DWG",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "แปลง EPUB เป็น Word (DOCX)",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "ตัวตรวจสอบ EPUB",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "ตัวแปลงเสียงแบบ Lossless",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "ค้นหาบล็อกที่อยู่ MAC",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "ตัวแปลง Markdown และ HTML เป็น EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "โปรแกรมดูตัวอย่าง Markdown",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "เครื่องมือแก้ไขตาราง Markdown",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "เครื่องมือทดสอบเมาส์",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "ตัวแก้ไขแท็ก MP3",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

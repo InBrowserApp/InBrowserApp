@@ -1,0 +1,21 @@
+{
+  "chooseFile": "ロスレス音声ファイルを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "または音声ファイルをここにドロップ",
+  "privacy": "音声はお使いのデバイス内で処理されます。",
+  "reading": "音声形式を読み込み中…",
+  "unsupported": "16ビットまたは24ビットのPCM WAV、FLAC、ALACファイルを選択してください。AACを含むM4Aファイルには対応していません。",
+  "readError": "このファイルを開けませんでした。別の音声ファイルをお試しください。",
+  "convertError": "このファイルを変換できませんでした。別の出力形式をお試しください。",
+  "source": "元の音声",
+  "format": "形式",
+  "sampleRate": "サンプルレート",
+  "bitDepth": "ビット深度",
+  "channels": "チャンネル",
+  "depthValue": "{bits}ビット",
+  "outputFormat": "変換先",
+  "convert": "音声を変換",
+  "converting": "音声を変換中…",
+  "ready": "ファイルの準備ができました。",
+  "download": "{format}をダウンロード"
+}

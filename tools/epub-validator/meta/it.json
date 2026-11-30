@@ -1,0 +1,4 @@
+{
+  "name": "Validatore EPUB",
+  "description": "Controlla EPUB 2 ed EPUB 3 prima di pubblicare. Trova errori e avvisi con file e numeri di riga, poi scarica il rapporto. L’ebook rimane nel browser."
+}

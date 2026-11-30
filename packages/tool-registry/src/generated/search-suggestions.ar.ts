@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "محوّل AVIF المتحرك",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "أداة إنشاء WebP متحرك",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "محوّل DWG إلى DXF",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "عارض DWG",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "تحويل EPUB إلى Word (DOCX)",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "مدقق EPUB",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "محوّل صيغ الصوت دون فقدان",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "البحث عن كتل عناوين MAC",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "محوّل Markdown وHTML إلى EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "معاين Markdown",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "محرّر جداول Markdown",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "اختبار الماوس",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "محرّر وسوم MP3",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

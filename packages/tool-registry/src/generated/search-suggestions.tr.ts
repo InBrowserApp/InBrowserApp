@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Animasyonlu AVIF Dönüştürücü",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Animasyonlu WebP Oluşturucu",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG’den DXF’e Dönüştürücü",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG Görüntüleyici",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "EPUB’dan Word’e (DOCX) Dönüştürücü",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "EPUB Doğrulayıcı",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "Kayıpsız Ses Dönüştürücü",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "MAC Adres Bloğu Sorgulama",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Markdown ve HTML’den EPUB’a Dönüştürücü",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Markdown Önizleyici",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Markdown Tablo Düzenleyicisi",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Fare Testi",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "MP3 Etiket Düzenleyici",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

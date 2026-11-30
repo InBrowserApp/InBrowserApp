@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj en förlustfri ljudfil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en ljudfil här",
+  "privacy": "Ljudfilen stannar på din enhet.",
+  "reading": "Identifierar ljudformatet…",
+  "unsupported": "Välj en fil i PCM-WAV, FLAC eller ALAC med 16 eller 24 bitar. M4A-filer med AAC-ljud stöds inte.",
+  "readError": "Det gick inte att öppna filen. Prova en annan ljudfil.",
+  "convertError": "Det gick inte att konvertera filen. Prova ett annat målformat.",
+  "source": "Källfilens ljud",
+  "format": "Format",
+  "sampleRate": "Samplingsfrekvens",
+  "bitDepth": "Bitdjup",
+  "channels": "Kanaler",
+  "depthValue": "{bits} bitar",
+  "outputFormat": "Konvertera till",
+  "convert": "Konvertera ljud",
+  "converting": "Konverterar ljudet…",
+  "ready": "Filen är klar.",
+  "download": "Ladda ner {format}"
+}

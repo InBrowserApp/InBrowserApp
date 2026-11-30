@@ -10,4 +10,4 @@ Dra för att panorera. Rulla med mushjulet eller nyp med två fingrar för att z
 
 DWG är ett CAD-ritningsformat som används i AutoCAD och andra ritprogram. Visaren återger vanlig 2D-geometri i modellutrymmet, bland annat linjer, bågar, cirklar, polylinjer och block, samt text där det stöds. Visaren använder ersättningsteckensnitt, så beteckningarna kan se annorlunda ut än i originalet. Använd ditt CAD-program om du behöver layouter i pappersutrymmet, externa referenser, de ursprungliga teckensnitten eller 3D-solider.
 
-Om CAD-programmet kan exportera en kopia i ASCII-DXF-format kan du öppna den i [DXF-visaren](../dxf-viewer/) eller välja lager för vektorexport med [DXF till SVG-konverteraren](../dxf-to-svg-converter/).
+Skapa en kopia i ASCII-DXF-format med [DWG till DXF-konverteraren](../dwg-to-dxf-converter/). Öppna den i [DXF-visaren](../dxf-viewer/) eller välj lager för vektorexport med [DXF till SVG-konverteraren](../dxf-to-svg-converter/).

@@ -1,0 +1,4 @@
+{
+  "name": "DWG to DXF Converter",
+  "description": "Convert AutoCAD DWG drawings to downloadable ASCII DXF files in your browser. Keep supported geometry and layers without uploading your drawing."
+}

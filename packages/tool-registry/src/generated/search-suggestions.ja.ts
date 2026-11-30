@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "アニメーション AVIF 変換ツール",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "アニメーション WebP 作成ツール",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG → DXF 変換",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG ビューアー",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "EPUBをWord（DOCX）に変換",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "EPUB 検証ツール",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "ロスレス音声変換",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "MAC アドレスブロック検索",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Markdown・HTML EPUB 変換",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Markdown プレビューアー",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Markdown テーブル編集ツール",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "マウステスター",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "MP3タグ編集",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

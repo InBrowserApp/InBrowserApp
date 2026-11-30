@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ממיר AVIF מונפש",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "יוצר WebP מונפש",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "ממיר DWG ל־DXF",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "מציג DWG",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "ממיר EPUB ל־Word (DOCX)",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "בודק תקינות EPUB",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "ממיר אודיו ללא אובדן נתונים",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "חיפוש בלוקים של כתובות MAC",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "ממיר Markdown ו־HTML ל־EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "תצוגה מקדימה של Markdown",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "עורך טבלאות Markdown",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "בודק עכבר",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "עורך תגיות MP3",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

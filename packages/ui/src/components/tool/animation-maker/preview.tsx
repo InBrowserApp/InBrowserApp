@@ -47,7 +47,9 @@ export function Preview({
   const [playing, setPlaying] = useState(false)
   const downloadUrl = useObjectUrl(result.animation)
   const posterUrl = useObjectUrl(result.poster)
-  const playingUrl = useObjectUrl(playing ? result.animation : null)
+  const playingUrl = useObjectUrl(
+    playing ? (result.playback ?? result.animation) : null
+  )
   const dimensions = new Intl.NumberFormat(language, { useGrouping: false })
   const size = new Intl.NumberFormat(language, {
     style: "unit",

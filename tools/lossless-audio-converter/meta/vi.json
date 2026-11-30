@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi âm thanh lossless",
+  "description": "Chuyển đổi tệp FLAC, WAV và ALAC (M4A) ngay trong trình duyệt. Giữ nguyên mẫu âm thanh, tần số lấy mẫu và các kênh của bản ghi 16-bit hoặc 24-bit."
+}

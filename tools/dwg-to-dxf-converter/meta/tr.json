@@ -1,0 +1,4 @@
+{
+  "name": "DWG’den DXF’e Dönüştürücü",
+  "description": "AutoCAD DWG çizimlerini tarayıcınızda indirilebilir ASCII DXF dosyalarına dönüştürün. Desteklenen geometri ve katmanlar korunur. Çiziminiz cihazınızda kalır."
+}

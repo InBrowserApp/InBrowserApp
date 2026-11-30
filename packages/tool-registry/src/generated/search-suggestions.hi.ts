@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ऐनिमेटेड AVIF कन्वर्टर",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "एनिमेटेड WebP मेकर",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG से DXF कन्वर्टर",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG व्यूअर",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "EPUB से Word (DOCX) कन्वर्टर",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "EPUB वैलिडेटर",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "लॉसलेस ऑडियो कन्वर्टर",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "MAC पतों के ब्लॉक की खोज",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Markdown और HTML से EPUB कन्वर्टर",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Markdown प्रीव्यूअर",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Markdown तालिका संपादक",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "माउस टेस्टर",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "MP3 टैग एडिटर",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

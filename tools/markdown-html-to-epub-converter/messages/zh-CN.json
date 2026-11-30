@@ -1,0 +1,23 @@
+{
+  "format": "源格式",
+  "source": "书稿",
+  "openFile": "打开文本文件",
+  "fileError": "无法打开此文件，请尝试使用 UTF-8 编码的 Markdown 或 HTML 文件。",
+  "title": "书名",
+  "author": "作者",
+  "language": "书籍语言",
+  "titleHint": "留空时使用源文件中的标题",
+  "untitled": "未命名书籍",
+  "convert": "转换为 EPUB",
+  "converting": "正在创建 EPUB…",
+  "cancel": "取消",
+  "empty": "请在书稿中添加可阅读的文本或嵌入图片。",
+  "failed": "无法创建 EPUB，请检查源内容后重试。",
+  "ready": "EPUB 已生成",
+  "chapterCount": "章节",
+  "contents": "目录",
+  "download": "下载 EPUB",
+  "missingImages": "部分图片无法加入；如果有替代文本，会予以保留。",
+  "unresolvedLinks": "部分指向标题的链接无法解析，其文本会予以保留。",
+  "privacy": "转换在浏览器中进行，书稿始终留在您的设备上。"
+}

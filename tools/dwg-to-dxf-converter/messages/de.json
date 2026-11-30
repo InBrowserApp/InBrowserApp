@@ -1,0 +1,11 @@
+{
+  "chooseFile": "DWG-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "oder eine DWG-Zeichnung hier ablegen",
+  "privacy": "Deine Zeichnung bleibt auf deinem Gerät.",
+  "example": "Beispiel ausprobieren",
+  "working": "Wird in DXF umgewandelt …",
+  "failed": "Die DWG-Datei ließ sich nicht umwandeln. Speichere in deinem CAD-Programm eine neue Kopie oder wähle eine andere Zeichnung.",
+  "ready": "DXF-Datei bereit",
+  "download": "DXF herunterladen"
+}

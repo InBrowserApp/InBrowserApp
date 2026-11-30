@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de DWG para DXF",
+  "description": "Converta desenhos do AutoCAD de DWG para DXF ASCII no navegador e baixe o resultado. Preserve a geometria e as camadas compatíveis sem enviar o desenho."
+}

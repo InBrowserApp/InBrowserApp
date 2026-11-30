@@ -9,6 +9,7 @@ packages:
 # in the relevant package.json. Tool-local runtime deps belong here too —
 # the catalog is the version registry, not just a "shared deps" list.
 catalog:
+  "@likecoin/epubcheck-ts": 0.7.1
   rork-plist: 0.7.0
   warcio: 2.4.12
   geotiff: 3.0.5
@@ -19,6 +20,7 @@ catalog:
   parse-torrent: 11.0.24
   path-browserify: 1.0.1
   webtorrent: 3.0.21
+  "@bjorn3/browser_wasi_shim": 0.4.2
   "@ffmpeg/core": 0.12.10
   "@ffmpeg/ffmpeg": 0.12.15
   "@ipld/car": ^6.2.0
@@ -52,6 +54,7 @@ catalog:
   dxf-viewer: 1.0.51
   djvu-rs: 0.46.0
   mediabunny: 1.66.0
+  mp3tag.js: 3.17.1
   "@mediabunny/flac-encoder": 1.66.0
   onnxruntime-web: 1.31.1
   "@sherpaw/asr": 0.3.0

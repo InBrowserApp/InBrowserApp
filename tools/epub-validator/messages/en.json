@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Choose EPUB file",
+  "changeFile": "Check another EPUB",
+  "dropHint": "or drop it here",
+  "privacy": "Your ebook is checked in this browser without uploading it.",
+  "checking": "Checking EPUB…",
+  "cancel": "Cancel",
+  "failed": "The EPUB check could not finish. Try opening the file again.",
+  "noIssues": "No errors or warnings found",
+  "warningsOnly": "Warnings found",
+  "errorsFound": "Errors found",
+  "fatal": "Fatal errors",
+  "error": "Errors",
+  "warning": "Warnings",
+  "download": "Download JSON report",
+  "showMore": "Show more findings"
+}

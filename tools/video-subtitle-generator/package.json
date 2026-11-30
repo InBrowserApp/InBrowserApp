@@ -8,8 +8,7 @@
     "./page": "./index.astro"
   },
   "dependencies": {
-    "@ffmpeg/core": "catalog:",
-    "@ffmpeg/ffmpeg": "catalog:",
+    "@workspace/local-media": "workspace:*",
     "@workspace/local-speech": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*"

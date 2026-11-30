@@ -1,0 +1,4 @@
+{
+  "name": "Trình kiểm tra EPUB",
+  "description": "Kiểm tra tệp EPUB 2 và EPUB 3 trước khi xuất bản. Xem lỗi và cảnh báo kèm tệp và dòng liên quan, rồi tải báo cáo xuống. Sách chỉ được xử lý trong trình duyệt."
+}

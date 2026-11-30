@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih fail EPUB",
+  "changeFile": "Semak EPUB lain",
+  "dropHint": "atau seret ke sini",
+  "privacy": "E-buku anda disemak dalam pelayar ini tanpa perlu dimuat naik.",
+  "checking": "Sedang menyemak EPUB…",
+  "cancel": "Batal",
+  "failed": "Semakan EPUB tidak dapat diselesaikan. Cuba buka fail itu semula.",
+  "noIssues": "Tiada ralat atau amaran ditemui",
+  "warningsOnly": "Amaran ditemui",
+  "errorsFound": "Ralat ditemui",
+  "fatal": "Ralat kritikal",
+  "error": "Ralat",
+  "warning": "Amaran",
+  "download": "Muat turun laporan JSON",
+  "showMore": "Lihat lebih banyak dapatan"
+}

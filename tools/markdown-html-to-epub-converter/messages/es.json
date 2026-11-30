@@ -1,0 +1,23 @@
+{
+  "format": "Formato de origen",
+  "source": "Manuscrito",
+  "openFile": "Abrir archivo de texto",
+  "fileError": "No se pudo abrir el archivo. Prueba con un archivo Markdown o HTML codificado en UTF-8.",
+  "title": "Título del libro",
+  "author": "Autor",
+  "language": "Idioma del libro",
+  "titleHint": "Déjalo en blanco para usar el título del original",
+  "untitled": "Libro sin título",
+  "convert": "Convertir a EPUB",
+  "converting": "Creando el EPUB…",
+  "cancel": "Cancelar",
+  "empty": "Añade texto legible o una imagen incrustada al manuscrito.",
+  "failed": "No se pudo crear el EPUB. Revisa el contenido original e inténtalo de nuevo.",
+  "ready": "EPUB listo",
+  "chapterCount": "Capítulos",
+  "contents": "Índice",
+  "download": "Descargar EPUB",
+  "missingImages": "No se pudieron incluir algunas imágenes. Se conserva el texto alternativo si está disponible.",
+  "unresolvedLinks": "Algunos enlaces a encabezados no tienen un destino válido. Se conserva el texto de los enlaces.",
+  "privacy": "La conversión se realiza en tu navegador. El manuscrito se queda en tu dispositivo."
+}

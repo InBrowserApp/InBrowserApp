@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择无损音频文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将音频文件拖放到此处",
+  "privacy": "音频始终保留在您的设备上。",
+  "reading": "正在读取音频格式…",
+  "unsupported": "请选择 16 位或 24 位 PCM WAV、FLAC 或 ALAC 文件。不支持包含 AAC 的 M4A 文件。",
+  "readError": "无法打开此文件。请尝试其他音频文件。",
+  "convertError": "无法转换此文件。请尝试其他输出格式。",
+  "source": "源音频",
+  "format": "格式",
+  "sampleRate": "采样率",
+  "bitDepth": "位深度",
+  "channels": "声道",
+  "depthValue": "{bits} 位",
+  "outputFormat": "转换为",
+  "convert": "转换音频",
+  "converting": "正在转换音频…",
+  "ready": "文件已准备就绪。",
+  "download": "下载 {format}"
+}

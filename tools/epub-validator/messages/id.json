@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih berkas EPUB",
+  "changeFile": "Periksa EPUB lain",
+  "dropHint": "atau seret ke sini",
+  "privacy": "Buku diperiksa di browser ini tanpa perlu diunggah.",
+  "checking": "Memeriksa EPUB…",
+  "cancel": "Batalkan",
+  "failed": "Pemeriksaan EPUB tidak selesai. Coba buka kembali berkasnya.",
+  "noIssues": "Tidak ada kesalahan atau peringatan",
+  "warningsOnly": "Ada peringatan",
+  "errorsFound": "Ada kesalahan",
+  "fatal": "Kesalahan fatal",
+  "error": "Kesalahan",
+  "warning": "Peringatan",
+  "download": "Unduh laporan JSON",
+  "showMore": "Lihat temuan lainnya"
+}

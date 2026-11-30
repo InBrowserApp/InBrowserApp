@@ -1,0 +1,23 @@
+{
+  "format": "Kildeformat",
+  "source": "Manus",
+  "openFile": "Åpne tekstfil",
+  "fileError": "Kunne ikke åpne filen. Prøv en Markdown- eller HTML-fil i UTF-8.",
+  "title": "Boktittel",
+  "author": "Forfatter",
+  "language": "Språket i boken",
+  "titleHint": "La feltet stå tomt for å bruke tittelen fra kilden",
+  "untitled": "Bok uten tittel",
+  "convert": "Konverter til EPUB",
+  "converting": "Oppretter EPUB…",
+  "cancel": "Avbryt",
+  "empty": "Legg til lesbar tekst eller et innebygd bilde i manuset.",
+  "failed": "Kunne ikke opprette EPUB-filen. Sjekk kilden og prøv på nytt.",
+  "ready": "EPUB-filen er klar",
+  "chapterCount": "Kapitler",
+  "contents": "Innholdsfortegnelse",
+  "download": "Last ned EPUB",
+  "missingImages": "Enkelte bilder kunne ikke tas med. Den alternative teksten beholdes der den finnes.",
+  "unresolvedLinks": "Enkelte lenker til overskrifter mangler et mål. Lenketeksten beholdes.",
+  "privacy": "Konverteringen skjer i nettleseren. Manuset blir på enheten din."
+}

@@ -1014,6 +1014,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "animated-avif-converter",
+    language: "ar",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "de",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "en",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "es",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "fr",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "he",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "hi",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "id",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "it",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "ja",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "ko",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "ms",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "nl",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "no",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "pl",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "pt",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "ru",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "sv",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "th",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "tr",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "vi",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "animated-avif-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "animated-webp-maker",
     language: "ar",
   },
@@ -11410,6 +11502,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dwg-to-dxf-converter",
+    language: "ar",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "de",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "en",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "es",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "fr",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "he",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "hi",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "id",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "it",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "ja",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "ko",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "ms",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "nl",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "no",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "pl",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "pt",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "ru",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "sv",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "th",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "tr",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "vi",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "dwg-to-dxf-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "dwg-viewer",
     language: "ar",
   },
@@ -12879,6 +13063,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "epub-to-word-converter",
+    language: "zh-TW",
+  },
+  {
+    slug: "epub-validator",
+    language: "ar",
+  },
+  {
+    slug: "epub-validator",
+    language: "de",
+  },
+  {
+    slug: "epub-validator",
+    language: "en",
+  },
+  {
+    slug: "epub-validator",
+    language: "es",
+  },
+  {
+    slug: "epub-validator",
+    language: "fr",
+  },
+  {
+    slug: "epub-validator",
+    language: "he",
+  },
+  {
+    slug: "epub-validator",
+    language: "hi",
+  },
+  {
+    slug: "epub-validator",
+    language: "id",
+  },
+  {
+    slug: "epub-validator",
+    language: "it",
+  },
+  {
+    slug: "epub-validator",
+    language: "ja",
+  },
+  {
+    slug: "epub-validator",
+    language: "ko",
+  },
+  {
+    slug: "epub-validator",
+    language: "ms",
+  },
+  {
+    slug: "epub-validator",
+    language: "nl",
+  },
+  {
+    slug: "epub-validator",
+    language: "no",
+  },
+  {
+    slug: "epub-validator",
+    language: "pl",
+  },
+  {
+    slug: "epub-validator",
+    language: "pt",
+  },
+  {
+    slug: "epub-validator",
+    language: "ru",
+  },
+  {
+    slug: "epub-validator",
+    language: "sv",
+  },
+  {
+    slug: "epub-validator",
+    language: "th",
+  },
+  {
+    slug: "epub-validator",
+    language: "tr",
+  },
+  {
+    slug: "epub-validator",
+    language: "vi",
+  },
+  {
+    slug: "epub-validator",
+    language: "zh-CN",
+  },
+  {
+    slug: "epub-validator",
     language: "zh-TW",
   },
   {
@@ -23094,6 +23370,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "lossless-audio-converter",
+    language: "ar",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "de",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "en",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "es",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "fr",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "he",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "hi",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "id",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "it",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "ja",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "ko",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "ms",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "nl",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "no",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "pl",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "pt",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "ru",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "sv",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "th",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "tr",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "vi",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "lossless-audio-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "mac-address-block-lookup",
     language: "ar",
   },
@@ -23646,6 +24014,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "markdown-html-to-epub-converter",
+    language: "ar",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "de",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "en",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "es",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "fr",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "he",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "hi",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "id",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "it",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "ja",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "ko",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "ms",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "nl",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "no",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "pl",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "pt",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "ru",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "sv",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "th",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "tr",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "vi",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "markdown-html-to-epub-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "markdown-previewer",
     language: "ar",
   },
@@ -23735,6 +24195,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "markdown-previewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "ar",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "de",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "en",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "es",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "fr",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "he",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "hi",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "id",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "it",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "ja",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "ko",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "ms",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "nl",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "no",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "pl",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "pt",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "ru",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "sv",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "th",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "tr",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "vi",
+  },
+  {
+    slug: "markdown-table-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "markdown-table-editor",
     language: "zh-TW",
   },
   {
@@ -26587,6 +27139,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "mouse-tester",
+    language: "zh-TW",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "ar",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "de",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "en",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "es",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "fr",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "he",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "hi",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "id",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "it",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "ja",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "ko",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "ms",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "nl",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "no",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "pl",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "pt",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "ru",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "sv",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "th",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "tr",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "vi",
+  },
+  {
+    slug: "mp3-tag-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "mp3-tag-editor",
     language: "zh-TW",
   },
   {

@@ -1,0 +1,17 @@
+{
+  "chooseFile": "اختر ملف EPUB",
+  "changeFile": "افحص ملف EPUB آخر",
+  "dropHint": "أو أفلت الملف هنا",
+  "privacy": "يُفحص كتابك في هذا المتصفح دون رفعه.",
+  "checking": "جارٍ فحص EPUB…",
+  "cancel": "إلغاء",
+  "failed": "تعذّر إكمال فحص EPUB. جرّب فتح الملف مرة أخرى.",
+  "noIssues": "لم تظهر أخطاء أو تحذيرات",
+  "warningsOnly": "ظهرت تحذيرات",
+  "errorsFound": "ظهرت أخطاء",
+  "fatal": "أخطاء فادحة",
+  "error": "أخطاء",
+  "warning": "تحذيرات",
+  "download": "نزّل تقرير JSON",
+  "showMore": "اعرض المزيد من نتائج الفحص"
+}

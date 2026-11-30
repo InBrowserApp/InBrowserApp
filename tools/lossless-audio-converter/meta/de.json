@@ -1,0 +1,4 @@
+{
+  "name": "Verlustfreier Audiokonverter",
+  "description": "Konvertiere FLAC, WAV und ALAC (M4A) im Browser. Abtastwerte, Abtastrate und Kanäle von Aufnahmen mit 16 oder 24 Bit bleiben erhalten."
+}

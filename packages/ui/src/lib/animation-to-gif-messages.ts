@@ -13,9 +13,9 @@ const catalogs = (import.meta.glob as unknown as CatalogGlob)(
 
 export function animationConversionMessages(
   language: string,
-  target: "apng" | "gif" | "webp" = "gif"
+  target: "apng" | "avif" | "gif" | "webp" = "gif"
 ) {
-  const names = { apng: "APNG", gif: "GIF", webp: "WebP" }
+  const names = { apng: "APNG", avif: "AVIF", gif: "GIF", webp: "WebP" }
   const {
     createAnimation,
     creatingAnimation,

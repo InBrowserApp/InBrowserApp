@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "애니메이션 AVIF 변환기",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "움직이는 WebP 만들기",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG → DXF 변환기",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG 뷰어",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "EPUB을 Word(DOCX)로 변환",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "EPUB 검증 도구",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "무손실 오디오 변환기",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "MAC 주소 블록 조회",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Markdown 및 HTML EPUB 변환기",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Markdown 미리보기",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "마크다운 표 편집기",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "마우스 테스터",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "MP3 태그 편집기",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

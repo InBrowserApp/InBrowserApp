@@ -1,0 +1,4 @@
+{
+  "name": "Validador de EPUB",
+  "description": "Verifique EPUB 2 e EPUB 3 antes de publicar. Localize erros e avisos por arquivo e linha e baixe o relatório. Seu livro fica no navegador."
+}

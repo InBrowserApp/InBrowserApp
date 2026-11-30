@@ -1,0 +1,4 @@
+{
+  "name": "DWG-zu-DXF-Konverter",
+  "description": "Wandle AutoCAD-Zeichnungen im Browser von DWG in ASCII-DXF um und lade die Datei herunter. Unterstützte Geometrie und Layer bleiben erhalten. Deine Zeichnung bleibt auf deinem Gerät."
+}

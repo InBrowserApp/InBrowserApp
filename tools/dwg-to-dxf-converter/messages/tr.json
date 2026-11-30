@@ -1,0 +1,11 @@
+{
+  "chooseFile": "DWG dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya DWG çizimini buraya bırakın",
+  "privacy": "Çiziminiz cihazınızda kalır.",
+  "example": "Örnek dene",
+  "working": "DXF biçimine dönüştürülüyor…",
+  "failed": "DWG dosyası dönüştürülemedi. CAD programınızdan aldığınız yeni bir kopyayı deneyin veya başka bir çizim seçin.",
+  "ready": "DXF dosyası hazır",
+  "download": "DXF indir"
+}

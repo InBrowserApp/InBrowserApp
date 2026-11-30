@@ -1,0 +1,5 @@
+{
+  "outputFormat": "转换为",
+  "invalidAnimation": "请选择至少包含两帧的动态 AVIF、GIF、APNG 或 WebP 文件。",
+  "codecLicenses": "编解码器许可证"
+}

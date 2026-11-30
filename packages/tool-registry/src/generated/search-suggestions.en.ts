@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Animated AVIF Converter",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Animated WebP Maker",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG to DXF Converter",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG Viewer",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "EPUB to Word (DOCX) Converter",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "EPUB Validator",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "Lossless Audio Converter",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "MAC Address Block Lookup",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Markdown & HTML to EPUB Converter",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Markdown Previewer",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Markdown Table Editor",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Mouse Tester",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "MP3 Tag Editor",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

@@ -1,0 +1,4 @@
+{
+  "name": "Éditeur de tableaux Markdown",
+  "description": "Créez et modifiez des tableaux Markdown dans une grille. Importez du Markdown, du CSV ou des cellules d’un tableur, alignez les colonnes et copiez le résultat au format GitHub Flavored Markdown."
+}

@@ -1,0 +1,17 @@
+{
+  "chooseFile": "EPUB dosyası seç",
+  "changeFile": "Başka bir EPUB dosyasını denetle",
+  "dropHint": "veya dosyayı buraya bırakın",
+  "privacy": "E-kitabınız yüklenmeden bu tarayıcıda denetlenir.",
+  "checking": "EPUB denetleniyor…",
+  "cancel": "İptal",
+  "failed": "EPUB denetimi tamamlanamadı. Dosyayı yeniden açmayı deneyin.",
+  "noIssues": "Hata veya uyarı bulunamadı",
+  "warningsOnly": "Uyarılar bulundu",
+  "errorsFound": "Hatalar bulundu",
+  "fatal": "Kritik hatalar",
+  "error": "Hatalar",
+  "warning": "Uyarılar",
+  "download": "JSON raporunu indir",
+  "showMore": "Diğer bulguları göster"
+}

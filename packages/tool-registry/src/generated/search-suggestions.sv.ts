@@ -59,6 +59,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Konvertera animerad AVIF",
+    slug: "animated-avif-converter",
+  },
+  {
+    category: "image",
     name: "Skapa animerad WebP",
     slug: "animated-webp-maker",
   },
@@ -624,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG till DXF-konverterare",
+    slug: "dwg-to-dxf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG-visare",
     slug: "dwg-viewer",
   },
@@ -701,6 +711,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "Konverterare från EPUB till Word (DOCX)",
     slug: "epub-to-word-converter",
+  },
+  {
+    category: "document",
+    name: "EPUB-validerare",
+    slug: "epub-validator",
   },
   {
     category: "text",
@@ -1258,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lorem-ipsum-generator",
   },
   {
+    category: "audio",
+    name: "Förlustfri ljudkonverterare",
+    slug: "lossless-audio-converter",
+  },
+  {
     category: "network",
     name: "Sökning efter MAC-adressblock",
     slug: "mac-address-block-lookup",
@@ -1288,9 +1308,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "document",
+    name: "Konverterare från Markdown och HTML till EPUB",
+    slug: "markdown-html-to-epub-converter",
+  },
+  {
     category: "text",
     name: "Markdown-förhandsgranskare",
     slug: "markdown-previewer",
+  },
+  {
+    category: "text",
+    name: "Markdown-tabellredigerare",
+    slug: "markdown-table-editor",
   },
   {
     category: "developer",
@@ -1446,6 +1476,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Mustestare",
     slug: "mouse-tester",
+  },
+  {
+    category: "audio",
+    name: "MP3-taggredigerare",
+    slug: "mp3-tag-editor",
   },
   {
     category: "document",

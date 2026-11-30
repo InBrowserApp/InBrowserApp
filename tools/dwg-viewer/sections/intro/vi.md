@@ -10,4 +10,4 @@ Kéo để di chuyển, cuộn hoặc chụm hay tách hai ngón tay để thu p
 
 DWG là định dạng bản vẽ CAD được dùng trong AutoCAD và các phần mềm vẽ kỹ thuật khác. Trình xem hiển thị các đối tượng 2D thường gặp trong không gian mô hình (Model Space), chẳng hạn như đoạn thẳng, cung, đường tròn, đường đa tuyến, khối và văn bản được hỗ trợ. Trình xem dùng phông chữ thay thế nên nhãn có thể trông khác bản gốc. Hãy dùng phần mềm CAD khi cần xem bố cục trong không gian giấy (Paper Space), tham chiếu ngoài, phông chữ gốc hoặc khối rắn 3D.
 
-Nếu phần mềm CAD của bạn xuất được bản sao DXF ASCII, hãy mở tệp bằng [Trình xem DXF](../dxf-viewer/) hoặc chọn các lớp cần xuất sang ảnh vector bằng [Trình chuyển đổi DXF sang SVG](../dxf-to-svg-converter/).
+Dùng [Trình chuyển đổi DWG sang DXF](../dwg-to-dxf-converter/) để tạo bản sao DXF ASCII. Mở tệp bằng [Trình xem DXF](../dxf-viewer/) hoặc chọn các lớp cần xuất sang ảnh vector bằng [Trình chuyển đổi DXF sang SVG](../dxf-to-svg-converter/).
