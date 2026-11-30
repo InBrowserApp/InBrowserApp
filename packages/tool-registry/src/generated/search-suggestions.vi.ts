@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Máy tính chi phí in 3D",
+    slug: "3d-printing-cost-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "Trình chuyển đổi 3MF sang STL",
     slug: "3mf-to-stl-converter",
   },

@@ -94,6 +94,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "3d-printing-cost-calculator",
+    language: "ar",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "de",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "en",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "es",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "fr",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "he",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "hi",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "id",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "it",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "ja",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "ko",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "ms",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "nl",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "no",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "pl",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "pt",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "ru",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "sv",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "th",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "tr",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "vi",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "3d-printing-cost-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "3mf-to-stl-converter",
     language: "ar",
   },

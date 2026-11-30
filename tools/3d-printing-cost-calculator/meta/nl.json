@@ -1,0 +1,4 @@
+{
+  "name": "Kosten van 3D-printen berekenen",
+  "description": "Schat de kosten van een 3D-print op basis van filamentverbruik, spoelprijs, printtijd en stroom. Bekijk de totale kosten van de printopdracht en het gemiddelde per onderdeel."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "3D-Druckkostenrechner",
+  "description": "Schätze die Kosten für den 3D-Druck anhand von Filamentverbrauch, Spulenpreis, Druckzeit und Strom. Sieh dir die Gesamtkosten des Druckauftrags und die durchschnittlichen Kosten pro Teil an."
+}

@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D 列印成本計算器",
+    slug: "3d-printing-cost-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "3MF 轉 STL 轉換器",
     slug: "3mf-to-stl-converter",
   },

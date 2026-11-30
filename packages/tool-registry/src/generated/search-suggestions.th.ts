@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "เครื่องคำนวณต้นทุนการพิมพ์ 3 มิติ",
+    slug: "3d-printing-cost-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมแปลง 3MF เป็น STL",
     slug: "3mf-to-stl-converter",
   },

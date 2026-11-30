@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Kostnadskalkulator for 3D-utskrift",
+    slug: "3d-printing-cost-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "3MF til STL-konverterer",
     slug: "3mf-to-stl-converter",
   },

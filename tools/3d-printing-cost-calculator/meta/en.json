@@ -1,0 +1,4 @@
+{
+  "name": "3D Printing Cost Calculator",
+  "description": "Estimate 3D printing costs from filament used, spool price, print time, and electricity. See the total for the print job and the average cost per part."
+}

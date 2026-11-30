@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kosztów druku 3D",
+  "description": "Oszacuj koszt druku 3D na podstawie zużycia filamentu, ceny szpuli, czasu druku i kosztu energii. Sprawdź koszt całego wydruku i średni koszt jednej części."
+}

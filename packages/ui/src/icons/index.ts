@@ -22,6 +22,7 @@ export {
   Braces,
   Building2,
   CalendarDays,
+  Calculator,
   Camera,
   Car,
   CameraOff,

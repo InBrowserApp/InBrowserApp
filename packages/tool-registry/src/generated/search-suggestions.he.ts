@@ -9,6 +9,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "מחשבון עלות הדפסת תלת־ממד",
+    slug: "3d-printing-cost-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "ממיר 3MF ל־STL",
     slug: "3mf-to-stl-converter",
   },

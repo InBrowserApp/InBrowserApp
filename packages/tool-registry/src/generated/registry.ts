@@ -136,6 +136,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "3d-printing-cost-calculator",
+    category: "3d-cad",
+    icon: "calculator",
+    tags: [
+      "3d printing",
+      "filament",
+      "fdm",
+      "spool",
+      "electricity",
+      "print cost",
+      "calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة الطباعة ثلاثية الأبعاد",
+        description:
+          "قدّر تكلفة الطباعة ثلاثية الأبعاد بناءً على كمية خيط الطباعة المستهلكة وسعر البكرة ومدة الطباعة والكهرباء. اعرف تكلفة المهمة كاملة ومتوسط تكلفة القطعة الواحدة.",
+      },
+      de: {
+        name: "3D-Druckkostenrechner",
+        description:
+          "Schätze die Kosten für den 3D-Druck anhand von Filamentverbrauch, Spulenpreis, Druckzeit und Strom. Sieh dir die Gesamtkosten des Druckauftrags und die durchschnittlichen Kosten pro Teil an.",
+      },
+      en: {
+        name: "3D Printing Cost Calculator",
+        description:
+          "Estimate 3D printing costs from filament used, spool price, print time, and electricity. See the total for the print job and the average cost per part.",
+      },
+      es: {
+        name: "Calculadora de costes de impresión 3D",
+        description:
+          "Estima el coste de impresión 3D a partir del filamento utilizado, el precio de la bobina, el tiempo de impresión y la electricidad. Consulta el coste total y el coste medio por pieza.",
+      },
+      fr: {
+        name: "Calculateur de coût d’impression 3D",
+        description:
+          "Estimez le coût d’une impression 3D selon le filament consommé, le prix de la bobine, la durée d’impression et l’électricité. Consultez le total et le coût moyen par pièce.",
+      },
+      he: {
+        name: "מחשבון עלות הדפסת תלת־ממד",
+        description:
+          "העריכו את עלות הדפסת תלת־ממד לפי כמות הפילמנט, מחיר הסליל, זמן ההדפסה והחשמל. ראו את העלות הכוללת של ההדפסה ואת העלות הממוצעת לחלק.",
+      },
+      hi: {
+        name: "3D प्रिंटिंग लागत कैलकुलेटर",
+        description:
+          "इस्तेमाल हुए फ़िलामेंट, स्पूल की कीमत, प्रिंट का समय और बिजली से 3D प्रिंटिंग की लागत का अनुमान लगाएँ। पूरे प्रिंट और हर पुर्ज़े की औसत लागत देखें।",
+      },
+      id: {
+        name: "Kalkulator Biaya Cetak 3D",
+        description:
+          "Perkirakan biaya cetak 3D dari pemakaian filamen, harga gulungan, waktu cetak, dan listrik. Lihat total biaya pekerjaan serta biaya rata-rata per komponen.",
+      },
+      it: {
+        name: "Calcolatore dei costi di stampa 3D",
+        description:
+          "Stima i costi di stampa 3D in base al filamento usato, al prezzo della bobina, al tempo di stampa e all’elettricità. Vedi il totale del lavoro e il costo medio per pezzo.",
+      },
+      ja: {
+        name: "3D プリント費用計算ツール",
+        description:
+          "フィラメントの使用量と価格、印刷時間、電気代から 3D プリントの費用を見積もります。造形全体の合計費用と、1 個あたりの平均費用を確認できます。",
+      },
+      ko: {
+        name: "3D 프린팅 비용 계산기",
+        description:
+          "필라멘트 사용량, 스풀 가격, 출력 시간과 전력 사용량으로 3D 프린팅 비용을 추정하세요. 출력 작업의 총비용과 개당 평균 비용을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Cetakan 3D",
+        description:
+          "Anggarkan kos cetakan 3D berdasarkan filamen yang digunakan, harga gelendong, masa cetakan dan elektrik. Semak jumlah kos cetakan dan kos purata setiap komponen.",
+      },
+      nl: {
+        name: "Kosten van 3D-printen berekenen",
+        description:
+          "Schat de kosten van een 3D-print op basis van filamentverbruik, spoelprijs, printtijd en stroom. Bekijk de totale kosten van de printopdracht en het gemiddelde per onderdeel.",
+      },
+      no: {
+        name: "Kostnadskalkulator for 3D-utskrift",
+        description:
+          "Beregn hva en 3D-utskrift koster ut fra filamentforbruk, pris per spole, utskriftstid og strøm. Se totalkostnaden for utskriften og gjennomsnittskostnaden per del.",
+      },
+      pl: {
+        name: "Kalkulator kosztów druku 3D",
+        description:
+          "Oszacuj koszt druku 3D na podstawie zużycia filamentu, ceny szpuli, czasu druku i kosztu energii. Sprawdź koszt całego wydruku i średni koszt jednej części.",
+      },
+      pt: {
+        name: "Calculadora de custo de impressão 3D",
+        description:
+          "Estime o custo de impressão 3D com base no filamento usado, no preço da bobina, no tempo de impressão e na eletricidade. Veja o custo total e o custo médio por peça.",
+      },
+      ru: {
+        name: "Калькулятор стоимости 3D-печати",
+        description:
+          "Рассчитайте стоимость 3D-печати по расходу филамента, цене катушки, времени печати и расходам на электричество. Узнайте стоимость всей печати и среднюю стоимость одной детали.",
+      },
+      sv: {
+        name: "Kostnadskalkylator för 3D-utskrift",
+        description:
+          "Uppskatta kostnaden för en 3D-utskrift utifrån filamentförbrukning, spolpris, utskriftstid och el. Se totalkostnaden för utskriften och den genomsnittliga kostnaden per del.",
+      },
+      th: {
+        name: "เครื่องคำนวณต้นทุนการพิมพ์ 3 มิติ",
+        description:
+          "ประมาณต้นทุนการพิมพ์ 3 มิติจากปริมาณเส้นพิมพ์ ราคาต่อม้วน เวลาพิมพ์ และค่าไฟ ดูต้นทุนรวมของงานและต้นทุนเฉลี่ยต่อชิ้น",
+      },
+      tr: {
+        name: "3B Baskı Maliyeti Hesaplayıcı",
+        description:
+          "Filament tüketimi, makara fiyatı, baskı süresi ve elektrik gideriyle 3B baskı maliyetini hesaplayın. Baskının toplam maliyetini ve parça başına ortalama maliyeti görün.",
+      },
+      vi: {
+        name: "Máy tính chi phí in 3D",
+        description:
+          "Ước tính chi phí in 3D theo lượng sợi in, giá cuộn, thời gian in và điện năng tiêu thụ. Xem tổng chi phí của lượt in và chi phí trung bình mỗi chi tiết.",
+      },
+      "zh-CN": {
+        name: "3D 打印成本计算器",
+        description:
+          "根据耗材用量、整卷价格、打印时长和用电情况估算 3D 打印成本，查看本次打印的总成本和平均单件成本。",
+      },
+      "zh-TW": {
+        name: "3D 列印成本計算器",
+        description:
+          "根據線材用量、整卷價格、列印時間和用電情況估算 3D 列印成本，查看本次列印的總成本及平均每件成本。",
+      },
+    },
+  },
+  {
     slug: "3mf-to-stl-converter",
     category: "3d-cad",
     icon: "arrow-left-right",
@@ -64505,6 +64636,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "2FA 驗證器（TOTP/HOTP）",
         description:
           "使用設定金鑰、QR 碼或 Google Authenticator 匯出資料，在瀏覽器中產生兩步驟驗證的一次性驗證碼。",
+      },
+    },
+  },
+  "3d-printing-cost-calculator": {
+    slug: "3d-printing-cost-calculator",
+    category: "3d-cad",
+    icon: "calculator",
+    tags: [
+      "3d printing",
+      "filament",
+      "fdm",
+      "spool",
+      "electricity",
+      "print cost",
+      "calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة الطباعة ثلاثية الأبعاد",
+        description:
+          "قدّر تكلفة الطباعة ثلاثية الأبعاد بناءً على كمية خيط الطباعة المستهلكة وسعر البكرة ومدة الطباعة والكهرباء. اعرف تكلفة المهمة كاملة ومتوسط تكلفة القطعة الواحدة.",
+      },
+      de: {
+        name: "3D-Druckkostenrechner",
+        description:
+          "Schätze die Kosten für den 3D-Druck anhand von Filamentverbrauch, Spulenpreis, Druckzeit und Strom. Sieh dir die Gesamtkosten des Druckauftrags und die durchschnittlichen Kosten pro Teil an.",
+      },
+      en: {
+        name: "3D Printing Cost Calculator",
+        description:
+          "Estimate 3D printing costs from filament used, spool price, print time, and electricity. See the total for the print job and the average cost per part.",
+      },
+      es: {
+        name: "Calculadora de costes de impresión 3D",
+        description:
+          "Estima el coste de impresión 3D a partir del filamento utilizado, el precio de la bobina, el tiempo de impresión y la electricidad. Consulta el coste total y el coste medio por pieza.",
+      },
+      fr: {
+        name: "Calculateur de coût d’impression 3D",
+        description:
+          "Estimez le coût d’une impression 3D selon le filament consommé, le prix de la bobine, la durée d’impression et l’électricité. Consultez le total et le coût moyen par pièce.",
+      },
+      he: {
+        name: "מחשבון עלות הדפסת תלת־ממד",
+        description:
+          "העריכו את עלות הדפסת תלת־ממד לפי כמות הפילמנט, מחיר הסליל, זמן ההדפסה והחשמל. ראו את העלות הכוללת של ההדפסה ואת העלות הממוצעת לחלק.",
+      },
+      hi: {
+        name: "3D प्रिंटिंग लागत कैलकुलेटर",
+        description:
+          "इस्तेमाल हुए फ़िलामेंट, स्पूल की कीमत, प्रिंट का समय और बिजली से 3D प्रिंटिंग की लागत का अनुमान लगाएँ। पूरे प्रिंट और हर पुर्ज़े की औसत लागत देखें।",
+      },
+      id: {
+        name: "Kalkulator Biaya Cetak 3D",
+        description:
+          "Perkirakan biaya cetak 3D dari pemakaian filamen, harga gulungan, waktu cetak, dan listrik. Lihat total biaya pekerjaan serta biaya rata-rata per komponen.",
+      },
+      it: {
+        name: "Calcolatore dei costi di stampa 3D",
+        description:
+          "Stima i costi di stampa 3D in base al filamento usato, al prezzo della bobina, al tempo di stampa e all’elettricità. Vedi il totale del lavoro e il costo medio per pezzo.",
+      },
+      ja: {
+        name: "3D プリント費用計算ツール",
+        description:
+          "フィラメントの使用量と価格、印刷時間、電気代から 3D プリントの費用を見積もります。造形全体の合計費用と、1 個あたりの平均費用を確認できます。",
+      },
+      ko: {
+        name: "3D 프린팅 비용 계산기",
+        description:
+          "필라멘트 사용량, 스풀 가격, 출력 시간과 전력 사용량으로 3D 프린팅 비용을 추정하세요. 출력 작업의 총비용과 개당 평균 비용을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Cetakan 3D",
+        description:
+          "Anggarkan kos cetakan 3D berdasarkan filamen yang digunakan, harga gelendong, masa cetakan dan elektrik. Semak jumlah kos cetakan dan kos purata setiap komponen.",
+      },
+      nl: {
+        name: "Kosten van 3D-printen berekenen",
+        description:
+          "Schat de kosten van een 3D-print op basis van filamentverbruik, spoelprijs, printtijd en stroom. Bekijk de totale kosten van de printopdracht en het gemiddelde per onderdeel.",
+      },
+      no: {
+        name: "Kostnadskalkulator for 3D-utskrift",
+        description:
+          "Beregn hva en 3D-utskrift koster ut fra filamentforbruk, pris per spole, utskriftstid og strøm. Se totalkostnaden for utskriften og gjennomsnittskostnaden per del.",
+      },
+      pl: {
+        name: "Kalkulator kosztów druku 3D",
+        description:
+          "Oszacuj koszt druku 3D na podstawie zużycia filamentu, ceny szpuli, czasu druku i kosztu energii. Sprawdź koszt całego wydruku i średni koszt jednej części.",
+      },
+      pt: {
+        name: "Calculadora de custo de impressão 3D",
+        description:
+          "Estime o custo de impressão 3D com base no filamento usado, no preço da bobina, no tempo de impressão e na eletricidade. Veja o custo total e o custo médio por peça.",
+      },
+      ru: {
+        name: "Калькулятор стоимости 3D-печати",
+        description:
+          "Рассчитайте стоимость 3D-печати по расходу филамента, цене катушки, времени печати и расходам на электричество. Узнайте стоимость всей печати и среднюю стоимость одной детали.",
+      },
+      sv: {
+        name: "Kostnadskalkylator för 3D-utskrift",
+        description:
+          "Uppskatta kostnaden för en 3D-utskrift utifrån filamentförbrukning, spolpris, utskriftstid och el. Se totalkostnaden för utskriften och den genomsnittliga kostnaden per del.",
+      },
+      th: {
+        name: "เครื่องคำนวณต้นทุนการพิมพ์ 3 มิติ",
+        description:
+          "ประมาณต้นทุนการพิมพ์ 3 มิติจากปริมาณเส้นพิมพ์ ราคาต่อม้วน เวลาพิมพ์ และค่าไฟ ดูต้นทุนรวมของงานและต้นทุนเฉลี่ยต่อชิ้น",
+      },
+      tr: {
+        name: "3B Baskı Maliyeti Hesaplayıcı",
+        description:
+          "Filament tüketimi, makara fiyatı, baskı süresi ve elektrik gideriyle 3B baskı maliyetini hesaplayın. Baskının toplam maliyetini ve parça başına ortalama maliyeti görün.",
+      },
+      vi: {
+        name: "Máy tính chi phí in 3D",
+        description:
+          "Ước tính chi phí in 3D theo lượng sợi in, giá cuộn, thời gian in và điện năng tiêu thụ. Xem tổng chi phí của lượt in và chi phí trung bình mỗi chi tiết.",
+      },
+      "zh-CN": {
+        name: "3D 打印成本计算器",
+        description:
+          "根据耗材用量、整卷价格、打印时长和用电情况估算 3D 打印成本，查看本次打印的总成本和平均单件成本。",
+      },
+      "zh-TW": {
+        name: "3D 列印成本計算器",
+        description:
+          "根據線材用量、整卷價格、列印時間和用電情況估算 3D 列印成本，查看本次列印的總成本及平均每件成本。",
       },
     },
   },

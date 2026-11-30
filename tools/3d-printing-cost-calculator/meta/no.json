@@ -1,0 +1,4 @@
+{
+  "name": "Kostnadskalkulator for 3D-utskrift",
+  "description": "Beregn hva en 3D-utskrift koster ut fra filamentforbruk, pris per spole, utskriftstid og strøm. Se totalkostnaden for utskriften og gjennomsnittskostnaden per del."
+}

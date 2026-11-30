@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dei costi di stampa 3D",
+  "description": "Stima i costi di stampa 3D in base al filamento usato, al prezzo della bobina, al tempo di stampa e all’elettricità. Vedi il totale del lavoro e il costo medio per pezzo."
+}

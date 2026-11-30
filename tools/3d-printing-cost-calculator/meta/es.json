@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de costes de impresión 3D",
+  "description": "Estima el coste de impresión 3D a partir del filamento utilizado, el precio de la bobina, el tiempo de impresión y la electricidad. Consulta el coste total y el coste medio por pieza."
+}
