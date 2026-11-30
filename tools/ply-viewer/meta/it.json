@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore PLY",
+  "description": "Apri file PLY ASCII e binari nel browser. Visualizza nuvole di punti colorate e mesh poligonali, regola la dimensione dei punti e controlla le dimensioni del modello."
+}

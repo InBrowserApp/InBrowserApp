@@ -363,6 +363,7 @@
     "@tool/pdf-watermark": "workspace:*",
     "@tool/pgp-key-generator": "workspace:*",
     "@tool/placeholder-image-generator": "workspace:*",
+    "@tool/ply-viewer": "workspace:*",
     "@tool/png-optimizer": "workspace:*",
     "@tool/port-number-lookup": "workspace:*",
     "@tool/ppt-to-pdf-converter": "workspace:*",

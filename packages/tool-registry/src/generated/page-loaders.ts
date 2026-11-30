@@ -439,6 +439,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pgp-key-generator": () => import("@tool/pgp-key-generator/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
+  "ply-viewer": () => import("@tool/ply-viewer/page"),
   "png-optimizer": () => import("@tool/png-optimizer/page"),
   "port-number-lookup": () => import("@tool/port-number-lookup/page"),
   "ppt-to-pdf-converter": () => import("@tool/ppt-to-pdf-converter/page"),

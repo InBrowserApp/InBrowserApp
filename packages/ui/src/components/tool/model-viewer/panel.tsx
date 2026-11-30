@@ -19,9 +19,10 @@ import { Alert, AlertDescription } from "../../ui/alert"
 import { Button } from "../../ui/button"
 import { modelLengthFormat } from "../../../lib/model-length-format"
 import { useModelMeasurement } from "../../../lib/use-model-measurement"
+import { ModelInfo } from "./model-info"
+import { PlyPointSize } from "./ply-panel"
 import { createModelViewport } from "./viewport"
 import type { KeyboardEvent } from "react"
-import type { LengthUnit } from "../../../lib/model-length-format"
 import type { OpenModel } from "./load-model"
 import type { ModelViewerMessages } from "./messages"
 
@@ -51,6 +52,7 @@ export default function ModelPanel({
   const viewport = viewportState === "error" ? undefined : viewportState
   const measurement = useModelMeasurement(viewport)
   const [wireframe, setWireframe] = useState(false)
+  const pointSize = model.ply?.pointSize
   const [clip, setClip] = useState(0)
   const [playing, setPlaying] = useState(false)
   const [unit, setUnit] = useState(model.unit)
@@ -132,18 +134,29 @@ export default function ModelPanel({
           >
             <ZoomOut aria-hidden="true" />
           </DocumentIconButton>
-          <Button
-            size="sm"
-            variant={wireframe ? "secondary" : "ghost"}
-            aria-pressed={wireframe}
-            onClick={() => {
-              viewport?.setWireframe(!wireframe)
-              setWireframe(!wireframe)
-            }}
-          >
-            <LayoutGrid data-icon="inline-start" aria-hidden="true" />
-            {m.wireframe}
-          </Button>
+          {pointSize === undefined ? (
+            <Button
+              size="sm"
+              variant={wireframe ? "secondary" : "ghost"}
+              aria-pressed={wireframe}
+              onClick={() => {
+                viewport?.setWireframe(!wireframe)
+                setWireframe(!wireframe)
+              }}
+            >
+              <LayoutGrid data-icon="inline-start" aria-hidden="true" />
+              {m.wireframe}
+            </Button>
+          ) : (
+            m.ply && (
+              <PlyPointSize
+                label={m.ply.pointSize}
+                initial={pointSize}
+                numberFormat={numberFormat}
+                onChange={viewport?.setPointSize}
+              />
+            )
+          )}
           {viewport?.canMeasure && (
             <Button
               size="sm"
@@ -268,36 +281,14 @@ export default function ModelPanel({
       <p id={helpId} className="sr-only">
         {m.keyboardControls}
       </p>
-      <div className="flex shrink-0 flex-wrap items-center justify-between gap-x-5 gap-y-1 border-t px-3 py-2 text-xs text-muted-foreground">
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-          <p>
-            {m.overall}{" "}
-            <bdi className="font-mono text-foreground" dir="ltr">
-              {(["x", "y", "z"] as const).map((axis) => (
-                <span key={axis} className="inline-block whitespace-pre">
-                  {`${axis.toUpperCase()} ${formatLength(model.size[axis])}${axis === "z" ? "" : " · "}`}
-                </span>
-              ))}
-            </bdi>
-          </p>
-          {model.unit ? (
-            <select
-              aria-label={m.unit}
-              value={unit}
-              className="h-8 max-w-full rounded-md border border-input bg-background px-2 text-sm text-foreground"
-              onChange={(event) => setUnit(event.target.value as LengthUnit)}
-            >
-              <option value="millimeter">{m.millimeters}</option>
-              <option value="meter">{m.meters}</option>
-              <option value="inch">{m.inches}</option>
-            </select>
-          ) : (
-            <span>{m.fileUnits}</span>
-          )}
-        </div>
-        <p className="hidden pointer-coarse:block">{m.touchControls}</p>
-        <p className="pointer-coarse:hidden">{m.controls}</p>
-      </div>
+      <ModelInfo
+        model={model}
+        messages={m}
+        unit={unit}
+        onUnitChange={setUnit}
+        formatLength={formatLength}
+        numberFormat={numberFormat}
+      />
       {exportFailed && (
         <Alert variant="destructive" className="m-2 w-auto">
           <AlertDescription>{m.exportError}</AlertDescription>

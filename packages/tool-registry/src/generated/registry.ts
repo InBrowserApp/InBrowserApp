@@ -45459,6 +45459,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
   },
   {
+    slug: "ply-viewer",
+    category: "3d-cad",
+    icon: "box",
+    tags: [
+      "ply",
+      "point cloud",
+      "3d scan",
+      "polygon mesh",
+      "stanford ply",
+      "ascii ply",
+      "binary ply",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض PLY",
+        description:
+          "افتح ملفات PLY النصية (ASCII) والثنائية في متصفحك. اعرض سُحب النقاط الملوّنة والشبكات متعددة الأضلاع، واضبط حجم النقاط وتحقّق من أبعاد النموذج.",
+      },
+      de: {
+        name: "PLY-Betrachter",
+        description:
+          "Öffne ASCII- und binäre PLY-Dateien im Browser. Betrachte farbige Punktwolken und Polygonnetze, passe die Punktgröße an und prüfe die Modellmaße.",
+      },
+      en: {
+        name: "PLY Viewer",
+        description:
+          "Open ASCII and binary PLY files in your browser. View colored point clouds and polygon meshes, adjust point size, and check model dimensions.",
+      },
+      es: {
+        name: "Visor de PLY",
+        description:
+          "Abre archivos PLY ASCII y binarios en tu navegador. Visualiza nubes de puntos de colores y mallas poligonales, ajusta el tamaño de punto y comprueba las dimensiones del modelo.",
+      },
+      fr: {
+        name: "Visionneuse PLY",
+        description:
+          "Ouvrez des fichiers PLY ASCII et binaires dans votre navigateur. Affichez des nuages de points colorés et des maillages polygonaux, ajustez la taille des points et vérifiez les dimensions.",
+      },
+      he: {
+        name: "מציג PLY",
+        description:
+          "פתחו בדפדפן קובצי PLY טקסטואליים (ASCII) ובינאריים. הציגו ענני נקודות צבעוניים ורשתות מצולעים, התאימו את גודל הנקודות ובדקו את מידות המודל.",
+      },
+      hi: {
+        name: "PLY व्यूअर",
+        description:
+          "अपने ब्राउज़र में ASCII और बाइनरी PLY फ़ाइलें खोलें। रंगीन पॉइंट क्लाउड और पॉलीगॉन मेश देखें, पॉइंट का आकार बदलें और मॉडल के आयाम जाँचें।",
+      },
+      id: {
+        name: "Penampil PLY",
+        description:
+          "Buka file PLY ASCII dan biner di browser. Lihat awan titik berwarna dan mesh poligon, atur ukuran titik, serta periksa dimensi model.",
+      },
+      it: {
+        name: "Visualizzatore PLY",
+        description:
+          "Apri file PLY ASCII e binari nel browser. Visualizza nuvole di punti colorate e mesh poligonali, regola la dimensione dei punti e controlla le dimensioni del modello.",
+      },
+      ja: {
+        name: "PLY ビューアー",
+        description:
+          "ASCII とバイナリ形式の PLY ファイルをブラウザーで開きます。カラー点群やポリゴンメッシュを表示し、点のサイズを調整してモデルの寸法を確認できます。",
+      },
+      ko: {
+        name: "PLY 뷰어",
+        description:
+          "브라우저에서 ASCII 및 바이너리 PLY 파일을 여세요. 색상이 있는 점 구름과 다각형 메시를 보고, 점 크기를 조절하고 모델 치수를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar PLY",
+        description:
+          "Buka fail PLY ASCII dan binari dalam pelayar. Lihat awan titik berwarna dan jejaring poligon, laraskan saiz titik dan semak dimensi model.",
+      },
+      nl: {
+        name: "PLY-viewer",
+        description:
+          "Open ASCII- en binaire PLY-bestanden in je browser. Bekijk gekleurde puntenwolken en polygoonnetten, pas de puntgrootte aan en controleer de modelafmetingen.",
+      },
+      no: {
+        name: "PLY-viser",
+        description:
+          "Åpne PLY-filer i ASCII- eller binærformat i nettleseren. Se punktskyer med farger og polygonnett, juster punktstørrelsen og sjekk modellens mål.",
+      },
+      pl: {
+        name: "Przeglądarka plików PLY",
+        description:
+          "Otwieraj w przeglądarce pliki PLY w formacie ASCII lub binarnym. Oglądaj kolorowe chmury punktów i siatki wielokątów, zmieniaj rozmiar punktów i sprawdzaj wymiary.",
+      },
+      pt: {
+        name: "Visualizador de PLY",
+        description:
+          "Abra arquivos PLY ASCII e binários no navegador. Veja nuvens de pontos coloridas e malhas poligonais, ajuste o tamanho do ponto e confira as dimensões do modelo.",
+      },
+      ru: {
+        name: "Просмотр PLY",
+        description:
+          "Открывайте файлы PLY в формате ASCII или двоичном формате прямо в браузере. Просматривайте цветные облака точек и полигональные сетки, меняйте размер точек и проверяйте габариты.",
+      },
+      sv: {
+        name: "PLY-visare",
+        description:
+          "Öppna PLY-filer i ASCII- eller binärformat i webbläsaren. Granska punktmoln med färger och polygonnät, justera punktstorleken och kontrollera modellens mått.",
+      },
+      th: {
+        name: "โปรแกรมดู PLY",
+        description:
+          "เปิดไฟล์ PLY แบบ ASCII และไบนารีในเบราว์เซอร์ ดูกลุ่มจุดสีและเมชหลายเหลี่ยม ปรับขนาดจุด และตรวจสอบขนาดโมเดล",
+      },
+      tr: {
+        name: "PLY Görüntüleyici",
+        description:
+          "ASCII ve ikili PLY dosyalarını tarayıcınızda açın. Renkli nokta bulutlarını ve çokgen ağları görüntüleyin, nokta boyutunu ayarlayın ve model boyutlarını inceleyin.",
+      },
+      vi: {
+        name: "Trình xem PLY",
+        description:
+          "Mở tệp PLY dạng ASCII và nhị phân ngay trong trình duyệt. Xem đám mây điểm có màu và lưới đa giác, điều chỉnh kích thước điểm và kiểm tra kích thước mô hình.",
+      },
+      "zh-CN": {
+        name: "PLY 查看器",
+        description:
+          "在浏览器中打开 ASCII 和二进制 PLY 文件。查看彩色点云和多边形网格，调整点大小并检查模型尺寸。",
+      },
+      "zh-TW": {
+        name: "PLY 檢視器",
+        description:
+          "在瀏覽器中開啟 ASCII 與二進位 PLY 檔案。檢視彩色點雲和多邊形網格，調整點大小並查看模型尺寸。",
+      },
+    },
+  },
+  {
     slug: "png-optimizer",
     category: "image",
     icon: "image",
@@ -110617,6 +110749,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "佔位圖產生器",
         description:
           "產生自訂尺寸、顏色、漸層和文字的佔位圖。支援 PNG、JPG、SVG、WebP 格式及 Retina 高清輸出。",
+      },
+    },
+  },
+  "ply-viewer": {
+    slug: "ply-viewer",
+    category: "3d-cad",
+    icon: "box",
+    tags: [
+      "ply",
+      "point cloud",
+      "3d scan",
+      "polygon mesh",
+      "stanford ply",
+      "ascii ply",
+      "binary ply",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض PLY",
+        description:
+          "افتح ملفات PLY النصية (ASCII) والثنائية في متصفحك. اعرض سُحب النقاط الملوّنة والشبكات متعددة الأضلاع، واضبط حجم النقاط وتحقّق من أبعاد النموذج.",
+      },
+      de: {
+        name: "PLY-Betrachter",
+        description:
+          "Öffne ASCII- und binäre PLY-Dateien im Browser. Betrachte farbige Punktwolken und Polygonnetze, passe die Punktgröße an und prüfe die Modellmaße.",
+      },
+      en: {
+        name: "PLY Viewer",
+        description:
+          "Open ASCII and binary PLY files in your browser. View colored point clouds and polygon meshes, adjust point size, and check model dimensions.",
+      },
+      es: {
+        name: "Visor de PLY",
+        description:
+          "Abre archivos PLY ASCII y binarios en tu navegador. Visualiza nubes de puntos de colores y mallas poligonales, ajusta el tamaño de punto y comprueba las dimensiones del modelo.",
+      },
+      fr: {
+        name: "Visionneuse PLY",
+        description:
+          "Ouvrez des fichiers PLY ASCII et binaires dans votre navigateur. Affichez des nuages de points colorés et des maillages polygonaux, ajustez la taille des points et vérifiez les dimensions.",
+      },
+      he: {
+        name: "מציג PLY",
+        description:
+          "פתחו בדפדפן קובצי PLY טקסטואליים (ASCII) ובינאריים. הציגו ענני נקודות צבעוניים ורשתות מצולעים, התאימו את גודל הנקודות ובדקו את מידות המודל.",
+      },
+      hi: {
+        name: "PLY व्यूअर",
+        description:
+          "अपने ब्राउज़र में ASCII और बाइनरी PLY फ़ाइलें खोलें। रंगीन पॉइंट क्लाउड और पॉलीगॉन मेश देखें, पॉइंट का आकार बदलें और मॉडल के आयाम जाँचें।",
+      },
+      id: {
+        name: "Penampil PLY",
+        description:
+          "Buka file PLY ASCII dan biner di browser. Lihat awan titik berwarna dan mesh poligon, atur ukuran titik, serta periksa dimensi model.",
+      },
+      it: {
+        name: "Visualizzatore PLY",
+        description:
+          "Apri file PLY ASCII e binari nel browser. Visualizza nuvole di punti colorate e mesh poligonali, regola la dimensione dei punti e controlla le dimensioni del modello.",
+      },
+      ja: {
+        name: "PLY ビューアー",
+        description:
+          "ASCII とバイナリ形式の PLY ファイルをブラウザーで開きます。カラー点群やポリゴンメッシュを表示し、点のサイズを調整してモデルの寸法を確認できます。",
+      },
+      ko: {
+        name: "PLY 뷰어",
+        description:
+          "브라우저에서 ASCII 및 바이너리 PLY 파일을 여세요. 색상이 있는 점 구름과 다각형 메시를 보고, 점 크기를 조절하고 모델 치수를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar PLY",
+        description:
+          "Buka fail PLY ASCII dan binari dalam pelayar. Lihat awan titik berwarna dan jejaring poligon, laraskan saiz titik dan semak dimensi model.",
+      },
+      nl: {
+        name: "PLY-viewer",
+        description:
+          "Open ASCII- en binaire PLY-bestanden in je browser. Bekijk gekleurde puntenwolken en polygoonnetten, pas de puntgrootte aan en controleer de modelafmetingen.",
+      },
+      no: {
+        name: "PLY-viser",
+        description:
+          "Åpne PLY-filer i ASCII- eller binærformat i nettleseren. Se punktskyer med farger og polygonnett, juster punktstørrelsen og sjekk modellens mål.",
+      },
+      pl: {
+        name: "Przeglądarka plików PLY",
+        description:
+          "Otwieraj w przeglądarce pliki PLY w formacie ASCII lub binarnym. Oglądaj kolorowe chmury punktów i siatki wielokątów, zmieniaj rozmiar punktów i sprawdzaj wymiary.",
+      },
+      pt: {
+        name: "Visualizador de PLY",
+        description:
+          "Abra arquivos PLY ASCII e binários no navegador. Veja nuvens de pontos coloridas e malhas poligonais, ajuste o tamanho do ponto e confira as dimensões do modelo.",
+      },
+      ru: {
+        name: "Просмотр PLY",
+        description:
+          "Открывайте файлы PLY в формате ASCII или двоичном формате прямо в браузере. Просматривайте цветные облака точек и полигональные сетки, меняйте размер точек и проверяйте габариты.",
+      },
+      sv: {
+        name: "PLY-visare",
+        description:
+          "Öppna PLY-filer i ASCII- eller binärformat i webbläsaren. Granska punktmoln med färger och polygonnät, justera punktstorleken och kontrollera modellens mått.",
+      },
+      th: {
+        name: "โปรแกรมดู PLY",
+        description:
+          "เปิดไฟล์ PLY แบบ ASCII และไบนารีในเบราว์เซอร์ ดูกลุ่มจุดสีและเมชหลายเหลี่ยม ปรับขนาดจุด และตรวจสอบขนาดโมเดล",
+      },
+      tr: {
+        name: "PLY Görüntüleyici",
+        description:
+          "ASCII ve ikili PLY dosyalarını tarayıcınızda açın. Renkli nokta bulutlarını ve çokgen ağları görüntüleyin, nokta boyutunu ayarlayın ve model boyutlarını inceleyin.",
+      },
+      vi: {
+        name: "Trình xem PLY",
+        description:
+          "Mở tệp PLY dạng ASCII và nhị phân ngay trong trình duyệt. Xem đám mây điểm có màu và lưới đa giác, điều chỉnh kích thước điểm và kiểm tra kích thước mô hình.",
+      },
+      "zh-CN": {
+        name: "PLY 查看器",
+        description:
+          "在浏览器中打开 ASCII 和二进制 PLY 文件。查看彩色点云和多边形网格，调整点大小并检查模型尺寸。",
+      },
+      "zh-TW": {
+        name: "PLY 檢視器",
+        description:
+          "在瀏覽器中開啟 ASCII 與二進位 PLY 檔案。檢視彩色點雲和多邊形網格，調整點大小並查看模型尺寸。",
       },
     },
   },

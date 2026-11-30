@@ -1,7 +1,14 @@
 import { resolveLocale } from "@workspace/tool-sdk"
 import type English from "./messages/en.json"
 
-export type ModelViewerMessages = typeof English
+export type ModelViewerMessages = typeof English & {
+  ply?: {
+    pointSize: string
+    points: string
+    vertices: string
+    triangles: string
+  }
+}
 
 const locales = import.meta.glob<{ default: ModelViewerMessages }>(
   "./messages/*.json"
