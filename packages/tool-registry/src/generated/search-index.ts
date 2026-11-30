@@ -32823,6 +32823,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "latex-to-mathml-converter",
+    category: "text",
+    icon: "calculator",
+    tags: [
+      "latex",
+      "tex",
+      "mathml",
+      "formula",
+      "equation",
+      "mathematics",
+      "xml",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل LaTeX إلى MathML",
+        description:
+          "حوّل صيغة LaTeX إلى MathML. عاين الكسور أو الجذور أو المصفوفات، ثم انسخ الشيفرة أو نزّل ملف ⁦.mml⁩ في متصفحك.",
+      },
+      de: {
+        name: "LaTeX in MathML umwandeln",
+        description:
+          "Wandle eine LaTeX-Formel in MathML um. Sieh dir Brüche, Wurzeln oder Matrizen in der Vorschau an und kopiere den Code oder lade eine .mml-Datei im Browser herunter.",
+      },
+      en: {
+        name: "LaTeX to MathML Converter",
+        description:
+          "Convert a LaTeX formula to MathML. Preview fractions, roots, or matrices, then copy the markup or download an .mml file in your browser.",
+      },
+      es: {
+        name: "Conversor de LaTeX a MathML",
+        description:
+          "Convierte una fórmula de LaTeX a MathML. Previsualiza fracciones, raíces o matrices, y copia el código o descarga un archivo .mml desde el navegador.",
+      },
+      fr: {
+        name: "Convertisseur LaTeX vers MathML",
+        description:
+          "Convertissez une formule LaTeX en MathML. Prévisualisez vos fractions, racines ou matrices, puis copiez le code ou téléchargez un fichier .mml dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר LaTeX ל-MathML",
+        description:
+          "המירו נוסחת LaTeX ל-MathML. בדקו שברים, שורשים או מטריצות בתצוגה המקדימה ואז העתיקו את הקוד או הורידו קובץ ⁦.mml⁩ בדפדפן.",
+      },
+      hi: {
+        name: "LaTeX से MathML कन्वर्टर",
+        description:
+          "LaTeX सूत्र को MathML में बदलें। भिन्न, मूल या मैट्रिक्स का पूर्वावलोकन देखें, फिर ब्राउज़र में मार्कअप कॉपी करें या .mml फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter LaTeX ke MathML",
+        description:
+          "Ubah rumus LaTeX menjadi MathML. Lihat pratinjau pecahan, akar, atau matriks, lalu salin markup atau unduh file .mml di browser.",
+      },
+      it: {
+        name: "Convertitore da LaTeX a MathML",
+        description:
+          "Converti una formula da LaTeX a MathML. Visualizza l’anteprima di frazioni, radici o matrici e copia il codice oppure scarica un file .mml dal browser.",
+      },
+      ja: {
+        name: "LaTeX → MathML 変換",
+        description:
+          "LaTeX の数式を MathML に変換します。分数、根号、行列などをブラウザーでプレビューし、マークアップをコピーしたり、.mml ファイルをダウンロードしたりできます。",
+      },
+      ko: {
+        name: "LaTeX → MathML 변환기",
+        description:
+          "LaTeX 수식을 MathML로 변환하세요. 브라우저에서 분수, 근호, 행렬을 미리 본 뒤 마크업을 복사하거나 .mml 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar LaTeX kepada MathML",
+        description:
+          "Tukar formula LaTeX kepada MathML. Pratonton pecahan, punca atau matriks, kemudian salin kod penanda atau muat turun fail .mml dalam pelayar.",
+      },
+      nl: {
+        name: "LaTeX naar MathML omzetten",
+        description:
+          "Zet een LaTeX-formule om naar MathML. Bekijk breuken, wortels of matrices en kopieer de opmaakcode of download een .mml-bestand in je browser.",
+      },
+      no: {
+        name: "Konverter LaTeX til MathML",
+        description:
+          "Konverter en LaTeX-formel til MathML. Forhåndsvis brøker, røtter eller matriser og kopier koden eller last ned en .mml-fil i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter LaTeX na MathML",
+        description:
+          "Przekonwertuj wzór LaTeX na MathML. Zobacz podgląd ułamków, pierwiastków lub macierzy, a następnie skopiuj kod lub pobierz plik .mml w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de LaTeX para MathML",
+        description:
+          "Converta uma fórmula em LaTeX para MathML. Veja a prévia de frações, raízes ou matrizes e copie a marcação ou baixe um arquivo .mml pelo navegador.",
+      },
+      ru: {
+        name: "Конвертер LaTeX в MathML",
+        description:
+          "Преобразуйте формулу LaTeX в MathML. Просмотрите дроби, корни или матрицы, затем скопируйте разметку или скачайте файл .mml в браузере.",
+      },
+      sv: {
+        name: "Omvandla LaTeX till MathML",
+        description:
+          "Omvandla en LaTeX-formel till MathML. Förhandsgranska bråk, rötter eller matriser och kopiera märkkoden eller ladda ned en .mml-fil i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแปลง LaTeX เป็น MathML",
+        description:
+          "แปลงสูตร LaTeX เป็น MathML ดูตัวอย่างเศษส่วน กรณฑ์ หรือเมทริกซ์ แล้วคัดลอกมาร์กอัปหรือดาวน์โหลดไฟล์ .mml ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "LaTeX → MathML Dönüştürücüsü",
+        description:
+          "LaTeX formüllerini MathML’ye dönüştürün. Kesirleri, kökleri veya matrisleri önizleyin, ardından kodu kopyalayın ya da tarayıcınızda .mml dosyasını indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi LaTeX sang MathML",
+        description:
+          "Chuyển công thức LaTeX sang MathML. Xem trước phân số, căn thức hoặc ma trận rồi sao chép mã đánh dấu hay tải tệp .mml xuống ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "LaTeX 公式转 MathML",
+        description:
+          "将 LaTeX 公式转换为 MathML。在浏览器中预览分式、根式或矩阵，再复制标记代码或下载 .mml 文件。",
+      },
+      "zh-TW": {
+        name: "LaTeX 公式轉 MathML",
+        description:
+          "將 LaTeX 公式轉成 MathML。在瀏覽器中預覽分數、根式或矩陣，再複製標記碼或下載 .mml 檔案。",
+      },
+    },
+  },
+  {
     slug: "legacy-motorola-system-key-generator",
     category: "network",
     icon: "lock",

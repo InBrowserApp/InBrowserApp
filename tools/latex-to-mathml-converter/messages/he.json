@@ -1,0 +1,18 @@
+{
+  "input": "נוסחת LaTeX",
+  "inputPlaceholder": "הקלידו או הדביקו נוסחת LaTeX אחת",
+  "example": "נסו דוגמה",
+  "clear": "ניקוי",
+  "layout": "תצוגת הנוסחה",
+  "inline": "בתוך השורה",
+  "display": "בשורה נפרדת",
+  "output": "קוד MathML",
+  "outputPlaceholder": "קוד ה-MathML יופיע כאן",
+  "copy": "העתקת MathML",
+  "copied": "הועתק",
+  "copyFailed": "ההעתקה נכשלה",
+  "download": "הורדת קובץ ⁦.mml⁩",
+  "preview": "תצוגה מקדימה של הנוסחה",
+  "previewPlaceholder": "הנוסחה תופיע כאן",
+  "invalid": "בדקו את תחביר ה-LaTeX והזינו נוסחה אחת."
+}

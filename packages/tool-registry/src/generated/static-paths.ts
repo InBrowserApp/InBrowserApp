@@ -23646,6 +23646,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "latex-to-mathml-converter",
+    language: "ar",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "de",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "en",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "es",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "fr",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "he",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "hi",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "id",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "it",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "ja",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "ko",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "ms",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "nl",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "no",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "pl",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "pt",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "ru",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "sv",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "th",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "tr",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "vi",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "latex-to-mathml-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "legacy-motorola-system-key-generator",
     language: "ar",
   },

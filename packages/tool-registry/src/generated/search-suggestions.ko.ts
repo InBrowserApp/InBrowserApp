@@ -1288,6 +1288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-previewer",
   },
   {
+    category: "text",
+    name: "LaTeX → MathML 변환기",
+    slug: "latex-to-mathml-converter",
+  },
+  {
     category: "network",
     name: "레거시 Motorola 시스템 키 생성기",
     slug: "legacy-motorola-system-key-generator",

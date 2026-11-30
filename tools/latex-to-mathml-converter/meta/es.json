@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de LaTeX a MathML",
+  "description": "Convierte una fórmula de LaTeX a MathML. Previsualiza fracciones, raíces o matrices, y copia el código o descarga un archivo .mml desde el navegador."
+}

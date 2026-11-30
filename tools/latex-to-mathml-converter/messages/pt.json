@@ -1,0 +1,18 @@
+{
+  "input": "Fórmula em LaTeX",
+  "inputPlaceholder": "Digite ou cole uma fórmula em LaTeX",
+  "example": "Testar com um exemplo",
+  "clear": "Limpar",
+  "layout": "Apresentação da fórmula",
+  "inline": "Em linha",
+  "display": "Em bloco",
+  "output": "Marcação MathML",
+  "outputPlaceholder": "A marcação MathML aparecerá aqui",
+  "copy": "Copiar MathML",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar",
+  "download": "Baixar .mml",
+  "preview": "Prévia da fórmula",
+  "previewPlaceholder": "Sua fórmula aparecerá aqui",
+  "invalid": "Verifique a sintaxe LaTeX e insira apenas uma fórmula."
+}

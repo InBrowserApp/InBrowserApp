@@ -313,6 +313,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "kubernetes-yaml-validator": () =>
     import("@tool/kubernetes-yaml-validator/page"),
   "latex-previewer": () => import("@tool/latex-previewer/page"),
+  "latex-to-mathml-converter": () =>
+    import("@tool/latex-to-mathml-converter/page"),
   "legacy-motorola-system-key-generator": () =>
     import("@tool/legacy-motorola-system-key-generator/page"),
   "list-comparer": () => import("@tool/list-comparer/page"),

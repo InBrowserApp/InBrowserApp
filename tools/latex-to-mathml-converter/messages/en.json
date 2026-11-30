@@ -1,0 +1,18 @@
+{
+  "input": "LaTeX formula",
+  "inputPlaceholder": "Type or paste one LaTeX formula",
+  "example": "Try an example",
+  "clear": "Clear",
+  "layout": "Math layout",
+  "inline": "Inline",
+  "display": "Display",
+  "output": "MathML markup",
+  "outputPlaceholder": "MathML markup appears here",
+  "copy": "Copy MathML",
+  "copied": "Copied",
+  "copyFailed": "Could not copy",
+  "download": "Download .mml",
+  "preview": "Formula preview",
+  "previewPlaceholder": "Your formula appears here",
+  "invalid": "Check the LaTeX syntax and enter one formula."
+}

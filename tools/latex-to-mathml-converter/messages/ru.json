@@ -1,0 +1,18 @@
+{
+  "input": "Формула LaTeX",
+  "inputPlaceholder": "Введите или вставьте одну формулу LaTeX",
+  "example": "Попробовать пример",
+  "clear": "Очистить",
+  "layout": "Расположение формулы",
+  "inline": "В строке",
+  "display": "На отдельной строке",
+  "output": "Разметка MathML",
+  "outputPlaceholder": "Здесь появится разметка MathML",
+  "copy": "Копировать MathML",
+  "copied": "Скопировано",
+  "copyFailed": "Не удалось скопировать",
+  "download": "Скачать .mml",
+  "preview": "Предпросмотр формулы",
+  "previewPlaceholder": "Здесь появится формула",
+  "invalid": "Проверьте синтаксис LaTeX и введите одну формулу."
+}

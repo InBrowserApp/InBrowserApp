@@ -1,0 +1,18 @@
+{
+  "input": "LaTeX 数式",
+  "inputPlaceholder": "LaTeX 数式を 1 つ入力または貼り付け",
+  "example": "サンプルを試す",
+  "clear": "消去",
+  "layout": "数式の配置",
+  "inline": "インライン",
+  "display": "独立行",
+  "output": "MathML マークアップ",
+  "outputPlaceholder": "ここに MathML マークアップが表示されます",
+  "copy": "MathML をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした",
+  "download": ".mml をダウンロード",
+  "preview": "数式プレビュー",
+  "previewPlaceholder": "ここに数式が表示されます",
+  "invalid": "LaTeX の構文を確認し、数式を 1 つ入力してください。"
+}

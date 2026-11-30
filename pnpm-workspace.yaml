@@ -371,6 +371,7 @@ catalog:
   svg2pdf.js: ^2.9.0
   tailwind-merge: ^3.7.0
   tailwindcss: ^4.3.5
+  temml: ^0.14.0
   transliteration: ^2.7.0
   tsx: ^4.23.15
   turndown: ^7.2.5

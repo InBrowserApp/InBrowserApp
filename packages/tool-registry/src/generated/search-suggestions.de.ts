@@ -1288,6 +1288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-previewer",
   },
   {
+    category: "text",
+    name: "LaTeX in MathML umwandeln",
+    slug: "latex-to-mathml-converter",
+  },
+  {
     category: "network",
     name: "Generator für Motorola-Systemschlüssel im Legacy-Format",
     slug: "legacy-motorola-system-key-generator",

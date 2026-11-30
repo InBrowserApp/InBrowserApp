@@ -1,0 +1,18 @@
+{
+  "input": "LaTeX 公式",
+  "inputPlaceholder": "輸入或貼上一個 LaTeX 公式",
+  "example": "試用範例",
+  "clear": "清空",
+  "layout": "公式顯示方式",
+  "inline": "行內",
+  "display": "獨立顯示",
+  "output": "MathML 標記碼",
+  "outputPlaceholder": "MathML 標記碼會顯示在這裡",
+  "copy": "複製 MathML",
+  "copied": "已複製",
+  "copyFailed": "無法複製",
+  "download": "下載 .mml",
+  "preview": "公式預覽",
+  "previewPlaceholder": "公式會顯示在這裡",
+  "invalid": "請檢查 LaTeX 語法，並輸入一個公式。"
+}
