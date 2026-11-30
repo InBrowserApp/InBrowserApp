@@ -108,7 +108,10 @@ export default function StereoToMonoConverter({
         : null
 
   return (
-    <div className="grid gap-4">
+    <div
+      className="grid gap-4"
+      data-suppress-language-suggestion={state.status === "ready" || undefined}
+    >
       <AudioFilePicker
         name={name}
         labels={m}

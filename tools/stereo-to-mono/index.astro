@@ -29,5 +29,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <StereoToMonoConverter client:load messages={messages} />
-  <ToolArticle><Intro /></ToolArticle>
+  <ToolArticle className="rtl:[&_ol]:mr-6 rtl:[&_ol]:ml-0">
+    <Intro />
+  </ToolArticle>
 </ToolPageShell>
