@@ -1,0 +1,19 @@
+{
+  "chooseFile": "DXF 파일 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 ASCII DXF 도면을 놓으세요",
+  "privacy": "도면은 이 기기에 보관됩니다.",
+  "example": "예제 사용하기",
+  "reading": "도면을 읽는 중…",
+  "failed": "이 DXF 도면을 열 수 없습니다. CAD 프로그램에서 ASCII DXF로 다시 내보내고 시도하세요.",
+  "binary": "이 도면은 바이너리 DXF 형식입니다. ASCII DXF로 내보낸 뒤 다시 시도하세요.",
+  "empty": "모형 공간에서 표시할 수 있는 2D 형상을 찾지 못했습니다.",
+  "preview": "용지에 배치한 도면 미리보기",
+  "paperSize": "용지 크기",
+  "letter": "미국 레터",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "도면을 용지 한 장에 맞췄습니다.",
+  "download": "PDF 다운로드",
+  "working": "PDF를 만드는 중…",
+  "saveFailed": "PDF를 만들 수 없습니다. 다시 다운로드해 보세요."
+}

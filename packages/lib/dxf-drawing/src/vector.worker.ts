@@ -1,10 +1,6 @@
-import { drawingFonts } from "@workspace/dxf-drawing/fonts"
-import { readVectorDrawing } from "@workspace/dxf-drawing/reader"
-import type { VectorDrawing } from "@workspace/dxf-drawing/vector"
-
-export type DrawingResult =
-  | { kind: "ready"; drawing: VectorDrawing }
-  | { kind: "binary" | "empty" }
+import { drawingFonts } from "./fonts"
+import { readVectorDrawing } from "./reader"
+import type { DrawingResult } from "./worker"
 
 self.onmessage = async ({
   data,

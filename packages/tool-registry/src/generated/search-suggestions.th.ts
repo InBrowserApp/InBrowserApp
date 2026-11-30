@@ -639,6 +639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "โปรแกรมแปลง DXF เป็น PDF",
+    slug: "dxf-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมแปลง DXF เป็น SVG",
     slug: "dxf-to-svg-converter",
   },

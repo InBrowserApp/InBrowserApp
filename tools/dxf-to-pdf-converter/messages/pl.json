@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Wybierz plik DXF",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj rysunek DXF w formacie ASCII",
+  "privacy": "Rysunek pozostaje na Twoim urządzeniu.",
+  "example": "Wypróbuj przykład",
+  "reading": "Odczytywanie rysunku…",
+  "failed": "Nie udało się otworzyć pliku DXF. Spróbuj ponownie wyeksportować rysunek z programu CAD jako plik DXF w formacie ASCII.",
+  "binary": "Rysunek zapisano w binarnym formacie DXF. Wyeksportuj go jako DXF w formacie ASCII i spróbuj ponownie.",
+  "empty": "Nie znaleziono widocznej geometrii 2D w obszarze modelu.",
+  "preview": "Podgląd rysunku na arkuszu",
+  "paperSize": "Format papieru",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Rysunek jest dopasowany do jednego arkusza.",
+  "download": "Pobierz PDF",
+  "working": "Tworzenie PDF…",
+  "saveFailed": "Nie udało się utworzyć pliku PDF. Spróbuj pobrać go ponownie."
+}

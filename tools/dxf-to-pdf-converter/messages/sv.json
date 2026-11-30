@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Välj DXF-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en ASCII-DXF-ritning här",
+  "privacy": "Din ritning stannar på den här enheten.",
+  "example": "Prova ett exempel",
+  "reading": "Läser ritningen…",
+  "failed": "Det gick inte att öppna DXF-filen. Prova att exportera ritningen på nytt som ASCII-DXF från ditt CAD-program.",
+  "binary": "Det här är en binär DXF-fil. Exportera den som ASCII-DXF och försök igen.",
+  "empty": "Det finns ingen synlig 2D-geometri i modellutrymmet.",
+  "preview": "Förhandsvisning av ritningen på papper",
+  "paperSize": "Pappersformat",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Ritningen anpassas till ett ark.",
+  "download": "Ladda ner PDF",
+  "working": "Skapar PDF…",
+  "saveFailed": "Det gick inte att skapa PDF-filen. Försök ladda ner den igen."
+}

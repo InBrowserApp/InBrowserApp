@@ -17,3 +17,5 @@ O formato DXF guarda as informações do desenho na forma de entidades e tabelas
 Se você tiver o arquivo STEP ou STP original, use o [Visualizador de STEP](../step-viewer/) para inspecionar uma peça sólida ou montagem em 3D.
 
 Use o [Conversor de DXF para SVG](../dxf-to-svg-converter/) para exportar as camadas selecionadas do espaço do modelo como SVG para um documento, uma página da web ou um editor vetorial.
+
+Para obter uma cópia que possa ser impressa em A4, A3 ou Carta (EUA), use o [Conversor de DXF para PDF](../dxf-to-pdf-converter/).

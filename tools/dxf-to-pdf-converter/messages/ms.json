@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih fail DXF",
+  "changeFile": "Ganti fail",
+  "dropHint": "atau letakkan lukisan DXF ASCII di sini",
+  "privacy": "Lukisan kekal pada peranti anda.",
+  "example": "Cuba contoh",
+  "reading": "Membaca lukisan…",
+  "failed": "Lukisan DXF ini tidak dapat dibuka. Cuba eksport salinan DXF ASCII yang baharu daripada perisian CAD anda.",
+  "binary": "Lukisan ini menggunakan DXF binari. Eksport sebagai DXF ASCII dan cuba lagi.",
+  "empty": "Tiada geometri 2D yang kelihatan dalam ruang model.",
+  "preview": "Pratonton lukisan pada kertas",
+  "paperSize": "Saiz kertas",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Lukisan dilaraskan supaya muat pada satu helaian.",
+  "download": "Muat turun PDF",
+  "working": "Sedang menghasilkan PDF…",
+  "saveFailed": "PDF tidak dapat dihasilkan. Cuba muat turun semula."
+}

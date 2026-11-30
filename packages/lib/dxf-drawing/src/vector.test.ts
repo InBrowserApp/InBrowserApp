@@ -55,8 +55,14 @@ test("keeps unitless drawing coordinates and the initial visibility of an off la
   expect(
     drawing.layers.find((layer) => layer.name === "Drill holes")?.visible
   ).toBe(false)
-  const result = exportSvg(drawing, new Set(["Profile"]))!
-  expect(await result.svg.text()).toContain('width="144.9"')
+  const result = exportSvg(drawing)!
+  const svg = await result.svg.text()
+  expect(svg).toContain('width="144.9"')
+  expect(svg).toContain('data-layer="Profile"')
+  expect(svg).not.toContain('data-layer="Drill holes"')
+
+  const selected = exportSvg(drawing, new Set(["Drill holes"]))!
+  expect(await selected.svg.text()).toContain('data-layer="Drill holes"')
 })
 
 test("escapes a layer name in generated SVG", async () => {

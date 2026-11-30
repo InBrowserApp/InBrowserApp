@@ -16,10 +16,14 @@ const PIXELS_PER_UNIT: Readonly<Record<string, number>> = {
 
 const PAPER_SIZES = {
   a4: [210, 297],
+  a3: [297, 420],
   letter: [215.9, 279.4],
 } as const
 
-export type PageSize = "original" | keyof typeof PAPER_SIZES
+export type PaperSize = keyof typeof PAPER_SIZES
+
+// The shared diagram controls offer these page settings.
+export type PageSize = "original" | Exclude<PaperSize, "a3">
 
 export type SvgArtwork = ReturnType<typeof prepareArtwork>
 
@@ -175,7 +179,7 @@ export function prepareSvg(source: string) {
 
 export function pageLayout(
   artwork: { width: number; height: number },
-  size: PageSize
+  size: PaperSize | "original"
 ) {
   const { width, height } = artwork
   if (size === "original") {

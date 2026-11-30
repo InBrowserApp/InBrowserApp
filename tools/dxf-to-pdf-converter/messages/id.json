@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih file DXF",
+  "changeFile": "Ganti file",
+  "dropHint": "atau letakkan gambar DXF ASCII di sini",
+  "privacy": "Gambar tetap di perangkat Anda.",
+  "example": "Coba contoh",
+  "reading": "Membaca gambar…",
+  "failed": "Gambar DXF ini tidak dapat dibuka. Coba ekspor salinan DXF ASCII baru dari aplikasi CAD Anda.",
+  "binary": "Gambar ini memakai DXF biner. Ekspor sebagai DXF ASCII lalu coba lagi.",
+  "empty": "Tidak ditemukan geometri 2D yang terlihat di ruang model.",
+  "preview": "Pratinjau gambar di atas kertas",
+  "paperSize": "Ukuran kertas",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Gambar disesuaikan agar muat dalam satu lembar.",
+  "download": "Unduh PDF",
+  "working": "Membuat PDF…",
+  "saveFailed": "PDF gagal dibuat. Coba unduh lagi."
+}

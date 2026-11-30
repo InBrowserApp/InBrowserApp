@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Chọn tệp DXF",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả bản vẽ DXF ASCII vào đây",
+  "privacy": "Bản vẽ được giữ trên thiết bị của bạn.",
+  "example": "Thử ví dụ",
+  "reading": "Đang đọc bản vẽ…",
+  "failed": "Không mở được bản vẽ DXF này. Hãy xuất lại dưới dạng DXF ASCII từ phần mềm CAD rồi thử lại.",
+  "binary": "Bản vẽ này dùng định dạng DXF nhị phân. Hãy xuất dưới dạng DXF ASCII rồi thử lại.",
+  "empty": "Không tìm thấy hình học 2D đang hiển thị trong không gian mô hình.",
+  "preview": "Xem trước bản vẽ trên giấy",
+  "paperSize": "Khổ giấy",
+  "letter": "Letter (Mỹ)",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Bản vẽ đã được điều chỉnh để vừa một trang.",
+  "download": "Tải xuống PDF",
+  "working": "Đang tạo PDF…",
+  "saveFailed": "Không tạo được PDF. Hãy thử tải xuống lại."
+}

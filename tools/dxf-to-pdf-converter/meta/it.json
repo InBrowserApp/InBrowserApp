@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da DXF a PDF",
+  "description": "Converti un disegno DXF ASCII in PDF vettoriale nel browser. Controlla l’adattamento del disegno su un foglio A4, A3 o Lettera USA e scarica il PDF per condividerlo o stamparlo."
+}

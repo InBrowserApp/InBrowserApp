@@ -1,0 +1,4 @@
+{
+  "name": "DXF till PDF-konverterare",
+  "description": "Konvertera en ASCII-DXF-ritning till vektor-PDF i webbläsaren. Förhandsgranska ritningen på A4, A3 eller US Letter och ladda ner PDF-filen för delning eller utskrift."
+}

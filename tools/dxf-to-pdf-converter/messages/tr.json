@@ -1,0 +1,19 @@
+{
+  "chooseFile": "DXF dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya ASCII DXF çizimini buraya bırakın",
+  "privacy": "Çiziminiz cihazınızda kalır.",
+  "example": "Örnek dene",
+  "reading": "Çizim okunuyor…",
+  "failed": "DXF dosyası açılamadı. Çizimi CAD programınızdan yeniden ASCII DXF olarak dışa aktarmayı deneyin.",
+  "binary": "Bu çizim ikili DXF biçiminde. ASCII DXF olarak dışa aktarın ve tekrar deneyin.",
+  "empty": "Model alanında görünür 2B geometri bulunamadı.",
+  "preview": "Çizimin sayfa önizlemesi",
+  "paperSize": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Çizim tek sayfaya sığdırılır.",
+  "download": "PDF indir",
+  "working": "PDF oluşturuluyor…",
+  "saveFailed": "PDF oluşturulamadı. Yeniden indirmeyi deneyin."
+}

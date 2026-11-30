@@ -17,3 +17,5 @@ DXF, çizim bilgilerini nesneler ve bunlarla ilişkili tablolar halinde saklar. 
 Özgün STEP veya STP dosyanız varsa katı parçayı veya montajı 3B olarak incelemek için [STEP Görüntüleyici](../step-viewer/) aracını kullanın.
 
 Model alanından seçtiğiniz katmanları bir belge, web sayfası veya vektör düzenleyici için SVG olarak dışa aktarmak üzere [DXF’ten SVG’ye Dönüştürücü](../dxf-to-svg-converter/) aracını kullanın.
+
+A4, A3 veya US Letter boyutunda yazdırılabilir bir kopya için [DXF’ten PDF’ye Dönüştürücü](../dxf-to-pdf-converter/) aracını kullanın.

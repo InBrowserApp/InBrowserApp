@@ -639,6 +639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Penukar DXF kepada PDF",
+    slug: "dxf-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Penukar DXF kepada SVG",
     slug: "dxf-to-svg-converter",
   },
