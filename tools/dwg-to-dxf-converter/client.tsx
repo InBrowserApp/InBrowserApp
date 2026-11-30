@@ -48,6 +48,10 @@ export default function DwgToDxf({
 
   return (
     <div className="grid min-w-0 gap-4">
+      <p role="status" className="sr-only">
+        {conversion?.kind === "working" && m.working}
+        {conversion?.kind === "ready" && m.ready}
+      </p>
       <FileDropPicker
         name={conversion?.name ?? ""}
         accept=".dwg"
@@ -58,12 +62,12 @@ export default function DwgToDxf({
         onFile={(file) => void run(file)}
       />
       {conversion?.kind === "working" && (
-        <p role="status" className="flex items-center gap-2 text-sm">
+        <p className="flex items-center gap-2 text-sm">
           <Spinner aria-hidden="true" /> {m.working}
         </p>
       )}
       {conversion?.kind === "failed" && (
-        <Alert variant="destructive" role="alert">
+        <Alert variant="destructive">
           <AlertDescription>{m.failed}</AlertDescription>
         </Alert>
       )}
@@ -71,9 +75,7 @@ export default function DwgToDxf({
         <ToolPanelCard>
           <ToolPanelCardContent className="flex flex-row flex-wrap items-center justify-between gap-3">
             <div className="min-w-0 space-y-1">
-              <p role="status" className="text-sm text-muted-foreground">
-                {m.ready}
-              </p>
+              <p className="text-sm text-muted-foreground">{m.ready}</p>
               <p className="font-medium wrap-anywhere">
                 <bdi>{conversion.output.name}</bdi>
               </p>
@@ -89,6 +91,7 @@ export default function DwgToDxf({
               file={conversion.output}
               filename={conversion.output.name}
               label={m.download}
+              focusOnReady
             />
           </ToolPanelCardContent>
         </ToolPanelCard>
