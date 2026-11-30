@@ -9,3 +9,5 @@ Scrivi o incolla una sola formula, ad esempio una frazione, un integrale o una m
 ## Come usare il risultato in MathML
 
 Il risultato è un elemento MathML con il suo spazio dei nomi, pronto da incorporare in HTML o da usare in un flusso di lavoro XML. Il convertitore gestisce le espressioni matematiche LaTeX, comprese le matrici comuni e le equazioni allineate. Alcuni comandi dei pacchetti LaTeX potrebbero richiedere modifiche prima della conversione. La formula viene elaborata nel browser.
+
+La numerazione automatica delle equazioni parte da 1 a ogni conversione. Alcuni simboli specializzati possono richiedere il foglio di stile di Temml quando incorpori il MathML.

@@ -45,6 +45,28 @@ describe("convertFormula", () => {
     expect(render("\\text{R\\&D}").math.textContent).toBe("R&D")
   })
 
+  it("preserves automatic numbers and alignment in the exported MathML", () => {
+    const { math } = render("\\begin{align}a&=b\\\\c&=d\\end{align}")
+    expect(
+      Array.from(math.querySelectorAll("mtext"), (node) => node.textContent)
+    ).toEqual(["(1)", "(2)"])
+    expect(
+      math.querySelector("mtd.tml-right")?.getAttribute("style")
+    ).toContain("text-align:right;")
+    expect(math.querySelector("mtd.tml-left")?.getAttribute("style")).toContain(
+      "text-align:left;"
+    )
+    expect(math.querySelector("span")).toBeNull()
+
+    const tagged = render("\\begin{align}a&=b\\tag{4}\\\\c&=d\\end{align}")
+    expect(
+      Array.from(
+        tagged.math.querySelectorAll("mtext"),
+        (node) => node.textContent
+      )
+    ).toEqual(["(4)", "(1)"])
+  })
+
   it("treats empty input and incomplete, unsupported or unsafe commands separately", () => {
     expect(convertFormula("  ")).toEqual({ state: "empty", display: true })
     expect(convertFormula("$$")).toEqual({ state: "empty", display: false })
@@ -53,6 +75,14 @@ describe("convertFormula", () => {
       display: true,
     })
     expect(convertFormula("$")).toEqual({ state: "invalid", display: true })
+    expect(convertFormula("\\ref{eq}")).toEqual({
+      state: "invalid",
+      display: true,
+    })
+    expect(convertFormula("x+\\eqref{eq}")).toEqual({
+      state: "invalid",
+      display: true,
+    })
     expect(
       convertFormula("\\includegraphics{https://example.org/tracker}")
     ).toEqual({ state: "invalid", display: true })

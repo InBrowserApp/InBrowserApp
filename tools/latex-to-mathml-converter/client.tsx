@@ -147,7 +147,7 @@ export default function LatexToMathmlConverter({
               // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Long equations can be scrolled by keyboard.
               tabIndex={0}
               dir="ltr"
-              className="overflow-auto rounded-md border bg-muted/30 px-4 py-5 text-center text-xl [counter-reset:tmlEqnNo]"
+              className="overflow-auto rounded-md border bg-muted/30 px-4 py-5 text-center text-xl"
             >
               <div
                 className="w-full min-w-max"

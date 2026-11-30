@@ -9,3 +9,5 @@ Skriv eller klistra in en formel, till exempel ett bråk, en integral eller en m
 ## Använda MathML-resultatet
 
 Resultatet är ett MathML-element med namnrymd som du kan bädda in i HTML eller använda i ett XML-arbetsflöde. Verktyget hanterar matematiska LaTeX-uttryck, bland annat vanliga matriser och ekvationer med gemensam linjering. Kommandon från vissa LaTeX-paket kan behöva anpassas före omvandlingen. Formeln bearbetas i webbläsaren.
+
+Den automatiska ekvationsnumreringen börjar på 1 vid varje omvandling. Vissa specialsymboler kan behöva Temmls stilmall när du bäddar in MathML.

@@ -9,3 +9,5 @@ Type or paste one formula, such as a fraction, integral, or matrix. You can incl
 ## Using the MathML output
 
 The result is a MathML element with its namespace, ready to embed in HTML or use in an XML workflow. The converter handles LaTeX math expressions, including common matrices and aligned equations. Commands from some LaTeX packages may need editing before they can be converted. Your formula is processed in your browser.
+
+Automatic equation numbering starts at 1 for each conversion. Some specialized symbols may need Temml’s stylesheet when you embed the MathML.

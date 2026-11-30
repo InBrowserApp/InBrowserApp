@@ -9,3 +9,5 @@ Typ of plak één formule, bijvoorbeeld een breuk, integraal of matrix. Je kunt 
 ## De MathML-uitvoer gebruiken
 
 Het resultaat is een MathML-element met een naamruimte, klaar om in HTML in te sluiten of in een XML-workflow te gebruiken. De converter verwerkt wiskundige LaTeX-expressies, waaronder gangbare matrices en uitgelijnde vergelijkingen. Commando’s uit sommige LaTeX-pakketten moet je mogelijk aanpassen voordat je ze kunt omzetten. Je formule wordt in je browser verwerkt.
+
+Bij elke omzetting begint de automatische nummering van vergelijkingen bij 1. Bij het insluiten van MathML is voor sommige speciale symbolen mogelijk de stylesheet van Temml nodig.

@@ -9,3 +9,5 @@ Skriv eller lim inn én formel, for eksempel en brøk, et integral eller en matr
 ## Slik bruker du MathML-resultatet
 
 Resultatet er et MathML-element med navnerom, klart til å bygges inn i HTML eller brukes i en XML-arbeidsflyt. Verktøyet håndterer matematiske LaTeX-uttrykk, blant annet vanlige matriser og ligningsoppsett med felles justeringspunkter. Kommandoer fra enkelte LaTeX-pakker må kanskje tilpasses før konvertering. Formelen behandles i nettleseren din.
+
+Den automatiske ligningsnummereringen starter på 1 ved hver konvertering. Enkelte spesialsymboler kan kreve stilarket til Temml når du bygger inn MathML.

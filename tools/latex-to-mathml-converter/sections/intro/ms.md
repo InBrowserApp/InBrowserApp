@@ -9,3 +9,5 @@ Taip atau tampal satu formula, seperti pecahan, kamiran atau matriks. Anda boleh
 ## Cara menggunakan hasil MathML
 
 Hasilnya ialah elemen MathML yang lengkap dengan ruang namanya. Anda boleh membenamkannya dalam HTML atau menggunakannya dalam aliran kerja XML. Penukar menyokong ungkapan matematik LaTeX, termasuk matriks yang lazim dan persamaan yang dijajarkan. Arahan daripada sesetengah pakej LaTeX mungkin perlu disunting sebelum dapat ditukar. Formula diproses dalam pelayar anda.
+
+Penomboran persamaan secara automatik bermula daripada 1 bagi setiap penukaran. Apabila membenamkan MathML, sesetengah simbol khusus mungkin memerlukan helaian gaya Temml.

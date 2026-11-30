@@ -9,3 +9,5 @@ Wpisz lub wklej jeden wzór, na przykład ułamek, całkę lub macierz. Możesz 
 ## Jak użyć wygenerowanego kodu MathML
 
 Wynik to element MathML z przestrzenią nazw, gotowy do osadzenia w HTML lub użycia przy przetwarzaniu XML. Konwerter obsługuje wyrażenia matematyczne LaTeX, w tym typowe macierze i wyrównane równania. Polecenia z niektórych pakietów LaTeX mogą wymagać modyfikacji przed konwersją. Wzór jest przetwarzany w przeglądarce.
+
+Przy każdej konwersji automatyczne numerowanie równań zaczyna się od 1. Niektóre specjalistyczne symbole mogą wymagać arkusza stylów Temml po osadzeniu kodu MathML.

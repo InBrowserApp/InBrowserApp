@@ -9,3 +9,5 @@ Kesir, integral veya matris gibi bir formül yazın ya da yapıştırın. Satır
 ## MathML çıktısını kullanma
 
 Çıktı, ad alanı tanımlı bir MathML ögesidir. HTML’ye gömebilir veya XML iş akışında kullanabilirsiniz. Dönüştürücü, yaygın matrisler ve hizalanmış denklemler dahil olmak üzere LaTeX matematik ifadelerini işler. Bazı LaTeX paketlerinin komutları dönüştürmeden önce düzenleme gerektirebilir. Formülünüz tarayıcınızda işlenir.
+
+Otomatik denklem numaralandırması her dönüştürmede 1’den başlar. MathML’yi gömerken bazı özel simgeler için Temml’in stil sayfası gerekebilir.

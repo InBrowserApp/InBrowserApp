@@ -29,7 +29,7 @@ export function convertFormula(
   if (!formula) return { state: "empty", display }
 
   try {
-    const mathml = temml.renderToString(formula, {
+    const markup = temml.renderToString(formula, {
       displayMode: display,
       xml: true,
       throwOnError: true,
@@ -37,6 +37,18 @@ export function convertFormula(
       wrap: "none",
       macros: {},
     })
+    // A standalone formula has no document targets for \ref or \eqref.
+    if (!markup.startsWith("<math ") || /<a[\s>]/.test(markup)) {
+      return { state: "invalid", display }
+    }
+    // Materialize the numbers and cell alignment that Temml's CSS adds in a page.
+    let number = 0
+    const mathml = markup
+      .replaceAll('<span class="tml-eqn"></span>', () => `(${++number})`)
+      .replace(
+        /(<mtd class="tml-(left|right)" style=")/g,
+        (_, start, align) => start + `text-align:${align};`
+      )
     return { state: "converted", display, mathml }
   } catch {
     return { state: "invalid", display }
