@@ -6,7 +6,7 @@ Verwende 50 % als erwarteten Anteil, wenn dir keine frühere Schätzung vorliegt
 
 ## So wird die Stichprobengröße berechnet
 
-Bei einer großen oder unbekannten Grundgesamtheit gilt `n₀ = z² × p × (1 − p) / e²`. Dabei ist `z` der zum Konfidenzniveau gehörige kritische Wert der Standardnormalverteilung, `p` der erwartete Anteil und `e` die Fehlermarge. Gib Prozentwerte in den Rechner ein. Die Formel verwendet Dezimalzahlen, also wird aus 5 % der Wert 0,05.
+Bei einer großen oder unbekannten Grundgesamtheit gilt `n₀ = z² × p × (1 − p) / e²`. Dabei ist `z` der zum Konfidenzniveau gehörige kritische Wert der Standardnormalverteilung, `p` der erwartete Anteil und `e` die Fehlermarge. Gib Prozentwerte in den Rechner ein. Die Formel verwendet Dezimalzahlen, also wird aus 5 % der Wert 0,05. Bei seltenen Ereignissen oder kleinen geplanten Stichproben kann die tatsächliche Überdeckungswahrscheinlichkeit der Normalapproximation unter dem gewählten Konfidenzniveau liegen.
 
 Für eine Grundgesamtheit mit bekannter Größe `N` ergibt die Endlichkeitskorrektur `n = N × n₀ / (N + n₀ − 1)`. Diese Korrektur gilt bei Stichproben ohne Zurücklegen. Der Rechner rundet die Schätzung auf die nächste ganze Zahl auf. So erhältst du die nötige Zahl vollständiger Antworten.
 

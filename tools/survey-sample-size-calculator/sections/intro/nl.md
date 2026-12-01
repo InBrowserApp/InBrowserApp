@@ -6,7 +6,7 @@ Gebruik 50% als verwacht aandeel als je nog geen schatting hebt. Bij een aandeel
 
 ## Hoe wordt de steekproefgrootte berekend?
 
-Gebruik voor een grote of onbekende populatie `n₀ = z² × p × (1 − p) / e²`. Hier is `z` de kritieke waarde van de standaardnormale verdeling voor je betrouwbaarheidsniveau, `p` het verwachte aandeel en `e` de foutmarge. Vul percentages in de calculator in. De formule gebruikt decimale getallen, dus 5% wordt 0,05.
+Gebruik voor een grote of onbekende populatie `n₀ = z² × p × (1 − p) / e²`. Hier is `z` de kritieke waarde van de standaardnormale verdeling voor je betrouwbaarheidsniveau, `p` het verwachte aandeel en `e` de foutmarge. Vul percentages in de calculator in. De formule gebruikt decimale getallen, dus 5% wordt 0,05. Bij zeldzame uitkomsten of kleine geplande steekproeven kan de werkelijke dekkingskans van de intervallen door de normale benadering lager uitvallen dan het gekozen betrouwbaarheidsniveau.
 
 Voor een bekende populatiegrootte `N` geeft de eindigheidscorrectie `n = N × n₀ / (N + n₀ − 1)`. Die geldt bij een steekproef zonder teruglegging. De calculator rondt de uiteindelijke schatting naar boven af op een geheel aantal ingevulde enquêtes.
 

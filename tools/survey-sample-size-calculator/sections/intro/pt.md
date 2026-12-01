@@ -6,7 +6,7 @@ Use 50% como proporção esperada quando não tiver uma estimativa anterior. Man
 
 ## Como o tamanho da amostra é calculado
 
-Para uma população grande ou de tamanho desconhecido, use `n₀ = z² × p × (1 − p) / e²`. Na fórmula, `z` é o valor crítico da distribuição normal padrão para o nível de confiança, `p` é a proporção esperada e `e` é a margem de erro. Informe os valores em porcentagem na calculadora. A fórmula usa decimais, então 5% vira 0,05.
+Para uma população grande ou de tamanho desconhecido, use `n₀ = z² × p × (1 − p) / e²`. Na fórmula, `z` é o valor crítico da distribuição normal padrão para o nível de confiança, `p` é a proporção esperada e `e` é a margem de erro. Informe os valores em porcentagem na calculadora. A fórmula usa decimais, então 5% vira 0,05. Para eventos raros ou amostras planejadas pequenas, a aproximação normal pode gerar uma cobertura real abaixo do nível de confiança escolhido.
 
 Para uma população de tamanho conhecido `N`, a correção para população finita dá `n = N × n₀ / (N + n₀ − 1)`. Ela se aplica à amostragem sem reposição. A calculadora arredonda a estimativa final para cima para obter um número inteiro de respostas completas.
 

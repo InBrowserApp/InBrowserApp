@@ -6,7 +6,7 @@ Use 50% for the expected proportion when you have no previous estimate. A propor
 
 ## How the sample size is calculated
 
-For a large or unknown population, use `n₀ = z² × p × (1 − p) / e²`. Here `z` is the standard normal critical value for your confidence level, `p` is the expected proportion, and `e` is the margin of error. Enter percentages in the calculator. The formula uses decimals, so 5% becomes 0.05.
+For a large or unknown population, use `n₀ = z² × p × (1 − p) / e²`. Here `z` is the standard normal critical value for your confidence level, `p` is the expected proportion, and `e` is the margin of error. Enter percentages in the calculator. The formula uses decimals, so 5% becomes 0.05. For rare outcomes or small planned samples, the normal approximation can give actual coverage below the selected confidence level.
 
 For a known population of size `N`, the finite population correction gives `n = N × n₀ / (N + n₀ − 1)`. This applies when sampling without replacement. The calculator rounds the final estimate up to a whole number of completed responses.
 

@@ -6,7 +6,7 @@ Usa il 50% come proporzione attesa se non hai una stima preliminare. A parità d
 
 ## Come si calcola la dimensione del campione
 
-Per una popolazione grande o di dimensione ignota, usa `n₀ = z² × p × (1 − p) / e²`. Qui `z` è il valore critico della normale standard per il livello di confidenza, `p` la proporzione attesa ed `e` il margine di errore. Inserisci i valori in percentuale nel calcolatore. La formula usa numeri decimali, quindi il 5% diventa 0,05.
+Per una popolazione grande o di dimensione ignota, usa `n₀ = z² × p × (1 − p) / e²`. Qui `z` è il valore critico della normale standard per il livello di confidenza, `p` la proporzione attesa ed `e` il margine di errore. Inserisci i valori in percentuale nel calcolatore. La formula usa numeri decimali, quindi il 5% diventa 0,05. Per eventi rari o campioni pianificati di piccole dimensioni, l’approssimazione normale può dare una copertura effettiva inferiore al livello di confidenza scelto.
 
 Per una popolazione di dimensione nota `N`, la correzione per popolazione finita dà `n = N × n₀ / (N + n₀ − 1)`. Si applica al campionamento senza reinserimento. Il calcolatore arrotonda la stima finale per eccesso per ottenere un numero intero di risposte complete.
 

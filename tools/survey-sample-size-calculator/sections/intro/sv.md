@@ -6,7 +6,7 @@ Använd 50 % som förväntad andel om du saknar en tidigare uppskattning. En and
 
 ## Så beräknas stickprovsstorleken
 
-För en stor eller okänd population används `n₀ = z² × p × (1 − p) / e²`. Här är `z` det kritiska värdet i standardnormalfördelningen för den valda konfidensnivån, `p` den förväntade andelen och `e` felmarginalen. Ange procenttal i kalkylatorn. Formeln använder decimaltal, så 5 % skrivs som 0,05.
+För en stor eller okänd population används `n₀ = z² × p × (1 − p) / e²`. Här är `z` det kritiska värdet i standardnormalfördelningen för den valda konfidensnivån, `p` den förväntade andelen och `e` felmarginalen. Ange procenttal i kalkylatorn. Formeln använder decimaltal, så 5 % skrivs som 0,05. Vid sällsynta utfall eller små planerade stickprov kan normalapproximationen ge en faktisk täckningsgrad som är lägre än den valda konfidensnivån.
 
 För en population av känd storlek `N` ger korrektionen för ändlig population `n = N × n₀ / (N + n₀ − 1)`. Den gäller vid urval utan återläggning. Kalkylatorn avrundar den slutliga uppskattningen uppåt till ett helt antal fullständiga enkätsvar.
 

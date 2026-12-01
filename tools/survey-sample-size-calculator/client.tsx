@@ -120,33 +120,33 @@ export default function SurveySampleSizeCalculator({
 
       <section
         aria-labelledby={id + "-result"}
-        className="grid min-w-0 gap-4 rounded-xl border bg-muted/40 p-4 sm:p-6"
+        className="grid min-w-0 gap-3 rounded-xl border bg-muted/40 p-4 sm:gap-4 sm:p-6"
       >
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 id={id + "-result"} className="font-medium">
-            {messages.required}
-          </h2>
-          {sample && (
-            <ToolCopyButton
-              value={String(sample.required)}
-              copyLabel={messages.copy}
-              copiedLabel={messages.copied}
-              failedLabel={messages.copyFailed}
-              className="min-h-10 max-w-full whitespace-normal"
-            />
-          )}
-        </div>
+        <h2 id={id + "-result"} className="font-medium">
+          {messages.required}
+        </h2>
         <div aria-live="polite" className="grid min-w-0 gap-3">
           {sample ? (
             <>
-              <p className="grid gap-1">
-                <bdi className="font-heading text-3xl font-semibold [overflow-wrap:anywhere] tabular-nums sm:text-4xl">
-                  {number.format(sample.required)}
-                </bdi>
-                <span className="text-sm text-muted-foreground">
-                  {messages.responses}
-                </span>
-              </p>
+              <div className="flex items-center justify-between gap-2">
+                <p className="grid min-w-0 gap-1">
+                  <bdi className="font-heading text-3xl font-semibold [overflow-wrap:anywhere] tabular-nums sm:text-4xl">
+                    {number.format(sample.required)}
+                  </bdi>
+                  <span className="text-sm text-muted-foreground">
+                    {messages.responses}
+                  </span>
+                </p>
+                <ToolCopyButton
+                  value={String(sample.required)}
+                  ariaLabel={messages.copy}
+                  copyLabel={messages.copy}
+                  copiedLabel={messages.copied}
+                  failedLabel={messages.copyFailed}
+                  size="icon-sm"
+                  className="size-11 sm:w-auto sm:gap-1.5 sm:px-3 sm:[&_span]:not-sr-only"
+                />
+              </div>
               {population !== null &&
                 sample.large !== null &&
                 sample.large !== sample.required && (

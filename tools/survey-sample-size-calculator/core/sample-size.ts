@@ -26,10 +26,14 @@ function readPopulation(raw: string, lang: string) {
 
 function estimateSampleSize(settings: SurveySettings) {
   const { confidence, margin, proportion, population } = settings
-  const z = qnorm((100 - confidence) / 200, 0, 1, false, false)
-  const scale = z * Math.sqrt(proportion * (100 - proportion))
+  const spread = Math.sqrt(proportion * (100 - proportion))
+  // Near zero confidence, the central normal quantile is linear in confidence.
+  const relativeMargin =
+    confidence < 1e-6
+      ? margin / confidence / ((Math.sqrt(Math.PI / 2) / 100) * spread)
+      : margin / (qnorm((100 - confidence) / 200, 0, 1, false, false) * spread)
   // The reciprocal form stays finite for a known population as the margin approaches zero.
-  const inverseLarge = (margin / scale) ** 2
+  const inverseLarge = relativeMargin ** 2
   const large = Math.max(1, Math.ceil(1 / inverseLarge))
   const required =
     population === null

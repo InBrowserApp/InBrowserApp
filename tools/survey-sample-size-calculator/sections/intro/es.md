@@ -6,7 +6,7 @@ Usa el 50 % como proporción esperada si no tienes una estimación previa. Con e
 
 ## Cómo se calcula el tamaño de la muestra
 
-Para una población grande o de tamaño desconocido, usa `n₀ = z² × p × (1 − p) / e²`. Aquí, `z` es el valor crítico de la normal estándar que corresponde al nivel de confianza, `p` es la proporción esperada y `e` es el margen de error. Introduce porcentajes en la calculadora. La fórmula usa decimales, así que el 5 % se convierte en 0,05.
+Para una población grande o de tamaño desconocido, usa `n₀ = z² × p × (1 − p) / e²`. Aquí, `z` es el valor crítico de la normal estándar que corresponde al nivel de confianza, `p` es la proporción esperada y `e` es el margen de error. Introduce porcentajes en la calculadora. La fórmula usa decimales, así que el 5 % se convierte en 0,05. Con resultados poco frecuentes o muestras previstas pequeñas, la aproximación normal puede dar una cobertura real inferior al nivel de confianza elegido.
 
 Para una población de tamaño conocido `N`, la corrección por población finita da `n = N × n₀ / (N + n₀ − 1)`. Se aplica cuando se hace un muestreo sin reemplazo. La calculadora redondea la estimación final hacia arriba para obtener un número entero de respuestas completas.
 

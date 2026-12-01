@@ -6,7 +6,7 @@ Utilisez une proportion attendue de 50 % si vous n’avez pas d’estimation pr�
 
 ## Comment la taille d’échantillon est calculée
 
-Pour une population grande ou de taille inconnue, utilisez `n₀ = z² × p × (1 − p) / e²`. Dans la formule, `z` est la valeur critique de la loi normale centrée réduite pour le niveau de confiance choisi, `p` la proportion attendue et `e` la marge d’erreur. Saisissez des pourcentages dans le calculateur. La formule utilise des nombres décimaux, donc 5 % devient 0,05.
+Pour une population grande ou de taille inconnue, utilisez `n₀ = z² × p × (1 − p) / e²`. Dans la formule, `z` est la valeur critique de la loi normale centrée réduite pour le niveau de confiance choisi, `p` la proportion attendue et `e` la marge d’erreur. Saisissez des pourcentages dans le calculateur. La formule utilise des nombres décimaux, donc 5 % devient 0,05. Pour des événements rares ou des échantillons prévus de petite taille, l’approximation normale peut donner un taux de couverture réel inférieur au niveau de confiance choisi.
 
 Pour une population de taille connue `N`, la correction de population finie donne `n = N × n₀ / (N + n₀ − 1)`. Elle s’applique à un échantillonnage sans remise. Le calculateur arrondit l’estimation finale à l’entier supérieur pour obtenir un nombre entier de réponses complètes.
 

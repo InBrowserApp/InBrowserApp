@@ -6,7 +6,7 @@ Jeśli nie masz wcześniejszego oszacowania, przyjmij oczekiwany odsetek równy 
 
 ## Jak obliczana jest wielkość próby
 
-Dla dużej populacji lub populacji o nieznanej liczebności użyj wzoru `n₀ = z² × p × (1 − p) / e²`. Wartość `z` to wartość krytyczna ze standardowego rozkładu normalnego dla wybranego poziomu ufności, `p` to oczekiwany odsetek, a `e` to margines błędu. W kalkulatorze wpisz wartości w procentach. Wzór używa liczb dziesiętnych, więc 5% odpowiada 0,05.
+Dla dużej populacji lub populacji o nieznanej liczebności użyj wzoru `n₀ = z² × p × (1 − p) / e²`. Wartość `z` to wartość krytyczna ze standardowego rozkładu normalnego dla wybranego poziomu ufności, `p` to oczekiwany odsetek, a `e` to margines błędu. W kalkulatorze wpisz wartości w procentach. Wzór używa liczb dziesiętnych, więc 5% odpowiada 0,05. W przypadku rzadkich wyników lub małych planowanych prób przybliżenie rozkładem normalnym może dać rzeczywiste prawdopodobieństwo pokrycia niższe od wybranego poziomu ufności.
 
 Dla populacji o znanej liczebności `N` poprawka na skończoną populację daje `n = N × n₀ / (N + n₀ − 1)`. Ta poprawka dotyczy losowania bez zwracania. Kalkulator zaokrągla końcowy wynik w górę do całkowitej liczby wypełnionych ankiet.
 

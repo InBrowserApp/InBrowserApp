@@ -79,4 +79,18 @@ describe("sample size estimate", () => {
       large: 1,
     })
   })
+
+  it("keeps a tiny confidence level and margin in their original ratio", () => {
+    expect(
+      estimateSampleSize({
+        ...defaults,
+        confidence: 1e-14,
+        margin: 1e-16,
+        population: 10000,
+      })
+    ).toEqual({
+      required: 2820,
+      large: 3927,
+    })
+  })
 })

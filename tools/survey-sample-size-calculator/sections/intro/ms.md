@@ -6,7 +6,7 @@ Gunakan 50% sebagai perkadaran populasi yang dijangka jika anda belum mempunyai 
 
 ## Cara mengira saiz sampel
 
-Bagi populasi besar atau yang saiznya tidak diketahui, gunakan rumus `n₀ = z² × p × (1 − p) / e²`. Dalam rumus ini, `z` ialah nilai kritikal taburan normal piawai bagi aras keyakinan anda, `p` ialah perkadaran populasi yang dijangka dan `e` ialah margin ralat. Masukkan nilai sebagai peratusan dalam kalkulator. Rumus menggunakan perpuluhan, jadi 5% menjadi 0.05.
+Bagi populasi besar atau yang saiznya tidak diketahui, gunakan rumus `n₀ = z² × p × (1 − p) / e²`. Dalam rumus ini, `z` ialah nilai kritikal taburan normal piawai bagi aras keyakinan anda, `p` ialah perkadaran populasi yang dijangka dan `e` ialah margin ralat. Masukkan nilai sebagai peratusan dalam kalkulator. Rumus menggunakan perpuluhan, jadi 5% menjadi 0.05. Jika hasil yang diukur jarang berlaku atau saiz sampel yang dirancang kecil, penghampiran normal boleh menghasilkan liputan sebenar selang keyakinan yang lebih rendah daripada aras keyakinan yang dipilih.
 
 Bagi populasi yang saiznya diketahui, `N`, pembetulan populasi terhingga memberikan `n = N × n₀ / (N + n₀ − 1)`. Ini terpakai apabila sampel diambil tanpa penggantian. Kalkulator membundarkan anggaran akhir ke atas kepada nombor bulat bagi mendapatkan bilangan respons tinjauan lengkap yang diperlukan.
 

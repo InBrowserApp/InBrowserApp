@@ -2,7 +2,7 @@
   "confidence": "Konfidenzniveau (%)",
   "margin": "Fehlermarge (%)",
   "proportion": "Erwarteter Anteil (%)",
-  "population": "Populationsgröße (optional)",
+  "population": "Gesamtzahl (optional)",
   "populationHint": "Lass das Feld bei einer großen oder unbekannten Grundgesamtheit leer.",
   "example": "Beispiel laden",
   "required": "Nötige Stichprobengröße",
