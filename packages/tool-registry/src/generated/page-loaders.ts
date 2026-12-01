@@ -144,6 +144,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "css-box-shadow-generator": () =>
     import("@tool/css-box-shadow-generator/page"),
   "css-gradient-generator": () => import("@tool/css-gradient-generator/page"),
+  "css-grid-generator": () => import("@tool/css-grid-generator/page"),
   "csv-editor": () => import("@tool/csv-editor/page"),
   "csv-excel-coordinate-map": () =>
     import("@tool/csv-excel-coordinate-map/page"),

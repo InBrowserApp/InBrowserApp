@@ -563,6 +563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "css-gradient-generator",
   },
   {
+    category: "web",
+    name: "Generator Tata Letak CSS Grid",
+    slug: "css-grid-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Editor CSV",
     slug: "csv-editor",

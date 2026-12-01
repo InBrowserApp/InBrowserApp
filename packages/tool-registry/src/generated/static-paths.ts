@@ -10306,6 +10306,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-grid-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "de",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "en",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "es",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "he",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "id",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "it",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "no",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "th",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-grid-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-editor",
     language: "ar",
   },

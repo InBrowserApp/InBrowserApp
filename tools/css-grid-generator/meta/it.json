@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di layout CSS Grid",
+  "description": "Progetta un layout CSS Grid con anteprima in tempo reale. Imposta righe, colonne, dimensioni delle tracce e spaziatura, posiziona le aree con nome e copia il CSS e l’HTML corrispondente."
+}

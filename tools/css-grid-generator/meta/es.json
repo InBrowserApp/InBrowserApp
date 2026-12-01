@@ -1,0 +1,4 @@
+{
+  "name": "Generador de diseños con CSS Grid",
+  "description": "Diseña una cuadrícula CSS Grid con vista previa en tiempo real. Configura filas, columnas, tamaños y separaciones, coloca áreas con nombre y copia el CSS y el HTML correspondiente."
+}
