@@ -20,6 +20,10 @@ const refersToResource = new Set([
   "texid",
   "matid",
   "displaypropertiesid",
+  "speculartextureid",
+  "glossinesstextureid",
+  "metallictextureid",
+  "roughnesstextureid",
 ])
 const axisNames = new Set(["x", "y", "z"])
 const serializer = new XMLSerializer()

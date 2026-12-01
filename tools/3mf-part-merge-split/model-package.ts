@@ -53,7 +53,7 @@ export function resourceId(value: string | null) {
   return String(id)
 }
 
-export function normalizePartPath(path: string, parent = "") {
+function normalizePartPath(path: string, parent = "") {
   const base = rootUrl + parent.split("/").map(encodeURIComponent).join("/")
   const url = new URL(path.replaceAll("\\", "/"), base)
   if (url.origin !== new URL(rootUrl).origin)

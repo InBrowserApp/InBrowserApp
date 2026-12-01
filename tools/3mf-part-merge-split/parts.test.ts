@@ -167,3 +167,33 @@ test("reports required unsupported extensions and models without printable objec
   )
   expect(() => splitParts(readPackage(hidden))).toThrow("No printable")
 })
+
+test("keeps textures used by physically based display properties", async () => {
+  const source = input(
+    `<model ${namespace} requiredextensions="m"><resources>
+    <m:texture2d id="11" path="/3D/Texture/a.png" contenttype="image/png"/>
+    <m:texture2d id="12" path="/3D/Texture/b.png" contenttype="image/png"/>
+    <m:pbmetallictexturedisplayproperties id="13" name="Matte" metallictextureid="12" roughnesstextureid="12"/>
+    <m:texture2dgroup id="14" texid="11" displaypropertiesid="13"><m:tex2coord u="0" v="0"/></m:texture2dgroup>
+    <object id="15" type="model" pid="14" pindex="0">${mesh}</object>
+    </resources><build><item objectid="15"/></build></model>`,
+    {
+      "3D/Texture/a.png": Uint8Array.of(1),
+      "3D/Texture/b.png": Uint8Array.of(2),
+    }
+  )
+  const { root, entries } = await output(
+    writePackage(buildParts(readPackage(source)), "part.3mf", false)
+  )
+  const [, texture, display, group] = children(children(root)[0]!)
+  expect(display!.getAttribute("metallictextureid")).toBe(
+    texture!.getAttribute("id")
+  )
+  expect(display!.getAttribute("roughnesstextureid")).toBe(
+    texture!.getAttribute("id")
+  )
+  expect(group!.getAttribute("displaypropertiesid")).toBe(
+    display!.getAttribute("id")
+  )
+  expect(entries["3D/Textures/2.png"]).toEqual(Uint8Array.of(2))
+})

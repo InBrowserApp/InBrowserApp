@@ -1,4 +1,5 @@
 import { zipSync } from "fflate"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { buildParts, readPackage, splitParts } from "./model-package"
 import { writePackage } from "./write-package"
 
@@ -20,6 +21,10 @@ function stem(file: File) {
   )
 }
 
+function outputName(name: string, suffix: string) {
+  return fitDownloadName(name, suffix.length) + suffix
+}
+
 async function processParts({ mode, files }: Request): Promise<Output> {
   const name = stem(files[0]!)
   if (mode === "merge") {
@@ -28,7 +33,11 @@ async function processParts({ mode, files }: Request): Promise<Output> {
         buildParts(readPackage(await file.arrayBuffer()))
       )
     )
-    const output = writePackage(builds.flat(), `${name}-assembly.3mf`, true)
+    const output = writePackage(
+      builds.flat(),
+      outputName(name, "-assembly.3mf"),
+      true
+    )
     return { kind: "ready", archive: output, parts: [] }
   }
 
@@ -36,7 +45,7 @@ async function processParts({ mode, files }: Request): Promise<Output> {
   const parts = items.map((item, index) =>
     writePackage(
       [item],
-      `${name}-part-${String(index + 1).padStart(2, "0")}.3mf`,
+      outputName(name, `-part-${String(index + 1).padStart(2, "0")}.3mf`),
       false
     )
   )
@@ -50,7 +59,7 @@ async function processParts({ mode, files }: Request): Promise<Output> {
   )
   const archive = new File(
     [new Uint8Array(zipSync(entries, { level: 0 }))],
-    `${name}-parts.zip`,
+    outputName(name, "-parts.zip"),
     {
       type: "application/zip",
     }

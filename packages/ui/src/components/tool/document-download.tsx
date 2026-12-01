@@ -1,17 +1,22 @@
 import { useEffect, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download } from "@workspace/ui/icons"
+import type { ComponentProps } from "react"
 
 export function DocumentDownload({
   file,
   filename,
   label,
   focusOnReady,
+  variant,
+  accessibleLabel,
 }: {
   file: Blob
   filename: string
   label: string
   focusOnReady?: boolean
+  variant?: ComponentProps<typeof Button>["variant"]
+  accessibleLabel?: string
 }) {
   const link = useRef<HTMLAnchorElement>(null)
   const [resource, setResource] = useState<{ file: Blob; url: string } | null>(
@@ -33,11 +38,12 @@ export function DocumentDownload({
   }, [file, focusOnReady, resource])
   if (resource?.file !== file) return null
   return (
-    <Button asChild>
+    <Button asChild variant={variant}>
       <a
         ref={link}
         href={resource.url}
         download={filename}
+        aria-label={accessibleLabel}
         data-astro-prefetch="false"
       >
         <Download data-icon="inline-start" aria-hidden="true" />

@@ -9,8 +9,8 @@ import { useMeshWorker } from "@workspace/ui/lib/use-mesh-worker"
 import type { Operation, PartResult } from "./parts.worker"
 import type English from "./messages/en.json"
 
-type Selection = { files: File[] } | { sample: true }
-type Settings = { mode: Operation; files?: File[] }
+type Selection = File[] | "sample"
+type Settings = { mode: Operation; extraFiles?: File[] }
 
 async function sample() {
   const { exampleFile } = await import("@workspace/ui/model-viewer-loader")
@@ -34,7 +34,7 @@ export default function Client({
       }),
     (file, settings) => ({
       mode: settings?.mode,
-      files: settings?.mode === "merge" ? (settings.files ?? [file]) : [file],
+      files: [file, ...(settings?.extraFiles ?? [])],
     })
   )
   const completed = status ? undefined : result
@@ -45,10 +45,12 @@ export default function Client({
       : completed?.data.kind === "unsupported"
         ? m.unsupported
         : undefined
-  const chosen = selection && "files" in selection ? selection.files : []
-  const sources = mode === "merge" ? chosen : chosen.slice(0, 1)
-  const name = sources[0]?.name || completed?.file.name || ""
   const merging = mode === "merge"
+  const working = status === "working"
+  const readyLabel = merging ? m.mergeReady : m.splitReady
+  const files = selection === "sample" ? undefined : selection
+  const additionalFiles = merging ? files?.slice(1) : undefined
+  const name = files?.[0]?.name || completed?.file.name || ""
   const buttons = [
     { mode: "merge" as const, label: m.merge, icon: Merge },
     { mode: "split" as const, label: m.split, icon: Split },
@@ -56,8 +58,11 @@ export default function Client({
 
   function start(next: Selection, operation = mode) {
     setSelection(next)
-    const files = "files" in next ? next.files : undefined
-    void run(files?.[0], { mode: operation, files })
+    const files = next === "sample" ? undefined : next
+    void run(files?.[0], {
+      mode: operation,
+      extraFiles: operation === "merge" ? files?.slice(1) : undefined,
+    })
   }
 
   return (
@@ -96,14 +101,14 @@ export default function Client({
           dropHint: merging ? m.mergeDrop : m.splitDrop,
           privacy: m.privacy,
         }}
-        example={{ label: m.example, onClick: () => start({ sample: true }) }}
+        example={{ label: m.example, onClick: () => start("sample") }}
         {...(merging
-          ? { onFiles: (files: File[]) => start({ files }) }
-          : { onFile: (file: File) => start({ files: [file] }) })}
+          ? { onFiles: (files: File[]) => start(files) }
+          : { onFile: (file: File) => start([file]) })}
       />
-      {sources.length > 1 && (
+      {additionalFiles?.length ? (
         <ul className="flex min-w-0 flex-wrap gap-2 text-sm text-muted-foreground">
-          {sources.slice(1).map((file, index) => (
+          {additionalFiles.map((file, index) => (
             <li
               key={index}
               className="rounded-md bg-muted px-2 py-1 wrap-anywhere"
@@ -112,24 +117,18 @@ export default function Client({
             </li>
           ))}
         </ul>
-      )}
+      ) : null}
       <p
         role="status"
-        className={
-          status === "working" ? "flex items-center gap-2 text-sm" : "sr-only"
-        }
+        className={working ? "flex items-center gap-2 text-sm" : "sr-only"}
       >
-        {status === "working" ? (
+        {working ? (
           <>
             <Spinner aria-hidden="true" />
             {merging ? m.merging : m.splitting}
           </>
         ) : output ? (
-          merging ? (
-            m.mergeReady
-          ) : (
-            m.splitReady
-          )
+          readyLabel
         ) : null}
       </p>
       {failure && (
@@ -146,9 +145,7 @@ export default function Client({
                 aria-hidden="true"
               />
               <div className="min-w-0">
-                <p className="text-sm text-muted-foreground">
-                  {merging ? m.mergeReady : m.splitReady}
-                </p>
+                <p className="text-sm text-muted-foreground">{readyLabel}</p>
                 <p className="font-medium wrap-anywhere">
                   <bdi>{output.archive.name}</bdi>
                 </p>
@@ -182,6 +179,8 @@ export default function Client({
                       file={file}
                       filename={file.name}
                       label={m.downloadPart}
+                      accessibleLabel={`${m.downloadPart} ${file.name}`}
+                      variant="outline"
                     />
                   </li>
                 ))}
