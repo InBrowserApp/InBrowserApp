@@ -1,0 +1,4 @@
+{
+  "name": "Molecular Structure Viewer",
+  "description": "Draw a 2D molecular structure from SMILES. Zoom to inspect bonds, atoms, and charges, then download the drawing as PNG or SVG."
+}

@@ -1819,6 +1819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "분자 구조 뷰어",
+    slug: "molecular-structure-viewer",
+  },
+  {
+    category: "misc",
     name: "모니터 그라데이션 테스트",
     slug: "monitor-gradient-test",
   },

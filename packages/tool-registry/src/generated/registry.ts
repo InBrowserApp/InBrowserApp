@@ -47379,6 +47379,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["chemical-equation-balancer", "chemical-equation-editor"],
   },
   {
+    slug: "molecular-structure-viewer",
+    category: "misc",
+    icon: "atom",
+    tags: [
+      "SMILES",
+      "molecular structure",
+      "chemistry",
+      "2D molecule",
+      "molecule diagram",
+      "SVG",
+      "PNG",
+    ],
+    locales: {
+      ar: {
+        name: "عارض البنية الجزيئية",
+        description:
+          "ارسم بنية جزيئية ثنائية الأبعاد من SMILES. كبّر الصورة لفحص الروابط والذرات والشحنات، ثم نزّل الرسم بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Molekülstruktur-Viewer",
+        description:
+          "Erstelle aus SMILES eine zweidimensionale Molekülstruktur. Vergrößere Bindungen, Atome und Ladungen und lade die Zeichnung als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Molecular Structure Viewer",
+        description:
+          "Draw a 2D molecular structure from SMILES. Zoom to inspect bonds, atoms, and charges, then download the drawing as PNG or SVG.",
+      },
+      es: {
+        name: "Visor de estructuras moleculares",
+        description:
+          "Dibuja una estructura molecular 2D a partir de SMILES. Amplía los enlaces, átomos y cargas y descarga el dibujo en PNG o SVG.",
+      },
+      fr: {
+        name: "Visualiseur de structures moléculaires",
+        description:
+          "Dessinez une structure moléculaire en 2D à partir de SMILES. Zoomez sur les liaisons, les atomes et les charges, puis téléchargez le dessin en PNG ou SVG.",
+      },
+      he: {
+        name: "מציג מבנים מולקולריים",
+        description:
+          "שרטוט מבנה מולקולרי דו־ממדי מ־SMILES. הגדילו לבדיקת קשרים, אטומים ומטענים והורידו את השרטוט כ־PNG או SVG.",
+      },
+      hi: {
+        name: "आणविक संरचना व्यूअर",
+        description:
+          "SMILES से अणु की द्विआयामी संरचना बनाएँ। बंध, परमाणु और आवेश देखने के लिए ज़ूम करें, फिर PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Penampil Struktur Molekul",
+        description:
+          "Gambar struktur molekul 2D dari SMILES. Perbesar untuk memeriksa ikatan, atom, dan muatan, lalu unduh gambar sebagai PNG atau SVG.",
+      },
+      it: {
+        name: "Visualizzatore di strutture molecolari",
+        description:
+          "Disegna una struttura molecolare 2D da SMILES, ingrandisci atomi, legami e cariche e scarica l’immagine in PNG o SVG.",
+      },
+      ja: {
+        name: "分子構造ビューアー",
+        description:
+          "SMILESから2D分子構造を描画します。拡大して結合、原子、電荷を確認し、PNGまたはSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "분자 구조 뷰어",
+        description:
+          "SMILES로 2D 분자 구조를 그립니다. 확대하여 결합, 원자, 전하를 살펴보고 그림을 PNG 또는 SVG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemapar Struktur Molekul",
+        description:
+          "Lukis struktur molekul 2D daripada SMILES. Zum untuk memeriksa ikatan, atom dan cas, kemudian muat turun lukisan sebagai PNG atau SVG.",
+      },
+      nl: {
+        name: "Molecuulstructuur bekijken",
+        description:
+          "Teken een 2D-molecuulstructuur vanuit SMILES, bekijk atomen, bindingen en ladingen en download de afbeelding als PNG of SVG.",
+      },
+      no: {
+        name: "Visning av molekylstruktur",
+        description:
+          "Tegn en 2D-molekylstruktur fra SMILES, se nærmere på atomer, bindinger og ladninger og last ned bildet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Przeglądarka struktur molekularnych",
+        description:
+          "Narysuj dwuwymiarową strukturę cząsteczki na podstawie SMILES, przybliż atomy, wiązania i ładunki oraz pobierz obraz PNG lub SVG.",
+      },
+      pt: {
+        name: "Visualizador de estrutura molecular",
+        description:
+          "Desenhe uma estrutura molecular 2D a partir de SMILES, amplie átomos, ligações e cargas e baixe a imagem em PNG ou SVG.",
+      },
+      ru: {
+        name: "Просмотр молекулярных структур",
+        description:
+          "Создайте двумерное изображение молекулы по SMILES, рассмотрите атомы, связи и заряды и скачайте изображение в PNG или SVG.",
+      },
+      sv: {
+        name: "Molekylstrukturvisare",
+        description:
+          "Rita en molekylstruktur i 2D från SMILES, granska atomer, bindningar och laddningar och ladda ner bilden som PNG eller SVG.",
+      },
+      th: {
+        name: "โปรแกรมดูโครงสร้างโมเลกุล",
+        description:
+          "วาดโครงสร้างโมเลกุลสองมิติจาก SMILES ขยายเพื่อตรวจดูพันธะ อะตอม และประจุ แล้วดาวน์โหลดภาพเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Moleküler Yapı Görüntüleyici",
+        description:
+          "SMILES ile iki boyutlu molekül yapısı çizin. Bağları, atomları ve yükleri yakınlaştırarak inceleyin; çizimi PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Trình xem cấu trúc phân tử",
+        description:
+          "Vẽ cấu trúc phân tử 2D từ SMILES. Phóng to để xem liên kết, nguyên tử và điện tích, rồi tải hình dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "分子结构查看器",
+        description:
+          "根据 SMILES 绘制二维分子结构。放大查看化学键、原子和电荷，然后将结构图下载为 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "分子結構檢視器",
+        description:
+          "根據 SMILES 繪製二維分子結構。放大檢視化學鍵、原子和電荷，再將結構圖下載為 PNG 或 SVG。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["molar-mass-calculator", "chemical-equation-editor"],
+  },
+  {
     slug: "monitor-gradient-test",
     category: "misc",
     icon: "columns-2",
@@ -126308,6 +126441,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["chemistry"],
     relatedTools: ["chemical-equation-balancer", "chemical-equation-editor"],
+  },
+  "molecular-structure-viewer": {
+    slug: "molecular-structure-viewer",
+    category: "misc",
+    icon: "atom",
+    tags: [
+      "SMILES",
+      "molecular structure",
+      "chemistry",
+      "2D molecule",
+      "molecule diagram",
+      "SVG",
+      "PNG",
+    ],
+    locales: {
+      ar: {
+        name: "عارض البنية الجزيئية",
+        description:
+          "ارسم بنية جزيئية ثنائية الأبعاد من SMILES. كبّر الصورة لفحص الروابط والذرات والشحنات، ثم نزّل الرسم بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Molekülstruktur-Viewer",
+        description:
+          "Erstelle aus SMILES eine zweidimensionale Molekülstruktur. Vergrößere Bindungen, Atome und Ladungen und lade die Zeichnung als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Molecular Structure Viewer",
+        description:
+          "Draw a 2D molecular structure from SMILES. Zoom to inspect bonds, atoms, and charges, then download the drawing as PNG or SVG.",
+      },
+      es: {
+        name: "Visor de estructuras moleculares",
+        description:
+          "Dibuja una estructura molecular 2D a partir de SMILES. Amplía los enlaces, átomos y cargas y descarga el dibujo en PNG o SVG.",
+      },
+      fr: {
+        name: "Visualiseur de structures moléculaires",
+        description:
+          "Dessinez une structure moléculaire en 2D à partir de SMILES. Zoomez sur les liaisons, les atomes et les charges, puis téléchargez le dessin en PNG ou SVG.",
+      },
+      he: {
+        name: "מציג מבנים מולקולריים",
+        description:
+          "שרטוט מבנה מולקולרי דו־ממדי מ־SMILES. הגדילו לבדיקת קשרים, אטומים ומטענים והורידו את השרטוט כ־PNG או SVG.",
+      },
+      hi: {
+        name: "आणविक संरचना व्यूअर",
+        description:
+          "SMILES से अणु की द्विआयामी संरचना बनाएँ। बंध, परमाणु और आवेश देखने के लिए ज़ूम करें, फिर PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Penampil Struktur Molekul",
+        description:
+          "Gambar struktur molekul 2D dari SMILES. Perbesar untuk memeriksa ikatan, atom, dan muatan, lalu unduh gambar sebagai PNG atau SVG.",
+      },
+      it: {
+        name: "Visualizzatore di strutture molecolari",
+        description:
+          "Disegna una struttura molecolare 2D da SMILES, ingrandisci atomi, legami e cariche e scarica l’immagine in PNG o SVG.",
+      },
+      ja: {
+        name: "分子構造ビューアー",
+        description:
+          "SMILESから2D分子構造を描画します。拡大して結合、原子、電荷を確認し、PNGまたはSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "분자 구조 뷰어",
+        description:
+          "SMILES로 2D 분자 구조를 그립니다. 확대하여 결합, 원자, 전하를 살펴보고 그림을 PNG 또는 SVG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemapar Struktur Molekul",
+        description:
+          "Lukis struktur molekul 2D daripada SMILES. Zum untuk memeriksa ikatan, atom dan cas, kemudian muat turun lukisan sebagai PNG atau SVG.",
+      },
+      nl: {
+        name: "Molecuulstructuur bekijken",
+        description:
+          "Teken een 2D-molecuulstructuur vanuit SMILES, bekijk atomen, bindingen en ladingen en download de afbeelding als PNG of SVG.",
+      },
+      no: {
+        name: "Visning av molekylstruktur",
+        description:
+          "Tegn en 2D-molekylstruktur fra SMILES, se nærmere på atomer, bindinger og ladninger og last ned bildet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Przeglądarka struktur molekularnych",
+        description:
+          "Narysuj dwuwymiarową strukturę cząsteczki na podstawie SMILES, przybliż atomy, wiązania i ładunki oraz pobierz obraz PNG lub SVG.",
+      },
+      pt: {
+        name: "Visualizador de estrutura molecular",
+        description:
+          "Desenhe uma estrutura molecular 2D a partir de SMILES, amplie átomos, ligações e cargas e baixe a imagem em PNG ou SVG.",
+      },
+      ru: {
+        name: "Просмотр молекулярных структур",
+        description:
+          "Создайте двумерное изображение молекулы по SMILES, рассмотрите атомы, связи и заряды и скачайте изображение в PNG или SVG.",
+      },
+      sv: {
+        name: "Molekylstrukturvisare",
+        description:
+          "Rita en molekylstruktur i 2D från SMILES, granska atomer, bindningar och laddningar och ladda ner bilden som PNG eller SVG.",
+      },
+      th: {
+        name: "โปรแกรมดูโครงสร้างโมเลกุล",
+        description:
+          "วาดโครงสร้างโมเลกุลสองมิติจาก SMILES ขยายเพื่อตรวจดูพันธะ อะตอม และประจุ แล้วดาวน์โหลดภาพเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Moleküler Yapı Görüntüleyici",
+        description:
+          "SMILES ile iki boyutlu molekül yapısı çizin. Bağları, atomları ve yükleri yakınlaştırarak inceleyin; çizimi PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Trình xem cấu trúc phân tử",
+        description:
+          "Vẽ cấu trúc phân tử 2D từ SMILES. Phóng to để xem liên kết, nguyên tử và điện tích, rồi tải hình dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "分子结构查看器",
+        description:
+          "根据 SMILES 绘制二维分子结构。放大查看化学键、原子和电荷，然后将结构图下载为 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "分子結構檢視器",
+        description:
+          "根據 SMILES 繪製二維分子結構。放大檢視化學鍵、原子和電荷，再將結構圖下載為 PNG 或 SVG。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["molar-mass-calculator", "chemical-equation-editor"],
   },
   "monitor-gradient-test": {
     slug: "monitor-gradient-test",

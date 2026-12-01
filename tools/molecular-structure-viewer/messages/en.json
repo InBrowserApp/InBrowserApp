@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "Load example",
+  "preview": "2D structure",
+  "empty": "Enter a SMILES string to draw a molecule.",
+  "invalid": "Check the SMILES notation and try again.",
+  "loading": "Loading the molecule renderer…",
+  "unavailable": "The molecule renderer could not load.",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "fit": "Fit to view",
+  "download": "Download",
+  "exportError": "Could not create the PNG. SVG download is available."
+}

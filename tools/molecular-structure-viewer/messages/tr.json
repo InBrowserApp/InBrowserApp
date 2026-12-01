@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "Örnek yükle",
+  "preview": "2B yapı",
+  "empty": "Molekül çizmek için bir SMILES dizisi girin.",
+  "invalid": "SMILES gösterimini kontrol edip tekrar deneyin.",
+  "loading": "Molekül çizim aracı yükleniyor…",
+  "unavailable": "Molekül çizim aracı yüklenemedi.",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır",
+  "fit": "Görünüme sığdır",
+  "download": "İndir",
+  "exportError": "PNG oluşturulamadı. SVG indirilebilir."
+}

@@ -1819,6 +1819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Просмотр молекулярных структур",
+    slug: "molecular-structure-viewer",
+  },
+  {
+    category: "misc",
     name: "Тест градиентов монитора",
     slug: "monitor-gradient-test",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Struktur Molekul",
+  "description": "Gambar struktur molekul 2D dari SMILES. Perbesar untuk memeriksa ikatan, atom, dan muatan, lalu unduh gambar sebagai PNG atau SVG."
+}

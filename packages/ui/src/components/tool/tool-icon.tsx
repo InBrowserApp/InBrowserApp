@@ -3,6 +3,7 @@ import type { ComponentType } from "react"
 
 import {
   Activity,
+  Atom,
   ArrowLeftRight,
   AudioLines,
   Barcode,
@@ -92,6 +93,7 @@ import {
 
 const iconMap: Record<string, ComponentType<LucideProps>> = {
   activity: Activity,
+  atom: Atom,
   "arrow-left-right": ArrowLeftRight,
   archive: FileArchive,
   "audio-lines": AudioLines,

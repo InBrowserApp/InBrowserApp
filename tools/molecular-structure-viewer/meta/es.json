@@ -1,0 +1,4 @@
+{
+  "name": "Visor de estructuras moleculares",
+  "description": "Dibuja una estructura molecular 2D a partir de SMILES. Amplía los enlaces, átomos y cargas y descarga el dibujo en PNG o SVG."
+}

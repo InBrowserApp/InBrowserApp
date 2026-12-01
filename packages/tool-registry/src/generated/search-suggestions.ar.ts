@@ -1819,6 +1819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "عارض البنية الجزيئية",
+    slug: "molecular-structure-viewer",
+  },
+  {
+    category: "misc",
     name: "اختبار تدرجات ألوان الشاشة",
     slug: "monitor-gradient-test",
   },

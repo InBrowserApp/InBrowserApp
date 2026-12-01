@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem cấu trúc phân tử",
+  "description": "Vẽ cấu trúc phân tử 2D từ SMILES. Phóng to để xem liên kết, nguyên tử và điện tích, rồi tải hình dưới dạng PNG hoặc SVG."
+}

@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "例を読み込む",
+  "preview": "2D構造",
+  "empty": "分子を描画するにはSMILES文字列を入力してください。",
+  "invalid": "SMILES表記を確認して、もう一度お試しください。",
+  "loading": "分子描画機能を読み込んでいます…",
+  "unavailable": "分子描画機能を読み込めませんでした。",
+  "zoomIn": "拡大",
+  "zoomOut": "縮小",
+  "fit": "画面に合わせる",
+  "download": "ダウンロード",
+  "exportError": "PNGを作成できませんでした。SVGはダウンロードできます。"
+}

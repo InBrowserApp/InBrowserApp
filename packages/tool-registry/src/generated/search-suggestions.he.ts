@@ -1819,6 +1819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "מציג מבנים מולקולריים",
+    slug: "molecular-structure-viewer",
+  },
+  {
+    category: "misc",
     name: "בדיקת מעברי צבע במסך",
     slug: "monitor-gradient-test",
   },

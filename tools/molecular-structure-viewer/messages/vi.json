@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "Tải ví dụ",
+  "preview": "Cấu trúc 2D",
+  "empty": "Nhập chuỗi SMILES để vẽ phân tử.",
+  "invalid": "Kiểm tra ký hiệu SMILES rồi thử lại.",
+  "loading": "Đang tải bộ vẽ phân tử…",
+  "unavailable": "Không thể tải bộ vẽ phân tử.",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ",
+  "fit": "Vừa khung hình",
+  "download": "Tải xuống",
+  "exportError": "Không thể tạo PNG. Bạn có thể tải SVG."
+}

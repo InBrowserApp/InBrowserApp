@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "Last inn eksempel",
+  "preview": "2D-struktur",
+  "empty": "Skriv inn en SMILES-streng for å tegne et molekyl.",
+  "invalid": "Kontroller SMILES-notasjonen og prøv igjen.",
+  "loading": "Laster molekylvisningen…",
+  "unavailable": "Molekylvisningen kunne ikke lastes.",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut",
+  "fit": "Tilpass visningen",
+  "download": "Last ned",
+  "exportError": "Kunne ikke opprette PNG. Du kan laste ned SVG."
+}

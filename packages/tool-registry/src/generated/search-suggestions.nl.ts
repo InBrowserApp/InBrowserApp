@@ -1819,6 +1819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Molecuulstructuur bekijken",
+    slug: "molecular-structure-viewer",
+  },
+  {
+    category: "misc",
     name: "Kleurverloop van je monitor testen",
     slug: "monitor-gradient-test",
   },

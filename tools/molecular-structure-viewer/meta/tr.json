@@ -1,0 +1,4 @@
+{
+  "name": "Moleküler Yapı Görüntüleyici",
+  "description": "SMILES ile iki boyutlu molekül yapısı çizin. Bağları, atomları ve yükleri yakınlaştırarak inceleyin; çizimi PNG veya SVG olarak indirin."
+}

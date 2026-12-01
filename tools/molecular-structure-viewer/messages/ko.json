@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "예제 불러오기",
+  "preview": "2D 구조",
+  "empty": "분자를 그리려면 SMILES 문자열을 입력하세요.",
+  "invalid": "SMILES 표기법을 확인하고 다시 시도하세요.",
+  "loading": "분자 구조 표시 기능을 불러오는 중…",
+  "unavailable": "분자 구조 표시 기능을 불러오지 못했습니다.",
+  "zoomIn": "확대",
+  "zoomOut": "축소",
+  "fit": "화면에 맞추기",
+  "download": "다운로드",
+  "exportError": "PNG를 만들지 못했습니다. SVG는 다운로드할 수 있습니다."
+}

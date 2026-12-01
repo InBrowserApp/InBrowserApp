@@ -33398,6 +33398,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "molecular-structure-viewer",
+    language: "ar",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "de",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "en",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "es",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "fr",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "he",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "hi",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "id",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "it",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "ja",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "ko",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "ms",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "nl",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "no",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "pl",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "pt",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "ru",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "sv",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "th",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "tr",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "vi",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "monitor-gradient-test",
     language: "ar",
   },
