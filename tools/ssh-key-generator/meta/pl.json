@@ -1,4 +1,4 @@
 {
   "name": "Generator kluczy SSH",
-  "description": "Generuj lokalnie pary kluczy OpenSSH Ed25519 lub RSA z gotowymi do skopiowania kluczami publicznymi, kluczami prywatnymi i odciskami SHA-256."
+  "description": "Generuj lokalnie klucze OpenSSH Ed25519, RSA, ECDSA i hybrydowe klucze postkwantowe z opcjonalną ochroną hasłem."
 }

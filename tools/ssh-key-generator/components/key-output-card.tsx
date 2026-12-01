@@ -31,6 +31,7 @@ import {
   TriangleAlert,
 } from "@workspace/ui/icons"
 
+import { ALGORITHM_LABELS } from "../client/constants"
 import { useTextDownloadUrl } from "../client/use-text-download-url"
 import type {
   KeyGenerationState,
@@ -56,9 +57,7 @@ function KeyOutputCard({ messages, state }: KeyOutputCardProps) {
             <Badge variant="secondary">
               {messages.generatedSummary.replace(
                 "{algorithm}",
-                state.result.algorithm === "ed25519"
-                  ? messages.algorithmEd25519
-                  : messages.algorithmRsa
+                messages[ALGORITHM_LABELS[state.result.algorithm]]
               )}
             </Badge>
           </CardAction>
@@ -148,10 +147,12 @@ function ReadyKeyOutput({
 
       <dl className="grid gap-3 text-sm sm:grid-cols-2">
         <KeyDetail label={messages.keyTypeLabel} value={result.keyType} />
-        <KeyDetail
-          label={messages.keySizeLabel}
-          value={`${result.bits} ${messages.bitsLabel}`}
-        />
+        {result.bits !== undefined ? (
+          <KeyDetail
+            label={messages.keySizeLabel}
+            value={`${result.bits} ${messages.bitsLabel}`}
+          />
+        ) : null}
         <KeyDetail
           label={messages.commentValueLabel}
           value={result.comment || messages.noCommentLabel}
@@ -177,7 +178,11 @@ function ReadyKeyOutput({
 
       <KeyMaterialSection
         title={messages.privateKeyTitle}
-        description={messages.privateKeyDescription}
+        description={
+          result.encrypted
+            ? messages.encryptedPrivateKeyDescription
+            : messages.privateKeyDescription
+        }
         value={result.privateKey}
         copyLabel={messages.copyPrivateKeyLabel}
         copiedLabel={messages.copiedLabel}

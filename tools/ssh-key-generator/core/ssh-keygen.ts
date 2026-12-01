@@ -1,232 +1,258 @@
-import * as ed25519 from "@noble/ed25519"
+import { getPublicKeyAsync } from "@noble/ed25519"
+import { ml_dsa44 } from "@noble/post-quantum/ml-dsa.js"
 
 import {
-  addOpenSshPadding,
+  DEFAULT_ECDSA_CURVE,
+  DEFAULT_RSA_KEY_SIZE,
+  isEcdsaCurve,
+  isRsaKeySize,
+  type EcdsaCurve,
+  type RsaKeySize,
+  type SshKeyAlgorithm,
+} from "./key-options"
+import {
+  buildOpenSshPrivateKey,
+  type KeygenCrypto,
+} from "./openssh-private-key"
+import {
   base64UrlToBytes,
   bytesToBase64,
   concatBytes,
   encodeBytes,
   encodeMpint,
   encodeString,
-  encodeUint32,
-  textBytes,
   toArrayBuffer,
-  wrapPem,
 } from "./ssh-wire"
-
-type SshKeyAlgorithm = "ed25519" | "rsa"
-type RsaKeySize = 2048 | 3072 | 4096
 
 type SshKeyGenerationOptions = Readonly<{
   algorithm: SshKeyAlgorithm
   comment?: string
   rsaKeySize?: RsaKeySize
+  ecdsaCurve?: EcdsaCurve
+  passphrase?: string
 }>
 
 type SshKeyPair = Readonly<{
   algorithm: SshKeyAlgorithm
-  keyType: "ssh-ed25519" | "ssh-rsa"
-  bits: number
+  keyType: string
+  bits?: number
   comment: string
   publicKey: string
   privateKey: string
   fingerprintSha256: string
+  encrypted: boolean
 }>
 
-type SshKeygenRuntime = Readonly<{
-  crypto?: Pick<Crypto, "getRandomValues" | "subtle">
-}>
+type SshKeygenRuntime = Readonly<{ crypto?: KeygenCrypto }>
 
-const RSA_KEY_SIZES = [2048, 3072, 4096] as const
-const DEFAULT_RSA_KEY_SIZE = 4096 satisfies RsaKeySize
-const OPENSSH_PRIVATE_KEY_MAGIC = "openssh-key-v1\0"
-const OPENSSH_PRIVATE_KEY_LABEL = "OPENSSH PRIVATE KEY"
+type KeyMaterial = Pick<SshKeyPair, "keyType" | "bits"> & {
+  publicFields: Uint8Array
+  privateFields: Uint8Array
+}
 
 async function generateSshKeyPair(
   options: SshKeyGenerationOptions,
   runtime: SshKeygenRuntime = {}
 ): Promise<SshKeyPair> {
-  if (options.algorithm === "ed25519") {
-    return generateEd25519KeyPair(options.comment ?? "", runtime)
+  const crypto = runtime.crypto ?? globalThis.crypto
+  if (!crypto?.subtle || typeof crypto.getRandomValues !== "function") {
+    throw new Error("WEB_CRYPTO_UNAVAILABLE")
   }
 
-  if (options.algorithm === "rsa") {
-    return generateRsaKeyPair(
-      options.rsaKeySize ?? DEFAULT_RSA_KEY_SIZE,
-      options.comment ?? "",
-      runtime
-    )
+  const passphrase = options.passphrase ?? ""
+  if (passphrase.includes("\0")) {
+    throw new Error("INVALID_PASSPHRASE")
   }
 
-  throw new Error("UNSUPPORTED_ALGORITHM")
-}
-
-async function generateEd25519KeyPair(
-  comment: string,
-  runtime: SshKeygenRuntime = {}
-): Promise<SshKeyPair> {
-  const crypto = getCrypto(runtime)
-  const normalizedComment = normalizeComment(comment)
-  const privateKeyBytes = randomBytes(32, crypto)
-  const publicKeyBytes = await ed25519.getPublicKeyAsync(privateKeyBytes)
-  const keyType = "ssh-ed25519"
-  const publicBlob = concatBytes(
+  const material = await generateKeyMaterial(options, crypto)
+  const { keyType, bits } = material
+  const comment = (options.comment ?? "").trim().replace(/\s+/gu, " ")
+  const publicBlob = concatBytes(encodeString(keyType), material.publicFields)
+  const privateBlob = concatBytes(
     encodeString(keyType),
-    encodeBytes(publicKeyBytes)
-  )
-  const privateSection = buildPrivateSection(
-    concatBytes(
-      encodeString(keyType),
-      encodeBytes(publicKeyBytes),
-      encodeBytes(concatBytes(privateKeyBytes, publicKeyBytes)),
-      encodeString(normalizedComment)
-    ),
-    crypto
+    material.privateFields,
+    encodeString(comment)
   )
 
-  return {
-    algorithm: "ed25519",
-    keyType,
-    bits: 256,
-    comment: normalizedComment,
-    publicKey: formatPublicKey(keyType, publicBlob, normalizedComment),
-    privateKey: buildOpenSshPrivateKey(publicBlob, privateSection),
-    fingerprintSha256: await sha256Fingerprint(publicBlob, crypto.subtle),
+  try {
+    const privateKey = await buildOpenSshPrivateKey(
+      publicBlob,
+      privateBlob,
+      passphrase,
+      crypto
+    )
+    const digest = await crypto.subtle.digest(
+      "SHA-256",
+      toArrayBuffer(publicBlob)
+    )
+
+    return {
+      algorithm: options.algorithm,
+      keyType,
+      bits,
+      comment,
+      publicKey: [keyType, bytesToBase64(publicBlob), comment]
+        .filter(Boolean)
+        .join(" "),
+      privateKey,
+      fingerprintSha256: `SHA256:${bytesToBase64(new Uint8Array(digest)).replace(/=+$/u, "")}`,
+      encrypted: passphrase.length > 0,
+    }
+  } finally {
+    privateBlob.fill(0)
+    material.privateFields.fill(0)
   }
 }
 
-async function generateRsaKeyPair(
-  rsaKeySize: RsaKeySize,
-  comment: string,
-  runtime: SshKeygenRuntime = {}
-): Promise<SshKeyPair> {
-  if (!isRsaKeySize(rsaKeySize)) {
+function generateKeyMaterial(
+  options: SshKeyGenerationOptions,
+  crypto: KeygenCrypto
+) {
+  switch (options.algorithm) {
+    case "ed25519":
+      return generateEd25519(crypto)
+    case "rsa":
+      return generateRsa(
+        options.rsaKeySize ?? DEFAULT_RSA_KEY_SIZE,
+        crypto.subtle
+      )
+    case "ecdsa":
+      return generateEcdsa(
+        options.ecdsaCurve ?? DEFAULT_ECDSA_CURVE,
+        crypto.subtle
+      )
+    case "mldsa44-ed25519":
+      return generateHybrid(crypto)
+    default:
+      throw new Error("UNSUPPORTED_ALGORITHM")
+  }
+}
+
+async function generateEd25519(crypto: KeygenCrypto): Promise<KeyMaterial> {
+  const seed = crypto.getRandomValues(new Uint8Array(32))
+  try {
+    const publicKey = await getPublicKeyAsync(seed)
+    const publicFields = encodeBytes(publicKey)
+    return {
+      keyType: "ssh-ed25519",
+      bits: 256,
+      publicFields,
+      privateFields: concatBytes(
+        publicFields,
+        encodeBytes(concatBytes(seed, publicKey))
+      ),
+    }
+  } finally {
+    seed.fill(0)
+  }
+}
+
+async function generateRsa(
+  bits: RsaKeySize,
+  subtle: SubtleCrypto
+): Promise<KeyMaterial> {
+  if (!isRsaKeySize(bits)) {
     throw new Error("INVALID_RSA_KEY_SIZE")
   }
 
-  const crypto = getCrypto(runtime)
-  const normalizedComment = normalizeComment(comment)
-  const keyPair = await crypto.subtle.generateKey(
+  const keyPair = await subtle.generateKey(
     {
       name: "RSASSA-PKCS1-v1_5",
-      modulusLength: rsaKeySize,
+      modulusLength: bits,
       publicExponent: new Uint8Array([1, 0, 1]),
       hash: "SHA-256",
     },
     true,
     ["sign", "verify"]
   )
-  const publicJwk = await crypto.subtle.exportKey("jwk", keyPair.publicKey)
-  const privateJwk = await crypto.subtle.exportKey("jwk", keyPair.privateKey)
-  const keyType = "ssh-rsa"
-  const n = base64UrlToBytes(requireJwkField(publicJwk.n))
-  const e = base64UrlToBytes(requireJwkField(publicJwk.e))
-  const d = base64UrlToBytes(requireJwkField(privateJwk.d))
-  const iqmp = base64UrlToBytes(requireJwkField(privateJwk.qi))
-  const p = base64UrlToBytes(requireJwkField(privateJwk.p))
-  const q = base64UrlToBytes(requireJwkField(privateJwk.q))
-  const publicBlob = concatBytes(
-    encodeString(keyType),
-    encodeMpint(e),
-    encodeMpint(n)
-  )
-  const privateSection = buildPrivateSection(
-    concatBytes(
-      encodeString(keyType),
-      encodeMpint(n),
-      encodeMpint(e),
-      encodeMpint(d),
-      encodeMpint(iqmp),
-      encodeMpint(p),
-      encodeMpint(q),
-      encodeString(normalizedComment)
-    ),
-    crypto
-  )
+  const jwk = await subtle.exportKey("jwk", keyPair.privateKey)
+  const exponent = encodeJwkMpint(jwk.e)
+  const modulus = encodeJwkMpint(jwk.n)
 
   return {
-    algorithm: "rsa",
-    keyType,
-    bits: rsaKeySize,
-    comment: normalizedComment,
-    publicKey: formatPublicKey(keyType, publicBlob, normalizedComment),
-    privateKey: buildOpenSshPrivateKey(publicBlob, privateSection),
-    fingerprintSha256: await sha256Fingerprint(publicBlob, crypto.subtle),
+    keyType: "ssh-rsa",
+    bits,
+    publicFields: concatBytes(exponent, modulus),
+    privateFields: concatBytes(
+      modulus,
+      exponent,
+      encodeJwkMpint(jwk.d),
+      encodeJwkMpint(jwk.qi),
+      encodeJwkMpint(jwk.p),
+      encodeJwkMpint(jwk.q)
+    ),
   }
 }
 
-function buildPrivateSection(fields: Uint8Array, crypto: SshKeygenCrypto) {
-  const checkint = randomBytes(4, crypto)
+async function generateEcdsa(
+  curve: EcdsaCurve,
+  subtle: SubtleCrypto
+): Promise<KeyMaterial> {
+  if (!isEcdsaCurve(curve)) {
+    throw new Error("INVALID_ECDSA_CURVE")
+  }
 
-  return addOpenSshPadding(concatBytes(checkint, checkint, fields))
-}
-
-function buildOpenSshPrivateKey(
-  publicBlob: Uint8Array,
-  privateSection: Uint8Array
-) {
-  const blob = concatBytes(
-    textBytes(OPENSSH_PRIVATE_KEY_MAGIC),
-    encodeString("none"),
-    encodeString("none"),
-    encodeBytes(new Uint8Array()),
-    encodeUint32(1),
-    encodeBytes(publicBlob),
-    encodeBytes(privateSection)
+  const keyPair = await subtle.generateKey(
+    { name: "ECDSA", namedCurve: curve },
+    true,
+    ["sign", "verify"]
+  )
+  const jwk = await subtle.exportKey("jwk", keyPair.privateKey)
+  const bits = Number(curve.slice(2))
+  const sshCurve = `nistp${bits}`
+  const publicFields = concatBytes(
+    encodeString(sshCurve),
+    encodeBytes(
+      concatBytes(new Uint8Array([4]), readJwkBytes(jwk.x), readJwkBytes(jwk.y))
+    )
   )
 
-  return wrapPem(OPENSSH_PRIVATE_KEY_LABEL, blob)
+  return {
+    keyType: `ecdsa-sha2-${sshCurve}`,
+    bits,
+    publicFields,
+    privateFields: concatBytes(publicFields, encodeJwkMpint(jwk.d)),
+  }
 }
 
-function formatPublicKey(
-  keyType: SshKeyPair["keyType"],
-  publicBlob: Uint8Array,
-  comment: string
-) {
-  const suffix = comment ? ` ${comment}` : ""
+async function generateHybrid(crypto: KeygenCrypto): Promise<KeyMaterial> {
+  const mldsaSeed = crypto.getRandomValues(new Uint8Array(32))
+  const ed25519Seed = crypto.getRandomValues(new Uint8Array(32))
 
-  return `${keyType} ${bytesToBase64(publicBlob)}${suffix}`
+  try {
+    const mldsa = ml_dsa44.keygen(mldsaSeed)
+    mldsa.secretKey.fill(0)
+    const ed25519PublicKey = await getPublicKeyAsync(ed25519Seed)
+    const publicFields = encodeBytes(
+      concatBytes(mldsa.publicKey, ed25519PublicKey)
+    )
+
+    // OpenSSH 10.6 serializes the composite secret as the two seeds.
+    return {
+      keyType: "ssh-mldsa44-ed25519",
+      publicFields,
+      privateFields: concatBytes(
+        publicFields,
+        encodeBytes(concatBytes(mldsaSeed, ed25519Seed))
+      ),
+    }
+  } finally {
+    mldsaSeed.fill(0)
+    ed25519Seed.fill(0)
+  }
 }
 
-async function sha256Fingerprint(bytes: Uint8Array, subtle: SubtleCrypto) {
-  const digest = await subtle.digest("SHA-256", toArrayBuffer(bytes))
-
-  return `SHA256:${bytesToBase64(new Uint8Array(digest)).replace(/=+$/u, "")}`
-}
-
-function normalizeComment(comment: string) {
-  return comment.trim().replace(/\s+/gu, " ")
-}
-
-function isRsaKeySize(value: number): value is RsaKeySize {
-  return RSA_KEY_SIZES.includes(value as RsaKeySize)
-}
-
-function requireJwkField(value: string | undefined) {
+function readJwkBytes(value: string | undefined) {
   if (!value) {
     throw new Error("INVALID_JWK")
   }
 
-  return value
+  return base64UrlToBytes(value)
 }
 
-type SshKeygenCrypto = Pick<Crypto, "getRandomValues" | "subtle">
-
-function getCrypto(runtime: SshKeygenRuntime) {
-  const crypto = runtime.crypto ?? globalThis.crypto
-
-  if (!crypto?.subtle || typeof crypto.getRandomValues !== "function") {
-    throw new Error("WEB_CRYPTO_UNAVAILABLE")
-  }
-
-  return crypto
+function encodeJwkMpint(value: string | undefined) {
+  return encodeMpint(readJwkBytes(value))
 }
 
-function randomBytes(length: number, crypto: SshKeygenCrypto) {
-  const bytes = new Uint8Array(length)
-  crypto.getRandomValues(bytes)
-  return bytes
-}
-
-export { DEFAULT_RSA_KEY_SIZE, RSA_KEY_SIZES, generateSshKeyPair, isRsaKeySize }
-export type { RsaKeySize, SshKeyAlgorithm, SshKeyPair, SshKeygenRuntime }
+export { generateSshKeyPair }
+export type { SshKeyGenerationOptions, SshKeyPair, SshKeygenRuntime }

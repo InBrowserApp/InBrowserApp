@@ -1,4 +1,4 @@
 {
   "name": "SSH Key Generator",
-  "description": "Generate OpenSSH Ed25519 or RSA key pairs locally with copy-ready public keys, private keys, and SHA-256 fingerprints."
+  "description": "Generate OpenSSH Ed25519, RSA, ECDSA, and post-quantum hybrid keys locally with optional passphrase protection."
 }

@@ -1,4 +1,4 @@
 {
   "name": "SSH Anahtar Oluşturucu",
-  "description": "OpenSSH Ed25519 veya RSA anahtar çiftlerini, kopyalamaya hazır açık anahtarlar, özel anahtarlar ve SHA-256 parmak izleriyle yerel olarak oluşturun."
+  "description": "Ed25519, RSA, ECDSA ve kuantum sonrası hibrit OpenSSH anahtarlarını yerel olarak oluşturun. İsterseniz özel anahtarı parola cümlesiyle koruyun."
 }

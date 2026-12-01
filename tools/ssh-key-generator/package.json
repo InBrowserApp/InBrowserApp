@@ -9,8 +9,10 @@
   },
   "dependencies": {
     "@noble/ed25519": "catalog:",
+    "@noble/post-quantum": "catalog:",
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*"
+    "@workspace/ui": "workspace:*",
+    "bcrypt-pbkdf": "catalog:"
   },
   "peerDependencies": {
     "astro": "catalog:",
