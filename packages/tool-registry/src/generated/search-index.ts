@@ -64864,6 +64864,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "tcx-viewer",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "tcx",
+      "tcx to gpx",
+      "training center xml",
+      "garmin",
+      "gps",
+      "track",
+      "course",
+      "map",
+    ],
+    locales: {
+      ar: {
+        name: "عارض TCX ومحوّل إلى GPX",
+        description:
+          "افتح ملف TCX لنشاط مسجّل أو مسار مخطّط. اعرض مسار GPS وإحصاءات النشاط، وحوّل TCX إلى GPX في متصفحك.",
+      },
+      de: {
+        name: "TCX-Betrachter mit GPX-Konverter",
+        description:
+          "Öffne eine TCX-Aktivität oder -Strecke, sieh dir den GPS-Track und die aufgezeichneten Werte an und wandle TCX im Browser in GPX um.",
+      },
+      en: {
+        name: "TCX Viewer & GPX Converter",
+        description:
+          "Open a TCX activity or course, view its GPS track and activity stats, and convert TCX to GPX in your browser.",
+      },
+      es: {
+        name: "Visor TCX y conversor de TCX a GPX",
+        description:
+          "Abre una actividad o ruta TCX, consulta el trayecto GPS y los datos de la actividad, y convierte archivos TCX a GPX en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse TCX et conversion en GPX",
+        description:
+          "Ouvrez une activité ou un parcours au format TCX, consultez la trace GPS et les statistiques d’activité, puis convertissez le fichier TCX en GPX dans votre navigateur.",
+      },
+      he: {
+        name: "מציג TCX וממיר ל־GPX",
+        description:
+          "פתחו קובץ TCX של פעילות מוקלטת או מסלול מתוכנן, הציגו את מסלול ה־GPS ואת נתוני הפעילות והמירו את הקובץ ל־GPX בדפדפן.",
+      },
+      hi: {
+        name: "TCX व्यूअर और GPX कन्वर्टर",
+        description:
+          "TCX गतिविधि या कोर्स की फ़ाइल खोलें, GPS ट्रैक और गतिविधि के आँकड़े देखें और ब्राउज़र में TCX को GPX में बदलें।",
+      },
+      id: {
+        name: "Penampil TCX dan Konverter ke GPX",
+        description:
+          "Buka berkas aktivitas atau rute TCX, lihat jejak GPS dan statistik aktivitas, lalu konversi TCX ke GPX di browser.",
+      },
+      it: {
+        name: "Visualizzatore TCX e conversione in GPX",
+        description:
+          "Apri un’attività o un percorso in formato TCX, consulta la traccia GPS e le statistiche dell’attività e converti il file TCX in GPX dal browser.",
+      },
+      ja: {
+        name: "TCX ビューアー・GPX 変換",
+        description:
+          "TCX のアクティビティやコースを開いて、GPS トラックや運動の記録を確認できます。TCX から GPX への変換もブラウザー内で行えます。",
+      },
+      ko: {
+        name: "TCX 뷰어 및 GPX 변환기",
+        description:
+          "TCX 활동이나 코스 파일을 열어 GPS 트랙과 운동 기록을 확인하고 브라우저에서 TCX를 GPX로 변환하세요.",
+      },
+      ms: {
+        name: "Pemapar TCX dan Penukar GPX",
+        description:
+          "Buka aktiviti atau laluan TCX, lihat trek GPS dan statistik aktiviti, serta tukar TCX kepada GPX dalam pelayar.",
+      },
+      nl: {
+        name: "TCX-viewer en GPX-converter",
+        description:
+          "Open een activiteit of route in TCX-formaat, bekijk de gps-track en trainingsgegevens en zet TCX om naar GPX in je browser.",
+      },
+      no: {
+        name: "TCX-viser med GPX-eksport",
+        description:
+          "Åpne en aktivitet eller løype i TCX-format, se GPS-sporet og aktivitetsdataene, og konverter TCX til GPX i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka TCX i konwerter do GPX",
+        description:
+          "Otwórz plik TCX z aktywnością lub trasą, zobacz ślad GPS i statystyki aktywności oraz przekonwertuj TCX na GPX w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador TCX e conversor para GPX",
+        description:
+          "Abra uma atividade ou rota TCX, veja a trilha GPS e as estatísticas da atividade e converta arquivos TCX para GPX no navegador.",
+      },
+      ru: {
+        name: "Просмотр TCX и конвертация в GPX",
+        description:
+          "Откройте TCX-файл с тренировкой или маршрутом, просмотрите GPS-трек и показатели тренировки и конвертируйте TCX в GPX в браузере.",
+      },
+      sv: {
+        name: "TCX-visare med GPX-export",
+        description:
+          "Öppna en aktivitet eller bana i TCX-format, se GPS-spåret och aktivitetsdata och konvertera TCX till GPX i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู TCX และแปลงเป็น GPX",
+        description:
+          "เปิดไฟล์กิจกรรมหรือเส้นทาง TCX ดูเส้นทาง GPS และสถิติกิจกรรม พร้อมแปลง TCX เป็น GPX ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "TCX Görüntüleyici ve GPX Dönüştürücü",
+        description:
+          "TCX etkinlik veya parkur dosyasını açın, GPS izini ve etkinlik istatistiklerini inceleyin, TCX dosyanızı tarayıcıda GPX'e dönüştürün.",
+      },
+      vi: {
+        name: "Trình xem TCX và chuyển đổi sang GPX",
+        description:
+          "Mở hoạt động hoặc tuyến đường TCX, xem vệt đường GPS và số liệu hoạt động, rồi chuyển TCX sang GPX trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "TCX 查看器与 GPX 转换器",
+        description:
+          "打开 TCX 活动或路线文件，在浏览器中查看 GPS 轨迹和活动统计数据，并将 TCX 转换为 GPX。",
+      },
+      "zh-TW": {
+        name: "TCX 檢視器與 GPX 轉換器",
+        description:
+          "開啟 TCX 活動或路線檔案，在瀏覽器中查看 GPS 軌跡與活動統計資料，並將 TCX 轉換為 GPX。",
+      },
+    },
+  },
+  {
     slug: "test-email-address-generator",
     category: "random",
     icon: "mails",

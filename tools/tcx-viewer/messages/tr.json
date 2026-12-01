@@ -1,0 +1,20 @@
+{
+  "chooseFile": "TCX dosyası aç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya dosyayı buraya bırak",
+  "privacy": "TCX dosyanız tarayıcınızda kalır.",
+  "example": "Örneği dene",
+  "map": "TCX izi haritası",
+  "fit": "İzin tamamını göster",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır",
+  "loading": "TCX dosyası okunuyor…",
+  "invalid": "Bu TCX dosyası okunamadı. Geçerli bir etkinlik veya parkur dosyası seçin.",
+  "noGps": "Bu dosyada GPS noktası yok. Haritada görüntülemek ve GPX'e aktarmak için GPS noktası gerekir.",
+  "download": "GPX indir",
+  "gpsPoints": "GPS noktaları",
+  "distance": "Kaydedilen mesafe",
+  "duration": "Kaydedilen süre",
+  "heartRate": "Ortalama kalp hızı",
+  "beats": "{value} atım/dk"
+}

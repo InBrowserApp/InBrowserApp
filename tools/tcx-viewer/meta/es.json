@@ -1,0 +1,4 @@
+{
+  "name": "Visor TCX y conversor de TCX a GPX",
+  "description": "Abre una actividad o ruta TCX, consulta el trayecto GPS y los datos de la actividad, y convierte archivos TCX a GPX en tu navegador."
+}

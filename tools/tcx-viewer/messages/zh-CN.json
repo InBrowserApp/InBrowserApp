@@ -1,0 +1,20 @@
+{
+  "chooseFile": "打开 TCX 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到这里",
+  "privacy": "TCX 文件不会离开你的浏览器。",
+  "example": "试用示例",
+  "map": "TCX 轨迹地图",
+  "fit": "缩放至轨迹范围",
+  "zoomIn": "放大",
+  "zoomOut": "缩小",
+  "loading": "正在读取 TCX 文件…",
+  "invalid": "无法读取此 TCX 文件。请选择有效的活动或路线文件。",
+  "noGps": "此文件没有可在地图上显示或导出为 GPX 的 GPS 点。",
+  "download": "下载 GPX",
+  "gpsPoints": "GPS 点数",
+  "distance": "记录的距离",
+  "duration": "记录的时长",
+  "heartRate": "平均心率",
+  "beats": "{value} 次/分"
+}

@@ -2538,6 +2538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "geo",
+    name: "TCX 뷰어 및 GPX 변환기",
+    slug: "tcx-viewer",
+  },
+  {
     category: "random",
     name: "테스트 이메일 주소 생성기",
     slug: "test-email-address-generator",

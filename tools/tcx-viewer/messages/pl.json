@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Otwórz plik TCX",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub przeciągnij go tutaj",
+  "privacy": "Plik TCX pozostaje w Twojej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "map": "Mapa śladu TCX",
+  "fit": "Dopasuj widok do śladu",
+  "zoomIn": "Przybliż",
+  "zoomOut": "Oddal",
+  "loading": "Odczytywanie pliku TCX…",
+  "invalid": "Nie udało się odczytać pliku TCX. Wybierz prawidłowy plik aktywności lub trasy.",
+  "noGps": "W tym pliku nie ma punktów GPS, które można wyświetlić na mapie lub wyeksportować do GPX.",
+  "download": "Pobierz GPX",
+  "gpsPoints": "Punkty GPS",
+  "distance": "Zarejestrowany dystans",
+  "duration": "Zarejestrowany czas",
+  "heartRate": "Średnie tętno",
+  "beats": "{value} uderzeń/min"
+}

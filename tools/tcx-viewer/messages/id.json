@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka berkas TCX",
+  "changeFile": "Ganti berkas",
+  "dropHint": "atau seret ke sini",
+  "privacy": "Berkas TCX tetap di browser Anda.",
+  "example": "Coba contoh",
+  "map": "Peta jejak TCX",
+  "fit": "Tampilkan seluruh jejak",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil",
+  "loading": "Membaca berkas TCX…",
+  "invalid": "Berkas TCX ini tidak dapat dibaca. Pilih berkas aktivitas atau rute yang valid.",
+  "noGps": "Berkas ini tidak berisi titik GPS untuk ditampilkan di peta atau diekspor ke GPX.",
+  "download": "Unduh GPX",
+  "gpsPoints": "Titik GPS",
+  "distance": "Jarak yang terekam",
+  "duration": "Durasi yang terekam",
+  "heartRate": "Rata-rata detak jantung",
+  "beats": "{value} bpm"
+}

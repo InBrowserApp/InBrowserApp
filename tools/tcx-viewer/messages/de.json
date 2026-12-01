@@ -1,0 +1,20 @@
+{
+  "chooseFile": "TCX-Datei öffnen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "oder hierher ziehen",
+  "privacy": "Deine TCX-Datei bleibt in deinem Browser.",
+  "example": "Beispiel ausprobieren",
+  "map": "Karte mit TCX-Track",
+  "fit": "Gesamten Track anzeigen",
+  "zoomIn": "Vergrößern",
+  "zoomOut": "Verkleinern",
+  "loading": "TCX-Datei wird gelesen …",
+  "invalid": "Die TCX-Datei konnte nicht gelesen werden. Wähle eine gültige Aktivitäts- oder Streckendatei.",
+  "noGps": "Für die Kartenansicht und den GPX-Export braucht die Datei GPS-Punkte.",
+  "download": "GPX herunterladen",
+  "gpsPoints": "GPS-Punkte",
+  "distance": "Aufgezeichnete Distanz",
+  "duration": "Aufgezeichnete Dauer",
+  "heartRate": "Durchschnittliche Herzfrequenz",
+  "beats": "{value} bpm"
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Mở tệp TCX",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả tệp vào đây",
+  "privacy": "Tệp TCX của bạn không rời khỏi trình duyệt.",
+  "example": "Dùng thử ví dụ",
+  "map": "Bản đồ vệt đường TCX",
+  "fit": "Hiển thị toàn bộ vệt đường",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ",
+  "loading": "Đang đọc tệp TCX…",
+  "invalid": "Không thể đọc tệp TCX này. Hãy chọn tệp hoạt động hoặc tuyến đường hợp lệ.",
+  "noGps": "Tệp này không có điểm GPS để hiển thị trên bản đồ hoặc xuất sang GPX.",
+  "download": "Tải GPX",
+  "gpsPoints": "Số điểm GPS",
+  "distance": "Quãng đường đã ghi",
+  "duration": "Thời gian đã ghi",
+  "heartRate": "Nhịp tim trung bình",
+  "beats": "{value} nhịp/phút"
+}

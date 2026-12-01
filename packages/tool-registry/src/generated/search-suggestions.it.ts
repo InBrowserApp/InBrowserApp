@@ -2538,6 +2538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "geo",
+    name: "Visualizzatore TCX e conversione in GPX",
+    slug: "tcx-viewer",
+  },
+  {
     category: "random",
     name: "Generatore di indirizzi email di prova",
     slug: "test-email-address-generator",
