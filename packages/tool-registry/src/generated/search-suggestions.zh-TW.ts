@@ -2143,6 +2143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "銷售稅與加值稅計算機",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "螢幕錄影器",
     slug: "screen-recorder",

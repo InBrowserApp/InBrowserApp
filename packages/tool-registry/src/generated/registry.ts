@@ -55801,6 +55801,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["file-type-detector"],
   },
   {
+    slug: "sales-tax-calculator",
+    category: "misc",
+    icon: "calculator",
+    tags: [
+      "sales tax",
+      "VAT",
+      "GST",
+      "tax inclusive",
+      "tax exclusive",
+      "reverse tax",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ضريبة المبيعات والقيمة المضافة",
+        description:
+          "أضف ضريبة المبيعات أو ضريبة القيمة المضافة أو ضريبة السلع والخدمات إلى السعر، أو استخرجها من المبلغ الإجمالي. أدخل نسبة الضريبة لعرض السعر قبل الضريبة ومبلغها والسعر الشامل لها.",
+      },
+      de: {
+        name: "Mehrwertsteuer-Rechner",
+        description:
+          "Berechne Nettopreis, Bruttopreis und Steuerbetrag für Mehrwertsteuer, GST oder eine andere Verkaufssteuer. Gib dazu den Preis und den passenden Steuersatz ein.",
+      },
+      en: {
+        name: "Sales Tax & VAT Calculator",
+        description:
+          "Add sales tax, VAT, or GST to a price, or remove it from the total. Enter your tax rate to see the price before tax, tax amount, and price including tax.",
+      },
+      es: {
+        name: "Calculadora de IVA e impuestos sobre ventas",
+        description:
+          "Añade el IVA, el GST u otro impuesto sobre las ventas a un precio, o retíralo del total. Introduce el tipo impositivo para ver el precio sin impuesto, el importe del impuesto y el precio final.",
+      },
+      fr: {
+        name: "Calculateur de TVA et taxes de vente",
+        description:
+          "Ajoutez la TVA, la TPS ou une autre taxe de vente à un prix, ou retirez-la du total. Saisissez le taux pour afficher le prix HT, le montant de la taxe et le prix TTC.",
+      },
+      he: {
+        name: "מחשבון מע״מ ומס מכירה",
+        description:
+          "הוסיפו מע״מ, מס מכירה או מס סחורות ושירותים למחיר, או הסירו אותו מהסכום הכולל. הזינו את שיעור המס כדי לראות את המחיר לפני מס, סכום המס והמחיר כולל מס.",
+      },
+      hi: {
+        name: "GST, वैट और बिक्री कर कैलकुलेटर",
+        description:
+          "कीमत में बिक्री कर, वैट या GST जोड़ें या कुल कीमत से कर निकालें। कर की दर डालकर कर से पहले की कीमत, कर राशि और कर सहित कीमत देखें।",
+      },
+      id: {
+        name: "Kalkulator Pajak Penjualan dan PPN",
+        description:
+          "Tambahkan pajak penjualan, PPN (VAT), atau GST ke harga, atau pisahkan pajak dari harga total. Masukkan tarif untuk melihat harga sebelum pajak, jumlah pajak, dan harga termasuk pajak.",
+      },
+      it: {
+        name: "Calcolatore IVA e imposte sulle vendite",
+        description:
+          "Aggiungi o scorpora l’IVA, la GST o un’altra imposta sulle vendite. Inserisci l’aliquota per vedere il prezzo al netto dell’imposta, l’importo dell’imposta e il prezzo finale.",
+      },
+      ja: {
+        name: "販売税・付加価値税計算ツール",
+        description:
+          "入力した税率で価格に販売税・VAT・GSTを加算するか、税込価格から税額を求めます。税抜価格、税額、税込価格を確認できます。",
+      },
+      ko: {
+        name: "판매세·부가가치세 계산기",
+        description:
+          "입력한 세율로 가격에 판매세, VAT 또는 GST를 더하거나 포함된 세금을 분리합니다. 세금 제외 가격, 세액, 세금 포함 가격을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Cukai Jualan dan VAT",
+        description:
+          "Tambah cukai jualan, VAT atau GST pada harga, atau keluarkan cukai daripada jumlah harga. Masukkan kadar cukai untuk melihat harga sebelum cukai, amaun cukai dan harga termasuk cukai.",
+      },
+      nl: {
+        name: "Btw-calculator",
+        description:
+          "Tel btw, GST of een andere verkoopbelasting bij een prijs op of reken die uit het totaal. Vul het belastingtarief in en bekijk de prijs exclusief belasting, het belastingbedrag en de prijs inclusief belasting.",
+      },
+      no: {
+        name: "MVA-kalkulator",
+        description:
+          "Legg til eller trekk ut merverdiavgift, GST eller annen omsetningsavgift. Oppgi avgiftssatsen for å se prisen før avgift, avgiftsbeløpet og prisen inkludert avgift.",
+      },
+      pl: {
+        name: "Kalkulator VAT i podatku od sprzedaży",
+        description:
+          "Dolicz lub wyodrębnij VAT, podatek od sprzedaży albo GST. Wpisz stawkę, aby obliczyć cenę netto, kwotę podatku i cenę brutto.",
+      },
+      pt: {
+        name: "Calculadora de impostos sobre vendas e IVA",
+        description:
+          "Adicione IVA, GST ou outro imposto sobre vendas a um preço ou retire o valor do imposto do total. Informe a alíquota para ver o preço sem imposto, o imposto e o preço final.",
+      },
+      ru: {
+        name: "Калькулятор НДС и налога с продаж",
+        description:
+          "Начислите НДС, налог с продаж или GST либо выделите налог из итоговой суммы. Введите ставку, чтобы узнать цену без налога, сумму налога и итог.",
+      },
+      sv: {
+        name: "Momskalkylator",
+        description:
+          "Lägg till eller räkna bort moms, GST eller annan försäljningsskatt. Ange skattesatsen för att se priset exklusive skatt, skattebeloppet och priset inklusive skatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณราคาก่อนและหลังรวมภาษี",
+        description:
+          "บวกภาษีการขาย VAT หรือ GST เข้ากับราคา หรือถอดภาษีออกจากราคารวม ระบุอัตราภาษีเพื่อดูราคาก่อนภาษี จำนวนภาษี และราคารวมภาษี",
+      },
+      tr: {
+        name: "KDV ve Satış Vergisi Hesaplayıcı",
+        description:
+          "Fiyata satış vergisi, KDV veya GST ekleyin ya da vergiyi toplamdan çıkarın. Vergi oranınızı girerek vergi hariç fiyatı, vergi tutarını ve vergi dahil fiyatı görün.",
+      },
+      vi: {
+        name: "Tính giá trước thuế và giá đã gồm thuế",
+        description:
+          "Cộng hoặc tách thuế bán hàng, thuế GTGT (VAT) hay GST. Nhập thuế suất để xem giá chưa thuế, tiền thuế và giá đã gồm thuế.",
+      },
+      "zh-CN": {
+        name: "销售税与增值税计算器",
+        description:
+          "根据输入的税率为价格加税，或从含税总价中拆出销售税、增值税或 GST，查看不含税价格、税额和含税价格。",
+      },
+      "zh-TW": {
+        name: "銷售稅與加值稅計算機",
+        description:
+          "根據輸入的稅率為價格加稅，或從含稅總價中拆出銷售稅、加值稅或 GST，查看未稅價格、稅額和含稅價格。",
+      },
+    },
+    relatedGroups: ["financial-calculators"],
+    relatedTools: ["gross-margin-markup-calculator", "eu-vat-number-validator"],
+  },
+  {
     slug: "screen-recorder",
     category: "video",
     icon: "video",
@@ -126914,6 +127046,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["object-storage"],
     relatedTools: ["file-type-detector"],
+  },
+  "sales-tax-calculator": {
+    slug: "sales-tax-calculator",
+    category: "misc",
+    icon: "calculator",
+    tags: [
+      "sales tax",
+      "VAT",
+      "GST",
+      "tax inclusive",
+      "tax exclusive",
+      "reverse tax",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ضريبة المبيعات والقيمة المضافة",
+        description:
+          "أضف ضريبة المبيعات أو ضريبة القيمة المضافة أو ضريبة السلع والخدمات إلى السعر، أو استخرجها من المبلغ الإجمالي. أدخل نسبة الضريبة لعرض السعر قبل الضريبة ومبلغها والسعر الشامل لها.",
+      },
+      de: {
+        name: "Mehrwertsteuer-Rechner",
+        description:
+          "Berechne Nettopreis, Bruttopreis und Steuerbetrag für Mehrwertsteuer, GST oder eine andere Verkaufssteuer. Gib dazu den Preis und den passenden Steuersatz ein.",
+      },
+      en: {
+        name: "Sales Tax & VAT Calculator",
+        description:
+          "Add sales tax, VAT, or GST to a price, or remove it from the total. Enter your tax rate to see the price before tax, tax amount, and price including tax.",
+      },
+      es: {
+        name: "Calculadora de IVA e impuestos sobre ventas",
+        description:
+          "Añade el IVA, el GST u otro impuesto sobre las ventas a un precio, o retíralo del total. Introduce el tipo impositivo para ver el precio sin impuesto, el importe del impuesto y el precio final.",
+      },
+      fr: {
+        name: "Calculateur de TVA et taxes de vente",
+        description:
+          "Ajoutez la TVA, la TPS ou une autre taxe de vente à un prix, ou retirez-la du total. Saisissez le taux pour afficher le prix HT, le montant de la taxe et le prix TTC.",
+      },
+      he: {
+        name: "מחשבון מע״מ ומס מכירה",
+        description:
+          "הוסיפו מע״מ, מס מכירה או מס סחורות ושירותים למחיר, או הסירו אותו מהסכום הכולל. הזינו את שיעור המס כדי לראות את המחיר לפני מס, סכום המס והמחיר כולל מס.",
+      },
+      hi: {
+        name: "GST, वैट और बिक्री कर कैलकुलेटर",
+        description:
+          "कीमत में बिक्री कर, वैट या GST जोड़ें या कुल कीमत से कर निकालें। कर की दर डालकर कर से पहले की कीमत, कर राशि और कर सहित कीमत देखें।",
+      },
+      id: {
+        name: "Kalkulator Pajak Penjualan dan PPN",
+        description:
+          "Tambahkan pajak penjualan, PPN (VAT), atau GST ke harga, atau pisahkan pajak dari harga total. Masukkan tarif untuk melihat harga sebelum pajak, jumlah pajak, dan harga termasuk pajak.",
+      },
+      it: {
+        name: "Calcolatore IVA e imposte sulle vendite",
+        description:
+          "Aggiungi o scorpora l’IVA, la GST o un’altra imposta sulle vendite. Inserisci l’aliquota per vedere il prezzo al netto dell’imposta, l’importo dell’imposta e il prezzo finale.",
+      },
+      ja: {
+        name: "販売税・付加価値税計算ツール",
+        description:
+          "入力した税率で価格に販売税・VAT・GSTを加算するか、税込価格から税額を求めます。税抜価格、税額、税込価格を確認できます。",
+      },
+      ko: {
+        name: "판매세·부가가치세 계산기",
+        description:
+          "입력한 세율로 가격에 판매세, VAT 또는 GST를 더하거나 포함된 세금을 분리합니다. 세금 제외 가격, 세액, 세금 포함 가격을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Cukai Jualan dan VAT",
+        description:
+          "Tambah cukai jualan, VAT atau GST pada harga, atau keluarkan cukai daripada jumlah harga. Masukkan kadar cukai untuk melihat harga sebelum cukai, amaun cukai dan harga termasuk cukai.",
+      },
+      nl: {
+        name: "Btw-calculator",
+        description:
+          "Tel btw, GST of een andere verkoopbelasting bij een prijs op of reken die uit het totaal. Vul het belastingtarief in en bekijk de prijs exclusief belasting, het belastingbedrag en de prijs inclusief belasting.",
+      },
+      no: {
+        name: "MVA-kalkulator",
+        description:
+          "Legg til eller trekk ut merverdiavgift, GST eller annen omsetningsavgift. Oppgi avgiftssatsen for å se prisen før avgift, avgiftsbeløpet og prisen inkludert avgift.",
+      },
+      pl: {
+        name: "Kalkulator VAT i podatku od sprzedaży",
+        description:
+          "Dolicz lub wyodrębnij VAT, podatek od sprzedaży albo GST. Wpisz stawkę, aby obliczyć cenę netto, kwotę podatku i cenę brutto.",
+      },
+      pt: {
+        name: "Calculadora de impostos sobre vendas e IVA",
+        description:
+          "Adicione IVA, GST ou outro imposto sobre vendas a um preço ou retire o valor do imposto do total. Informe a alíquota para ver o preço sem imposto, o imposto e o preço final.",
+      },
+      ru: {
+        name: "Калькулятор НДС и налога с продаж",
+        description:
+          "Начислите НДС, налог с продаж или GST либо выделите налог из итоговой суммы. Введите ставку, чтобы узнать цену без налога, сумму налога и итог.",
+      },
+      sv: {
+        name: "Momskalkylator",
+        description:
+          "Lägg till eller räkna bort moms, GST eller annan försäljningsskatt. Ange skattesatsen för att se priset exklusive skatt, skattebeloppet och priset inklusive skatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณราคาก่อนและหลังรวมภาษี",
+        description:
+          "บวกภาษีการขาย VAT หรือ GST เข้ากับราคา หรือถอดภาษีออกจากราคารวม ระบุอัตราภาษีเพื่อดูราคาก่อนภาษี จำนวนภาษี และราคารวมภาษี",
+      },
+      tr: {
+        name: "KDV ve Satış Vergisi Hesaplayıcı",
+        description:
+          "Fiyata satış vergisi, KDV veya GST ekleyin ya da vergiyi toplamdan çıkarın. Vergi oranınızı girerek vergi hariç fiyatı, vergi tutarını ve vergi dahil fiyatı görün.",
+      },
+      vi: {
+        name: "Tính giá trước thuế và giá đã gồm thuế",
+        description:
+          "Cộng hoặc tách thuế bán hàng, thuế GTGT (VAT) hay GST. Nhập thuế suất để xem giá chưa thuế, tiền thuế và giá đã gồm thuế.",
+      },
+      "zh-CN": {
+        name: "销售税与增值税计算器",
+        description:
+          "根据输入的税率为价格加税，或从含税总价中拆出销售税、增值税或 GST，查看不含税价格、税额和含税价格。",
+      },
+      "zh-TW": {
+        name: "銷售稅與加值稅計算機",
+        description:
+          "根據輸入的稅率為價格加稅，或從含稅總價中拆出銷售稅、加值稅或 GST，查看未稅價格、稅額和含稅價格。",
+      },
+    },
+    relatedGroups: ["financial-calculators"],
+    relatedTools: ["gross-margin-markup-calculator", "eu-vat-number-validator"],
   },
   "screen-recorder": {
     slug: "screen-recorder",

@@ -1,0 +1,17 @@
+{
+  "conversion": "変換方法",
+  "addTax": "税を加算",
+  "removeTax": "税込から税抜へ",
+  "beforeTax": "税抜価格",
+  "includingTax": "税込価格",
+  "taxRate": "税率（%）",
+  "decimalPlaces": "小数点以下の桁数",
+  "breakdown": "価格の内訳",
+  "taxAmount": "税額",
+  "priceError": "ゼロ以上の価格を入力してください。",
+  "rateError": "ゼロ以上の税率を入力してください。",
+  "emptyResult": "内訳を見るには価格と税率を入力してください。",
+  "copyResult": "換算後の価格をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした"
+}

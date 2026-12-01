@@ -1,0 +1,17 @@
+{
+  "conversion": "換算方式",
+  "addTax": "加稅",
+  "removeTax": "反算未稅價格",
+  "beforeTax": "未稅價格",
+  "includingTax": "含稅價格",
+  "taxRate": "稅率（%）",
+  "decimalPlaces": "小數位數",
+  "breakdown": "價格明細",
+  "taxAmount": "稅額",
+  "priceError": "請輸入大於或等於零的價格。",
+  "rateError": "請輸入大於或等於零的稅率。",
+  "emptyResult": "請輸入價格和稅率以查看明細。",
+  "copyResult": "複製換算後的價格",
+  "copied": "已複製",
+  "copyFailed": "複製失敗"
+}

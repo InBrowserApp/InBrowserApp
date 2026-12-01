@@ -1,0 +1,17 @@
+{
+  "conversion": "Conversion",
+  "addTax": "Ajouter la taxe",
+  "removeTax": "Retirer la taxe",
+  "beforeTax": "Prix HT",
+  "includingTax": "Prix TTC",
+  "taxRate": "Taux de taxe (%)",
+  "decimalPlaces": "Décimales",
+  "breakdown": "Détail du prix",
+  "taxAmount": "Montant de la taxe",
+  "priceError": "Saisissez un prix supérieur ou égal à zéro.",
+  "rateError": "Saisissez un taux supérieur ou égal à zéro.",
+  "emptyResult": "Saisissez un prix et un taux de taxe pour afficher le détail.",
+  "copyResult": "Copier le prix converti",
+  "copied": "Prix copié",
+  "copyFailed": "Copie impossible"
+}

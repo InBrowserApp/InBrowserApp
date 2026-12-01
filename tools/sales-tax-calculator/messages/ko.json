@@ -1,0 +1,17 @@
+{
+  "conversion": "변환 방식",
+  "addTax": "세금 더하기",
+  "removeTax": "포함된 세금 빼기",
+  "beforeTax": "세금 제외 가격",
+  "includingTax": "세금 포함 가격",
+  "taxRate": "세율(%)",
+  "decimalPlaces": "소수 자릿수",
+  "breakdown": "가격 내역",
+  "taxAmount": "세액",
+  "priceError": "0 이상의 가격을 입력하세요.",
+  "rateError": "0 이상의 세율을 입력하세요.",
+  "emptyResult": "가격 내역을 보려면 가격과 세율을 입력하세요.",
+  "copyResult": "변환된 가격 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사하지 못했습니다"
+}

@@ -2143,6 +2143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "Momskalkylator",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "Skärminspelare",
     slug: "screen-recorder",

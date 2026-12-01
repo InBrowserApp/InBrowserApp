@@ -2143,6 +2143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "Kalkulator Cukai Jualan dan VAT",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "Perakam Skrin",
     slug: "screen-recorder",

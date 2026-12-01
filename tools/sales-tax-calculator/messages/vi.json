@@ -1,0 +1,17 @@
+{
+  "conversion": "Cách quy đổi",
+  "addTax": "Cộng thuế",
+  "removeTax": "Tách thuế",
+  "beforeTax": "Giá chưa thuế",
+  "includingTax": "Giá đã gồm thuế",
+  "taxRate": "Thuế suất (%)",
+  "decimalPlaces": "Số chữ số thập phân",
+  "breakdown": "Chi tiết giá",
+  "taxAmount": "Tiền thuế",
+  "priceError": "Nhập giá từ 0 trở lên.",
+  "rateError": "Nhập thuế suất từ 0 trở lên.",
+  "emptyResult": "Nhập giá và thuế suất để xem chi tiết.",
+  "copyResult": "Sao chép giá đã quy đổi",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được"
+}

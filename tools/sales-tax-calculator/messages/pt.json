@@ -1,0 +1,17 @@
+{
+  "conversion": "Conversão",
+  "addTax": "Adicionar imposto",
+  "removeTax": "Retirar imposto",
+  "beforeTax": "Preço sem imposto",
+  "includingTax": "Preço com imposto",
+  "taxRate": "Alíquota (%)",
+  "decimalPlaces": "Casas decimais",
+  "breakdown": "Detalhamento do preço",
+  "taxAmount": "Valor do imposto",
+  "priceError": "Informe um preço igual ou maior que zero.",
+  "rateError": "Informe uma alíquota igual ou maior que zero.",
+  "emptyResult": "Informe o preço e a alíquota para ver o detalhamento.",
+  "copyResult": "Copiar preço convertido",
+  "copied": "Preço copiado",
+  "copyFailed": "Não foi possível copiar"
+}

@@ -1,0 +1,17 @@
+{
+  "conversion": "Omräkning",
+  "addTax": "Lägg till moms",
+  "removeTax": "Räkna bort moms",
+  "beforeTax": "Pris exkl. moms",
+  "includingTax": "Pris inkl. moms",
+  "taxRate": "Momssats (%)",
+  "decimalPlaces": "Decimaler",
+  "breakdown": "Prisuppdelning",
+  "taxAmount": "Momsbelopp",
+  "priceError": "Ange ett pris på noll eller mer.",
+  "rateError": "Ange en momssats på noll eller mer.",
+  "emptyResult": "Ange pris och momssats för att se prisuppdelningen.",
+  "copyResult": "Kopiera omräknat pris",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

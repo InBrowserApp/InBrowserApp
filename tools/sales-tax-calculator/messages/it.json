@@ -1,0 +1,17 @@
+{
+  "conversion": "Conversione",
+  "addTax": "Aggiungi imposta",
+  "removeTax": "Scorpora imposta",
+  "beforeTax": "Prezzo senza imposta",
+  "includingTax": "Prezzo con imposta",
+  "taxRate": "Aliquota (%)",
+  "decimalPlaces": "Decimali",
+  "breakdown": "Dettaglio del prezzo",
+  "taxAmount": "Importo dell’imposta",
+  "priceError": "Inserisci un prezzo pari o superiore a zero.",
+  "rateError": "Inserisci un’aliquota pari o superiore a zero.",
+  "emptyResult": "Inserisci il prezzo e l’aliquota per vedere il dettaglio.",
+  "copyResult": "Copia prezzo convertito",
+  "copied": "Prezzo copiato",
+  "copyFailed": "Impossibile copiare"
+}

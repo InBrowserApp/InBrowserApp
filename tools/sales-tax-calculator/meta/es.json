@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de IVA e impuestos sobre ventas",
+  "description": "Añade el IVA, el GST u otro impuesto sobre las ventas a un precio, o retíralo del total. Introduce el tipo impositivo para ver el precio sin impuesto, el importe del impuesto y el precio final."
+}

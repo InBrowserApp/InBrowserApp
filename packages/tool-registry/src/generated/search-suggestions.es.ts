@@ -2143,6 +2143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "Calculadora de IVA e impuestos sobre ventas",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "Grabador de pantalla",
     slug: "screen-recorder",

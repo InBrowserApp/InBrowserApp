@@ -1,0 +1,17 @@
+{
+  "conversion": "Penukaran",
+  "addTax": "Tambah cukai",
+  "removeTax": "Keluarkan cukai",
+  "beforeTax": "Harga sebelum cukai",
+  "includingTax": "Harga termasuk cukai",
+  "taxRate": "Kadar cukai (%)",
+  "decimalPlaces": "Tempat perpuluhan",
+  "breakdown": "Pecahan harga",
+  "taxAmount": "Amaun cukai",
+  "priceError": "Masukkan harga sifar atau lebih.",
+  "rateError": "Masukkan kadar cukai sifar atau lebih.",
+  "emptyResult": "Masukkan harga dan kadar cukai untuk melihat pecahannya.",
+  "copyResult": "Salin harga selepas penukaran",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

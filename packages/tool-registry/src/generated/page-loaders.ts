@@ -529,6 +529,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "rtf-to-pdf-converter": () => import("@tool/rtf-to-pdf-converter/page"),
   "rtf-viewer": () => import("@tool/rtf-viewer/page"),
   "s3-file-manager": () => import("@tool/s3-file-manager/page"),
+  "sales-tax-calculator": () => import("@tool/sales-tax-calculator/page"),
   "screen-recorder": () => import("@tool/screen-recorder/page"),
   "scrypt-key-derivation": () => import("@tool/scrypt-key-derivation/page"),
   "serial-terminal": () => import("@tool/serial-terminal/page"),

@@ -2143,6 +2143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "Калькулятор НДС и налога с продаж",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "Запись экрана",
     slug: "screen-recorder",

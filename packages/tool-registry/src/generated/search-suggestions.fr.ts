@@ -2143,6 +2143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "Calculateur de TVA et taxes de vente",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "Enregistreur d'écran",
     slug: "screen-recorder",

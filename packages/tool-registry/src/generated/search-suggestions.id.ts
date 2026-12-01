@@ -2143,6 +2143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "Kalkulator Pajak Penjualan dan PPN",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "Perekam Layar",
     slug: "screen-recorder",

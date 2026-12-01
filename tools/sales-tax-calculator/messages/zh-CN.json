@@ -1,0 +1,17 @@
+{
+  "conversion": "转换方式",
+  "addTax": "加税",
+  "removeTax": "反算不含税价格",
+  "beforeTax": "不含税价格",
+  "includingTax": "含税价格",
+  "taxRate": "税率（%）",
+  "decimalPlaces": "小数位数",
+  "breakdown": "价格明细",
+  "taxAmount": "税额",
+  "priceError": "请输入大于或等于零的价格。",
+  "rateError": "请输入大于或等于零的税率。",
+  "emptyResult": "请输入价格和税率以查看明细。",
+  "copyResult": "复制换算后的价格",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}

@@ -2143,6 +2143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "מחשבון מע״מ ומס מכירה",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "מקליט מסך",
     slug: "screen-recorder",

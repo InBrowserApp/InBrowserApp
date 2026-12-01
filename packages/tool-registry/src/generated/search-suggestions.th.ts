@@ -2143,6 +2143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "เครื่องคำนวณราคาก่อนและหลังรวมภาษี",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "เครื่องบันทึกหน้าจอ",
     slug: "screen-recorder",
