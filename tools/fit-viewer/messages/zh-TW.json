@@ -1,0 +1,20 @@
+{
+  "chooseFile": "開啟 FIT 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖放到這裡",
+  "privacy": "FIT 檔案不會離開你的瀏覽器。",
+  "example": "試用範例",
+  "map": "FIT 軌跡地圖",
+  "fit": "縮放至軌跡範圍",
+  "zoomIn": "放大",
+  "zoomOut": "縮小",
+  "loading": "正在讀取 FIT 檔案…",
+  "invalid": "無法讀取這個 FIT 檔案。請選擇有效的活動或路線檔案。",
+  "noGps": "這個檔案沒有可在地圖上顯示或匯出為 GPX 的 GPS 點。",
+  "download": "下載 GPX",
+  "gpsPoints": "GPS 點數",
+  "distance": "記錄的距離",
+  "duration": "計時器時間",
+  "heartRate": "平均心率",
+  "beats": "{value} 下／分"
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka fail FIT",
+  "changeFile": "Tukar fail",
+  "dropHint": "atau lepaskan fail di sini",
+  "privacy": "Fail FIT anda kekal dalam pelayar.",
+  "example": "Cuba contoh",
+  "map": "Peta trek FIT",
+  "fit": "Papar seluruh trek",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar",
+  "loading": "Membaca fail FIT…",
+  "invalid": "Fail FIT ini tidak dapat dibaca. Pilih fail aktiviti atau laluan yang sah.",
+  "noGps": "Fail ini tiada titik GPS untuk dipaparkan pada peta atau dieksport ke GPX.",
+  "download": "Muat turun GPX",
+  "gpsPoints": "Titik GPS",
+  "distance": "Jarak direkodkan",
+  "duration": "Tempoh pemasa",
+  "heartRate": "Purata kadar denyutan jantung",
+  "beats": "{value} denyutan/min"
+}

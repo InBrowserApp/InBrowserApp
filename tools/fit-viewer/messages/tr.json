@@ -1,0 +1,20 @@
+{
+  "chooseFile": "FIT dosyası aç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya dosyayı buraya bırak",
+  "privacy": "FIT dosyanız tarayıcınızda kalır.",
+  "example": "Örneği dene",
+  "map": "FIT izi haritası",
+  "fit": "İzin tamamını göster",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır",
+  "loading": "FIT dosyası okunuyor…",
+  "invalid": "Bu FIT dosyası okunamadı. Geçerli bir etkinlik veya parkur dosyası seçin.",
+  "noGps": "Bu dosyada GPS noktası yok. Haritada görüntülemek ve GPX'e aktarmak için GPS noktası gerekir.",
+  "download": "GPX indir",
+  "gpsPoints": "GPS noktaları",
+  "distance": "Kaydedilen mesafe",
+  "duration": "Zamanlayıcı süresi",
+  "heartRate": "Ortalama kalp hızı",
+  "beats": "{value} atım/dk"
+}
