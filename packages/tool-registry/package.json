@@ -269,6 +269,7 @@
     "@tool/image-to-png-converter": "workspace:*",
     "@tool/image-to-text-converter": "workspace:*",
     "@tool/image-to-webp-converter": "workspace:*",
+    "@tool/image-vectorizer": "workspace:*",
     "@tool/image-viewer": "workspace:*",
     "@tool/image-watermark": "workspace:*",
     "@tool/images-to-cbz-converter": "workspace:*",

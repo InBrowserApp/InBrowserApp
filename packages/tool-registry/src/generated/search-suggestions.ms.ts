@@ -1314,6 +1314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Tukar Imej kepada Vektor SVG",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "Pemapar Imej",
     slug: "image-viewer",
   },

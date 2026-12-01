@@ -1314,6 +1314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "וקטוריזציה של תמונות",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "מציג תמונות",
     slug: "image-viewer",
   },

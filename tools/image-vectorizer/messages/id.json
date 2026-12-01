@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "dropHint": "atau letakkan gambar di sini",
+  "loadError": "Gambar ini tidak dapat dibuka. Coba berkas PNG, JPG, atau WebP.",
+  "original": "Asli",
+  "result": "Pratinjau vektor",
+  "traceMode": "Mode penjiplakan",
+  "color": "Warna",
+  "monochrome": "Hitam putih",
+  "detail": "Detail",
+  "threshold": "Ambang",
+  "trace": "Jiplak gambar",
+  "tracing": "Menjiplak gambar…",
+  "cancel": "Batal",
+  "download": "Unduh SVG",
+  "traceError": "Gambar ini tidak dapat dijiplak. Coba gambar yang lebih sederhana atau kurangi detail.",
+  "emptyTrace": "Tidak ada bentuk yang ditemukan. Coba ambang lain atau gunakan mode Warna."
+}

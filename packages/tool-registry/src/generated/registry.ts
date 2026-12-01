@@ -34297,6 +34297,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-to-avif-converter", "batch-image-converter"],
   },
   {
+    slug: "image-vectorizer",
+    category: "image",
+    icon: "file-pen-line",
+    tags: ["image", "vector", "trace", "svg", "png", "jpg", "webp", "logo"],
+    locales: {
+      ar: {
+        name: "تحويل الصور إلى رسوم متجهية",
+        description:
+          "حوّل صور PNG أو JPG أو WebP إلى مسارات SVG قابلة للتحرير. تتبّع الشعارات والأيقونات والرسوم الخطّية بالألوان أو بالأبيض والأسود، ثم قارن النتيجة ونزّلها من متصفحك.",
+      },
+      de: {
+        name: "Bild vektorisieren",
+        description:
+          "Wandle PNG, JPG oder WebP in bearbeitbare SVG-Pfade um. Zeichne Logos, Symbole und Strichzeichnungen farbig oder schwarzweiß nach, vergleiche das Ergebnis und lade es im Browser herunter.",
+      },
+      en: {
+        name: "Image Vectorizer",
+        description:
+          "Vectorize PNG, JPG, or WebP into editable SVG paths. Trace logos, icons, and line art in color or black and white, then compare and download locally.",
+      },
+      es: {
+        name: "Vectorizar imagen",
+        description:
+          "Convierte PNG, JPG o WebP en trazados SVG editables. Vectoriza logotipos, iconos y dibujos de líneas en color o en blanco y negro, compara el resultado y descárgalo en tu navegador.",
+      },
+      fr: {
+        name: "Vectoriser une image",
+        description:
+          "Convertissez un PNG, JPG ou WebP en tracés SVG modifiables. Vectorisez logos, icônes et dessins au trait en couleur ou en noir et blanc, puis comparez et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "וקטוריזציה של תמונות",
+        description:
+          "המירו תמונות PNG,‏ JPG או WebP לנתיבי SVG שאפשר לערוך. המירו לוגואים, סמלים ואיורי קו בצבע או בשחור ולבן, השוו והורידו את התוצאה ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "इमेज वेक्टराइज़र",
+        description:
+          "PNG, JPG या WebP इमेज को एडिट करने योग्य SVG पाथ में बदलें। लोगो, आइकन और लाइन आर्ट को रंगीन या ब्लैक ऐंड व्हाइट में ट्रेस करें, फिर ब्राउज़र में ही नतीजा देखें और डाउनलोड करें।",
+      },
+      id: {
+        name: "Vektorisasi Gambar",
+        description:
+          "Ubah PNG, JPG, atau WebP menjadi jalur SVG yang dapat diedit. Jiplak logo, ikon, dan gambar garis dalam mode warna atau hitam putih, lalu bandingkan dan unduh di peramban.",
+      },
+      it: {
+        name: "Vettorizza immagini",
+        description:
+          "Converti file PNG, JPG o WebP in tracciati SVG modificabili. Vettorizza loghi, icone e disegni al tratto a colori o in bianco e nero, quindi confronta e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "画像のベクター化",
+        description:
+          "PNG、JPG、WebP を編集可能な SVG パスに変換します。ロゴ、アイコン、線画をカラーまたは白黒でトレースし、ブラウザー内で結果を比較して保存できます。",
+      },
+      ko: {
+        name: "이미지 벡터화",
+        description:
+          "PNG, JPG, WebP를 편집 가능한 SVG 패스로 변환하세요. 로고, 아이콘, 선화를 컬러 또는 흑백으로 추적하고 브라우저에서 결과를 비교한 뒤 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar Imej kepada Vektor SVG",
+        description:
+          "Tukar PNG, JPG atau WebP kepada laluan SVG yang boleh disunting. Surih logo, ikon dan lukisan garis dalam warna atau hitam putih, kemudian bandingkan dan muat turun dalam pelayar.",
+      },
+      nl: {
+        name: "Afbeelding vectoriseren",
+        description:
+          "Zet PNG, JPG of WebP om in bewerkbare SVG-paden. Trek logo’s, pictogrammen en lijntekeningen over in kleur of zwart-wit. Vergelijk het resultaat en download het vanuit je browser.",
+      },
+      no: {
+        name: "Vektoriser bilde",
+        description:
+          "Gjør PNG, JPG eller WebP om til redigerbare SVG-baner. Vektoriser logoer, ikoner og strektegninger i farger eller svart-hvitt. Sammenlign og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Wektoryzacja obrazu",
+        description:
+          "Przekształć PNG, JPG lub WebP w edytowalne ścieżki SVG. Wektoryzuj logo, ikony i rysunki konturowe w kolorze lub czerni i bieli. Porównaj wynik z oryginałem i pobierz go z przeglądarki.",
+      },
+      pt: {
+        name: "Vetorizar imagem",
+        description:
+          "Converta PNG, JPG ou WebP em caminhos SVG editáveis. Vetorize logotipos, ícones e desenhos a traço em cores ou em preto e branco, compare o resultado e baixe no navegador.",
+      },
+      ru: {
+        name: "Векторизация изображений",
+        description:
+          "Преобразуйте PNG, JPG или WebP в редактируемые контуры SVG. Трассируйте логотипы, значки и линейные рисунки в цвете или в чёрно-белом режиме, сравнивайте и скачивайте результат в браузере.",
+      },
+      sv: {
+        name: "Vektorisera bild",
+        description:
+          "Omvandla PNG, JPG eller WebP till redigerbara SVG-banor. Kalkera logotyper, ikoner och linjeteckningar i färg eller svartvitt. Jämför och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "แปลงภาพเป็นเวกเตอร์ SVG",
+        description:
+          "แปลง PNG, JPG หรือ WebP เป็นเส้นพาธ SVG ที่แก้ไขได้ สร้างเวกเตอร์จากโลโก้ ไอคอน และภาพลายเส้นแบบสีหรือขาวดำ แล้วเปรียบเทียบและดาวน์โหลดในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görsel Vektörleştirme",
+        description:
+          "PNG, JPG veya WebP görsellerini düzenlenebilir SVG yollarına dönüştürün. Logo, simge ve çizimleri renkli ya da siyah beyaz olarak vektörleştirin, karşılaştırın ve tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh thành SVG vector",
+        description:
+          "Chuyển ảnh PNG, JPG hoặc WebP thành các đường dẫn SVG chỉnh sửa được. Đồ lại logo, biểu tượng và hình vẽ nét ở chế độ màu hoặc đen trắng, rồi so sánh và tải xuống ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "图片矢量化",
+        description:
+          "将 PNG、JPG 或 WebP 描摹为可编辑的 SVG 路径。支持彩色或黑白描摹标志、图标和线稿，可在浏览器本地对比并下载结果。",
+      },
+      "zh-TW": {
+        name: "影像向量化",
+        description:
+          "將 PNG、JPG 或 WebP 描圖為可編輯的 SVG 路徑。可用彩色或黑白模式描繪標誌、圖示與線稿，並在瀏覽器本機比較及下載結果。",
+      },
+    },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-optimizer", "svg-viewer", "svg-to-image-converter"],
+  },
+  {
     slug: "image-viewer",
     category: "image",
     icon: "image",
@@ -112690,6 +112815,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["still-image-conversion"],
     relatedTools: ["image-to-avif-converter", "batch-image-converter"],
+  },
+  "image-vectorizer": {
+    slug: "image-vectorizer",
+    category: "image",
+    icon: "file-pen-line",
+    tags: ["image", "vector", "trace", "svg", "png", "jpg", "webp", "logo"],
+    locales: {
+      ar: {
+        name: "تحويل الصور إلى رسوم متجهية",
+        description:
+          "حوّل صور PNG أو JPG أو WebP إلى مسارات SVG قابلة للتحرير. تتبّع الشعارات والأيقونات والرسوم الخطّية بالألوان أو بالأبيض والأسود، ثم قارن النتيجة ونزّلها من متصفحك.",
+      },
+      de: {
+        name: "Bild vektorisieren",
+        description:
+          "Wandle PNG, JPG oder WebP in bearbeitbare SVG-Pfade um. Zeichne Logos, Symbole und Strichzeichnungen farbig oder schwarzweiß nach, vergleiche das Ergebnis und lade es im Browser herunter.",
+      },
+      en: {
+        name: "Image Vectorizer",
+        description:
+          "Vectorize PNG, JPG, or WebP into editable SVG paths. Trace logos, icons, and line art in color or black and white, then compare and download locally.",
+      },
+      es: {
+        name: "Vectorizar imagen",
+        description:
+          "Convierte PNG, JPG o WebP en trazados SVG editables. Vectoriza logotipos, iconos y dibujos de líneas en color o en blanco y negro, compara el resultado y descárgalo en tu navegador.",
+      },
+      fr: {
+        name: "Vectoriser une image",
+        description:
+          "Convertissez un PNG, JPG ou WebP en tracés SVG modifiables. Vectorisez logos, icônes et dessins au trait en couleur ou en noir et blanc, puis comparez et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "וקטוריזציה של תמונות",
+        description:
+          "המירו תמונות PNG,‏ JPG או WebP לנתיבי SVG שאפשר לערוך. המירו לוגואים, סמלים ואיורי קו בצבע או בשחור ולבן, השוו והורידו את התוצאה ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "इमेज वेक्टराइज़र",
+        description:
+          "PNG, JPG या WebP इमेज को एडिट करने योग्य SVG पाथ में बदलें। लोगो, आइकन और लाइन आर्ट को रंगीन या ब्लैक ऐंड व्हाइट में ट्रेस करें, फिर ब्राउज़र में ही नतीजा देखें और डाउनलोड करें।",
+      },
+      id: {
+        name: "Vektorisasi Gambar",
+        description:
+          "Ubah PNG, JPG, atau WebP menjadi jalur SVG yang dapat diedit. Jiplak logo, ikon, dan gambar garis dalam mode warna atau hitam putih, lalu bandingkan dan unduh di peramban.",
+      },
+      it: {
+        name: "Vettorizza immagini",
+        description:
+          "Converti file PNG, JPG o WebP in tracciati SVG modificabili. Vettorizza loghi, icone e disegni al tratto a colori o in bianco e nero, quindi confronta e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "画像のベクター化",
+        description:
+          "PNG、JPG、WebP を編集可能な SVG パスに変換します。ロゴ、アイコン、線画をカラーまたは白黒でトレースし、ブラウザー内で結果を比較して保存できます。",
+      },
+      ko: {
+        name: "이미지 벡터화",
+        description:
+          "PNG, JPG, WebP를 편집 가능한 SVG 패스로 변환하세요. 로고, 아이콘, 선화를 컬러 또는 흑백으로 추적하고 브라우저에서 결과를 비교한 뒤 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar Imej kepada Vektor SVG",
+        description:
+          "Tukar PNG, JPG atau WebP kepada laluan SVG yang boleh disunting. Surih logo, ikon dan lukisan garis dalam warna atau hitam putih, kemudian bandingkan dan muat turun dalam pelayar.",
+      },
+      nl: {
+        name: "Afbeelding vectoriseren",
+        description:
+          "Zet PNG, JPG of WebP om in bewerkbare SVG-paden. Trek logo’s, pictogrammen en lijntekeningen over in kleur of zwart-wit. Vergelijk het resultaat en download het vanuit je browser.",
+      },
+      no: {
+        name: "Vektoriser bilde",
+        description:
+          "Gjør PNG, JPG eller WebP om til redigerbare SVG-baner. Vektoriser logoer, ikoner og strektegninger i farger eller svart-hvitt. Sammenlign og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Wektoryzacja obrazu",
+        description:
+          "Przekształć PNG, JPG lub WebP w edytowalne ścieżki SVG. Wektoryzuj logo, ikony i rysunki konturowe w kolorze lub czerni i bieli. Porównaj wynik z oryginałem i pobierz go z przeglądarki.",
+      },
+      pt: {
+        name: "Vetorizar imagem",
+        description:
+          "Converta PNG, JPG ou WebP em caminhos SVG editáveis. Vetorize logotipos, ícones e desenhos a traço em cores ou em preto e branco, compare o resultado e baixe no navegador.",
+      },
+      ru: {
+        name: "Векторизация изображений",
+        description:
+          "Преобразуйте PNG, JPG или WebP в редактируемые контуры SVG. Трассируйте логотипы, значки и линейные рисунки в цвете или в чёрно-белом режиме, сравнивайте и скачивайте результат в браузере.",
+      },
+      sv: {
+        name: "Vektorisera bild",
+        description:
+          "Omvandla PNG, JPG eller WebP till redigerbara SVG-banor. Kalkera logotyper, ikoner och linjeteckningar i färg eller svartvitt. Jämför och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "แปลงภาพเป็นเวกเตอร์ SVG",
+        description:
+          "แปลง PNG, JPG หรือ WebP เป็นเส้นพาธ SVG ที่แก้ไขได้ สร้างเวกเตอร์จากโลโก้ ไอคอน และภาพลายเส้นแบบสีหรือขาวดำ แล้วเปรียบเทียบและดาวน์โหลดในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görsel Vektörleştirme",
+        description:
+          "PNG, JPG veya WebP görsellerini düzenlenebilir SVG yollarına dönüştürün. Logo, simge ve çizimleri renkli ya da siyah beyaz olarak vektörleştirin, karşılaştırın ve tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh thành SVG vector",
+        description:
+          "Chuyển ảnh PNG, JPG hoặc WebP thành các đường dẫn SVG chỉnh sửa được. Đồ lại logo, biểu tượng và hình vẽ nét ở chế độ màu hoặc đen trắng, rồi so sánh và tải xuống ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "图片矢量化",
+        description:
+          "将 PNG、JPG 或 WebP 描摹为可编辑的 SVG 路径。支持彩色或黑白描摹标志、图标和线稿，可在浏览器本地对比并下载结果。",
+      },
+      "zh-TW": {
+        name: "影像向量化",
+        description:
+          "將 PNG、JPG 或 WebP 描圖為可編輯的 SVG 路徑。可用彩色或黑白模式描繪標誌、圖示與線稿，並在瀏覽器本機比較及下載結果。",
+      },
+    },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-optimizer", "svg-viewer", "svg-to-image-converter"],
   },
   "image-viewer": {
     slug: "image-viewer",

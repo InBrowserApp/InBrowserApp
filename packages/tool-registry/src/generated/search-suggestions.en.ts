@@ -1314,6 +1314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Image Vectorizer",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "Image Viewer",
     slug: "image-viewer",
   },

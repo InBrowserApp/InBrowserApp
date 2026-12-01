@@ -24106,6 +24106,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-vectorizer",
+    language: "ar",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "de",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "en",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "es",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "fr",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "he",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "hi",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "id",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "it",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "ja",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "ko",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "ms",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "nl",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "no",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "pl",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "pt",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "ru",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "sv",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "th",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "tr",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "vi",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "zh-TW",
+  },
+  {
     slug: "image-viewer",
     language: "ar",
   },

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Wybierz obraz",
+  "changeFile": "Zmień obraz",
+  "dropHint": "lub upuść obraz tutaj",
+  "loadError": "Nie można otworzyć obrazu. Spróbuj użyć pliku PNG, JPG lub WebP.",
+  "original": "Oryginał",
+  "result": "Podgląd wektorowy",
+  "traceMode": "Tryb wektoryzacji",
+  "color": "Kolor",
+  "monochrome": "Czarno-biały",
+  "detail": "Szczegółowość",
+  "threshold": "Próg",
+  "trace": "Wektoryzuj obraz",
+  "tracing": "Wektoryzacja obrazu…",
+  "cancel": "Anuluj",
+  "download": "Pobierz SVG",
+  "traceError": "Nie udało się zwektoryzować obrazu. Spróbuj użyć prostszego obrazu lub zmniejsz szczegółowość.",
+  "emptyTrace": "Nie znaleziono kształtów. Zmień próg lub wybierz tryb Kolor."
+}

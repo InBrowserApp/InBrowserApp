@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Elegir una imagen",
+  "changeFile": "Reemplazar imagen",
+  "dropHint": "o arrastra una imagen aquí",
+  "loadError": "No se pudo abrir la imagen. Prueba con un archivo PNG, JPG o WebP.",
+  "original": "Original",
+  "result": "Vista previa vectorial",
+  "traceMode": "Modo de vectorización",
+  "color": "Color",
+  "monochrome": "Blanco y negro",
+  "detail": "Detalle",
+  "threshold": "Umbral",
+  "trace": "Vectorizar imagen",
+  "tracing": "Vectorizando la imagen…",
+  "cancel": "Cancelar",
+  "download": "Descargar SVG",
+  "traceError": "No se pudo vectorizar la imagen. Prueba con una imagen más sencilla o reduce el detalle.",
+  "emptyTrace": "No se encontraron formas. Prueba otro umbral o usa el modo Color."
+}

@@ -1314,6 +1314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "影像向量化",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "圖片檢視器",
     slug: "image-viewer",
   },

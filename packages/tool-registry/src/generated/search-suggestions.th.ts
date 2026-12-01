@@ -1314,6 +1314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "แปลงภาพเป็นเวกเตอร์ SVG",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "โปรแกรมดูรูปภาพ",
     slug: "image-viewer",
   },

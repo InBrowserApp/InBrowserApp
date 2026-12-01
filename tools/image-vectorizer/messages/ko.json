@@ -1,0 +1,19 @@
+{
+  "chooseFile": "이미지 선택",
+  "changeFile": "이미지 바꾸기",
+  "dropHint": "또는 여기에 이미지를 끌어다 놓으세요",
+  "loadError": "이미지를 열 수 없습니다. PNG, JPG 또는 WebP 파일을 사용해 보세요.",
+  "original": "원본",
+  "result": "벡터 미리보기",
+  "traceMode": "추적 모드",
+  "color": "컬러",
+  "monochrome": "흑백",
+  "detail": "세부 묘사",
+  "threshold": "임계값",
+  "trace": "이미지 추적",
+  "tracing": "이미지 추적 중…",
+  "cancel": "취소",
+  "download": "SVG 다운로드",
+  "traceError": "이미지를 추적할 수 없습니다. 더 단순한 이미지를 사용하거나 세부 묘사를 낮춰 보세요.",
+  "emptyTrace": "추적할 도형을 찾지 못했습니다. 임계값을 바꾸거나 컬러 모드를 사용해 보세요."
+}

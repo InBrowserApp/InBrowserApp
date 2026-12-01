@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Thay ảnh",
+  "dropHint": "hoặc thả ảnh vào đây",
+  "loadError": "Không mở được ảnh này. Hãy thử tệp PNG, JPG hoặc WebP.",
+  "original": "Ảnh gốc",
+  "result": "Xem trước ảnh vector",
+  "traceMode": "Chế độ đồ lại",
+  "color": "Màu",
+  "monochrome": "Đen trắng",
+  "detail": "Mức chi tiết",
+  "threshold": "Ngưỡng",
+  "trace": "Đồ lại ảnh",
+  "tracing": "Đang đồ lại ảnh…",
+  "cancel": "Hủy",
+  "download": "Tải SVG xuống",
+  "traceError": "Không thể đồ lại ảnh này. Hãy thử ảnh đơn giản hơn hoặc giảm mức chi tiết.",
+  "emptyTrace": "Không tìm thấy hình nào. Hãy thử ngưỡng khác hoặc dùng chế độ Màu."
+}

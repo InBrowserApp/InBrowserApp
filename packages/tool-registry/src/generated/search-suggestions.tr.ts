@@ -1314,6 +1314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görsel Vektörleştirme",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "Görsel Görüntüleyici",
     slug: "image-viewer",
   },

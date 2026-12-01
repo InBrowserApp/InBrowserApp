@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Velg et bilde",
+  "changeFile": "Bytt bilde",
+  "dropHint": "eller slipp et bilde her",
+  "loadError": "Kunne ikke åpne bildet. Prøv en PNG-, JPG- eller WebP-fil.",
+  "original": "Original",
+  "result": "Forhåndsvisning av vektorbilde",
+  "traceMode": "Vektoriseringsmodus",
+  "color": "Farge",
+  "monochrome": "Svart-hvitt",
+  "detail": "Detaljnivå",
+  "threshold": "Terskel",
+  "trace": "Vektoriser bilde",
+  "tracing": "Vektoriserer bildet…",
+  "cancel": "Avbryt",
+  "download": "Last ned SVG",
+  "traceError": "Kunne ikke vektorisere bildet. Prøv et enklere bilde eller et lavere detaljnivå.",
+  "emptyTrace": "Fant ingen former. Endre terskelen eller velg Farge."
+}

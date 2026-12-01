@@ -325,6 +325,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "image-to-png-converter": () => import("@tool/image-to-png-converter/page"),
   "image-to-text-converter": () => import("@tool/image-to-text-converter/page"),
   "image-to-webp-converter": () => import("@tool/image-to-webp-converter/page"),
+  "image-vectorizer": () => import("@tool/image-vectorizer/page"),
   "image-viewer": () => import("@tool/image-viewer/page"),
   "image-watermark": () => import("@tool/image-watermark/page"),
   "images-to-cbz-converter": () => import("@tool/images-to-cbz-converter/page"),
