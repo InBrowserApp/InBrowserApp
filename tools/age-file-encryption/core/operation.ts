@@ -7,7 +7,7 @@ export type Credential =
   | { kind: "keys"; value: string | File }
 
 export type AgeRequest = { mode: Mode; file: File; credential: Credential }
-export type AgeError =
+type AgeError =
   | "invalidRecipient"
   | "invalidIdentity"
   | "needsPassphrase"
