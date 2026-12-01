@@ -159,7 +159,7 @@ export default function ChemicalEquationEditor({
           </h2>
           <div
             dir={preview.status === "ready" ? "ltr" : undefined}
-            className="flex min-h-32 min-w-0 items-center overflow-x-auto rounded-lg border bg-muted/35 p-4"
+            className="flex min-h-32 min-w-0 items-center overflow-x-auto rounded-lg border bg-muted/35 p-3 sm:p-4"
           >
             {preview.status === "ready" ? (
               <img
@@ -189,6 +189,7 @@ export default function ChemicalEquationEditor({
             />
             <Button
               type="button"
+              className="min-h-9"
               disabled={preview.status !== "ready"}
               onClick={() => {
                 if (preview.status !== "ready") return
