@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della dimensione del campione per sondaggi",
+  "description": "Stima quante risposte complete servono in base al livello di confidenza e al margine di errore. Indica la dimensione di una popolazione finita per adeguare il calcolo."
+}

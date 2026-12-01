@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de taille d’échantillon pour un sondage",
+  "description": "Estimez le nombre de réponses complètes nécessaires selon le niveau de confiance et la marge d’erreur. Indiquez la taille d’une population finie pour ajuster le calcul."
+}

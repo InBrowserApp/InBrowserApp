@@ -2658,6 +2658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "misc",
+    name: "Steekproefgrootte voor enquêtes berekenen",
+    slug: "survey-sample-size-calculator",
+  },
+  {
     category: "image",
     name: "SVG-optimaliseerder",
     slug: "svg-optimizer",

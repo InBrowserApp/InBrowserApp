@@ -1,0 +1,18 @@
+{
+  "confidence": "Güven düzeyi (%)",
+  "margin": "Hata payı (%)",
+  "proportion": "Beklenen oran (%)",
+  "population": "Evren büyüklüğü (isteğe bağlı)",
+  "populationHint": "Evren büyükse veya büyüklüğü bilinmiyorsa boş bırakın.",
+  "example": "Örneği yükle",
+  "required": "Gerekli örneklem büyüklüğü",
+  "responses": "Tamamlanmış yanıt",
+  "largePopulation": "Büyük bir evren için",
+  "empty": "Örneklem büyüklüğünü görmek için anket ayarlarını girin.",
+  "invalidPercentage": "0'dan büyük ve 100'den küçük bir yüzde girin.",
+  "invalidPopulation": "Pozitif bir tam sayı girin.",
+  "outOfRange": "Daha büyük bir hata payı deneyin veya evren büyüklüğünü girin.",
+  "copy": "Örneklem büyüklüğünü kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

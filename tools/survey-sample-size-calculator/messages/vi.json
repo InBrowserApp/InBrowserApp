@@ -1,0 +1,18 @@
+{
+  "confidence": "Mức tin cậy (%)",
+  "margin": "Sai số biên (%)",
+  "proportion": "Tỷ lệ dự kiến trong tổng thể (%)",
+  "population": "Quy mô tổng thể (tùy chọn)",
+  "populationHint": "Để trống nếu tổng thể lớn hoặc chưa biết quy mô.",
+  "example": "Dùng ví dụ",
+  "required": "Cỡ mẫu cần thiết",
+  "responses": "Số phiếu trả lời hoàn chỉnh",
+  "largePopulation": "Với tổng thể lớn",
+  "empty": "Nhập các thông số khảo sát để xem cỡ mẫu.",
+  "invalidPercentage": "Nhập tỷ lệ phần trăm lớn hơn 0 và nhỏ hơn 100.",
+  "invalidPopulation": "Nhập số nguyên dương.",
+  "outOfRange": "Thử tăng sai số biên hoặc nhập quy mô tổng thể.",
+  "copy": "Sao chép cỡ mẫu",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được"
+}

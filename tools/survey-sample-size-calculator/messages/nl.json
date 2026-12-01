@@ -1,0 +1,18 @@
+{
+  "confidence": "Betrouwbaarheidsniveau (%)",
+  "margin": "Foutmarge (%)",
+  "proportion": "Verwacht aandeel (%)",
+  "population": "Populatiegrootte (optioneel)",
+  "populationHint": "Laat dit veld leeg bij een grote of onbekende populatie.",
+  "example": "Voorbeeld laden",
+  "required": "Benodigde steekproefgrootte",
+  "responses": "Ingevulde enquêtes",
+  "largePopulation": "Voor een grote populatie",
+  "empty": "Vul de enquête-instellingen in om de steekproefgrootte te zien.",
+  "invalidPercentage": "Vul een percentage groter dan 0 en kleiner dan 100 in.",
+  "invalidPopulation": "Vul een positief geheel getal in.",
+  "outOfRange": "Probeer een grotere foutmarge of vul de populatiegrootte in.",
+  "copy": "Steekproefgrootte kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

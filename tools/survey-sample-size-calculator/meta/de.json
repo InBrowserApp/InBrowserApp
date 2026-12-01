@@ -1,0 +1,4 @@
+{
+  "name": "Stichprobengröße für Umfragen",
+  "description": "Berechne, wie viele vollständige Antworten du bei einem bestimmten Konfidenzniveau und einer Fehlermarge brauchst. Gib bei Bedarf die Größe einer endlichen Grundgesamtheit an."
+}

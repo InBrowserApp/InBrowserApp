@@ -2658,6 +2658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "misc",
+    name: "Survey Sample Size Calculator",
+    slug: "survey-sample-size-calculator",
+  },
+  {
     category: "image",
     name: "SVG Optimizer",
     slug: "svg-optimizer",

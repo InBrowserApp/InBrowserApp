@@ -1,0 +1,18 @@
+{
+  "confidence": "Nivel de confianza (%)",
+  "margin": "Margen de error (%)",
+  "proportion": "Proporción esperada (%)",
+  "population": "Tamaño de la población (opcional)",
+  "populationHint": "Déjalo en blanco si la población es grande o desconocida.",
+  "example": "Cargar ejemplo",
+  "required": "Tamaño de muestra necesario",
+  "responses": "Respuestas completas",
+  "largePopulation": "Para una población grande",
+  "empty": "Introduce los parámetros de la encuesta para ver el tamaño de la muestra.",
+  "invalidPercentage": "Introduce un porcentaje mayor que 0 y menor que 100.",
+  "invalidPopulation": "Introduce un número entero positivo.",
+  "outOfRange": "Prueba con un margen de error mayor o indica el tamaño de la población.",
+  "copy": "Copiar tamaño de muestra",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

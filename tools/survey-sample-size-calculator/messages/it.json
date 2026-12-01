@@ -1,0 +1,18 @@
+{
+  "confidence": "Livello di confidenza (%)",
+  "margin": "Margine di errore (%)",
+  "proportion": "Proporzione attesa (%)",
+  "population": "Dimensione della popolazione (facoltativa)",
+  "populationHint": "Lascia vuoto per una popolazione grande o di dimensione ignota.",
+  "example": "Carica un esempio",
+  "required": "Dimensione del campione necessaria",
+  "responses": "Risposte complete",
+  "largePopulation": "Per una popolazione grande",
+  "empty": "Inserisci i parametri del sondaggio per vedere la dimensione del campione.",
+  "invalidPercentage": "Inserisci una percentuale maggiore di 0 e minore di 100.",
+  "invalidPopulation": "Inserisci un numero intero positivo.",
+  "outOfRange": "Prova con un margine di errore maggiore o indica la dimensione della popolazione.",
+  "copy": "Copia la dimensione del campione",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare"
+}

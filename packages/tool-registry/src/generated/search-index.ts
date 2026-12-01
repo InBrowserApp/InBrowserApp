@@ -68036,6 +68036,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "survey-sample-size-calculator",
+    category: "misc",
+    icon: "contact-round",
+    tags: [
+      "sample size",
+      "survey sample size",
+      "confidence level",
+      "margin of error",
+      "population proportion",
+      "finite population correction",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم عينة الاستبيان",
+        description:
+          "قدّر عدد الاستجابات المكتملة اللازمة لاستبيانك عند مستوى الثقة وهامش الخطأ المطلوبين. أدخل حجم المجتمع الإحصائي إذا كان محدودًا.",
+      },
+      de: {
+        name: "Stichprobengröße für Umfragen",
+        description:
+          "Berechne, wie viele vollständige Antworten du bei einem bestimmten Konfidenzniveau und einer Fehlermarge brauchst. Gib bei Bedarf die Größe einer endlichen Grundgesamtheit an.",
+      },
+      en: {
+        name: "Survey Sample Size Calculator",
+        description:
+          "Estimate how many completed survey responses you need for a chosen confidence level and margin of error. Enter a population size to account for a finite group.",
+      },
+      es: {
+        name: "Calculadora de tamaño de muestra para encuestas",
+        description:
+          "Estima cuántas respuestas completas necesitas para una encuesta según el nivel de confianza y el margen de error. Indica el tamaño de una población finita para ajustar el cálculo.",
+      },
+      fr: {
+        name: "Calculateur de taille d’échantillon pour un sondage",
+        description:
+          "Estimez le nombre de réponses complètes nécessaires selon le niveau de confiance et la marge d’erreur. Indiquez la taille d’une population finie pour ajuster le calcul.",
+      },
+      he: {
+        name: "מחשבון גודל מדגם לסקר",
+        description:
+          "העריכו כמה תשובות מלאות לסקר דרושות לפי רמת הסמך ומרווח הטעות הרצויים. הזינו גודל אוכלוסייה כדי להביא בחשבון אוכלוסייה סופית.",
+      },
+      hi: {
+        name: "सर्वेक्षण नमूना आकार कैलकुलेटर",
+        description:
+          "चुने हुए विश्वास स्तर और त्रुटि सीमा के लिए ज़रूरी पूर्ण उत्तरों की संख्या का अनुमान लगाएँ। सीमित समूह के लिए समष्टि का आकार दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Sampel Survei",
+        description:
+          "Perkirakan jumlah respons survei lengkap berdasarkan tingkat kepercayaan dan margin galat yang Anda pilih. Masukkan ukuran populasi untuk menyesuaikan hasil bagi populasi berhingga.",
+      },
+      it: {
+        name: "Calcolatore della dimensione del campione per sondaggi",
+        description:
+          "Stima quante risposte complete servono in base al livello di confidenza e al margine di errore. Indica la dimensione di una popolazione finita per adeguare il calcolo.",
+      },
+      ja: {
+        name: "アンケートのサンプルサイズ計算機",
+        description:
+          "信頼水準と許容誤差から、必要なアンケートの完了回答数を推定します。母集団の大きさを入力すると有限母集団補正を適用します。",
+      },
+      ko: {
+        name: "설문 표본 크기 계산기",
+        description:
+          "원하는 신뢰수준과 오차 한계에 필요한 설문 완료 응답 수를 추정합니다. 모집단 크기를 입력하면 유한 모집단 보정을 적용합니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Sampel Tinjauan",
+        description:
+          "Anggarkan bilangan respons tinjauan yang lengkap berdasarkan aras keyakinan dan margin ralat yang dipilih. Masukkan saiz populasi untuk melaraskan anggaran bagi populasi terhingga.",
+      },
+      nl: {
+        name: "Steekproefgrootte voor enquêtes berekenen",
+        description:
+          "Schat hoeveel ingevulde enquêtes je nodig hebt voor een gekozen betrouwbaarheidsniveau en foutmarge. Vul de populatiegrootte in om rekening te houden met een eindige groep.",
+      },
+      no: {
+        name: "Kalkulator for utvalgsstørrelse i spørreundersøkelser",
+        description:
+          "Anslå hvor mange fullførte svar du trenger for et valgt konfidensnivå og en valgt feilmargin. Oppgi populasjonsstørrelsen for å ta hensyn til en endelig gruppe.",
+      },
+      pl: {
+        name: "Kalkulator wielkości próby do ankiety",
+        description:
+          "Oszacuj, ile wypełnionych ankiet potrzebujesz przy wybranym poziomie ufności i marginesie błędu. Podaj liczebność populacji, aby uwzględnić skończoną grupę.",
+      },
+      pt: {
+        name: "Calculadora de tamanho da amostra para pesquisas",
+        description:
+          "Estime quantas respostas completas são necessárias para a pesquisa conforme o nível de confiança e a margem de erro. Informe o tamanho de uma população finita para ajustar o cálculo.",
+      },
+      ru: {
+        name: "Калькулятор размера выборки для опроса",
+        description:
+          "Оцените, сколько заполненных анкет нужно при заданном уровне доверия и допустимой погрешности. Укажите размер генеральной совокупности, чтобы учесть конечную группу.",
+      },
+      sv: {
+        name: "Kalkylator för stickprovsstorlek i enkäter",
+        description:
+          "Uppskatta hur många fullständiga enkätsvar du behöver för en vald konfidensnivå och felmarginal. Ange populationens storlek för att ta hänsyn till en ändlig grupp.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดตัวอย่างสำหรับการสำรวจ",
+        description:
+          "ประมาณจำนวนแบบสำรวจที่ตอบครบตามระดับความเชื่อมั่นและค่าความคลาดเคลื่อนที่เลือก ระบุขนาดประชากรเพื่อปรับขนาดตัวอย่างสำหรับกลุ่มที่มีจำนวนจำกัด",
+      },
+      tr: {
+        name: "Anket Örneklem Büyüklüğü Hesaplayıcı",
+        description:
+          "Seçtiğiniz güven düzeyi ve hata payı için kaç tamamlanmış anket yanıtı gerektiğini hesaplayın. Sonlu bir grup için evren büyüklüğünü girin.",
+      },
+      vi: {
+        name: "Máy tính cỡ mẫu khảo sát",
+        description:
+          "Ước tính số phiếu trả lời hoàn chỉnh cần thu thập theo mức tin cậy và sai số biên. Nhập quy mô tổng thể để hiệu chỉnh cỡ mẫu cho một nhóm hữu hạn.",
+      },
+      "zh-CN": {
+        name: "调查样本量计算器",
+        description:
+          "根据选定的置信水平和误差范围，估算调查需要多少份完整回复。输入总体规模，可对有限总体进行修正。",
+      },
+      "zh-TW": {
+        name: "問卷樣本數計算機",
+        description:
+          "依選定的信心水準和誤差範圍，估算問卷需要多少份完整回覆。輸入母體大小，可對有限母體進行校正。",
+      },
+    },
+  },
+  {
     slug: "svg-optimizer",
     category: "image",
     icon: "image",

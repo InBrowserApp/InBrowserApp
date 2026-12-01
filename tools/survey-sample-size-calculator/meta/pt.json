@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tamanho da amostra para pesquisas",
+  "description": "Estime quantas respostas completas são necessárias para a pesquisa conforme o nível de confiança e a margem de erro. Informe o tamanho de uma população finita para ajustar o cálculo."
+}

@@ -2658,6 +2658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "misc",
+    name: "Máy tính cỡ mẫu khảo sát",
+    slug: "survey-sample-size-calculator",
+  },
+  {
     category: "image",
     name: "Trình tối ưu SVG",
     slug: "svg-optimizer",

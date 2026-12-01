@@ -1,0 +1,18 @@
+{
+  "confidence": "信心水準 (%)",
+  "margin": "誤差範圍 (%)",
+  "proportion": "預期母體比例 (%)",
+  "population": "母體大小（選填）",
+  "populationHint": "母體很大或未知時留空。",
+  "example": "載入範例",
+  "required": "所需樣本數",
+  "responses": "完整回覆數",
+  "largePopulation": "母體很大時",
+  "empty": "輸入調查設定以查看樣本數。",
+  "invalidPercentage": "請輸入大於 0 且小於 100 的百分比。",
+  "invalidPopulation": "請輸入正整數。",
+  "outOfRange": "請嘗試增加誤差範圍或輸入母體大小。",
+  "copy": "複製樣本數",
+  "copied": "已複製",
+  "copyFailed": "複製失敗"
+}

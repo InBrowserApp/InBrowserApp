@@ -2658,6 +2658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "misc",
+    name: "מחשבון גודל מדגם לסקר",
+    slug: "survey-sample-size-calculator",
+  },
+  {
     category: "image",
     name: "ממטב SVG",
     slug: "svg-optimizer",

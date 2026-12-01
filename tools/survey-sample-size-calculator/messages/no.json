@@ -1,0 +1,18 @@
+{
+  "confidence": "Konfidensnivå (%)",
+  "margin": "Feilmargin (%)",
+  "proportion": "Forventet andel (%)",
+  "population": "Populasjonsstørrelse (valgfritt)",
+  "populationHint": "La feltet stå tomt for en stor eller ukjent populasjon.",
+  "example": "Last inn eksempel",
+  "required": "Nødvendig utvalgsstørrelse",
+  "responses": "Fullførte svar",
+  "largePopulation": "For en stor populasjon",
+  "empty": "Oppgi innstillingene for undersøkelsen for å se utvalgsstørrelsen.",
+  "invalidPercentage": "Oppgi en prosentverdi større enn 0 og mindre enn 100.",
+  "invalidPopulation": "Oppgi et positivt heltall.",
+  "outOfRange": "Prøv en større feilmargin eller oppgi populasjonsstørrelsen.",
+  "copy": "Kopier utvalgsstørrelse",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

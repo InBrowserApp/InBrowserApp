@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wielkości próby do ankiety",
+  "description": "Oszacuj, ile wypełnionych ankiet potrzebujesz przy wybranym poziomie ufności i marginesie błędu. Podaj liczebność populacji, aby uwzględnić skończoną grupę."
+}

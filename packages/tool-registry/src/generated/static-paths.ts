@@ -48854,6 +48854,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "survey-sample-size-calculator",
+    language: "ar",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "de",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "en",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "es",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "fr",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "he",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "hi",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "id",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "it",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "ja",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "ko",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "ms",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "nl",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "no",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "pl",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "pt",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "ru",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "sv",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "th",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "tr",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "vi",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "survey-sample-size-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "svg-optimizer",
     language: "ar",
   },

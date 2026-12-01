@@ -1,0 +1,18 @@
+{
+  "confidence": "신뢰수준 (%)",
+  "margin": "오차 한계 (%)",
+  "proportion": "예상 모집단 비율 (%)",
+  "population": "모집단 크기 (선택)",
+  "populationHint": "모집단이 크거나 크기를 모르면 비워 두세요.",
+  "example": "예제 불러오기",
+  "required": "필요한 표본 크기",
+  "responses": "완료 응답 수",
+  "largePopulation": "모집단이 큰 경우",
+  "empty": "설문 조건을 입력하면 표본 크기가 표시됩니다.",
+  "invalidPercentage": "0보다 크고 100보다 작은 백분율을 입력하세요.",
+  "invalidPopulation": "양의 정수를 입력하세요.",
+  "outOfRange": "오차 한계를 늘리거나 모집단 크기를 입력하세요.",
+  "copy": "표본 크기 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사하지 못했습니다"
+}
