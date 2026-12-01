@@ -1,0 +1,17 @@
+{
+  "chooseFile": "SVG-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "oder eine SVG-Zeichnung hier ablegen",
+  "privacy": "Deine Datei bleibt auf deinem Gerät.",
+  "example": "Beispiel ausprobieren",
+  "reading": "Vektorkonturen werden gelesen …",
+  "failed": "Die SVG-Datei ließ sich nicht öffnen. Prüfe die Datei oder exportiere eine neue SVG-Datei in deinem Editor.",
+  "empty": "Keine unterstützten Vektorkonturen gefunden. Wandle Text oder Symbole in Pfade um und versuche es erneut.",
+  "preview": "Vorschau der DXF-Konturen",
+  "units": "DXF-Einheiten",
+  "millimeters": "Millimeter (mm)",
+  "inches": "Zoll (in)",
+  "size": "Konturmaße",
+  "omitted": "Ein Teil des SVG-Inhalts wurde übersprungen. Prüfe die Konturen, bevor du die DXF-Datei verwendest.",
+  "download": "DXF herunterladen"
+}

@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Escolher arquivo SVG",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "ou solte aqui um desenho SVG",
+  "privacy": "Seu arquivo fica neste dispositivo.",
+  "example": "Experimentar um exemplo",
+  "reading": "Lendo os contornos vetoriais…",
+  "failed": "Não foi possível abrir este SVG. Confira o arquivo ou exporte um novo SVG no seu editor.",
+  "empty": "Nenhum contorno vetorial compatível foi encontrado. Converta o texto ou os símbolos em caminhos e tente novamente.",
+  "preview": "Prévia dos contornos do DXF",
+  "units": "Unidades do DXF",
+  "millimeters": "Milímetros (mm)",
+  "inches": "Polegadas (in)",
+  "size": "Dimensões dos contornos",
+  "omitted": "Parte do conteúdo do SVG foi ignorada. Confira os contornos antes de usar o DXF.",
+  "download": "Baixar DXF"
+}

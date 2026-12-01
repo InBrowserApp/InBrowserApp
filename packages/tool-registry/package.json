@@ -511,6 +511,7 @@
     "@tool/stopwatch": "workspace:*",
     "@tool/subtitle-converter": "workspace:*",
     "@tool/svg-optimizer": "workspace:*",
+    "@tool/svg-to-dxf-converter": "workspace:*",
     "@tool/svg-to-image-converter": "workspace:*",
     "@tool/svg-to-pdf-converter": "workspace:*",
     "@tool/svg-viewer": "workspace:*",

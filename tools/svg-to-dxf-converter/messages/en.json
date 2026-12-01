@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Choose SVG file",
+  "changeFile": "Change file",
+  "dropHint": "or drop an SVG drawing here",
+  "privacy": "Your file stays on this device.",
+  "example": "Try an example",
+  "reading": "Reading vector outlines…",
+  "failed": "Could not open this SVG. Check the file or export a new SVG from your editor.",
+  "empty": "No supported vector outlines found. Convert text or symbols to paths and try again.",
+  "preview": "DXF outline preview",
+  "units": "DXF units",
+  "millimeters": "Millimeters (mm)",
+  "inches": "Inches (in)",
+  "size": "Outline size",
+  "omitted": "Some SVG content was skipped. Check the outlines before using the DXF.",
+  "download": "Download DXF"
+}

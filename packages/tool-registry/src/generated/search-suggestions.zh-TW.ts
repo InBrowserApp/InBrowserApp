@@ -2523,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "3d-cad",
+    name: "SVG 轉 DXF 轉換器",
+    slug: "svg-to-dxf-converter",
+  },
+  {
     category: "image",
     name: "SVG 轉圖片轉換器",
     slug: "svg-to-image-converter",

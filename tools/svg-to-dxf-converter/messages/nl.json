@@ -1,0 +1,17 @@
+{
+  "chooseFile": "SVG-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een SVG-tekening hierheen",
+  "privacy": "Je bestand blijft op dit apparaat.",
+  "example": "Voorbeeld proberen",
+  "reading": "Vectorcontouren worden gelezen…",
+  "failed": "Het SVG-bestand kon niet worden geopend. Controleer het bestand of exporteer een nieuwe SVG vanuit je editor.",
+  "empty": "Er zijn geen ondersteunde vectorcontouren gevonden. Zet tekst of symbolen om in paden en probeer het opnieuw.",
+  "preview": "Voorbeeld van de DXF-contouren",
+  "units": "DXF-eenheden",
+  "millimeters": "Millimeters (mm)",
+  "inches": "Inches (in)",
+  "size": "Afmetingen van de contour",
+  "omitted": "Een deel van de SVG-inhoud is overgeslagen. Controleer de contouren voordat je het DXF-bestand gebruikt.",
+  "download": "DXF downloaden"
+}

@@ -1,0 +1,17 @@
+{
+  "chooseFile": "SVG dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya SVG çizimini buraya bırakın",
+  "privacy": "Dosyanız cihazınızda kalır.",
+  "example": "Örnek dene",
+  "reading": "Vektör dış hatları okunuyor…",
+  "failed": "SVG dosyası açılamadı. Dosyayı kontrol edin veya düzenleyicinizden yeni bir SVG dışa aktarın.",
+  "empty": "Desteklenen vektör dış hattı bulunamadı. Metinleri veya sembolleri yollara dönüştürüp tekrar deneyin.",
+  "preview": "DXF dış hat önizlemesi",
+  "units": "DXF ölçü birimi",
+  "millimeters": "Milimetre (mm)",
+  "inches": "İnç (in)",
+  "size": "Dış hat boyutları",
+  "omitted": "SVG içeriğinin bir kısmı atlandı. DXF dosyasını kullanmadan önce dış hatları kontrol edin.",
+  "download": "DXF indir"
+}

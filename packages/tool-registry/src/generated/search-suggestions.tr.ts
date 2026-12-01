@@ -2523,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "3d-cad",
+    name: "SVG’den DXF’e Dönüştürücü",
+    slug: "svg-to-dxf-converter",
+  },
+  {
     category: "image",
     name: "SVG'den Görüntü Dönüştürücü",
     slug: "svg-to-image-converter",
