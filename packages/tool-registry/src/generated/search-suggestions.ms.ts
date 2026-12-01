@@ -604,6 +604,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Penjana Rekod DMARC",
+    slug: "dmarc-record-generator",
+  },
+  {
+    category: "network",
     name: "Pemapar Laporan Agregat DMARC",
     slug: "dmarc-report-viewer",
   },

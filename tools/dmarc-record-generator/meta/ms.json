@@ -1,0 +1,4 @@
+{
+  "name": "Penjana Rekod DMARC",
+  "description": "Jana rekod DNS TXT untuk DMARC bagi domain anda. Pilih dasar, tambah alamat penerima laporan agregat dan salin nama serta nilai rekod terus dalam pelayar."
+}

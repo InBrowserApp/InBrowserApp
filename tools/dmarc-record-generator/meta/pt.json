@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de registros DMARC",
+  "description": "Gere um registro TXT de DMARC para seu domínio. Escolha uma política, adicione destinatários de relatórios agregados e copie o nome e o valor diretamente no navegador."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "DMARC-Eintragsgenerator",
+  "description": "Erstelle einen DMARC-TXT-Eintrag für deine Domain. Wähle eine Richtlinie, füge Empfänger für Sammelberichte hinzu und kopiere Name und Wert direkt im Browser."
+}

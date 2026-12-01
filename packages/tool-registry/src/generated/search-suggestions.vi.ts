@@ -604,6 +604,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Trình tạo bản ghi DMARC",
+    slug: "dmarc-record-generator",
+  },
+  {
+    category: "network",
     name: "Trình xem báo cáo tổng hợp DMARC",
     slug: "dmarc-report-viewer",
   },

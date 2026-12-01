@@ -1,0 +1,4 @@
+{
+  "name": "DMARC-recordgenerator",
+  "description": "Genereer een DNS TXT-record voor DMARC op je domein. Kies een beleid, voeg ontvangers voor geaggregeerde rapporten toe en kopieer de recordnaam en waarde lokaal in je browser."
+}

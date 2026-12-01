@@ -604,6 +604,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "DMARC 레코드 생성기",
+    slug: "dmarc-record-generator",
+  },
+  {
+    category: "network",
     name: "DMARC 집계 보고서 뷰어",
     slug: "dmarc-report-viewer",
   },

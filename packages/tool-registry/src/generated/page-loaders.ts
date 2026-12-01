@@ -153,6 +153,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dicom-viewer": () => import("@tool/dicom-viewer/page"),
   "djvu-to-pdf-converter": () => import("@tool/djvu-to-pdf-converter/page"),
   "djvu-viewer": () => import("@tool/djvu-viewer/page"),
+  "dmarc-record-generator": () => import("@tool/dmarc-record-generator/page"),
   "dmarc-report-viewer": () => import("@tool/dmarc-report-viewer/page"),
   "dms-coordinate-converter": () =>
     import("@tool/dms-coordinate-converter/page"),

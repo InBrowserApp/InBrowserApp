@@ -15705,6 +15705,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["djvu-to-pdf-converter"],
   },
   {
+    slug: "dmarc-record-generator",
+    category: "network",
+    icon: "file-check",
+    tags: [
+      "dmarc",
+      "dns",
+      "txt",
+      "email",
+      "spf",
+      "dkim",
+      "policy",
+      "generator",
+      "rua",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد سجلات DMARC",
+        description:
+          "أنشئ سجل DMARC من نوع TXT في DNS لنطاقك. اختر سياسة وأضف مستلمي التقارير المجمّعة، ثم انسخ اسم السجل وقيمته مباشرةً في متصفّحك.",
+      },
+      de: {
+        name: "DMARC-Eintragsgenerator",
+        description:
+          "Erstelle einen DMARC-TXT-Eintrag für deine Domain. Wähle eine Richtlinie, füge Empfänger für Sammelberichte hinzu und kopiere Name und Wert direkt im Browser.",
+      },
+      en: {
+        name: "DMARC Record Generator",
+        description:
+          "Generate a DMARC DNS TXT record for your domain. Choose a policy, add aggregate report recipients, and copy the record name and value locally in your browser.",
+      },
+      es: {
+        name: "Generador de registros DMARC",
+        description:
+          "Genera un registro TXT de DMARC para tu dominio. Elige una política, añade destinatarios de informes agregados y copia el nombre y el valor del registro directamente desde el navegador.",
+      },
+      fr: {
+        name: "Générateur d’enregistrements DMARC",
+        description:
+          "Générez un enregistrement DNS TXT pour DMARC. Choisissez une politique, ajoutez les destinataires des rapports agrégés, puis copiez le nom et la valeur directement depuis votre navigateur.",
+      },
+      he: {
+        name: "מחולל רשומות DMARC",
+        description:
+          "צרו רשומת DNS מסוג TXT עבור DMARC בדומיין שלכם. בחרו מדיניות, הוסיפו נמענים לדוחות מצטברים והעתיקו את שם הרשומה ואת הערך ישירות בדפדפן.",
+      },
+      hi: {
+        name: "DMARC रिकॉर्ड जेनरेटर",
+        description:
+          "अपने डोमेन के लिए DMARC DNS TXT रिकॉर्ड बनाएँ। नीति चुनें, एग्रीगेट रिपोर्ट पाने वाले पते जोड़ें और रिकॉर्ड का नाम और मान ब्राउज़र से कॉपी करें।",
+      },
+      id: {
+        name: "Pembuat Record DMARC",
+        description:
+          "Buat record DNS TXT untuk DMARC di domain Anda. Pilih kebijakan, tambahkan alamat penerima laporan agregat, lalu salin nama dan nilai record langsung di browser.",
+      },
+      it: {
+        name: "Generatore di record DMARC",
+        description:
+          "Genera un record DNS TXT per DMARC. Scegli un criterio, aggiungi i destinatari dei report aggregati e copia il nome e il valore direttamente dal browser.",
+      },
+      ja: {
+        name: "DMARC レコード生成ツール",
+        description:
+          "ドメインの DMARC DNS TXT レコードを生成します。ポリシーを選び、集計レポートの送信先を追加して、レコード名と値をブラウザー内でコピーできます。",
+      },
+      ko: {
+        name: "DMARC 레코드 생성기",
+        description:
+          "도메인의 DMARC DNS TXT 레코드를 생성합니다. 정책을 선택하고 집계 보고서 수신 주소를 추가한 뒤 브라우저에서 로컬로 레코드 이름과 값을 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Rekod DMARC",
+        description:
+          "Jana rekod DNS TXT untuk DMARC bagi domain anda. Pilih dasar, tambah alamat penerima laporan agregat dan salin nama serta nilai rekod terus dalam pelayar.",
+      },
+      nl: {
+        name: "DMARC-recordgenerator",
+        description:
+          "Genereer een DNS TXT-record voor DMARC op je domein. Kies een beleid, voeg ontvangers voor geaggregeerde rapporten toe en kopieer de recordnaam en waarde lokaal in je browser.",
+      },
+      no: {
+        name: "Generator for DMARC-poster",
+        description:
+          "Lag en DNS-post av typen TXT for DMARC på domenet ditt. Velg policy, legg til mottakere av aggregerte rapporter og kopier navn og verdi direkte i nettleseren.",
+      },
+      pl: {
+        name: "Generator rekordów DMARC",
+        description:
+          "Utwórz rekord DNS typu TXT dla DMARC w swojej domenie. Wybierz zasadę, dodaj odbiorców raportów zbiorczych i skopiuj nazwę oraz wartość rekordu bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Gerador de registros DMARC",
+        description:
+          "Gere um registro TXT de DMARC para seu domínio. Escolha uma política, adicione destinatários de relatórios agregados e copie o nome e o valor diretamente no navegador.",
+      },
+      ru: {
+        name: "Генератор записей DMARC",
+        description:
+          "Создайте TXT-запись DMARC для своего домена. Выберите политику, добавьте получателей агрегированных отчётов и скопируйте имя и значение записи прямо в браузере.",
+      },
+      sv: {
+        name: "Generator för DMARC-poster",
+        description:
+          "Skapa en TXT-post för DMARC i domänens DNS. Välj policy, lägg till mottagare av aggregerade rapporter och kopiera postens namn och värde direkt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือสร้างระเบียน DMARC",
+        description:
+          "สร้างระเบียน DNS TXT สำหรับ DMARC ของโดเมนคุณ เลือกนโยบาย เพิ่มที่อยู่สำหรับรับรายงานสรุปรวม แล้วคัดลอกชื่อและค่าของระเบียนได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "DMARC Kaydı Oluşturucu",
+        description:
+          "Alan adınız için DMARC DNS TXT kaydı oluşturun. Bir politika seçin, toplu rapor alıcılarını ekleyin, kayıt adını ve değerini doğrudan tarayıcınızda kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo bản ghi DMARC",
+        description:
+          "Tạo bản ghi DNS TXT cho DMARC trên tên miền của bạn. Chọn chính sách, thêm địa chỉ nhận báo cáo tổng hợp và sao chép tên cùng giá trị ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "DMARC 记录生成器",
+        description:
+          "为您的域名生成 DMARC DNS TXT 记录。选择策略、添加汇总报告接收地址，并在浏览器本地复制记录名称和值。",
+      },
+      "zh-TW": {
+        name: "DMARC 記錄產生器",
+        description:
+          "為您的網域產生 DMARC DNS TXT 記錄。選擇政策、新增彙總報告接收地址，並在瀏覽器本機複製記錄名稱與值。",
+      },
+    },
+    relatedGroups: ["email-authentication"],
+    relatedTools: ["dmarc-report-viewer", "dns-lookup", "spf-record-validator"],
+  },
+  {
     slug: "dmarc-report-viewer",
     category: "network",
     icon: "table-2",
@@ -83612,6 +83747,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["djvu"],
     relatedTools: ["djvu-to-pdf-converter"],
+  },
+  "dmarc-record-generator": {
+    slug: "dmarc-record-generator",
+    category: "network",
+    icon: "file-check",
+    tags: [
+      "dmarc",
+      "dns",
+      "txt",
+      "email",
+      "spf",
+      "dkim",
+      "policy",
+      "generator",
+      "rua",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد سجلات DMARC",
+        description:
+          "أنشئ سجل DMARC من نوع TXT في DNS لنطاقك. اختر سياسة وأضف مستلمي التقارير المجمّعة، ثم انسخ اسم السجل وقيمته مباشرةً في متصفّحك.",
+      },
+      de: {
+        name: "DMARC-Eintragsgenerator",
+        description:
+          "Erstelle einen DMARC-TXT-Eintrag für deine Domain. Wähle eine Richtlinie, füge Empfänger für Sammelberichte hinzu und kopiere Name und Wert direkt im Browser.",
+      },
+      en: {
+        name: "DMARC Record Generator",
+        description:
+          "Generate a DMARC DNS TXT record for your domain. Choose a policy, add aggregate report recipients, and copy the record name and value locally in your browser.",
+      },
+      es: {
+        name: "Generador de registros DMARC",
+        description:
+          "Genera un registro TXT de DMARC para tu dominio. Elige una política, añade destinatarios de informes agregados y copia el nombre y el valor del registro directamente desde el navegador.",
+      },
+      fr: {
+        name: "Générateur d’enregistrements DMARC",
+        description:
+          "Générez un enregistrement DNS TXT pour DMARC. Choisissez une politique, ajoutez les destinataires des rapports agrégés, puis copiez le nom et la valeur directement depuis votre navigateur.",
+      },
+      he: {
+        name: "מחולל רשומות DMARC",
+        description:
+          "צרו רשומת DNS מסוג TXT עבור DMARC בדומיין שלכם. בחרו מדיניות, הוסיפו נמענים לדוחות מצטברים והעתיקו את שם הרשומה ואת הערך ישירות בדפדפן.",
+      },
+      hi: {
+        name: "DMARC रिकॉर्ड जेनरेटर",
+        description:
+          "अपने डोमेन के लिए DMARC DNS TXT रिकॉर्ड बनाएँ। नीति चुनें, एग्रीगेट रिपोर्ट पाने वाले पते जोड़ें और रिकॉर्ड का नाम और मान ब्राउज़र से कॉपी करें।",
+      },
+      id: {
+        name: "Pembuat Record DMARC",
+        description:
+          "Buat record DNS TXT untuk DMARC di domain Anda. Pilih kebijakan, tambahkan alamat penerima laporan agregat, lalu salin nama dan nilai record langsung di browser.",
+      },
+      it: {
+        name: "Generatore di record DMARC",
+        description:
+          "Genera un record DNS TXT per DMARC. Scegli un criterio, aggiungi i destinatari dei report aggregati e copia il nome e il valore direttamente dal browser.",
+      },
+      ja: {
+        name: "DMARC レコード生成ツール",
+        description:
+          "ドメインの DMARC DNS TXT レコードを生成します。ポリシーを選び、集計レポートの送信先を追加して、レコード名と値をブラウザー内でコピーできます。",
+      },
+      ko: {
+        name: "DMARC 레코드 생성기",
+        description:
+          "도메인의 DMARC DNS TXT 레코드를 생성합니다. 정책을 선택하고 집계 보고서 수신 주소를 추가한 뒤 브라우저에서 로컬로 레코드 이름과 값을 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Rekod DMARC",
+        description:
+          "Jana rekod DNS TXT untuk DMARC bagi domain anda. Pilih dasar, tambah alamat penerima laporan agregat dan salin nama serta nilai rekod terus dalam pelayar.",
+      },
+      nl: {
+        name: "DMARC-recordgenerator",
+        description:
+          "Genereer een DNS TXT-record voor DMARC op je domein. Kies een beleid, voeg ontvangers voor geaggregeerde rapporten toe en kopieer de recordnaam en waarde lokaal in je browser.",
+      },
+      no: {
+        name: "Generator for DMARC-poster",
+        description:
+          "Lag en DNS-post av typen TXT for DMARC på domenet ditt. Velg policy, legg til mottakere av aggregerte rapporter og kopier navn og verdi direkte i nettleseren.",
+      },
+      pl: {
+        name: "Generator rekordów DMARC",
+        description:
+          "Utwórz rekord DNS typu TXT dla DMARC w swojej domenie. Wybierz zasadę, dodaj odbiorców raportów zbiorczych i skopiuj nazwę oraz wartość rekordu bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Gerador de registros DMARC",
+        description:
+          "Gere um registro TXT de DMARC para seu domínio. Escolha uma política, adicione destinatários de relatórios agregados e copie o nome e o valor diretamente no navegador.",
+      },
+      ru: {
+        name: "Генератор записей DMARC",
+        description:
+          "Создайте TXT-запись DMARC для своего домена. Выберите политику, добавьте получателей агрегированных отчётов и скопируйте имя и значение записи прямо в браузере.",
+      },
+      sv: {
+        name: "Generator för DMARC-poster",
+        description:
+          "Skapa en TXT-post för DMARC i domänens DNS. Välj policy, lägg till mottagare av aggregerade rapporter och kopiera postens namn och värde direkt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือสร้างระเบียน DMARC",
+        description:
+          "สร้างระเบียน DNS TXT สำหรับ DMARC ของโดเมนคุณ เลือกนโยบาย เพิ่มที่อยู่สำหรับรับรายงานสรุปรวม แล้วคัดลอกชื่อและค่าของระเบียนได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "DMARC Kaydı Oluşturucu",
+        description:
+          "Alan adınız için DMARC DNS TXT kaydı oluşturun. Bir politika seçin, toplu rapor alıcılarını ekleyin, kayıt adını ve değerini doğrudan tarayıcınızda kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo bản ghi DMARC",
+        description:
+          "Tạo bản ghi DNS TXT cho DMARC trên tên miền của bạn. Chọn chính sách, thêm địa chỉ nhận báo cáo tổng hợp và sao chép tên cùng giá trị ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "DMARC 记录生成器",
+        description:
+          "为您的域名生成 DMARC DNS TXT 记录。选择策略、添加汇总报告接收地址，并在浏览器本地复制记录名称和值。",
+      },
+      "zh-TW": {
+        name: "DMARC 記錄產生器",
+        description:
+          "為您的網域產生 DMARC DNS TXT 記錄。選擇政策、新增彙總報告接收地址，並在瀏覽器本機複製記錄名稱與值。",
+      },
+    },
+    relatedGroups: ["email-authentication"],
+    relatedTools: ["dmarc-report-viewer", "dns-lookup", "spf-record-validator"],
   },
   "dmarc-report-viewer": {
     slug: "dmarc-report-viewer",
