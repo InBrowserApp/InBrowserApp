@@ -2063,6 +2063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "Penjana Jadual Syif Bergilir",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "Penukar RTF kepada PDF",
     slug: "rtf-to-pdf-converter",

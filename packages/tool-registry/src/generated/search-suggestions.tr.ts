@@ -2063,6 +2063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "Dönüşümlü Vardiya Çizelgesi Oluşturucu",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "RTF’den PDF’ye Dönüştürücü",
     slug: "rtf-to-pdf-converter",

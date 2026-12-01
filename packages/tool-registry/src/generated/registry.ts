@@ -53697,6 +53697,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["base64-encoder-decoder"],
   },
   {
+    slug: "rotating-shift-schedule-generator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "rotating shift",
+      "shift schedule",
+      "shift pattern",
+      "rota",
+      "days off",
+      "2-2-3",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد جدول الورديات المتناوبة",
+        description:
+          "أنشئ جدولًا شخصيًا يكرّر الورديات النهارية والمسائية والليلية وأيام الراحة. طبّق الدورة على نطاق تواريخ، واعرض الجدول ونزّله بصيغة CSV.",
+      },
+      de: {
+        name: "Schichtplan-Generator für Wechselschichten",
+        description:
+          "Erstelle deinen persönlichen Plan mit Tag-, Spät- und Nachtschichten sowie freien Tagen. Wähle den Zeitraum, prüfe den Schichtplan und lade ihn als CSV herunter.",
+      },
+      en: {
+        name: "Rotating Shift Schedule Generator",
+        description:
+          "Build a personal rotation of day, evening, and night shifts and days off. Apply it to a date range, preview the schedule, and download a CSV.",
+      },
+      es: {
+        name: "Generador de horarios de turnos rotativos",
+        description:
+          "Crea tu propio ciclo de turnos de día, de tarde y de noche y días de descanso. Aplícalo a un intervalo de fechas, consulta el calendario y descárgalo en CSV.",
+      },
+      fr: {
+        name: "Générateur de planning de roulement",
+        description:
+          "Créez votre cycle de postes de jour, du soir et de nuit avec vos jours de repos. Appliquez-le à une période, consultez le planning et téléchargez-le en CSV.",
+      },
+      he: {
+        name: "מחולל לוח משמרות מחזורי",
+        description:
+          "בנו מחזור אישי של משמרות יום, ערב ולילה וימי מנוחה. החילו אותו על טווח תאריכים, בדקו את לוח המשמרות והורידו קובץ CSV.",
+      },
+      hi: {
+        name: "रोटेटिंग शिफ़्ट शेड्यूल जनरेटर",
+        description:
+          "दिन, शाम और रात की शिफ़्ट और छुट्टी के दिनों का अपना चक्र बनाएँ। इसे तारीखों की चुनी हुई अवधि पर लागू करें, शेड्यूल देखें और CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Jadwal Sif Bergilir",
+        description:
+          "Buat jadwal pribadi dengan rotasi sif siang, sore, malam, dan hari libur. Terapkan pola ke rentang tanggal, lihat jadwalnya, dan unduh CSV.",
+      },
+      it: {
+        name: "Generatore di turni di lavoro a rotazione",
+        description:
+          "Crea la tua rotazione di turni diurni, serali, notturni e giorni di riposo. Applicala a un intervallo di date, controlla il calendario e scaricalo in CSV.",
+      },
+      ja: {
+        name: "交代勤務シフト表作成",
+        description:
+          "日勤・準夜勤・夜勤・休みの個人用ローテーションを作成します。指定期間に適用してシフト表を確認し、CSVをダウンロードできます。",
+      },
+      ko: {
+        name: "교대근무표 생성기",
+        description:
+          "주간·오후·야간 근무와 휴무로 개인 교대 패턴을 만드세요. 날짜 범위에 적용해 근무표를 미리 보고 CSV로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Jadual Syif Bergilir",
+        description:
+          "Bina jadual peribadi dengan giliran syif siang, petang, malam dan hari rehat. Gunakan corak giliran pada julat tarikh, pratonton jadual dan muat turun CSV.",
+      },
+      nl: {
+        name: "Roterend dienstrooster maken",
+        description:
+          "Maak een persoonlijk rooster met dagdiensten, avonddiensten, nachtdiensten en vrije dagen. Kies een periode, bekijk je rooster en download het als CSV.",
+      },
+      no: {
+        name: "Lag en rullerende turnusplan",
+        description:
+          "Lag en personlig turnus med dagvakter, kveldsvakter, nattevakter og fridager. Velg en periode, se over planen og last den ned som CSV.",
+      },
+      pl: {
+        name: "Generator grafiku pracy zmianowej",
+        description:
+          "Ułóż własny cykl zmian dziennych, popołudniowych i nocnych oraz dni wolnych. Wybierz zakres dat, sprawdź grafik i pobierz plik CSV.",
+      },
+      pt: {
+        name: "Gerador de escala de turnos rotativos",
+        description:
+          "Monte sua escala com um ciclo de turnos diurnos, da tarde e noturnos, além de dias de folga. Aplique a escala a um período, confira as datas e baixe o CSV.",
+      },
+      ru: {
+        name: "Генератор графика смен",
+        description:
+          "Составьте свой график с чередованием дневных, вечерних и ночных смен и выходных. Задайте период, проверьте график и скачайте его в CSV.",
+      },
+      sv: {
+        name: "Skapa rullande skiftschema",
+        description:
+          "Bygg ett personligt rullande schema med dagpass, kvällspass, nattpass och lediga dagar. Välj en period, granska schemat och ladda ner det som CSV.",
+      },
+      th: {
+        name: "เครื่องมือสร้างตารางกะหมุนเวียน",
+        description:
+          "สร้างตารางกะส่วนตัวที่หมุนเวียนระหว่างกะกลางวัน กะเย็น กะกลางคืน และวันหยุด ใช้รูปแบบที่ตั้งไว้กับช่วงวันที่ ดูตัวอย่างตาราง และดาวน์โหลด CSV",
+      },
+      tr: {
+        name: "Dönüşümlü Vardiya Çizelgesi Oluşturucu",
+        description:
+          "Gündüz, akşam ve gece vardiyalarını ve izin günlerini içeren kişisel bir döngü oluşturun. Bir tarih aralığına uygulayın, çizelgeyi önizleyin ve CSV olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo lịch ca luân phiên",
+        description:
+          "Lập lịch luân phiên cho cá nhân với ca ngày, ca chiều, ca đêm và ngày nghỉ. Áp dụng chu kỳ cho một khoảng ngày, xem trước lịch và tải CSV.",
+      },
+      "zh-CN": {
+        name: "轮班表生成器",
+        description:
+          "为个人设置白班、中班、夜班和休息的轮换顺序，应用到指定日期范围，预览班表并下载 CSV。",
+      },
+      "zh-TW": {
+        name: "輪班表產生器",
+        description:
+          "為個人設定日班、小夜班、大夜班和休假的輪替順序，套用到指定日期範圍，預覽班表並下載 CSV。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "work-hours-calculator",
+      "ical-event-generator",
+      "iso-week-number-calculator",
+    ],
+  },
+  {
     slug: "rtf-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -123082,6 +123218,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["classical-ciphers"],
     relatedTools: ["base64-encoder-decoder"],
+  },
+  "rotating-shift-schedule-generator": {
+    slug: "rotating-shift-schedule-generator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "rotating shift",
+      "shift schedule",
+      "shift pattern",
+      "rota",
+      "days off",
+      "2-2-3",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد جدول الورديات المتناوبة",
+        description:
+          "أنشئ جدولًا شخصيًا يكرّر الورديات النهارية والمسائية والليلية وأيام الراحة. طبّق الدورة على نطاق تواريخ، واعرض الجدول ونزّله بصيغة CSV.",
+      },
+      de: {
+        name: "Schichtplan-Generator für Wechselschichten",
+        description:
+          "Erstelle deinen persönlichen Plan mit Tag-, Spät- und Nachtschichten sowie freien Tagen. Wähle den Zeitraum, prüfe den Schichtplan und lade ihn als CSV herunter.",
+      },
+      en: {
+        name: "Rotating Shift Schedule Generator",
+        description:
+          "Build a personal rotation of day, evening, and night shifts and days off. Apply it to a date range, preview the schedule, and download a CSV.",
+      },
+      es: {
+        name: "Generador de horarios de turnos rotativos",
+        description:
+          "Crea tu propio ciclo de turnos de día, de tarde y de noche y días de descanso. Aplícalo a un intervalo de fechas, consulta el calendario y descárgalo en CSV.",
+      },
+      fr: {
+        name: "Générateur de planning de roulement",
+        description:
+          "Créez votre cycle de postes de jour, du soir et de nuit avec vos jours de repos. Appliquez-le à une période, consultez le planning et téléchargez-le en CSV.",
+      },
+      he: {
+        name: "מחולל לוח משמרות מחזורי",
+        description:
+          "בנו מחזור אישי של משמרות יום, ערב ולילה וימי מנוחה. החילו אותו על טווח תאריכים, בדקו את לוח המשמרות והורידו קובץ CSV.",
+      },
+      hi: {
+        name: "रोटेटिंग शिफ़्ट शेड्यूल जनरेटर",
+        description:
+          "दिन, शाम और रात की शिफ़्ट और छुट्टी के दिनों का अपना चक्र बनाएँ। इसे तारीखों की चुनी हुई अवधि पर लागू करें, शेड्यूल देखें और CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Jadwal Sif Bergilir",
+        description:
+          "Buat jadwal pribadi dengan rotasi sif siang, sore, malam, dan hari libur. Terapkan pola ke rentang tanggal, lihat jadwalnya, dan unduh CSV.",
+      },
+      it: {
+        name: "Generatore di turni di lavoro a rotazione",
+        description:
+          "Crea la tua rotazione di turni diurni, serali, notturni e giorni di riposo. Applicala a un intervallo di date, controlla il calendario e scaricalo in CSV.",
+      },
+      ja: {
+        name: "交代勤務シフト表作成",
+        description:
+          "日勤・準夜勤・夜勤・休みの個人用ローテーションを作成します。指定期間に適用してシフト表を確認し、CSVをダウンロードできます。",
+      },
+      ko: {
+        name: "교대근무표 생성기",
+        description:
+          "주간·오후·야간 근무와 휴무로 개인 교대 패턴을 만드세요. 날짜 범위에 적용해 근무표를 미리 보고 CSV로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Jadual Syif Bergilir",
+        description:
+          "Bina jadual peribadi dengan giliran syif siang, petang, malam dan hari rehat. Gunakan corak giliran pada julat tarikh, pratonton jadual dan muat turun CSV.",
+      },
+      nl: {
+        name: "Roterend dienstrooster maken",
+        description:
+          "Maak een persoonlijk rooster met dagdiensten, avonddiensten, nachtdiensten en vrije dagen. Kies een periode, bekijk je rooster en download het als CSV.",
+      },
+      no: {
+        name: "Lag en rullerende turnusplan",
+        description:
+          "Lag en personlig turnus med dagvakter, kveldsvakter, nattevakter og fridager. Velg en periode, se over planen og last den ned som CSV.",
+      },
+      pl: {
+        name: "Generator grafiku pracy zmianowej",
+        description:
+          "Ułóż własny cykl zmian dziennych, popołudniowych i nocnych oraz dni wolnych. Wybierz zakres dat, sprawdź grafik i pobierz plik CSV.",
+      },
+      pt: {
+        name: "Gerador de escala de turnos rotativos",
+        description:
+          "Monte sua escala com um ciclo de turnos diurnos, da tarde e noturnos, além de dias de folga. Aplique a escala a um período, confira as datas e baixe o CSV.",
+      },
+      ru: {
+        name: "Генератор графика смен",
+        description:
+          "Составьте свой график с чередованием дневных, вечерних и ночных смен и выходных. Задайте период, проверьте график и скачайте его в CSV.",
+      },
+      sv: {
+        name: "Skapa rullande skiftschema",
+        description:
+          "Bygg ett personligt rullande schema med dagpass, kvällspass, nattpass och lediga dagar. Välj en period, granska schemat och ladda ner det som CSV.",
+      },
+      th: {
+        name: "เครื่องมือสร้างตารางกะหมุนเวียน",
+        description:
+          "สร้างตารางกะส่วนตัวที่หมุนเวียนระหว่างกะกลางวัน กะเย็น กะกลางคืน และวันหยุด ใช้รูปแบบที่ตั้งไว้กับช่วงวันที่ ดูตัวอย่างตาราง และดาวน์โหลด CSV",
+      },
+      tr: {
+        name: "Dönüşümlü Vardiya Çizelgesi Oluşturucu",
+        description:
+          "Gündüz, akşam ve gece vardiyalarını ve izin günlerini içeren kişisel bir döngü oluşturun. Bir tarih aralığına uygulayın, çizelgeyi önizleyin ve CSV olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo lịch ca luân phiên",
+        description:
+          "Lập lịch luân phiên cho cá nhân với ca ngày, ca chiều, ca đêm và ngày nghỉ. Áp dụng chu kỳ cho một khoảng ngày, xem trước lịch và tải CSV.",
+      },
+      "zh-CN": {
+        name: "轮班表生成器",
+        description:
+          "为个人设置白班、中班、夜班和休息的轮换顺序，应用到指定日期范围，预览班表并下载 CSV。",
+      },
+      "zh-TW": {
+        name: "輪班表產生器",
+        description:
+          "為個人設定日班、小夜班、大夜班和休假的輪替順序，套用到指定日期範圍，預覽班表並下載 CSV。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "work-hours-calculator",
+      "ical-event-generator",
+      "iso-week-number-calculator",
+    ],
   },
   "rtf-to-pdf-converter": {
     slug: "rtf-to-pdf-converter",

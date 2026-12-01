@@ -2063,6 +2063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "Công cụ tạo lịch ca luân phiên",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "Trình chuyển đổi RTF sang PDF",
     slug: "rtf-to-pdf-converter",

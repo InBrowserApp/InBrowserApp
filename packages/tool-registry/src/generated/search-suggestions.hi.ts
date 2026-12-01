@@ -2063,6 +2063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "रोटेटिंग शिफ़्ट शेड्यूल जनरेटर",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "RTF से PDF कन्वर्टर",
     slug: "rtf-to-pdf-converter",

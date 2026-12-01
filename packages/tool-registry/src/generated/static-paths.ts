@@ -37906,6 +37906,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rotating-shift-schedule-generator",
+    language: "ar",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "de",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "en",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "es",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "fr",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "he",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "hi",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "id",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "it",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "ja",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "ko",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "ms",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "nl",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "no",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "pl",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "pt",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "ru",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "sv",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "th",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "tr",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "vi",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rotating-shift-schedule-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "rtf-to-pdf-converter",
     language: "ar",
   },

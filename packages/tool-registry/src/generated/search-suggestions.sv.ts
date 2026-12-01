@@ -2063,6 +2063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "Skapa rullande skiftschema",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "Konverterare från RTF till PDF",
     slug: "rtf-to-pdf-converter",
