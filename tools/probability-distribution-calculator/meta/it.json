@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di distribuzioni di probabilità",
+  "description": "Calcola le probabilità delle distribuzioni normale, binomiale e di Poisson. Trova la probabilità sotto o sopra una soglia, in un intervallo o per un conteggio esatto."
+}

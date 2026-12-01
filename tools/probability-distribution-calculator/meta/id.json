@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Distribusi Probabilitas",
+  "description": "Hitung peluang dari distribusi normal, binomial, dan Poisson. Cari peluang ekor bawah, ekor atas, selang, atau jumlah kejadian tertentu, lalu salin hasilnya."
+}

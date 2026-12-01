@@ -2183,6 +2183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
+    category: "misc",
+    name: "Olasılık Dağılımı Hesaplayıcı",
+    slug: "probability-distribution-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF’yi Parolayla Koru",
     slug: "protect-pdf",

@@ -2183,6 +2183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
+    category: "misc",
+    name: "Калькулятор распределений вероятностей",
+    slug: "probability-distribution-calculator",
+  },
+  {
     category: "pdf",
     name: "Защитить PDF паролем",
     slug: "protect-pdf",

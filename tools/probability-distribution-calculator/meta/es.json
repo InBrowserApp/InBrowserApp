@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de distribuciones de probabilidad",
+  "description": "Calcula probabilidades de las distribuciones normal, binomial y de Poisson. Obtén la cola inferior o superior, la probabilidad de un intervalo o de un recuento exacto y copia el resultado."
+}

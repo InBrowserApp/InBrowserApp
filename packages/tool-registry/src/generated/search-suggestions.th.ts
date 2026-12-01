@@ -2183,6 +2183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
+    category: "misc",
+    name: "เครื่องคำนวณการแจกแจงความน่าจะเป็น",
+    slug: "probability-distribution-calculator",
+  },
+  {
     category: "pdf",
     name: "ตั้งรหัสผ่านให้ PDF",
     slug: "protect-pdf",

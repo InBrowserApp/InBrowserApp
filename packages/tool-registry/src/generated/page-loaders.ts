@@ -541,6 +541,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "prettier-code-formatter": () => import("@tool/prettier-code-formatter/page"),
   "printer-test-page-generator": () =>
     import("@tool/printer-test-page-generator/page"),
+  "probability-distribution-calculator": () =>
+    import("@tool/probability-distribution-calculator/page"),
   "protect-pdf": () => import("@tool/protect-pdf/page"),
   "pst-viewer": () => import("@tool/pst-viewer/page"),
   "px-rem-em-converter": () => import("@tool/px-rem-em-converter/page"),

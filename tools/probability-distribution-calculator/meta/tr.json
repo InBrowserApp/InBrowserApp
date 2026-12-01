@@ -1,0 +1,4 @@
+{
+  "name": "Olasılık Dağılımı Hesaplayıcı",
+  "description": "Normal, binom ve Poisson dağılımlarında olasılık hesaplayın. Alt veya üst kuyruk, aralık ya da tam bir olay sayısı için sonucu bulup kopyalayın."
+}

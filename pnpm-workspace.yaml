@@ -343,6 +343,7 @@ catalog:
   jsqr: ^1.4.0
   jspdf: ^4.2.1
   knip: ^6.45.1
+  lib-r-math.js: 3.0.3
   libphonenumber-js: 1.13.17
   lint-staged: ^17.6.1
   libxml2-wasm: 0.7.2

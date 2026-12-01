@@ -2183,6 +2183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
+    category: "misc",
+    name: "Kalkulator Taburan Kebarangkalian",
+    slug: "probability-distribution-calculator",
+  },
+  {
     category: "pdf",
     name: "Lindungi PDF dengan Kata Laluan",
     slug: "protect-pdf",

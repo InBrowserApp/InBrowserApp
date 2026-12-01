@@ -2183,6 +2183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
+    category: "misc",
+    name: "Máy tính phân phối xác suất",
+    slug: "probability-distribution-calculator",
+  },
+  {
     category: "pdf",
     name: "Đặt mật khẩu cho PDF",
     slug: "protect-pdf",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculator voor kansverdelingen",
+  "description": "Bereken kansen voor de normale verdeling, binomiale verdeling en poissonverdeling. Bepaal de kans onder of boven een grens, binnen een interval of voor een exact aantal, en kopieer het resultaat."
+}
