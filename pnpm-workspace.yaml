@@ -233,6 +233,8 @@ catalog:
   odf-kit: 0.14.6
   saxes: 6.0.0
   css-tree: 3.2.1
+  "@csstools/selector-specificity": 6.0.1
+  postcss-selector-parser: 7.2.1
   "@types/css-tree": 3.2.0
   "@silurus/ooxml": 0.90.1
   "@anglinb/city-hash": ^1.1.0

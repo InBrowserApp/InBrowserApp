@@ -1,0 +1,14 @@
+{
+  "input": "Sélecteurs CSS",
+  "hint": "Séparez les sélecteurs par des virgules.",
+  "useSample": "Ouvrir l’exemple",
+  "result": "Comparaison de la spécificité",
+  "empty": "Saisissez un sélecteur ou ouvrez l’exemple pour voir sa spécificité.",
+  "invalid": "Vérifiez la syntaxe. Collez le sélecteur ou la liste séparée par des virgules qui précède l’accolade ouvrante d’une règle CSS.",
+  "nesting": "Développez le sélecteur imbriqué avec sa liste de sélecteurs parents avant de calculer la spécificité.",
+  "selector": "Sélecteur",
+  "ids": "Identifiants",
+  "classes": "Classes, attributs, pseudo-classes",
+  "types": "Types et pseudo-éléments",
+  "highest": "Maximale"
+}

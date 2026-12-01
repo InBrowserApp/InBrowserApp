@@ -1,0 +1,4 @@
+{
+  "name": "CSS 選擇器權重計算器",
+  "description": "計算 CSS 選擇器權重（specificity）。比較清單中各選擇器的 ID、類別和型態計數，支援 :is()、:where()、:has() 和 :nth-child()。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "CSS Özgüllük Hesaplayıcısı",
+  "description": "CSS seçicilerinin özgüllüğünü hesaplayın. :is(), :where(), :has() ve :nth-child() içeren seçici listelerinde kimlik, sınıf ve tür sayılarını karşılaştırın."
+}

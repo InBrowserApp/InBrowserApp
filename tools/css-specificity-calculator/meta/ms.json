@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Kekhususan Pemilih CSS",
+  "description": "Kira kekhususan pemilih CSS. Bandingkan bilangan ID, kelas dan jenis dalam senarai pemilih, termasuk :is(), :where(), :has() dan :nth-child()."
+}

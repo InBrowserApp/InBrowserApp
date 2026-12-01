@@ -1,0 +1,14 @@
+{
+  "input": "CSS seçicileri",
+  "hint": "Seçicileri virgülle ayırın.",
+  "useSample": "Örneği kullan",
+  "result": "Özgüllük karşılaştırması",
+  "empty": "Özgüllüğünü görmek için bir seçici girin veya örneği kullanın.",
+  "invalid": "Seçici sözdizimini kontrol edin. CSS kuralının açılış süslü parantezinden önce gelen seçiciyi veya virgülle ayrılmış seçici listesini yapıştırın.",
+  "nesting": "Özgüllüğü hesaplamadan önce iç içe seçiciyi üst kuralın seçici listesiyle genişletin.",
+  "selector": "Seçici",
+  "ids": "Kimlikler (ID)",
+  "classes": "Sınıflar, öznitelikler, sözde sınıflar",
+  "types": "Türler ve sözde öğeler",
+  "highest": "En yüksek özgüllük"
+}

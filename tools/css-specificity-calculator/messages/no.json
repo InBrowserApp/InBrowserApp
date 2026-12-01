@@ -1,0 +1,14 @@
+{
+  "input": "CSS-selektorer",
+  "hint": "Skill selektorene med komma.",
+  "useSample": "Bruk eksempel",
+  "result": "Sammenligning av spesifisitet",
+  "empty": "Skriv inn en selektor eller bruk eksempelet for å se spesifisiteten.",
+  "invalid": "Sjekk selektorsyntaksen. Lim inn bare delen før den første krøllparentesen i en CSS-regel, altså én selektor eller en kommaseparert liste.",
+  "nesting": "Utvid den nøstede selektoren med selektorlisten fra den overordnede regelen før du beregner spesifisiteten.",
+  "selector": "Selektor",
+  "ids": "ID-er",
+  "classes": "Klasser, attributter og pseudoklasser",
+  "types": "Typer og pseudoelementer",
+  "highest": "Høyest"
+}

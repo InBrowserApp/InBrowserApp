@@ -1,0 +1,14 @@
+{
+  "input": "Bộ chọn CSS",
+  "hint": "Phân tách các bộ chọn bằng dấu phẩy.",
+  "useSample": "Dùng mẫu",
+  "result": "So sánh độ ưu tiên",
+  "empty": "Nhập bộ chọn hoặc dùng mẫu để xem độ ưu tiên.",
+  "invalid": "Kiểm tra cú pháp bộ chọn. Dán bộ chọn hoặc danh sách phân tách bằng dấu phẩy nằm trước dấu ngoặc nhọn mở của quy tắc CSS.",
+  "nesting": "Mở rộng bộ chọn lồng bằng danh sách bộ chọn cha trước khi tính độ ưu tiên.",
+  "selector": "Bộ chọn",
+  "ids": "ID",
+  "classes": "Lớp, thuộc tính, lớp giả",
+  "types": "Kiểu, phần tử giả",
+  "highest": "Cao nhất"
+}

@@ -1,0 +1,14 @@
+{
+  "input": "Selektory CSS",
+  "hint": "Oddziel selektory przecinkami.",
+  "useSample": "Użyj przykładu",
+  "result": "Porównanie specyficzności",
+  "empty": "Wpisz selektor lub użyj przykładu, aby zobaczyć jego specyficzność.",
+  "invalid": "Sprawdź składnię. Wklej selektor lub listę selektorów rozdzielonych przecinkami z części reguły CSS przed klamrą otwierającą.",
+  "nesting": "Przed obliczeniem specyficzności rozwiń zagnieżdżony selektor za pomocą listy selektorów reguły nadrzędnej.",
+  "selector": "Selektor",
+  "ids": "Identyfikatory",
+  "classes": "Klasy, atrybuty i pseudoklasy",
+  "types": "Typy i pseudoelementy",
+  "highest": "Najwyższa specyficzność"
+}

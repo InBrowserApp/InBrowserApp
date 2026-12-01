@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Spesifisitas CSS",
+  "description": "Hitung spesifisitas selektor CSS. Bandingkan jumlah ID, kelas, dan tipe pada daftar selektor, termasuk yang menggunakan :is(), :where(), :has(), dan :nth-child()."
+}

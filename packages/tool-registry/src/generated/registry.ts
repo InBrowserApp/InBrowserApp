@@ -15099,6 +15099,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["css-gradient-generator", "css-box-shadow-generator"],
   },
   {
+    slug: "css-specificity-calculator",
+    category: "web",
+    icon: "calculator",
+    tags: ["css", "selectors", "specificity", "cascade", "calculator"],
+    locales: {
+      ar: {
+        name: "حاسبة خصوصية محددات CSS",
+        description:
+          "احسب خصوصية محددات CSS وقارن أعداد المعرّفات والأصناف والأنواع في قائمة محددات، بما فيها ⁦:is()⁩ و⁦:where()⁩ و⁦:has()⁩ و⁦:nth-child()⁩.",
+      },
+      de: {
+        name: "Rechner für CSS-Spezifität",
+        description:
+          "Berechnen Sie die Spezifität von CSS-Selektoren. Vergleichen Sie die Anzahlen für IDs, Klassen und Typen in einer Selektorliste, auch mit :is(), :where(), :has() und :nth-child().",
+      },
+      en: {
+        name: "CSS Specificity Calculator",
+        description:
+          "Calculate CSS selector specificity. Compare ID, class, and type counts for a selector list, including :is(), :where(), :has(), and :nth-child().",
+      },
+      es: {
+        name: "Calculadora de especificidad CSS",
+        description:
+          "Calcula la especificidad de los selectores CSS. Compara el número de ID, clases y tipos de una lista de selectores, incluidos :is(), :where(), :has() y :nth-child().",
+      },
+      fr: {
+        name: "Calculateur de spécificité CSS",
+        description:
+          "Calculez la spécificité des sélecteurs CSS. Comparez le poids des identifiants, classes et types dans une liste de sélecteurs, y compris avec :is(), :where(), :has() et :nth-child().",
+      },
+      he: {
+        name: "מחשבון ספציפיות לסלקטורים ב־CSS",
+        description:
+          "חשבו והשוו ספציפיות של סלקטורים ב־CSS לפי ספירת מזהים, מחלקות וסוגי אלמנטים. הכלי תומך גם ב־⁦:is()⁩, ⁦:where()⁩, ⁦:has()⁩ ו־⁦:nth-child()⁩.",
+      },
+      hi: {
+        name: "CSS स्पेसिफ़िसिटी कैलकुलेटर",
+        description:
+          "CSS सेलेक्टर की स्पेसिफ़िसिटी निकालें। सेलेक्टर सूची के ID, क्लास और टाइप की गिनती की तुलना करें। :is(), :where(), :has() और :nth-child() भी समर्थित हैं।",
+      },
+      id: {
+        name: "Kalkulator Spesifisitas CSS",
+        description:
+          "Hitung spesifisitas selektor CSS. Bandingkan jumlah ID, kelas, dan tipe pada daftar selektor, termasuk yang menggunakan :is(), :where(), :has(), dan :nth-child().",
+      },
+      it: {
+        name: "Calcolatore di specificità CSS",
+        description:
+          "Calcola la specificità dei selettori CSS. Confronta i conteggi di ID, classi e tipi in una lista di selettori, tra cui :is(), :where(), :has() e :nth-child().",
+      },
+      ja: {
+        name: "CSS 詳細度計算ツール",
+        description:
+          "CSS セレクターの詳細度を計算し、ID、クラス、型の各項目の数を比較します。:is()、:where()、:has()、:nth-child() を含むセレクターリストに対応しています。",
+      },
+      ko: {
+        name: "CSS 선택자 명시도 계산기",
+        description:
+          "CSS 선택자의 명시도를 계산하세요. :is(), :where(), :has(), :nth-child()를 포함한 선택자 목록의 ID, 클래스, 타입 개수를 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kekhususan Pemilih CSS",
+        description:
+          "Kira kekhususan pemilih CSS. Bandingkan bilangan ID, kelas dan jenis dalam senarai pemilih, termasuk :is(), :where(), :has() dan :nth-child().",
+      },
+      nl: {
+        name: "CSS-specificiteitscalculator",
+        description:
+          "Bereken de specificiteit van CSS-selectors. Vergelijk de aantallen ID’s, klassen en types in een selectorlijst, ook bij :is(), :where(), :has() en :nth-child().",
+      },
+      no: {
+        name: "Kalkulator for CSS-spesifisitet",
+        description:
+          "Beregn spesifisiteten til CSS-selektorer. Sammenlign antall ID-er, klasser og typer i en selektorliste, også med :is(), :where(), :has() og :nth-child().",
+      },
+      pl: {
+        name: "Kalkulator specyficzności CSS",
+        description:
+          "Oblicz specyficzność selektorów CSS. Porównaj liczbę identyfikatorów, klas i typów na liście selektorów, w tym :is(), :where(), :has() i :nth-child().",
+      },
+      pt: {
+        name: "Calculadora de especificidade CSS",
+        description:
+          "Calcule a especificidade de seletores CSS. Compare as contagens de IDs, classes e tipos de uma lista de seletores, inclusive com :is(), :where(), :has() e :nth-child().",
+      },
+      ru: {
+        name: "Калькулятор специфичности CSS",
+        description:
+          "Рассчитайте специфичность CSS-селекторов. Сравните их вес по идентификаторам, классам и типам элементов. Поддерживаются :is(), :where(), :has() и :nth-child().",
+      },
+      sv: {
+        name: "Kalkylator för CSS-specificitet",
+        description:
+          "Beräkna specificiteten för CSS-selektorer. Jämför antalet ID:n, klasser och typer i en lista med selektorer, även med :is(), :where(), :has() och :nth-child().",
+      },
+      th: {
+        name: "เครื่องคำนวณความเฉพาะเจาะจงของตัวเลือก CSS",
+        description:
+          "คำนวณน้ำหนักความเฉพาะเจาะจง (specificity) ของตัวเลือก CSS เปรียบเทียบจำนวน ID คลาส และชนิดองค์ประกอบในรายการตัวเลือก รวมถึง :is(), :where(), :has() และ :nth-child()",
+      },
+      tr: {
+        name: "CSS Özgüllük Hesaplayıcısı",
+        description:
+          "CSS seçicilerinin özgüllüğünü hesaplayın. :is(), :where(), :has() ve :nth-child() içeren seçici listelerinde kimlik, sınıf ve tür sayılarını karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính độ ưu tiên của bộ chọn CSS",
+        description:
+          "Tính độ ưu tiên của bộ chọn CSS. So sánh số lượng ID, lớp và kiểu trong danh sách bộ chọn, bao gồm :is(), :where(), :has() và :nth-child().",
+      },
+      "zh-CN": {
+        name: "CSS 选择器优先级计算器",
+        description:
+          "计算 CSS 选择器的优先级。对比选择器列表中 ID、类和类型的数量，支持 :is()、:where()、:has() 和 :nth-child()。",
+      },
+      "zh-TW": {
+        name: "CSS 選擇器權重計算器",
+        description:
+          "計算 CSS 選擇器權重（specificity）。比較清單中各選擇器的 ID、類別和型態計數，支援 :is()、:where()、:has() 和 :nth-child()。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["css-grid-generator", "css-clamp-calculator"],
+  },
+  {
     slug: "csv-editor",
     category: "spreadsheet",
     icon: "table-2",
@@ -88873,6 +88998,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["css-effects"],
     relatedTools: ["css-gradient-generator", "css-box-shadow-generator"],
+  },
+  "css-specificity-calculator": {
+    slug: "css-specificity-calculator",
+    category: "web",
+    icon: "calculator",
+    tags: ["css", "selectors", "specificity", "cascade", "calculator"],
+    locales: {
+      ar: {
+        name: "حاسبة خصوصية محددات CSS",
+        description:
+          "احسب خصوصية محددات CSS وقارن أعداد المعرّفات والأصناف والأنواع في قائمة محددات، بما فيها ⁦:is()⁩ و⁦:where()⁩ و⁦:has()⁩ و⁦:nth-child()⁩.",
+      },
+      de: {
+        name: "Rechner für CSS-Spezifität",
+        description:
+          "Berechnen Sie die Spezifität von CSS-Selektoren. Vergleichen Sie die Anzahlen für IDs, Klassen und Typen in einer Selektorliste, auch mit :is(), :where(), :has() und :nth-child().",
+      },
+      en: {
+        name: "CSS Specificity Calculator",
+        description:
+          "Calculate CSS selector specificity. Compare ID, class, and type counts for a selector list, including :is(), :where(), :has(), and :nth-child().",
+      },
+      es: {
+        name: "Calculadora de especificidad CSS",
+        description:
+          "Calcula la especificidad de los selectores CSS. Compara el número de ID, clases y tipos de una lista de selectores, incluidos :is(), :where(), :has() y :nth-child().",
+      },
+      fr: {
+        name: "Calculateur de spécificité CSS",
+        description:
+          "Calculez la spécificité des sélecteurs CSS. Comparez le poids des identifiants, classes et types dans une liste de sélecteurs, y compris avec :is(), :where(), :has() et :nth-child().",
+      },
+      he: {
+        name: "מחשבון ספציפיות לסלקטורים ב־CSS",
+        description:
+          "חשבו והשוו ספציפיות של סלקטורים ב־CSS לפי ספירת מזהים, מחלקות וסוגי אלמנטים. הכלי תומך גם ב־⁦:is()⁩, ⁦:where()⁩, ⁦:has()⁩ ו־⁦:nth-child()⁩.",
+      },
+      hi: {
+        name: "CSS स्पेसिफ़िसिटी कैलकुलेटर",
+        description:
+          "CSS सेलेक्टर की स्पेसिफ़िसिटी निकालें। सेलेक्टर सूची के ID, क्लास और टाइप की गिनती की तुलना करें। :is(), :where(), :has() और :nth-child() भी समर्थित हैं।",
+      },
+      id: {
+        name: "Kalkulator Spesifisitas CSS",
+        description:
+          "Hitung spesifisitas selektor CSS. Bandingkan jumlah ID, kelas, dan tipe pada daftar selektor, termasuk yang menggunakan :is(), :where(), :has(), dan :nth-child().",
+      },
+      it: {
+        name: "Calcolatore di specificità CSS",
+        description:
+          "Calcola la specificità dei selettori CSS. Confronta i conteggi di ID, classi e tipi in una lista di selettori, tra cui :is(), :where(), :has() e :nth-child().",
+      },
+      ja: {
+        name: "CSS 詳細度計算ツール",
+        description:
+          "CSS セレクターの詳細度を計算し、ID、クラス、型の各項目の数を比較します。:is()、:where()、:has()、:nth-child() を含むセレクターリストに対応しています。",
+      },
+      ko: {
+        name: "CSS 선택자 명시도 계산기",
+        description:
+          "CSS 선택자의 명시도를 계산하세요. :is(), :where(), :has(), :nth-child()를 포함한 선택자 목록의 ID, 클래스, 타입 개수를 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kekhususan Pemilih CSS",
+        description:
+          "Kira kekhususan pemilih CSS. Bandingkan bilangan ID, kelas dan jenis dalam senarai pemilih, termasuk :is(), :where(), :has() dan :nth-child().",
+      },
+      nl: {
+        name: "CSS-specificiteitscalculator",
+        description:
+          "Bereken de specificiteit van CSS-selectors. Vergelijk de aantallen ID’s, klassen en types in een selectorlijst, ook bij :is(), :where(), :has() en :nth-child().",
+      },
+      no: {
+        name: "Kalkulator for CSS-spesifisitet",
+        description:
+          "Beregn spesifisiteten til CSS-selektorer. Sammenlign antall ID-er, klasser og typer i en selektorliste, også med :is(), :where(), :has() og :nth-child().",
+      },
+      pl: {
+        name: "Kalkulator specyficzności CSS",
+        description:
+          "Oblicz specyficzność selektorów CSS. Porównaj liczbę identyfikatorów, klas i typów na liście selektorów, w tym :is(), :where(), :has() i :nth-child().",
+      },
+      pt: {
+        name: "Calculadora de especificidade CSS",
+        description:
+          "Calcule a especificidade de seletores CSS. Compare as contagens de IDs, classes e tipos de uma lista de seletores, inclusive com :is(), :where(), :has() e :nth-child().",
+      },
+      ru: {
+        name: "Калькулятор специфичности CSS",
+        description:
+          "Рассчитайте специфичность CSS-селекторов. Сравните их вес по идентификаторам, классам и типам элементов. Поддерживаются :is(), :where(), :has() и :nth-child().",
+      },
+      sv: {
+        name: "Kalkylator för CSS-specificitet",
+        description:
+          "Beräkna specificiteten för CSS-selektorer. Jämför antalet ID:n, klasser och typer i en lista med selektorer, även med :is(), :where(), :has() och :nth-child().",
+      },
+      th: {
+        name: "เครื่องคำนวณความเฉพาะเจาะจงของตัวเลือก CSS",
+        description:
+          "คำนวณน้ำหนักความเฉพาะเจาะจง (specificity) ของตัวเลือก CSS เปรียบเทียบจำนวน ID คลาส และชนิดองค์ประกอบในรายการตัวเลือก รวมถึง :is(), :where(), :has() และ :nth-child()",
+      },
+      tr: {
+        name: "CSS Özgüllük Hesaplayıcısı",
+        description:
+          "CSS seçicilerinin özgüllüğünü hesaplayın. :is(), :where(), :has() ve :nth-child() içeren seçici listelerinde kimlik, sınıf ve tür sayılarını karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính độ ưu tiên của bộ chọn CSS",
+        description:
+          "Tính độ ưu tiên của bộ chọn CSS. So sánh số lượng ID, lớp và kiểu trong danh sách bộ chọn, bao gồm :is(), :where(), :has() và :nth-child().",
+      },
+      "zh-CN": {
+        name: "CSS 选择器优先级计算器",
+        description:
+          "计算 CSS 选择器的优先级。对比选择器列表中 ID、类和类型的数量，支持 :is()、:where()、:has() 和 :nth-child()。",
+      },
+      "zh-TW": {
+        name: "CSS 選擇器權重計算器",
+        description:
+          "計算 CSS 選擇器權重（specificity）。比較清單中各選擇器的 ID、類別和型態計數，支援 :is()、:where()、:has() 和 :nth-child()。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["css-grid-generator", "css-clamp-calculator"],
   },
   "csv-editor": {
     slug: "csv-editor",
