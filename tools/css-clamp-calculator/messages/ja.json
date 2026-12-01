@@ -1,0 +1,23 @@
+{
+  "settings": "サイズ設定",
+  "start": "開始点",
+  "end": "終了点",
+  "viewport": "ビューポート幅（px）",
+  "size": "サイズ（px）",
+  "outputUnit": "出力単位",
+  "rootFont": "ルート要素のフォントサイズ（px）",
+  "rootHelp": "px から rem への換算に使います。",
+  "preview": "ライブプレビュー",
+  "sample": "可変フォントサイズ",
+  "previewViewport": "プレビュー幅（px）",
+  "previewSlider": "プレビュー幅を調整",
+  "computedSize": "計算後のサイズ",
+  "code": "CSS の式",
+  "copy": "clamp() をコピー",
+  "copied": "コピーしました",
+  "widthError": "ビューポート幅を 0 以上で 2 つ入力してください。終了点の幅は開始点の幅より大きくします。",
+  "sizeError": "各ビューポート幅に対して、0 以上のサイズを入力してください。",
+  "rootError": "ルート要素のフォントサイズは 0 より大きい値を入力してください。",
+  "rangeError": "計算範囲に収まるよう、値を小さくしてください。",
+  "empty": "有効なサイズと幅を入力すると、CSS の式が生成されます。"
+}

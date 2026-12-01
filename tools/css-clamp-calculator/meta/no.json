@@ -1,0 +1,4 @@
+{
+  "name": "CSS clamp()-kalkulator",
+  "description": "Lag en CSS clamp()-verdi for flytende typografi og avstander. Angi to bredder på visningsområdet og en størrelse for hver, se skaleringen i forhåndsvisningen og kopier uttrykket i px eller rem."
+}

@@ -1,0 +1,23 @@
+{
+  "settings": "Ajustes de tamaño",
+  "start": "Inicio",
+  "end": "Fin",
+  "viewport": "Ancho de la ventana gráfica (px)",
+  "size": "Tamaño (px)",
+  "outputUnit": "Unidad de salida",
+  "rootFont": "Tamaño de fuente raíz (px)",
+  "rootHelp": "Se usa para convertir px a rem.",
+  "preview": "Vista previa en tiempo real",
+  "sample": "Tipografía fluida",
+  "previewViewport": "Ancho de la vista previa (px)",
+  "previewSlider": "Ajustar el ancho de la vista previa",
+  "computedSize": "Tamaño calculado",
+  "code": "Expresión CSS",
+  "copy": "Copiar clamp()",
+  "copied": "Copiado",
+  "widthError": "Introduce dos anchos de ventana gráfica de cero o más. El ancho final debe ser mayor que el inicial.",
+  "sizeError": "Introduce un tamaño de cero o más para cada ancho.",
+  "rootError": "Introduce un tamaño de fuente raíz mayor que cero.",
+  "rangeError": "Usa valores más pequeños para que el cálculo quede dentro del rango.",
+  "empty": "Introduce tamaños y anchos válidos para generar una expresión CSS."
+}

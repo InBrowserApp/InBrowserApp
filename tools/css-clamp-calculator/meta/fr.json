@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur clamp() pour CSS",
+  "description": "Générez une valeur CSS clamp() pour vos tailles de police et espacements fluides. Définissez deux largeurs d’affichage et les tailles correspondantes, testez le rendu et copiez l’expression en px ou rem."
+}

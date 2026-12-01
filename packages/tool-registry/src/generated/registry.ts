@@ -14712,6 +14712,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["color-picker", "css-gradient-generator"],
   },
   {
+    slug: "css-clamp-calculator",
+    category: "web",
+    icon: "calculator",
+    tags: [
+      "css",
+      "clamp",
+      "typography",
+      "fluid",
+      "responsive",
+      "rem",
+      "calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ⁦CSS clamp()⁩",
+        description:
+          "أنشئ قيمة CSS باستخدام ⁦clamp()⁩ لأحجام الخطوط والمسافات المتغيّرة مع عرض الشاشة. حدّد عرضين لنافذة العرض والحجم عند كلٍّ منهما، وعاين التدرّج، ثم انسخ التعبير بوحدة px أو rem.",
+      },
+      de: {
+        name: "Rechner für CSS clamp()",
+        description:
+          "Erzeugen Sie einen CSS-clamp()-Wert für fluide Typografie und Abstände. Legen Sie zwei Viewport-Breiten und Größen fest, prüfen Sie die Skalierung in der Vorschau und kopieren Sie den Ausdruck in px oder rem.",
+      },
+      en: {
+        name: "CSS clamp() Calculator",
+        description:
+          "Generate a CSS clamp() value for fluid typography and spacing. Set two viewport widths and sizes, preview scaling, and copy the expression in px or rem.",
+      },
+      es: {
+        name: "Calculadora de clamp() en CSS",
+        description:
+          "Genera un valor CSS clamp() para tipografía y espaciado fluidos. Define dos anchos de la ventana gráfica y sus tamaños, comprueba cómo cambian y copia la expresión en px o rem.",
+      },
+      fr: {
+        name: "Calculateur clamp() pour CSS",
+        description:
+          "Générez une valeur CSS clamp() pour vos tailles de police et espacements fluides. Définissez deux largeurs d’affichage et les tailles correspondantes, testez le rendu et copiez l’expression en px ou rem.",
+      },
+      he: {
+        name: "מחשבון ⁦CSS clamp()⁩",
+        description:
+          "צרו ביטוי CSS עם ⁦clamp()⁩ לגודל טקסט ולמרווחים שמתאימים את עצמם לרוחב אזור התצוגה. הגדירו שני רוחבים וגדלים, בדקו את השינוי בתצוגה המקדימה והעתיקו את הביטוי ביחידות px או rem.",
+      },
+      hi: {
+        name: "CSS clamp() कैलकुलेटर",
+        description:
+          "फ़ॉन्ट का आकार और स्पेसिंग व्यूपोर्ट की चौड़ाई के साथ बदलने के लिए CSS clamp() बनाएँ। दो चौड़ाइयाँ और हर चौड़ाई के लिए आकार तय करें, प्रीव्यू देखें और CSS एक्सप्रेशन को px या rem में कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator CSS clamp()",
+        description:
+          "Buat nilai CSS clamp() untuk tipografi dan jarak yang menyesuaikan lebar viewport. Atur dua lebar dan ukuran, lihat pratinjau perubahan, lalu salin ekspresi dalam px atau rem.",
+      },
+      it: {
+        name: "Calcolatore CSS clamp()",
+        description:
+          "Genera un valore CSS clamp() per tipografia e spaziatura fluide. Imposta due larghezze del viewport con le relative dimensioni, visualizza l’anteprima e copia l’espressione in px o rem.",
+      },
+      ja: {
+        name: "CSS clamp() 計算ツール",
+        description:
+          "文字サイズや余白を画面幅に応じて変える CSS clamp() の式を生成。2 つのビューポート幅と対応するサイズを指定し、変化をプレビューして、px または rem の式をコピーできます。",
+      },
+      ko: {
+        name: "CSS clamp() 계산기",
+        description:
+          "유동적인 타이포그래피와 간격을 위한 CSS clamp() 값을 생성하세요. 두 뷰포트 너비와 크기를 설정하고 변화하는 모습을 미리 본 뒤 px 또는 rem 표현식을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator CSS clamp()",
+        description:
+          "Jana nilai CSS clamp() untuk tipografi dan jarak yang berubah secara lancar. Tetapkan dua lebar port pandang dan saiznya, pratonton perubahan, dan salin ungkapan dalam px atau rem.",
+      },
+      nl: {
+        name: "Calculator voor CSS clamp()",
+        description:
+          "Genereer een CSS clamp()-waarde voor vloeiend schalende typografie en tussenruimtes. Stel twee viewportbreedtes en bijbehorende groottes in, bekijk hoe de grootte verandert en kopieer de expressie in px of rem.",
+      },
+      no: {
+        name: "CSS clamp()-kalkulator",
+        description:
+          "Lag en CSS clamp()-verdi for flytende typografi og avstander. Angi to bredder på visningsområdet og en størrelse for hver, se skaleringen i forhåndsvisningen og kopier uttrykket i px eller rem.",
+      },
+      pl: {
+        name: "Kalkulator CSS clamp()",
+        description:
+          "Wygeneruj wartość CSS clamp() dla płynnej typografii i odstępów. Ustaw dwie szerokości viewportu i odpowiadające im rozmiary, sprawdź podgląd i skopiuj wyrażenie w px lub rem.",
+      },
+      pt: {
+        name: "Calculadora de clamp() em CSS",
+        description:
+          "Gere um valor CSS clamp() para tipografia e espaçamento fluidos. Defina duas larguras do viewport e os tamanhos correspondentes, veja a prévia e copie a expressão em px ou rem.",
+      },
+      ru: {
+        name: "Калькулятор CSS clamp()",
+        description:
+          "Создайте значение CSS clamp() для плавного изменения размеров текста и отступов. Задайте две ширины области просмотра и соответствующие размеры, проверьте масштабирование и скопируйте выражение в px или rem.",
+      },
+      sv: {
+        name: "Kalkylator för CSS clamp()",
+        description:
+          "Skapa ett CSS-värde med clamp() för flytande typografi och mellanrum. Ange två visningsbredder och motsvarande storlekar, förhandsgranska skalningen och kopiera uttrycket i px eller rem.",
+      },
+      th: {
+        name: "เครื่องคำนวณ CSS clamp()",
+        description:
+          "สร้างค่า CSS clamp() ให้ขนาดตัวอักษรและระยะห่างปรับตามวิวพอร์ต ตั้งความกว้างสองค่าและขนาดที่ต้องการ ดูการปรับขนาด แล้วคัดลอกนิพจน์ในหน่วย px หรือ rem",
+      },
+      tr: {
+        name: "CSS clamp() Hesaplayıcısı",
+        description:
+          "Akışkan tipografi ve boşluklar için CSS clamp() değeri oluşturun. İki görünüm alanı genişliği ve bunlara karşılık gelen boyutları girin, değişimi önizleyin ve ifadeyi px veya rem cinsinden kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính CSS clamp()",
+        description:
+          "Tạo giá trị CSS clamp() cho cỡ chữ và khoảng cách co giãn. Đặt hai chiều rộng khung nhìn cùng kích thước tương ứng, xem trước sự thay đổi và sao chép biểu thức theo px hoặc rem.",
+      },
+      "zh-CN": {
+        name: "CSS clamp() 计算器",
+        description:
+          "为流体排版和间距生成 CSS clamp() 值。设置两个视口宽度及对应尺寸，预览缩放效果，并复制以 px 或 rem 表示的表达式。",
+      },
+      "zh-TW": {
+        name: "CSS clamp() 計算器",
+        description:
+          "產生用於流動式字級和間距的 CSS clamp() 值。設定兩個視窗寬度及對應尺寸，即時預覽縮放效果，並複製以 px 或 rem 表示的運算式。",
+      },
+    },
+    relatedGroups: ["css-effects", "css-sizing"],
+    relatedTools: ["css-grid-generator"],
+  },
+  {
     slug: "css-gradient-generator",
     category: "web",
     icon: "image",
@@ -88353,6 +88486,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["css-effects"],
     relatedTools: ["color-picker", "css-gradient-generator"],
+  },
+  "css-clamp-calculator": {
+    slug: "css-clamp-calculator",
+    category: "web",
+    icon: "calculator",
+    tags: [
+      "css",
+      "clamp",
+      "typography",
+      "fluid",
+      "responsive",
+      "rem",
+      "calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ⁦CSS clamp()⁩",
+        description:
+          "أنشئ قيمة CSS باستخدام ⁦clamp()⁩ لأحجام الخطوط والمسافات المتغيّرة مع عرض الشاشة. حدّد عرضين لنافذة العرض والحجم عند كلٍّ منهما، وعاين التدرّج، ثم انسخ التعبير بوحدة px أو rem.",
+      },
+      de: {
+        name: "Rechner für CSS clamp()",
+        description:
+          "Erzeugen Sie einen CSS-clamp()-Wert für fluide Typografie und Abstände. Legen Sie zwei Viewport-Breiten und Größen fest, prüfen Sie die Skalierung in der Vorschau und kopieren Sie den Ausdruck in px oder rem.",
+      },
+      en: {
+        name: "CSS clamp() Calculator",
+        description:
+          "Generate a CSS clamp() value for fluid typography and spacing. Set two viewport widths and sizes, preview scaling, and copy the expression in px or rem.",
+      },
+      es: {
+        name: "Calculadora de clamp() en CSS",
+        description:
+          "Genera un valor CSS clamp() para tipografía y espaciado fluidos. Define dos anchos de la ventana gráfica y sus tamaños, comprueba cómo cambian y copia la expresión en px o rem.",
+      },
+      fr: {
+        name: "Calculateur clamp() pour CSS",
+        description:
+          "Générez une valeur CSS clamp() pour vos tailles de police et espacements fluides. Définissez deux largeurs d’affichage et les tailles correspondantes, testez le rendu et copiez l’expression en px ou rem.",
+      },
+      he: {
+        name: "מחשבון ⁦CSS clamp()⁩",
+        description:
+          "צרו ביטוי CSS עם ⁦clamp()⁩ לגודל טקסט ולמרווחים שמתאימים את עצמם לרוחב אזור התצוגה. הגדירו שני רוחבים וגדלים, בדקו את השינוי בתצוגה המקדימה והעתיקו את הביטוי ביחידות px או rem.",
+      },
+      hi: {
+        name: "CSS clamp() कैलकुलेटर",
+        description:
+          "फ़ॉन्ट का आकार और स्पेसिंग व्यूपोर्ट की चौड़ाई के साथ बदलने के लिए CSS clamp() बनाएँ। दो चौड़ाइयाँ और हर चौड़ाई के लिए आकार तय करें, प्रीव्यू देखें और CSS एक्सप्रेशन को px या rem में कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator CSS clamp()",
+        description:
+          "Buat nilai CSS clamp() untuk tipografi dan jarak yang menyesuaikan lebar viewport. Atur dua lebar dan ukuran, lihat pratinjau perubahan, lalu salin ekspresi dalam px atau rem.",
+      },
+      it: {
+        name: "Calcolatore CSS clamp()",
+        description:
+          "Genera un valore CSS clamp() per tipografia e spaziatura fluide. Imposta due larghezze del viewport con le relative dimensioni, visualizza l’anteprima e copia l’espressione in px o rem.",
+      },
+      ja: {
+        name: "CSS clamp() 計算ツール",
+        description:
+          "文字サイズや余白を画面幅に応じて変える CSS clamp() の式を生成。2 つのビューポート幅と対応するサイズを指定し、変化をプレビューして、px または rem の式をコピーできます。",
+      },
+      ko: {
+        name: "CSS clamp() 계산기",
+        description:
+          "유동적인 타이포그래피와 간격을 위한 CSS clamp() 값을 생성하세요. 두 뷰포트 너비와 크기를 설정하고 변화하는 모습을 미리 본 뒤 px 또는 rem 표현식을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator CSS clamp()",
+        description:
+          "Jana nilai CSS clamp() untuk tipografi dan jarak yang berubah secara lancar. Tetapkan dua lebar port pandang dan saiznya, pratonton perubahan, dan salin ungkapan dalam px atau rem.",
+      },
+      nl: {
+        name: "Calculator voor CSS clamp()",
+        description:
+          "Genereer een CSS clamp()-waarde voor vloeiend schalende typografie en tussenruimtes. Stel twee viewportbreedtes en bijbehorende groottes in, bekijk hoe de grootte verandert en kopieer de expressie in px of rem.",
+      },
+      no: {
+        name: "CSS clamp()-kalkulator",
+        description:
+          "Lag en CSS clamp()-verdi for flytende typografi og avstander. Angi to bredder på visningsområdet og en størrelse for hver, se skaleringen i forhåndsvisningen og kopier uttrykket i px eller rem.",
+      },
+      pl: {
+        name: "Kalkulator CSS clamp()",
+        description:
+          "Wygeneruj wartość CSS clamp() dla płynnej typografii i odstępów. Ustaw dwie szerokości viewportu i odpowiadające im rozmiary, sprawdź podgląd i skopiuj wyrażenie w px lub rem.",
+      },
+      pt: {
+        name: "Calculadora de clamp() em CSS",
+        description:
+          "Gere um valor CSS clamp() para tipografia e espaçamento fluidos. Defina duas larguras do viewport e os tamanhos correspondentes, veja a prévia e copie a expressão em px ou rem.",
+      },
+      ru: {
+        name: "Калькулятор CSS clamp()",
+        description:
+          "Создайте значение CSS clamp() для плавного изменения размеров текста и отступов. Задайте две ширины области просмотра и соответствующие размеры, проверьте масштабирование и скопируйте выражение в px или rem.",
+      },
+      sv: {
+        name: "Kalkylator för CSS clamp()",
+        description:
+          "Skapa ett CSS-värde med clamp() för flytande typografi och mellanrum. Ange två visningsbredder och motsvarande storlekar, förhandsgranska skalningen och kopiera uttrycket i px eller rem.",
+      },
+      th: {
+        name: "เครื่องคำนวณ CSS clamp()",
+        description:
+          "สร้างค่า CSS clamp() ให้ขนาดตัวอักษรและระยะห่างปรับตามวิวพอร์ต ตั้งความกว้างสองค่าและขนาดที่ต้องการ ดูการปรับขนาด แล้วคัดลอกนิพจน์ในหน่วย px หรือ rem",
+      },
+      tr: {
+        name: "CSS clamp() Hesaplayıcısı",
+        description:
+          "Akışkan tipografi ve boşluklar için CSS clamp() değeri oluşturun. İki görünüm alanı genişliği ve bunlara karşılık gelen boyutları girin, değişimi önizleyin ve ifadeyi px veya rem cinsinden kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính CSS clamp()",
+        description:
+          "Tạo giá trị CSS clamp() cho cỡ chữ và khoảng cách co giãn. Đặt hai chiều rộng khung nhìn cùng kích thước tương ứng, xem trước sự thay đổi và sao chép biểu thức theo px hoặc rem.",
+      },
+      "zh-CN": {
+        name: "CSS clamp() 计算器",
+        description:
+          "为流体排版和间距生成 CSS clamp() 值。设置两个视口宽度及对应尺寸，预览缩放效果，并复制以 px 或 rem 表示的表达式。",
+      },
+      "zh-TW": {
+        name: "CSS clamp() 計算器",
+        description:
+          "產生用於流動式字級和間距的 CSS clamp() 值。設定兩個視窗寬度及對應尺寸，即時預覽縮放效果，並複製以 px 或 rem 表示的運算式。",
+      },
+    },
+    relatedGroups: ["css-effects", "css-sizing"],
+    relatedTools: ["css-grid-generator"],
   },
   "css-gradient-generator": {
     slug: "css-gradient-generator",

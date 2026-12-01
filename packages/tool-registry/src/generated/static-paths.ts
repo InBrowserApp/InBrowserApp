@@ -10306,6 +10306,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-clamp-calculator",
+    language: "ar",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "de",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "en",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "es",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "fr",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "he",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "hi",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "id",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "it",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "ja",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "ko",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "ms",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "nl",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "no",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "pl",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "pt",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "ru",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "sv",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "th",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "tr",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "vi",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-clamp-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-gradient-generator",
     language: "ar",
   },

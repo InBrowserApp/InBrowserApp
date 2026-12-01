@@ -1,0 +1,23 @@
+{
+  "settings": "尺寸设置",
+  "start": "起始",
+  "end": "结束",
+  "viewport": "视口宽度（px）",
+  "size": "尺寸（px）",
+  "outputUnit": "输出单位",
+  "rootFont": "根字体大小（px）",
+  "rootHelp": "用于将 px 转换为 rem。",
+  "preview": "实时预览",
+  "sample": "流体排版",
+  "previewViewport": "预览宽度（px）",
+  "previewSlider": "调整预览宽度",
+  "computedSize": "计算尺寸",
+  "code": "CSS 表达式",
+  "copy": "复制 clamp()",
+  "copied": "已复制",
+  "widthError": "请输入两个大于或等于零的视口宽度。结束宽度必须大于起始宽度。",
+  "sizeError": "请为每个宽度输入大于或等于零的尺寸。",
+  "rootError": "请输入大于零的根字体大小。",
+  "rangeError": "请使用较小的数值，使计算结果保持在允许范围内。",
+  "empty": "请输入有效的尺寸和宽度以生成 CSS 表达式。"
+}

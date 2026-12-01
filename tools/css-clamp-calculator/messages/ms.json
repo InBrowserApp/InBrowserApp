@@ -1,0 +1,23 @@
+{
+  "settings": "Tetapan saiz",
+  "start": "Mula",
+  "end": "Akhir",
+  "viewport": "Lebar port pandang (px)",
+  "size": "Saiz (px)",
+  "outputUnit": "Unit output",
+  "rootFont": "Saiz fon akar (px)",
+  "rootHelp": "Digunakan untuk menukar px kepada rem.",
+  "preview": "Pratonton langsung",
+  "sample": "Tipografi anjal",
+  "previewViewport": "Lebar pratonton (px)",
+  "previewSlider": "Laraskan lebar pratonton",
+  "computedSize": "Saiz yang dikira",
+  "code": "Ungkapan CSS",
+  "copy": "Salin clamp()",
+  "copied": "Disalin",
+  "widthError": "Masukkan dua lebar port pandang yang bernilai sifar atau lebih. Lebar akhir mesti lebih besar daripada lebar mula.",
+  "sizeError": "Masukkan saiz sifar atau lebih bagi setiap lebar.",
+  "rootError": "Masukkan saiz fon akar yang lebih besar daripada sifar.",
+  "rangeError": "Gunakan nilai yang lebih kecil supaya pengiraan kekal dalam julat yang dibenarkan.",
+  "empty": "Masukkan saiz dan lebar yang sah untuk menjana ungkapan CSS."
+}

@@ -1,0 +1,23 @@
+{
+  "settings": "Pengaturan ukuran",
+  "start": "Awal",
+  "end": "Akhir",
+  "viewport": "Lebar viewport (px)",
+  "size": "Ukuran (px)",
+  "outputUnit": "Satuan hasil",
+  "rootFont": "Ukuran font elemen akar (px)",
+  "rootHelp": "Digunakan untuk mengonversi px ke rem.",
+  "preview": "Pratinjau langsung",
+  "sample": "Tipografi adaptif",
+  "previewViewport": "Lebar pratinjau (px)",
+  "previewSlider": "Sesuaikan lebar pratinjau",
+  "computedSize": "Ukuran hasil",
+  "code": "Ekspresi CSS",
+  "copy": "Salin clamp()",
+  "copied": "Disalin",
+  "widthError": "Masukkan dua lebar viewport bernilai nol atau lebih. Lebar akhir harus lebih besar dari lebar awal.",
+  "sizeError": "Masukkan ukuran bernilai nol atau lebih untuk setiap lebar.",
+  "rootError": "Masukkan ukuran font elemen akar yang lebih besar dari nol.",
+  "rangeError": "Gunakan nilai yang lebih kecil agar hasil tetap dalam rentang perhitungan.",
+  "empty": "Masukkan ukuran dan lebar yang valid untuk membuat ekspresi CSS."
+}

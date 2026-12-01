@@ -1,0 +1,23 @@
+{
+  "settings": "Configurações de tamanho",
+  "start": "Início",
+  "end": "Fim",
+  "viewport": "Largura do viewport (px)",
+  "size": "Tamanho (px)",
+  "outputUnit": "Unidade do resultado",
+  "rootFont": "Tamanho da fonte no elemento raiz (px)",
+  "rootHelp": "Usado para converter px em rem.",
+  "preview": "Prévia em tempo real",
+  "sample": "Tipografia fluida",
+  "previewViewport": "Largura da prévia (px)",
+  "previewSlider": "Ajustar a largura da prévia",
+  "computedSize": "Tamanho calculado",
+  "code": "Expressão CSS",
+  "copy": "Copiar clamp()",
+  "copied": "Copiado",
+  "widthError": "Insira duas larguras de viewport maiores ou iguais a zero. A largura final deve ser maior que a inicial.",
+  "sizeError": "Insira um tamanho maior ou igual a zero para cada largura.",
+  "rootError": "Insira um tamanho de fonte no elemento raiz maior que zero.",
+  "rangeError": "Use valores menores para manter o cálculo dentro do intervalo permitido.",
+  "empty": "Insira tamanhos e larguras válidos para gerar uma expressão CSS."
+}

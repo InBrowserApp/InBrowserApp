@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính CSS clamp()",
+  "description": "Tạo giá trị CSS clamp() cho cỡ chữ và khoảng cách co giãn. Đặt hai chiều rộng khung nhìn cùng kích thước tương ứng, xem trước sự thay đổi và sao chép biểu thức theo px hoặc rem."
+}

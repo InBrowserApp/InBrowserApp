@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für CSS clamp()",
+  "description": "Erzeugen Sie einen CSS-clamp()-Wert für fluide Typografie und Abstände. Legen Sie zwei Viewport-Breiten und Größen fest, prüfen Sie die Skalierung in der Vorschau und kopieren Sie den Ausdruck in px oder rem."
+}

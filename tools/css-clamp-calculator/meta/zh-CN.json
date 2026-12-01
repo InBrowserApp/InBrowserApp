@@ -1,0 +1,4 @@
+{
+  "name": "CSS clamp() 计算器",
+  "description": "为流体排版和间距生成 CSS clamp() 值。设置两个视口宽度及对应尺寸，预览缩放效果，并复制以 px 或 rem 表示的表达式。"
+}

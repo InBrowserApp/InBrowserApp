@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de clamp() em CSS",
+  "description": "Gere um valor CSS clamp() para tipografia e espaçamento fluidos. Defina duas larguras do viewport e os tamanhos correspondentes, veja a prévia e copie a expressão em px ou rem."
+}

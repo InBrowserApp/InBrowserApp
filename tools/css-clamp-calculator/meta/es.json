@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de clamp() en CSS",
+  "description": "Genera un valor CSS clamp() para tipografía y espaciado fluidos. Define dos anchos de la ventana gráfica y sus tamaños, comprueba cómo cambian y copia la expresión en px o rem."
+}

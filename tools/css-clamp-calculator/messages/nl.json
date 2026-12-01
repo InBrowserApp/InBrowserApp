@@ -1,0 +1,23 @@
+{
+  "settings": "Instellingen voor grootte",
+  "start": "Begin",
+  "end": "Einde",
+  "viewport": "Viewportbreedte (px)",
+  "size": "Grootte (px)",
+  "outputUnit": "Eenheid van het resultaat",
+  "rootFont": "Lettergrootte van het hoofdelement (px)",
+  "rootHelp": "Voor de omzetting van px naar rem.",
+  "preview": "Live voorvertoning",
+  "sample": "Vloeiende typografie",
+  "previewViewport": "Voorvertoningsbreedte (px)",
+  "previewSlider": "Breedte van de voorvertoning aanpassen",
+  "computedSize": "Berekende grootte",
+  "code": "CSS-expressie",
+  "copy": "clamp() kopiëren",
+  "copied": "Gekopieerd",
+  "widthError": "Voer twee viewportbreedtes van nul of meer in. De eindbreedte moet groter zijn dan de beginbreedte.",
+  "sizeError": "Voer voor elke breedte een grootte van nul of meer in.",
+  "rootError": "Voer een lettergrootte van meer dan nul in voor het hoofdelement.",
+  "rangeError": "Gebruik kleinere waarden om binnen het rekenbereik te blijven.",
+  "empty": "Voer geldige groottes en breedtes in om een CSS-expressie te maken."
+}
