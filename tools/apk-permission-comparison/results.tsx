@@ -16,14 +16,22 @@ type RuleProps = {
   number: (value: number) => string
 }
 
-function describeRule(
-  { minApi, attributes }: PermissionRule,
-  { messages, number }: RuleProps
+function describeRules(
+  rules: PermissionRule[],
+  { messages, number }: RuleProps,
+  includeDefault = false
 ) {
-  const values = attributes.map(({ name, value }) => `${name}=${value}`)
-  if (minApi !== null)
-    values.unshift(messages.minApi.replace("{api}", number(minApi)))
-  return values
+  const descriptions = rules.map(({ minApi, attributes }) => {
+    const values = attributes.map(({ name, value }) => `${name}=${value}`)
+    if (minApi !== null)
+      values.unshift(messages.minApi.replace("{api}", number(minApi)))
+    return values
+  })
+  if (!includeDefault && descriptions.length === 1 && !descriptions[0]!.length)
+    return []
+  return descriptions.map((parts) =>
+    parts.length ? parts : [messages.noConditions]
+  )
 }
 
 function Rules({
@@ -31,9 +39,8 @@ function Rules({
   includeDefault,
   ...labels
 }: RuleProps & { rules: PermissionRule[]; includeDefault?: boolean }) {
-  const descriptions = rules.map((rule) => describeRule(rule, labels))
-  if (!includeDefault && descriptions.length === 1 && !descriptions[0]!.length)
-    return null
+  const descriptions = describeRules(rules, labels, includeDefault)
+  if (!descriptions.length) return null
   return (
     <ul className="grid min-w-0 gap-1 text-xs text-muted-foreground">
       {descriptions.map((parts) => (
@@ -41,9 +48,9 @@ function Rules({
           key={JSON.stringify(parts)}
           className="flex min-w-0 flex-wrap gap-x-2 gap-y-0.5 wrap-anywhere"
         >
-          {parts.length
-            ? parts.map((part) => <bdi key={part}>{part}</bdi>)
-            : labels.messages.noConditions}
+          {parts.map((part) => (
+            <bdi key={part}>{part}</bdi>
+          ))}
         </li>
       ))}
     </ul>
@@ -57,20 +64,30 @@ export function Results({
 }: Readonly<{ diff: Diff; lang: string; messages: ComparisonMessages }>) {
   const number = new Intl.NumberFormat(lang).format
   const labels = { number, messages }
-  const groups = [
-    {
-      kind: "added",
-      entries: diff.added,
-      Icon: Plus,
-      tone: "text-emerald-700 dark:text-emerald-400",
-    },
-    {
-      kind: "removed",
-      entries: diff.removed,
-      Icon: Minus,
-      tone: "text-destructive",
-    },
-  ] as const
+  const groups = (
+    [
+      {
+        kind: "added",
+        entries: diff.added,
+        Icon: Plus,
+        tone: "text-emerald-700 dark:text-emerald-400",
+      },
+      {
+        kind: "removed",
+        entries: diff.removed,
+        Icon: Minus,
+        tone: "text-destructive",
+      },
+    ] as const
+  )
+    .filter(({ entries }) => entries.length > 0)
+    .map((group) => ({
+      ...group,
+      heading: messages[group.kind].replace(
+        "{count}",
+        number(group.entries.length)
+      ),
+    }))
   const changedLabel = messages.changed.replace(
     "{count}",
     number(diff.changed.length)
@@ -79,38 +96,38 @@ export function Results({
     "{count}",
     number(diff.unchanged)
   )
-  const noChanges =
-    !diff.added.length && !diff.removed.length && !diff.changed.length
-  const ruleLines = (rules: PermissionRule[]) =>
-    rules.map(
-      (rule) => describeRule(rule, labels).join(" · ") || messages.noConditions
+  const noChanges = !groups.length && !diff.changed.length
+  const ruleLines = (
+    rules: PermissionRule[],
+    indent: string,
+    includeDefault = false
+  ) =>
+    describeRules(rules, labels, includeDefault).map(
+      (parts) => indent + parts.join(" · ")
     )
   const report = [
-    ...groups
-      .filter(({ entries }) => entries.length > 0)
-      .flatMap(({ kind, entries }) => [
-        messages[kind].replace("{count}", number(entries.length)),
-        ...entries.map(
-          ({ name, rules }) =>
-            `- ${name}\n${ruleLines(rules)
-              .map((rule) => `  ${rule}`)
-              .join("\n")}`
-        ),
+    ...groups.flatMap(({ heading, entries }) => [
+      heading,
+      ...entries.flatMap(({ name, rules }) => [
+        `- ${name}`,
+        ...ruleLines(rules, "  "),
       ]),
+    ]),
     ...(diff.changed.length
       ? [
           changedLabel,
           ...diff.changed.flatMap(({ name, older, newer }) => [
             `- ${name}`,
             `  ${messages.oldApk}`,
-            ...ruleLines(older).map((rule) => `    ${rule}`),
+            ...ruleLines(older, "    ", true),
             `  ${messages.newApk}`,
-            ...ruleLines(newer).map((rule) => `    ${rule}`),
+            ...ruleLines(newer, "    ", true),
           ]),
         ]
       : []),
     ...(noChanges ? [messages.noChanges] : []),
     unchangedLabel,
+    ...(diff.hasReferences ? [messages.resourceReferences] : []),
   ].join("\n")
 
   return (
@@ -130,30 +147,24 @@ export function Results({
       </CardHeader>
       <CardContent className="grid min-w-0 gap-4">
         {noChanges && <p className="text-sm">{messages.noChanges}</p>}
-        {groups.map(
-          ({ kind, entries, Icon, tone }) =>
-            entries.length > 0 && (
-              <section className="grid min-w-0 gap-2" key={kind}>
-                <h3 className="flex items-center gap-2 text-sm font-medium">
-                  <Icon
-                    className={`size-4 shrink-0 ${tone}`}
-                    aria-hidden="true"
-                  />
-                  {messages[kind].replace("{count}", number(entries.length))}
-                </h3>
-                <ul className="divide-y rounded-lg border">
-                  {entries.map(({ name, rules }) => (
-                    <li className="grid min-w-0 gap-1 px-3 py-2" key={name}>
-                      <p className="font-mono text-sm wrap-anywhere">
-                        <bdi dir="ltr">{name}</bdi>
-                      </p>
-                      <Rules rules={rules} {...labels} />
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            )
-        )}
+        {groups.map(({ kind, entries, Icon, tone, heading }) => (
+          <section className="grid min-w-0 gap-2" key={kind}>
+            <h3 className="flex items-center gap-2 text-sm font-medium">
+              <Icon className={`size-4 shrink-0 ${tone}`} aria-hidden="true" />
+              {heading}
+            </h3>
+            <ul className="divide-y rounded-lg border">
+              {entries.map(({ name, rules }) => (
+                <li className="grid min-w-0 gap-1 px-3 py-2" key={name}>
+                  <p className="font-mono text-sm wrap-anywhere">
+                    <bdi dir="ltr">{name}</bdi>
+                  </p>
+                  <Rules rules={rules} {...labels} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
         {diff.changed.length > 0 && (
           <section className="grid min-w-0 gap-2">
             <h3 className="flex items-center gap-2 text-sm font-medium">
@@ -190,6 +201,11 @@ export function Results({
           </section>
         )}
         <p className="text-sm text-muted-foreground">{unchangedLabel}</p>
+        {diff.hasReferences && (
+          <p className="text-sm text-muted-foreground">
+            {messages.resourceReferences}
+          </p>
+        )}
       </CardContent>
     </Card>
   )

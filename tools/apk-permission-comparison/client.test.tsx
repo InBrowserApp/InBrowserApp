@@ -104,7 +104,7 @@ describe("APK Permission Comparison", () => {
     await waitFor(() =>
       expect(writeText).toHaveBeenCalledWith(
         expect.stringContaining(
-          "Added (1)\n- android.permission.POST_NOTIFICATIONS"
+          "Added (1)\n- android.permission.POST_NOTIFICATIONS\nRemoved (1)\n- android.permission.CAMERA\nChanged declarations (2)"
         )
       )
     )

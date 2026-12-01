@@ -55,6 +55,7 @@ describe("comparePermissions", () => {
       removed: [],
       changed: [],
       unchanged: 1,
+      hasReferences: false,
     })
     expect(comparePermissions([sdk23, bound], [unrestricted])).toMatchObject({
       changed: [
@@ -78,6 +79,21 @@ describe("comparePermissions", () => {
       removed: [],
       changed: [],
       unchanged: 0,
+      hasReferences: false,
     })
+  })
+
+  it("identifies Android resource references on either side", () => {
+    const compiled = rule("CAMERA", null, [
+      { name: "maxSdkVersion", value: "@0x7f010000" },
+    ])
+    const text = rule("CAMERA", null, [
+      { name: "maxSdkVersion", value: "@integer/sdk_limit" },
+    ])
+    expect(comparePermissions([compiled], [compiled])).toMatchObject({
+      unchanged: 1,
+      hasReferences: true,
+    })
+    expect(comparePermissions([], [text]).hasReferences).toBe(true)
   })
 })

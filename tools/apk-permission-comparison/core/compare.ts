@@ -8,6 +8,14 @@ type ChangedPermission = {
   newer: PermissionRule[]
 }
 
+function hasResourceReferences(declarations: readonly PermissionDeclaration[]) {
+  return declarations.some(({ attributes }) =>
+    attributes.some(({ value }) =>
+      /^[@?](?:0x[\da-f]+|[^/\s]+\/\S+)$/i.test(value)
+    )
+  )
+}
+
 function collect(declarations: readonly PermissionDeclaration[]) {
   const groups = new Map<string, Map<string, PermissionRule>>()
   for (const { name, minApi, attributes } of declarations) {
@@ -52,5 +60,7 @@ export function comparePermissions(
     }
   }
 
-  return { added, removed, changed, unchanged }
+  const hasReferences =
+    hasResourceReferences(before) || hasResourceReferences(after)
+  return { added, removed, changed, unchanged, hasReferences }
 }
