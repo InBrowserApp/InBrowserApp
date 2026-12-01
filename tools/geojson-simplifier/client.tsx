@@ -166,7 +166,7 @@ export default function Client({ messages, lang }: Props) {
                   {(["original", "simplified"] as const).map((mode) => (
                     <Button
                       key={mode}
-                      variant={mode === view ? "secondary" : "outline"}
+                      variant={mode === view ? "default" : "outline"}
                       aria-pressed={mode === view}
                       className="min-h-11 whitespace-normal sm:min-h-0"
                       onClick={() => setView(mode)}
