@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "misc",
+    name: "Çözelti Derişimi ve Seyreltme Hesaplayıcı",
+    slug: "solution-concentration-calculator",
+  },
+  {
     category: "network",
     name: "SPF Kaydı Sözdizimi Denetleyicisi",
     slug: "spf-record-validator",

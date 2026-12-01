@@ -1,0 +1,17 @@
+{
+  "prepare": "配制溶液",
+  "dilute": "稀释溶液",
+  "target": "目标浓度",
+  "stock": "原液浓度",
+  "concentrationUnit": "浓度单位",
+  "volume": "最终体积",
+  "volumeUnit": "体积单位",
+  "molarMass": "摩尔质量（g/mol）",
+  "solute": "溶质质量",
+  "stockVolume": "原液体积",
+  "empty": "输入数值以计算结果。",
+  "invalid": "目标浓度可以为零或正数，其他数值须大于零。",
+  "tooConcentrated": "目标浓度不能高于原液浓度。",
+  "prepareHint": "溶解溶质，将溶液定容至最终体积。",
+  "diluteHint": "量取原液，将溶液定容至最终体积。"
+}

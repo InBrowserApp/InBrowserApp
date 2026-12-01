@@ -1,0 +1,17 @@
+{
+  "prepare": "용액 제조",
+  "dilute": "용액 희석",
+  "target": "목표 농도",
+  "stock": "원액 농도",
+  "concentrationUnit": "농도 단위",
+  "volume": "최종 부피",
+  "volumeUnit": "부피 단위",
+  "molarMass": "몰 질량 (g/mol)",
+  "solute": "용질 질량",
+  "stockVolume": "원액 부피",
+  "empty": "값을 입력하면 결과가 계산됩니다.",
+  "invalid": "목표 농도는 0 이상, 나머지 값은 0보다 큰 수로 입력하세요.",
+  "tooConcentrated": "목표 농도는 원액 농도보다 클 수 없습니다.",
+  "prepareHint": "용질을 녹인 뒤 용액을 최종 부피로 맞춥니다.",
+  "diluteHint": "원액을 취한 뒤 용액을 최종 부피로 맞춥니다."
+}

@@ -1,0 +1,17 @@
+{
+  "prepare": "Prepara una soluzione",
+  "dilute": "Diluisci una soluzione",
+  "target": "Concentrazione desiderata",
+  "stock": "Concentrazione della soluzione madre",
+  "concentrationUnit": "Unità di concentrazione",
+  "volume": "Volume finale",
+  "volumeUnit": "Unità di volume",
+  "molarMass": "Massa molare (g/mol)",
+  "solute": "Massa del soluto",
+  "stockVolume": "Volume della soluzione madre",
+  "empty": "Inserisci i dati per calcolare il risultato.",
+  "invalid": "La concentrazione finale può essere zero. Gli altri valori devono essere positivi.",
+  "tooConcentrated": "La concentrazione desiderata non può superare quella della soluzione madre.",
+  "prepareHint": "Sciogli il soluto e porta la soluzione al volume finale.",
+  "diluteHint": "Preleva la soluzione madre e porta la soluzione al volume finale."
+}

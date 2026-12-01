@@ -500,6 +500,7 @@
     "@tool/sitemap-xml-generator": "workspace:*",
     "@tool/slug-generator": "workspace:*",
     "@tool/sm3-hash-text-or-file": "workspace:*",
+    "@tool/solution-concentration-calculator": "workspace:*",
     "@tool/spf-record-validator": "workspace:*",
     "@tool/spreadsheet-data-export": "workspace:*",
     "@tool/sql-formatter-and-linter": "workspace:*",

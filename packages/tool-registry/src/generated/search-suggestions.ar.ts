@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "misc",
+    name: "حاسبة تركيز المحاليل والتخفيف",
+    slug: "solution-concentration-calculator",
+  },
+  {
     category: "network",
     name: "مدقّق صياغة سجلات SPF",
     slug: "spf-record-validator",

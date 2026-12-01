@@ -1,0 +1,17 @@
+{
+  "prepare": "Çözelti hazırla",
+  "dilute": "Çözelti seyrelt",
+  "target": "Hedef derişim",
+  "stock": "Stok çözelti derişimi",
+  "concentrationUnit": "Derişim birimi",
+  "volume": "Son hacim",
+  "volumeUnit": "Hacim birimi",
+  "molarMass": "Molar kütle (g/mol)",
+  "solute": "Çözünen kütlesi",
+  "stockVolume": "Stok çözelti hacmi",
+  "empty": "Sonucu hesaplamak için değerleri girin.",
+  "invalid": "Hedef derişim sıfır olabilir. Diğer nicelikler için pozitif değerler girin.",
+  "tooConcentrated": "Hedef derişim stok derişimini aşamaz.",
+  "prepareHint": "Çözüneni çözün ve çözeltiyi son hacme tamamlayın.",
+  "diluteHint": "Stok çözeltiyi ölçün ve çözeltiyi son hacme tamamlayın."
+}

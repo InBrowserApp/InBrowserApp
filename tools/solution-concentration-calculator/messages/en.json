@@ -1,0 +1,17 @@
+{
+  "prepare": "Prepare solution",
+  "dilute": "Dilute solution",
+  "target": "Target concentration",
+  "stock": "Stock concentration",
+  "concentrationUnit": "Concentration unit",
+  "volume": "Final volume",
+  "volumeUnit": "Volume unit",
+  "molarMass": "Molar mass (g/mol)",
+  "solute": "Solute mass",
+  "stockVolume": "Stock volume",
+  "empty": "Enter the quantities to calculate a result.",
+  "invalid": "Use a nonnegative target concentration and positive values for the other quantities.",
+  "tooConcentrated": "The target concentration must be at most the stock concentration.",
+  "prepareHint": "Dissolve the solute and bring the solution to the final volume.",
+  "diluteHint": "Measure the stock solution and bring it to the final volume."
+}

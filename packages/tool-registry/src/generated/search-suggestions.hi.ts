@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "misc",
+    name: "विलयन सांद्रता और तनुकरण कैलकुलेटर",
+    slug: "solution-concentration-calculator",
+  },
+  {
     category: "network",
     name: "SPF रिकॉर्ड सिंटैक्स चेकर",
     slug: "spf-record-validator",

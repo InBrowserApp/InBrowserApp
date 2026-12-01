@@ -1,0 +1,17 @@
+{
+  "prepare": "Oplossing bereiden",
+  "dilute": "Oplossing verdunnen",
+  "target": "Gewenste concentratie",
+  "stock": "Concentratie stockoplossing",
+  "concentrationUnit": "Concentratie-eenheid",
+  "volume": "Eindvolume",
+  "volumeUnit": "Volume-eenheid",
+  "molarMass": "Molaire massa (g/mol)",
+  "solute": "Massa opgeloste stof",
+  "stockVolume": "Volume stockoplossing",
+  "empty": "Vul de gegevens in om het resultaat te berekenen.",
+  "invalid": "De doelconcentratie mag nul zijn. Gebruik positieve waarden voor de andere grootheden.",
+  "tooConcentrated": "De gewenste concentratie mag niet hoger zijn dan die van de stockoplossing.",
+  "prepareHint": "Los de stof op en vul de oplossing aan tot het eindvolume.",
+  "diluteHint": "Meet de stockoplossing af en vul de oplossing aan tot het eindvolume."
+}

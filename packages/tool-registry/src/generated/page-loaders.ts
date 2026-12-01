@@ -624,6 +624,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sitemap-xml-generator": () => import("@tool/sitemap-xml-generator/page"),
   "slug-generator": () => import("@tool/slug-generator/page"),
   "sm3-hash-text-or-file": () => import("@tool/sm3-hash-text-or-file/page"),
+  "solution-concentration-calculator": () =>
+    import("@tool/solution-concentration-calculator/page"),
   "spf-record-validator": () => import("@tool/spf-record-validator/page"),
   "spreadsheet-data-export": () => import("@tool/spreadsheet-data-export/page"),
   "sql-formatter-and-linter": () =>

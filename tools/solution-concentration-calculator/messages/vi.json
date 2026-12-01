@@ -1,0 +1,17 @@
+{
+  "prepare": "Pha dung dịch",
+  "dilute": "Pha loãng dung dịch",
+  "target": "Nồng độ mong muốn",
+  "stock": "Nồng độ dung dịch gốc",
+  "concentrationUnit": "Đơn vị nồng độ",
+  "volume": "Thể tích cuối",
+  "volumeUnit": "Đơn vị thể tích",
+  "molarMass": "Khối lượng mol (g/mol)",
+  "solute": "Khối lượng chất tan",
+  "stockVolume": "Thể tích dung dịch gốc",
+  "empty": "Nhập các đại lượng để tính kết quả.",
+  "invalid": "Nồng độ mục tiêu có thể bằng không. Các đại lượng còn lại phải có giá trị dương.",
+  "tooConcentrated": "Nồng độ mong muốn không được vượt quá nồng độ dung dịch gốc.",
+  "prepareHint": "Hòa tan chất tan và định mức dung dịch đến thể tích cuối.",
+  "diluteHint": "Đong dung dịch gốc và định mức dung dịch đến thể tích cuối."
+}

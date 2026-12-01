@@ -1,0 +1,17 @@
+{
+  "prepare": "Lag løsning",
+  "dilute": "Fortynn løsning",
+  "target": "Ønsket konsentrasjon",
+  "stock": "Stamløsningens konsentrasjon",
+  "concentrationUnit": "Konsentrasjonsenhet",
+  "volume": "Sluttvolum",
+  "volumeUnit": "Volumenhet",
+  "molarMass": "Molar masse (g/mol)",
+  "solute": "Masse løst stoff",
+  "stockVolume": "Volum stamløsning",
+  "empty": "Oppgi verdiene for å beregne et resultat.",
+  "invalid": "Målkonsentrasjonen kan være null. Bruk positive verdier for de andre størrelsene.",
+  "tooConcentrated": "Ønsket konsentrasjon kan ikke overstige stamløsningens konsentrasjon.",
+  "prepareHint": "Løs opp stoffet og fyll opp løsningen til sluttvolumet.",
+  "diluteHint": "Mål opp stamløsningen og fyll opp løsningen til sluttvolumet."
+}

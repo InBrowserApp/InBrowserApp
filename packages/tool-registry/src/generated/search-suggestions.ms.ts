@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "misc",
+    name: "Kalkulator Kepekatan dan Pencairan Larutan",
+    slug: "solution-concentration-calculator",
+  },
+  {
     category: "network",
     name: "Penyemak Sintaks Rekod SPF",
     slug: "spf-record-validator",

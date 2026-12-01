@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "misc",
+    name: "Máy tính nồng độ và pha loãng dung dịch",
+    slug: "solution-concentration-calculator",
+  },
+  {
     category: "network",
     name: "Kiểm tra cú pháp bản ghi SPF",
     slug: "spf-record-validator",

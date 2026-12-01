@@ -45358,6 +45358,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "solution-concentration-calculator",
+    language: "ar",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "de",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "en",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "es",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "fr",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "he",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "hi",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "id",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "it",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "ja",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "ko",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "ms",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "nl",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "no",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "pl",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "pt",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "ru",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "sv",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "th",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "tr",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "vi",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "solution-concentration-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "spf-record-validator",
     language: "ar",
   },

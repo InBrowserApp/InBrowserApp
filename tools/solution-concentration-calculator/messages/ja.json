@@ -1,0 +1,17 @@
+{
+  "prepare": "溶液を調製",
+  "dilute": "溶液を希釈",
+  "target": "目標濃度",
+  "stock": "原液の濃度",
+  "concentrationUnit": "濃度の単位",
+  "volume": "最終体積",
+  "volumeUnit": "体積の単位",
+  "molarMass": "モル質量（g/mol）",
+  "solute": "溶質の質量",
+  "stockVolume": "原液の体積",
+  "empty": "数値を入力すると結果が表示されます。",
+  "invalid": "目標濃度は 0 以上、ほかの値は正の数で入力してください。",
+  "tooConcentrated": "目標濃度は原液の濃度以下にしてください。",
+  "prepareHint": "溶質を溶かし、溶液を最終体積まで定容します。",
+  "diluteHint": "原液を量り取り、溶液を最終体積まで定容します。"
+}

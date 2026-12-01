@@ -1,0 +1,17 @@
+{
+  "prepare": "Bered lösning",
+  "dilute": "Späd lösning",
+  "target": "Önskad koncentration",
+  "stock": "Stamlösningens koncentration",
+  "concentrationUnit": "Koncentrationsenhet",
+  "volume": "Slutvolym",
+  "volumeUnit": "Volymenhet",
+  "molarMass": "Molmassa (g/mol)",
+  "solute": "Det lösta ämnets massa",
+  "stockVolume": "Volym stamlösning",
+  "empty": "Ange värdena för att beräkna ett resultat.",
+  "invalid": "Målkoncentrationen får vara noll. Ange positiva värden för de övriga storheterna.",
+  "tooConcentrated": "Den önskade koncentrationen får inte överstiga stamlösningens koncentration.",
+  "prepareHint": "Lös upp ämnet och späd lösningen till slutvolymen.",
+  "diluteHint": "Mät upp stamlösningen och späd lösningen till slutvolymen."
+}

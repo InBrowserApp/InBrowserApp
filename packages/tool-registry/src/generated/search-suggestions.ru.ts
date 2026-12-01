@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "misc",
+    name: "Калькулятор концентрации и разбавления растворов",
+    slug: "solution-concentration-calculator",
+  },
+  {
     category: "network",
     name: "Проверка синтаксиса SPF-записей",
     slug: "spf-record-validator",
