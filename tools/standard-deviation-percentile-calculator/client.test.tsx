@@ -80,5 +80,16 @@ describe("Standard Deviation and Percentile Calculator", () => {
     expect(output.getByText("2.000000000e+616")).toBeTruthy()
     fireEvent.change(dataset, { target: { value: "0\n1e-200" } })
     expect(output.getByText("5.000000000e-401")).toBeTruthy()
+    fireEvent.change(dataset, { target: { value: "1e-161 3e-161 4e-161" } })
+    fireEvent.click(screen.getByRole("radio", { name: messages.population }))
+    expect(output.getByText("1.555555556e-322")).toBeTruthy()
+  })
+
+  it("keeps the requested percentile visible at the precision entered", () => {
+    const { dataset, percentile, output } = mount()
+    fireEvent.change(dataset, { target: { value: "-1e18\n0" } })
+    fireEvent.change(percentile, { target: { value: "99.9999999999" } })
+    expect(output.getByText("Percentile 99.9999999999")).toBeTruthy()
+    expect(output.getByText("-1000000")).toBeTruthy()
   })
 })

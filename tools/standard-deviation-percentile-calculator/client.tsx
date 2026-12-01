@@ -25,7 +25,10 @@ type Mode = (typeof modes)[number]
 function formatValue(value: Decimal | null, lang: string) {
   if (value === null) return "—"
   const number = value.toNumber()
-  if (!Number.isFinite(number) || (number === 0 && !value.isZero())) {
+  if (
+    !Number.isFinite(number) ||
+    (Math.abs(number) < 2 ** -1022 && !value.isZero())
+  ) {
     return value.toExponential(9)
   }
 
@@ -67,10 +70,7 @@ export default function StatisticsCalculator({
   const numberFormat = new Intl.NumberFormat(lang)
   const percentileLabel =
     requestedPercentile.kind === "valid"
-      ? messages.percentileResult.replace(
-          "{percentile}",
-          formatValue(requestedPercentile.value, lang)
-        )
+      ? messages.percentileResult.replace("{percentile}", requested.trim())
       : messages.percentile
 
   const variance = stats
@@ -160,11 +160,11 @@ export default function StatisticsCalculator({
           className="grid min-w-0 gap-2"
         >
           <legend className="mb-2 text-sm font-medium">{messages.type}</legend>
-          <div className="grid grid-cols-2 gap-2">
+          <div className="grid gap-2 min-[360px]:grid-cols-2">
             {modes.map((item) => (
               <label
                 key={item}
-                className="flex min-h-11 min-w-0 cursor-pointer items-center gap-2 rounded-md border px-3 py-2 text-sm has-checked:border-ring has-checked:bg-muted/50"
+                className="flex min-h-11 min-w-0 cursor-pointer items-center gap-1.5 rounded-md border px-2 py-2 text-sm has-checked:border-ring has-checked:bg-muted/50"
               >
                 <input
                   type="radio"
@@ -173,7 +173,7 @@ export default function StatisticsCalculator({
                   onChange={() => setMode(item)}
                   className="size-4 shrink-0 accent-primary"
                 />
-                <span className="[overflow-wrap:anywhere]">
+                <span className="[overflow-wrap:anywhere] hyphens-auto">
                   {messages[item]}
                 </span>
               </label>
@@ -183,11 +183,11 @@ export default function StatisticsCalculator({
             {messages.typeHint}
           </p>
         </fieldset>
-        <div className="grid gap-2">
+        <div className="grid grid-cols-[minmax(0,1fr)_minmax(4.5rem,8rem)] items-center gap-x-3 gap-y-1">
           <Label htmlFor={id + "-percentile"}>{messages.percentile}</Label>
           <Input
             id={id + "-percentile"}
-            className="h-11 w-full max-w-36 font-mono"
+            className="row-span-2 h-11 w-full min-w-0 font-mono"
             dir="ltr"
             inputMode="decimal"
             value={requested}
@@ -238,7 +238,9 @@ export default function StatisticsCalculator({
             >
               {primary.map(([label, value]) => (
                 <div className="grid min-w-0 content-start gap-1" key={label}>
-                  <dt className="text-sm text-muted-foreground">{label}</dt>
+                  <dt className="text-sm [overflow-wrap:anywhere] text-muted-foreground">
+                    {label}
+                  </dt>
                   <dd className="font-heading text-2xl font-semibold [overflow-wrap:anywhere] tabular-nums sm:text-3xl">
                     <bdi>{value}</bdi>
                   </dd>

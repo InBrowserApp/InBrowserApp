@@ -3,20 +3,34 @@ import { Decimal } from "decimal.js"
 
 const StatDecimal = Decimal.clone({ precision: 40 })
 
-function parseDataset(text: string, lang: string) {
-  if (!text.trim()) return { kind: "empty" } as const
+function parseValue(text: string, lang: string) {
+  const parsed = parseDecimalText(text.replaceAll("−", "-"), lang)
+  return parsed.kind === "valid"
+    ? ({ kind: "valid", value: new StatDecimal(parsed.value) } as const)
+    : parsed
+}
 
+function parseDataset(text: string, lang: string) {
   const decimalComma = new Intl.NumberFormat(lang)
     .formatToParts(1.1)
     .some(({ type, value }) => type === "decimal" && value === ",")
-  const separator = decimalComma ? /[;；\s]+/u : /[,;،，；\s]+/u
+  const separator = decimalComma ? /\s+/u : /[,،，\s]+/u
+  const fields = text.split(/[;؛；\t\r\n]+/u)
   const values: Decimal[] = []
-  for (const token of text.split(separator).filter(Boolean)) {
-    const parsed = parseDecimalText(token.replaceAll("−", "-"), lang)
-    if (parsed.kind !== "valid") {
-      return { kind: "invalid", position: values.length + 1 } as const
+  for (const field of fields) {
+    // Preserve numbers copied as cells, including locale-specific grouping.
+    const cell = fields.length > 1 ? parseValue(field, lang) : null
+    if (cell?.kind === "valid") {
+      values.push(cell.value)
+      continue
     }
-    values.push(new StatDecimal(parsed.value))
+    for (const token of field.split(separator).filter(Boolean)) {
+      const parsed = parseValue(token, lang)
+      if (parsed.kind !== "valid") {
+        return { kind: "invalid", position: values.length + 1 } as const
+      }
+      values.push(parsed.value)
+    }
   }
   return values.length === 0
     ? ({ kind: "empty" } as const)
@@ -24,12 +38,23 @@ function parseDataset(text: string, lang: string) {
 }
 
 function parsePercentile(text: string, lang: string) {
-  const parsed = parseDecimalText(text.replaceAll("−", "-"), lang)
+  const parsed = parseValue(text, lang)
   if (parsed.kind !== "valid") return parsed
-  const value = new StatDecimal(parsed.value)
-  return value.lt(0) || value.gt(100)
+  return parsed.value.lt(0) || parsed.value.gt(100)
     ? ({ kind: "invalid" } as const)
-    : ({ kind: "valid", value } as const)
+    : parsed
+}
+
+function workingDecimal(values: readonly Decimal[]) {
+  let highest = -Infinity
+  let lowest = Infinity
+  for (const value of values) {
+    highest = Math.max(highest, value.e)
+    lowest = Math.min(lowest, value.e - value.precision() + 1)
+  }
+  // Retain the input digits through cancellation, with room for intermediate rounding.
+  const precision = highest - lowest + String(values.length).length + 20
+  return precision > 40 ? Decimal.clone({ precision }) : StatDecimal
 }
 
 function percentile(sorted: readonly Decimal[], percentage: Decimal.Value) {
@@ -37,26 +62,27 @@ function percentile(sorted: readonly Decimal[], percentage: Decimal.Value) {
   const lowerIndex = rank.floor().toNumber()
   const lower = sorted[lowerIndex]!
   const upper = sorted[rank.ceil().toNumber()]!
-  return lower.plus(upper.minus(lower).times(rank.minus(lowerIndex)))
+  const Interpolate = workingDecimal([lower, upper])
+  return new Interpolate(upper)
+    .minus(lower)
+    .times(rank.minus(lowerIndex))
+    .plus(lower)
 }
 
 function summarize(values: readonly Decimal[]) {
   const count = values.length
-  const origin = values[0]!
-  // Center on an observation so a large common offset does not hide the spread.
-  const offsets = values.map((value) => value.minus(origin))
-  const zero = new StatDecimal(0)
-  const center = offsets
-    .reduce((sum, value) => sum.plus(value), zero)
+  const Accumulator = workingDecimal(values)
+  const mean = values
+    .reduce((sum, value) => sum.plus(value), new Accumulator(0))
     .div(count)
-  const squaredDeviations = offsets.reduce(
-    (sum, value) => sum.plus(value.minus(center).pow(2)),
-    zero
+  const squaredDeviations = values.reduce(
+    (sum, value) => sum.plus(value.minus(mean).pow(2)),
+    new StatDecimal(0)
   )
   const ordered = [...values].sort((left, right) => left.comparedTo(right))
   return {
     count,
-    mean: origin.plus(center),
+    mean,
     ordered,
     median: percentile(ordered, 50),
     sampleVariance: count > 1 ? squaredDeviations.div(count - 1) : null,

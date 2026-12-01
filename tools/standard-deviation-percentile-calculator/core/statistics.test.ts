@@ -40,6 +40,16 @@ describe("dataset and percentile input", () => {
     ])
   })
 
+  it.each([
+    ["1,234\n2,345", "en"],
+    ["1 234\n2 345", "fr"],
+    ["1 234\t2 345", "ru"],
+  ])("keeps grouped spreadsheet cells in %s (%s)", (dataset, lang) => {
+    const result = stats(dataset, lang)
+    expect(result.count).toBe(2)
+    expect(result.mean.toString()).toBe("1789.5")
+  })
+
   it("distinguishes no input from an invalid observation", () => {
     expect(parseDataset(" \n\t", "en")).toEqual({ kind: "empty" })
     expect(parseDataset(";,,;", "en")).toEqual({ kind: "empty" })
@@ -101,5 +111,16 @@ describe("descriptive statistics", () => {
     expect(result.mean.toString()).toBe("9007199254740992.5")
     expect(result.sampleVariance?.toString()).toBe("0.5")
     expect(result.populationVariance.toString()).toBe("0.25")
+  })
+
+  it("retains the mean through cancellation in any input order", () => {
+    expect(stats("1e100 -1e100 1").mean.toFixed(12)).toBe("0.333333333333")
+    expect(stats("1 1e100 -1e100").mean.toFixed(12)).toBe("0.333333333333")
+  })
+
+  it("keeps significant digits while interpolating across zero", () => {
+    const low = `-1${"0".repeat(100)}`
+    const high = `1${"0".repeat(99)}1`
+    expect(stats(`${low} ${high}`).median.toString()).toBe("0.5")
   })
 })
