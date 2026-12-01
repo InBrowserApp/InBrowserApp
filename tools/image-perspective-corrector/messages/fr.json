@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir une image",
+  "changeFile": "Changer d’image",
+  "dropHint": "ou déposez une image ici",
+  "opening": "Ouverture de l’image…",
+  "openError": "Impossible d’ouvrir l’image. Essayez un fichier JPG, PNG ou WebP.",
+  "corners": "Ajuster les coins",
+  "cornerHelp": "Faites glisser les repères jusqu’aux coins. Vous pouvez aussi sélectionner un repère et toucher l’image pour le placer, ou l’ajuster avec les touches fléchées.",
+  "topLeft": "En haut à gauche",
+  "topRight": "En haut à droite",
+  "bottomRight": "En bas à droite",
+  "bottomLeft": "En bas à gauche",
+  "reset": "Réinitialiser les coins",
+  "result": "Image corrigée",
+  "ratio": "Proportions",
+  "auto": "Estimer d’après les coins",
+  "format": "Format de fichier",
+  "download": "Télécharger en {format}",
+  "exporting": "Préparation du téléchargement…",
+  "exportError": "Impossible d’exporter l’image. Essayez de sélectionner une zone plus petite."
+}

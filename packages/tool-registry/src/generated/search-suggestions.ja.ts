@@ -1214,6 +1214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "画像の遠近補正",
+    slug: "image-perspective-corrector",
+  },
+  {
+    category: "image",
     name: "画像の情報隠しツール",
     slug: "image-redactor",
   },

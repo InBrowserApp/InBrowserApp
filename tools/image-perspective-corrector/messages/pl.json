@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz obraz",
+  "changeFile": "Zmień obraz",
+  "dropHint": "lub upuść obraz tutaj",
+  "opening": "Otwieranie obrazu…",
+  "openError": "Nie można otworzyć obrazu. Spróbuj użyć pliku JPG, PNG lub WebP.",
+  "corners": "Ustaw narożniki",
+  "cornerHelp": "Przeciągnij uchwyty do narożników obiektu. Wybierz uchwyt i dotknij wybranego miejsca na obrazie lub użyj klawiszy strzałek, aby go precyzyjnie ustawić.",
+  "topLeft": "Lewy górny",
+  "topRight": "Prawy górny",
+  "bottomRight": "Prawy dolny",
+  "bottomLeft": "Lewy dolny",
+  "reset": "Zresetuj narożniki",
+  "result": "Skorygowany obraz",
+  "ratio": "Proporcje obrazu",
+  "auto": "Oszacuj na podstawie narożników",
+  "format": "Format pliku",
+  "download": "Pobierz {format}",
+  "exporting": "Przygotowywanie pliku…",
+  "exportError": "Nie udało się zapisać obrazu. Spróbuj zaznaczyć mniejszy obszar."
+}

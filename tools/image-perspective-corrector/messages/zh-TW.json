@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇圖片",
+  "changeFile": "更換圖片",
+  "dropHint": "或將圖片拖曳到這裡",
+  "opening": "正在開啟圖片…",
+  "openError": "無法開啟這張圖片。請改用 JPG、PNG 或 WebP 檔案。",
+  "corners": "調整四角",
+  "cornerHelp": "將四個角點拖曳到目標的四角。也可選取一個角點並點一下圖片來定位，或用方向鍵微調。",
+  "topLeft": "左上角",
+  "topRight": "右上角",
+  "bottomRight": "右下角",
+  "bottomLeft": "左下角",
+  "reset": "重設四角",
+  "result": "校正後的圖片",
+  "ratio": "長寬比",
+  "auto": "依四角估算",
+  "format": "檔案格式",
+  "download": "下載 {format}",
+  "exporting": "正在準備下載…",
+  "exportError": "無法匯出圖片。請試著縮小校正範圍。"
+}

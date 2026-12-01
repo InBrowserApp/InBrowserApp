@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tukar imej",
+  "dropHint": "atau lepaskan imej di sini",
+  "opening": "Membuka imej…",
+  "openError": "Imej ini tidak dapat dibuka. Cuba fail JPG, PNG atau WebP.",
+  "corners": "Laraskan bucu",
+  "cornerHelp": "Seret penanda ke bucu objek. Anda juga boleh memilih bucu, kemudian sentuh imej untuk meletakkannya. Gunakan kekunci anak panah untuk pelarasan halus.",
+  "topLeft": "Kiri atas",
+  "topRight": "Kanan atas",
+  "bottomRight": "Kanan bawah",
+  "bottomLeft": "Kiri bawah",
+  "reset": "Tetapkan semula bucu",
+  "result": "Imej yang dibetulkan",
+  "ratio": "Nisbah aspek",
+  "auto": "Anggar daripada bucu",
+  "format": "Format fail",
+  "download": "Muat turun {format}",
+  "exporting": "Menyediakan muat turun…",
+  "exportError": "Imej tidak dapat dieksport. Cuba pilih kawasan yang lebih kecil."
+}

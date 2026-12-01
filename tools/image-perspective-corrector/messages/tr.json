@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Görüntü seç",
+  "changeFile": "Görüntüyü değiştir",
+  "dropHint": "veya görüntüyü buraya bırakın",
+  "opening": "Görüntü açılıyor…",
+  "openError": "Görüntü açılamadı. JPG, PNG veya WebP dosyası deneyin.",
+  "corners": "Köşeleri ayarlayın",
+  "cornerHelp": "İşaretçileri yüzeyin köşelerine sürükleyin. Bir köşe seçip konumlandırmak için görüntüye dokunun veya ince ayar için ok tuşlarını kullanın.",
+  "topLeft": "Sol üst",
+  "topRight": "Sağ üst",
+  "bottomRight": "Sağ alt",
+  "bottomLeft": "Sol alt",
+  "reset": "Köşeleri sıfırla",
+  "result": "Düzeltilmiş görüntü",
+  "ratio": "En boy oranı",
+  "auto": "Köşelerden tahmin et",
+  "format": "Dosya biçimi",
+  "download": "{format} indir",
+  "exporting": "Dosya indirmeye hazırlanıyor…",
+  "exportError": "Görüntü dışa aktarılamadı. Daha küçük bir alan seçmeyi deneyin."
+}

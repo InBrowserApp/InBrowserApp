@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg et bilde",
+  "changeFile": "Bytt bilde",
+  "dropHint": "eller slipp et bilde her",
+  "opening": "Åpner bildet…",
+  "openError": "Kunne ikke åpne bildet. Prøv en JPG-, PNG- eller WebP-fil.",
+  "corners": "Juster hjørnene",
+  "cornerHelp": "Dra markørene til hjørnene på motivet. Velg en markør og trykk på bildet for å plassere den, eller finjuster med piltastene.",
+  "topLeft": "Øverst til venstre",
+  "topRight": "Øverst til høyre",
+  "bottomRight": "Nederst til høyre",
+  "bottomLeft": "Nederst til venstre",
+  "reset": "Tilbakestill hjørnene",
+  "result": "Korrigert bilde",
+  "ratio": "Sideforhold",
+  "auto": "Anslå ut fra hjørnene",
+  "format": "Filformat",
+  "download": "Last ned {format}",
+  "exporting": "Klargjør nedlasting…",
+  "exportError": "Kunne ikke lagre bildet. Prøv å velge et mindre område."
+}

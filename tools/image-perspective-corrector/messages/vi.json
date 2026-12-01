@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Đổi ảnh",
+  "dropHint": "hoặc thả ảnh vào đây",
+  "opening": "Đang mở ảnh…",
+  "openError": "Không mở được ảnh này. Hãy thử tệp JPG, PNG hoặc WebP.",
+  "corners": "Chỉnh các góc",
+  "cornerHelp": "Kéo các điểm điều chỉnh tới bốn góc của vật thể. Bạn cũng có thể chọn một góc rồi chạm vào ảnh để đặt vị trí, hoặc dùng phím mũi tên để tinh chỉnh.",
+  "topLeft": "Góc trên bên trái",
+  "topRight": "Góc trên bên phải",
+  "bottomRight": "Góc dưới bên phải",
+  "bottomLeft": "Góc dưới bên trái",
+  "reset": "Đặt lại các góc",
+  "result": "Ảnh đã hiệu chỉnh",
+  "ratio": "Tỷ lệ khung hình",
+  "auto": "Ước tính từ các góc",
+  "format": "Định dạng tệp",
+  "download": "Tải {format} xuống",
+  "exporting": "Đang chuẩn bị tệp tải xuống…",
+  "exportError": "Không thể xuất ảnh. Hãy thử chọn vùng nhỏ hơn."
+}

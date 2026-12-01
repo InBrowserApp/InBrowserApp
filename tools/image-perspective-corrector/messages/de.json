@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Bild auswählen",
+  "changeFile": "Bild wechseln",
+  "dropHint": "oder ein Bild hierher ziehen",
+  "opening": "Bild wird geöffnet …",
+  "openError": "Das Bild lässt sich nicht öffnen. Versuche es mit einer JPG-, PNG- oder WebP-Datei.",
+  "corners": "Ecken anpassen",
+  "cornerHelp": "Ziehe die Markierungen an die Ecken. Du kannst eine Markierung auch auswählen und durch Tippen ins Bild platzieren oder mit den Pfeiltasten verschieben.",
+  "topLeft": "Oben links",
+  "topRight": "Oben rechts",
+  "bottomRight": "Unten rechts",
+  "bottomLeft": "Unten links",
+  "reset": "Ecken zurücksetzen",
+  "result": "Korrigiertes Bild",
+  "ratio": "Seitenverhältnis",
+  "auto": "Aus Ecken schätzen",
+  "format": "Dateiformat",
+  "download": "{format} herunterladen",
+  "exporting": "Download wird vorbereitet …",
+  "exportError": "Das Bild lässt sich nicht exportieren. Wähle einen kleineren Bereich aus."
+}

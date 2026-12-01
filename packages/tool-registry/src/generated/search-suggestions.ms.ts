@@ -1214,6 +1214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Pembetulan Perspektif Imej",
+    slug: "image-perspective-corrector",
+  },
+  {
+    category: "image",
     name: "Penutup Maklumat Imej",
     slug: "image-redactor",
   },

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "dropHint": "atau letakkan gambar di sini",
+  "opening": "Membuka gambar…",
+  "openError": "Gambar ini tidak dapat dibuka. Coba berkas JPG, PNG, atau WebP.",
+  "corners": "Sesuaikan sudut",
+  "cornerHelp": "Seret penanda ke sudut objek. Anda juga dapat memilih salah satu sudut, lalu mengetuk gambar untuk menempatkannya. Gunakan tombol panah untuk menggesernya sedikit demi sedikit.",
+  "topLeft": "Kiri atas",
+  "topRight": "Kanan atas",
+  "bottomRight": "Kanan bawah",
+  "bottomLeft": "Kiri bawah",
+  "reset": "Atur ulang sudut",
+  "result": "Gambar hasil koreksi",
+  "ratio": "Rasio aspek",
+  "auto": "Perkirakan dari sudut",
+  "format": "Format berkas",
+  "download": "Unduh {format}",
+  "exporting": "Menyiapkan unduhan…",
+  "exportError": "Gambar tidak dapat diekspor. Coba pilih area yang lebih kecil."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Kies een afbeelding",
+  "changeFile": "Andere afbeelding kiezen",
+  "dropHint": "of sleep hier een afbeelding naartoe",
+  "opening": "Afbeelding openen…",
+  "openError": "Kan deze afbeelding niet openen. Probeer een JPG-, PNG- of WebP-bestand.",
+  "corners": "Hoeken aanpassen",
+  "cornerHelp": "Sleep de hoekpunten naar de hoeken van het onderwerp. Selecteer een hoekpunt en tik op de afbeelding om het te plaatsen, of stel het preciezer af met de pijltjestoetsen.",
+  "topLeft": "Linksboven",
+  "topRight": "Rechtsboven",
+  "bottomRight": "Rechtsonder",
+  "bottomLeft": "Linksonder",
+  "reset": "Hoeken herstellen",
+  "result": "Gecorrigeerde afbeelding",
+  "ratio": "Beeldverhouding",
+  "auto": "Schatten op basis van de hoeken",
+  "format": "Bestandsindeling",
+  "download": "{format} downloaden",
+  "exporting": "Download voorbereiden…",
+  "exportError": "Kan de afbeelding niet opslaan. Probeer een kleiner gebied te selecteren."
+}

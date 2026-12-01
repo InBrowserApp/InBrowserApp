@@ -1214,6 +1214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Koreksi Perspektif Gambar",
+    slug: "image-perspective-corrector",
+  },
+  {
+    category: "image",
     name: "Penyensor Gambar",
     slug: "image-redactor",
   },

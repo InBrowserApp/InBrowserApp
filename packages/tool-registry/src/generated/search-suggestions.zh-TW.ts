@@ -1214,6 +1214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "圖片透視校正",
+    slug: "image-perspective-corrector",
+  },
+  {
+    category: "image",
     name: "圖片隱私遮蔽工具",
     slug: "image-redactor",
   },
