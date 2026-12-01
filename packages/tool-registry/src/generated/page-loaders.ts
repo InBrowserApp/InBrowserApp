@@ -509,6 +509,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "robots-txt-generator": () => import("@tool/robots-txt-generator/page"),
   "roman-numeral-converter": () => import("@tool/roman-numeral-converter/page"),
   "rot-cipher": () => import("@tool/rot-cipher/page"),
+  "rotating-shift-schedule-generator": () =>
+    import("@tool/rotating-shift-schedule-generator/page"),
   "rtf-to-pdf-converter": () => import("@tool/rtf-to-pdf-converter/page"),
   "rtf-viewer": () => import("@tool/rtf-viewer/page"),
   "s3-file-manager": () => import("@tool/s3-file-manager/page"),

@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "Gerador de escala de turnos rotativos",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "Conversor de RTF para PDF",
     slug: "rtf-to-pdf-converter",

@@ -1,0 +1,4 @@
+{
+  "name": "Generator Jadwal Sif Bergilir",
+  "description": "Buat jadwal pribadi dengan rotasi sif siang, sore, malam, dan hari libur. Terapkan pola ke rentang tanggal, lihat jadwalnya, dan unduh CSV."
+}

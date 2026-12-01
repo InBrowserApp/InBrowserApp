@@ -1,0 +1,4 @@
+{
+  "name": "Skapa rullande skiftschema",
+  "description": "Bygg ett personligt rullande schema med dagpass, kvällspass, nattpass och lediga dagar. Välj en period, granska schemat och ladda ner det som CSV."
+}

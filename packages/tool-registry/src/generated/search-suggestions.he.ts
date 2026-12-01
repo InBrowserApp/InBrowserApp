@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "מחולל לוח משמרות מחזורי",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "ממיר RTF ל־PDF",
     slug: "rtf-to-pdf-converter",

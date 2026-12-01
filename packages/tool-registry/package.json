@@ -418,6 +418,7 @@
     "@tool/robots-txt-generator": "workspace:*",
     "@tool/roman-numeral-converter": "workspace:*",
     "@tool/rot-cipher": "workspace:*",
+    "@tool/rotating-shift-schedule-generator": "workspace:*",
     "@tool/rtf-to-pdf-converter": "workspace:*",
     "@tool/rtf-viewer": "workspace:*",
     "@tool/s3-file-manager": "workspace:*",

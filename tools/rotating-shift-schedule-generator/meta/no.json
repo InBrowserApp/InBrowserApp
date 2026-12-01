@@ -1,0 +1,4 @@
+{
+  "name": "Lag en rullerende turnusplan",
+  "description": "Lag en personlig turnus med dagvakter, kveldsvakter, nattevakter og fridager. Velg en periode, se over planen og last den ned som CSV."
+}

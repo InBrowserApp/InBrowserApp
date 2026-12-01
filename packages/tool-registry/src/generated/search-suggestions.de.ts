@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "Schichtplan-Generator für Wechselschichten",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "RTF-zu-PDF-Konverter",
     slug: "rtf-to-pdf-converter",

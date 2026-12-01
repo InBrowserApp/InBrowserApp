@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "Генератор графика смен",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "Конвертер RTF в PDF",
     slug: "rtf-to-pdf-converter",

@@ -1,0 +1,4 @@
+{
+  "name": "Rotating Shift Schedule Generator",
+  "description": "Build a personal rotation of day, evening, and night shifts and days off. Apply it to a date range, preview the schedule, and download a CSV."
+}

@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "交代勤務シフト表作成",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "RTFからPDFへの変換ツール",
     slug: "rtf-to-pdf-converter",

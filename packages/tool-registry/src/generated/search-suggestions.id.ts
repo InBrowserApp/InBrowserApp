@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "Generator Jadwal Sif Bergilir",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "Konverter RTF ke PDF",
     slug: "rtf-to-pdf-converter",

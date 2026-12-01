@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rot-cipher",
   },
   {
+    category: "time",
+    name: "เครื่องมือสร้างตารางกะหมุนเวียน",
+    slug: "rotating-shift-schedule-generator",
+  },
+  {
     category: "document",
     name: "ตัวแปลง RTF เป็น PDF",
     slug: "rtf-to-pdf-converter",

@@ -1,0 +1,4 @@
+{
+  "name": "Generador de horarios de turnos rotativos",
+  "description": "Crea tu propio ciclo de turnos de día, de tarde y de noche y días de descanso. Aplícalo a un intervalo de fechas, consulta el calendario y descárgalo en CSV."
+}

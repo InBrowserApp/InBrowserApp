@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di turni di lavoro a rotazione",
+  "description": "Crea la tua rotazione di turni diurni, serali, notturni e giorni di riposo. Applicala a un intervallo di date, controlla il calendario e scaricalo in CSV."
+}
