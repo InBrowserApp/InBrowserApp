@@ -1,0 +1,22 @@
+{
+  "operation": "3MF-åtgärd",
+  "merge": "Slå ihop delar",
+  "split": "Dela upp delar",
+  "chooseMerge": "Välj 3MF-filer",
+  "chooseSplit": "Välj 3MF-fil",
+  "changeFile": "Ändra urval",
+  "mergeDrop": "eller släpp en eller flera .3mf-filer här",
+  "splitDrop": "eller släpp en .3mf-fil här",
+  "privacy": "Dina modeller stannar på den här enheten.",
+  "example": "Prova ett 3MF-exempel",
+  "merging": "Slår ihop 3MF-delar…",
+  "splitting": "Delar upp 3MF-delar…",
+  "failed": "Det gick inte att bearbeta 3MF-filen. Prova en modell med 3MF-objekt placerade på byggplattan.",
+  "unsupported": "Modellen kräver ett 3MF-tillägg vars geometri eller material inte går att överföra.",
+  "mergeReady": "3MF-sammanställningen är klar",
+  "splitReady": "De separata 3MF-delarna är klara",
+  "downloadModel": "Ladda ner 3MF",
+  "downloadZip": "Ladda ner delarna som ZIP",
+  "downloadPart": "Ladda ner",
+  "parts": "Delar"
+}

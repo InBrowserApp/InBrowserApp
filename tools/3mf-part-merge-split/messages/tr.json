@@ -1,0 +1,22 @@
+{
+  "operation": "3MF işlemi",
+  "merge": "Parçaları birleştir",
+  "split": "Parçaları ayır",
+  "chooseMerge": "3MF dosyaları seç",
+  "chooseSplit": "3MF dosyası seç",
+  "changeFile": "Seçimi değiştir",
+  "mergeDrop": "veya bir ya da daha fazla .3mf dosyasını buraya bırakın",
+  "splitDrop": "veya bir .3mf dosyasını buraya bırakın",
+  "privacy": "Modelleriniz cihazınızda kalır.",
+  "example": "3MF örneğini dene",
+  "merging": "3MF parçaları birleştiriliyor…",
+  "splitting": "3MF parçaları ayrılıyor…",
+  "failed": "Bu 3MF dosyası işlenemedi. Baskı yerleşimine nesne eklenmiş bir 3MF modeli deneyin.",
+  "unsupported": "Bu model, geometrisi veya malzemeleri aktarılamayan bir 3MF uzantısı gerektiriyor.",
+  "mergeReady": "3MF montajı hazır",
+  "splitReady": "Ayrı 3MF parçaları hazır",
+  "downloadModel": "3MF indir",
+  "downloadZip": "Parçaları ZIP olarak indir",
+  "downloadPart": "İndir",
+  "parts": "Parçalar"
+}

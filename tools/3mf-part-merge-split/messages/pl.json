@@ -1,0 +1,22 @@
+{
+  "operation": "Operacja na plikach 3MF",
+  "merge": "Połącz części",
+  "split": "Rozdziel części",
+  "chooseMerge": "Wybierz pliki 3MF",
+  "chooseSplit": "Wybierz plik 3MF",
+  "changeFile": "Zmień wybór",
+  "mergeDrop": "lub upuść jeden lub więcej plików .3mf",
+  "splitDrop": "lub upuść plik .3mf",
+  "privacy": "Modele pozostają na Twoim urządzeniu.",
+  "example": "Wypróbuj przykład 3MF",
+  "merging": "Łączenie części 3MF…",
+  "splitting": "Rozdzielanie części 3MF…",
+  "failed": "Nie udało się przetworzyć pliku 3MF. Spróbuj użyć modelu z obiektami umieszczonymi na stole roboczym.",
+  "unsupported": "Ten model wymaga rozszerzenia 3MF, którego geometrii lub materiałów nie można przenieść.",
+  "mergeReady": "Złożenie 3MF jest gotowe",
+  "splitReady": "Osobne części 3MF są gotowe",
+  "downloadModel": "Pobierz 3MF",
+  "downloadZip": "Pobierz części jako ZIP",
+  "downloadPart": "Pobierz",
+  "parts": "Części"
+}

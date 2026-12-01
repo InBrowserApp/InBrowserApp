@@ -400,6 +400,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "3mf-part-merge-split",
+    category: "3d-cad",
+    icon: "layers",
+    tags: [
+      "3mf",
+      "merge 3mf",
+      "split 3mf",
+      "assembly",
+      "parts",
+      "3d printing",
+      "build plate",
+    ],
+    locales: {
+      ar: {
+        name: "دمج قطع 3MF وفصلها",
+        description:
+          "ادمج قطع 3MF في تجميع واحد أو افصل عناصر الطباعة إلى ملفات 3MF مستقلة. نفّذ العملية في متصفحك مع الحفاظ على الأبعاد الفعلية والمواضع والمواد المدعومة.",
+      },
+      de: {
+        name: "3MF-Bauteile zusammenfügen und trennen",
+        description:
+          "Füge 3MF-Bauteile zu einer Baugruppe zusammen oder teile die Druckobjekte in einzelne 3MF-Dateien auf. Tatsächliche Abmessungen, Anordnung und unterstützte Materialien bleiben bei der Verarbeitung im Browser erhalten.",
+      },
+      en: {
+        name: "3MF Part Merger and Splitter",
+        description:
+          "Merge 3MF parts into one assembly or split a build into individual 3MF files. Keep physical size, placement, and supported materials in your browser.",
+      },
+      es: {
+        name: "Combinar y separar piezas 3MF",
+        description:
+          "Combina piezas 3MF en un ensamblaje o separa los objetos de impresión en archivos 3MF individuales. Conserva el tamaño real, la colocación y los materiales compatibles en tu navegador.",
+      },
+      fr: {
+        name: "Fusion et séparation de pièces 3MF",
+        description:
+          "Regroupez des pièces 3MF dans un assemblage ou exportez les objets à imprimer dans des fichiers 3MF distincts. Conservez les dimensions réelles, le placement et les matériaux pris en charge dans votre navigateur.",
+      },
+      he: {
+        name: "איחוד ופיצול חלקי 3MF",
+        description:
+          "אחדו חלקי 3MF למכלול אחד או פצלו מערך הדפסה לקובצי 3MF נפרדים. העיבוד מתבצע בדפדפן ושומר על המידות הפיזיות, המיקום והחומרים הנתמכים.",
+      },
+      hi: {
+        name: "3MF पुर्ज़े जोड़ें और अलग करें",
+        description:
+          "3MF पुर्ज़ों को एक असेंबली में जोड़ें या बिल्ड को अलग-अलग 3MF फ़ाइलों में बाँटें। ब्राउज़र में उनका वास्तविक आकार, प्लेसमेंट और समर्थित मटीरियल बरकरार रखें।",
+      },
+      id: {
+        name: "Gabung dan Pisah Komponen 3MF",
+        description:
+          "Gabungkan komponen 3MF menjadi satu rakitan atau pisahkan susunan cetak menjadi beberapa file 3MF. Pertahankan ukuran fisik, posisi, dan material yang didukung di browser.",
+      },
+      it: {
+        name: "Unione e separazione di parti 3MF",
+        description:
+          "Unisci le parti 3MF in un unico assieme o salva gli oggetti di stampa in file 3MF separati. Mantieni dimensioni reali, posizioni e materiali supportati nel browser.",
+      },
+      ja: {
+        name: "3MF パーツの結合・分割",
+        description:
+          "3MF パーツを一つのアセンブリに結合、またはビルドを個別の 3MF ファイルに分割。実際のサイズ、配置、対応するマテリアルをブラウザーで維持できます。",
+      },
+      ko: {
+        name: "3MF 부품 병합 및 분리",
+        description:
+          "3MF 부품을 하나의 어셈블리로 병합하거나 빌드를 개별 3MF 파일로 분리하세요. 브라우저에서 실제 크기, 배치와 지원되는 재질을 유지합니다.",
+      },
+      ms: {
+        name: "Penggabung dan Pemisah Bahagian 3MF",
+        description:
+          "Gabungkan bahagian 3MF menjadi satu pemasangan atau pisahkan susunan cetakan kepada fail 3MF individu. Kekalkan saiz fizikal, kedudukan dan bahan yang disokong dalam pelayar.",
+      },
+      nl: {
+        name: "3MF-onderdelen samenvoegen en splitsen",
+        description:
+          "Voeg 3MF-onderdelen samen tot één samenstelling of sla objecten op het printbed op als losse 3MF-bestanden. Behoud afmetingen, plaatsing en ondersteunde materialen in je browser.",
+      },
+      no: {
+        name: "Slå sammen og del 3MF-deler",
+        description:
+          "Slå sammen 3MF-deler til én sammenstilling, eller lagre plasserte objekter som separate 3MF-filer. Behold fysiske mål, plassering og materialer som støttes, i nettleseren.",
+      },
+      pl: {
+        name: "Łączenie i rozdzielanie części 3MF",
+        description:
+          "Połącz części 3MF w jedno złożenie lub zapisz obiekty ze stołu roboczego w osobnych plikach 3MF. Zachowaj rzeczywiste wymiary, rozmieszczenie i obsługiwane materiały w przeglądarce.",
+      },
+      pt: {
+        name: "Unir e separar peças 3MF",
+        description:
+          "Una peças 3MF em uma montagem ou salve os objetos de impressão em arquivos 3MF individuais. Preserve as dimensões reais, o posicionamento e os materiais compatíveis no navegador.",
+      },
+      ru: {
+        name: "Объединение и разделение деталей 3MF",
+        description:
+          "Объедините детали 3MF в одну сборку или разделите объекты на платформе печати на отдельные файлы 3MF. Сохраняйте физические размеры, расположение и поддерживаемые материалы прямо в браузере.",
+      },
+      sv: {
+        name: "Slå ihop och dela 3MF-delar",
+        description:
+          "Slå ihop 3MF-delar till en sammanställning eller spara de placerade objekten som separata 3MF-filer. Behåll fysiska mått, placering och material som stöds direkt i webbläsaren.",
+      },
+      th: {
+        name: "รวมและแยกชิ้นส่วน 3MF",
+        description:
+          "รวมชิ้นส่วน 3MF ให้เป็นชุดประกอบเดียว หรือแยกชุดที่จัดวางสำหรับพิมพ์เป็นไฟล์ 3MF รายชิ้น คงขนาดจริง ตำแหน่งจัดวาง และวัสดุที่รองรับในเบราว์เซอร์",
+      },
+      tr: {
+        name: "3MF Parça Birleştirme ve Ayırma",
+        description:
+          "3MF parçalarını tek bir montajda birleştirin veya baskı yerleşimini ayrı 3MF dosyalarına ayırın. Fiziksel boyutları, yerleşimi ve desteklenen malzemeleri tarayıcınızda koruyun.",
+      },
+      vi: {
+        name: "Gộp và tách chi tiết 3MF",
+        description:
+          "Gộp các chi tiết 3MF thành một cụm lắp ráp hoặc tách bố trí in thành các tệp 3MF riêng. Giữ nguyên kích thước thực, vị trí và vật liệu được hỗ trợ ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "3MF 零件合并与拆分",
+        description:
+          "将 3MF 零件合并为一个装配，或将构建拆分为单独的 3MF 文件。在浏览器中保留实际尺寸、位置和受支持的材质。",
+      },
+      "zh-TW": {
+        name: "3MF 零件合併與拆分",
+        description:
+          "將 3MF 零件合併成一個組合件，或將建置拆分為個別 3MF 檔案。在瀏覽器中保留實際尺寸、位置及支援的材質。",
+      },
+    },
+  },
+  {
     slug: "3mf-to-stl-converter",
     category: "3d-cad",
     icon: "arrow-left-right",

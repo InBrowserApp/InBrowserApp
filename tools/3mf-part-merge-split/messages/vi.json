@@ -1,0 +1,22 @@
+{
+  "operation": "Thao tác 3MF",
+  "merge": "Gộp chi tiết",
+  "split": "Tách chi tiết",
+  "chooseMerge": "Chọn các tệp 3MF",
+  "chooseSplit": "Chọn tệp 3MF",
+  "changeFile": "Đổi lựa chọn",
+  "mergeDrop": "hoặc thả một hay nhiều tệp .3mf vào đây",
+  "splitDrop": "hoặc thả một tệp .3mf vào đây",
+  "privacy": "Các mô hình được giữ trên thiết bị của bạn.",
+  "example": "Thử mẫu 3MF",
+  "merging": "Đang gộp các chi tiết 3MF…",
+  "splitting": "Đang tách các chi tiết 3MF…",
+  "failed": "Không xử lý được tệp 3MF này. Hãy thử mô hình có các đối tượng 3MF đã được bố trí.",
+  "unsupported": "Mô hình này cần một phần mở rộng 3MF có hình học hoặc vật liệu không thể chuyển sang tệp kết quả.",
+  "mergeReady": "Cụm lắp ráp 3MF đã sẵn sàng",
+  "splitReady": "Các chi tiết 3MF riêng đã sẵn sàng",
+  "downloadModel": "Tải xuống 3MF",
+  "downloadZip": "Tải ZIP các chi tiết",
+  "downloadPart": "Tải xuống",
+  "parts": "Chi tiết"
+}

@@ -9,6 +9,7 @@ import {
   MeshBasicMaterial,
 } from "three"
 import {
+  materialNamespace,
   modelNamespace,
   modelRelationship,
   production,
@@ -101,14 +102,13 @@ function parseModel(xml: string) {
     if (!core) return
     if (tag.local === "model" && parents.length === 1) {
       scale = unitScale(get("unit"))
-      const materials =
-        "http://schemas.microsoft.com/3dmanufacturing/material/2015/02"
       const required =
         get("requiredextensions")?.trim().split(/\s+/).filter(Boolean) ?? []
       if (
         required.some(
           (prefix) =>
-            tag.ns[prefix] !== production && tag.ns[prefix] !== materials
+            tag.ns[prefix] !== production &&
+            tag.ns[prefix] !== materialNamespace
         )
       ) {
         throw new Error("Unsupported required 3MF extension")

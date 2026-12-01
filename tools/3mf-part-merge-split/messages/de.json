@@ -1,0 +1,22 @@
+{
+  "operation": "3MF-Vorgang",
+  "merge": "Bauteile zusammenfügen",
+  "split": "Bauteile trennen",
+  "chooseMerge": "3MF-Dateien auswählen",
+  "chooseSplit": "3MF-Datei auswählen",
+  "changeFile": "Auswahl ändern",
+  "mergeDrop": "oder eine oder mehrere .3mf-Dateien ablegen",
+  "splitDrop": "oder eine .3mf-Datei ablegen",
+  "privacy": "Deine Modelle bleiben auf deinem Gerät.",
+  "example": "3MF-Beispiel ausprobieren",
+  "merging": "3MF-Bauteile werden zusammengefügt …",
+  "splitting": "3MF-Bauteile werden getrennt …",
+  "failed": "Diese 3MF-Datei ließ sich nicht verarbeiten. Versuche es mit einem 3MF-Modell, dessen Objekte für den Druck platziert sind.",
+  "unsupported": "Dieses Modell benötigt eine 3MF-Erweiterung, deren Geometrie oder Materialien sich nicht übertragen lassen.",
+  "mergeReady": "3MF-Baugruppe ist fertig",
+  "splitReady": "Einzelne 3MF-Bauteile sind fertig",
+  "downloadModel": "3MF herunterladen",
+  "downloadZip": "Bauteile als ZIP herunterladen",
+  "downloadPart": "Herunterladen",
+  "parts": "Bauteile"
+}

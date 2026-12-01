@@ -1,0 +1,22 @@
+{
+  "operation": "3MF-bewerking",
+  "merge": "Onderdelen samenvoegen",
+  "split": "Onderdelen splitsen",
+  "chooseMerge": "3MF-bestanden kiezen",
+  "chooseSplit": "3MF-bestand kiezen",
+  "changeFile": "Selectie wijzigen",
+  "mergeDrop": "of sleep een of meer .3mf-bestanden hierheen",
+  "splitDrop": "of sleep een .3mf-bestand hierheen",
+  "privacy": "Je modellen blijven op dit apparaat.",
+  "example": "3MF-voorbeeld proberen",
+  "merging": "3MF-onderdelen worden samengevoegd…",
+  "splitting": "3MF-onderdelen worden gesplitst…",
+  "failed": "Dit 3MF-bestand kon niet worden verwerkt. Probeer een model met 3MF-objecten die op het printbed zijn geplaatst.",
+  "unsupported": "Dit model vereist een 3MF-extensie waarvan de geometrie of materialen niet kunnen worden overgezet.",
+  "mergeReady": "3MF-samenstelling klaar",
+  "splitReady": "Losse 3MF-onderdelen klaar",
+  "downloadModel": "3MF downloaden",
+  "downloadZip": "Onderdelen als ZIP downloaden",
+  "downloadPart": "Downloaden",
+  "parts": "Onderdelen"
+}

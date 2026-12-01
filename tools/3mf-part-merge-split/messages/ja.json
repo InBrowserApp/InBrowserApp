@@ -1,0 +1,22 @@
+{
+  "operation": "3MF 操作",
+  "merge": "パーツを結合",
+  "split": "パーツを分割",
+  "chooseMerge": "3MF ファイルを選択",
+  "chooseSplit": "3MF ファイルを選択",
+  "changeFile": "選択を変更",
+  "mergeDrop": "または 1 つ以上の .3mf ファイルをドロップ",
+  "splitDrop": "または .3mf ファイルをドロップ",
+  "privacy": "モデルはこのデバイス内に留まります。",
+  "example": "3MF のサンプルを試す",
+  "merging": "3MF パーツを結合しています…",
+  "splitting": "3MF パーツを分割しています…",
+  "failed": "この 3MF を処理できませんでした。配置された 3MF オブジェクトを含むモデルをお試しください。",
+  "unsupported": "このモデルには、ジオメトリまたはマテリアルを引き継げない 3MF 拡張機能が必要です。",
+  "mergeReady": "3MF アセンブリの準備ができました",
+  "splitReady": "分割した 3MF パーツの準備ができました",
+  "downloadModel": "3MF をダウンロード",
+  "downloadZip": "パーツ ZIP をダウンロード",
+  "downloadPart": "ダウンロード",
+  "parts": "パーツ"
+}

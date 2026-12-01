@@ -1,0 +1,22 @@
+{
+  "operation": "3MF 작업",
+  "merge": "부품 병합",
+  "split": "부품 분리",
+  "chooseMerge": "3MF 파일 선택",
+  "chooseSplit": "3MF 파일 선택",
+  "changeFile": "선택 변경",
+  "mergeDrop": "또는 하나 이상의 .3mf 파일을 놓으세요",
+  "splitDrop": "또는 .3mf 파일을 놓으세요",
+  "privacy": "모델은 이 기기에 보관됩니다.",
+  "example": "3MF 예제 사용하기",
+  "merging": "3MF 부품을 병합하는 중…",
+  "splitting": "3MF 부품을 분리하는 중…",
+  "failed": "이 3MF를 처리할 수 없습니다. 배치된 3MF 객체가 포함된 모델을 사용해 보세요.",
+  "unsupported": "이 모델에 필요한 3MF 확장의 형상 또는 재질을 전송할 수 없습니다.",
+  "mergeReady": "3MF 어셈블리 준비됨",
+  "splitReady": "분리된 3MF 부품 준비됨",
+  "downloadModel": "3MF 다운로드",
+  "downloadZip": "부품 ZIP 다운로드",
+  "downloadPart": "다운로드",
+  "parts": "부품"
+}

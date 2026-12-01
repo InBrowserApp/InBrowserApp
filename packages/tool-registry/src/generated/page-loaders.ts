@@ -8,6 +8,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "3d-model-comparison": () => import("@tool/3d-model-comparison/page"),
   "3d-printing-cost-calculator": () =>
     import("@tool/3d-printing-cost-calculator/page"),
+  "3mf-part-merge-split": () => import("@tool/3mf-part-merge-split/page"),
   "3mf-to-stl-converter": () => import("@tool/3mf-to-stl-converter/page"),
   "3mf-viewer": () => import("@tool/3mf-viewer/page"),
   "7z-to-zip-converter": () => import("@tool/7z-to-zip-converter/page"),

@@ -19,6 +19,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3MF Parça Birleştirme ve Ayırma",
+    slug: "3mf-part-merge-split",
+  },
+  {
+    category: "3d-cad",
     name: "3MF’den STL’ye Dönüştürücü",
     slug: "3mf-to-stl-converter",
   },

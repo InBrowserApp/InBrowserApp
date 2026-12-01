@@ -1,0 +1,22 @@
+{
+  "operation": "Operasi 3MF",
+  "merge": "Gabungkan bahagian",
+  "split": "Pisahkan bahagian",
+  "chooseMerge": "Pilih fail 3MF",
+  "chooseSplit": "Pilih fail 3MF",
+  "changeFile": "Tukar pilihan",
+  "mergeDrop": "atau lepaskan satu atau lebih fail .3mf",
+  "splitDrop": "atau lepaskan satu fail .3mf",
+  "privacy": "Model kekal pada peranti anda.",
+  "example": "Cuba contoh 3MF",
+  "merging": "Menggabungkan bahagian 3MF…",
+  "splitting": "Memisahkan bahagian 3MF…",
+  "failed": "Fail 3MF ini tidak dapat diproses. Cuba model yang mempunyai objek 3MF dengan kedudukan yang ditetapkan.",
+  "unsupported": "Model ini memerlukan sambungan 3MF yang geometri atau bahannya tidak boleh dipindahkan.",
+  "mergeReady": "Pemasangan 3MF sedia dimuat turun",
+  "splitReady": "Bahagian 3MF berasingan sedia dimuat turun",
+  "downloadModel": "Muat turun 3MF",
+  "downloadZip": "Muat turun ZIP bahagian",
+  "downloadPart": "Muat turun",
+  "parts": "Bahagian"
+}

@@ -278,6 +278,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "3mf-part-merge-split",
+    language: "ar",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "de",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "en",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "es",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "fr",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "he",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "hi",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "id",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "it",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "ja",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "ko",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "ms",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "nl",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "no",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "pl",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "pt",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "ru",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "sv",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "th",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "tr",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "vi",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "zh-CN",
+  },
+  {
+    slug: "3mf-part-merge-split",
+    language: "zh-TW",
+  },
+  {
     slug: "3mf-to-stl-converter",
     language: "ar",
   },
