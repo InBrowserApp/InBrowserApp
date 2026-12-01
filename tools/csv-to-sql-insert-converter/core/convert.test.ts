@@ -22,6 +22,16 @@ function generated(input: string, settings: Partial<Options> = {}) {
   return result
 }
 
+it("keeps CR and LF inside quoted fields while normalizing mixed record endings", () => {
+  const result = generated(
+    'id,value\n1,first\r\n2,"line ""one""\r\nline two\rline three"\r3,last\n'
+  )
+  expect(result.rows).toBe(3)
+  expect(result.sql).toContain("('1', 'first'),\n")
+  expect(result.sql).toContain("('2', 'line \"one\"\r\nline two\rline three')")
+  expect(result.sql).toContain("('3', 'last');\n")
+})
+
 it("round-trips quoted identifiers, leading zeroes and multiline text through SQLite", () => {
   const result = generated(
     '\ufeffsku,"full ""name""",notes\r\n0012,O\'Connor,"C:\\imports\\new\r\nGift, include card"\r\n0041,郑,\r\n',
@@ -67,6 +77,26 @@ it("detects short semicolon and tab input including the final line ending", () =
   }
 })
 
+it("uses TSV filenames and Excel separator directives in automatic mode", () => {
+  const tsv = "surname,given\tage\nDoe,Jane\t32\n"
+  expect(convertCsvToSql(tsv, defaults, "people.TSV")).toMatchObject({
+    kind: "success",
+    columns: 2,
+    sql: 'INSERT INTO "data" ("surname,given", "age") VALUES\n  (\'Doe,Jane\', \'32\');\n',
+  })
+  expect(
+    convertCsvToSql(
+      "id;name\n1;Mira\n",
+      { ...defaults, delimiter: ";" },
+      "rename.tsv"
+    )
+  ).toMatchObject({ kind: "success", columns: 2 })
+  expect(generated("\uFEFFsep=;\r\nid;name\r\n1;Mira\n").sql).toContain(
+    "('1', 'Mira')"
+  )
+  expect(generated('"sep=;"\nvalue\n').sql).toContain('("sep=;")')
+})
+
 it("supports explicit separators, headerless data and optional NULLs", () => {
   const result = generated('0012;\r0013;""\r0014;" "\r', {
     delimiter: ";",
@@ -92,6 +122,17 @@ it("reports CSV logical record and field positions", () => {
     actual: 1,
     expected: 2,
   })
+  for (const delimiter of [";", "\t"]) {
+    expect(convert(`a${delimiter}b\n0012\n`)).toEqual({
+      kind: "wrongWidth",
+      row: 2,
+      actual: 1,
+      expected: 2,
+    })
+  }
+  expect(generated("label\ntext with;punctuation").sql).toContain(
+    "('text with;punctuation')"
+  )
   expect(convert("a,b\n1,\0")).toEqual({ kind: "nulValue", row: 2, column: 2 })
   for (const source of ["", "\ufeff", "a,b\n"]) {
     expect(convert(source)).toEqual({ kind: "noRecords" })

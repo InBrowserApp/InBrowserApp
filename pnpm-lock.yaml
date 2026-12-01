@@ -7641,6 +7641,9 @@ importers:
 
   tools/csv-editor:
     dependencies:
+      '@workspace/record-csv':
+        specifier: workspace:*
+        version: link:../../packages/lib/record-csv
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk
@@ -7823,6 +7826,9 @@ importers:
 
   tools/csv-to-sql-insert-converter:
     dependencies:
+      '@workspace/record-csv':
+        specifier: workspace:*
+        version: link:../../packages/lib/record-csv
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk

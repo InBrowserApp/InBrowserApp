@@ -50,8 +50,13 @@ it("loads the example and passes settings and current source to the worker", () 
   })
   convert()
   expect(screen.getByRole("status").textContent).toBe(m.working)
+  expect(button(m.convert).getAttribute("aria-disabled")).toBe("true")
+  const active = TestWorker.latest
+  convert()
+  expect(TestWorker.latest).toBe(active)
   expect(TestWorker.latest.postMessage).toHaveBeenCalledWith({
     source: input.value,
+    filename: "",
     options: expect.objectContaining({ table: "sales", dialect: "postgresql" }),
   })
   respond({
@@ -103,6 +108,7 @@ it("applies the advanced options to the next conversion", () => {
   convert()
   expect(TestWorker.latest.postMessage).toHaveBeenCalledWith({
     source: expect.any(String),
+    filename: "",
     options: expect.objectContaining({
       schema: "archive",
       delimiter: ";",

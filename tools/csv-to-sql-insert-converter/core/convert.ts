@@ -1,3 +1,4 @@
+import { normalizeCsvRecordEndings } from "@workspace/record-csv/record-endings"
 import Papa from "papaparse"
 
 export type Dialect = "sqlite" | "postgresql"
@@ -44,9 +45,35 @@ function quoteValue(value: string, options: Options) {
   return "'" + escaped + "'"
 }
 
+function detectDelimiter(source: string) {
+  const { text, linebreak } = normalizeCsvRecordEndings(source, delimiters)
+  // Skip empty records while guessing so a final newline does not skew detection.
+  const { meta, errors } = Papa.parse(text, {
+    newline: linebreak,
+    delimitersToGuess: delimiters,
+    skipEmptyLines: true,
+    preview: 1,
+  })
+  if (!errors.some(({ code }) => code === "UndetectableDelimiter")) {
+    return meta.delimiter
+  }
+  // Use the first record when uneven widths prevent reliable sample detection.
+  return (
+    delimiters.find((delimiter) => {
+      const { data } = Papa.parse<string[]>(text, {
+        delimiter,
+        newline: linebreak,
+        preview: 1,
+      })
+      return (data[0]?.length ?? 0) > 1
+    }) ?? meta.delimiter
+  )
+}
+
 export function convertCsvToSql(
   source: string,
-  options: Options
+  options: Options,
+  filename = ""
 ): ConversionResult {
   const { table, dialect, header } = options
   const schema = options.schema.trim() ? options.schema : ""
@@ -54,20 +81,23 @@ export function convertCsvToSql(
   if (schema && !validIdentifier(schema, dialect))
     return { kind: "invalidSchema" }
 
-  // Skip blank records only while detecting the delimiter so empty fields stay intact.
+  const input = source.replace(/^\uFEFF/, "")
+  const directive = /^sep=([,;\t])(?:\r\n|\r|\n)/i.exec(input)
+  const body = input.slice(directive?.[0].length ?? 0)
   const delimiter =
     options.delimiter === "auto"
-      ? Papa.parse(source, {
-          delimitersToGuess: delimiters,
-          skipEmptyLines: true,
-          preview: 10,
-        }).meta.delimiter
+      ? (directive?.[1] ??
+        (/\.tsv$/i.test(filename) ? "\t" : detectDelimiter(body)))
       : options.delimiter
-  const { data, errors, meta } = Papa.parse<string[]>(source, { delimiter })
+  const { text, linebreak } = normalizeCsvRecordEndings(body, [delimiter])
+  const { data, errors } = Papa.parse<string[]>(text, {
+    delimiter,
+    newline: linebreak,
+  })
   const quoteError = errors.find(({ type }) => type === "Quotes")
   if (quoteError) return { kind: "invalidCsv", row: quoteError.row! + 1 }
   // Papa Parse reports an extra empty record after the final line break.
-  if (source.endsWith(meta.linebreak)) data.pop()
+  if (text.endsWith(linebreak)) data.pop()
   const first = data[0]
   const firstDataIndex = header ? 1 : 0
   if (!first || data.length === firstDataIndex) return { kind: "noRecords" }

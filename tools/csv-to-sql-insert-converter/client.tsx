@@ -99,6 +99,8 @@ export default function CsvToSqlInsert({
   }
 
   function convert() {
+    if (worker.current) return
+    setReadError(false)
     const current = new Worker(
       new URL("./convert.worker.ts", import.meta.url),
       {
@@ -116,7 +118,7 @@ export default function CsvToSqlInsert({
     current.onmessage = ({ data }: MessageEvent<ConversionResult>) =>
       finish(data)
     current.onerror = () => finish({ kind: "failed" })
-    current.postMessage({ source, options })
+    current.postMessage({ source, options, filename })
   }
 
   const format = new Intl.NumberFormat(lang)
@@ -193,14 +195,15 @@ export default function CsvToSqlInsert({
           )}
           <Button
             type="button"
-            className="justify-self-start"
-            disabled={!source || busy}
+            className="justify-self-start aria-disabled:opacity-60"
+            disabled={!source}
+            aria-disabled={busy}
             onClick={convert}
           >
             {busy ? (
               <LoaderCircle
                 data-icon="inline-start"
-                className="animate-spin"
+                className="motion-safe:animate-spin"
                 aria-hidden="true"
               />
             ) : (
