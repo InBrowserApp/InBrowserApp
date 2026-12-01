@@ -48,9 +48,9 @@ describe("renderChemistry", () => {
     const getAttribute = LiteBase.prototype.getAttribute
     using spy = vi
       .spyOn(LiteBase.prototype, "getAttribute")
-      .mockImplementation(function (this: LiteBase, node, name, ns) {
+      .mockImplementation(function (this: LiteBase, node, name) {
         if (name === "viewBox") return undefined
-        return getAttribute.call(this, node, name, ns)
+        return getAttribute.call(this, node, name)
       })
     expect(renderChemistry("H2O")).toMatchObject({ status: "ready" })
     expect(spy).toHaveBeenCalled()
