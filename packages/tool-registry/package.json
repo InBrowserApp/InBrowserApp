@@ -240,6 +240,7 @@
     "@tool/ics-calendar-viewer": "workspace:*",
     "@tool/ics-csv-converter": "workspace:*",
     "@tool/ics-merger": "workspace:*",
+    "@tool/id-photo-maker": "workspace:*",
     "@tool/iges-viewer": "workspace:*",
     "@tool/image-background-remover": "workspace:*",
     "@tool/image-combiner": "workspace:*",

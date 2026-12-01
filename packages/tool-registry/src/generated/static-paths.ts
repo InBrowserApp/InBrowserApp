@@ -21438,6 +21438,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "id-photo-maker",
+    language: "ar",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "de",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "en",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "es",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "fr",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "he",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "hi",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "id",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "it",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "ja",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "ko",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "ms",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "nl",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "no",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "pl",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "pt",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "ru",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "sv",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "th",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "tr",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "vi",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "iges-viewer",
     language: "ar",
   },

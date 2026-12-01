@@ -1168,6 +1168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ics-merger",
   },
   {
+    category: "image",
+    name: "Créer une photo d’identité",
+    slug: "id-photo-maker",
+  },
+  {
     category: "3d-cad",
     name: "Visionneuse IGES",
     slug: "iges-viewer",
