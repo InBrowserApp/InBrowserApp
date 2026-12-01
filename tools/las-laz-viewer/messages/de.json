@@ -1,5 +1,6 @@
 {
   "pointSize": "Punktgröße",
   "points": "Punkte in der Datei",
-  "shown": "Angezeigte Punkte"
+  "shown": "Angezeigte Punkte",
+  "previewSize": "Abmessungen der Vorschau"
 }

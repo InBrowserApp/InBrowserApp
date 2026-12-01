@@ -1,5 +1,6 @@
 {
   "pointSize": "Point size",
   "points": "Points in file",
-  "shown": "Points shown"
+  "shown": "Points shown",
+  "previewSize": "Preview dimensions"
 }

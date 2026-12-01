@@ -19,11 +19,12 @@ export function ModelInfo({
   formatLength: (value: number) => string
   numberFormat: Intl.NumberFormat
 }) {
+  const sampled = model.las !== undefined && model.las.shown < model.las.points
   return (
     <div className="flex shrink-0 flex-wrap items-center justify-between gap-x-5 gap-y-1 border-t px-3 py-2 text-xs text-muted-foreground">
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
         <p>
-          {m.overall}{" "}
+          {sampled && m.las ? m.las.previewSize : m.overall}{" "}
           <bdi className="font-mono text-foreground" dir="ltr">
             {(["x", "y", "z"] as const).map((axis) => (
               <span key={axis} className="inline-block whitespace-pre">
@@ -47,7 +48,7 @@ export function ModelInfo({
                 {numberFormat.format(model.las.points)}
               </bdi>
             </p>
-            {model.las.shown < model.las.points && (
+            {sampled && (
               <p>
                 {m.las.shown}{" "}
                 <bdi className="text-foreground tabular-nums">

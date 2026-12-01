@@ -6,6 +6,7 @@ export type ModelViewerMessages = typeof English & {
     pointSize: string
     points: string
     shown: string
+    previewSize: string
   }
   ply?: {
     pointSize: string

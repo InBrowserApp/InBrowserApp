@@ -1,5 +1,6 @@
 {
   "pointSize": "點大小",
   "points": "檔案總點數",
-  "shown": "顯示的點數"
+  "shown": "顯示的點數",
+  "previewSize": "預覽尺寸"
 }

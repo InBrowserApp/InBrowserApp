@@ -2,6 +2,25 @@ import { expect, test } from "vitest"
 import { decodeLas } from "./las-data"
 import { terrainLas } from "./las-example"
 
+function repeatTerrain(repeats: number) {
+  const original = new Uint8Array(terrainLas())
+  const headerSize = 227
+  const pattern = original.subarray(headerSize)
+  const bytes = new Uint8Array(headerSize + pattern.length * repeats)
+  bytes.set(original.subarray(0, headerSize))
+  const view = new DataView(bytes.buffer)
+  view.setUint32(107, 12_100 * repeats, true)
+  view.setUint32(111, 12_100 * repeats, true)
+  for (
+    let offset = headerSize;
+    offset < bytes.length;
+    offset += pattern.length
+  ) {
+    bytes.set(pattern, offset)
+  }
+  return bytes
+}
+
 test("streams LAS positions and colors, retaining precision relative to the cloud", async () => {
   const data = await decodeLas(new Blob([terrainLas()]))
   expect(data.points).toBe(12_100)
@@ -16,25 +35,24 @@ test("streams LAS positions and colors, retaining precision relative to the clou
 })
 
 test("samples evenly through the end of a multi-batch point cloud", async () => {
-  const headerSize = 227
-  const pointsPerPattern = 12_100
-  const points = pointsPerPattern * 25
-  const file = terrainLas()
-  const header = file.slice(0, headerSize)
-  const headerView = new DataView(header)
-  headerView.setUint32(107, points, true)
-  headerView.setUint32(111, points, true)
-  const pattern = file.slice(headerSize)
-  const repeated = new Blob([
-    header,
-    ...Array.from({ length: 25 }, () => pattern),
-  ])
-  const data = await decodeLas(repeated)
-  expect(data.points).toBe(points)
+  const data = await decodeLas(new Blob([repeatTerrain(25)]))
+  expect(data.points).toBe(302_500)
   expect(data.positions.length).toBe(300_000 * 3)
-  const last = Math.floor((300_000 - 1) * (points / 300_000)) % pointsPerPattern
-  expect(data.positions.at(-3)).toBe(last % 110)
-  expect(data.positions.at(-2)).toBe(Math.floor(last / 110))
+  expect(data.positions.at(-3)).toBe(109)
+  expect(data.positions.at(-2)).toBe(109)
+})
+
+test("reads dark 16-bit colors with the same scale as the rest of the file", async () => {
+  const file = repeatTerrain(5)
+  const view = new DataView(file.buffer)
+  for (let row = 0; row < 45_000; row++) {
+    const rgb = 227 + row * 26 + 20
+    for (const offset of [rgb, rgb + 2, rgb + 4])
+      view.setUint16(offset, 255, true)
+  }
+  const { colors } = await decodeLas(new Blob([file]))
+  expect(Array.from(colors!.subarray(0, 3))).toEqual([0, 0, 0])
+  expect(colors!.at(-2)).toBeGreaterThan(0.1)
 })
 
 test("rejects malformed files instead of returning a blank point cloud", async () => {

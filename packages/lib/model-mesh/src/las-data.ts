@@ -22,10 +22,11 @@ async function* fileChunks(file: Blob) {
 
 export async function decodeLas(file: Blob): Promise<LasData> {
   const batches = LASLoaderWithParser.parseInBatches(fileChunks(file), {
-    las: { fp64: true, colorDepth: "auto", columns: ["POSITION", "COLOR_0"] },
+    las: { fp64: true, colorDepth: 16, columns: ["POSITION", "COLOR_0"] },
   })
   let points = 0
   let sampleSize = 0
+  let sampleStep = 1
   let positions: Float32Array<ArrayBuffer> | undefined
   let colors: Float32Array<ArrayBuffer> | undefined
   let hasColor = false
@@ -41,12 +42,13 @@ export async function decodeLas(file: Blob): Promise<LasData> {
       if (!Number.isSafeInteger(points) || points < 1)
         throw new Error("No LAS points")
       sampleSize = Math.min(points, previewPoints)
+      if (sampleSize > 1) sampleStep = (points - 1) / (sampleSize - 1)
       positions = new Float32Array(sampleSize * 3)
       if (rgb) colors = new Float32Array(positions.length)
     }
     const end = consumed + batch.numRows
     while (drawn < sampleSize) {
-      const index = Math.floor(drawn * (points / sampleSize))
+      const index = Math.round(drawn * sampleStep)
       if (index >= end) break
       const point = xyz?.get(index - consumed)
       if (!point) throw new Error("Missing LAS position")
