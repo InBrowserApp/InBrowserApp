@@ -151,4 +151,4 @@ export {
   previewPixels,
   printPixels,
 }
-export type { Grid, Layout, Ordering, Orientation, Paper, Settings, Size }
+export type { Grid, Layout, Settings, Size }
