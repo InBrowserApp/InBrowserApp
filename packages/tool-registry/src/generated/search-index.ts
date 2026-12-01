@@ -64296,6 +64296,135 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "unit-price-calculator",
+    category: "misc",
+    icon: "box",
+    tags: [
+      "unit price",
+      "shopping",
+      "price comparison",
+      "multipack",
+      "price per unit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سعر الوحدة",
+        description:
+          "قارن أسعار ما يصل إلى أربع عبوات حسب الوزن أو الحجم أو عدد القطع. وحّد وحدات القياس واحسب سعر الوحدة لمعرفة الخيار الأقل تكلفة.",
+      },
+      de: {
+        name: "Grundpreisrechner",
+        description:
+          "Vergleiche bis zu vier Packungspreise nach Gewicht, Volumen oder Stückzahl. Rechne Einheiten um, berechne den Grundpreis und finde das günstigste Angebot.",
+      },
+      en: {
+        name: "Unit Price Calculator",
+        description:
+          "Compare up to four package prices by weight, volume, or item count. Convert mixed units, calculate the price per unit, and find the lowest unit price.",
+      },
+      es: {
+        name: "Comparador de precios por unidad",
+        description:
+          "Compara hasta cuatro ofertas por peso, volumen o número de unidades. Convierte entre distintas unidades de medida, calcula el precio por unidad y encuentra la oferta más económica.",
+      },
+      fr: {
+        name: "Comparateur de prix à l’unité de mesure",
+        description:
+          "Comparez jusqu’à quatre offres au poids, au volume ou à la pièce. Convertissez les unités de mesure, calculez le prix unitaire et trouvez l’offre la plus avantageuse.",
+      },
+      he: {
+        name: "מחשבון מחיר ליחידה",
+        description:
+          "השוו מחירים של עד ארבע אריזות לפי משקל, נפח או מספר פריטים. המירו יחידות מידה, חשבו מחיר ליחידה ומצאו את המחיר הנמוך ביותר.",
+      },
+      hi: {
+        name: "प्रति इकाई कीमत कैलकुलेटर",
+        description:
+          "वज़न, आयतन या वस्तुओं की संख्या के आधार पर चार पैक विकल्पों तक की तुलना करें। अलग-अलग इकाइयों को एक ही इकाई में बदलकर सबसे कम प्रति इकाई कीमत पता करें।",
+      },
+      id: {
+        name: "Kalkulator Harga per Satuan",
+        description:
+          "Bandingkan hingga empat pilihan kemasan berdasarkan berat, volume, atau jumlah barang. Samakan satuan untuk menghitung harga per satuan dan menemukan yang termurah.",
+      },
+      it: {
+        name: "Comparatore di prezzi per unità di misura",
+        description:
+          "Confronta fino a quattro offerte per peso, volume o numero di pezzi. Converti le unità di misura, calcola il prezzo unitario e trova l’offerta più conveniente.",
+      },
+      ja: {
+        name: "商品の単価比較ツール",
+        description:
+          "最大4つの商品の価格を重量・容量・個数で比較します。異なる単位を換算して単価を計算し、最も安い単価を調べます。",
+      },
+      ko: {
+        name: "상품 단위가격 비교 계산기",
+        description:
+          "최대 네 가지 포장 상품의 가격을 무게, 부피 또는 개수로 비교합니다. 단위를 환산해 단위가격을 계산하고 가장 낮은 단위가격을 찾으세요.",
+      },
+      ms: {
+        name: "Kalkulator Harga Seunit",
+        description:
+          "Bandingkan sehingga empat pilihan pek mengikut berat, isi padu atau bilangan barang. Samakan unit untuk mengira dan mencari harga seunit terendah.",
+      },
+      nl: {
+        name: "Eenheidsprijs berekenen",
+        description:
+          "Vergelijk maximaal vier verpakkingen op gewicht, volume of aantal stuks. Reken eenheden om en ontdek welke verpakking per eenheid het voordeligst is.",
+      },
+      no: {
+        name: "Beregn enhetspris",
+        description:
+          "Sammenlign opptil fire pakkepriser etter vekt, volum eller antall. Regn om mellom måleenheter, beregn prisen per enhet og finn den laveste enhetsprisen.",
+      },
+      pl: {
+        name: "Kalkulator ceny jednostkowej",
+        description:
+          "Porównaj do czterech ofert według masy, objętości lub liczby sztuk. Przelicz różne jednostki miary i znajdź najniższą cenę jednostkową.",
+      },
+      pt: {
+        name: "Comparador de preços por unidade de medida",
+        description:
+          "Compare até quatro ofertas por peso, volume ou quantidade de itens. Converta unidades de medida, calcule o preço por unidade e encontre a oferta mais econômica.",
+      },
+      ru: {
+        name: "Калькулятор цены за единицу",
+        description:
+          "Сравните до четырёх предложений по весу, объёму или количеству штук. Переведите разные единицы измерения и найдите наименьшую цену за единицу.",
+      },
+      sv: {
+        name: "Räkna ut jämförpris",
+        description:
+          "Jämför upp till fyra förpackningar efter vikt, volym eller antal. Räkna om mellan enheter, se priset per enhet och hitta det lägsta jämförpriset.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปรียบเทียบราคาต่อหน่วย",
+        description:
+          "เปรียบเทียบราคาสินค้าได้สูงสุดสี่ตัวเลือกตามน้ำหนัก ปริมาตร หรือจำนวนชิ้น แปลงให้เป็นหน่วยเดียวกันเพื่อคำนวณและหาราคาต่อหน่วยต่ำสุด",
+      },
+      tr: {
+        name: "Birim Fiyat Hesaplayıcı",
+        description:
+          "En fazla dört paket seçeneğini ağırlık, hacim veya ürün adedine göre karşılaştırın. Farklı ölçü birimlerini dönüştürün ve en düşük birim fiyatı bulun.",
+      },
+      vi: {
+        name: "So sánh giá theo đơn vị",
+        description:
+          "So sánh giá của tối đa bốn lựa chọn đóng gói theo khối lượng, thể tích hoặc số món. Quy đổi về cùng đơn vị để tính đơn giá và tìm lựa chọn có đơn giá thấp nhất.",
+      },
+      "zh-CN": {
+        name: "商品单价比较计算器",
+        description:
+          "按重量、容量或件数比较最多四种包装的价格。换算不同单位，计算单位价格并找出最低单价。",
+      },
+      "zh-TW": {
+        name: "商品單位價格比較計算機",
+        description:
+          "按重量、容量或件數比較最多四種包裝的價格。換算不同單位，計算單位價格並找出最低單價。",
+      },
+    },
+  },
+  {
     slug: "unix-timestamp-converter",
     category: "time",
     secondaryCategories: ["developer"],

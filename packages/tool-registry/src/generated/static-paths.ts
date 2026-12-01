@@ -46278,6 +46278,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "unit-price-calculator",
+    language: "ar",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "de",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "en",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "es",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "fr",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "he",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "hi",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "id",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "it",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "ja",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "ko",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "ms",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "nl",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "no",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "pl",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "pt",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "ru",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "sv",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "th",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "tr",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "vi",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "unit-price-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "unix-timestamp-converter",
     language: "ar",
   },

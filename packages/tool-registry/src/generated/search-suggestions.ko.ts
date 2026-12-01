@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unit-converter",
   },
   {
+    category: "misc",
+    name: "상품 단위가격 비교 계산기",
+    slug: "unit-price-calculator",
+  },
+  {
     category: "time",
     name: "Unix 타임스탬프 변환기",
     slug: "unix-timestamp-converter",

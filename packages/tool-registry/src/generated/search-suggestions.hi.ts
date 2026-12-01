@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unit-converter",
   },
   {
+    category: "misc",
+    name: "प्रति इकाई कीमत कैलकुलेटर",
+    slug: "unit-price-calculator",
+  },
+  {
     category: "time",
     name: "Unix टाइमस्टैम्प कनवर्टर",
     slug: "unix-timestamp-converter",

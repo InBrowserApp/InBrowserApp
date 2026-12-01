@@ -510,6 +510,7 @@
     "@tool/unicode-normalizer": "workspace:*",
     "@tool/unicode-punycode-converter": "workspace:*",
     "@tool/unit-converter": "workspace:*",
+    "@tool/unit-price-calculator": "workspace:*",
     "@tool/unix-timestamp-converter": "workspace:*",
     "@tool/url-component-encoder-decoder": "workspace:*",
     "@tool/url-parser-builder": "workspace:*",

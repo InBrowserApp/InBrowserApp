@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unit-converter",
   },
   {
+    category: "misc",
+    name: "Kalkulator Harga per Satuan",
+    slug: "unit-price-calculator",
+  },
+  {
     category: "time",
     name: "Konverter Timestamp Unix",
     slug: "unix-timestamp-converter",

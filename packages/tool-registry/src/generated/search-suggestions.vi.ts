@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unit-converter",
   },
   {
+    category: "misc",
+    name: "So sánh giá theo đơn vị",
+    slug: "unit-price-calculator",
+  },
+  {
     category: "time",
     name: "Bộ Chuyển Đổi Dấu Thời Gian Unix",
     slug: "unix-timestamp-converter",

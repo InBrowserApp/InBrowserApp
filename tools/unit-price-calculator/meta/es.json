@@ -1,0 +1,4 @@
+{
+  "name": "Comparador de precios por unidad",
+  "description": "Compara hasta cuatro ofertas por peso, volumen o número de unidades. Convierte entre distintas unidades de medida, calcula el precio por unidad y encuentra la oferta más económica."
+}
