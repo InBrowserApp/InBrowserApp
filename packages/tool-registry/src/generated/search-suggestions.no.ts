@@ -194,6 +194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Generator for lydtestsignaler",
+    slug: "audio-test-signal-generator",
+  },
+  {
+    category: "audio",
     name: "Lyd til tekst",
     slug: "audio-to-text",
   },

@@ -1,0 +1,21 @@
+{
+  "signal": "訊號種類",
+  "tone": "正弦波",
+  "sweep": "對數掃頻",
+  "whiteNoise": "白噪音",
+  "frequency": "頻率（Hz）",
+  "startFrequency": "起始頻率（Hz）",
+  "endFrequency": "結束頻率（Hz）",
+  "duration": "長度（秒）",
+  "channel": "輸出聲道",
+  "both": "雙聲道",
+  "left": "僅左聲道",
+  "right": "僅右聲道",
+  "level": "訊號位準",
+  "play": "播放訊號",
+  "stop": "停止",
+  "download": "下載 WAV",
+  "playing": "播放中…",
+  "playError": "播放失敗。請再試一次或下載 WAV。",
+  "fileFormat": "立體聲 WAV · 48 kHz · 16 位元 PCM"
+}

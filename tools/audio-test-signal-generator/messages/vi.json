@@ -1,0 +1,21 @@
+{
+  "signal": "Tín hiệu",
+  "tone": "Âm sin",
+  "sweep": "Quét tần số",
+  "whiteNoise": "Nhiễu trắng",
+  "frequency": "Tần số (Hz)",
+  "startFrequency": "Tần số bắt đầu (Hz)",
+  "endFrequency": "Tần số kết thúc (Hz)",
+  "duration": "Thời lượng (giây)",
+  "channel": "Kênh stereo",
+  "both": "Cả hai kênh",
+  "left": "Chỉ kênh trái",
+  "right": "Chỉ kênh phải",
+  "level": "Mức tín hiệu",
+  "play": "Phát tín hiệu",
+  "stop": "Dừng",
+  "download": "Tải WAV xuống",
+  "playing": "Đang phát…",
+  "playError": "Không phát được. Hãy thử lại hoặc tải tệp WAV xuống.",
+  "fileFormat": "WAV stereo · 48 kHz · PCM 16 bit"
+}

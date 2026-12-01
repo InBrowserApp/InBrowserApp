@@ -194,6 +194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ses Test Sinyali Üreteci",
+    slug: "audio-test-signal-generator",
+  },
+  {
+    category: "audio",
     name: "Sesi Metne Dönüştürme",
     slug: "audio-to-text",
   },

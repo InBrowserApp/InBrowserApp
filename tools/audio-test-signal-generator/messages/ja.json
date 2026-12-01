@@ -1,0 +1,21 @@
+{
+  "signal": "信号",
+  "tone": "サイン波",
+  "sweep": "対数スイープ",
+  "whiteNoise": "ホワイトノイズ",
+  "frequency": "周波数（Hz）",
+  "startFrequency": "開始周波数（Hz）",
+  "endFrequency": "終了周波数（Hz）",
+  "duration": "長さ（秒）",
+  "channel": "出力チャンネル",
+  "both": "左右両方",
+  "left": "左のみ",
+  "right": "右のみ",
+  "level": "信号レベル",
+  "play": "信号を再生",
+  "stop": "停止",
+  "download": "WAV をダウンロード",
+  "playing": "再生中…",
+  "playError": "再生できませんでした。もう一度試すか、WAV をダウンロードしてください。",
+  "fileFormat": "ステレオ WAV · 48 kHz · 16 ビット PCM"
+}

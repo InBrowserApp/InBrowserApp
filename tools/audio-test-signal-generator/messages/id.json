@@ -1,0 +1,21 @@
+{
+  "signal": "Sinyal",
+  "tone": "Nada sinus",
+  "sweep": "Sapuan frekuensi",
+  "whiteNoise": "Derau putih",
+  "frequency": "Frekuensi (Hz)",
+  "startFrequency": "Frekuensi awal (Hz)",
+  "endFrequency": "Frekuensi akhir (Hz)",
+  "duration": "Durasi (detik)",
+  "channel": "Kanal stereo",
+  "both": "Kedua kanal",
+  "left": "Hanya kiri",
+  "right": "Hanya kanan",
+  "level": "Level sinyal",
+  "play": "Putar sinyal",
+  "stop": "Hentikan",
+  "download": "Unduh WAV",
+  "playing": "Sedang diputar…",
+  "playError": "Gagal memutar audio. Coba lagi atau unduh WAV.",
+  "fileFormat": "WAV stereo · 48 kHz · PCM 16 bit"
+}

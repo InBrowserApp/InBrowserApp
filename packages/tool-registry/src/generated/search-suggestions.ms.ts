@@ -194,6 +194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Penjana Isyarat Ujian Audio",
+    slug: "audio-test-signal-generator",
+  },
+  {
+    category: "audio",
     name: "Audio kepada Teks",
     slug: "audio-to-text",
   },

@@ -1,0 +1,21 @@
+{
+  "signal": "Sygnał",
+  "tone": "Ton sinusoidalny",
+  "sweep": "Przemiatanie częstotliwości",
+  "whiteNoise": "Biały szum",
+  "frequency": "Częstotliwość (Hz)",
+  "startFrequency": "Częstotliwość początkowa (Hz)",
+  "endFrequency": "Częstotliwość końcowa (Hz)",
+  "duration": "Czas trwania (sekundy)",
+  "channel": "Kanał stereo",
+  "both": "Oba kanały",
+  "left": "Tylko lewy",
+  "right": "Tylko prawy",
+  "level": "Poziom sygnału",
+  "play": "Odtwórz sygnał",
+  "stop": "Zatrzymaj",
+  "download": "Pobierz WAV",
+  "playing": "Odtwarzanie…",
+  "playError": "Odtwarzanie się nie powiodło. Spróbuj ponownie lub pobierz WAV.",
+  "fileFormat": "WAV stereo · 48 kHz · 16-bitowy PCM"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di segnali di test audio",
+  "description": "Genera un tono sinusoidale, uno sweep di frequenza o rumore bianco per provare altoparlanti e cuffie. Regola livello, durata e canale stereo, quindi riproduci il segnale o scarica un WAV."
+}

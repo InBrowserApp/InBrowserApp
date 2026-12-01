@@ -1,0 +1,4 @@
+{
+  "name": "Generator for lydtestsignaler",
+  "description": "Generer en sinustone, et frekvenssveip eller hvit støy for høyttalere og hodetelefoner. Velg nivå, varighet og stereokanal, og spill av signalet eller last ned en WAV-fil."
+}

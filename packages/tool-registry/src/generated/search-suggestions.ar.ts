@@ -194,6 +194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "مولّد إشارات اختبار الصوت",
+    slug: "audio-test-signal-generator",
+  },
+  {
+    category: "audio",
     name: "تحويل الصوت إلى نص",
     slug: "audio-to-text",
   },

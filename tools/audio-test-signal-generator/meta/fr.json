@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de signaux de test audio",
+  "description": "Générez un son sinusoïdal, un balayage de fréquences ou du bruit blanc pour tester des enceintes et des écouteurs. Réglez le niveau, la durée et le canal stéréo, puis écoutez ou téléchargez un WAV."
+}

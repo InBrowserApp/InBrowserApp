@@ -1,0 +1,4 @@
+{
+  "name": "Audio-Testsignalgenerator",
+  "description": "Erzeuge Sinustöne, Frequenzsweeps oder weißes Rauschen für Lautsprecher und Kopfhörer. Stelle Pegel, Dauer und Stereokanal ein und spiele das Signal ab oder lade es als WAV herunter."
+}

@@ -194,6 +194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "מחולל אותות לבדיקת שמע",
+    slug: "audio-test-signal-generator",
+  },
+  {
+    category: "audio",
     name: "המרת שמע לטקסט",
     slug: "audio-to-text",
   },

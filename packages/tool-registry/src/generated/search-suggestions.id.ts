@@ -194,6 +194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Generator Sinyal Uji Audio",
+    slug: "audio-test-signal-generator",
+  },
+  {
+    category: "audio",
     name: "Audio ke Teks",
     slug: "audio-to-text",
   },

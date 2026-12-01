@@ -1,0 +1,21 @@
+{
+  "signal": "신호 종류",
+  "tone": "사인파",
+  "sweep": "로그 스윕",
+  "whiteNoise": "화이트 노이즈",
+  "frequency": "주파수(Hz)",
+  "startFrequency": "시작 주파수(Hz)",
+  "endFrequency": "종료 주파수(Hz)",
+  "duration": "길이(초)",
+  "channel": "출력 채널",
+  "both": "양쪽 채널",
+  "left": "왼쪽만",
+  "right": "오른쪽만",
+  "level": "신호 레벨",
+  "play": "신호 재생",
+  "stop": "정지",
+  "download": "WAV 다운로드",
+  "playing": "재생 중…",
+  "playError": "재생에 실패했습니다. 다시 시도하거나 WAV를 다운로드하세요.",
+  "fileFormat": "스테레오 WAV · 48 kHz · 16비트 PCM"
+}

@@ -1,0 +1,21 @@
+{
+  "signal": "Segnale",
+  "tone": "Tono sinusoidale",
+  "sweep": "Sweep di frequenza",
+  "whiteNoise": "Rumore bianco",
+  "frequency": "Frequenza (Hz)",
+  "startFrequency": "Frequenza iniziale (Hz)",
+  "endFrequency": "Frequenza finale (Hz)",
+  "duration": "Durata (secondi)",
+  "channel": "Canale stereo",
+  "both": "Entrambi i canali",
+  "left": "Solo sinistro",
+  "right": "Solo destro",
+  "level": "Livello del segnale",
+  "play": "Riproduci segnale",
+  "stop": "Interrompi",
+  "download": "Scarica WAV",
+  "playing": "Riproduzione in corso…",
+  "playError": "Riproduzione non riuscita. Riprova o scarica il WAV.",
+  "fileFormat": "WAV stereo · 48 kHz · PCM a 16 bit"
+}

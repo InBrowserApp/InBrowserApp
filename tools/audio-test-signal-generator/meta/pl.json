@@ -1,0 +1,4 @@
+{
+  "name": "Generator testowych sygnałów audio",
+  "description": "Generuj ton sinusoidalny, przemiatanie częstotliwości lub biały szum do testowania głośników i słuchawek. Ustaw poziom, czas trwania i kanał stereo, a następnie odsłuchaj sygnał lub pobierz plik WAV."
+}

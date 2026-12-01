@@ -1,0 +1,4 @@
+{
+  "name": "Generador de señales de prueba de audio",
+  "description": "Genera un tono sinusoidal, un barrido de frecuencia o ruido blanco para probar altavoces y auriculares. Ajusta el nivel, la duración y el canal estéreo. Reproduce la señal o descarga un WAV."
+}

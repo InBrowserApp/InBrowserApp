@@ -1,0 +1,21 @@
+{
+  "signal": "Isyarat",
+  "tone": "Nada sinus",
+  "sweep": "Sapuan frekuensi",
+  "whiteNoise": "Hingar putih",
+  "frequency": "Frekuensi (Hz)",
+  "startFrequency": "Frekuensi mula (Hz)",
+  "endFrequency": "Frekuensi akhir (Hz)",
+  "duration": "Tempoh (saat)",
+  "channel": "Saluran stereo",
+  "both": "Kedua-dua saluran",
+  "left": "Kiri sahaja",
+  "right": "Kanan sahaja",
+  "level": "Aras isyarat",
+  "play": "Mainkan isyarat",
+  "stop": "Henti",
+  "download": "Muat turun WAV",
+  "playing": "Sedang dimainkan…",
+  "playError": "Audio gagal dimainkan. Cuba lagi atau muat turun WAV.",
+  "fileFormat": "WAV stereo · 48 kHz · PCM 16 bit"
+}

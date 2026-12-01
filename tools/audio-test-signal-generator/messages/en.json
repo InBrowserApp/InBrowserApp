@@ -1,0 +1,21 @@
+{
+  "signal": "Signal",
+  "tone": "Sine tone",
+  "sweep": "Frequency sweep",
+  "whiteNoise": "White noise",
+  "frequency": "Frequency (Hz)",
+  "startFrequency": "Start frequency (Hz)",
+  "endFrequency": "End frequency (Hz)",
+  "duration": "Duration (seconds)",
+  "channel": "Stereo channel",
+  "both": "Both channels",
+  "left": "Left only",
+  "right": "Right only",
+  "level": "Signal level",
+  "play": "Play signal",
+  "stop": "Stop",
+  "download": "Download WAV",
+  "playing": "Playing…",
+  "playError": "Playback failed. Try again or download the WAV.",
+  "fileFormat": "Stereo WAV · 48 kHz · 16-bit PCM"
+}

@@ -3498,6 +3498,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-test-signal-generator",
+    language: "ar",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "de",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "en",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "es",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "fr",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "he",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "hi",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "id",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "it",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "ja",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "ko",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "ms",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "nl",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "no",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "pl",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "pt",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "ru",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "sv",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "th",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "tr",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "vi",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-test-signal-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-to-text",
     language: "ar",
   },
