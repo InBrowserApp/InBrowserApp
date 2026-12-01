@@ -1,5 +1,11 @@
+export type CadPath = {
+  type: "POINT" | "POLYLINE" | "TRIANGLE"
+  color: string
+  path: string
+}
+
 export type CadDrawing = {
-  artwork: Blob
+  artwork: CadPath[]
   viewBox: [number, number, number, number]
   vertices: Float64Array
   millimetersPerUnit?: number

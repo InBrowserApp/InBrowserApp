@@ -34,6 +34,8 @@ export function Measurement({
     points,
     declared ? declared / unit.millimeters : 1
   )
+  const value = result?.[mode]
+  const perimeter = result?.perimeter
   const number = new Intl.NumberFormat(lang, { maximumSignificantDigits: 7 })
 
   function setPoints(update: (points: Point[]) => Point[]) {
@@ -69,6 +71,33 @@ export function Measurement({
             </Button>
           ))}
         </div>
+        <dl
+          aria-live="polite"
+          className="order-last flex basis-full flex-wrap gap-x-5 gap-y-1 rounded-lg border px-3 py-2 sm:order-none sm:basis-auto"
+        >
+          <div>
+            <dt className="text-sm text-muted-foreground">{m[mode]}</dt>
+            <dd className="text-lg font-semibold tabular-nums">
+              {value === undefined ? (
+                "—"
+              ) : (
+                <bdi>{display(value, mode === "area")}</bdi>
+              )}
+            </dd>
+          </div>
+          {mode === "area" && (
+            <div>
+              <dt className="text-sm text-muted-foreground">{m.perimeter}</dt>
+              <dd className="text-lg font-semibold tabular-nums">
+                {perimeter === undefined ? (
+                  "—"
+                ) : (
+                  <bdi>{display(perimeter)}</bdi>
+                )}
+              </dd>
+            </div>
+          )}
+        </dl>
         <label className="flex min-h-11 cursor-pointer items-center gap-2 text-sm">
           <input
             type="checkbox"
@@ -136,34 +165,6 @@ export function Measurement({
             </select>
           </div>
         )}
-        <dl
-          aria-live="polite"
-          className="flex w-full flex-wrap gap-5 border-t pt-3"
-        >
-          <div>
-            <dt className="text-sm text-muted-foreground">{m[mode]}</dt>
-            <dd className="text-lg font-semibold tabular-nums">
-              {result ? (
-                <bdi>
-                  {display(
-                    mode === "distance" ? result.distance! : result.area!,
-                    mode === "area"
-                  )}
-                </bdi>
-              ) : (
-                "—"
-              )}
-            </dd>
-          </div>
-          {mode === "area" && (
-            <div>
-              <dt className="text-sm text-muted-foreground">{m.perimeter}</dt>
-              <dd className="text-lg font-semibold tabular-nums">
-                {result ? <bdi>{display(result.perimeter!)}</bdi> : "—"}
-              </dd>
-            </div>
-          )}
-        </dl>
       </div>
     </div>
   )

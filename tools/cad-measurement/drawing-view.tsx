@@ -31,7 +31,6 @@ export function DrawingView({
   onPoint: (point: Point) => void
 }) {
   const [view, setView] = useState(initialView)
-  const [artwork, setArtwork] = useState<string>()
   const fit = useRef<HTMLButtonElement>(null)
   const keyboard = useId()
   const drag = useRef<{
@@ -49,12 +48,6 @@ export function DrawingView({
   const y = drawingY + (drawingHeight - height) / 2 + view.y
   const center: Point = [x + width / 2, y + height / 2]
   const marker = Math.max(width, height) * 0.008
-
-  useEffect(() => {
-    const url = URL.createObjectURL(drawing.artwork)
-    setArtwork(url)
-    return () => URL.revokeObjectURL(url)
-  }, [drawing])
 
   useEffect(() => {
     if (document.activeElement === document.body)
@@ -176,23 +169,29 @@ export function DrawingView({
           } else if (event.key in arrows) {
             event.preventDefault()
             const [dx, dy] = arrows[event.key as keyof typeof arrows]
+            const scale = event.currentTarget.getScreenCTM()?.a ?? 1
+            const step = 8 / scale
             setView((previous) => ({
               ...previous,
-              x: previous.x + dx * width * 0.08,
-              y: previous.y + dy * height * 0.08,
+              x: previous.x + dx * (event.shiftKey ? width * 0.08 : step),
+              y: previous.y + dy * (event.shiftKey ? height * 0.08 : step),
             }))
           }
         }}
       >
-        {artwork && (
-          <image
-            href={artwork}
-            x={drawingX}
-            y={drawingY}
-            width={drawingWidth}
-            height={drawingHeight}
-          />
-        )}
+        <g data-cad-geometry aria-hidden="true">
+          {drawing.artwork.map(({ type, path, color }) => (
+            <path
+              key={`${type}:${color}`}
+              d={path}
+              fill={type === "TRIANGLE" ? color : "none"}
+              stroke={type === "TRIANGLE" ? undefined : color}
+              strokeWidth={type === "POINT" ? 3 : 1}
+              strokeLinecap={type === "POINT" ? "round" : undefined}
+              vectorEffect="non-scaling-stroke"
+            />
+          ))}
+        </g>
         <path
           d={closed ? path + "Z" : path}
           fill={closed ? "#2563eb" : "none"}

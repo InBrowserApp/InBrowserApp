@@ -40,18 +40,19 @@ export function snapPoint(
   vertices: Float64Array,
   radius: number
 ): Point {
+  const [pointX, pointY] = point
   let best = radius ** 2
-  let target = point
+  let nearest = -1
   for (let index = 0; index < vertices.length; index += 2) {
     const x = vertices[index]!
     const y = vertices[index + 1]!
-    const squared = (x - point[0]) ** 2 + (y - point[1]) ** 2
+    const squared = (x - pointX) ** 2 + (y - pointY) ** 2
     if (squared < best) {
       best = squared
-      target = [x, y]
+      nearest = index
     }
   }
-  return target
+  return nearest === -1 ? point : [vertices[nearest]!, vertices[nearest + 1]!]
 }
 
 export function addPoint(mode: Mode, points: Point[], point: Point) {

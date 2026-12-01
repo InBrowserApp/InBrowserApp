@@ -28,6 +28,7 @@ declare module "dxf-viewer/src/DxfWorker.js" {
 declare module "dxf-viewer/src/SceneReader.js" {
   export class SceneReader {
     constructor(scene: unknown)
+    GetOrigin(): { x: number; y: number }
     GetLayers(): Iterable<{
       name: string
       displayName: string
