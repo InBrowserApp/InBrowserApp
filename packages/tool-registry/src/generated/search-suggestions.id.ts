@@ -1808,6 +1808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "music",
+    name: "Piano Online",
+    slug: "online-piano",
+  },
+  {
     category: "developer",
     name: "Pembanding OpenAPI",
     slug: "openapi-diff",

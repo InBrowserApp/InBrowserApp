@@ -5,7 +5,7 @@ import { Piano } from "@workspace/ui/icons"
 
 import { MessageLog } from "./message-log"
 import { PianoView } from "./piano-view"
-import { useMidiInput } from "./use-midi-input"
+import { useMidiInput } from "@workspace/ui/lib/use-midi-input"
 import { useMidiLog } from "./use-midi-log"
 
 import type english from "./messages/en.json"

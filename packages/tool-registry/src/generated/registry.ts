@@ -47093,6 +47093,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["ofd-to-pdf-converter"],
   },
   {
+    slug: "online-piano",
+    category: "music",
+    icon: "piano",
+    tags: [
+      "online piano",
+      "virtual piano",
+      "keyboard",
+      "midi recorder",
+      "sheet music",
+      "musicxml",
+      "electric piano",
+    ],
+    locales: {
+      ar: {
+        name: "بيانو على الإنترنت",
+        description:
+          "اعزف البيانو بلوحة مفاتيح الكمبيوتر أو باللمس أو بلوحة مفاتيح MIDI. سجّل عزفك وأعد سماعه، ثم نزّله بصيغة MIDI أو MusicXML أو كنوتة PDF.",
+      },
+      de: {
+        name: "Online-Klavier",
+        description:
+          "Spiele Klavier mit deiner Computertastatur, per Touch oder mit einem MIDI-Keyboard. Nimm dein Spiel auf, höre es dir an und lade MIDI, MusicXML oder ein PDF-Notenblatt herunter.",
+      },
+      en: {
+        name: "Online Piano",
+        description:
+          "Play piano with your computer keyboard, touch, or a MIDI keyboard. Record and replay your performance, then download MIDI, MusicXML, or a PDF score.",
+      },
+      es: {
+        name: "Piano en línea",
+        description:
+          "Toca el piano con el teclado del ordenador, la pantalla táctil o un teclado MIDI. Graba y escucha lo que toques, y descarga un MIDI, un MusicXML o una partitura en PDF.",
+      },
+      fr: {
+        name: "Piano en ligne",
+        description:
+          "Jouez du piano avec le clavier de votre ordinateur, un écran tactile ou un clavier MIDI. Enregistrez et réécoutez votre jeu, puis téléchargez un MIDI, un MusicXML ou une partition PDF.",
+      },
+      he: {
+        name: "פסנתר מקוון",
+        description:
+          "נגנו בפסנתר עם מקלדת המחשב, במסך מגע או במקלדת MIDI. הקליטו והשמיעו את הנגינה והורידו אותה כקובץ MIDI,‏ MusicXML או דף תווים ב־PDF.",
+      },
+      hi: {
+        name: "ऑनलाइन पियानो",
+        description:
+          "कंप्यूटर कीबोर्ड, टच या MIDI कीबोर्ड से पियानो बजाएँ। अपनी धुन रिकॉर्ड करके सुनें और MIDI, MusicXML या PDF स्कोर के रूप में डाउनलोड करें।",
+      },
+      id: {
+        name: "Piano Online",
+        description:
+          "Mainkan piano dengan papan ketik komputer, layar sentuh, atau keyboard MIDI. Rekam dan putar ulang permainan Anda, lalu unduh MIDI, MusicXML, atau partitur PDF.",
+      },
+      it: {
+        name: "Pianoforte online",
+        description:
+          "Suona il pianoforte con la tastiera del computer, il touchscreen o una tastiera MIDI. Registra e riascolta la tua esecuzione, poi scarica il MIDI, il MusicXML o lo spartito in PDF.",
+      },
+      ja: {
+        name: "オンラインピアノ",
+        description:
+          "パソコンのキーボード、画面のタッチ操作、MIDI キーボードでピアノを弾けます。演奏を記録して再生し、MIDI、MusicXML、PDF 楽譜でダウンロードできます。",
+      },
+      ko: {
+        name: "온라인 피아노",
+        description:
+          "컴퓨터 키보드, 터치 또는 MIDI 키보드로 피아노를 연주하세요. 연주를 기록해 다시 듣고 MIDI, MusicXML 또는 PDF 악보로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Piano Dalam Talian",
+        description:
+          "Mainkan piano dengan papan kekunci komputer, skrin sentuh atau papan kekunci MIDI. Rakam dan mainkan semula permainan anda, kemudian muat turun fail MIDI, MusicXML atau skor PDF.",
+      },
+      nl: {
+        name: "Online piano",
+        description:
+          "Speel piano met je computertoetsenbord, touchscreen of MIDI-keyboard. Neem je spel op, luister het terug en download MIDI, MusicXML of bladmuziek als PDF.",
+      },
+      no: {
+        name: "Piano på nett",
+        description:
+          "Spill piano med tastatur, berøringsskjerm eller MIDI-klaviatur. Ta opp og lytt til framføringen, og last ned MIDI, MusicXML eller noter som PDF.",
+      },
+      pl: {
+        name: "Pianino online",
+        description:
+          "Graj na pianinie klawiaturą komputera, dotykiem lub klawiaturą MIDI. Nagraj i odtwórz swoją grę, a potem pobierz plik MIDI, MusicXML lub nuty w PDF.",
+      },
+      pt: {
+        name: "Piano online",
+        description:
+          "Toque piano com o teclado do computador, a tela sensível ao toque ou um teclado MIDI. Grave e ouça sua execução, depois baixe o MIDI, o MusicXML ou a partitura em PDF.",
+      },
+      ru: {
+        name: "Пианино онлайн",
+        description:
+          "Играйте на пианино с клавиатуры компьютера, касаниями или с MIDI-клавиатуры. Записывайте и слушайте свою игру, скачивайте MIDI, MusicXML или ноты в PDF.",
+      },
+      sv: {
+        name: "Piano online",
+        description:
+          "Spela piano med datorns tangentbord, pekskärmen eller ett MIDI-klaviatur. Spela in och lyssna på din inspelning. Ladda sedan ner MIDI, MusicXML eller noter i PDF.",
+      },
+      th: {
+        name: "เปียโนออนไลน์",
+        description:
+          "เล่นเปียโนด้วยแป้นพิมพ์คอมพิวเตอร์ หน้าจอสัมผัส หรือคีย์บอร์ด MIDI บันทึกการเล่นและฟังย้อนหลัง แล้วดาวน์โหลดเป็น MIDI, MusicXML หรือโน้ตเพลง PDF",
+      },
+      tr: {
+        name: "Çevrimiçi Piyano",
+        description:
+          "Bilgisayar klavyesiyle, dokunarak veya MIDI klavyesiyle piyano çalın. Çaldıklarınızı kaydedip dinleyin, ardından MIDI, MusicXML veya PDF nota dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Piano trực tuyến",
+        description:
+          "Chơi piano bằng bàn phím máy tính, màn hình cảm ứng hoặc bàn phím MIDI. Ghi lại và phát lại phần chơi, rồi tải xuống MIDI, MusicXML hoặc bản nhạc PDF.",
+      },
+      "zh-CN": {
+        name: "在线钢琴",
+        description:
+          "使用电脑键盘、触屏或 MIDI 键盘弹钢琴。录制并回放演奏，然后下载 MIDI、MusicXML 或 PDF 乐谱。",
+      },
+      "zh-TW": {
+        name: "線上鋼琴",
+        description:
+          "使用電腦鍵盤、觸控螢幕或 MIDI 鍵盤彈鋼琴。錄製並回放演奏，再下載 MIDI、MusicXML 或 PDF 樂譜。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "midi-to-sheet-music",
+      "midi-player",
+      "midi-monitor",
+      "metronome",
+    ],
+  },
+  {
     slug: "openapi-diff",
     category: "developer",
     icon: "split",
@@ -119936,6 +120074,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["ofd-document"],
     relatedTools: ["ofd-to-pdf-converter"],
+  },
+  "online-piano": {
+    slug: "online-piano",
+    category: "music",
+    icon: "piano",
+    tags: [
+      "online piano",
+      "virtual piano",
+      "keyboard",
+      "midi recorder",
+      "sheet music",
+      "musicxml",
+      "electric piano",
+    ],
+    locales: {
+      ar: {
+        name: "بيانو على الإنترنت",
+        description:
+          "اعزف البيانو بلوحة مفاتيح الكمبيوتر أو باللمس أو بلوحة مفاتيح MIDI. سجّل عزفك وأعد سماعه، ثم نزّله بصيغة MIDI أو MusicXML أو كنوتة PDF.",
+      },
+      de: {
+        name: "Online-Klavier",
+        description:
+          "Spiele Klavier mit deiner Computertastatur, per Touch oder mit einem MIDI-Keyboard. Nimm dein Spiel auf, höre es dir an und lade MIDI, MusicXML oder ein PDF-Notenblatt herunter.",
+      },
+      en: {
+        name: "Online Piano",
+        description:
+          "Play piano with your computer keyboard, touch, or a MIDI keyboard. Record and replay your performance, then download MIDI, MusicXML, or a PDF score.",
+      },
+      es: {
+        name: "Piano en línea",
+        description:
+          "Toca el piano con el teclado del ordenador, la pantalla táctil o un teclado MIDI. Graba y escucha lo que toques, y descarga un MIDI, un MusicXML o una partitura en PDF.",
+      },
+      fr: {
+        name: "Piano en ligne",
+        description:
+          "Jouez du piano avec le clavier de votre ordinateur, un écran tactile ou un clavier MIDI. Enregistrez et réécoutez votre jeu, puis téléchargez un MIDI, un MusicXML ou une partition PDF.",
+      },
+      he: {
+        name: "פסנתר מקוון",
+        description:
+          "נגנו בפסנתר עם מקלדת המחשב, במסך מגע או במקלדת MIDI. הקליטו והשמיעו את הנגינה והורידו אותה כקובץ MIDI,‏ MusicXML או דף תווים ב־PDF.",
+      },
+      hi: {
+        name: "ऑनलाइन पियानो",
+        description:
+          "कंप्यूटर कीबोर्ड, टच या MIDI कीबोर्ड से पियानो बजाएँ। अपनी धुन रिकॉर्ड करके सुनें और MIDI, MusicXML या PDF स्कोर के रूप में डाउनलोड करें।",
+      },
+      id: {
+        name: "Piano Online",
+        description:
+          "Mainkan piano dengan papan ketik komputer, layar sentuh, atau keyboard MIDI. Rekam dan putar ulang permainan Anda, lalu unduh MIDI, MusicXML, atau partitur PDF.",
+      },
+      it: {
+        name: "Pianoforte online",
+        description:
+          "Suona il pianoforte con la tastiera del computer, il touchscreen o una tastiera MIDI. Registra e riascolta la tua esecuzione, poi scarica il MIDI, il MusicXML o lo spartito in PDF.",
+      },
+      ja: {
+        name: "オンラインピアノ",
+        description:
+          "パソコンのキーボード、画面のタッチ操作、MIDI キーボードでピアノを弾けます。演奏を記録して再生し、MIDI、MusicXML、PDF 楽譜でダウンロードできます。",
+      },
+      ko: {
+        name: "온라인 피아노",
+        description:
+          "컴퓨터 키보드, 터치 또는 MIDI 키보드로 피아노를 연주하세요. 연주를 기록해 다시 듣고 MIDI, MusicXML 또는 PDF 악보로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Piano Dalam Talian",
+        description:
+          "Mainkan piano dengan papan kekunci komputer, skrin sentuh atau papan kekunci MIDI. Rakam dan mainkan semula permainan anda, kemudian muat turun fail MIDI, MusicXML atau skor PDF.",
+      },
+      nl: {
+        name: "Online piano",
+        description:
+          "Speel piano met je computertoetsenbord, touchscreen of MIDI-keyboard. Neem je spel op, luister het terug en download MIDI, MusicXML of bladmuziek als PDF.",
+      },
+      no: {
+        name: "Piano på nett",
+        description:
+          "Spill piano med tastatur, berøringsskjerm eller MIDI-klaviatur. Ta opp og lytt til framføringen, og last ned MIDI, MusicXML eller noter som PDF.",
+      },
+      pl: {
+        name: "Pianino online",
+        description:
+          "Graj na pianinie klawiaturą komputera, dotykiem lub klawiaturą MIDI. Nagraj i odtwórz swoją grę, a potem pobierz plik MIDI, MusicXML lub nuty w PDF.",
+      },
+      pt: {
+        name: "Piano online",
+        description:
+          "Toque piano com o teclado do computador, a tela sensível ao toque ou um teclado MIDI. Grave e ouça sua execução, depois baixe o MIDI, o MusicXML ou a partitura em PDF.",
+      },
+      ru: {
+        name: "Пианино онлайн",
+        description:
+          "Играйте на пианино с клавиатуры компьютера, касаниями или с MIDI-клавиатуры. Записывайте и слушайте свою игру, скачивайте MIDI, MusicXML или ноты в PDF.",
+      },
+      sv: {
+        name: "Piano online",
+        description:
+          "Spela piano med datorns tangentbord, pekskärmen eller ett MIDI-klaviatur. Spela in och lyssna på din inspelning. Ladda sedan ner MIDI, MusicXML eller noter i PDF.",
+      },
+      th: {
+        name: "เปียโนออนไลน์",
+        description:
+          "เล่นเปียโนด้วยแป้นพิมพ์คอมพิวเตอร์ หน้าจอสัมผัส หรือคีย์บอร์ด MIDI บันทึกการเล่นและฟังย้อนหลัง แล้วดาวน์โหลดเป็น MIDI, MusicXML หรือโน้ตเพลง PDF",
+      },
+      tr: {
+        name: "Çevrimiçi Piyano",
+        description:
+          "Bilgisayar klavyesiyle, dokunarak veya MIDI klavyesiyle piyano çalın. Çaldıklarınızı kaydedip dinleyin, ardından MIDI, MusicXML veya PDF nota dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Piano trực tuyến",
+        description:
+          "Chơi piano bằng bàn phím máy tính, màn hình cảm ứng hoặc bàn phím MIDI. Ghi lại và phát lại phần chơi, rồi tải xuống MIDI, MusicXML hoặc bản nhạc PDF.",
+      },
+      "zh-CN": {
+        name: "在线钢琴",
+        description:
+          "使用电脑键盘、触屏或 MIDI 键盘弹钢琴。录制并回放演奏，然后下载 MIDI、MusicXML 或 PDF 乐谱。",
+      },
+      "zh-TW": {
+        name: "線上鋼琴",
+        description:
+          "使用電腦鍵盤、觸控螢幕或 MIDI 鍵盤彈鋼琴。錄製並回放演奏，再下載 MIDI、MusicXML 或 PDF 樂譜。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "midi-to-sheet-music",
+      "midi-player",
+      "midi-monitor",
+      "metronome",
+    ],
   },
   "openapi-diff": {
     slug: "openapi-diff",
