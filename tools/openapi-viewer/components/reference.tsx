@@ -27,6 +27,7 @@ export function Reference({
   onEdit: () => void
 }) {
   const titleId = useId()
+  const searchId = useId()
   const headingRef = useRef<HTMLHeadingElement>(null)
   const detailsRef = useRef<HTMLElement>(null)
   const focusDetails = useRef(false)
@@ -140,15 +141,20 @@ export function Reference({
           aria-labelledby={titleId}
           className="min-w-0 border-b p-3 md:border-e md:border-b-0"
         >
+          <label
+            htmlFor={searchId}
+            className="mb-1.5 block text-xs font-medium"
+          >
+            {messages.search}
+          </label>
           <div className="relative">
             <Search
               aria-hidden="true"
               className="pointer-events-none absolute start-2.5 top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
             />
             <Input
+              id={searchId}
               type="search"
-              aria-label={messages.search}
-              placeholder={messages.search}
               autoComplete="off"
               value={query}
               onChange={(event) => setQuery(event.target.value)}
