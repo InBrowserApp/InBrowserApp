@@ -1,0 +1,4 @@
+{
+  "name": "Kontroll av Dockerfile",
+  "description": "Kontrollera Dockerfile-syntax och vanliga problem i webbläsaren. Hitta saknade instruktioner, ogiltiga argument och dubbla byggsteg med rad- och kolumnnummer."
+}

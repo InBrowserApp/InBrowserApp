@@ -708,6 +708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docker-run-to-compose-converter",
   },
   {
+    category: "developer",
+    name: "Kontroll av Dockerfile",
+    slug: "dockerfile-checker",
+  },
+  {
     category: "ebook",
     name: "Konverterare från DOCX till EPUB",
     slug: "docx-to-epub-converter",

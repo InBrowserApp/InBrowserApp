@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ kiểm tra Dockerfile",
+  "description": "Kiểm tra cú pháp Dockerfile và các vấn đề thường gặp trong trình duyệt. Tìm chỉ thị bị thiếu, đối số không hợp lệ và giai đoạn build trùng lặp kèm số dòng, số cột."
+}

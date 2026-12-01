@@ -1,0 +1,4 @@
+{
+  "name": "Dockerfile Checker",
+  "description": "Check Dockerfile syntax and common issues in your browser. Find missing instructions, invalid arguments, and duplicate build stages with line and column numbers."
+}

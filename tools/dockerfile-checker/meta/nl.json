@@ -1,0 +1,4 @@
+{
+  "name": "Dockerfile-checker",
+  "description": "Controleer Dockerfile-syntaxis en veelvoorkomende problemen in je browser. Vind ontbrekende instructies, ongeldige argumenten en dubbele namen van buildfasen met regel- en kolomnummers."
+}

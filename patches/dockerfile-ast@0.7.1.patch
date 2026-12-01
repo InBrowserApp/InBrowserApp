@@ -1,0 +1,13 @@
+diff --git a/lib/util.js b/lib/util.js
+--- a/lib/util.js
++++ b/lib/util.js
+@@ -7,8 +7,7 @@
+ exports.Util = void 0;
+ class Util {
+     static isUTF8BOM(char) {
+-        const uintArray = Uint8Array.from(Buffer.from(char, "UTF-8"));
+-        return uintArray[0] === 0xEF && uintArray[1] == 0xBB && uintArray[2] == 0xBF;
++        return char.startsWith("\uFEFF");
+     }
+     static isWhitespace(char) {
+         return char === ' ' || char === '\t' || Util.isNewline(char);

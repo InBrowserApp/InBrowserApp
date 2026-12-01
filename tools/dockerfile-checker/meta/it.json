@@ -1,0 +1,4 @@
+{
+  "name": "Verificatore Dockerfile",
+  "description": "Controlla la sintassi del Dockerfile e individua i problemi più comuni nel browser. Trova istruzioni mancanti, argomenti non validi e fasi di build duplicate con i numeri di riga e colonna."
+}

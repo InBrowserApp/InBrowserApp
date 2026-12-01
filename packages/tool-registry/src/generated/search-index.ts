@@ -18114,6 +18114,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "dockerfile-checker",
+    category: "developer",
+    icon: "file-cog",
+    tags: [
+      "docker",
+      "dockerfile",
+      "container",
+      "syntax",
+      "lint",
+      "validator",
+      "buildkit",
+    ],
+    locales: {
+      ar: {
+        name: "مدقّق Dockerfile",
+        description:
+          "تحقّق من صياغة Dockerfile واكتشف المشاكل الشائعة في متصفحك. اعثر على التعليمات المفقودة والوسائط غير الصالحة وأسماء مراحل البناء المكرّرة مع تحديد أرقام الأسطر والأعمدة.",
+      },
+      de: {
+        name: "Dockerfile-Checker",
+        description:
+          "Prüfen Sie Dockerfile-Syntax und häufige Probleme direkt im Browser. Finden Sie fehlende Anweisungen, ungültige Argumente und doppelte Build-Stufen mit Zeilen- und Spaltenangaben.",
+      },
+      en: {
+        name: "Dockerfile Checker",
+        description:
+          "Check Dockerfile syntax and common issues in your browser. Find missing instructions, invalid arguments, and duplicate build stages with line and column numbers.",
+      },
+      es: {
+        name: "Verificador de Dockerfile",
+        description:
+          "Comprueba la sintaxis de Dockerfile y detecta problemas comunes en tu navegador. Identifica instrucciones que faltan, argumentos no válidos y etapas de compilación duplicadas, con su línea y columna.",
+      },
+      fr: {
+        name: "Vérificateur de Dockerfile",
+        description:
+          "Vérifiez la syntaxe d’un Dockerfile et repérez les problèmes courants dans votre navigateur. Trouvez les instructions manquantes, les arguments invalides et les étapes de build en double, avec les numéros de ligne et de colonne.",
+      },
+      he: {
+        name: "בודק Dockerfile",
+        description:
+          "בדקו את התחביר של Dockerfile בדפדפן וגלו בעיות נפוצות כמו הוראות חסרות, ארגומנטים לא תקינים ושמות כפולים של שלבי בנייה. כל ממצא כולל מספרי שורה ועמודה.",
+      },
+      hi: {
+        name: "Dockerfile जाँच टूल",
+        description:
+          "अपने ब्राउज़र में Dockerfile का सिंटैक्स और आम समस्याएँ जाँचें। छूटे हुए निर्देश, अमान्य आर्ग्युमेंट और एक ही नाम वाले बिल्ड स्टेज पंक्ति और कॉलम नंबर के साथ देखें।",
+      },
+      id: {
+        name: "Pemeriksa Dockerfile",
+        description:
+          "Periksa sintaks Dockerfile dan masalah umum di browser. Temukan instruksi yang hilang, argumen yang tidak valid, dan tahap build duplikat beserta nomor baris dan kolomnya.",
+      },
+      it: {
+        name: "Verificatore Dockerfile",
+        description:
+          "Controlla la sintassi del Dockerfile e individua i problemi più comuni nel browser. Trova istruzioni mancanti, argomenti non validi e fasi di build duplicate con i numeri di riga e colonna.",
+      },
+      ja: {
+        name: "Dockerfile チェッカー",
+        description:
+          "Dockerfile の構文やよくある問題をブラウザでチェック。命令の不足、無効な引数、ビルドステージ名の重複などを行番号と列番号で確認できます。",
+      },
+      ko: {
+        name: "Dockerfile 검사기",
+        description:
+          "브라우저에서 Dockerfile 구문과 일반적인 문제를 검사하세요. 누락된 명령어, 잘못된 인자, 중복된 빌드 단계를 줄과 열 번호와 함께 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Dockerfile",
+        description:
+          "Semak sintaks Dockerfile dan masalah lazim dalam pelayar anda. Cari arahan yang tiada, argumen tidak sah dan peringkat binaan berulang dengan nombor baris dan lajur.",
+      },
+      nl: {
+        name: "Dockerfile-checker",
+        description:
+          "Controleer Dockerfile-syntaxis en veelvoorkomende problemen in je browser. Vind ontbrekende instructies, ongeldige argumenten en dubbele namen van buildfasen met regel- en kolomnummers.",
+      },
+      no: {
+        name: "Dockerfile-sjekk",
+        description:
+          "Sjekk Dockerfile-syntaks og vanlige feil i nettleseren. Finn manglende instruksjoner, ugyldige argumenter og like navn på byggefaser, med linje- og kolonnenummer.",
+      },
+      pl: {
+        name: "Sprawdzanie plików Dockerfile",
+        description:
+          "Sprawdź składnię Dockerfile i typowe problemy w przeglądarce. Znajdź brakujące instrukcje, nieprawidłowe argumenty i powtarzające się nazwy etapów budowania wraz z numerami wierszy i kolumn.",
+      },
+      pt: {
+        name: "Verificador de Dockerfile",
+        description:
+          "Confira a sintaxe do Dockerfile e encontre problemas comuns no navegador. Localize instruções ausentes, argumentos inválidos e estágios de build duplicados com indicação de linha e coluna.",
+      },
+      ru: {
+        name: "Проверка Dockerfile",
+        description:
+          "Проверьте синтаксис Dockerfile прямо в браузере. Найдите пропущенные инструкции, недопустимые аргументы и повторяющиеся имена этапов сборки с указанием строки и столбца.",
+      },
+      sv: {
+        name: "Kontroll av Dockerfile",
+        description:
+          "Kontrollera Dockerfile-syntax och vanliga problem i webbläsaren. Hitta saknade instruktioner, ogiltiga argument och dubbla byggsteg med rad- och kolumnnummer.",
+      },
+      th: {
+        name: "ตัวตรวจสอบ Dockerfile",
+        description:
+          "ตรวจสอบไวยากรณ์ Dockerfile และปัญหาที่พบบ่อยในเบราว์เซอร์ ค้นหาคำสั่งที่ขาดหาย อาร์กิวเมนต์ที่ไม่ถูกต้อง และชื่อสเตจการบิลด์ที่ซ้ำกัน พร้อมเลขบรรทัดและคอลัมน์",
+      },
+      tr: {
+        name: "Dockerfile Denetleyicisi",
+        description:
+          "Dockerfile sözdizimini ve yaygın sorunları tarayıcınızda denetleyin. Eksik talimatları, geçersiz argümanları ve tekrarlanan derleme aşaması adlarını satır ve sütun numaralarıyla bulun.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra Dockerfile",
+        description:
+          "Kiểm tra cú pháp Dockerfile và các vấn đề thường gặp trong trình duyệt. Tìm chỉ thị bị thiếu, đối số không hợp lệ và giai đoạn build trùng lặp kèm số dòng, số cột.",
+      },
+      "zh-CN": {
+        name: "Dockerfile 检查器",
+        description:
+          "在浏览器中检查 Dockerfile 语法和常见问题，定位缺失指令、无效参数和重复的构建阶段，并查看行号和列号。",
+      },
+      "zh-TW": {
+        name: "Dockerfile 檢查工具",
+        description:
+          "在瀏覽器中檢查 Dockerfile 語法和常見問題。找出缺少的指令、無效的引數和重複的建置階段名稱，並查看各問題的行號與欄位位置。",
+      },
+    },
+  },
+  {
     slug: "docx-to-epub-converter",
     category: "ebook",
     icon: "book-open",

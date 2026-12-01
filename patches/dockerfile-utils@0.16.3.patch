@@ -1,0 +1,12 @@
+diff --git a/lib/dockerValidator.js b/lib/dockerValidator.js
+--- a/lib/dockerValidator.js
++++ b/lib/dockerValidator.js
+@@ -843,7 +843,7 @@
+         }
+     }
+     createDuplicateBuildStageNameDiagnostics(problems, froms) {
+-        const names = {};
++        const names = Object.create(null);
+         for (let from of froms) {
+             let name = from.getBuildStage();
+             if (name !== null) {
