@@ -56,7 +56,7 @@ export function PreviewPanel({
         </h2>
         {image && (
           <span className="text-xs text-muted-foreground">
-            <bdi>{label}</bdi>
+            <bdi dir="ltr">{label}</bdi>
           </span>
         )}
       </CardHeader>
