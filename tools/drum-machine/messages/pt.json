@@ -1,0 +1,15 @@
+{
+  "grid": "Padrão de bateria",
+  "kick": "Bumbo",
+  "snare": "Caixa",
+  "clap": "Palmas",
+  "hat": "Chimbal",
+  "cell": "{drum}, passo {step}",
+  "tempo": "Andamento (BPM)",
+  "play": "Tocar em loop",
+  "stop": "Parar",
+  "example": "Carregar exemplo",
+  "clear": "Limpar padrão",
+  "download": "Baixar MIDI",
+  "soundError": "Não foi possível iniciar o áudio. Tente tocar o loop novamente."
+}

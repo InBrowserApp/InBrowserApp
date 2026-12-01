@@ -1,0 +1,15 @@
+{
+  "grid": "Drum pattern",
+  "kick": "Kick",
+  "snare": "Snare",
+  "clap": "Clap",
+  "hat": "Hi-hat",
+  "cell": "{drum}, step {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Play loop",
+  "stop": "Stop",
+  "example": "Load example",
+  "clear": "Clear pattern",
+  "download": "Download MIDI",
+  "soundError": "Could not start audio. Try playing the loop again."
+}

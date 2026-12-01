@@ -1,0 +1,15 @@
+{
+  "grid": "鼓點節奏型",
+  "kick": "大鼓",
+  "snare": "小鼓",
+  "clap": "拍手",
+  "hat": "踩鈸",
+  "cell": "{drum}，第 {step} 步",
+  "tempo": "速度（BPM）",
+  "play": "循環播放",
+  "stop": "停止",
+  "example": "載入範例",
+  "clear": "清除節奏型",
+  "download": "下載 MIDI",
+  "soundError": "無法啟動音訊，請試著重新播放循環。"
+}

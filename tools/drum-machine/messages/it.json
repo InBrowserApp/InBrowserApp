@@ -1,0 +1,15 @@
+{
+  "grid": "Pattern di batteria",
+  "kick": "Cassa",
+  "snare": "Rullante",
+  "clap": "Clap",
+  "hat": "Hi-hat",
+  "cell": "{drum}, passo {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Avvia loop",
+  "stop": "Ferma",
+  "example": "Carica esempio",
+  "clear": "Svuota pattern",
+  "download": "Scarica MIDI",
+  "soundError": "Impossibile avviare l’audio. Prova a riprodurre di nuovo il loop."
+}

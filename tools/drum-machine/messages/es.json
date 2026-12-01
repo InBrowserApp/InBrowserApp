@@ -1,0 +1,15 @@
+{
+  "grid": "Patrón de batería",
+  "kick": "Bombo",
+  "snare": "Caja",
+  "clap": "Palmas",
+  "hat": "Hi-hat",
+  "cell": "{drum}, paso {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Reproducir bucle",
+  "stop": "Detener",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar patrón",
+  "download": "Descargar MIDI",
+  "soundError": "No se pudo iniciar el audio. Vuelve a reproducir el bucle."
+}

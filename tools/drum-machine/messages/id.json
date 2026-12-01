@@ -1,0 +1,15 @@
+{
+  "grid": "Pola drum",
+  "kick": "Kick",
+  "snare": "Snare",
+  "clap": "Tepuk tangan",
+  "hat": "Hi-hat",
+  "cell": "{drum}, langkah {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Putar berulang",
+  "stop": "Hentikan",
+  "example": "Muat contoh",
+  "clear": "Kosongkan pola",
+  "download": "Unduh MIDI",
+  "soundError": "Audio tidak dapat diputar. Coba putar pola lagi."
+}

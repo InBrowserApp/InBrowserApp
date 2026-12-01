@@ -49,6 +49,7 @@ export {
   Compass,
   Copy,
   Download,
+  Drum,
   Eraser,
   Eye,
   EyeOff,

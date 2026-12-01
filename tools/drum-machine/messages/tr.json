@@ -1,0 +1,15 @@
+{
+  "grid": "Davul deseni",
+  "kick": "Bas davul",
+  "snare": "Trampet",
+  "clap": "Alkış",
+  "hat": "Hi-hat",
+  "cell": "{drum}, adım {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Döngüyü çal",
+  "stop": "Durdur",
+  "example": "Örnek yükle",
+  "clear": "Deseni temizle",
+  "download": "MIDI indir",
+  "soundError": "Ses başlatılamadı. Döngüyü tekrar çalmayı deneyin."
+}

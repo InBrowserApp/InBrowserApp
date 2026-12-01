@@ -145,6 +145,7 @@
     "@tool/docker-run-to-compose-converter": "workspace:*",
     "@tool/docx-to-epub-converter": "workspace:*",
     "@tool/docx-to-markdown-converter": "workspace:*",
+    "@tool/drum-machine": "workspace:*",
     "@tool/duplicate-file-finder": "workspace:*",
     "@tool/duration-calculator": "workspace:*",
     "@tool/dwg-to-dxf-converter": "workspace:*",

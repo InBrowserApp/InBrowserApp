@@ -1,0 +1,15 @@
+{
+  "grid": "鼓点节奏型",
+  "kick": "底鼓",
+  "snare": "军鼓",
+  "clap": "拍手",
+  "hat": "踩镲",
+  "cell": "{drum}，第 {step} 步",
+  "tempo": "速度（BPM）",
+  "play": "循环播放",
+  "stop": "停止",
+  "example": "加载示例",
+  "clear": "清空节奏型",
+  "download": "下载 MIDI",
+  "soundError": "无法启动音频，请尝试重新播放循环。"
+}

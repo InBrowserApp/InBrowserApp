@@ -1,0 +1,15 @@
+{
+  "grid": "Mẫu nhịp trống",
+  "kick": "Trống kick",
+  "snare": "Trống snare",
+  "clap": "Vỗ tay",
+  "hat": "Hi-hat",
+  "cell": "{drum}, bước {step}",
+  "tempo": "Nhịp độ (BPM)",
+  "play": "Phát lặp",
+  "stop": "Dừng",
+  "example": "Nạp mẫu",
+  "clear": "Xóa mẫu nhịp",
+  "download": "Tải MIDI xuống",
+  "soundError": "Không phát được âm thanh. Hãy thử phát mẫu nhịp lần nữa."
+}
