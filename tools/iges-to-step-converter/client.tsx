@@ -31,6 +31,7 @@ export default function Client({
       })
   )
   const output = status ? undefined : result
+  const working = status === "working"
   const filename =
     (output?.file.name.replace(/\.(igs|iges)$/i, "") || "model") + ".step"
 
@@ -52,15 +53,15 @@ export default function Client({
       />
       <p
         role="status"
-        className={
-          status === "working" ? "flex items-center gap-2 text-sm" : "sr-only"
-        }
+        className={working ? "flex items-center gap-2 text-sm" : "sr-only"}
       >
-        {status === "working" && (
+        {working ? (
           <>
             <Spinner aria-hidden="true" />
             {m.working}
           </>
+        ) : (
+          output && m.ready
         )}
       </p>
       {status === "failed" && (
@@ -76,9 +77,7 @@ export default function Client({
               aria-hidden="true"
             />
             <div className="min-w-0">
-              <p role="status" className="text-sm text-muted-foreground">
-                {m.ready}
-              </p>
+              <p className="text-sm text-muted-foreground">{m.ready}</p>
               <p className="font-medium wrap-anywhere">
                 <bdi>{filename}</bdi>
               </p>
