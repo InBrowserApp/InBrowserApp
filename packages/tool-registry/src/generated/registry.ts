@@ -30379,6 +30379,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["ics-calendar-viewer", "ics-csv-converter"],
   },
   {
+    slug: "id-photo-maker",
+    category: "image",
+    icon: "contact-round",
+    tags: ["id", "photo", "passport", "visa", "crop", "print", "pdf"],
+    locales: {
+      ar: {
+        name: "أداة إعداد صور الهوية",
+        description:
+          "قصّ صورة للهوية أو جواز السفر أو التأشيرة بمقاس جاهز أو مخصص. نزّل صورة JPG أو جهّز ورقة للطباعة بصيغة PDF أو JPG على مقاس 4 × 6 بوصات أو A4 أو Letter.",
+      },
+      de: {
+        name: "Passbild erstellen",
+        description:
+          "Schneide ein Foto für Ausweis, Reisepass oder Visum passend zu. Lade ein JPG herunter oder erstelle einen Druckbogen als PDF oder JPG für 4 × 6 Zoll, A4 oder US-Letter.",
+      },
+      en: {
+        name: "ID Photo Maker",
+        description:
+          "Crop an ID, passport, or visa photo to a preset or custom size. Download a JPG or make a PDF or JPG print sheet for 4 × 6 in, A4, or Letter paper.",
+      },
+      es: {
+        name: "Foto de carnet",
+        description:
+          "Recorta una foto de carnet, pasaporte o visado al tamaño elegido. Descarga un JPG o prepara una hoja en PDF o JPG para papel de 4 × 6 pulgadas, A4 o carta.",
+      },
+      fr: {
+        name: "Créer une photo d’identité",
+        description:
+          "Recadrez une photo d’identité, de passeport ou de visa au format voulu. Téléchargez un JPG ou créez une planche PDF ou JPG pour du papier 4 × 6 pouces, A4 ou Lettre.",
+      },
+      he: {
+        name: "הכנת תמונות פספורט ותעודה",
+        description:
+          "חתכו תמונה לתעודה, לדרכון או לוויזה למידה קבועה מראש או מותאמת אישית. הורידו תמונת JPG או הכינו דף להדפסה ב-PDF או ב-JPG לנייר בגודל 4 × 6 אינץ׳, A4 או Letter.",
+      },
+      hi: {
+        name: "आईडी फ़ोटो मेकर",
+        description:
+          "आईडी, पासपोर्ट या वीज़ा की फ़ोटो चुनी हुई माप में क्रॉप करें। एक फ़ोटो JPG में डाउनलोड करें या 4 × 6 इंच, A4 या Letter पेपर के लिए PDF या JPG प्रिंट शीट बनाएँ।",
+      },
+      id: {
+        name: "Buat Pasfoto",
+        description:
+          "Potong pasfoto untuk kartu identitas, paspor, atau visa dengan ukuran bawaan atau kustom. Unduh JPG atau buat lembar cetak PDF atau JPG untuk kertas 4 × 6 inci, A4, atau Letter.",
+      },
+      it: {
+        name: "Crea una fototessera",
+        description:
+          "Ritaglia una fototessera per carta d’identità, passaporto o visto nel formato desiderato. Scarica un JPG o crea un foglio PDF o JPG per carta da 4 × 6 pollici, A4 o Letter.",
+      },
+      ja: {
+        name: "証明写真作成",
+        description:
+          "証明写真やパスポート・ビザ用の写真を、プリセットまたは任意のサイズに切り抜きます。写真を 1 枚の JPG で保存でき、複数枚を並べた印刷用 PDF・JPG も 4 × 6 インチ、A4、レターサイズで作れます。",
+      },
+      ko: {
+        name: "증명사진 만들기",
+        description:
+          "증명사진, 여권 사진, 비자 사진을 미리 설정된 크기나 원하는 크기로 자르세요. JPG 한 장을 저장하거나 4 × 6인치 인화지, A4, Letter 용지에 여러 장을 인쇄할 수 있도록 PDF 또는 JPG를 만드세요.",
+      },
+      ms: {
+        name: "Buat Gambar untuk Dokumen",
+        description:
+          "Pangkas gambar kad pengenalan, pasport atau visa mengikut saiz pratetap atau tersuai. Muat turun JPG atau sediakan helaian cetak PDF atau JPG untuk kertas 4 × 6 inci, A4 atau Letter.",
+      },
+      nl: {
+        name: "Pasfoto maken",
+        description:
+          "Snijd een pasfoto voor een identiteitsbewijs, paspoort of visum bij tot een standaardmaat of eigen formaat. Download een JPG of maak een afdrukvel in PDF of JPG voor 4 × 6 inch, A4 of Letter.",
+      },
+      no: {
+        name: "Lag ID-foto",
+        description:
+          "Beskjær et foto til ID-kort, pass eller visum til en standardstørrelse eller egne mål. Last ned en JPG-fil eller lag et utskriftsark i PDF eller JPG for 4 × 6 tommer, A4 eller Letter.",
+      },
+      pl: {
+        name: "Zdjęcia do dokumentów",
+        description:
+          "Przytnij zdjęcie do dowodu, paszportu lub wizy do gotowego albo własnego formatu. Pobierz JPG lub przygotuj arkusz PDF albo JPG na papier 4 × 6 cali, A4 lub Letter.",
+      },
+      pt: {
+        name: "Foto para documento",
+        description:
+          "Recorte sua foto para documento, passaporte ou visto no tamanho desejado. Baixe em JPG ou prepare uma folha em PDF ou JPG para papel de 4 × 6 polegadas, A4 ou Carta.",
+      },
+      ru: {
+        name: "Фото на документы",
+        description:
+          "Обрежьте фото для удостоверения, паспорта или визы по готовым или своим размерам. Скачайте JPG или подготовьте лист в PDF или JPG для бумаги 4 × 6 дюймов, A4 или Letter.",
+      },
+      sv: {
+        name: "Skapa ID-foto",
+        description:
+          "Beskär ett foto för ID-handling, pass eller visum till ett förvalt eller eget format. Ladda ned en JPG-fil eller skapa ett utskriftsark i PDF eller JPG för 4 × 6 tum, A4 eller Letter.",
+      },
+      th: {
+        name: "ทำรูปติดบัตร",
+        description:
+          "ครอบตัดรูปติดบัตร รูปหนังสือเดินทาง หรือรูปวีซ่าตามขนาดสำเร็จรูปหรือขนาดที่กำหนดเอง ดาวน์โหลดรูป JPG หรือจัดแผ่นพิมพ์เป็น PDF หรือ JPG สำหรับกระดาษขนาด 4 × 6 นิ้ว, A4 หรือ Letter",
+      },
+      tr: {
+        name: "Vesikalık Fotoğraf Hazırlama",
+        description:
+          "Kimlik, pasaport veya vize fotoğrafını hazır ya da özel bir ölçüye göre kırpın. Tek fotoğrafı JPG olarak indirin veya 4 × 6 inç, A4 ya da Letter kâğıt için PDF veya JPG baskı sayfası hazırlayın.",
+      },
+      vi: {
+        name: "Tạo ảnh thẻ",
+        description:
+          "Cắt ảnh thẻ, ảnh hộ chiếu hoặc ảnh visa theo kích thước có sẵn hoặc tùy chỉnh. Tải ảnh JPG hoặc tạo bố cục in PDF hay JPG cho giấy 4 × 6 inch, A4 hoặc Letter.",
+      },
+      "zh-CN": {
+        name: "证件照制作",
+        description:
+          "按预设或自定义尺寸裁剪证件照、护照照片和签证照片。下载单张 JPG，或将多张照片排成 PDF 或 JPG，方便用 4 × 6 英寸相纸、A4 或 Letter 纸打印。",
+      },
+      "zh-TW": {
+        name: "證件照製作",
+        description:
+          "以預設或自訂尺寸裁切證件照、護照照片或簽證照片。下載單張 JPG，或將多張照片排版成 PDF 或 JPG，以 4 × 6 吋相紙、A4 或 Letter 紙張列印。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-cropper", "image-resizer", "image-to-pdf-converter"],
+  },
+  {
     slug: "iges-viewer",
     category: "3d-cad",
     icon: "box",
@@ -105586,6 +105711,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["calendar-files"],
     relatedTools: ["ics-calendar-viewer", "ics-csv-converter"],
+  },
+  "id-photo-maker": {
+    slug: "id-photo-maker",
+    category: "image",
+    icon: "contact-round",
+    tags: ["id", "photo", "passport", "visa", "crop", "print", "pdf"],
+    locales: {
+      ar: {
+        name: "أداة إعداد صور الهوية",
+        description:
+          "قصّ صورة للهوية أو جواز السفر أو التأشيرة بمقاس جاهز أو مخصص. نزّل صورة JPG أو جهّز ورقة للطباعة بصيغة PDF أو JPG على مقاس 4 × 6 بوصات أو A4 أو Letter.",
+      },
+      de: {
+        name: "Passbild erstellen",
+        description:
+          "Schneide ein Foto für Ausweis, Reisepass oder Visum passend zu. Lade ein JPG herunter oder erstelle einen Druckbogen als PDF oder JPG für 4 × 6 Zoll, A4 oder US-Letter.",
+      },
+      en: {
+        name: "ID Photo Maker",
+        description:
+          "Crop an ID, passport, or visa photo to a preset or custom size. Download a JPG or make a PDF or JPG print sheet for 4 × 6 in, A4, or Letter paper.",
+      },
+      es: {
+        name: "Foto de carnet",
+        description:
+          "Recorta una foto de carnet, pasaporte o visado al tamaño elegido. Descarga un JPG o prepara una hoja en PDF o JPG para papel de 4 × 6 pulgadas, A4 o carta.",
+      },
+      fr: {
+        name: "Créer une photo d’identité",
+        description:
+          "Recadrez une photo d’identité, de passeport ou de visa au format voulu. Téléchargez un JPG ou créez une planche PDF ou JPG pour du papier 4 × 6 pouces, A4 ou Lettre.",
+      },
+      he: {
+        name: "הכנת תמונות פספורט ותעודה",
+        description:
+          "חתכו תמונה לתעודה, לדרכון או לוויזה למידה קבועה מראש או מותאמת אישית. הורידו תמונת JPG או הכינו דף להדפסה ב-PDF או ב-JPG לנייר בגודל 4 × 6 אינץ׳, A4 או Letter.",
+      },
+      hi: {
+        name: "आईडी फ़ोटो मेकर",
+        description:
+          "आईडी, पासपोर्ट या वीज़ा की फ़ोटो चुनी हुई माप में क्रॉप करें। एक फ़ोटो JPG में डाउनलोड करें या 4 × 6 इंच, A4 या Letter पेपर के लिए PDF या JPG प्रिंट शीट बनाएँ।",
+      },
+      id: {
+        name: "Buat Pasfoto",
+        description:
+          "Potong pasfoto untuk kartu identitas, paspor, atau visa dengan ukuran bawaan atau kustom. Unduh JPG atau buat lembar cetak PDF atau JPG untuk kertas 4 × 6 inci, A4, atau Letter.",
+      },
+      it: {
+        name: "Crea una fototessera",
+        description:
+          "Ritaglia una fototessera per carta d’identità, passaporto o visto nel formato desiderato. Scarica un JPG o crea un foglio PDF o JPG per carta da 4 × 6 pollici, A4 o Letter.",
+      },
+      ja: {
+        name: "証明写真作成",
+        description:
+          "証明写真やパスポート・ビザ用の写真を、プリセットまたは任意のサイズに切り抜きます。写真を 1 枚の JPG で保存でき、複数枚を並べた印刷用 PDF・JPG も 4 × 6 インチ、A4、レターサイズで作れます。",
+      },
+      ko: {
+        name: "증명사진 만들기",
+        description:
+          "증명사진, 여권 사진, 비자 사진을 미리 설정된 크기나 원하는 크기로 자르세요. JPG 한 장을 저장하거나 4 × 6인치 인화지, A4, Letter 용지에 여러 장을 인쇄할 수 있도록 PDF 또는 JPG를 만드세요.",
+      },
+      ms: {
+        name: "Buat Gambar untuk Dokumen",
+        description:
+          "Pangkas gambar kad pengenalan, pasport atau visa mengikut saiz pratetap atau tersuai. Muat turun JPG atau sediakan helaian cetak PDF atau JPG untuk kertas 4 × 6 inci, A4 atau Letter.",
+      },
+      nl: {
+        name: "Pasfoto maken",
+        description:
+          "Snijd een pasfoto voor een identiteitsbewijs, paspoort of visum bij tot een standaardmaat of eigen formaat. Download een JPG of maak een afdrukvel in PDF of JPG voor 4 × 6 inch, A4 of Letter.",
+      },
+      no: {
+        name: "Lag ID-foto",
+        description:
+          "Beskjær et foto til ID-kort, pass eller visum til en standardstørrelse eller egne mål. Last ned en JPG-fil eller lag et utskriftsark i PDF eller JPG for 4 × 6 tommer, A4 eller Letter.",
+      },
+      pl: {
+        name: "Zdjęcia do dokumentów",
+        description:
+          "Przytnij zdjęcie do dowodu, paszportu lub wizy do gotowego albo własnego formatu. Pobierz JPG lub przygotuj arkusz PDF albo JPG na papier 4 × 6 cali, A4 lub Letter.",
+      },
+      pt: {
+        name: "Foto para documento",
+        description:
+          "Recorte sua foto para documento, passaporte ou visto no tamanho desejado. Baixe em JPG ou prepare uma folha em PDF ou JPG para papel de 4 × 6 polegadas, A4 ou Carta.",
+      },
+      ru: {
+        name: "Фото на документы",
+        description:
+          "Обрежьте фото для удостоверения, паспорта или визы по готовым или своим размерам. Скачайте JPG или подготовьте лист в PDF или JPG для бумаги 4 × 6 дюймов, A4 или Letter.",
+      },
+      sv: {
+        name: "Skapa ID-foto",
+        description:
+          "Beskär ett foto för ID-handling, pass eller visum till ett förvalt eller eget format. Ladda ned en JPG-fil eller skapa ett utskriftsark i PDF eller JPG för 4 × 6 tum, A4 eller Letter.",
+      },
+      th: {
+        name: "ทำรูปติดบัตร",
+        description:
+          "ครอบตัดรูปติดบัตร รูปหนังสือเดินทาง หรือรูปวีซ่าตามขนาดสำเร็จรูปหรือขนาดที่กำหนดเอง ดาวน์โหลดรูป JPG หรือจัดแผ่นพิมพ์เป็น PDF หรือ JPG สำหรับกระดาษขนาด 4 × 6 นิ้ว, A4 หรือ Letter",
+      },
+      tr: {
+        name: "Vesikalık Fotoğraf Hazırlama",
+        description:
+          "Kimlik, pasaport veya vize fotoğrafını hazır ya da özel bir ölçüye göre kırpın. Tek fotoğrafı JPG olarak indirin veya 4 × 6 inç, A4 ya da Letter kâğıt için PDF veya JPG baskı sayfası hazırlayın.",
+      },
+      vi: {
+        name: "Tạo ảnh thẻ",
+        description:
+          "Cắt ảnh thẻ, ảnh hộ chiếu hoặc ảnh visa theo kích thước có sẵn hoặc tùy chỉnh. Tải ảnh JPG hoặc tạo bố cục in PDF hay JPG cho giấy 4 × 6 inch, A4 hoặc Letter.",
+      },
+      "zh-CN": {
+        name: "证件照制作",
+        description:
+          "按预设或自定义尺寸裁剪证件照、护照照片和签证照片。下载单张 JPG，或将多张照片排成 PDF 或 JPG，方便用 4 × 6 英寸相纸、A4 或 Letter 纸打印。",
+      },
+      "zh-TW": {
+        name: "證件照製作",
+        description:
+          "以預設或自訂尺寸裁切證件照、護照照片或簽證照片。下載單張 JPG，或將多張照片排版成 PDF 或 JPG，以 4 × 6 吋相紙、A4 或 Letter 紙張列印。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-cropper", "image-resizer", "image-to-pdf-converter"],
   },
   "iges-viewer": {
     slug: "iges-viewer",

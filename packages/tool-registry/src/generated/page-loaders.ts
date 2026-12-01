@@ -290,6 +290,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ics-calendar-viewer": () => import("@tool/ics-calendar-viewer/page"),
   "ics-csv-converter": () => import("@tool/ics-csv-converter/page"),
   "ics-merger": () => import("@tool/ics-merger/page"),
+  "id-photo-maker": () => import("@tool/id-photo-maker/page"),
   "iges-viewer": () => import("@tool/iges-viewer/page"),
   "image-background-remover": () =>
     import("@tool/image-background-remover/page"),

@@ -1163,6 +1163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ics-merger",
   },
   {
+    category: "image",
+    name: "Lag ID-foto",
+    slug: "id-photo-maker",
+  },
+  {
     category: "3d-cad",
     name: "IGES-viser",
     slug: "iges-viewer",
