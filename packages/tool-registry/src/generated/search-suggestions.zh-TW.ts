@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "2D CAD 測量",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "CAJ 轉 PDF 轉換器",
     slug: "caj-to-pdf-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "CSV 轉 Parquet",
     slug: "csv-to-parquet-converter",
+  },
+  {
+    category: "spreadsheet",
+    name: "CSV 轉 SQL INSERT",
+    slug: "csv-to-sql-insert-converter",
   },
   {
     category: "spreadsheet",
@@ -1319,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "影像向量化",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "圖片檢視器",
     slug: "image-viewer",
   },
@@ -1678,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "MBTiles 檢視器",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "MD4 雜湊文字或檔案",
     slug: "md4-hash-text-or-file",
@@ -1816,6 +1836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "莫耳質量計算機",
     slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
+    name: "分子結構檢視器",
+    slug: "molecular-structure-viewer",
   },
   {
     category: "misc",

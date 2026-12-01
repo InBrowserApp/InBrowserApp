@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "القياس في رسومات CAD ثنائية الأبعاد",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "محوّل CAJ إلى PDF",
     slug: "caj-to-pdf-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "محوّل CSV إلى Parquet",
     slug: "csv-to-parquet-converter",
+  },
+  {
+    category: "spreadsheet",
+    name: "تحويل CSV إلى أوامر ⁦SQL INSERT⁩",
+    slug: "csv-to-sql-insert-converter",
   },
   {
     category: "spreadsheet",
@@ -1319,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "تحويل الصور إلى رسوم متجهية",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "عارض الصور",
     slug: "image-viewer",
   },
@@ -1678,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "عارض MBTiles",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "تجزئة MD4 للنص أو الملف",
     slug: "md4-hash-text-or-file",
@@ -1816,6 +1836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "حاسبة الكتلة المولية",
     slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
+    name: "عارض البنية الجزيئية",
+    slug: "molecular-structure-viewer",
   },
   {
     category: "misc",

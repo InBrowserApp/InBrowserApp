@@ -1,0 +1,4 @@
+{
+  "name": "Mätning i 2D-CAD",
+  "description": "Mät avstånd, area och omkrets i en DWG- eller DXF-ritning. Välj punkter i 2D-vyn, fäst dem vid närliggande hörnpunkter och läs av resultatet i ritningsenheter eller en standardenhet."
+}

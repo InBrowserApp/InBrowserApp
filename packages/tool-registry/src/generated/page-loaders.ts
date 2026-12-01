@@ -98,6 +98,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bpmn-viewer": () => import("@tool/bpmn-viewer/page"),
   "business-days-calculator": () =>
     import("@tool/business-days-calculator/page"),
+  "cad-measurement": () => import("@tool/cad-measurement/page"),
   "caj-to-pdf-converter": () => import("@tool/caj-to-pdf-converter/page"),
   "caj-viewer": () => import("@tool/caj-viewer/page"),
   camera: () => import("@tool/camera/page"),
@@ -165,6 +166,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-to-json-converter": () => import("@tool/csv-to-json-converter/page"),
   "csv-to-parquet-converter": () =>
     import("@tool/csv-to-parquet-converter/page"),
+  "csv-to-sql-insert-converter": () =>
+    import("@tool/csv-to-sql-insert-converter/page"),
   "csv-to-xlsx-converter": () => import("@tool/csv-to-xlsx-converter/page"),
   "cuid2-generator": () => import("@tool/cuid2-generator/page"),
   "curl-converter": () => import("@tool/curl-converter/page"),
@@ -326,6 +329,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "image-to-png-converter": () => import("@tool/image-to-png-converter/page"),
   "image-to-text-converter": () => import("@tool/image-to-text-converter/page"),
   "image-to-webp-converter": () => import("@tool/image-to-webp-converter/page"),
+  "image-vectorizer": () => import("@tool/image-vectorizer/page"),
   "image-viewer": () => import("@tool/image-viewer/page"),
   "image-watermark": () => import("@tool/image-watermark/page"),
   "images-to-cbz-converter": () => import("@tool/images-to-cbz-converter/page"),
@@ -419,6 +423,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "markdown-toc-generator": () => import("@tool/markdown-toc-generator/page"),
   "mbox-to-eml-converter": () => import("@tool/mbox-to-eml-converter/page"),
   "mbox-viewer": () => import("@tool/mbox-viewer/page"),
+  "mbtiles-viewer": () => import("@tool/mbtiles-viewer/page"),
   "md4-hash-text-or-file": () => import("@tool/md4-hash-text-or-file/page"),
   "md5-hash-text-or-file": () => import("@tool/md5-hash-text-or-file/page"),
   "media-info-viewer": () => import("@tool/media-info-viewer/page"),
@@ -451,6 +456,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mobi-to-epub-converter": () => import("@tool/mobi-to-epub-converter/page"),
   "mobi-to-pdf-converter": () => import("@tool/mobi-to-pdf-converter/page"),
   "molar-mass-calculator": () => import("@tool/molar-mass-calculator/page"),
+  "molecular-structure-viewer": () =>
+    import("@tool/molecular-structure-viewer/page"),
   "monitor-gradient-test": () => import("@tool/monitor-gradient-test/page"),
   "morse-code-converter": () => import("@tool/morse-code-converter/page"),
   "mouse-tester": () => import("@tool/mouse-tester/page"),

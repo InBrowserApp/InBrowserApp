@@ -6718,6 +6718,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cad-measurement",
+    language: "ar",
+  },
+  {
+    slug: "cad-measurement",
+    language: "de",
+  },
+  {
+    slug: "cad-measurement",
+    language: "en",
+  },
+  {
+    slug: "cad-measurement",
+    language: "es",
+  },
+  {
+    slug: "cad-measurement",
+    language: "fr",
+  },
+  {
+    slug: "cad-measurement",
+    language: "he",
+  },
+  {
+    slug: "cad-measurement",
+    language: "hi",
+  },
+  {
+    slug: "cad-measurement",
+    language: "id",
+  },
+  {
+    slug: "cad-measurement",
+    language: "it",
+  },
+  {
+    slug: "cad-measurement",
+    language: "ja",
+  },
+  {
+    slug: "cad-measurement",
+    language: "ko",
+  },
+  {
+    slug: "cad-measurement",
+    language: "ms",
+  },
+  {
+    slug: "cad-measurement",
+    language: "nl",
+  },
+  {
+    slug: "cad-measurement",
+    language: "no",
+  },
+  {
+    slug: "cad-measurement",
+    language: "pl",
+  },
+  {
+    slug: "cad-measurement",
+    language: "pt",
+  },
+  {
+    slug: "cad-measurement",
+    language: "ru",
+  },
+  {
+    slug: "cad-measurement",
+    language: "sv",
+  },
+  {
+    slug: "cad-measurement",
+    language: "th",
+  },
+  {
+    slug: "cad-measurement",
+    language: "tr",
+  },
+  {
+    slug: "cad-measurement",
+    language: "vi",
+  },
+  {
+    slug: "cad-measurement",
+    language: "zh-CN",
+  },
+  {
+    slug: "cad-measurement",
+    language: "zh-TW",
+  },
+  {
     slug: "caj-to-pdf-converter",
     language: "ar",
   },
@@ -11591,6 +11683,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "csv-to-parquet-converter",
+    language: "zh-TW",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
     language: "zh-TW",
   },
   {
@@ -24198,6 +24382,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-vectorizer",
+    language: "ar",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "de",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "en",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "es",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "fr",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "he",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "hi",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "id",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "it",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "ja",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "ko",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "ms",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "nl",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "no",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "pl",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "pt",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "ru",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "sv",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "th",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "tr",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "vi",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-vectorizer",
+    language: "zh-TW",
+  },
+  {
     slug: "image-viewer",
     language: "ar",
   },
@@ -30822,6 +31098,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mbtiles-viewer",
+    language: "ar",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "de",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "en",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "es",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "fr",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "he",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "hi",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "id",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "it",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "ja",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "ko",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "ms",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "nl",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "no",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "pl",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "pt",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "ru",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "sv",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "th",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "tr",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "vi",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "md4-hash-text-or-file",
     language: "ar",
   },
@@ -33395,6 +33763,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "molar-mass-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "ar",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "de",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "en",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "es",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "fr",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "he",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "hi",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "id",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "it",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "ja",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "ko",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "ms",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "nl",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "no",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "pl",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "pt",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "ru",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "sv",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "th",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "tr",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "vi",
+  },
+  {
+    slug: "molecular-structure-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "molecular-structure-viewer",
     language: "zh-TW",
   },
   {

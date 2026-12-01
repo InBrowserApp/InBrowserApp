@@ -1,0 +1,4 @@
+{
+  "name": "Visor de MBTiles",
+  "description": "Abre archivos MBTiles en el navegador. Explora mapas ráster y teselas vectoriales, activa y desactiva capas y consulta la cobertura, los niveles de zoom y los atributos de las entidades."
+}

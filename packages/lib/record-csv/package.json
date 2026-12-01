@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
+    "./record-endings": "./src/record-endings.ts",
     "./table": "./src/table.ts"
   },
   "dependencies": {

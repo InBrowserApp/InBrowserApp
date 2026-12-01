@@ -1,0 +1,4 @@
+{
+  "name": "Medición CAD 2D",
+  "description": "Mide distancias, áreas y perímetros en un dibujo DWG o DXF. Selecciona puntos en la vista previa 2D, ajústalos a vértices cercanos y consulta el resultado en unidades del dibujo o en una unidad estándar."
+}

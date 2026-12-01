@@ -1,0 +1,4 @@
+{
+  "name": "Visualiseur de structures moléculaires",
+  "description": "Dessinez une structure moléculaire en 2D à partir de SMILES. Zoomez sur les liaisons, les atomes et les charges, puis téléchargez le dessin en PNG ou SVG."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka struktur molekularnych",
+  "description": "Narysuj dwuwymiarową strukturę cząsteczki na podstawie SMILES, przybliż atomy, wiązania i ładunki oraz pobierz obraz PNG lub SVG."
+}

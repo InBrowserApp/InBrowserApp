@@ -1,0 +1,4 @@
+{
+  "name": "MBTiles Viewer",
+  "description": "Open MBTiles files in your browser. Preview raster maps and vector tiles, toggle layers, and inspect tile coverage, zoom levels, and feature attributes."
+}

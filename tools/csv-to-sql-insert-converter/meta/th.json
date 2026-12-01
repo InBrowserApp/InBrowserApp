@@ -1,0 +1,4 @@
+{
+  "name": "แปลง CSV เป็นคำสั่ง SQL INSERT",
+  "description": "แปลง CSV หรือ TSV เป็นคำสั่ง SQL INSERT สำหรับตาราง PostgreSQL หรือ SQLite ที่มีอยู่ ดูตัวอย่าง คัดลอก หรือดาวน์โหลดไฟล์ .sql ในเบราว์เซอร์"
+}

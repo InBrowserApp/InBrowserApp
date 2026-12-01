@@ -46,6 +46,8 @@ catalog:
   "@loaders.gl/pointclouds": 5.0.3
   topojson-client: ^3.1.0
   leaflet: ^1.9.4
+  maplibre-gl: 6.20.0
+  "@mapbox/vector-tile": 3.0.0
   "@types/topojson-client": ^3.1.5
   "@types/leaflet": ^1.9.22
   "@types/geojson": ^7946.0.16
@@ -398,6 +400,7 @@ catalog:
   tailwind-merge: ^3.7.0
   tailwindcss: ^4.3.5
   temml: ^0.14.0
+  openchemlib: 9.26.0
   mathjax-full: 3.2.2
   transliteration: ^2.7.0
   tsx: ^4.23.15
@@ -409,6 +412,7 @@ catalog:
   upng-js: ^2.1.0
   verovio: 6.4.1
   vitest: ^5.1.0
+  vtracer-wasm: 0.1.0
   wanakana: ^5.3.1
   webrtc-ips: ^0.2.0
   wrangler: 4.164.0

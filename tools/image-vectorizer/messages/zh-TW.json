@@ -1,0 +1,19 @@
+{
+  "chooseFile": "選擇圖片",
+  "changeFile": "更換圖片",
+  "dropHint": "或將圖片拖曳到這裡",
+  "loadError": "無法開啟這張圖片。請改用 PNG、JPG 或 WebP 檔案。",
+  "original": "原始圖片",
+  "result": "向量預覽",
+  "traceMode": "描圖模式",
+  "color": "彩色",
+  "monochrome": "黑白",
+  "detail": "細節",
+  "threshold": "臨界值",
+  "trace": "描圖",
+  "tracing": "正在描圖…",
+  "cancel": "取消",
+  "download": "下載 SVG",
+  "traceError": "無法描圖。請試試較簡單的圖片，或降低細節。",
+  "emptyTrace": "找不到可描繪的形狀。"
+}

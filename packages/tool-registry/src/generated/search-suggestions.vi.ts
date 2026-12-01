@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Đo lường CAD 2D",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "Trình chuyển đổi CAJ sang PDF",
     slug: "caj-to-pdf-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Trình chuyển đổi CSV sang Parquet",
     slug: "csv-to-parquet-converter",
+  },
+  {
+    category: "spreadsheet",
+    name: "Chuyển CSV sang SQL INSERT",
+    slug: "csv-to-sql-insert-converter",
   },
   {
     category: "spreadsheet",
@@ -1319,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Chuyển ảnh thành SVG vector",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "Trình xem ảnh",
     slug: "image-viewer",
   },
@@ -1678,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "Trình xem MBTiles",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "Hash MD4 văn bản hoặc tệp",
     slug: "md4-hash-text-or-file",
@@ -1816,6 +1836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Máy tính khối lượng mol",
     slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
+    name: "Trình xem cấu trúc phân tử",
+    slug: "molecular-structure-viewer",
   },
   {
     category: "misc",

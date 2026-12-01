@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore di strutture molecolari",
+  "description": "Disegna una struttura molecolare 2D da SMILES, ingrandisci atomi, legami e cariche e scarica l’immagine in PNG o SVG."
+}

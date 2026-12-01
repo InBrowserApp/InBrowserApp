@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "2D-CAD-Messung",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "CAJ-zu-PDF-Konverter",
     slug: "caj-to-pdf-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "CSV-zu-Parquet-Konverter",
     slug: "csv-to-parquet-converter",
+  },
+  {
+    category: "spreadsheet",
+    name: "CSV in SQL-INSERT-Anweisungen umwandeln",
+    slug: "csv-to-sql-insert-converter",
   },
   {
     category: "spreadsheet",
@@ -1319,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Bild vektorisieren",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "Bildbetrachter",
     slug: "image-viewer",
   },
@@ -1678,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "MBTiles-Betrachter",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "MD4-Hash für Text oder Datei",
     slug: "md4-hash-text-or-file",
@@ -1816,6 +1836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Molmassenrechner",
     slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
+    name: "Molekülstruktur-Viewer",
+    slug: "molecular-structure-viewer",
   },
   {
     category: "misc",

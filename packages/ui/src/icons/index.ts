@@ -7,6 +7,7 @@ export {
   RotateCw,
   ArrowDown,
   AtSign,
+  Atom,
   ArrowUp,
   ArrowLeftRight,
   ArrowRight,

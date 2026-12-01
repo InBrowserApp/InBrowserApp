@@ -9438,6 +9438,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cad-measurement",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "ruler",
+    tags: [
+      "cad",
+      "measure",
+      "distance",
+      "area",
+      "perimeter",
+      "dwg",
+      "dxf",
+      "2d",
+    ],
+    locales: {
+      ar: {
+        name: "القياس في رسومات CAD ثنائية الأبعاد",
+        description:
+          "قِس المسافة والمساحة والمحيط في رسومات DWG أو DXF. اختر نقاطًا في المعاينة ثنائية الأبعاد، والتقط الرؤوس القريبة، واقرأ النتائج بوحدات الرسم أو بوحدة قياس قياسية.",
+      },
+      de: {
+        name: "2D-CAD-Messung",
+        description:
+          "Miss Abstände, Flächen und Umfänge in DWG- oder DXF-Zeichnungen. Wähle Punkte in der 2D-Vorschau, fange nahe Eckpunkte und lies das Ergebnis in Zeichnungseinheiten oder einer Standardeinheit ab.",
+      },
+      en: {
+        name: "2D CAD Measurement",
+        description:
+          "Measure distance, area, and perimeter in a DWG or DXF drawing. Pick points on the 2D preview, snap to nearby vertices, and read the result in drawing units or a standard unit.",
+      },
+      es: {
+        name: "Medición CAD 2D",
+        description:
+          "Mide distancias, áreas y perímetros en un dibujo DWG o DXF. Selecciona puntos en la vista previa 2D, ajústalos a vértices cercanos y consulta el resultado en unidades del dibujo o en una unidad estándar.",
+      },
+      fr: {
+        name: "Mesure CAO 2D",
+        description:
+          "Mesurez des distances, des surfaces et des périmètres dans un dessin DWG ou DXF. Placez des points dans l’aperçu 2D, accrochez-les aux sommets proches et lisez le résultat en unités du dessin ou dans une unité standard.",
+      },
+      he: {
+        name: "מדידה בשרטוטי CAD דו־ממדיים",
+        description:
+          "מדדו מרחק, שטח והיקף בשרטוט DWG או DXF. בחרו נקודות בתצוגה הדו־ממדית, היצמדו לקודקודים סמוכים וקראו את התוצאה ביחידות השרטוט או ביחידת מידה מקובלת.",
+      },
+      hi: {
+        name: "2D CAD माप",
+        description:
+          "DWG या DXF ड्रॉइंग में दूरी, क्षेत्रफल और परिमाप मापें। 2D प्रीव्यू पर पॉइंट चुनें, पास के वर्टेक्स पर स्नैप करें और नतीजे ड्रॉइंग की इकाइयों या मानक इकाइयों में देखें।",
+      },
+      id: {
+        name: "Pengukuran CAD 2D",
+        description:
+          "Ukur jarak, luas, dan keliling pada gambar DWG atau DXF. Pilih titik di pratinjau 2D, tangkap titik sudut terdekat, dan baca hasil dalam satuan gambar atau satuan standar.",
+      },
+      it: {
+        name: "Misurazione CAD 2D",
+        description:
+          "Misura distanze, aree e perimetri in un disegno DWG o DXF. Seleziona punti nell’anteprima 2D, agganciali ai vertici vicini e leggi il risultato nelle unità del disegno o in un’unità standard.",
+      },
+      ja: {
+        name: "2D CAD 計測",
+        description:
+          "DWG または DXF 図面の距離、面積、周長を計測。2D プレビューで点を選び、近くの頂点にスナップして、作図単位または標準単位で結果を確認できます。",
+      },
+      ko: {
+        name: "2D CAD 측정",
+        description:
+          "DWG 또는 DXF 도면에서 거리, 면적, 둘레를 측정하세요. 2D 미리보기에서 점을 선택하고 가까운 정점에 스냅하여 도면 단위 또는 표준 단위로 결과를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengukuran CAD 2D",
+        description:
+          "Ukur jarak, luas dan perimeter dalam lukisan DWG atau DXF. Pilih titik pada pratonton 2D, lekapkan pilihan pada bucu berdekatan, dan lihat hasil dalam unit lukisan atau unit piawai.",
+      },
+      nl: {
+        name: "Meten in 2D-CAD",
+        description:
+          "Meet afstand, oppervlakte en omtrek in een DWG- of DXF-tekening. Kies punten in het 2D-voorbeeld, klik vast aan hoekpunten en lees het resultaat af in tekeneenheden of een standaardeenheid.",
+      },
+      no: {
+        name: "Måling i 2D-CAD",
+        description:
+          "Mål avstand, areal og omkrets i en DWG- eller DXF-tegning. Velg punkter i 2D-visningen, fest dem til hjørnepunkter i nærheten og les av resultatet i tegningsenheter eller en standardenhet.",
+      },
+      pl: {
+        name: "Pomiary CAD 2D",
+        description:
+          "Mierz odległość, pole i obwód na rysunkach DWG lub DXF. Wskazuj punkty z przyciąganiem do wierzchołków i odczytuj wynik w jednostkach rysunku lub jednostkach standardowych.",
+      },
+      pt: {
+        name: "Medição CAD 2D",
+        description:
+          "Meça distâncias, áreas e perímetros em um desenho DWG ou DXF. Marque pontos na prévia 2D, ajuste-os aos vértices próximos e consulte o resultado em unidades do desenho ou em uma unidade padrão.",
+      },
+      ru: {
+        name: "Измерения на 2D-чертежах САПР",
+        description:
+          "Измеряйте расстояние, площадь и периметр на чертежах DWG и DXF. Ставьте точки с привязкой к ближайшим вершинам и получайте результат в единицах чертежа или стандартных единицах.",
+      },
+      sv: {
+        name: "Mätning i 2D-CAD",
+        description:
+          "Mät avstånd, area och omkrets i en DWG- eller DXF-ritning. Välj punkter i 2D-vyn, fäst dem vid närliggande hörnpunkter och läs av resultatet i ritningsenheter eller en standardenhet.",
+      },
+      th: {
+        name: "วัดแบบเขียน CAD 2 มิติ",
+        description:
+          "วัดระยะ พื้นที่ และความยาวรอบรูปในแบบเขียน DWG หรือ DXF เลือกจุดในภาพตัวอย่าง 2 มิติ จับจุดยอดใกล้เคียง และอ่านผลเป็นหน่วยแบบเขียนหรือหน่วยมาตรฐาน",
+      },
+      tr: {
+        name: "2B CAD Ölçümü",
+        description:
+          "DWG veya DXF çiziminde mesafe, alan ve çevre ölçün. 2B önizlemede noktaları seçin, yakındaki köşe noktalarını yakalayın ve sonucu çizim biriminde veya standart bir ölçü biriminde görün.",
+      },
+      vi: {
+        name: "Đo lường CAD 2D",
+        description:
+          "Đo khoảng cách, diện tích và chu vi trên bản vẽ DWG hoặc DXF. Chọn điểm trên bản xem trước 2D, bắt điểm tại đỉnh gần đó và đọc kết quả theo đơn vị bản vẽ hoặc đơn vị chuẩn.",
+      },
+      "zh-CN": {
+        name: "二维 CAD 测量",
+        description:
+          "测量 DWG 或 DXF 图纸中的距离、面积和周长。在二维预览中选点、捕捉附近顶点，并以图形单位或标准单位查看结果。",
+      },
+      "zh-TW": {
+        name: "2D CAD 測量",
+        description:
+          "測量 DWG 或 DXF 圖面中的距離、面積和周長。在 2D 預覽中選點、鎖點至附近頂點，並以圖面單位或標準單位查看結果。",
+      },
+    },
+  },
+  {
     slug: "caj-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -16222,6 +16355,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "CSV 轉 Parquet",
         description:
           "在瀏覽器中將 CSV 轉為 Apache Parquet。檢查並調整欄位型別、保留識別碼的前導零，再下載壓縮後的 Parquet 檔案。",
+      },
+    },
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["developer"],
+    icon: "database",
+    tags: [
+      "csv",
+      "tsv",
+      "sql",
+      "insert",
+      "postgresql",
+      "sqlite",
+      "spreadsheet",
+      "database",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل CSV إلى أوامر ⁦SQL INSERT⁩",
+        description:
+          "حوّل بيانات CSV أو TSV إلى أوامر ⁦SQL INSERT⁩ لجدول موجود في PostgreSQL أو SQLite. عاين الناتج في متصفحك أو انسخه أو نزّله كملف ⁦.sql⁩.",
+      },
+      de: {
+        name: "CSV in SQL-INSERT-Anweisungen umwandeln",
+        description:
+          "Wandle CSV oder TSV in SQL-INSERT-Anweisungen für eine bestehende PostgreSQL- oder SQLite-Tabelle um. Prüfe und kopiere das Ergebnis im Browser oder lade es als .sql-Datei herunter.",
+      },
+      en: {
+        name: "CSV to SQL INSERT Converter",
+        description:
+          "Convert CSV or TSV to SQL INSERT statements for an existing PostgreSQL or SQLite table. Preview, copy, or download the .sql file in your browser.",
+      },
+      es: {
+        name: "Convertir CSV a SQL INSERT",
+        description:
+          "Convierte CSV o TSV en sentencias SQL INSERT para una tabla existente de PostgreSQL o SQLite. Previsualiza, copia o descarga el resultado como .sql en tu navegador.",
+      },
+      fr: {
+        name: "Convertir du CSV en SQL INSERT",
+        description:
+          "Convertissez du CSV ou du TSV en instructions SQL INSERT pour une table PostgreSQL ou SQLite existante. Affichez, copiez ou téléchargez le résultat au format .sql dans votre navigateur.",
+      },
+      he: {
+        name: "המרת CSV לפקודות ⁦SQL INSERT⁩",
+        description:
+          "המירו CSV או TSV לפקודות ⁦SQL INSERT⁩ עבור טבלה קיימת ב־PostgreSQL או ב־SQLite. בדפדפן אפשר להציג את התוצאה, להעתיק אותה או להוריד אותה כקובץ ⁦.sql⁩.",
+      },
+      hi: {
+        name: "CSV से SQL INSERT बनाएँ",
+        description:
+          "CSV या TSV से PostgreSQL या SQLite की मौजूदा टेबल के लिए SQL INSERT स्टेटमेंट बनाएँ। ब्राउज़र में नतीजा देखें, कॉपी करें या .sql फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konversi CSV ke SQL INSERT",
+        description:
+          "Konversi CSV atau TSV menjadi pernyataan SQL INSERT untuk tabel PostgreSQL atau SQLite yang sudah ada. Pratinjau, salin, atau unduh file .sql di browser.",
+      },
+      it: {
+        name: "Converti CSV in SQL INSERT",
+        description:
+          "Converti CSV o TSV in istruzioni SQL INSERT per una tabella PostgreSQL o SQLite esistente. Visualizza l’anteprima, copia il risultato o scarica il file .sql dal browser.",
+      },
+      ja: {
+        name: "CSVからSQL INSERTに変換",
+        description:
+          "CSVまたはTSVを、既存のPostgreSQLまたはSQLiteテーブル向けのSQL INSERT文に変換します。ブラウザでプレビュー、コピー、.sqlファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "CSV를 SQL INSERT로 변환",
+        description:
+          "CSV 또는 TSV를 기존 PostgreSQL이나 SQLite 테이블에 넣을 SQL INSERT 문으로 변환합니다. 브라우저에서 미리 보고 복사하거나 .sql 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Tukar CSV kepada SQL INSERT",
+        description:
+          "Tukar CSV atau TSV kepada pernyataan SQL INSERT untuk jadual PostgreSQL atau SQLite yang sedia ada. Pratonton, salin atau muat turun fail .sql dalam pelayar.",
+      },
+      nl: {
+        name: "CSV naar SQL INSERT omzetten",
+        description:
+          "Zet CSV of TSV om in SQL INSERT-instructies voor een bestaande PostgreSQL- of SQLite-tabel. Bekijk, kopieer of download het resultaat als .sql-bestand in je browser.",
+      },
+      no: {
+        name: "Konverter CSV til SQL INSERT",
+        description:
+          "Konverter CSV eller TSV til SQL INSERT-setninger for en eksisterende tabell i PostgreSQL eller SQLite. Forhåndsvis eller kopier resultatet, eller last ned en .sql-fil i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter CSV na polecenia SQL INSERT",
+        description:
+          "Konwertuj CSV lub TSV na polecenia SQL INSERT dla istniejącej tabeli PostgreSQL albo SQLite. Wyświetl podgląd, skopiuj wynik lub pobierz plik .sql w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de CSV para SQL INSERT",
+        description:
+          "Converta CSV ou TSV em comandos SQL INSERT para uma tabela existente no PostgreSQL ou SQLite. Visualize, copie ou baixe um arquivo .sql no navegador.",
+      },
+      ru: {
+        name: "Конвертер CSV в команды SQL INSERT",
+        description:
+          "Преобразуйте CSV или TSV в команды SQL INSERT для существующей таблицы PostgreSQL или SQLite. Просмотрите и скопируйте результат или скачайте файл .sql прямо в браузере.",
+      },
+      sv: {
+        name: "Omvandla CSV till SQL INSERT",
+        description:
+          "Omvandla CSV eller TSV till SQL INSERT-satser för en befintlig tabell i PostgreSQL eller SQLite. Förhandsgranska, kopiera eller ladda ner en .sql-fil i webbläsaren.",
+      },
+      th: {
+        name: "แปลง CSV เป็นคำสั่ง SQL INSERT",
+        description:
+          "แปลง CSV หรือ TSV เป็นคำสั่ง SQL INSERT สำหรับตาราง PostgreSQL หรือ SQLite ที่มีอยู่ ดูตัวอย่าง คัดลอก หรือดาวน์โหลดไฟล์ .sql ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "CSV’den SQL INSERT’e Dönüştürücü",
+        description:
+          "CSV veya TSV verilerini mevcut bir PostgreSQL ya da SQLite tablosu için SQL INSERT komutlarına dönüştürün. Sonucu tarayıcınızda önizleyin, kopyalayın veya .sql dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV sang SQL INSERT",
+        description:
+          "Chuyển CSV hoặc TSV thành câu lệnh SQL INSERT cho bảng PostgreSQL hoặc SQLite hiện có. Xem trước, sao chép hoặc tải tệp .sql ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CSV 转 SQL INSERT",
+        description:
+          "将 CSV 或 TSV 转换为现有 PostgreSQL 或 SQLite 表的 SQL INSERT 语句。在浏览器中预览、复制或下载 .sql 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 SQL INSERT",
+        description:
+          "將 CSV 或 TSV 轉換成寫入現有 PostgreSQL 或 SQLite 資料表的 SQL INSERT 語句。在瀏覽器中預覽、複製或下載 .sql 檔案。",
       },
     },
   },
@@ -33750,6 +34017,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "image-vectorizer",
+    category: "image",
+    icon: "file-pen-line",
+    tags: ["image", "vector", "trace", "svg", "png", "jpg", "webp", "logo"],
+    locales: {
+      ar: {
+        name: "تحويل الصور إلى رسوم متجهية",
+        description:
+          "حوّل صور PNG أو JPG أو WebP إلى مسارات SVG قابلة للتحرير. تتبّع الشعارات والأيقونات والرسوم الخطّية بالألوان أو بالأبيض والأسود، ثم قارن النتيجة ونزّلها من متصفحك.",
+      },
+      de: {
+        name: "Bild vektorisieren",
+        description:
+          "Wandle PNG, JPG oder WebP in bearbeitbare SVG-Pfade um. Zeichne Logos, Symbole und Strichzeichnungen farbig oder schwarzweiß nach, vergleiche das Ergebnis und lade es im Browser herunter.",
+      },
+      en: {
+        name: "Image Vectorizer",
+        description:
+          "Vectorize PNG, JPG, or WebP into editable SVG paths. Trace logos, icons, and line art in color or black and white, then compare and download locally.",
+      },
+      es: {
+        name: "Vectorizar imagen",
+        description:
+          "Convierte PNG, JPG o WebP en trazados SVG editables. Vectoriza logotipos, iconos y dibujos de líneas en color o en blanco y negro, compara el resultado y descárgalo en tu navegador.",
+      },
+      fr: {
+        name: "Vectoriser une image",
+        description:
+          "Convertissez un PNG, JPG ou WebP en tracés SVG modifiables. Vectorisez logos, icônes et dessins au trait en couleur ou en noir et blanc, puis comparez et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "וקטוריזציה של תמונות",
+        description:
+          "המירו תמונות PNG,‏ JPG או WebP לנתיבי SVG שאפשר לערוך. המירו לוגואים, סמלים ואיורי קו בצבע או בשחור ולבן, השוו והורידו את התוצאה ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "इमेज वेक्टराइज़र",
+        description:
+          "PNG, JPG या WebP इमेज को एडिट करने योग्य SVG पाथ में बदलें। लोगो, आइकन और लाइन आर्ट को रंगीन या ब्लैक ऐंड व्हाइट में ट्रेस करें, फिर ब्राउज़र में ही नतीजा देखें और डाउनलोड करें।",
+      },
+      id: {
+        name: "Vektorisasi Gambar",
+        description:
+          "Ubah PNG, JPG, atau WebP menjadi jalur SVG yang dapat diedit. Jiplak logo, ikon, dan gambar garis dalam mode warna atau hitam putih, lalu bandingkan dan unduh di peramban.",
+      },
+      it: {
+        name: "Vettorizza immagini",
+        description:
+          "Converti file PNG, JPG o WebP in tracciati SVG modificabili. Vettorizza loghi, icone e disegni al tratto a colori o in bianco e nero, quindi confronta e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "画像のベクター化",
+        description:
+          "PNG、JPG、WebP を編集可能な SVG パスに変換します。ロゴ、アイコン、線画をカラーまたは白黒でトレースし、ブラウザー内で結果を比較して保存できます。",
+      },
+      ko: {
+        name: "이미지 벡터화",
+        description:
+          "PNG, JPG, WebP를 편집 가능한 SVG 패스로 변환하세요. 로고, 아이콘, 선화를 컬러 또는 흑백으로 추적하고 브라우저에서 결과를 비교한 뒤 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar Imej kepada Vektor SVG",
+        description:
+          "Tukar PNG, JPG atau WebP kepada laluan SVG yang boleh disunting. Surih logo, ikon dan lukisan garis dalam warna atau hitam putih, kemudian bandingkan dan muat turun dalam pelayar.",
+      },
+      nl: {
+        name: "Afbeelding vectoriseren",
+        description:
+          "Zet PNG, JPG of WebP om in bewerkbare SVG-paden. Trek logo’s, pictogrammen en lijntekeningen over in kleur of zwart-wit. Vergelijk het resultaat en download het vanuit je browser.",
+      },
+      no: {
+        name: "Vektoriser bilde",
+        description:
+          "Gjør PNG, JPG eller WebP om til redigerbare SVG-baner. Vektoriser logoer, ikoner og strektegninger i farger eller svart-hvitt. Sammenlign og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Wektoryzacja obrazu",
+        description:
+          "Przekształć PNG, JPG lub WebP w edytowalne ścieżki SVG. Wektoryzuj logo, ikony i rysunki konturowe w kolorze lub czerni i bieli. Porównaj wynik z oryginałem i pobierz go z przeglądarki.",
+      },
+      pt: {
+        name: "Vetorizar imagem",
+        description:
+          "Converta PNG, JPG ou WebP em caminhos SVG editáveis. Vetorize logotipos, ícones e desenhos a traço em cores ou em preto e branco, compare o resultado e baixe no navegador.",
+      },
+      ru: {
+        name: "Векторизация изображений",
+        description:
+          "Преобразуйте PNG, JPG или WebP в редактируемые контуры SVG. Трассируйте логотипы, значки и линейные рисунки в цвете или в чёрно-белом режиме, сравнивайте и скачивайте результат в браузере.",
+      },
+      sv: {
+        name: "Vektorisera bild",
+        description:
+          "Omvandla PNG, JPG eller WebP till redigerbara SVG-banor. Kalkera logotyper, ikoner och linjeteckningar i färg eller svartvitt. Jämför och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "แปลงภาพเป็นเวกเตอร์ SVG",
+        description:
+          "แปลง PNG, JPG หรือ WebP เป็นเส้นพาธ SVG ที่แก้ไขได้ สร้างเวกเตอร์จากโลโก้ ไอคอน และภาพลายเส้นแบบสีหรือขาวดำ แล้วเปรียบเทียบและดาวน์โหลดในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görsel Vektörleştirme",
+        description:
+          "PNG, JPG veya WebP görsellerini düzenlenebilir SVG yollarına dönüştürün. Logo, simge ve çizimleri renkli ya da siyah beyaz olarak vektörleştirin, karşılaştırın ve tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh thành SVG vector",
+        description:
+          "Chuyển ảnh PNG, JPG hoặc WebP thành các đường dẫn SVG chỉnh sửa được. Đồ lại logo, biểu tượng và hình vẽ nét ở chế độ màu hoặc đen trắng, rồi so sánh và tải xuống ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "图片矢量化",
+        description:
+          "将 PNG、JPG 或 WebP 描摹为可编辑的 SVG 路径。支持彩色或黑白描摹标志、图标和线稿，可在浏览器本地对比并下载结果。",
+      },
+      "zh-TW": {
+        name: "影像向量化",
+        description:
+          "將 PNG、JPG 或 WebP 描圖為可編輯的 SVG 路徑。可用彩色或黑白模式描繪標誌、圖示與線稿，並在瀏覽器本機比較及下載結果。",
+      },
+    },
+  },
+  {
     slug: "image-viewer",
     category: "image",
     icon: "image",
@@ -42818,6 +43208,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mbtiles-viewer",
+    category: "geo",
+    icon: "layers",
+    tags: [
+      "mbtiles",
+      "sqlite",
+      "raster",
+      "mvt",
+      "vector tiles",
+      "offline map",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض MBTiles",
+        description:
+          "افتح ملفات MBTiles في متصفحك. عاين الخرائط النقطية والبلاطات المتجهة، وأظهر الطبقات أو أخفها، وافحص نطاق التغطية ومستويات التكبير وسمات المعالم.",
+      },
+      de: {
+        name: "MBTiles-Betrachter",
+        description:
+          "Öffne MBTiles-Dateien im Browser. Zeige Rasterkarten und Vektorkacheln an, blende Layer ein oder aus und prüfe Kartenabdeckung, Zoomstufen und Objektattribute.",
+      },
+      en: {
+        name: "MBTiles Viewer",
+        description:
+          "Open MBTiles files in your browser. Preview raster maps and vector tiles, toggle layers, and inspect tile coverage, zoom levels, and feature attributes.",
+      },
+      es: {
+        name: "Visor de MBTiles",
+        description:
+          "Abre archivos MBTiles en el navegador. Explora mapas ráster y teselas vectoriales, activa y desactiva capas y consulta la cobertura, los niveles de zoom y los atributos de las entidades.",
+      },
+      fr: {
+        name: "Visionneuse MBTiles",
+        description:
+          "Ouvrez des fichiers MBTiles dans votre navigateur. Affichez les cartes raster et les tuiles vectorielles, masquez ou affichez les couches et inspectez la couverture, les niveaux de zoom et les attributs.",
+      },
+      he: {
+        name: "מציג MBTiles",
+        description:
+          "פתחו קובצי MBTiles בדפדפן. עיינו במפות רסטר ובאריחים וקטוריים, הציגו או הסתירו שכבות ובדקו את הכיסוי, רמות הזום ומאפייני הישויות.",
+      },
+      hi: {
+        name: "MBTiles व्यूअर",
+        description:
+          "ब्राउज़र में MBTiles फ़ाइलें खोलें। रास्टर मानचित्र और वेक्टर टाइलें देखें, परतें दिखाएँ या छिपाएँ और टाइलों का क्षेत्र, ज़ूम स्तर व फ़ीचर की विशेषताएँ जाँचें।",
+      },
+      id: {
+        name: "Penampil MBTiles",
+        description:
+          "Buka berkas MBTiles di browser. Lihat peta raster dan tile vektor, tampilkan atau sembunyikan lapisan, lalu periksa cakupan, tingkat zoom, dan atribut fitur.",
+      },
+      it: {
+        name: "Visualizzatore MBTiles",
+        description:
+          "Apri file MBTiles nel browser. Visualizza mappe raster e tile vettoriali, mostra o nascondi i layer ed esamina copertura, livelli di zoom e attributi degli elementi.",
+      },
+      ja: {
+        name: "MBTiles ビューアー",
+        description:
+          "MBTiles ファイルをブラウザーで開き、ラスター地図やベクタータイルを確認できます。レイヤーを切り替え、タイルの範囲やズームレベル、地物の属性を調べられます。",
+      },
+      ko: {
+        name: "MBTiles 뷰어",
+        description:
+          "브라우저에서 MBTiles 파일을 여세요. 래스터 지도와 벡터 타일을 미리 보고 레이어를 켜거나 끄면서 타일 범위, 확대/축소 수준, 피처 속성을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar MBTiles",
+        description:
+          "Buka fail MBTiles dalam pelayar. Pratonton peta raster dan jubin vektor, hidupkan atau matikan lapisan, serta periksa liputan, aras zum dan atribut ciri.",
+      },
+      nl: {
+        name: "MBTiles-viewer",
+        description:
+          "Open MBTiles-bestanden in je browser. Bekijk rasterkaarten en vectortegels, schakel lagen in of uit en controleer de dekking, zoomniveaus en objectattributen.",
+      },
+      no: {
+        name: "MBTiles-viser",
+        description:
+          "Åpne MBTiles-filer i nettleseren. Se rasterkart og vektorfliser, slå lag av og på, og sjekk flisdekning, zoomnivåer og objektegenskaper.",
+      },
+      pl: {
+        name: "Przeglądarka MBTiles",
+        description:
+          "Otwieraj pliki MBTiles w przeglądarce. Wyświetlaj mapy rastrowe i kafelki wektorowe, przełączaj warstwy i sprawdzaj zasięg, poziomy powiększenia oraz atrybuty obiektów.",
+      },
+      pt: {
+        name: "Visualizador de MBTiles",
+        description:
+          "Abra arquivos MBTiles no navegador. Veja mapas raster e blocos vetoriais, alterne camadas e confira a cobertura, os níveis de zoom e os atributos das feições.",
+      },
+      ru: {
+        name: "Просмотр MBTiles",
+        description:
+          "Открывайте файлы MBTiles в браузере. Просматривайте растровые карты и векторные тайлы, переключайте слои и проверяйте покрытие, уровни масштаба и атрибуты объектов.",
+      },
+      sv: {
+        name: "MBTiles-visare",
+        description:
+          "Öppna MBTiles-filer i webbläsaren. Förhandsvisa rasterkartor och vektorplattor, växla lager och granska täckning, zoomnivåer och objektattribut.",
+      },
+      th: {
+        name: "โปรแกรมดู MBTiles",
+        description:
+          "เปิดไฟล์ MBTiles ในเบราว์เซอร์ ดูตัวอย่างแผนที่แรสเตอร์และไทล์เวกเตอร์ เปิดปิดเลเยอร์ และตรวจสอบพื้นที่ครอบคลุม ระดับการซูม และแอตทริบิวต์",
+      },
+      tr: {
+        name: "MBTiles Görüntüleyici",
+        description:
+          "MBTiles dosyalarını tarayıcınızda açın. Raster haritaları ve vektör döşemelerini görüntüleyin, katmanları açıp kapatın, döşeme kapsamını, yakınlaştırma düzeylerini ve detay özniteliklerini inceleyin.",
+      },
+      vi: {
+        name: "Trình xem MBTiles",
+        description:
+          "Mở tệp MBTiles trong trình duyệt. Xem trước bản đồ raster và ô bản đồ vector, bật tắt lớp và kiểm tra vùng phủ, mức thu phóng cùng thuộc tính đối tượng.",
+      },
+      "zh-CN": {
+        name: "MBTiles 查看器",
+        description:
+          "在浏览器中打开 MBTiles 文件。预览栅格地图和矢量瓦片，切换图层，查看瓦片覆盖范围、缩放级别和要素属性。",
+      },
+      "zh-TW": {
+        name: "MBTiles 檢視器",
+        description:
+          "在瀏覽器中開啟 MBTiles 檔案。預覽點陣地圖和向量圖磚、切換圖層，並查看圖磚涵蓋範圍、縮放層級和圖徵屬性。",
+      },
+    },
+  },
+  {
     slug: "md4-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -46429,6 +46950,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "莫耳質量計算機",
         description:
           "根據化學式計算莫耳質量和各元素的質量百分比，並換算克數與莫耳數。",
+      },
+    },
+  },
+  {
+    slug: "molecular-structure-viewer",
+    category: "misc",
+    icon: "atom",
+    tags: [
+      "SMILES",
+      "molecular structure",
+      "chemistry",
+      "2D molecule",
+      "molecule diagram",
+      "SVG",
+      "PNG",
+    ],
+    locales: {
+      ar: {
+        name: "عارض البنية الجزيئية",
+        description:
+          "ارسم بنية جزيئية ثنائية الأبعاد من SMILES. كبّر الصورة لفحص الروابط والذرات والشحنات، ثم نزّل الرسم بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Molekülstruktur-Viewer",
+        description:
+          "Erstelle aus SMILES eine zweidimensionale Molekülstruktur. Vergrößere Bindungen, Atome und Ladungen und lade die Zeichnung als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Molecular Structure Viewer",
+        description:
+          "Draw a 2D molecular structure from SMILES. Zoom to inspect bonds, atoms, and charges, then download the drawing as PNG or SVG.",
+      },
+      es: {
+        name: "Visor de estructuras moleculares",
+        description:
+          "Dibuja una estructura molecular 2D a partir de SMILES. Amplía los enlaces, átomos y cargas y descarga el dibujo en PNG o SVG.",
+      },
+      fr: {
+        name: "Visualiseur de structures moléculaires",
+        description:
+          "Dessinez une structure moléculaire en 2D à partir de SMILES. Zoomez sur les liaisons, les atomes et les charges, puis téléchargez le dessin en PNG ou SVG.",
+      },
+      he: {
+        name: "מציג מבנים מולקולריים",
+        description:
+          "שרטוט מבנה מולקולרי דו־ממדי מ־SMILES. הגדילו לבדיקת קשרים, אטומים ומטענים והורידו את השרטוט כ־PNG או SVG.",
+      },
+      hi: {
+        name: "आणविक संरचना व्यूअर",
+        description:
+          "SMILES से अणु की द्विआयामी संरचना बनाएँ। बंध, परमाणु और आवेश देखने के लिए ज़ूम करें, फिर PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Penampil Struktur Molekul",
+        description:
+          "Gambar struktur molekul 2D dari SMILES. Perbesar untuk memeriksa ikatan, atom, dan muatan, lalu unduh gambar sebagai PNG atau SVG.",
+      },
+      it: {
+        name: "Visualizzatore di strutture molecolari",
+        description:
+          "Disegna una struttura molecolare 2D da SMILES, ingrandisci atomi, legami e cariche e scarica l’immagine in PNG o SVG.",
+      },
+      ja: {
+        name: "分子構造ビューアー",
+        description:
+          "SMILESから2D分子構造を描画します。拡大して結合、原子、電荷を確認し、PNGまたはSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "분자 구조 뷰어",
+        description:
+          "SMILES로 2D 분자 구조를 그립니다. 확대하여 결합, 원자, 전하를 살펴보고 그림을 PNG 또는 SVG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemapar Struktur Molekul",
+        description:
+          "Lukis struktur molekul 2D daripada SMILES. Zum untuk memeriksa ikatan, atom dan cas, kemudian muat turun lukisan sebagai PNG atau SVG.",
+      },
+      nl: {
+        name: "Molecuulstructuur bekijken",
+        description:
+          "Teken een 2D-molecuulstructuur vanuit SMILES, bekijk atomen, bindingen en ladingen en download de afbeelding als PNG of SVG.",
+      },
+      no: {
+        name: "Visning av molekylstruktur",
+        description:
+          "Tegn en 2D-molekylstruktur fra SMILES, se nærmere på atomer, bindinger og ladninger og last ned bildet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Przeglądarka struktur molekularnych",
+        description:
+          "Narysuj dwuwymiarową strukturę cząsteczki na podstawie SMILES, przybliż atomy, wiązania i ładunki oraz pobierz obraz PNG lub SVG.",
+      },
+      pt: {
+        name: "Visualizador de estrutura molecular",
+        description:
+          "Desenhe uma estrutura molecular 2D a partir de SMILES, amplie átomos, ligações e cargas e baixe a imagem em PNG ou SVG.",
+      },
+      ru: {
+        name: "Просмотр молекулярных структур",
+        description:
+          "Создайте двумерное изображение молекулы по SMILES, рассмотрите атомы, связи и заряды и скачайте изображение в PNG или SVG.",
+      },
+      sv: {
+        name: "Molekylstrukturvisare",
+        description:
+          "Rita en molekylstruktur i 2D från SMILES, granska atomer, bindningar och laddningar och ladda ner bilden som PNG eller SVG.",
+      },
+      th: {
+        name: "โปรแกรมดูโครงสร้างโมเลกุล",
+        description:
+          "วาดโครงสร้างโมเลกุลสองมิติจาก SMILES ขยายเพื่อตรวจดูพันธะ อะตอม และประจุ แล้วดาวน์โหลดภาพเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Moleküler Yapı Görüntüleyici",
+        description:
+          "SMILES ile iki boyutlu molekül yapısı çizin. Bağları, atomları ve yükleri yakınlaştırarak inceleyin; çizimi PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Trình xem cấu trúc phân tử",
+        description:
+          "Vẽ cấu trúc phân tử 2D từ SMILES. Phóng to để xem liên kết, nguyên tử và điện tích, rồi tải hình dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "分子结构查看器",
+        description:
+          "根据 SMILES 绘制二维分子结构。放大查看化学键、原子和电荷，然后将结构图下载为 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "分子結構檢視器",
+        description:
+          "根據 SMILES 繪製二維分子結構。放大檢視化學鍵、原子和電荷，再將結構圖下載為 PNG 或 SVG。",
       },
     },
   },

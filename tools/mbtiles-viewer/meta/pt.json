@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de MBTiles",
+  "description": "Abra arquivos MBTiles no navegador. Veja mapas raster e blocos vetoriais, alterne camadas e confira a cobertura, os níveis de zoom e os atributos das feições."
+}

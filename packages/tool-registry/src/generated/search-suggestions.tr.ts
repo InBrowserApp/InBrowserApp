@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "2B CAD Ölçümü",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "CAJ’den PDF’ye Dönüştürücü",
     slug: "caj-to-pdf-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "CSV’den Parquet’e Dönüştürücü",
     slug: "csv-to-parquet-converter",
+  },
+  {
+    category: "spreadsheet",
+    name: "CSV’den SQL INSERT’e Dönüştürücü",
+    slug: "csv-to-sql-insert-converter",
   },
   {
     category: "spreadsheet",
@@ -1319,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görsel Vektörleştirme",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "Görsel Görüntüleyici",
     slug: "image-viewer",
   },
@@ -1678,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "MBTiles Görüntüleyici",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "MD4 Hash Metin veya Dosya",
     slug: "md4-hash-text-or-file",
@@ -1816,6 +1836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Molar kütle hesaplayıcı",
     slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
+    name: "Moleküler Yapı Görüntüleyici",
+    slug: "molecular-structure-viewer",
   },
   {
     category: "misc",

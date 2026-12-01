@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "2D CAD 측정",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "CAJ를 PDF로 변환하는 도구",
     slug: "caj-to-pdf-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "CSV → Parquet 변환기",
     slug: "csv-to-parquet-converter",
+  },
+  {
+    category: "spreadsheet",
+    name: "CSV를 SQL INSERT로 변환",
+    slug: "csv-to-sql-insert-converter",
   },
   {
     category: "spreadsheet",
@@ -1319,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지 벡터화",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "이미지 뷰어",
     slug: "image-viewer",
   },
@@ -1678,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "MBTiles 뷰어",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "MD4 해시 텍스트 또는 파일",
     slug: "md4-hash-text-or-file",
@@ -1816,6 +1836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "몰 질량 계산기",
     slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
+    name: "분자 구조 뷰어",
+    slug: "molecular-structure-viewer",
   },
   {
     category: "misc",

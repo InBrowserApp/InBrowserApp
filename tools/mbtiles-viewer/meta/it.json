@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore MBTiles",
+  "description": "Apri file MBTiles nel browser. Visualizza mappe raster e tile vettoriali, mostra o nascondi i layer ed esamina copertura, livelli di zoom e attributi degli elementi."
+}

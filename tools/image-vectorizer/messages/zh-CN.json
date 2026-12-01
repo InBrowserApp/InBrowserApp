@@ -1,0 +1,19 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "更换图片",
+  "dropHint": "或将图片拖到此处",
+  "loadError": "无法打开这张图片。请试用 PNG、JPG 或 WebP 文件。",
+  "original": "原图",
+  "result": "矢量预览",
+  "traceMode": "描摹模式",
+  "color": "彩色",
+  "monochrome": "黑白",
+  "detail": "细节",
+  "threshold": "阈值",
+  "trace": "描摹图片",
+  "tracing": "正在描摹图片…",
+  "cancel": "取消",
+  "download": "下载 SVG",
+  "traceError": "无法描摹这张图片。请试试更简单的图片，或降低细节。",
+  "emptyTrace": "未找到可描摹的形状。"
+}

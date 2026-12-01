@@ -36,7 +36,7 @@ describe("CSV random sampling", () => {
     const [header, ...rows] = result.csv.split("\n")
     expect(header).toBe("id")
     expect(new Set(rows).size).toBe(3)
-    expect(rows).toEqual(rows.toSorted((a, b) => Number(a) - Number(b)))
+    expect(rows).toEqual([...rows].sort((a, b) => Number(a) - Number(b)))
   })
 
   it("keeps quoted delimiters, multiline fields, blank cells, and duplicate rows", () => {

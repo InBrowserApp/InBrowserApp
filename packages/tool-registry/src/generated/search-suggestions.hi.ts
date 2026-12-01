@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "2D CAD माप",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "CAJ से PDF कन्वर्टर",
     slug: "caj-to-pdf-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "CSV से Parquet कन्वर्टर",
     slug: "csv-to-parquet-converter",
+  },
+  {
+    category: "spreadsheet",
+    name: "CSV से SQL INSERT बनाएँ",
+    slug: "csv-to-sql-insert-converter",
   },
   {
     category: "spreadsheet",
@@ -1319,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "इमेज वेक्टराइज़र",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "चित्र व्यूअर",
     slug: "image-viewer",
   },
@@ -1678,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "MBTiles व्यूअर",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "MD4 हैश टेक्स्ट या फ़ाइल",
     slug: "md4-hash-text-or-file",
@@ -1816,6 +1836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "मोलर द्रव्यमान कैलकुलेटर",
     slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
+    name: "आणविक संरचना व्यूअर",
+    slug: "molecular-structure-viewer",
   },
   {
     category: "misc",

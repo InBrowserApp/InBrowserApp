@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Mätning i 2D-CAD",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "CAJ till PDF-konverterare",
     slug: "caj-to-pdf-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Konverterare från CSV till Parquet",
     slug: "csv-to-parquet-converter",
+  },
+  {
+    category: "spreadsheet",
+    name: "Omvandla CSV till SQL INSERT",
+    slug: "csv-to-sql-insert-converter",
   },
   {
     category: "spreadsheet",
@@ -1319,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Vektorisera bild",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "Bildvisare",
     slug: "image-viewer",
   },
@@ -1678,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "MBTiles-visare",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "MD4-hash text eller fil",
     slug: "md4-hash-text-or-file",
@@ -1816,6 +1836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Beräkna molmassa",
     slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
+    name: "Molekylstrukturvisare",
+    slug: "molecular-structure-viewer",
   },
   {
     category: "misc",

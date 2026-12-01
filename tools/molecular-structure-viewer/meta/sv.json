@@ -1,0 +1,4 @@
+{
+  "name": "Molekylstrukturvisare",
+  "description": "Rita en molekylstruktur i 2D från SMILES, granska atomer, bindningar och laddningar och ladda ner bilden som PNG eller SVG."
+}

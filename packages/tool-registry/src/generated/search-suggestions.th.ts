@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "วัดแบบเขียน CAD 2 มิติ",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "โปรแกรมแปลง CAJ เป็น PDF",
     slug: "caj-to-pdf-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "โปรแกรมแปลง CSV เป็น Parquet",
     slug: "csv-to-parquet-converter",
+  },
+  {
+    category: "spreadsheet",
+    name: "แปลง CSV เป็นคำสั่ง SQL INSERT",
+    slug: "csv-to-sql-insert-converter",
   },
   {
     category: "spreadsheet",
@@ -1319,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "แปลงภาพเป็นเวกเตอร์ SVG",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "โปรแกรมดูรูปภาพ",
     slug: "image-viewer",
   },
@@ -1678,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "โปรแกรมดู MBTiles",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "แฮช MD4 ข้อความหรือไฟล์",
     slug: "md4-hash-text-or-file",
@@ -1816,6 +1836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "เครื่องคำนวณมวลโมลาร์",
     slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
+    name: "โปรแกรมดูโครงสร้างโมเลกุล",
+    slug: "molecular-structure-viewer",
   },
   {
     category: "misc",

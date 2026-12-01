@@ -1,0 +1,4 @@
+{
+  "name": "CSV से SQL INSERT बनाएँ",
+  "description": "CSV या TSV से PostgreSQL या SQLite की मौजूदा टेबल के लिए SQL INSERT स्टेटमेंट बनाएँ। ब्राउज़र में नतीजा देखें, कॉपी करें या .sql फ़ाइल डाउनलोड करें।"
+}

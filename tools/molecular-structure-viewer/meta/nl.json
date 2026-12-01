@@ -1,0 +1,4 @@
+{
+  "name": "Molecuulstructuur bekijken",
+  "description": "Teken een 2D-molecuulstructuur vanuit SMILES, bekijk atomen, bindingen en ladingen en download de afbeelding als PNG of SVG."
+}

@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "מדידה בשרטוטי CAD דו־ממדיים",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "ממיר CAJ ל־PDF",
     slug: "caj-to-pdf-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "ממיר CSV ל-Parquet",
     slug: "csv-to-parquet-converter",
+  },
+  {
+    category: "spreadsheet",
+    name: "המרת CSV לפקודות ⁦SQL INSERT⁩",
+    slug: "csv-to-sql-insert-converter",
   },
   {
     category: "spreadsheet",
@@ -1319,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "וקטוריזציה של תמונות",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "מציג תמונות",
     slug: "image-viewer",
   },
@@ -1678,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "מציג MBTiles",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "האש MD4 טקסט או קובץ",
     slug: "md4-hash-text-or-file",
@@ -1816,6 +1836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "מחשבון מסה מולרית",
     slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
+    name: "מציג מבנים מולקולריים",
+    slug: "molecular-structure-viewer",
   },
   {
     category: "misc",

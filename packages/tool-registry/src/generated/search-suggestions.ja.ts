@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "2D CAD 計測",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "CAJ から PDF への変換ツール",
     slug: "caj-to-pdf-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "CSV から Parquet への変換ツール",
     slug: "csv-to-parquet-converter",
+  },
+  {
+    category: "spreadsheet",
+    name: "CSVからSQL INSERTに変換",
+    slug: "csv-to-sql-insert-converter",
   },
   {
     category: "spreadsheet",
@@ -1319,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "画像のベクター化",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "画像ビューアー",
     slug: "image-viewer",
   },
@@ -1678,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "MBTiles ビューアー",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "MD4 ハッシュ テキストまたはファイル",
     slug: "md4-hash-text-or-file",
@@ -1816,6 +1836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "モル質量計算機",
     slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
+    name: "分子構造ビューアー",
+    slug: "molecular-structure-viewer",
   },
   {
     category: "misc",
