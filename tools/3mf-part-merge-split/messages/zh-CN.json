@@ -1,0 +1,22 @@
+{
+  "operation": "3MF 操作",
+  "merge": "合并零件",
+  "split": "拆分零件",
+  "chooseMerge": "选择 3MF 文件",
+  "chooseSplit": "选择 3MF 文件",
+  "changeFile": "更改所选文件",
+  "mergeDrop": "或拖放一个或多个 .3mf 文件",
+  "splitDrop": "或拖放一个 .3mf 文件",
+  "privacy": "模型始终保留在此设备上。",
+  "example": "试用 3MF 示例",
+  "merging": "正在合并 3MF 零件…",
+  "splitting": "正在拆分 3MF 零件…",
+  "failed": "无法处理此 3MF。请尝试包含已放置 3MF 对象的模型。",
+  "unsupported": "此模型需要某个 3MF 扩展，而该扩展的几何图形或材质无法传输。",
+  "mergeReady": "3MF 装配已就绪",
+  "splitReady": "拆分后的 3MF 零件已就绪",
+  "downloadModel": "下载 3MF",
+  "downloadZip": "下载零件 ZIP",
+  "downloadPart": "下载",
+  "parts": "零件"
+}

@@ -19,6 +19,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "รวมและแยกชิ้นส่วน 3MF",
+    slug: "3mf-part-merge-split",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมแปลง 3MF เป็น STL",
     slug: "3mf-to-stl-converter",
   },

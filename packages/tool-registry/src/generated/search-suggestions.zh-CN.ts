@@ -19,6 +19,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3MF 零件合并与拆分",
+    slug: "3mf-part-merge-split",
+  },
+  {
+    category: "3d-cad",
     name: "3MF 转 STL 转换器",
     slug: "3mf-to-stl-converter",
   },

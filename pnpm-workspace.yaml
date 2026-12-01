@@ -10,6 +10,7 @@ packages:
 # the catalog is the version registry, not just a "shared deps" list.
 catalog:
   "@tarikjabiri/dxf": 2.10.1
+  "@xmldom/xmldom": 0.9.12
   "@likecoin/epubcheck-ts": 0.7.1
   rork-plist: 0.7.0
   warcio: 2.4.12

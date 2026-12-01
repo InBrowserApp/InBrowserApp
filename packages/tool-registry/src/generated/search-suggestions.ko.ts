@@ -19,6 +19,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3MF 부품 병합 및 분리",
+    slug: "3mf-part-merge-split",
+  },
+  {
+    category: "3d-cad",
     name: "3MF → STL 변환기",
     slug: "3mf-to-stl-converter",
   },

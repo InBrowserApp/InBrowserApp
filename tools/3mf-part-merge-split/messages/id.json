@@ -1,0 +1,22 @@
+{
+  "operation": "Operasi 3MF",
+  "merge": "Gabungkan komponen",
+  "split": "Pisahkan komponen",
+  "chooseMerge": "Pilih file 3MF",
+  "chooseSplit": "Pilih file 3MF",
+  "changeFile": "Ganti pilihan",
+  "mergeDrop": "atau letakkan satu atau beberapa file .3mf",
+  "splitDrop": "atau letakkan file .3mf",
+  "privacy": "Model tetap di perangkat Anda.",
+  "example": "Coba contoh 3MF",
+  "merging": "Menggabungkan komponen 3MF…",
+  "splitting": "Memisahkan komponen 3MF…",
+  "failed": "File 3MF ini tidak dapat diproses. Coba model yang berisi objek 3MF yang sudah ditempatkan.",
+  "unsupported": "Model ini memerlukan ekstensi 3MF dengan geometri atau material yang tidak dapat ditransfer.",
+  "mergeReady": "Rakitan 3MF siap diunduh",
+  "splitReady": "Komponen 3MF terpisah siap diunduh",
+  "downloadModel": "Unduh 3MF",
+  "downloadZip": "Unduh ZIP komponen",
+  "downloadPart": "Unduh",
+  "parts": "Komponen"
+}

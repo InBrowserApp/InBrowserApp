@@ -19,6 +19,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "دمج قطع 3MF وفصلها",
+    slug: "3mf-part-merge-split",
+  },
+  {
+    category: "3d-cad",
     name: "محوّل 3MF إلى STL",
     slug: "3mf-to-stl-converter",
   },

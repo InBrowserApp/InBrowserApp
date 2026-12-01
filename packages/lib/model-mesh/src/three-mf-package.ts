@@ -3,6 +3,8 @@ export const modelRelationship =
   "http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel"
 export const production =
   "http://schemas.microsoft.com/3dmanufacturing/production/2015/06"
+export const materialNamespace =
+  "http://schemas.microsoft.com/3dmanufacturing/material/2015/02"
 export const modelNamespace =
   "http://schemas.microsoft.com/3dmanufacturing/core/2015/02"
 export const relationshipNamespace =

@@ -1,0 +1,22 @@
+{
+  "operation": "3MF operation",
+  "merge": "Merge parts",
+  "split": "Split parts",
+  "chooseMerge": "Choose 3MF files",
+  "chooseSplit": "Choose 3MF file",
+  "changeFile": "Change selection",
+  "mergeDrop": "or drop one or more .3mf files",
+  "splitDrop": "or drop a .3mf file",
+  "privacy": "Your models stay on this device.",
+  "example": "Try a 3MF example",
+  "merging": "Combining 3MF parts…",
+  "splitting": "Separating 3MF parts…",
+  "failed": "Could not process this 3MF. Try a model with placed 3MF objects.",
+  "unsupported": "This model requires a 3MF extension whose geometry or materials cannot be transferred.",
+  "mergeReady": "3MF assembly ready",
+  "splitReady": "Separate 3MF parts ready",
+  "downloadModel": "Download 3MF",
+  "downloadZip": "Download parts ZIP",
+  "downloadPart": "Download",
+  "parts": "Parts"
+}

@@ -19,6 +19,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Gộp và tách chi tiết 3MF",
+    slug: "3mf-part-merge-split",
+  },
+  {
+    category: "3d-cad",
     name: "Trình chuyển đổi 3MF sang STL",
     slug: "3mf-to-stl-converter",
   },
