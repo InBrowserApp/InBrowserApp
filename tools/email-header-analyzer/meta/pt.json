@@ -1,0 +1,4 @@
+{
+  "name": "Analisador de cabeçalhos de e-mail",
+  "description": "Cole os cabeçalhos originais ou abra um arquivo EML para ver a rota de entrega registrada, os servidores SMTP e o intervalo entre as etapas. O processamento é local no navegador."
+}

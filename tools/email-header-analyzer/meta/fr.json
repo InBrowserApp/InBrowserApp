@@ -1,0 +1,4 @@
+{
+  "name": "Analyseur d’en-têtes d’e-mails",
+  "description": "Collez les en-têtes d’origine ou ouvrez un fichier EML pour retracer le parcours du message, les relais SMTP et les délais entre les relais. L’analyse se fait localement dans votre navigateur."
+}

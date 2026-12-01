@@ -150,6 +150,7 @@
     "@tool/ebook-text-html-export": "workspace:*",
     "@tool/email-attachment-extractor": "workspace:*",
     "@tool/email-content-export": "workspace:*",
+    "@tool/email-header-analyzer": "workspace:*",
     "@tool/email-to-pdf-converter": "workspace:*",
     "@tool/email-validator": "workspace:*",
     "@tool/email-viewer": "workspace:*",

@@ -1,0 +1,20 @@
+{
+  "headers": "En-têtes d’origine de l’e-mail",
+  "open": "Ouvrir un fichier EML ou texte",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "readError": "Impossible de lire le fichier. Ouvrez un autre fichier ou collez les en-têtes d’origine.",
+  "invalid": "Collez les en-têtes d’origine de l’e-mail, à raison d’un champ par ligne.",
+  "empty": "Aucun en-tête Received trouvé. Copiez les en-têtes complets du message pour retracer son parcours.",
+  "timeline": "Parcours du message",
+  "hops": "Sauts enregistrés",
+  "elapsed": "Du premier au dernier saut",
+  "from": "Serveur d’envoi",
+  "by": "Serveur de réception",
+  "via": "Protocole",
+  "time": "Horodatage (UTC)",
+  "delay": "Depuis le saut précédent",
+  "unknown": "Indisponible",
+  "earlier": "L’horodatage précède celui du saut précédent",
+  "raw": "En-tête Received"
+}

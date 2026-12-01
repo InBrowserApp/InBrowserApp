@@ -1,0 +1,20 @@
+{
+  "headers": "Oryginalne nagłówki wiadomości e-mail",
+  "open": "Otwórz plik EML lub tekstowy",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "readError": "Nie udało się odczytać pliku. Otwórz inny plik lub wklej oryginalne nagłówki.",
+  "invalid": "Wklej oryginalne nagłówki wiadomości e-mail, po jednym polu nagłówka w każdym wierszu.",
+  "empty": "Brak nagłówków Received. Skopiuj pełne nagłówki wiadomości, aby prześledzić jej trasę.",
+  "timeline": "Trasa wiadomości",
+  "hops": "Zarejestrowane etapy",
+  "elapsed": "Od pierwszego do ostatniego etapu",
+  "from": "Od",
+  "by": "Odebrano przez",
+  "via": "Protokół",
+  "time": "Zarejestrowany czas (UTC)",
+  "delay": "Od poprzedniego etapu",
+  "unknown": "Brak danych",
+  "earlier": "Zapisany czas jest wcześniejszy niż na poprzednim etapie",
+  "raw": "Nagłówek Received"
+}

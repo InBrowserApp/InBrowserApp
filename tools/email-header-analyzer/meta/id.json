@@ -1,0 +1,4 @@
+{
+  "name": "Penganalisis Header Email",
+  "description": "Tempel header email asli atau buka file EML untuk melacak jalur pengiriman yang tercatat, relai SMTP, dan waktu antara titik penerusan langsung di browser."
+}

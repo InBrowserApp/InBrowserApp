@@ -1,0 +1,4 @@
+{
+  "name": "Analyse av e-posthoder",
+  "description": "Lim inn de opprinnelige meldingshodene eller åpne en EML-fil. Følg den registrerte leveringsruten, se hvilke SMTP-reléer som deltok, og sammenlign tiden mellom hopp lokalt i nettleseren."
+}

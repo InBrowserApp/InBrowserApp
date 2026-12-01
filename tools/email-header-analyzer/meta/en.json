@@ -1,0 +1,4 @@
+{
+  "name": "Email Header Analyzer",
+  "description": "Paste original email headers or open an EML file to trace the recorded delivery path, SMTP relays, and time between hops locally in your browser."
+}

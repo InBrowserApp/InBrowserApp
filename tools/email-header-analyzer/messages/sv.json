@@ -1,0 +1,20 @@
+{
+  "headers": "Ursprungliga e-posthuvuden",
+  "open": "Öppna EML-fil eller textfil",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "readError": "Filen gick inte att läsa. Öppna en annan fil eller klistra in de ursprungliga huvudena.",
+  "invalid": "Klistra in de ursprungliga e-posthuvudena med ett huvudfält per rad.",
+  "empty": "Hittade inga Received-huvuden. Kopiera hela meddelandehuvudet för att följa leveransen.",
+  "timeline": "Leveransväg",
+  "hops": "Registrerade hopp",
+  "elapsed": "Från första till sista hoppet",
+  "from": "Från",
+  "by": "Mottaget av",
+  "via": "Protokoll",
+  "time": "Registrerad tid (UTC)",
+  "delay": "Sedan föregående hopp",
+  "unknown": "Saknas",
+  "earlier": "Tidsstämpeln är tidigare än föregående hopp",
+  "raw": "Received-huvud"
+}

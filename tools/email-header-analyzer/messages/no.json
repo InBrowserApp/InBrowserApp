@@ -1,0 +1,20 @@
+{
+  "headers": "Opprinnelige e-posthoder",
+  "open": "Åpne EML- eller tekstfil",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "readError": "Kunne ikke lese filen. Åpne en annen fil eller lim inn de opprinnelige meldingshodene.",
+  "invalid": "Lim inn de opprinnelige e-posthodene med ett hodefelt per linje.",
+  "empty": "Fant ingen Received-hoder. Kopier hele meldingshodet for å spore leveringen.",
+  "timeline": "Leveringsrute",
+  "hops": "Registrerte hopp",
+  "elapsed": "Fra første til siste hopp",
+  "from": "Fra",
+  "by": "Mottatt av",
+  "via": "Protokoll",
+  "time": "Registrert tidspunkt (UTC)",
+  "delay": "Siden forrige hopp",
+  "unknown": "Ikke tilgjengelig",
+  "earlier": "Tidsstempelet er tidligere enn forrige hopp",
+  "raw": "Received-hode"
+}

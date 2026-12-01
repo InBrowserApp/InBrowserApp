@@ -18758,6 +18758,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "email-header-analyzer",
+    category: "network",
+    icon: "route",
+    tags: [
+      "email",
+      "header",
+      "message",
+      "received",
+      "delivery",
+      "smtp",
+      "eml",
+      "relay",
+      "delay",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل ترويسات البريد الإلكتروني",
+        description:
+          "ألصق الترويسات الأصلية للرسالة أو افتح ملف EML لتتبّع مسار التسليم المسجّل وخوادم ترحيل SMTP والفواصل الزمنية بينها داخل متصفّحك.",
+      },
+      de: {
+        name: "Analyse von E-Mail-Kopfzeilen",
+        description:
+          "Füge die Original-Kopfzeilen einer E-Mail ein oder öffne eine EML-Datei. Verfolge den erfassten Zustellweg, die SMTP-Relays und die Zeit zwischen den Stationen lokal im Browser.",
+      },
+      en: {
+        name: "Email Header Analyzer",
+        description:
+          "Paste original email headers or open an EML file to trace the recorded delivery path, SMTP relays, and time between hops locally in your browser.",
+      },
+      es: {
+        name: "Analizador de encabezados de correo electrónico",
+        description:
+          "Pega los encabezados originales de un correo o abre un archivo EML para ver la ruta de entrega registrada, los servidores SMTP y el tiempo entre saltos. El análisis se realiza en tu navegador.",
+      },
+      fr: {
+        name: "Analyseur d’en-têtes d’e-mails",
+        description:
+          "Collez les en-têtes d’origine ou ouvrez un fichier EML pour retracer le parcours du message, les relais SMTP et les délais entre les relais. L’analyse se fait localement dans votre navigateur.",
+      },
+      he: {
+        name: "מנתח כותרות דוא״ל",
+        description:
+          "הדביקו את כותרות הדוא״ל המקוריות או פתחו קובץ EML כדי לעקוב אחר נתיב המסירה שתועד, שרתי ה־SMTP וזמני המעבר ביניהם. העיבוד מתבצע בדפדפן.",
+      },
+      hi: {
+        name: "ईमेल हेडर विश्लेषक",
+        description:
+          "ईमेल के मूल हेडर पेस्ट करें या EML फ़ाइल खोलें। दर्ज डिलीवरी मार्ग, SMTP रिले और पड़ावों के बीच का समय अपने ब्राउज़र में देखें।",
+      },
+      id: {
+        name: "Penganalisis Header Email",
+        description:
+          "Tempel header email asli atau buka file EML untuk melacak jalur pengiriman yang tercatat, relai SMTP, dan waktu antara titik penerusan langsung di browser.",
+      },
+      it: {
+        name: "Analizzatore di intestazioni email",
+        description:
+          "Incolla le intestazioni originali o apri un file EML per ricostruire il percorso di recapito registrato, i relay SMTP e i tempi tra i passaggi direttamente nel browser.",
+      },
+      ja: {
+        name: "メールヘッダー分析ツール",
+        description:
+          "元のメールヘッダーを貼り付けるか EML ファイルを開いて、記録された配信経路、SMTP リレー、各中継地点の間の時間をブラウザー内で確認します。",
+      },
+      ko: {
+        name: "이메일 헤더 분석기",
+        description:
+          "원본 이메일 헤더를 붙여 넣거나 EML 파일을 열어 기록된 전달 경로, SMTP 릴레이, 경유 지점 사이의 시간을 브라우저에서 로컬로 추적합니다.",
+      },
+      ms: {
+        name: "Penganalisis Pengepala E-mel",
+        description:
+          "Tampal pengepala e-mel asal atau buka fail EML untuk menjejaki laluan penghantaran yang direkodkan, geganti SMTP dan masa antara peringkat terus dalam pelayar.",
+      },
+      nl: {
+        name: "Analyzer voor e-mailheaders",
+        description:
+          "Plak de originele e-mailheaders of open een EML-bestand. Volg de vastgelegde bezorgroute, zie welke SMTP-relays het bericht doorgaven en vergelijk de tijden per stap lokaal in je browser.",
+      },
+      no: {
+        name: "Analyse av e-posthoder",
+        description:
+          "Lim inn de opprinnelige meldingshodene eller åpne en EML-fil. Følg den registrerte leveringsruten, se hvilke SMTP-reléer som deltok, og sammenlign tiden mellom hopp lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Analizator nagłówków wiadomości e-mail",
+        description:
+          "Wklej oryginalne nagłówki wiadomości e-mail lub otwórz plik EML. Prześledź zapisaną trasę wiadomości, serwery pośredniczące SMTP i czasy między etapami lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Analisador de cabeçalhos de e-mail",
+        description:
+          "Cole os cabeçalhos originais ou abra um arquivo EML para ver a rota de entrega registrada, os servidores SMTP e o intervalo entre as etapas. O processamento é local no navegador.",
+      },
+      ru: {
+        name: "Анализатор заголовков электронной почты",
+        description:
+          "Вставьте исходные заголовки письма или откройте файл EML. Просмотрите зафиксированный путь доставки, серверы SMTP и задержки между ними прямо в браузере.",
+      },
+      sv: {
+        name: "Analys av e-posthuvuden",
+        description:
+          "Klistra in de ursprungliga meddelandehuvudena eller öppna en EML-fil. Följ den registrerade leveransvägen, se SMTP-reläerna och jämför tiden mellan hoppen lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือวิเคราะห์ส่วนหัวอีเมล",
+        description:
+          "วางส่วนหัวอีเมลต้นฉบับหรือเปิดไฟล์ EML เพื่อดูเส้นทางที่บันทึกไว้ เซิร์ฟเวอร์ส่งต่อ SMTP และเวลาระหว่างจุดส่งต่อในเบราว์เซอร์",
+      },
+      tr: {
+        name: "E-posta Üstbilgisi Analizörü",
+        description:
+          "Orijinal e-posta üstbilgilerini yapıştırın veya bir EML dosyası açın. Kaydedilen teslimat yolunu, SMTP aktarma sunucularını ve aktarımlar arasındaki süreyi tarayıcınızda inceleyin.",
+      },
+      vi: {
+        name: "Trình phân tích phần đầu thư",
+        description:
+          "Dán phần đầu email gốc hoặc mở tệp EML để theo dõi đường chuyển thư đã ghi, máy chủ chuyển tiếp SMTP và thời gian giữa các chặng ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "邮件标头分析器",
+        description:
+          "粘贴原始邮件标头或打开 EML 文件，在浏览器本地追踪记录的传递路径、SMTP 中继和各跳之间的时间。",
+      },
+      "zh-TW": {
+        name: "郵件標頭分析器",
+        description:
+          "貼上原始郵件標頭或開啟 EML 檔案，在瀏覽器本機追蹤記錄的傳遞路徑、SMTP 中繼及節點之間的時間。",
+      },
+    },
+    relatedGroups: ["email-files"],
+    relatedTools: ["email-viewer", "dmarc-report-viewer"],
+  },
+  {
     slug: "email-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -87871,6 +88006,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "email-attachment-extractor",
       "email-to-pdf-converter",
     ],
+  },
+  "email-header-analyzer": {
+    slug: "email-header-analyzer",
+    category: "network",
+    icon: "route",
+    tags: [
+      "email",
+      "header",
+      "message",
+      "received",
+      "delivery",
+      "smtp",
+      "eml",
+      "relay",
+      "delay",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل ترويسات البريد الإلكتروني",
+        description:
+          "ألصق الترويسات الأصلية للرسالة أو افتح ملف EML لتتبّع مسار التسليم المسجّل وخوادم ترحيل SMTP والفواصل الزمنية بينها داخل متصفّحك.",
+      },
+      de: {
+        name: "Analyse von E-Mail-Kopfzeilen",
+        description:
+          "Füge die Original-Kopfzeilen einer E-Mail ein oder öffne eine EML-Datei. Verfolge den erfassten Zustellweg, die SMTP-Relays und die Zeit zwischen den Stationen lokal im Browser.",
+      },
+      en: {
+        name: "Email Header Analyzer",
+        description:
+          "Paste original email headers or open an EML file to trace the recorded delivery path, SMTP relays, and time between hops locally in your browser.",
+      },
+      es: {
+        name: "Analizador de encabezados de correo electrónico",
+        description:
+          "Pega los encabezados originales de un correo o abre un archivo EML para ver la ruta de entrega registrada, los servidores SMTP y el tiempo entre saltos. El análisis se realiza en tu navegador.",
+      },
+      fr: {
+        name: "Analyseur d’en-têtes d’e-mails",
+        description:
+          "Collez les en-têtes d’origine ou ouvrez un fichier EML pour retracer le parcours du message, les relais SMTP et les délais entre les relais. L’analyse se fait localement dans votre navigateur.",
+      },
+      he: {
+        name: "מנתח כותרות דוא״ל",
+        description:
+          "הדביקו את כותרות הדוא״ל המקוריות או פתחו קובץ EML כדי לעקוב אחר נתיב המסירה שתועד, שרתי ה־SMTP וזמני המעבר ביניהם. העיבוד מתבצע בדפדפן.",
+      },
+      hi: {
+        name: "ईमेल हेडर विश्लेषक",
+        description:
+          "ईमेल के मूल हेडर पेस्ट करें या EML फ़ाइल खोलें। दर्ज डिलीवरी मार्ग, SMTP रिले और पड़ावों के बीच का समय अपने ब्राउज़र में देखें।",
+      },
+      id: {
+        name: "Penganalisis Header Email",
+        description:
+          "Tempel header email asli atau buka file EML untuk melacak jalur pengiriman yang tercatat, relai SMTP, dan waktu antara titik penerusan langsung di browser.",
+      },
+      it: {
+        name: "Analizzatore di intestazioni email",
+        description:
+          "Incolla le intestazioni originali o apri un file EML per ricostruire il percorso di recapito registrato, i relay SMTP e i tempi tra i passaggi direttamente nel browser.",
+      },
+      ja: {
+        name: "メールヘッダー分析ツール",
+        description:
+          "元のメールヘッダーを貼り付けるか EML ファイルを開いて、記録された配信経路、SMTP リレー、各中継地点の間の時間をブラウザー内で確認します。",
+      },
+      ko: {
+        name: "이메일 헤더 분석기",
+        description:
+          "원본 이메일 헤더를 붙여 넣거나 EML 파일을 열어 기록된 전달 경로, SMTP 릴레이, 경유 지점 사이의 시간을 브라우저에서 로컬로 추적합니다.",
+      },
+      ms: {
+        name: "Penganalisis Pengepala E-mel",
+        description:
+          "Tampal pengepala e-mel asal atau buka fail EML untuk menjejaki laluan penghantaran yang direkodkan, geganti SMTP dan masa antara peringkat terus dalam pelayar.",
+      },
+      nl: {
+        name: "Analyzer voor e-mailheaders",
+        description:
+          "Plak de originele e-mailheaders of open een EML-bestand. Volg de vastgelegde bezorgroute, zie welke SMTP-relays het bericht doorgaven en vergelijk de tijden per stap lokaal in je browser.",
+      },
+      no: {
+        name: "Analyse av e-posthoder",
+        description:
+          "Lim inn de opprinnelige meldingshodene eller åpne en EML-fil. Følg den registrerte leveringsruten, se hvilke SMTP-reléer som deltok, og sammenlign tiden mellom hopp lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Analizator nagłówków wiadomości e-mail",
+        description:
+          "Wklej oryginalne nagłówki wiadomości e-mail lub otwórz plik EML. Prześledź zapisaną trasę wiadomości, serwery pośredniczące SMTP i czasy między etapami lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Analisador de cabeçalhos de e-mail",
+        description:
+          "Cole os cabeçalhos originais ou abra um arquivo EML para ver a rota de entrega registrada, os servidores SMTP e o intervalo entre as etapas. O processamento é local no navegador.",
+      },
+      ru: {
+        name: "Анализатор заголовков электронной почты",
+        description:
+          "Вставьте исходные заголовки письма или откройте файл EML. Просмотрите зафиксированный путь доставки, серверы SMTP и задержки между ними прямо в браузере.",
+      },
+      sv: {
+        name: "Analys av e-posthuvuden",
+        description:
+          "Klistra in de ursprungliga meddelandehuvudena eller öppna en EML-fil. Följ den registrerade leveransvägen, se SMTP-reläerna och jämför tiden mellan hoppen lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือวิเคราะห์ส่วนหัวอีเมล",
+        description:
+          "วางส่วนหัวอีเมลต้นฉบับหรือเปิดไฟล์ EML เพื่อดูเส้นทางที่บันทึกไว้ เซิร์ฟเวอร์ส่งต่อ SMTP และเวลาระหว่างจุดส่งต่อในเบราว์เซอร์",
+      },
+      tr: {
+        name: "E-posta Üstbilgisi Analizörü",
+        description:
+          "Orijinal e-posta üstbilgilerini yapıştırın veya bir EML dosyası açın. Kaydedilen teslimat yolunu, SMTP aktarma sunucularını ve aktarımlar arasındaki süreyi tarayıcınızda inceleyin.",
+      },
+      vi: {
+        name: "Trình phân tích phần đầu thư",
+        description:
+          "Dán phần đầu email gốc hoặc mở tệp EML để theo dõi đường chuyển thư đã ghi, máy chủ chuyển tiếp SMTP và thời gian giữa các chặng ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "邮件标头分析器",
+        description:
+          "粘贴原始邮件标头或打开 EML 文件，在浏览器本地追踪记录的传递路径、SMTP 中继和各跳之间的时间。",
+      },
+      "zh-TW": {
+        name: "郵件標頭分析器",
+        description:
+          "貼上原始郵件標頭或開啟 EML 檔案，在瀏覽器本機追蹤記錄的傳遞路徑、SMTP 中繼及節點之間的時間。",
+      },
+    },
+    relatedGroups: ["email-files"],
+    relatedTools: ["email-viewer", "dmarc-report-viewer"],
   },
   "email-to-pdf-converter": {
     slug: "email-to-pdf-converter",

@@ -13158,6 +13158,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "email-header-analyzer",
+    language: "ar",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "de",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "en",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "es",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "fr",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "he",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "hi",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "id",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "it",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "ja",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "ko",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "ms",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "nl",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "no",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "pl",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "pt",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "ru",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "sv",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "th",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "tr",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "vi",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "zh-CN",
+  },
+  {
+    slug: "email-header-analyzer",
+    language: "zh-TW",
+  },
+  {
     slug: "email-to-pdf-converter",
     language: "ar",
   },

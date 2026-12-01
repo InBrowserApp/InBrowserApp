@@ -1,0 +1,20 @@
+{
+  "headers": "原始邮件标头",
+  "open": "打开 EML 或文本文件",
+  "example": "试用示例",
+  "clear": "清除",
+  "readError": "无法读取文件。请打开其他文件或粘贴原始标头。",
+  "invalid": "请粘贴原始邮件标头，每行一个标头字段。",
+  "empty": "未找到 Received 标头。请复制完整的邮件标头以追踪传递路径。",
+  "timeline": "传递路径",
+  "hops": "记录的中继节点",
+  "elapsed": "首尾节点间的时间",
+  "from": "发送方",
+  "by": "接收方",
+  "via": "协议",
+  "time": "记录时间（UTC）",
+  "delay": "距上一节点",
+  "unknown": "不可用",
+  "earlier": "时间戳早于上一节点",
+  "raw": "Received 标头"
+}

@@ -1,0 +1,20 @@
+{
+  "headers": "Original email headers",
+  "open": "Open EML or text file",
+  "example": "Try example",
+  "clear": "Clear",
+  "readError": "Could not read the file. Open another file or paste the original headers.",
+  "invalid": "Paste the original email headers, with one header field on each line.",
+  "empty": "No Received headers found. Copy the full message headers to trace delivery.",
+  "timeline": "Delivery path",
+  "hops": "Recorded hops",
+  "elapsed": "First to last hop",
+  "from": "From",
+  "by": "Received by",
+  "via": "Protocol",
+  "time": "Recorded time (UTC)",
+  "delay": "Since previous hop",
+  "unknown": "Unavailable",
+  "earlier": "Timestamp precedes the previous hop",
+  "raw": "Received header"
+}

@@ -1,0 +1,20 @@
+{
+  "headers": "Cabeçalhos originais do e-mail",
+  "open": "Abrir arquivo EML ou de texto",
+  "example": "Testar um exemplo",
+  "clear": "Limpar",
+  "readError": "Não foi possível ler o arquivo. Abra outro arquivo ou cole os cabeçalhos originais.",
+  "invalid": "Cole os cabeçalhos originais do e-mail, com um campo de cabeçalho por linha.",
+  "empty": "Nenhum cabeçalho Received encontrado. Copie os cabeçalhos completos da mensagem para rastrear a entrega.",
+  "timeline": "Rota de entrega",
+  "hops": "Etapas registradas",
+  "elapsed": "Da primeira à última etapa",
+  "from": "Servidor de envio",
+  "by": "Servidor de recebimento",
+  "via": "Protocolo",
+  "time": "Horário registrado (UTC)",
+  "delay": "Desde a etapa anterior",
+  "unknown": "Indisponível",
+  "earlier": "O horário registrado precede o da etapa anterior",
+  "raw": "Cabeçalho Received"
+}

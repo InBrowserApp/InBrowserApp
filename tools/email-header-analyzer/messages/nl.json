@@ -1,0 +1,20 @@
+{
+  "headers": "Originele e-mailheaders",
+  "open": "EML- of tekstbestand openen",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "readError": "Kan het bestand niet lezen. Open een ander bestand of plak de originele headers.",
+  "invalid": "Plak de originele e-mailheaders met één headerveld per regel.",
+  "empty": "Geen Received-headers gevonden. Kopieer de volledige berichtheaders om de bezorgroute te volgen.",
+  "timeline": "Bezorgroute",
+  "hops": "Vastgelegde stappen",
+  "elapsed": "Van eerste tot laatste stap",
+  "from": "Van",
+  "by": "Ontvangen door",
+  "via": "Protocol",
+  "time": "Vastgelegde tijd (UTC)",
+  "delay": "Sinds vorige stap",
+  "unknown": "Niet beschikbaar",
+  "earlier": "De tijd ligt vóór die van de vorige stap",
+  "raw": "Received-header"
+}

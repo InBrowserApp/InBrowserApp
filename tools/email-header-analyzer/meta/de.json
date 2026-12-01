@@ -1,0 +1,4 @@
+{
+  "name": "Analyse von E-Mail-Kopfzeilen",
+  "description": "Füge die Original-Kopfzeilen einer E-Mail ein oder öffne eine EML-Datei. Verfolge den erfassten Zustellweg, die SMTP-Relays und die Zeit zwischen den Stationen lokal im Browser."
+}
