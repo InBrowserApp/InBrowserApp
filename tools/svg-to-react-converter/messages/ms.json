@@ -1,0 +1,21 @@
+{
+  "svgSource": "Kod sumber SVG",
+  "pasteSvg": "Tampal kod SVG di sini",
+  "openSvg": "Buka fail SVG",
+  "tryExample": "Cuba contoh",
+  "component": "Komponen React",
+  "componentName": "Nama komponen",
+  "outputFormat": "Format",
+  "outputPlaceholder": "Kod komponen akan dipaparkan di sini",
+  "copyCode": "Salin kod",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Muat turun",
+  "svgPreview": "Pratonton SVG",
+  "converting": "Menukar SVG…",
+  "readError": "Fail SVG ini tidak dapat dibaca. Cuba buka semula atau tampalkan kodnya.",
+  "invalidSvg": "Masukkan satu SVG dengan sintaks yang sah. Pastikan unsur akarnya ialah SVG dan semua tag telah ditutup.",
+  "invalidName": "Gunakan nama komponen yang bermula dengan huruf besar, seperti ArrowIcon.",
+  "importantStyle": "Alihkan perisytiharan CSS sebaris yang menggunakan !important ke dalam unsur style SVG, kemudian cuba lagi.",
+  "loadError": "Penukar tidak dapat dimuatkan. Muat semula halaman dan cuba lagi."
+}

@@ -1,0 +1,21 @@
+{
+  "svgSource": "SVG-kildekode",
+  "pasteSvg": "Lim inn SVG-kode her",
+  "openSvg": "Åpne SVG",
+  "tryExample": "Prøv et eksempel",
+  "component": "React-komponent",
+  "componentName": "Komponentnavn",
+  "outputFormat": "Format",
+  "outputPlaceholder": "Her vises koden til komponenten",
+  "copyCode": "Kopier kode",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "download": "Last ned",
+  "svgPreview": "Forhåndsvisning av SVG",
+  "converting": "Konverterer SVG…",
+  "readError": "Kunne ikke lese SVG-filen. Åpne den på nytt eller lim inn koden.",
+  "invalidSvg": "Legg inn én gyldig SVG. Sjekk at rotelementet er et SVG-element og at alle taggene er lukket.",
+  "invalidName": "Start komponentnavnet med stor bokstav, som i ArrowIcon.",
+  "importantStyle": "Flytt stilregler med !important fra stilattributtet til et style-element i SVG-en, og prøv igjen.",
+  "loadError": "Kunne ikke laste inn konvertereren. Last inn siden på nytt og prøv igjen."
+}

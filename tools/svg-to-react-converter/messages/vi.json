@@ -1,0 +1,21 @@
+{
+  "svgSource": "Mã nguồn SVG",
+  "pasteSvg": "Dán mã SVG vào đây",
+  "openSvg": "Mở tệp SVG",
+  "tryExample": "Thử ví dụ",
+  "component": "Component React",
+  "componentName": "Tên component",
+  "outputFormat": "Định dạng",
+  "outputPlaceholder": "Mã component sẽ hiện ở đây",
+  "copyCode": "Sao chép mã",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép",
+  "download": "Tải xuống",
+  "svgPreview": "Xem trước SVG",
+  "converting": "Đang chuyển đổi SVG…",
+  "readError": "Không đọc được tệp SVG này. Hãy thử mở lại tệp hoặc dán mã SVG.",
+  "invalidSvg": "Nhập một SVG hợp lệ. Kiểm tra xem mã có phần tử gốc SVG và tất cả các thẻ đã được đóng chưa.",
+  "invalidName": "Đặt tên component bắt đầu bằng chữ hoa, chẳng hạn như ArrowIcon.",
+  "importantStyle": "Hãy chuyển các khai báo CSS nội tuyến có !important vào phần tử style của SVG rồi thử lại.",
+  "loadError": "Không tải được trình chuyển đổi. Hãy tải lại trang và thử lại."
+}

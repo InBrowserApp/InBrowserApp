@@ -70625,6 +70625,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["svg-viewer", "svg-to-image-converter"],
   },
   {
+    slug: "svg-to-react-converter",
+    category: "image",
+    icon: "braces",
+    tags: ["svg", "react", "jsx", "tsx", "converter"],
+    locales: {
+      ar: {
+        name: "تحويل SVG إلى مكوّن React",
+        description:
+          "حوّل ملفات SVG أو ترميزها إلى مكوّنات React بصيغة JSX أو TypeScript ‏(TSX). عاين الرسم، وسمِّ المكوّن، وانسخ الكود أو نزّله في متصفحك.",
+      },
+      de: {
+        name: "SVG in React-Komponente umwandeln",
+        description:
+          "Erstelle React-Komponenten aus SVG-Code oder SVG-Dateien. Prüfe die Vorschau, benenne die Komponente und kopiere den JSX- oder TSX-Code oder lade ihn im Browser herunter.",
+      },
+      en: {
+        name: "SVG to React Converter",
+        description:
+          "Convert SVG markup or files to React components in JSX or TypeScript (TSX). Preview the SVG, name the component, and copy or download the code in your browser.",
+      },
+      es: {
+        name: "Convertir SVG en un componente React",
+        description:
+          "Convierte código o archivos SVG en componentes React con JSX o TypeScript (TSX). Previsualiza el SVG, ponle nombre al componente y copia o descarga el código desde tu navegador.",
+      },
+      fr: {
+        name: "Convertir un SVG en composant React",
+        description:
+          "Convertissez du code ou des fichiers SVG en composants React au format JSX ou TypeScript (TSX). Prévisualisez le SVG, nommez le composant et copiez ou téléchargez le code dans votre navigateur.",
+      },
+      he: {
+        name: "המרת SVG לרכיב React",
+        description:
+          "המירו קוד או קובצי SVG לרכיבי React ב-JSX או ב-TypeScript ‏(TSX). בדקו את האיור בתצוגה המקדימה, תנו שם לרכיב והעתיקו או הורידו את הקוד בדפדפן.",
+      },
+      hi: {
+        name: "SVG से React कंपोनेंट बनाएँ",
+        description:
+          "SVG मार्कअप या फ़ाइलों से JSX या TypeScript (TSX) में React कंपोनेंट बनाएँ। SVG का प्रीव्यू देखें, कंपोनेंट को नाम दें और ब्राउज़र में कोड कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter SVG ke Komponen React",
+        description:
+          "Ubah kode atau file SVG menjadi komponen React berformat JSX atau TypeScript (TSX). Pratinjau SVG, beri nama komponen, lalu salin atau unduh kodenya di browser.",
+      },
+      it: {
+        name: "Converti SVG in un componente React",
+        description:
+          "Converti codice o file SVG in componenti React in JSX o TypeScript (TSX). Guarda l’anteprima, assegna un nome al componente e copia o scarica il codice dal browser.",
+      },
+      ja: {
+        name: "SVGをReactコンポーネントに変換",
+        description:
+          "SVGコードやSVGファイルを、JSXまたはTypeScript（TSX）のReactコンポーネントに変換。ブラウザーでSVGをプレビューし、コンポーネントに名前を付けて、コードをコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "SVG를 React 컴포넌트로 변환",
+        description:
+          "SVG 마크업이나 파일을 React 컴포넌트의 JSX 또는 TypeScript(TSX) 코드로 변환하세요. 브라우저에서 SVG를 미리 보고 컴포넌트 이름을 정한 뒤 코드를 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar SVG kepada Komponen React",
+        description:
+          "Tukar kod atau fail SVG kepada komponen React dalam format JSX atau TypeScript (TSX). Pratonton SVG, namakan komponen, kemudian salin atau muat turun kod dalam pelayar anda.",
+      },
+      nl: {
+        name: "SVG omzetten naar een React-component",
+        description:
+          "Zet SVG-code of -bestanden om naar React-componenten in JSX of TSX. Bekijk de SVG, geef de component een naam en kopieer of download de code in je browser.",
+      },
+      no: {
+        name: "Konverter SVG til en React-komponent",
+        description:
+          "Gjør om SVG-kode eller filer til React-komponenter i JSX eller TSX. Forhåndsvis SVG-en, gi komponenten navn og kopier eller last ned koden i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter SVG na komponent React",
+        description:
+          "Zamień kod lub plik SVG na komponent React w JSX albo TSX. Zobacz podgląd, nadaj komponentowi nazwę i skopiuj lub pobierz kod w przeglądarce.",
+      },
+      pt: {
+        name: "Converter SVG em componente React",
+        description:
+          "Converta código ou arquivos SVG em componentes React em JSX ou TypeScript (TSX). Veja a prévia, dê um nome ao componente e copie ou baixe o código no navegador.",
+      },
+      ru: {
+        name: "SVG в компонент React",
+        description:
+          "Преобразуйте SVG-код или файл в компонент React на JSX или TSX. Посмотрите SVG, задайте имя компонента, скопируйте или скачайте код прямо в браузере.",
+      },
+      sv: {
+        name: "Konvertera SVG till React-komponent",
+        description:
+          "Gör om SVG-kod eller filer till React-komponenter i JSX eller TSX. Förhandsgranska SVG:n, namnge komponenten och kopiera eller ladda ner koden i webbläsaren.",
+      },
+      th: {
+        name: "แปลง SVG เป็นคอมโพเนนต์ React",
+        description:
+          "แปลงโค้ดหรือไฟล์ SVG เป็นคอมโพเนนต์ React ในรูปแบบ JSX หรือ TypeScript (TSX) ดูตัวอย่าง SVG ตั้งชื่อคอมโพเนนต์ แล้วคัดลอกหรือดาวน์โหลดโค้ดได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "SVG'den React Bileşenine Dönüştürme",
+        description:
+          "SVG kodunu veya dosyalarını JSX ya da TypeScript (TSX) biçiminde React bileşenlerine dönüştürün. SVG'yi önizleyin, bileşeni adlandırın ve kodu tarayıcınızda kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Chuyển SVG sang component React",
+        description:
+          "Chuyển mã hoặc tệp SVG thành component React ở định dạng JSX hoặc TypeScript (TSX). Xem trước SVG, đặt tên component, rồi sao chép hoặc tải mã ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "SVG 转 React 组件",
+        description:
+          "将 SVG 代码或文件转换为 JSX 或 TSX 格式的 React 组件。在浏览器中预览 SVG、设置组件名称，并复制或下载代码。",
+      },
+      "zh-TW": {
+        name: "SVG 轉 React 元件",
+        description:
+          "將 SVG 程式碼或檔案轉成 JSX 或 TSX 格式的 React 元件。在瀏覽器中預覽 SVG、設定元件名稱，並複製或下載程式碼。",
+      },
+    },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-viewer", "svg-optimizer", "image-vectorizer"],
+  },
+  {
     slug: "svg-viewer",
     category: "image",
     icon: "image",
@@ -151712,6 +151837,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["svg-processing"],
     relatedTools: ["svg-viewer", "svg-to-image-converter"],
+  },
+  "svg-to-react-converter": {
+    slug: "svg-to-react-converter",
+    category: "image",
+    icon: "braces",
+    tags: ["svg", "react", "jsx", "tsx", "converter"],
+    locales: {
+      ar: {
+        name: "تحويل SVG إلى مكوّن React",
+        description:
+          "حوّل ملفات SVG أو ترميزها إلى مكوّنات React بصيغة JSX أو TypeScript ‏(TSX). عاين الرسم، وسمِّ المكوّن، وانسخ الكود أو نزّله في متصفحك.",
+      },
+      de: {
+        name: "SVG in React-Komponente umwandeln",
+        description:
+          "Erstelle React-Komponenten aus SVG-Code oder SVG-Dateien. Prüfe die Vorschau, benenne die Komponente und kopiere den JSX- oder TSX-Code oder lade ihn im Browser herunter.",
+      },
+      en: {
+        name: "SVG to React Converter",
+        description:
+          "Convert SVG markup or files to React components in JSX or TypeScript (TSX). Preview the SVG, name the component, and copy or download the code in your browser.",
+      },
+      es: {
+        name: "Convertir SVG en un componente React",
+        description:
+          "Convierte código o archivos SVG en componentes React con JSX o TypeScript (TSX). Previsualiza el SVG, ponle nombre al componente y copia o descarga el código desde tu navegador.",
+      },
+      fr: {
+        name: "Convertir un SVG en composant React",
+        description:
+          "Convertissez du code ou des fichiers SVG en composants React au format JSX ou TypeScript (TSX). Prévisualisez le SVG, nommez le composant et copiez ou téléchargez le code dans votre navigateur.",
+      },
+      he: {
+        name: "המרת SVG לרכיב React",
+        description:
+          "המירו קוד או קובצי SVG לרכיבי React ב-JSX או ב-TypeScript ‏(TSX). בדקו את האיור בתצוגה המקדימה, תנו שם לרכיב והעתיקו או הורידו את הקוד בדפדפן.",
+      },
+      hi: {
+        name: "SVG से React कंपोनेंट बनाएँ",
+        description:
+          "SVG मार्कअप या फ़ाइलों से JSX या TypeScript (TSX) में React कंपोनेंट बनाएँ। SVG का प्रीव्यू देखें, कंपोनेंट को नाम दें और ब्राउज़र में कोड कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter SVG ke Komponen React",
+        description:
+          "Ubah kode atau file SVG menjadi komponen React berformat JSX atau TypeScript (TSX). Pratinjau SVG, beri nama komponen, lalu salin atau unduh kodenya di browser.",
+      },
+      it: {
+        name: "Converti SVG in un componente React",
+        description:
+          "Converti codice o file SVG in componenti React in JSX o TypeScript (TSX). Guarda l’anteprima, assegna un nome al componente e copia o scarica il codice dal browser.",
+      },
+      ja: {
+        name: "SVGをReactコンポーネントに変換",
+        description:
+          "SVGコードやSVGファイルを、JSXまたはTypeScript（TSX）のReactコンポーネントに変換。ブラウザーでSVGをプレビューし、コンポーネントに名前を付けて、コードをコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "SVG를 React 컴포넌트로 변환",
+        description:
+          "SVG 마크업이나 파일을 React 컴포넌트의 JSX 또는 TypeScript(TSX) 코드로 변환하세요. 브라우저에서 SVG를 미리 보고 컴포넌트 이름을 정한 뒤 코드를 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar SVG kepada Komponen React",
+        description:
+          "Tukar kod atau fail SVG kepada komponen React dalam format JSX atau TypeScript (TSX). Pratonton SVG, namakan komponen, kemudian salin atau muat turun kod dalam pelayar anda.",
+      },
+      nl: {
+        name: "SVG omzetten naar een React-component",
+        description:
+          "Zet SVG-code of -bestanden om naar React-componenten in JSX of TSX. Bekijk de SVG, geef de component een naam en kopieer of download de code in je browser.",
+      },
+      no: {
+        name: "Konverter SVG til en React-komponent",
+        description:
+          "Gjør om SVG-kode eller filer til React-komponenter i JSX eller TSX. Forhåndsvis SVG-en, gi komponenten navn og kopier eller last ned koden i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter SVG na komponent React",
+        description:
+          "Zamień kod lub plik SVG na komponent React w JSX albo TSX. Zobacz podgląd, nadaj komponentowi nazwę i skopiuj lub pobierz kod w przeglądarce.",
+      },
+      pt: {
+        name: "Converter SVG em componente React",
+        description:
+          "Converta código ou arquivos SVG em componentes React em JSX ou TypeScript (TSX). Veja a prévia, dê um nome ao componente e copie ou baixe o código no navegador.",
+      },
+      ru: {
+        name: "SVG в компонент React",
+        description:
+          "Преобразуйте SVG-код или файл в компонент React на JSX или TSX. Посмотрите SVG, задайте имя компонента, скопируйте или скачайте код прямо в браузере.",
+      },
+      sv: {
+        name: "Konvertera SVG till React-komponent",
+        description:
+          "Gör om SVG-kod eller filer till React-komponenter i JSX eller TSX. Förhandsgranska SVG:n, namnge komponenten och kopiera eller ladda ner koden i webbläsaren.",
+      },
+      th: {
+        name: "แปลง SVG เป็นคอมโพเนนต์ React",
+        description:
+          "แปลงโค้ดหรือไฟล์ SVG เป็นคอมโพเนนต์ React ในรูปแบบ JSX หรือ TypeScript (TSX) ดูตัวอย่าง SVG ตั้งชื่อคอมโพเนนต์ แล้วคัดลอกหรือดาวน์โหลดโค้ดได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "SVG'den React Bileşenine Dönüştürme",
+        description:
+          "SVG kodunu veya dosyalarını JSX ya da TypeScript (TSX) biçiminde React bileşenlerine dönüştürün. SVG'yi önizleyin, bileşeni adlandırın ve kodu tarayıcınızda kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Chuyển SVG sang component React",
+        description:
+          "Chuyển mã hoặc tệp SVG thành component React ở định dạng JSX hoặc TypeScript (TSX). Xem trước SVG, đặt tên component, rồi sao chép hoặc tải mã ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "SVG 转 React 组件",
+        description:
+          "将 SVG 代码或文件转换为 JSX 或 TSX 格式的 React 组件。在浏览器中预览 SVG、设置组件名称，并复制或下载代码。",
+      },
+      "zh-TW": {
+        name: "SVG 轉 React 元件",
+        description:
+          "將 SVG 程式碼或檔案轉成 JSX 或 TSX 格式的 React 元件。在瀏覽器中預覽 SVG、設定元件名稱，並複製或下載程式碼。",
+      },
+    },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-viewer", "svg-optimizer", "image-vectorizer"],
   },
   "svg-viewer": {
     slug: "svg-viewer",

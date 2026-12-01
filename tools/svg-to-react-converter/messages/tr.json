@@ -1,0 +1,21 @@
+{
+  "svgSource": "SVG kaynak kodu",
+  "pasteSvg": "SVG kodunu buraya yapıştırın",
+  "openSvg": "SVG aç",
+  "tryExample": "Örnek dene",
+  "component": "React bileşeni",
+  "componentName": "Bileşen adı",
+  "outputFormat": "Biçim",
+  "outputPlaceholder": "Bileşen kodu burada görünür",
+  "copyCode": "Kodu kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "download": "İndir",
+  "svgPreview": "SVG önizlemesi",
+  "converting": "SVG dönüştürülüyor…",
+  "readError": "SVG dosyası okunamadı. Dosyayı yeniden açmayı veya kodu yapıştırmayı deneyin.",
+  "invalidSvg": "Yapısı geçerli tek bir SVG girin. Bir SVG öğesiyle başladığından ve tüm etiketlerin kapalı olduğundan emin olun.",
+  "invalidName": "ArrowIcon gibi büyük harfle başlayan bir bileşen adı kullanın.",
+  "importantStyle": "!important kullanılan satır içi stilleri SVG içindeki bir style öğesine taşıyıp yeniden deneyin.",
+  "loadError": "Dönüştürücü yüklenemedi. Sayfayı yenileyip yeniden deneyin."
+}

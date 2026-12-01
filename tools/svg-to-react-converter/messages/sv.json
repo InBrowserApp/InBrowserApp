@@ -1,0 +1,21 @@
+{
+  "svgSource": "SVG-källkod",
+  "pasteSvg": "Klistra in SVG-kod här",
+  "openSvg": "Öppna SVG",
+  "tryExample": "Prova ett exempel",
+  "component": "React-komponent",
+  "componentName": "Komponentnamn",
+  "outputFormat": "Format",
+  "outputPlaceholder": "Här visas komponentens kod",
+  "copyCode": "Kopiera kod",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera",
+  "download": "Ladda ner",
+  "svgPreview": "Förhandsvisning av SVG",
+  "converting": "Konverterar SVG…",
+  "readError": "Det gick inte att läsa SVG-filen. Öppna den igen eller klistra in koden.",
+  "invalidSvg": "Ange en giltig SVG. Kontrollera att rotelementet är ett SVG-element och att alla taggar är stängda.",
+  "invalidName": "Börja komponentnamnet med en stor bokstav, som i ArrowIcon.",
+  "importantStyle": "Flytta inbäddade stilregler med !important från stilattributet till ett style-element i SVG:n och försök igen.",
+  "loadError": "Det gick inte att läsa in konverteraren. Ladda om sidan och försök igen."
+}

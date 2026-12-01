@@ -1,0 +1,4 @@
+{
+  "name": "SVG to React Converter",
+  "description": "Convert SVG markup or files to React components in JSX or TypeScript (TSX). Preview the SVG, name the component, and copy or download the code in your browser."
+}

@@ -2704,6 +2704,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "SVG'den React Bileşenine Dönüştürme",
+    slug: "svg-to-react-converter",
+  },
+  {
+    category: "image",
     name: "SVG Görüntüleyici",
     slug: "svg-viewer",
   },

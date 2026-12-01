@@ -2704,6 +2704,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "המרת SVG לרכיב React",
+    slug: "svg-to-react-converter",
+  },
+  {
+    category: "image",
     name: "מציג SVG",
     slug: "svg-viewer",
   },

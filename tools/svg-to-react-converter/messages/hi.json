@@ -1,0 +1,21 @@
+{
+  "svgSource": "SVG सोर्स",
+  "pasteSvg": "SVG मार्कअप यहाँ पेस्ट करें",
+  "openSvg": "SVG खोलें",
+  "tryExample": "उदाहरण आज़माएँ",
+  "component": "React कंपोनेंट",
+  "componentName": "कंपोनेंट का नाम",
+  "outputFormat": "फ़ॉर्मैट",
+  "outputPlaceholder": "कंपोनेंट का कोड यहाँ दिखेगा",
+  "copyCode": "कोड कॉपी करें",
+  "copied": "कॉपी हुआ",
+  "copyFailed": "कॉपी नहीं हो सका",
+  "download": "डाउनलोड करें",
+  "svgPreview": "SVG प्रीव्यू",
+  "converting": "SVG बदला जा रहा है…",
+  "readError": "SVG फ़ाइल पढ़ी नहीं जा सकी। फ़ाइल दोबारा खोलें या मार्कअप पेस्ट करें।",
+  "invalidSvg": "एक मान्य SVG दर्ज करें। जाँचें कि यह SVG एलिमेंट से शुरू हो और सभी टैग बंद हों।",
+  "invalidName": "कंपोनेंट का नाम बड़े अक्षर से शुरू करें, जैसे ArrowIcon।",
+  "importantStyle": "!important वाली इनलाइन स्टाइल को SVG के style एलिमेंट में ले जाएँ और फिर कोशिश करें।",
+  "loadError": "कन्वर्टर लोड नहीं हो सका। पेज रीफ़्रेश करके फिर कोशिश करें।"
+}

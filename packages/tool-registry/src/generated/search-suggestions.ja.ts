@@ -2704,6 +2704,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "SVGをReactコンポーネントに変換",
+    slug: "svg-to-react-converter",
+  },
+  {
+    category: "image",
     name: "SVG ビューアー",
     slug: "svg-viewer",
   },

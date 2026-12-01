@@ -2704,6 +2704,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "SVG를 React 컴포넌트로 변환",
+    slug: "svg-to-react-converter",
+  },
+  {
+    category: "image",
     name: "SVG 뷰어",
     slug: "svg-viewer",
   },

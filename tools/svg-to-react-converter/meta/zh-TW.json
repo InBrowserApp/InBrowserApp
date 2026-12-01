@@ -1,0 +1,4 @@
+{
+  "name": "SVG 轉 React 元件",
+  "description": "將 SVG 程式碼或檔案轉成 JSX 或 TSX 格式的 React 元件。在瀏覽器中預覽 SVG、設定元件名稱，並複製或下載程式碼。"
+}

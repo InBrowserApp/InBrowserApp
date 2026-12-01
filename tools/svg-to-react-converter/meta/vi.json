@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển SVG sang component React",
+  "description": "Chuyển mã hoặc tệp SVG thành component React ở định dạng JSX hoặc TypeScript (TSX). Xem trước SVG, đặt tên component, rồi sao chép hoặc tải mã ngay trong trình duyệt."
+}

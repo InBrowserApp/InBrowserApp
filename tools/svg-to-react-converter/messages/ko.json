@@ -1,0 +1,21 @@
+{
+  "svgSource": "SVG 소스",
+  "pasteSvg": "여기에 SVG 마크업 붙여넣기",
+  "openSvg": "SVG 열기",
+  "tryExample": "예제 사용해 보기",
+  "component": "React 컴포넌트",
+  "componentName": "컴포넌트 이름",
+  "outputFormat": "출력 형식",
+  "outputPlaceholder": "변환된 컴포넌트 코드가 여기에 표시됩니다",
+  "copyCode": "코드 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패",
+  "download": "다운로드",
+  "svgPreview": "SVG 미리보기",
+  "converting": "SVG 변환 중…",
+  "readError": "SVG 파일을 읽을 수 없습니다. 파일을 다시 열거나 마크업을 붙여넣어 보세요.",
+  "invalidSvg": "올바른 형식의 SVG 하나를 입력하세요. 루트 요소가 SVG이고 모든 태그가 닫혀 있는지 확인하세요.",
+  "invalidName": "ArrowIcon처럼 대문자로 시작하는 컴포넌트 이름을 입력하세요.",
+  "importantStyle": "!important가 포함된 인라인 스타일을 SVG의 style 요소로 옮긴 다음 다시 시도하세요.",
+  "loadError": "변환 도구를 불러올 수 없습니다. 페이지를 새로고침한 뒤 다시 시도하세요."
+}

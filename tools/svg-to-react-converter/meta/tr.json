@@ -1,0 +1,4 @@
+{
+  "name": "SVG'den React Bileşenine Dönüştürme",
+  "description": "SVG kodunu veya dosyalarını JSX ya da TypeScript (TSX) biçiminde React bileşenlerine dönüştürün. SVG'yi önizleyin, bileşeni adlandırın ve kodu tarayıcınızda kopyalayın ya da indirin."
+}

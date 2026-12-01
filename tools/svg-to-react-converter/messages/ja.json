@@ -1,0 +1,21 @@
+{
+  "svgSource": "SVGソース",
+  "pasteSvg": "ここにSVGコードを貼り付け",
+  "openSvg": "SVGを開く",
+  "tryExample": "サンプルを試す",
+  "component": "Reactコンポーネント",
+  "componentName": "コンポーネント名",
+  "outputFormat": "出力形式",
+  "outputPlaceholder": "ここにコンポーネントのコードが表示されます",
+  "copyCode": "コードをコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした",
+  "download": "ダウンロード",
+  "svgPreview": "SVGプレビュー",
+  "converting": "SVGを変換中…",
+  "readError": "SVGファイルを読み込めませんでした。もう一度開くか、SVGコードを貼り付けてください。",
+  "invalidSvg": "正しい形式のSVGを1つ入力してください。ルート要素がSVGで、すべてのタグが閉じていることを確認してください。",
+  "invalidName": "ArrowIconのように、大文字で始まるコンポーネント名を入力してください。",
+  "importantStyle": "!important を使ったインラインスタイルをSVGの style 要素に移してから、もう一度お試しください。",
+  "loadError": "変換ツールを読み込めませんでした。ページを再読み込みして、もう一度お試しください。"
+}

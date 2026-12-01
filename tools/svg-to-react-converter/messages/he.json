@@ -1,0 +1,21 @@
+{
+  "svgSource": "קוד ה-SVG",
+  "pasteSvg": "הדביקו כאן קוד SVG",
+  "openSvg": "פתיחת SVG",
+  "tryExample": "טעינת דוגמה",
+  "component": "רכיב React",
+  "componentName": "שם הרכיב",
+  "outputFormat": "פורמט",
+  "outputPlaceholder": "קוד הרכיב יופיע כאן",
+  "copyCode": "העתקת הקוד",
+  "copied": "הקוד הועתק",
+  "copyFailed": "ההעתקה נכשלה",
+  "download": "הורדה",
+  "svgPreview": "תצוגה מקדימה של SVG",
+  "converting": "ממיר את ה-SVG…",
+  "readError": "לא ניתן לקרוא את קובץ ה-SVG. נסו לפתוח אותו שוב או להדביק את הקוד.",
+  "invalidSvg": "הזינו מסמך SVG יחיד ותקין. ודאו שהוא מתחיל באלמנט SVG ושכל התגיות סגורות.",
+  "invalidName": "בחרו שם רכיב שמתחיל באות רישית (גדולה), למשל ArrowIcon.",
+  "importantStyle": "העבירו עיצוב מהמאפיין style שמשתמש ב-\u2066!important\u2069 לאלמנט style בתוך ה-SVG, ואז נסו שוב.",
+  "loadError": "לא ניתן לטעון את כלי ההמרה. רעננו את הדף ונסו שוב."
+}

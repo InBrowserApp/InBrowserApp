@@ -1,0 +1,21 @@
+{
+  "svgSource": "ترميز SVG",
+  "pasteSvg": "ألصق ترميز SVG هنا",
+  "openSvg": "فتح ملف SVG",
+  "tryExample": "جرّب مثالًا",
+  "component": "مكوّن React",
+  "componentName": "اسم المكوّن",
+  "outputFormat": "الصيغة",
+  "outputPlaceholder": "يظهر كود المكوّن هنا",
+  "copyCode": "نسخ الكود",
+  "copied": "تم النسخ",
+  "copyFailed": "تعذّر النسخ",
+  "download": "تنزيل",
+  "svgPreview": "معاينة SVG",
+  "converting": "جارٍ تحويل SVG…",
+  "readError": "تعذّرت قراءة ملف SVG. حاول فتحه مجددًا أو ألصق الترميز.",
+  "invalidSvg": "أدخل ترميز SVG واحدًا سليم البنية. تأكّد من أن الترميز يبدأ بعنصر SVG وأن كل الوسوم مغلقة.",
+  "invalidName": "اختر اسمًا يبدأ بحرف كبير، مثل ArrowIcon.",
+  "importantStyle": "انقل الأنماط المضمّنة التي تستخدم \u2066!important\u2069 إلى عنصر style داخل SVG، ثم حاول مجددًا.",
+  "loadError": "تعذّر تحميل أداة التحويل. حدّث الصفحة وحاول مجددًا."
+}
