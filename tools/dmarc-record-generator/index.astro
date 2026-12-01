@@ -27,7 +27,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <Client client:load messages={messages} />
-  <ToolArticle className="[&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]">
+  <ToolArticle className="[&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate] [&_pre_code]:whitespace-pre-wrap [&_pre_code]:[overflow-wrap:anywhere]">
     <Intro />
   </ToolArticle>
 </ToolPageShell>
