@@ -629,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Chuyển CSV sang SQL INSERT",
+    slug: "csv-to-sql-insert-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Trình chuyển đổi CSV / TSV sang XLSX",
     slug: "csv-to-xlsx-converter",
   },

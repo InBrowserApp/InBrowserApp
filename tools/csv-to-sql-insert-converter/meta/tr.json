@@ -1,0 +1,4 @@
+{
+  "name": "CSV’den SQL INSERT’e Dönüştürücü",
+  "description": "CSV veya TSV verilerini mevcut bir PostgreSQL ya da SQLite tablosu için SQL INSERT komutlarına dönüştürün. Sonucu tarayıcınızda önizleyin, kopyalayın veya .sql dosyası olarak indirin."
+}

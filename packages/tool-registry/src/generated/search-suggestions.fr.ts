@@ -629,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Convertir du CSV en SQL INSERT",
+    slug: "csv-to-sql-insert-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Convertisseur CSV / TSV en XLSX",
     slug: "csv-to-xlsx-converter",
   },

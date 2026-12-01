@@ -629,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV를 SQL INSERT로 변환",
+    slug: "csv-to-sql-insert-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV / TSV → XLSX 변환기",
     slug: "csv-to-xlsx-converter",
   },

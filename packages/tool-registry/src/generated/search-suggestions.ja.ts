@@ -629,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSVからSQL INSERTに変換",
+    slug: "csv-to-sql-insert-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV / TSVからXLSXへの変換ツール",
     slug: "csv-to-xlsx-converter",
   },

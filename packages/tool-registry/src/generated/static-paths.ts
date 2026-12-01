@@ -11502,6 +11502,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-to-sql-insert-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-sql-insert-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-xlsx-converter",
     language: "ar",
   },

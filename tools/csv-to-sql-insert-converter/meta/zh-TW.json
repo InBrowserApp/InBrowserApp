@@ -1,0 +1,4 @@
+{
+  "name": "CSV 轉 SQL INSERT",
+  "description": "將 CSV 或 TSV 轉換成寫入現有 PostgreSQL 或 SQLite 資料表的 SQL INSERT 語句。在瀏覽器中預覽、複製或下載 .sql 檔案。"
+}

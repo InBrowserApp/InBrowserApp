@@ -16419,6 +16419,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["parquet-viewer", "csv-editor"],
   },
   {
+    slug: "csv-to-sql-insert-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["developer"],
+    icon: "database",
+    tags: [
+      "csv",
+      "tsv",
+      "sql",
+      "insert",
+      "postgresql",
+      "sqlite",
+      "spreadsheet",
+      "database",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل CSV إلى أوامر ⁦SQL INSERT⁩",
+        description:
+          "حوّل بيانات CSV أو TSV إلى أوامر ⁦SQL INSERT⁩ لجدول موجود في PostgreSQL أو SQLite. عاين الناتج في متصفحك أو انسخه أو نزّله كملف ⁦.sql⁩.",
+      },
+      de: {
+        name: "CSV in SQL-INSERT-Anweisungen umwandeln",
+        description:
+          "Wandle CSV oder TSV in SQL-INSERT-Anweisungen für eine bestehende PostgreSQL- oder SQLite-Tabelle um. Prüfe und kopiere das Ergebnis im Browser oder lade es als .sql-Datei herunter.",
+      },
+      en: {
+        name: "CSV to SQL INSERT Converter",
+        description:
+          "Convert CSV or TSV to SQL INSERT statements for an existing PostgreSQL or SQLite table. Preview, copy, or download the .sql file in your browser.",
+      },
+      es: {
+        name: "Convertir CSV a SQL INSERT",
+        description:
+          "Convierte CSV o TSV en sentencias SQL INSERT para una tabla existente de PostgreSQL o SQLite. Previsualiza, copia o descarga el resultado como .sql en tu navegador.",
+      },
+      fr: {
+        name: "Convertir du CSV en SQL INSERT",
+        description:
+          "Convertissez du CSV ou du TSV en instructions SQL INSERT pour une table PostgreSQL ou SQLite existante. Affichez, copiez ou téléchargez le résultat au format .sql dans votre navigateur.",
+      },
+      he: {
+        name: "המרת CSV לפקודות ⁦SQL INSERT⁩",
+        description:
+          "המירו CSV או TSV לפקודות ⁦SQL INSERT⁩ עבור טבלה קיימת ב־PostgreSQL או ב־SQLite. בדפדפן אפשר להציג את התוצאה, להעתיק אותה או להוריד אותה כקובץ ⁦.sql⁩.",
+      },
+      hi: {
+        name: "CSV से SQL INSERT बनाएँ",
+        description:
+          "CSV या TSV से PostgreSQL या SQLite की मौजूदा टेबल के लिए SQL INSERT स्टेटमेंट बनाएँ। ब्राउज़र में नतीजा देखें, कॉपी करें या .sql फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konversi CSV ke SQL INSERT",
+        description:
+          "Konversi CSV atau TSV menjadi pernyataan SQL INSERT untuk tabel PostgreSQL atau SQLite yang sudah ada. Pratinjau, salin, atau unduh file .sql di browser.",
+      },
+      it: {
+        name: "Converti CSV in SQL INSERT",
+        description:
+          "Converti CSV o TSV in istruzioni SQL INSERT per una tabella PostgreSQL o SQLite esistente. Visualizza l’anteprima, copia il risultato o scarica il file .sql dal browser.",
+      },
+      ja: {
+        name: "CSVからSQL INSERTに変換",
+        description:
+          "CSVまたはTSVを、既存のPostgreSQLまたはSQLiteテーブル向けのSQL INSERT文に変換します。ブラウザでプレビュー、コピー、.sqlファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "CSV를 SQL INSERT로 변환",
+        description:
+          "CSV 또는 TSV를 기존 PostgreSQL이나 SQLite 테이블에 넣을 SQL INSERT 문으로 변환합니다. 브라우저에서 미리 보고 복사하거나 .sql 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Tukar CSV kepada SQL INSERT",
+        description:
+          "Tukar CSV atau TSV kepada pernyataan SQL INSERT untuk jadual PostgreSQL atau SQLite yang sedia ada. Pratonton, salin atau muat turun fail .sql dalam pelayar.",
+      },
+      nl: {
+        name: "CSV naar SQL INSERT omzetten",
+        description:
+          "Zet CSV of TSV om in SQL INSERT-instructies voor een bestaande PostgreSQL- of SQLite-tabel. Bekijk, kopieer of download het resultaat als .sql-bestand in je browser.",
+      },
+      no: {
+        name: "Konverter CSV til SQL INSERT",
+        description:
+          "Konverter CSV eller TSV til SQL INSERT-setninger for en eksisterende tabell i PostgreSQL eller SQLite. Forhåndsvis eller kopier resultatet, eller last ned en .sql-fil i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter CSV na polecenia SQL INSERT",
+        description:
+          "Konwertuj CSV lub TSV na polecenia SQL INSERT dla istniejącej tabeli PostgreSQL albo SQLite. Wyświetl podgląd, skopiuj wynik lub pobierz plik .sql w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de CSV para SQL INSERT",
+        description:
+          "Converta CSV ou TSV em comandos SQL INSERT para uma tabela existente no PostgreSQL ou SQLite. Visualize, copie ou baixe um arquivo .sql no navegador.",
+      },
+      ru: {
+        name: "Конвертер CSV в команды SQL INSERT",
+        description:
+          "Преобразуйте CSV или TSV в команды SQL INSERT для существующей таблицы PostgreSQL или SQLite. Просмотрите и скопируйте результат или скачайте файл .sql прямо в браузере.",
+      },
+      sv: {
+        name: "Omvandla CSV till SQL INSERT",
+        description:
+          "Omvandla CSV eller TSV till SQL INSERT-satser för en befintlig tabell i PostgreSQL eller SQLite. Förhandsgranska, kopiera eller ladda ner en .sql-fil i webbläsaren.",
+      },
+      th: {
+        name: "แปลง CSV เป็นคำสั่ง SQL INSERT",
+        description:
+          "แปลง CSV หรือ TSV เป็นคำสั่ง SQL INSERT สำหรับตาราง PostgreSQL หรือ SQLite ที่มีอยู่ ดูตัวอย่าง คัดลอก หรือดาวน์โหลดไฟล์ .sql ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "CSV’den SQL INSERT’e Dönüştürücü",
+        description:
+          "CSV veya TSV verilerini mevcut bir PostgreSQL ya da SQLite tablosu için SQL INSERT komutlarına dönüştürün. Sonucu tarayıcınızda önizleyin, kopyalayın veya .sql dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV sang SQL INSERT",
+        description:
+          "Chuyển CSV hoặc TSV thành câu lệnh SQL INSERT cho bảng PostgreSQL hoặc SQLite hiện có. Xem trước, sao chép hoặc tải tệp .sql ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CSV 转 SQL INSERT",
+        description:
+          "将 CSV 或 TSV 转换为现有 PostgreSQL 或 SQLite 表的 SQL INSERT 语句。在浏览器中预览、复制或下载 .sql 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 SQL INSERT",
+        description:
+          "將 CSV 或 TSV 轉換成寫入現有 PostgreSQL 或 SQLite 資料表的 SQL INSERT 語句。在瀏覽器中預覽、複製或下載 .sql 檔案。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data", "sql-workflow"],
+    relatedTools: [
+      "csv-editor",
+      "csv-excel-to-sqlite",
+      "sql-formatter-and-linter",
+    ],
+  },
+  {
     slug: "csv-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",
@@ -94951,6 +95091,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["columnar-data"],
     relatedTools: ["parquet-viewer", "csv-editor"],
+  },
+  "csv-to-sql-insert-converter": {
+    slug: "csv-to-sql-insert-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["developer"],
+    icon: "database",
+    tags: [
+      "csv",
+      "tsv",
+      "sql",
+      "insert",
+      "postgresql",
+      "sqlite",
+      "spreadsheet",
+      "database",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل CSV إلى أوامر ⁦SQL INSERT⁩",
+        description:
+          "حوّل بيانات CSV أو TSV إلى أوامر ⁦SQL INSERT⁩ لجدول موجود في PostgreSQL أو SQLite. عاين الناتج في متصفحك أو انسخه أو نزّله كملف ⁦.sql⁩.",
+      },
+      de: {
+        name: "CSV in SQL-INSERT-Anweisungen umwandeln",
+        description:
+          "Wandle CSV oder TSV in SQL-INSERT-Anweisungen für eine bestehende PostgreSQL- oder SQLite-Tabelle um. Prüfe und kopiere das Ergebnis im Browser oder lade es als .sql-Datei herunter.",
+      },
+      en: {
+        name: "CSV to SQL INSERT Converter",
+        description:
+          "Convert CSV or TSV to SQL INSERT statements for an existing PostgreSQL or SQLite table. Preview, copy, or download the .sql file in your browser.",
+      },
+      es: {
+        name: "Convertir CSV a SQL INSERT",
+        description:
+          "Convierte CSV o TSV en sentencias SQL INSERT para una tabla existente de PostgreSQL o SQLite. Previsualiza, copia o descarga el resultado como .sql en tu navegador.",
+      },
+      fr: {
+        name: "Convertir du CSV en SQL INSERT",
+        description:
+          "Convertissez du CSV ou du TSV en instructions SQL INSERT pour une table PostgreSQL ou SQLite existante. Affichez, copiez ou téléchargez le résultat au format .sql dans votre navigateur.",
+      },
+      he: {
+        name: "המרת CSV לפקודות ⁦SQL INSERT⁩",
+        description:
+          "המירו CSV או TSV לפקודות ⁦SQL INSERT⁩ עבור טבלה קיימת ב־PostgreSQL או ב־SQLite. בדפדפן אפשר להציג את התוצאה, להעתיק אותה או להוריד אותה כקובץ ⁦.sql⁩.",
+      },
+      hi: {
+        name: "CSV से SQL INSERT बनाएँ",
+        description:
+          "CSV या TSV से PostgreSQL या SQLite की मौजूदा टेबल के लिए SQL INSERT स्टेटमेंट बनाएँ। ब्राउज़र में नतीजा देखें, कॉपी करें या .sql फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konversi CSV ke SQL INSERT",
+        description:
+          "Konversi CSV atau TSV menjadi pernyataan SQL INSERT untuk tabel PostgreSQL atau SQLite yang sudah ada. Pratinjau, salin, atau unduh file .sql di browser.",
+      },
+      it: {
+        name: "Converti CSV in SQL INSERT",
+        description:
+          "Converti CSV o TSV in istruzioni SQL INSERT per una tabella PostgreSQL o SQLite esistente. Visualizza l’anteprima, copia il risultato o scarica il file .sql dal browser.",
+      },
+      ja: {
+        name: "CSVからSQL INSERTに変換",
+        description:
+          "CSVまたはTSVを、既存のPostgreSQLまたはSQLiteテーブル向けのSQL INSERT文に変換します。ブラウザでプレビュー、コピー、.sqlファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "CSV를 SQL INSERT로 변환",
+        description:
+          "CSV 또는 TSV를 기존 PostgreSQL이나 SQLite 테이블에 넣을 SQL INSERT 문으로 변환합니다. 브라우저에서 미리 보고 복사하거나 .sql 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Tukar CSV kepada SQL INSERT",
+        description:
+          "Tukar CSV atau TSV kepada pernyataan SQL INSERT untuk jadual PostgreSQL atau SQLite yang sedia ada. Pratonton, salin atau muat turun fail .sql dalam pelayar.",
+      },
+      nl: {
+        name: "CSV naar SQL INSERT omzetten",
+        description:
+          "Zet CSV of TSV om in SQL INSERT-instructies voor een bestaande PostgreSQL- of SQLite-tabel. Bekijk, kopieer of download het resultaat als .sql-bestand in je browser.",
+      },
+      no: {
+        name: "Konverter CSV til SQL INSERT",
+        description:
+          "Konverter CSV eller TSV til SQL INSERT-setninger for en eksisterende tabell i PostgreSQL eller SQLite. Forhåndsvis eller kopier resultatet, eller last ned en .sql-fil i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter CSV na polecenia SQL INSERT",
+        description:
+          "Konwertuj CSV lub TSV na polecenia SQL INSERT dla istniejącej tabeli PostgreSQL albo SQLite. Wyświetl podgląd, skopiuj wynik lub pobierz plik .sql w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de CSV para SQL INSERT",
+        description:
+          "Converta CSV ou TSV em comandos SQL INSERT para uma tabela existente no PostgreSQL ou SQLite. Visualize, copie ou baixe um arquivo .sql no navegador.",
+      },
+      ru: {
+        name: "Конвертер CSV в команды SQL INSERT",
+        description:
+          "Преобразуйте CSV или TSV в команды SQL INSERT для существующей таблицы PostgreSQL или SQLite. Просмотрите и скопируйте результат или скачайте файл .sql прямо в браузере.",
+      },
+      sv: {
+        name: "Omvandla CSV till SQL INSERT",
+        description:
+          "Omvandla CSV eller TSV till SQL INSERT-satser för en befintlig tabell i PostgreSQL eller SQLite. Förhandsgranska, kopiera eller ladda ner en .sql-fil i webbläsaren.",
+      },
+      th: {
+        name: "แปลง CSV เป็นคำสั่ง SQL INSERT",
+        description:
+          "แปลง CSV หรือ TSV เป็นคำสั่ง SQL INSERT สำหรับตาราง PostgreSQL หรือ SQLite ที่มีอยู่ ดูตัวอย่าง คัดลอก หรือดาวน์โหลดไฟล์ .sql ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "CSV’den SQL INSERT’e Dönüştürücü",
+        description:
+          "CSV veya TSV verilerini mevcut bir PostgreSQL ya da SQLite tablosu için SQL INSERT komutlarına dönüştürün. Sonucu tarayıcınızda önizleyin, kopyalayın veya .sql dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV sang SQL INSERT",
+        description:
+          "Chuyển CSV hoặc TSV thành câu lệnh SQL INSERT cho bảng PostgreSQL hoặc SQLite hiện có. Xem trước, sao chép hoặc tải tệp .sql ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CSV 转 SQL INSERT",
+        description:
+          "将 CSV 或 TSV 转换为现有 PostgreSQL 或 SQLite 表的 SQL INSERT 语句。在浏览器中预览、复制或下载 .sql 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 SQL INSERT",
+        description:
+          "將 CSV 或 TSV 轉換成寫入現有 PostgreSQL 或 SQLite 資料表的 SQL INSERT 語句。在瀏覽器中預覽、複製或下載 .sql 檔案。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data", "sql-workflow"],
+    relatedTools: [
+      "csv-editor",
+      "csv-excel-to-sqlite",
+      "sql-formatter-and-linter",
+    ],
   },
   "csv-to-xlsx-converter": {
     slug: "csv-to-xlsx-converter",

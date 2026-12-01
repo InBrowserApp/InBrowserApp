@@ -629,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "แปลง CSV เป็นคำสั่ง SQL INSERT",
+    slug: "csv-to-sql-insert-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "โปรแกรมแปลง CSV / TSV เป็น XLSX",
     slug: "csv-to-xlsx-converter",
   },
