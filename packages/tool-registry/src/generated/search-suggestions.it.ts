@@ -964,7 +964,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Gross Margin & Markup Calculator",
+    name: "Calcolatore di margine lordo e ricarico",
     slug: "gross-margin-markup-calculator",
   },
   {

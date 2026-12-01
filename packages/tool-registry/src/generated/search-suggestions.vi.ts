@@ -964,7 +964,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Gross Margin & Markup Calculator",
+    name: "Tính biên lợi nhuận gộp và tỷ lệ cộng giá",
     slug: "gross-margin-markup-calculator",
   },
   {

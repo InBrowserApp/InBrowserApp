@@ -1,6 +1,7 @@
 import { Decimal } from "decimal.js"
 
 const Amount = Decimal.clone({ precision: 1000 })
+const hundred = new Amount(100)
 export const pricingModes = [
   "sellingPrice",
   "targetMargin",
@@ -17,7 +18,7 @@ export function isValidPricingValue(value: Decimal, mode: PricingMode) {
     case "sellingPrice":
       return value.gte(0)
     case "targetMargin":
-      return value.lt(100)
+      return value.lt(hundred)
     case "targetMarkup":
       return value.gte(-100)
   }
@@ -30,9 +31,9 @@ export function calculatePricing(
 ) {
   const unroundedPrice =
     mode === "targetMargin"
-      ? cost.times(100).div(new Amount(100).minus(value))
+      ? cost.times(hundred).div(hundred.minus(value))
       : mode === "targetMarkup"
-        ? cost.times(new Amount(100).plus(value)).div(100)
+        ? cost.times(hundred.plus(value)).div(hundred)
         : value
   const price =
     mode === "sellingPrice"

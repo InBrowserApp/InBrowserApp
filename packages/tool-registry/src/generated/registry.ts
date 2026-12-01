@@ -25186,10 +25186,50 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     icon: "chart-no-axes-column-increasing",
     tags: ["gross margin", "markup", "gross profit", "selling price", "cost"],
     locales: {
+      ar: {
+        name: "حاسبة هامش الربح الإجمالي ونسبة الزيادة على التكلفة",
+        description:
+          "احسب الربح الإجمالي وهامش الربح ونسبة الزيادة من تكلفة الوحدة وسعر بيعها. اعرف الحد الأدنى لسعر البيع لتحقيق هامش أو نسبة زيادة مستهدفة.",
+      },
+      de: {
+        name: "Rechner für Bruttomarge und Aufschlag",
+        description:
+          "Vergleiche Bruttogewinn, Bruttomarge und Aufschlag anhand von Stückkosten und Verkaufspreis. Berechne den Mindestpreis für eine gewünschte Marge oder einen Aufschlag.",
+      },
       en: {
         name: "Gross Margin & Markup Calculator",
         description:
           "Compare gross profit, margin, and markup from unit cost and selling price. Calculate the minimum selling price for a target gross margin or markup.",
+      },
+      es: {
+        name: "Calculadora de margen bruto y recargo sobre coste",
+        description:
+          "Calcula el beneficio bruto, el margen y el recargo sobre coste a partir del coste unitario y el precio de venta. Obtén el precio mínimo para alcanzar tu margen o recargo objetivo.",
+      },
+      fr: {
+        name: "Calculateur de taux de marque et de taux de marge",
+        description:
+          "Calculez la marge brute, le taux de marque et le taux de marge à partir du coût unitaire et du prix de vente. Trouvez le prix de vente minimum pour atteindre le taux visé.",
+      },
+      he: {
+        name: "מחשבון שיעור רווח גולמי ותוספת על העלות",
+        description:
+          "חשבו רווח גולמי, שיעור רווח ותוספת על העלות לפי עלות ליחידה ומחיר מכירה. מצאו את מחיר המכירה המזערי לשיעור הרווח או לתוספת הרצויים.",
+      },
+      hi: {
+        name: "सकल लाभ मार्जिन और मार्कअप कैलकुलेटर",
+        description:
+          "प्रति इकाई लागत और बिक्री मूल्य से सकल लाभ, सकल लाभ मार्जिन और मार्कअप निकालें। मनचाहे मार्जिन या मार्कअप के लिए न्यूनतम बिक्री मूल्य जानें।",
+      },
+      id: {
+        name: "Kalkulator Margin Laba Kotor dan Markup",
+        description:
+          "Hitung laba kotor, margin, dan markup dari harga pokok per unit dan harga jual. Temukan harga jual minimum untuk mencapai target margin laba kotor atau markup.",
+      },
+      it: {
+        name: "Calcolatore di margine lordo e ricarico",
+        description:
+          "Calcola l’utile lordo, il margine e il ricarico dal costo unitario e dal prezzo di vendita. Trova il prezzo di vendita minimo per raggiungere il margine o il ricarico desiderato.",
       },
       ja: {
         name: "粗利率・マークアップ率計算",
@@ -25200,6 +25240,56 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         name: "마진율·마크업 계산기",
         description:
           "개당 원가와 판매가로 매출총이익, 마진율, 마크업률을 비교하고 목표 비율을 달성하는 최소 판매가를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Margin Untung Kasar dan Tokokan",
+        description:
+          "Kira untung kasar, margin, dan tokokan daripada kos seunit serta harga jualan. Cari harga jualan minimum bagi margin untung kasar atau tokokan sasaran.",
+      },
+      nl: {
+        name: "Brutomarge en opslag berekenen",
+        description:
+          "Vergelijk brutowinst, brutomarge en opslag op basis van kostprijs en verkoopprijs per stuk. Bereken de minimale verkoopprijs voor een gewenste marge of opslag.",
+      },
+      no: {
+        name: "Beregn bruttomargin og påslag",
+        description:
+          "Sammenlign bruttofortjeneste, bruttomargin og påslag ut fra kostpris og salgspris per enhet. Beregn laveste salgspris for en ønsket margin eller et ønsket påslag.",
+      },
+      pl: {
+        name: "Kalkulator marży brutto i narzutu",
+        description:
+          "Oblicz zysk brutto, marżę i narzut na podstawie kosztu jednostkowego i ceny sprzedaży. Wyznacz minimalną cenę dla docelowej marży lub narzutu.",
+      },
+      pt: {
+        name: "Calculadora de margem bruta e markup",
+        description:
+          "Calcule o lucro bruto, a margem e o markup percentual a partir do custo unitário e do preço de venda. Encontre o preço de venda mínimo para atingir a margem ou o markup desejado.",
+      },
+      ru: {
+        name: "Калькулятор валовой маржи и наценки",
+        description:
+          "Рассчитайте валовую прибыль, маржу и наценку по себестоимости и цене продажи. Найдите минимальную цену для заданной валовой маржи или наценки.",
+      },
+      sv: {
+        name: "Räkna ut bruttomarginal och pålägg",
+        description:
+          "Jämför bruttovinst, bruttomarginal och pålägg utifrån styckkostnad och försäljningspris. Räkna ut lägsta försäljningspris för en viss marginal eller ett visst pålägg.",
+      },
+      th: {
+        name: "คำนวณอัตรากำไรขั้นต้นและมาร์กอัป",
+        description:
+          "คำนวณกำไรขั้นต้น อัตรากำไรขั้นต้น และมาร์กอัปจากต้นทุนต่อหน่วยกับราคาขาย หาราคาขายขั้นต่ำจากอัตรากำไรขั้นต้นหรืออัตราบวกเพิ่มที่ต้องการ",
+      },
+      tr: {
+        name: "Brüt Kâr Marjı ve Markup Hesaplayıcı",
+        description:
+          "Birim maliyet ve satış fiyatından brüt kârı, brüt kâr marjını ve maliyet üstü kâr oranını hesaplayın. Hedef marj veya markup için en düşük satış fiyatını bulun.",
+      },
+      vi: {
+        name: "Tính biên lợi nhuận gộp và tỷ lệ cộng giá",
+        description:
+          "Tính lãi gộp, biên lợi nhuận gộp và tỷ lệ cộng giá từ giá vốn mỗi đơn vị và giá bán. Tìm giá bán tối thiểu theo tỷ lệ mục tiêu.",
       },
       "zh-CN": {
         name: "毛利率与加价率计算器",
@@ -95536,10 +95626,50 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     icon: "chart-no-axes-column-increasing",
     tags: ["gross margin", "markup", "gross profit", "selling price", "cost"],
     locales: {
+      ar: {
+        name: "حاسبة هامش الربح الإجمالي ونسبة الزيادة على التكلفة",
+        description:
+          "احسب الربح الإجمالي وهامش الربح ونسبة الزيادة من تكلفة الوحدة وسعر بيعها. اعرف الحد الأدنى لسعر البيع لتحقيق هامش أو نسبة زيادة مستهدفة.",
+      },
+      de: {
+        name: "Rechner für Bruttomarge und Aufschlag",
+        description:
+          "Vergleiche Bruttogewinn, Bruttomarge und Aufschlag anhand von Stückkosten und Verkaufspreis. Berechne den Mindestpreis für eine gewünschte Marge oder einen Aufschlag.",
+      },
       en: {
         name: "Gross Margin & Markup Calculator",
         description:
           "Compare gross profit, margin, and markup from unit cost and selling price. Calculate the minimum selling price for a target gross margin or markup.",
+      },
+      es: {
+        name: "Calculadora de margen bruto y recargo sobre coste",
+        description:
+          "Calcula el beneficio bruto, el margen y el recargo sobre coste a partir del coste unitario y el precio de venta. Obtén el precio mínimo para alcanzar tu margen o recargo objetivo.",
+      },
+      fr: {
+        name: "Calculateur de taux de marque et de taux de marge",
+        description:
+          "Calculez la marge brute, le taux de marque et le taux de marge à partir du coût unitaire et du prix de vente. Trouvez le prix de vente minimum pour atteindre le taux visé.",
+      },
+      he: {
+        name: "מחשבון שיעור רווח גולמי ותוספת על העלות",
+        description:
+          "חשבו רווח גולמי, שיעור רווח ותוספת על העלות לפי עלות ליחידה ומחיר מכירה. מצאו את מחיר המכירה המזערי לשיעור הרווח או לתוספת הרצויים.",
+      },
+      hi: {
+        name: "सकल लाभ मार्जिन और मार्कअप कैलकुलेटर",
+        description:
+          "प्रति इकाई लागत और बिक्री मूल्य से सकल लाभ, सकल लाभ मार्जिन और मार्कअप निकालें। मनचाहे मार्जिन या मार्कअप के लिए न्यूनतम बिक्री मूल्य जानें।",
+      },
+      id: {
+        name: "Kalkulator Margin Laba Kotor dan Markup",
+        description:
+          "Hitung laba kotor, margin, dan markup dari harga pokok per unit dan harga jual. Temukan harga jual minimum untuk mencapai target margin laba kotor atau markup.",
+      },
+      it: {
+        name: "Calcolatore di margine lordo e ricarico",
+        description:
+          "Calcola l’utile lordo, il margine e il ricarico dal costo unitario e dal prezzo di vendita. Trova il prezzo di vendita minimo per raggiungere il margine o il ricarico desiderato.",
       },
       ja: {
         name: "粗利率・マークアップ率計算",
@@ -95550,6 +95680,56 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         name: "마진율·마크업 계산기",
         description:
           "개당 원가와 판매가로 매출총이익, 마진율, 마크업률을 비교하고 목표 비율을 달성하는 최소 판매가를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Margin Untung Kasar dan Tokokan",
+        description:
+          "Kira untung kasar, margin, dan tokokan daripada kos seunit serta harga jualan. Cari harga jualan minimum bagi margin untung kasar atau tokokan sasaran.",
+      },
+      nl: {
+        name: "Brutomarge en opslag berekenen",
+        description:
+          "Vergelijk brutowinst, brutomarge en opslag op basis van kostprijs en verkoopprijs per stuk. Bereken de minimale verkoopprijs voor een gewenste marge of opslag.",
+      },
+      no: {
+        name: "Beregn bruttomargin og påslag",
+        description:
+          "Sammenlign bruttofortjeneste, bruttomargin og påslag ut fra kostpris og salgspris per enhet. Beregn laveste salgspris for en ønsket margin eller et ønsket påslag.",
+      },
+      pl: {
+        name: "Kalkulator marży brutto i narzutu",
+        description:
+          "Oblicz zysk brutto, marżę i narzut na podstawie kosztu jednostkowego i ceny sprzedaży. Wyznacz minimalną cenę dla docelowej marży lub narzutu.",
+      },
+      pt: {
+        name: "Calculadora de margem bruta e markup",
+        description:
+          "Calcule o lucro bruto, a margem e o markup percentual a partir do custo unitário e do preço de venda. Encontre o preço de venda mínimo para atingir a margem ou o markup desejado.",
+      },
+      ru: {
+        name: "Калькулятор валовой маржи и наценки",
+        description:
+          "Рассчитайте валовую прибыль, маржу и наценку по себестоимости и цене продажи. Найдите минимальную цену для заданной валовой маржи или наценки.",
+      },
+      sv: {
+        name: "Räkna ut bruttomarginal och pålägg",
+        description:
+          "Jämför bruttovinst, bruttomarginal och pålägg utifrån styckkostnad och försäljningspris. Räkna ut lägsta försäljningspris för en viss marginal eller ett visst pålägg.",
+      },
+      th: {
+        name: "คำนวณอัตรากำไรขั้นต้นและมาร์กอัป",
+        description:
+          "คำนวณกำไรขั้นต้น อัตรากำไรขั้นต้น และมาร์กอัปจากต้นทุนต่อหน่วยกับราคาขาย หาราคาขายขั้นต่ำจากอัตรากำไรขั้นต้นหรืออัตราบวกเพิ่มที่ต้องการ",
+      },
+      tr: {
+        name: "Brüt Kâr Marjı ve Markup Hesaplayıcı",
+        description:
+          "Birim maliyet ve satış fiyatından brüt kârı, brüt kâr marjını ve maliyet üstü kâr oranını hesaplayın. Hedef marj veya markup için en düşük satış fiyatını bulun.",
+      },
+      vi: {
+        name: "Tính biên lợi nhuận gộp và tỷ lệ cộng giá",
+        description:
+          "Tính lãi gộp, biên lợi nhuận gộp và tỷ lệ cộng giá từ giá vốn mỗi đơn vị và giá bán. Tìm giá bán tối thiểu theo tỷ lệ mục tiêu.",
       },
       "zh-CN": {
         name: "毛利率与加价率计算器",

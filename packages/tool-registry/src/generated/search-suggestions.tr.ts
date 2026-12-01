@@ -964,7 +964,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Gross Margin & Markup Calculator",
+    name: "Brüt Kâr Marjı ve Markup Hesaplayıcı",
     slug: "gross-margin-markup-calculator",
   },
   {

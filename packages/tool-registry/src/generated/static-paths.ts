@@ -17667,7 +17667,39 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "gross-margin-markup-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "de",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
     language: "en",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "es",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "he",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "id",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "it",
   },
   {
     slug: "gross-margin-markup-calculator",
@@ -17676,6 +17708,46 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   {
     slug: "gross-margin-markup-calculator",
     language: "ko",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "no",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "th",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "vi",
   },
   {
     slug: "gross-margin-markup-calculator",

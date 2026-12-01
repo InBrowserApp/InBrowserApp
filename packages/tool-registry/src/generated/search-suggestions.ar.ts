@@ -964,7 +964,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Gross Margin & Markup Calculator",
+    name: "حاسبة هامش الربح الإجمالي ونسبة الزيادة على التكلفة",
     slug: "gross-margin-markup-calculator",
   },
   {

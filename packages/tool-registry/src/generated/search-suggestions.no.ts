@@ -964,7 +964,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Gross Margin & Markup Calculator",
+    name: "Beregn bruttomargin og påslag",
     slug: "gross-margin-markup-calculator",
   },
   {

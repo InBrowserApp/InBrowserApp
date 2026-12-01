@@ -964,7 +964,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Gross Margin & Markup Calculator",
+    name: "Brutomarge en opslag berekenen",
     slug: "gross-margin-markup-calculator",
   },
   {

@@ -964,7 +964,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Gross Margin & Markup Calculator",
+    name: "सकल लाभ मार्जिन और मार्कअप कैलकुलेटर",
     slug: "gross-margin-markup-calculator",
   },
   {

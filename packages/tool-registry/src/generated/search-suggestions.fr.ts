@@ -964,7 +964,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Gross Margin & Markup Calculator",
+    name: "Calculateur de taux de marque et de taux de marge",
     slug: "gross-margin-markup-calculator",
   },
   {

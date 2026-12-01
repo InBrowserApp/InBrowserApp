@@ -964,7 +964,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Gross Margin & Markup Calculator",
+    name: "מחשבון שיעור רווח גולמי ותוספת על העלות",
     slug: "gross-margin-markup-calculator",
   },
   {

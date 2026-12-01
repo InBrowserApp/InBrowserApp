@@ -18,9 +18,48 @@ import type englishMessages from "./messages/en.json"
 
 export type Messages = typeof englishMessages
 
+const scientificThreshold = "1e18"
+const scientificDigits = 6
+
 function readDecimal(input: string, lang: string) {
   const result = parseDecimalText(input, lang)
   return result.kind === "valid" ? decimal(result.value) : null
+}
+
+function formatDecimal(format: Intl.NumberFormat, value: Decimal) {
+  // Intl accepts decimal strings and preserves their precision.
+  return (format.format as (value: string | number) => string)(value.toString())
+}
+
+function formatMetric(
+  lang: string,
+  value: Decimal,
+  style: "decimal" | "percent"
+) {
+  if (!Number.isFinite(value.toNumber())) {
+    return style === "percent"
+      ? value.times(100).toExponential(scientificDigits - 1) + "%"
+      : value.toExponential(scientificDigits - 1)
+  }
+
+  const magnitude = value.abs()
+  const small = !magnitude.isZero() && magnitude.lt("0.0001")
+  const scientific =
+    magnitude.gte(scientificThreshold) || (small && magnitude.lt("1e-8"))
+  const options: Intl.NumberFormatOptions =
+    small || scientific
+      ? {
+          maximumSignificantDigits: scientificDigits,
+          notation: scientific ? "scientific" : "standard",
+        }
+      : style === "percent"
+        ? { maximumFractionDigits: 2 }
+        : { minimumFractionDigits: 2, maximumFractionDigits: 4 }
+
+  return formatDecimal(
+    new Intl.NumberFormat(lang, { style, ...options }),
+    value
+  )
 }
 
 function GrossMarginMarkupCalculator({
@@ -60,37 +99,53 @@ function GrossMarginMarkupCalculator({
   const valueError =
     values[mode].trim() && !validValue ? valueErrors[mode] : null
 
-  const moneyFormat = new Intl.NumberFormat(lang, {
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 4,
-  })
-  const percentFormat = new Intl.NumberFormat(lang, {
-    style: "percent",
-    maximumFractionDigits: 2,
-  })
-  const copyFormat = new Intl.NumberFormat(lang, {
-    useGrouping: false,
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2,
-  })
-  // Intl accepts decimal strings and preserves their precision.
-  const formatDecimal = (format: Intl.NumberFormat, value: Decimal) =>
-    (format.format as (value: string) => string)(value.toString())
+  const fields = [
+    {
+      key: "cost",
+      label: messages.unitCost,
+      value: costInput,
+      error: costError,
+      change: setCostInput,
+    },
+    {
+      key: "value",
+      label: messages[mode],
+      value: values[mode],
+      error: valueError,
+      change: (input: string) =>
+        setValues((previous) => ({ ...previous, [mode]: input })),
+    },
+  ]
+  const targetPrice = findingPrice ? result?.price : undefined
+  const approximatePrice =
+    targetPrice?.gte(scientificThreshold) && targetPrice.sd() > scientificDigits
+  const copyPrice =
+    targetPrice &&
+    (Number.isFinite(targetPrice.toNumber())
+      ? formatDecimal(
+          new Intl.NumberFormat(lang, {
+            useGrouping: false,
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2,
+          }),
+          targetPrice
+        )
+      : targetPrice.toFixed(2))
   const metrics = result && [
     {
       label: result.profit.lt(0) ? messages.grossLoss : messages.grossProfit,
-      value: formatDecimal(moneyFormat, result.profit),
+      value: formatMetric(lang, result.profit, "decimal"),
       loss: result.profit.lt(0),
     },
     {
       label: messages.grossMargin,
-      value: result.margin ? formatDecimal(percentFormat, result.margin) : "—",
+      value: result.margin ? formatMetric(lang, result.margin, "percent") : "—",
       basis: result.margin ? messages.marginBasis : messages.zeroPrice,
       loss: result.margin?.lt(0),
     },
     {
       label: messages.markup,
-      value: result.markup ? formatDecimal(percentFormat, result.markup) : "—",
+      value: result.markup ? formatMetric(lang, result.markup, "percent") : "—",
       basis: result.markup ? messages.markupBasis : messages.zeroCost,
       loss: result.markup?.lt(0),
     },
@@ -117,49 +172,36 @@ function GrossMarginMarkupCalculator({
           </select>
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
-          <div className="grid min-w-0 content-start gap-2">
-            <Label htmlFor={id + "-cost"}>{messages.unitCost}</Label>
-            <Input
-              id={id + "-cost"}
-              className="h-11"
-              dir="ltr"
-              inputMode="decimal"
-              value={costInput}
-              aria-invalid={costError ? true : undefined}
-              aria-describedby={costError ? id + "-cost-error" : undefined}
-              onChange={(event) => setCostInput(event.currentTarget.value)}
-            />
-            {costError && (
-              <p id={id + "-cost-error"} className="text-sm text-destructive">
-                {costError}
-              </p>
-            )}
-          </div>
-          <div className="grid min-w-0 content-start gap-2">
-            <Label htmlFor={id + "-value"}>{messages[mode]}</Label>
-            <Input
-              id={id + "-value"}
-              className="h-11"
-              dir="ltr"
-              inputMode="decimal"
-              value={values[mode]}
-              aria-invalid={valueError ? true : undefined}
-              aria-describedby={valueError ? id + "-value-error" : undefined}
-              onChange={(event) => {
-                const input = event.currentTarget.value
-                setValues((previous) => ({ ...previous, [mode]: input }))
-              }}
-            />
-            {valueError && (
-              <p id={id + "-value-error"} className="text-sm text-destructive">
-                {valueError}
-              </p>
-            )}
-          </div>
+          {fields.map(({ key, label, value: input, error, change }) => {
+            const fieldId = id + "-" + key
+            return (
+              <div key={key} className="grid min-w-0 content-start gap-2">
+                <Label htmlFor={fieldId}>{label}</Label>
+                <Input
+                  id={fieldId}
+                  className="h-11"
+                  dir="ltr"
+                  inputMode="decimal"
+                  value={input}
+                  aria-invalid={error ? true : undefined}
+                  aria-describedby={error ? fieldId + "-error" : undefined}
+                  onChange={(event) => change(event.currentTarget.value)}
+                />
+                {error && (
+                  <p
+                    id={fieldId + "-error"}
+                    className="text-sm text-destructive"
+                  >
+                    {error}
+                  </p>
+                )}
+              </div>
+            )
+          })}
         </div>
       </section>
       <section className="grid min-w-0 gap-4 rounded-xl border bg-muted/40 p-4 sm:p-6">
-        {findingPrice && result && (
+        {targetPrice && copyPrice && (
           <div className="grid gap-2 border-b pb-4">
             <div className="flex flex-wrap items-start justify-between gap-2">
               <div className="min-w-0" role="status">
@@ -167,11 +209,14 @@ function GrossMarginMarkupCalculator({
                   {messages.minimumPrice}
                 </p>
                 <p className="font-heading text-3xl font-semibold [overflow-wrap:anywhere] tabular-nums">
-                  <bdi>{formatDecimal(moneyFormat, result.price)}</bdi>
+                  <bdi>
+                    {approximatePrice && "≈"}
+                    {formatMetric(lang, targetPrice, "decimal")}
+                  </bdi>
                 </p>
               </div>
               <ToolCopyButton
-                value={formatDecimal(copyFormat, result.price)}
+                value={copyPrice}
                 copyLabel={messages.copyPrice}
                 copiedLabel={messages.copied}
                 failedLabel={messages.copyFailed}
@@ -188,7 +233,10 @@ function GrossMarginMarkupCalculator({
           {metrics ? (
             <dl className="grid grid-cols-2 gap-x-4 gap-y-4 sm:grid-cols-3">
               {metrics.map(({ label, value: text, basis, loss }) => (
-                <div key={label} className="min-w-0">
+                <div
+                  key={label}
+                  className="min-w-0 first:col-span-2 sm:first:col-span-1"
+                >
                   <dt className="text-sm text-muted-foreground">{label}</dt>
                   <dd className="mt-1">
                     <span

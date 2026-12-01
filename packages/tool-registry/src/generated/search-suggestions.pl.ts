@@ -964,7 +964,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Gross Margin & Markup Calculator",
+    name: "Kalkulator marży brutto i narzutu",
     slug: "gross-margin-markup-calculator",
   },
   {
