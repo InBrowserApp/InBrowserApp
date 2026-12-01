@@ -1,0 +1,23 @@
+{
+  "input": "JSON Schema",
+  "paste": "粘贴 JSON Schema…",
+  "open": "打开文件",
+  "example": "加载示例",
+  "clear": "清空",
+  "generate": "生成示例",
+  "generating": "正在生成…",
+  "output": "JSON 示例",
+  "empty": "生成的示例将显示在这里。",
+  "valid": "示例符合规范",
+  "copy": "复制 JSON",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "download": "下载 JSON",
+  "readError": "无法读取文件。请打开 UTF-8 文件或粘贴规范。",
+  "invalidJson": "请修正规范中的 JSON 语法后重试。",
+  "invalidSchema": "请检查规范关键字，并确保所有引用都能在当前文档中解析。",
+  "numberPrecision": "规范中包含会被舍入的数字：{value}。请使用位数较少的数字或将其表示为字符串。",
+  "unsupportedDraft": "请使用 JSON Schema Draft 7 或 2020-12 规范。",
+  "noExample": "未找到符合规范的示例。请检查约束条件或再次生成。",
+  "failed": "生成已停止。请使用较小的规范重试。"
+}

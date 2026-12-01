@@ -1404,6 +1404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON Schema로 JSON 예제 생성",
+    slug: "json-schema-example-generator",
+  },
+  {
+    category: "json",
     name: "JSON 스키마 생성기",
     slug: "json-schema-generator",
   },

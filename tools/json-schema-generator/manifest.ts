@@ -5,5 +5,9 @@ export const tool = defineTool({
   icon: "braces",
   tags: ["json", "schema", "generator", "developer"],
   relatedGroups: ["json-schema"],
-  relatedTools: ["json-schema-validator", "json-to-typescript-zod"],
+  relatedTools: [
+    "json-schema-example-generator",
+    "json-schema-validator",
+    "json-to-typescript-zod",
+  ],
 })

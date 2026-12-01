@@ -1,0 +1,23 @@
+{
+  "input": "JSON-skjema",
+  "paste": "Lim inn et JSON-skjema …",
+  "open": "Åpne fil",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "generate": "Generer eksempel",
+  "generating": "Genererer …",
+  "output": "JSON-eksempel",
+  "empty": "Det genererte eksemplet vises her.",
+  "valid": "Eksemplet samsvarer med skjemaet",
+  "copy": "Kopier JSON",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "download": "Last ned JSON",
+  "readError": "Kunne ikke lese filen. Åpne en UTF-8-fil eller lim inn skjemaet.",
+  "invalidJson": "Rett JSON-syntaksen i skjemaet og prøv på nytt.",
+  "invalidSchema": "Kontroller nøkkelordene i skjemaet, og sjekk at alle referanser peker til innhold i samme dokument.",
+  "numberPrecision": "Tallet {value} i dette skjemaet ville blitt avrundet. Bruk et tall med færre sifre, eller skriv verdien som en streng.",
+  "unsupportedDraft": "Bruk JSON Schema Draft 7 eller 2020-12.",
+  "noExample": "Fant ikke et eksempel som samsvarer med skjemaet. Kontroller kravene, eller prøv å generere et eksempel på nytt.",
+  "failed": "Genereringen stoppet. Prøv på nytt med et mindre skjema."
+}

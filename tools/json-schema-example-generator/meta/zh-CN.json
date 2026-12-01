@@ -1,0 +1,4 @@
+{
+  "name": "JSON Schema 示例生成器",
+  "description": "根据 JSON Schema 在浏览器中生成并验证 JSON 示例。粘贴或打开 Draft 7 或 2020-12 规范，然后复制或下载结果。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON SchemaからJSONサンプルを生成",
+  "description": "JSON SchemaからJSONサンプルをブラウザ内で生成し、検証します。Draft 7または2020-12のスキーマを貼り付けるか開いて、結果をコピーまたはダウンロードできます。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generator przykładów JSON ze schematu",
+  "description": "Generuj przykładowe dane JSON na podstawie JSON Schema i sprawdzaj ich zgodność w przeglądarce. Wklej lub otwórz schemat Draft 7 albo 2020-12, a następnie skopiuj lub pobierz wynik."
+}

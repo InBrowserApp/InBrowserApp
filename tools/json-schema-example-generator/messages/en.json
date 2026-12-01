@@ -1,0 +1,23 @@
+{
+  "input": "JSON Schema",
+  "paste": "Paste a JSON Schema…",
+  "open": "Open file",
+  "example": "Load example",
+  "clear": "Clear",
+  "generate": "Generate example",
+  "generating": "Generating…",
+  "output": "Example JSON",
+  "empty": "Your example will appear here.",
+  "valid": "Example matches the schema",
+  "copy": "Copy JSON",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "download": "Download JSON",
+  "readError": "Could not read the file. Open a UTF-8 file or paste the schema.",
+  "invalidJson": "Fix the JSON syntax in the schema and try again.",
+  "invalidSchema": "Check the schema keywords and make sure all references resolve within this document.",
+  "numberPrecision": "The number {value} in this schema would be rounded. Use a number with fewer digits or represent it as a string.",
+  "unsupportedDraft": "Use a JSON Schema Draft 7 or 2020-12 schema.",
+  "noExample": "No matching example was found. Review the constraints or try generating again.",
+  "failed": "Generation stopped. Try again with a smaller schema."
+}

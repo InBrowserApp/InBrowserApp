@@ -1,0 +1,4 @@
+{
+  "name": "Buat contoh JSON dari JSON Schema",
+  "description": "Buat contoh JSON dari JSON Schema dan validasi hasilnya di browser. Tempel atau buka skema Draft 7 atau 2020-12, lalu salin atau unduh JSON."
+}

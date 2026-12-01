@@ -1,0 +1,4 @@
+{
+  "name": "Tạo JSON mẫu từ JSON Schema",
+  "description": "Tạo JSON mẫu từ JSON Schema và kiểm tra kết quả ngay trong trình duyệt. Dán hoặc mở schema Draft 7 hay 2020-12, rồi sao chép hoặc tải JSON."
+}

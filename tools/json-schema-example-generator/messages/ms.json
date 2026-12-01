@@ -1,0 +1,23 @@
+{
+  "input": "JSON Schema",
+  "paste": "Tampal JSON Schema…",
+  "open": "Buka fail",
+  "example": "Guna contoh skema",
+  "clear": "Kosongkan",
+  "generate": "Jana contoh JSON",
+  "generating": "Sedang menjana…",
+  "output": "Contoh JSON",
+  "empty": "Contoh JSON akan dipaparkan di sini.",
+  "valid": "Contoh menepati skema",
+  "copy": "Salin JSON",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Muat turun JSON",
+  "readError": "Fail tidak dapat dibaca. Buka fail UTF-8 atau tampal skema.",
+  "invalidJson": "Betulkan sintaks JSON dalam skema dan cuba lagi.",
+  "invalidSchema": "Semak kata kunci skema dan pastikan semua rujukan menghala ke bahagian dalam dokumen ini.",
+  "numberPrecision": "Nombor {value} dalam skema ini akan dibundarkan. Gunakan nombor dengan bilangan digit yang lebih sedikit atau nyatakan nilainya sebagai rentetan.",
+  "unsupportedDraft": "Gunakan JSON Schema Draft 7 atau 2020-12.",
+  "noExample": "Tiada contoh yang menepati skema ditemui. Semak kekangan atau cuba jana semula.",
+  "failed": "Penjanaan terhenti. Cuba lagi dengan skema yang lebih kecil."
+}

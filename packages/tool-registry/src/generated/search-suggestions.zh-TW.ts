@@ -1404,6 +1404,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON Schema 範例產生器",
+    slug: "json-schema-example-generator",
+  },
+  {
+    category: "json",
     name: "JSON Schema 產生器",
     slug: "json-schema-generator",
   },

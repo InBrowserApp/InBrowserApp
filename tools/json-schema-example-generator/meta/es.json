@@ -1,0 +1,4 @@
+{
+  "name": "Generador de ejemplos JSON a partir de JSON Schema",
+  "description": "Genera y valida ejemplos JSON a partir de un JSON Schema en tu navegador. Pega o abre un esquema Draft 7 o 2020-12 y copia o descarga el resultado."
+}
