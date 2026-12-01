@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aes-encryptor",
   },
   {
+    category: "web",
+    name: "Cifra e decifra file age",
+    slug: "age-file-encryption",
+  },
+  {
     category: "image",
     name: "Ingrandire immagini con l’IA",
     slug: "ai-image-upscaler",

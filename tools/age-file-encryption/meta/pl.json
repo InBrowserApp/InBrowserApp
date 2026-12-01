@@ -1,0 +1,4 @@
+{
+  "name": "Szyfrowanie i odszyfrowywanie plików age",
+  "description": "Szyfruj i odszyfrowuj pliki .age za pomocą frazy hasła lub natywnych kluczy age. Otwieraj binarne i tekstowo kodowane pliki age oraz pobieraj wynik w przeglądarce."
+}

@@ -88,6 +88,7 @@ export {
   Link2,
   LoaderCircle,
   Lock,
+  LockOpen,
   List,
   ListTree,
   ListMusic,

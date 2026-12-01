@@ -1729,6 +1729,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["aes-decryptor"],
   },
   {
+    slug: "age-file-encryption",
+    category: "web",
+    icon: "lock",
+    tags: [
+      "age",
+      "file",
+      "encryption",
+      "decryption",
+      "passphrase",
+      "X25519",
+      "recipient",
+      "scrypt",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "تشفير ملفات age وفك تشفيرها",
+        description:
+          "شفّر ملفات .age وفك تشفيرها بعبارة مرور أو مفاتيح age الأصلية. افتح ملفات age الثنائية أو بترميز ASCII armored ونزّل النتيجة من متصفحك.",
+      },
+      de: {
+        name: "age-Dateien verschlüsseln und entschlüsseln",
+        description:
+          "Verschlüssele und entschlüssele .age-Dateien mit einer Passphrase oder nativen age-Schlüsseln. Öffne binäre und ASCII-armierte age-Dateien und lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "age File Encryption and Decryption",
+        description:
+          "Encrypt and decrypt .age files using a passphrase or native age keys. Open binary and ASCII-armored age files, then download the result from your browser.",
+      },
+      es: {
+        name: "Cifrar y descifrar archivos age",
+        description:
+          "Cifra y descifra archivos .age con una frase de contraseña o claves age nativas. Abre archivos age binarios o con armadura ASCII y descarga el resultado en el navegador.",
+      },
+      fr: {
+        name: "Chiffrer et déchiffrer des fichiers age",
+        description:
+          "Chiffrez et déchiffrez des fichiers .age avec une phrase de passe ou des clés age natives. Ouvrez les fichiers age binaires ou ASCII armés et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "הצפנה ופענוח של קובצי age",
+        description:
+          "הצפינו ופענחו קובצי .age באמצעות ביטוי סיסמה או מפתחות age מקוריים. פתחו קובצי age בינאריים או בפורמט ASCII armored והורידו את התוצאה מהדפדפן.",
+      },
+      hi: {
+        name: "age फ़ाइल एन्क्रिप्शन और डिक्रिप्शन",
+        description:
+          ".age फ़ाइलों को पासफ़्रेज़ या मूल age कुंजियों से एन्क्रिप्ट और डिक्रिप्ट करें। बाइनरी और ASCII-armored age फ़ाइलें खोलें और ब्राउज़र से परिणाम डाउनलोड करें।",
+      },
+      id: {
+        name: "Enkripsi dan Dekripsi Berkas age",
+        description:
+          "Enkripsi dan dekripsi berkas .age dengan frasa sandi atau kunci age asli. Buka berkas age biner dan ASCII-armored, lalu unduh hasilnya dari peramban.",
+      },
+      it: {
+        name: "Cifra e decifra file age",
+        description:
+          "Cifra e decifra file .age con una frase segreta o chiavi age native. Apri file age binari o con armatura ASCII e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "ageファイルの暗号化と復号",
+        description:
+          "パスフレーズまたはage固有の鍵で.ageファイルを暗号化・復号します。バイナリ形式とASCII形式のageファイルを開き、結果をブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "age 파일 암호화 및 복호화",
+        description:
+          "암호 구문 또는 기본 age 키로 .age 파일을 암호화하고 복호화합니다. 바이너리 및 ASCII 아머 형식의 age 파일을 열고 결과를 브라우저에서 다운로드하세요.",
+      },
+      ms: {
+        name: "Penyulitan dan Penyahsulitan Fail age",
+        description:
+          "Sulitkan dan nyahsulit fail .age menggunakan frasa laluan atau kunci age asli. Buka fail age binari dan ASCII-armored, kemudian muat turun hasilnya daripada pelayar.",
+      },
+      nl: {
+        name: "age-bestanden versleutelen en ontsleutelen",
+        description:
+          "Versleutel en ontsleutel .age-bestanden met een wachtzin of eigen age-sleutels. Open binaire en ASCII-armored age-bestanden en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Krypter og dekrypter age-filer",
+        description:
+          "Krypter og dekrypter .age-filer med en passfrase eller innebygde age-nøkler. Åpne binære og ASCII-armerte age-filer og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Szyfrowanie i odszyfrowywanie plików age",
+        description:
+          "Szyfruj i odszyfrowuj pliki .age za pomocą frazy hasła lub natywnych kluczy age. Otwieraj binarne i tekstowo kodowane pliki age oraz pobieraj wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Encriptar e desencriptar ficheiros age",
+        description:
+          "Encripte e desencripte ficheiros .age com uma frase de acesso ou chaves age nativas. Abra ficheiros age binários ou ASCII blindados e descarregue o resultado no navegador.",
+      },
+      ru: {
+        name: "Шифрование и расшифровка файлов age",
+        description:
+          "Шифруйте и расшифровывайте файлы .age с парольной фразой или собственными ключами age. Открывайте двоичные и ASCII-armored файлы age и скачивайте результат в браузере.",
+      },
+      sv: {
+        name: "Kryptera och dekryptera age-filer",
+        description:
+          "Kryptera och dekryptera .age-filer med en lösenfras eller inbyggda age-nycklar. Öppna binära och ASCII-armerade age-filer och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "เข้ารหัสและถอดรหัสไฟล์ age",
+        description:
+          "เข้ารหัสและถอดรหัสไฟล์ .age ด้วยวลีรหัสผ่านหรือกุญแจ age แบบดั้งเดิม เปิดไฟล์ age แบบไบนารีและ ASCII-armored แล้วดาวน์โหลดผลลัพธ์จากเบราว์เซอร์",
+      },
+      tr: {
+        name: "age Dosya Şifreleme ve Şifre Çözme",
+        description:
+          "Parola ifadesi veya yerel age anahtarlarıyla .age dosyalarını şifreleyin ve çözün. İkili ve ASCII zırhlı age dosyalarını açıp sonucu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Mã hóa và giải mã tệp age",
+        description:
+          "Mã hóa và giải mã tệp .age bằng cụm mật khẩu hoặc khóa age gốc. Mở tệp age nhị phân hoặc ASCII-armored rồi tải kết quả từ trình duyệt.",
+      },
+      "zh-CN": {
+        name: "age 文件加密与解密",
+        description:
+          "在浏览器中使用口令或原生 age 密钥加密与解密文件。支持二进制和 ASCII 装甲格式的 age 文件，可直接下载处理结果。",
+      },
+      "zh-TW": {
+        name: "age 檔案加密與解密",
+        description:
+          "使用密語或原生 age 金鑰加密及解密 .age 檔案。開啟二進位或 ASCII 裝甲格式的 age 檔案，並在瀏覽器中下載結果。",
+      },
+    },
+    relatedTools: [
+      "aes-encryptor",
+      "aes-decryptor",
+      "openpgp-signature-verifier",
+    ],
+  },
+  {
     slug: "ai-image-upscaler",
     category: "image",
     icon: "image-up",
@@ -74572,6 +74710,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["aes-encryption"],
     relatedTools: ["aes-decryptor"],
+  },
+  "age-file-encryption": {
+    slug: "age-file-encryption",
+    category: "web",
+    icon: "lock",
+    tags: [
+      "age",
+      "file",
+      "encryption",
+      "decryption",
+      "passphrase",
+      "X25519",
+      "recipient",
+      "scrypt",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "تشفير ملفات age وفك تشفيرها",
+        description:
+          "شفّر ملفات .age وفك تشفيرها بعبارة مرور أو مفاتيح age الأصلية. افتح ملفات age الثنائية أو بترميز ASCII armored ونزّل النتيجة من متصفحك.",
+      },
+      de: {
+        name: "age-Dateien verschlüsseln und entschlüsseln",
+        description:
+          "Verschlüssele und entschlüssele .age-Dateien mit einer Passphrase oder nativen age-Schlüsseln. Öffne binäre und ASCII-armierte age-Dateien und lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "age File Encryption and Decryption",
+        description:
+          "Encrypt and decrypt .age files using a passphrase or native age keys. Open binary and ASCII-armored age files, then download the result from your browser.",
+      },
+      es: {
+        name: "Cifrar y descifrar archivos age",
+        description:
+          "Cifra y descifra archivos .age con una frase de contraseña o claves age nativas. Abre archivos age binarios o con armadura ASCII y descarga el resultado en el navegador.",
+      },
+      fr: {
+        name: "Chiffrer et déchiffrer des fichiers age",
+        description:
+          "Chiffrez et déchiffrez des fichiers .age avec une phrase de passe ou des clés age natives. Ouvrez les fichiers age binaires ou ASCII armés et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "הצפנה ופענוח של קובצי age",
+        description:
+          "הצפינו ופענחו קובצי .age באמצעות ביטוי סיסמה או מפתחות age מקוריים. פתחו קובצי age בינאריים או בפורמט ASCII armored והורידו את התוצאה מהדפדפן.",
+      },
+      hi: {
+        name: "age फ़ाइल एन्क्रिप्शन और डिक्रिप्शन",
+        description:
+          ".age फ़ाइलों को पासफ़्रेज़ या मूल age कुंजियों से एन्क्रिप्ट और डिक्रिप्ट करें। बाइनरी और ASCII-armored age फ़ाइलें खोलें और ब्राउज़र से परिणाम डाउनलोड करें।",
+      },
+      id: {
+        name: "Enkripsi dan Dekripsi Berkas age",
+        description:
+          "Enkripsi dan dekripsi berkas .age dengan frasa sandi atau kunci age asli. Buka berkas age biner dan ASCII-armored, lalu unduh hasilnya dari peramban.",
+      },
+      it: {
+        name: "Cifra e decifra file age",
+        description:
+          "Cifra e decifra file .age con una frase segreta o chiavi age native. Apri file age binari o con armatura ASCII e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "ageファイルの暗号化と復号",
+        description:
+          "パスフレーズまたはage固有の鍵で.ageファイルを暗号化・復号します。バイナリ形式とASCII形式のageファイルを開き、結果をブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "age 파일 암호화 및 복호화",
+        description:
+          "암호 구문 또는 기본 age 키로 .age 파일을 암호화하고 복호화합니다. 바이너리 및 ASCII 아머 형식의 age 파일을 열고 결과를 브라우저에서 다운로드하세요.",
+      },
+      ms: {
+        name: "Penyulitan dan Penyahsulitan Fail age",
+        description:
+          "Sulitkan dan nyahsulit fail .age menggunakan frasa laluan atau kunci age asli. Buka fail age binari dan ASCII-armored, kemudian muat turun hasilnya daripada pelayar.",
+      },
+      nl: {
+        name: "age-bestanden versleutelen en ontsleutelen",
+        description:
+          "Versleutel en ontsleutel .age-bestanden met een wachtzin of eigen age-sleutels. Open binaire en ASCII-armored age-bestanden en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Krypter og dekrypter age-filer",
+        description:
+          "Krypter og dekrypter .age-filer med en passfrase eller innebygde age-nøkler. Åpne binære og ASCII-armerte age-filer og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Szyfrowanie i odszyfrowywanie plików age",
+        description:
+          "Szyfruj i odszyfrowuj pliki .age za pomocą frazy hasła lub natywnych kluczy age. Otwieraj binarne i tekstowo kodowane pliki age oraz pobieraj wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Encriptar e desencriptar ficheiros age",
+        description:
+          "Encripte e desencripte ficheiros .age com uma frase de acesso ou chaves age nativas. Abra ficheiros age binários ou ASCII blindados e descarregue o resultado no navegador.",
+      },
+      ru: {
+        name: "Шифрование и расшифровка файлов age",
+        description:
+          "Шифруйте и расшифровывайте файлы .age с парольной фразой или собственными ключами age. Открывайте двоичные и ASCII-armored файлы age и скачивайте результат в браузере.",
+      },
+      sv: {
+        name: "Kryptera och dekryptera age-filer",
+        description:
+          "Kryptera och dekryptera .age-filer med en lösenfras eller inbyggda age-nycklar. Öppna binära och ASCII-armerade age-filer och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "เข้ารหัสและถอดรหัสไฟล์ age",
+        description:
+          "เข้ารหัสและถอดรหัสไฟล์ .age ด้วยวลีรหัสผ่านหรือกุญแจ age แบบดั้งเดิม เปิดไฟล์ age แบบไบนารีและ ASCII-armored แล้วดาวน์โหลดผลลัพธ์จากเบราว์เซอร์",
+      },
+      tr: {
+        name: "age Dosya Şifreleme ve Şifre Çözme",
+        description:
+          "Parola ifadesi veya yerel age anahtarlarıyla .age dosyalarını şifreleyin ve çözün. İkili ve ASCII zırhlı age dosyalarını açıp sonucu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Mã hóa và giải mã tệp age",
+        description:
+          "Mã hóa và giải mã tệp .age bằng cụm mật khẩu hoặc khóa age gốc. Mở tệp age nhị phân hoặc ASCII-armored rồi tải kết quả từ trình duyệt.",
+      },
+      "zh-CN": {
+        name: "age 文件加密与解密",
+        description:
+          "在浏览器中使用口令或原生 age 密钥加密与解密文件。支持二进制和 ASCII 装甲格式的 age 文件，可直接下载处理结果。",
+      },
+      "zh-TW": {
+        name: "age 檔案加密與解密",
+        description:
+          "使用密語或原生 age 金鑰加密及解密 .age 檔案。開啟二進位或 ASCII 裝甲格式的 age 檔案，並在瀏覽器中下載結果。",
+      },
+    },
+    relatedTools: [
+      "aes-encryptor",
+      "aes-decryptor",
+      "openpgp-signature-verifier",
+    ],
   },
   "ai-image-upscaler": {
     slug: "ai-image-upscaler",

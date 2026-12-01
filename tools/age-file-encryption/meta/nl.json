@@ -1,0 +1,4 @@
+{
+  "name": "age-bestanden versleutelen en ontsleutelen",
+  "description": "Versleutel en ontsleutel .age-bestanden met een wachtzin of eigen age-sleutels. Open binaire en ASCII-armored age-bestanden en download het resultaat in je browser."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "age File Encryption and Decryption",
+  "description": "Encrypt and decrypt .age files using a passphrase or native age keys. Open binary and ASCII-armored age files, then download the result from your browser."
+}

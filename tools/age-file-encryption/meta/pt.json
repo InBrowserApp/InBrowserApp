@@ -1,0 +1,4 @@
+{
+  "name": "Encriptar e desencriptar ficheiros age",
+  "description": "Encripte e desencripte ficheiros .age com uma frase de acesso ou chaves age nativas. Abra ficheiros age binários ou ASCII blindados e descarregue o resultado no navegador."
+}

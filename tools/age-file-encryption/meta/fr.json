@@ -1,0 +1,4 @@
+{
+  "name": "Chiffrer et déchiffrer des fichiers age",
+  "description": "Chiffrez et déchiffrez des fichiers .age avec une phrase de passe ou des clés age natives. Ouvrez les fichiers age binaires ou ASCII armés et téléchargez le résultat dans votre navigateur."
+}

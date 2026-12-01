@@ -1,0 +1,4 @@
+{
+  "name": "Kryptera och dekryptera age-filer",
+  "description": "Kryptera och dekryptera .age-filer med en lösenfras eller inbyggda age-nycklar. Öppna binära och ASCII-armerade age-filer och ladda ned resultatet i webbläsaren."
+}

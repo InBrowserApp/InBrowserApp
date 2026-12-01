@@ -1,0 +1,4 @@
+{
+  "name": "age-Dateien verschlüsseln und entschlüsseln",
+  "description": "Verschlüssele und entschlüssele .age-Dateien mit einer Passphrase oder nativen age-Schlüsseln. Öffne binäre und ASCII-armierte age-Dateien und lade das Ergebnis im Browser herunter."
+}

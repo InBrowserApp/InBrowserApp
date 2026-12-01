@@ -1,0 +1,4 @@
+{
+  "name": "age Dosya Şifreleme ve Şifre Çözme",
+  "description": "Parola ifadesi veya yerel age anahtarlarıyla .age dosyalarını şifreleyin ve çözün. İkili ve ASCII zırhlı age dosyalarını açıp sonucu tarayıcınızdan indirin."
+}
