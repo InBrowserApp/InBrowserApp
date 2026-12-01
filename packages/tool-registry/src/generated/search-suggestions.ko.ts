@@ -2158,6 +2158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
+    category: "misc",
+    name: "확률분포 계산기",
+    slug: "probability-distribution-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF 암호 설정",
     slug: "protect-pdf",

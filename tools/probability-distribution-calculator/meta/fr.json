@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de lois de probabilité",
+  "description": "Calculez des probabilités avec les lois normale, binomiale et de Poisson. Obtenez une probabilité en dessous ou au-dessus d’un seuil, sur un intervalle ou pour un nombre d’événements précis."
+}

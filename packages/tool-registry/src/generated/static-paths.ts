@@ -39654,6 +39654,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "probability-distribution-calculator",
+    language: "ar",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "de",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "en",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "es",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "fr",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "he",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "hi",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "id",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "it",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "ja",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "ko",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "ms",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "nl",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "no",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "pl",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "pt",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "ru",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "sv",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "th",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "tr",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "vi",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "probability-distribution-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "protect-pdf",
     language: "ar",
   },

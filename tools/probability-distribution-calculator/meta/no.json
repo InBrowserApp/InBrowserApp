@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for sannsynlighetsfordelinger",
+  "description": "Beregn sannsynligheter for normalfordeling, binomisk fordeling og Poisson-fordeling. Finn sannsynligheten under eller over en grense, i et intervall eller for et nøyaktig antall, og kopier resultatet."
+}

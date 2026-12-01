@@ -1,0 +1,101 @@
+import { dbinom, dpois, pbinom, pnorm, ppois } from "lib-r-math.js"
+type Distribution =
+  | { kind: "normal"; mean: number; deviation: number }
+  | { kind: "binomial"; trials: number; success: number }
+  | { kind: "poisson"; rate: number }
+
+type Event =
+  | { kind: "atMost" | "atLeast" | "exactly"; lower: number }
+  | { kind: "between"; lower: number; upper: number }
+
+type DistributionFunctions = {
+  center: number
+  tail: (value: number, upper: boolean) => number
+  exact: (value: number) => number
+}
+
+function standardize(value: number, center: number, spread: number) {
+  const difference = value - center
+  return Number.isFinite(difference)
+    ? difference / spread
+    : value / spread - center / spread
+}
+
+function functions(distribution: Distribution): DistributionFunctions {
+  switch (distribution.kind) {
+    case "normal": {
+      const { mean, deviation } = distribution
+      return {
+        center: mean,
+        tail: (value, upper) =>
+          pnorm(standardize(value, mean, deviation), 0, 1, !upper),
+        exact: () => 0,
+      }
+    }
+    case "binomial": {
+      const { trials, success } = distribution
+      return {
+        center: trials * success,
+        tail: (value, upper) => pbinom(value, trials, success, !upper),
+        exact: (value) => dbinom(value, trials, success),
+      }
+    }
+    case "poisson": {
+      const { rate } = distribution
+      return {
+        center: rate,
+        tail: (value, upper) => ppois(value, rate, !upper),
+        exact: (value) => dpois(value, rate),
+      }
+    }
+  }
+}
+
+function narrowNormalInterval(
+  distribution: Extract<Distribution, { kind: "normal" }>,
+  lower: number,
+  upper: number
+) {
+  const width = standardize(upper, lower, distribution.deviation)
+  if (width <= 0 || width > 0.001) return null
+  const start = standardize(lower, distribution.mean, distribution.deviation)
+  const density = (z: number) => Math.exp(-0.5 * z * z) / Math.sqrt(2 * Math.PI)
+  // Integrate directly when subtracting nearly equal tails would lose digits.
+  return (
+    (width / 6) *
+    (density(start) + 4 * density(start + width / 2) + density(start + width))
+  )
+}
+
+function evaluate(distribution: Distribution, event: Event) {
+  const { center, tail, exact } = functions(distribution)
+  const { lower } = event
+  const beforeLower = distribution.kind === "normal" ? lower : lower - 1
+
+  switch (event.kind) {
+    case "atMost":
+      return tail(lower, false)
+    case "atLeast":
+      return tail(beforeLower, true)
+    case "exactly":
+      return exact(lower)
+    case "between": {
+      const { upper } = event
+      if (lower === upper) return exact(lower)
+      if (distribution.kind === "normal") {
+        const narrow = narrowNormalInterval(distribution, lower, upper)
+        if (narrow !== null) return narrow
+      }
+      return lower >= center
+        ? tail(beforeLower, true) - tail(upper, true)
+        : tail(upper, false) - tail(beforeLower, false)
+    }
+  }
+}
+
+function probability(distribution: Distribution, event: Event) {
+  return Math.min(1, Math.max(0, evaluate(distribution, event)))
+}
+
+export { probability }
+export type { Distribution, Event }

@@ -2158,6 +2158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
+    category: "misc",
+    name: "Kalkulator Distribusi Probabilitas",
+    slug: "probability-distribution-calculator",
+  },
+  {
     category: "pdf",
     name: "Lindungi PDF dengan Kata Sandi",
     slug: "protect-pdf",

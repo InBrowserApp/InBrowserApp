@@ -2158,6 +2158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
+    category: "misc",
+    name: "प्रायिकता वितरण कैलकुलेटर",
+    slug: "probability-distribution-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF में पासवर्ड लगाएँ",
     slug: "protect-pdf",

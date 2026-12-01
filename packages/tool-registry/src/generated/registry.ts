@@ -56272,6 +56272,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["pdf-viewer", "pdf-info-viewer", "image-to-pdf-converter"],
   },
   {
+    slug: "probability-distribution-calculator",
+    category: "misc",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "probability distribution",
+      "normal distribution",
+      "binomial distribution",
+      "poisson distribution",
+      "cdf",
+      "probability calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التوزيعات الاحتمالية",
+        description:
+          "احسب الاحتمالات في التوزيع الطبيعي وتوزيع ذي الحدين وتوزيع بواسون. أوجد احتمال الذيل الأيسر أو الأيمن، أو احتمال مجال أو عدد محدد، ثم انسخ الناتج.",
+      },
+      de: {
+        name: "Rechner für Wahrscheinlichkeitsverteilungen",
+        description:
+          "Berechne Wahrscheinlichkeiten für Normal-, Binomial- und Poissonverteilungen. Bestimme Wahrscheinlichkeiten bis oder ab einer Grenze, in einem Intervall oder für eine genaue Anzahl.",
+      },
+      en: {
+        name: "Probability Distribution Calculator",
+        description:
+          "Calculate normal, binomial, and Poisson probabilities. Find a lower tail, upper tail, interval, or exact count and copy the result.",
+      },
+      es: {
+        name: "Calculadora de distribuciones de probabilidad",
+        description:
+          "Calcula probabilidades de las distribuciones normal, binomial y de Poisson. Obtén la cola inferior o superior, la probabilidad de un intervalo o de un recuento exacto y copia el resultado.",
+      },
+      fr: {
+        name: "Calculateur de lois de probabilité",
+        description:
+          "Calculez des probabilités avec les lois normale, binomiale et de Poisson. Obtenez une probabilité en dessous ou au-dessus d’un seuil, sur un intervalle ou pour un nombre d’événements précis.",
+      },
+      he: {
+        name: "מחשבון התפלגויות הסתברות",
+        description:
+          "חשבו הסתברויות בהתפלגות נורמלית, בינומית או פואסון. מצאו הסתברות בזנב התחתון או העליון, בטווח ערכים או עבור ספירה מדויקת, והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "प्रायिकता वितरण कैलकुलेटर",
+        description:
+          "सामान्य, द्विपद और प्वासों वितरण की प्रायिकताएँ निकालें। किसी सीमा से नीचे या ऊपर, दो सीमाओं के बीच या ठीक किसी एक गिनती की प्रायिकता देखें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Distribusi Probabilitas",
+        description:
+          "Hitung peluang dari distribusi normal, binomial, dan Poisson. Cari peluang ekor bawah, ekor atas, selang, atau jumlah kejadian tertentu, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Calcolatore di distribuzioni di probabilità",
+        description:
+          "Calcola le probabilità delle distribuzioni normale, binomiale e di Poisson. Trova la probabilità sotto o sopra una soglia, in un intervallo o per un conteggio esatto.",
+      },
+      ja: {
+        name: "確率分布計算機",
+        description:
+          "正規分布、二項分布、ポアソン分布の確率を計算します。下側・上側確率、区間確率、ちょうど指定回数となる確率を求めてコピーできます。",
+      },
+      ko: {
+        name: "확률분포 계산기",
+        description:
+          "정규분포, 이항분포, 포아송분포의 확률을 계산하세요. 하측·상측 확률, 구간 확률 또는 정확히 지정한 횟수의 확률을 구하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Taburan Kebarangkalian",
+        description:
+          "Kira kebarangkalian bagi taburan normal, binomial dan Poisson. Cari kebarangkalian ekor bawah, ekor atas, dalam selang atau bagi bilangan kejadian tertentu, kemudian salin hasilnya.",
+      },
+      nl: {
+        name: "Calculator voor kansverdelingen",
+        description:
+          "Bereken kansen voor de normale verdeling, binomiale verdeling en poissonverdeling. Bepaal de kans onder of boven een grens, binnen een interval of voor een exact aantal, en kopieer het resultaat.",
+      },
+      no: {
+        name: "Kalkulator for sannsynlighetsfordelinger",
+        description:
+          "Beregn sannsynligheter for normalfordeling, binomisk fordeling og Poisson-fordeling. Finn sannsynligheten under eller over en grense, i et intervall eller for et nøyaktig antall, og kopier resultatet.",
+      },
+      pl: {
+        name: "Kalkulator rozkładów prawdopodobieństwa",
+        description:
+          "Oblicz prawdopodobieństwa dla rozkładu normalnego, dwumianowego i Poissona. Sprawdź prawdopodobieństwo poniżej lub powyżej granicy, w przedziale lub dla dokładnej liczby zdarzeń i skopiuj wynik.",
+      },
+      pt: {
+        name: "Calculadora de distribuições de probabilidade",
+        description:
+          "Calcule probabilidades das distribuições normal, binomial e de Poisson. Encontre a probabilidade abaixo ou acima de um limite, em um intervalo ou para uma contagem exata.",
+      },
+      ru: {
+        name: "Калькулятор распределений вероятностей",
+        description:
+          "Рассчитайте вероятности для нормального, биномиального распределения и распределения Пуассона. Найдите вероятность ниже или выше заданной границы, в интервале или для точного числа событий и скопируйте результат.",
+      },
+      sv: {
+        name: "Kalkylator för sannolikhetsfördelningar",
+        description:
+          "Beräkna sannolikheter för normalfördelning, binomialfördelning och Poissonfördelning. Hitta sannolikheten under eller över en gräns, inom ett intervall eller för ett exakt antal och kopiera resultatet.",
+      },
+      th: {
+        name: "เครื่องคำนวณการแจกแจงความน่าจะเป็น",
+        description:
+          "คำนวณความน่าจะเป็นของการแจกแจงปกติ ทวินาม และปัวซง เลือกเงื่อนไขไม่เกิน อย่างน้อย ระหว่าง หรือเท่ากับค่าที่กำหนด แล้วคัดลอกผลลัพธ์",
+      },
+      tr: {
+        name: "Olasılık Dağılımı Hesaplayıcı",
+        description:
+          "Normal, binom ve Poisson dağılımlarında olasılık hesaplayın. Alt veya üst kuyruk, aralık ya da tam bir olay sayısı için sonucu bulup kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính phân phối xác suất",
+        description:
+          "Tính xác suất theo phân phối chuẩn, nhị thức và Poisson. Tìm xác suất ở đuôi trái, đuôi phải, trong một khoảng hoặc ứng với một số lần cụ thể rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "概率分布计算器",
+        description:
+          "计算正态、二项和泊松分布的概率。求下尾、上尾、区间或恰好发生指定次数的概率，并复制结果。",
+      },
+      "zh-TW": {
+        name: "機率分布計算機",
+        description:
+          "計算常態、二項與卜瓦松分布的機率。求下尾、上尾、區間或恰好發生指定次數的機率，並複製結果。",
+      },
+    },
+    relatedGroups: ["math-calculators", "data-statistics"],
+    relatedTools: [
+      "standard-deviation-percentile-calculator",
+      "linear-regression-calculator",
+    ],
+  },
+  {
     slug: "protect-pdf",
     category: "pdf",
     icon: "lock",
@@ -133335,6 +133470,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["pdf-viewer", "pdf-info-viewer", "image-to-pdf-converter"],
+  },
+  "probability-distribution-calculator": {
+    slug: "probability-distribution-calculator",
+    category: "misc",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "probability distribution",
+      "normal distribution",
+      "binomial distribution",
+      "poisson distribution",
+      "cdf",
+      "probability calculator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التوزيعات الاحتمالية",
+        description:
+          "احسب الاحتمالات في التوزيع الطبيعي وتوزيع ذي الحدين وتوزيع بواسون. أوجد احتمال الذيل الأيسر أو الأيمن، أو احتمال مجال أو عدد محدد، ثم انسخ الناتج.",
+      },
+      de: {
+        name: "Rechner für Wahrscheinlichkeitsverteilungen",
+        description:
+          "Berechne Wahrscheinlichkeiten für Normal-, Binomial- und Poissonverteilungen. Bestimme Wahrscheinlichkeiten bis oder ab einer Grenze, in einem Intervall oder für eine genaue Anzahl.",
+      },
+      en: {
+        name: "Probability Distribution Calculator",
+        description:
+          "Calculate normal, binomial, and Poisson probabilities. Find a lower tail, upper tail, interval, or exact count and copy the result.",
+      },
+      es: {
+        name: "Calculadora de distribuciones de probabilidad",
+        description:
+          "Calcula probabilidades de las distribuciones normal, binomial y de Poisson. Obtén la cola inferior o superior, la probabilidad de un intervalo o de un recuento exacto y copia el resultado.",
+      },
+      fr: {
+        name: "Calculateur de lois de probabilité",
+        description:
+          "Calculez des probabilités avec les lois normale, binomiale et de Poisson. Obtenez une probabilité en dessous ou au-dessus d’un seuil, sur un intervalle ou pour un nombre d’événements précis.",
+      },
+      he: {
+        name: "מחשבון התפלגויות הסתברות",
+        description:
+          "חשבו הסתברויות בהתפלגות נורמלית, בינומית או פואסון. מצאו הסתברות בזנב התחתון או העליון, בטווח ערכים או עבור ספירה מדויקת, והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "प्रायिकता वितरण कैलकुलेटर",
+        description:
+          "सामान्य, द्विपद और प्वासों वितरण की प्रायिकताएँ निकालें। किसी सीमा से नीचे या ऊपर, दो सीमाओं के बीच या ठीक किसी एक गिनती की प्रायिकता देखें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Distribusi Probabilitas",
+        description:
+          "Hitung peluang dari distribusi normal, binomial, dan Poisson. Cari peluang ekor bawah, ekor atas, selang, atau jumlah kejadian tertentu, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Calcolatore di distribuzioni di probabilità",
+        description:
+          "Calcola le probabilità delle distribuzioni normale, binomiale e di Poisson. Trova la probabilità sotto o sopra una soglia, in un intervallo o per un conteggio esatto.",
+      },
+      ja: {
+        name: "確率分布計算機",
+        description:
+          "正規分布、二項分布、ポアソン分布の確率を計算します。下側・上側確率、区間確率、ちょうど指定回数となる確率を求めてコピーできます。",
+      },
+      ko: {
+        name: "확률분포 계산기",
+        description:
+          "정규분포, 이항분포, 포아송분포의 확률을 계산하세요. 하측·상측 확률, 구간 확률 또는 정확히 지정한 횟수의 확률을 구하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Taburan Kebarangkalian",
+        description:
+          "Kira kebarangkalian bagi taburan normal, binomial dan Poisson. Cari kebarangkalian ekor bawah, ekor atas, dalam selang atau bagi bilangan kejadian tertentu, kemudian salin hasilnya.",
+      },
+      nl: {
+        name: "Calculator voor kansverdelingen",
+        description:
+          "Bereken kansen voor de normale verdeling, binomiale verdeling en poissonverdeling. Bepaal de kans onder of boven een grens, binnen een interval of voor een exact aantal, en kopieer het resultaat.",
+      },
+      no: {
+        name: "Kalkulator for sannsynlighetsfordelinger",
+        description:
+          "Beregn sannsynligheter for normalfordeling, binomisk fordeling og Poisson-fordeling. Finn sannsynligheten under eller over en grense, i et intervall eller for et nøyaktig antall, og kopier resultatet.",
+      },
+      pl: {
+        name: "Kalkulator rozkładów prawdopodobieństwa",
+        description:
+          "Oblicz prawdopodobieństwa dla rozkładu normalnego, dwumianowego i Poissona. Sprawdź prawdopodobieństwo poniżej lub powyżej granicy, w przedziale lub dla dokładnej liczby zdarzeń i skopiuj wynik.",
+      },
+      pt: {
+        name: "Calculadora de distribuições de probabilidade",
+        description:
+          "Calcule probabilidades das distribuições normal, binomial e de Poisson. Encontre a probabilidade abaixo ou acima de um limite, em um intervalo ou para uma contagem exata.",
+      },
+      ru: {
+        name: "Калькулятор распределений вероятностей",
+        description:
+          "Рассчитайте вероятности для нормального, биномиального распределения и распределения Пуассона. Найдите вероятность ниже или выше заданной границы, в интервале или для точного числа событий и скопируйте результат.",
+      },
+      sv: {
+        name: "Kalkylator för sannolikhetsfördelningar",
+        description:
+          "Beräkna sannolikheter för normalfördelning, binomialfördelning och Poissonfördelning. Hitta sannolikheten under eller över en gräns, inom ett intervall eller för ett exakt antal och kopiera resultatet.",
+      },
+      th: {
+        name: "เครื่องคำนวณการแจกแจงความน่าจะเป็น",
+        description:
+          "คำนวณความน่าจะเป็นของการแจกแจงปกติ ทวินาม และปัวซง เลือกเงื่อนไขไม่เกิน อย่างน้อย ระหว่าง หรือเท่ากับค่าที่กำหนด แล้วคัดลอกผลลัพธ์",
+      },
+      tr: {
+        name: "Olasılık Dağılımı Hesaplayıcı",
+        description:
+          "Normal, binom ve Poisson dağılımlarında olasılık hesaplayın. Alt veya üst kuyruk, aralık ya da tam bir olay sayısı için sonucu bulup kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính phân phối xác suất",
+        description:
+          "Tính xác suất theo phân phối chuẩn, nhị thức và Poisson. Tìm xác suất ở đuôi trái, đuôi phải, trong một khoảng hoặc ứng với một số lần cụ thể rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "概率分布计算器",
+        description:
+          "计算正态、二项和泊松分布的概率。求下尾、上尾、区间或恰好发生指定次数的概率，并复制结果。",
+      },
+      "zh-TW": {
+        name: "機率分布計算機",
+        description:
+          "計算常態、二項與卜瓦松分布的機率。求下尾、上尾、區間或恰好發生指定次數的機率，並複製結果。",
+      },
+    },
+    relatedGroups: ["math-calculators", "data-statistics"],
+    relatedTools: [
+      "standard-deviation-percentile-calculator",
+      "linear-regression-calculator",
+    ],
   },
   "protect-pdf": {
     slug: "protect-pdf",

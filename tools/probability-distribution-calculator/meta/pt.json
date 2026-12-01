@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de distribuições de probabilidade",
+  "description": "Calcule probabilidades das distribuições normal, binomial e de Poisson. Encontre a probabilidade abaixo ou acima de um limite, em um intervalo ou para uma contagem exata."
+}

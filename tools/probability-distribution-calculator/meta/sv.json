@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för sannolikhetsfördelningar",
+  "description": "Beräkna sannolikheter för normalfördelning, binomialfördelning och Poissonfördelning. Hitta sannolikheten under eller över en gräns, inom ett intervall eller för ett exakt antal och kopiera resultatet."
+}
