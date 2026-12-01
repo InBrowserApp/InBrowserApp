@@ -85,7 +85,7 @@ function cutAtDateline([outer, ...holes]: Ring[]): Ring[][] {
 const land = feature(
   atlas as unknown as Parameters<typeof feature>[0],
   "land"
-) as FeatureCollection<MultiPolygon>
+) as unknown as FeatureCollection<MultiPolygon>
 
 export const worldLand: FeatureCollection<MultiPolygon> = {
   type: "FeatureCollection",
