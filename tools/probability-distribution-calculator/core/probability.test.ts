@@ -40,6 +40,9 @@ describe("normal distribution", () => {
       upper: 11,
     })
     expect(tail).toBeGreaterThan(0)
+    expect(probability(normal, { kind: "atLeast", lower: 38 })).toBe(
+      2.88542835e-316
+    )
   })
 
   it("standardizes finite parameters when their difference would overflow", () => {
@@ -102,6 +105,20 @@ describe("discrete distributions", () => {
     expect(
       probability(rare, { kind: "atLeast", lower: 1 }) / expected
     ).toBeCloseTo(1, 11)
+  })
+
+  it("recovers a subnormal binomial mass through adjacent tails", () => {
+    const rare = {
+      kind: "binomial",
+      trials: 10,
+      success: 1e-310,
+    } satisfies Distribution
+    expect(
+      probability(rare, { kind: "exactly", lower: 1 }) / 1e-309
+    ).toBeCloseTo(1, 10)
+    expect(
+      probability(rare, { kind: "between", lower: 1, upper: 1 }) / 1e-309
+    ).toBeCloseTo(1, 10)
   })
 
   it("uses Poisson masses and both inclusive tails", () => {

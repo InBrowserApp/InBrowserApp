@@ -58,7 +58,7 @@ describe("Probability Distribution Calculator", () => {
   })
 
   it("explains invalid parameters and recovers on edit", () => {
-    const { distribution, result } = mount()
+    const { distribution, event, result } = mount()
     function invalid(label: string, value: string, response: string) {
       const input = screen.getByLabelText(label)
       fireEvent.change(input, { target: { value } })
@@ -67,11 +67,16 @@ describe("Probability Distribution Calculator", () => {
       expect(result.getByText(messages.empty)).toBeTruthy()
     }
     invalid(messages.deviation, "0", messages.positive)
+    fireEvent.change(event, { target: { value: "atMost" } })
+    expect(screen.getByText(messages.positive)).toBeTruthy()
     invalid(messages.mean, "bad", messages.invalidNumber)
     fireEvent.change(distribution, { target: { value: "binomial" } })
     invalid(messages.value, "1.5", messages.wholeNumber)
+    invalid(messages.value, "2.00000000000000001", messages.wholeNumber)
     invalid(messages.trials, "-2", messages.trialCount)
     invalid(messages.success, "1.5", messages.probabilityRange)
+    invalid(messages.success, "1.00000000000000001", messages.probabilityRange)
+    invalid(messages.success, "-0.1", messages.probabilityRange)
     fireEvent.change(distribution, { target: { value: "poisson" } })
     invalid(messages.rate, "-1", messages.nonnegative)
     fireEvent.change(screen.getByLabelText(messages.rate), {
@@ -82,6 +87,27 @@ describe("Probability Distribution Calculator", () => {
       target: { value: "3" },
     })
     expect(result.getByText("P(X ≤ 2)")).toBeTruthy()
+  })
+
+  it("distinguishes close bounds and avoids displaying a near-certain result as certain", () => {
+    const { event, result } = mount()
+    fireEvent.change(screen.getByLabelText(messages.lower), {
+      target: { value: "1" },
+    })
+    fireEvent.change(screen.getByLabelText(messages.upper), {
+      target: { value: "1.0000000000000002" },
+    })
+    expect(result.getByText("P(1 ≤ X ≤ 1.0000000000000002)")).toBeTruthy()
+    fireEvent.change(event, { target: { value: "atMost" } })
+    fireEvent.change(screen.getByLabelText(messages.value), {
+      target: { value: "8" },
+    })
+    expect(result.getByText("0.9999999999999993")).toBeTruthy()
+    expect(result.queryByText("100%")).toBeNull()
+    fireEvent.change(screen.getByLabelText(messages.value), {
+      target: { value: "1e308" },
+    })
+    expect(result.getByText("P(X ≤ 1E308)")).toBeTruthy()
   })
 
   it("copies an unrounded decimal result", async () => {

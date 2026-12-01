@@ -23,6 +23,9 @@ import type englishMessages from "./messages/en.json"
 
 export type Messages = typeof englishMessages
 
+const fieldGrid =
+  "grid grid-cols-2 gap-x-3 gap-y-2 [&>div:only-child]:col-span-full"
+
 export default function ProbabilityDistributionCalculator({
   lang,
   messages,
@@ -81,7 +84,7 @@ export default function ProbabilityDistributionCalculator({
         key={field}
         className="row-span-3 grid min-w-0 grid-rows-subgrid gap-2"
       >
-        <Label htmlFor={key} className="[overflow-wrap:anywhere]">
+        <Label htmlFor={key} className="[overflow-wrap:anywhere] hyphens-auto">
           {messages[field === "lower" && !between ? "value" : field]}
         </Label>
         <Input
@@ -109,18 +112,20 @@ export default function ProbabilityDistributionCalculator({
             updateForm({ ...form, values: { ...form.values, [field]: value } })
           }}
         />
-        <div>
-          {error && (
-            <p id={key + "-error"} className="text-sm text-destructive">
-              {error}
-            </p>
-          )}
-          {hint && (
-            <p id={key + "-hint"} className="text-sm text-muted-foreground">
-              {hint}
-            </p>
-          )}
-        </div>
+        {(error || hint) && (
+          <div>
+            {error && (
+              <p id={key + "-error"} className="text-sm text-destructive">
+                {error}
+              </p>
+            )}
+            {hint && (
+              <p id={key + "-hint"} className="text-sm text-muted-foreground">
+                {hint}
+              </p>
+            )}
+          </div>
+        )}
       </div>
     )
   }
@@ -129,7 +134,24 @@ export default function ProbabilityDistributionCalculator({
     <div className="grid items-start gap-4 lg:grid-cols-2 lg:gap-5">
       <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-6">
         <div className="grid gap-2">
-          <Label htmlFor={id + "-distribution"}>{messages.distribution}</Label>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <Label htmlFor={id + "-distribution"}>
+              {messages.distribution}
+            </Label>
+            <Button
+              type="button"
+              variant="ghost"
+              size="sm"
+              className="min-h-10 max-w-full whitespace-normal"
+              onClick={() => {
+                updateForm(examples(lang)[kind])
+                setTouched({})
+              }}
+            >
+              <RotateCcw data-icon="inline-start" aria-hidden="true" />
+              {messages.example}
+            </Button>
+          </div>
           <select
             id={id + "-distribution"}
             className={selectClass}
@@ -146,15 +168,7 @@ export default function ProbabilityDistributionCalculator({
             ))}
           </select>
         </div>
-        <div
-          className={
-            paramFields.length === 2
-              ? "grid gap-x-3 gap-y-2 min-[360px]:grid-cols-2"
-              : "grid gap-2"
-          }
-        >
-          {paramFields.map(fieldInput)}
-        </div>
+        <div className={fieldGrid}>{paramFields.map(fieldInput)}</div>
         <div className="grid gap-2 border-t pt-4">
           <Label htmlFor={id + "-event"}>{messages.event}</Label>
           <select
@@ -162,7 +176,6 @@ export default function ProbabilityDistributionCalculator({
             className={selectClass}
             value={form.event}
             onChange={(event) => {
-              setTouched({})
               updateForm({
                 ...form,
                 event: event.currentTarget.value as EventKind,
@@ -178,30 +191,10 @@ export default function ProbabilityDistributionCalculator({
               ))}
           </select>
         </div>
-        <div
-          className={
-            between
-              ? "grid gap-x-3 gap-y-2 min-[360px]:grid-cols-2"
-              : "grid gap-2"
-          }
-        >
-          {boundFields.map(fieldInput)}
-        </div>
+        <div className={fieldGrid}>{boundFields.map(fieldInput)}</div>
         {between && kind !== "normal" && (
           <p className="text-sm text-muted-foreground">{messages.inclusive}</p>
         )}
-        <Button
-          type="button"
-          variant="outline"
-          className="min-h-10 max-w-full justify-self-start whitespace-normal"
-          onClick={() => {
-            updateForm(examples(lang)[kind])
-            setTouched({})
-          }}
-        >
-          <RotateCcw data-icon="inline-start" aria-hidden="true" />
-          {messages.example}
-        </Button>
       </div>
 
       <section
@@ -227,7 +220,7 @@ export default function ProbabilityDistributionCalculator({
             <p className="font-mono text-sm [overflow-wrap:anywhere] text-muted-foreground">
               <bdi dir="ltr">{describeEvent(event, lang)}</bdi>
             </p>
-            <p className="font-heading text-3xl font-semibold [overflow-wrap:anywhere] tabular-nums sm:text-4xl">
+            <p className="font-heading text-2xl font-semibold [overflow-wrap:anywhere] tabular-nums sm:text-4xl">
               <bdi>{formatResult(result, lang, "decimal")}</bdi>
             </p>
             <dl className="flex flex-wrap items-baseline justify-between gap-2 border-t pt-3 text-sm">

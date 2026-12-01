@@ -21,14 +21,21 @@ function standardize(value: number, center: number, spread: number) {
     : value / spread - center / spread
 }
 
+function probabilityFromTail(compute: (log: boolean) => number) {
+  const value = compute(false)
+  return value === 0 ? Math.exp(compute(true)) : value
+}
+
 function functions(distribution: Distribution): DistributionFunctions {
   switch (distribution.kind) {
     case "normal": {
       const { mean, deviation } = distribution
       return {
         center: mean,
-        tail: (value, upper) =>
-          pnorm(standardize(value, mean, deviation), 0, 1, !upper),
+        tail: (value, upper) => {
+          const z = standardize(value, mean, deviation)
+          return probabilityFromTail((log) => pnorm(z, 0, 1, !upper, log))
+        },
         exact: () => 0,
       }
     }
@@ -36,16 +43,21 @@ function functions(distribution: Distribution): DistributionFunctions {
       const { trials, success } = distribution
       return {
         center: trials * success,
-        tail: (value, upper) => pbinom(value, trials, success, !upper),
-        exact: (value) => dbinom(value, trials, success),
+        tail: (value, upper) =>
+          probabilityFromTail((log) =>
+            pbinom(value, trials, success, !upper, log)
+          ),
+        exact: (value) =>
+          probabilityFromTail((log) => dbinom(value, trials, success, log)),
       }
     }
     case "poisson": {
       const { rate } = distribution
       return {
         center: rate,
-        tail: (value, upper) => ppois(value, rate, !upper),
-        exact: (value) => dpois(value, rate),
+        tail: (value, upper) =>
+          probabilityFromTail((log) => ppois(value, rate, !upper, log)),
+        exact: (value) => probabilityFromTail((log) => dpois(value, rate, log)),
       }
     }
   }
@@ -71,6 +83,16 @@ function evaluate(distribution: Distribution, event: Event) {
   const { center, tail, exact } = functions(distribution)
   const { lower } = event
   const beforeLower = distribution.kind === "normal" ? lower : lower - 1
+  const interval = (upper: number) =>
+    lower >= center
+      ? tail(beforeLower, true) - tail(upper, true)
+      : tail(upper, false) - tail(beforeLower, false)
+
+  function massAtBound() {
+    const mass = exact(lower)
+    // For tiny discrete masses the tails may still distinguish adjacent values.
+    return mass === 0 && distribution.kind !== "normal" ? interval(lower) : mass
+  }
 
   switch (event.kind) {
     case "atMost":
@@ -78,17 +100,15 @@ function evaluate(distribution: Distribution, event: Event) {
     case "atLeast":
       return tail(beforeLower, true)
     case "exactly":
-      return exact(lower)
+      return massAtBound()
     case "between": {
       const { upper } = event
-      if (lower === upper) return exact(lower)
+      if (lower === upper) return massAtBound()
       if (distribution.kind === "normal") {
         const narrow = narrowNormalInterval(distribution, lower, upper)
         if (narrow !== null) return narrow
       }
-      return lower >= center
-        ? tail(beforeLower, true) - tail(upper, true)
-        : tail(upper, false) - tail(beforeLower, false)
+      return interval(upper)
     }
   }
 }

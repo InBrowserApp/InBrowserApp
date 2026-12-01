@@ -1,4 +1,4 @@
-import { parseNumber } from "@workspace/localized-number"
+import { parseDecimalText } from "@workspace/localized-number"
 
 import type { Distribution, Event } from "./core/probability"
 
@@ -50,6 +50,16 @@ function examples(lang: string): Record<Kind, Form> {
   }
 }
 
+function decimalPlaces(text: string) {
+  const [coefficient, exponent = "0"] = text.split(/[eE]/)
+  const [whole, fraction = ""] = coefficient!.replace(/^[+-]/, "").split(".")
+  const digits = (whole! + fraction).replace(/^0+/, "")
+  const significant = digits.replace(/0+$/, "")
+  const places =
+    fraction.length - Number(exponent) - (digits.length - significant.length)
+  return { significant, places }
+}
+
 function readField(
   field: Field,
   input: string,
@@ -59,18 +69,21 @@ function readField(
   value: number | null
   error?: InputError
 } {
-  const parsed = parseNumber(input.replaceAll("−", "-"), lang)
+  const parsed = parseDecimalText(input.replaceAll("−", "-"), lang)
   if (parsed.kind === "empty") return { value: null }
   if (parsed.kind === "invalid") return { value: null, error: "invalidNumber" }
 
-  const { value } = parsed
-  if (field === "trials" && (!Number.isSafeInteger(value) || value < 0)) {
+  const value = Number(parsed.value)
+  const { significant, places } = decimalPlaces(parsed.value)
+  const wholeNumber =
+    Number.isSafeInteger(value) && (significant === "" || places <= 0)
+  if (field === "trials" && (!wholeNumber || value < 0)) {
     return { value: null, error: "trialCount" }
   }
   if (
     kind !== "normal" &&
     (field === "lower" || field === "upper") &&
-    !Number.isSafeInteger(value)
+    !wholeNumber
   ) {
     return { value: null, error: "wholeNumber" }
   }
@@ -78,8 +91,13 @@ function readField(
     return { value: null, error: "positive" }
   if (field === "rate" && value < 0)
     return { value: null, error: "nonnegative" }
-  if (field === "success" && (value < 0 || value > 1))
-    return { value: null, error: "probabilityRange" }
+  if (field === "success") {
+    const integerDigits = significant.length - places
+    const aboveOne =
+      significant !== "" &&
+      (integerDigits > 1 || (integerDigits === 1 && significant !== "1"))
+    if (value < 0 || aboveOne) return { value: null, error: "probabilityRange" }
+  }
   return { value }
 }
 
@@ -102,12 +120,20 @@ function makeDistribution(kind: Kind, values: Map<Field, number>) {
   }
 }
 
-function describeEvent(event: Event, lang: string) {
-  const format = new Intl.NumberFormat(lang, {
+function formatBound(value: number, lang: string) {
+  const magnitude = Math.abs(value)
+  return new Intl.NumberFormat(lang, {
     useGrouping: false,
-    maximumSignificantDigits: 16,
-  })
-  const bound = format.format(event.lower)
+    maximumSignificantDigits: 17,
+    notation:
+      magnitude >= 1e12 || (magnitude > 0 && magnitude < 0.00001)
+        ? "scientific"
+        : "standard",
+  }).format(value)
+}
+
+function describeEvent(event: Event, lang: string) {
+  const bound = formatBound(event.lower, lang)
   switch (event.kind) {
     case "atMost":
       return `P(X ≤ ${bound})`
@@ -116,7 +142,7 @@ function describeEvent(event: Event, lang: string) {
     case "exactly":
       return `P(X = ${bound})`
     case "between":
-      return `P(${bound} ≤ X ≤ ${format.format(event.upper)})`
+      return `P(${bound} ≤ X ≤ ${formatBound(event.upper, lang)})`
   }
 }
 
@@ -128,7 +154,7 @@ function formatResult(
   return new Intl.NumberFormat(lang, {
     style,
     notation: value > 0 && value < 0.00001 ? "scientific" : "standard",
-    maximumSignificantDigits: 13,
+    maximumSignificantDigits: value >= 1 - 1e-12 && value < 1 ? 17 : 13,
     useGrouping: false,
   }).format(value)
 }
