@@ -2568,6 +2568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "image",
+    name: "Ghép và tách sprite sheet",
+    slug: "sprite-sheet-tool",
+  },
+  {
     category: "developer",
     name: "Trình định dạng và kiểm tra SQL",
     slug: "sql-formatter-and-linter",

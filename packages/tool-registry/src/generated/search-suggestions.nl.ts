@@ -2568,6 +2568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "image",
+    name: "Spritesheets maken en splitsen",
+    slug: "sprite-sheet-tool",
+  },
+  {
     category: "developer",
     name: "SQL-opmaker en -linter",
     slug: "sql-formatter-and-linter",

@@ -2568,6 +2568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "image",
+    name: "Tworzenie i dzielenie arkuszy sprite’ów",
+    slug: "sprite-sheet-tool",
+  },
+  {
     category: "developer",
     name: "Formatowanie i lintowanie SQL",
     slug: "sql-formatter-and-linter",

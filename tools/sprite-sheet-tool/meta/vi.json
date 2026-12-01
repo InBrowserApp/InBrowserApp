@@ -1,0 +1,4 @@
+{
+  "name": "Ghép và tách sprite sheet",
+  "description": "Tạo sprite sheet PNG kèm JSON atlas hoặc tách sprite theo lưới hay tọa độ. Ghép sprite ở kích thước gốc và tải ZIP ngay trong trình duyệt."
+}

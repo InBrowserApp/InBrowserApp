@@ -1,0 +1,4 @@
+{
+  "name": "Créer et découper une feuille de sprites",
+  "description": "Créez une feuille de sprites PNG avec son atlas JSON ou découpez-la par grille ou par coordonnées. Conservez la taille des sprites et téléchargez un ZIP dans votre navigateur."
+}

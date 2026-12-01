@@ -1,0 +1,4 @@
+{
+  "name": "Crea e dividi sprite sheet",
+  "description": "Crea uno sprite sheet PNG con un atlante JSON oppure dividilo per griglia o coordinate. Mantieni le dimensioni originali degli sprite e scarica uno ZIP nel browser."
+}

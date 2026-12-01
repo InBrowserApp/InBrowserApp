@@ -2568,6 +2568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "image",
+    name: "精灵图集打包与拆分",
+    slug: "sprite-sheet-tool",
+  },
+  {
     category: "developer",
     name: "SQL 格式化器与 Linter",
     slug: "sql-formatter-and-linter",

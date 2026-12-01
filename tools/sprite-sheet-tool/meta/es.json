@@ -1,0 +1,4 @@
+{
+  "name": "Crear y dividir hojas de sprites",
+  "description": "Crea una hoja de sprites PNG con su JSON de atlas o divídela mediante una cuadrícula o coordenadas. Conserva el tamaño original de los sprites y descarga el ZIP en tu navegador."
+}

@@ -234,6 +234,7 @@ catalog:
   docx: 9.16.0
   "@ofdjs/viewer": 0.1.1
   postal-mime: 4.2.1
+  potpack: 2.1.0
   mimetext: 3.0.28
   js-base64: 3.9.8
   pst-extractor: 1.12.0

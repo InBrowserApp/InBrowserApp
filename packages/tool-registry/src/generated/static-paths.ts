@@ -47198,6 +47198,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sprite-sheet-tool",
+    language: "ar",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "de",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "en",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "es",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "fr",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "he",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "hi",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "id",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "it",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "ja",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "ko",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "ms",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "nl",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "no",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "pl",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "pt",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "ru",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "sv",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "th",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "tr",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "vi",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "zh-CN",
+  },
+  {
+    slug: "sprite-sheet-tool",
+    language: "zh-TW",
+  },
+  {
     slug: "sql-formatter-and-linter",
     language: "ar",
   },
