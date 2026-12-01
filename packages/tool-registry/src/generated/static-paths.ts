@@ -45082,6 +45082,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "standard-deviation-percentile-calculator",
+    language: "ar",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "de",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "en",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "es",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "fr",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "he",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "hi",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "id",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "it",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "ja",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "ko",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "ms",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "nl",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "no",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "pl",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "pt",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "ru",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "sv",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "th",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "tr",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "vi",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "standard-deviation-percentile-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "step-to-glb-converter",
     language: "ar",
   },

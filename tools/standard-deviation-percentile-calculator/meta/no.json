@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for standardavvik og persentiler",
+  "description": "Lim inn et datasett og beregn standardavvik, varians, gjennomsnitt, median og valgfri persentil fra 0 til 100 for et utvalg eller en populasjon."
+}

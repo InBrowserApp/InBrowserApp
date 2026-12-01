@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "misc",
+    name: "標準偏差・パーセンタイル計算機",
+    slug: "standard-deviation-percentile-calculator",
+  },
+  {
     category: "3d-cad",
     name: "STEP → GLB 変換",
     slug: "step-to-glb-converter",

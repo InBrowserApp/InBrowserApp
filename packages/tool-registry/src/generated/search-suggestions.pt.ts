@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "misc",
+    name: "Calculadora de desvio padrão e percentis",
+    slug: "standard-deviation-percentile-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Conversor de STEP para GLB",
     slug: "step-to-glb-converter",

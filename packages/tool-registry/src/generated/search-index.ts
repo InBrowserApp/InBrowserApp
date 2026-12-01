@@ -62708,6 +62708,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "standard-deviation-percentile-calculator",
+    category: "misc",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "standard deviation",
+      "percentile",
+      "variance",
+      "statistics",
+      "sample",
+      "population",
+      "median",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الانحراف المعياري والمئينات",
+        description:
+          "الصق مجموعة بيانات لحساب الانحراف المعياري والتباين لعينة أو لمجتمع إحصائي، بالإضافة إلى المتوسط والوسيط وأي مئين من 0 إلى 100.",
+      },
+      de: {
+        name: "Rechner für Standardabweichung und Perzentile",
+        description:
+          "Berechne Standardabweichung und Varianz für Stichproben oder Grundgesamtheiten sowie Mittelwert, Median und beliebige Perzentile von 0 bis 100.",
+      },
+      en: {
+        name: "Standard Deviation and Percentile Calculator",
+        description:
+          "Paste a dataset to calculate sample or population standard deviation, variance, mean, median, and any percentile from 0 to 100.",
+      },
+      es: {
+        name: "Calculadora de desviación estándar y percentiles",
+        description:
+          "Pega un conjunto de datos para calcular la desviación estándar y la varianza muestral o poblacional, la media, la mediana y cualquier percentil de 0 a 100.",
+      },
+      fr: {
+        name: "Calculateur d’écart type et de percentiles",
+        description:
+          "Collez des données pour calculer l’écart type et la variance d’un échantillon ou d’une population, la moyenne, la médiane et tout percentile de 0 à 100.",
+      },
+      he: {
+        name: "מחשבון סטיית תקן ואחוזונים",
+        description:
+          "הדביקו נתונים כדי לחשב סטיית תקן ושונות של מדגם או אוכלוסייה, ממוצע, חציון וכל אחוזון מ־0 עד 100.",
+      },
+      hi: {
+        name: "मानक विचलन और प्रतिशतक कैलकुलेटर",
+        description:
+          "आँकड़े पेस्ट करके नमूने या समष्टि का मानक विचलन और प्रसरण निकालें। माध्य, माध्यिका और 0 से 100 तक का कोई भी प्रतिशतक देखें।",
+      },
+      id: {
+        name: "Kalkulator Simpangan Baku dan Persentil",
+        description:
+          "Tempel data untuk menghitung simpangan baku dan varians sampel atau populasi, rata-rata, median, serta persentil dari 0 hingga 100.",
+      },
+      it: {
+        name: "Calcolatore di deviazione standard e percentili",
+        description:
+          "Incolla i dati per calcolare deviazione standard e varianza del campione o della popolazione, media, mediana e qualsiasi percentile da 0 a 100.",
+      },
+      ja: {
+        name: "標準偏差・パーセンタイル計算機",
+        description:
+          "データを貼り付けるだけで、標本または母集団の標準偏差、分散、平均値、中央値と、0～100の任意のパーセンタイルを計算します。",
+      },
+      ko: {
+        name: "표준편차와 백분위수 계산기",
+        description:
+          "데이터를 붙여 넣어 표본 또는 모집단의 표준편차, 분산, 평균, 중앙값과 0부터 100까지의 백분위수를 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Sisihan Piawai dan Persentil",
+        description:
+          "Tampal set data untuk mengira sisihan piawai dan varians sampel atau populasi, min, median dan persentil dari 0 hingga 100.",
+      },
+      nl: {
+        name: "Calculator voor standaardafwijking en percentielen",
+        description:
+          "Plak een gegevensreeks en bereken de standaardafwijking, variantie, het gemiddelde, de mediaan en elk percentiel van 0 tot 100 voor een steekproef of populatie.",
+      },
+      no: {
+        name: "Kalkulator for standardavvik og persentiler",
+        description:
+          "Lim inn et datasett og beregn standardavvik, varians, gjennomsnitt, median og valgfri persentil fra 0 til 100 for et utvalg eller en populasjon.",
+      },
+      pl: {
+        name: "Kalkulator odchylenia standardowego i percentyli",
+        description:
+          "Wklej dane, aby obliczyć odchylenie standardowe, wariancję, średnią, medianę i dowolny percentyl od 0 do 100 dla próby lub populacji.",
+      },
+      pt: {
+        name: "Calculadora de desvio padrão e percentis",
+        description:
+          "Cole um conjunto de dados para calcular desvio padrão e variância amostrais ou populacionais, média, mediana e qualquer percentil de 0 a 100.",
+      },
+      ru: {
+        name: "Калькулятор стандартного отклонения и процентилей",
+        description:
+          "Вставьте данные, чтобы найти стандартное отклонение, дисперсию, среднее, медиану и любой процентиль от 0 до 100 для выборки или генеральной совокупности.",
+      },
+      sv: {
+        name: "Kalkylator för standardavvikelse och percentiler",
+        description:
+          "Klistra in ett datamaterial för att beräkna standardavvikelse, varians, medelvärde, median och valfri percentil mellan 0 och 100 för ett stickprov eller en population.",
+      },
+      th: {
+        name: "เครื่องคำนวณส่วนเบี่ยงเบนมาตรฐานและเปอร์เซ็นไทล์",
+        description:
+          "วางชุดข้อมูลเพื่อหาส่วนเบี่ยงเบนมาตรฐานและความแปรปรวนของกลุ่มตัวอย่างหรือประชากร พร้อมค่าเฉลี่ย มัธยฐาน และค่าเปอร์เซ็นไทล์ตั้งแต่ 0 ถึง 100",
+      },
+      tr: {
+        name: "Standart Sapma ve Yüzdelik Hesaplayıcı",
+        description:
+          "Veri kümenizi yapıştırın. Örneklem veya evren için standart sapma ve varyansı, ayrıca ortalamayı, medyanı ve 0 ile 100 arasında bir yüzdeliği hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính độ lệch chuẩn và bách phân vị",
+        description:
+          "Dán tập dữ liệu để tính độ lệch chuẩn và phương sai cho mẫu hoặc tổng thể, cùng số trung bình, trung vị và bách phân vị bất kỳ từ 0 đến 100.",
+      },
+      "zh-CN": {
+        name: "标准差和百分位数计算器",
+        description:
+          "粘贴数据集，计算样本或总体的标准差、方差、平均数、中位数，以及 0 到 100 之间的任意百分位数。",
+      },
+      "zh-TW": {
+        name: "標準差與百分位數計算機",
+        description:
+          "貼上資料集，計算樣本或母體的標準差、變異數、平均數、中位數，以及 0 到 100 之間的任意百分位數。",
+      },
+    },
+  },
+  {
     slug: "step-to-glb-converter",
     category: "3d-cad",
     icon: "arrow-left-right",

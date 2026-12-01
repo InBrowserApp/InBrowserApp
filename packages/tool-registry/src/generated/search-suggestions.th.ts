@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "misc",
+    name: "เครื่องคำนวณส่วนเบี่ยงเบนมาตรฐานและเปอร์เซ็นไทล์",
+    slug: "standard-deviation-percentile-calculator",
+  },
+  {
     category: "3d-cad",
     name: "โปรแกรมแปลง STEP เป็น GLB",
     slug: "step-to-glb-converter",

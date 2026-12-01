@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de desviación estándar y percentiles",
+  "description": "Pega un conjunto de datos para calcular la desviación estándar y la varianza muestral o poblacional, la media, la mediana y cualquier percentil de 0 a 100."
+}

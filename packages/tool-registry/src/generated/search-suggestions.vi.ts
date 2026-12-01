@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "misc",
+    name: "Máy tính độ lệch chuẩn và bách phân vị",
+    slug: "standard-deviation-percentile-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Trình chuyển đổi STEP sang GLB",
     slug: "step-to-glb-converter",
