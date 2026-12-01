@@ -979,6 +979,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX-Tracks zusammenführen und teilen",
+    slug: "gpx-track-merge-split",
+  },
+  {
+    category: "geo",
     name: "GPX-Tracks kürzen und Privatsphäre schützen",
     slug: "gpx-track-trimmer",
   },

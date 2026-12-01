@@ -979,6 +979,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX ट्रैक जोड़ें और बाँटें",
+    slug: "gpx-track-merge-split",
+  },
+  {
+    category: "geo",
     name: "GPX ट्रैक की काट-छाँट और निजता",
     slug: "gpx-track-trimmer",
   },

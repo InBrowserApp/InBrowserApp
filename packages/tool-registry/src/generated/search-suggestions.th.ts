@@ -979,6 +979,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "รวมและแยกแทร็ก GPX",
+    slug: "gpx-track-merge-split",
+  },
+  {
+    category: "geo",
     name: "ตัดแทร็ก GPX และปกป้องความเป็นส่วนตัว",
     slug: "gpx-track-trimmer",
   },

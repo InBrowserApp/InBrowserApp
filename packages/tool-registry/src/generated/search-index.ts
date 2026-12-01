@@ -25080,6 +25080,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gpx-track-merge-split",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "gpx",
+      "merge",
+      "split",
+      "join",
+      "combine",
+      "segment",
+      "gps",
+      "track",
+    ],
+    locales: {
+      ar: {
+        name: "دمج مسارات GPX وتقسيمها",
+        description:
+          "ادمج ملفات GPX بالترتيب الذي تختاره، أو قسّم مسار GPS حسب المقاطع المسجّلة أو المسافة. عاين المسارات المسجّلة على الخريطة ونزّل ملفات GPX الناتجة.",
+      },
+      de: {
+        name: "GPX-Tracks zusammenführen und teilen",
+        description:
+          "Führe GPX-Dateien in deiner Reihenfolge zusammen oder teile einen GPS-Track nach aufgezeichneten Segmenten oder Strecke. Prüfe die Tracks auf der Karte und lade die bearbeiteten GPX-Dateien herunter.",
+      },
+      en: {
+        name: "GPX Track Merger & Splitter",
+        description:
+          "Merge GPX files in order or split a GPS track by recorded segment or distance. Preview the tracks on a map and download the edited GPX files.",
+      },
+      es: {
+        name: "Combinar y dividir trayectos GPX",
+        description:
+          "Combina archivos GPX en el orden que elijas o divide un trayecto GPS por segmento grabado o por distancia. Revisa los trayectos en el mapa y descarga los GPX editados.",
+      },
+      fr: {
+        name: "Fusionner et scinder des traces GPX",
+        description:
+          "Fusionnez des fichiers GPX dans l’ordre de votre choix ou scindez une trace GPS par segment enregistré ou selon la distance. Vérifiez les traces sur la carte et téléchargez les GPX modifiés.",
+      },
+      he: {
+        name: "מיזוג ופיצול מסלולי GPX",
+        description:
+          "מזגו קובצי GPX לפי הסדר הרצוי או פצלו מסלול GPS לפי מקטעים מוקלטים או מרחק. בדקו את המסלולים המוקלטים במפה והורידו את קובצי ה־GPX הערוכים.",
+      },
+      hi: {
+        name: "GPX ट्रैक जोड़ें और बाँटें",
+        description:
+          "GPX फ़ाइलों को मनचाहे क्रम में जोड़ें या GPS ट्रैक को दर्ज खंडों या दूरी के हिसाब से बाँटें। ट्रैक मानचित्र पर देखें और बदली हुई GPX फ़ाइलें डाउनलोड करें।",
+      },
+      id: {
+        name: "Penggabung & Pemisah Jalur GPX",
+        description:
+          "Gabungkan file GPX secara berurutan atau pisahkan jalur GPS berdasarkan segmen rekaman atau jarak. Pratinjau jalur di peta dan unduh file GPX yang diedit.",
+      },
+      it: {
+        name: "Unire e dividere tracce GPX",
+        description:
+          "Unisci file GPX nell’ordine che preferisci o dividi una traccia GPS per segmento registrato o per distanza. Controlla le tracce sulla mappa e scarica i file GPX modificati.",
+      },
+      ja: {
+        name: "GPXトラックの結合・分割",
+        description:
+          "GPXファイルを順番に結合したり、記録された区間や距離でGPSトラックを分割したりできます。地図でトラックを確認し、編集後のGPXファイルをダウンロードします。",
+      },
+      ko: {
+        name: "GPX 트랙 병합 및 분할",
+        description:
+          "GPX 파일을 순서대로 병합하거나 기록된 구간 또는 거리로 GPS 트랙을 분할합니다. 지도에서 트랙을 미리 보고 편집한 GPX 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penggabung & Pemisah Jejak GPX",
+        description:
+          "Gabungkan fail GPX mengikut urutan atau pisahkan jejak GPS mengikut segmen rakaman atau jarak. Pratonton jejak pada peta dan muat turun fail GPX yang diedit.",
+      },
+      nl: {
+        name: "GPX-tracks samenvoegen en splitsen",
+        description:
+          "Voeg GPX-bestanden samen in de gewenste volgorde of splits een gps-track op opgenomen segmenten of afstand. Bekijk de tracks op de kaart en download de bewerkte GPX-bestanden.",
+      },
+      no: {
+        name: "Slå sammen og del GPX-spor",
+        description:
+          "Slå sammen GPX-filer i ønsket rekkefølge eller del et GPS-spor etter registrert segment eller avstand. Sjekk sporene på kartet og last ned de redigerte GPX-filene.",
+      },
+      pl: {
+        name: "Łączenie i dzielenie śladów GPX",
+        description:
+          "Połącz pliki GPX w wybranej kolejności lub podziel ślad GPS według zapisanych segmentów albo dystansu. Sprawdź ślady na mapie i pobierz zmienione pliki GPX.",
+      },
+      pt: {
+        name: "Mesclar e dividir trilhas GPX",
+        description:
+          "Mescle arquivos GPX na ordem que preferir ou divida uma trilha GPS por segmento registrado ou distância. Confira as trilhas no mapa e baixe os arquivos GPX editados.",
+      },
+      ru: {
+        name: "Объединение и разделение GPX-треков",
+        description:
+          "Объедините файлы GPX в нужном порядке или разделите GPS-трек по записанным сегментам или по дистанции. Проверьте треки на карте и скачайте готовые файлы GPX.",
+      },
+      sv: {
+        name: "Slå ihop och dela GPX-spår",
+        description:
+          "Slå ihop GPX-filer i valfri ordning eller dela upp ett GPS-spår efter registrerat segment eller avstånd. Granska spåren på kartan och ladda ned de redigerade GPX-filerna.",
+      },
+      th: {
+        name: "รวมและแยกแทร็ก GPX",
+        description:
+          "รวมไฟล์ GPX ตามลำดับ หรือแยกแทร็ก GPS ตามช่วงที่บันทึกหรือระยะทาง ดูตัวอย่างแทร็กบนแผนที่และดาวน์โหลดไฟล์ GPX ที่แก้ไขแล้ว",
+      },
+      tr: {
+        name: "GPX İzi Birleştirme ve Bölme",
+        description:
+          "GPX dosyalarını istediğiniz sırada birleştirin veya GPS izini kayıtlı bölümlerine ya da mesafeye göre bölün. İzleri haritada önizleyin ve düzenlenen GPX dosyalarını indirin.",
+      },
+      vi: {
+        name: "Gộp và chia hành trình GPX",
+        description:
+          "Gộp tệp GPX theo thứ tự hoặc chia hành trình GPS theo đoạn đã ghi hay khoảng cách. Xem trước hành trình trên bản đồ và tải các tệp GPX đã sửa.",
+      },
+      "zh-CN": {
+        name: "GPX 轨迹合并与拆分",
+        description:
+          "按顺序合并 GPX 文件，或按记录分段或距离拆分 GPS 轨迹。在地图上预览轨迹并下载编辑后的 GPX 文件。",
+      },
+      "zh-TW": {
+        name: "GPX 航跡合併與拆分",
+        description:
+          "依序合併 GPX 檔案，或依記錄區段或距離拆分 GPS 航跡。在地圖上預覽航跡並下載編輯後的 GPX 檔案。",
+      },
+    },
+  },
+  {
     slug: "gpx-track-trimmer",
     category: "geo",
     icon: "scissors",

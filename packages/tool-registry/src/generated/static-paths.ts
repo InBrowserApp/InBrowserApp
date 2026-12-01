@@ -17942,6 +17942,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gpx-track-merge-split",
+    language: "ar",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "de",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "en",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "es",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "fr",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "he",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "hi",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "id",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "it",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "ja",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "ko",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "ms",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "nl",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "no",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "pl",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "pt",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "ru",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "sv",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "th",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "tr",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "vi",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "zh-CN",
+  },
+  {
+    slug: "gpx-track-merge-split",
+    language: "zh-TW",
+  },
+  {
     slug: "gpx-track-trimmer",
     language: "ar",
   },

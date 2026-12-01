@@ -979,6 +979,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Penggabung & Pemisah Jalur GPX",
+    slug: "gpx-track-merge-split",
+  },
+  {
+    category: "geo",
     name: "Pangkas Jalur GPX & Privasi",
     slug: "gpx-track-trimmer",
   },

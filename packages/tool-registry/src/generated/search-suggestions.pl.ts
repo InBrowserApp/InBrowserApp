@@ -979,6 +979,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Łączenie i dzielenie śladów GPX",
+    slug: "gpx-track-merge-split",
+  },
+  {
+    category: "geo",
     name: "Przycinanie śladu GPX i ochrona prywatności",
     slug: "gpx-track-trimmer",
   },

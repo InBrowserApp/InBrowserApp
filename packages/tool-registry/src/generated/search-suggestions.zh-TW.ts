@@ -979,6 +979,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX 航跡合併與拆分",
+    slug: "gpx-track-merge-split",
+  },
+  {
+    category: "geo",
     name: "GPX 航跡裁剪與隱私保護",
     slug: "gpx-track-trimmer",
   },
