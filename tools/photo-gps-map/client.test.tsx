@@ -38,9 +38,9 @@ it("lets users inspect a photo from the list or map and download the example", (
   expect(screen.getByText("-9.1365°")).toBeTruthy()
   fireEvent.click(screen.getByRole("button", { name: "Second map marker" }))
   expect(photo.getAttribute("aria-pressed")).toBe("false")
-  expect(screen.getByText("38.7139°")).toBeTruthy()
+  expect(screen.getByText("41.1457°")).toBeTruthy()
   expect(
-    screen.getByRole("heading", { name: "Castelo de São Jorge.jpg" })
+    screen.getByRole("heading", { name: "Torre dos Clérigos.jpg" })
   ).toBeTruthy()
   fireEvent.click(screen.getByRole("button", { name: messages.download }))
   expect(downloadBlob).toHaveBeenCalledWith(

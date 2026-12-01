@@ -38,7 +38,12 @@ function renderable(geometry: Geometry): Geometry | null {
 function fit(map: LeafletMap, layer: GeoJSON | null) {
   const bounds = layer?.getBounds()
   if (bounds?.isValid())
-    map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 })
+    map.fitBounds(bounds, {
+      paddingTopLeft: [28, 28],
+      // Leave room for the zoom and fit buttons along the right edge.
+      paddingBottomRight: [64, 28],
+      maxZoom: 15,
+    })
   else map.setView(worldCenter, 1)
 }
 

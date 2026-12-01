@@ -23,8 +23,8 @@ type Selection = { files: File[]; outcome?: BatchOutcome } | "example"
 const example: PhotoBatch = {
   photos: [
     { name: "Praça do Comércio.jpg", coordinates: [-9.1365, 38.7078] },
-    { name: "Castelo de São Jorge.jpg", coordinates: [-9.1335, 38.7139] },
-    { name: "Ponte 25 de Abril.jpg", coordinates: [-9.1781, 38.6898] },
+    { name: "Torre dos Clérigos.jpg", coordinates: [-8.6147, 41.1457] },
+    { name: "Ponta da Piedade.jpg", coordinates: [-8.6697, 37.0819] },
   ],
   noGps: 0,
   unreadable: 0,
