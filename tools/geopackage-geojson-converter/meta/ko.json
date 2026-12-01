@@ -1,0 +1,4 @@
+{
+  "name": "GeoPackage와 GeoJSON 변환기",
+  "description": "GeoPackage 레이어를 GeoJSON으로 변환하거나 GeoJSON에서 .gpkg 파일을 만드세요. 피처를 미리 보고 GeoPackage 좌표를 WGS 84로 재투영한 뒤 결과를 다운로드할 수 있습니다."
+}

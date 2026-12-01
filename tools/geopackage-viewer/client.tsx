@@ -12,7 +12,7 @@ import {
 } from "@workspace/ui/components/ui/empty"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { Database, FolderInput, Layers, Sparkles } from "@workspace/ui/icons"
-import type { Entry, LayerPreview } from "./read"
+import type { Entry, LayerPreview } from "@workspace/geospatial/geopackage"
 import type english from "./messages/en.json"
 
 export type Messages = { readonly [Key in keyof typeof english]: string }

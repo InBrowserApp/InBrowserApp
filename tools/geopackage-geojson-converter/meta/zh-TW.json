@@ -1,0 +1,4 @@
+{
+  "name": "GeoPackage 與 GeoJSON 轉換器",
+  "description": "將 GeoPackage 圖層轉換為 GeoJSON，或將 GeoJSON 轉換為 .gpkg 檔案。預覽圖徵、將 GeoPackage 座標重投影至 WGS 84，並在本機下載。"
+}

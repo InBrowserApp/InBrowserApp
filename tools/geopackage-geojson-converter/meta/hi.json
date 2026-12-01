@@ -1,0 +1,4 @@
+{
+  "name": "GeoPackage और GeoJSON कन्वर्टर",
+  "description": "GeoPackage की परतों को GeoJSON में बदलें या GeoJSON से .gpkg फ़ाइल बनाएँ। फ़ीचर का पूर्वावलोकन देखें, GeoPackage के निर्देशांक WGS 84 में बदलें और ब्राउज़र से नतीजा डाउनलोड करें।"
+}

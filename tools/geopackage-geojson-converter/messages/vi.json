@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Mở GeoPackage hoặc GeoJSON",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây để chuyển đổi",
+  "example": "Dùng thử ví dụ GeoPackage",
+  "privacy": "Tệp của bạn không rời khỏi trình duyệt.",
+  "reading": "Đang đọc tệp…",
+  "converting": "Đang chuyển đổi lớp…",
+  "invalid": "Không thể đọc tệp này. Hãy chọn tệp .gpkg, .geojson hoặc .json đầy đủ.",
+  "empty": "GeoPackage này không có lớp vector hoặc bảng thuộc tính để chuyển đổi.",
+  "projection": "Không thể chuyển hệ tọa độ của lớp này sang WGS 84. Hãy chọn lớp khác hoặc chuyển hệ tọa độ trong GIS trước.",
+  "geometry": "Lớp này chứa hình học mà GeoJSON không thể biểu diễn. Hãy chọn lớp khác hoặc chuyển hình học sang dạng vector chuẩn trong GIS.",
+  "invalidCoordinates": "GeoJSON cần kinh độ và vĩ độ WGS 84. Hãy chuyển dữ liệu nguồn sang EPSG:4326 trước.",
+  "layer": "Lớp hoặc bảng",
+  "features": "Đối tượng",
+  "preview": "Bản đồ xem trước hiển thị {shown} trong tổng số {total} đối tượng.",
+  "map": "Bản đồ xem trước chuyển đổi",
+  "fit": "Vừa với dữ liệu",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ",
+  "downloadGeojson": "Tải GeoJSON",
+  "downloadGeopackage": "Tải GeoPackage"
+}

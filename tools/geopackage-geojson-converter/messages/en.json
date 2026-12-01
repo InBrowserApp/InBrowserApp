@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Open GeoPackage or GeoJSON",
+  "changeFile": "Change file",
+  "dropHint": "Or drop a file here to convert it",
+  "example": "Try a GeoPackage example",
+  "privacy": "Your file stays in your browser.",
+  "reading": "Reading the file…",
+  "converting": "Converting the layer…",
+  "invalid": "Could not read this file. Choose a complete .gpkg, .geojson, or .json file.",
+  "empty": "This GeoPackage has no vector layers or attribute tables to convert.",
+  "projection": "This layer’s coordinate system could not be transformed to WGS 84. Choose another layer or reproject it in your GIS first.",
+  "geometry": "This layer contains a geometry that GeoJSON cannot represent. Choose another layer or convert its geometries to standard vector shapes in your GIS.",
+  "invalidCoordinates": "GeoJSON needs WGS 84 longitude and latitude. Reproject the source to EPSG:4326 first.",
+  "layer": "Layer or table",
+  "features": "Features",
+  "preview": "Map preview shows {shown} of {total} features.",
+  "map": "Conversion map preview",
+  "fit": "Fit to data",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "downloadGeojson": "Download GeoJSON",
+  "downloadGeopackage": "Download GeoPackage"
+}

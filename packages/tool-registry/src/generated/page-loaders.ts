@@ -255,6 +255,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "geojson-simplifier": () => import("@tool/geojson-simplifier/page"),
   "geojson-validator": () => import("@tool/geojson-validator/page"),
   "geojson-viewer": () => import("@tool/geojson-viewer/page"),
+  "geopackage-geojson-converter": () =>
+    import("@tool/geopackage-geojson-converter/page"),
   "geopackage-viewer": () => import("@tool/geopackage-viewer/page"),
   "geotiff-viewer": () => import("@tool/geotiff-viewer/page"),
   "gif-compressor": () => import("@tool/gif-compressor/page"),

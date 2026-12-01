@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Abrir GeoPackage ou GeoJSON",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Ou solte um arquivo aqui para convertê-lo",
+  "example": "Testar um GeoPackage de exemplo",
+  "privacy": "Seu arquivo fica no navegador.",
+  "reading": "Lendo o arquivo…",
+  "converting": "Convertendo a camada…",
+  "invalid": "Não foi possível ler o arquivo. Escolha um arquivo .gpkg, .geojson ou .json completo.",
+  "empty": "Este GeoPackage não contém camadas vetoriais nem tabelas de atributos para converter.",
+  "projection": "Não foi possível transformar as coordenadas desta camada para WGS 84. Escolha outra camada ou reprojete-a primeiro no seu SIG.",
+  "geometry": "Esta camada contém uma geometria que o GeoJSON não pode representar. Escolha outra camada ou converta suas geometrias para tipos vetoriais padrão no seu SIG.",
+  "invalidCoordinates": "O GeoJSON precisa de coordenadas de longitude e latitude em WGS 84. Reprojete os dados de origem para EPSG:4326 primeiro.",
+  "layer": "Camada ou tabela",
+  "features": "Feições",
+  "preview": "A prévia no mapa mostra {shown} de {total} feições.",
+  "map": "Prévia da conversão no mapa",
+  "fit": "Ajustar aos dados",
+  "zoomIn": "Aproximar",
+  "zoomOut": "Afastar",
+  "downloadGeojson": "Baixar GeoJSON",
+  "downloadGeopackage": "Baixar GeoPackage"
+}

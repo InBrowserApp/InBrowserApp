@@ -1,0 +1,4 @@
+{
+  "name": "GeoPackage ve GeoJSON Dönüştürücü",
+  "description": "GeoPackage katmanlarını GeoJSON'a dönüştürün veya GeoJSON'dan bir .gpkg dosyası oluşturun. Coğrafi detayları önizleyin, GeoPackage koordinatlarını WGS 84'e dönüştürün ve sonucu tarayıcınızdan indirin."
+}
