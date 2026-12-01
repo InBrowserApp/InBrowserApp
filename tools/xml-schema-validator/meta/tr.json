@@ -1,0 +1,4 @@
+{
+  "name": "XML Doğrulayıcı (XSD)",
+  "description": "XML belgesini tarayıcınızda XSD 1.0 şemasına göre doğrulayın. İki dosyayı açın veya içeriklerini yapıştırın, ardından hataları satır numaraları ve XML yollarıyla inceleyin."
+}

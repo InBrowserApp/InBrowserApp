@@ -75734,6 +75734,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "xml-schema-validator",
+    category: "json",
+    icon: "file-check",
+    tags: ["xml", "xsd", "xml schema", "validator", "validation", "developer"],
+    locales: {
+      ar: {
+        name: "مدقّق مخططات XML ⁦(XSD)⁩",
+        description:
+          "تحقّق من مطابقة مستند XML لمخطط ⁦XSD 1.0⁩ في متصفحك. الصق المستند والمخطط أو افتحهما من ملفين، ثم راجع الأخطاء باستخدام أرقام الأسطر ومسارات XML.",
+      },
+      de: {
+        name: "XML-Schema-Validator (XSD)",
+        description:
+          "Prüfe ein XML-Dokument anhand eines XSD-1.0-Schemas direkt im Browser. Füge beide Inhalte ein oder öffne die Dateien. Zeilennummern und XML-Pfade helfen dir, Fehler zu finden.",
+      },
+      en: {
+        name: "XML Schema Validator (XSD)",
+        description:
+          "Validate an XML document against an XSD 1.0 schema in your browser. Paste or open both files and inspect errors with line numbers and XML paths.",
+      },
+      es: {
+        name: "Validador de XML con esquema XSD",
+        description:
+          "Valida un documento XML con un esquema XSD 1.0 en tu navegador. Pega el contenido de ambos archivos o ábrelos para ver errores con números de línea y rutas XML.",
+      },
+      fr: {
+        name: "Validateur XML avec schéma XSD",
+        description:
+          "Vérifiez la conformité d’un document XML à un schéma XSD 1.0 dans votre navigateur. Collez les deux contenus ou ouvrez les fichiers pour voir les erreurs avec les numéros de ligne et les chemins XML.",
+      },
+      he: {
+        name: "מאמת סכמה ל־XML ⁦(XSD)⁩",
+        description:
+          "בדקו בדפדפן אם מסמך XML תואם לסכמה בתקן ⁦XSD 1.0⁩. הדביקו או פתחו את שני הקבצים ואתרו שגיאות בעזרת מספרי שורות ונתיבי XML.",
+      },
+      hi: {
+        name: "XML स्कीमा वैलिडेटर (XSD)",
+        description:
+          "ब्राउज़र में जाँचें कि XML दस्तावेज़ XSD 1.0 स्कीमा से मेल खाता है या नहीं। दोनों फ़ाइलें खोलें या उनका टेक्स्ट पेस्ट करें, फिर पंक्ति नंबर और XML पाथ से गड़बड़ियाँ ढूँढें।",
+      },
+      id: {
+        name: "Validator XML dengan XSD",
+        description:
+          "Validasi dokumen XML terhadap skema XSD 1.0 di browser. Tempel atau buka kedua file, lalu periksa kesalahan dengan nomor baris dan jalur XML.",
+      },
+      it: {
+        name: "Validatore XML con schema XSD",
+        description:
+          "Convalida un documento XML rispetto a uno schema XSD 1.0 nel browser. Incolla il contenuto o apri entrambi i file per esaminare gli errori con i numeri di riga e i percorsi XML.",
+      },
+      ja: {
+        name: "XMLスキーマ検証ツール（XSD）",
+        description:
+          "XSD 1.0スキーマに対してXML文書をブラウザ内で検証します。両方のファイルを貼り付けるか開き、行番号とXMLパスを含むエラーを確認できます。",
+      },
+      ko: {
+        name: "XML 스키마 유효성 검사기 (XSD)",
+        description:
+          "브라우저에서 XSD 1.0 스키마를 기준으로 XML 문서의 유효성을 검사합니다. 두 파일을 붙여넣거나 열고 줄 번호와 XML 경로가 표시된 오류를 확인하세요.",
+      },
+      ms: {
+        name: "Pengesah XML berdasarkan XSD",
+        description:
+          "Sahkan dokumen XML berdasarkan skema XSD 1.0 dalam pelayar. Tampal atau buka kedua-dua fail, kemudian semak ralat melalui nombor baris dan laluan XML.",
+      },
+      nl: {
+        name: "XML valideren met een XSD-schema",
+        description:
+          "Valideer een XML-document aan de hand van een XSD 1.0-schema in je browser. Plak de inhoud of open beide bestanden en bekijk fouten met regelnummers en XML-paden.",
+      },
+      no: {
+        name: "Valider XML mot et XSD-skjema",
+        description:
+          "Valider et XML-dokument mot et XSD 1.0-skjema i nettleseren. Lim inn innholdet eller åpne begge filene, og finn feil med linjenumre og XML-stier.",
+      },
+      pl: {
+        name: "Walidator XML według schematu XSD",
+        description:
+          "Sprawdź dokument XML względem schematu XSD 1.0 w przeglądarce. Otwórz oba pliki lub wklej ich zawartość i przejrzyj błędy z numerami wierszy i ścieżkami XML.",
+      },
+      pt: {
+        name: "Validador de XML com esquema XSD",
+        description:
+          "Valide um documento XML com um esquema XSD 1.0 no navegador. Cole o conteúdo ou abra os dois arquivos para ver os erros com números de linha e caminhos XML.",
+      },
+      ru: {
+        name: "Валидатор XML по схеме XSD",
+        description:
+          "Проверьте XML-документ по схеме XSD 1.0 прямо в браузере. Вставьте содержимое или откройте оба файла, чтобы найти ошибки по номерам строк и путям XML.",
+      },
+      sv: {
+        name: "XML Schema-validerare (XSD)",
+        description:
+          "Validera ett XML-dokument mot ett XSD 1.0-schema i webbläsaren. Klistra in innehållet eller öppna båda filerna och hitta fel med radnummer och XML-sökvägar.",
+      },
+      th: {
+        name: "ตัวตรวจสอบ XML ตามสคีมา XSD",
+        description:
+          "ตรวจสอบเอกสาร XML เทียบกับสคีมา XSD 1.0 ในเบราว์เซอร์ วางข้อมูลหรือเปิดไฟล์ทั้งสอง แล้วดูข้อผิดพลาดพร้อมหมายเลขบรรทัดและพาธ XML",
+      },
+      tr: {
+        name: "XML Doğrulayıcı (XSD)",
+        description:
+          "XML belgesini tarayıcınızda XSD 1.0 şemasına göre doğrulayın. İki dosyayı açın veya içeriklerini yapıştırın, ardından hataları satır numaraları ve XML yollarıyla inceleyin.",
+      },
+      vi: {
+        name: "Trình xác thực XML theo XSD",
+        description:
+          "Xác thực tài liệu XML theo schema XSD 1.0 ngay trong trình duyệt. Dán hoặc mở cả hai tệp rồi xem lỗi theo số dòng và đường dẫn XML.",
+      },
+      "zh-CN": {
+        name: "XML Schema 校验器",
+        description:
+          "在浏览器中根据 XSD 1.0 架构验证 XML 文档。粘贴或打开两个文件，查看带有行号和 XML 路径的错误。",
+      },
+      "zh-TW": {
+        name: "XML Schema 驗證器",
+        description:
+          "在瀏覽器中依照 XSD 1.0 結構描述驗證 XML 文件。貼上或開啟兩個檔案，檢視附有行號和 XML 路徑的錯誤。",
+      },
+    },
+    relatedGroups: ["json-xml"],
+    relatedTools: ["xml-to-json-converter", "json-schema-validator"],
+  },
+  {
     slug: "xml-to-json-converter",
     category: "json",
     icon: "file-json-2",
@@ -75856,7 +75981,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["json-xml"],
-    relatedTools: ["json-to-xml-converter", "json-formatter"],
+    relatedTools: [
+      "json-to-xml-converter",
+      "xml-schema-validator",
+      "json-formatter",
+    ],
   },
   {
     slug: "xxhash-xxh3-128-hash-text-or-file",
@@ -152533,6 +152662,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "xlsx-to-ods-converter",
     ],
   },
+  "xml-schema-validator": {
+    slug: "xml-schema-validator",
+    category: "json",
+    icon: "file-check",
+    tags: ["xml", "xsd", "xml schema", "validator", "validation", "developer"],
+    locales: {
+      ar: {
+        name: "مدقّق مخططات XML ⁦(XSD)⁩",
+        description:
+          "تحقّق من مطابقة مستند XML لمخطط ⁦XSD 1.0⁩ في متصفحك. الصق المستند والمخطط أو افتحهما من ملفين، ثم راجع الأخطاء باستخدام أرقام الأسطر ومسارات XML.",
+      },
+      de: {
+        name: "XML-Schema-Validator (XSD)",
+        description:
+          "Prüfe ein XML-Dokument anhand eines XSD-1.0-Schemas direkt im Browser. Füge beide Inhalte ein oder öffne die Dateien. Zeilennummern und XML-Pfade helfen dir, Fehler zu finden.",
+      },
+      en: {
+        name: "XML Schema Validator (XSD)",
+        description:
+          "Validate an XML document against an XSD 1.0 schema in your browser. Paste or open both files and inspect errors with line numbers and XML paths.",
+      },
+      es: {
+        name: "Validador de XML con esquema XSD",
+        description:
+          "Valida un documento XML con un esquema XSD 1.0 en tu navegador. Pega el contenido de ambos archivos o ábrelos para ver errores con números de línea y rutas XML.",
+      },
+      fr: {
+        name: "Validateur XML avec schéma XSD",
+        description:
+          "Vérifiez la conformité d’un document XML à un schéma XSD 1.0 dans votre navigateur. Collez les deux contenus ou ouvrez les fichiers pour voir les erreurs avec les numéros de ligne et les chemins XML.",
+      },
+      he: {
+        name: "מאמת סכמה ל־XML ⁦(XSD)⁩",
+        description:
+          "בדקו בדפדפן אם מסמך XML תואם לסכמה בתקן ⁦XSD 1.0⁩. הדביקו או פתחו את שני הקבצים ואתרו שגיאות בעזרת מספרי שורות ונתיבי XML.",
+      },
+      hi: {
+        name: "XML स्कीमा वैलिडेटर (XSD)",
+        description:
+          "ब्राउज़र में जाँचें कि XML दस्तावेज़ XSD 1.0 स्कीमा से मेल खाता है या नहीं। दोनों फ़ाइलें खोलें या उनका टेक्स्ट पेस्ट करें, फिर पंक्ति नंबर और XML पाथ से गड़बड़ियाँ ढूँढें।",
+      },
+      id: {
+        name: "Validator XML dengan XSD",
+        description:
+          "Validasi dokumen XML terhadap skema XSD 1.0 di browser. Tempel atau buka kedua file, lalu periksa kesalahan dengan nomor baris dan jalur XML.",
+      },
+      it: {
+        name: "Validatore XML con schema XSD",
+        description:
+          "Convalida un documento XML rispetto a uno schema XSD 1.0 nel browser. Incolla il contenuto o apri entrambi i file per esaminare gli errori con i numeri di riga e i percorsi XML.",
+      },
+      ja: {
+        name: "XMLスキーマ検証ツール（XSD）",
+        description:
+          "XSD 1.0スキーマに対してXML文書をブラウザ内で検証します。両方のファイルを貼り付けるか開き、行番号とXMLパスを含むエラーを確認できます。",
+      },
+      ko: {
+        name: "XML 스키마 유효성 검사기 (XSD)",
+        description:
+          "브라우저에서 XSD 1.0 스키마를 기준으로 XML 문서의 유효성을 검사합니다. 두 파일을 붙여넣거나 열고 줄 번호와 XML 경로가 표시된 오류를 확인하세요.",
+      },
+      ms: {
+        name: "Pengesah XML berdasarkan XSD",
+        description:
+          "Sahkan dokumen XML berdasarkan skema XSD 1.0 dalam pelayar. Tampal atau buka kedua-dua fail, kemudian semak ralat melalui nombor baris dan laluan XML.",
+      },
+      nl: {
+        name: "XML valideren met een XSD-schema",
+        description:
+          "Valideer een XML-document aan de hand van een XSD 1.0-schema in je browser. Plak de inhoud of open beide bestanden en bekijk fouten met regelnummers en XML-paden.",
+      },
+      no: {
+        name: "Valider XML mot et XSD-skjema",
+        description:
+          "Valider et XML-dokument mot et XSD 1.0-skjema i nettleseren. Lim inn innholdet eller åpne begge filene, og finn feil med linjenumre og XML-stier.",
+      },
+      pl: {
+        name: "Walidator XML według schematu XSD",
+        description:
+          "Sprawdź dokument XML względem schematu XSD 1.0 w przeglądarce. Otwórz oba pliki lub wklej ich zawartość i przejrzyj błędy z numerami wierszy i ścieżkami XML.",
+      },
+      pt: {
+        name: "Validador de XML com esquema XSD",
+        description:
+          "Valide um documento XML com um esquema XSD 1.0 no navegador. Cole o conteúdo ou abra os dois arquivos para ver os erros com números de linha e caminhos XML.",
+      },
+      ru: {
+        name: "Валидатор XML по схеме XSD",
+        description:
+          "Проверьте XML-документ по схеме XSD 1.0 прямо в браузере. Вставьте содержимое или откройте оба файла, чтобы найти ошибки по номерам строк и путям XML.",
+      },
+      sv: {
+        name: "XML Schema-validerare (XSD)",
+        description:
+          "Validera ett XML-dokument mot ett XSD 1.0-schema i webbläsaren. Klistra in innehållet eller öppna båda filerna och hitta fel med radnummer och XML-sökvägar.",
+      },
+      th: {
+        name: "ตัวตรวจสอบ XML ตามสคีมา XSD",
+        description:
+          "ตรวจสอบเอกสาร XML เทียบกับสคีมา XSD 1.0 ในเบราว์เซอร์ วางข้อมูลหรือเปิดไฟล์ทั้งสอง แล้วดูข้อผิดพลาดพร้อมหมายเลขบรรทัดและพาธ XML",
+      },
+      tr: {
+        name: "XML Doğrulayıcı (XSD)",
+        description:
+          "XML belgesini tarayıcınızda XSD 1.0 şemasına göre doğrulayın. İki dosyayı açın veya içeriklerini yapıştırın, ardından hataları satır numaraları ve XML yollarıyla inceleyin.",
+      },
+      vi: {
+        name: "Trình xác thực XML theo XSD",
+        description:
+          "Xác thực tài liệu XML theo schema XSD 1.0 ngay trong trình duyệt. Dán hoặc mở cả hai tệp rồi xem lỗi theo số dòng và đường dẫn XML.",
+      },
+      "zh-CN": {
+        name: "XML Schema 校验器",
+        description:
+          "在浏览器中根据 XSD 1.0 架构验证 XML 文档。粘贴或打开两个文件，查看带有行号和 XML 路径的错误。",
+      },
+      "zh-TW": {
+        name: "XML Schema 驗證器",
+        description:
+          "在瀏覽器中依照 XSD 1.0 結構描述驗證 XML 文件。貼上或開啟兩個檔案，檢視附有行號和 XML 路徑的錯誤。",
+      },
+    },
+    relatedGroups: ["json-xml"],
+    relatedTools: ["xml-to-json-converter", "json-schema-validator"],
+  },
   "xml-to-json-converter": {
     slug: "xml-to-json-converter",
     category: "json",
@@ -152656,7 +152910,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["json-xml"],
-    relatedTools: ["json-to-xml-converter", "json-formatter"],
+    relatedTools: [
+      "json-to-xml-converter",
+      "xml-schema-validator",
+      "json-formatter",
+    ],
   },
   "xxhash-xxh3-128-hash-text-or-file": {
     slug: "xxhash-xxh3-128-hash-text-or-file",

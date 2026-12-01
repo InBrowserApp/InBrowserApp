@@ -1,0 +1,4 @@
+{
+  "name": "XML Schema-validerare (XSD)",
+  "description": "Validera ett XML-dokument mot ett XSD 1.0-schema i webbläsaren. Klistra in innehållet eller öppna båda filerna och hitta fel med radnummer och XML-sökvägar."
+}

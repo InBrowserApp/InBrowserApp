@@ -1,0 +1,4 @@
+{
+  "name": "XML Schema 驗證器",
+  "description": "在瀏覽器中依照 XSD 1.0 結構描述驗證 XML 文件。貼上或開啟兩個檔案，檢視附有行號和 XML 路徑的錯誤。"
+}

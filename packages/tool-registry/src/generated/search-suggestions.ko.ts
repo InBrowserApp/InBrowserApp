@@ -2904,6 +2904,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "XML 스키마 유효성 검사기 (XSD)",
+    slug: "xml-schema-validator",
+  },
+  {
+    category: "json",
     name: "XML → JSON 변환기",
     slug: "xml-to-json-converter",
   },

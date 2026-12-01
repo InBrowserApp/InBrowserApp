@@ -1,0 +1,4 @@
+{
+  "name": "XML valideren met een XSD-schema",
+  "description": "Valideer een XML-document aan de hand van een XSD 1.0-schema in je browser. Plak de inhoud of open beide bestanden en bekijk fouten met regelnummers en XML-paden."
+}

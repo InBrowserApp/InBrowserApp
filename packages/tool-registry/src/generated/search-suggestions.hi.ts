@@ -2904,6 +2904,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "XML स्कीमा वैलिडेटर (XSD)",
+    slug: "xml-schema-validator",
+  },
+  {
+    category: "json",
     name: "XML → JSON परिवर्तक",
     slug: "xml-to-json-converter",
   },

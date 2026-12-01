@@ -1,0 +1,4 @@
+{
+  "name": "XML-Schema-Validator (XSD)",
+  "description": "Prüfe ein XML-Dokument anhand eines XSD-1.0-Schemas direkt im Browser. Füge beide Inhalte ein oder öffne die Dateien. Zeilennummern und XML-Pfade helfen dir, Fehler zu finden."
+}
