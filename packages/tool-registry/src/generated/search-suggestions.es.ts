@@ -1988,6 +1988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "misc",
+    name: "Calculadora de variación porcentual",
+    slug: "percentage-change-calculator",
+  },
+  {
     category: "network",
     name: "Generador de claves PGP",
     slug: "pgp-key-generator",

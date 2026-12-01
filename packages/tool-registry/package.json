@@ -404,6 +404,7 @@
     "@tool/pdf-to-pdfa-converter": "workspace:*",
     "@tool/pdf-viewer": "workspace:*",
     "@tool/pdf-watermark": "workspace:*",
+    "@tool/percentage-change-calculator": "workspace:*",
     "@tool/pgp-key-generator": "workspace:*",
     "@tool/photo-gps-map": "workspace:*",
     "@tool/placeholder-image-generator": "workspace:*",

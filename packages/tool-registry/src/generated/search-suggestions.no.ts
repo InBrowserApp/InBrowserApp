@@ -1988,6 +1988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "misc",
+    name: "Beregn prosentvis endring",
+    slug: "percentage-change-calculator",
+  },
+  {
     category: "network",
     name: "PGP-nøkkelgenerator",
     slug: "pgp-key-generator",

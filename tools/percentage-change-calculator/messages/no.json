@@ -1,0 +1,18 @@
+{
+  "starting": "Startverdi",
+  "ending": "Sluttverdi",
+  "swap": "Bytt om verdiene",
+  "toggleSign": "Bytt fortegn for {field}",
+  "result": "Prosentvis endring",
+  "difference": "Forskjell i verdi",
+  "increase": "Økning",
+  "decrease": "Nedgang",
+  "unchanged": "Ingen endring",
+  "zeroBase": "Prosentvis endring er udefinert når startverdien er null.",
+  "negativeBase": "Hvis startverdien er negativ, deler kalkulatoren på absoluttverdien av den.",
+  "invalidNumber": "Oppgi et gyldig tall.",
+  "emptyResult": "Oppgi begge verdiene for å se endringen.",
+  "copyPercentage": "Kopier prosentverdi",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

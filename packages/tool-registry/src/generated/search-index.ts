@@ -50766,6 +50766,135 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "percentage-change-calculator",
+    category: "misc",
+    icon: "arrow-left-right",
+    tags: [
+      "percentage change",
+      "percent increase",
+      "percent decrease",
+      "starting value",
+      "difference",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التغيّر المئوي",
+        description:
+          "احسب نسبة الزيادة أو النقصان بين رقمين. اعرض الفرق بإشارته، وبدّل بين القيمة الابتدائية والنهائية، وانسخ النتيجة.",
+      },
+      de: {
+        name: "Prozentuale Veränderung berechnen",
+        description:
+          "Berechne den prozentualen Anstieg oder Rückgang zwischen zwei Werten. Sieh die Differenz mit Vorzeichen, vertausche Ausgangs- und Endwert und kopiere das Ergebnis.",
+      },
+      en: {
+        name: "Percentage Change Calculator",
+        description:
+          "Calculate the percentage increase or decrease between two numbers. See the signed difference, swap the starting and ending values, and copy the result.",
+      },
+      es: {
+        name: "Calculadora de variación porcentual",
+        description:
+          "Calcula el aumento o la disminución porcentual entre dos números. Consulta la diferencia con signo, intercambia los valores inicial y final y copia el resultado.",
+      },
+      fr: {
+        name: "Calculateur de variation en pourcentage",
+        description:
+          "Calculez la hausse ou la baisse en pourcentage entre deux nombres. Consultez l’écart signé, intervertissez les valeurs initiale et finale et copiez le résultat.",
+      },
+      he: {
+        name: "מחשבון שינוי באחוזים",
+        description:
+          "חשבו את שיעור העלייה או הירידה בין שני מספרים. ראו את ההפרש עם הסימן, החליפו בין הערך ההתחלתי לערך הסופי והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "प्रतिशत बदलाव कैलकुलेटर",
+        description:
+          "दो संख्याओं के बीच प्रतिशत बढ़ोतरी या कमी निकालें। चिह्न सहित अंतर देखें, शुरुआती और अंतिम मान आपस में बदलें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Perubahan Persentase",
+        description:
+          "Hitung persentase kenaikan atau penurunan antara dua angka. Lihat selisih beserta tandanya, tukar nilai awal dan akhir, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Calcolatore della variazione percentuale",
+        description:
+          "Calcola l’aumento o la diminuzione percentuale tra due numeri. Leggi la differenza con segno, scambia i valori iniziale e finale e copia il risultato.",
+      },
+      ja: {
+        name: "増減率計算ツール",
+        description:
+          "2つの数値の増加率・減少率を計算します。符号付きの増減量を確認し、元の値と新しい値を入れ替えて結果をコピーできます。",
+      },
+      ko: {
+        name: "증감률 계산기",
+        description:
+          "두 숫자 사이의 증가율 또는 감소율을 계산합니다. 부호가 있는 변화량을 확인하고 이전 값과 이후 값을 바꾸거나 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Perubahan Peratusan",
+        description:
+          "Kira peratusan kenaikan atau penurunan antara dua nombor. Lihat beza bersama tanda positif atau negatif, tukar nilai asal dengan nilai akhir, dan salin hasilnya.",
+      },
+      nl: {
+        name: "Procentuele verandering berekenen",
+        description:
+          "Bereken met hoeveel procent een waarde stijgt of daalt. Bekijk het verschil met plus- of minteken, wissel de begin- en eindwaarde om en kopieer de uitkomst.",
+      },
+      no: {
+        name: "Beregn prosentvis endring",
+        description:
+          "Beregn økningen eller nedgangen i prosent mellom to verdier. Se forskjellen med fortegn, bytt om start- og sluttverdien og kopier resultatet.",
+      },
+      pl: {
+        name: "Kalkulator zmiany procentowej",
+        description:
+          "Oblicz procentowy wzrost lub spadek między dwiema wartościami. Sprawdź różnicę ze znakiem, zamień wartość początkową z końcową i skopiuj wynik.",
+      },
+      pt: {
+        name: "Calculadora de variação percentual",
+        description:
+          "Calcule o aumento ou a redução percentual entre dois números. Veja a diferença com sinal, troque os valores inicial e final e copie o resultado.",
+      },
+      ru: {
+        name: "Калькулятор изменения в процентах",
+        description:
+          "Рассчитайте, на сколько процентов выросло или снизилось значение. Узнайте разницу со знаком, поменяйте исходное и конечное значения местами и скопируйте результат.",
+      },
+      sv: {
+        name: "Räkna ut procentuell förändring",
+        description:
+          "Beräkna ökningen eller minskningen i procent mellan två värden. Se skillnaden med tecken, byt plats på start- och slutvärdet och kopiera resultatet.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปอร์เซ็นต์การเปลี่ยนแปลง",
+        description:
+          "คำนวณเปอร์เซ็นต์ที่เพิ่มขึ้นหรือลดลงระหว่างสองค่า ดูผลต่างพร้อมเครื่องหมาย สลับค่าเดิมกับค่าใหม่ และคัดลอกผลลัพธ์",
+      },
+      tr: {
+        name: "Yüzde Değişim Hesaplayıcı",
+        description:
+          "İki sayı arasındaki yüzde artış veya azalışı hesaplayın. İşaretli farkı görün, başlangıç ve son değerlerin yerini değiştirin ve sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Tính phần trăm tăng giảm",
+        description:
+          "Tính phần trăm tăng hoặc giảm giữa hai số. Xem chênh lệch có dấu, hoán đổi giá trị ban đầu và giá trị mới, rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "百分比变化计算器",
+        description:
+          "计算两个数值之间的百分比增减，查看带符号的变化量、交换初始值和最终值，并复制结果。",
+      },
+      "zh-TW": {
+        name: "百分比變化計算機",
+        description:
+          "計算兩個數值之間的百分比增減，查看帶正負號的變化量、交換原始值和新值，並複製結果。",
+      },
+    },
+  },
+  {
     slug: "pgp-key-generator",
     category: "network",
     icon: "lock",

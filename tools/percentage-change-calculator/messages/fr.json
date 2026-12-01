@@ -1,0 +1,18 @@
+{
+  "starting": "Valeur initiale",
+  "ending": "Valeur finale",
+  "swap": "Intervertir les valeurs",
+  "toggleSign": "Changer le signe de « {field} »",
+  "result": "Variation en pourcentage",
+  "difference": "Écart signé",
+  "increase": "Hausse",
+  "decrease": "Baisse",
+  "unchanged": "Aucun changement",
+  "zeroBase": "La variation en pourcentage n’est pas définie quand la valeur initiale est nulle.",
+  "negativeBase": "Si la valeur initiale est négative, le calcul divise par sa valeur absolue.",
+  "invalidNumber": "Saisissez un nombre valide.",
+  "emptyResult": "Saisissez les deux valeurs pour afficher la variation.",
+  "copyPercentage": "Copier le pourcentage",
+  "copied": "Pourcentage copié",
+  "copyFailed": "Copie impossible"
+}

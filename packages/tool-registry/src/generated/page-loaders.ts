@@ -489,6 +489,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-to-pdfa-converter": () => import("@tool/pdf-to-pdfa-converter/page"),
   "pdf-viewer": () => import("@tool/pdf-viewer/page"),
   "pdf-watermark": () => import("@tool/pdf-watermark/page"),
+  "percentage-change-calculator": () =>
+    import("@tool/percentage-change-calculator/page"),
   "pgp-key-generator": () => import("@tool/pgp-key-generator/page"),
   "photo-gps-map": () => import("@tool/photo-gps-map/page"),
   "placeholder-image-generator": () =>

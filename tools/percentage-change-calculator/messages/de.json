@@ -1,0 +1,18 @@
+{
+  "starting": "Ausgangswert",
+  "ending": "Endwert",
+  "swap": "Werte vertauschen",
+  "toggleSign": "Vorzeichen für {field} wechseln",
+  "result": "Prozentuale Veränderung",
+  "difference": "Differenz",
+  "increase": "Anstieg",
+  "decrease": "Rückgang",
+  "unchanged": "Keine Veränderung",
+  "zeroBase": "Bei einem Ausgangswert von null ist die prozentuale Veränderung nicht definiert.",
+  "negativeBase": "Bei einem negativen Ausgangswert teilt der Rechner durch seinen Betrag.",
+  "invalidNumber": "Gib eine gültige Zahl ein.",
+  "emptyResult": "Gib beide Werte ein, um die Veränderung zu sehen.",
+  "copyPercentage": "Prozentwert kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

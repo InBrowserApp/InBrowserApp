@@ -1,0 +1,18 @@
+{
+  "starting": "Startvärde",
+  "ending": "Slutvärde",
+  "swap": "Byt plats på värdena",
+  "toggleSign": "Byt tecken för {field}",
+  "result": "Procentuell förändring",
+  "difference": "Skillnad i värde",
+  "increase": "Ökning",
+  "decrease": "Minskning",
+  "unchanged": "Ingen förändring",
+  "zeroBase": "Procentuell förändring är odefinierad när startvärdet är noll.",
+  "negativeBase": "Om startvärdet är negativt dividerar kalkylatorn med dess absoluta värde.",
+  "invalidNumber": "Ange ett giltigt tal.",
+  "emptyResult": "Ange båda värdena för att se förändringen.",
+  "copyPercentage": "Kopiera procentvärde",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

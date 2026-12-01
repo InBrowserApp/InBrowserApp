@@ -1988,6 +1988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "misc",
+    name: "百分比變化計算機",
+    slug: "percentage-change-calculator",
+  },
+  {
     category: "network",
     name: "PGP 金鑰產生器",
     slug: "pgp-key-generator",

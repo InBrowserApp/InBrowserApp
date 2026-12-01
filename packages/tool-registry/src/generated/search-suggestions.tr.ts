@@ -1988,6 +1988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "misc",
+    name: "Yüzde Değişim Hesaplayıcı",
+    slug: "percentage-change-calculator",
+  },
+  {
     category: "network",
     name: "PGP Anahtar Oluşturucu",
     slug: "pgp-key-generator",

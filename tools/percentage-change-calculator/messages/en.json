@@ -1,0 +1,18 @@
+{
+  "starting": "Starting value",
+  "ending": "Ending value",
+  "swap": "Swap values",
+  "toggleSign": "Change sign of {field}",
+  "result": "Percentage change",
+  "difference": "Difference in value",
+  "increase": "Increase",
+  "decrease": "Decrease",
+  "unchanged": "No change",
+  "zeroBase": "Percentage change is undefined when the starting value is zero.",
+  "negativeBase": "A negative starting value is used by its magnitude.",
+  "invalidNumber": "Enter a valid number.",
+  "emptyResult": "Enter both values to see the change.",
+  "copyPercentage": "Copy percentage",
+  "copied": "Copied",
+  "copyFailed": "Could not copy"
+}

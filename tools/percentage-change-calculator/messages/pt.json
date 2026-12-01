@@ -1,0 +1,18 @@
+{
+  "starting": "Valor inicial",
+  "ending": "Valor final",
+  "swap": "Trocar valores",
+  "toggleSign": "Alterar o sinal de “{field}”",
+  "result": "Variação percentual",
+  "difference": "Diferença com sinal",
+  "increase": "Aumento",
+  "decrease": "Redução",
+  "unchanged": "Sem variação",
+  "zeroBase": "A variação percentual é indefinida quando o valor inicial é zero.",
+  "negativeBase": "Quando o valor inicial é negativo, o cálculo divide pelo seu valor absoluto.",
+  "invalidNumber": "Informe um número válido.",
+  "emptyResult": "Informe os dois valores para ver a variação.",
+  "copyPercentage": "Copiar porcentagem",
+  "copied": "Porcentagem copiada",
+  "copyFailed": "Não foi possível copiar"
+}

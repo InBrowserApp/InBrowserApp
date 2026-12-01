@@ -1,0 +1,18 @@
+{
+  "starting": "Nilai awal",
+  "ending": "Nilai akhir",
+  "swap": "Tukar nilai",
+  "toggleSign": "Ubah tanda {field}",
+  "result": "Perubahan persentase",
+  "difference": "Selisih nilai",
+  "increase": "Naik",
+  "decrease": "Turun",
+  "unchanged": "Tidak berubah",
+  "zeroBase": "Perubahan persentase tidak terdefinisi jika nilai awal nol.",
+  "negativeBase": "Jika nilai awal negatif, pembaginya adalah nilai mutlaknya.",
+  "invalidNumber": "Masukkan angka yang valid.",
+  "emptyResult": "Masukkan kedua nilai untuk melihat perubahannya.",
+  "copyPercentage": "Salin persentase",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}
