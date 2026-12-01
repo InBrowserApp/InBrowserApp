@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON 几何编辑器",
+  "description": "在地图上编辑 GeoJSON。绘制点、线和多边形，移动或插入顶点，并在浏览器中下载编辑后的 GeoJSON。"
+}

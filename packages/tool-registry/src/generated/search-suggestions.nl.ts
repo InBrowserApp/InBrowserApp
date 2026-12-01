@@ -949,6 +949,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoJSON-geometrie bewerken",
+    slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
     name: "GeoJSON vereenvoudigen",
     slug: "geojson-simplifier",
   },

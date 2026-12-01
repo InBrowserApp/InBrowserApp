@@ -24310,6 +24310,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "geojson-geometry-editor",
+    category: "geo",
+    secondaryCategories: ["json"],
+    icon: "file-pen-line",
+    tags: [
+      "geojson",
+      "geometry",
+      "editor",
+      "draw",
+      "polygon",
+      "vertex",
+      "coordinates",
+      "gis",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر الأشكال الهندسية في GeoJSON",
+        description:
+          "حرّر GeoJSON على الخريطة. ارسم نقاطًا وخطوطًا ومضلّعات، وحرّك الرؤوس أو أدرج رؤوسًا جديدة، ثم نزّل ملف GeoJSON المعدّل من متصفحك.",
+      },
+      de: {
+        name: "GeoJSON-Geometrie-Editor",
+        description:
+          "Bearbeite GeoJSON auf einer Karte. Zeichne Punkte, Linien und Polygone, verschiebe oder ergänze Stützpunkte und lade das bearbeitete GeoJSON im Browser herunter.",
+      },
+      en: {
+        name: "GeoJSON Geometry Editor",
+        description:
+          "Edit GeoJSON on a map. Draw points, lines and polygons, move or insert vertices, and download the edited GeoJSON from your browser.",
+      },
+      es: {
+        name: "Editor de geometrías GeoJSON",
+        description:
+          "Edita GeoJSON en un mapa. Dibuja puntos, líneas y polígonos, mueve o inserta vértices y descarga el archivo GeoJSON editado desde tu navegador.",
+      },
+      fr: {
+        name: "Éditeur de géométries GeoJSON",
+        description:
+          "Modifiez du GeoJSON sur une carte. Dessinez des points, des lignes et des polygones, déplacez ou insérez des sommets, puis téléchargez le GeoJSON modifié dans votre navigateur.",
+      },
+      he: {
+        name: "עורך גאומטריה של GeoJSON",
+        description:
+          "ערכו GeoJSON על מפה. שרטטו נקודות, קווים ומצולעים, הזיזו או הוסיפו קודקודים והורידו את קובץ ה־GeoJSON הערוך מהדפדפן.",
+      },
+      hi: {
+        name: "GeoJSON ज्यामिति संपादक",
+        description:
+          "मानचित्र पर GeoJSON संपादित करें। बिंदु, रेखाएँ और बहुभुज बनाएँ, शीर्ष बिंदु खिसकाएँ या जोड़ें, फिर संपादित GeoJSON ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Geometri GeoJSON",
+        description:
+          "Edit GeoJSON di peta. Gambar titik, garis, dan poligon, pindahkan atau sisipkan simpul, lalu unduh hasil GeoJSON dari browser.",
+      },
+      it: {
+        name: "Editor di geometrie GeoJSON",
+        description:
+          "Modifica GeoJSON su una mappa. Disegna punti, linee e poligoni, sposta o inserisci vertici e scarica il GeoJSON modificato dal browser.",
+      },
+      ja: {
+        name: "GeoJSON ジオメトリエディター",
+        description:
+          "地図上で GeoJSON を編集できます。点・線・ポリゴンを描き、頂点を移動したり追加したりして、編集済みの GeoJSON をブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "GeoJSON 도형 편집기",
+        description:
+          "지도에서 GeoJSON을 편집하세요. 점, 선, 폴리곤을 그리고 꼭짓점을 옮기거나 추가한 다음 편집한 GeoJSON을 브라우저에서 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Geometri GeoJSON",
+        description:
+          "Sunting GeoJSON pada peta. Lukis titik, garisan dan poligon, alih atau sisipkan bucu, dan muat turun GeoJSON yang disunting daripada pelayar.",
+      },
+      nl: {
+        name: "GeoJSON-geometrie bewerken",
+        description:
+          "Bewerk GeoJSON op een kaart. Teken punten, lijnen en polygonen, verplaats hoekpunten of voeg ze toe en download het bewerkte bestand in je browser.",
+      },
+      no: {
+        name: "Rediger GeoJSON-geometri",
+        description:
+          "Rediger GeoJSON på et kart. Tegn punkter, linjer og polygoner, flytt eller sett inn knekkpunkter, og last ned den redigerte GeoJSON-filen i nettleseren.",
+      },
+      pl: {
+        name: "Edytor geometrii GeoJSON",
+        description:
+          "Edytuj GeoJSON na mapie. Rysuj punkty, linie i poligony, przesuwaj lub wstawiaj wierzchołki i pobierz zmodyfikowany GeoJSON z przeglądarki.",
+      },
+      pt: {
+        name: "Editor de geometrias GeoJSON",
+        description:
+          "Edite GeoJSON em um mapa. Desenhe pontos, linhas e polígonos, mova ou insira vértices e baixe o GeoJSON editado no navegador.",
+      },
+      ru: {
+        name: "Редактор геометрии GeoJSON",
+        description:
+          "Редактируйте GeoJSON на карте. Рисуйте точки, линии и полигоны, перемещайте и добавляйте вершины, а затем скачивайте изменённый GeoJSON прямо из браузера.",
+      },
+      sv: {
+        name: "Redigera GeoJSON-geometri",
+        description:
+          "Redigera GeoJSON på en karta. Rita punkter, linjer och polygoner, flytta eller lägg till brytpunkter och ladda ned den redigerade GeoJSON-filen i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขรูปทรง GeoJSON",
+        description:
+          "แก้ไข GeoJSON บนแผนที่ วาดจุด เส้น และรูปหลายเหลี่ยม ย้ายหรือแทรกจุดยอด แล้วดาวน์โหลด GeoJSON ที่แก้ไขจากเบราว์เซอร์",
+      },
+      tr: {
+        name: "GeoJSON Geometri Düzenleyici",
+        description:
+          "GeoJSON'u harita üzerinde düzenleyin. Nokta, çizgi ve çokgen çizin, köşe noktalarını taşıyın veya araya yenilerini ekleyin. Düzenlenen GeoJSON'u tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa hình học GeoJSON",
+        description:
+          "Chỉnh sửa GeoJSON trên bản đồ. Vẽ điểm, đường và đa giác, di chuyển hoặc chèn đỉnh, rồi tải GeoJSON đã sửa từ trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GeoJSON 几何编辑器",
+        description:
+          "在地图上编辑 GeoJSON。绘制点、线和多边形，移动或插入顶点，并在浏览器中下载编辑后的 GeoJSON。",
+      },
+      "zh-TW": {
+        name: "GeoJSON 幾何編輯器",
+        description:
+          "在地圖上編輯 GeoJSON。繪製點、線和多邊形，移動或插入頂點，並在瀏覽器中下載編輯後的 GeoJSON。",
+      },
+    },
+  },
+  {
     slug: "geojson-simplifier",
     category: "geo",
     secondaryCategories: ["json"],

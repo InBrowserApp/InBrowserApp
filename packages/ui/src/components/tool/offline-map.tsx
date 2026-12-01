@@ -1,6 +1,11 @@
 import { useEffect, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { worldLand } from "./offline-land"
+import {
+  useOfflineMapEditing,
+  type MapPosition,
+  type MapVertices,
+} from "./offline-map-editing"
 import { Maximize2, ZoomIn, ZoomOut } from "@workspace/ui/icons"
 import type { Feature, Geometry } from "geojson"
 import type { GeoJSON, Map as LeafletMap } from "leaflet"
@@ -55,6 +60,8 @@ function OfflineMap({
   highlight,
   labels,
   preserveView = false,
+  onPosition,
+  vertices,
 }: Readonly<{
   messages: MapMessages
   features: readonly Feature<Geometry | null>[]
@@ -63,10 +70,13 @@ function OfflineMap({
   highlight?: readonly [number, number]
   labels?: ReadonlyMap<number, string>
   preserveView?: boolean
+  onPosition?: (position: MapPosition) => void
+  vertices?: MapVertices
 }>) {
   const container = useRef<HTMLDivElement>(null)
   const dataLayer = useRef<GeoJSON | null>(null)
   const [state, setState] = useState<MapState>()
+  useOfflineMapEditing(state, onPosition, vertices)
 
   useEffect(() => {
     const element = container.current
@@ -74,6 +84,7 @@ function OfflineMap({
 
     let disposed = false
     let map: LeafletMap | undefined
+    let resize: ResizeObserver | undefined
     void import("leaflet").then((leaflet) => {
       if (disposed) return
       map = leaflet
@@ -101,11 +112,14 @@ function OfflineMap({
           },
         })
         .addTo(map)
+      resize = new ResizeObserver(() => map?.invalidateSize({ pan: false }))
+      resize.observe(element)
       setState({ leaflet, map })
     })
 
     return () => {
       disposed = true
+      resize?.disconnect()
       map?.remove()
     }
   }, [])
@@ -198,11 +212,13 @@ function OfflineMap({
     <div
       className="offline-map relative isolate overflow-hidden rounded-lg border"
       dir="ltr"
+      data-drawing={onPosition ? "true" : undefined}
     >
       <div
         ref={container}
         role="region"
         aria-label={messages.map}
+        aria-keyshortcuts={onPosition ? "Enter" : undefined}
         className="h-72 sm:h-96"
       />
       <div className="absolute end-3 top-3 z-[500] grid gap-1 rounded-md bg-background/95 p-1 shadow-sm">

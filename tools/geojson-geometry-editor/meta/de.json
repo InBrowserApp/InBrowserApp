@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON-Geometrie-Editor",
+  "description": "Bearbeite GeoJSON auf einer Karte. Zeichne Punkte, Linien und Polygone, verschiebe oder ergänze Stützpunkte und lade das bearbeitete GeoJSON im Browser herunter."
+}

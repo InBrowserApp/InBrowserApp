@@ -949,6 +949,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "محرّر الأشكال الهندسية في GeoJSON",
+    slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
     name: "أداة تبسيط GeoJSON",
     slug: "geojson-simplifier",
   },

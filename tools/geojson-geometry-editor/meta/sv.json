@@ -1,0 +1,4 @@
+{
+  "name": "Redigera GeoJSON-geometri",
+  "description": "Redigera GeoJSON på en karta. Rita punkter, linjer och polygoner, flytta eller lägg till brytpunkter och ladda ned den redigerade GeoJSON-filen i webbläsaren."
+}
