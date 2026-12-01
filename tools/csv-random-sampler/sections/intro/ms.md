@@ -1,6 +1,6 @@
 ## Pilih sebahagian data secara rawak
 
-Tampal data CSV atau TSV daripada hamparan atau buka fail daripada peranti. Alat ini mengenali koma, tab dan koma bertitik sebagai pemisah. Pemisah dan pemisah baris yang diapit tanda petik berganda kekal dalam medan asal. Jika baris pertama mengandungi nama lajur, biarkan **Baris pertama ialah pengepala** dipilih supaya nama lajur dikekalkan dalam hasil.
+Tampal data CSV atau TSV daripada hamparan atau buka fail daripada peranti. Alat ini mengenali koma, tab dan koma bertitik sebagai pemisah. Jika pengesanan automatik tidak dapat menentukan format dengan jelas, pilih **Pemisah** sendiri. Pemisah dan pemisah baris yang diapit tanda petik berganda kekal dalam medan asal. Jika baris pertama mengandungi nama lajur, biarkan **Baris pertama ialah pengepala** dipilih supaya nama lajur dikekalkan dalam hasil.
 
 ## Tentukan bilangan baris dalam sampel
 

@@ -1,6 +1,6 @@
 ## Select a random subset of your data
 
-Paste CSV or TSV from a spreadsheet or open a local file. The sampler recognizes comma, tab, and semicolon separators. Quoted delimiters and line breaks stay part of their original field. If the first row contains column names, leave **First row is a header** selected to carry those names into the result.
+Paste CSV or TSV from a spreadsheet or open a local file. The sampler recognizes comma, tab, and semicolon separators. If the detected format is ambiguous, choose the **Separator** yourself. Quoted delimiters and line breaks stay part of their original field. If the first row contains column names, leave **First row is a header** selected to carry those names into the result.
 
 ## Choose how many rows to sample
 

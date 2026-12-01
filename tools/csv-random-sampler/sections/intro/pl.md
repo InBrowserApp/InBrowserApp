@@ -1,6 +1,6 @@
 ## Losowanie części danych
 
-Wklej dane CSV lub TSV z arkusza kalkulacyjnego lub otwórz plik lokalny. Narzędzie rozpoznaje przecinki, tabulatory i średniki jako separatory. Separatory i znaki końca wiersza wewnątrz cudzysłowów pozostają częścią pola. Jeśli pierwszy wiersz zawiera nazwy kolumn, pozostaw zaznaczoną opcję **Pierwszy wiersz zawiera nagłówki**, aby zachować te nazwy w wyniku.
+Wklej dane CSV lub TSV z arkusza kalkulacyjnego lub otwórz plik lokalny. Narzędzie rozpoznaje przecinki, tabulatory i średniki jako separatory. Jeśli automatyczne rozpoznanie formatu jest niejednoznaczne, wybierz **Separator** ręcznie. Separatory i znaki końca wiersza wewnątrz cudzysłowów pozostają częścią pola. Jeśli pierwszy wiersz zawiera nazwy kolumn, pozostaw zaznaczoną opcję **Pierwszy wiersz zawiera nagłówki**, aby zachować te nazwy w wyniku.
 
 ## Wybór liczby wierszy w próbie
 

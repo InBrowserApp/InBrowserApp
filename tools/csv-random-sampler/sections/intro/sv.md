@@ -1,6 +1,6 @@
 ## Välj ut en slumpmässig del av dina data
 
-Klistra in CSV eller TSV från ett kalkylblad eller öppna en lokal fil. Verktyget känner igen kommatecken, tabbar och semikolon som avgränsare. Avgränsare och radbrytningar inom citattecken förblir en del av sitt ursprungliga fält. Om första raden innehåller kolumnnamn, låt **Första raden innehåller rubriker** vara markerat så följer namnen med i resultatet.
+Klistra in CSV eller TSV från ett kalkylblad eller öppna en lokal fil. Verktyget känner igen kommatecken, tabbar och semikolon som avgränsare. Om den automatiska identifieringen ger ett oklart resultat kan du välja **Avgränsare** själv. Avgränsare och radbrytningar inom citattecken förblir en del av sitt ursprungliga fält. Om första raden innehåller kolumnnamn, låt **Första raden innehåller rubriker** vara markerat så följer namnen med i resultatet.
 
 ## Välj hur många rader som ska ingå
 

@@ -1,6 +1,6 @@
 ## Een willekeurige selectie uit je gegevens maken
 
-Plak CSV- of TSV-gegevens uit een spreadsheet of open een lokaal bestand. Het hulpmiddel herkent komma’s, tabs en puntkomma’s als scheidingstekens. Scheidingstekens en regeleinden binnen aanhalingstekens blijven deel van hun oorspronkelijke veld. Bevat de eerste rij kolomnamen? Laat **Eerste rij bevat kolomnamen** dan aangevinkt om die namen in de uitkomst te behouden.
+Plak CSV- of TSV-gegevens uit een spreadsheet of open een lokaal bestand. Het hulpmiddel herkent komma’s, tabs en puntkomma’s als scheidingstekens. Als de automatische herkenning geen duidelijke uitkomst geeft, kies je zelf het **Scheidingsteken**. Scheidingstekens en regeleinden binnen aanhalingstekens blijven deel van hun oorspronkelijke veld. Bevat de eerste rij kolomnamen? Laat **Eerste rij bevat kolomnamen** dan aangevinkt om die namen in de uitkomst te behouden.
 
 ## Het aantal rijen in de steekproef kiezen
 

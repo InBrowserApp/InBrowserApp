@@ -1,6 +1,6 @@
 ## Trekk et tilfeldig utvalg av dataene
 
-Lim inn CSV eller TSV fra et regneark, eller åpne en lokal fil. Verktøyet gjenkjenner komma, tabulator og semikolon som skilletegn. Skilletegn og linjeskift innenfor anførselstegn forblir en del av det opprinnelige feltet. Hvis første rad har kolonnenavn, lar du **Første rad inneholder overskrifter** være valgt for å beholde dem i resultatet.
+Lim inn CSV eller TSV fra et regneark, eller åpne en lokal fil. Verktøyet gjenkjenner komma, tabulator og semikolon som skilletegn. Hvis den automatiske gjenkjenningen gir et uklart resultat, velger du **Skilletegn** selv. Skilletegn og linjeskift innenfor anførselstegn forblir en del av det opprinnelige feltet. Hvis første rad har kolonnenavn, lar du **Første rad inneholder overskrifter** være valgt for å beholde dem i resultatet.
 
 ## Velg hvor mange rader som skal være med
 

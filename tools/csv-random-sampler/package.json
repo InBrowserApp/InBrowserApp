@@ -9,9 +9,9 @@
   },
   "dependencies": {
     "@workspace/localized-number": "workspace:*",
+    "@workspace/record-csv": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*",
-    "papaparse": "catalog:"
+    "@workspace/ui": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",
@@ -20,6 +20,7 @@
   },
   "devDependencies": {
     "@types/papaparse": "catalog:",
+    "papaparse": "catalog:",
     "vitest": "catalog:"
   }
 }

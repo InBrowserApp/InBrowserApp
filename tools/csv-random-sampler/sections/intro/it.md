@@ -1,6 +1,6 @@
 ## Selezionare un sottoinsieme casuale dei dati
 
-Incolla dati CSV o TSV da un foglio di calcolo o apri un file locale. Lo strumento riconosce virgole, tabulazioni e punti e virgola come separatori. I separatori e le interruzioni di riga tra virgolette restano nel campo originale. Se la prima riga contiene i nomi delle colonne, lascia selezionata l’opzione **La prima riga è l’intestazione** per includerli nel risultato.
+Incolla dati CSV o TSV da un foglio di calcolo o apri un file locale. Lo strumento riconosce virgole, tabulazioni e punti e virgola come separatori. Se il formato rilevato è ambiguo, scegli manualmente il **Separatore**. I separatori e le interruzioni di riga tra virgolette restano nel campo originale. Se la prima riga contiene i nomi delle colonne, lascia selezionata l’opzione **La prima riga è l’intestazione** per includerli nel risultato.
 
 ## Scegliere quante righe estrarre
 

@@ -1,6 +1,6 @@
 ## Verilerinizden rastgele bir örneklem seçin
 
-Bir elektronik tablodan CSV veya TSV verilerini yapıştırın ya da cihazınızdaki bir dosyayı açın. Araç virgül, sekme ve noktalı virgül ayraçlarını tanır. Tırnak içindeki ayraçlar ve satır sonları, ait oldukları alanın parçası olarak kalır. İlk satırda sütun adları varsa bunların sonuca eklenmesi için **İlk satır sütun başlıklarını içeriyor** seçeneğini açık bırakın.
+Bir elektronik tablodan CSV veya TSV verilerini yapıştırın ya da cihazınızdaki bir dosyayı açın. Araç virgül, sekme ve noktalı virgül ayraçlarını tanır. Otomatik algılama kesin bir sonuç vermezse **Ayraç** seçeneğini kendiniz belirleyin. Tırnak içindeki ayraçlar ve satır sonları, ait oldukları alanın parçası olarak kalır. İlk satırda sütun adları varsa bunların sonuca eklenmesi için **İlk satır sütun başlıklarını içeriyor** seçeneğini açık bırakın.
 
 ## Örneklemde kaç satır olacağını seçin
 

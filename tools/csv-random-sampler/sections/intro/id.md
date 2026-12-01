@@ -1,6 +1,6 @@
 ## Pilih sebagian data secara acak
 
-Tempel data CSV atau TSV dari lembar bentang, atau buka file dari perangkat. Alat ini mengenali koma, tab, dan titik koma sebagai pemisah. Pemisah dan jeda baris yang diapit tanda petik ganda tetap berada di sel semula. Jika baris pertama berisi nama kolom, biarkan **Baris pertama adalah header** dicentang agar nama kolom disertakan dalam hasil.
+Tempel data CSV atau TSV dari lembar bentang, atau buka file dari perangkat. Alat ini mengenali koma, tab, dan titik koma sebagai pemisah. Jika formatnya tidak dapat dikenali dengan jelas, pilih sendiri **Pemisah** yang digunakan. Pemisah dan jeda baris yang diapit tanda petik ganda tetap berada di sel semula. Jika baris pertama berisi nama kolom, biarkan **Baris pertama adalah header** dicentang agar nama kolom disertakan dalam hasil.
 
 ## Tentukan jumlah baris yang akan diambil
 

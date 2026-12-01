@@ -30,7 +30,11 @@ const initialSettings = {
   percentage: "10",
   header: true,
   seed: "",
+  separator: "",
 }
+
+const selectClass =
+  "h-11 min-w-0 rounded-md border border-input bg-background px-2 text-base text-foreground focus-visible:border-ring focus-visible:outline-2 focus-visible:outline-ring/50 sm:text-sm"
 
 export default function CsvRandomSampler({
   lang,
@@ -45,8 +49,10 @@ export default function CsvRandomSampler({
   const [source, setSource] = useState(example)
   const [file, setFile] = useState<File | null>(null)
   const [settings, setSettings] = useState(initialSettings)
-  const [busy, setBusy] = useState(false)
-  const [outcome, setOutcome] = useState<SampleOutcome | null>(null)
+  const [outcome, setOutcome] = useState<
+    SampleOutcome | { kind: "sampling" } | null
+  >(null)
+  const busy = outcome?.kind === "sampling"
   const result = outcome?.kind === "sample" ? outcome : null
   const number = new Intl.NumberFormat(lang)
   const sizeError =
@@ -62,13 +68,11 @@ export default function CsvRandomSampler({
   function generate(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     if (worker.current) return
-    setOutcome(null)
-    setBusy(true)
+    setOutcome({ kind: "sampling" })
 
     function finish(next: SampleOutcome) {
       worker.current?.terminate()
       worker.current = null
-      setBusy(false)
       setOutcome(next)
     }
 
@@ -87,6 +91,7 @@ export default function CsvRandomSampler({
           size: settings[settings.mode],
           header: settings.header,
           seed: settings.seed,
+          separator: settings.separator || undefined,
         },
       } satisfies Request)
     } catch {
@@ -95,7 +100,7 @@ export default function CsvRandomSampler({
   }
 
   const error =
-    outcome && outcome.kind !== "sample"
+    outcome && outcome.kind !== "sample" && outcome.kind !== "sampling"
       ? outcome.kind === "invalidRows"
         ? messages.invalidRows.replace("{total}", number.format(outcome.total))
         : messages[outcome.kind]
@@ -153,7 +158,7 @@ export default function CsvRandomSampler({
             <Textarea
               id={id + "-source"}
               dir="ltr"
-              className="field-sizing-fixed h-32 resize-y font-mono sm:h-36"
+              className="field-sizing-fixed h-32 resize-y font-mono sm:h-40"
               value={source}
               spellCheck={false}
               placeholder={messages.placeholder}
@@ -200,6 +205,24 @@ export default function CsvRandomSampler({
               {messages.header}
             </label>
           </div>
+          <details className="min-w-0">
+            <summary className="cursor-pointer py-1 text-sm text-muted-foreground">
+              {messages.separator}
+            </summary>
+            <select
+              aria-label={messages.separator}
+              className={selectClass + " mt-2 w-full"}
+              value={settings.separator}
+              onChange={(event) =>
+                updateSettings({ separator: event.currentTarget.value })
+              }
+            >
+              <option value="">{messages.auto}</option>
+              <option value=",">{messages.comma}</option>
+              <option value={"\t"}>{messages.tab}</option>
+              <option value=";">{messages.semicolon}</option>
+            </select>
+          </details>
           <div className="grid min-w-0 gap-2">
             <Label htmlFor={id + "-size"}>{messages.size}</Label>
             <div className="grid grid-cols-2 gap-2">
@@ -217,7 +240,7 @@ export default function CsvRandomSampler({
               />
               <select
                 aria-label={messages.size}
-                className="h-11 min-w-0 rounded-md border border-input bg-background px-2 text-base text-foreground focus-visible:border-ring focus-visible:outline-2 focus-visible:outline-ring/50 sm:text-sm"
+                className={selectClass}
                 value={settings.mode}
                 onChange={(event) =>
                   updateSettings({

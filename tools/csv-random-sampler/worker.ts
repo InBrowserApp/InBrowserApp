@@ -8,10 +8,14 @@ self.onmessage = async ({
 }: MessageEvent<Request>) => {
   let outcome: SampleOutcome
   try {
-    outcome = sampleCsv(
-      typeof source === "string" ? source : await source.text(),
-      options
-    )
+    outcome =
+      typeof source === "string"
+        ? sampleCsv(source, options)
+        : sampleCsv(
+            new Uint8Array(await source.arrayBuffer()),
+            options,
+            source.name
+          )
   } catch {
     outcome = { kind: "failed" }
   }

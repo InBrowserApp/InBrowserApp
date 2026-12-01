@@ -1,6 +1,6 @@
 ## Chọn ngẫu nhiên một phần dữ liệu
 
-Dán dữ liệu CSV hoặc TSV từ bảng tính hoặc mở tệp trên thiết bị. Công cụ nhận dạng dấu phẩy, tab và dấu chấm phẩy làm dấu phân cách. Các dấu phân cách và dấu xuống dòng nằm trong dấu ngoặc kép vẫn thuộc về trường ban đầu. Nếu hàng đầu tiên chứa tên cột, hãy giữ tùy chọn **Hàng đầu tiên là hàng tiêu đề** để đưa tên cột vào kết quả.
+Dán dữ liệu CSV hoặc TSV từ bảng tính hoặc mở tệp trên thiết bị. Công cụ nhận dạng dấu phẩy, tab và dấu chấm phẩy làm dấu phân cách. Nếu công cụ không xác định rõ định dạng, hãy tự chọn **Dấu phân cách**. Các dấu phân cách và dấu xuống dòng nằm trong dấu ngoặc kép vẫn thuộc về trường ban đầu. Nếu hàng đầu tiên chứa tên cột, hãy giữ tùy chọn **Hàng đầu tiên là hàng tiêu đề** để đưa tên cột vào kết quả.
 
 ## Chọn số hàng cần lấy mẫu
 

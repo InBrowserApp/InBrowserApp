@@ -1,6 +1,6 @@
 ## Extrae una muestra aleatoria de tus datos
 
-Pega datos CSV o TSV de una hoja de cálculo o abre un archivo local. La herramienta reconoce comas, tabulaciones y puntos y coma como separadores. Los separadores y saltos de línea entre comillas permanecen en su campo original. Si la primera fila contiene los nombres de las columnas, deja activada la opción **La primera fila es el encabezado** para conservar esos nombres en el resultado.
+Pega datos CSV o TSV de una hoja de cálculo o abre un archivo local. La herramienta reconoce comas, tabulaciones y puntos y coma como separadores. Si el formato detectado es ambiguo, elige el **Separador** manualmente. Los separadores y saltos de línea entre comillas permanecen en su campo original. Si la primera fila contiene los nombres de las columnas, deja activada la opción **La primera fila es el encabezado** para conservar esos nombres en el resultado.
 
 ## Elige cuántas filas quieres incluir
 

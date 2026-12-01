@@ -12,8 +12,12 @@ const settings: SampleOptions = {
   seed: "test-sample",
 }
 
-function sample(source: string, options: Partial<SampleOptions> = {}) {
-  const result = sampleCsv(source, { ...settings, ...options })
+function sample(
+  source: string | Uint8Array,
+  options: Partial<SampleOptions> = {},
+  name = ""
+) {
+  const result = sampleCsv(source, { ...settings, ...options }, name)
   if (result.kind !== "sample") throw new Error(`Unexpected ${result.kind}`)
   return result
 }
@@ -40,13 +44,74 @@ describe("CSV random sampling", () => {
       '\ufeffCode,Description\r\n001,"comma, here"\r\n002,"line\r\nbreak"\r\n,\r\n001,"comma, here"\r\n'
     const result = sample(input, { size: "4" })
     expect(result.total).toBe(4)
-    expect(Papa.parse(result.csv).data).toEqual([
+    expect(Papa.parse(result.csv, { skipEmptyLines: true }).data).toEqual([
       ["Code", "Description"],
       ["001", "comma, here"],
       ["002", "line\r\nbreak"],
       ["", ""],
       ["001", "comma, here"],
     ])
+  })
+
+  it("preserves a quoted empty single-column record", () => {
+    const source = 'id\n""\nnext\n'
+    const result = sample(source, { size: "2" })
+    expect(result.total).toBe(2)
+    expect(result.csv).toBe(source)
+    expect(sample('""', { header: false, size: "1" }).csv).toBe('""')
+  })
+
+  it("keeps record boundaries with mixed line endings", () => {
+    const source = 'id,value\r\n1,a\n2,"b\nc"\r\n3,d'
+    const result = sample(source)
+    expect(result.total).toBe(3)
+    expect(result.csv).toBe('id,value\r\n1,a\r\n2,"b\nc"\r\n3,d')
+  })
+
+  it("uses a TSV filename clue before guessing from comma-rich fields", () => {
+    const source =
+      "City, state\tName, title\nAustin, TX\tMaria, PhD\nOslo, Norway\tJon, MSc"
+    const result = sample(source, { size: "2" }, "places.tsv")
+    expect(result.delimiter).toBe("\t")
+    expect(Papa.parse(result.csv, { delimiter: "\t" }).data).toEqual([
+      ["City, state", "Name, title"],
+      ["Austin, TX", "Maria, PhD"],
+      ["Oslo, Norway", "Jon, MSc"],
+    ])
+  })
+
+  it("recognizes an Excel separator directive and supports an explicit separator", () => {
+    const source = "SEP=;\r\nName;Stock\r\nPen;1\r\nPencil;2"
+    const result = sample(source, { size: "2" })
+    expect(result.total).toBe(2)
+    expect(result.delimiter).toBe(";")
+    expect(result.csv).toBe(source)
+    const decimalComma =
+      '10,0;20,0;30,0;"Boston; East"\n11,0;21,0;31,0;"Paris; West"'
+    const explicit = sample(decimalComma, {
+      separator: ";",
+      header: false,
+      size: "2",
+    })
+    expect(Papa.parse(explicit.csv, { delimiter: ";" }).data).toEqual([
+      ["10,0", "20,0", "30,0", "Boston; East"],
+      ["11,0", "21,0", "31,0", "Paris; West"],
+    ])
+  })
+
+  it("preserves UTF-16 TSV data and rejects unsupported encodings", async () => {
+    const source = "\ufeffcity\tname\r\nZürich\tMüller"
+    const bytes = new Uint8Array(source.length * 2)
+    const view = new DataView(bytes.buffer)
+    for (let index = 0; index < source.length; index++) {
+      view.setUint16(index * 2, source.charCodeAt(index), true)
+    }
+    const result = sample(bytes, { size: "1" }, "places.tsv")
+    expect(result.csv).toBe(source.slice(1))
+    expect(new Uint8Array(await result.blob.arrayBuffer())).toEqual(bytes)
+    expect(
+      sampleCsv(new Uint8Array([0x5a, 0xfc]), settings, "invalid.csv")
+    ).toEqual({ kind: "failed" })
   })
 
   it.each(["\t", ";"])(
@@ -94,6 +159,9 @@ describe("CSV random sampling", () => {
 
   it("reports empty, header-only, and malformed sources", () => {
     expect(sampleCsv(" \n", settings)).toEqual({ kind: "noRows" })
+    expect(sampleCsv(new Uint8Array(), settings, "empty.csv")).toEqual({
+      kind: "noRows",
+    })
     expect(sampleCsv("header,only\n", settings)).toEqual({ kind: "noRows" })
     expect(sampleCsv('id,name\n1,"open', settings)).toEqual({
       kind: "invalidCsv",

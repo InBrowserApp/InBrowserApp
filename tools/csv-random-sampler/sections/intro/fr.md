@@ -1,6 +1,6 @@
 ## Prélever un échantillon aléatoire de vos données
 
-Collez des données CSV ou TSV provenant d’un tableur ou ouvrez un fichier local. L’outil reconnaît la virgule, la tabulation et le point-virgule comme séparateurs. Les séparateurs et les sauts de ligne entre guillemets restent dans leur champ d’origine. Si la première ligne contient les noms des colonnes, laissez **La première ligne est l’en-tête** cochée pour conserver ces noms dans le résultat.
+Collez des données CSV ou TSV provenant d’un tableur ou ouvrez un fichier local. L’outil reconnaît la virgule, la tabulation et le point-virgule comme séparateurs. Si le format détecté est ambigu, choisissez vous-même le **Séparateur**. Les séparateurs et les sauts de ligne entre guillemets restent dans leur champ d’origine. Si la première ligne contient les noms des colonnes, laissez **La première ligne est l’en-tête** cochée pour conserver ces noms dans le résultat.
 
 ## Choisir le nombre de lignes à tirer
 

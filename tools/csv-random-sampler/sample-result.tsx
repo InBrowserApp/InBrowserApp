@@ -77,13 +77,9 @@ export default function SampleResult({
               size="sm"
               className="min-h-10 max-w-full whitespace-normal"
               onClick={() => {
-                const tabSeparated = result.delimiter === "\t"
-                const mime = tabSeparated
-                  ? "text/tab-separated-values"
-                  : "text/csv"
                 downloadBlob(
-                  new Blob([result.csv], { type: mime + ";charset=utf-8" }),
-                  tabSeparated ? "sample.tsv" : "sample.csv"
+                  result.blob,
+                  result.delimiter === "\t" ? "sample.tsv" : "sample.csv"
                 )
               }}
             >

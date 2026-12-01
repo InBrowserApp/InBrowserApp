@@ -1,6 +1,6 @@
 ## Eine zufällige Teilmenge deiner Daten auswählen
 
-Füge CSV- oder TSV-Daten aus einer Tabellenkalkulation ein oder öffne eine lokale Datei. Das Werkzeug erkennt Kommas, Tabulatoren und Semikolons als Trennzeichen. Trennzeichen und Zeilenumbrüche in Anführungszeichen bleiben im ursprünglichen Feld erhalten. Wenn die erste Zeile die Spaltennamen enthält, lass **Erste Zeile ist die Kopfzeile** aktiviert, damit die Namen im Ergebnis erhalten bleiben.
+Füge CSV- oder TSV-Daten aus einer Tabellenkalkulation ein oder öffne eine lokale Datei. Das Werkzeug erkennt Kommas, Tabulatoren und Semikolons als Trennzeichen. Wird das Format nicht eindeutig erkannt, wähle das **Trennzeichen** selbst. Trennzeichen und Zeilenumbrüche in Anführungszeichen bleiben im ursprünglichen Feld erhalten. Wenn die erste Zeile die Spaltennamen enthält, lass **Erste Zeile ist die Kopfzeile** aktiviert, damit die Namen im Ergebnis erhalten bleiben.
 
 ## Festlegen, wie viele Zeilen ausgewählt werden
 

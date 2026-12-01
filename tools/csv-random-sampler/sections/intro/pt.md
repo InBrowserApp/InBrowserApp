@@ -1,6 +1,6 @@
 ## Selecionar uma amostra aleatória dos dados
 
-Cole dados CSV ou TSV de uma planilha ou abra um arquivo local. A ferramenta reconhece vírgulas, tabulações e pontos e vírgulas como separadores. Separadores e quebras de linha entre aspas continuam no campo original. Se a primeira linha contiver os nomes das colunas, mantenha **A primeira linha é o cabeçalho** marcada para incluir esses nomes no resultado.
+Cole dados CSV ou TSV de uma planilha ou abra um arquivo local. A ferramenta reconhece vírgulas, tabulações e pontos e vírgulas como separadores. Se o formato detectado for ambíguo, escolha o **Separador** manualmente. Separadores e quebras de linha entre aspas continuam no campo original. Se a primeira linha contiver os nomes das colunas, mantenha **A primeira linha é o cabeçalho** marcada para incluir esses nomes no resultado.
 
 ## Escolher quantas linhas incluir na amostra
 

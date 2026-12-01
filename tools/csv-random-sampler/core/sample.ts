@@ -1,5 +1,11 @@
 import { parseDecimalText } from "@workspace/localized-number"
-import Papa from "papaparse"
+import {
+  encodeCsv,
+  parseCsv,
+  readCsv,
+  serializeCsv,
+} from "@workspace/record-csv/table"
+import type { CsvDocument } from "@workspace/record-csv/table"
 
 type SampleMode = "rows" | "percentage"
 
@@ -8,11 +14,13 @@ type SampleOptions = {
   lang: string
   mode: SampleMode
   seed: string
+  separator?: string
   size: string
 }
 
 type Sample = {
   kind: "sample"
+  blob: Blob
   csv: string
   delimiter: string
   preview: string
@@ -76,19 +84,33 @@ function sampleIndices(total: number, count: number, seed: string) {
   return [...choice].sort((a, b) => a - b)
 }
 
-function sampleCsv(source: string, options: SampleOptions): SampleOutcome {
-  if (!source.trim()) return { kind: "noRows" }
-  const parsed = Papa.parse<string[]>(source, {
-    delimitersToGuess: [",", "\t", ";"],
-    skipEmptyLines: true,
-  })
-  if (parsed.errors.some((error) => error.code !== "UndetectableDelimiter")) {
-    return { kind: "invalidCsv" }
+function sampleCsv(
+  source: string | Uint8Array,
+  options: SampleOptions,
+  name = ""
+): SampleOutcome {
+  let parsed: CsvDocument
+  try {
+    if (typeof source === "string") {
+      if (!source.trim()) return { kind: "noRows" }
+      parsed = parseCsv(source, name, undefined, options.separator)
+    } else {
+      parsed = readCsv(source, name, options.separator)
+    }
+  } catch (error) {
+    const message = (error as Error).message
+    const kind =
+      message === "empty"
+        ? "noRows"
+        : message === "invalid"
+          ? "invalidCsv"
+          : "failed"
+    return { kind }
   }
 
-  const { data, meta } = parsed
+  const { rows, format } = parsed
   const start = Number(options.header)
-  const total = data.length - start
+  const total = rows.length - start
   if (total < 1) return { kind: "noRows" }
   const selected = getSampleSize(total, options)
   if (selected === 0) {
@@ -102,19 +124,25 @@ function sampleCsv(source: string, options: SampleOptions): SampleOutcome {
     crypto.getRandomValues(new Uint32Array(1))[0]!.toString(36)
   const sample =
     selected === total
-      ? data
+      ? rows
       : sampleIndices(total, selected, seed).map(
-          (index) => data[index + start]!
+          (index) => rows[index + start]!
         )
-  if (options.header && sample !== data) sample.unshift(data[0]!)
-  const format = { delimiter: meta.delimiter, newline: meta.linebreak }
-  const csv = Papa.unparse(sample, format)
+  if (options.header && sample !== rows) sample.unshift(rows[0]!)
+  const csv = serializeCsv(sample, undefined, format)
   const preview =
-    sample.length > 8 ? Papa.unparse(sample.slice(0, 8), format) : csv
+    sample.length > 8
+      ? serializeCsv(sample.slice(0, 8), undefined, format)
+      : csv
+  const mime =
+    format.delimiter === "\t" ? "text/tab-separated-values" : "text/csv"
   return {
     kind: "sample",
+    blob: new Blob([encodeCsv(csv, format)], {
+      type: `${mime};charset=${format.encoding}`,
+    }),
     csv,
-    delimiter: meta.delimiter,
+    delimiter: format.delimiter,
     preview: preview.slice(0, 6000),
     seed,
     selected,

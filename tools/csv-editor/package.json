@@ -8,9 +8,9 @@
     "./page": "./index.astro"
   },
   "dependencies": {
+    "@workspace/record-csv": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*",
-    "papaparse": "catalog:"
+    "@workspace/ui": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",
@@ -19,7 +19,6 @@
   },
   "devDependencies": {
     "@testing-library/react": "catalog:",
-    "@types/papaparse": "catalog:",
     "vitest": "catalog:"
   }
 }
