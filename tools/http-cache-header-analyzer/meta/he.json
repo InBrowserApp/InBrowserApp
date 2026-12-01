@@ -1,0 +1,4 @@
+{
+  "name": "מנתח כותרות מטמון HTTP",
+  "description": "הדביקו כותרות של תגובת HTTP כדי להשוות את משכי התוקף במטמון הדפדפן וב־CDN. בדקו את Cache-Control,‏ Age,‏ Expires,‏ ETag ו־Vary מקומית בדפדפן."
+}

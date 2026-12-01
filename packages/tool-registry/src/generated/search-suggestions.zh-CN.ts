@@ -964,6 +964,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "HTTP 缓存标头分析器",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "HTTP 状态码查询",
     slug: "http-status-code-lookup",
   },

@@ -1,0 +1,19 @@
+{
+  "input": "Tiêu đề phản hồi HTTP",
+  "clear": "Xóa",
+  "example": "Thử ví dụ",
+  "invalid": "Dán tiêu đề phản hồi theo định dạng Tên: giá trị, mỗi tiêu đề một dòng.",
+  "browser": "Bộ nhớ đệm trình duyệt",
+  "shared": "Bộ nhớ đệm dùng chung (CDN hoặc proxy)",
+  "candidate": "Các tiêu đề này cho phép lưu vào bộ nhớ đệm",
+  "noStore": "Không lưu",
+  "revalidate": "Kiểm tra trước khi dùng lại",
+  "varyAll": "Không thể dùng lại bằng cách đối chiếu tiêu đề",
+  "lifetime": "Thời hạn còn được coi là mới",
+  "unknown": "Không xác định được",
+  "unspecified": "Không có thời hạn cụ thể",
+  "privateNote": "Phản hồi riêng tư chỉ dành cho bộ nhớ đệm của từng người dùng.",
+  "malformed": "Hãy kiểm tra giá trị của các tiêu đề này",
+  "headers": "Tiêu đề liên quan đến bộ nhớ đệm",
+  "noHeaders": "Phản hồi này không có tiêu đề chỉ định cách lưu vào bộ nhớ đệm."
+}

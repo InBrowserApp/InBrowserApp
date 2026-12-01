@@ -964,6 +964,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Trình phân tích tiêu đề bộ nhớ đệm HTTP",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "Tra Cứu Mã Trạng Thái HTTP",
     slug: "http-status-code-lookup",
   },

@@ -17666,6 +17666,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "http-cache-header-analyzer",
+    language: "ar",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "de",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "en",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "es",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "fr",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "he",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "hi",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "id",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "it",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "ja",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "ko",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "ms",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "nl",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "no",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "pl",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "pt",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "ru",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "sv",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "th",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "tr",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "vi",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "zh-CN",
+  },
+  {
+    slug: "http-cache-header-analyzer",
+    language: "zh-TW",
+  },
+  {
     slug: "http-status-code-lookup",
     language: "ar",
   },

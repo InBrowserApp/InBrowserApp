@@ -964,6 +964,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "HTTP キャッシュヘッダー分析ツール",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "HTTP ステータスコード検索",
     slug: "http-status-code-lookup",
   },

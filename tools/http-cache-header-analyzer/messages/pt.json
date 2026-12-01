@@ -1,0 +1,19 @@
+{
+  "input": "Cabeçalhos de resposta HTTP",
+  "clear": "Limpar",
+  "example": "Testar um exemplo",
+  "invalid": "Cole um cabeçalho de resposta por linha no formato Nome: valor.",
+  "browser": "Cache do navegador",
+  "shared": "Cache compartilhado (CDN ou proxy)",
+  "candidate": "Os cabeçalhos permitem armazenar",
+  "noStore": "Não armazenar",
+  "revalidate": "Validar antes de reutilizar",
+  "varyAll": "Sem reutilização por correspondência de cabeçalhos",
+  "lifetime": "Prazo de validade",
+  "unknown": "Indeterminado",
+  "unspecified": "Sem prazo de validade explícito",
+  "privateNote": "Respostas privadas só podem ser armazenadas em caches individuais.",
+  "malformed": "Confira os valores destes cabeçalhos",
+  "headers": "Cabeçalhos de cache",
+  "noHeaders": "Esta resposta não inclui cabeçalhos explícitos de cache."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "HTTP Cache Header Analyzer",
+  "description": "Paste HTTP response headers to compare browser and CDN cache lifetimes. Inspect Cache-Control, Age, Expires, ETag, and Vary locally in your browser."
+}

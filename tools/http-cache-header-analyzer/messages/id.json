@@ -1,0 +1,19 @@
+{
+  "input": "Header respons HTTP",
+  "clear": "Kosongkan",
+  "example": "Coba contoh",
+  "invalid": "Tempel header respons dengan format Nama: nilai, satu header per baris.",
+  "browser": "Cache browser",
+  "shared": "Cache bersama (CDN atau proxy)",
+  "candidate": "Header ini mengizinkan penyimpanan",
+  "noStore": "Jangan simpan",
+  "revalidate": "Periksa sebelum digunakan kembali",
+  "varyAll": "Tidak dapat digunakan kembali lewat pencocokan header",
+  "lifetime": "Masa berlaku cache",
+  "unknown": "Tidak dapat ditentukan",
+  "unspecified": "Masa berlaku tidak ditetapkan",
+  "privateNote": "Respons privat hanya untuk cache pengguna masing-masing.",
+  "malformed": "Periksa nilai header berikut",
+  "headers": "Header terkait cache",
+  "noHeaders": "Respons ini tidak memiliki header yang menetapkan kebijakan cache."
+}

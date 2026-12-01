@@ -1,0 +1,4 @@
+{
+  "name": "Analizador de encabezados de caché HTTP",
+  "description": "Pega los encabezados de respuesta HTTP para comparar los tiempos de validez en la caché del navegador y de la CDN. Revisa Cache-Control, Age, Expires, ETag y Vary en tu navegador."
+}

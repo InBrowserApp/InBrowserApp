@@ -1,0 +1,4 @@
+{
+  "name": "Analizzatore delle intestazioni della cache HTTP",
+  "description": "Incolla le intestazioni di risposta HTTP per confrontare la validità nella cache del browser e della CDN. Esamina Cache-Control, Age, Expires, ETag e Vary direttamente nel browser."
+}

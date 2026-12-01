@@ -964,6 +964,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Analizador de encabezados de caché HTTP",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "Consulta de Códigos de Estado HTTP",
     slug: "http-status-code-lookup",
   },

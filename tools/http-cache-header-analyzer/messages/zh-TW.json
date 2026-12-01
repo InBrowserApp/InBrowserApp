@@ -1,0 +1,19 @@
+{
+  "input": "HTTP 回應標頭",
+  "clear": "清除",
+  "example": "試用範例",
+  "invalid": "請以「名稱: 值」格式貼上回應標頭，每行一個。",
+  "browser": "瀏覽器快取",
+  "shared": "共用快取（CDN 或代理伺服器）",
+  "candidate": "這些標頭允許儲存",
+  "noStore": "不要儲存",
+  "revalidate": "重複使用前檢查",
+  "varyAll": "無法透過標頭比對重複使用",
+  "lifetime": "新鮮度有效期",
+  "unknown": "無法判定",
+  "unspecified": "未指定明確的有效期",
+  "privateNote": "私有回應僅供個人快取使用。",
+  "malformed": "請檢查這些標頭的值",
+  "headers": "快取相關標頭",
+  "noHeaders": "此回應沒有明確的快取標頭。"
+}

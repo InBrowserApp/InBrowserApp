@@ -1,0 +1,4 @@
+{
+  "name": "Penganalisis Header Cache HTTP",
+  "description": "Tempel header respons HTTP untuk membandingkan masa berlaku cache browser dan CDN. Periksa Cache-Control, Age, Expires, ETag, dan Vary langsung di browser Anda."
+}

@@ -25131,6 +25131,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["html-to-pdf-converter"],
   },
   {
+    slug: "http-cache-header-analyzer",
+    category: "network",
+    icon: "clock3",
+    tags: [
+      "http",
+      "cache",
+      "cache-control",
+      "cdn",
+      "freshness",
+      "etag",
+      "expires",
+      "headers",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل ترويسات التخزين المؤقت في HTTP",
+        description:
+          "ألصق ترويسات استجابة HTTP لمقارنة مدد التخزين المؤقت في المتصفح وشبكة CDN. افحص Cache-Control وAge وExpires وETag وVary محليًا في متصفحك.",
+      },
+      de: {
+        name: "HTTP-Cache-Header-Analyse",
+        description:
+          "Füge HTTP-Antwortheader ein und vergleiche die Gültigkeitsdauer im Browser- und CDN-Cache. Prüfe Cache-Control, Age, Expires, ETag und Vary lokal im Browser.",
+      },
+      en: {
+        name: "HTTP Cache Header Analyzer",
+        description:
+          "Paste HTTP response headers to compare browser and CDN cache lifetimes. Inspect Cache-Control, Age, Expires, ETag, and Vary locally in your browser.",
+      },
+      es: {
+        name: "Analizador de encabezados de caché HTTP",
+        description:
+          "Pega los encabezados de respuesta HTTP para comparar los tiempos de validez en la caché del navegador y de la CDN. Revisa Cache-Control, Age, Expires, ETag y Vary en tu navegador.",
+      },
+      fr: {
+        name: "Analyseur d’en-têtes de cache HTTP",
+        description:
+          "Collez des en-têtes de réponse HTTP pour comparer la durée de fraîcheur dans le cache du navigateur et celui du CDN. Examinez Cache-Control, Age, Expires, ETag et Vary directement dans votre navigateur.",
+      },
+      he: {
+        name: "מנתח כותרות מטמון HTTP",
+        description:
+          "הדביקו כותרות של תגובת HTTP כדי להשוות את משכי התוקף במטמון הדפדפן וב־CDN. בדקו את Cache-Control,‏ Age,‏ Expires,‏ ETag ו־Vary מקומית בדפדפן.",
+      },
+      hi: {
+        name: "HTTP कैश हेडर विश्लेषक",
+        description:
+          "ब्राउज़र और CDN की कैश अवधियों की तुलना करने के लिए HTTP प्रतिक्रिया हेडर पेस्ट करें। Cache-Control, Age, Expires, ETag और Vary को अपने ब्राउज़र में जाँचें।",
+      },
+      id: {
+        name: "Penganalisis Header Cache HTTP",
+        description:
+          "Tempel header respons HTTP untuk membandingkan masa berlaku cache browser dan CDN. Periksa Cache-Control, Age, Expires, ETag, dan Vary langsung di browser Anda.",
+      },
+      it: {
+        name: "Analizzatore delle intestazioni della cache HTTP",
+        description:
+          "Incolla le intestazioni di risposta HTTP per confrontare la validità nella cache del browser e della CDN. Esamina Cache-Control, Age, Expires, ETag e Vary direttamente nel browser.",
+      },
+      ja: {
+        name: "HTTP キャッシュヘッダー分析ツール",
+        description:
+          "HTTP レスポンスヘッダーを貼り付け、ブラウザーと CDN のキャッシュ有効期間を比較します。Cache-Control、Age、Expires、ETag、Vary をブラウザー内で確認できます。",
+      },
+      ko: {
+        name: "HTTP 캐시 헤더 분석기",
+        description:
+          "HTTP 응답 헤더를 붙여 넣어 브라우저와 CDN 캐시의 유효 기간을 비교하세요. 브라우저에서 로컬로 Cache-Control, Age, Expires, ETag, Vary를 확인합니다.",
+      },
+      ms: {
+        name: "Penganalisis Pengepala Cache HTTP",
+        description:
+          "Tampal pengepala respons HTTP untuk membandingkan tempoh sah cache pelayar dan CDN. Semak Cache-Control, Age, Expires, ETag dan Vary terus dalam pelayar anda.",
+      },
+      nl: {
+        name: "Analyse van HTTP-cacheheaders",
+        description:
+          "Plak HTTP-responsheaders om de cacheduur van browsers en CDN’s te vergelijken. Bekijk Cache-Control, Age, Expires, ETag en Vary lokaal in je browser.",
+      },
+      no: {
+        name: "Analyse av HTTP-hoder for hurtigbufring",
+        description:
+          "Lim inn HTTP-svarhoder for å sammenligne levetiden i nettleserens hurtigbuffer og i et CDN. Undersøk Cache-Control, Age, Expires, ETag og Vary lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Analizator nagłówków buforowania HTTP",
+        description:
+          "Wklej nagłówki odpowiedzi HTTP, aby porównać czas ważności wpisów w pamięci podręcznej przeglądarki i CDN. Sprawdź Cache-Control, Age, Expires, ETag i Vary lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Analisador de cabeçalhos de cache HTTP",
+        description:
+          "Cole os cabeçalhos de resposta HTTP para comparar a validade no cache do navegador e da CDN. Confira Cache-Control, Age, Expires, ETag e Vary no próprio navegador.",
+      },
+      ru: {
+        name: "Анализатор заголовков кэширования HTTP",
+        description:
+          "Вставьте заголовки HTTP-ответа, чтобы сравнить сроки кэширования в браузере и CDN. Анализируйте Cache-Control, Age, Expires, ETag и Vary локально в браузере.",
+      },
+      sv: {
+        name: "Analys av HTTP-cachehuvuden",
+        description:
+          "Klistra in HTTP-svarshuvuden och jämför hur länge svaret är färskt i webbläsarens respektive CDN:ets cache. Granska Cache-Control, Age, Expires, ETag och Vary lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือวิเคราะห์ส่วนหัวแคช HTTP",
+        description:
+          "วางส่วนหัวการตอบกลับ HTTP เพื่อเปรียบเทียบอายุแคชของเบราว์เซอร์และ CDN ตรวจสอบ Cache-Control, Age, Expires, ETag และ Vary ได้ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "HTTP Önbellek Üstbilgisi Analizörü",
+        description:
+          "Tarayıcı ve CDN önbellek sürelerini karşılaştırmak için HTTP yanıt üstbilgilerini yapıştırın. Cache-Control, Age, Expires, ETag ve Vary değerlerini tarayıcınızda yerel olarak inceleyin.",
+      },
+      vi: {
+        name: "Trình phân tích tiêu đề bộ nhớ đệm HTTP",
+        description:
+          "Dán tiêu đề phản hồi HTTP để so sánh thời hạn bộ nhớ đệm của trình duyệt và CDN. Kiểm tra Cache-Control, Age, Expires, ETag và Vary ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "HTTP 缓存标头分析器",
+        description:
+          "粘贴 HTTP 响应标头，比较浏览器和 CDN 的缓存有效期。在浏览器本地查看 Cache-Control、Age、Expires、ETag 和 Vary。",
+      },
+      "zh-TW": {
+        name: "HTTP 快取標頭分析器",
+        description:
+          "貼上 HTTP 回應標頭，比較瀏覽器和 CDN 的快取有效期。在瀏覽器本機檢視 Cache-Control、Age、Expires、ETag 和 Vary。",
+      },
+    },
+    relatedGroups: ["http-inspection"],
+    relatedTools: ["har-analyzer", "http-status-code-lookup"],
+  },
+  {
     slug: "http-status-code-lookup",
     category: "network",
     icon: "network",
@@ -92499,6 +92633,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["html-document"],
     relatedTools: ["html-to-pdf-converter"],
+  },
+  "http-cache-header-analyzer": {
+    slug: "http-cache-header-analyzer",
+    category: "network",
+    icon: "clock3",
+    tags: [
+      "http",
+      "cache",
+      "cache-control",
+      "cdn",
+      "freshness",
+      "etag",
+      "expires",
+      "headers",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل ترويسات التخزين المؤقت في HTTP",
+        description:
+          "ألصق ترويسات استجابة HTTP لمقارنة مدد التخزين المؤقت في المتصفح وشبكة CDN. افحص Cache-Control وAge وExpires وETag وVary محليًا في متصفحك.",
+      },
+      de: {
+        name: "HTTP-Cache-Header-Analyse",
+        description:
+          "Füge HTTP-Antwortheader ein und vergleiche die Gültigkeitsdauer im Browser- und CDN-Cache. Prüfe Cache-Control, Age, Expires, ETag und Vary lokal im Browser.",
+      },
+      en: {
+        name: "HTTP Cache Header Analyzer",
+        description:
+          "Paste HTTP response headers to compare browser and CDN cache lifetimes. Inspect Cache-Control, Age, Expires, ETag, and Vary locally in your browser.",
+      },
+      es: {
+        name: "Analizador de encabezados de caché HTTP",
+        description:
+          "Pega los encabezados de respuesta HTTP para comparar los tiempos de validez en la caché del navegador y de la CDN. Revisa Cache-Control, Age, Expires, ETag y Vary en tu navegador.",
+      },
+      fr: {
+        name: "Analyseur d’en-têtes de cache HTTP",
+        description:
+          "Collez des en-têtes de réponse HTTP pour comparer la durée de fraîcheur dans le cache du navigateur et celui du CDN. Examinez Cache-Control, Age, Expires, ETag et Vary directement dans votre navigateur.",
+      },
+      he: {
+        name: "מנתח כותרות מטמון HTTP",
+        description:
+          "הדביקו כותרות של תגובת HTTP כדי להשוות את משכי התוקף במטמון הדפדפן וב־CDN. בדקו את Cache-Control,‏ Age,‏ Expires,‏ ETag ו־Vary מקומית בדפדפן.",
+      },
+      hi: {
+        name: "HTTP कैश हेडर विश्लेषक",
+        description:
+          "ब्राउज़र और CDN की कैश अवधियों की तुलना करने के लिए HTTP प्रतिक्रिया हेडर पेस्ट करें। Cache-Control, Age, Expires, ETag और Vary को अपने ब्राउज़र में जाँचें।",
+      },
+      id: {
+        name: "Penganalisis Header Cache HTTP",
+        description:
+          "Tempel header respons HTTP untuk membandingkan masa berlaku cache browser dan CDN. Periksa Cache-Control, Age, Expires, ETag, dan Vary langsung di browser Anda.",
+      },
+      it: {
+        name: "Analizzatore delle intestazioni della cache HTTP",
+        description:
+          "Incolla le intestazioni di risposta HTTP per confrontare la validità nella cache del browser e della CDN. Esamina Cache-Control, Age, Expires, ETag e Vary direttamente nel browser.",
+      },
+      ja: {
+        name: "HTTP キャッシュヘッダー分析ツール",
+        description:
+          "HTTP レスポンスヘッダーを貼り付け、ブラウザーと CDN のキャッシュ有効期間を比較します。Cache-Control、Age、Expires、ETag、Vary をブラウザー内で確認できます。",
+      },
+      ko: {
+        name: "HTTP 캐시 헤더 분석기",
+        description:
+          "HTTP 응답 헤더를 붙여 넣어 브라우저와 CDN 캐시의 유효 기간을 비교하세요. 브라우저에서 로컬로 Cache-Control, Age, Expires, ETag, Vary를 확인합니다.",
+      },
+      ms: {
+        name: "Penganalisis Pengepala Cache HTTP",
+        description:
+          "Tampal pengepala respons HTTP untuk membandingkan tempoh sah cache pelayar dan CDN. Semak Cache-Control, Age, Expires, ETag dan Vary terus dalam pelayar anda.",
+      },
+      nl: {
+        name: "Analyse van HTTP-cacheheaders",
+        description:
+          "Plak HTTP-responsheaders om de cacheduur van browsers en CDN’s te vergelijken. Bekijk Cache-Control, Age, Expires, ETag en Vary lokaal in je browser.",
+      },
+      no: {
+        name: "Analyse av HTTP-hoder for hurtigbufring",
+        description:
+          "Lim inn HTTP-svarhoder for å sammenligne levetiden i nettleserens hurtigbuffer og i et CDN. Undersøk Cache-Control, Age, Expires, ETag og Vary lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Analizator nagłówków buforowania HTTP",
+        description:
+          "Wklej nagłówki odpowiedzi HTTP, aby porównać czas ważności wpisów w pamięci podręcznej przeglądarki i CDN. Sprawdź Cache-Control, Age, Expires, ETag i Vary lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Analisador de cabeçalhos de cache HTTP",
+        description:
+          "Cole os cabeçalhos de resposta HTTP para comparar a validade no cache do navegador e da CDN. Confira Cache-Control, Age, Expires, ETag e Vary no próprio navegador.",
+      },
+      ru: {
+        name: "Анализатор заголовков кэширования HTTP",
+        description:
+          "Вставьте заголовки HTTP-ответа, чтобы сравнить сроки кэширования в браузере и CDN. Анализируйте Cache-Control, Age, Expires, ETag и Vary локально в браузере.",
+      },
+      sv: {
+        name: "Analys av HTTP-cachehuvuden",
+        description:
+          "Klistra in HTTP-svarshuvuden och jämför hur länge svaret är färskt i webbläsarens respektive CDN:ets cache. Granska Cache-Control, Age, Expires, ETag och Vary lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือวิเคราะห์ส่วนหัวแคช HTTP",
+        description:
+          "วางส่วนหัวการตอบกลับ HTTP เพื่อเปรียบเทียบอายุแคชของเบราว์เซอร์และ CDN ตรวจสอบ Cache-Control, Age, Expires, ETag และ Vary ได้ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "HTTP Önbellek Üstbilgisi Analizörü",
+        description:
+          "Tarayıcı ve CDN önbellek sürelerini karşılaştırmak için HTTP yanıt üstbilgilerini yapıştırın. Cache-Control, Age, Expires, ETag ve Vary değerlerini tarayıcınızda yerel olarak inceleyin.",
+      },
+      vi: {
+        name: "Trình phân tích tiêu đề bộ nhớ đệm HTTP",
+        description:
+          "Dán tiêu đề phản hồi HTTP để so sánh thời hạn bộ nhớ đệm của trình duyệt và CDN. Kiểm tra Cache-Control, Age, Expires, ETag và Vary ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "HTTP 缓存标头分析器",
+        description:
+          "粘贴 HTTP 响应标头，比较浏览器和 CDN 的缓存有效期。在浏览器本地查看 Cache-Control、Age、Expires、ETag 和 Vary。",
+      },
+      "zh-TW": {
+        name: "HTTP 快取標頭分析器",
+        description:
+          "貼上 HTTP 回應標頭，比較瀏覽器和 CDN 的快取有效期。在瀏覽器本機檢視 Cache-Control、Age、Expires、ETag 和 Vary。",
+      },
+    },
+    relatedGroups: ["http-inspection"],
+    relatedTools: ["har-analyzer", "http-status-code-lookup"],
   },
   "http-status-code-lookup": {
     slug: "http-status-code-lookup",

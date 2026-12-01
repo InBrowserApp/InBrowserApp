@@ -1,0 +1,4 @@
+{
+  "name": "HTTP キャッシュヘッダー分析ツール",
+  "description": "HTTP レスポンスヘッダーを貼り付け、ブラウザーと CDN のキャッシュ有効期間を比較します。Cache-Control、Age、Expires、ETag、Vary をブラウザー内で確認できます。"
+}

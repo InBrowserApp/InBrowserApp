@@ -1,0 +1,4 @@
+{
+  "name": "Analys av HTTP-cachehuvuden",
+  "description": "Klistra in HTTP-svarshuvuden och jämför hur länge svaret är färskt i webbläsarens respektive CDN:ets cache. Granska Cache-Control, Age, Expires, ETag och Vary lokalt i webbläsaren."
+}

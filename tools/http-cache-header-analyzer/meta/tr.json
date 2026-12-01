@@ -1,0 +1,4 @@
+{
+  "name": "HTTP Önbellek Üstbilgisi Analizörü",
+  "description": "Tarayıcı ve CDN önbellek sürelerini karşılaştırmak için HTTP yanıt üstbilgilerini yapıştırın. Cache-Control, Age, Expires, ETag ve Vary değerlerini tarayıcınızda yerel olarak inceleyin."
+}

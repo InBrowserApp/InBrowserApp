@@ -1,0 +1,4 @@
+{
+  "name": "HTTP 缓存标头分析器",
+  "description": "粘贴 HTTP 响应标头，比较浏览器和 CDN 的缓存有效期。在浏览器本地查看 Cache-Control、Age、Expires、ETag 和 Vary。"
+}

@@ -964,6 +964,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Analizator nagłówków buforowania HTTP",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "Wyszukiwanie Kodów Statusu HTTP",
     slug: "http-status-code-lookup",
   },

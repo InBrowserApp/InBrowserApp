@@ -1,0 +1,4 @@
+{
+  "name": "HTTP 캐시 헤더 분석기",
+  "description": "HTTP 응답 헤더를 붙여 넣어 브라우저와 CDN 캐시의 유효 기간을 비교하세요. 브라우저에서 로컬로 Cache-Control, Age, Expires, ETag, Vary를 확인합니다."
+}
