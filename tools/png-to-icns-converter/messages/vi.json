@@ -1,0 +1,16 @@
+{
+  "choosePng": "Chọn tệp PNG",
+  "replacePng": "Đổi tệp PNG",
+  "dropPng": "Hoặc thả tệp PNG vào đây",
+  "reading": "Đang mở PNG…",
+  "readError": "Không mở được tệp này. Hãy chọn ảnh PNG tĩnh.",
+  "framing": "Cách đặt ảnh vào khung vuông",
+  "fit": "Giữ trọn ảnh",
+  "fill": "Cắt ảnh từ tâm",
+  "preview": "Xem trước biểu tượng",
+  "sizePreview": "Biểu tượng {size} px",
+  "sizes": "Các kích thước trong tệp",
+  "download": "Tải ICNS",
+  "exporting": "Đang tạo ICNS…",
+  "exportError": "Không tạo được tệp ICNS. Hãy thử mở lại ảnh PNG."
+}

@@ -1,0 +1,16 @@
+{
+  "choosePng": "PNG kiezen",
+  "replacePng": "PNG vervangen",
+  "dropPng": "Of sleep hier een PNG-bestand naartoe",
+  "reading": "PNG openen…",
+  "readError": "Het bestand kon niet worden geopend. Kies een PNG zonder animatie.",
+  "framing": "Plaatsing in het vierkant",
+  "fit": "Hele afbeelding passend maken",
+  "fill": "Vanuit het midden bijsnijden",
+  "preview": "Pictogramvoorbeeld",
+  "sizePreview": "Pictogram van {size} px",
+  "sizes": "Formaten in het bestand",
+  "download": "ICNS downloaden",
+  "exporting": "ICNS maken…",
+  "exportError": "Het ICNS-bestand kon niet worden gemaakt. Probeer de PNG opnieuw te openen."
+}

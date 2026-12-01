@@ -1,0 +1,16 @@
+{
+  "choosePng": "PNG auswählen",
+  "replacePng": "PNG ersetzen",
+  "dropPng": "Oder ziehe ein PNG hierher",
+  "reading": "PNG wird geöffnet…",
+  "readError": "Die Datei konnte nicht geöffnet werden. Wähle ein statisches PNG.",
+  "framing": "Quadratisches Format",
+  "fit": "Ganzes Bild einpassen",
+  "fill": "Mittig zuschneiden",
+  "preview": "Symbolvorschau",
+  "sizePreview": "Symbol mit {size} px",
+  "sizes": "Enthaltene Größen",
+  "download": "ICNS herunterladen",
+  "exporting": "ICNS wird erstellt…",
+  "exportError": "Die ICNS-Datei konnte nicht erstellt werden. Öffne das PNG erneut."
+}

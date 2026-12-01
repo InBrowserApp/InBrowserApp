@@ -2233,6 +2233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "image",
+    name: "PNG से ICNS कन्वर्टर",
+    slug: "png-to-icns-converter",
+  },
+  {
     category: "geo",
     name: "बहुभुज का क्षेत्रफल और परिमाप कैलकुलेटर",
     slug: "polygon-area-perimeter-calculator",

@@ -1,0 +1,16 @@
+{
+  "choosePng": "Välj en PNG-fil",
+  "replacePng": "Byt PNG-fil",
+  "dropPng": "Eller släpp en PNG-fil här",
+  "reading": "Öppnar PNG…",
+  "readError": "Det gick inte att öppna filen. Välj en PNG-fil utan animering.",
+  "framing": "Anpassning till kvadrat",
+  "fit": "Anpassa hela bilden",
+  "fill": "Beskär från mitten",
+  "preview": "Förhandsgranskning av ikonen",
+  "sizePreview": "Ikon på {size} px",
+  "sizes": "Storlekar i filen",
+  "download": "Ladda ned ICNS",
+  "exporting": "Skapar ICNS…",
+  "exportError": "Det gick inte att skapa ICNS-filen. Försök öppna PNG-filen igen."
+}

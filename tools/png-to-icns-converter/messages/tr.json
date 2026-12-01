@@ -1,0 +1,16 @@
+{
+  "choosePng": "PNG seç",
+  "replacePng": "PNG'yi değiştir",
+  "dropPng": "Ya da PNG'yi buraya bırakın",
+  "reading": "PNG açılıyor…",
+  "readError": "Bu dosya açılamadı. Durağan bir PNG seçin.",
+  "framing": "Kareye yerleştirme",
+  "fit": "Görüntünün tamamını sığdır",
+  "fill": "Ortadan kırp",
+  "preview": "Simge önizlemesi",
+  "sizePreview": "{size} piksel simge",
+  "sizes": "Dahil edilen boyutlar",
+  "download": "ICNS indir",
+  "exporting": "ICNS oluşturuluyor…",
+  "exportError": "ICNS dosyası oluşturulamadı. PNG'yi yeniden açmayı deneyin."
+}

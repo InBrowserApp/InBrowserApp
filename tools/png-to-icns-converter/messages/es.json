@@ -1,0 +1,16 @@
+{
+  "choosePng": "Elegir un PNG",
+  "replacePng": "Reemplazar PNG",
+  "dropPng": "O arrastra un PNG aquí",
+  "reading": "Abriendo PNG…",
+  "readError": "No se pudo abrir el archivo. Elige un PNG estático.",
+  "framing": "Encuadre cuadrado",
+  "fit": "Ajustar imagen completa",
+  "fill": "Recortar desde el centro",
+  "preview": "Vista previa del icono",
+  "sizePreview": "Icono de {size} px",
+  "sizes": "Tamaños incluidos",
+  "download": "Descargar ICNS",
+  "exporting": "Creando ICNS…",
+  "exportError": "No se pudo crear el ICNS. Vuelve a abrir el PNG."
+}

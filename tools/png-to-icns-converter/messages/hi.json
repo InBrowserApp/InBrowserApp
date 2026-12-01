@@ -1,0 +1,16 @@
+{
+  "choosePng": "PNG चुनें",
+  "replacePng": "PNG बदलें",
+  "dropPng": "या PNG यहाँ छोड़ें",
+  "reading": "PNG खोली जा रही है…",
+  "readError": "यह फ़ाइल नहीं खुल सकी। स्थिर PNG चुनें।",
+  "framing": "चौकोर फ़्रेम",
+  "fit": "पूरी इमेज फ़िट करें",
+  "fill": "बीच से क्रॉप करें",
+  "preview": "आइकन का प्रीव्यू",
+  "sizePreview": "{size} पिक्सेल का आइकन",
+  "sizes": "शामिल आकार",
+  "download": "ICNS डाउनलोड करें",
+  "exporting": "ICNS बनाई जा रही है…",
+  "exportError": "ICNS फ़ाइल नहीं बन सकी। PNG फिर से खोलकर देखें।"
+}

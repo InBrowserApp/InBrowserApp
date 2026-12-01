@@ -1,0 +1,16 @@
+{
+  "choosePng": "選擇 PNG",
+  "replacePng": "更換 PNG",
+  "dropPng": "或將 PNG 拖放到這裡",
+  "reading": "正在開啟 PNG…",
+  "readError": "無法開啟此檔案。請選擇靜態 PNG。",
+  "framing": "正方形構圖",
+  "fit": "完整置入",
+  "fill": "置中裁切",
+  "preview": "圖示預覽",
+  "sizePreview": "{size} 像素圖示",
+  "sizes": "包含的尺寸",
+  "download": "下載 ICNS",
+  "exporting": "正在產生 ICNS…",
+  "exportError": "無法產生 ICNS。請試著重新開啟 PNG。"
+}

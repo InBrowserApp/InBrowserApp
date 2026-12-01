@@ -1,0 +1,16 @@
+{
+  "choosePng": "Velg en PNG-fil",
+  "replacePng": "Bytt PNG-fil",
+  "dropPng": "Eller slipp en PNG-fil her",
+  "reading": "Åpner PNG…",
+  "readError": "Kunne ikke åpne filen. Velg en PNG-fil uten animasjon.",
+  "framing": "Tilpasning til kvadrat",
+  "fit": "Tilpass hele bildet",
+  "fill": "Beskjær fra midten",
+  "preview": "Forhåndsvisning av ikonet",
+  "sizePreview": "Ikon på {size} px",
+  "sizes": "Størrelser i filen",
+  "download": "Last ned ICNS",
+  "exporting": "Lager ICNS…",
+  "exportError": "Kunne ikke lage ICNS-filen. Prøv å åpne PNG-filen på nytt."
+}

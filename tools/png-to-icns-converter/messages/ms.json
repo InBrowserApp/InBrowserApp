@@ -1,0 +1,16 @@
+{
+  "choosePng": "Pilih fail PNG",
+  "replacePng": "Tukar PNG",
+  "dropPng": "Atau lepaskan PNG di sini",
+  "reading": "Membuka PNG…",
+  "readError": "Fail ini tidak dapat dibuka. Pilih imej PNG pegun.",
+  "framing": "Bingkai segi empat sama",
+  "fit": "Muatkan seluruh imej",
+  "fill": "Pangkas dari tengah",
+  "preview": "Pratonton ikon",
+  "sizePreview": "Ikon {size} px",
+  "sizes": "Saiz dalam fail",
+  "download": "Muat turun ICNS",
+  "exporting": "Menjana ICNS…",
+  "exportError": "ICNS tidak dapat dijana. Cuba buka semula fail PNG."
+}

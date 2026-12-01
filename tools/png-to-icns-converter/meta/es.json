@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de PNG a ICNS",
+  "description": "Convierte un PNG transparente en un icono ICNS para macOS, con tamaños estándar y Retina de 16 a 1024 px. Previsualiza y descarga el archivo desde el navegador."
+}

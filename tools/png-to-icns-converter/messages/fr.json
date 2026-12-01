@@ -1,0 +1,16 @@
+{
+  "choosePng": "Choisir un PNG",
+  "replacePng": "Remplacer le PNG",
+  "dropPng": "Ou déposez un PNG ici",
+  "reading": "Ouverture du PNG…",
+  "readError": "Impossible d’ouvrir ce fichier. Choisissez une image PNG statique.",
+  "framing": "Cadrage carré",
+  "fit": "Ajuster l’image entière",
+  "fill": "Recadrer au centre",
+  "preview": "Aperçu de l’icône",
+  "sizePreview": "Icône de {size} px",
+  "sizes": "Tailles incluses",
+  "download": "Télécharger l’ICNS",
+  "exporting": "Création de l’ICNS…",
+  "exportError": "Impossible de créer l’ICNS. Essayez de rouvrir le PNG."
+}

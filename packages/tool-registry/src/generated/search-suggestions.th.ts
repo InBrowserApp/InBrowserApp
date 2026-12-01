@@ -2233,6 +2233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "image",
+    name: "ตัวแปลง PNG เป็น ICNS",
+    slug: "png-to-icns-converter",
+  },
+  {
     category: "geo",
     name: "เครื่องคำนวณพื้นที่และเส้นรอบรูปหลายเหลี่ยม",
     slug: "polygon-area-perimeter-calculator",

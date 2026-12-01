@@ -41034,6 +41034,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "png-to-icns-converter",
+    language: "ar",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "de",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "en",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "es",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "fr",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "he",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "hi",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "id",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "it",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "ja",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "ko",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "ms",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "nl",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "no",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "pl",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "pt",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "ru",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "sv",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "th",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "tr",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "vi",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "png-to-icns-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "polygon-area-perimeter-calculator",
     language: "ar",
   },

@@ -1,0 +1,16 @@
+{
+  "choosePng": "Pilih file PNG",
+  "replacePng": "Ganti PNG",
+  "dropPng": "Atau jatuhkan PNG di sini",
+  "reading": "Membuka PNG…",
+  "readError": "File ini tidak dapat dibuka. Pilih PNG nonanimasi.",
+  "framing": "Bingkai persegi",
+  "fit": "Muatkan seluruh gambar",
+  "fill": "Potong dari tengah",
+  "preview": "Pratinjau ikon",
+  "sizePreview": "Ikon {size} px",
+  "sizes": "Ukuran dalam file",
+  "download": "Unduh ICNS",
+  "exporting": "Membuat ICNS…",
+  "exportError": "ICNS tidak dapat dibuat. Coba buka kembali file PNG."
+}
