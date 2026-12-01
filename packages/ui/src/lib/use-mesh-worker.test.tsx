@@ -34,8 +34,11 @@ test("passes the prepared file to the worker and keeps the selected file in the 
 test("aborts pending preparation when another file is selected or the tool closes", async () => {
   const sample = new File(["sample"], "sample.dwg")
   const replacement = new File(["replacement"], "replacement.dwg")
-  const { promise, resolve } = Promise.withResolvers<File>()
-  const prepare = vi.fn((_file: File, _signal: AbortSignal) => promise)
+  let complete!: (file: File) => void
+  const pending = new Promise<File>((resolve) => {
+    complete = resolve
+  })
+  const prepare = vi.fn((_file: File, _signal: AbortSignal) => pending)
   const createWorker = vi.fn<() => Worker>()
   const { result, unmount } = renderHook(() =>
     useMeshWorker(async () => sample, createWorker, undefined, prepare)
@@ -53,7 +56,7 @@ test("aborts pending preparation when another file is selected or the tool close
   unmount()
   expect(prepare.mock.calls[1]?.[1].aborted).toBe(true)
 
-  resolve(sample)
+  complete(sample)
   await Promise.all([first, second])
   expect(createWorker).not.toHaveBeenCalled()
 })
