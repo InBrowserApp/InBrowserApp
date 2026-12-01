@@ -111,7 +111,7 @@ export default function CssClampCalculator({
               </fieldset>
             ))}
           </div>
-          <div className="grid grid-cols-2 items-start gap-3">
+          <div className="grid grid-cols-2 gap-x-3 gap-y-1">
             <label className={field}>
               {messages.outputUnit}
               <select
@@ -126,7 +126,7 @@ export default function CssClampCalculator({
               </select>
             </label>
             {settings.unit === "rem" && (
-              <div className="grid min-w-0 gap-1">
+              <>
                 <label className={field}>
                   {messages.rootFont}
                   <Input
@@ -142,10 +142,13 @@ export default function CssClampCalculator({
                     }
                   />
                 </label>
-                <p id={rootHelp} className="text-xs text-muted-foreground">
+                <p
+                  id={rootHelp}
+                  className="col-start-2 text-xs text-muted-foreground"
+                >
                   {messages.rootHelp}
                 </p>
-              </div>
+              </>
             )}
           </div>
           {error && (
