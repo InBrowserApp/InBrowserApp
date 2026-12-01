@@ -64676,6 +64676,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "url-tracking-cleaner",
+    category: "web",
+    icon: "link-2",
+    tags: [
+      "url",
+      "link",
+      "tracking",
+      "UTM",
+      "clean",
+      "remove",
+      "privacy",
+      "query parameters",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة معلمات التتبع من الروابط",
+        description:
+          "نظّف الروابط بإزالة علامات UTM ومعرّفات النقر ومعلمات تتبع المشاركة المعروفة. الصق رابطًا أو قائمة وانسخ الروابط المنظفة في متصفحك.",
+      },
+      de: {
+        name: "Tracking-Parameter aus URLs entfernen",
+        description:
+          "Bereinige URLs von UTM-Tags, Klick-IDs und bekannten Tracking-Parametern beim Teilen. Füge einen Link oder eine Liste ein und kopiere die bereinigten URLs im Browser.",
+      },
+      en: {
+        name: "URL Tracking Parameter Remover",
+        description:
+          "Clean URLs by removing UTM tags, click IDs, and known share tracking parameters. Paste one link or a list and copy the cleaned URLs in your browser.",
+      },
+      es: {
+        name: "Eliminar parámetros de seguimiento de URL",
+        description:
+          "Limpia URL eliminando etiquetas UTM, identificadores de clic y parámetros de seguimiento al compartir. Pega uno o varios enlaces y copia el resultado en el navegador.",
+      },
+      fr: {
+        name: "Supprimer les paramètres de suivi des URL",
+        description:
+          "Nettoyez les URL en supprimant les balises UTM, les identifiants de clic et les paramètres de suivi de partage connus. Collez un lien ou une liste et copiez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "הסרת פרמטרי מעקב מכתובות URL",
+        description:
+          "נקו כתובות URL מתגי UTM, מזהי לחיצה ופרמטרי מעקב מוכרים של שיתוף. הדביקו קישור או רשימה והעתיקו את הכתובות הנקיות בדפדפן.",
+      },
+      hi: {
+        name: "URL ट्रैकिंग पैरामीटर हटाएँ",
+        description:
+          "URL से UTM टैग, क्लिक ID और ज्ञात शेयर ट्रैकिंग पैरामीटर हटाएँ। एक लिंक या सूची पेस्ट करें और साफ़ किए URL ब्राउज़र में कॉपी करें।",
+      },
+      id: {
+        name: "Penghapus Parameter Pelacakan URL",
+        description:
+          "Bersihkan URL dengan menghapus tag UTM, ID klik, dan parameter pelacakan berbagi yang dikenal. Tempel satu tautan atau daftar lalu salin URL yang dibersihkan di peramban.",
+      },
+      it: {
+        name: "Rimuovi parametri di tracciamento dagli URL",
+        description:
+          "Pulisci gli URL rimuovendo tag UTM, ID di clic e parametri di tracciamento della condivisione noti. Incolla uno o più link e copia il risultato nel browser.",
+      },
+      ja: {
+        name: "URL追跡パラメータ削除",
+        description:
+          "URLからUTMタグ、クリックID、既知の共有追跡パラメータを削除します。リンクを1つまたは複数貼り付け、整理したURLをブラウザーでコピーできます。",
+      },
+      ko: {
+        name: "URL 추적 매개변수 제거",
+        description:
+          "URL에서 UTM 태그, 클릭 ID와 알려진 공유 추적 매개변수를 제거합니다. 링크 하나 또는 목록을 붙여넣고 정리된 URL을 브라우저에서 복사하세요.",
+      },
+      ms: {
+        name: "Pembuang Parameter Penjejakan URL",
+        description:
+          "Bersihkan URL dengan membuang tag UTM, ID klik dan parameter penjejakan perkongsian yang diketahui. Tampal satu pautan atau senarai dan salin URL yang dibersihkan dalam pelayar.",
+      },
+      nl: {
+        name: "Trackingparameters uit URL’s verwijderen",
+        description:
+          "Verwijder UTM-tags, klik-ID’s en bekende trackingparameters voor delen uit URL’s. Plak één link of een lijst en kopieer de opgeschoonde URL’s in je browser.",
+      },
+      no: {
+        name: "Fjern sporingsparametere fra URL-er",
+        description:
+          "Rens URL-er for UTM-tagger, klikk-ID-er og kjente sporingsparametere for deling. Lim inn én lenke eller en liste og kopier resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Usuwanie parametrów śledzenia z URL",
+        description:
+          "Usuń z adresów URL tagi UTM, identyfikatory kliknięć i znane parametry śledzenia udostępnień. Wklej link lub listę i skopiuj wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Remover parâmetros de rastreio de URL",
+        description:
+          "Limpe URL removendo etiquetas UTM, IDs de cliques e parâmetros de rastreio de partilha conhecidos. Cole uma ligação ou lista e copie o resultado no navegador.",
+      },
+      ru: {
+        name: "Удаление параметров отслеживания из URL",
+        description:
+          "Очищайте URL от UTM-меток, идентификаторов кликов и известных параметров отслеживания при обмене ссылками. Вставьте ссылку или список и скопируйте результат в браузере.",
+      },
+      sv: {
+        name: "Ta bort spårningsparametrar från URL:er",
+        description:
+          "Rensa URL:er från UTM-taggar, klick-ID:n och kända spårningsparametrar för delning. Klistra in en länk eller lista och kopiera resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ลบพารามิเตอร์ติดตามจาก URL",
+        description:
+          "ลบแท็ก UTM รหัสคลิก และพารามิเตอร์ติดตามการแชร์ที่รู้จักออกจาก URL วางลิงก์เดียวหรือรายการแล้วคัดลอก URL ที่ล้างแล้วในเบราว์เซอร์",
+      },
+      tr: {
+        name: "URL İzleme Parametresi Kaldırıcı",
+        description:
+          "URL’lerden UTM etiketlerini, tıklama kimliklerini ve bilinen paylaşım izleme parametrelerini kaldırın. Bir bağlantı veya liste yapıştırıp temizlenmiş URL’leri tarayıcınızda kopyalayın.",
+      },
+      vi: {
+        name: "Xóa tham số theo dõi khỏi URL",
+        description:
+          "Xóa thẻ UTM, mã lượt nhấp và tham số theo dõi chia sẻ đã biết khỏi URL. Dán một liên kết hoặc danh sách và sao chép URL đã làm sạch trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "链接跟踪参数清理",
+        description:
+          "移除链接中的 UTM 标签、广告点击标识和常见分享跟踪参数。支持一次粘贴一条或多条链接，在浏览器中清理并复制结果。",
+      },
+      "zh-TW": {
+        name: "移除網址追蹤參數",
+        description:
+          "移除網址中的 UTM 標籤、點擊 ID 與已知的分享追蹤參數。貼上一個連結或清單，在瀏覽器中複製清理後的網址。",
+      },
+    },
+  },
+  {
     slug: "usb-device-inspector",
     category: "developer",
     icon: "usb",

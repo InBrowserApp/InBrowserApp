@@ -46554,6 +46554,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "url-tracking-cleaner",
+    language: "ar",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "de",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "en",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "es",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "fr",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "he",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "hi",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "id",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "it",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "ja",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "ko",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "ms",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "nl",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "no",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "pl",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "pt",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "ru",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "sv",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "th",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "tr",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "vi",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "zh-CN",
+  },
+  {
+    slug: "url-tracking-cleaner",
+    language: "zh-TW",
+  },
+  {
     slug: "usb-device-inspector",
     language: "ar",
   },

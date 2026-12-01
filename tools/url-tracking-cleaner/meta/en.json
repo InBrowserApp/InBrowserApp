@@ -1,0 +1,4 @@
+{
+  "name": "URL Tracking Parameter Remover",
+  "description": "Clean URLs by removing UTM tags, click IDs, and known share tracking parameters. Paste one link or a list and copy the cleaned URLs in your browser."
+}

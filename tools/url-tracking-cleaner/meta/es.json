@@ -1,0 +1,4 @@
+{
+  "name": "Eliminar parámetros de seguimiento de URL",
+  "description": "Limpia URL eliminando etiquetas UTM, identificadores de clic y parámetros de seguimiento al compartir. Pega uno o varios enlaces y copia el resultado en el navegador."
+}

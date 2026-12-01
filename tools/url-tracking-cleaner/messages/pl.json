@@ -1,0 +1,15 @@
+{
+  "input": "Linki do oczyszczenia",
+  "placeholder": "Wklej jeden link HTTP lub HTTPS w wierszu",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "output": "Oczyszczone linki",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "removedCount": "Usunięte parametry ({count})",
+  "removedNames": "Nazwy usuniętych parametrów",
+  "noTracking": "Nie znaleziono znanych parametrów śledzenia.",
+  "signedCount": "Potencjalnie podpisane linki bez zmian ({count})",
+  "otherCount": "Inne wiersze bez zmian ({count}). Wklej linki zaczynające się od http:// lub https://."
+}

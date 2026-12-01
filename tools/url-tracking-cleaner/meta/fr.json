@@ -1,0 +1,4 @@
+{
+  "name": "Supprimer les paramètres de suivi des URL",
+  "description": "Nettoyez les URL en supprimant les balises UTM, les identifiants de clic et les paramètres de suivi de partage connus. Collez un lien ou une liste et copiez le résultat dans votre navigateur."
+}

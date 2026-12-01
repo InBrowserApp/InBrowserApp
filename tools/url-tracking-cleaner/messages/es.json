@@ -1,0 +1,15 @@
+{
+  "input": "Enlaces para limpiar",
+  "placeholder": "Pega un enlace HTTP o HTTPS por línea",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "output": "Enlaces limpios",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "copyFailed": "Error al copiar",
+  "removedCount": "Parámetros eliminados ({count})",
+  "removedNames": "Nombres de parámetros eliminados",
+  "noTracking": "No se encontraron parámetros de seguimiento conocidos.",
+  "signedCount": "Posibles enlaces firmados sin cambios ({count})",
+  "otherCount": "Otras líneas sin cambios ({count}). Pega enlaces que empiecen por http:// o https://."
+}

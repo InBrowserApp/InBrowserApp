@@ -1,0 +1,15 @@
+{
+  "input": "Pautan untuk dibersihkan",
+  "placeholder": "Tampal satu pautan HTTP atau HTTPS setiap baris",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "output": "Pautan yang dibersihkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "removedCount": "Parameter penjejakan dibuang ({count})",
+  "removedNames": "Nama parameter yang dibuang",
+  "noTracking": "Tiada parameter penjejakan yang diketahui ditemui.",
+  "signedCount": "Pautan yang mungkin ditandatangani dikekalkan ({count})",
+  "otherCount": "Baris lain dikekalkan ({count}). Tampal pautan yang bermula dengan http:// atau https://."
+}

@@ -1,0 +1,15 @@
+{
+  "input": "Link da pulire",
+  "placeholder": "Incolla un link HTTP o HTTPS per riga",
+  "example": "Prova esempio",
+  "clear": "Cancella",
+  "output": "Link puliti",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "copyFailed": "Copia non riuscita",
+  "removedCount": "Parametri rimossi ({count})",
+  "removedNames": "Nomi dei parametri rimossi",
+  "noTracking": "Nessun parametro di tracciamento noto trovato.",
+  "signedCount": "Possibili link firmati invariati ({count})",
+  "otherCount": "Altre righe invariate ({count}). Incolla link che iniziano con http:// o https://."
+}

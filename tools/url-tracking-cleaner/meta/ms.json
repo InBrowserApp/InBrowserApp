@@ -1,0 +1,4 @@
+{
+  "name": "Pembuang Parameter Penjejakan URL",
+  "description": "Bersihkan URL dengan membuang tag UTM, ID klik dan parameter penjejakan perkongsian yang diketahui. Tampal satu pautan atau senarai dan salin URL yang dibersihkan dalam pelayar."
+}

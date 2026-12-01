@@ -1,0 +1,15 @@
+{
+  "input": "Liens à nettoyer",
+  "placeholder": "Collez un lien HTTP ou HTTPS par ligne",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "output": "Liens nettoyés",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie",
+  "removedCount": "Paramètres supprimés ({count})",
+  "removedNames": "Noms des paramètres supprimés",
+  "noTracking": "Aucun paramètre de suivi connu trouvé.",
+  "signedCount": "Liens potentiellement signés inchangés ({count})",
+  "otherCount": "Autres lignes inchangées ({count}). Collez des liens commençant par http:// ou https://."
+}

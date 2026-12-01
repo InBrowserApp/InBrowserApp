@@ -1,0 +1,15 @@
+{
+  "input": "Links zum Bereinigen",
+  "placeholder": "Einen HTTP- oder HTTPS-Link pro Zeile einfügen",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "output": "Bereinigte Links",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "removedCount": "Entfernte Parameter ({count})",
+  "removedNames": "Namen entfernter Parameter",
+  "noTracking": "Keine bekannten Tracking-Parameter gefunden.",
+  "signedCount": "Möglicherweise signierte Links unverändert ({count})",
+  "otherCount": "Andere Zeilen unverändert ({count}). Füge Links mit http:// oder https:// am Anfang ein."
+}

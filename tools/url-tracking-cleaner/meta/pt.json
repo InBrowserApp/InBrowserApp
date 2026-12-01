@@ -1,0 +1,4 @@
+{
+  "name": "Remover parâmetros de rastreio de URL",
+  "description": "Limpe URL removendo etiquetas UTM, IDs de cliques e parâmetros de rastreio de partilha conhecidos. Cole uma ligação ou lista e copie o resultado no navegador."
+}

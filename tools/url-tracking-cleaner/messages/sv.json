@@ -1,0 +1,15 @@
+{
+  "input": "Länkar att rensa",
+  "placeholder": "Klistra in en HTTP- eller HTTPS-länk per rad",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "output": "Rensade länkar",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "copyFailed": "Kunde inte kopiera",
+  "removedCount": "Borttagna parametrar ({count})",
+  "removedNames": "Namn på borttagna parametrar",
+  "noTracking": "Inga kända spårningsparametrar hittades.",
+  "signedCount": "Möjligen signerade länkar oförändrade ({count})",
+  "otherCount": "Andra rader oförändrade ({count}). Klistra in länkar som börjar med http:// eller https://."
+}

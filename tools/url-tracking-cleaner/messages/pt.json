@@ -1,0 +1,15 @@
+{
+  "input": "Ligações a limpar",
+  "placeholder": "Cole uma ligação HTTP ou HTTPS por linha",
+  "example": "Experimentar exemplo",
+  "clear": "Limpar",
+  "output": "Ligações limpas",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "copyFailed": "Falha ao copiar",
+  "removedCount": "Parâmetros removidos ({count})",
+  "removedNames": "Nomes dos parâmetros removidos",
+  "noTracking": "Não foram encontrados parâmetros de rastreio conhecidos.",
+  "signedCount": "Possíveis ligações assinadas inalteradas ({count})",
+  "otherCount": "Outras linhas inalteradas ({count}). Cole ligações iniciadas por http:// ou https://."
+}

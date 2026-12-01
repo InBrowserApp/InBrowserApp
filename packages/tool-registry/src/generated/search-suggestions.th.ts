@@ -2533,6 +2533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "url-parser-builder",
   },
   {
+    category: "web",
+    name: "ลบพารามิเตอร์ติดตามจาก URL",
+    slug: "url-tracking-cleaner",
+  },
+  {
     category: "developer",
     name: "เครื่องมือตรวจสอบอุปกรณ์ USB",
     slug: "usb-device-inspector",

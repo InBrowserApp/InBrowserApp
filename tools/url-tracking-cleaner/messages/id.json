@@ -1,0 +1,15 @@
+{
+  "input": "Tautan untuk dibersihkan",
+  "placeholder": "Tempel satu tautan HTTP atau HTTPS per baris",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "output": "Tautan yang dibersihkan",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "copyFailed": "Gagal menyalin",
+  "removedCount": "Parameter pelacakan dihapus ({count})",
+  "removedNames": "Nama parameter yang dihapus",
+  "noTracking": "Tidak ditemukan parameter pelacakan yang dikenal.",
+  "signedCount": "Tautan yang mungkin bertanda tangan tidak diubah ({count})",
+  "otherCount": "Baris lain tidak diubah ({count}). Tempel tautan yang diawali http:// atau https://."
+}
