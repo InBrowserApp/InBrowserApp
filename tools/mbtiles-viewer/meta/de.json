@@ -1,0 +1,4 @@
+{
+  "name": "MBTiles-Betrachter",
+  "description": "Öffne MBTiles-Dateien im Browser. Zeige Rasterkarten und Vektorkacheln an, blende Layer ein oder aus und prüfe Kartenabdeckung, Zoomstufen und Objektattribute."
+}

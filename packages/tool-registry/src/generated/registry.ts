@@ -43567,6 +43567,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mbox-to-eml-converter", "pst-viewer"],
   },
   {
+    slug: "mbtiles-viewer",
+    category: "geo",
+    icon: "layers",
+    tags: [
+      "mbtiles",
+      "sqlite",
+      "raster",
+      "mvt",
+      "vector tiles",
+      "offline map",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض MBTiles",
+        description:
+          "افتح ملفات MBTiles في متصفحك. عاين الخرائط النقطية والبلاطات المتجهة، وأظهر الطبقات أو أخفها، وافحص نطاق التغطية ومستويات التكبير وسمات المعالم.",
+      },
+      de: {
+        name: "MBTiles-Betrachter",
+        description:
+          "Öffne MBTiles-Dateien im Browser. Zeige Rasterkarten und Vektorkacheln an, blende Layer ein oder aus und prüfe Kartenabdeckung, Zoomstufen und Objektattribute.",
+      },
+      en: {
+        name: "MBTiles Viewer",
+        description:
+          "Open MBTiles files in your browser. Preview raster maps and vector tiles, toggle layers, and inspect tile coverage, zoom levels, and feature attributes.",
+      },
+      es: {
+        name: "Visor de MBTiles",
+        description:
+          "Abre archivos MBTiles en el navegador. Explora mapas ráster y teselas vectoriales, activa y desactiva capas y consulta la cobertura, los niveles de zoom y los atributos de las entidades.",
+      },
+      fr: {
+        name: "Visionneuse MBTiles",
+        description:
+          "Ouvrez des fichiers MBTiles dans votre navigateur. Affichez les cartes raster et les tuiles vectorielles, masquez ou affichez les couches et inspectez la couverture, les niveaux de zoom et les attributs.",
+      },
+      he: {
+        name: "מציג MBTiles",
+        description:
+          "פתחו קובצי MBTiles בדפדפן. עיינו במפות רסטר ובאריחים וקטוריים, הציגו או הסתירו שכבות ובדקו את הכיסוי, רמות הזום ומאפייני הישויות.",
+      },
+      hi: {
+        name: "MBTiles व्यूअर",
+        description:
+          "ब्राउज़र में MBTiles फ़ाइलें खोलें। रास्टर मानचित्र और वेक्टर टाइलें देखें, परतें दिखाएँ या छिपाएँ और टाइलों का क्षेत्र, ज़ूम स्तर व फ़ीचर की विशेषताएँ जाँचें।",
+      },
+      id: {
+        name: "Penampil MBTiles",
+        description:
+          "Buka berkas MBTiles di browser. Lihat peta raster dan tile vektor, tampilkan atau sembunyikan lapisan, lalu periksa cakupan, tingkat zoom, dan atribut fitur.",
+      },
+      it: {
+        name: "Visualizzatore MBTiles",
+        description:
+          "Apri file MBTiles nel browser. Visualizza mappe raster e tile vettoriali, mostra o nascondi i layer ed esamina copertura, livelli di zoom e attributi degli elementi.",
+      },
+      ja: {
+        name: "MBTiles ビューアー",
+        description:
+          "MBTiles ファイルをブラウザーで開き、ラスター地図やベクタータイルを確認できます。レイヤーを切り替え、タイルの範囲やズームレベル、地物の属性を調べられます。",
+      },
+      ko: {
+        name: "MBTiles 뷰어",
+        description:
+          "브라우저에서 MBTiles 파일을 여세요. 래스터 지도와 벡터 타일을 미리 보고 레이어를 켜거나 끄면서 타일 범위, 확대/축소 수준, 피처 속성을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar MBTiles",
+        description:
+          "Buka fail MBTiles dalam pelayar. Pratonton peta raster dan jubin vektor, hidupkan atau matikan lapisan, serta periksa liputan, aras zum dan atribut ciri.",
+      },
+      nl: {
+        name: "MBTiles-viewer",
+        description:
+          "Open MBTiles-bestanden in je browser. Bekijk rasterkaarten en vectortegels, schakel lagen in of uit en controleer de dekking, zoomniveaus en objectattributen.",
+      },
+      no: {
+        name: "MBTiles-viser",
+        description:
+          "Åpne MBTiles-filer i nettleseren. Se rasterkart og vektorfliser, slå lag av og på, og sjekk flisdekning, zoomnivåer og objektegenskaper.",
+      },
+      pl: {
+        name: "Przeglądarka MBTiles",
+        description:
+          "Otwieraj pliki MBTiles w przeglądarce. Wyświetlaj mapy rastrowe i kafelki wektorowe, przełączaj warstwy i sprawdzaj zasięg, poziomy powiększenia oraz atrybuty obiektów.",
+      },
+      pt: {
+        name: "Visualizador de MBTiles",
+        description:
+          "Abra arquivos MBTiles no navegador. Veja mapas raster e blocos vetoriais, alterne camadas e confira a cobertura, os níveis de zoom e os atributos das feições.",
+      },
+      ru: {
+        name: "Просмотр MBTiles",
+        description:
+          "Открывайте файлы MBTiles в браузере. Просматривайте растровые карты и векторные тайлы, переключайте слои и проверяйте покрытие, уровни масштаба и атрибуты объектов.",
+      },
+      sv: {
+        name: "MBTiles-visare",
+        description:
+          "Öppna MBTiles-filer i webbläsaren. Förhandsvisa rasterkartor och vektorplattor, växla lager och granska täckning, zoomnivåer och objektattribut.",
+      },
+      th: {
+        name: "โปรแกรมดู MBTiles",
+        description:
+          "เปิดไฟล์ MBTiles ในเบราว์เซอร์ ดูตัวอย่างแผนที่แรสเตอร์และไทล์เวกเตอร์ เปิดปิดเลเยอร์ และตรวจสอบพื้นที่ครอบคลุม ระดับการซูม และแอตทริบิวต์",
+      },
+      tr: {
+        name: "MBTiles Görüntüleyici",
+        description:
+          "MBTiles dosyalarını tarayıcınızda açın. Raster haritaları ve vektör döşemelerini görüntüleyin, katmanları açıp kapatın, döşeme kapsamını, yakınlaştırma düzeylerini ve detay özniteliklerini inceleyin.",
+      },
+      vi: {
+        name: "Trình xem MBTiles",
+        description:
+          "Mở tệp MBTiles trong trình duyệt. Xem trước bản đồ raster và ô bản đồ vector, bật tắt lớp và kiểm tra vùng phủ, mức thu phóng cùng thuộc tính đối tượng.",
+      },
+      "zh-CN": {
+        name: "MBTiles 查看器",
+        description:
+          "在浏览器中打开 MBTiles 文件。预览栅格地图和矢量瓦片，切换图层，查看瓦片覆盖范围、缩放级别和要素属性。",
+      },
+      "zh-TW": {
+        name: "MBTiles 檢視器",
+        description:
+          "在瀏覽器中開啟 MBTiles 檔案。預覽點陣地圖和向量圖磚、切換圖層，並查看圖磚涵蓋範圍、縮放層級和圖徵屬性。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing", "map-tile-archives"],
+    relatedTools: ["geopackage-viewer", "geojson-viewer"],
+  },
+  {
     slug: "md4-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -121960,6 +122093,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["mailbox-files"],
     relatedTools: ["mbox-to-eml-converter", "pst-viewer"],
+  },
+  "mbtiles-viewer": {
+    slug: "mbtiles-viewer",
+    category: "geo",
+    icon: "layers",
+    tags: [
+      "mbtiles",
+      "sqlite",
+      "raster",
+      "mvt",
+      "vector tiles",
+      "offline map",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض MBTiles",
+        description:
+          "افتح ملفات MBTiles في متصفحك. عاين الخرائط النقطية والبلاطات المتجهة، وأظهر الطبقات أو أخفها، وافحص نطاق التغطية ومستويات التكبير وسمات المعالم.",
+      },
+      de: {
+        name: "MBTiles-Betrachter",
+        description:
+          "Öffne MBTiles-Dateien im Browser. Zeige Rasterkarten und Vektorkacheln an, blende Layer ein oder aus und prüfe Kartenabdeckung, Zoomstufen und Objektattribute.",
+      },
+      en: {
+        name: "MBTiles Viewer",
+        description:
+          "Open MBTiles files in your browser. Preview raster maps and vector tiles, toggle layers, and inspect tile coverage, zoom levels, and feature attributes.",
+      },
+      es: {
+        name: "Visor de MBTiles",
+        description:
+          "Abre archivos MBTiles en el navegador. Explora mapas ráster y teselas vectoriales, activa y desactiva capas y consulta la cobertura, los niveles de zoom y los atributos de las entidades.",
+      },
+      fr: {
+        name: "Visionneuse MBTiles",
+        description:
+          "Ouvrez des fichiers MBTiles dans votre navigateur. Affichez les cartes raster et les tuiles vectorielles, masquez ou affichez les couches et inspectez la couverture, les niveaux de zoom et les attributs.",
+      },
+      he: {
+        name: "מציג MBTiles",
+        description:
+          "פתחו קובצי MBTiles בדפדפן. עיינו במפות רסטר ובאריחים וקטוריים, הציגו או הסתירו שכבות ובדקו את הכיסוי, רמות הזום ומאפייני הישויות.",
+      },
+      hi: {
+        name: "MBTiles व्यूअर",
+        description:
+          "ब्राउज़र में MBTiles फ़ाइलें खोलें। रास्टर मानचित्र और वेक्टर टाइलें देखें, परतें दिखाएँ या छिपाएँ और टाइलों का क्षेत्र, ज़ूम स्तर व फ़ीचर की विशेषताएँ जाँचें।",
+      },
+      id: {
+        name: "Penampil MBTiles",
+        description:
+          "Buka berkas MBTiles di browser. Lihat peta raster dan tile vektor, tampilkan atau sembunyikan lapisan, lalu periksa cakupan, tingkat zoom, dan atribut fitur.",
+      },
+      it: {
+        name: "Visualizzatore MBTiles",
+        description:
+          "Apri file MBTiles nel browser. Visualizza mappe raster e tile vettoriali, mostra o nascondi i layer ed esamina copertura, livelli di zoom e attributi degli elementi.",
+      },
+      ja: {
+        name: "MBTiles ビューアー",
+        description:
+          "MBTiles ファイルをブラウザーで開き、ラスター地図やベクタータイルを確認できます。レイヤーを切り替え、タイルの範囲やズームレベル、地物の属性を調べられます。",
+      },
+      ko: {
+        name: "MBTiles 뷰어",
+        description:
+          "브라우저에서 MBTiles 파일을 여세요. 래스터 지도와 벡터 타일을 미리 보고 레이어를 켜거나 끄면서 타일 범위, 확대/축소 수준, 피처 속성을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar MBTiles",
+        description:
+          "Buka fail MBTiles dalam pelayar. Pratonton peta raster dan jubin vektor, hidupkan atau matikan lapisan, serta periksa liputan, aras zum dan atribut ciri.",
+      },
+      nl: {
+        name: "MBTiles-viewer",
+        description:
+          "Open MBTiles-bestanden in je browser. Bekijk rasterkaarten en vectortegels, schakel lagen in of uit en controleer de dekking, zoomniveaus en objectattributen.",
+      },
+      no: {
+        name: "MBTiles-viser",
+        description:
+          "Åpne MBTiles-filer i nettleseren. Se rasterkart og vektorfliser, slå lag av og på, og sjekk flisdekning, zoomnivåer og objektegenskaper.",
+      },
+      pl: {
+        name: "Przeglądarka MBTiles",
+        description:
+          "Otwieraj pliki MBTiles w przeglądarce. Wyświetlaj mapy rastrowe i kafelki wektorowe, przełączaj warstwy i sprawdzaj zasięg, poziomy powiększenia oraz atrybuty obiektów.",
+      },
+      pt: {
+        name: "Visualizador de MBTiles",
+        description:
+          "Abra arquivos MBTiles no navegador. Veja mapas raster e blocos vetoriais, alterne camadas e confira a cobertura, os níveis de zoom e os atributos das feições.",
+      },
+      ru: {
+        name: "Просмотр MBTiles",
+        description:
+          "Открывайте файлы MBTiles в браузере. Просматривайте растровые карты и векторные тайлы, переключайте слои и проверяйте покрытие, уровни масштаба и атрибуты объектов.",
+      },
+      sv: {
+        name: "MBTiles-visare",
+        description:
+          "Öppna MBTiles-filer i webbläsaren. Förhandsvisa rasterkartor och vektorplattor, växla lager och granska täckning, zoomnivåer och objektattribut.",
+      },
+      th: {
+        name: "โปรแกรมดู MBTiles",
+        description:
+          "เปิดไฟล์ MBTiles ในเบราว์เซอร์ ดูตัวอย่างแผนที่แรสเตอร์และไทล์เวกเตอร์ เปิดปิดเลเยอร์ และตรวจสอบพื้นที่ครอบคลุม ระดับการซูม และแอตทริบิวต์",
+      },
+      tr: {
+        name: "MBTiles Görüntüleyici",
+        description:
+          "MBTiles dosyalarını tarayıcınızda açın. Raster haritaları ve vektör döşemelerini görüntüleyin, katmanları açıp kapatın, döşeme kapsamını, yakınlaştırma düzeylerini ve detay özniteliklerini inceleyin.",
+      },
+      vi: {
+        name: "Trình xem MBTiles",
+        description:
+          "Mở tệp MBTiles trong trình duyệt. Xem trước bản đồ raster và ô bản đồ vector, bật tắt lớp và kiểm tra vùng phủ, mức thu phóng cùng thuộc tính đối tượng.",
+      },
+      "zh-CN": {
+        name: "MBTiles 查看器",
+        description:
+          "在浏览器中打开 MBTiles 文件。预览栅格地图和矢量瓦片，切换图层，查看瓦片覆盖范围、缩放级别和要素属性。",
+      },
+      "zh-TW": {
+        name: "MBTiles 檢視器",
+        description:
+          "在瀏覽器中開啟 MBTiles 檔案。預覽點陣地圖和向量圖磚、切換圖層，並查看圖磚涵蓋範圍、縮放層級和圖徵屬性。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing", "map-tile-archives"],
+    relatedTools: ["geopackage-viewer", "geojson-viewer"],
   },
   "md4-hash-text-or-file": {
     slug: "md4-hash-text-or-file",

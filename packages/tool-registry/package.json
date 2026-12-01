@@ -341,6 +341,7 @@
     "@tool/markdown-toc-generator": "workspace:*",
     "@tool/mbox-to-eml-converter": "workspace:*",
     "@tool/mbox-viewer": "workspace:*",
+    "@tool/mbtiles-viewer": "workspace:*",
     "@tool/md4-hash-text-or-file": "workspace:*",
     "@tool/md5-hash-text-or-file": "workspace:*",
     "@tool/media-info-viewer": "workspace:*",

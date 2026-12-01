@@ -10,7 +10,8 @@
     "./shapefile": "./src/shapefile.ts",
     "./mapshaper": "./src/mapshaper.ts",
     "./coordinate-systems": "./src/coordinate-systems.ts",
-    "./crs": "./src/crs.ts"
+    "./crs": "./src/crs.ts",
+    "./tile-archive": "./src/tile-archive.ts"
   },
   "dependencies": {
     "@types/geojson": "catalog:",
