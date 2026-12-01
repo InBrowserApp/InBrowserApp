@@ -181,7 +181,7 @@ export default function SignificantFiguresCalculator({
               copiedLabel={messages.copied}
               failedLabel={messages.copyFailed}
               size="icon-sm"
-              className="size-11 sm:w-auto sm:px-3 sm:[&_span]:not-sr-only"
+              className="size-11 sm:w-auto sm:gap-1.5 sm:px-3 sm:[&_span]:not-sr-only"
             />
             {rounded.scientific && (
               <dl className="col-span-2 mt-1 flex flex-wrap items-baseline justify-between gap-2 text-sm">
