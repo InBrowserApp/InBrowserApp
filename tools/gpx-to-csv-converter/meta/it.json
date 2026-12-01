@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da GPX a CSV",
+  "description": "Converti tracce, percorsi e waypoint GPX in CSV. Conserva coordinate, quota, data e ora e numeri di segmento. Controlla l’anteprima delle righe e scarica il risultato nel browser."
+}

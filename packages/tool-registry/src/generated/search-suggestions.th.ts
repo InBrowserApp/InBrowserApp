@@ -1089,6 +1089,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "ตัวแปลง GPX เป็น CSV",
+    slug: "gpx-to-csv-converter",
+  },
+  {
+    category: "geo",
     name: "เครื่องมือแปลง GPX เป็น GeoJSON",
     slug: "gpx-to-geojson-converter",
   },

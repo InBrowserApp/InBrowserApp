@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
 
 import { expect, test } from "vitest"
-import { convertGpx, readGpxFile } from "./convert"
+import { readGpxFile } from "@workspace/geospatial/gpx"
+import { convertGpx } from "./convert"
 
 test("converts prefixed waypoints and single-point routes without losing GPS values", () => {
   const result = JSON.parse(

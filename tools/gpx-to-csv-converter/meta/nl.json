@@ -1,0 +1,4 @@
+{
+  "name": "Converter van GPX naar CSV",
+  "description": "Zet GPX-tracks, routes en waypoints om naar CSV. Behoud coördinaten, hoogte, tijdstempels en segmentnummers. Bekijk de rijen en download de CSV in je browser."
+}

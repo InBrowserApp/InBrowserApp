@@ -1,0 +1,4 @@
+{
+  "name": "Konverterare från GPX till CSV",
+  "description": "Konvertera GPX-spår, rutter och waypoints till CSV. Behåll koordinater, höjd, tidsstämplar och segmentnummer. Förhandsvisa raderna och ladda ned CSV-filen i webbläsaren."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "GPX to CSV Converter",
+  "description": "Convert GPX tracks, routes, and waypoints to CSV. Keep coordinates, elevation, timestamps, and segment numbers. Preview rows and download in your browser."
+}

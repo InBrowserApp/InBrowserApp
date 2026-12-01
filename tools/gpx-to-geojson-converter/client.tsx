@@ -1,5 +1,6 @@
 import { TextFormatConverter } from "@workspace/ui/components/tool/text-format-converter"
-import { convertGpx, readGpxFile } from "./convert"
+import { readGpxFile } from "@workspace/geospatial/gpx"
+import { convertGpx } from "./convert"
 import type english from "./messages/en.json"
 
 export type Messages = { readonly [Key in keyof typeof english]: string }

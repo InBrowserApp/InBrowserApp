@@ -19966,6 +19966,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gpx-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "gpx-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "gpx-to-geojson-converter",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi GPX sang CSV",
+  "description": "Chuyển vệt đường, tuyến đường và điểm đánh dấu GPX sang CSV. Giữ tọa độ, độ cao, dấu thời gian và số đoạn; xem trước các hàng và tải về trong trình duyệt."
+}
