@@ -110,7 +110,7 @@ export default function CsvRandomSampler({
     <div className="grid items-start gap-4 lg:grid-cols-2 lg:gap-5">
       <form
         onSubmit={generate}
-        className="grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-6"
+        className="grid min-w-0 gap-3 rounded-xl border bg-card p-4 max-[360px]:gap-2 sm:p-6"
       >
         <fieldset
           disabled={busy}
@@ -197,16 +197,16 @@ export default function CsvRandomSampler({
                 }
               }}
             />
-            <label className="flex min-h-10 items-center gap-2 text-sm">
+            <label className="flex min-h-10 min-w-0 items-center gap-2 text-sm max-[360px]:flex-1">
               <input
                 type="checkbox"
                 checked={settings.header}
-                className="size-4 accent-primary"
+                className="size-4 shrink-0 accent-primary"
                 onChange={(event) =>
                   updateSettings({ header: event.currentTarget.checked })
                 }
               />
-              {messages.header}
+              <span>{messages.header}</span>
             </label>
           </div>
           <details className="min-w-0">
