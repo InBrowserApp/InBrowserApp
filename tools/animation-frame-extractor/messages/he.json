@@ -1,0 +1,20 @@
+{
+  "chooseFile": "בחירת אנימציה",
+  "changeFile": "החלפת אנימציה",
+  "dropHint": "או גררו אנימציה לכאן",
+  "opening": "האנימציה נפתחת…",
+  "invalid": "בחרו קובץ אנימציה תקין בפורמט GIF,‏ APNG או WebP.",
+  "preview": "תצוגה מקדימה של הפריים",
+  "frame": "מספר הפריים",
+  "frameCount": "פריים {current} מתוך {total}",
+  "duration": "משך הצגה של {duration} מילישניות",
+  "previous": "הפריים הקודם",
+  "next": "הפריים הבא",
+  "loadingFrame": "הפריים נטען…",
+  "downloadFrame": "הורדת הפריים כ-PNG",
+  "downloadZip": "הורדת כל הפריימים ב-ZIP",
+  "zipProgress": "קובץ ה-ZIP בהכנה ({done} מתוך {total})",
+  "cancel": "ביטול",
+  "frameError": "לא ניתן לקרוא את הפריים הזה. נסו פריים אחר או פתחו שוב את האנימציה.",
+  "zipError": "לא ניתן להכין את קובץ ה-ZIP. נסו שוב או הורידו את הפריימים בנפרד."
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Buka fail GeoJSON",
+  "changeFile": "Tukar fail",
+  "dropHint": "atau lepaskan fail di sini",
+  "privacy": "Fail anda kekal dalam pelayar.",
+  "example": "Cuba kelompok contoh",
+  "batch": "Kelompok GeoJSON",
+  "source": "CRS sumber",
+  "sourcePlaceholder": "Gunakan CRS fail atau WGS 84",
+  "sourceHint": "Biarkan kosong untuk membaca CRS setiap fail. Fail tanpa CRS menggunakan WGS 84.",
+  "target": "CRS sasaran",
+  "targetHint": "Masukkan kod EPSG, rentetan PROJ atau takrif WKT yang disokong.",
+  "reproject": "Unjur semula fail",
+  "working": "Mengunjur semula fail…",
+  "results": "Hasil",
+  "download": "Muat turun GeoJSON",
+  "zip": "Muat turun ZIP",
+  "invalidFile": "Pilih fail GeoJSON yang sah.",
+  "sourceError": "CRS sumber tidak dapat dibaca. Masukkan CRS yang disokong dalam CRS sumber.",
+  "targetError": "Masukkan CRS sasaran yang disokong.",
+  "conversionError": "Sesetengah koordinat tidak dapat ditukar. Semak CRS sumber dan sasaran.",
+  "batchError": "Kelompok tidak dapat diproses. Cuba lagi."
+}

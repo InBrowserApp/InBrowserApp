@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Velg en animasjon",
+  "changeFile": "Bytt animasjon",
+  "dropHint": "eller slipp en animasjon her",
+  "opening": "Åpner animasjonen…",
+  "invalid": "Velg en gyldig animert GIF-, APNG- eller WebP-fil.",
+  "preview": "Forhåndsvisning av bilderute",
+  "frame": "Bilderutenummer",
+  "frameCount": "Bilderute {current} av {total}",
+  "duration": "Visningstid: {duration} ms",
+  "previous": "Forrige bilderute",
+  "next": "Neste bilderute",
+  "loadingFrame": "Laster inn bilderuten…",
+  "downloadFrame": "Last ned bilderuten som PNG",
+  "downloadZip": "Last ned alle bilderutene som ZIP",
+  "zipProgress": "Klargjør ZIP: {done} av {total} bilderuter",
+  "cancel": "Avbryt",
+  "frameError": "Kunne ikke lese bilderuten. Velg en annen bilderute eller åpne animasjonen på nytt.",
+  "zipError": "Kunne ikke klargjøre ZIP-filen. Prøv igjen eller last ned én rute om gangen."
+}

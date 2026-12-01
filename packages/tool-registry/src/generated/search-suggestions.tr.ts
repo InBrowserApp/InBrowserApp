@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "Animasyondan Kare Çıkarma",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "APK Manifest Görüntüleyici",
     slug: "apk-manifest-viewer",
@@ -436,6 +441,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 Sertifika ve Genel Anahtar Ayrıştırıcı",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "misc",
+    name: "Kimyasal denklemleri denkleştirme",
+    slug: "chemical-equation-balancer",
   },
   {
     category: "text",
@@ -956,6 +966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoJSON Geometri Düzenleyici",
     slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
+    name: "Toplu GeoJSON Projeksiyon Dönüştürücü",
+    slug: "geojson-reprojector",
   },
   {
     category: "geo",
@@ -2561,6 +2576,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "SVG Optimize Edici",
     slug: "svg-optimizer",
+  },
+  {
+    category: "3d-cad",
+    name: "SVG’den DXF’e Dönüştürücü",
+    slug: "svg-to-dxf-converter",
   },
   {
     category: "image",

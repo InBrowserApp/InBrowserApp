@@ -1,0 +1,18 @@
+{
+  "input": "Chemical equation",
+  "example": "Load example",
+  "result": "Balanced equation",
+  "atoms": "Atom counts",
+  "element": "Element",
+  "before": "Before",
+  "after": "After",
+  "sides": "Reactants / products",
+  "empty": "Enter an equation to balance it.",
+  "invalid": "Check the formulas and separate the two sides with an arrow.",
+  "impossible": "This equation cannot be balanced with all compounds as written.",
+  "ambiguous": "The equation does not determine a unique balance. Check which compounds belong in the reaction.",
+  "copy": "Copy equation",
+  "copied": "Copied",
+  "copyFailed": "Could not copy",
+  "openEditor": "Open in editor"
+}

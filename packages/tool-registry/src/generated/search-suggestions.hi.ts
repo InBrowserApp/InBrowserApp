@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "ऐनिमेशन फ़्रेम एक्सट्रैक्टर",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "APK मेनिफ़ेस्ट व्यूअर",
     slug: "apk-manifest-viewer",
@@ -436,6 +441,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 Certificate और Public Key Parser",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "misc",
+    name: "रासायनिक समीकरण संतुलन कैलकुलेटर",
+    slug: "chemical-equation-balancer",
   },
   {
     category: "text",
@@ -956,6 +966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoJSON ज्यामिति संपादक",
     slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
+    name: "GeoJSON फ़ाइलों का प्रक्षेपण एक साथ बदलें",
+    slug: "geojson-reprojector",
   },
   {
     category: "geo",
@@ -2561,6 +2576,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "SVG ऑप्टिमाइज़र",
     slug: "svg-optimizer",
+  },
+  {
+    category: "3d-cad",
+    name: "SVG से DXF कन्वर्टर",
+    slug: "svg-to-dxf-converter",
   },
   {
     category: "image",

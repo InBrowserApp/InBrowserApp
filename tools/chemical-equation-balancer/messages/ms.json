@@ -1,0 +1,18 @@
+{
+  "input": "Persamaan kimia",
+  "example": "Muatkan contoh",
+  "result": "Persamaan seimbang",
+  "atoms": "Bilangan atom",
+  "element": "Unsur",
+  "before": "Sebelum",
+  "after": "Selepas",
+  "sides": "Bahan tindak balas / produk",
+  "empty": "Masukkan persamaan untuk mengimbanginya.",
+  "invalid": "Semak formula dan pisahkan kedua-dua belah dengan anak panah.",
+  "impossible": "Persamaan ini tidak boleh diseimbangkan dengan semua sebatian seperti yang ditulis.",
+  "ambiguous": "Persamaan ini tidak menentukan satu set pekali yang unik. Semak bahan yang terlibat dalam tindak balas.",
+  "copy": "Salin persamaan",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "openEditor": "Buka dalam editor"
+}

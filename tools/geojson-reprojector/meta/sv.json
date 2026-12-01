@@ -1,0 +1,4 @@
+{
+  "name": "Projicera om flera GeoJSON-filer",
+  "description": "Projicera om flera GeoJSON-filer i webbläsaren. Välj käll- och målkoordinatsystem och ladda ned resultaten var för sig eller som en ZIP-fil."
+}

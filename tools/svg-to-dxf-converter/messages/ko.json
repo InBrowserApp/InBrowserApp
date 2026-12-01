@@ -1,0 +1,17 @@
+{
+  "chooseFile": "SVG 파일 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 SVG 도면을 놓으세요",
+  "privacy": "파일은 이 기기에 보관됩니다.",
+  "example": "예제 사용하기",
+  "reading": "벡터 윤곽선을 읽는 중…",
+  "failed": "이 SVG를 열 수 없습니다. 파일을 확인하거나 편집기에서 새 SVG로 내보내세요.",
+  "empty": "지원되는 벡터 윤곽선을 찾지 못했습니다. 문자나 기호를 경로로 변환한 뒤 다시 시도하세요.",
+  "preview": "DXF 윤곽선 미리보기",
+  "units": "DXF 단위",
+  "millimeters": "밀리미터 (mm)",
+  "inches": "인치 (in)",
+  "size": "윤곽선 크기",
+  "omitted": "일부 SVG 콘텐츠를 건너뛰었습니다. DXF를 사용하기 전에 윤곽선을 확인하세요.",
+  "download": "DXF 다운로드"
+}

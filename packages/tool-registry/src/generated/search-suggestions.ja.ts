@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "アニメーションのフレーム抽出",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "APK マニフェストビューアー",
     slug: "apk-manifest-viewer",
@@ -436,6 +441,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509証明書・公開鍵パーサー",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "misc",
+    name: "化学反応式の係数合わせ",
+    slug: "chemical-equation-balancer",
   },
   {
     category: "text",
@@ -956,6 +966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoJSON ジオメトリエディター",
     slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
+    name: "GeoJSON の一括再投影",
+    slug: "geojson-reprojector",
   },
   {
     category: "geo",
@@ -2561,6 +2576,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "SVG最適化ツール",
     slug: "svg-optimizer",
+  },
+  {
+    category: "3d-cad",
+    name: "SVG DXF 変換",
+    slug: "svg-to-dxf-converter",
   },
   {
     category: "image",

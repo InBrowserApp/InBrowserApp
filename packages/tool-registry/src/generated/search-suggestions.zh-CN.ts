@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "动图帧提取",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "APK 清单查看器",
     slug: "apk-manifest-viewer",
@@ -436,6 +441,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 证书和公钥解析器",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "misc",
+    name: "化学方程式配平器",
+    slug: "chemical-equation-balancer",
   },
   {
     category: "text",
@@ -956,6 +966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoJSON 几何编辑器",
     slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
+    name: "GeoJSON 批量重投影",
+    slug: "geojson-reprojector",
   },
   {
     category: "geo",
@@ -2561,6 +2576,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "SVG 优化器",
     slug: "svg-optimizer",
+  },
+  {
+    category: "3d-cad",
+    name: "SVG 转 DXF 转换器",
+    slug: "svg-to-dxf-converter",
   },
   {
     category: "image",

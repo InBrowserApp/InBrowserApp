@@ -1,0 +1,18 @@
+{
+  "input": "Chemische vergelijking",
+  "example": "Voorbeeld laden",
+  "result": "Kloppende reactievergelijking",
+  "atoms": "Aantal atomen",
+  "element": "Element",
+  "before": "Voor",
+  "after": "Na",
+  "sides": "Beginstoffen / reactieproducten",
+  "empty": "Voer een vergelijking in om deze kloppend te maken.",
+  "invalid": "Controleer de formules en scheid de twee zijden met een pijl.",
+  "impossible": "Deze vergelijking kan met alle opgegeven stoffen niet kloppend worden gemaakt.",
+  "ambiguous": "De vergelijking levert geen unieke reeks coëfficiënten op. Controleer welke stoffen aan de reactie deelnemen.",
+  "copy": "Vergelijking kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kan niet kopiëren",
+  "openEditor": "Openen in editor"
+}

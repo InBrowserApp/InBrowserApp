@@ -12,6 +12,6 @@ export const tool = defineTool({
     "latex",
     "svg",
   ],
-  relatedGroups: ["math-notation"],
+  relatedGroups: ["math-notation", "chemistry"],
   relatedTools: ["latex-previewer", "svg-to-image-converter"],
 })

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choisir une animation",
+  "changeFile": "Changer d’animation",
+  "dropHint": "ou déposez une animation ici",
+  "opening": "Ouverture de l’animation…",
+  "invalid": "Choisissez un fichier GIF, APNG ou WebP animé valide.",
+  "preview": "Aperçu de l’image",
+  "frame": "Numéro d’image",
+  "frameCount": "Image {current} sur {total}",
+  "duration": "Durée de l’image : {duration} ms",
+  "previous": "Image précédente",
+  "next": "Image suivante",
+  "loadingFrame": "Chargement de l’image…",
+  "downloadFrame": "Télécharger l’image en PNG",
+  "downloadZip": "Télécharger toutes les images en ZIP",
+  "zipProgress": "Préparation du ZIP : {done} images sur {total}",
+  "cancel": "Annuler",
+  "frameError": "Impossible de lire cette image. Essayez-en une autre ou rouvrez l’animation.",
+  "zipError": "Impossible de préparer le ZIP. Réessayez ou téléchargez les images une par une."
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Abrir archivos GeoJSON",
+  "changeFile": "Cambiar archivos",
+  "dropHint": "o arrástralos aquí",
+  "privacy": "Tus archivos se quedan en el navegador.",
+  "example": "Probar un lote de ejemplo",
+  "batch": "Lote de archivos GeoJSON",
+  "source": "SRC de origen",
+  "sourcePlaceholder": "Usar el SRC del archivo o WGS 84",
+  "sourceHint": "Deja el campo en blanco para usar el SRC de cada archivo. Si el archivo no indica ninguno, se usa WGS 84.",
+  "target": "SRC de destino",
+  "targetHint": "Introduce un código EPSG, una cadena PROJ o una definición WKT compatible.",
+  "reproject": "Reproyectar archivos",
+  "working": "Reproyectando archivos…",
+  "results": "Resultados",
+  "download": "Descargar GeoJSON",
+  "zip": "Descargar ZIP",
+  "invalidFile": "Elige un archivo GeoJSON válido.",
+  "sourceError": "No se pudo leer el SRC de origen. Introduce uno compatible en el campo «SRC de origen».",
+  "targetError": "Introduce un SRC de destino compatible.",
+  "conversionError": "No se pudieron transformar algunas coordenadas. Comprueba el SRC de origen y el de destino.",
+  "batchError": "No se pudo procesar el lote. Vuelve a intentarlo."
+}

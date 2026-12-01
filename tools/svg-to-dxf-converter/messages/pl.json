@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Wybierz plik SVG",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj rysunek SVG",
+  "privacy": "Plik pozostaje na Twoim urządzeniu.",
+  "example": "Wypróbuj przykład",
+  "reading": "Odczytywanie konturów wektorowych…",
+  "failed": "Nie udało się otworzyć pliku SVG. Sprawdź plik lub wyeksportuj nowy SVG z edytora.",
+  "empty": "Nie znaleziono obsługiwanych konturów wektorowych. Zamień tekst lub symbole na ścieżki i spróbuj ponownie.",
+  "preview": "Podgląd konturów DXF",
+  "units": "Jednostki DXF",
+  "millimeters": "Milimetry (mm)",
+  "inches": "Cale (in)",
+  "size": "Wymiary obrysu",
+  "omitted": "Część zawartości SVG została pominięta. Sprawdź kontury przed użyciem pliku DXF.",
+  "download": "Pobierz DXF"
+}

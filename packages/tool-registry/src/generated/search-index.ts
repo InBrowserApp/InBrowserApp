@@ -2473,6 +2473,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "animation-frame-extractor",
+    category: "image",
+    icon: "layers",
+    tags: ["gif", "apng", "webp", "animation", "frames", "png", "zip"],
+    locales: {
+      ar: {
+        name: "أداة استخراج إطارات الصور المتحركة",
+        description:
+          "استخرج الإطارات من GIF وAPNG وWebP المتحركة. عاين كل إطار، ونزّله بصيغة PNG، أو احفظ كل الإطارات ومدد عرضها في ملف ZIP.",
+      },
+      de: {
+        name: "Einzelbilder aus Animationen extrahieren",
+        description:
+          "Extrahiere Einzelbilder aus GIF, APNG und animiertem WebP. Prüfe jedes Bild, lade ein PNG herunter oder speichere alle Bilder und ihre Anzeigedauer in einer ZIP-Datei.",
+      },
+      en: {
+        name: "Animation Frame Extractor",
+        description:
+          "Extract frames from GIF, APNG, and animated WebP. Preview each frame, download a PNG, or save every frame and its timing in a ZIP file.",
+      },
+      es: {
+        name: "Extraer fotogramas de una animación",
+        description:
+          "Extrae fotogramas de GIF, APNG y WebP animados. Revisa cada fotograma, descarga un PNG o guarda todos los fotogramas y su duración en un ZIP.",
+      },
+      fr: {
+        name: "Extraire les images d’une animation",
+        description:
+          "Extrayez les images des GIF, APNG et WebP animés. Prévisualisez chaque image, téléchargez un PNG ou enregistrez toutes les images et leurs durées dans un ZIP.",
+      },
+      he: {
+        name: "חילוץ פריימים מאנימציה",
+        description:
+          "חלצו פריימים מקובצי GIF,‏ APNG ו-WebP מונפש. צפו בכל פריים והורידו אותו כ-PNG, או שמרו את כל הפריימים עם זמני התצוגה שלהם בקובץ ZIP.",
+      },
+      hi: {
+        name: "ऐनिमेशन फ़्रेम एक्सट्रैक्टर",
+        description:
+          "GIF, APNG और ऐनिमेटेड WebP से फ़्रेम निकालें। हर फ़्रेम का प्रीव्यू देखें, अलग PNG डाउनलोड करें या सभी फ़्रेम और उनके दिखने की अवधि एक ZIP में सेव करें।",
+      },
+      id: {
+        name: "Ekstrak Frame Animasi",
+        description:
+          "Ekstrak frame dari GIF, APNG, dan WebP animasi. Lihat pratinjau tiap frame, unduh PNG, atau simpan semua frame beserta durasinya dalam berkas ZIP.",
+      },
+      it: {
+        name: "Estrai fotogrammi da animazioni",
+        description:
+          "Estrai fotogrammi da GIF, APNG e WebP animati. Visualizza ogni fotogramma, scarica un PNG o salva tutti i fotogrammi con la relativa durata in un file ZIP.",
+      },
+      ja: {
+        name: "アニメーションのフレーム抽出",
+        description:
+          "GIF、APNG、アニメーション WebP からフレームを抽出します。1 フレームずつプレビューし、PNG で保存したり、全フレームと表示時間をまとめて ZIP で保存したりできます。",
+      },
+      ko: {
+        name: "애니메이션 프레임 추출",
+        description:
+          "GIF, APNG, 움직이는 WebP에서 프레임을 추출하세요. 각 프레임을 미리 보고 PNG로 다운로드하거나, 모든 프레임과 표시 시간을 ZIP 파일로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Bingkai Animasi",
+        description:
+          "Ekstrak bingkai daripada GIF, APNG dan WebP beranimasi. Pratonton setiap bingkai, muat turun PNG atau simpan semua bingkai dan tempohnya dalam fail ZIP.",
+      },
+      nl: {
+        name: "Frames uit animaties halen",
+        description:
+          "Haal frames uit GIF, APNG en geanimeerde WebP. Bekijk elk frame, download een PNG of sla alle frames met hun weergaveduur op in één ZIP-bestand.",
+      },
+      no: {
+        name: "Hent ut bilderuter fra animasjoner",
+        description:
+          "Hent ut bilderuter fra GIF, APNG og animert WebP. Forhåndsvis enkeltbilder, last ned som PNG eller lagre alle rutene med visningstider i en ZIP-fil.",
+      },
+      pl: {
+        name: "Wyodrębnianie klatek animacji",
+        description:
+          "Wyodrębnij klatki z GIF, APNG lub animowanego WebP. Sprawdź podgląd, pobierz wybraną klatkę jako PNG lub zapisz wszystkie klatki i czasy ich wyświetlania w ZIP.",
+      },
+      pt: {
+        name: "Extrair quadros de animações",
+        description:
+          "Extraia quadros de GIF, APNG e WebP animados. Confira cada quadro, baixe um PNG ou salve todos os quadros com suas durações em um arquivo ZIP.",
+      },
+      ru: {
+        name: "Извлечение кадров анимации",
+        description:
+          "Извлеките кадры из GIF, APNG и анимированных WebP. Просматривайте отдельные кадры, скачивайте их в PNG или сохраняйте все кадры с их длительностью в ZIP.",
+      },
+      sv: {
+        name: "Extrahera bildrutor från animationer",
+        description:
+          "Extrahera bildrutor från GIF, APNG och animerad WebP. Förhandsgranska varje ruta, ladda ned en PNG-fil eller spara alla rutor med visningstider i en ZIP-fil.",
+      },
+      th: {
+        name: "แยกเฟรมภาพเคลื่อนไหว",
+        description:
+          "แยกเฟรมจาก GIF, APNG และ WebP แบบเคลื่อนไหว ดูตัวอย่างทีละเฟรม ดาวน์โหลดเป็น PNG หรือบันทึกทุกเฟรมพร้อมระยะเวลาแสดงผลในไฟล์ ZIP",
+      },
+      tr: {
+        name: "Animasyondan Kare Çıkarma",
+        description:
+          "GIF, APNG ve animasyonlu WebP dosyalarından kare çıkarın. Her kareyi önizleyin, PNG olarak indirin veya tüm kareleri görüntülenme süreleriyle birlikte bir ZIP dosyasına kaydedin.",
+      },
+      vi: {
+        name: "Tách khung hình từ ảnh động",
+        description:
+          "Tách khung hình từ GIF, APNG và WebP động. Xem trước từng khung hình, tải một ảnh PNG hoặc lưu tất cả khung hình cùng thời lượng vào tệp ZIP.",
+      },
+      "zh-CN": {
+        name: "动图帧提取",
+        description:
+          "从 GIF、APNG 和 WebP 动图中提取帧。逐帧预览、下载单帧 PNG，或将所有帧及其播放时长一起保存为 ZIP。",
+      },
+      "zh-TW": {
+        name: "動畫影格擷取",
+        description:
+          "從 GIF、APNG 和 WebP 動畫擷取影格。逐格預覽並下載 PNG，或將所有影格及顯示時間儲存成 ZIP 檔案。",
+      },
+    },
+  },
+  {
     slug: "apk-manifest-viewer",
     category: "developer",
     icon: "file-cog",
@@ -11221,6 +11344,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "X.509 憑證與公開金鑰解析器",
         description:
           "解析 PEM、DER 或 base64 DER 形式的 X.509 憑證與公開金鑰。直接在瀏覽器本機檢視主體、簽發者、有效日期、指紋、擴充欄位與金鑰詳細資訊。",
+      },
+    },
+  },
+  {
+    slug: "chemical-equation-balancer",
+    category: "misc",
+    icon: "flask-conical",
+    tags: [
+      "chemistry",
+      "chemical equation",
+      "balance chemical equations",
+      "stoichiometry",
+      "atom count",
+      "coefficients",
+    ],
+    locales: {
+      ar: {
+        name: "موازنة المعادلات الكيميائية",
+        description:
+          "وازن المعادلات الكيميائية عبر الإنترنت وتحقق من عدد الذرات على كلا الجانبين. أدخل تفاعلًا، أو انسخ النتيجة، أو افتحها في المحرر.",
+      },
+      de: {
+        name: "Chemische Gleichungen ausgleichen",
+        description:
+          "Gleichen Sie chemische Gleichungen online aus und überprüfen Sie die Atomzahlen auf beiden Seiten. Geben Sie eine Reaktion ein, kopieren Sie das Ergebnis oder öffnen Sie es im Editor.",
+      },
+      en: {
+        name: "Chemical Equation Balancer",
+        description:
+          "Balance chemical equations online and check atom counts on both sides. Enter a reaction, copy the result, or open it in the editor.",
+      },
+      es: {
+        name: "Balanceador de ecuaciones químicas",
+        description:
+          "Equilibre ecuaciones químicas en línea y verifique el recuento de átomos en ambos lados. Ingrese una reacción, copie el resultado o ábralo en el editor.",
+      },
+      fr: {
+        name: "Équilibrage des équations chimiques",
+        description:
+          "Équilibrez les équations chimiques en ligne et vérifiez le nombre d'atomes des deux côtés. Saisissez une réaction, copiez le résultat ou ouvrez-le dans l'éditeur.",
+      },
+      he: {
+        name: "איזון משוואות כימיות",
+        description:
+          "איזון משוואות כימיות באינטרנט ובדוק את ספירת האטומים משני הצדדים. הזן תגובה, העתק את התוצאה או פתח אותה בעורך.",
+      },
+      hi: {
+        name: "रासायनिक समीकरण संतुलन कैलकुलेटर",
+        description:
+          "रासायनिक समीकरणों को ऑनलाइन संतुलित करें और दोनों तरफ परमाणुओं की संख्या की जाँच करें। एक अभिक्रिया दर्ज करें, परिणाम की प्रतिलिपि बनाएँ, या इसे संपादक में खोलें।",
+      },
+      id: {
+        name: "Penyetaraan persamaan reaksi kimia",
+        description:
+          "Setarakan persamaan kimia secara online dan periksa jumlah atom di kedua sisi. Masukkan reaksi, salin hasilnya, atau buka di editor.",
+      },
+      it: {
+        name: "Bilanciatore di equazioni chimiche",
+        description:
+          "Bilancia le equazioni chimiche online e controlla il conteggio degli atomi su entrambi i lati. Inserisci una reazione, copia il risultato o aprilo nell'editor.",
+      },
+      ja: {
+        name: "化学反応式の係数合わせ",
+        description:
+          "化学反応式の係数をオンラインで合わせ、両辺の原子数を確認できます。結果のコピーやエディターでの編集もできます。",
+      },
+      ko: {
+        name: "화학 반응식 계수 맞추기",
+        description:
+          "화학 반응식의 계수를 맞추고 양쪽의 원자 수를 확인하세요. 결과를 복사하거나 편집기에서 열 수 있습니다.",
+      },
+      ms: {
+        name: "Penyeimbang persamaan kimia",
+        description:
+          "Seimbangkan persamaan kimia dalam talian dan semak kiraan atom pada kedua-dua belah. Masukkan tindak balas, salin hasilnya atau bukanya dalam editor.",
+      },
+      nl: {
+        name: "Reactievergelijkingen kloppend maken",
+        description:
+          "Breng reactievergelijkingen online kloppend en controleer het atoomaantal aan beide kanten. Voer een reactie in, kopieer het resultaat of open deze in de editor.",
+      },
+      no: {
+        name: "Avstemme reaksjonslikninger",
+        description:
+          "Balanser kjemiske ligninger online og sjekk atomantall på begge sider. Skriv inn en reaksjon, kopier resultatet eller åpne det i redigeringsprogrammet.",
+      },
+      pl: {
+        name: "Bilansowanie równań chemicznych",
+        description:
+          "Bilansuj równania chemiczne online i sprawdzaj liczbę atomów po obu stronach. Wpisz reakcję, skopiuj wynik lub otwórz go w edytorze.",
+      },
+      pt: {
+        name: "Balanceador de equações químicas",
+        description:
+          "Equilibre as equações químicas on-line e verifique a contagem de átomos em ambos os lados. Insira uma reação, copie o resultado ou abra-o no editor.",
+      },
+      ru: {
+        name: "Расстановка коэффициентов в химических уравнениях",
+        description:
+          "Сбалансируйте химические уравнения онлайн и проверьте количество атомов в обеих сторонах. Введите реакцию, скопируйте результат или откройте его в редакторе.",
+      },
+      sv: {
+        name: "Balansera reaktionsformler",
+        description:
+          "Balansera reaktionsformler online och kontrollera atomantal på båda sidor. Skriv in en reaktion, kopiera resultatet eller öppna det i redigeraren.",
+      },
+      th: {
+        name: "เครื่องมือดุลสมการเคมี",
+        description:
+          "ปรับสมดุลสมการเคมีออนไลน์และตรวจสอบจำนวนอะตอมทั้งสองด้าน ป้อนปฏิกิริยา คัดลอกผลลัพธ์ หรือเปิดในตัวแก้ไข",
+      },
+      tr: {
+        name: "Kimyasal denklemleri denkleştirme",
+        description:
+          "Kimyasal denklemleri çevrimiçi denkleştirin ve her iki taraftaki atom sayılarını kontrol edin. Bir tepkime girin, sonucu kopyalayın veya düzenleyicide açın.",
+      },
+      vi: {
+        name: "Cân bằng phương trình hóa học",
+        description:
+          "Cân bằng phương trình hóa học trực tuyến và kiểm tra số lượng nguyên tử ở cả hai bên. Nhập phản ứng, sao chép kết quả hoặc mở nó trong trình chỉnh sửa.",
+      },
+      "zh-CN": {
+        name: "化学方程式配平器",
+        description:
+          "在线配平化学方程式，检查反应前后的原子数。输入反应式后可复制结果，或在编辑器中打开。",
+      },
+      "zh-TW": {
+        name: "化學反應式平衡工具",
+        description:
+          "線上平衡化學反應式並檢查兩側原子數。輸入反應式後，可複製結果或在編輯器中開啟。",
       },
     },
   },
@@ -24570,6 +24823,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "GeoJSON 幾何編輯器",
         description:
           "在地圖上編輯 GeoJSON。繪製點、線和多邊形，移動或插入頂點，並在瀏覽器中下載編輯後的 GeoJSON。",
+      },
+    },
+  },
+  {
+    slug: "geojson-reprojector",
+    category: "geo",
+    secondaryCategories: ["json"],
+    icon: "globe",
+    tags: [
+      "geojson",
+      "reproject",
+      "projection",
+      "crs",
+      "epsg",
+      "coordinate system",
+      "gis",
+      "batch",
+    ],
+    locales: {
+      ar: {
+        name: "إعادة إسقاط ملفات GeoJSON دفعةً واحدة",
+        description:
+          "أعِد إسقاط عدة ملفات GeoJSON في متصفحك. حدّد نظامَي الإسناد الإحداثي للمصدر والوجهة، ثم نزّل النتائج منفردة أو في أرشيف ZIP واحد.",
+      },
+      de: {
+        name: "Mehrere GeoJSON-Dateien reprojizieren",
+        description:
+          "Reprojiziere mehrere GeoJSON-Dateien im Browser. Wähle Quell- und Zielkoordinatensystem und lade die Ergebnisse einzeln oder als ZIP herunter.",
+      },
+      en: {
+        name: "Batch GeoJSON Reprojection",
+        description:
+          "Reproject multiple GeoJSON files in your browser. Choose source and target coordinate systems, then download individual results or one ZIP.",
+      },
+      es: {
+        name: "Reproyección de GeoJSON por lotes",
+        description:
+          "Reproyecta varios archivos GeoJSON en el navegador. Elige los sistemas de referencia de origen y destino y descarga cada resultado por separado o todos en un ZIP.",
+      },
+      fr: {
+        name: "Reprojection GeoJSON par lot",
+        description:
+          "Reprojetez plusieurs fichiers GeoJSON dans votre navigateur. Choisissez les systèmes de coordonnées source et cible, puis téléchargez les résultats séparément ou dans une archive ZIP.",
+      },
+      he: {
+        name: "המרת היטל של קובצי GeoJSON באצווה",
+        description:
+          "המירו את ההיטל של כמה קובצי GeoJSON בדפדפן. בחרו מערכות קואורדינטות למקור וליעד, והורידו תוצאות בודדות או קובץ ZIP אחד.",
+      },
+      hi: {
+        name: "GeoJSON फ़ाइलों का प्रक्षेपण एक साथ बदलें",
+        description:
+          "ब्राउज़र में कई GeoJSON फ़ाइलों की निर्देशांक प्रणाली एक साथ बदलें। स्रोत और लक्ष्य निर्देशांक प्रणालियाँ चुनें, फिर नतीजे अलग-अलग या एक ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Proyeksi Ulang GeoJSON Secara Massal",
+        description:
+          "Proyeksikan ulang beberapa berkas GeoJSON di browser. Pilih sistem referensi koordinat asal dan tujuan, lalu unduh hasilnya satu per satu atau dalam satu ZIP.",
+      },
+      it: {
+        name: "Riproiezione in batch di GeoJSON",
+        description:
+          "Riproietta più file GeoJSON nel browser. Scegli i sistemi di riferimento di origine e di destinazione, poi scarica i risultati singolarmente o in un unico ZIP.",
+      },
+      ja: {
+        name: "GeoJSON の一括再投影",
+        description:
+          "複数の GeoJSON ファイルをブラウザーで一括再投影します。変換元と変換先の座標参照系を選び、結果を個別に、または 1 つの ZIP にまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "GeoJSON 일괄 재투영",
+        description:
+          "브라우저에서 여러 GeoJSON 파일을 한 번에 재투영하세요. 원본과 대상 좌표계를 지정한 뒤 결과를 개별 파일이나 하나의 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Unjuran Semula GeoJSON secara Berkelompok",
+        description:
+          "Unjur semula berbilang fail GeoJSON dalam pelayar. Pilih sistem koordinat sumber dan sasaran, kemudian muat turun hasil secara berasingan atau sebagai satu ZIP.",
+      },
+      nl: {
+        name: "Meerdere GeoJSON-bestanden herprojecteren",
+        description:
+          "Herprojecteer meerdere GeoJSON-bestanden in je browser. Kies het bron- en doelcoördinatenstelsel en download de resultaten afzonderlijk of als één ZIP.",
+      },
+      no: {
+        name: "Reprojiser flere GeoJSON-filer",
+        description:
+          "Reprojiser flere GeoJSON-filer i nettleseren. Velg koordinatsystem for inndata og resultat, og last ned resultatene enkeltvis eller som én ZIP-fil.",
+      },
+      pl: {
+        name: "Wsadowa reprojekcja GeoJSON",
+        description:
+          "Zmień układ współrzędnych wielu plików GeoJSON w przeglądarce. Wybierz układ źródłowy i docelowy, a potem pobierz wyniki osobno lub w jednym ZIP-ie.",
+      },
+      pt: {
+        name: "Reprojeção de GeoJSON em lote",
+        description:
+          "Reprojete vários arquivos GeoJSON no navegador. Escolha os sistemas de referência de origem e destino e baixe os resultados separadamente ou em um único ZIP.",
+      },
+      ru: {
+        name: "Пакетное перепроецирование GeoJSON",
+        description:
+          "Преобразуйте координаты сразу в нескольких файлах GeoJSON. Выберите исходную и целевую системы координат и скачайте результаты по отдельности или одним ZIP-архивом.",
+      },
+      sv: {
+        name: "Projicera om flera GeoJSON-filer",
+        description:
+          "Projicera om flera GeoJSON-filer i webbläsaren. Välj käll- och målkoordinatsystem och ladda ned resultaten var för sig eller som en ZIP-fil.",
+      },
+      th: {
+        name: "แปลงระบบพิกัด GeoJSON แบบกลุ่ม",
+        description:
+          "แปลงระบบพิกัดไฟล์ GeoJSON หลายไฟล์ในเบราว์เซอร์ เลือกระบบพิกัดต้นทางและปลายทาง แล้วดาวน์โหลดผลลัพธ์แยกไฟล์หรือเป็น ZIP",
+      },
+      tr: {
+        name: "Toplu GeoJSON Projeksiyon Dönüştürücü",
+        description:
+          "Birden fazla GeoJSON dosyasının projeksiyonunu tarayıcıda değiştirin. Kaynak ve hedef koordinat sistemlerini seçip sonuçları tek tek veya bir ZIP dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển hệ tọa độ GeoJSON hàng loạt",
+        description:
+          "Chuyển hệ tọa độ cho nhiều tệp GeoJSON trong trình duyệt. Chọn hệ tọa độ nguồn và đích, rồi tải từng kết quả hoặc một tệp ZIP.",
+      },
+      "zh-CN": {
+        name: "GeoJSON 批量重投影",
+        description:
+          "在浏览器中批量重投影 GeoJSON 文件。选择源和目标坐标参考系统，然后分别下载结果或下载一个 ZIP。",
+      },
+      "zh-TW": {
+        name: "GeoJSON 批次重投影",
+        description:
+          "在瀏覽器中批次重投影 GeoJSON 檔案。選擇來源和目標座標參考系統，再分別下載結果或下載一個 ZIP。",
       },
     },
   },
@@ -65549,6 +65935,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "SVG 優化器",
         description:
           "使用可設定的 SVGO 清理、壓縮、預覽、複製和下載功能來優化 SVG 檔案",
+      },
+    },
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram", "image"],
+    icon: "arrow-left-right",
+    tags: [
+      "svg",
+      "dxf",
+      "svg to dxf",
+      "cad",
+      "vector",
+      "polyline",
+      "laser cutting",
+      "cnc",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل SVG إلى DXF",
+        description:
+          "حوّل الحدود المتجهية في SVG إلى DXF في متصفحك. عاين أبعاد الرسم ونزّل خطوطًا متعددة قابلة للتحرير في برامج CAD بالمليمتر أو البوصة.",
+      },
+      de: {
+        name: "SVG-zu-DXF-Konverter",
+        description:
+          "Wandle SVG-Vektorkonturen im Browser in DXF um. Prüfe die Zeichnungsmaße und lade bearbeitbare CAD-Polylinien in Millimetern oder Zoll herunter.",
+      },
+      en: {
+        name: "SVG to DXF Converter",
+        description:
+          "Convert SVG vector outlines to DXF in your browser. Preview the drawing size and download editable CAD polylines in millimeters or inches.",
+      },
+      es: {
+        name: "Conversor de SVG a DXF",
+        description:
+          "Convierte contornos vectoriales SVG a DXF en tu navegador. Revisa las dimensiones del dibujo y descarga polilíneas CAD editables en milímetros o pulgadas.",
+      },
+      fr: {
+        name: "Convertisseur SVG en DXF",
+        description:
+          "Convertissez des contours vectoriels SVG en DXF dans votre navigateur. Vérifiez les dimensions du dessin et téléchargez des polylignes CAO modifiables en millimètres ou en pouces.",
+      },
+      he: {
+        name: "ממיר SVG ל־DXF",
+        description:
+          "המירו קווי מתאר וקטוריים מ־SVG ל־DXF בדפדפן. בדקו את מידות השרטוט והורידו קווים מרובי מקטעים שאפשר לערוך בתוכנת CAD, במילימטרים או באינצ׳ים.",
+      },
+      hi: {
+        name: "SVG से DXF कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में SVG की वेक्टर आउटलाइन को DXF में बदलें। ड्रॉइंग का आकार देखें और मिलीमीटर या इंच में एडिट करने योग्य CAD पॉलीलाइन डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter SVG ke DXF",
+        description:
+          "Konversi kontur vektor SVG ke DXF di browser. Pratinjau ukuran gambar dan unduh polyline yang dapat diedit di aplikasi CAD dalam satuan milimeter atau inci.",
+      },
+      it: {
+        name: "Convertitore da SVG a DXF",
+        description:
+          "Converti i contorni vettoriali SVG in DXF nel browser. Controlla le dimensioni del disegno e scarica polilinee CAD modificabili in millimetri o pollici.",
+      },
+      ja: {
+        name: "SVG DXF 変換",
+        description:
+          "ブラウザーで SVG のベクター輪郭を DXF に変換。図形のサイズを確認し、編集可能な CAD ポリラインをミリメートルまたはインチでダウンロードできます。",
+      },
+      ko: {
+        name: "SVG DXF 변환기",
+        description:
+          "브라우저에서 SVG 벡터 윤곽선을 DXF로 변환하세요. 도면 크기를 미리 보고 밀리미터 또는 인치 단위의 편집 가능한 CAD 폴리선을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar SVG kepada DXF",
+        description:
+          "Tukar garis luar vektor SVG kepada DXF dalam pelayar. Semak saiz lukisan dan muat turun poligaris yang boleh disunting dalam perisian CAD, dalam unit milimeter atau inci.",
+      },
+      nl: {
+        name: "SVG naar DXF-converter",
+        description:
+          "Converteer SVG-vectorcontouren naar DXF in je browser. Bekijk de afmetingen en download bewerkbare CAD-polylijnen in millimeters of inches.",
+      },
+      no: {
+        name: "SVG til DXF-konverterer",
+        description:
+          "Konverter vektorkonturer fra SVG til DXF i nettleseren. Se de faktiske målene og last ned redigerbare CAD-polylinjer i millimeter eller tommer.",
+      },
+      pl: {
+        name: "Konwerter SVG na DXF",
+        description:
+          "Konwertuj kontury wektorowe z SVG na DXF w przeglądarce. Sprawdź rozmiar rysunku i pobierz edytowalne polilinie CAD w milimetrach lub calach.",
+      },
+      pt: {
+        name: "Conversor de SVG para DXF",
+        description:
+          "Converta contornos vetoriais SVG em DXF no navegador. Confira as dimensões do desenho e baixe polilinhas CAD editáveis em milímetros ou polegadas.",
+      },
+      ru: {
+        name: "Конвертер SVG в DXF",
+        description:
+          "Преобразуйте векторные контуры SVG в DXF прямо в браузере. Проверьте размеры чертежа и скачайте редактируемые полилинии для САПР в миллиметрах или дюймах.",
+      },
+      sv: {
+        name: "SVG till DXF-konverterare",
+        description:
+          "Konvertera vektorkonturer från SVG till DXF i webbläsaren. Granska ritningens mått och ladda ner redigerbara CAD-polylinjer i millimeter eller tum.",
+      },
+      th: {
+        name: "โปรแกรมแปลง SVG เป็น DXF",
+        description:
+          "แปลงเส้นขอบเวกเตอร์ SVG เป็น DXF ในเบราว์เซอร์ ดูขนาดแบบเขียนก่อนดาวน์โหลดไฟล์เส้นโพลีไลน์ที่แก้ไขได้ในโปรแกรม CAD โดยเลือกหน่วยมิลลิเมตรหรือนิ้ว",
+      },
+      tr: {
+        name: "SVG’den DXF’e Dönüştürücü",
+        description:
+          "SVG vektör dış hatlarını tarayıcınızda DXF’e dönüştürün. Çizimin boyutlarını önizleyin ve milimetre veya inç cinsinden düzenlenebilir CAD çoklu çizgileri indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi SVG sang DXF",
+        description:
+          "Chuyển đường bao vector SVG sang DXF ngay trong trình duyệt. Xem trước kích thước bản vẽ và tải tệp chứa các đường đa tuyến có thể chỉnh sửa trong CAD, theo đơn vị milimét hoặc inch.",
+      },
+      "zh-CN": {
+        name: "SVG 转 DXF 转换器",
+        description:
+          "在浏览器中将 SVG 矢量轮廓转换为 DXF。预览图形尺寸，下载以毫米或英寸为单位的可编辑 CAD 多段线。",
+      },
+      "zh-TW": {
+        name: "SVG 轉 DXF 轉換器",
+        description:
+          "在瀏覽器中將 SVG 向量輪廓轉換為 DXF。預覽圖形尺寸，下載以公釐或英吋為單位的可編輯 CAD 聚合線。",
       },
     },
   },

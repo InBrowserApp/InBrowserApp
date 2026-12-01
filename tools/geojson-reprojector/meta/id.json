@@ -1,0 +1,4 @@
+{
+  "name": "Proyeksi Ulang GeoJSON Secara Massal",
+  "description": "Proyeksikan ulang beberapa berkas GeoJSON di browser. Pilih sistem referensi koordinat asal dan tujuan, lalu unduh hasilnya satu per satu atau dalam satu ZIP."
+}

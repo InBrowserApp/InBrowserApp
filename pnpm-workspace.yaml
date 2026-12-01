@@ -9,7 +9,7 @@ packages:
 # in the relevant package.json. Tool-local runtime deps belong here too —
 # the catalog is the version registry, not just a "shared deps" list.
 catalog:
-  lib-r-math.js: 3.0.3
+  "@tarikjabiri/dxf": 2.10.1
   "@likecoin/epubcheck-ts": 0.7.1
   rork-plist: 0.7.0
   warcio: 2.4.12
@@ -343,6 +343,7 @@ catalog:
   jsqr: ^1.4.0
   jspdf: ^4.2.1
   knip: ^6.45.1
+  lib-r-math.js: 3.0.3
   libphonenumber-js: 1.13.17
   lint-staged: ^17.6.1
   libxml2-wasm: 0.7.2

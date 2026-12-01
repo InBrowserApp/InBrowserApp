@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de SVG a DXF",
+  "description": "Convierte contornos vectoriales SVG a DXF en tu navegador. Revisa las dimensiones del dibujo y descarga polilíneas CAD editables en milímetros o pulgadas."
+}

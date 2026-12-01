@@ -1,0 +1,18 @@
+{
+  "input": "Reaktionsgleichung",
+  "example": "Beispiel laden",
+  "result": "Ausgeglichene Gleichung",
+  "atoms": "Atomzahlen",
+  "element": "Element",
+  "before": "Vor",
+  "after": "Nach",
+  "sides": "Edukte / Produkte",
+  "empty": "Geben Sie eine Gleichung ein, um sie auszugleichen.",
+  "invalid": "Überprüfen Sie die Formeln und trennen Sie die beiden Seiten durch einen Pfeil.",
+  "impossible": "Diese Gleichung lässt sich mit den angegebenen Stoffen nicht ausgleichen.",
+  "ambiguous": "Die Gleichung hat keine eindeutige Lösung. Prüfen Sie, welche Stoffe an der Reaktion beteiligt sind.",
+  "copy": "Gleichung kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Konnte nicht kopiert werden",
+  "openEditor": "Im Editor öffnen"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Batch GeoJSON Reprojection",
+  "description": "Reproject multiple GeoJSON files in your browser. Choose source and target coordinate systems, then download individual results or one ZIP."
+}

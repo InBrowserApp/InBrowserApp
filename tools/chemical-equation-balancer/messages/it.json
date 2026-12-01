@@ -1,0 +1,18 @@
+{
+  "input": "Equazione chimica",
+  "example": "Carica esempio",
+  "result": "Equazione bilanciata",
+  "atoms": "Numero di atomi",
+  "element": "Elemento",
+  "before": "Prima",
+  "after": "Dopo",
+  "sides": "Reagenti / prodotti",
+  "empty": "Inserisci un'equazione per bilanciarla.",
+  "invalid": "Controlla le formule e separa i due lati con una freccia.",
+  "impossible": "Non è possibile bilanciare questa equazione con tutte le specie indicate.",
+  "ambiguous": "L’equazione non determina coefficienti univoci. Controlla quali specie partecipano alla reazione.",
+  "copy": "Copia l'equazione",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare",
+  "openEditor": "Apri nell'editor"
+}

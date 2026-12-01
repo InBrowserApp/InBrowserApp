@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "Ekstrak Bingkai Animasi",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "Pemapar Manifes APK",
     slug: "apk-manifest-viewer",
@@ -436,6 +441,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Penghurai Sijil X.509 & Kunci Awam",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "misc",
+    name: "Penyeimbang persamaan kimia",
+    slug: "chemical-equation-balancer",
   },
   {
     category: "text",
@@ -956,6 +966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Penyunting Geometri GeoJSON",
     slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
+    name: "Unjuran Semula GeoJSON secara Berkelompok",
+    slug: "geojson-reprojector",
   },
   {
     category: "geo",
@@ -2561,6 +2576,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Pengoptimum SVG",
     slug: "svg-optimizer",
+  },
+  {
+    category: "3d-cad",
+    name: "Penukar SVG kepada DXF",
+    slug: "svg-to-dxf-converter",
   },
   {
     category: "image",

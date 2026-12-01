@@ -8,7 +8,8 @@
     "./gpx": "./src/gpx.ts",
     "./xml": "./src/xml.ts",
     "./shapefile": "./src/shapefile.ts",
-    "./mapshaper": "./src/mapshaper.ts"
+    "./mapshaper": "./src/mapshaper.ts",
+    "./coordinate-systems": "./src/coordinate-systems.ts"
   },
   "dependencies": {
     "@types/geojson": "catalog:",

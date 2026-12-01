@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "แยกเฟรมภาพเคลื่อนไหว",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "โปรแกรมดู Manifest ของ APK",
     slug: "apk-manifest-viewer",
@@ -436,6 +441,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "ตัวแยกวิเคราะห์ใบรับรอง X.509 และกุญแจสาธารณะ",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "misc",
+    name: "เครื่องมือดุลสมการเคมี",
+    slug: "chemical-equation-balancer",
   },
   {
     category: "text",
@@ -956,6 +966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "เครื่องมือแก้ไขรูปทรง GeoJSON",
     slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
+    name: "แปลงระบบพิกัด GeoJSON แบบกลุ่ม",
+    slug: "geojson-reprojector",
   },
   {
     category: "geo",
@@ -2561,6 +2576,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "ตัวปรับแต่ง SVG",
     slug: "svg-optimizer",
+  },
+  {
+    category: "3d-cad",
+    name: "โปรแกรมแปลง SVG เป็น DXF",
+    slug: "svg-to-dxf-converter",
   },
   {
     category: "image",

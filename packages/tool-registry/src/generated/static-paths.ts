@@ -1750,6 +1750,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "animation-frame-extractor",
+    language: "ar",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "de",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "en",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "es",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "fr",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "he",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "hi",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "id",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "it",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "ja",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "ko",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "ms",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "nl",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "no",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "pl",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "pt",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "ru",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "sv",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "th",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "tr",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "vi",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "apk-manifest-viewer",
     language: "ar",
   },
@@ -8003,6 +8095,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "certificate-public-key-parser",
+    language: "zh-TW",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "ar",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "de",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "en",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "es",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "fr",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "he",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "hi",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "id",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "it",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "ja",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "ko",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "ms",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "nl",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "no",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "pl",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "pt",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "ru",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "sv",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "th",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "tr",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "vi",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "zh-CN",
+  },
+  {
+    slug: "chemical-equation-balancer",
     language: "zh-TW",
   },
   {
@@ -17571,6 +17755,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "geojson-geometry-editor",
+    language: "zh-TW",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "ar",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "de",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "en",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "es",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "fr",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "he",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "hi",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "id",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "it",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "ja",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "ko",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "ms",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "nl",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "no",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "pl",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "pt",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "ru",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "sv",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "th",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "tr",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "vi",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "zh-CN",
+  },
+  {
+    slug: "geojson-reprojector",
     language: "zh-TW",
   },
   {
@@ -47103,6 +47379,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "svg-optimizer",
+    language: "zh-TW",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "ar",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "de",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "en",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "es",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "fr",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "he",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "hi",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "id",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "it",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "ja",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "ko",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "ms",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "nl",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "no",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "pl",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "pt",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "ru",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "sv",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "th",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "tr",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "vi",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "svg-to-dxf-converter",
     language: "zh-TW",
   },
   {

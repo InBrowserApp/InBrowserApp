@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Escolher uma animação",
+  "changeFile": "Trocar animação",
+  "dropHint": "ou solte uma animação aqui",
+  "opening": "Abrindo a animação…",
+  "invalid": "Escolha um arquivo GIF, APNG ou WebP animado válido.",
+  "preview": "Prévia do quadro",
+  "frame": "Número do quadro",
+  "frameCount": "Quadro {current} de {total}",
+  "duration": "Duração do quadro: {duration} ms",
+  "previous": "Quadro anterior",
+  "next": "Próximo quadro",
+  "loadingFrame": "Carregando o quadro…",
+  "downloadFrame": "Baixar quadro em PNG",
+  "downloadZip": "Baixar todos os quadros em ZIP",
+  "zipProgress": "Preparando o ZIP: {done} de {total} quadros",
+  "cancel": "Cancelar",
+  "frameError": "Não foi possível ler este quadro. Tente outro ou abra a animação novamente.",
+  "zipError": "Não foi possível preparar o ZIP. Tente novamente ou baixe os quadros separadamente."
+}

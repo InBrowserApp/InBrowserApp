@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "Einzelbilder aus Animationen extrahieren",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "APK-Manifestbetrachter",
     slug: "apk-manifest-viewer",
@@ -436,6 +441,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Parser für X.509-Zertifikate und öffentliche Schlüssel",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "misc",
+    name: "Chemische Gleichungen ausgleichen",
+    slug: "chemical-equation-balancer",
   },
   {
     category: "text",
@@ -956,6 +966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoJSON-Geometrie-Editor",
     slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
+    name: "Mehrere GeoJSON-Dateien reprojizieren",
+    slug: "geojson-reprojector",
   },
   {
     category: "geo",
@@ -2561,6 +2576,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "SVG-Optimierer",
     slug: "svg-optimizer",
+  },
+  {
+    category: "3d-cad",
+    name: "SVG-zu-DXF-Konverter",
+    slug: "svg-to-dxf-converter",
   },
   {
     category: "image",

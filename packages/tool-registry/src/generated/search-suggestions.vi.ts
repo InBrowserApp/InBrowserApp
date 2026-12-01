@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "Tách khung hình từ ảnh động",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "Trình xem tệp kê khai APK",
     slug: "apk-manifest-viewer",
@@ -436,6 +441,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Trình phân tích chứng chỉ X.509 & khóa công khai",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "misc",
+    name: "Cân bằng phương trình hóa học",
+    slug: "chemical-equation-balancer",
   },
   {
     category: "text",
@@ -956,6 +966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Trình chỉnh sửa hình học GeoJSON",
     slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
+    name: "Chuyển hệ tọa độ GeoJSON hàng loạt",
+    slug: "geojson-reprojector",
   },
   {
     category: "geo",
@@ -2561,6 +2576,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Trình tối ưu SVG",
     slug: "svg-optimizer",
+  },
+  {
+    category: "3d-cad",
+    name: "Trình chuyển đổi SVG sang DXF",
+    slug: "svg-to-dxf-converter",
   },
   {
     category: "image",

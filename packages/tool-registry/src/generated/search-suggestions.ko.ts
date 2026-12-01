@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "애니메이션 프레임 추출",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "APK 매니페스트 뷰어",
     slug: "apk-manifest-viewer",
@@ -436,6 +441,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 인증서 및 공개 키 파서",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "misc",
+    name: "화학 반응식 계수 맞추기",
+    slug: "chemical-equation-balancer",
   },
   {
     category: "text",
@@ -956,6 +966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoJSON 도형 편집기",
     slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
+    name: "GeoJSON 일괄 재투영",
+    slug: "geojson-reprojector",
   },
   {
     category: "geo",
@@ -2561,6 +2576,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "SVG 최적화 도구",
     slug: "svg-optimizer",
+  },
+  {
+    category: "3d-cad",
+    name: "SVG DXF 변환기",
+    slug: "svg-to-dxf-converter",
   },
   {
     category: "image",

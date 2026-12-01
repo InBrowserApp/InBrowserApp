@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Chọn ảnh động",
+  "changeFile": "Đổi ảnh động",
+  "dropHint": "hoặc thả ảnh động vào đây",
+  "opening": "Đang mở ảnh động…",
+  "invalid": "Hãy chọn tệp GIF động, APNG hoặc WebP động hợp lệ.",
+  "preview": "Xem trước khung hình",
+  "frame": "Số thứ tự khung hình",
+  "frameCount": "Khung hình {current} trên {total}",
+  "duration": "Thời lượng khung hình: {duration} ms",
+  "previous": "Khung hình trước",
+  "next": "Khung hình sau",
+  "loadingFrame": "Đang tải khung hình…",
+  "downloadFrame": "Tải khung hình PNG",
+  "downloadZip": "Tải tất cả khung hình dưới dạng ZIP",
+  "zipProgress": "Đang tạo ZIP ({done}/{total} khung hình)",
+  "cancel": "Hủy",
+  "frameError": "Không đọc được khung hình này. Hãy thử khung hình khác hoặc mở lại ảnh động.",
+  "zipError": "Không tạo được tệp ZIP. Hãy thử lại hoặc tải từng khung hình."
+}

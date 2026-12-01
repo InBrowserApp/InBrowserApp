@@ -30,6 +30,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/animated-webp-to-apng-converter/page"),
   "animated-webp-to-gif-converter": () =>
     import("@tool/animated-webp-to-gif-converter/page"),
+  "animation-frame-extractor": () =>
+    import("@tool/animation-frame-extractor/page"),
   "apk-manifest-viewer": () => import("@tool/apk-manifest-viewer/page"),
   "apk-permission-comparison": () =>
     import("@tool/apk-permission-comparison/page"),
@@ -113,6 +115,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cbz-to-pdf-converter": () => import("@tool/cbz-to-pdf-converter/page"),
   "certificate-public-key-parser": () =>
     import("@tool/certificate-public-key-parser/page"),
+  "chemical-equation-balancer": () =>
+    import("@tool/chemical-equation-balancer/page"),
   "chemical-equation-editor": () =>
     import("@tool/chemical-equation-editor/page"),
   "chinese-lunar-calendar-converter": () =>
@@ -242,6 +246,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gamepad-tester": () => import("@tool/gamepad-tester/page"),
   "gcode-viewer": () => import("@tool/gcode-viewer/page"),
   "geojson-geometry-editor": () => import("@tool/geojson-geometry-editor/page"),
+  "geojson-reprojector": () => import("@tool/geojson-reprojector/page"),
   "geojson-simplifier": () => import("@tool/geojson-simplifier/page"),
   "geojson-validator": () => import("@tool/geojson-validator/page"),
   "geojson-viewer": () => import("@tool/geojson-viewer/page"),
@@ -645,6 +650,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   stopwatch: () => import("@tool/stopwatch/page"),
   "subtitle-converter": () => import("@tool/subtitle-converter/page"),
   "svg-optimizer": () => import("@tool/svg-optimizer/page"),
+  "svg-to-dxf-converter": () => import("@tool/svg-to-dxf-converter/page"),
   "svg-to-image-converter": () => import("@tool/svg-to-image-converter/page"),
   "svg-to-pdf-converter": () => import("@tool/svg-to-pdf-converter/page"),
   "svg-viewer": () => import("@tool/svg-viewer/page"),

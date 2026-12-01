@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Välj en animation",
+  "changeFile": "Byt animation",
+  "dropHint": "eller släpp en animation här",
+  "opening": "Öppnar animationen…",
+  "invalid": "Välj en giltig animerad GIF-, APNG- eller WebP-fil.",
+  "preview": "Förhandsvisning av bildruta",
+  "frame": "Bildrutenummer",
+  "frameCount": "Bildruta {current} av {total}",
+  "duration": "Visningstid: {duration} ms",
+  "previous": "Föregående bildruta",
+  "next": "Nästa bildruta",
+  "loadingFrame": "Läser in bildrutan…",
+  "downloadFrame": "Ladda ned bildrutan som PNG",
+  "downloadZip": "Ladda ned alla bildrutor som ZIP",
+  "zipProgress": "Förbereder ZIP: {done} av {total} bildrutor",
+  "cancel": "Avbryt",
+  "frameError": "Det gick inte att läsa bildrutan. Välj en annan bildruta eller öppna animationen igen.",
+  "zipError": "Det gick inte att skapa ZIP-filen. Försök igen eller ladda ned bildrutorna var för sig."
+}

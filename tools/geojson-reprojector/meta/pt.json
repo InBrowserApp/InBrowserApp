@@ -1,0 +1,4 @@
+{
+  "name": "Reprojeção de GeoJSON em lote",
+  "description": "Reprojete vários arquivos GeoJSON no navegador. Escolha os sistemas de referência de origem e destino e baixe os resultados separadamente ou em um único ZIP."
+}

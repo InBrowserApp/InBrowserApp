@@ -1,0 +1,18 @@
+{
+  "input": "Persamaan kimia",
+  "example": "Muat contoh",
+  "result": "Persamaan setara",
+  "atoms": "Jumlah atom",
+  "element": "Unsur",
+  "before": "Sebelum",
+  "after": "Setelah",
+  "sides": "Reaktan/produk",
+  "empty": "Masukkan persamaan untuk menyetarakannya.",
+  "invalid": "Periksa rumusnya dan pisahkan kedua sisinya dengan panah.",
+  "impossible": "Persamaan ini tidak dapat disetarakan dengan semua senyawa seperti yang tertulis.",
+  "ambiguous": "Persamaan ini tidak menentukan satu set koefisien yang unik. Periksa zat yang terlibat dalam reaksi.",
+  "copy": "Salin persamaan",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "openEditor": "Buka di editor"
+}

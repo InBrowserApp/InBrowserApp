@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih file SVG",
+  "changeFile": "Ganti file",
+  "dropHint": "atau letakkan gambar SVG di sini",
+  "privacy": "File tetap di perangkat Anda.",
+  "example": "Coba contoh",
+  "reading": "Membaca kontur vektor…",
+  "failed": "File SVG ini tidak dapat dibuka. Periksa file atau ekspor SVG baru dari aplikasi penyunting Anda.",
+  "empty": "Tidak ditemukan kontur vektor yang didukung. Ubah teks atau simbol menjadi jalur, lalu coba lagi.",
+  "preview": "Pratinjau kontur DXF",
+  "units": "Satuan DXF",
+  "millimeters": "Milimeter (mm)",
+  "inches": "Inci (in)",
+  "size": "Ukuran kontur",
+  "omitted": "Sebagian isi SVG dilewati. Periksa kontur sebelum menggunakan DXF.",
+  "download": "Unduh DXF"
+}

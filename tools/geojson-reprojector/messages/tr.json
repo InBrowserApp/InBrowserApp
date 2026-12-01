@@ -1,0 +1,23 @@
+{
+  "chooseFile": "GeoJSON dosyalarını aç",
+  "changeFile": "Dosyaları değiştir",
+  "dropHint": "veya dosyaları buraya bırakın",
+  "privacy": "Dosyalarınız tarayıcınızda kalır.",
+  "example": "Toplu dönüştürme örneğini dene",
+  "batch": "Dönüştürülecek GeoJSON dosyaları",
+  "source": "Kaynak koordinat sistemi",
+  "sourcePlaceholder": "Dosyadaki sistemi veya WGS 84’ü kullan",
+  "sourceHint": "Her dosya için kendi koordinat sistemini kullanmak üzere boş bırakın. Sistem bilgisi içermeyen dosyalarda WGS 84 kullanılır.",
+  "target": "Hedef koordinat sistemi",
+  "targetHint": "Desteklenen bir EPSG kodu, PROJ dizesi veya WKT tanımı girin.",
+  "reproject": "Dosyaları dönüştür",
+  "working": "Dosyalar dönüştürülüyor…",
+  "results": "Sonuçlar",
+  "download": "GeoJSON indir",
+  "zip": "ZIP indir",
+  "invalidFile": "Geçerli bir GeoJSON dosyası seçin.",
+  "sourceError": "Kaynak koordinat sistemi okunamadı. Kaynak koordinat sistemi alanına desteklenen bir sistem girin.",
+  "targetError": "Desteklenen bir hedef koordinat sistemi girin.",
+  "conversionError": "Bazı koordinatlar dönüştürülemedi. Kaynak ve hedef koordinat sistemlerini kontrol edin.",
+  "batchError": "Dosyalar toplu olarak işlenemedi. Tekrar deneyin."
+}

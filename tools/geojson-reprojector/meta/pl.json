@@ -1,0 +1,4 @@
+{
+  "name": "Wsadowa reprojekcja GeoJSON",
+  "description": "Zmień układ współrzędnych wielu plików GeoJSON w przeglądarce. Wybierz układ źródłowy i docelowy, a potem pobierz wyniki osobno lub w jednym ZIP-ie."
+}

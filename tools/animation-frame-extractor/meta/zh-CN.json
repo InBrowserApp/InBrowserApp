@@ -1,0 +1,4 @@
+{
+  "name": "动图帧提取",
+  "description": "从 GIF、APNG 和 WebP 动图中提取帧。逐帧预览、下载单帧 PNG，或将所有帧及其播放时长一起保存为 ZIP。"
+}
