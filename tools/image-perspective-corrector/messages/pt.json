@@ -14,6 +14,8 @@
   "result": "Imagem corrigida",
   "ratio": "Proporção",
   "auto": "Estimar pelos cantos",
+  "portrait": "Retrato",
+  "landscape": "Paisagem",
   "format": "Formato do arquivo",
   "download": "Baixar {format}",
   "exporting": "Preparando o download…",

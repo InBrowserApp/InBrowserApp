@@ -173,8 +173,18 @@ export default function PerspectiveCorrector({
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="auto">{m.auto}</SelectItem>
-                    <SelectItem value="a4">A4</SelectItem>
-                    <SelectItem value="letter">US Letter</SelectItem>
+                    <SelectItem value="a4-portrait">
+                      A4 · {m.portrait}
+                    </SelectItem>
+                    <SelectItem value="a4-landscape">
+                      A4 · {m.landscape}
+                    </SelectItem>
+                    <SelectItem value="letter-portrait">
+                      US Letter · {m.portrait}
+                    </SelectItem>
+                    <SelectItem value="letter-landscape">
+                      US Letter · {m.landscape}
+                    </SelectItem>
                     <SelectItem value="square">1:1</SelectItem>
                   </SelectContent>
                 </Select>
@@ -182,7 +192,8 @@ export default function PerspectiveCorrector({
               <ResultPreview
                 source={source.preview}
                 quad={quad}
-                size={size}
+                originalSize={source.original}
+                shape={shape}
                 format={format}
               />
               <div className="flex flex-wrap items-end justify-between gap-3">

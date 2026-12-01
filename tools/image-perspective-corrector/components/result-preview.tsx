@@ -1,9 +1,11 @@
 import { useDeferredValue, useEffect, useRef } from "react"
 import {
+  correctedSize,
   fitSize,
   warpPerspective,
   type Pixels,
   type Quad,
+  type Shape,
   type Size,
 } from "../core/perspective"
 import { drawPixels, type Format } from "../render"
@@ -11,17 +13,19 @@ import { drawPixels, type Format } from "../render"
 export function ResultPreview({
   source,
   quad,
-  size,
+  originalSize,
+  shape,
   format,
 }: {
   source: Pixels
   quad: Quad
-  size: Size
+  originalSize: Size
+  shape: Shape
   format: Format
 }) {
   const canvas = useRef<HTMLCanvasElement>(null)
   const deferredQuad = useDeferredValue(quad)
-  const fitted = fitSize(size, 520)
+  const fitted = fitSize(correctedSize(deferredQuad, originalSize, shape), 520)
   const { width, height } = fitted
 
   useEffect(() => {

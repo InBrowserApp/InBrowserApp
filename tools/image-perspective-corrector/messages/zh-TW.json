@@ -14,6 +14,8 @@
   "result": "校正後的圖片",
   "ratio": "長寬比",
   "auto": "依四角估算",
+  "portrait": "直向",
+  "landscape": "橫向",
   "format": "檔案格式",
   "download": "下載 {format}",
   "exporting": "正在準備下載…",

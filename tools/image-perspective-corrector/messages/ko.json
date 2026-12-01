@@ -14,6 +14,8 @@
   "result": "보정된 이미지",
   "ratio": "가로세로 비율",
   "auto": "모서리에서 추정",
+  "portrait": "세로",
+  "landscape": "가로",
   "format": "파일 형식",
   "download": "{format} 다운로드",
   "exporting": "다운로드 준비 중…",

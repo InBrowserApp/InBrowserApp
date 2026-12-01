@@ -14,6 +14,8 @@
   "result": "Image corrigée",
   "ratio": "Proportions",
   "auto": "Estimer d’après les coins",
+  "portrait": "Portrait",
+  "landscape": "Paysage",
   "format": "Format de fichier",
   "download": "Télécharger en {format}",
   "exporting": "Préparation du téléchargement…",

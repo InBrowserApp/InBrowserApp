@@ -14,6 +14,8 @@
   "result": "Ảnh đã hiệu chỉnh",
   "ratio": "Tỷ lệ khung hình",
   "auto": "Ước tính từ các góc",
+  "portrait": "Dọc",
+  "landscape": "Ngang",
   "format": "Định dạng tệp",
   "download": "Tải {format} xuống",
   "exporting": "Đang chuẩn bị tệp tải xuống…",

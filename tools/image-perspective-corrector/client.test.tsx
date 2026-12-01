@@ -71,7 +71,7 @@ it("opens the photo, edits a corner by keyboard, applies a ratio and exports PNG
     shiftKey: true,
   })
   expect(button(messages.topRight).getAttribute("aria-pressed")).toBe("true")
-  await select(messages.ratio, "A4")
+  await select(messages.ratio, "A4 · Landscape")
   await select(messages.format, "PNG")
   fireEvent.click(button("Download PNG"))
   await waitFor(() =>

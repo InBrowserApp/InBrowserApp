@@ -4,6 +4,7 @@ import {
   fitSize,
   INITIAL_QUAD,
   moveCorner,
+  selectionWindow,
   warpPerspective,
   type Quad,
 } from "./perspective"
@@ -29,15 +30,15 @@ it("estimates dimensions and applies portrait or landscape paper proportions", (
     width: 880,
     height: 528,
   })
-  expect(correctedSize(INITIAL_QUAD, landscape, "a4")).toEqual({
+  expect(correctedSize(INITIAL_QUAD, landscape, "a4-landscape")).toEqual({
     width: 747,
     height: 528,
   })
-  expect(correctedSize(INITIAL_QUAD, portrait, "a4")).toEqual({
+  expect(correctedSize(INITIAL_QUAD, portrait, "a4-portrait")).toEqual({
     width: 528,
     height: 747,
   })
-  expect(correctedSize(INITIAL_QUAD, portrait, "letter")).toEqual({
+  expect(correctedSize(INITIAL_QUAD, portrait, "letter-portrait")).toEqual({
     width: 528,
     height: 683,
   })
@@ -90,4 +91,23 @@ it("interpolates partial alpha without blending hidden RGB into visible colors",
   const result = warpPerspective(source, full, { width: 3, height: 2 })
   const pixels = [0, 0, 0, 0, 20, 150, 240, 128, 20, 150, 240, 255]
   expect(Array.from(result.data)).toEqual([...pixels, ...pixels])
+})
+
+it("lets the chosen paper orientation override a foreshortened image", () => {
+  expect(
+    correctedSize(INITIAL_QUAD, { width: 1000, height: 600 }, "a4-portrait")
+  ).toEqual({ width: 373, height: 528 })
+})
+
+it("reads only the pixel window containing the selection and repositions the corners", () => {
+  const { area, points } = selectionWindow(INITIAL_QUAD, {
+    width: 101,
+    height: 101,
+  })
+  expect(area).toEqual({ x: 6, y: 6, width: 89, height: 89 })
+  expect(points).toEqual(full)
+  expect(selectionWindow(full, { width: 1, height: 1 })).toEqual({
+    area: { x: 0, y: 0, width: 1, height: 1 },
+    points: full,
+  })
 })

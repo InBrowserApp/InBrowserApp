@@ -14,6 +14,8 @@
   "result": "Imagen corregida",
   "ratio": "Relación de aspecto",
   "auto": "Estimar según las esquinas",
+  "portrait": "Vertical",
+  "landscape": "Horizontal",
   "format": "Formato de archivo",
   "download": "Descargar {format}",
   "exporting": "Preparando la descarga…",

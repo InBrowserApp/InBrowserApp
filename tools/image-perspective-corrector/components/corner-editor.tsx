@@ -39,7 +39,13 @@ export function CornerEditor({
 }) {
   const stage = useRef<HTMLDivElement>(null)
   const canvas = useRef<HTMLCanvasElement>(null)
-  const drag = useRef<{ id: number; offset: Point } | null>(null)
+  const drag = useRef<{
+    id: number
+    offset: Point
+    start: Point
+    moved: boolean
+    selected: boolean
+  } | null>(null)
   const help = useId()
   const labels = [m.topLeft, m.topRight, m.bottomRight, m.bottomLeft]
   const aspect = input.width / input.height
@@ -63,6 +69,9 @@ export function CornerEditor({
     drag.current = {
       id: event.pointerId,
       offset: { x: current.x - point.x, y: current.y - point.y },
+      start: { x: event.clientX, y: event.clientY },
+      moved: false,
+      selected: selected === corner,
     }
     event.currentTarget.setPointerCapture(event.pointerId)
     onSelect(corner)
@@ -71,11 +80,27 @@ export function CornerEditor({
   function dragCorner(corner: Corner, event: PointerEvent<HTMLButtonElement>) {
     const active = drag.current
     if (active?.id !== event.pointerId) return
+    if (
+      !active.moved &&
+      Math.hypot(
+        event.clientX - active.start.x,
+        event.clientY - active.start.y
+      ) < 4
+    )
+      return
+    active.moved = true
     const point = position(event.clientX, event.clientY)
     onMove(corner, {
       x: point.x + active.offset.x,
       y: point.y + active.offset.y,
     })
+  }
+
+  function finishDrag(corner: Corner, event: PointerEvent<HTMLButtonElement>) {
+    const active = drag.current
+    if (active?.id === event.pointerId && active.selected && !active.moved) {
+      onMove(corner, position(event.clientX, event.clientY))
+    }
   }
 
   function moveWithKey(
@@ -157,6 +182,7 @@ export function CornerEditor({
               onClick={() => onSelect(corner)}
               onPointerDown={(event) => startDrag(corner, event)}
               onPointerMove={(event) => dragCorner(corner, event)}
+              onPointerUp={(event) => finishDrag(corner, event)}
               onLostPointerCapture={() => {
                 drag.current = null
               }}

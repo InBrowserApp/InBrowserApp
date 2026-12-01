@@ -14,6 +14,8 @@
   "result": "Immagine corretta",
   "ratio": "Proporzioni",
   "auto": "Stima dagli angoli",
+  "portrait": "Verticale",
+  "landscape": "Orizzontale",
   "format": "Formato del file",
   "download": "Scarica {format}",
   "exporting": "Preparazione del download…",

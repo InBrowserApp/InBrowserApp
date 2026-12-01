@@ -14,6 +14,8 @@
   "result": "Korrigert bilde",
   "ratio": "Sideforhold",
   "auto": "Anslå ut fra hjørnene",
+  "portrait": "Stående",
+  "landscape": "Liggende",
   "format": "Filformat",
   "download": "Last ned {format}",
   "exporting": "Klargjør nedlasting…",

@@ -14,6 +14,8 @@
   "result": "תמונה מתוקנת",
   "ratio": "יחס ממדים",
   "auto": "הערכה לפי הפינות",
+  "portrait": "לאורך",
+  "landscape": "לרוחב",
   "format": "פורמט קובץ",
   "download": "הורדת {format}",
   "exporting": "הקובץ בהכנה להורדה…",

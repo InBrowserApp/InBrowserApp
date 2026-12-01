@@ -2,8 +2,15 @@ export type Point = { x: number; y: number }
 export type Quad = [Point, Point, Point, Point]
 export type Corner = 0 | 1 | 2 | 3
 export type Size = { width: number; height: number }
+export type Rect = Size & Point
 export type Pixels = Size & { data: Uint8ClampedArray<ArrayBuffer> }
-export type Shape = "auto" | "a4" | "letter" | "square"
+export type Shape =
+  | "auto"
+  | "a4-portrait"
+  | "a4-landscape"
+  | "letter-portrait"
+  | "letter-landscape"
+  | "square"
 
 export const INITIAL_QUAD: Quad = [
   { x: 0.06, y: 0.06 },
@@ -12,7 +19,13 @@ export const INITIAL_QUAD: Quad = [
   { x: 0.06, y: 0.94 },
 ]
 
-const ratios = { a4: 210 / 297, letter: 8.5 / 11, square: 1 }
+const ratios = {
+  "a4-portrait": 210 / 297,
+  "a4-landscape": 297 / 210,
+  "letter-portrait": 8.5 / 11,
+  "letter-landscape": 11 / 8.5,
+  square: 1,
+}
 const unit = (value: number) => Math.min(1, Math.max(0, value))
 
 export function moveCorner(quad: Quad, index: Corner, point: Point): Quad {
@@ -34,7 +47,7 @@ export function correctedSize(quad: Quad, image: Size, shape: Shape): Size {
   let width = Math.max(edge(tl, tr), edge(bl, br))
   let height = Math.max(edge(tl, bl), edge(tr, br))
   if (shape !== "auto") {
-    const ratio = width > height ? 1 / ratios[shape] : ratios[shape]
+    const ratio = ratios[shape]
     height = Math.min(height, width / ratio)
     width = height * ratio
   }
@@ -50,6 +63,25 @@ export function fitSize(size: Size, longestEdge: number): Size {
     width: Math.max(2, Math.round(size.width * scale)),
     height: Math.max(2, Math.round(size.height * scale)),
   }
+}
+
+export function selectionWindow(
+  quad: Quad,
+  image: Size
+): { area: Rect; points: Quad } {
+  const maxX = image.width - 1
+  const maxY = image.height - 1
+  const xs = quad.map((point) => point.x * maxX)
+  const ys = quad.map((point) => point.y * maxY)
+  const x = Math.floor(Math.min(...xs))
+  const y = Math.floor(Math.min(...ys))
+  const width = Math.ceil(Math.max(...xs)) - x + 1
+  const height = Math.ceil(Math.max(...ys)) - y + 1
+  const points = quad.map((point) => ({
+    x: width === 1 ? point.x : (point.x * maxX - x) / (width - 1),
+    y: height === 1 ? point.y : (point.y * maxY - y) / (height - 1),
+  })) as Quad
+  return { area: { x, y, width, height }, points }
 }
 
 function projection([tl, tr, br, bl]: Quad) {

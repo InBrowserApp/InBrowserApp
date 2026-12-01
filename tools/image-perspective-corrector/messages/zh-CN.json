@@ -14,6 +14,8 @@
   "result": "校正后的图片",
   "ratio": "宽高比",
   "auto": "根据四角估算",
+  "portrait": "纵向",
+  "landscape": "横向",
   "format": "文件格式",
   "download": "下载 {format}",
   "exporting": "正在准备下载…",

@@ -14,6 +14,8 @@
   "result": "Gecorrigeerde afbeelding",
   "ratio": "Beeldverhouding",
   "auto": "Schatten op basis van de hoeken",
+  "portrait": "Staand",
+  "landscape": "Liggend",
   "format": "Bestandsindeling",
   "download": "{format} downloaden",
   "exporting": "Download voorbereiden…",

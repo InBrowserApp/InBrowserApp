@@ -14,6 +14,8 @@
   "result": "Düzeltilmiş görüntü",
   "ratio": "En boy oranı",
   "auto": "Köşelerden tahmin et",
+  "portrait": "Dikey",
+  "landscape": "Yatay",
   "format": "Dosya biçimi",
   "download": "{format} indir",
   "exporting": "Dosya indirmeye hazırlanıyor…",

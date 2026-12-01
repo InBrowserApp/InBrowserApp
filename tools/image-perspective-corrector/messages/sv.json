@@ -14,6 +14,8 @@
   "result": "Korrigerad bild",
   "ratio": "Bildförhållande",
   "auto": "Uppskatta från hörnen",
+  "portrait": "Stående",
+  "landscape": "Liggande",
   "format": "Filformat",
   "download": "Ladda ned {format}",
   "exporting": "Förbereder nedladdning…",

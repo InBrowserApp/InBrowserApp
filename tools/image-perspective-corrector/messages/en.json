@@ -14,6 +14,8 @@
   "result": "Corrected image",
   "ratio": "Aspect ratio",
   "auto": "Estimate from corners",
+  "portrait": "Portrait",
+  "landscape": "Landscape",
   "format": "File format",
   "download": "Download {format}",
   "exporting": "Preparing download…",

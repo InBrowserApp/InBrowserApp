@@ -14,6 +14,8 @@
   "result": "補正後の画像",
   "ratio": "縦横比",
   "auto": "四隅から推定",
+  "portrait": "縦",
+  "landscape": "横",
   "format": "ファイル形式",
   "download": "{format} をダウンロード",
   "exporting": "ダウンロードを準備しています…",

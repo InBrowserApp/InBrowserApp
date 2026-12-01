@@ -14,6 +14,8 @@
   "result": "Gambar hasil koreksi",
   "ratio": "Rasio aspek",
   "auto": "Perkirakan dari sudut",
+  "portrait": "Potret",
+  "landscape": "Lanskap",
   "format": "Format berkas",
   "download": "Unduh {format}",
   "exporting": "Menyiapkan unduhan…",
