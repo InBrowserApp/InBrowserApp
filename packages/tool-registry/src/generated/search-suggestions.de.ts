@@ -1383,6 +1383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "Tilgungsrechner für Kredite",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "Lokales Schriftartenbuch",
     slug: "local-font-book",

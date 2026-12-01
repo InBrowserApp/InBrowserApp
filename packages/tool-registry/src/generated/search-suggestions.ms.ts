@@ -1383,6 +1383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "Kalkulator Bayaran Balik Pinjaman",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "Katalog fon tempatan",
     slug: "local-font-book",

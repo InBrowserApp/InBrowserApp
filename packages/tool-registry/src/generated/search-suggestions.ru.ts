@@ -1383,6 +1383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "Кредитный калькулятор с графиком платежей",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "Каталог локальных шрифтов",
     slug: "local-font-book",

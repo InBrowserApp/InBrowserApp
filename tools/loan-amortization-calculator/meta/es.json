@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de amortización de préstamos",
+  "description": "Calcula las cuotas mensuales de un préstamo con cuota fija o amortización de capital constante. Consulta los intereses totales y el saldo pendiente de cada mes, y descarga el cuadro de amortización."
+}

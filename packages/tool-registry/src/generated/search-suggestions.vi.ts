@@ -1383,6 +1383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "Công cụ tính lịch trả nợ khoản vay",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "Sổ tay phông chữ cục bộ",
     slug: "local-font-book",

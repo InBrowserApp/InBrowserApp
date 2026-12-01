@@ -1383,6 +1383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "מחשבון החזר הלוואה",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "קטלוג גופנים מקומיים",
     slug: "local-font-book",

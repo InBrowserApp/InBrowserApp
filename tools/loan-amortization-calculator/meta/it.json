@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dell’ammortamento di un prestito",
+  "description": "Calcola le rate mensili di un prestito a rata fissa o a quota capitale costante. Esamina gli interessi totali e il debito residuo di ogni mese e scarica il piano di ammortamento."
+}

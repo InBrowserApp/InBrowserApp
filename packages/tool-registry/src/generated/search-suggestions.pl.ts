@@ -1383,6 +1383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "Kalkulator rat kredytu",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "Katalog lokalnych fontów",
     slug: "local-font-book",

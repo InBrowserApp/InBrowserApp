@@ -1383,6 +1383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "Kalkulator Angsuran Pinjaman",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "Katalog font lokal",
     slug: "local-font-book",

@@ -295,6 +295,7 @@ catalog:
   cronstrue: ^3.41.0
   crypto-js: ^4.2.0
   curlconverter: ^4.12.0
+  decimal.js: 10.6.0
   dependency-cruiser: ^18.8.0
   dicom-parser: ^1.8.21
   diff: ^9.0.0
