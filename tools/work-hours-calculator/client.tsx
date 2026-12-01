@@ -147,11 +147,11 @@ function WorkHoursCalculator({
             return (
               <div
                 key={index}
-                className={`grid grid-cols-2 items-center gap-x-3 gap-y-2 py-3 sm:grid-cols-6 lg:gap-x-4 ${desktopColumns}`}
+                className={`grid grid-cols-2 items-center gap-x-3 gap-y-2 py-3 min-[480px]:grid-cols-6 lg:gap-x-4 ${desktopColumns}`}
               >
                 <span
                   id={`${rowId}-day`}
-                  className="font-medium sm:col-span-3 lg:col-span-1"
+                  className="font-medium min-[480px]:col-span-3 lg:col-span-1"
                 >
                   {day}
                 </span>
@@ -165,7 +165,7 @@ function WorkHoursCalculator({
                   return (
                     <div
                       key={field}
-                      className="min-w-0 sm:col-span-2 lg:col-span-1"
+                      className="min-w-0 self-start min-[480px]:col-span-2 lg:col-span-1"
                     >
                       <label
                         htmlFor={inputId}
@@ -180,7 +180,11 @@ function WorkHoursCalculator({
                         inputMode={isBreak ? "numeric" : undefined}
                         placeholder={isBreak ? hours.format(0) : undefined}
                         dir="ltr"
-                        className="min-w-0 tabular-nums"
+                        className={
+                          isBreak
+                            ? "tabular-nums"
+                            : "tabular-nums max-[374px]:px-1.5 dark:[color-scheme:dark]"
+                        }
                         value={shift[field]}
                         aria-labelledby={`${rowId}-day ${inputId}-label`}
                         aria-invalid={invalid || undefined}
@@ -206,7 +210,7 @@ function WorkHoursCalculator({
                     </div>
                   )
                 })}
-                <span className="col-start-2 row-start-1 text-end text-sm font-semibold tabular-nums sm:col-span-3 sm:col-start-4 lg:col-span-1 lg:col-start-auto lg:row-start-auto">
+                <span className="col-start-2 row-start-1 text-end text-sm font-semibold tabular-nums min-[480px]:col-span-3 min-[480px]:col-start-4 lg:col-span-1 lg:col-start-auto lg:row-start-auto">
                   <span className="sr-only">{messages.worked} </span>
                   {result.status === "complete" ? (
                     <bdi>{formatDuration(result.minutes)}</bdi>
