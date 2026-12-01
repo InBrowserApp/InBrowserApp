@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "الدقة الأفقية (px)",
+  "verticalResolution": "الدقة العمودية (px)",
+  "commonResolutions": "دقات عرض شائعة",
+  "diagonal": "قطر الشاشة",
+  "diagonalUnit": "وحدة قياس القطر",
+  "inches": "بوصة",
+  "centimeters": "سنتيمتر",
+  "resolutionError": "أدخل عددًا صحيحًا من البكسلات أكبر من صفر.",
+  "diagonalError": "أدخل طول قطر أكبر من صفر.",
+  "pixelDensity": "كثافة البكسل",
+  "screenWidth": "عرض الشاشة",
+  "screenHeight": "ارتفاع الشاشة",
+  "aspectRatio": "نسبة العرض إلى الارتفاع",
+  "pixelPitch": "تباعد البكسل",
+  "emptyResult": "أدخل الدقة والقطر لحساب أبعاد الشاشة."
+}

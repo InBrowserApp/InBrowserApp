@@ -2258,6 +2258,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-recorder",
   },
   {
+    category: "misc",
+    name: "Beräkna skärmstorlek och pixeltäthet",
+    slug: "screen-size-ppi-calculator",
+  },
+  {
     category: "crypto",
     name: "scrypt-nyckelhärledning",
     slug: "scrypt-key-derivation",

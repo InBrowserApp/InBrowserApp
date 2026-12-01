@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "水平解析度（px）",
+  "verticalResolution": "垂直解析度（px）",
+  "commonResolutions": "常見解析度",
+  "diagonal": "螢幕對角線",
+  "diagonalUnit": "對角線單位",
+  "inches": "英吋",
+  "centimeters": "公分",
+  "resolutionError": "請輸入正整數像素數。",
+  "diagonalError": "請輸入大於零的對角線長度。",
+  "pixelDensity": "像素密度",
+  "screenWidth": "螢幕寬度",
+  "screenHeight": "螢幕高度",
+  "aspectRatio": "寬高比",
+  "pixelPitch": "像素間距",
+  "emptyResult": "輸入解析度和對角線尺寸以計算螢幕大小。"
+}

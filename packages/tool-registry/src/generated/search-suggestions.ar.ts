@@ -2258,6 +2258,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-recorder",
   },
   {
+    category: "misc",
+    name: "حاسبة أبعاد الشاشة وكثافة البكسل (PPI)",
+    slug: "screen-size-ppi-calculator",
+  },
+  {
     category: "crypto",
     name: "اشتقاق مفاتيح scrypt",
     slug: "scrypt-key-derivation",

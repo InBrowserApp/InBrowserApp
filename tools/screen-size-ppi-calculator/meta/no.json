@@ -1,0 +1,4 @@
+{
+  "name": "Beregn skjermstørrelse og pikseltetthet",
+  "description": "Oppgi oppløsning og skjermdiagonal for å beregne bredde og høyde i tommer og centimeter, pikseltetthet (PPI), sideforhold og pikselavstand."
+}

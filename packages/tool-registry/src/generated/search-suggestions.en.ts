@@ -2258,6 +2258,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-recorder",
   },
   {
+    category: "misc",
+    name: "Screen Size & PPI Calculator",
+    slug: "screen-size-ppi-calculator",
+  },
+  {
     category: "crypto",
     name: "scrypt Key Derivation",
     slug: "scrypt-key-derivation",

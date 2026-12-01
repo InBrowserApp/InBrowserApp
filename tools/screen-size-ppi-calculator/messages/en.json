@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "Horizontal resolution (px)",
+  "verticalResolution": "Vertical resolution (px)",
+  "commonResolutions": "Common resolutions",
+  "diagonal": "Screen diagonal",
+  "diagonalUnit": "Diagonal unit",
+  "inches": "Inches",
+  "centimeters": "Centimeters",
+  "resolutionError": "Enter a positive whole number of pixels.",
+  "diagonalError": "Enter a diagonal greater than zero.",
+  "pixelDensity": "Pixel density",
+  "screenWidth": "Screen width",
+  "screenHeight": "Screen height",
+  "aspectRatio": "Aspect ratio",
+  "pixelPitch": "Pixel pitch",
+  "emptyResult": "Enter the resolution and diagonal to calculate the screen size."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wymiarów ekranu i PPI",
+  "description": "Wpisz rozdzielczość i przekątną ekranu, aby obliczyć szerokość i wysokość w calach i centymetrach, gęstość pikseli (PPI), proporcje ekranu i rozstaw pikseli."
+}

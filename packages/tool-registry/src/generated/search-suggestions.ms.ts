@@ -2258,6 +2258,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-recorder",
   },
   {
+    category: "misc",
+    name: "Kalkulator Saiz Skrin dan PPI",
+    slug: "screen-size-ppi-calculator",
+  },
+  {
     category: "crypto",
     name: "Derivasi Kunci scrypt",
     slug: "scrypt-key-derivation",

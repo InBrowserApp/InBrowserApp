@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "Horizontale resolutie (px)",
+  "verticalResolution": "Verticale resolutie (px)",
+  "commonResolutions": "Gangbare resoluties",
+  "diagonal": "Schermdiagonaal",
+  "diagonalUnit": "Eenheid van de diagonaal",
+  "inches": "Inches",
+  "centimeters": "Centimeters",
+  "resolutionError": "Vul een positief geheel aantal pixels in.",
+  "diagonalError": "Vul een diagonaal groter dan nul in.",
+  "pixelDensity": "Pixeldichtheid",
+  "screenWidth": "Schermbreedte",
+  "screenHeight": "Schermhoogte",
+  "aspectRatio": "Beeldverhouding",
+  "pixelPitch": "Pixelafstand",
+  "emptyResult": "Vul de resolutie en diagonaal in om de schermgrootte te berekenen."
+}

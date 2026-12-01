@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "Horisontell upplösning (px)",
+  "verticalResolution": "Vertikal upplösning (px)",
+  "commonResolutions": "Vanliga upplösningar",
+  "diagonal": "Skärmdiagonal",
+  "diagonalUnit": "Enhet för diagonalen",
+  "inches": "Tum",
+  "centimeters": "Centimeter",
+  "resolutionError": "Ange ett positivt helt antal pixlar.",
+  "diagonalError": "Ange en diagonal som är större än noll.",
+  "pixelDensity": "Pixeltäthet",
+  "screenWidth": "Skärmbredd",
+  "screenHeight": "Skärmhöjd",
+  "aspectRatio": "Bildförhållande",
+  "pixelPitch": "Pixelavstånd",
+  "emptyResult": "Ange upplösning och diagonal för att beräkna skärmstorleken."
+}

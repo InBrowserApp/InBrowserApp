@@ -41494,6 +41494,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "screen-size-ppi-calculator",
+    language: "ar",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "de",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "en",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "es",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "fr",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "he",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "hi",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "id",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "it",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "ja",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "ko",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "ms",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "nl",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "no",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "pl",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "pt",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "ru",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "sv",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "th",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "tr",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "vi",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "screen-size-ppi-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "scrypt-key-derivation",
     language: "ar",
   },

@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "רזולוציה אופקית (px)",
+  "verticalResolution": "רזולוציה אנכית (px)",
+  "commonResolutions": "רזולוציות נפוצות",
+  "diagonal": "אלכסון המסך",
+  "diagonalUnit": "יחידת מידה לאלכסון",
+  "inches": "אינצ׳ים",
+  "centimeters": "סנטימטרים",
+  "resolutionError": "הזינו מספר שלם של פיקסלים, גדול מאפס.",
+  "diagonalError": "הזינו אורך אלכסון גדול מאפס.",
+  "pixelDensity": "צפיפות פיקסלים",
+  "screenWidth": "רוחב המסך",
+  "screenHeight": "גובה המסך",
+  "aspectRatio": "יחס רוחב לגובה",
+  "pixelPitch": "מרווח פיקסלים",
+  "emptyResult": "הזינו רזולוציה ואורך אלכסון כדי לחשב את גודל המסך."
+}

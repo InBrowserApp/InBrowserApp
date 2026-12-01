@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "Yatay çözünürlük (px)",
+  "verticalResolution": "Dikey çözünürlük (px)",
+  "commonResolutions": "Yaygın çözünürlükler",
+  "diagonal": "Ekran köşegeni",
+  "diagonalUnit": "Köşegen birimi",
+  "inches": "İnç",
+  "centimeters": "Santimetre",
+  "resolutionError": "Piksel sayısı olarak pozitif bir tam sayı girin.",
+  "diagonalError": "Sıfırdan büyük bir köşegen uzunluğu girin.",
+  "pixelDensity": "Piksel yoğunluğu",
+  "screenWidth": "Ekran genişliği",
+  "screenHeight": "Ekran yüksekliği",
+  "aspectRatio": "En boy oranı",
+  "pixelPitch": "Piksel aralığı",
+  "emptyResult": "Ekran boyutunu hesaplamak için çözünürlüğü ve köşegen uzunluğunu girin."
+}

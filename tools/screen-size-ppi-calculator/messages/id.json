@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "Resolusi horizontal (px)",
+  "verticalResolution": "Resolusi vertikal (px)",
+  "commonResolutions": "Resolusi umum",
+  "diagonal": "Diagonal layar",
+  "diagonalUnit": "Satuan diagonal",
+  "inches": "Inci",
+  "centimeters": "Sentimeter",
+  "resolutionError": "Masukkan jumlah piksel sebagai bilangan bulat positif.",
+  "diagonalError": "Masukkan panjang diagonal lebih besar dari nol.",
+  "pixelDensity": "Kepadatan piksel",
+  "screenWidth": "Lebar layar",
+  "screenHeight": "Tinggi layar",
+  "aspectRatio": "Rasio aspek",
+  "pixelPitch": "Pitch piksel",
+  "emptyResult": "Masukkan resolusi dan diagonal untuk menghitung ukuran layar."
+}

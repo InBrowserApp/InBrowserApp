@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tamaño de pantalla y PPI",
+  "description": "Introduce la resolución y la diagonal de la pantalla para calcular el ancho y el alto en pulgadas y centímetros, la densidad de píxeles (PPI), la relación de aspecto y el paso de píxel."
+}
