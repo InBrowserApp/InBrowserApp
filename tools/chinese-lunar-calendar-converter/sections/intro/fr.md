@@ -10,4 +10,6 @@ Choisissez **Du lunaire au grégorien**, puis indiquez l’année, le mois et le
 
 Le convertisseur couvre les années lunaires chinoises de 1900 à 2100, soit du 31 janvier 1900 au 28 janvier 2101 dans le calendrier grégorien. Le calcul se fait par jour calendaire et donne le même résultat quel que soit le fuseau horaire de votre appareil. Les résultats suivent le calendrier luni-solaire chinois. D’autres calendriers lunaires, comme les calendriers coréen et vietnamien, peuvent attribuer une autre date au même jour.
 
+À long terme, les dates lunaires restent prévisionnelles. Lorsque la nouvelle lune survient très près de minuit, les calendriers publiés peuvent différer d’un jour. Pour le 28 septembre 2057, ce convertisseur indique le 30ᵉ jour du 8ᵉ mois lunaire. La table de l’Observatoire de Hong Kong indique le 1ᵉʳ jour du 9ᵉ mois lunaire.
+
 Pour comparer les dates publiées, consultez les [tables de conversion entre les calendriers grégorien et lunaire de l’Observatoire de Hong Kong](https://www.hko.gov.hk/en/gts/time/conversion.htm).

@@ -10,4 +10,6 @@ Kies **Maankalender → gregoriaans** en vul vervolgens het maanjaar, de maanmaa
 
 De omrekenaar ondersteunt de Chinese maanjaren 1900 tot en met 2100. Dat komt overeen met de gregoriaanse datums van 31 januari 1900 tot en met 28 januari 2101. De omrekening gebruikt kalenderdagen en geeft hetzelfde resultaat als je de tijdzone van je apparaat wijzigt. De resultaten volgen de Chinese lunisolaire kalender. Andere kalendertradities, zoals de Koreaanse en de Vietnamese maankalender, kunnen aan dezelfde dag een andere datum toekennen.
 
+Datums in de maankalender die ver in de toekomst liggen, zijn voorspellingen. Valt de nieuwe maan vlak rond middernacht, dan kunnen gepubliceerde kalenders een dag van elkaar verschillen. Voor 28 september 2057 geeft deze omrekenaar dag 30 van maanmaand 8. De tabel van het Hong Kong Observatory geeft dag 1 van maanmaand 9.
+
 Zie de [omrekentabellen van het Hong Kong Observatory voor de gregoriaanse kalender en de Chinese maankalender](https://www.hko.gov.hk/en/gts/time/conversion.htm) voor gepubliceerde referentiedatums.

@@ -50,9 +50,7 @@ function LunarCalendarConverter({
   })
   const [mode, setMode] = useState<Direction>("toLunar")
   const [gregorian, setGregorian] = useState("")
-  const [lunarYear, setLunarYear] = useState("")
-  const [lunarMonth, setLunarMonth] = useState(1)
-  const [lunarDay, setLunarDay] = useState(1)
+  const [lunarDraft, setLunarDraft] = useState({ year: "", month: 1, day: 1 })
 
   useEffect(() => {
     setGregorian(toLocalISODate(new Date()))
@@ -60,13 +58,15 @@ function LunarCalendarConverter({
 
   const toLunar = mode === "toLunar"
   const lunarResult = toLunar ? gregorianToLunar(gregorian) : null
-  const parsedYear = toLunar ? null : parseNumber(lunarYear, lang)
+  const parsedYear = toLunar ? null : parseNumber(lunarDraft.year, lang)
   const year = parsedYear?.kind === "valid" ? parsedYear.value : NaN
   const months = toLunar ? [] : getLunarMonths(year)
   const selectedMonth =
-    months.find(({ month }) => month === lunarMonth) ??
-    months.find(({ month }) => month === Math.abs(lunarMonth))
-  const selectedDay = selectedMonth ? Math.min(lunarDay, selectedMonth.days) : 1
+    months.find(({ month }) => month === lunarDraft.month) ??
+    months.find(({ month }) => month === Math.abs(lunarDraft.month))
+  const selectedDay = selectedMonth
+    ? Math.min(lunarDraft.day, selectedMonth.days)
+    : 1
   const gregorianResult = selectedMonth
     ? lunarToGregorian({ year, month: selectedMonth.month, day: selectedDay })
     : null
@@ -89,9 +89,7 @@ function LunarCalendarConverter({
 
   function switchMode(value: string) {
     if (value === "toGregorian" && lunarResult) {
-      setLunarYear(number.format(lunarResult.year))
-      setLunarMonth(lunarResult.month)
-      setLunarDay(lunarResult.day)
+      setLunarDraft({ ...lunarResult, year: number.format(lunarResult.year) })
     } else if (value === "toLunar" && gregorianResult) {
       setGregorian(gregorianResult)
     }
@@ -99,9 +97,156 @@ function LunarCalendarConverter({
   }
 
   const resultLabel = toLunar ? messages.lunarDate : messages.gregorianDate
-  const result = lunarResult ? formatLunar(lunarResult) : gregorianResult
+  const copyValue = lunarResult ? formatLunar(lunarResult) : gregorianResult
   const dateInvalid = gregorian !== "" && lunarResult === null
-  const yearInvalid = lunarYear.trim() !== "" && months.length === 0
+  const yearInvalid = lunarDraft.year.trim() !== "" && months.length === 0
+
+  const panel = (
+    <>
+      {toLunar ? (
+        <div className="grid min-w-0 content-start gap-2">
+          <Label htmlFor={id + "-date"}>{messages.gregorianDate}</Label>
+          <div className="flex flex-wrap items-center gap-2">
+            <Input
+              id={id + "-date"}
+              className="h-11 flex-1 basis-36 scheme-light dark:scheme-dark"
+              dir="ltr"
+              type="date"
+              min={MIN_GREGORIAN_DATE}
+              max={MAX_GREGORIAN_DATE}
+              value={gregorian}
+              aria-invalid={dateInvalid || undefined}
+              aria-describedby={id + "-range"}
+              onChange={(event) => setGregorian(event.currentTarget.value)}
+            />
+            <Button
+              type="button"
+              variant="outline"
+              className="h-11"
+              onClick={() => setGregorian(toLocalISODate(new Date()))}
+            >
+              {messages.today}
+            </Button>
+          </div>
+          <p
+            id={id + "-range"}
+            className={
+              dateInvalid ? "text-destructive" : "text-muted-foreground"
+            }
+          >
+            {messages.gregorianRange
+              .replace("{start}", formatGregorian(MIN_GREGORIAN_DATE))
+              .replace("{end}", formatGregorian(MAX_GREGORIAN_DATE))}
+          </p>
+        </div>
+      ) : (
+        <div className="grid min-w-0 content-start gap-2">
+          <div className="grid gap-3 min-[400px]:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] sm:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)_minmax(0,1fr)]">
+            <div className="col-span-full grid min-w-0 content-start gap-2 sm:col-span-1">
+              <Label htmlFor={id + "-year"}>{messages.year}</Label>
+              <Input
+                id={id + "-year"}
+                className="h-11"
+                dir="ltr"
+                inputMode="numeric"
+                value={lunarDraft.year}
+                aria-invalid={yearInvalid || undefined}
+                aria-describedby={id + "-year-range"}
+                onChange={(event) =>
+                  setLunarDraft({
+                    ...lunarDraft,
+                    year: event.currentTarget.value,
+                  })
+                }
+              />
+            </div>
+            <div className="grid min-w-0 content-start gap-2">
+              <Label htmlFor={id + "-month"}>{messages.month}</Label>
+              <select
+                id={id + "-month"}
+                className={selectClass}
+                disabled={!selectedMonth}
+                value={selectedMonth?.month ?? ""}
+                onChange={(event) => {
+                  setLunarDraft({
+                    ...lunarDraft,
+                    month: Number(event.currentTarget.value),
+                    day: selectedDay,
+                  })
+                }}
+              >
+                {months.map(({ month }) => (
+                  <option key={month} value={month}>
+                    {monthLabel(month)}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <div className="grid min-w-0 content-start gap-2">
+              <Label htmlFor={id + "-day"}>{messages.day}</Label>
+              <select
+                id={id + "-day"}
+                className={selectClass}
+                disabled={!selectedMonth}
+                value={selectedMonth ? selectedDay : ""}
+                onChange={(event) =>
+                  setLunarDraft({
+                    ...lunarDraft,
+                    day: Number(event.currentTarget.value),
+                  })
+                }
+              >
+                {Array.from(
+                  { length: selectedMonth?.days ?? 0 },
+                  (_, index) => (
+                    <option key={index + 1} value={index + 1}>
+                      {number.format(index + 1)}
+                    </option>
+                  )
+                )}
+              </select>
+            </div>
+          </div>
+          <p
+            id={id + "-year-range"}
+            className={
+              yearInvalid ? "text-destructive" : "text-muted-foreground"
+            }
+          >
+            {messages.yearRange
+              .replace("{start}", number.format(MIN_LUNAR_YEAR))
+              .replace("{end}", number.format(MAX_LUNAR_YEAR))}
+          </p>
+        </div>
+      )}
+
+      <div className="flex min-w-0 flex-wrap items-center justify-between gap-3 rounded-lg border bg-muted/40 p-4">
+        <div className="min-w-0">
+          <p className="font-medium text-muted-foreground">{resultLabel}</p>
+          <output
+            aria-label={resultLabel}
+            className="mt-1 block text-xl font-semibold tabular-nums sm:text-2xl"
+          >
+            {gregorianResult
+              ? formatGregorian(gregorianResult)
+              : (copyValue ?? "—")}
+          </output>
+          {gregorianResult && (
+            <bdi className="mt-1 block text-muted-foreground tabular-nums">
+              {gregorianResult}
+            </bdi>
+          )}
+        </div>
+        <ToolCopyButton
+          value={copyValue ?? ""}
+          copyLabel={messages.copy}
+          copiedLabel={messages.copied}
+          disabled={!copyValue}
+          variant="ghost"
+        />
+      </div>
+    </>
+  )
 
   return (
     <Tabs
@@ -115,148 +260,22 @@ function LunarCalendarConverter({
           <TabsTrigger
             key={value}
             value={value}
-            className="min-h-10 min-w-0 py-2 text-center whitespace-normal"
+            className="min-h-10 min-w-0 py-2 text-center whitespace-normal data-[state=active]:font-semibold"
           >
             {messages[value]}
           </TabsTrigger>
         ))}
       </TabsList>
-      <TabsContent
-        value={mode}
-        className="grid gap-5 rounded-xl border bg-card p-4 sm:p-6 lg:grid-cols-2"
-      >
-        {toLunar ? (
-          <div className="grid min-w-0 content-start gap-2">
-            <Label htmlFor={id + "-date"}>{messages.gregorianDate}</Label>
-            <div className="flex flex-wrap items-center gap-2">
-              <Input
-                id={id + "-date"}
-                className="h-11 flex-1 basis-36 scheme-light dark:scheme-dark"
-                dir="ltr"
-                type="date"
-                min={MIN_GREGORIAN_DATE}
-                max={MAX_GREGORIAN_DATE}
-                value={gregorian}
-                aria-invalid={dateInvalid || undefined}
-                aria-describedby={id + "-range"}
-                onChange={(event) => setGregorian(event.currentTarget.value)}
-              />
-              <Button
-                type="button"
-                variant="outline"
-                className="h-11"
-                onClick={() => setGregorian(toLocalISODate(new Date()))}
-              >
-                {messages.today}
-              </Button>
-            </div>
-            <p
-              id={id + "-range"}
-              className={
-                dateInvalid ? "text-destructive" : "text-muted-foreground"
-              }
-            >
-              {messages.gregorianRange
-                .replace("{start}", formatGregorian(MIN_GREGORIAN_DATE))
-                .replace("{end}", formatGregorian(MAX_GREGORIAN_DATE))}
-            </p>
-          </div>
-        ) : (
-          <div className="grid min-w-0 content-start gap-2">
-            <div className="grid grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] gap-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)_minmax(0,1fr)]">
-              <div className="col-span-full grid min-w-0 content-start gap-2 sm:col-span-1">
-                <Label htmlFor={id + "-year"}>{messages.year}</Label>
-                <Input
-                  id={id + "-year"}
-                  className="h-11"
-                  dir="ltr"
-                  inputMode="numeric"
-                  value={lunarYear}
-                  aria-invalid={yearInvalid || undefined}
-                  aria-describedby={id + "-year-range"}
-                  onChange={(event) => setLunarYear(event.currentTarget.value)}
-                />
-              </div>
-              <div className="grid min-w-0 content-start gap-2">
-                <Label htmlFor={id + "-month"}>{messages.month}</Label>
-                <select
-                  id={id + "-month"}
-                  className={selectClass}
-                  disabled={!selectedMonth}
-                  value={selectedMonth?.month ?? ""}
-                  onChange={(event) => {
-                    setLunarMonth(Number(event.currentTarget.value))
-                    setLunarDay(selectedDay)
-                  }}
-                >
-                  {months.map(({ month }) => (
-                    <option key={month} value={month}>
-                      {monthLabel(month)}
-                    </option>
-                  ))}
-                </select>
-              </div>
-              <div className="grid min-w-0 content-start gap-2">
-                <Label htmlFor={id + "-day"}>{messages.day}</Label>
-                <select
-                  id={id + "-day"}
-                  className={selectClass}
-                  disabled={!selectedMonth}
-                  value={selectedMonth ? selectedDay : ""}
-                  onChange={(event) =>
-                    setLunarDay(Number(event.currentTarget.value))
-                  }
-                >
-                  {Array.from(
-                    { length: selectedMonth?.days ?? 0 },
-                    (_, index) => (
-                      <option key={index + 1} value={index + 1}>
-                        {number.format(index + 1)}
-                      </option>
-                    )
-                  )}
-                </select>
-              </div>
-            </div>
-            <p
-              id={id + "-year-range"}
-              className={
-                yearInvalid ? "text-destructive" : "text-muted-foreground"
-              }
-            >
-              {messages.yearRange
-                .replace("{start}", number.format(MIN_LUNAR_YEAR))
-                .replace("{end}", number.format(MAX_LUNAR_YEAR))}
-            </p>
-          </div>
-        )}
-
-        <div className="flex min-w-0 flex-wrap items-center justify-between gap-3 rounded-lg border bg-muted/40 p-4">
-          <div className="min-w-0">
-            <p className="font-medium text-muted-foreground">{resultLabel}</p>
-            <output
-              aria-label={resultLabel}
-              className="mt-1 block text-xl font-semibold tabular-nums sm:text-2xl"
-            >
-              {gregorianResult
-                ? formatGregorian(gregorianResult)
-                : (result ?? "—")}
-            </output>
-            {gregorianResult && (
-              <bdi className="mt-1 block text-muted-foreground tabular-nums">
-                {gregorianResult}
-              </bdi>
-            )}
-          </div>
-          <ToolCopyButton
-            value={result ?? ""}
-            copyLabel={messages.copy}
-            copiedLabel={messages.copied}
-            disabled={!result}
-            variant="ghost"
-          />
-        </div>
-      </TabsContent>
+      {directions.map((value) => (
+        <TabsContent
+          key={value}
+          value={value}
+          tabIndex={-1}
+          className="grid gap-5 rounded-xl border bg-card p-4 sm:p-6 lg:grid-cols-2"
+        >
+          {value === mode && panel}
+        </TabsContent>
+      ))}
     </Tabs>
   )
 }

@@ -10,4 +10,6 @@ Wähle **Mondkalender → Gregorianisch** und gib Mondjahr, Mondmonat und Tag ei
 
 Der Umrechner deckt die chinesischen Mondjahre 1900 bis einschließlich 2100 ab. Im gregorianischen Kalender entspricht das dem Zeitraum vom 31. Januar 1900 bis zum 28. Januar 2101. Die Umrechnung verwendet Kalendertage und bleibt beim Wechsel der Gerätezeitzone gleich. Sie folgt dem chinesischen Lunisolarkalender. Andere Kalendertraditionen, etwa der koreanische und der vietnamesische Mondkalender, können denselben Kalendertag anders datieren.
 
+Monddaten in ferner Zukunft beruhen auf Vorhersagen. Fällt ein Neumond sehr nah an Mitternacht, können veröffentlichte Kalender um einen Tag voneinander abweichen. Für den 28. September 2057 zeigt dieser Umrechner den 30. Tag des 8. Mondmonats an. Die Tabelle des Hong Kong Observatory nennt den 1. Tag des 9. Mondmonats.
+
 Veröffentlichte Vergleichsdaten findest du in den [Umrechnungstabellen des Hong Kong Observatory für den gregorianischen Kalender und den chinesischen Mondkalender](https://www.hko.gov.hk/en/gts/time/conversion.htm).

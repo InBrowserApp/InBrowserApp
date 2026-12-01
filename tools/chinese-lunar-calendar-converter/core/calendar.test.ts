@@ -11,6 +11,8 @@ test.each([
   ["2025-06-25", { year: 2025, month: 6, day: 1 }],
   ["2025-07-25", { year: 2025, month: -6, day: 1 }],
   ["2033-12-22", { year: 2033, month: -11, day: 1 }],
+  // The documented near-midnight prediction differs from the HKO table.
+  ["2057-09-28", { year: 2057, month: 8, day: 30 }],
   ["2101-01-28", { year: 2100, month: 12, day: 29 }],
 ])("converts %s both ways", (gregorian, lunar) => {
   expect(gregorianToLunar(gregorian)).toEqual(lunar)

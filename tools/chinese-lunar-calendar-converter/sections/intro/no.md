@@ -10,4 +10,6 @@ Velg **Månekalender → gregoriansk** og oppgi måneår, månemåned og dag. Hv
 
 Verktøyet dekker de kinesiske måneårene fra 1900 til og med 2100. Det tilsvarer gregorianske datoer fra 31. januar 1900 til og med 28. januar 2101. Omregningen bruker kalenderdager og gir samme resultat når du endrer tidssonen på enheten. Resultatet følger den kinesiske lunisolare kalenderen. Andre kalendertradisjoner, blant annet den koreanske og den vietnamesiske månekalenderen, kan gi samme kalenderdag en annen dato.
 
+Månedatoer langt fram i tid bygger på prognoser. Når nymånen inntreffer svært nær midnatt, kan publiserte kalendere avvike med én dag. For 28. september 2057 viser omregneren dag 30 i månemåned 8. Tabellen fra Hong Kong Observatory viser dag 1 i månemåned 9.
+
 Publiserte referansedatoer finner du i [Hong Kong Observatorys omregningstabeller for den gregorianske og den kinesiske månekalenderen](https://www.hko.gov.hk/en/gts/time/conversion.htm).

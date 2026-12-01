@@ -10,4 +10,6 @@ Pilih **Imlek ke Masehi**, lalu masukkan tahun, bulan, dan hari pada kalender Im
 
 Konverter ini mencakup tahun Imlek 1900 hingga 2100, yang bertepatan dengan tanggal 31 Januari 1900 hingga 28 Januari 2101 pada kalender Masehi (Gregorian). Konversi menggunakan tanggal kalender, jadi perubahan zona waktu perangkat tidak menggeser hasilnya. Hasil mengikuti kalender lunisolar Tionghoa. Kalender tradisional lain seperti kalender lunar Korea dan Vietnam dapat memberikan tanggal lunar yang berbeda untuk hari yang sama.
 
+Tanggal lunar di masa depan yang jauh adalah hasil prediksi. Jika bulan baru terjadi sangat dekat dengan tengah malam, tanggal pada kalender yang diterbitkan bisa berbeda satu hari. Untuk 28 September 2057, konverter ini memberikan hasil hari ke-30 bulan ke-8 Imlek. Tabel Observatorium Hong Kong mencatat hari pertama bulan ke-9.
+
 Untuk mencocokkan hasil dengan data yang diterbitkan, lihat [tabel konversi kalender Gregorian dan lunar dari Observatorium Hong Kong](https://www.hko.gov.hk/en/gts/time/conversion.htm).

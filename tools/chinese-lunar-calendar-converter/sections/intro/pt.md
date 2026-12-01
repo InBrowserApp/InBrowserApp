@@ -10,4 +10,6 @@ Escolha **Lunar para gregoriano** e informe o ano, o mês e o dia lunares. Para 
 
 O conversor abrange os anos lunares chineses de 1900 a 2100, correspondentes às datas gregorianas de 31 de janeiro de 1900 a 28 de janeiro de 2101. A conversão considera o dia do calendário e dá o mesmo resultado em qualquer fuso horário do dispositivo. Os resultados seguem o calendário lunissolar chinês. Outras tradições, como as dos calendários lunares coreano e vietnamita, podem atribuir outra data ao mesmo dia.
 
+As datas lunares de um futuro distante são previsões. Quando a Lua nova ocorre muito perto da meia-noite, os calendários publicados podem divergir em um dia. Para 28 de setembro de 2057, este conversor indica o dia 30 do mês lunar 8. A tabela do Observatório de Hong Kong indica o dia 1 do mês lunar 9.
+
 Para comparar as datas publicadas, consulte as [tabelas de conversão entre os calendários gregoriano e lunar do Observatório de Hong Kong](https://www.hko.gov.hk/en/gts/time/conversion.htm).

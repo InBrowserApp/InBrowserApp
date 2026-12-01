@@ -10,4 +10,6 @@ Choose **Lunar to Gregorian**, then enter the lunar year, month, and day. For a 
 
 The converter covers Chinese lunar years 1900 through 2100, corresponding to Gregorian dates from January 31, 1900 to January 28, 2101. It treats a date as a calendar day, so changing your device time zone does not shift the conversion. The results follow the Chinese lunisolar calendar. Other traditions, including the Korean and Vietnamese lunar calendars, can assign a different date to the same day.
 
+Far-future lunar dates are predictions. When a new moon falls very close to midnight, published calendars may differ by one day. For September 28, 2057, this converter gives lunar month 8, day 30. The Hong Kong Observatory table gives lunar month 9, day 1.
+
 For published comparison dates, see the [Hong Kong Observatory’s Gregorian–Lunar Calendar Conversion Tables](https://www.hko.gov.hk/en/gts/time/conversion.htm).
