@@ -22,7 +22,7 @@
   "result": "Rekod DNS TXT",
   "name": "Nama",
   "value": "Nilai",
-  "relativeName": "Jika penyedia DNS menambah nama domain secara automatik, masukkan _dmarc sahaja sebagai nama.",
+  "relativeName": "Jika penyedia DNS menambah nama zon secara automatik, gugurkan akhiran itu daripada nama rekod.",
   "copyName": "Salin nama",
   "copyValue": "Salin nilai",
   "copied": "Disalin",

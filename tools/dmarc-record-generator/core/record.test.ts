@@ -91,3 +91,19 @@ test.each([
     expect(result.value).toBe("")
   }
 )
+
+test("keeps escaped mailto recipients intact and accepts percent in bare addresses", () => {
+  const result = generateRecord({
+    ...defaults,
+    domain: "news.example.com",
+    reports: "mailto:ops%25s@example.com, Ops%Team@example.com",
+  })
+  expect(result.name).toBe("_dmarc.news.example.com")
+  expect(result.value).toBe(
+    "v=DMARC1; p=none; rua=mailto:ops%25s@example.com,mailto:Ops%25Team@example.com"
+  )
+  expect(
+    generateRecord({ ...defaults, reports: "mailto:ops%zz@example.com" })
+      .reportsError
+  ).toBe(true)
+})

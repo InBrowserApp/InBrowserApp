@@ -22,7 +22,7 @@
   "result": "DNS-TXT-Eintrag",
   "name": "Name",
   "value": "Wert",
-  "relativeName": "Wenn dein DNS-Anbieter die Domain automatisch anhängt, gib als Namen _dmarc ein.",
+  "relativeName": "Wenn dein DNS-Anbieter den Zonennamen automatisch anhängt, lass dieses Suffix im Eintragsnamen weg.",
   "copyName": "Namen kopieren",
   "copyValue": "Wert kopieren",
   "copied": "Kopiert",

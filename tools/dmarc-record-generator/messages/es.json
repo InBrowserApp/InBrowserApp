@@ -22,7 +22,7 @@
   "result": "Registro TXT de DNS",
   "name": "Nombre",
   "value": "Valor",
-  "relativeName": "Si tu proveedor de DNS añade el dominio automáticamente, escribe _dmarc como nombre.",
+  "relativeName": "Si tu proveedor de DNS añade automáticamente el nombre de la zona, omite ese sufijo del nombre del registro.",
   "copyName": "Copiar nombre",
   "copyValue": "Copiar valor",
   "copied": "Copiado",

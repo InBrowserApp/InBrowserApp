@@ -22,7 +22,7 @@
   "result": "DNS-post av typen TXT",
   "name": "Navn",
   "value": "Verdi",
-  "relativeName": "Hvis DNS-leverandøren legger til domenet automatisk, skriver du _dmarc som navn.",
+  "relativeName": "Hvis DNS-leverandøren legger til sonenavnet automatisk, utelater du den delen av postnavnet.",
   "copyName": "Kopier navn",
   "copyValue": "Kopier verdi",
   "copied": "Kopiert",

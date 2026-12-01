@@ -36,7 +36,7 @@ export default function Client({ messages }: { messages: Messages }) {
   const alignments = [
     { value: "r", label: messages.relaxed },
     { value: "s", label: messages.strict },
-  ]
+  ] as const
   const fields = [
     { label: messages.name, copy: messages.copyName, value: result.name },
     { label: messages.value, copy: messages.copyValue, value: result.value },
@@ -76,9 +76,7 @@ export default function Client({ messages }: { messages: Messages }) {
               value={settings.policy}
               options={policies}
               describedBy={`${id}-policy-help`}
-              onChange={(value) =>
-                update("policy", value as Settings["policy"])
-              }
+              onChange={(value) => update("policy", value)}
             />
             <p
               id={`${id}-policy-help`}
@@ -128,9 +126,7 @@ export default function Client({ messages }: { messages: Messages }) {
                 label={messages.subdomains}
                 value={settings.subdomains}
                 options={[{ value: "", label: messages.inherit }, ...policies]}
-                onChange={(value) =>
-                  update("subdomains", value as Settings["subdomains"])
-                }
+                onChange={(value) => update("subdomains", value)}
               />
               <div className="grid min-w-0 gap-4 sm:grid-cols-2">
                 <SelectField
@@ -138,16 +134,14 @@ export default function Client({ messages }: { messages: Messages }) {
                   label={messages.dkim}
                   value={settings.dkim}
                   options={alignments}
-                  onChange={(value) =>
-                    update("dkim", value as Settings["dkim"])
-                  }
+                  onChange={(value) => update("dkim", value)}
                 />
                 <SelectField
                   id={`${id}-spf`}
                   label={messages.spf}
                   value={settings.spf}
                   options={alignments}
-                  onChange={(value) => update("spf", value as Settings["spf"])}
+                  onChange={(value) => update("spf", value)}
                 />
               </div>
             </div>
@@ -195,7 +189,7 @@ export default function Client({ messages }: { messages: Messages }) {
   )
 }
 
-function SelectField({
+function SelectField<Value extends string>({
   id,
   label,
   value,
@@ -205,9 +199,9 @@ function SelectField({
 }: {
   id: string
   label: string
-  value: string
-  options: { value: string; label: string }[]
-  onChange: (value: string) => void
+  value: Value
+  options: readonly { value: Value; label: string }[]
+  onChange: (value: Value) => void
   describedBy?: string
 }) {
   return (
@@ -220,7 +214,7 @@ function SelectField({
         value={value}
         aria-describedby={describedBy}
         className="h-9 w-full min-w-0 rounded-md border border-input bg-background px-2 text-base shadow-xs focus-visible:border-ring focus-visible:outline-2 focus-visible:outline-ring md:text-sm"
-        onChange={(event) => onChange(event.target.value)}
+        onChange={(event) => onChange(event.target.value as Value)}
       >
         {options.map((option) => (
           <option key={option.value} value={option.value}>

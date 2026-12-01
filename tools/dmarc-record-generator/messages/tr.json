@@ -22,7 +22,7 @@
   "result": "DNS TXT kaydı",
   "name": "Ad",
   "value": "Değer",
-  "relativeName": "DNS sağlayıcınız alan adını otomatik ekliyorsa kayıt adı olarak _dmarc girin.",
+  "relativeName": "DNS sağlayıcınız bölge adını otomatik ekliyorsa kayıt adındaki bu son eki çıkarın.",
   "copyName": "Adı kopyala",
   "copyValue": "Değeri kopyala",
   "copied": "Kopyalandı",

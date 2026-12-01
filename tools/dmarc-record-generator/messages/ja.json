@@ -22,7 +22,7 @@
   "result": "DNS TXT レコード",
   "name": "名前",
   "value": "値",
-  "relativeName": "DNS プロバイダーがドメインを自動的に追加する場合、名前には _dmarc と入力してください。",
+  "relativeName": "DNS プロバイダーがゾーン名を自動的に追加する場合は、レコード名からその接尾部分を省いてください。",
   "copyName": "名前をコピー",
   "copyValue": "値をコピー",
   "copied": "コピーしました",

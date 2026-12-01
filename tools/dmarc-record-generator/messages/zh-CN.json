@@ -22,7 +22,7 @@
   "result": "DNS TXT 记录",
   "name": "名称",
   "value": "值",
-  "relativeName": "如果 DNS 服务商自动添加域名，请将名称填写为 _dmarc。",
+  "relativeName": "如果 DNS 服务商自动添加区域名称，请从记录名称中省略该后缀。",
   "copyName": "复制名称",
   "copyValue": "复制值",
   "copied": "已复制",

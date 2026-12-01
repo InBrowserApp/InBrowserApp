@@ -22,7 +22,7 @@
   "result": "Bản ghi DNS TXT",
   "name": "Tên",
   "value": "Giá trị",
-  "relativeName": "Nếu nhà cung cấp DNS tự thêm tên miền, chỉ nhập _dmarc vào ô tên.",
+  "relativeName": "Nếu nhà cung cấp DNS tự thêm tên vùng DNS, hãy bỏ phần đuôi đó khỏi tên bản ghi.",
   "copyName": "Sao chép tên",
   "copyValue": "Sao chép giá trị",
   "copied": "Đã sao chép",

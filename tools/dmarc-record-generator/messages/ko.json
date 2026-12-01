@@ -22,7 +22,7 @@
   "result": "DNS TXT 레코드",
   "name": "이름",
   "value": "값",
-  "relativeName": "DNS 제공업체가 도메인을 자동으로 추가한다면 이름에 _dmarc만 입력하세요.",
+  "relativeName": "DNS 제공업체가 영역 이름을 자동으로 추가한다면 레코드 이름에서 해당 접미사를 생략하세요.",
   "copyName": "이름 복사",
   "copyValue": "값 복사",
   "copied": "복사됨",

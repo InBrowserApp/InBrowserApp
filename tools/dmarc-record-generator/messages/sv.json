@@ -22,7 +22,7 @@
   "result": "DNS-post av typen TXT",
   "name": "Namn",
   "value": "Värde",
-  "relativeName": "Om din DNS-leverantör lägger till domännamnet automatiskt anger du _dmarc som namn.",
+  "relativeName": "Om DNS-leverantören lägger till zonnamnet automatiskt utelämnar du det suffixet från postens namn.",
   "copyName": "Kopiera namn",
   "copyValue": "Kopiera värde",
   "copied": "Kopierat",

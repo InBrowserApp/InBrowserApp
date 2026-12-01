@@ -22,7 +22,7 @@
   "result": "DNS TXT-record",
   "name": "Naam",
   "value": "Waarde",
-  "relativeName": "Als je DNS-provider het domein automatisch toevoegt, voer je _dmarc in als naam.",
+  "relativeName": "Als je DNS-provider de zonenaam automatisch toevoegt, laat dat achtervoegsel dan weg uit de recordnaam.",
   "copyName": "Naam kopiëren",
   "copyValue": "Waarde kopiëren",
   "copied": "Gekopieerd",

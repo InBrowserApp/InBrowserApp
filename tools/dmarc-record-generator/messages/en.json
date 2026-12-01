@@ -22,7 +22,7 @@
   "result": "DNS TXT record",
   "name": "Name",
   "value": "Value",
-  "relativeName": "If your DNS provider adds the domain automatically, enter _dmarc as the name.",
+  "relativeName": "If your DNS provider adds the zone name automatically, omit that suffix from the record name.",
   "copyName": "Copy name",
   "copyValue": "Copy value",
   "copied": "Copied",

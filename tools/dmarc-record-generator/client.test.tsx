@@ -1,10 +1,4 @@
-import {
-  cleanup,
-  fireEvent,
-  render,
-  screen,
-  within,
-} from "@testing-library/react"
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 
 import Client from "./client"
@@ -65,8 +59,14 @@ test("preserves edits and recovers both copy controls after validation errors", 
   fill(messages.reports, "")
   expect(screen.queryByText(messages.domainError)).toBeNull()
   expect(screen.getByText(messages.reportsHelp)).toBeTruthy()
-  const policy = screen.getByRole("combobox", { name: messages.policy })
-  expect(within(policy).getAllByRole("option")).toHaveLength(3)
+  expect(
+    screen.getByRole<HTMLButtonElement>("button", { name: messages.copyName })
+      .disabled
+  ).toBe(false)
+  expect(
+    screen.getByRole<HTMLButtonElement>("button", { name: messages.copyValue })
+      .disabled
+  ).toBe(false)
   expect(screen.getByText("_dmarc.example.com")).toBeTruthy()
   expect(screen.getByText("v=DMARC1; p=none")).toBeTruthy()
 })
