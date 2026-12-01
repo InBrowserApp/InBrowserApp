@@ -17,6 +17,16 @@ function cleanSvg(
     .forEach((hit) => hit.remove())
   copy.style.removeProperty("--geometry-selection")
   if (pdf) {
+    // Preserve the displayed caption widths when PDF uses different outline fonts.
+    const captionLines = copy.querySelectorAll("text > tspan")
+    element
+      .querySelectorAll<SVGTSpanElement>("text > tspan")
+      .forEach((line, index) => {
+        const length = line.getComputedTextLength()
+        if (!Number.isFinite(length) || length <= 0) return
+        captionLines[index]?.setAttribute("textLength", String(length))
+        captionLines[index]?.setAttribute("lengthAdjust", "spacingAndGlyphs")
+      })
     // PDF outlines retain the label fill. SVG text paint-order differs in PDF renderers.
     for (const text of copy.querySelectorAll("text[paint-order]")) {
       text.removeAttribute("stroke")
