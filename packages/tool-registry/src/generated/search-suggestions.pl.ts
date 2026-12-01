@@ -1348,6 +1348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "json-formatter",
   },
   {
+    category: "web",
+    name: "Generator uporządkowanych danych JSON-LD",
+    slug: "json-ld-generator",
+  },
+  {
     category: "json",
     name: "Stosowanie JSON Patch",
     slug: "json-patch-applier",

@@ -1,0 +1,4 @@
+{
+  "name": "JSON-LD 結構化資料產生器",
+  "description": "為機構、文章或導覽路徑產生 Schema.org JSON-LD。填寫範本後，即可複製結構化資料或完整的 HTML 指令碼標記。"
+}

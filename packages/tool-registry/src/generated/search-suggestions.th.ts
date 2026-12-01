@@ -1348,6 +1348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "json-formatter",
   },
   {
+    category: "web",
+    name: "เครื่องมือสร้างข้อมูลที่มีโครงสร้าง JSON-LD",
+    slug: "json-ld-generator",
+  },
+  {
     category: "json",
     name: "ใช้ JSON Patch",
     slug: "json-patch-applier",

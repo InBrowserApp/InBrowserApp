@@ -35131,6 +35131,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-schema-validator", "jsonpath-tester"],
   },
   {
+    slug: "json-ld-generator",
+    category: "web",
+    icon: "braces",
+    tags: [
+      "json-ld",
+      "schema.org",
+      "seo",
+      "structured-data",
+      "schema-markup",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد البيانات المنظَّمة بصيغة JSON-LD",
+        description:
+          "أنشئ بيانات منظَّمة بصيغة JSON-LD وفق Schema.org لمؤسسة أو مقالة أو شريط تنقّل. املأ القالب وانسخ البيانات أو عنصر script كاملًا بلغة HTML.",
+      },
+      de: {
+        name: "JSON-LD-Generator für strukturierte Daten",
+        description:
+          "Erstellen Sie strukturierte Daten im Schema.org-Format JSON-LD für eine Organisation, einen Artikel oder einen Navigationspfad. Füllen Sie eine Vorlage aus und kopieren Sie das JSON-LD oder das vollständige HTML-Skriptelement.",
+      },
+      en: {
+        name: "JSON-LD Structured Data Generator",
+        description:
+          "Generate Schema.org JSON-LD for an organization, article, or breadcrumb trail. Fill in a template and copy the structured data or a complete HTML script tag.",
+      },
+      es: {
+        name: "Generador de datos estructurados JSON-LD",
+        description:
+          "Genera JSON-LD de Schema.org para una organización, un artículo o una ruta de navegación. Completa una plantilla y copia los datos estructurados o la etiqueta script de HTML completa.",
+      },
+      fr: {
+        name: "Générateur de données structurées JSON-LD",
+        description:
+          "Générez du JSON-LD Schema.org pour une organisation, un article ou un fil d’Ariane. Remplissez un modèle et copiez les données structurées ou la balise de script HTML complète.",
+      },
+      he: {
+        name: "מחולל נתונים מובנים ב־JSON-LD",
+        description:
+          "צרו נתונים מובנים ב־JSON-LD לפי Schema.org עבור ארגון, מאמר או נתיב ניווט. מלאו תבנית והעתיקו את הנתונים או תגית script שלמה ב־HTML.",
+      },
+      hi: {
+        name: "JSON-LD स्ट्रक्चर्ड डेटा जनरेटर",
+        description:
+          "संगठन, लेख या ब्रेडक्रंब सूची के लिए Schema.org JSON-LD बनाएँ। टेम्पलेट में जानकारी भरें, फिर स्ट्रक्चर्ड डेटा या पूरा HTML स्क्रिप्ट टैग कॉपी करें।",
+      },
+      id: {
+        name: "Generator Data Terstruktur JSON-LD",
+        description:
+          "Buat JSON-LD Schema.org untuk organisasi, artikel, atau jejak breadcrumb. Isi templat, lalu salin data terstruktur atau tag skrip HTML lengkap.",
+      },
+      it: {
+        name: "Generatore di dati strutturati JSON-LD",
+        description:
+          "Genera JSON-LD di Schema.org per un’organizzazione, un articolo o una traccia di breadcrumb. Compila un modello e copia i dati strutturati o il tag script HTML completo.",
+      },
+      ja: {
+        name: "JSON-LD 構造化データジェネレーター",
+        description:
+          "組織、記事、パンくずリストの Schema.org JSON-LD を生成します。テンプレートに入力して、構造化データや HTML の script 要素をそのままコピーできます。",
+      },
+      ko: {
+        name: "JSON-LD 구조화된 데이터 생성기",
+        description:
+          "조직, 기사 또는 탐색경로를 위한 Schema.org JSON-LD를 생성하세요. 템플릿을 작성하고 구조화된 데이터나 완전한 HTML 스크립트 태그를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Data Berstruktur JSON-LD",
+        description:
+          "Jana JSON-LD Schema.org untuk organisasi, artikel atau laluan navigasi. Isi templat dan salin data berstruktur atau tag skrip HTML yang lengkap.",
+      },
+      nl: {
+        name: "JSON-LD-generator voor gestructureerde gegevens",
+        description:
+          "Genereer Schema.org-markup in JSON-LD voor een organisatie, artikel of broodkruimelpad. Vul een sjabloon in en kopieer de gestructureerde gegevens of een volledige HTML-scripttag.",
+      },
+      no: {
+        name: "JSON-LD-generator for strukturerte data",
+        description:
+          "Lag strukturerte data i JSON-LD etter Schema.org for en organisasjon, en artikkel eller en brødsmulesti. Fyll ut en mal og kopier dataene eller et komplett skriptelement i HTML.",
+      },
+      pl: {
+        name: "Generator uporządkowanych danych JSON-LD",
+        description:
+          "Generuj JSON-LD zgodny ze Schema.org dla organizacji, artykułu lub ścieżki nawigacyjnej. Wypełnij szablon i skopiuj uporządkowane dane lub kompletny znacznik script w HTML.",
+      },
+      pt: {
+        name: "Gerador de dados estruturados JSON-LD",
+        description:
+          "Gere JSON-LD do Schema.org para uma organização, um artigo ou uma trilha de navegação estrutural. Preencha um modelo e copie os dados estruturados ou a tag de script HTML completa.",
+      },
+      ru: {
+        name: "Генератор структурированных данных JSON-LD",
+        description:
+          "Создайте разметку Schema.org в формате JSON-LD для организации, статьи или строки навигации. Заполните шаблон и скопируйте структурированные данные или готовый HTML-тег script.",
+      },
+      sv: {
+        name: "JSON-LD-generator för strukturerad data",
+        description:
+          "Skapa Schema.org JSON-LD för en organisation, en artikel eller en navigeringsväg med brödsmulor. Fyll i en mall och kopiera strukturerad data eller en komplett HTML-skripttagg.",
+      },
+      th: {
+        name: "เครื่องมือสร้างข้อมูลที่มีโครงสร้าง JSON-LD",
+        description:
+          "สร้าง JSON-LD ตาม Schema.org สำหรับองค์กร บทความ หรือเส้นทางเบรดครัมบ์ กรอกข้อมูลในเทมเพลต แล้วคัดลอกข้อมูลที่มีโครงสร้างหรือแท็กสคริปต์ HTML แบบเต็ม",
+      },
+      tr: {
+        name: "JSON-LD Yapılandırılmış Veri Oluşturucu",
+        description:
+          "Kuruluş, makale veya içerik haritası için Schema.org JSON-LD oluşturun. Şablonu doldurup yapılandırılmış veriyi veya HTML script etiketinin tamamını kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo dữ liệu có cấu trúc JSON-LD",
+        description:
+          "Tạo JSON-LD Schema.org cho tổ chức, bài viết hoặc đường dẫn điều hướng. Điền mẫu rồi sao chép dữ liệu có cấu trúc hoặc thẻ script HTML hoàn chỉnh.",
+      },
+      "zh-CN": {
+        name: "JSON-LD 结构化数据生成器",
+        description:
+          "为组织、文章或面包屑导航生成 Schema.org JSON-LD。填写模板后，复制结构化数据或完整的 HTML script 标签。",
+      },
+      "zh-TW": {
+        name: "JSON-LD 結構化資料產生器",
+        description:
+          "為機構、文章或導覽路徑產生 Schema.org JSON-LD。填寫範本後，即可複製結構化資料或完整的 HTML 指令碼標記。",
+      },
+    },
+    relatedGroups: ["website-seo"],
+    relatedTools: ["sitemap-xml-generator", "json-formatter"],
+  },
+  {
     slug: "json-patch-applier",
     category: "json",
     icon: "file-json-2",
@@ -109695,6 +109827,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["json-inspection", "code-formatting"],
     relatedTools: ["json-schema-validator", "jsonpath-tester"],
+  },
+  "json-ld-generator": {
+    slug: "json-ld-generator",
+    category: "web",
+    icon: "braces",
+    tags: [
+      "json-ld",
+      "schema.org",
+      "seo",
+      "structured-data",
+      "schema-markup",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد البيانات المنظَّمة بصيغة JSON-LD",
+        description:
+          "أنشئ بيانات منظَّمة بصيغة JSON-LD وفق Schema.org لمؤسسة أو مقالة أو شريط تنقّل. املأ القالب وانسخ البيانات أو عنصر script كاملًا بلغة HTML.",
+      },
+      de: {
+        name: "JSON-LD-Generator für strukturierte Daten",
+        description:
+          "Erstellen Sie strukturierte Daten im Schema.org-Format JSON-LD für eine Organisation, einen Artikel oder einen Navigationspfad. Füllen Sie eine Vorlage aus und kopieren Sie das JSON-LD oder das vollständige HTML-Skriptelement.",
+      },
+      en: {
+        name: "JSON-LD Structured Data Generator",
+        description:
+          "Generate Schema.org JSON-LD for an organization, article, or breadcrumb trail. Fill in a template and copy the structured data or a complete HTML script tag.",
+      },
+      es: {
+        name: "Generador de datos estructurados JSON-LD",
+        description:
+          "Genera JSON-LD de Schema.org para una organización, un artículo o una ruta de navegación. Completa una plantilla y copia los datos estructurados o la etiqueta script de HTML completa.",
+      },
+      fr: {
+        name: "Générateur de données structurées JSON-LD",
+        description:
+          "Générez du JSON-LD Schema.org pour une organisation, un article ou un fil d’Ariane. Remplissez un modèle et copiez les données structurées ou la balise de script HTML complète.",
+      },
+      he: {
+        name: "מחולל נתונים מובנים ב־JSON-LD",
+        description:
+          "צרו נתונים מובנים ב־JSON-LD לפי Schema.org עבור ארגון, מאמר או נתיב ניווט. מלאו תבנית והעתיקו את הנתונים או תגית script שלמה ב־HTML.",
+      },
+      hi: {
+        name: "JSON-LD स्ट्रक्चर्ड डेटा जनरेटर",
+        description:
+          "संगठन, लेख या ब्रेडक्रंब सूची के लिए Schema.org JSON-LD बनाएँ। टेम्पलेट में जानकारी भरें, फिर स्ट्रक्चर्ड डेटा या पूरा HTML स्क्रिप्ट टैग कॉपी करें।",
+      },
+      id: {
+        name: "Generator Data Terstruktur JSON-LD",
+        description:
+          "Buat JSON-LD Schema.org untuk organisasi, artikel, atau jejak breadcrumb. Isi templat, lalu salin data terstruktur atau tag skrip HTML lengkap.",
+      },
+      it: {
+        name: "Generatore di dati strutturati JSON-LD",
+        description:
+          "Genera JSON-LD di Schema.org per un’organizzazione, un articolo o una traccia di breadcrumb. Compila un modello e copia i dati strutturati o il tag script HTML completo.",
+      },
+      ja: {
+        name: "JSON-LD 構造化データジェネレーター",
+        description:
+          "組織、記事、パンくずリストの Schema.org JSON-LD を生成します。テンプレートに入力して、構造化データや HTML の script 要素をそのままコピーできます。",
+      },
+      ko: {
+        name: "JSON-LD 구조화된 데이터 생성기",
+        description:
+          "조직, 기사 또는 탐색경로를 위한 Schema.org JSON-LD를 생성하세요. 템플릿을 작성하고 구조화된 데이터나 완전한 HTML 스크립트 태그를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Data Berstruktur JSON-LD",
+        description:
+          "Jana JSON-LD Schema.org untuk organisasi, artikel atau laluan navigasi. Isi templat dan salin data berstruktur atau tag skrip HTML yang lengkap.",
+      },
+      nl: {
+        name: "JSON-LD-generator voor gestructureerde gegevens",
+        description:
+          "Genereer Schema.org-markup in JSON-LD voor een organisatie, artikel of broodkruimelpad. Vul een sjabloon in en kopieer de gestructureerde gegevens of een volledige HTML-scripttag.",
+      },
+      no: {
+        name: "JSON-LD-generator for strukturerte data",
+        description:
+          "Lag strukturerte data i JSON-LD etter Schema.org for en organisasjon, en artikkel eller en brødsmulesti. Fyll ut en mal og kopier dataene eller et komplett skriptelement i HTML.",
+      },
+      pl: {
+        name: "Generator uporządkowanych danych JSON-LD",
+        description:
+          "Generuj JSON-LD zgodny ze Schema.org dla organizacji, artykułu lub ścieżki nawigacyjnej. Wypełnij szablon i skopiuj uporządkowane dane lub kompletny znacznik script w HTML.",
+      },
+      pt: {
+        name: "Gerador de dados estruturados JSON-LD",
+        description:
+          "Gere JSON-LD do Schema.org para uma organização, um artigo ou uma trilha de navegação estrutural. Preencha um modelo e copie os dados estruturados ou a tag de script HTML completa.",
+      },
+      ru: {
+        name: "Генератор структурированных данных JSON-LD",
+        description:
+          "Создайте разметку Schema.org в формате JSON-LD для организации, статьи или строки навигации. Заполните шаблон и скопируйте структурированные данные или готовый HTML-тег script.",
+      },
+      sv: {
+        name: "JSON-LD-generator för strukturerad data",
+        description:
+          "Skapa Schema.org JSON-LD för en organisation, en artikel eller en navigeringsväg med brödsmulor. Fyll i en mall och kopiera strukturerad data eller en komplett HTML-skripttagg.",
+      },
+      th: {
+        name: "เครื่องมือสร้างข้อมูลที่มีโครงสร้าง JSON-LD",
+        description:
+          "สร้าง JSON-LD ตาม Schema.org สำหรับองค์กร บทความ หรือเส้นทางเบรดครัมบ์ กรอกข้อมูลในเทมเพลต แล้วคัดลอกข้อมูลที่มีโครงสร้างหรือแท็กสคริปต์ HTML แบบเต็ม",
+      },
+      tr: {
+        name: "JSON-LD Yapılandırılmış Veri Oluşturucu",
+        description:
+          "Kuruluş, makale veya içerik haritası için Schema.org JSON-LD oluşturun. Şablonu doldurup yapılandırılmış veriyi veya HTML script etiketinin tamamını kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo dữ liệu có cấu trúc JSON-LD",
+        description:
+          "Tạo JSON-LD Schema.org cho tổ chức, bài viết hoặc đường dẫn điều hướng. Điền mẫu rồi sao chép dữ liệu có cấu trúc hoặc thẻ script HTML hoàn chỉnh.",
+      },
+      "zh-CN": {
+        name: "JSON-LD 结构化数据生成器",
+        description:
+          "为组织、文章或面包屑导航生成 Schema.org JSON-LD。填写模板后，复制结构化数据或完整的 HTML script 标签。",
+      },
+      "zh-TW": {
+        name: "JSON-LD 結構化資料產生器",
+        description:
+          "為機構、文章或導覽路徑產生 Schema.org JSON-LD。填寫範本後，即可複製結構化資料或完整的 HTML 指令碼標記。",
+      },
+    },
+    relatedGroups: ["website-seo"],
+    relatedTools: ["sitemap-xml-generator", "json-formatter"],
   },
   "json-patch-applier": {
     slug: "json-patch-applier",

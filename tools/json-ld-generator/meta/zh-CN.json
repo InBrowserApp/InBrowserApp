@@ -1,0 +1,4 @@
+{
+  "name": "JSON-LD 结构化数据生成器",
+  "description": "为组织、文章或面包屑导航生成 Schema.org JSON-LD。填写模板后，复制结构化数据或完整的 HTML script 标签。"
+}

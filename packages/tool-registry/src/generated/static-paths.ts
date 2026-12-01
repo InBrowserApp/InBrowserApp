@@ -24750,6 +24750,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-ld-generator",
+    language: "ar",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "de",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "en",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "es",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "fr",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "he",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "hi",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "id",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "it",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "ja",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "ko",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "ms",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "nl",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "no",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "pl",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "pt",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "ru",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "sv",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "th",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "tr",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "vi",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-ld-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "json-patch-applier",
     language: "ar",
   },

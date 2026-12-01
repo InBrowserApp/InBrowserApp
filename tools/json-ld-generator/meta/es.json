@@ -1,0 +1,4 @@
+{
+  "name": "Generador de datos estructurados JSON-LD",
+  "description": "Genera JSON-LD de Schema.org para una organización, un artículo o una ruta de navegación. Completa una plantilla y copia los datos estructurados o la etiqueta script de HTML completa."
+}

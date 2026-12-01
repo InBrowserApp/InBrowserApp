@@ -1,0 +1,4 @@
+{
+  "name": "JSON-LD-generator voor gestructureerde gegevens",
+  "description": "Genereer Schema.org-markup in JSON-LD voor een organisatie, artikel of broodkruimelpad. Vul een sjabloon in en kopieer de gestructureerde gegevens of een volledige HTML-scripttag."
+}

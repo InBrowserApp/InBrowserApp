@@ -1,0 +1,4 @@
+{
+  "name": "JSON-LD 構造化データジェネレーター",
+  "description": "組織、記事、パンくずリストの Schema.org JSON-LD を生成します。テンプレートに入力して、構造化データや HTML の script 要素をそのままコピーできます。"
+}
