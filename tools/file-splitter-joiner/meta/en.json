@@ -1,0 +1,4 @@
+{
+  "name": "File Splitter and Joiner",
+  "description": "Split a file into numbered parts by size, download each part or a ZIP, and join the complete set back into the original file in your browser."
+}

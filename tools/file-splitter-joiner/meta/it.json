@@ -1,0 +1,4 @@
+{
+  "name": "Dividi e unisci file",
+  "description": "Dividi un file in parti numerate per dimensione, scarica ogni parte o un ZIP e ricomponi il file originale nel browser."
+}

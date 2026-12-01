@@ -833,6 +833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "developer",
+    name: "文件分片与合并",
+    slug: "file-splitter-joiner",
+  },
+  {
     category: "web",
     name: "文件转 Data URI 转换器",
     slug: "file-to-data-uri-converter",
