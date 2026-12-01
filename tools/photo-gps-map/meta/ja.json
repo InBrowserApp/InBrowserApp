@@ -1,0 +1,4 @@
+{
+  "name": "写真のGPSマップ",
+  "description": "写真に埋め込まれたGPS座標を地図に表示します。JPEG、HEIC、PNG、TIFFをまとめて開き、撮影場所を確認して位置をGeoJSONで出力できます。"
+}

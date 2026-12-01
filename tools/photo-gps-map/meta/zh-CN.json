@@ -1,0 +1,4 @@
+{
+  "name": "照片 GPS 地图",
+  "description": "根据照片中嵌入的 GPS 坐标批量制图。打开 JPEG、HEIC、PNG 或 TIFF 文件，查看拍摄位置并将位置导出为 GeoJSON。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Photo GPS Map",
+  "description": "Map photos by their embedded GPS coordinates. Open a batch of JPEG, HEIC, PNG, or TIFF files, see where they were taken, and export locations as GeoJSON."
+}

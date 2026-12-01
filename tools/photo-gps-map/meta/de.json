@@ -1,0 +1,4 @@
+{
+  "name": "GPS-Karte für Fotos",
+  "description": "Zeige Fotos anhand ihrer eingebetteten GPS-Koordinaten auf einer Karte an. Öffne mehrere JPEG-, HEIC-, PNG- oder TIFF-Dateien, prüfe die Aufnahmeorte und exportiere sie als GeoJSON."
+}

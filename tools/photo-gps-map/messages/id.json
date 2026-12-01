@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih foto",
+  "changeFile": "Pilih foto lain",
+  "dropHint": "Letakkan foto di sini atau pilih dari perangkat",
+  "privacy": "Foto diproses di browser Anda.",
+  "example": "Coba contoh",
+  "exampleName": "Foto contoh",
+  "batch": "Foto yang dipilih",
+  "reading": "Membaca lokasi foto…",
+  "readError": "Pembaca foto tidak dapat dimulai. Muat ulang halaman dan coba lagi.",
+  "nothing": "Tidak ada foto dengan lokasi GPS yang dapat dibaca.",
+  "mapped": "Di peta",
+  "noGps": "Tanpa data GPS",
+  "unreadable": "Tidak dapat dibaca",
+  "map": "Peta lokasi foto",
+  "fit": "Tampilkan semua foto",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil",
+  "photos": "Foto di peta",
+  "latitude": "Lintang",
+  "longitude": "Bujur",
+  "download": "Unduh GeoJSON"
+}

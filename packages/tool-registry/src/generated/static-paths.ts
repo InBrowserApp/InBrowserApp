@@ -35330,6 +35330,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "photo-gps-map",
+    language: "ar",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "de",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "en",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "es",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "fr",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "he",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "hi",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "id",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "it",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "ja",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "ko",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "ms",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "nl",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "no",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "pl",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "pt",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "ru",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "sv",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "th",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "tr",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "vi",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "zh-CN",
+  },
+  {
+    slug: "photo-gps-map",
+    language: "zh-TW",
+  },
+  {
     slug: "placeholder-image-generator",
     language: "ar",
   },

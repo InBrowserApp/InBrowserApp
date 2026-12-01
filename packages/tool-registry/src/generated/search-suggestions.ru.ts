@@ -1923,6 +1923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pgp-key-generator",
   },
   {
+    category: "geo",
+    name: "Карта фотографий по GPS",
+    slug: "photo-gps-map",
+  },
+  {
     category: "image",
     name: "Генератор изображений-заполнителей",
     slug: "placeholder-image-generator",

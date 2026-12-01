@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj foton",
+  "changeFile": "Välj andra foton",
+  "dropHint": "Släpp fotona här eller välj dem från din enhet",
+  "privacy": "Dina foton stannar i webbläsaren.",
+  "example": "Prova ett exempel",
+  "exampleName": "Exempelfoton",
+  "batch": "Valda foton",
+  "reading": "Läser fotonas platsdata…",
+  "readError": "Det gick inte att börja läsa fotona. Ladda om sidan och försök igen.",
+  "nothing": "Inget av fotona har läsbara GPS-koordinater.",
+  "mapped": "På kartan",
+  "noGps": "Saknar GPS-data",
+  "unreadable": "Går inte att läsa",
+  "map": "Karta över fotograferingsplatser",
+  "fit": "Anpassa kartan till alla foton",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut",
+  "photos": "Foton på kartan",
+  "latitude": "Latitud",
+  "longitude": "Longitud",
+  "download": "Ladda ned GeoJSON"
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Fotos auswählen",
+  "changeFile": "Andere Fotos auswählen",
+  "dropHint": "Fotos hier ablegen oder auf deinem Gerät auswählen",
+  "privacy": "Deine Fotos bleiben in deinem Browser.",
+  "example": "Beispiel ausprobieren",
+  "exampleName": "Beispielfotos",
+  "batch": "Ausgewählte Fotos",
+  "reading": "Aufnahmeorte werden gelesen…",
+  "readError": "Das Auslesen der Fotodaten konnte nicht gestartet werden. Lade die Seite neu und versuche es noch einmal.",
+  "nothing": "Keines dieser Fotos enthält lesbare GPS-Koordinaten.",
+  "mapped": "Auf der Karte",
+  "noGps": "Ohne GPS-Daten",
+  "unreadable": "Nicht lesbar",
+  "map": "Karte der Aufnahmeorte",
+  "fit": "Alle Fotos auf der Karte zeigen",
+  "zoomIn": "Vergrößern",
+  "zoomOut": "Verkleinern",
+  "photos": "Fotos auf der Karte",
+  "latitude": "Breitengrad",
+  "longitude": "Längengrad",
+  "download": "GeoJSON herunterladen"
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Foto’s kiezen",
+  "changeFile": "Andere foto’s kiezen",
+  "dropHint": "Sleep foto’s hierheen of kies ze op je apparaat",
+  "privacy": "Je foto’s blijven in je browser.",
+  "example": "Voorbeeld proberen",
+  "exampleName": "Voorbeeldfoto’s",
+  "batch": "Geselecteerde foto’s",
+  "reading": "Fotolocaties worden gelezen…",
+  "readError": "Het inlezen van de foto’s kon niet worden gestart. Laad de pagina opnieuw en probeer het nog eens.",
+  "nothing": "Geen van deze foto’s bevat leesbare gps-coördinaten.",
+  "mapped": "Op de kaart",
+  "noGps": "Geen gps-gegevens",
+  "unreadable": "Onleesbaar",
+  "map": "Kaart met fotolocaties",
+  "fit": "Kaart aanpassen aan alle foto’s",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen",
+  "photos": "Foto’s op de kaart",
+  "latitude": "Breedtegraad",
+  "longitude": "Lengtegraad",
+  "download": "GeoJSON downloaden"
+}

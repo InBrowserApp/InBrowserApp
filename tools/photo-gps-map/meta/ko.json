@@ -1,0 +1,4 @@
+{
+  "name": "사진 GPS 지도",
+  "description": "사진에 포함된 GPS 좌표를 지도에 표시합니다. JPEG, HEIC, PNG 또는 TIFF 파일을 한꺼번에 열어 촬영 위치를 확인하고 GeoJSON으로 내보내세요."
+}

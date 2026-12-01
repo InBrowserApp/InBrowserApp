@@ -1,0 +1,4 @@
+{
+  "name": "GPS-kaart voor foto’s",
+  "description": "Zet foto’s op de kaart met hun opgeslagen gps-coördinaten. Open meerdere JPEG-, HEIC-, PNG- of TIFF-bestanden, bekijk waar ze zijn gemaakt en exporteer de locaties als GeoJSON."
+}

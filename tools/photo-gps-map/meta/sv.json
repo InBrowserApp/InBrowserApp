@@ -1,0 +1,4 @@
+{
+  "name": "GPS-karta för foton",
+  "description": "Visa foton på kartan med deras inbäddade GPS-koordinater. Öppna flera JPEG-, HEIC-, PNG- eller TIFF-filer, se var fotona togs och exportera platserna som GeoJSON."
+}

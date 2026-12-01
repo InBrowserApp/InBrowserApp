@@ -1,0 +1,23 @@
+{
+  "chooseFile": "사진 선택",
+  "changeFile": "다른 사진 선택",
+  "dropHint": "사진을 여기에 놓거나 기기에서 선택",
+  "privacy": "사진은 브라우저에서 처리됩니다.",
+  "example": "예제 사용",
+  "exampleName": "예제 사진",
+  "batch": "선택한 사진",
+  "reading": "사진 위치 읽는 중…",
+  "readError": "사진 읽기 도구를 시작할 수 없습니다. 페이지를 새로고침하고 다시 시도하세요.",
+  "nothing": "읽을 수 있는 GPS 위치가 있는 사진이 없습니다.",
+  "mapped": "지도에 표시됨",
+  "noGps": "GPS 데이터 없음",
+  "unreadable": "읽을 수 없음",
+  "map": "사진 위치 지도",
+  "fit": "모든 사진에 맞추기",
+  "zoomIn": "확대",
+  "zoomOut": "축소",
+  "photos": "지도에 표시된 사진",
+  "latitude": "위도",
+  "longitude": "경도",
+  "download": "GeoJSON 다운로드"
+}

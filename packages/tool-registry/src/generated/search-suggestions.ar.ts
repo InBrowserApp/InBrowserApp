@@ -1923,6 +1923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pgp-key-generator",
   },
   {
+    category: "geo",
+    name: "خريطة المواقع الجغرافية للصور",
+    slug: "photo-gps-map",
+  },
+  {
     category: "image",
     name: "مولد الصور النائبة",
     slug: "placeholder-image-generator",

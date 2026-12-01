@@ -473,6 +473,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-viewer": () => import("@tool/pdf-viewer/page"),
   "pdf-watermark": () => import("@tool/pdf-watermark/page"),
   "pgp-key-generator": () => import("@tool/pgp-key-generator/page"),
+  "photo-gps-map": () => import("@tool/photo-gps-map/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
   "ply-viewer": () => import("@tool/ply-viewer/page"),

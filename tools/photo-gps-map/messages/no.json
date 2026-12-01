@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Velg bilder",
+  "changeFile": "Velg andre bilder",
+  "dropHint": "Slipp bildene her, eller velg dem fra enheten din",
+  "privacy": "Bildene blir værende i nettleseren.",
+  "example": "Prøv et eksempel",
+  "exampleName": "Eksempelbilder",
+  "batch": "Valgte bilder",
+  "reading": "Leser stedsinformasjon i bildene …",
+  "readError": "Kunne ikke starte lesingen av bildene. Last inn siden på nytt og prøv igjen.",
+  "nothing": "Ingen av bildene har lesbare GPS-koordinater.",
+  "mapped": "På kartet",
+  "noGps": "Ingen GPS-data",
+  "unreadable": "Kan ikke leses",
+  "map": "Kart over hvor bildene ble tatt",
+  "fit": "Tilpass kartet til alle bildene",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut",
+  "photos": "Bilder på kartet",
+  "latitude": "Breddegrad",
+  "longitude": "Lengdegrad",
+  "download": "Last ned GeoJSON"
+}

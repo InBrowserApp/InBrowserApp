@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Wybierz zdjęcia",
+  "changeFile": "Wybierz inne zdjęcia",
+  "dropHint": "Upuść tu zdjęcia lub wybierz je z urządzenia",
+  "privacy": "Zdjęcia pozostają w przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "exampleName": "Przykładowe zdjęcia",
+  "batch": "Wybrane zdjęcia",
+  "reading": "Odczytywanie lokalizacji zdjęć…",
+  "readError": "Nie udało się uruchomić odczytu zdjęć. Odśwież stronę i spróbuj ponownie.",
+  "nothing": "Nie udało się odczytać współrzędnych GPS z żadnego z tych zdjęć.",
+  "mapped": "Na mapie",
+  "noGps": "Brak danych GPS",
+  "unreadable": "Nieczytelne pliki",
+  "map": "Mapa lokalizacji zdjęć",
+  "fit": "Pokaż lokalizacje wszystkich zdjęć",
+  "zoomIn": "Przybliż",
+  "zoomOut": "Oddal",
+  "photos": "Zdjęcia na mapie",
+  "latitude": "Szerokość geograficzna",
+  "longitude": "Długość geograficzna",
+  "download": "Pobierz GeoJSON"
+}

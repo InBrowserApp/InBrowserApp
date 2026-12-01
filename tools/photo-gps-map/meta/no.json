@@ -1,0 +1,4 @@
+{
+  "name": "GPS-kart for bilder",
+  "description": "Vis bilder på et kart med de innebygde GPS-koordinatene. Åpne flere JPEG-, HEIC-, PNG- eller TIFF-filer, se hvor bildene ble tatt, og eksporter stedene som GeoJSON."
+}
