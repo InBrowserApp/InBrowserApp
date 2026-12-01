@@ -1,8 +1,8 @@
 import { Buffer } from "node:buffer"
 import { inflateSync } from "node:zlib"
 import { expect, test } from "vitest"
-import { exportSvg } from "@workspace/dxf-drawing/vector"
 import { plotLayout, plotPdf } from "./plot"
+import { exportSvg } from "./vector"
 
 test("plots the drawing as vector paths on a landscape A3 sheet", async () => {
   const drawing = exportSvg(

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "DWG dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya DWG çizimini buraya bırakın",
+  "privacy": "Çiziminiz cihazınızda kalır.",
+  "example": "Örnek dene",
+  "reading": "Çizim okunuyor…",
+  "failed": "DWG dosyası açılamadı. Başka bir kopyasını deneyin veya çizimi CAD programınızda yeni bir DWG dosyası olarak kaydedin.",
+  "empty": "Model alanında görünür 2B geometri bulunamadı.",
+  "preview": "Çizimin sayfa önizlemesi",
+  "paperSize": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Çizim tek sayfaya sığdırılır.",
+  "download": "PDF indir",
+  "working": "PDF oluşturuluyor…",
+  "saveFailed": "PDF oluşturulamadı. Yeniden indirmeyi deneyin."
+}

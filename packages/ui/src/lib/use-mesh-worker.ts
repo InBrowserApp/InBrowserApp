@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from "react"
 
-type Request = { worker?: Worker }
+type Request = { controller: AbortController; worker?: Worker }
 
 export function useMeshWorker<Output, Settings = undefined>(
   getSample: () => Promise<File>,
   createWorker: () => Worker,
-  buildMessage: (file: File, settings?: Settings) => unknown = (file) => file
+  buildMessage: (file: File, settings?: Settings) => unknown = (file) => file,
+  prepare?: (file: File, signal: AbortSignal) => Promise<File>
 ) {
   type Result = { file: File; data: Output }
   const active = useRef<Request>(null)
@@ -14,6 +15,7 @@ export function useMeshWorker<Output, Settings = undefined>(
 
   useEffect(
     () => () => {
+      active.current?.controller.abort()
       active.current?.worker?.terminate()
       active.current = null
     },
@@ -21,8 +23,9 @@ export function useMeshWorker<Output, Settings = undefined>(
   )
 
   async function run(supplied?: File, settings?: Settings) {
+    active.current?.controller.abort()
     active.current?.worker?.terminate()
-    const request: Request = {}
+    const request: Request = { controller: new AbortController() }
     active.current = request
     setStatus("working")
 
@@ -37,13 +40,16 @@ export function useMeshWorker<Output, Settings = undefined>(
 
     try {
       const file = supplied ?? (await getSample())
-      if (active.current !== request) return
+      const { signal } = request.controller
+      signal.throwIfAborted()
+      const input = prepare ? await prepare(file, signal) : file
+      signal.throwIfAborted()
       const worker = createWorker()
       request.worker = worker
       worker.onmessage = ({ data }: MessageEvent<Output | null>) =>
         finish(data === null ? undefined : { file, data })
       worker.onerror = () => finish()
-      worker.postMessage(buildMessage(file, settings))
+      worker.postMessage(buildMessage(input, settings))
     } catch {
       finish()
     }

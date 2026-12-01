@@ -1,0 +1,18 @@
+{
+  "chooseFile": "DWG ファイルを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "または DWG 図面をここにドロップ",
+  "privacy": "図面はこのデバイス内に留まります。",
+  "example": "サンプルを試す",
+  "reading": "図面を読み取っています…",
+  "failed": "この DWG を開けませんでした。別のコピーを試すか、CAD ソフトで図面を新しい DWG として保存し直してください。",
+  "empty": "モデル空間に表示できる 2D 図形が見つかりません。",
+  "preview": "用紙上の図面プレビュー",
+  "paperSize": "用紙サイズ",
+  "letter": "US レター",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "図面は用紙 1 枚に収まるように調整されています。",
+  "download": "PDF をダウンロード",
+  "working": "PDF を作成しています…",
+  "saveFailed": "PDF を作成できませんでした。もう一度ダウンロードをお試しください。"
+}

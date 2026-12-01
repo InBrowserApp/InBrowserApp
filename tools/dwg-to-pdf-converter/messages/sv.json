@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Välj DWG-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en DWG-ritning här",
+  "privacy": "Din ritning stannar på den här enheten.",
+  "example": "Prova ett exempel",
+  "reading": "Läser ritningen…",
+  "failed": "Det gick inte att öppna DWG-filen. Prova en annan kopia eller spara ritningen som en ny DWG-fil i ditt CAD-program.",
+  "empty": "Det finns ingen synlig 2D-geometri i modellutrymmet.",
+  "preview": "Förhandsvisning av ritningen på papper",
+  "paperSize": "Pappersformat",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Ritningen anpassas till ett ark.",
+  "download": "Ladda ner PDF",
+  "working": "Skapar PDF…",
+  "saveFailed": "Det gick inte att skapa PDF-filen. Försök ladda ner den igen."
+}

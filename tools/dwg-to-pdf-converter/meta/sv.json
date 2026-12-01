@@ -1,0 +1,4 @@
+{
+  "name": "DWG till PDF-konverterare",
+  "description": "Konvertera DWG-ritningar från AutoCAD till vektor-PDF i webbläsaren. Förhandsgranska ritningen på A4, A3 eller US Letter och ladda ner PDF-filen utan att ladda upp din ritning."
+}

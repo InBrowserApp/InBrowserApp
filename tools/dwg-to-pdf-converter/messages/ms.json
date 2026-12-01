@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih fail DWG",
+  "changeFile": "Ganti fail",
+  "dropHint": "atau lepaskan lukisan DWG di sini",
+  "privacy": "Lukisan kekal pada peranti anda.",
+  "example": "Cuba contoh",
+  "reading": "Membaca lukisan…",
+  "failed": "Fail DWG ini tidak dapat dibuka. Cuba salinan lain atau simpan lukisan sebagai fail DWG baharu dalam perisian CAD anda.",
+  "empty": "Tiada geometri 2D yang kelihatan dalam ruang model.",
+  "preview": "Pratonton lukisan pada kertas",
+  "paperSize": "Saiz kertas",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Lukisan dilaraskan supaya muat pada satu helaian.",
+  "download": "Muat turun PDF",
+  "working": "Sedang menghasilkan PDF…",
+  "saveFailed": "PDF tidak dapat dihasilkan. Cuba muat turun semula."
+}

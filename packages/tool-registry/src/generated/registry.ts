@@ -19411,6 +19411,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dxf-viewer", "dwg-viewer"],
   },
   {
+    slug: "dwg-to-pdf-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram", "pdf"],
+    icon: "printer",
+    tags: [
+      "dwg",
+      "pdf",
+      "dwg to pdf",
+      "autocad",
+      "cad",
+      "plot",
+      "drawing",
+      "vector",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل DWG إلى PDF",
+        description:
+          "حوّل رسومات AutoCAD بصيغة DWG إلى PDF متجهي في متصفحك. عاين الرسم على ورق A4 أو A3 أو US Letter، ثم نزّل ملف PDF من دون رفع الرسم.",
+      },
+      de: {
+        name: "DWG-zu-PDF-Konverter",
+        description:
+          "Wandle AutoCAD-Zeichnungen im DWG-Format im Browser in Vektor-PDFs um. Prüfe die Vorschau auf A4, A3 oder US-Letter und lade das PDF herunter, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "DWG to PDF Converter",
+        description:
+          "Convert AutoCAD DWG drawings to vector PDF in your browser. Preview the drawing on A4, A3, or US Letter paper and download it without uploading your file.",
+      },
+      es: {
+        name: "Conversor de DWG a PDF",
+        description:
+          "Convierte dibujos DWG de AutoCAD a PDF vectorial en tu navegador. Revisa la vista previa en papel A4, A3 o Carta (EE. UU.) y descarga el PDF sin subir tu archivo.",
+      },
+      fr: {
+        name: "Convertisseur DWG en PDF",
+        description:
+          "Convertissez vos dessins DWG d’AutoCAD en PDF vectoriel dans votre navigateur. Vérifiez l’aperçu au format A4, A3 ou Lettre US, puis téléchargez le PDF sans envoyer votre fichier.",
+      },
+      he: {
+        name: "ממיר DWG ל־PDF",
+        description:
+          "המירו שרטוטי AutoCAD בפורמט DWG לקובצי PDF וקטוריים בדפדפן. בדקו איך השרטוט נראה על דף A4, A3 או US Letter והורידו את התוצאה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "DWG से PDF कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में AutoCAD की DWG ड्रॉइंग को वेक्टर PDF में बदलें। A4, A3 या US Letter पन्ने पर उसका प्रीव्यू देखें और ड्रॉइंग अपलोड किए बिना PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DWG ke PDF",
+        description:
+          "Konversi gambar AutoCAD DWG ke PDF vektor di browser. Pratinjau gambar pada kertas A4, A3, atau US Letter, lalu unduh tanpa mengunggah file.",
+      },
+      it: {
+        name: "Convertitore da DWG a PDF",
+        description:
+          "Converti i disegni DWG di AutoCAD in PDF vettoriali nel browser. Controlla l’anteprima su carta A4, A3 o Lettera USA e scarica il PDF senza caricare il file online.",
+      },
+      ja: {
+        name: "DWG PDF 変換",
+        description:
+          "ブラウザーで AutoCAD DWG 図面をベクター PDF に変換。A4、A3、US レターの用紙で図面をプレビューし、ファイルをアップロードせずにダウンロードできます。",
+      },
+      ko: {
+        name: "DWG PDF 변환기",
+        description:
+          "브라우저에서 AutoCAD DWG 도면을 벡터 PDF로 변환하세요. A4, A3 또는 미국 레터 용지에서 도면을 미리 보고 파일을 업로드하지 않고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar DWG kepada PDF",
+        description:
+          "Tukar lukisan AutoCAD DWG kepada PDF vektor dalam pelayar. Semak pratonton pada kertas A4, A3 atau US Letter, kemudian muat turun PDF tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "DWG naar PDF-converter",
+        description:
+          "Converteer AutoCAD-tekeningen van DWG naar vector-pdf in je browser. Bekijk de tekening op A4, A3 of US Letter en download de pdf zonder je DWG-bestand te uploaden.",
+      },
+      no: {
+        name: "DWG til PDF-konverterer",
+        description:
+          "Konverter DWG-tegninger fra AutoCAD til vektorbasert PDF i nettleseren. Forhåndsvis tegningen på A4, A3 eller US Letter og last ned PDF-en uten å laste opp filen.",
+      },
+      pl: {
+        name: "Konwerter DWG na PDF",
+        description:
+          "Konwertuj rysunki AutoCAD w formacie DWG na wektorowy PDF w przeglądarce. Zobacz podgląd na arkuszu A4, A3 lub US Letter i pobierz PDF bez przesyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Conversor de DWG para PDF",
+        description:
+          "Converta desenhos DWG do AutoCAD em PDF vetorial no navegador. Confira a prévia em papel A4, A3 ou Carta (EUA) e baixe o PDF sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Конвертер DWG в PDF",
+        description:
+          "Преобразуйте чертежи AutoCAD в формате DWG в векторный PDF прямо в браузере. Проверьте размещение чертежа на листе A4, A3 или US Letter и скачайте PDF без загрузки исходного файла на сервер.",
+      },
+      sv: {
+        name: "DWG till PDF-konverterare",
+        description:
+          "Konvertera DWG-ritningar från AutoCAD till vektor-PDF i webbläsaren. Förhandsgranska ritningen på A4, A3 eller US Letter och ladda ner PDF-filen utan att ladda upp din ritning.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DWG เป็น PDF",
+        description:
+          "แปลงแบบเขียน DWG ของ AutoCAD เป็น PDF แบบเวกเตอร์ในเบราว์เซอร์ ดูตัวอย่างบนกระดาษ A4, A3 หรือ US Letter แล้วดาวน์โหลด PDF ได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "DWG’den PDF’ye Dönüştürücü",
+        description:
+          "AutoCAD DWG çizimlerini tarayıcınızda vektörel PDF’ye dönüştürün. Çizimi A4, A3 veya US Letter kâğıdında önizleyin ve dosyanızı yüklemeden PDF’yi indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DWG sang PDF",
+        description:
+          "Chuyển bản vẽ AutoCAD DWG sang PDF vector ngay trong trình duyệt. Xem trước trên khổ giấy A4, A3 hoặc Letter (Mỹ), rồi tải PDF xuống mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "DWG 转 PDF 转换器",
+        description:
+          "在浏览器中将 AutoCAD DWG 图纸转换为矢量 PDF。在 A4、A3 或美式 Letter 纸张上预览图纸，无需上传文件即可下载。",
+      },
+      "zh-TW": {
+        name: "DWG 轉 PDF 轉換器",
+        description:
+          "在瀏覽器中將 AutoCAD DWG 圖面轉換為向量 PDF。在 A4、A3 或美規 Letter 紙張上預覽圖面，無須上傳檔案即可下載。",
+      },
+    },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: [
+      "dwg-viewer",
+      "dwg-to-dxf-converter",
+      "dxf-to-pdf-converter",
+    ],
+  },
+  {
     slug: "dwg-viewer",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -95129,6 +95268,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["cad-drawings"],
     relatedTools: ["dxf-viewer", "dwg-viewer"],
+  },
+  "dwg-to-pdf-converter": {
+    slug: "dwg-to-pdf-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram", "pdf"],
+    icon: "printer",
+    tags: [
+      "dwg",
+      "pdf",
+      "dwg to pdf",
+      "autocad",
+      "cad",
+      "plot",
+      "drawing",
+      "vector",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل DWG إلى PDF",
+        description:
+          "حوّل رسومات AutoCAD بصيغة DWG إلى PDF متجهي في متصفحك. عاين الرسم على ورق A4 أو A3 أو US Letter، ثم نزّل ملف PDF من دون رفع الرسم.",
+      },
+      de: {
+        name: "DWG-zu-PDF-Konverter",
+        description:
+          "Wandle AutoCAD-Zeichnungen im DWG-Format im Browser in Vektor-PDFs um. Prüfe die Vorschau auf A4, A3 oder US-Letter und lade das PDF herunter, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "DWG to PDF Converter",
+        description:
+          "Convert AutoCAD DWG drawings to vector PDF in your browser. Preview the drawing on A4, A3, or US Letter paper and download it without uploading your file.",
+      },
+      es: {
+        name: "Conversor de DWG a PDF",
+        description:
+          "Convierte dibujos DWG de AutoCAD a PDF vectorial en tu navegador. Revisa la vista previa en papel A4, A3 o Carta (EE. UU.) y descarga el PDF sin subir tu archivo.",
+      },
+      fr: {
+        name: "Convertisseur DWG en PDF",
+        description:
+          "Convertissez vos dessins DWG d’AutoCAD en PDF vectoriel dans votre navigateur. Vérifiez l’aperçu au format A4, A3 ou Lettre US, puis téléchargez le PDF sans envoyer votre fichier.",
+      },
+      he: {
+        name: "ממיר DWG ל־PDF",
+        description:
+          "המירו שרטוטי AutoCAD בפורמט DWG לקובצי PDF וקטוריים בדפדפן. בדקו איך השרטוט נראה על דף A4, A3 או US Letter והורידו את התוצאה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "DWG से PDF कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में AutoCAD की DWG ड्रॉइंग को वेक्टर PDF में बदलें। A4, A3 या US Letter पन्ने पर उसका प्रीव्यू देखें और ड्रॉइंग अपलोड किए बिना PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DWG ke PDF",
+        description:
+          "Konversi gambar AutoCAD DWG ke PDF vektor di browser. Pratinjau gambar pada kertas A4, A3, atau US Letter, lalu unduh tanpa mengunggah file.",
+      },
+      it: {
+        name: "Convertitore da DWG a PDF",
+        description:
+          "Converti i disegni DWG di AutoCAD in PDF vettoriali nel browser. Controlla l’anteprima su carta A4, A3 o Lettera USA e scarica il PDF senza caricare il file online.",
+      },
+      ja: {
+        name: "DWG PDF 変換",
+        description:
+          "ブラウザーで AutoCAD DWG 図面をベクター PDF に変換。A4、A3、US レターの用紙で図面をプレビューし、ファイルをアップロードせずにダウンロードできます。",
+      },
+      ko: {
+        name: "DWG PDF 변환기",
+        description:
+          "브라우저에서 AutoCAD DWG 도면을 벡터 PDF로 변환하세요. A4, A3 또는 미국 레터 용지에서 도면을 미리 보고 파일을 업로드하지 않고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar DWG kepada PDF",
+        description:
+          "Tukar lukisan AutoCAD DWG kepada PDF vektor dalam pelayar. Semak pratonton pada kertas A4, A3 atau US Letter, kemudian muat turun PDF tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "DWG naar PDF-converter",
+        description:
+          "Converteer AutoCAD-tekeningen van DWG naar vector-pdf in je browser. Bekijk de tekening op A4, A3 of US Letter en download de pdf zonder je DWG-bestand te uploaden.",
+      },
+      no: {
+        name: "DWG til PDF-konverterer",
+        description:
+          "Konverter DWG-tegninger fra AutoCAD til vektorbasert PDF i nettleseren. Forhåndsvis tegningen på A4, A3 eller US Letter og last ned PDF-en uten å laste opp filen.",
+      },
+      pl: {
+        name: "Konwerter DWG na PDF",
+        description:
+          "Konwertuj rysunki AutoCAD w formacie DWG na wektorowy PDF w przeglądarce. Zobacz podgląd na arkuszu A4, A3 lub US Letter i pobierz PDF bez przesyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Conversor de DWG para PDF",
+        description:
+          "Converta desenhos DWG do AutoCAD em PDF vetorial no navegador. Confira a prévia em papel A4, A3 ou Carta (EUA) e baixe o PDF sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Конвертер DWG в PDF",
+        description:
+          "Преобразуйте чертежи AutoCAD в формате DWG в векторный PDF прямо в браузере. Проверьте размещение чертежа на листе A4, A3 или US Letter и скачайте PDF без загрузки исходного файла на сервер.",
+      },
+      sv: {
+        name: "DWG till PDF-konverterare",
+        description:
+          "Konvertera DWG-ritningar från AutoCAD till vektor-PDF i webbläsaren. Förhandsgranska ritningen på A4, A3 eller US Letter och ladda ner PDF-filen utan att ladda upp din ritning.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DWG เป็น PDF",
+        description:
+          "แปลงแบบเขียน DWG ของ AutoCAD เป็น PDF แบบเวกเตอร์ในเบราว์เซอร์ ดูตัวอย่างบนกระดาษ A4, A3 หรือ US Letter แล้วดาวน์โหลด PDF ได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "DWG’den PDF’ye Dönüştürücü",
+        description:
+          "AutoCAD DWG çizimlerini tarayıcınızda vektörel PDF’ye dönüştürün. Çizimi A4, A3 veya US Letter kâğıdında önizleyin ve dosyanızı yüklemeden PDF’yi indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DWG sang PDF",
+        description:
+          "Chuyển bản vẽ AutoCAD DWG sang PDF vector ngay trong trình duyệt. Xem trước trên khổ giấy A4, A3 hoặc Letter (Mỹ), rồi tải PDF xuống mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "DWG 转 PDF 转换器",
+        description:
+          "在浏览器中将 AutoCAD DWG 图纸转换为矢量 PDF。在 A4、A3 或美式 Letter 纸张上预览图纸，无需上传文件即可下载。",
+      },
+      "zh-TW": {
+        name: "DWG 轉 PDF 轉換器",
+        description:
+          "在瀏覽器中將 AutoCAD DWG 圖面轉換為向量 PDF。在 A4、A3 或美規 Letter 紙張上預覽圖面，無須上傳檔案即可下載。",
+      },
+    },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: [
+      "dwg-viewer",
+      "dwg-to-dxf-converter",
+      "dxf-to-pdf-converter",
+    ],
   },
   "dwg-viewer": {
     slug: "dwg-viewer",

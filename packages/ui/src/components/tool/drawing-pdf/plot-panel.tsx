@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react"
-import { millimeters } from "@workspace/svg-pdf/svg"
+import { millimeters, plotLayout, plotPdf } from "@workspace/dxf-drawing/plot"
 import {
   ToolPanelCard,
   ToolPanelCardContent,
@@ -9,10 +9,18 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { plotLayout, plotPdf } from "./plot"
-import type { PaperSize } from "@workspace/svg-pdf/svg"
-import type { PlotDrawing } from "./plot"
-import type English from "./messages/en.json"
+import type { PaperSize, PlotDrawing } from "@workspace/dxf-drawing/plot"
+
+export type PlotMessages = {
+  preview: string
+  paperSize: string
+  letter: string
+  dimensions: string
+  fitPaper: string
+  download: string
+  working: string
+  saveFailed: string
+}
 
 export function PlotPanel({
   drawing,
@@ -24,7 +32,7 @@ export function PlotPanel({
 }: {
   drawing: PlotDrawing
   filename: string
-  messages: typeof English
+  messages: PlotMessages
   lang: string
   size: PaperSize
   onSize: (size: PaperSize) => void
@@ -56,13 +64,14 @@ export function PlotPanel({
     .replace("{height}", number.format(millimeters(sheet.height)))
 
   async function save() {
+    if (status === "working") return
     const controller = new AbortController()
     active.current = controller
     setStatus("working")
     try {
       const pdf = await plotPdf(drawing, size)
       if (controller.signal.aborted) return
-      downloadBlob(pdf, `${filename.replace(/\.dxf$/i, "") || "drawing"}.pdf`)
+      downloadBlob(pdf, filename)
       setStatus(undefined)
     } catch {
       if (!controller.signal.aborted) setStatus("failed")
@@ -80,10 +89,8 @@ export function PlotPanel({
             <img
               src={preview}
               alt={m.preview}
-              className="absolute object-contain"
+              className="absolute inset-0 m-auto object-contain"
               style={{
-                left: `${(sheet.x / sheet.width) * 100}%`,
-                top: `${(sheet.y / sheet.height) * 100}%`,
                 width: `${(sheet.artworkWidth / sheet.width) * 100}%`,
                 height: `${(sheet.artworkHeight / sheet.height) * 100}%`,
               }}
@@ -119,8 +126,8 @@ export function PlotPanel({
           </div>
           <Button
             type="button"
-            className="h-auto min-h-11 py-2 whitespace-normal"
-            disabled={status === "working"}
+            className="h-auto min-h-11 py-2 whitespace-normal aria-disabled:opacity-50"
+            aria-disabled={status === "working"}
             onClick={() => void save()}
           >
             {status === "working" ? (
