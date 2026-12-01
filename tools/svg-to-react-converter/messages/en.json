@@ -1,0 +1,21 @@
+{
+  "svgSource": "SVG source",
+  "pasteSvg": "Paste SVG markup here",
+  "openSvg": "Open SVG",
+  "tryExample": "Try an example",
+  "component": "React component",
+  "componentName": "Component name",
+  "outputFormat": "Format",
+  "outputPlaceholder": "The component code appears here",
+  "copyCode": "Copy code",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "download": "Download",
+  "svgPreview": "SVG preview",
+  "converting": "Converting SVG…",
+  "readError": "Could not read this SVG file. Try opening it again or paste the markup.",
+  "invalidSvg": "Enter one well-formed SVG. Check that it begins with an SVG element and that all tags are closed.",
+  "invalidName": "Use a component name that starts with an uppercase letter, such as ArrowIcon.",
+  "importantStyle": "Move inline styles that use !important into an SVG style element, then try again.",
+  "loadError": "Could not load the converter. Refresh the page and try again."
+}

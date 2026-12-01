@@ -246,6 +246,7 @@ catalog:
   iso-3166: 4.4.0
   iso-639-1: 3.1.7
   css-tree: 3.2.1
+  property-information: 7.2.0
   "@csstools/selector-specificity": 6.0.1
   postcss-selector-parser: 7.2.1
   "@types/css-tree": 3.2.0

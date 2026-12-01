@@ -2694,6 +2694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "SVG в компонент React",
+    slug: "svg-to-react-converter",
+  },
+  {
+    category: "image",
     name: "Просмотр SVG",
     slug: "svg-viewer",
   },

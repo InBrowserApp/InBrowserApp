@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera SVG till React-komponent",
+  "description": "Gör om SVG-kod eller filer till React-komponenter i JSX eller TSX. Förhandsgranska SVG:n, namnge komponenten och kopiera eller ladda ner koden i webbläsaren."
+}

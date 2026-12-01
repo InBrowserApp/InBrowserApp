@@ -1,0 +1,21 @@
+{
+  "svgSource": "โค้ด SVG ต้นฉบับ",
+  "pasteSvg": "วางโค้ด SVG ที่นี่",
+  "openSvg": "เปิดไฟล์ SVG",
+  "tryExample": "ลองใช้ตัวอย่าง",
+  "component": "คอมโพเนนต์ React",
+  "componentName": "ชื่อคอมโพเนนต์",
+  "outputFormat": "รูปแบบ",
+  "outputPlaceholder": "โค้ดคอมโพเนนต์จะแสดงที่นี่",
+  "copyCode": "คัดลอกโค้ด",
+  "copied": "คัดลอกแล้ว",
+  "copyFailed": "คัดลอกไม่ได้",
+  "download": "ดาวน์โหลด",
+  "svgPreview": "ตัวอย่าง SVG",
+  "converting": "กำลังแปลง SVG…",
+  "readError": "อ่านไฟล์ SVG นี้ไม่ได้ ลองเปิดไฟล์อีกครั้งหรือวางโค้ด SVG",
+  "invalidSvg": "ป้อน SVG ที่ถูกต้องหนึ่งรายการ ตรวจสอบว่าองค์ประกอบรากเป็น SVG และปิดทุกแท็กแล้ว",
+  "invalidName": "ตั้งชื่อคอมโพเนนต์ให้ขึ้นต้นด้วยตัวพิมพ์ใหญ่ เช่น ArrowIcon",
+  "importantStyle": "ย้าย CSS แบบอินไลน์ที่ใช้ !important ไปไว้ในองค์ประกอบ style ของ SVG แล้วลองอีกครั้ง",
+  "loadError": "โหลดเครื่องมือแปลงไม่ได้ รีเฟรชหน้าแล้วลองอีกครั้ง"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "SVGをReactコンポーネントに変換",
+  "description": "SVGコードやSVGファイルを、JSXまたはTypeScript（TSX）のReactコンポーネントに変換。ブラウザーでSVGをプレビューし、コンポーネントに名前を付けて、コードをコピーまたはダウンロードできます。"
+}

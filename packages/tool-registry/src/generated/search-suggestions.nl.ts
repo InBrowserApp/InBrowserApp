@@ -2694,6 +2694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "SVG omzetten naar een React-component",
+    slug: "svg-to-react-converter",
+  },
+  {
+    category: "image",
     name: "SVG-viewer",
     slug: "svg-viewer",
   },

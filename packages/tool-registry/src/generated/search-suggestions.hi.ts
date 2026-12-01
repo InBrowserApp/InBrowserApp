@@ -2694,6 +2694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "SVG से React कंपोनेंट बनाएँ",
+    slug: "svg-to-react-converter",
+  },
+  {
+    category: "image",
     name: "SVG व्यूअर",
     slug: "svg-viewer",
   },

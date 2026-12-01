@@ -1,0 +1,21 @@
+{
+  "svgSource": "SVG-broncode",
+  "pasteSvg": "Plak hier je SVG-code",
+  "openSvg": "SVG openen",
+  "tryExample": "Voorbeeld proberen",
+  "component": "React-component",
+  "componentName": "Componentnaam",
+  "outputFormat": "Formaat",
+  "outputPlaceholder": "Hier verschijnt de componentcode",
+  "copyCode": "Code kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "download": "Downloaden",
+  "svgPreview": "SVG-voorbeeldweergave",
+  "converting": "SVG wordt omgezet…",
+  "readError": "Het SVG-bestand kon niet worden gelezen. Open het opnieuw of plak de code.",
+  "invalidSvg": "Voer één geldige SVG in. Controleer of het hoofdelement een SVG-element is en alle tags gesloten zijn.",
+  "invalidName": "Begin de componentnaam met een hoofdletter, zoals in ArrowIcon.",
+  "importantStyle": "Verplaats inline stijlen met !important naar een style-element in de SVG en probeer het opnieuw.",
+  "loadError": "De converter kon niet worden geladen. Vernieuw de pagina en probeer het opnieuw."
+}

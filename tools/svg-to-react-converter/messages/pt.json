@@ -1,0 +1,21 @@
+{
+  "svgSource": "Código SVG",
+  "pasteSvg": "Cole o código SVG aqui",
+  "openSvg": "Abrir SVG",
+  "tryExample": "Testar um exemplo",
+  "component": "Componente React",
+  "componentName": "Nome do componente",
+  "outputFormat": "Formato",
+  "outputPlaceholder": "O código do componente aparecerá aqui",
+  "copyCode": "Copiar código",
+  "copied": "Copiado",
+  "copyFailed": "Falha ao copiar",
+  "download": "Baixar",
+  "svgPreview": "Prévia do SVG",
+  "converting": "Convertendo SVG…",
+  "readError": "Não foi possível ler este arquivo SVG. Tente abri-lo novamente ou cole o código.",
+  "invalidSvg": "Insira apenas um SVG bem formado. Confira se o elemento raiz é <svg> e se todas as tags estão fechadas.",
+  "invalidName": "Use um nome que comece com letra maiúscula, como ArrowIcon.",
+  "importantStyle": "Mova os estilos inline que usam !important para um elemento <style> do SVG e tente novamente.",
+  "loadError": "Não foi possível carregar o conversor. Recarregue a página e tente novamente."
+}

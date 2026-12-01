@@ -1,0 +1,21 @@
+{
+  "svgSource": "SVG 原始碼",
+  "pasteSvg": "在此貼上 SVG 程式碼",
+  "openSvg": "開啟 SVG",
+  "tryExample": "試用範例",
+  "component": "React 元件",
+  "componentName": "元件名稱",
+  "outputFormat": "輸出格式",
+  "outputPlaceholder": "產生的元件程式碼會顯示在這裡",
+  "copyCode": "複製程式碼",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "download": "下載",
+  "svgPreview": "SVG 預覽",
+  "converting": "正在轉換 SVG…",
+  "readError": "無法讀取這個 SVG 檔案。請重新開啟檔案，或直接貼上程式碼。",
+  "invalidSvg": "請輸入一份格式正確的 SVG。確認根元素是 SVG，且所有標籤均已閉合。",
+  "invalidName": "元件名稱請以大寫字母開頭，例如 ArrowIcon。",
+  "importantStyle": "請將含有 !important 的行內樣式移到 SVG 的 style 元素中，再試一次。",
+  "loadError": "無法載入轉換工具。請重新整理頁面後再試一次。"
+}

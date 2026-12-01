@@ -679,6 +679,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "svg-to-dxf-converter": () => import("@tool/svg-to-dxf-converter/page"),
   "svg-to-image-converter": () => import("@tool/svg-to-image-converter/page"),
   "svg-to-pdf-converter": () => import("@tool/svg-to-pdf-converter/page"),
+  "svg-to-react-converter": () => import("@tool/svg-to-react-converter/page"),
   "svg-viewer": () => import("@tool/svg-viewer/page"),
   "tcx-viewer": () => import("@tool/tcx-viewer/page"),
   "test-email-address-generator": () =>

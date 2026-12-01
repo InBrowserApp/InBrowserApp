@@ -2694,6 +2694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Chuyển SVG sang component React",
+    slug: "svg-to-react-converter",
+  },
+  {
+    category: "image",
     name: "Trình xem SVG",
     slug: "svg-viewer",
   },
