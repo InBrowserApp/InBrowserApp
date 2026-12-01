@@ -2523,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "url-parser-builder",
   },
   {
+    category: "web",
+    name: "Xóa tham số theo dõi khỏi URL",
+    slug: "url-tracking-cleaner",
+  },
+  {
     category: "developer",
     name: "Công cụ kiểm tra thiết bị USB",
     slug: "usb-device-inspector",

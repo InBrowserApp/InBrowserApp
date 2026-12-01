@@ -1,0 +1,15 @@
+{
+  "input": "Temizlenecek bağlantılar",
+  "placeholder": "Her satıra bir HTTP veya HTTPS bağlantısı yapıştırın",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "output": "Temizlenmiş bağlantılar",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalama başarısız",
+  "removedCount": "Kaldırılan izleme parametreleri ({count})",
+  "removedNames": "Kaldırılan parametre adları",
+  "noTracking": "Bilinen izleme parametresi bulunamadı.",
+  "signedCount": "İmzalı olabilecek bağlantılar değiştirilmedi ({count})",
+  "otherCount": "Diğer satırlar değiştirilmedi ({count}). http:// veya https:// ile başlayan bağlantılar yapıştırın."
+}

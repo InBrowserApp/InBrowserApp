@@ -2523,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "url-parser-builder",
   },
   {
+    category: "web",
+    name: "Pembuang Parameter Penjejakan URL",
+    slug: "url-tracking-cleaner",
+  },
+  {
     category: "developer",
     name: "Pemeriksa peranti USB",
     slug: "usb-device-inspector",

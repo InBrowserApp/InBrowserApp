@@ -1,0 +1,4 @@
+{
+  "name": "Tracking-Parameter aus URLs entfernen",
+  "description": "Bereinige URLs von UTM-Tags, Klick-IDs und bekannten Tracking-Parametern beim Teilen. Füge einen Link oder eine Liste ein und kopiere die bereinigten URLs im Browser."
+}

@@ -2523,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "url-parser-builder",
   },
   {
+    category: "web",
+    name: "URL ट्रैकिंग पैरामीटर हटाएँ",
+    slug: "url-tracking-cleaner",
+  },
+  {
     category: "developer",
     name: "USB डिवाइस इंस्पेक्टर",
     slug: "usb-device-inspector",

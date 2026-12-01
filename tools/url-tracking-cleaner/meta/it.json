@@ -1,0 +1,4 @@
+{
+  "name": "Rimuovi parametri di tracciamento dagli URL",
+  "description": "Pulisci gli URL rimuovendo tag UTM, ID di clic e parametri di tracciamento della condivisione noti. Incolla uno o più link e copia il risultato nel browser."
+}

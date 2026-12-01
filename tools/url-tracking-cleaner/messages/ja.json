@@ -1,0 +1,15 @@
+{
+  "input": "整理するリンク",
+  "placeholder": "HTTPまたはHTTPSリンクを1行に1つ貼り付け",
+  "example": "例を試す",
+  "clear": "クリア",
+  "output": "整理後のリンク",
+  "copy": "結果をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした",
+  "removedCount": "削除した追跡パラメータ（{count}）",
+  "removedNames": "削除したパラメータ名",
+  "noTracking": "既知の追跡パラメータは見つかりませんでした。",
+  "signedCount": "署名付きの可能性があるため変更しなかったリンク（{count}）",
+  "otherCount": "変更しなかったその他の行（{count}）。http://またはhttps://で始まるリンクを貼り付けてください。"
+}

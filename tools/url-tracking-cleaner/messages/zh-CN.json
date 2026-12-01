@@ -1,0 +1,15 @@
+{
+  "input": "待清理的链接",
+  "placeholder": "每行粘贴一个 HTTP 或 HTTPS 链接",
+  "example": "试用示例",
+  "clear": "清空",
+  "output": "清理后的链接",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "removedCount": "已移除 {count} 个跟踪参数",
+  "removedNames": "已移除的参数名",
+  "noTracking": "未找到工具可识别的跟踪参数。",
+  "signedCount": "保留了 {count} 条疑似签名链接",
+  "otherCount": "有 {count} 行保持原样。请粘贴以 http:// 或 https:// 开头的链接。"
+}

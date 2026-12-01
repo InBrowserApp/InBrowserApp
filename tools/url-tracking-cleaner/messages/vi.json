@@ -1,0 +1,15 @@
+{
+  "input": "Liên kết cần làm sạch",
+  "placeholder": "Dán mỗi liên kết HTTP hoặc HTTPS trên một dòng",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "output": "Liên kết đã làm sạch",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "copyFailed": "Sao chép thất bại",
+  "removedCount": "Tham số theo dõi đã xóa ({count})",
+  "removedNames": "Tên tham số đã xóa",
+  "noTracking": "Không tìm thấy tham số theo dõi đã biết.",
+  "signedCount": "Liên kết có thể có chữ ký được giữ nguyên ({count})",
+  "otherCount": "Dòng khác được giữ nguyên ({count}). Hãy dán liên kết bắt đầu bằng http:// hoặc https://."
+}

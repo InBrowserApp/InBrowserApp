@@ -1,0 +1,4 @@
+{
+  "name": "Fjern sporingsparametere fra URL-er",
+  "description": "Rens URL-er for UTM-tagger, klikk-ID-er og kjente sporingsparametere for deling. Lim inn én lenke eller en liste og kopier resultatet i nettleseren."
+}

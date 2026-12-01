@@ -1,0 +1,15 @@
+{
+  "input": "待清理的連結",
+  "placeholder": "每行貼上一個 HTTP 或 HTTPS 連結",
+  "example": "試用範例",
+  "clear": "清除",
+  "output": "清理後的連結",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "copyFailed": "無法複製",
+  "removedCount": "已移除的參數（{count}）",
+  "removedNames": "已移除的參數名稱",
+  "noTracking": "找不到已知的追蹤參數。",
+  "signedCount": "疑似簽章連結保持不變（{count}）",
+  "otherCount": "其他行保持不變（{count}）。請貼上以 http:// 或 https:// 開頭的連結。"
+}

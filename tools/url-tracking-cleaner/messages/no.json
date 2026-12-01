@@ -1,0 +1,15 @@
+{
+  "input": "Lenker som skal renses",
+  "placeholder": "Lim inn én HTTP- eller HTTPS-lenke per linje",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "output": "Rensede lenker",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "removedCount": "Fjernede parametere ({count})",
+  "removedNames": "Navn på fjernede parametere",
+  "noTracking": "Ingen kjente sporingsparametere funnet.",
+  "signedCount": "Mulig signerte lenker uendret ({count})",
+  "otherCount": "Andre linjer uendret ({count}). Lim inn lenker som begynner med http:// eller https://."
+}

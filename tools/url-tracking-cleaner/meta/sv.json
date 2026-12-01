@@ -1,0 +1,4 @@
+{
+  "name": "Ta bort spårningsparametrar från URL:er",
+  "description": "Rensa URL:er från UTM-taggar, klick-ID:n och kända spårningsparametrar för delning. Klistra in en länk eller lista och kopiera resultatet i webbläsaren."
+}

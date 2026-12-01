@@ -1,0 +1,15 @@
+{
+  "input": "Links to clean",
+  "placeholder": "Paste one HTTP or HTTPS link per line",
+  "example": "Try example",
+  "clear": "Clear",
+  "output": "Cleaned links",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "removedCount": "Tracking parameters removed ({count})",
+  "removedNames": "Removed parameter names",
+  "noTracking": "No recognized tracking parameters found.",
+  "signedCount": "Potentially signed links kept unchanged ({count})",
+  "otherCount": "Other lines kept unchanged ({count}). Paste links starting with http:// or https://."
+}

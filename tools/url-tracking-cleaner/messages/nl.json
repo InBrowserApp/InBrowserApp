@@ -1,0 +1,15 @@
+{
+  "input": "Links om op te schonen",
+  "placeholder": "Plak één HTTP- of HTTPS-link per regel",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "output": "Opgeschoonde links",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "removedCount": "Verwijderde parameters ({count})",
+  "removedNames": "Namen verwijderde parameters",
+  "noTracking": "Geen bekende trackingparameters gevonden.",
+  "signedCount": "Mogelijk ondertekende links ongewijzigd ({count})",
+  "otherCount": "Andere regels ongewijzigd ({count}). Plak links die beginnen met http:// of https://."
+}
