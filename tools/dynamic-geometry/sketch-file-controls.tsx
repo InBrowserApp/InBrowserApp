@@ -1,3 +1,5 @@
+import { Button } from "@workspace/ui/components/ui/button"
+import { Eye } from "@workspace/ui/icons"
 import { useRef, type RefObject, type ComponentProps } from "react"
 import {
   download,
@@ -16,17 +18,29 @@ type Props = Omit<
   "onNew" | "onOpen" | "onSave" | "onExport"
 > & {
   project: Sketch
+  language: string
+  hiddenAvailable: boolean
+  showHidden: boolean
+  onToggleHidden: () => void
   svg: RefObject<SVGSVGElement | null>
   replaceSketch: (project: Sketch) => void
   setNotice: (notice: string) => void
+  summary: string
+  setSummary: (summary: string) => void
 }
 
 export function SketchFileControls({
   project,
+  language,
   messages,
   svg,
   replaceSketch,
   setNotice,
+  summary,
+  setSummary,
+  hiddenAvailable,
+  showHidden,
+  onToggleHidden,
   ...viewControls
 }: Props) {
   const file = useRef<HTMLInputElement>(null)
@@ -43,18 +57,45 @@ export function SketchFileControls({
           : undefined
       if (version !== importVersion.current) return
       if (!legacy) {
-        replaceSketch(readSketch(source))
+        const document = readSketch(source)
+        setSummary("")
+        replaceSketch(document)
         return
       }
-      replaceSketch({ ...newSketch(), pages: legacy.pages })
-      if (legacy.skipped) {
-        setNotice(
-          messages.legacyObjectsSkipped.replace(
-            "{count}",
-            String(legacy.skipped)
-          )
-        )
-      }
+      const active = legacy.pages.findIndex((page) =>
+        page.shapes.some((shape) => !shape.hidden)
+      )
+      replaceSketch({
+        ...newSketch(),
+        pages: legacy.pages,
+        active: Math.max(0, active),
+      })
+      const imported = legacy.pages.reduce(
+        (count, page) => count + page.shapes.length,
+        0
+      )
+      const numbers = new Intl.NumberFormat(language)
+      const dependent =
+        "dependent" in legacy && typeof legacy.dependent === "number"
+          ? legacy.dependent
+          : undefined
+      const report =
+        dependent !== undefined
+          ? messages.legacyImportSummary
+              .replace("{imported}", numbers.format(imported))
+              .replace("{total}", numbers.format(imported + legacy.skipped)) +
+            (dependent > 0
+              ? " " +
+                messages.legacyMissingDependencies.replace(
+                  "{dependent}",
+                  numbers.format(dependent)
+                )
+              : "")
+          : messages.legacyObjectsSkipped.replace(
+              "{count}",
+              numbers.format(legacy.skipped)
+            )
+      setSummary(`${selected.name} · ${report}`)
     } catch {
       if (version !== importVersion.current) return
       setNotice(
@@ -67,7 +108,7 @@ export function SketchFileControls({
 
   async function exportDrawing(format: ImageFormat) {
     try {
-      if (svg.current) await exportPage(svg.current, format)
+      if (svg.current) await exportPage(svg.current, format, language)
     } catch {
       setNotice(messages.exportFailed)
     }
@@ -80,6 +121,7 @@ export function SketchFileControls({
         messages={messages}
         onNew={() => {
           importVersion.current++
+          setSummary("")
           replaceSketch(newSketch())
         }}
         onOpen={() => file.current?.click()}
@@ -91,6 +133,27 @@ export function SketchFileControls({
         }
         onExport={exportDrawing}
       />
+      {(summary || hiddenAvailable) && (
+        <div className="flex flex-wrap items-center justify-between gap-1 border-t px-3 py-1">
+          <p
+            aria-live="polite"
+            className="min-w-0 text-sm wrap-anywhere text-muted-foreground"
+          >
+            {summary}
+          </p>
+          {hiddenAvailable && (
+            <Button
+              size="sm"
+              variant="ghost"
+              aria-pressed={showHidden}
+              onClick={onToggleHidden}
+            >
+              <Eye />
+              {messages.showHidden}
+            </Button>
+          )}
+        </div>
+      )}
       <input
         hidden
         ref={file}

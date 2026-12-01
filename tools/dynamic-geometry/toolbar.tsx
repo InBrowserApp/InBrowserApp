@@ -1,4 +1,6 @@
+import { useState } from "react"
 import {
+  ChevronDown,
   Circle,
   Dot,
   Download,
@@ -22,6 +24,12 @@ import {
   ZoomOut,
 } from "@workspace/ui/icons"
 import { Button } from "@workspace/ui/components/ui/button"
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@workspace/ui/components/ui/dropdown-menu"
 import { requirements, type Tool } from "./construction"
 import type { ImageFormat } from "./export-page"
 
@@ -99,6 +107,8 @@ function constructionHint(messages: Messages, tool: Tool, inputCount: number) {
   if (tool === "polygon" && inputCount >= 3) return messages.closePolygon
   const step = requirements[tool][inputCount]
   if (step === "line") return messages.nextLine
+  if (step === "segment") return messages.chooseSegment
+  if (step === "polygon") return messages.choosePolygon
   if (step === "curve") return messages.nextCurve
   if ((tool === "angle" || tool === "angleBisector") && inputCount === 1) {
     return messages.angleVertex
@@ -158,6 +168,57 @@ export function EditBar({
   )
 }
 
+function ExportMenu({
+  messages,
+  onExport,
+}: {
+  messages: Messages
+  onExport: (format: ImageFormat) => void
+}) {
+  const [portalContainer, setPortalContainer] = useState<HTMLElement>()
+  const formats = [
+    { format: "svg", label: messages.exportImage, Icon: FileImage },
+    { format: "png", label: messages.exportPng, Icon: FileImage },
+    { format: "jpeg", label: messages.exportJpeg, Icon: FileImage },
+    { format: "pdf", label: messages.exportPdf, Icon: FileText },
+  ] satisfies { format: ImageFormat; label: string; Icon: typeof FileImage }[]
+  return (
+    <DropdownMenu
+      modal={false}
+      onOpenChange={(open) => {
+        if (!open) return
+        // Native fullscreen renders only the fullscreen element's subtree.
+        const element = document.fullscreenElement
+        setPortalContainer(element instanceof HTMLElement ? element : undefined)
+      }}
+    >
+      <DropdownMenuTrigger asChild>
+        <Button type="button" variant="ghost" size="sm" className="h-9 sm:h-7">
+          <Download aria-hidden="true" />
+          {messages.exportDrawing}
+          <ChevronDown aria-hidden="true" className="size-3" />
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent
+        side="top"
+        portalContainer={portalContainer}
+        className="w-auto min-w-36"
+      >
+        {formats.map(({ format, label, Icon }) => (
+          <DropdownMenuItem
+            key={format}
+            className="min-h-9 sm:min-h-8"
+            onSelect={() => onExport(format)}
+          >
+            <Icon aria-hidden="true" />
+            {label}
+          </DropdownMenuItem>
+        ))}
+      </DropdownMenuContent>
+    </DropdownMenu>
+  )
+}
+
 export function DocumentBar({
   messages,
   grid,
@@ -183,14 +244,6 @@ export function DocumentBar({
     { label: messages.newSketch, Icon: File, run: onNew },
     { label: messages.importSketch, Icon: Folder, run: onOpen },
     { label: messages.saveSketch, Icon: FileJson2, run: onSave },
-    { label: messages.exportImage, Icon: Download, run: () => onExport("svg") },
-    { label: messages.exportPng, Icon: FileImage, run: () => onExport("png") },
-    {
-      label: messages.exportJpeg,
-      Icon: FileImage,
-      run: () => onExport("jpeg"),
-    },
-    { label: messages.exportPdf, Icon: FileText, run: () => onExport("pdf") },
   ]
   const view = [
     { label: messages.grid, Icon: Grid2X2, run: onToggleGrid, pressed: grid },
@@ -199,21 +252,29 @@ export function DocumentBar({
     { label: messages.resetView, Icon: RefreshCcw, run: onResetView },
   ]
   return (
-    <div className="flex flex-wrap justify-between gap-1 p-2">
-      <div className="flex flex-wrap gap-1">
-        {files.map(({ label, Icon, run }) => (
-          <Button key={label} variant="ghost" size="sm" onClick={run}>
-            <Icon />
-            {label}
-          </Button>
-        ))}
-      </div>
-      <div className="flex gap-1">
+    <div className="flex flex-wrap items-center gap-1 p-2">
+      {files.map(({ label, Icon, run }) => (
+        <Button
+          key={label}
+          type="button"
+          variant="ghost"
+          size="sm"
+          className="h-9 sm:h-7"
+          onClick={run}
+        >
+          <Icon aria-hidden="true" />
+          {label}
+        </Button>
+      ))}
+      <ExportMenu messages={messages} onExport={onExport} />
+      <div className="ms-auto flex shrink-0 gap-1">
         {view.map(({ label, Icon, run, pressed }) => (
           <Button
             key={label}
+            type="button"
             variant="ghost"
             size="icon-sm"
+            className="size-9 sm:size-7"
             aria-label={label}
             title={label}
             aria-pressed={pressed}

@@ -1,6 +1,6 @@
 import type { Kind, Shape } from "./core/model"
 import type { Page } from "./document"
-import { fitPagePoints } from "./legacy-page"
+import { fitLegacyPage } from "./legacy-page"
 
 const chunk = {
   document: 900,
@@ -10,8 +10,10 @@ const chunk = {
   objectStart: 2000,
   references: 2002,
   parameters: 2003,
+  label: 2005,
   objectEnd: 2007,
   coordinates: 2201,
+  measurePlacement: 2307,
 } as const
 
 type Imported = { shape: Shape; category: number }
@@ -21,6 +23,8 @@ type RecordData = {
   refs?: number[]
   parameters?: DataView
   coordinates?: DataView
+  label?: string
+  measurePosition?: Shape["position"]
 }
 
 function readReferences(payload: DataView) {
@@ -32,6 +36,14 @@ function readReferences(payload: DataView) {
   return Array.from({ length: count }, (_, index) =>
     payload.getUint32(4 + index * 4, true)
   )
+}
+
+function readLabel(payload: DataView) {
+  if (payload.byteLength < 24) return
+  const length = payload.getUint16(22, true)
+  if (!length || length > payload.byteLength - 24) return
+  const bytes = new Uint8Array(payload.buffer, payload.byteOffset + 24, length)
+  return new TextDecoder("windows-1252").decode(bytes).split("\0")[0]?.trim()
 }
 
 function convert(
@@ -54,6 +66,8 @@ function convert(
     kind,
     refs,
     color,
+    label: record.label,
+    hidden: (header.getUint16(2, true) & 1) !== 0,
     ...fields,
   })
   const hasRefs = (categories: number[], count: number) =>
@@ -85,13 +99,20 @@ function convert(
     return create("segment")
   if (code === 3 && category === 3 && subtype === 28 && hasRefs([1], 2))
     return create("circle")
-  if (code === 5 && category === 2 && subtype === 47 && hasRefs([1], 2))
+  if (code === 63 && category === 2 && subtype === 12 && hasRefs([1], 2))
     return create("line")
-  if (code === 6 && category === 2 && subtype === 46 && refs.length === 2) {
-    const [point, line] = refs.map((ref) => objects.get(ref))
-    if (point && line && point.category === 1 && line.category === 2)
-      return create("parallel")
-  }
+  if (code === 64 && category === 2 && subtype === 13 && hasRefs([1], 2))
+    return create("ray")
+
+  const [first, second] = refs.map((ref) => objects.get(ref))
+  const pointAndLine =
+    refs.length === 2 && first?.category === 1 && second?.category === 2
+  if (code === 5 && category === 2 && subtype === 47 && pointAndLine)
+    return create("perpendicular")
+  if (code === 6 && category === 2 && subtype === 46 && pointAndLine)
+    return create("parallel")
+  if (code === 34 && category === 1 && subtype === 4 && pointAndLine)
+    return create("reflect")
   if (
     code === 8 &&
     category === 4 &&
@@ -101,14 +122,27 @@ function convert(
   ) {
     return create("polygon")
   }
+  if (code === 81 && category === 12 && subtype === 67 && hasRefs([1], 3))
+    return create("arc")
   if (code === 9 && category === 1 && subtype === 45 && hasRefs([2], 2))
     return create("intersection")
+
+  // GSP4 keeps each line-circle branch as its own dependent object.
+  if (
+    (code === 11 || code === 12) &&
+    category === 1 &&
+    subtype === 45 &&
+    hasRefs([2, 3], 2) &&
+    first?.category !== second?.category
+  ) {
+    return create("intersection", { parameter: code === 11 ? 0 : 1 })
+  }
 
   if (
     code === 15 &&
     category === 1 &&
     subtype === 10 &&
-    hasRefs([2, 3], 1) &&
+    hasRefs([2, 3, 12], 1) &&
     parameters
   ) {
     const path = objects.get(refs[0]!)!
@@ -123,6 +157,49 @@ function convert(
         : value
       if (Number.isFinite(parameter)) return create("onCurve", { parameter })
     }
+  }
+  if (
+    code === 21 &&
+    category === 1 &&
+    subtype === 4 &&
+    hasRefs([1], 1) &&
+    parameters?.byteLength === 52 &&
+    parameters.getUint16(0, true) === 21
+  ) {
+    const x = parameters.getFloat64(4, true)
+    const y = parameters.getFloat64(12, true)
+    const magnitude = parameters.getFloat64(32, true)
+    if (Number.isFinite(magnitude) && Math.abs(Math.hypot(x, y) - 1) < 1e-8)
+      return create("translate", {
+        position: { x: y * magnitude, y: x * magnitude },
+      })
+  }
+
+  const position = record.measurePosition
+  if (code === 36 && category === 7 && subtype === 48 && hasRefs([2], 1))
+    return create("length", { position })
+  if (code === 42 && category === 7 && subtype === 50 && hasRefs([4], 1))
+    return create("area", { position })
+  if (code === 47 && category === 7 && subtype === 51 && hasRefs([2], 2))
+    return create("lengthRatio", { position })
+  if (
+    category === 4 &&
+    subtype === 52 &&
+    first?.category === 4 &&
+    second?.category === 1
+  ) {
+    if (
+      code === 31 &&
+      refs.length === 4 &&
+      refs.slice(2).every((id) => objects.get(id)?.category === 2)
+    )
+      return create("dilate")
+    if (
+      code === 33 &&
+      refs.length === 3 &&
+      objects.get(refs[2]!)?.category === 7
+    )
+      return create("dilate")
   }
   if (
     code === 27 &&
@@ -151,6 +228,7 @@ function convert(
 export function readGsp4(buffer: ArrayBuffer): {
   pages: Page[]
   skipped: number
+  dependent: number
 } {
   const view = new DataView(buffer)
   if (
@@ -166,6 +244,7 @@ export function readGsp4(buffer: ArrayBuffer): {
   let name = ""
   let index = 0
   let skipped = 0
+  let dependent = 0
   let offset = 4
   while (offset < view.byteLength) {
     if (offset + 8 > view.byteLength)
@@ -200,6 +279,13 @@ export function readGsp4(buffer: ArrayBuffer): {
       if (type === chunk.references) pending.refs = readReferences(payload)
       if (type === chunk.parameters) pending.parameters = payload
       if (type === chunk.coordinates) pending.coordinates = payload
+      if (type === chunk.label) pending.label = readLabel(payload)
+      if (type === chunk.measurePlacement && size >= 16) {
+        pending.measurePosition = {
+          x: payload.getInt16(12, true),
+          y: payload.getInt16(14, true),
+        }
+      }
       if (type === chunk.objectEnd) {
         const object = convert(pending, ++index, objects)
         if (object)
@@ -207,7 +293,10 @@ export function readGsp4(buffer: ArrayBuffer): {
             shape: object,
             category: pending.header.getUint16(6, true),
           })
-        else skipped++
+        else {
+          skipped++
+          if (pending.refs?.some((ref) => !objects!.has(ref))) dependent++
+        }
         pending = undefined
       }
     }
@@ -215,12 +304,12 @@ export function readGsp4(buffer: ArrayBuffer): {
       if (pending) throw new Error("Invalid or unsupported GSP4 sketch")
       pages.push({
         name,
-        shapes: fitPagePoints([...objects.values()].map(({ shape }) => shape)),
+        shapes: fitLegacyPage([...objects.values()].map(({ shape }) => shape)),
       })
       objects = undefined
     }
   }
   if (objects || !pages.some((page) => page.shapes.length))
     throw new Error("Invalid or unsupported GSP4 sketch")
-  return { pages, skipped }
+  return { pages, skipped, dependent }
 }

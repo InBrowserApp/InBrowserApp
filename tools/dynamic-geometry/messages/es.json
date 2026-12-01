@@ -83,5 +83,14 @@
   "fullscreen": "Pantalla completa",
   "exitFullscreen": "Salir de pantalla completa",
   "objectColor": "Color del objeto",
-  "aboutExport": "Exporta la página actual en SVG para obtener un dibujo vectorial, en PNG o JPEG para obtener una imagen, o en PDF para imprimir. Selecciona un objeto para cambiar su color. Activa Pantalla completa para tener más espacio al editar el dibujo."
+  "aboutExport": "Exporta la página actual como SVG o PDF vectorial, o como imagen PNG o JPEG. Selecciona un objeto para cambiar su color. Activa Pantalla completa para tener más espacio al editar.",
+  "exportDrawing": "Exportar",
+  "legacyImportSummary": "Se importaron {imported} de {total} objetos de las páginas del dibujo.",
+  "arc": "Arco por tres puntos",
+  "length": "Longitud del segmento",
+  "area": "Área del polígono",
+  "chooseSegment": "Elige un segmento.",
+  "choosePolygon": "Elige un polígono.",
+  "showHidden": "Mostrar objetos ocultos",
+  "legacyMissingDependencies": "De los objetos omitidos, {dependent} dependen de objetos que faltan."
 }

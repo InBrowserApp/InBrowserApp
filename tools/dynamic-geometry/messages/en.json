@@ -83,5 +83,14 @@
   "fullscreen": "Fullscreen",
   "exitFullscreen": "Exit fullscreen",
   "objectColor": "Object color",
-  "aboutExport": "Export the current page as SVG for a vector diagram, PNG or JPEG for an image, or PDF for printing. Select an object to change its color. Open Fullscreen for more space to edit the sketch."
+  "aboutExport": "Export the current page as a vector SVG or PDF, or as a PNG or JPEG image. Select an object to change its color. Open Fullscreen for more room to edit.",
+  "exportDrawing": "Export",
+  "legacyImportSummary": "Imported {imported} of {total} objects on sketch pages.",
+  "arc": "Arc through three points",
+  "length": "Segment length",
+  "area": "Polygon area",
+  "chooseSegment": "Choose a segment.",
+  "choosePolygon": "Choose a polygon.",
+  "showHidden": "Show hidden objects",
+  "legacyMissingDependencies": "Of the skipped objects, {dependent} have missing dependencies."
 }

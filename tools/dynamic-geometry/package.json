@@ -9,8 +9,8 @@
   },
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*",
-    "pdf-lib": "catalog:"
+    "@workspace/svg-pdf": "workspace:*",
+    "@workspace/ui": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",

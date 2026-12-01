@@ -30,8 +30,10 @@ export default function GeometryClient({
   const sketch = useSketch()
   const { project, shapes, commitProject } = sketch
   const [grid, setGrid] = useState(true)
+  const [showHidden, setShowHidden] = useState(false)
   const [view, setView] = useState(initialView)
   const [notice, setNotice] = useState("")
+  const [importSummary, setImportSummary] = useState("")
   const [speed, setSpeed] = useState(1)
   const svg = useRef<SVGSVGElement>(null)
   const fullscreen = useFullscreen()
@@ -64,6 +66,12 @@ export default function GeometryClient({
     resetEditor()
   }
 
+  function history(action: "undo" | "redo") {
+    sketch[action]()
+    setImportSummary("")
+    resetEditor()
+  }
+
   const interaction = useInteraction({
     moving: tools.moving,
     box: viewport.box,
@@ -77,14 +85,8 @@ export default function GeometryClient({
       animation.stop()
       tools.activate(position, id)
     },
-    undo() {
-      sketch.undo()
-      resetEditor()
-    },
-    redo() {
-      sketch.redo()
-      resetEditor()
-    },
+    undo: () => history("undo"),
+    redo: () => history("redo"),
     escape: () => resetEditor(),
     remove,
   })
@@ -229,14 +231,8 @@ export default function GeometryClient({
           canUndo={sketch.canUndo}
           canRedo={sketch.canRedo}
           canRemove={!!tools.selectedShape}
-          onUndo={() => {
-            sketch.undo()
-            resetEditor()
-          }}
-          onRedo={() => {
-            sketch.redo()
-            resetEditor()
-          }}
+          onUndo={() => history("undo")}
+          onRedo={() => history("redo")}
           onRemove={remove}
         />
         <GeometryCanvas
@@ -249,20 +245,32 @@ export default function GeometryClient({
           geometry={geometry}
           shapes={frame}
           selection={tools.selection}
+          showHidden={showHidden}
           grid={grid}
           moving={tools.moving}
           fullscreen={fullscreen.active}
         />
         <SketchFileControls
+          language={language}
           messages={messages}
           grid={grid}
           project={project}
           svg={svg}
           replaceSketch={(next) => {
             commitProject(next)
+            setShowHidden(false)
             resetEditor(true)
           }}
           setNotice={setNotice}
+          summary={importSummary}
+          setSummary={setImportSummary}
+          hiddenAvailable={shapes.some((shape) => shape.hidden)}
+          showHidden={showHidden}
+          onToggleHidden={() => {
+            setShowHidden(!showHidden)
+            if (showHidden && tools.selectedShape?.hidden)
+              tools.selectTool("move")
+          }}
           onToggleGrid={() => setGrid(!grid)}
           onZoom={(factor) =>
             setView((previous) => ({

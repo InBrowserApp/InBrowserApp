@@ -83,5 +83,14 @@
   "fullscreen": "Skrin penuh",
   "exitFullscreen": "Keluar daripada skrin penuh",
   "objectColor": "Warna objek",
-  "aboutExport": "Eksport halaman ini sebagai SVG untuk rajah vektor, PNG atau JPEG untuk imej, atau PDF untuk dicetak. Pilih objek untuk menukar warnanya. Gunakan Skrin penuh untuk mendapatkan lebih ruang bagi mengedit lakaran."
+  "aboutExport": "Eksport halaman semasa sebagai SVG atau PDF vektor, atau sebagai imej PNG atau JPEG. Pilih objek untuk menukar warnanya. Gunakan Skrin penuh untuk mendapatkan lebih ruang mengedit.",
+  "exportDrawing": "Eksport",
+  "legacyImportSummary": "Berjaya mengimport {imported} daripada {total} objek pada halaman lakaran.",
+  "arc": "Lengkok melalui tiga titik",
+  "length": "Panjang tembereng garis",
+  "area": "Luas poligon",
+  "chooseSegment": "Pilih tembereng garis.",
+  "choosePolygon": "Pilih poligon.",
+  "showHidden": "Tunjukkan objek tersembunyi",
+  "legacyMissingDependencies": "Antara objek yang dilangkau, {dependent} bergantung pada objek yang tiada."
 }

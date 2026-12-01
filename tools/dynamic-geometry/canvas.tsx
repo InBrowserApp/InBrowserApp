@@ -1,5 +1,4 @@
 import {
-  useId,
   type CSSProperties,
   type ComponentPropsWithoutRef,
   type RefObject,
@@ -20,6 +19,7 @@ type CanvasProps = Omit<ComponentPropsWithoutRef<"svg">, "cursor"> & {
   box: Viewport
   pixelScale: number
   selection: number[]
+  showHidden: boolean
   grid: boolean
   cursor?: Point
   moving: boolean
@@ -36,12 +36,12 @@ export function GeometryCanvas({
   box,
   pixelScale,
   selection,
+  showHidden,
   grid,
   cursor,
   moving,
   ...events
 }: CanvasProps) {
-  const gridId = useId()
   const interval = view.scale < 16 ? 5 : view.scale > 100 ? 0.5 : 1
   const gridStep = view.scale * interval
   return (
@@ -63,25 +63,16 @@ export function GeometryCanvas({
         } as CSSProperties
       }
     >
-      <defs>
-        <pattern
-          id={gridId}
-          x={width / 2 - view.x * view.scale}
-          y={height / 2 - view.y * view.scale}
-          width={gridStep}
-          height={gridStep}
-          patternUnits="userSpaceOnUse"
-        >
-          <path
-            d={`M ${gridStep} 0 H 0 V ${gridStep}`}
-            fill="none"
-            stroke="#cbd5e1"
-            strokeWidth="0.8"
-          />
-        </pattern>
-      </defs>
       <rect {...box} fill="#f8fafc" />
-      {grid && <rect {...box} fill={`url(#${gridId})`} />}
+      {grid && (
+        <path
+          d={gridPath(box, view, gridStep)}
+          fill="none"
+          stroke="#cbd5e1"
+          strokeWidth={0.8}
+          pointerEvents="none"
+        />
+      )}
       {shapes.some((shape) => shape.kind === "graph") && (
         <CartesianAxes
           view={view}
@@ -95,6 +86,7 @@ export function GeometryCanvas({
         geometry={geometry}
         shapes={shapes}
         selection={selection}
+        showHidden={showHidden}
         view={view}
         box={box}
         language={language}
@@ -114,4 +106,23 @@ export function GeometryCanvas({
       )}
     </svg>
   )
+}
+
+function gridPath(box: Viewport, view: View, step: number) {
+  const xOrigin = width / 2 - view.x * view.scale
+  const yOrigin = height / 2 - view.y * view.scale
+  const right = box.x + box.width
+  const bottom = box.y + box.height
+  const lines: string[] = []
+  const xStart = Math.ceil((box.x - xOrigin) / step)
+  const xEnd = Math.floor((right - xOrigin) / step)
+  const yStart = Math.ceil((box.y - yOrigin) / step)
+  const yEnd = Math.floor((bottom - yOrigin) / step)
+  for (let i = xStart; i <= xEnd; i++) {
+    lines.push(`M${xOrigin + i * step} ${box.y} V${bottom}`)
+  }
+  for (let i = yStart; i <= yEnd; i++) {
+    lines.push(`M${box.x} ${yOrigin + i * step} H${right}`)
+  }
+  return lines.join(" ")
 }

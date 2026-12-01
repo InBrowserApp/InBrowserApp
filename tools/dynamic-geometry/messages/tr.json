@@ -83,5 +83,14 @@
   "fullscreen": "Tam ekran",
   "exitFullscreen": "Tam ekrandan çık",
   "objectColor": "Nesne rengi",
-  "aboutExport": "Geçerli sayfayı vektör çizimi için SVG, görsel için PNG veya JPEG, yazdırmak için PDF olarak dışa aktarın. Rengini değiştirmek için bir nesne seçin. Çizimi düzenlemek için daha fazla alana ihtiyacınız varsa Tam ekran’ı açın."
+  "aboutExport": "Geçerli sayfayı SVG veya PDF biçiminde vektör dosyası ya da PNG veya JPEG biçiminde görsel olarak dışa aktarın. Rengini değiştirmek için bir nesne seçin. Daha geniş bir düzenleme alanı için tam ekranı açın.",
+  "exportDrawing": "Dışa aktar",
+  "legacyImportSummary": "Çizim sayfalarındaki {imported} / {total} nesne içe aktarıldı.",
+  "arc": "Üç noktadan geçen yay",
+  "length": "Doğru parçasının uzunluğu",
+  "area": "Çokgenin alanı",
+  "chooseSegment": "Bir doğru parçası seçin.",
+  "choosePolygon": "Bir çokgen seçin.",
+  "showHidden": "Gizli nesneleri göster",
+  "legacyMissingDependencies": "Atlanan nesnelerin {dependent} tanesinin bağımlı olduğu nesneler eksik."
 }

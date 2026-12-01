@@ -1,6 +1,6 @@
 import type { Kind, Shape } from "./core/model"
 import type { Page } from "./document"
-import { curveKinds, fitPagePoints, lineKinds, pointKinds } from "./legacy-page"
+import { curveKinds, fitLegacyPage, lineKinds, pointKinds } from "./legacy-page"
 
 type Definition = { id: number; name: string; values: number[]; format: string }
 
@@ -114,7 +114,7 @@ function readApplet(source: string) {
   }
 
   return {
-    shapes: fitPagePoints([...shapes.values()]),
+    shapes: fitLegacyPage([...shapes.values()]),
     skipped: items.length - shapes.size,
   }
 }

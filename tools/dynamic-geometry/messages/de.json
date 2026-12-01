@@ -83,5 +83,14 @@
   "fullscreen": "Vollbild",
   "exitFullscreen": "Vollbild beenden",
   "objectColor": "Objektfarbe",
-  "aboutExport": "Exportiere die aktuelle Seite als SVG für eine Vektorgrafik, als PNG oder JPEG für ein Bild oder als PDF zum Drucken. Wähle ein Objekt aus, um seine Farbe zu ändern. Im Vollbild hast du mehr Platz zum Bearbeiten der Zeichnung."
+  "aboutExport": "Exportiere die aktuelle Seite als SVG oder PDF für eine Vektorgrafik oder als PNG oder JPEG für ein Rasterbild. Wähle ein Objekt aus, um seine Farbe zu ändern. Im Vollbild hast du mehr Platz zum Bearbeiten.",
+  "exportDrawing": "Exportieren",
+  "legacyImportSummary": "{imported} von {total} Objekten auf Zeichnungsseiten wurden importiert.",
+  "arc": "Kreisbogen durch drei Punkte",
+  "length": "Streckenlänge",
+  "area": "Flächeninhalt eines Vielecks",
+  "chooseSegment": "Wähle eine Strecke.",
+  "choosePolygon": "Wähle ein Vieleck.",
+  "showHidden": "Ausgeblendete Objekte anzeigen",
+  "legacyMissingDependencies": "Bei {dependent} der übersprungenen Objekte fehlen Abhängigkeiten."
 }

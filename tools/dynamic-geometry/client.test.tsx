@@ -138,7 +138,10 @@ describe("geometry sketchpad", () => {
     const link = vi
       .spyOn(HTMLAnchorElement.prototype, "click")
       .mockImplementation(() => {})
-    click(messages.exportImage)
+    fireEvent.keyDown(button(messages.exportDrawing), { key: "Enter" })
+    fireEvent.click(
+      screen.getByRole("menuitem", { name: messages.exportImage })
+    )
     click(messages.saveSketch)
     expect(link).toHaveBeenCalledTimes(2)
     expect(JSON.parse(localStorage.getItem(storeKey)!)).toEqual(

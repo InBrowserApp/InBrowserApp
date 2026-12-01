@@ -1,5 +1,11 @@
 import { useMemo } from "react"
-import { lineBounds, type Geometry, type Point, type Shape } from "./core/model"
+import {
+  lineBounds,
+  pointOnCurve,
+  type Geometry,
+  type Point,
+  type Shape,
+} from "./core/model"
 import { samplePath, svgPath } from "./sampled-paths"
 import { height, width, viewBounds, type View, type Viewport } from "./viewport"
 
@@ -19,6 +25,7 @@ function ShapeGraphic({
   language,
   pixelScale,
   color = defaultColor,
+  label,
   path,
 }: {
   geometry: Geometry
@@ -27,6 +34,7 @@ function ShapeGraphic({
   language: string
   pixelScale: number
   color?: string
+  label?: string
   path?: string
 }) {
   const at = (point: Point) => place(point, view)
@@ -59,6 +67,17 @@ function ShapeGraphic({
             stroke={outline}
             strokeWidth={Math.max(1.4, 0.8 / pixelScale)}
           />
+          {label && (
+            <text
+              x={position.x + 9 / pixelScale}
+              y={position.y - 7 / pixelScale}
+              fill={outline === "white" ? color : outline}
+              fontSize={Math.max(15, 12 / pixelScale)}
+              fontFamily="sans-serif"
+            >
+              {label}
+            </text>
+          )}
         </>
       )
     }
@@ -99,6 +118,26 @@ function ShapeGraphic({
             fill="none"
           />
           <circle cx={x} cy={y} r={r} fill="none" {...stroke} />
+        </>
+      )
+    }
+    case "arc": {
+      const start = at(pointOnCurve(geometry, 0))
+      const end = at(pointOnCurve(geometry, 1))
+      const radius = geometry.radius * view.scale
+      const flags = `${Number(Math.abs(geometry.sweep) > Math.PI)} ${Number(geometry.sweep > 0)}`
+      const d = `M ${start.x} ${start.y} A ${radius} ${radius} 0 ${flags} ${end.x} ${end.y}`
+      return (
+        <>
+          <path
+            data-hit=""
+            d={d}
+            fill="none"
+            stroke="transparent"
+            strokeWidth={14}
+            vectorEffect="non-scaling-stroke"
+          />
+          <path d={d} fill="none" {...stroke} />
         </>
       )
     }
@@ -145,6 +184,7 @@ function ShapeGraphic({
           fontSize={size}
           fontFamily="sans-serif"
         >
+          {label && `${label} = `}
           {new Intl.NumberFormat(language, { maximumFractionDigits: 2 }).format(
             geometry.value
           )}
@@ -159,6 +199,7 @@ export function Drawing({
   geometry,
   shapes,
   selection,
+  showHidden,
   view,
   box,
   language,
@@ -167,6 +208,7 @@ export function Drawing({
   geometry: Map<number, Geometry>
   shapes: Shape[]
   selection: number[]
+  showHidden: boolean
   view: View
   box: Viewport
   language: string
@@ -190,16 +232,19 @@ export function Drawing({
         })
     )
   }, [shapes, geometry, view, box])
-  const colors = new Map(shapes.map((shape) => [shape.id, shape.color]))
-  const ordered = [...geometry].sort(
-    ([, a], [, b]) => Number(a.type === "point") - Number(b.type === "point")
-  )
+  const styles = new Map(shapes.map((shape) => [shape.id, shape]))
+  const ordered = [...geometry]
+    .filter(([id]) => showHidden || !styles.get(id)?.hidden)
+    .sort(
+      ([, a], [, b]) => Number(a.type === "point") - Number(b.type === "point")
+    )
   return (
     <>
       {ordered.map(([id, item]) => (
         <g
           key={id}
           data-id={id}
+          opacity={styles.get(id)?.hidden ? 0.45 : undefined}
           style={
             selection.includes(id)
               ? { filter: "var(--geometry-selection, none)" }
@@ -212,7 +257,8 @@ export function Drawing({
             box={box}
             language={language}
             pixelScale={pixelScale}
-            color={colors.get(id)}
+            color={styles.get(id)?.color}
+            label={styles.get(id)?.label}
             path={paths.get(id)}
           />
         </g>

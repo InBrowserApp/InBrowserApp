@@ -83,5 +83,14 @@
   "fullscreen": "全画面表示",
   "exitFullscreen": "全画面表示を終了",
   "objectColor": "図形の色",
-  "aboutExport": "現在のページをベクター図として使うなら SVG、画像として使うなら PNG または JPEG、印刷するなら PDF で書き出せます。色を変更するには図形を選択してください。全画面に切り替えると、作図エリアを広く使えます。"
+  "aboutExport": "現在のページをベクター形式の SVG または PDF、あるいは画像形式の PNG または JPEG で書き出せます。色を変更するには図形を選択してください。全画面に切り替えると、作図エリアを広く使えます。",
+  "exportDrawing": "書き出す",
+  "legacyImportSummary": "作図ページの図形 {total} 個のうち、{imported} 個を読み込みました。",
+  "arc": "3 点を通る円弧",
+  "length": "線分の長さ",
+  "area": "多角形の面積",
+  "chooseSegment": "線分を選んでください。",
+  "choosePolygon": "多角形を選んでください。",
+  "showHidden": "非表示の図形を表示",
+  "legacyMissingDependencies": "読み込めなかった図形のうち {dependent} 個は、作図のもとになる図形が不足しています。"
 }

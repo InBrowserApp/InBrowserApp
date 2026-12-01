@@ -146,3 +146,57 @@ describe("GSP4 import", () => {
     )
   })
 })
+
+it("recovers the outward intersection of a rotated radius with its circle", () => {
+  const references = (...ids: number[]) =>
+    chunk(
+      2002,
+      words(4 + ids.length * 4, [
+        [0, ids.length],
+        ...ids.map((id, index): [number, number] => [4 + index * 4, id]),
+      ])
+    )
+  const source = Uint8Array.from([
+    0x47,
+    0x53,
+    0x50,
+    0x34,
+    ...chunk(900, new Uint8Array(28)),
+    ...chunk(1000, new Uint8Array(36)),
+    ...point(0, 0),
+    ...point(70, 0),
+    ...geometryObject(3, 3, 28, references(1, 2)),
+    ...geometryObject(2, 2, 14, references(1, 2)),
+    ...geometryObject(
+      27,
+      2,
+      14,
+      references(4, 1),
+      chunk(2003, rotationParameters())
+    ),
+    ...geometryObject(12, 1, 45, references(5, 3)),
+    ...geometryObject(2, 2, 14, references(2, 6)),
+    ...chunk(1001),
+  ]).buffer
+  const imported = readGsp4(source)
+  expect(imported.skipped).toBe(0)
+  expect(imported.dependent).toBe(0)
+  const shapes = imported.pages[0]!.shapes
+  expect(shapes[5]).toMatchObject({
+    kind: "intersection",
+    refs: [5, 3],
+    parameter: 1,
+  })
+  expect(resolve(shapes).get(7)?.type).toBe("line")
+  const center = shapes[0]!.position!
+  const updated = resolve(
+    shapes.map((shape) =>
+      shape.id === 2
+        ? { ...shape, position: { x: center.x + 4, y: center.y } }
+        : shape
+    )
+  ).get(6)
+  if (updated?.type !== "point") throw Error()
+  expect(updated.position.x).toBeCloseTo(center.x)
+  expect(updated.position.y).toBeCloseTo(center.y - 4)
+})

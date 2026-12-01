@@ -1,5 +1,11 @@
+import { arcParameter, arcThrough, circleThrough } from "../arcs"
 import { compileExpression } from "../expression"
-import { rotatedGeometry } from "../rotation"
+import {
+  dilatedGeometry,
+  rotatedGeometry,
+  translatedGeometry,
+} from "../transforms"
+import { measure } from "../measurements"
 
 export type Point = { x: number; y: number }
 export type Kind =
@@ -10,6 +16,7 @@ export type Kind =
   | "ray"
   | "circle"
   | "circumcircle"
+  | "arc"
   | "polygon"
   | "midpoint"
   | "intersection"
@@ -23,6 +30,11 @@ export type Kind =
   | "graph"
   | "locus"
   | "rotate"
+  | "translate"
+  | "dilate"
+  | "length"
+  | "area"
+  | "lengthRatio"
 
 export type Shape = {
   id: number
@@ -32,6 +44,8 @@ export type Shape = {
   parameter?: number
   expression?: string
   color?: string
+  label?: string
+  hidden?: boolean
 }
 
 type Line = {
@@ -43,7 +57,14 @@ type Line = {
 type Circle = { type: "circle"; center: Point; radius: number }
 type Curve = Line | Circle
 type Graph = { type: "graph"; evaluate: (x: number) => number }
-type Path = Curve | Graph
+type Arc = {
+  type: "arc"
+  center: Point
+  radius: number
+  start: number
+  sweep: number
+}
+type Path = Curve | Graph | Arc
 export type Geometry =
   | Path
   | { type: "locus" }
@@ -80,13 +101,21 @@ function line(
 
 export function pointOnCurve(curve: Path, t: number): Point {
   if (curve.type === "graph") return { x: t, y: -curve.evaluate(t) }
-  return curve.type === "line"
-    ? at(curve, Math.max(curve.range[0], Math.min(curve.range[1], t)))
-    : add(curve.center, scale({ x: Math.cos(t), y: Math.sin(t) }, curve.radius))
+  if (curve.type === "line")
+    return at(curve, Math.max(curve.range[0], Math.min(curve.range[1], t)))
+  const angle =
+    curve.type === "arc"
+      ? curve.start + Math.max(0, Math.min(1, t)) * curve.sweep
+      : t
+  return add(
+    curve.center,
+    scale({ x: Math.cos(angle), y: Math.sin(angle) }, curve.radius)
+  )
 }
 
 export function curveParameter(curve: Path, position: Point) {
   if (curve.type === "graph") return position.x
+  if (curve.type === "arc") return arcParameter(curve, position)
   if (curve.type === "circle") {
     const delta = subtract(position, curve.center)
     return Math.atan2(delta.y, delta.x)
@@ -137,7 +166,7 @@ export const isCurve = (g: Geometry | undefined): g is Curve =>
   g?.type === "line" || g?.type === "circle"
 
 export const isPath = (g: Geometry | undefined): g is Path =>
-  isCurve(g) || g?.type === "graph"
+  isCurve(g) || g?.type === "graph" || g?.type === "arc"
 
 function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
   const points = refs.flatMap((g) => (g.type === "point" ? [g.position] : []))
@@ -159,6 +188,14 @@ function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
       return { type: "locus" }
     case "rotate":
       return rotatedGeometry(first, second, shape.parameter ?? 0)
+    case "translate":
+      return translatedGeometry(first, shape.position)
+    case "dilate":
+      return dilatedGeometry(refs)
+    case "length":
+    case "area":
+    case "lengthRatio":
+      return measure(shape, refs)
     case "line":
     case "segment":
     case "ray":
@@ -168,17 +205,11 @@ function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
         ? { type: "circle", center: a, radius: length(subtract(b, a)) }
         : undefined
     case "circumcircle": {
-      if (!a || !b || !c) return
-      const u = subtract(b, a)
-      const v = subtract(c, a)
-      const determinant = 2 * cross(u, v)
-      if (Math.abs(determinant) < epsilon) return
-      const offset = scale(
-        subtract(scale(rotate(u), dot(v, v)), scale(rotate(v), dot(u, u))),
-        1 / determinant
-      )
-      return { type: "circle", center: add(a, offset), radius: length(offset) }
+      const circle = a && b && c && circleThrough(a, b, c)
+      return circle ? { ...circle, type: "circle" } : undefined
     }
+    case "arc":
+      return a && b && c ? arcThrough(a, b, c) : undefined
     case "midpoint":
       return a && b ? point(middle(a, b)) : undefined
     case "intersection": {

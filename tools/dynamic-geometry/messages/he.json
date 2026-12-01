@@ -83,5 +83,14 @@
   "fullscreen": "מסך מלא",
   "exitFullscreen": "יציאה ממסך מלא",
   "objectColor": "צבע העצם",
-  "aboutExport": "ייצאו את העמוד הנוכחי בתור SVG לשרטוט וקטורי, PNG או JPEG לתמונה, או PDF להדפסה. בחרו עצם כדי לשנות את צבעו. עברו למסך מלא כדי לקבל יותר מקום לעריכת השרטוט."
+  "aboutExport": "ייצאו את העמוד הנוכחי כקובץ וקטורי מסוג SVG או PDF, או כתמונה מסוג PNG או JPEG. בחרו עצם כדי לשנות את צבעו. עברו למסך מלא כדי להגדיל את שטח העריכה.",
+  "exportDrawing": "ייצוא",
+  "legacyImportSummary": "יובאו {imported} מתוך {total} עצמים בעמודי השרטוט.",
+  "arc": "קשת דרך שלוש נקודות",
+  "length": "אורך קטע",
+  "area": "שטח מצולע",
+  "chooseSegment": "בחרו קטע.",
+  "choosePolygon": "בחרו מצולע.",
+  "showHidden": "הצגת עצמים מוסתרים",
+  "legacyMissingDependencies": "מתוך העצמים שדולגו, {dependent} תלויים בעצמים חסרים."
 }

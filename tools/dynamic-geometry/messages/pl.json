@@ -83,5 +83,14 @@
   "fullscreen": "Pełny ekran",
   "exitFullscreen": "Opuść tryb pełnoekranowy",
   "objectColor": "Kolor obiektu",
-  "aboutExport": "Wyeksportuj bieżącą stronę jako SVG, aby uzyskać rysunek wektorowy, jako PNG lub JPEG, aby uzyskać obraz, albo jako PDF do druku. Zaznacz obiekt, aby zmienić jego kolor. Włącz pełny ekran, aby zyskać więcej miejsca do edycji rysunku."
+  "aboutExport": "Wyeksportuj bieżącą stronę jako wektorowy plik SVG lub PDF albo obraz PNG lub JPEG. Zaznacz obiekt, aby zmienić jego kolor. Włącz tryb pełnoekranowy, aby zyskać więcej miejsca do edycji.",
+  "exportDrawing": "Eksportuj",
+  "legacyImportSummary": "Zaimportowano {imported} z {total} obiektów ze stron rysunku.",
+  "arc": "Łuk przez trzy punkty",
+  "length": "Długość odcinka",
+  "area": "Pole wielokąta",
+  "chooseSegment": "Wybierz odcinek.",
+  "choosePolygon": "Wybierz wielokąt.",
+  "showHidden": "Pokaż ukryte obiekty",
+  "legacyMissingDependencies": "Spośród pominiętych obiektów {dependent} ma brakujące zależności."
 }

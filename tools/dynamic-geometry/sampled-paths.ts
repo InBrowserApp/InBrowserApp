@@ -18,6 +18,7 @@ export function pathDomain(
   if (!isPath(path)) return
   if (path.type === "circle") return [0, 2 * Math.PI]
   if (path.type === "graph") return [bounds.left, bounds.right]
+  if (path.type === "arc") return [0, 1]
   if (path.range.every(Number.isFinite)) return path.range
   const ends = lineBounds(path, bounds)
   if (!ends) return

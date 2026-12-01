@@ -2,7 +2,12 @@ import { download } from "./document"
 
 export type ImageFormat = "svg" | "png" | "jpeg" | "pdf"
 
-function svgBlob(element: SVGSVGElement, width: number, height: number) {
+function cleanSvg(
+  element: SVGSVGElement,
+  width: number,
+  height: number,
+  pdf: boolean
+) {
   const copy = element.cloneNode(true) as SVGSVGElement
   copy.setAttribute("xmlns", "http://www.w3.org/2000/svg")
   copy.setAttribute("width", String(width))
@@ -11,7 +16,15 @@ function svgBlob(element: SVGSVGElement, width: number, height: number) {
     .querySelectorAll("[data-hit], [data-cursor]")
     .forEach((hit) => hit.remove())
   copy.style.removeProperty("--geometry-selection")
-  return new Blob([copy.outerHTML], { type: "image/svg+xml;charset=utf-8" })
+  if (pdf) {
+    // PDF outlines retain the label fill. SVG text paint-order differs in PDF renderers.
+    for (const text of copy.querySelectorAll("text[paint-order]")) {
+      text.removeAttribute("stroke")
+      text.removeAttribute("stroke-width")
+      text.removeAttribute("paint-order")
+    }
+  }
+  return copy.outerHTML
 }
 
 async function rasterize(
@@ -43,12 +56,27 @@ async function rasterize(
   }
 }
 
-export async function exportPage(element: SVGSVGElement, format: ImageFormat) {
+export async function exportPage(
+  element: SVGSVGElement,
+  format: ImageFormat,
+  language: string
+) {
   const [, , width, height] = element
     .getAttribute("viewBox")!
     .split(" ")
     .map(Number) as [number, number, number, number]
-  const svg = svgBlob(element, width, height)
+  const source = cleanSvg(element, width, height, format === "pdf")
+  if (format === "pdf") {
+    const { createDiagramPdf } = await import("@workspace/svg-pdf")
+    download(
+      "geometry.pdf",
+      await createDiagramPdf(source, "original", language, {
+        keepPageSize: true,
+      })
+    )
+    return
+  }
+  const svg = new Blob([source], { type: "image/svg+xml;charset=utf-8" })
   if (format === "svg") {
     download("geometry.svg", svg)
     return
@@ -59,17 +87,5 @@ export async function exportPage(element: SVGSVGElement, format: ImageFormat) {
     width,
     height
   )
-  if (format !== "pdf") {
-    download(format === "jpeg" ? "geometry.jpg" : "geometry.png", image)
-    return
-  }
-  const { PDFDocument } = await import("pdf-lib")
-  const pdf = await PDFDocument.create()
-  const page = pdf.addPage([width, height])
-  const embedded = await pdf.embedPng(await image.arrayBuffer())
-  page.drawImage(embedded, { x: 0, y: 0, width, height })
-  download(
-    "geometry.pdf",
-    new Blob([new Uint8Array(await pdf.save())], { type: "application/pdf" })
-  )
+  download(format === "jpeg" ? "geometry.jpg" : "geometry.png", image)
 }

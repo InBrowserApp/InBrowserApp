@@ -165,3 +165,52 @@ it("updates rotated legacy geometry when the source moves", () => {
   expect(circle.center.y).toBeCloseTo(3)
   expect(polygon.vertices[0]?.y).toBeCloseTo(3)
 })
+
+it("measures a polygon and a segment and updates a dilation driven by a length ratio", () => {
+  const shapes: Shape[] = [
+    { id: 1, kind: "point", refs: [], position: { x: 0, y: 0 } },
+    { id: 2, kind: "point", refs: [], position: { x: 2, y: 0 } },
+    { id: 3, kind: "point", refs: [], position: { x: 0, y: 4 } },
+    { id: 4, kind: "segment", refs: [1, 2] },
+    { id: 5, kind: "segment", refs: [1, 3] },
+    { id: 6, kind: "polygon", refs: [1, 2, 3] },
+    { id: 7, kind: "lengthRatio", refs: [5, 4] },
+    { id: 8, kind: "dilate", refs: [6, 1, 7] },
+    { id: 9, kind: "area", refs: [8] },
+    { id: 10, kind: "length", refs: [4] },
+    { id: 11, kind: "translate", refs: [2], position: { x: -1, y: 3 } },
+  ]
+  const result = resolve(shapes)
+  expect(result.get(7)).toMatchObject({ value: 2 })
+  expect(result.get(9)).toMatchObject({ value: 16 })
+  expect(result.get(10)).toMatchObject({ value: 2 })
+  expect(result.get(11)).toMatchObject({ position: { x: 1, y: 3 } })
+  shapes[2] = { ...shapes[2]!, position: { x: 0, y: 2 } }
+  expect(resolve(shapes).get(9)).toMatchObject({ value: 2 })
+  const pair: Shape = { id: 12, kind: "dilate", refs: [6, 1, 5, 4] }
+  expect(resolve([...shapes, pair]).get(12)).toEqual(resolve(shapes).get(8))
+})
+
+it("builds an arc through the middle vertex and keeps a constrained point on it", () => {
+  const shapes: Shape[] = [
+    { id: 1, kind: "point", refs: [], position: { x: 1, y: 0 } },
+    { id: 2, kind: "point", refs: [], position: { x: 0, y: -1 } },
+    { id: 3, kind: "point", refs: [], position: { x: -1, y: 0 } },
+    { id: 4, kind: "arc", refs: [1, 2, 3] },
+    { id: 5, kind: "onCurve", refs: [4], parameter: 0.5 },
+  ]
+  const result = resolve(shapes)
+  const arc = result.get(4)
+  if (arc?.type !== "arc") throw Error()
+  expect(arc.sweep).toBeCloseTo(-Math.PI)
+  expect(pathDomain(arc, bounds)).toEqual([0, 1])
+  const constrained = result.get(5)
+  if (constrained?.type !== "point") throw Error()
+  expect(constrained.position.y).toBeCloseTo(-1)
+  expect(curveParameter(arc, { x: 0, y: -2 })).toBeCloseTo(0.5)
+  expect(curveParameter(arc, { x: -1, y: 1 })).toBe(1)
+  expect(curveParameter(arc, { x: 1, y: 1 })).toBe(0)
+  expect(
+    resolve([...shapes, { id: 6, kind: "arc", refs: [1, 2, 4] }]).has(6)
+  ).toBe(false)
+})

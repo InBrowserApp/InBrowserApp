@@ -83,5 +83,14 @@
   "fullscreen": "Schermo intero",
   "exitFullscreen": "Esci da schermo intero",
   "objectColor": "Colore dell’oggetto",
-  "aboutExport": "Esporta la pagina corrente in SVG per ottenere un disegno vettoriale, in PNG o JPEG per ottenere un’immagine oppure in PDF per stamparla. Seleziona un oggetto per cambiarne il colore. Usa Schermo intero per avere più spazio per modificare la costruzione."
+  "aboutExport": "Esporta la pagina corrente come SVG o PDF vettoriale oppure come immagine PNG o JPEG. Seleziona un oggetto per cambiarne il colore. Passa a Schermo intero per avere più spazio per le modifiche.",
+  "exportDrawing": "Esporta",
+  "legacyImportSummary": "Oggetti importati dalle pagine della costruzione: {imported} su {total}.",
+  "arc": "Arco per tre punti",
+  "length": "Lunghezza del segmento",
+  "area": "Area del poligono",
+  "chooseSegment": "Scegli un segmento.",
+  "choosePolygon": "Scegli un poligono.",
+  "showHidden": "Mostra gli oggetti nascosti",
+  "legacyMissingDependencies": "Tra gli oggetti ignorati, {dependent} hanno dipendenze mancanti."
 }

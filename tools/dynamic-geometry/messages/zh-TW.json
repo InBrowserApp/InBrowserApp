@@ -83,5 +83,14 @@
   "fullscreen": "全螢幕",
   "exitFullscreen": "退出全螢幕",
   "objectColor": "物件顏色",
-  "aboutExport": "可將目前頁面匯出為 SVG 向量圖、PNG 或 JPEG 圖片，也可匯出為 PDF 以便列印。選取物件即可變更它的顏色。切換至全螢幕可取得更大的作圖空間。"
+  "aboutExport": "可將目前頁面匯出為 SVG 或 PDF 向量檔案，或匯出為 PNG 或 JPEG 圖片。選取物件即可變更它的顏色。切換至全螢幕可取得更大的作圖空間。",
+  "exportDrawing": "匯出",
+  "legacyImportSummary": "圖稿各頁共有 {total} 個物件，已匯入其中的 {imported} 個。",
+  "arc": "過三點的圓弧",
+  "length": "線段長度",
+  "area": "多邊形面積",
+  "chooseSegment": "選取一條線段。",
+  "choosePolygon": "選取一個多邊形。",
+  "showHidden": "顯示隱藏的物件",
+  "legacyMissingDependencies": "略過的物件中，有 {dependent} 個缺少所依賴的物件。"
 }

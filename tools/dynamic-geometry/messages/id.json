@@ -83,5 +83,14 @@
   "fullscreen": "Layar penuh",
   "exitFullscreen": "Keluar dari layar penuh",
   "objectColor": "Warna objek",
-  "aboutExport": "Ekspor halaman ini sebagai SVG untuk diagram vektor, PNG atau JPEG untuk gambar, atau PDF untuk dicetak. Pilih objek untuk mengubah warnanya. Gunakan Layar penuh agar ruang untuk mengedit sketsa lebih luas."
+  "aboutExport": "Ekspor halaman saat ini sebagai SVG atau PDF berbasis vektor, atau sebagai gambar PNG atau JPEG. Pilih objek untuk mengubah warnanya. Gunakan Layar penuh agar ruang edit lebih luas.",
+  "exportDrawing": "Ekspor",
+  "legacyImportSummary": "Berhasil mengimpor {imported} dari {total} objek pada halaman sketsa.",
+  "arc": "Busur melalui tiga titik",
+  "length": "Panjang ruas garis",
+  "area": "Luas poligon",
+  "chooseSegment": "Pilih ruas garis.",
+  "choosePolygon": "Pilih poligon.",
+  "showHidden": "Tampilkan objek tersembunyi",
+  "legacyMissingDependencies": "Dari objek yang dilewati, {dependent} bergantung pada objek yang tidak tersedia."
 }

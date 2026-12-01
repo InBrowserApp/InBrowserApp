@@ -83,5 +83,14 @@
   "fullscreen": "Fullskjerm",
   "exitFullscreen": "Avslutt fullskjerm",
   "objectColor": "Objektfarge",
-  "aboutExport": "Eksporter den aktive siden som SVG for en vektortegning, PNG eller JPEG for et bilde, eller PDF for utskrift. Velg et objekt for å endre fargen. Bruk fullskjerm for å få mer plass til å redigere tegningen."
+  "aboutExport": "Eksporter den aktive siden som SVG eller PDF for vektorgrafikk, eller som PNG eller JPEG for et bilde. Velg et objekt for å endre fargen. Bruk fullskjerm for å få mer plass til å redigere.",
+  "exportDrawing": "Eksporter",
+  "legacyImportSummary": "Importerte {imported} av {total} objekter på tegningssidene.",
+  "arc": "Sirkelbue gjennom tre punkter",
+  "length": "Lengde på linjestykke",
+  "area": "Areal av mangekant",
+  "chooseSegment": "Velg et linjestykke.",
+  "choosePolygon": "Velg en mangekant.",
+  "showHidden": "Vis skjulte objekter",
+  "legacyMissingDependencies": "Av objektene som ble hoppet over, mangler {dependent} nødvendige avhengigheter."
 }

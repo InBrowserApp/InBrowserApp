@@ -83,5 +83,14 @@
   "fullscreen": "전체 화면",
   "exitFullscreen": "전체 화면 종료",
   "objectColor": "도형 색상",
-  "aboutExport": "현재 페이지를 벡터 그림으로 사용하려면 SVG로, 이미지로 사용하려면 PNG나 JPEG로, 인쇄하려면 PDF로 내보내세요. 도형을 선택하면 색상을 바꿀 수 있습니다. 전체 화면으로 전환하면 더 넓은 공간에서 작도할 수 있습니다."
+  "aboutExport": "현재 페이지를 벡터 형식인 SVG 또는 PDF로, 또는 이미지 형식인 PNG나 JPEG로 내보낼 수 있습니다. 도형을 선택하면 색상을 바꿀 수 있습니다. 전체 화면으로 전환하면 더 넓은 공간에서 작도할 수 있습니다.",
+  "exportDrawing": "내보내기",
+  "legacyImportSummary": "작도 페이지의 대상 {total}개 중 {imported}개를 가져왔습니다.",
+  "arc": "세 점을 지나는 호",
+  "length": "선분의 길이",
+  "area": "다각형의 넓이",
+  "chooseSegment": "선분을 선택하세요.",
+  "choosePolygon": "다각형을 선택하세요.",
+  "showHidden": "숨긴 도형 표시",
+  "legacyMissingDependencies": "건너뛴 대상 중 {dependent}개는 참조하는 대상이 누락되었습니다."
 }

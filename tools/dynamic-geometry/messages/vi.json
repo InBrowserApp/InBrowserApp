@@ -83,5 +83,14 @@
   "fullscreen": "Toàn màn hình",
   "exitFullscreen": "Thoát chế độ toàn màn hình",
   "objectColor": "Màu đối tượng",
-  "aboutExport": "Xuất trang hiện tại dưới dạng SVG để có sơ đồ vectơ, PNG hoặc JPEG để có ảnh, hoặc PDF để in. Chọn một đối tượng để đổi màu. Bật chế độ toàn màn hình để có thêm không gian chỉnh sửa bản vẽ."
+  "aboutExport": "Xuất trang hiện tại dưới dạng tệp vectơ SVG hoặc PDF, hoặc dưới dạng ảnh PNG hoặc JPEG. Chọn một đối tượng để đổi màu. Bật chế độ toàn màn hình để có thêm không gian chỉnh sửa.",
+  "exportDrawing": "Xuất",
+  "legacyImportSummary": "Đã nhập {imported} trong tổng số {total} đối tượng trên các trang bản vẽ.",
+  "arc": "Cung tròn qua ba điểm",
+  "length": "Độ dài đoạn thẳng",
+  "area": "Diện tích đa giác",
+  "chooseSegment": "Chọn một đoạn thẳng.",
+  "choosePolygon": "Chọn một đa giác.",
+  "showHidden": "Hiện đối tượng bị ẩn",
+  "legacyMissingDependencies": "Trong số các đối tượng bị bỏ qua, có {dependent} đối tượng phụ thuộc vào đối tượng không có sẵn."
 }

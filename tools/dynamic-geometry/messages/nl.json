@@ -83,5 +83,14 @@
   "fullscreen": "Volledig scherm",
   "exitFullscreen": "Volledig scherm afsluiten",
   "objectColor": "Objectkleur",
-  "aboutExport": "Exporteer de huidige pagina als SVG voor een vectortekening, als PNG of JPEG voor een afbeelding of als PDF om af te drukken. Selecteer een object om de kleur ervan te wijzigen. Schakel over naar volledig scherm voor meer ruimte om de tekening te bewerken."
+  "aboutExport": "Exporteer de huidige pagina als SVG of PDF voor een vectortekening, of als PNG of JPEG voor een rasterafbeelding. Selecteer een object om de kleur ervan te wijzigen. Schakel over naar volledig scherm voor meer bewerkingsruimte.",
+  "exportDrawing": "Exporteren",
+  "legacyImportSummary": "{imported} van {total} objecten op tekenpagina’s geïmporteerd.",
+  "arc": "Cirkelboog door drie punten",
+  "length": "Lengte van een lijnstuk",
+  "area": "Oppervlakte van een veelhoek",
+  "chooseSegment": "Kies een lijnstuk.",
+  "choosePolygon": "Kies een veelhoek.",
+  "showHidden": "Verborgen objecten tonen",
+  "legacyMissingDependencies": "Bij {dependent} van de overgeslagen objecten ontbreken afhankelijkheden."
 }

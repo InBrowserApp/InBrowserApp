@@ -83,5 +83,14 @@
   "fullscreen": "全屏",
   "exitFullscreen": "退出全屏",
   "objectColor": "对象颜色",
-  "aboutExport": "可将当前页面导出为 SVG 矢量图、PNG 或 JPEG 图片，或导出为 PDF 以便打印。选择对象后可以更改其颜色。使用全屏模式可以获得更大的绘图空间。"
+  "aboutExport": "可将当前页面导出为 SVG 或 PDF 矢量图，也可导出为 PNG 或 JPEG 图片。选择对象后可以更改其颜色。使用全屏模式可以获得更大的编辑空间。",
+  "exportDrawing": "导出",
+  "legacyImportSummary": "草图页面中的 {total} 个对象已导入 {imported} 个。",
+  "arc": "三点圆弧",
+  "length": "线段长度",
+  "area": "多边形面积",
+  "chooseSegment": "选择一条线段。",
+  "choosePolygon": "选择一个多边形。",
+  "showHidden": "显示隐藏对象",
+  "legacyMissingDependencies": "跳过的对象中有 {dependent} 个缺少依赖项。"
 }

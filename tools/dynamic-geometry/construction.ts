@@ -24,6 +24,9 @@ export const requirements = {
   bisector: ["point", "point"],
   angleBisector: ["point", "point", "point"],
   circumcircle: ["point", "point", "point"],
+  arc: ["point", "point", "point"],
+  length: ["segment"],
+  area: ["polygon"],
   reflect: ["line", "point"],
   distance: ["point", "point"],
   angle: ["point", "point", "point"],
@@ -61,6 +64,12 @@ export function construct(
   }
   const requirement =
     tool === "polygon" ? "point" : requirements[tool][input.length]
+  if (
+    requirement === "segment" &&
+    !(hit?.type === "line" && hit.range.every(Number.isFinite))
+  )
+    return
+  if (requirement === "polygon" && hit?.type !== "polygon") return
   if (requirement === "line" && hit?.type !== "line") return
   if (requirement === "curve" && !isCurve(hit)) return
   if (tool === "polygon" && target === input[0] && input.length >= 3) {

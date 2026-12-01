@@ -83,5 +83,14 @@
   "fullscreen": "Helskärm",
   "exitFullscreen": "Avsluta helskärm",
   "objectColor": "Objektfärg",
-  "aboutExport": "Exportera den aktuella sidan som SVG för en vektorgrafik, som PNG eller JPEG för en bild eller som PDF för utskrift. Välj ett objekt för att ändra dess färg. Använd helskärm för att få mer utrymme att redigera ritningen."
+  "aboutExport": "Exportera den aktuella sidan som SVG eller PDF för vektorgrafik, eller som PNG eller JPEG för en rasterbild. Välj ett objekt för att ändra dess färg. Använd helskärm för att få mer utrymme att redigera.",
+  "exportDrawing": "Exportera",
+  "legacyImportSummary": "{imported} av {total} objekt på ritningens sidor importerades.",
+  "arc": "Cirkelbåge genom tre punkter",
+  "length": "Sträckans längd",
+  "area": "Polygonens area",
+  "chooseSegment": "Välj en sträcka.",
+  "choosePolygon": "Välj en polygon.",
+  "showHidden": "Visa dolda objekt",
+  "legacyMissingDependencies": "Av de objekt som hoppades över saknar {dependent} nödvändiga beroenden."
 }

@@ -83,5 +83,14 @@
   "fullscreen": "Plein écran",
   "exitFullscreen": "Quitter le plein écran",
   "objectColor": "Couleur de l’objet",
-  "aboutExport": "Exportez la page actuelle en SVG pour obtenir un dessin vectoriel, en PNG ou JPEG pour obtenir une image, ou en PDF pour l’imprimer. Sélectionnez un objet pour modifier sa couleur. Passez en plein écran pour disposer de plus de place pour modifier la figure."
+  "aboutExport": "Exportez la page actuelle au format vectoriel SVG ou PDF, ou sous forme d’image PNG ou JPEG. Sélectionnez un objet pour changer sa couleur. Passez en plein écran pour disposer de plus d’espace pour les modifications.",
+  "exportDrawing": "Exporter",
+  "legacyImportSummary": "Objets importés depuis les pages de la figure : {imported} sur {total}.",
+  "arc": "Arc passant par trois points",
+  "length": "Longueur du segment",
+  "area": "Aire du polygone",
+  "chooseSegment": "Choisissez un segment.",
+  "choosePolygon": "Choisissez un polygone.",
+  "showHidden": "Afficher les objets masqués",
+  "legacyMissingDependencies": "Parmi les objets ignorés, {dependent} ont des dépendances manquantes."
 }

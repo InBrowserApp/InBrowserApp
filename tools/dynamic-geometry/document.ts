@@ -17,6 +17,7 @@ const refCounts = {
   ray: 2,
   circle: 2,
   circumcircle: 3,
+  arc: 3,
   polygon: 3,
   midpoint: 2,
   intersection: 2,
@@ -30,6 +31,11 @@ const refCounts = {
   graph: 0,
   locus: 2,
   rotate: 2,
+  translate: 1,
+  dilate: 3,
+  length: 1,
+  area: 1,
+  lengthRatio: 2,
 } satisfies Record<Kind, number>
 
 function readShapes(value: unknown): Shape[] {
@@ -46,11 +52,17 @@ function readShapes(value: unknown): Shape[] {
       !shape.refs.every((id) => ids.has(id)) ||
       (shape.kind === "polygon"
         ? shape.refs.length < 3
-        : shape.refs.length !== refCounts[shape.kind]) ||
-      (shape.kind === "point" &&
+        : shape.kind === "dilate"
+          ? shape.refs.length !== 3 && shape.refs.length !== 4
+          : shape.refs.length !== refCounts[shape.kind]) ||
+      ((shape.kind === "point" ||
+        shape.kind === "translate" ||
+        shape.position !== undefined) &&
         (!Number.isFinite(shape.position?.x) ||
           !Number.isFinite(shape.position?.y))) ||
       (shape.parameter !== undefined && !Number.isFinite(shape.parameter)) ||
+      (shape.label !== undefined && typeof shape.label !== "string") ||
+      (shape.hidden !== undefined && typeof shape.hidden !== "boolean") ||
       (shape.color !== undefined && !/^#[0-9a-f]{6}$/i.test(shape.color)) ||
       (shape.kind === "graph" && typeof shape.expression !== "string")
     )
