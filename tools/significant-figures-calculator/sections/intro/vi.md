@@ -6,7 +6,7 @@ Các số 0 ở cuối số nguyên có thể khiến số chữ số có nghĩa
 
 ## Làm tròn đến số chữ số có nghĩa cần giữ
 
-Nhập số chữ số có nghĩa cần giữ để làm tròn giá trị ban đầu. Đếm từ chữ số đầu tiên khác 0, rồi xét các chữ số tiếp theo để quyết định có tăng chữ số cuối được giữ lại hay không. Quy tắc mặc định là **Điểm giữa làm tròn ra xa 0**. Khi giá trị nằm đúng giữa hai kết quả, quy tắc này chọn kết quả xa 0 hơn. Ví dụ, làm tròn `-1,25` đến hai chữ số có nghĩa cho `-1,3`. Chọn **Điểm giữa làm tròn về chữ số chẵn** nếu môn học hoặc phòng thí nghiệm yêu cầu kết quả gần nhất có chữ số cuối là số chẵn khi gặp điểm giữa. Theo quy tắc đó, `-1,25` làm tròn thành `-1,2`.
+Nhập số chữ số có nghĩa cần giữ để làm tròn giá trị ban đầu. Đếm từ chữ số đầu tiên khác 0, rồi xét các chữ số tiếp theo để quyết định có tăng chữ số cuối được giữ lại hay không. Quy tắc mặc định là **Điểm giữa làm tròn ra xa 0**. Khi giá trị nằm đúng giữa hai kết quả, quy tắc này chọn kết quả xa 0 hơn. Ví dụ, làm tròn `-1,25` đến hai chữ số có nghĩa cho `-1,3`. Chọn **Điểm giữa về chữ số chẵn** nếu môn học hoặc phòng thí nghiệm yêu cầu kết quả gần nhất có chữ số cuối là số chẵn khi gặp điểm giữa. Theo quy tắc đó, `-1,25` làm tròn thành `-1,2`.
 
 ## Đọc và sao chép kết quả
 

@@ -4,7 +4,7 @@
   "target": "Số chữ số có nghĩa cần giữ",
   "rounding": "Quy tắc làm tròn",
   "halfUp": "Điểm giữa làm tròn ra xa 0",
-  "halfEven": "Điểm giữa làm tròn về chữ số chẵn",
+  "halfEven": "Điểm giữa về chữ số chẵn",
   "example": "Dùng ví dụ",
   "count": "Số chữ số có nghĩa của số đã nhập",
   "rounded": "Kết quả làm tròn",

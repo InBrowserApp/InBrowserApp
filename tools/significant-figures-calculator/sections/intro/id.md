@@ -6,7 +6,7 @@ Nol di akhir bilangan bulat bisa membuat jumlah angka pentingnya tidak jelas. Ka
 
 ## Bulatkan sesuai jumlah angka penting
 
-Masukkan jumlah angka penting yang diinginkan untuk membulatkan nilai awal. Mulai dari digit pertama yang bukan nol, lalu lihat digit berikutnya untuk menentukan apakah digit terakhir yang dipertahankan perlu dinaikkan. Aturan bawaan adalah **Titik tengah dibulatkan menjauhi nol**. Jika nilainya tepat di tengah dua hasil yang mungkin, pilih hasil yang lebih jauh dari nol. Dengan aturan ini, `-1,25` menjadi `-1,3` jika dibulatkan ke dua angka penting. Pilih **Titik tengah dibulatkan ke digit genap** jika kelas atau laboratorium Anda mengharuskan digit terakhir genap ketika nilai tepat di tengah. Dengan aturan ini, `-1,25` menjadi `-1,2`.
+Masukkan jumlah angka penting yang diinginkan untuk membulatkan nilai awal. Mulai dari digit pertama yang bukan nol, lalu lihat digit berikutnya untuk menentukan apakah digit terakhir yang dipertahankan perlu dinaikkan. Aturan bawaan adalah **Titik tengah menjauhi nol**. Jika nilainya tepat di tengah dua hasil yang mungkin, pilih hasil yang lebih jauh dari nol. Dengan aturan ini, `-1,25` menjadi `-1,3` jika dibulatkan ke dua angka penting. Pilih **Titik tengah ke digit genap** jika kelas atau laboratorium Anda mengharuskan digit terakhir genap ketika nilai tepat di tengah. Dengan aturan ini, `-1,25` menjadi `-1,2`.
 
 ## Baca dan salin hasil
 
