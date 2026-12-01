@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest"
-import { assertRelatedToolTargets } from "./generate/load"
-import { createRelatedToolIndex } from "./related-tools"
+import { assertRelatedToolTargets } from "../packages/tool-registry/src/generate/load"
+import { createRelatedToolIndex } from "../packages/tool-registry/src/related-tools"
 
 describe("related tool recommendations", () => {
   test("prioritizes ordered pins and ranks mutual matches without duplicates", () => {
