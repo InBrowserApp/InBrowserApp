@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Gantikan imej",
+  "dropHint": "atau lepaskan imej di sini",
+  "loadError": "Imej ini tidak dapat dibuka. Cuba fail PNG, JPG atau WebP.",
+  "original": "Asal",
+  "result": "Pratonton vektor",
+  "traceMode": "Mod surihan",
+  "color": "Warna",
+  "monochrome": "Hitam putih",
+  "detail": "Butiran",
+  "threshold": "Ambang",
+  "trace": "Surih imej",
+  "tracing": "Menyurih imej…",
+  "cancel": "Batal",
+  "download": "Muat turun SVG",
+  "traceError": "Imej ini tidak dapat disurih. Cuba imej yang lebih ringkas atau kurangkan butiran.",
+  "emptyTrace": "Tiada bentuk ditemui."
+}

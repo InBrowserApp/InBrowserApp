@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choose an image",
+  "changeFile": "Replace image",
+  "dropHint": "or drop an image here",
+  "loadError": "Could not open this image. Try a PNG, JPG, or WebP file.",
+  "original": "Original",
+  "result": "Vector preview",
+  "traceMode": "Trace mode",
+  "color": "Color",
+  "monochrome": "Black and white",
+  "detail": "Detail",
+  "threshold": "Threshold",
+  "trace": "Trace image",
+  "tracing": "Tracing image…",
+  "cancel": "Cancel",
+  "download": "Download SVG",
+  "traceError": "Could not trace this image. Try a simpler image or lower the detail.",
+  "emptyTrace": "No shapes found."
+}

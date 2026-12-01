@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Bild auswählen",
+  "changeFile": "Bild ersetzen",
+  "dropHint": "oder ein Bild hierher ziehen",
+  "loadError": "Das Bild lässt sich nicht öffnen. Versuche es mit einer PNG-, JPG- oder WebP-Datei.",
+  "original": "Original",
+  "result": "Vektorvorschau",
+  "traceMode": "Vektorisierungsmodus",
+  "color": "Farbe",
+  "monochrome": "Schwarzweiß",
+  "detail": "Detailgrad",
+  "threshold": "Schwellenwert",
+  "trace": "Bild vektorisieren",
+  "tracing": "Bild wird vektorisiert …",
+  "cancel": "Abbrechen",
+  "download": "SVG herunterladen",
+  "traceError": "Das Bild lässt sich nicht vektorisieren. Versuche es mit einem einfacheren Bild oder einem niedrigeren Detailgrad.",
+  "emptyTrace": "Keine Formen gefunden."
+}

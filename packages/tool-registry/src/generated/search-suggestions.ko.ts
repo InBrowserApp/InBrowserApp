@@ -1324,6 +1324,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지 벡터화",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "이미지 뷰어",
     slug: "image-viewer",
   },

@@ -1324,6 +1324,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "画像のベクター化",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "画像ビューアー",
     slug: "image-viewer",
   },

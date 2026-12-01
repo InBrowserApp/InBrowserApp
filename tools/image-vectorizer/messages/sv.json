@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Välj en bild",
+  "changeFile": "Byt bild",
+  "dropHint": "eller släpp en bild här",
+  "loadError": "Det gick inte att öppna bilden. Prova en PNG-, JPG- eller WebP-fil.",
+  "original": "Original",
+  "result": "Förhandsvisning av vektorbild",
+  "traceMode": "Kalkeringsläge",
+  "color": "Färg",
+  "monochrome": "Svartvitt",
+  "detail": "Detaljnivå",
+  "threshold": "Tröskelvärde",
+  "trace": "Kalkera bild",
+  "tracing": "Kalkerar bilden…",
+  "cancel": "Avbryt",
+  "download": "Ladda ned SVG",
+  "traceError": "Det gick inte att kalkera bilden. Prova en enklare bild eller sänk detaljnivån.",
+  "emptyTrace": "Inga former hittades."
+}

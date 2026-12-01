@@ -1324,6 +1324,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Chuyển ảnh thành SVG vector",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "Trình xem ảnh",
     slug: "image-viewer",
   },

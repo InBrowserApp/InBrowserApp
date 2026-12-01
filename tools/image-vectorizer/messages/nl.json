@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Kies een afbeelding",
+  "changeFile": "Andere afbeelding kiezen",
+  "dropHint": "of sleep hier een afbeelding naartoe",
+  "loadError": "Kan deze afbeelding niet openen. Probeer een PNG-, JPG- of WebP-bestand.",
+  "original": "Origineel",
+  "result": "Vectorvoorbeeld",
+  "traceMode": "Overtrekmodus",
+  "color": "Kleur",
+  "monochrome": "Zwart-wit",
+  "detail": "Detail",
+  "threshold": "Drempelwaarde",
+  "trace": "Afbeelding overtrekken",
+  "tracing": "Afbeelding overtrekken…",
+  "cancel": "Annuleren",
+  "download": "SVG downloaden",
+  "traceError": "Kan deze afbeelding niet overtrekken. Probeer een eenvoudigere afbeelding of verlaag het detailniveau.",
+  "emptyTrace": "Geen vormen gevonden."
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choisir une image",
+  "changeFile": "Remplacer l’image",
+  "dropHint": "ou déposez une image ici",
+  "loadError": "Impossible d’ouvrir l’image. Essayez un fichier PNG, JPG ou WebP.",
+  "original": "Original",
+  "result": "Aperçu vectoriel",
+  "traceMode": "Mode de vectorisation",
+  "color": "Couleur",
+  "monochrome": "Noir et blanc",
+  "detail": "Niveau de détail",
+  "threshold": "Seuil",
+  "trace": "Vectoriser l’image",
+  "tracing": "Vectorisation en cours…",
+  "cancel": "Annuler",
+  "download": "Télécharger le SVG",
+  "traceError": "Impossible de vectoriser cette image. Essayez une image plus simple ou réduisez le niveau de détail.",
+  "emptyTrace": "Aucune forme détectée."
+}

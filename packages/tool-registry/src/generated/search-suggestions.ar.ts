@@ -1324,6 +1324,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "تحويل الصور إلى رسوم متجهية",
+    slug: "image-vectorizer",
+  },
+  {
+    category: "image",
     name: "عارض الصور",
     slug: "image-viewer",
   },

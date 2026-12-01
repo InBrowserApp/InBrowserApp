@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Görsel seç",
+  "changeFile": "Görseli değiştir",
+  "dropHint": "veya görseli buraya bırakın",
+  "loadError": "Görsel açılamadı. PNG, JPG veya WebP dosyası deneyin.",
+  "original": "Özgün görsel",
+  "result": "Vektör önizlemesi",
+  "traceMode": "Vektörleştirme modu",
+  "color": "Renkli",
+  "monochrome": "Siyah beyaz",
+  "detail": "Ayrıntı",
+  "threshold": "Eşik",
+  "trace": "Vektörleştir",
+  "tracing": "Vektörleştiriliyor…",
+  "cancel": "İptal",
+  "download": "SVG indir",
+  "traceError": "Görsel vektörleştirilemedi. Daha basit bir görsel deneyin veya ayrıntı düzeyini azaltın.",
+  "emptyTrace": "Şekil bulunamadı."
+}
