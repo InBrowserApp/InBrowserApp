@@ -1,0 +1,4 @@
+{
+  "name": "CSV Random Sampler",
+  "description": "Randomly sample rows from a CSV or TSV dataset by count or percentage. Keep the header, repeat the draw with a seed, and copy or download the sample."
+}

@@ -15837,6 +15837,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "csv-random-sampler",
+    category: "spreadsheet",
+    secondaryCategories: ["random"],
+    icon: "table-2",
+    tags: [
+      "random sample",
+      "csv sampler",
+      "tsv",
+      "random rows",
+      "sampling without replacement",
+      "seeded sampling",
+    ],
+    locales: {
+      ar: {
+        name: "أداة أخذ عينات عشوائية من CSV",
+        description:
+          "اختر صفوفًا عشوائيًا من بيانات CSV أو TSV حسب العدد أو النسبة المئوية. احتفظ بعناوين الأعمدة، وكرّر السحب باستخدام البذرة نفسها، ثم انسخ العينة أو نزّلها.",
+      },
+      de: {
+        name: "Zufallsstichprobe aus CSV",
+        description:
+          "Ziehe zufällig Zeilen aus CSV oder TSV nach Anzahl oder Prozentsatz. Behalte die Kopfzeile, wiederhole die Ziehung mit einem Startwert und kopiere die Stichprobe oder lade sie herunter.",
+      },
+      en: {
+        name: "CSV Random Sampler",
+        description:
+          "Randomly sample rows from a CSV or TSV dataset by count or percentage. Keep the header, repeat the draw with a seed, and copy or download the sample.",
+      },
+      es: {
+        name: "Muestreo aleatorio de CSV",
+        description:
+          "Extrae una muestra aleatoria de filas de un CSV o TSV por cantidad o porcentaje. Conserva el encabezado, repite el sorteo con una semilla y copia o descarga la muestra.",
+      },
+      fr: {
+        name: "Échantillonnage aléatoire de CSV",
+        description:
+          "Tirez au hasard des lignes d’un CSV ou TSV selon un nombre ou un pourcentage. Gardez l’en-tête, répétez le tirage avec une graine, puis copiez ou téléchargez l’échantillon.",
+      },
+      he: {
+        name: "דגימה אקראית מ־CSV",
+        description:
+          "דגמו באקראי שורות מנתוני CSV או TSV לפי כמות או אחוזים. שמרו את שורת הכותרת, שחזרו את הדגימה בעזרת ערך זרע והעתיקו או הורידו את המדגם.",
+      },
+      hi: {
+        name: "CSV से यादृच्छिक नमूना",
+        description:
+          "CSV या TSV की पंक्तियों से संख्या या प्रतिशत के हिसाब से यादृच्छिक नमूना लें। शीर्षक पंक्ति रखें, सीड से वही नमूना दोबारा बनाएँ और उसे कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengambil Sampel Acak CSV",
+        description:
+          "Ambil sampel baris CSV atau TSV secara acak berdasarkan jumlah atau persentase. Pertahankan header, ulangi pengambilan dengan seed, lalu salin atau unduh sampel.",
+      },
+      it: {
+        name: "Campionamento casuale CSV",
+        description:
+          "Estrai righe casuali da un CSV o TSV per numero o percentuale. Mantieni l’intestazione, ripeti l’estrazione con un seme e copia o scarica il campione.",
+      },
+      ja: {
+        name: "CSVランダム抽出",
+        description:
+          "CSVやTSVのデータから、行数または割合を指定してランダムに抽出します。見出しを保持し、シードで同じ抽出を再現して、結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "CSV 무작위 추출",
+        description:
+          "CSV 또는 TSV 데이터에서 행 수나 비율을 지정해 무작위로 추출하세요. 머리글을 유지하고 시드로 추출을 재현하며 표본을 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Alat Persampelan Rawak CSV",
+        description:
+          "Pilih baris CSV atau TSV secara rawak mengikut bilangan atau peratusan. Kekalkan pengepala, ulangi persampelan dengan nilai permulaan, kemudian salin atau muat turun sampel.",
+      },
+      nl: {
+        name: "Willekeurige steekproef uit CSV",
+        description:
+          "Trek een willekeurige steekproef uit CSV- of TSV-rijen op basis van een aantal of percentage. Behoud de koprij, herhaal de trekking met een startwaarde en kopieer of download de steekproef.",
+      },
+      no: {
+        name: "Tilfeldig utvalg fra CSV",
+        description:
+          "Trekk et tilfeldig utvalg rader fra CSV eller TSV etter antall eller prosent. Behold overskriftsraden, gjenta trekningen med en startverdi og kopier eller last ned utvalget.",
+      },
+      pl: {
+        name: "Losowe próbkowanie CSV",
+        description:
+          "Wylosuj wiersze z danych CSV lub TSV według liczby lub procentu. Zachowaj nagłówek, powtórz losowanie przy użyciu ziarna i skopiuj lub pobierz próbę.",
+      },
+      pt: {
+        name: "Amostragem aleatória de CSV",
+        description:
+          "Selecione linhas aleatórias de um CSV ou TSV por quantidade ou porcentagem. Mantenha o cabeçalho, repita o sorteio com uma semente e copie ou baixe a amostra.",
+      },
+      ru: {
+        name: "Случайная выборка из CSV",
+        description:
+          "Случайно выберите строки из CSV или TSV по количеству или доле в процентах. Сохраните заголовок, повторите выборку с тем же начальным значением и скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Slumpmässigt urval från CSV",
+        description:
+          "Dra ett slumpmässigt urval av rader från CSV eller TSV efter antal eller procent. Behåll rubrikraden, upprepa dragningen med ett slumpfrö och kopiera eller ladda ned urvalet.",
+      },
+      th: {
+        name: "เครื่องมือสุ่มตัวอย่าง CSV",
+        description:
+          "สุ่มเลือกแถวจากข้อมูล CSV หรือ TSV ตามจำนวนหรือเปอร์เซ็นต์ เก็บหัวตาราง สุ่มซ้ำด้วยค่าตั้งต้นเดิม แล้วคัดลอกหรือดาวน์โหลดตัวอย่าง",
+      },
+      tr: {
+        name: "CSV Rastgele Örnekleme Aracı",
+        description:
+          "CSV veya TSV satırlarından sayı ya da yüzdeye göre rastgele örnek alın. Başlığı koruyun, tohumla aynı seçimi tekrarlayın ve örneği kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Công cụ lấy mẫu ngẫu nhiên CSV",
+        description:
+          "Lấy mẫu ngẫu nhiên các hàng trong CSV hoặc TSV theo số lượng hoặc tỷ lệ phần trăm. Giữ hàng tiêu đề, lặp lại lần lấy mẫu bằng giá trị khởi tạo, rồi sao chép hoặc tải mẫu xuống.",
+      },
+      "zh-CN": {
+        name: "CSV 随机抽样",
+        description:
+          "按行数或百分比从 CSV 或 TSV 数据中随机抽样。保留表头，用种子重现抽样，并复制或下载样本。",
+      },
+      "zh-TW": {
+        name: "CSV 隨機抽樣",
+        description:
+          "依列數或百分比從 CSV 或 TSV 資料中隨機抽樣。保留表頭、用種子重現抽樣，並複製或下載樣本。",
+      },
+    },
+  },
+  {
     slug: "csv-to-json-converter",
     category: "json",
     secondaryCategories: ["spreadsheet"],

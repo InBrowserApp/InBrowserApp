@@ -1,0 +1,4 @@
+{
+  "name": "Willekeurige steekproef uit CSV",
+  "description": "Trek een willekeurige steekproef uit CSV- of TSV-rijen op basis van een aantal of percentage. Behoud de koprij, herhaal de trekking met een startwaarde en kopieer of download de steekproef."
+}

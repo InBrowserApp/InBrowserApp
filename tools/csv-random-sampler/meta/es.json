@@ -1,0 +1,4 @@
+{
+  "name": "Muestreo aleatorio de CSV",
+  "description": "Extrae una muestra aleatoria de filas de un CSV o TSV por cantidad o porcentaje. Conserva el encabezado, repite el sorteo con una semilla y copia o descarga la muestra."
+}

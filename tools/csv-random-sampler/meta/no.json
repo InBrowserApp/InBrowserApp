@@ -1,0 +1,4 @@
+{
+  "name": "Tilfeldig utvalg fra CSV",
+  "description": "Trekk et tilfeldig utvalg rader fra CSV eller TSV etter antall eller prosent. Behold overskriftsraden, gjenta trekningen med en startverdi og kopier eller last ned utvalget."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Slumpmässigt urval från CSV",
+  "description": "Dra ett slumpmässigt urval av rader från CSV eller TSV efter antal eller procent. Behåll rubrikraden, upprepa dragningen med ett slumpfrö och kopiera eller ladda ned urvalet."
+}

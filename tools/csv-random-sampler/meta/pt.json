@@ -1,0 +1,4 @@
+{
+  "name": "Amostragem aleatória de CSV",
+  "description": "Selecione linhas aleatórias de um CSV ou TSV por quantidade ou porcentagem. Mantenha o cabeçalho, repita o sorteio com uma semente e copie ou baixe a amostra."
+}

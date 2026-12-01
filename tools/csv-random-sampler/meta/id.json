@@ -1,0 +1,4 @@
+{
+  "name": "Pengambil Sampel Acak CSV",
+  "description": "Ambil sampel baris CSV atau TSV secara acak berdasarkan jumlah atau persentase. Pertahankan header, ulangi pengambilan dengan seed, lalu salin atau unduh sampel."
+}

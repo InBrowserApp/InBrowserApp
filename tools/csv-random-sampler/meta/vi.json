@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ lấy mẫu ngẫu nhiên CSV",
+  "description": "Lấy mẫu ngẫu nhiên các hàng trong CSV hoặc TSV theo số lượng hoặc tỷ lệ phần trăm. Giữ hàng tiêu đề, lặp lại lần lấy mẫu bằng giá trị khởi tạo, rồi sao chép hoặc tải mẫu xuống."
+}
