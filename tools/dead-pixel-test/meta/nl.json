@@ -1,4 +1,4 @@
 {
   "name": "Test op dode pixels",
-  "description": "Controleer je scherm op dode pixels, heldere puntjes en vastzittende subpixels met wit, zwart, rood, groen en blauw op volledig scherm."
+  "description": "Controleer op dode of vastzittende pixels met witte, zwarte, rode, groene en blauwe testbeelden op volledig scherm. Download een egale PNG om een tv of ander scherm offline te testen."
 }

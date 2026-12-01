@@ -1,4 +1,4 @@
 {
   "name": "Dead Pixel Test",
-  "description": "Check your screen for dead pixels, bright spots, and stuck subpixels with fullscreen white, black, red, green, and blue test patterns."
+  "description": "Check for dead or stuck pixels with fullscreen white, black, red, green, and blue patterns. Download a solid-color PNG to test a TV or another display offline."
 }

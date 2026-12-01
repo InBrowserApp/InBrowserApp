@@ -12,5 +12,11 @@
   "next": "Neste farge",
   "hideControls": "Skjul kontroller",
   "showControls": "Vis kontroller",
-  "controlsHelp": "Klikk eller trykk på fargen for å gå videre. Bruk piltastene til å bytte farge og Esc til å avslutte."
+  "controlsHelp": "Klikk eller trykk på fargen for å gå videre. Bruk piltastene til å bytte farge og Esc til å avslutte.",
+  "exportImage": "Eksporter testbilde",
+  "imageWidth": "Bredde (px)",
+  "imageHeight": "Høyde (px)",
+  "downloadPng": "Last ned PNG",
+  "invalidDimensions": "Oppgi et heltall fra 1 til 8192 for både bredde og høyde. Bildet kan ha høyst 16 777 216 piksler til sammen.",
+  "exportFailed": "Kunne ikke opprette PNG-filen. Prøv mindre bildemål."
 }

@@ -9,3 +9,9 @@ Sullo sfondo bianco cerca minuscoli punti scuri. Sul nero cerca pixel che restan
 ## Test su portatili, telefoni e monitor esterni
 
 Apri il test sullo schermo che vuoi esaminare. Se hai più monitor, esci dalla modalità a schermo intero e sposta il browser sul monitor successivo prima di ripetere il test. Su un telefono, prova a ruotare lo schermo per trovare l'orientamento più comodo. Il test permette di individuare visivamente i difetti dei pixel. Se vuoi richiedere un intervento in garanzia, confronta quello che osservi con i criteri del produttore per i pixel difettosi.
+
+## Scaricare un PNG a tinta unita per un test offline
+
+Scegli un colore di prova, apri **Esporta immagine di prova** e imposta la larghezza e l’altezza in pixel. Seleziona **Scarica PNG** per salvare quel colore nelle dimensioni scelte. Per esempio, usa 3840 × 2160 per un televisore 4K UHD. Ripeti l’operazione con gli altri colori che vuoi provare.
+
+Copia i file PNG su una chiavetta USB o aprili in un visualizzatore di foto sullo schermo da esaminare. Mostra ogni immagine a schermo intero e nascondi i comandi del visualizzatore per controllare bordi e angoli. Con la risoluzione dello schermo, l’immagine può coprire tutta la superficie senza bande laterali.

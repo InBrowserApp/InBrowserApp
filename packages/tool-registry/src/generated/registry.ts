@@ -16013,117 +16013,117 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ar: {
         name: "اختبار البكسلات الميتة",
         description:
-          "افحص شاشتك بحثًا عن بكسلات ميتة أو نقاط مضيئة أو بكسلات فرعية عالقة باستخدام ألوان اختبار تملأ الشاشة بالأبيض والأسود والأحمر والأخضر والأزرق.",
+          "افحص الشاشة بحثًا عن بكسلات ميتة أو عالقة بألوان تملأ الشاشة بالأبيض والأسود والأحمر والأخضر والأزرق. نزّل صورة PNG بلون واحد لاختبار تلفاز أو شاشة أخرى دون اتصال بالإنترنت.",
       },
       de: {
         name: "Pixelfehler-Test",
         description:
-          "Prüfe deinen Bildschirm mit weißen, schwarzen, roten, grünen und blauen Vollbildern auf tote Pixel, helle Punkte und festhängende Subpixel.",
+          "Prüfe deinen Bildschirm mit weißen, schwarzen, roten, grünen und blauen Vollbildern auf tote oder festhängende Pixel. Lade ein einfarbiges PNG herunter, um einen Fernseher oder anderen Bildschirm offline zu testen.",
       },
       en: {
         name: "Dead Pixel Test",
         description:
-          "Check your screen for dead pixels, bright spots, and stuck subpixels with fullscreen white, black, red, green, and blue test patterns.",
+          "Check for dead or stuck pixels with fullscreen white, black, red, green, and blue patterns. Download a solid-color PNG to test a TV or another display offline.",
       },
       es: {
         name: "Prueba de píxeles muertos",
         description:
-          "Comprueba si tu pantalla tiene píxeles muertos, puntos brillantes o subpíxeles atascados con fondos blancos, negros, rojos, verdes y azules a pantalla completa.",
+          "Busca píxeles muertos o atascados con fondos blanco, negro, rojo, verde y azul a pantalla completa. Descarga un PNG de color uniforme para probar un televisor u otra pantalla sin conexión.",
       },
       fr: {
         name: "Test de pixels morts",
         description:
-          "Repérez les pixels morts, les points lumineux et les sous-pixels bloqués sur cinq fonds unis en plein écran, en blanc, noir, rouge, vert et bleu.",
+          "Repérez les pixels morts ou bloqués sur des fonds blancs, noirs, rouges, verts et bleus en plein écran. Téléchargez un PNG de couleur unie pour tester un téléviseur ou un autre écran hors ligne.",
       },
       he: {
         name: "בדיקת פיקסלים מתים",
         description:
-          "בדקו אם במסך יש פיקסלים מתים, נקודות בהירות או תת־פיקסלים תקועים, באמצעות צבעי בדיקה במסך מלא בלבן, בשחור, באדום, בירוק ובכחול.",
+          "חפשו פיקסלים מתים או תקועים בעזרת צבעי בדיקה במסך מלא בלבן, בשחור, באדום, בירוק ובכחול. הורידו תמונת PNG בצבע אחיד כדי לבדוק טלוויזיה או מסך אחר בלי חיבור לאינטרנט.",
       },
       hi: {
         name: "डेड पिक्सेल टेस्ट",
         description:
-          "सफ़ेद, काले, लाल, हरे और नीले फ़ुलस्क्रीन पैटर्न की मदद से स्क्रीन पर डेड पिक्सेल, चमकीले बिंदु और अटके हुए सबपिक्सेल खोजें।",
+          "सफ़ेद, काले, लाल, हरे और नीले फ़ुलस्क्रीन पैटर्न से डेड या अटके पिक्सेल खोजें। टीवी या दूसरी स्क्रीन की ऑफ़लाइन जाँच के लिए एकरंगी PNG डाउनलोड करें।",
       },
       id: {
         name: "Tes Piksel Mati",
         description:
-          "Periksa piksel mati, titik terang, dan subpiksel macet pada layar dengan pola putih, hitam, merah, hijau, dan biru dalam layar penuh.",
+          "Periksa piksel mati atau macet dengan pola putih, hitam, merah, hijau, dan biru dalam layar penuh. Unduh PNG warna polos untuk menguji TV atau layar lain tanpa internet.",
       },
       it: {
         name: "Test dei pixel difettosi",
         description:
-          "Individua pixel morti, punti luminosi e subpixel bloccati con cinque sfondi a schermo intero in bianco, nero, rosso, verde e blu.",
+          "Individua pixel morti o bloccati con sfondi bianchi, neri, rossi, verdi e blu a schermo intero. Scarica un PNG a tinta unita per provare un televisore o un altro schermo senza connessione.",
       },
       ja: {
         name: "ドット抜けテスト",
         description:
-          "白・黒・赤・緑・青の単色を全画面に表示し、画面のドット抜け、輝点、点灯し続けるサブピクセルをチェックできます。",
+          "白・黒・赤・緑・青の単色を全画面に表示し、ドット抜けや常時点灯を確認します。単色の PNG をダウンロードして、テレビなどの画面をオフラインでテストできます。",
       },
       ko: {
         name: "불량 화소 테스트",
         description:
-          "흰색, 검은색, 빨간색, 초록색, 파란색을 전체 화면에 띄워 꺼진 화소, 밝은 점, 특정 색에 고정된 서브픽셀을 확인하세요.",
+          "흰색, 검은색, 빨간색, 초록색, 파란색을 전체 화면에 띄워 꺼졌거나 특정 색에 고정된 화소를 확인하세요. 단색 PNG를 다운로드하면 TV나 다른 디스플레이를 오프라인에서도 테스트할 수 있습니다.",
       },
       ms: {
         name: "Ujian Piksel Mati",
         description:
-          "Semak piksel mati, titik terang dan subpiksel tersekat pada skrin dengan corak putih, hitam, merah, hijau dan biru dalam skrin penuh.",
+          "Semak piksel mati atau tersekat dengan corak putih, hitam, merah, hijau dan biru dalam skrin penuh. Muat turun PNG satu warna untuk menguji TV atau paparan lain tanpa Internet.",
       },
       nl: {
         name: "Test op dode pixels",
         description:
-          "Controleer je scherm op dode pixels, heldere puntjes en vastzittende subpixels met wit, zwart, rood, groen en blauw op volledig scherm.",
+          "Controleer op dode of vastzittende pixels met witte, zwarte, rode, groene en blauwe testbeelden op volledig scherm. Download een egale PNG om een tv of ander scherm offline te testen.",
       },
       no: {
         name: "Test av døde piksler",
         description:
-          "Sjekk skjermen for døde piksler, lyse punkter og fastlåste subpiksler med hvite, svarte, røde, grønne og blå testbilder i fullskjerm.",
+          "Se etter døde eller fastlåste piksler med hvite, svarte, røde, grønne og blå testbilder i fullskjerm. Last ned en ensfarget PNG for å teste en TV eller annen skjerm uten nett.",
       },
       pl: {
         name: "Test martwych pikseli",
         description:
-          "Sprawdź ekran pod kątem martwych pikseli, jasnych punktów i zablokowanych subpikseli na białym, czarnym, czerwonym, zielonym i niebieskim tle wyświetlanym na pełnym ekranie.",
+          "Sprawdź martwe lub zablokowane piksele na białym, czarnym, czerwonym, zielonym i niebieskim tle na pełnym ekranie. Pobierz jednolity PNG, aby sprawdzić telewizor lub inny ekran bez internetu.",
       },
       pt: {
         name: "Teste de píxeis mortos",
         description:
-          "Procure píxeis mortos, pontos brilhantes e subpíxeis bloqueados no ecrã com fundos branco, preto, vermelho, verde e azul em ecrã inteiro.",
+          "Procure píxeis mortos ou bloqueados com fundos branco, preto, vermelho, verde e azul em ecrã inteiro. Descarregue um PNG de cor uniforme para testar um televisor ou outro ecrã sem ligação à Internet.",
       },
       ru: {
         name: "Проверка экрана на битые пиксели",
         description:
-          "Проверьте экран на битые пиксели, светлые точки и застрявшие субпиксели на белой, чёрной, красной, зелёной и синей полноэкранных заливках.",
+          "Найдите битые или застрявшие пиксели на белом, чёрном, красном, зелёном и синем фоне во весь экран. Скачайте однотонный PNG для проверки телевизора или другого экрана без интернета.",
       },
       sv: {
         name: "Test av döda pixlar",
         description:
-          "Kontrollera skärmen efter döda pixlar, ljusa punkter och subpixlar som fastnat med vita, svarta, röda, gröna och blå testbilder i helskärm.",
+          "Leta efter döda eller fastnade pixlar med vita, svarta, röda, gröna och blå testbilder i helskärm. Ladda ner en enfärgad PNG för att testa en tv eller annan skärm offline.",
       },
       th: {
         name: "ทดสอบพิกเซลเสีย",
         description:
-          "ตรวจหาพิกเซลเสีย จุดสว่าง และซับพิกเซลที่ค้างบนหน้าจอด้วยภาพสีขาว ดำ แดง เขียว และน้ำเงินแบบเต็มหน้าจอ",
+          "ตรวจหาพิกเซลเสียหรือค้างด้วยภาพสีขาว ดำ แดง เขียว และน้ำเงินแบบเต็มหน้าจอ ดาวน์โหลด PNG สีพื้นเพื่อทดสอบทีวีหรือจออื่นแบบออฟไลน์",
       },
       tr: {
         name: "Ölü Piksel Testi",
         description:
-          "Ekranınızı tam ekran beyaz, siyah, kırmızı, yeşil ve mavi desenlerle ölü piksel, parlak nokta ve takılı alt piksel açısından kontrol edin.",
+          "Beyaz, siyah, kırmızı, yeşil ve mavi tam ekran desenleriyle ölü veya takılı pikselleri bulun. TV ya da başka bir ekranı çevrimdışı sınamak için tek renkli PNG indirin.",
       },
       vi: {
         name: "Kiểm tra điểm chết màn hình",
         description:
-          "Kiểm tra điểm ảnh chết, đốm sáng và điểm ảnh phụ bị kẹt bằng các mẫu màu toàn màn hình trắng, đen, đỏ, xanh lá và xanh dương.",
+          "Kiểm tra điểm ảnh chết hoặc bị kẹt bằng các mẫu màu toàn màn hình trắng, đen, đỏ, xanh lá và xanh dương. Tải PNG màu trơn để kiểm tra TV hoặc màn hình khác khi không có mạng.",
       },
       "zh-CN": {
         name: "屏幕坏点测试",
         description:
-          "通过白、黑、红、绿、蓝全屏测试画面，检查屏幕上的坏点、亮点和卡住的子像素。",
+          "通过白、黑、红、绿、蓝全屏测试画面检查坏点和卡住的像素。下载纯色 PNG，离线测试电视或其他显示器。",
       },
       "zh-TW": {
         name: "螢幕壞點測試",
         description:
-          "使用白、黑、紅、綠、藍全螢幕測試畫面，檢查螢幕上的壞點、亮點和卡住的子像素。",
+          "使用白、黑、紅、綠、藍全螢幕測試畫面檢查壞點和卡住的像素。下載純色 PNG，離線測試電視或其他顯示器。",
       },
     },
     relatedGroups: ["display-tests"],
@@ -87263,117 +87263,117 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ar: {
         name: "اختبار البكسلات الميتة",
         description:
-          "افحص شاشتك بحثًا عن بكسلات ميتة أو نقاط مضيئة أو بكسلات فرعية عالقة باستخدام ألوان اختبار تملأ الشاشة بالأبيض والأسود والأحمر والأخضر والأزرق.",
+          "افحص الشاشة بحثًا عن بكسلات ميتة أو عالقة بألوان تملأ الشاشة بالأبيض والأسود والأحمر والأخضر والأزرق. نزّل صورة PNG بلون واحد لاختبار تلفاز أو شاشة أخرى دون اتصال بالإنترنت.",
       },
       de: {
         name: "Pixelfehler-Test",
         description:
-          "Prüfe deinen Bildschirm mit weißen, schwarzen, roten, grünen und blauen Vollbildern auf tote Pixel, helle Punkte und festhängende Subpixel.",
+          "Prüfe deinen Bildschirm mit weißen, schwarzen, roten, grünen und blauen Vollbildern auf tote oder festhängende Pixel. Lade ein einfarbiges PNG herunter, um einen Fernseher oder anderen Bildschirm offline zu testen.",
       },
       en: {
         name: "Dead Pixel Test",
         description:
-          "Check your screen for dead pixels, bright spots, and stuck subpixels with fullscreen white, black, red, green, and blue test patterns.",
+          "Check for dead or stuck pixels with fullscreen white, black, red, green, and blue patterns. Download a solid-color PNG to test a TV or another display offline.",
       },
       es: {
         name: "Prueba de píxeles muertos",
         description:
-          "Comprueba si tu pantalla tiene píxeles muertos, puntos brillantes o subpíxeles atascados con fondos blancos, negros, rojos, verdes y azules a pantalla completa.",
+          "Busca píxeles muertos o atascados con fondos blanco, negro, rojo, verde y azul a pantalla completa. Descarga un PNG de color uniforme para probar un televisor u otra pantalla sin conexión.",
       },
       fr: {
         name: "Test de pixels morts",
         description:
-          "Repérez les pixels morts, les points lumineux et les sous-pixels bloqués sur cinq fonds unis en plein écran, en blanc, noir, rouge, vert et bleu.",
+          "Repérez les pixels morts ou bloqués sur des fonds blancs, noirs, rouges, verts et bleus en plein écran. Téléchargez un PNG de couleur unie pour tester un téléviseur ou un autre écran hors ligne.",
       },
       he: {
         name: "בדיקת פיקסלים מתים",
         description:
-          "בדקו אם במסך יש פיקסלים מתים, נקודות בהירות או תת־פיקסלים תקועים, באמצעות צבעי בדיקה במסך מלא בלבן, בשחור, באדום, בירוק ובכחול.",
+          "חפשו פיקסלים מתים או תקועים בעזרת צבעי בדיקה במסך מלא בלבן, בשחור, באדום, בירוק ובכחול. הורידו תמונת PNG בצבע אחיד כדי לבדוק טלוויזיה או מסך אחר בלי חיבור לאינטרנט.",
       },
       hi: {
         name: "डेड पिक्सेल टेस्ट",
         description:
-          "सफ़ेद, काले, लाल, हरे और नीले फ़ुलस्क्रीन पैटर्न की मदद से स्क्रीन पर डेड पिक्सेल, चमकीले बिंदु और अटके हुए सबपिक्सेल खोजें।",
+          "सफ़ेद, काले, लाल, हरे और नीले फ़ुलस्क्रीन पैटर्न से डेड या अटके पिक्सेल खोजें। टीवी या दूसरी स्क्रीन की ऑफ़लाइन जाँच के लिए एकरंगी PNG डाउनलोड करें।",
       },
       id: {
         name: "Tes Piksel Mati",
         description:
-          "Periksa piksel mati, titik terang, dan subpiksel macet pada layar dengan pola putih, hitam, merah, hijau, dan biru dalam layar penuh.",
+          "Periksa piksel mati atau macet dengan pola putih, hitam, merah, hijau, dan biru dalam layar penuh. Unduh PNG warna polos untuk menguji TV atau layar lain tanpa internet.",
       },
       it: {
         name: "Test dei pixel difettosi",
         description:
-          "Individua pixel morti, punti luminosi e subpixel bloccati con cinque sfondi a schermo intero in bianco, nero, rosso, verde e blu.",
+          "Individua pixel morti o bloccati con sfondi bianchi, neri, rossi, verdi e blu a schermo intero. Scarica un PNG a tinta unita per provare un televisore o un altro schermo senza connessione.",
       },
       ja: {
         name: "ドット抜けテスト",
         description:
-          "白・黒・赤・緑・青の単色を全画面に表示し、画面のドット抜け、輝点、点灯し続けるサブピクセルをチェックできます。",
+          "白・黒・赤・緑・青の単色を全画面に表示し、ドット抜けや常時点灯を確認します。単色の PNG をダウンロードして、テレビなどの画面をオフラインでテストできます。",
       },
       ko: {
         name: "불량 화소 테스트",
         description:
-          "흰색, 검은색, 빨간색, 초록색, 파란색을 전체 화면에 띄워 꺼진 화소, 밝은 점, 특정 색에 고정된 서브픽셀을 확인하세요.",
+          "흰색, 검은색, 빨간색, 초록색, 파란색을 전체 화면에 띄워 꺼졌거나 특정 색에 고정된 화소를 확인하세요. 단색 PNG를 다운로드하면 TV나 다른 디스플레이를 오프라인에서도 테스트할 수 있습니다.",
       },
       ms: {
         name: "Ujian Piksel Mati",
         description:
-          "Semak piksel mati, titik terang dan subpiksel tersekat pada skrin dengan corak putih, hitam, merah, hijau dan biru dalam skrin penuh.",
+          "Semak piksel mati atau tersekat dengan corak putih, hitam, merah, hijau dan biru dalam skrin penuh. Muat turun PNG satu warna untuk menguji TV atau paparan lain tanpa Internet.",
       },
       nl: {
         name: "Test op dode pixels",
         description:
-          "Controleer je scherm op dode pixels, heldere puntjes en vastzittende subpixels met wit, zwart, rood, groen en blauw op volledig scherm.",
+          "Controleer op dode of vastzittende pixels met witte, zwarte, rode, groene en blauwe testbeelden op volledig scherm. Download een egale PNG om een tv of ander scherm offline te testen.",
       },
       no: {
         name: "Test av døde piksler",
         description:
-          "Sjekk skjermen for døde piksler, lyse punkter og fastlåste subpiksler med hvite, svarte, røde, grønne og blå testbilder i fullskjerm.",
+          "Se etter døde eller fastlåste piksler med hvite, svarte, røde, grønne og blå testbilder i fullskjerm. Last ned en ensfarget PNG for å teste en TV eller annen skjerm uten nett.",
       },
       pl: {
         name: "Test martwych pikseli",
         description:
-          "Sprawdź ekran pod kątem martwych pikseli, jasnych punktów i zablokowanych subpikseli na białym, czarnym, czerwonym, zielonym i niebieskim tle wyświetlanym na pełnym ekranie.",
+          "Sprawdź martwe lub zablokowane piksele na białym, czarnym, czerwonym, zielonym i niebieskim tle na pełnym ekranie. Pobierz jednolity PNG, aby sprawdzić telewizor lub inny ekran bez internetu.",
       },
       pt: {
         name: "Teste de píxeis mortos",
         description:
-          "Procure píxeis mortos, pontos brilhantes e subpíxeis bloqueados no ecrã com fundos branco, preto, vermelho, verde e azul em ecrã inteiro.",
+          "Procure píxeis mortos ou bloqueados com fundos branco, preto, vermelho, verde e azul em ecrã inteiro. Descarregue um PNG de cor uniforme para testar um televisor ou outro ecrã sem ligação à Internet.",
       },
       ru: {
         name: "Проверка экрана на битые пиксели",
         description:
-          "Проверьте экран на битые пиксели, светлые точки и застрявшие субпиксели на белой, чёрной, красной, зелёной и синей полноэкранных заливках.",
+          "Найдите битые или застрявшие пиксели на белом, чёрном, красном, зелёном и синем фоне во весь экран. Скачайте однотонный PNG для проверки телевизора или другого экрана без интернета.",
       },
       sv: {
         name: "Test av döda pixlar",
         description:
-          "Kontrollera skärmen efter döda pixlar, ljusa punkter och subpixlar som fastnat med vita, svarta, röda, gröna och blå testbilder i helskärm.",
+          "Leta efter döda eller fastnade pixlar med vita, svarta, röda, gröna och blå testbilder i helskärm. Ladda ner en enfärgad PNG för att testa en tv eller annan skärm offline.",
       },
       th: {
         name: "ทดสอบพิกเซลเสีย",
         description:
-          "ตรวจหาพิกเซลเสีย จุดสว่าง และซับพิกเซลที่ค้างบนหน้าจอด้วยภาพสีขาว ดำ แดง เขียว และน้ำเงินแบบเต็มหน้าจอ",
+          "ตรวจหาพิกเซลเสียหรือค้างด้วยภาพสีขาว ดำ แดง เขียว และน้ำเงินแบบเต็มหน้าจอ ดาวน์โหลด PNG สีพื้นเพื่อทดสอบทีวีหรือจออื่นแบบออฟไลน์",
       },
       tr: {
         name: "Ölü Piksel Testi",
         description:
-          "Ekranınızı tam ekran beyaz, siyah, kırmızı, yeşil ve mavi desenlerle ölü piksel, parlak nokta ve takılı alt piksel açısından kontrol edin.",
+          "Beyaz, siyah, kırmızı, yeşil ve mavi tam ekran desenleriyle ölü veya takılı pikselleri bulun. TV ya da başka bir ekranı çevrimdışı sınamak için tek renkli PNG indirin.",
       },
       vi: {
         name: "Kiểm tra điểm chết màn hình",
         description:
-          "Kiểm tra điểm ảnh chết, đốm sáng và điểm ảnh phụ bị kẹt bằng các mẫu màu toàn màn hình trắng, đen, đỏ, xanh lá và xanh dương.",
+          "Kiểm tra điểm ảnh chết hoặc bị kẹt bằng các mẫu màu toàn màn hình trắng, đen, đỏ, xanh lá và xanh dương. Tải PNG màu trơn để kiểm tra TV hoặc màn hình khác khi không có mạng.",
       },
       "zh-CN": {
         name: "屏幕坏点测试",
         description:
-          "通过白、黑、红、绿、蓝全屏测试画面，检查屏幕上的坏点、亮点和卡住的子像素。",
+          "通过白、黑、红、绿、蓝全屏测试画面检查坏点和卡住的像素。下载纯色 PNG，离线测试电视或其他显示器。",
       },
       "zh-TW": {
         name: "螢幕壞點測試",
         description:
-          "使用白、黑、紅、綠、藍全螢幕測試畫面，檢查螢幕上的壞點、亮點和卡住的子像素。",
+          "使用白、黑、紅、綠、藍全螢幕測試畫面檢查壞點和卡住的像素。下載純色 PNG，離線測試電視或其他顯示器。",
       },
     },
     relatedGroups: ["display-tests"],

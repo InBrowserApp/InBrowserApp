@@ -1,4 +1,4 @@
 {
   "name": "Teste de píxeis mortos",
-  "description": "Procure píxeis mortos, pontos brilhantes e subpíxeis bloqueados no ecrã com fundos branco, preto, vermelho, verde e azul em ecrã inteiro."
+  "description": "Procure píxeis mortos ou bloqueados com fundos branco, preto, vermelho, verde e azul em ecrã inteiro. Descarregue um PNG de cor uniforme para testar um televisor ou outro ecrã sem ligação à Internet."
 }

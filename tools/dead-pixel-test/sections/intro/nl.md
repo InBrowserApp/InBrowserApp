@@ -9,3 +9,9 @@ Zoek op wit naar kleine donkere puntjes en op zwart naar pixels die blijven opli
 ## Een laptop, telefoon of externe monitor testen
 
 Gebruik het scherm dat je wilt controleren. Heb je meerdere monitoren? Sluit de volledige schermweergave af en verplaats de browser naar het volgende scherm voordat je opnieuw begint. Draai je telefoon als je het scherm in een andere stand beter kunt bekijken. Met deze visuele test controleer je zelf op pixeldefecten. Wil je een beroep doen op de garantie, vergelijk je bevindingen dan met het pixelbeleid van de fabrikant.
+
+## Download een effen PNG voor een offline test
+
+Kies een testkleur, open **Testbeeld exporteren** en stel de breedte en hoogte in pixels in. Kies **PNG downloaden** om de gekozen kleur op dat formaat op te slaan. Gebruik bijvoorbeeld 3840 × 2160 voor een 4K UHD-tv. Herhaal dit voor de andere kleuren die je wilt testen.
+
+Kopieer de PNG-bestanden naar een USB-stick of open ze in een fotoviewer op het scherm dat je wilt testen. Toon elk beeld op volledig scherm en verberg de bediening om de randen en hoeken te bekijken. Met de schermresolutie als afbeeldingsformaat vult het beeld makkelijker het hele scherm zonder balken aan de zijkant.

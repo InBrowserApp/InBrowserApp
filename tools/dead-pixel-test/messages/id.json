@@ -12,5 +12,11 @@
   "next": "Warna berikutnya",
   "hideControls": "Sembunyikan kontrol",
   "showControls": "Tampilkan kontrol",
-  "controlsHelp": "Klik atau ketuk bidang warna untuk maju. Gunakan tombol panah untuk mengganti warna dan Esc untuk keluar."
+  "controlsHelp": "Klik atau ketuk bidang warna untuk maju. Gunakan tombol panah untuk mengganti warna dan Esc untuk keluar.",
+  "exportImage": "Ekspor gambar uji",
+  "imageWidth": "Lebar (px)",
+  "imageHeight": "Tinggi (px)",
+  "downloadPng": "Unduh PNG",
+  "invalidDimensions": "Masukkan bilangan bulat dari 1 hingga 8192 untuk setiap sisi, dengan total paling banyak 16.777.216 piksel.",
+  "exportFailed": "PNG tidak dapat dibuat. Coba ukuran gambar yang lebih kecil."
 }

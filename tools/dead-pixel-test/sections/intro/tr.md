@@ -9,3 +9,9 @@ Beyaz ekranda küçük koyu noktalar, siyah ekranda ise yanmaya devam eden pikse
 ## Dizüstü bilgisayar, telefon veya harici monitör testi
 
 Testi incelemek istediğiniz ekranda açın. Birden fazla monitörünüz varsa tam ekrandan çıkın, tarayıcıyı diğer ekrana taşıyıp testi yeniden başlatın. Telefonu çevirmek ekranı daha rahat incelemenizi sağlayabilir. Bu test piksel kusurlarını gözle tespit etmenize yardımcı olur. Garanti başvurusunda bulunacaksanız bulgularınızı üreticinin piksel kusuru koşullarıyla karşılaştırın.
+
+## Çevrimdışı test için tek renkli PNG indirin
+
+Bir test rengi seçin, **Test görselini dışa aktar** bölümünü açın ve genişlik ile yüksekliği piksel cinsinden girin. Seçtiğiniz rengi bu boyutta kaydetmek için **PNG indir** düğmesine basın. Örneğin 4K UHD TV için 3840 × 2160 kullanın. Kontrol etmek istediğiniz diğer renkler için adımları tekrarlayın.
+
+PNG dosyalarını bir USB belleğe kopyalayın veya inceleyeceğiniz ekranda bir fotoğraf görüntüleyiciyle açın. Her görseli tam ekranda gösterin ve kenarlarıyla köşeleri incelemek için görüntüleyici kontrollerini gizleyin. Görsel boyutları ekran çözünürlüğüyle eşleştiğinde ekranı yanlarda şerit bırakmadan doldurmak daha kolay olur.

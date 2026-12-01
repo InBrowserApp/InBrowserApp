@@ -9,3 +9,9 @@ Em fundo branco, procure pequenos pontos escuros. Em fundo preto, procure píxei
 ## Testar um portátil, um telemóvel ou um monitor externo
 
 Faça o teste no ecrã que pretende inspecionar. Se tiver vários monitores, saia do modo de ecrã inteiro e mova o navegador para o monitor seguinte antes de recomeçar. Num telemóvel, experimente outra orientação se for mais confortável. Este é um teste visual para detetar defeitos nos píxeis. Se pretender acionar a garantia, compare o que observou com a política do fabricante sobre píxeis defeituosos.
+
+## Descarregar um PNG de cor uniforme para testar sem ligação à Internet
+
+Escolha uma cor de teste, abra **Exportar imagem de teste** e defina a largura e a altura em píxeis. Selecione **Descarregar PNG** para guardar a cor com as dimensões escolhidas. Para um televisor 4K UHD, use, por exemplo, 3840 × 2160. Repita o processo com as outras cores que pretende verificar.
+
+Copie os ficheiros PNG para uma pen USB ou abra-os num visualizador de fotografias no ecrã a testar. Mostre cada imagem em ecrã inteiro e oculte os controlos do visualizador para inspecionar as margens e os cantos. Utilize a resolução do ecrã para que a imagem ocupe toda a superfície sem barras laterais.

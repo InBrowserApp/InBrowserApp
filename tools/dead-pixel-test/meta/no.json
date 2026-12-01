@@ -1,4 +1,4 @@
 {
   "name": "Test av døde piksler",
-  "description": "Sjekk skjermen for døde piksler, lyse punkter og fastlåste subpiksler med hvite, svarte, røde, grønne og blå testbilder i fullskjerm."
+  "description": "Se etter døde eller fastlåste piksler med hvite, svarte, røde, grønne og blå testbilder i fullskjerm. Last ned en ensfarget PNG for å teste en TV eller annen skjerm uten nett."
 }

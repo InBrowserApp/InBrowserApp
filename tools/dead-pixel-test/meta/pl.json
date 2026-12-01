@@ -1,4 +1,4 @@
 {
   "name": "Test martwych pikseli",
-  "description": "Sprawdź ekran pod kątem martwych pikseli, jasnych punktów i zablokowanych subpikseli na białym, czarnym, czerwonym, zielonym i niebieskim tle wyświetlanym na pełnym ekranie."
+  "description": "Sprawdź martwe lub zablokowane piksele na białym, czarnym, czerwonym, zielonym i niebieskim tle na pełnym ekranie. Pobierz jednolity PNG, aby sprawdzić telewizor lub inny ekran bez internetu."
 }

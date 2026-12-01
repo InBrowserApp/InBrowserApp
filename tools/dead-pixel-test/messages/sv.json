@@ -12,5 +12,11 @@
   "next": "Nästa färg",
   "hideControls": "Dölj kontroller",
   "showControls": "Visa kontroller",
-  "controlsHelp": "Klicka eller tryck på färgen för att gå vidare. Använd piltangenterna för att byta färg och Esc för att avsluta."
+  "controlsHelp": "Klicka eller tryck på färgen för att gå vidare. Använd piltangenterna för att byta färg och Esc för att avsluta.",
+  "exportImage": "Exportera testbild",
+  "imageWidth": "Bredd (px)",
+  "imageHeight": "Höjd (px)",
+  "downloadPng": "Ladda ner PNG",
+  "invalidDimensions": "Ange ett heltal mellan 1 och 8192 för både bredd och höjd. Bilden får innehålla högst 16 777 216 pixlar totalt.",
+  "exportFailed": "Det gick inte att skapa PNG-filen. Prova mindre bildmått."
 }

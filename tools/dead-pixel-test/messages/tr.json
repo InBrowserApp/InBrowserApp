@@ -12,5 +12,11 @@
   "next": "Sonraki renk",
   "hideControls": "Kontrolleri gizle",
   "showControls": "Kontrolleri göster",
-  "controlsHelp": "İlerlemek için test rengine tıklayın veya dokunun. Renk değiştirmek için ok tuşlarını, çıkmak için Esc tuşunu kullanın."
+  "controlsHelp": "İlerlemek için test rengine tıklayın veya dokunun. Renk değiştirmek için ok tuşlarını, çıkmak için Esc tuşunu kullanın.",
+  "exportImage": "Test görselini dışa aktar",
+  "imageWidth": "Genişlik (px)",
+  "imageHeight": "Yükseklik (px)",
+  "downloadPng": "PNG indir",
+  "invalidDimensions": "Genişlik ve yükseklik için 1 ile 8192 arasında birer tam sayı girin. Toplam 16.777.216 pikseli aşmayın.",
+  "exportFailed": "PNG oluşturulamadı. Daha küçük bir görsel boyutu deneyin."
 }

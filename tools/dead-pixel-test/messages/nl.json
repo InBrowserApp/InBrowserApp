@@ -12,5 +12,11 @@
   "next": "Volgende kleur",
   "hideControls": "Bediening verbergen",
   "showControls": "Bediening tonen",
-  "controlsHelp": "Klik of tik op de kleur om verder te gaan. Gebruik de pijltjestoetsen om van kleur te wisselen en Esc om af te sluiten."
+  "controlsHelp": "Klik of tik op de kleur om verder te gaan. Gebruik de pijltjestoetsen om van kleur te wisselen en Esc om af te sluiten.",
+  "exportImage": "Testbeeld exporteren",
+  "imageWidth": "Breedte (px)",
+  "imageHeight": "Hoogte (px)",
+  "downloadPng": "PNG downloaden",
+  "invalidDimensions": "Vul voor de breedte en hoogte een geheel getal van 1 tot en met 8192 in. De afbeelding mag in totaal maximaal 16.777.216 pixels bevatten.",
+  "exportFailed": "De PNG kon niet worden gemaakt. Probeer kleinere afmetingen."
 }

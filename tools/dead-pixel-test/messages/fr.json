@@ -12,5 +12,11 @@
   "next": "Couleur suivante",
   "hideControls": "Masquer les commandes",
   "showControls": "Afficher les commandes",
-  "controlsHelp": "Cliquez ou touchez la couleur pour passer à la suivante. Utilisez les flèches pour changer de couleur et Échap pour quitter."
+  "controlsHelp": "Cliquez ou touchez la couleur pour passer à la suivante. Utilisez les flèches pour changer de couleur et Échap pour quitter.",
+  "exportImage": "Exporter une image de test",
+  "imageWidth": "Largeur (px)",
+  "imageHeight": "Hauteur (px)",
+  "downloadPng": "Télécharger le PNG",
+  "invalidDimensions": "Saisissez un nombre entier de 1 à 8192 pour chaque côté. L’image peut compter au maximum 16 777 216 pixels au total.",
+  "exportFailed": "Impossible de créer le PNG. Essayez des dimensions plus petites."
 }

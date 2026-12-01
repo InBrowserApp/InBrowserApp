@@ -12,5 +12,11 @@
   "next": "次の色",
   "hideControls": "操作ボタンを隠す",
   "showControls": "操作ボタンを表示",
-  "controlsHelp": "テスト色をクリックまたはタップすると次の色に進みます。矢印キーで色を切り替え、Escで終了できます。"
+  "controlsHelp": "テスト色をクリックまたはタップすると次の色に進みます。矢印キーで色を切り替え、Escで終了できます。",
+  "exportImage": "テスト画像を書き出す",
+  "imageWidth": "幅（px）",
+  "imageHeight": "高さ（px）",
+  "downloadPng": "PNG をダウンロード",
+  "invalidDimensions": "幅と高さにそれぞれ 1～8192 の整数を入力してください。画像全体の画素数の上限は 16,777,216 です。",
+  "exportFailed": "PNG を作成できませんでした。画像サイズを小さくしてお試しください。"
 }

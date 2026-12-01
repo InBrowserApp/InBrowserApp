@@ -1,4 +1,4 @@
 {
   "name": "Test dei pixel difettosi",
-  "description": "Individua pixel morti, punti luminosi e subpixel bloccati con cinque sfondi a schermo intero in bianco, nero, rosso, verde e blu."
+  "description": "Individua pixel morti o bloccati con sfondi bianchi, neri, rossi, verdi e blu a schermo intero. Scarica un PNG a tinta unita per provare un televisore o un altro schermo senza connessione."
 }

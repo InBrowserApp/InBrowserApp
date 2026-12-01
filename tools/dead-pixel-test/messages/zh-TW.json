@@ -12,5 +12,11 @@
   "next": "下一個顏色",
   "hideControls": "隱藏控制列",
   "showControls": "顯示控制列",
-  "controlsHelp": "點擊或輕觸測試畫面切換顏色。也可以使用方向鍵切換顏色，按 Esc 離開。"
+  "controlsHelp": "點擊或輕觸測試畫面切換顏色。也可以使用方向鍵切換顏色，按 Esc 離開。",
+  "exportImage": "匯出測試圖",
+  "imageWidth": "寬度（像素）",
+  "imageHeight": "高度（像素）",
+  "downloadPng": "下載 PNG",
+  "invalidDimensions": "每邊請輸入 1 到 8192 的整數，且總像素數不能超過 16,777,216。",
+  "exportFailed": "無法建立 PNG，請試試較小的圖片尺寸。"
 }

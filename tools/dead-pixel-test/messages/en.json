@@ -12,5 +12,11 @@
   "next": "Next color",
   "hideControls": "Hide controls",
   "showControls": "Show controls",
-  "controlsHelp": "Click or tap the test color to advance. Use the arrow keys to switch colors and Esc to exit."
+  "controlsHelp": "Click or tap the test color to advance. Use the arrow keys to switch colors and Esc to exit.",
+  "exportImage": "Export test image",
+  "imageWidth": "Width (px)",
+  "imageHeight": "Height (px)",
+  "downloadPng": "Download PNG",
+  "invalidDimensions": "Enter a whole number from 1 to 8192 for each side, with at most 16,777,216 pixels in total.",
+  "exportFailed": "Could not create the PNG. Try a smaller image size."
 }

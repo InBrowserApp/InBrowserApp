@@ -9,3 +9,9 @@ On white, look for tiny dark dots. On black, look for pixels that stay lit. Red,
 ## Testing a laptop, phone, or external monitor
 
 Use the screen you want to inspect. If you have multiple monitors, exit fullscreen and move the browser to the next display before starting again. On phones, try a different screen orientation for a comfortable view. This is a visual check for pixel defects. For a warranty claim, compare your observations with the display maker’s pixel policy.
+
+## Download a solid-color PNG for an offline test
+
+Choose a test color, open **Export test image**, and set the width and height in pixels. Select **Download PNG** to save that color at your chosen size. For example, use 3840 × 2160 for a 4K UHD TV. Repeat with the other colors you want to check.
+
+Copy the PNG files to a USB drive or open them in a photo viewer on the target display. Show each image in fullscreen and hide the viewer controls so you can inspect the edges and corners. Using the screen’s resolution helps the image fill the display without side bars.
