@@ -1693,6 +1693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-toc-generator",
   },
   {
+    category: "misc",
+    name: "Matris Hesaplayıcı",
+    slug: "matrix-calculator",
+  },
+  {
     category: "document",
     name: "MBOX’tan EML’ye Dönüştürücü",
     slug: "mbox-to-eml-converter",

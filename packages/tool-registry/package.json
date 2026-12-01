@@ -345,6 +345,7 @@
     "@tool/markdown-to-html-converter": "workspace:*",
     "@tool/markdown-to-pdf-converter": "workspace:*",
     "@tool/markdown-toc-generator": "workspace:*",
+    "@tool/matrix-calculator": "workspace:*",
     "@tool/mbox-to-eml-converter": "workspace:*",
     "@tool/mbox-viewer": "workspace:*",
     "@tool/mbtiles-viewer": "workspace:*",

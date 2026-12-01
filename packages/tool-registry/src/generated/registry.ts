@@ -44100,6 +44100,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["markdown-previewer", "markdown-local-link-checker"],
   },
   {
+    slug: "matrix-calculator",
+    category: "misc",
+    icon: "layout-grid",
+    tags: [
+      "matrix calculator",
+      "matrix multiplication",
+      "determinant",
+      "inverse matrix",
+      "matrix rank",
+      "rref",
+      "linear algebra",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المصفوفات",
+        description:
+          "اجمع المصفوفات أو اطرحها أو اضربها، واحسب المنقولة أو المحدِّد أو المعكوس أو الرتبة أو الشكل الصفّي المدرّج المختزل. الصق الصفوف من جدول بيانات وانسخ النتائج الدقيقة.",
+      },
+      de: {
+        name: "Matrizenrechner",
+        description:
+          "Addiere, subtrahiere oder multipliziere Matrizen. Berechne Transponierte, Determinante, Inverse, Rang oder reduzierte Zeilenstufenform. Füge Tabellenzellen ein und kopiere exakte Ergebnisse.",
+      },
+      en: {
+        name: "Matrix Calculator",
+        description:
+          "Add, subtract, or multiply matrices and find the transpose, determinant, inverse, rank, or reduced row echelon form. Paste spreadsheet rows and copy exact results.",
+      },
+      es: {
+        name: "Calculadora de matrices",
+        description:
+          "Suma, resta o multiplica matrices y calcula la transpuesta, el determinante, la inversa, el rango o la forma escalonada reducida. Pega filas de una hoja de cálculo y copia resultados exactos.",
+      },
+      fr: {
+        name: "Calculateur de matrices",
+        description:
+          "Additionnez, soustrayez ou multipliez des matrices et calculez la transposée, le déterminant, l’inverse, le rang ou la forme échelonnée réduite. Collez des lignes d’un tableur et copiez les résultats exacts.",
+      },
+      he: {
+        name: "מחשבון מטריצות",
+        description:
+          "חברו, חסרו או הכפילו מטריצות וחשבו שחלוף, דטרמיננטה, מטריצה הופכית, דרגה או צורה מדורגת מצומצמת. הדביקו שורות מגיליון והעתיקו תוצאות מדויקות.",
+      },
+      hi: {
+        name: "मैट्रिक्स कैलकुलेटर",
+        description:
+          "मैट्रिक्स (आव्यूह) जोड़ें, घटाएँ या गुणा करें। परिवर्त, सारणिक, व्युत्क्रम, कोटि या न्यूनित पंक्ति सोपान रूप निकालें। स्प्रेडशीट की पंक्तियाँ पेस्ट करें और सटीक नतीजे कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Matriks",
+        description:
+          "Jumlahkan, kurangi, atau kalikan matriks, serta cari transpos, determinan, invers, rank, atau bentuk eselon baris tereduksi. Tempel baris dari lembar bentang dan salin hasil eksaknya.",
+      },
+      it: {
+        name: "Calcolatore di matrici",
+        description:
+          "Somma, sottrai o moltiplica matrici e trova trasposta, determinante, inversa, rango o forma a scala ridotta. Incolla righe da un foglio di calcolo e copia i risultati esatti.",
+      },
+      ja: {
+        name: "行列計算機",
+        description:
+          "行列の加算・減算・乗算、転置、行列式、逆行列、階数、簡約階段形を計算します。表計算ソフトから貼り付け、正確な結果をコピーできます。",
+      },
+      ko: {
+        name: "행렬 계산기",
+        description:
+          "행렬의 덧셈, 뺄셈, 곱셈과 전치, 행렬식, 역행렬, 계수, 기약 행 사다리꼴을 계산하세요. 스프레드시트에서 붙여 넣고 정확한 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Matriks",
+        description:
+          "Tambah, tolak atau darab matriks dan cari transpos, penentu, songsangan, pangkat atau bentuk eselon baris terturun. Tampal baris hamparan dan salin hasil tepat.",
+      },
+      nl: {
+        name: "Matrixcalculator",
+        description:
+          "Tel matrices op, trek ze af of vermenigvuldig ze. Bereken de getransponeerde matrix, determinant, inverse, rang of gereduceerde rij-echelonvorm. Plak rijen uit een spreadsheet en kopieer de exacte uitkomst.",
+      },
+      no: {
+        name: "Matrisekalkulator",
+        description:
+          "Legg sammen, trekk fra eller multipliser matriser. Finn den transponerte matrisen, determinanten, inversen, rangen eller den reduserte trappeformen. Lim inn rader fra et regneark og kopier eksakte resultater.",
+      },
+      pl: {
+        name: "Kalkulator macierzy",
+        description:
+          "Dodawaj, odejmuj i mnóż macierze. Wyznacz transpozycję, wyznacznik, macierz odwrotną, rząd lub postać schodkową zredukowaną. Wklej wiersze z arkusza i skopiuj dokładny wynik.",
+      },
+      pt: {
+        name: "Calculadora de matrizes",
+        description:
+          "Some, subtraia ou multiplique matrizes e calcule a transposta, o determinante, a inversa, o posto ou a forma escalonada reduzida. Cole linhas de uma planilha e copie os resultados exatos.",
+      },
+      ru: {
+        name: "Калькулятор матриц",
+        description:
+          "Складывайте, вычитайте, умножайте и транспонируйте матрицы. Найдите определитель, обратную матрицу, ранг или приведённый ступенчатый вид. Вставляйте строки из таблицы и копируйте точные результаты.",
+      },
+      sv: {
+        name: "Matriskalkylator",
+        description:
+          "Addera, subtrahera och multiplicera matriser. Beräkna transponat, determinant, invers, rang och reducerad trappstegsform. Klistra in rader från ett kalkylblad och kopiera exakta resultat.",
+      },
+      th: {
+        name: "เครื่องคำนวณเมทริกซ์",
+        description:
+          "บวก ลบ หรือคูณเมทริกซ์ หาเมทริกซ์สลับเปลี่ยน ดีเทอร์มิแนนต์ เมทริกซ์ผกผัน อันดับ และรูปขั้นบันไดแบบแถวลดรูป วางข้อมูลจากสเปรดชีตแล้วคัดลอกผลลัพธ์ที่แน่นอน",
+      },
+      tr: {
+        name: "Matris Hesaplayıcı",
+        description:
+          "Matrisleri toplayın, çıkarın ya da çarpın. Matrisin devriğini, determinantını, tersini, rankını veya indirgenmiş satır basamak biçimini bulun. Tablo satırlarını yapıştırın ve sonuçları tam değerleriyle kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính ma trận",
+        description:
+          "Cộng, trừ, nhân ma trận hoặc tìm ma trận chuyển vị, định thức, ma trận nghịch đảo, hạng và dạng bậc thang rút gọn. Dán các hàng từ bảng tính rồi sao chép kết quả chính xác.",
+      },
+      "zh-CN": {
+        name: "矩阵计算器",
+        description:
+          "计算矩阵的加、减、乘、转置、行列式、逆矩阵、秩和简化行阶梯形。粘贴电子表格数据并复制精确结果。",
+      },
+      "zh-TW": {
+        name: "矩陣計算機",
+        description:
+          "計算矩陣的加、減、乘、轉置、行列式、反矩陣、秩與簡化列梯形式。貼上試算表資料並複製精確結果。",
+      },
+    },
+    relatedGroups: ["math-calculators"],
+    relatedTools: ["fraction-calculator", "linear-regression-calculator"],
+  },
+  {
     slug: "mbox-to-eml-converter",
     category: "document",
     icon: "split",
@@ -124101,6 +124234,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["markdown-authoring"],
     relatedTools: ["markdown-previewer", "markdown-local-link-checker"],
+  },
+  "matrix-calculator": {
+    slug: "matrix-calculator",
+    category: "misc",
+    icon: "layout-grid",
+    tags: [
+      "matrix calculator",
+      "matrix multiplication",
+      "determinant",
+      "inverse matrix",
+      "matrix rank",
+      "rref",
+      "linear algebra",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المصفوفات",
+        description:
+          "اجمع المصفوفات أو اطرحها أو اضربها، واحسب المنقولة أو المحدِّد أو المعكوس أو الرتبة أو الشكل الصفّي المدرّج المختزل. الصق الصفوف من جدول بيانات وانسخ النتائج الدقيقة.",
+      },
+      de: {
+        name: "Matrizenrechner",
+        description:
+          "Addiere, subtrahiere oder multipliziere Matrizen. Berechne Transponierte, Determinante, Inverse, Rang oder reduzierte Zeilenstufenform. Füge Tabellenzellen ein und kopiere exakte Ergebnisse.",
+      },
+      en: {
+        name: "Matrix Calculator",
+        description:
+          "Add, subtract, or multiply matrices and find the transpose, determinant, inverse, rank, or reduced row echelon form. Paste spreadsheet rows and copy exact results.",
+      },
+      es: {
+        name: "Calculadora de matrices",
+        description:
+          "Suma, resta o multiplica matrices y calcula la transpuesta, el determinante, la inversa, el rango o la forma escalonada reducida. Pega filas de una hoja de cálculo y copia resultados exactos.",
+      },
+      fr: {
+        name: "Calculateur de matrices",
+        description:
+          "Additionnez, soustrayez ou multipliez des matrices et calculez la transposée, le déterminant, l’inverse, le rang ou la forme échelonnée réduite. Collez des lignes d’un tableur et copiez les résultats exacts.",
+      },
+      he: {
+        name: "מחשבון מטריצות",
+        description:
+          "חברו, חסרו או הכפילו מטריצות וחשבו שחלוף, דטרמיננטה, מטריצה הופכית, דרגה או צורה מדורגת מצומצמת. הדביקו שורות מגיליון והעתיקו תוצאות מדויקות.",
+      },
+      hi: {
+        name: "मैट्रिक्स कैलकुलेटर",
+        description:
+          "मैट्रिक्स (आव्यूह) जोड़ें, घटाएँ या गुणा करें। परिवर्त, सारणिक, व्युत्क्रम, कोटि या न्यूनित पंक्ति सोपान रूप निकालें। स्प्रेडशीट की पंक्तियाँ पेस्ट करें और सटीक नतीजे कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Matriks",
+        description:
+          "Jumlahkan, kurangi, atau kalikan matriks, serta cari transpos, determinan, invers, rank, atau bentuk eselon baris tereduksi. Tempel baris dari lembar bentang dan salin hasil eksaknya.",
+      },
+      it: {
+        name: "Calcolatore di matrici",
+        description:
+          "Somma, sottrai o moltiplica matrici e trova trasposta, determinante, inversa, rango o forma a scala ridotta. Incolla righe da un foglio di calcolo e copia i risultati esatti.",
+      },
+      ja: {
+        name: "行列計算機",
+        description:
+          "行列の加算・減算・乗算、転置、行列式、逆行列、階数、簡約階段形を計算します。表計算ソフトから貼り付け、正確な結果をコピーできます。",
+      },
+      ko: {
+        name: "행렬 계산기",
+        description:
+          "행렬의 덧셈, 뺄셈, 곱셈과 전치, 행렬식, 역행렬, 계수, 기약 행 사다리꼴을 계산하세요. 스프레드시트에서 붙여 넣고 정확한 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Matriks",
+        description:
+          "Tambah, tolak atau darab matriks dan cari transpos, penentu, songsangan, pangkat atau bentuk eselon baris terturun. Tampal baris hamparan dan salin hasil tepat.",
+      },
+      nl: {
+        name: "Matrixcalculator",
+        description:
+          "Tel matrices op, trek ze af of vermenigvuldig ze. Bereken de getransponeerde matrix, determinant, inverse, rang of gereduceerde rij-echelonvorm. Plak rijen uit een spreadsheet en kopieer de exacte uitkomst.",
+      },
+      no: {
+        name: "Matrisekalkulator",
+        description:
+          "Legg sammen, trekk fra eller multipliser matriser. Finn den transponerte matrisen, determinanten, inversen, rangen eller den reduserte trappeformen. Lim inn rader fra et regneark og kopier eksakte resultater.",
+      },
+      pl: {
+        name: "Kalkulator macierzy",
+        description:
+          "Dodawaj, odejmuj i mnóż macierze. Wyznacz transpozycję, wyznacznik, macierz odwrotną, rząd lub postać schodkową zredukowaną. Wklej wiersze z arkusza i skopiuj dokładny wynik.",
+      },
+      pt: {
+        name: "Calculadora de matrizes",
+        description:
+          "Some, subtraia ou multiplique matrizes e calcule a transposta, o determinante, a inversa, o posto ou a forma escalonada reduzida. Cole linhas de uma planilha e copie os resultados exatos.",
+      },
+      ru: {
+        name: "Калькулятор матриц",
+        description:
+          "Складывайте, вычитайте, умножайте и транспонируйте матрицы. Найдите определитель, обратную матрицу, ранг или приведённый ступенчатый вид. Вставляйте строки из таблицы и копируйте точные результаты.",
+      },
+      sv: {
+        name: "Matriskalkylator",
+        description:
+          "Addera, subtrahera och multiplicera matriser. Beräkna transponat, determinant, invers, rang och reducerad trappstegsform. Klistra in rader från ett kalkylblad och kopiera exakta resultat.",
+      },
+      th: {
+        name: "เครื่องคำนวณเมทริกซ์",
+        description:
+          "บวก ลบ หรือคูณเมทริกซ์ หาเมทริกซ์สลับเปลี่ยน ดีเทอร์มิแนนต์ เมทริกซ์ผกผัน อันดับ และรูปขั้นบันไดแบบแถวลดรูป วางข้อมูลจากสเปรดชีตแล้วคัดลอกผลลัพธ์ที่แน่นอน",
+      },
+      tr: {
+        name: "Matris Hesaplayıcı",
+        description:
+          "Matrisleri toplayın, çıkarın ya da çarpın. Matrisin devriğini, determinantını, tersini, rankını veya indirgenmiş satır basamak biçimini bulun. Tablo satırlarını yapıştırın ve sonuçları tam değerleriyle kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính ma trận",
+        description:
+          "Cộng, trừ, nhân ma trận hoặc tìm ma trận chuyển vị, định thức, ma trận nghịch đảo, hạng và dạng bậc thang rút gọn. Dán các hàng từ bảng tính rồi sao chép kết quả chính xác.",
+      },
+      "zh-CN": {
+        name: "矩阵计算器",
+        description:
+          "计算矩阵的加、减、乘、转置、行列式、逆矩阵、秩和简化行阶梯形。粘贴电子表格数据并复制精确结果。",
+      },
+      "zh-TW": {
+        name: "矩陣計算機",
+        description:
+          "計算矩陣的加、減、乘、轉置、行列式、反矩陣、秩與簡化列梯形式。貼上試算表資料並複製精確結果。",
+      },
+    },
+    relatedGroups: ["math-calculators"],
+    relatedTools: ["fraction-calculator", "linear-regression-calculator"],
   },
   "mbox-to-eml-converter": {
     slug: "mbox-to-eml-converter",
