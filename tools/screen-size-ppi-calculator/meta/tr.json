@@ -1,0 +1,4 @@
+{
+  "name": "Ekran Boyutu ve PPI Hesaplayıcı",
+  "description": "Ekran çözünürlüğünü ve köşegen uzunluğunu girin. Genişliği ve yüksekliği inç ve santimetre olarak, piksel yoğunluğunu (PPI), en boy oranını ve piksel aralığını hesaplayın."
+}

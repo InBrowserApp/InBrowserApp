@@ -2248,6 +2248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-recorder",
   },
   {
+    category: "misc",
+    name: "Kalkulator wymiarów ekranu i PPI",
+    slug: "screen-size-ppi-calculator",
+  },
+  {
     category: "crypto",
     name: "Wyprowadzanie klucza scrypt",
     slug: "scrypt-key-derivation",

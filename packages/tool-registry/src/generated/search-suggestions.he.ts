@@ -2248,6 +2248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-recorder",
   },
   {
+    category: "misc",
+    name: "מחשבון גודל מסך וצפיפות פיקסלים (PPI)",
+    slug: "screen-size-ppi-calculator",
+  },
+  {
     category: "crypto",
     name: "גזירת מפתח scrypt",
     slug: "scrypt-key-derivation",

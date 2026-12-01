@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "Độ phân giải ngang (px)",
+  "verticalResolution": "Độ phân giải dọc (px)",
+  "commonResolutions": "Độ phân giải phổ biến",
+  "diagonal": "Đường chéo màn hình",
+  "diagonalUnit": "Đơn vị đường chéo",
+  "inches": "Inch",
+  "centimeters": "Centimét",
+  "resolutionError": "Nhập số điểm ảnh là số nguyên dương.",
+  "diagonalError": "Nhập độ dài đường chéo lớn hơn 0.",
+  "pixelDensity": "Mật độ điểm ảnh",
+  "screenWidth": "Chiều rộng màn hình",
+  "screenHeight": "Chiều cao màn hình",
+  "aspectRatio": "Tỷ lệ khung hình",
+  "pixelPitch": "Khoảng cách điểm ảnh",
+  "emptyResult": "Nhập độ phân giải và đường chéo để tính kích thước màn hình."
+}

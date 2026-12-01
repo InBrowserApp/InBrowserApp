@@ -2248,6 +2248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-recorder",
   },
   {
+    category: "misc",
+    name: "Bildschirmgröße und Pixeldichte berechnen",
+    slug: "screen-size-ppi-calculator",
+  },
+  {
     category: "crypto",
     name: "scrypt-Schlüsselableitung",
     slug: "scrypt-key-derivation",

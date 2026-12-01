@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de dimensions d’écran et de PPI",
+  "description": "Saisissez la résolution et la diagonale d’un écran pour calculer sa largeur et sa hauteur en pouces et en centimètres, sa densité de pixels (PPI), son format d’image et son pas de pixel."
+}

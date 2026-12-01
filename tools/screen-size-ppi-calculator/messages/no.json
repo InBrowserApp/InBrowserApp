@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "Horisontal oppløsning (px)",
+  "verticalResolution": "Vertikal oppløsning (px)",
+  "commonResolutions": "Vanlige oppløsninger",
+  "diagonal": "Skjermdiagonal",
+  "diagonalUnit": "Enhet for diagonalen",
+  "inches": "Tommer",
+  "centimeters": "Centimeter",
+  "resolutionError": "Oppgi et positivt helt antall piksler.",
+  "diagonalError": "Oppgi en diagonal større enn null.",
+  "pixelDensity": "Pikseltetthet",
+  "screenWidth": "Skjermbredde",
+  "screenHeight": "Skjermhøyde",
+  "aspectRatio": "Sideforhold",
+  "pixelPitch": "Pikselavstand",
+  "emptyResult": "Oppgi oppløsning og diagonal for å beregne skjermstørrelsen."
+}

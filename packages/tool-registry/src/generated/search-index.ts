@@ -57440,6 +57440,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "screen-size-ppi-calculator",
+    category: "misc",
+    icon: "monitor",
+    tags: [
+      "screen size",
+      "pixel density",
+      "PPI",
+      "display dimensions",
+      "monitor resolution",
+      "aspect ratio",
+      "pixel pitch",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أبعاد الشاشة وكثافة البكسل (PPI)",
+        description:
+          "أدخل دقة الشاشة وطول قطرها لحساب عرضها وارتفاعها بالبوصة والسنتيمتر، وكثافة البكسل (PPI)، ونسبة العرض إلى الارتفاع، وتباعد البكسل.",
+      },
+      de: {
+        name: "Bildschirmgröße und Pixeldichte berechnen",
+        description:
+          "Gib Auflösung und Bildschirmdiagonale ein. Berechne Breite und Höhe in Zoll und Zentimetern, Pixeldichte (PPI), Seitenverhältnis und Pixelabstand.",
+      },
+      en: {
+        name: "Screen Size & PPI Calculator",
+        description:
+          "Enter a screen’s resolution and diagonal to calculate its width and height in inches and centimeters, pixel density (PPI), aspect ratio, and pixel pitch.",
+      },
+      es: {
+        name: "Calculadora de tamaño de pantalla y PPI",
+        description:
+          "Introduce la resolución y la diagonal de la pantalla para calcular el ancho y el alto en pulgadas y centímetros, la densidad de píxeles (PPI), la relación de aspecto y el paso de píxel.",
+      },
+      fr: {
+        name: "Calculateur de dimensions d’écran et de PPI",
+        description:
+          "Saisissez la résolution et la diagonale d’un écran pour calculer sa largeur et sa hauteur en pouces et en centimètres, sa densité de pixels (PPI), son format d’image et son pas de pixel.",
+      },
+      he: {
+        name: "מחשבון גודל מסך וצפיפות פיקסלים (PPI)",
+        description:
+          "הזינו את רזולוציית המסך ואת האלכסון שלו כדי לחשב את הרוחב והגובה באינצ׳ים ובסנטימטרים, את צפיפות הפיקסלים (PPI), את יחס הרוחב לגובה ואת מרווח הפיקסלים.",
+      },
+      hi: {
+        name: "स्क्रीन साइज़ और PPI कैलकुलेटर",
+        description:
+          "स्क्रीन का रिज़ॉल्यूशन और विकर्ण दर्ज करें। इंच और सेंटीमीटर में चौड़ाई और ऊँचाई, पिक्सेल घनत्व (PPI), आस्पेक्ट रेशियो और पिक्सेल पिच जानें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Layar dan PPI",
+        description:
+          "Masukkan resolusi dan diagonal layar untuk menghitung lebar dan tinggi dalam inci dan sentimeter, kepadatan piksel (PPI), rasio aspek, serta pitch piksel.",
+      },
+      it: {
+        name: "Calcolatore di dimensioni dello schermo e PPI",
+        description:
+          "Inserisci risoluzione e diagonale dello schermo per calcolare larghezza e altezza in pollici e centimetri, densità dei pixel (PPI), rapporto d’aspetto e passo dei pixel.",
+      },
+      ja: {
+        name: "画面サイズ・PPI計算ツール",
+        description:
+          "画面の解像度と対角サイズから、インチとセンチメートルでの幅・高さ、画素密度（PPI）、アスペクト比、画素ピッチを計算します。",
+      },
+      ko: {
+        name: "화면 크기·PPI 계산기",
+        description:
+          "화면 해상도와 대각선 길이로 가로·세로 크기(인치 및 센티미터), 픽셀 밀도(PPI), 화면 비율, 픽셀 피치를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Skrin dan PPI",
+        description:
+          "Masukkan resolusi dan pepenjuru skrin untuk mengira lebar dan tinggi dalam inci dan sentimeter, ketumpatan piksel (PPI), nisbah aspek dan jarak antara piksel.",
+      },
+      nl: {
+        name: "Schermgrootte en pixeldichtheid berekenen",
+        description:
+          "Vul de resolutie en schermdiagonaal in. Bereken breedte en hoogte in inches en centimeters, pixeldichtheid (PPI), beeldverhouding en pixelafstand.",
+      },
+      no: {
+        name: "Beregn skjermstørrelse og pikseltetthet",
+        description:
+          "Oppgi oppløsning og skjermdiagonal for å beregne bredde og høyde i tommer og centimeter, pikseltetthet (PPI), sideforhold og pikselavstand.",
+      },
+      pl: {
+        name: "Kalkulator wymiarów ekranu i PPI",
+        description:
+          "Wpisz rozdzielczość i przekątną ekranu, aby obliczyć szerokość i wysokość w calach i centymetrach, gęstość pikseli (PPI), proporcje ekranu i rozstaw pikseli.",
+      },
+      pt: {
+        name: "Calculadora de tamanho de tela e PPI",
+        description:
+          "Informe a resolução e a diagonal da tela para calcular a largura e a altura em polegadas e centímetros, a densidade de pixels (PPI), a proporção da tela e o passo de pixel.",
+      },
+      ru: {
+        name: "Калькулятор размеров экрана и PPI",
+        description:
+          "Введите разрешение и диагональ экрана, чтобы узнать ширину и высоту в дюймах и сантиметрах, плотность пикселей (PPI), соотношение сторон и шаг пикселя.",
+      },
+      sv: {
+        name: "Beräkna skärmstorlek och pixeltäthet",
+        description:
+          "Ange upplösning och skärmdiagonal för att beräkna bredd och höjd i tum och centimeter, pixeltäthet (PPI), bildförhållande och pixelavstånd.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดหน้าจอและ PPI",
+        description:
+          "ระบุความละเอียดและขนาดแนวทแยงของหน้าจอเพื่อหาความกว้างและความสูงเป็นนิ้วและเซนติเมตร ความหนาแน่นพิกเซล (PPI) อัตราส่วนภาพ และระยะห่างพิกเซล",
+      },
+      tr: {
+        name: "Ekran Boyutu ve PPI Hesaplayıcı",
+        description:
+          "Ekran çözünürlüğünü ve köşegen uzunluğunu girin. Genişliği ve yüksekliği inç ve santimetre olarak, piksel yoğunluğunu (PPI), en boy oranını ve piksel aralığını hesaplayın.",
+      },
+      vi: {
+        name: "Tính kích thước màn hình và PPI",
+        description:
+          "Nhập độ phân giải và đường chéo màn hình để tính chiều rộng và chiều cao theo inch và centimét, mật độ điểm ảnh (PPI), tỷ lệ khung hình và khoảng cách điểm ảnh.",
+      },
+      "zh-CN": {
+        name: "屏幕尺寸与 PPI 计算器",
+        description:
+          "输入屏幕分辨率和对角线尺寸，计算以英寸和厘米表示的宽高、像素密度（PPI）、宽高比和像素间距。",
+      },
+      "zh-TW": {
+        name: "螢幕尺寸與 PPI 計算機",
+        description:
+          "輸入螢幕解析度和對角線尺寸，計算以英吋和公分表示的寬高、像素密度（PPI）、寬高比和像素間距。",
+      },
+    },
+  },
+  {
     slug: "scrypt-key-derivation",
     category: "crypto",
     icon: "lock",

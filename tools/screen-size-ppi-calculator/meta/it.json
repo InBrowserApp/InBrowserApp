@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di dimensioni dello schermo e PPI",
+  "description": "Inserisci risoluzione e diagonale dello schermo per calcolare larghezza e altezza in pollici e centimetri, densità dei pixel (PPI), rapporto d’aspetto e passo dei pixel."
+}

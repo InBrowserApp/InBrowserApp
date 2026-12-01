@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "ความละเอียดแนวนอน (px)",
+  "verticalResolution": "ความละเอียดแนวตั้ง (px)",
+  "commonResolutions": "ความละเอียดยอดนิยม",
+  "diagonal": "ขนาดแนวทแยงหน้าจอ",
+  "diagonalUnit": "หน่วยขนาดแนวทแยง",
+  "inches": "นิ้ว",
+  "centimeters": "เซนติเมตร",
+  "resolutionError": "กรอกจำนวนพิกเซลเป็นจำนวนเต็มบวก",
+  "diagonalError": "กรอกขนาดแนวทแยงมากกว่า 0",
+  "pixelDensity": "ความหนาแน่นพิกเซล",
+  "screenWidth": "ความกว้างหน้าจอ",
+  "screenHeight": "ความสูงหน้าจอ",
+  "aspectRatio": "อัตราส่วนภาพ",
+  "pixelPitch": "ระยะห่างพิกเซล",
+  "emptyResult": "กรอกความละเอียดและขนาดแนวทแยงเพื่อคำนวณขนาดหน้าจอ"
+}

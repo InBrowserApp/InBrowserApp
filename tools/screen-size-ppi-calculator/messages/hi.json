@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "क्षैतिज रिज़ॉल्यूशन (px)",
+  "verticalResolution": "लंबवत रिज़ॉल्यूशन (px)",
+  "commonResolutions": "आम रिज़ॉल्यूशन",
+  "diagonal": "स्क्रीन का विकर्ण",
+  "diagonalUnit": "विकर्ण की इकाई",
+  "inches": "इंच",
+  "centimeters": "सेंटीमीटर",
+  "resolutionError": "पिक्सेल की संख्या शून्य से बड़ी पूर्ण संख्या में दर्ज करें।",
+  "diagonalError": "विकर्ण की लंबाई शून्य से ज़्यादा दर्ज करें।",
+  "pixelDensity": "पिक्सेल घनत्व",
+  "screenWidth": "स्क्रीन की चौड़ाई",
+  "screenHeight": "स्क्रीन की ऊँचाई",
+  "aspectRatio": "आस्पेक्ट रेशियो",
+  "pixelPitch": "पिक्सेल पिच",
+  "emptyResult": "स्क्रीन साइज़ निकालने के लिए रिज़ॉल्यूशन और विकर्ण दर्ज करें।"
+}

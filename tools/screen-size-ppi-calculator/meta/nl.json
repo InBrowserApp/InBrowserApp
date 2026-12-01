@@ -1,0 +1,4 @@
+{
+  "name": "Schermgrootte en pixeldichtheid berekenen",
+  "description": "Vul de resolutie en schermdiagonaal in. Bereken breedte en hoogte in inches en centimeters, pixeldichtheid (PPI), beeldverhouding en pixelafstand."
+}

@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "Risoluzione orizzontale (px)",
+  "verticalResolution": "Risoluzione verticale (px)",
+  "commonResolutions": "Risoluzioni comuni",
+  "diagonal": "Diagonale dello schermo",
+  "diagonalUnit": "Unità della diagonale",
+  "inches": "Pollici",
+  "centimeters": "Centimetri",
+  "resolutionError": "Inserisci un numero intero positivo di pixel.",
+  "diagonalError": "Inserisci una diagonale maggiore di zero.",
+  "pixelDensity": "Densità dei pixel",
+  "screenWidth": "Larghezza dello schermo",
+  "screenHeight": "Altezza dello schermo",
+  "aspectRatio": "Rapporto d’aspetto",
+  "pixelPitch": "Passo dei pixel",
+  "emptyResult": "Inserisci la risoluzione e la diagonale per calcolare le dimensioni dello schermo."
+}

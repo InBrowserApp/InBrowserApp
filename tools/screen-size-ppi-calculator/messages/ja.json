@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "横の解像度（px）",
+  "verticalResolution": "縦の解像度（px）",
+  "commonResolutions": "よく使う解像度",
+  "diagonal": "画面の対角サイズ",
+  "diagonalUnit": "対角サイズの単位",
+  "inches": "インチ",
+  "centimeters": "センチメートル",
+  "resolutionError": "正の整数の画素数を入力してください。",
+  "diagonalError": "ゼロより大きい対角サイズを入力してください。",
+  "pixelDensity": "画素密度",
+  "screenWidth": "画面の幅",
+  "screenHeight": "画面の高さ",
+  "aspectRatio": "アスペクト比",
+  "pixelPitch": "画素ピッチ",
+  "emptyResult": "画面サイズを計算するには解像度と対角サイズを入力してください。"
+}

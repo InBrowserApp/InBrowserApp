@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Ukuran Layar dan PPI",
+  "description": "Masukkan resolusi dan diagonal layar untuk menghitung lebar dan tinggi dalam inci dan sentimeter, kepadatan piksel (PPI), rasio aspek, serta pitch piksel."
+}

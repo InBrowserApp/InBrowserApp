@@ -1,0 +1,4 @@
+{
+  "name": "Screen Size & PPI Calculator",
+  "description": "Enter a screen’s resolution and diagonal to calculate its width and height in inches and centimeters, pixel density (PPI), aspect ratio, and pixel pitch."
+}

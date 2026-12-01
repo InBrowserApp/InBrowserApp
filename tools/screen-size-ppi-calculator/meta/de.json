@@ -1,0 +1,4 @@
+{
+  "name": "Bildschirmgröße und Pixeldichte berechnen",
+  "description": "Gib Auflösung und Bildschirmdiagonale ein. Berechne Breite und Höhe in Zoll und Zentimetern, Pixeldichte (PPI), Seitenverhältnis und Pixelabstand."
+}

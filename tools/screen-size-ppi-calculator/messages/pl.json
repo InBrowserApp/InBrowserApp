@@ -1,0 +1,17 @@
+{
+  "horizontalResolution": "Rozdzielczość pozioma (px)",
+  "verticalResolution": "Rozdzielczość pionowa (px)",
+  "commonResolutions": "Popularne rozdzielczości",
+  "diagonal": "Przekątna ekranu",
+  "diagonalUnit": "Jednostka przekątnej",
+  "inches": "Cale",
+  "centimeters": "Centymetry",
+  "resolutionError": "Wpisz dodatnią liczbę całkowitą pikseli.",
+  "diagonalError": "Wpisz przekątną większą od zera.",
+  "pixelDensity": "Gęstość pikseli",
+  "screenWidth": "Szerokość ekranu",
+  "screenHeight": "Wysokość ekranu",
+  "aspectRatio": "Proporcje ekranu",
+  "pixelPitch": "Rozstaw pikseli",
+  "emptyResult": "Wpisz rozdzielczość i przekątną, aby obliczyć wymiary ekranu."
+}
