@@ -1,0 +1,4 @@
+{
+  "name": "CSV를 SQL INSERT로 변환",
+  "description": "CSV 또는 TSV를 기존 PostgreSQL이나 SQLite 테이블에 넣을 SQL INSERT 문으로 변환합니다. 브라우저에서 미리 보고 복사하거나 .sql 파일을 다운로드하세요."
+}

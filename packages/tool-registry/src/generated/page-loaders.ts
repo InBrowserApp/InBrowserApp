@@ -164,6 +164,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-to-json-converter": () => import("@tool/csv-to-json-converter/page"),
   "csv-to-parquet-converter": () =>
     import("@tool/csv-to-parquet-converter/page"),
+  "csv-to-sql-insert-converter": () =>
+    import("@tool/csv-to-sql-insert-converter/page"),
   "csv-to-xlsx-converter": () => import("@tool/csv-to-xlsx-converter/page"),
   "cuid2-generator": () => import("@tool/cuid2-generator/page"),
   "curl-converter": () => import("@tool/curl-converter/page"),

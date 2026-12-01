@@ -1,0 +1,42 @@
+export type CsvLinebreak = "\n" | "\r\n" | "\r"
+
+// Normalize record endings independently of line breaks inside quoted fields.
+export function normalizeCsvRecordEndings(
+  text: string,
+  separators: readonly string[]
+) {
+  let linebreak: CsvLinebreak | undefined
+  let quoted = false
+  let fieldStart = true
+  let start = 0
+  const chunks: string[] = []
+  for (let index = 0; index < text.length; index++) {
+    const char = text.charAt(index)
+    if (quoted) {
+      if (char === '"') {
+        if (text[index + 1] === '"') index++
+        else quoted = false
+      }
+    } else if (char === '"' && fieldStart) {
+      quoted = true
+      fieldStart = false
+    } else if (char === "\r" || char === "\n") {
+      const ending =
+        char === "\n" ? "\n" : text[index + 1] === "\n" ? "\r\n" : "\r"
+      const end = index + ending.length
+      linebreak ||= ending
+      if (ending !== linebreak) {
+        chunks.push(text.slice(start, index), linebreak)
+        start = end
+      }
+      index = end - 1
+      fieldStart = true
+    } else {
+      fieldStart = separators.includes(char)
+    }
+  }
+  return {
+    text: chunks.length ? chunks.join("") + text.slice(start) : text,
+    linebreak: linebreak || "\n",
+  }
+}

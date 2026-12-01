@@ -629,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "تحويل CSV إلى أوامر ⁦SQL INSERT⁩",
+    slug: "csv-to-sql-insert-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "محول CSV / TSV إلى XLSX",
     slug: "csv-to-xlsx-converter",
   },

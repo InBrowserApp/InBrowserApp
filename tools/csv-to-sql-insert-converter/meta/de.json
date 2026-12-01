@@ -1,0 +1,4 @@
+{
+  "name": "CSV in SQL-INSERT-Anweisungen umwandeln",
+  "description": "Wandle CSV oder TSV in SQL-INSERT-Anweisungen für eine bestehende PostgreSQL- oder SQLite-Tabelle um. Prüfe und kopiere das Ergebnis im Browser oder lade es als .sql-Datei herunter."
+}

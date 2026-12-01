@@ -1,0 +1,4 @@
+{
+  "name": "Tukar CSV kepada SQL INSERT",
+  "description": "Tukar CSV atau TSV kepada pernyataan SQL INSERT untuk jadual PostgreSQL atau SQLite yang sedia ada. Pratonton, salin atau muat turun fail .sql dalam pelayar."
+}

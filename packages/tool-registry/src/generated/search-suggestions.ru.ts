@@ -629,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Конвертер CSV в команды SQL INSERT",
+    slug: "csv-to-sql-insert-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Конвертер CSV / TSV в XLSX",
     slug: "csv-to-xlsx-converter",
   },

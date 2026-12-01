@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển CSV sang SQL INSERT",
+  "description": "Chuyển CSV hoặc TSV thành câu lệnh SQL INSERT cho bảng PostgreSQL hoặc SQLite hiện có. Xem trước, sao chép hoặc tải tệp .sql ngay trong trình duyệt."
+}

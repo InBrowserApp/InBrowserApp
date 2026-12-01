@@ -1,0 +1,4 @@
+{
+  "name": "تحويل CSV إلى أوامر \u2066SQL INSERT\u2069",
+  "description": "حوّل بيانات CSV أو TSV إلى أوامر \u2066SQL INSERT\u2069 لجدول موجود في PostgreSQL أو SQLite. عاين الناتج في متصفحك أو انسخه أو نزّله كملف \u2066.sql\u2069."
+}

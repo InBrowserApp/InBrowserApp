@@ -1,14 +1,16 @@
+import {
+  normalizeCsvRecordEndings,
+  type CsvLinebreak,
+} from "@workspace/record-csv/record-endings"
 import Papa from "papaparse"
 
 const delimiters = [",", "\t", ";", "|"]
-
-type Linebreak = "\n" | "\r\n" | "\r"
 
 type Encoding = "utf-8" | "utf-16le" | "utf-16be"
 
 export type CsvFormat = {
   delimiter: string
-  linebreak: Linebreak
+  linebreak: CsvLinebreak
   finalLinebreak: boolean
   directive: string
   encoding: Encoding
@@ -35,46 +37,8 @@ export function readCsv(bytes: Uint8Array, fileName: string): CsvDocument {
   return parseCsv(text, fileName, encoding)
 }
 
-// Normalize record endings independently of line breaks inside quoted fields.
-function recordEndings(text: string, separators: string[]) {
-  let linebreak: Linebreak | undefined
-  let quoted = false
-  let fieldStart = true
-  let start = 0
-  const chunks: string[] = []
-  for (let index = 0; index < text.length; index++) {
-    const char = text.charAt(index)
-    if (quoted) {
-      if (char === '"') {
-        if (text[index + 1] === '"') index++
-        else quoted = false
-      }
-    } else if (char === '"' && fieldStart) {
-      quoted = true
-      fieldStart = false
-    } else if (char === "\r" || char === "\n") {
-      const ending =
-        char === "\n" ? "\n" : text[index + 1] === "\n" ? "\r\n" : "\r"
-      const end = index + ending.length
-      linebreak ||= ending
-      if (ending !== linebreak) {
-        chunks.push(text.slice(start, index), linebreak)
-        start = end
-      }
-      index = end - 1
-      fieldStart = true
-    } else {
-      fieldStart = separators.includes(char)
-    }
-  }
-  return {
-    text: chunks.length ? chunks.join("") + text.slice(start) : text,
-    linebreak: linebreak || "\n",
-  }
-}
-
 function detectDelimiter(body: string) {
-  const { text, linebreak } = recordEndings(body, delimiters)
+  const { text, linebreak } = normalizeCsvRecordEndings(body, delimiters)
   let detected = ","
   let best = 0
   let bestWidth = 1
@@ -117,7 +81,7 @@ export function parseCsv(
 
   const namedTsv = /\.tsv$/i.test(fileName)
   const delimiter = directive?.[1] ?? (namedTsv ? "\t" : detectDelimiter(body))
-  const normalized = recordEndings(body, [delimiter])
+  const normalized = normalizeCsvRecordEndings(body, [delimiter])
   const { linebreak } = normalized
   const result = Papa.parse<string[]>(normalized.text, {
     delimiter,

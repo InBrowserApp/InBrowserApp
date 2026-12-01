@@ -629,6 +629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "המרת CSV לפקודות ⁦SQL INSERT⁩",
+    slug: "csv-to-sql-insert-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "ממיר CSV / TSV ל-XLSX",
     slug: "csv-to-xlsx-converter",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Convertir CSV a SQL INSERT",
+  "description": "Convierte CSV o TSV en sentencias SQL INSERT para una tabla existente de PostgreSQL o SQLite. Previsualiza, copia o descarga el resultado como .sql en tu navegador."
+}

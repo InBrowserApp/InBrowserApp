@@ -1,0 +1,4 @@
+{
+  "name": "CSV naar SQL INSERT omzetten",
+  "description": "Zet CSV of TSV om in SQL INSERT-instructies voor een bestaande PostgreSQL- of SQLite-tabel. Bekijk, kopieer of download het resultaat als .sql-bestand in je browser."
+}
