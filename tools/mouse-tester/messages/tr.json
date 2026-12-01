@@ -25,7 +25,7 @@
   "pollingStart": "Hız testini başlat",
   "pollingPrompt": "Farenizi test alanında yaklaşık üç saniye boyunca sürekli hareket ettirin.",
   "pollingMeasuring": "Fare güncellemeleri ölçülüyor…",
-  "pollingRetry": "Farenizi test alanında daha uzun süre hareket ettirip tekrar deneyin.",
+  "pollingRetry": "Yeni bir test başlatın ve fareyi test alanında hareket ettirmeyi sürdürün.",
   "pollingRaw": "Ham işaretçi güncellemeleri",
   "pollingMoves": "İşaretçi hareketi olayları"
 }

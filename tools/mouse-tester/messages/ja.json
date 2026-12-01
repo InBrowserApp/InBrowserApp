@@ -25,7 +25,7 @@
   "pollingStart": "レートテストを開始",
   "pollingPrompt": "テスト領域内でマウスを約3秒間動かし続けてください。",
   "pollingMeasuring": "マウスの更新を測定中…",
-  "pollingRetry": "テスト領域でもう少し長く動かしてから、再試行してください。",
+  "pollingRetry": "新しいテストを開始し、テスト領域内でマウスを動かし続けてください。",
   "pollingRaw": "生のポインター更新",
   "pollingMoves": "ポインター移動イベント"
 }

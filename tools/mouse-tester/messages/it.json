@@ -25,7 +25,7 @@
   "pollingStart": "Misura la frequenza",
   "pollingPrompt": "Muovi il mouse senza fermarti nell’area di test per circa tre secondi.",
   "pollingMeasuring": "Misurazione degli aggiornamenti del mouse…",
-  "pollingRetry": "Muovi il mouse più a lungo nell’area di test e riprova.",
+  "pollingRetry": "Avvia un nuovo test e muovi il mouse senza fermarti nell’area di test.",
   "pollingRaw": "Aggiornamenti grezzi del puntatore",
   "pollingMoves": "Eventi di movimento"
 }

@@ -25,7 +25,7 @@
   "pollingStart": "开始速率测试",
   "pollingPrompt": "在测试区域内持续移动鼠标约三秒。",
   "pollingMeasuring": "正在测量鼠标更新…",
-  "pollingRetry": "请在测试区域内继续移动更长时间，然后重试。",
+  "pollingRetry": "重新开始测试，并在测试区内持续移动鼠标。",
   "pollingRaw": "原始指针更新",
   "pollingMoves": "指针移动事件"
 }

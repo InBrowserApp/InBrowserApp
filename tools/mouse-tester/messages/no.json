@@ -25,7 +25,7 @@
   "pollingStart": "Start frekvenstest",
   "pollingPrompt": "Beveg musen uten avbrudd i testområdet i omtrent tre sekunder.",
   "pollingMeasuring": "Måler museoppdateringer…",
-  "pollingRetry": "Beveg musen lenger i testområdet og prøv på nytt.",
+  "pollingRetry": "Start en ny test og fortsett å bevege musen i testområdet.",
   "pollingRaw": "Rå pekeroppdateringer",
   "pollingMoves": "Hendelser for pekerbevegelse"
 }

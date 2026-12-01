@@ -25,7 +25,7 @@
   "pollingStart": "Messung starten",
   "pollingPrompt": "Bewege die Maus etwa drei Sekunden lang ohne Pause im Testbereich.",
   "pollingMeasuring": "Mausmeldungen werden erfasst…",
-  "pollingRetry": "Bewege die Maus länger im Testbereich und versuche es erneut.",
+  "pollingRetry": "Starte die Messung erneut und bewege die Maus ohne Pause im Testbereich.",
   "pollingRaw": "Rohe Zeigerereignisse",
   "pollingMoves": "Zeigerbewegungsereignisse"
 }

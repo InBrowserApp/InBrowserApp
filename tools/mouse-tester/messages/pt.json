@@ -25,7 +25,7 @@
   "pollingStart": "Medir a taxa",
   "pollingPrompt": "Mova o mouse sem parar na área de teste por cerca de três segundos.",
   "pollingMeasuring": "Medindo as atualizações do mouse…",
-  "pollingRetry": "Mova o mouse por mais tempo na área de teste e tente novamente.",
+  "pollingRetry": "Inicie outro teste e mova o mouse sem parar na área de teste.",
   "pollingRaw": "Atualizações brutas do ponteiro",
   "pollingMoves": "Eventos de movimento"
 }

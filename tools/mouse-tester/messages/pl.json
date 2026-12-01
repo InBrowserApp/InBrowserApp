@@ -25,7 +25,7 @@
   "pollingStart": "Rozpocznij test częstotliwości",
   "pollingPrompt": "Poruszaj myszą bez przerwy w obszarze testu przez około trzy sekundy.",
   "pollingMeasuring": "Pomiar aktualizacji myszy…",
-  "pollingRetry": "Poruszaj myszą dłużej w obszarze testu i spróbuj ponownie.",
+  "pollingRetry": "Rozpocznij nowy test i poruszaj myszą bez przerwy w obszarze testu.",
   "pollingRaw": "Surowe aktualizacje wskaźnika",
   "pollingMoves": "Zdarzenia ruchu wskaźnika"
 }

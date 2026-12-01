@@ -25,7 +25,7 @@
   "pollingStart": "Medir tasa de sondeo",
   "pollingPrompt": "Mueve el ratón sin parar por la zona de prueba durante unos tres segundos.",
   "pollingMeasuring": "Midiendo las actualizaciones del ratón…",
-  "pollingRetry": "Mueve el ratón durante más tiempo en la zona de prueba y vuelve a intentarlo.",
+  "pollingRetry": "Inicia otra prueba y mueve el ratón sin parar por la zona de prueba.",
   "pollingRaw": "Actualizaciones brutas del puntero",
   "pollingMoves": "Eventos de movimiento"
 }

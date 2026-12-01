@@ -25,7 +25,7 @@
   "pollingStart": "開始速率測試",
   "pollingPrompt": "在測試區域內持續移動滑鼠約三秒。",
   "pollingMeasuring": "正在測量滑鼠更新…",
-  "pollingRetry": "請在測試區域內繼續移動更久，然後重試。",
+  "pollingRetry": "重新開始測試，並在測試區內持續移動滑鼠。",
   "pollingRaw": "原始指標更新",
   "pollingMoves": "指標移動事件"
 }

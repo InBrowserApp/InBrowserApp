@@ -30,6 +30,8 @@ function useMousePollingRate(area: RefObject<HTMLDivElement | null>) {
     setStatus({ kind: "ready" })
     const rawUpdates: number[] = []
     const moves: number[] = []
+    const controller = new AbortController()
+    const { signal } = controller
     let timer: number | undefined
 
     function finish() {
@@ -55,16 +57,13 @@ function useMousePollingRate(area: RefObject<HTMLDivElement | null>) {
       if (document.hidden) reset()
     }
 
-    element.addEventListener("pointerrawupdate", raw, { passive: true })
-    element.addEventListener("pointermove", move, { passive: true })
-    window.addEventListener("blur", reset)
-    document.addEventListener("visibilitychange", visibility)
+    element.addEventListener("pointerrawupdate", raw, { passive: true, signal })
+    element.addEventListener("pointermove", move, { passive: true, signal })
+    window.addEventListener("blur", reset, { signal })
+    document.addEventListener("visibilitychange", visibility, { signal })
     stop.current = () => {
       window.clearTimeout(timer)
-      element.removeEventListener("pointerrawupdate", raw)
-      element.removeEventListener("pointermove", move)
-      window.removeEventListener("blur", reset)
-      document.removeEventListener("visibilitychange", visibility)
+      controller.abort()
       stop.current = null
     }
   }
@@ -82,6 +81,12 @@ function MousePollingRatePanel({
   format: Intl.NumberFormat
 }) {
   const { status, start } = test
+  const guidance = {
+    idle: null,
+    ready: messages.pollingPrompt,
+    measuring: messages.pollingMeasuring,
+    insufficient: messages.pollingRetry,
+  }
   return (
     <section
       aria-label={messages.pollingTitle}
@@ -91,32 +96,34 @@ function MousePollingRatePanel({
         <h3 className="text-sm font-semibold [overflow-wrap:anywhere]">
           {messages.pollingTitle}
         </h3>
-        <div
-          role="status"
-          data-active={status.kind !== "idle"}
-          className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-sm text-muted-foreground data-[active=true]:min-h-10 sm:data-[active=true]:min-h-6"
-        >
-          {status.kind === "result" ? (
-            <>
-              <bdi
-                dir="ltr"
-                className="text-lg font-semibold text-foreground tabular-nums"
-              >
-                ≈ {format.format(status.reading.hz)} Hz
-              </bdi>
-              <span>
-                {status.reading.source === "raw"
-                  ? messages.pollingRaw
-                  : messages.pollingMoves}
-              </span>
-            </>
-          ) : status.kind === "measuring" ? (
-            messages.pollingMeasuring
-          ) : status.kind === "insufficient" ? (
-            messages.pollingRetry
-          ) : status.kind === "ready" ? (
-            messages.pollingPrompt
-          ) : null}
+        <div className="grid text-sm text-muted-foreground">
+          {status.kind === "measuring" && (
+            <span aria-hidden="true" className="invisible [grid-area:1/1]">
+              {messages.pollingPrompt}
+            </span>
+          )}
+          <div
+            role="status"
+            className="flex flex-wrap content-start items-baseline gap-x-3 gap-y-1 [grid-area:1/1]"
+          >
+            {status.kind === "result" ? (
+              <>
+                <bdi
+                  dir="ltr"
+                  className="text-lg font-semibold text-foreground tabular-nums"
+                >
+                  ≈ {format.format(status.reading.hz)} Hz
+                </bdi>
+                <span>
+                  {status.reading.source === "raw"
+                    ? messages.pollingRaw
+                    : messages.pollingMoves}
+                </span>
+              </>
+            ) : (
+              guidance[status.kind]
+            )}
+          </div>
         </div>
       </div>
       <Button

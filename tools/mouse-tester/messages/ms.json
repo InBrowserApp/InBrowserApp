@@ -25,7 +25,7 @@
   "pollingStart": "Mulakan ujian kadar",
   "pollingPrompt": "Gerakkan tetikus tanpa henti dalam kawasan ujian selama kira-kira tiga saat.",
   "pollingMeasuring": "Sedang mengukur kemas kini tetikus…",
-  "pollingRetry": "Gerakkan tetikus lebih lama dalam kawasan ujian, kemudian cuba lagi.",
+  "pollingRetry": "Mulakan ujian baharu, kemudian gerakkan tetikus tanpa henti dalam kawasan ujian.",
   "pollingRaw": "Kemas kini penuding mentah",
   "pollingMoves": "Peristiwa pergerakan penuding"
 }

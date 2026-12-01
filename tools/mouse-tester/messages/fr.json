@@ -25,7 +25,7 @@
   "pollingStart": "Mesurer la fréquence",
   "pollingPrompt": "Déplacez la souris en continu dans la zone de test pendant environ trois secondes.",
   "pollingMeasuring": "Mesure des mises à jour de la souris…",
-  "pollingRetry": "Déplacez la souris plus longtemps dans la zone de test, puis réessayez.",
+  "pollingRetry": "Relancez le test et déplacez la souris en continu dans la zone de test.",
   "pollingRaw": "Mises à jour brutes du pointeur",
   "pollingMoves": "Événements de déplacement"
 }

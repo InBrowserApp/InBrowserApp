@@ -25,7 +25,7 @@
   "pollingStart": "Start rate test",
   "pollingPrompt": "Move your mouse continuously in the test area for about three seconds.",
   "pollingMeasuring": "Measuring mouse updates…",
-  "pollingRetry": "Keep moving in the test area for longer, then try again.",
+  "pollingRetry": "Start a new test and keep moving inside the test area.",
   "pollingRaw": "Raw pointer updates",
   "pollingMoves": "Pointer move events"
 }
