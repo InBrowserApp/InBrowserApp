@@ -1,12 +1,11 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react"
-import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent } from "@workspace/ui/components/ui/card"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
-import { Download, Eraser } from "@workspace/ui/icons"
-import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { Eraser } from "@workspace/ui/icons"
 
 import type { renderChemistry } from "./core/render"
+import { ExportActions } from "./export-actions"
 import { NotationToolbar } from "./notation-toolbar"
 import type { Messages } from "./types"
 
@@ -81,7 +80,6 @@ export default function ChemicalEquationEditor({
     unavailable: messages.renderFailed,
     ready: "",
   }[preview.status]
-  const latex = preview.status === "ready" ? preview.latex : ""
 
   return (
     <Card className="min-w-0">
@@ -178,31 +176,11 @@ export default function ChemicalEquationEditor({
             )}
           </div>
 
-          <div className="flex min-h-9 flex-wrap gap-2">
-            <ToolCopyButton
-              key={latex}
-              value={latex}
-              copyLabel={messages.copy}
-              copiedLabel={messages.copied}
-              failedLabel={messages.copyFailed}
-              className="min-h-9"
-            />
-            <Button
-              type="button"
-              className="min-h-9"
-              disabled={preview.status !== "ready"}
-              onClick={() => {
-                if (preview.status !== "ready") return
-                downloadBlob(
-                  new Blob([preview.svg], { type: "image/svg+xml" }),
-                  "chemical-equation.svg"
-                )
-              }}
-            >
-              <Download data-icon="inline-start" aria-hidden="true" />
-              {messages.download}
-            </Button>
-          </div>
+          <ExportActions
+            key={preview.status === "ready" ? preview.latex : ""}
+            preview={preview.status === "ready" ? preview : null}
+            messages={messages}
+          />
         </section>
       </CardContent>
     </Card>

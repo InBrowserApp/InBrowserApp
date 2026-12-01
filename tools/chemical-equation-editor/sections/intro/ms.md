@@ -19,11 +19,13 @@ Taip atau tampal dalam editor, atau gunakan **Unsur** dan **Notasi** untuk menyi
 
 Gunakan `(s)`, `(l)`, `(g)` dan `(aq)` untuk pepejal, cecair, gas dan larutan akueus. Taip `^` untuk pembebasan gas atau `v` untuk mendakan, dengan ruang sebelum simbol. Letakkan perkataan dalam kurungan berombak di dalam kurungan siku anak panah supaya dipaparkan sebagai teks.
 
-## Salin LaTeX atau muat turun imej SVG
+## Salin LaTeX atau muat turun imej PNG / SVG
 
 Pilih **Salin LaTeX** untuk mendapatkan perintah seperti `\ce{H2O}`. Gunakannya dalam dokumen LaTeX dengan pakej `mhchem` atau editor yang menyokongnya. Anda juga boleh menampal perintah `\ce{...}` sedia ada.
 
 Pilih **Muat turun SVG** untuk imej vektor yang boleh diubah saiznya. Penyuntingan, pratonton dan eksport berjalan dalam pelayar anda.
+
+**Salin imej** menyalin pratonton sebagai PNG berlatar belakang lutsinar. Untuk menyimpan fail, pilih PNG dalam menu muat turun.
 
 ## Adakah editor mengimbangkan persamaan?
 

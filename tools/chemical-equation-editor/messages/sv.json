@@ -28,5 +28,9 @@
   "copy": "Kopiera LaTeX",
   "copied": "Kopierat",
   "copyFailed": "Det gick inte att kopiera",
-  "download": "Ladda ner SVG"
+  "download": "Ladda ner SVG",
+  "copyImage": "Kopiera bild",
+  "downloadMenu": "Ladda ner",
+  "downloadPng": "Ladda ned PNG",
+  "exportError": "Det gick inte att skapa PNG-filen. Prova att ladda ned diagrammet som SVG."
 }

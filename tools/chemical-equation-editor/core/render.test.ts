@@ -1,4 +1,5 @@
-import { describe, expect, it } from "vitest"
+import { LiteBase } from "mathjax-full/js/adaptors/liteAdaptor.js"
+import { describe, expect, it, vi } from "vitest"
 
 import { renderChemistry } from "./render"
 
@@ -35,6 +36,37 @@ describe("renderChemistry", () => {
     })
   })
 
+  it("accepts escaped braces in an annotation", () => {
+    expect(
+      renderChemistry(String.raw`A ->[{\text{\{heat\}}}] B`)
+    ).toMatchObject({
+      status: "ready",
+    })
+  })
+
+  it("keeps intrinsic dimensions when the renderer provides no viewBox", () => {
+    const getAttribute = LiteBase.prototype.getAttribute
+    using spy = vi
+      .spyOn(LiteBase.prototype, "getAttribute")
+      .mockImplementation(function (this: LiteBase, node, name, ns) {
+        if (name === "viewBox") return undefined
+        return getAttribute.call(this, node, name, ns)
+      })
+    expect(renderChemistry("H2O")).toMatchObject({ status: "ready" })
+    expect(spy).toHaveBeenCalled()
+  })
+
+  it("recovers after SVG serialization fails", () => {
+    using spy = vi
+      .spyOn(LiteBase.prototype, "outerHTML")
+      .mockImplementationOnce(() => {
+        throw new Error("SVG serialization failed")
+      })
+    expect(renderChemistry("H2O")).toEqual({ status: "invalid" })
+    expect(spy).toHaveBeenCalled()
+    expect(renderChemistry("H2O")).toMatchObject({ status: "ready" })
+  })
+
   it("omits links from exported SVG", () => {
     const result = renderChemistry(
       String.raw`A ->[{\mmlToken{mi}[href="https://example.test/"]{label}}] B`
@@ -46,6 +78,7 @@ describe("renderChemistry", () => {
 
   it("distinguishes blank input from invalid notation and permits correction", () => {
     expect(renderChemistry("  ")).toEqual({ status: "empty" })
+    expect(renderChemistry("H2O}")).toEqual({ status: "invalid" })
     expect(renderChemistry("SO4^{")).toEqual({ status: "invalid" })
     expect(renderChemistry(String.raw`A ->[\unknownCommand] B`)).toEqual({
       status: "invalid",

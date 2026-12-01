@@ -19,11 +19,13 @@ Nhập hoặc dán vào trình chỉnh sửa, hoặc dùng **Nguyên tố** và 
 
 Dùng `(s)`, `(l)`, `(g)` và `(aq)` cho chất rắn, lỏng, khí và dung dịch nước. Nhập `^` cho khí thoát ra hoặc `v` cho kết tủa, có dấu cách trước ký hiệu. Đặt từ trong ngoặc nhọn bên trong ngoặc vuông của mũi tên để hiển thị dạng văn bản.
 
-## Sao chép LaTeX hoặc tải ảnh SVG
+## Sao chép LaTeX hoặc tải ảnh PNG / SVG
 
 Chọn **Sao chép LaTeX** để lấy lệnh như `\ce{H2O}`. Dùng lệnh trong tài liệu LaTeX có gói `mhchem` hoặc trình chỉnh sửa hỗ trợ. Bạn cũng có thể dán lệnh `\ce{...}` có sẵn.
 
 Chọn **Tải xuống SVG** để lấy ảnh vector có thể đổi kích thước. Việc chỉnh sửa, xem trước và xuất đều chạy trong trình duyệt.
+
+**Sao chép ảnh** sao chép bản xem trước dưới dạng PNG nền trong suốt. Để lưu tệp, chọn PNG trong menu tải xuống.
 
 ## Trình chỉnh sửa có cân bằng phương trình không?
 

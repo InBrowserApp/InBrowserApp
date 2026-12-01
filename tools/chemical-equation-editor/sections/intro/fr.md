@@ -19,9 +19,11 @@ Saisissez ou collez votre texte, ou insérez un symbole à la position du curseu
 
 `(s)`, `(l)`, `(g)` et `(aq)` indiquent respectivement les états solide, liquide, gazeux et aqueux. Utilisez `^` pour un dégagement gazeux et `v` pour un précipité, avec une espace avant le symbole. Placez le texte entre accolades dans les crochets de la flèche.
 
-## Copier le LaTeX ou télécharger une image SVG
+## Copier le LaTeX ou télécharger une image PNG / SVG
 
 La copie LaTeX produit une commande comme `\ce{H2O}`. Utilisez-la dans un document LaTeX avec le paquet `mhchem` ou dans un éditeur compatible. Vous pouvez aussi coller une commande `\ce{...}` existante. Le SVG est une image vectorielle redimensionnable. La modification, l’aperçu et l’export se font dans le navigateur.
+
+**Copier l’image** copie l’aperçu en PNG sur fond transparent. Pour enregistrer le fichier, choisissez PNG dans le menu de téléchargement.
 
 ## L’éditeur équilibre-t-il les équations chimiques ?
 

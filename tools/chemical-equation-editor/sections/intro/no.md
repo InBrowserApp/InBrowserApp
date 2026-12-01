@@ -19,11 +19,13 @@ Skriv eller lim inn i redigeringsfeltet, eller bruk **Grunnstoffer** og **Notasj
 
 Bruk `(s)`, `(l)`, `(g)` og `(aq)` for fast stoff, væske, gass og vannløsning. Skriv `^` for gassutvikling eller `v` for bunnfall, med mellomrom før tegnet. Sett ord i krøllparenteser innenfor pilens hakeparenteser for å vise dem som tekst.
 
-## Kopier LaTeX eller last ned SVG
+## Kopier LaTeX eller last ned PNG / SVG
 
 Velg **Kopier LaTeX** for en kommando som `\ce{H2O}`. Bruk den i LaTeX med pakken `mhchem` eller i en redigerer som støtter den. Du kan også lime inn en eksisterende `\ce{...}`-kommando.
 
 Velg **Last ned SVG** for et skalerbart vektorbilde. Redigering, forhåndsvisning og eksport skjer i nettleseren.
+
+**Kopier bilde** kopierer forhåndsvisningen som en PNG med gjennomsiktig bakgrunn. Velg PNG i nedlastingsmenyen for å lagre filen.
 
 ## Balanserer verktøyet reaksjonsligninger?
 

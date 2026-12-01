@@ -28,5 +28,9 @@
   "copy": "คัดลอก LaTeX",
   "copied": "คัดลอกแล้ว",
   "copyFailed": "คัดลอกไม่ได้",
-  "download": "ดาวน์โหลด SVG"
+  "download": "ดาวน์โหลด SVG",
+  "copyImage": "คัดลอกรูปภาพ",
+  "downloadMenu": "ดาวน์โหลด",
+  "downloadPng": "ดาวน์โหลด PNG",
+  "exportError": "ไม่สามารถสร้าง PNG ได้ ลองดาวน์โหลด SVG แทน"
 }

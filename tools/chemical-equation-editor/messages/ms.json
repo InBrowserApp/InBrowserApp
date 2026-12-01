@@ -28,5 +28,9 @@
   "copy": "Salin LaTeX",
   "copied": "Disalin",
   "copyFailed": "Tidak dapat menyalin",
-  "download": "Muat turun SVG"
+  "download": "Muat turun SVG",
+  "copyImage": "Salin imej",
+  "downloadMenu": "Muat turun",
+  "downloadPng": "Muat turun PNG",
+  "exportError": "PNG tidak dapat dihasilkan. Cuba muat turun rajah sebagai SVG."
 }

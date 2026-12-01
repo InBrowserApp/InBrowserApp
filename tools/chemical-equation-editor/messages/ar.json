@@ -28,5 +28,9 @@
   "copy": "نسخ LaTeX",
   "copied": "تم النسخ",
   "copyFailed": "تعذر النسخ",
-  "download": "تنزيل SVG"
+  "download": "تنزيل SVG",
+  "copyImage": "نسخ الصورة",
+  "downloadMenu": "تنزيل",
+  "downloadPng": "تنزيل PNG",
+  "exportError": "تعذّر إنشاء صورة PNG. جرّب تنزيل المخطط بصيغة SVG."
 }

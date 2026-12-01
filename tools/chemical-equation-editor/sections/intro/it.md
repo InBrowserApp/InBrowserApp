@@ -19,9 +19,11 @@ Digita o incolla nell’editor, oppure inserisci simboli nella posizione del cur
 
 `(s)`, `(l)`, `(g)` e `(aq)` indicano rispettivamente solido, liquido, gas e soluzione acquosa. Usa `^` per lo sviluppo di gas e `v` per un precipitato, con uno spazio prima del simbolo. Racchiudi il testo tra parentesi graffe all’interno delle parentesi quadre della freccia.
 
-## Copiare LaTeX o scaricare un’immagine SVG
+## Copiare LaTeX o scaricare un’immagine PNG / SVG
 
 Copiare LaTeX produce un comando come `\ce{H2O}`. Usalo in un documento LaTeX con il pacchetto `mhchem` o in un altro editor compatibile. Puoi anche incollare un comando `\ce{...}` esistente. SVG è un’immagine vettoriale ridimensionabile. Modifica, anteprima ed esportazione avvengono nel browser.
+
+**Copia immagine** copia l’anteprima come PNG con sfondo trasparente. Per salvarla, scegli PNG nel menu di download.
 
 ## L’editor bilancia le equazioni chimiche?
 

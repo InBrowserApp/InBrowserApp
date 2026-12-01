@@ -19,11 +19,13 @@ Wpisz lub wklej tekst w edytorze albo użyj **Pierwiastki** i **Zapis**, by wsta
 
 Użyj `(s)`, `(l)`, `(g)` i `(aq)` dla ciała stałego, cieczy, gazu i roztworu wodnego. Wpisz `^` dla wydzielania gazu lub `v` dla osadu, ze spacją przed symbolem. Umieść słowa w nawiasach klamrowych wewnątrz nawiasów kwadratowych strzałki, aby były tekstem.
 
-## Kopiowanie LaTeX lub pobieranie SVG
+## Kopiowanie LaTeX lub pobieranie PNG / SVG
 
 Wybierz **Kopiuj LaTeX**, by otrzymać polecenie takie jak `\ce{H2O}`. Użyj go w LaTeX z pakietem `mhchem` lub w obsługującym go edytorze. Możesz też wkleić istniejące polecenie `\ce{...}`.
 
 Wybierz **Pobierz SVG**, aby uzyskać skalowalny obraz wektorowy. Edycja, podgląd i eksport działają w przeglądarce.
+
+**Kopiuj obraz** kopiuje podgląd w formacie PNG z przezroczystym tłem. Aby zapisać plik, wybierz PNG w menu pobierania.
 
 ## Czy edytor bilansuje równania?
 

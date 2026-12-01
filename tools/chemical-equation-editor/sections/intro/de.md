@@ -19,9 +19,11 @@ Geben Sie Text ein oder fügen Sie ihn ein. Über die Elemente und die Notations
 
 `(s)`, `(l)`, `(g)` und `(aq)` stehen für fest, flüssig, gasförmig und in wässriger Lösung. Verwenden Sie `^` für Gasentwicklung und `v` für einen Niederschlag, jeweils mit einem Leerzeichen vor dem Symbol. Text in den eckigen Klammern am Pfeil gehört in geschweifte Klammern.
 
-## LaTeX kopieren oder SVG herunterladen
+## LaTeX kopieren oder PNG / SVG herunterladen
 
 Beim Kopieren von LaTeX entsteht ein Befehl wie `\ce{H2O}`. Verwenden Sie ihn in einem LaTeX-Dokument mit dem Paket `mhchem` oder einem kompatiblen Editor. Vorhandene `\ce{...}`-Befehle lassen sich ebenfalls einfügen. Das SVG ist eine skalierbare Vektorgrafik. Bearbeitung, Vorschau und Export laufen im Browser.
+
+**Bild kopieren** kopiert die Vorschau als PNG mit transparentem Hintergrund. Wählen Sie im Downloadmenü PNG, um das Bild zu speichern.
 
 ## Gleicht der Editor Reaktionsgleichungen aus?
 

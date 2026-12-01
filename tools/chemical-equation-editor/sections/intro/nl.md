@@ -19,11 +19,13 @@ Typ of plak in de editor, of voeg met **Elementen** en **Notatie** een symbool i
 
 Gebruik `(s)`, `(l)`, `(g)` en `(aq)` voor vast, vloeibaar, gas en waterige oplossing. Typ `^` voor gasontwikkeling of `v` voor neerslag, met een spatie vóór het teken. Plaats woorden tussen accolades binnen de vierkante haken van de pijl om ze als tekst weer te geven.
 
-## LaTeX kopiëren of een SVG downloaden
+## LaTeX kopiëren of een PNG / SVG downloaden
 
 Kies **LaTeX kopiëren** voor een opdracht zoals `\ce{H2O}`. Gebruik die in LaTeX met het pakket `mhchem` of een ondersteunde editor. Je kunt ook een bestaande opdracht `\ce{...}` plakken.
 
 Kies **SVG downloaden** voor een schaalbare vectorafbeelding. Bewerken, voorbeeld en export werken in je browser.
+
+**Afbeelding kopiëren** kopieert het voorbeeld als PNG met een transparante achtergrond. Kies PNG in het downloadmenu om het bestand op te slaan.
 
 ## Maakt de editor reactievergelijkingen kloppend?
 

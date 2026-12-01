@@ -28,5 +28,9 @@
   "copy": "Kopier LaTeX",
   "copied": "Kopiert",
   "copyFailed": "Kunne ikke kopiere",
-  "download": "Last ned SVG"
+  "download": "Last ned SVG",
+  "copyImage": "Kopier bilde",
+  "downloadMenu": "Last ned",
+  "downloadPng": "Last ned PNG",
+  "exportError": "Kunne ikke opprette PNG-filen. Prøv å laste ned diagrammet som SVG."
 }

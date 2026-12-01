@@ -28,5 +28,9 @@
   "copy": "复制 LaTeX",
   "copied": "已复制",
   "copyFailed": "复制失败",
-  "download": "下载 SVG"
+  "download": "下载 SVG",
+  "copyImage": "复制图片",
+  "downloadMenu": "下载",
+  "downloadPng": "下载 PNG",
+  "exportError": "无法生成 PNG，请尝试下载 SVG。"
 }

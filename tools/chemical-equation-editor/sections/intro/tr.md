@@ -19,11 +19,13 @@ Düzenleyiciye yazın veya yapıştırın; imlece simge eklemek için **Elementl
 
 Katı, sıvı, gaz ve sulu çözelti için `(s)`, `(l)`, `(g)` ve `(aq)` kullanın. Gaz çıkışı için `^`, çökelti için `v` yazın; simgeden önce boşluk bırakın. Metin olarak görünmesi için okun köşeli parantezlerinde sözcükleri süslü paranteze alın.
 
-## LaTeX kopyalayın veya SVG indirin
+## LaTeX kopyalayın veya PNG / SVG indirin
 
 `\ce{H2O}` gibi bir komut almak için **LaTeX kopyala** seçin; bunu `mhchem` paketli LaTeX belgesinde veya destekleyen bir düzenleyicide kullanın. Mevcut `\ce{...}` komutunu da yapıştırabilirsiniz.
 
 Boyutlandırılabilir vektör görseli için **SVG indir** seçin. Düzenleme, önizleme ve dışa aktarma tarayıcınızda çalışır.
+
+**Görseli kopyala** önizlemeyi şeffaf arka planlı PNG olarak kopyalar. Dosyayı kaydetmek için indirme menüsünden PNG’yi seçin.
 
 ## Düzenleyici denklemleri denkleştirir mi?
 

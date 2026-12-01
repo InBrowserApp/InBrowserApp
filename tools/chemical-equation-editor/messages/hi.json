@@ -28,5 +28,9 @@
   "copy": "LaTeX कॉपी करें",
   "copied": "कॉपी किया गया",
   "copyFailed": "कॉपी नहीं हो सका",
-  "download": "SVG डाउनलोड करें"
+  "download": "SVG डाउनलोड करें",
+  "copyImage": "चित्र कॉपी करें",
+  "downloadMenu": "डाउनलोड करें",
+  "downloadPng": "PNG डाउनलोड करें",
+  "exportError": "PNG नहीं बन सका। इसके बजाय SVG डाउनलोड करें।"
 }

@@ -28,5 +28,9 @@
   "copy": "LaTeX kopiëren",
   "copied": "Gekopieerd",
   "copyFailed": "Kopiëren mislukt",
-  "download": "SVG downloaden"
+  "download": "SVG downloaden",
+  "copyImage": "Afbeelding kopiëren",
+  "downloadMenu": "Download",
+  "downloadPng": "PNG downloaden",
+  "exportError": "Het PNG-bestand kon niet worden gemaakt. Probeer het diagram als SVG te downloaden."
 }

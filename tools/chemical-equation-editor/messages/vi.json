@@ -28,5 +28,9 @@
   "copy": "Sao chép LaTeX",
   "copied": "Đã sao chép",
   "copyFailed": "Không thể sao chép",
-  "download": "Tải xuống SVG"
+  "download": "Tải xuống SVG",
+  "copyImage": "Sao chép ảnh",
+  "downloadMenu": "Tải xuống",
+  "downloadPng": "Tải PNG",
+  "exportError": "Không thể tạo PNG. Hãy thử tải SVG thay thế."
 }

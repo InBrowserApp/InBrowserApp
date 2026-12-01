@@ -28,5 +28,9 @@
   "copy": "Копировать LaTeX",
   "copied": "Скопировано",
   "copyFailed": "Не удалось скопировать",
-  "download": "Скачать SVG"
+  "download": "Скачать SVG",
+  "copyImage": "Копировать изображение",
+  "downloadMenu": "Скачать",
+  "downloadPng": "Скачать PNG",
+  "exportError": "Не удалось создать файл PNG. Попробуйте скачать диаграмму в формате SVG."
 }

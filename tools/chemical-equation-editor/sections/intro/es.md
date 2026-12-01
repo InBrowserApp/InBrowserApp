@@ -19,9 +19,11 @@ Escribe o pega texto, o inserta símbolos en la posición del cursor desde los e
 
 `(s)`, `(l)`, `(g)` y `(aq)` indican sólido, líquido, gas y disolución acuosa. Usa `^` para desprendimiento de gas y `v` para un precipitado, con un espacio antes del símbolo. Encierra entre llaves el texto dentro de los corchetes de la flecha.
 
-## Copiar LaTeX o descargar una imagen SVG
+## Copiar LaTeX o descargar una imagen PNG / SVG
 
 Al copiar LaTeX se obtiene un comando como `\ce{H2O}`. Úsalo en un documento LaTeX con el paquete `mhchem` o en otro editor compatible. También puedes pegar un comando `\ce{...}` existente. SVG es una imagen vectorial escalable. La edición, la vista previa y la exportación se realizan en el navegador.
+
+**Copiar imagen** copia la vista previa como un PNG transparente. Para guardarla, elige PNG en el menú de descarga.
 
 ## ¿El editor ajusta las ecuaciones químicas?
 

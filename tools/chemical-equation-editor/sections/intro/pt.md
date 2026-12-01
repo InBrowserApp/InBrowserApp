@@ -19,9 +19,11 @@ Digite ou cole no editor, ou insira símbolos na posição do cursor usando os e
 
 `(s)`, `(l)`, `(g)` e `(aq)` indicam sólido, líquido, gás e solução aquosa. Use `^` para liberação de gás e `v` para precipitado, com um espaço antes do símbolo. Coloque o texto entre chaves dentro dos colchetes da seta.
 
-## Copiar LaTeX ou baixar imagem SVG
+## Copiar LaTeX ou baixar imagem PNG / SVG
 
 Ao copiar LaTeX, você obtém um comando como `\ce{H2O}`. Use-o em um documento LaTeX com o pacote `mhchem` ou em outro editor compatível. Também é possível colar um comando `\ce{...}` existente. O SVG é uma imagem vetorial redimensionável. A edição, a prévia e a exportação ocorrem no navegador.
+
+**Copiar imagem** copia a prévia como PNG com fundo transparente. Para salvar a imagem, escolha PNG no menu de download.
 
 ## O editor balanceia equações químicas?
 

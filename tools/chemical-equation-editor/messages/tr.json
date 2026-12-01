@@ -28,5 +28,9 @@
   "copy": "LaTeX kopyala",
   "copied": "Kopyalandı",
   "copyFailed": "Kopyalanamadı",
-  "download": "SVG indir"
+  "download": "SVG indir",
+  "copyImage": "Görseli kopyala",
+  "downloadMenu": "İndir",
+  "downloadPng": "PNG indir",
+  "exportError": "PNG oluşturulamadı. Diyagramı SVG olarak indirmeyi deneyin."
 }

@@ -19,11 +19,13 @@ Skriv eller klistra in i redigeraren, eller använd **Grundämnen** och **Notati
 
 Använd `(s)`, `(l)`, `(g)` och `(aq)` för fast, flytande, gas och vattenlösning. Skriv `^` för gasutveckling eller `v` för fällning, med mellanslag före tecknet. Sätt ord inom klamrar i pilens hakparenteser för att visa dem som text.
 
-## Kopiera LaTeX eller ladda ner SVG
+## Kopiera LaTeX eller ladda ner PNG / SVG
 
 Välj **Kopiera LaTeX** för ett kommando som `\ce{H2O}`. Använd det i LaTeX med paketet `mhchem` eller i en redigerare med stöd för det. Du kan också klistra in ett befintligt `\ce{...}`-kommando.
 
 Välj **Ladda ner SVG** för en skalbar vektorbild. Redigering, förhandsvisning och export sker i webbläsaren.
+
+**Kopiera bild** kopierar förhandsvisningen som en PNG med genomskinlig bakgrund. Välj PNG i nedladdningsmenyn för att spara bilden.
 
 ## Balanserar redigeraren reaktionsformler?
 

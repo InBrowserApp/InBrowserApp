@@ -19,11 +19,13 @@ Ketik atau tempel di editor, atau gunakan **Unsur** dan **Notasi** untuk menyisi
 
 Gunakan `(s)`, `(l)`, `(g)`, dan `(aq)` untuk padat, cair, gas, dan larutan air. Ketik `^` untuk pelepasan gas atau `v` untuk endapan, dengan spasi sebelum simbol. Letakkan kata dalam kurung kurawal di dalam kurung siku panah agar ditampilkan sebagai teks.
 
-## Salin LaTeX atau unduh gambar SVG
+## Salin LaTeX atau unduh gambar PNG / SVG
 
 Pilih **Salin LaTeX** untuk mendapatkan perintah seperti `\ce{H2O}`. Gunakan dalam dokumen LaTeX dengan paket `mhchem` atau editor yang mendukungnya. Anda juga dapat menempelkan perintah `\ce{...}` yang sudah ada.
 
 Pilih **Unduh SVG** untuk gambar vektor yang dapat diubah ukurannya. Pengeditan, pratinjau, dan ekspor berjalan di browser.
+
+**Salin gambar** menyalin pratinjau sebagai PNG dengan latar transparan. Untuk menyimpannya, pilih PNG di menu unduhan.
 
 ## Apakah editor menyetarakan persamaan?
 
