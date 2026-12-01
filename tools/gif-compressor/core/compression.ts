@@ -22,14 +22,24 @@ function alphaSignature(frame: IMagickImage) {
 
 function playback(images: IMagickImageCollection, mode: Mode) {
   return JSON.stringify(
-    images.map((frame) => [
-      frame.width,
-      frame.height,
-      frame.animationDelay,
-      frame.animationTicksPerSecond,
-      frame.animationIterations,
-      mode === "lossless" ? frame.signature : alphaSignature(frame),
-    ])
+    images.map((frame) => {
+      const page = frame.page
+      return [
+        frame.width,
+        frame.height,
+        page.width,
+        page.height,
+        page.x,
+        page.y,
+        frame.animationDelay,
+        frame.animationTicksPerSecond,
+        frame.animationIterations,
+        // A partial GIF frame can rely on the transparency declaration to fill
+        // the uncovered canvas even without transparent pixels in its own patch.
+        page.width * page.height > frame.width * frame.height && frame.hasAlpha,
+        mode === "lossless" ? frame.signature : alphaSignature(frame),
+      ]
+    })
   )
 }
 

@@ -90,3 +90,7 @@ it("fails rather than returning unchecked transparency", async () => {
     "Could not read GIF transparency"
   )
 })
+
+it("keeps the original when optimizing a partial frame would drop background transparency", async () => {
+  expect(compressGif(await fixture("partial-frame"), "balanced")).toBeNull()
+})
