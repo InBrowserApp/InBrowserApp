@@ -13,6 +13,7 @@ import DrumMachine from "./client"
 import m from "./messages/en.json"
 
 const mock = vi.hoisted(() => ({
+  create: vi.fn(),
   resume: vi.fn(),
   loop: vi.fn(),
   audition: vi.fn(),
@@ -21,12 +22,7 @@ const mock = vi.hoisted(() => ({
   download: vi.fn(),
 }))
 vi.mock("./audio", () => ({
-  createDrumAudio: () => ({
-    resume: mock.resume,
-    loop: mock.loop,
-    audition: mock.audition,
-    close: mock.close,
-  }),
+  createDrumAudio: mock.create,
 }))
 vi.mock("@workspace/ui/lib/download-blob", () => ({
   downloadBlob: mock.download,
@@ -34,6 +30,12 @@ vi.mock("@workspace/ui/lib/download-blob", () => ({
 
 beforeEach(() => {
   vi.resetAllMocks()
+  mock.create.mockImplementation(() => ({
+    resume: mock.resume,
+    loop: mock.loop,
+    audition: mock.audition,
+    close: mock.close,
+  }))
   mock.resume.mockResolvedValue(undefined)
   mock.loop.mockReturnValue(mock.stop)
 })
@@ -130,4 +132,38 @@ it("can stop while audio is opening and can recover from audio errors", async ()
   unmount()
   expect(mock.stop).toHaveBeenCalledOnce()
   expect(mock.close).toHaveBeenCalledOnce()
+})
+
+it("reports audio setup failure while keeping the edited beat and allowing another audition", async () => {
+  mock.create.mockImplementationOnce(() => {
+    throw new Error("Audio unavailable")
+  })
+  const { container } = render(<DrumMachine messages={m} language="en" />)
+  const first = cell(container, "clap", 1)
+  fireEvent.click(first)
+  expect((await screen.findByRole("alert")).textContent).toBe(m.soundError)
+  expect(first.getAttribute("aria-pressed")).toBe("true")
+
+  const second = cell(container, "clap", 2)
+  fireEvent.click(second)
+  await waitFor(() => expect(mock.audition).toHaveBeenCalledWith("clap"))
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(second.getAttribute("aria-pressed")).toBe("true")
+})
+
+it("keeps playback status when an earlier audition fails", async () => {
+  let rejectAudition!: (error: Error) => void
+  mock.resume.mockReturnValueOnce(
+    new Promise<void>((_resolve, reject) => {
+      rejectAudition = reject
+    })
+  )
+  const { container } = render(<DrumMachine messages={m} language="en" />)
+  fireEvent.click(cell(container, "clap", 1))
+  fireEvent.click(button(m.play))
+  await waitFor(() => expect(mock.loop).toHaveBeenCalledOnce())
+
+  await act(async () => rejectAudition(new Error("Audition unavailable")))
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(button(m.stop)).toBeTruthy()
 })

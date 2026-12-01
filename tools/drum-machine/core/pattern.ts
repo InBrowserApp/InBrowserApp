@@ -100,30 +100,29 @@ export function writeDrumMidi(pattern: Pattern, tempo: number) {
     },
   ]
   let previousTick = 0
+  function appendNotes(
+    sounds: Drum[],
+    type: "noteOn" | "noteOff",
+    tick: number
+  ) {
+    const velocity = type === "noteOn" ? 100 : 0
+    for (const drum of sounds) {
+      track.push({
+        type,
+        channel: 9,
+        noteNumber: midiNote[drum],
+        velocity,
+        deltaTime: tick - previousTick,
+      })
+      previousTick = tick
+    }
+  }
+
   for (let step = 0; step < stepCount; step++) {
     const sounds = drumsAt(pattern, step)
     const start = step * ticksPerStep
-    const end = start + ticksPerStep / 2
-    for (const drum of sounds) {
-      track.push({
-        type: "noteOn",
-        channel: 9,
-        noteNumber: midiNote[drum],
-        velocity: 100,
-        deltaTime: start - previousTick,
-      })
-      previousTick = start
-    }
-    for (const drum of sounds) {
-      track.push({
-        type: "noteOff",
-        channel: 9,
-        noteNumber: midiNote[drum],
-        velocity: 0,
-        deltaTime: end - previousTick,
-      })
-      previousTick = end
-    }
+    appendNotes(sounds, "noteOn", start)
+    appendNotes(sounds, "noteOff", start + ticksPerStep / 2)
   }
   track.push({
     type: "endOfTrack",

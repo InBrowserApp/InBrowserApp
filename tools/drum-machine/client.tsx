@@ -87,15 +87,16 @@ export default function DrumMachine({
   }
 
   async function audition(drum: Drum) {
+    let engine = audio.current
     try {
-      const engine = (audio.current ??= createDrumAudio())
+      engine = audio.current ??= createDrumAudio()
       await engine.resume()
       if (audio.current === engine && !player.current) {
         engine.audition(drum)
         setError(false)
       }
     } catch {
-      if (audio.current) setError(true)
+      if (audio.current === engine && !player.current) setError(true)
     }
   }
 

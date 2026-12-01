@@ -30,6 +30,9 @@ export function DrumGrid({
   const grid = useRef<HTMLDivElement>(null)
   const [focus, setFocus] = useState<Cell>({ drum: "kick", step: 0 })
   const digits = new Intl.NumberFormat(language)
+  const numbers = Array.from({ length: stepCount }, (_, step) =>
+    digits.format(step + 1)
+  )
 
   function move(
     event: KeyboardEvent<HTMLButtonElement>,
@@ -63,7 +66,7 @@ export function DrumGrid({
             data-playhead={step === activeStep}
             className="flex min-h-7 items-center justify-center rounded-md px-0.5 text-xs text-muted-foreground tabular-nums data-[playhead=true]:bg-sky-100 data-[playhead=true]:font-semibold data-[playhead=true]:text-sky-900 dark:data-[playhead=true]:bg-sky-900 dark:data-[playhead=true]:text-sky-100"
           >
-            {digits.format(step + 1)}
+            {numbers[step]}
           </span>
         ))}
         {drums.map((drum) => (
@@ -88,7 +91,7 @@ export function DrumGrid({
                   data-group={group}
                   aria-label={m.cell
                     .replace("{drum}", m[drum])
-                    .replace("{step}", digits.format(step + 1))}
+                    .replace("{step}", numbers[step]!)}
                   aria-pressed={set}
                   disabled={!enabled}
                   tabIndex={focus.drum === drum && focus.step === step ? 0 : -1}

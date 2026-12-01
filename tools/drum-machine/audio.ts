@@ -19,7 +19,10 @@ export function createDrumAudio() {
   output.ratio.value = 10
   output.attack.value = 0.002
   output.release.value = 0.12
-  output.connect(context.destination)
+  const master = context.createGain()
+  master.gain.value = 0.8
+  output.connect(master)
+  master.connect(context.destination)
 
   const buffers = new Map(
     drums.map((drum) => {

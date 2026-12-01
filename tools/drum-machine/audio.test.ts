@@ -32,7 +32,7 @@ const context = {
     buffer: null as null | { duration: number },
     onended: null as null | (() => void),
   })),
-  createGain: vi.fn(node),
+  createGain: vi.fn(() => ({ ...node(), gain: param() })),
   resume: vi.fn(async () => {}),
   close: vi.fn(async () => {}),
 }
@@ -65,6 +65,11 @@ afterEach(() => vi.unstubAllGlobals())
 
 it("builds samples once, resumes audio, and auditions a hit at the current time", async () => {
   const audio = createDrumAudio()
+  const output = context.createDynamicsCompressor.mock.results[0]!.value
+  const master = context.createGain.mock.results[0]!.value
+  expect(output.connect).toHaveBeenCalledWith(master)
+  expect(master.gain.value).toBe(0.8)
+  expect(master.connect).toHaveBeenCalledWith(context.destination)
   expect(
     context.createBuffer.mock.calls.map(([channels, length, rate]) => [
       channels,
@@ -138,6 +143,6 @@ it("schedules the steps against the audio clock and displays only elapsed steps"
   expect(clearTimer).toHaveBeenCalledWith(43)
   expect(cancelFrame).toHaveBeenCalledWith(18)
   expect(
-    context.createGain.mock.results[0]!.value.disconnect
+    context.createGain.mock.results[1]!.value.disconnect
   ).toHaveBeenCalledOnce()
 })
