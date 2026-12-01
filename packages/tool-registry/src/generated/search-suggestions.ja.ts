@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "ギターのカポ・コード変換",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "ケースコンバーター",
     slug: "case-converter",

@@ -1,0 +1,17 @@
+{
+  "direction": "Chiều chuyển đổi",
+  "toSound": "Thế bấm → hợp âm vang lên",
+  "toShapes": "Hợp âm vang lên → thế bấm",
+  "capo": "Ngăn kẹp capo",
+  "noCapo": "0 (không kẹp capo)",
+  "spelling": "Cách ghi dấu hóa",
+  "sharps": "Dấu thăng (♯)",
+  "flats": "Dấu giáng (♭)",
+  "shapes": "Thế bấm cần chơi",
+  "sounding": "Hợp âm vang lên",
+  "example": "Thử ví dụ",
+  "inputHelp": "Nhập các ký hiệu hợp âm, phân cách bằng dấu cách, dấu phẩy hoặc vạch nhịp.",
+  "invalid": "Hãy kiểm tra {chord}. Nhập ký hiệu hợp âm như G, Em7 hoặc D/F#.",
+  "copy": "Sao chép hợp âm",
+  "copied": "Đã sao chép"
+}

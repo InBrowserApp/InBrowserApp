@@ -1,0 +1,17 @@
+{
+  "direction": "변환 방향",
+  "toSound": "잡는 코드 → 실제 코드",
+  "toShapes": "실제 코드 → 잡는 코드",
+  "capo": "카포 위치",
+  "noCapo": "0 (카포 없음)",
+  "spelling": "음이름 표기",
+  "sharps": "샵(♯)",
+  "flats": "플랫(♭)",
+  "shapes": "기타에서 잡는 코드",
+  "sounding": "실제로 울리는 코드",
+  "example": "예시로 해보기",
+  "inputHelp": "코드 기호를 공백, 쉼표 또는 마디선으로 구분해 입력하세요.",
+  "invalid": "{chord}의 표기를 확인하세요. G, Em7, D/F# 같은 코드 기호를 입력하세요.",
+  "copy": "코드 복사",
+  "copied": "복사됨"
+}

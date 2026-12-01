@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Penukar Kord Gitar Mengikut Capo",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Penukar Kes Huruf",
     slug: "case-converter",

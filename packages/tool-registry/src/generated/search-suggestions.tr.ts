@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Gitar Kaposu İçin Akor Dönüştürücü",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Harf Durumu Dönüştürücü",
     slug: "case-converter",

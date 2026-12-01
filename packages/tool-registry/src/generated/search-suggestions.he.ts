@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "מחשבון אקורדים לקאפו",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "ממיר רישיות",
     slug: "case-converter",

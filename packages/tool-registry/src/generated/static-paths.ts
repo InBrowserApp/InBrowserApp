@@ -6350,6 +6350,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "capo-chord-transposer",
+    language: "ar",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "de",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "en",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "es",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "fr",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "he",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "hi",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "id",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "it",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "ja",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "ko",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "ms",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "nl",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "no",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "pl",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "pt",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "ru",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "sv",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "th",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "tr",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "vi",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "zh-CN",
+  },
+  {
+    slug: "capo-chord-transposer",
+    language: "zh-TW",
+  },
+  {
     slug: "case-converter",
     language: "ar",
   },

@@ -1,0 +1,17 @@
+{
+  "direction": "换算方向",
+  "toSound": "指型转换为实际和弦",
+  "toShapes": "实际和弦转换为指型",
+  "capo": "变调夹品位",
+  "noCapo": "0（不使用变调夹）",
+  "spelling": "升降记号",
+  "sharps": "升号（♯）",
+  "flats": "降号（♭）",
+  "shapes": "要弹的和弦指型",
+  "sounding": "实际响起的和弦",
+  "example": "试用示例",
+  "inputHelp": "输入和弦符号，用空格、逗号或小节线分隔。",
+  "invalid": "请检查 {chord}。请输入 G、Em7 或 D/F# 等和弦符号。",
+  "copy": "复制和弦",
+  "copied": "已复制"
+}

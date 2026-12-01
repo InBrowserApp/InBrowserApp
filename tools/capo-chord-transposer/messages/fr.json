@@ -1,0 +1,17 @@
+{
+  "direction": "Sens de conversion",
+  "toSound": "Positions → accords entendus",
+  "toShapes": "Accords entendus → positions",
+  "capo": "Case du capodastre",
+  "noCapo": "0 (sans capodastre)",
+  "spelling": "Altérations",
+  "sharps": "Dièses (♯)",
+  "flats": "Bémols (♭)",
+  "shapes": "Positions à jouer",
+  "sounding": "Accords entendus",
+  "example": "Essayer un exemple",
+  "inputHelp": "Séparez les symboles d’accords par des espaces, des virgules ou des barres de mesure.",
+  "invalid": "Vérifiez {chord}. Saisissez un symbole d’accord comme G, Em7 ou D/F#.",
+  "copy": "Copier les accords",
+  "copied": "Copié"
+}

@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Calculadora de acordes con cejilla",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Conversor de mayúsculas y minúsculas",
     slug: "case-converter",

@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Konversi Kunci Gitar dengan Capo",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Konverter Huruf Besar-Kecil",
     slug: "case-converter",

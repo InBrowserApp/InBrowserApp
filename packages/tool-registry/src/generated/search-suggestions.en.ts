@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Capo Chord Transposer",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Case Converter",
     slug: "case-converter",

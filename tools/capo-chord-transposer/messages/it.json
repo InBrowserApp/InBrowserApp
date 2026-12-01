@@ -1,0 +1,17 @@
+{
+  "direction": "Direzione di conversione",
+  "toSound": "Dalle posizioni agli accordi effettivi",
+  "toShapes": "Dagli accordi effettivi alle posizioni",
+  "capo": "Tasto del capotasto",
+  "noCapo": "0 (senza capotasto)",
+  "spelling": "Alterazioni",
+  "sharps": "Diesis (♯)",
+  "flats": "Bemolli (♭)",
+  "shapes": "Posizioni da suonare",
+  "sounding": "Accordi effettivi",
+  "example": "Prova un esempio",
+  "inputHelp": "Separa gli accordi con spazi, virgole o stanghette di battuta.",
+  "invalid": "Controlla {chord}. Inserisci una sigla di accordo come G, Em7 o D/F#.",
+  "copy": "Copia accordi",
+  "copied": "Copiati"
+}

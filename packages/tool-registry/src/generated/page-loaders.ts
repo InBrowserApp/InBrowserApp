@@ -92,6 +92,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "caj-to-pdf-converter": () => import("@tool/caj-to-pdf-converter/page"),
   "caj-viewer": () => import("@tool/caj-viewer/page"),
   camera: () => import("@tool/camera/page"),
+  "capo-chord-transposer": () => import("@tool/capo-chord-transposer/page"),
   "case-converter": () => import("@tool/case-converter/page"),
   "cb7-reader": () => import("@tool/cb7-reader/page"),
   "cb7-to-pdf-converter": () => import("@tool/cb7-to-pdf-converter/page"),

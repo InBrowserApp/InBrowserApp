@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Traspositore di accordi per capotasto",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Convertitore di maiuscole/minuscole",
     slug: "case-converter",

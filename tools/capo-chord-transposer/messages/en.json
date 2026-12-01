@@ -1,0 +1,17 @@
+{
+  "direction": "Conversion direction",
+  "toSound": "Shapes to sounding chords",
+  "toShapes": "Sounding chords to shapes",
+  "capo": "Capo fret",
+  "noCapo": "0 (no capo)",
+  "spelling": "Accidentals",
+  "sharps": "Sharps (♯)",
+  "flats": "Flats (♭)",
+  "shapes": "Chord shapes to play",
+  "sounding": "Sounding chords",
+  "example": "Try example",
+  "inputHelp": "Enter chord symbols separated by spaces, commas, or bar lines.",
+  "invalid": "Check {chord}. Enter a chord symbol such as G, Em7, or D/F#.",
+  "copy": "Copy chords",
+  "copied": "Copied"
+}

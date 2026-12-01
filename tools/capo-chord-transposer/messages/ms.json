@@ -1,0 +1,17 @@
+{
+  "direction": "Arah penukaran",
+  "toSound": "Bentuk kord → kord yang kedengaran",
+  "toShapes": "Kord yang kedengaran → bentuk kord",
+  "capo": "Fret capo",
+  "noCapo": "0 (tanpa capo)",
+  "spelling": "Tanda kromat",
+  "sharps": "Syap (♯)",
+  "flats": "Flet (♭)",
+  "shapes": "Bentuk kord untuk dimainkan",
+  "sounding": "Kord yang kedengaran",
+  "example": "Cuba contoh",
+  "inputHelp": "Pisahkan simbol kord dengan ruang, koma atau garis bar.",
+  "invalid": "Semak {chord}. Masukkan simbol kord seperti G, Em7 atau D/F#.",
+  "copy": "Salin kord",
+  "copied": "Disalin"
+}

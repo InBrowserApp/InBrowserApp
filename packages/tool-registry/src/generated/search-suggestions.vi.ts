@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Đổi hợp âm guitar theo capo",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Chuyển đổi kiểu chữ",
     slug: "case-converter",
