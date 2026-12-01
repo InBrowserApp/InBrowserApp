@@ -91,6 +91,31 @@ describe("age file operations", () => {
     ).toBe(0)
   })
 
+  it("keeps downloadable filenames within the filesystem limit after adding a suffix", async () => {
+    const longName = `${"🚀".repeat(62)}abc.bin`
+    const source = new File([bytes], longName)
+    expect(new TextEncoder().encode(longName)).toHaveLength(255)
+    const encrypted = await ready(
+      processAgeFile({
+        mode: "encrypt",
+        file: source,
+        credential: { kind: "keys", value: recipient },
+      })
+    )
+    expect(encrypted.name).toBe(`${"🚀".repeat(61)}.bin.age`)
+    expect(new TextEncoder().encode(encrypted.name).length).toBeLessThanOrEqual(
+      255
+    )
+    const decrypted = await ready(produce(encrypted.blob, identity, longName))
+    expect(decrypted.name).toMatch(/\.bin\.decrypted$/)
+    expect(new TextEncoder().encode(decrypted.name).length).toBeLessThanOrEqual(
+      255
+    )
+    expect(
+      Buffer.compare(new Uint8Array(await decrypted.blob.arrayBuffer()), bytes)
+    ).toBe(0)
+  })
+
   it("requests the age CLI's default passphrase cost and preserves whitespace in a passphrase", async () => {
     const credential = { kind: "passphrase", value: phrase } as const
     const setCost = Encrypter.prototype.setScryptWorkFactor

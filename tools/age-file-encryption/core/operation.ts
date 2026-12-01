@@ -1,3 +1,4 @@
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { armor, Decrypter, Encrypter } from "age-encryption"
 
 export type Mode = "encrypt" | "decrypt"
@@ -106,9 +107,12 @@ async function decrypt(file: File, credential: Credential) {
 }
 
 function outputName(mode: Mode, name: string) {
-  if (mode === "encrypt") return `${name}.age`
-  const basename = name.replace(/(?:\.age(?:\.asc)?|\.asc)$/i, "")
-  return basename && basename !== name ? basename : `${name}.decrypted`
+  if (mode === "decrypt") {
+    const basename = name.replace(/(?:\.age(?:\.asc)?|\.asc)$/i, "")
+    if (basename && basename !== name) return fitDownloadName(basename)
+  }
+  const suffix = mode === "encrypt" ? ".age" : ".decrypted"
+  return fitDownloadName(name, suffix.length) + suffix
 }
 
 export async function processAgeFile({
