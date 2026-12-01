@@ -1,0 +1,4 @@
+{
+  "name": "STL-/OBJ-zu-GLB-Konverter",
+  "description": "Wandle STL oder OBJ in eine einzelne GLB-Datei um. Binde OBJ-Materialien und -Texturen ein, wähle die Ausgangseinheiten und die vertikale Achse und prüfe das Ergebnis im Browser."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "STL / OBJ’den GLB’ye Dönüştürücü",
+  "description": "STL veya OBJ modelini tek bir GLB dosyasına dönüştürün. OBJ malzemelerini ve dokularını ekleyin, kaynak birimini ve yukarı ekseni seçin, sonucu tarayıcınızda önizleyin."
+}

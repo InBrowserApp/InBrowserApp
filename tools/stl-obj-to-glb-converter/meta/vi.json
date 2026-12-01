@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi STL / OBJ sang GLB",
+  "description": "Chuyển STL hoặc OBJ thành một tệp GLB. Nhúng vật liệu và họa tiết OBJ, chọn đơn vị và trục hướng lên của mô hình gốc, rồi xem trước kết quả trong trình duyệt."
+}

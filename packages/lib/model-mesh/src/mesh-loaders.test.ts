@@ -84,9 +84,10 @@ describe("STL and OBJ geometry", () => {
       [`mtllib absent.mtl\nusemtl blue\n${source}`],
       "triangle.obj"
     )
-    const { object, missingResources } = await loadObj(model, [])
+    const { object, missingPaths, missingResources } = await loadObj(model, [])
     expect(new Box3().setFromObject(object).max.toArray()).toEqual([2, 3, 0])
     expect(missingResources).toBe(true)
+    expect(missingPaths).toEqual(["absent.mtl"])
   })
 })
 
