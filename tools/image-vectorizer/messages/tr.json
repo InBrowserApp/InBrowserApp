@@ -15,5 +15,5 @@
   "cancel": "İptal",
   "download": "SVG indir",
   "traceError": "Görsel vektörleştirilemedi. Daha basit bir görsel deneyin veya ayrıntı düzeyini azaltın.",
-  "emptyTrace": "Şekil bulunamadı. Farklı bir eşik değeri deneyin veya Renkli modunu kullanın."
+  "emptyTrace": "Şekil bulunamadı."
 }

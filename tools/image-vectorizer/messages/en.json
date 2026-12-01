@@ -15,5 +15,5 @@
   "cancel": "Cancel",
   "download": "Download SVG",
   "traceError": "Could not trace this image. Try a simpler image or lower the detail.",
-  "emptyTrace": "No shapes found. Try a different threshold or use Color mode."
+  "emptyTrace": "No shapes found."
 }

@@ -15,5 +15,5 @@
   "cancel": "Annulla",
   "download": "Scarica SVG",
   "traceError": "Impossibile vettorizzare l’immagine. Prova con un’immagine più semplice o riduci il dettaglio.",
-  "emptyTrace": "Nessuna forma trovata. Prova un’altra soglia o usa la modalità Colore."
+  "emptyTrace": "Nessuna forma trovata."
 }

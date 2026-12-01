@@ -15,5 +15,5 @@
   "cancel": "Avbryt",
   "download": "Last ned SVG",
   "traceError": "Kunne ikke vektorisere bildet. Prøv et enklere bilde eller et lavere detaljnivå.",
-  "emptyTrace": "Fant ingen former. Endre terskelen eller velg Farge."
+  "emptyTrace": "Fant ingen former."
 }

@@ -15,5 +15,5 @@
   "cancel": "Hủy",
   "download": "Tải SVG xuống",
   "traceError": "Không thể đồ lại ảnh này. Hãy thử ảnh đơn giản hơn hoặc giảm mức chi tiết.",
-  "emptyTrace": "Không tìm thấy hình nào. Hãy thử ngưỡng khác hoặc dùng chế độ Màu."
+  "emptyTrace": "Không tìm thấy hình nào."
 }

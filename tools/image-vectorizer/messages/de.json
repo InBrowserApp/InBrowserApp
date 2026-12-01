@@ -15,5 +15,5 @@
   "cancel": "Abbrechen",
   "download": "SVG herunterladen",
   "traceError": "Das Bild lässt sich nicht vektorisieren. Versuche es mit einem einfacheren Bild oder einem niedrigeren Detailgrad.",
-  "emptyTrace": "Keine Formen gefunden. Probiere einen anderen Schwellenwert oder den Farbmodus."
+  "emptyTrace": "Keine Formen gefunden."
 }

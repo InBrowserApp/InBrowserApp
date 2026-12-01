@@ -15,5 +15,5 @@
   "cancel": "Annuleren",
   "download": "SVG downloaden",
   "traceError": "Kan deze afbeelding niet overtrekken. Probeer een eenvoudigere afbeelding of verlaag het detailniveau.",
-  "emptyTrace": "Geen vormen gevonden. Kies een andere drempelwaarde of gebruik de modus Kleur."
+  "emptyTrace": "Geen vormen gevonden."
 }

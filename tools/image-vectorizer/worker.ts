@@ -10,9 +10,13 @@ import {
 
 self.onmessage = async ({ data }: MessageEvent<TraceRequest>) => {
   try {
-    await init({ module_or_path: wasmUrl })
     const { pixels, options, original } = data
     const sample = preparePixels(pixels, options)
+    if (!sample) {
+      self.postMessage({ svg: null } satisfies TraceResponse)
+      return
+    }
+    await init({ module_or_path: wasmUrl })
     const svg = to_svg(
       sample.rgba,
       sample.width,

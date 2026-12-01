@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from "react"
+import { useCallback, useEffect, useId, useRef, useState } from "react"
 import { loadImageSource } from "@workspace/raster-image/browser-canvas"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import {
@@ -37,9 +37,10 @@ type Status =
   | { kind: "complete"; output: Blob }
 type TraceJob = { worker?: Worker }
 
-async function readPixels(file: File) {
+async function readPixels(file: File, isCurrent: () => boolean) {
   const source = await loadImageSource(file)
   try {
+    if (!isCurrent()) return null
     const original = { width: source.width, height: source.height }
     const { width, height } = sampleSize(original)
     const canvas = document.createElement("canvas")
@@ -73,6 +74,16 @@ export default function ImageVectorizer({
   const rangeId = useId()
   const output = status.kind === "complete" ? status.output : null
   const busy = status.kind === "tracing"
+  const range =
+    mode === "color"
+      ? { label: m.detail, min: 1, max: 5, value: detail, setValue: setDetail }
+      : {
+          label: m.threshold,
+          min: 0,
+          max: 255,
+          value: threshold,
+          setValue: setThreshold,
+        }
   const error =
     status.kind === "loadError" ||
     status.kind === "traceError" ||
@@ -80,24 +91,20 @@ export default function ImageVectorizer({
       ? m[status.kind]
       : undefined
 
-  useEffect(
-    () => () => {
-      currentJob.current?.worker?.terminate()
-      currentJob.current = null
-    },
-    []
-  )
-
-  function stop() {
+  const closeJob = useCallback(() => {
     currentJob.current?.worker?.terminate()
     currentJob.current = null
+  }, [])
+  useEffect(() => closeJob, [closeJob])
+
+  function stop() {
+    closeJob()
     setStatus({ kind: "idle" })
   }
 
   function settle(job: TraceJob, next: Status) {
     if (currentJob.current !== job) return
-    job.worker?.terminate()
-    currentJob.current = null
+    closeJob()
     setStatus(next)
     if (next.kind === "complete") setMobilePreview("result")
   }
@@ -108,7 +115,10 @@ export default function ImageVectorizer({
     setStatus({ kind: "tracing" })
     const options: TraceOptions =
       mode === "color" ? { mode, detail } : { mode, threshold }
-    const input = await readPixels(file).catch(() => null)
+    const input = await readPixels(
+      file,
+      () => currentJob.current === job
+    ).catch(() => null)
     if (currentJob.current !== job) return
     if (!input) {
       settle(job, { kind: "loadError" })
@@ -183,23 +193,19 @@ export default function ImageVectorizer({
                 </Select>
               </div>
               <div className="grid min-w-0 gap-2">
-                <Label htmlFor={rangeId}>
-                  {mode === "color" ? m.detail : m.threshold}
-                </Label>
+                <Label htmlFor={rangeId}>{range.label}</Label>
                 <div className="flex min-h-11 items-center gap-3 rounded-md border px-3 sm:min-h-9">
                   <input
                     id={rangeId}
                     type="range"
                     dir="ltr"
-                    min={mode === "color" ? 1 : 0}
-                    max={mode === "color" ? 5 : 255}
-                    value={mode === "color" ? detail : threshold}
+                    min={range.min}
+                    max={range.max}
+                    value={range.value}
                     disabled={busy}
                     className="min-w-0 flex-1 accent-primary"
                     onChange={(event) => {
-                      const value = event.currentTarget.valueAsNumber
-                      if (mode === "color") setDetail(value)
-                      else setThreshold(value)
+                      range.setValue(event.currentTarget.valueAsNumber)
                       setStatus({ kind: "idle" })
                     }}
                   />
@@ -207,7 +213,7 @@ export default function ImageVectorizer({
                     htmlFor={rangeId}
                     className="min-w-7 text-end text-sm tabular-nums"
                   >
-                    {mode === "color" ? detail : threshold}
+                    {range.value}
                   </output>
                 </div>
               </div>

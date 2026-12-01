@@ -29,21 +29,23 @@ export function preparePixels(
 ) {
   const rgba = new Uint8Array(data.buffer, data.byteOffset, data.byteLength)
   if (options.mode === "monochrome") {
+    const threshold = options.threshold * 10000
     for (let i = 0; i < rgba.length; i += 4) {
       const luminance =
-        rgba[i]! * 0.2126 + rgba[i + 1]! * 0.7152 + rgba[i + 2]! * 0.0722
+        rgba[i]! * 2126 + rgba[i + 1]! * 7152 + rgba[i + 2]! * 722
       // VTracer traces the dark pixels. Transparent pixels should stay open.
-      rgba[i] = rgba[i + 3]! >= 128 && luminance < options.threshold ? 0 : 255
+      rgba[i] = rgba[i + 3]! >= 128 && luminance < threshold ? 0 : 255
     }
     return { rgba, width, height, top: 0 }
   }
 
-  let transparent = false
+  let opaque = 0
   for (let i = 3; i < rgba.length; i += 4) {
     rgba[i] = rgba[i]! < 128 ? 0 : 255
-    transparent ||= rgba[i] === 0
+    if (rgba[i] === 255) opaque++
   }
-  if (!transparent) return { rgba, width, height, top: 0 }
+  if (opaque === 0) return null
+  if (opaque === width * height) return { rgba, width, height, top: 0 }
 
   // VTracer detects alpha by checking a few rows. A clear first row ensures
   // that small interior holes are keyed even when none of those rows cross it.
@@ -76,9 +78,10 @@ export function finishTrace(
   sample: Dimensions & { top: number },
   original: Dimensions
 ): string | null {
-  if (!svg.includes("<path ")) return null
+  // A filtered speck can leave a move-only path, which has no visible fill.
+  if (!/<path d="[^"]*L[^"]*L/.test(svg)) return null
   return svg.replace(
     /<svg\b[^>]*>/,
-    `<svg xmlns="http://www.w3.org/2000/svg" width="${original.width}" height="${original.height}" viewBox="0 ${sample.top} ${sample.width} ${sample.height - sample.top}">`
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${original.width}" height="${original.height}" viewBox="0 ${sample.top} ${sample.width} ${sample.height - sample.top}" preserveAspectRatio="none">`
   )
 }

@@ -15,5 +15,5 @@
   "cancel": "Anuluj",
   "download": "Pobierz SVG",
   "traceError": "Nie udało się zwektoryzować obrazu. Spróbuj użyć prostszego obrazu lub zmniejsz szczegółowość.",
-  "emptyTrace": "Nie znaleziono kształtów. Zmień próg lub wybierz tryb Kolor."
+  "emptyTrace": "Nie znaleziono kształtów."
 }

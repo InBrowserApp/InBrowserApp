@@ -19,6 +19,7 @@ beforeAll(async () => {
 
 function trace(data: Uint8ClampedArray, options: TraceOptions) {
   const sample = preparePixels({ data, width: 64, height: 64 }, options)
+  if (!sample) return null
   const svg = to_svg(
     sample.rgba,
     sample.width,
@@ -40,6 +41,7 @@ it("traces colored shapes into scalable paths at the original dimensions", () =>
   }
   const svg = trace(pixels, { mode: "color", detail: 3 })
   expect(svg).toContain('width="128" height="128" viewBox="0 1 64 64"')
+  expect(svg).toContain('preserveAspectRatio="none"')
   expect(svg?.match(/<path /g)).toHaveLength(2)
   expect(svg).not.toContain("<image")
 })
@@ -59,6 +61,14 @@ it("retains one colored detail completely surrounded by a different fill", () =>
   expect(svg?.match(/<path /g)).toHaveLength(2)
 })
 
+it("reports no trace for a clear image or a color speck with no visible path", () => {
+  const pixels = new Uint8ClampedArray(64 * 64 * 4)
+  const options = { mode: "color", detail: 3 } as const
+  expect(trace(pixels, options)).toBeNull()
+  pixels.set([232, 161, 84, 255], (24 * 64 + 24) * 4)
+  expect(trace(pixels, options)).toBeNull()
+})
+
 it("uses luminance and leaves transparent areas out of monochrome tracing", () => {
   const pixels = new Uint8ClampedArray(64 * 64 * 4)
   for (let y = 16; y < 48; y++) {
@@ -73,6 +83,12 @@ it("uses luminance and leaves transparent areas out of monochrome tracing", () =
   expect(svg?.match(/<path /g)).toHaveLength(1)
   expect(svg).toMatch(/fill="#000000"/i)
   expect(trace(pixels, { mode: "monochrome", threshold: 0 })).toBeNull()
+  expect(
+    trace(new Uint8ClampedArray(pixels.length).fill(255), {
+      mode: "monochrome",
+      threshold: 255,
+    })
+  ).toBeNull()
 })
 
 it("samples very large source images proportionally", () => {

@@ -15,5 +15,5 @@
   "cancel": "Avbryt",
   "download": "Ladda ned SVG",
   "traceError": "Det gick inte att kalkera bilden. Prova en enklare bild eller sänk detaljnivån.",
-  "emptyTrace": "Inga former hittades. Ändra tröskelvärdet eller välj läget Färg."
+  "emptyTrace": "Inga former hittades."
 }

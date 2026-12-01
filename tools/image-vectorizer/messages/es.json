@@ -15,5 +15,5 @@
   "cancel": "Cancelar",
   "download": "Descargar SVG",
   "traceError": "No se pudo vectorizar la imagen. Prueba con una imagen más sencilla o reduce el detalle.",
-  "emptyTrace": "No se encontraron formas. Prueba otro umbral o usa el modo Color."
+  "emptyTrace": "No se encontraron formas."
 }

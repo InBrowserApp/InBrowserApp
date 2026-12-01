@@ -15,5 +15,5 @@
   "cancel": "取消",
   "download": "下载 SVG",
   "traceError": "无法描摹这张图片。请试试更简单的图片，或降低细节。",
-  "emptyTrace": "未找到可描摹的形状。请调整阈值或改用彩色模式。"
+  "emptyTrace": "未找到可描摹的形状。"
 }
