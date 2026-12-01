@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "misc",
+    name: "Kalkulator Kos Elektrik",
+    slug: "electricity-cost-calculator",
+  },
+  {
     category: "document",
     name: "Pengekstrak Lampiran E-mel",
     slug: "email-attachment-extractor",

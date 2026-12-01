@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "misc",
+    name: "Stroomkosten berekenen",
+    slug: "electricity-cost-calculator",
+  },
+  {
     category: "document",
     name: "E-mailbijlagen uitpakken",
     slug: "email-attachment-extractor",

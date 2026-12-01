@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "misc",
+    name: "電費計算機",
+    slug: "electricity-cost-calculator",
+  },
+  {
     category: "document",
     name: "電子郵件附件擷取器",
     slug: "email-attachment-extractor",

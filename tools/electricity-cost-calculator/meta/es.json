@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del coste de la electricidad",
+  "description": "Estima cuánto cuesta usar un aparato a partir de los vatios, las horas y los días de uso. Calcula también el coste de la factura de la luz con el consumo en kWh, el precio por kWh y un cargo fijo."
+}

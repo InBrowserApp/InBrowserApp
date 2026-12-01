@@ -153,6 +153,7 @@
     "@tool/dxf-to-svg-converter": "workspace:*",
     "@tool/dxf-viewer": "workspace:*",
     "@tool/ebook-text-html-export": "workspace:*",
+    "@tool/electricity-cost-calculator": "workspace:*",
     "@tool/email-attachment-extractor": "workspace:*",
     "@tool/email-content-export": "workspace:*",
     "@tool/email-header-analyzer": "workspace:*",

@@ -186,6 +186,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dxf-to-svg-converter": () => import("@tool/dxf-to-svg-converter/page"),
   "dxf-viewer": () => import("@tool/dxf-viewer/page"),
   "ebook-text-html-export": () => import("@tool/ebook-text-html-export/page"),
+  "electricity-cost-calculator": () =>
+    import("@tool/electricity-cost-calculator/page"),
   "email-attachment-extractor": () =>
     import("@tool/email-attachment-extractor/page"),
   "email-content-export": () => import("@tool/email-content-export/page"),

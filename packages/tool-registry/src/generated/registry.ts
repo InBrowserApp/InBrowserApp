@@ -19142,6 +19142,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["epub-reader", "html-viewer", "epub-validator"],
   },
   {
+    slug: "electricity-cost-calculator",
+    category: "misc",
+    icon: "zap",
+    tags: [
+      "electricity",
+      "energy cost",
+      "kWh",
+      "watt",
+      "appliance",
+      "electricity bill",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة الكهرباء",
+        description:
+          "قدّر تكلفة تشغيل الأجهزة من قدرتها بالواط وساعات وأيام استخدامها، أو قدّر فاتورة الكهرباء من الاستهلاك المعروف بالكيلوواط ساعة والتعرفة والرسوم الثابتة.",
+      },
+      de: {
+        name: "Stromkostenrechner",
+        description:
+          "Berechne die Stromkosten eines Geräts anhand von Leistung und Nutzungsdauer oder schätze die Stromrechnung aus dem Verbrauch in kWh, dem Arbeitspreis und dem Grundpreis.",
+      },
+      en: {
+        name: "Electricity Cost Calculator",
+        description:
+          "Estimate appliance running costs from watts, hours, and days, or calculate an electricity bill estimate from known kWh usage, your rate, and a fixed charge.",
+      },
+      es: {
+        name: "Calculadora del coste de la electricidad",
+        description:
+          "Estima cuánto cuesta usar un aparato a partir de los vatios, las horas y los días de uso. Calcula también el coste de la factura de la luz con el consumo en kWh, el precio por kWh y un cargo fijo.",
+      },
+      fr: {
+        name: "Calculateur du coût de l’électricité",
+        description:
+          "Estimez le coût d’utilisation d’un appareil à partir de sa puissance, des heures et des jours d’utilisation. Estimez aussi votre facture d’électricité à partir des kWh consommés, du prix du kWh et des frais fixes.",
+      },
+      he: {
+        name: "מחשבון עלות חשמל",
+        description:
+          "העריכו את עלות ההפעלה של מכשיר לפי הספק, שעות שימוש ומספר ימים, או העריכו חשבון חשמל לפי צריכה ידועה בקוט״ש, התעריף שלכם ותשלום קבוע.",
+      },
+      hi: {
+        name: "बिजली खर्च कैलकुलेटर",
+        description:
+          "वॉट, इस्तेमाल के घंटे और दिनों से किसी उपकरण का बिजली खर्च निकालें। मीटर की खपत (kWh), अपनी बिजली दर और तय शुल्क से बिल का अनुमान भी लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Biaya Listrik",
+        description:
+          "Perkirakan biaya pemakaian alat listrik dari daya dan durasi, atau hitung perkiraan tagihan dari pemakaian dalam kWh, tarif listrik, dan biaya tetap.",
+      },
+      it: {
+        name: "Calcolatore del costo dell’elettricità",
+        description:
+          "Stima quanto costa usare un apparecchio a partire da watt, ore e giorni. Usa i kWh consumati, il prezzo al kWh e una quota fissa per stimare la bolletta elettrica.",
+      },
+      ja: {
+        name: "電気代計算ツール",
+        description:
+          "家電の消費電力、使用時間、日数から電気代を概算します。既知の使用電力量、単価、固定料金から期間の費用を見積もることもできます。",
+      },
+      ko: {
+        name: "전기 사용 비용 계산기",
+        description:
+          "가전의 소비전력과 사용 시간, 일수로 전기 사용 비용을 추정합니다. 알려진 kWh 사용량과 단가, 고정요금으로 기간 비용도 계산할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Elektrik",
+        description:
+          "Anggarkan kos penggunaan peralatan daripada kuasa dan tempoh penggunaan, atau anggarkan bil elektrik daripada penggunaan dalam kWh, kadar tarif dan caj tetap.",
+      },
+      nl: {
+        name: "Stroomkosten berekenen",
+        description:
+          "Schat de stroomkosten van een apparaat op basis van watt, uren en dagen. Of bereken een geschatte stroomrekening met je verbruik in kWh, stroomtarief en vaste kosten.",
+      },
+      no: {
+        name: "Beregn strømkostnaden",
+        description:
+          "Anslå strømkostnaden for et apparat ut fra effekt og brukstid, eller beregn strømregningen med kjent forbruk i kWh, strømpris og fastbeløp.",
+      },
+      pl: {
+        name: "Kalkulator kosztów prądu",
+        description:
+          "Oszacuj koszt pracy urządzenia na podstawie mocy i czasu. Oblicz przybliżony rachunek za prąd z podanego zużycia w kWh, stawki i opłaty stałej.",
+      },
+      pt: {
+        name: "Calculadora de custo de energia elétrica",
+        description:
+          "Estime quanto custa usar um aparelho a partir da potência, das horas e dos dias de uso. Use o consumo em kWh, a tarifa e um valor fixo para estimar a conta de luz.",
+      },
+      ru: {
+        name: "Калькулятор стоимости электроэнергии",
+        description:
+          "Оцените стоимость работы прибора по его мощности и времени использования. Рассчитайте примерную сумму счёта за электричество по расходу в кВт·ч, тарифу и фиксированной плате.",
+      },
+      sv: {
+        name: "Räkna ut elkostnaden",
+        description:
+          "Uppskatta elkostnaden för en apparat utifrån effekt och användningstid eller beräkna en ungefärlig elräkning med känd förbrukning i kWh, elpris och fast avgift.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าไฟฟ้า",
+        description:
+          "ประมาณค่าไฟของเครื่องใช้ไฟฟ้าจากกำลังไฟและระยะเวลาใช้งาน หรือประมาณยอดตามจำนวน kWh ที่ใช้ อัตราค่าไฟ และค่าบริการคงที่",
+      },
+      tr: {
+        name: "Elektrik Maliyeti Hesaplayıcı",
+        description:
+          "Cihazın gücünden, kullanım saatlerinden ve gün sayısından elektrik maliyetini hesaplayın. Bilinen kWh tüketimini, birim fiyatı ve sabit ücreti girerek fatura tutarını tahmin edin.",
+      },
+      vi: {
+        name: "Công cụ tính tiền điện",
+        description:
+          "Ước tính tiền điện của thiết bị từ công suất và thời gian sử dụng, hoặc tính tiền điện theo số kWh đã dùng, đơn giá điện và phí cố định.",
+      },
+      "zh-CN": {
+        name: "电费计算器",
+        description:
+          "根据电器功率、使用时长和天数估算运行费用；也可输入已知用电量、电价和固定费用估算电费。",
+      },
+      "zh-TW": {
+        name: "電費計算機",
+        description:
+          "根據電器功率、使用時數和天數估算運轉費用；也可輸入已知用電量、電價和固定費用估算電費。",
+      },
+    },
+    relatedGroups: ["financial-calculators", "unit-conversion"],
+    relatedTools: ["unit-converter", "unit-price-calculator"],
+  },
+  {
     slug: "email-attachment-extractor",
     category: "document",
     icon: "mail",
@@ -91447,6 +91579,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["epub-reading"],
     relatedTools: ["epub-reader", "html-viewer", "epub-validator"],
+  },
+  "electricity-cost-calculator": {
+    slug: "electricity-cost-calculator",
+    category: "misc",
+    icon: "zap",
+    tags: [
+      "electricity",
+      "energy cost",
+      "kWh",
+      "watt",
+      "appliance",
+      "electricity bill",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة الكهرباء",
+        description:
+          "قدّر تكلفة تشغيل الأجهزة من قدرتها بالواط وساعات وأيام استخدامها، أو قدّر فاتورة الكهرباء من الاستهلاك المعروف بالكيلوواط ساعة والتعرفة والرسوم الثابتة.",
+      },
+      de: {
+        name: "Stromkostenrechner",
+        description:
+          "Berechne die Stromkosten eines Geräts anhand von Leistung und Nutzungsdauer oder schätze die Stromrechnung aus dem Verbrauch in kWh, dem Arbeitspreis und dem Grundpreis.",
+      },
+      en: {
+        name: "Electricity Cost Calculator",
+        description:
+          "Estimate appliance running costs from watts, hours, and days, or calculate an electricity bill estimate from known kWh usage, your rate, and a fixed charge.",
+      },
+      es: {
+        name: "Calculadora del coste de la electricidad",
+        description:
+          "Estima cuánto cuesta usar un aparato a partir de los vatios, las horas y los días de uso. Calcula también el coste de la factura de la luz con el consumo en kWh, el precio por kWh y un cargo fijo.",
+      },
+      fr: {
+        name: "Calculateur du coût de l’électricité",
+        description:
+          "Estimez le coût d’utilisation d’un appareil à partir de sa puissance, des heures et des jours d’utilisation. Estimez aussi votre facture d’électricité à partir des kWh consommés, du prix du kWh et des frais fixes.",
+      },
+      he: {
+        name: "מחשבון עלות חשמל",
+        description:
+          "העריכו את עלות ההפעלה של מכשיר לפי הספק, שעות שימוש ומספר ימים, או העריכו חשבון חשמל לפי צריכה ידועה בקוט״ש, התעריף שלכם ותשלום קבוע.",
+      },
+      hi: {
+        name: "बिजली खर्च कैलकुलेटर",
+        description:
+          "वॉट, इस्तेमाल के घंटे और दिनों से किसी उपकरण का बिजली खर्च निकालें। मीटर की खपत (kWh), अपनी बिजली दर और तय शुल्क से बिल का अनुमान भी लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Biaya Listrik",
+        description:
+          "Perkirakan biaya pemakaian alat listrik dari daya dan durasi, atau hitung perkiraan tagihan dari pemakaian dalam kWh, tarif listrik, dan biaya tetap.",
+      },
+      it: {
+        name: "Calcolatore del costo dell’elettricità",
+        description:
+          "Stima quanto costa usare un apparecchio a partire da watt, ore e giorni. Usa i kWh consumati, il prezzo al kWh e una quota fissa per stimare la bolletta elettrica.",
+      },
+      ja: {
+        name: "電気代計算ツール",
+        description:
+          "家電の消費電力、使用時間、日数から電気代を概算します。既知の使用電力量、単価、固定料金から期間の費用を見積もることもできます。",
+      },
+      ko: {
+        name: "전기 사용 비용 계산기",
+        description:
+          "가전의 소비전력과 사용 시간, 일수로 전기 사용 비용을 추정합니다. 알려진 kWh 사용량과 단가, 고정요금으로 기간 비용도 계산할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Elektrik",
+        description:
+          "Anggarkan kos penggunaan peralatan daripada kuasa dan tempoh penggunaan, atau anggarkan bil elektrik daripada penggunaan dalam kWh, kadar tarif dan caj tetap.",
+      },
+      nl: {
+        name: "Stroomkosten berekenen",
+        description:
+          "Schat de stroomkosten van een apparaat op basis van watt, uren en dagen. Of bereken een geschatte stroomrekening met je verbruik in kWh, stroomtarief en vaste kosten.",
+      },
+      no: {
+        name: "Beregn strømkostnaden",
+        description:
+          "Anslå strømkostnaden for et apparat ut fra effekt og brukstid, eller beregn strømregningen med kjent forbruk i kWh, strømpris og fastbeløp.",
+      },
+      pl: {
+        name: "Kalkulator kosztów prądu",
+        description:
+          "Oszacuj koszt pracy urządzenia na podstawie mocy i czasu. Oblicz przybliżony rachunek za prąd z podanego zużycia w kWh, stawki i opłaty stałej.",
+      },
+      pt: {
+        name: "Calculadora de custo de energia elétrica",
+        description:
+          "Estime quanto custa usar um aparelho a partir da potência, das horas e dos dias de uso. Use o consumo em kWh, a tarifa e um valor fixo para estimar a conta de luz.",
+      },
+      ru: {
+        name: "Калькулятор стоимости электроэнергии",
+        description:
+          "Оцените стоимость работы прибора по его мощности и времени использования. Рассчитайте примерную сумму счёта за электричество по расходу в кВт·ч, тарифу и фиксированной плате.",
+      },
+      sv: {
+        name: "Räkna ut elkostnaden",
+        description:
+          "Uppskatta elkostnaden för en apparat utifrån effekt och användningstid eller beräkna en ungefärlig elräkning med känd förbrukning i kWh, elpris och fast avgift.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าไฟฟ้า",
+        description:
+          "ประมาณค่าไฟของเครื่องใช้ไฟฟ้าจากกำลังไฟและระยะเวลาใช้งาน หรือประมาณยอดตามจำนวน kWh ที่ใช้ อัตราค่าไฟ และค่าบริการคงที่",
+      },
+      tr: {
+        name: "Elektrik Maliyeti Hesaplayıcı",
+        description:
+          "Cihazın gücünden, kullanım saatlerinden ve gün sayısından elektrik maliyetini hesaplayın. Bilinen kWh tüketimini, birim fiyatı ve sabit ücreti girerek fatura tutarını tahmin edin.",
+      },
+      vi: {
+        name: "Công cụ tính tiền điện",
+        description:
+          "Ước tính tiền điện của thiết bị từ công suất và thời gian sử dụng, hoặc tính tiền điện theo số kWh đã dùng, đơn giá điện và phí cố định.",
+      },
+      "zh-CN": {
+        name: "电费计算器",
+        description:
+          "根据电器功率、使用时长和天数估算运行费用；也可输入已知用电量、电价和固定费用估算电费。",
+      },
+      "zh-TW": {
+        name: "電費計算機",
+        description:
+          "根據電器功率、使用時數和天數估算運轉費用；也可輸入已知用電量、電價和固定費用估算電費。",
+      },
+    },
+    relatedGroups: ["financial-calculators", "unit-conversion"],
+    relatedTools: ["unit-converter", "unit-price-calculator"],
   },
   "email-attachment-extractor": {
     slug: "email-attachment-extractor",

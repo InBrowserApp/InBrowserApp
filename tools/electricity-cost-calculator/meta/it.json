@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del costo dell’elettricità",
+  "description": "Stima quanto costa usare un apparecchio a partire da watt, ore e giorni. Usa i kWh consumati, il prezzo al kWh e una quota fissa per stimare la bolletta elettrica."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Stromkostenrechner",
+  "description": "Berechne die Stromkosten eines Geräts anhand von Leistung und Nutzungsdauer oder schätze die Stromrechnung aus dem Verbrauch in kWh, dem Arbeitspreis und dem Grundpreis."
+}

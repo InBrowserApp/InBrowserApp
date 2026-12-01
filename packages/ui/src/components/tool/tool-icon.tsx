@@ -84,6 +84,7 @@ import {
   Volume2,
   Wrench,
   Workflow,
+  Zap,
 } from "@workspace/ui/icons"
 
 const iconMap: Record<string, ComponentType<LucideProps>> = {
@@ -169,6 +170,7 @@ const iconMap: Record<string, ComponentType<LucideProps>> = {
   "volume-2": Volume2,
   wrench: Wrench,
   workflow: Workflow,
+  zap: Zap,
 }
 
 type ToolIconProps = LucideProps & {

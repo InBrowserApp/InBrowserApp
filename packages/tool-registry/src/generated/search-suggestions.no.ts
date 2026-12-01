@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "misc",
+    name: "Beregn strømkostnaden",
+    slug: "electricity-cost-calculator",
+  },
+  {
     category: "document",
     name: "Uttrekk av e-postvedlegg",
     slug: "email-attachment-extractor",

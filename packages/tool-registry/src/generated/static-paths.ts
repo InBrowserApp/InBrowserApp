@@ -13434,6 +13434,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "electricity-cost-calculator",
+    language: "ar",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "de",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "en",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "es",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "fr",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "he",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "hi",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "id",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "it",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "ja",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "ko",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "ms",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "nl",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "no",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "pl",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "pt",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "ru",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "sv",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "th",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "tr",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "vi",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "electricity-cost-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "email-attachment-extractor",
     language: "ar",
   },

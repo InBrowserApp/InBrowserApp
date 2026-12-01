@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de custo de energia elétrica",
+  "description": "Estime quanto custa usar um aparelho a partir da potência, das horas e dos dias de uso. Use o consumo em kWh, a tarifa e um valor fixo para estimar a conta de luz."
+}
