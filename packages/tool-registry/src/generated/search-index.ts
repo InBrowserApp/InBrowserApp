@@ -65574,6 +65574,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sprite-sheet-tool",
+    category: "image",
+    icon: "layout-grid",
+    tags: [
+      "sprite",
+      "spritesheet",
+      "atlas",
+      "png",
+      "pack",
+      "split",
+      "grid",
+      "game",
+    ],
+    locales: {
+      ar: {
+        name: "تجميع لوحات السبرايت وتقسيمها",
+        description:
+          "أنشئ لوحة سبرايت بصيغة PNG مع ملف أطلس JSON، أو قسّم لوحة باستخدام شبكة أو إحداثيات. اجمع عناصر الألعاب بمقاساتها الأصلية ونزّل ملف ZIP من متصفحك.",
+      },
+      de: {
+        name: "Sprite-Sheet erstellen und aufteilen",
+        description:
+          "Erstelle ein PNG-Sprite-Sheet mit Atlas-JSON oder teile ein Sheet nach Raster oder Koordinaten auf. Behalte die Originalgröße der Sprites bei und lade die ZIP-Datei im Browser herunter.",
+      },
+      en: {
+        name: "Sprite Sheet Packer & Splitter",
+        description:
+          "Build a PNG sprite sheet and atlas JSON, or slice one by grid or coordinates. Pack sprites at their original size and download a ZIP locally.",
+      },
+      es: {
+        name: "Crear y dividir hojas de sprites",
+        description:
+          "Crea una hoja de sprites PNG con su JSON de atlas o divídela mediante una cuadrícula o coordenadas. Conserva el tamaño original de los sprites y descarga el ZIP en tu navegador.",
+      },
+      fr: {
+        name: "Créer et découper une feuille de sprites",
+        description:
+          "Créez une feuille de sprites PNG avec son atlas JSON ou découpez-la par grille ou par coordonnées. Conservez la taille des sprites et téléchargez un ZIP dans votre navigateur.",
+      },
+      he: {
+        name: "אריזה ופיצול של גיליונות ספרייטים",
+        description:
+          "צרו גיליון ספרייטים ב־PNG וקובץ אטלס JSON, או פצלו גיליון לפי רשת או קואורדינטות. ארזו ספרייטים בגודלם המקורי והורידו ZIP מהדפדפן.",
+      },
+      hi: {
+        name: "स्प्राइट शीट पैकर और स्प्लिटर",
+        description:
+          "PNG स्प्राइट शीट और एटलस JSON बनाएँ या शीट को ग्रिड या निर्देशांकों से काटें। स्प्राइट उनके मूल साइज़ में पैक करें और ब्राउज़र से ZIP डाउनलोड करें।",
+      },
+      id: {
+        name: "Gabungkan dan Pisahkan Sprite Sheet",
+        description:
+          "Buat sprite sheet PNG dan JSON atlas, atau pisahkan sprite menurut kisi maupun koordinat. Susun sprite dalam ukuran asli dan unduh ZIP di peramban.",
+      },
+      it: {
+        name: "Crea e dividi sprite sheet",
+        description:
+          "Crea uno sprite sheet PNG con un atlante JSON oppure dividilo per griglia o coordinate. Mantieni le dimensioni originali degli sprite e scarica uno ZIP nel browser.",
+      },
+      ja: {
+        name: "スプライトシート作成・分割",
+        description:
+          "スプライトを原寸で並べて PNG シートとアトラス JSON を作成したり、グリッドや座標で既存のシートを分割したりできます。ブラウザー内で処理し、ZIP を保存できます。",
+      },
+      ko: {
+        name: "스프라이트 시트 만들기·분할",
+        description:
+          "원래 크기의 스프라이트를 모아 PNG 시트와 아틀라스 JSON을 만들거나, 격자 또는 좌표로 기존 시트를 나누세요. 브라우저에서 처리하고 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Gabungkan dan Pisahkan Helaian Sprite",
+        description:
+          "Cipta helaian sprite PNG dan JSON atlas, atau pisahkan helaian mengikut grid atau koordinat. Susun sprite pada saiz asal dan muat turun ZIP dalam pelayar.",
+      },
+      nl: {
+        name: "Spritesheets maken en splitsen",
+        description:
+          "Maak een spritesheet in PNG met atlasgegevens in JSON of snijd een sheet op raster of coördinaten. Bundel sprites op hun originele formaat en download een ZIP in je browser.",
+      },
+      no: {
+        name: "Pakk og del opp spriteark",
+        description:
+          "Lag et spriteark i PNG med atlasdata i JSON, eller del opp et ark etter rutenett eller koordinater. Pakk spritebilder i original størrelse og last ned en ZIP-fil i nettleseren.",
+      },
+      pl: {
+        name: "Tworzenie i dzielenie arkuszy sprite’ów",
+        description:
+          "Utwórz arkusz sprite’ów PNG z atlasem JSON lub podziel arkusz według siatki albo współrzędnych. Upakuj sprite’y w oryginalnym rozmiarze i pobierz ZIP w przeglądarce.",
+      },
+      pt: {
+        name: "Montar e dividir folhas de sprites",
+        description:
+          "Monte uma folha de sprites PNG com um atlas JSON ou recorte uma folha por grade ou coordenadas. Preserve o tamanho dos sprites e baixe um ZIP no navegador.",
+      },
+      ru: {
+        name: "Создание и нарезка листов спрайтов",
+        description:
+          "Соберите атлас спрайтов с PNG и JSON или нарежьте готовый лист по сетке или координатам. Упаковывайте спрайты в исходном размере и скачивайте ZIP в браузере.",
+      },
+      sv: {
+        name: "Skapa och dela upp spriteark",
+        description:
+          "Skapa ett spriteark som PNG med en atlasbeskrivning i JSON, eller dela upp ett ark med rutnät eller koordinater. Packa sprites i originalstorlek och ladda ned en ZIP-fil i webbläsaren.",
+      },
+      th: {
+        name: "รวมและแยกสไปรต์ชีต",
+        description:
+          "จัดสไปรต์เป็นชีต PNG พร้อม Atlas JSON หรือแยกชีตตามตารางหรือพิกัด จัดสไปรต์ที่ขนาดเดิมและดาวน์โหลด ZIP ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Sprite Sayfası Paketleme ve Bölme",
+        description:
+          "PNG sprite sayfası ve atlas JSON oluşturun veya bir sayfayı ızgara ya da koordinatlara göre bölün. Sprite’ları özgün boyutlarında paketleyip tarayıcınızdan ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Ghép và tách sprite sheet",
+        description:
+          "Tạo sprite sheet PNG kèm JSON atlas hoặc tách sprite theo lưới hay tọa độ. Ghép sprite ở kích thước gốc và tải ZIP ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "精灵图集打包与拆分",
+        description:
+          "将精灵图按原始尺寸打包成 PNG 图集和 JSON，或按网格、坐标拆分现有图集。在浏览器本地处理并下载 ZIP。",
+      },
+      "zh-TW": {
+        name: "精靈圖集打包與切割",
+        description:
+          "將原始大小的精靈圖打包成 PNG 圖集和 JSON，或依格線、座標切割現有圖集。直接在瀏覽器處理並下載 ZIP。",
+      },
+    },
+  },
+  {
     slug: "sql-formatter-and-linter",
     category: "developer",
     icon: "braces",

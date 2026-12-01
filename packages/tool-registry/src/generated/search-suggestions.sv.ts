@@ -2563,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "image",
+    name: "Skapa och dela upp spriteark",
+    slug: "sprite-sheet-tool",
+  },
+  {
     category: "developer",
     name: "SQL-formaterare och linter",
     slug: "sql-formatter-and-linter",

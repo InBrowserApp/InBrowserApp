@@ -2563,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "image",
+    name: "스프라이트 시트 만들기·분할",
+    slug: "sprite-sheet-tool",
+  },
+  {
     category: "developer",
     name: "SQL 포맷터 및 린터",
     slug: "sql-formatter-and-linter",

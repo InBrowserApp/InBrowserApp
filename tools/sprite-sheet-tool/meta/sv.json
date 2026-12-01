@@ -1,0 +1,4 @@
+{
+  "name": "Skapa och dela upp spriteark",
+  "description": "Skapa ett spriteark som PNG med en atlasbeskrivning i JSON, eller dela upp ett ark med rutnät eller koordinater. Packa sprites i originalstorlek och ladda ned en ZIP-fil i webbläsaren."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Pakk og del opp spriteark",
+  "description": "Lag et spriteark i PNG med atlasdata i JSON, eller del opp et ark etter rutenett eller koordinater. Pakk spritebilder i original størrelse og last ned en ZIP-fil i nettleseren."
+}

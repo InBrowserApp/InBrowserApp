@@ -1,0 +1,4 @@
+{
+  "name": "Montar e dividir folhas de sprites",
+  "description": "Monte uma folha de sprites PNG com um atlas JSON ou recorte uma folha por grade ou coordenadas. Preserve o tamanho dos sprites e baixe um ZIP no navegador."
+}

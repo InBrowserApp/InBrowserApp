@@ -2563,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "image",
+    name: "Gabungkan dan Pisahkan Sprite Sheet",
+    slug: "sprite-sheet-tool",
+  },
+  {
     category: "developer",
     name: "Pemformat & Pemeriksa SQL",
     slug: "sql-formatter-and-linter",

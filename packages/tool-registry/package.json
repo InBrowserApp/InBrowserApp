@@ -519,6 +519,7 @@
     "@tool/solution-concentration-calculator": "workspace:*",
     "@tool/spf-record-validator": "workspace:*",
     "@tool/spreadsheet-data-export": "workspace:*",
+    "@tool/sprite-sheet-tool": "workspace:*",
     "@tool/sql-formatter-and-linter": "workspace:*",
     "@tool/sqlite-to-sql": "workspace:*",
     "@tool/sqlite-viewer": "workspace:*",

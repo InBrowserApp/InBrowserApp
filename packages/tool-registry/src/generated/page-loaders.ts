@@ -649,6 +649,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/solution-concentration-calculator/page"),
   "spf-record-validator": () => import("@tool/spf-record-validator/page"),
   "spreadsheet-data-export": () => import("@tool/spreadsheet-data-export/page"),
+  "sprite-sheet-tool": () => import("@tool/sprite-sheet-tool/page"),
   "sql-formatter-and-linter": () =>
     import("@tool/sql-formatter-and-linter/page"),
   "sqlite-to-sql": () => import("@tool/sqlite-to-sql/page"),

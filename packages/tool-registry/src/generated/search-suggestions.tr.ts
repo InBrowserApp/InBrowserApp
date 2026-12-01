@@ -2563,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "image",
+    name: "Sprite Sayfası Paketleme ve Bölme",
+    slug: "sprite-sheet-tool",
+  },
+  {
     category: "developer",
     name: "SQL Biçimlendirici ve Linter",
     slug: "sql-formatter-and-linter",

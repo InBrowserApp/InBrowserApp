@@ -1,0 +1,4 @@
+{
+  "name": "Sprite-Sheet erstellen und aufteilen",
+  "description": "Erstelle ein PNG-Sprite-Sheet mit Atlas-JSON oder teile ein Sheet nach Raster oder Koordinaten auf. Behalte die Originalgröße der Sprites bei und lade die ZIP-Datei im Browser herunter."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Sprite Sheet Packer & Splitter",
+  "description": "Build a PNG sprite sheet and atlas JSON, or slice one by grid or coordinates. Pack sprites at their original size and download a ZIP locally."
+}

@@ -2563,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "image",
+    name: "Créer et découper une feuille de sprites",
+    slug: "sprite-sheet-tool",
+  },
+  {
     category: "developer",
     name: "Formateur et linter SQL",
     slug: "sql-formatter-and-linter",
