@@ -94,32 +94,55 @@ describe("printer test page UI", () => {
   })
 
   it("cancels rendering when settings change and shows the new result", async () => {
-    const oldRender = Promise.withResolvers<void>()
+    let rejectRender!: (reason: Error) => void
+    const oldRender = new Promise<void>((_resolve, reject) => {
+      rejectRender = reject
+    })
     mocks.render.mockReturnValueOnce({
-      promise: oldRender.promise,
+      promise: oldRender,
       cancel: mocks.cancel,
     })
     const { paper } = launch()
     await waitFor(() => expect(mocks.render).toHaveBeenCalledOnce())
     fireEvent.change(paper, { target: { value: "letter" } })
     expect(mocks.cancel).toHaveBeenCalledOnce()
-    await act(async () => oldRender.reject(new Error("Cancelled")))
+    await act(async () => rejectRender(new Error("Cancelled")))
     await screen.findByRole("img", { name: messages.preview })
     expect(screen.queryByText(messages.previewFailed)).toBeNull()
   })
 
-  it("ignores an obsolete PDF generation", async () => {
-    const oldFile = Promise.withResolvers<Uint8Array>()
-    mocks.create.mockReturnValueOnce(oldFile.promise)
-    const { mode, download } = launch()
-    await waitFor(() => expect(mocks.create).toHaveBeenCalledOnce())
-    fireEvent.change(mode, { target: { value: "grayscale" } })
+  it("waits for the current PDF when the paper selection returns to A4", async () => {
+    const { paper, download } = launch()
     await screen.findByRole("img", { name: messages.preview })
-    await act(async () => oldFile.resolve(new Uint8Array([99])))
-    fireEvent.click(download)
-    expect(mocks.download.mock.calls[0]![1]).toBe(
-      "printer-test-page-a4-grayscale.pdf"
-    )
+    let resolveLetter!: (bytes: Uint8Array) => void
+    let resolveA4!: (bytes: Uint8Array) => void
+    mocks.create
+      .mockReturnValueOnce(
+        new Promise<Uint8Array>((resolve) => {
+          resolveLetter = resolve
+        })
+      )
+      .mockReturnValueOnce(
+        new Promise<Uint8Array>((resolve) => {
+          resolveA4 = resolve
+        })
+      )
+
+    fireEvent.change(paper, { target: { value: "letter" } })
+    await waitFor(() => expect(mocks.create).toHaveBeenCalledTimes(2))
+    fireEvent.change(paper, { target: { value: "a4" } })
+    expect(download.disabled).toBe(true)
+    expect(screen.queryByRole("img", { name: messages.preview })).toBeNull()
+    await waitFor(() => expect(mocks.create).toHaveBeenCalledTimes(3))
+
+    await act(async () => resolveLetter(new Uint8Array([99])))
+    expect(download.disabled).toBe(true)
     expect(mocks.open).toHaveBeenCalledOnce()
+    await act(async () => resolveA4(new Uint8Array([42])))
+    await screen.findByRole("img", { name: messages.preview })
+    fireEvent.click(download)
+    const [file, name] = mocks.download.mock.calls[0]!
+    expect(name).toBe("printer-test-page-a4-color.pdf")
+    expect([...new Uint8Array(await file.arrayBuffer())]).toEqual([42])
   })
 })

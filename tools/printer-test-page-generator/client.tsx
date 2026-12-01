@@ -15,9 +15,14 @@ import type English from "./messages/en.json"
 const selectClass =
   "min-h-11 w-full rounded-lg border border-input bg-background px-3 text-sm focus-visible:outline-2 focus-visible:outline-ring"
 
-type Result = {
+type Settings = {
   paper: Paper
   mode: PrintMode
+}
+
+type Result = {
+  settings: Settings
+  title: string
   bytes: Uint8Array<ArrayBuffer> | null
 }
 
@@ -29,12 +34,20 @@ export default function PrinterTestPageGenerator({
   messages: typeof English
 }) {
   const id = useId()
-  const [paper, setPaper] = useState<Paper>("a4")
-  const [mode, setMode] = useState<PrintMode>("color")
+  const [hydrated, setHydrated] = useState(false)
+  const [settings, setSettings] = useState<Settings>({
+    paper: "a4",
+    mode: "color",
+  })
   const [result, setResult] = useState<Result>()
-  const [attempt, setAttempt] = useState(0)
-  const current =
-    result?.paper === paper && result.mode === mode ? result : undefined
+  const { paper, mode } = settings
+  // Returning to the same settings still starts a new generation.
+  const bytes =
+    result?.settings === settings && result.title === title
+      ? result.bytes
+      : undefined
+
+  useEffect(() => setHydrated(true), [])
 
   useEffect(() => {
     let active = true
@@ -43,10 +56,10 @@ export default function PrinterTestPageGenerator({
       try {
         const { createTestPage } = await import("./core/test-page")
         if (!active) return
-        const bytes = await createTestPage(paper, mode, title)
-        if (active) setResult({ paper, mode, bytes })
+        const bytes = await createTestPage(settings.paper, settings.mode, title)
+        if (active) setResult({ settings, title, bytes })
       } catch {
-        if (active) setResult({ paper, mode, bytes: null })
+        if (active) setResult({ settings, title, bytes: null })
       }
     }
 
@@ -54,12 +67,12 @@ export default function PrinterTestPageGenerator({
     return () => {
       active = false
     }
-  }, [paper, mode, title, attempt])
+  }, [settings, title])
 
   function download() {
-    if (!current?.bytes) return
+    if (!bytes) return
     downloadBlob(
-      new Blob([current.bytes], { type: "application/pdf" }),
+      new Blob([bytes], { type: "application/pdf" }),
       `printer-test-page-${paper}-${mode}.pdf`
     )
   }
@@ -68,16 +81,20 @@ export default function PrinterTestPageGenerator({
     <div className="grid items-start gap-4 lg:grid-cols-[16rem_minmax(0,1fr)]">
       <ToolPanelCard className="h-auto">
         <ToolPanelCardContent className="gap-4">
-          <div className="grid grid-cols-2 gap-3 lg:grid-cols-1">
+          <fieldset
+            disabled={!hydrated}
+            className="grid min-w-0 grid-cols-2 gap-3 lg:grid-cols-1"
+          >
             <div className="min-w-0 space-y-1.5">
               <Label htmlFor={`${id}-paper`}>{m.paper}</Label>
               <select
                 id={`${id}-paper`}
                 className={selectClass}
                 value={paper}
-                onChange={(event) =>
-                  setPaper(event.currentTarget.value as Paper)
-                }
+                onChange={(event) => {
+                  const next = event.currentTarget.value as Paper
+                  setSettings((previous) => ({ ...previous, paper: next }))
+                }}
               >
                 <option value="a4">A4</option>
                 <option value="letter">{m.letter}</option>
@@ -89,16 +106,17 @@ export default function PrinterTestPageGenerator({
                 id={`${id}-mode`}
                 className={selectClass}
                 value={mode}
-                onChange={(event) =>
-                  setMode(event.currentTarget.value as PrintMode)
-                }
+                onChange={(event) => {
+                  const next = event.currentTarget.value as PrintMode
+                  setSettings((previous) => ({ ...previous, mode: next }))
+                }}
               >
                 <option value="color">{m.color}</option>
                 <option value="grayscale">{m.grayscale}</option>
               </select>
             </div>
-          </div>
-          {current?.bytes === null ? (
+          </fieldset>
+          {bytes === null ? (
             <div className="space-y-2">
               <p role="alert" className="text-sm text-destructive">
                 {m.generationFailed}
@@ -107,10 +125,7 @@ export default function PrinterTestPageGenerator({
                 type="button"
                 variant="outline"
                 className="min-h-11"
-                onClick={() => {
-                  setResult(undefined)
-                  setAttempt((previous) => previous + 1)
-                }}
+                onClick={() => setSettings((previous) => ({ ...previous }))}
               >
                 {m.retry}
               </Button>
@@ -119,7 +134,7 @@ export default function PrinterTestPageGenerator({
             <Button
               type="button"
               className="h-auto min-h-11 w-fit max-w-full text-start whitespace-normal"
-              disabled={!current?.bytes}
+              disabled={!bytes}
               onClick={download}
             >
               <Download aria-hidden="true" data-icon="inline-start" />
@@ -130,14 +145,10 @@ export default function PrinterTestPageGenerator({
         </ToolPanelCardContent>
       </ToolPanelCard>
       <div className="flex min-h-32 items-center justify-center rounded-xl border bg-muted/30 p-3 sm:p-4">
-        {current?.bytes ? (
-          <PrintPreview
-            key={`${paper}-${mode}`}
-            bytes={current.bytes}
-            messages={m}
-          />
+        {bytes ? (
+          <PrintPreview bytes={bytes} messages={m} />
         ) : (
-          current === undefined && (
+          bytes === undefined && (
             <p role="status" className="text-sm text-muted-foreground">
               {m.preparing}
             </p>
