@@ -1,0 +1,4 @@
+{
+  "name": "Comparador de OpenAPI",
+  "description": "Compare duas especificações OpenAPI 3 em YAML ou JSON. Encontre endpoints, webhooks e esquemas adicionados, removidos ou modificados e veja os valores antes e depois no navegador."
+}

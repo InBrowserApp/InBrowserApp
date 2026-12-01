@@ -45173,6 +45173,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "openapi-diff",
+    category: "developer",
+    icon: "split",
+    tags: [
+      "openapi",
+      "swagger",
+      "api",
+      "diff",
+      "compare",
+      "changes",
+      "yaml",
+      "json",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة مواصفات OpenAPI",
+        description:
+          "قارن مواصفتين لـ OpenAPI 3 بصيغة YAML أو JSON. اعرف نقاط النهاية وخطافات الويب والمخططات التي أُضيفت أو حُذفت أو عُدّلت، واعرض القيم قبل التغيير وبعده في متصفحك.",
+      },
+      de: {
+        name: "OpenAPI-Diff",
+        description:
+          "Vergleiche zwei OpenAPI-3-Spezifikationen im YAML- oder JSON-Format. Sieh direkt im Browser, welche Endpunkte, Webhooks und Schemas hinzugefügt, entfernt oder geändert wurden und wie sich die Werte unterscheiden.",
+      },
+      en: {
+        name: "OpenAPI Diff",
+        description:
+          "Compare two OpenAPI 3 specifications in YAML or JSON. Find added, removed, and modified endpoints, webhooks, and schemas, with before and after values in your browser.",
+      },
+      es: {
+        name: "Comparador de especificaciones OpenAPI",
+        description:
+          "Compara dos especificaciones OpenAPI 3 en YAML o JSON. Detecta endpoints, webhooks y esquemas añadidos, eliminados o modificados y consulta los valores anteriores y nuevos en el navegador.",
+      },
+      fr: {
+        name: "Comparateur OpenAPI",
+        description:
+          "Comparez deux spécifications OpenAPI 3 en YAML ou JSON. Repérez les points de terminaison, webhooks et schémas ajoutés, supprimés ou modifiés, et consultez les valeurs avant et après dans votre navigateur.",
+      },
+      he: {
+        name: "השוואת מפרטי OpenAPI",
+        description:
+          "השוו שני מפרטי OpenAPI 3 בפורמט YAML או JSON. בדקו אילו נקודות קצה, Webhooks וסכמות נוספו, הוסרו או השתנו, והציגו את הערכים לפני השינוי ואחריו בדפדפן.",
+      },
+      hi: {
+        name: "OpenAPI डिफ़ टूल",
+        description:
+          "YAML या JSON में लिखे दो OpenAPI 3 विनिर्देशों की तुलना करें। देखें कि कौन-से एंडपॉइंट, वेबहुक और स्कीमा जुड़े, हटे या बदले। बदलाव से पहले और बाद के मान ब्राउज़र में देखें।",
+      },
+      id: {
+        name: "Pembanding OpenAPI",
+        description:
+          "Bandingkan dua spesifikasi OpenAPI 3 dalam format YAML atau JSON. Temukan endpoint, webhook, dan skema yang ditambahkan, dihapus, atau diubah, lalu lihat nilai sebelum dan sesudah di browser.",
+      },
+      it: {
+        name: "Confronto di specifiche OpenAPI",
+        description:
+          "Confronta due specifiche OpenAPI 3 in formato YAML o JSON. Trova endpoint, webhook e schemi aggiunti, rimossi o modificati e consulta i valori prima e dopo nel browser.",
+      },
+      ja: {
+        name: "OpenAPI 差分比較",
+        description:
+          "YAML や JSON の OpenAPI 3 仕様書をブラウザで比較。エンドポイント、Webhook、スキーマの追加・削除・変更を見つけ、変更前後の値を確認できます。",
+      },
+      ko: {
+        name: "OpenAPI 변경 사항 비교",
+        description:
+          "YAML 또는 JSON 형식의 OpenAPI 3 명세 두 개를 비교하세요. 브라우저에서 추가, 삭제, 수정된 엔드포인트, 웹훅, 스키마와 변경 전후 값을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Perbandingan Perubahan OpenAPI",
+        description:
+          "Bandingkan dua spesifikasi OpenAPI 3 dalam YAML atau JSON. Cari titik akhir, webhook dan skema yang ditambah, dibuang atau diubah, serta nilai sebelum dan selepas perubahan dalam pelayar anda.",
+      },
+      nl: {
+        name: "OpenAPI-vergelijker",
+        description:
+          "Vergelijk twee OpenAPI 3-specificaties in YAML of JSON. Vind toegevoegde, verwijderde en gewijzigde eindpunten, webhooks en schema’s en bekijk de oude en nieuwe waarden in je browser.",
+      },
+      no: {
+        name: "Sammenligning av OpenAPI-spesifikasjoner",
+        description:
+          "Sammenlign to OpenAPI 3-spesifikasjoner i YAML- eller JSON-format. Finn endepunkter, webhooks og skjemaer som er lagt til, fjernet eller endret, og se verdiene før og etter i nettleseren.",
+      },
+      pl: {
+        name: "Porównanie specyfikacji OpenAPI",
+        description:
+          "Porównaj dwie specyfikacje OpenAPI 3 w formacie YAML lub JSON. Zobacz dodane, usunięte i zmienione punkty końcowe, webhooki i schematy oraz ich wartości przed zmianą i po niej.",
+      },
+      pt: {
+        name: "Comparador de OpenAPI",
+        description:
+          "Compare duas especificações OpenAPI 3 em YAML ou JSON. Encontre endpoints, webhooks e esquemas adicionados, removidos ou modificados e veja os valores antes e depois no navegador.",
+      },
+      ru: {
+        name: "Сравнение спецификаций OpenAPI",
+        description:
+          "Сравните две спецификации OpenAPI 3 в формате YAML или JSON. Найдите добавленные, удалённые и изменённые эндпоинты, вебхуки и схемы и посмотрите значения до и после изменений прямо в браузере.",
+      },
+      sv: {
+        name: "OpenAPI-jämförelse",
+        description:
+          "Jämför två OpenAPI 3-specifikationer i YAML eller JSON. Hitta tillagda, borttagna och ändrade slutpunkter, webhooks och scheman. Se värdena före och efter i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือเปรียบเทียบ OpenAPI",
+        description:
+          "เปรียบเทียบข้อกำหนด OpenAPI 3 สองฉบับในรูปแบบ YAML หรือ JSON ค้นหาเอนด์พอยต์ เว็บฮุก และสคีมาที่เพิ่ม ลบ หรือแก้ไข พร้อมดูค่าก่อนและหลังการเปลี่ยนแปลงในเบราว์เซอร์",
+      },
+      tr: {
+        name: "OpenAPI Belirtim Karşılaştırıcısı",
+        description:
+          "YAML veya JSON biçimindeki iki OpenAPI 3 belirtimini karşılaştırın. Uç nokta, webhook ve şemalardaki eklemeleri, kaldırmaları ve değişiklikleri önceki ve sonraki değerleriyle tarayıcınızda inceleyin.",
+      },
+      vi: {
+        name: "So sánh thay đổi OpenAPI",
+        description:
+          "So sánh hai đặc tả OpenAPI 3 ở định dạng YAML hoặc JSON. Xem các endpoint, webhook và schema được thêm, xóa hoặc sửa cùng giá trị trước và sau thay đổi ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "OpenAPI 变更对比",
+        description:
+          "对比两份 YAML 或 JSON 格式的 OpenAPI 3 规范，在浏览器中查看新增、删除和修改的端点、Webhook 和 Schema，以及变更前后的值。",
+      },
+      "zh-TW": {
+        name: "OpenAPI 變更比較",
+        description:
+          "在瀏覽器中比較兩份 YAML 或 JSON 格式的 OpenAPI 3 規格，找出新增、移除或修改的端點、Webhook 與結構描述，並檢視變更前後的值。",
+      },
+    },
+  },
+  {
     slug: "openapi-to-typescript-converter",
     category: "developer",
     icon: "braces",

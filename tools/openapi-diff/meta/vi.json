@@ -1,0 +1,4 @@
+{
+  "name": "So sánh thay đổi OpenAPI",
+  "description": "So sánh hai đặc tả OpenAPI 3 ở định dạng YAML hoặc JSON. Xem các endpoint, webhook và schema được thêm, xóa hoặc sửa cùng giá trị trước và sau thay đổi ngay trong trình duyệt."
+}

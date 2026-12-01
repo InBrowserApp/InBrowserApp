@@ -32478,6 +32478,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "openapi-diff",
+    language: "ar",
+  },
+  {
+    slug: "openapi-diff",
+    language: "de",
+  },
+  {
+    slug: "openapi-diff",
+    language: "en",
+  },
+  {
+    slug: "openapi-diff",
+    language: "es",
+  },
+  {
+    slug: "openapi-diff",
+    language: "fr",
+  },
+  {
+    slug: "openapi-diff",
+    language: "he",
+  },
+  {
+    slug: "openapi-diff",
+    language: "hi",
+  },
+  {
+    slug: "openapi-diff",
+    language: "id",
+  },
+  {
+    slug: "openapi-diff",
+    language: "it",
+  },
+  {
+    slug: "openapi-diff",
+    language: "ja",
+  },
+  {
+    slug: "openapi-diff",
+    language: "ko",
+  },
+  {
+    slug: "openapi-diff",
+    language: "ms",
+  },
+  {
+    slug: "openapi-diff",
+    language: "nl",
+  },
+  {
+    slug: "openapi-diff",
+    language: "no",
+  },
+  {
+    slug: "openapi-diff",
+    language: "pl",
+  },
+  {
+    slug: "openapi-diff",
+    language: "pt",
+  },
+  {
+    slug: "openapi-diff",
+    language: "ru",
+  },
+  {
+    slug: "openapi-diff",
+    language: "sv",
+  },
+  {
+    slug: "openapi-diff",
+    language: "th",
+  },
+  {
+    slug: "openapi-diff",
+    language: "tr",
+  },
+  {
+    slug: "openapi-diff",
+    language: "vi",
+  },
+  {
+    slug: "openapi-diff",
+    language: "zh-CN",
+  },
+  {
+    slug: "openapi-diff",
+    language: "zh-TW",
+  },
+  {
     slug: "openapi-to-typescript-converter",
     language: "ar",
   },

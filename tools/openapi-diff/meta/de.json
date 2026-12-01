@@ -1,0 +1,4 @@
+{
+  "name": "OpenAPI-Diff",
+  "description": "Vergleiche zwei OpenAPI-3-Spezifikationen im YAML- oder JSON-Format. Sieh direkt im Browser, welche Endpunkte, Webhooks und Schemas hinzugefügt, entfernt oder geändert wurden und wie sich die Werte unterscheiden."
+}

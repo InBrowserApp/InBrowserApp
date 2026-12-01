@@ -1,0 +1,4 @@
+{
+  "name": "OpenAPI Belirtim Karşılaştırıcısı",
+  "description": "YAML veya JSON biçimindeki iki OpenAPI 3 belirtimini karşılaştırın. Uç nokta, webhook ve şemalardaki eklemeleri, kaldırmaları ve değişiklikleri önceki ve sonraki değerleriyle tarayıcınızda inceleyin."
+}

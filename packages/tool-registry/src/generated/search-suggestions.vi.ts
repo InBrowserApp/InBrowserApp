@@ -1769,6 +1769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "So sánh thay đổi OpenAPI",
+    slug: "openapi-diff",
+  },
+  {
+    category: "developer",
     name: "Bộ chuyển OpenAPI sang TypeScript",
     slug: "openapi-to-typescript-converter",
   },

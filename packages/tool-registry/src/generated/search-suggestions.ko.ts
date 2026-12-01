@@ -1769,6 +1769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "OpenAPI 변경 사항 비교",
+    slug: "openapi-diff",
+  },
+  {
+    category: "developer",
     name: "OpenAPI to TypeScript 변환기",
     slug: "openapi-to-typescript-converter",
   },

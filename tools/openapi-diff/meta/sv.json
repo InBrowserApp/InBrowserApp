@@ -1,0 +1,4 @@
+{
+  "name": "OpenAPI-jämförelse",
+  "description": "Jämför två OpenAPI 3-specifikationer i YAML eller JSON. Hitta tillagda, borttagna och ändrade slutpunkter, webhooks och scheman. Se värdena före och efter i webbläsaren."
+}

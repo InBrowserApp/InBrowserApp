@@ -1,0 +1,4 @@
+{
+  "name": "Perbandingan Perubahan OpenAPI",
+  "description": "Bandingkan dua spesifikasi OpenAPI 3 dalam YAML atau JSON. Cari titik akhir, webhook dan skema yang ditambah, dibuang atau diubah, serta nilai sebelum dan selepas perubahan dalam pelayar anda."
+}

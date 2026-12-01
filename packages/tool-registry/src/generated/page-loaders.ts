@@ -439,6 +439,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "odt-viewer": () => import("@tool/odt-viewer/page"),
   "ofd-to-pdf-converter": () => import("@tool/ofd-to-pdf-converter/page"),
   "ofd-viewer": () => import("@tool/ofd-viewer/page"),
+  "openapi-diff": () => import("@tool/openapi-diff/page"),
   "openapi-to-typescript-converter": () =>
     import("@tool/openapi-to-typescript-converter/page"),
   "openapi-viewer": () => import("@tool/openapi-viewer/page"),
