@@ -18,4 +18,6 @@ export const tool = defineTool({
     "mkv",
     "soft subtitles",
   ],
+  relatedGroups: ["video-subtitles", "speech-transcription"],
+  relatedTools: ["subtitle-converter", "audio-to-text"],
 })

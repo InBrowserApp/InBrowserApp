@@ -14,4 +14,6 @@ export const tool = defineTool({
     "pitch bend",
     "clock",
   ],
+  relatedGroups: ["midi-playback"],
+  relatedTools: ["midi-player", "midi-transposer"],
 })

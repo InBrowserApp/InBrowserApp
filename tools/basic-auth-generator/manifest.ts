@@ -14,4 +14,6 @@ export const tool = defineTool({
     "http",
     "network",
   ],
+  relatedGroups: ["basic-authentication"],
+  relatedTools: ["basic-auth-decoder"],
 })

@@ -14,4 +14,11 @@ export const tool = defineTool({
     "generator",
     "token",
   ],
+  relatedGroups: ["uuid"],
+  relatedTools: [
+    "uuid-validator",
+    "uuid-decoder",
+    "uuid-v4-bulk-generator",
+    "uuid-v7-generator",
+  ],
 })

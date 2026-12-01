@@ -14,4 +14,6 @@ export const tool = defineTool({
     "cleaner",
     "strip",
   ],
+  relatedGroups: ["image-metadata", "image-privacy"],
+  relatedTools: ["exif-viewer", "image-redactor"],
 })

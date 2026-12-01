@@ -11,4 +11,6 @@ export const tool = defineTool({
     "navigation",
     "offline",
   ],
+  relatedGroups: ["pdf-page-editing"],
+  relatedTools: ["pdf-viewer", "pdf-page-organizer", "pdf-merger"],
 })

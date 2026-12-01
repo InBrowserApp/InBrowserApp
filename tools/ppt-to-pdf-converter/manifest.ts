@@ -16,4 +16,6 @@ export const tool = defineTool({
     "presentation",
     "converter",
   ],
+  relatedGroups: ["ppt-presentation"],
+  relatedTools: ["ppt-viewer"],
 })

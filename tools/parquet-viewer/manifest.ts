@@ -15,4 +15,6 @@ export const tool = defineTool({
     "export",
     "offline",
   ],
+  relatedGroups: ["columnar-data"],
+  relatedTools: ["csv-to-parquet-converter", "csv-editor"],
 })

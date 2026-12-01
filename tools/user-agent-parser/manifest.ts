@@ -13,4 +13,6 @@ export const tool = defineTool({
     "os",
     "engine",
   ],
+  relatedGroups: ["web-request-inspection"],
+  relatedTools: ["cookie-parser", "url-parser-builder"],
 })

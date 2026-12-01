@@ -13,4 +13,6 @@ export const tool = defineTool({
     "attachment",
     "viewer",
   ],
+  relatedGroups: ["mailbox-files"],
+  relatedTools: ["mbox-viewer", "email-viewer"],
 })

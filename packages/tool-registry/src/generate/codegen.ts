@@ -41,7 +41,11 @@ export function createStaticPathsSource(
 export function createSearchIndexSource(
   manifests: readonly LoadedToolManifest[]
 ) {
-  const searchIndex = manifests.map(({ registryEntry }) => registryEntry)
+  const searchIndex = manifests.map(
+    ({
+      registryEntry: { relatedGroups: _groups, relatedTools: _tools, ...entry },
+    }) => entry
+  )
 
   return [
     `import type { ToolSearchIndexEntry } from "../types"`,

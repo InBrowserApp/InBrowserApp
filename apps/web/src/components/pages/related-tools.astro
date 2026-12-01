@@ -1,0 +1,66 @@
+---
+import { ChevronDown } from "@workspace/ui/icons"
+import RelatedToolList from "./related-tool-list.astro"
+
+import type { getRelatedToolLinks } from "@/lib/tool-pages"
+
+interface Props {
+  entries: ReturnType<typeof getRelatedToolLinks>
+  title: string
+  showMoreLabel: string
+  showFewerLabel: string
+}
+
+const { entries, title, showMoreLabel, showFewerLabel } = Astro.props
+const initialCount = 4
+const moreEntries = entries.slice(initialCount)
+---
+
+<section class="flex flex-col gap-4" aria-labelledby="related-tools-heading">
+  <h2 id="related-tools-heading" class="font-heading text-xl tracking-[var(--tracking-display)] sm:text-2xl">
+    {title}
+  </h2>
+  <div>
+    <RelatedToolList entries={entries.slice(0, initialCount)} />
+    {moreEntries.length > 0 && (
+      <details class="group border-t border-border/70">
+        <summary class="flex min-h-11 cursor-pointer list-none items-center gap-3 pe-4 text-sm font-medium text-muted-foreground hover:bg-muted/50 hover:text-foreground focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring [&::-webkit-details-marker]:hidden">
+          <ChevronDown aria-hidden="true" className="size-4 shrink-0 group-open:rotate-180 motion-safe:transition-transform" />
+          <span class="group-open:hidden">{showMoreLabel}</span>
+          <span class="hidden group-open:inline">{showFewerLabel}</span>
+        </summary>
+        <RelatedToolList entries={moreEntries} continued />
+      </details>
+    )}
+  </div>
+</section>
+
+<style>
+  details {
+    display: flex;
+    flex-direction: column;
+    reading-flow: flex-visual;
+  }
+
+  summary {
+    order: 1;
+  }
+
+  @supports (interpolate-size: allow-keywords) {
+    @media (prefers-reduced-motion: no-preference) {
+      details::details-content {
+        interpolate-size: allow-keywords;
+        min-block-size: 0;
+        block-size: 0;
+        overflow: clip;
+        transition:
+          block-size 180ms ease,
+          content-visibility 180ms allow-discrete;
+      }
+
+      details[open]::details-content {
+        block-size: auto;
+      }
+    }
+  }
+</style>

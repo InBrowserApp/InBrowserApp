@@ -18,4 +18,6 @@ export const tool = defineTool({
     "vorbis",
     "remux",
   ],
+  relatedGroups: ["video-track-extraction"],
+  relatedTools: ["video-frame-extractor", "audio-trimmer-merger"],
 })

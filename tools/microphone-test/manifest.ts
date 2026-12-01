@@ -12,4 +12,6 @@ export const tool = defineTool({
     "sound",
     "test",
   ],
+  relatedGroups: ["audio-recording"],
+  relatedTools: ["audio-recorder", "chromatic-tuner"],
 })

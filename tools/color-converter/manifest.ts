@@ -16,4 +16,6 @@ export const tool = defineTool({
     "cmyk",
     "css",
   ],
+  relatedGroups: ["web-colors"],
+  relatedTools: ["color-picker", "color-contrast-checker", "html-color-names"],
 })

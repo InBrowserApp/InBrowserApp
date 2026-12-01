@@ -15,4 +15,6 @@ export const tool = defineTool({
     "opus",
     "sound",
   ],
+  relatedGroups: ["audio-cleanup"],
+  relatedTools: ["audio-silence-remover", "audio-loudness-normalizer"],
 })

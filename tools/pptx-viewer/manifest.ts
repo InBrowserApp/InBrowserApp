@@ -19,4 +19,6 @@ export const tool = defineTool({
     "search",
     "offline",
   ],
+  relatedGroups: ["pptx-presentation"],
+  relatedTools: ["pptx-to-pdf-converter", "pptx-to-markdown-converter"],
 })

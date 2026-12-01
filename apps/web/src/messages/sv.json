@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "Verktyg läggs till — kom tillbaka snart.",
     "emptySearchTitle": "Inga matchande verktyg.",
     "emptySearchDescription": "Prova ett annat nyckelord eller rensa sökningen.",
+    "relatedToolsTitle": "Relaterade verktyg",
+    "showMoreRelatedTools": "Visa fler relaterade verktyg",
+    "showFewerRelatedTools": "Visa färre verktyg",
     "categories": {
       "3d-cad": "3D och CAD",
       "audio": "Ljud",

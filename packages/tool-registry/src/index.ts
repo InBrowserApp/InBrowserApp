@@ -2,6 +2,7 @@
 export { toolRegistry, toolRegistryBySlug } from "./generated/registry"
 export { toolSearchIndex } from "./generated/search-index"
 export { toolStaticPaths } from "./generated/static-paths"
+export { createRelatedToolIndex } from "./related-tools"
 export type {
   ToolRegistryArtifactPaths,
   ToolRegistryEntry,

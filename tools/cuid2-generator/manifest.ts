@@ -14,4 +14,6 @@ export const tool = defineTool({
     "slug",
     "security",
   ],
+  relatedGroups: ["unique-identifiers"],
+  relatedTools: ["nanoid-generator", "ulid-generator", "uuid-v4-generator"],
 })

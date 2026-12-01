@@ -14,4 +14,6 @@ export const tool = defineTool({
     "offline",
     "document",
   ],
+  relatedGroups: ["fb2-ebook"],
+  relatedTools: ["fb2-to-epub-converter", "fb2-to-pdf-converter"],
 })

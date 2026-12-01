@@ -12,4 +12,6 @@ export const tool = defineTool({
     "crypto",
     "authentication",
   ],
+  relatedGroups: ["argon2-password-hashing"],
+  relatedTools: ["argon2-hash-password", "password-strength-checker"],
 })

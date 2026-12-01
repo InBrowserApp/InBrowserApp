@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "Инструменты добавляются — загляните позже.",
     "emptySearchTitle": "Нет подходящих инструментов.",
     "emptySearchDescription": "Попробуйте другое ключевое слово или очистите поиск.",
+    "relatedToolsTitle": "Связанные инструменты",
+    "showMoreRelatedTools": "Показать больше связанных инструментов",
+    "showFewerRelatedTools": "Показать меньше инструментов",
     "categories": {
       "3d-cad": "3D и CAD",
       "audio": "Аудио",

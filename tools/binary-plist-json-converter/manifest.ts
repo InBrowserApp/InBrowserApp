@@ -11,4 +11,6 @@ export const tool = defineTool({
     "apple",
     "converter",
   ],
+  relatedGroups: ["binary-data-formats"],
+  relatedTools: ["json-formatter", "cbor-messagepack-converter"],
 })

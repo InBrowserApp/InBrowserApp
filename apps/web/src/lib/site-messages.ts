@@ -60,6 +60,9 @@ type SiteMessageCatalog = Readonly<{
     emptyRegistryDescription: string
     emptySearchTitle: string
     emptySearchDescription: string
+    relatedToolsTitle: string
+    showMoreRelatedTools: string
+    showFewerRelatedTools: string
     categories: Readonly<Record<string, string>>
   }>
   categoryPages: Readonly<{

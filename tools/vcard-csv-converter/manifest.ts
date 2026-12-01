@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["spreadsheet"],
   icon: "arrow-left-right",
   tags: ["vcard", "vcf", "csv", "contacts", "address book", "converter"],
+  relatedGroups: ["vcard-contacts"],
+  relatedTools: ["vcard-generator", "vcf-merger"],
 })

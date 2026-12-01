@@ -14,4 +14,6 @@ export const tool = defineTool({
     "wav",
     "mp3",
   ],
+  relatedGroups: ["audio-channels"],
+  relatedTools: ["stereo-to-mono", "audio-trimmer-merger"],
 })

@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "Er worden tools toegevoegd — kom snel terug.",
     "emptySearchTitle": "Geen overeenkomende tools.",
     "emptySearchDescription": "Probeer een ander trefwoord of wis de zoekopdracht.",
+    "relatedToolsTitle": "Gerelateerde tools",
+    "showMoreRelatedTools": "Meer gerelateerde tools tonen",
+    "showFewerRelatedTools": "Minder tools tonen",
     "categories": {
       "3d-cad": "3D en CAD",
       "audio": "Audio",

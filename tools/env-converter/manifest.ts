@@ -13,4 +13,6 @@ export const tool = defineTool({
     "config",
     "devops",
   ],
+  relatedGroups: ["configuration-formats"],
+  relatedTools: ["yaml-to-json-converter", "toml-to-json-converter"],
 })

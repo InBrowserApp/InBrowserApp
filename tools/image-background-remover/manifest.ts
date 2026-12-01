@@ -10,4 +10,6 @@ export const tool = defineTool({
     "product photo",
     "portrait",
   ],
+  relatedGroups: ["image-composition"],
+  relatedTools: ["image-cropper", "image-to-png-converter"],
 })

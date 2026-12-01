@@ -12,4 +12,6 @@ export const tool = defineTool({
     "esp32",
     "hex",
   ],
+  relatedGroups: ["device-inspection"],
+  relatedTools: ["usb-device-inspector", "hid-report-viewer"],
 })

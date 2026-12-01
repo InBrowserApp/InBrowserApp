@@ -13,4 +13,6 @@ export const tool = defineTool({
     "flatten",
     "converter",
   ],
+  relatedGroups: ["spreadsheet-data"],
+  relatedTools: ["xlsx-viewer", "json-to-csv-converter"],
 })

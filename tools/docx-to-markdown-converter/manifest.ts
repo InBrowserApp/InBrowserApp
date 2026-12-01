@@ -14,4 +14,10 @@ export const tool = defineTool({
     "export",
     "local",
   ],
+  relatedGroups: ["word-document"],
+  relatedTools: [
+    "microsoft-word-viewer",
+    "microsoft-word-to-pdf-converter",
+    "docx-to-epub-converter",
+  ],
 })

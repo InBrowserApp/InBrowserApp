@@ -1,9 +1,13 @@
-import { toolRegistryBySlug } from "@workspace/tool-registry"
+import {
+  createRelatedToolIndex,
+  toolRegistryBySlug,
+} from "@workspace/tool-registry"
 import { toolPageLoaders } from "@workspace/tool-registry/page-loaders"
 
 import {
   DEFAULT_SITE_LANGUAGE,
   isSupportedSiteLanguage,
+  localizePath,
   resolveLocalizedAssetLanguage,
 } from "./site"
 
@@ -20,6 +24,11 @@ type LoadedToolPageData = Readonly<{
   tool: ToolRegistryEntry
 }>
 
+const relatedToolsBySlug = createRelatedToolIndex(
+  Object.values(toolRegistryBySlug)
+)
+const MAX_RELATED_TOOLS = 12
+
 function getToolBySlug(slug: string) {
   const registry = toolRegistryBySlug as Record<string, ToolRegistryEntry>
   return slug in registry ? registry[slug] : null
@@ -32,12 +41,9 @@ function getAvailableToolLanguages(locales: Record<string, ToolMeta>) {
 }
 
 function loadToolMeta(tool: ToolRegistryEntry, language: SiteLanguage) {
-  const availableLanguages = Object.keys(tool.locales).sort((left, right) =>
-    left.localeCompare(right)
-  )
   const resolvedLanguage = resolveLocalizedAssetLanguage(
     language,
-    availableLanguages,
+    getAvailableToolLanguages(tool.locales),
     DEFAULT_SITE_LANGUAGE
   )
   const meta =
@@ -53,6 +59,21 @@ function loadToolMeta(tool: ToolRegistryEntry, language: SiteLanguage) {
     language: resolvedLanguage,
     meta,
   }
+}
+
+function getRelatedToolLinks(slug: string, language: SiteLanguage) {
+  return (relatedToolsBySlug.get(slug) ?? [])
+    .slice(0, MAX_RELATED_TOOLS)
+    .map((target) => {
+      const tool = toolRegistryBySlug[target]
+      const { language: targetLanguage, meta } = loadToolMeta(tool, language)
+
+      return {
+        ...meta,
+        icon: tool.icon,
+        href: localizePath(`/tools/${target}`, targetLanguage),
+      }
+    })
 }
 
 async function loadToolPage(slug: string) {
@@ -89,4 +110,4 @@ async function loadToolPageData(
   }
 }
 
-export { loadToolPageData }
+export { getRelatedToolLinks, loadToolPageData }

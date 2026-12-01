@@ -12,4 +12,6 @@ export const tool = defineTool({
     "identifier",
     "generator",
   ],
+  relatedGroups: ["uuid"],
+  relatedTools: ["uuid-v5-generator", "uuid-validator"],
 })

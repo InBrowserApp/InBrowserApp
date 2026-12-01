@@ -13,4 +13,6 @@ export const tool = defineTool({
     "mime type",
     "preview",
   ],
+  relatedGroups: ["data-uris"],
+  relatedTools: ["file-to-data-uri-converter"],
 })

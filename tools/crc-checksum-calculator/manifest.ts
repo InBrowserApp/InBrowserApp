@@ -12,4 +12,6 @@ export const tool = defineTool({
     "text",
     "error-detection",
   ],
+  relatedGroups: ["checksums"],
+  relatedTools: ["adler32-hash-text-or-file", "xxhash-xxh32-hash-text-or-file"],
 })

@@ -13,4 +13,10 @@ export const tool = defineTool({
     "file",
     "text",
   ],
+  relatedGroups: ["sha-3-hashes"],
+  relatedTools: [
+    "sha3-256-hash-text-or-file",
+    "sha3-512-hash-text-or-file",
+    "sha3-384-hash-text-or-file",
+  ],
 })

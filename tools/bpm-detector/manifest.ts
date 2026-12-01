@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["music"],
   icon: "activity",
   tags: ["audio", "bpm", "tempo", "beat", "rhythm", "music", "song", "dj"],
+  relatedGroups: ["music-practice"],
+  relatedTools: ["metronome", "audio-spectrum-analyzer"],
 })

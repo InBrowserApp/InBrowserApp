@@ -13,4 +13,6 @@ export const tool = defineTool({
     "animated-webp",
     "awebp",
   ],
+  relatedGroups: ["animated-image-creation"],
+  relatedTools: ["gif-maker", "apng-maker"],
 })

@@ -12,4 +12,6 @@ export const tool = defineTool({
     "cents",
     "A440",
   ],
+  relatedGroups: ["music-practice"],
+  relatedTools: ["metronome", "microphone-test"],
 })

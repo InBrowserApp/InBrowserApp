@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "工具正在添加中，请稍后再来。",
     "emptySearchTitle": "没有匹配的工具。",
     "emptySearchDescription": "试试其他关键词，或清除搜索。",
+    "relatedToolsTitle": "相关工具",
+    "showMoreRelatedTools": "查看更多相关工具",
+    "showFewerRelatedTools": "收起相关工具",
     "categories": {
       "3d-cad": "3D 与 CAD",
       "audio": "音频",

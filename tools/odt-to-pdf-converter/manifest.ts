@@ -13,4 +13,6 @@ export const tool = defineTool({
     "document",
     "converter",
   ],
+  relatedGroups: ["odt"],
+  relatedTools: ["odt-viewer"],
 })

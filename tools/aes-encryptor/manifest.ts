@@ -15,4 +15,6 @@ export const tool = defineTool({
     "file",
     "offline",
   ],
+  relatedGroups: ["aes-encryption"],
+  relatedTools: ["aes-decryptor"],
 })

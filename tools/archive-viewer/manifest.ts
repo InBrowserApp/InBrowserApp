@@ -16,4 +16,6 @@ export const tool = defineTool({
     "viewer",
     "offline",
   ],
+  relatedGroups: ["archive-files"],
+  relatedTools: ["7z-to-zip-converter", "rar-to-zip-converter", "zip-creator"],
 })

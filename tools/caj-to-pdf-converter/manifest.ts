@@ -14,4 +14,6 @@ export const tool = defineTool({
     "document",
     "offline",
   ],
+  relatedGroups: ["caj"],
+  relatedTools: ["caj-viewer"],
 })

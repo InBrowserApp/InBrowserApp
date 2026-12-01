@@ -13,4 +13,6 @@ export const tool = defineTool({
     "ebook",
     "converter",
   ],
+  relatedGroups: ["chm"],
+  relatedTools: ["chm-viewer"],
 })

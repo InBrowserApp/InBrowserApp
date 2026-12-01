@@ -12,4 +12,9 @@ export const tool = defineTool({
     "abcjs",
     "abc viewer",
   ],
+  relatedGroups: ["abc-notation"],
+  relatedTools: [
+    "abc-notation-to-midi-converter",
+    "abc-notation-to-image-converter",
+  ],
 })

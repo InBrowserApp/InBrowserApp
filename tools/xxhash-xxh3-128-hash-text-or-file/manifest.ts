@@ -15,4 +15,10 @@ export const tool = defineTool({
     "fast",
     "seed",
   ],
+  relatedGroups: ["xxhash"],
+  relatedTools: [
+    "xxhash-xxh3-64-hash-text-or-file",
+    "xxhash-xxh64-hash-text-or-file",
+    "xxhash-xxh32-hash-text-or-file",
+  ],
 })

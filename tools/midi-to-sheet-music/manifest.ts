@@ -14,4 +14,6 @@ export const tool = defineTool({
     "quantization",
     "print score",
   ],
+  relatedGroups: ["midi-notation"],
+  relatedTools: ["midi-to-musicxml-converter", "midi-player"],
 })

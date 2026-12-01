@@ -11,4 +11,9 @@ export const tool = defineTool({
     "radix",
     "developer tools",
   ],
+  relatedGroups: ["number-bases"],
+  relatedTools: [
+    "base16-encoder",
+    "uuid-base64-hex-decimal-octal-binary-converter",
+  ],
 })

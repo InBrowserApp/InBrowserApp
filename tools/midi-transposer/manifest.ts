@@ -14,4 +14,6 @@ export const tool = defineTool({
     "speed",
     "pitch",
   ],
+  relatedGroups: ["midi-playback"],
+  relatedTools: ["midi-player", "midi-to-sheet-music"],
 })

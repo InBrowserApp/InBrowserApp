@@ -59,6 +59,10 @@ type ToolDefinition = Readonly<{
   secondaryCategories?: readonly ToolCategory[]
   icon: ToolIcon
   tags?: readonly string[]
+  /** Task groups whose members can recommend one another. */
+  relatedGroups?: readonly string[]
+  /** Tool slugs to recommend first, in display order. */
+  relatedTools?: readonly string[]
 }>
 
 type ToolManifest = ToolDefinition

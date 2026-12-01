@@ -13,4 +13,9 @@ export const tool = defineTool({
     "text",
     "fast",
   ],
+  relatedGroups: ["fast-noncryptographic-hashes"],
+  relatedTools: [
+    "xxhash-xxh3-64-hash-text-or-file",
+    "murmurhash3-x64-128-hash-text-or-file",
+  ],
 })

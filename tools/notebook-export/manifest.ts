@@ -13,4 +13,6 @@ export const tool = defineTool({
     "export",
     "converter",
   ],
+  relatedGroups: ["notebook-document"],
+  relatedTools: ["notebook-viewer", "ipynb-to-pdf-converter"],
 })

@@ -12,4 +12,6 @@ export const tool = defineTool({
     "characteristics",
     "notifications",
   ],
+  relatedGroups: ["device-inspection"],
+  relatedTools: ["usb-device-inspector", "hid-report-viewer"],
 })

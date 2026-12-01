@@ -17,12 +17,19 @@ const toolMetaSchema = z.object({
   description: z.string().trim().min(1),
 })
 
+const uniqueSlugListSchema = z
+  .array(toolSlugSchema)
+  .refine((slugs) => new Set(slugs).size === slugs.length, "must be unique")
+  .optional()
+
 const toolDefinitionSchema = z
   .object({
     category: toolSlugSchema,
     secondaryCategories: z.array(toolSlugSchema).optional(),
     icon: toolSlugSchema,
     tags: toolStringListSchema.optional(),
+    relatedGroups: uniqueSlugListSchema,
+    relatedTools: uniqueSlugListSchema,
   })
   .refine(
     ({ category, secondaryCategories = [] }) =>

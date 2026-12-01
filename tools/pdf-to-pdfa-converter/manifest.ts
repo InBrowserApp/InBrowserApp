@@ -12,4 +12,6 @@ export const tool = defineTool({
     "validation",
     "converter",
   ],
+  relatedGroups: ["pdf-output"],
+  relatedTools: ["pdf-viewer", "pdf-info-viewer", "pdf-compressor"],
 })

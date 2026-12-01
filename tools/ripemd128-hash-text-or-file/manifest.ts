@@ -4,4 +4,10 @@ export const tool = defineTool({
   category: "crypto",
   icon: "lock",
   tags: ["hash", "ripemd128", "checksum", "security", "file", "text", "crypto"],
+  relatedGroups: ["ripemd-hashes"],
+  relatedTools: [
+    "ripemd160-hash-text-or-file",
+    "ripemd256-hash-text-or-file",
+    "ripemd320-hash-text-or-file",
+  ],
 })

@@ -171,6 +171,8 @@ function buildRegistryEntry(
     icon: manifest.icon,
     tags: manifest.tags ?? [],
     locales: catalogs,
+    relatedGroups: manifest.relatedGroups?.map((group) => group.trim()),
+    relatedTools: manifest.relatedTools?.map((slug) => slug.trim()),
   }
 }
 
@@ -184,6 +186,37 @@ function buildStaticPaths(
       slug: source.directoryName,
       language,
     }))
+}
+
+export function assertRelatedToolDeclarations(
+  tools: readonly Pick<
+    ToolRegistryEntry,
+    "slug" | "relatedGroups" | "relatedTools"
+  >[]
+) {
+  const slugs = new Set(tools.map(({ slug }) => slug))
+  const issues: string[] = []
+
+  for (const tool of tools) {
+    const source = `tools/${tool.slug}/manifest.ts`
+    if (!tool.relatedGroups?.length && !tool.relatedTools?.length) {
+      issues.push(
+        `${source}: add a relatedGroups entry or a relatedTools entry.`
+      )
+    }
+
+    for (const target of tool.relatedTools ?? []) {
+      if (target === tool.slug) {
+        issues.push(`${source} (relatedTools): a tool cannot recommend itself.`)
+      } else if (!slugs.has(target)) {
+        issues.push(`${source} (relatedTools): unknown tool "${target}".`)
+      }
+    }
+  }
+
+  if (issues.length > 0) {
+    throw new ToolContractError("Invalid related tool declarations.", issues)
+  }
 }
 
 export async function loadToolManifests(
@@ -217,6 +250,10 @@ export async function loadToolManifests(
       staticPaths: buildStaticPaths(source, catalogs),
     })
   }
+
+  assertRelatedToolDeclarations(
+    manifests.map(({ registryEntry }) => registryEntry)
+  )
 
   return manifests.sort((left, right) =>
     left.registryEntry.slug.localeCompare(right.registryEntry.slug)

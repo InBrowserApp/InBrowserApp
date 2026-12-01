@@ -16,4 +16,6 @@ export const tool = defineTool({
     "converter",
     "offline",
   ],
+  relatedGroups: ["sqlite-data"],
+  relatedTools: ["sqlite-viewer", "sqlite-to-sql", "csv-editor"],
 })

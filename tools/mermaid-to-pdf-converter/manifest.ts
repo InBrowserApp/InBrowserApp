@@ -14,4 +14,6 @@ export const tool = defineTool({
     "flowchart",
     "print",
   ],
+  relatedGroups: ["mermaid-diagram"],
+  relatedTools: ["mermaid-previewer", "mermaid-to-image-converter"],
 })

@@ -12,4 +12,6 @@ export const tool = defineTool({
     "variant",
     "timestamp",
   ],
+  relatedGroups: ["uuid"],
+  relatedTools: ["uuid-validator", "uuid-v1-v6-converter"],
 })

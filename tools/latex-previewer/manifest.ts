@@ -4,4 +4,6 @@ export const tool = defineTool({
   category: "document",
   icon: "file-text",
   tags: ["latex", "tex", "math", "document", "preview", "viewer"],
+  relatedGroups: ["math-notation", "typeset-document-preview"],
+  relatedTools: ["typst-viewer", "typst-to-pdf-converter"],
 })

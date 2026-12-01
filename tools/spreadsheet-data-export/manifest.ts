@@ -18,4 +18,6 @@ export const tool = defineTool({
     "export",
     "local",
   ],
+  relatedGroups: ["spreadsheet-data"],
+  relatedTools: ["xlsx-viewer", "csv-editor", "csv-to-json-converter"],
 })

@@ -13,4 +13,6 @@ export const tool = defineTool({
     "editor",
     "viewer",
   ],
+  relatedGroups: ["file-inspection"],
+  relatedTools: ["file-type-detector", "cbor-messagepack-converter"],
 })

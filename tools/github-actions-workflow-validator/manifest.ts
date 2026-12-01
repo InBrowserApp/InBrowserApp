@@ -13,4 +13,6 @@ export const tool = defineTool({
     "ci",
     "devops",
   ],
+  relatedGroups: ["configuration-validation"],
+  relatedTools: ["gitignore-generator", "yaml-to-json-converter"],
 })

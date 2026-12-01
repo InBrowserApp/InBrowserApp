@@ -1,6 +1,8 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
+  relatedGroups: ["coordinate-conversion"],
+  relatedTools: ["epsg-coordinate-transformer"],
   category: "geo",
   icon: "compass",
   tags: [

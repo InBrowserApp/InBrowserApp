@@ -12,4 +12,9 @@ export const tool = defineTool({
     "webp",
     "animated-webp",
   ],
+  relatedGroups: ["animated-image-conversion"],
+  relatedTools: [
+    "gif-to-animated-webp-converter",
+    "animated-webp-to-apng-converter",
+  ],
 })

@@ -13,4 +13,6 @@ export const tool = defineTool({
     "base64",
     "converter",
   ],
+  relatedGroups: ["binary-data-formats"],
+  relatedTools: ["binary-plist-json-converter", "hex-editor"],
 })

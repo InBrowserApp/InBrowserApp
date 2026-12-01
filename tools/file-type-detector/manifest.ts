@@ -12,4 +12,6 @@ export const tool = defineTool({
     "hex",
     "offline",
   ],
+  relatedGroups: ["file-inspection"],
+  relatedTools: ["mime-type-lookup", "hex-editor", "archive-viewer"],
 })

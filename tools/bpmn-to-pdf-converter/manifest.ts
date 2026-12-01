@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["pdf"],
   icon: "file-text",
   tags: ["bpmn", "pdf", "vector", "process", "workflow", "xml", "svg", "print"],
+  relatedGroups: ["bpmn"],
+  relatedTools: ["bpmn-viewer"],
 })

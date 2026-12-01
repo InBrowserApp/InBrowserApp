@@ -17,4 +17,6 @@ export const tool = defineTool({
     "security",
     "web",
   ],
+  relatedGroups: ["jwt"],
+  relatedTools: ["jwt-signer"],
 })

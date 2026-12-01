@@ -11,4 +11,6 @@ export const tool = defineTool({
     "pixel diff",
     "screenshot",
   ],
+  relatedGroups: ["image-inspection"],
+  relatedTools: ["image-viewer", "image-histogram"],
 })

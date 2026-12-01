@@ -1,6 +1,8 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
+  relatedGroups: ["public-key-inspection"],
+  relatedTools: ["ssh-public-key-fingerprint"],
   category: "network",
   icon: "lock",
   tags: [

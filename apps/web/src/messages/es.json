@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "Se están añadiendo herramientas — vuelve pronto.",
     "emptySearchTitle": "No hay herramientas coincidentes.",
     "emptySearchDescription": "Prueba con otra palabra clave o borra la búsqueda.",
+    "relatedToolsTitle": "Herramientas relacionadas",
+    "showMoreRelatedTools": "Mostrar más herramientas relacionadas",
+    "showFewerRelatedTools": "Mostrar menos herramientas",
     "categories": {
       "3d-cad": "3D y CAD",
       "audio": "Audio",

@@ -12,4 +12,6 @@ export const tool = defineTool({
     "time ordered",
     "developer tools",
   ],
+  relatedGroups: ["uuid"],
+  relatedTools: ["uuid-decoder", "uuid-v1-generator", "uuid-v6-generator"],
 })

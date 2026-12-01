@@ -12,4 +12,10 @@ export const tool = defineTool({
     "editable",
     "converter",
   ],
+  relatedGroups: ["epub-reading"],
+  relatedTools: [
+    "microsoft-word-viewer",
+    "epub-reader",
+    "docx-to-epub-converter",
+  ],
 })

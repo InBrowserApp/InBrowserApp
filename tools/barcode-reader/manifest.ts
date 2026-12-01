@@ -14,4 +14,6 @@ export const tool = defineTool({
     "camera",
     "offline",
   ],
+  relatedGroups: ["barcode"],
+  relatedTools: ["barcode-generator", "qr-code-reader"],
 })

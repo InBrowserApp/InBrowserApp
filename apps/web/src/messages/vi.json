@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "Các công cụ đang được thêm vào — vui lòng quay lại sau.",
     "emptySearchTitle": "Không tìm thấy công cụ phù hợp.",
     "emptySearchDescription": "Hãy thử từ khóa khác hoặc xóa tìm kiếm.",
+    "relatedToolsTitle": "Công cụ liên quan",
+    "showMoreRelatedTools": "Hiện thêm công cụ liên quan",
+    "showFewerRelatedTools": "Hiện ít công cụ hơn",
     "categories": {
       "3d-cad": "3D và CAD",
       "audio": "Âm thanh",

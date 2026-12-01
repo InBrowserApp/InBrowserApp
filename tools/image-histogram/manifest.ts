@@ -13,4 +13,6 @@ export const tool = defineTool({
     "exposure",
     "clipping",
   ],
+  relatedGroups: ["image-color-analysis"],
+  relatedTools: ["image-palette-extractor", "image-comparator"],
 })

@@ -14,4 +14,6 @@ export const tool = defineTool({
     "binary",
     "web",
   ],
+  relatedGroups: ["base58-encoding"],
+  relatedTools: ["base58-encoder", "base64-encoder-decoder"],
 })

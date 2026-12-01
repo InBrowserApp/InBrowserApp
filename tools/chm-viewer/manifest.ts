@@ -12,4 +12,6 @@ export const tool = defineTool({
     "viewer",
     "reader",
   ],
+  relatedGroups: ["chm"],
+  relatedTools: ["chm-to-pdf-converter"],
 })

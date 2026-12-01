@@ -19,4 +19,6 @@ export const tool = defineTool({
     "srt",
     "vtt",
   ],
+  relatedGroups: ["speech-transcription"],
+  relatedTools: ["video-subtitle-generator", "audio-recorder"],
 })

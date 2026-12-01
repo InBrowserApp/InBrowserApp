@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["geo"],
   icon: "image",
   tags: ["image", "exif", "metadata", "photo", "camera", "gps", "privacy"],
+  relatedGroups: ["image-metadata"],
+  relatedTools: ["image-metadata-cleaner", "image-viewer"],
 })

@@ -134,6 +134,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用設定金鑰、QR 碼或 Google Authenticator 匯出資料，在瀏覽器中產生兩步驟驗證的一次性驗證碼。",
       },
     },
+    relatedGroups: ["authentication"],
+    relatedTools: ["qr-code-reader", "random-password-generator"],
   },
   {
     slug: "3d-model-comparison",
@@ -267,6 +269,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "並排比較 STL、OBJ、GLB 和 3MF 模型。以相同比例同步旋轉及縮放兩個模型，並檢查尺寸、三角面數和檔案大小。",
       },
     },
+    relatedGroups: ["mesh-inspection"],
+    relatedTools: ["mesh-inspector", "mesh-simplifier"],
   },
   {
     slug: "3d-printing-cost-calculator",
@@ -398,6 +402,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "根據線材用量、整卷價格、列印時間和用電情況估算 3D 列印成本，查看本次列印的總成本及平均每件成本。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["gcode-viewer", "stl-viewer"],
   },
   {
     slug: "3mf-to-stl-converter",
@@ -521,6 +527,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 3MF 模型轉換為二進位 STL。以毫米座標保留零件尺寸與建置位置，下載網格供 STL 工作流程使用。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "stl-to-3mf-converter"],
   },
   {
     slug: "3mf-viewer",
@@ -651,6 +659,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 3MF 檔案。檢查 3D 列印零件、擺放位置與可用顏色，並以毫米查看尺寸。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["3mf-to-stl-converter", "stl-viewer"],
   },
   {
     slug: "7z-to-zip-converter",
@@ -774,6 +784,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 7z 壓縮檔轉成 ZIP。無須上傳壓縮檔，即可保留資料夾結構和檔名並下載 ZIP。",
       },
     },
+    relatedGroups: ["archive-files"],
+    relatedTools: ["archive-viewer", "rar-to-zip-converter"],
   },
   {
     slug: "abc-notation-previewer",
@@ -905,6 +917,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "貼上 ABC 記譜文字或開啟 .abc 檔案，即時預覽樂譜。將樂譜下載為 PDF、PNG 或 SVG，並儲存可編輯的 ABC 原始文字。",
       },
     },
+    relatedGroups: ["abc-notation"],
+    relatedTools: [
+      "abc-notation-to-midi-converter",
+      "abc-notation-to-image-converter",
+    ],
   },
   {
     slug: "abc-notation-to-image-converter",
@@ -1037,6 +1054,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 ABC 記譜轉換成 PNG 或 SVG 樂譜圖片。貼上 ABC 文字或開啟 .abc 檔案，從曲集中選擇曲目並下載裁去空白邊緣的樂譜。",
       },
     },
+    relatedGroups: ["abc-notation"],
+    relatedTools: ["abc-notation-previewer", "abc-notation-to-midi-converter"],
   },
   {
     slug: "abc-notation-to-midi-converter",
@@ -1167,6 +1186,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 ABC 記譜轉換成 MIDI。貼上 ABC 文字或開啟 .abc 檔案，預覽並聆聽曲目，再下載 .mid 檔案或包含所選曲目的 ZIP。",
       },
     },
+    relatedGroups: ["abc-notation"],
+    relatedTools: ["abc-notation-previewer", "midi-player"],
   },
   {
     slug: "abc-notation-to-pdf-converter",
@@ -1299,6 +1320,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 ABC 記譜轉換成可列印的 PDF 樂譜。貼上 ABC 文字或開啟 .abc 檔案，從曲集中選擇曲目，並預覽 A4 或美式 Letter 頁面。",
       },
     },
+    relatedGroups: ["abc-notation", "music-score-pdf"],
+    relatedTools: ["musicxml-to-pdf-converter", "pdf-viewer"],
   },
   {
     slug: "adler32-hash-text-or-file",
@@ -1430,6 +1453,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 Adler-32 校驗和。計算快速校驗值，用於資料完整性驗證與錯誤偵測",
       },
     },
+    relatedGroups: ["checksums"],
+    relatedTools: ["crc-checksum-calculator", "xxhash-xxh32-hash-text-or-file"],
   },
   {
     slug: "aes-decryptor",
@@ -1564,6 +1589,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用原始密碼或原始十六進位金鑰，解密來自 InBrowser.App 的 AES JSON 封套。",
       },
     },
+    relatedGroups: ["aes-encryption"],
+    relatedTools: ["aes-encryptor"],
   },
   {
     slug: "aes-encryptor",
@@ -1698,6 +1725,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用由密碼衍生的金鑰或原始十六進位金鑰，在瀏覽器中以 AES-GCM、AES-CBC 或 AES-CTR 加密文字或檔案。",
       },
     },
+    relatedGroups: ["aes-encryption"],
+    relatedTools: ["aes-decryptor"],
   },
   {
     slug: "ai-image-upscaler",
@@ -1829,6 +1858,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 AI 將圖片解析度提高至 2 倍或 4 倍。在瀏覽器中放大 JPG、PNG 和 WebP 圖片，比較結果並下載為 PNG，無須上傳。",
       },
     },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-resizer", "image-comparator"],
   },
   {
     slug: "animated-avif-converter",
@@ -1952,6 +1983,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中互相轉換動態 AVIF、GIF、APNG 和動態 WebP。選擇輸出格式、預覽動畫並下載。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: ["gif-to-animated-webp-converter", "apng-maker"],
   },
   {
     slug: "animated-webp-maker",
@@ -2084,6 +2117,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將圖片合成動態 WebP。可調整影格順序、每個影格的顯示時間和循環次數，匯出時保留透明度。",
       },
     },
+    relatedGroups: ["animated-image-creation"],
+    relatedTools: ["gif-maker", "apng-maker"],
   },
   {
     slug: "animated-webp-to-apng-converter",
@@ -2207,6 +2242,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將動態 WebP 轉為動態 PNG（APNG），保留影格播放時間、循環設定和透明度，預覽後即可下載。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: [
+      "apng-to-animated-webp-converter",
+      "animated-webp-to-gif-converter",
+    ],
   },
   {
     slug: "animated-webp-to-gif-converter",
@@ -2338,6 +2378,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將動態 WebP 轉為 GIF。保留影格時間和循環設定，播放預覽後即可下載，無需上傳檔案。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: [
+      "gif-to-animated-webp-converter",
+      "animated-webp-to-apng-converter",
+    ],
   },
   {
     slug: "apk-manifest-viewer",
@@ -2469,6 +2514,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 Android APK 並檢視 AndroidManifest.xml。查看套件名稱、版本、SDK 級別、宣告的權限，以及解碼後的 XML。",
       },
     },
+    relatedGroups: ["mobile-app-inspection"],
+    relatedTools: ["ipa-metadata-viewer", "archive-viewer"],
   },
   {
     slug: "apng-maker",
@@ -2592,6 +2639,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將圖片合成 APNG 動畫。可調整影格順序、每個影格的顯示時間和循環次數，匯出時保留透明度。",
       },
     },
+    relatedGroups: ["animated-image-creation"],
+    relatedTools: ["gif-maker", "animated-webp-maker"],
   },
   {
     slug: "apng-to-animated-webp-converter",
@@ -2715,6 +2764,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將動態 PNG（.png 或 .apng）轉為動態 WebP，保留影格播放時間、循環設定和透明度，預覽後即可下載。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: ["animated-webp-to-apng-converter", "apng-to-gif-converter"],
   },
   {
     slug: "apng-to-gif-converter",
@@ -2838,6 +2889,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將動態 PNG（.apng 或 .png）轉為 GIF。保留影格時間和循環設定，預覽後即可下載，無需上傳檔案。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: ["gif-to-apng-converter", "apng-to-animated-webp-converter"],
   },
   {
     slug: "archive-viewer",
@@ -2973,6 +3026,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 7z、RAR、ZIP、TAR、GZIP、Zstandard 等格式。瀏覽資料夾、預覽項目，並下載個別檔案。",
       },
     },
+    relatedGroups: ["archive-files"],
+    relatedTools: [
+      "7z-to-zip-converter",
+      "rar-to-zip-converter",
+      "zip-creator",
+    ],
   },
   {
     slug: "argon2-hash-password",
@@ -3096,6 +3155,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中產生編碼後的 Argon2 密碼雜湊，可設定演算法、記憶體、迭代次數、平行度、鹽值，以及選用的秘密值",
       },
     },
+    relatedGroups: ["argon2-password-hashing"],
+    relatedTools: [
+      "argon2-hash-password-verifier",
+      "password-strength-checker",
+    ],
   },
   {
     slug: "argon2-hash-password-verifier",
@@ -3227,6 +3291,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "驗證密碼是否符合已編碼的 Argon2 雜湊字串。會在你的瀏覽器本機執行，並支援選用的 pepper/secret 驗證。",
       },
     },
+    relatedGroups: ["argon2-password-hashing"],
+    relatedTools: ["argon2-hash-password", "password-strength-checker"],
   },
   {
     slug: "ascii-art-generator",
@@ -3350,6 +3416,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用多種 figlet 字型將文字轉換為 ASCII 藝術。輸入文字或短語，選擇字型，然後複製結果。",
       },
     },
+    relatedGroups: ["text-art"],
+    relatedTools: ["case-converter"],
   },
   {
     slug: "asciidoc-to-html-converter",
@@ -3473,6 +3541,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 ADOC 或 AsciiDoc 文件轉換為獨立的 HTML 檔案，保留可選取的文字與內嵌圖片，並提供安全預覽。檔案不會上傳。",
       },
     },
+    relatedGroups: ["asciidoc"],
+    relatedTools: ["asciidoc-viewer", "asciidoc-to-pdf-converter"],
   },
   {
     slug: "asciidoc-to-pdf-converter",
@@ -3597,6 +3667,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將本機 ADOC 或 AsciiDoc 文件轉換為 PDF。預覽採用固定主題的 A4 圖片頁面，並下載結果，無須上傳檔案。",
       },
     },
+    relatedGroups: ["asciidoc"],
+    relatedTools: ["asciidoc-viewer", "asciidoc-to-html-converter"],
   },
   {
     slug: "asciidoc-viewer",
@@ -3720,6 +3792,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "閱讀本機 AsciiDoc 手冊與文章，提供大綱、閱讀大小調整及專注模式。檔案保留在您的裝置上。",
       },
     },
+    relatedGroups: ["asciidoc"],
+    relatedTools: ["asciidoc-to-html-converter", "asciidoc-to-pdf-converter"],
   },
   {
     slug: "audio-loudness-normalizer",
@@ -3852,6 +3926,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Podcast、音樂或廣播音訊的響度調整至目標 LUFS。在瀏覽器中比較響度和真峰值、預聽結果並下載 WAV。",
       },
     },
+    relatedGroups: ["audio-cleanup"],
+    relatedTools: ["audio-noise-reduction", "audio-trimmer-merger"],
   },
   {
     slug: "audio-noise-reduction",
@@ -3983,6 +4059,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "降低音訊中持續的嘶嘶聲和風扇噪音。在相同播放位置比較原始與降噪後的錄音，再下載 WAV。",
       },
     },
+    relatedGroups: ["audio-cleanup"],
+    relatedTools: ["audio-silence-remover", "audio-loudness-normalizer"],
   },
   {
     slug: "audio-recorder",
@@ -4102,6 +4180,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "在本機錄製麥克風音訊、預覽錄音，並下載檔案。",
       },
     },
+    relatedGroups: ["audio-recording"],
+    relatedTools: [
+      "microphone-test",
+      "audio-trimmer-merger",
+      "audio-noise-reduction",
+    ],
   },
   {
     slug: "audio-silence-remover",
@@ -4225,6 +4309,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "偵測並縮短 Podcast、訪談和語音錄音中的長時間靜音。調整靜音閾值、預聽剪輯結果，並在本機下載 WAV。",
       },
     },
+    relatedGroups: ["audio-cleanup"],
+    relatedTools: ["audio-noise-reduction", "audio-trimmer-merger"],
   },
   {
     slug: "audio-spectrum-analyzer",
@@ -4357,6 +4443,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "查看音訊檔案的頻譜。在對數或線性 FFT 圖表上查看以 Hz 表示的峰值頻率和以 dBFS 表示的電平，並在本機播放音訊。",
       },
     },
+    relatedGroups: ["audio-cleanup"],
+    relatedTools: ["audio-noise-reduction", "audio-loudness-normalizer"],
   },
   {
     slug: "audio-to-text",
@@ -4495,6 +4583,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將會議錄音、訪談和語音備忘錄轉成文字。編輯逐字稿，並匯出附時間戳記的 TXT、SRT 或 VTT。",
       },
     },
+    relatedGroups: ["speech-transcription"],
+    relatedTools: ["video-subtitle-generator", "audio-recorder"],
   },
   {
     slug: "audio-trimmer-merger",
@@ -4629,6 +4719,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "透過波形選取範圍裁剪音訊、排列片段、加入交叉淡化，並選擇匯出格式。所有處理都在瀏覽器中完成。",
       },
     },
+    relatedGroups: ["audio-cleanup"],
+    relatedTools: ["audio-silence-remover", "audio-loudness-normalizer"],
   },
   {
     slug: "azw3-to-pdf-converter",
@@ -4762,6 +4854,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將相容且未受保護的 Kindle AZW3 電子書轉成可選取文字的 PDF。可預覽章節和圖片、選擇紙張大小，再儲存檔案。",
       },
     },
+    relatedGroups: ["mobi-ebook"],
+    relatedTools: ["pdf-viewer", "pdf-to-epub-converter"],
   },
   {
     slug: "barcode-generator",
@@ -4885,6 +4979,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器內產生條碼（CODE128、EAN、UPC 等），可下載為 PNG / SVG / JPEG / WebP。",
       },
     },
+    relatedGroups: ["barcode"],
+    relatedTools: ["barcode-reader", "qr-code-generator"],
   },
   {
     slug: "barcode-reader",
@@ -5018,6 +5114,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從圖片檔或即時相機畫面解碼條碼與 QR Code，全程在瀏覽器中完成。",
       },
     },
+    relatedGroups: ["barcode"],
+    relatedTools: ["barcode-generator", "qr-code-reader"],
   },
   {
     slug: "base16-decoder",
@@ -5150,6 +5248,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Base16（Hex）文字或檔案解碼為原始位元組，用於檢視、測試和工具處理。",
       },
     },
+    relatedGroups: ["base16-encoding"],
+    relatedTools: ["base16-encoder", "base64-encoder-decoder"],
   },
   {
     slug: "base16-encoder",
@@ -5282,6 +5382,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將文字或檔案編碼為 Base16（Hex），用於資料傳輸、除錯和 Web 開發。",
       },
     },
+    relatedGroups: ["base16-encoding"],
+    relatedTools: ["base16-decoder", "base64-encoder-decoder"],
   },
   {
     slug: "base32-decoder",
@@ -5405,6 +5507,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Base32 文字或檔案解碼還原為原始資料，用於傳輸、儲存和整合。",
       },
     },
+    relatedGroups: ["base32-encoding"],
+    relatedTools: ["base32-encoder", "base64-encoder-decoder"],
   },
   {
     slug: "base32-encoder",
@@ -5528,6 +5632,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將文字或檔案編碼為 Base32，用於資料傳輸、儲存和 Web 開發。",
       },
     },
+    relatedGroups: ["base32-encoding"],
+    relatedTools: ["base32-decoder", "base64-encoder-decoder"],
   },
   {
     slug: "base58-decoder",
@@ -5661,6 +5767,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Base58 文字或檔案解碼還原為原始資料，用於傳輸、儲存和整合。",
       },
     },
+    relatedGroups: ["base58-encoding"],
+    relatedTools: ["base58-encoder", "base64-encoder-decoder"],
   },
   {
     slug: "base58-encoder",
@@ -5793,6 +5901,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將文字或檔案編碼為 Base58，用於資料傳輸、儲存和 Web 開發。",
       },
     },
+    relatedGroups: ["base58-encoding"],
+    relatedTools: ["base58-decoder", "base64-encoder-decoder"],
   },
   {
     slug: "base64-encoder-decoder",
@@ -5916,6 +6026,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中將純文字編碼為 Base64，或將 Base64 解碼回 Unicode 文字。",
       },
     },
+    relatedGroups: ["text-encoding"],
+    relatedTools: ["text-encoding-converter", "file-to-data-uri-converter"],
   },
   {
     slug: "base85-decoder",
@@ -6049,6 +6161,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Base85 文字或檔案解碼還原為原始資料，用於傳輸、儲存和整合。",
       },
     },
+    relatedGroups: ["base85-encoding"],
+    relatedTools: ["base85-encoder", "base64-encoder-decoder"],
   },
   {
     slug: "base85-encoder",
@@ -6182,6 +6296,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將文字或檔案編碼為 Base85，用於資料傳輸、儲存和 Web 開發。",
       },
     },
+    relatedGroups: ["base85-encoding"],
+    relatedTools: ["base85-decoder", "base64-encoder-decoder"],
   },
   {
     slug: "basic-auth-decoder",
@@ -6317,6 +6433,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "解碼 HTTP Basic Authorization 標頭，從 Base64 提取使用者名稱與密碼。用於除錯與 API 測試",
       },
     },
+    relatedGroups: ["basic-authentication"],
+    relatedTools: ["basic-auth-generator"],
   },
   {
     slug: "basic-auth-generator",
@@ -6450,6 +6568,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "透過將使用者名稱與密碼編碼為 Base64 來產生 HTTP Basic Authorization 標頭。快速建立用於 API 測試與開發的認證資料",
       },
     },
+    relatedGroups: ["basic-authentication"],
+    relatedTools: ["basic-auth-decoder"],
   },
   {
     slug: "batch-image-converter",
@@ -6593,6 +6713,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將多張 HEIC、PNG、TIFF、AVIF 等圖片一次轉為 JPG、PNG 或 WebP，並打包成 ZIP 下載。免費使用，無須上傳圖片。",
       },
     },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: ["image-to-webp-converter", "image-to-jpg-converter"],
   },
   {
     slug: "bcrypt-hash-password",
@@ -6724,6 +6846,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機產生 bcrypt 密碼 hash，可設定 cost、每次使用新的 salt，並輸出可直接複製到驗證系統的結果。",
       },
     },
+    relatedGroups: ["bcrypt-password-hashing"],
+    relatedTools: [
+      "bcrypt-hash-password-verifier",
+      "password-strength-checker",
+    ],
   },
   {
     slug: "bcrypt-hash-password-verifier",
@@ -6855,6 +6982,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中本機驗證純文字密碼是否符合 bcrypt 雜湊。適合用來偵錯驗證流程並檢查密碼遷移",
       },
     },
+    relatedGroups: ["bcrypt-password-hashing"],
+    relatedTools: ["bcrypt-hash-password", "password-strength-checker"],
   },
   {
     slug: "bibliography-converter",
@@ -6991,6 +7120,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "轉換 BibTeX、RIS 和 CSL JSON，找出可能重複的參考文獻，或產生 APA、MLA 或 Chicago 格式的參考文獻清單。可複製或下載結果。",
       },
     },
+    relatedGroups: ["bibliography-tools"],
+    relatedTools: ["isbn-validator", "random-isbn-generator"],
   },
   {
     slug: "bic-swift-validator",
@@ -7110,6 +7241,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "驗證 BIC/SWIFT 代碼並解析銀行、國家和分行資訊。",
       },
     },
+    relatedGroups: ["bank-identifiers"],
+    relatedTools: ["iban-validator"],
   },
   {
     slug: "bill-splitter",
@@ -7243,6 +7376,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "聚餐、搭車或團購都能用。支援平分帳單、指定金額或按比例分攤，還能複製每人應付明細。帳單無須上傳。",
       },
     },
+    relatedGroups: ["financial-calculators"],
+    relatedTools: ["compound-interest-calculator"],
   },
   {
     slug: "binary-plist-json-converter",
@@ -7373,6 +7508,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 Apple 二進位 .plist 檔案轉換成 JSON，或轉回 Plist。保留日期、位元組資料及大型整數，並複製或下載結果。",
       },
     },
+    relatedGroups: ["binary-data-formats"],
+    relatedTools: ["json-formatter", "cbor-messagepack-converter"],
   },
   {
     slug: "bip39-mnemonic-generator",
@@ -7500,6 +7637,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "在瀏覽器中產生、驗證與轉換 BIP39 助記詞。",
       },
     },
+    relatedGroups: ["secure-credentials"],
+    relatedTools: ["random-password-generator", "password-strength-checker"],
   },
   {
     slug: "blake2b-hash-text-or-file",
@@ -7632,6 +7771,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 BLAKE2b 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["blake-hashes"],
+    relatedTools: ["blake3-hash-text-or-file", "blake2s-hash-text-or-file"],
   },
   {
     slug: "blake2s-hash-text-or-file",
@@ -7764,6 +7905,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 BLAKE2s 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["blake-hashes"],
+    relatedTools: ["blake3-hash-text-or-file", "blake2b-hash-text-or-file"],
   },
   {
     slug: "blake3-hash-text-or-file",
@@ -7887,6 +8030,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 BLAKE3 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["blake-hashes"],
+    relatedTools: ["blake2b-hash-text-or-file", "blake2s-hash-text-or-file"],
   },
   {
     slug: "bluetooth-le-explorer",
@@ -8018,6 +8163,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中連接藍牙低功耗裝置。瀏覽 GATT 服務、以十六進位或文字讀取特性值，並記錄通知。",
       },
     },
+    relatedGroups: ["device-inspection"],
+    relatedTools: ["usb-device-inspector", "hid-report-viewer"],
   },
   {
     slug: "bpm-detector",
@@ -8142,6 +8289,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "偵測歌曲或音訊循環的速度，以每分鐘拍數表示。比較一半和兩倍的 BPM，播放原始音訊並複製估計值。",
       },
     },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["metronome", "audio-spectrum-analyzer"],
   },
   {
     slug: "bpmn-to-pdf-converter",
@@ -8275,6 +8424,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 .bpmn 或 .xml 檔案，預覽 BPMN 流程圖並轉存為向量 PDF。支援原圖尺寸、A4 和 US Letter。",
       },
     },
+    relatedGroups: ["bpmn"],
+    relatedTools: ["bpmn-viewer"],
   },
   {
     slug: "bpmn-viewer",
@@ -8408,6 +8559,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中檢視 .bpmn 或 .xml 檔案中的 BPMN 2.0 流程圖。支援平移、縮放、配合視窗及下載 PDF 或 SVG。",
       },
     },
+    relatedGroups: ["bpmn"],
+    relatedTools: ["bpmn-to-pdf-converter"],
   },
   {
     slug: "business-days-calculator",
@@ -8531,6 +8684,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "統計日期之間的工作日，並依自訂週末與節假日進行工作日加減。",
       },
     },
+    relatedGroups: ["date-calculations"],
+    relatedTools: ["date-age-calculator", "random-date-generator"],
   },
   {
     slug: "caj-to-pdf-converter",
@@ -8664,6 +8819,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機將支援的 CAJ、KDH 與 NH 文件轉換為 PDF。預覽頁面並下載 PDF，無須上傳論文。",
       },
     },
+    relatedGroups: ["caj"],
+    relatedTools: ["caj-viewer"],
   },
   {
     slug: "caj-viewer",
@@ -8796,6 +8953,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "閱讀本機 CAJ、KDH 與 NH 論文，提供翻頁、縮圖、縮放功能，並可在有文字的部分進行搜尋。",
       },
     },
+    relatedGroups: ["caj"],
+    relatedTools: ["caj-to-pdf-converter"],
   },
   {
     slug: "camera",
@@ -8918,6 +9077,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "使用裝置相機在本機拍照、錄製短片，並下載結果。",
       },
     },
+    relatedGroups: ["camera-capture"],
+    relatedTools: ["webcam-test", "image-cropper"],
   },
   {
     slug: "case-converter",
@@ -9051,6 +9212,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在不同命名慣例之間轉換文字：camelCase、PascalCase、snake_case、kebab-case 等。",
       },
     },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["text-statistics", "text-line-sorter"],
   },
   {
     slug: "cb7-reader",
@@ -9174,6 +9337,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 CB7（7z）漫畫。可翻頁、透過縮圖跳頁、縮放圖片，以及由右至左閱讀。檔案會留在您的裝置上。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["cb7-to-pdf-converter", "comic-image-extractor"],
   },
   {
     slug: "cb7-to-pdf-converter",
@@ -9298,6 +9463,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 CB7 漫畫或內含漫畫圖片的 7z 壓縮檔轉成 PDF。預覽依資料夾和檔名排序的頁面，並直接在瀏覽器下載，保留圖片的原始比例。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["cb7-reader", "pdf-viewer", "comic-image-extractor"],
   },
   {
     slug: "cbor-messagepack-converter",
@@ -9430,6 +9597,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 JSON 轉換為 CBOR 或 MessagePack，協助 API 除錯。解碼 Hex、Base64、Base64URL 或二進位檔案，並在瀏覽器本機複製或下載結果。",
       },
     },
+    relatedGroups: ["binary-data-formats"],
+    relatedTools: ["binary-plist-json-converter", "hex-editor"],
   },
   {
     slug: "cbr-reader",
@@ -9553,6 +9722,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 CBR（RAR）漫畫。可翻頁、透過縮圖跳頁、縮放圖片，以及由右至左閱讀。檔案會留在您的裝置上。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: [
+      "cbr-to-cbz-converter",
+      "cbr-to-pdf-converter",
+      "comic-image-extractor",
+    ],
   },
   {
     slug: "cbr-to-cbz-converter",
@@ -9676,6 +9851,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 CBR 漫畫或內含漫畫圖片的 RAR 壓縮檔轉成 CBZ。重新打包成 ZIP 格式，保留原始頁面圖片、閱讀順序與 ComicInfo.xml。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["cbz-reader", "cbr-reader", "cbz-to-epub-converter"],
   },
   {
     slug: "cbr-to-pdf-converter",
@@ -9800,6 +9977,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中將 CBR 漫畫轉成 PDF，保留頁面順序和圖片比例。可先預覽再下載，無須上傳檔案。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["cbr-reader", "pdf-viewer", "cbr-to-cbz-converter"],
   },
   {
     slug: "cbz-reader",
@@ -9923,6 +10102,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "閱讀本機 CBZ 漫畫，支援自然頁面排序、縮圖、縮放、符合頁面與寬度，以及由左至右或由右至左閱讀。檔案會留在您的裝置上。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: [
+      "cbz-to-pdf-converter",
+      "comic-image-extractor",
+      "cbz-to-epub-converter",
+    ],
   },
   {
     slug: "cbz-to-epub-converter",
@@ -10055,6 +10240,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 CBZ、CBR 漫畫或內含漫畫圖片的 ZIP、RAR 壓縮檔轉成固定版面 EPUB。保留頁面順序與圖片比例，並以第一張圖片作為封面。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["epub-reader", "cbz-reader", "epub-validator"],
   },
   {
     slug: "cbz-to-pdf-converter",
@@ -10179,6 +10366,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 CBZ 漫畫依頁面自然順序轉換為 PDF。保留圖片比例、預覽結果並下載，無須上傳漫畫。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["cbz-reader", "pdf-viewer", "comic-image-extractor"],
   },
   {
     slug: "certificate-public-key-parser",
@@ -10311,6 +10500,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "解析 PEM、DER 或 base64 DER 形式的 X.509 憑證與公開金鑰。直接在瀏覽器本機檢視主體、簽發者、有效日期、指紋、擴充欄位與金鑰詳細資訊。",
       },
     },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["csr-generator"],
   },
   {
     slug: "chinese-text-converter",
@@ -10448,6 +10639,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器內將簡體轉繁體、繁體轉簡體。可選擇通用繁體、台灣字形（可一併轉換台灣用語）或香港字形。",
       },
     },
+    relatedGroups: ["chinese-text-tools"],
+    relatedTools: ["chinese-text-formatter", "chinese-to-pinyin"],
   },
   {
     slug: "chinese-text-formatter",
@@ -10579,6 +10772,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在漢字與拉丁字母或數字之間加空格，並整理中文標點周圍的空格。在瀏覽器中預覽並複製排版後的文字。",
       },
     },
+    relatedGroups: ["chinese-text-tools"],
+    relatedTools: ["chinese-text-converter", "chinese-to-pinyin"],
   },
   {
     slug: "chinese-to-pinyin",
@@ -10715,6 +10910,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上中文轉拼音，支援簡體字和繁體字。可選擇聲調符號、聲調數字或不帶聲調，並在瀏覽器中複製漢語拼音。",
       },
     },
+    relatedGroups: ["chinese-text-tools"],
+    relatedTools: ["chinese-text-converter", "chinese-text-formatter"],
   },
   {
     slug: "chinese-uppercase-number-converter",
@@ -10838,6 +11035,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "輸入金額即可轉成繁體國字大寫，例如 1,250 → 壹仟貳佰伍拾圓整。也可將國字大寫轉回數字，支援負數與最多兩位小數。",
       },
     },
+    relatedGroups: ["number-notation"],
+    relatedTools: ["roman-numeral-converter", "number-base-converter"],
   },
   {
     slug: "chm-to-pdf-converter",
@@ -10970,6 +11169,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "免費將 CHM 檔案轉成可搜尋的 PDF。預覽 Windows 說明檔、軟體手冊和 CHM 電子書，再儲存為可選取文字的 PDF。",
       },
     },
+    relatedGroups: ["chm"],
+    relatedTools: ["chm-viewer"],
   },
   {
     slug: "chm-viewer",
@@ -11101,6 +11302,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 CHM 檔案，透過目錄閱讀 Windows 說明檔、軟體手冊和 CHM 電子書，無須上傳或安裝。",
       },
     },
+    relatedGroups: ["chm"],
+    relatedTools: ["chm-to-pdf-converter"],
   },
   {
     slug: "chmod-calculator",
@@ -11224,6 +11427,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在數字 (755) 和符號 (rwxr-xr-x) 表示法之間轉換 Unix 檔案權限",
       },
     },
+    relatedGroups: ["file-permissions"],
+    relatedTools: ["tldr"],
   },
   {
     slug: "chromatic-tuner",
@@ -11355,6 +11560,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用麥克風為吉他、烏克麗麗或其他樂器調音。查看音名、頻率（Hz）和偏高或偏低的音分數，也能播放參考音。",
       },
     },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["metronome", "microphone-test"],
   },
   {
     slug: "cidr-parser",
@@ -11478,6 +11685,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "解析 CIDR 記號以獲取 IP 位址和網路的詳細資訊，支援 IPv4 和 IPv6 格式。立即獲取網路位址、廣播位址和可用 IP 範圍",
       },
     },
+    relatedGroups: ["ip-subnetting"],
+    relatedTools: ["ip-range-to-cidr-converter", "cidrs-merger-excluder"],
   },
   {
     slug: "cidrs-merger-excluder",
@@ -11601,6 +11810,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "合併 IPv4 與 IPv6 CIDR 區塊、扣除要排除的網路，並複製最精簡的結果 CIDR 清單。",
       },
     },
+    relatedGroups: ["ip-subnetting"],
+    relatedTools: ["cidr-parser", "ip-range-to-cidr-converter"],
   },
   {
     slug: "cityhash64-hash-text-or-file",
@@ -11733,6 +11944,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或上傳檔案產生 CityHash64 雜湊值，可選擇加入種子，用於重視效能的校驗和與快取鍵。",
       },
     },
+    relatedGroups: ["fast-noncryptographic-hashes"],
+    relatedTools: [
+      "xxhash-xxh3-64-hash-text-or-file",
+      "murmurhash3-x64-128-hash-text-or-file",
+    ],
   },
   {
     slug: "code-screenshot-generator",
@@ -11856,6 +12072,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生具語法醒目提示的程式碼截圖，並匯出為 SVG、PNG、JPEG、WebP 或 HTML。",
       },
     },
+    relatedGroups: ["code-presentation"],
+    relatedTools: ["prettier-code-formatter"],
   },
   {
     slug: "color-contrast-checker",
@@ -11987,6 +12205,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "檢查前景與背景顏色的 WCAG 對比度，包括一般與大字體的 AA/AAA 標準。",
       },
     },
+    relatedGroups: ["web-colors"],
+    relatedTools: ["color-picker", "color-converter"],
   },
   {
     slug: "color-converter",
@@ -12122,6 +12342,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在 HEX、RGB、HSL、HSV、HWB、LAB、LCH、CMYK 和 CSS 關鍵字格式之間轉換顏色。支援 Alpha 通道的即時雙向轉換。",
       },
     },
+    relatedGroups: ["web-colors"],
+    relatedTools: [
+      "color-picker",
+      "color-contrast-checker",
+      "html-color-names",
+    ],
   },
   {
     slug: "color-picker",
@@ -12245,6 +12471,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從螢幕或圖片取色，取樣像素並即時複製 HEX、RGB、HSL、HSV 與 CMYK 值。",
       },
     },
+    relatedGroups: ["web-colors"],
+    relatedTools: [
+      "color-converter",
+      "color-contrast-checker",
+      "html-color-names",
+    ],
   },
   {
     slug: "comic-image-extractor",
@@ -12380,6 +12612,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從 CBZ、CBR 或 CB7 漫畫檔擷取圖片。預覽並選取所需頁面，保留原始圖片或轉成 JPG，再直接在瀏覽器下載單張圖片或 ZIP。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["images-to-cbz-converter", "cbz-reader", "cbr-reader"],
   },
   {
     slug: "compound-interest-calculator",
@@ -12509,6 +12743,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "試算每月定期投入的複利成長。透過圖表和逐年明細，查看預估期末金額、累計投入與利息收益。",
       },
     },
+    relatedGroups: ["financial-calculators"],
+    relatedTools: ["bill-splitter"],
   },
   {
     slug: "cookie-parser",
@@ -12637,6 +12873,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "解析 Cookie 與 Set-Cookie 標頭為結構化 JSON，方便檢視。",
       },
     },
+    relatedGroups: ["web-request-inspection"],
+    relatedTools: ["url-parser-builder", "jwt-decoder-verifier"],
   },
   {
     slug: "crc-checksum-calculator",
@@ -12768,6 +13006,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 CRC 校驗和。比較常見的 CRC-8、CRC-16、CRC-24、CRC-32 和 CRC-64 變體，用於資料完整性檢查",
       },
     },
+    relatedGroups: ["checksums"],
+    relatedTools: [
+      "adler32-hash-text-or-file",
+      "xxhash-xxh32-hash-text-or-file",
+    ],
   },
   {
     slug: "credit-card-validator",
@@ -12888,6 +13131,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "使用 Luhn 演算法驗證信用卡號並識別卡品牌",
       },
     },
+    relatedGroups: ["financial-identifiers"],
+    relatedTools: ["iban-validator", "bic-swift-validator"],
   },
   {
     slug: "cron-expression-generator",
@@ -13011,6 +13256,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用視覺化控制項、預設與後續執行預覽，建立五欄位 cron 表達式。",
       },
     },
+    relatedGroups: ["cron-expressions"],
+    relatedTools: ["cron-expression-parser"],
   },
   {
     slug: "cron-expression-parser",
@@ -13134,6 +13381,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "解析、驗證並說明 cron 排程，包含欄位細節與即將執行的時間。",
       },
     },
+    relatedGroups: ["cron-expressions"],
+    relatedTools: ["cron-expression-generator"],
   },
   {
     slug: "csr-generator",
@@ -13270,6 +13519,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中產生 PKCS#10 憑證簽章請求。建立全新金鑰或匯入現有的 PKCS#8 私鑰，填寫 Subject 與 SAN 後即可下載 CSR。",
       },
     },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["certificate-public-key-parser"],
   },
   {
     slug: "css-box-shadow-generator",
@@ -13393,6 +13644,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生多層 CSS box-shadow，提供即時預覽、內陰影切換與精細參數控制。",
       },
     },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["color-picker", "css-gradient-generator"],
   },
   {
     slug: "css-gradient-generator",
@@ -13516,6 +13769,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "建立可拖曳色標的線性、放射與圓錐漸層，支援混合模式並輸出可直接使用的 CSS。",
       },
     },
+    relatedGroups: ["css-effects"],
+    relatedTools: [
+      "color-picker",
+      "color-converter",
+      "css-box-shadow-generator",
+    ],
   },
   {
     slug: "csv-editor",
@@ -13639,6 +13898,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在線上編輯 CSV 與 TSV 檔案。修改儲存格、排序及篩選資料列、調整欄順序，再以原格式下載。檔案只在瀏覽器內處理。",
       },
     },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-to-json-converter",
+      "csv-to-xlsx-converter",
+      "spreadsheet-data-export",
+    ],
   },
   {
     slug: "csv-excel-to-sqlite",
@@ -13774,6 +14039,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 CSV 與 Excel（.xlsx、.xls）檔案轉成一個 SQLite 資料庫。可預覽與重新命名資料表、下載 .sqlite 檔案，或在 SQLite 檢視器中查詢。",
       },
     },
+    relatedGroups: ["sqlite-data"],
+    relatedTools: ["sqlite-viewer", "sqlite-to-sql", "csv-editor"],
   },
   {
     slug: "csv-to-json-converter",
@@ -13898,6 +14165,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 CSV 轉為 JSON。貼上 CSV 或匯入檔案；調整選項（表頭、分隔符、裁剪 等），預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-csv"],
+    relatedTools: ["json-to-csv-converter", "csv-editor"],
   },
   {
     slug: "csv-to-parquet-converter",
@@ -14032,6 +14301,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 CSV 轉為 Apache Parquet。檢查並調整欄位型別、保留識別碼的前導零，再下載壓縮後的 Parquet 檔案。",
       },
     },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["parquet-viewer", "csv-editor"],
   },
   {
     slug: "csv-to-xlsx-converter",
@@ -14155,6 +14426,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 CSV 與 TSV 檔案轉換為 Excel。選擇分隔符號、編碼與標題列處理方式，並將識別碼及所有欄位保留為文字。",
       },
     },
+    relatedGroups: ["spreadsheet-conversion"],
+    relatedTools: ["xlsx-viewer", "csv-editor"],
   },
   {
     slug: "cuid2-generator",
@@ -14288,6 +14561,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器內產生安全、低碰撞的 CUID2 識別碼，支援自訂長度與批次數量。",
       },
     },
+    relatedGroups: ["unique-identifiers"],
+    relatedTools: ["nanoid-generator", "ulid-generator", "uuid-v4-generator"],
   },
   {
     slug: "curl-converter",
@@ -14405,6 +14680,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "將 cURL 命令轉換為多種語言與 HTTP 客戶端程式碼。",
       },
     },
+    relatedGroups: ["http-development"],
+    relatedTools: ["har-analyzer", "url-parser-builder"],
   },
   {
     slug: "current-network-time",
@@ -14528,6 +14805,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從網路取得目前時間，並與您的本機系統時間進行比較。檢視準確的網路時間並偵測任何時間差異。",
       },
     },
+    relatedGroups: ["clock-synchronization"],
+    relatedTools: ["time-zone-converter", "time-diff-calculator"],
   },
   {
     slug: "data-uri-to-file-converter",
@@ -14660,6 +14939,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Data URI 字串解碼為檔案，查看 MIME 類型與編碼並下載，離線可用。",
       },
     },
+    relatedGroups: ["data-uris"],
+    relatedTools: ["file-to-data-uri-converter"],
   },
   {
     slug: "date-age-calculator",
@@ -14783,6 +15064,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "計算兩個日期相差幾天、推算某日加減指定天數後的日期，並依出生日期算出截至今天的實足年齡。",
       },
     },
+    relatedGroups: ["date-calculations"],
+    relatedTools: ["business-days-calculator", "duration-calculator"],
   },
   {
     slug: "dead-pixel-test",
@@ -14906,6 +15189,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用白、黑、紅、綠、藍全螢幕測試畫面，檢查螢幕上的壞點、亮點和卡住的子像素。",
       },
     },
+    relatedGroups: ["display-tests"],
+    relatedTools: ["monitor-gradient-test", "refresh-rate-test"],
   },
   {
     slug: "device-information",
@@ -15029,6 +15314,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從目前裝置檢視瀏覽器、顯示器、硬體、網路、儲存空間與功能支援詳細資料，不需上傳任何內容。",
       },
     },
+    relatedGroups: ["device-diagnostics"],
+    relatedTools: ["keyboard-tester", "webcam-test"],
   },
   {
     slug: "dicom-viewer",
@@ -15163,6 +15450,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟本機 DICOM（.dcm、.dicom）影像，瀏覽 CT 和 MRI 切片、調整窗寬與窗位，並檢視 DICOM 標籤，無須上傳檔案。",
       },
     },
+    relatedGroups: ["medical-image-inspection"],
+    relatedTools: ["image-viewer"],
   },
   {
     slug: "djvu-to-pdf-converter",
@@ -15287,6 +15576,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 DjVu 或 DJV 格式的掃描書籍與文件轉成 PDF。保留原始版面和檔案中已有的可搜尋文字，確認預覽後即可下載。",
       },
     },
+    relatedGroups: ["djvu"],
+    relatedTools: ["djvu-viewer"],
   },
   {
     slug: "djvu-viewer",
@@ -15410,6 +15701,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上開啟並閱讀 .djvu 和 .djv 檔案。翻頁、跳至指定頁碼，並放大檢視掃描書籍和文件。檔案會留在您的裝置上。",
       },
     },
+    relatedGroups: ["djvu"],
+    relatedTools: ["djvu-to-pdf-converter"],
   },
   {
     slug: "dmarc-report-viewer",
@@ -15543,6 +15836,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中讀取 DMARC 彙總 XML 報告，查看寄件來源 IP、郵件數、SPF 和 DKIM 對齊結果及實際處理結果。",
       },
     },
+    relatedGroups: ["email-authentication"],
+    relatedTools: ["spf-record-validator", "dns-lookup"],
   },
   {
     slug: "dms-coordinate-converter",
@@ -15678,6 +15973,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將緯度與經度在十進位度（DD）和度分秒（DMS）之間雙向轉換，並複製任一格式的 GPS 座標。",
       },
     },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: ["epsg-coordinate-transformer"],
   },
   {
     slug: "dns-lookup",
@@ -15801,6 +16098,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "透過 DNS over HTTPS 解析器查詢 A、AAAA、CNAME、MX、TXT、NS、SOA、CAA、SRV、HTTPS 和 SVCB DNS 記錄。",
       },
     },
+    relatedGroups: ["dns-records"],
+    relatedTools: ["dns-zone-file-parser", "dnslink-generator-checker"],
   },
   {
     slug: "dns-zone-file-parser",
@@ -15933,6 +16232,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 BIND 格式的 DNS 區域檔案解析為可搜尋的記錄和 JSON，直接在瀏覽器中查看記錄名稱、類型、TTL、類別及資料。",
       },
     },
+    relatedGroups: ["dns-records"],
+    relatedTools: ["dns-lookup", "spf-record-validator"],
   },
   {
     slug: "dnslink-generator-checker",
@@ -16057,6 +16358,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為 IPFS CID 或 IPNS 名稱產生 DNSLink TXT 記錄。查詢公開 DNS 解析器的回應，並比對已發布的目標是否符合預期。",
       },
     },
+    relatedGroups: ["dns-records"],
+    relatedTools: ["dns-lookup", "ipfs-cid-calculator"],
   },
   {
     slug: "docker-compose-validator",
@@ -16187,6 +16490,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上驗證 compose.yaml 或 docker-compose.yml，找出 YAML 語法錯誤和無效的 Docker Compose 欄位，並顯示問題所在的行號與欄位位置。",
       },
     },
+    relatedGroups: ["container-configuration"],
+    relatedTools: [
+      "docker-run-to-compose-converter",
+      "kubernetes-yaml-validator",
+    ],
   },
   {
     slug: "docker-run-to-compose-converter",
@@ -16302,6 +16610,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "將 docker run 命令轉換為 docker-compose.yml 檔案。",
       },
     },
+    relatedGroups: ["container-configuration"],
+    relatedTools: ["docker-compose-validator"],
   },
   {
     slug: "docx-to-epub-converter",
@@ -16433,6 +16743,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 Microsoft Word DOCX 文件轉成可重排版面的 EPUB。保留可選取的文字、標題、清單、連結、表格與支援的插圖，並建立電子書目錄。",
       },
     },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "microsoft-word-to-pdf-converter",
+      "docx-to-markdown-converter",
+    ],
   },
   {
     slug: "docx-to-markdown-converter",
@@ -16566,6 +16882,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 Word 文件與範本轉換為 Markdown。預覽或複製文字，或下載 UTF-8 檔案，無須上傳文件。",
       },
     },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "microsoft-word-to-pdf-converter",
+      "docx-to-epub-converter",
+    ],
   },
   {
     slug: "duration-calculator",
@@ -16694,6 +17016,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "在任何時區，從基準時間加減 ISO 8601 時長，精確到毫秒。",
       },
     },
+    relatedGroups: ["time-calculations"],
+    relatedTools: ["time-diff-calculator", "date-age-calculator"],
   },
   {
     slug: "dwg-to-dxf-converter",
@@ -16818,6 +17142,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 AutoCAD DWG 圖面轉換為可下載的 ASCII DXF 檔案。轉換時保留支援的幾何圖形與圖層，圖面會留在你的裝置上。",
       },
     },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-viewer", "dwg-viewer"],
   },
   {
     slug: "dwg-viewer",
@@ -16951,6 +17277,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 AutoCAD DWG 圖面。可平移、縮放、顯示或隱藏 CAD 圖層，並將目前的 2D 視圖儲存為 PNG。檔案會留在你的裝置上。",
       },
     },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dwg-to-dxf-converter", "dxf-viewer"],
   },
   {
     slug: "dxf-to-pdf-converter",
@@ -17084,6 +17412,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 ASCII DXF 圖面轉換為向量 PDF。預覽圖面排在 A4、A3 或美規 Letter 紙張上的效果，並下載以便分享或列印。",
       },
     },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-viewer", "dwg-to-dxf-converter"],
   },
   {
     slug: "dxf-to-svg-converter",
@@ -17208,6 +17538,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 2D DXF 圖面轉換為 SVG。選擇圖層、預覽向量圖，並依圖面單位定義的比例匯出。",
       },
     },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-viewer", "dwg-to-dxf-converter"],
   },
   {
     slug: "dxf-viewer",
@@ -17341,6 +17673,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 2D DXF 圖面。平移、縮放並個別顯示或隱藏 CAD 圖層，以檢查模型空間的幾何圖形與標註。",
       },
     },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-to-svg-converter", "dxf-to-pdf-converter"],
   },
   {
     slug: "ebook-text-html-export",
@@ -17475,6 +17809,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 EPUB、MOBI/AZW3 及 FB2 書籍匯出為可讀取的文字或獨立 HTML。保留閱讀順序與支援的內容，無須上傳書籍。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "html-viewer", "epub-validator"],
   },
   {
     slug: "email-attachment-extractor",
@@ -17608,6 +17944,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從 EML、EMLX 或 MSG 郵件擷取附件，也可從 Gmail（Google 匯出）的 MBOX 檔案批次匯出附件。在瀏覽器中下載個別檔案或 ZIP。",
       },
     },
+    relatedGroups: ["email-files"],
+    relatedTools: [
+      "email-viewer",
+      "email-content-export",
+      "email-to-pdf-converter",
+    ],
   },
   {
     slug: "email-content-export",
@@ -17740,6 +18082,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 EML、EMLX 與 MSG 郵件匯出為離線 HTML 或 UTF-8 文字，包含可讀取的郵件標頭、本文與附件詳細資訊。在瀏覽器中預覽、複製及下載。",
       },
     },
+    relatedGroups: ["email-files"],
+    relatedTools: [
+      "email-viewer",
+      "email-attachment-extractor",
+      "email-to-pdf-converter",
+    ],
   },
   {
     slug: "email-to-pdf-converter",
@@ -17864,6 +18212,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 EML、EMLX 與 MSG 郵件轉換為 PDF，包含儲存的標頭、可讀取的本文、內嵌圖片與附件清單。在瀏覽器中預覽並下載。",
       },
     },
+    relatedGroups: ["email-files"],
+    relatedTools: ["email-viewer", "pdf-viewer", "email-attachment-extractor"],
   },
   {
     slug: "email-validator",
@@ -17980,6 +18330,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "驗證電子郵件地址，檢查語法、長度與網域。",
       },
     },
+    relatedGroups: ["email-test-data"],
+    relatedTools: ["test-email-address-generator"],
   },
   {
     slug: "email-viewer",
@@ -18113,6 +18465,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機閱讀 EML、EMLX 與 MSG 郵件檔案，檢視郵件標頭、HTML 或純文字內容、內嵌圖片及附件詳細資訊。",
       },
     },
+    relatedGroups: ["email-files"],
+    relatedTools: [
+      "email-attachment-extractor",
+      "email-content-export",
+      "email-to-pdf-converter",
+    ],
   },
   {
     slug: "env-converter",
@@ -18245,6 +18603,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 .env 檔案與 JSON 或 YAML 相互轉換，並檢查重複鍵名和引號問題。",
       },
     },
+    relatedGroups: ["configuration-formats"],
+    relatedTools: ["yaml-to-json-converter", "toml-to-json-converter"],
   },
   {
     slug: "epsg-coordinate-transformer",
@@ -18378,6 +18738,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在 WGS 84、Web Mercator、UTM 等 EPSG 座標參考系統之間轉換座標，並在複製結果前查看座標軸順序與單位。",
       },
     },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: ["dms-coordinate-converter"],
   },
   {
     slug: "epub-metadata-editor",
@@ -18501,6 +18863,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "編輯 EPUB 的書名、作者、語言、出版社、主題和簡介，或更換封面。無須上傳檔案即可下載編輯後的電子書。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "epub-validator"],
   },
   {
     slug: "epub-reader",
@@ -18624,6 +18988,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機閱讀 EPUB 書籍，支援章節導覽、目錄、可調整的文字大小及專注閱讀檢視。無須上傳。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: [
+      "epub-metadata-editor",
+      "epub-validator",
+      "epub-to-kepub-converter",
+    ],
   },
   {
     slug: "epub-to-kepub-converter",
@@ -18747,6 +19117,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 EPUB 轉成適用於 Kobo 的 KEPUB。保留文字、封面與目錄，並下載可匯入 Kobo 電子書閱讀器的 .kepub.epub 檔案。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "epub-validator"],
   },
   {
     slug: "epub-to-pdf-converter",
@@ -18879,6 +19251,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 EPUB 電子書轉成 PDF。預覽內容，選擇 A4、A5 或美式信紙，儲存後可選取和搜尋內文。無需上傳。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["pdf-viewer", "epub-reader", "pdf-to-epub-converter"],
   },
   {
     slug: "epub-to-word-converter",
@@ -19010,6 +19384,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 EPUB 轉成可編輯的 Word DOCX 文件。保留章節文字、標題、清單、表格、連結與支援的插圖。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "epub-reader",
+      "docx-to-epub-converter",
+    ],
   },
   {
     slug: "epub-validator",
@@ -19133,6 +19513,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "檢查 EPUB 2 和 EPUB 3 檔案中的出版錯誤與警告，找出相關檔案和行號，並下載報告。電子書會留在瀏覽器中。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "epub-metadata-editor"],
   },
   {
     slug: "eu-vat-number-validator",
@@ -19256,6 +19638,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依國家代碼、格式與校驗碼驗證歐盟 VAT 號碼——完全在瀏覽器中執行，不上傳任何資料。",
       },
     },
+    relatedGroups: ["business-identifiers"],
+    relatedTools: ["iban-validator"],
   },
   {
     slug: "exif-viewer",
@@ -19380,6 +19764,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器本機檢視圖片元資料、相機設定、GPS 座標，以及嵌入的 EXIF/IPTC/XMP 欄位。",
       },
     },
+    relatedGroups: ["image-metadata"],
+    relatedTools: ["image-metadata-cleaner", "image-viewer"],
   },
   {
     slug: "favicon-assets-generator",
@@ -19511,6 +19897,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器本機產生完整的 favicon 套件——ICO、PNG、Apple touch icon、PWA 圖示、web manifest 以及 HTML 程式碼片段。",
       },
     },
+    relatedGroups: ["favicon-creation"],
+    relatedTools: ["image-to-ico", "image-resizer"],
   },
   {
     slug: "fb2-reader",
@@ -19644,6 +20032,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機閱讀 FB2 與 FBZ 書籍，支援章節、插圖、詩歌及註釋。調整文字大小，並從註釋返回原本的閱讀位置。",
       },
     },
+    relatedGroups: ["fb2-ebook"],
+    relatedTools: ["fb2-to-epub-converter", "fb2-to-pdf-converter"],
   },
   {
     slug: "fb2-to-epub-converter",
@@ -19767,6 +20157,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 FB2 與 FBZ 書籍轉換為 EPUB。保留可讀取的章節、目錄、中繼資料及支援的圖片，無須上傳書籍。",
       },
     },
+    relatedGroups: ["fb2-ebook"],
+    relatedTools: ["fb2-reader", "fb2-to-pdf-converter"],
   },
   {
     slug: "fb2-to-pdf-converter",
@@ -19899,6 +20291,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 FictionBook（FB2、FB2.ZIP 或 FBZ）轉成可選取文字的 PDF。預覽章節、選擇紙張大小並儲存，無須上傳檔案。",
       },
     },
+    relatedGroups: ["fb2-ebook"],
+    relatedTools: ["fb2-reader", "fb2-to-epub-converter"],
   },
   {
     slug: "file-to-data-uri-converter",
@@ -20022,6 +20416,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將檔案轉換為 Data URI 字串，方便嵌入 HTML、CSS 或 JSON，完全離線。",
       },
     },
+    relatedGroups: ["data-uris"],
+    relatedTools: ["data-uri-to-file-converter"],
   },
   {
     slug: "file-type-detector",
@@ -20153,6 +20549,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "根據檔案特徵識別格式、檢查副檔名是否不符，並在瀏覽器本機檢視 MIME 類型與十六進位預覽。",
       },
     },
+    relatedGroups: ["file-inspection"],
+    relatedTools: ["mime-type-lookup", "hex-editor", "archive-viewer"],
   },
   {
     slug: "filecoin-address-converter",
@@ -20285,6 +20683,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在 Filecoin f410 或 t410 位址與以太坊格式的 0x 位址之間雙向轉換。在瀏覽器中驗證 Filecoin 主網及 Calibration 測試網位址的總和檢查碼。",
       },
     },
+    relatedGroups: ["filecoin-storage"],
+    relatedTools: ["filecoin-deal-lookup"],
   },
   {
     slug: "filecoin-deal-lookup",
@@ -20415,6 +20815,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依交易 ID 查詢 Filecoin 儲存交易。查看主網交易狀態、儲存供應商及起訖日期，並複製 Piece CID。",
       },
     },
+    relatedGroups: ["filecoin-storage"],
+    relatedTools: [
+      "filecoin-storage-cost-calculator",
+      "filecoin-piece-cid-calculator",
+    ],
   },
   {
     slug: "filecoin-piece-cid-calculator",
@@ -20545,6 +20950,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "計算 CAR 封存檔或任何檔案的 Filecoin Piece CID 和舊版 CommP。在瀏覽器中查看填補後的 Piece 大小，並驗證承諾值。",
       },
     },
+    relatedGroups: ["filecoin-storage"],
+    relatedTools: ["ipfs-car-builder", "filecoin-storage-cost-calculator"],
   },
   {
     slug: "filecoin-storage-cost-calculator",
@@ -20676,6 +21083,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依資料大小、保留期限及複本數量估算 Filecoin Onchain Cloud 儲存費用，金額以 USDFC 計算。可選用主網即時費率，查看預估支出與準備金。",
       },
     },
+    relatedGroups: ["filecoin-storage"],
+    relatedTools: ["filecoin-piece-cid-calculator", "filecoin-deal-lookup"],
   },
   {
     slug: "font-subset-generator",
@@ -20807,6 +21216,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "保留文字所需的字形，縮小 TTF、OTF、WOFF 和 WOFF2 字型檔案。在瀏覽器中完成字型子集的預覽與下載。",
       },
     },
+    relatedGroups: ["web-fonts"],
+    relatedTools: ["font-to-woff2", "local-font-book"],
   },
   {
     slug: "font-to-woff2",
@@ -20940,6 +21351,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 TrueType（.ttf）和 OpenType（.otf）字型轉換成 WOFF2 網頁字型。支援批次轉換，可比較轉換前後的大小並逐一下載。",
       },
     },
+    relatedGroups: ["web-fonts"],
+    relatedTools: ["font-subset-generator", "local-font-book"],
   },
   {
     slug: "gamepad-tester",
@@ -21071,6 +21484,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器即時測試遊戲控制器的按鍵、扳機和搖桿。查看放開後搖桿偏離中心的程度，協助判斷是否有飄移。",
       },
     },
+    relatedGroups: ["input-device-tests"],
+    relatedTools: ["keyboard-tester", "mouse-tester"],
   },
   {
     slug: "gcode-viewer",
@@ -21202,6 +21617,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中預覽 3D 列印用的 G-code 與 BGCODE 檔案。透過 3D 視圖或俯視圖檢查各列印層、擠出路徑和空移路徑。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["3d-printing-cost-calculator", "stl-viewer"],
   },
   {
     slug: "geojson-validator",
@@ -21335,6 +21752,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中檢查 GeoJSON 語法、圖徵、幾何圖形和座標。貼上 GeoJSON 或開啟檔案，即可找出錯誤及相關欄位的路徑。",
       },
     },
+    relatedGroups: ["geojson-data"],
+    relatedTools: ["geojson-viewer", "wkt-geojson-converter"],
   },
   {
     slug: "geojson-viewer",
@@ -21469,6 +21888,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "開啟或貼上 GeoJSON，在可離線使用的互動地圖上查看點、線和多邊形，並檢查圖徵屬性。檔案只在瀏覽器內處理。",
       },
     },
+    relatedGroups: ["geojson-data"],
+    relatedTools: ["geojson-validator", "kml-geojson-converter"],
   },
   {
     slug: "geopackage-viewer",
@@ -21601,6 +22022,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 GeoPackage（.gpkg），在離線地圖上探索向量圖層、查看圖徵屬性並瀏覽非空間資料表。",
       },
     },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geojson-viewer", "epsg-coordinate-transformer"],
   },
   {
     slug: "geotiff-viewer",
@@ -21734,6 +22157,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），預覽網格波段並查看像素尺寸、座標參考系統和範圍。",
       },
     },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["epsg-coordinate-transformer"],
   },
   {
     slug: "gif-maker",
@@ -21857,6 +22282,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將圖片合成 GIF 動畫，自訂影格順序、每個影格的顯示時間和循環次數。",
       },
     },
+    relatedGroups: ["animated-image-creation"],
+    relatedTools: ["apng-maker", "animated-webp-maker", "video-to-gif"],
   },
   {
     slug: "gif-to-animated-webp-converter",
@@ -21980,6 +22407,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將動態 GIF 轉換為動態 WebP，可調整縮放、播放速度、重複播放控制、預覽，並批次匯出 ZIP。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: ["animated-webp-to-gif-converter", "gif-to-apng-converter"],
   },
   {
     slug: "gif-to-apng-converter",
@@ -22103,6 +22532,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 GIF 轉換為動態 PNG（APNG）。調整尺寸、播放速度與循環次數，預覽動畫，下載 PNG 檔案或批次 ZIP。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: [
+      "apng-to-gif-converter",
+      "gif-to-animated-webp-converter",
+      "apng-maker",
+    ],
   },
   {
     slug: "github-actions-workflow-validator",
@@ -22235,6 +22670,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 actionlint 線上驗證 GitHub Actions 工作流程的 YAML 檔案，找出語法錯誤、無效的運算式及作業相依問題，並顯示行號與欄位位置。",
       },
     },
+    relatedGroups: ["configuration-validation"],
+    relatedTools: ["gitignore-generator", "yaml-to-json-converter"],
   },
   {
     slug: "gitignore-generator",
@@ -22351,6 +22788,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "透過選擇模板為您的專案產生 .gitignore 檔案",
       },
     },
+    relatedGroups: ["repository-configuration"],
+    relatedTools: ["github-actions-workflow-validator"],
   },
   {
     slug: "glb-compressor",
@@ -22482,6 +22921,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中縮小 GLB 模型檔案。使用 Meshopt 壓縮幾何資料，將內嵌色彩貼圖轉成 WebP，並在下載前比較檔案大小。",
       },
     },
+    relatedGroups: ["gltf-conversion"],
+    relatedTools: ["gltf-viewer", "gltf-to-glb-converter"],
   },
   {
     slug: "gltf-to-glb-converter",
@@ -22605,6 +23046,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 glTF 2.0 轉換為單一 GLB 檔案。將 .bin 緩衝區和貼圖與模型的網格、材質及動畫一起內嵌。",
       },
     },
+    relatedGroups: ["gltf-conversion"],
+    relatedTools: ["gltf-viewer", "glb-compressor"],
   },
   {
     slug: "gltf-viewer",
@@ -22737,6 +23180,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 GLB 和 glTF 2.0 模型。檢查幾何形狀、材質與貼圖，並播放模型動畫。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-to-glb-converter", "glb-compressor"],
   },
   {
     slug: "gpu-information",
@@ -22860,6 +23305,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "查看瀏覽器使用哪個圖形處理器（GPU），以及是否能使用 WebGL 顯示網頁 3D 圖形。了解結果的意義，再複製或下載報告，協助排查繪圖問題。",
       },
     },
+    relatedGroups: ["device-diagnostics"],
+    relatedTools: ["device-information", "user-agent-parser"],
   },
   {
     slug: "gpx-to-geojson-converter",
@@ -22993,6 +23440,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 GPX 軌跡、路線和航點轉換為 GeoJSON。開啟 .gpx 檔案或貼上 GPX XML，再複製或下載結果。",
       },
     },
+    relatedGroups: ["geojson-data"],
+    relatedTools: ["gpx-viewer", "geojson-viewer"],
   },
   {
     slug: "gpx-viewer",
@@ -23126,6 +23575,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "開啟 GPX 檔案，在地圖上查看 GPS 軌跡、路線和航點。沿途查看海拔變化，並掌握總距離、累計爬升和累計下降。",
       },
     },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["gpx-to-geojson-converter", "geojson-viewer"],
   },
   {
     slug: "graphviz-dot-previewer",
@@ -23250,6 +23701,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在線上渲染 Graphviz DOT 程式碼，即時預覽有向圖和無向圖，比較不同配置引擎，並下載 SVG 或向量 PDF。",
       },
     },
+    relatedGroups: ["text-diagram-preview"],
+    relatedTools: ["mermaid-previewer", "mermaid-to-image-converter"],
   },
   {
     slug: "har-analyzer",
@@ -23382,6 +23835,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中分析 HAR 檔案。檢視請求瀑布圖、耗時、標頭及已記錄的本文，排查緩慢或失敗的請求。",
       },
     },
+    relatedGroups: ["http-inspection"],
+    relatedTools: ["har-sanitizer", "http-status-code-lookup"],
   },
   {
     slug: "har-sanitizer",
@@ -23513,6 +23968,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中移除 HAR 檔案裡的 Cookie、權杖及其他敏感資料。保留請求時間與狀態碼，下載清理後的 HAR 以供分享。",
       },
     },
+    relatedGroups: ["http-inspection"],
+    relatedTools: ["har-analyzer"],
   },
   {
     slug: "hex-editor",
@@ -23645,6 +24102,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在線上以十六進位和 ASCII 檢視及編輯二進位檔案。跳至指定的位元組偏移量、覆寫數值，並下載編輯後的副本。檔案會留在瀏覽器中。",
       },
     },
+    relatedGroups: ["file-inspection"],
+    relatedTools: ["file-type-detector", "cbor-messagepack-converter"],
   },
   {
     slug: "hid-report-viewer",
@@ -23776,6 +24235,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 WebHID 檢視已授權的 HID 裝置。查看廠商與產品識別碼、使用方式頁面、集合，以及即時十六進位輸入報告，並醒目標示變更的位元組。",
       },
     },
+    relatedGroups: ["device-inspection"],
+    relatedTools: ["usb-device-inspector", "bluetooth-le-explorer"],
   },
   {
     slug: "highwayhash-hash-text-or-file",
@@ -23908,6 +24369,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或上傳的檔案產生 HighwayHash 摘要。計算快速的金鑰式 64 位元、128 位元或 256 位元雜湊，用於資料完整性與查詢工作流程",
       },
     },
+    relatedGroups: ["keyed-hashes"],
+    relatedTools: ["siphash-2-4-hash-text-or-file", "hmac-generator"],
   },
   {
     slug: "hmac-generator",
@@ -24039,6 +24502,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字或檔案產生 HMAC（基於雜湊的訊息驗證碼）簽章。支援 SHA-1、SHA-256、SHA-384 和 SHA-512 演算法，提供十六進位和 Base64 輸出格式。",
       },
     },
+    relatedGroups: ["message-authentication"],
+    relatedTools: ["sha256-hash-text-or-file", "jwt-signer"],
   },
   {
     slug: "html-color-names",
@@ -24161,6 +24626,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "瀏覽和搜尋 140+ 個 CSS/HTML 命名顏色及其十六進制和 RGB 值",
       },
     },
+    relatedGroups: ["web-colors"],
+    relatedTools: ["color-picker", "color-converter"],
   },
   {
     slug: "html-entity-encoder-decoder",
@@ -24284,6 +24751,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "編碼和解碼 HTML 實體。將特殊字元轉換為命名、十進制或十六進制 HTML 實體，或將實體解碼為原始字元",
       },
     },
+    relatedGroups: ["web-text-encoding"],
+    relatedTools: ["unicode-escape-unescape", "url-component-encoder-decoder"],
   },
   {
     slug: "html-to-markdown-converter",
@@ -24407,6 +24876,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用可調整的標題、清單與程式碼區塊樣式，將原始 HTML 轉成 Markdown。貼上標記或匯入檔案，然後複製或下載結果。",
       },
     },
+    relatedGroups: ["markdown-authoring"],
+    relatedTools: ["markdown-previewer", "markdown-to-html-converter"],
   },
   {
     slug: "html-to-pdf-converter",
@@ -24531,6 +25002,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機將內容完整的獨立 HTML 文件轉換為 PDF。預覽產生的 A4 圖片頁面，並下載同一份 PDF。",
       },
     },
+    relatedGroups: ["html-document"],
+    relatedTools: ["html-viewer"],
   },
   {
     slug: "html-viewer",
@@ -24654,6 +25127,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "閱讀本機 HTML、HTM 和 XHTML 文件，支援大綱、縮放和專注閱讀。檔案保留在你的裝置上。",
       },
     },
+    relatedGroups: ["html-document"],
+    relatedTools: ["html-to-pdf-converter"],
   },
   {
     slug: "http-status-code-lookup",
@@ -24761,6 +25236,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "搜尋和瀏覽 HTTP 狀態碼及其含義",
       },
     },
+    relatedGroups: ["http-inspection"],
+    relatedTools: ["har-analyzer", "mime-type-lookup"],
   },
   {
     slug: "hwp-to-pdf-converter",
@@ -24885,6 +25362,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 HWP 5 和 HWPX 轉換為可選取文字的 PDF。下載前可預覽表格與內嵌圖片。",
       },
     },
+    relatedGroups: ["hwp"],
+    relatedTools: ["hwp-viewer"],
   },
   {
     slug: "hwp-viewer",
@@ -25008,6 +25487,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機預覽 Hangul HWP 5 與 HWPX 文件，支援頁面導覽、縮放與專注閱讀。",
       },
     },
+    relatedGroups: ["hwp"],
+    relatedTools: ["hwp-to-pdf-converter"],
   },
   {
     slug: "iban-validator",
@@ -25119,6 +25600,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "驗證 IBAN 號碼，檢查國家長度、格式和校驗和。",
       },
     },
+    relatedGroups: ["bank-identifiers"],
+    relatedTools: ["bic-swift-validator"],
   },
   {
     slug: "ical-event-generator",
@@ -25239,6 +25722,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "建立包含時區、重複規則與提醒的 .ics 行事曆事件。",
       },
     },
+    relatedGroups: ["calendar-files"],
+    relatedTools: ["ics-calendar-viewer", "ics-merger"],
   },
   {
     slug: "ics-calendar-viewer",
@@ -25370,6 +25855,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 iCalendar（.ics）檔案，搜尋行程並查看日期、時區、地點和說明。",
       },
     },
+    relatedGroups: ["calendar-files"],
+    relatedTools: ["ics-merger", "ics-csv-converter"],
   },
   {
     slug: "ics-csv-converter",
@@ -25502,6 +25989,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 iCalendar（.ics）行程匯出為 CSV 試算表，或將 CSV 資料列轉成行事曆檔案。兩種格式都可在瀏覽器中預覽與下載。",
       },
     },
+    relatedGroups: ["calendar-files"],
+    relatedTools: ["ics-calendar-viewer", "ics-merger"],
   },
   {
     slug: "ics-merger",
@@ -25634,6 +26123,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 iCalendar 檔案合併為一個 ICS。移除重複的行程副本，保留最新版本、週期性行程和時區設定。",
       },
     },
+    relatedGroups: ["calendar-files"],
+    relatedTools: ["ics-calendar-viewer", "ics-csv-converter"],
   },
   {
     slug: "iges-viewer",
@@ -25757,6 +26248,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 IGS 和 IGES CAD 檔案。以 3D 檢查模型曲面、量測距離、切換顯示單位並儲存 PNG。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["step-viewer", "mesh-inspector"],
   },
   {
     slug: "image-background-remover",
@@ -25886,6 +26379,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器內為商品照、人像和設計素材自動去背。預覽去背效果並下載原始尺寸的透明 PNG，無須上傳圖片。",
       },
     },
+    relatedGroups: ["image-composition"],
+    relatedTools: ["image-cropper", "image-to-png-converter"],
   },
   {
     slug: "image-combiner",
@@ -26009,6 +26504,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將多張圖片橫向並排、縱向堆疊或排成格狀。調整間距、背景及圖片尺寸，再下載為 PNG，無須上傳檔案。",
       },
     },
+    relatedGroups: ["image-composition"],
+    relatedTools: ["image-cropper", "image-resizer"],
   },
   {
     slug: "image-comparator",
@@ -26139,6 +26636,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "透過滑動分隔線、調整疊加不透明度或查看像素差異圖，比對兩張圖片。圖片只在瀏覽器中處理。",
       },
     },
+    relatedGroups: ["image-inspection"],
+    relatedTools: ["image-viewer", "image-histogram"],
   },
   {
     slug: "image-cropper",
@@ -26262,6 +26761,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "自由裁剪圖片或使用固定長寬比，並可旋轉與翻轉。直接在瀏覽器本機預覽及下載 PNG、JPEG 或 WebP。",
       },
     },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-resizer", "image-combiner"],
   },
   {
     slug: "image-histogram",
@@ -26394,6 +26895,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中查看照片或圖片的亮度與 RGB 色階分佈圖，檢查陰影、亮部及個別色版。",
       },
     },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: ["image-palette-extractor", "image-comparator"],
   },
   {
     slug: "image-metadata-cleaner",
@@ -26527,6 +27030,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "無需重新編碼，移除圖片中的 EXIF/XMP/IPTC/ICC 等元資料，保留原始格式並離線運行。",
       },
     },
+    relatedGroups: ["image-metadata", "image-privacy"],
+    relatedTools: ["exif-viewer", "image-redactor"],
   },
   {
     slug: "image-palette-extractor",
@@ -26657,6 +27162,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從圖片擷取主要色彩，並將調色盤匯出為 HEX、CSS 變數或 JSON。",
       },
     },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: ["color-picker", "image-histogram"],
   },
   {
     slug: "image-redactor",
@@ -26788,6 +27295,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "模糊或像素化螢幕截圖與相片中的人臉，並遮住私密文字。在瀏覽器中本機編輯，並匯出為 PNG、JPEG 或 WebP。",
       },
     },
+    relatedGroups: ["image-privacy"],
+    relatedTools: ["image-metadata-cleaner", "image-cropper"],
   },
   {
     slug: "image-resizer",
@@ -26910,6 +27419,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中調整圖片尺寸,並將結果匯出為 PNG、JPEG 或 WebP。",
       },
     },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-cropper", "image-size-compressor"],
   },
   {
     slug: "image-size-compressor",
@@ -27045,6 +27556,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將圖片壓縮到 200 KB 或自訂的檔案大小上限。可指定像素寬高，自動調整畫質後下載 JPG 或 WebP。",
       },
     },
+    relatedGroups: ["image-file-optimization"],
+    relatedTools: ["png-optimizer", "image-resizer"],
   },
   {
     slug: "image-to-avif-converter",
@@ -27167,6 +27680,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將圖片轉換為 AVIF，可調整品質、速度、尺寸、無損模式，並批次匯出 ZIP。",
       },
     },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: ["image-to-webp-converter", "batch-image-converter"],
   },
   {
     slug: "image-to-ico",
@@ -27284,6 +27799,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "將圖片轉換為用於網站圖示與應用圖示的 ICO 檔案。",
       },
     },
+    relatedGroups: ["favicon-creation"],
+    relatedTools: ["favicon-assets-generator", "image-resizer"],
   },
   {
     slug: "image-to-jpg-converter",
@@ -27418,6 +27935,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機圖片、TIFF 頁面、圖示版本與動畫畫格轉換為 JPG。無須上傳檔案即可調整品質與透明區域的背景色。",
       },
     },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: ["image-to-png-converter", "batch-image-converter"],
   },
   {
     slug: "image-to-pdf-converter",
@@ -27552,6 +28071,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機圖片與選取的 TIFF 頁面合併為 PDF。無須上傳檔案，即可開啟 HEIC、JPEG XL 和 JPEG 2000，重新排列頁面、旋轉圖片並調整版面配置。",
       },
     },
+    relatedGroups: ["pdf-image-conversion"],
+    relatedTools: ["pdf-viewer", "pdf-merger"],
   },
   {
     slug: "image-to-png-converter",
@@ -27685,6 +28206,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機圖片、TIFF 頁面、圖示版本與動畫畫格轉換為 PNG。無須上傳即可開啟 HEIC、JPEG XL 及支援的 JPEG 2000 圖片。",
       },
     },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: ["image-to-jpg-converter", "batch-image-converter"],
   },
   {
     slug: "image-to-text-converter",
@@ -27815,6 +28338,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "支援 100 多種語言的免費線上 OCR。在瀏覽器內擷取螢幕截圖或照片中的文字，再複製結果或下載為 TXT 檔。",
       },
     },
+    relatedGroups: ["image-text-extraction"],
+    relatedTools: ["pdf-ocr", "image-cropper"],
   },
   {
     slug: "image-to-webp-converter",
@@ -27935,6 +28460,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "將圖片轉換為 WebP，可選擇調整尺寸並批次匯出 ZIP。",
       },
     },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: ["image-to-avif-converter", "batch-image-converter"],
   },
   {
     slug: "image-viewer",
@@ -28068,6 +28595,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "檢視本機圖片、TIFF 頁面、圖示版本與動畫畫格。在瀏覽器中開啟 HEIC、JPEG XL 及支援的 JPEG 2000 圖片。",
       },
     },
+    relatedGroups: ["image-inspection"],
+    relatedTools: ["exif-viewer", "image-comparator"],
   },
   {
     slug: "image-watermark",
@@ -28191,6 +28720,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機為圖片加入文字或標誌浮水印。調整平鋪、位置與不透明度，再匯出單張圖片或整批 ZIP。",
       },
     },
+    relatedGroups: ["image-composition"],
+    relatedTools: ["image-resizer", "image-metadata-cleaner"],
   },
   {
     slug: "images-to-cbz-converter",
@@ -28325,6 +28856,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 JPG、PNG、WebP 等圖片轉成 CBZ 漫畫。在瀏覽器中調整頁面順序、挑選封面，並將原始圖片打包成單一檔案。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: [
+      "cbz-reader",
+      "comic-image-extractor",
+      "cbz-to-pdf-converter",
+    ],
   },
   {
     slug: "imei-validator",
@@ -28440,6 +28977,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "驗證 15 位 IMEI，檢查格式與 Luhn 校驗位。",
       },
     },
+    relatedGroups: ["device-identifiers"],
+    relatedTools: ["device-information"],
   },
   {
     slug: "ip-cidr-normalizer",
@@ -28563,6 +29102,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "標準化 IP 位址和 CIDR 表示法，支援 IPv4 和 IPv6 格式。輸入任何 IP 或 CIDR 範圍，立即獲得標準化格式。",
       },
     },
+    relatedGroups: ["ip-subnetting"],
+    relatedTools: ["cidr-parser", "ip-range-to-cidr-converter"],
   },
   {
     slug: "ip-info-lookup",
@@ -28687,6 +29228,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "查詢 IP 位址、網域或 URL 的地理位置、ISP、ASN、反向 DNS 與網路詳細資訊",
       },
     },
+    relatedGroups: ["ip-address-lookup"],
+    relatedTools: ["my-ip-address", "reverse-ip-lookup"],
   },
   {
     slug: "ip-range-to-cidr-converter",
@@ -28810,6 +29353,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 IPv4 或 IPv6 起始位址和結束位址轉換為精確覆蓋範圍的最小 CIDR 區塊集。",
       },
     },
+    relatedGroups: ["ip-subnetting"],
+    relatedTools: ["cidr-parser", "cidrs-merger-excluder"],
   },
   {
     slug: "ipa-metadata-viewer",
@@ -28941,6 +29486,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 iOS .ipa 檔案並檢視其中的 Info.plist。查看 App 名稱、套件識別碼、版本、組建編號、最低系統版本及支援的平台。",
       },
     },
+    relatedGroups: ["mobile-app-inspection"],
+    relatedTools: ["apk-manifest-viewer", "archive-viewer"],
   },
   {
     slug: "ipfs-car-builder",
@@ -29064,6 +29611,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將檔案或資料夾封裝成 IPFS CAR 檔案。無須上傳檔案，即可下載封存檔並複製根 CID。",
       },
     },
+    relatedGroups: ["ipfs-content"],
+    relatedTools: ["ipfs-car-extractor", "filecoin-piece-cid-calculator"],
   },
   {
     slug: "ipfs-car-extractor",
@@ -29187,6 +29736,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 IPFS 或 Filecoin 的 CAR 檔案。無須上傳封存檔，即可瀏覽 UnixFS 資料夾、下載個別檔案，或將資料夾匯出為 ZIP。",
       },
     },
+    relatedGroups: ["ipfs-content"],
+    relatedTools: ["ipfs-car-builder", "ipfs-downloader"],
   },
   {
     slug: "ipfs-cid-calculator",
@@ -29320,6 +29871,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中計算檔案或資料夾的 IPFS CID，無須上傳。可比對現有 CID，並使用相同的 Kubo 匯入設定重現結果。",
       },
     },
+    relatedGroups: ["ipfs-content"],
+    relatedTools: ["ipfs-car-builder", "ipfs-downloader"],
   },
   {
     slug: "ipfs-downloader",
@@ -29443,6 +29996,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "透過 CID 或連結下載 IPFS 檔案。可瀏覽 UnixFS 資料夾、儲存個別檔案，或將整個 IPFS 資料夾下載成 ZIP。",
       },
     },
+    relatedGroups: ["ipfs-content"],
+    relatedTools: ["ipfs-car-extractor", "ipfs-cid-calculator"],
   },
   {
     slug: "ipfs-folder-diff",
@@ -29566,6 +30121,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "透過 CID 或閘道網址比較兩個 IPFS 資料夾。查看新增、移除及變更的路徑，並將比較結果下載為 JSON。",
       },
     },
+    relatedGroups: ["ipfs-content"],
+    relatedTools: ["ipfs-cid-calculator", "ipfs-car-builder"],
   },
   {
     slug: "ipv6-address-to-mac-address-converter",
@@ -29689,6 +30246,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 IPv6 位址轉換為 MAC 位址。輸入任何 IPv6 位址，立即提取對應的 MAC 位址。",
       },
     },
+    relatedGroups: ["ipv6-addressing"],
+    relatedTools: [
+      "ipv6-ula-generator",
+      "mac-address-to-ipv6-link-local-address-converter",
+    ],
   },
   {
     slug: "ipv6-ula-generator",
@@ -29822,6 +30384,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生符合 RFC 4193 的 IPv6 唯一本地位址（ULA）/48 前綴，並為家庭網路、實驗環境或 VPN 計算 /64 子網路。",
       },
     },
+    relatedGroups: ["ipv6-addressing"],
+    relatedTools: [
+      "ipv6-address-to-mac-address-converter",
+      "mac-address-to-ipv6-link-local-address-converter",
+    ],
   },
   {
     slug: "ipynb-to-pdf-converter",
@@ -29954,6 +30521,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將已儲存的 Jupyter 筆記本（.ipynb）轉換為 PDF。預覽 Markdown、程式碼及已儲存的輸出，再從瀏覽器將可列印的 PDF 儲存到本機。",
       },
     },
+    relatedGroups: ["notebook-document"],
+    relatedTools: ["notebook-viewer", "notebook-export", "pdf-viewer"],
   },
   {
     slug: "isbn-validator",
@@ -30064,6 +30633,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "驗證 ISBN-10/ISBN-13，檢查校驗位並提供轉換結果",
       },
     },
+    relatedGroups: ["book-identifiers"],
+    relatedTools: ["random-isbn-generator", "bibliography-converter"],
   },
   {
     slug: "jmespath-tester",
@@ -30180,6 +30751,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "對 JSON 資料執行 JMESPath 表達式並檢視結果。",
       },
     },
+    relatedGroups: ["json-query", "json-inspection"],
+    relatedTools: ["jsonpath-tester", "json-formatter"],
   },
   {
     slug: "json-diff-path",
@@ -30303,6 +30876,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "比較兩份 JSON 文件，並產生以路徑為基礎的差異，輸出 JSON Pointer 路徑與 RFC 6902 JSON Patch。",
       },
     },
+    relatedGroups: ["json-inspection"],
+    relatedTools: ["json-patch-applier", "json-formatter"],
   },
   {
     slug: "json-formatter",
@@ -30426,6 +31001,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "格式化和美化JSON，並提供正確的縮進。貼上JSON或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-inspection", "code-formatting"],
+    relatedTools: ["json-schema-validator", "jsonpath-tester"],
   },
   {
     slug: "json-patch-applier",
@@ -30549,6 +31126,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上套用 RFC 6902 JSON Patch，預覽修改後的 JSON，並查看失敗的操作及原因。資料全程留在你的瀏覽器中。",
       },
     },
+    relatedGroups: ["json-inspection"],
+    relatedTools: ["json-diff-path", "json-formatter"],
   },
   {
     slug: "json-schema-generator",
@@ -30651,6 +31230,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "從範例 JSON 資料產生 JSON Schema",
       },
     },
+    relatedGroups: ["json-schema"],
+    relatedTools: ["json-schema-validator", "json-to-typescript-zod"],
   },
   {
     slug: "json-schema-validator",
@@ -30774,6 +31355,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依據 JSON Schema 驗證 JSON 資料，支援草案偵測並輸出易讀的錯誤訊息。",
       },
     },
+    relatedGroups: ["json-inspection", "json-schema"],
+    relatedTools: ["json-schema-generator", "json-formatter"],
   },
   {
     slug: "json-to-csv-converter",
@@ -30898,6 +31481,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 JSON 轉為 CSV。貼上 JSON 或匯入檔案；調整選項、預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-csv"],
+    relatedTools: ["csv-to-json-converter", "json-to-excel-converter"],
   },
   {
     slug: "json-to-excel-converter",
@@ -31030,6 +31615,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 JSON 陣列轉換為 Excel（.xlsx）。貼上 JSON 或開啟檔案，即可在瀏覽器中預覽試算表，並將巢狀欄位展開成欄。",
       },
     },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: ["xlsx-viewer", "json-to-csv-converter"],
   },
   {
     slug: "json-to-toml-converter",
@@ -31153,6 +31740,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 JSON 轉為 TOML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-toml"],
+    relatedTools: ["toml-to-json-converter", "json-to-yaml-converter"],
   },
   {
     slug: "json-to-typescript-zod",
@@ -31276,6 +31865,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從 JSON API 回應範例產生 TypeScript 型別或 Zod 4 驗證程式碼。",
       },
     },
+    relatedGroups: ["typescript-generation"],
+    relatedTools: ["openapi-to-typescript-converter", "json-schema-generator"],
   },
   {
     slug: "json-to-xml-converter",
@@ -31399,6 +31990,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 JSON 轉為 XML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-xml"],
+    relatedTools: ["xml-to-json-converter", "json-formatter"],
   },
   {
     slug: "json-to-yaml-converter",
@@ -31522,6 +32115,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 JSON 轉為 YAML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-yaml"],
+    relatedTools: ["yaml-to-json-converter", "json-formatter"],
   },
   {
     slug: "jsonl-viewer",
@@ -31655,6 +32250,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中開啟、搜尋及驗證 JSON Lines（JSONL）與 NDJSON 檔案。逐筆展開記錄，依行號找出語法錯誤。",
       },
     },
+    relatedGroups: ["json-inspection"],
+    relatedTools: ["json-formatter", "jsonpath-tester"],
   },
   {
     slug: "jsonpath-tester",
@@ -31774,6 +32371,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "對 JSON 資料執行 JSONPath 查詢，檢視匹配的值與路徑。",
       },
     },
+    relatedGroups: ["json-inspection", "json-query"],
+    relatedTools: ["jmespath-tester", "json-formatter"],
   },
   {
     slug: "jwk-pem-converter",
@@ -31906,6 +32505,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "在本機轉換 JWK 與 PEM 金鑰，支援 RSA、EC 與 OKP 金鑰格式",
       },
     },
+    relatedGroups: ["key-formats"],
+    relatedTools: ["jwt-signer", "jwt-decoder-verifier"],
   },
   {
     slug: "jwt-decoder-verifier",
@@ -32042,6 +32643,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機解碼 JSON Web Token 標頭與酬載，檢查註冊宣告，並使用密鑰、PEM 公開金鑰、JWK 或 JWKS 驗證 HS、RS、PS 和 ES 簽章。",
       },
     },
+    relatedGroups: ["jwt"],
+    relatedTools: ["jwt-signer"],
   },
   {
     slug: "jwt-signer",
@@ -32178,6 +32781,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 HMAC 秘密或 PEM/JWK 私密金鑰在本機簽署 JWT，方便進行 API 測試與驗證偵錯。",
       },
     },
+    relatedGroups: ["jwt"],
+    relatedTools: ["jwt-decoder-verifier"],
   },
   {
     slug: "kana-romaji-converter",
@@ -32309,6 +32914,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將日文平假名或片假名轉成羅馬字，也可輸入羅馬字轉成平假名或片假名。在瀏覽器中試用範例並複製結果。",
       },
     },
+    relatedGroups: ["japanese-text-tools"],
+    relatedTools: ["unicode-normalizer"],
   },
   {
     slug: "keccak-hash-text-or-file",
@@ -32441,6 +33048,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 Keccak 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-512-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+    ],
   },
   {
     slug: "keyboard-tester",
@@ -32571,6 +33184,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "即時查看實體鍵盤的按鍵、修飾鍵與組合鍵，測試瀏覽器能同時偵測多少個按鍵。",
       },
     },
+    relatedGroups: ["input-device-tests"],
+    relatedTools: ["mouse-tester", "gamepad-tester"],
   },
   {
     slug: "kml-geojson-converter",
@@ -32695,6 +33310,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器內將 KML 轉成 GeoJSON，或將 GeoJSON 轉成 KML。貼上文字或開啟檔案，再複製或下載結果供 GIS 工具使用。",
       },
     },
+    relatedGroups: ["geojson-data"],
+    relatedTools: ["geojson-viewer", "geojson-validator"],
   },
   {
     slug: "ksuid-generator",
@@ -32829,6 +33446,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器內產生 KSUID（可排序的唯一識別），支援自訂時間戳。",
       },
     },
+    relatedGroups: ["unique-identifiers"],
+    relatedTools: ["ulid-generator", "uuid-v7-generator", "cuid2-generator"],
   },
   {
     slug: "kubernetes-yaml-validator",
@@ -32952,6 +33571,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上驗證 Kubernetes YAML 資源清單。使用內建結構描述檢查多個資源，並依行號與欄位位置跳到無效的欄位。",
       },
     },
+    relatedGroups: ["configuration-validation"],
+    relatedTools: ["docker-compose-validator", "yaml-to-json-converter"],
   },
   {
     slug: "latex-previewer",
@@ -33075,6 +33696,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機預覽內容完整獨立的 LaTeX 文件，提供易讀的數學公式、大綱、原始碼檢視及相容性說明。",
       },
     },
+    relatedGroups: ["math-notation", "typeset-document-preview"],
+    relatedTools: ["typst-viewer", "typst-to-pdf-converter"],
   },
   {
     slug: "latex-to-mathml-converter",
@@ -33206,6 +33829,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 LaTeX 公式轉成 MathML。在瀏覽器中預覽分數、根式或矩陣，再複製標記碼或下載 .mml 檔案。",
       },
     },
+    relatedGroups: ["math-notation"],
+    relatedTools: ["latex-previewer", "markdown-previewer"],
   },
   {
     slug: "legacy-motorola-system-key-generator",
@@ -33340,6 +33965,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中產生舊版 Motorola 軟體系統金鑰（.KEY）檔案。此格式不支援 ASTRO 25、XTS5000、APX 或 Advanced System Keys。",
       },
     },
+    relatedGroups: ["legacy-radio-system-keys"],
+    relatedTools: ["hex-editor"],
   },
   {
     slug: "list-comparer",
@@ -33463,6 +34090,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "比較兩份清單，找出共同項、只出現在 A 或 B 的項目，以及重複項。貼上逐行排列或有分隔符號的文字，即可複製或下載結果。",
       },
     },
+    relatedGroups: ["text-comparison"],
+    relatedTools: ["text-diff", "text-line-sorter"],
   },
   {
     slug: "local-font-book",
@@ -33583,6 +34212,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "使用 Local Font Access API 瀏覽並預覽裝置上的字型。",
       },
     },
+    relatedGroups: ["web-fonts"],
+    relatedTools: ["font-subset-generator", "font-to-woff2"],
   },
   {
     slug: "local-network-file-transfer",
@@ -33716,6 +34347,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在同一個 Wi-Fi 或有線網路的裝置之間傳送檔案和文字。透過 QR 碼配對，直接在瀏覽器之間傳輸，無須上傳至伺服器。",
       },
     },
+    relatedGroups: ["peer-file-transfer"],
+    relatedTools: ["qr-code-reader", "file-type-detector"],
   },
   {
     slug: "lorem-ipsum-generator",
@@ -33848,6 +34481,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生 Lorem Ipsum 佔位文字，可設定單詞、句子或段落數量，支援多種語言。",
       },
     },
+    relatedGroups: ["placeholder-text"],
+    relatedTools: ["text-statistics", "random-name-generator"],
   },
   {
     slug: "lossless-audio-converter",
@@ -33980,6 +34615,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中轉換 FLAC、WAV 和 ALAC（M4A）檔案，保留 16 位元或 24 位元錄音的音訊取樣值、取樣頻率和聲道。",
       },
     },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: ["mp3-tag-editor", "audio-trimmer-merger"],
   },
   {
     slug: "mac-address-block-lookup",
@@ -34099,6 +34736,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "依前綴、組織或登記地址搜尋 IEEE 位址區塊。",
       },
     },
+    relatedGroups: ["mac-address-lookup"],
+    relatedTools: ["mac-address-lookup", "mac-address-vendor-lookup"],
   },
   {
     slug: "mac-address-lookup",
@@ -34219,6 +34858,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "查詢 MAC 位址或 IEEE 前綴所屬的組織與登記區塊。",
       },
     },
+    relatedGroups: ["mac-address-lookup"],
+    relatedTools: ["mac-address-block-lookup", "mac-address-vendor-lookup"],
   },
   {
     slug: "mac-address-to-ipv6-link-local-address-converter",
@@ -34342,6 +34983,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 MAC 位址轉換為 IPv6 鏈路本地位址。輸入任何 MAC 位址，立即獲得對應的 IPv6 鏈路本地位址。",
       },
     },
+    relatedGroups: ["ipv6-addressing"],
+    relatedTools: [
+      "ipv6-ula-generator",
+      "ipv6-address-to-mac-address-converter",
+    ],
   },
   {
     slug: "mac-address-vendor-lookup",
@@ -34461,6 +35107,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "查詢組織的 IEEE 登記紀錄，並探索其 MAC 位址區塊。",
       },
     },
+    relatedGroups: ["mac-address-lookup"],
+    relatedTools: ["mac-address-lookup", "mac-address-block-lookup"],
   },
   {
     slug: "mac-to-ipv6-eui-64-converter",
@@ -34584,6 +35232,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "透過修正版 EUI-64 將 MAC 位址與任意 IPv6 /64 前綴結合。支援全球單播、唯一本地、鏈路本地及文件專用前綴。",
       },
     },
+    relatedGroups: ["ipv6-addressing"],
+    relatedTools: [
+      "ipv6-ula-generator",
+      "ipv6-address-to-mac-address-converter",
+    ],
   },
   {
     slug: "magnet-link-viewer",
@@ -34707,6 +35360,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "檢視 BitTorrent 磁力連結的資訊雜湊值，並透過 WebTorrent 查詢檔案清單、總大小等中繼資料，再決定是否下載。",
       },
     },
+    relatedGroups: ["peer-file-transfer"],
+    relatedTools: ["torrent-downloader", "torrent-file-viewer"],
   },
   {
     slug: "markdown-html-to-epub-converter",
@@ -34830,6 +35485,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 Markdown 或 HTML 轉成 EPUB。貼上文字或開啟檔案，依標題產生章節，再下載可重排版面的電子書。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "epub-validator", "markdown-previewer"],
   },
   {
     slug: "markdown-local-link-checker",
@@ -34960,6 +35617,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "找出 Markdown 中失效的檔案連結、圖片路徑與 GitHub 風格的標題錨點。選取本機專案資料夾，即可在瀏覽器中檢查連結。",
       },
     },
+    relatedGroups: ["markdown-authoring"],
+    relatedTools: ["markdown-previewer", "markdown-toc-generator"],
   },
   {
     slug: "markdown-previewer",
@@ -35083,6 +35742,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機閱讀 Markdown，使用可收合的目錄、可調整的文字大小與寬度，以及專注模式。在瀏覽器中編輯已儲存的草稿、安全地預覽，並匯出或列印 HTML。",
       },
     },
+    relatedGroups: ["markdown-authoring"],
+    relatedTools: [
+      "markdown-toc-generator",
+      "markdown-table-editor",
+      "markdown-to-html-converter",
+    ],
   },
   {
     slug: "markdown-table-editor",
@@ -35206,6 +35871,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "用格狀介面建立和編輯 Markdown 表格。匯入 Markdown、CSV 或試算表儲存格，調整各欄的對齊方式，再複製 GitHub Flavored Markdown 原始碼。",
       },
     },
+    relatedGroups: ["markdown-authoring"],
+    relatedTools: ["markdown-previewer", "markdown-toc-generator"],
   },
   {
     slug: "markdown-to-html-converter",
@@ -35329,6 +35996,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 marked 將 Markdown 轉為 HTML，可選 DOMPurify 清理。預覽、複製並下載。",
       },
     },
+    relatedGroups: ["markdown-publishing"],
+    relatedTools: [
+      "html-to-markdown-converter",
+      "markdown-previewer",
+      "html-viewer",
+    ],
   },
   {
     slug: "markdown-to-pdf-converter",
@@ -35453,6 +36126,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 Markdown 文件轉換為 PDF，並預覽頁面與下載檔案。處理過程皆在瀏覽器中完成。",
       },
     },
+    relatedGroups: ["markdown-publishing"],
+    relatedTools: [
+      "markdown-previewer",
+      "markdown-html-to-epub-converter",
+      "pdf-viewer",
+    ],
   },
   {
     slug: "markdown-toc-generator",
@@ -35583,6 +36262,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為 GitHub README 或說明文件產生附連結的 Markdown 目錄。貼上 Markdown 或開啟檔案，選擇標題層級，再複製巢狀清單。",
       },
     },
+    relatedGroups: ["markdown-authoring"],
+    relatedTools: ["markdown-previewer", "markdown-local-link-checker"],
   },
   {
     slug: "mbox-to-eml-converter",
@@ -35717,6 +36398,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Gmail（Google 匯出）、Thunderbird 或 Apple Mail 的 MBOX 郵件備份轉成個別 EML 檔案，保留附件並打包成 ZIP 下載。",
       },
     },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: ["mbox-viewer", "pst-viewer"],
   },
   {
     slug: "mbox-viewer",
@@ -35852,6 +36535,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "開啟 Gmail（Google 匯出）、Thunderbird 或 Apple Mail 的 MBOX 郵件備份。搜尋及閱讀郵件、下載附件，或將郵件討論串另存為 MBOX。",
       },
     },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: ["mbox-to-eml-converter", "pst-viewer"],
   },
   {
     slug: "md4-hash-text-or-file",
@@ -35975,6 +36660,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 MD4 雜湊值。更適合遺留系統相容與非安全關鍵的完整性檢查。",
       },
     },
+    relatedGroups: ["legacy-hashes"],
+    relatedTools: ["md5-hash-text-or-file", "sha1-hash-text-or-file"],
   },
   {
     slug: "md5-hash-text-or-file",
@@ -36098,6 +36785,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 MD5 雜湊值。更適合遺留系統相容與非安全關鍵的完整性檢查。",
       },
     },
+    relatedGroups: ["legacy-hashes"],
+    relatedTools: ["md4-hash-text-or-file", "sha1-hash-text-or-file"],
   },
   {
     slug: "media-info-viewer",
@@ -36230,6 +36919,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "檢視 MP4、MOV、MKV、WebM、AVI、MP3、FLAC 和 WAV 的編解碼器、位元率、長度、解析度與影格率。查看音軌的語言標記、聲道數、取樣率及字幕軌資訊。可在本機複製報告或匯出 JSON。",
       },
     },
+    relatedGroups: ["media-inspection"],
+    relatedTools: ["exif-viewer", "video-audio-extractor"],
   },
   {
     slug: "meeting-time-planner",
@@ -36362,6 +37053,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "找出適合各時區的會議時間。設定各地的工作時段和會議長度，即可比較並複製各地時間。工具會自動套用夏令時間。",
       },
     },
+    relatedGroups: ["time-zones"],
+    relatedTools: ["time-zone-converter", "ical-event-generator"],
   },
   {
     slug: "mermaid-previewer",
@@ -36495,6 +37188,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "編輯 Mermaid 程式碼並即時預覽。可試用流程圖、循序圖和 ER 圖範例，下載 SVG、PNG 或向量 PDF。",
       },
     },
+    relatedGroups: ["mermaid-diagram", "text-diagram-preview"],
+    relatedTools: ["mermaid-to-image-converter", "mermaid-to-pdf-converter"],
   },
   {
     slug: "mermaid-to-image-converter",
@@ -36630,6 +37325,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Mermaid 程式碼或 MMD 檔案轉成 PNG、SVG、JPG 或 WebP。預覽圖表，設定點陣圖的縮放比例和背景，再從瀏覽器下載圖片。",
       },
     },
+    relatedGroups: ["mermaid-diagram"],
+    relatedTools: ["mermaid-previewer", "mermaid-to-pdf-converter"],
   },
   {
     slug: "mermaid-to-pdf-converter",
@@ -36763,6 +37460,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "貼上 Mermaid 程式碼或開啟 .mmd 檔案，預覽圖表並下載向量 PDF。支援原圖尺寸、A4 和 US Letter。",
       },
     },
+    relatedGroups: ["mermaid-diagram"],
+    relatedTools: ["mermaid-previewer", "mermaid-to-image-converter"],
   },
   {
     slug: "mesh-inspector",
@@ -36896,6 +37595,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中檢查 STL 和 OBJ 網格。量測表面積與封閉體積，找出孔洞、非流形邊和不一致的面繞序。",
       },
     },
+    relatedGroups: ["mesh-inspection"],
+    relatedTools: ["mesh-simplifier", "stl-mesh-repair"],
   },
   {
     slug: "mesh-simplifier",
@@ -37027,6 +37728,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中為 STL 或 OBJ 網格減面。比較簡化前後的形狀，查看實際三角面數，並下載結果。",
       },
     },
+    relatedGroups: ["mesh-inspection"],
+    relatedTools: ["mesh-inspector", "3d-model-comparison"],
   },
   {
     slug: "metronome",
@@ -37150,6 +37853,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用線上節拍器保持節奏。設定或點按測出 BPM，選擇每小節拍數和細分，透過節拍聲或視覺節拍練習。",
       },
     },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["bpm-detector", "chromatic-tuner"],
   },
   {
     slug: "mhtml-to-html-converter",
@@ -37273,6 +37978,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 MHTML 或 MHT 封存檔轉換為獨立的 HTML 檔案，包含封存的圖片、樣式，並提供安全預覽。檔案不會上傳。",
       },
     },
+    relatedGroups: ["mhtml-document"],
+    relatedTools: ["mhtml-viewer", "mhtml-to-pdf-converter"],
   },
   {
     slug: "mhtml-to-pdf-converter",
@@ -37397,6 +38104,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機將儲存的 MHTML 或 MHT 網頁封存檔轉換為 PDF。預覽產生的 A4 圖片頁面，並下載同一份 PDF。",
       },
     },
+    relatedGroups: ["mhtml-document"],
+    relatedTools: ["mhtml-viewer", "mhtml-to-html-converter"],
   },
   {
     slug: "mhtml-viewer",
@@ -37520,6 +38229,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機閱讀 MHTML 與 MHT 網頁封存檔，支援封存的圖片、樣式及文件導覽，且不會向網站請求資源。",
       },
     },
+    relatedGroups: ["mhtml-document"],
+    relatedTools: ["mhtml-to-html-converter", "mhtml-to-pdf-converter"],
   },
   {
     slug: "microphone-test",
@@ -37651,6 +38362,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在線上測試麥克風、即時聽見自己的聲音，並檢查喇叭或耳機的左右聲道。",
       },
     },
+    relatedGroups: ["audio-recording"],
+    relatedTools: ["audio-recorder", "chromatic-tuner"],
   },
   {
     slug: "microsoft-word-to-pdf-converter",
@@ -37786,6 +38499,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機將 Microsoft Word 的 DOC 與 DOCX 檔案轉換為 PDF，並在下載前預覽結果。",
       },
     },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "docx-to-markdown-converter",
+      "docx-to-epub-converter",
+    ],
   },
   {
     slug: "microsoft-word-viewer",
@@ -37923,6 +38642,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 Microsoft Word 的 DOC 與 DOCX 文件。也支援 DOCM、DOTX 與 DOTM 檔案。",
       },
     },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-to-pdf-converter",
+      "docx-to-markdown-converter",
+      "docx-to-epub-converter",
+    ],
   },
   {
     slug: "midi-monitor",
@@ -38056,6 +38781,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中測試 MIDI 鍵盤、打擊墊或控制器。在鋼琴鍵盤上查看音符和力度，並檢視 CC、彎音、時鐘及原始 MIDI 位元組。",
       },
     },
+    relatedGroups: ["midi-playback"],
+    relatedTools: ["midi-player", "midi-transposer"],
   },
   {
     slug: "midi-player",
@@ -38186,6 +38913,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用內建 General MIDI 樂器在瀏覽器中播放 MIDI 檔案。跳至 .mid 或 .midi 檔案中的位置、調整播放速度、循環播放並將個別音軌靜音。",
       },
     },
+    relatedGroups: ["midi-playback"],
+    relatedTools: ["midi-to-wav-converter", "midi-transposer"],
   },
   {
     slug: "midi-to-musicxml-converter",
@@ -38317,6 +39046,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 MIDI 檔案轉換為可編輯的樂譜。選擇節奏網格、下載 MusicXML，然後在記譜軟體中開啟樂譜。",
       },
     },
+    relatedGroups: ["musicxml-notation", "midi-notation"],
+    relatedTools: ["musicxml-to-midi-converter", "midi-to-sheet-music"],
   },
   {
     slug: "midi-to-sheet-music",
@@ -38450,6 +39181,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 MIDI 檔案轉換成樂譜。調整節奏網格、預覽樂譜，並下載可列印的 PDF 或可編輯的 MusicXML。",
       },
     },
+    relatedGroups: ["midi-notation"],
+    relatedTools: ["midi-to-musicxml-converter", "midi-player"],
   },
   {
     slug: "midi-to-wav-converter",
@@ -38582,6 +39315,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用內建 General MIDI 樂器或自己的 SoundFont，將 MIDI 檔案轉換為立體聲 WAV。在瀏覽器中預覽並下載音訊。",
       },
     },
+    relatedGroups: ["midi-playback"],
+    relatedTools: ["midi-player", "midi-transposer"],
   },
   {
     slug: "midi-transposer",
@@ -38715,6 +39450,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "以半音為單位移調 MIDI 音符，並加快或減慢速度。直接從瀏覽器下載修改後的 MIDI 檔案。",
       },
     },
+    relatedGroups: ["midi-playback"],
+    relatedTools: ["midi-player", "midi-to-sheet-music"],
   },
   {
     slug: "mime-type-lookup",
@@ -38821,6 +39558,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "搜尋和瀏覽 MIME 類型及其檔案副檔名",
       },
     },
+    relatedGroups: ["http-inspection", "file-inspection"],
+    relatedTools: ["http-status-code-lookup", "file-type-detector"],
   },
   {
     slug: "mobi-reader",
@@ -38956,6 +39695,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機閱讀未加密的 MOBI、AZW、AZW3 與 PRC 書籍，提供目錄、可調整的文字大小與專注閱讀區。",
       },
     },
+    relatedGroups: ["mobi-ebook"],
+    relatedTools: ["mobi-to-epub-converter", "mobi-to-pdf-converter"],
   },
   {
     slug: "mobi-to-epub-converter",
@@ -39079,6 +39820,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機未加密的 MOBI 或 AZW3 書籍轉換為 EPUB。保留可讀取的章節、目錄、中繼資料及支援的圖片，無須上傳書籍。",
       },
     },
+    relatedGroups: ["mobi-ebook"],
+    relatedTools: ["mobi-reader", "mobi-to-pdf-converter"],
   },
   {
     slug: "mobi-to-pdf-converter",
@@ -39214,6 +39957,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將相容且未受保護的 MOBI、AZW 或 PRC 書籍轉成可選取文字的 PDF。可預覽章節、選擇紙張大小，再儲存檔案。",
       },
     },
+    relatedGroups: ["mobi-ebook"],
+    relatedTools: ["mobi-reader", "mobi-to-epub-converter"],
   },
   {
     slug: "monitor-gradient-test",
@@ -39344,6 +40089,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "透過灰階、RGB 漸層和附有編號的黑白色階圖樣，檢查螢幕是否有色帶、暗部細節流失或亮部細節流失。",
       },
     },
+    relatedGroups: ["display-tests"],
+    relatedTools: ["dead-pixel-test", "refresh-rate-test"],
   },
   {
     slug: "morse-code-converter",
@@ -39465,6 +40212,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "文字與摩爾斯電碼相互轉換，支援音訊播放",
       },
     },
+    relatedGroups: ["text-encoding"],
+    relatedTools: ["text-encoding-converter"],
   },
   {
     slug: "mouse-tester",
@@ -39597,6 +40346,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "測試滑鼠按鍵、側鍵、連按兩下、拖曳及水平或垂直捲動，並在瀏覽器中查看指標軌跡。",
       },
     },
+    relatedGroups: ["input-device-tests"],
+    relatedTools: ["keyboard-tester", "gamepad-tester"],
   },
   {
     slug: "mp3-tag-editor",
@@ -39729,6 +40480,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中編輯 MP3 ID3 標籤和專輯封面，更新標題、藝人、專輯等資訊，無須重新編碼音訊。",
       },
     },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: ["lossless-audio-converter", "media-info-viewer"],
   },
   {
     slug: "msg-emlx-to-eml-converter",
@@ -39852,6 +40605,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Outlook 的 MSG 或 Apple Mail 的 EMLX 郵件轉成 EML，保留隨郵件儲存的附件。可用其他郵件應用程式開啟單封郵件，或另存備份。",
       },
     },
+    relatedGroups: ["email-files"],
+    relatedTools: ["email-viewer", "email-attachment-extractor"],
   },
   {
     slug: "murmurhash3-x64-128-hash-text-or-file",
@@ -39985,6 +40740,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 MurmurHash3 x64 128-bit 雜湊值。計算快速的非加密校驗和，可用於分桶、去重、快取鍵與完整性檢查。",
       },
     },
+    relatedGroups: ["murmurhash"],
+    relatedTools: [
+      "murmurhash3-x86-32-hash-text-or-file",
+      "murmurhash3-x86-128-hash-text-or-file",
+    ],
   },
   {
     slug: "murmurhash3-x86-128-hash-text-or-file",
@@ -40118,6 +40878,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 MurmurHash3 x86 128-bit 雜湊值。計算快速的非加密檢查碼，適用於分桶、去除重複、快取鍵與完整性檢查。",
       },
     },
+    relatedGroups: ["murmurhash"],
+    relatedTools: [
+      "murmurhash3-x86-32-hash-text-or-file",
+      "murmurhash3-x64-128-hash-text-or-file",
+    ],
   },
   {
     slug: "murmurhash3-x86-32-hash-text-or-file",
@@ -40251,6 +41016,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 MurmurHash3 x86 32-bit 雜湊值。計算快速 32 位元非加密校驗和，用於資料完整性驗證和效能導向的雜湊計算",
       },
     },
+    relatedGroups: ["murmurhash"],
+    relatedTools: [
+      "murmurhash3-x86-128-hash-text-or-file",
+      "murmurhash3-x64-128-hash-text-or-file",
+    ],
   },
   {
     slug: "musicxml-to-image-converter",
@@ -40383,6 +41153,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 MusicXML 或壓縮的 MXL 樂譜轉換成 PNG 或 SVG。預覽樂譜並匯出所有頁面、目前頁面或選定的小節範圍。",
       },
     },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: ["musicxml-viewer", "musicxml-to-pdf-converter"],
   },
   {
     slug: "musicxml-to-midi-converter",
@@ -40512,6 +41284,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 MusicXML 和壓縮的 MXL 樂譜轉換成 MIDI。開啟樂譜、預覽頁面、聆聽結果，再於瀏覽器中下載 .mid 檔案。",
       },
     },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: ["midi-to-musicxml-converter", "musicxml-viewer"],
   },
   {
     slug: "musicxml-to-pdf-converter",
@@ -40644,6 +41418,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 MusicXML 和壓縮的 MXL 檔案轉換成可列印的 PDF 樂譜。在瀏覽器中預覽頁面、選擇 A4 或美式 Letter 紙張，並下載向量 PDF。",
       },
     },
+    relatedGroups: ["musicxml-notation", "music-score-pdf"],
+    relatedTools: [
+      "musicxml-to-image-converter",
+      "midi-to-sheet-music",
+      "pdf-viewer",
+    ],
   },
   {
     slug: "musicxml-viewer",
@@ -40774,6 +41554,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 MusicXML 和 MXL 樂譜。放大、使用專注模式閱讀，並將樂譜下載為 PDF、PNG 或 SVG。",
       },
     },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: ["musicxml-to-image-converter", "musicxml-to-midi-converter"],
   },
   {
     slug: "my-ip-address",
@@ -40898,6 +41680,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "發現您的公共 IP 位址並獲取有關您的網際網路連線的詳細資訊，包括地理位置、ISP 詳細資訊和網路資訊",
       },
     },
+    relatedGroups: ["ip-address-lookup"],
+    relatedTools: ["ip-info-lookup", "reverse-ip-lookup"],
   },
   {
     slug: "nanoid-generator",
@@ -41030,6 +41814,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器內產生 URL 安全的 NanoID，支援自訂長度與字元集預設。",
       },
     },
+    relatedGroups: ["unique-identifiers"],
+    relatedTools: ["cuid2-generator", "uuid-v4-generator"],
   },
   {
     slug: "nft-metadata-batch-checker",
@@ -41162,6 +41948,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在鑄造前批次檢查 NFT 中繼資料 JSON。支援本機檔案或代幣 URI，可找出缺少的欄位、無效的特徵和無法存取的圖片連結。",
       },
     },
+    relatedGroups: ["nft-metadata"],
+    relatedTools: ["nft-metadata-viewer", "ipfs-downloader"],
   },
   {
     slug: "nft-metadata-viewer",
@@ -41294,6 +42082,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "透過合約位址和代幣 ID 查詢以太坊 NFT 中繼資料。檢視 ERC-721 或 ERC-1155 的代幣 URI、圖片、特徵和原始 JSON。",
       },
     },
+    relatedGroups: ["nft-metadata"],
+    relatedTools: ["nft-metadata-batch-checker", "ipfs-downloader"],
   },
   {
     slug: "notebook-export",
@@ -41426,6 +42216,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 IPYNB 筆記本轉換為 HTML、Markdown 或程式碼。保留已儲存的儲存格順序及支援的輸出，不會上傳檔案或執行程式碼。",
       },
     },
+    relatedGroups: ["notebook-document"],
+    relatedTools: ["notebook-viewer", "ipynb-to-pdf-converter"],
   },
   {
     slug: "notebook-viewer",
@@ -41549,6 +42341,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "閱讀本機 .ipynb 筆記本中的 Markdown、程式碼及已儲存的輸出，並透過儲存格導覽。不會上傳或執行程式碼。",
       },
     },
+    relatedGroups: ["notebook-document"],
+    relatedTools: ["notebook-export", "ipynb-to-pdf-converter"],
   },
   {
     slug: "number-base-converter",
@@ -41679,6 +42473,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在二進制、八進制、十進制、十六進制、32/36/62/64 進制和自定義進制 (2-64) 之間轉換數字。",
       },
     },
+    relatedGroups: ["number-bases"],
+    relatedTools: [
+      "base16-encoder",
+      "uuid-base64-hex-decimal-octal-binary-converter",
+    ],
   },
   {
     slug: "numbers-to-xlsx-converter",
@@ -41802,6 +42601,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將本機 Apple Numbers 試算表轉換為 Excel XLSX。檢視表格、查看工作表對應關係並下載資料，無須上傳。",
       },
     },
+    relatedGroups: ["spreadsheet-conversion"],
+    relatedTools: ["xlsx-viewer", "ods-to-xlsx-converter"],
   },
   {
     slug: "obj-to-stl-converter",
@@ -41933,6 +42734,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 Wavefront OBJ 網格轉換為二進位 STL 檔案，以便在切片軟體或 STL 檢視器中開啟。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "stl-to-obj-converter"],
   },
   {
     slug: "obj-viewer",
@@ -42065,6 +42868,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "以 3D 開啟 Wavefront OBJ 檔案。檢查網格，或同時選取 MTL 檔案與貼圖以查看模型外觀。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["obj-to-stl-converter", "mesh-inspector"],
   },
   {
     slug: "ods-to-xlsx-converter",
@@ -42188,6 +42993,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 OpenDocument 試算表轉換為 XLSX，支援多個工作表、具資料類型的儲存格值與資料預覽。檔案保留在您的瀏覽器中。",
       },
     },
+    relatedGroups: ["spreadsheet-conversion"],
+    relatedTools: ["xlsx-to-ods-converter", "xlsx-viewer"],
   },
   {
     slug: "odt-to-pdf-converter",
@@ -42320,6 +43127,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機將 ODT 文件與 OTT 範本轉換為 PDF，支援頁面樣式與可選取的文字，並提供 PDF 預覽與下載。",
       },
     },
+    relatedGroups: ["odt"],
+    relatedTools: ["odt-viewer"],
   },
   {
     slug: "odt-viewer",
@@ -42443,6 +43252,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機閱讀 ODT 文件與 OTT 範本，支援標題導覽、縮放及專注模式。",
       },
     },
+    relatedGroups: ["odt"],
+    relatedTools: ["odt-to-pdf-converter"],
   },
   {
     slug: "ofd-to-pdf-converter",
@@ -42567,6 +43378,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將支援的本機 OFD 文件轉換為圖片式 PDF，保留原始頁面尺寸與順序。無須上傳檔案，即可預覽每一頁。",
       },
     },
+    relatedGroups: ["ofd-document"],
+    relatedTools: ["ofd-viewer"],
   },
   {
     slug: "ofd-viewer",
@@ -42690,6 +43503,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中閱讀本機 OFD 文件。瀏覽頁面、縮放、旋轉及查看發票或出版品，無須上傳檔案。",
       },
     },
+    relatedGroups: ["ofd-document"],
+    relatedTools: ["ofd-to-pdf-converter"],
   },
   {
     slug: "openapi-to-typescript-converter",
@@ -42813,6 +43628,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中，將 OpenAPI 3.x 文件直接轉換為 TypeScript 型別，並支援常見的 openapi-typescript 產生選項。",
       },
     },
+    relatedGroups: ["typescript-generation"],
+    relatedTools: ["json-to-typescript-zod", "prettier-code-formatter"],
   },
   {
     slug: "opml-editor",
@@ -42946,6 +43763,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中編輯 OPML 檔案。整理資料夾及 RSS 或 Atom 訂閱，再下載更新後的 OPML 或複製其 XML。",
       },
     },
+    relatedGroups: ["opml"],
+    relatedTools: ["xml-to-json-converter", "json-to-xml-converter"],
   },
   {
     slug: "osm-pbf-preview",
@@ -43081,6 +43900,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟本機的 OpenStreetMap .osm.pbf 或 .pbf 區域擷取檔案。統計節點、路徑和關聯，並在離線地圖上查看樣本及其標籤。",
       },
     },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geojson-viewer"],
   },
   {
     slug: "parquet-viewer",
@@ -43215,6 +44036,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機開啟 Parquet 檔案，檢查欄位型別與巢狀結構、瀏覽資料列，並匯出 CSV 或 JSON。資料全程留在瀏覽器中。",
       },
     },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["csv-to-parquet-converter", "csv-editor"],
   },
   {
     slug: "password-strength-checker",
@@ -43338,6 +44161,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "透過熵值、字元組成與模式檢查評估密碼強度，並提供提升安全性的建議。",
       },
     },
+    relatedGroups: ["secure-credentials"],
+    relatedTools: ["random-password-generator", "bip39-mnemonic-generator"],
   },
   {
     slug: "pbkdf2-key-derivation",
@@ -43461,6 +44286,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 PBKDF2 從密碼和鹽派生金鑰。可設定迭代次數、雜湊演算法與輸出長度，支援十六進位或 Base64 輸出。",
       },
     },
+    relatedGroups: ["password-key-derivation"],
+    relatedTools: ["scrypt-key-derivation"],
   },
   {
     slug: "pdf-bookmark-editor",
@@ -43591,6 +44418,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上新增、重新命名、排序 PDF 書籤，並建立多層書籤。預覽書籤指向的頁面，再下載編輯後的 PDF，檔案無須上傳。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-viewer", "pdf-page-organizer", "pdf-merger"],
   },
   {
     slug: "pdf-compressor",
@@ -43721,6 +44550,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中壓縮掃描版和含大量圖片的 PDF。保留原本可選取的文字，下載前可比較檔案大小。",
       },
     },
+    relatedGroups: ["pdf-output"],
+    relatedTools: ["pdf-viewer", "pdf-info-viewer", "pdf-merger"],
   },
   {
     slug: "pdf-form-filler",
@@ -43844,6 +44675,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中填寫 PDF 表單。下載保留可填寫欄位的 PDF，或將表單平面化，把填寫內容固定在頁面上。不需上傳檔案。",
       },
     },
+    relatedGroups: ["pdf-form-editing"],
+    relatedTools: ["pdf-viewer", "pdf-info-viewer"],
   },
   {
     slug: "pdf-image-extractor",
@@ -43968,6 +44801,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "以 PDF 內儲存的解析度擷取照片與其他嵌入的圖片。支援預覽、逐張下載 JPG 或 PNG，也能將所有圖片打包成 ZIP，無須上傳。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
+    relatedTools: [
+      "pdf-to-image-converter",
+      "pdf-text-extractor",
+      "image-to-pdf-converter",
+    ],
   },
   {
     slug: "pdf-info-viewer",
@@ -44091,6 +44930,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器本機查看 PDF 中繼資料、頁數、版本、檔案詳細資訊與文件屬性。",
       },
     },
+    relatedGroups: ["pdf-inspection"],
+    relatedTools: ["pdf-viewer"],
   },
   {
     slug: "pdf-merger",
@@ -44214,6 +45055,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將多個 PDF 檔案合併成一份文件，並提供預覽、排序控制和自訂檔名。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-splitter", "pdf-compressor"],
   },
   {
     slug: "pdf-metadata-remover",
@@ -44346,6 +45189,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上移除 PDF 的作者、標題、關鍵字、日期和 XMP 中繼資料，並下載新的副本。檔案全程在瀏覽器中處理。",
       },
     },
+    relatedGroups: ["pdf-protection"],
+    relatedTools: ["pdf-info-viewer", "pdf-redactor", "protect-pdf"],
   },
   {
     slug: "pdf-ocr",
@@ -44470,6 +45315,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中使用免費 OCR，將掃描檔轉成可搜尋的 PDF。保留原始頁面，下載後即可搜尋、選取和複製文字。",
       },
     },
+    relatedGroups: ["pdf-content-extraction", "image-text-extraction"],
+    relatedTools: ["pdf-text-extractor"],
   },
   {
     slug: "pdf-page-number-adder",
@@ -44593,6 +45440,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中本機為選取的 PDF 頁面新增頁碼，可設定格式、位置、字體和邊距。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-merger", "pdf-splitter"],
   },
   {
     slug: "pdf-page-organizer",
@@ -44716,6 +45565,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "拖曳 PDF 頁面以重新排序、旋轉掃描頁面，或移除不需要的頁面，再下載新的 PDF。在瀏覽器中免費處理，保護你的隱私。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-merger", "pdf-splitter", "pdf-page-number-adder"],
   },
   {
     slug: "pdf-redactor",
@@ -44846,6 +45697,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上遮蔽 PDF 內容。框選姓名、地址、合約金額或簽名，下載永久移除所選內容的 PDF。檔案全程在瀏覽器中處理。",
       },
     },
+    relatedGroups: ["pdf-protection"],
+    relatedTools: ["pdf-metadata-remover", "pdf-viewer", "protect-pdf"],
   },
   {
     slug: "pdf-splitter",
@@ -44969,6 +45822,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依頁面範圍分割 PDF、將選取的頁面擷取成一個 PDF，或將多個分割檔案下載為 ZIP 壓縮檔。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-merger", "pdf-page-number-adder"],
   },
   {
     slug: "pdf-text-extractor",
@@ -45092,6 +45947,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "在瀏覽器本機從 PDF 檔案擷取可選取文字，並匯出為純文字。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
+    relatedTools: ["pdf-image-extractor", "pdf-ocr", "pdf-to-image-converter"],
   },
   {
     slug: "pdf-to-cbz-converter",
@@ -45216,6 +46073,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 PDF 漫畫轉成 CBZ。保留原始頁面順序，沿用符合條件的全頁 JPEG 掃描影像，並下載以 ZIP 格式打包的漫畫檔。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: [
+      "cbz-reader",
+      "cbz-to-pdf-converter",
+      "comic-image-extractor",
+    ],
   },
   {
     slug: "pdf-to-epub-converter",
@@ -45340,6 +46203,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 PDF 轉成可重排版面的 EPUB。保留 PDF 中可選取的文字，並使用內建 OCR 辨識掃描頁面。最適合單欄書籍。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "epub-validator", "epub-to-pdf-converter"],
   },
   {
     slug: "pdf-to-image-converter",
@@ -45464,6 +46329,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 DPI 控制、頁面預覽和 ZIP 匯出，將 PDF 頁面轉換成 PNG、JPG 或 WebP 圖片。",
       },
     },
+    relatedGroups: ["pdf-content-extraction", "pdf-image-conversion"],
+    relatedTools: ["image-to-pdf-converter", "pdf-image-extractor"],
   },
   {
     slug: "pdf-to-pdfa-converter",
@@ -45595,6 +46462,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 PDF 轉成適合長期保存的 PDF/A-1b 或 PDF/A-2b。保留文字搜尋功能，並直接在瀏覽器中檢查封存副本。",
       },
     },
+    relatedGroups: ["pdf-output"],
+    relatedTools: ["pdf-viewer", "pdf-info-viewer", "pdf-compressor"],
   },
   {
     slug: "pdf-viewer",
@@ -45718,6 +46587,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機閱讀 PDF 檔案，支援頁面導覽、縮放、文字選取與搜尋。文件始終保留在您的瀏覽器中。",
       },
     },
+    relatedGroups: ["pdf-inspection"],
+    relatedTools: ["pdf-info-viewer"],
   },
   {
     slug: "pdf-watermark",
@@ -45841,6 +46712,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為指定 PDF 頁面加上文字或圖片浮水印。在瀏覽器中私密調整旋轉角度、不透明度、位置及平鋪配置。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-merger", "pdf-splitter"],
   },
   {
     slug: "pgp-key-generator",
@@ -45976,6 +46849,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中產生 OpenPGP 金鑰對，可選擇 ECC 或 RSA、選用密碼片語保護、取得指紋，以及產生撤銷憑證。",
       },
     },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["ssh-key-generator"],
   },
   {
     slug: "placeholder-image-generator",
@@ -46108,6 +46983,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生自訂尺寸、顏色、漸層和文字的佔位圖。支援 PNG、JPG、SVG、WebP 格式及 Retina 高清輸出。",
       },
     },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-resizer", "color-picker"],
   },
   {
     slug: "ply-viewer",
@@ -46240,6 +47117,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 ASCII 與二進位 PLY 檔案。檢視彩色點雲和多邊形網格，調整點大小並查看模型尺寸。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["mesh-inspector", "mesh-simplifier"],
   },
   {
     slug: "png-optimizer",
@@ -46363,6 +47242,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中使用無損 Oxipng 最佳化壓縮 PNG 圖片，同時保留視覺品質。",
       },
     },
+    relatedGroups: ["image-file-optimization"],
+    relatedTools: ["image-size-compressor", "image-to-webp-converter"],
   },
   {
     slug: "port-number-lookup",
@@ -46464,6 +47345,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "搜尋和瀏覽常見網路連接埠號碼",
       },
     },
+    relatedGroups: ["network-ports"],
+    relatedTools: ["http-status-code-lookup"],
   },
   {
     slug: "ppt-to-pdf-converter",
@@ -46599,6 +47482,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機將支援的舊版 PowerPoint 與 WPS 簡報轉換為 PDF，保留投影片順序、尺寸、文字與圖形。",
       },
     },
+    relatedGroups: ["ppt-presentation"],
+    relatedTools: ["ppt-viewer"],
   },
   {
     slug: "ppt-viewer",
@@ -46733,6 +47618,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中閱讀本機的舊版 PowerPoint PPT、相容的 WPS DPS 簡報及 DPT 範本。",
       },
     },
+    relatedGroups: ["ppt-presentation"],
+    relatedTools: ["ppt-to-pdf-converter"],
   },
   {
     slug: "pptx-to-image-converter",
@@ -46867,6 +47754,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 PowerPoint 投影片轉成 PNG、JPG 或 WebP。預覽簡報後可直接下載單張圖片，也可將指定範圍或所有投影片打包成 ZIP 下載。",
       },
     },
+    relatedGroups: ["pptx-presentation"],
+    relatedTools: ["pptx-viewer", "pptx-to-pdf-converter"],
   },
   {
     slug: "pptx-to-markdown-converter",
@@ -47002,6 +47891,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 PowerPoint 簡報、投影片放映檔與範本轉換為 Markdown。預覽、複製及下載投影片文字與演講者備忘稿，無須上傳檔案。",
       },
     },
+    relatedGroups: ["pptx-presentation"],
+    relatedTools: ["pptx-viewer", "pptx-to-pdf-converter"],
   },
   {
     slug: "pptx-to-pdf-converter",
@@ -47137,6 +48028,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機支援的 PowerPoint 簡報、投影片放映檔與範本轉換為圖片式 PDF 頁面。預覽每張投影片，並在下載前檢查結果。無須上傳。",
       },
     },
+    relatedGroups: ["pptx-presentation"],
+    relatedTools: ["pptx-viewer", "pptx-to-markdown-converter"],
   },
   {
     slug: "pptx-viewer",
@@ -47275,6 +48168,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機閱讀 PowerPoint PPTX、PPTM、POTX、POTM、PPSX 與 PPSM 檔案，支援投影片導覽、縮放、文字選取與搜尋。無須上傳，不會執行巨集。",
       },
     },
+    relatedGroups: ["pptx-presentation"],
+    relatedTools: ["pptx-to-pdf-converter", "pptx-to-markdown-converter"],
   },
   {
     slug: "prc-id-validator",
@@ -47395,6 +48290,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "驗證居民身分證號並解析地區、出生日期與校驗位",
       },
     },
+    relatedGroups: ["identity-test-data"],
+    relatedTools: ["random-name-generator"],
   },
   {
     slug: "prettier-code-formatter",
@@ -47529,6 +48426,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中用 Prettier 格式化 JavaScript、TypeScript、JSON、HTML、CSS、Markdown、YAML、GraphQL 與相關檔案。",
       },
     },
+    relatedGroups: ["code-formatting"],
+    relatedTools: ["json-formatter", "code-screenshot-generator"],
   },
   {
     slug: "protect-pdf",
@@ -47660,6 +48559,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為 PDF 設定開啟密碼，收件者輸入密碼後才能檢視檔案。直接在瀏覽器中加密並下載受保護的副本，無須上傳檔案。",
       },
     },
+    relatedGroups: ["pdf-protection"],
+    relatedTools: ["remove-pdf-owner-password", "pdf-redactor", "pdf-viewer"],
   },
   {
     slug: "pst-viewer",
@@ -47792,6 +48693,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 Outlook PST 檔案。瀏覽郵件資料夾、搜尋和閱讀郵件、下載附件，無須上傳封存檔。",
       },
     },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: ["mbox-viewer", "email-viewer"],
   },
   {
     slug: "qr-code-generator",
@@ -47927,6 +48830,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字、連結、Wi-Fi 認證資料、聯絡人、電話操作、位置和行事曆活動產生 QR Code。可將結果下載為 PNG、JPG、WebP 或 SVG。",
       },
     },
+    relatedGroups: ["qr-code"],
+    relatedTools: ["qr-code-reader", "barcode-generator"],
   },
   {
     slug: "qr-code-reader",
@@ -48052,6 +48957,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "完全在瀏覽器中從圖片檔案或即時攝影機畫面解碼 QR Code。",
       },
     },
+    relatedGroups: ["qr-code"],
+    relatedTools: ["qr-code-generator", "barcode-reader"],
   },
   {
     slug: "radio-timecode",
@@ -48188,6 +49095,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機產生 JJY、BPC、DCF77、MSF 或 WWVB 無線電時碼音訊，協助同步相容的電波鐘。",
       },
     },
+    relatedGroups: ["clock-synchronization"],
+    relatedTools: ["current-network-time", "time-zone-converter"],
   },
   {
     slug: "random-coordinate-generator",
@@ -48311,6 +49220,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在全球範圍或指定點附近產生隨機經緯度，並以十進位度複製或下載座標。",
       },
     },
+    relatedGroups: ["location-test-data"],
+    relatedTools: ["dms-coordinate-converter", "random-postal-code-generator"],
   },
   {
     slug: "random-date-generator",
@@ -48434,6 +49345,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在開始日期與結束日期之間產生隨機日期。選擇 ISO 或本地化格式，再複製或下載整批結果。",
       },
     },
+    relatedGroups: ["date-calculations"],
+    relatedTools: ["date-age-calculator", "business-days-calculator"],
   },
   {
     slug: "random-isbn-generator",
@@ -48565,6 +49478,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生校驗位有效的隨機 ISBN-10 和 ISBN-13，供測試使用。可批次複製含或不含連字號的號碼，或下載 TXT 檔案。",
       },
     },
+    relatedGroups: ["book-identifiers"],
+    relatedTools: ["isbn-validator", "barcode-generator"],
   },
   {
     slug: "random-name-generator",
@@ -48688,6 +49603,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依語言或地區隨機產生完整姓名、名字或姓氏。複製一批結果，或將姓名下載為文字檔。",
       },
     },
+    relatedGroups: ["identity-test-data"],
+    relatedTools: [
+      "test-email-address-generator",
+      "random-phone-number-generator",
+    ],
   },
   {
     slug: "random-number-generator",
@@ -48805,6 +49725,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "產生指定範圍與數量的隨機數字，支援小數。",
       },
     },
+    relatedGroups: ["random-test-data"],
+    relatedTools: ["random-date-generator", "random-coordinate-generator"],
   },
   {
     slug: "random-password-generator",
@@ -48932,6 +49854,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "在瀏覽器中產生隨機密碼、口令短語、分組代碼和數字 PIN。",
       },
     },
+    relatedGroups: ["secure-credentials"],
+    relatedTools: ["password-strength-checker", "bip39-mnemonic-generator"],
   },
   {
     slug: "random-phone-number-generator",
@@ -49062,6 +49986,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生 12 個國家或地區的範例電話號碼，支援國內格式或國際 E.164 格式，可批次複製或下載。",
       },
     },
+    relatedGroups: ["identity-test-data"],
+    relatedTools: ["random-name-generator", "test-email-address-generator"],
   },
   {
     slug: "random-postal-code-generator",
@@ -49192,6 +50118,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生 12 個國家的郵遞區號範例，包括美國 ZIP 和 ZIP+4 郵遞區號。可整批複製或下載為文字檔。",
       },
     },
+    relatedGroups: ["location-test-data"],
+    relatedTools: ["random-coordinate-generator", "random-name-generator"],
   },
   {
     slug: "random-upc-generator",
@@ -49323,6 +50251,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生含有效檢核碼的隨機 12 位 UPC-A 代碼供測試使用。可批次複製或下載 TXT 檔案，保留開頭的零。",
       },
     },
+    relatedGroups: ["barcode"],
+    relatedTools: ["barcode-generator", "barcode-reader"],
   },
   {
     slug: "random-vin-generator",
@@ -49452,6 +50382,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生校驗碼相符的隨機 17 碼車輛識別號碼（VIN）供測試使用。批次複製 VIN 或下載 TXT 檔案。",
       },
     },
+    relatedGroups: ["vehicle-identifiers"],
+    relatedTools: ["vin-validator"],
   },
   {
     slug: "rar-to-zip-converter",
@@ -49575,6 +50507,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 RAR 壓縮檔轉成 ZIP。無須上傳壓縮檔，即可保留資料夾結構和檔名並下載 ZIP。",
       },
     },
+    relatedGroups: ["archive-files"],
+    relatedTools: ["archive-viewer", "7z-to-zip-converter"],
   },
   {
     slug: "refresh-rate-test",
@@ -49698,6 +50632,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上測量螢幕更新率（Hz），查看每個畫格的間隔時間。切換顯示器或變更顯示設定後可重新測量。",
       },
     },
+    relatedGroups: ["display-tests"],
+    relatedTools: ["dead-pixel-test", "monitor-gradient-test"],
   },
   {
     slug: "regex-tester-replacer",
@@ -49821,6 +50757,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "測試正則表達式、檢查匹配結果，並直接預覽取代後的文字輸出。",
       },
     },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["text-diff", "text-line-sorter"],
   },
   {
     slug: "remove-pdf-owner-password",
@@ -49944,6 +50882,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機移除 PDF 擁有者密碼限制，解除編輯、列印和複製權限。",
       },
     },
+    relatedGroups: ["pdf-protection"],
+    relatedTools: ["protect-pdf", "pdf-viewer"],
   },
   {
     slug: "reverse-ip-lookup",
@@ -50067,6 +51007,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中透過公開 DNS-over-HTTPS 解析器查詢 IPv4 或 IPv6 位址的反向 DNS PTR 記錄。",
       },
     },
+    relatedGroups: ["ip-address-lookup"],
+    relatedTools: ["my-ip-address", "ip-info-lookup"],
   },
   {
     slug: "rich-text-cleaner",
@@ -50197,6 +51139,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "清除貼上文字的字型、色彩與版面樣式，保留標題、清單、連結和強調格式。清理後可複製為富文字或純文字。",
       },
     },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["unicode-invisible-character-checker", "text-statistics"],
   },
   {
     slug: "ripemd128-hash-text-or-file",
@@ -50328,6 +51272,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 RIPEMD-128 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["ripemd-hashes"],
+    relatedTools: [
+      "ripemd160-hash-text-or-file",
+      "ripemd256-hash-text-or-file",
+      "ripemd320-hash-text-or-file",
+    ],
   },
   {
     slug: "ripemd160-hash-text-or-file",
@@ -50459,6 +51409,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 RIPEMD-160 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["ripemd-hashes"],
+    relatedTools: [
+      "ripemd128-hash-text-or-file",
+      "ripemd256-hash-text-or-file",
+      "ripemd320-hash-text-or-file",
+    ],
   },
   {
     slug: "ripemd256-hash-text-or-file",
@@ -50590,6 +51546,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 RIPEMD-256 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["ripemd-hashes"],
+    relatedTools: [
+      "ripemd160-hash-text-or-file",
+      "ripemd128-hash-text-or-file",
+      "ripemd320-hash-text-or-file",
+    ],
   },
   {
     slug: "ripemd320-hash-text-or-file",
@@ -50721,6 +51683,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或上傳檔案產生 RIPEMD-320 雜湊值。計算安全的密碼學校驗和，用於資料完整性驗證與安全用途",
       },
     },
+    relatedGroups: ["ripemd-hashes"],
+    relatedTools: [
+      "ripemd160-hash-text-or-file",
+      "ripemd128-hash-text-or-file",
+      "ripemd256-hash-text-or-file",
+    ],
   },
   {
     slug: "robots-txt-generator",
@@ -50852,6 +51820,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生 robots.txt 檔案，包含 User-agent 規則、Allow/Disallow 路徑與 Sitemap 連結。",
       },
     },
+    relatedGroups: ["search-crawler-files"],
+    relatedTools: ["sitemap-xml-generator", "url-parser-builder"],
   },
   {
     slug: "roman-numeral-converter",
@@ -50981,6 +51951,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "羅馬數字與阿拉伯數字雙向轉換。支援標準羅馬數字 1 到 3999（I 到 MMMCMXCIX）。",
       },
     },
+    relatedGroups: ["number-notation"],
+    relatedTools: [
+      "chinese-uppercase-number-converter",
+      "number-base-converter",
+    ],
   },
   {
     slug: "rot-cipher",
@@ -51104,6 +52079,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 ROT13、ROT5、ROT18 和 ROT47 密碼演算法加密和解密文字。支援字母、數字和 ASCII 字元的自反加密",
       },
     },
+    relatedGroups: ["classical-ciphers"],
+    relatedTools: ["base64-encoder-decoder"],
   },
   {
     slug: "rtf-to-pdf-converter",
@@ -51228,6 +52205,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將本機 RTF 文件轉換為 PDF。預覽匯出的頁面，並下載支援選取文字的 PDF。",
       },
     },
+    relatedGroups: ["rtf"],
+    relatedTools: ["rtf-viewer"],
   },
   {
     slug: "rtf-viewer",
@@ -51351,6 +52330,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "開啟本機 RTF 文件，支援格式化文字、圖片、頁面導覽、縮放與文字選取，無須上傳檔案。",
       },
     },
+    relatedGroups: ["rtf"],
+    relatedTools: ["rtf-to-pdf-converter"],
   },
   {
     slug: "s3-file-manager",
@@ -51474,6 +52455,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在線上瀏覽 Amazon S3、Cloudflare R2 和 MinIO 的儲存桶。儲存 S3 連線、上傳檔案、預覽或編輯物件，以及複製、移動或刪除檔案。",
       },
     },
+    relatedGroups: ["object-storage"],
+    relatedTools: ["file-type-detector"],
   },
   {
     slug: "screen-recorder",
@@ -51607,6 +52590,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "錄製你的螢幕、視窗或瀏覽器分頁，並可選擇擷取系統音訊與麥克風。",
       },
     },
+    relatedGroups: ["video-recording"],
+    relatedTools: ["video-trimmer", "video-to-gif"],
   },
   {
     slug: "scrypt-key-derivation",
@@ -51730,6 +52715,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 scrypt 從密碼和鹽派生金鑰。可設定 N、r、p 與輸出長度，支援 hex 或 Base64 輸出。",
       },
     },
+    relatedGroups: ["password-key-derivation"],
+    relatedTools: ["pbkdf2-key-derivation"],
   },
   {
     slug: "serial-terminal",
@@ -51861,6 +52848,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中連接 Arduino、ESP32 和其他序列裝置。傳送文字或十六進位位元組、讀取附有時間戳記的輸出，並下載工作階段記錄。",
       },
     },
+    relatedGroups: ["device-inspection"],
+    relatedTools: ["usb-device-inspector", "hid-report-viewer"],
   },
   {
     slug: "sha1-hash-text-or-file",
@@ -51984,6 +52973,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHA-1 雜湊值。更適合遺留系統相容與非安全關鍵的完整性檢查。",
       },
     },
+    relatedGroups: ["legacy-hashes"],
+    relatedTools: ["md5-hash-text-or-file", "md4-hash-text-or-file"],
   },
   {
     slug: "sha224-hash-text-or-file",
@@ -52107,6 +53098,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHA-224 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-2-hashes"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha512-hash-text-or-file",
+      "sha384-hash-text-or-file",
+    ],
   },
   {
     slug: "sha256-hash-text-or-file",
@@ -52230,6 +53227,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中計算檔案或 UTF-8 文字的 SHA-256 校驗碼。可複製十六進位、Base64、十進位或二進位格式的雜湊值。",
       },
     },
+    relatedGroups: ["sha-2-hashes"],
+    relatedTools: [
+      "sha512-hash-text-or-file",
+      "sha384-hash-text-or-file",
+      "sha224-hash-text-or-file",
+    ],
   },
   {
     slug: "sha3-224-hash-text-or-file",
@@ -52362,6 +53365,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHA3-224 (FIPS 202) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-512-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+    ],
   },
   {
     slug: "sha3-256-hash-text-or-file",
@@ -52494,6 +53503,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHA3-256 (FIPS 202) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-512-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+      "sha3-224-hash-text-or-file",
+    ],
   },
   {
     slug: "sha3-384-hash-text-or-file",
@@ -52626,6 +53641,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHA3-384 (FIPS 202) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-512-hash-text-or-file",
+      "sha3-224-hash-text-or-file",
+    ],
   },
   {
     slug: "sha3-512-hash-text-or-file",
@@ -52758,6 +53779,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHA3-512 (FIPS 202) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+      "sha3-224-hash-text-or-file",
+    ],
   },
   {
     slug: "sha384-hash-text-or-file",
@@ -52881,6 +53908,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHA-384 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-2-hashes", "subresource-integrity"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha512-hash-text-or-file",
+      "sha224-hash-text-or-file",
+    ],
   },
   {
     slug: "sha512-224-hash-text-or-file",
@@ -53013,6 +54046,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHA-512/224 (FIPS 180-4) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-2-hashes"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha512-hash-text-or-file",
+      "sha384-hash-text-or-file",
+    ],
   },
   {
     slug: "sha512-256-hash-text-or-file",
@@ -53145,6 +54184,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHA-512/256 (FIPS 180-4) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-2-hashes"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha512-hash-text-or-file",
+      "sha384-hash-text-or-file",
+    ],
   },
   {
     slug: "sha512-hash-text-or-file",
@@ -53268,6 +54313,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHA-512 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-2-hashes", "subresource-integrity"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha384-hash-text-or-file",
+      "sha224-hash-text-or-file",
+    ],
   },
   {
     slug: "shake128-hash-text-or-file",
@@ -53400,6 +54451,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHAKE128 (FIPS 202) 雜湊值。輸出可變長度的 XOF 摘要，用於加密校驗和、協定雜湊與資料完整性流程。",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-512-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+    ],
   },
   {
     slug: "shake256-hash-text-or-file",
@@ -53532,6 +54589,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SHAKE256 (FIPS 202) 雜湊值。輸出可變長度的 XOF 摘要，用於加密校驗和、協定雜湊與資料完整性流程。",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-512-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+    ],
   },
   {
     slug: "shapefile-viewer",
@@ -53666,6 +54729,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "開啟 ZIP 格式的 Esri Shapefile，或同時開啟 .shp 與其附屬檔案。在離線地圖上瀏覽圖層，並在瀏覽器中查看圖徵屬性。",
       },
     },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geojson-viewer", "epsg-coordinate-transformer"],
   },
   {
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -53800,6 +54865,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SipHash-128-2-4 金鑰雜湊。使用 128 位元十六進位金鑰，計算快速的 128 位元非密碼學雜湊，用於雜湊表、快取鍵與校驗和工作流程。",
       },
     },
+    relatedGroups: ["siphash"],
+    relatedTools: ["siphash-2-4-hash-text-or-file"],
   },
   {
     slug: "siphash-2-4-hash-text-or-file",
@@ -53933,6 +55000,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或上傳的檔案產生 SipHash-2-4 金鑰雜湊。使用 128 位元十六進位金鑰，計算快速的 64 位元非密碼學雜湊，用於雜湊表、快取鍵與校驗和工作流程。",
       },
     },
+    relatedGroups: ["siphash"],
+    relatedTools: ["siphash-128-2-4-hash-text-or-file"],
   },
   {
     slug: "sitemap-xml-generator",
@@ -54056,6 +55125,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中根據 URL 清單產生 sitemap.xml 或 sitemap index，不必切換到其他工具。",
       },
     },
+    relatedGroups: ["search-crawler-files"],
+    relatedTools: ["robots-txt-generator", "xml-to-json-converter"],
   },
   {
     slug: "slug-generator",
@@ -54176,6 +55247,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將文字轉換為網址友善的 slug，支援中文、日文、韓文、西里爾文等多語言 Unicode 轉寫",
       },
     },
+    relatedGroups: ["urls"],
+    relatedTools: ["url-component-encoder-decoder", "url-parser-builder"],
   },
   {
     slug: "sm3-hash-text-or-file",
@@ -54299,6 +55372,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 SM3 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sm3-hash"],
+    relatedTools: ["sha256-hash-text-or-file", "sha3-256-hash-text-or-file"],
   },
   {
     slug: "spf-record-validator",
@@ -54431,6 +55506,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "根據 RFC 7208 檢查貼上的 SPF TXT 記錄，直接在瀏覽器中查看機制、限定詞、修飾符及可能觸發 DNS 查詢的項目。",
       },
     },
+    relatedGroups: ["email-authentication"],
+    relatedTools: ["dmarc-report-viewer", "dns-lookup"],
   },
   {
     slug: "spreadsheet-data-export",
@@ -54568,6 +55645,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 Excel 工作表匯出為 CSV、TSV、JSON 或 Markdown。選擇工作表與儲存格範圍，預覽資料並下載，無須上傳活頁簿。",
       },
     },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: ["xlsx-viewer", "csv-editor", "csv-to-json-converter"],
   },
   {
     slug: "sql-formatter-and-linter",
@@ -54691,6 +55770,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中格式化 SQL 查詢，調整符合方言的版面規則，並在複製或下載結果前找出常見的 Lint 問題。",
       },
     },
+    relatedGroups: ["sql-workflow", "code-formatting"],
+    relatedTools: ["sqlite-to-sql", "sqlite-viewer"],
   },
   {
     slug: "sqlite-to-sql",
@@ -54814,6 +55895,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 SQLite 資料庫（.db、.sqlite 或 .sqlite3）匯出成可下載的 SQL 檔案。可匯出完整的結構與資料，也可只匯出結構。",
       },
     },
+    relatedGroups: ["sqlite-data", "sql-workflow"],
+    relatedTools: ["sqlite-viewer", "sql-formatter-and-linter"],
   },
   {
     slug: "sqlite-viewer",
@@ -54950,6 +56033,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 SQLite 資料庫、瀏覽資料表與結構、執行唯讀 SQL 查詢，並將結果匯出為 CSV 或 JSON。無須上傳。",
       },
     },
+    relatedGroups: ["sqlite-data"],
+    relatedTools: ["sqlite-to-sql", "csv-excel-to-sqlite"],
   },
   {
     slug: "sri-hash-generator",
@@ -55083,6 +56168,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為網頁資源產生子資源完整性（SRI）雜湊值。建立 SHA-256、SHA-384 或 SHA-512 雜湊值以確保外部腳本、樣式表和其他資源的完整性",
       },
     },
+    relatedGroups: ["subresource-integrity"],
+    relatedTools: ["sha256-hash-text-or-file", "sha384-hash-text-or-file"],
   },
   {
     slug: "ssh-key-generator",
@@ -55217,6 +56304,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機產生 OpenSSH Ed25519 或 RSA 金鑰對，並提供可直接複製的公鑰、私鑰和 SHA-256 指紋。",
       },
     },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["ssh-public-key-fingerprint"],
   },
   {
     slug: "ssh-public-key-fingerprint",
@@ -55350,6 +56439,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為 OpenSSH 公開金鑰、authorized_keys 行與 SSH2 公開金鑰區塊產生 SHA-256 和 MD5 指紋。",
       },
     },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["ssh-key-generator"],
   },
   {
     slug: "step-to-glb-converter",
@@ -55482,6 +56573,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 STEP 或 STP 格式的 CAD 零件及組合件轉換為 GLB 模型。保留零件配置、模型比例和支援的色彩，以便在網頁和 3D 檢視器中使用。",
       },
     },
+    relatedGroups: ["gltf-conversion"],
+    relatedTools: ["step-viewer", "gltf-viewer"],
   },
   {
     slug: "step-to-stl-converter",
@@ -55614,6 +56707,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 STEP 和 STP CAD 模型轉換為二進位 STL。保留零件尺寸與組合件位置，再下載網格供 3D 列印或檢查。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "step-viewer"],
   },
   {
     slug: "step-viewer",
@@ -55746,6 +56841,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 STEP 和 STP CAD 檔案。以 3D 檢視零件與組合件、量測距離與整體尺寸，並儲存 PNG 截圖。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["step-to-stl-converter", "step-to-glb-converter"],
   },
   {
     slug: "stereo-channel-splitter",
@@ -55879,6 +56976,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將立體聲音訊的左右聲道分別存成單聲道檔案。直接在瀏覽器中試聽各聲道，並下載為 WAV、FLAC 或 MP3。",
       },
     },
+    relatedGroups: ["audio-channels"],
+    relatedTools: ["stereo-to-mono", "audio-trimmer-merger"],
   },
   {
     slug: "stereo-to-mono",
@@ -56002,6 +57101,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將立體聲音訊轉換為單聲道 WAV。混合左右聲道或只保留其中一個，直接在瀏覽器中預覽並下載結果。",
       },
     },
+    relatedGroups: ["audio-channels"],
+    relatedTools: ["stereo-channel-splitter", "audio-trimmer-merger"],
   },
   {
     slug: "stl-cut-and-scale",
@@ -56133,6 +57234,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 STL 模型切成兩個封閉部分，或依百分比調整大小。預覽切割結果、檢查尺寸，並下載 STL 檔案供 3D 列印。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "stl-mesh-repair"],
   },
   {
     slug: "stl-mesh-repair",
@@ -56256,6 +57359,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中修復二進位或 ASCII STL 檔案。移除重複及零面積三角形、修正明確的面方向問題，並在下載前比較網格拓撲。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "mesh-inspector"],
   },
   {
     slug: "stl-to-3mf-converter",
@@ -56379,6 +57484,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 STL 網格轉換為 3MF。選擇 STL 座標單位，下載記錄實際比例的 3MF 模型。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["3mf-viewer", "3mf-to-stl-converter"],
   },
   {
     slug: "stl-to-obj-converter",
@@ -56510,6 +57617,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 ASCII 或二進位 STL 轉換為 Wavefront OBJ，並將模型的三角網格下載為 OBJ 檔案。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["obj-viewer", "obj-to-stl-converter"],
   },
   {
     slug: "stl-viewer",
@@ -56642,6 +57751,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 ASCII 或二進位 STL 檔案。旋轉、縮放並檢查三角網格，再將模型送至 3D 印表機。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-mesh-repair", "stl-cut-and-scale"],
   },
   {
     slug: "stopwatch",
@@ -56758,6 +57869,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "使用開始、暫停、計次和重置控制來記錄經過的時間。",
       },
     },
+    relatedGroups: ["timers"],
+    relatedTools: ["timer", "duration-calculator"],
   },
   {
     slug: "subtitle-converter",
@@ -56899,6 +58012,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機轉換 SRT、VTT、ASS、TTML、LRC 等字幕。批次下載檔案、調整時間，並選擇文字編碼。",
       },
     },
+    relatedGroups: ["video-subtitles"],
+    relatedTools: ["video-subtitle-generator", "text-encoding-converter"],
   },
   {
     slug: "svg-optimizer",
@@ -57022,6 +58137,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用可設定的 SVGO 清理、壓縮、預覽、複製和下載功能來優化 SVG 檔案",
       },
     },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-viewer", "svg-to-image-converter"],
   },
   {
     slug: "svg-to-image-converter",
@@ -57126,6 +58243,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "將 SVG 檔案轉換為 PNG、JPEG 或 WebP 圖片",
       },
     },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-viewer", "svg-optimizer"],
   },
   {
     slug: "svg-to-pdf-converter",
@@ -57250,6 +58369,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中將 SVG 轉成向量 PDF，保留圖稿的清晰度。可使用原始畫布尺寸，或將圖稿調整至 A4 或 US Letter 紙張。",
       },
     },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-viewer", "svg-to-image-converter"],
   },
   {
     slug: "svg-viewer",
@@ -57373,6 +58494,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機開啟 SVG 與 SVGZ 向量圖。放大、平移向量圖像、檢查尺寸，並切換透明度背景。",
       },
     },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-optimizer", "svg-to-image-converter"],
   },
   {
     slug: "test-email-address-generator",
@@ -57503,6 +58626,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 example.com、example.net 或 example.org 產生不重複的測試電子郵件地址。可整批複製或下載為文字檔。",
       },
     },
+    relatedGroups: ["email-test-data"],
+    relatedTools: ["email-validator", "random-name-generator"],
   },
   {
     slug: "text-diff",
@@ -57626,6 +58751,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中並排比較兩份文本、查看逐行變更，並匯出乾淨的統一 diff。",
       },
     },
+    relatedGroups: ["text-comparison"],
+    relatedTools: ["list-comparer", "text-line-sorter"],
   },
   {
     slug: "text-encoding-converter",
@@ -57760,6 +58887,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將文字檔案在 UTF-8、GBK、Big5 等編碼之間轉換。預覽亂碼文字、設定 BOM 和換行字元，並在本機下載而不遺失字元。",
       },
     },
+    relatedGroups: ["text-encoding"],
+    relatedTools: ["base64-encoder-decoder", "unicode-normalizer"],
   },
   {
     slug: "text-line-sorter",
@@ -57883,6 +59012,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將文字逐行依 A 到 Z 或 Z 到 A 排序。複製結果前，可選擇忽略大小寫、移除行首尾空白、刪除空白行或去除重複行。",
       },
     },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["list-comparer", "text-diff"],
   },
   {
     slug: "text-log-viewer",
@@ -58006,6 +59137,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "閱讀本機文字與記錄檔，提供行號、完整檔案搜尋、編碼選擇及專注閱讀。檔案只會留在您的裝置上。",
       },
     },
+    relatedGroups: ["text-log-inspection"],
+    relatedTools: ["text-statistics", "text-diff"],
   },
   {
     slug: "text-statistics",
@@ -58137,6 +59270,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "把任何草稿變成即時寫作分析面板，查看多語言計數、詞彙訊號、結構線索與閱讀時間估算。",
       },
     },
+    relatedGroups: ["text-analysis"],
+    relatedTools: ["case-converter", "unicode-invisible-character-checker"],
   },
   {
     slug: "time-diff-calculator",
@@ -58260,6 +59395,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "比較不同時區中的兩個本地時間，計算帶符號、絕對值、ISO 8601 與總單位形式的時間差。",
       },
     },
+    relatedGroups: ["time-calculations"],
+    relatedTools: ["duration-calculator", "time-zone-converter"],
   },
   {
     slug: "time-zone-converter",
@@ -58383,6 +59520,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在不同時區之間轉換日期與時間，支援夏令時間。比較時區偏移並複製 ISO/UTC 格式。",
       },
     },
+    relatedGroups: ["time-zones"],
+    relatedTools: ["meeting-time-planner", "time-diff-calculator"],
   },
   {
     slug: "timer",
@@ -58503,6 +59642,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "設定倒數計時，結束時可使用提示音、震動與瀏覽器通知。",
       },
     },
+    relatedGroups: ["timers"],
+    relatedTools: ["stopwatch", "duration-calculator"],
   },
   {
     slug: "tldr",
@@ -58623,6 +59764,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "依作業系統與語言搜尋及複製實用的命令列範例",
       },
     },
+    relatedGroups: ["command-line-reference"],
+    relatedTools: ["chmod-calculator", "curl-converter"],
   },
   {
     slug: "toml-to-json-converter",
@@ -58746,6 +59889,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 TOML 轉為 JSON。貼上 TOML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-toml"],
+    relatedTools: ["json-to-toml-converter", "toml-to-yaml-converter"],
   },
   {
     slug: "toml-to-yaml-converter",
@@ -58869,6 +60014,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 TOML 轉為 YAML。貼上 TOML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["yaml-toml"],
+    relatedTools: ["yaml-to-toml-converter", "toml-to-json-converter"],
   },
   {
     slug: "torrent-downloader",
@@ -58992,6 +60139,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中透過 WebTorrent 從磁力連結或 .torrent 種子檔下載。選擇所需檔案，即可查看下載進度。",
       },
     },
+    relatedGroups: ["peer-file-transfer"],
+    relatedTools: ["torrent-file-viewer", "magnet-link-viewer"],
   },
   {
     slug: "torrent-file-viewer",
@@ -59115,6 +60264,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上開啟 .torrent 種子檔，檢視 BitTorrent 資訊雜湊值、檔案清單、總大小及 Tracker。檔案由瀏覽器在本機讀取。",
       },
     },
+    relatedGroups: ["peer-file-transfer"],
+    relatedTools: ["magnet-link-viewer", "torrent-downloader"],
   },
   {
     slug: "typst-to-pdf-converter",
@@ -59239,6 +60390,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將不需外部資源的 Typst 檔案編譯為 PDF。預覽頁面、檢查原始碼診斷訊息，並下載結果，無需上傳文件。",
       },
     },
+    relatedGroups: ["typst-document"],
+    relatedTools: ["typst-viewer", "pdf-viewer"],
   },
   {
     slug: "typst-viewer",
@@ -59362,6 +60515,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機預覽不需外部資源的 Typst 文件，提供頁面導覽、縮放、搜尋及原始碼錯誤詳情。",
       },
     },
+    relatedGroups: ["typst-document"],
+    relatedTools: ["typst-to-pdf-converter", "latex-previewer"],
   },
   {
     slug: "ulid-generator",
@@ -59495,6 +60650,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中產生 Universally Unique Lexicographically Sortable Identifiers，並可選擇自訂時間戳記。",
       },
     },
+    relatedGroups: ["unique-identifiers"],
+    relatedTools: ["ksuid-generator", "uuid-v7-generator"],
   },
   {
     slug: "unicode-escape-unescape",
@@ -59618,6 +60775,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Unicode 字元轉義和反轉義為多種格式，包括 \\uXXXX、\\u{XXXXX}、HTML 實體、URL 編碼和 U+XXXX 表示法",
       },
     },
+    relatedGroups: ["web-text-encoding"],
+    relatedTools: [
+      "html-entity-encoder-decoder",
+      "url-component-encoder-decoder",
+    ],
   },
   {
     slug: "unicode-invisible-character-checker",
@@ -59739,6 +60901,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "偵測零寬、雙向控制與特殊空白字元，並匯出清理後的版本。",
       },
     },
+    relatedGroups: ["unicode-text"],
+    relatedTools: ["unicode-normalizer", "rich-text-cleaner"],
   },
   {
     slug: "unicode-normalizer",
@@ -59872,6 +61036,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將貼上的 Unicode 文字正規化為 NFC、NFD、NFKC 或 NFKD。在瀏覽器中比較碼位並複製結果。",
       },
     },
+    relatedGroups: ["unicode-text"],
+    relatedTools: [
+      "unicode-invisible-character-checker",
+      "text-encoding-converter",
+    ],
   },
   {
     slug: "unicode-punycode-converter",
@@ -59995,6 +61164,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Unicode 網域名稱編碼為 ASCII Punycode，或將 xn-- 網域解碼為可讀文字。支援國際化網域名稱（IDN）雙向轉換。",
       },
     },
+    relatedGroups: ["dns-records"],
+    relatedTools: ["dns-lookup"],
   },
   {
     slug: "unit-converter",
@@ -60125,6 +61296,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中即時換算長度、質量、溫度、面積、體積、速度、數位儲存與時間，支援公制、英制及其他各種單位。",
       },
     },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: ["number-base-converter"],
   },
   {
     slug: "unix-timestamp-converter",
@@ -60259,6 +61432,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Unix 時間戳記轉換成當地時間、UTC 或 ISO 8601，也能將日期轉回以秒、毫秒或奈秒表示的時間戳記。",
       },
     },
+    relatedGroups: ["time-conversion"],
+    relatedTools: ["time-zone-converter", "time-diff-calculator"],
   },
   {
     slug: "url-component-encoder-decoder",
@@ -60382,6 +61557,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用百分號編碼對 URL 組件進行編碼和解碼。將特殊字元轉換為 URL 安全格式，反之亦然，用於 Web 開發和 API 使用",
       },
     },
+    relatedGroups: ["urls"],
+    relatedTools: ["url-parser-builder", "html-entity-encoder-decoder"],
   },
   {
     slug: "url-parser-builder",
@@ -60505,6 +61682,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 URL 拆解為各個組成部分，並在同一個結構化編輯器中從協定、憑證、主機、路徑、查詢參數與片段重新建構 URL。",
       },
     },
+    relatedGroups: ["urls"],
+    relatedTools: ["url-component-encoder-decoder", "slug-generator"],
   },
   {
     slug: "usb-device-inspector",
@@ -60637,6 +61816,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 WebUSB 在瀏覽器中檢查 USB 裝置。查看 VID、PID、USB 版本、組態、介面與端點，並檢查裝置存取權。",
       },
     },
+    relatedGroups: ["device-inspection"],
+    relatedTools: [
+      "hid-report-viewer",
+      "serial-terminal",
+      "bluetooth-le-explorer",
+    ],
   },
   {
     slug: "user-agent-parser",
@@ -60769,6 +61954,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "解析 User-Agent 字串，識別瀏覽器、作業系統、裝置、引擎與 CPU 資訊。全程離線。",
       },
     },
+    relatedGroups: ["web-request-inspection"],
+    relatedTools: ["cookie-parser", "url-parser-builder"],
   },
   {
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
@@ -60901,6 +62088,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 UUID 轉換為 Base64、十六進位、十進位、八進位和 128-bit 二進位值，或從這些格式轉回 UUID。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-decoder", "uuid-validator", "uuid-v4-generator"],
   },
   {
     slug: "uuid-decoder",
@@ -61030,6 +62219,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "將 UUID 解碼為其版本、變體、時間戳欄位與數值表示法。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-validator", "uuid-v1-v6-converter"],
   },
   {
     slug: "uuid-max-generator",
@@ -61160,6 +62351,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生並複製標準化的全 1 max UUID，可用於上限、哨兵值和範圍測試。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-nil-generator", "uuid-validator"],
   },
   {
     slug: "uuid-nil-generator",
@@ -61291,6 +62484,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生並複製標準化的全零 nil UUID，可用於預留位置、預設值與哨兵值。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-max-generator", "uuid-validator"],
   },
   {
     slug: "uuid-v1-generator",
@@ -61425,6 +62620,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中產生一個或多個以時間為基礎的 UUID v1 識別碼，可設定 MAC 位址與時鐘序列。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-v6-generator", "uuid-v1-v6-converter", "uuid-decoder"],
   },
   {
     slug: "uuid-v1-v6-converter",
@@ -61556,6 +62753,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 UUID v1 值轉換為可排序的 UUID v6 值，或將 UUID v6 值轉回 UUID v1。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-decoder", "uuid-v1-generator", "uuid-v6-generator"],
   },
   {
     slug: "uuid-v3-generator",
@@ -61687,6 +62886,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從命名空間 UUID 和名稱產生確定性的命名式 UUID v3 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-v5-generator", "uuid-validator"],
   },
   {
     slug: "uuid-v4-bulk-generator",
@@ -61818,6 +63019,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "在瀏覽器中本機產生多筆隨機 RFC 4122 UUID v4 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-v4-generator", "uuid-validator"],
   },
   {
     slug: "uuid-v4-generator",
@@ -61948,6 +63151,13 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "直接在你的瀏覽器本機產生隨機 RFC 4122/RFC 9562 UUID v4。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: [
+      "uuid-validator",
+      "uuid-decoder",
+      "uuid-v4-bulk-generator",
+      "uuid-v7-generator",
+    ],
   },
   {
     slug: "uuid-v5-generator",
@@ -62079,6 +63289,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "完全在瀏覽器中，從命名空間 UUID 和名稱產生確定性的名稱型 UUID v5 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-v3-generator", "uuid-validator"],
   },
   {
     slug: "uuid-v6-generator",
@@ -62209,6 +63421,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中於本機產生可排序、以時間為基礎的 UUID v6 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-v1-v6-converter", "uuid-v7-generator", "uuid-decoder"],
   },
   {
     slug: "uuid-v7-generator",
@@ -62343,6 +63557,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中產生可依時間戳記排序的 UUID v7 識別碼，適用於資料庫、事件與分散式系統。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-decoder", "ulid-generator", "uuid-v4-generator"],
   },
   {
     slug: "uuid-validator",
@@ -62474,6 +63690,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "驗證 UUID 字串、檢查其版本與變體，並確認識別碼使用符合 RFC 的標準格式。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-decoder", "uuid-v4-generator"],
   },
   {
     slug: "vcard-csv-converter",
@@ -62598,6 +63816,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中互轉 vCard（.vcf）與 CSV 聯絡人檔案。開啟檔案或貼上文字，即可預覽並下載轉換結果。",
       },
     },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: ["vcard-generator", "vcf-merger"],
   },
   {
     slug: "vcard-generator",
@@ -62728,6 +63948,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "建立電子名片，並下載為 vCard（.vcf）檔案。輸入姓名、電話、電子郵件等聯絡資訊，即可即時預覽。",
       },
     },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: ["vcard-csv-converter", "vcf-merger"],
   },
   {
     slug: "vcf-merger",
@@ -62859,6 +64081,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將多個 vCard 聯絡人檔案合併為一個 VCF，並移除重複名片。保留照片、電話號碼和自訂欄位，聯絡資料會留在您的裝置上。",
       },
     },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: ["vcard-generator", "vcard-csv-converter"],
   },
   {
     slug: "video-audio-extractor",
@@ -62996,6 +64220,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中從 MP4 或 WebM 影片擷取音訊。選擇音軌並試聽後，可將 MP4 的 AAC 音軌下載為 M4A，或下載純音訊 WebM，無需重新編碼。",
       },
     },
+    relatedGroups: ["video-track-extraction"],
+    relatedTools: ["video-frame-extractor", "audio-trimmer-merger"],
   },
   {
     slug: "video-frame-extractor",
@@ -63131,6 +64357,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依指定時間點或固定間隔從影片擷取靜態圖片。可預覽 JPG 或 PNG 影格，並逐張下載或打包成 ZIP。",
       },
     },
+    relatedGroups: ["video-track-extraction"],
+    relatedTools: ["video-audio-extractor", "video-to-gif"],
   },
   {
     slug: "video-subtitle-generator",
@@ -63268,6 +64496,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中為影片自動產生字幕。編輯字幕文字與時間，將字幕軌內嵌至 MP4 或 MKV，或下載 SRT 字幕檔。",
       },
     },
+    relatedGroups: ["video-subtitles", "speech-transcription"],
+    relatedTools: ["subtitle-converter", "audio-to-text"],
   },
   {
     slug: "video-to-gif",
@@ -63401,6 +64631,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將影片片段轉為循環播放的 GIF。選擇起訖時間、影格率和寬度，即可在瀏覽器中預覽並下載。",
       },
     },
+    relatedGroups: ["animated-image-creation"],
+    relatedTools: ["gif-maker", "video-trimmer"],
   },
   {
     slug: "video-trimmer",
@@ -63524,6 +64756,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中裁剪 MP4 或 WebM 影片。設定起訖時間，預覽想保留的片段，再下載為含音訊的 MP4 或 WebM 檔。",
       },
     },
+    relatedGroups: ["video-editing", "video-track-extraction"],
+    relatedTools: ["video-to-gif", "video-audio-extractor"],
   },
   {
     slug: "vin-validator",
@@ -63638,6 +64872,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "依據長度、字元及校驗碼規則驗證車輛識別號碼（VIN）",
       },
     },
+    relatedGroups: ["vehicle-identifiers"],
+    relatedTools: ["random-vin-generator"],
   },
   {
     slug: "vlsm-calculator",
@@ -63769,6 +65005,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依主機數規劃 IPv4 子網路。輸入基礎網路的 CIDR 區塊，即可算出子網路遮罩、可用 IP 位址範圍、廣播位址及剩餘位址空間。",
       },
     },
+    relatedGroups: ["ip-subnetting"],
+    relatedTools: ["cidr-parser", "ip-range-to-cidr-converter"],
   },
   {
     slug: "warc-viewer",
@@ -63899,6 +65137,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 WARC 和 WARC.GZ 網頁封存檔。搜尋已擷取的網址、預覽儲存的網頁，以及查看擷取時間與 HTTP 標頭。",
       },
     },
+    relatedGroups: ["web-archives"],
+    relatedTools: ["webarchive-to-html-converter", "html-viewer"],
   },
   {
     slug: "webarchive-to-html-converter",
@@ -64022,6 +65262,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 Safari 的 .webarchive 檔案轉換為獨立的 HTML，保留封存的圖片與樣式。直接在瀏覽器中預覽及下載網頁。",
       },
     },
+    relatedGroups: ["web-archives"],
+    relatedTools: ["html-viewer", "warc-viewer"],
   },
   {
     slug: "webcam-test",
@@ -64145,6 +65387,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上測試網路攝影機，即時預覽畫面，查看實際影片解析度和影格率（FPS）。無須錄影即可切換攝影機並要求其他解析度。",
       },
     },
+    relatedGroups: ["camera-capture", "video-recording"],
+    relatedTools: ["camera", "microphone-test"],
   },
   {
     slug: "whirlpool-hash-text-or-file",
@@ -64276,6 +65520,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 Whirlpool 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["whirlpool-hash"],
+    relatedTools: ["sha512-hash-text-or-file", "sha3-512-hash-text-or-file"],
   },
   {
     slug: "wkt-geojson-converter",
@@ -64408,6 +65654,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在 Well-Known Text（WKT）與 GeoJSON 之間雙向轉換幾何資料。貼上文字或開啟檔案，再複製或下載結果。",
       },
     },
+    relatedGroups: ["geojson-data"],
+    relatedTools: ["geojson-viewer", "geojson-validator"],
   },
   {
     slug: "wps-to-pdf-converter",
@@ -64532,6 +65780,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將相容的 WPS Writer 文件（.wps）與範本（.wpt）轉換為 PDF，檔案全程在本機處理。",
       },
     },
+    relatedGroups: ["wps-document"],
+    relatedTools: ["wps-viewer"],
   },
   {
     slug: "wps-viewer",
@@ -64655,6 +65905,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中閱讀相容的 WPS Writer 文件（.wps）與範本（.wpt），檔案全程在本機處理。",
       },
     },
+    relatedGroups: ["wps-document"],
+    relatedTools: ["wps-to-pdf-converter"],
   },
   {
     slug: "xls-to-xlsx-converter",
@@ -64778,6 +66030,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將舊版 Excel XLS 活頁簿轉換為 XLSX，全程在本機處理。下載前可檢視工作表與儲存格資料，並查看明確的相容性說明。",
       },
     },
+    relatedGroups: ["spreadsheet-conversion"],
+    relatedTools: ["xlsx-viewer", "ods-to-xlsx-converter"],
   },
   {
     slug: "xlsx-to-ods-converter",
@@ -64901,6 +66155,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機 Excel 活頁簿轉換為 OpenDocument 試算表，支援多個工作表、具資料類型的儲存格值與資料預覽。檔案保留在您的瀏覽器中。",
       },
     },
+    relatedGroups: ["spreadsheet-conversion"],
+    relatedTools: ["ods-to-xlsx-converter", "xlsx-viewer"],
   },
   {
     slug: "xlsx-viewer",
@@ -65040,6 +66296,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在本機閱讀 Excel、CSV、ODS、Numbers、WPS 與舊版試算表。切換工作表、瀏覽儲存格，並檢視已儲存的值。無須上傳。",
       },
     },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "spreadsheet-data-export",
+      "csv-editor",
+      "xlsx-to-ods-converter",
+    ],
   },
   {
     slug: "xml-to-json-converter",
@@ -65163,6 +66425,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 XML 轉為 JSON。貼上 XML 或匯入檔案；調整選項、預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-xml"],
+    relatedTools: ["json-to-xml-converter", "json-formatter"],
   },
   {
     slug: "xxhash-xxh3-128-hash-text-or-file",
@@ -65297,6 +66561,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 xxHash XXH3 128 雜湊值。計算快速 128 位元非加密校驗和，用於資料完整性驗證和效能導向的雜湊計算",
       },
     },
+    relatedGroups: ["xxhash"],
+    relatedTools: [
+      "xxhash-xxh3-64-hash-text-or-file",
+      "xxhash-xxh64-hash-text-or-file",
+      "xxhash-xxh32-hash-text-or-file",
+    ],
   },
   {
     slug: "xxhash-xxh3-64-hash-text-or-file",
@@ -65430,6 +66700,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 xxHash XXH3 64 雜湊值。計算快速 64 位元非加密校驗和，用於資料完整性驗證和效能導向的雜湊計算",
       },
     },
+    relatedGroups: ["xxhash"],
+    relatedTools: [
+      "xxhash-xxh3-128-hash-text-or-file",
+      "xxhash-xxh64-hash-text-or-file",
+      "xxhash-xxh32-hash-text-or-file",
+    ],
   },
   {
     slug: "xxhash-xxh32-hash-text-or-file",
@@ -65562,6 +66838,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 xxHash XXH32 雜湊值。計算快速 32 位元非加密校驗和，用於資料完整性驗證和效能導向的雜湊計算",
       },
     },
+    relatedGroups: ["xxhash"],
+    relatedTools: [
+      "xxhash-xxh3-64-hash-text-or-file",
+      "xxhash-xxh3-128-hash-text-or-file",
+      "xxhash-xxh64-hash-text-or-file",
+    ],
   },
   {
     slug: "xxhash-xxh64-hash-text-or-file",
@@ -65694,6 +66976,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字輸入或檔案上傳產生 xxHash XXH64 雜湊值。計算快速 64 位元非加密校驗和，用於資料完整性驗證和效能導向的雜湊計算",
       },
     },
+    relatedGroups: ["xxhash"],
+    relatedTools: [
+      "xxhash-xxh3-64-hash-text-or-file",
+      "xxhash-xxh3-128-hash-text-or-file",
+      "xxhash-xxh32-hash-text-or-file",
+    ],
   },
   {
     slug: "yaml-to-json-converter",
@@ -65817,6 +67105,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 YAML 轉為 JSON。貼上 YAML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-yaml"],
+    relatedTools: ["json-to-yaml-converter", "json-formatter"],
   },
   {
     slug: "yaml-to-toml-converter",
@@ -65940,6 +67230,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 YAML 轉為 TOML。貼上 YAML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["yaml-toml"],
+    relatedTools: ["toml-to-yaml-converter", "yaml-to-json-converter"],
   },
   {
     slug: "zip-creator",
@@ -66073,6 +67365,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機檔案和資料夾打包成 ZIP。選擇壓縮方式，可選用 AES-256 密碼保護，無須上傳即可下載。",
       },
     },
+    relatedGroups: ["archive-files"],
+    relatedTools: ["archive-viewer", "7z-to-zip-converter"],
   },
 ]
 
@@ -66210,6 +67504,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用設定金鑰、QR 碼或 Google Authenticator 匯出資料，在瀏覽器中產生兩步驟驗證的一次性驗證碼。",
       },
     },
+    relatedGroups: ["authentication"],
+    relatedTools: ["qr-code-reader", "random-password-generator"],
   },
   "3d-model-comparison": {
     slug: "3d-model-comparison",
@@ -66343,6 +67639,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "並排比較 STL、OBJ、GLB 和 3MF 模型。以相同比例同步旋轉及縮放兩個模型，並檢查尺寸、三角面數和檔案大小。",
       },
     },
+    relatedGroups: ["mesh-inspection"],
+    relatedTools: ["mesh-inspector", "mesh-simplifier"],
   },
   "3d-printing-cost-calculator": {
     slug: "3d-printing-cost-calculator",
@@ -66474,6 +67772,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "根據線材用量、整卷價格、列印時間和用電情況估算 3D 列印成本，查看本次列印的總成本及平均每件成本。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["gcode-viewer", "stl-viewer"],
   },
   "3mf-to-stl-converter": {
     slug: "3mf-to-stl-converter",
@@ -66597,6 +67897,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 3MF 模型轉換為二進位 STL。以毫米座標保留零件尺寸與建置位置，下載網格供 STL 工作流程使用。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "stl-to-3mf-converter"],
   },
   "3mf-viewer": {
     slug: "3mf-viewer",
@@ -66727,6 +68029,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 3MF 檔案。檢查 3D 列印零件、擺放位置與可用顏色，並以毫米查看尺寸。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["3mf-to-stl-converter", "stl-viewer"],
   },
   "7z-to-zip-converter": {
     slug: "7z-to-zip-converter",
@@ -66850,6 +68154,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 7z 壓縮檔轉成 ZIP。無須上傳壓縮檔，即可保留資料夾結構和檔名並下載 ZIP。",
       },
     },
+    relatedGroups: ["archive-files"],
+    relatedTools: ["archive-viewer", "rar-to-zip-converter"],
   },
   "abc-notation-previewer": {
     slug: "abc-notation-previewer",
@@ -66981,6 +68287,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "貼上 ABC 記譜文字或開啟 .abc 檔案，即時預覽樂譜。將樂譜下載為 PDF、PNG 或 SVG，並儲存可編輯的 ABC 原始文字。",
       },
     },
+    relatedGroups: ["abc-notation"],
+    relatedTools: [
+      "abc-notation-to-midi-converter",
+      "abc-notation-to-image-converter",
+    ],
   },
   "abc-notation-to-image-converter": {
     slug: "abc-notation-to-image-converter",
@@ -67113,6 +68424,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 ABC 記譜轉換成 PNG 或 SVG 樂譜圖片。貼上 ABC 文字或開啟 .abc 檔案，從曲集中選擇曲目並下載裁去空白邊緣的樂譜。",
       },
     },
+    relatedGroups: ["abc-notation"],
+    relatedTools: ["abc-notation-previewer", "abc-notation-to-midi-converter"],
   },
   "abc-notation-to-midi-converter": {
     slug: "abc-notation-to-midi-converter",
@@ -67243,6 +68556,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 ABC 記譜轉換成 MIDI。貼上 ABC 文字或開啟 .abc 檔案，預覽並聆聽曲目，再下載 .mid 檔案或包含所選曲目的 ZIP。",
       },
     },
+    relatedGroups: ["abc-notation"],
+    relatedTools: ["abc-notation-previewer", "midi-player"],
   },
   "abc-notation-to-pdf-converter": {
     slug: "abc-notation-to-pdf-converter",
@@ -67375,6 +68690,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 ABC 記譜轉換成可列印的 PDF 樂譜。貼上 ABC 文字或開啟 .abc 檔案，從曲集中選擇曲目，並預覽 A4 或美式 Letter 頁面。",
       },
     },
+    relatedGroups: ["abc-notation", "music-score-pdf"],
+    relatedTools: ["musicxml-to-pdf-converter", "pdf-viewer"],
   },
   "adler32-hash-text-or-file": {
     slug: "adler32-hash-text-or-file",
@@ -67506,6 +68823,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 Adler-32 校驗和。計算快速校驗值，用於資料完整性驗證與錯誤偵測",
       },
     },
+    relatedGroups: ["checksums"],
+    relatedTools: ["crc-checksum-calculator", "xxhash-xxh32-hash-text-or-file"],
   },
   "aes-decryptor": {
     slug: "aes-decryptor",
@@ -67640,6 +68959,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用原始密碼或原始十六進位金鑰，解密來自 InBrowser.App 的 AES JSON 封套。",
       },
     },
+    relatedGroups: ["aes-encryption"],
+    relatedTools: ["aes-encryptor"],
   },
   "aes-encryptor": {
     slug: "aes-encryptor",
@@ -67774,6 +69095,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用由密碼衍生的金鑰或原始十六進位金鑰，在瀏覽器中以 AES-GCM、AES-CBC 或 AES-CTR 加密文字或檔案。",
       },
     },
+    relatedGroups: ["aes-encryption"],
+    relatedTools: ["aes-decryptor"],
   },
   "ai-image-upscaler": {
     slug: "ai-image-upscaler",
@@ -67905,6 +69228,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 AI 將圖片解析度提高至 2 倍或 4 倍。在瀏覽器中放大 JPG、PNG 和 WebP 圖片，比較結果並下載為 PNG，無須上傳。",
       },
     },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-resizer", "image-comparator"],
   },
   "animated-avif-converter": {
     slug: "animated-avif-converter",
@@ -68028,6 +69353,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中互相轉換動態 AVIF、GIF、APNG 和動態 WebP。選擇輸出格式、預覽動畫並下載。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: ["gif-to-animated-webp-converter", "apng-maker"],
   },
   "animated-webp-maker": {
     slug: "animated-webp-maker",
@@ -68160,6 +69487,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將圖片合成動態 WebP。可調整影格順序、每個影格的顯示時間和循環次數，匯出時保留透明度。",
       },
     },
+    relatedGroups: ["animated-image-creation"],
+    relatedTools: ["gif-maker", "apng-maker"],
   },
   "animated-webp-to-apng-converter": {
     slug: "animated-webp-to-apng-converter",
@@ -68283,6 +69612,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將動態 WebP 轉為動態 PNG（APNG），保留影格播放時間、循環設定和透明度，預覽後即可下載。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: [
+      "apng-to-animated-webp-converter",
+      "animated-webp-to-gif-converter",
+    ],
   },
   "animated-webp-to-gif-converter": {
     slug: "animated-webp-to-gif-converter",
@@ -68414,6 +69748,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將動態 WebP 轉為 GIF。保留影格時間和循環設定，播放預覽後即可下載，無需上傳檔案。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: [
+      "gif-to-animated-webp-converter",
+      "animated-webp-to-apng-converter",
+    ],
   },
   "apk-manifest-viewer": {
     slug: "apk-manifest-viewer",
@@ -68545,6 +69884,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 Android APK 並檢視 AndroidManifest.xml。查看套件名稱、版本、SDK 級別、宣告的權限，以及解碼後的 XML。",
       },
     },
+    relatedGroups: ["mobile-app-inspection"],
+    relatedTools: ["ipa-metadata-viewer", "archive-viewer"],
   },
   "apng-maker": {
     slug: "apng-maker",
@@ -68668,6 +70009,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將圖片合成 APNG 動畫。可調整影格順序、每個影格的顯示時間和循環次數，匯出時保留透明度。",
       },
     },
+    relatedGroups: ["animated-image-creation"],
+    relatedTools: ["gif-maker", "animated-webp-maker"],
   },
   "apng-to-animated-webp-converter": {
     slug: "apng-to-animated-webp-converter",
@@ -68791,6 +70134,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將動態 PNG（.png 或 .apng）轉為動態 WebP，保留影格播放時間、循環設定和透明度，預覽後即可下載。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: ["animated-webp-to-apng-converter", "apng-to-gif-converter"],
   },
   "apng-to-gif-converter": {
     slug: "apng-to-gif-converter",
@@ -68914,6 +70259,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將動態 PNG（.apng 或 .png）轉為 GIF。保留影格時間和循環設定，預覽後即可下載，無需上傳檔案。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: ["gif-to-apng-converter", "apng-to-animated-webp-converter"],
   },
   "archive-viewer": {
     slug: "archive-viewer",
@@ -69049,6 +70396,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 7z、RAR、ZIP、TAR、GZIP、Zstandard 等格式。瀏覽資料夾、預覽項目，並下載個別檔案。",
       },
     },
+    relatedGroups: ["archive-files"],
+    relatedTools: [
+      "7z-to-zip-converter",
+      "rar-to-zip-converter",
+      "zip-creator",
+    ],
   },
   "argon2-hash-password": {
     slug: "argon2-hash-password",
@@ -69172,6 +70525,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中產生編碼後的 Argon2 密碼雜湊，可設定演算法、記憶體、迭代次數、平行度、鹽值，以及選用的秘密值",
       },
     },
+    relatedGroups: ["argon2-password-hashing"],
+    relatedTools: [
+      "argon2-hash-password-verifier",
+      "password-strength-checker",
+    ],
   },
   "argon2-hash-password-verifier": {
     slug: "argon2-hash-password-verifier",
@@ -69303,6 +70661,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "驗證密碼是否符合已編碼的 Argon2 雜湊字串。會在你的瀏覽器本機執行，並支援選用的 pepper/secret 驗證。",
       },
     },
+    relatedGroups: ["argon2-password-hashing"],
+    relatedTools: ["argon2-hash-password", "password-strength-checker"],
   },
   "ascii-art-generator": {
     slug: "ascii-art-generator",
@@ -69426,6 +70786,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用多種 figlet 字型將文字轉換為 ASCII 藝術。輸入文字或短語，選擇字型，然後複製結果。",
       },
     },
+    relatedGroups: ["text-art"],
+    relatedTools: ["case-converter"],
   },
   "asciidoc-to-html-converter": {
     slug: "asciidoc-to-html-converter",
@@ -69549,6 +70911,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 ADOC 或 AsciiDoc 文件轉換為獨立的 HTML 檔案，保留可選取的文字與內嵌圖片，並提供安全預覽。檔案不會上傳。",
       },
     },
+    relatedGroups: ["asciidoc"],
+    relatedTools: ["asciidoc-viewer", "asciidoc-to-pdf-converter"],
   },
   "asciidoc-to-pdf-converter": {
     slug: "asciidoc-to-pdf-converter",
@@ -69673,6 +71037,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將本機 ADOC 或 AsciiDoc 文件轉換為 PDF。預覽採用固定主題的 A4 圖片頁面，並下載結果，無須上傳檔案。",
       },
     },
+    relatedGroups: ["asciidoc"],
+    relatedTools: ["asciidoc-viewer", "asciidoc-to-html-converter"],
   },
   "asciidoc-viewer": {
     slug: "asciidoc-viewer",
@@ -69796,6 +71162,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "閱讀本機 AsciiDoc 手冊與文章，提供大綱、閱讀大小調整及專注模式。檔案保留在您的裝置上。",
       },
     },
+    relatedGroups: ["asciidoc"],
+    relatedTools: ["asciidoc-to-html-converter", "asciidoc-to-pdf-converter"],
   },
   "audio-loudness-normalizer": {
     slug: "audio-loudness-normalizer",
@@ -69928,6 +71296,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Podcast、音樂或廣播音訊的響度調整至目標 LUFS。在瀏覽器中比較響度和真峰值、預聽結果並下載 WAV。",
       },
     },
+    relatedGroups: ["audio-cleanup"],
+    relatedTools: ["audio-noise-reduction", "audio-trimmer-merger"],
   },
   "audio-noise-reduction": {
     slug: "audio-noise-reduction",
@@ -70059,6 +71429,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "降低音訊中持續的嘶嘶聲和風扇噪音。在相同播放位置比較原始與降噪後的錄音，再下載 WAV。",
       },
     },
+    relatedGroups: ["audio-cleanup"],
+    relatedTools: ["audio-silence-remover", "audio-loudness-normalizer"],
   },
   "audio-recorder": {
     slug: "audio-recorder",
@@ -70178,6 +71550,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "在本機錄製麥克風音訊、預覽錄音，並下載檔案。",
       },
     },
+    relatedGroups: ["audio-recording"],
+    relatedTools: [
+      "microphone-test",
+      "audio-trimmer-merger",
+      "audio-noise-reduction",
+    ],
   },
   "audio-silence-remover": {
     slug: "audio-silence-remover",
@@ -70301,6 +71679,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "偵測並縮短 Podcast、訪談和語音錄音中的長時間靜音。調整靜音閾值、預聽剪輯結果，並在本機下載 WAV。",
       },
     },
+    relatedGroups: ["audio-cleanup"],
+    relatedTools: ["audio-noise-reduction", "audio-trimmer-merger"],
   },
   "audio-spectrum-analyzer": {
     slug: "audio-spectrum-analyzer",
@@ -70433,6 +71813,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "查看音訊檔案的頻譜。在對數或線性 FFT 圖表上查看以 Hz 表示的峰值頻率和以 dBFS 表示的電平，並在本機播放音訊。",
       },
     },
+    relatedGroups: ["audio-cleanup"],
+    relatedTools: ["audio-noise-reduction", "audio-loudness-normalizer"],
   },
   "audio-to-text": {
     slug: "audio-to-text",
@@ -70571,6 +71953,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將會議錄音、訪談和語音備忘錄轉成文字。編輯逐字稿，並匯出附時間戳記的 TXT、SRT 或 VTT。",
       },
     },
+    relatedGroups: ["speech-transcription"],
+    relatedTools: ["video-subtitle-generator", "audio-recorder"],
   },
   "audio-trimmer-merger": {
     slug: "audio-trimmer-merger",
@@ -70705,6 +72089,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "透過波形選取範圍裁剪音訊、排列片段、加入交叉淡化，並選擇匯出格式。所有處理都在瀏覽器中完成。",
       },
     },
+    relatedGroups: ["audio-cleanup"],
+    relatedTools: ["audio-silence-remover", "audio-loudness-normalizer"],
   },
   "azw3-to-pdf-converter": {
     slug: "azw3-to-pdf-converter",
@@ -70838,6 +72224,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將相容且未受保護的 Kindle AZW3 電子書轉成可選取文字的 PDF。可預覽章節和圖片、選擇紙張大小，再儲存檔案。",
       },
     },
+    relatedGroups: ["mobi-ebook"],
+    relatedTools: ["pdf-viewer", "pdf-to-epub-converter"],
   },
   "barcode-generator": {
     slug: "barcode-generator",
@@ -70961,6 +72349,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器內產生條碼（CODE128、EAN、UPC 等），可下載為 PNG / SVG / JPEG / WebP。",
       },
     },
+    relatedGroups: ["barcode"],
+    relatedTools: ["barcode-reader", "qr-code-generator"],
   },
   "barcode-reader": {
     slug: "barcode-reader",
@@ -71094,6 +72484,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從圖片檔或即時相機畫面解碼條碼與 QR Code，全程在瀏覽器中完成。",
       },
     },
+    relatedGroups: ["barcode"],
+    relatedTools: ["barcode-generator", "qr-code-reader"],
   },
   "base16-decoder": {
     slug: "base16-decoder",
@@ -71226,6 +72618,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Base16（Hex）文字或檔案解碼為原始位元組，用於檢視、測試和工具處理。",
       },
     },
+    relatedGroups: ["base16-encoding"],
+    relatedTools: ["base16-encoder", "base64-encoder-decoder"],
   },
   "base16-encoder": {
     slug: "base16-encoder",
@@ -71358,6 +72752,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將文字或檔案編碼為 Base16（Hex），用於資料傳輸、除錯和 Web 開發。",
       },
     },
+    relatedGroups: ["base16-encoding"],
+    relatedTools: ["base16-decoder", "base64-encoder-decoder"],
   },
   "base32-decoder": {
     slug: "base32-decoder",
@@ -71481,6 +72877,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Base32 文字或檔案解碼還原為原始資料，用於傳輸、儲存和整合。",
       },
     },
+    relatedGroups: ["base32-encoding"],
+    relatedTools: ["base32-encoder", "base64-encoder-decoder"],
   },
   "base32-encoder": {
     slug: "base32-encoder",
@@ -71604,6 +73002,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將文字或檔案編碼為 Base32，用於資料傳輸、儲存和 Web 開發。",
       },
     },
+    relatedGroups: ["base32-encoding"],
+    relatedTools: ["base32-decoder", "base64-encoder-decoder"],
   },
   "base58-decoder": {
     slug: "base58-decoder",
@@ -71737,6 +73137,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Base58 文字或檔案解碼還原為原始資料，用於傳輸、儲存和整合。",
       },
     },
+    relatedGroups: ["base58-encoding"],
+    relatedTools: ["base58-encoder", "base64-encoder-decoder"],
   },
   "base58-encoder": {
     slug: "base58-encoder",
@@ -71869,6 +73271,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將文字或檔案編碼為 Base58，用於資料傳輸、儲存和 Web 開發。",
       },
     },
+    relatedGroups: ["base58-encoding"],
+    relatedTools: ["base58-decoder", "base64-encoder-decoder"],
   },
   "base64-encoder-decoder": {
     slug: "base64-encoder-decoder",
@@ -71992,6 +73396,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中將純文字編碼為 Base64，或將 Base64 解碼回 Unicode 文字。",
       },
     },
+    relatedGroups: ["text-encoding"],
+    relatedTools: ["text-encoding-converter", "file-to-data-uri-converter"],
   },
   "base85-decoder": {
     slug: "base85-decoder",
@@ -72125,6 +73531,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Base85 文字或檔案解碼還原為原始資料，用於傳輸、儲存和整合。",
       },
     },
+    relatedGroups: ["base85-encoding"],
+    relatedTools: ["base85-encoder", "base64-encoder-decoder"],
   },
   "base85-encoder": {
     slug: "base85-encoder",
@@ -72258,6 +73666,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將文字或檔案編碼為 Base85，用於資料傳輸、儲存和 Web 開發。",
       },
     },
+    relatedGroups: ["base85-encoding"],
+    relatedTools: ["base85-decoder", "base64-encoder-decoder"],
   },
   "basic-auth-decoder": {
     slug: "basic-auth-decoder",
@@ -72393,6 +73803,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "解碼 HTTP Basic Authorization 標頭，從 Base64 提取使用者名稱與密碼。用於除錯與 API 測試",
       },
     },
+    relatedGroups: ["basic-authentication"],
+    relatedTools: ["basic-auth-generator"],
   },
   "basic-auth-generator": {
     slug: "basic-auth-generator",
@@ -72526,6 +73938,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "透過將使用者名稱與密碼編碼為 Base64 來產生 HTTP Basic Authorization 標頭。快速建立用於 API 測試與開發的認證資料",
       },
     },
+    relatedGroups: ["basic-authentication"],
+    relatedTools: ["basic-auth-decoder"],
   },
   "batch-image-converter": {
     slug: "batch-image-converter",
@@ -72669,6 +74083,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將多張 HEIC、PNG、TIFF、AVIF 等圖片一次轉為 JPG、PNG 或 WebP，並打包成 ZIP 下載。免費使用，無須上傳圖片。",
       },
     },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: ["image-to-webp-converter", "image-to-jpg-converter"],
   },
   "bcrypt-hash-password": {
     slug: "bcrypt-hash-password",
@@ -72800,6 +74216,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機產生 bcrypt 密碼 hash，可設定 cost、每次使用新的 salt，並輸出可直接複製到驗證系統的結果。",
       },
     },
+    relatedGroups: ["bcrypt-password-hashing"],
+    relatedTools: [
+      "bcrypt-hash-password-verifier",
+      "password-strength-checker",
+    ],
   },
   "bcrypt-hash-password-verifier": {
     slug: "bcrypt-hash-password-verifier",
@@ -72931,6 +74352,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中本機驗證純文字密碼是否符合 bcrypt 雜湊。適合用來偵錯驗證流程並檢查密碼遷移",
       },
     },
+    relatedGroups: ["bcrypt-password-hashing"],
+    relatedTools: ["bcrypt-hash-password", "password-strength-checker"],
   },
   "bibliography-converter": {
     slug: "bibliography-converter",
@@ -73067,6 +74490,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "轉換 BibTeX、RIS 和 CSL JSON，找出可能重複的參考文獻，或產生 APA、MLA 或 Chicago 格式的參考文獻清單。可複製或下載結果。",
       },
     },
+    relatedGroups: ["bibliography-tools"],
+    relatedTools: ["isbn-validator", "random-isbn-generator"],
   },
   "bic-swift-validator": {
     slug: "bic-swift-validator",
@@ -73186,6 +74611,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "驗證 BIC/SWIFT 代碼並解析銀行、國家和分行資訊。",
       },
     },
+    relatedGroups: ["bank-identifiers"],
+    relatedTools: ["iban-validator"],
   },
   "bill-splitter": {
     slug: "bill-splitter",
@@ -73319,6 +74746,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "聚餐、搭車或團購都能用。支援平分帳單、指定金額或按比例分攤，還能複製每人應付明細。帳單無須上傳。",
       },
     },
+    relatedGroups: ["financial-calculators"],
+    relatedTools: ["compound-interest-calculator"],
   },
   "binary-plist-json-converter": {
     slug: "binary-plist-json-converter",
@@ -73449,6 +74878,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 Apple 二進位 .plist 檔案轉換成 JSON，或轉回 Plist。保留日期、位元組資料及大型整數，並複製或下載結果。",
       },
     },
+    relatedGroups: ["binary-data-formats"],
+    relatedTools: ["json-formatter", "cbor-messagepack-converter"],
   },
   "bip39-mnemonic-generator": {
     slug: "bip39-mnemonic-generator",
@@ -73576,6 +75007,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "在瀏覽器中產生、驗證與轉換 BIP39 助記詞。",
       },
     },
+    relatedGroups: ["secure-credentials"],
+    relatedTools: ["random-password-generator", "password-strength-checker"],
   },
   "blake2b-hash-text-or-file": {
     slug: "blake2b-hash-text-or-file",
@@ -73708,6 +75141,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 BLAKE2b 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["blake-hashes"],
+    relatedTools: ["blake3-hash-text-or-file", "blake2s-hash-text-or-file"],
   },
   "blake2s-hash-text-or-file": {
     slug: "blake2s-hash-text-or-file",
@@ -73840,6 +75275,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 BLAKE2s 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["blake-hashes"],
+    relatedTools: ["blake3-hash-text-or-file", "blake2b-hash-text-or-file"],
   },
   "blake3-hash-text-or-file": {
     slug: "blake3-hash-text-or-file",
@@ -73963,6 +75400,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 BLAKE3 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["blake-hashes"],
+    relatedTools: ["blake2b-hash-text-or-file", "blake2s-hash-text-or-file"],
   },
   "bluetooth-le-explorer": {
     slug: "bluetooth-le-explorer",
@@ -74094,6 +75533,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中連接藍牙低功耗裝置。瀏覽 GATT 服務、以十六進位或文字讀取特性值，並記錄通知。",
       },
     },
+    relatedGroups: ["device-inspection"],
+    relatedTools: ["usb-device-inspector", "hid-report-viewer"],
   },
   "bpm-detector": {
     slug: "bpm-detector",
@@ -74218,6 +75659,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "偵測歌曲或音訊循環的速度，以每分鐘拍數表示。比較一半和兩倍的 BPM，播放原始音訊並複製估計值。",
       },
     },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["metronome", "audio-spectrum-analyzer"],
   },
   "bpmn-to-pdf-converter": {
     slug: "bpmn-to-pdf-converter",
@@ -74351,6 +75794,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 .bpmn 或 .xml 檔案，預覽 BPMN 流程圖並轉存為向量 PDF。支援原圖尺寸、A4 和 US Letter。",
       },
     },
+    relatedGroups: ["bpmn"],
+    relatedTools: ["bpmn-viewer"],
   },
   "bpmn-viewer": {
     slug: "bpmn-viewer",
@@ -74484,6 +75929,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中檢視 .bpmn 或 .xml 檔案中的 BPMN 2.0 流程圖。支援平移、縮放、配合視窗及下載 PDF 或 SVG。",
       },
     },
+    relatedGroups: ["bpmn"],
+    relatedTools: ["bpmn-to-pdf-converter"],
   },
   "business-days-calculator": {
     slug: "business-days-calculator",
@@ -74607,6 +76054,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "統計日期之間的工作日，並依自訂週末與節假日進行工作日加減。",
       },
     },
+    relatedGroups: ["date-calculations"],
+    relatedTools: ["date-age-calculator", "random-date-generator"],
   },
   "caj-to-pdf-converter": {
     slug: "caj-to-pdf-converter",
@@ -74740,6 +76189,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機將支援的 CAJ、KDH 與 NH 文件轉換為 PDF。預覽頁面並下載 PDF，無須上傳論文。",
       },
     },
+    relatedGroups: ["caj"],
+    relatedTools: ["caj-viewer"],
   },
   "caj-viewer": {
     slug: "caj-viewer",
@@ -74872,6 +76323,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "閱讀本機 CAJ、KDH 與 NH 論文，提供翻頁、縮圖、縮放功能，並可在有文字的部分進行搜尋。",
       },
     },
+    relatedGroups: ["caj"],
+    relatedTools: ["caj-to-pdf-converter"],
   },
   camera: {
     slug: "camera",
@@ -74994,6 +76447,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "使用裝置相機在本機拍照、錄製短片，並下載結果。",
       },
     },
+    relatedGroups: ["camera-capture"],
+    relatedTools: ["webcam-test", "image-cropper"],
   },
   "case-converter": {
     slug: "case-converter",
@@ -75127,6 +76582,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在不同命名慣例之間轉換文字：camelCase、PascalCase、snake_case、kebab-case 等。",
       },
     },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["text-statistics", "text-line-sorter"],
   },
   "cb7-reader": {
     slug: "cb7-reader",
@@ -75250,6 +76707,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 CB7（7z）漫畫。可翻頁、透過縮圖跳頁、縮放圖片，以及由右至左閱讀。檔案會留在您的裝置上。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["cb7-to-pdf-converter", "comic-image-extractor"],
   },
   "cb7-to-pdf-converter": {
     slug: "cb7-to-pdf-converter",
@@ -75374,6 +76833,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 CB7 漫畫或內含漫畫圖片的 7z 壓縮檔轉成 PDF。預覽依資料夾和檔名排序的頁面，並直接在瀏覽器下載，保留圖片的原始比例。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["cb7-reader", "pdf-viewer", "comic-image-extractor"],
   },
   "cbor-messagepack-converter": {
     slug: "cbor-messagepack-converter",
@@ -75506,6 +76967,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 JSON 轉換為 CBOR 或 MessagePack，協助 API 除錯。解碼 Hex、Base64、Base64URL 或二進位檔案，並在瀏覽器本機複製或下載結果。",
       },
     },
+    relatedGroups: ["binary-data-formats"],
+    relatedTools: ["binary-plist-json-converter", "hex-editor"],
   },
   "cbr-reader": {
     slug: "cbr-reader",
@@ -75629,6 +77092,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 CBR（RAR）漫畫。可翻頁、透過縮圖跳頁、縮放圖片，以及由右至左閱讀。檔案會留在您的裝置上。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: [
+      "cbr-to-cbz-converter",
+      "cbr-to-pdf-converter",
+      "comic-image-extractor",
+    ],
   },
   "cbr-to-cbz-converter": {
     slug: "cbr-to-cbz-converter",
@@ -75752,6 +77221,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 CBR 漫畫或內含漫畫圖片的 RAR 壓縮檔轉成 CBZ。重新打包成 ZIP 格式，保留原始頁面圖片、閱讀順序與 ComicInfo.xml。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["cbz-reader", "cbr-reader", "cbz-to-epub-converter"],
   },
   "cbr-to-pdf-converter": {
     slug: "cbr-to-pdf-converter",
@@ -75876,6 +77347,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中將 CBR 漫畫轉成 PDF，保留頁面順序和圖片比例。可先預覽再下載，無須上傳檔案。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["cbr-reader", "pdf-viewer", "cbr-to-cbz-converter"],
   },
   "cbz-reader": {
     slug: "cbz-reader",
@@ -75999,6 +77472,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "閱讀本機 CBZ 漫畫，支援自然頁面排序、縮圖、縮放、符合頁面與寬度，以及由左至右或由右至左閱讀。檔案會留在您的裝置上。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: [
+      "cbz-to-pdf-converter",
+      "comic-image-extractor",
+      "cbz-to-epub-converter",
+    ],
   },
   "cbz-to-epub-converter": {
     slug: "cbz-to-epub-converter",
@@ -76131,6 +77610,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 CBZ、CBR 漫畫或內含漫畫圖片的 ZIP、RAR 壓縮檔轉成固定版面 EPUB。保留頁面順序與圖片比例，並以第一張圖片作為封面。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["epub-reader", "cbz-reader", "epub-validator"],
   },
   "cbz-to-pdf-converter": {
     slug: "cbz-to-pdf-converter",
@@ -76255,6 +77736,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 CBZ 漫畫依頁面自然順序轉換為 PDF。保留圖片比例、預覽結果並下載，無須上傳漫畫。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["cbz-reader", "pdf-viewer", "comic-image-extractor"],
   },
   "certificate-public-key-parser": {
     slug: "certificate-public-key-parser",
@@ -76387,6 +77870,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "解析 PEM、DER 或 base64 DER 形式的 X.509 憑證與公開金鑰。直接在瀏覽器本機檢視主體、簽發者、有效日期、指紋、擴充欄位與金鑰詳細資訊。",
       },
     },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["csr-generator"],
   },
   "chinese-text-converter": {
     slug: "chinese-text-converter",
@@ -76524,6 +78009,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器內將簡體轉繁體、繁體轉簡體。可選擇通用繁體、台灣字形（可一併轉換台灣用語）或香港字形。",
       },
     },
+    relatedGroups: ["chinese-text-tools"],
+    relatedTools: ["chinese-text-formatter", "chinese-to-pinyin"],
   },
   "chinese-text-formatter": {
     slug: "chinese-text-formatter",
@@ -76655,6 +78142,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在漢字與拉丁字母或數字之間加空格，並整理中文標點周圍的空格。在瀏覽器中預覽並複製排版後的文字。",
       },
     },
+    relatedGroups: ["chinese-text-tools"],
+    relatedTools: ["chinese-text-converter", "chinese-to-pinyin"],
   },
   "chinese-to-pinyin": {
     slug: "chinese-to-pinyin",
@@ -76791,6 +78280,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上中文轉拼音，支援簡體字和繁體字。可選擇聲調符號、聲調數字或不帶聲調，並在瀏覽器中複製漢語拼音。",
       },
     },
+    relatedGroups: ["chinese-text-tools"],
+    relatedTools: ["chinese-text-converter", "chinese-text-formatter"],
   },
   "chinese-uppercase-number-converter": {
     slug: "chinese-uppercase-number-converter",
@@ -76914,6 +78405,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "輸入金額即可轉成繁體國字大寫，例如 1,250 → 壹仟貳佰伍拾圓整。也可將國字大寫轉回數字，支援負數與最多兩位小數。",
       },
     },
+    relatedGroups: ["number-notation"],
+    relatedTools: ["roman-numeral-converter", "number-base-converter"],
   },
   "chm-to-pdf-converter": {
     slug: "chm-to-pdf-converter",
@@ -77046,6 +78539,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "免費將 CHM 檔案轉成可搜尋的 PDF。預覽 Windows 說明檔、軟體手冊和 CHM 電子書，再儲存為可選取文字的 PDF。",
       },
     },
+    relatedGroups: ["chm"],
+    relatedTools: ["chm-viewer"],
   },
   "chm-viewer": {
     slug: "chm-viewer",
@@ -77177,6 +78672,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 CHM 檔案，透過目錄閱讀 Windows 說明檔、軟體手冊和 CHM 電子書，無須上傳或安裝。",
       },
     },
+    relatedGroups: ["chm"],
+    relatedTools: ["chm-to-pdf-converter"],
   },
   "chmod-calculator": {
     slug: "chmod-calculator",
@@ -77300,6 +78797,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在數字 (755) 和符號 (rwxr-xr-x) 表示法之間轉換 Unix 檔案權限",
       },
     },
+    relatedGroups: ["file-permissions"],
+    relatedTools: ["tldr"],
   },
   "chromatic-tuner": {
     slug: "chromatic-tuner",
@@ -77431,6 +78930,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用麥克風為吉他、烏克麗麗或其他樂器調音。查看音名、頻率（Hz）和偏高或偏低的音分數，也能播放參考音。",
       },
     },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["metronome", "microphone-test"],
   },
   "cidr-parser": {
     slug: "cidr-parser",
@@ -77554,6 +79055,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "解析 CIDR 記號以獲取 IP 位址和網路的詳細資訊，支援 IPv4 和 IPv6 格式。立即獲取網路位址、廣播位址和可用 IP 範圍",
       },
     },
+    relatedGroups: ["ip-subnetting"],
+    relatedTools: ["ip-range-to-cidr-converter", "cidrs-merger-excluder"],
   },
   "cidrs-merger-excluder": {
     slug: "cidrs-merger-excluder",
@@ -77677,6 +79180,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "合併 IPv4 與 IPv6 CIDR 區塊、扣除要排除的網路，並複製最精簡的結果 CIDR 清單。",
       },
     },
+    relatedGroups: ["ip-subnetting"],
+    relatedTools: ["cidr-parser", "ip-range-to-cidr-converter"],
   },
   "cityhash64-hash-text-or-file": {
     slug: "cityhash64-hash-text-or-file",
@@ -77809,6 +79314,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或上傳檔案產生 CityHash64 雜湊值，可選擇加入種子，用於重視效能的校驗和與快取鍵。",
       },
     },
+    relatedGroups: ["fast-noncryptographic-hashes"],
+    relatedTools: [
+      "xxhash-xxh3-64-hash-text-or-file",
+      "murmurhash3-x64-128-hash-text-or-file",
+    ],
   },
   "code-screenshot-generator": {
     slug: "code-screenshot-generator",
@@ -77932,6 +79442,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生具語法醒目提示的程式碼截圖，並匯出為 SVG、PNG、JPEG、WebP 或 HTML。",
       },
     },
+    relatedGroups: ["code-presentation"],
+    relatedTools: ["prettier-code-formatter"],
   },
   "color-contrast-checker": {
     slug: "color-contrast-checker",
@@ -78063,6 +79575,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "檢查前景與背景顏色的 WCAG 對比度，包括一般與大字體的 AA/AAA 標準。",
       },
     },
+    relatedGroups: ["web-colors"],
+    relatedTools: ["color-picker", "color-converter"],
   },
   "color-converter": {
     slug: "color-converter",
@@ -78198,6 +79712,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在 HEX、RGB、HSL、HSV、HWB、LAB、LCH、CMYK 和 CSS 關鍵字格式之間轉換顏色。支援 Alpha 通道的即時雙向轉換。",
       },
     },
+    relatedGroups: ["web-colors"],
+    relatedTools: [
+      "color-picker",
+      "color-contrast-checker",
+      "html-color-names",
+    ],
   },
   "color-picker": {
     slug: "color-picker",
@@ -78321,6 +79841,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從螢幕或圖片取色，取樣像素並即時複製 HEX、RGB、HSL、HSV 與 CMYK 值。",
       },
     },
+    relatedGroups: ["web-colors"],
+    relatedTools: [
+      "color-converter",
+      "color-contrast-checker",
+      "html-color-names",
+    ],
   },
   "comic-image-extractor": {
     slug: "comic-image-extractor",
@@ -78456,6 +79982,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從 CBZ、CBR 或 CB7 漫畫檔擷取圖片。預覽並選取所需頁面，保留原始圖片或轉成 JPG，再直接在瀏覽器下載單張圖片或 ZIP。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: ["images-to-cbz-converter", "cbz-reader", "cbr-reader"],
   },
   "compound-interest-calculator": {
     slug: "compound-interest-calculator",
@@ -78585,6 +80113,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "試算每月定期投入的複利成長。透過圖表和逐年明細，查看預估期末金額、累計投入與利息收益。",
       },
     },
+    relatedGroups: ["financial-calculators"],
+    relatedTools: ["bill-splitter"],
   },
   "cookie-parser": {
     slug: "cookie-parser",
@@ -78713,6 +80243,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "解析 Cookie 與 Set-Cookie 標頭為結構化 JSON，方便檢視。",
       },
     },
+    relatedGroups: ["web-request-inspection"],
+    relatedTools: ["url-parser-builder", "jwt-decoder-verifier"],
   },
   "crc-checksum-calculator": {
     slug: "crc-checksum-calculator",
@@ -78844,6 +80376,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 CRC 校驗和。比較常見的 CRC-8、CRC-16、CRC-24、CRC-32 和 CRC-64 變體，用於資料完整性檢查",
       },
     },
+    relatedGroups: ["checksums"],
+    relatedTools: [
+      "adler32-hash-text-or-file",
+      "xxhash-xxh32-hash-text-or-file",
+    ],
   },
   "credit-card-validator": {
     slug: "credit-card-validator",
@@ -78964,6 +80501,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "使用 Luhn 演算法驗證信用卡號並識別卡品牌",
       },
     },
+    relatedGroups: ["financial-identifiers"],
+    relatedTools: ["iban-validator", "bic-swift-validator"],
   },
   "cron-expression-generator": {
     slug: "cron-expression-generator",
@@ -79087,6 +80626,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用視覺化控制項、預設與後續執行預覽，建立五欄位 cron 表達式。",
       },
     },
+    relatedGroups: ["cron-expressions"],
+    relatedTools: ["cron-expression-parser"],
   },
   "cron-expression-parser": {
     slug: "cron-expression-parser",
@@ -79210,6 +80751,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "解析、驗證並說明 cron 排程，包含欄位細節與即將執行的時間。",
       },
     },
+    relatedGroups: ["cron-expressions"],
+    relatedTools: ["cron-expression-generator"],
   },
   "csr-generator": {
     slug: "csr-generator",
@@ -79346,6 +80889,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中產生 PKCS#10 憑證簽章請求。建立全新金鑰或匯入現有的 PKCS#8 私鑰，填寫 Subject 與 SAN 後即可下載 CSR。",
       },
     },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["certificate-public-key-parser"],
   },
   "css-box-shadow-generator": {
     slug: "css-box-shadow-generator",
@@ -79469,6 +81014,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生多層 CSS box-shadow，提供即時預覽、內陰影切換與精細參數控制。",
       },
     },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["color-picker", "css-gradient-generator"],
   },
   "css-gradient-generator": {
     slug: "css-gradient-generator",
@@ -79592,6 +81139,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "建立可拖曳色標的線性、放射與圓錐漸層，支援混合模式並輸出可直接使用的 CSS。",
       },
     },
+    relatedGroups: ["css-effects"],
+    relatedTools: [
+      "color-picker",
+      "color-converter",
+      "css-box-shadow-generator",
+    ],
   },
   "csv-editor": {
     slug: "csv-editor",
@@ -79715,6 +81268,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在線上編輯 CSV 與 TSV 檔案。修改儲存格、排序及篩選資料列、調整欄順序，再以原格式下載。檔案只在瀏覽器內處理。",
       },
     },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-to-json-converter",
+      "csv-to-xlsx-converter",
+      "spreadsheet-data-export",
+    ],
   },
   "csv-excel-to-sqlite": {
     slug: "csv-excel-to-sqlite",
@@ -79850,6 +81409,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 CSV 與 Excel（.xlsx、.xls）檔案轉成一個 SQLite 資料庫。可預覽與重新命名資料表、下載 .sqlite 檔案，或在 SQLite 檢視器中查詢。",
       },
     },
+    relatedGroups: ["sqlite-data"],
+    relatedTools: ["sqlite-viewer", "sqlite-to-sql", "csv-editor"],
   },
   "csv-to-json-converter": {
     slug: "csv-to-json-converter",
@@ -79974,6 +81535,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 CSV 轉為 JSON。貼上 CSV 或匯入檔案；調整選項（表頭、分隔符、裁剪 等），預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-csv"],
+    relatedTools: ["json-to-csv-converter", "csv-editor"],
   },
   "csv-to-parquet-converter": {
     slug: "csv-to-parquet-converter",
@@ -80108,6 +81671,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 CSV 轉為 Apache Parquet。檢查並調整欄位型別、保留識別碼的前導零，再下載壓縮後的 Parquet 檔案。",
       },
     },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["parquet-viewer", "csv-editor"],
   },
   "csv-to-xlsx-converter": {
     slug: "csv-to-xlsx-converter",
@@ -80231,6 +81796,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 CSV 與 TSV 檔案轉換為 Excel。選擇分隔符號、編碼與標題列處理方式，並將識別碼及所有欄位保留為文字。",
       },
     },
+    relatedGroups: ["spreadsheet-conversion"],
+    relatedTools: ["xlsx-viewer", "csv-editor"],
   },
   "cuid2-generator": {
     slug: "cuid2-generator",
@@ -80364,6 +81931,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器內產生安全、低碰撞的 CUID2 識別碼，支援自訂長度與批次數量。",
       },
     },
+    relatedGroups: ["unique-identifiers"],
+    relatedTools: ["nanoid-generator", "ulid-generator", "uuid-v4-generator"],
   },
   "curl-converter": {
     slug: "curl-converter",
@@ -80481,6 +82050,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "將 cURL 命令轉換為多種語言與 HTTP 客戶端程式碼。",
       },
     },
+    relatedGroups: ["http-development"],
+    relatedTools: ["har-analyzer", "url-parser-builder"],
   },
   "current-network-time": {
     slug: "current-network-time",
@@ -80604,6 +82175,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從網路取得目前時間，並與您的本機系統時間進行比較。檢視準確的網路時間並偵測任何時間差異。",
       },
     },
+    relatedGroups: ["clock-synchronization"],
+    relatedTools: ["time-zone-converter", "time-diff-calculator"],
   },
   "data-uri-to-file-converter": {
     slug: "data-uri-to-file-converter",
@@ -80736,6 +82309,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Data URI 字串解碼為檔案，查看 MIME 類型與編碼並下載，離線可用。",
       },
     },
+    relatedGroups: ["data-uris"],
+    relatedTools: ["file-to-data-uri-converter"],
   },
   "date-age-calculator": {
     slug: "date-age-calculator",
@@ -80859,6 +82434,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "計算兩個日期相差幾天、推算某日加減指定天數後的日期，並依出生日期算出截至今天的實足年齡。",
       },
     },
+    relatedGroups: ["date-calculations"],
+    relatedTools: ["business-days-calculator", "duration-calculator"],
   },
   "dead-pixel-test": {
     slug: "dead-pixel-test",
@@ -80982,6 +82559,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用白、黑、紅、綠、藍全螢幕測試畫面，檢查螢幕上的壞點、亮點和卡住的子像素。",
       },
     },
+    relatedGroups: ["display-tests"],
+    relatedTools: ["monitor-gradient-test", "refresh-rate-test"],
   },
   "device-information": {
     slug: "device-information",
@@ -81105,6 +82684,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從目前裝置檢視瀏覽器、顯示器、硬體、網路、儲存空間與功能支援詳細資料，不需上傳任何內容。",
       },
     },
+    relatedGroups: ["device-diagnostics"],
+    relatedTools: ["keyboard-tester", "webcam-test"],
   },
   "dicom-viewer": {
     slug: "dicom-viewer",
@@ -81239,6 +82820,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟本機 DICOM（.dcm、.dicom）影像，瀏覽 CT 和 MRI 切片、調整窗寬與窗位，並檢視 DICOM 標籤，無須上傳檔案。",
       },
     },
+    relatedGroups: ["medical-image-inspection"],
+    relatedTools: ["image-viewer"],
   },
   "djvu-to-pdf-converter": {
     slug: "djvu-to-pdf-converter",
@@ -81363,6 +82946,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 DjVu 或 DJV 格式的掃描書籍與文件轉成 PDF。保留原始版面和檔案中已有的可搜尋文字，確認預覽後即可下載。",
       },
     },
+    relatedGroups: ["djvu"],
+    relatedTools: ["djvu-viewer"],
   },
   "djvu-viewer": {
     slug: "djvu-viewer",
@@ -81486,6 +83071,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上開啟並閱讀 .djvu 和 .djv 檔案。翻頁、跳至指定頁碼，並放大檢視掃描書籍和文件。檔案會留在您的裝置上。",
       },
     },
+    relatedGroups: ["djvu"],
+    relatedTools: ["djvu-to-pdf-converter"],
   },
   "dmarc-report-viewer": {
     slug: "dmarc-report-viewer",
@@ -81619,6 +83206,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中讀取 DMARC 彙總 XML 報告，查看寄件來源 IP、郵件數、SPF 和 DKIM 對齊結果及實際處理結果。",
       },
     },
+    relatedGroups: ["email-authentication"],
+    relatedTools: ["spf-record-validator", "dns-lookup"],
   },
   "dms-coordinate-converter": {
     slug: "dms-coordinate-converter",
@@ -81754,6 +83343,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將緯度與經度在十進位度（DD）和度分秒（DMS）之間雙向轉換，並複製任一格式的 GPS 座標。",
       },
     },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: ["epsg-coordinate-transformer"],
   },
   "dns-lookup": {
     slug: "dns-lookup",
@@ -81877,6 +83468,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "透過 DNS over HTTPS 解析器查詢 A、AAAA、CNAME、MX、TXT、NS、SOA、CAA、SRV、HTTPS 和 SVCB DNS 記錄。",
       },
     },
+    relatedGroups: ["dns-records"],
+    relatedTools: ["dns-zone-file-parser", "dnslink-generator-checker"],
   },
   "dns-zone-file-parser": {
     slug: "dns-zone-file-parser",
@@ -82009,6 +83602,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 BIND 格式的 DNS 區域檔案解析為可搜尋的記錄和 JSON，直接在瀏覽器中查看記錄名稱、類型、TTL、類別及資料。",
       },
     },
+    relatedGroups: ["dns-records"],
+    relatedTools: ["dns-lookup", "spf-record-validator"],
   },
   "dnslink-generator-checker": {
     slug: "dnslink-generator-checker",
@@ -82133,6 +83728,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為 IPFS CID 或 IPNS 名稱產生 DNSLink TXT 記錄。查詢公開 DNS 解析器的回應，並比對已發布的目標是否符合預期。",
       },
     },
+    relatedGroups: ["dns-records"],
+    relatedTools: ["dns-lookup", "ipfs-cid-calculator"],
   },
   "docker-compose-validator": {
     slug: "docker-compose-validator",
@@ -82263,6 +83860,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上驗證 compose.yaml 或 docker-compose.yml，找出 YAML 語法錯誤和無效的 Docker Compose 欄位，並顯示問題所在的行號與欄位位置。",
       },
     },
+    relatedGroups: ["container-configuration"],
+    relatedTools: [
+      "docker-run-to-compose-converter",
+      "kubernetes-yaml-validator",
+    ],
   },
   "docker-run-to-compose-converter": {
     slug: "docker-run-to-compose-converter",
@@ -82378,6 +83980,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "將 docker run 命令轉換為 docker-compose.yml 檔案。",
       },
     },
+    relatedGroups: ["container-configuration"],
+    relatedTools: ["docker-compose-validator"],
   },
   "docx-to-epub-converter": {
     slug: "docx-to-epub-converter",
@@ -82509,6 +84113,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 Microsoft Word DOCX 文件轉成可重排版面的 EPUB。保留可選取的文字、標題、清單、連結、表格與支援的插圖，並建立電子書目錄。",
       },
     },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "microsoft-word-to-pdf-converter",
+      "docx-to-markdown-converter",
+    ],
   },
   "docx-to-markdown-converter": {
     slug: "docx-to-markdown-converter",
@@ -82642,6 +84252,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 Word 文件與範本轉換為 Markdown。預覽或複製文字，或下載 UTF-8 檔案，無須上傳文件。",
       },
     },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "microsoft-word-to-pdf-converter",
+      "docx-to-epub-converter",
+    ],
   },
   "duration-calculator": {
     slug: "duration-calculator",
@@ -82770,6 +84386,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "在任何時區，從基準時間加減 ISO 8601 時長，精確到毫秒。",
       },
     },
+    relatedGroups: ["time-calculations"],
+    relatedTools: ["time-diff-calculator", "date-age-calculator"],
   },
   "dwg-to-dxf-converter": {
     slug: "dwg-to-dxf-converter",
@@ -82894,6 +84512,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 AutoCAD DWG 圖面轉換為可下載的 ASCII DXF 檔案。轉換時保留支援的幾何圖形與圖層，圖面會留在你的裝置上。",
       },
     },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-viewer", "dwg-viewer"],
   },
   "dwg-viewer": {
     slug: "dwg-viewer",
@@ -83027,6 +84647,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 AutoCAD DWG 圖面。可平移、縮放、顯示或隱藏 CAD 圖層，並將目前的 2D 視圖儲存為 PNG。檔案會留在你的裝置上。",
       },
     },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dwg-to-dxf-converter", "dxf-viewer"],
   },
   "dxf-to-pdf-converter": {
     slug: "dxf-to-pdf-converter",
@@ -83160,6 +84782,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 ASCII DXF 圖面轉換為向量 PDF。預覽圖面排在 A4、A3 或美規 Letter 紙張上的效果，並下載以便分享或列印。",
       },
     },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-viewer", "dwg-to-dxf-converter"],
   },
   "dxf-to-svg-converter": {
     slug: "dxf-to-svg-converter",
@@ -83284,6 +84908,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 2D DXF 圖面轉換為 SVG。選擇圖層、預覽向量圖，並依圖面單位定義的比例匯出。",
       },
     },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-viewer", "dwg-to-dxf-converter"],
   },
   "dxf-viewer": {
     slug: "dxf-viewer",
@@ -83417,6 +85043,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 2D DXF 圖面。平移、縮放並個別顯示或隱藏 CAD 圖層，以檢查模型空間的幾何圖形與標註。",
       },
     },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-to-svg-converter", "dxf-to-pdf-converter"],
   },
   "ebook-text-html-export": {
     slug: "ebook-text-html-export",
@@ -83551,6 +85179,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 EPUB、MOBI/AZW3 及 FB2 書籍匯出為可讀取的文字或獨立 HTML。保留閱讀順序與支援的內容，無須上傳書籍。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "html-viewer", "epub-validator"],
   },
   "email-attachment-extractor": {
     slug: "email-attachment-extractor",
@@ -83684,6 +85314,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從 EML、EMLX 或 MSG 郵件擷取附件，也可從 Gmail（Google 匯出）的 MBOX 檔案批次匯出附件。在瀏覽器中下載個別檔案或 ZIP。",
       },
     },
+    relatedGroups: ["email-files"],
+    relatedTools: [
+      "email-viewer",
+      "email-content-export",
+      "email-to-pdf-converter",
+    ],
   },
   "email-content-export": {
     slug: "email-content-export",
@@ -83816,6 +85452,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 EML、EMLX 與 MSG 郵件匯出為離線 HTML 或 UTF-8 文字，包含可讀取的郵件標頭、本文與附件詳細資訊。在瀏覽器中預覽、複製及下載。",
       },
     },
+    relatedGroups: ["email-files"],
+    relatedTools: [
+      "email-viewer",
+      "email-attachment-extractor",
+      "email-to-pdf-converter",
+    ],
   },
   "email-to-pdf-converter": {
     slug: "email-to-pdf-converter",
@@ -83940,6 +85582,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 EML、EMLX 與 MSG 郵件轉換為 PDF，包含儲存的標頭、可讀取的本文、內嵌圖片與附件清單。在瀏覽器中預覽並下載。",
       },
     },
+    relatedGroups: ["email-files"],
+    relatedTools: ["email-viewer", "pdf-viewer", "email-attachment-extractor"],
   },
   "email-validator": {
     slug: "email-validator",
@@ -84056,6 +85700,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "驗證電子郵件地址，檢查語法、長度與網域。",
       },
     },
+    relatedGroups: ["email-test-data"],
+    relatedTools: ["test-email-address-generator"],
   },
   "email-viewer": {
     slug: "email-viewer",
@@ -84189,6 +85835,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機閱讀 EML、EMLX 與 MSG 郵件檔案，檢視郵件標頭、HTML 或純文字內容、內嵌圖片及附件詳細資訊。",
       },
     },
+    relatedGroups: ["email-files"],
+    relatedTools: [
+      "email-attachment-extractor",
+      "email-content-export",
+      "email-to-pdf-converter",
+    ],
   },
   "env-converter": {
     slug: "env-converter",
@@ -84321,6 +85973,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 .env 檔案與 JSON 或 YAML 相互轉換，並檢查重複鍵名和引號問題。",
       },
     },
+    relatedGroups: ["configuration-formats"],
+    relatedTools: ["yaml-to-json-converter", "toml-to-json-converter"],
   },
   "epsg-coordinate-transformer": {
     slug: "epsg-coordinate-transformer",
@@ -84454,6 +86108,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在 WGS 84、Web Mercator、UTM 等 EPSG 座標參考系統之間轉換座標，並在複製結果前查看座標軸順序與單位。",
       },
     },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: ["dms-coordinate-converter"],
   },
   "epub-metadata-editor": {
     slug: "epub-metadata-editor",
@@ -84577,6 +86233,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "編輯 EPUB 的書名、作者、語言、出版社、主題和簡介，或更換封面。無須上傳檔案即可下載編輯後的電子書。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "epub-validator"],
   },
   "epub-reader": {
     slug: "epub-reader",
@@ -84700,6 +86358,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機閱讀 EPUB 書籍，支援章節導覽、目錄、可調整的文字大小及專注閱讀檢視。無須上傳。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: [
+      "epub-metadata-editor",
+      "epub-validator",
+      "epub-to-kepub-converter",
+    ],
   },
   "epub-to-kepub-converter": {
     slug: "epub-to-kepub-converter",
@@ -84823,6 +86487,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 EPUB 轉成適用於 Kobo 的 KEPUB。保留文字、封面與目錄，並下載可匯入 Kobo 電子書閱讀器的 .kepub.epub 檔案。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "epub-validator"],
   },
   "epub-to-pdf-converter": {
     slug: "epub-to-pdf-converter",
@@ -84955,6 +86621,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 EPUB 電子書轉成 PDF。預覽內容，選擇 A4、A5 或美式信紙，儲存後可選取和搜尋內文。無需上傳。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["pdf-viewer", "epub-reader", "pdf-to-epub-converter"],
   },
   "epub-to-word-converter": {
     slug: "epub-to-word-converter",
@@ -85086,6 +86754,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 EPUB 轉成可編輯的 Word DOCX 文件。保留章節文字、標題、清單、表格、連結與支援的插圖。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "epub-reader",
+      "docx-to-epub-converter",
+    ],
   },
   "epub-validator": {
     slug: "epub-validator",
@@ -85209,6 +86883,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "檢查 EPUB 2 和 EPUB 3 檔案中的出版錯誤與警告，找出相關檔案和行號，並下載報告。電子書會留在瀏覽器中。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "epub-metadata-editor"],
   },
   "eu-vat-number-validator": {
     slug: "eu-vat-number-validator",
@@ -85332,6 +87008,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依國家代碼、格式與校驗碼驗證歐盟 VAT 號碼——完全在瀏覽器中執行，不上傳任何資料。",
       },
     },
+    relatedGroups: ["business-identifiers"],
+    relatedTools: ["iban-validator"],
   },
   "exif-viewer": {
     slug: "exif-viewer",
@@ -85456,6 +87134,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器本機檢視圖片元資料、相機設定、GPS 座標，以及嵌入的 EXIF/IPTC/XMP 欄位。",
       },
     },
+    relatedGroups: ["image-metadata"],
+    relatedTools: ["image-metadata-cleaner", "image-viewer"],
   },
   "favicon-assets-generator": {
     slug: "favicon-assets-generator",
@@ -85587,6 +87267,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器本機產生完整的 favicon 套件——ICO、PNG、Apple touch icon、PWA 圖示、web manifest 以及 HTML 程式碼片段。",
       },
     },
+    relatedGroups: ["favicon-creation"],
+    relatedTools: ["image-to-ico", "image-resizer"],
   },
   "fb2-reader": {
     slug: "fb2-reader",
@@ -85720,6 +87402,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機閱讀 FB2 與 FBZ 書籍，支援章節、插圖、詩歌及註釋。調整文字大小，並從註釋返回原本的閱讀位置。",
       },
     },
+    relatedGroups: ["fb2-ebook"],
+    relatedTools: ["fb2-to-epub-converter", "fb2-to-pdf-converter"],
   },
   "fb2-to-epub-converter": {
     slug: "fb2-to-epub-converter",
@@ -85843,6 +87527,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 FB2 與 FBZ 書籍轉換為 EPUB。保留可讀取的章節、目錄、中繼資料及支援的圖片，無須上傳書籍。",
       },
     },
+    relatedGroups: ["fb2-ebook"],
+    relatedTools: ["fb2-reader", "fb2-to-pdf-converter"],
   },
   "fb2-to-pdf-converter": {
     slug: "fb2-to-pdf-converter",
@@ -85975,6 +87661,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 FictionBook（FB2、FB2.ZIP 或 FBZ）轉成可選取文字的 PDF。預覽章節、選擇紙張大小並儲存，無須上傳檔案。",
       },
     },
+    relatedGroups: ["fb2-ebook"],
+    relatedTools: ["fb2-reader", "fb2-to-epub-converter"],
   },
   "file-to-data-uri-converter": {
     slug: "file-to-data-uri-converter",
@@ -86098,6 +87786,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將檔案轉換為 Data URI 字串，方便嵌入 HTML、CSS 或 JSON，完全離線。",
       },
     },
+    relatedGroups: ["data-uris"],
+    relatedTools: ["data-uri-to-file-converter"],
   },
   "file-type-detector": {
     slug: "file-type-detector",
@@ -86229,6 +87919,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "根據檔案特徵識別格式、檢查副檔名是否不符，並在瀏覽器本機檢視 MIME 類型與十六進位預覽。",
       },
     },
+    relatedGroups: ["file-inspection"],
+    relatedTools: ["mime-type-lookup", "hex-editor", "archive-viewer"],
   },
   "filecoin-address-converter": {
     slug: "filecoin-address-converter",
@@ -86361,6 +88053,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在 Filecoin f410 或 t410 位址與以太坊格式的 0x 位址之間雙向轉換。在瀏覽器中驗證 Filecoin 主網及 Calibration 測試網位址的總和檢查碼。",
       },
     },
+    relatedGroups: ["filecoin-storage"],
+    relatedTools: ["filecoin-deal-lookup"],
   },
   "filecoin-deal-lookup": {
     slug: "filecoin-deal-lookup",
@@ -86491,6 +88185,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依交易 ID 查詢 Filecoin 儲存交易。查看主網交易狀態、儲存供應商及起訖日期，並複製 Piece CID。",
       },
     },
+    relatedGroups: ["filecoin-storage"],
+    relatedTools: [
+      "filecoin-storage-cost-calculator",
+      "filecoin-piece-cid-calculator",
+    ],
   },
   "filecoin-piece-cid-calculator": {
     slug: "filecoin-piece-cid-calculator",
@@ -86621,6 +88320,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "計算 CAR 封存檔或任何檔案的 Filecoin Piece CID 和舊版 CommP。在瀏覽器中查看填補後的 Piece 大小，並驗證承諾值。",
       },
     },
+    relatedGroups: ["filecoin-storage"],
+    relatedTools: ["ipfs-car-builder", "filecoin-storage-cost-calculator"],
   },
   "filecoin-storage-cost-calculator": {
     slug: "filecoin-storage-cost-calculator",
@@ -86752,6 +88453,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依資料大小、保留期限及複本數量估算 Filecoin Onchain Cloud 儲存費用，金額以 USDFC 計算。可選用主網即時費率，查看預估支出與準備金。",
       },
     },
+    relatedGroups: ["filecoin-storage"],
+    relatedTools: ["filecoin-piece-cid-calculator", "filecoin-deal-lookup"],
   },
   "font-subset-generator": {
     slug: "font-subset-generator",
@@ -86883,6 +88586,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "保留文字所需的字形，縮小 TTF、OTF、WOFF 和 WOFF2 字型檔案。在瀏覽器中完成字型子集的預覽與下載。",
       },
     },
+    relatedGroups: ["web-fonts"],
+    relatedTools: ["font-to-woff2", "local-font-book"],
   },
   "font-to-woff2": {
     slug: "font-to-woff2",
@@ -87016,6 +88721,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 TrueType（.ttf）和 OpenType（.otf）字型轉換成 WOFF2 網頁字型。支援批次轉換，可比較轉換前後的大小並逐一下載。",
       },
     },
+    relatedGroups: ["web-fonts"],
+    relatedTools: ["font-subset-generator", "local-font-book"],
   },
   "gamepad-tester": {
     slug: "gamepad-tester",
@@ -87147,6 +88854,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器即時測試遊戲控制器的按鍵、扳機和搖桿。查看放開後搖桿偏離中心的程度，協助判斷是否有飄移。",
       },
     },
+    relatedGroups: ["input-device-tests"],
+    relatedTools: ["keyboard-tester", "mouse-tester"],
   },
   "gcode-viewer": {
     slug: "gcode-viewer",
@@ -87278,6 +88987,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中預覽 3D 列印用的 G-code 與 BGCODE 檔案。透過 3D 視圖或俯視圖檢查各列印層、擠出路徑和空移路徑。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["3d-printing-cost-calculator", "stl-viewer"],
   },
   "geojson-validator": {
     slug: "geojson-validator",
@@ -87411,6 +89122,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中檢查 GeoJSON 語法、圖徵、幾何圖形和座標。貼上 GeoJSON 或開啟檔案，即可找出錯誤及相關欄位的路徑。",
       },
     },
+    relatedGroups: ["geojson-data"],
+    relatedTools: ["geojson-viewer", "wkt-geojson-converter"],
   },
   "geojson-viewer": {
     slug: "geojson-viewer",
@@ -87545,6 +89258,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "開啟或貼上 GeoJSON，在可離線使用的互動地圖上查看點、線和多邊形，並檢查圖徵屬性。檔案只在瀏覽器內處理。",
       },
     },
+    relatedGroups: ["geojson-data"],
+    relatedTools: ["geojson-validator", "kml-geojson-converter"],
   },
   "geopackage-viewer": {
     slug: "geopackage-viewer",
@@ -87677,6 +89392,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 GeoPackage（.gpkg），在離線地圖上探索向量圖層、查看圖徵屬性並瀏覽非空間資料表。",
       },
     },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geojson-viewer", "epsg-coordinate-transformer"],
   },
   "geotiff-viewer": {
     slug: "geotiff-viewer",
@@ -87810,6 +89527,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），預覽網格波段並查看像素尺寸、座標參考系統和範圍。",
       },
     },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["epsg-coordinate-transformer"],
   },
   "gif-maker": {
     slug: "gif-maker",
@@ -87933,6 +89652,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將圖片合成 GIF 動畫，自訂影格順序、每個影格的顯示時間和循環次數。",
       },
     },
+    relatedGroups: ["animated-image-creation"],
+    relatedTools: ["apng-maker", "animated-webp-maker", "video-to-gif"],
   },
   "gif-to-animated-webp-converter": {
     slug: "gif-to-animated-webp-converter",
@@ -88056,6 +89777,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將動態 GIF 轉換為動態 WebP，可調整縮放、播放速度、重複播放控制、預覽，並批次匯出 ZIP。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: ["animated-webp-to-gif-converter", "gif-to-apng-converter"],
   },
   "gif-to-apng-converter": {
     slug: "gif-to-apng-converter",
@@ -88179,6 +89902,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 GIF 轉換為動態 PNG（APNG）。調整尺寸、播放速度與循環次數，預覽動畫，下載 PNG 檔案或批次 ZIP。",
       },
     },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: [
+      "apng-to-gif-converter",
+      "gif-to-animated-webp-converter",
+      "apng-maker",
+    ],
   },
   "github-actions-workflow-validator": {
     slug: "github-actions-workflow-validator",
@@ -88311,6 +90040,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 actionlint 線上驗證 GitHub Actions 工作流程的 YAML 檔案，找出語法錯誤、無效的運算式及作業相依問題，並顯示行號與欄位位置。",
       },
     },
+    relatedGroups: ["configuration-validation"],
+    relatedTools: ["gitignore-generator", "yaml-to-json-converter"],
   },
   "gitignore-generator": {
     slug: "gitignore-generator",
@@ -88427,6 +90158,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "透過選擇模板為您的專案產生 .gitignore 檔案",
       },
     },
+    relatedGroups: ["repository-configuration"],
+    relatedTools: ["github-actions-workflow-validator"],
   },
   "glb-compressor": {
     slug: "glb-compressor",
@@ -88558,6 +90291,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中縮小 GLB 模型檔案。使用 Meshopt 壓縮幾何資料，將內嵌色彩貼圖轉成 WebP，並在下載前比較檔案大小。",
       },
     },
+    relatedGroups: ["gltf-conversion"],
+    relatedTools: ["gltf-viewer", "gltf-to-glb-converter"],
   },
   "gltf-to-glb-converter": {
     slug: "gltf-to-glb-converter",
@@ -88681,6 +90416,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 glTF 2.0 轉換為單一 GLB 檔案。將 .bin 緩衝區和貼圖與模型的網格、材質及動畫一起內嵌。",
       },
     },
+    relatedGroups: ["gltf-conversion"],
+    relatedTools: ["gltf-viewer", "glb-compressor"],
   },
   "gltf-viewer": {
     slug: "gltf-viewer",
@@ -88813,6 +90550,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 GLB 和 glTF 2.0 模型。檢查幾何形狀、材質與貼圖，並播放模型動畫。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-to-glb-converter", "glb-compressor"],
   },
   "gpu-information": {
     slug: "gpu-information",
@@ -88936,6 +90675,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "查看瀏覽器使用哪個圖形處理器（GPU），以及是否能使用 WebGL 顯示網頁 3D 圖形。了解結果的意義，再複製或下載報告，協助排查繪圖問題。",
       },
     },
+    relatedGroups: ["device-diagnostics"],
+    relatedTools: ["device-information", "user-agent-parser"],
   },
   "gpx-to-geojson-converter": {
     slug: "gpx-to-geojson-converter",
@@ -89069,6 +90810,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 GPX 軌跡、路線和航點轉換為 GeoJSON。開啟 .gpx 檔案或貼上 GPX XML，再複製或下載結果。",
       },
     },
+    relatedGroups: ["geojson-data"],
+    relatedTools: ["gpx-viewer", "geojson-viewer"],
   },
   "gpx-viewer": {
     slug: "gpx-viewer",
@@ -89202,6 +90945,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "開啟 GPX 檔案，在地圖上查看 GPS 軌跡、路線和航點。沿途查看海拔變化，並掌握總距離、累計爬升和累計下降。",
       },
     },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["gpx-to-geojson-converter", "geojson-viewer"],
   },
   "graphviz-dot-previewer": {
     slug: "graphviz-dot-previewer",
@@ -89326,6 +91071,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在線上渲染 Graphviz DOT 程式碼，即時預覽有向圖和無向圖，比較不同配置引擎，並下載 SVG 或向量 PDF。",
       },
     },
+    relatedGroups: ["text-diagram-preview"],
+    relatedTools: ["mermaid-previewer", "mermaid-to-image-converter"],
   },
   "har-analyzer": {
     slug: "har-analyzer",
@@ -89458,6 +91205,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中分析 HAR 檔案。檢視請求瀑布圖、耗時、標頭及已記錄的本文，排查緩慢或失敗的請求。",
       },
     },
+    relatedGroups: ["http-inspection"],
+    relatedTools: ["har-sanitizer", "http-status-code-lookup"],
   },
   "har-sanitizer": {
     slug: "har-sanitizer",
@@ -89589,6 +91338,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中移除 HAR 檔案裡的 Cookie、權杖及其他敏感資料。保留請求時間與狀態碼，下載清理後的 HAR 以供分享。",
       },
     },
+    relatedGroups: ["http-inspection"],
+    relatedTools: ["har-analyzer"],
   },
   "hex-editor": {
     slug: "hex-editor",
@@ -89721,6 +91472,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在線上以十六進位和 ASCII 檢視及編輯二進位檔案。跳至指定的位元組偏移量、覆寫數值，並下載編輯後的副本。檔案會留在瀏覽器中。",
       },
     },
+    relatedGroups: ["file-inspection"],
+    relatedTools: ["file-type-detector", "cbor-messagepack-converter"],
   },
   "hid-report-viewer": {
     slug: "hid-report-viewer",
@@ -89852,6 +91605,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 WebHID 檢視已授權的 HID 裝置。查看廠商與產品識別碼、使用方式頁面、集合，以及即時十六進位輸入報告，並醒目標示變更的位元組。",
       },
     },
+    relatedGroups: ["device-inspection"],
+    relatedTools: ["usb-device-inspector", "bluetooth-le-explorer"],
   },
   "highwayhash-hash-text-or-file": {
     slug: "highwayhash-hash-text-or-file",
@@ -89984,6 +91739,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或上傳的檔案產生 HighwayHash 摘要。計算快速的金鑰式 64 位元、128 位元或 256 位元雜湊，用於資料完整性與查詢工作流程",
       },
     },
+    relatedGroups: ["keyed-hashes"],
+    relatedTools: ["siphash-2-4-hash-text-or-file", "hmac-generator"],
   },
   "hmac-generator": {
     slug: "hmac-generator",
@@ -90115,6 +91872,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字或檔案產生 HMAC（基於雜湊的訊息驗證碼）簽章。支援 SHA-1、SHA-256、SHA-384 和 SHA-512 演算法，提供十六進位和 Base64 輸出格式。",
       },
     },
+    relatedGroups: ["message-authentication"],
+    relatedTools: ["sha256-hash-text-or-file", "jwt-signer"],
   },
   "html-color-names": {
     slug: "html-color-names",
@@ -90237,6 +91996,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "瀏覽和搜尋 140+ 個 CSS/HTML 命名顏色及其十六進制和 RGB 值",
       },
     },
+    relatedGroups: ["web-colors"],
+    relatedTools: ["color-picker", "color-converter"],
   },
   "html-entity-encoder-decoder": {
     slug: "html-entity-encoder-decoder",
@@ -90360,6 +92121,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "編碼和解碼 HTML 實體。將特殊字元轉換為命名、十進制或十六進制 HTML 實體，或將實體解碼為原始字元",
       },
     },
+    relatedGroups: ["web-text-encoding"],
+    relatedTools: ["unicode-escape-unescape", "url-component-encoder-decoder"],
   },
   "html-to-markdown-converter": {
     slug: "html-to-markdown-converter",
@@ -90483,6 +92246,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用可調整的標題、清單與程式碼區塊樣式，將原始 HTML 轉成 Markdown。貼上標記或匯入檔案，然後複製或下載結果。",
       },
     },
+    relatedGroups: ["markdown-authoring"],
+    relatedTools: ["markdown-previewer", "markdown-to-html-converter"],
   },
   "html-to-pdf-converter": {
     slug: "html-to-pdf-converter",
@@ -90607,6 +92372,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機將內容完整的獨立 HTML 文件轉換為 PDF。預覽產生的 A4 圖片頁面，並下載同一份 PDF。",
       },
     },
+    relatedGroups: ["html-document"],
+    relatedTools: ["html-viewer"],
   },
   "html-viewer": {
     slug: "html-viewer",
@@ -90730,6 +92497,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "閱讀本機 HTML、HTM 和 XHTML 文件，支援大綱、縮放和專注閱讀。檔案保留在你的裝置上。",
       },
     },
+    relatedGroups: ["html-document"],
+    relatedTools: ["html-to-pdf-converter"],
   },
   "http-status-code-lookup": {
     slug: "http-status-code-lookup",
@@ -90837,6 +92606,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "搜尋和瀏覽 HTTP 狀態碼及其含義",
       },
     },
+    relatedGroups: ["http-inspection"],
+    relatedTools: ["har-analyzer", "mime-type-lookup"],
   },
   "hwp-to-pdf-converter": {
     slug: "hwp-to-pdf-converter",
@@ -90961,6 +92732,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 HWP 5 和 HWPX 轉換為可選取文字的 PDF。下載前可預覽表格與內嵌圖片。",
       },
     },
+    relatedGroups: ["hwp"],
+    relatedTools: ["hwp-viewer"],
   },
   "hwp-viewer": {
     slug: "hwp-viewer",
@@ -91084,6 +92857,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機預覽 Hangul HWP 5 與 HWPX 文件，支援頁面導覽、縮放與專注閱讀。",
       },
     },
+    relatedGroups: ["hwp"],
+    relatedTools: ["hwp-to-pdf-converter"],
   },
   "iban-validator": {
     slug: "iban-validator",
@@ -91195,6 +92970,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "驗證 IBAN 號碼，檢查國家長度、格式和校驗和。",
       },
     },
+    relatedGroups: ["bank-identifiers"],
+    relatedTools: ["bic-swift-validator"],
   },
   "ical-event-generator": {
     slug: "ical-event-generator",
@@ -91315,6 +93092,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "建立包含時區、重複規則與提醒的 .ics 行事曆事件。",
       },
     },
+    relatedGroups: ["calendar-files"],
+    relatedTools: ["ics-calendar-viewer", "ics-merger"],
   },
   "ics-calendar-viewer": {
     slug: "ics-calendar-viewer",
@@ -91446,6 +93225,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 iCalendar（.ics）檔案，搜尋行程並查看日期、時區、地點和說明。",
       },
     },
+    relatedGroups: ["calendar-files"],
+    relatedTools: ["ics-merger", "ics-csv-converter"],
   },
   "ics-csv-converter": {
     slug: "ics-csv-converter",
@@ -91578,6 +93359,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 iCalendar（.ics）行程匯出為 CSV 試算表，或將 CSV 資料列轉成行事曆檔案。兩種格式都可在瀏覽器中預覽與下載。",
       },
     },
+    relatedGroups: ["calendar-files"],
+    relatedTools: ["ics-calendar-viewer", "ics-merger"],
   },
   "ics-merger": {
     slug: "ics-merger",
@@ -91710,6 +93493,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 iCalendar 檔案合併為一個 ICS。移除重複的行程副本，保留最新版本、週期性行程和時區設定。",
       },
     },
+    relatedGroups: ["calendar-files"],
+    relatedTools: ["ics-calendar-viewer", "ics-csv-converter"],
   },
   "iges-viewer": {
     slug: "iges-viewer",
@@ -91833,6 +93618,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 IGS 和 IGES CAD 檔案。以 3D 檢查模型曲面、量測距離、切換顯示單位並儲存 PNG。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["step-viewer", "mesh-inspector"],
   },
   "image-background-remover": {
     slug: "image-background-remover",
@@ -91962,6 +93749,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器內為商品照、人像和設計素材自動去背。預覽去背效果並下載原始尺寸的透明 PNG，無須上傳圖片。",
       },
     },
+    relatedGroups: ["image-composition"],
+    relatedTools: ["image-cropper", "image-to-png-converter"],
   },
   "image-combiner": {
     slug: "image-combiner",
@@ -92085,6 +93874,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將多張圖片橫向並排、縱向堆疊或排成格狀。調整間距、背景及圖片尺寸，再下載為 PNG，無須上傳檔案。",
       },
     },
+    relatedGroups: ["image-composition"],
+    relatedTools: ["image-cropper", "image-resizer"],
   },
   "image-comparator": {
     slug: "image-comparator",
@@ -92215,6 +94006,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "透過滑動分隔線、調整疊加不透明度或查看像素差異圖，比對兩張圖片。圖片只在瀏覽器中處理。",
       },
     },
+    relatedGroups: ["image-inspection"],
+    relatedTools: ["image-viewer", "image-histogram"],
   },
   "image-cropper": {
     slug: "image-cropper",
@@ -92338,6 +94131,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "自由裁剪圖片或使用固定長寬比，並可旋轉與翻轉。直接在瀏覽器本機預覽及下載 PNG、JPEG 或 WebP。",
       },
     },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-resizer", "image-combiner"],
   },
   "image-histogram": {
     slug: "image-histogram",
@@ -92470,6 +94265,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中查看照片或圖片的亮度與 RGB 色階分佈圖，檢查陰影、亮部及個別色版。",
       },
     },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: ["image-palette-extractor", "image-comparator"],
   },
   "image-metadata-cleaner": {
     slug: "image-metadata-cleaner",
@@ -92603,6 +94400,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "無需重新編碼，移除圖片中的 EXIF/XMP/IPTC/ICC 等元資料，保留原始格式並離線運行。",
       },
     },
+    relatedGroups: ["image-metadata", "image-privacy"],
+    relatedTools: ["exif-viewer", "image-redactor"],
   },
   "image-palette-extractor": {
     slug: "image-palette-extractor",
@@ -92733,6 +94532,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從圖片擷取主要色彩，並將調色盤匯出為 HEX、CSS 變數或 JSON。",
       },
     },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: ["color-picker", "image-histogram"],
   },
   "image-redactor": {
     slug: "image-redactor",
@@ -92864,6 +94665,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "模糊或像素化螢幕截圖與相片中的人臉，並遮住私密文字。在瀏覽器中本機編輯，並匯出為 PNG、JPEG 或 WebP。",
       },
     },
+    relatedGroups: ["image-privacy"],
+    relatedTools: ["image-metadata-cleaner", "image-cropper"],
   },
   "image-resizer": {
     slug: "image-resizer",
@@ -92986,6 +94789,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中調整圖片尺寸,並將結果匯出為 PNG、JPEG 或 WebP。",
       },
     },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-cropper", "image-size-compressor"],
   },
   "image-size-compressor": {
     slug: "image-size-compressor",
@@ -93121,6 +94926,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將圖片壓縮到 200 KB 或自訂的檔案大小上限。可指定像素寬高，自動調整畫質後下載 JPG 或 WebP。",
       },
     },
+    relatedGroups: ["image-file-optimization"],
+    relatedTools: ["png-optimizer", "image-resizer"],
   },
   "image-to-avif-converter": {
     slug: "image-to-avif-converter",
@@ -93243,6 +95050,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將圖片轉換為 AVIF，可調整品質、速度、尺寸、無損模式，並批次匯出 ZIP。",
       },
     },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: ["image-to-webp-converter", "batch-image-converter"],
   },
   "image-to-ico": {
     slug: "image-to-ico",
@@ -93360,6 +95169,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "將圖片轉換為用於網站圖示與應用圖示的 ICO 檔案。",
       },
     },
+    relatedGroups: ["favicon-creation"],
+    relatedTools: ["favicon-assets-generator", "image-resizer"],
   },
   "image-to-jpg-converter": {
     slug: "image-to-jpg-converter",
@@ -93494,6 +95305,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機圖片、TIFF 頁面、圖示版本與動畫畫格轉換為 JPG。無須上傳檔案即可調整品質與透明區域的背景色。",
       },
     },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: ["image-to-png-converter", "batch-image-converter"],
   },
   "image-to-pdf-converter": {
     slug: "image-to-pdf-converter",
@@ -93628,6 +95441,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機圖片與選取的 TIFF 頁面合併為 PDF。無須上傳檔案，即可開啟 HEIC、JPEG XL 和 JPEG 2000，重新排列頁面、旋轉圖片並調整版面配置。",
       },
     },
+    relatedGroups: ["pdf-image-conversion"],
+    relatedTools: ["pdf-viewer", "pdf-merger"],
   },
   "image-to-png-converter": {
     slug: "image-to-png-converter",
@@ -93761,6 +95576,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機圖片、TIFF 頁面、圖示版本與動畫畫格轉換為 PNG。無須上傳即可開啟 HEIC、JPEG XL 及支援的 JPEG 2000 圖片。",
       },
     },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: ["image-to-jpg-converter", "batch-image-converter"],
   },
   "image-to-text-converter": {
     slug: "image-to-text-converter",
@@ -93891,6 +95708,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "支援 100 多種語言的免費線上 OCR。在瀏覽器內擷取螢幕截圖或照片中的文字，再複製結果或下載為 TXT 檔。",
       },
     },
+    relatedGroups: ["image-text-extraction"],
+    relatedTools: ["pdf-ocr", "image-cropper"],
   },
   "image-to-webp-converter": {
     slug: "image-to-webp-converter",
@@ -94011,6 +95830,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "將圖片轉換為 WebP，可選擇調整尺寸並批次匯出 ZIP。",
       },
     },
+    relatedGroups: ["still-image-conversion"],
+    relatedTools: ["image-to-avif-converter", "batch-image-converter"],
   },
   "image-viewer": {
     slug: "image-viewer",
@@ -94144,6 +95965,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "檢視本機圖片、TIFF 頁面、圖示版本與動畫畫格。在瀏覽器中開啟 HEIC、JPEG XL 及支援的 JPEG 2000 圖片。",
       },
     },
+    relatedGroups: ["image-inspection"],
+    relatedTools: ["exif-viewer", "image-comparator"],
   },
   "image-watermark": {
     slug: "image-watermark",
@@ -94267,6 +96090,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機為圖片加入文字或標誌浮水印。調整平鋪、位置與不透明度，再匯出單張圖片或整批 ZIP。",
       },
     },
+    relatedGroups: ["image-composition"],
+    relatedTools: ["image-resizer", "image-metadata-cleaner"],
   },
   "images-to-cbz-converter": {
     slug: "images-to-cbz-converter",
@@ -94401,6 +96226,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 JPG、PNG、WebP 等圖片轉成 CBZ 漫畫。在瀏覽器中調整頁面順序、挑選封面，並將原始圖片打包成單一檔案。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: [
+      "cbz-reader",
+      "comic-image-extractor",
+      "cbz-to-pdf-converter",
+    ],
   },
   "imei-validator": {
     slug: "imei-validator",
@@ -94516,6 +96347,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "驗證 15 位 IMEI，檢查格式與 Luhn 校驗位。",
       },
     },
+    relatedGroups: ["device-identifiers"],
+    relatedTools: ["device-information"],
   },
   "ip-cidr-normalizer": {
     slug: "ip-cidr-normalizer",
@@ -94639,6 +96472,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "標準化 IP 位址和 CIDR 表示法，支援 IPv4 和 IPv6 格式。輸入任何 IP 或 CIDR 範圍，立即獲得標準化格式。",
       },
     },
+    relatedGroups: ["ip-subnetting"],
+    relatedTools: ["cidr-parser", "ip-range-to-cidr-converter"],
   },
   "ip-info-lookup": {
     slug: "ip-info-lookup",
@@ -94763,6 +96598,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "查詢 IP 位址、網域或 URL 的地理位置、ISP、ASN、反向 DNS 與網路詳細資訊",
       },
     },
+    relatedGroups: ["ip-address-lookup"],
+    relatedTools: ["my-ip-address", "reverse-ip-lookup"],
   },
   "ip-range-to-cidr-converter": {
     slug: "ip-range-to-cidr-converter",
@@ -94886,6 +96723,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 IPv4 或 IPv6 起始位址和結束位址轉換為精確覆蓋範圍的最小 CIDR 區塊集。",
       },
     },
+    relatedGroups: ["ip-subnetting"],
+    relatedTools: ["cidr-parser", "cidrs-merger-excluder"],
   },
   "ipa-metadata-viewer": {
     slug: "ipa-metadata-viewer",
@@ -95017,6 +96856,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 iOS .ipa 檔案並檢視其中的 Info.plist。查看 App 名稱、套件識別碼、版本、組建編號、最低系統版本及支援的平台。",
       },
     },
+    relatedGroups: ["mobile-app-inspection"],
+    relatedTools: ["apk-manifest-viewer", "archive-viewer"],
   },
   "ipfs-car-builder": {
     slug: "ipfs-car-builder",
@@ -95140,6 +96981,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將檔案或資料夾封裝成 IPFS CAR 檔案。無須上傳檔案，即可下載封存檔並複製根 CID。",
       },
     },
+    relatedGroups: ["ipfs-content"],
+    relatedTools: ["ipfs-car-extractor", "filecoin-piece-cid-calculator"],
   },
   "ipfs-car-extractor": {
     slug: "ipfs-car-extractor",
@@ -95263,6 +97106,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 IPFS 或 Filecoin 的 CAR 檔案。無須上傳封存檔，即可瀏覽 UnixFS 資料夾、下載個別檔案，或將資料夾匯出為 ZIP。",
       },
     },
+    relatedGroups: ["ipfs-content"],
+    relatedTools: ["ipfs-car-builder", "ipfs-downloader"],
   },
   "ipfs-cid-calculator": {
     slug: "ipfs-cid-calculator",
@@ -95396,6 +97241,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中計算檔案或資料夾的 IPFS CID，無須上傳。可比對現有 CID，並使用相同的 Kubo 匯入設定重現結果。",
       },
     },
+    relatedGroups: ["ipfs-content"],
+    relatedTools: ["ipfs-car-builder", "ipfs-downloader"],
   },
   "ipfs-downloader": {
     slug: "ipfs-downloader",
@@ -95519,6 +97366,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "透過 CID 或連結下載 IPFS 檔案。可瀏覽 UnixFS 資料夾、儲存個別檔案，或將整個 IPFS 資料夾下載成 ZIP。",
       },
     },
+    relatedGroups: ["ipfs-content"],
+    relatedTools: ["ipfs-car-extractor", "ipfs-cid-calculator"],
   },
   "ipfs-folder-diff": {
     slug: "ipfs-folder-diff",
@@ -95642,6 +97491,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "透過 CID 或閘道網址比較兩個 IPFS 資料夾。查看新增、移除及變更的路徑，並將比較結果下載為 JSON。",
       },
     },
+    relatedGroups: ["ipfs-content"],
+    relatedTools: ["ipfs-cid-calculator", "ipfs-car-builder"],
   },
   "ipv6-address-to-mac-address-converter": {
     slug: "ipv6-address-to-mac-address-converter",
@@ -95765,6 +97616,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 IPv6 位址轉換為 MAC 位址。輸入任何 IPv6 位址，立即提取對應的 MAC 位址。",
       },
     },
+    relatedGroups: ["ipv6-addressing"],
+    relatedTools: [
+      "ipv6-ula-generator",
+      "mac-address-to-ipv6-link-local-address-converter",
+    ],
   },
   "ipv6-ula-generator": {
     slug: "ipv6-ula-generator",
@@ -95898,6 +97754,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生符合 RFC 4193 的 IPv6 唯一本地位址（ULA）/48 前綴，並為家庭網路、實驗環境或 VPN 計算 /64 子網路。",
       },
     },
+    relatedGroups: ["ipv6-addressing"],
+    relatedTools: [
+      "ipv6-address-to-mac-address-converter",
+      "mac-address-to-ipv6-link-local-address-converter",
+    ],
   },
   "ipynb-to-pdf-converter": {
     slug: "ipynb-to-pdf-converter",
@@ -96030,6 +97891,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將已儲存的 Jupyter 筆記本（.ipynb）轉換為 PDF。預覽 Markdown、程式碼及已儲存的輸出，再從瀏覽器將可列印的 PDF 儲存到本機。",
       },
     },
+    relatedGroups: ["notebook-document"],
+    relatedTools: ["notebook-viewer", "notebook-export", "pdf-viewer"],
   },
   "isbn-validator": {
     slug: "isbn-validator",
@@ -96140,6 +98003,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "驗證 ISBN-10/ISBN-13，檢查校驗位並提供轉換結果",
       },
     },
+    relatedGroups: ["book-identifiers"],
+    relatedTools: ["random-isbn-generator", "bibliography-converter"],
   },
   "jmespath-tester": {
     slug: "jmespath-tester",
@@ -96256,6 +98121,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "對 JSON 資料執行 JMESPath 表達式並檢視結果。",
       },
     },
+    relatedGroups: ["json-query", "json-inspection"],
+    relatedTools: ["jsonpath-tester", "json-formatter"],
   },
   "json-diff-path": {
     slug: "json-diff-path",
@@ -96379,6 +98246,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "比較兩份 JSON 文件，並產生以路徑為基礎的差異，輸出 JSON Pointer 路徑與 RFC 6902 JSON Patch。",
       },
     },
+    relatedGroups: ["json-inspection"],
+    relatedTools: ["json-patch-applier", "json-formatter"],
   },
   "json-formatter": {
     slug: "json-formatter",
@@ -96502,6 +98371,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "格式化和美化JSON，並提供正確的縮進。貼上JSON或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-inspection", "code-formatting"],
+    relatedTools: ["json-schema-validator", "jsonpath-tester"],
   },
   "json-patch-applier": {
     slug: "json-patch-applier",
@@ -96625,6 +98496,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上套用 RFC 6902 JSON Patch，預覽修改後的 JSON，並查看失敗的操作及原因。資料全程留在你的瀏覽器中。",
       },
     },
+    relatedGroups: ["json-inspection"],
+    relatedTools: ["json-diff-path", "json-formatter"],
   },
   "json-schema-generator": {
     slug: "json-schema-generator",
@@ -96727,6 +98600,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "從範例 JSON 資料產生 JSON Schema",
       },
     },
+    relatedGroups: ["json-schema"],
+    relatedTools: ["json-schema-validator", "json-to-typescript-zod"],
   },
   "json-schema-validator": {
     slug: "json-schema-validator",
@@ -96850,6 +98725,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依據 JSON Schema 驗證 JSON 資料，支援草案偵測並輸出易讀的錯誤訊息。",
       },
     },
+    relatedGroups: ["json-inspection", "json-schema"],
+    relatedTools: ["json-schema-generator", "json-formatter"],
   },
   "json-to-csv-converter": {
     slug: "json-to-csv-converter",
@@ -96974,6 +98851,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 JSON 轉為 CSV。貼上 JSON 或匯入檔案；調整選項、預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-csv"],
+    relatedTools: ["csv-to-json-converter", "json-to-excel-converter"],
   },
   "json-to-excel-converter": {
     slug: "json-to-excel-converter",
@@ -97106,6 +98985,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 JSON 陣列轉換為 Excel（.xlsx）。貼上 JSON 或開啟檔案，即可在瀏覽器中預覽試算表，並將巢狀欄位展開成欄。",
       },
     },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: ["xlsx-viewer", "json-to-csv-converter"],
   },
   "json-to-toml-converter": {
     slug: "json-to-toml-converter",
@@ -97229,6 +99110,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 JSON 轉為 TOML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-toml"],
+    relatedTools: ["toml-to-json-converter", "json-to-yaml-converter"],
   },
   "json-to-typescript-zod": {
     slug: "json-to-typescript-zod",
@@ -97352,6 +99235,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從 JSON API 回應範例產生 TypeScript 型別或 Zod 4 驗證程式碼。",
       },
     },
+    relatedGroups: ["typescript-generation"],
+    relatedTools: ["openapi-to-typescript-converter", "json-schema-generator"],
   },
   "json-to-xml-converter": {
     slug: "json-to-xml-converter",
@@ -97475,6 +99360,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 JSON 轉為 XML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-xml"],
+    relatedTools: ["xml-to-json-converter", "json-formatter"],
   },
   "json-to-yaml-converter": {
     slug: "json-to-yaml-converter",
@@ -97598,6 +99485,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 JSON 轉為 YAML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-yaml"],
+    relatedTools: ["yaml-to-json-converter", "json-formatter"],
   },
   "jsonl-viewer": {
     slug: "jsonl-viewer",
@@ -97731,6 +99620,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中開啟、搜尋及驗證 JSON Lines（JSONL）與 NDJSON 檔案。逐筆展開記錄，依行號找出語法錯誤。",
       },
     },
+    relatedGroups: ["json-inspection"],
+    relatedTools: ["json-formatter", "jsonpath-tester"],
   },
   "jsonpath-tester": {
     slug: "jsonpath-tester",
@@ -97850,6 +99741,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "對 JSON 資料執行 JSONPath 查詢，檢視匹配的值與路徑。",
       },
     },
+    relatedGroups: ["json-inspection", "json-query"],
+    relatedTools: ["jmespath-tester", "json-formatter"],
   },
   "jwk-pem-converter": {
     slug: "jwk-pem-converter",
@@ -97982,6 +99875,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "在本機轉換 JWK 與 PEM 金鑰，支援 RSA、EC 與 OKP 金鑰格式",
       },
     },
+    relatedGroups: ["key-formats"],
+    relatedTools: ["jwt-signer", "jwt-decoder-verifier"],
   },
   "jwt-decoder-verifier": {
     slug: "jwt-decoder-verifier",
@@ -98118,6 +100013,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機解碼 JSON Web Token 標頭與酬載，檢查註冊宣告，並使用密鑰、PEM 公開金鑰、JWK 或 JWKS 驗證 HS、RS、PS 和 ES 簽章。",
       },
     },
+    relatedGroups: ["jwt"],
+    relatedTools: ["jwt-signer"],
   },
   "jwt-signer": {
     slug: "jwt-signer",
@@ -98254,6 +100151,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 HMAC 秘密或 PEM/JWK 私密金鑰在本機簽署 JWT，方便進行 API 測試與驗證偵錯。",
       },
     },
+    relatedGroups: ["jwt"],
+    relatedTools: ["jwt-decoder-verifier"],
   },
   "kana-romaji-converter": {
     slug: "kana-romaji-converter",
@@ -98385,6 +100284,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將日文平假名或片假名轉成羅馬字，也可輸入羅馬字轉成平假名或片假名。在瀏覽器中試用範例並複製結果。",
       },
     },
+    relatedGroups: ["japanese-text-tools"],
+    relatedTools: ["unicode-normalizer"],
   },
   "keccak-hash-text-or-file": {
     slug: "keccak-hash-text-or-file",
@@ -98517,6 +100418,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 Keccak 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-512-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+    ],
   },
   "keyboard-tester": {
     slug: "keyboard-tester",
@@ -98647,6 +100554,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "即時查看實體鍵盤的按鍵、修飾鍵與組合鍵，測試瀏覽器能同時偵測多少個按鍵。",
       },
     },
+    relatedGroups: ["input-device-tests"],
+    relatedTools: ["mouse-tester", "gamepad-tester"],
   },
   "kml-geojson-converter": {
     slug: "kml-geojson-converter",
@@ -98771,6 +100680,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器內將 KML 轉成 GeoJSON，或將 GeoJSON 轉成 KML。貼上文字或開啟檔案，再複製或下載結果供 GIS 工具使用。",
       },
     },
+    relatedGroups: ["geojson-data"],
+    relatedTools: ["geojson-viewer", "geojson-validator"],
   },
   "ksuid-generator": {
     slug: "ksuid-generator",
@@ -98905,6 +100816,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器內產生 KSUID（可排序的唯一識別），支援自訂時間戳。",
       },
     },
+    relatedGroups: ["unique-identifiers"],
+    relatedTools: ["ulid-generator", "uuid-v7-generator", "cuid2-generator"],
   },
   "kubernetes-yaml-validator": {
     slug: "kubernetes-yaml-validator",
@@ -99028,6 +100941,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上驗證 Kubernetes YAML 資源清單。使用內建結構描述檢查多個資源，並依行號與欄位位置跳到無效的欄位。",
       },
     },
+    relatedGroups: ["configuration-validation"],
+    relatedTools: ["docker-compose-validator", "yaml-to-json-converter"],
   },
   "latex-previewer": {
     slug: "latex-previewer",
@@ -99151,6 +101066,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機預覽內容完整獨立的 LaTeX 文件，提供易讀的數學公式、大綱、原始碼檢視及相容性說明。",
       },
     },
+    relatedGroups: ["math-notation", "typeset-document-preview"],
+    relatedTools: ["typst-viewer", "typst-to-pdf-converter"],
   },
   "latex-to-mathml-converter": {
     slug: "latex-to-mathml-converter",
@@ -99282,6 +101199,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 LaTeX 公式轉成 MathML。在瀏覽器中預覽分數、根式或矩陣，再複製標記碼或下載 .mml 檔案。",
       },
     },
+    relatedGroups: ["math-notation"],
+    relatedTools: ["latex-previewer", "markdown-previewer"],
   },
   "legacy-motorola-system-key-generator": {
     slug: "legacy-motorola-system-key-generator",
@@ -99416,6 +101335,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中產生舊版 Motorola 軟體系統金鑰（.KEY）檔案。此格式不支援 ASTRO 25、XTS5000、APX 或 Advanced System Keys。",
       },
     },
+    relatedGroups: ["legacy-radio-system-keys"],
+    relatedTools: ["hex-editor"],
   },
   "list-comparer": {
     slug: "list-comparer",
@@ -99539,6 +101460,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "比較兩份清單，找出共同項、只出現在 A 或 B 的項目，以及重複項。貼上逐行排列或有分隔符號的文字，即可複製或下載結果。",
       },
     },
+    relatedGroups: ["text-comparison"],
+    relatedTools: ["text-diff", "text-line-sorter"],
   },
   "local-font-book": {
     slug: "local-font-book",
@@ -99659,6 +101582,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "使用 Local Font Access API 瀏覽並預覽裝置上的字型。",
       },
     },
+    relatedGroups: ["web-fonts"],
+    relatedTools: ["font-subset-generator", "font-to-woff2"],
   },
   "local-network-file-transfer": {
     slug: "local-network-file-transfer",
@@ -99792,6 +101717,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在同一個 Wi-Fi 或有線網路的裝置之間傳送檔案和文字。透過 QR 碼配對，直接在瀏覽器之間傳輸，無須上傳至伺服器。",
       },
     },
+    relatedGroups: ["peer-file-transfer"],
+    relatedTools: ["qr-code-reader", "file-type-detector"],
   },
   "lorem-ipsum-generator": {
     slug: "lorem-ipsum-generator",
@@ -99924,6 +101851,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生 Lorem Ipsum 佔位文字，可設定單詞、句子或段落數量，支援多種語言。",
       },
     },
+    relatedGroups: ["placeholder-text"],
+    relatedTools: ["text-statistics", "random-name-generator"],
   },
   "lossless-audio-converter": {
     slug: "lossless-audio-converter",
@@ -100056,6 +101985,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中轉換 FLAC、WAV 和 ALAC（M4A）檔案，保留 16 位元或 24 位元錄音的音訊取樣值、取樣頻率和聲道。",
       },
     },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: ["mp3-tag-editor", "audio-trimmer-merger"],
   },
   "mac-address-block-lookup": {
     slug: "mac-address-block-lookup",
@@ -100175,6 +102106,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "依前綴、組織或登記地址搜尋 IEEE 位址區塊。",
       },
     },
+    relatedGroups: ["mac-address-lookup"],
+    relatedTools: ["mac-address-lookup", "mac-address-vendor-lookup"],
   },
   "mac-address-lookup": {
     slug: "mac-address-lookup",
@@ -100295,6 +102228,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "查詢 MAC 位址或 IEEE 前綴所屬的組織與登記區塊。",
       },
     },
+    relatedGroups: ["mac-address-lookup"],
+    relatedTools: ["mac-address-block-lookup", "mac-address-vendor-lookup"],
   },
   "mac-address-to-ipv6-link-local-address-converter": {
     slug: "mac-address-to-ipv6-link-local-address-converter",
@@ -100418,6 +102353,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 MAC 位址轉換為 IPv6 鏈路本地位址。輸入任何 MAC 位址，立即獲得對應的 IPv6 鏈路本地位址。",
       },
     },
+    relatedGroups: ["ipv6-addressing"],
+    relatedTools: [
+      "ipv6-ula-generator",
+      "ipv6-address-to-mac-address-converter",
+    ],
   },
   "mac-address-vendor-lookup": {
     slug: "mac-address-vendor-lookup",
@@ -100537,6 +102477,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "查詢組織的 IEEE 登記紀錄，並探索其 MAC 位址區塊。",
       },
     },
+    relatedGroups: ["mac-address-lookup"],
+    relatedTools: ["mac-address-lookup", "mac-address-block-lookup"],
   },
   "mac-to-ipv6-eui-64-converter": {
     slug: "mac-to-ipv6-eui-64-converter",
@@ -100660,6 +102602,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "透過修正版 EUI-64 將 MAC 位址與任意 IPv6 /64 前綴結合。支援全球單播、唯一本地、鏈路本地及文件專用前綴。",
       },
     },
+    relatedGroups: ["ipv6-addressing"],
+    relatedTools: [
+      "ipv6-ula-generator",
+      "ipv6-address-to-mac-address-converter",
+    ],
   },
   "magnet-link-viewer": {
     slug: "magnet-link-viewer",
@@ -100783,6 +102730,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "檢視 BitTorrent 磁力連結的資訊雜湊值，並透過 WebTorrent 查詢檔案清單、總大小等中繼資料，再決定是否下載。",
       },
     },
+    relatedGroups: ["peer-file-transfer"],
+    relatedTools: ["torrent-downloader", "torrent-file-viewer"],
   },
   "markdown-html-to-epub-converter": {
     slug: "markdown-html-to-epub-converter",
@@ -100906,6 +102855,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 Markdown 或 HTML 轉成 EPUB。貼上文字或開啟檔案，依標題產生章節，再下載可重排版面的電子書。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "epub-validator", "markdown-previewer"],
   },
   "markdown-local-link-checker": {
     slug: "markdown-local-link-checker",
@@ -101036,6 +102987,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "找出 Markdown 中失效的檔案連結、圖片路徑與 GitHub 風格的標題錨點。選取本機專案資料夾，即可在瀏覽器中檢查連結。",
       },
     },
+    relatedGroups: ["markdown-authoring"],
+    relatedTools: ["markdown-previewer", "markdown-toc-generator"],
   },
   "markdown-previewer": {
     slug: "markdown-previewer",
@@ -101159,6 +103112,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機閱讀 Markdown，使用可收合的目錄、可調整的文字大小與寬度，以及專注模式。在瀏覽器中編輯已儲存的草稿、安全地預覽，並匯出或列印 HTML。",
       },
     },
+    relatedGroups: ["markdown-authoring"],
+    relatedTools: [
+      "markdown-toc-generator",
+      "markdown-table-editor",
+      "markdown-to-html-converter",
+    ],
   },
   "markdown-table-editor": {
     slug: "markdown-table-editor",
@@ -101282,6 +103241,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "用格狀介面建立和編輯 Markdown 表格。匯入 Markdown、CSV 或試算表儲存格，調整各欄的對齊方式，再複製 GitHub Flavored Markdown 原始碼。",
       },
     },
+    relatedGroups: ["markdown-authoring"],
+    relatedTools: ["markdown-previewer", "markdown-toc-generator"],
   },
   "markdown-to-html-converter": {
     slug: "markdown-to-html-converter",
@@ -101405,6 +103366,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 marked 將 Markdown 轉為 HTML，可選 DOMPurify 清理。預覽、複製並下載。",
       },
     },
+    relatedGroups: ["markdown-publishing"],
+    relatedTools: [
+      "html-to-markdown-converter",
+      "markdown-previewer",
+      "html-viewer",
+    ],
   },
   "markdown-to-pdf-converter": {
     slug: "markdown-to-pdf-converter",
@@ -101529,6 +103496,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 Markdown 文件轉換為 PDF，並預覽頁面與下載檔案。處理過程皆在瀏覽器中完成。",
       },
     },
+    relatedGroups: ["markdown-publishing"],
+    relatedTools: [
+      "markdown-previewer",
+      "markdown-html-to-epub-converter",
+      "pdf-viewer",
+    ],
   },
   "markdown-toc-generator": {
     slug: "markdown-toc-generator",
@@ -101659,6 +103632,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為 GitHub README 或說明文件產生附連結的 Markdown 目錄。貼上 Markdown 或開啟檔案，選擇標題層級，再複製巢狀清單。",
       },
     },
+    relatedGroups: ["markdown-authoring"],
+    relatedTools: ["markdown-previewer", "markdown-local-link-checker"],
   },
   "mbox-to-eml-converter": {
     slug: "mbox-to-eml-converter",
@@ -101793,6 +103768,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Gmail（Google 匯出）、Thunderbird 或 Apple Mail 的 MBOX 郵件備份轉成個別 EML 檔案，保留附件並打包成 ZIP 下載。",
       },
     },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: ["mbox-viewer", "pst-viewer"],
   },
   "mbox-viewer": {
     slug: "mbox-viewer",
@@ -101928,6 +103905,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "開啟 Gmail（Google 匯出）、Thunderbird 或 Apple Mail 的 MBOX 郵件備份。搜尋及閱讀郵件、下載附件，或將郵件討論串另存為 MBOX。",
       },
     },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: ["mbox-to-eml-converter", "pst-viewer"],
   },
   "md4-hash-text-or-file": {
     slug: "md4-hash-text-or-file",
@@ -102051,6 +104030,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 MD4 雜湊值。更適合遺留系統相容與非安全關鍵的完整性檢查。",
       },
     },
+    relatedGroups: ["legacy-hashes"],
+    relatedTools: ["md5-hash-text-or-file", "sha1-hash-text-or-file"],
   },
   "md5-hash-text-or-file": {
     slug: "md5-hash-text-or-file",
@@ -102174,6 +104155,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 MD5 雜湊值。更適合遺留系統相容與非安全關鍵的完整性檢查。",
       },
     },
+    relatedGroups: ["legacy-hashes"],
+    relatedTools: ["md4-hash-text-or-file", "sha1-hash-text-or-file"],
   },
   "media-info-viewer": {
     slug: "media-info-viewer",
@@ -102306,6 +104289,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "檢視 MP4、MOV、MKV、WebM、AVI、MP3、FLAC 和 WAV 的編解碼器、位元率、長度、解析度與影格率。查看音軌的語言標記、聲道數、取樣率及字幕軌資訊。可在本機複製報告或匯出 JSON。",
       },
     },
+    relatedGroups: ["media-inspection"],
+    relatedTools: ["exif-viewer", "video-audio-extractor"],
   },
   "meeting-time-planner": {
     slug: "meeting-time-planner",
@@ -102438,6 +104423,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "找出適合各時區的會議時間。設定各地的工作時段和會議長度，即可比較並複製各地時間。工具會自動套用夏令時間。",
       },
     },
+    relatedGroups: ["time-zones"],
+    relatedTools: ["time-zone-converter", "ical-event-generator"],
   },
   "mermaid-previewer": {
     slug: "mermaid-previewer",
@@ -102571,6 +104558,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "編輯 Mermaid 程式碼並即時預覽。可試用流程圖、循序圖和 ER 圖範例，下載 SVG、PNG 或向量 PDF。",
       },
     },
+    relatedGroups: ["mermaid-diagram", "text-diagram-preview"],
+    relatedTools: ["mermaid-to-image-converter", "mermaid-to-pdf-converter"],
   },
   "mermaid-to-image-converter": {
     slug: "mermaid-to-image-converter",
@@ -102706,6 +104695,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Mermaid 程式碼或 MMD 檔案轉成 PNG、SVG、JPG 或 WebP。預覽圖表，設定點陣圖的縮放比例和背景，再從瀏覽器下載圖片。",
       },
     },
+    relatedGroups: ["mermaid-diagram"],
+    relatedTools: ["mermaid-previewer", "mermaid-to-pdf-converter"],
   },
   "mermaid-to-pdf-converter": {
     slug: "mermaid-to-pdf-converter",
@@ -102839,6 +104830,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "貼上 Mermaid 程式碼或開啟 .mmd 檔案，預覽圖表並下載向量 PDF。支援原圖尺寸、A4 和 US Letter。",
       },
     },
+    relatedGroups: ["mermaid-diagram"],
+    relatedTools: ["mermaid-previewer", "mermaid-to-image-converter"],
   },
   "mesh-inspector": {
     slug: "mesh-inspector",
@@ -102972,6 +104965,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中檢查 STL 和 OBJ 網格。量測表面積與封閉體積，找出孔洞、非流形邊和不一致的面繞序。",
       },
     },
+    relatedGroups: ["mesh-inspection"],
+    relatedTools: ["mesh-simplifier", "stl-mesh-repair"],
   },
   "mesh-simplifier": {
     slug: "mesh-simplifier",
@@ -103103,6 +105098,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中為 STL 或 OBJ 網格減面。比較簡化前後的形狀，查看實際三角面數，並下載結果。",
       },
     },
+    relatedGroups: ["mesh-inspection"],
+    relatedTools: ["mesh-inspector", "3d-model-comparison"],
   },
   metronome: {
     slug: "metronome",
@@ -103226,6 +105223,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用線上節拍器保持節奏。設定或點按測出 BPM，選擇每小節拍數和細分，透過節拍聲或視覺節拍練習。",
       },
     },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["bpm-detector", "chromatic-tuner"],
   },
   "mhtml-to-html-converter": {
     slug: "mhtml-to-html-converter",
@@ -103349,6 +105348,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 MHTML 或 MHT 封存檔轉換為獨立的 HTML 檔案，包含封存的圖片、樣式，並提供安全預覽。檔案不會上傳。",
       },
     },
+    relatedGroups: ["mhtml-document"],
+    relatedTools: ["mhtml-viewer", "mhtml-to-pdf-converter"],
   },
   "mhtml-to-pdf-converter": {
     slug: "mhtml-to-pdf-converter",
@@ -103473,6 +105474,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機將儲存的 MHTML 或 MHT 網頁封存檔轉換為 PDF。預覽產生的 A4 圖片頁面，並下載同一份 PDF。",
       },
     },
+    relatedGroups: ["mhtml-document"],
+    relatedTools: ["mhtml-viewer", "mhtml-to-html-converter"],
   },
   "mhtml-viewer": {
     slug: "mhtml-viewer",
@@ -103596,6 +105599,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機閱讀 MHTML 與 MHT 網頁封存檔，支援封存的圖片、樣式及文件導覽，且不會向網站請求資源。",
       },
     },
+    relatedGroups: ["mhtml-document"],
+    relatedTools: ["mhtml-to-html-converter", "mhtml-to-pdf-converter"],
   },
   "microphone-test": {
     slug: "microphone-test",
@@ -103727,6 +105732,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在線上測試麥克風、即時聽見自己的聲音，並檢查喇叭或耳機的左右聲道。",
       },
     },
+    relatedGroups: ["audio-recording"],
+    relatedTools: ["audio-recorder", "chromatic-tuner"],
   },
   "microsoft-word-to-pdf-converter": {
     slug: "microsoft-word-to-pdf-converter",
@@ -103862,6 +105869,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機將 Microsoft Word 的 DOC 與 DOCX 檔案轉換為 PDF，並在下載前預覽結果。",
       },
     },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "docx-to-markdown-converter",
+      "docx-to-epub-converter",
+    ],
   },
   "microsoft-word-viewer": {
     slug: "microsoft-word-viewer",
@@ -103999,6 +106012,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 Microsoft Word 的 DOC 與 DOCX 文件。也支援 DOCM、DOTX 與 DOTM 檔案。",
       },
     },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-to-pdf-converter",
+      "docx-to-markdown-converter",
+      "docx-to-epub-converter",
+    ],
   },
   "midi-monitor": {
     slug: "midi-monitor",
@@ -104132,6 +106151,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中測試 MIDI 鍵盤、打擊墊或控制器。在鋼琴鍵盤上查看音符和力度，並檢視 CC、彎音、時鐘及原始 MIDI 位元組。",
       },
     },
+    relatedGroups: ["midi-playback"],
+    relatedTools: ["midi-player", "midi-transposer"],
   },
   "midi-player": {
     slug: "midi-player",
@@ -104262,6 +106283,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用內建 General MIDI 樂器在瀏覽器中播放 MIDI 檔案。跳至 .mid 或 .midi 檔案中的位置、調整播放速度、循環播放並將個別音軌靜音。",
       },
     },
+    relatedGroups: ["midi-playback"],
+    relatedTools: ["midi-to-wav-converter", "midi-transposer"],
   },
   "midi-to-musicxml-converter": {
     slug: "midi-to-musicxml-converter",
@@ -104393,6 +106416,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 MIDI 檔案轉換為可編輯的樂譜。選擇節奏網格、下載 MusicXML，然後在記譜軟體中開啟樂譜。",
       },
     },
+    relatedGroups: ["musicxml-notation", "midi-notation"],
+    relatedTools: ["musicxml-to-midi-converter", "midi-to-sheet-music"],
   },
   "midi-to-sheet-music": {
     slug: "midi-to-sheet-music",
@@ -104526,6 +106551,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 MIDI 檔案轉換成樂譜。調整節奏網格、預覽樂譜，並下載可列印的 PDF 或可編輯的 MusicXML。",
       },
     },
+    relatedGroups: ["midi-notation"],
+    relatedTools: ["midi-to-musicxml-converter", "midi-player"],
   },
   "midi-to-wav-converter": {
     slug: "midi-to-wav-converter",
@@ -104658,6 +106685,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用內建 General MIDI 樂器或自己的 SoundFont，將 MIDI 檔案轉換為立體聲 WAV。在瀏覽器中預覽並下載音訊。",
       },
     },
+    relatedGroups: ["midi-playback"],
+    relatedTools: ["midi-player", "midi-transposer"],
   },
   "midi-transposer": {
     slug: "midi-transposer",
@@ -104791,6 +106820,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "以半音為單位移調 MIDI 音符，並加快或減慢速度。直接從瀏覽器下載修改後的 MIDI 檔案。",
       },
     },
+    relatedGroups: ["midi-playback"],
+    relatedTools: ["midi-player", "midi-to-sheet-music"],
   },
   "mime-type-lookup": {
     slug: "mime-type-lookup",
@@ -104897,6 +106928,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "搜尋和瀏覽 MIME 類型及其檔案副檔名",
       },
     },
+    relatedGroups: ["http-inspection", "file-inspection"],
+    relatedTools: ["http-status-code-lookup", "file-type-detector"],
   },
   "mobi-reader": {
     slug: "mobi-reader",
@@ -105032,6 +107065,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機閱讀未加密的 MOBI、AZW、AZW3 與 PRC 書籍，提供目錄、可調整的文字大小與專注閱讀區。",
       },
     },
+    relatedGroups: ["mobi-ebook"],
+    relatedTools: ["mobi-to-epub-converter", "mobi-to-pdf-converter"],
   },
   "mobi-to-epub-converter": {
     slug: "mobi-to-epub-converter",
@@ -105155,6 +107190,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機未加密的 MOBI 或 AZW3 書籍轉換為 EPUB。保留可讀取的章節、目錄、中繼資料及支援的圖片，無須上傳書籍。",
       },
     },
+    relatedGroups: ["mobi-ebook"],
+    relatedTools: ["mobi-reader", "mobi-to-pdf-converter"],
   },
   "mobi-to-pdf-converter": {
     slug: "mobi-to-pdf-converter",
@@ -105290,6 +107327,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將相容且未受保護的 MOBI、AZW 或 PRC 書籍轉成可選取文字的 PDF。可預覽章節、選擇紙張大小，再儲存檔案。",
       },
     },
+    relatedGroups: ["mobi-ebook"],
+    relatedTools: ["mobi-reader", "mobi-to-epub-converter"],
   },
   "monitor-gradient-test": {
     slug: "monitor-gradient-test",
@@ -105420,6 +107459,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "透過灰階、RGB 漸層和附有編號的黑白色階圖樣，檢查螢幕是否有色帶、暗部細節流失或亮部細節流失。",
       },
     },
+    relatedGroups: ["display-tests"],
+    relatedTools: ["dead-pixel-test", "refresh-rate-test"],
   },
   "morse-code-converter": {
     slug: "morse-code-converter",
@@ -105541,6 +107582,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "文字與摩爾斯電碼相互轉換，支援音訊播放",
       },
     },
+    relatedGroups: ["text-encoding"],
+    relatedTools: ["text-encoding-converter"],
   },
   "mouse-tester": {
     slug: "mouse-tester",
@@ -105673,6 +107716,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "測試滑鼠按鍵、側鍵、連按兩下、拖曳及水平或垂直捲動，並在瀏覽器中查看指標軌跡。",
       },
     },
+    relatedGroups: ["input-device-tests"],
+    relatedTools: ["keyboard-tester", "gamepad-tester"],
   },
   "mp3-tag-editor": {
     slug: "mp3-tag-editor",
@@ -105805,6 +107850,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中編輯 MP3 ID3 標籤和專輯封面，更新標題、藝人、專輯等資訊，無須重新編碼音訊。",
       },
     },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: ["lossless-audio-converter", "media-info-viewer"],
   },
   "msg-emlx-to-eml-converter": {
     slug: "msg-emlx-to-eml-converter",
@@ -105928,6 +107975,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Outlook 的 MSG 或 Apple Mail 的 EMLX 郵件轉成 EML，保留隨郵件儲存的附件。可用其他郵件應用程式開啟單封郵件，或另存備份。",
       },
     },
+    relatedGroups: ["email-files"],
+    relatedTools: ["email-viewer", "email-attachment-extractor"],
   },
   "murmurhash3-x64-128-hash-text-or-file": {
     slug: "murmurhash3-x64-128-hash-text-or-file",
@@ -106061,6 +108110,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 MurmurHash3 x64 128-bit 雜湊值。計算快速的非加密校驗和，可用於分桶、去重、快取鍵與完整性檢查。",
       },
     },
+    relatedGroups: ["murmurhash"],
+    relatedTools: [
+      "murmurhash3-x86-32-hash-text-or-file",
+      "murmurhash3-x86-128-hash-text-or-file",
+    ],
   },
   "murmurhash3-x86-128-hash-text-or-file": {
     slug: "murmurhash3-x86-128-hash-text-or-file",
@@ -106194,6 +108248,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 MurmurHash3 x86 128-bit 雜湊值。計算快速的非加密檢查碼，適用於分桶、去除重複、快取鍵與完整性檢查。",
       },
     },
+    relatedGroups: ["murmurhash"],
+    relatedTools: [
+      "murmurhash3-x86-32-hash-text-or-file",
+      "murmurhash3-x64-128-hash-text-or-file",
+    ],
   },
   "murmurhash3-x86-32-hash-text-or-file": {
     slug: "murmurhash3-x86-32-hash-text-or-file",
@@ -106327,6 +108386,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 MurmurHash3 x86 32-bit 雜湊值。計算快速 32 位元非加密校驗和，用於資料完整性驗證和效能導向的雜湊計算",
       },
     },
+    relatedGroups: ["murmurhash"],
+    relatedTools: [
+      "murmurhash3-x86-128-hash-text-or-file",
+      "murmurhash3-x64-128-hash-text-or-file",
+    ],
   },
   "musicxml-to-image-converter": {
     slug: "musicxml-to-image-converter",
@@ -106459,6 +108523,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 MusicXML 或壓縮的 MXL 樂譜轉換成 PNG 或 SVG。預覽樂譜並匯出所有頁面、目前頁面或選定的小節範圍。",
       },
     },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: ["musicxml-viewer", "musicxml-to-pdf-converter"],
   },
   "musicxml-to-midi-converter": {
     slug: "musicxml-to-midi-converter",
@@ -106588,6 +108654,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 MusicXML 和壓縮的 MXL 樂譜轉換成 MIDI。開啟樂譜、預覽頁面、聆聽結果，再於瀏覽器中下載 .mid 檔案。",
       },
     },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: ["midi-to-musicxml-converter", "musicxml-viewer"],
   },
   "musicxml-to-pdf-converter": {
     slug: "musicxml-to-pdf-converter",
@@ -106720,6 +108788,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 MusicXML 和壓縮的 MXL 檔案轉換成可列印的 PDF 樂譜。在瀏覽器中預覽頁面、選擇 A4 或美式 Letter 紙張，並下載向量 PDF。",
       },
     },
+    relatedGroups: ["musicxml-notation", "music-score-pdf"],
+    relatedTools: [
+      "musicxml-to-image-converter",
+      "midi-to-sheet-music",
+      "pdf-viewer",
+    ],
   },
   "musicxml-viewer": {
     slug: "musicxml-viewer",
@@ -106850,6 +108924,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 MusicXML 和 MXL 樂譜。放大、使用專注模式閱讀，並將樂譜下載為 PDF、PNG 或 SVG。",
       },
     },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: ["musicxml-to-image-converter", "musicxml-to-midi-converter"],
   },
   "my-ip-address": {
     slug: "my-ip-address",
@@ -106974,6 +109050,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "發現您的公共 IP 位址並獲取有關您的網際網路連線的詳細資訊，包括地理位置、ISP 詳細資訊和網路資訊",
       },
     },
+    relatedGroups: ["ip-address-lookup"],
+    relatedTools: ["ip-info-lookup", "reverse-ip-lookup"],
   },
   "nanoid-generator": {
     slug: "nanoid-generator",
@@ -107106,6 +109184,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器內產生 URL 安全的 NanoID，支援自訂長度與字元集預設。",
       },
     },
+    relatedGroups: ["unique-identifiers"],
+    relatedTools: ["cuid2-generator", "uuid-v4-generator"],
   },
   "nft-metadata-batch-checker": {
     slug: "nft-metadata-batch-checker",
@@ -107238,6 +109318,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在鑄造前批次檢查 NFT 中繼資料 JSON。支援本機檔案或代幣 URI，可找出缺少的欄位、無效的特徵和無法存取的圖片連結。",
       },
     },
+    relatedGroups: ["nft-metadata"],
+    relatedTools: ["nft-metadata-viewer", "ipfs-downloader"],
   },
   "nft-metadata-viewer": {
     slug: "nft-metadata-viewer",
@@ -107370,6 +109452,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "透過合約位址和代幣 ID 查詢以太坊 NFT 中繼資料。檢視 ERC-721 或 ERC-1155 的代幣 URI、圖片、特徵和原始 JSON。",
       },
     },
+    relatedGroups: ["nft-metadata"],
+    relatedTools: ["nft-metadata-batch-checker", "ipfs-downloader"],
   },
   "notebook-export": {
     slug: "notebook-export",
@@ -107502,6 +109586,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 IPYNB 筆記本轉換為 HTML、Markdown 或程式碼。保留已儲存的儲存格順序及支援的輸出，不會上傳檔案或執行程式碼。",
       },
     },
+    relatedGroups: ["notebook-document"],
+    relatedTools: ["notebook-viewer", "ipynb-to-pdf-converter"],
   },
   "notebook-viewer": {
     slug: "notebook-viewer",
@@ -107625,6 +109711,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "閱讀本機 .ipynb 筆記本中的 Markdown、程式碼及已儲存的輸出，並透過儲存格導覽。不會上傳或執行程式碼。",
       },
     },
+    relatedGroups: ["notebook-document"],
+    relatedTools: ["notebook-export", "ipynb-to-pdf-converter"],
   },
   "number-base-converter": {
     slug: "number-base-converter",
@@ -107755,6 +109843,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在二進制、八進制、十進制、十六進制、32/36/62/64 進制和自定義進制 (2-64) 之間轉換數字。",
       },
     },
+    relatedGroups: ["number-bases"],
+    relatedTools: [
+      "base16-encoder",
+      "uuid-base64-hex-decimal-octal-binary-converter",
+    ],
   },
   "numbers-to-xlsx-converter": {
     slug: "numbers-to-xlsx-converter",
@@ -107878,6 +109971,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將本機 Apple Numbers 試算表轉換為 Excel XLSX。檢視表格、查看工作表對應關係並下載資料，無須上傳。",
       },
     },
+    relatedGroups: ["spreadsheet-conversion"],
+    relatedTools: ["xlsx-viewer", "ods-to-xlsx-converter"],
   },
   "obj-to-stl-converter": {
     slug: "obj-to-stl-converter",
@@ -108009,6 +110104,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 Wavefront OBJ 網格轉換為二進位 STL 檔案，以便在切片軟體或 STL 檢視器中開啟。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "stl-to-obj-converter"],
   },
   "obj-viewer": {
     slug: "obj-viewer",
@@ -108141,6 +110238,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "以 3D 開啟 Wavefront OBJ 檔案。檢查網格，或同時選取 MTL 檔案與貼圖以查看模型外觀。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["obj-to-stl-converter", "mesh-inspector"],
   },
   "ods-to-xlsx-converter": {
     slug: "ods-to-xlsx-converter",
@@ -108264,6 +110363,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 OpenDocument 試算表轉換為 XLSX，支援多個工作表、具資料類型的儲存格值與資料預覽。檔案保留在您的瀏覽器中。",
       },
     },
+    relatedGroups: ["spreadsheet-conversion"],
+    relatedTools: ["xlsx-to-ods-converter", "xlsx-viewer"],
   },
   "odt-to-pdf-converter": {
     slug: "odt-to-pdf-converter",
@@ -108396,6 +110497,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機將 ODT 文件與 OTT 範本轉換為 PDF，支援頁面樣式與可選取的文字，並提供 PDF 預覽與下載。",
       },
     },
+    relatedGroups: ["odt"],
+    relatedTools: ["odt-viewer"],
   },
   "odt-viewer": {
     slug: "odt-viewer",
@@ -108519,6 +110622,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機閱讀 ODT 文件與 OTT 範本，支援標題導覽、縮放及專注模式。",
       },
     },
+    relatedGroups: ["odt"],
+    relatedTools: ["odt-to-pdf-converter"],
   },
   "ofd-to-pdf-converter": {
     slug: "ofd-to-pdf-converter",
@@ -108643,6 +110748,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將支援的本機 OFD 文件轉換為圖片式 PDF，保留原始頁面尺寸與順序。無須上傳檔案，即可預覽每一頁。",
       },
     },
+    relatedGroups: ["ofd-document"],
+    relatedTools: ["ofd-viewer"],
   },
   "ofd-viewer": {
     slug: "ofd-viewer",
@@ -108766,6 +110873,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中閱讀本機 OFD 文件。瀏覽頁面、縮放、旋轉及查看發票或出版品，無須上傳檔案。",
       },
     },
+    relatedGroups: ["ofd-document"],
+    relatedTools: ["ofd-to-pdf-converter"],
   },
   "openapi-to-typescript-converter": {
     slug: "openapi-to-typescript-converter",
@@ -108889,6 +110998,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中，將 OpenAPI 3.x 文件直接轉換為 TypeScript 型別，並支援常見的 openapi-typescript 產生選項。",
       },
     },
+    relatedGroups: ["typescript-generation"],
+    relatedTools: ["json-to-typescript-zod", "prettier-code-formatter"],
   },
   "opml-editor": {
     slug: "opml-editor",
@@ -109022,6 +111133,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中編輯 OPML 檔案。整理資料夾及 RSS 或 Atom 訂閱，再下載更新後的 OPML 或複製其 XML。",
       },
     },
+    relatedGroups: ["opml"],
+    relatedTools: ["xml-to-json-converter", "json-to-xml-converter"],
   },
   "osm-pbf-preview": {
     slug: "osm-pbf-preview",
@@ -109157,6 +111270,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟本機的 OpenStreetMap .osm.pbf 或 .pbf 區域擷取檔案。統計節點、路徑和關聯，並在離線地圖上查看樣本及其標籤。",
       },
     },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geojson-viewer"],
   },
   "parquet-viewer": {
     slug: "parquet-viewer",
@@ -109291,6 +111406,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機開啟 Parquet 檔案，檢查欄位型別與巢狀結構、瀏覽資料列，並匯出 CSV 或 JSON。資料全程留在瀏覽器中。",
       },
     },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["csv-to-parquet-converter", "csv-editor"],
   },
   "password-strength-checker": {
     slug: "password-strength-checker",
@@ -109414,6 +111531,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "透過熵值、字元組成與模式檢查評估密碼強度，並提供提升安全性的建議。",
       },
     },
+    relatedGroups: ["secure-credentials"],
+    relatedTools: ["random-password-generator", "bip39-mnemonic-generator"],
   },
   "pbkdf2-key-derivation": {
     slug: "pbkdf2-key-derivation",
@@ -109537,6 +111656,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 PBKDF2 從密碼和鹽派生金鑰。可設定迭代次數、雜湊演算法與輸出長度，支援十六進位或 Base64 輸出。",
       },
     },
+    relatedGroups: ["password-key-derivation"],
+    relatedTools: ["scrypt-key-derivation"],
   },
   "pdf-bookmark-editor": {
     slug: "pdf-bookmark-editor",
@@ -109667,6 +111788,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上新增、重新命名、排序 PDF 書籤，並建立多層書籤。預覽書籤指向的頁面，再下載編輯後的 PDF，檔案無須上傳。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-viewer", "pdf-page-organizer", "pdf-merger"],
   },
   "pdf-compressor": {
     slug: "pdf-compressor",
@@ -109797,6 +111920,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中壓縮掃描版和含大量圖片的 PDF。保留原本可選取的文字，下載前可比較檔案大小。",
       },
     },
+    relatedGroups: ["pdf-output"],
+    relatedTools: ["pdf-viewer", "pdf-info-viewer", "pdf-merger"],
   },
   "pdf-form-filler": {
     slug: "pdf-form-filler",
@@ -109920,6 +112045,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中填寫 PDF 表單。下載保留可填寫欄位的 PDF，或將表單平面化，把填寫內容固定在頁面上。不需上傳檔案。",
       },
     },
+    relatedGroups: ["pdf-form-editing"],
+    relatedTools: ["pdf-viewer", "pdf-info-viewer"],
   },
   "pdf-image-extractor": {
     slug: "pdf-image-extractor",
@@ -110044,6 +112171,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "以 PDF 內儲存的解析度擷取照片與其他嵌入的圖片。支援預覽、逐張下載 JPG 或 PNG，也能將所有圖片打包成 ZIP，無須上傳。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
+    relatedTools: [
+      "pdf-to-image-converter",
+      "pdf-text-extractor",
+      "image-to-pdf-converter",
+    ],
   },
   "pdf-info-viewer": {
     slug: "pdf-info-viewer",
@@ -110167,6 +112300,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器本機查看 PDF 中繼資料、頁數、版本、檔案詳細資訊與文件屬性。",
       },
     },
+    relatedGroups: ["pdf-inspection"],
+    relatedTools: ["pdf-viewer"],
   },
   "pdf-merger": {
     slug: "pdf-merger",
@@ -110290,6 +112425,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將多個 PDF 檔案合併成一份文件，並提供預覽、排序控制和自訂檔名。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-splitter", "pdf-compressor"],
   },
   "pdf-metadata-remover": {
     slug: "pdf-metadata-remover",
@@ -110422,6 +112559,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上移除 PDF 的作者、標題、關鍵字、日期和 XMP 中繼資料，並下載新的副本。檔案全程在瀏覽器中處理。",
       },
     },
+    relatedGroups: ["pdf-protection"],
+    relatedTools: ["pdf-info-viewer", "pdf-redactor", "protect-pdf"],
   },
   "pdf-ocr": {
     slug: "pdf-ocr",
@@ -110546,6 +112685,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中使用免費 OCR，將掃描檔轉成可搜尋的 PDF。保留原始頁面，下載後即可搜尋、選取和複製文字。",
       },
     },
+    relatedGroups: ["pdf-content-extraction", "image-text-extraction"],
+    relatedTools: ["pdf-text-extractor"],
   },
   "pdf-page-number-adder": {
     slug: "pdf-page-number-adder",
@@ -110669,6 +112810,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中本機為選取的 PDF 頁面新增頁碼，可設定格式、位置、字體和邊距。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-merger", "pdf-splitter"],
   },
   "pdf-page-organizer": {
     slug: "pdf-page-organizer",
@@ -110792,6 +112935,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "拖曳 PDF 頁面以重新排序、旋轉掃描頁面，或移除不需要的頁面，再下載新的 PDF。在瀏覽器中免費處理，保護你的隱私。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-merger", "pdf-splitter", "pdf-page-number-adder"],
   },
   "pdf-redactor": {
     slug: "pdf-redactor",
@@ -110922,6 +113067,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上遮蔽 PDF 內容。框選姓名、地址、合約金額或簽名，下載永久移除所選內容的 PDF。檔案全程在瀏覽器中處理。",
       },
     },
+    relatedGroups: ["pdf-protection"],
+    relatedTools: ["pdf-metadata-remover", "pdf-viewer", "protect-pdf"],
   },
   "pdf-splitter": {
     slug: "pdf-splitter",
@@ -111045,6 +113192,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依頁面範圍分割 PDF、將選取的頁面擷取成一個 PDF，或將多個分割檔案下載為 ZIP 壓縮檔。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-merger", "pdf-page-number-adder"],
   },
   "pdf-text-extractor": {
     slug: "pdf-text-extractor",
@@ -111168,6 +113317,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "在瀏覽器本機從 PDF 檔案擷取可選取文字，並匯出為純文字。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
+    relatedTools: ["pdf-image-extractor", "pdf-ocr", "pdf-to-image-converter"],
   },
   "pdf-to-cbz-converter": {
     slug: "pdf-to-cbz-converter",
@@ -111292,6 +113443,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 PDF 漫畫轉成 CBZ。保留原始頁面順序，沿用符合條件的全頁 JPEG 掃描影像，並下載以 ZIP 格式打包的漫畫檔。",
       },
     },
+    relatedGroups: ["comic-book"],
+    relatedTools: [
+      "cbz-reader",
+      "cbz-to-pdf-converter",
+      "comic-image-extractor",
+    ],
   },
   "pdf-to-epub-converter": {
     slug: "pdf-to-epub-converter",
@@ -111416,6 +113573,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 PDF 轉成可重排版面的 EPUB。保留 PDF 中可選取的文字，並使用內建 OCR 辨識掃描頁面。最適合單欄書籍。",
       },
     },
+    relatedGroups: ["epub-reading"],
+    relatedTools: ["epub-reader", "epub-validator", "epub-to-pdf-converter"],
   },
   "pdf-to-image-converter": {
     slug: "pdf-to-image-converter",
@@ -111540,6 +113699,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 DPI 控制、頁面預覽和 ZIP 匯出，將 PDF 頁面轉換成 PNG、JPG 或 WebP 圖片。",
       },
     },
+    relatedGroups: ["pdf-content-extraction", "pdf-image-conversion"],
+    relatedTools: ["image-to-pdf-converter", "pdf-image-extractor"],
   },
   "pdf-to-pdfa-converter": {
     slug: "pdf-to-pdfa-converter",
@@ -111671,6 +113832,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 PDF 轉成適合長期保存的 PDF/A-1b 或 PDF/A-2b。保留文字搜尋功能，並直接在瀏覽器中檢查封存副本。",
       },
     },
+    relatedGroups: ["pdf-output"],
+    relatedTools: ["pdf-viewer", "pdf-info-viewer", "pdf-compressor"],
   },
   "pdf-viewer": {
     slug: "pdf-viewer",
@@ -111794,6 +113957,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機閱讀 PDF 檔案，支援頁面導覽、縮放、文字選取與搜尋。文件始終保留在您的瀏覽器中。",
       },
     },
+    relatedGroups: ["pdf-inspection"],
+    relatedTools: ["pdf-info-viewer"],
   },
   "pdf-watermark": {
     slug: "pdf-watermark",
@@ -111917,6 +114082,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為指定 PDF 頁面加上文字或圖片浮水印。在瀏覽器中私密調整旋轉角度、不透明度、位置及平鋪配置。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-merger", "pdf-splitter"],
   },
   "pgp-key-generator": {
     slug: "pgp-key-generator",
@@ -112052,6 +114219,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中產生 OpenPGP 金鑰對，可選擇 ECC 或 RSA、選用密碼片語保護、取得指紋，以及產生撤銷憑證。",
       },
     },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["ssh-key-generator"],
   },
   "placeholder-image-generator": {
     slug: "placeholder-image-generator",
@@ -112184,6 +114353,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生自訂尺寸、顏色、漸層和文字的佔位圖。支援 PNG、JPG、SVG、WebP 格式及 Retina 高清輸出。",
       },
     },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-resizer", "color-picker"],
   },
   "ply-viewer": {
     slug: "ply-viewer",
@@ -112316,6 +114487,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 ASCII 與二進位 PLY 檔案。檢視彩色點雲和多邊形網格，調整點大小並查看模型尺寸。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["mesh-inspector", "mesh-simplifier"],
   },
   "png-optimizer": {
     slug: "png-optimizer",
@@ -112439,6 +114612,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中使用無損 Oxipng 最佳化壓縮 PNG 圖片，同時保留視覺品質。",
       },
     },
+    relatedGroups: ["image-file-optimization"],
+    relatedTools: ["image-size-compressor", "image-to-webp-converter"],
   },
   "port-number-lookup": {
     slug: "port-number-lookup",
@@ -112540,6 +114715,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "搜尋和瀏覽常見網路連接埠號碼",
       },
     },
+    relatedGroups: ["network-ports"],
+    relatedTools: ["http-status-code-lookup"],
   },
   "ppt-to-pdf-converter": {
     slug: "ppt-to-pdf-converter",
@@ -112675,6 +114852,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機將支援的舊版 PowerPoint 與 WPS 簡報轉換為 PDF，保留投影片順序、尺寸、文字與圖形。",
       },
     },
+    relatedGroups: ["ppt-presentation"],
+    relatedTools: ["ppt-viewer"],
   },
   "ppt-viewer": {
     slug: "ppt-viewer",
@@ -112809,6 +114988,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中閱讀本機的舊版 PowerPoint PPT、相容的 WPS DPS 簡報及 DPT 範本。",
       },
     },
+    relatedGroups: ["ppt-presentation"],
+    relatedTools: ["ppt-to-pdf-converter"],
   },
   "pptx-to-image-converter": {
     slug: "pptx-to-image-converter",
@@ -112943,6 +115124,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 PowerPoint 投影片轉成 PNG、JPG 或 WebP。預覽簡報後可直接下載單張圖片，也可將指定範圍或所有投影片打包成 ZIP 下載。",
       },
     },
+    relatedGroups: ["pptx-presentation"],
+    relatedTools: ["pptx-viewer", "pptx-to-pdf-converter"],
   },
   "pptx-to-markdown-converter": {
     slug: "pptx-to-markdown-converter",
@@ -113078,6 +115261,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 PowerPoint 簡報、投影片放映檔與範本轉換為 Markdown。預覽、複製及下載投影片文字與演講者備忘稿，無須上傳檔案。",
       },
     },
+    relatedGroups: ["pptx-presentation"],
+    relatedTools: ["pptx-viewer", "pptx-to-pdf-converter"],
   },
   "pptx-to-pdf-converter": {
     slug: "pptx-to-pdf-converter",
@@ -113213,6 +115398,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機支援的 PowerPoint 簡報、投影片放映檔與範本轉換為圖片式 PDF 頁面。預覽每張投影片，並在下載前檢查結果。無須上傳。",
       },
     },
+    relatedGroups: ["pptx-presentation"],
+    relatedTools: ["pptx-viewer", "pptx-to-markdown-converter"],
   },
   "pptx-viewer": {
     slug: "pptx-viewer",
@@ -113351,6 +115538,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機閱讀 PowerPoint PPTX、PPTM、POTX、POTM、PPSX 與 PPSM 檔案，支援投影片導覽、縮放、文字選取與搜尋。無須上傳，不會執行巨集。",
       },
     },
+    relatedGroups: ["pptx-presentation"],
+    relatedTools: ["pptx-to-pdf-converter", "pptx-to-markdown-converter"],
   },
   "prc-id-validator": {
     slug: "prc-id-validator",
@@ -113471,6 +115660,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "驗證居民身分證號並解析地區、出生日期與校驗位",
       },
     },
+    relatedGroups: ["identity-test-data"],
+    relatedTools: ["random-name-generator"],
   },
   "prettier-code-formatter": {
     slug: "prettier-code-formatter",
@@ -113605,6 +115796,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中用 Prettier 格式化 JavaScript、TypeScript、JSON、HTML、CSS、Markdown、YAML、GraphQL 與相關檔案。",
       },
     },
+    relatedGroups: ["code-formatting"],
+    relatedTools: ["json-formatter", "code-screenshot-generator"],
   },
   "protect-pdf": {
     slug: "protect-pdf",
@@ -113736,6 +115929,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為 PDF 設定開啟密碼，收件者輸入密碼後才能檢視檔案。直接在瀏覽器中加密並下載受保護的副本，無須上傳檔案。",
       },
     },
+    relatedGroups: ["pdf-protection"],
+    relatedTools: ["remove-pdf-owner-password", "pdf-redactor", "pdf-viewer"],
   },
   "pst-viewer": {
     slug: "pst-viewer",
@@ -113868,6 +116063,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 Outlook PST 檔案。瀏覽郵件資料夾、搜尋和閱讀郵件、下載附件，無須上傳封存檔。",
       },
     },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: ["mbox-viewer", "email-viewer"],
   },
   "qr-code-generator": {
     slug: "qr-code-generator",
@@ -114003,6 +116200,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字、連結、Wi-Fi 認證資料、聯絡人、電話操作、位置和行事曆活動產生 QR Code。可將結果下載為 PNG、JPG、WebP 或 SVG。",
       },
     },
+    relatedGroups: ["qr-code"],
+    relatedTools: ["qr-code-reader", "barcode-generator"],
   },
   "qr-code-reader": {
     slug: "qr-code-reader",
@@ -114128,6 +116327,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "完全在瀏覽器中從圖片檔案或即時攝影機畫面解碼 QR Code。",
       },
     },
+    relatedGroups: ["qr-code"],
+    relatedTools: ["qr-code-generator", "barcode-reader"],
   },
   "radio-timecode": {
     slug: "radio-timecode",
@@ -114264,6 +116465,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機產生 JJY、BPC、DCF77、MSF 或 WWVB 無線電時碼音訊，協助同步相容的電波鐘。",
       },
     },
+    relatedGroups: ["clock-synchronization"],
+    relatedTools: ["current-network-time", "time-zone-converter"],
   },
   "random-coordinate-generator": {
     slug: "random-coordinate-generator",
@@ -114387,6 +116590,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在全球範圍或指定點附近產生隨機經緯度，並以十進位度複製或下載座標。",
       },
     },
+    relatedGroups: ["location-test-data"],
+    relatedTools: ["dms-coordinate-converter", "random-postal-code-generator"],
   },
   "random-date-generator": {
     slug: "random-date-generator",
@@ -114510,6 +116715,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在開始日期與結束日期之間產生隨機日期。選擇 ISO 或本地化格式，再複製或下載整批結果。",
       },
     },
+    relatedGroups: ["date-calculations"],
+    relatedTools: ["date-age-calculator", "business-days-calculator"],
   },
   "random-isbn-generator": {
     slug: "random-isbn-generator",
@@ -114641,6 +116848,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生校驗位有效的隨機 ISBN-10 和 ISBN-13，供測試使用。可批次複製含或不含連字號的號碼，或下載 TXT 檔案。",
       },
     },
+    relatedGroups: ["book-identifiers"],
+    relatedTools: ["isbn-validator", "barcode-generator"],
   },
   "random-name-generator": {
     slug: "random-name-generator",
@@ -114764,6 +116973,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依語言或地區隨機產生完整姓名、名字或姓氏。複製一批結果，或將姓名下載為文字檔。",
       },
     },
+    relatedGroups: ["identity-test-data"],
+    relatedTools: [
+      "test-email-address-generator",
+      "random-phone-number-generator",
+    ],
   },
   "random-number-generator": {
     slug: "random-number-generator",
@@ -114881,6 +117095,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "產生指定範圍與數量的隨機數字，支援小數。",
       },
     },
+    relatedGroups: ["random-test-data"],
+    relatedTools: ["random-date-generator", "random-coordinate-generator"],
   },
   "random-password-generator": {
     slug: "random-password-generator",
@@ -115008,6 +117224,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "在瀏覽器中產生隨機密碼、口令短語、分組代碼和數字 PIN。",
       },
     },
+    relatedGroups: ["secure-credentials"],
+    relatedTools: ["password-strength-checker", "bip39-mnemonic-generator"],
   },
   "random-phone-number-generator": {
     slug: "random-phone-number-generator",
@@ -115138,6 +117356,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生 12 個國家或地區的範例電話號碼，支援國內格式或國際 E.164 格式，可批次複製或下載。",
       },
     },
+    relatedGroups: ["identity-test-data"],
+    relatedTools: ["random-name-generator", "test-email-address-generator"],
   },
   "random-postal-code-generator": {
     slug: "random-postal-code-generator",
@@ -115268,6 +117488,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生 12 個國家的郵遞區號範例，包括美國 ZIP 和 ZIP+4 郵遞區號。可整批複製或下載為文字檔。",
       },
     },
+    relatedGroups: ["location-test-data"],
+    relatedTools: ["random-coordinate-generator", "random-name-generator"],
   },
   "random-upc-generator": {
     slug: "random-upc-generator",
@@ -115399,6 +117621,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生含有效檢核碼的隨機 12 位 UPC-A 代碼供測試使用。可批次複製或下載 TXT 檔案，保留開頭的零。",
       },
     },
+    relatedGroups: ["barcode"],
+    relatedTools: ["barcode-generator", "barcode-reader"],
   },
   "random-vin-generator": {
     slug: "random-vin-generator",
@@ -115528,6 +117752,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生校驗碼相符的隨機 17 碼車輛識別號碼（VIN）供測試使用。批次複製 VIN 或下載 TXT 檔案。",
       },
     },
+    relatedGroups: ["vehicle-identifiers"],
+    relatedTools: ["vin-validator"],
   },
   "rar-to-zip-converter": {
     slug: "rar-to-zip-converter",
@@ -115651,6 +117877,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 RAR 壓縮檔轉成 ZIP。無須上傳壓縮檔，即可保留資料夾結構和檔名並下載 ZIP。",
       },
     },
+    relatedGroups: ["archive-files"],
+    relatedTools: ["archive-viewer", "7z-to-zip-converter"],
   },
   "refresh-rate-test": {
     slug: "refresh-rate-test",
@@ -115774,6 +118002,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上測量螢幕更新率（Hz），查看每個畫格的間隔時間。切換顯示器或變更顯示設定後可重新測量。",
       },
     },
+    relatedGroups: ["display-tests"],
+    relatedTools: ["dead-pixel-test", "monitor-gradient-test"],
   },
   "regex-tester-replacer": {
     slug: "regex-tester-replacer",
@@ -115897,6 +118127,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "測試正則表達式、檢查匹配結果，並直接預覽取代後的文字輸出。",
       },
     },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["text-diff", "text-line-sorter"],
   },
   "remove-pdf-owner-password": {
     slug: "remove-pdf-owner-password",
@@ -116020,6 +118252,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機移除 PDF 擁有者密碼限制，解除編輯、列印和複製權限。",
       },
     },
+    relatedGroups: ["pdf-protection"],
+    relatedTools: ["protect-pdf", "pdf-viewer"],
   },
   "reverse-ip-lookup": {
     slug: "reverse-ip-lookup",
@@ -116143,6 +118377,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中透過公開 DNS-over-HTTPS 解析器查詢 IPv4 或 IPv6 位址的反向 DNS PTR 記錄。",
       },
     },
+    relatedGroups: ["ip-address-lookup"],
+    relatedTools: ["my-ip-address", "ip-info-lookup"],
   },
   "rich-text-cleaner": {
     slug: "rich-text-cleaner",
@@ -116273,6 +118509,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "清除貼上文字的字型、色彩與版面樣式，保留標題、清單、連結和強調格式。清理後可複製為富文字或純文字。",
       },
     },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["unicode-invisible-character-checker", "text-statistics"],
   },
   "ripemd128-hash-text-or-file": {
     slug: "ripemd128-hash-text-or-file",
@@ -116404,6 +118642,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 RIPEMD-128 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["ripemd-hashes"],
+    relatedTools: [
+      "ripemd160-hash-text-or-file",
+      "ripemd256-hash-text-or-file",
+      "ripemd320-hash-text-or-file",
+    ],
   },
   "ripemd160-hash-text-or-file": {
     slug: "ripemd160-hash-text-or-file",
@@ -116535,6 +118779,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 RIPEMD-160 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["ripemd-hashes"],
+    relatedTools: [
+      "ripemd128-hash-text-or-file",
+      "ripemd256-hash-text-or-file",
+      "ripemd320-hash-text-or-file",
+    ],
   },
   "ripemd256-hash-text-or-file": {
     slug: "ripemd256-hash-text-or-file",
@@ -116666,6 +118916,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 RIPEMD-256 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["ripemd-hashes"],
+    relatedTools: [
+      "ripemd160-hash-text-or-file",
+      "ripemd128-hash-text-or-file",
+      "ripemd320-hash-text-or-file",
+    ],
   },
   "ripemd320-hash-text-or-file": {
     slug: "ripemd320-hash-text-or-file",
@@ -116797,6 +119053,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或上傳檔案產生 RIPEMD-320 雜湊值。計算安全的密碼學校驗和，用於資料完整性驗證與安全用途",
       },
     },
+    relatedGroups: ["ripemd-hashes"],
+    relatedTools: [
+      "ripemd160-hash-text-or-file",
+      "ripemd128-hash-text-or-file",
+      "ripemd256-hash-text-or-file",
+    ],
   },
   "robots-txt-generator": {
     slug: "robots-txt-generator",
@@ -116928,6 +119190,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生 robots.txt 檔案，包含 User-agent 規則、Allow/Disallow 路徑與 Sitemap 連結。",
       },
     },
+    relatedGroups: ["search-crawler-files"],
+    relatedTools: ["sitemap-xml-generator", "url-parser-builder"],
   },
   "roman-numeral-converter": {
     slug: "roman-numeral-converter",
@@ -117057,6 +119321,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "羅馬數字與阿拉伯數字雙向轉換。支援標準羅馬數字 1 到 3999（I 到 MMMCMXCIX）。",
       },
     },
+    relatedGroups: ["number-notation"],
+    relatedTools: [
+      "chinese-uppercase-number-converter",
+      "number-base-converter",
+    ],
   },
   "rot-cipher": {
     slug: "rot-cipher",
@@ -117180,6 +119449,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 ROT13、ROT5、ROT18 和 ROT47 密碼演算法加密和解密文字。支援字母、數字和 ASCII 字元的自反加密",
       },
     },
+    relatedGroups: ["classical-ciphers"],
+    relatedTools: ["base64-encoder-decoder"],
   },
   "rtf-to-pdf-converter": {
     slug: "rtf-to-pdf-converter",
@@ -117304,6 +119575,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將本機 RTF 文件轉換為 PDF。預覽匯出的頁面，並下載支援選取文字的 PDF。",
       },
     },
+    relatedGroups: ["rtf"],
+    relatedTools: ["rtf-viewer"],
   },
   "rtf-viewer": {
     slug: "rtf-viewer",
@@ -117427,6 +119700,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "開啟本機 RTF 文件，支援格式化文字、圖片、頁面導覽、縮放與文字選取，無須上傳檔案。",
       },
     },
+    relatedGroups: ["rtf"],
+    relatedTools: ["rtf-to-pdf-converter"],
   },
   "s3-file-manager": {
     slug: "s3-file-manager",
@@ -117550,6 +119825,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在線上瀏覽 Amazon S3、Cloudflare R2 和 MinIO 的儲存桶。儲存 S3 連線、上傳檔案、預覽或編輯物件，以及複製、移動或刪除檔案。",
       },
     },
+    relatedGroups: ["object-storage"],
+    relatedTools: ["file-type-detector"],
   },
   "screen-recorder": {
     slug: "screen-recorder",
@@ -117683,6 +119960,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "錄製你的螢幕、視窗或瀏覽器分頁，並可選擇擷取系統音訊與麥克風。",
       },
     },
+    relatedGroups: ["video-recording"],
+    relatedTools: ["video-trimmer", "video-to-gif"],
   },
   "scrypt-key-derivation": {
     slug: "scrypt-key-derivation",
@@ -117806,6 +120085,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 scrypt 從密碼和鹽派生金鑰。可設定 N、r、p 與輸出長度，支援 hex 或 Base64 輸出。",
       },
     },
+    relatedGroups: ["password-key-derivation"],
+    relatedTools: ["pbkdf2-key-derivation"],
   },
   "serial-terminal": {
     slug: "serial-terminal",
@@ -117937,6 +120218,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中連接 Arduino、ESP32 和其他序列裝置。傳送文字或十六進位位元組、讀取附有時間戳記的輸出，並下載工作階段記錄。",
       },
     },
+    relatedGroups: ["device-inspection"],
+    relatedTools: ["usb-device-inspector", "hid-report-viewer"],
   },
   "sha1-hash-text-or-file": {
     slug: "sha1-hash-text-or-file",
@@ -118060,6 +120343,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHA-1 雜湊值。更適合遺留系統相容與非安全關鍵的完整性檢查。",
       },
     },
+    relatedGroups: ["legacy-hashes"],
+    relatedTools: ["md5-hash-text-or-file", "md4-hash-text-or-file"],
   },
   "sha224-hash-text-or-file": {
     slug: "sha224-hash-text-or-file",
@@ -118183,6 +120468,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHA-224 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-2-hashes"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha512-hash-text-or-file",
+      "sha384-hash-text-or-file",
+    ],
   },
   "sha256-hash-text-or-file": {
     slug: "sha256-hash-text-or-file",
@@ -118306,6 +120597,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中計算檔案或 UTF-8 文字的 SHA-256 校驗碼。可複製十六進位、Base64、十進位或二進位格式的雜湊值。",
       },
     },
+    relatedGroups: ["sha-2-hashes"],
+    relatedTools: [
+      "sha512-hash-text-or-file",
+      "sha384-hash-text-or-file",
+      "sha224-hash-text-or-file",
+    ],
   },
   "sha3-224-hash-text-or-file": {
     slug: "sha3-224-hash-text-or-file",
@@ -118438,6 +120735,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHA3-224 (FIPS 202) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-512-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+    ],
   },
   "sha3-256-hash-text-or-file": {
     slug: "sha3-256-hash-text-or-file",
@@ -118570,6 +120873,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHA3-256 (FIPS 202) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-512-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+      "sha3-224-hash-text-or-file",
+    ],
   },
   "sha3-384-hash-text-or-file": {
     slug: "sha3-384-hash-text-or-file",
@@ -118702,6 +121011,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHA3-384 (FIPS 202) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-512-hash-text-or-file",
+      "sha3-224-hash-text-or-file",
+    ],
   },
   "sha3-512-hash-text-or-file": {
     slug: "sha3-512-hash-text-or-file",
@@ -118834,6 +121149,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHA3-512 (FIPS 202) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+      "sha3-224-hash-text-or-file",
+    ],
   },
   "sha384-hash-text-or-file": {
     slug: "sha384-hash-text-or-file",
@@ -118957,6 +121278,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHA-384 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-2-hashes", "subresource-integrity"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha512-hash-text-or-file",
+      "sha224-hash-text-or-file",
+    ],
   },
   "sha512-224-hash-text-or-file": {
     slug: "sha512-224-hash-text-or-file",
@@ -119089,6 +121416,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHA-512/224 (FIPS 180-4) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-2-hashes"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha512-hash-text-or-file",
+      "sha384-hash-text-or-file",
+    ],
   },
   "sha512-256-hash-text-or-file": {
     slug: "sha512-256-hash-text-or-file",
@@ -119221,6 +121554,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHA-512/256 (FIPS 180-4) 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-2-hashes"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha512-hash-text-or-file",
+      "sha384-hash-text-or-file",
+    ],
   },
   "sha512-hash-text-or-file": {
     slug: "sha512-hash-text-or-file",
@@ -119344,6 +121683,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHA-512 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sha-2-hashes", "subresource-integrity"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha384-hash-text-or-file",
+      "sha224-hash-text-or-file",
+    ],
   },
   "shake128-hash-text-or-file": {
     slug: "shake128-hash-text-or-file",
@@ -119476,6 +121821,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHAKE128 (FIPS 202) 雜湊值。輸出可變長度的 XOF 摘要，用於加密校驗和、協定雜湊與資料完整性流程。",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-512-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+    ],
   },
   "shake256-hash-text-or-file": {
     slug: "shake256-hash-text-or-file",
@@ -119608,6 +121959,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SHAKE256 (FIPS 202) 雜湊值。輸出可變長度的 XOF 摘要，用於加密校驗和、協定雜湊與資料完整性流程。",
       },
     },
+    relatedGroups: ["sha-3-hashes"],
+    relatedTools: [
+      "sha3-256-hash-text-or-file",
+      "sha3-512-hash-text-or-file",
+      "sha3-384-hash-text-or-file",
+    ],
   },
   "shapefile-viewer": {
     slug: "shapefile-viewer",
@@ -119742,6 +122099,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "開啟 ZIP 格式的 Esri Shapefile，或同時開啟 .shp 與其附屬檔案。在離線地圖上瀏覽圖層，並在瀏覽器中查看圖徵屬性。",
       },
     },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geojson-viewer", "epsg-coordinate-transformer"],
   },
   "siphash-128-2-4-hash-text-or-file": {
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -119876,6 +122235,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SipHash-128-2-4 金鑰雜湊。使用 128 位元十六進位金鑰，計算快速的 128 位元非密碼學雜湊，用於雜湊表、快取鍵與校驗和工作流程。",
       },
     },
+    relatedGroups: ["siphash"],
+    relatedTools: ["siphash-2-4-hash-text-or-file"],
   },
   "siphash-2-4-hash-text-or-file": {
     slug: "siphash-2-4-hash-text-or-file",
@@ -120009,6 +122370,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或上傳的檔案產生 SipHash-2-4 金鑰雜湊。使用 128 位元十六進位金鑰，計算快速的 64 位元非密碼學雜湊，用於雜湊表、快取鍵與校驗和工作流程。",
       },
     },
+    relatedGroups: ["siphash"],
+    relatedTools: ["siphash-128-2-4-hash-text-or-file"],
   },
   "sitemap-xml-generator": {
     slug: "sitemap-xml-generator",
@@ -120132,6 +122495,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中根據 URL 清單產生 sitemap.xml 或 sitemap index，不必切換到其他工具。",
       },
     },
+    relatedGroups: ["search-crawler-files"],
+    relatedTools: ["robots-txt-generator", "xml-to-json-converter"],
   },
   "slug-generator": {
     slug: "slug-generator",
@@ -120252,6 +122617,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將文字轉換為網址友善的 slug，支援中文、日文、韓文、西里爾文等多語言 Unicode 轉寫",
       },
     },
+    relatedGroups: ["urls"],
+    relatedTools: ["url-component-encoder-decoder", "url-parser-builder"],
   },
   "sm3-hash-text-or-file": {
     slug: "sm3-hash-text-or-file",
@@ -120375,6 +122742,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 SM3 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["sm3-hash"],
+    relatedTools: ["sha256-hash-text-or-file", "sha3-256-hash-text-or-file"],
   },
   "spf-record-validator": {
     slug: "spf-record-validator",
@@ -120507,6 +122876,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "根據 RFC 7208 檢查貼上的 SPF TXT 記錄，直接在瀏覽器中查看機制、限定詞、修飾符及可能觸發 DNS 查詢的項目。",
       },
     },
+    relatedGroups: ["email-authentication"],
+    relatedTools: ["dmarc-report-viewer", "dns-lookup"],
   },
   "spreadsheet-data-export": {
     slug: "spreadsheet-data-export",
@@ -120644,6 +123015,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 Excel 工作表匯出為 CSV、TSV、JSON 或 Markdown。選擇工作表與儲存格範圍，預覽資料並下載，無須上傳活頁簿。",
       },
     },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: ["xlsx-viewer", "csv-editor", "csv-to-json-converter"],
   },
   "sql-formatter-and-linter": {
     slug: "sql-formatter-and-linter",
@@ -120767,6 +123140,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中格式化 SQL 查詢，調整符合方言的版面規則，並在複製或下載結果前找出常見的 Lint 問題。",
       },
     },
+    relatedGroups: ["sql-workflow", "code-formatting"],
+    relatedTools: ["sqlite-to-sql", "sqlite-viewer"],
   },
   "sqlite-to-sql": {
     slug: "sqlite-to-sql",
@@ -120890,6 +123265,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 SQLite 資料庫（.db、.sqlite 或 .sqlite3）匯出成可下載的 SQL 檔案。可匯出完整的結構與資料，也可只匯出結構。",
       },
     },
+    relatedGroups: ["sqlite-data", "sql-workflow"],
+    relatedTools: ["sqlite-viewer", "sql-formatter-and-linter"],
   },
   "sqlite-viewer": {
     slug: "sqlite-viewer",
@@ -121026,6 +123403,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 SQLite 資料庫、瀏覽資料表與結構、執行唯讀 SQL 查詢，並將結果匯出為 CSV 或 JSON。無須上傳。",
       },
     },
+    relatedGroups: ["sqlite-data"],
+    relatedTools: ["sqlite-to-sql", "csv-excel-to-sqlite"],
   },
   "sri-hash-generator": {
     slug: "sri-hash-generator",
@@ -121159,6 +123538,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為網頁資源產生子資源完整性（SRI）雜湊值。建立 SHA-256、SHA-384 或 SHA-512 雜湊值以確保外部腳本、樣式表和其他資源的完整性",
       },
     },
+    relatedGroups: ["subresource-integrity"],
+    relatedTools: ["sha256-hash-text-or-file", "sha384-hash-text-or-file"],
   },
   "ssh-key-generator": {
     slug: "ssh-key-generator",
@@ -121293,6 +123674,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機產生 OpenSSH Ed25519 或 RSA 金鑰對，並提供可直接複製的公鑰、私鑰和 SHA-256 指紋。",
       },
     },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["ssh-public-key-fingerprint"],
   },
   "ssh-public-key-fingerprint": {
     slug: "ssh-public-key-fingerprint",
@@ -121426,6 +123809,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為 OpenSSH 公開金鑰、authorized_keys 行與 SSH2 公開金鑰區塊產生 SHA-256 和 MD5 指紋。",
       },
     },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["ssh-key-generator"],
   },
   "step-to-glb-converter": {
     slug: "step-to-glb-converter",
@@ -121558,6 +123943,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 STEP 或 STP 格式的 CAD 零件及組合件轉換為 GLB 模型。保留零件配置、模型比例和支援的色彩，以便在網頁和 3D 檢視器中使用。",
       },
     },
+    relatedGroups: ["gltf-conversion"],
+    relatedTools: ["step-viewer", "gltf-viewer"],
   },
   "step-to-stl-converter": {
     slug: "step-to-stl-converter",
@@ -121690,6 +124077,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 STEP 和 STP CAD 模型轉換為二進位 STL。保留零件尺寸與組合件位置，再下載網格供 3D 列印或檢查。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "step-viewer"],
   },
   "step-viewer": {
     slug: "step-viewer",
@@ -121822,6 +124211,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 STEP 和 STP CAD 檔案。以 3D 檢視零件與組合件、量測距離與整體尺寸，並儲存 PNG 截圖。",
       },
     },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["step-to-stl-converter", "step-to-glb-converter"],
   },
   "stereo-channel-splitter": {
     slug: "stereo-channel-splitter",
@@ -121955,6 +124346,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將立體聲音訊的左右聲道分別存成單聲道檔案。直接在瀏覽器中試聽各聲道，並下載為 WAV、FLAC 或 MP3。",
       },
     },
+    relatedGroups: ["audio-channels"],
+    relatedTools: ["stereo-to-mono", "audio-trimmer-merger"],
   },
   "stereo-to-mono": {
     slug: "stereo-to-mono",
@@ -122078,6 +124471,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將立體聲音訊轉換為單聲道 WAV。混合左右聲道或只保留其中一個，直接在瀏覽器中預覽並下載結果。",
       },
     },
+    relatedGroups: ["audio-channels"],
+    relatedTools: ["stereo-channel-splitter", "audio-trimmer-merger"],
   },
   "stl-cut-and-scale": {
     slug: "stl-cut-and-scale",
@@ -122209,6 +124604,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 STL 模型切成兩個封閉部分，或依百分比調整大小。預覽切割結果、檢查尺寸，並下載 STL 檔案供 3D 列印。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "stl-mesh-repair"],
   },
   "stl-mesh-repair": {
     slug: "stl-mesh-repair",
@@ -122332,6 +124729,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中修復二進位或 ASCII STL 檔案。移除重複及零面積三角形、修正明確的面方向問題，並在下載前比較網格拓撲。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "mesh-inspector"],
   },
   "stl-to-3mf-converter": {
     slug: "stl-to-3mf-converter",
@@ -122455,6 +124854,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 STL 網格轉換為 3MF。選擇 STL 座標單位，下載記錄實際比例的 3MF 模型。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["3mf-viewer", "3mf-to-stl-converter"],
   },
   "stl-to-obj-converter": {
     slug: "stl-to-obj-converter",
@@ -122586,6 +124987,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 ASCII 或二進位 STL 轉換為 Wavefront OBJ，並將模型的三角網格下載為 OBJ 檔案。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["obj-viewer", "obj-to-stl-converter"],
   },
   "stl-viewer": {
     slug: "stl-viewer",
@@ -122718,6 +125121,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 ASCII 或二進位 STL 檔案。旋轉、縮放並檢查三角網格，再將模型送至 3D 印表機。",
       },
     },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-mesh-repair", "stl-cut-and-scale"],
   },
   stopwatch: {
     slug: "stopwatch",
@@ -122834,6 +125239,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "使用開始、暫停、計次和重置控制來記錄經過的時間。",
       },
     },
+    relatedGroups: ["timers"],
+    relatedTools: ["timer", "duration-calculator"],
   },
   "subtitle-converter": {
     slug: "subtitle-converter",
@@ -122975,6 +125382,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機轉換 SRT、VTT、ASS、TTML、LRC 等字幕。批次下載檔案、調整時間，並選擇文字編碼。",
       },
     },
+    relatedGroups: ["video-subtitles"],
+    relatedTools: ["video-subtitle-generator", "text-encoding-converter"],
   },
   "svg-optimizer": {
     slug: "svg-optimizer",
@@ -123098,6 +125507,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用可設定的 SVGO 清理、壓縮、預覽、複製和下載功能來優化 SVG 檔案",
       },
     },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-viewer", "svg-to-image-converter"],
   },
   "svg-to-image-converter": {
     slug: "svg-to-image-converter",
@@ -123202,6 +125613,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "將 SVG 檔案轉換為 PNG、JPEG 或 WebP 圖片",
       },
     },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-viewer", "svg-optimizer"],
   },
   "svg-to-pdf-converter": {
     slug: "svg-to-pdf-converter",
@@ -123326,6 +125739,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中將 SVG 轉成向量 PDF，保留圖稿的清晰度。可使用原始畫布尺寸，或將圖稿調整至 A4 或 US Letter 紙張。",
       },
     },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-viewer", "svg-to-image-converter"],
   },
   "svg-viewer": {
     slug: "svg-viewer",
@@ -123449,6 +125864,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機開啟 SVG 與 SVGZ 向量圖。放大、平移向量圖像、檢查尺寸，並切換透明度背景。",
       },
     },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-optimizer", "svg-to-image-converter"],
   },
   "test-email-address-generator": {
     slug: "test-email-address-generator",
@@ -123579,6 +125996,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 example.com、example.net 或 example.org 產生不重複的測試電子郵件地址。可整批複製或下載為文字檔。",
       },
     },
+    relatedGroups: ["email-test-data"],
+    relatedTools: ["email-validator", "random-name-generator"],
   },
   "text-diff": {
     slug: "text-diff",
@@ -123702,6 +126121,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中並排比較兩份文本、查看逐行變更，並匯出乾淨的統一 diff。",
       },
     },
+    relatedGroups: ["text-comparison"],
+    relatedTools: ["list-comparer", "text-line-sorter"],
   },
   "text-encoding-converter": {
     slug: "text-encoding-converter",
@@ -123836,6 +126257,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將文字檔案在 UTF-8、GBK、Big5 等編碼之間轉換。預覽亂碼文字、設定 BOM 和換行字元，並在本機下載而不遺失字元。",
       },
     },
+    relatedGroups: ["text-encoding"],
+    relatedTools: ["base64-encoder-decoder", "unicode-normalizer"],
   },
   "text-line-sorter": {
     slug: "text-line-sorter",
@@ -123959,6 +126382,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將文字逐行依 A 到 Z 或 Z 到 A 排序。複製結果前，可選擇忽略大小寫、移除行首尾空白、刪除空白行或去除重複行。",
       },
     },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["list-comparer", "text-diff"],
   },
   "text-log-viewer": {
     slug: "text-log-viewer",
@@ -124082,6 +126507,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "閱讀本機文字與記錄檔，提供行號、完整檔案搜尋、編碼選擇及專注閱讀。檔案只會留在您的裝置上。",
       },
     },
+    relatedGroups: ["text-log-inspection"],
+    relatedTools: ["text-statistics", "text-diff"],
   },
   "text-statistics": {
     slug: "text-statistics",
@@ -124213,6 +126640,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "把任何草稿變成即時寫作分析面板，查看多語言計數、詞彙訊號、結構線索與閱讀時間估算。",
       },
     },
+    relatedGroups: ["text-analysis"],
+    relatedTools: ["case-converter", "unicode-invisible-character-checker"],
   },
   "time-diff-calculator": {
     slug: "time-diff-calculator",
@@ -124336,6 +126765,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "比較不同時區中的兩個本地時間，計算帶符號、絕對值、ISO 8601 與總單位形式的時間差。",
       },
     },
+    relatedGroups: ["time-calculations"],
+    relatedTools: ["duration-calculator", "time-zone-converter"],
   },
   "time-zone-converter": {
     slug: "time-zone-converter",
@@ -124459,6 +126890,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在不同時區之間轉換日期與時間，支援夏令時間。比較時區偏移並複製 ISO/UTC 格式。",
       },
     },
+    relatedGroups: ["time-zones"],
+    relatedTools: ["meeting-time-planner", "time-diff-calculator"],
   },
   timer: {
     slug: "timer",
@@ -124579,6 +127012,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "設定倒數計時，結束時可使用提示音、震動與瀏覽器通知。",
       },
     },
+    relatedGroups: ["timers"],
+    relatedTools: ["stopwatch", "duration-calculator"],
   },
   tldr: {
     slug: "tldr",
@@ -124699,6 +127134,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "依作業系統與語言搜尋及複製實用的命令列範例",
       },
     },
+    relatedGroups: ["command-line-reference"],
+    relatedTools: ["chmod-calculator", "curl-converter"],
   },
   "toml-to-json-converter": {
     slug: "toml-to-json-converter",
@@ -124822,6 +127259,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 TOML 轉為 JSON。貼上 TOML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-toml"],
+    relatedTools: ["json-to-toml-converter", "toml-to-yaml-converter"],
   },
   "toml-to-yaml-converter": {
     slug: "toml-to-yaml-converter",
@@ -124945,6 +127384,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 TOML 轉為 YAML。貼上 TOML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["yaml-toml"],
+    relatedTools: ["yaml-to-toml-converter", "toml-to-json-converter"],
   },
   "torrent-downloader": {
     slug: "torrent-downloader",
@@ -125068,6 +127509,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中透過 WebTorrent 從磁力連結或 .torrent 種子檔下載。選擇所需檔案，即可查看下載進度。",
       },
     },
+    relatedGroups: ["peer-file-transfer"],
+    relatedTools: ["torrent-file-viewer", "magnet-link-viewer"],
   },
   "torrent-file-viewer": {
     slug: "torrent-file-viewer",
@@ -125191,6 +127634,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上開啟 .torrent 種子檔，檢視 BitTorrent 資訊雜湊值、檔案清單、總大小及 Tracker。檔案由瀏覽器在本機讀取。",
       },
     },
+    relatedGroups: ["peer-file-transfer"],
+    relatedTools: ["magnet-link-viewer", "torrent-downloader"],
   },
   "typst-to-pdf-converter": {
     slug: "typst-to-pdf-converter",
@@ -125315,6 +127760,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將不需外部資源的 Typst 檔案編譯為 PDF。預覽頁面、檢查原始碼診斷訊息，並下載結果，無需上傳文件。",
       },
     },
+    relatedGroups: ["typst-document"],
+    relatedTools: ["typst-viewer", "pdf-viewer"],
   },
   "typst-viewer": {
     slug: "typst-viewer",
@@ -125438,6 +127885,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機預覽不需外部資源的 Typst 文件，提供頁面導覽、縮放、搜尋及原始碼錯誤詳情。",
       },
     },
+    relatedGroups: ["typst-document"],
+    relatedTools: ["typst-to-pdf-converter", "latex-previewer"],
   },
   "ulid-generator": {
     slug: "ulid-generator",
@@ -125571,6 +128020,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中產生 Universally Unique Lexicographically Sortable Identifiers，並可選擇自訂時間戳記。",
       },
     },
+    relatedGroups: ["unique-identifiers"],
+    relatedTools: ["ksuid-generator", "uuid-v7-generator"],
   },
   "unicode-escape-unescape": {
     slug: "unicode-escape-unescape",
@@ -125694,6 +128145,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Unicode 字元轉義和反轉義為多種格式，包括 \\uXXXX、\\u{XXXXX}、HTML 實體、URL 編碼和 U+XXXX 表示法",
       },
     },
+    relatedGroups: ["web-text-encoding"],
+    relatedTools: [
+      "html-entity-encoder-decoder",
+      "url-component-encoder-decoder",
+    ],
   },
   "unicode-invisible-character-checker": {
     slug: "unicode-invisible-character-checker",
@@ -125815,6 +128271,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "偵測零寬、雙向控制與特殊空白字元，並匯出清理後的版本。",
       },
     },
+    relatedGroups: ["unicode-text"],
+    relatedTools: ["unicode-normalizer", "rich-text-cleaner"],
   },
   "unicode-normalizer": {
     slug: "unicode-normalizer",
@@ -125948,6 +128406,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將貼上的 Unicode 文字正規化為 NFC、NFD、NFKC 或 NFKD。在瀏覽器中比較碼位並複製結果。",
       },
     },
+    relatedGroups: ["unicode-text"],
+    relatedTools: [
+      "unicode-invisible-character-checker",
+      "text-encoding-converter",
+    ],
   },
   "unicode-punycode-converter": {
     slug: "unicode-punycode-converter",
@@ -126071,6 +128534,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Unicode 網域名稱編碼為 ASCII Punycode，或將 xn-- 網域解碼為可讀文字。支援國際化網域名稱（IDN）雙向轉換。",
       },
     },
+    relatedGroups: ["dns-records"],
+    relatedTools: ["dns-lookup"],
   },
   "unit-converter": {
     slug: "unit-converter",
@@ -126201,6 +128666,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中即時換算長度、質量、溫度、面積、體積、速度、數位儲存與時間，支援公制、英制及其他各種單位。",
       },
     },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: ["number-base-converter"],
   },
   "unix-timestamp-converter": {
     slug: "unix-timestamp-converter",
@@ -126335,6 +128802,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Unix 時間戳記轉換成當地時間、UTC 或 ISO 8601，也能將日期轉回以秒、毫秒或奈秒表示的時間戳記。",
       },
     },
+    relatedGroups: ["time-conversion"],
+    relatedTools: ["time-zone-converter", "time-diff-calculator"],
   },
   "url-component-encoder-decoder": {
     slug: "url-component-encoder-decoder",
@@ -126458,6 +128927,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用百分號編碼對 URL 組件進行編碼和解碼。將特殊字元轉換為 URL 安全格式，反之亦然，用於 Web 開發和 API 使用",
       },
     },
+    relatedGroups: ["urls"],
+    relatedTools: ["url-parser-builder", "html-entity-encoder-decoder"],
   },
   "url-parser-builder": {
     slug: "url-parser-builder",
@@ -126581,6 +129052,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 URL 拆解為各個組成部分，並在同一個結構化編輯器中從協定、憑證、主機、路徑、查詢參數與片段重新建構 URL。",
       },
     },
+    relatedGroups: ["urls"],
+    relatedTools: ["url-component-encoder-decoder", "slug-generator"],
   },
   "usb-device-inspector": {
     slug: "usb-device-inspector",
@@ -126713,6 +129186,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 WebUSB 在瀏覽器中檢查 USB 裝置。查看 VID、PID、USB 版本、組態、介面與端點，並檢查裝置存取權。",
       },
     },
+    relatedGroups: ["device-inspection"],
+    relatedTools: [
+      "hid-report-viewer",
+      "serial-terminal",
+      "bluetooth-le-explorer",
+    ],
   },
   "user-agent-parser": {
     slug: "user-agent-parser",
@@ -126845,6 +129324,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "解析 User-Agent 字串，識別瀏覽器、作業系統、裝置、引擎與 CPU 資訊。全程離線。",
       },
     },
+    relatedGroups: ["web-request-inspection"],
+    relatedTools: ["cookie-parser", "url-parser-builder"],
   },
   "uuid-base64-hex-decimal-octal-binary-converter": {
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
@@ -126977,6 +129458,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 UUID 轉換為 Base64、十六進位、十進位、八進位和 128-bit 二進位值，或從這些格式轉回 UUID。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-decoder", "uuid-validator", "uuid-v4-generator"],
   },
   "uuid-decoder": {
     slug: "uuid-decoder",
@@ -127106,6 +129589,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "將 UUID 解碼為其版本、變體、時間戳欄位與數值表示法。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-validator", "uuid-v1-v6-converter"],
   },
   "uuid-max-generator": {
     slug: "uuid-max-generator",
@@ -127236,6 +129721,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生並複製標準化的全 1 max UUID，可用於上限、哨兵值和範圍測試。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-nil-generator", "uuid-validator"],
   },
   "uuid-nil-generator": {
     slug: "uuid-nil-generator",
@@ -127367,6 +129854,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生並複製標準化的全零 nil UUID，可用於預留位置、預設值與哨兵值。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-max-generator", "uuid-validator"],
   },
   "uuid-v1-generator": {
     slug: "uuid-v1-generator",
@@ -127501,6 +129990,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中產生一個或多個以時間為基礎的 UUID v1 識別碼，可設定 MAC 位址與時鐘序列。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-v6-generator", "uuid-v1-v6-converter", "uuid-decoder"],
   },
   "uuid-v1-v6-converter": {
     slug: "uuid-v1-v6-converter",
@@ -127632,6 +130123,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 UUID v1 值轉換為可排序的 UUID v6 值，或將 UUID v6 值轉回 UUID v1。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-decoder", "uuid-v1-generator", "uuid-v6-generator"],
   },
   "uuid-v3-generator": {
     slug: "uuid-v3-generator",
@@ -127763,6 +130256,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從命名空間 UUID 和名稱產生確定性的命名式 UUID v3 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-v5-generator", "uuid-validator"],
   },
   "uuid-v4-bulk-generator": {
     slug: "uuid-v4-bulk-generator",
@@ -127894,6 +130389,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "在瀏覽器中本機產生多筆隨機 RFC 4122 UUID v4 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-v4-generator", "uuid-validator"],
   },
   "uuid-v4-generator": {
     slug: "uuid-v4-generator",
@@ -128024,6 +130521,13 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "直接在你的瀏覽器本機產生隨機 RFC 4122/RFC 9562 UUID v4。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: [
+      "uuid-validator",
+      "uuid-decoder",
+      "uuid-v4-bulk-generator",
+      "uuid-v7-generator",
+    ],
   },
   "uuid-v5-generator": {
     slug: "uuid-v5-generator",
@@ -128155,6 +130659,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "完全在瀏覽器中，從命名空間 UUID 和名稱產生確定性的名稱型 UUID v5 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-v3-generator", "uuid-validator"],
   },
   "uuid-v6-generator": {
     slug: "uuid-v6-generator",
@@ -128285,6 +130791,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中於本機產生可排序、以時間為基礎的 UUID v6 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-v1-v6-converter", "uuid-v7-generator", "uuid-decoder"],
   },
   "uuid-v7-generator": {
     slug: "uuid-v7-generator",
@@ -128419,6 +130927,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中產生可依時間戳記排序的 UUID v7 識別碼，適用於資料庫、事件與分散式系統。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-decoder", "ulid-generator", "uuid-v4-generator"],
   },
   "uuid-validator": {
     slug: "uuid-validator",
@@ -128550,6 +131060,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "驗證 UUID 字串、檢查其版本與變體，並確認識別碼使用符合 RFC 的標準格式。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-decoder", "uuid-v4-generator"],
   },
   "vcard-csv-converter": {
     slug: "vcard-csv-converter",
@@ -128674,6 +131186,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中互轉 vCard（.vcf）與 CSV 聯絡人檔案。開啟檔案或貼上文字，即可預覽並下載轉換結果。",
       },
     },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: ["vcard-generator", "vcf-merger"],
   },
   "vcard-generator": {
     slug: "vcard-generator",
@@ -128804,6 +131318,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "建立電子名片，並下載為 vCard（.vcf）檔案。輸入姓名、電話、電子郵件等聯絡資訊，即可即時預覽。",
       },
     },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: ["vcard-csv-converter", "vcf-merger"],
   },
   "vcf-merger": {
     slug: "vcf-merger",
@@ -128935,6 +131451,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將多個 vCard 聯絡人檔案合併為一個 VCF，並移除重複名片。保留照片、電話號碼和自訂欄位，聯絡資料會留在您的裝置上。",
       },
     },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: ["vcard-generator", "vcard-csv-converter"],
   },
   "video-audio-extractor": {
     slug: "video-audio-extractor",
@@ -129072,6 +131590,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中從 MP4 或 WebM 影片擷取音訊。選擇音軌並試聽後，可將 MP4 的 AAC 音軌下載為 M4A，或下載純音訊 WebM，無需重新編碼。",
       },
     },
+    relatedGroups: ["video-track-extraction"],
+    relatedTools: ["video-frame-extractor", "audio-trimmer-merger"],
   },
   "video-frame-extractor": {
     slug: "video-frame-extractor",
@@ -129207,6 +131727,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依指定時間點或固定間隔從影片擷取靜態圖片。可預覽 JPG 或 PNG 影格，並逐張下載或打包成 ZIP。",
       },
     },
+    relatedGroups: ["video-track-extraction"],
+    relatedTools: ["video-audio-extractor", "video-to-gif"],
   },
   "video-subtitle-generator": {
     slug: "video-subtitle-generator",
@@ -129344,6 +131866,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中為影片自動產生字幕。編輯字幕文字與時間，將字幕軌內嵌至 MP4 或 MKV，或下載 SRT 字幕檔。",
       },
     },
+    relatedGroups: ["video-subtitles", "speech-transcription"],
+    relatedTools: ["subtitle-converter", "audio-to-text"],
   },
   "video-to-gif": {
     slug: "video-to-gif",
@@ -129477,6 +132001,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將影片片段轉為循環播放的 GIF。選擇起訖時間、影格率和寬度，即可在瀏覽器中預覽並下載。",
       },
     },
+    relatedGroups: ["animated-image-creation"],
+    relatedTools: ["gif-maker", "video-trimmer"],
   },
   "video-trimmer": {
     slug: "video-trimmer",
@@ -129600,6 +132126,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中裁剪 MP4 或 WebM 影片。設定起訖時間，預覽想保留的片段，再下載為含音訊的 MP4 或 WebM 檔。",
       },
     },
+    relatedGroups: ["video-editing", "video-track-extraction"],
+    relatedTools: ["video-to-gif", "video-audio-extractor"],
   },
   "vin-validator": {
     slug: "vin-validator",
@@ -129714,6 +132242,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "依據長度、字元及校驗碼規則驗證車輛識別號碼（VIN）",
       },
     },
+    relatedGroups: ["vehicle-identifiers"],
+    relatedTools: ["random-vin-generator"],
   },
   "vlsm-calculator": {
     slug: "vlsm-calculator",
@@ -129845,6 +132375,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依主機數規劃 IPv4 子網路。輸入基礎網路的 CIDR 區塊，即可算出子網路遮罩、可用 IP 位址範圍、廣播位址及剩餘位址空間。",
       },
     },
+    relatedGroups: ["ip-subnetting"],
+    relatedTools: ["cidr-parser", "ip-range-to-cidr-converter"],
   },
   "warc-viewer": {
     slug: "warc-viewer",
@@ -129975,6 +132507,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 WARC 和 WARC.GZ 網頁封存檔。搜尋已擷取的網址、預覽儲存的網頁，以及查看擷取時間與 HTTP 標頭。",
       },
     },
+    relatedGroups: ["web-archives"],
+    relatedTools: ["webarchive-to-html-converter", "html-viewer"],
   },
   "webarchive-to-html-converter": {
     slug: "webarchive-to-html-converter",
@@ -130098,6 +132632,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 Safari 的 .webarchive 檔案轉換為獨立的 HTML，保留封存的圖片與樣式。直接在瀏覽器中預覽及下載網頁。",
       },
     },
+    relatedGroups: ["web-archives"],
+    relatedTools: ["html-viewer", "warc-viewer"],
   },
   "webcam-test": {
     slug: "webcam-test",
@@ -130221,6 +132757,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上測試網路攝影機，即時預覽畫面，查看實際影片解析度和影格率（FPS）。無須錄影即可切換攝影機並要求其他解析度。",
       },
     },
+    relatedGroups: ["camera-capture", "video-recording"],
+    relatedTools: ["camera", "microphone-test"],
   },
   "whirlpool-hash-text-or-file": {
     slug: "whirlpool-hash-text-or-file",
@@ -130352,6 +132890,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 Whirlpool 雜湊值。計算安全的加密校驗和，用於資料完整性驗證和安全目的",
       },
     },
+    relatedGroups: ["whirlpool-hash"],
+    relatedTools: ["sha512-hash-text-or-file", "sha3-512-hash-text-or-file"],
   },
   "wkt-geojson-converter": {
     slug: "wkt-geojson-converter",
@@ -130484,6 +133024,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在 Well-Known Text（WKT）與 GeoJSON 之間雙向轉換幾何資料。貼上文字或開啟檔案，再複製或下載結果。",
       },
     },
+    relatedGroups: ["geojson-data"],
+    relatedTools: ["geojson-viewer", "geojson-validator"],
   },
   "wps-to-pdf-converter": {
     slug: "wps-to-pdf-converter",
@@ -130608,6 +133150,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將相容的 WPS Writer 文件（.wps）與範本（.wpt）轉換為 PDF，檔案全程在本機處理。",
       },
     },
+    relatedGroups: ["wps-document"],
+    relatedTools: ["wps-viewer"],
   },
   "wps-viewer": {
     slug: "wps-viewer",
@@ -130731,6 +133275,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中閱讀相容的 WPS Writer 文件（.wps）與範本（.wpt），檔案全程在本機處理。",
       },
     },
+    relatedGroups: ["wps-document"],
+    relatedTools: ["wps-to-pdf-converter"],
   },
   "xls-to-xlsx-converter": {
     slug: "xls-to-xlsx-converter",
@@ -130854,6 +133400,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將舊版 Excel XLS 活頁簿轉換為 XLSX，全程在本機處理。下載前可檢視工作表與儲存格資料，並查看明確的相容性說明。",
       },
     },
+    relatedGroups: ["spreadsheet-conversion"],
+    relatedTools: ["xlsx-viewer", "ods-to-xlsx-converter"],
   },
   "xlsx-to-ods-converter": {
     slug: "xlsx-to-ods-converter",
@@ -130977,6 +133525,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機 Excel 活頁簿轉換為 OpenDocument 試算表，支援多個工作表、具資料類型的儲存格值與資料預覽。檔案保留在您的瀏覽器中。",
       },
     },
+    relatedGroups: ["spreadsheet-conversion"],
+    relatedTools: ["ods-to-xlsx-converter", "xlsx-viewer"],
   },
   "xlsx-viewer": {
     slug: "xlsx-viewer",
@@ -131116,6 +133666,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在本機閱讀 Excel、CSV、ODS、Numbers、WPS 與舊版試算表。切換工作表、瀏覽儲存格，並檢視已儲存的值。無須上傳。",
       },
     },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "spreadsheet-data-export",
+      "csv-editor",
+      "xlsx-to-ods-converter",
+    ],
   },
   "xml-to-json-converter": {
     slug: "xml-to-json-converter",
@@ -131239,6 +133795,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 XML 轉為 JSON。貼上 XML 或匯入檔案；調整選項、預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-xml"],
+    relatedTools: ["json-to-xml-converter", "json-formatter"],
   },
   "xxhash-xxh3-128-hash-text-or-file": {
     slug: "xxhash-xxh3-128-hash-text-or-file",
@@ -131373,6 +133931,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 xxHash XXH3 128 雜湊值。計算快速 128 位元非加密校驗和，用於資料完整性驗證和效能導向的雜湊計算",
       },
     },
+    relatedGroups: ["xxhash"],
+    relatedTools: [
+      "xxhash-xxh3-64-hash-text-or-file",
+      "xxhash-xxh64-hash-text-or-file",
+      "xxhash-xxh32-hash-text-or-file",
+    ],
   },
   "xxhash-xxh3-64-hash-text-or-file": {
     slug: "xxhash-xxh3-64-hash-text-or-file",
@@ -131506,6 +134070,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 xxHash XXH3 64 雜湊值。計算快速 64 位元非加密校驗和，用於資料完整性驗證和效能導向的雜湊計算",
       },
     },
+    relatedGroups: ["xxhash"],
+    relatedTools: [
+      "xxhash-xxh3-128-hash-text-or-file",
+      "xxhash-xxh64-hash-text-or-file",
+      "xxhash-xxh32-hash-text-or-file",
+    ],
   },
   "xxhash-xxh32-hash-text-or-file": {
     slug: "xxhash-xxh32-hash-text-or-file",
@@ -131638,6 +134208,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 xxHash XXH32 雜湊值。計算快速 32 位元非加密校驗和，用於資料完整性驗證和效能導向的雜湊計算",
       },
     },
+    relatedGroups: ["xxhash"],
+    relatedTools: [
+      "xxhash-xxh3-64-hash-text-or-file",
+      "xxhash-xxh3-128-hash-text-or-file",
+      "xxhash-xxh64-hash-text-or-file",
+    ],
   },
   "xxhash-xxh64-hash-text-or-file": {
     slug: "xxhash-xxh64-hash-text-or-file",
@@ -131770,6 +134346,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字輸入或檔案上傳產生 xxHash XXH64 雜湊值。計算快速 64 位元非加密校驗和，用於資料完整性驗證和效能導向的雜湊計算",
       },
     },
+    relatedGroups: ["xxhash"],
+    relatedTools: [
+      "xxhash-xxh3-64-hash-text-or-file",
+      "xxhash-xxh3-128-hash-text-or-file",
+      "xxhash-xxh32-hash-text-or-file",
+    ],
   },
   "yaml-to-json-converter": {
     slug: "yaml-to-json-converter",
@@ -131893,6 +134475,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 YAML 轉為 JSON。貼上 YAML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-yaml"],
+    relatedTools: ["json-to-yaml-converter", "json-formatter"],
   },
   "yaml-to-toml-converter": {
     slug: "yaml-to-toml-converter",
@@ -132016,6 +134600,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 YAML 轉為 TOML。貼上 YAML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["yaml-toml"],
+    relatedTools: ["toml-to-yaml-converter", "yaml-to-json-converter"],
   },
   "zip-creator": {
     slug: "zip-creator",
@@ -132149,5 +134735,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機檔案和資料夾打包成 ZIP。選擇壓縮方式，可選用 AES-256 密碼保護，無須上傳即可下載。",
       },
     },
+    relatedGroups: ["archive-files"],
+    relatedTools: ["archive-viewer", "7z-to-zip-converter"],
   },
 }

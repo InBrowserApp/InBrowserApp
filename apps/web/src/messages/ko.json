@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "도구가 추가되고 있습니다 — 곧 다시 확인해 주세요.",
     "emptySearchTitle": "일치하는 도구가 없습니다.",
     "emptySearchDescription": "다른 키워드를 시도하거나 검색을 지워 보세요.",
+    "relatedToolsTitle": "관련 도구",
+    "showMoreRelatedTools": "관련 도구 더 보기",
+    "showFewerRelatedTools": "간략히 보기",
     "categories": {
       "3d-cad": "3D 및 CAD",
       "audio": "오디오",

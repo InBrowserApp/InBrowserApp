@@ -15,4 +15,6 @@ export const tool = defineTool({
     "markdown",
     "yaml",
   ],
+  relatedGroups: ["code-formatting"],
+  relatedTools: ["json-formatter", "code-screenshot-generator"],
 })

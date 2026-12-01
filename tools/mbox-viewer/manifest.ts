@@ -16,4 +16,6 @@ export const tool = defineTool({
     "thread",
     "viewer",
   ],
+  relatedGroups: ["mailbox-files"],
+  relatedTools: ["mbox-to-eml-converter", "pst-viewer"],
 })

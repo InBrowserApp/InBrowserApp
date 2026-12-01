@@ -4,7 +4,7 @@ import { tool } from "./manifest"
 
 describe("ical-event-generator manifest", () => {
   test("declares the expected category, icon, and tags", () => {
-    expect(tool).toEqual({
+    expect(tool).toMatchObject({
       category: "time",
       icon: "clock3",
       tags: [

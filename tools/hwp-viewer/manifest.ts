@@ -4,4 +4,6 @@ export const tool = defineTool({
   category: "document",
   icon: "file-text",
   tags: ["hwp", "hwpx", "hangul", "hancom", "viewer", "document", "offline"],
+  relatedGroups: ["hwp"],
+  relatedTools: ["hwp-to-pdf-converter"],
 })

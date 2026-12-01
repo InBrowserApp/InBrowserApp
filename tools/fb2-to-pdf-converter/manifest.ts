@@ -13,4 +13,6 @@ export const tool = defineTool({
     "print",
     "converter",
   ],
+  relatedGroups: ["fb2-ebook"],
+  relatedTools: ["fb2-reader", "fb2-to-epub-converter"],
 })

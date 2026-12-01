@@ -12,4 +12,6 @@ export const tool = defineTool({
     "foreground",
     "background",
   ],
+  relatedGroups: ["web-colors"],
+  relatedTools: ["color-picker", "color-converter"],
 })

@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["pdf"],
   icon: "file-text",
   tags: ["wps", "wpt", "wps writer", "pdf", "document", "converter"],
+  relatedGroups: ["wps-document"],
+  relatedTools: ["wps-viewer"],
 })

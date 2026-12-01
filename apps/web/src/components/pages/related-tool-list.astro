@@ -1,0 +1,29 @@
+---
+import { ToolIcon } from "@workspace/ui/components/tool/tool-icon"
+
+import type { getRelatedToolLinks } from "@/lib/tool-pages"
+
+interface Props {
+  entries: ReturnType<typeof getRelatedToolLinks>
+  continued?: boolean
+}
+
+const { entries, continued = false } = Astro.props
+---
+
+<ul class="divide-y divide-border/70" class:list={{ "border-b border-border/70": continued }}>
+  {entries.map(({ description, href, icon, name }) => (
+    <li>
+      <a
+        href={href}
+        class="flex min-h-12 items-start gap-3 pe-4 py-2.5 hover:bg-muted/50 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring md:items-center"
+      >
+        <ToolIcon aria-hidden="true" icon={icon} className="mt-0.5 size-4 shrink-0 text-muted-foreground md:mt-0" />
+        <span class="flex min-w-0 flex-1 flex-col gap-0.5 md:flex-row md:items-center md:gap-4">
+          <span class="text-sm font-medium break-words md:w-60 md:shrink-0">{name}</span>
+          <span class="truncate text-[13px] text-muted-foreground md:min-w-0">{description}</span>
+        </span>
+      </a>
+    </li>
+  ))}
+</ul>

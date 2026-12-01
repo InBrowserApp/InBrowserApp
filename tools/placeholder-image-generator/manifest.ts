@@ -13,4 +13,6 @@ export const tool = defineTool({
     "svg",
     "webp",
   ],
+  relatedGroups: ["image-dimensions"],
+  relatedTools: ["image-resizer", "color-picker"],
 })
