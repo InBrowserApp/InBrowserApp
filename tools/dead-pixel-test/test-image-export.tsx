@@ -2,7 +2,7 @@ import { useId, useState, type FormEvent } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
-import { ChevronDown, Download } from "@workspace/ui/icons"
+import { ChevronDown, Download, ImageIcon } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 
 import type English from "./messages/en.json"
@@ -61,7 +61,7 @@ export default function TestImageExport({
   return (
     <details className="group rounded-xl border">
       <summary className="flex min-h-11 cursor-pointer items-center gap-2 rounded-xl px-3 py-2 text-sm font-medium focus-visible:outline-2 focus-visible:outline-ring [&::-webkit-details-marker]:hidden">
-        <Download aria-hidden="true" className="size-4 shrink-0" />
+        <ImageIcon aria-hidden="true" className="size-4 shrink-0" />
         {m.exportImage}
         <ChevronDown
           aria-hidden="true"
