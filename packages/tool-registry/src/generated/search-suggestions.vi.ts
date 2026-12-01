@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Trình soạn thảo công thức toán trực tuyến",
+    slug: "equation-editor",
+  },
+  {
+    category: "text",
     name: "Trình xác thực mã số thuế VAT EU",
     slug: "eu-vat-number-validator",
   },

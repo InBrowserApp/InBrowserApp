@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "온라인 수식 편집기",
+    slug: "equation-editor",
+  },
+  {
+    category: "text",
     name: "EU 부가가치세 번호 검증기",
     slug: "eu-vat-number-validator",
   },

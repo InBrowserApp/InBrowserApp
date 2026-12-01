@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Online formule-editor",
+    slug: "equation-editor",
+  },
+  {
+    category: "text",
     name: "EU-btw-nummer-validator",
     slug: "eu-vat-number-validator",
   },

@@ -16930,6 +16930,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "equation-editor",
+    language: "ar",
+  },
+  {
+    slug: "equation-editor",
+    language: "de",
+  },
+  {
+    slug: "equation-editor",
+    language: "en",
+  },
+  {
+    slug: "equation-editor",
+    language: "es",
+  },
+  {
+    slug: "equation-editor",
+    language: "fr",
+  },
+  {
+    slug: "equation-editor",
+    language: "he",
+  },
+  {
+    slug: "equation-editor",
+    language: "hi",
+  },
+  {
+    slug: "equation-editor",
+    language: "id",
+  },
+  {
+    slug: "equation-editor",
+    language: "it",
+  },
+  {
+    slug: "equation-editor",
+    language: "ja",
+  },
+  {
+    slug: "equation-editor",
+    language: "ko",
+  },
+  {
+    slug: "equation-editor",
+    language: "ms",
+  },
+  {
+    slug: "equation-editor",
+    language: "nl",
+  },
+  {
+    slug: "equation-editor",
+    language: "no",
+  },
+  {
+    slug: "equation-editor",
+    language: "pl",
+  },
+  {
+    slug: "equation-editor",
+    language: "pt",
+  },
+  {
+    slug: "equation-editor",
+    language: "ru",
+  },
+  {
+    slug: "equation-editor",
+    language: "sv",
+  },
+  {
+    slug: "equation-editor",
+    language: "th",
+  },
+  {
+    slug: "equation-editor",
+    language: "tr",
+  },
+  {
+    slug: "equation-editor",
+    language: "vi",
+  },
+  {
+    slug: "equation-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "equation-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "eu-vat-number-validator",
     language: "ar",
   },
