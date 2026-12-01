@@ -17574,6 +17574,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "floor-plan-measurement",
+    language: "ar",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "de",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "en",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "es",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "fr",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "he",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "hi",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "id",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "it",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "ja",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "ko",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "ms",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "nl",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "no",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "pl",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "pt",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "ru",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "sv",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "th",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "tr",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "vi",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "zh-CN",
+  },
+  {
+    slug: "floor-plan-measurement",
+    language: "zh-TW",
+  },
+  {
     slug: "font-subset-generator",
     language: "ar",
   },

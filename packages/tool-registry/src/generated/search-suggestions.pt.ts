@@ -958,6 +958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Medição em escala de plantas baixas",
+    slug: "floor-plan-measurement",
+  },
+  {
     category: "web",
     name: "Gerador de subconjuntos de fontes",
     slug: "font-subset-generator",

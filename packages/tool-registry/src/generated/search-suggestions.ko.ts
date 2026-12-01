@@ -958,6 +958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "3d-cad",
+    name: "평면도 축척 측정",
+    slug: "floor-plan-measurement",
+  },
+  {
     category: "web",
     name: "글꼴 서브셋 생성기",
     slug: "font-subset-generator",

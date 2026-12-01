@@ -958,6 +958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Grundriss nach Maßstab vermessen",
+    slug: "floor-plan-measurement",
+  },
+  {
     category: "web",
     name: "Generator für Schrift-Teilmengen",
     slug: "font-subset-generator",

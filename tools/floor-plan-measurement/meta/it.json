@@ -1,0 +1,4 @@
+{
+  "name": "Misure in scala su planimetria",
+  "description": "Misura distanze, aree delle stanze e perimetri su una planimetria in PDF o immagine. Imposta la scala da una lunghezza nota e seleziona i punti sul disegno."
+}

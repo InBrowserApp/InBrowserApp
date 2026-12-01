@@ -24569,6 +24569,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "floor-plan-measurement",
+    category: "3d-cad",
+    secondaryCategories: ["pdf", "diagram"],
+    icon: "scan-line",
+    tags: [
+      "floor-plan",
+      "scale",
+      "calibrate",
+      "distance",
+      "area",
+      "perimeter",
+      "pdf",
+    ],
+    locales: {
+      ar: {
+        name: "قياس مخطط الطابق",
+        description:
+          "قِس المسافات ومساحات الغرف ومحيطها في مخطط طابق محفوظ كملف PDF أو صورة. اضبط مقياس الرسم باستخدام طول معلوم، ثم اختر نقاطًا على المخطط.",
+      },
+      de: {
+        name: "Grundriss nach Maßstab vermessen",
+        description:
+          "Miss Abstände, Raumflächen und Umfänge in einem Grundriss als PDF oder Bild. Lege den Maßstab anhand einer bekannten Länge fest und setze Punkte im Plan.",
+      },
+      en: {
+        name: "Floor Plan Scale Measurement",
+        description:
+          "Measure distances, room areas, and perimeters on a PDF or image floor plan. Set the scale from one known length, then pick points on the drawing.",
+      },
+      es: {
+        name: "Medición a escala de planos de planta",
+        description:
+          "Mide distancias, superficies de habitaciones y perímetros en un plano de planta en PDF o imagen. Define la escala con una longitud conocida y selecciona puntos en el plano.",
+      },
+      fr: {
+        name: "Mesure à l’échelle sur plan d’étage",
+        description:
+          "Mesurez des distances, des surfaces de pièces et des périmètres sur un plan d’étage en PDF ou en image. Définissez l’échelle à partir d’une longueur connue, puis choisissez des points sur le plan.",
+      },
+      he: {
+        name: "מדידה בתוכנית קומה",
+        description:
+          "מדדו מרחקים, שטחי חדרים והיקפים בתוכנית קומה בפורמט PDF או בתמונה. קבעו את קנה המידה לפי אורך ידוע ובחרו נקודות על השרטוט.",
+      },
+      hi: {
+        name: "फ़्लोर प्लान का माप",
+        description:
+          "PDF या इमेज वाले फ़्लोर प्लान में दूरी, कमरों का क्षेत्रफल और परिमाप मापें। ज्ञात लंबाई से स्केल सेट करें, फिर ड्रॉइंग पर पॉइंट चुनें।",
+      },
+      id: {
+        name: "Pengukuran Denah Berskala",
+        description:
+          "Ukur jarak, luas ruangan, dan keliling pada denah PDF atau gambar. Atur skala dari satu panjang yang diketahui, lalu pilih titik pada denah.",
+      },
+      it: {
+        name: "Misure in scala su planimetria",
+        description:
+          "Misura distanze, aree delle stanze e perimetri su una planimetria in PDF o immagine. Imposta la scala da una lunghezza nota e seleziona i punti sul disegno.",
+      },
+      ja: {
+        name: "平面図の尺度計測",
+        description:
+          "PDF や画像の平面図で距離、部屋の面積、周長を計測します。既知の長さから尺度を設定し、図面上の点を選択します。",
+      },
+      ko: {
+        name: "평면도 축척 측정",
+        description:
+          "PDF 또는 이미지 평면도에서 거리, 방의 면적과 둘레를 측정하세요. 알고 있는 길이로 축척을 설정한 다음 도면에서 점을 선택합니다.",
+      },
+      ms: {
+        name: "Pengukuran Pelan Lantai Mengikut Skala",
+        description:
+          "Ukur jarak, luas bilik dan perimeter pada pelan lantai dalam bentuk PDF atau imej. Tetapkan skala daripada satu panjang yang diketahui, kemudian pilih titik pada pelan.",
+      },
+      nl: {
+        name: "Plattegrond op schaal meten",
+        description:
+          "Meet afstanden, kameroppervlakten en omtrekken op een plattegrond als pdf of afbeelding. Stel de schaal in met een bekende lengte en kies meetpunten op de tekening.",
+      },
+      no: {
+        name: "Måling på plantegning",
+        description:
+          "Mål avstander, romarealer og omkretser på en plantegning som PDF eller bilde. Still inn målestokken ut fra en kjent lengde, og velg punkter på tegningen.",
+      },
+      pl: {
+        name: "Pomiary na rzucie kondygnacji",
+        description:
+          "Mierz odległości, pola i obwody pomieszczeń na rzucie w formacie PDF lub na obrazie. Ustaw skalę na podstawie znanej długości i wskaż punkty na rysunku.",
+      },
+      pt: {
+        name: "Medição em escala de plantas baixas",
+        description:
+          "Meça distâncias, áreas de cômodos e perímetros em uma planta baixa em PDF ou imagem. Defina a escala a partir de um comprimento conhecido e marque pontos no desenho.",
+      },
+      ru: {
+        name: "Измерения по масштабу плана помещения",
+        description:
+          "Измеряйте расстояния, площади и периметры помещений на плане в PDF или на изображении. Задайте масштаб по одному известному размеру и расставьте точки на плане.",
+      },
+      sv: {
+        name: "Mätning på planritning",
+        description:
+          "Mät avstånd, rumsareor och omkretsar på en planritning i PDF- eller bildformat. Ställ in skalan utifrån en känd längd och välj punkter på ritningen.",
+      },
+      th: {
+        name: "วัดแปลนพื้นตามมาตราส่วน",
+        description:
+          "วัดระยะ พื้นที่ห้อง และความยาวรอบรูปบนแปลนพื้นจากไฟล์ PDF หรือรูปภาพ ตั้งมาตราส่วนจากความยาวจริงที่ทราบ แล้วเลือกจุดบนแปลน",
+      },
+      tr: {
+        name: "Kat Planı Ölçümü",
+        description:
+          "PDF veya görsel biçimindeki kat planında mesafeleri, oda alanlarını ve çevre uzunluklarını ölçün. Bilinen bir uzunlukla ölçeği ayarlayın, ardından çizim üzerinde noktaları seçin.",
+      },
+      vi: {
+        name: "Đo mặt bằng theo tỷ lệ",
+        description:
+          "Đo khoảng cách, diện tích phòng và chu vi trên bản vẽ mặt bằng dạng PDF hoặc ảnh. Đặt tỷ lệ từ một chiều dài đã biết, rồi chọn các điểm trên bản vẽ.",
+      },
+      "zh-CN": {
+        name: "平面图比例测量",
+        description:
+          "在 PDF 或图片平面图上测量距离、房间面积和周长。先用一段已知长度设置比例，再在图上选点。",
+      },
+      "zh-TW": {
+        name: "平面圖比例測量",
+        description:
+          "在 PDF 或圖片平面圖上測量距離、房間面積和周長。先用一段已知長度設定比例，再在圖上選點。",
+      },
+    },
+  },
+  {
     slug: "font-subset-generator",
     category: "web",
     icon: "case-sensitive",
