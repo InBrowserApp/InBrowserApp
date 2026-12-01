@@ -160,11 +160,11 @@ export default function StatisticsCalculator({
           className="grid min-w-0 gap-2"
         >
           <legend className="mb-2 text-sm font-medium">{messages.type}</legend>
-          <div className="grid gap-2 min-[360px]:grid-cols-2">
+          <div className="flex flex-wrap gap-2">
             {modes.map((item) => (
               <label
                 key={item}
-                className="flex min-h-11 min-w-0 cursor-pointer items-center gap-1.5 rounded-md border px-2 py-2 text-sm has-checked:border-ring has-checked:bg-muted/50"
+                className="flex min-h-11 min-w-0 grow cursor-pointer items-center gap-1.5 rounded-md border px-2 py-2 text-sm has-checked:border-ring has-checked:bg-muted/50"
               >
                 <input
                   type="radio"
