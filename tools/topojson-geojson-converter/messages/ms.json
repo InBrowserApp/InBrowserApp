@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka TopoJSON atau GeoJSON",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini untuk menukarnya",
+  "example": "Cuba contoh TopoJSON",
+  "privacy": "Fail anda kekal dalam pelayar.",
+  "reading": "Menukar fail…",
+  "invalid": "Fail ini tidak dapat dibaca. Pilih fail TopoJSON atau GeoJSON yang lengkap.",
+  "empty": "Fail TopoJSON ini tiada objek bernama untuk dieksport.",
+  "object": "Objek untuk dieksport",
+  "all": "Semua objek",
+  "features": "Ciri",
+  "preview": "Pratonton peta menunjukkan {shown} daripada {total} ciri.",
+  "map": "Pratonton peta penukaran",
+  "fit": "Muatkan seluruh data",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar",
+  "downloadGeojson": "Muat turun GeoJSON",
+  "downloadTopojson": "Muat turun TopoJSON"
+}

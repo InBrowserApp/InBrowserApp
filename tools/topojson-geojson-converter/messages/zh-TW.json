@@ -1,0 +1,20 @@
+{
+  "chooseFile": "開啟 TopoJSON 或 GeoJSON",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖放到這裡進行轉換",
+  "example": "試用 TopoJSON 範例",
+  "privacy": "檔案不會離開你的瀏覽器。",
+  "reading": "正在轉換檔案…",
+  "invalid": "無法讀取此檔案。請選擇完整的 TopoJSON 或 GeoJSON 檔案。",
+  "empty": "此 TopoJSON 檔案沒有可匯出的具名物件。",
+  "object": "要匯出的物件",
+  "all": "所有物件",
+  "features": "圖徵",
+  "preview": "地圖預覽顯示 {total} 個圖徵中的 {shown} 個。",
+  "map": "轉換地圖預覽",
+  "fit": "縮放至資料範圍",
+  "zoomIn": "放大",
+  "zoomOut": "縮小",
+  "downloadGeojson": "下載 GeoJSON",
+  "downloadTopojson": "下載 TopoJSON"
+}

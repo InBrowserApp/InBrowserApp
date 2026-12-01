@@ -1,0 +1,20 @@
+{
+  "chooseFile": "فتح TopoJSON أو GeoJSON",
+  "changeFile": "تغيير الملف",
+  "dropHint": "أو أفلت ملفًا هنا لتحويله",
+  "example": "تجربة مثال TopoJSON",
+  "privacy": "يبقى ملفك في متصفحك.",
+  "reading": "جارٍ تحويل الملف…",
+  "invalid": "تعذّرت قراءة الملف. اختر ملف TopoJSON أو GeoJSON كاملًا.",
+  "empty": "لا يحتوي ملف TopoJSON هذا على كائنات مسمّاة قابلة للتصدير.",
+  "object": "الكائن المراد تصديره",
+  "all": "جميع الكائنات",
+  "features": "المعالم",
+  "preview": "تعرض معاينة الخريطة {shown} من المعالم، من أصل {total}.",
+  "map": "معاينة التحويل على الخريطة",
+  "fit": "ملاءمة عرض الخريطة للبيانات",
+  "zoomIn": "تكبير",
+  "zoomOut": "تصغير",
+  "downloadGeojson": "تنزيل GeoJSON",
+  "downloadTopojson": "تنزيل TopoJSON"
+}

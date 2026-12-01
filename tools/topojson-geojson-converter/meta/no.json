@@ -1,0 +1,4 @@
+{
+  "name": "Konvertering mellom TopoJSON og GeoJSON",
+  "description": "Konverter TopoJSON til GeoJSON og lag en TopoJSON-topologi med felles grenser fra GeoJSON. Velg objekter, se dem på kartet og last ned resultatet i nettleseren."
+}

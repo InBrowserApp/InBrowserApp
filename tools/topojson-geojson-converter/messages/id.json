@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka TopoJSON atau GeoJSON",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Atau seret berkas ke sini untuk dikonversi",
+  "example": "Coba contoh TopoJSON",
+  "privacy": "Berkas tetap di browser Anda.",
+  "reading": "Mengonversi berkas…",
+  "invalid": "Berkas ini tidak dapat dibaca. Pilih berkas TopoJSON atau GeoJSON yang utuh.",
+  "empty": "Berkas TopoJSON ini tidak berisi objek bernama yang dapat diekspor.",
+  "object": "Objek yang akan diekspor",
+  "all": "Semua objek",
+  "features": "Fitur",
+  "preview": "Pratinjau peta menampilkan {shown} dari {total} fitur.",
+  "map": "Pratinjau hasil konversi di peta",
+  "fit": "Sesuaikan tampilan dengan data",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil",
+  "downloadGeojson": "Unduh GeoJSON",
+  "downloadTopojson": "Unduh TopoJSON"
+}

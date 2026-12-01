@@ -1,0 +1,4 @@
+{
+  "name": "TopoJSON ve GeoJSON Dönüştürücü",
+  "description": "TopoJSON'u GeoJSON'a dönüştürün veya GeoJSON'dan ortak sınırlar kullanan bir TopoJSON dosyası oluşturun. Nesneleri seçin, detayları önizleyin ve sonucu tarayıcınızdan indirin."
+}

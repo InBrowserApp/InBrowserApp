@@ -1,0 +1,4 @@
+{
+  "name": "TopoJSON과 GeoJSON 변환기",
+  "description": "TopoJSON을 GeoJSON으로 변환하거나 GeoJSON에서 경계를 공유하는 TopoJSON을 만드세요. 객체를 선택하고 피처를 미리 본 뒤 결과를 브라우저에서 다운로드할 수 있습니다."
+}

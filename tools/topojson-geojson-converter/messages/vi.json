@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Mở TopoJSON hoặc GeoJSON",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây để chuyển đổi",
+  "example": "Dùng thử ví dụ TopoJSON",
+  "privacy": "Tệp của bạn không rời khỏi trình duyệt.",
+  "reading": "Đang chuyển đổi tệp…",
+  "invalid": "Không thể đọc tệp này. Hãy chọn tệp TopoJSON hoặc GeoJSON đầy đủ.",
+  "empty": "Tệp TopoJSON này không có đối tượng có tên để xuất.",
+  "object": "Đối tượng cần xuất",
+  "all": "Tất cả đối tượng",
+  "features": "Đối tượng",
+  "preview": "Bản đồ xem trước hiển thị {shown} trong tổng số {total} đối tượng.",
+  "map": "Bản đồ xem trước chuyển đổi",
+  "fit": "Vừa với dữ liệu",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ",
+  "downloadGeojson": "Tải GeoJSON",
+  "downloadTopojson": "Tải TopoJSON"
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "TopoJSON of GeoJSON openen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of sleep hier een bestand heen om het om te zetten",
+  "example": "TopoJSON-voorbeeld proberen",
+  "privacy": "Je bestand blijft in je browser.",
+  "reading": "Bestand omzetten…",
+  "invalid": "Kan dit bestand niet lezen. Kies een volledig TopoJSON- of GeoJSON-bestand.",
+  "empty": "Dit TopoJSON-bestand bevat geen benoemde objecten om te exporteren.",
+  "object": "Te exporteren object",
+  "all": "Alle objecten",
+  "features": "Objecten",
+  "preview": "De kaart toont {shown} van {total} objecten.",
+  "map": "Voorvertoning van de conversie op de kaart",
+  "fit": "Zoomen naar gegevens",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen",
+  "downloadGeojson": "GeoJSON downloaden",
+  "downloadTopojson": "TopoJSON downloaden"
+}

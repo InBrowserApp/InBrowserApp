@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi TopoJSON và GeoJSON",
+  "description": "Chuyển TopoJSON sang GeoJSON và tạo TopoJSON có ranh giới chung từ GeoJSON. Chọn đối tượng, xem trước và tải kết quả trong trình duyệt."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "打开 TopoJSON 或 GeoJSON",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到这里进行转换",
+  "example": "试用 TopoJSON 示例",
+  "privacy": "文件不会离开你的浏览器。",
+  "reading": "正在转换文件…",
+  "invalid": "无法读取此文件。请选择完整的 TopoJSON 或 GeoJSON 文件。",
+  "empty": "此 TopoJSON 文件没有可导出的命名对象。",
+  "object": "要导出的对象",
+  "all": "所有对象",
+  "features": "要素",
+  "preview": "地图预览显示 {total} 个要素中的 {shown} 个。",
+  "map": "转换地图预览",
+  "fit": "缩放至数据范围",
+  "zoomIn": "放大",
+  "zoomOut": "缩小",
+  "downloadGeojson": "下载 GeoJSON",
+  "downloadTopojson": "下载 TopoJSON"
+}

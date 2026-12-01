@@ -2748,6 +2748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "toml-to-yaml-converter",
   },
   {
+    category: "geo",
+    name: "TopoJSON 与 GeoJSON 转换器",
+    slug: "topojson-geojson-converter",
+  },
+  {
     category: "network",
     name: "BT 种子下载器",
     slug: "torrent-downloader",

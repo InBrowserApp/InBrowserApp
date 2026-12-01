@@ -1,11 +1,9 @@
 import { useEffect, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
-import { OfflineMap } from "@workspace/ui/components/tool/offline-map"
+import { VectorConversionResult } from "@workspace/ui/components/tool/vector-conversion-result"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
-import { Button } from "@workspace/ui/components/ui/button"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
-import { ArrowLeftRight, Download } from "@workspace/ui/icons"
-import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { ArrowLeftRight } from "@workspace/ui/icons"
 import type english from "./messages/en.json"
 import type { Request, Reply } from "./convert.worker"
 
@@ -80,12 +78,10 @@ export default function Client({
   }, [request])
 
   const result = outcome?.kind === "converted" ? outcome.result : undefined
-  const canMap = Boolean(result?.preview.length)
   const filename =
     request?.file === "example"
       ? "bay-example.gpkg"
       : (request?.file.name ?? "")
-  const number = new Intl.NumberFormat(lang)
   return (
     <section
       data-tool="geopackage-geojson-converter"
@@ -130,39 +126,18 @@ export default function Client({
         </Alert>
       )}
       {result && (
-        <>
-          <div className="flex min-w-0 flex-wrap items-center justify-between gap-3 rounded-lg border bg-card p-4">
-            <div className="grid min-w-0 gap-1">
-              <p className="font-medium wrap-anywhere">
-                <bdi>{result.name}</bdi>
-              </p>
-              <dl className="flex flex-wrap gap-x-2 text-sm text-muted-foreground">
-                <dt>{m.features}</dt>
-                <dd className="tabular-nums">{number.format(result.count)}</dd>
-              </dl>
-            </div>
-            <Button
-              className="min-h-11 w-full sm:min-h-0 sm:w-auto"
-              onClick={() => {
-                const stem = result.name.replace(/[\\/:]/g, "_") || "features"
-                downloadBlob(result.output, `${stem}.${result.format}`)
-              }}
-            >
-              <Download aria-hidden="true" />
-              {result.format === "gpkg"
-                ? m.downloadGeopackage
-                : m.downloadGeojson}
-            </Button>
-            {canMap && result.count > result.preview.length && (
-              <p className="basis-full text-sm text-muted-foreground">
-                {m.preview
-                  .replace("{shown}", number.format(result.preview.length))
-                  .replace("{total}", number.format(result.count))}
-              </p>
-            )}
-          </div>
-          {canMap && <OfflineMap features={result.preview} messages={m} />}
-        </>
+        <VectorConversionResult
+          name={result.name}
+          preview={result.preview}
+          count={result.count}
+          messages={m}
+          lang={lang}
+          downloadLabel={
+            result.format === "gpkg" ? m.downloadGeopackage : m.downloadGeojson
+          }
+          extension={result.format}
+          output={result.output}
+        />
       )}
     </section>
   )

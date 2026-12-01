@@ -1,0 +1,20 @@
+{
+  "chooseFile": "TopoJSON または GeoJSON を開く",
+  "changeFile": "ファイルを変更",
+  "dropHint": "または、ここにファイルをドロップして変換",
+  "example": "TopoJSON のサンプルを試す",
+  "privacy": "ファイルはブラウザー内で処理されます。",
+  "reading": "ファイルを変換中…",
+  "invalid": "ファイルを読み込めませんでした。欠損のない TopoJSON または GeoJSON ファイルを選んでください。",
+  "empty": "この TopoJSON ファイルには書き出せる名前付きオブジェクトがありません。",
+  "object": "書き出すオブジェクト",
+  "all": "すべてのオブジェクト",
+  "features": "地物",
+  "preview": "地図には {total} 件の地物のうち {shown} 件を表示しています。",
+  "map": "変換結果の地図プレビュー",
+  "fit": "データ全体を表示",
+  "zoomIn": "拡大",
+  "zoomOut": "縮小",
+  "downloadGeojson": "GeoJSON をダウンロード",
+  "downloadTopojson": "TopoJSON をダウンロード"
+}

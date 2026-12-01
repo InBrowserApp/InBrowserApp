@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de TopoJSON e GeoJSON",
+  "description": "Converta TopoJSON para GeoJSON ou gere um TopoJSON com limites compartilhados a partir de GeoJSON. Selecione os objetos, veja a prévia das feições e baixe o resultado no navegador."
+}

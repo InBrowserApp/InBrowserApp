@@ -1,0 +1,20 @@
+{
+  "chooseFile": "TopoJSON 또는 GeoJSON 열기",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 변환할 파일을 여기에 끌어 놓기",
+  "example": "TopoJSON 예제 사용하기",
+  "privacy": "파일은 브라우저에서 처리됩니다.",
+  "reading": "파일 변환 중…",
+  "invalid": "이 파일을 읽을 수 없습니다. 누락된 데이터가 없는 TopoJSON 또는 GeoJSON 파일을 선택하세요.",
+  "empty": "이 TopoJSON 파일에는 내보낼 수 있는 이름이 지정된 객체가 없습니다.",
+  "object": "내보낼 객체",
+  "all": "모든 객체",
+  "features": "피처",
+  "preview": "지도 미리보기에는 전체 {total}개 피처 중 {shown}개가 표시됩니다.",
+  "map": "변환 지도 미리보기",
+  "fit": "데이터 전체 보기",
+  "zoomIn": "확대",
+  "zoomOut": "축소",
+  "downloadGeojson": "GeoJSON 다운로드",
+  "downloadTopojson": "TopoJSON 다운로드"
+}

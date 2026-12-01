@@ -1,0 +1,4 @@
+{
+  "name": "TopoJSON- en GeoJSON-converter",
+  "description": "Zet TopoJSON om naar GeoJSON en maak van GeoJSON een TopoJSON-bestand met gedeelde grenzen. Selecteer objecten, bekijk ze op de kaart en download het resultaat in je browser."
+}
