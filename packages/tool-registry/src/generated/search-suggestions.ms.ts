@@ -2593,6 +2593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wps-viewer",
   },
   {
+    category: "network",
+    name: "Penganalisis Rantaian Sijil X.509",
+    slug: "x509-certificate-chain-analyzer",
+  },
+  {
     category: "spreadsheet",
     name: "Penukar XLS ke XLSX",
     slug: "xls-to-xlsx-converter",

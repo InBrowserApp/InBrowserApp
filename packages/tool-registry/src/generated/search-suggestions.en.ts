@@ -2593,6 +2593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wps-viewer",
   },
   {
+    category: "network",
+    name: "X.509 Certificate Chain Analyzer",
+    slug: "x509-certificate-chain-analyzer",
+  },
+  {
     category: "spreadsheet",
     name: "XLS to XLSX Converter",
     slug: "xls-to-xlsx-converter",

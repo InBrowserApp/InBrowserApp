@@ -1,0 +1,4 @@
+{
+  "name": "Penganalisis Rantai Sertifikat X.509",
+  "description": "Buka atau tempel rantai sertifikat PEM untuk memeriksa urutan sertifikat TLS, tanggal kedaluwarsa, tanda tangan penerbit, dan batasan CA langsung di browser Anda."
+}

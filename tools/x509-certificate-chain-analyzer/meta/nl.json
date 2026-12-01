@@ -1,0 +1,4 @@
+{
+  "name": "Analyzer voor X.509-certificaatketens",
+  "description": "Open of plak een PEM-certificaatketen en controleer lokaal in je browser de volgorde van TLS-certificaten, vervaldatums, handtekeningen van uitgevers en CA-beperkingen."
+}

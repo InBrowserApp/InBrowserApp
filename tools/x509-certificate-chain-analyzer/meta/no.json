@@ -1,0 +1,4 @@
+{
+  "name": "Analyse av X.509-sertifikatkjeder",
+  "description": "Åpne eller lim inn en PEM-sertifikatkjede for å kontrollere rekkefølge, utløpsdatoer, utstedersignaturer og CA-begrensninger for TLS-sertifikatene lokalt i nettleseren."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Analyseur de chaînes de certificats X.509",
+  "description": "Ouvrez ou collez une chaîne de certificats PEM pour examiner l’ordre des certificats TLS, leurs dates d’expiration, les signatures des émetteurs et les contraintes CA dans votre navigateur."
+}

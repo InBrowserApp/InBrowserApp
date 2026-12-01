@@ -525,6 +525,7 @@
     "@tool/work-hours-calculator": "workspace:*",
     "@tool/wps-to-pdf-converter": "workspace:*",
     "@tool/wps-viewer": "workspace:*",
+    "@tool/x509-certificate-chain-analyzer": "workspace:*",
     "@tool/xls-to-xlsx-converter": "workspace:*",
     "@tool/xlsx-to-ods-converter": "workspace:*",
     "@tool/xlsx-viewer": "workspace:*",

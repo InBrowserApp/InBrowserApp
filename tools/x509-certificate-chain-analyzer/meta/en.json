@@ -1,0 +1,4 @@
+{
+  "name": "X.509 Certificate Chain Analyzer",
+  "description": "Open or paste a PEM certificate chain to inspect TLS certificate order, expiration dates, issuer signatures, and CA constraints locally in your browser."
+}

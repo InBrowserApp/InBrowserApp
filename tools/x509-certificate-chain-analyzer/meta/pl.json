@@ -1,0 +1,4 @@
+{
+  "name": "Analizator łańcuchów certyfikatów X.509",
+  "description": "Otwórz lub wklej łańcuch certyfikatów PEM, aby sprawdzić lokalnie w przeglądarce kolejność certyfikatów TLS, terminy ich ważności, podpisy wystawców i ograniczenia CA."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Analizzatore di catene di certificati X.509",
+  "description": "Apri o incolla una catena di certificati PEM per controllare l’ordine dei certificati TLS, le scadenze, le firme degli emittenti e i vincoli CA direttamente nel browser."
+}

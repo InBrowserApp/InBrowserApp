@@ -47658,6 +47658,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "x509-certificate-chain-analyzer",
+    language: "ar",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "de",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "en",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "es",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "fr",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "he",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "hi",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "id",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "it",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "ja",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "ko",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "ms",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "nl",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "no",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "pl",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "pt",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "ru",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "sv",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "th",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "tr",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "vi",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "zh-CN",
+  },
+  {
+    slug: "x509-certificate-chain-analyzer",
+    language: "zh-TW",
+  },
+  {
     slug: "xls-to-xlsx-converter",
     language: "ar",
   },

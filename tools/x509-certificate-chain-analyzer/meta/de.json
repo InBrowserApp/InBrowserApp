@@ -1,0 +1,4 @@
+{
+  "name": "Analyse von X.509-Zertifikatsketten",
+  "description": "Öffne eine PEM-Zertifikatskette oder füge sie ein. Prüfe Reihenfolge, Ablaufdaten, Ausstellersignaturen und CA-Beschränkungen der TLS-Zertifikate lokal im Browser."
+}

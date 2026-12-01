@@ -641,6 +641,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "work-hours-calculator": () => import("@tool/work-hours-calculator/page"),
   "wps-to-pdf-converter": () => import("@tool/wps-to-pdf-converter/page"),
   "wps-viewer": () => import("@tool/wps-viewer/page"),
+  "x509-certificate-chain-analyzer": () =>
+    import("@tool/x509-certificate-chain-analyzer/page"),
   "xls-to-xlsx-converter": () => import("@tool/xls-to-xlsx-converter/page"),
   "xlsx-to-ods-converter": () => import("@tool/xlsx-to-ods-converter/page"),
   "xlsx-viewer": () => import("@tool/xlsx-viewer/page"),

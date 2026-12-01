@@ -67519,6 +67519,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["wps-to-pdf-converter"],
   },
   {
+    slug: "x509-certificate-chain-analyzer",
+    category: "network",
+    icon: "link-2",
+    tags: [
+      "x509",
+      "certificate",
+      "chain",
+      "tls",
+      "ssl",
+      "pem",
+      "issuer",
+      "signature",
+      "validity",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل سلاسل شهادات X.509",
+        description:
+          "افتح سلسلة شهادات PEM أو ألصقها لفحص ترتيب شهادات TLS وتواريخ انتهائها وتوقيعات الجهات المصدرة وقيود CA مباشرةً في متصفّحك.",
+      },
+      de: {
+        name: "Analyse von X.509-Zertifikatsketten",
+        description:
+          "Öffne eine PEM-Zertifikatskette oder füge sie ein. Prüfe Reihenfolge, Ablaufdaten, Ausstellersignaturen und CA-Beschränkungen der TLS-Zertifikate lokal im Browser.",
+      },
+      en: {
+        name: "X.509 Certificate Chain Analyzer",
+        description:
+          "Open or paste a PEM certificate chain to inspect TLS certificate order, expiration dates, issuer signatures, and CA constraints locally in your browser.",
+      },
+      es: {
+        name: "Analizador de cadenas de certificados X.509",
+        description:
+          "Abre o pega una cadena de certificados PEM para revisar el orden de los certificados TLS, las fechas de caducidad, las firmas de los emisores y las restricciones de CA en tu navegador.",
+      },
+      fr: {
+        name: "Analyseur de chaînes de certificats X.509",
+        description:
+          "Ouvrez ou collez une chaîne de certificats PEM pour examiner l’ordre des certificats TLS, leurs dates d’expiration, les signatures des émetteurs et les contraintes CA dans votre navigateur.",
+      },
+      he: {
+        name: "מנתח שרשראות אישורי X.509",
+        description:
+          "פתחו או הדביקו שרשרת אישורים בפורמט PEM כדי לבדוק את סדר אישורי ה־TLS, תאריכי התפוגה, חתימות המנפיקים ואילוצי CA ישירות בדפדפן.",
+      },
+      hi: {
+        name: "X.509 प्रमाणपत्र चेन विश्लेषक",
+        description:
+          "PEM प्रमाणपत्र चेन खोलें या पेस्ट करें। TLS प्रमाणपत्रों का क्रम, उनकी समाप्ति की तारीखें, जारीकर्ता के हस्ताक्षर और CA की पाबंदियाँ अपने ब्राउज़र में जाँचें।",
+      },
+      id: {
+        name: "Penganalisis Rantai Sertifikat X.509",
+        description:
+          "Buka atau tempel rantai sertifikat PEM untuk memeriksa urutan sertifikat TLS, tanggal kedaluwarsa, tanda tangan penerbit, dan batasan CA langsung di browser Anda.",
+      },
+      it: {
+        name: "Analizzatore di catene di certificati X.509",
+        description:
+          "Apri o incolla una catena di certificati PEM per controllare l’ordine dei certificati TLS, le scadenze, le firme degli emittenti e i vincoli CA direttamente nel browser.",
+      },
+      ja: {
+        name: "X.509 証明書チェーン分析ツール",
+        description:
+          "PEM 証明書チェーンを開くか貼り付けて、TLS 証明書の順序、有効期限、発行者の署名、CA 制約をブラウザー内で確認します。",
+      },
+      ko: {
+        name: "X.509 인증서 체인 분석기",
+        description:
+          "PEM 인증서 체인을 열거나 붙여 넣어 TLS 인증서 순서, 만료일, 발급자 서명 및 CA 제약 조건을 브라우저에서 로컬로 확인합니다.",
+      },
+      ms: {
+        name: "Penganalisis Rantaian Sijil X.509",
+        description:
+          "Buka atau tampal rantaian sijil PEM untuk menyemak susunan sijil TLS, tarikh tamat tempoh, tandatangan pengeluar dan kekangan CA terus dalam pelayar anda.",
+      },
+      nl: {
+        name: "Analyzer voor X.509-certificaatketens",
+        description:
+          "Open of plak een PEM-certificaatketen en controleer lokaal in je browser de volgorde van TLS-certificaten, vervaldatums, handtekeningen van uitgevers en CA-beperkingen.",
+      },
+      no: {
+        name: "Analyse av X.509-sertifikatkjeder",
+        description:
+          "Åpne eller lim inn en PEM-sertifikatkjede for å kontrollere rekkefølge, utløpsdatoer, utstedersignaturer og CA-begrensninger for TLS-sertifikatene lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Analizator łańcuchów certyfikatów X.509",
+        description:
+          "Otwórz lub wklej łańcuch certyfikatów PEM, aby sprawdzić lokalnie w przeglądarce kolejność certyfikatów TLS, terminy ich ważności, podpisy wystawców i ograniczenia CA.",
+      },
+      pt: {
+        name: "Analisador de cadeias de certificados X.509",
+        description:
+          "Abra ou cole uma cadeia de certificados PEM para conferir a ordem dos certificados TLS, as datas de expiração, as assinaturas dos emissores e as restrições de CA no navegador.",
+      },
+      ru: {
+        name: "Анализатор цепочек сертификатов X.509",
+        description:
+          "Откройте или вставьте цепочку PEM. Проверьте порядок сертификатов TLS, сроки действия, подписи издателей и ограничения CA прямо в браузере.",
+      },
+      sv: {
+        name: "Analys av X.509-certifikatkedjor",
+        description:
+          "Öppna eller klistra in en PEM-certifikatkedja och kontrollera TLS-certifikatens ordning, giltighetstider, utfärdarsignaturer och CA-begränsningar lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือวิเคราะห์สายโซ่ใบรับรอง X.509",
+        description:
+          "เปิดหรือวางสายโซ่ใบรับรอง PEM เพื่อตรวจสอบลำดับใบรับรอง TLS วันหมดอายุ ลายเซ็นของผู้ออกใบรับรอง และข้อจำกัดของ CA ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "X.509 Sertifika Zinciri Analizörü",
+        description:
+          "Bir PEM sertifika zinciri açın veya yapıştırın. TLS sertifikalarının sırasını, sona erme tarihlerini, düzenleyenlerin imzalarını ve CA kısıtlamalarını tarayıcınızda inceleyin.",
+      },
+      vi: {
+        name: "Trình phân tích chuỗi chứng chỉ X.509",
+        description:
+          "Mở hoặc dán chuỗi chứng chỉ PEM để kiểm tra thứ tự chứng chỉ TLS, ngày hết hạn, chữ ký và các ràng buộc CA ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "X.509 证书链分析器",
+        description:
+          "打开或粘贴 PEM 证书链，在浏览器本地检查 TLS 证书顺序、过期日期、颁发者签名和 CA 约束。",
+      },
+      "zh-TW": {
+        name: "X.509 憑證鏈分析器",
+        description:
+          "開啟或貼上 PEM 憑證鏈，在瀏覽器本機檢查 TLS 憑證順序、到期日期、簽發者簽章及 CA 限制。",
+      },
+    },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["certificate-public-key-parser", "csr-generator"],
+  },
+  {
     slug: "xls-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",
@@ -136497,6 +136632,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["wps-document"],
     relatedTools: ["wps-to-pdf-converter"],
+  },
+  "x509-certificate-chain-analyzer": {
+    slug: "x509-certificate-chain-analyzer",
+    category: "network",
+    icon: "link-2",
+    tags: [
+      "x509",
+      "certificate",
+      "chain",
+      "tls",
+      "ssl",
+      "pem",
+      "issuer",
+      "signature",
+      "validity",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل سلاسل شهادات X.509",
+        description:
+          "افتح سلسلة شهادات PEM أو ألصقها لفحص ترتيب شهادات TLS وتواريخ انتهائها وتوقيعات الجهات المصدرة وقيود CA مباشرةً في متصفّحك.",
+      },
+      de: {
+        name: "Analyse von X.509-Zertifikatsketten",
+        description:
+          "Öffne eine PEM-Zertifikatskette oder füge sie ein. Prüfe Reihenfolge, Ablaufdaten, Ausstellersignaturen und CA-Beschränkungen der TLS-Zertifikate lokal im Browser.",
+      },
+      en: {
+        name: "X.509 Certificate Chain Analyzer",
+        description:
+          "Open or paste a PEM certificate chain to inspect TLS certificate order, expiration dates, issuer signatures, and CA constraints locally in your browser.",
+      },
+      es: {
+        name: "Analizador de cadenas de certificados X.509",
+        description:
+          "Abre o pega una cadena de certificados PEM para revisar el orden de los certificados TLS, las fechas de caducidad, las firmas de los emisores y las restricciones de CA en tu navegador.",
+      },
+      fr: {
+        name: "Analyseur de chaînes de certificats X.509",
+        description:
+          "Ouvrez ou collez une chaîne de certificats PEM pour examiner l’ordre des certificats TLS, leurs dates d’expiration, les signatures des émetteurs et les contraintes CA dans votre navigateur.",
+      },
+      he: {
+        name: "מנתח שרשראות אישורי X.509",
+        description:
+          "פתחו או הדביקו שרשרת אישורים בפורמט PEM כדי לבדוק את סדר אישורי ה־TLS, תאריכי התפוגה, חתימות המנפיקים ואילוצי CA ישירות בדפדפן.",
+      },
+      hi: {
+        name: "X.509 प्रमाणपत्र चेन विश्लेषक",
+        description:
+          "PEM प्रमाणपत्र चेन खोलें या पेस्ट करें। TLS प्रमाणपत्रों का क्रम, उनकी समाप्ति की तारीखें, जारीकर्ता के हस्ताक्षर और CA की पाबंदियाँ अपने ब्राउज़र में जाँचें।",
+      },
+      id: {
+        name: "Penganalisis Rantai Sertifikat X.509",
+        description:
+          "Buka atau tempel rantai sertifikat PEM untuk memeriksa urutan sertifikat TLS, tanggal kedaluwarsa, tanda tangan penerbit, dan batasan CA langsung di browser Anda.",
+      },
+      it: {
+        name: "Analizzatore di catene di certificati X.509",
+        description:
+          "Apri o incolla una catena di certificati PEM per controllare l’ordine dei certificati TLS, le scadenze, le firme degli emittenti e i vincoli CA direttamente nel browser.",
+      },
+      ja: {
+        name: "X.509 証明書チェーン分析ツール",
+        description:
+          "PEM 証明書チェーンを開くか貼り付けて、TLS 証明書の順序、有効期限、発行者の署名、CA 制約をブラウザー内で確認します。",
+      },
+      ko: {
+        name: "X.509 인증서 체인 분석기",
+        description:
+          "PEM 인증서 체인을 열거나 붙여 넣어 TLS 인증서 순서, 만료일, 발급자 서명 및 CA 제약 조건을 브라우저에서 로컬로 확인합니다.",
+      },
+      ms: {
+        name: "Penganalisis Rantaian Sijil X.509",
+        description:
+          "Buka atau tampal rantaian sijil PEM untuk menyemak susunan sijil TLS, tarikh tamat tempoh, tandatangan pengeluar dan kekangan CA terus dalam pelayar anda.",
+      },
+      nl: {
+        name: "Analyzer voor X.509-certificaatketens",
+        description:
+          "Open of plak een PEM-certificaatketen en controleer lokaal in je browser de volgorde van TLS-certificaten, vervaldatums, handtekeningen van uitgevers en CA-beperkingen.",
+      },
+      no: {
+        name: "Analyse av X.509-sertifikatkjeder",
+        description:
+          "Åpne eller lim inn en PEM-sertifikatkjede for å kontrollere rekkefølge, utløpsdatoer, utstedersignaturer og CA-begrensninger for TLS-sertifikatene lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Analizator łańcuchów certyfikatów X.509",
+        description:
+          "Otwórz lub wklej łańcuch certyfikatów PEM, aby sprawdzić lokalnie w przeglądarce kolejność certyfikatów TLS, terminy ich ważności, podpisy wystawców i ograniczenia CA.",
+      },
+      pt: {
+        name: "Analisador de cadeias de certificados X.509",
+        description:
+          "Abra ou cole uma cadeia de certificados PEM para conferir a ordem dos certificados TLS, as datas de expiração, as assinaturas dos emissores e as restrições de CA no navegador.",
+      },
+      ru: {
+        name: "Анализатор цепочек сертификатов X.509",
+        description:
+          "Откройте или вставьте цепочку PEM. Проверьте порядок сертификатов TLS, сроки действия, подписи издателей и ограничения CA прямо в браузере.",
+      },
+      sv: {
+        name: "Analys av X.509-certifikatkedjor",
+        description:
+          "Öppna eller klistra in en PEM-certifikatkedja och kontrollera TLS-certifikatens ordning, giltighetstider, utfärdarsignaturer och CA-begränsningar lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือวิเคราะห์สายโซ่ใบรับรอง X.509",
+        description:
+          "เปิดหรือวางสายโซ่ใบรับรอง PEM เพื่อตรวจสอบลำดับใบรับรอง TLS วันหมดอายุ ลายเซ็นของผู้ออกใบรับรอง และข้อจำกัดของ CA ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "X.509 Sertifika Zinciri Analizörü",
+        description:
+          "Bir PEM sertifika zinciri açın veya yapıştırın. TLS sertifikalarının sırasını, sona erme tarihlerini, düzenleyenlerin imzalarını ve CA kısıtlamalarını tarayıcınızda inceleyin.",
+      },
+      vi: {
+        name: "Trình phân tích chuỗi chứng chỉ X.509",
+        description:
+          "Mở hoặc dán chuỗi chứng chỉ PEM để kiểm tra thứ tự chứng chỉ TLS, ngày hết hạn, chữ ký và các ràng buộc CA ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "X.509 证书链分析器",
+        description:
+          "打开或粘贴 PEM 证书链，在浏览器本地检查 TLS 证书顺序、过期日期、颁发者签名和 CA 约束。",
+      },
+      "zh-TW": {
+        name: "X.509 憑證鏈分析器",
+        description:
+          "開啟或貼上 PEM 憑證鏈，在瀏覽器本機檢查 TLS 憑證順序、到期日期、簽發者簽章及 CA 限制。",
+      },
+    },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: ["certificate-public-key-parser", "csr-generator"],
   },
   "xls-to-xlsx-converter": {
     slug: "xls-to-xlsx-converter",
