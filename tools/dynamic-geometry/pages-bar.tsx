@@ -9,7 +9,6 @@ export function PagesBar({
   active,
   go,
   add,
-  duplicate,
   remove,
   rename,
 }: {
@@ -17,8 +16,7 @@ export function PagesBar({
   pages: Page[]
   active: number
   go: (index: number) => void
-  add: () => void
-  duplicate: () => void
+  add: (duplicate: boolean) => void
   remove: () => void
   rename: (name: string) => void
 }) {
@@ -48,7 +46,7 @@ export function PagesBar({
         aria-label={messages.pageName}
         defaultValue={page.name}
         placeholder={label(active)}
-        className="w-28 rounded border bg-background px-2 py-1 text-sm sm:w-40"
+        className="w-20 rounded border bg-background px-2 py-1 text-sm sm:w-40"
         onBlur={(event) => rename(event.target.value.trim())}
         onKeyDown={(event) => {
           if (event.key === "Enter") event.currentTarget.blur()
@@ -59,7 +57,7 @@ export function PagesBar({
         size="icon-sm"
         aria-label={messages.addPage}
         title={messages.addPage}
-        onClick={add}
+        onClick={() => add(false)}
       >
         <Plus />
       </Button>
@@ -68,7 +66,7 @@ export function PagesBar({
         size="icon-sm"
         aria-label={messages.duplicatePage}
         title={messages.duplicatePage}
-        onClick={duplicate}
+        onClick={() => add(true)}
       >
         <Copy />
       </Button>

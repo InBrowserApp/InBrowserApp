@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest"
 import { resolve } from "./core/model"
 import { readGsp4 } from "./gsp4"
+import { readCalculation, readCaption } from "./gsp4-content"
 
 function chunk(type: number, payload: Uint8Array = new Uint8Array()) {
   const bytes = new Uint8Array(8 + payload.length)
@@ -54,6 +55,52 @@ function rotationParameters() {
   view.setFloat64(12, 0, true)
   return bytes
 }
+
+it("restores supported calculation opcodes and keeps caption slots linked by index", () => {
+  const formula = new DataView(new ArrayBuffer(98))
+  for (const [offset, value] of [
+    [0, 0x08fc],
+    [4, 22],
+    [8, 4],
+    [32, 0x0907],
+    [36, 0x42],
+    [40, 0x30],
+    [44, 0x00040003],
+  ] as const) {
+    formula.setUint32(offset, value, true)
+  }
+  formula.setInt16(12, -12, true)
+  formula.setInt16(14, 32, true)
+  formula.setUint32(93, 0x60041002)
+  expect(readCalculation(formula, 1)).toEqual({
+    position: { x: -12, y: 32 },
+    operation: "square",
+  })
+  formula.setUint8(97, 0x60)
+  formula.setUint32(93, 0x60031001)
+  expect(readCalculation(formula, 2)?.operation).toBe("divide")
+  formula.setUint32(93, 0x60001001)
+  expect(readCalculation(formula, 2)?.operation).toBe("add")
+  expect(readCalculation(formula, 1)).toBeUndefined()
+  formula.setUint8(93, 0x61)
+  expect(readCalculation(formula, 2)).toBeUndefined()
+
+  const markup = "<VL<H<+<T1xa><T1x2>><T3x = ><?0x1<T2x99>>><T4xNote>>"
+  const caption = new Uint8Array(18 + markup.length)
+  const header = new DataView(caption.buffer)
+  header.setUint32(0, 0x08fc, true)
+  header.setUint32(8, 4, true)
+  header.setInt16(12, -3, true)
+  header.setUint16(16, markup.length, true)
+  caption.set(new TextEncoder().encode(markup), 18)
+  expect(readCaption(header, 1)).toEqual({
+    position: { x: -3, y: 0 },
+    parts: ["a", "²", " = ", 0, "\n", "Note"],
+  })
+  expect(readCaption(header, 0)).toBeUndefined()
+  header.setUint16(16, markup.length + 1, true)
+  expect(readCaption(header, 1)).toBeUndefined()
+})
 
 function file() {
   return Uint8Array.from([

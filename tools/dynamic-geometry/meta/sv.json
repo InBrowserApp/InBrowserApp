@@ -1,4 +1,4 @@
 {
   "name": "Geometriverktyg",
-  "description": "Konstruera och utforska dynamisk geometri online. Rita vinkelräta och parallella linjer, cirklar och polygoner. Mät vinklar och avstånd och dra i punkterna för att se hur de beroende konstruktionerna förändras. Spara redigerbara ritningar eller exportera figurer som SVG."
+  "description": "Rita och mät i dynamisk geometri, rita funktionsgrafer och importera GSP4-ritningar som stöds. Dra punkter för att uppdatera konstruktioner och exportera vektorgrafik som PDF eller SVG."
 }

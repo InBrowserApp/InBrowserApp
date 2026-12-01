@@ -1,4 +1,5 @@
 import { useMemo } from "react"
+import { annotationLines } from "./annotations"
 import {
   lineBounds,
   pointOnCurve,
@@ -170,6 +171,20 @@ function ShapeGraphic({
           />
         </>
       ) : null
+    case "annotation": {
+      const { x, y } = at(geometry.position)
+      const lines = annotationLines(geometry.parts, language)
+      const size = Math.max(12, geometry.fontSize * view.scale)
+      return (
+        <text x={x} y={y} fill={color} fontFamily="sans-serif" fontSize={size}>
+          {lines.map((line, index) => (
+            <tspan key={index} x={x} dy={index ? size * 1.35 : 0}>
+              {line || "\u00a0"}
+            </tspan>
+          ))}
+        </text>
+      )
+    }
     case "measure": {
       const { x, y } = at(geometry.position)
       const size = Math.max(16, 13 / pixelScale)

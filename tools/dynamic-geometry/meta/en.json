@@ -1,4 +1,4 @@
 {
   "name": "Geometry Sketchpad",
-  "description": "Construct and explore dynamic geometry online. Draw perpendicular and parallel lines, circles and polygons, measure angles and distances, and drag points to see linked constructions update. Save editable sketches or export SVG diagrams."
+  "description": "Draw and measure dynamic geometry, plot functions, and import supported GSP4 sketches. Drag points to update constructions and export vector PDF or SVG."
 }

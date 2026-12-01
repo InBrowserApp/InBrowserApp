@@ -25,6 +25,15 @@ function push(past: Sketch[], before: Sketch) {
   return [...past.slice(-59), before]
 }
 
+function patchShape(project: Sketch, id: number, fields: Partial<Shape>) {
+  return replacePage(project, (page) => ({
+    ...page,
+    shapes: page.shapes.map((shape) =>
+      shape.id === id ? { ...shape, ...fields } : shape
+    ),
+  }))
+}
+
 export function useSketch() {
   const [history, setHistory] = useState<History>(() => ({
     project: newSketch(),
@@ -66,20 +75,17 @@ export function useSketch() {
   return {
     project,
     shapes: page.shapes,
-    recordShapes(before: Shape[]) {
+    recordPosition(id: number, before: Pick<Shape, "position" | "parameter">) {
       setHistory((previous) => ({
         ...previous,
-        past: push(
-          previous.past,
-          replacePage(previous.project, (page) => ({ ...page, shapes: before }))
-        ),
+        past: push(previous.past, patchShape(previous.project, id, before)),
         future: [],
       }))
     },
-    setShapes(shapes: Shape[]) {
+    moveShape(id: number, fields: Pick<Shape, "position" | "parameter">) {
       setHistory((previous) => ({
         ...previous,
-        project: replacePage(previous.project, (page) => ({ ...page, shapes })),
+        project: patchShape(previous.project, id, fields),
       }))
     },
     commit(shapes: Shape[]) {
@@ -89,6 +95,29 @@ export function useSketch() {
     },
     commitProject(next: Sketch) {
       commit(() => next)
+    },
+    updateShape(id: number, fields: Partial<Shape>) {
+      commit((previous) => patchShape(previous, id, fields))
+    },
+    addPage(duplicate: boolean) {
+      commit((previous) => ({
+        ...previous,
+        active: previous.pages.length,
+        pages: [
+          ...previous.pages,
+          {
+            name: "",
+            shapes: duplicate ? previous.pages[previous.active]!.shapes : [],
+          },
+        ],
+      }))
+    },
+    deletePage() {
+      commit((previous) => ({
+        ...previous,
+        pages: previous.pages.filter((_, index) => index !== previous.active),
+        active: Math.min(previous.active, previous.pages.length - 2),
+      }))
     },
     rename(name: string) {
       if (name !== page.name)

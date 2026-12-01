@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from "react"
+import { useId, useMemo, useRef, useState } from "react"
 import { Triangle } from "@workspace/ui/icons"
 import { Button } from "@workspace/ui/components/ui/button"
 import { AdvancedBar, CustomToolsBar, GraphEditor } from "./advanced-controls"
@@ -6,6 +6,7 @@ import { GeometryCanvas } from "./canvas"
 import { defaultColor } from "./drawing"
 import { removeShape, resolve } from "./core/model"
 import { example } from "./document"
+import { ObjectInspector } from "./object-inspector"
 import { PagesBar } from "./pages-bar"
 import { SketchFileControls } from "./sketch-file-controls"
 import { pathDomain } from "./sampled-paths"
@@ -17,8 +18,6 @@ import { useSketch } from "./use-sketch"
 import { useTools } from "./use-tools"
 import { useViewport } from "./use-viewport"
 import { initialView, viewBounds } from "./viewport"
-
-export type { Messages } from "./toolbar"
 
 export default function GeometryClient({
   messages,
@@ -35,6 +34,8 @@ export default function GeometryClient({
   const [notice, setNotice] = useState("")
   const [importSummary, setImportSummary] = useState("")
   const [speed, setSpeed] = useState(1)
+  const [objectsOpen, setObjectsOpen] = useState(false)
+  const objectsId = useId()
   const svg = useRef<SVGSVGElement>(null)
   const fullscreen = useFullscreen()
   const viewport = useViewport(svg, fullscreen.active)
@@ -78,8 +79,8 @@ export default function GeometryClient({
     view,
     setView,
     shapes,
-    setShapes: sketch.setShapes,
-    recordShapes: sketch.recordShapes,
+    moveShape: sketch.moveShape,
+    recordPosition: sketch.recordPosition,
     geometry: base,
     activate(position, id) {
       animation.stop()
@@ -94,12 +95,13 @@ export default function GeometryClient({
   function animate() {
     if (animation.motion) {
       animation.stop()
-      setNotice("")
       return
     }
     const point = tools.selectedShape
     const path =
-      point?.kind === "onCurve" ? base.get(point.refs[0]!) : undefined
+      point?.kind === "onCurve" && !point.locked
+        ? base.get(point.refs[0]!)
+        : undefined
     const domain = pathDomain(path, viewBounds(view, viewport.box))
     if (!point || !domain || domain[0] >= domain[1]) {
       setNotice(messages.animationUnavailable)
@@ -113,25 +115,6 @@ export default function GeometryClient({
       loop: path?.type === "circle",
       speed,
     })
-  }
-
-  function addPage(duplicate: boolean) {
-    commitProject({
-      ...project,
-      active: project.pages.length,
-      pages: [...project.pages, { name: "", shapes: duplicate ? shapes : [] }],
-    })
-    resetEditor(true)
-  }
-
-  function deletePage() {
-    const pages = project.pages.filter((_, index) => index !== project.active)
-    commitProject({
-      ...project,
-      pages,
-      active: Math.min(project.active, pages.length - 1),
-    })
-    resetEditor(true)
   }
 
   return (
@@ -152,9 +135,14 @@ export default function GeometryClient({
             sketch.goToPage(index)
             resetEditor(true)
           }}
-          add={() => addPage(false)}
-          duplicate={() => addPage(true)}
-          remove={deletePage}
+          add={(duplicate) => {
+            sketch.addPage(duplicate)
+            resetEditor(true)
+          }}
+          remove={() => {
+            sketch.deletePage()
+            resetEditor(true)
+          }}
           rename={sketch.rename}
         />
         <ToolPicker
@@ -170,6 +158,9 @@ export default function GeometryClient({
           graphOpen={tools.graphOpen}
           editGraph={!!tools.selectedGraph}
           customOpen={tools.customOpen}
+          objectsId={objectsId}
+          objectsOpen={objectsOpen}
+          toggleObjects={() => setObjectsOpen(!objectsOpen)}
           playing={!!animation.motion}
           fullscreen={fullscreen.active}
           speed={speed}
@@ -191,13 +182,8 @@ export default function GeometryClient({
           setSpeed={setSpeed}
           changeColor={(color) => {
             const shape = tools.selectedShape
-            if (shape && color !== (shape.color ?? defaultColor)) {
-              sketch.commit(
-                shapes.map((item) =>
-                  item.id === shape.id ? { ...item, color } : item
-                )
-              )
-            }
+            if (shape && color !== (shape.color ?? defaultColor))
+              sketch.updateShape(shape.id, { color })
           }}
         />
         {tools.graphOpen && (
@@ -249,6 +235,27 @@ export default function GeometryClient({
           grid={grid}
           moving={tools.moving}
           fullscreen={fullscreen.active}
+          inspector={
+            objectsOpen && (
+              <ObjectInspector
+                id={objectsId}
+                shapes={shapes}
+                selected={tools.selectedShape}
+                geometry={geometry}
+                messages={messages}
+                language={language}
+                onSelect={(id) => {
+                  animation.stop()
+                  tools.selectObject(id)
+                }}
+                onUpdate={(id, fields) => {
+                  if (id === animatedId && (fields.locked || fields.hidden))
+                    animation.stop()
+                  sketch.updateShape(id, fields)
+                }}
+              />
+            )
+          }
         />
         <SketchFileControls
           language={language}
@@ -287,6 +294,7 @@ export default function GeometryClient({
         className="justify-self-start"
         onClick={() => {
           sketch.commit(example)
+          setImportSummary("")
           resetEditor(true)
         }}
       >

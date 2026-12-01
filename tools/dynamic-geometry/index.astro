@@ -1,9 +1,10 @@
 ---
 import { resolveLocale } from "@workspace/tool-sdk"
 import type { ToolMeta } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
 import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
 import GeometryClient from "./client"
-import type { Messages } from "./client"
+import type { Messages } from "./toolbar"
 
 interface Props {
   lang: string
@@ -22,17 +23,20 @@ const messages = resolveLocale<Messages>(
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <GeometryClient client:load messages={messages} language={lang} />
-  <section class="grid gap-3">
-    <h2 class="text-xl font-semibold">{messages.about}</h2>
-    <div class="grid gap-3 text-sm leading-6 text-muted-foreground sm:text-base">
-      <p>{messages.aboutText}</p>
-      <p>{messages.aboutConstruction}</p>
-      <p>{messages.aboutKeyboard}</p>
-      <p>{messages.aboutFiles}</p>
-      <p>{messages.aboutGraph}</p>
-      <p>{messages.aboutReusable}</p>
-      <p>{messages.aboutExport}</p>
-      <p>{messages.aboutLegacy}</p>
-    </div>
-  </section>
+  <ToolArticle>
+    <h2>{messages.about}</h2>
+    <p>{messages.aboutText}</p>
+    <h3>{messages.guideConstruction}</h3>
+    <p>{messages.aboutConstruction}</p>
+    <p>{messages.aboutObjects}</p>
+    <p>{messages.aboutKeyboard}</p>
+    <h3>{messages.guideExplore}</h3>
+    <p>{messages.aboutGraph}</p>
+    <p>{messages.aboutReusable}</p>
+    <h3>{messages.guideLegacy}</h3>
+    <p>{messages.aboutLegacy}</p>
+    <h3>{messages.guideExport}</h3>
+    <p>{messages.aboutFiles}</p>
+    <p>{messages.aboutExport}</p>
+  </ToolArticle>
 </ToolPageShell>

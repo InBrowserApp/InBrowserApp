@@ -5,6 +5,7 @@ import {
   render,
   screen,
   waitFor,
+  within,
 } from "@testing-library/react"
 import { afterEach, describe, expect, it, vi } from "vitest"
 import GeometryClient from "./client"
@@ -93,6 +94,63 @@ describe("geometry sketchpad", () => {
     down(canvas().querySelector('[data-id="1"] circle')!, 250, 250)
     fireEvent.keyDown(canvas(), { key: "Delete" })
     expect(objects()).toHaveLength(2)
+  })
+
+  it("finds, renames, locks and hides objects without losing edits during a drag", () => {
+    show()
+    click(messages.example)
+    enableCanvasInput()
+    click(messages.objects)
+    const panel = within(
+      screen.getByRole("complementary", { name: messages.objects })
+    )
+    fireEvent.change(panel.getByRole("searchbox"), {
+      target: { value: "point 2" },
+    })
+    fireEvent.click(panel.getByRole("button", { name: "Point 2" }))
+    const point = () =>
+      canvas().querySelector('[data-id="2"] circle:last-of-type')
+    const lock = () =>
+      panel.getByRole("button", { name: messages.lockPosition })
+    const move = () => {
+      down(point()!, 540, 315)
+      fireEvent.pointerMove(canvas(), {
+        clientX: 575,
+        clientY: 305,
+        pointerId: 1,
+      })
+      fireEvent.pointerUp(canvas(), { pointerId: 1 })
+    }
+    const original = point()?.getAttribute("cx")
+    fireEvent.click(lock())
+    move()
+    expect(point()?.getAttribute("cx")).toBe(original)
+    fireEvent.click(lock())
+    const name = panel.getByRole("textbox", { name: messages.objectName })
+    fireEvent.change(name, { target: { value: "B prime" } })
+    fireEvent.blur(name)
+    move()
+    expect(point()?.getAttribute("cx")).not.toBe(original)
+    expect(canvas().querySelector('[data-id="2"] text')?.textContent).toBe(
+      "B prime"
+    )
+    click(messages.undo)
+    expect(point()?.getAttribute("cx")).toBe(original)
+    expect(canvas().querySelector('[data-id="2"] text')?.textContent).toBe(
+      "B prime"
+    )
+    fireEvent.change(panel.getByRole("searchbox"), {
+      target: { value: "B prime" },
+    })
+    fireEvent.click(panel.getByRole("button", { name: "B prime Point" }))
+    const toggleVisibility = () =>
+      fireEvent.click(
+        panel.getByRole("button", { name: messages.objectHidden })
+      )
+    toggleVisibility()
+    expect(point()).toBeNull()
+    toggleVisibility()
+    expect(point()).not.toBeNull()
   })
 
   it("creates points by keyboard and restores them on remount", () => {

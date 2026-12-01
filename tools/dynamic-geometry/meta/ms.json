@@ -1,4 +1,4 @@
 {
   "name": "Papan Lakaran Geometri",
-  "description": "Bina dan teroka geometri dinamik dalam talian. Lukis garis serenjang dan selari, bulatan dan poligon, ukur sudut dan jarak, kemudian seret titik untuk melihat perubahan pada binaan yang berkaitan. Simpan lakaran yang boleh disunting atau eksport rajah SVG."
+  "description": "Bina dan ukur geometri dinamik, plot graf fungsi dan import lakaran GSP4 yang disokong. Seret titik untuk mengemas kini binaan dan eksport PDF atau SVG vektor."
 }

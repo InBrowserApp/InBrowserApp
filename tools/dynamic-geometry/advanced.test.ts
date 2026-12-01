@@ -214,3 +214,40 @@ it("builds an arc through the middle vertex and keeps a constrained point on it"
     resolve([...shapes, { id: 6, kind: "arc", refs: [1, 2, 4] }]).has(6)
   ).toBe(false)
 })
+
+it("reopens a caption with live calculations and clears values when the divisor is undefined", () => {
+  const origin: Shape = {
+    id: 1,
+    kind: "point",
+    refs: [],
+    position: { x: 0, y: 0 },
+  }
+  const end: Shape = { ...origin, id: 2, position: { x: 2, y: 0 } }
+  const shapes: Shape[] = [
+    origin,
+    end,
+    { id: 3, kind: "distance", refs: [1, 2] },
+    { id: 4, kind: "calculation", refs: [3], operation: "square" },
+    { id: 5, kind: "calculation", refs: [4, 3], operation: "add" },
+    { id: 6, kind: "calculation", refs: [5, 3], operation: "divide" },
+    {
+      id: 7,
+      kind: "annotation",
+      refs: [6],
+      position: { x: 1, y: 1 },
+      parts: ["Sum ÷ length = ", 0],
+    },
+  ]
+  const loaded = readSketch(serializeSketch(newSketch(shapes))).pages[0]!.shapes
+  expect(resolve(loaded).get(7)).toMatchObject({
+    parts: ["Sum ÷ length = ", { value: 3, unit: "" }],
+  })
+  loaded[1] = { ...end, position: { x: 3, y: 0 } }
+  expect(resolve(loaded).get(7)).toMatchObject({
+    parts: ["Sum ÷ length = ", { value: 4, unit: "" }],
+  })
+  loaded[1] = { ...end, position: origin.position }
+  expect(resolve(loaded).get(7)).toMatchObject({
+    parts: ["Sum ÷ length = ", "—"],
+  })
+})

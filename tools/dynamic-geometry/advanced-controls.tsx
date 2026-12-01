@@ -1,5 +1,6 @@
 import { Button } from "@workspace/ui/components/ui/button"
 import {
+  List,
   Maximize2,
   Minimize2,
   Pause,
@@ -184,6 +185,9 @@ export function AdvancedBar({
   graphOpen,
   editGraph,
   customOpen,
+  objectsId,
+  objectsOpen,
+  toggleObjects,
   playing,
   fullscreen,
   speed,
@@ -199,6 +203,9 @@ export function AdvancedBar({
   graphOpen: boolean
   editGraph: boolean
   customOpen: boolean
+  objectsId: string
+  objectsOpen: boolean
+  toggleObjects: () => void
   playing: boolean
   fullscreen: boolean
   speed: number
@@ -262,6 +269,16 @@ export function AdvancedBar({
           className="h-8 w-9 rounded border bg-background p-1"
         />
       )}
+      <Button
+        size="sm"
+        variant="ghost"
+        aria-expanded={objectsOpen}
+        aria-controls={objectsOpen ? objectsId : undefined}
+        onClick={toggleObjects}
+      >
+        <List />
+        {messages.objects}
+      </Button>
       <Button
         size="icon-sm"
         variant="ghost"

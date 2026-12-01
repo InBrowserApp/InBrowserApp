@@ -1,4 +1,4 @@
 {
   "name": "Prancheta de geometria",
-  "description": "Explore a geometria dinâmica online. Construa retas perpendiculares e paralelas, circunferências e polígonos, meça ângulos e distâncias e arraste pontos para ver as construções ligadas a eles se atualizarem. Guarde construções editáveis ou exporte diagramas em SVG."
+  "description": "Construa e meça figuras dinâmicas, trace gráficos de funções e importe arquivos GSP4 compatíveis. Arraste pontos para atualizar as construções e exporte em PDF ou SVG vetorial."
 }

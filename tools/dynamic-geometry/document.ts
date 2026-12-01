@@ -36,7 +36,34 @@ const refCounts = {
   length: 1,
   area: 1,
   lengthRatio: 2,
+  calculation: 2,
+  annotation: 0,
 } satisfies Record<Kind, number>
+
+function validKindData(shape: Shape) {
+  if (shape.kind === "polygon") return shape.refs.length >= 3
+  if (shape.kind === "dilate")
+    return shape.refs.length === 3 || shape.refs.length === 4
+  if (shape.kind === "calculation") {
+    if (shape.operation === "square") return shape.refs.length === 1
+    return (
+      (shape.operation === "divide" || shape.operation === "add") &&
+      shape.refs.length === 2
+    )
+  }
+  if (shape.kind === "annotation") {
+    return (
+      Array.isArray(shape.parts) &&
+      (shape.parameter === undefined || shape.parameter >= 1) &&
+      shape.parts.every(
+        (part) =>
+          typeof part === "string" ||
+          (Number.isInteger(part) && part >= 0 && part < shape.refs.length)
+      )
+    )
+  }
+  return shape.refs.length === refCounts[shape.kind]
+}
 
 function readShapes(value: unknown): Shape[] {
   if (!Array.isArray(value)) throw new Error("Invalid sketch document")
@@ -50,18 +77,16 @@ function readShapes(value: unknown): Shape[] {
       ids.has(shape.id) ||
       !Array.isArray(shape.refs) ||
       !shape.refs.every((id) => ids.has(id)) ||
-      (shape.kind === "polygon"
-        ? shape.refs.length < 3
-        : shape.kind === "dilate"
-          ? shape.refs.length !== 3 && shape.refs.length !== 4
-          : shape.refs.length !== refCounts[shape.kind]) ||
+      !validKindData(shape) ||
       ((shape.kind === "point" ||
         shape.kind === "translate" ||
+        shape.kind === "annotation" ||
         shape.position !== undefined) &&
         (!Number.isFinite(shape.position?.x) ||
           !Number.isFinite(shape.position?.y))) ||
       (shape.parameter !== undefined && !Number.isFinite(shape.parameter)) ||
       (shape.label !== undefined && typeof shape.label !== "string") ||
+      (shape.locked !== undefined && typeof shape.locked !== "boolean") ||
       (shape.hidden !== undefined && typeof shape.hidden !== "boolean") ||
       (shape.color !== undefined && !/^#[0-9a-f]{6}$/i.test(shape.color)) ||
       (shape.kind === "graph" && typeof shape.expression !== "string")

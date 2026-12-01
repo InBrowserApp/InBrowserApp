@@ -1,76 +1,31 @@
+import { resolveAnnotation } from "../annotations"
 import { arcParameter, arcThrough, circleThrough } from "../arcs"
 import { compileExpression } from "../expression"
+import { calculate, measure } from "../measurements"
 import {
   dilatedGeometry,
   rotatedGeometry,
   translatedGeometry,
 } from "../transforms"
-import { measure } from "../measurements"
+import type {
+  Circle,
+  Curve,
+  Geometry,
+  Kind,
+  Line,
+  Path,
+  Point,
+  Shape,
+} from "./types"
 
-export type Point = { x: number; y: number }
-export type Kind =
-  | "point"
-  | "onCurve"
-  | "line"
-  | "segment"
-  | "ray"
-  | "circle"
-  | "circumcircle"
-  | "arc"
-  | "polygon"
-  | "midpoint"
-  | "intersection"
-  | "parallel"
-  | "perpendicular"
-  | "bisector"
-  | "angleBisector"
-  | "reflect"
-  | "distance"
-  | "angle"
-  | "graph"
-  | "locus"
-  | "rotate"
-  | "translate"
-  | "dilate"
-  | "length"
-  | "area"
-  | "lengthRatio"
-
-export type Shape = {
-  id: number
-  kind: Kind
-  refs: number[]
-  position?: Point
-  parameter?: number
-  expression?: string
-  color?: string
-  label?: string
-  hidden?: boolean
-}
-
-type Line = {
-  type: "line"
-  start: Point
-  vector: Point
-  range: [number, number]
-}
-type Circle = { type: "circle"; center: Point; radius: number }
-type Curve = Line | Circle
-type Graph = { type: "graph"; evaluate: (x: number) => number }
-type Arc = {
-  type: "arc"
-  center: Point
-  radius: number
-  start: number
-  sweep: number
-}
-type Path = Curve | Graph | Arc
-export type Geometry =
-  | Path
-  | { type: "locus" }
-  | { type: "point"; position: Point }
-  | { type: "polygon"; vertices: Point[] }
-  | { type: "measure"; position: Point; value: number; unit: string }
+export type {
+  AnnotationPart,
+  AnnotationValue,
+  Geometry,
+  Kind,
+  Point,
+  Shape,
+} from "./types"
 
 const epsilon = 1e-8
 const add = (a: Point, b: Point) => ({ x: a.x + b.x, y: a.y + b.y })
@@ -168,12 +123,16 @@ export const isCurve = (g: Geometry | undefined): g is Curve =>
 export const isPath = (g: Geometry | undefined): g is Path =>
   isCurve(g) || g?.type === "graph" || g?.type === "arc"
 
-function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
+function evaluate(
+  kind: Exclude<Kind, "annotation">,
+  shape: Shape,
+  refs: Geometry[]
+): Geometry | undefined {
   const points = refs.flatMap((g) => (g.type === "point" ? [g.position] : []))
   const [a, b, c] = points
   const [first, second] = refs
   const point = (position: Point): Geometry => ({ type: "point", position })
-  switch (shape.kind) {
+  switch (kind) {
     case "point":
       return shape.position && point(shape.position)
     case "onCurve":
@@ -192,6 +151,8 @@ function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
       return translatedGeometry(first, shape.position)
     case "dilate":
       return dilatedGeometry(refs)
+    case "calculation":
+      return calculate(shape, refs)
     case "length":
     case "area":
     case "lengthRatio":
@@ -199,7 +160,7 @@ function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
     case "line":
     case "segment":
     case "ray":
-      return a && b ? line(a, subtract(b, a), shape.kind) : undefined
+      return a && b ? line(a, subtract(b, a), kind) : undefined
     case "circle":
       return a && b
         ? { type: "circle", center: a, radius: length(subtract(b, a)) }
@@ -223,8 +184,8 @@ function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
     case "reflect": {
       if (!a || second?.type !== "line") return
       const axis = second.vector
-      if (shape.kind === "parallel") return line(a, axis)
-      if (shape.kind === "perpendicular") return line(a, rotate(axis))
+      if (kind === "parallel") return line(a, axis)
+      if (kind === "perpendicular") return line(a, rotate(axis))
       const projection = at(
         second,
         dot(subtract(a, second.start), axis) / dot(axis, axis)
@@ -240,7 +201,7 @@ function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
       const v = subtract(c, b)
       const product = length(u) * length(v)
       if (product < epsilon) return
-      if (shape.kind === "angleBisector")
+      if (kind === "angleBisector")
         return line(
           b,
           add(scale(u, 1 / length(u)), scale(v, 1 / length(v))),
@@ -274,8 +235,12 @@ export function resolve(shapes: Shape[]) {
   for (const shape of shapes) {
     const refs =
       shape.kind === "locus" ? [] : shape.refs.map((id) => geometry.get(id))
+    if (shape.kind === "annotation") {
+      geometry.set(shape.id, resolveAnnotation(shape, refs))
+      continue
+    }
     if (refs.some((ref) => !ref)) continue
-    const result = evaluate(shape, refs as Geometry[])
+    const result = evaluate(shape.kind, shape, refs as Geometry[])
     if (result) geometry.set(shape.id, result)
   }
   return geometry

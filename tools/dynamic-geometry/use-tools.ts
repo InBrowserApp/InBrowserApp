@@ -155,6 +155,10 @@ export function useTools(
   return {
     tool,
     selectTool,
+    selectObject(id: number) {
+      selectTool("move")
+      setSelected(id)
+    },
     activate,
     instruction,
     selection,

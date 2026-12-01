@@ -49,6 +49,24 @@ export function fitLegacyPage(shapes: Shape[]) {
       case "measure":
         include(object.position)
         break
+      case "annotation": {
+        const { x, y } = object.position
+        const lines = annotationLines(
+          object.parts.map((part) =>
+            typeof part === "string"
+              ? part
+              : { ...part, unit: part.unit || " px²" }
+          ),
+          "en"
+        )
+        const longest = Math.max(...lines.map((line) => line.length))
+        include({ x, y: y - legacyCaptionSize })
+        include({
+          x: x + longest * legacyCaptionSize * 0.6,
+          y: y + (lines.length - 1) * legacyCaptionSize * 1.35,
+        })
+        break
+      }
       case "line":
         for (const end of object.range)
           if (Number.isFinite(end)) include(pointOnCurve(object, end))
@@ -85,7 +103,9 @@ export function fitLegacyPage(shapes: Shape[]) {
       return dimensional ? { ...shape, parameter: scale } : shape
     return {
       ...shape,
-      ...(dimensional ? { parameter: scale } : {}),
+      ...(dimensional || shape.kind === "annotation"
+        ? { parameter: scale }
+        : {}),
       position: {
         x:
           shape.position.x / scale -
@@ -97,3 +117,4 @@ export function fitLegacyPage(shapes: Shape[]) {
     }
   })
 }
+import { annotationLines, legacyCaptionSize } from "./annotations"

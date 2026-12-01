@@ -1,6 +1,7 @@
 import {
   type CSSProperties,
   type ComponentPropsWithoutRef,
+  type ReactNode,
   type RefObject,
 } from "react"
 import type { Geometry, Point, Shape } from "./core/model"
@@ -23,6 +24,7 @@ type CanvasProps = Omit<ComponentPropsWithoutRef<"svg">, "cursor"> & {
   grid: boolean
   cursor?: Point
   moving: boolean
+  inspector?: ReactNode
 }
 
 export function GeometryCanvas({
@@ -40,71 +42,77 @@ export function GeometryCanvas({
   grid,
   cursor,
   moving,
+  inspector,
   ...events
 }: CanvasProps) {
   const interval = view.scale < 16 ? 5 : view.scale > 100 ? 0.5 : 1
   const gridStep = view.scale * interval
   return (
-    <svg
-      {...events}
-      ref={svgRef}
-      role="application"
-      aria-label={label}
-      aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Enter Space"
-      // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The canvas supports keyboard construction.
-      tabIndex={0}
-      viewBox={`${box.x} ${box.y} ${box.width} ${box.height}`}
-      className={`block min-h-52 w-full touch-none border-y bg-[#f8fafc] select-none focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring ${fullscreen ? "flex-1" : ""}`}
-      style={
-        {
-          cursor: moving ? "grab" : "crosshair",
-          "--geometry-selection":
-            "drop-shadow(0 0 1px white) drop-shadow(0 0 2px #a44d08)",
-        } as CSSProperties
-      }
+    <div
+      className={`flex min-h-52 flex-col ${fullscreen ? "flex-1" : ""} ${inspector ? "lg:grid lg:grid-cols-[minmax(0,1fr)_16rem]" : ""}`}
     >
-      <rect {...box} fill="#f8fafc" />
-      {grid && (
-        <path
-          d={gridPath(box, view, gridStep)}
-          fill="none"
-          stroke="#cbd5e1"
-          strokeWidth={0.8}
-          pointerEvents="none"
-        />
-      )}
-      {shapes.some((shape) => shape.kind === "graph") && (
-        <CartesianAxes
+      <svg
+        {...events}
+        ref={svgRef}
+        role="application"
+        aria-label={label}
+        aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Enter Space"
+        // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The canvas supports keyboard construction.
+        tabIndex={0}
+        viewBox={`${box.x} ${box.y} ${box.width} ${box.height}`}
+        className={`block min-h-52 w-full touch-none border-y bg-[#f8fafc] select-none focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring ${fullscreen ? "flex-1" : ""}`}
+        style={
+          {
+            cursor: moving ? "grab" : "crosshair",
+            "--geometry-selection":
+              "drop-shadow(0 0 1px white) drop-shadow(0 0 2px #a44d08)",
+          } as CSSProperties
+        }
+      >
+        <rect {...box} fill="#f8fafc" />
+        {grid && (
+          <path
+            d={gridPath(box, view, gridStep)}
+            fill="none"
+            stroke="#cbd5e1"
+            strokeWidth={0.8}
+            pointerEvents="none"
+          />
+        )}
+        {shapes.some((shape) => shape.kind === "graph") && (
+          <CartesianAxes
+            view={view}
+            box={box}
+            interval={interval}
+            language={language}
+            pixelScale={pixelScale}
+          />
+        )}
+        <Drawing
+          geometry={geometry}
+          shapes={shapes}
+          selection={selection}
+          showHidden={showHidden}
           view={view}
           box={box}
-          interval={interval}
           language={language}
           pixelScale={pixelScale}
         />
-      )}
-      <Drawing
-        geometry={geometry}
-        shapes={shapes}
-        selection={selection}
-        showHidden={showHidden}
-        view={view}
-        box={box}
-        language={language}
-        pixelScale={pixelScale}
-      />
-      {cursor && (
-        <circle
-          data-cursor=""
-          pointerEvents="none"
-          cx={cursor.x}
-          cy={cursor.y}
-          r={9}
-          fill="none"
-          stroke="#0f172a"
-          strokeWidth={2}
-        />
-      )}
-    </svg>
+        {cursor && (
+          <circle
+            data-cursor=""
+            pointerEvents="none"
+            cx={cursor.x}
+            cy={cursor.y}
+            r={9}
+            fill="none"
+            stroke="#0f172a"
+            strokeWidth={2}
+          />
+        )}
+      </svg>
+      {inspector}
+    </div>
   )
 }
 

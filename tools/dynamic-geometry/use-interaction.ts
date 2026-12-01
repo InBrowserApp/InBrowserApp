@@ -12,8 +12,7 @@ type Drag = {
   pointer: number
   start: Point
   view: View
-  before: Shape[]
-  id?: number
+  shape?: Shape
   moved: boolean
 }
 
@@ -36,14 +35,22 @@ function hit(element: Element | null): number | undefined {
   )
 }
 
+export function hasEditablePosition(shape: Shape) {
+  return (
+    shape.kind === "point" ||
+    shape.kind === "onCurve" ||
+    shape.kind === "annotation"
+  )
+}
+
 export function useInteraction({
   moving,
   box,
   view,
   setView,
   shapes,
-  setShapes,
-  recordShapes,
+  moveShape,
+  recordPosition,
   geometry,
   activate,
   undo,
@@ -56,8 +63,11 @@ export function useInteraction({
   view: View
   setView: (view: View) => void
   shapes: Shape[]
-  setShapes: (shapes: Shape[]) => void
-  recordShapes: (shapes: Shape[]) => void
+  moveShape: (id: number, fields: Pick<Shape, "position" | "parameter">) => void
+  recordPosition: (
+    id: number,
+    fields: Pick<Shape, "position" | "parameter">
+  ) => void
   geometry: Map<number, Geometry>
   activate: (position: Point, id: number | undefined) => void
   undo: () => void
@@ -85,14 +95,13 @@ export function useInteraction({
     activate(world(start, view), id)
     if (!moving) return
     const shape = shapes.find((item) => item.id === id)
-    if (shape && shape.kind !== "point" && shape.kind !== "onCurve") return
+    if (shape && (!hasEditablePosition(shape) || shape.locked)) return
     event.currentTarget.setPointerCapture(event.pointerId)
     drag.current = {
       pointer: event.pointerId,
       start,
       view,
-      before: shapes,
-      id,
+      shape,
       moved: false,
     }
   }
@@ -105,28 +114,32 @@ export function useInteraction({
     const dy = (current.y - active.start.y) / active.view.scale
     if (!active.moved && Math.hypot(dx, dy) * active.view.scale < 2) return
     active.moved = true
-    if (active.id === undefined) {
+    const shape = active.shape
+    if (!shape) {
       setView({ ...active.view, x: active.view.x - dx, y: active.view.y - dy })
       return
     }
-    const position = world(current, active.view)
-    setShapes(
-      active.before.map((shape) => {
-        if (shape.id !== active.id) return shape
-        if (shape.kind === "point") return { ...shape, position }
-        const path = geometry.get(shape.refs[0]!)
-        return isPath(path)
-          ? { ...shape, parameter: curveParameter(path, position) }
-          : shape
+    if (shape.position && shape.kind !== "onCurve") {
+      moveShape(shape.id, {
+        position: { x: shape.position.x + dx, y: shape.position.y + dy },
       })
-    )
+      return
+    }
+    const path = geometry.get(shape.refs[0]!)
+    if (isPath(path))
+      moveShape(shape.id, {
+        parameter: curveParameter(path, world(current, active.view)),
+      })
   }
 
   function endDrag(event: PointerEvent<SVGSVGElement>) {
     const active = drag.current
     if (!active || active.pointer !== event.pointerId) return
     drag.current = null
-    if (active.moved && active.id !== undefined) recordShapes(active.before)
+    if (active.moved && active.shape) {
+      const { id, position, parameter } = active.shape
+      recordPosition(id, { position, parameter })
+    }
   }
 
   function canvasKey(event: KeyboardEvent<SVGSVGElement>) {

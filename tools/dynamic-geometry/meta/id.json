@@ -1,4 +1,4 @@
 {
   "name": "Papan Geometri",
-  "description": "Buat dan jelajahi konstruksi geometri dinamis secara online. Gambar garis tegak lurus dan sejajar, lingkaran, serta poligon. Ukur sudut dan jarak, lalu seret titik untuk melihat perubahan pada konstruksi yang terkait. Simpan konstruksi yang bisa diedit atau ekspor diagram sebagai SVG."
+  "description": "Buat konstruksi geometri dinamis dan ukur bangun, gambar grafik fungsi, serta impor sketsa GSP4 yang didukung. Seret titik untuk memperbarui konstruksi dan ekspor PDF atau SVG vektor."
 }

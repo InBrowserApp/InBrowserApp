@@ -1,4 +1,4 @@
 {
   "name": "Meetkundig tekenbord",
-  "description": "Maak en verken online dynamische meetkundige constructies. Teken loodrechte en evenwijdige lijnen, cirkels en veelhoeken, meet hoeken en afstanden en versleep punten om te zien hoe afhankelijke constructies veranderen. Sla bewerkbare tekeningen op of exporteer ze als SVG."
+  "description": "Maak dynamische meetkundige constructies, meet, teken functiegrafieken en importeer ondersteunde GSP4-tekeningen. Versleep punten om constructies aan te passen en exporteer vectorfiguren als PDF of SVG."
 }

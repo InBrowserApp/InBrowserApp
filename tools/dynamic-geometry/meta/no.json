@@ -1,4 +1,4 @@
 {
   "name": "Geometrisk tegnebrett",
-  "description": "Konstruer og utforsk dynamisk geometri på nett. Tegn parallelle og vinkelrette linjer, sirkler og mangekanter, og mål vinkler og avstander. Dra i punkter for å se hvordan konstruksjonene endrer seg. Lagre redigerbare tegninger eller eksporter figurer til SVG."
+  "description": "Tegn og mål dynamisk geometri, tegn funksjonsgrafer og importer GSP4-tegninger som støttes. Dra punkter for å oppdatere konstruksjoner, og eksporter vektorfigurer som PDF eller SVG."
 }

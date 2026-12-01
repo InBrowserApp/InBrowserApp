@@ -59,3 +59,33 @@ export function measure(
     unit: scale === undefined ? "" : " px",
   }
 }
+
+export function calculate(
+  shape: Shape,
+  [first, second]: Geometry[]
+): Geometry | undefined {
+  if (first?.type !== "measure") return
+  if (shape.operation !== "square" && second?.type !== "measure") return
+  const operand = second?.type === "measure" ? second.value : 0
+  const value =
+    shape.operation === "square"
+      ? first.value ** 2
+      : shape.operation === "add"
+        ? first.value + operand
+        : first.value / operand
+  if (!Number.isFinite(value)) return
+  const unit =
+    shape.operation === "square" && first.unit === " px"
+      ? " px²"
+      : shape.operation === "add" &&
+          second?.type === "measure" &&
+          first.unit === second.unit
+        ? first.unit
+        : ""
+  return {
+    type: "measure",
+    position: shape.position ?? first.position,
+    value,
+    unit,
+  }
+}

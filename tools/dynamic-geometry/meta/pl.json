@@ -1,4 +1,4 @@
 {
   "name": "Tablica do geometrii",
-  "description": "Twórz i badaj dynamiczne konstrukcje geometryczne online. Rysuj proste prostopadłe i równoległe, okręgi i wielokąty, mierz kąty i odległości oraz przeciągaj punkty, aby zobaczyć, jak zmieniają się powiązane elementy. Zapisuj rysunki do dalszej edycji lub eksportuj je do formatu SVG."
+  "description": "Twórz dynamiczne konstrukcje geometryczne i wykonuj pomiary, rysuj wykresy funkcji oraz importuj obsługiwane rysunki GSP4. Przeciągaj punkty, aby aktualizować konstrukcje, i eksportuj je jako wektorowy PDF lub SVG."
 }

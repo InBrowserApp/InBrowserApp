@@ -1,4 +1,4 @@
 {
   "name": "Bảng vẽ hình học",
-  "description": "Dựng hình và khám phá hình học động trực tuyến. Vẽ đường vuông góc, đường song song, đường tròn và đa giác, đo góc và khoảng cách, rồi kéo các điểm để xem những hình đã dựng thay đổi theo. Lưu bản vẽ để chỉnh sửa tiếp hoặc xuất sơ đồ SVG."
+  "description": "Dựng và đo hình học động, vẽ đồ thị hàm số và nhập bản vẽ GSP4 được hỗ trợ. Kéo các điểm để cập nhật hình dựng và xuất tệp vectơ PDF hoặc SVG."
 }

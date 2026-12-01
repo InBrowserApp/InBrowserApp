@@ -1,4 +1,4 @@
 {
   "name": "Lavagna di geometria",
-  "description": "Costruisci ed esplora figure geometriche dinamiche online. Traccia rette perpendicolari e parallele, circonferenze e poligoni, misura angoli e distanze e trascina i punti per vedere come cambiano le costruzioni collegate. Salva le figure in un formato modificabile o esportale in SVG."
+  "description": "Costruisci e misura figure dinamiche, traccia funzioni e importa file GSP4 compatibili. Trascina i punti per aggiornare le costruzioni ed esporta in PDF o SVG vettoriale."
 }

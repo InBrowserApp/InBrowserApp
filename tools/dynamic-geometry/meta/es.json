@@ -1,4 +1,4 @@
 {
   "name": "Pizarra de geometría",
-  "description": "Construye y explora figuras de geometría dinámica en línea. Traza rectas perpendiculares y paralelas, circunferencias y polígonos, mide ángulos y distancias y arrastra los puntos para ver cómo se actualizan las construcciones vinculadas. Guarda tus construcciones editables o exporta diagramas en SVG."
+  "description": "Dibuja y mide figuras dinámicas, representa funciones e importa dibujos GSP4 compatibles. Arrastra puntos para actualizar las construcciones y exporta en PDF o SVG vectorial."
 }
