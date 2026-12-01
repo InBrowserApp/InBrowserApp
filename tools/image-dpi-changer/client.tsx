@@ -37,8 +37,8 @@ export default function ImageDpiChanger({
     Number.isInteger(entered) && entered >= 1 && entered <= MAX_DPI
       ? entered
       : undefined
-  const valid = rows.flatMap(({ file, details }) =>
-    details ? [{ file, details }] : []
+  const valid = rows.filter(
+    (row): row is Row & ImageFile => row.details !== undefined
   )
   const busy = exportStatus === "preparing"
   const number = new Intl.NumberFormat(lang)

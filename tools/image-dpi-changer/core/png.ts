@@ -1,10 +1,16 @@
 import { crc32, readChunkType } from "@workspace/raster-image/png-chunks"
-import { exifDetails, setExifDensity, type Density } from "./exif"
-import { orientedDetails, type ImageDetails } from "./types"
+import { exifDetails, setExifDensity } from "./exif"
+import { orientedDetails, type Density, type ImageDetails } from "./types"
 
 const METERS_PER_INCH = 0.0254
 
-type Chunk = { type: string; start: number; payload: number; length: number }
+type Chunk = {
+  type: string
+  start: number
+  payload: number
+  length: number
+  end: number
+}
 
 function* scanChunks(view: DataView): Generator<Chunk> {
   let start = 8
@@ -14,7 +20,7 @@ function* scanChunks(view: DataView): Generator<Chunk> {
     const payload = start + 8
     const end = payload + length + 4
     if (end > view.byteLength) throw new Error("Invalid PNG chunk length")
-    yield { type, start, payload, length }
+    yield { type, start, payload, length, end }
     if (type === "IEND") return
     start = end
   }
@@ -26,6 +32,7 @@ export function pngDetails(data: ArrayBuffer): ImageDetails {
   const bytes = new Uint8Array(data)
   let width = 0
   let height = 0
+  let hasData = false
   let density: Density | undefined
   let tags: ReturnType<typeof exifDetails> | undefined
   for (const { type, payload, length } of scanChunks(view)) {
@@ -42,9 +49,12 @@ export function pngDetails(data: ArrayBuffer): ImageDetails {
       if (x && y) density = { x: x * METERS_PER_INCH, y: y * METERS_PER_INCH }
     } else if (type === "eXIf") {
       tags = exifDetails(bytes.subarray(payload, payload + length))
+    } else if (type === "IDAT" && length > 0) {
+      hasData = true
     }
   }
   if (!width || !height) throw new Error("PNG dimensions unavailable")
+  if (!hasData) throw new Error("PNG image data unavailable")
   density ??= tags?.density
   return orientedDetails("image/png", width, height, density, tags?.orientation)
 }
@@ -68,7 +78,7 @@ export function changePng(data: ArrayBuffer, ppi: number) {
   header.setUint32(4, ppm)
   header.setUint8(8, 1)
   const chunks: BlobPart[] = [bytes.subarray(0, 8)]
-  for (const { type, start, payload, length } of scanChunks(
+  for (const { type, start, payload, length, end } of scanChunks(
     new DataView(data)
   )) {
     if (type === "pHYs") continue
@@ -76,15 +86,13 @@ export function changePng(data: ArrayBuffer, ppi: number) {
       const old = bytes.subarray(payload, payload + length)
       const updated = setExifDensity(old, ppi)
       chunks.push(
-        updated === old
-          ? bytes.subarray(start, payload + length + 4)
-          : makeChunk(type, updated)
+        updated === old ? bytes.subarray(start, end) : makeChunk(type, updated)
       )
       continue
     }
-    chunks.push(bytes.subarray(start, payload + length + 4))
+    chunks.push(bytes.subarray(start, end))
     if (type === "IHDR") chunks.push(makeChunk("pHYs", phys))
-    if (type === "IEND") chunks.push(bytes.subarray(payload + length + 4))
+    if (type === "IEND") chunks.push(bytes.subarray(end))
   }
   return new Blob(chunks, { type: "image/png" })
 }

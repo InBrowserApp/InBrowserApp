@@ -1,4 +1,4 @@
-import type { Density } from "./exif"
+export type Density = { x: number; y: number }
 
 export type ImageDetails = {
   type: "image/jpeg" | "image/png"

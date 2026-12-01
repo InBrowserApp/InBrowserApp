@@ -15,10 +15,14 @@ export async function editImage({ file, details }: ImageFile, dpi: number) {
 }
 
 export async function zipImages(images: ImageFile[], dpi: number) {
+  if (images.length > 0xffff) throw new Error("ZIP entry limit exceeded")
   const parts: BlobPart[] = []
   const names = new Set<string>()
+  let size = 0
   const archive = new Zip((error, data) => {
     if (error) throw error
+    size += data.byteLength
+    if (size > 0xffff_ffff) throw new Error("ZIP size limit exceeded")
     parts.push(data)
   })
   for (const image of images) {

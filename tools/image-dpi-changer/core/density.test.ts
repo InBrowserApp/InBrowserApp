@@ -20,7 +20,22 @@ function jpegSegment(marker: number, payload: number[] | Uint8Array) {
   return Uint8Array.from([0xff, marker, size >> 8, size & 255, ...payload])
 }
 
-const scan = Uint8Array.of(0xff, 0xda, 0, 2, 0x12, 0x34, 0xff, 0xd9)
+const scan = Uint8Array.of(
+  0xff,
+  0xda,
+  0,
+  8,
+  1,
+  1,
+  0,
+  0,
+  63,
+  0,
+  0x12,
+  0x34,
+  0xff,
+  0xd9
+)
 const frame = jpegSegment(0xc2, [8, 0, 120, 0, 180, 1, 1, 0x11, 0])
 const sof = Uint8Array.of(0xff, 0xd8)
 function jpeg(...segments: Uint8Array[]) {
@@ -134,7 +149,7 @@ it("writes JFIF in the original unit-independent JPEG while preserving all image
   expect(density(jpeg(jfif(1, 0, 96)))).toBeUndefined()
 })
 
-it("adds a JFIF segment if there is no existing readable resolution metadata", async () => {
+it("adds Exif without assuming JFIF color conventions if density metadata is missing", async () => {
   for (const data of [
     jpeg(),
     jpeg(app1(Uint8Array.of(0))),
@@ -144,6 +159,9 @@ it("adds a JFIF segment if there is no existing readable resolution metadata", a
     expect(density(data)).toBeUndefined()
     const output = await apply(data, 600)
     expect(density(output)).toEqual({ x: 600, y: 600 })
+    expect(new Uint8Array(output).subarray(2, 4)).toEqual(
+      Uint8Array.of(0xff, 0xe1)
+    )
     expect(new Uint8Array(output).slice(-scan.length)).toEqual(scan)
   }
 })
@@ -160,9 +178,7 @@ it("preserves JPEG Exif and updates both Exif and JFIF density consistently", as
   expect(density(output)).toEqual({ x: 300, y: 300 })
   const bytes = new Uint8Array(output)
   expect(bytes.subarray(13, 18)).toEqual(Uint8Array.of(1, 1, 44, 1, 44))
-  expect(bytes.subarray(36, 36 + originalExif.length - 6)).toEqual(
-    originalExif.subarray(6)
-  )
+  expect(bytes.subarray(30, 64)).toEqual(originalExif.subarray(0, 34))
   expect(bytes.slice(-scan.length)).toEqual(scan)
   const big = await apply(jpeg(app1(exif(false, 3, 1))), 72)
   expect(readDetails(big)).toMatchObject({
@@ -189,9 +205,50 @@ it("bounds-checks JPEG headers and preserves valid marker fill bytes", async () 
   ).toThrow("dimensions")
   const extraMarker = flatten(Uint8Array.of(255), jfif(1, 72, 72))
   expect(density(await apply(jpeg(extraMarker), 96))).toEqual({ x: 96, y: 96 })
-  const long = new Uint8Array(65524)
+  expect(() => readDetails(flatten(sof, frame).buffer)).toThrow("scan")
+  expect(() =>
+    readDetails(flatten(sof, frame, scan.subarray(0, 10)).buffer)
+  ).toThrow("scan")
+  expect(() =>
+    readDetails(flatten(sof, frame, Uint8Array.of(255, 218, 0, 2, 42)).buffer)
+  ).toThrow("scan")
+})
+
+it("updates valid near-capacity Exif segments without growing them past JPEG limits", async () => {
+  const long = new Uint8Array(65527)
   long.set(exif())
-  await expect(apply(jpeg(app1(long)))).rejects.toThrow("Exif segment")
+  const original = jpeg(app1(long))
+  const output = await apply(original, 600)
+  expect(output.byteLength).toBe(original.byteLength)
+  expect(density(output)).toEqual({ x: 600, y: 600 })
+  for (const pointer of [42, 54]) {
+    const broken = long.slice()
+    new DataView(broken.buffer).setUint32(pointer, 2, true)
+    await expect(apply(jpeg(app1(broken)))).rejects.toThrow("Exif segment")
+  }
+  const missing = new Uint8Array(65527)
+  missing.set([73, 73, 42, 0, 8])
+  await expect(apply(jpeg(app1(missing)))).rejects.toThrow("Exif segment")
+})
+
+it("preserves secondary-image offsets in MPF JPEGs with writable resolution", async () => {
+  const mpf = jpegSegment(0xe2, [77, 80, 70, 0, 73, 73, 42, 0])
+  const secondary = new Uint8Array(jpeg())
+  for (const data of [
+    jpeg(mpf, app1(exif())),
+    jpeg(jfif(0, 1, 1), mpf, app1(exif(true, 0))),
+  ]) {
+    const original = flatten(new Uint8Array(data), secondary)
+    const output = new Uint8Array(await apply(original.buffer, 450))
+    expect(output.length).toBe(original.length)
+    expect(output.slice(-secondary.length)).toEqual(secondary)
+    expect(density(output.buffer)).toEqual({ x: 450, y: 450 })
+  }
+  const unsupported = jpeg(mpf)
+  expect(() => readDetails(unsupported)).toThrow("no writable print resolution")
+  expect(() => applyDpi(unsupported, "image/jpeg", 300)).toThrow(
+    "no writable print resolution"
+  )
 })
 
 it("changes PNG physical density without modifying source picture chunks", async () => {
@@ -237,6 +294,11 @@ it("rejects unrecognized and malformed PNG structure", () => {
   expect(() =>
     readDetails(flatten(pngSignature, imageHeader, picture).buffer)
   ).toThrow("end chunk")
+  expect(() =>
+    readDetails(
+      flatten(pngSignature, imageHeader, chunk("IDAT"), ending).buffer
+    )
+  ).toThrow("image data")
   const broken = new Uint8Array(png())
   new DataView(broken.buffer).setUint32(8, 500)
   expect(() => readDetails(broken.buffer)).toThrow("chunk length")
@@ -268,6 +330,12 @@ it("retains Exif byte order and repairs missing or unreadable density fields", (
   expect(exifDetails(setExifDensity(noTags, 1))).toEqual({
     orientation: undefined,
     density: { x: 1, y: 1 },
+  })
+  const withoutY = exif()
+  new DataView(withoutY.buffer).setUint16(46, 0x0132, true)
+  expect(exifDetails(setExifDensity(withoutY, 96))).toEqual({
+    orientation: 6,
+    density: { x: 96, y: 96 },
   })
   const bigWithOddTail = flatten(exif(false), Uint8Array.of(0))
   expect(exifDetails(setExifDensity(bigWithOddTail, 65535)).density).toEqual({
