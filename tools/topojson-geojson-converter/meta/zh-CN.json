@@ -1,0 +1,4 @@
+{
+  "name": "TopoJSON 与 GeoJSON 转换器",
+  "description": "将 TopoJSON 转换为 GeoJSON，或从 GeoJSON 生成具有共享边界的 TopoJSON。在浏览器中选择对象、预览要素并下载结果。"
+}

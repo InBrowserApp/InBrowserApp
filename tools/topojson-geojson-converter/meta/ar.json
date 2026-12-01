@@ -1,0 +1,4 @@
+{
+  "name": "محوّل TopoJSON وGeoJSON",
+  "description": "حوّل TopoJSON إلى GeoJSON، أو أنشئ ملف TopoJSON بحدود مشتركة من GeoJSON. اختر الكائنات وعاين المعالم ونزّل النتيجة من متصفحك."
+}

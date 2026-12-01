@@ -1,0 +1,4 @@
+{
+  "name": "Konverter TopoJSON dan GeoJSON",
+  "description": "Konversi TopoJSON ke GeoJSON atau buat TopoJSON dengan batas bersama dari GeoJSON. Pilih objek, lihat pratinjau fitur, lalu unduh hasilnya di browser."
+}

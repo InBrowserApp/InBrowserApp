@@ -1,0 +1,20 @@
+{
+  "chooseFile": "TopoJSON veya GeoJSON aç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Veya dönüştürülecek dosyayı buraya bırakın",
+  "example": "TopoJSON örneğini dene",
+  "privacy": "Dosyanız tarayıcınızda kalır.",
+  "reading": "Dosya dönüştürülüyor…",
+  "invalid": "Bu dosya okunamadı. Eksiksiz bir TopoJSON veya GeoJSON dosyası seçin.",
+  "empty": "Bu TopoJSON dosyasında dışa aktarılacak adlandırılmış nesne yok.",
+  "object": "Dışa aktarılacak nesne",
+  "all": "Tüm nesneler",
+  "features": "Coğrafi detaylar",
+  "preview": "Harita önizlemesi {total} detayın {shown} tanesini gösterir.",
+  "map": "Dönüşümün harita önizlemesi",
+  "fit": "Verileri haritaya sığdır",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır",
+  "downloadGeojson": "GeoJSON indir",
+  "downloadTopojson": "TopoJSON indir"
+}

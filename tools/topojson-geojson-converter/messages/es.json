@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Abrir TopoJSON o GeoJSON",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "O arrastra un archivo aquí para convertirlo",
+  "example": "Probar un TopoJSON de ejemplo",
+  "privacy": "Tu archivo se queda en el navegador.",
+  "reading": "Convirtiendo el archivo…",
+  "invalid": "No se pudo leer el archivo. Elige un archivo TopoJSON o GeoJSON completo.",
+  "empty": "Este archivo TopoJSON no contiene objetos con nombre que se puedan exportar.",
+  "object": "Objeto que quieres exportar",
+  "all": "Todos los objetos",
+  "features": "Entidades",
+  "preview": "La vista previa del mapa muestra {shown} de {total} entidades.",
+  "map": "Vista previa de la conversión en el mapa",
+  "fit": "Ajustar vista a los datos",
+  "zoomIn": "Acercar",
+  "zoomOut": "Alejar",
+  "downloadGeojson": "Descargar GeoJSON",
+  "downloadTopojson": "Descargar TopoJSON"
+}

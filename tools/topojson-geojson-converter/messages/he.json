@@ -1,0 +1,20 @@
+{
+  "chooseFile": "פתיחת TopoJSON או GeoJSON",
+  "changeFile": "החלפת קובץ",
+  "dropHint": "או גררו לכאן קובץ להמרה",
+  "example": "טעינת דוגמת TopoJSON",
+  "privacy": "הקובץ נשאר בדפדפן שלכם.",
+  "reading": "הקובץ עובר המרה…",
+  "invalid": "לא ניתן לקרוא את הקובץ. בחרו קובץ TopoJSON או GeoJSON שלם.",
+  "empty": "אין בקובץ ה־TopoJSON הזה אובייקטים עם שם שאפשר לייצא.",
+  "object": "אובייקט לייצוא",
+  "all": "כל האובייקטים",
+  "features": "ישויות גאוגרפיות",
+  "preview": "בתצוגה המקדימה במפה מוצגות {shown} ישויות מתוך {total}.",
+  "map": "תצוגה מקדימה של ההמרה במפה",
+  "fit": "התאמת המפה לנתונים",
+  "zoomIn": "התקרבות",
+  "zoomOut": "התרחקות",
+  "downloadGeojson": "הורדת GeoJSON",
+  "downloadTopojson": "הורדת TopoJSON"
+}

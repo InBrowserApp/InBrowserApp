@@ -50602,6 +50602,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "topojson-geojson-converter",
+    language: "ar",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "de",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "en",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "es",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "fr",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "he",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "hi",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "id",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "it",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "ja",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "ko",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "ms",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "nl",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "no",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "pl",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "pt",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "ru",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "sv",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "th",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "tr",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "vi",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "topojson-geojson-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "torrent-downloader",
     language: "ar",
   },

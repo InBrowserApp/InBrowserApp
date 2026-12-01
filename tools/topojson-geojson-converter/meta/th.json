@@ -1,0 +1,4 @@
+{
+  "name": "ตัวแปลง TopoJSON และ GeoJSON",
+  "description": "แปลง TopoJSON เป็น GeoJSON และสร้าง TopoJSON ที่มีขอบเขตร่วมจาก GeoJSON เลือกออบเจ็กต์ ดูตัวอย่างฟีเจอร์ และดาวน์โหลดผลในเบราว์เซอร์"
+}

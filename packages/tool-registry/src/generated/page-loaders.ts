@@ -691,6 +691,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   tldr: () => import("@tool/tldr/page"),
   "toml-to-json-converter": () => import("@tool/toml-to-json-converter/page"),
   "toml-to-yaml-converter": () => import("@tool/toml-to-yaml-converter/page"),
+  "topojson-geojson-converter": () =>
+    import("@tool/topojson-geojson-converter/page"),
   "torrent-downloader": () => import("@tool/torrent-downloader/page"),
   "torrent-file-viewer": () => import("@tool/torrent-file-viewer/page"),
   "transparent-image-trimmer": () =>

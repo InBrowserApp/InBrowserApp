@@ -1,0 +1,4 @@
+{
+  "name": "TopoJSON と GeoJSON の相互変換",
+  "description": "TopoJSON を GeoJSON に変換したり、GeoJSON から境界を共有する TopoJSON を作成したりできます。オブジェクトを選び、地物を確認して、結果をブラウザーからダウンロードできます。"
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Åpne TopoJSON eller GeoJSON",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp en fil her for å konvertere den",
+  "example": "Prøv et TopoJSON-eksempel",
+  "privacy": "Filen blir værende i nettleseren.",
+  "reading": "Konverterer filen …",
+  "invalid": "Kunne ikke lese filen. Velg en komplett TopoJSON- eller GeoJSON-fil.",
+  "empty": "Denne TopoJSON-filen har ingen navngitte objekter å eksportere.",
+  "object": "Objekt som skal eksporteres",
+  "all": "Alle objekter",
+  "features": "Objekter",
+  "preview": "Kartet viser {shown} av {total} objekter.",
+  "map": "Kartvisning av konverteringen",
+  "fit": "Tilpass kartutsnittet",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut",
+  "downloadGeojson": "Last ned GeoJSON",
+  "downloadTopojson": "Last ned TopoJSON"
+}

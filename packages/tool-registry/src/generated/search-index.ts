@@ -70403,6 +70403,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "topojson-geojson-converter",
+    category: "geo",
+    secondaryCategories: ["json"],
+    icon: "arrow-left-right",
+    tags: [
+      "topojson",
+      "geojson",
+      "converter",
+      "topology",
+      "shared arcs",
+      "gis",
+      "vector",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل TopoJSON وGeoJSON",
+        description:
+          "حوّل TopoJSON إلى GeoJSON، أو أنشئ ملف TopoJSON بحدود مشتركة من GeoJSON. اختر الكائنات وعاين المعالم ونزّل النتيجة من متصفحك.",
+      },
+      de: {
+        name: "Konverter für TopoJSON und GeoJSON",
+        description:
+          "Wandle TopoJSON in GeoJSON um und erstelle aus GeoJSON eine TopoJSON-Datei mit gemeinsamen Grenzen. Wähle Objekte aus, prüfe die Vorschau und lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "TopoJSON & GeoJSON Converter",
+        description:
+          "Convert TopoJSON to GeoJSON and build TopoJSON with shared boundaries from GeoJSON. Select objects, preview features, and download the result in your browser.",
+      },
+      es: {
+        name: "Conversor de TopoJSON y GeoJSON",
+        description:
+          "Convierte TopoJSON a GeoJSON o crea un TopoJSON con límites compartidos a partir de GeoJSON. Elige los objetos, previsualiza las entidades y descarga el resultado en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur TopoJSON et GeoJSON",
+        description:
+          "Convertissez du TopoJSON en GeoJSON, ou créez du TopoJSON avec des limites communes à partir de GeoJSON. Sélectionnez les objets, prévisualisez les entités et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר TopoJSON ו־GeoJSON",
+        description:
+          "המירו TopoJSON ל־GeoJSON או צרו מ־GeoJSON קובץ TopoJSON עם גבולות משותפים. בחרו אובייקטים, בדקו ישויות בתצוגה מקדימה והורידו את התוצאה מהדפדפן.",
+      },
+      hi: {
+        name: "TopoJSON और GeoJSON कन्वर्टर",
+        description:
+          "TopoJSON को GeoJSON में बदलें या GeoJSON से साझा सीमाओं वाली TopoJSON फ़ाइल बनाएँ। ऑब्जेक्ट चुनें, फ़ीचर का पूर्वावलोकन देखें और नतीजा ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter TopoJSON dan GeoJSON",
+        description:
+          "Konversi TopoJSON ke GeoJSON atau buat TopoJSON dengan batas bersama dari GeoJSON. Pilih objek, lihat pratinjau fitur, lalu unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Convertitore TopoJSON e GeoJSON",
+        description:
+          "Converti TopoJSON in GeoJSON o crea TopoJSON con confini condivisi a partire da GeoJSON. Seleziona gli oggetti, visualizza gli elementi e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "TopoJSON と GeoJSON の相互変換",
+        description:
+          "TopoJSON を GeoJSON に変換したり、GeoJSON から境界を共有する TopoJSON を作成したりできます。オブジェクトを選び、地物を確認して、結果をブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "TopoJSON과 GeoJSON 변환기",
+        description:
+          "TopoJSON을 GeoJSON으로 변환하거나 GeoJSON에서 경계를 공유하는 TopoJSON을 만드세요. 객체를 선택하고 피처를 미리 본 뒤 결과를 브라우저에서 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar TopoJSON dan GeoJSON",
+        description:
+          "Tukar TopoJSON kepada GeoJSON dan bina TopoJSON dengan sempadan bersama daripada GeoJSON. Pilih objek, pratonton ciri dan muat turun hasil dalam pelayar.",
+      },
+      nl: {
+        name: "TopoJSON- en GeoJSON-converter",
+        description:
+          "Zet TopoJSON om naar GeoJSON en maak van GeoJSON een TopoJSON-bestand met gedeelde grenzen. Selecteer objecten, bekijk ze op de kaart en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Konvertering mellom TopoJSON og GeoJSON",
+        description:
+          "Konverter TopoJSON til GeoJSON og lag en TopoJSON-topologi med felles grenser fra GeoJSON. Velg objekter, se dem på kartet og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter TopoJSON i GeoJSON",
+        description:
+          "Konwertuj TopoJSON na GeoJSON lub utwórz TopoJSON ze wspólnymi granicami na podstawie GeoJSON. Wybierz obiekty, sprawdź podgląd i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de TopoJSON e GeoJSON",
+        description:
+          "Converta TopoJSON para GeoJSON ou gere um TopoJSON com limites compartilhados a partir de GeoJSON. Selecione os objetos, veja a prévia das feições e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Конвертер TopoJSON и GeoJSON",
+        description:
+          "Конвертируйте TopoJSON в GeoJSON или создавайте TopoJSON с общими границами из GeoJSON. Выбирайте объекты, проверяйте их на карте и скачивайте результат в браузере.",
+      },
+      sv: {
+        name: "Konverterare för TopoJSON och GeoJSON",
+        description:
+          "Konvertera TopoJSON till GeoJSON och skapa en TopoJSON-topologi med gemensamma gränser från GeoJSON. Välj objekt, se dem på kartan och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ตัวแปลง TopoJSON และ GeoJSON",
+        description:
+          "แปลง TopoJSON เป็น GeoJSON และสร้าง TopoJSON ที่มีขอบเขตร่วมจาก GeoJSON เลือกออบเจ็กต์ ดูตัวอย่างฟีเจอร์ และดาวน์โหลดผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "TopoJSON ve GeoJSON Dönüştürücü",
+        description:
+          "TopoJSON'u GeoJSON'a dönüştürün veya GeoJSON'dan ortak sınırlar kullanan bir TopoJSON dosyası oluşturun. Nesneleri seçin, detayları önizleyin ve sonucu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi TopoJSON và GeoJSON",
+        description:
+          "Chuyển TopoJSON sang GeoJSON và tạo TopoJSON có ranh giới chung từ GeoJSON. Chọn đối tượng, xem trước và tải kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "TopoJSON 与 GeoJSON 转换器",
+        description:
+          "将 TopoJSON 转换为 GeoJSON，或从 GeoJSON 生成具有共享边界的 TopoJSON。在浏览器中选择对象、预览要素并下载结果。",
+      },
+      "zh-TW": {
+        name: "TopoJSON 與 GeoJSON 轉換器",
+        description:
+          "將 TopoJSON 轉換為 GeoJSON，或從 GeoJSON 建立具有共用邊界的 TopoJSON。在瀏覽器中選擇物件、預覽圖徵並下載結果。",
+      },
+    },
+  },
+  {
     slug: "torrent-downloader",
     category: "network",
     icon: "download",
