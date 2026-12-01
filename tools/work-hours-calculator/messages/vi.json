@@ -1,0 +1,18 @@
+{
+  "timesheet": "Bảng chấm công tuần",
+  "example": "Dùng dữ liệu mẫu",
+  "clear": "Xóa dữ liệu tuần",
+  "day": "Ngày",
+  "start": "Giờ vào",
+  "end": "Giờ ra",
+  "breakMinutes": "Nghỉ không lương (phút)",
+  "worked": "Giờ làm",
+  "nextDay": "Hôm sau",
+  "missingTime": "Nhập cả giờ vào và giờ ra.",
+  "invalidBreak": "Nhập thời gian nghỉ bằng số phút nguyên.",
+  "breakTooLong": "Thời gian nghỉ dài hơn ca làm.",
+  "weeklyTotal": "Tổng giờ trong tuần",
+  "decimalHours": "Giờ thập phân",
+  "pendingTotal": "Điền đủ hoặc sửa các dòng được đánh dấu để xem tổng giờ trong tuần.",
+  "download": "Tải CSV"
+}

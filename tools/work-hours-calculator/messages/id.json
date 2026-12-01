@@ -1,0 +1,18 @@
+{
+  "timesheet": "Lembar waktu kerja mingguan",
+  "example": "Gunakan contoh",
+  "clear": "Hapus data minggu ini",
+  "day": "Hari",
+  "start": "Jam masuk",
+  "end": "Jam pulang",
+  "breakMinutes": "Istirahat tanpa upah (mnt)",
+  "worked": "Jam kerja",
+  "nextDay": "Hari berikutnya",
+  "missingTime": "Masukkan jam masuk dan jam pulang.",
+  "invalidBreak": "Masukkan waktu istirahat dalam menit bulat.",
+  "breakTooLong": "Waktu istirahat lebih lama daripada durasi sif.",
+  "weeklyTotal": "Total mingguan",
+  "decimalHours": "Jam desimal",
+  "pendingTotal": "Lengkapi atau perbaiki baris yang ditandai untuk melihat total mingguan.",
+  "download": "Unduh CSV"
+}

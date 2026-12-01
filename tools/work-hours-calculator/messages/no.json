@@ -1,0 +1,18 @@
+{
+  "timesheet": "Ukentlig timeliste",
+  "example": "Last inn eksempel",
+  "clear": "Tøm uken",
+  "day": "Dag",
+  "start": "Starttid",
+  "end": "Sluttid",
+  "breakMinutes": "Ubetalt pause (min)",
+  "worked": "Arbeidstid",
+  "nextDay": "Neste dag",
+  "missingTime": "Oppgi både starttid og sluttid.",
+  "invalidBreak": "Oppgi pausen i hele minutter.",
+  "breakTooLong": "Pausen varer lenger enn vakten.",
+  "weeklyTotal": "Ukessum",
+  "decimalHours": "Timer i desimalform",
+  "pendingTotal": "Fyll ut eller rett de merkede radene for å se ukessummen.",
+  "download": "Last ned CSV"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for arbeidstid",
+  "description": "Regn ut arbeidstiden per dag og uke ut fra starttid, sluttid og ubetalte pauser. Se timene i desimalform og last ned timelisten som CSV."
+}

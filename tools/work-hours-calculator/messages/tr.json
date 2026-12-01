@@ -1,0 +1,18 @@
+{
+  "timesheet": "Haftalık çalışma çizelgesi",
+  "example": "Örnek yükle",
+  "clear": "Haftayı temizle",
+  "day": "Gün",
+  "start": "Başlangıç saati",
+  "end": "Bitiş saati",
+  "breakMinutes": "Ücretsiz mola (dk)",
+  "worked": "Çalışma süresi",
+  "nextDay": "Ertesi gün",
+  "missingTime": "Başlangıç ve bitiş saatlerini girin.",
+  "invalidBreak": "Mola süresini tam dakika olarak girin.",
+  "breakTooLong": "Mola süresi vardiya süresinden uzun.",
+  "weeklyTotal": "Haftalık toplam",
+  "decimalHours": "Ondalık saat",
+  "pendingTotal": "Haftalık toplamı görmek için işaretli satırları tamamlayın veya düzeltin.",
+  "download": "CSV indir"
+}

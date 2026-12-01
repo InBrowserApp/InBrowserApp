@@ -1,0 +1,18 @@
+{
+  "timesheet": "Urenstaat per week",
+  "example": "Voorbeeld laden",
+  "clear": "Week wissen",
+  "day": "Dag",
+  "start": "Begintijd",
+  "end": "Eindtijd",
+  "breakMinutes": "Onbetaalde pauze (min.)",
+  "worked": "Gewerkte uren",
+  "nextDay": "Volgende dag",
+  "missingTime": "Vul de begin- en eindtijd in.",
+  "invalidBreak": "Vul de pauzeduur in hele minuten in.",
+  "breakTooLong": "De pauze duurt langer dan de dienst.",
+  "weeklyTotal": "Weektotaal",
+  "decimalHours": "Uren in decimalen",
+  "pendingTotal": "Vul de gemarkeerde rijen aan of corrigeer ze om het weektotaal te zien.",
+  "download": "CSV downloaden"
+}

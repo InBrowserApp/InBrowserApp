@@ -1,0 +1,18 @@
+{
+  "timesheet": "주간 근무시간표",
+  "example": "예시 불러오기",
+  "clear": "이번 주 지우기",
+  "day": "요일",
+  "start": "출근 시각",
+  "end": "퇴근 시각",
+  "breakMinutes": "무급 휴게시간(분)",
+  "worked": "근무시간",
+  "nextDay": "다음 날",
+  "missingTime": "출근 시각과 퇴근 시각을 모두 입력하세요.",
+  "invalidBreak": "휴게시간은 정수 분으로 입력하세요.",
+  "breakTooLong": "휴게시간이 근무 시간보다 깁니다.",
+  "weeklyTotal": "주간 합계",
+  "decimalHours": "소수 시간",
+  "pendingTotal": "주간 합계를 보려면 표시된 행을 완성하거나 수정하세요.",
+  "download": "CSV 다운로드"
+}

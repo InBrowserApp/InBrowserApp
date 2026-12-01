@@ -1,0 +1,18 @@
+{
+  "timesheet": "Tygodniowa karta czasu pracy",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść kartę",
+  "day": "Dzień",
+  "start": "Początek zmiany",
+  "end": "Koniec zmiany",
+  "breakMinutes": "Niepłatna przerwa (min)",
+  "worked": "Czas pracy",
+  "nextDay": "Następnego dnia",
+  "missingTime": "Podaj godzinę rozpoczęcia i zakończenia zmiany.",
+  "invalidBreak": "Podaj długość przerwy w pełnych minutach.",
+  "breakTooLong": "Przerwa jest dłuższa niż zmiana.",
+  "weeklyTotal": "Razem w tygodniu",
+  "decimalHours": "Godziny dziesiętne",
+  "pendingTotal": "Uzupełnij lub popraw zaznaczone wiersze, aby zobaczyć sumę za tydzień.",
+  "download": "Pobierz CSV"
+}

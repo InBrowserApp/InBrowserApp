@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’heures de travail",
+  "description": "Calculez vos heures de travail par jour et par semaine à partir des heures d’arrivée, de départ et des pauses non rémunérées. Affichez le total en heures décimales et exportez le relevé en CSV."
+}

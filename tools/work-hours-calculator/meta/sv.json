@@ -1,0 +1,4 @@
+{
+  "name": "Arbetstidskalkylator",
+  "description": "Räkna ut arbetstiden per dag och vecka utifrån starttid, sluttid och obetalda raster. Se timmar i decimalform och ladda ner tidrapporten som CSV."
+}

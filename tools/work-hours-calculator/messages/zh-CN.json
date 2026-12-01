@@ -1,0 +1,18 @@
+{
+  "timesheet": "每周工时表",
+  "example": "加载示例",
+  "clear": "清空本周",
+  "day": "星期",
+  "start": "上班时间",
+  "end": "下班时间",
+  "breakMinutes": "无薪休息（分钟）",
+  "worked": "工作时长",
+  "nextDay": "次日",
+  "missingTime": "请同时输入上班和下班时间。",
+  "invalidBreak": "请输入整数分钟的休息时间。",
+  "breakTooLong": "休息时间超过了班次时长。",
+  "weeklyTotal": "本周合计",
+  "decimalHours": "小数工时",
+  "pendingTotal": "请填写或更正标出的行，以查看每周合计。",
+  "download": "下载 CSV"
+}

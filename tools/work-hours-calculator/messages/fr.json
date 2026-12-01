@@ -1,0 +1,18 @@
+{
+  "timesheet": "Relevé hebdomadaire",
+  "example": "Charger un exemple",
+  "clear": "Effacer la semaine",
+  "day": "Jour",
+  "start": "Heure d’arrivée",
+  "end": "Heure de départ",
+  "breakMinutes": "Pause non payée (min)",
+  "worked": "Heures travaillées",
+  "nextDay": "Lendemain",
+  "missingTime": "Saisissez les heures d’arrivée et de départ.",
+  "invalidBreak": "Saisissez la durée de la pause en minutes entières.",
+  "breakTooLong": "La pause dure plus longtemps que la plage de travail.",
+  "weeklyTotal": "Total de la semaine",
+  "decimalHours": "Heures décimales",
+  "pendingTotal": "Complétez ou corrigez les lignes signalées pour afficher le total de la semaine.",
+  "download": "Télécharger le CSV"
+}

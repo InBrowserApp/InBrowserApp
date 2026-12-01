@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator czasu pracy",
+  "description": "Oblicz dzienny i tygodniowy czas pracy na podstawie godzin rozpoczęcia i zakończenia zmian oraz niepłatnych przerw. Sprawdź wynik w godzinach dziesiętnych i pobierz kartę czasu pracy w formacie CSV."
+}

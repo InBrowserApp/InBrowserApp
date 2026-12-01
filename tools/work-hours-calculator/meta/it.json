@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di ore lavorate",
+  "description": "Calcola le ore lavorate al giorno e alla settimana dagli orari di entrata e uscita e dalle pause non retribuite. Ottieni il totale in ore decimali e scarica il registro in CSV."
+}
