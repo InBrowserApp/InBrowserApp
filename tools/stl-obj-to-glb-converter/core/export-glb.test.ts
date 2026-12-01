@@ -7,6 +7,7 @@ import {
   Mesh,
   MeshPhongMaterial,
   MeshStandardMaterial,
+  Texture,
   Vector3,
 } from "three"
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js"
@@ -50,11 +51,17 @@ test("retains OBJ groups, material names and colors without mutating the model",
   })
   const geometry = triangle()
   geometry.addGroup(0, 3, 0)
+  geometry.setAttribute("uv", new Float32BufferAttribute([0, 0, 1, 0, 0, 1], 2))
   const first = new Mesh(geometry, [color])
   first.name = "Side"
   const second = new Mesh(triangle(), color)
   second.name = "Cap"
-  model.add(first, second)
+  const withoutUv = new Mesh(
+    triangle(),
+    new MeshPhongMaterial({ color: 0x446688, map: new Texture() })
+  )
+  withoutUv.name = "WithoutUV"
+  model.add(first, second, withoutUv)
   const file = await exportGlb(model, 1, "y")
   const { scene } = await new GLTFLoader().parseAsync(
     await file.arrayBuffer(),
@@ -68,6 +75,12 @@ test("retains OBJ groups, material names and colors without mutating the model",
   expect(material.transparent).toBe(true)
   expect(material.side).toBe(DoubleSide)
   expect(scene.getObjectByName("Cap")).toBeDefined()
+  expect(
+    (
+      (scene.getObjectByName("WithoutUV") as Mesh)
+        .material as MeshStandardMaterial
+    ).map
+  ).toBeNull()
   expect(new Box3().setFromObject(scene).min.y).toBeCloseTo(20)
   expect(first.material[0]).toBe(color)
 })

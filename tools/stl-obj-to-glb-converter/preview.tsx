@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { ScanLine } from "@workspace/ui/icons"
-import type { OpenModel } from "@workspace/ui/model-viewer-loader"
 import type { createModelViewport } from "@workspace/ui/model-viewport"
 import type English from "./messages/en.json"
 
@@ -16,39 +15,45 @@ export function Preview({
 }) {
   const host = useRef<HTMLDivElement>(null)
   const viewport = useRef<ReturnType<typeof createModelViewport>>(null)
-  const [failed, setFailed] = useState(false)
+  const [failed, setFailed] = useState<Blob>()
 
   useEffect(() => {
     const controller = new AbortController()
-    let model: OpenModel | undefined
+    let release: (() => void) | undefined
     async function open() {
       const [{ loadModel }, { createModelViewport }] = await Promise.all([
         import("@workspace/ui/model-viewer-loader"),
         import("@workspace/ui/model-viewport"),
       ])
-      model = await loadModel(
+      const model = await loadModel(
         [new File([glb], name, { type: glb.type })],
         "gltf",
         controller.signal
       )
-      if (controller.signal.aborted) {
+      try {
+        controller.signal.throwIfAborted()
+        const view = createModelViewport(host.current!, model)
+        viewport.current = view
+        release = () => {
+          view.dispose()
+          model.dispose()
+        }
+      } catch (error) {
         model.dispose()
-        return
+        throw error
       }
-      viewport.current = createModelViewport(host.current!, model)
     }
     void open().catch(() => {
-      if (!controller.signal.aborted) setFailed(true)
+      if (!controller.signal.aborted) setFailed(glb)
     })
     return () => {
       controller.abort()
-      viewport.current?.dispose()
+      release?.()
       viewport.current = null
-      model?.dispose()
     }
   }, [glb, name])
 
-  if (failed)
+  if (failed === glb)
     return <p className="text-sm text-muted-foreground">{m.previewFailed}</p>
 
   return (

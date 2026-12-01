@@ -11,22 +11,24 @@ export async function exportGlb(
   assembly.scale.setScalar(metersPerUnit)
   if (up === "z") assembly.rotation.x = -Math.PI / 2
 
-  const materials = new Map<MeshPhongMaterial, MeshStandardMaterial>()
-  function convertMaterial(material: Material) {
+  const materials = new Map<string, MeshStandardMaterial>()
+  function convertMaterial(material: Material, hasUv: boolean) {
     if (!(material instanceof MeshPhongMaterial)) return material
-    const cached = materials.get(material)
+    const map = hasUv ? material.map : null
+    const key = `${material.uuid}:${Boolean(map)}`
+    const cached = materials.get(key)
     if (cached) return cached
     const standard = new MeshStandardMaterial({
       name: material.name,
       color: material.color,
-      map: material.map,
+      map,
       vertexColors: material.vertexColors,
       opacity: material.opacity,
       transparent: material.transparent,
       side: material.side,
       roughness: 0.8,
     })
-    materials.set(material, standard)
+    materials.set(key, standard)
     return standard
   }
 
@@ -34,9 +36,10 @@ export async function exportGlb(
   model.traverse((node) => {
     const mesh = node as Mesh
     if (!mesh.isMesh) return
+    const hasUv = mesh.geometry.hasAttribute("uv")
     mesh.material = Array.isArray(mesh.material)
-      ? mesh.material.map(convertMaterial)
-      : convertMaterial(mesh.material)
+      ? mesh.material.map((material) => convertMaterial(material, hasUv))
+      : convertMaterial(mesh.material, hasUv)
   })
   assembly.add(model)
 

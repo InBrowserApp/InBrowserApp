@@ -12,12 +12,13 @@ import {
   modelDefaults,
 } from "./conversion-options"
 import { Preview } from "./preview"
+import type { ChangeEvent } from "react"
 import type { Selection } from "./conversion-options"
 import type { convert } from "./convert"
 import type English from "./messages/en.json"
 
 type Result = Awaited<ReturnType<typeof convert>>
-type InputError = "noModel" | "failed"
+type InputStatus = "loadingSample" | "noModel" | "failed"
 
 const assetExtensions = /\.(mtl|png|jpe?g|webp)$/i
 const modelExtensions = /\.(stl|obj)$/i
@@ -28,15 +29,17 @@ export default function Client({ messages: m }: { messages: typeof English }) {
     selection: Selection
     result: Result | null
   }>()
-  const [inputError, setInputError] = useState<InputError>()
-  const [loadingSample, setLoadingSample] = useState(false)
+  const [inputStatus, setInputStatus] = useState<InputStatus>()
   const sampleRequest = useRef(0)
   const folder = useRef<HTMLInputElement>(null)
   const assets = useRef<HTMLInputElement>(null)
   const model = selection?.models[selection.index]
+  const acceptsAssets = model !== undefined && !isStl(model)
   const result =
     completed?.selection === selection ? completed?.result : undefined
-  const working = loadingSample || (selection && result === undefined)
+  const working =
+    inputStatus === "loadingSample" || (selection && result === undefined)
+  const inputError = inputStatus === "loadingSample" ? undefined : inputStatus
   const error = inputError ?? (result === null ? "failed" : undefined)
 
   useEffect(() => {
@@ -63,8 +66,7 @@ export default function Client({ messages: m }: { messages: typeof English }) {
   function openFiles(files: File[]) {
     if (!files.length) return
     sampleRequest.current++
-    setLoadingSample(false)
-    setInputError(undefined)
+    setInputStatus(undefined)
     const models = files.filter((file) => modelExtensions.test(file.name))
     const companions = files.filter((file) => assetExtensions.test(file.name))
     if (models.length) {
@@ -74,22 +76,26 @@ export default function Client({ messages: m }: { messages: typeof English }) {
         assets: companions,
         ...modelDefaults(models[0]!),
       })
-    } else if (selection && model && !isStl(model)) {
+    } else if (!selection) {
+      setInputStatus("noModel")
+    } else if (acceptsAssets && companions.length) {
       const merged = new Map(
         selection.assets.map((file) => [filePath(file), file])
       )
       for (const file of companions) merged.set(filePath(file), file)
-      if (companions.length)
-        setSelection({ ...selection, assets: [...merged.values()] })
-    } else if (!selection) {
-      setInputError("noModel")
+      setSelection({ ...selection, assets: [...merged.values()] })
     }
+  }
+
+  function pickFiles(event: ChangeEvent<HTMLInputElement>) {
+    const input = event.currentTarget
+    openFiles(Array.from(input.files ?? []))
+    input.value = ""
   }
 
   async function sample(format: "stl" | "obj") {
     const request = ++sampleRequest.current
-    setInputError(undefined)
-    setLoadingSample(true)
+    setInputStatus("loadingSample")
     try {
       const files =
         format === "stl"
@@ -101,10 +107,7 @@ export default function Client({ messages: m }: { messages: typeof English }) {
           : await (await import("./sample")).texturedExample()
       if (sampleRequest.current === request) openFiles(files)
     } catch {
-      if (sampleRequest.current === request) {
-        setInputError("failed")
-        setLoadingSample(false)
-      }
+      if (sampleRequest.current === request) setInputStatus("failed")
     }
   }
 
@@ -124,10 +127,7 @@ export default function Client({ messages: m }: { messages: typeof English }) {
         type="file"
         multiple
         {...{ webkitdirectory: "" }}
-        onChange={(event) => {
-          openFiles(Array.from(event.currentTarget.files ?? []))
-          event.currentTarget.value = ""
-        }}
+        onChange={pickFiles}
       />
       <input
         ref={assets}
@@ -135,10 +135,7 @@ export default function Client({ messages: m }: { messages: typeof English }) {
         type="file"
         multiple
         accept=".mtl,.png,.jpg,.jpeg,.webp"
-        onChange={(event) => {
-          openFiles(Array.from(event.currentTarget.files ?? []))
-          event.currentTarget.value = ""
-        }}
+        onChange={pickFiles}
       />
       <div className="flex flex-wrap gap-2">
         <Button
@@ -170,7 +167,7 @@ export default function Client({ messages: m }: { messages: typeof English }) {
             </Button>
           </>
         )}
-        {model && !isStl(model) && (
+        {acceptsAssets && (
           <Button
             type="button"
             variant="outline"
@@ -218,7 +215,7 @@ export default function Client({ messages: m }: { messages: typeof English }) {
               </AlertDescription>
             </Alert>
           )}
-          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border p-3">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border p-3 max-sm:[&>a]:min-h-11">
             <div className="min-w-0">
               <p role="status" className="text-xs text-muted-foreground">
                 {m.output}
