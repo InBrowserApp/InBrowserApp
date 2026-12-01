@@ -1,0 +1,4 @@
+{
+  "name": "Minificador de HTML, CSS y JavaScript",
+  "description": "Minifica HTML, CSS o JavaScript en tu navegador. Pega el código o abre un archivo local, compara los tamaños en UTF-8 y copia o descarga el resultado minificado."
+}

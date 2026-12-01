@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "أداة تصغير شيفرات HTML وCSS وJavaScript",
+    slug: "code-minifier",
+  },
+  {
+    category: "developer",
     name: "مولّد لقطات شاشة الكود",
     slug: "code-screenshot-generator",
   },

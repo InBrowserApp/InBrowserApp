@@ -1,0 +1,23 @@
+{
+  "language": "코드 형식",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "소스 코드",
+  "output": "압축된 코드",
+  "sourceHint": "코드를 붙여 넣거나 로컬 파일을 여세요.",
+  "empty": "소스 코드를 압축하면 결과가 여기에 표시됩니다.",
+  "openFile": "파일 열기",
+  "useSample": "예제 사용",
+  "minify": "압축",
+  "working": "압축 중…",
+  "fileError": "파일을 읽을 수 없습니다. 다시 시도하거나 내용을 붙여 넣으세요.",
+  "minifyError": "코드를 압축할 수 없습니다. 선택한 형식과 구문을 확인하세요.",
+  "copy": "코드 복사",
+  "copied": "복사됨",
+  "download": "다운로드",
+  "originalSize": "원본",
+  "minifiedSize": "압축 후",
+  "reduction": "크기 감소율",
+  "bytes": "{size}바이트"
+}

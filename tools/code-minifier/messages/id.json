@@ -1,0 +1,23 @@
+{
+  "language": "Format kode",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "Kode sumber",
+  "output": "Kode hasil minifikasi",
+  "sourceHint": "Tempel kode atau buka file lokal.",
+  "empty": "Jalankan minifikasi untuk melihat hasilnya di sini.",
+  "openFile": "Buka file",
+  "useSample": "Gunakan contoh",
+  "minify": "Minifikasi",
+  "working": "Meminifikasi…",
+  "fileError": "File tidak dapat dibaca. Coba lagi atau tempel isinya.",
+  "minifyError": "Kode tidak dapat diminifikasi. Periksa format yang dipilih dan sintaks kode.",
+  "copy": "Salin kode",
+  "copied": "Disalin",
+  "download": "Unduh",
+  "originalSize": "Ukuran awal",
+  "minifiedSize": "Setelah minifikasi",
+  "reduction": "Pengurangan ukuran",
+  "bytes": "{size} byte"
+}

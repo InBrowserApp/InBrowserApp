@@ -8926,6 +8926,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "code-minifier",
+    language: "ar",
+  },
+  {
+    slug: "code-minifier",
+    language: "de",
+  },
+  {
+    slug: "code-minifier",
+    language: "en",
+  },
+  {
+    slug: "code-minifier",
+    language: "es",
+  },
+  {
+    slug: "code-minifier",
+    language: "fr",
+  },
+  {
+    slug: "code-minifier",
+    language: "he",
+  },
+  {
+    slug: "code-minifier",
+    language: "hi",
+  },
+  {
+    slug: "code-minifier",
+    language: "id",
+  },
+  {
+    slug: "code-minifier",
+    language: "it",
+  },
+  {
+    slug: "code-minifier",
+    language: "ja",
+  },
+  {
+    slug: "code-minifier",
+    language: "ko",
+  },
+  {
+    slug: "code-minifier",
+    language: "ms",
+  },
+  {
+    slug: "code-minifier",
+    language: "nl",
+  },
+  {
+    slug: "code-minifier",
+    language: "no",
+  },
+  {
+    slug: "code-minifier",
+    language: "pl",
+  },
+  {
+    slug: "code-minifier",
+    language: "pt",
+  },
+  {
+    slug: "code-minifier",
+    language: "ru",
+  },
+  {
+    slug: "code-minifier",
+    language: "sv",
+  },
+  {
+    slug: "code-minifier",
+    language: "th",
+  },
+  {
+    slug: "code-minifier",
+    language: "tr",
+  },
+  {
+    slug: "code-minifier",
+    language: "vi",
+  },
+  {
+    slug: "code-minifier",
+    language: "zh-CN",
+  },
+  {
+    slug: "code-minifier",
+    language: "zh-TW",
+  },
+  {
     slug: "code-screenshot-generator",
     language: "ar",
   },

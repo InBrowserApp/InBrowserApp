@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Minifier für HTML, CSS und JavaScript",
+    slug: "code-minifier",
+  },
+  {
+    category: "developer",
     name: "Code-Screenshot-Generator",
     slug: "code-screenshot-generator",
   },

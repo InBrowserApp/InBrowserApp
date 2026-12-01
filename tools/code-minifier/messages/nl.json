@@ -1,0 +1,23 @@
+{
+  "language": "Codeformaat",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "Broncode",
+  "output": "Geminificeerde code",
+  "sourceHint": "Plak code of open een lokaal bestand.",
+  "empty": "Minificeer je broncode om hier het resultaat te zien.",
+  "openFile": "Bestand openen",
+  "useSample": "Voorbeeld openen",
+  "minify": "Minificeren",
+  "working": "Bezig met minificeren…",
+  "fileError": "Het bestand kon niet worden gelezen. Probeer het opnieuw of plak de inhoud.",
+  "minifyError": "De code kon niet worden geminificeerd. Controleer het gekozen formaat en de syntaxis.",
+  "copy": "Code kopiëren",
+  "copied": "Gekopieerd",
+  "download": "Downloaden",
+  "originalSize": "Origineel",
+  "minifiedSize": "Na minificatie",
+  "reduction": "Verkleining",
+  "bytes": "{size} bytes"
+}

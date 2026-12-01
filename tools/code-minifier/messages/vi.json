@@ -1,0 +1,23 @@
+{
+  "language": "Định dạng mã",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "Mã nguồn",
+  "output": "Mã đã rút gọn",
+  "sourceHint": "Dán mã hoặc mở tệp trên máy.",
+  "empty": "Rút gọn mã nguồn để xem kết quả tại đây.",
+  "openFile": "Mở tệp",
+  "useSample": "Dùng mẫu",
+  "minify": "Rút gọn",
+  "working": "Đang rút gọn…",
+  "fileError": "Không thể đọc tệp. Hãy thử lại hoặc dán nội dung tệp.",
+  "minifyError": "Không thể rút gọn mã. Hãy kiểm tra định dạng đã chọn và cú pháp.",
+  "copy": "Sao chép mã",
+  "copied": "Đã sao chép",
+  "download": "Tải xuống",
+  "originalSize": "Ban đầu",
+  "minifiedSize": "Đã rút gọn",
+  "reduction": "Mức giảm kích thước",
+  "bytes": "{size} byte"
+}
