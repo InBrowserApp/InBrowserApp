@@ -138,6 +138,7 @@ function trackName(track: Track) {
 }
 
 function splitChannels(track: Track, ppqn: number) {
+  const fileMetadata = new Set(["portPrefix", "sequenceNumber", "smpteOffset"])
   const channels = new Set<number>()
   for (const { event } of track.events) {
     const value = channel(event)
@@ -158,7 +159,12 @@ function splitChannels(track: Track, ppqn: number) {
           prefix = undefined
           return current === value
         }
-        return isTiming(item) || prefix === undefined || prefix === value
+        return (
+          isTiming(item) ||
+          fileMetadata.has(event.type) ||
+          prefix === undefined ||
+          prefix === value
+        )
       })
       return {
         number: value + 1,

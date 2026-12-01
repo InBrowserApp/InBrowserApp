@@ -340,6 +340,7 @@ describe("split MIDI files", () => {
           [
             tempo(600_000),
             { type: "channelPrefix", deltaTime: 0, channel: 1 },
+            { type: "portPrefix", deltaTime: 0, port: 2 },
             { type: "instrumentName", deltaTime: 0, text: "Bass instrument" },
             tempo(650_000),
             noteOn(1, 48),
@@ -369,6 +370,11 @@ describe("split MIDI files", () => {
         (event) => event.type === "setTempo"
       )
     ).toHaveLength(2)
+    expect(
+      parseMidi(melody!.bytes).tracks[0]!.find(
+        (event) => event.type === "portPrefix"
+      )
+    ).toMatchObject({ port: 2 })
     expect(
       timed(parseMidi(melody!.bytes).tracks[0]!).find(
         (event) => event.type === "noteOn"
