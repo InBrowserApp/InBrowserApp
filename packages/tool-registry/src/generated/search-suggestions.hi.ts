@@ -749,6 +749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG से PDF कन्वर्टर",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG व्यूअर",
     slug: "dwg-viewer",
   },
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "FIT व्यूअर और GPX कन्वर्टर",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "फ़ॉन्ट सबसेट जनरेटर",
     slug: "font-subset-generator",
@@ -926,6 +936,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "TTF और OTF से WOFF2 फ़ॉन्ट कन्वर्टर",
     slug: "font-to-woff2",
+  },
+  {
+    category: "misc",
+    name: "भिन्न कैलकुलेटर",
+    slug: "fraction-calculator",
   },
   {
     category: "misc",
@@ -1166,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "ICS कैलेंडर मर्जर",
     slug: "ics-merger",
+  },
+  {
+    category: "image",
+    name: "आईडी फ़ोटो मेकर",
+    slug: "id-photo-maker",
   },
   {
     category: "3d-cad",
@@ -1416,6 +1436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML परिवर्तक",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "json",
+    name: "JSONL से CSV कन्वर्टर",
+    slug: "jsonl-to-csv-converter",
   },
   {
     category: "json",

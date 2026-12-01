@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Choisir un fichier DWG",
+  "changeFile": "Changer de fichier",
+  "dropHint": "ou déposez un dessin DWG ici",
+  "privacy": "Votre dessin reste sur votre appareil.",
+  "example": "Essayer un exemple",
+  "reading": "Lecture du dessin…",
+  "failed": "Impossible d’ouvrir ce fichier DWG. Essayez une autre copie ou enregistrez le dessin dans un nouveau fichier DWG depuis votre logiciel de CAO.",
+  "empty": "Aucune géométrie 2D visible n’a été trouvée dans l’espace objet.",
+  "preview": "Aperçu du dessin sur la page",
+  "paperSize": "Format de papier",
+  "letter": "Lettre US",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Le dessin est ajusté à une seule page.",
+  "download": "Télécharger le PDF",
+  "working": "Création du PDF…",
+  "saveFailed": "Impossible de créer le PDF. Réessayez de le télécharger."
+}

@@ -749,6 +749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "ממיר DWG ל־PDF",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "מציג DWG",
     slug: "dwg-viewer",
   },
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "מציג FIT וממיר ל־GPX",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "מחולל תת־קבוצות גופנים",
     slug: "font-subset-generator",
@@ -926,6 +936,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "ממיר גופני TTF ו-OTF ל-WOFF2",
     slug: "font-to-woff2",
+  },
+  {
+    category: "misc",
+    name: "מחשבון שברים",
+    slug: "fraction-calculator",
   },
   {
     category: "misc",
@@ -1166,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "מיזוג קובצי לוח שנה בפורמט ICS",
     slug: "ics-merger",
+  },
+  {
+    category: "image",
+    name: "הכנת תמונות פספורט ותעודה",
+    slug: "id-photo-maker",
   },
   {
     category: "3d-cad",
@@ -1416,6 +1436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "ממיר JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "json",
+    name: "ממיר JSONL ל־CSV",
+    slug: "jsonl-to-csv-converter",
   },
   {
     category: "json",

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Scegli file DWG",
+  "changeFile": "Cambia file",
+  "dropHint": "oppure trascina qui un disegno DWG",
+  "privacy": "Il disegno resta sul tuo dispositivo.",
+  "example": "Prova un esempio",
+  "reading": "Lettura del disegno…",
+  "failed": "Impossibile aprire il file DWG. Prova con un’altra copia o salva il disegno in un nuovo file DWG dal tuo programma CAD.",
+  "empty": "Nessuna geometria 2D visibile trovata nello spazio modello.",
+  "preview": "Anteprima del disegno sul foglio",
+  "paperSize": "Formato carta",
+  "letter": "Lettera USA",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Il disegno viene adattato a un solo foglio.",
+  "download": "Scarica PDF",
+  "working": "Creazione del PDF…",
+  "saveFailed": "Impossibile creare il PDF. Riprova a scaricarlo."
+}

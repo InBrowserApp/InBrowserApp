@@ -749,6 +749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "โปรแกรมแปลง DWG เป็น PDF",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมดู DWG",
     slug: "dwg-viewer",
   },
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "โปรแกรมดู FIT และแปลงเป็น GPX",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "เครื่องมือสร้างชุดย่อยฟอนต์",
     slug: "font-subset-generator",
@@ -926,6 +936,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "ตัวแปลงฟอนต์ TTF และ OTF เป็น WOFF2",
     slug: "font-to-woff2",
+  },
+  {
+    category: "misc",
+    name: "เครื่องคำนวณเศษส่วน",
+    slug: "fraction-calculator",
   },
   {
     category: "misc",
@@ -1166,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "รวมไฟล์ปฏิทิน ICS",
     slug: "ics-merger",
+  },
+  {
+    category: "image",
+    name: "ทำรูปติดบัตร",
+    slug: "id-photo-maker",
   },
   {
     category: "3d-cad",
@@ -1416,6 +1436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "ตัวแปลง JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "json",
+    name: "ตัวแปลง JSONL เป็น CSV",
+    slug: "jsonl-to-csv-converter",
   },
   {
     category: "json",

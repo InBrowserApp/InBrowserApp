@@ -749,6 +749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG 轉 PDF 轉換器",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG 檢視器",
     slug: "dwg-viewer",
   },
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "FIT 檢視器與 GPX 轉換器",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "字型子集產生器",
     slug: "font-subset-generator",
@@ -926,6 +936,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "TTF、OTF 轉 WOFF2",
     slug: "font-to-woff2",
+  },
+  {
+    category: "misc",
+    name: "分數計算機",
+    slug: "fraction-calculator",
   },
   {
     category: "misc",
@@ -1166,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "ICS 行事曆合併工具",
     slug: "ics-merger",
+  },
+  {
+    category: "image",
+    name: "證件照製作",
+    slug: "id-photo-maker",
   },
   {
     category: "3d-cad",
@@ -1416,6 +1436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON 轉 YAML 轉換器",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "json",
+    name: "JSONL 轉 CSV 轉換器",
+    slug: "jsonl-to-csv-converter",
   },
   {
     category: "json",

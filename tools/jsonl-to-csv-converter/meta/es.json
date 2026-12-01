@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de JSONL a CSV",
+  "description": "Convierte JSON Lines (.jsonl o .ndjson) a CSV en tu navegador. Pega los registros o abre un archivo para ver, copiar o descargar el CSV."
+}

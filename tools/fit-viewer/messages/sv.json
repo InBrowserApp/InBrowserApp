@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Öppna en FIT-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp den här",
+  "privacy": "Din FIT-fil stannar i webbläsaren.",
+  "example": "Prova ett exempel",
+  "map": "Karta med FIT-spår",
+  "fit": "Visa hela spåret",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut",
+  "loading": "Läser FIT-filen …",
+  "invalid": "Det gick inte att läsa FIT-filen. Välj en giltig aktivitets- eller banfil.",
+  "noGps": "Den här filen saknar GPS-punkter som kan visas på kartan eller exporteras till GPX.",
+  "download": "Ladda ned GPX",
+  "gpsPoints": "GPS-punkter",
+  "distance": "Registrerad sträcka",
+  "duration": "Tid med aktiv timer",
+  "heartRate": "Genomsnittspuls",
+  "beats": "{value} slag/min"
+}

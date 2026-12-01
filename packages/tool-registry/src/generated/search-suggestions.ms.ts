@@ -749,6 +749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Penukar DWG kepada PDF",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Pemapar DWG",
     slug: "dwg-viewer",
   },
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "Pemapar FIT dan Penukar GPX",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "Penjana Subset Fon",
     slug: "font-subset-generator",
@@ -926,6 +936,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Penukar TTF dan OTF kepada WOFF2",
     slug: "font-to-woff2",
+  },
+  {
+    category: "misc",
+    name: "Kalkulator Pecahan",
+    slug: "fraction-calculator",
   },
   {
     category: "misc",
@@ -1166,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Penggabung Kalendar ICS",
     slug: "ics-merger",
+  },
+  {
+    category: "image",
+    name: "Buat Gambar untuk Dokumen",
+    slug: "id-photo-maker",
   },
   {
     category: "3d-cad",
@@ -1416,6 +1436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Penukar JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "json",
+    name: "Penukar JSONL kepada CSV",
+    slug: "jsonl-to-csv-converter",
   },
   {
     category: "json",

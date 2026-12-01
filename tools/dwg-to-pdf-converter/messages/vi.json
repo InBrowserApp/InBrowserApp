@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Chọn tệp DWG",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả bản vẽ DWG vào đây",
+  "privacy": "Bản vẽ được giữ trên thiết bị của bạn.",
+  "example": "Thử ví dụ",
+  "reading": "Đang đọc bản vẽ…",
+  "failed": "Không mở được tệp DWG này. Hãy thử một bản sao khác hoặc lưu bản vẽ thành tệp DWG mới trong phần mềm CAD.",
+  "empty": "Không tìm thấy hình học 2D đang hiển thị trong không gian mô hình.",
+  "preview": "Xem trước bản vẽ trên giấy",
+  "paperSize": "Khổ giấy",
+  "letter": "Letter (Mỹ)",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Bản vẽ đã được điều chỉnh để vừa một trang.",
+  "download": "Tải xuống PDF",
+  "working": "Đang tạo PDF…",
+  "saveFailed": "Không tạo được PDF. Hãy thử tải xuống lại."
+}

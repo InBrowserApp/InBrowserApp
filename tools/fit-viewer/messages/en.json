@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Open a FIT file",
+  "changeFile": "Change file",
+  "dropHint": "or drop it here",
+  "privacy": "Your FIT file stays in your browser.",
+  "example": "Try an example",
+  "map": "FIT track map",
+  "fit": "Fit to track",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "loading": "Reading FIT file…",
+  "invalid": "Could not read this FIT file. Choose a valid activity or course file.",
+  "noGps": "This file has no GPS points to show on the map or export to GPX.",
+  "download": "Download GPX",
+  "gpsPoints": "GPS points",
+  "distance": "Recorded distance",
+  "duration": "Timer duration",
+  "heartRate": "Average heart rate",
+  "beats": "{value} bpm"
+}

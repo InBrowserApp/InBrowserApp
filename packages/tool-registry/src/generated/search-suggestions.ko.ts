@@ -749,6 +749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG PDF 변환기",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG 뷰어",
     slug: "dwg-viewer",
   },
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "FIT 뷰어 및 GPX 변환기",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "글꼴 서브셋 생성기",
     slug: "font-subset-generator",
@@ -926,6 +936,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "TTF·OTF를 WOFF2로 변환",
     slug: "font-to-woff2",
+  },
+  {
+    category: "misc",
+    name: "분수 계산기",
+    slug: "fraction-calculator",
   },
   {
     category: "misc",
@@ -1166,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "ICS 캘린더 합치기",
     slug: "ics-merger",
+  },
+  {
+    category: "image",
+    name: "증명사진 만들기",
+    slug: "id-photo-maker",
   },
   {
     category: "3d-cad",
@@ -1416,6 +1436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML 변환기",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "json",
+    name: "JSONL을 CSV로 변환",
+    slug: "jsonl-to-csv-converter",
   },
   {
     category: "json",

@@ -749,6 +749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Trình chuyển đổi DWG sang PDF",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Trình xem DWG",
     slug: "dwg-viewer",
   },
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "Trình xem FIT và chuyển đổi sang GPX",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "Trình tạo tập con phông chữ",
     slug: "font-subset-generator",
@@ -926,6 +936,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Chuyển đổi phông chữ TTF và OTF sang WOFF2",
     slug: "font-to-woff2",
+  },
+  {
+    category: "misc",
+    name: "Máy tính phân số",
+    slug: "fraction-calculator",
   },
   {
     category: "misc",
@@ -1166,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Gộp tệp lịch ICS",
     slug: "ics-merger",
+  },
+  {
+    category: "image",
+    name: "Tạo ảnh thẻ",
+    slug: "id-photo-maker",
   },
   {
     category: "3d-cad",
@@ -1416,6 +1436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Trình chuyển JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "json",
+    name: "Công cụ chuyển JSONL sang CSV",
+    slug: "jsonl-to-csv-converter",
   },
   {
     category: "json",

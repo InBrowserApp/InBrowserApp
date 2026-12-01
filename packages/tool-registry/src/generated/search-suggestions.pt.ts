@@ -749,6 +749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Conversor de DWG para PDF",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Visualizador de DWG",
     slug: "dwg-viewer",
   },
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "Visualizador FIT e conversor para GPX",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "Gerador de subconjuntos de fontes",
     slug: "font-subset-generator",
@@ -926,6 +936,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Conversor de TTF e OTF para WOFF2",
     slug: "font-to-woff2",
+  },
+  {
+    category: "misc",
+    name: "Calculadora de frações",
+    slug: "fraction-calculator",
   },
   {
     category: "misc",
@@ -1166,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Mesclar calendários ICS",
     slug: "ics-merger",
+  },
+  {
+    category: "image",
+    name: "Foto para documento",
+    slug: "id-photo-maker",
   },
   {
     category: "3d-cad",
@@ -1416,6 +1436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Conversor JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "json",
+    name: "Conversor de JSONL para CSV",
+    slug: "jsonl-to-csv-converter",
   },
   {
     category: "json",

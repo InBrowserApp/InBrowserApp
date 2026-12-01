@@ -749,6 +749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG PDF 変換",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG ビューアー",
     slug: "dwg-viewer",
   },
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "FIT ビューアー・GPX 変換",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "フォントサブセット生成ツール",
     slug: "font-subset-generator",
@@ -926,6 +936,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "TTF・OTF から WOFF2 へのフォント変換",
     slug: "font-to-woff2",
+  },
+  {
+    category: "misc",
+    name: "分数計算機",
+    slug: "fraction-calculator",
   },
   {
     category: "misc",
@@ -1166,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "ICS カレンダー結合ツール",
     slug: "ics-merger",
+  },
+  {
+    category: "image",
+    name: "証明写真作成",
+    slug: "id-photo-maker",
   },
   {
     category: "3d-cad",
@@ -1416,6 +1436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML 変換",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "json",
+    name: "JSONLをCSVに変換",
+    slug: "jsonl-to-csv-converter",
   },
   {
     category: "json",

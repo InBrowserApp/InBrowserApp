@@ -749,6 +749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG’den PDF’ye Dönüştürücü",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG Görüntüleyici",
     slug: "dwg-viewer",
   },
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "FIT Görüntüleyici ve GPX Dönüştürücü",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "Yazı Tipi Alt Kümesi Oluşturucu",
     slug: "font-subset-generator",
@@ -926,6 +936,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "TTF ve OTF'den WOFF2'ye Dönüştürücü",
     slug: "font-to-woff2",
+  },
+  {
+    category: "misc",
+    name: "Kesir Hesaplayıcı",
+    slug: "fraction-calculator",
   },
   {
     category: "misc",
@@ -1166,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "ICS Takvimlerini Birleştir",
     slug: "ics-merger",
+  },
+  {
+    category: "image",
+    name: "Vesikalık Fotoğraf Hazırlama",
+    slug: "id-photo-maker",
   },
   {
     category: "3d-cad",
@@ -1416,6 +1436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML Dönüştürücü",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "json",
+    name: "JSONL’den CSV’ye Dönüştürücü",
+    slug: "jsonl-to-csv-converter",
   },
   {
     category: "json",

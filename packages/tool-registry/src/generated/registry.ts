@@ -19544,6 +19544,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dxf-viewer", "dwg-viewer"],
   },
   {
+    slug: "dwg-to-pdf-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram", "pdf"],
+    icon: "printer",
+    tags: [
+      "dwg",
+      "pdf",
+      "dwg to pdf",
+      "autocad",
+      "cad",
+      "plot",
+      "drawing",
+      "vector",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل DWG إلى PDF",
+        description:
+          "حوّل رسومات AutoCAD بصيغة DWG إلى PDF متجهي في متصفحك. عاين الرسم على ورق A4 أو A3 أو US Letter، ثم نزّل ملف PDF من دون رفع الرسم.",
+      },
+      de: {
+        name: "DWG-zu-PDF-Konverter",
+        description:
+          "Wandle AutoCAD-Zeichnungen im DWG-Format im Browser in Vektor-PDFs um. Prüfe die Vorschau auf A4, A3 oder US-Letter und lade das PDF herunter, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "DWG to PDF Converter",
+        description:
+          "Convert AutoCAD DWG drawings to vector PDF in your browser. Preview the drawing on A4, A3, or US Letter paper and download it without uploading your file.",
+      },
+      es: {
+        name: "Conversor de DWG a PDF",
+        description:
+          "Convierte dibujos DWG de AutoCAD a PDF vectorial en tu navegador. Revisa la vista previa en papel A4, A3 o Carta (EE. UU.) y descarga el PDF sin subir tu archivo.",
+      },
+      fr: {
+        name: "Convertisseur DWG en PDF",
+        description:
+          "Convertissez vos dessins DWG d’AutoCAD en PDF vectoriel dans votre navigateur. Vérifiez l’aperçu au format A4, A3 ou Lettre US, puis téléchargez le PDF sans envoyer votre fichier.",
+      },
+      he: {
+        name: "ממיר DWG ל־PDF",
+        description:
+          "המירו שרטוטי AutoCAD בפורמט DWG לקובצי PDF וקטוריים בדפדפן. בדקו איך השרטוט נראה על דף A4, A3 או US Letter והורידו את התוצאה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "DWG से PDF कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में AutoCAD की DWG ड्रॉइंग को वेक्टर PDF में बदलें। A4, A3 या US Letter पन्ने पर उसका प्रीव्यू देखें और ड्रॉइंग अपलोड किए बिना PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DWG ke PDF",
+        description:
+          "Konversi gambar AutoCAD DWG ke PDF vektor di browser. Pratinjau gambar pada kertas A4, A3, atau US Letter, lalu unduh tanpa mengunggah file.",
+      },
+      it: {
+        name: "Convertitore da DWG a PDF",
+        description:
+          "Converti i disegni DWG di AutoCAD in PDF vettoriali nel browser. Controlla l’anteprima su carta A4, A3 o Lettera USA e scarica il PDF senza caricare il file online.",
+      },
+      ja: {
+        name: "DWG PDF 変換",
+        description:
+          "ブラウザーで AutoCAD DWG 図面をベクター PDF に変換。A4、A3、US レターの用紙で図面をプレビューし、ファイルをアップロードせずにダウンロードできます。",
+      },
+      ko: {
+        name: "DWG PDF 변환기",
+        description:
+          "브라우저에서 AutoCAD DWG 도면을 벡터 PDF로 변환하세요. A4, A3 또는 미국 레터 용지에서 도면을 미리 보고 파일을 업로드하지 않고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar DWG kepada PDF",
+        description:
+          "Tukar lukisan AutoCAD DWG kepada PDF vektor dalam pelayar. Semak pratonton pada kertas A4, A3 atau US Letter, kemudian muat turun PDF tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "DWG naar PDF-converter",
+        description:
+          "Converteer AutoCAD-tekeningen van DWG naar vector-pdf in je browser. Bekijk de tekening op A4, A3 of US Letter en download de pdf zonder je DWG-bestand te uploaden.",
+      },
+      no: {
+        name: "DWG til PDF-konverterer",
+        description:
+          "Konverter DWG-tegninger fra AutoCAD til vektorbasert PDF i nettleseren. Forhåndsvis tegningen på A4, A3 eller US Letter og last ned PDF-en uten å laste opp filen.",
+      },
+      pl: {
+        name: "Konwerter DWG na PDF",
+        description:
+          "Konwertuj rysunki AutoCAD w formacie DWG na wektorowy PDF w przeglądarce. Zobacz podgląd na arkuszu A4, A3 lub US Letter i pobierz PDF bez przesyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Conversor de DWG para PDF",
+        description:
+          "Converta desenhos DWG do AutoCAD em PDF vetorial no navegador. Confira a prévia em papel A4, A3 ou Carta (EUA) e baixe o PDF sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Конвертер DWG в PDF",
+        description:
+          "Преобразуйте чертежи AutoCAD в формате DWG в векторный PDF прямо в браузере. Проверьте размещение чертежа на листе A4, A3 или US Letter и скачайте PDF без загрузки исходного файла на сервер.",
+      },
+      sv: {
+        name: "DWG till PDF-konverterare",
+        description:
+          "Konvertera DWG-ritningar från AutoCAD till vektor-PDF i webbläsaren. Förhandsgranska ritningen på A4, A3 eller US Letter och ladda ner PDF-filen utan att ladda upp din ritning.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DWG เป็น PDF",
+        description:
+          "แปลงแบบเขียน DWG ของ AutoCAD เป็น PDF แบบเวกเตอร์ในเบราว์เซอร์ ดูตัวอย่างบนกระดาษ A4, A3 หรือ US Letter แล้วดาวน์โหลด PDF ได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "DWG’den PDF’ye Dönüştürücü",
+        description:
+          "AutoCAD DWG çizimlerini tarayıcınızda vektörel PDF’ye dönüştürün. Çizimi A4, A3 veya US Letter kâğıdında önizleyin ve dosyanızı yüklemeden PDF’yi indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DWG sang PDF",
+        description:
+          "Chuyển bản vẽ AutoCAD DWG sang PDF vector ngay trong trình duyệt. Xem trước trên khổ giấy A4, A3 hoặc Letter (Mỹ), rồi tải PDF xuống mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "DWG 转 PDF 转换器",
+        description:
+          "在浏览器中将 AutoCAD DWG 图纸转换为矢量 PDF。在 A4、A3 或美式 Letter 纸张上预览图纸，无需上传文件即可下载。",
+      },
+      "zh-TW": {
+        name: "DWG 轉 PDF 轉換器",
+        description:
+          "在瀏覽器中將 AutoCAD DWG 圖面轉換為向量 PDF。在 A4、A3 或美規 Letter 紙張上預覽圖面，無須上傳檔案即可下載。",
+      },
+    },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: [
+      "dwg-viewer",
+      "dwg-to-dxf-converter",
+      "dxf-to-pdf-converter",
+    ],
+  },
+  {
     slug: "dwg-viewer",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -24018,6 +24157,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["filecoin-piece-cid-calculator", "filecoin-deal-lookup"],
   },
   {
+    slug: "fit-viewer",
+    category: "geo",
+    icon: "activity",
+    tags: ["fit", "fit to gpx", "garmin", "gps", "activity", "course", "map"],
+    locales: {
+      ar: {
+        name: "عارض FIT ومحوّل إلى GPX",
+        description:
+          "افتح ملف Garmin FIT لنشاط مسجّل أو مسار مخطّط، واعرض مسار GPS والإحصاءات المسجّلة، وحوّل FIT إلى GPX في متصفحك.",
+      },
+      de: {
+        name: "FIT-Betrachter mit GPX-Konverter",
+        description:
+          "Öffne FIT-Aktivitäten und -Strecken von Garmin im Browser, sieh dir den GPS-Track und die aufgezeichneten Werte an und wandle FIT in GPX um.",
+      },
+      en: {
+        name: "FIT Viewer & GPX Converter",
+        description:
+          "Open a Garmin FIT activity or course, view its GPS track and recorded stats, and convert FIT to GPX in your browser.",
+      },
+      es: {
+        name: "Visor FIT y conversor de FIT a GPX",
+        description:
+          "Abre una actividad o ruta FIT de Garmin, consulta el trayecto GPS y los datos registrados, y convierte archivos FIT a GPX en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse FIT et conversion en GPX",
+        description:
+          "Ouvrez une activité ou un parcours Garmin au format FIT, consultez la trace GPS et les statistiques enregistrées, puis convertissez le fichier FIT en GPX dans votre navigateur.",
+      },
+      he: {
+        name: "מציג FIT וממיר ל־GPX",
+        description:
+          "פתחו קובץ Garmin FIT של פעילות מוקלטת או מסלול מתוכנן, הציגו את מסלול ה־GPS ואת הנתונים שנרשמו והמירו את הקובץ ל־GPX בדפדפן.",
+      },
+      hi: {
+        name: "FIT व्यूअर और GPX कन्वर्टर",
+        description:
+          "Garmin की FIT गतिविधि या कोर्स फ़ाइल खोलें, उसका GPS ट्रैक और दर्ज आँकड़े देखें और ब्राउज़र में FIT को GPX में बदलें।",
+      },
+      id: {
+        name: "Penampil FIT dan Konverter ke GPX",
+        description:
+          "Buka berkas aktivitas atau rute FIT Garmin, lihat jejak GPS dan statistik yang terekam, lalu konversi FIT ke GPX di browser.",
+      },
+      it: {
+        name: "Visualizzatore FIT e conversione in GPX",
+        description:
+          "Apri un’attività o un percorso Garmin in formato FIT, consulta la traccia GPS e le statistiche registrate e converti il file FIT in GPX dal browser.",
+      },
+      ja: {
+        name: "FIT ビューアー・GPX 変換",
+        description:
+          "Garmin の FIT アクティビティやコースを開き、GPS トラックや記録データを確認できます。FIT から GPX への変換もブラウザー内で行えます。",
+      },
+      ko: {
+        name: "FIT 뷰어 및 GPX 변환기",
+        description:
+          "Garmin FIT 활동이나 코스 파일을 열어 GPS 트랙과 기록을 확인하고 브라우저에서 FIT를 GPX로 변환하세요.",
+      },
+      ms: {
+        name: "Pemapar FIT dan Penukar GPX",
+        description:
+          "Buka aktiviti atau laluan Garmin FIT, lihat trek GPS dan statistik yang direkodkan, serta tukar FIT kepada GPX dalam pelayar.",
+      },
+      nl: {
+        name: "FIT-viewer en GPX-converter",
+        description:
+          "Open een Garmin-activiteit of -route in FIT-formaat, bekijk de gps-track en de vastgelegde gegevens en zet FIT om naar GPX in je browser.",
+      },
+      no: {
+        name: "FIT-viser med GPX-eksport",
+        description:
+          "Åpne en Garmin-aktivitet eller -løype i FIT-format, se GPS-sporet og de registrerte tallene, og konverter FIT til GPX i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka FIT i konwerter do GPX",
+        description:
+          "Otwórz plik FIT z aktywnością lub trasą Garmin, zobacz ślad GPS i zapisane statystyki oraz przekonwertuj FIT na GPX w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador FIT e conversor para GPX",
+        description:
+          "Abra uma atividade ou rota FIT da Garmin, veja a trilha GPS e os dados registrados e converta arquivos FIT para GPX no navegador.",
+      },
+      ru: {
+        name: "Просмотр FIT и конвертация в GPX",
+        description:
+          "Откройте FIT-файл с тренировкой или маршрутом Garmin, просмотрите GPS-трек и записанные показатели и конвертируйте FIT в GPX в браузере.",
+      },
+      sv: {
+        name: "FIT-visare med GPX-export",
+        description:
+          "Öppna en Garmin-aktivitet eller -bana i FIT-format, se GPS-spåret och de registrerade värdena och konvertera FIT till GPX i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู FIT และแปลงเป็น GPX",
+        description:
+          "เปิดไฟล์กิจกรรมหรือเส้นทาง Garmin FIT ดูเส้นทาง GPS และสถิติที่บันทึกไว้ พร้อมแปลง FIT เป็น GPX ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "FIT Görüntüleyici ve GPX Dönüştürücü",
+        description:
+          "Garmin FIT etkinlik veya parkur dosyasını açın, GPS izini ve kaydedilen istatistikleri inceleyin, FIT dosyanızı tarayıcıda GPX'e dönüştürün.",
+      },
+      vi: {
+        name: "Trình xem FIT và chuyển đổi sang GPX",
+        description:
+          "Mở hoạt động hoặc tuyến đường Garmin FIT, xem vệt đường GPS và số liệu đã ghi, rồi chuyển FIT sang GPX trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "FIT 查看器与 GPX 转换器",
+        description:
+          "打开 Garmin FIT 活动或路线文件，在浏览器中查看 GPS 轨迹和记录的统计数据，并将 FIT 转换为 GPX。",
+      },
+      "zh-TW": {
+        name: "FIT 檢視器與 GPX 轉換器",
+        description:
+          "開啟 Garmin FIT 活動或路線檔案，在瀏覽器中查看 GPS 軌跡與記錄的統計資料，並將 FIT 轉換為 GPX。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["gpx-viewer", "gpx-to-geojson-converter"],
+  },
+  {
     slug: "font-subset-generator",
     category: "web",
     icon: "case-sensitive",
@@ -24284,6 +24548,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["web-fonts"],
     relatedTools: ["font-subset-generator", "local-font-book"],
+  },
+  {
+    slug: "fraction-calculator",
+    category: "misc",
+    icon: "calculator",
+    tags: [
+      "fractions",
+      "mixed numbers",
+      "simplify fractions",
+      "fraction arithmetic",
+      "common denominator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الكسور",
+        description:
+          "اجمع الكسور والأعداد الكسرية أو اطرحها أو اضربها أو اقسمها أو بسّطها. شاهد الناتج الدقيق ومكافئه العشري وخطوات الحساب.",
+      },
+      de: {
+        name: "Bruchrechner",
+        description:
+          "Addiere, subtrahiere, multipliziere, dividiere oder kürze Brüche und gemischte Zahlen. Sieh das genaue Ergebnis, den Dezimalwert und den Rechenweg.",
+      },
+      en: {
+        name: "Fraction Calculator",
+        description:
+          "Add, subtract, multiply, divide, or simplify fractions and mixed numbers. See the exact answer, its decimal equivalent, and the steps.",
+      },
+      es: {
+        name: "Calculadora de fracciones",
+        description:
+          "Suma, resta, multiplica, divide o simplifica fracciones y números mixtos. Consulta el resultado exacto, su equivalente decimal y los pasos del cálculo.",
+      },
+      fr: {
+        name: "Calculatrice de fractions",
+        description:
+          "Additionnez, soustrayez, multipliez, divisez ou simplifiez des fractions et des nombres mixtes. Affichez le résultat exact, sa valeur décimale et le détail du calcul.",
+      },
+      he: {
+        name: "מחשבון שברים",
+        description:
+          "חברו, חסרו, הכפילו, חלקו או צמצמו שברים ומספרים מעורבים. ראו את התוצאה המדויקת, הערך העשרוני ושלבי החישוב.",
+      },
+      hi: {
+        name: "भिन्न कैलकुलेटर",
+        description:
+          "भिन्नों और मिश्र भिन्नों को जोड़ें, घटाएँ, गुणा या भाग करें, या सरल रूप में लिखें। सटीक नतीजा, उसका दशमलव रूप और गणना के चरण देखें।",
+      },
+      id: {
+        name: "Kalkulator Pecahan",
+        description:
+          "Tambah, kurangi, kalikan, bagi, atau sederhanakan pecahan dan pecahan campuran. Lihat hasil eksak, bentuk desimalnya, dan langkah perhitungannya.",
+      },
+      it: {
+        name: "Calcolatrice per frazioni",
+        description:
+          "Somma, sottrai, moltiplica, dividi o semplifica frazioni e numeri misti. Visualizza il risultato esatto, l’equivalente decimale e i passaggi.",
+      },
+      ja: {
+        name: "分数計算機",
+        description:
+          "分数や帯分数の足し算、引き算、掛け算、割り算、約分ができます。正確な分数の答えと小数、計算過程を確認できます。",
+      },
+      ko: {
+        name: "분수 계산기",
+        description:
+          "분수와 대분수를 더하고, 빼고, 곱하고, 나누거나 약분하세요. 정확한 결과와 소수 값, 계산 과정을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pecahan",
+        description:
+          "Tambah, tolak, darab, bahagi atau permudahkan pecahan dan nombor bercampur. Lihat jawapan tepat, nilai dalam bentuk perpuluhan dan langkah pengiraan.",
+      },
+      nl: {
+        name: "Breukencalculator",
+        description:
+          "Tel breuken en gemengde getallen op, trek ze af, vermenigvuldig ze, deel ze of vereenvoudig ze. Bekijk de exacte uitkomst, de decimale vorm en de rekenstappen.",
+      },
+      no: {
+        name: "Brøkkalkulator",
+        description:
+          "Legg sammen, trekk fra, gang, del og forkort brøker og blandede tall. Se det nøyaktige svaret, desimaltallet og utregningen trinn for trinn.",
+      },
+      pl: {
+        name: "Kalkulator ułamków",
+        description:
+          "Dodawaj, odejmuj, mnóż, dziel i skracaj ułamki oraz liczby mieszane. Sprawdź dokładny wynik, jego zapis dziesiętny i kolejne kroki obliczeń.",
+      },
+      pt: {
+        name: "Calculadora de frações",
+        description:
+          "Some, subtraia, multiplique, divida ou simplifique frações e números mistos. Veja o resultado exato, o equivalente decimal e o passo a passo.",
+      },
+      ru: {
+        name: "Калькулятор дробей",
+        description:
+          "Складывайте, вычитайте, умножайте, делите и сокращайте дроби и смешанные числа. Смотрите точный ответ, его десятичную запись и ход вычислений.",
+      },
+      sv: {
+        name: "Bråkkalkylator",
+        description:
+          "Addera, subtrahera, multiplicera, dividera och förkorta bråk och tal i blandad form. Se det exakta svaret, decimalformen och uträkningen steg för steg.",
+      },
+      th: {
+        name: "เครื่องคำนวณเศษส่วน",
+        description:
+          "บวก ลบ คูณ หาร และย่อเศษส่วนหรือจำนวนคละ ดูคำตอบที่แน่นอน ค่าทศนิยม และวิธีทำทีละขั้น",
+      },
+      tr: {
+        name: "Kesir Hesaplayıcı",
+        description:
+          "Kesirleri ve tam sayılı kesirleri toplayın, çıkarın, çarpın, bölün veya sadeleştirin. Tam sonucu, ondalık karşılığını ve işlem adımlarını görün.",
+      },
+      vi: {
+        name: "Máy tính phân số",
+        description:
+          "Cộng, trừ, nhân, chia và rút gọn phân số hoặc hỗn số. Xem kết quả chính xác, dạng thập phân và các bước tính.",
+      },
+      "zh-CN": {
+        name: "分数计算器",
+        description:
+          "分数和带分数的加、减、乘、除与约分。查看精确结果、对应小数和计算步骤。",
+      },
+      "zh-TW": {
+        name: "分數計算機",
+        description:
+          "計算分數與帶分數的加減乘除或約分。查看精確結果、對應小數及計算步驟。",
+      },
+    },
+    relatedGroups: ["math-calculators"],
+    relatedTools: ["percentage-change-calculator", "unit-converter"],
   },
   {
     slug: "gamepad-tester",
@@ -30510,6 +30905,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["calendar-files"],
     relatedTools: ["ics-calendar-viewer", "ics-csv-converter"],
+  },
+  {
+    slug: "id-photo-maker",
+    category: "image",
+    icon: "contact-round",
+    tags: ["id", "photo", "passport", "visa", "crop", "print", "pdf"],
+    locales: {
+      ar: {
+        name: "أداة إعداد صور الهوية",
+        description:
+          "قصّ صورة للهوية أو جواز السفر أو التأشيرة بمقاس جاهز أو مخصص. نزّل صورة JPG أو جهّز ورقة للطباعة بصيغة PDF أو JPG على مقاس 4 × 6 بوصات أو A4 أو Letter.",
+      },
+      de: {
+        name: "Passbild erstellen",
+        description:
+          "Schneide ein Foto für Ausweis, Reisepass oder Visum passend zu. Lade ein JPG herunter oder erstelle einen Druckbogen als PDF oder JPG für 4 × 6 Zoll, A4 oder US-Letter.",
+      },
+      en: {
+        name: "ID Photo Maker",
+        description:
+          "Crop an ID, passport, or visa photo to a preset or custom size. Download a JPG or make a PDF or JPG print sheet for 4 × 6 in, A4, or Letter paper.",
+      },
+      es: {
+        name: "Foto de carnet",
+        description:
+          "Recorta una foto de carnet, pasaporte o visado al tamaño elegido. Descarga un JPG o prepara una hoja en PDF o JPG para papel de 4 × 6 pulgadas, A4 o carta.",
+      },
+      fr: {
+        name: "Créer une photo d’identité",
+        description:
+          "Recadrez une photo d’identité, de passeport ou de visa au format voulu. Téléchargez un JPG ou créez une planche PDF ou JPG pour du papier 4 × 6 pouces, A4 ou Lettre.",
+      },
+      he: {
+        name: "הכנת תמונות פספורט ותעודה",
+        description:
+          "חתכו תמונה לתעודה, לדרכון או לוויזה למידה קבועה מראש או מותאמת אישית. הורידו תמונת JPG או הכינו דף להדפסה ב-PDF או ב-JPG לנייר בגודל 4 × 6 אינץ׳, A4 או Letter.",
+      },
+      hi: {
+        name: "आईडी फ़ोटो मेकर",
+        description:
+          "आईडी, पासपोर्ट या वीज़ा की फ़ोटो चुनी हुई माप में क्रॉप करें। एक फ़ोटो JPG में डाउनलोड करें या 4 × 6 इंच, A4 या Letter पेपर के लिए PDF या JPG प्रिंट शीट बनाएँ।",
+      },
+      id: {
+        name: "Buat Pasfoto",
+        description:
+          "Potong pasfoto untuk kartu identitas, paspor, atau visa dengan ukuran bawaan atau kustom. Unduh JPG atau buat lembar cetak PDF atau JPG untuk kertas 4 × 6 inci, A4, atau Letter.",
+      },
+      it: {
+        name: "Crea una fototessera",
+        description:
+          "Ritaglia una fototessera per carta d’identità, passaporto o visto nel formato desiderato. Scarica un JPG o crea un foglio PDF o JPG per carta da 4 × 6 pollici, A4 o Letter.",
+      },
+      ja: {
+        name: "証明写真作成",
+        description:
+          "証明写真やパスポート・ビザ用の写真を、プリセットまたは任意のサイズに切り抜きます。写真を 1 枚の JPG で保存でき、複数枚を並べた印刷用 PDF・JPG も 4 × 6 インチ、A4、レターサイズで作れます。",
+      },
+      ko: {
+        name: "증명사진 만들기",
+        description:
+          "증명사진, 여권 사진, 비자 사진을 미리 설정된 크기나 원하는 크기로 자르세요. JPG 한 장을 저장하거나 4 × 6인치 인화지, A4, Letter 용지에 여러 장을 인쇄할 수 있도록 PDF 또는 JPG를 만드세요.",
+      },
+      ms: {
+        name: "Buat Gambar untuk Dokumen",
+        description:
+          "Pangkas gambar kad pengenalan, pasport atau visa mengikut saiz pratetap atau tersuai. Muat turun JPG atau sediakan helaian cetak PDF atau JPG untuk kertas 4 × 6 inci, A4 atau Letter.",
+      },
+      nl: {
+        name: "Pasfoto maken",
+        description:
+          "Snijd een pasfoto voor een identiteitsbewijs, paspoort of visum bij tot een standaardmaat of eigen formaat. Download een JPG of maak een afdrukvel in PDF of JPG voor 4 × 6 inch, A4 of Letter.",
+      },
+      no: {
+        name: "Lag ID-foto",
+        description:
+          "Beskjær et foto til ID-kort, pass eller visum til en standardstørrelse eller egne mål. Last ned en JPG-fil eller lag et utskriftsark i PDF eller JPG for 4 × 6 tommer, A4 eller Letter.",
+      },
+      pl: {
+        name: "Zdjęcia do dokumentów",
+        description:
+          "Przytnij zdjęcie do dowodu, paszportu lub wizy do gotowego albo własnego formatu. Pobierz JPG lub przygotuj arkusz PDF albo JPG na papier 4 × 6 cali, A4 lub Letter.",
+      },
+      pt: {
+        name: "Foto para documento",
+        description:
+          "Recorte sua foto para documento, passaporte ou visto no tamanho desejado. Baixe em JPG ou prepare uma folha em PDF ou JPG para papel de 4 × 6 polegadas, A4 ou Carta.",
+      },
+      ru: {
+        name: "Фото на документы",
+        description:
+          "Обрежьте фото для удостоверения, паспорта или визы по готовым или своим размерам. Скачайте JPG или подготовьте лист в PDF или JPG для бумаги 4 × 6 дюймов, A4 или Letter.",
+      },
+      sv: {
+        name: "Skapa ID-foto",
+        description:
+          "Beskär ett foto för ID-handling, pass eller visum till ett förvalt eller eget format. Ladda ned en JPG-fil eller skapa ett utskriftsark i PDF eller JPG för 4 × 6 tum, A4 eller Letter.",
+      },
+      th: {
+        name: "ทำรูปติดบัตร",
+        description:
+          "ครอบตัดรูปติดบัตร รูปหนังสือเดินทาง หรือรูปวีซ่าตามขนาดสำเร็จรูปหรือขนาดที่กำหนดเอง ดาวน์โหลดรูป JPG หรือจัดแผ่นพิมพ์เป็น PDF หรือ JPG สำหรับกระดาษขนาด 4 × 6 นิ้ว, A4 หรือ Letter",
+      },
+      tr: {
+        name: "Vesikalık Fotoğraf Hazırlama",
+        description:
+          "Kimlik, pasaport veya vize fotoğrafını hazır ya da özel bir ölçüye göre kırpın. Tek fotoğrafı JPG olarak indirin veya 4 × 6 inç, A4 ya da Letter kâğıt için PDF veya JPG baskı sayfası hazırlayın.",
+      },
+      vi: {
+        name: "Tạo ảnh thẻ",
+        description:
+          "Cắt ảnh thẻ, ảnh hộ chiếu hoặc ảnh visa theo kích thước có sẵn hoặc tùy chỉnh. Tải ảnh JPG hoặc tạo bố cục in PDF hay JPG cho giấy 4 × 6 inch, A4 hoặc Letter.",
+      },
+      "zh-CN": {
+        name: "证件照制作",
+        description:
+          "按预设或自定义尺寸裁剪证件照、护照照片和签证照片。下载单张 JPG，或将多张照片排成 PDF 或 JPG，方便用 4 × 6 英寸相纸、A4 或 Letter 纸打印。",
+      },
+      "zh-TW": {
+        name: "證件照製作",
+        description:
+          "以預設或自訂尺寸裁切證件照、護照照片或簽證照片。下載單張 JPG，或將多張照片排版成 PDF 或 JPG，以 4 × 6 吋相紙、A4 或 Letter 紙張列印。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-cropper", "image-resizer", "image-to-pdf-converter"],
   },
   {
     slug: "iges-viewer",
@@ -36896,6 +37416,132 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["yaml-to-json-converter", "json-formatter"],
   },
   {
+    slug: "jsonl-to-csv-converter",
+    category: "json",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: ["jsonl", "json lines", "ndjson", "csv", "spreadsheet", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل JSONL إلى CSV",
+        description:
+          "حوّل ملفات JSON Lines بامتداد ‎.jsonl‎ أو ‎.ndjson‎ إلى CSV في متصفحك. الصق السجلات أو افتح ملفًا، ثم عاين النتيجة وانسخها أو نزّلها.",
+      },
+      de: {
+        name: "JSONL in CSV umwandeln",
+        description:
+          "Wandle JSON Lines (.jsonl oder .ndjson) direkt im Browser in CSV um. Füge Datensätze ein oder öffne eine Datei. Zeige das Ergebnis an, kopiere es oder lade es herunter.",
+      },
+      en: {
+        name: "JSONL to CSV Converter",
+        description:
+          "Convert JSON Lines (.jsonl or .ndjson) to CSV in your browser. Paste records or open a file, preview the result, and copy or download it.",
+      },
+      es: {
+        name: "Convertidor de JSONL a CSV",
+        description:
+          "Convierte JSON Lines (.jsonl o .ndjson) a CSV en tu navegador. Pega los registros o abre un archivo para ver, copiar o descargar el CSV.",
+      },
+      fr: {
+        name: "Convertisseur JSONL en CSV",
+        description:
+          "Convertissez des données JSON Lines (.jsonl ou .ndjson) en CSV dans votre navigateur. Collez des données ou ouvrez un fichier pour afficher, copier ou télécharger le CSV.",
+      },
+      he: {
+        name: "ממיר JSONL ל־CSV",
+        description:
+          "המירו קובצי JSON Lines עם הסיומת ‎.jsonl‎ או ‎.ndjson‎ ל־CSV בדפדפן. הדביקו רשומות או פתחו קובץ, הציגו את התוצאה והעתיקו או הורידו אותה.",
+      },
+      hi: {
+        name: "JSONL से CSV कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में JSON Lines (.jsonl या .ndjson) को CSV में बदलें। रिकॉर्ड पेस्ट करें या फ़ाइल खोलें, नतीजा देखें और उसे कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengonversi JSONL ke CSV",
+        description:
+          "Konversi JSON Lines (.jsonl atau .ndjson) ke CSV di browser. Tempel data atau buka file, lihat hasilnya, lalu salin atau unduh.",
+      },
+      it: {
+        name: "Convertitore da JSONL a CSV",
+        description:
+          "Converti JSON Lines (.jsonl o .ndjson) in CSV nel browser. Incolla i dati o apri un file per vedere l’anteprima, copiare o scaricare il CSV.",
+      },
+      ja: {
+        name: "JSONLをCSVに変換",
+        description:
+          "JSON Lines（.jsonl または .ndjson）をブラウザでCSVに変換します。レコードを貼り付けるかファイルを開き、結果をプレビューしてコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "JSONL을 CSV로 변환",
+        description:
+          "브라우저에서 JSON Lines(.jsonl 또는 .ndjson)를 CSV로 변환합니다. 레코드를 붙여넣거나 파일을 열고 결과를 미리 본 후 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSONL kepada CSV",
+        description:
+          "Tukar JSON Lines (.jsonl atau .ndjson) kepada CSV dalam pelayar anda. Tampal rekod atau buka fail, pratonton hasil, kemudian salin atau muat turun.",
+      },
+      nl: {
+        name: "JSONL naar CSV converteren",
+        description:
+          "Zet JSON Lines (.jsonl of .ndjson) om naar CSV in je browser. Plak records of open een bestand om de CSV te bekijken, te kopiëren of te downloaden.",
+      },
+      no: {
+        name: "Konverter JSONL til CSV",
+        description:
+          "Konverter JSON Lines (.jsonl eller .ndjson) til CSV i nettleseren. Lim inn oppføringer eller åpne en fil, forhåndsvis resultatet og kopier eller last det ned.",
+      },
+      pl: {
+        name: "Konwerter JSONL na CSV",
+        description:
+          "Konwertuj JSON Lines (.jsonl lub .ndjson) na CSV w przeglądarce. Wklej rekordy lub otwórz plik, sprawdź podgląd, a następnie skopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Conversor de JSONL para CSV",
+        description:
+          "Converta JSON Lines (.jsonl ou .ndjson) para CSV no navegador. Cole os registros ou abra um arquivo para visualizar, copiar ou baixar o CSV.",
+      },
+      ru: {
+        name: "Конвертер JSONL в CSV",
+        description:
+          "Преобразуйте JSON Lines (.jsonl или .ndjson) в CSV прямо в браузере. Вставьте записи или откройте файл, просмотрите результат, скопируйте или скачайте его.",
+      },
+      sv: {
+        name: "Omvandla JSONL till CSV",
+        description:
+          "Omvandla JSON Lines (.jsonl eller .ndjson) till CSV i webbläsaren. Klistra in poster eller öppna en fil, förhandsgranska resultatet och kopiera eller ladda ner det.",
+      },
+      th: {
+        name: "ตัวแปลง JSONL เป็น CSV",
+        description:
+          "แปลง JSON Lines (.jsonl หรือ .ndjson) เป็น CSV ในเบราว์เซอร์ วางข้อมูลหรือเปิดไฟล์ ดูตัวอย่างผลลัพธ์ แล้วคัดลอกหรือดาวน์โหลดได้",
+      },
+      tr: {
+        name: "JSONL’den CSV’ye Dönüştürücü",
+        description:
+          "JSON Lines (.jsonl veya .ndjson) verilerini tarayıcınızda CSV’ye dönüştürün. Kayıtları yapıştırın veya bir dosya açın, sonucu önizleyip kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển JSONL sang CSV",
+        description:
+          "Chuyển JSON Lines (.jsonl hoặc .ndjson) sang CSV ngay trong trình duyệt. Dán dữ liệu hoặc mở tệp, xem trước kết quả rồi sao chép hoặc tải xuống.",
+      },
+      "zh-CN": {
+        name: "JSONL 转 CSV 转换器",
+        description:
+          "在浏览器中将 JSON Lines（.jsonl 或 .ndjson）转换为 CSV。粘贴记录或打开文件，预览结果，然后复制或下载。",
+      },
+      "zh-TW": {
+        name: "JSONL 轉 CSV 轉換器",
+        description:
+          "在瀏覽器中將 JSON Lines（.jsonl 或 .ndjson）轉換為 CSV。貼上記錄或開啟檔案，預覽結果後複製或下載。",
+      },
+    },
+    relatedGroups: ["json-csv"],
+    relatedTools: ["jsonl-viewer", "json-to-csv-converter", "csv-editor"],
+  },
+  {
     slug: "jsonl-viewer",
     category: "json",
     icon: "list-tree",
@@ -37028,7 +37674,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["json-inspection"],
-    relatedTools: ["json-formatter", "jsonpath-tester"],
+    relatedTools: [
+      "jsonl-to-csv-converter",
+      "json-formatter",
+      "jsonpath-tester",
+    ],
   },
   {
     slug: "jsonpath-tester",
@@ -94885,6 +95535,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["cad-drawings"],
     relatedTools: ["dxf-viewer", "dwg-viewer"],
   },
+  "dwg-to-pdf-converter": {
+    slug: "dwg-to-pdf-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram", "pdf"],
+    icon: "printer",
+    tags: [
+      "dwg",
+      "pdf",
+      "dwg to pdf",
+      "autocad",
+      "cad",
+      "plot",
+      "drawing",
+      "vector",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل DWG إلى PDF",
+        description:
+          "حوّل رسومات AutoCAD بصيغة DWG إلى PDF متجهي في متصفحك. عاين الرسم على ورق A4 أو A3 أو US Letter، ثم نزّل ملف PDF من دون رفع الرسم.",
+      },
+      de: {
+        name: "DWG-zu-PDF-Konverter",
+        description:
+          "Wandle AutoCAD-Zeichnungen im DWG-Format im Browser in Vektor-PDFs um. Prüfe die Vorschau auf A4, A3 oder US-Letter und lade das PDF herunter, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "DWG to PDF Converter",
+        description:
+          "Convert AutoCAD DWG drawings to vector PDF in your browser. Preview the drawing on A4, A3, or US Letter paper and download it without uploading your file.",
+      },
+      es: {
+        name: "Conversor de DWG a PDF",
+        description:
+          "Convierte dibujos DWG de AutoCAD a PDF vectorial en tu navegador. Revisa la vista previa en papel A4, A3 o Carta (EE. UU.) y descarga el PDF sin subir tu archivo.",
+      },
+      fr: {
+        name: "Convertisseur DWG en PDF",
+        description:
+          "Convertissez vos dessins DWG d’AutoCAD en PDF vectoriel dans votre navigateur. Vérifiez l’aperçu au format A4, A3 ou Lettre US, puis téléchargez le PDF sans envoyer votre fichier.",
+      },
+      he: {
+        name: "ממיר DWG ל־PDF",
+        description:
+          "המירו שרטוטי AutoCAD בפורמט DWG לקובצי PDF וקטוריים בדפדפן. בדקו איך השרטוט נראה על דף A4, A3 או US Letter והורידו את התוצאה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "DWG से PDF कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में AutoCAD की DWG ड्रॉइंग को वेक्टर PDF में बदलें। A4, A3 या US Letter पन्ने पर उसका प्रीव्यू देखें और ड्रॉइंग अपलोड किए बिना PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DWG ke PDF",
+        description:
+          "Konversi gambar AutoCAD DWG ke PDF vektor di browser. Pratinjau gambar pada kertas A4, A3, atau US Letter, lalu unduh tanpa mengunggah file.",
+      },
+      it: {
+        name: "Convertitore da DWG a PDF",
+        description:
+          "Converti i disegni DWG di AutoCAD in PDF vettoriali nel browser. Controlla l’anteprima su carta A4, A3 o Lettera USA e scarica il PDF senza caricare il file online.",
+      },
+      ja: {
+        name: "DWG PDF 変換",
+        description:
+          "ブラウザーで AutoCAD DWG 図面をベクター PDF に変換。A4、A3、US レターの用紙で図面をプレビューし、ファイルをアップロードせずにダウンロードできます。",
+      },
+      ko: {
+        name: "DWG PDF 변환기",
+        description:
+          "브라우저에서 AutoCAD DWG 도면을 벡터 PDF로 변환하세요. A4, A3 또는 미국 레터 용지에서 도면을 미리 보고 파일을 업로드하지 않고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar DWG kepada PDF",
+        description:
+          "Tukar lukisan AutoCAD DWG kepada PDF vektor dalam pelayar. Semak pratonton pada kertas A4, A3 atau US Letter, kemudian muat turun PDF tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "DWG naar PDF-converter",
+        description:
+          "Converteer AutoCAD-tekeningen van DWG naar vector-pdf in je browser. Bekijk de tekening op A4, A3 of US Letter en download de pdf zonder je DWG-bestand te uploaden.",
+      },
+      no: {
+        name: "DWG til PDF-konverterer",
+        description:
+          "Konverter DWG-tegninger fra AutoCAD til vektorbasert PDF i nettleseren. Forhåndsvis tegningen på A4, A3 eller US Letter og last ned PDF-en uten å laste opp filen.",
+      },
+      pl: {
+        name: "Konwerter DWG na PDF",
+        description:
+          "Konwertuj rysunki AutoCAD w formacie DWG na wektorowy PDF w przeglądarce. Zobacz podgląd na arkuszu A4, A3 lub US Letter i pobierz PDF bez przesyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Conversor de DWG para PDF",
+        description:
+          "Converta desenhos DWG do AutoCAD em PDF vetorial no navegador. Confira a prévia em papel A4, A3 ou Carta (EUA) e baixe o PDF sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Конвертер DWG в PDF",
+        description:
+          "Преобразуйте чертежи AutoCAD в формате DWG в векторный PDF прямо в браузере. Проверьте размещение чертежа на листе A4, A3 или US Letter и скачайте PDF без загрузки исходного файла на сервер.",
+      },
+      sv: {
+        name: "DWG till PDF-konverterare",
+        description:
+          "Konvertera DWG-ritningar från AutoCAD till vektor-PDF i webbläsaren. Förhandsgranska ritningen på A4, A3 eller US Letter och ladda ner PDF-filen utan att ladda upp din ritning.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DWG เป็น PDF",
+        description:
+          "แปลงแบบเขียน DWG ของ AutoCAD เป็น PDF แบบเวกเตอร์ในเบราว์เซอร์ ดูตัวอย่างบนกระดาษ A4, A3 หรือ US Letter แล้วดาวน์โหลด PDF ได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "DWG’den PDF’ye Dönüştürücü",
+        description:
+          "AutoCAD DWG çizimlerini tarayıcınızda vektörel PDF’ye dönüştürün. Çizimi A4, A3 veya US Letter kâğıdında önizleyin ve dosyanızı yüklemeden PDF’yi indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DWG sang PDF",
+        description:
+          "Chuyển bản vẽ AutoCAD DWG sang PDF vector ngay trong trình duyệt. Xem trước trên khổ giấy A4, A3 hoặc Letter (Mỹ), rồi tải PDF xuống mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "DWG 转 PDF 转换器",
+        description:
+          "在浏览器中将 AutoCAD DWG 图纸转换为矢量 PDF。在 A4、A3 或美式 Letter 纸张上预览图纸，无需上传文件即可下载。",
+      },
+      "zh-TW": {
+        name: "DWG 轉 PDF 轉換器",
+        description:
+          "在瀏覽器中將 AutoCAD DWG 圖面轉換為向量 PDF。在 A4、A3 或美規 Letter 紙張上預覽圖面，無須上傳檔案即可下載。",
+      },
+    },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: [
+      "dwg-viewer",
+      "dwg-to-dxf-converter",
+      "dxf-to-pdf-converter",
+    ],
+  },
   "dwg-viewer": {
     slug: "dwg-viewer",
     category: "3d-cad",
@@ -99359,6 +100148,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["filecoin-storage"],
     relatedTools: ["filecoin-piece-cid-calculator", "filecoin-deal-lookup"],
   },
+  "fit-viewer": {
+    slug: "fit-viewer",
+    category: "geo",
+    icon: "activity",
+    tags: ["fit", "fit to gpx", "garmin", "gps", "activity", "course", "map"],
+    locales: {
+      ar: {
+        name: "عارض FIT ومحوّل إلى GPX",
+        description:
+          "افتح ملف Garmin FIT لنشاط مسجّل أو مسار مخطّط، واعرض مسار GPS والإحصاءات المسجّلة، وحوّل FIT إلى GPX في متصفحك.",
+      },
+      de: {
+        name: "FIT-Betrachter mit GPX-Konverter",
+        description:
+          "Öffne FIT-Aktivitäten und -Strecken von Garmin im Browser, sieh dir den GPS-Track und die aufgezeichneten Werte an und wandle FIT in GPX um.",
+      },
+      en: {
+        name: "FIT Viewer & GPX Converter",
+        description:
+          "Open a Garmin FIT activity or course, view its GPS track and recorded stats, and convert FIT to GPX in your browser.",
+      },
+      es: {
+        name: "Visor FIT y conversor de FIT a GPX",
+        description:
+          "Abre una actividad o ruta FIT de Garmin, consulta el trayecto GPS y los datos registrados, y convierte archivos FIT a GPX en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse FIT et conversion en GPX",
+        description:
+          "Ouvrez une activité ou un parcours Garmin au format FIT, consultez la trace GPS et les statistiques enregistrées, puis convertissez le fichier FIT en GPX dans votre navigateur.",
+      },
+      he: {
+        name: "מציג FIT וממיר ל־GPX",
+        description:
+          "פתחו קובץ Garmin FIT של פעילות מוקלטת או מסלול מתוכנן, הציגו את מסלול ה־GPS ואת הנתונים שנרשמו והמירו את הקובץ ל־GPX בדפדפן.",
+      },
+      hi: {
+        name: "FIT व्यूअर और GPX कन्वर्टर",
+        description:
+          "Garmin की FIT गतिविधि या कोर्स फ़ाइल खोलें, उसका GPS ट्रैक और दर्ज आँकड़े देखें और ब्राउज़र में FIT को GPX में बदलें।",
+      },
+      id: {
+        name: "Penampil FIT dan Konverter ke GPX",
+        description:
+          "Buka berkas aktivitas atau rute FIT Garmin, lihat jejak GPS dan statistik yang terekam, lalu konversi FIT ke GPX di browser.",
+      },
+      it: {
+        name: "Visualizzatore FIT e conversione in GPX",
+        description:
+          "Apri un’attività o un percorso Garmin in formato FIT, consulta la traccia GPS e le statistiche registrate e converti il file FIT in GPX dal browser.",
+      },
+      ja: {
+        name: "FIT ビューアー・GPX 変換",
+        description:
+          "Garmin の FIT アクティビティやコースを開き、GPS トラックや記録データを確認できます。FIT から GPX への変換もブラウザー内で行えます。",
+      },
+      ko: {
+        name: "FIT 뷰어 및 GPX 변환기",
+        description:
+          "Garmin FIT 활동이나 코스 파일을 열어 GPS 트랙과 기록을 확인하고 브라우저에서 FIT를 GPX로 변환하세요.",
+      },
+      ms: {
+        name: "Pemapar FIT dan Penukar GPX",
+        description:
+          "Buka aktiviti atau laluan Garmin FIT, lihat trek GPS dan statistik yang direkodkan, serta tukar FIT kepada GPX dalam pelayar.",
+      },
+      nl: {
+        name: "FIT-viewer en GPX-converter",
+        description:
+          "Open een Garmin-activiteit of -route in FIT-formaat, bekijk de gps-track en de vastgelegde gegevens en zet FIT om naar GPX in je browser.",
+      },
+      no: {
+        name: "FIT-viser med GPX-eksport",
+        description:
+          "Åpne en Garmin-aktivitet eller -løype i FIT-format, se GPS-sporet og de registrerte tallene, og konverter FIT til GPX i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka FIT i konwerter do GPX",
+        description:
+          "Otwórz plik FIT z aktywnością lub trasą Garmin, zobacz ślad GPS i zapisane statystyki oraz przekonwertuj FIT na GPX w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador FIT e conversor para GPX",
+        description:
+          "Abra uma atividade ou rota FIT da Garmin, veja a trilha GPS e os dados registrados e converta arquivos FIT para GPX no navegador.",
+      },
+      ru: {
+        name: "Просмотр FIT и конвертация в GPX",
+        description:
+          "Откройте FIT-файл с тренировкой или маршрутом Garmin, просмотрите GPS-трек и записанные показатели и конвертируйте FIT в GPX в браузере.",
+      },
+      sv: {
+        name: "FIT-visare med GPX-export",
+        description:
+          "Öppna en Garmin-aktivitet eller -bana i FIT-format, se GPS-spåret och de registrerade värdena och konvertera FIT till GPX i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู FIT และแปลงเป็น GPX",
+        description:
+          "เปิดไฟล์กิจกรรมหรือเส้นทาง Garmin FIT ดูเส้นทาง GPS และสถิติที่บันทึกไว้ พร้อมแปลง FIT เป็น GPX ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "FIT Görüntüleyici ve GPX Dönüştürücü",
+        description:
+          "Garmin FIT etkinlik veya parkur dosyasını açın, GPS izini ve kaydedilen istatistikleri inceleyin, FIT dosyanızı tarayıcıda GPX'e dönüştürün.",
+      },
+      vi: {
+        name: "Trình xem FIT và chuyển đổi sang GPX",
+        description:
+          "Mở hoạt động hoặc tuyến đường Garmin FIT, xem vệt đường GPS và số liệu đã ghi, rồi chuyển FIT sang GPX trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "FIT 查看器与 GPX 转换器",
+        description:
+          "打开 Garmin FIT 活动或路线文件，在浏览器中查看 GPS 轨迹和记录的统计数据，并将 FIT 转换为 GPX。",
+      },
+      "zh-TW": {
+        name: "FIT 檢視器與 GPX 轉換器",
+        description:
+          "開啟 Garmin FIT 活動或路線檔案，在瀏覽器中查看 GPS 軌跡與記錄的統計資料，並將 FIT 轉換為 GPX。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["gpx-viewer", "gpx-to-geojson-converter"],
+  },
   "font-subset-generator": {
     slug: "font-subset-generator",
     category: "web",
@@ -99626,6 +100540,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["web-fonts"],
     relatedTools: ["font-subset-generator", "local-font-book"],
+  },
+  "fraction-calculator": {
+    slug: "fraction-calculator",
+    category: "misc",
+    icon: "calculator",
+    tags: [
+      "fractions",
+      "mixed numbers",
+      "simplify fractions",
+      "fraction arithmetic",
+      "common denominator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الكسور",
+        description:
+          "اجمع الكسور والأعداد الكسرية أو اطرحها أو اضربها أو اقسمها أو بسّطها. شاهد الناتج الدقيق ومكافئه العشري وخطوات الحساب.",
+      },
+      de: {
+        name: "Bruchrechner",
+        description:
+          "Addiere, subtrahiere, multipliziere, dividiere oder kürze Brüche und gemischte Zahlen. Sieh das genaue Ergebnis, den Dezimalwert und den Rechenweg.",
+      },
+      en: {
+        name: "Fraction Calculator",
+        description:
+          "Add, subtract, multiply, divide, or simplify fractions and mixed numbers. See the exact answer, its decimal equivalent, and the steps.",
+      },
+      es: {
+        name: "Calculadora de fracciones",
+        description:
+          "Suma, resta, multiplica, divide o simplifica fracciones y números mixtos. Consulta el resultado exacto, su equivalente decimal y los pasos del cálculo.",
+      },
+      fr: {
+        name: "Calculatrice de fractions",
+        description:
+          "Additionnez, soustrayez, multipliez, divisez ou simplifiez des fractions et des nombres mixtes. Affichez le résultat exact, sa valeur décimale et le détail du calcul.",
+      },
+      he: {
+        name: "מחשבון שברים",
+        description:
+          "חברו, חסרו, הכפילו, חלקו או צמצמו שברים ומספרים מעורבים. ראו את התוצאה המדויקת, הערך העשרוני ושלבי החישוב.",
+      },
+      hi: {
+        name: "भिन्न कैलकुलेटर",
+        description:
+          "भिन्नों और मिश्र भिन्नों को जोड़ें, घटाएँ, गुणा या भाग करें, या सरल रूप में लिखें। सटीक नतीजा, उसका दशमलव रूप और गणना के चरण देखें।",
+      },
+      id: {
+        name: "Kalkulator Pecahan",
+        description:
+          "Tambah, kurangi, kalikan, bagi, atau sederhanakan pecahan dan pecahan campuran. Lihat hasil eksak, bentuk desimalnya, dan langkah perhitungannya.",
+      },
+      it: {
+        name: "Calcolatrice per frazioni",
+        description:
+          "Somma, sottrai, moltiplica, dividi o semplifica frazioni e numeri misti. Visualizza il risultato esatto, l’equivalente decimale e i passaggi.",
+      },
+      ja: {
+        name: "分数計算機",
+        description:
+          "分数や帯分数の足し算、引き算、掛け算、割り算、約分ができます。正確な分数の答えと小数、計算過程を確認できます。",
+      },
+      ko: {
+        name: "분수 계산기",
+        description:
+          "분수와 대분수를 더하고, 빼고, 곱하고, 나누거나 약분하세요. 정확한 결과와 소수 값, 계산 과정을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pecahan",
+        description:
+          "Tambah, tolak, darab, bahagi atau permudahkan pecahan dan nombor bercampur. Lihat jawapan tepat, nilai dalam bentuk perpuluhan dan langkah pengiraan.",
+      },
+      nl: {
+        name: "Breukencalculator",
+        description:
+          "Tel breuken en gemengde getallen op, trek ze af, vermenigvuldig ze, deel ze of vereenvoudig ze. Bekijk de exacte uitkomst, de decimale vorm en de rekenstappen.",
+      },
+      no: {
+        name: "Brøkkalkulator",
+        description:
+          "Legg sammen, trekk fra, gang, del og forkort brøker og blandede tall. Se det nøyaktige svaret, desimaltallet og utregningen trinn for trinn.",
+      },
+      pl: {
+        name: "Kalkulator ułamków",
+        description:
+          "Dodawaj, odejmuj, mnóż, dziel i skracaj ułamki oraz liczby mieszane. Sprawdź dokładny wynik, jego zapis dziesiętny i kolejne kroki obliczeń.",
+      },
+      pt: {
+        name: "Calculadora de frações",
+        description:
+          "Some, subtraia, multiplique, divida ou simplifique frações e números mistos. Veja o resultado exato, o equivalente decimal e o passo a passo.",
+      },
+      ru: {
+        name: "Калькулятор дробей",
+        description:
+          "Складывайте, вычитайте, умножайте, делите и сокращайте дроби и смешанные числа. Смотрите точный ответ, его десятичную запись и ход вычислений.",
+      },
+      sv: {
+        name: "Bråkkalkylator",
+        description:
+          "Addera, subtrahera, multiplicera, dividera och förkorta bråk och tal i blandad form. Se det exakta svaret, decimalformen och uträkningen steg för steg.",
+      },
+      th: {
+        name: "เครื่องคำนวณเศษส่วน",
+        description:
+          "บวก ลบ คูณ หาร และย่อเศษส่วนหรือจำนวนคละ ดูคำตอบที่แน่นอน ค่าทศนิยม และวิธีทำทีละขั้น",
+      },
+      tr: {
+        name: "Kesir Hesaplayıcı",
+        description:
+          "Kesirleri ve tam sayılı kesirleri toplayın, çıkarın, çarpın, bölün veya sadeleştirin. Tam sonucu, ondalık karşılığını ve işlem adımlarını görün.",
+      },
+      vi: {
+        name: "Máy tính phân số",
+        description:
+          "Cộng, trừ, nhân, chia và rút gọn phân số hoặc hỗn số. Xem kết quả chính xác, dạng thập phân và các bước tính.",
+      },
+      "zh-CN": {
+        name: "分数计算器",
+        description:
+          "分数和带分数的加、减、乘、除与约分。查看精确结果、对应小数和计算步骤。",
+      },
+      "zh-TW": {
+        name: "分數計算機",
+        description:
+          "計算分數與帶分數的加減乘除或約分。查看精確結果、對應小數及計算步驟。",
+      },
+    },
+    relatedGroups: ["math-calculators"],
+    relatedTools: ["percentage-change-calculator", "unit-converter"],
   },
   "gamepad-tester": {
     slug: "gamepad-tester",
@@ -105852,6 +106897,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["calendar-files"],
     relatedTools: ["ics-calendar-viewer", "ics-csv-converter"],
+  },
+  "id-photo-maker": {
+    slug: "id-photo-maker",
+    category: "image",
+    icon: "contact-round",
+    tags: ["id", "photo", "passport", "visa", "crop", "print", "pdf"],
+    locales: {
+      ar: {
+        name: "أداة إعداد صور الهوية",
+        description:
+          "قصّ صورة للهوية أو جواز السفر أو التأشيرة بمقاس جاهز أو مخصص. نزّل صورة JPG أو جهّز ورقة للطباعة بصيغة PDF أو JPG على مقاس 4 × 6 بوصات أو A4 أو Letter.",
+      },
+      de: {
+        name: "Passbild erstellen",
+        description:
+          "Schneide ein Foto für Ausweis, Reisepass oder Visum passend zu. Lade ein JPG herunter oder erstelle einen Druckbogen als PDF oder JPG für 4 × 6 Zoll, A4 oder US-Letter.",
+      },
+      en: {
+        name: "ID Photo Maker",
+        description:
+          "Crop an ID, passport, or visa photo to a preset or custom size. Download a JPG or make a PDF or JPG print sheet for 4 × 6 in, A4, or Letter paper.",
+      },
+      es: {
+        name: "Foto de carnet",
+        description:
+          "Recorta una foto de carnet, pasaporte o visado al tamaño elegido. Descarga un JPG o prepara una hoja en PDF o JPG para papel de 4 × 6 pulgadas, A4 o carta.",
+      },
+      fr: {
+        name: "Créer une photo d’identité",
+        description:
+          "Recadrez une photo d’identité, de passeport ou de visa au format voulu. Téléchargez un JPG ou créez une planche PDF ou JPG pour du papier 4 × 6 pouces, A4 ou Lettre.",
+      },
+      he: {
+        name: "הכנת תמונות פספורט ותעודה",
+        description:
+          "חתכו תמונה לתעודה, לדרכון או לוויזה למידה קבועה מראש או מותאמת אישית. הורידו תמונת JPG או הכינו דף להדפסה ב-PDF או ב-JPG לנייר בגודל 4 × 6 אינץ׳, A4 או Letter.",
+      },
+      hi: {
+        name: "आईडी फ़ोटो मेकर",
+        description:
+          "आईडी, पासपोर्ट या वीज़ा की फ़ोटो चुनी हुई माप में क्रॉप करें। एक फ़ोटो JPG में डाउनलोड करें या 4 × 6 इंच, A4 या Letter पेपर के लिए PDF या JPG प्रिंट शीट बनाएँ।",
+      },
+      id: {
+        name: "Buat Pasfoto",
+        description:
+          "Potong pasfoto untuk kartu identitas, paspor, atau visa dengan ukuran bawaan atau kustom. Unduh JPG atau buat lembar cetak PDF atau JPG untuk kertas 4 × 6 inci, A4, atau Letter.",
+      },
+      it: {
+        name: "Crea una fototessera",
+        description:
+          "Ritaglia una fototessera per carta d’identità, passaporto o visto nel formato desiderato. Scarica un JPG o crea un foglio PDF o JPG per carta da 4 × 6 pollici, A4 o Letter.",
+      },
+      ja: {
+        name: "証明写真作成",
+        description:
+          "証明写真やパスポート・ビザ用の写真を、プリセットまたは任意のサイズに切り抜きます。写真を 1 枚の JPG で保存でき、複数枚を並べた印刷用 PDF・JPG も 4 × 6 インチ、A4、レターサイズで作れます。",
+      },
+      ko: {
+        name: "증명사진 만들기",
+        description:
+          "증명사진, 여권 사진, 비자 사진을 미리 설정된 크기나 원하는 크기로 자르세요. JPG 한 장을 저장하거나 4 × 6인치 인화지, A4, Letter 용지에 여러 장을 인쇄할 수 있도록 PDF 또는 JPG를 만드세요.",
+      },
+      ms: {
+        name: "Buat Gambar untuk Dokumen",
+        description:
+          "Pangkas gambar kad pengenalan, pasport atau visa mengikut saiz pratetap atau tersuai. Muat turun JPG atau sediakan helaian cetak PDF atau JPG untuk kertas 4 × 6 inci, A4 atau Letter.",
+      },
+      nl: {
+        name: "Pasfoto maken",
+        description:
+          "Snijd een pasfoto voor een identiteitsbewijs, paspoort of visum bij tot een standaardmaat of eigen formaat. Download een JPG of maak een afdrukvel in PDF of JPG voor 4 × 6 inch, A4 of Letter.",
+      },
+      no: {
+        name: "Lag ID-foto",
+        description:
+          "Beskjær et foto til ID-kort, pass eller visum til en standardstørrelse eller egne mål. Last ned en JPG-fil eller lag et utskriftsark i PDF eller JPG for 4 × 6 tommer, A4 eller Letter.",
+      },
+      pl: {
+        name: "Zdjęcia do dokumentów",
+        description:
+          "Przytnij zdjęcie do dowodu, paszportu lub wizy do gotowego albo własnego formatu. Pobierz JPG lub przygotuj arkusz PDF albo JPG na papier 4 × 6 cali, A4 lub Letter.",
+      },
+      pt: {
+        name: "Foto para documento",
+        description:
+          "Recorte sua foto para documento, passaporte ou visto no tamanho desejado. Baixe em JPG ou prepare uma folha em PDF ou JPG para papel de 4 × 6 polegadas, A4 ou Carta.",
+      },
+      ru: {
+        name: "Фото на документы",
+        description:
+          "Обрежьте фото для удостоверения, паспорта или визы по готовым или своим размерам. Скачайте JPG или подготовьте лист в PDF или JPG для бумаги 4 × 6 дюймов, A4 или Letter.",
+      },
+      sv: {
+        name: "Skapa ID-foto",
+        description:
+          "Beskär ett foto för ID-handling, pass eller visum till ett förvalt eller eget format. Ladda ned en JPG-fil eller skapa ett utskriftsark i PDF eller JPG för 4 × 6 tum, A4 eller Letter.",
+      },
+      th: {
+        name: "ทำรูปติดบัตร",
+        description:
+          "ครอบตัดรูปติดบัตร รูปหนังสือเดินทาง หรือรูปวีซ่าตามขนาดสำเร็จรูปหรือขนาดที่กำหนดเอง ดาวน์โหลดรูป JPG หรือจัดแผ่นพิมพ์เป็น PDF หรือ JPG สำหรับกระดาษขนาด 4 × 6 นิ้ว, A4 หรือ Letter",
+      },
+      tr: {
+        name: "Vesikalık Fotoğraf Hazırlama",
+        description:
+          "Kimlik, pasaport veya vize fotoğrafını hazır ya da özel bir ölçüye göre kırpın. Tek fotoğrafı JPG olarak indirin veya 4 × 6 inç, A4 ya da Letter kâğıt için PDF veya JPG baskı sayfası hazırlayın.",
+      },
+      vi: {
+        name: "Tạo ảnh thẻ",
+        description:
+          "Cắt ảnh thẻ, ảnh hộ chiếu hoặc ảnh visa theo kích thước có sẵn hoặc tùy chỉnh. Tải ảnh JPG hoặc tạo bố cục in PDF hay JPG cho giấy 4 × 6 inch, A4 hoặc Letter.",
+      },
+      "zh-CN": {
+        name: "证件照制作",
+        description:
+          "按预设或自定义尺寸裁剪证件照、护照照片和签证照片。下载单张 JPG，或将多张照片排成 PDF 或 JPG，方便用 4 × 6 英寸相纸、A4 或 Letter 纸打印。",
+      },
+      "zh-TW": {
+        name: "證件照製作",
+        description:
+          "以預設或自訂尺寸裁切證件照、護照照片或簽證照片。下載單張 JPG，或將多張照片排版成 PDF 或 JPG，以 4 × 6 吋相紙、A4 或 Letter 紙張列印。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-cropper", "image-resizer", "image-to-pdf-converter"],
   },
   "iges-viewer": {
     slug: "iges-viewer",
@@ -112237,6 +113407,132 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["json-yaml"],
     relatedTools: ["yaml-to-json-converter", "json-formatter"],
   },
+  "jsonl-to-csv-converter": {
+    slug: "jsonl-to-csv-converter",
+    category: "json",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: ["jsonl", "json lines", "ndjson", "csv", "spreadsheet", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل JSONL إلى CSV",
+        description:
+          "حوّل ملفات JSON Lines بامتداد ‎.jsonl‎ أو ‎.ndjson‎ إلى CSV في متصفحك. الصق السجلات أو افتح ملفًا، ثم عاين النتيجة وانسخها أو نزّلها.",
+      },
+      de: {
+        name: "JSONL in CSV umwandeln",
+        description:
+          "Wandle JSON Lines (.jsonl oder .ndjson) direkt im Browser in CSV um. Füge Datensätze ein oder öffne eine Datei. Zeige das Ergebnis an, kopiere es oder lade es herunter.",
+      },
+      en: {
+        name: "JSONL to CSV Converter",
+        description:
+          "Convert JSON Lines (.jsonl or .ndjson) to CSV in your browser. Paste records or open a file, preview the result, and copy or download it.",
+      },
+      es: {
+        name: "Convertidor de JSONL a CSV",
+        description:
+          "Convierte JSON Lines (.jsonl o .ndjson) a CSV en tu navegador. Pega los registros o abre un archivo para ver, copiar o descargar el CSV.",
+      },
+      fr: {
+        name: "Convertisseur JSONL en CSV",
+        description:
+          "Convertissez des données JSON Lines (.jsonl ou .ndjson) en CSV dans votre navigateur. Collez des données ou ouvrez un fichier pour afficher, copier ou télécharger le CSV.",
+      },
+      he: {
+        name: "ממיר JSONL ל־CSV",
+        description:
+          "המירו קובצי JSON Lines עם הסיומת ‎.jsonl‎ או ‎.ndjson‎ ל־CSV בדפדפן. הדביקו רשומות או פתחו קובץ, הציגו את התוצאה והעתיקו או הורידו אותה.",
+      },
+      hi: {
+        name: "JSONL से CSV कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में JSON Lines (.jsonl या .ndjson) को CSV में बदलें। रिकॉर्ड पेस्ट करें या फ़ाइल खोलें, नतीजा देखें और उसे कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengonversi JSONL ke CSV",
+        description:
+          "Konversi JSON Lines (.jsonl atau .ndjson) ke CSV di browser. Tempel data atau buka file, lihat hasilnya, lalu salin atau unduh.",
+      },
+      it: {
+        name: "Convertitore da JSONL a CSV",
+        description:
+          "Converti JSON Lines (.jsonl o .ndjson) in CSV nel browser. Incolla i dati o apri un file per vedere l’anteprima, copiare o scaricare il CSV.",
+      },
+      ja: {
+        name: "JSONLをCSVに変換",
+        description:
+          "JSON Lines（.jsonl または .ndjson）をブラウザでCSVに変換します。レコードを貼り付けるかファイルを開き、結果をプレビューしてコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "JSONL을 CSV로 변환",
+        description:
+          "브라우저에서 JSON Lines(.jsonl 또는 .ndjson)를 CSV로 변환합니다. 레코드를 붙여넣거나 파일을 열고 결과를 미리 본 후 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSONL kepada CSV",
+        description:
+          "Tukar JSON Lines (.jsonl atau .ndjson) kepada CSV dalam pelayar anda. Tampal rekod atau buka fail, pratonton hasil, kemudian salin atau muat turun.",
+      },
+      nl: {
+        name: "JSONL naar CSV converteren",
+        description:
+          "Zet JSON Lines (.jsonl of .ndjson) om naar CSV in je browser. Plak records of open een bestand om de CSV te bekijken, te kopiëren of te downloaden.",
+      },
+      no: {
+        name: "Konverter JSONL til CSV",
+        description:
+          "Konverter JSON Lines (.jsonl eller .ndjson) til CSV i nettleseren. Lim inn oppføringer eller åpne en fil, forhåndsvis resultatet og kopier eller last det ned.",
+      },
+      pl: {
+        name: "Konwerter JSONL na CSV",
+        description:
+          "Konwertuj JSON Lines (.jsonl lub .ndjson) na CSV w przeglądarce. Wklej rekordy lub otwórz plik, sprawdź podgląd, a następnie skopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Conversor de JSONL para CSV",
+        description:
+          "Converta JSON Lines (.jsonl ou .ndjson) para CSV no navegador. Cole os registros ou abra um arquivo para visualizar, copiar ou baixar o CSV.",
+      },
+      ru: {
+        name: "Конвертер JSONL в CSV",
+        description:
+          "Преобразуйте JSON Lines (.jsonl или .ndjson) в CSV прямо в браузере. Вставьте записи или откройте файл, просмотрите результат, скопируйте или скачайте его.",
+      },
+      sv: {
+        name: "Omvandla JSONL till CSV",
+        description:
+          "Omvandla JSON Lines (.jsonl eller .ndjson) till CSV i webbläsaren. Klistra in poster eller öppna en fil, förhandsgranska resultatet och kopiera eller ladda ner det.",
+      },
+      th: {
+        name: "ตัวแปลง JSONL เป็น CSV",
+        description:
+          "แปลง JSON Lines (.jsonl หรือ .ndjson) เป็น CSV ในเบราว์เซอร์ วางข้อมูลหรือเปิดไฟล์ ดูตัวอย่างผลลัพธ์ แล้วคัดลอกหรือดาวน์โหลดได้",
+      },
+      tr: {
+        name: "JSONL’den CSV’ye Dönüştürücü",
+        description:
+          "JSON Lines (.jsonl veya .ndjson) verilerini tarayıcınızda CSV’ye dönüştürün. Kayıtları yapıştırın veya bir dosya açın, sonucu önizleyip kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển JSONL sang CSV",
+        description:
+          "Chuyển JSON Lines (.jsonl hoặc .ndjson) sang CSV ngay trong trình duyệt. Dán dữ liệu hoặc mở tệp, xem trước kết quả rồi sao chép hoặc tải xuống.",
+      },
+      "zh-CN": {
+        name: "JSONL 转 CSV 转换器",
+        description:
+          "在浏览器中将 JSON Lines（.jsonl 或 .ndjson）转换为 CSV。粘贴记录或打开文件，预览结果，然后复制或下载。",
+      },
+      "zh-TW": {
+        name: "JSONL 轉 CSV 轉換器",
+        description:
+          "在瀏覽器中將 JSON Lines（.jsonl 或 .ndjson）轉換為 CSV。貼上記錄或開啟檔案，預覽結果後複製或下載。",
+      },
+    },
+    relatedGroups: ["json-csv"],
+    relatedTools: ["jsonl-viewer", "json-to-csv-converter", "csv-editor"],
+  },
   "jsonl-viewer": {
     slug: "jsonl-viewer",
     category: "json",
@@ -112370,7 +113666,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["json-inspection"],
-    relatedTools: ["json-formatter", "jsonpath-tester"],
+    relatedTools: [
+      "jsonl-to-csv-converter",
+      "json-formatter",
+      "jsonpath-tester",
+    ],
   },
   "jsonpath-tester": {
     slug: "jsonpath-tester",

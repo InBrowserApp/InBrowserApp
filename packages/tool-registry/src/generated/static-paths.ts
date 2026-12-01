@@ -13710,6 +13710,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dwg-to-pdf-converter",
+    language: "ar",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "de",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "en",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "es",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "fr",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "he",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "hi",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "id",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "it",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "ja",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "ko",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "ms",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "nl",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "no",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "pl",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "pt",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "ru",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "sv",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "th",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "tr",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "vi",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "dwg-viewer",
     language: "ar",
   },
@@ -16838,6 +16930,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fit-viewer",
+    language: "ar",
+  },
+  {
+    slug: "fit-viewer",
+    language: "de",
+  },
+  {
+    slug: "fit-viewer",
+    language: "en",
+  },
+  {
+    slug: "fit-viewer",
+    language: "es",
+  },
+  {
+    slug: "fit-viewer",
+    language: "fr",
+  },
+  {
+    slug: "fit-viewer",
+    language: "he",
+  },
+  {
+    slug: "fit-viewer",
+    language: "hi",
+  },
+  {
+    slug: "fit-viewer",
+    language: "id",
+  },
+  {
+    slug: "fit-viewer",
+    language: "it",
+  },
+  {
+    slug: "fit-viewer",
+    language: "ja",
+  },
+  {
+    slug: "fit-viewer",
+    language: "ko",
+  },
+  {
+    slug: "fit-viewer",
+    language: "ms",
+  },
+  {
+    slug: "fit-viewer",
+    language: "nl",
+  },
+  {
+    slug: "fit-viewer",
+    language: "no",
+  },
+  {
+    slug: "fit-viewer",
+    language: "pl",
+  },
+  {
+    slug: "fit-viewer",
+    language: "pt",
+  },
+  {
+    slug: "fit-viewer",
+    language: "ru",
+  },
+  {
+    slug: "fit-viewer",
+    language: "sv",
+  },
+  {
+    slug: "fit-viewer",
+    language: "th",
+  },
+  {
+    slug: "fit-viewer",
+    language: "tr",
+  },
+  {
+    slug: "fit-viewer",
+    language: "vi",
+  },
+  {
+    slug: "fit-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "fit-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "font-subset-generator",
     language: "ar",
   },
@@ -17019,6 +17203,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "font-to-woff2",
+    language: "zh-TW",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "ar",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "de",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "en",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "es",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "fr",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "he",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "hi",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "id",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "it",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "ja",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "ko",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "ms",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "nl",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "no",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "pl",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "pt",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "ru",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "sv",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "th",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "tr",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "vi",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fraction-calculator",
     language: "zh-TW",
   },
   {
@@ -21435,6 +21711,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "ics-merger",
+    language: "zh-TW",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "ar",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "de",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "en",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "es",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "fr",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "he",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "hi",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "id",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "it",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "ja",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "ko",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "ms",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "nl",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "no",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "pl",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "pt",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "ru",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "sv",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "th",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "tr",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "vi",
+  },
+  {
+    slug: "id-photo-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "id-photo-maker",
     language: "zh-TW",
   },
   {
@@ -26035,6 +26403,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "json-to-yaml-converter",
+    language: "zh-TW",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
     language: "zh-TW",
   },
   {

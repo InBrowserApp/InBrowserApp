@@ -1,0 +1,20 @@
+{
+  "chooseFile": "FIT-Datei öffnen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "oder hierher ziehen",
+  "privacy": "Deine FIT-Datei bleibt in deinem Browser.",
+  "example": "Beispiel ausprobieren",
+  "map": "Karte mit FIT-Track",
+  "fit": "Gesamten Track anzeigen",
+  "zoomIn": "Vergrößern",
+  "zoomOut": "Verkleinern",
+  "loading": "FIT-Datei wird gelesen …",
+  "invalid": "Die FIT-Datei konnte nicht gelesen werden. Wähle eine gültige Aktivitäts- oder Streckendatei.",
+  "noGps": "Für die Kartenansicht und den GPX-Export braucht die Datei GPS-Punkte.",
+  "download": "GPX herunterladen",
+  "gpsPoints": "GPS-Punkte",
+  "distance": "Aufgezeichnete Distanz",
+  "duration": "Timerzeit",
+  "heartRate": "Durchschnittliche Herzfrequenz",
+  "beats": "{value} bpm"
+}

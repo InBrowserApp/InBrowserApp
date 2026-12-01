@@ -749,6 +749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG to PDF Converter",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG Viewer",
     slug: "dwg-viewer",
   },
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "FIT Viewer & GPX Converter",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "Font Subset Generator",
     slug: "font-subset-generator",
@@ -926,6 +936,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "TTF & OTF to WOFF2 Converter",
     slug: "font-to-woff2",
+  },
+  {
+    category: "misc",
+    name: "Fraction Calculator",
+    slug: "fraction-calculator",
   },
   {
     category: "misc",
@@ -1166,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "ICS Calendar Merger",
     slug: "ics-merger",
+  },
+  {
+    category: "image",
+    name: "ID Photo Maker",
+    slug: "id-photo-maker",
   },
   {
     category: "3d-cad",
@@ -1416,6 +1436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML Converter",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "json",
+    name: "JSONL to CSV Converter",
+    slug: "jsonl-to-csv-converter",
   },
   {
     category: "json",

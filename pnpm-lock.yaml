@@ -938,6 +938,9 @@ catalogs:
     file-type:
       specifier: 22.3.0
       version: 22.3.0
+    fit-file-parser:
+      specifier: 6.2.10
+      version: 6.2.10
     foliate-js:
       specifier: 1.0.1
       version: 1.0.1
@@ -2933,6 +2936,9 @@ importers:
       '@tool/dwg-to-dxf-converter':
         specifier: workspace:*
         version: link:../../tools/dwg-to-dxf-converter
+      '@tool/dwg-to-pdf-converter':
+        specifier: workspace:*
+        version: link:../../tools/dwg-to-pdf-converter
       '@tool/dwg-viewer':
         specifier: workspace:*
         version: link:../../tools/dwg-viewer
@@ -3035,12 +3041,18 @@ importers:
       '@tool/filecoin-storage-cost-calculator':
         specifier: workspace:*
         version: link:../../tools/filecoin-storage-cost-calculator
+      '@tool/fit-viewer':
+        specifier: workspace:*
+        version: link:../../tools/fit-viewer
       '@tool/font-subset-generator':
         specifier: workspace:*
         version: link:../../tools/font-subset-generator
       '@tool/font-to-woff2':
         specifier: workspace:*
         version: link:../../tools/font-to-woff2
+      '@tool/fraction-calculator':
+        specifier: workspace:*
+        version: link:../../tools/fraction-calculator
       '@tool/gamepad-tester':
         specifier: workspace:*
         version: link:../../tools/gamepad-tester
@@ -3185,6 +3197,9 @@ importers:
       '@tool/ics-merger':
         specifier: workspace:*
         version: link:../../tools/ics-merger
+      '@tool/id-photo-maker':
+        specifier: workspace:*
+        version: link:../../tools/id-photo-maker
       '@tool/iges-viewer':
         specifier: workspace:*
         version: link:../../tools/iges-viewer
@@ -3335,6 +3350,9 @@ importers:
       '@tool/json-to-yaml-converter':
         specifier: workspace:*
         version: link:../../tools/json-to-yaml-converter
+      '@tool/jsonl-to-csv-converter':
+        specifier: workspace:*
+        version: link:../../tools/jsonl-to-csv-converter
       '@tool/jsonl-viewer':
         specifier: workspace:*
         version: link:../../tools/jsonl-viewer
@@ -8402,6 +8420,27 @@ importers:
         specifier: 'catalog:'
         version: 19.3.1(react@19.3.1)
 
+  tools/dwg-to-pdf-converter:
+    dependencies:
+      '@workspace/dwg-conversion':
+        specifier: workspace:*
+        version: link:../../packages/lib/dwg-conversion
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+
   tools/dwg-viewer:
     dependencies:
       '@workspace/dwg-conversion':
@@ -8428,9 +8467,6 @@ importers:
       '@workspace/dxf-drawing':
         specifier: workspace:*
         version: link:../../packages/lib/dxf-drawing
-      '@workspace/svg-pdf':
-        specifier: workspace:*
-        version: link:../../packages/lib/svg-pdf
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk
@@ -8446,10 +8482,6 @@ importers:
       react-dom:
         specifier: 'catalog:'
         version: 19.3.1(react@19.3.1)
-    devDependencies:
-      vitest:
-        specifier: 'catalog:'
-        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
   tools/dxf-to-svg-converter:
     dependencies:
@@ -9315,6 +9347,40 @@ importers:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
+  tools/fit-viewer:
+    dependencies:
+      '@types/geojson':
+        specifier: 'catalog:'
+        version: 7946.0.16
+      '@workspace/geospatial':
+        specifier: workspace:*
+        version: link:../../packages/lib/geospatial
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      fit-file-parser:
+        specifier: 'catalog:'
+        version: 6.2.10
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@testing-library/react':
+        specifier: 'catalog:'
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
   tools/font-subset-generator:
     dependencies:
       '@workspace/tool-sdk':
@@ -9369,6 +9435,34 @@ importers:
       woff2-encoder:
         specifier: 'catalog:'
         version: 2.0.0
+    devDependencies:
+      '@testing-library/react':
+        specifier: 'catalog:'
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/fraction-calculator:
+    dependencies:
+      '@workspace/localized-number':
+        specifier: workspace:*
+        version: link:../../packages/lib/localized-number
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -10753,6 +10847,37 @@ importers:
       astro:
         specifier: 'catalog:'
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@testing-library/react':
+        specifier: 'catalog:'
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/id-photo-maker:
+    dependencies:
+      '@workspace/raster-image':
+        specifier: workspace:*
+        version: link:../../packages/lib/raster-image
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      pdf-lib:
+        specifier: 'catalog:'
+        version: 1.17.1
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -12165,6 +12290,40 @@ importers:
       '@testing-library/react':
         specifier: 'catalog:'
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/jsonl-to-csv-converter:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      jsonc-parser:
+        specifier: 'catalog:'
+        version: 3.3.1
+      papaparse:
+        specifier: 'catalog:'
+        version: 5.7.1
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@testing-library/react':
+        specifier: 'catalog:'
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@types/papaparse':
+        specifier: 'catalog:'
+        version: 5.5.2
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -26916,6 +27075,9 @@ packages:
     resolution: {integrity: sha512-PpOwAdQ/YlXQ2vj8a3h8IipDuYRi3wceVQQGYWxNINccq40Anw7BlsEXCMbt1Zt+OLA6Fq9suIpIWD0OsnISlw==}
     engines: {node: '>=8'}
 
+  fit-file-parser@6.2.10:
+    resolution: {integrity: sha512-BCitfBTjI8WFgk2hOMtwNkACSHhUxYADVzPVIn5HzIXMuNLZy/TaLZsyrZY1eoPyOEqAAf2bOju7zMm/3WZ2mQ==}
+
   flatbuffers@25.9.23:
     resolution: {integrity: sha512-MI1qs7Lo4Syw0EOzUl0xjs2lsoeqFku44KpngfIduHBYvzm8h2+7K8YMQh1JtVVVrUvhLpNwqVi4DERegUJhPQ==}
 
@@ -37137,6 +37299,10 @@ snapshots:
     dependencies:
       locate-path: 5.0.0
       path-exists: 4.0.0
+
+  fit-file-parser@6.2.10:
+    dependencies:
+      buffer: 6.0.3
 
   flatbuffers@25.9.23: {}
 

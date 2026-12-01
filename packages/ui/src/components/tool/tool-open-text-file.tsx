@@ -40,7 +40,9 @@ export function ToolOpenTextFile({
   )
 }
 
-export function useTextFileImport() {
+export function useTextFileImport(
+  decode: (file: File) => Promise<string> = (file) => file.text()
+) {
   const revision = useRef(0)
   return {
     cancel: () => {
@@ -54,7 +56,7 @@ export function useTextFileImport() {
       const selected = ++revision.current
       let source: string
       try {
-        source = await file.text()
+        source = await decode(file)
       } catch {
         if (selected === revision.current) onError()
         return
