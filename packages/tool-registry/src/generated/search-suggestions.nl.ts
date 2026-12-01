@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-editor",
   },
   {
+    category: "geo",
+    name: "Coördinatenkaart voor CSV en Excel",
+    slug: "csv-excel-coordinate-map",
+  },
+  {
     category: "spreadsheet",
     name: "CSV en Excel naar SQLite converteren",
     slug: "csv-excel-to-sqlite",

@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-editor",
   },
   {
+    category: "geo",
+    name: "CSV और Excel के निर्देशांकों का मानचित्र",
+    slug: "csv-excel-coordinate-map",
+  },
+  {
     category: "spreadsheet",
     name: "CSV और Excel को SQLite में बदलें",
     slug: "csv-excel-to-sqlite",

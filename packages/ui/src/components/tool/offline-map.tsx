@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react"
-import { feature } from "topojson-client"
-import atlas from "world-atlas/land-110m.json"
 import { Button } from "@workspace/ui/components/ui/button"
+import { worldLand } from "./offline-land"
 import { Maximize2, ZoomIn, ZoomOut } from "@workspace/ui/icons"
 import type { Feature, Geometry } from "geojson"
 import type { GeoJSON, Map as LeafletMap } from "leaflet"
@@ -17,10 +16,6 @@ type MapMessages = Readonly<{
 
 type MapState = Readonly<{ leaflet: typeof import("leaflet"); map: LeafletMap }>
 
-const worldLand = feature(
-  atlas as unknown as Parameters<typeof feature>[0],
-  "land"
-)
 const worldCenter: [number, number] = [24, 0]
 const dataStyle = {
   color: "var(--offline-map-accent)",

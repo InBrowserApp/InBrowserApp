@@ -1,0 +1,4 @@
+{
+  "name": "Bản đồ tọa độ CSV và Excel",
+  "description": "Hiển thị vĩ độ và kinh độ từ tệp CSV hoặc Excel trên bản đồ. Chọn cột tọa độ, đặt nhãn cho điểm và tải GeoJSON ngay trong trình duyệt."
+}

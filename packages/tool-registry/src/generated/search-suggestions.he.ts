@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-editor",
   },
   {
+    category: "geo",
+    name: "מיפוי קואורדינטות מ־CSV ומ־Excel",
+    slug: "csv-excel-coordinate-map",
+  },
+  {
     category: "spreadsheet",
     name: "ממיר CSV ו־Excel ל־SQLite",
     slug: "csv-excel-to-sqlite",

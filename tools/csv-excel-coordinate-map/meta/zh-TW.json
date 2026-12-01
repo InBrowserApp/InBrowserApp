@@ -1,0 +1,4 @@
+{
+  "name": "CSV / Excel 座標地圖",
+  "description": "將 CSV 或 Excel 檔案中的經緯度顯示在地圖上。選擇座標欄和點的標籤，並在瀏覽器中下載 GeoJSON。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "CSV·Excel 좌표 지도",
+  "description": "CSV 또는 Excel 파일의 위도와 경도를 지도에 표시합니다. 좌표 열과 지점 레이블을 선택하고 브라우저에서 GeoJSON을 다운로드하세요."
+}

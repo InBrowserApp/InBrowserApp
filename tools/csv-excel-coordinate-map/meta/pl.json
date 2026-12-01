@@ -1,0 +1,4 @@
+{
+  "name": "Mapa współrzędnych z CSV i Excela",
+  "description": "Nanieś na mapę punkty według szerokości i długości geograficznej z pliku CSV lub Excela. Wybierz kolumny ze współrzędnymi, dodaj etykiety i pobierz plik GeoJSON w przeglądarce."
+}

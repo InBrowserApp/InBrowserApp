@@ -1,0 +1,4 @@
+{
+  "name": "CSV / Excel 坐标地图",
+  "description": "将 CSV 或 Excel 文件中的经纬度显示在地图上。选择坐标列和点的标签，并在浏览器中下载 GeoJSON。"
+}

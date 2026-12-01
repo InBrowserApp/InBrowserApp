@@ -1,0 +1,4 @@
+{
+  "name": "Coördinatenkaart voor CSV en Excel",
+  "description": "Zet lengte- en breedtegraden uit een CSV- of Excel-bestand op de kaart. Kies de kolommen, geef punten een label en download de kaartgegevens als GeoJSON in je browser."
+}

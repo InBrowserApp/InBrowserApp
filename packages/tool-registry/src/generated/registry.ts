@@ -13906,6 +13906,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "csv-excel-coordinate-map",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "map",
+    tags: [
+      "csv",
+      "excel",
+      "xlsx",
+      "coordinates",
+      "latitude",
+      "longitude",
+      "map",
+      "plot",
+      "geojson",
+    ],
+    locales: {
+      ar: {
+        name: "عرض إحداثيات CSV وExcel على الخريطة",
+        description:
+          "اعرض إحداثيات خطوط العرض والطول من ملف CSV أو Excel على خريطة. اختر أعمدة الإحداثيات وسمِّ النقاط، ثم نزّلها بتنسيق GeoJSON مباشرة من متصفحك.",
+      },
+      de: {
+        name: "Koordinatenkarte für CSV und Excel",
+        description:
+          "Zeige Breiten- und Längengrade aus einer CSV- oder Excel-Datei auf einer Karte an. Wähle die Spalten, beschrifte Punkte und lade die Daten im Browser als GeoJSON herunter.",
+      },
+      en: {
+        name: "CSV & Excel Coordinate Map",
+        description:
+          "Plot latitude and longitude from a CSV or Excel file. Choose the coordinate columns, label points, and download a GeoJSON map in your browser.",
+      },
+      es: {
+        name: "Mapa de coordenadas CSV y Excel",
+        description:
+          "Muestra en un mapa las coordenadas de latitud y longitud de un archivo CSV o Excel. Elige las columnas, etiqueta los puntos y descarga el mapa en formato GeoJSON desde el navegador.",
+      },
+      fr: {
+        name: "Carte de coordonnées CSV et Excel",
+        description:
+          "Placez sur une carte les latitudes et longitudes d’un fichier CSV ou Excel. Choisissez les colonnes, nommez les points et téléchargez un fichier GeoJSON depuis votre navigateur.",
+      },
+      he: {
+        name: "מיפוי קואורדינטות מ־CSV ומ־Excel",
+        description:
+          "הציגו קווי רוחב ואורך מקובץ CSV או Excel על המפה. בחרו את עמודות הקואורדינטות, הוסיפו תוויות לנקודות והורידו את נתוני המפה בפורמט GeoJSON מהדפדפן.",
+      },
+      hi: {
+        name: "CSV और Excel के निर्देशांकों का मानचित्र",
+        description:
+          "CSV या Excel फ़ाइल से अक्षांश और देशांतर को मानचित्र पर दिखाएँ। निर्देशांक वाले कॉलम चुनें, बिंदुओं को नाम दें और ब्राउज़र से GeoJSON फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Peta Koordinat CSV & Excel",
+        description:
+          "Tampilkan lintang dan bujur dari file CSV atau Excel di peta. Pilih kolom koordinat, beri label titik, dan unduh GeoJSON di browser.",
+      },
+      it: {
+        name: "Mappa di coordinate CSV ed Excel",
+        description:
+          "Mostra su una mappa latitudine e longitudine da un file CSV o Excel. Scegli le colonne, assegna un’etichetta ai punti e scarica il GeoJSON dal browser.",
+      },
+      ja: {
+        name: "CSV・Excelの座標を地図に表示",
+        description:
+          "CSVやExcelファイルの緯度・経度を地図に表示します。座標列とポイントのラベルを選び、ブラウザでGeoJSONをダウンロードできます。",
+      },
+      ko: {
+        name: "CSV·Excel 좌표 지도",
+        description:
+          "CSV 또는 Excel 파일의 위도와 경도를 지도에 표시합니다. 좌표 열과 지점 레이블을 선택하고 브라우저에서 GeoJSON을 다운로드하세요.",
+      },
+      ms: {
+        name: "Peta Koordinat CSV & Excel",
+        description:
+          "Paparkan latitud dan longitud daripada fail CSV atau Excel pada peta. Pilih lajur koordinat, labelkan titik dan muat turun GeoJSON dalam pelayar.",
+      },
+      nl: {
+        name: "Coördinatenkaart voor CSV en Excel",
+        description:
+          "Zet lengte- en breedtegraden uit een CSV- of Excel-bestand op de kaart. Kies de kolommen, geef punten een label en download de kaartgegevens als GeoJSON in je browser.",
+      },
+      no: {
+        name: "Koordinatkart for CSV og Excel",
+        description:
+          "Vis breddegrad og lengdegrad fra en CSV- eller Excel-fil på kartet. Velg kolonner, gi kartpunktene etiketter og last ned kartdata som GeoJSON i nettleseren.",
+      },
+      pl: {
+        name: "Mapa współrzędnych z CSV i Excela",
+        description:
+          "Nanieś na mapę punkty według szerokości i długości geograficznej z pliku CSV lub Excela. Wybierz kolumny ze współrzędnymi, dodaj etykiety i pobierz plik GeoJSON w przeglądarce.",
+      },
+      pt: {
+        name: "Mapa de coordenadas de CSV e Excel",
+        description:
+          "Mostre as coordenadas de latitude e longitude de um arquivo CSV ou Excel em um mapa. Escolha as colunas, rotule os pontos e baixe os dados em GeoJSON no navegador.",
+      },
+      ru: {
+        name: "Карта координат из CSV и Excel",
+        description:
+          "Нанесите на карту точки по широте и долготе из CSV или Excel. Выберите столбцы с координатами и подписями, затем скачайте точки в GeoJSON прямо в браузере.",
+      },
+      sv: {
+        name: "Koordinatkarta för CSV och Excel",
+        description:
+          "Visa latitud och longitud från en CSV- eller Excel-fil på en karta. Välj kolumner, märk punkterna och ladda ned kartdata som GeoJSON i webbläsaren.",
+      },
+      th: {
+        name: "แผนที่พิกัด CSV และ Excel",
+        description:
+          "แสดงละติจูดและลองจิจูดจากไฟล์ CSV หรือ Excel บนแผนที่ เลือกคอลัมน์พิกัดและป้ายกำกับจุด แล้วดาวน์โหลด GeoJSON ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "CSV ve Excel Koordinat Haritası",
+        description:
+          "CSV veya Excel dosyasındaki enlem ve boylamları haritada gösterin. Koordinat sütunlarını seçin, noktaları etiketleyin ve harita verilerini tarayıcınızdan GeoJSON olarak indirin.",
+      },
+      vi: {
+        name: "Bản đồ tọa độ CSV và Excel",
+        description:
+          "Hiển thị vĩ độ và kinh độ từ tệp CSV hoặc Excel trên bản đồ. Chọn cột tọa độ, đặt nhãn cho điểm và tải GeoJSON ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CSV / Excel 坐标地图",
+        description:
+          "将 CSV 或 Excel 文件中的经纬度显示在地图上。选择坐标列和点的标签，并在浏览器中下载 GeoJSON。",
+      },
+      "zh-TW": {
+        name: "CSV / Excel 座標地圖",
+        description:
+          "將 CSV 或 Excel 檔案中的經緯度顯示在地圖上。選擇座標欄和點的標籤，並在瀏覽器中下載 GeoJSON。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geojson-viewer", "csv-editor", "xlsx-viewer"],
+  },
+  {
     slug: "csv-excel-to-sqlite",
     category: "spreadsheet",
     secondaryCategories: ["developer"],
@@ -81409,6 +81545,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "csv-to-xlsx-converter",
       "spreadsheet-data-export",
     ],
+  },
+  "csv-excel-coordinate-map": {
+    slug: "csv-excel-coordinate-map",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "map",
+    tags: [
+      "csv",
+      "excel",
+      "xlsx",
+      "coordinates",
+      "latitude",
+      "longitude",
+      "map",
+      "plot",
+      "geojson",
+    ],
+    locales: {
+      ar: {
+        name: "عرض إحداثيات CSV وExcel على الخريطة",
+        description:
+          "اعرض إحداثيات خطوط العرض والطول من ملف CSV أو Excel على خريطة. اختر أعمدة الإحداثيات وسمِّ النقاط، ثم نزّلها بتنسيق GeoJSON مباشرة من متصفحك.",
+      },
+      de: {
+        name: "Koordinatenkarte für CSV und Excel",
+        description:
+          "Zeige Breiten- und Längengrade aus einer CSV- oder Excel-Datei auf einer Karte an. Wähle die Spalten, beschrifte Punkte und lade die Daten im Browser als GeoJSON herunter.",
+      },
+      en: {
+        name: "CSV & Excel Coordinate Map",
+        description:
+          "Plot latitude and longitude from a CSV or Excel file. Choose the coordinate columns, label points, and download a GeoJSON map in your browser.",
+      },
+      es: {
+        name: "Mapa de coordenadas CSV y Excel",
+        description:
+          "Muestra en un mapa las coordenadas de latitud y longitud de un archivo CSV o Excel. Elige las columnas, etiqueta los puntos y descarga el mapa en formato GeoJSON desde el navegador.",
+      },
+      fr: {
+        name: "Carte de coordonnées CSV et Excel",
+        description:
+          "Placez sur une carte les latitudes et longitudes d’un fichier CSV ou Excel. Choisissez les colonnes, nommez les points et téléchargez un fichier GeoJSON depuis votre navigateur.",
+      },
+      he: {
+        name: "מיפוי קואורדינטות מ־CSV ומ־Excel",
+        description:
+          "הציגו קווי רוחב ואורך מקובץ CSV או Excel על המפה. בחרו את עמודות הקואורדינטות, הוסיפו תוויות לנקודות והורידו את נתוני המפה בפורמט GeoJSON מהדפדפן.",
+      },
+      hi: {
+        name: "CSV और Excel के निर्देशांकों का मानचित्र",
+        description:
+          "CSV या Excel फ़ाइल से अक्षांश और देशांतर को मानचित्र पर दिखाएँ। निर्देशांक वाले कॉलम चुनें, बिंदुओं को नाम दें और ब्राउज़र से GeoJSON फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Peta Koordinat CSV & Excel",
+        description:
+          "Tampilkan lintang dan bujur dari file CSV atau Excel di peta. Pilih kolom koordinat, beri label titik, dan unduh GeoJSON di browser.",
+      },
+      it: {
+        name: "Mappa di coordinate CSV ed Excel",
+        description:
+          "Mostra su una mappa latitudine e longitudine da un file CSV o Excel. Scegli le colonne, assegna un’etichetta ai punti e scarica il GeoJSON dal browser.",
+      },
+      ja: {
+        name: "CSV・Excelの座標を地図に表示",
+        description:
+          "CSVやExcelファイルの緯度・経度を地図に表示します。座標列とポイントのラベルを選び、ブラウザでGeoJSONをダウンロードできます。",
+      },
+      ko: {
+        name: "CSV·Excel 좌표 지도",
+        description:
+          "CSV 또는 Excel 파일의 위도와 경도를 지도에 표시합니다. 좌표 열과 지점 레이블을 선택하고 브라우저에서 GeoJSON을 다운로드하세요.",
+      },
+      ms: {
+        name: "Peta Koordinat CSV & Excel",
+        description:
+          "Paparkan latitud dan longitud daripada fail CSV atau Excel pada peta. Pilih lajur koordinat, labelkan titik dan muat turun GeoJSON dalam pelayar.",
+      },
+      nl: {
+        name: "Coördinatenkaart voor CSV en Excel",
+        description:
+          "Zet lengte- en breedtegraden uit een CSV- of Excel-bestand op de kaart. Kies de kolommen, geef punten een label en download de kaartgegevens als GeoJSON in je browser.",
+      },
+      no: {
+        name: "Koordinatkart for CSV og Excel",
+        description:
+          "Vis breddegrad og lengdegrad fra en CSV- eller Excel-fil på kartet. Velg kolonner, gi kartpunktene etiketter og last ned kartdata som GeoJSON i nettleseren.",
+      },
+      pl: {
+        name: "Mapa współrzędnych z CSV i Excela",
+        description:
+          "Nanieś na mapę punkty według szerokości i długości geograficznej z pliku CSV lub Excela. Wybierz kolumny ze współrzędnymi, dodaj etykiety i pobierz plik GeoJSON w przeglądarce.",
+      },
+      pt: {
+        name: "Mapa de coordenadas de CSV e Excel",
+        description:
+          "Mostre as coordenadas de latitude e longitude de um arquivo CSV ou Excel em um mapa. Escolha as colunas, rotule os pontos e baixe os dados em GeoJSON no navegador.",
+      },
+      ru: {
+        name: "Карта координат из CSV и Excel",
+        description:
+          "Нанесите на карту точки по широте и долготе из CSV или Excel. Выберите столбцы с координатами и подписями, затем скачайте точки в GeoJSON прямо в браузере.",
+      },
+      sv: {
+        name: "Koordinatkarta för CSV och Excel",
+        description:
+          "Visa latitud och longitud från en CSV- eller Excel-fil på en karta. Välj kolumner, märk punkterna och ladda ned kartdata som GeoJSON i webbläsaren.",
+      },
+      th: {
+        name: "แผนที่พิกัด CSV และ Excel",
+        description:
+          "แสดงละติจูดและลองจิจูดจากไฟล์ CSV หรือ Excel บนแผนที่ เลือกคอลัมน์พิกัดและป้ายกำกับจุด แล้วดาวน์โหลด GeoJSON ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "CSV ve Excel Koordinat Haritası",
+        description:
+          "CSV veya Excel dosyasındaki enlem ve boylamları haritada gösterin. Koordinat sütunlarını seçin, noktaları etiketleyin ve harita verilerini tarayıcınızdan GeoJSON olarak indirin.",
+      },
+      vi: {
+        name: "Bản đồ tọa độ CSV và Excel",
+        description:
+          "Hiển thị vĩ độ và kinh độ từ tệp CSV hoặc Excel trên bản đồ. Chọn cột tọa độ, đặt nhãn cho điểm và tải GeoJSON ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CSV / Excel 坐标地图",
+        description:
+          "将 CSV 或 Excel 文件中的经纬度显示在地图上。选择坐标列和点的标签，并在浏览器中下载 GeoJSON。",
+      },
+      "zh-TW": {
+        name: "CSV / Excel 座標地圖",
+        description:
+          "將 CSV 或 Excel 檔案中的經緯度顯示在地圖上。選擇座標欄和點的標籤，並在瀏覽器中下載 GeoJSON。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geojson-viewer", "csv-editor", "xlsx-viewer"],
   },
   "csv-excel-to-sqlite": {
     slug: "csv-excel-to-sqlite",

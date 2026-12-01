@@ -1,0 +1,4 @@
+{
+  "name": "Carte de coordonnées CSV et Excel",
+  "description": "Placez sur une carte les latitudes et longitudes d’un fichier CSV ou Excel. Choisissez les colonnes, nommez les points et téléchargez un fichier GeoJSON depuis votre navigateur."
+}

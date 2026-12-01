@@ -1,0 +1,4 @@
+{
+  "name": "Koordinatkart for CSV og Excel",
+  "description": "Vis breddegrad og lengdegrad fra en CSV- eller Excel-fil på kartet. Velg kolonner, gi kartpunktene etiketter og last ned kartdata som GeoJSON i nettleseren."
+}

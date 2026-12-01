@@ -1,0 +1,4 @@
+{
+  "name": "CSV ve Excel Koordinat Haritası",
+  "description": "CSV veya Excel dosyasındaki enlem ve boylamları haritada gösterin. Koordinat sütunlarını seçin, noktaları etiketleyin ve harita verilerini tarayıcınızdan GeoJSON olarak indirin."
+}
