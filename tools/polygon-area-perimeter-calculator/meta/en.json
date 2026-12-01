@@ -1,0 +1,4 @@
+{
+  "name": "Polygon Area & Perimeter Calculator",
+  "description": "Calculate the area and perimeter of a polygon from GPS coordinates or GeoJSON. Preview the shape on a map and see results in hectares, acres, and other units."
+}

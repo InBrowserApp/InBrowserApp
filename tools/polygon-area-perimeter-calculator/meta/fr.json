@@ -1,0 +1,4 @@
+{
+  "name": "Calcul d’aire et de périmètre de polygones",
+  "description": "Calculez l’aire et le périmètre d’un polygone à partir de coordonnées GPS ou de GeoJSON. Visualisez le contour sur une carte et consultez les résultats en hectares, acres et autres unités."
+}

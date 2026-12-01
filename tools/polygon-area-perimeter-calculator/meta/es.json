@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de área y perímetro de polígonos",
+  "description": "Calcula el área y el perímetro de un polígono a partir de coordenadas GPS o GeoJSON. Revisa su contorno en el mapa y consulta los resultados en hectáreas, acres y otras unidades."
+}

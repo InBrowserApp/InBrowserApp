@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "מחשבון שטח והיקף של מצולע",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "חיפוש מספרי פורט",
     slug: "port-number-lookup",

@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "Калькулятор площади и периметра полигона",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "Поиск Портов",
     slug: "port-number-lookup",

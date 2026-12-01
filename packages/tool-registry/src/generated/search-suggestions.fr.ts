@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "Calcul d’aire et de périmètre de polygones",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "Recherche de Ports",
     slug: "port-number-lookup",

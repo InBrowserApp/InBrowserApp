@@ -1,0 +1,4 @@
+{
+  "name": "Çokgen Alanı ve Çevresi Hesaplama",
+  "description": "GPS koordinatlarından veya GeoJSON’dan çokgenin alanını ve çevresini hesaplayın. Şekli haritada önizleyin ve sonuçları hektar, akre veya diğer birimlerle görün."
+}

@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "เครื่องคำนวณพื้นที่และเส้นรอบรูปหลายเหลี่ยม",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "ค้นหาหมายเลขพอร์ต",
     slug: "port-number-lookup",

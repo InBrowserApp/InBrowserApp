@@ -1,0 +1,20 @@
+{
+  "input": "Çokgen verileri",
+  "placeholder": "GeoJSON yapıştırın veya her satıra bir enlem, boylam çifti girin",
+  "hint": "Ondalık derece kullanın. Metin listesinde önce enlemi girin. GeoJSON’da boylam önce gelir.",
+  "open": "GeoJSON dosyası aç",
+  "example": "Örneği dene",
+  "calculate": "Hesapla",
+  "reading": "GeoJSON okunuyor…",
+  "invalid": "Bir GeoJSON çokgeni veya en az üç geçerli enlem ve boylam çifti girin.",
+  "readError": "Dosya okunamadı. Tekrar açmayı deneyin.",
+  "area": "Alan",
+  "perimeter": "Çevre",
+  "areaUnit": "Alan birimi",
+  "perimeterUnit": "Çevre birimi",
+  "polygons": "Ölçülen çokgenler",
+  "map": "Çokgen haritası",
+  "fit": "Çokgenleri haritaya sığdır",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır"
+}

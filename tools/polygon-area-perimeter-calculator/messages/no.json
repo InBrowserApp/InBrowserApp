@@ -1,0 +1,20 @@
+{
+  "input": "Polygondata",
+  "placeholder": "Lim inn GeoJSON eller ett par breddegrad, lengdegrad per linje",
+  "hint": "Bruk desimalgrader. Skriv breddegrad først i en tekstliste. I GeoJSON står lengdegraden først.",
+  "open": "Åpne en GeoJSON-fil",
+  "example": "Prøv et eksempel",
+  "calculate": "Beregn",
+  "reading": "Leser GeoJSON …",
+  "invalid": "Angi et GeoJSON-polygon eller minst tre gyldige par med breddegrad og lengdegrad.",
+  "readError": "Kunne ikke lese filen. Prøv å åpne den på nytt.",
+  "area": "Areal",
+  "perimeter": "Omkrets",
+  "areaUnit": "Arealenhet",
+  "perimeterUnit": "Enhet for omkrets",
+  "polygons": "Målte polygoner",
+  "map": "Kart over polygonene",
+  "fit": "Tilpass kartet til polygonene",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut"
+}

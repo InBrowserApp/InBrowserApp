@@ -1,0 +1,20 @@
+{
+  "input": "Polygoongegevens",
+  "placeholder": "Plak GeoJSON of voer per regel een paar breedtegraad, lengtegraad in",
+  "hint": "Gebruik decimale graden. Zet in een tekstlijst de breedtegraad eerst. In GeoJSON staat de lengtegraad vooraan.",
+  "open": "GeoJSON-bestand openen",
+  "example": "Voorbeeld proberen",
+  "calculate": "Berekenen",
+  "reading": "GeoJSON wordt gelezen…",
+  "invalid": "Voer een GeoJSON-polygoon of minstens drie geldige paren van breedte- en lengtegraad in.",
+  "readError": "Kan dit bestand niet lezen. Probeer het opnieuw te openen.",
+  "area": "Oppervlakte",
+  "perimeter": "Omtrek",
+  "areaUnit": "Oppervlakte-eenheid",
+  "perimeterUnit": "Eenheid voor de omtrek",
+  "polygons": "Gemeten polygonen",
+  "map": "Kaart met polygonen",
+  "fit": "Kaart aanpassen aan polygonen",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen"
+}

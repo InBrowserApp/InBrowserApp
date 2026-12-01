@@ -1,0 +1,20 @@
+{
+  "input": "Input poligon",
+  "placeholder": "Tampal GeoJSON atau satu pasangan latitud, longitud setiap baris",
+  "hint": "Gunakan darjah perpuluhan. Dalam senarai teks, letakkan latitud dahulu; GeoJSON meletakkan longitud dahulu.",
+  "open": "Buka fail GeoJSON",
+  "example": "Cuba contoh",
+  "calculate": "Kira",
+  "invalid": "Masukkan poligon GeoJSON atau sekurang-kurangnya tiga pasangan latitud dan longitud yang sah.",
+  "readError": "Fail tidak dapat dibaca. Cuba buka semula.",
+  "area": "Luas",
+  "perimeter": "Perimeter",
+  "areaUnit": "Unit luas",
+  "perimeterUnit": "Unit perimeter",
+  "polygons": "Poligon diukur",
+  "map": "Peta poligon",
+  "fit": "Paparkan semua poligon",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar",
+  "reading": "Membaca GeoJSON…"
+}

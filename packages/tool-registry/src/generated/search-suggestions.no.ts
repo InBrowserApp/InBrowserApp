@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "Areal- og omkretskalkulator for polygoner",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "Portnummersok",
     slug: "port-number-lookup",

@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "Tính diện tích và chu vi đa giác",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "Tra Cứu Số Cổng",
     slug: "port-number-lookup",

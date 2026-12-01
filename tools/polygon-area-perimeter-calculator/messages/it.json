@@ -1,0 +1,20 @@
+{
+  "input": "Dati del poligono",
+  "placeholder": "Incolla GeoJSON o una coppia latitudine, longitudine per riga",
+  "hint": "Usa gradi decimali. In un elenco scrivi prima la latitudine. In GeoJSON la longitudine viene prima.",
+  "open": "Apri un file GeoJSON",
+  "example": "Prova un esempio",
+  "calculate": "Calcola",
+  "reading": "Lettura di GeoJSON…",
+  "invalid": "Inserisci un poligono GeoJSON o almeno tre coppie valide di latitudine e longitudine.",
+  "readError": "Impossibile leggere il file. Riprova ad aprirlo.",
+  "area": "Area",
+  "perimeter": "Perimetro",
+  "areaUnit": "Unità di area",
+  "perimeterUnit": "Unità per il perimetro",
+  "polygons": "Poligoni misurati",
+  "map": "Mappa dei poligoni",
+  "fit": "Inquadra i poligoni",
+  "zoomIn": "Ingrandisci",
+  "zoomOut": "Riduci"
+}

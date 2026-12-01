@@ -1,0 +1,20 @@
+{
+  "input": "폴리곤 입력",
+  "placeholder": "GeoJSON을 붙여 넣거나 한 줄에 위도와 경도 한 쌍을 입력하세요",
+  "hint": "십진 도를 사용하세요. 텍스트 목록은 위도부터, GeoJSON은 경도부터 입력합니다.",
+  "open": "GeoJSON 파일 열기",
+  "example": "예제 사용",
+  "calculate": "계산",
+  "invalid": "GeoJSON 폴리곤 또는 유효한 위도와 경도 세 쌍 이상을 입력하세요.",
+  "readError": "파일을 읽을 수 없습니다. 다시 열어 보세요.",
+  "area": "면적",
+  "perimeter": "둘레",
+  "areaUnit": "면적 단위",
+  "perimeterUnit": "둘레 단위",
+  "polygons": "측정한 폴리곤",
+  "map": "폴리곤 지도",
+  "fit": "모든 폴리곤에 맞추기",
+  "zoomIn": "확대",
+  "zoomOut": "축소",
+  "reading": "GeoJSON 읽는 중…"
+}

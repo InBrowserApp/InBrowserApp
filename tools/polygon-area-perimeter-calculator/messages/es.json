@@ -1,0 +1,20 @@
+{
+  "input": "Datos del polígono",
+  "placeholder": "Pega GeoJSON o escribe un par latitud, longitud por línea",
+  "hint": "Usa grados decimales. Escribe la latitud primero en una lista de texto, o la longitud primero si usas GeoJSON.",
+  "open": "Abrir archivo GeoJSON",
+  "example": "Probar un ejemplo",
+  "calculate": "Calcular",
+  "reading": "Leyendo GeoJSON…",
+  "invalid": "Introduce un polígono GeoJSON o al menos tres pares válidos de latitud y longitud.",
+  "readError": "No se pudo leer el archivo. Intenta abrirlo de nuevo.",
+  "area": "Área",
+  "perimeter": "Perímetro",
+  "areaUnit": "Unidad de área",
+  "perimeterUnit": "Unidad de perímetro",
+  "polygons": "Polígonos medidos",
+  "map": "Mapa de polígonos",
+  "fit": "Ajustar vista a los polígonos",
+  "zoomIn": "Acercar",
+  "zoomOut": "Alejar"
+}

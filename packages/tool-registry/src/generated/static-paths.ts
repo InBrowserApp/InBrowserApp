@@ -36158,6 +36158,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "polygon-area-perimeter-calculator",
+    language: "ar",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "de",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "en",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "es",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "fr",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "he",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "hi",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "id",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "it",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "ja",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "ko",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "ms",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "nl",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "no",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "pl",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "pt",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "ru",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "sv",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "th",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "tr",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "vi",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "polygon-area-perimeter-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "port-number-lookup",
     language: "ar",
   },

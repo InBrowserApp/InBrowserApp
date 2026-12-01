@@ -1,0 +1,4 @@
+{
+  "name": "Rekenmachine voor oppervlakte en omtrek van polygonen",
+  "description": "Bereken de oppervlakte en omtrek van een polygoon op basis van gps-coördinaten of GeoJSON. Bekijk de vorm op de kaart en lees de resultaten af in hectare, acre of andere eenheden."
+}

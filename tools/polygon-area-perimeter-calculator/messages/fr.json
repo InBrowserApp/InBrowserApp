@@ -1,0 +1,20 @@
+{
+  "input": "Données du polygone",
+  "placeholder": "Collez du GeoJSON ou une paire latitude, longitude par ligne",
+  "hint": "Utilisez des degrés décimaux. Dans une liste, saisissez d’abord la latitude. Dans un GeoJSON, la longitude vient en premier.",
+  "open": "Ouvrir un fichier GeoJSON",
+  "example": "Essayer un exemple",
+  "calculate": "Calculer",
+  "reading": "Lecture du GeoJSON…",
+  "invalid": "Saisissez un polygone GeoJSON ou au moins trois paires de latitude et longitude valides.",
+  "readError": "Impossible de lire ce fichier. Essayez de l’ouvrir à nouveau.",
+  "area": "Aire",
+  "perimeter": "Périmètre",
+  "areaUnit": "Unité de surface",
+  "perimeterUnit": "Unité de périmètre",
+  "polygons": "Polygones mesurés",
+  "map": "Carte des polygones",
+  "fit": "Cadrer sur les polygones",
+  "zoomIn": "Zoom avant",
+  "zoomOut": "Zoom arrière"
+}

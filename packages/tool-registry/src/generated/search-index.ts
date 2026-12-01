@@ -50254,6 +50254,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "polygon-area-perimeter-calculator",
+    category: "geo",
+    icon: "ruler",
+    tags: [
+      "polygon",
+      "area",
+      "perimeter",
+      "geodesic",
+      "coordinates",
+      "geojson",
+      "hectares",
+      "acres",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مساحة المضلّع ومحيطه",
+        description:
+          "احسب مساحة مضلّع ومحيطه باستخدام إحداثيات GPS أو GeoJSON. عاين شكله على الخريطة واعرض النتيجة بالهكتار أو الأكر أو وحدات أخرى.",
+      },
+      de: {
+        name: "Flächen- und Umfangsrechner für Polygone",
+        description:
+          "Berechne Fläche und Umfang eines Polygons aus GPS-Koordinaten oder GeoJSON. Prüfe die Form auf der Karte und zeige das Ergebnis in Hektar, Acres oder anderen Einheiten an.",
+      },
+      en: {
+        name: "Polygon Area & Perimeter Calculator",
+        description:
+          "Calculate the area and perimeter of a polygon from GPS coordinates or GeoJSON. Preview the shape on a map and see results in hectares, acres, and other units.",
+      },
+      es: {
+        name: "Calculadora de área y perímetro de polígonos",
+        description:
+          "Calcula el área y el perímetro de un polígono a partir de coordenadas GPS o GeoJSON. Revisa su contorno en el mapa y consulta los resultados en hectáreas, acres y otras unidades.",
+      },
+      fr: {
+        name: "Calcul d’aire et de périmètre de polygones",
+        description:
+          "Calculez l’aire et le périmètre d’un polygone à partir de coordonnées GPS ou de GeoJSON. Visualisez le contour sur une carte et consultez les résultats en hectares, acres et autres unités.",
+      },
+      he: {
+        name: "מחשבון שטח והיקף של מצולע",
+        description:
+          "חשבו את השטח וההיקף של מצולע מקואורדינטות GPS או מקובץ GeoJSON. צפו בצורה במפה וקבלו תוצאות בהקטרים, באקרים וביחידות נוספות.",
+      },
+      hi: {
+        name: "बहुभुज का क्षेत्रफल और परिमाप कैलकुलेटर",
+        description:
+          "GPS निर्देशांकों या GeoJSON से बहुभुज का क्षेत्रफल और परिमाप निकालें। आकृति मानचित्र पर देखें और नतीजे हेक्टेयर, एकड़ या दूसरी इकाइयों में पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Luas & Keliling Poligon",
+        description:
+          "Hitung luas dan keliling poligon dari koordinat GPS atau GeoJSON. Pratinjau bentuk di peta dan lihat hasil dalam hektare, acre, dan satuan lainnya.",
+      },
+      it: {
+        name: "Calcolatore di area e perimetro dei poligoni",
+        description:
+          "Calcola l’area e il perimetro di un poligono da coordinate GPS o da GeoJSON. Controlla la forma sulla mappa e visualizza i risultati in ettari, acri e altre unità.",
+      },
+      ja: {
+        name: "ポリゴンの面積・周長計算",
+        description:
+          "GPS座標またはGeoJSONからポリゴンの面積と周長を計算します。地図で形状を確認し、ヘクタールやエーカーなどの単位で結果を表示できます。",
+      },
+      ko: {
+        name: "폴리곤 면적 및 둘레 계산기",
+        description:
+          "GPS 좌표 또는 GeoJSON으로 폴리곤의 면적과 둘레를 계산합니다. 지도에서 모양을 미리 보고 헥타르, 에이커 등으로 결과를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Luas & Perimeter Poligon",
+        description:
+          "Kira luas dan perimeter poligon daripada koordinat GPS atau GeoJSON. Pratonton bentuk pada peta dan lihat hasil dalam hektar, ekar dan unit lain.",
+      },
+      nl: {
+        name: "Rekenmachine voor oppervlakte en omtrek van polygonen",
+        description:
+          "Bereken de oppervlakte en omtrek van een polygoon op basis van gps-coördinaten of GeoJSON. Bekijk de vorm op de kaart en lees de resultaten af in hectare, acre of andere eenheden.",
+      },
+      no: {
+        name: "Areal- og omkretskalkulator for polygoner",
+        description:
+          "Beregn arealet og omkretsen til et polygon fra GPS-koordinater eller GeoJSON. Se formen på kartet og vis resultatene i hektar, acre og andre enheter.",
+      },
+      pl: {
+        name: "Kalkulator pola i obwodu wielokąta",
+        description:
+          "Oblicz pole i obwód wielokąta ze współrzędnych GPS lub danych GeoJSON. Sprawdź kształt na mapie i odczytaj wyniki w hektarach, akrach lub innych jednostkach.",
+      },
+      pt: {
+        name: "Calculadora de área e perímetro de polígonos",
+        description:
+          "Calcule a área e o perímetro de um polígono com coordenadas GPS ou GeoJSON. Confira a forma no mapa e veja os resultados em hectares, acres e outras unidades.",
+      },
+      ru: {
+        name: "Калькулятор площади и периметра полигона",
+        description:
+          "Рассчитайте площадь и периметр полигона по GPS-координатам или GeoJSON. Просмотрите контур на карте и получите результаты в гектарах, акрах и других единицах.",
+      },
+      sv: {
+        name: "Beräkna area och omkrets för polygoner",
+        description:
+          "Beräkna en polygons area och omkrets från GPS-koordinater eller GeoJSON. Granska formen på kartan och visa resultat i hektar, acre och andra enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณพื้นที่และเส้นรอบรูปหลายเหลี่ยม",
+        description:
+          "คำนวณพื้นที่และเส้นรอบรูปหลายเหลี่ยมจากพิกัด GPS หรือ GeoJSON ดูตัวอย่างบนแผนที่และแสดงผลเป็นเฮกตาร์ เอเคอร์ และหน่วยอื่น",
+      },
+      tr: {
+        name: "Çokgen Alanı ve Çevresi Hesaplama",
+        description:
+          "GPS koordinatlarından veya GeoJSON’dan çokgenin alanını ve çevresini hesaplayın. Şekli haritada önizleyin ve sonuçları hektar, akre veya diğer birimlerle görün.",
+      },
+      vi: {
+        name: "Tính diện tích và chu vi đa giác",
+        description:
+          "Tính diện tích và chu vi đa giác từ tọa độ GPS hoặc GeoJSON. Xem trước hình dạng trên bản đồ và xem kết quả theo hecta, mẫu Anh và các đơn vị khác.",
+      },
+      "zh-CN": {
+        name: "多边形面积与周长计算器",
+        description:
+          "根据 GPS 坐标或 GeoJSON 计算多边形面积和周长，在地图上预览形状，并以公顷、英亩等单位查看结果。",
+      },
+      "zh-TW": {
+        name: "多邊形面積與周長計算器",
+        description:
+          "根據 GPS 座標或 GeoJSON 計算多邊形面積和周長，在地圖上預覽形狀，並以公頃、英畝等單位查看結果。",
+      },
+    },
+  },
+  {
     slug: "port-number-lookup",
     category: "network",
     icon: "network",

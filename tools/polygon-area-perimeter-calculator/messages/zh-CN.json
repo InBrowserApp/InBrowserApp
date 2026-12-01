@@ -1,0 +1,20 @@
+{
+  "input": "多边形输入",
+  "placeholder": "粘贴 GeoJSON，或每行输入一组纬度、经度",
+  "hint": "使用十进制度。文本列表先写纬度；GeoJSON 按经度在前的顺序排列。",
+  "open": "打开 GeoJSON 文件",
+  "example": "试用示例",
+  "calculate": "计算",
+  "invalid": "请输入 GeoJSON 多边形或至少三组有效的纬度、经度。",
+  "readError": "无法读取文件，请重新打开。",
+  "area": "面积",
+  "perimeter": "周长",
+  "areaUnit": "面积单位",
+  "perimeterUnit": "周长单位",
+  "polygons": "已测量的多边形",
+  "map": "多边形地图",
+  "fit": "显示所有多边形",
+  "zoomIn": "放大",
+  "zoomOut": "缩小",
+  "reading": "正在读取 GeoJSON…"
+}
