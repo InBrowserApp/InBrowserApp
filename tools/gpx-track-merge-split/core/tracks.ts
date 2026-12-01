@@ -59,9 +59,7 @@ function nearestCut(track: Track, distance: number): Cut | undefined {
   let bestDifference = Infinity
   for (const [segment, { points }] of track.segments.entries()) {
     for (const [index, point] of points.entries()) {
-      if (segment === 0 && index === 0) continue
-      if (segment === track.segments.length - 1 && index === points.length - 1)
-        continue
+      if (point.distance <= 0 || point.distance >= track.distance) continue
       const difference = Math.abs(point.distance - distance)
       if (difference < bestDifference) {
         bestDifference = difference
@@ -87,7 +85,8 @@ function partsAt(track: Track, cut: Cut): [Segment[], Segment[]] {
 
 function copyElement(xml: XMLDocument, node: Element, deep: boolean) {
   const copy = xml.importNode(node, deep)
-  // Prefixes can be declared on the source root, including prefixes in QName values.
+  // Extension QName values can rely on namespace declarations higher in the source.
+  copy.setAttributeNS(xmlns, "xmlns", node.lookupNamespaceURI(null) ?? "")
   for (let parent = node.parentElement; parent; parent = parent.parentElement) {
     for (const attribute of Array.from(parent.attributes)) {
       if (
@@ -108,6 +107,17 @@ function outputDocument() {
 }
 
 function serialize(xml: XMLDocument) {
+  for (const extensions of Array.from(
+    xml.getElementsByTagNameNS(gpx, "extensions")
+  )) {
+    for (const entry of Array.from(extensions.children)) {
+      const defaultNamespace = entry.lookupNamespaceURI(null)
+      // XMLSerializer can drop a default binding from a prefixed GPX ancestor.
+      if (defaultNamespace !== gpx) {
+        entry.setAttributeNS(xmlns, "xmlns", defaultNamespace ?? "")
+      }
+    }
+  }
   return `<?xml version="1.0" encoding="UTF-8"?>\n${new XMLSerializer().serializeToString(xml)}\n`
 }
 
@@ -146,7 +156,7 @@ function exportPart(track: Track, segments: Segment[]) {
       copiedTrack.append(xml.importNode(child, true))
   }
   for (const { node, points } of segments) {
-    const segment = copyElement(xml, node, false)
+    const segment = xml.importNode(node, false)
     for (const point of points) segment.append(xml.importNode(point.node, true))
     for (const extension of children(node, "extensions"))
       segment.append(xml.importNode(extension, true))

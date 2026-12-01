@@ -97,6 +97,37 @@ test("combines non-empty segments into one track without bridging the gaps", () 
   ).toHaveLength(1)
 })
 
+test.each([
+  ['xmlns="urn:example:types"', "", "urn:example:types"],
+  [`xmlns="${ns}"`, 'xmlns="urn:example:types"', "urn:example:types"],
+  ["", "", null],
+])(
+  "keeps the default namespace for extension values (%s %s)",
+  (rootBinding, segmentBinding, namespace) => {
+    const source = readSource(
+      `<g:gpx xmlns:g="${ns}" ${rootBinding} xmlns:sensor="urn:example:sensor" version="1.1" creator="Recorder">
+        <g:trk><g:trkseg ${segmentBinding}><g:trkpt lat="5" lon="4">
+          <g:extensions><sensor:reading type="HeartRate">100</sensor:reading></g:extensions>
+        </g:trkpt></g:trkseg></g:trk></g:gpx>`,
+      "prefixed.gpx",
+      0
+    )
+    const outputs = [
+      mergeGpx([source]),
+      mergeGpx([source], "Combined"),
+      ...splitGpx(source.tracks[0]!),
+    ]
+    for (const output of outputs) {
+      const element = root(output).getElementsByTagNameNS(
+        "urn:example:sensor",
+        "reading"
+      )[0]!
+      expect(element.getAttribute("type")).toBe("HeartRate")
+      expect(element.lookupNamespaceURI(null)).toBe(namespace)
+    }
+  }
+)
+
 test("snaps a distance cut to an interior point and preserves it with its data in both parts", () => {
   const track = first().tracks[0]!
   expect(track.distance).toBeLessThan(450_000)
@@ -136,6 +167,19 @@ test("can split at an existing recording break or save each recorded segment", (
       (text) => points(trackNodes(text)[0]!).length
     )
   ).toEqual([3, 2])
+})
+
+test("does not use repeated start or end samples as interior distance cuts", () => {
+  const source = readSource(
+    `<gpx xmlns="${ns}" version="1.1" creator="Recorder"><trk><trkseg>
+      <trkpt lat="0" lon="0"/><trkpt lat="0" lon="0"/>
+      <trkpt lat="0" lon="1"/><trkpt lat="0" lon="1"/>
+    </trkseg></trk></gpx>`,
+    "repeated-endpoints.gpx",
+    0
+  )
+  const track = source.tracks[0]!
+  expect(nearestCut(track, track.distance / 2)).toBeUndefined()
 })
 
 test("previews contiguous lines across the antimeridian and retains singleton positions", () => {

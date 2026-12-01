@@ -82,3 +82,17 @@ test("skips unreadable files and automatically opens a valid single file in spli
   expect(screen.getByRole("status").textContent).toBe(`${messages.skipped} 1`)
   expect(button(messages.split).getAttribute("aria-pressed")).toBe("true")
 })
+
+test("keeps the current file order when an entire replacement is unreadable", async () => {
+  const { container } = render(<Client messages={messages} lang="en" />)
+  fireEvent.click(button(messages.example))
+  fireEvent.click(button(`${messages.earlier} afternoon-walk.gpx`))
+  fireEvent.change(container.querySelector("input[type=file]")!, {
+    target: { files: [{ name: "bad.gpx", text: async () => "invalid" }] },
+  })
+  expect((await screen.findByRole("alert")).textContent).toBe(messages.noTracks)
+  expect(screen.getByRole("list").firstElementChild?.textContent).toContain(
+    "afternoon-walk.gpx"
+  )
+  expect(button(messages.downloadMerged)).toHaveProperty("disabled", false)
+})

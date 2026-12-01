@@ -84,7 +84,7 @@ export function MergePanel({
             </select>
           </label>
           <Button
-            className="h-auto min-h-11 w-full whitespace-normal sm:min-h-0"
+            className="h-auto min-h-11 w-full py-1.5 whitespace-normal sm:min-h-8"
             onClick={download}
           >
             <Download aria-hidden="true" />

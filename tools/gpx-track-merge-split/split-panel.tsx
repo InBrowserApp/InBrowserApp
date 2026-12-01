@@ -29,9 +29,10 @@ function SplitTrack({
   const range = useId()
   const features = useMemo(() => mapFeatures([track]), [track])
   const canSplitSegments = track.segments.length > 1
-  const canSplitDistance =
-    track.distance > 0 &&
-    track.segments.reduce((sum, segment) => sum + segment.points.length, 0) > 2
+  const canSplitDistance = useMemo(
+    () => Boolean(nearestCut(track, track.distance / 2)),
+    [track]
+  )
   const cut = useMemo(
     () =>
       style === "distance"
@@ -128,7 +129,7 @@ function SplitTrack({
                 </p>
               )}
               <Button
-                className="h-auto min-h-11 w-full whitespace-normal sm:min-h-0"
+                className="h-auto min-h-11 w-full py-1.5 whitespace-normal sm:min-h-8"
                 disabled={parts < 2}
                 onClick={download}
               >
