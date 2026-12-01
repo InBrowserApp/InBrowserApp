@@ -1,0 +1,4 @@
+{
+  "name": "Correzione di data e ora GPX",
+  "description": "Correggi data e ora di una traccia GPX applicando uno scarto temporale o impostando la prima data e ora in UTC. Controlla i valori corretti e scarica il GPX nel browser."
+}

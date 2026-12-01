@@ -1,0 +1,4 @@
+{
+  "name": "GPX Zaman Düzeltici",
+  "description": "Bir zaman farkı uygulayarak veya ilk zamanı UTC olarak belirleyerek GPX izi zaman damgalarını düzeltin. Düzeltilen zamanları önizleyin ve GPX dosyanızı tarayıcınızdan indirin."
+}

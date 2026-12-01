@@ -1,0 +1,4 @@
+{
+  "name": "Corretor de horários GPX",
+  "description": "Corrija os horários de uma trilha GPX aplicando um deslocamento de tempo ou definindo o primeiro horário em UTC. Confira a prévia e baixe o GPX no navegador."
+}

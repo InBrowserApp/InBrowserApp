@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "תיקון זמני מסלול GPX",
+    slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
     name: "ממיר GPX ל־CSV",
     slug: "gpx-to-csv-converter",
   },

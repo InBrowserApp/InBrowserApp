@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX 트랙 시간 보정",
+    slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
     name: "GPX를 CSV로 변환",
     slug: "gpx-to-csv-converter",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Korrigera GPX-tidsstämplar",
+  "description": "Korrigera tidsstämplar i GPX-spår med en tidsförskjutning eller genom att ange den första tiden i UTC. Granska tiderna och ladda ned GPX-filen i webbläsaren."
+}

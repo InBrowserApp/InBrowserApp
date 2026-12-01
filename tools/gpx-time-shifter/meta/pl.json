@@ -1,0 +1,4 @@
+{
+  "name": "Korekta znaczników czasu GPX",
+  "description": "Skoryguj znaczniki czasu śladu GPX, przesuwając je o podany czas lub ustawiając pierwszy znacznik w UTC. Sprawdź podgląd i pobierz poprawiony GPX w przeglądarce."
+}

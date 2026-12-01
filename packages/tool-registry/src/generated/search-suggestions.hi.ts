@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX ट्रैक का समय सुधारें",
+    slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
     name: "GPX से CSV कन्वर्टर",
     slug: "gpx-to-csv-converter",
   },

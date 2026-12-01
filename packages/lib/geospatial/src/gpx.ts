@@ -105,13 +105,30 @@ export function writeGpxTracks(tracks: readonly GpxTrack[]) {
 
 export async function readGpxFile(file: Blob) {
   const bytes = new Uint8Array(await file.arrayBuffer())
+  const utf8 = new TextDecoder("utf-8", { fatal: true })
   const little =
     (bytes[0] === 0xff && bytes[1] === 0xfe) ||
     (bytes[0] === 0x3c && bytes[1] === 0)
   const big =
     (bytes[0] === 0xfe && bytes[1] === 0xff) ||
     (bytes[0] === 0 && bytes[1] === 0x3c)
-  return new TextDecoder(
-    little ? "utf-16le" : big ? "utf-16be" : "utf-8"
-  ).decode(bytes)
+  if (little || big) {
+    return new TextDecoder(little ? "utf-16le" : "utf-16be", {
+      fatal: true,
+    }).decode(bytes)
+  }
+  if (String.fromCharCode(...bytes.subarray(0, 5)) === "<?xml") {
+    const end = bytes.findIndex(
+      (byte, index) => byte === 63 && bytes[index + 1] === 62
+    )
+    if (end !== -1) {
+      const declaration = utf8.decode(bytes.subarray(0, end))
+      const encoding = /^<\?xml\s[^?]*?\bencoding\s*=\s*(["'])([^"']+)\1/.exec(
+        declaration
+      )?.[2]
+      if (encoding)
+        return new TextDecoder(encoding, { fatal: true }).decode(bytes)
+    }
+  }
+  return utf8.decode(bytes)
 }

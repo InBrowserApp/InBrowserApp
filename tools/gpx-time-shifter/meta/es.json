@@ -1,0 +1,4 @@
+{
+  "name": "Corrector de marcas de tiempo GPX",
+  "description": "Corrige las marcas de tiempo de un trayecto GPX aplicando un desfase o fijando la primera hora en UTC. Previsualiza los cambios y descarga el GPX en tu navegador."
+}
