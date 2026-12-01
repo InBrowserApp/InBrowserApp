@@ -115,23 +115,20 @@ function Results({
                 />
                 {messages[type]}
               </h2>
-              <p className="text-lg leading-snug font-semibold">
-                {messages[policy.decision]}
-              </p>
               {policy.decision !== "noStore" && (
                 <dl className="text-sm">
                   <dt className="text-muted-foreground">{messages.lifetime}</dt>
-                  <dd className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                  <dd className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-lg leading-snug font-semibold">
                     {policy.freshness ? (
                       <>
-                        <span className="font-medium tabular-nums">
+                        <span className="tabular-nums">
                           {policy.freshness.seconds === null
                             ? messages.unknown
                             : duration.format(policy.freshness.seconds)}
                         </span>
                         <code
                           dir="ltr"
-                          className="rounded bg-muted px-1.5 font-mono text-xs"
+                          className="rounded bg-muted px-1.5 font-mono text-xs font-normal"
                         >
                           {policy.freshness.source}
                         </code>
@@ -142,6 +139,15 @@ function Results({
                   </dd>
                 </dl>
               )}
+              <p
+                className={
+                  policy.decision === "noStore"
+                    ? "text-lg font-semibold"
+                    : "text-sm text-muted-foreground"
+                }
+              >
+                {messages[policy.decision]}
+              </p>
               {type === "shared" && result.privateResponse && (
                 <p className="text-sm text-muted-foreground">
                   {messages.privateNote}

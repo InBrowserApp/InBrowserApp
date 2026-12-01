@@ -124,4 +124,16 @@ test("does not interpret text inside an unterminated quoted extension as policy"
   )
   expect(result?.browser.decision).toBe("candidate")
   expect(result?.browser.freshness?.seconds).toBe(60)
+  expect(
+    analyzeHeaders(
+      'Cache-Control: example="broken, no-store' + String.fromCharCode(92)
+    )?.browser.decision
+  ).toBe("candidate")
+})
+
+test("accepts HTTP dates with lowercase names and timezone", () => {
+  const result = analyzeHeaders(
+    `Date: ${DATE.toLowerCase()}\nExpires: ${EXPIRES.toLowerCase()}`
+  )
+  expect(result?.browser.freshness?.seconds).toBe(600)
 })

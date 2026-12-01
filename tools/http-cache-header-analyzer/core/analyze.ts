@@ -43,7 +43,9 @@ function readDirectives(lines: string[]) {
   const directives: Fields = new Map()
   for (const line of lines) {
     // Commas inside a quoted field list or extension belong to that value.
-    for (const item of line.matchAll(/(?:[^",]+|"(?:[^"\\]|\\.)*(?:"|$))+/g)) {
+    for (const item of line.matchAll(
+      /(?:[^",]+|"(?:[^"\\]|\\.)*(?:"|\\?$))+/g
+    )) {
       const [name, ...parts] = item[0].split("=")
       addValue(directives, name!.trim().toLowerCase(), parts.join("=").trim())
     }
@@ -68,15 +70,15 @@ function directiveLifetime(
 
 function parseHttpDate(value: string) {
   const imf =
-    /^[A-Z][a-z]{2}, (\d{2}) [A-Z][a-z]{2} \d{4} \d{2}:\d{2}:\d{2} GMT$/.exec(
+    /^[A-Z][a-z]{2}, (\d{2}) [A-Z][a-z]{2} \d{4} \d{2}:\d{2}:\d{2} GMT$/i.exec(
       value
     )
   const rfc850 =
-    /^[A-Z][a-z]+, (\d{2})-([A-Z][a-z]{2})-(\d{2}) (\d{2}:\d{2}:\d{2}) GMT$/.exec(
+    /^[A-Z][a-z]+, (\d{2})-([A-Z][a-z]{2})-(\d{2}) (\d{2}:\d{2}:\d{2}) GMT$/i.exec(
       value
     )
   const asctime =
-    /^[A-Z][a-z]{2} [A-Z][a-z]{2} ( \d|\d{2}) \d{2}:\d{2}:\d{2} \d{4}$/.exec(
+    /^[A-Z][a-z]{2} [A-Z][a-z]{2} ( \d|\d{2}) \d{2}:\d{2}:\d{2} \d{4}$/i.exec(
       value
     )
   const match = imf ?? rfc850 ?? asctime
