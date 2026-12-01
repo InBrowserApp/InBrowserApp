@@ -288,6 +288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bill-splitter",
   },
   {
+    category: "developer",
+    name: "Sammenlign binærfiler",
+    slug: "binary-file-comparison",
+  },
+  {
     category: "json",
     name: "Binær Plist ↔ JSON-omformer",
     slug: "binary-plist-json-converter",

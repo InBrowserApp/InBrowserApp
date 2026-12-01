@@ -288,6 +288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bill-splitter",
   },
   {
+    category: "developer",
+    name: "İkili Dosya Karşılaştırma",
+    slug: "binary-file-comparison",
+  },
+  {
     category: "json",
     name: "İkili Plist ↔ JSON Dönüştürücü",
     slug: "binary-plist-json-converter",

@@ -1,0 +1,22 @@
+{
+  "firstFile": "Tệp thứ nhất",
+  "secondFile": "Tệp thứ hai",
+  "chooseFirst": "Chọn tệp thứ nhất",
+  "chooseSecond": "Chọn tệp thứ hai",
+  "replaceFirst": "Thay tệp thứ nhất",
+  "replaceSecond": "Thay tệp thứ hai",
+  "dropHint": "hoặc thả tệp vào đây",
+  "anyType": "Mọi loại tệp",
+  "compare": "So sánh tệp",
+  "comparing": "Đang so sánh tệp…",
+  "cancel": "Hủy",
+  "error": "Không thể đọc tệp. Hãy thử chọn lại.",
+  "identical": "Hai tệp giống hệt nhau",
+  "different": "Hai tệp khác nhau",
+  "differingBytes": "Vị trí byte khác nhau",
+  "firstOffset": "Độ lệch khác nhau đầu tiên",
+  "differences": "Khác biệt byte",
+  "firstDifferences": "{count} khác biệt đầu tiên",
+  "offset": "Độ lệch",
+  "pastEnd": "Hết tệp"
+}

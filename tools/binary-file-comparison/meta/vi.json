@@ -1,0 +1,4 @@
+{
+  "name": "So sánh tệp nhị phân",
+  "description": "So sánh từng byte của hai tệp. Xem nội dung có khớp không, tìm độ lệch khác nhau đầu tiên và kiểm tra các byte thay đổi ở dạng thập lục phân."
+}

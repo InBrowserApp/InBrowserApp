@@ -1,0 +1,22 @@
+{
+  "firstFile": "第一個檔案",
+  "secondFile": "第二個檔案",
+  "chooseFirst": "選擇第一個檔案",
+  "chooseSecond": "選擇第二個檔案",
+  "replaceFirst": "更換第一個檔案",
+  "replaceSecond": "更換第二個檔案",
+  "dropHint": "或將檔案拖曳至此",
+  "anyType": "任何檔案類型",
+  "compare": "比較檔案",
+  "comparing": "正在比較檔案…",
+  "cancel": "取消",
+  "error": "無法讀取檔案，請重新選取。",
+  "identical": "檔案完全相同",
+  "different": "檔案不同",
+  "differingBytes": "位元組不同的位置數",
+  "firstOffset": "第一個不同的偏移位置",
+  "differences": "位元組差異",
+  "firstDifferences": "前 {count} 個差異",
+  "offset": "偏移位置",
+  "pastEnd": "檔案結尾"
+}

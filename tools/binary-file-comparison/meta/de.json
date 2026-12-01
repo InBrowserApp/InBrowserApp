@@ -1,0 +1,4 @@
+{
+  "name": "Binärdateien vergleichen",
+  "description": "Vergleiche zwei Dateien Byte für Byte. Prüfe, ob ihre Inhalte übereinstimmen, finde den ersten abweichenden Offset und untersuche geänderte Bytes hexadezimal."
+}

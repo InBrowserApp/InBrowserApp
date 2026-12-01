@@ -7516,6 +7516,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["compound-interest-calculator"],
   },
   {
+    slug: "binary-file-comparison",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: ["binary", "file", "compare", "diff", "hex", "byte", "offset"],
+    locales: {
+      ar: {
+        name: "مقارنة الملفات الثنائية",
+        description:
+          "قارن ملفين بايتًا بايتًا. اعرف ما إذا كان المحتوى متطابقًا، واعثر على أول إزاحة مختلفة، وافحص البايتات المتغيرة بالنظام الست عشري.",
+      },
+      de: {
+        name: "Binärdateien vergleichen",
+        description:
+          "Vergleiche zwei Dateien Byte für Byte. Prüfe, ob ihre Inhalte übereinstimmen, finde den ersten abweichenden Offset und untersuche geänderte Bytes hexadezimal.",
+      },
+      en: {
+        name: "Binary File Comparison",
+        description:
+          "Compare two files byte by byte. See whether their contents match, find the first differing offset, and inspect changed bytes in hexadecimal.",
+      },
+      es: {
+        name: "Comparación de archivos binarios",
+        description:
+          "Compara dos archivos byte a byte. Comprueba si sus contenidos coinciden, encuentra el primer desplazamiento diferente y examina los bytes en hexadecimal.",
+      },
+      fr: {
+        name: "Comparaison de fichiers binaires",
+        description:
+          "Comparez deux fichiers octet par octet. Vérifiez si leur contenu correspond, trouvez le premier décalage différent et examinez les octets en hexadécimal.",
+      },
+      he: {
+        name: "השוואת קבצים בינאריים",
+        description:
+          "השוו שני קבצים בית אחר בית. בדקו אם תוכנם זהה, מצאו את ההיסט הראשון שבו יש הבדל ובחנו בתים שהשתנו בייצוג הקסדצימלי.",
+      },
+      hi: {
+        name: "बाइनरी फ़ाइल तुलना",
+        description:
+          "दो फ़ाइलों की बाइट दर बाइट तुलना करें। देखें कि सामग्री मेल खाती है या नहीं, पहला अलग ऑफ़सेट ढूँढ़ें और बदले बाइट हेक्साडेसिमल में जाँचें।",
+      },
+      id: {
+        name: "Perbandingan Berkas Biner",
+        description:
+          "Bandingkan dua berkas byte demi byte. Lihat apakah isinya cocok, temukan offset pertama yang berbeda, dan periksa byte yang berubah dalam heksadesimal.",
+      },
+      it: {
+        name: "Confronto di file binari",
+        description:
+          "Confronta due file byte per byte. Verifica se i contenuti coincidono, trova il primo offset diverso ed esamina i byte modificati in esadecimale.",
+      },
+      ja: {
+        name: "バイナリファイル比較",
+        description:
+          "2つのファイルをバイト単位で比較します。内容が一致するかを確認し、最初に異なるオフセットと変更されたバイトを16進数で表示します。",
+      },
+      ko: {
+        name: "바이너리 파일 비교",
+        description:
+          "두 파일을 바이트 단위로 비교합니다. 내용이 일치하는지 확인하고 처음 다른 오프셋과 변경된 바이트를 16진수로 살펴보세요.",
+      },
+      ms: {
+        name: "Perbandingan Fail Binari",
+        description:
+          "Bandingkan dua fail bait demi bait. Lihat sama ada kandungannya sepadan, cari ofset pertama yang berbeza dan periksa bait yang berubah dalam perenambelasan.",
+      },
+      nl: {
+        name: "Binaire bestanden vergelijken",
+        description:
+          "Vergelijk twee bestanden byte voor byte. Controleer of de inhoud overeenkomt, vind de eerste afwijkende offset en bekijk gewijzigde bytes in hexadecimale vorm.",
+      },
+      no: {
+        name: "Sammenlign binærfiler",
+        description:
+          "Sammenlign to filer byte for byte. Se om innholdet samsvarer, finn første avvikende posisjon og undersøk endrede byte heksadesimalt.",
+      },
+      pl: {
+        name: "Porównywanie plików binarnych",
+        description:
+          "Porównaj dwa pliki bajt po bajcie. Sprawdź zgodność zawartości, znajdź pierwsze różniące się przesunięcie i obejrzyj zmienione bajty szesnastkowo.",
+      },
+      pt: {
+        name: "Comparação de ficheiros binários",
+        description:
+          "Compare dois ficheiros byte a byte. Veja se os conteúdos coincidem, encontre o primeiro deslocamento diferente e examine os bytes alterados em hexadecimal.",
+      },
+      ru: {
+        name: "Сравнение двоичных файлов",
+        description:
+          "Сравните два файла побайтно. Проверьте совпадение содержимого, найдите первое смещение с различием и изучите изменённые байты в шестнадцатеричном виде.",
+      },
+      sv: {
+        name: "Jämför binära filer",
+        description:
+          "Jämför två filer byte för byte. Se om innehållet matchar, hitta den första avvikande positionen och granska ändrade byte hexadecimalt.",
+      },
+      th: {
+        name: "เปรียบเทียบไฟล์ไบนารี",
+        description:
+          "เปรียบเทียบสองไฟล์ทีละไบต์ ดูว่าเนื้อหาตรงกันหรือไม่ ค้นหาออฟเซ็ตแรกที่ต่างกัน และตรวจสอบไบต์ที่เปลี่ยนในรูปเลขฐานสิบหก",
+      },
+      tr: {
+        name: "İkili Dosya Karşılaştırma",
+        description:
+          "İki dosyayı bayt bayt karşılaştırın. İçeriklerinin eşleşip eşleşmediğini görün, ilk farklı uzaklığı bulun ve değişen baytları onaltılık biçimde inceleyin.",
+      },
+      vi: {
+        name: "So sánh tệp nhị phân",
+        description:
+          "So sánh từng byte của hai tệp. Xem nội dung có khớp không, tìm độ lệch khác nhau đầu tiên và kiểm tra các byte thay đổi ở dạng thập lục phân.",
+      },
+      "zh-CN": {
+        name: "二进制文件对比",
+        description:
+          "逐字节对比两个文件，确认内容是否一致，定位首个差异的偏移量，并以十六进制查看不同的字节。",
+      },
+      "zh-TW": {
+        name: "二進位檔案比較",
+        description:
+          "逐位元組比較兩個檔案，查看內容是否相同、找出第一個不同的偏移位置，並以十六進位檢視不同的位元組。",
+      },
+    },
+    relatedGroups: ["file-inspection"],
+    relatedTools: ["hex-editor", "file-checksum-verifier"],
+  },
+  {
     slug: "binary-plist-json-converter",
     category: "json",
     icon: "binary",
@@ -77436,6 +77561,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["financial-calculators"],
     relatedTools: ["compound-interest-calculator"],
+  },
+  "binary-file-comparison": {
+    slug: "binary-file-comparison",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: ["binary", "file", "compare", "diff", "hex", "byte", "offset"],
+    locales: {
+      ar: {
+        name: "مقارنة الملفات الثنائية",
+        description:
+          "قارن ملفين بايتًا بايتًا. اعرف ما إذا كان المحتوى متطابقًا، واعثر على أول إزاحة مختلفة، وافحص البايتات المتغيرة بالنظام الست عشري.",
+      },
+      de: {
+        name: "Binärdateien vergleichen",
+        description:
+          "Vergleiche zwei Dateien Byte für Byte. Prüfe, ob ihre Inhalte übereinstimmen, finde den ersten abweichenden Offset und untersuche geänderte Bytes hexadezimal.",
+      },
+      en: {
+        name: "Binary File Comparison",
+        description:
+          "Compare two files byte by byte. See whether their contents match, find the first differing offset, and inspect changed bytes in hexadecimal.",
+      },
+      es: {
+        name: "Comparación de archivos binarios",
+        description:
+          "Compara dos archivos byte a byte. Comprueba si sus contenidos coinciden, encuentra el primer desplazamiento diferente y examina los bytes en hexadecimal.",
+      },
+      fr: {
+        name: "Comparaison de fichiers binaires",
+        description:
+          "Comparez deux fichiers octet par octet. Vérifiez si leur contenu correspond, trouvez le premier décalage différent et examinez les octets en hexadécimal.",
+      },
+      he: {
+        name: "השוואת קבצים בינאריים",
+        description:
+          "השוו שני קבצים בית אחר בית. בדקו אם תוכנם זהה, מצאו את ההיסט הראשון שבו יש הבדל ובחנו בתים שהשתנו בייצוג הקסדצימלי.",
+      },
+      hi: {
+        name: "बाइनरी फ़ाइल तुलना",
+        description:
+          "दो फ़ाइलों की बाइट दर बाइट तुलना करें। देखें कि सामग्री मेल खाती है या नहीं, पहला अलग ऑफ़सेट ढूँढ़ें और बदले बाइट हेक्साडेसिमल में जाँचें।",
+      },
+      id: {
+        name: "Perbandingan Berkas Biner",
+        description:
+          "Bandingkan dua berkas byte demi byte. Lihat apakah isinya cocok, temukan offset pertama yang berbeda, dan periksa byte yang berubah dalam heksadesimal.",
+      },
+      it: {
+        name: "Confronto di file binari",
+        description:
+          "Confronta due file byte per byte. Verifica se i contenuti coincidono, trova il primo offset diverso ed esamina i byte modificati in esadecimale.",
+      },
+      ja: {
+        name: "バイナリファイル比較",
+        description:
+          "2つのファイルをバイト単位で比較します。内容が一致するかを確認し、最初に異なるオフセットと変更されたバイトを16進数で表示します。",
+      },
+      ko: {
+        name: "바이너리 파일 비교",
+        description:
+          "두 파일을 바이트 단위로 비교합니다. 내용이 일치하는지 확인하고 처음 다른 오프셋과 변경된 바이트를 16진수로 살펴보세요.",
+      },
+      ms: {
+        name: "Perbandingan Fail Binari",
+        description:
+          "Bandingkan dua fail bait demi bait. Lihat sama ada kandungannya sepadan, cari ofset pertama yang berbeza dan periksa bait yang berubah dalam perenambelasan.",
+      },
+      nl: {
+        name: "Binaire bestanden vergelijken",
+        description:
+          "Vergelijk twee bestanden byte voor byte. Controleer of de inhoud overeenkomt, vind de eerste afwijkende offset en bekijk gewijzigde bytes in hexadecimale vorm.",
+      },
+      no: {
+        name: "Sammenlign binærfiler",
+        description:
+          "Sammenlign to filer byte for byte. Se om innholdet samsvarer, finn første avvikende posisjon og undersøk endrede byte heksadesimalt.",
+      },
+      pl: {
+        name: "Porównywanie plików binarnych",
+        description:
+          "Porównaj dwa pliki bajt po bajcie. Sprawdź zgodność zawartości, znajdź pierwsze różniące się przesunięcie i obejrzyj zmienione bajty szesnastkowo.",
+      },
+      pt: {
+        name: "Comparação de ficheiros binários",
+        description:
+          "Compare dois ficheiros byte a byte. Veja se os conteúdos coincidem, encontre o primeiro deslocamento diferente e examine os bytes alterados em hexadecimal.",
+      },
+      ru: {
+        name: "Сравнение двоичных файлов",
+        description:
+          "Сравните два файла побайтно. Проверьте совпадение содержимого, найдите первое смещение с различием и изучите изменённые байты в шестнадцатеричном виде.",
+      },
+      sv: {
+        name: "Jämför binära filer",
+        description:
+          "Jämför två filer byte för byte. Se om innehållet matchar, hitta den första avvikande positionen och granska ändrade byte hexadecimalt.",
+      },
+      th: {
+        name: "เปรียบเทียบไฟล์ไบนารี",
+        description:
+          "เปรียบเทียบสองไฟล์ทีละไบต์ ดูว่าเนื้อหาตรงกันหรือไม่ ค้นหาออฟเซ็ตแรกที่ต่างกัน และตรวจสอบไบต์ที่เปลี่ยนในรูปเลขฐานสิบหก",
+      },
+      tr: {
+        name: "İkili Dosya Karşılaştırma",
+        description:
+          "İki dosyayı bayt bayt karşılaştırın. İçeriklerinin eşleşip eşleşmediğini görün, ilk farklı uzaklığı bulun ve değişen baytları onaltılık biçimde inceleyin.",
+      },
+      vi: {
+        name: "So sánh tệp nhị phân",
+        description:
+          "So sánh từng byte của hai tệp. Xem nội dung có khớp không, tìm độ lệch khác nhau đầu tiên và kiểm tra các byte thay đổi ở dạng thập lục phân.",
+      },
+      "zh-CN": {
+        name: "二进制文件对比",
+        description:
+          "逐字节对比两个文件，确认内容是否一致，定位首个差异的偏移量，并以十六进制查看不同的字节。",
+      },
+      "zh-TW": {
+        name: "二進位檔案比較",
+        description:
+          "逐位元組比較兩個檔案，查看內容是否相同、找出第一個不同的偏移位置，並以十六進位檢視不同的位元組。",
+      },
+    },
+    relatedGroups: ["file-inspection"],
+    relatedTools: ["hex-editor", "file-checksum-verifier"],
   },
   "binary-plist-json-converter": {
     slug: "binary-plist-json-converter",

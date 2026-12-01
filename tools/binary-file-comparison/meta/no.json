@@ -1,0 +1,4 @@
+{
+  "name": "Sammenlign binærfiler",
+  "description": "Sammenlign to filer byte for byte. Se om innholdet samsvarer, finn første avvikende posisjon og undersøk endrede byte heksadesimalt."
+}

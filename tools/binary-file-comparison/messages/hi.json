@@ -1,0 +1,22 @@
+{
+  "firstFile": "पहली फ़ाइल",
+  "secondFile": "दूसरी फ़ाइल",
+  "chooseFirst": "पहली फ़ाइल चुनें",
+  "chooseSecond": "दूसरी फ़ाइल चुनें",
+  "replaceFirst": "पहली फ़ाइल बदलें",
+  "replaceSecond": "दूसरी फ़ाइल बदलें",
+  "dropHint": "या यहाँ छोड़ें",
+  "anyType": "किसी भी प्रकार की फ़ाइल",
+  "compare": "फ़ाइलों की तुलना करें",
+  "comparing": "फ़ाइलों की तुलना हो रही है…",
+  "cancel": "रद्द करें",
+  "error": "फ़ाइलें पढ़ी नहीं जा सकीं। उन्हें फिर से चुनें।",
+  "identical": "फ़ाइलें समान हैं",
+  "different": "फ़ाइलें अलग हैं",
+  "differingBytes": "अलग बाइट की स्थितियाँ",
+  "firstOffset": "पहला अलग ऑफ़सेट",
+  "differences": "बाइट में अंतर",
+  "firstDifferences": "पहले {count} अंतर",
+  "offset": "ऑफ़सेट",
+  "pastEnd": "फ़ाइल का अंत"
+}

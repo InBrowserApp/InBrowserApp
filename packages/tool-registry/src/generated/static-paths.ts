@@ -5246,6 +5246,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "binary-file-comparison",
+    language: "ar",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "de",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "en",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "es",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "fr",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "he",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "hi",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "id",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "it",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "ja",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "ko",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "ms",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "nl",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "no",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "pl",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "pt",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "ru",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "sv",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "th",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "tr",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "vi",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "zh-CN",
+  },
+  {
+    slug: "binary-file-comparison",
+    language: "zh-TW",
+  },
+  {
     slug: "binary-plist-json-converter",
     language: "ar",
   },

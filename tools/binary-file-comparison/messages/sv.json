@@ -1,0 +1,22 @@
+{
+  "firstFile": "Första filen",
+  "secondFile": "Andra filen",
+  "chooseFirst": "Välj första filen",
+  "chooseSecond": "Välj andra filen",
+  "replaceFirst": "Byt första filen",
+  "replaceSecond": "Byt andra filen",
+  "dropHint": "eller släpp den här",
+  "anyType": "Valfri filtyp",
+  "compare": "Jämför filer",
+  "comparing": "Jämför filer…",
+  "cancel": "Avbryt",
+  "error": "Kunde inte läsa filerna. Försök välja dem igen.",
+  "identical": "Filerna är identiska",
+  "different": "Filerna skiljer sig",
+  "differingBytes": "Avvikande bytepositioner",
+  "firstOffset": "Första avvikande position",
+  "differences": "Byteskillnader",
+  "firstDifferences": "Första {count} skillnaderna",
+  "offset": "Position",
+  "pastEnd": "Filens slut"
+}

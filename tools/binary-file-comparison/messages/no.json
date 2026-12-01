@@ -1,0 +1,22 @@
+{
+  "firstFile": "Første fil",
+  "secondFile": "Andre fil",
+  "chooseFirst": "Velg første fil",
+  "chooseSecond": "Velg andre fil",
+  "replaceFirst": "Bytt første fil",
+  "replaceSecond": "Bytt andre fil",
+  "dropHint": "eller slipp den her",
+  "anyType": "Alle filtyper",
+  "compare": "Sammenlign filer",
+  "comparing": "Sammenligner filer…",
+  "cancel": "Avbryt",
+  "error": "Kunne ikke lese filene. Prøv å velge dem på nytt.",
+  "identical": "Filene er identiske",
+  "different": "Filene er forskjellige",
+  "differingBytes": "Ulike byteposisjoner",
+  "firstOffset": "Første ulike posisjon",
+  "differences": "Byteforskjeller",
+  "firstDifferences": "Første {count} forskjeller",
+  "offset": "Posisjon",
+  "pastEnd": "Slutten av filen"
+}

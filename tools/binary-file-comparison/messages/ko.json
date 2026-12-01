@@ -1,0 +1,22 @@
+{
+  "firstFile": "첫 번째 파일",
+  "secondFile": "두 번째 파일",
+  "chooseFirst": "첫 번째 파일 선택",
+  "chooseSecond": "두 번째 파일 선택",
+  "replaceFirst": "첫 번째 파일 바꾸기",
+  "replaceSecond": "두 번째 파일 바꾸기",
+  "dropHint": "또는 여기에 놓기",
+  "anyType": "모든 파일 형식",
+  "compare": "파일 비교",
+  "comparing": "파일 비교 중…",
+  "cancel": "취소",
+  "error": "파일을 읽지 못했습니다. 다시 선택해 보세요.",
+  "identical": "파일이 동일합니다",
+  "different": "파일이 다릅니다",
+  "differingBytes": "바이트가 다른 위치",
+  "firstOffset": "처음 다른 오프셋",
+  "differences": "바이트 차이",
+  "firstDifferences": "처음 {count}개 차이",
+  "offset": "오프셋",
+  "pastEnd": "파일 끝"
+}

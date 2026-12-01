@@ -1,0 +1,22 @@
+{
+  "firstFile": "Birinci dosya",
+  "secondFile": "İkinci dosya",
+  "chooseFirst": "Birinci dosyayı seç",
+  "chooseSecond": "İkinci dosyayı seç",
+  "replaceFirst": "Birinci dosyayı değiştir",
+  "replaceSecond": "İkinci dosyayı değiştir",
+  "dropHint": "veya buraya bırak",
+  "anyType": "Her tür dosya",
+  "compare": "Dosyaları karşılaştır",
+  "comparing": "Dosyalar karşılaştırılıyor…",
+  "cancel": "İptal",
+  "error": "Dosyalar okunamadı. Yeniden seçmeyi deneyin.",
+  "identical": "Dosyalar aynı",
+  "different": "Dosyalar farklı",
+  "differingBytes": "Farklı bayt konumları",
+  "firstOffset": "İlk farklı uzaklık",
+  "differences": "Bayt farkları",
+  "firstDifferences": "İlk {count} fark",
+  "offset": "Uzaklık",
+  "pastEnd": "Dosya sonu"
+}

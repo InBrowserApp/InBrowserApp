@@ -1,0 +1,4 @@
+{
+  "name": "Comparación de archivos binarios",
+  "description": "Compara dos archivos byte a byte. Comprueba si sus contenidos coinciden, encuentra el primer desplazamiento diferente y examina los bytes en hexadecimal."
+}

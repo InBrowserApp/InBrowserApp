@@ -1,0 +1,22 @@
+{
+  "firstFile": "Primeiro ficheiro",
+  "secondFile": "Segundo ficheiro",
+  "chooseFirst": "Escolher primeiro ficheiro",
+  "chooseSecond": "Escolher segundo ficheiro",
+  "replaceFirst": "Substituir primeiro ficheiro",
+  "replaceSecond": "Substituir segundo ficheiro",
+  "dropHint": "ou largue-o aqui",
+  "anyType": "Qualquer tipo de ficheiro",
+  "compare": "Comparar ficheiros",
+  "comparing": "A comparar ficheiros…",
+  "cancel": "Cancelar",
+  "error": "Não foi possível ler os ficheiros. Tente selecioná-los novamente.",
+  "identical": "Os ficheiros são idênticos",
+  "different": "Os ficheiros são diferentes",
+  "differingBytes": "Posições de bytes diferentes",
+  "firstOffset": "Primeiro deslocamento diferente",
+  "differences": "Diferenças de bytes",
+  "firstDifferences": "Primeiras {count} diferenças",
+  "offset": "Deslocamento",
+  "pastEnd": "Fim do ficheiro"
+}

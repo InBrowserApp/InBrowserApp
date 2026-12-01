@@ -1,0 +1,22 @@
+{
+  "firstFile": "1つ目のファイル",
+  "secondFile": "2つ目のファイル",
+  "chooseFirst": "1つ目のファイルを選択",
+  "chooseSecond": "2つ目のファイルを選択",
+  "replaceFirst": "1つ目のファイルを変更",
+  "replaceSecond": "2つ目のファイルを変更",
+  "dropHint": "またはここにドロップ",
+  "anyType": "すべてのファイル形式",
+  "compare": "ファイルを比較",
+  "comparing": "ファイルを比較中…",
+  "cancel": "キャンセル",
+  "error": "ファイルを読み取れませんでした。選び直してください。",
+  "identical": "ファイルは同一です",
+  "different": "ファイルは異なります",
+  "differingBytes": "異なるバイト位置",
+  "firstOffset": "最初に異なるオフセット",
+  "differences": "バイトの差異",
+  "firstDifferences": "最初の{count}件の差異",
+  "offset": "オフセット",
+  "pastEnd": "ファイルの終端"
+}

@@ -288,6 +288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bill-splitter",
   },
   {
+    category: "developer",
+    name: "So sánh tệp nhị phân",
+    slug: "binary-file-comparison",
+  },
+  {
     category: "json",
     name: "Trình chuyển đổi Plist nhị phân ↔ JSON",
     slug: "binary-plist-json-converter",

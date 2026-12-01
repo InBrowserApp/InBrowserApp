@@ -1,0 +1,4 @@
+{
+  "name": "Binaire bestanden vergelijken",
+  "description": "Vergelijk twee bestanden byte voor byte. Controleer of de inhoud overeenkomt, vind de eerste afwijkende offset en bekijk gewijzigde bytes in hexadecimale vorm."
+}

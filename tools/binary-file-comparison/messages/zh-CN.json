@@ -1,0 +1,22 @@
+{
+  "firstFile": "第一个文件",
+  "secondFile": "第二个文件",
+  "chooseFirst": "选择第一个文件",
+  "chooseSecond": "选择第二个文件",
+  "replaceFirst": "更换第一个文件",
+  "replaceSecond": "更换第二个文件",
+  "dropHint": "或将文件拖到这里",
+  "anyType": "支持任意文件类型",
+  "compare": "对比文件",
+  "comparing": "正在对比文件…",
+  "cancel": "取消",
+  "error": "无法读取文件。请重新选择文件后再试。",
+  "identical": "两个文件完全相同",
+  "different": "两个文件存在差异",
+  "differingBytes": "不同的字节位置",
+  "firstOffset": "首个差异的偏移量",
+  "differences": "字节差异",
+  "firstDifferences": "前 {count} 处差异",
+  "offset": "偏移量",
+  "pastEnd": "文件已结束"
+}
