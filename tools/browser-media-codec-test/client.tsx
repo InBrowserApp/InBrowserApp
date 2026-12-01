@@ -3,6 +3,7 @@ import type { FormEvent } from "react"
 
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
+import { Label } from "@workspace/ui/components/ui/label"
 import {
   Tabs,
   TabsContent,
@@ -27,6 +28,11 @@ import type EnglishMessages from "./messages/en.json"
 type Messages = typeof EnglishMessages
 type Format = { name: string; mime: string }
 type Support = ReturnType<typeof checkSupport>
+
+const supportFields = ["playback", "recording"] as const
+const panelClass = "rounded-xl focus-visible:ring-2 focus-visible:ring-ring"
+const presetRowClass =
+  "grid min-w-0 gap-3 px-3 py-3 sm:grid-cols-[minmax(0,54fr)_minmax(0,46fr)] sm:items-center sm:px-4 sm:py-2.5"
 
 const statusIcons = {
   probably: Check,
@@ -62,7 +68,7 @@ function Status({
   if (!value) return <span aria-hidden="true">–</span>
   const Icon = statusIcons[value]
   return (
-    <span className="inline-flex items-start gap-1.5 wrap-anywhere">
+    <span className="inline-flex items-start gap-1.5 wrap-anywhere hyphens-auto">
       <Icon
         aria-hidden="true"
         data-positive={value === "supported" || value === "probably"}
@@ -73,7 +79,36 @@ function Status({
   )
 }
 
-function PresetTable({
+function SupportDetails({
+  result,
+  messages,
+  preset = false,
+}: {
+  result: Support | undefined
+  messages: Messages
+  preset?: boolean
+}) {
+  return (
+    <dl
+      className={`grid gap-3 text-sm ${preset ? "grid-cols-2" : "min-[360px]:grid-cols-2"}`}
+    >
+      {supportFields.map((field) => (
+        <div key={field} className="min-w-0 space-y-0.5">
+          <dt
+            className={`text-xs text-muted-foreground ${preset ? "sm:sr-only" : ""}`}
+          >
+            {messages[field]}
+          </dt>
+          <dd>
+            <Status value={result?.[field]} messages={messages} />
+          </dd>
+        </div>
+      ))}
+    </dl>
+  )
+}
+
+function PresetResults({
   formats,
   probe,
   messages,
@@ -84,54 +119,39 @@ function PresetTable({
 }) {
   return (
     <div className="overflow-hidden rounded-xl border bg-card">
-      <table className="w-full table-fixed text-start text-sm">
-        <colgroup>
-          <col className="w-[42%] sm:w-[54%]" />
-          <col className="w-[29%] sm:w-[23%]" />
-          <col className="w-[29%] sm:w-[23%]" />
-        </colgroup>
-        <thead className="border-b bg-muted/40 text-xs sm:text-sm">
-          <tr>
-            {[messages.format, messages.playback, messages.recording].map(
-              (label) => (
-                <th
-                  key={label}
-                  scope="col"
-                  className="px-2 py-2.5 text-start font-medium wrap-anywhere sm:px-4"
-                >
-                  {label}
-                </th>
-              )
-            )}
-          </tr>
-        </thead>
-        <tbody className="divide-y">
-          {formats.map(({ name, mime }) => {
-            const result = probe ? checkSupport(probe, mime) : undefined
-            return (
-              <tr key={mime} className="align-middle">
-                <th scope="row" className="px-2 py-2.5 text-start sm:px-4">
-                  <bdi dir="ltr" className="block font-medium wrap-anywhere">
-                    {name}
-                  </bdi>
-                  <code
-                    dir="ltr"
-                    className="block text-xs font-normal wrap-anywhere text-muted-foreground [unicode-bidi:isolate]"
-                  >
-                    {mime}
-                  </code>
-                </th>
-                <td className="px-2 py-2.5 text-xs sm:px-4 sm:text-sm">
-                  <Status value={result?.playback} messages={messages} />
-                </td>
-                <td className="px-2 py-2.5 text-xs sm:px-4 sm:text-sm">
-                  <Status value={result?.recording} messages={messages} />
-                </td>
-              </tr>
-            )
-          })}
-        </tbody>
-      </table>
+      <div
+        aria-hidden="true"
+        className={`${presetRowClass} border-b bg-muted/40 text-sm font-medium max-sm:hidden`}
+      >
+        <span>{messages.format}</span>
+        <div className="grid grid-cols-2 gap-3">
+          {supportFields.map((field) => (
+            <span key={field}>{messages[field]}</span>
+          ))}
+        </div>
+      </div>
+      <ul role="list" className="divide-y">
+        {formats.map(({ name, mime }) => (
+          <li key={mime} className={presetRowClass}>
+            <div className="min-w-0">
+              <bdi dir="ltr" className="block font-medium wrap-anywhere">
+                {name}
+              </bdi>
+              <code
+                dir="ltr"
+                className="block text-xs font-normal wrap-anywhere text-muted-foreground [unicode-bidi:isolate]"
+              >
+                {mime}
+              </code>
+            </div>
+            <SupportDetails
+              result={probe ? checkSupport(probe, mime) : undefined}
+              messages={messages}
+              preset
+            />
+          </li>
+        ))}
+      </ul>
     </div>
   )
 }
@@ -162,9 +182,9 @@ function CustomCheck({
         className="grid items-end gap-2 min-[440px]:grid-cols-[minmax(0,1fr)_auto]"
       >
         <div className="grid gap-1.5">
-          <label htmlFor="codec-test-mime" className="text-sm font-medium">
+          <Label htmlFor="codec-test-mime" className="leading-snug">
             {messages.mimeType}
-          </label>
+          </Label>
           <Input
             id="codec-test-mime"
             dir="ltr"
@@ -197,20 +217,7 @@ function CustomCheck({
             >
               {result.mime}
             </code>
-            <dl className="grid grid-cols-2 gap-2">
-              <div className="min-w-0">
-                <dt className="text-muted-foreground">{messages.playback}</dt>
-                <dd className="mt-1">
-                  <Status value={result.playback} messages={messages} />
-                </dd>
-              </div>
-              <div className="min-w-0">
-                <dt className="text-muted-foreground">{messages.recording}</dt>
-                <dd className="mt-1">
-                  <Status value={result.recording} messages={messages} />
-                </dd>
-              </div>
-            </dl>
+            <SupportDetails result={result} messages={messages} />
           </div>
         )}
       </div>
@@ -244,15 +251,15 @@ export default function BrowserMediaCodecTest({
         <p role="status" className="text-sm text-muted-foreground">
           {probe ? messages.resultNote : messages.checking}
         </p>
-        <TabsContent value="video">
-          <PresetTable
+        <TabsContent value="video" className={panelClass}>
+          <PresetResults
             formats={videoFormats}
             probe={probe}
             messages={messages}
           />
         </TabsContent>
-        <TabsContent value="audio">
-          <PresetTable
+        <TabsContent value="audio" className={panelClass}>
+          <PresetResults
             formats={audioFormats}
             probe={probe}
             messages={messages}

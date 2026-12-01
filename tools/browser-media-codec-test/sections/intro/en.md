@@ -14,4 +14,4 @@ A container such as MP4 or WebM can hold different video and audio tracks. The o
 - **Supported** in the **Recording** column means MediaRecorder reports it can produce the specified format. **Unavailable** means the browser does not expose the recording check.
 - **Unsupported** means the browser reports no support for the requested MIME type in that column. Check the spelling and the codec list when you enter a custom type.
 
-A browser report applies to the type shown. The exact codec profile, resolution, bit depth, operating system, and available hardware can affect a real file or recording. If a file with a supported type fails, inspect its tracks and try playback on the target browser and device.
+A browser report applies to the type shown. The recording check can recognize a codec without checking all details of its profile or level. The exact codec profile, resolution, bit depth, operating system, and available hardware can affect a real file or recording. If a file with a supported type fails, inspect its tracks and try playback on the target browser and device.

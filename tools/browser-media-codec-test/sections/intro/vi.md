@@ -14,4 +14,4 @@ Một vùng chứa như MP4 hoặc WebM có thể chứa nhiều luồng video v
 - **Hỗ trợ** trong cột **Ghi** nghĩa là MediaRecorder báo có thể tạo đầu ra ở định dạng đã chỉ định. **Thiếu API** nghĩa là trình duyệt không cung cấp chức năng kiểm tra định dạng ghi.
 - **Không hỗ trợ** nghĩa là trình duyệt báo không hỗ trợ loại MIME được yêu cầu trong cột đó. Khi nhập loại tùy chỉnh, hãy kiểm tra cách viết và danh sách codec.
 
-Báo cáo của trình duyệt áp dụng cho loại được hiển thị. Cấu hình cụ thể của codec, độ phân giải, độ sâu bit, hệ điều hành và phần cứng có thể ảnh hưởng đến việc phát hoặc ghi thực tế. Nếu tệp thuộc loại được hỗ trợ mà vẫn không hoạt động, hãy kiểm tra các luồng trong tệp và thử phát trên trình duyệt và thiết bị đích.
+Báo cáo của trình duyệt áp dụng cho loại được hiển thị. Phép kiểm tra khả năng ghi có thể nhận diện codec mà không kiểm tra hết các chi tiết về cấu hình hoặc cấp độ của codec đó. Cấu hình cụ thể của codec, độ phân giải, độ sâu bit, hệ điều hành và phần cứng có thể ảnh hưởng đến việc phát hoặc ghi thực tế. Nếu tệp thuộc loại được hỗ trợ mà vẫn không hoạt động, hãy kiểm tra các luồng trong tệp và thử phát trên trình duyệt và thiết bị đích.
