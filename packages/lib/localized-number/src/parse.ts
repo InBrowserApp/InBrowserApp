@@ -241,7 +241,11 @@ function parseWithSyntax(
   return `${sign}${integer}${fraction}${exponent}`
 }
 
-function parseDecimalText(raw: string, locale = "en"): DecimalTextResult {
+function parseDecimalText(
+  raw: string,
+  locale = "en",
+  { allowOutOfRange = false }: { allowOutOfRange?: boolean } = {}
+): DecimalTextResult {
   const trimmed = raw.trim()
 
   if (trimmed.length === 0) {
@@ -249,7 +253,7 @@ function parseDecimalText(raw: string, locale = "en"): DecimalTextResult {
   }
 
   if (ASCII_SCIENTIFIC_PATTERN.test(trimmed)) {
-    return finiteNumber(trimmed) === undefined
+    return !allowOutOfRange && finiteNumber(trimmed) === undefined
       ? { kind: "invalid" }
       : { kind: "valid", value: trimmed }
   }
@@ -257,7 +261,10 @@ function parseDecimalText(raw: string, locale = "en"): DecimalTextResult {
   for (const syntax of localeSyntaxes(locale)) {
     const value = parseWithSyntax(trimmed, syntax)
 
-    if (value !== undefined && finiteNumber(value) !== undefined) {
+    if (
+      value !== undefined &&
+      (allowOutOfRange || finiteNumber(value) !== undefined)
+    ) {
       return { kind: "valid", value }
     }
   }

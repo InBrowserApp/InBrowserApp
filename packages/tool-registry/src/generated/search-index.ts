@@ -63102,6 +63102,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "significant-figures-calculator",
+    category: "misc",
+    icon: "hash",
+    tags: [
+      "significant figures",
+      "sig figs",
+      "significant digits",
+      "scientific notation",
+      "rounding",
+      "measurement precision",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الأرقام المعنوية",
+        description:
+          "احسب عدد الأرقام المعنوية في عدد عشري أو عدد مكتوب بالصيغة العلمية، وقرّب القيمة إلى العدد المطلوب منها. انسخ الناتج مع الحفاظ على الأصفار في نهايته.",
+      },
+      de: {
+        name: "Rechner für signifikante Stellen",
+        description:
+          "Zähle signifikante Stellen in Dezimal- oder wissenschaftlicher Schreibweise und runde auf die gewünschte Stellenzahl. Kopiere das Ergebnis mit Nullen am Ende.",
+      },
+      en: {
+        name: "Significant Figures Calculator",
+        description:
+          "Count significant figures in decimal numbers and scientific notation. Round to a chosen number of sig figs and copy the result with trailing zeros preserved.",
+      },
+      es: {
+        name: "Calculadora de cifras significativas",
+        description:
+          "Cuenta las cifras significativas en notación decimal o científica y redondea a la cantidad que elijas. Copia el resultado con los ceros finales.",
+      },
+      fr: {
+        name: "Calculateur de chiffres significatifs",
+        description:
+          "Comptez les chiffres significatifs en notation décimale ou scientifique, puis arrondissez à la précision de votre choix. Copiez le résultat en conservant les zéros finaux.",
+      },
+      he: {
+        name: "מחשבון ספרות משמעותיות",
+        description:
+          "ספרו ספרות משמעותיות במספר עשרוני או בכתיב מדעי, ועגלו למספר הספרות הרצוי. העתיקו את התוצאה תוך שמירה על האפסים בסוף המספר.",
+      },
+      hi: {
+        name: "सार्थक अंक कैलकुलेटर",
+        description:
+          "दशमलव या वैज्ञानिक संकेतन में सार्थक अंक गिनें और चुनी हुई संख्या तक राउंड करें। अंत के शून्यों के साथ नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Angka Penting",
+        description:
+          "Hitung angka penting pada bilangan desimal atau notasi ilmiah, lalu bulatkan sesuai jumlah yang dipilih. Salin hasil dengan tetap mempertahankan nol di akhir.",
+      },
+      it: {
+        name: "Calcolatore di cifre significative",
+        description:
+          "Conta le cifre significative in notazione decimale o scientifica e arrotonda al numero di cifre desiderato. Copia il risultato mantenendo gli zeri finali.",
+      },
+      ja: {
+        name: "有効数字計算機",
+        description:
+          "小数や科学的記数法で書かれた数の有効数字を数え、指定した桁数に丸めます。末尾のゼロを保ったまま結果をコピーできます。",
+      },
+      ko: {
+        name: "유효숫자 계산기",
+        description:
+          "십진수나 과학적 표기법으로 입력한 수의 유효숫자를 세고 원하는 자릿수로 반올림하세요. 끝자리 0을 유지해 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Angka Bererti",
+        description:
+          "Kira angka bererti dalam nombor perpuluhan atau tatatanda saintifik. Bundarkan kepada bilangan angka yang dipilih dan salin hasil dengan mengekalkan sifar di hujung.",
+      },
+      nl: {
+        name: "Calculator voor significante cijfers",
+        description:
+          "Tel significante cijfers in een decimaal getal of in wetenschappelijke notatie. Rond af op het gewenste aantal en kopieer het resultaat met behoud van de nullen aan het eind.",
+      },
+      no: {
+        name: "Kalkulator for gjeldende siffer",
+        description:
+          "Tell gjeldende siffer i et desimaltall eller et tall på standardform. Avrund til ønsket antall, og kopier resultatet med nullene på slutten.",
+      },
+      pl: {
+        name: "Kalkulator cyfr znaczących",
+        description:
+          "Policz cyfry znaczące w zapisie dziesiętnym lub notacji naukowej. Zaokrąglij do wybranej liczby cyfr i skopiuj wynik z zachowaniem zer na końcu.",
+      },
+      pt: {
+        name: "Calculadora de algarismos significativos",
+        description:
+          "Conte algarismos significativos em notação decimal ou científica e arredonde para a quantidade desejada. Copie o resultado com os zeros finais.",
+      },
+      ru: {
+        name: "Калькулятор значащих цифр",
+        description:
+          "Посчитайте значащие цифры в десятичной или научной записи. Округлите до нужного числа значащих цифр и скопируйте результат с сохранением конечных нулей.",
+      },
+      sv: {
+        name: "Kalkylator för värdesiffror",
+        description:
+          "Räkna värdesiffror i decimaltal och tal i grundpotensform. Avrunda till valt antal värdesiffror och kopiera resultatet med avslutande nollor kvar.",
+      },
+      th: {
+        name: "เครื่องคำนวณเลขนัยสำคัญ",
+        description:
+          "นับเลขนัยสำคัญในทศนิยมหรือสัญกรณ์วิทยาศาสตร์ ปัดเศษตามจำนวนหลักที่ต้องการ และคัดลอกผลลัพธ์โดยคงเลขศูนย์ท้ายไว้",
+      },
+      tr: {
+        name: "Anlamlı Basamak Hesaplayıcı",
+        description:
+          "Ondalık veya bilimsel gösterimdeki anlamlı basamakları sayın ve istediğiniz basamak sayısına yuvarlayın. Sondaki sıfırları koruyarak sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính chữ số có nghĩa",
+        description:
+          "Đếm chữ số có nghĩa của số thập phân hoặc số viết theo ký hiệu khoa học. Làm tròn đến số chữ số mong muốn rồi sao chép kết quả với các số 0 ở cuối.",
+      },
+      "zh-CN": {
+        name: "有效数字计算器",
+        description:
+          "计算十进制数或科学计数法中有效数字的位数，并按指定位数取整。复制结果时保留末尾的零。",
+      },
+      "zh-TW": {
+        name: "有效數字計算機",
+        description:
+          "計算十進位數或科學記號中的有效數字位數，並依指定位數四捨五入。複製結果時保留末尾的零。",
+      },
+    },
+  },
+  {
     slug: "siphash-128-2-4-hash-text-or-file",
     category: "crypto",
     icon: "lock",

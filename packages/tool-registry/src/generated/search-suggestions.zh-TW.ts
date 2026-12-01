@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "misc",
+    name: "有效數字計算機",
+    slug: "significant-figures-calculator",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4 文字或檔案雜湊",
     slug: "siphash-128-2-4-hash-text-or-file",

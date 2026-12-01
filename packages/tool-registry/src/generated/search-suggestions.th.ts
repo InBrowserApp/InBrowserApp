@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "misc",
+    name: "เครื่องคำนวณเลขนัยสำคัญ",
+    slug: "significant-figures-calculator",
+  },
+  {
     category: "crypto",
     name: "แฮช SipHash-128-2-4 ข้อความหรือไฟล์",
     slug: "siphash-128-2-4-hash-text-or-file",

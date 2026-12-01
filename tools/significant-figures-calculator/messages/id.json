@@ -1,0 +1,18 @@
+{
+  "number": "Bilangan",
+  "numberHint": "Coba masukkan 0,0045600 atau 1.20e3.",
+  "target": "Jumlah angka penting yang diinginkan",
+  "rounding": "Aturan pembulatan",
+  "halfUp": "Titik tengah menjauhi nol",
+  "halfEven": "Titik tengah ke digit genap",
+  "example": "Gunakan contoh",
+  "count": "Jumlah angka penting pada masukan",
+  "rounded": "Hasil pembulatan",
+  "scientific": "Notasi ilmiah",
+  "empty": "Masukkan bilangan untuk menghitung angka pentingnya.",
+  "invalidNumber": "Masukkan bilangan desimal atau gunakan notasi ilmiah dengan e.",
+  "invalidTarget": "Masukkan bilangan bulat dari 1 hingga 100.",
+  "copy": "Salin hasil pembulatan",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

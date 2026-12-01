@@ -45358,6 +45358,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "significant-figures-calculator",
+    language: "ar",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "de",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "en",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "es",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "fr",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "he",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "hi",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "id",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "it",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "ja",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "ko",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "ms",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "nl",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "no",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "pl",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "pt",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "ru",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "sv",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "th",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "tr",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "vi",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "significant-figures-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "siphash-128-2-4-hash-text-or-file",
     language: "ar",
   },

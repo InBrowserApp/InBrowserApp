@@ -1,0 +1,18 @@
+{
+  "number": "Tal",
+  "numberHint": "Prova 0,0045600 eller 1,20e3.",
+  "target": "Önskat antal värdesiffror",
+  "rounding": "Avrundningsregel",
+  "halfUp": "Halvvägs bort från noll",
+  "halfEven": "Halvvägs till jämnt",
+  "example": "Ladda exempel",
+  "count": "Värdesiffror i det angivna talet",
+  "rounded": "Avrundat resultat",
+  "scientific": "Grundpotensform",
+  "empty": "Ange ett tal för att räkna dess värdesiffror.",
+  "invalidNumber": "Ange ett decimaltal eller använd grundpotensform med e.",
+  "invalidTarget": "Ange ett heltal från 1 till 100.",
+  "copy": "Kopiera avrundat resultat",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

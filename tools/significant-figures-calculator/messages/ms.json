@@ -1,0 +1,18 @@
+{
+  "number": "Nombor",
+  "numberHint": "Cuba masukkan 0.0045600 atau 1.20e3.",
+  "target": "Bilangan angka bererti yang dikehendaki",
+  "rounding": "Peraturan pembundaran",
+  "halfUp": "Titik tengah menjauhi sifar",
+  "halfEven": "Titik tengah ke digit genap",
+  "example": "Guna contoh",
+  "count": "Bilangan angka bererti dalam input",
+  "rounded": "Hasil pembundaran",
+  "scientific": "Tatatanda saintifik",
+  "empty": "Masukkan nombor untuk mengira bilangan angka bererti.",
+  "invalidNumber": "Masukkan nombor perpuluhan atau gunakan tatatanda saintifik dengan e.",
+  "invalidTarget": "Masukkan nombor bulat dari 1 hingga 100.",
+  "copy": "Salin hasil pembundaran",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

@@ -1,0 +1,18 @@
+{
+  "number": "Número",
+  "numberHint": "Experimente 0,0045600 ou 1,20e3.",
+  "target": "Algarismos significativos desejados",
+  "rounding": "Regra de arredondamento",
+  "halfUp": "Empate para longe de zero",
+  "halfEven": "Empate para o par",
+  "example": "Carregar exemplo",
+  "count": "Algarismos significativos do número",
+  "rounded": "Resultado arredondado",
+  "scientific": "Notação científica",
+  "empty": "Digite um número para contar seus algarismos significativos.",
+  "invalidNumber": "Digite um número decimal ou use a notação científica com e.",
+  "invalidTarget": "Digite um número inteiro de 1 a 100.",
+  "copy": "Copiar resultado arredondado",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar"
+}

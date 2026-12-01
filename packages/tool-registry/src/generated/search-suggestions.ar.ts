@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "misc",
+    name: "حاسبة الأرقام المعنوية",
+    slug: "significant-figures-calculator",
+  },
+  {
     category: "crypto",
     name: "حساب تجزئة SipHash-128-2-4 للنص أو الملف",
     slug: "siphash-128-2-4-hash-text-or-file",

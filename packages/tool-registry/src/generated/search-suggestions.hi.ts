@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "misc",
+    name: "सार्थक अंक कैलकुलेटर",
+    slug: "significant-figures-calculator",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4 टेक्स्ट या फ़ाइल हैश करें",
     slug: "siphash-128-2-4-hash-text-or-file",

@@ -1,0 +1,18 @@
+{
+  "number": "数字",
+  "numberHint": "试试 0.0045600 或 1.20e3。",
+  "target": "目标有效位数",
+  "rounding": "舍入规则",
+  "halfUp": "四舍五入",
+  "halfEven": "五成双",
+  "example": "加载示例",
+  "count": "输入的有效位数",
+  "rounded": "舍入结果",
+  "scientific": "科学计数法",
+  "empty": "输入数字以计算有效位数。",
+  "invalidNumber": "请输入十进制数，或使用带 e 的科学计数法。",
+  "invalidTarget": "请输入 1 到 100 之间的整数。",
+  "copy": "复制舍入结果",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}

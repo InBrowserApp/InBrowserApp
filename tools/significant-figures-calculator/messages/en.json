@@ -1,0 +1,18 @@
+{
+  "number": "Number",
+  "numberHint": "Try 0.0045600 or 1.20e3.",
+  "target": "Target significant figures",
+  "rounding": "Rounding rule",
+  "halfUp": "Half up",
+  "halfEven": "Half to even",
+  "example": "Load example",
+  "count": "Significant figures in the input",
+  "rounded": "Rounded result",
+  "scientific": "Scientific notation",
+  "empty": "Enter a number to count its significant figures.",
+  "invalidNumber": "Enter a decimal number or use scientific notation with e.",
+  "invalidTarget": "Enter a whole number from 1 to 100.",
+  "copy": "Copy rounded result",
+  "copied": "Copied",
+  "copyFailed": "Could not copy"
+}

@@ -1,0 +1,18 @@
+{
+  "number": "Getal",
+  "numberHint": "Probeer 0,0045600 of 1,20e3.",
+  "target": "Gewenst aantal significante cijfers",
+  "rounding": "Afrondingsregel",
+  "halfUp": "Halverwege van nul af",
+  "halfEven": "Halverwege naar even",
+  "example": "Voorbeeld laden",
+  "count": "Significante cijfers in de invoer",
+  "rounded": "Afgeronde uitkomst",
+  "scientific": "Wetenschappelijke notatie",
+  "empty": "Vul een getal in om de significante cijfers te tellen.",
+  "invalidNumber": "Vul een decimaal getal in of gebruik wetenschappelijke notatie met e.",
+  "invalidTarget": "Vul een geheel getal van 1 tot 100 in.",
+  "copy": "Afgeronde uitkomst kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

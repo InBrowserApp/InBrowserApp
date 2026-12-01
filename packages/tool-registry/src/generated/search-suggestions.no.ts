@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "misc",
+    name: "Kalkulator for gjeldende siffer",
+    slug: "significant-figures-calculator",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4-hash tekst eller fil",
     slug: "siphash-128-2-4-hash-text-or-file",

@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "misc",
+    name: "מחשבון ספרות משמעותיות",
+    slug: "significant-figures-calculator",
+  },
+  {
     category: "crypto",
     name: "גיבוב טקסט או קובץ עם SipHash-128-2-4",
     slug: "siphash-128-2-4-hash-text-or-file",

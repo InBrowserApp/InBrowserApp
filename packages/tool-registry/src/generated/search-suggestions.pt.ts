@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "misc",
+    name: "Calculadora de algarismos significativos",
+    slug: "significant-figures-calculator",
+  },
+  {
     category: "crypto",
     name: "Gerar Hash SipHash-128-2-4 de Texto ou Arquivo",
     slug: "siphash-128-2-4-hash-text-or-file",

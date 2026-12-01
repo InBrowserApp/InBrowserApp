@@ -1,0 +1,18 @@
+{
+  "number": "Numero",
+  "numberHint": "Prova con 0,0045600 o 1,20e3.",
+  "target": "Cifre significative desiderate",
+  "rounding": "Regola di arrotondamento",
+  "halfUp": "A metà, lontano da zero",
+  "halfEven": "A metà, alla cifra pari",
+  "example": "Carica un esempio",
+  "count": "Cifre significative del numero",
+  "rounded": "Risultato arrotondato",
+  "scientific": "Notazione scientifica",
+  "empty": "Inserisci un numero per contare le cifre significative.",
+  "invalidNumber": "Inserisci un numero decimale o usa la notazione scientifica con e.",
+  "invalidTarget": "Inserisci un numero intero da 1 a 100.",
+  "copy": "Copia il risultato arrotondato",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare"
+}

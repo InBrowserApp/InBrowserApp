@@ -116,4 +116,20 @@ describe("parseDecimalText", () => {
       value: "-1.5e3",
     })
   })
+
+  test("optionally preserves values outside the range of a Number", () => {
+    expect(parseDecimalText("1.05e+900", "en")).toEqual({ kind: "invalid" })
+    expect(
+      parseDecimalText("1.05e+900", "en", { allowOutOfRange: true })
+    ).toEqual({
+      kind: "valid",
+      value: "1.05e+900",
+    })
+    expect(
+      parseDecimalText("1,05e-900", "de", { allowOutOfRange: true })
+    ).toEqual({
+      kind: "valid",
+      value: "1.05e-900",
+    })
+  })
 })

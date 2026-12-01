@@ -1,0 +1,18 @@
+{
+  "number": "숫자",
+  "numberHint": "예: 0.0045600 또는 1.20e3",
+  "target": "목표 유효숫자 자릿수",
+  "rounding": "반올림 규칙",
+  "halfUp": "일반 반올림",
+  "halfEven": "짝수로 반올림",
+  "example": "예제 불러오기",
+  "count": "입력값의 유효숫자 개수",
+  "rounded": "반올림 결과",
+  "scientific": "과학적 표기법",
+  "empty": "숫자를 입력하면 유효숫자 개수가 표시됩니다.",
+  "invalidNumber": "십진수 또는 e를 사용하는 과학적 표기법으로 입력하세요.",
+  "invalidTarget": "1부터 100까지의 정수를 입력하세요.",
+  "copy": "반올림 결과 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사하지 못했습니다"
+}

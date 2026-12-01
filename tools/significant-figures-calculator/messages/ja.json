@@ -1,0 +1,18 @@
+{
+  "number": "数値",
+  "numberHint": "例：0.0045600 または 1.20e3",
+  "target": "丸める有効桁数",
+  "rounding": "丸め方",
+  "halfUp": "四捨五入",
+  "halfEven": "偶数丸め",
+  "example": "例を入力",
+  "count": "入力値の有効桁数",
+  "rounded": "丸めた結果",
+  "scientific": "科学的記数法",
+  "empty": "数値を入力すると有効桁数が表示されます。",
+  "invalidNumber": "小数または e を使った科学的記数法で入力してください。",
+  "invalidTarget": "1から100までの整数を入力してください。",
+  "copy": "丸めた結果をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした"
+}

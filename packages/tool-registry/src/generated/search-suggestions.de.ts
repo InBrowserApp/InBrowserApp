@@ -2468,6 +2468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "misc",
+    name: "Rechner für signifikante Stellen",
+    slug: "significant-figures-calculator",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4-Hash für Text oder Datei",
     slug: "siphash-128-2-4-hash-text-or-file",

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for gjeldende siffer",
+  "description": "Tell gjeldende siffer i et desimaltall eller et tall på standardform. Avrund til ønsket antall, og kopier resultatet med nullene på slutten."
+}
