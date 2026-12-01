@@ -10,7 +10,7 @@
   "height": "Altezza (mm)",
   "sizeHelp": "Inserisci larghezza e altezza comprese tra 10 e 150 mm.",
   "framing": "Regola l’inquadratura",
-  "framingHelp": "Trascina la foto o usa i tasti freccia per spostarla.",
+  "framingHelp": "Trascina la foto, tocca un punto per centrarlo o usa i tasti freccia.",
   "zoom": "Zoom",
   "reset": "Reimposta l’inquadratura",
   "downloadJpg": "Scarica JPG",

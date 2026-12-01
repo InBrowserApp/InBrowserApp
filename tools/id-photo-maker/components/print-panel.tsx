@@ -13,9 +13,19 @@ import { SheetPreview } from "./sheet-preview"
 import { SizeSelect } from "./size-select"
 
 const PAPER_OPTIONS = [
-  ["photo", "4 × 6 in"],
+  [
+    "photo",
+    <bdo key="photo" dir="ltr">
+      4 × 6 in
+    </bdo>,
+  ],
   ["a4", "A4"],
-  ["letter", "US Letter (8.5 × 11 in)"],
+  [
+    "letter",
+    <bdo key="letter" dir="ltr">
+      US Letter (8.5 × 11 in)
+    </bdo>,
+  ],
 ] as const
 
 export function PrintPanel({
@@ -57,62 +67,62 @@ export function PrintPanel({
           onChange={setPreset}
           options={PAPER_OPTIONS}
         />
-        {crop && copies.length > 0 && (
-          <>
-            <SheetPreview
-              source={source}
-              crop={crop}
-              paper={paper}
-              photos={copies}
-            />
-            <div className="grid gap-1 text-sm">
-              <p>
-                {m.sheetCount.replace(
-                  "{count}",
-                  `\u2068${formatCount(copies.length)}\u2069`
-                )}
-              </p>
-              <p className="text-muted-foreground">{m.printHelp}</p>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              <Button
-                type="button"
-                disabled={exporting}
-                onClick={() =>
-                  void onDownload(
-                    async () =>
-                      sheetPdf(
-                        await photoJpeg(source, crop, photoSize),
-                        paper,
-                        copies
-                      ),
-                    `${filename}-print-sheet.pdf`
-                  )
-                }
-                className="h-auto min-h-11 flex-1 whitespace-normal sm:min-h-9"
-              >
-                <Download aria-hidden="true" /> {m.downloadPdf}
-              </Button>
-              <Button
-                type="button"
-                variant="outline"
-                disabled={exporting}
-                onClick={() =>
-                  void onDownload(
-                    () => sheetJpeg(source, crop, paper, copies),
-                    `${filename}-print-sheet.jpg`
-                  )
-                }
-                className="h-auto min-h-11 flex-1 whitespace-normal sm:min-h-9"
-              >
-                {m.downloadSheetJpg}
-              </Button>
-            </div>
-          </>
-        )}
-        {crop && copies.length === 0 && (
-          <p className="text-sm text-muted-foreground">{m.noFit}</p>
-        )}
+        {crop &&
+          (copies.length > 0 ? (
+            <>
+              <SheetPreview
+                source={source}
+                crop={crop}
+                paper={paper}
+                photos={copies}
+              />
+              <div className="grid gap-1 text-sm">
+                <p>
+                  {m.sheetCount.replace(
+                    "{count}",
+                    `\u2068${formatCount(copies.length)}\u2069`
+                  )}
+                </p>
+                <p className="text-muted-foreground">{m.printHelp}</p>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                <Button
+                  type="button"
+                  disabled={exporting}
+                  onClick={() =>
+                    void onDownload(
+                      async () =>
+                        sheetPdf(
+                          await photoJpeg(source, crop, photoSize),
+                          paper,
+                          copies
+                        ),
+                      `${filename}-print-sheet.pdf`
+                    )
+                  }
+                  className="h-auto min-h-11 flex-1 whitespace-normal sm:min-h-9"
+                >
+                  <Download aria-hidden="true" /> {m.downloadPdf}
+                </Button>
+                <Button
+                  type="button"
+                  variant="outline"
+                  disabled={exporting}
+                  onClick={() =>
+                    void onDownload(
+                      () => sheetJpeg(source, crop, paper, copies),
+                      `${filename}-print-sheet.jpg`
+                    )
+                  }
+                  className="h-auto min-h-11 flex-1 whitespace-normal sm:min-h-9"
+                >
+                  {m.downloadSheetJpg}
+                </Button>
+              </div>
+            </>
+          ) : (
+            <p className="text-sm text-muted-foreground">{m.noFit}</p>
+          ))}
       </ToolPanelCardContent>
     </ToolPanelCard>
   )

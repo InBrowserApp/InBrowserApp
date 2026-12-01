@@ -10,7 +10,7 @@
   "height": "Yükseklik (mm)",
   "sizeHelp": "Genişlik ve yükseklik için 10 ile 150 mm arasında değer girin.",
   "framing": "Kadrajı ayarlayın",
-  "framingHelp": "Konumu değiştirmek için fotoğrafı sürükleyin veya ok tuşlarını kullanın.",
+  "framingHelp": "Fotoğrafı sürükleyin, ortalamak istediğiniz noktaya dokunun veya ok tuşlarını kullanın.",
   "zoom": "Yakınlaştırma",
   "reset": "Kadrajı sıfırlayın",
   "downloadJpg": "Fotoğrafı JPG indir",

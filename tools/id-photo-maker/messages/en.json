@@ -10,7 +10,7 @@
   "height": "Height (mm)",
   "sizeHelp": "Enter a width and height between 10 and 150 mm.",
   "framing": "Adjust framing",
-  "framingHelp": "Drag the photo or use the arrow keys to reposition it.",
+  "framingHelp": "Drag the photo, tap a point to center it, or use the arrow keys.",
   "zoom": "Zoom",
   "reset": "Reset framing",
   "downloadJpg": "Download JPG",

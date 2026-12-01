@@ -10,7 +10,7 @@
   "height": "Altura (mm)",
   "sizeHelp": "Informe uma largura e uma altura entre 10 e 150 mm.",
   "framing": "Ajustar enquadramento",
-  "framingHelp": "Arraste a foto ou use as teclas de seta para movê-la.",
+  "framingHelp": "Arraste a foto, toque em um ponto para centralizá-lo ou use as teclas de seta.",
   "zoom": "Zoom",
   "reset": "Restaurar enquadramento",
   "downloadJpg": "Baixar JPG",

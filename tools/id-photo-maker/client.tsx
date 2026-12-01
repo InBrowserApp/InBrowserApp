@@ -40,8 +40,9 @@ export default function IdPhotoMaker({
   lang: string
 }) {
   const [photo, setPhoto] = useState<Photo>()
-  const [pendingFile, setPendingFile] = useState<File>()
-  const [loadError, setLoadError] = useState(false)
+  const [loadStatus, setLoadStatus] = useState<"idle" | "loading" | "error">(
+    "idle"
+  )
   const [preset, setPreset] = useState<PhotoPreset>("35x45")
   const [width, setWidth] = useState("35")
   const [height, setHeight] = useState("45")
@@ -71,11 +72,11 @@ export default function IdPhotoMaker({
     ([key, dimensions]) =>
       [
         key as PhotoPreset,
-        <bdi key={key}>
+        <bdo key={key} dir="ltr">
           {key === "2x2"
             ? "2 × 2 in"
             : `${number.format(dimensions.width)} × ${number.format(dimensions.height)} mm`}
-        </bdi>,
+        </bdo>,
       ] as const
   )
 
@@ -88,8 +89,7 @@ export default function IdPhotoMaker({
 
   async function openPhoto(file: File) {
     latestFile.current = file
-    setPendingFile(file)
-    setLoadError(false)
+    setLoadStatus("loading")
     try {
       const source = await loadImageSource(file)
       if (latestFile.current !== file) {
@@ -99,10 +99,9 @@ export default function IdPhotoMaker({
       setPhoto({ name: file.name, source })
       setFraming(INITIAL_FRAMING)
       setExportError(false)
+      setLoadStatus("idle")
     } catch {
-      if (latestFile.current === file) setLoadError(true)
-    } finally {
-      if (latestFile.current === file) setPendingFile(undefined)
+      if (latestFile.current === file) setLoadStatus("error")
     }
   }
 
@@ -130,12 +129,12 @@ export default function IdPhotoMaker({
         labels={m}
         onFile={(file) => void openPhoto(file)}
       />
-      {pendingFile && (
+      {loadStatus === "loading" && (
         <p role="status" className="text-sm text-muted-foreground">
           {m.loadingPhoto}
         </p>
       )}
-      {loadError && (
+      {loadStatus === "error" && (
         <p role="alert" className="text-sm text-destructive">
           {m.loadError}
         </p>
@@ -212,13 +211,16 @@ export default function IdPhotoMaker({
                       setFraming((previous) => ({ ...previous, zoom }))
                     }
                     onReset={() => setFraming(INITIAL_FRAMING)}
-                    formatPercent={(zoom) => percent.format(zoom)}
+                    zoomText={percent.format(framing.zoom)}
                   />
                   <div className="flex flex-wrap items-center justify-between gap-3">
-                    <bdi className="text-sm text-muted-foreground tabular-nums">
+                    <bdo
+                      dir="ltr"
+                      className="text-sm text-muted-foreground tabular-nums"
+                    >
                       {number.format(printPixels(size.width))} ×{" "}
                       {number.format(printPixels(size.height))} px
-                    </bdi>
+                    </bdo>
                     <Button
                       type="button"
                       variant="outline"

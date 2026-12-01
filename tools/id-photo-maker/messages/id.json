@@ -10,7 +10,7 @@
   "height": "Tinggi (mm)",
   "sizeHelp": "Masukkan lebar dan tinggi antara 10 dan 150 mm.",
   "framing": "Atur posisi foto",
-  "framingHelp": "Seret foto atau gunakan tombol panah untuk menggeser posisinya.",
+  "framingHelp": "Seret foto atau gunakan tombol panah. Klik atau ketuk titik untuk menempatkannya di tengah bingkai.",
   "zoom": "Perbesaran",
   "reset": "Atur ulang bingkai",
   "downloadJpg": "Unduh JPG",

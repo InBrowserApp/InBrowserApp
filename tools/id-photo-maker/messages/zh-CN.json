@@ -10,7 +10,7 @@
   "height": "高度（毫米）",
   "sizeHelp": "请输入 10 至 150 毫米之间的宽度和高度。",
   "framing": "调整构图",
-  "framingHelp": "拖动照片或使用方向键调整位置。",
+  "framingHelp": "拖动照片或按方向键调整位置，也可点按照片上的任意位置将其移到中央。",
   "zoom": "缩放",
   "reset": "重置构图",
   "downloadJpg": "下载 JPG",

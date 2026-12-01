@@ -10,7 +10,7 @@
   "height": "Chiều cao (mm)",
   "sizeHelp": "Nhập chiều rộng và chiều cao trong khoảng từ 10 đến 150 mm.",
   "framing": "Căn chỉnh khung ảnh",
-  "framingHelp": "Kéo ảnh hoặc dùng các phím mũi tên để di chuyển ảnh.",
+  "framingHelp": "Kéo ảnh hoặc dùng phím mũi tên. Nhấp hay chạm vào một điểm để đưa điểm đó vào giữa khung.",
   "zoom": "Thu phóng",
   "reset": "Đặt lại khung ảnh",
   "downloadJpg": "Tải JPG xuống",

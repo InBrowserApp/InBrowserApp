@@ -10,7 +10,7 @@
   "height": "Höhe (mm)",
   "sizeHelp": "Gib eine Breite und eine Höhe zwischen 10 und 150 mm ein.",
   "framing": "Bildausschnitt anpassen",
-  "framingHelp": "Ziehe das Foto oder verschiebe es mit den Pfeiltasten.",
+  "framingHelp": "Ziehe das Foto, tippe zum Zentrieren auf einen Punkt oder nutze die Pfeiltasten.",
   "zoom": "Zoom",
   "reset": "Ausschnitt zurücksetzen",
   "downloadJpg": "JPG herunterladen",

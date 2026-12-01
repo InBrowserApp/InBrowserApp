@@ -1,5 +1,5 @@
 import type { LoadedImageSource } from "@workspace/raster-image/browser-canvas"
-import { PDFDocument } from "pdf-lib"
+import { PDFDocument, PrintScaling } from "pdf-lib"
 import { afterEach, expect, it, vi } from "vitest"
 import { PAPERS, PHOTO_PRESETS, points, printSheet } from "./core/layout"
 import { photoJpeg, sheetJpeg, sheetPdf } from "./export"
@@ -80,6 +80,9 @@ it("preserves physical paper dimensions in the PDF and embeds a single reusable 
   expect(output.type).toBe("application/pdf")
   const pdf = await PDFDocument.load(await output.arrayBuffer())
   expect(pdf.getPageCount()).toBe(1)
+  expect(pdf.catalog.getViewerPreferences()?.getPrintScaling()).toBe(
+    PrintScaling.None
+  )
   const page = pdf.getPage(0)
   expect(page.getSize()).toEqual({
     width: points(paper.width),

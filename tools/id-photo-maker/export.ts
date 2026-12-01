@@ -54,6 +54,7 @@ function canvasFor(size: Size) {
   canvas.height = printPixels(size.height)
   const context = canvas.getContext("2d")
   if (!context) throw new Error("Canvas unavailable")
+  context.imageSmoothingQuality = "high"
   return { canvas, context }
 }
 
@@ -120,8 +121,9 @@ export async function sheetPdf(
   paper: Size,
   photos: Rect[]
 ): Promise<Blob> {
-  const { PDFDocument, rgb } = await import("pdf-lib")
+  const { PDFDocument, PrintScaling, rgb } = await import("pdf-lib")
   const pdf = await PDFDocument.create()
+  pdf.catalog.getOrCreateViewerPreferences().setPrintScaling(PrintScaling.None)
   const image = await pdf.embedJpg(await jpeg.arrayBuffer())
   const page = pdf.addPage([points(paper.width), points(paper.height)])
   for (const rect of photos) {

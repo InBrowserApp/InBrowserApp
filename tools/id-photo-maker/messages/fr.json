@@ -10,7 +10,7 @@
   "height": "Hauteur (mm)",
   "sizeHelp": "Saisissez une largeur et une hauteur comprises entre 10 et 150 mm.",
   "framing": "Ajuster le cadrage",
-  "framingHelp": "Faites glisser la photo ou repositionnez-la avec les touches fléchées.",
+  "framingHelp": "Faites glisser la photo, touchez un point pour le centrer ou utilisez les touches fléchées.",
   "zoom": "Zoom",
   "reset": "Réinitialiser le cadrage",
   "downloadJpg": "Télécharger le JPG",

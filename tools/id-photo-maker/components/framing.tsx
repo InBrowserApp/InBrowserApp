@@ -28,7 +28,7 @@ export function FramingEditor({
   onZoom,
   onReset,
   messages: m,
-  formatPercent,
+  zoomText,
 }: {
   crop: Rect
   source: LoadedImageSource
@@ -37,10 +37,15 @@ export function FramingEditor({
   onZoom: (zoom: number) => void
   onReset: () => void
   messages: Messages
-  formatPercent: (number: number) => string
+  zoomText: string
 }) {
   const canvas = useRef<HTMLCanvasElement>(null)
-  const drag = useRef<{ id: number; x: number; y: number } | null>(null)
+  const drag = useRef<{
+    id: number
+    x: number
+    y: number
+    moved: boolean
+  } | null>(null)
   const help = useId()
   const slider = useId()
   const ratio = crop.width / crop.height
@@ -63,18 +68,39 @@ export function FramingEditor({
   function startDrag(event: PointerEvent<HTMLDivElement>) {
     if (drag.current || event.button !== 0) return
     event.currentTarget.setPointerCapture(event.pointerId)
-    drag.current = { id: event.pointerId, x: event.clientX, y: event.clientY }
+    drag.current = {
+      id: event.pointerId,
+      x: event.clientX,
+      y: event.clientY,
+      moved: false,
+    }
   }
 
   function moveDrag(event: PointerEvent<HTMLDivElement>) {
     const start = drag.current
     if (start?.id !== event.pointerId) return
+    const x = event.clientX - start.x
+    const y = event.clientY - start.y
+    if (!start.moved && Math.hypot(x, y) < 4) return
     const { width, height } = event.currentTarget.getBoundingClientRect()
+    onShift(x / width, y / height)
+    drag.current = {
+      id: event.pointerId,
+      x: event.clientX,
+      y: event.clientY,
+      moved: true,
+    }
+  }
+
+  function endDrag(event: PointerEvent<HTMLDivElement>) {
+    const start = drag.current
+    if (start?.id !== event.pointerId || start.moved) return
+    const { left, top, width, height } =
+      event.currentTarget.getBoundingClientRect()
     onShift(
-      (event.clientX - start.x) / width,
-      (event.clientY - start.y) / height
+      0.5 - (event.clientX - left) / width,
+      0.5 - (event.clientY - top) / height
     )
-    drag.current = { id: event.pointerId, x: event.clientX, y: event.clientY }
   }
 
   function moveWithKey(event: KeyboardEvent<HTMLDivElement>) {
@@ -99,6 +125,7 @@ export function FramingEditor({
           aria-describedby={help}
           onPointerDown={startDrag}
           onPointerMove={moveDrag}
+          onPointerUp={endDrag}
           onLostPointerCapture={() => {
             drag.current = null
           }}
@@ -136,12 +163,12 @@ export function FramingEditor({
             max={4}
             step={0.01}
             value={zoom}
-            aria-valuetext={formatPercent(zoom)}
+            aria-valuetext={zoomText}
             onChange={(event) => onZoom(event.currentTarget.valueAsNumber)}
             className="min-h-11 min-w-14 flex-1 accent-primary"
           />
           <span className="text-xs text-muted-foreground tabular-nums">
-            {formatPercent(zoom)}
+            {zoomText}
           </span>
         </div>
         <Button

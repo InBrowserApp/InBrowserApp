@@ -10,7 +10,7 @@
   "height": "Höjd (mm)",
   "sizeHelp": "Ange bredd och höjd mellan 10 och 150 mm.",
   "framing": "Justera beskärningen",
-  "framingHelp": "Dra fotot eller flytta det med piltangenterna.",
+  "framingHelp": "Dra fotot, tryck på en punkt för att centrera den eller använd piltangenterna.",
   "zoom": "Zoom",
   "reset": "Återställ beskärningen",
   "downloadJpg": "Ladda ned JPG",

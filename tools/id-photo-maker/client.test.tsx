@@ -148,3 +148,34 @@ it("releases images when they are replaced or a delayed decode finishes out of o
   await screen.findByText("last.jpg")
   expect(newer.cleanup).toHaveBeenCalledOnce()
 })
+
+it("allows custom photo sizes and keeps the individual JPG available when the print sheet is too small", async () => {
+  await open()
+  fireEvent.keyDown(
+    screen.getByRole("combobox", { name: messages.photoSize }),
+    {
+      key: "ArrowDown",
+    }
+  )
+  fireEvent.click(
+    await screen.findByRole("option", { name: messages.customSize })
+  )
+  const width = screen.getByRole("spinbutton", { name: messages.width })
+  const height = screen.getByRole("spinbutton", { name: messages.height })
+  fireEvent.change(width, { target: { value: "150" } })
+  fireEvent.change(height, { target: { value: "50.8" } })
+  expect(screen.getByText(messages.noFit)).toBeTruthy()
+  expect(button(messages.downloadJpg)).toBeTruthy()
+  fireEvent.keyDown(
+    screen.getByRole("combobox", { name: messages.paperSize }),
+    {
+      key: "ArrowDown",
+    }
+  )
+  fireEvent.click(await screen.findByRole("option", { name: "A4" }))
+  expect(button(messages.downloadPdf)).toBeTruthy()
+  fireEvent.change(width, { target: { value: "0" } })
+  expect(
+    screen.queryByRole("button", { name: messages.downloadJpg })
+  ).toBeNull()
+})

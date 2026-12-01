@@ -10,7 +10,7 @@
   "height": "Høyde (mm)",
   "sizeHelp": "Oppgi bredde og høyde mellom 10 og 150 mm.",
   "framing": "Juster utsnittet",
-  "framingHelp": "Dra fotoet eller flytt det med piltastene.",
+  "framingHelp": "Dra fotoet, trykk på et punkt for å sentrere det, eller bruk piltastene.",
   "zoom": "Zoom",
   "reset": "Tilbakestill utsnittet",
   "downloadJpg": "Last ned JPG",

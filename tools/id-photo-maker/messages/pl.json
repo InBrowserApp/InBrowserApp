@@ -10,7 +10,7 @@
   "height": "Wysokość (mm)",
   "sizeHelp": "Podaj szerokość i wysokość od 10 do 150 mm.",
   "framing": "Kadrowanie",
-  "framingHelp": "Przeciągnij zdjęcie lub przesuń je klawiszami strzałek.",
+  "framingHelp": "Przeciągnij zdjęcie, dotknij punktu, by go wyśrodkować, lub użyj klawiszy strzałek.",
   "zoom": "Powiększenie",
   "reset": "Przywróć kadr",
   "downloadJpg": "Pobierz JPG",
