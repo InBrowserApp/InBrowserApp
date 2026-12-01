@@ -1,6 +1,13 @@
 // @vitest-environment jsdom
 
-import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { parse } from "exifr"
 import { afterEach, expect, it, vi } from "vitest"
@@ -32,6 +39,9 @@ it("lets users inspect a photo from the list or map and download the example", (
   fireEvent.click(screen.getByRole("button", { name: "Second map marker" }))
   expect(photo.getAttribute("aria-pressed")).toBe("false")
   expect(screen.getByText("38.7139°")).toBeTruthy()
+  expect(
+    screen.getByRole("heading", { name: "Castelo de São Jorge.jpg" })
+  ).toBeTruthy()
   fireEvent.click(screen.getByRole("button", { name: messages.download }))
   expect(downloadBlob).toHaveBeenCalledWith(
     expect.any(Blob),
@@ -57,4 +67,33 @@ it("uses a multi-file picker and gives clear feedback when nothing can be mapped
     screen.getByText(messages.unreadable).nextElementSibling?.textContent
   ).toBe("1")
   expect(screen.queryByRole("button", { name: messages.download })).toBeNull()
+})
+
+it("keeps a completed read from the previous selection out of the current batch", async () => {
+  const location = {
+    latitude: 42,
+    longitude: 9,
+    GPSLatitudeRef: "N",
+    GPSLongitudeRef: "E",
+  }
+  let finishPrevious!: (data: typeof location) => void
+  vi.mocked(parse)
+    .mockImplementationOnce(
+      () =>
+        new Promise((resolve) => {
+          finishPrevious = resolve
+        })
+    )
+    .mockResolvedValueOnce(location)
+  const { container } = render(<Client messages={messages} lang="en" />)
+  const input = container.querySelector<HTMLInputElement>("input[type=file]")!
+  fireEvent.change(input, { target: { files: [new File([], "previous.jpg")] } })
+  await waitFor(() => expect(parse).toHaveBeenCalledTimes(1))
+  fireEvent.change(input, { target: { files: [new File([], "current.jpg")] } })
+  expect(
+    await screen.findByRole("button", { name: "current.jpg" })
+  ).toBeTruthy()
+  await act(async () => finishPrevious(location))
+  expect(screen.queryByRole("button", { name: "previous.jpg" })).toBeNull()
+  expect(screen.getByRole("button", { name: "current.jpg" })).toBeTruthy()
 })

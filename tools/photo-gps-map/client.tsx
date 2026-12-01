@@ -17,6 +17,8 @@ import type english from "./messages/en.json"
 export type Messages = { readonly [Key in keyof typeof english]: string }
 
 type Props = Readonly<{ messages: Messages; lang: string }>
+type BatchOutcome = PhotoBatch | "error"
+type Selection = { files: File[]; outcome?: BatchOutcome } | "example"
 
 const example: PhotoBatch = {
   photos: [
@@ -135,6 +137,9 @@ function BatchResult({
               </ul>
               {active && (
                 <div className="grid gap-3 border-t pt-3">
+                  <h3 className="text-sm font-medium wrap-anywhere">
+                    <bdi>{active.name}</bdi>
+                  </h3>
                   <dl
                     className="flex flex-wrap gap-x-5 gap-y-2 text-sm"
                     aria-live="polite"
@@ -170,58 +175,58 @@ function BatchResult({
 }
 
 export default function Client({ messages: m, lang }: Props) {
-  const [selection, setSelection] = useState<readonly File[] | "example">()
-  const [result, setResult] = useState<PhotoBatch>()
-  const [error, setError] = useState(false)
+  const [selection, setSelection] = useState<Selection>()
+  const files = selection === "example" ? undefined : selection?.files
+  const outcome = selection === "example" ? example : selection?.outcome
 
   useEffect(() => {
-    if (!selection || selection === "example") return
+    if (!files) return
     const controller = new AbortController()
     const { signal } = controller
-    void readPhotoLocations(selection, signal).then(
-      (batch) => {
-        if (!signal.aborted) setResult(batch)
-      },
-      () => {
-        if (!signal.aborted) setError(true)
-      }
-    )
+    function finish(outcome: BatchOutcome) {
+      if (signal.aborted) return
+      setSelection((current) =>
+        current && current !== "example" && current.files === files
+          ? { files, outcome }
+          : current
+      )
+    }
+    void readPhotoLocations(files, signal).then(finish, () => finish("error"))
     return () => controller.abort()
-  }, [selection])
+  }, [files])
 
-  const batch = selection === "example" ? example : result
   const number = new Intl.NumberFormat(lang)
 
   return (
     <div className="grid min-w-0 gap-4">
       <FileDropPicker
         name={
-          selection === "example"
-            ? m.exampleName
-            : selection && `${m.batch} · ${number.format(selection.length)}`
+          files
+            ? `${m.batch} · ${number.format(files.length)}`
+            : selection === "example"
+              ? m.exampleName
+              : ""
         }
         accept=".jpg,.jpeg,.heic,.png,.tif,.tiff,image/jpeg,image/heic,image/png,image/tiff"
         formats="JPEG · HEIC · PNG · TIFF"
         icon={Camera}
         labels={m}
-        onFiles={(files) => {
-          setResult(undefined)
-          setError(false)
-          setSelection(files)
-        }}
+        onFiles={(files) => setSelection({ files })}
         example={{ label: m.example, onClick: () => setSelection("example") }}
       />
-      {error && (
+      {outcome === "error" && (
         <p role="alert" className="text-sm text-destructive">
           {m.readError}
         </p>
       )}
-      {selection && !batch && !error && (
+      {files && !outcome && (
         <p role="status" className="text-sm text-muted-foreground">
           {m.reading}
         </p>
       )}
-      {batch && <BatchResult batch={batch} messages={m} lang={lang} />}
+      {outcome && outcome !== "error" && (
+        <BatchResult batch={outcome} messages={m} lang={lang} />
+      )}
     </div>
   )
 }

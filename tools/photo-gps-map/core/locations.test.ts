@@ -78,6 +78,6 @@ it("stops reading after a different batch is chosen", async () => {
   )
   expect(readGps).toHaveBeenCalledExactlyOnceWith(
     files[0],
-    expect.objectContaining({ translateValues: false })
+    expect.objectContaining({ translateValues: false, silentErrors: false })
   )
 })

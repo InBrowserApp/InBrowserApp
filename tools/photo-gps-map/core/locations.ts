@@ -15,12 +15,11 @@ type ExifGps = {
   longitude?: number
 }
 
-const gpsTags = [
-  "GPSLatitudeRef",
-  "GPSLatitude",
-  "GPSLongitudeRef",
-  "GPSLongitude",
-]
+const gpsOptions = {
+  pick: ["GPSLatitudeRef", "GPSLatitude", "GPSLongitudeRef", "GPSLongitude"],
+  translateValues: false,
+  silentErrors: false,
+}
 
 async function readPhotoLocations(
   files: readonly File[],
@@ -36,9 +35,7 @@ async function readPhotoLocations(
         GPSLongitudeRef,
         latitude = NaN,
         longitude = NaN,
-      } = ((await parse(file, { pick: gpsTags, translateValues: false })) as
-        | ExifGps
-        | undefined) ?? {}
+      } = ((await parse(file, gpsOptions)) as ExifGps | undefined) ?? {}
       // Exifr assumes north/east when hemisphere tags are missing.
       if (
         (GPSLatitudeRef === "N" || GPSLatitudeRef === "S") &&
