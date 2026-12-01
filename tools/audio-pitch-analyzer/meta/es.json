@@ -1,0 +1,4 @@
+{
+  "name": "Analizador de tono de grabaciones",
+  "description": "Graba una voz o un solo instrumento, o abre un archivo de audio. Consulta la curva de altura tonal estimada en hercios y síguela mientras escuchas la grabación."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Audiodatei auswählen",
+  "changeFile": "Audiodatei wechseln",
+  "dropHint": "oder eine Audiodatei hier ablegen",
+  "privacy": "Die Audiodaten bleiben auf diesem Gerät.",
+  "example": "Beispiel ausprobieren",
+  "record": "Mit Mikrofon aufnehmen",
+  "starting": "Mikrofon wird aktiviert …",
+  "stop": "Aufnahme stoppen",
+  "recording": "Aufnahme läuft …",
+  "analyzing": "Tonhöhe wird analysiert …",
+  "unreadable": "Die Audiodaten konnten nicht analysiert werden. Versuche es mit einer anderen Aufnahme oder Datei.",
+  "micError": "Die Aufnahme ist fehlgeschlagen. Prüfe den Mikrofonzugriff oder öffne eine Audiodatei.",
+  "chart": "Tonhöhe im Zeitverlauf",
+  "frequency": "Tonhöhe (Hz)",
+  "time": "Zeit (s)",
+  "noPitch": "In dieser Aufnahme wurde keine eindeutige Tonhöhe erkannt.",
+  "pitchGap": "Keine Tonhöhe erkannt",
+  "playback": "Originalaufnahme abspielen"
+}

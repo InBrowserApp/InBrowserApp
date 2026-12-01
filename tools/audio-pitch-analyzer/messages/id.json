@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih berkas audio",
+  "changeFile": "Ganti berkas audio",
+  "dropHint": "atau letakkan berkas audio di sini",
+  "privacy": "Audio tetap berada di perangkat ini.",
+  "example": "Coba contoh",
+  "record": "Rekam dengan mikrofon",
+  "starting": "Membuka mikrofon…",
+  "stop": "Hentikan rekaman",
+  "recording": "Merekam…",
+  "analyzing": "Menganalisis tinggi nada…",
+  "unreadable": "Audio ini tidak dapat dianalisis. Coba rekaman atau berkas lain.",
+  "micError": "Audio tidak dapat direkam. Periksa izin mikrofon atau buka berkas audio.",
+  "chart": "Tinggi nada dari waktu ke waktu",
+  "frequency": "Tinggi nada (Hz)",
+  "time": "Waktu (detik)",
+  "noPitch": "Tidak ada tinggi nada yang terdeteksi dengan andal dalam rekaman ini.",
+  "pitchGap": "Tinggi nada tidak terdeteksi",
+  "playback": "Putar rekaman asli"
+}

@@ -4063,6 +4063,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["audio-silence-remover", "audio-loudness-normalizer"],
   },
   {
+    slug: "audio-pitch-analyzer",
+    category: "music",
+    icon: "activity",
+    tags: [
+      "audio",
+      "pitch",
+      "recording",
+      "pitch contour",
+      "fundamental frequency",
+      "voice",
+      "f0",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل طبقة الصوت في التسجيلات",
+        description:
+          "سجّل صوتًا بشريًا أو آلة واحدة، أو افتح ملفًا صوتيًا. اعرض طبقة الصوت المقدّرة بالهرتز مع مرور الوقت وتتبّع المنحنى أثناء الاستماع.",
+      },
+      de: {
+        name: "Tonhöhenanalyse für Aufnahmen",
+        description:
+          "Nimm eine Stimme oder ein einzelnes Instrument auf oder öffne eine Audiodatei. Verfolge die geschätzte Tonhöhe in Hertz beim Abspielen im Diagramm.",
+      },
+      en: {
+        name: "Recording Pitch Analyzer",
+        description:
+          "Record a voice or single instrument, or open an audio file. Plot estimated pitch in hertz over time and follow the curve while listening.",
+      },
+      es: {
+        name: "Analizador de tono de grabaciones",
+        description:
+          "Graba una voz o un solo instrumento, o abre un archivo de audio. Consulta la curva de altura tonal estimada en hercios y síguela mientras escuchas la grabación.",
+      },
+      fr: {
+        name: "Analyse de la hauteur d’un enregistrement",
+        description:
+          "Enregistrez une voix ou un instrument en solo, ou ouvrez un fichier audio. Affichez la hauteur estimée en hertz au fil du temps et suivez la courbe pendant l’écoute.",
+      },
+      he: {
+        name: "ניתוח גובה צליל בהקלטה",
+        description:
+          "הקליטו קול או כלי נגינה אחד, או פתחו קובץ שמע. ראו את גובה הצליל המשוער בהרץ לאורך זמן ועקבו אחר הגרף תוך כדי האזנה.",
+      },
+      hi: {
+        name: "रिकॉर्डिंग पिच एनालाइज़र",
+        description:
+          "अपनी आवाज़ या किसी एक वाद्य को रिकॉर्ड करें, या ऑडियो फ़ाइल खोलें। समय के साथ बदलती अनुमानित पिच Hz में देखें और रिकॉर्डिंग सुनते हुए उसका ग्राफ़ पढ़ें।",
+      },
+      id: {
+        name: "Penganalisis Tinggi Nada Rekaman",
+        description:
+          "Rekam suara atau satu instrumen, atau buka berkas audio. Lihat grafik perkiraan tinggi nada dalam hertz dari waktu ke waktu sambil mendengarkan rekaman.",
+      },
+      it: {
+        name: "Analisi dell’altezza di una registrazione",
+        description:
+          "Registra una voce o un singolo strumento oppure apri un file audio. Visualizza l’altezza stimata in hertz nel tempo e segui la curva mentre ascolti.",
+      },
+      ja: {
+        name: "録音のピッチ解析",
+        description:
+          "声や楽器を1つずつ録音するか、音声ファイルを開きます。推定ピッチ（Hz）の変化をグラフに表示し、音を聴きながら曲線を確認できます。",
+      },
+      ko: {
+        name: "녹음 음높이 분석기",
+        description:
+          "목소리나 악기 한 대를 녹음하거나 오디오 파일을 여세요. 시간에 따른 음높이 추정값을 Hz 단위로 표시하고, 소리를 들으며 그래프를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penganalisis Pic Rakaman",
+        description:
+          "Rakam suara atau satu alat muzik, atau buka fail audio. Lihat anggaran pic dalam hertz mengikut masa dan ikuti lengkungnya sambil mendengar rakaman.",
+      },
+      nl: {
+        name: "Toonhoogte van opnamen analyseren",
+        description:
+          "Neem een stem of één instrument op, of open een audiobestand. Bekijk de geschatte toonhoogte in hertz over de tijd en volg de curve tijdens het luisteren.",
+      },
+      no: {
+        name: "Tonehøydeanalyse for lydopptak",
+        description:
+          "Ta opp en stemme eller ett instrument, eller åpne en lydfil. Se anslått tonehøyde i hertz over tid, og følg kurven mens du lytter.",
+      },
+      pl: {
+        name: "Analiza wysokości dźwięku w nagraniu",
+        description:
+          "Nagraj głos lub jeden instrument albo otwórz plik audio. Zobacz wykres szacowanej wysokości dźwięku w hercach i śledź go podczas odsłuchu.",
+      },
+      pt: {
+        name: "Análise de altura em gravações de áudio",
+        description:
+          "Grave uma voz ou um instrumento, ou abra um arquivo de áudio. Veja como a altura estimada em hertz varia com o tempo e acompanhe a curva enquanto ouve.",
+      },
+      ru: {
+        name: "Анализ высоты звука в записи",
+        description:
+          "Запишите голос или один инструмент либо откройте аудиофайл. Смотрите график высоты звука в герцах и следите за ним во время прослушивания.",
+      },
+      sv: {
+        name: "Tonhöjdsanalys av inspelningar",
+        description:
+          "Spela in en röst eller ett instrument, eller öppna en ljudfil. Se den uppskattade tonhöjden i hertz över tid och följ kurvan medan du lyssnar.",
+      },
+      th: {
+        name: "วิเคราะห์ระดับเสียงสูงต่ำจากเสียงบันทึก",
+        description:
+          "บันทึกเสียงร้อง เสียงพูด หรือเสียงเครื่องดนตรีหนึ่งชิ้น หรือเปิดไฟล์เสียง ดูกราฟค่าประมาณระดับเสียงในหน่วย Hz ตามเวลา พร้อมฟังเสียงไปด้วย",
+      },
+      tr: {
+        name: "Ses Kaydı Perde Analizi",
+        description:
+          "Tek bir sesi veya çalgıyı kaydedin ya da bir ses dosyası açın. Tahmini perdeyi zamana göre hertz cinsinden görün ve dinlerken eğriyi izleyin.",
+      },
+      vi: {
+        name: "Phân tích cao độ bản ghi âm",
+        description:
+          "Ghi âm một giọng hát, giọng nói hoặc nhạc cụ, hay mở tệp âm thanh. Xem cao độ ước tính theo thời gian bằng Hz và theo dõi đường biểu diễn khi nghe.",
+      },
+      "zh-CN": {
+        name: "录音音高曲线分析",
+        description:
+          "录制人声或单件乐器，或打开音频文件。绘制估计音高随时间变化的曲线，以赫兹显示，并在聆听时跟随曲线。",
+      },
+      "zh-TW": {
+        name: "錄音音高曲線分析",
+        description:
+          "錄製人聲或單一樂器，或開啟音訊檔案。以赫茲繪製估計音高隨時間變化的曲線，並在聆聽時查看曲線。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "chromatic-tuner",
+      "audio-recorder",
+      "audio-spectrum-analyzer",
+    ],
+  },
+  {
     slug: "audio-recorder",
     category: "audio",
     icon: "mic",
@@ -73844,6 +73981,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["audio-cleanup"],
     relatedTools: ["audio-silence-remover", "audio-loudness-normalizer"],
+  },
+  "audio-pitch-analyzer": {
+    slug: "audio-pitch-analyzer",
+    category: "music",
+    icon: "activity",
+    tags: [
+      "audio",
+      "pitch",
+      "recording",
+      "pitch contour",
+      "fundamental frequency",
+      "voice",
+      "f0",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل طبقة الصوت في التسجيلات",
+        description:
+          "سجّل صوتًا بشريًا أو آلة واحدة، أو افتح ملفًا صوتيًا. اعرض طبقة الصوت المقدّرة بالهرتز مع مرور الوقت وتتبّع المنحنى أثناء الاستماع.",
+      },
+      de: {
+        name: "Tonhöhenanalyse für Aufnahmen",
+        description:
+          "Nimm eine Stimme oder ein einzelnes Instrument auf oder öffne eine Audiodatei. Verfolge die geschätzte Tonhöhe in Hertz beim Abspielen im Diagramm.",
+      },
+      en: {
+        name: "Recording Pitch Analyzer",
+        description:
+          "Record a voice or single instrument, or open an audio file. Plot estimated pitch in hertz over time and follow the curve while listening.",
+      },
+      es: {
+        name: "Analizador de tono de grabaciones",
+        description:
+          "Graba una voz o un solo instrumento, o abre un archivo de audio. Consulta la curva de altura tonal estimada en hercios y síguela mientras escuchas la grabación.",
+      },
+      fr: {
+        name: "Analyse de la hauteur d’un enregistrement",
+        description:
+          "Enregistrez une voix ou un instrument en solo, ou ouvrez un fichier audio. Affichez la hauteur estimée en hertz au fil du temps et suivez la courbe pendant l’écoute.",
+      },
+      he: {
+        name: "ניתוח גובה צליל בהקלטה",
+        description:
+          "הקליטו קול או כלי נגינה אחד, או פתחו קובץ שמע. ראו את גובה הצליל המשוער בהרץ לאורך זמן ועקבו אחר הגרף תוך כדי האזנה.",
+      },
+      hi: {
+        name: "रिकॉर्डिंग पिच एनालाइज़र",
+        description:
+          "अपनी आवाज़ या किसी एक वाद्य को रिकॉर्ड करें, या ऑडियो फ़ाइल खोलें। समय के साथ बदलती अनुमानित पिच Hz में देखें और रिकॉर्डिंग सुनते हुए उसका ग्राफ़ पढ़ें।",
+      },
+      id: {
+        name: "Penganalisis Tinggi Nada Rekaman",
+        description:
+          "Rekam suara atau satu instrumen, atau buka berkas audio. Lihat grafik perkiraan tinggi nada dalam hertz dari waktu ke waktu sambil mendengarkan rekaman.",
+      },
+      it: {
+        name: "Analisi dell’altezza di una registrazione",
+        description:
+          "Registra una voce o un singolo strumento oppure apri un file audio. Visualizza l’altezza stimata in hertz nel tempo e segui la curva mentre ascolti.",
+      },
+      ja: {
+        name: "録音のピッチ解析",
+        description:
+          "声や楽器を1つずつ録音するか、音声ファイルを開きます。推定ピッチ（Hz）の変化をグラフに表示し、音を聴きながら曲線を確認できます。",
+      },
+      ko: {
+        name: "녹음 음높이 분석기",
+        description:
+          "목소리나 악기 한 대를 녹음하거나 오디오 파일을 여세요. 시간에 따른 음높이 추정값을 Hz 단위로 표시하고, 소리를 들으며 그래프를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penganalisis Pic Rakaman",
+        description:
+          "Rakam suara atau satu alat muzik, atau buka fail audio. Lihat anggaran pic dalam hertz mengikut masa dan ikuti lengkungnya sambil mendengar rakaman.",
+      },
+      nl: {
+        name: "Toonhoogte van opnamen analyseren",
+        description:
+          "Neem een stem of één instrument op, of open een audiobestand. Bekijk de geschatte toonhoogte in hertz over de tijd en volg de curve tijdens het luisteren.",
+      },
+      no: {
+        name: "Tonehøydeanalyse for lydopptak",
+        description:
+          "Ta opp en stemme eller ett instrument, eller åpne en lydfil. Se anslått tonehøyde i hertz over tid, og følg kurven mens du lytter.",
+      },
+      pl: {
+        name: "Analiza wysokości dźwięku w nagraniu",
+        description:
+          "Nagraj głos lub jeden instrument albo otwórz plik audio. Zobacz wykres szacowanej wysokości dźwięku w hercach i śledź go podczas odsłuchu.",
+      },
+      pt: {
+        name: "Análise de altura em gravações de áudio",
+        description:
+          "Grave uma voz ou um instrumento, ou abra um arquivo de áudio. Veja como a altura estimada em hertz varia com o tempo e acompanhe a curva enquanto ouve.",
+      },
+      ru: {
+        name: "Анализ высоты звука в записи",
+        description:
+          "Запишите голос или один инструмент либо откройте аудиофайл. Смотрите график высоты звука в герцах и следите за ним во время прослушивания.",
+      },
+      sv: {
+        name: "Tonhöjdsanalys av inspelningar",
+        description:
+          "Spela in en röst eller ett instrument, eller öppna en ljudfil. Se den uppskattade tonhöjden i hertz över tid och följ kurvan medan du lyssnar.",
+      },
+      th: {
+        name: "วิเคราะห์ระดับเสียงสูงต่ำจากเสียงบันทึก",
+        description:
+          "บันทึกเสียงร้อง เสียงพูด หรือเสียงเครื่องดนตรีหนึ่งชิ้น หรือเปิดไฟล์เสียง ดูกราฟค่าประมาณระดับเสียงในหน่วย Hz ตามเวลา พร้อมฟังเสียงไปด้วย",
+      },
+      tr: {
+        name: "Ses Kaydı Perde Analizi",
+        description:
+          "Tek bir sesi veya çalgıyı kaydedin ya da bir ses dosyası açın. Tahmini perdeyi zamana göre hertz cinsinden görün ve dinlerken eğriyi izleyin.",
+      },
+      vi: {
+        name: "Phân tích cao độ bản ghi âm",
+        description:
+          "Ghi âm một giọng hát, giọng nói hoặc nhạc cụ, hay mở tệp âm thanh. Xem cao độ ước tính theo thời gian bằng Hz và theo dõi đường biểu diễn khi nghe.",
+      },
+      "zh-CN": {
+        name: "录音音高曲线分析",
+        description:
+          "录制人声或单件乐器，或打开音频文件。绘制估计音高随时间变化的曲线，以赫兹显示，并在聆听时跟随曲线。",
+      },
+      "zh-TW": {
+        name: "錄音音高曲線分析",
+        description:
+          "錄製人聲或單一樂器，或開啟音訊檔案。以赫茲繪製估計音高隨時間變化的曲線，並在聆聽時查看曲線。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "chromatic-tuner",
+      "audio-recorder",
+      "audio-spectrum-analyzer",
+    ],
   },
   "audio-recorder": {
     slug: "audio-recorder",

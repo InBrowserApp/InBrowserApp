@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Wybierz plik audio",
+  "changeFile": "Zmień plik audio",
+  "dropHint": "lub przeciągnij tutaj plik audio",
+  "privacy": "Dźwięk pozostaje na tym urządzeniu.",
+  "example": "Wypróbuj przykład",
+  "record": "Nagraj z mikrofonu",
+  "starting": "Włączanie mikrofonu…",
+  "stop": "Zatrzymaj nagrywanie",
+  "recording": "Nagrywanie…",
+  "analyzing": "Analizowanie wysokości dźwięku…",
+  "unreadable": "Nie udało się przeanalizować dźwięku. Spróbuj użyć innego nagrania lub pliku.",
+  "micError": "Nie udało się nagrać dźwięku. Sprawdź dostęp do mikrofonu albo otwórz plik audio.",
+  "chart": "Wysokość dźwięku w czasie",
+  "frequency": "Wysokość dźwięku (Hz)",
+  "time": "Czas (s)",
+  "noPitch": "Nie udało się wiarygodnie określić wysokości dźwięku w tym nagraniu.",
+  "pitchGap": "Wysokość dźwięku niewykryta",
+  "playback": "Odtwórz oryginalne nagranie"
+}

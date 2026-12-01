@@ -158,6 +158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-noise-reduction",
   },
   {
+    category: "music",
+    name: "محلّل طبقة الصوت في التسجيلات",
+    slug: "audio-pitch-analyzer",
+  },
+  {
     category: "audio",
     name: "مسجل الصوت",
     slug: "audio-recorder",

@@ -1,0 +1,4 @@
+{
+  "name": "Análise de altura em gravações de áudio",
+  "description": "Grave uma voz ou um instrumento, ou abra um arquivo de áudio. Veja como a altura estimada em hertz varia com o tempo e acompanhe a curva enquanto ouve."
+}

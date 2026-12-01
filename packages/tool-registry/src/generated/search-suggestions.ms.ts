@@ -158,6 +158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-noise-reduction",
   },
   {
+    category: "music",
+    name: "Penganalisis Pic Rakaman",
+    slug: "audio-pitch-analyzer",
+  },
+  {
     category: "audio",
     name: "Perakam Audio",
     slug: "audio-recorder",

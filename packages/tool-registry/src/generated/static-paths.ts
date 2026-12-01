@@ -2854,6 +2854,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-pitch-analyzer",
+    language: "ar",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "de",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "en",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "es",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "fr",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "he",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "hi",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "id",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "it",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "ja",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "ko",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "ms",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "nl",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "no",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "pl",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "pt",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "ru",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "sv",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "th",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "tr",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "vi",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-pitch-analyzer",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-recorder",
     language: "ar",
   },

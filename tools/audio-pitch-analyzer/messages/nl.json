@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Audiobestand kiezen",
+  "changeFile": "Ander audiobestand kiezen",
+  "dropHint": "of sleep hier een audiobestand naartoe",
+  "privacy": "Audio blijft op dit apparaat.",
+  "example": "Voorbeeld proberen",
+  "record": "Opnemen met microfoon",
+  "starting": "Microfoon openen…",
+  "stop": "Opname stoppen",
+  "recording": "Opnemen…",
+  "analyzing": "Toonhoogte analyseren…",
+  "unreadable": "Deze audio kon niet worden geanalyseerd. Probeer een andere opname of een ander bestand.",
+  "micError": "Er kon geen audio worden opgenomen. Controleer de toegang tot de microfoon of open een audiobestand.",
+  "chart": "Toonhoogte over de tijd",
+  "frequency": "Toonhoogte (Hz)",
+  "time": "Tijd (s)",
+  "noPitch": "In deze opname is geen betrouwbare toonhoogte gedetecteerd.",
+  "pitchGap": "Geen toonhoogte gedetecteerd",
+  "playback": "Oorspronkelijke opname afspelen"
+}

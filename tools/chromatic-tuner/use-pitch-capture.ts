@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react"
-import { detectPitch } from "./pitch"
+import { detectPitch } from "@workspace/pcm-audio/pitch"
 
 type Capture = {
   context: AudioContext

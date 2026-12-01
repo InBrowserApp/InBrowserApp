@@ -1,5 +1,5 @@
 import { expect, test } from "vitest"
-import { detectPitch } from "./pitch"
+import { detectPitch } from "@workspace/pcm-audio/pitch"
 
 const frameSize = 4096
 

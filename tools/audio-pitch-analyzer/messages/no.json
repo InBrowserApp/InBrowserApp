@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Velg en lydfil",
+  "changeFile": "Bytt lydfil",
+  "dropHint": "eller dra en lydfil hit",
+  "privacy": "Lyden blir på denne enheten.",
+  "example": "Prøv et eksempel",
+  "record": "Ta opp med mikrofon",
+  "starting": "Klargjør mikrofonen …",
+  "stop": "Stopp opptaket",
+  "recording": "Tar opp …",
+  "analyzing": "Analyserer tonehøyden …",
+  "unreadable": "Kunne ikke analysere lyden. Prøv et annet opptak eller en annen fil.",
+  "micError": "Kunne ikke ta opp lyd. Sjekk mikrofontilgangen eller åpne en lydfil.",
+  "chart": "Tonehøyde over tid",
+  "frequency": "Tonehøyde (Hz)",
+  "time": "Tid (s)",
+  "noPitch": "Opptaket ga ingen pålitelig måling av tonehøyde.",
+  "pitchGap": "Fant ingen tonehøyde",
+  "playback": "Spill av originalopptaket"
+}

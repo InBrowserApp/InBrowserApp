@@ -158,6 +158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-noise-reduction",
   },
   {
+    category: "music",
+    name: "Ses Kaydı Perde Analizi",
+    slug: "audio-pitch-analyzer",
+  },
+  {
     category: "audio",
     name: "Ses Kaydedici",
     slug: "audio-recorder",

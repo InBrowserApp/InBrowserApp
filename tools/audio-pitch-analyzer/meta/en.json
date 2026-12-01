@@ -1,0 +1,4 @@
+{
+  "name": "Recording Pitch Analyzer",
+  "description": "Record a voice or single instrument, or open an audio file. Plot estimated pitch in hertz over time and follow the curve while listening."
+}

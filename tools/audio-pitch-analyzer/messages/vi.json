@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Chọn tệp âm thanh",
+  "changeFile": "Đổi tệp âm thanh",
+  "dropHint": "hoặc thả tệp âm thanh vào đây",
+  "privacy": "Âm thanh chỉ được xử lý trên thiết bị này.",
+  "example": "Thử ví dụ",
+  "record": "Ghi âm bằng micro",
+  "starting": "Đang bật micro…",
+  "stop": "Dừng ghi âm",
+  "recording": "Đang ghi âm…",
+  "analyzing": "Đang phân tích cao độ…",
+  "unreadable": "Không phân tích được âm thanh này. Hãy thử một bản ghi hoặc tệp khác.",
+  "micError": "Không ghi âm được. Hãy kiểm tra quyền sử dụng micro hoặc mở một tệp âm thanh.",
+  "chart": "Cao độ theo thời gian",
+  "frequency": "Cao độ (Hz)",
+  "time": "Thời gian (giây)",
+  "noPitch": "Không xác định được cao độ đủ tin cậy trong bản ghi này.",
+  "pitchGap": "Không phát hiện cao độ",
+  "playback": "Phát bản ghi gốc"
+}
