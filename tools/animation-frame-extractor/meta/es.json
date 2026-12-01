@@ -1,0 +1,4 @@
+{
+  "name": "Extraer fotogramas de una animación",
+  "description": "Extrae fotogramas de GIF, APNG y WebP animados. Revisa cada fotograma, descarga un PNG o guarda todos los fotogramas y su duración en un ZIP."
+}

@@ -10,6 +10,7 @@ export type Frame<Media = Blob> = {
   width: number
   height: number
   delay: number
+  storedDelay?: number
   blend: boolean
   dispose: "keep" | "background" | "previous"
   image: () => Media

@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "Ekstrak Bingkai Animasi",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "Pemapar Manifes APK",
     slug: "apk-manifest-viewer",

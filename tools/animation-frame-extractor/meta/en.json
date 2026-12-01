@@ -1,0 +1,4 @@
+{
+  "name": "Animation Frame Extractor",
+  "description": "Extract frames from GIF, APNG, and animated WebP. Preview each frame, download a PNG, or save every frame and its timing in a ZIP file."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Kies een animatie",
+  "changeFile": "Andere animatie kiezen",
+  "dropHint": "of sleep hier een animatie naartoe",
+  "opening": "Animatie openen…",
+  "invalid": "Kies een geldig geanimeerd GIF-, APNG- of WebP-bestand.",
+  "preview": "Framevoorbeeld",
+  "frame": "Framenummer",
+  "frameCount": "Frame {current} van {total}",
+  "duration": "Weergaveduur: {duration} ms",
+  "previous": "Vorig frame",
+  "next": "Volgend frame",
+  "loadingFrame": "Frame laden…",
+  "downloadFrame": "Frame downloaden als PNG",
+  "downloadZip": "Alle frames downloaden als ZIP",
+  "zipProgress": "ZIP voorbereiden: {done} van {total} frames",
+  "cancel": "Annuleren",
+  "frameError": "Kan dit frame niet lezen. Kies een ander frame of open de animatie opnieuw.",
+  "zipError": "Kan de ZIP niet maken. Probeer het opnieuw of download de frames afzonderlijk."
+}

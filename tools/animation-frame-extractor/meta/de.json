@@ -1,0 +1,4 @@
+{
+  "name": "Einzelbilder aus Animationen extrahieren",
+  "description": "Extrahiere Einzelbilder aus GIF, APNG und animiertem WebP. Prüfe jedes Bild, lade ein PNG herunter oder speichere alle Bilder und ihre Anzeigedauer in einer ZIP-Datei."
+}

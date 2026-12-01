@@ -1,0 +1,20 @@
+{
+  "chooseFile": "애니메이션 선택",
+  "changeFile": "애니메이션 변경",
+  "dropHint": "또는 여기에 애니메이션을 끌어다 놓으세요",
+  "opening": "애니메이션을 여는 중…",
+  "invalid": "유효한 애니메이션 GIF, APNG 또는 WebP를 선택하세요.",
+  "preview": "프레임 미리보기",
+  "frame": "프레임 번호",
+  "frameCount": "프레임 {current} / {total}",
+  "duration": "프레임 표시 시간: {duration} ms",
+  "previous": "이전 프레임",
+  "next": "다음 프레임",
+  "loadingFrame": "프레임을 불러오는 중…",
+  "downloadFrame": "프레임 PNG 다운로드",
+  "downloadZip": "모든 프레임을 ZIP으로 저장",
+  "zipProgress": "ZIP 준비 중: 프레임 {done} / {total}",
+  "cancel": "취소",
+  "frameError": "이 프레임을 읽을 수 없습니다. 다른 프레임을 선택하거나 애니메이션을 다시 여세요.",
+  "zipError": "ZIP을 만들 수 없습니다. 다시 시도하거나 프레임을 하나씩 다운로드하세요."
+}

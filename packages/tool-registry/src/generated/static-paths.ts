@@ -1750,6 +1750,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "animation-frame-extractor",
+    language: "ar",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "de",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "en",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "es",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "fr",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "he",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "hi",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "id",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "it",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "ja",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "ko",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "ms",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "nl",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "no",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "pl",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "pt",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "ru",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "sv",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "th",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "tr",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "vi",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "animation-frame-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "apk-manifest-viewer",
     language: "ar",
   },

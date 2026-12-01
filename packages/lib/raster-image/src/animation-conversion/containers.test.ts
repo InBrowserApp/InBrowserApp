@@ -1,7 +1,8 @@
 import { readFileSync } from "node:fs"
-import { expect, test } from "vitest"
+import { expect, test, vi } from "vitest"
 import { crc32, readChunkType } from "../png-chunks"
 import { readApng } from "./apng"
+import { readGif } from "./gif"
 import { readAnimatedWebp } from "./webp"
 
 function fixture(name: string) {
@@ -169,4 +170,22 @@ test("the decoders reject still, wrong-format, and truncated inputs", () => {
   // Turn the VP8X flags into those of a still container.
   webp[20]! &= ~2
   expect(() => readAnimatedWebp(webp.buffer)).toThrow("invalid")
+})
+
+test("GIF keeps stored zero timing separate from the conversion delay", () => {
+  const bytes = fixture("animation.gif")
+  const gce = bytes.findIndex(
+    (byte, index) =>
+      byte === 0x21 && bytes[index + 1] === 0xf9 && bytes[index + 2] === 4
+  )
+  expect(gce).toBeGreaterThan(0)
+  bytes[gce + 4] = 0
+  bytes[gce + 5] = 0
+  vi.stubGlobal("ImageData", vi.fn())
+  try {
+    const [first] = readGif(bytes.buffer).frames
+    expect(first).toMatchObject({ storedDelay: 0, delay: 100 })
+  } finally {
+    vi.unstubAllGlobals()
+  }
 })

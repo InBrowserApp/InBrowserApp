@@ -1,0 +1,20 @@
+{
+  "chooseFile": "选择动图",
+  "changeFile": "更换动图",
+  "dropHint": "或将动图拖到此处",
+  "opening": "正在打开动图…",
+  "invalid": "请选择有效的 GIF、APNG 或 WebP 动图。",
+  "preview": "帧预览",
+  "frame": "帧编号",
+  "frameCount": "第 {current} 帧，共 {total} 帧",
+  "duration": "帧时长：{duration} 毫秒",
+  "previous": "上一帧",
+  "next": "下一帧",
+  "loadingFrame": "正在加载帧…",
+  "downloadFrame": "下载当前帧 PNG",
+  "downloadZip": "下载全部帧（ZIP）",
+  "zipProgress": "正在准备 ZIP：{done}/{total} 帧",
+  "cancel": "取消",
+  "frameError": "无法读取此帧。请试试其他帧，或重新打开动图。",
+  "zipError": "无法生成 ZIP。请重试，或逐帧下载。"
+}

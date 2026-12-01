@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Animasyon seç",
+  "changeFile": "Animasyonu değiştir",
+  "dropHint": "veya animasyonu buraya bırakın",
+  "opening": "Animasyon açılıyor…",
+  "invalid": "Geçerli bir animasyonlu GIF, APNG veya WebP dosyası seçin.",
+  "preview": "Kare önizlemesi",
+  "frame": "Kare numarası",
+  "frameCount": "Kare {current} / {total}",
+  "duration": "Kare {duration} ms gösterilir",
+  "previous": "Önceki kare",
+  "next": "Sonraki kare",
+  "loadingFrame": "Kare yükleniyor…",
+  "downloadFrame": "Kareyi PNG olarak indir",
+  "downloadZip": "Tüm kareleri ZIP olarak indir",
+  "zipProgress": "ZIP hazırlanıyor ({done} / {total} kare)",
+  "cancel": "İptal",
+  "frameError": "Bu kare okunamadı. Başka bir kare deneyin veya animasyonu yeniden açın.",
+  "zipError": "ZIP hazırlanamadı. Tekrar deneyin veya kareleri tek tek indirin."
+}

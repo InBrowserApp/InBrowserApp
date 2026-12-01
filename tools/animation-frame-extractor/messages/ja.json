@@ -1,0 +1,20 @@
+{
+  "chooseFile": "アニメーションを選ぶ",
+  "changeFile": "アニメーションを変更",
+  "dropHint": "またはここにアニメーションをドロップ",
+  "opening": "アニメーションを開いています…",
+  "invalid": "有効なアニメーション GIF、APNG、WebP を選択してください。",
+  "preview": "フレームのプレビュー",
+  "frame": "フレーム番号",
+  "frameCount": "{current} / {total} フレーム",
+  "duration": "フレームの表示時間：{duration} ms",
+  "previous": "前のフレーム",
+  "next": "次のフレーム",
+  "loadingFrame": "フレームを読み込んでいます…",
+  "downloadFrame": "フレームを PNG で保存",
+  "downloadZip": "全フレームを ZIP で保存",
+  "zipProgress": "ZIP を準備中：{done} / {total} フレーム",
+  "cancel": "キャンセル",
+  "frameError": "このフレームを読み込めませんでした。別のフレームを選ぶか、アニメーションを開き直してください。",
+  "zipError": "ZIP を作成できませんでした。もう一度試すか、フレームごとに保存してください。"
+}

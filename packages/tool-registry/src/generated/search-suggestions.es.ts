@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "Extraer fotogramas de una animación",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "Visor de manifiestos APK",
     slug: "apk-manifest-viewer",

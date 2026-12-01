@@ -1,0 +1,20 @@
+{
+  "chooseFile": "選擇動畫",
+  "changeFile": "更換動畫",
+  "dropHint": "或將動畫拖曳到這裡",
+  "opening": "正在開啟動畫…",
+  "invalid": "請選擇有效的 GIF、APNG 或 WebP 動畫。",
+  "preview": "影格預覽",
+  "frame": "影格編號",
+  "frameCount": "第 {current} 格，共 {total} 格",
+  "duration": "影格顯示時間：{duration} 毫秒",
+  "previous": "上一格",
+  "next": "下一格",
+  "loadingFrame": "正在載入影格…",
+  "downloadFrame": "下載目前影格的 PNG",
+  "downloadZip": "下載所有影格（ZIP）",
+  "zipProgress": "正在準備 ZIP：{done}/{total} 格",
+  "cancel": "取消",
+  "frameError": "無法讀取這個影格。請試試其他影格，或重新開啟動畫。",
+  "zipError": "無法建立 ZIP。請重試，或逐格下載。"
+}

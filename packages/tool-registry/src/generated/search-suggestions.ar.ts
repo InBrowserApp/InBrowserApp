@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "أداة استخراج إطارات الصور المتحركة",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "عارض ملف بيان APK",
     slug: "apk-manifest-viewer",
