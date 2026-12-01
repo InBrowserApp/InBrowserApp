@@ -33490,6 +33490,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "openpgp-signature-verifier",
+    language: "ar",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "de",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "en",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "es",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "fr",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "he",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "hi",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "id",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "it",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "ja",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "ko",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "ms",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "nl",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "no",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "pl",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "pt",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "ru",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "sv",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "th",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "tr",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "vi",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "zh-CN",
+  },
+  {
+    slug: "openpgp-signature-verifier",
+    language: "zh-TW",
+  },
+  {
     slug: "opml-editor",
     language: "ar",
   },

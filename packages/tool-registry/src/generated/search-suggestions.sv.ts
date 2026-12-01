@@ -1823,6 +1823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "openapi-viewer",
   },
   {
+    category: "network",
+    name: "Verifiera OpenPGP-filsignatur",
+    slug: "openpgp-signature-verifier",
+  },
+  {
     category: "web",
     name: "OPML-redigerare",
     slug: "opml-editor",

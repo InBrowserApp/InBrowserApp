@@ -1,0 +1,4 @@
+{
+  "name": "OpenPGP File Signature Verifier",
+  "description": "Verify a file against a detached PGP or GPG signature and the publisher's public key. Read the public key fingerprint and check the result in your browser."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Verifikasi Tanda Tangan Berkas OpenPGP",
+  "description": "Verifikasi berkas dengan tanda tangan PGP atau GPG terpisah dan kunci publik penerbit. Lihat sidik jari kunci publik dan hasilnya di peramban."
+}

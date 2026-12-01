@@ -1,0 +1,4 @@
+{
+  "name": "Xác minh chữ ký tệp OpenPGP",
+  "description": "Xác minh tệp bằng chữ ký PGP hoặc GPG tách rời và khóa công khai của nhà phát hành. Xem dấu vân tay khóa công khai và kết quả trong trình duyệt."
+}

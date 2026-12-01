@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de assinaturas de ficheiros OpenPGP",
+  "description": "Verifique um ficheiro com uma assinatura PGP ou GPG destacada e a chave pública do editor. Consulte a impressão digital da chave pública no navegador."
+}

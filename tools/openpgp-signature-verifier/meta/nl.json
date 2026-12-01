@@ -1,0 +1,4 @@
+{
+  "name": "OpenPGP-bestandshandtekening controleren",
+  "description": "Controleer een bestand met een losse PGP- of GPG-handtekening en de publieke sleutel van de uitgever. Bekijk de vingerafdruk van de publieke sleutel in je browser."
+}

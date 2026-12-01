@@ -47489,6 +47489,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["openapi-to-typescript-converter", "json-schema-validator"],
   },
   {
+    slug: "openpgp-signature-verifier",
+    category: "network",
+    icon: "file-check",
+    tags: [
+      "OpenPGP",
+      "PGP",
+      "GPG",
+      "GnuPG",
+      "file",
+      "signature",
+      "verify",
+      "detached",
+      "fingerprint",
+    ],
+    locales: {
+      ar: {
+        name: "التحقق من توقيع ملف OpenPGP",
+        description:
+          "تحقق من ملف باستخدام توقيع PGP أو GPG منفصل ومفتاح الناشر العام. اطّلع على بصمة المفتاح العام ونتيجة التحقق في متصفحك.",
+      },
+      de: {
+        name: "OpenPGP-Dateisignatur prüfen",
+        description:
+          "Prüfe eine Datei anhand einer getrennten PGP- oder GPG-Signatur und des öffentlichen Schlüssels des Herausgebers. Lies den Fingerabdruck des öffentlichen Schlüssels und prüfe das Ergebnis im Browser.",
+      },
+      en: {
+        name: "OpenPGP File Signature Verifier",
+        description:
+          "Verify a file against a detached PGP or GPG signature and the publisher's public key. Read the public key fingerprint and check the result in your browser.",
+      },
+      es: {
+        name: "Verificador de firmas de archivos OpenPGP",
+        description:
+          "Verifica un archivo con una firma PGP o GPG separada y la clave pública del editor. Consulta la huella de la clave pública y comprueba el resultado en el navegador.",
+      },
+      fr: {
+        name: "Vérificateur de signature de fichier OpenPGP",
+        description:
+          "Vérifiez un fichier avec une signature PGP ou GPG détachée et la clé publique de l’éditeur. Consultez l’empreinte de la clé publique et vérifiez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "אימות חתימת קובץ OpenPGP",
+        description:
+          "אמתו קובץ מול חתימת PGP או GPG מנותקת והמפתח הציבורי של המפרסם. בדקו את טביעת האצבע של המפתח הציבורי ואת התוצאה בדפדפן.",
+      },
+      hi: {
+        name: "OpenPGP फ़ाइल हस्ताक्षर सत्यापन",
+        description:
+          "किसी फ़ाइल को अलग PGP या GPG हस्ताक्षर और प्रकाशक की सार्वजनिक कुंजी से सत्यापित करें। ब्राउज़र में सार्वजनिक कुंजी का फ़िंगरप्रिंट और परिणाम देखें।",
+      },
+      id: {
+        name: "Verifikasi Tanda Tangan Berkas OpenPGP",
+        description:
+          "Verifikasi berkas dengan tanda tangan PGP atau GPG terpisah dan kunci publik penerbit. Lihat sidik jari kunci publik dan hasilnya di peramban.",
+      },
+      it: {
+        name: "Verifica firma OpenPGP dei file",
+        description:
+          "Verifica un file con una firma PGP o GPG separata e la chiave pubblica dell’autore. Leggi l’impronta della chiave pubblica e controlla il risultato nel browser.",
+      },
+      ja: {
+        name: "OpenPGPファイル署名検証",
+        description:
+          "ファイルを分離されたPGPまたはGPG署名と発行元の公開鍵で検証します。公開鍵のフィンガープリントと検証結果をブラウザーで確認できます。",
+      },
+      ko: {
+        name: "OpenPGP 파일 서명 검증",
+        description:
+          "분리된 PGP 또는 GPG 서명과 배포자의 공개 키로 파일을 검증합니다. 브라우저에서 공개 키 지문과 결과를 확인하세요.",
+      },
+      ms: {
+        name: "Pengesah Tandatangan Fail OpenPGP",
+        description:
+          "Sahkan fail menggunakan tandatangan PGP atau GPG terpisah dan kunci awam penerbit. Lihat cap jari kunci awam dan hasilnya dalam pelayar.",
+      },
+      nl: {
+        name: "OpenPGP-bestandshandtekening controleren",
+        description:
+          "Controleer een bestand met een losse PGP- of GPG-handtekening en de publieke sleutel van de uitgever. Bekijk de vingerafdruk van de publieke sleutel in je browser.",
+      },
+      no: {
+        name: "Kontroller OpenPGP-filsignatur",
+        description:
+          "Kontroller en fil med en separat PGP- eller GPG-signatur og utgiverens offentlige nøkkel. Se fingeravtrykket til den offentlige nøkkelen og kontroller resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Weryfikator podpisów plików OpenPGP",
+        description:
+          "Zweryfikuj plik za pomocą oddzielnego podpisu PGP lub GPG i klucza publicznego wydawcy. Sprawdź odcisk klucza publicznego i wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Verificador de assinaturas de ficheiros OpenPGP",
+        description:
+          "Verifique um ficheiro com uma assinatura PGP ou GPG destacada e a chave pública do editor. Consulte a impressão digital da chave pública no navegador.",
+      },
+      ru: {
+        name: "Проверка подписи файла OpenPGP",
+        description:
+          "Проверьте файл по отдельной подписи PGP или GPG и открытому ключу издателя. Посмотрите отпечаток открытого ключа и результат в браузере.",
+      },
+      sv: {
+        name: "Verifiera OpenPGP-filsignatur",
+        description:
+          "Verifiera en fil med en separat PGP- eller GPG-signatur och utgivarens offentliga nyckel. Läs den offentliga nyckelns fingeravtryck och kontrollera resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ตรวจสอบลายเซ็นไฟล์ OpenPGP",
+        description:
+          "ตรวจสอบไฟล์ด้วยลายเซ็น PGP หรือ GPG แบบแยกและกุญแจสาธารณะของผู้เผยแพร่ ดูลายนิ้วมือกุญแจสาธารณะและผลลัพธ์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "OpenPGP Dosya İmzası Doğrulayıcı",
+        description:
+          "Bir dosyayı ayrık PGP veya GPG imzası ve yayıncının açık anahtarıyla doğrulayın. Açık anahtarın parmak izini ve sonucu tarayıcınızda kontrol edin.",
+      },
+      vi: {
+        name: "Xác minh chữ ký tệp OpenPGP",
+        description:
+          "Xác minh tệp bằng chữ ký PGP hoặc GPG tách rời và khóa công khai của nhà phát hành. Xem dấu vân tay khóa công khai và kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "OpenPGP 文件签名验证",
+        description:
+          "在浏览器中使用发布者的公钥，验证文件的 PGP 或 GPG 分离签名，查看签名结果和公钥指纹。",
+      },
+      "zh-TW": {
+        name: "OpenPGP 檔案簽章驗證器",
+        description:
+          "使用分離的 PGP 或 GPG 簽章與發布者的公鑰驗證檔案，在瀏覽器中查看公鑰指紋與驗證結果。",
+      },
+    },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: [
+      "pgp-key-generator",
+      "file-checksum-verifier",
+      "ssh-public-key-fingerprint",
+    ],
+  },
+  {
     slug: "opml-editor",
     category: "web",
     icon: "list-tree",
@@ -120193,6 +120332,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["openapi"],
     relatedTools: ["openapi-to-typescript-converter", "json-schema-validator"],
+  },
+  "openpgp-signature-verifier": {
+    slug: "openpgp-signature-verifier",
+    category: "network",
+    icon: "file-check",
+    tags: [
+      "OpenPGP",
+      "PGP",
+      "GPG",
+      "GnuPG",
+      "file",
+      "signature",
+      "verify",
+      "detached",
+      "fingerprint",
+    ],
+    locales: {
+      ar: {
+        name: "التحقق من توقيع ملف OpenPGP",
+        description:
+          "تحقق من ملف باستخدام توقيع PGP أو GPG منفصل ومفتاح الناشر العام. اطّلع على بصمة المفتاح العام ونتيجة التحقق في متصفحك.",
+      },
+      de: {
+        name: "OpenPGP-Dateisignatur prüfen",
+        description:
+          "Prüfe eine Datei anhand einer getrennten PGP- oder GPG-Signatur und des öffentlichen Schlüssels des Herausgebers. Lies den Fingerabdruck des öffentlichen Schlüssels und prüfe das Ergebnis im Browser.",
+      },
+      en: {
+        name: "OpenPGP File Signature Verifier",
+        description:
+          "Verify a file against a detached PGP or GPG signature and the publisher's public key. Read the public key fingerprint and check the result in your browser.",
+      },
+      es: {
+        name: "Verificador de firmas de archivos OpenPGP",
+        description:
+          "Verifica un archivo con una firma PGP o GPG separada y la clave pública del editor. Consulta la huella de la clave pública y comprueba el resultado en el navegador.",
+      },
+      fr: {
+        name: "Vérificateur de signature de fichier OpenPGP",
+        description:
+          "Vérifiez un fichier avec une signature PGP ou GPG détachée et la clé publique de l’éditeur. Consultez l’empreinte de la clé publique et vérifiez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "אימות חתימת קובץ OpenPGP",
+        description:
+          "אמתו קובץ מול חתימת PGP או GPG מנותקת והמפתח הציבורי של המפרסם. בדקו את טביעת האצבע של המפתח הציבורי ואת התוצאה בדפדפן.",
+      },
+      hi: {
+        name: "OpenPGP फ़ाइल हस्ताक्षर सत्यापन",
+        description:
+          "किसी फ़ाइल को अलग PGP या GPG हस्ताक्षर और प्रकाशक की सार्वजनिक कुंजी से सत्यापित करें। ब्राउज़र में सार्वजनिक कुंजी का फ़िंगरप्रिंट और परिणाम देखें।",
+      },
+      id: {
+        name: "Verifikasi Tanda Tangan Berkas OpenPGP",
+        description:
+          "Verifikasi berkas dengan tanda tangan PGP atau GPG terpisah dan kunci publik penerbit. Lihat sidik jari kunci publik dan hasilnya di peramban.",
+      },
+      it: {
+        name: "Verifica firma OpenPGP dei file",
+        description:
+          "Verifica un file con una firma PGP o GPG separata e la chiave pubblica dell’autore. Leggi l’impronta della chiave pubblica e controlla il risultato nel browser.",
+      },
+      ja: {
+        name: "OpenPGPファイル署名検証",
+        description:
+          "ファイルを分離されたPGPまたはGPG署名と発行元の公開鍵で検証します。公開鍵のフィンガープリントと検証結果をブラウザーで確認できます。",
+      },
+      ko: {
+        name: "OpenPGP 파일 서명 검증",
+        description:
+          "분리된 PGP 또는 GPG 서명과 배포자의 공개 키로 파일을 검증합니다. 브라우저에서 공개 키 지문과 결과를 확인하세요.",
+      },
+      ms: {
+        name: "Pengesah Tandatangan Fail OpenPGP",
+        description:
+          "Sahkan fail menggunakan tandatangan PGP atau GPG terpisah dan kunci awam penerbit. Lihat cap jari kunci awam dan hasilnya dalam pelayar.",
+      },
+      nl: {
+        name: "OpenPGP-bestandshandtekening controleren",
+        description:
+          "Controleer een bestand met een losse PGP- of GPG-handtekening en de publieke sleutel van de uitgever. Bekijk de vingerafdruk van de publieke sleutel in je browser.",
+      },
+      no: {
+        name: "Kontroller OpenPGP-filsignatur",
+        description:
+          "Kontroller en fil med en separat PGP- eller GPG-signatur og utgiverens offentlige nøkkel. Se fingeravtrykket til den offentlige nøkkelen og kontroller resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Weryfikator podpisów plików OpenPGP",
+        description:
+          "Zweryfikuj plik za pomocą oddzielnego podpisu PGP lub GPG i klucza publicznego wydawcy. Sprawdź odcisk klucza publicznego i wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Verificador de assinaturas de ficheiros OpenPGP",
+        description:
+          "Verifique um ficheiro com uma assinatura PGP ou GPG destacada e a chave pública do editor. Consulte a impressão digital da chave pública no navegador.",
+      },
+      ru: {
+        name: "Проверка подписи файла OpenPGP",
+        description:
+          "Проверьте файл по отдельной подписи PGP или GPG и открытому ключу издателя. Посмотрите отпечаток открытого ключа и результат в браузере.",
+      },
+      sv: {
+        name: "Verifiera OpenPGP-filsignatur",
+        description:
+          "Verifiera en fil med en separat PGP- eller GPG-signatur och utgivarens offentliga nyckel. Läs den offentliga nyckelns fingeravtryck och kontrollera resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ตรวจสอบลายเซ็นไฟล์ OpenPGP",
+        description:
+          "ตรวจสอบไฟล์ด้วยลายเซ็น PGP หรือ GPG แบบแยกและกุญแจสาธารณะของผู้เผยแพร่ ดูลายนิ้วมือกุญแจสาธารณะและผลลัพธ์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "OpenPGP Dosya İmzası Doğrulayıcı",
+        description:
+          "Bir dosyayı ayrık PGP veya GPG imzası ve yayıncının açık anahtarıyla doğrulayın. Açık anahtarın parmak izini ve sonucu tarayıcınızda kontrol edin.",
+      },
+      vi: {
+        name: "Xác minh chữ ký tệp OpenPGP",
+        description:
+          "Xác minh tệp bằng chữ ký PGP hoặc GPG tách rời và khóa công khai của nhà phát hành. Xem dấu vân tay khóa công khai và kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "OpenPGP 文件签名验证",
+        description:
+          "在浏览器中使用发布者的公钥，验证文件的 PGP 或 GPG 分离签名，查看签名结果和公钥指纹。",
+      },
+      "zh-TW": {
+        name: "OpenPGP 檔案簽章驗證器",
+        description:
+          "使用分離的 PGP 或 GPG 簽章與發布者的公鑰驗證檔案，在瀏覽器中查看公鑰指紋與驗證結果。",
+      },
+    },
+    relatedGroups: ["public-key-inspection"],
+    relatedTools: [
+      "pgp-key-generator",
+      "file-checksum-verifier",
+      "ssh-public-key-fingerprint",
+    ],
   },
   "opml-editor": {
     slug: "opml-editor",

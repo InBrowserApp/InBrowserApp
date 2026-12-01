@@ -371,6 +371,7 @@
     "@tool/openapi-diff": "workspace:*",
     "@tool/openapi-to-typescript-converter": "workspace:*",
     "@tool/openapi-viewer": "workspace:*",
+    "@tool/openpgp-signature-verifier": "workspace:*",
     "@tool/opml-editor": "workspace:*",
     "@tool/osm-pbf-preview": "workspace:*",
     "@tool/parquet-viewer": "workspace:*",
