@@ -1,0 +1,4 @@
+{
+  "name": "Analys av X.509-certifikatkedjor",
+  "description": "Öppna eller klistra in en PEM-certifikatkedja och kontrollera TLS-certifikatens ordning, giltighetstider, utfärdarsignaturer och CA-begränsningar lokalt i webbläsaren."
+}

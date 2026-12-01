@@ -1,0 +1,4 @@
+{
+  "name": "Analizador de cadenas de certificados X.509",
+  "description": "Abre o pega una cadena de certificados PEM para revisar el orden de los certificados TLS, las fechas de caducidad, las firmas de los emisores y las restricciones de CA en tu navegador."
+}

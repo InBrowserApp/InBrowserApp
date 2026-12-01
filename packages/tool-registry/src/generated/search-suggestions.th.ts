@@ -2583,6 +2583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wps-viewer",
   },
   {
+    category: "network",
+    name: "เครื่องมือวิเคราะห์สายโซ่ใบรับรอง X.509",
+    slug: "x509-certificate-chain-analyzer",
+  },
+  {
     category: "spreadsheet",
     name: "โปรแกรมแปลง XLS เป็น XLSX",
     slug: "xls-to-xlsx-converter",

@@ -1,0 +1,4 @@
+{
+  "name": "Trình phân tích chuỗi chứng chỉ X.509",
+  "description": "Mở hoặc dán chuỗi chứng chỉ PEM để kiểm tra thứ tự chứng chỉ TLS, ngày hết hạn, chữ ký và các ràng buộc CA ngay trong trình duyệt."
+}

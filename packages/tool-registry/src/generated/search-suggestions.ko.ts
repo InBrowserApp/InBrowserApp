@@ -2583,6 +2583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wps-viewer",
   },
   {
+    category: "network",
+    name: "X.509 인증서 체인 분석기",
+    slug: "x509-certificate-chain-analyzer",
+  },
+  {
     category: "spreadsheet",
     name: "XLS → XLSX 변환기",
     slug: "xls-to-xlsx-converter",

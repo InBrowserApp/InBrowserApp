@@ -1,0 +1,4 @@
+{
+  "name": "X.509 Sertifika Zinciri Analizörü",
+  "description": "Bir PEM sertifika zinciri açın veya yapıştırın. TLS sertifikalarının sırasını, sona erme tarihlerini, düzenleyenlerin imzalarını ve CA kısıtlamalarını tarayıcınızda inceleyin."
+}

@@ -2583,6 +2583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wps-viewer",
   },
   {
+    category: "network",
+    name: "Trình phân tích chuỗi chứng chỉ X.509",
+    slug: "x509-certificate-chain-analyzer",
+  },
+  {
     category: "spreadsheet",
     name: "Trình chuyển đổi XLS sang XLSX",
     slug: "xls-to-xlsx-converter",
