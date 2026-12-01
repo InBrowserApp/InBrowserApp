@@ -136,17 +136,6 @@ export default function ChordDiagram({
           </g>
         )
       })}
-      {shape.baseFret > 1 && (
-        <text
-          x={24}
-          y={46}
-          textAnchor="middle"
-          className="fill-muted-foreground"
-          fontSize={11}
-        >
-          {shape.baseFret}
-        </text>
-      )}
     </svg>
   )
 }

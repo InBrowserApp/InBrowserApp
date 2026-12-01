@@ -30,4 +30,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 <ToolPageShell title={meta.name} description={meta.description}>
   <GuitarChordFinder client:load messages={messages} />
   <ToolArticle><Intro /></ToolArticle>
+  <p class="text-xs text-muted-foreground">
+    <a href="/licenses/chords-db.txt">chords-db · MIT</a>
+  </p>
 </ToolPageShell>

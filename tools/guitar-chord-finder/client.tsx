@@ -128,6 +128,7 @@ export default function GuitarChordFinder({
                   key={name}
                   type="button"
                   size="sm"
+                  className="min-h-9 min-w-9 sm:min-h-7 sm:min-w-7"
                   variant={selected ? "secondary" : "outline"}
                   aria-pressed={selected}
                   onClick={() => setChord(choice)}
