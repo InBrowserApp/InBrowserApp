@@ -5,6 +5,7 @@
   "pasteXsd": "Paste the main XSD here…",
   "open": "Open file",
   "example": "Load example",
+  "clear": "Clear",
   "readError": "Could not read this file. Open a UTF-8 file or paste its contents.",
   "dependencies": "Included or imported schemas",
   "addDependencies": "Add XSD files",

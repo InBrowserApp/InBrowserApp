@@ -5,6 +5,7 @@
   "pasteXsd": "Ana XSD’yi buraya yapıştırın…",
   "open": "Dosya aç",
   "example": "Örnek yükle",
+  "clear": "Temizle",
   "readError": "Bu dosya okunamadı. UTF-8 kodlu bir dosya açın veya içeriğini yapıştırın.",
   "dependencies": "Dahil edilen veya içe aktarılan şemalar",
   "addDependencies": "XSD dosyaları ekle",

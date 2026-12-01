@@ -5,6 +5,7 @@
   "pasteXsd": "Tempel XSD utama di sini…",
   "open": "Buka file",
   "example": "Gunakan contoh",
+  "clear": "Kosongkan",
   "readError": "File ini tidak dapat dibaca. Buka file UTF-8 atau tempel isinya.",
   "dependencies": "Skema yang disertakan atau diimpor",
   "addDependencies": "Tambahkan file XSD",

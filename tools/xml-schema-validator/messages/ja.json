@@ -5,6 +5,7 @@
   "pasteXsd": "ここにメインのXSDを貼り付け…",
   "open": "ファイルを開く",
   "example": "サンプルを読み込む",
+  "clear": "クリア",
   "readError": "ファイルを読み込めませんでした。UTF-8ファイルを開くか、内容を貼り付けてください。",
   "dependencies": "インクルードまたはインポートするスキーマ",
   "addDependencies": "XSDファイルを追加",

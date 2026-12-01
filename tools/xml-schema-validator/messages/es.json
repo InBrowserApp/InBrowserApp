@@ -5,6 +5,7 @@
   "pasteXsd": "Pega aquí el XSD principal…",
   "open": "Abrir archivo",
   "example": "Cargar ejemplo",
+  "clear": "Borrar",
   "readError": "No se pudo leer el archivo. Abre un archivo UTF-8 o pega su contenido.",
   "dependencies": "Esquemas incluidos o importados",
   "addDependencies": "Añadir archivos XSD",

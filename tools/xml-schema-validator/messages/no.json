@@ -5,6 +5,7 @@
   "pasteXsd": "Lim inn hovedskjemaet (XSD) her …",
   "open": "Åpne fil",
   "example": "Last inn eksempel",
+  "clear": "Tøm",
   "readError": "Kunne ikke lese filen. Åpne en UTF-8-fil eller lim inn innholdet.",
   "dependencies": "Inkluderte eller importerte skjemaer",
   "addDependencies": "Legg til XSD-filer",

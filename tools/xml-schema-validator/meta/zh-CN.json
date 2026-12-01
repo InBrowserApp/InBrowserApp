@@ -1,4 +1,4 @@
 {
-  "name": "XML Schema 验证器（XSD）",
+  "name": "XML Schema 校验器",
   "description": "在浏览器中根据 XSD 1.0 架构验证 XML 文档。粘贴或打开两个文件，查看带有行号和 XML 路径的错误。"
 }

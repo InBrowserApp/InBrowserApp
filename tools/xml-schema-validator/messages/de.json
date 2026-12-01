@@ -5,6 +5,7 @@
   "pasteXsd": "Hauptschema (XSD) hier einfügen …",
   "open": "Datei öffnen",
   "example": "Beispiel laden",
+  "clear": "Leeren",
   "readError": "Diese Datei konnte nicht gelesen werden. Öffne eine UTF-8-Datei oder füge den Inhalt ein.",
   "dependencies": "Eingebundene oder importierte Schemas",
   "addDependencies": "XSD-Dateien hinzufügen",

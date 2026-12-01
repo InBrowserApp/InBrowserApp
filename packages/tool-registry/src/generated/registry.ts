@@ -75448,12 +75448,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Xác thực tài liệu XML theo schema XSD 1.0 ngay trong trình duyệt. Dán hoặc mở cả hai tệp rồi xem lỗi theo số dòng và đường dẫn XML.",
       },
       "zh-CN": {
-        name: "XML Schema 验证器（XSD）",
+        name: "XML Schema 校验器",
         description:
           "在浏览器中根据 XSD 1.0 架构验证 XML 文档。粘贴或打开两个文件，查看带有行号和 XML 路径的错误。",
       },
       "zh-TW": {
-        name: "XML 結構描述驗證器（XSD）",
+        name: "XML Schema 驗證器",
         description:
           "在瀏覽器中依照 XSD 1.0 結構描述驗證 XML 文件。貼上或開啟兩個檔案，檢視附有行號和 XML 路徑的錯誤。",
       },
@@ -151980,12 +151980,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Xác thực tài liệu XML theo schema XSD 1.0 ngay trong trình duyệt. Dán hoặc mở cả hai tệp rồi xem lỗi theo số dòng và đường dẫn XML.",
       },
       "zh-CN": {
-        name: "XML Schema 验证器（XSD）",
+        name: "XML Schema 校验器",
         description:
           "在浏览器中根据 XSD 1.0 架构验证 XML 文档。粘贴或打开两个文件，查看带有行号和 XML 路径的错误。",
       },
       "zh-TW": {
-        name: "XML 結構描述驗證器（XSD）",
+        name: "XML Schema 驗證器",
         description:
           "在瀏覽器中依照 XSD 1.0 結構描述驗證 XML 文件。貼上或開啟兩個檔案，檢視附有行號和 XML 路徑的錯誤。",
       },

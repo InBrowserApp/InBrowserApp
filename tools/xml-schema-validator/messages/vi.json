@@ -5,6 +5,7 @@
   "pasteXsd": "Dán XSD chính vào đây…",
   "open": "Mở tệp",
   "example": "Dùng ví dụ",
+  "clear": "Xóa",
   "readError": "Không đọc được tệp này. Hãy mở tệp UTF-8 hoặc dán nội dung.",
   "dependencies": "Schema được nhúng hoặc nhập",
   "addDependencies": "Thêm tệp XSD",

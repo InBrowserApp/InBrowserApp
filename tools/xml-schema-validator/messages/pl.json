@@ -5,6 +5,7 @@
   "pasteXsd": "Wklej tutaj główny schemat XSD…",
   "open": "Otwórz plik",
   "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
   "readError": "Nie udało się odczytać pliku. Otwórz plik w UTF-8 lub wklej jego zawartość.",
   "dependencies": "Dołączane lub importowane schematy",
   "addDependencies": "Dodaj pliki XSD",

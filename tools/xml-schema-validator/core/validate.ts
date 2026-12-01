@@ -82,6 +82,7 @@ function findImportMismatch(
       }
     }
   }
+  return undefined
 }
 
 function validateXmlSchema({

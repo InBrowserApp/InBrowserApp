@@ -5,6 +5,7 @@
   "pasteXsd": "Tampal XSD utama di sini…",
   "open": "Buka fail",
   "example": "Guna contoh",
+  "clear": "Kosongkan",
   "readError": "Fail ini tidak dapat dibaca. Buka fail UTF-8 atau tampal kandungannya.",
   "dependencies": "Skema yang disertakan atau diimport",
   "addDependencies": "Tambah fail XSD",

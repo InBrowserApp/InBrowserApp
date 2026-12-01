@@ -5,6 +5,7 @@
   "pasteXsd": "在此粘贴主 XSD…",
   "open": "打开文件",
   "example": "加载示例",
+  "clear": "清空",
   "readError": "无法读取此文件。请打开 UTF-8 文件或粘贴其内容。",
   "dependencies": "包含或导入的架构",
   "addDependencies": "添加 XSD 文件",

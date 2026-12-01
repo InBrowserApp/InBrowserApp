@@ -2889,7 +2889,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
-    name: "XML 結構描述驗證器（XSD）",
+    name: "XML Schema 驗證器",
     slug: "xml-schema-validator",
   },
   {

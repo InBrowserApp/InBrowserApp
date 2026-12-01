@@ -5,6 +5,7 @@
   "pasteXsd": "Plak hier het XSD-hoofdschema…",
   "open": "Bestand openen",
   "example": "Voorbeeld laden",
+  "clear": "Wissen",
   "readError": "Het bestand kon niet worden gelezen. Open een UTF-8-bestand of plak de inhoud.",
   "dependencies": "Opgenomen of geïmporteerde schema’s",
   "addDependencies": "XSD-bestanden toevoegen",

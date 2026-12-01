@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react"
 import { useTextFileImport } from "@workspace/ui/components/tool/tool-open-text-file"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
+  Eraser,
   FileCheck,
   FolderInput,
   LoaderCircle,
@@ -77,13 +78,13 @@ function XmlSchemaValidator({
     }))
   }
 
-  function applyExample() {
+  function replaceSources(texts: typeof example | null) {
     importers.xml.cancel()
     importers.xsd.cancel()
     resetValidation()
     setSources({
-      xml: { ...emptySource, text: example.xml },
-      xsd: { ...emptySource, text: example.xsd },
+      xml: { ...emptySource, text: texts?.xml ?? "" },
+      xsd: { ...emptySource, text: texts?.xsd ?? "" },
     })
     setDependencies([])
   }
@@ -130,6 +131,15 @@ function XmlSchemaValidator({
     })
   }
 
+  const hasSources = !!(
+    sources.xml.text ||
+    sources.xml.filename ||
+    sources.xsd.text ||
+    sources.xsd.filename ||
+    dependencies.length
+  )
+  const SourceActionIcon = hasSources ? Eraser : Sparkles
+
   return (
     <div className="grid min-w-0 gap-4">
       <Button
@@ -137,10 +147,10 @@ function XmlSchemaValidator({
         size="sm"
         variant="outline"
         className="justify-self-start"
-        onClick={applyExample}
+        onClick={() => replaceSources(hasSources ? null : example)}
       >
-        <Sparkles data-icon="inline-start" aria-hidden="true" />
-        {m.example}
+        <SourceActionIcon data-icon="inline-start" aria-hidden="true" />
+        {hasSources ? m.clear : m.example}
       </Button>
       <div className="grid min-w-0 items-start gap-4 lg:grid-cols-2">
         {(["xml", "xsd"] as const).map((kind) => (

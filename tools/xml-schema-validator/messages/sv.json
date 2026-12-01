@@ -5,6 +5,7 @@
   "pasteXsd": "Klistra in huvudschemat (XSD) här …",
   "open": "Öppna fil",
   "example": "Läs in exempel",
+  "clear": "Rensa",
   "readError": "Det gick inte att läsa filen. Öppna en UTF-8-fil eller klistra in innehållet.",
   "dependencies": "Inkluderade eller importerade scheman",
   "addDependencies": "Lägg till XSD-filer",

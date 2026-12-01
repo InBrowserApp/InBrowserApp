@@ -5,6 +5,7 @@
   "pasteXsd": "여기에 기본 XSD 붙여넣기…",
   "open": "파일 열기",
   "example": "예제 불러오기",
+  "clear": "지우기",
   "readError": "이 파일을 읽을 수 없습니다. UTF-8 파일을 열거나 내용을 붙여넣으세요.",
   "dependencies": "포함하거나 가져온 스키마",
   "addDependencies": "XSD 파일 추가",

@@ -97,6 +97,9 @@ it("loads local inputs, preserves them after unreadable replacements, and ignore
   expect((await screen.findByRole("alert")).textContent).toBe(m.readError)
   expect(input(m.xml).value).toBe("<price>1</price>")
 
+  fireEvent.click(button(m.clear))
+  expect(input(m.xml).value).toBe("")
+  expect(input(m.xsd).value).toBe("")
   fireEvent.click(button(m.example))
   const stale = run()
   enter(m.xml, "<root />")
