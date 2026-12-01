@@ -11,7 +11,7 @@
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
     "is-ip": "catalog:",
-    "libphonenumber-js": "1.13.17"
+    "libphonenumber-js": "catalog:"
   },
   "peerDependencies": {
     "astro": "catalog:",

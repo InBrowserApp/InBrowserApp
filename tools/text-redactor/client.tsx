@@ -41,9 +41,6 @@ export default function TextRedactor({
   const [result, setResult] = useState<ReturnType<typeof redactText>>()
   const canRedact =
     source.trim() !== "" && (types.length > 0 || custom.trim() !== "")
-  const count = result?.count
-    ? new Intl.NumberFormat(lang).format(result.count)
-    : ""
 
   function changeType(type: InformationType, checked: boolean) {
     setTypes((current) =>
@@ -180,6 +177,7 @@ export default function TextRedactor({
             <label htmlFor={`${id}-result`}>{messages.output}</label>
           </CardTitle>
           <ToolCopyButton
+            key={result ? "ready" : "empty"}
             value={result?.text ?? ""}
             copyLabel={messages.copy}
             copiedLabel={messages.copied}
@@ -198,8 +196,11 @@ export default function TextRedactor({
           />
           <p role="status" className="text-sm font-medium empty:absolute">
             {result &&
-              (count
-                ? messages.count.replace("{count}", count)
+              (result.count
+                ? messages.count.replace(
+                    "{count}",
+                    result.count.toLocaleString(lang)
+                  )
                 : messages.noMatches)}
           </p>
           {result && (

@@ -28,6 +28,25 @@ describe("redactText", () => {
     })
   })
 
+  it("preserves colon labels around valid IPv6 addresses in logs", () => {
+    const input =
+      "IP:2001:db8::1 addr:fe80::1%eth0 IP:::1 IP:::ffff:192.0.2.24."
+    expect(redactText(input, ["ip"], "", tokens)).toEqual({
+      text: "IP:[IP] addr:[IP] IP:[IP] IP:[IP].",
+      count: 4,
+    })
+    expect(redactText("1:2:3:4:5:6:7:8:9", ["ip"], "", tokens).count).toBe(0)
+  })
+
+  it("redacts complete emails containing apostrophes, exclamation marks, and internationalized domains", () => {
+    const input =
+      "'o'connor@example.com', o’connor@example.com, user!alerts@example.com and e\u0301@example.xn--p1ai"
+    expect(redactText(input, ["email"], "", tokens)).toEqual({
+      text: "'[EMAIL]', [EMAIL], [EMAIL] and [EMAIL]",
+      count: 4,
+    })
+  })
+
   it("leaves similar non-matches and disabled categories unchanged", () => {
     const input =
       "Name demo@example.com, local (202) 555-0148, IP 192.0.2.999 1:00:00, ::badfinish, card 4111 1111 1111 1112."
@@ -46,6 +65,15 @@ describe("redactText", () => {
         tokens
       )
     ).toEqual({ text: "Card [CARD], ID 5555555555554443", count: 1 })
+  })
+
+  it("keeps adjacent expiry dates when masking compact and formatted card numbers", () => {
+    const input =
+      "Reference 12 4111 1111 1111 1111 12/29\n4111111111111111 12/29\n3782\u00a0822463\u202f10005 12/29\n4111  1111  1111  1111 12/29"
+    expect(redactText(input, ["card"], "", tokens)).toEqual({
+      text: "Reference 12 [CARD] 12/29\n[CARD] 12/29\n[CARD] 12/29\n[CARD] 12/29",
+      count: 4,
+    })
   })
 
   it("handles Unicode offsets and literal, case-sensitive phrases within other words", () => {

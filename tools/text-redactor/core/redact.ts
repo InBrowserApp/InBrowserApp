@@ -1,4 +1,4 @@
-import { isIP } from "is-ip"
+import { isIPv4, isIPv6 } from "is-ip"
 import { findPhoneNumbersInText } from "libphonenumber-js/min"
 
 export const informationTypes = ["email", "phone", "ip", "card"] as const
@@ -9,15 +9,32 @@ type Range = { start: number; end: number; kind: RedactionKind }
 type Tokens = Readonly<Record<RedactionKind, string>>
 
 const emailPattern =
-  /(?<![\p{L}\p{N}._%+@-])[\p{L}\p{N}._%+-]+@(?:[\p{L}\p{N}](?:[\p{L}\p{N}-]{0,61}[\p{L}\p{N}])?\.)+[\p{L}]{2,63}(?![\p{L}\p{N}_@-]|\.[\p{L}\p{N}])/gu
+  /(?<![\p{L}\p{M}\p{N}._%+!@-])[\p{L}\p{M}\p{N}_%+!-][\p{L}\p{M}\p{N}._%+!'’-]*@(?:[\p{L}\p{N}](?:[\p{L}\p{M}\p{N}-]{0,61}[\p{L}\p{M}\p{N}])?\.)+(?:xn--[a-z\d-]{0,58}[a-z\d]|[\p{L}\p{M}]{2,63})(?![\p{L}\p{M}\p{N}_@-]|\.[\p{L}\p{N}])/giu
 const ipv4Pattern =
   /(?<![\p{L}\p{N}_.])(?:\d{1,3}\.){3}\d{1,3}(?![\p{L}\p{N}_]|\.\d)/gu
-const ipv6Candidate = /(?<![\p{L}\p{N}_.:])[0-9a-f:][0-9a-f:.]*(?:%[\w.-]+)?/giu
-const cardPattern =
-  /(?<![\p{L}\p{N}]|\d[ -])[1-9](?:[ -]?\d){12,18}(?![ -]?\d|[\p{L}\p{N}])/gu
+const ipv6Candidate =
+  /(?<![\p{L}\p{N}_.:])([\p{L}_][\p{L}\p{N}_-]*:)?[0-9a-f:][0-9a-f:.]*(?:%[\w.-]+)?/giu
+const compactCard = /(?<![\p{L}\p{N}])[1-9]\d{12,18}(?![\p{L}\p{N}])/gu
+const cardSpace = "[ \\u00a0\\u202f-]+"
+// Common group widths after the first four digits. Keep following expiry dates separate.
+const cardGroups = [
+  [4, 4, 4, 3],
+  [4, 4, 4],
+  [6, 5],
+  [6, 4],
+  [4, 5],
+  [4, 4, 1],
+]
+const groupedCards = cardGroups.map((widths) => {
+  const tail = widths.map((width) => `${cardSpace}\\d{${width}}`).join("")
+  return new RegExp(
+    `(?<![\\p{L}\\p{N}])[1-9]\\d{3}${tail}(?![\\p{L}\\p{N}])`,
+    "gu"
+  )
+})
 
 function validCard(value: string) {
-  const digits = value.replace(/[ -]/g, "")
+  const digits = value.replace(/\D/g, "")
   let sum = 0
   for (let index = digits.length - 1; index >= 0; index--) {
     const digit = Number(digits[index])
@@ -31,7 +48,7 @@ function validCard(value: string) {
 function findIPs(text: string): Range[] {
   const ranges: Range[] = []
   for (const match of text.matchAll(ipv4Pattern)) {
-    if (isIP(match[0])) {
+    if (isIPv4(match[0])) {
       ranges.push({
         start: match.index,
         end: match.index + match[0].length,
@@ -41,14 +58,14 @@ function findIPs(text: string): Range[] {
   }
   for (const match of text.matchAll(ipv6Candidate)) {
     const value = match[0].replace(/\.+$/, "")
+    const label = match[1] ?? ""
+    // Hex-only first groups can be part of a bare address such as fe80::1.
+    const offset = /^[a-f0-9]+:$/i.test(label) ? 0 : label.length
+    const address = value.slice(offset).split("%", 1)[0]!
     const next = text.slice(match.index + match[0].length)
-    if (
-      value.includes(":") &&
-      !/^[\p{L}\p{N}_]/u.test(next) &&
-      isIP(value.split("%", 1)[0]!)
-    ) {
+    if (!/^[\p{L}\p{N}_]/u.test(next) && isIPv6(address)) {
       ranges.push({
-        start: match.index,
+        start: match.index + offset,
         end: match.index + value.length,
         kind: "ip",
       })
@@ -92,13 +109,15 @@ const findRanges: Record<InformationType, (text: string) => Range[]> = {
     })),
   ip: findIPs,
   card: (text) =>
-    Array.from(text.matchAll(cardPattern))
-      .filter((match) => validCard(match[0]))
-      .map((match) => ({
-        start: match.index,
-        end: match.index + match[0].length,
-        kind: "card",
-      })),
+    [compactCard, ...groupedCards].flatMap((pattern) =>
+      Array.from(text.matchAll(pattern))
+        .filter((match) => validCard(match[0]))
+        .map((match) => ({
+          start: match.index,
+          end: match.index + match[0].length,
+          kind: "card",
+        }))
+    ),
 }
 
 export function redactText(

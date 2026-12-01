@@ -22,9 +22,8 @@ function setup() {
     redact: screen.getByRole<HTMLButtonElement>("button", {
       name: messages.redact,
     }),
-    copy: screen.getByRole<HTMLButtonElement>("button", {
-      name: messages.copy,
-    }),
+    copy: (name = messages.copy) =>
+      screen.getByRole<HTMLButtonElement>("button", { name }),
   }
 }
 
@@ -39,7 +38,7 @@ describe("Text Redactor", () => {
     vi.stubGlobal("navigator", { clipboard: { writeText } })
     const { source, output, redact, copy } = setup()
     expect(redact.disabled).toBe(true)
-    expect(copy.disabled).toBe(true)
+    expect(copy().disabled).toBe(true)
     fireEvent.click(screen.getByRole("button", { name: messages.example }))
     expect(source.value).toBe(messages.exampleText)
     expect(document.activeElement).toBe(source)
@@ -48,11 +47,16 @@ describe("Text Redactor", () => {
       "Contact [EMAIL] or [PHONE].\nThe request came from [IP ADDRESS]."
     )
     expect(screen.getByRole("status").textContent).toBe("Replacements (3)")
-    fireEvent.click(copy)
+    fireEvent.click(copy())
     await waitFor(() => expect(writeText).toHaveBeenCalledWith(output.value))
+    await waitFor(() => expect(copy(messages.copied)).toBeTruthy())
     fireEvent.change(source, { target: { value: "Updated demo@example.com" } })
     expect(output.value).toBe("")
-    expect(copy.disabled).toBe(true)
+    expect(copy().disabled).toBe(true)
+    fireEvent.click(redact)
+    expect(output.value).toBe("Updated [EMAIL]")
+    expect(copy().disabled).toBe(false)
+    expect(writeText).toHaveBeenCalledTimes(1)
   })
 
   it("supports literal-only redaction and reports no matches", () => {

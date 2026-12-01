@@ -328,6 +328,7 @@ catalog:
   jsqr: ^1.4.0
   jspdf: ^4.2.1
   knip: ^6.45.1
+  libphonenumber-js: 1.13.17
   lint-staged: ^17.6.1
   lucide-react: ^1.74.0
   lunar-typescript: 1.8.7
