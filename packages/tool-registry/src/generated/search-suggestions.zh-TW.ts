@@ -963,6 +963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "毛利率與加成率計算機",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "吉他和弦指法查詢",
     slug: "guitar-chord-finder",

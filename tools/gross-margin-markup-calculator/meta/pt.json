@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de margem bruta e markup",
+  "description": "Calcule o lucro bruto, a margem e o markup percentual a partir do custo unitário e do preço de venda. Encontre o preço de venda mínimo para atingir a margem ou o markup desejado."
+}

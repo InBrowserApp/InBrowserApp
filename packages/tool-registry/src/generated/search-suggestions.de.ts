@@ -963,6 +963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Gross Margin & Markup Calculator",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Gitarrenakkorde mit Griffbildern",
     slug: "guitar-chord-finder",

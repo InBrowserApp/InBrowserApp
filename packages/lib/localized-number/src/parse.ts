@@ -10,6 +10,10 @@ type ParseResult =
   | Readonly<{ kind: "invalid" }>
   | Readonly<{ kind: "valid"; value: number }>
 
+type DecimalTextResult =
+  | Exclude<ParseResult, { kind: "valid" }>
+  | Readonly<{ kind: "valid"; value: string }>
+
 type LocaleNumberSyntax = Readonly<{
   decimal: string
   digits: readonly (readonly [string, string])[]
@@ -180,7 +184,7 @@ function finiteNumber(normalized: string): number | undefined {
 function parseWithSyntax(
   raw: string,
   syntax: LocaleNumberSyntax
-): number | undefined {
+): string | undefined {
   let mantissa = normalizeLocalizedCharacters(raw, syntax)
   let exponent = ""
   const exponentIndex = mantissa.search(/[eE]/)
@@ -234,10 +238,10 @@ function parseWithSyntax(
 
   const fraction = fractionPart === undefined ? "" : `.${fractionPart}`
 
-  return finiteNumber(`${sign}${integer}${fraction}${exponent}`)
+  return `${sign}${integer}${fraction}${exponent}`
 }
 
-function parseNumber(raw: string, locale = "en"): ParseResult {
+function parseDecimalText(raw: string, locale = "en"): DecimalTextResult {
   const trimmed = raw.trim()
 
   if (trimmed.length === 0) {
@@ -245,15 +249,15 @@ function parseNumber(raw: string, locale = "en"): ParseResult {
   }
 
   if (ASCII_SCIENTIFIC_PATTERN.test(trimmed)) {
-    const value = finiteNumber(trimmed)
-
-    return value === undefined ? { kind: "invalid" } : { kind: "valid", value }
+    return finiteNumber(trimmed) === undefined
+      ? { kind: "invalid" }
+      : { kind: "valid", value: trimmed }
   }
 
   for (const syntax of localeSyntaxes(locale)) {
     const value = parseWithSyntax(trimmed, syntax)
 
-    if (value !== undefined) {
+    if (value !== undefined && finiteNumber(value) !== undefined) {
       return { kind: "valid", value }
     }
   }
@@ -261,4 +265,11 @@ function parseNumber(raw: string, locale = "en"): ParseResult {
   return { kind: "invalid" }
 }
 
-export { parseNumber }
+function parseNumber(raw: string, locale = "en"): ParseResult {
+  const result = parseDecimalText(raw, locale)
+  return result.kind === "valid"
+    ? { kind: "valid", value: Number(result.value) }
+    : result
+}
+
+export { parseDecimalText, parseNumber }

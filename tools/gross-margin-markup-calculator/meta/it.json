@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di margine lordo e ricarico",
+  "description": "Calcola l’utile lordo, il margine e il ricarico dal costo unitario e dal prezzo di vendita. Trova il prezzo di vendita minimo per raggiungere il margine o il ricarico desiderato."
+}

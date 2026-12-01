@@ -25181,6 +25181,44 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mermaid-previewer", "mermaid-to-image-converter"],
   },
   {
+    slug: "gross-margin-markup-calculator",
+    category: "misc",
+    icon: "chart-no-axes-column-increasing",
+    tags: ["gross margin", "markup", "gross profit", "selling price", "cost"],
+    locales: {
+      en: {
+        name: "Gross Margin & Markup Calculator",
+        description:
+          "Compare gross profit, margin, and markup from unit cost and selling price. Calculate the minimum selling price for a target gross margin or markup.",
+      },
+      ja: {
+        name: "粗利率・マークアップ率計算",
+        description:
+          "単位原価と販売価格から粗利益、粗利率、マークアップ率を比較し、目標の粗利率またはマークアップ率を満たす最低販売価格を計算します。",
+      },
+      ko: {
+        name: "마진율·마크업 계산기",
+        description:
+          "개당 원가와 판매가로 매출총이익, 마진율, 마크업률을 비교하고 목표 비율을 달성하는 최소 판매가를 계산합니다.",
+      },
+      "zh-CN": {
+        name: "毛利率与加价率计算器",
+        description:
+          "根据单位成本和售价比较毛利、毛利率及加价率，计算达到目标毛利率或加价率的最低售价。",
+      },
+      "zh-TW": {
+        name: "毛利率與加成率計算機",
+        description:
+          "根據單位成本和售價比較毛利、毛利率及加成率，計算達到目標毛利率或加成率的最低售價。",
+      },
+    },
+    relatedGroups: ["financial-calculators"],
+    relatedTools: [
+      "loan-amortization-calculator",
+      "compound-interest-calculator",
+    ],
+  },
+  {
     slug: "guitar-chord-finder",
     category: "music",
     icon: "guitar",
@@ -95491,6 +95529,44 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["text-diagram-preview"],
     relatedTools: ["mermaid-previewer", "mermaid-to-image-converter"],
+  },
+  "gross-margin-markup-calculator": {
+    slug: "gross-margin-markup-calculator",
+    category: "misc",
+    icon: "chart-no-axes-column-increasing",
+    tags: ["gross margin", "markup", "gross profit", "selling price", "cost"],
+    locales: {
+      en: {
+        name: "Gross Margin & Markup Calculator",
+        description:
+          "Compare gross profit, margin, and markup from unit cost and selling price. Calculate the minimum selling price for a target gross margin or markup.",
+      },
+      ja: {
+        name: "粗利率・マークアップ率計算",
+        description:
+          "単位原価と販売価格から粗利益、粗利率、マークアップ率を比較し、目標の粗利率またはマークアップ率を満たす最低販売価格を計算します。",
+      },
+      ko: {
+        name: "마진율·마크업 계산기",
+        description:
+          "개당 원가와 판매가로 매출총이익, 마진율, 마크업률을 비교하고 목표 비율을 달성하는 최소 판매가를 계산합니다.",
+      },
+      "zh-CN": {
+        name: "毛利率与加价率计算器",
+        description:
+          "根据单位成本和售价比较毛利、毛利率及加价率，计算达到目标毛利率或加价率的最低售价。",
+      },
+      "zh-TW": {
+        name: "毛利率與加成率計算機",
+        description:
+          "根據單位成本和售價比較毛利、毛利率及加成率，計算達到目標毛利率或加成率的最低售價。",
+      },
+    },
+    relatedGroups: ["financial-calculators"],
+    relatedTools: [
+      "loan-amortization-calculator",
+      "compound-interest-calculator",
+    ],
   },
   "guitar-chord-finder": {
     slug: "guitar-chord-finder",

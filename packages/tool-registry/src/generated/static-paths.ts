@@ -17666,6 +17666,26 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gross-margin-markup-calculator",
+    language: "en",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gross-margin-markup-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "guitar-chord-finder",
     language: "ar",
   },

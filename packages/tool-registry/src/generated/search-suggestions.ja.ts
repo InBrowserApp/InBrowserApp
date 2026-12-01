@@ -963,6 +963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "粗利率・マークアップ率計算",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "ギターコード検索",
     slug: "guitar-chord-finder",

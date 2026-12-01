@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator marży brutto i narzutu",
+  "description": "Oblicz zysk brutto, marżę i narzut na podstawie kosztu jednostkowego i ceny sprzedaży. Wyznacz minimalną cenę dla docelowej marży lub narzutu."
+}

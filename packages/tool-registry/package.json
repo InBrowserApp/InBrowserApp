@@ -199,6 +199,7 @@
     "@tool/gpx-track-trimmer": "workspace:*",
     "@tool/gpx-viewer": "workspace:*",
     "@tool/graphviz-dot-previewer": "workspace:*",
+    "@tool/gross-margin-markup-calculator": "workspace:*",
     "@tool/guitar-chord-finder": "workspace:*",
     "@tool/har-analyzer": "workspace:*",
     "@tool/har-sanitizer": "workspace:*",
