@@ -974,6 +974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ضاغط GIF",
+    slug: "gif-compressor",
+  },
+  {
+    category: "image",
     name: "أداة إنشاء GIF",
     slug: "gif-maker",
   },

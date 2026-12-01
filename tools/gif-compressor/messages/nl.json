@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Kies een GIF",
+  "changeFile": "Andere GIF kiezen",
+  "dropHint": "of sleep hier een GIF naartoe",
+  "method": "Compressie",
+  "lossless": "Verliesloos",
+  "balanced": "Gebalanceerd",
+  "smaller": "Kleiner bestand",
+  "losslessHelp": "Behoudt de originele kleuren en vereenvoudigt delen van het beeld die tussen frames gelijk blijven.",
+  "balancedHelp": "Gebruikt maximaal 128 kleuren voor een kleiner bestand.",
+  "smallerHelp": "Gebruikt maximaal 64 kleuren. Kleurovergangen kunnen minder vloeiend worden.",
+  "compress": "GIF comprimeren",
+  "working": "Comprimeren…",
+  "original": "Originele GIF",
+  "result": "Gecomprimeerde GIF",
+  "savings": "{percent} kleiner",
+  "noReduction": "De GIF is met deze instelling niet kleiner geworden. Probeer een andere instelling.",
+  "download": "GIF downloaden",
+  "invalid": "Kies een geldig GIF-bestand.",
+  "error": "Kan deze GIF niet comprimeren. Probeer een ander bestand."
+}

@@ -974,6 +974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "GIF 용량 줄이기",
+    slug: "gif-compressor",
+  },
+  {
+    category: "image",
     name: "GIF 만들기",
     slug: "gif-maker",
   },

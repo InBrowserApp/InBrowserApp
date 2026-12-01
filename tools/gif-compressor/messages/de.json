@@ -1,0 +1,21 @@
+{
+  "chooseFile": "GIF auswählen",
+  "changeFile": "GIF wechseln",
+  "dropHint": "oder ein GIF hierher ziehen",
+  "method": "Komprimierung",
+  "lossless": "Verlustfrei",
+  "balanced": "Ausgewogen",
+  "smaller": "Kleinere Datei",
+  "losslessHelp": "Behält die Originalfarben und vereinfacht wiederkehrende Bereiche zwischen Einzelbildern.",
+  "balancedHelp": "Verwendet bis zu 128 Farben, um die Datei zu verkleinern.",
+  "smallerHelp": "Verwendet bis zu 64 Farben für eine kleinere Datei. Farbverläufe können stufig wirken.",
+  "compress": "GIF komprimieren",
+  "working": "GIF wird komprimiert …",
+  "original": "Original-GIF",
+  "result": "Komprimiertes GIF",
+  "savings": "{percent} kleiner",
+  "noReduction": "Mit dieser Einstellung wurde das GIF nicht kleiner. Probiere eine andere Einstellung.",
+  "download": "GIF herunterladen",
+  "invalid": "Wähle eine gültige GIF-Datei aus.",
+  "error": "Das GIF lässt sich nicht komprimieren. Versuche es mit einer anderen Datei."
+}

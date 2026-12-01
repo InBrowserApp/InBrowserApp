@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg en GIF-fil",
+  "changeFile": "Bytt GIF-fil",
+  "dropHint": "eller slipp en GIF-fil her",
+  "method": "Komprimering",
+  "lossless": "Tapsfri",
+  "balanced": "Balansert",
+  "smaller": "Mindre fil",
+  "losslessHelp": "Beholder originalfargene og forenkler områder som er like i flere bilderuter.",
+  "balancedHelp": "Bruker opptil 128 farger for å redusere filstørrelsen.",
+  "smallerHelp": "Bruker opptil 64 farger. Fargeovergangene kan bli mindre jevne.",
+  "compress": "Komprimer GIF",
+  "working": "Komprimerer…",
+  "original": "Original GIF",
+  "result": "Komprimert GIF",
+  "savings": "{percent} mindre",
+  "noReduction": "GIF-en ble ikke mindre med denne innstillingen. Prøv en annen.",
+  "download": "Last ned GIF",
+  "invalid": "Velg en gyldig GIF-fil.",
+  "error": "Kunne ikke komprimere GIF-en. Prøv en annen fil."
+}

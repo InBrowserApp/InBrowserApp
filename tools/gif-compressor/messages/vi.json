@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn GIF",
+  "changeFile": "Đổi GIF",
+  "dropHint": "hoặc thả GIF vào đây",
+  "method": "Mức nén",
+  "lossless": "Không mất dữ liệu",
+  "balanced": "Cân bằng",
+  "smaller": "Tệp nhỏ hơn",
+  "losslessHelp": "Giữ nguyên màu gốc và tối ưu vùng ảnh lặp lại giữa các khung hình.",
+  "balancedHelp": "Dùng tối đa 128 màu để giảm dung lượng tệp.",
+  "smallerHelp": "Dùng tối đa 64 màu để tệp nhỏ hơn. Vùng chuyển màu có thể kém mượt.",
+  "compress": "Nén GIF",
+  "working": "Đang nén…",
+  "original": "GIF gốc",
+  "result": "GIF đã nén",
+  "savings": "Giảm {percent} dung lượng",
+  "noReduction": "Mức nén này không làm tệp GIF nhỏ hơn. Hãy thử mức khác.",
+  "download": "Tải GIF xuống",
+  "invalid": "Hãy chọn tệp GIF hợp lệ.",
+  "error": "Không thể nén ảnh GIF này. Hãy thử tệp khác."
+}

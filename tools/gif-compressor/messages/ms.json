@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih GIF",
+  "changeFile": "Tukar GIF",
+  "dropHint": "atau lepaskan GIF di sini",
+  "method": "Pemampatan",
+  "lossless": "Tanpa kehilangan kualiti",
+  "balanced": "Seimbang",
+  "smaller": "Fail lebih kecil",
+  "losslessHelp": "Kekalkan warna asal dan ringkaskan kawasan yang berulang antara bingkai.",
+  "balancedHelp": "Gunakan sehingga 128 warna untuk mengecilkan fail.",
+  "smallerHelp": "Gunakan sehingga 64 warna untuk fail yang lebih kecil. Peralihan warna mungkin kurang lancar.",
+  "compress": "Mampatkan GIF",
+  "working": "Memampatkan…",
+  "original": "GIF asal",
+  "result": "GIF yang dimampatkan",
+  "savings": "{percent} lebih kecil",
+  "noReduction": "Tetapan ini tidak mengecilkan fail GIF. Cuba tetapan lain.",
+  "download": "Muat turun GIF",
+  "invalid": "Pilih fail GIF yang sah.",
+  "error": "GIF ini tidak dapat dimampatkan. Cuba fail lain."
+}
