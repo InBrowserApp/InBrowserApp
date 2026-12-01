@@ -1,0 +1,4 @@
+{
+  "name": "px、rem、em 单位转换器",
+  "description": "双向转换 CSS 的 px、rem 和 em 单位。编辑任意数值，设置根字体大小和参考字体大小，然后复制带 CSS 单位的结果。"
+}

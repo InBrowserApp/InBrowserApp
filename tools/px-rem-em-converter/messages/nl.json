@@ -1,0 +1,15 @@
+{
+  "conversion": "CSS-waarden",
+  "editAny": "Wijzig een van de velden om de andere twee bij te werken.",
+  "settings": "Basislettergroottes",
+  "root": "Lettergrootte van het hoofdelement (px)",
+  "rootHint": "Bepaalt de grootte van 1 rem.",
+  "reference": "Basislettergrootte voor em (px)",
+  "referenceHint": "Gebruik de lettergrootte waarop em in je CSS is gebaseerd.",
+  "copy": "{unit} kopiëren",
+  "copied": "Gekopieerd",
+  "rootError": "Voer een lettergrootte van meer dan nul in voor het hoofdelement.",
+  "referenceError": "Voer voor em een basislettergrootte van meer dan nul in.",
+  "valueError": "Voer een eindig getal in als CSS-lengte.",
+  "rangeError": "Probeer een kleinere waarde of een grotere basislettergrootte."
+}

@@ -1,0 +1,15 @@
+{
+  "conversion": "CSS değerleri",
+  "editAny": "Diğer iki alanı güncellemek için herhangi bir alanı düzenleyin.",
+  "settings": "Referans yazı boyutları",
+  "root": "Kök öğenin yazı boyutu (px)",
+  "rootHint": "1 rem değerinin kaç piksel olduğunu belirler.",
+  "reference": "EM referans yazı boyutu (px)",
+  "referenceHint": "CSS kodunuzda em biriminin bağlı olduğu yazı boyutunu kullanın.",
+  "copy": "{unit} değerini kopyala",
+  "copied": "Kopyalandı",
+  "rootError": "Kök öğe için sıfırdan büyük bir yazı boyutu girin.",
+  "referenceError": "em için sıfırdan büyük bir referans yazı boyutu girin.",
+  "valueError": "Sonlu bir CSS uzunluk değeri girin.",
+  "rangeError": "Daha küçük bir değer veya daha büyük bir referans yazı boyutu deneyin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ chuyển đổi px, rem và em",
+  "description": "Chuyển đổi hai chiều giữa px, rem và em trong CSS. Sửa bất kỳ giá trị nào, đặt cỡ chữ gốc và cỡ chữ tham chiếu, rồi sao chép kết quả dưới dạng độ dài CSS."
+}

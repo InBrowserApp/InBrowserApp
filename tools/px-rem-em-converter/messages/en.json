@@ -1,0 +1,15 @@
+{
+  "conversion": "CSS values",
+  "editAny": "Edit any field to update the other two.",
+  "settings": "Reference font sizes",
+  "root": "Root font size (px)",
+  "rootHint": "Sets the size of 1 rem.",
+  "reference": "EM reference font size (px)",
+  "referenceHint": "Use the font size that em is relative to in your CSS.",
+  "copy": "Copy {unit}",
+  "copied": "Copied",
+  "rootError": "Enter a root font size greater than zero.",
+  "referenceError": "Enter an em reference font size greater than zero.",
+  "valueError": "Enter a finite CSS length.",
+  "rangeError": "Try a smaller value or a larger reference font size."
+}

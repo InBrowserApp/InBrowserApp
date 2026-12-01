@@ -1,0 +1,15 @@
+{
+  "conversion": "CSS-värden",
+  "editAny": "Ändra ett valfritt fält för att uppdatera de två andra.",
+  "settings": "Teckenstorlekar för omvandling",
+  "root": "Rotelementets teckenstorlek (px)",
+  "rootHint": "Bestämmer storleken på 1 rem.",
+  "reference": "Referensstorlek för em (px)",
+  "referenceHint": "Använd den teckenstorlek som em utgår från i din CSS.",
+  "copy": "Kopiera i {unit}",
+  "copied": "Kopierat",
+  "rootError": "Ange en teckenstorlek större än noll för rotelementet.",
+  "referenceError": "Ange en referensstorlek för em som är större än noll.",
+  "valueError": "Ange ett ändligt CSS-längdvärde.",
+  "rangeError": "Prova ett mindre värde eller en större teckenstorlek som referens."
+}

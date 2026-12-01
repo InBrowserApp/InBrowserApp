@@ -1,0 +1,15 @@
+{
+  "conversion": "Wartości CSS",
+  "editAny": "Zmień dowolne pole, aby przeliczyć pozostałe dwa.",
+  "settings": "Rozmiary czcionki do przeliczeń",
+  "root": "Rozmiar czcionki elementu głównego (px)",
+  "rootHint": "Określa, ile pikseli odpowiada 1 rem.",
+  "reference": "Referencyjny rozmiar czcionki dla em (px)",
+  "referenceHint": "Użyj rozmiaru czcionki, względem którego obliczasz em w swoim CSS.",
+  "copy": "Kopiuj {unit}",
+  "copied": "Skopiowano",
+  "rootError": "Podaj rozmiar czcionki elementu głównego większy od zera.",
+  "referenceError": "Podaj referencyjny rozmiar czcionki dla em większy od zera.",
+  "valueError": "Wpisz długość CSS o skończonej wartości.",
+  "rangeError": "Spróbuj użyć mniejszej wartości lub większego referencyjnego rozmiaru czcionki."
+}

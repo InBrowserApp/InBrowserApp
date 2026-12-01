@@ -1,0 +1,4 @@
+{
+  "name": "PX, REM and EM Converter",
+  "description": "Convert CSS px, rem, and em in either direction. Edit any value, set the root and reference font sizes, and copy the result as a CSS length."
+}

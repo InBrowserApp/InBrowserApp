@@ -1,0 +1,15 @@
+{
+  "conversion": "CSS 값",
+  "editAny": "아무 입력란이나 수정하면 나머지 두 값이 업데이트됩니다.",
+  "settings": "기준 글꼴 크기",
+  "root": "루트 글꼴 크기 (px)",
+  "rootHint": "1 rem의 크기를 정합니다.",
+  "reference": "em 기준 글꼴 크기 (px)",
+  "referenceHint": "CSS에서 em이 기준으로 삼는 글꼴 크기를 사용하세요.",
+  "copy": "{unit} 복사",
+  "copied": "복사됨",
+  "rootError": "0보다 큰 루트 글꼴 크기를 입력하세요.",
+  "referenceError": "0보다 큰 em 기준 글꼴 크기를 입력하세요.",
+  "valueError": "유한한 CSS 길이 값을 입력하세요.",
+  "rangeError": "더 작은 값이나 더 큰 기준 글꼴 크기를 사용하세요."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore di PX, REM ed EM",
+  "description": "Converti tra le unità CSS px, rem ed em. Modifica un valore qualsiasi, imposta le dimensioni del font alla radice e di riferimento e copia il risultato come lunghezza CSS."
+}

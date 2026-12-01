@@ -1,0 +1,15 @@
+{
+  "conversion": "Nilai CSS",
+  "editAny": "Ubah satu isian untuk memperbarui dua isian lainnya.",
+  "settings": "Ukuran font acuan",
+  "root": "Ukuran font elemen akar (px)",
+  "rootHint": "Menentukan ukuran 1 rem.",
+  "reference": "Ukuran font acuan untuk em (px)",
+  "referenceHint": "Gunakan ukuran font yang menjadi acuan em dalam CSS Anda.",
+  "copy": "Salin dalam {unit}",
+  "copied": "Disalin",
+  "rootError": "Masukkan ukuran font elemen akar yang lebih besar dari nol.",
+  "referenceError": "Masukkan ukuran font acuan untuk em yang lebih besar dari nol.",
+  "valueError": "Masukkan nilai panjang CSS berupa angka berhingga.",
+  "rangeError": "Coba nilai yang lebih kecil atau ukuran font acuan yang lebih besar."
+}

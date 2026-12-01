@@ -2093,6 +2093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "web",
+    name: "Конвертер PX, REM и EM",
+    slug: "px-rem-em-converter",
+  },
+  {
     category: "image",
     name: "Генератор QR-кодов",
     slug: "qr-code-generator",

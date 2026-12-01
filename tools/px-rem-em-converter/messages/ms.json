@@ -1,0 +1,15 @@
+{
+  "conversion": "Nilai CSS",
+  "editAny": "Sunting mana-mana medan untuk mengemas kini dua nilai yang lain.",
+  "settings": "Saiz fon rujukan",
+  "root": "Saiz fon akar (px)",
+  "rootHint": "Menetapkan saiz 1 rem.",
+  "reference": "Saiz fon rujukan em (px)",
+  "referenceHint": "Gunakan saiz fon yang menjadi rujukan em dalam CSS anda.",
+  "copy": "Salin {unit}",
+  "copied": "Disalin",
+  "rootError": "Masukkan saiz fon akar yang lebih besar daripada sifar.",
+  "referenceError": "Masukkan saiz fon rujukan em yang lebih besar daripada sifar.",
+  "valueError": "Masukkan nilai panjang CSS yang terhingga.",
+  "rangeError": "Cuba nilai yang lebih kecil atau saiz fon rujukan yang lebih besar."
+}

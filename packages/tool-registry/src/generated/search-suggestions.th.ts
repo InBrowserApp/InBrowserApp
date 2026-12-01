@@ -2093,6 +2093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "web",
+    name: "ตัวแปลงหน่วย PX, REM และ EM",
+    slug: "px-rem-em-converter",
+  },
+  {
     category: "image",
     name: "ตัวสร้าง QR Code",
     slug: "qr-code-generator",

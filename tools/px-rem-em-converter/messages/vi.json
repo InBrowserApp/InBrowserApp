@@ -1,0 +1,15 @@
+{
+  "conversion": "Giá trị CSS",
+  "editAny": "Sửa bất kỳ ô nào để cập nhật hai giá trị còn lại.",
+  "settings": "Cỡ chữ tham chiếu",
+  "root": "Cỡ chữ gốc (px)",
+  "rootHint": "Xác định kích thước của 1 rem.",
+  "reference": "Cỡ chữ tham chiếu cho em (px)",
+  "referenceHint": "Dùng cỡ chữ mà em tham chiếu đến trong CSS của bạn.",
+  "copy": "Sao chép {unit}",
+  "copied": "Đã sao chép",
+  "rootError": "Nhập cỡ chữ gốc lớn hơn không.",
+  "referenceError": "Nhập cỡ chữ tham chiếu cho em lớn hơn không.",
+  "valueError": "Nhập độ dài CSS hữu hạn.",
+  "rangeError": "Hãy thử giá trị nhỏ hơn hoặc cỡ chữ tham chiếu lớn hơn."
+}

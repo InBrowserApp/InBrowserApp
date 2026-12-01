@@ -1,0 +1,15 @@
+{
+  "conversion": "Valori CSS",
+  "editAny": "Modifica un campo qualsiasi per aggiornare gli altri due.",
+  "settings": "Dimensioni dei font di riferimento",
+  "root": "Dimensione del font alla radice (px)",
+  "rootHint": "Determina quanto vale 1 rem.",
+  "reference": "Dimensione del font di riferimento per em (px)",
+  "referenceHint": "Usa la dimensione del font a cui è relativo em nel tuo CSS.",
+  "copy": "Copia {unit}",
+  "copied": "Copiato",
+  "rootError": "Inserisci una dimensione del font alla radice maggiore di zero.",
+  "referenceError": "Inserisci una dimensione del font di riferimento per em maggiore di zero.",
+  "valueError": "Inserisci una lunghezza CSS con un valore finito.",
+  "rangeError": "Prova un valore più piccolo o una dimensione del font di riferimento più grande."
+}
