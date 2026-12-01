@@ -20,12 +20,11 @@ describe("OpenAPI documentation viewer", () => {
     screen.getByRole("heading", { name: "Bookshop API" })
     const endpoint = screen.getByRole("region", {
       name: "GET /books",
-      exact: true,
     })
     fireEvent.click(
       within(endpoint).getByRole("button", { name: "Book", hidden: true })
     )
-    screen.getByRole("heading", { name: "Book", exact: true })
+    screen.getByRole("heading", { name: "Book" })
     const search = screen.getByRole("searchbox")
     fireEvent.change(search, { target: { value: "get id" } })
     expect(screen.queryByRole("button", { name: /list books/i })).toBeNull()
