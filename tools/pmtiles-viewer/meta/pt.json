@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de PMTiles",
+  "description": "Abra mapas PMTiles v3 locais no navegador. Visualize blocos raster e vetoriais, alterne camadas e consulte a cobertura sem carregar o arquivo inteiro."
+}

@@ -39470,6 +39470,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pmtiles-viewer",
+    language: "ar",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "de",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "en",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "es",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "fr",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "he",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "hi",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "id",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "it",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "ja",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "ko",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "ms",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "nl",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "no",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "pl",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "pt",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "ru",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "sv",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "th",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "tr",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "vi",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "png-optimizer",
     language: "ar",
   },

@@ -436,6 +436,7 @@
     "@tool/photo-gps-map": "workspace:*",
     "@tool/placeholder-image-generator": "workspace:*",
     "@tool/ply-viewer": "workspace:*",
+    "@tool/pmtiles-viewer": "workspace:*",
     "@tool/png-optimizer": "workspace:*",
     "@tool/polygon-area-perimeter-calculator": "workspace:*",
     "@tool/port-number-lookup": "workspace:*",

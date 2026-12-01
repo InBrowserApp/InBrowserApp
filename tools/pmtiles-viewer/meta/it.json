@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore PMTiles",
+  "description": "Apri mappe PMTiles v3 locali nel browser. Visualizza tile raster e vettoriali, mostra o nascondi i layer e controlla la copertura senza caricare l’intero archivio."
+}
