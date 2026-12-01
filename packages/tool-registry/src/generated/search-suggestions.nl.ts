@@ -1089,6 +1089,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX-tijdstempels corrigeren",
+    slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
     name: "Converter van GPX naar CSV",
     slug: "gpx-to-csv-converter",
   },

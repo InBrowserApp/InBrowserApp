@@ -274,6 +274,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gltf-viewer": () => import("@tool/gltf-viewer/page"),
   "gpu-information": () => import("@tool/gpu-information/page"),
   "gpx-kml-converter": () => import("@tool/gpx-kml-converter/page"),
+  "gpx-time-shifter": () => import("@tool/gpx-time-shifter/page"),
   "gpx-to-csv-converter": () => import("@tool/gpx-to-csv-converter/page"),
   "gpx-to-geojson-converter": () =>
     import("@tool/gpx-to-geojson-converter/page"),

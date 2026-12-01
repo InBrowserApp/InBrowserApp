@@ -1,0 +1,4 @@
+{
+  "name": "Correction des horodatages GPX",
+  "description": "Corrigez les horodatages d’une trace GPX en appliquant un décalage ou en définissant le premier horodatage en UTC. Vérifiez les heures corrigées et téléchargez le GPX dans votre navigateur."
+}

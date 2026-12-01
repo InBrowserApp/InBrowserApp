@@ -1089,6 +1089,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX トラックの時刻補正",
+    slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
     name: "GPX から CSV への変換",
     slug: "gpx-to-csv-converter",
   },

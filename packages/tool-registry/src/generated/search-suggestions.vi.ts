@@ -1089,6 +1089,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Điều chỉnh thời gian vệt đường GPX",
+    slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
     name: "Trình chuyển đổi GPX sang CSV",
     slug: "gpx-to-csv-converter",
   },

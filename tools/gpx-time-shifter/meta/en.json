@@ -1,0 +1,4 @@
+{
+  "name": "GPX Time Shifter",
+  "description": "Correct GPX track timestamps by applying a time offset or setting the first time in UTC. Preview the adjusted times and download your GPX locally."
+}

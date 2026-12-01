@@ -19966,6 +19966,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gpx-time-shifter",
+    language: "ar",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "de",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "en",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "es",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "fr",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "he",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "hi",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "id",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "it",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "ja",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "ko",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "ms",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "nl",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "no",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "pl",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "pt",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "ru",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "sv",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "th",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "tr",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "vi",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "zh-CN",
+  },
+  {
+    slug: "gpx-time-shifter",
+    language: "zh-TW",
+  },
+  {
     slug: "gpx-to-csv-converter",
     language: "ar",
   },

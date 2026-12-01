@@ -1089,6 +1089,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Corretor de horários GPX",
+    slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
     name: "Conversor de GPX para CSV",
     slug: "gpx-to-csv-converter",
   },

@@ -28511,6 +28511,132 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["gpx-viewer", "kml-geojson-converter", "gpx-track-trimmer"],
   },
   {
+    slug: "gpx-time-shifter",
+    category: "geo",
+    secondaryCategories: ["time"],
+    icon: "clock3",
+    tags: ["gpx", "gps", "track", "timestamp", "time shift", "offset", "utc"],
+    locales: {
+      ar: {
+        name: "تصحيح توقيت مسارات GPX",
+        description:
+          "صحّح الطوابع الزمنية في مسارات GPX بإزاحتها زمنيًا أو بتعيين أول طابع زمني بتوقيت UTC. عاين الأوقات المصحّحة ونزّل ملف GPX من متصفحك.",
+      },
+      de: {
+        name: "GPX-Zeitstempel korrigieren",
+        description:
+          "Korrigiere Zeitstempel eines GPX-Tracks mit einem Zeitversatz oder setze den ersten Zeitstempel in UTC. Prüfe die angepassten Zeiten und lade die GPX-Datei im Browser herunter.",
+      },
+      en: {
+        name: "GPX Time Shifter",
+        description:
+          "Correct GPX track timestamps by applying a time offset or setting the first time in UTC. Preview the adjusted times and download your GPX locally.",
+      },
+      es: {
+        name: "Corrector de marcas de tiempo GPX",
+        description:
+          "Corrige las marcas de tiempo de un trayecto GPX aplicando un desfase o fijando la primera hora en UTC. Previsualiza los cambios y descarga el GPX en tu navegador.",
+      },
+      fr: {
+        name: "Correction des horodatages GPX",
+        description:
+          "Corrigez les horodatages d’une trace GPX en appliquant un décalage ou en définissant le premier horodatage en UTC. Vérifiez les heures corrigées et téléchargez le GPX dans votre navigateur.",
+      },
+      he: {
+        name: "תיקון זמני מסלול GPX",
+        description:
+          "תקנו חותמות זמן במסלול GPX באמצעות הזזה לפי הפרש זמן או קביעת הזמן הראשון לפי UTC. בדקו את הזמנים המתוקנים והורידו את קובץ ה־GPX מהדפדפן.",
+      },
+      hi: {
+        name: "GPX ट्रैक का समय सुधारें",
+        description:
+          "समय का अंतर लागू करके या पहला समय UTC में तय करके GPX ट्रैक के टाइमस्टैम्प सुधारें। बदले हुए समय का पूर्वावलोकन देखें और GPX ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Koreksi Waktu GPX",
+        description:
+          "Koreksi cap waktu jejak GPX dengan menggeser waktu atau menetapkan waktu pertama dalam UTC. Lihat pratinjau waktu yang dikoreksi dan unduh GPX di browser.",
+      },
+      it: {
+        name: "Correzione di data e ora GPX",
+        description:
+          "Correggi data e ora di una traccia GPX applicando uno scarto temporale o impostando la prima data e ora in UTC. Controlla i valori corretti e scarica il GPX nel browser.",
+      },
+      ja: {
+        name: "GPX トラックの時刻補正",
+        description:
+          "時間差を指定するか、先頭の UTC 時刻を設定して GPX トラックのタイムスタンプを補正します。補正結果を確認し、ブラウザーから GPX をダウンロードできます。",
+      },
+      ko: {
+        name: "GPX 트랙 시간 보정",
+        description:
+          "시간 차이를 적용하거나 첫 시각을 UTC로 지정해 GPX 트랙의 타임스탬프를 보정하세요. 보정한 시각을 미리 보고 브라우저에서 GPX를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengalih Masa Trek GPX",
+        description:
+          "Betulkan cap masa trek GPX dengan ofset masa atau tetapkan masa pertama dalam UTC. Pratonton masa yang dibetulkan dan muat turun GPX secara setempat.",
+      },
+      nl: {
+        name: "GPX-tijdstempels corrigeren",
+        description:
+          "Corrigeer tijdstempels in GPX-tracks met een tijdsverschuiving of geef het eerste tijdstempel in UTC op. Bekijk de aangepaste tijden en download het GPX-bestand in je browser.",
+      },
+      no: {
+        name: "Korriger tidsstempler i GPX",
+        description:
+          "Korriger tidsstemplene i et GPX-spor ved å forskyve dem eller angi det første tidspunktet i UTC. Se de korrigerte tidene og last ned GPX-filen i nettleseren.",
+      },
+      pl: {
+        name: "Korekta znaczników czasu GPX",
+        description:
+          "Skoryguj znaczniki czasu śladu GPX, przesuwając je o podany czas lub ustawiając pierwszy znacznik w UTC. Sprawdź podgląd i pobierz poprawiony GPX w przeglądarce.",
+      },
+      pt: {
+        name: "Corretor de horários GPX",
+        description:
+          "Corrija os horários de uma trilha GPX aplicando um deslocamento de tempo ou definindo o primeiro horário em UTC. Confira a prévia e baixe o GPX no navegador.",
+      },
+      ru: {
+        name: "Коррекция времени GPX",
+        description:
+          "Исправьте метки времени в треке GPX, сдвинув их на заданную величину или указав первое время в UTC. Проверьте исправленное время и скачайте GPX в браузере.",
+      },
+      sv: {
+        name: "Korrigera GPX-tidsstämplar",
+        description:
+          "Korrigera tidsstämplar i GPX-spår med en tidsförskjutning eller genom att ange den första tiden i UTC. Granska tiderna och ladda ned GPX-filen i webbläsaren.",
+      },
+      th: {
+        name: "ปรับเวลาแทร็ก GPX",
+        description:
+          "แก้เวลาในแทร็ก GPX ด้วยค่าเลื่อนเวลาหรือกำหนดเวลาแรกเป็น UTC ดูตัวอย่างเวลาที่แก้แล้วและดาวน์โหลด GPX ในเครื่อง",
+      },
+      tr: {
+        name: "GPX Zaman Düzeltici",
+        description:
+          "Bir zaman farkı uygulayarak veya ilk zamanı UTC olarak belirleyerek GPX izi zaman damgalarını düzeltin. Düzeltilen zamanları önizleyin ve GPX dosyanızı tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Điều chỉnh thời gian vệt đường GPX",
+        description:
+          "Sửa dấu thời gian vệt đường GPX bằng độ lệch thời gian hoặc đặt thời gian đầu tiên theo UTC. Xem trước thời gian đã sửa và tải GPX trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "GPX 轨迹时间校正",
+        description:
+          "通过时间偏移或设置第一个 UTC 时间来校正 GPX 轨迹时间戳。在浏览器中预览校正后的时间并下载 GPX。",
+      },
+      "zh-TW": {
+        name: "GPX 軌跡時間校正",
+        description:
+          "透過時間偏移或設定第一個 UTC 時間來校正 GPX 軌跡時間戳記。在瀏覽器中預覽校正後的時間並下載 GPX。",
+      },
+    },
+    relatedGroups: ["gpx-track-editing"],
+    relatedTools: ["gpx-viewer", "gpx-to-csv-converter", "gpx-track-trimmer"],
+  },
+  {
     slug: "gpx-to-csv-converter",
     category: "geo",
     secondaryCategories: ["spreadsheet"],
@@ -109598,6 +109724,132 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geospatial-conversion", "gpx-track-editing"],
     relatedTools: ["gpx-viewer", "kml-geojson-converter", "gpx-track-trimmer"],
+  },
+  "gpx-time-shifter": {
+    slug: "gpx-time-shifter",
+    category: "geo",
+    secondaryCategories: ["time"],
+    icon: "clock3",
+    tags: ["gpx", "gps", "track", "timestamp", "time shift", "offset", "utc"],
+    locales: {
+      ar: {
+        name: "تصحيح توقيت مسارات GPX",
+        description:
+          "صحّح الطوابع الزمنية في مسارات GPX بإزاحتها زمنيًا أو بتعيين أول طابع زمني بتوقيت UTC. عاين الأوقات المصحّحة ونزّل ملف GPX من متصفحك.",
+      },
+      de: {
+        name: "GPX-Zeitstempel korrigieren",
+        description:
+          "Korrigiere Zeitstempel eines GPX-Tracks mit einem Zeitversatz oder setze den ersten Zeitstempel in UTC. Prüfe die angepassten Zeiten und lade die GPX-Datei im Browser herunter.",
+      },
+      en: {
+        name: "GPX Time Shifter",
+        description:
+          "Correct GPX track timestamps by applying a time offset or setting the first time in UTC. Preview the adjusted times and download your GPX locally.",
+      },
+      es: {
+        name: "Corrector de marcas de tiempo GPX",
+        description:
+          "Corrige las marcas de tiempo de un trayecto GPX aplicando un desfase o fijando la primera hora en UTC. Previsualiza los cambios y descarga el GPX en tu navegador.",
+      },
+      fr: {
+        name: "Correction des horodatages GPX",
+        description:
+          "Corrigez les horodatages d’une trace GPX en appliquant un décalage ou en définissant le premier horodatage en UTC. Vérifiez les heures corrigées et téléchargez le GPX dans votre navigateur.",
+      },
+      he: {
+        name: "תיקון זמני מסלול GPX",
+        description:
+          "תקנו חותמות זמן במסלול GPX באמצעות הזזה לפי הפרש זמן או קביעת הזמן הראשון לפי UTC. בדקו את הזמנים המתוקנים והורידו את קובץ ה־GPX מהדפדפן.",
+      },
+      hi: {
+        name: "GPX ट्रैक का समय सुधारें",
+        description:
+          "समय का अंतर लागू करके या पहला समय UTC में तय करके GPX ट्रैक के टाइमस्टैम्प सुधारें। बदले हुए समय का पूर्वावलोकन देखें और GPX ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Koreksi Waktu GPX",
+        description:
+          "Koreksi cap waktu jejak GPX dengan menggeser waktu atau menetapkan waktu pertama dalam UTC. Lihat pratinjau waktu yang dikoreksi dan unduh GPX di browser.",
+      },
+      it: {
+        name: "Correzione di data e ora GPX",
+        description:
+          "Correggi data e ora di una traccia GPX applicando uno scarto temporale o impostando la prima data e ora in UTC. Controlla i valori corretti e scarica il GPX nel browser.",
+      },
+      ja: {
+        name: "GPX トラックの時刻補正",
+        description:
+          "時間差を指定するか、先頭の UTC 時刻を設定して GPX トラックのタイムスタンプを補正します。補正結果を確認し、ブラウザーから GPX をダウンロードできます。",
+      },
+      ko: {
+        name: "GPX 트랙 시간 보정",
+        description:
+          "시간 차이를 적용하거나 첫 시각을 UTC로 지정해 GPX 트랙의 타임스탬프를 보정하세요. 보정한 시각을 미리 보고 브라우저에서 GPX를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengalih Masa Trek GPX",
+        description:
+          "Betulkan cap masa trek GPX dengan ofset masa atau tetapkan masa pertama dalam UTC. Pratonton masa yang dibetulkan dan muat turun GPX secara setempat.",
+      },
+      nl: {
+        name: "GPX-tijdstempels corrigeren",
+        description:
+          "Corrigeer tijdstempels in GPX-tracks met een tijdsverschuiving of geef het eerste tijdstempel in UTC op. Bekijk de aangepaste tijden en download het GPX-bestand in je browser.",
+      },
+      no: {
+        name: "Korriger tidsstempler i GPX",
+        description:
+          "Korriger tidsstemplene i et GPX-spor ved å forskyve dem eller angi det første tidspunktet i UTC. Se de korrigerte tidene og last ned GPX-filen i nettleseren.",
+      },
+      pl: {
+        name: "Korekta znaczników czasu GPX",
+        description:
+          "Skoryguj znaczniki czasu śladu GPX, przesuwając je o podany czas lub ustawiając pierwszy znacznik w UTC. Sprawdź podgląd i pobierz poprawiony GPX w przeglądarce.",
+      },
+      pt: {
+        name: "Corretor de horários GPX",
+        description:
+          "Corrija os horários de uma trilha GPX aplicando um deslocamento de tempo ou definindo o primeiro horário em UTC. Confira a prévia e baixe o GPX no navegador.",
+      },
+      ru: {
+        name: "Коррекция времени GPX",
+        description:
+          "Исправьте метки времени в треке GPX, сдвинув их на заданную величину или указав первое время в UTC. Проверьте исправленное время и скачайте GPX в браузере.",
+      },
+      sv: {
+        name: "Korrigera GPX-tidsstämplar",
+        description:
+          "Korrigera tidsstämplar i GPX-spår med en tidsförskjutning eller genom att ange den första tiden i UTC. Granska tiderna och ladda ned GPX-filen i webbläsaren.",
+      },
+      th: {
+        name: "ปรับเวลาแทร็ก GPX",
+        description:
+          "แก้เวลาในแทร็ก GPX ด้วยค่าเลื่อนเวลาหรือกำหนดเวลาแรกเป็น UTC ดูตัวอย่างเวลาที่แก้แล้วและดาวน์โหลด GPX ในเครื่อง",
+      },
+      tr: {
+        name: "GPX Zaman Düzeltici",
+        description:
+          "Bir zaman farkı uygulayarak veya ilk zamanı UTC olarak belirleyerek GPX izi zaman damgalarını düzeltin. Düzeltilen zamanları önizleyin ve GPX dosyanızı tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Điều chỉnh thời gian vệt đường GPX",
+        description:
+          "Sửa dấu thời gian vệt đường GPX bằng độ lệch thời gian hoặc đặt thời gian đầu tiên theo UTC. Xem trước thời gian đã sửa và tải GPX trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "GPX 轨迹时间校正",
+        description:
+          "通过时间偏移或设置第一个 UTC 时间来校正 GPX 轨迹时间戳。在浏览器中预览校正后的时间并下载 GPX。",
+      },
+      "zh-TW": {
+        name: "GPX 軌跡時間校正",
+        description:
+          "透過時間偏移或設定第一個 UTC 時間來校正 GPX 軌跡時間戳記。在瀏覽器中預覽校正後的時間並下載 GPX。",
+      },
+    },
+    relatedGroups: ["gpx-track-editing"],
+    relatedTools: ["gpx-viewer", "gpx-to-csv-converter", "gpx-track-trimmer"],
   },
   "gpx-to-csv-converter": {
     slug: "gpx-to-csv-converter",

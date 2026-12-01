@@ -1,0 +1,4 @@
+{
+  "name": "GPX-tijdstempels corrigeren",
+  "description": "Corrigeer tijdstempels in GPX-tracks met een tijdsverschuiving of geef het eerste tijdstempel in UTC op. Bekijk de aangepaste tijden en download het GPX-bestand in je browser."
+}
