@@ -36,7 +36,8 @@ export async function withLoadedPdf<T>(
 export async function renderPdfScan(
   page: PDFPageProxy,
   canvas: HTMLCanvasElement,
-  signal: AbortSignal
+  signal: AbortSignal,
+  { includeAnnotations = false } = {}
 ) {
   signal.throwIfAborted()
   const base = page.getViewport({ scale: 1 })
@@ -52,7 +53,9 @@ export async function renderPdfScan(
   const render = page.render({
     canvas,
     viewport,
-    annotationMode: AnnotationMode.DISABLE,
+    annotationMode: includeAnnotations
+      ? AnnotationMode.ENABLE
+      : AnnotationMode.DISABLE,
   })
   const cancel = () => render.cancel()
   signal.addEventListener("abort", cancel, { once: true })

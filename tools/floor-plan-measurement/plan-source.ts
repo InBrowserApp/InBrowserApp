@@ -1,4 +1,4 @@
-export type PlanImage = { blob: Blob; width: number; height: number }
+type PlanImage = { blob: Blob; width: number; height: number }
 
 export type PlanSource = {
   pageCount: number
@@ -37,7 +37,9 @@ async function openPdf(file: File, signal: AbortSignal): Promise<PlanSource> {
       async renderPage(number, renderSignal) {
         const page = await pdf.getPage(number)
         const canvas = document.createElement("canvas")
-        await renderPdfScan(page, canvas, renderSignal)
+        await renderPdfScan(page, canvas, renderSignal, {
+          includeAnnotations: true,
+        })
         const blob = await new Promise<Blob | null>((resolve) => {
           canvas.toBlob(resolve, "image/png")
         })
@@ -69,7 +71,9 @@ export async function openPlan(
   }
   const blob =
     file ??
-    (await fetch(new URL("./sample.png", import.meta.url), { signal })).blob()
-  const image = await readImage(await blob, signal)
+    (await fetch(new URL("./sample.png", import.meta.url), { signal }).then(
+      (response) => response.blob()
+    ))
+  const image = await readImage(blob, signal)
   return { pageCount: 1, renderPage: async () => image }
 }

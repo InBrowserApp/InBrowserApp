@@ -2,15 +2,15 @@ import { useEffect, useId, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { ScanLine, ZoomIn, ZoomOut } from "@workspace/ui/icons"
 import type { Point } from "@workspace/ui/lib/planar-measurement"
-import type { PointerEvent, ReactNode } from "react"
+import type { PointerEvent, ReactNode, Ref } from "react"
 
 const initialView = { x: 0, y: 0, zoom: 1 }
-const arrows = {
+const arrows: Partial<Record<string, Point>> = {
   ArrowLeft: [-1, 0],
   ArrowRight: [1, 0],
   ArrowUp: [0, -1],
   ArrowDown: [0, 1],
-} as const
+}
 
 export function MeasurementViewport({
   viewBox,
@@ -19,6 +19,7 @@ export function MeasurementViewport({
   overlay,
   closed = false,
   points,
+  previewRef,
   onPoint,
 }: {
   viewBox: readonly [number, number, number, number]
@@ -33,6 +34,7 @@ export function MeasurementViewport({
   overlay?: ReactNode
   closed?: boolean
   points: Point[]
+  previewRef?: Ref<SVGSVGElement>
   onPoint: (point: Point, scale: number) => void
 }) {
   const [view, setView] = useState(initialView)
@@ -151,6 +153,7 @@ export function MeasurementViewport({
         </Button>
       </div>
       <svg
+        ref={previewRef}
         role="region"
         aria-label={m.preview}
         aria-describedby={keyboard}
@@ -166,20 +169,21 @@ export function MeasurementViewport({
           if (drag.current?.id === event.pointerId) drag.current = null
         }}
         onKeyDown={(event) => {
-          if (event.key === "Enter") {
-            event.preventDefault()
-            onPoint(center, event.currentTarget.getScreenCTM()?.a ?? 1)
-          } else if (event.key in arrows) {
-            event.preventDefault()
-            const [dx, dy] = arrows[event.key as keyof typeof arrows]
-            const scale = event.currentTarget.getScreenCTM()?.a ?? 1
-            const step = 8 / scale
-            setView((previous) => ({
-              ...previous,
-              x: previous.x + dx * (event.shiftKey ? width * 0.08 : step),
-              y: previous.y + dy * (event.shiftKey ? height * 0.08 : step),
-            }))
+          const direction = arrows[event.key]
+          if (!direction && event.key !== "Enter") return
+          event.preventDefault()
+          const scale = event.currentTarget.getScreenCTM()?.a ?? 1
+          if (!direction) {
+            onPoint(center, scale)
+            return
           }
+          const [dx, dy] = direction
+          const step = 8 / scale
+          setView((previous) => ({
+            ...previous,
+            x: previous.x + dx * (event.shiftKey ? width * 0.08 : step),
+            y: previous.y + dy * (event.shiftKey ? height * 0.08 : step),
+          }))
         }}
       >
         {artwork}

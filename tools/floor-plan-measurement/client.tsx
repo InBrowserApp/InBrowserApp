@@ -11,6 +11,11 @@ import type English from "./messages/en.json"
 
 type LocaleProps = { messages: typeof English; lang: string }
 type Input = { id: number; file?: File }
+type PageImage = { url: string; width: number; height: number }
+type PageSelection = {
+  request: { page: number }
+  image?: PageImage | null
+}
 
 function Loading({ label }: { label: string }) {
   return (
@@ -35,33 +40,38 @@ function PlanSheets({
   messages: m,
   lang,
 }: LocaleProps & { plan: PlanSource; sample: boolean }) {
-  const [page, setPage] = useState(1)
+  const [selection, select] = useState<PageSelection>({
+    request: { page: 1 },
+  })
   const [sheets, setSheets] = useState<Record<number, SheetState>>({})
-  const [loaded, setLoaded] = useState<{
-    page: number
-    image?: { url: string; width: number; height: number }
-  }>()
+  const { request, image } = selection
+  const { page } = request
   const sheetId = useId()
   const number = new Intl.NumberFormat(lang)
 
   useEffect(() => {
     const controller = new AbortController()
     let url: string | undefined
-    void plan.renderPage(page, controller.signal).then(
-      ({ blob, width, height }) => {
+    void plan
+      .renderPage(request.page, controller.signal)
+      .catch(() => null)
+      .then((rendered) => {
         if (controller.signal.aborted) return
-        url = URL.createObjectURL(blob)
-        setLoaded({ page, image: { url, width, height } })
-      },
-      () => {
-        if (!controller.signal.aborted) setLoaded({ page })
-      }
-    )
+        let image: PageImage | null = null
+        if (rendered) {
+          const { blob, width, height } = rendered
+          url = URL.createObjectURL(blob)
+          image = { url, width, height }
+        }
+        select((current) =>
+          current.request === request ? { request, image } : current
+        )
+      })
     return () => {
       controller.abort()
       if (url) URL.revokeObjectURL(url)
     }
-  }, [plan, page])
+  }, [plan, request])
 
   return (
     <>
@@ -73,10 +83,9 @@ function PlanSheets({
           <select
             id={sheetId}
             value={page}
-            onChange={(event) => {
-              setLoaded(undefined)
-              setPage(Number(event.currentTarget.value))
-            }}
+            onChange={(event) =>
+              select({ request: { page: Number(event.currentTarget.value) } })
+            }
             className="h-11 rounded-lg border bg-background px-3 text-sm"
           >
             {Array.from({ length: plan.pageCount }, (_, index) => (
@@ -87,12 +96,12 @@ function PlanSheets({
           </select>
         </div>
       )}
-      {loaded?.page !== page ? (
+      {image === undefined ? (
         <Loading label={m.rendering} />
-      ) : loaded.image ? (
+      ) : image ? (
         <FloorMeasurement
           key={page}
-          image={loaded.image}
+          image={image}
           sample={sample}
           messages={m}
           lang={lang}
@@ -115,14 +124,11 @@ function PlanSession({ file, messages, lang }: LocaleProps & { file?: File }) {
   const [plan, setPlan] = useState<PlanSource | null>()
   useEffect(() => {
     const controller = new AbortController()
-    void openPlan(file, controller.signal).then(
-      (source) => {
+    void openPlan(file, controller.signal)
+      .catch(() => null)
+      .then((source) => {
         if (!controller.signal.aborted) setPlan(source)
-      },
-      () => {
-        if (!controller.signal.aborted) setPlan(null)
-      }
-    )
+      })
     return () => controller.abort()
   }, [file])
   if (plan === undefined) return <Loading label={messages.reading} />
