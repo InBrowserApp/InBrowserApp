@@ -1,0 +1,4 @@
+{
+  "name": "Work Hours Calculator",
+  "description": "Calculate daily and weekly work hours from clock-in times, clock-out times, and unpaid breaks. Get decimal hours and download your timesheet as CSV."
+}

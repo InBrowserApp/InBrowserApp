@@ -1,0 +1,18 @@
+{
+  "timesheet": "Folha de ponto semanal",
+  "example": "Carregar exemplo",
+  "clear": "Limpar semana",
+  "day": "Dia",
+  "start": "Entrada",
+  "end": "Saída",
+  "breakMinutes": "Pausa não paga (min)",
+  "worked": "Horas trabalhadas",
+  "nextDay": "Dia seguinte",
+  "missingTime": "Informe os horários de entrada e saída.",
+  "invalidBreak": "Informe a duração da pausa em minutos inteiros.",
+  "breakTooLong": "A pausa é mais longa que o turno.",
+  "weeklyTotal": "Total da semana",
+  "decimalHours": "Horas decimais",
+  "pendingTotal": "Preencha ou corrija as linhas marcadas para ver o total da semana.",
+  "download": "Baixar CSV"
+}

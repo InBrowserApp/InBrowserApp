@@ -1,0 +1,18 @@
+{
+  "timesheet": "Weekly timesheet",
+  "example": "Load example",
+  "clear": "Clear week",
+  "day": "Day",
+  "start": "Start time",
+  "end": "End time",
+  "breakMinutes": "Unpaid break (min)",
+  "worked": "Hours worked",
+  "nextDay": "Next day",
+  "missingTime": "Enter both a start and an end time.",
+  "invalidBreak": "Enter a whole number of minutes for the break.",
+  "breakTooLong": "The break is longer than the shift.",
+  "weeklyTotal": "Weekly total",
+  "decimalHours": "Decimal hours",
+  "pendingTotal": "Complete or correct the highlighted rows to see the weekly total.",
+  "download": "Download CSV"
+}

@@ -1,0 +1,18 @@
+{
+  "timesheet": "週間勤務表",
+  "example": "例を読み込む",
+  "clear": "1週間を消去",
+  "day": "曜日",
+  "start": "出勤時刻",
+  "end": "退勤時刻",
+  "breakMinutes": "無給休憩（分）",
+  "worked": "勤務時間",
+  "nextDay": "翌日",
+  "missingTime": "出勤時刻と退勤時刻の両方を入力してください。",
+  "invalidBreak": "休憩時間は整数の分数で入力してください。",
+  "breakTooLong": "休憩時間が勤務時間を超えています。",
+  "weeklyTotal": "週間合計",
+  "decimalHours": "小数表示の時間",
+  "pendingTotal": "週間合計を表示するには、強調表示された行を入力または修正してください。",
+  "download": "CSVをダウンロード"
+}

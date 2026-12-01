@@ -2523,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wkt-geojson-converter",
   },
   {
+    category: "time",
+    name: "Arbetstidskalkylator",
+    slug: "work-hours-calculator",
+  },
+  {
     category: "document",
     name: "Konverterare från WPS till PDF",
     slug: "wps-to-pdf-converter",

@@ -1,0 +1,18 @@
+{
+  "timesheet": "Rekod waktu kerja mingguan",
+  "example": "Gunakan contoh",
+  "clear": "Kosongkan rekod minggu ini",
+  "day": "Hari",
+  "start": "Waktu masuk",
+  "end": "Waktu keluar",
+  "breakMinutes": "Rehat tanpa bayaran (min)",
+  "worked": "Jam bekerja",
+  "nextDay": "Hari berikutnya",
+  "missingTime": "Masukkan kedua-dua waktu masuk dan waktu keluar.",
+  "invalidBreak": "Masukkan bilangan minit rehat dalam nombor bulat.",
+  "breakTooLong": "Tempoh rehat melebihi tempoh syif.",
+  "weeklyTotal": "Jumlah mingguan",
+  "decimalHours": "Jam dalam perpuluhan",
+  "pendingTotal": "Lengkapkan atau betulkan baris yang ditandakan untuk melihat jumlah mingguan.",
+  "download": "Muat turun CSV"
+}

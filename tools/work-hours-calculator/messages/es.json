@@ -1,0 +1,18 @@
+{
+  "timesheet": "Registro semanal de horas",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar semana",
+  "day": "Día",
+  "start": "Entrada",
+  "end": "Salida",
+  "breakMinutes": "Pausa no pagada (min)",
+  "worked": "Horas trabajadas",
+  "nextDay": "Día siguiente",
+  "missingTime": "Introduce las horas de entrada y de salida.",
+  "invalidBreak": "Introduce la duración de la pausa en minutos enteros.",
+  "breakTooLong": "La pausa dura más que el turno.",
+  "weeklyTotal": "Total semanal",
+  "decimalHours": "Horas decimales",
+  "pendingTotal": "Completa o corrige las filas marcadas para ver el total semanal.",
+  "download": "Descargar CSV"
+}

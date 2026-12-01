@@ -1,0 +1,18 @@
+{
+  "timesheet": "Registro orario settimanale",
+  "example": "Carica esempio",
+  "clear": "Azzera settimana",
+  "day": "Giorno",
+  "start": "Entrata",
+  "end": "Uscita",
+  "breakMinutes": "Pausa non pagata (min)",
+  "worked": "Ore lavorate",
+  "nextDay": "Giorno dopo",
+  "missingTime": "Inserisci gli orari di entrata e di uscita.",
+  "invalidBreak": "Inserisci la durata della pausa in minuti interi.",
+  "breakTooLong": "La pausa è più lunga del turno.",
+  "weeklyTotal": "Totale settimanale",
+  "decimalHours": "Ore decimali",
+  "pendingTotal": "Completa o correggi le righe evidenziate per vedere il totale settimanale.",
+  "download": "Scarica CSV"
+}

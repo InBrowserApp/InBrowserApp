@@ -46370,6 +46370,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "work-hours-calculator",
+    language: "ar",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "de",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "en",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "es",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "fr",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "he",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "hi",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "id",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "it",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "ja",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "ko",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "ms",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "nl",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "no",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "pl",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "pt",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "ru",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "sv",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "th",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "tr",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "vi",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "work-hours-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wps-to-pdf-converter",
     language: "ar",
   },

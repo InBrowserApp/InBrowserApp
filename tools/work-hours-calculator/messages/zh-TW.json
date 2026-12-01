@@ -1,0 +1,18 @@
+{
+  "timesheet": "每週工時表",
+  "example": "載入範例",
+  "clear": "清空本週",
+  "day": "日期",
+  "start": "上班時間",
+  "end": "下班時間",
+  "breakMinutes": "無薪休息（分鐘）",
+  "worked": "工作時數",
+  "nextDay": "隔日",
+  "missingTime": "請同時輸入上班和下班時間。",
+  "invalidBreak": "請輸入整數分鐘的休息時間。",
+  "breakTooLong": "休息時間超過班次時長。",
+  "weeklyTotal": "本週合計",
+  "decimalHours": "小數工時",
+  "pendingTotal": "請填寫或更正標示的列，以查看每週合計。",
+  "download": "下載 CSV"
+}

@@ -1,0 +1,18 @@
+{
+  "timesheet": "Tidrapport för veckan",
+  "example": "Ladda exempel",
+  "clear": "Rensa veckan",
+  "day": "Dag",
+  "start": "Starttid",
+  "end": "Sluttid",
+  "breakMinutes": "Obetald rast (min)",
+  "worked": "Arbetstid",
+  "nextDay": "Nästa dag",
+  "missingTime": "Ange både starttid och sluttid.",
+  "invalidBreak": "Ange rastens längd i hela minuter.",
+  "breakTooLong": "Rasten är längre än arbetspasset.",
+  "weeklyTotal": "Veckans total",
+  "decimalHours": "Timmar i decimalform",
+  "pendingTotal": "Fyll i eller rätta de markerade raderna för att se veckans total.",
+  "download": "Ladda ner CSV"
+}

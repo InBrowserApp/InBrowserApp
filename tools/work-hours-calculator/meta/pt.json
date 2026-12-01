@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de horas trabalhadas",
+  "description": "Calcule as horas trabalhadas por dia e por semana com os horários de entrada e saída e as pausas não remuneradas. Veja o total em horas decimais e baixe a folha de ponto em CSV."
+}

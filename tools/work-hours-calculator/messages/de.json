@@ -1,0 +1,18 @@
+{
+  "timesheet": "Wochenstundenzettel",
+  "example": "Beispiel laden",
+  "clear": "Woche leeren",
+  "day": "Tag",
+  "start": "Beginn",
+  "end": "Ende",
+  "breakMinutes": "Unbezahlte Pause (Min.)",
+  "worked": "Arbeitszeit",
+  "nextDay": "Folgetag",
+  "missingTime": "Geben Sie Beginn und Ende ein.",
+  "invalidBreak": "Geben Sie die Pausendauer in ganzen Minuten ein.",
+  "breakTooLong": "Die Pause dauert länger als die Schicht.",
+  "weeklyTotal": "Wochensumme",
+  "decimalHours": "Dezimalstunden",
+  "pendingTotal": "Vervollständigen oder korrigieren Sie die markierten Zeilen, um die Wochensumme zu sehen.",
+  "download": "CSV herunterladen"
+}

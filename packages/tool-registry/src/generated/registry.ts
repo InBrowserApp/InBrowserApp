@@ -65658,6 +65658,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geojson-viewer", "geojson-validator"],
   },
   {
+    slug: "work-hours-calculator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "work hours",
+      "timesheet",
+      "time card",
+      "shift",
+      "break",
+      "decimal hours",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ساعات العمل",
+        description:
+          "احسب ساعات عملك اليومية والأسبوعية من أوقات بدء العمل وانتهائه بعد خصم الاستراحات غير المدفوعة. اعرض الساعات بصيغة عشرية ونزّل سجل الدوام بصيغة CSV.",
+      },
+      de: {
+        name: "Arbeitszeitrechner",
+        description:
+          "Berechnen Sie Ihre tägliche und wöchentliche Arbeitszeit aus Beginn, Ende und unbezahlten Pausen. Sehen Sie die Dezimalstunden und laden Sie den Stundenzettel als CSV herunter.",
+      },
+      en: {
+        name: "Work Hours Calculator",
+        description:
+          "Calculate daily and weekly work hours from clock-in times, clock-out times, and unpaid breaks. Get decimal hours and download your timesheet as CSV.",
+      },
+      es: {
+        name: "Calculadora de horas trabajadas",
+        description:
+          "Calcula las horas trabajadas por día y por semana a partir de las horas de entrada y salida y de las pausas no pagadas. Consulta las horas en formato decimal y descarga el registro en CSV.",
+      },
+      fr: {
+        name: "Calculateur d’heures de travail",
+        description:
+          "Calculez vos heures de travail par jour et par semaine à partir des heures d’arrivée, de départ et des pauses non rémunérées. Affichez le total en heures décimales et exportez le relevé en CSV.",
+      },
+      he: {
+        name: "מחשבון שעות עבודה",
+        description:
+          "חשבו שעות עבודה ליום ולשבוע לפי שעות הכניסה והיציאה, בניכוי הפסקות ללא תשלום. הציגו שעות בפורמט עשרוני והורידו דוח נוכחות כקובץ CSV.",
+      },
+      hi: {
+        name: "काम के घंटों का कैलकुलेटर",
+        description:
+          "काम शुरू और खत्म करने का समय दर्ज करें और बिना वेतन वाले ब्रेक घटाकर रोज़ और हफ़्ते के कुल घंटे निकालें। घंटे दशमलव में देखें और टाइमशीट CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Jam Kerja",
+        description:
+          "Hitung jam kerja harian dan mingguan dari jam masuk, jam pulang, dan waktu istirahat tanpa upah. Lihat hasil dalam jam desimal dan unduh lembar waktu kerja sebagai CSV.",
+      },
+      it: {
+        name: "Calcolatore di ore lavorate",
+        description:
+          "Calcola le ore lavorate al giorno e alla settimana dagli orari di entrata e uscita e dalle pause non retribuite. Ottieni il totale in ore decimali e scarica il registro in CSV.",
+      },
+      ja: {
+        name: "勤務時間計算ツール",
+        description:
+          "出勤・退勤時刻と無給の休憩時間から日別・週別の勤務時間を計算します。小数表示を確認し、勤務表をCSVでダウンロードできます。",
+      },
+      ko: {
+        name: "근무시간 계산기",
+        description:
+          "출퇴근 시각과 무급 휴게시간으로 일별·주간 근무시간을 계산합니다. 시간을 소수로 확인하고 근무시간표를 CSV로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Jam Bekerja",
+        description:
+          "Kira jam bekerja harian dan mingguan berdasarkan waktu masuk, waktu keluar dan rehat tanpa bayaran. Lihat jam dalam perpuluhan dan muat turun rekod waktu kerja sebagai CSV.",
+      },
+      nl: {
+        name: "Werkurencalculator",
+        description:
+          "Bereken je gewerkte uren per dag en per week met begin- en eindtijden en onbetaalde pauzes. Bekijk je uren in decimalen en download je urenstaat als CSV.",
+      },
+      no: {
+        name: "Kalkulator for arbeidstid",
+        description:
+          "Regn ut arbeidstiden per dag og uke ut fra starttid, sluttid og ubetalte pauser. Se timene i desimalform og last ned timelisten som CSV.",
+      },
+      pl: {
+        name: "Kalkulator czasu pracy",
+        description:
+          "Oblicz dzienny i tygodniowy czas pracy na podstawie godzin rozpoczęcia i zakończenia zmian oraz niepłatnych przerw. Sprawdź wynik w godzinach dziesiętnych i pobierz kartę czasu pracy w formacie CSV.",
+      },
+      pt: {
+        name: "Calculadora de horas trabalhadas",
+        description:
+          "Calcule as horas trabalhadas por dia e por semana com os horários de entrada e saída e as pausas não remuneradas. Veja o total em horas decimais e baixe a folha de ponto em CSV.",
+      },
+      ru: {
+        name: "Калькулятор рабочего времени",
+        description:
+          "Рассчитайте рабочие часы за день и неделю по времени начала и окончания смен и длительности неоплачиваемых перерывов. Получите результат в десятичных часах и скачайте табель в CSV.",
+      },
+      sv: {
+        name: "Arbetstidskalkylator",
+        description:
+          "Räkna ut arbetstiden per dag och vecka utifrån starttid, sluttid och obetalda raster. Se timmar i decimalform och ladda ner tidrapporten som CSV.",
+      },
+      th: {
+        name: "เครื่องคำนวณชั่วโมงทำงาน",
+        description:
+          "คำนวณชั่วโมงทำงานรายวันและรายสัปดาห์จากเวลาเข้างาน เวลาออกงาน และเวลาพักที่ไม่ได้รับค่าจ้าง ดูผลเป็นชั่วโมงทศนิยมและดาวน์โหลดตารางบันทึกเวลาทำงานเป็นไฟล์ CSV",
+      },
+      tr: {
+        name: "Çalışma Saati Hesaplayıcı",
+        description:
+          "İşe başlama ve bitiş saatlerinden ücretsiz molaları çıkararak günlük ve haftalık çalışma sürenizi hesaplayın. Saatleri ondalık biçimde görün ve çalışma çizelgenizi CSV olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tính giờ làm việc",
+        description:
+          "Tính giờ làm theo ngày và theo tuần từ giờ vào, giờ ra và thời gian nghỉ không lương. Xem kết quả theo giờ thập phân và tải bảng chấm công dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "每周工时计算器",
+        description:
+          "根据上下班时间和无薪休息计算每日及每周工时，查看小数工时并下载 CSV 工时表。",
+      },
+      "zh-TW": {
+        name: "每週工時計算機",
+        description:
+          "根據上下班時間和無薪休息計算每日及每週工時，查看小數工時並下載 CSV 工時表。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: ["time-diff-calculator", "business-days-calculator"],
+  },
+  {
     slug: "wps-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -133026,6 +133158,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geojson-data"],
     relatedTools: ["geojson-viewer", "geojson-validator"],
+  },
+  "work-hours-calculator": {
+    slug: "work-hours-calculator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "work hours",
+      "timesheet",
+      "time card",
+      "shift",
+      "break",
+      "decimal hours",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ساعات العمل",
+        description:
+          "احسب ساعات عملك اليومية والأسبوعية من أوقات بدء العمل وانتهائه بعد خصم الاستراحات غير المدفوعة. اعرض الساعات بصيغة عشرية ونزّل سجل الدوام بصيغة CSV.",
+      },
+      de: {
+        name: "Arbeitszeitrechner",
+        description:
+          "Berechnen Sie Ihre tägliche und wöchentliche Arbeitszeit aus Beginn, Ende und unbezahlten Pausen. Sehen Sie die Dezimalstunden und laden Sie den Stundenzettel als CSV herunter.",
+      },
+      en: {
+        name: "Work Hours Calculator",
+        description:
+          "Calculate daily and weekly work hours from clock-in times, clock-out times, and unpaid breaks. Get decimal hours and download your timesheet as CSV.",
+      },
+      es: {
+        name: "Calculadora de horas trabajadas",
+        description:
+          "Calcula las horas trabajadas por día y por semana a partir de las horas de entrada y salida y de las pausas no pagadas. Consulta las horas en formato decimal y descarga el registro en CSV.",
+      },
+      fr: {
+        name: "Calculateur d’heures de travail",
+        description:
+          "Calculez vos heures de travail par jour et par semaine à partir des heures d’arrivée, de départ et des pauses non rémunérées. Affichez le total en heures décimales et exportez le relevé en CSV.",
+      },
+      he: {
+        name: "מחשבון שעות עבודה",
+        description:
+          "חשבו שעות עבודה ליום ולשבוע לפי שעות הכניסה והיציאה, בניכוי הפסקות ללא תשלום. הציגו שעות בפורמט עשרוני והורידו דוח נוכחות כקובץ CSV.",
+      },
+      hi: {
+        name: "काम के घंटों का कैलकुलेटर",
+        description:
+          "काम शुरू और खत्म करने का समय दर्ज करें और बिना वेतन वाले ब्रेक घटाकर रोज़ और हफ़्ते के कुल घंटे निकालें। घंटे दशमलव में देखें और टाइमशीट CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Jam Kerja",
+        description:
+          "Hitung jam kerja harian dan mingguan dari jam masuk, jam pulang, dan waktu istirahat tanpa upah. Lihat hasil dalam jam desimal dan unduh lembar waktu kerja sebagai CSV.",
+      },
+      it: {
+        name: "Calcolatore di ore lavorate",
+        description:
+          "Calcola le ore lavorate al giorno e alla settimana dagli orari di entrata e uscita e dalle pause non retribuite. Ottieni il totale in ore decimali e scarica il registro in CSV.",
+      },
+      ja: {
+        name: "勤務時間計算ツール",
+        description:
+          "出勤・退勤時刻と無給の休憩時間から日別・週別の勤務時間を計算します。小数表示を確認し、勤務表をCSVでダウンロードできます。",
+      },
+      ko: {
+        name: "근무시간 계산기",
+        description:
+          "출퇴근 시각과 무급 휴게시간으로 일별·주간 근무시간을 계산합니다. 시간을 소수로 확인하고 근무시간표를 CSV로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Jam Bekerja",
+        description:
+          "Kira jam bekerja harian dan mingguan berdasarkan waktu masuk, waktu keluar dan rehat tanpa bayaran. Lihat jam dalam perpuluhan dan muat turun rekod waktu kerja sebagai CSV.",
+      },
+      nl: {
+        name: "Werkurencalculator",
+        description:
+          "Bereken je gewerkte uren per dag en per week met begin- en eindtijden en onbetaalde pauzes. Bekijk je uren in decimalen en download je urenstaat als CSV.",
+      },
+      no: {
+        name: "Kalkulator for arbeidstid",
+        description:
+          "Regn ut arbeidstiden per dag og uke ut fra starttid, sluttid og ubetalte pauser. Se timene i desimalform og last ned timelisten som CSV.",
+      },
+      pl: {
+        name: "Kalkulator czasu pracy",
+        description:
+          "Oblicz dzienny i tygodniowy czas pracy na podstawie godzin rozpoczęcia i zakończenia zmian oraz niepłatnych przerw. Sprawdź wynik w godzinach dziesiętnych i pobierz kartę czasu pracy w formacie CSV.",
+      },
+      pt: {
+        name: "Calculadora de horas trabalhadas",
+        description:
+          "Calcule as horas trabalhadas por dia e por semana com os horários de entrada e saída e as pausas não remuneradas. Veja o total em horas decimais e baixe a folha de ponto em CSV.",
+      },
+      ru: {
+        name: "Калькулятор рабочего времени",
+        description:
+          "Рассчитайте рабочие часы за день и неделю по времени начала и окончания смен и длительности неоплачиваемых перерывов. Получите результат в десятичных часах и скачайте табель в CSV.",
+      },
+      sv: {
+        name: "Arbetstidskalkylator",
+        description:
+          "Räkna ut arbetstiden per dag och vecka utifrån starttid, sluttid och obetalda raster. Se timmar i decimalform och ladda ner tidrapporten som CSV.",
+      },
+      th: {
+        name: "เครื่องคำนวณชั่วโมงทำงาน",
+        description:
+          "คำนวณชั่วโมงทำงานรายวันและรายสัปดาห์จากเวลาเข้างาน เวลาออกงาน และเวลาพักที่ไม่ได้รับค่าจ้าง ดูผลเป็นชั่วโมงทศนิยมและดาวน์โหลดตารางบันทึกเวลาทำงานเป็นไฟล์ CSV",
+      },
+      tr: {
+        name: "Çalışma Saati Hesaplayıcı",
+        description:
+          "İşe başlama ve bitiş saatlerinden ücretsiz molaları çıkararak günlük ve haftalık çalışma sürenizi hesaplayın. Saatleri ondalık biçimde görün ve çalışma çizelgenizi CSV olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tính giờ làm việc",
+        description:
+          "Tính giờ làm theo ngày và theo tuần từ giờ vào, giờ ra và thời gian nghỉ không lương. Xem kết quả theo giờ thập phân và tải bảng chấm công dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "每周工时计算器",
+        description:
+          "根据上下班时间和无薪休息计算每日及每周工时，查看小数工时并下载 CSV 工时表。",
+      },
+      "zh-TW": {
+        name: "每週工時計算機",
+        description:
+          "根據上下班時間和無薪休息計算每日及每週工時，查看小數工時並下載 CSV 工時表。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: ["time-diff-calculator", "business-days-calculator"],
   },
   "wps-to-pdf-converter": {
     slug: "wps-to-pdf-converter",
