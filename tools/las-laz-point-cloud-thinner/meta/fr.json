@@ -1,0 +1,4 @@
+{
+  "name": "Sous-échantillonnage de nuages de points LAS et LAZ",
+  "description": "Réduisez le nombre de points des nuages LiDAR LAS et LAZ en conservant un point tous les N points ou un point par voxel. Exportez un fichier LAS avec les coordonnées et attributs d’origine."
+}

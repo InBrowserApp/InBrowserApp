@@ -1589,6 +1589,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Sous-échantillonnage de nuages de points LAS et LAZ",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "Visionneuse de nuages de points LAS et LAZ",
     slug: "las-laz-viewer",
   },

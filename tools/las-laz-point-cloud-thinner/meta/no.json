@@ -1,0 +1,4 @@
+{
+  "name": "Tynn ut LAS- og LAZ-punktskyer",
+  "description": "Reduser antallet punkter i LAS- og LAZ-punktskyer fra LiDAR. Behold hvert N-te punkt eller ett punkt per voksel, og eksporter en LAS-fil med opprinnelige koordinater og egenskaper."
+}

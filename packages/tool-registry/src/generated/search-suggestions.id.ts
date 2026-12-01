@@ -1589,6 +1589,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Penjarangan Awan Titik LAS dan LAZ",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "Penampil Awan Titik LAS & LAZ",
     slug: "las-laz-viewer",
   },

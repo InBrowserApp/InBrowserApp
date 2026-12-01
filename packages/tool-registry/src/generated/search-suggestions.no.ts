@@ -1589,6 +1589,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Tynn ut LAS- og LAZ-punktskyer",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "LAS- og LAZ-viser for punktskyer",
     slug: "las-laz-viewer",
   },

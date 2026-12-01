@@ -1,0 +1,4 @@
+{
+  "name": "LAS ve LAZ Nokta Bulutu Seyreltici",
+  "description": "LAS ve LAZ LiDAR nokta bulutlarını her N’inci noktayı veya voksel başına bir noktayı tutarak seyreltin. Özgün koordinatları ve öznitelikleri koruyan bir LAS dosyası oluşturun."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "LAS & LAZ Point Cloud Thinner",
+  "description": "Downsample LAS and LAZ LiDAR point clouds by keeping every Nth point or one point per voxel. Export a LAS file with the original coordinates and attributes."
+}

@@ -29166,6 +29166,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "las-laz-point-cloud-thinner",
+    language: "ar",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "de",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "en",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "es",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "fr",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "he",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "hi",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "id",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "it",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "ja",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "ko",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "ms",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "nl",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "no",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "pl",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "pt",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "ru",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "sv",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "th",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "tr",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "vi",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "zh-CN",
+  },
+  {
+    slug: "las-laz-point-cloud-thinner",
+    language: "zh-TW",
+  },
+  {
     slug: "las-laz-viewer",
     language: "ar",
   },

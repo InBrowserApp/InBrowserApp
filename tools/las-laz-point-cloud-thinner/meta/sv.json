@@ -1,0 +1,4 @@
+{
+  "name": "Glesa ut LAS- och LAZ-punktmoln",
+  "description": "Minska antalet punkter i LAS- och LAZ-punktmoln från LiDAR. Behåll var N:e punkt eller en punkt per voxel och exportera en LAS-fil med ursprungliga koordinater och attribut."
+}

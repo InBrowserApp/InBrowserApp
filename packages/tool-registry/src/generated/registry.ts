@@ -41419,6 +41419,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["docker-compose-validator", "yaml-to-json-converter"],
   },
   {
+    slug: "las-laz-point-cloud-thinner",
+    category: "geo",
+    secondaryCategories: ["3d-cad"],
+    icon: "box",
+    tags: [
+      "las",
+      "laz",
+      "lidar",
+      "point cloud",
+      "downsample",
+      "decimate",
+      "voxel",
+    ],
+    locales: {
+      ar: {
+        name: "تقليل كثافة السحب النقطية LAS وLAZ",
+        description:
+          "قلّل كثافة سحب LiDAR النقطية بصيغتي LAS وLAZ بأخذ نقطة كل عدد محدّد من النقاط أو نقطة واحدة لكل فوكسل. صدّر ملف LAS يحتفظ بالإحداثيات والسمات الأصلية.",
+      },
+      de: {
+        name: "LAS- und LAZ-Punktwolken ausdünnen",
+        description:
+          "Dünne LAS- und LAZ-Punktwolken aus LiDAR-Daten aus. Behalte jeden N-ten Punkt oder einen Punkt pro Voxel und exportiere eine LAS-Datei mit ursprünglichen Koordinaten und Attributen.",
+      },
+      en: {
+        name: "LAS & LAZ Point Cloud Thinner",
+        description:
+          "Downsample LAS and LAZ LiDAR point clouds by keeping every Nth point or one point per voxel. Export a LAS file with the original coordinates and attributes.",
+      },
+      es: {
+        name: "Reductor de nubes de puntos LAS y LAZ",
+        description:
+          "Reduce nubes de puntos LiDAR LAS y LAZ conservando uno de cada N puntos o un punto por vóxel. Exporta un LAS con las coordenadas y los atributos originales.",
+      },
+      fr: {
+        name: "Sous-échantillonnage de nuages de points LAS et LAZ",
+        description:
+          "Réduisez le nombre de points des nuages LiDAR LAS et LAZ en conservant un point tous les N points ou un point par voxel. Exportez un fichier LAS avec les coordonnées et attributs d’origine.",
+      },
+      he: {
+        name: "דילול ענני נקודות LAS ו־LAZ",
+        description:
+          "דללו ענני נקודות LiDAR בפורמט LAS או LAZ בדגימה במרווח קבוע או בשמירת נקודה אחת לכל ווקסל. ייצאו לקובץ LAS עם הקואורדינטות והמאפיינים המקוריים.",
+      },
+      hi: {
+        name: "LAS और LAZ पॉइंट क्लाउड के बिंदु घटाएँ",
+        description:
+          "LAS और LAZ के LiDAR पॉइंट क्लाउड में हर Nवाँ बिंदु या हर वॉक्सेल में एक बिंदु रखें। मूल निर्देशांक और विशेषताओं के साथ LAS फ़ाइल निर्यात करें।",
+      },
+      id: {
+        name: "Penjarangan Awan Titik LAS dan LAZ",
+        description:
+          "Kurangi jumlah titik pada awan titik LiDAR LAS dan LAZ dengan mengambil satu dari setiap N titik atau satu titik per voxel. Ekspor LAS dengan koordinat dan atribut asli.",
+      },
+      it: {
+        name: "Riduzione di nuvole di punti LAS e LAZ",
+        description:
+          "Riduci le nuvole di punti LiDAR LAS e LAZ mantenendo un punto ogni N oppure uno per voxel. Esporta un file LAS con le coordinate e gli attributi originali.",
+      },
+      ja: {
+        name: "LAS・LAZ 点群の間引き",
+        description:
+          "LAS・LAZ 形式の LiDAR 点群を、一定間隔またはボクセルごとに間引きます。選ばれた点の座標と属性を保持したまま、LAS ファイルに書き出せます。",
+      },
+      ko: {
+        name: "LAS·LAZ 점군 다운샘플링",
+        description:
+          "LAS와 LAZ LiDAR 점군을 일정한 간격으로 추출하거나 복셀마다 한 점만 남겨 줄이세요. 원래 좌표와 속성을 유지한 LAS 파일로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penipis Awan Titik LAS dan LAZ",
+        description:
+          "Kurangkan sampel awan titik LiDAR LAS dan LAZ dengan mengekalkan satu daripada setiap N titik atau satu titik setiap voksel. Eksport fail LAS dengan koordinat dan atribut asal.",
+      },
+      nl: {
+        name: "LAS- en LAZ-puntenwolken uitdunnen",
+        description:
+          "Verminder het aantal punten in LAS- en LAZ-puntenwolken uit LiDAR-metingen. Behoud elk N-de punt of één punt per voxel en exporteer een LAS-bestand met de oorspronkelijke coördinaten en attributen.",
+      },
+      no: {
+        name: "Tynn ut LAS- og LAZ-punktskyer",
+        description:
+          "Reduser antallet punkter i LAS- og LAZ-punktskyer fra LiDAR. Behold hvert N-te punkt eller ett punkt per voksel, og eksporter en LAS-fil med opprinnelige koordinater og egenskaper.",
+      },
+      pl: {
+        name: "Redukcja chmur punktów LAS i LAZ",
+        description:
+          "Zmniejsz liczbę punktów w chmurach LiDAR LAS i LAZ, zachowując co N-ty punkt lub po jednym punkcie na woksel. Wyeksportuj plik LAS z oryginalnymi współrzędnymi i atrybutami.",
+      },
+      pt: {
+        name: "Redutor de nuvens de pontos LAS e LAZ",
+        description:
+          "Reduza nuvens de pontos LiDAR LAS e LAZ mantendo um a cada N pontos ou um ponto por voxel. Exporte um LAS com as coordenadas e os atributos originais.",
+      },
+      ru: {
+        name: "Прореживание облаков точек LAS и LAZ",
+        description:
+          "Уменьшайте облака точек LiDAR в файлах LAS и LAZ, сохраняя каждую N-ю точку или одну точку на воксель. Экспортируйте LAS с исходными координатами и атрибутами.",
+      },
+      sv: {
+        name: "Glesa ut LAS- och LAZ-punktmoln",
+        description:
+          "Minska antalet punkter i LAS- och LAZ-punktmoln från LiDAR. Behåll var N:e punkt eller en punkt per voxel och exportera en LAS-fil med ursprungliga koordinater och attribut.",
+      },
+      th: {
+        name: "เครื่องมือลดจำนวนจุดพอยต์คลาวด์ LAS และ LAZ",
+        description:
+          "ลดจำนวนจุดพอยต์คลาวด์ LiDAR แบบ LAS และ LAZ โดยเก็บหนึ่งจุดทุก N จุด หรือหนึ่งจุดต่อว็อกเซล ส่งออกไฟล์ LAS ที่เก็บพิกัดและแอตทริบิวต์เดิม",
+      },
+      tr: {
+        name: "LAS ve LAZ Nokta Bulutu Seyreltici",
+        description:
+          "LAS ve LAZ LiDAR nokta bulutlarını her N’inci noktayı veya voksel başına bir noktayı tutarak seyreltin. Özgün koordinatları ve öznitelikleri koruyan bir LAS dosyası oluşturun.",
+      },
+      vi: {
+        name: "Công cụ giảm mật độ đám mây điểm LAS và LAZ",
+        description:
+          "Lấy mẫu thưa đám mây điểm LiDAR LAS và LAZ bằng cách giữ một điểm sau mỗi N điểm hoặc một điểm trong mỗi voxel. Xuất tệp LAS giữ tọa độ và thuộc tính gốc.",
+      },
+      "zh-CN": {
+        name: "LAS 和 LAZ 点云抽稀工具",
+        description:
+          "对 LAS 和 LAZ 激光雷达点云进行降采样，可每隔 N 个点保留一个点，或每个体素保留一个点。导出保留原始坐标和属性的 LAS 文件。",
+      },
+      "zh-TW": {
+        name: "LAS 和 LAZ 點雲抽稀工具",
+        description:
+          "對 LAS 和 LAZ 光達點雲進行降採樣，可每隔 N 個點保留一個點，或每個體素保留一個點。匯出保留原始座標和屬性的 LAS 檔案。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing", "3d-model-viewing"],
+    relatedTools: ["las-laz-viewer", "mesh-simplifier", "ply-viewer"],
+  },
+  {
     slug: "las-laz-viewer",
     category: "geo",
     secondaryCategories: ["3d-cad"],
@@ -122897,6 +123031,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["configuration-validation"],
     relatedTools: ["docker-compose-validator", "yaml-to-json-converter"],
+  },
+  "las-laz-point-cloud-thinner": {
+    slug: "las-laz-point-cloud-thinner",
+    category: "geo",
+    secondaryCategories: ["3d-cad"],
+    icon: "box",
+    tags: [
+      "las",
+      "laz",
+      "lidar",
+      "point cloud",
+      "downsample",
+      "decimate",
+      "voxel",
+    ],
+    locales: {
+      ar: {
+        name: "تقليل كثافة السحب النقطية LAS وLAZ",
+        description:
+          "قلّل كثافة سحب LiDAR النقطية بصيغتي LAS وLAZ بأخذ نقطة كل عدد محدّد من النقاط أو نقطة واحدة لكل فوكسل. صدّر ملف LAS يحتفظ بالإحداثيات والسمات الأصلية.",
+      },
+      de: {
+        name: "LAS- und LAZ-Punktwolken ausdünnen",
+        description:
+          "Dünne LAS- und LAZ-Punktwolken aus LiDAR-Daten aus. Behalte jeden N-ten Punkt oder einen Punkt pro Voxel und exportiere eine LAS-Datei mit ursprünglichen Koordinaten und Attributen.",
+      },
+      en: {
+        name: "LAS & LAZ Point Cloud Thinner",
+        description:
+          "Downsample LAS and LAZ LiDAR point clouds by keeping every Nth point or one point per voxel. Export a LAS file with the original coordinates and attributes.",
+      },
+      es: {
+        name: "Reductor de nubes de puntos LAS y LAZ",
+        description:
+          "Reduce nubes de puntos LiDAR LAS y LAZ conservando uno de cada N puntos o un punto por vóxel. Exporta un LAS con las coordenadas y los atributos originales.",
+      },
+      fr: {
+        name: "Sous-échantillonnage de nuages de points LAS et LAZ",
+        description:
+          "Réduisez le nombre de points des nuages LiDAR LAS et LAZ en conservant un point tous les N points ou un point par voxel. Exportez un fichier LAS avec les coordonnées et attributs d’origine.",
+      },
+      he: {
+        name: "דילול ענני נקודות LAS ו־LAZ",
+        description:
+          "דללו ענני נקודות LiDAR בפורמט LAS או LAZ בדגימה במרווח קבוע או בשמירת נקודה אחת לכל ווקסל. ייצאו לקובץ LAS עם הקואורדינטות והמאפיינים המקוריים.",
+      },
+      hi: {
+        name: "LAS और LAZ पॉइंट क्लाउड के बिंदु घटाएँ",
+        description:
+          "LAS और LAZ के LiDAR पॉइंट क्लाउड में हर Nवाँ बिंदु या हर वॉक्सेल में एक बिंदु रखें। मूल निर्देशांक और विशेषताओं के साथ LAS फ़ाइल निर्यात करें।",
+      },
+      id: {
+        name: "Penjarangan Awan Titik LAS dan LAZ",
+        description:
+          "Kurangi jumlah titik pada awan titik LiDAR LAS dan LAZ dengan mengambil satu dari setiap N titik atau satu titik per voxel. Ekspor LAS dengan koordinat dan atribut asli.",
+      },
+      it: {
+        name: "Riduzione di nuvole di punti LAS e LAZ",
+        description:
+          "Riduci le nuvole di punti LiDAR LAS e LAZ mantenendo un punto ogni N oppure uno per voxel. Esporta un file LAS con le coordinate e gli attributi originali.",
+      },
+      ja: {
+        name: "LAS・LAZ 点群の間引き",
+        description:
+          "LAS・LAZ 形式の LiDAR 点群を、一定間隔またはボクセルごとに間引きます。選ばれた点の座標と属性を保持したまま、LAS ファイルに書き出せます。",
+      },
+      ko: {
+        name: "LAS·LAZ 점군 다운샘플링",
+        description:
+          "LAS와 LAZ LiDAR 점군을 일정한 간격으로 추출하거나 복셀마다 한 점만 남겨 줄이세요. 원래 좌표와 속성을 유지한 LAS 파일로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penipis Awan Titik LAS dan LAZ",
+        description:
+          "Kurangkan sampel awan titik LiDAR LAS dan LAZ dengan mengekalkan satu daripada setiap N titik atau satu titik setiap voksel. Eksport fail LAS dengan koordinat dan atribut asal.",
+      },
+      nl: {
+        name: "LAS- en LAZ-puntenwolken uitdunnen",
+        description:
+          "Verminder het aantal punten in LAS- en LAZ-puntenwolken uit LiDAR-metingen. Behoud elk N-de punt of één punt per voxel en exporteer een LAS-bestand met de oorspronkelijke coördinaten en attributen.",
+      },
+      no: {
+        name: "Tynn ut LAS- og LAZ-punktskyer",
+        description:
+          "Reduser antallet punkter i LAS- og LAZ-punktskyer fra LiDAR. Behold hvert N-te punkt eller ett punkt per voksel, og eksporter en LAS-fil med opprinnelige koordinater og egenskaper.",
+      },
+      pl: {
+        name: "Redukcja chmur punktów LAS i LAZ",
+        description:
+          "Zmniejsz liczbę punktów w chmurach LiDAR LAS i LAZ, zachowując co N-ty punkt lub po jednym punkcie na woksel. Wyeksportuj plik LAS z oryginalnymi współrzędnymi i atrybutami.",
+      },
+      pt: {
+        name: "Redutor de nuvens de pontos LAS e LAZ",
+        description:
+          "Reduza nuvens de pontos LiDAR LAS e LAZ mantendo um a cada N pontos ou um ponto por voxel. Exporte um LAS com as coordenadas e os atributos originais.",
+      },
+      ru: {
+        name: "Прореживание облаков точек LAS и LAZ",
+        description:
+          "Уменьшайте облака точек LiDAR в файлах LAS и LAZ, сохраняя каждую N-ю точку или одну точку на воксель. Экспортируйте LAS с исходными координатами и атрибутами.",
+      },
+      sv: {
+        name: "Glesa ut LAS- och LAZ-punktmoln",
+        description:
+          "Minska antalet punkter i LAS- och LAZ-punktmoln från LiDAR. Behåll var N:e punkt eller en punkt per voxel och exportera en LAS-fil med ursprungliga koordinater och attribut.",
+      },
+      th: {
+        name: "เครื่องมือลดจำนวนจุดพอยต์คลาวด์ LAS และ LAZ",
+        description:
+          "ลดจำนวนจุดพอยต์คลาวด์ LiDAR แบบ LAS และ LAZ โดยเก็บหนึ่งจุดทุก N จุด หรือหนึ่งจุดต่อว็อกเซล ส่งออกไฟล์ LAS ที่เก็บพิกัดและแอตทริบิวต์เดิม",
+      },
+      tr: {
+        name: "LAS ve LAZ Nokta Bulutu Seyreltici",
+        description:
+          "LAS ve LAZ LiDAR nokta bulutlarını her N’inci noktayı veya voksel başına bir noktayı tutarak seyreltin. Özgün koordinatları ve öznitelikleri koruyan bir LAS dosyası oluşturun.",
+      },
+      vi: {
+        name: "Công cụ giảm mật độ đám mây điểm LAS và LAZ",
+        description:
+          "Lấy mẫu thưa đám mây điểm LiDAR LAS và LAZ bằng cách giữ một điểm sau mỗi N điểm hoặc một điểm trong mỗi voxel. Xuất tệp LAS giữ tọa độ và thuộc tính gốc.",
+      },
+      "zh-CN": {
+        name: "LAS 和 LAZ 点云抽稀工具",
+        description:
+          "对 LAS 和 LAZ 激光雷达点云进行降采样，可每隔 N 个点保留一个点，或每个体素保留一个点。导出保留原始坐标和属性的 LAS 文件。",
+      },
+      "zh-TW": {
+        name: "LAS 和 LAZ 點雲抽稀工具",
+        description:
+          "對 LAS 和 LAZ 光達點雲進行降採樣，可每隔 N 個點保留一個點，或每個體素保留一個點。匯出保留原始座標和屬性的 LAS 檔案。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing", "3d-model-viewing"],
+    relatedTools: ["las-laz-viewer", "mesh-simplifier", "ply-viewer"],
   },
   "las-laz-viewer": {
     slug: "las-laz-viewer",

@@ -1,0 +1,4 @@
+{
+  "name": "LAS- en LAZ-puntenwolken uitdunnen",
+  "description": "Verminder het aantal punten in LAS- en LAZ-puntenwolken uit LiDAR-metingen. Behoud elk N-de punt of één punt per voxel en exporteer een LAS-bestand met de oorspronkelijke coördinaten en attributen."
+}

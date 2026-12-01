@@ -1,0 +1,4 @@
+{
+  "name": "LAS- und LAZ-Punktwolken ausdünnen",
+  "description": "Dünne LAS- und LAZ-Punktwolken aus LiDAR-Daten aus. Behalte jeden N-ten Punkt oder einen Punkt pro Voxel und exportiere eine LAS-Datei mit ursprünglichen Koordinaten und Attributen."
+}
