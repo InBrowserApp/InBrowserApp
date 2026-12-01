@@ -1,0 +1,26 @@
+{
+  "name": "@tool/hreflang-checker",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "exports": {
+    "./manifest": "./manifest.ts",
+    "./page": "./index.astro"
+  },
+  "dependencies": {
+    "@workspace/tool-sdk": "workspace:*",
+    "@workspace/ui": "workspace:*",
+    "iso-3166": "catalog:",
+    "iso-639-1": "catalog:",
+    "parse5": "catalog:",
+    "saxes": "catalog:"
+  },
+  "peerDependencies": {
+    "astro": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "vitest": "catalog:"
+  }
+}

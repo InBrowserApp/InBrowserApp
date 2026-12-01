@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "hreflang チェッカー",
+    slug: "hreflang-checker",
+  },
+  {
+    category: "web",
     name: "HTML 色名",
     slug: "html-color-names",
   },

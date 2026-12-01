@@ -1,0 +1,4 @@
+{
+  "name": "hreflang チェッカー",
+  "description": "貼り付けた HTML や XML サイトマップの hreflang をチェック。言語コード、代替 URL、自己参照、入力されたページ間の相互リンクを確認できます。"
+}

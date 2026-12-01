@@ -1,0 +1,4 @@
+{
+  "name": "Hreflang Checker",
+  "description": "Check hreflang in pasted HTML or an XML sitemap. Validate language codes, alternate URLs, self-references, and return links between supplied pages."
+}

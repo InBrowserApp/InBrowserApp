@@ -1,0 +1,4 @@
+{
+  "name": "hreflang 태그 검사기",
+  "description": "붙여 넣은 HTML 또는 XML 사이트맵의 hreflang을 검사하세요. 언어 코드, 대체 URL, 자기 참조와 제공된 페이지 간 반환 링크를 확인합니다."
+}

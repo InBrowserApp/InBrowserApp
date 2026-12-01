@@ -1,0 +1,4 @@
+{
+  "name": "hreflang 标记检查器",
+  "description": "检查粘贴的 HTML 或 XML 站点地图中的 hreflang 标记，验证语言代码、备用网址、自引用以及已提供页面之间的回链。"
+}

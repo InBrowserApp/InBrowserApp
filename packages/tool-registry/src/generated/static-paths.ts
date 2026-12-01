@@ -19690,6 +19690,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hreflang-checker",
+    language: "ar",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "de",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "en",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "es",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "fr",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "he",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "hi",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "id",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "it",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "ja",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "ko",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "ms",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "nl",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "no",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "pl",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "pt",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "ru",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "sv",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "th",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "tr",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "vi",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "hreflang-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "html-color-names",
     language: "ar",
   },
