@@ -1,0 +1,14 @@
+{
+  "paper": "Format papieru",
+  "mode": "Wzór testowy",
+  "letter": "US Letter",
+  "color": "Kolor (CMYK)",
+  "grayscale": "Skala szarości",
+  "download": "Pobierz PDF",
+  "printHint": "Aby sprawdzić linijkę, wybierz w oknie drukowania „Rozmiar rzeczywisty” lub skalę 100%.",
+  "preview": "Podgląd strony testowej drukarki",
+  "preparing": "Przygotowywanie strony testowej…",
+  "previewFailed": "Podgląd jest niedostępny. Nadal możesz pobrać PDF.",
+  "generationFailed": "Nie udało się utworzyć pliku PDF.",
+  "retry": "Spróbuj ponownie"
+}

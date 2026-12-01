@@ -1,0 +1,14 @@
+{
+  "paper": "用紙サイズ",
+  "mode": "テストパターン",
+  "letter": "US レター",
+  "color": "カラー（CMYK）",
+  "grayscale": "グレースケール",
+  "download": "PDF をダウンロード",
+  "printHint": "定規を使うには、印刷ダイアログで「実際のサイズ」または「100%」を選んでください。",
+  "preview": "プリンターのテストページのプレビュー",
+  "preparing": "テストページを準備しています…",
+  "previewFailed": "プレビューを表示できません。PDF のダウンロードは可能です。",
+  "generationFailed": "PDF を作成できませんでした。",
+  "retry": "再試行"
+}

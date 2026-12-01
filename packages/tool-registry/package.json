@@ -404,6 +404,7 @@
     "@tool/pptx-viewer": "workspace:*",
     "@tool/prc-id-validator": "workspace:*",
     "@tool/prettier-code-formatter": "workspace:*",
+    "@tool/printer-test-page-generator": "workspace:*",
     "@tool/protect-pdf": "workspace:*",
     "@tool/pst-viewer": "workspace:*",
     "@tool/qr-code-generator": "workspace:*",

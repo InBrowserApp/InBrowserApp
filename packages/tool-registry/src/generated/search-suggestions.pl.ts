@@ -1989,6 +1989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Generator strony testowej drukarki",
+    slug: "printer-test-page-generator",
+  },
+  {
+    category: "pdf",
     name: "Zabezpiecz PDF hasłem",
     slug: "protect-pdf",
   },

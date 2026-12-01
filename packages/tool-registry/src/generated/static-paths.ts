@@ -36526,6 +36526,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printer-test-page-generator",
+    language: "ar",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "de",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "en",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "es",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "fr",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "he",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "hi",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "id",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "it",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "ja",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "ko",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "ms",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "nl",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "no",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "pl",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "pt",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "ru",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "sv",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "th",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "tr",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "vi",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "printer-test-page-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "protect-pdf",
     language: "ar",
   },

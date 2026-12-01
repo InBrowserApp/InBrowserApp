@@ -1,0 +1,14 @@
+{
+  "paper": "Papierformaat",
+  "mode": "Testpatroon",
+  "letter": "US Letter",
+  "color": "Kleur (CMYK)",
+  "grayscale": "Grijstinten",
+  "download": "PDF downloaden",
+  "printHint": "Kies in het afdrukvenster ‘Werkelijke grootte’ of 100% om de liniaal te gebruiken.",
+  "preview": "Voorbeeld van de printertestpagina",
+  "preparing": "Testpagina wordt voorbereid…",
+  "previewFailed": "Geen voorbeeld beschikbaar. Je kunt de PDF nog wel downloaden.",
+  "generationFailed": "De PDF kon niet worden gemaakt.",
+  "retry": "Opnieuw proberen"
+}

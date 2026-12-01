@@ -1,0 +1,14 @@
+{
+  "paper": "纸张大小",
+  "mode": "测试图案",
+  "letter": "US Letter",
+  "color": "彩色（CMYK）",
+  "grayscale": "灰阶",
+  "download": "下载 PDF",
+  "printHint": "在打印对话框中选择“实际大小”或“100%”，以便使用标尺。",
+  "preview": "打印机测试页预览",
+  "preparing": "正在准备测试页…",
+  "previewFailed": "无法预览，仍可下载 PDF。",
+  "generationFailed": "无法创建 PDF。",
+  "retry": "重试"
+}

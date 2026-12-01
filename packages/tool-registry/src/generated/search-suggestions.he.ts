@@ -1989,6 +1989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "מחולל דף בדיקה למדפסת",
+    slug: "printer-test-page-generator",
+  },
+  {
+    category: "pdf",
     name: "הוספת סיסמה ל-PDF",
     slug: "protect-pdf",
   },

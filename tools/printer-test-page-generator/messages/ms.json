@@ -1,0 +1,14 @@
+{
+  "paper": "Saiz kertas",
+  "mode": "Corak ujian",
+  "letter": "US Letter",
+  "color": "Warna (CMYK)",
+  "grayscale": "Skala kelabu",
+  "download": "Muat turun PDF",
+  "printHint": "Dalam dialog cetak, pilih Saiz sebenar atau 100% untuk menggunakan pembaris.",
+  "preview": "Pratonton halaman ujian pencetak",
+  "preparing": "Menyediakan halaman ujian…",
+  "previewFailed": "Pratonton tidak tersedia. Anda masih boleh memuat turun PDF.",
+  "generationFailed": "PDF tidak dapat dihasilkan.",
+  "retry": "Cuba lagi"
+}

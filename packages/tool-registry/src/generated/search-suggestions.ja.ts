@@ -1989,6 +1989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "プリンターのテストページ作成",
+    slug: "printer-test-page-generator",
+  },
+  {
+    category: "pdf",
     name: "PDFをパスワードで保護",
     slug: "protect-pdf",
   },

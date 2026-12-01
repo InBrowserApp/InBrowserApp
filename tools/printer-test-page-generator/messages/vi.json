@@ -1,0 +1,14 @@
+{
+  "paper": "Khổ giấy",
+  "mode": "Mẫu kiểm tra",
+  "letter": "US Letter",
+  "color": "Màu (CMYK)",
+  "grayscale": "Thang xám",
+  "download": "Tải PDF",
+  "printHint": "Trong hộp thoại in, chọn Kích thước thực hoặc 100% để sử dụng thước.",
+  "preview": "Bản xem trước trang kiểm tra máy in",
+  "preparing": "Đang chuẩn bị trang kiểm tra…",
+  "previewFailed": "Không xem trước được. Bạn vẫn có thể tải PDF.",
+  "generationFailed": "Không tạo được tệp PDF.",
+  "retry": "Thử lại"
+}

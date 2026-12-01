@@ -1,0 +1,14 @@
+{
+  "paper": "Tamaño del papel",
+  "mode": "Patrón de prueba",
+  "letter": "Carta (EE. UU.)",
+  "color": "Color (CMYK)",
+  "grayscale": "Escala de grises",
+  "download": "Descargar PDF",
+  "printHint": "En el cuadro de impresión, elige «Tamaño real» o «100 %» para usar la regla.",
+  "preview": "Vista previa de la página de prueba de la impresora",
+  "preparing": "Preparando la página de prueba…",
+  "previewFailed": "La vista previa no está disponible. Puedes descargar el PDF.",
+  "generationFailed": "No se pudo crear el PDF.",
+  "retry": "Volver a intentar"
+}

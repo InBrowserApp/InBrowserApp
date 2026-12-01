@@ -1,0 +1,14 @@
+{
+  "paper": "Kâğıt boyutu",
+  "mode": "Test deseni",
+  "letter": "US Letter",
+  "color": "Renkli (CMYK)",
+  "grayscale": "Gri tonlama",
+  "download": "PDF indir",
+  "printHint": "Cetveli kullanmak için yazdırma penceresinde Gerçek boyut veya %100 seçin.",
+  "preview": "Yazıcı test sayfası önizlemesi",
+  "preparing": "Test sayfası hazırlanıyor…",
+  "previewFailed": "Önizleme kullanılamıyor. PDF dosyasını yine de indirebilirsiniz.",
+  "generationFailed": "PDF oluşturulamadı.",
+  "retry": "Tekrar dene"
+}

@@ -488,6 +488,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pptx-viewer": () => import("@tool/pptx-viewer/page"),
   "prc-id-validator": () => import("@tool/prc-id-validator/page"),
   "prettier-code-formatter": () => import("@tool/prettier-code-formatter/page"),
+  "printer-test-page-generator": () =>
+    import("@tool/printer-test-page-generator/page"),
   "protect-pdf": () => import("@tool/protect-pdf/page"),
   "pst-viewer": () => import("@tool/pst-viewer/page"),
   "qr-code-generator": () => import("@tool/qr-code-generator/page"),

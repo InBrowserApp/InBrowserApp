@@ -1989,6 +1989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "مولّد صفحة اختبار الطابعة",
+    slug: "printer-test-page-generator",
+  },
+  {
+    category: "pdf",
     name: "حماية ملف PDF بكلمة مرور",
     slug: "protect-pdf",
   },

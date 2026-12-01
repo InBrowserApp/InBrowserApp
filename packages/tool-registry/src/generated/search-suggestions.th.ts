@@ -1989,6 +1989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "เครื่องมือสร้างหน้าทดสอบเครื่องพิมพ์",
+    slug: "printer-test-page-generator",
+  },
+  {
+    category: "pdf",
     name: "ตั้งรหัสผ่านให้ PDF",
     slug: "protect-pdf",
   },

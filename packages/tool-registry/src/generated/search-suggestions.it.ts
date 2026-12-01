@@ -1989,6 +1989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Generatore di pagine di prova per stampanti",
+    slug: "printer-test-page-generator",
+  },
+  {
+    category: "pdf",
     name: "Proteggi PDF con password",
     slug: "protect-pdf",
   },

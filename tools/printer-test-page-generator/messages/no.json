@@ -1,0 +1,14 @@
+{
+  "paper": "Papirformat",
+  "mode": "Testmønster",
+  "letter": "US Letter",
+  "color": "Farge (CMYK)",
+  "grayscale": "Gråtoner",
+  "download": "Last ned PDF",
+  "printHint": "Velg Faktisk størrelse eller 100 % i utskriftsvinduet for å bruke linjalen.",
+  "preview": "Forhåndsvisning av testsiden for skriveren",
+  "preparing": "Klargjør testsiden …",
+  "previewFailed": "Forhåndsvisningen er ikke tilgjengelig. Du kan fortsatt laste ned PDF-filen.",
+  "generationFailed": "Kunne ikke opprette PDF-filen.",
+  "retry": "Prøv igjen"
+}

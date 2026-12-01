@@ -1989,6 +1989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Yazıcı Test Sayfası Oluşturucu",
+    slug: "printer-test-page-generator",
+  },
+  {
+    category: "pdf",
     name: "PDF’yi Parolayla Koru",
     slug: "protect-pdf",
   },
