@@ -12790,6 +12790,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "drum-machine",
+    language: "ar",
+  },
+  {
+    slug: "drum-machine",
+    language: "de",
+  },
+  {
+    slug: "drum-machine",
+    language: "en",
+  },
+  {
+    slug: "drum-machine",
+    language: "es",
+  },
+  {
+    slug: "drum-machine",
+    language: "fr",
+  },
+  {
+    slug: "drum-machine",
+    language: "he",
+  },
+  {
+    slug: "drum-machine",
+    language: "hi",
+  },
+  {
+    slug: "drum-machine",
+    language: "id",
+  },
+  {
+    slug: "drum-machine",
+    language: "it",
+  },
+  {
+    slug: "drum-machine",
+    language: "ja",
+  },
+  {
+    slug: "drum-machine",
+    language: "ko",
+  },
+  {
+    slug: "drum-machine",
+    language: "ms",
+  },
+  {
+    slug: "drum-machine",
+    language: "nl",
+  },
+  {
+    slug: "drum-machine",
+    language: "no",
+  },
+  {
+    slug: "drum-machine",
+    language: "pl",
+  },
+  {
+    slug: "drum-machine",
+    language: "pt",
+  },
+  {
+    slug: "drum-machine",
+    language: "ru",
+  },
+  {
+    slug: "drum-machine",
+    language: "sv",
+  },
+  {
+    slug: "drum-machine",
+    language: "th",
+  },
+  {
+    slug: "drum-machine",
+    language: "tr",
+  },
+  {
+    slug: "drum-machine",
+    language: "vi",
+  },
+  {
+    slug: "drum-machine",
+    language: "zh-CN",
+  },
+  {
+    slug: "drum-machine",
+    language: "zh-TW",
+  },
+  {
     slug: "duplicate-file-finder",
     language: "ar",
   },

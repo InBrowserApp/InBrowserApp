@@ -1,0 +1,15 @@
+{
+  "grid": "Corak dram",
+  "kick": "Dram bes",
+  "snare": "Dram jerat",
+  "clap": "Tepukan",
+  "hat": "Hi-hat",
+  "cell": "{drum}, langkah {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Main berulang",
+  "stop": "Hentikan",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan corak",
+  "download": "Muat turun MIDI",
+  "soundError": "Audio tidak dapat dimainkan. Cuba mainkan semula corak."
+}

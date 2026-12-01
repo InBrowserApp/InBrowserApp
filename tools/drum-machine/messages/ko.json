@@ -1,0 +1,15 @@
+{
+  "grid": "드럼 패턴",
+  "kick": "킥",
+  "snare": "스네어",
+  "clap": "클랩",
+  "hat": "하이햇",
+  "cell": "{drum}, {step}번 스텝",
+  "tempo": "템포(BPM)",
+  "play": "반복 재생",
+  "stop": "정지",
+  "example": "예제 불러오기",
+  "clear": "패턴 지우기",
+  "download": "MIDI 다운로드",
+  "soundError": "소리를 재생할 수 없습니다. 반복 재생을 다시 시도하세요."
+}

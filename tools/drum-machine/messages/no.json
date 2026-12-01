@@ -1,0 +1,15 @@
+{
+  "grid": "Trommerytme",
+  "kick": "Basstromme",
+  "snare": "Skarp",
+  "clap": "Klapp",
+  "hat": "Hi-hat",
+  "cell": "{drum}, trinn {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Spill av i sløyfe",
+  "stop": "Stopp",
+  "example": "Last inn eksempel",
+  "clear": "Tøm rytmen",
+  "download": "Last ned MIDI",
+  "soundError": "Kunne ikke starte lyden. Prøv å spille av sløyfen på nytt."
+}

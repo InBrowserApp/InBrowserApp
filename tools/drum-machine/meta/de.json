@@ -1,0 +1,4 @@
+{
+  "name": "Online-Drumcomputer",
+  "description": "Baue einen Beat aus Kick, Snare, Clap und Hi-Hat auf einem Raster mit 16 Schritten. Stelle das Tempo ein, spiele den Beat als Loop ab und lade ihn als MIDI-Datei herunter."
+}

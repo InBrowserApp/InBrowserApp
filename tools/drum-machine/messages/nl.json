@@ -1,0 +1,15 @@
+{
+  "grid": "Drumpatroon",
+  "kick": "Kick",
+  "snare": "Snare",
+  "clap": "Clap",
+  "hat": "Hi-hat",
+  "cell": "{drum}, stap {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Loop afspelen",
+  "stop": "Stoppen",
+  "example": "Voorbeeld laden",
+  "clear": "Patroon wissen",
+  "download": "MIDI downloaden",
+  "soundError": "Het geluid kon niet starten. Probeer de loop opnieuw af te spelen."
+}

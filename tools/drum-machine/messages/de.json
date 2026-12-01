@@ -1,0 +1,15 @@
+{
+  "grid": "Schlagzeugmuster",
+  "kick": "Kick",
+  "snare": "Snare",
+  "clap": "Clap",
+  "hat": "Hi-Hat",
+  "cell": "{drum}, Schritt {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Loop abspielen",
+  "stop": "Stopp",
+  "example": "Beispiel laden",
+  "clear": "Muster leeren",
+  "download": "MIDI herunterladen",
+  "soundError": "Der Ton konnte nicht gestartet werden. Spiele den Loop erneut ab."
+}

@@ -1,0 +1,15 @@
+{
+  "grid": "Motif de batterie",
+  "kick": "Kick",
+  "snare": "Snare",
+  "clap": "Clap",
+  "hat": "Hi-hat",
+  "cell": "{drum}, pas {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Lancer la boucle",
+  "stop": "Arrêter",
+  "example": "Charger l’exemple",
+  "clear": "Effacer le motif",
+  "download": "Télécharger le MIDI",
+  "soundError": "Impossible de lancer le son. Relancez la boucle."
+}

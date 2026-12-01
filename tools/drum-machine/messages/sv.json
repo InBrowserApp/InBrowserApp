@@ -1,0 +1,15 @@
+{
+  "grid": "Trummönster",
+  "kick": "Bastrumma",
+  "snare": "Virvel",
+  "clap": "Klapp",
+  "hat": "Hi-hat",
+  "cell": "{drum}, steg {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Spela upp i loop",
+  "stop": "Stoppa",
+  "example": "Ladda exempel",
+  "clear": "Rensa mönstret",
+  "download": "Ladda ner MIDI",
+  "soundError": "Det gick inte att starta ljudet. Prova att spela upp loopen igen."
+}

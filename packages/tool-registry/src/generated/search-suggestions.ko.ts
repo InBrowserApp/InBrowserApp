@@ -698,6 +698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-markdown-converter",
   },
   {
+    category: "music",
+    name: "온라인 드럼 머신",
+    slug: "drum-machine",
+  },
+  {
     category: "developer",
     name: "중복 파일 찾기",
     slug: "duplicate-file-finder",

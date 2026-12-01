@@ -1,0 +1,15 @@
+{
+  "grid": "Rytm perkusji",
+  "kick": "Stopa",
+  "snare": "Werbel",
+  "clap": "Klaśnięcie",
+  "hat": "Hi-hat",
+  "cell": "{drum}, krok {step}",
+  "tempo": "Tempo (BPM)",
+  "play": "Odtwórz pętlę",
+  "stop": "Zatrzymaj",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść rytm",
+  "download": "Pobierz MIDI",
+  "soundError": "Nie udało się uruchomić dźwięku. Spróbuj ponownie odtworzyć pętlę."
+}
