@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för CSS-specificitet",
+  "description": "Beräkna specificiteten för CSS-selektorer. Jämför antalet ID:n, klasser och typer i en lista med selektorer, även med :is(), :where(), :has() och :nth-child()."
+}

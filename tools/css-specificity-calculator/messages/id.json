@@ -1,0 +1,14 @@
+{
+  "input": "Selektor CSS",
+  "hint": "Pisahkan selektor dengan koma.",
+  "useSample": "Gunakan contoh",
+  "result": "Perbandingan spesifisitas",
+  "empty": "Masukkan selektor atau gunakan contoh untuk melihat spesifisitasnya.",
+  "invalid": "Periksa sintaks selektor. Tempel selektor atau daftar yang dipisahkan koma dari bagian sebelum kurung kurawal buka pada aturan CSS.",
+  "nesting": "Uraikan selektor bersarang menggunakan daftar selektor induknya sebelum menghitung spesifisitas.",
+  "selector": "Selektor",
+  "ids": "ID",
+  "classes": "Kelas, atribut, kelas semu",
+  "types": "Tipe, elemen semu",
+  "highest": "Tertinggi"
+}

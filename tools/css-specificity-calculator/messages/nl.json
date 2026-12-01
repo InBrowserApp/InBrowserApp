@@ -1,0 +1,14 @@
+{
+  "input": "CSS-selectors",
+  "hint": "Scheid selectors met komma’s.",
+  "useSample": "Voorbeeld openen",
+  "result": "Specificiteit vergelijken",
+  "empty": "Voer een selector in of open het voorbeeld om de specificiteit te zien.",
+  "invalid": "Controleer de selectorsyntaxis. Plak een selector of een lijst met komma’s uit het deel vóór de openingsaccolade van een CSS-regel.",
+  "nesting": "Werk de geneste selector uit met de bovenliggende selectorlijst voordat je de specificiteit berekent.",
+  "selector": "Selector",
+  "ids": "ID’s",
+  "classes": "Klassen, attributen, pseudoklassen",
+  "types": "Types, pseudo-elementen",
+  "highest": "Hoogste gewicht"
+}

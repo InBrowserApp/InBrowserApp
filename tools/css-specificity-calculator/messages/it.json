@@ -1,0 +1,14 @@
+{
+  "input": "Selettori CSS",
+  "hint": "Separa i selettori con virgole.",
+  "useSample": "Usa esempio",
+  "result": "Confronto della specificità",
+  "empty": "Inserisci un selettore o usa l’esempio per vederne la specificità.",
+  "invalid": "Controlla la sintassi. Incolla un selettore o una lista separata da virgole, come appare prima della parentesi graffa di apertura di una regola CSS.",
+  "nesting": "Espandi il selettore annidato con la lista dei selettori genitori prima di calcolare la specificità.",
+  "selector": "Selettore",
+  "ids": "ID",
+  "classes": "Classi, attributi e pseudoclassi",
+  "types": "Tipi e pseudoelementi",
+  "highest": "Specificità massima"
+}

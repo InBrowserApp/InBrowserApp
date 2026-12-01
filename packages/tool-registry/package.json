@@ -122,6 +122,7 @@
     "@tool/css-clamp-calculator": "workspace:*",
     "@tool/css-gradient-generator": "workspace:*",
     "@tool/css-grid-generator": "workspace:*",
+    "@tool/css-specificity-calculator": "workspace:*",
     "@tool/csv-editor": "workspace:*",
     "@tool/csv-excel-coordinate-map": "workspace:*",
     "@tool/csv-excel-to-sqlite": "workspace:*",

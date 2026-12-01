@@ -578,6 +578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "css-grid-generator",
   },
   {
+    category: "web",
+    name: "Kalkulator Spesifisitas CSS",
+    slug: "css-specificity-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Editor CSV",
     slug: "csv-editor",

@@ -147,6 +147,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "css-clamp-calculator": () => import("@tool/css-clamp-calculator/page"),
   "css-gradient-generator": () => import("@tool/css-gradient-generator/page"),
   "css-grid-generator": () => import("@tool/css-grid-generator/page"),
+  "css-specificity-calculator": () =>
+    import("@tool/css-specificity-calculator/page"),
   "csv-editor": () => import("@tool/csv-editor/page"),
   "csv-excel-coordinate-map": () =>
     import("@tool/csv-excel-coordinate-map/page"),

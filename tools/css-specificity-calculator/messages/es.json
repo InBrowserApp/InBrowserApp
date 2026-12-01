@@ -1,0 +1,14 @@
+{
+  "input": "Selectores CSS",
+  "hint": "Separa los selectores con comas.",
+  "useSample": "Usar ejemplo",
+  "result": "Comparación de especificidad",
+  "empty": "Introduce un selector o usa el ejemplo para ver su especificidad.",
+  "invalid": "Revisa la sintaxis. Pega un selector o una lista separada por comas, tal como aparece antes de la llave de apertura de una regla CSS.",
+  "nesting": "Expande el selector anidado con la lista de selectores padre antes de calcular la especificidad.",
+  "selector": "Selector",
+  "ids": "ID",
+  "classes": "Clases, atributos y pseudoclases",
+  "types": "Tipos y pseudoelementos",
+  "highest": "Mayor especificidad"
+}

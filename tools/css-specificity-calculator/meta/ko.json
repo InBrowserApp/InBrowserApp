@@ -1,0 +1,4 @@
+{
+  "name": "CSS 선택자 명시도 계산기",
+  "description": "CSS 선택자의 명시도를 계산하세요. :is(), :where(), :has(), :nth-child()를 포함한 선택자 목록의 ID, 클래스, 타입 개수를 비교합니다."
+}

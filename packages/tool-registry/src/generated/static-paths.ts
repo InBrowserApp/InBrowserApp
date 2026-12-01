@@ -10582,6 +10582,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-specificity-calculator",
+    language: "ar",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "de",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "en",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "es",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "fr",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "he",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "hi",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "id",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "it",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "ja",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "ko",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "ms",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "nl",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "no",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "pl",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "pt",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "ru",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "sv",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "th",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "tr",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "vi",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-specificity-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-editor",
     language: "ar",
   },

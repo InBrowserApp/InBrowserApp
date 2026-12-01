@@ -1,0 +1,14 @@
+{
+  "input": "Seletores CSS",
+  "hint": "Separe os seletores com vírgulas.",
+  "useSample": "Usar exemplo",
+  "result": "Comparação de especificidade",
+  "empty": "Insira um seletor ou use o exemplo para ver a especificidade.",
+  "invalid": "Confira a sintaxe. Cole um seletor ou uma lista separada por vírgulas que apareça antes da chave de abertura de uma regra CSS.",
+  "nesting": "Expanda o seletor aninhado com a lista de seletores da regra pai antes de calcular a especificidade.",
+  "selector": "Seletor",
+  "ids": "IDs",
+  "classes": "Classes, atributos e pseudoclasses",
+  "types": "Tipos e pseudoelementos",
+  "highest": "Maior peso"
+}

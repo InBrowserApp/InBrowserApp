@@ -1,0 +1,14 @@
+{
+  "input": "CSS selectors",
+  "hint": "Separate selectors with commas.",
+  "useSample": "Use sample",
+  "result": "Specificity comparison",
+  "empty": "Enter a selector or use the sample to see its specificity.",
+  "invalid": "Check the selector syntax. Paste a selector or comma-separated list from before the opening brace of a CSS rule.",
+  "nesting": "Expand the nested selector with its parent selector list before calculating specificity.",
+  "selector": "Selector",
+  "ids": "IDs",
+  "classes": "Classes, attributes, pseudo-classes",
+  "types": "Types, pseudo-elements",
+  "highest": "Highest"
+}

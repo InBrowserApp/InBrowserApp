@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di specificità CSS",
+  "description": "Calcola la specificità dei selettori CSS. Confronta i conteggi di ID, classi e tipi in una lista di selettori, tra cui :is(), :where(), :has() e :nth-child()."
+}

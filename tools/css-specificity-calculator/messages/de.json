@@ -1,0 +1,14 @@
+{
+  "input": "CSS-Selektoren",
+  "hint": "Trennen Sie die Selektoren mit Kommas.",
+  "useSample": "Beispiel verwenden",
+  "result": "Spezifität im Vergleich",
+  "empty": "Geben Sie einen Selektor ein oder verwenden Sie das Beispiel, um die Spezifität zu sehen.",
+  "invalid": "Prüfen Sie die Selektorsyntax. Fügen Sie nur den Teil vor der öffnenden geschweiften Klammer der CSS-Regel ein, also einen Selektor oder eine kommagetrennte Selektorliste.",
+  "nesting": "Lösen Sie die Verschachtelung mit der übergeordneten Selektorliste auf, bevor Sie die Spezifität berechnen.",
+  "selector": "Selektor",
+  "ids": "IDs",
+  "classes": "Klassen, Attribute, Pseudoklassen",
+  "types": "Typen, Pseudoelemente",
+  "highest": "Höchste Spezifität"
+}

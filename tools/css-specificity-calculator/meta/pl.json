@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator specyficzności CSS",
+  "description": "Oblicz specyficzność selektorów CSS. Porównaj liczbę identyfikatorów, klas i typów na liście selektorów, w tym :is(), :where(), :has() i :nth-child()."
+}

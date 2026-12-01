@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính độ ưu tiên của bộ chọn CSS",
+  "description": "Tính độ ưu tiên của bộ chọn CSS. So sánh số lượng ID, lớp và kiểu trong danh sách bộ chọn, bao gồm :is(), :where(), :has() và :nth-child()."
+}

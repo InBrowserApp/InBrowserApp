@@ -1,0 +1,14 @@
+{
+  "input": "CSS-selektorer",
+  "hint": "Skilj selektorerna åt med kommatecken.",
+  "useSample": "Använd exempel",
+  "result": "Jämförelse av specificitet",
+  "empty": "Ange en selektor eller använd exemplet för att se specificiteten.",
+  "invalid": "Kontrollera selektorns syntax. Klistra in en selektor eller en kommaseparerad lista från delen före den inledande klammerparentesen i en CSS-regel.",
+  "nesting": "Skriv ut den nästlade selektorn med den överordnade regelns selektorlista innan du beräknar specificiteten.",
+  "selector": "Selektor",
+  "ids": "ID:n",
+  "classes": "Klasser, attribut, pseudoklasser",
+  "types": "Typer, pseudoelement",
+  "highest": "Högst"
+}

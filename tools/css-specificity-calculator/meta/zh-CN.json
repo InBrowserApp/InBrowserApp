@@ -1,0 +1,4 @@
+{
+  "name": "CSS 选择器优先级计算器",
+  "description": "计算 CSS 选择器的优先级。对比选择器列表中 ID、类和类型的数量，支持 :is()、:where()、:has() 和 :nth-child()。"
+}

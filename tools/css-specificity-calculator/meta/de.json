@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für CSS-Spezifität",
+  "description": "Berechnen Sie die Spezifität von CSS-Selektoren. Vergleichen Sie die Anzahlen für IDs, Klassen und Typen in einer Selektorliste, auch mit :is(), :where(), :has() und :nth-child()."
+}

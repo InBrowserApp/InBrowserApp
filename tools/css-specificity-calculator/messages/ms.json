@@ -1,0 +1,14 @@
+{
+  "input": "Pemilih CSS",
+  "hint": "Pisahkan pemilih dengan koma.",
+  "useSample": "Guna contoh",
+  "result": "Perbandingan kekhususan",
+  "empty": "Masukkan pemilih atau gunakan contoh untuk melihat kekhususannya.",
+  "invalid": "Semak sintaks pemilih. Tampal pemilih atau senarai yang dipisahkan koma sebelum kurungan berombak pembuka dalam peraturan CSS.",
+  "nesting": "Kembangkan pemilih bersarang dengan senarai pemilih induknya sebelum mengira kekhususan.",
+  "selector": "Pemilih",
+  "ids": "ID",
+  "classes": "Kelas, atribut, kelas pseudo",
+  "types": "Jenis, unsur pseudo",
+  "highest": "Tertinggi"
+}
