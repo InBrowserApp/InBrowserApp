@@ -15,5 +15,6 @@
   "map": "폴리곤 지도",
   "fit": "모든 폴리곤에 맞추기",
   "zoomIn": "확대",
-  "zoomOut": "축소"
+  "zoomOut": "축소",
+  "reading": "GeoJSON 읽는 중…"
 }

@@ -5,6 +5,7 @@
   "open": "Abrir arquivo GeoJSON",
   "example": "Testar um exemplo",
   "calculate": "Calcular",
+  "reading": "Lendo GeoJSON…",
   "invalid": "Insira um polígono GeoJSON ou pelo menos três pares válidos de latitude e longitude.",
   "readError": "Não foi possível ler o arquivo. Tente abri-lo novamente.",
   "area": "Área",

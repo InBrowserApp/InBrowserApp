@@ -15,5 +15,6 @@
   "map": "多邊形地圖",
   "fit": "顯示所有多邊形",
   "zoomIn": "放大",
-  "zoomOut": "縮小"
+  "zoomOut": "縮小",
+  "reading": "正在讀取 GeoJSON…"
 }

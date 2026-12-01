@@ -5,6 +5,7 @@
   "open": "Öppna en GeoJSON-fil",
   "example": "Prova ett exempel",
   "calculate": "Beräkna",
+  "reading": "Läser GeoJSON…",
   "invalid": "Ange en GeoJSON-polygon eller minst tre giltiga par av latitud och longitud.",
   "readError": "Det gick inte att läsa filen. Försök öppna den igen.",
   "area": "Area",

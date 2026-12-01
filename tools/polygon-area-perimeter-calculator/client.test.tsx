@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 
-import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Client from "./client"
 import messages from "./messages/en.json"
@@ -35,6 +35,33 @@ test("opens the example then measures an edited point list in separate area and 
   )
   expect(result(messages.area).textContent).toBe("1,230,878")
   expect(result(messages.perimeter).textContent).toBe("275.7465")
+  fireEvent.change(input(), { target: { value: "0,0\n0,2\n1,2\n1,0" } })
+  fireEvent.click(calculate())
+  expect(
+    screen.getByRole("combobox", { name: messages.areaUnit })
+  ).toHaveProperty("value", "ha")
+  expect(
+    screen.getByRole("combobox", { name: messages.perimeterUnit })
+  ).toHaveProperty("value", "mi")
+})
+
+test("clears old measurements while reading and leaves a newer edit in control", async () => {
+  const { container } = render(<Client messages={messages} lang="en" />)
+  const example = screen.getByRole("button", { name: messages.example })
+  fireEvent.click(example)
+  let finish!: (text: string) => void
+  const slow = new Promise<string>((resolve) => {
+    finish = resolve
+  })
+  fireEvent.change(container.querySelector("input[type=file]")!, {
+    target: { files: [{ text: () => slow }] },
+  })
+  expect(screen.getByRole("status").textContent).toBe(messages.reading)
+  expect(screen.queryByText("Map preview")).toBeNull()
+  fireEvent.change(input(), { target: { value: "0,0\n0,1\n1,1\n1,0" } })
+  fireEvent.click(calculate())
+  await act(async () => finish("old file results"))
+  expect(result(messages.area).textContent).toBe("12,308.78")
 })
 
 test("recovers after an invalid coordinate list and can load a GeoJSON file", async () => {

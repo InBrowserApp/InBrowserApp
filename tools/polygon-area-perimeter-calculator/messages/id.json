@@ -15,5 +15,6 @@
   "map": "Peta poligon",
   "fit": "Tampilkan semua poligon",
   "zoomIn": "Perbesar",
-  "zoomOut": "Perkecil"
+  "zoomOut": "Perkecil",
+  "reading": "Membaca GeoJSON…"
 }

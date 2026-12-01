@@ -14,7 +14,9 @@ type Form = {
   text: string
   result?: Measurements
   error?: "invalid" | "readError"
+  reading?: boolean
 }
+type Units = { area?: string; perimeter?: string }
 
 const example = `36.17, -5.82
 36.33, -5.57
@@ -29,17 +31,18 @@ function Metric({
   unitLabel,
   amount,
   units,
-  initialUnit,
+  unit,
+  onUnitChange,
   lang,
 }: {
   label: string
   unitLabel: string
   amount: number
   units: Record<string, number>
-  initialUnit: string
+  unit: string
+  onUnitChange: (unit: string) => void
   lang: string
 }) {
-  const [unit, setUnit] = useState(initialUnit)
   const number = new Intl.NumberFormat(lang, { maximumSignificantDigits: 7 })
   return (
     <div className="grid min-w-0 gap-2 rounded-lg border bg-card p-3 sm:p-4">
@@ -50,7 +53,7 @@ function Metric({
           dir="ltr"
           value={unit}
           className="h-9 min-w-16 rounded-md border border-input bg-background px-2 text-sm"
-          onChange={(event) => setUnit(event.currentTarget.value)}
+          onChange={(event) => onUnitChange(event.currentTarget.value)}
         >
           {Object.keys(units).map((symbol) => (
             <option key={symbol}>{symbol}</option>
@@ -71,7 +74,13 @@ function Results({
   result,
   messages: m,
   lang,
-}: Props & { result: Measurements }) {
+  selectedUnits,
+  setUnit,
+}: Props & {
+  result: Measurements
+  selectedUnits: Units
+  setUnit: (kind: keyof Units, unit: string) => void
+}) {
   return (
     <div className="grid min-w-0 gap-3">
       <div className="grid min-w-0 grid-cols-2 gap-3">
@@ -80,7 +89,8 @@ function Results({
           unitLabel={m.areaUnit}
           amount={result.area}
           units={areaUnits}
-          initialUnit={result.area >= 1_000_000 ? "km²" : "m²"}
+          unit={selectedUnits.area ?? (result.area >= 1_000_000 ? "km²" : "m²")}
+          onUnitChange={(unit) => setUnit("area", unit)}
           lang={lang}
         />
         <Metric
@@ -88,7 +98,10 @@ function Results({
           unitLabel={m.perimeterUnit}
           amount={result.perimeter}
           units={distanceUnits}
-          initialUnit={result.perimeter >= 1000 ? "km" : "m"}
+          unit={
+            selectedUnits.perimeter ?? (result.perimeter >= 1000 ? "km" : "m")
+          }
+          onUnitChange={(unit) => setUnit("perimeter", unit)}
           lang={lang}
         />
       </div>
@@ -107,6 +120,7 @@ function Results({
 
 export default function Client({ messages: m, lang }: Props) {
   const [form, setForm] = useState<Form>({ text: "" })
+  const [selectedUnits, setSelectedUnits] = useState<Units>({})
   const upload = useRef<HTMLInputElement>(null)
   const revision = useRef(0)
   const hint = useId()
@@ -122,6 +136,7 @@ export default function Client({ messages: m, lang }: Props) {
 
   async function open(file: File) {
     const run = ++revision.current
+    setForm((current) => ({ text: current.text, reading: true }))
     try {
       const text = await file.text()
       if (run === revision.current) calculate(text)
@@ -176,7 +191,7 @@ export default function Client({ messages: m, lang }: Props) {
             <Textarea
               dir="ltr"
               rows={7}
-              className="font-mono text-sm font-normal"
+              className="field-sizing-fixed resize-y font-mono text-sm font-normal"
               spellCheck={false}
               aria-describedby={hint}
               aria-invalid={form.error === "invalid"}
@@ -191,6 +206,11 @@ export default function Client({ messages: m, lang }: Props) {
           <p id={hint} className="text-xs text-muted-foreground">
             {m.hint}
           </p>
+          {form.reading && (
+            <p role="status" className="text-sm text-muted-foreground">
+              {m.reading}
+            </p>
+          )}
           {form.error && (
             <p role="alert" className="text-sm text-destructive">
               {m[form.error]}
@@ -199,7 +219,7 @@ export default function Client({ messages: m, lang }: Props) {
           <Button
             type="button"
             className="min-h-11 justify-self-start sm:min-h-0"
-            disabled={!form.text.trim()}
+            disabled={form.reading || !form.text.trim()}
             onClick={() => calculate(form.text)}
           >
             <Ruler aria-hidden="true" />
@@ -207,7 +227,17 @@ export default function Client({ messages: m, lang }: Props) {
           </Button>
         </CardContent>
       </Card>
-      {form.result && <Results result={form.result} messages={m} lang={lang} />}
+      {form.result && (
+        <Results
+          result={form.result}
+          messages={m}
+          lang={lang}
+          selectedUnits={selectedUnits}
+          setUnit={(kind, unit) =>
+            setSelectedUnits((current) => ({ ...current, [kind]: unit }))
+          }
+        />
+      )}
     </div>
   )
 }

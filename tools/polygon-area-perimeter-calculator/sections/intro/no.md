@@ -4,8 +4,8 @@
 
 ## Slik måles hull og flere polygoner
 
-Kantene følger de korteste geodetiske linjene på ellipsoiden WGS 84. Høydeverdier ignoreres. Arealet til et polygon er den minste av de to flatene ytterringen avgrenser, minus arealet av eventuelle hull. Omkretsen omfatter både ytterkanten og kantene rundt hullene. Hvis det finnes flere polygoner, summerer verktøyet målene for hvert polygon. Overlappende områder regnes med for hvert polygon som inneholder dem.
+Kantene følger de korteste geodetiske linjene på ellipsoiden WGS 84. Høydeverdier ignoreres. Bruk ringer som ikke krysser seg selv, og hold eventuelle hull innenfor ytterringen. Arealet til et polygon er den minste av de to flatene ytterringen avgrenser, minus arealet av eventuelle hull. Omkretsen omfatter både ytterkanten og kantene rundt hullene. Hvis det finnes flere polygoner, summerer verktøyet målene for hvert polygon. Overlappende områder regnes med for hvert polygon som inneholder dem.
 
 ## Se polygonet på kartet og velg enheter
 
-Kartet viser polygonene som brukes i beregningen, også omrisset av polygoner som krysser antimeridianen ved 180° lengde. Velg kvadratmeter, kvadratkilometer, hektar eller acre for arealet og meter, kilometer, fot eller engelske mil for omkretsen. Filer og koordinater blir værende i nettleseren.
+Kartet kobler sammen de oppgitte knekkpunktene for å vise et omtrentlig omriss, også for polygoner som krysser antimeridianen ved 180° lengde. Beregningen bruker de opprinnelige koordinatene. Velg kvadratmeter, kvadratkilometer, hektar eller acre for arealet og meter, kilometer, fot eller engelske mil for omkretsen. Filer og koordinater blir værende i nettleseren.

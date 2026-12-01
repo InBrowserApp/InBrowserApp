@@ -15,5 +15,6 @@
   "map": "Bản đồ đa giác",
   "fit": "Hiển thị toàn bộ đa giác",
   "zoomIn": "Phóng to",
-  "zoomOut": "Thu nhỏ"
+  "zoomOut": "Thu nhỏ",
+  "reading": "Đang đọc GeoJSON…"
 }

@@ -5,6 +5,7 @@
   "open": "Åpne en GeoJSON-fil",
   "example": "Prøv et eksempel",
   "calculate": "Beregn",
+  "reading": "Leser GeoJSON …",
   "invalid": "Angi et GeoJSON-polygon eller minst tre gyldige par med breddegrad og lengdegrad.",
   "readError": "Kunne ikke lese filen. Prøv å åpne den på nytt.",
   "area": "Areal",

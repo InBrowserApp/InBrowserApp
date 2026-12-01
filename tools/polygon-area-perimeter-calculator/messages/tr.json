@@ -5,6 +5,7 @@
   "open": "GeoJSON dosyası aç",
   "example": "Örneği dene",
   "calculate": "Hesapla",
+  "reading": "GeoJSON okunuyor…",
   "invalid": "Bir GeoJSON çokgeni veya en az üç geçerli enlem ve boylam çifti girin.",
   "readError": "Dosya okunamadı. Tekrar açmayı deneyin.",
   "area": "Alan",

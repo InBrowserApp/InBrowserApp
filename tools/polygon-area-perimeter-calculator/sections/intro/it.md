@@ -4,8 +4,8 @@ Apri un file GeoJSON, incolla GeoJSON o inserisci una coppia di latitudine e lon
 
 ## Come si misurano i fori e i poligoni multipli
 
-I lati seguono i percorsi geodetici più brevi sull’ellissoide WGS 84. Le quote vengono ignorate. L’area di un poligono è la minore delle due superfici delimitate dall’anello esterno, a cui si sottrae l’area dei fori. Il perimetro comprende il contorno esterno e i bordi dei fori. Se ci sono più poligoni, lo strumento somma le misure di ogni poligono. Le zone sovrapposte vengono conteggiate per ciascun poligono che le contiene.
+I lati seguono i percorsi geodetici più brevi sull’ellissoide WGS 84. Le quote vengono ignorate. Usa anelli senza autointersezioni e mantieni gli eventuali fori all’interno dell’anello esterno. L’area di un poligono è la minore delle due superfici delimitate dall’anello esterno, a cui si sottrae l’area dei fori. Il perimetro comprende il contorno esterno e i bordi dei fori. Se ci sono più poligoni, lo strumento somma le misure di ogni poligono. Le zone sovrapposte vengono conteggiate per ciascun poligono che le contiene.
 
 ## Controllare il poligono sulla mappa e scegliere le unità
 
-La mappa mostra i poligoni usati per il calcolo, compresi i contorni che attraversano l’antimeridiano a 180° di longitudine. Scegli metri quadrati, chilometri quadrati, ettari o acri per l’area e metri, chilometri, piedi o miglia per il perimetro. I file e le coordinate restano nel browser.
+La mappa collega i vertici forniti per mostrare un’anteprima approssimativa, anche per i contorni che attraversano l’antimeridiano a 180° di longitudine. Il calcolo usa le coordinate originali. Scegli metri quadrati, chilometri quadrati, ettari o acri per l’area e metri, chilometri, piedi o miglia per il perimetro. I file e le coordinate restano nel browser.

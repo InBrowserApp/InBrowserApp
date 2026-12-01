@@ -15,5 +15,6 @@
   "map": "ポリゴンの地図",
   "fit": "ポリゴン全体を表示",
   "zoomIn": "拡大",
-  "zoomOut": "縮小"
+  "zoomOut": "縮小",
+  "reading": "GeoJSONを読み込み中…"
 }

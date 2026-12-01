@@ -50,23 +50,28 @@ function ringMetrics(ring: Position[]) {
   return { area: Math.abs(area!), perimeter }
 }
 
+function unwrapRing(ring: Position[], reference: number): Position[] {
+  return ring.map(([longitude, latitude]) => {
+    // Keep adjacent vertices together at the antimeridian.
+    reference = longitude! + 360 * Math.round((reference - longitude!) / 360)
+    return [reference, latitude!]
+  })
+}
+
 function previewPolygon(
-  polygon: Position[][],
+  [outer, ...holes]: Position[][],
   center: number
 ): Feature<Polygon> {
+  const boundary = unwrapRing(outer!, center)
+  const shellLongitude = boundary[0]![0]!
   return {
     type: "Feature",
     geometry: {
       type: "Polygon",
-      coordinates: polygon.map((ring) => {
-        let reference = center
-        return ring.map(([longitude, latitude]) => {
-          // Keep adjacent vertices together at the antimeridian.
-          reference =
-            longitude! + 360 * Math.round((reference - longitude!) / 360)
-          return [reference, latitude!]
-        })
-      }),
+      coordinates: [
+        boundary,
+        ...holes.map((hole) => unwrapRing(hole, shellLongitude)),
+      ],
     },
     properties: null,
   }

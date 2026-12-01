@@ -100,6 +100,34 @@ test("uses short geodesics and short display segments across the antimeridian", 
   ])
 })
 
+test("aligns a dateline hole with its own shell when measuring another polygon too", () => {
+  const shell = [
+    [179, -4],
+    [-179, -4],
+    [-179, 4],
+    [179, 4],
+    [179, -4],
+  ]
+  const inside = [
+    [-179.4, -2],
+    [179.4, -2],
+    [179.4, 2],
+    [-179.4, 2],
+    [-179.4, -2],
+  ]
+  const measured = measureObject({
+    type: "MultiPolygon",
+    coordinates: [[square], [shell, inside]],
+  })
+  const rings = measured.features[1]!.geometry.coordinates
+  expect(rings[0]?.map(([longitude]) => longitude)).toEqual([
+    179, 181, 181, 179, 179,
+  ])
+  expect(rings[1]?.map(([longitude]) => longitude)).toEqual([
+    180.6, 179.4, 179.4, 180.6, 180.6,
+  ])
+})
+
 test("reports invalid coordinate input and missing or invalid polygons", () => {
   expect(() => measurePolygons("0\n0,1\n2,2")).toThrow(
     "Invalid coordinate pair"

@@ -4,8 +4,8 @@ Otwórz plik GeoJSON, wklej GeoJSON albo wprowadź po jednej parze szerokości i
 
 ## Jak uwzględniane są otwory i wiele wielokątów
 
-Boki biegną po najkrótszych liniach geodezyjnych na elipsoidzie WGS 84. Wysokość nie wpływa na wynik. Pole wielokąta to pole mniejszego z dwóch obszarów ograniczonych pierścieniem zewnętrznym, pomniejszone o pola otworów. Obwód obejmuje granicę zewnętrzną oraz krawędzie otworów. Dla wielu wielokątów narzędzie sumuje wyniki. Obszar nakładania jest liczony dla każdego wielokąta, który go zawiera.
+Boki biegną po najkrótszych liniach geodezyjnych na elipsoidzie WGS 84. Wysokość nie wpływa na wynik. Użyj pierścieni bez samoprzecięć i umieść otwory wewnątrz pierścienia zewnętrznego. Pole wielokąta to pole mniejszego z dwóch obszarów ograniczonych pierścieniem zewnętrznym, pomniejszone o pola otworów. Obwód obejmuje granicę zewnętrzną oraz krawędzie otworów. Dla wielu wielokątów narzędzie sumuje wyniki. Obszar nakładania jest liczony dla każdego wielokąta, który go zawiera.
 
 ## Podgląd wielokąta i wybór jednostek
 
-Mapa pokazuje wielokąty użyte w obliczeniach, w tym kontury przecinające południk 180°. Pole możesz wyświetlić w metrach kwadratowych, kilometrach kwadratowych, hektarach lub akrach, a obwód w metrach, kilometrach, stopach lub milach. Pliki i współrzędne pozostają w przeglądarce.
+Mapa łączy podane wierzchołki, aby pokazać przybliżony kształt, także dla konturów przecinających południk 180°. Do obliczeń służą współrzędne źródłowe. Pole możesz wyświetlić w metrach kwadratowych, kilometrach kwadratowych, hektarach lub akrach, a obwód w metrach, kilometrach, stopach lub milach. Pliki i współrzędne pozostają w przeglądarce.

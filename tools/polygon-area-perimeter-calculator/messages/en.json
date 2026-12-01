@@ -5,6 +5,7 @@
   "open": "Open GeoJSON file",
   "example": "Try an example",
   "calculate": "Calculate",
+  "reading": "Reading GeoJSON…",
   "invalid": "Enter a GeoJSON polygon or at least three valid latitude and longitude pairs.",
   "readError": "Could not read this file. Try opening it again.",
   "area": "Area",
