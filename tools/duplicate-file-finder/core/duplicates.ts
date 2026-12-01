@@ -66,6 +66,7 @@ export async function findDuplicates(
   let extraCopies = 0
   let extraBytes = 0
   for (const [size, bucket] of candidates) {
+    const work = Math.max(1, size)
     const byDigest = new Map<string, string[]>()
     for (const file of bucket) {
       signal.throwIfAborted()
@@ -79,7 +80,6 @@ export async function findDuplicates(
         signal.throwIfAborted()
         unreadable.push(path)
       }
-      const work = Math.max(1, size)
       reportProgress(work)
       completedBytes += work
     }

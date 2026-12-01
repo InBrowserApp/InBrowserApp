@@ -39,10 +39,16 @@ function PathList({ paths }: { paths: readonly string[] }) {
 function Results({
   selected,
   report,
+  skipped,
   lang,
   messages,
-}: Props & { selected: number; report: DuplicateReport }) {
+}: Props & { selected: number; report: DuplicateReport; skipped: string }) {
   const [visible, setVisible] = useState(GROUPS_PER_PAGE)
+  const firstNewGroup = useRef<HTMLLIElement>(null)
+  const firstNewIndex =
+    visible > GROUPS_PER_PAGE ? visible - GROUPS_PER_PAGE : -1
+  useEffect(() => firstNewGroup.current?.focus(), [firstNewIndex])
+
   const count = new Intl.NumberFormat(lang).format
   const size = fileSizeFormatter(lang)
   const metrics = [
@@ -71,27 +77,25 @@ function Results({
             </div>
           ))}
         </dl>
-        {report.unreadable.length > 0 && (
+        {skipped && (
           <details className="space-y-2 rounded-lg border px-3 py-2 text-sm">
-            <summary className="cursor-pointer font-medium">
-              {messages.skipped.replace(
-                "{count}",
-                count(report.unreadable.length)
-              )}
-            </summary>
+            <summary className="cursor-pointer font-medium">{skipped}</summary>
             <PathList paths={report.unreadable} />
           </details>
         )}
-        {report.groups.length === 0 ? (
+        {report.groups.length === 0 && !skipped && (
           <p className="text-sm text-muted-foreground">
             {messages.noDuplicates}
           </p>
-        ) : (
+        )}
+        {report.groups.length > 0 && (
           <ul className="grid min-w-0 gap-3">
-            {report.groups.slice(0, visible).map((group) => (
+            {report.groups.slice(0, visible).map((group, index) => (
               <li
                 key={group.paths[0]}
-                className="grid min-w-0 gap-3 rounded-lg border p-3 sm:p-4"
+                ref={index === firstNewIndex ? firstNewGroup : undefined}
+                tabIndex={index === firstNewIndex ? -1 : undefined}
+                className="grid min-w-0 gap-3 rounded-lg border p-3 focus-visible:ring-2 focus-visible:ring-ring sm:p-4"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <p className="text-sm font-medium">
@@ -110,6 +114,7 @@ function Results({
                     </bdi>
                   </p>
                   <ToolCopyButton
+                    className="min-h-11 sm:min-h-0"
                     value={group.paths.join("\n")}
                     copyLabel={messages.copyPaths}
                     copiedLabel={messages.copied}
@@ -125,8 +130,8 @@ function Results({
           <Button
             type="button"
             variant="outline"
-            className="justify-self-start"
-            onClick={() => setVisible(visible + GROUPS_PER_PAGE)}
+            className="min-h-11 justify-self-start sm:min-h-0"
+            onClick={() => setVisible((current) => current + GROUPS_PER_PAGE)}
           >
             {messages.showMore}
           </Button>
@@ -141,6 +146,11 @@ export default function DuplicateFileFinder({ lang, messages }: Props) {
   const active = useRef<AbortController>(null)
   const [status, setStatus] = useState<Status>({ kind: "idle" })
   const scanning = status.kind === "scanning"
+  const skippedCount =
+    status.kind === "done" ? status.report.unreadable.length : 0
+  const skipped = skippedCount
+    ? messages.skipped.replace("{count}", skippedCount.toLocaleString(lang))
+    : ""
 
   useEffect(() => () => active.current?.abort(), [])
 
@@ -172,19 +182,19 @@ export default function DuplicateFileFinder({ lang, messages }: Props) {
       <Card>
         <CardContent className="grid gap-3">
           {status.kind !== "idle" && status.folder && (
-            <p className="flex items-center gap-2 text-sm font-medium wrap-anywhere">
+            <p className="flex min-w-0 items-center gap-2 text-sm font-medium">
               <Folder
                 className="size-4 shrink-0 text-muted-foreground"
                 aria-hidden="true"
               />
-              <bdi>{status.folder}</bdi>
+              <bdi className="min-w-0 wrap-anywhere">{status.folder}</bdi>
             </p>
           )}
           <div className="flex flex-wrap items-center gap-2">
             <Button
               type="button"
               aria-disabled={scanning || undefined}
-              className="aria-disabled:opacity-50"
+              className="min-h-11 aria-disabled:opacity-50 sm:min-h-0"
               onClick={() => {
                 if (!scanning) picker.current?.click()
               }}
@@ -201,7 +211,12 @@ export default function DuplicateFileFinder({ lang, messages }: Props) {
                   : messages.changeFolder}
             </Button>
             {scanning && (
-              <Button type="button" variant="outline" onClick={cancel}>
+              <Button
+                type="button"
+                variant="outline"
+                className="min-h-11 sm:min-h-0"
+                onClick={cancel}
+              >
                 {messages.cancel}
               </Button>
             )}
@@ -240,9 +255,15 @@ export default function DuplicateFileFinder({ lang, messages }: Props) {
           <span role="status" className="sr-only">
             {scanning && messages.scanning}
             {status.kind === "done" &&
-              (status.report.groups.length
-                ? messages.results
-                : messages.noDuplicates)}
+              (status.report.groups.length || skipped ? (
+                <>
+                  {messages.duplicateGroups}{" "}
+                  <bdi>{status.report.groups.length.toLocaleString(lang)}</bdi>
+                  {skipped && <>. {skipped}</>}
+                </>
+              ) : (
+                messages.noDuplicates
+              ))}
           </span>
         </CardContent>
       </Card>
@@ -251,6 +272,7 @@ export default function DuplicateFileFinder({ lang, messages }: Props) {
         <Results
           lang={lang}
           messages={messages}
+          skipped={skipped}
           selected={status.selected}
           report={status.report}
         />

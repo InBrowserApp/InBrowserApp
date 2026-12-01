@@ -84,8 +84,25 @@ describe("Duplicate File Finder", () => {
     const more = await screen.findByRole("button", { name: messages.showMore })
     expect(screen.queryByText("downloads/12-copy.txt")).toBeNull()
     fireEvent.click(more)
-    expect(screen.getByText("downloads/12-copy.txt")).toBeTruthy()
+    const revealedGroup = screen
+      .getByText("downloads/12-copy.txt")
+      .closest("li[tabindex]")
+    expect(document.activeElement).toBe(revealedGroup)
     expect(screen.queryByRole("button", { name: messages.showMore })).toBeNull()
+  })
+
+  it("reports unreadable candidates without announcing a clean scan", async () => {
+    vi.spyOn(duplicates, "findDuplicates").mockResolvedValue({
+      ...empty,
+      unreadable: ["downloads/unavailable.txt"],
+    })
+    setup().choose([inputFile])
+    const skipped = messages.skipped.replace("{count}", "1")
+    expect(
+      await screen.findByText(skipped, { selector: "summary" })
+    ).toBeTruthy()
+    expect(screen.getByRole("status").textContent).toContain(skipped)
+    expect(screen.queryByText(messages.noDuplicates)).toBeNull()
   })
 
   it("can cancel a scan, recover from an error, and display an empty report", async () => {
