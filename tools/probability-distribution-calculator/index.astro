@@ -26,7 +26,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 )!
 ---
 
-<ToolPageShell title={meta.name} description={meta.description} className="[&_h1]:hyphens-auto [&_h1]:[overflow-wrap:anywhere]">
+<ToolPageShell title={meta.name} description={meta.description} className="[&_h1]:hyphens-auto [&_h1]:[overflow-wrap:anywhere] max-[360px]:[&_h1]:text-[27px]">
   <ProbabilityDistributionCalculator client:load lang={lang} messages={messages} />
   <ToolArticle className="[&_p_code]:whitespace-nowrap">
     <Intro />

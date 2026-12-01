@@ -2174,7 +2174,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Rechner für Wahrscheinlichkeitsverteilungen",
+    name: "Rechner für Wahrscheinlichkeiten",
     slug: "probability-distribution-calculator",
   },
   {

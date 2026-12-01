@@ -9,7 +9,7 @@
   "atLeast": "Mindestens",
   "exactly": "Genau",
   "mean": "Mittelwert (μ)",
-  "deviation": "Standardabweichung (σ)",
+  "deviation": "Std.-Abweichung (σ)",
   "trials": "Anzahl der Versuche (n)",
   "success": "Erfolgswahrscheinlichkeit (p)",
   "successHint": "Verwende einen Wert von 0 bis 1, etwa 0,5 für 50 %.",

@@ -56687,7 +56687,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "احسب الاحتمالات في التوزيع الطبيعي وتوزيع ذي الحدين وتوزيع بواسون. أوجد احتمال الذيل الأيسر أو الأيمن، أو احتمال مجال أو عدد محدد، ثم انسخ الناتج.",
       },
       de: {
-        name: "Rechner für Wahrscheinlichkeitsverteilungen",
+        name: "Rechner für Wahrscheinlichkeiten",
         description:
           "Berechne Wahrscheinlichkeiten für Normal-, Binomial- und Poissonverteilungen. Bestimme Wahrscheinlichkeiten bis oder ab einer Grenze, in einem Intervall oder für eine genaue Anzahl.",
       },
@@ -134419,7 +134419,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "احسب الاحتمالات في التوزيع الطبيعي وتوزيع ذي الحدين وتوزيع بواسون. أوجد احتمال الذيل الأيسر أو الأيمن، أو احتمال مجال أو عدد محدد، ثم انسخ الناتج.",
       },
       de: {
-        name: "Rechner für Wahrscheinlichkeitsverteilungen",
+        name: "Rechner für Wahrscheinlichkeiten",
         description:
           "Berechne Wahrscheinlichkeiten für Normal-, Binomial- und Poissonverteilungen. Bestimme Wahrscheinlichkeiten bis oder ab einer Grenze, in einem Intervall oder für eine genaue Anzahl.",
       },
