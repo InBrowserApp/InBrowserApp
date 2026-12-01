@@ -1,0 +1,16 @@
+{
+  "direction": "Tryb obliczeń",
+  "dateToWeek": "Według daty",
+  "weekToDates": "Według numeru tygodnia",
+  "date": "Data",
+  "today": "Dzisiaj",
+  "weekYear": "Rok ISO",
+  "week": "Numer tygodnia",
+  "isoWeek": "Tydzień ISO",
+  "weekRange": "Od poniedziałku do niedzieli",
+  "invalidDate": "Wpisz poprawną datę w kalendarzu gregoriańskim.",
+  "invalidYear": "Wpisz rok jako liczbę całkowitą od 1 do 9999.",
+  "weekLimit": "Wpisz numer tygodnia jako liczbę całkowitą od 1 do {max}.",
+  "copy": "Skopiuj kod tygodnia",
+  "copied": "Skopiowano"
+}

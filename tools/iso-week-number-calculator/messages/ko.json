@@ -1,0 +1,16 @@
+{
+  "direction": "변환 방향",
+  "dateToWeek": "날짜에서 주차로",
+  "weekToDates": "주차에서 날짜로",
+  "date": "날짜",
+  "today": "오늘",
+  "weekYear": "ISO 주차 연도",
+  "week": "주차",
+  "isoWeek": "ISO 주차",
+  "weekRange": "월요일부터 일요일까지",
+  "invalidDate": "올바른 그레고리력 날짜를 입력하세요.",
+  "invalidYear": "1부터 9999까지의 정수 연도를 입력하세요.",
+  "weekLimit": "1부터 {max}까지의 정수 주차를 입력하세요.",
+  "copy": "주 코드 복사",
+  "copied": "복사됨"
+}

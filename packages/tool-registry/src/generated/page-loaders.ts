@@ -301,6 +301,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ipv6-ula-generator": () => import("@tool/ipv6-ula-generator/page"),
   "ipynb-to-pdf-converter": () => import("@tool/ipynb-to-pdf-converter/page"),
   "isbn-validator": () => import("@tool/isbn-validator/page"),
+  "iso-week-number-calculator": () =>
+    import("@tool/iso-week-number-calculator/page"),
   "jmespath-tester": () => import("@tool/jmespath-tester/page"),
   "json-diff-path": () => import("@tool/json-diff-path/page"),
   "json-formatter": () => import("@tool/json-formatter/page"),

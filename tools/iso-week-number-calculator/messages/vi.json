@@ -1,0 +1,16 @@
+{
+  "direction": "Chiều chuyển đổi",
+  "dateToWeek": "Ngày sang tuần",
+  "weekToDates": "Tuần sang ngày",
+  "date": "Ngày",
+  "today": "Hôm nay",
+  "weekYear": "Năm theo tuần ISO",
+  "week": "Số tuần",
+  "isoWeek": "Tuần ISO",
+  "weekRange": "Thứ Hai đến Chủ nhật",
+  "invalidDate": "Nhập một ngày dương lịch hợp lệ.",
+  "invalidYear": "Nhập năm là số nguyên từ 1 đến 9999.",
+  "weekLimit": "Nhập số tuần là số nguyên từ 1 đến {max}.",
+  "copy": "Sao chép mã tuần",
+  "copied": "Đã sao chép"
+}

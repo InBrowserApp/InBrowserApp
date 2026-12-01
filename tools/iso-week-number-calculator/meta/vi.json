@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính số tuần ISO",
+  "description": "Tra số tuần ISO 8601 của một ngày hoặc tìm khoảng ngày từ thứ Hai đến Chủ nhật của một tuần ISO. Sao chép mã tuần theo định dạng YYYY-Www."
+}

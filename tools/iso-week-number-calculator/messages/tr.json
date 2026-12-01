@@ -1,0 +1,16 @@
+{
+  "direction": "Dönüştürme yönü",
+  "dateToWeek": "Tarihten haftaya",
+  "weekToDates": "Haftadan tarihlere",
+  "date": "Tarih",
+  "today": "Bugün",
+  "weekYear": "ISO hafta yılı",
+  "week": "Hafta numarası",
+  "isoWeek": "ISO haftası",
+  "weekRange": "Pazartesiden pazara",
+  "invalidDate": "Geçerli bir miladi tarih girin.",
+  "invalidYear": "1 ile 9999 arasında tam sayı olarak bir yıl girin.",
+  "weekLimit": "1 ile {max} arasında tam sayı olarak bir hafta numarası girin.",
+  "copy": "Hafta kodunu kopyala",
+  "copied": "Kopyalandı"
+}

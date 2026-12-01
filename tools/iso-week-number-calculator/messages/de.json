@@ -1,0 +1,16 @@
+{
+  "direction": "Umrechnungsrichtung",
+  "dateToWeek": "Datum → Woche",
+  "weekToDates": "Woche → Zeitraum",
+  "date": "Datum",
+  "today": "Heute",
+  "weekYear": "ISO-Wochenjahr",
+  "week": "Kalenderwoche",
+  "isoWeek": "ISO-Kalenderwoche",
+  "weekRange": "Montag bis Sonntag",
+  "invalidDate": "Gib ein gültiges gregorianisches Datum ein.",
+  "invalidYear": "Gib eine Jahreszahl von 1 bis 9999 ein.",
+  "weekLimit": "Gib eine ganze Kalenderwochennummer von 1 bis {max} ein.",
+  "copy": "Wochencode kopieren",
+  "copied": "Kopiert"
+}

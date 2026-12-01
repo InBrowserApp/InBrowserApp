@@ -1,0 +1,16 @@
+{
+  "direction": "Conversion direction",
+  "dateToWeek": "Date to week",
+  "weekToDates": "Week to dates",
+  "date": "Date",
+  "today": "Today",
+  "weekYear": "ISO week-year",
+  "week": "Week number",
+  "isoWeek": "ISO week",
+  "weekRange": "Monday through Sunday",
+  "invalidDate": "Enter a valid Gregorian date.",
+  "invalidYear": "Enter a whole year from 1 to 9999.",
+  "weekLimit": "Enter a whole week number from 1 to {max}.",
+  "copy": "Copy week code",
+  "copied": "Copied"
+}

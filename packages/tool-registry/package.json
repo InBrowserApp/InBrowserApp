@@ -251,6 +251,7 @@
     "@tool/ipv6-ula-generator": "workspace:*",
     "@tool/ipynb-to-pdf-converter": "workspace:*",
     "@tool/isbn-validator": "workspace:*",
+    "@tool/iso-week-number-calculator": "workspace:*",
     "@tool/jmespath-tester": "workspace:*",
     "@tool/json-diff-path": "workspace:*",
     "@tool/json-formatter": "workspace:*",

@@ -1,0 +1,16 @@
+{
+  "direction": "Omregningsretning",
+  "dateToWeek": "Dato → uke",
+  "weekToDates": "Uke → datoer",
+  "date": "Dato",
+  "today": "I dag",
+  "weekYear": "ISO-ukeår",
+  "week": "Ukenummer",
+  "isoWeek": "ISO-uke",
+  "weekRange": "Mandag til søndag",
+  "invalidDate": "Oppgi en gyldig gregoriansk dato.",
+  "invalidYear": "Oppgi et helt årstall fra 1 til 9999.",
+  "weekLimit": "Oppgi et helt ukenummer fra 1 til {max}.",
+  "copy": "Kopier ukekode",
+  "copied": "Kopiert"
+}

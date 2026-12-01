@@ -1,0 +1,16 @@
+{
+  "direction": "Direzione della conversione",
+  "dateToWeek": "Da data a settimana",
+  "weekToDates": "Da settimana a date",
+  "date": "Data",
+  "today": "Oggi",
+  "weekYear": "Anno della settimana ISO",
+  "week": "Numero della settimana",
+  "isoWeek": "Settimana ISO",
+  "weekRange": "Da lunedì a domenica",
+  "invalidDate": "Inserisci una data gregoriana valida.",
+  "invalidYear": "Inserisci un anno intero da 1 a 9999.",
+  "weekLimit": "Inserisci un numero di settimana intero da 1 a {max}.",
+  "copy": "Copia codice settimana",
+  "copied": "Codice copiato"
+}

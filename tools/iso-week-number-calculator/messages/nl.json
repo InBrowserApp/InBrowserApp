@@ -1,0 +1,16 @@
+{
+  "direction": "Omrekenrichting",
+  "dateToWeek": "Datum → week",
+  "weekToDates": "Week → datums",
+  "date": "Datum",
+  "today": "Vandaag",
+  "weekYear": "ISO-weekjaar",
+  "week": "Weeknummer",
+  "isoWeek": "ISO-week",
+  "weekRange": "Maandag tot en met zondag",
+  "invalidDate": "Vul een geldige gregoriaanse datum in.",
+  "invalidYear": "Vul een heel jaartal tussen 1 en 9999 in.",
+  "weekLimit": "Vul een geheel weeknummer van 1 tot en met {max} in.",
+  "copy": "Weekcode kopiëren",
+  "copied": "Gekopieerd"
+}

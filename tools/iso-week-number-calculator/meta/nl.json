@@ -1,0 +1,4 @@
+{
+  "name": "ISO-weeknummer berekenen",
+  "description": "Vind het ISO 8601-weeknummer bij een datum of zoek de maandag en zondag van een ISO-week op. Kopieer de weekcode in het formaat YYYY-Www."
+}

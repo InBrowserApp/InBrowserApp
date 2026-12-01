@@ -1,0 +1,4 @@
+{
+  "name": "Beregn ISO-ukenummer",
+  "description": "Finn ukenummeret etter ISO 8601 for en dato, eller slå opp datoene for mandag og søndag i en ISO-uke. Kopier ukekoden i formatet YYYY-Www."
+}

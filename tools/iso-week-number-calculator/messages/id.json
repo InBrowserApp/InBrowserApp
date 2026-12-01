@@ -1,0 +1,16 @@
+{
+  "direction": "Arah konversi",
+  "dateToWeek": "Tanggal ke minggu",
+  "weekToDates": "Minggu ke rentang tanggal",
+  "date": "Tanggal",
+  "today": "Hari ini",
+  "weekYear": "Tahun minggu ISO",
+  "week": "Nomor minggu",
+  "isoWeek": "Minggu ISO",
+  "weekRange": "Senin hingga Minggu",
+  "invalidDate": "Masukkan tanggal Masehi yang valid.",
+  "invalidYear": "Masukkan tahun sebagai bilangan bulat dari 1 hingga 9999.",
+  "weekLimit": "Masukkan nomor minggu sebagai bilangan bulat dari 1 hingga {max}.",
+  "copy": "Salin kode minggu",
+  "copied": "Disalin"
+}

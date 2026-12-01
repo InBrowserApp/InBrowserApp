@@ -1223,6 +1223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "isbn-validator",
   },
   {
+    category: "time",
+    name: "ISO 주차 계산기",
+    slug: "iso-week-number-calculator",
+  },
+  {
     category: "json",
     name: "JMESPath 테스트기",
     slug: "jmespath-tester",
