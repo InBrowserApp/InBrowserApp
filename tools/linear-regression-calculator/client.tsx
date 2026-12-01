@@ -15,7 +15,6 @@ import type englishMessages from "./messages/en.json"
 export type Messages = typeof englishMessages
 
 const example = "1\t3\n2\t5\n3\t7\n4\t8"
-const coefficientDigits = 16
 
 export default function LinearRegressionCalculator({
   lang,
@@ -48,6 +47,7 @@ export default function LinearRegressionCalculator({
     predictionInput &&
     (predictionInput.lt(fit.minX) || predictionInput.gt(fit.maxX))
 
+  const coefficientDigits = fit && fit.intercept.e >= 15 ? 21 : 16
   const slope = fit ? formatNumber(fit.slope, lang, coefficientDigits) : ""
   const approximate =
     fit &&

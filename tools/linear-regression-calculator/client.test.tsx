@@ -109,6 +109,15 @@ describe("Linear Regression Calculator", () => {
     const chart = within(screen.getByRole("img", { name: messages.plot }))
     expect(chart.getByText("1.7E12")).toBeTruthy()
     expect(chart.getByText("1.700000000001E12")).toBeTruthy()
+
+    fireEvent.change(pairs, {
+      target: { value: "1700000000000000000 2\n1700000000000000001 5" },
+    })
+    fireEvent.change(x, { target: { value: "1700000000000000000" } })
+    expect(screen.getByText("ŷ = 3x − 5.099999999999999998E18")).toBeTruthy()
+    expect(
+      screen.getByRole("status", { name: messages.outputY }).textContent
+    ).toBe("2")
   })
 
   it("offers a relative axis for closer values and indicates rounded equations", () => {
