@@ -34778,6 +34778,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "multitouch-test",
+    language: "ar",
+  },
+  {
+    slug: "multitouch-test",
+    language: "de",
+  },
+  {
+    slug: "multitouch-test",
+    language: "en",
+  },
+  {
+    slug: "multitouch-test",
+    language: "es",
+  },
+  {
+    slug: "multitouch-test",
+    language: "fr",
+  },
+  {
+    slug: "multitouch-test",
+    language: "he",
+  },
+  {
+    slug: "multitouch-test",
+    language: "hi",
+  },
+  {
+    slug: "multitouch-test",
+    language: "id",
+  },
+  {
+    slug: "multitouch-test",
+    language: "it",
+  },
+  {
+    slug: "multitouch-test",
+    language: "ja",
+  },
+  {
+    slug: "multitouch-test",
+    language: "ko",
+  },
+  {
+    slug: "multitouch-test",
+    language: "ms",
+  },
+  {
+    slug: "multitouch-test",
+    language: "nl",
+  },
+  {
+    slug: "multitouch-test",
+    language: "no",
+  },
+  {
+    slug: "multitouch-test",
+    language: "pl",
+  },
+  {
+    slug: "multitouch-test",
+    language: "pt",
+  },
+  {
+    slug: "multitouch-test",
+    language: "ru",
+  },
+  {
+    slug: "multitouch-test",
+    language: "sv",
+  },
+  {
+    slug: "multitouch-test",
+    language: "th",
+  },
+  {
+    slug: "multitouch-test",
+    language: "tr",
+  },
+  {
+    slug: "multitouch-test",
+    language: "vi",
+  },
+  {
+    slug: "multitouch-test",
+    language: "zh-CN",
+  },
+  {
+    slug: "multitouch-test",
+    language: "zh-TW",
+  },
+  {
     slug: "murmurhash3-x64-128-hash-text-or-file",
     language: "ar",
   },

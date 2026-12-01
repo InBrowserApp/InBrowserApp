@@ -1,0 +1,4 @@
+{
+  "name": "Kiểm tra màn hình cảm ứng đa điểm",
+  "description": "Kiểm tra màn hình cảm ứng nhận được bao nhiêu ngón tay cùng lúc. Theo dõi dấu vị trí chạm, xem số điểm chạm đồng thời cao nhất và giới hạn do trình duyệt báo."
+}

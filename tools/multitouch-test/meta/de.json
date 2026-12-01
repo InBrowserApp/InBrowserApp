@@ -1,0 +1,4 @@
+{
+  "name": "Touchscreen- und Multitouch-Test",
+  "description": "Teste, wie viele Finger dein Touchscreen gleichzeitig erkennt. Verfolge die Berührungspunkte und sieh den beobachteten Höchstwert sowie das vom Browser gemeldete Limit."
+}

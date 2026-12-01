@@ -1,0 +1,10 @@
+{
+  "active": "目前觸控點",
+  "peak": "本次最高觸控點",
+  "reported": "瀏覽器回報上限",
+  "unavailable": "無法取得",
+  "area": "觸控測試區",
+  "hint": "用多根手指同時按住。",
+  "tryTouchscreen": "請在觸控螢幕裝置上開啟此測試。",
+  "reset": "重設測試"
+}

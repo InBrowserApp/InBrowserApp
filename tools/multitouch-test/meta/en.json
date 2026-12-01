@@ -1,0 +1,4 @@
+{
+  "name": "Touchscreen & Multi-Touch Test",
+  "description": "Test how many fingers your touchscreen registers at once. Follow live touch markers, check the highest simultaneous count, and see what limit your browser reports."
+}

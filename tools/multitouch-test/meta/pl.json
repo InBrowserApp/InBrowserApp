@@ -1,0 +1,4 @@
+{
+  "name": "Test ekranu dotykowego i wielodotyku",
+  "description": "Sprawdź, ile palców ekran dotykowy wykrywa jednocześnie. Śledź znaczniki dotyku na żywo, zobacz najwyższą zmierzoną liczbę dotknięć i sprawdź limit zgłaszany przez przeglądarkę."
+}

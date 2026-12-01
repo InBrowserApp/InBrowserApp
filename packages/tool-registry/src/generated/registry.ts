@@ -49372,6 +49372,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["email-viewer", "email-attachment-extractor"],
   },
   {
+    slug: "multitouch-test",
+    category: "misc",
+    icon: "hand",
+    tags: [
+      "touchscreen test",
+      "touch screen test",
+      "multi touch test",
+      "multitouch",
+      "touch points",
+      "touch panel",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار شاشة اللمس واللمس المتعدد",
+        description:
+          "اختبر عدد الأصابع التي تسجّلها شاشة اللمس في وقت واحد. تابع نقاط اللمس مباشرة، واعرف أعلى عدد سجّله الاختبار والحدّ الذي يعلنه المتصفّح.",
+      },
+      de: {
+        name: "Touchscreen- und Multitouch-Test",
+        description:
+          "Teste, wie viele Finger dein Touchscreen gleichzeitig erkennt. Verfolge die Berührungspunkte und sieh den beobachteten Höchstwert sowie das vom Browser gemeldete Limit.",
+      },
+      en: {
+        name: "Touchscreen & Multi-Touch Test",
+        description:
+          "Test how many fingers your touchscreen registers at once. Follow live touch markers, check the highest simultaneous count, and see what limit your browser reports.",
+      },
+      es: {
+        name: "Prueba de pantalla multitáctil",
+        description:
+          "Comprueba cuántos dedos registra tu pantalla táctil a la vez. Sigue los marcadores en tiempo real y consulta el máximo observado y el límite que indica el navegador.",
+      },
+      fr: {
+        name: "Test d’écran tactile multipoint",
+        description:
+          "Vérifiez combien de doigts votre écran tactile détecte à la fois. Suivez les repères en direct, consultez le maximum observé et la limite indiquée par votre navigateur.",
+      },
+      he: {
+        name: "בדיקת מסך מגע ומולטי־טאץ׳",
+        description:
+          "בדקו כמה אצבעות מסך המגע מזהה בו־זמנית. עקבו אחר סמני המגע בזמן אמת וראו את מספר המגעים המרבי שנמדד ואת המגבלה שעליה הדפדפן מדווח.",
+      },
+      hi: {
+        name: "टचस्क्रीन और मल्टी-टच टेस्ट",
+        description:
+          "जाँचें कि आपकी टचस्क्रीन एक साथ कितनी उँगलियाँ पहचानती है। लाइव स्पर्श बिंदु, टेस्ट में दर्ज सबसे बड़ी संख्या और ब्राउज़र की बताई सीमा देखें।",
+      },
+      id: {
+        name: "Tes Layar Sentuh dan Multi-Touch",
+        description:
+          "Uji berapa banyak jari yang dapat dideteksi layar sentuh sekaligus. Pantau penanda sentuhan, lihat jumlah tertinggi, dan periksa batas yang dilaporkan browser.",
+      },
+      it: {
+        name: "Test dello schermo multitouch",
+        description:
+          "Verifica quante dita rileva contemporaneamente il touchscreen. Segui gli indicatori in tempo reale, controlla il massimo osservato e consulta il limite dichiarato dal browser.",
+      },
+      ja: {
+        name: "タッチスクリーン・マルチタッチテスト",
+        description:
+          "タッチスクリーンが同時に何本の指を認識するかテストします。リアルタイムのマーカー、実測した同時タッチ数の最大値、ブラウザの報告する上限を確認できます。",
+      },
+      ko: {
+        name: "터치스크린 및 멀티터치 테스트",
+        description:
+          "터치스크린이 손가락을 동시에 몇 개 인식하는지 확인하세요. 실시간 터치 표시와 테스트 중 최대 동시 터치 수, 브라우저가 보고한 한도를 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Ujian Skrin Sentuh dan Multisentuh",
+        description:
+          "Uji berapa banyak jari yang dapat dikesan serentak oleh skrin sentuh. Lihat penanda sentuhan secara langsung, bilangan tertinggi yang dicapai dan had yang dilaporkan pelayar.",
+      },
+      nl: {
+        name: "Touchscreen- en multitouchtest",
+        description:
+          "Test hoeveel vingers je touchscreen tegelijk registreert. Volg de aanraakpunten live, bekijk het hoogste gemeten aantal en controleer welke limiet je browser meldt.",
+      },
+      no: {
+        name: "Test av berøringsskjerm og flerberøring",
+        description:
+          "Test hvor mange fingre berøringsskjermen registrerer samtidig. Følg berøringsmarkørene direkte, se det høyeste målte antallet og sjekk grensen nettleseren rapporterer.",
+      },
+      pl: {
+        name: "Test ekranu dotykowego i wielodotyku",
+        description:
+          "Sprawdź, ile palców ekran dotykowy wykrywa jednocześnie. Śledź znaczniki dotyku na żywo, zobacz najwyższą zmierzoną liczbę dotknięć i sprawdź limit zgłaszany przez przeglądarkę.",
+      },
+      pt: {
+        name: "Teste de tela multitoque",
+        description:
+          "Verifique quantos dedos sua tela sensível ao toque detecta ao mesmo tempo. Acompanhe os marcadores ao vivo e confira o máximo observado e o limite informado pelo navegador.",
+      },
+      ru: {
+        name: "Тест сенсорного экрана и мультитача",
+        description:
+          "Узнайте, сколько пальцев сенсорный экран распознаёт одновременно. Следите за метками касаний, проверьте наибольшее измеренное число и посмотрите, какой предел сообщает браузер.",
+      },
+      sv: {
+        name: "Test av pekskärm och multitouch",
+        description:
+          "Testa hur många fingrar pekskärmen registrerar samtidigt. Följ markörerna live, se det högsta uppmätta antalet samtidiga beröringar och kontrollera vilken gräns webbläsaren rapporterar.",
+      },
+      th: {
+        name: "ทดสอบหน้าจอสัมผัสและมัลติทัช",
+        description:
+          "ทดสอบว่าหน้าจอรับการสัมผัสพร้อมกันได้กี่นิ้ว ดูตำแหน่งสัมผัสแบบเรียลไทม์ จำนวนจุดสัมผัสพร้อมกันสูงสุด และขีดจำกัดที่เบราว์เซอร์แจ้ง",
+      },
+      tr: {
+        name: "Dokunmatik Ekran ve Çoklu Dokunma Testi",
+        description:
+          "Dokunmatik ekranınızın aynı anda kaç parmağı algıladığını test edin. Canlı temas işaretlerini, ölçülen en yüksek temas sayısını ve tarayıcının bildirdiği sınırı görün.",
+      },
+      vi: {
+        name: "Kiểm tra màn hình cảm ứng đa điểm",
+        description:
+          "Kiểm tra màn hình cảm ứng nhận được bao nhiêu ngón tay cùng lúc. Theo dõi dấu vị trí chạm, xem số điểm chạm đồng thời cao nhất và giới hạn do trình duyệt báo.",
+      },
+      "zh-CN": {
+        name: "触摸屏与多点触控测试",
+        description:
+          "测试触摸屏同时识别多少根手指。查看实时触点标记、本次最高同时触点数，以及浏览器报告的上限。",
+      },
+      "zh-TW": {
+        name: "觸控螢幕與多點觸控測試",
+        description:
+          "測試觸控螢幕同時辨識多少根手指。查看即時觸控點標記、本次最高同時觸控點數，以及瀏覽器回報的上限。",
+      },
+    },
+    relatedGroups: ["input-device-tests"],
+    relatedTools: ["mouse-tester", "screen-size-ppi-calculator"],
+  },
+  {
     slug: "murmurhash3-x64-128-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -130325,6 +130457,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["email-files"],
     relatedTools: ["email-viewer", "email-attachment-extractor"],
+  },
+  "multitouch-test": {
+    slug: "multitouch-test",
+    category: "misc",
+    icon: "hand",
+    tags: [
+      "touchscreen test",
+      "touch screen test",
+      "multi touch test",
+      "multitouch",
+      "touch points",
+      "touch panel",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار شاشة اللمس واللمس المتعدد",
+        description:
+          "اختبر عدد الأصابع التي تسجّلها شاشة اللمس في وقت واحد. تابع نقاط اللمس مباشرة، واعرف أعلى عدد سجّله الاختبار والحدّ الذي يعلنه المتصفّح.",
+      },
+      de: {
+        name: "Touchscreen- und Multitouch-Test",
+        description:
+          "Teste, wie viele Finger dein Touchscreen gleichzeitig erkennt. Verfolge die Berührungspunkte und sieh den beobachteten Höchstwert sowie das vom Browser gemeldete Limit.",
+      },
+      en: {
+        name: "Touchscreen & Multi-Touch Test",
+        description:
+          "Test how many fingers your touchscreen registers at once. Follow live touch markers, check the highest simultaneous count, and see what limit your browser reports.",
+      },
+      es: {
+        name: "Prueba de pantalla multitáctil",
+        description:
+          "Comprueba cuántos dedos registra tu pantalla táctil a la vez. Sigue los marcadores en tiempo real y consulta el máximo observado y el límite que indica el navegador.",
+      },
+      fr: {
+        name: "Test d’écran tactile multipoint",
+        description:
+          "Vérifiez combien de doigts votre écran tactile détecte à la fois. Suivez les repères en direct, consultez le maximum observé et la limite indiquée par votre navigateur.",
+      },
+      he: {
+        name: "בדיקת מסך מגע ומולטי־טאץ׳",
+        description:
+          "בדקו כמה אצבעות מסך המגע מזהה בו־זמנית. עקבו אחר סמני המגע בזמן אמת וראו את מספר המגעים המרבי שנמדד ואת המגבלה שעליה הדפדפן מדווח.",
+      },
+      hi: {
+        name: "टचस्क्रीन और मल्टी-टच टेस्ट",
+        description:
+          "जाँचें कि आपकी टचस्क्रीन एक साथ कितनी उँगलियाँ पहचानती है। लाइव स्पर्श बिंदु, टेस्ट में दर्ज सबसे बड़ी संख्या और ब्राउज़र की बताई सीमा देखें।",
+      },
+      id: {
+        name: "Tes Layar Sentuh dan Multi-Touch",
+        description:
+          "Uji berapa banyak jari yang dapat dideteksi layar sentuh sekaligus. Pantau penanda sentuhan, lihat jumlah tertinggi, dan periksa batas yang dilaporkan browser.",
+      },
+      it: {
+        name: "Test dello schermo multitouch",
+        description:
+          "Verifica quante dita rileva contemporaneamente il touchscreen. Segui gli indicatori in tempo reale, controlla il massimo osservato e consulta il limite dichiarato dal browser.",
+      },
+      ja: {
+        name: "タッチスクリーン・マルチタッチテスト",
+        description:
+          "タッチスクリーンが同時に何本の指を認識するかテストします。リアルタイムのマーカー、実測した同時タッチ数の最大値、ブラウザの報告する上限を確認できます。",
+      },
+      ko: {
+        name: "터치스크린 및 멀티터치 테스트",
+        description:
+          "터치스크린이 손가락을 동시에 몇 개 인식하는지 확인하세요. 실시간 터치 표시와 테스트 중 최대 동시 터치 수, 브라우저가 보고한 한도를 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Ujian Skrin Sentuh dan Multisentuh",
+        description:
+          "Uji berapa banyak jari yang dapat dikesan serentak oleh skrin sentuh. Lihat penanda sentuhan secara langsung, bilangan tertinggi yang dicapai dan had yang dilaporkan pelayar.",
+      },
+      nl: {
+        name: "Touchscreen- en multitouchtest",
+        description:
+          "Test hoeveel vingers je touchscreen tegelijk registreert. Volg de aanraakpunten live, bekijk het hoogste gemeten aantal en controleer welke limiet je browser meldt.",
+      },
+      no: {
+        name: "Test av berøringsskjerm og flerberøring",
+        description:
+          "Test hvor mange fingre berøringsskjermen registrerer samtidig. Følg berøringsmarkørene direkte, se det høyeste målte antallet og sjekk grensen nettleseren rapporterer.",
+      },
+      pl: {
+        name: "Test ekranu dotykowego i wielodotyku",
+        description:
+          "Sprawdź, ile palców ekran dotykowy wykrywa jednocześnie. Śledź znaczniki dotyku na żywo, zobacz najwyższą zmierzoną liczbę dotknięć i sprawdź limit zgłaszany przez przeglądarkę.",
+      },
+      pt: {
+        name: "Teste de tela multitoque",
+        description:
+          "Verifique quantos dedos sua tela sensível ao toque detecta ao mesmo tempo. Acompanhe os marcadores ao vivo e confira o máximo observado e o limite informado pelo navegador.",
+      },
+      ru: {
+        name: "Тест сенсорного экрана и мультитача",
+        description:
+          "Узнайте, сколько пальцев сенсорный экран распознаёт одновременно. Следите за метками касаний, проверьте наибольшее измеренное число и посмотрите, какой предел сообщает браузер.",
+      },
+      sv: {
+        name: "Test av pekskärm och multitouch",
+        description:
+          "Testa hur många fingrar pekskärmen registrerar samtidigt. Följ markörerna live, se det högsta uppmätta antalet samtidiga beröringar och kontrollera vilken gräns webbläsaren rapporterar.",
+      },
+      th: {
+        name: "ทดสอบหน้าจอสัมผัสและมัลติทัช",
+        description:
+          "ทดสอบว่าหน้าจอรับการสัมผัสพร้อมกันได้กี่นิ้ว ดูตำแหน่งสัมผัสแบบเรียลไทม์ จำนวนจุดสัมผัสพร้อมกันสูงสุด และขีดจำกัดที่เบราว์เซอร์แจ้ง",
+      },
+      tr: {
+        name: "Dokunmatik Ekran ve Çoklu Dokunma Testi",
+        description:
+          "Dokunmatik ekranınızın aynı anda kaç parmağı algıladığını test edin. Canlı temas işaretlerini, ölçülen en yüksek temas sayısını ve tarayıcının bildirdiği sınırı görün.",
+      },
+      vi: {
+        name: "Kiểm tra màn hình cảm ứng đa điểm",
+        description:
+          "Kiểm tra màn hình cảm ứng nhận được bao nhiêu ngón tay cùng lúc. Theo dõi dấu vị trí chạm, xem số điểm chạm đồng thời cao nhất và giới hạn do trình duyệt báo.",
+      },
+      "zh-CN": {
+        name: "触摸屏与多点触控测试",
+        description:
+          "测试触摸屏同时识别多少根手指。查看实时触点标记、本次最高同时触点数，以及浏览器报告的上限。",
+      },
+      "zh-TW": {
+        name: "觸控螢幕與多點觸控測試",
+        description:
+          "測試觸控螢幕同時辨識多少根手指。查看即時觸控點標記、本次最高同時觸控點數，以及瀏覽器回報的上限。",
+      },
+    },
+    relatedGroups: ["input-device-tests"],
+    relatedTools: ["mouse-tester", "screen-size-ppi-calculator"],
   },
   "murmurhash3-x64-128-hash-text-or-file": {
     slug: "murmurhash3-x64-128-hash-text-or-file",

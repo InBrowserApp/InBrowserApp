@@ -1893,6 +1893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "msg-emlx-to-eml-converter",
   },
   {
+    category: "misc",
+    name: "Kiểm tra màn hình cảm ứng đa điểm",
+    slug: "multitouch-test",
+  },
+  {
     category: "crypto",
     name: "Băm văn bản hoặc tệp bằng MurmurHash3 (x64 128-bit)",
     slug: "murmurhash3-x64-128-hash-text-or-file",
