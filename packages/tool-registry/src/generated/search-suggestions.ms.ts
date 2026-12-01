@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aes-encryptor",
   },
   {
+    category: "web",
+    name: "Penyulitan dan Penyahsulitan Fail age",
+    slug: "age-file-encryption",
+  },
+  {
     category: "image",
     name: "Tingkatkan Resolusi Imej dengan AI",
     slug: "ai-image-upscaler",

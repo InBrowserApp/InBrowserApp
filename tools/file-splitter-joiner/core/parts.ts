@@ -1,3 +1,5 @@
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
+
 export const SIZE_UNITS = { B: 1, KiB: 1024, MiB: 1024 ** 2, GiB: 1024 ** 3 }
 export type SizeUnit = keyof typeof SIZE_UNITS
 
@@ -13,23 +15,9 @@ export type SplitPlan = Readonly<{
   size: number
 }>
 
-const encoder = new TextEncoder()
-const decoder = new TextDecoder("utf-8", { ignoreBOM: true })
-
 function partBaseName(name: string, count: number) {
-  const flatName = name.replace(/[/\\]/g, "_")
   const digits = Math.max(3, String(count).length)
-  const maxBytes = 255 - ".part-of-".length - digits * 2
-  if (encoder.encode(flatName).length <= maxBytes) return flatName
-
-  const dot = flatName.lastIndexOf(".")
-  const suffix = dot > 0 ? flatName.slice(dot) : ""
-  const suffixBytes = encoder.encode(suffix).length
-  const extension = suffixBytes <= 32 ? suffix : ""
-  const prefix = new Uint8Array(maxBytes - (extension ? suffixBytes : 0))
-  const { written } = encoder.encodeInto(flatName, prefix)
-  const stem = decoder.decode(prefix.subarray(0, written)).replace(/[. ]+$/, "")
-  return (stem || "_") + extension
+  return fitDownloadName(name, ".part-of-".length + digits * 2)
 }
 
 export function planSplit(file: File, size: number): SplitPlan {
@@ -120,7 +108,7 @@ export function planJoin(files: readonly File[]): JoinPlan | undefined {
   }
   return {
     kind: "ready",
-    name: selected.name,
+    name: fitDownloadName(selected.name),
     files: ordered,
     size,
     totalKnown: selected.total !== null,

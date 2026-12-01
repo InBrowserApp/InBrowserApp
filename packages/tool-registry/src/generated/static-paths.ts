@@ -1198,6 +1198,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "age-file-encryption",
+    language: "ar",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "de",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "en",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "es",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "fr",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "he",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "hi",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "id",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "it",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "ja",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "ko",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "ms",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "nl",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "no",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "pl",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "pt",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "ru",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "sv",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "th",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "tr",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "vi",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "zh-CN",
+  },
+  {
+    slug: "age-file-encryption",
+    language: "zh-TW",
+  },
+  {
     slug: "ai-image-upscaler",
     language: "ar",
   },

@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aes-encryptor",
   },
   {
+    category: "web",
+    name: "Mã hóa và giải mã tệp age",
+    slug: "age-file-encryption",
+  },
+  {
     category: "image",
     name: "Tăng độ phân giải ảnh bằng AI",
     slug: "ai-image-upscaler",

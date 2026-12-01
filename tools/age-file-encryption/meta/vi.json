@@ -1,0 +1,4 @@
+{
+  "name": "Mã hóa và giải mã tệp age",
+  "description": "Mã hóa và giải mã tệp .age bằng cụm mật khẩu hoặc khóa age gốc. Mở tệp age nhị phân hoặc ASCII-armored rồi tải kết quả từ trình duyệt."
+}

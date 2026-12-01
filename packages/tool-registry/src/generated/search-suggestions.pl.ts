@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aes-encryptor",
   },
   {
+    category: "web",
+    name: "Szyfrowanie i odszyfrowywanie plików age",
+    slug: "age-file-encryption",
+  },
+  {
     category: "image",
     name: "Powiększanie obrazów z AI",
     slug: "ai-image-upscaler",

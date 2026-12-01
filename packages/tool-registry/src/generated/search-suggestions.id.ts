@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aes-encryptor",
   },
   {
+    category: "web",
+    name: "Enkripsi dan Dekripsi Berkas age",
+    slug: "age-file-encryption",
+  },
+  {
     category: "image",
     name: "Tingkatkan Resolusi Gambar dengan AI",
     slug: "ai-image-upscaler",

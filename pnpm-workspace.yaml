@@ -276,6 +276,7 @@ catalog:
   "@zxing/browser": ^0.2.1
   "@zxing/library": ^0.23.0
   abcjs: 6.7.3
+  age-encryption: 0.3.1
   ajv: ^8.20.0
   ajv-formats: ^3.0.1
   astro: ^7.4.12

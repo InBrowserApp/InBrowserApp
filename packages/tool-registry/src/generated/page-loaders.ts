@@ -22,6 +22,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/adler32-hash-text-or-file/page"),
   "aes-decryptor": () => import("@tool/aes-decryptor/page"),
   "aes-encryptor": () => import("@tool/aes-encryptor/page"),
+  "age-file-encryption": () => import("@tool/age-file-encryption/page"),
   "ai-image-upscaler": () => import("@tool/ai-image-upscaler/page"),
   "animated-avif-converter": () => import("@tool/animated-avif-converter/page"),
   "animated-webp-maker": () => import("@tool/animated-webp-maker/page"),
