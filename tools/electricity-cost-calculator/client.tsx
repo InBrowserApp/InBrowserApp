@@ -25,12 +25,16 @@ function readNonnegative(input: string, lang: string) {
   return value.lt(0) ? null : value
 }
 
-function exactFormat(format: Intl.NumberFormat, value: Decimal) {
+function exactFormat(
+  format: Intl.NumberFormat,
+  value: Decimal,
+  overflow = (amount: Decimal) => amount.toExponential(5)
+) {
   // Intl accepts decimal strings for the exact value.
   const localize = format.format as (amount: string | number) => string
   return Number.isFinite(value.toNumber())
     ? localize(value.toString())
-    : value.toExponential(5)
+    : overflow(value)
 }
 
 function ElectricityCostCalculator({
@@ -76,54 +80,58 @@ function ElectricityCostCalculator({
   const fixed = appliance ? zero : values.fixed
   const result =
     usage && values.rate && fixed
-      ? estimateCost(usage, values.rate, fixed)
+      ? { ...estimateCost(usage, values.rate, fixed), usage }
       : null
-  const daily =
-    energy && values.rate
-      ? estimateCost(energy.daily, values.rate, zero).total
-      : null
+  const daily = energy && values.rate ? energy.daily.times(values.rate) : null
 
   const moneyOptions = { minimumFractionDigits: 2, maximumFractionDigits: 2 }
   const moneyFormat = new Intl.NumberFormat(lang, moneyOptions)
+  const dailyMoneyFormat = new Intl.NumberFormat(lang, {
+    ...moneyOptions,
+    maximumFractionDigits: 4,
+  })
   const energyFormat = new Intl.NumberFormat(lang, { maximumFractionDigits: 4 })
-  const tinyEnergyFormat = new Intl.NumberFormat(lang, {
+  const tinyNumberFormat = new Intl.NumberFormat(lang, {
     notation: "scientific",
     maximumSignificantDigits: 4,
   })
-  const formatEnergy = (amount: Decimal) =>
+  const formatEstimate = (format: Intl.NumberFormat, amount: Decimal) =>
     exactFormat(
-      amount.gt(0) && amount.lt("0.0001") ? tinyEnergyFormat : energyFormat,
+      amount.gt(0) && amount.lt("0.0001") ? tinyNumberFormat : format,
       amount
-    ) + " kWh"
+    )
+  const formatEnergy = (amount: Decimal) =>
+    formatEstimate(energyFormat, amount) + " kWh"
   const formatMoney = (amount: Decimal) => exactFormat(moneyFormat, amount)
   const copyPrice =
     result &&
-    (Number.isFinite(result.total.toNumber())
-      ? exactFormat(
-          new Intl.NumberFormat(lang, { ...moneyOptions, useGrouping: false }),
-          result.total
-        )
-      : result.total.toFixed(2))
-  const metrics = result &&
-    usage && [
-      { label: messages.totalCost, value: formatMoney(result.total) },
-      { label: messages.energyUsed, value: formatEnergy(usage) },
-      ...(energy && daily
-        ? [
-            { label: messages.dailyEnergy, value: formatEnergy(energy.daily) },
-            { label: messages.dailyCost, value: formatMoney(daily) },
-          ]
-        : [
-            {
-              label: messages.energyCharge,
-              value: formatMoney(result.energyCharge),
-            },
-            {
-              label: messages.fixedCharge,
-              value: formatMoney(result.fixedCharge),
-            },
-          ]),
-    ]
+    exactFormat(
+      new Intl.NumberFormat(lang, { ...moneyOptions, useGrouping: false }),
+      result.total,
+      (amount) => amount.toFixed(2)
+    )
+  const metrics = result && [
+    { label: messages.totalCost, value: formatMoney(result.total) },
+    { label: messages.energyUsed, value: formatEnergy(result.usage) },
+    ...(energy && daily
+      ? [
+          { label: messages.dailyEnergy, value: formatEnergy(energy.daily) },
+          {
+            label: messages.dailyCost,
+            value: formatEstimate(dailyMoneyFormat, daily),
+          },
+        ]
+      : [
+          {
+            label: messages.energyCharge,
+            value: formatMoney(result.energyCharge),
+          },
+          {
+            label: messages.fixedCharge,
+            value: formatMoney(result.fixedCharge),
+          },
+        ]),
+  ]
 
   return (
     <div className="grid items-start gap-5 lg:grid-cols-2">

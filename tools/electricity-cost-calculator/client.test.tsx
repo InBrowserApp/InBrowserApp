@@ -56,6 +56,16 @@ test("adds the optional fixed charge to known usage and remembers both modes", (
   )
 })
 
+test("shows a sub-cent daily cost for a low-power appliance", () => {
+  render(<Client lang="en" messages={messages} />)
+  change(messages.power, "1")
+  change(messages.hours, "12")
+  change(messages.days, "365")
+  const status = screen.getByRole("status")
+  expect(status.textContent).toContain("1.10")
+  expect(status.textContent).toContain("0.003")
+})
+
 test("checks hours and days, recovers from edits, and accepts localized rates", () => {
   render(<Client lang="de" messages={messages} />)
   const status = screen.getByRole("status")
