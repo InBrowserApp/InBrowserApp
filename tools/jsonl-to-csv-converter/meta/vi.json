@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ chuyển JSONL sang CSV",
+  "description": "Chuyển JSON Lines (.jsonl hoặc .ndjson) sang CSV ngay trong trình duyệt. Dán dữ liệu hoặc mở tệp, xem trước kết quả rồi sao chép hoặc tải xuống."
+}

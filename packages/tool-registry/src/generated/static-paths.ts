@@ -26038,6 +26038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "jsonl-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "jsonl-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "jsonl-viewer",
     language: "ar",
   },

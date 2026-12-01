@@ -36888,6 +36888,132 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["yaml-to-json-converter", "json-formatter"],
   },
   {
+    slug: "jsonl-to-csv-converter",
+    category: "json",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: ["jsonl", "json lines", "ndjson", "csv", "spreadsheet", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل JSONL إلى CSV",
+        description:
+          "حوّل ملفات JSON Lines بامتداد ‎.jsonl‎ أو ‎.ndjson‎ إلى CSV في متصفحك. الصق السجلات أو افتح ملفًا، ثم عاين النتيجة وانسخها أو نزّلها.",
+      },
+      de: {
+        name: "JSONL in CSV umwandeln",
+        description:
+          "Wandle JSON Lines (.jsonl oder .ndjson) direkt im Browser in CSV um. Füge Datensätze ein oder öffne eine Datei. Zeige das Ergebnis an, kopiere es oder lade es herunter.",
+      },
+      en: {
+        name: "JSONL to CSV Converter",
+        description:
+          "Convert JSON Lines (.jsonl or .ndjson) to CSV in your browser. Paste records or open a file, preview the result, and copy or download it.",
+      },
+      es: {
+        name: "Convertidor de JSONL a CSV",
+        description:
+          "Convierte JSON Lines (.jsonl o .ndjson) a CSV en tu navegador. Pega los registros o abre un archivo para ver, copiar o descargar el CSV.",
+      },
+      fr: {
+        name: "Convertisseur JSONL en CSV",
+        description:
+          "Convertissez des données JSON Lines (.jsonl ou .ndjson) en CSV dans votre navigateur. Collez des données ou ouvrez un fichier pour afficher, copier ou télécharger le CSV.",
+      },
+      he: {
+        name: "ממיר JSONL ל־CSV",
+        description:
+          "המירו קובצי JSON Lines עם הסיומת ‎.jsonl‎ או ‎.ndjson‎ ל־CSV בדפדפן. הדביקו רשומות או פתחו קובץ, הציגו את התוצאה והעתיקו או הורידו אותה.",
+      },
+      hi: {
+        name: "JSONL से CSV कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में JSON Lines (.jsonl या .ndjson) को CSV में बदलें। रिकॉर्ड पेस्ट करें या फ़ाइल खोलें, नतीजा देखें और उसे कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengonversi JSONL ke CSV",
+        description:
+          "Konversi JSON Lines (.jsonl atau .ndjson) ke CSV di browser. Tempel data atau buka file, lihat hasilnya, lalu salin atau unduh.",
+      },
+      it: {
+        name: "Convertitore da JSONL a CSV",
+        description:
+          "Converti JSON Lines (.jsonl o .ndjson) in CSV nel browser. Incolla i dati o apri un file per vedere l’anteprima, copiare o scaricare il CSV.",
+      },
+      ja: {
+        name: "JSONLをCSVに変換",
+        description:
+          "JSON Lines（.jsonl または .ndjson）をブラウザでCSVに変換します。レコードを貼り付けるかファイルを開き、結果をプレビューしてコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "JSONL을 CSV로 변환",
+        description:
+          "브라우저에서 JSON Lines(.jsonl 또는 .ndjson)를 CSV로 변환합니다. 레코드를 붙여넣거나 파일을 열고 결과를 미리 본 후 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSONL kepada CSV",
+        description:
+          "Tukar JSON Lines (.jsonl atau .ndjson) kepada CSV dalam pelayar anda. Tampal rekod atau buka fail, pratonton hasil, kemudian salin atau muat turun.",
+      },
+      nl: {
+        name: "JSONL naar CSV converteren",
+        description:
+          "Zet JSON Lines (.jsonl of .ndjson) om naar CSV in je browser. Plak records of open een bestand om de CSV te bekijken, te kopiëren of te downloaden.",
+      },
+      no: {
+        name: "Konverter JSONL til CSV",
+        description:
+          "Konverter JSON Lines (.jsonl eller .ndjson) til CSV i nettleseren. Lim inn oppføringer eller åpne en fil, forhåndsvis resultatet og kopier eller last det ned.",
+      },
+      pl: {
+        name: "Konwerter JSONL na CSV",
+        description:
+          "Konwertuj JSON Lines (.jsonl lub .ndjson) na CSV w przeglądarce. Wklej rekordy lub otwórz plik, sprawdź podgląd, a następnie skopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Conversor de JSONL para CSV",
+        description:
+          "Converta JSON Lines (.jsonl ou .ndjson) para CSV no navegador. Cole os registros ou abra um arquivo para visualizar, copiar ou baixar o CSV.",
+      },
+      ru: {
+        name: "Конвертер JSONL в CSV",
+        description:
+          "Преобразуйте JSON Lines (.jsonl или .ndjson) в CSV прямо в браузере. Вставьте записи или откройте файл, просмотрите результат, скопируйте или скачайте его.",
+      },
+      sv: {
+        name: "Omvandla JSONL till CSV",
+        description:
+          "Omvandla JSON Lines (.jsonl eller .ndjson) till CSV i webbläsaren. Klistra in poster eller öppna en fil, förhandsgranska resultatet och kopiera eller ladda ner det.",
+      },
+      th: {
+        name: "ตัวแปลง JSONL เป็น CSV",
+        description:
+          "แปลง JSON Lines (.jsonl หรือ .ndjson) เป็น CSV ในเบราว์เซอร์ วางข้อมูลหรือเปิดไฟล์ ดูตัวอย่างผลลัพธ์ แล้วคัดลอกหรือดาวน์โหลดได้",
+      },
+      tr: {
+        name: "JSONL’den CSV’ye Dönüştürücü",
+        description:
+          "JSON Lines (.jsonl veya .ndjson) verilerini tarayıcınızda CSV’ye dönüştürün. Kayıtları yapıştırın veya bir dosya açın, sonucu önizleyip kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển JSONL sang CSV",
+        description:
+          "Chuyển JSON Lines (.jsonl hoặc .ndjson) sang CSV ngay trong trình duyệt. Dán dữ liệu hoặc mở tệp, xem trước kết quả rồi sao chép hoặc tải xuống.",
+      },
+      "zh-CN": {
+        name: "JSONL 转 CSV 转换器",
+        description:
+          "在浏览器中将 JSON Lines（.jsonl 或 .ndjson）转换为 CSV。粘贴记录或打开文件，预览结果，然后复制或下载。",
+      },
+      "zh-TW": {
+        name: "JSONL 轉 CSV 轉換器",
+        description:
+          "在瀏覽器中將 JSON Lines（.jsonl 或 .ndjson）轉換為 CSV。貼上記錄或開啟檔案，預覽結果後複製或下載。",
+      },
+    },
+    relatedGroups: ["json-csv"],
+    relatedTools: ["jsonl-viewer", "json-to-csv-converter", "csv-editor"],
+  },
+  {
     slug: "jsonl-viewer",
     category: "json",
     icon: "list-tree",
@@ -37020,7 +37146,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["json-inspection"],
-    relatedTools: ["json-formatter", "jsonpath-tester"],
+    relatedTools: [
+      "jsonl-to-csv-converter",
+      "json-formatter",
+      "jsonpath-tester",
+    ],
   },
   {
     slug: "jsonpath-tester",
@@ -112221,6 +112351,132 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["json-yaml"],
     relatedTools: ["yaml-to-json-converter", "json-formatter"],
   },
+  "jsonl-to-csv-converter": {
+    slug: "jsonl-to-csv-converter",
+    category: "json",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: ["jsonl", "json lines", "ndjson", "csv", "spreadsheet", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل JSONL إلى CSV",
+        description:
+          "حوّل ملفات JSON Lines بامتداد ‎.jsonl‎ أو ‎.ndjson‎ إلى CSV في متصفحك. الصق السجلات أو افتح ملفًا، ثم عاين النتيجة وانسخها أو نزّلها.",
+      },
+      de: {
+        name: "JSONL in CSV umwandeln",
+        description:
+          "Wandle JSON Lines (.jsonl oder .ndjson) direkt im Browser in CSV um. Füge Datensätze ein oder öffne eine Datei. Zeige das Ergebnis an, kopiere es oder lade es herunter.",
+      },
+      en: {
+        name: "JSONL to CSV Converter",
+        description:
+          "Convert JSON Lines (.jsonl or .ndjson) to CSV in your browser. Paste records or open a file, preview the result, and copy or download it.",
+      },
+      es: {
+        name: "Convertidor de JSONL a CSV",
+        description:
+          "Convierte JSON Lines (.jsonl o .ndjson) a CSV en tu navegador. Pega los registros o abre un archivo para ver, copiar o descargar el CSV.",
+      },
+      fr: {
+        name: "Convertisseur JSONL en CSV",
+        description:
+          "Convertissez des données JSON Lines (.jsonl ou .ndjson) en CSV dans votre navigateur. Collez des données ou ouvrez un fichier pour afficher, copier ou télécharger le CSV.",
+      },
+      he: {
+        name: "ממיר JSONL ל־CSV",
+        description:
+          "המירו קובצי JSON Lines עם הסיומת ‎.jsonl‎ או ‎.ndjson‎ ל־CSV בדפדפן. הדביקו רשומות או פתחו קובץ, הציגו את התוצאה והעתיקו או הורידו אותה.",
+      },
+      hi: {
+        name: "JSONL से CSV कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में JSON Lines (.jsonl या .ndjson) को CSV में बदलें। रिकॉर्ड पेस्ट करें या फ़ाइल खोलें, नतीजा देखें और उसे कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengonversi JSONL ke CSV",
+        description:
+          "Konversi JSON Lines (.jsonl atau .ndjson) ke CSV di browser. Tempel data atau buka file, lihat hasilnya, lalu salin atau unduh.",
+      },
+      it: {
+        name: "Convertitore da JSONL a CSV",
+        description:
+          "Converti JSON Lines (.jsonl o .ndjson) in CSV nel browser. Incolla i dati o apri un file per vedere l’anteprima, copiare o scaricare il CSV.",
+      },
+      ja: {
+        name: "JSONLをCSVに変換",
+        description:
+          "JSON Lines（.jsonl または .ndjson）をブラウザでCSVに変換します。レコードを貼り付けるかファイルを開き、結果をプレビューしてコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "JSONL을 CSV로 변환",
+        description:
+          "브라우저에서 JSON Lines(.jsonl 또는 .ndjson)를 CSV로 변환합니다. 레코드를 붙여넣거나 파일을 열고 결과를 미리 본 후 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSONL kepada CSV",
+        description:
+          "Tukar JSON Lines (.jsonl atau .ndjson) kepada CSV dalam pelayar anda. Tampal rekod atau buka fail, pratonton hasil, kemudian salin atau muat turun.",
+      },
+      nl: {
+        name: "JSONL naar CSV converteren",
+        description:
+          "Zet JSON Lines (.jsonl of .ndjson) om naar CSV in je browser. Plak records of open een bestand om de CSV te bekijken, te kopiëren of te downloaden.",
+      },
+      no: {
+        name: "Konverter JSONL til CSV",
+        description:
+          "Konverter JSON Lines (.jsonl eller .ndjson) til CSV i nettleseren. Lim inn oppføringer eller åpne en fil, forhåndsvis resultatet og kopier eller last det ned.",
+      },
+      pl: {
+        name: "Konwerter JSONL na CSV",
+        description:
+          "Konwertuj JSON Lines (.jsonl lub .ndjson) na CSV w przeglądarce. Wklej rekordy lub otwórz plik, sprawdź podgląd, a następnie skopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Conversor de JSONL para CSV",
+        description:
+          "Converta JSON Lines (.jsonl ou .ndjson) para CSV no navegador. Cole os registros ou abra um arquivo para visualizar, copiar ou baixar o CSV.",
+      },
+      ru: {
+        name: "Конвертер JSONL в CSV",
+        description:
+          "Преобразуйте JSON Lines (.jsonl или .ndjson) в CSV прямо в браузере. Вставьте записи или откройте файл, просмотрите результат, скопируйте или скачайте его.",
+      },
+      sv: {
+        name: "Omvandla JSONL till CSV",
+        description:
+          "Omvandla JSON Lines (.jsonl eller .ndjson) till CSV i webbläsaren. Klistra in poster eller öppna en fil, förhandsgranska resultatet och kopiera eller ladda ner det.",
+      },
+      th: {
+        name: "ตัวแปลง JSONL เป็น CSV",
+        description:
+          "แปลง JSON Lines (.jsonl หรือ .ndjson) เป็น CSV ในเบราว์เซอร์ วางข้อมูลหรือเปิดไฟล์ ดูตัวอย่างผลลัพธ์ แล้วคัดลอกหรือดาวน์โหลดได้",
+      },
+      tr: {
+        name: "JSONL’den CSV’ye Dönüştürücü",
+        description:
+          "JSON Lines (.jsonl veya .ndjson) verilerini tarayıcınızda CSV’ye dönüştürün. Kayıtları yapıştırın veya bir dosya açın, sonucu önizleyip kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển JSONL sang CSV",
+        description:
+          "Chuyển JSON Lines (.jsonl hoặc .ndjson) sang CSV ngay trong trình duyệt. Dán dữ liệu hoặc mở tệp, xem trước kết quả rồi sao chép hoặc tải xuống.",
+      },
+      "zh-CN": {
+        name: "JSONL 转 CSV 转换器",
+        description:
+          "在浏览器中将 JSON Lines（.jsonl 或 .ndjson）转换为 CSV。粘贴记录或打开文件，预览结果，然后复制或下载。",
+      },
+      "zh-TW": {
+        name: "JSONL 轉 CSV 轉換器",
+        description:
+          "在瀏覽器中將 JSON Lines（.jsonl 或 .ndjson）轉換為 CSV。貼上記錄或開啟檔案，預覽結果後複製或下載。",
+      },
+    },
+    relatedGroups: ["json-csv"],
+    relatedTools: ["jsonl-viewer", "json-to-csv-converter", "csv-editor"],
+  },
   "jsonl-viewer": {
     slug: "jsonl-viewer",
     category: "json",
@@ -112354,7 +112610,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["json-inspection"],
-    relatedTools: ["json-formatter", "jsonpath-tester"],
+    relatedTools: [
+      "jsonl-to-csv-converter",
+      "json-formatter",
+      "jsonpath-tester",
+    ],
   },
   "jsonpath-tester": {
     slug: "jsonpath-tester",
