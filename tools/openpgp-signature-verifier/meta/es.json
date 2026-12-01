@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de firmas de archivos OpenPGP",
+  "description": "Verifica un archivo con una firma PGP o GPG separada y la clave pública del editor. Consulta la huella de la clave pública y comprueba el resultado en el navegador."
+}

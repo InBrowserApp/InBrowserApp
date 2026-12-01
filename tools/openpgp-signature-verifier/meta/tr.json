@@ -1,0 +1,4 @@
+{
+  "name": "OpenPGP Dosya İmzası Doğrulayıcı",
+  "description": "Bir dosyayı ayrık PGP veya GPG imzası ve yayıncının açık anahtarıyla doğrulayın. Açık anahtarın parmak izini ve sonucu tarayıcınızda kontrol edin."
+}

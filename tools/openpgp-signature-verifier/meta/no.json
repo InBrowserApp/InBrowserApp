@@ -1,0 +1,4 @@
+{
+  "name": "Kontroller OpenPGP-filsignatur",
+  "description": "Kontroller en fil med en separat PGP- eller GPG-signatur og utgiverens offentlige nøkkel. Se fingeravtrykket til den offentlige nøkkelen og kontroller resultatet i nettleseren."
+}

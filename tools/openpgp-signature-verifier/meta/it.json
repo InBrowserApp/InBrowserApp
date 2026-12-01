@@ -1,0 +1,4 @@
+{
+  "name": "Verifica firma OpenPGP dei file",
+  "description": "Verifica un file con una firma PGP o GPG separata e la chiave pubblica dell’autore. Leggi l’impronta della chiave pubblica e controlla il risultato nel browser."
+}

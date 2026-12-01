@@ -1808,6 +1808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "openapi-viewer",
   },
   {
+    category: "network",
+    name: "Pengesah Tandatangan Fail OpenPGP",
+    slug: "openpgp-signature-verifier",
+  },
+  {
     category: "web",
     name: "Penyunting OPML",
     slug: "opml-editor",

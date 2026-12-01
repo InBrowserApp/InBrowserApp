@@ -1808,6 +1808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "openapi-viewer",
   },
   {
+    category: "network",
+    name: "OpenPGP Dosya İmzası Doğrulayıcı",
+    slug: "openpgp-signature-verifier",
+  },
+  {
     category: "web",
     name: "OPML Düzenleyici",
     slug: "opml-editor",

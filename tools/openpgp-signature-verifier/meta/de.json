@@ -1,0 +1,4 @@
+{
+  "name": "OpenPGP-Dateisignatur prüfen",
+  "description": "Prüfe eine Datei anhand einer getrennten PGP- oder GPG-Signatur und des öffentlichen Schlüssels des Herausgebers. Lies den Fingerabdruck des öffentlichen Schlüssels und prüfe das Ergebnis im Browser."
+}

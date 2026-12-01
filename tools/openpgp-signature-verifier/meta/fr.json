@@ -1,0 +1,4 @@
+{
+  "name": "Vérificateur de signature de fichier OpenPGP",
+  "description": "Vérifiez un fichier avec une signature PGP ou GPG détachée et la clé publique de l’éditeur. Consultez l’empreinte de la clé publique et vérifiez le résultat dans votre navigateur."
+}

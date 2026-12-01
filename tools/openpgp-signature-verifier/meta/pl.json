@@ -1,0 +1,4 @@
+{
+  "name": "Weryfikator podpisów plików OpenPGP",
+  "description": "Zweryfikuj plik za pomocą oddzielnego podpisu PGP lub GPG i klucza publicznego wydawcy. Sprawdź odcisk klucza publicznego i wynik w przeglądarce."
+}

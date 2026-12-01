@@ -1808,6 +1808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "openapi-viewer",
   },
   {
+    category: "network",
+    name: "OpenPGP 파일 서명 검증",
+    slug: "openpgp-signature-verifier",
+  },
+  {
     category: "web",
     name: "OPML 편집기",
     slug: "opml-editor",
