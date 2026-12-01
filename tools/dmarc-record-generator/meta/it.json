@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di record DMARC",
+  "description": "Genera un record DNS TXT per DMARC. Scegli un criterio, aggiungi i destinatari dei report aggregati e copia il nome e il valore direttamente dal browser."
+}

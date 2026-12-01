@@ -11226,6 +11226,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dmarc-record-generator",
+    language: "ar",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "de",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "en",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "es",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "fr",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "he",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "hi",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "id",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "it",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "ja",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "ko",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "ms",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "nl",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "no",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "pl",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "pt",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "ru",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "sv",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "th",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "tr",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "vi",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dmarc-record-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "dmarc-report-viewer",
     language: "ar",
   },

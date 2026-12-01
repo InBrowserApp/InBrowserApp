@@ -129,6 +129,7 @@
     "@tool/dicom-viewer": "workspace:*",
     "@tool/djvu-to-pdf-converter": "workspace:*",
     "@tool/djvu-viewer": "workspace:*",
+    "@tool/dmarc-record-generator": "workspace:*",
     "@tool/dmarc-report-viewer": "workspace:*",
     "@tool/dms-coordinate-converter": "workspace:*",
     "@tool/dns-lookup": "workspace:*",

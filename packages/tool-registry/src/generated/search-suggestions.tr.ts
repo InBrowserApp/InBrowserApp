@@ -614,6 +614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "DMARC Kaydı Oluşturucu",
+    slug: "dmarc-record-generator",
+  },
+  {
+    category: "network",
     name: "DMARC Toplu Rapor Görüntüleyicisi",
     slug: "dmarc-report-viewer",
   },

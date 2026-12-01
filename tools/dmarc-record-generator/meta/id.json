@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Record DMARC",
+  "description": "Buat record DNS TXT untuk DMARC di domain Anda. Pilih kebijakan, tambahkan alamat penerima laporan agregat, lalu salin nama dan nilai record langsung di browser."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "DMARC Kaydı Oluşturucu",
+  "description": "Alan adınız için DMARC DNS TXT kaydı oluşturun. Bir politika seçin, toplu rapor alıcılarını ekleyin, kayıt adını ve değerini doğrudan tarayıcınızda kopyalayın."
+}

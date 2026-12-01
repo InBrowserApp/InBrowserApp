@@ -1,0 +1,4 @@
+{
+  "name": "Générateur d’enregistrements DMARC",
+  "description": "Générez un enregistrement DNS TXT pour DMARC. Choisissez une politique, ajoutez les destinataires des rapports agrégés, puis copiez le nom et la valeur directement depuis votre navigateur."
+}

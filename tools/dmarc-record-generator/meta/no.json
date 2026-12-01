@@ -1,0 +1,4 @@
+{
+  "name": "Generator for DMARC-poster",
+  "description": "Lag en DNS-post av typen TXT for DMARC på domenet ditt. Velg policy, legg til mottakere av aggregerte rapporter og kopier navn og verdi direkte i nettleseren."
+}

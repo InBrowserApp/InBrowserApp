@@ -1,0 +1,4 @@
+{
+  "name": "Trình tạo bản ghi DMARC",
+  "description": "Tạo bản ghi DNS TXT cho DMARC trên tên miền của bạn. Chọn chính sách, thêm địa chỉ nhận báo cáo tổng hợp và sao chép tên cùng giá trị ngay trong trình duyệt."
+}
