@@ -1393,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "geo",
+    name: "عارض السحب النقطية LAS وLAZ",
+    slug: "las-laz-viewer",
+  },
+  {
     category: "document",
     name: "معاين LaTeX",
     slug: "latex-previewer",

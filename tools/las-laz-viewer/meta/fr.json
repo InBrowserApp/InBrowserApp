@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de nuages de points LAS et LAZ",
+  "description": "Ouvrez des fichiers LiDAR LAS et LAZ dans votre navigateur. Explorez le nuage de points en 3D, ajustez la taille des points et voyez combien sont affichés dans les gros fichiers."
+}

@@ -25578,6 +25578,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "las-laz-viewer",
+    language: "ar",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "de",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "en",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "es",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "fr",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "he",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "hi",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "id",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "it",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "ja",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "ko",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "ms",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "nl",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "no",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "pl",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "pt",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "ru",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "sv",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "th",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "tr",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "vi",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "las-laz-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "latex-previewer",
     language: "ar",
   },

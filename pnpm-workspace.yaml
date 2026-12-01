@@ -39,6 +39,7 @@ catalog:
   "@types/three": 0.187.0
   world-atlas: ^2.0.2
   mapshaper: 0.8.14
+  "@loaders.gl/pointclouds": 5.0.3
   topojson-client: ^3.1.0
   leaflet: ^1.9.4
   "@types/topojson-client": ^3.1.5

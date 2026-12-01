@@ -1,0 +1,4 @@
+{
+  "name": "LAS- und LAZ-Betrachter für Punktwolken",
+  "description": "Öffne LiDAR-Dateien im LAS- oder LAZ-Format im Browser. Erkunde die Punktwolke in 3D, passe die Punktgröße an und sieh, wie viele Punkte bei großen Dateien angezeigt werden."
+}

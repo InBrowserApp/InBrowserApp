@@ -39,6 +39,24 @@ export function ModelInfo({
             numberFormat={numberFormat}
           />
         )}
+        {model.las && m.las && (
+          <>
+            <p>
+              {m.las.points}{" "}
+              <bdi className="text-foreground tabular-nums">
+                {numberFormat.format(model.las.points)}
+              </bdi>
+            </p>
+            {model.las.shown < model.las.points && (
+              <p>
+                {m.las.shown}{" "}
+                <bdi className="text-foreground tabular-nums">
+                  {numberFormat.format(model.las.shown)}
+                </bdi>
+              </p>
+            )}
+          </>
+        )}
         {model.unit ? (
           <select
             aria-label={m.unit}

@@ -285,6 +285,7 @@
     "@tool/kml-geojson-converter": "workspace:*",
     "@tool/ksuid-generator": "workspace:*",
     "@tool/kubernetes-yaml-validator": "workspace:*",
+    "@tool/las-laz-viewer": "workspace:*",
     "@tool/latex-previewer": "workspace:*",
     "@tool/latex-to-mathml-converter": "workspace:*",
     "@tool/legacy-motorola-system-key-generator": "workspace:*",

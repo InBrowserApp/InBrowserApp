@@ -339,6 +339,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ksuid-generator": () => import("@tool/ksuid-generator/page"),
   "kubernetes-yaml-validator": () =>
     import("@tool/kubernetes-yaml-validator/page"),
+  "las-laz-viewer": () => import("@tool/las-laz-viewer/page"),
   "latex-previewer": () => import("@tool/latex-previewer/page"),
   "latex-to-mathml-converter": () =>
     import("@tool/latex-to-mathml-converter/page"),

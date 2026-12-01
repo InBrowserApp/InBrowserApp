@@ -4,13 +4,12 @@ import {
   DoubleSide,
   Mesh,
   MeshStandardMaterial,
-  Points,
-  PointsMaterial,
 } from "three"
 
+import { createPointCloud, defaultPointSize } from "./point-cloud"
+import { readPointFile } from "./read-point-file"
 import type { PlyData } from "./ply-data"
 
-const defaultPlyPointSize = 3
 export type PlySummary = {
   vertices: number
   triangles: number
@@ -22,25 +21,7 @@ function readPly(file: File, signal: AbortSignal) {
   const worker = new Worker(new URL("./ply.worker.ts", import.meta.url), {
     type: "module",
   })
-  let abort: () => void
-  return new Promise<PlyData>((resolve, reject) => {
-    abort = () => reject(signal.reason)
-    signal.addEventListener("abort", abort, { once: true })
-    worker.onmessage = ({ data }: MessageEvent<PlyData | null>) => {
-      if (data) resolve(data)
-      else reject(new Error("Invalid PLY data"))
-    }
-    worker.onmessageerror = () =>
-      reject(new Error("Invalid PLY reader response"))
-    worker.onerror = (event) => {
-      event.preventDefault()
-      reject(event.error ?? new Error(event.message))
-    }
-    worker.postMessage(file)
-  }).finally(() => {
-    signal.removeEventListener("abort", abort)
-    worker.terminate()
-  })
+  return readPointFile<PlyData>(worker, file, signal)
 }
 
 export async function loadPly(file: File, signal: AbortSignal) {
@@ -59,15 +40,8 @@ export async function loadPly(file: File, signal: AbortSignal) {
   }
   if (!indices) {
     return {
-      object: new Points(
-        geometry,
-        new PointsMaterial({
-          ...material,
-          size: defaultPlyPointSize,
-          sizeAttenuation: false,
-        })
-      ),
-      ply: { ...ply, pointSize: defaultPlyPointSize },
+      object: createPointCloud(geometry),
+      ply: { ...ply, pointSize: defaultPointSize },
     }
   }
   geometry.setIndex(new BufferAttribute(indices, 1))
