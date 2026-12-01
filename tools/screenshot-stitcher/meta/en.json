@@ -1,0 +1,4 @@
+{
+  "name": "Screenshot Stitcher",
+  "description": "Join overlapping screenshots into one long PNG. Detect shared rows, reorder captures, trim fixed bars, and adjust the joins in your browser."
+}

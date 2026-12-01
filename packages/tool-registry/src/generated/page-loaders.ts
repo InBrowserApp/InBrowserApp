@@ -590,6 +590,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "screen-recorder": () => import("@tool/screen-recorder/page"),
   "screen-size-ppi-calculator": () =>
     import("@tool/screen-size-ppi-calculator/page"),
+  "screenshot-stitcher": () => import("@tool/screenshot-stitcher/page"),
   "scrypt-key-derivation": () => import("@tool/scrypt-key-derivation/page"),
   "serial-terminal": () => import("@tool/serial-terminal/page"),
   "sha1-hash-text-or-file": () => import("@tool/sha1-hash-text-or-file/page"),
@@ -619,6 +620,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/shake256-hash-text-or-file/page"),
   "shapefile-geojson-converter": () =>
     import("@tool/shapefile-geojson-converter/page"),
+  "shapefile-reprojector": () => import("@tool/shapefile-reprojector/page"),
   "shapefile-viewer": () => import("@tool/shapefile-viewer/page"),
   "significant-figures-calculator": () =>
     import("@tool/significant-figures-calculator/page"),

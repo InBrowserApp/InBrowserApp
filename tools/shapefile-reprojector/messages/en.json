@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Open Shapefile datasets",
+  "changeFile": "Change files",
+  "dropHint": "or drop them here",
+  "privacy": "Your files stay in your browser.",
+  "example": "Try an example batch",
+  "batch": "Shapefile batch",
+  "source": "Source CRS",
+  "sourcePlaceholder": "Use each dataset’s .prj",
+  "sourceHint": "Leave blank to read each .prj. Enter a source CRS if a dataset has no .prj.",
+  "target": "Target CRS",
+  "targetHint": "Enter a supported EPSG code, PROJ string, or WKT definition.",
+  "reproject": "Reproject datasets",
+  "working": "Reprojecting datasets…",
+  "results": "Results",
+  "download": "Download dataset ZIP",
+  "zip": "Download all as ZIP",
+  "invalidFile": "Choose a valid .shp or a ZIP containing a Shapefile.",
+  "sourceError": "The source CRS could not be read. Add its .prj or enter the source CRS.",
+  "targetError": "Enter a supported target CRS.",
+  "conversionError": "Some coordinates could not be transformed. Check the source and target CRS.",
+  "batchError": "The batch could not be processed. Try again."
+}

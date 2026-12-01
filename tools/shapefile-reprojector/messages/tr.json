@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Shapefile veri kümelerini aç",
+  "changeFile": "Dosyaları değiştir",
+  "dropHint": "veya dosyaları buraya bırakın",
+  "privacy": "Dosyalarınız tarayıcınızda kalır.",
+  "example": "Toplu dönüştürme örneğini dene",
+  "batch": "Dönüştürülecek Shapefile veri kümeleri",
+  "source": "Kaynak koordinat sistemi",
+  "sourcePlaceholder": "Her veri kümesinin .prj dosyasını kullan",
+  "sourceHint": "Her .prj dosyasını okumak için boş bırakın. Bir veri kümesinde .prj yoksa kaynak koordinat sistemini girin.",
+  "target": "Hedef koordinat sistemi",
+  "targetHint": "Desteklenen bir EPSG kodu, PROJ dizesi veya WKT tanımı girin.",
+  "reproject": "Veri kümelerini dönüştür",
+  "working": "Veri kümeleri dönüştürülüyor…",
+  "results": "Sonuçlar",
+  "download": "Veri kümesini ZIP olarak indir",
+  "zip": "Tüm sonuçları ZIP olarak indir",
+  "invalidFile": "Geçerli bir .shp dosyası veya Shapefile içeren bir ZIP seçin.",
+  "sourceError": "Kaynak koordinat sistemi okunamadı. İlgili .prj dosyasını ekleyin veya kaynak koordinat sistemini girin.",
+  "targetError": "Desteklenen bir hedef koordinat sistemi girin.",
+  "conversionError": "Bazı koordinatlar dönüştürülemedi. Kaynak ve hedef koordinat sistemlerini kontrol edin.",
+  "batchError": "Dosyalar toplu olarak işlenemedi. Tekrar deneyin."
+}

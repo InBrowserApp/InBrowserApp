@@ -1,0 +1,4 @@
+{
+  "name": "Riproiezione in batch di Shapefile",
+  "description": "Riproietta Shapefile in formato ZIP o con i file associati, direttamente nel browser. Conserva gli attributi e i valori Z e M e scarica i dati con un file .prj aggiornato."
+}

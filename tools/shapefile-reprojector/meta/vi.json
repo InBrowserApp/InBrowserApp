@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển hệ tọa độ Shapefile hàng loạt",
+  "description": "Chuyển hệ tọa độ các tệp ZIP Shapefile hoặc tệp đi kèm trong trình duyệt. Giữ thuộc tính và giá trị Z/M, rồi tải bộ dữ liệu với .prj đã cập nhật."
+}

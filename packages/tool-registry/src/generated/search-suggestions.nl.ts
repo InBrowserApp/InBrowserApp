@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-size-ppi-calculator",
   },
   {
+    category: "image",
+    name: "Screenshots samenvoegen",
+    slug: "screenshot-stitcher",
+  },
+  {
     category: "crypto",
     name: "scrypt-sleutelafleiding",
     slug: "scrypt-key-derivation",
@@ -2446,6 +2451,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Shapefile- en GeoJSON-converter",
     slug: "shapefile-geojson-converter",
+  },
+  {
+    category: "geo",
+    name: "Meerdere Shapefiles herprojecteren",
+    slug: "shapefile-reprojector",
   },
   {
     category: "geo",

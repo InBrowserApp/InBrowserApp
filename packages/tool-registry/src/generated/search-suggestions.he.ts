@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-size-ppi-calculator",
   },
   {
+    category: "image",
+    name: "חיבור צילומי מסך",
+    slug: "screenshot-stitcher",
+  },
+  {
     category: "crypto",
     name: "גזירת מפתח scrypt",
     slug: "scrypt-key-derivation",
@@ -2446,6 +2451,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "ממיר Shapefile ו־GeoJSON",
     slug: "shapefile-geojson-converter",
+  },
+  {
+    category: "geo",
+    name: "המרת היטל של קובצי Shapefile באצווה",
+    slug: "shapefile-reprojector",
   },
   {
     category: "geo",

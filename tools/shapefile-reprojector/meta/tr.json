@@ -1,0 +1,4 @@
+{
+  "name": "Toplu Shapefile Projeksiyon Dönüştürücü",
+  "description": "Shapefile ZIP arşivlerinin veya eşlik eden dosyaların projeksiyonunu tarayıcıda değiştirin. Öznitelikleri ve Z/M değerlerini koruyarak veri kümelerini güncel .prj dosyasıyla indirin."
+}

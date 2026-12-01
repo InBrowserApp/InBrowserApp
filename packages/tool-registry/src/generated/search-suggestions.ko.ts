@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-size-ppi-calculator",
   },
   {
+    category: "image",
+    name: "스크린샷 이어 붙이기",
+    slug: "screenshot-stitcher",
+  },
+  {
     category: "crypto",
     name: "scrypt 키 파생",
     slug: "scrypt-key-derivation",
@@ -2446,6 +2451,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Shapefile과 GeoJSON 변환",
     slug: "shapefile-geojson-converter",
+  },
+  {
+    category: "geo",
+    name: "Shapefile 일괄 재투영",
+    slug: "shapefile-reprojector",
   },
   {
     category: "geo",

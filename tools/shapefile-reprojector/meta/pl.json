@@ -1,0 +1,4 @@
+{
+  "name": "Wsadowa reprojekcja Shapefile",
+  "description": "Zmień układ współrzędnych plików Shapefile w ZIP-ie lub wraz z plikami towarzyszącymi. Zachowaj atrybuty i wartości Z oraz M i pobierz zestawy z nowym plikiem .prj."
+}

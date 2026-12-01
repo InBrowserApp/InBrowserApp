@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Mở bộ dữ liệu Shapefile",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả tệp vào đây",
+  "privacy": "Các tệp của bạn không rời khỏi trình duyệt.",
+  "example": "Dùng thử lô ví dụ",
+  "batch": "Lô Shapefile",
+  "source": "Hệ tọa độ nguồn",
+  "sourcePlaceholder": "Dùng .prj của từng bộ dữ liệu",
+  "sourceHint": "Để trống để đọc từng tệp .prj. Nhập hệ tọa độ nguồn nếu bộ dữ liệu thiếu .prj.",
+  "target": "Hệ tọa độ đích",
+  "targetHint": "Nhập mã EPSG, chuỗi PROJ hoặc định nghĩa WKT được hỗ trợ.",
+  "reproject": "Chuyển hệ tọa độ bộ dữ liệu",
+  "working": "Đang chuyển hệ tọa độ…",
+  "results": "Kết quả",
+  "download": "Tải ZIP bộ dữ liệu",
+  "zip": "Tải tất cả dưới dạng ZIP",
+  "invalidFile": "Hãy chọn tệp .shp hợp lệ hoặc ZIP chứa Shapefile.",
+  "sourceError": "Không thể đọc hệ tọa độ nguồn. Hãy thêm .prj hoặc nhập hệ tọa độ nguồn.",
+  "targetError": "Hãy nhập hệ tọa độ đích được hỗ trợ.",
+  "conversionError": "Không thể chuyển đổi một số tọa độ. Hãy kiểm tra hệ tọa độ nguồn và đích.",
+  "batchError": "Không thể xử lý lô tệp. Hãy thử lại."
+}

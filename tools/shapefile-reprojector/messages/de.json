@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Shapefiles öffnen",
+  "changeFile": "Dateien wechseln",
+  "dropHint": "oder hier ablegen",
+  "privacy": "Deine Dateien bleiben in deinem Browser.",
+  "example": "Beispieldateien ausprobieren",
+  "batch": "Shapefile-Datensätze",
+  "source": "Quellkoordinatensystem",
+  "sourcePlaceholder": ".prj des jeweiligen Datensatzes",
+  "sourceHint": "Lass das Feld leer, um die jeweilige .prj-Datei zu lesen. Fehlt sie, gib das Quellkoordinatensystem ein.",
+  "target": "Zielkoordinatensystem",
+  "targetHint": "Gib einen unterstützten EPSG-Code, eine PROJ-Zeichenfolge oder eine WKT-Definition ein.",
+  "reproject": "Datensätze reprojizieren",
+  "working": "Datensätze werden reprojiziert …",
+  "results": "Ergebnisse",
+  "download": "Datensatz als ZIP herunterladen",
+  "zip": "Alle als ZIP herunterladen",
+  "invalidFile": "Wähle eine gültige .shp-Datei oder ein ZIP-Archiv mit einem Shapefile.",
+  "sourceError": "Das Quellkoordinatensystem konnte nicht gelesen werden. Füge die zugehörige .prj-Datei hinzu oder gib das Quellkoordinatensystem ein.",
+  "targetError": "Gib ein unterstütztes Zielkoordinatensystem ein.",
+  "conversionError": "Einige Koordinaten konnten nicht transformiert werden. Prüfe Quell- und Zielkoordinatensystem.",
+  "batchError": "Die Dateien konnten nicht verarbeitet werden. Versuch es erneut."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Assembler des captures d’écran",
+  "description": "Assemblez des captures d’écran qui se chevauchent en un long PNG. Détectez les lignes communes, réordonnez les captures, rognez les barres fixes et ajustez les raccords dans votre navigateur."
+}

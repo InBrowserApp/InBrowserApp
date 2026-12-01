@@ -12,7 +12,6 @@
     "@workspace/ui": "workspace:*",
     "@types/geojson": "catalog:",
     "@workspace/geospatial": "workspace:*",
-    "proj4": "catalog:",
     "fflate": "catalog:"
   },
   "peerDependencies": {

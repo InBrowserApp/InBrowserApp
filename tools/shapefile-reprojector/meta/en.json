@@ -1,0 +1,4 @@
+{
+  "name": "Batch Shapefile Reprojection",
+  "description": "Reproject Shapefile ZIPs or companion files in your browser. Keep attributes and Z/M values, and download the datasets with an updated .prj."
+}

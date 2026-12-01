@@ -43518,6 +43518,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "screenshot-stitcher",
+    language: "ar",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "de",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "en",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "es",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "fr",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "he",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "hi",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "id",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "it",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "ja",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "ko",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "ms",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "nl",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "no",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "pl",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "pt",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "ru",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "sv",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "th",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "tr",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "vi",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "zh-CN",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "zh-TW",
+  },
+  {
     slug: "scrypt-key-derivation",
     language: "ar",
   },
@@ -44987,6 +45079,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "shapefile-geojson-converter",
+    language: "zh-TW",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "ar",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "de",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "en",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "es",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "fr",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "he",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "hi",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "id",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "it",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "ja",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "ko",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "ms",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "nl",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "no",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "pl",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "pt",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "ru",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "sv",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "th",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "tr",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "vi",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "zh-CN",
+  },
+  {
+    slug: "shapefile-reprojector",
     language: "zh-TW",
   },
   {

@@ -1,0 +1,4 @@
+{
+  "name": "Proyeksi Ulang Shapefile Secara Massal",
+  "description": "Proyeksikan ulang ZIP Shapefile atau berkas pendampingnya di browser. Pertahankan atribut serta nilai Z dan M, lalu unduh set data dengan .prj yang diperbarui."
+}

@@ -61760,6 +61760,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["device-information", "unit-converter"],
   },
   {
+    slug: "screenshot-stitcher",
+    category: "image",
+    icon: "merge",
+    tags: ["screenshot", "stitch", "overlap", "scroll", "merge", "png"],
+    locales: {
+      ar: {
+        name: "دمج لقطات الشاشة",
+        description:
+          "ادمج لقطات الشاشة المتداخلة في صورة PNG طويلة. تكتشف الأداة الصفوف المشتركة تلقائيًا، ويمكنك ترتيب اللقطات وقصّ الأشرطة الثابتة وضبط مواضع الدمج في متصفحك.",
+      },
+      de: {
+        name: "Screenshots zusammenfügen",
+        description:
+          "Füge überlappende Screenshots zu einem langen PNG zusammen. Erkenne gemeinsame Zeilen, sortiere Screenshots, entferne feste Leisten und passe die Übergänge im Browser an.",
+      },
+      en: {
+        name: "Screenshot Stitcher",
+        description:
+          "Join overlapping screenshots into one long PNG. Detect shared rows, reorder captures, trim fixed bars, and adjust the joins in your browser.",
+      },
+      es: {
+        name: "Unir capturas de pantalla",
+        description:
+          "Une capturas de pantalla que se solapan en un PNG largo. Detecta las filas comunes, reordena las capturas, recorta las barras fijas y ajusta las uniones en el navegador.",
+      },
+      fr: {
+        name: "Assembler des captures d’écran",
+        description:
+          "Assemblez des captures d’écran qui se chevauchent en un long PNG. Détectez les lignes communes, réordonnez les captures, rognez les barres fixes et ajustez les raccords dans votre navigateur.",
+      },
+      he: {
+        name: "חיבור צילומי מסך",
+        description:
+          "חברו צילומי מסך חופפים לתמונת PNG ארוכה. הכלי מזהה שורות משותפות אוטומטית ומאפשר לסדר את הצילומים, לחתוך סרגלים קבועים ולכוון את החיבורים בדפדפן.",
+      },
+      hi: {
+        name: "स्क्रीनशॉट स्टिचर",
+        description:
+          "ओवरलैप वाले स्क्रीनशॉट जोड़कर एक लंबी PNG बनाएँ। टूल समान पंक्तियाँ अपने आप पहचानता है। ब्राउज़र में ही स्क्रीनशॉट का क्रम बदलें, फ़िक्स्ड बार काटें और जोड़ ठीक करें।",
+      },
+      id: {
+        name: "Gabungkan Tangkapan Layar",
+        description:
+          "Gabungkan tangkapan layar yang tumpang tindih menjadi satu PNG panjang. Deteksi baris yang cocok, atur urutan, pangkas bilah tetap, dan sesuaikan sambungan di peramban.",
+      },
+      it: {
+        name: "Unisci screenshot",
+        description:
+          "Unisci screenshot sovrapposti in un unico PNG lungo. Individua le righe comuni, riordina le schermate, ritaglia le barre fisse e regola i punti di unione nel browser.",
+      },
+      ja: {
+        name: "スクショ結合",
+        description:
+          "重なりのあるスクリーンショットをつなげて、縦長の PNG を作ります。重なる行の検出、並べ替え、固定バーのトリミング、つなぎ目の調整をブラウザー内で行えます。",
+      },
+      ko: {
+        name: "스크린샷 이어 붙이기",
+        description:
+          "겹치는 스크린샷을 세로로 긴 PNG 한 장으로 이어 붙이세요. 브라우저에서 겹치는 줄을 찾고 캡처 순서를 바꿀 수 있습니다. 반복되는 고정 바를 잘라내고 이음새도 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Gabungkan Tangkapan Skrin",
+        description:
+          "Cantumkan tangkapan skrin bertindih menjadi satu PNG panjang. Kesan baris yang sepadan, susun semula tangkapan, pangkas bar tetap dan laraskan sambungan dalam pelayar.",
+      },
+      nl: {
+        name: "Screenshots samenvoegen",
+        description:
+          "Voeg overlappende screenshots samen tot één lange PNG. Vind gelijke rijen pixels, wijzig de volgorde, snijd vaste balken weg en pas de overgangen aan in je browser.",
+      },
+      no: {
+        name: "Sett sammen skjermbilder",
+        description:
+          "Sett sammen overlappende skjermbilder til én lang PNG. Finn samsvarende pikselrader, endre rekkefølgen, beskjær faste felt og juster skjøtene i nettleseren.",
+      },
+      pl: {
+        name: "Łączenie zrzutów ekranu",
+        description:
+          "Połącz nakładające się zrzuty ekranu w jeden długi PNG. Wykrywaj wspólne wiersze pikseli, zmieniaj kolejność zrzutów, przycinaj stałe paski i dostosowuj łączenia w przeglądarce.",
+      },
+      pt: {
+        name: "Juntar capturas de tela",
+        description:
+          "Junte capturas de tela sobrepostas em um único PNG longo. Detecte linhas em comum, reordene as capturas, recorte barras fixas e ajuste as junções no navegador.",
+      },
+      ru: {
+        name: "Склейка скриншотов",
+        description:
+          "Склейте скриншоты с перекрытием в один длинный PNG. Инструмент находит совпадающие ряды пикселей. Меняйте порядок снимков, обрезайте повторяющиеся панели и настраивайте стыки в браузере.",
+      },
+      sv: {
+        name: "Slå ihop skärmbilder",
+        description:
+          "Slå ihop överlappande skärmbilder till en lång PNG. Hitta matchande pixelrader, ändra ordningen, beskär fasta fält och justera skarvarna i webbläsaren.",
+      },
+      th: {
+        name: "ต่อภาพหน้าจอเป็นภาพยาว",
+        description:
+          "ต่อภาพหน้าจอที่มีส่วนซ้อนกันเป็น PNG ภาพยาว ตรวจหาแถวภาพที่ตรงกัน จัดลำดับ ตัดแถบคงที่ และปรับรอยต่อในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Ekran Görüntüsü Birleştirme",
+        description:
+          "Örtüşen ekran görüntülerini tek bir uzun PNG’de birleştirin. Araç ortak satırları otomatik bulur. Görüntüleri sıralayın, sabit çubukları kırpın ve birleşimleri tarayıcınızda ayarlayın.",
+      },
+      vi: {
+        name: "Ghép ảnh chụp màn hình",
+        description:
+          "Ghép các ảnh chụp màn hình có phần chồng lấp thành một ảnh PNG dài. Tìm các hàng ảnh trùng, đổi thứ tự, cắt thanh cố định và chỉnh điểm nối ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "长截图拼接",
+        description:
+          "把有重叠区域的多张截图拼成长图 PNG。自动匹配相同行，调整截图顺序、裁掉重复的固定栏，也可手动调整接缝。全程在浏览器内处理。",
+      },
+      "zh-TW": {
+        name: "長截圖拼接",
+        description:
+          "將有重疊區域的截圖拼成一張 PNG 長圖。可自動比對相同的像素列、重新排序截圖、裁掉重複的固定列，並手動調整接合位置。截圖在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-combiner", "image-cropper", "image-resizer"],
+  },
+  {
     slug: "scrypt-key-derivation",
     category: "crypto",
     icon: "lock",
@@ -63897,6 +64022,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["geospatial-conversion"],
     relatedTools: ["shapefile-viewer", "geojson-viewer", "geojson-validator"],
+  },
+  {
+    slug: "shapefile-reprojector",
+    category: "geo",
+    icon: "globe",
+    tags: [
+      "shapefile",
+      "shp",
+      "reproject",
+      "projection",
+      "crs",
+      "epsg",
+      "gis",
+      "batch",
+    ],
+    locales: {
+      ar: {
+        name: "إعادة إسقاط ملفات Shapefile دفعةً واحدة",
+        description:
+          "أعِد إسقاط أرشيفات Shapefile بصيغة ZIP أو ملفاتها المرافقة في متصفحك. احتفظ بالسمات وقيم Z وM، ونزّل مجموعات البيانات مع ملف ⁦.prj⁩ محدّث.",
+      },
+      de: {
+        name: "Mehrere Shapefiles reprojizieren",
+        description:
+          "Reprojiziere Shapefiles aus ZIP-Archiven oder als zusammengehörige Dateien direkt im Browser. Attribute und Z- und M-Werte bleiben erhalten. Lade die Datensätze mit aktualisierter .prj-Datei herunter.",
+      },
+      en: {
+        name: "Batch Shapefile Reprojection",
+        description:
+          "Reproject Shapefile ZIPs or companion files in your browser. Keep attributes and Z/M values, and download the datasets with an updated .prj.",
+      },
+      es: {
+        name: "Reproyección de Shapefiles por lotes",
+        description:
+          "Reproyecta Shapefiles en ZIP o sus archivos asociados desde el navegador. Conserva los atributos y los valores Z y M y descarga los conjuntos de datos con el .prj actualizado.",
+      },
+      fr: {
+        name: "Reprojection de Shapefiles par lot",
+        description:
+          "Reprojetez des Shapefiles en ZIP ou avec leurs fichiers associés dans votre navigateur. Conservez les attributs et les valeurs Z et M, puis téléchargez les jeux de données avec un .prj mis à jour.",
+      },
+      he: {
+        name: "המרת היטל של קובצי Shapefile באצווה",
+        description:
+          "המירו בדפדפן את ההיטל של ארכיוני ZIP של Shapefile או של קבצים נלווים. שמרו את המאפיינים ואת ערכי Z ו־M והורידו את מערכי הנתונים עם קובץ ⁦.prj⁩ מעודכן.",
+      },
+      hi: {
+        name: "Shapefile का प्रक्षेपण एक साथ बदलें",
+        description:
+          "ब्राउज़र में Shapefile की ZIP या उसकी संबंधित फ़ाइलों का प्रक्षेपण बदलें। विशेषताएँ और Z/M मान बनाए रखें और नई .prj के साथ डेटासेट डाउनलोड करें।",
+      },
+      id: {
+        name: "Proyeksi Ulang Shapefile Secara Massal",
+        description:
+          "Proyeksikan ulang ZIP Shapefile atau berkas pendampingnya di browser. Pertahankan atribut serta nilai Z dan M, lalu unduh set data dengan .prj yang diperbarui.",
+      },
+      it: {
+        name: "Riproiezione in batch di Shapefile",
+        description:
+          "Riproietta Shapefile in formato ZIP o con i file associati, direttamente nel browser. Conserva gli attributi e i valori Z e M e scarica i dati con un file .prj aggiornato.",
+      },
+      ja: {
+        name: "Shapefile の一括再投影",
+        description:
+          "Shapefile の ZIP や関連ファイルをブラウザーで一括再投影します。属性と Z・M 値を保持したまま、新しい .prj を含むデータセットをダウンロードできます。",
+      },
+      ko: {
+        name: "Shapefile 일괄 재투영",
+        description:
+          "브라우저에서 Shapefile ZIP 또는 관련 파일을 재투영하세요. 속성과 Z·M 값을 유지하고 새 .prj가 포함된 데이터셋을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Unjuran Semula Shapefile secara Berkelompok",
+        description:
+          "Unjur semula ZIP Shapefile atau fail iringan dalam pelayar. Kekalkan atribut dan nilai Z/M, kemudian muat turun set data dengan .prj yang dikemas kini.",
+      },
+      nl: {
+        name: "Meerdere Shapefiles herprojecteren",
+        description:
+          "Herprojecteer Shapefiles uit ZIP-archieven of selecteer de bijbehorende bestanden in je browser. Behoud attributen en Z- en M-waarden en download de datasets met een bijgewerkt .prj-bestand.",
+      },
+      no: {
+        name: "Reprojiser flere Shapefiler",
+        description:
+          "Reprojiser Shapefiler fra ZIP-arkiver eller som tilhørende enkeltfiler i nettleseren. Behold egenskaper og Z- og M-verdier, og last ned datasettene med en oppdatert .prj-fil.",
+      },
+      pl: {
+        name: "Wsadowa reprojekcja Shapefile",
+        description:
+          "Zmień układ współrzędnych plików Shapefile w ZIP-ie lub wraz z plikami towarzyszącymi. Zachowaj atrybuty i wartości Z oraz M i pobierz zestawy z nowym plikiem .prj.",
+      },
+      pt: {
+        name: "Reprojeção de Shapefiles em lote",
+        description:
+          "Reprojete Shapefiles em ZIP ou seus arquivos associados no navegador. Preserve os atributos e os valores Z e M e baixe os conjuntos de dados com o .prj atualizado.",
+      },
+      ru: {
+        name: "Пакетное перепроецирование Shapefile",
+        description:
+          "Перепроецируйте Shapefile из ZIP-архивов или вместе с сопутствующими файлами в браузере. Сохраняйте атрибуты и значения Z и M и скачивайте наборы с обновлённым файлом .prj.",
+      },
+      sv: {
+        name: "Projicera om flera Shapefiler",
+        description:
+          "Projicera om Shapefiler från ZIP-arkiv eller tillhörande filer i webbläsaren. Behåll attribut och Z- och M-värden och ladda ned datamängderna med en uppdaterad .prj-fil.",
+      },
+      th: {
+        name: "แปลงระบบพิกัด Shapefile แบบกลุ่ม",
+        description:
+          "แปลงระบบพิกัด ZIP ของ Shapefile หรือไฟล์ประกอบในเบราว์เซอร์ เก็บแอตทริบิวต์และค่า Z/M แล้วดาวน์โหลดชุดข้อมูลพร้อม .prj ที่อัปเดต",
+      },
+      tr: {
+        name: "Toplu Shapefile Projeksiyon Dönüştürücü",
+        description:
+          "Shapefile ZIP arşivlerinin veya eşlik eden dosyaların projeksiyonunu tarayıcıda değiştirin. Öznitelikleri ve Z/M değerlerini koruyarak veri kümelerini güncel .prj dosyasıyla indirin.",
+      },
+      vi: {
+        name: "Chuyển hệ tọa độ Shapefile hàng loạt",
+        description:
+          "Chuyển hệ tọa độ các tệp ZIP Shapefile hoặc tệp đi kèm trong trình duyệt. Giữ thuộc tính và giá trị Z/M, rồi tải bộ dữ liệu với .prj đã cập nhật.",
+      },
+      "zh-CN": {
+        name: "Shapefile 批量重投影",
+        description:
+          "在浏览器中重投影 Shapefile ZIP 或配套文件。保留属性和 Z/M 值，并下载含更新后 .prj 的数据集。",
+      },
+      "zh-TW": {
+        name: "Shapefile 批次重投影",
+        description:
+          "在瀏覽器中重投影 Shapefile ZIP 或配套檔案。保留屬性和 Z/M 值，並下載含更新後 .prj 的資料集。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: [
+      "geojson-reprojector",
+      "shapefile-viewer",
+      "shapefile-geojson-converter",
+      "epsg-coordinate-transformer",
+    ],
   },
   {
     slug: "shapefile-viewer",
@@ -140022,6 +140286,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["display-tests"],
     relatedTools: ["device-information", "unit-converter"],
   },
+  "screenshot-stitcher": {
+    slug: "screenshot-stitcher",
+    category: "image",
+    icon: "merge",
+    tags: ["screenshot", "stitch", "overlap", "scroll", "merge", "png"],
+    locales: {
+      ar: {
+        name: "دمج لقطات الشاشة",
+        description:
+          "ادمج لقطات الشاشة المتداخلة في صورة PNG طويلة. تكتشف الأداة الصفوف المشتركة تلقائيًا، ويمكنك ترتيب اللقطات وقصّ الأشرطة الثابتة وضبط مواضع الدمج في متصفحك.",
+      },
+      de: {
+        name: "Screenshots zusammenfügen",
+        description:
+          "Füge überlappende Screenshots zu einem langen PNG zusammen. Erkenne gemeinsame Zeilen, sortiere Screenshots, entferne feste Leisten und passe die Übergänge im Browser an.",
+      },
+      en: {
+        name: "Screenshot Stitcher",
+        description:
+          "Join overlapping screenshots into one long PNG. Detect shared rows, reorder captures, trim fixed bars, and adjust the joins in your browser.",
+      },
+      es: {
+        name: "Unir capturas de pantalla",
+        description:
+          "Une capturas de pantalla que se solapan en un PNG largo. Detecta las filas comunes, reordena las capturas, recorta las barras fijas y ajusta las uniones en el navegador.",
+      },
+      fr: {
+        name: "Assembler des captures d’écran",
+        description:
+          "Assemblez des captures d’écran qui se chevauchent en un long PNG. Détectez les lignes communes, réordonnez les captures, rognez les barres fixes et ajustez les raccords dans votre navigateur.",
+      },
+      he: {
+        name: "חיבור צילומי מסך",
+        description:
+          "חברו צילומי מסך חופפים לתמונת PNG ארוכה. הכלי מזהה שורות משותפות אוטומטית ומאפשר לסדר את הצילומים, לחתוך סרגלים קבועים ולכוון את החיבורים בדפדפן.",
+      },
+      hi: {
+        name: "स्क्रीनशॉट स्टिचर",
+        description:
+          "ओवरलैप वाले स्क्रीनशॉट जोड़कर एक लंबी PNG बनाएँ। टूल समान पंक्तियाँ अपने आप पहचानता है। ब्राउज़र में ही स्क्रीनशॉट का क्रम बदलें, फ़िक्स्ड बार काटें और जोड़ ठीक करें।",
+      },
+      id: {
+        name: "Gabungkan Tangkapan Layar",
+        description:
+          "Gabungkan tangkapan layar yang tumpang tindih menjadi satu PNG panjang. Deteksi baris yang cocok, atur urutan, pangkas bilah tetap, dan sesuaikan sambungan di peramban.",
+      },
+      it: {
+        name: "Unisci screenshot",
+        description:
+          "Unisci screenshot sovrapposti in un unico PNG lungo. Individua le righe comuni, riordina le schermate, ritaglia le barre fisse e regola i punti di unione nel browser.",
+      },
+      ja: {
+        name: "スクショ結合",
+        description:
+          "重なりのあるスクリーンショットをつなげて、縦長の PNG を作ります。重なる行の検出、並べ替え、固定バーのトリミング、つなぎ目の調整をブラウザー内で行えます。",
+      },
+      ko: {
+        name: "스크린샷 이어 붙이기",
+        description:
+          "겹치는 스크린샷을 세로로 긴 PNG 한 장으로 이어 붙이세요. 브라우저에서 겹치는 줄을 찾고 캡처 순서를 바꿀 수 있습니다. 반복되는 고정 바를 잘라내고 이음새도 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Gabungkan Tangkapan Skrin",
+        description:
+          "Cantumkan tangkapan skrin bertindih menjadi satu PNG panjang. Kesan baris yang sepadan, susun semula tangkapan, pangkas bar tetap dan laraskan sambungan dalam pelayar.",
+      },
+      nl: {
+        name: "Screenshots samenvoegen",
+        description:
+          "Voeg overlappende screenshots samen tot één lange PNG. Vind gelijke rijen pixels, wijzig de volgorde, snijd vaste balken weg en pas de overgangen aan in je browser.",
+      },
+      no: {
+        name: "Sett sammen skjermbilder",
+        description:
+          "Sett sammen overlappende skjermbilder til én lang PNG. Finn samsvarende pikselrader, endre rekkefølgen, beskjær faste felt og juster skjøtene i nettleseren.",
+      },
+      pl: {
+        name: "Łączenie zrzutów ekranu",
+        description:
+          "Połącz nakładające się zrzuty ekranu w jeden długi PNG. Wykrywaj wspólne wiersze pikseli, zmieniaj kolejność zrzutów, przycinaj stałe paski i dostosowuj łączenia w przeglądarce.",
+      },
+      pt: {
+        name: "Juntar capturas de tela",
+        description:
+          "Junte capturas de tela sobrepostas em um único PNG longo. Detecte linhas em comum, reordene as capturas, recorte barras fixas e ajuste as junções no navegador.",
+      },
+      ru: {
+        name: "Склейка скриншотов",
+        description:
+          "Склейте скриншоты с перекрытием в один длинный PNG. Инструмент находит совпадающие ряды пикселей. Меняйте порядок снимков, обрезайте повторяющиеся панели и настраивайте стыки в браузере.",
+      },
+      sv: {
+        name: "Slå ihop skärmbilder",
+        description:
+          "Slå ihop överlappande skärmbilder till en lång PNG. Hitta matchande pixelrader, ändra ordningen, beskär fasta fält och justera skarvarna i webbläsaren.",
+      },
+      th: {
+        name: "ต่อภาพหน้าจอเป็นภาพยาว",
+        description:
+          "ต่อภาพหน้าจอที่มีส่วนซ้อนกันเป็น PNG ภาพยาว ตรวจหาแถวภาพที่ตรงกัน จัดลำดับ ตัดแถบคงที่ และปรับรอยต่อในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Ekran Görüntüsü Birleştirme",
+        description:
+          "Örtüşen ekran görüntülerini tek bir uzun PNG’de birleştirin. Araç ortak satırları otomatik bulur. Görüntüleri sıralayın, sabit çubukları kırpın ve birleşimleri tarayıcınızda ayarlayın.",
+      },
+      vi: {
+        name: "Ghép ảnh chụp màn hình",
+        description:
+          "Ghép các ảnh chụp màn hình có phần chồng lấp thành một ảnh PNG dài. Tìm các hàng ảnh trùng, đổi thứ tự, cắt thanh cố định và chỉnh điểm nối ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "长截图拼接",
+        description:
+          "把有重叠区域的多张截图拼成长图 PNG。自动匹配相同行，调整截图顺序、裁掉重复的固定栏，也可手动调整接缝。全程在浏览器内处理。",
+      },
+      "zh-TW": {
+        name: "長截圖拼接",
+        description:
+          "將有重疊區域的截圖拼成一張 PNG 長圖。可自動比對相同的像素列、重新排序截圖、裁掉重複的固定列，並手動調整接合位置。截圖在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-combiner", "image-cropper", "image-resizer"],
+  },
   "scrypt-key-derivation": {
     slug: "scrypt-key-derivation",
     category: "crypto",
@@ -142160,6 +142549,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geospatial-conversion"],
     relatedTools: ["shapefile-viewer", "geojson-viewer", "geojson-validator"],
+  },
+  "shapefile-reprojector": {
+    slug: "shapefile-reprojector",
+    category: "geo",
+    icon: "globe",
+    tags: [
+      "shapefile",
+      "shp",
+      "reproject",
+      "projection",
+      "crs",
+      "epsg",
+      "gis",
+      "batch",
+    ],
+    locales: {
+      ar: {
+        name: "إعادة إسقاط ملفات Shapefile دفعةً واحدة",
+        description:
+          "أعِد إسقاط أرشيفات Shapefile بصيغة ZIP أو ملفاتها المرافقة في متصفحك. احتفظ بالسمات وقيم Z وM، ونزّل مجموعات البيانات مع ملف ⁦.prj⁩ محدّث.",
+      },
+      de: {
+        name: "Mehrere Shapefiles reprojizieren",
+        description:
+          "Reprojiziere Shapefiles aus ZIP-Archiven oder als zusammengehörige Dateien direkt im Browser. Attribute und Z- und M-Werte bleiben erhalten. Lade die Datensätze mit aktualisierter .prj-Datei herunter.",
+      },
+      en: {
+        name: "Batch Shapefile Reprojection",
+        description:
+          "Reproject Shapefile ZIPs or companion files in your browser. Keep attributes and Z/M values, and download the datasets with an updated .prj.",
+      },
+      es: {
+        name: "Reproyección de Shapefiles por lotes",
+        description:
+          "Reproyecta Shapefiles en ZIP o sus archivos asociados desde el navegador. Conserva los atributos y los valores Z y M y descarga los conjuntos de datos con el .prj actualizado.",
+      },
+      fr: {
+        name: "Reprojection de Shapefiles par lot",
+        description:
+          "Reprojetez des Shapefiles en ZIP ou avec leurs fichiers associés dans votre navigateur. Conservez les attributs et les valeurs Z et M, puis téléchargez les jeux de données avec un .prj mis à jour.",
+      },
+      he: {
+        name: "המרת היטל של קובצי Shapefile באצווה",
+        description:
+          "המירו בדפדפן את ההיטל של ארכיוני ZIP של Shapefile או של קבצים נלווים. שמרו את המאפיינים ואת ערכי Z ו־M והורידו את מערכי הנתונים עם קובץ ⁦.prj⁩ מעודכן.",
+      },
+      hi: {
+        name: "Shapefile का प्रक्षेपण एक साथ बदलें",
+        description:
+          "ब्राउज़र में Shapefile की ZIP या उसकी संबंधित फ़ाइलों का प्रक्षेपण बदलें। विशेषताएँ और Z/M मान बनाए रखें और नई .prj के साथ डेटासेट डाउनलोड करें।",
+      },
+      id: {
+        name: "Proyeksi Ulang Shapefile Secara Massal",
+        description:
+          "Proyeksikan ulang ZIP Shapefile atau berkas pendampingnya di browser. Pertahankan atribut serta nilai Z dan M, lalu unduh set data dengan .prj yang diperbarui.",
+      },
+      it: {
+        name: "Riproiezione in batch di Shapefile",
+        description:
+          "Riproietta Shapefile in formato ZIP o con i file associati, direttamente nel browser. Conserva gli attributi e i valori Z e M e scarica i dati con un file .prj aggiornato.",
+      },
+      ja: {
+        name: "Shapefile の一括再投影",
+        description:
+          "Shapefile の ZIP や関連ファイルをブラウザーで一括再投影します。属性と Z・M 値を保持したまま、新しい .prj を含むデータセットをダウンロードできます。",
+      },
+      ko: {
+        name: "Shapefile 일괄 재투영",
+        description:
+          "브라우저에서 Shapefile ZIP 또는 관련 파일을 재투영하세요. 속성과 Z·M 값을 유지하고 새 .prj가 포함된 데이터셋을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Unjuran Semula Shapefile secara Berkelompok",
+        description:
+          "Unjur semula ZIP Shapefile atau fail iringan dalam pelayar. Kekalkan atribut dan nilai Z/M, kemudian muat turun set data dengan .prj yang dikemas kini.",
+      },
+      nl: {
+        name: "Meerdere Shapefiles herprojecteren",
+        description:
+          "Herprojecteer Shapefiles uit ZIP-archieven of selecteer de bijbehorende bestanden in je browser. Behoud attributen en Z- en M-waarden en download de datasets met een bijgewerkt .prj-bestand.",
+      },
+      no: {
+        name: "Reprojiser flere Shapefiler",
+        description:
+          "Reprojiser Shapefiler fra ZIP-arkiver eller som tilhørende enkeltfiler i nettleseren. Behold egenskaper og Z- og M-verdier, og last ned datasettene med en oppdatert .prj-fil.",
+      },
+      pl: {
+        name: "Wsadowa reprojekcja Shapefile",
+        description:
+          "Zmień układ współrzędnych plików Shapefile w ZIP-ie lub wraz z plikami towarzyszącymi. Zachowaj atrybuty i wartości Z oraz M i pobierz zestawy z nowym plikiem .prj.",
+      },
+      pt: {
+        name: "Reprojeção de Shapefiles em lote",
+        description:
+          "Reprojete Shapefiles em ZIP ou seus arquivos associados no navegador. Preserve os atributos e os valores Z e M e baixe os conjuntos de dados com o .prj atualizado.",
+      },
+      ru: {
+        name: "Пакетное перепроецирование Shapefile",
+        description:
+          "Перепроецируйте Shapefile из ZIP-архивов или вместе с сопутствующими файлами в браузере. Сохраняйте атрибуты и значения Z и M и скачивайте наборы с обновлённым файлом .prj.",
+      },
+      sv: {
+        name: "Projicera om flera Shapefiler",
+        description:
+          "Projicera om Shapefiler från ZIP-arkiv eller tillhörande filer i webbläsaren. Behåll attribut och Z- och M-värden och ladda ned datamängderna med en uppdaterad .prj-fil.",
+      },
+      th: {
+        name: "แปลงระบบพิกัด Shapefile แบบกลุ่ม",
+        description:
+          "แปลงระบบพิกัด ZIP ของ Shapefile หรือไฟล์ประกอบในเบราว์เซอร์ เก็บแอตทริบิวต์และค่า Z/M แล้วดาวน์โหลดชุดข้อมูลพร้อม .prj ที่อัปเดต",
+      },
+      tr: {
+        name: "Toplu Shapefile Projeksiyon Dönüştürücü",
+        description:
+          "Shapefile ZIP arşivlerinin veya eşlik eden dosyaların projeksiyonunu tarayıcıda değiştirin. Öznitelikleri ve Z/M değerlerini koruyarak veri kümelerini güncel .prj dosyasıyla indirin.",
+      },
+      vi: {
+        name: "Chuyển hệ tọa độ Shapefile hàng loạt",
+        description:
+          "Chuyển hệ tọa độ các tệp ZIP Shapefile hoặc tệp đi kèm trong trình duyệt. Giữ thuộc tính và giá trị Z/M, rồi tải bộ dữ liệu với .prj đã cập nhật.",
+      },
+      "zh-CN": {
+        name: "Shapefile 批量重投影",
+        description:
+          "在浏览器中重投影 Shapefile ZIP 或配套文件。保留属性和 Z/M 值，并下载含更新后 .prj 的数据集。",
+      },
+      "zh-TW": {
+        name: "Shapefile 批次重投影",
+        description:
+          "在瀏覽器中重投影 Shapefile ZIP 或配套檔案。保留屬性和 Z/M 值，並下載含更新後 .prj 的資料集。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: [
+      "geojson-reprojector",
+      "shapefile-viewer",
+      "shapefile-geojson-converter",
+      "epsg-coordinate-transformer",
+    ],
   },
   "shapefile-viewer": {
     slug: "shapefile-viewer",
