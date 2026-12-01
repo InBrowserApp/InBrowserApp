@@ -39,14 +39,12 @@ export function HeaderView({
     const worker = new Worker(new URL("./header.worker.ts", import.meta.url), {
       type: "module",
     })
-    worker.onmessage = ({ data }: MessageEvent<ReaderResponse>) => {
+    function finish(result: ReaderResponse) {
       worker.terminate()
-      setResponse(data)
+      setResponse(result)
     }
-    worker.onerror = () => {
-      worker.terminate()
-      setResponse({ status: "error" })
-    }
+    worker.onmessage = ({ data }: MessageEvent<ReaderResponse>) => finish(data)
+    worker.onerror = () => finish({ status: "error" })
     worker.postMessage(file)
     return () => worker.terminate()
   }, [file])

@@ -36,6 +36,7 @@ export default function SafetensorsViewer({
       accept=".safetensors"
       active={Boolean(selection)}
       fitContent
+      lang={lang}
       messages={m}
     >
       {selection ? (

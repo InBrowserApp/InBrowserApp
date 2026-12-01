@@ -61,7 +61,7 @@ export async function readSafetensorsHeader(
   const header: unknown = JSON.parse(text)
   if (!isRecord(header)) throw new Error("Invalid header")
 
-  const { __metadata__: metadata = {} } = header
+  const metadata = header.__metadata__ ?? {}
   if (
     !isRecord(metadata) ||
     Object.values(metadata).some((value) => typeof value !== "string")

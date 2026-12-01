@@ -44,10 +44,12 @@ it("reads the bundled sample and optional or empty tensor declarations", async (
     ["F32", 32],
     ["F32", 8],
   ])
-  await expect(readSafetensorsHeader(file({}))).resolves.toEqual({
-    metadata: {},
-    tensors: [],
-  })
+  for (const header of [{}, { __metadata__: null }]) {
+    await expect(readSafetensorsHeader(file(header))).resolves.toEqual({
+      metadata: {},
+      tensors: [],
+    })
+  }
   await expect(
     readSafetensorsHeader(
       file({

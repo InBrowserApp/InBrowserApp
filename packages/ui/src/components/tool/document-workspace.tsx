@@ -26,6 +26,7 @@ export function DocumentWorkspace({
   accept,
   active,
   fitContent = false,
+  lang,
   messages: m,
   children,
   renderEmpty,
@@ -36,6 +37,7 @@ export function DocumentWorkspace({
   accept: string
   active: boolean
   fitContent?: boolean
+  lang?: string
   messages: Messages
   children: ReactNode
   renderEmpty?: (chooseFile: () => void) => ReactNode
@@ -90,7 +92,7 @@ export function DocumentWorkspace({
   const divisor =
     unit === "megabyte" ? 1024 * 1024 : unit === "kilobyte" ? 1024 : 1
   const size = file
-    ? new Intl.NumberFormat(undefined, {
+    ? new Intl.NumberFormat(lang, {
         style: "unit",
         unit,
         unitDisplay: "short",

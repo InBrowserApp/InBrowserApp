@@ -15,7 +15,7 @@
   "tensors": "Tensoren",
   "filter": "Nach Tensornamen filtern",
   "name": "Tensorname",
-  "dtype": "Datentyp",
+  "dtype": "Typ",
   "shape": "Form",
   "bytes": "Byte",
   "noTensors": "Die Datei enthält keine Tensoren.",
