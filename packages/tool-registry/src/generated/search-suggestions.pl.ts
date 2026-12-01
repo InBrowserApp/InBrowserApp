@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Przycinanie śladu GPX i ochrona prywatności",
+    slug: "gpx-track-trimmer",
+  },
+  {
+    category: "geo",
     name: "Przeglądarka GPX z profilem wysokościowym",
     slug: "gpx-viewer",
   },

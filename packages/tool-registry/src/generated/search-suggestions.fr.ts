@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Découpage de traces GPX et confidentialité",
+    slug: "gpx-track-trimmer",
+  },
+  {
+    category: "geo",
     name: "Visionneuse GPX et profil altimétrique",
     slug: "gpx-viewer",
   },

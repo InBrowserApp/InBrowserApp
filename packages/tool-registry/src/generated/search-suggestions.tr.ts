@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX İzi Kırpma ve Gizlilik",
+    slug: "gpx-track-trimmer",
+  },
+  {
+    category: "geo",
     name: "GPX Görüntüleyici ve Yükseklik Profili",
     slug: "gpx-viewer",
   },

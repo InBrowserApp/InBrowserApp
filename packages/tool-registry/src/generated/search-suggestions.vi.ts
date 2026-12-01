@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Cắt hành trình GPX và bảo vệ quyền riêng tư",
+    slug: "gpx-track-trimmer",
+  },
+  {
+    category: "geo",
     name: "Trình xem GPX và biểu đồ độ cao",
     slug: "gpx-viewer",
   },
