@@ -10,6 +10,6 @@ Tempoh sah dikira sejak respons dijana, jadi sebahagian tempoh mungkin sudah ber
 
 ## Fahami penyimpanan dan pengesahan semula
 
-`no-store` mengarahkan cache supaya tidak menyimpan respons. `private` mengehadkan penyimpanan kepada cache pengguna sendiri. `no-cache` memerlukan semakan sebelum respons digunakan semula. Cache boleh menggunakan `ETag` atau `Last-Modified` untuk menghantar permintaan bersyarat. Jika kandungan masih sama, pelayan boleh memulangkan `304 Not Modified`.
+`no-store` mengarahkan cache supaya tidak menyimpan respons. `private` mengehadkan penyimpanan kepada cache pengguna sendiri. `no-cache` memerlukan semakan sebelum respons digunakan semula. Cache boleh menggunakan `ETag` atau `Last-Modified` untuk menghantar permintaan bersyarat. Jika kandungan masih sama, pelayan boleh memulangkan `304 Not Modified`. Apabila `private` atau `no-cache` menyenaraikan nama medan pengepala dalam tanda petik, cache yang menyokong format ini boleh menggugurkan medan tersebut. Alat ini menganalisis respons dengan semua medan disertakan.
 
 `Vary` memberitahu cache pengepala permintaan yang membezakan varian respons. Contohnya, `Vary: Accept-Encoding` memisahkan respons mengikut pengekodan yang diterima klien. Dengan `Vary: *`, cache tidak boleh memilih respons tersimpan dengan memadankan nilai pengepala permintaan seterusnya. Lihat [panduan cache HTTP MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) dan [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html).

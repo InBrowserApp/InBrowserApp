@@ -10,6 +10,6 @@ Die Gültigkeitsdauer läuft ab dem Ursprung der Antwort. Bis die Antwort bei di
 
 ## Speicherung und erneute Validierung verstehen
 
-`no-store` weist Caches an, die Antwort nicht zu speichern. `private` beschränkt die Speicherung auf den persönlichen Cache. `no-cache` verlangt vor der Wiederverwendung eine Prüfung. Dazu kann der Cache `ETag` oder `Last-Modified` in einer bedingten Anfrage verwenden. Wenn sich der Inhalt nicht geändert hat, kann der Server mit `304 Not Modified` antworten.
+`no-store` weist Caches an, die Antwort nicht zu speichern. `private` beschränkt die Speicherung auf den persönlichen Cache. `no-cache` verlangt vor der Wiederverwendung eine Prüfung. Dazu kann der Cache `ETag` oder `Last-Modified` in einer bedingten Anfrage verwenden. Wenn sich der Inhalt nicht geändert hat, kann der Server mit `304 Not Modified` antworten. Wenn `private` oder `no-cache` Felder in Anführungszeichen angibt, können Caches mit Unterstützung für diese Schreibweise die genannten Felder weglassen. Das Tool wertet die Antwort mit allen Feldern aus.
 
 `Vary` gibt an, welche Anfrageheader die Varianten einer Antwort unterscheiden. `Vary: Accept-Encoding` trennt Antworten beispielsweise nach den Kodierungen, die der Client akzeptiert. Bei `Vary: *` lässt sich eine gespeicherte Antwort keiner späteren Anfrage anhand der Headerwerte zuordnen. Mehr dazu findest du im [MDN-Leitfaden zum HTTP-Caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) und in [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html).

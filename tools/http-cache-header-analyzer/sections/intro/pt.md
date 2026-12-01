@@ -10,6 +10,6 @@ O prazo é contado a partir da origem da resposta, portanto parte dele pode ter 
 
 ## Entenda o armazenamento e a revalidação
 
-`no-store` orienta os caches a não armazenar a resposta. `private` restringe o armazenamento ao cache do próprio usuário. `no-cache` exige uma verificação antes de reutilizar a resposta. Um cache pode usar `ETag` ou `Last-Modified` para fazer essa verificação com uma requisição condicional. Se o conteúdo continuar igual, o servidor pode retornar `304 Not Modified`.
+`no-store` orienta os caches a não armazenar a resposta. `private` restringe o armazenamento ao cache do próprio usuário. `no-cache` exige uma verificação antes de reutilizar a resposta. Um cache pode usar `ETag` ou `Last-Modified` para fazer essa verificação com uma requisição condicional. Se o conteúdo continuar igual, o servidor pode retornar `304 Not Modified`. Quando `private` ou `no-cache` indica campos entre aspas, os caches que aceitam essa sintaxe podem omitir esses campos. O analisador descreve a resposta com todos os campos incluídos.
 
 `Vary` informa quais cabeçalhos da requisição distinguem variantes de uma resposta. Por exemplo, `Vary: Accept-Encoding` separa as respostas pelas codificações aceitas pelo cliente. Com `Vary: *`, os valores dos cabeçalhos de uma requisição posterior não permitem selecionar uma resposta armazenada. Consulte o [guia de cache HTTP da MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) e o [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html).

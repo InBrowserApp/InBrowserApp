@@ -10,6 +10,6 @@ Masa berlaku mulai dihitung saat respons dibuat, sehingga sebagian waktu bisa su
 
 ## Memahami penyimpanan dan validasi ulang
 
-`no-store` meminta cache agar tidak menyimpan respons. `private` membatasi penyimpanan pada cache milik pengguna. `no-cache` mengharuskan pemeriksaan sebelum respons digunakan kembali. Cache dapat memakai `ETag` atau `Last-Modified` untuk mengirim permintaan bersyarat. Jika konten belum berubah, server dapat mengembalikan `304 Not Modified`.
+`no-store` meminta cache agar tidak menyimpan respons. `private` membatasi penyimpanan pada cache milik pengguna. `no-cache` mengharuskan pemeriksaan sebelum respons digunakan kembali. Cache dapat memakai `ETag` atau `Last-Modified` untuk mengirim permintaan bersyarat. Jika konten belum berubah, server dapat mengembalikan `304 Not Modified`. Jika `private` atau `no-cache` menyebutkan nama header dalam tanda kutip, cache yang mendukung bentuk ini dapat mengecualikan header tersebut. Alat ini menganalisis respons beserta seluruh headernya.
 
 `Vary` memberi tahu cache header permintaan mana yang membedakan varian respons. Misalnya, `Vary: Accept-Encoding` memisahkan respons berdasarkan pengodean yang diterima klien. Dengan `Vary: *`, cache tidak bisa memilih respons tersimpan dengan mencocokkan nilai header permintaan berikutnya. Lihat [panduan cache HTTP dari MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) dan [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html).

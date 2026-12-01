@@ -10,6 +10,6 @@ La durata si calcola a partire dall’origine della risposta, quindi una parte p
 
 ## Come funzionano il salvataggio e la riconvalida
 
-`no-store` indica alle cache di non salvare la risposta. `private` limita il salvataggio alla cache dell’utente. `no-cache` richiede una verifica prima del riutilizzo. Una cache può usare `ETag` o `Last-Modified` per effettuare la verifica tramite una richiesta condizionale. Se il contenuto è rimasto uguale, il server può restituire `304 Not Modified`.
+`no-store` indica alle cache di non salvare la risposta. `private` limita il salvataggio alla cache dell’utente. `no-cache` richiede una verifica prima del riutilizzo. Una cache può usare `ETag` o `Last-Modified` per effettuare la verifica tramite una richiesta condizionale. Se il contenuto è rimasto uguale, il server può restituire `304 Not Modified`. Quando `private` o `no-cache` specifica campi tra virgolette, le cache che supportano questa sintassi possono ometterli. L’analizzatore descrive la risposta completa di tutti i campi.
 
 `Vary` indica quali intestazioni di richiesta distinguono le varianti di una risposta. Ad esempio, `Vary: Accept-Encoding` separa le risposte in base alle codifiche accettate dal client. Con `Vary: *`, i valori delle intestazioni di una richiesta successiva non permettono di selezionare una risposta salvata. Consulta la [guida MDN alla cache HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) e l’[RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html).

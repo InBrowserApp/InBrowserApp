@@ -10,6 +10,6 @@
 
 ## 了解儲存與重新驗證
 
-`no-store` 指示快取不要儲存回應。`private` 將儲存範圍限制在使用者自己的快取中。`no-cache` 要求在重複使用前檢查。快取可以使用 `ETag` 或 `Last-Modified` 發出條件式請求來完成檢查。如果內容未變更，伺服器可以回傳 `304 Not Modified`。
+`no-store` 指示快取不要儲存回應。`private` 將儲存範圍限制在使用者自己的快取中。`no-cache` 要求在重複使用前檢查。快取可以使用 `ETag` 或 `Last-Modified` 發出條件式請求來完成檢查。如果內容未變更，伺服器可以回傳 `304 Not Modified`。當 `private` 或 `no-cache` 在引號中指定欄位時，支援這種形式的快取可以省略這些欄位。分析器描述的是包含所有欄位的回應。
 
 `Vary` 告訴快取哪些請求標頭用來區分回應的不同版本。例如，`Vary: Accept-Encoding` 依用戶端接受的編碼區分回應。`Vary: *` 會阻止透過標頭值將已儲存的回應與後續請求比對。請參閱 [MDN 的 HTTP 快取指南](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching)和 [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html)。

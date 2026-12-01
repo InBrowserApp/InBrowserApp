@@ -10,6 +10,6 @@ Thời hạn được tính từ lúc tạo phản hồi, vì vậy một phần
 
 ## Hiểu cách lưu và xác thực lại phản hồi
 
-`no-store` yêu cầu bộ nhớ đệm không lưu phản hồi. `private` chỉ cho phép lưu trong bộ nhớ đệm của từng người dùng. `no-cache` yêu cầu kiểm tra trước khi dùng lại. Bộ nhớ đệm có thể dùng `ETag` hoặc `Last-Modified` để gửi yêu cầu có điều kiện. Nếu nội dung không đổi, máy chủ có thể trả về `304 Not Modified`.
+`no-store` yêu cầu bộ nhớ đệm không lưu phản hồi. `private` chỉ cho phép lưu trong bộ nhớ đệm của từng người dùng. `no-cache` yêu cầu kiểm tra trước khi dùng lại. Bộ nhớ đệm có thể dùng `ETag` hoặc `Last-Modified` để gửi yêu cầu có điều kiện. Nếu nội dung không đổi, máy chủ có thể trả về `304 Not Modified`. Khi `private` hoặc `no-cache` liệt kê tên các trường trong dấu ngoặc kép, bộ nhớ đệm hỗ trợ cú pháp này có thể lược bỏ những trường đó. Công cụ phân tích phản hồi với đầy đủ các trường.
 
 `Vary` cho bộ nhớ đệm biết các tiêu đề yêu cầu nào dùng để phân biệt các biến thể của phản hồi. Ví dụ, `Vary: Accept-Encoding` tách các phản hồi theo kiểu mã hóa mà máy khách chấp nhận. Với `Vary: *`, bộ nhớ đệm không thể chọn một phản hồi đã lưu bằng cách đối chiếu giá trị tiêu đề của yêu cầu sau. Xem [hướng dẫn về bộ nhớ đệm HTTP của MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) và [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html).

@@ -10,6 +10,6 @@
 
 ## 了解存储和重新验证
 
-`no-store` 指示缓存不要存储响应。`private` 将存储范围限制在用户自己的缓存中。`no-cache` 要求重用前进行检查。缓存可以使用 `ETag` 或 `Last-Modified` 发起条件请求，完成检查。如果内容未更改，服务器可以返回 `304 Not Modified`。
+`no-store` 指示缓存不要存储响应。`private` 将存储范围限制在用户自己的缓存中。`no-cache` 要求重用前进行检查。缓存可以使用 `ETag` 或 `Last-Modified` 发起条件请求，完成检查。如果内容未更改，服务器可以返回 `304 Not Modified`。当 `private` 或 `no-cache` 在引号中指定字段时，支持这种形式的缓存可以省略这些字段。分析器描述的是包含所有字段的响应。
 
 `Vary` 告诉缓存哪些请求标头用于区分响应的不同版本。例如，`Vary: Accept-Encoding` 根据客户端接受的编码区分响应。`Vary: *` 会阻止通过标头值将已存储的响应与后续请求匹配。参阅 [MDN 的 HTTP 缓存指南](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching)和 [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html)。

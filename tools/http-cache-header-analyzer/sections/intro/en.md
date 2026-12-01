@@ -10,6 +10,6 @@ A lifetime is measured from the response’s origin, so it can already be partly
 
 ## Understand storage and revalidation
 
-`no-store` tells caches to avoid storing the response. `private` limits storage to a user’s own cache. `no-cache` calls for a check before reuse. Caches can use `ETag` or `Last-Modified` to make that check with a conditional request. If the content is unchanged, the server can return `304 Not Modified`.
+`no-store` tells caches to avoid storing the response. `private` limits storage to a user’s own cache. `no-cache` calls for a check before reuse. Caches can use `ETag` or `Last-Modified` to make that check with a conditional request. If the content is unchanged, the server can return `304 Not Modified`. When `private` or `no-cache` names fields in quotes, caches that support this form can omit those fields. The analyzer describes the response with all fields included.
 
 `Vary` tells caches which request headers distinguish variants of a response. For example, `Vary: Accept-Encoding` separates responses by the client’s accepted encodings. `Vary: *` prevents a stored response from matching a later request by header values. See [MDN’s HTTP caching guide](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) and [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html).

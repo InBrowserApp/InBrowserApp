@@ -10,6 +10,6 @@ Cette durée est comptée à partir de l’origine, si bien qu’une partie peut
 
 ## Comprendre le stockage et la revalidation
 
-`no-store` demande aux caches de ne pas stocker la réponse. `private` réserve le stockage au cache de l’utilisateur. `no-cache` demande de vérifier la réponse avant de la réutiliser. Un cache peut utiliser `ETag` ou `Last-Modified` pour effectuer cette vérification à l’aide d’une requête conditionnelle. Si le contenu est inchangé, le serveur peut renvoyer `304 Not Modified`.
+`no-store` demande aux caches de ne pas stocker la réponse. `private` réserve le stockage au cache de l’utilisateur. `no-cache` demande de vérifier la réponse avant de la réutiliser. Un cache peut utiliser `ETag` ou `Last-Modified` pour effectuer cette vérification à l’aide d’une requête conditionnelle. Si le contenu est inchangé, le serveur peut renvoyer `304 Not Modified`. Lorsque `private` ou `no-cache` précise des champs entre guillemets, les caches qui prennent en charge cette syntaxe peuvent les omettre. L’analyseur décrit la réponse avec tous ses champs.
 
 `Vary` indique quels en-têtes de requête distinguent les variantes d’une réponse. Par exemple, `Vary: Accept-Encoding` sépare les réponses selon les encodages acceptés par le client. Avec `Vary: *`, les valeurs des en-têtes d’une requête ultérieure ne permettent pas de sélectionner une réponse stockée. Consultez le [guide MDN de la mise en cache HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) et le [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html).

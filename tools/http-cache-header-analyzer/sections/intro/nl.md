@@ -10,6 +10,6 @@ De geldigheidsduur begint wanneer de oorspronkelijke server de respons aanmaakt.
 
 ## Opslag en hervalidatie begrijpen
 
-`no-store` geeft caches de opdracht de respons niet op te slaan. `private` staat alleen opslag in de eigen cache van de gebruiker toe. `no-cache` vereist een controle vóór hergebruik. Een cache kan daarvoor `ETag` of `Last-Modified` gebruiken in een voorwaardelijk verzoek. Als de inhoud gelijk is gebleven, kan de server `304 Not Modified` terugsturen.
+`no-store` geeft caches de opdracht de respons niet op te slaan. `private` staat alleen opslag in de eigen cache van de gebruiker toe. `no-cache` vereist een controle vóór hergebruik. Een cache kan daarvoor `ETag` of `Last-Modified` gebruiken in een voorwaardelijk verzoek. Als de inhoud gelijk is gebleven, kan de server `304 Not Modified` terugsturen. Als `private` of `no-cache` veldnamen tussen aanhalingstekens bevat, kunnen caches die deze vorm ondersteunen de genoemde velden weglaten. De analyzer beschrijft de respons inclusief alle velden.
 
 `Vary` geeft aan welke verzoekheaders verschillende versies van een respons onderscheiden. Met `Vary: Accept-Encoding` houdt de cache bijvoorbeeld versies uit elkaar op basis van de coderingen die de client accepteert. Met `Vary: *` kan de cache de opgeslagen respons nooit selecteren op basis van de headerwaarden van een volgend verzoek. Zie [de MDN-handleiding voor HTTP-caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) en [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html).

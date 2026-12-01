@@ -10,6 +10,6 @@
 
 ## 저장과 재검증 이해하기
 
-`no-store`는 캐시에 응답을 저장하지 않도록 지시합니다. `private`는 사용자 자신의 캐시에만 저장하도록 제한합니다. `no-cache`는 재사용 전에 확인하도록 요구합니다. 캐시는 `ETag` 또는 `Last-Modified`를 사용한 조건부 요청으로 확인할 수 있습니다. 콘텐츠가 변경되지 않았다면 서버는 `304 Not Modified`를 반환할 수 있습니다.
+`no-store`는 캐시에 응답을 저장하지 않도록 지시합니다. `private`는 사용자 자신의 캐시에만 저장하도록 제한합니다. `no-cache`는 재사용 전에 확인하도록 요구합니다. 캐시는 `ETag` 또는 `Last-Modified`를 사용한 조건부 요청으로 확인할 수 있습니다. 콘텐츠가 변경되지 않았다면 서버는 `304 Not Modified`를 반환할 수 있습니다. `private` 또는 `no-cache`가 따옴표 안에 필드를 지정하면 이 형식을 지원하는 캐시는 해당 필드를 생략할 수 있습니다. 분석기는 모든 필드를 포함한 응답을 설명합니다.
 
 `Vary`는 응답의 여러 버전을 구분하는 요청 헤더를 캐시에 알려줍니다. 예를 들어 `Vary: Accept-Encoding`은 클라이언트가 허용하는 인코딩에 따라 응답을 구분합니다. `Vary: *`는 저장된 응답을 헤더 값으로 이후 요청과 일치시키지 못하게 합니다. [MDN HTTP 캐시 가이드](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching)와 [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html)을 참고하세요.

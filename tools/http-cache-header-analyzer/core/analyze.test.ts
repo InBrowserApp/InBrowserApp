@@ -1,4 +1,4 @@
-import { expect, test } from "vitest"
+import { expect, test, vi } from "vitest"
 
 import { analyzeHeaders } from "./analyze"
 
@@ -89,4 +89,39 @@ test("handles very large age values and responses without explicit caching rules
   expect(
     analyzeHeaders("HTTP/2 200\n\nCache-Control: max-age=42")
   ).toBeUndefined()
+})
+
+test("rejects non-HTTP dates and calendar overflow", () => {
+  expect(
+    analyzeHeaders(`Date: ${DATE}\nExpires: 2027`)?.browser.freshness?.seconds
+  ).toBe(0)
+  expect(
+    analyzeHeaders(`Date: 0\nExpires: ${EXPIRES}`)?.browser.freshness?.seconds
+  ).toBeNull()
+  expect(
+    analyzeHeaders(
+      "Date: Sat, 28 Feb 2026 10:00:00 GMT\nExpires: Mon, 30 Feb 2026 10:00:00 GMT"
+    )?.browser.freshness?.seconds
+  ).toBe(0)
+})
+
+test("reads both legacy HTTP date forms in GMT", () => {
+  vi.useFakeTimers()
+  try {
+    vi.setSystemTime(new Date("2026-12-01T10:00:00Z"))
+    const result = analyzeHeaders(
+      "Date: Sun Nov  6 08:49:37 1994\nExpires: Sunday, 06-Nov-94 08:59:37 GMT"
+    )
+    expect(result?.browser.freshness?.seconds).toBe(600)
+  } finally {
+    vi.useRealTimers()
+  }
+})
+
+test("does not interpret text inside an unterminated quoted extension as policy", () => {
+  const result = analyzeHeaders(
+    'Cache-Control: max-age=60, example="broken, max-age=3600, no-store'
+  )
+  expect(result?.browser.decision).toBe("candidate")
+  expect(result?.browser.freshness?.seconds).toBe(60)
 })

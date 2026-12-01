@@ -10,6 +10,6 @@ Gyldighetstiden regnes fra da opphavsserveren opprettet svaret. Noe av tiden kan
 
 ## Forstå lagring og ny validering
 
-`no-store` ber hurtigbuffere om å la være å lagre svaret. `private` tillater lagring i brukerens egen hurtigbuffer. `no-cache` krever en kontroll før gjenbruk. En hurtigbuffer kan bruke `ETag` eller `Last-Modified` i en betinget forespørsel for å gjøre kontrollen. Hvis innholdet er uendret, kan serveren svare med `304 Not Modified`.
+`no-store` ber hurtigbuffere om å la være å lagre svaret. `private` tillater lagring i brukerens egen hurtigbuffer. `no-cache` krever en kontroll før gjenbruk. En hurtigbuffer kan bruke `ETag` eller `Last-Modified` i en betinget forespørsel for å gjøre kontrollen. Hvis innholdet er uendret, kan serveren svare med `304 Not Modified`. Hvis `private` eller `no-cache` oppgir feltnavn i anførselstegn, kan hurtigbuffere som støtter denne formen utelate de angitte feltene. Verktøyet beskriver svaret med alle feltene inkludert.
 
 `Vary` angir hvilke forespørselshoder som skiller ulike varianter av et svar. Med `Vary: Accept-Encoding` skiller hurtigbufferen for eksempel mellom svar ut fra hvilke kodinger klienten godtar. `Vary: *` hindrer at et lagret svar matches med en senere forespørsel ved å sammenligne verdiene i hodene. Se [MDNs veiledning om HTTP-hurtigbufring](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) og [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html).

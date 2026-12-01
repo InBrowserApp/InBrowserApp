@@ -28,7 +28,9 @@ export default function Client({
   const id = useId()
   const input = useRef<HTMLTextAreaElement>(null)
   const [source, setSource] = useState("")
-  const result = source.trim() ? analyzeHeaders(source) : undefined
+  const hasInput = source.trim().length > 0
+  const result = hasInput ? analyzeHeaders(source) : undefined
+  const invalidInput = hasInput && !result
 
   return (
     <div className="grid min-w-0 gap-5">
@@ -60,11 +62,16 @@ export default function Client({
             value={source}
             spellCheck={false}
             autoCapitalize="none"
-            aria-invalid={Boolean(source.trim() && !result)}
+            aria-invalid={invalidInput}
+            aria-describedby={invalidInput ? `${id}-error` : undefined}
             onChange={(event) => setSource(event.target.value)}
           />
-          {source.trim() && !result && (
-            <p role="status" className="text-sm text-destructive">
+          {invalidInput && (
+            <p
+              id={`${id}-error`}
+              role="status"
+              className="text-sm text-destructive"
+            >
               {messages.invalid}
             </p>
           )}

@@ -10,6 +10,6 @@ Giltighetstiden räknas från det att ursprungsservern skapade svaret. En del av
 
 ## Förstå lagring och omvalidering
 
-`no-store` innebär att cacher ska låta bli att lagra svaret. `private` tillåter lagring i användarens egen cache. `no-cache` kräver en kontroll före återanvändning. En cache kan använda `ETag` eller `Last-Modified` för att göra kontrollen med en villkorad begäran. Om innehållet är oförändrat kan servern svara med `304 Not Modified`.
+`no-store` innebär att cacher ska låta bli att lagra svaret. `private` tillåter lagring i användarens egen cache. `no-cache` kräver en kontroll före återanvändning. En cache kan använda `ETag` eller `Last-Modified` för att göra kontrollen med en villkorad begäran. Om innehållet är oförändrat kan servern svara med `304 Not Modified`. Om `private` eller `no-cache` anger fältnamn inom citattecken kan cacher som stöder formatet utelämna de angivna fälten. Verktyget beskriver svaret med alla fält inkluderade.
 
 `Vary` anger vilka huvuden i begäran som skiljer olika versioner av svaret åt. Med `Vary: Accept-Encoding` skiljer cachen till exempel på svar beroende på vilka kodningar klienten accepterar. `Vary: *` gör att ett lagrat svar aldrig matchar en senare begäran utifrån huvudenas värden. Se [MDN:s guide till HTTP-cachning](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) och [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html).

@@ -10,6 +10,6 @@ Süre, yanıtın oluşturulduğu anda başlar. Bu nedenle yanıt size ulaştığ
 
 ## Saklama ve yeniden doğrulamayı anlayın
 
-`no-store`, önbelleklere yanıtı saklamamalarını bildirir. `private`, saklamayı kullanıcının kendi önbelleğiyle sınırlar. `no-cache`, yanıtı yeniden kullanmadan önce doğrulama gerektirir. Önbellekler bu doğrulamayı `ETag` veya `Last-Modified` değerlerini içeren bir koşullu istekle yapabilir. İçerik değişmediyse sunucu `304 Not Modified` yanıtını verebilir.
+`no-store`, önbelleklere yanıtı saklamamalarını bildirir. `private`, saklamayı kullanıcının kendi önbelleğiyle sınırlar. `no-cache`, yanıtı yeniden kullanmadan önce doğrulama gerektirir. Önbellekler bu doğrulamayı `ETag` veya `Last-Modified` değerlerini içeren bir koşullu istekle yapabilir. İçerik değişmediyse sunucu `304 Not Modified` yanıtını verebilir. `private` veya `no-cache` yönergesinde alan adları tırnak içinde belirtilirse bu biçimi destekleyen önbellekler o alanları hariç tutabilir. Analizör, tüm alanlar dahilken yanıt için geçerli olan kuralları gösterir.
 
 `Vary`, önbelleğe yanıtın farklı sürümlerini hangi istek üstbilgilerinin ayırt ettiğini bildirir. Örneğin, `Vary: Accept-Encoding` sürümleri istemcinin kabul ettiği kodlamalara göre ayırır. `Vary: *` varsa saklanan yanıt sonraki bir istekle üstbilgi değerlerine göre eşleştirilemez. Ayrıntılar için [MDN HTTP önbellekleme kılavuzuna](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) ve [RFC 9111'e](https://www.rfc-editor.org/rfc/rfc9111.html) bakın.
