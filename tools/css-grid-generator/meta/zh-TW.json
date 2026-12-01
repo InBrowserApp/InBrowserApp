@@ -1,0 +1,4 @@
+{
+  "name": "CSS Grid 網格版面產生器",
+  "description": "設計 CSS Grid 網格版面並即時預覽。設定列數、欄數、軌道尺寸和間距，配置具名區域，再複製 CSS 和對應的 HTML。"
+}

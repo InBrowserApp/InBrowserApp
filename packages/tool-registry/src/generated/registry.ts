@@ -14703,6 +14703,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "css-grid-generator",
+    category: "web",
+    icon: "layout-grid",
+    tags: ["css", "grid", "layout", "html", "responsive", "generator"],
+    locales: {
+      ar: {
+        name: "مولّد تخطيطات CSS Grid",
+        description:
+          "صمّم تخطيط CSS Grid مع معاينة فورية. اضبط الصفوف والأعمدة وأحجام المسارات والفواصل، وحدّد مناطق مسمّاة، ثم انسخ شيفرة CSS وHTML المطابقة لها.",
+      },
+      de: {
+        name: "CSS-Grid-Generator",
+        description:
+          "Erstellen Sie ein CSS-Grid-Layout mit Live-Vorschau. Legen Sie Zeilen, Spalten, Spurgrößen und Abstände fest, platzieren Sie benannte Rasterbereiche und kopieren Sie CSS und passendes HTML.",
+      },
+      en: {
+        name: "CSS Grid Generator",
+        description:
+          "Design a CSS Grid layout with a live preview. Set rows, columns, track sizes, and gaps, place named areas, and copy the CSS and matching HTML.",
+      },
+      es: {
+        name: "Generador de diseños con CSS Grid",
+        description:
+          "Diseña una cuadrícula CSS Grid con vista previa en tiempo real. Configura filas, columnas, tamaños y separaciones, coloca áreas con nombre y copia el CSS y el HTML correspondiente.",
+      },
+      fr: {
+        name: "Générateur de grilles CSS",
+        description:
+          "Créez une mise en page avec CSS Grid et un aperçu en direct. Réglez les rangées, colonnes, tailles des pistes et espacements, placez des zones nommées, puis copiez le CSS et le HTML associé.",
+      },
+      he: {
+        name: "מחולל פריסות CSS Grid",
+        description:
+          "עצבו פריסת CSS Grid עם תצוגה מקדימה בזמן אמת. הגדירו שורות, עמודות, מידות ומרווחים, מקמו אזורים בעלי שם והעתיקו את קוד ה־CSS וה־HTML המתאים.",
+      },
+      hi: {
+        name: "CSS Grid जनरेटर",
+        description:
+          "लाइव प्रीव्यू के साथ CSS Grid लेआउट बनाएँ। पंक्तियाँ, कॉलम, ट्रैक के आकार और गैप सेट करें, नाम वाले एरिया बनाएँ और उनके CSS व HTML को कॉपी करें।",
+      },
+      id: {
+        name: "Generator Tata Letak CSS Grid",
+        description:
+          "Buat tata letak CSS Grid dengan pratinjau langsung. Atur baris, kolom, ukuran, dan jarak antarjalur, tempatkan area bernama, lalu salin CSS dan HTML yang sesuai.",
+      },
+      it: {
+        name: "Generatore di layout CSS Grid",
+        description:
+          "Progetta un layout CSS Grid con anteprima in tempo reale. Imposta righe, colonne, dimensioni delle tracce e spaziatura, posiziona le aree con nome e copia il CSS e l’HTML corrispondente.",
+      },
+      ja: {
+        name: "CSS Grid ジェネレーター",
+        description:
+          "CSS Grid レイアウトを作成し、変更をプレビューで確認。行と列の数、トラックのサイズ、間隔、名前付きエリアを設定し、CSS と対応する HTML をコピーできます。",
+      },
+      ko: {
+        name: "CSS Grid 레이아웃 생성기",
+        description:
+          "실시간 미리보기로 CSS Grid 레이아웃을 만드세요. 행과 열, 트랙 크기와 간격을 설정하고 이름이 있는 영역을 배치한 뒤 CSS와 해당 HTML을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Susun Atur CSS Grid",
+        description:
+          "Reka susun atur CSS Grid dengan pratonton langsung. Tetapkan baris, lajur, saiz trek dan jarak, letakkan kawasan bernama, kemudian salin CSS dan HTML yang sepadan.",
+      },
+      nl: {
+        name: "CSS Grid-generator",
+        description:
+          "Ontwerp een CSS Grid-indeling met een live voorvertoning. Stel rijen, kolommen, afmetingen en tussenruimtes in, plaats benoemde gebieden en kopieer de CSS en bijbehorende HTML.",
+      },
+      no: {
+        name: "CSS Grid-generator",
+        description:
+          "Lag et CSS Grid-oppsett med direkte forhåndsvisning. Angi rader, kolonner, sporstørrelser og avstander, plasser navngitte områder og kopier CSS og tilhørende HTML.",
+      },
+      pl: {
+        name: "Generator układów CSS Grid",
+        description:
+          "Zaprojektuj układ CSS Grid z podglądem na żywo. Ustaw wiersze, kolumny, ich wymiary i odstępy, rozmieść nazwane obszary i skopiuj kod CSS oraz odpowiadający mu HTML.",
+      },
+      pt: {
+        name: "Gerador de layouts CSS Grid",
+        description:
+          "Crie um layout com CSS Grid e veja a prévia em tempo real. Defina linhas, colunas, tamanhos das faixas e espaçamentos. Posicione áreas nomeadas e copie o CSS e o HTML correspondente.",
+      },
+      ru: {
+        name: "Генератор сеток CSS Grid",
+        description:
+          "Создайте сетку CSS Grid с предпросмотром в реальном времени. Настройте строки, столбцы, размеры дорожек и промежутки, разместите именованные области и скопируйте готовые CSS и HTML.",
+      },
+      sv: {
+        name: "Generator för CSS Grid",
+        description:
+          "Skapa en layout med CSS Grid och se ändringarna direkt. Ställ in rader, kolumner, spårstorlekar och mellanrum. Placera namngivna områden och kopiera CSS och tillhörande HTML.",
+      },
+      th: {
+        name: "เครื่องมือสร้างเลย์เอาต์ CSS Grid",
+        description:
+          "ออกแบบเลย์เอาต์ CSS Grid พร้อมดูตัวอย่างแบบเรียลไทม์ ตั้งค่าแถว คอลัมน์ ขนาด และระยะห่าง จัดวางพื้นที่ที่มีชื่อ แล้วคัดลอก CSS และ HTML ที่เข้าคู่กัน",
+      },
+      tr: {
+        name: "CSS Grid Oluşturucu",
+        description:
+          "Canlı önizlemeyle bir CSS Grid düzeni tasarlayın. Satırları, sütunları, boyutları ve aralıkları ayarlayın, adlandırılmış alanları yerleştirin ve CSS koduyla birlikte buna karşılık gelen HTML’yi kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo bố cục CSS Grid",
+        description:
+          "Thiết kế bố cục CSS Grid với bản xem trước trực tiếp. Đặt hàng, cột, kích thước dải và khoảng cách, tạo các vùng có tên rồi sao chép CSS và HTML tương ứng.",
+      },
+      "zh-CN": {
+        name: "CSS Grid 布局生成器",
+        description:
+          "设计 CSS 网格布局并实时预览。设置行列、轨道尺寸和间距，放置命名区域，然后复制 CSS 和对应的 HTML。",
+      },
+      "zh-TW": {
+        name: "CSS Grid 網格版面產生器",
+        description:
+          "設計 CSS Grid 網格版面並即時預覽。設定列數、欄數、軌道尺寸和間距，配置具名區域，再複製 CSS 和對應的 HTML。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["css-gradient-generator", "css-box-shadow-generator"],
+  },
+  {
     slug: "csv-editor",
     category: "spreadsheet",
     icon: "table-2",
@@ -87269,6 +87394,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "color-converter",
       "css-box-shadow-generator",
     ],
+  },
+  "css-grid-generator": {
+    slug: "css-grid-generator",
+    category: "web",
+    icon: "layout-grid",
+    tags: ["css", "grid", "layout", "html", "responsive", "generator"],
+    locales: {
+      ar: {
+        name: "مولّد تخطيطات CSS Grid",
+        description:
+          "صمّم تخطيط CSS Grid مع معاينة فورية. اضبط الصفوف والأعمدة وأحجام المسارات والفواصل، وحدّد مناطق مسمّاة، ثم انسخ شيفرة CSS وHTML المطابقة لها.",
+      },
+      de: {
+        name: "CSS-Grid-Generator",
+        description:
+          "Erstellen Sie ein CSS-Grid-Layout mit Live-Vorschau. Legen Sie Zeilen, Spalten, Spurgrößen und Abstände fest, platzieren Sie benannte Rasterbereiche und kopieren Sie CSS und passendes HTML.",
+      },
+      en: {
+        name: "CSS Grid Generator",
+        description:
+          "Design a CSS Grid layout with a live preview. Set rows, columns, track sizes, and gaps, place named areas, and copy the CSS and matching HTML.",
+      },
+      es: {
+        name: "Generador de diseños con CSS Grid",
+        description:
+          "Diseña una cuadrícula CSS Grid con vista previa en tiempo real. Configura filas, columnas, tamaños y separaciones, coloca áreas con nombre y copia el CSS y el HTML correspondiente.",
+      },
+      fr: {
+        name: "Générateur de grilles CSS",
+        description:
+          "Créez une mise en page avec CSS Grid et un aperçu en direct. Réglez les rangées, colonnes, tailles des pistes et espacements, placez des zones nommées, puis copiez le CSS et le HTML associé.",
+      },
+      he: {
+        name: "מחולל פריסות CSS Grid",
+        description:
+          "עצבו פריסת CSS Grid עם תצוגה מקדימה בזמן אמת. הגדירו שורות, עמודות, מידות ומרווחים, מקמו אזורים בעלי שם והעתיקו את קוד ה־CSS וה־HTML המתאים.",
+      },
+      hi: {
+        name: "CSS Grid जनरेटर",
+        description:
+          "लाइव प्रीव्यू के साथ CSS Grid लेआउट बनाएँ। पंक्तियाँ, कॉलम, ट्रैक के आकार और गैप सेट करें, नाम वाले एरिया बनाएँ और उनके CSS व HTML को कॉपी करें।",
+      },
+      id: {
+        name: "Generator Tata Letak CSS Grid",
+        description:
+          "Buat tata letak CSS Grid dengan pratinjau langsung. Atur baris, kolom, ukuran, dan jarak antarjalur, tempatkan area bernama, lalu salin CSS dan HTML yang sesuai.",
+      },
+      it: {
+        name: "Generatore di layout CSS Grid",
+        description:
+          "Progetta un layout CSS Grid con anteprima in tempo reale. Imposta righe, colonne, dimensioni delle tracce e spaziatura, posiziona le aree con nome e copia il CSS e l’HTML corrispondente.",
+      },
+      ja: {
+        name: "CSS Grid ジェネレーター",
+        description:
+          "CSS Grid レイアウトを作成し、変更をプレビューで確認。行と列の数、トラックのサイズ、間隔、名前付きエリアを設定し、CSS と対応する HTML をコピーできます。",
+      },
+      ko: {
+        name: "CSS Grid 레이아웃 생성기",
+        description:
+          "실시간 미리보기로 CSS Grid 레이아웃을 만드세요. 행과 열, 트랙 크기와 간격을 설정하고 이름이 있는 영역을 배치한 뒤 CSS와 해당 HTML을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Susun Atur CSS Grid",
+        description:
+          "Reka susun atur CSS Grid dengan pratonton langsung. Tetapkan baris, lajur, saiz trek dan jarak, letakkan kawasan bernama, kemudian salin CSS dan HTML yang sepadan.",
+      },
+      nl: {
+        name: "CSS Grid-generator",
+        description:
+          "Ontwerp een CSS Grid-indeling met een live voorvertoning. Stel rijen, kolommen, afmetingen en tussenruimtes in, plaats benoemde gebieden en kopieer de CSS en bijbehorende HTML.",
+      },
+      no: {
+        name: "CSS Grid-generator",
+        description:
+          "Lag et CSS Grid-oppsett med direkte forhåndsvisning. Angi rader, kolonner, sporstørrelser og avstander, plasser navngitte områder og kopier CSS og tilhørende HTML.",
+      },
+      pl: {
+        name: "Generator układów CSS Grid",
+        description:
+          "Zaprojektuj układ CSS Grid z podglądem na żywo. Ustaw wiersze, kolumny, ich wymiary i odstępy, rozmieść nazwane obszary i skopiuj kod CSS oraz odpowiadający mu HTML.",
+      },
+      pt: {
+        name: "Gerador de layouts CSS Grid",
+        description:
+          "Crie um layout com CSS Grid e veja a prévia em tempo real. Defina linhas, colunas, tamanhos das faixas e espaçamentos. Posicione áreas nomeadas e copie o CSS e o HTML correspondente.",
+      },
+      ru: {
+        name: "Генератор сеток CSS Grid",
+        description:
+          "Создайте сетку CSS Grid с предпросмотром в реальном времени. Настройте строки, столбцы, размеры дорожек и промежутки, разместите именованные области и скопируйте готовые CSS и HTML.",
+      },
+      sv: {
+        name: "Generator för CSS Grid",
+        description:
+          "Skapa en layout med CSS Grid och se ändringarna direkt. Ställ in rader, kolumner, spårstorlekar och mellanrum. Placera namngivna områden och kopiera CSS och tillhörande HTML.",
+      },
+      th: {
+        name: "เครื่องมือสร้างเลย์เอาต์ CSS Grid",
+        description:
+          "ออกแบบเลย์เอาต์ CSS Grid พร้อมดูตัวอย่างแบบเรียลไทม์ ตั้งค่าแถว คอลัมน์ ขนาด และระยะห่าง จัดวางพื้นที่ที่มีชื่อ แล้วคัดลอก CSS และ HTML ที่เข้าคู่กัน",
+      },
+      tr: {
+        name: "CSS Grid Oluşturucu",
+        description:
+          "Canlı önizlemeyle bir CSS Grid düzeni tasarlayın. Satırları, sütunları, boyutları ve aralıkları ayarlayın, adlandırılmış alanları yerleştirin ve CSS koduyla birlikte buna karşılık gelen HTML’yi kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo bố cục CSS Grid",
+        description:
+          "Thiết kế bố cục CSS Grid với bản xem trước trực tiếp. Đặt hàng, cột, kích thước dải và khoảng cách, tạo các vùng có tên rồi sao chép CSS và HTML tương ứng.",
+      },
+      "zh-CN": {
+        name: "CSS Grid 布局生成器",
+        description:
+          "设计 CSS 网格布局并实时预览。设置行列、轨道尺寸和间距，放置命名区域，然后复制 CSS 和对应的 HTML。",
+      },
+      "zh-TW": {
+        name: "CSS Grid 網格版面產生器",
+        description:
+          "設計 CSS Grid 網格版面並即時預覽。設定列數、欄數、軌道尺寸和間距，配置具名區域，再複製 CSS 和對應的 HTML。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["css-gradient-generator", "css-box-shadow-generator"],
   },
   "csv-editor": {
     slug: "csv-editor",

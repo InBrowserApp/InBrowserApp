@@ -563,6 +563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "css-gradient-generator",
   },
   {
+    category: "web",
+    name: "CSS Grid ジェネレーター",
+    slug: "css-grid-generator",
+  },
+  {
     category: "spreadsheet",
     name: "CSVエディタ",
     slug: "csv-editor",
