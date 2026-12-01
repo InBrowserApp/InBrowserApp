@@ -1534,6 +1534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Slå sammen og del opp MIDI-filer",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "MIDI-monitor",
     slug: "midi-monitor",
   },

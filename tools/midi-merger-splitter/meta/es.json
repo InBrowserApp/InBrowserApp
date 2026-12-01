@@ -1,0 +1,4 @@
+{
+  "name": "Unir archivos MIDI y separar pistas",
+  "description": "Une archivos MIDI uno detrás de otro o separa un MIDI por pistas o canales. Conserva los cambios de tempo y descarga archivos MIDI editables o todas las partes en un ZIP."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Fusion de fichiers MIDI et séparation de pistes",
+  "description": "Assemblez des fichiers MIDI bout à bout ou séparez un fichier MIDI par piste ou par canal. Conservez les changements de tempo et téléchargez les fichiers MIDI modifiables ou une archive ZIP des parties."
+}

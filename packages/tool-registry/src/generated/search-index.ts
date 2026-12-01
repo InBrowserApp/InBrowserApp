@@ -39111,6 +39111,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "midi-merger-splitter",
+    category: "music",
+    icon: "merge",
+    tags: ["midi", "merge", "split", "tracks", "channels", "tempo map"],
+    locales: {
+      ar: {
+        name: "دمج ملفات MIDI وتقسيم مساراتها",
+        description:
+          "ادمج ملفات MIDI لتُعزف بالتتابع، أو قسّم ملفًا إلى مسارات أو قنوات. احتفظ بتغيّرات سرعة العزف ونزّل ملفات MIDI قابلة للتعديل أو ملف ZIP يضم الأجزاء.",
+      },
+      de: {
+        name: "MIDI-Dateien zusammenfügen und aufteilen",
+        description:
+          "Reihe MIDI-Dateien aneinander oder teile eine Datei nach Spuren oder Kanälen auf. Lade bearbeitbare MIDI-Dateien oder alle Teile als ZIP herunter. Tempowechsel bleiben erhalten.",
+      },
+      en: {
+        name: "MIDI Merger and Track Splitter",
+        description:
+          "Join MIDI files end to end or split a MIDI file into tracks or channels. Keep tempo changes and download editable MIDI files or a ZIP of the parts.",
+      },
+      es: {
+        name: "Unir archivos MIDI y separar pistas",
+        description:
+          "Une archivos MIDI uno detrás de otro o separa un MIDI por pistas o canales. Conserva los cambios de tempo y descarga archivos MIDI editables o todas las partes en un ZIP.",
+      },
+      fr: {
+        name: "Fusion de fichiers MIDI et séparation de pistes",
+        description:
+          "Assemblez des fichiers MIDI bout à bout ou séparez un fichier MIDI par piste ou par canal. Conservez les changements de tempo et téléchargez les fichiers MIDI modifiables ou une archive ZIP des parties.",
+      },
+      he: {
+        name: "איחוד קובצי MIDI ופיצול רצועות",
+        description:
+          "חברו קובצי MIDI ברצף או פצלו קובץ לרצועות או לערוצים. שמרו על שינויי הטמפו והורידו קובצי MIDI לעריכה או קובץ ZIP של כל החלקים.",
+      },
+      hi: {
+        name: "MIDI फ़ाइलें जोड़ें और ट्रैक अलग करें",
+        description:
+          "MIDI फ़ाइलें एक के बाद एक जोड़ें या किसी फ़ाइल को ट्रैक या चैनल के हिसाब से अलग करें। टेम्पो के बदलाव बनाए रखें और संपादन योग्य MIDI फ़ाइलें या सभी हिस्सों का ZIP डाउनलोड करें।",
+      },
+      id: {
+        name: "Penggabung MIDI dan Pemisah Track",
+        description:
+          "Gabungkan berkas MIDI secara berurutan atau pisahkan berkas MIDI berdasarkan track atau kanal. Pertahankan perubahan tempo dan unduh berkas MIDI yang dapat diedit atau ZIP berisi semua bagian.",
+      },
+      it: {
+        name: "Unisci file MIDI e separa tracce",
+        description:
+          "Unisci più file MIDI in sequenza o separa un file per traccia o canale. Mantieni i cambi di tempo e scarica file MIDI modificabili o un archivio ZIP con tutte le parti.",
+      },
+      ja: {
+        name: "MIDI 結合・トラック分割",
+        description:
+          "MIDI ファイルを順番につなぐか、1つの MIDI ファイルをトラック別またはチャンネル別に分割します。テンポの変化を引き継ぎ、編集できる MIDI やパートをまとめた ZIP をダウンロードできます。",
+      },
+      ko: {
+        name: "MIDI 파일 병합 및 트랙 분리",
+        description:
+          "MIDI 파일을 순서대로 이어 붙이거나 한 파일을 트랙별 또는 채널별로 분리하세요. 템포 변경 정보를 유지하며 편집 가능한 MIDI나 파트를 모은 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Gabung Fail MIDI dan Pisahkan Trek",
+        description:
+          "Sambungkan fail MIDI mengikut urutan atau pisahkan satu fail mengikut trek atau saluran. Kekalkan perubahan tempo dan muat turun fail MIDI yang boleh disunting atau semua bahagian dalam ZIP.",
+      },
+      nl: {
+        name: "MIDI-bestanden samenvoegen en sporen splitsen",
+        description:
+          "Voeg MIDI-bestanden achter elkaar samen of splits een MIDI-bestand op in sporen of kanalen. Behoud tempowijzigingen en download bewerkbare MIDI-bestanden of een ZIP met de delen.",
+      },
+      no: {
+        name: "Slå sammen og del opp MIDI-filer",
+        description:
+          "Sett MIDI-filer etter hverandre eller del én fil etter spor eller kanal. Behold tempoendringene og last ned redigerbare MIDI-filer eller alle delene som ZIP.",
+      },
+      pl: {
+        name: "Łączenie plików MIDI i rozdzielanie ścieżek",
+        description:
+          "Połącz pliki MIDI w jedną sekwencję lub rozdziel plik na ścieżki albo kanały. Zachowaj zmiany tempa i pobierz edytowalne pliki MIDI lub wszystkie części w pliku ZIP.",
+      },
+      pt: {
+        name: "Unir arquivos MIDI e separar faixas",
+        description:
+          "Junte arquivos MIDI em sequência ou separe um MIDI por faixa ou canal. Preserve as mudanças de andamento e baixe arquivos MIDI editáveis ou um ZIP com todas as partes.",
+      },
+      ru: {
+        name: "Объединение MIDI и разделение на дорожки",
+        description:
+          "Соединяйте MIDI-файлы по порядку или разделяйте один файл на дорожки или каналы. Сохраняйте смены темпа и скачивайте редактируемые MIDI-файлы или все части в ZIP.",
+      },
+      sv: {
+        name: "Slå ihop och dela upp MIDI-filer",
+        description:
+          "Lägg MIDI-filer efter varandra eller dela upp en fil efter spår eller kanal. Behåll tempoändringarna och ladda ner redigerbara MIDI-filer eller alla delar som ZIP.",
+      },
+      th: {
+        name: "รวมไฟล์ MIDI และแยกแทร็ก",
+        description:
+          "ต่อไฟล์ MIDI ตามลำดับ หรือแยกไฟล์ตามแทร็กหรือช่องสัญญาณ เก็บการเปลี่ยนเทมโปไว้ แล้วดาวน์โหลดเป็นไฟล์ MIDI ที่แก้ไขต่อได้หรือเป็น ZIP รวมทุกส่วน",
+      },
+      tr: {
+        name: "MIDI Birleştirme ve İz Ayırma",
+        description:
+          "MIDI dosyalarını art arda birleştirin veya bir MIDI dosyasını izlerine ya da kanallarına ayırın. Tempo değişikliklerini koruyarak düzenlenebilir MIDI dosyaları ya da tüm partileri içeren bir ZIP indirin.",
+      },
+      vi: {
+        name: "Ghép tệp MIDI và tách rãnh",
+        description:
+          "Ghép nối tiếp các tệp MIDI hoặc tách một tệp theo rãnh hay kênh. Giữ các thay đổi nhịp độ và tải xuống tệp MIDI có thể chỉnh sửa hoặc một tệp ZIP chứa các phần đã tách.",
+      },
+      "zh-CN": {
+        name: "MIDI 合并与音轨拆分",
+        description:
+          "将 MIDI 文件首尾拼接，或按音轨或通道拆分 MIDI 文件。保留速度变化，下载可编辑的 MIDI 文件或包含各部分的 ZIP。",
+      },
+      "zh-TW": {
+        name: "MIDI 合併與音軌拆分",
+        description:
+          "將 MIDI 檔案首尾串接，或依音軌或通道拆分 MIDI 檔案。保留速度變化，下載可編輯的 MIDI 檔案或包含各部分的 ZIP。",
+      },
+    },
+  },
+  {
     slug: "midi-monitor",
     category: "music",
     icon: "piano",

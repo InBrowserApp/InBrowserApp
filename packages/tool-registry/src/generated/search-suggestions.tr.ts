@@ -1534,6 +1534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "MIDI Birleştirme ve İz Ayırma",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "MIDI Monitörü",
     slug: "midi-monitor",
   },

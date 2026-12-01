@@ -28154,6 +28154,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "midi-merger-splitter",
+    language: "ar",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "de",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "en",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "es",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "fr",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "he",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "hi",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "id",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "it",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "ja",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "ko",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "ms",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "nl",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "no",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "pl",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "pt",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "ru",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "sv",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "th",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "tr",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "vi",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "zh-CN",
+  },
+  {
+    slug: "midi-merger-splitter",
+    language: "zh-TW",
+  },
+  {
     slug: "midi-monitor",
     language: "ar",
   },

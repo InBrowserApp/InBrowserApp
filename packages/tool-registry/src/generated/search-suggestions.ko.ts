@@ -1534,6 +1534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "MIDI 파일 병합 및 트랙 분리",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "MIDI 모니터",
     slug: "midi-monitor",
   },

@@ -1534,6 +1534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "MIDI फ़ाइलें जोड़ें और ट्रैक अलग करें",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "MIDI मॉनिटर",
     slug: "midi-monitor",
   },
