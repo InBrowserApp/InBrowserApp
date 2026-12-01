@@ -1,0 +1,4 @@
+{
+  "name": "Sammenligning av OpenAPI-spesifikasjoner",
+  "description": "Sammenlign to OpenAPI 3-spesifikasjoner i YAML- eller JSON-format. Finn endepunkter, webhooks og skjemaer som er lagt til, fjernet eller endret, og se verdiene før og etter i nettleseren."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "OpenAPI 差分比較",
+  "description": "YAML や JSON の OpenAPI 3 仕様書をブラウザで比較。エンドポイント、Webhook、スキーマの追加・削除・変更を見つけ、変更前後の値を確認できます。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "OpenAPI Diff",
+  "description": "Compare two OpenAPI 3 specifications in YAML or JSON. Find added, removed, and modified endpoints, webhooks, and schemas, with before and after values in your browser."
+}

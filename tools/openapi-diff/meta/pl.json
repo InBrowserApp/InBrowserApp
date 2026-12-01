@@ -1,0 +1,4 @@
+{
+  "name": "Porównanie specyfikacji OpenAPI",
+  "description": "Porównaj dwie specyfikacje OpenAPI 3 w formacie YAML lub JSON. Zobacz dodane, usunięte i zmienione punkty końcowe, webhooki i schematy oraz ich wartości przed zmianą i po niej."
+}

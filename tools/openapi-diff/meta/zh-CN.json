@@ -1,0 +1,4 @@
+{
+  "name": "OpenAPI 变更对比",
+  "description": "对比两份 YAML 或 JSON 格式的 OpenAPI 3 规范，在浏览器中查看新增、删除和修改的端点、Webhook 和 Schema，以及变更前后的值。"
+}

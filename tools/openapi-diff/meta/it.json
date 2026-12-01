@@ -1,0 +1,4 @@
+{
+  "name": "Confronto di specifiche OpenAPI",
+  "description": "Confronta due specifiche OpenAPI 3 in formato YAML o JSON. Trova endpoint, webhook e schemi aggiunti, rimossi o modificati e consulta i valori prima e dopo nel browser."
+}
