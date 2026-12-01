@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Công cụ giảm mật độ đám mây điểm LAS và LAZ",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "Trình xem đám mây điểm LAS & LAZ",
     slug: "las-laz-viewer",
   },

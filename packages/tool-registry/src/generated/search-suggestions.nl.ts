@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "LAS- en LAZ-puntenwolken uitdunnen",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "LAS- en LAZ-viewer voor puntenwolken",
     slug: "las-laz-viewer",
   },

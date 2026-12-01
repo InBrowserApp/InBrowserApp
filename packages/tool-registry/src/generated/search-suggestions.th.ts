@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "เครื่องมือลดจำนวนจุดพอยต์คลาวด์ LAS และ LAZ",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "โปรแกรมดูพอยต์คลาวด์ LAS และ LAZ",
     slug: "las-laz-viewer",
   },

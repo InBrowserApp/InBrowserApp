@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "LAS 和 LAZ 點雲抽稀工具",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "LAS / LAZ 點雲檢視器",
     slug: "las-laz-viewer",
   },

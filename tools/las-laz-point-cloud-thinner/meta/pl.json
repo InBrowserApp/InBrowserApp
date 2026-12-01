@@ -1,0 +1,4 @@
+{
+  "name": "Redukcja chmur punktów LAS i LAZ",
+  "description": "Zmniejsz liczbę punktów w chmurach LiDAR LAS i LAZ, zachowując co N-ty punkt lub po jednym punkcie na woksel. Wyeksportuj plik LAS z oryginalnymi współrzędnymi i atrybutami."
+}

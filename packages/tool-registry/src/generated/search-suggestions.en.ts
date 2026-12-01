@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "LAS & LAZ Point Cloud Thinner",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "LAS & LAZ Point Cloud Viewer",
     slug: "las-laz-viewer",
   },

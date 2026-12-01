@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Redutor de nuvens de pontos LAS e LAZ",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "Visualizador de nuvens de pontos LAS e LAZ",
     slug: "las-laz-viewer",
   },

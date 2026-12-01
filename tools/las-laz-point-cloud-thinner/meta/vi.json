@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ giảm mật độ đám mây điểm LAS và LAZ",
+  "description": "Lấy mẫu thưa đám mây điểm LiDAR LAS và LAZ bằng cách giữ một điểm sau mỗi N điểm hoặc một điểm trong mỗi voxel. Xuất tệp LAS giữ tọa độ và thuộc tính gốc."
+}

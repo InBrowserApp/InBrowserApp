@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "דילול ענני נקודות LAS ו־LAZ",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "מציג ענני נקודות LAS ו־LAZ",
     slug: "las-laz-viewer",
   },

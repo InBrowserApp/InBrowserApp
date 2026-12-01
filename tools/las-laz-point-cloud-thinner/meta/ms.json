@@ -1,0 +1,4 @@
+{
+  "name": "Penipis Awan Titik LAS dan LAZ",
+  "description": "Kurangkan sampel awan titik LiDAR LAS dan LAZ dengan mengekalkan satu daripada setiap N titik atau satu titik setiap voksel. Eksport fail LAS dengan koordinat dan atribut asal."
+}

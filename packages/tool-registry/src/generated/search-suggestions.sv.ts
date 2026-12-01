@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Glesa ut LAS- och LAZ-punktmoln",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "LAS- och LAZ-visare för punktmoln",
     slug: "las-laz-viewer",
   },

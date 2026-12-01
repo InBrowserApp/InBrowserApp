@@ -1,0 +1,4 @@
+{
+  "name": "Riduzione di nuvole di punti LAS e LAZ",
+  "description": "Riduci le nuvole di punti LiDAR LAS e LAZ mantenendo un punto ogni N oppure uno per voxel. Esporta un file LAS con le coordinate e gli attributi originali."
+}

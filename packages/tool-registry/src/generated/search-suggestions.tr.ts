@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "LAS ve LAZ Nokta Bulutu Seyreltici",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "LAS ve LAZ Nokta Bulutu Görüntüleyici",
     slug: "las-laz-viewer",
   },

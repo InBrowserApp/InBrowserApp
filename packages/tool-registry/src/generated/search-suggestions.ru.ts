@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Прореживание облаков точек LAS и LAZ",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "Просмотр облаков точек LAS и LAZ",
     slug: "las-laz-viewer",
   },

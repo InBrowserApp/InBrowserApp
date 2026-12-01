@@ -1,0 +1,4 @@
+{
+  "name": "Penjarangan Awan Titik LAS dan LAZ",
+  "description": "Kurangi jumlah titik pada awan titik LiDAR LAS dan LAZ dengan mengambil satu dari setiap N titik atau satu titik per voxel. Ekspor LAS dengan koordinat dan atribut asli."
+}

@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "تقليل كثافة السحب النقطية LAS وLAZ",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "عارض السحب النقطية LAS وLAZ",
     slug: "las-laz-viewer",
   },

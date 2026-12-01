@@ -1594,6 +1594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "LAS और LAZ पॉइंट क्लाउड के बिंदु घटाएँ",
+    slug: "las-laz-point-cloud-thinner",
+  },
+  {
+    category: "geo",
     name: "LAS और LAZ पॉइंट क्लाउड व्यूअर",
     slug: "las-laz-viewer",
   },
