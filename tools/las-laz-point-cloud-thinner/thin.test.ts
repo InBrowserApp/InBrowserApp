@@ -1,5 +1,4 @@
 import { LASWriter } from "@loaders.gl/pointclouds/las/bundled"
-import { parseLASMetadata } from "@loaders.gl/pointclouds/las/api"
 import { terrainLas } from "@workspace/model-mesh/las-example"
 import { describe, expect, it } from "vitest"
 import { readHeader } from "./header"
@@ -58,7 +57,7 @@ describe("thinning LAS and LAZ", () => {
       const mesh = {
         topology: "point-list" as const,
         mode: 0 as const,
-        schema: parseLASMetadata(terrainLas().slice(0, 227), {}).schema,
+        schema: { fields: [], metadata: {} },
         header: { vertexCount: 6 },
         attributes: {
           POSITION: {
