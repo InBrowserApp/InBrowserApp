@@ -57,11 +57,11 @@ export function exifDetails(tiff: Uint8Array): {
   const directory = readDirectory(tiff)
   if (!directory) return {}
   const { view, little } = directory
-  function short(tag: number) {
+  const short = (tag: number) => {
     const at = entryValue(directory, tag, 3)
     return at === undefined ? undefined : view.getUint16(at, little)
   }
-  function rational(tag: number) {
+  const rational = (tag: number) => {
     const offset = rationalOffset(directory, tag)
     if (offset === undefined) return 0
     const denominator = view.getUint32(offset + 4, little)

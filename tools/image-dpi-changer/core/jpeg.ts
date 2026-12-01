@@ -8,7 +8,7 @@ const EXIF = new Uint8Array([0x45, 0x78, 0x69, 0x66, 0, 0])
 const JFIF = new Uint8Array([0x4a, 0x46, 0x49, 0x46, 0])
 const MPF = new Uint8Array([0x4d, 0x50, 0x46, 0])
 const EMPTY_TIFF = new Uint8Array([73, 73, 42, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0])
-type Segment = { start: number; end: number; payload: number }
+type Segment = { end: number; payload: number }
 
 function begins(bytes: Uint8Array, offset: number, prefix: Uint8Array) {
   return prefix.every((byte, index) => bytes[offset + index] === byte)
@@ -25,7 +25,6 @@ function jpegHeaders(data: ArrayBuffer) {
   let embedded = false
   let at = 2
   while (at + 4 <= bytes.length) {
-    const start = at
     if (bytes[at++] !== 0xff) throw new Error("Invalid JPEG marker")
     while (bytes[at] === 0xff) at++
     const marker = bytes[at++]
@@ -37,7 +36,7 @@ function jpegHeaders(data: ArrayBuffer) {
       scan = length >= 8 && end < bytes.length
       break
     }
-    const segment = { start, end, payload }
+    const segment = { end, payload }
     if (FRAME_MARKERS.has(marker!) && length >= 8) {
       height = view.getUint16(payload + 1)
       width = view.getUint16(payload + 3)
@@ -116,7 +115,7 @@ export function changeJpeg(data: ArrayBuffer, ppi: number) {
       embedded ? original.length : 0xffff - 2 - EXIF.length
     )
     if (updated === original) continue
-    parts.push(bytes.subarray(start, segment.start), ...exifParts(updated))
+    parts.push(bytes.subarray(start, payload - 4), ...exifParts(updated))
     start = end
     hasDensity = true
   }

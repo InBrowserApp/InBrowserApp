@@ -235,7 +235,7 @@ it("preserves secondary-image offsets in MPF JPEGs with writable resolution", as
   const mpf = jpegSegment(0xe2, [77, 80, 70, 0, 73, 73, 42, 0])
   const secondary = new Uint8Array(jpeg())
   for (const data of [
-    jpeg(mpf, app1(exif())),
+    jpeg(mpf, flatten(Uint8Array.of(255, 255), app1(exif()))),
     jpeg(jfif(0, 1, 1), mpf, app1(exif(true, 0))),
   ]) {
     const original = flatten(new Uint8Array(data), secondary)
