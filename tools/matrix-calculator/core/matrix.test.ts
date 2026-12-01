@@ -9,6 +9,39 @@ function matrix(text: string, lang = "en") {
 }
 
 describe("matrix input", () => {
+  it("honors grouped spreadsheet numbers before portable decimal syntax", () => {
+    expect(
+      calculateMatrix(matrix("1.234\n2.345,5\n+0.5", "de"), "transpose")
+    ).toEqual({
+      kind: "matrix",
+      values: [["1234", "4691/2", "1/2"]],
+    })
+    expect(
+      calculateMatrix(
+        matrix("1\u202f234,5\t2\u202f345\n3\u202f456 4\u202f567", "fr"),
+        "transpose"
+      )
+    ).toEqual({
+      kind: "matrix",
+      values: [
+        ["2469/2", "3456"],
+        ["2345", "4567"],
+      ],
+    })
+    expect(calculateMatrix(matrix("1\u202f234", "fr"), "transpose")).toEqual({
+      kind: "matrix",
+      values: [["1234"]],
+    })
+  })
+
+  it("reports the bad cell on its visible source line", () => {
+    expect(readMatrix("1 2\n\n3 ?", "en")).toEqual({
+      kind: "invalidCell",
+      row: 3,
+      column: 2,
+    })
+  })
+
   it("reads spreadsheet tabs, mixed line endings, fractions and local decimals", () => {
     const parsed = matrix(" 1,5\t-2\r\n3/9\t+0.5\r5\t６\n", "de")
     expect(calculateMatrix(parsed, "transpose")).toEqual({

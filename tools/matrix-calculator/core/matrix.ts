@@ -8,6 +8,7 @@ import {
   subtractFractions,
 } from "@workspace/fraction-math"
 import type { Fraction } from "@workspace/fraction-math"
+import { parseDecimalText } from "@workspace/localized-number"
 
 type Matrix = Fraction[][]
 type BinaryOperation = "multiply" | "add" | "subtract"
@@ -43,12 +44,15 @@ function readMatrix(
 ): MatrixProblem | { kind: "matrix"; value: Matrix } {
   const lines = raw
     .split(/\r\n?|\n/)
-    .filter((line) => line.trim() || line.includes("\t"))
+    .map((line, index) => ({ line, row: index + 1 }))
+    .filter(({ line }) => line.trim() || line.includes("\t"))
   if (!lines.length) return { kind: "missingMatrix" }
   if (lines.length > dimensionLimit) return { kind: "sizeLimit" }
 
-  const cells = lines.map((line) =>
-    line.includes("\t") ? line.split("\t") : line.trim().split(/\s+/)
+  const cells = lines.map(({ line }) =>
+    line.includes("\t")
+      ? line.split("\t")
+      : line.trim().split(/[^\S\u00a0\u202f]+/u)
   )
   const width = cells[0]!.length
   if (cells.some((row) => row.length > dimensionLimit))
@@ -59,11 +63,17 @@ function readMatrix(
   for (const [rowIndex, cellsInRow] of cells.entries()) {
     const row: Fraction[] = []
     for (const [columnIndex, cell] of cellsInRow.entries()) {
-      const result = parseFraction(cell, lang)
+      const decimal = parseDecimalText(cell.replaceAll("−", "-"), lang, {
+        allowOutOfRange: true,
+      })
+      const result = parseFraction(
+        decimal.kind === "valid" ? decimal.value : cell,
+        lang
+      )
       if (result.kind !== "valid") {
         return {
           kind: "invalidCell",
-          row: rowIndex + 1,
+          row: lines[rowIndex]!.row,
           column: columnIndex + 1,
         }
       }
@@ -87,11 +97,12 @@ function displayMatrix(matrix: Matrix) {
 
 function eliminate(matrix: Matrix, augment: boolean) {
   const width = matrix[0]!.length
-  const rows = matrix.map((row, index) =>
-    augment
-      ? [...row, ...matrix.map((_, column) => (index === column ? one : zero))]
-      : [...row]
-  )
+  const rows = augment
+    ? matrix.map((row, index) => [
+        ...row,
+        ...matrix.map((_, column) => (index === column ? one : zero)),
+      ])
+    : [...matrix]
   let rank = 0
   let determinant = one
 
@@ -106,18 +117,34 @@ function eliminate(matrix: Matrix, augment: boolean) {
       rows[pivot] = displaced
       determinant = { ...determinant, numerator: -determinant.numerator }
     }
-    const pivotValue = rows[rank]![column]!
+    const sourceRow = rows[rank]!
+    const pivotValue = sourceRow[column]!
     determinant = multiplyFractions(determinant, pivotValue)
-    const pivotRow = rows[rank]!.map((value) =>
-      divideFractions(value, pivotValue)
-    )
+    // Earlier columns are already reduced, so only entries past the pivot need arithmetic.
+    const nextColumn = column + 1
+    const pivotRow = [
+      ...sourceRow.slice(0, column),
+      one,
+      ...sourceRow
+        .slice(nextColumn)
+        .map((value) => divideFractions(value, pivotValue)),
+    ]
     rows[rank] = pivotRow
     for (const [index, row] of rows.entries()) {
       const factor = row[column]!
       if (index === rank || factor.numerator === 0n) continue
-      rows[index] = row.map((value, offset) =>
-        subtractFractions(value, multiplyFractions(factor, pivotRow[offset]!))
-      )
+      rows[index] = [
+        ...row.slice(0, column),
+        zero,
+        ...row
+          .slice(nextColumn)
+          .map((value, offset) =>
+            subtractFractions(
+              value,
+              multiplyFractions(factor, pivotRow[nextColumn + offset]!)
+            )
+          ),
+      ]
     }
     rank++
   }

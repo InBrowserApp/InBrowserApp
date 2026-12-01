@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "@workspace/fraction-math": "workspace:*",
+    "@workspace/localized-number": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*"
   },

@@ -13879,6 +13879,9 @@ importers:
       '@workspace/fraction-math':
         specifier: workspace:*
         version: link:../../packages/lib/fraction-math
+      '@workspace/localized-number':
+        specifier: workspace:*
+        version: link:../../packages/lib/localized-number
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk

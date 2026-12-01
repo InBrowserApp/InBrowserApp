@@ -82,6 +82,7 @@ export default function MatrixCalculator({
           dir="ltr"
           className="field-sizing-fixed h-24 resize-y font-mono"
           value={inputs[input]}
+          wrap="off"
           spellCheck={false}
           aria-invalid={Boolean(error) || undefined}
           aria-describedby={error ? key + "-error" : id + "-hint"}
@@ -182,26 +183,35 @@ export default function MatrixCalculator({
                 </bdi>
               </p>
               <div className="min-w-0 overflow-x-auto">
-                <table
-                  dir="ltr"
-                  aria-label={messages.result}
-                  className="border-x-2 border-foreground/30 font-mono tabular-nums"
-                >
-                  <tbody>
-                    {outcome.values.map((row, rowIndex) => (
-                      <tr key={rowIndex}>
-                        {row.map((value, columnIndex) => (
-                          <td
-                            key={columnIndex}
-                            className="px-3 py-1 text-center whitespace-nowrap sm:px-4"
-                          >
-                            {value}
-                          </td>
-                        ))}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+                <div dir="ltr" className="flex w-max">
+                  <span
+                    aria-hidden="true"
+                    className="w-2 border-y-2 border-s-2 border-foreground/40"
+                  />
+                  <table
+                    aria-label={messages.result}
+                    className="font-mono tabular-nums"
+                  >
+                    <tbody>
+                      {outcome.values.map((row, rowIndex) => (
+                        <tr key={rowIndex}>
+                          {row.map((value, columnIndex) => (
+                            <td
+                              key={columnIndex}
+                              className="px-3 py-1 text-center whitespace-nowrap sm:px-4"
+                            >
+                              {value}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                  <span
+                    aria-hidden="true"
+                    className="w-2 border-y-2 border-e-2 border-foreground/40"
+                  />
+                </div>
               </div>
             </div>
           ) : outcome?.kind === "scalar" ? (
