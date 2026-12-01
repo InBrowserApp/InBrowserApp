@@ -33321,6 +33321,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-cropper", "image-resizer", "image-to-pdf-converter"],
   },
   {
+    slug: "iges-to-step-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "iges to step",
+      "iges",
+      "igs",
+      "step",
+      "stp",
+      "b-rep",
+      "cad",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل IGES إلى STEP",
+        description:
+          "حوّل نموذج IGES أو IGS إلى STEP في متصفحك. انقل منحنيات CAD وأسطحه وأجسامه الصلبة مع الحفاظ على الأبعاد الفعلية للنموذج.",
+      },
+      de: {
+        name: "IGES-zu-STEP-Konverter",
+        description:
+          "Wandle ein IGES- oder IGS-Modell im Browser in STEP um. Übertrage CAD-Kurven, Flächen und Volumenkörper unter Beibehaltung der tatsächlichen Modellabmessungen.",
+      },
+      en: {
+        name: "IGES to STEP Converter",
+        description:
+          "Convert an IGES or IGS model to STEP in your browser. Transfer CAD curves, surfaces, and solids while keeping the model's physical size.",
+      },
+      es: {
+        name: "Conversor de IGES a STEP",
+        description:
+          "Convierte un modelo IGES o IGS a STEP en tu navegador. Transfiere curvas, superficies y sólidos CAD y conserva las dimensiones reales del modelo.",
+      },
+      fr: {
+        name: "Convertisseur IGES en STEP",
+        description:
+          "Convertissez un modèle IGES ou IGS en STEP dans votre navigateur. Transférez les courbes, les surfaces et les solides CAO en conservant les dimensions réelles du modèle.",
+      },
+      he: {
+        name: "ממיר IGES ל־STEP",
+        description:
+          "המירו מודל IGES או IGS ל־STEP בדפדפן. העבירו עקומות, משטחים וגופים מוצקים של CAD תוך שמירה על המידות הפיזיות של המודל.",
+      },
+      hi: {
+        name: "IGES से STEP कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में IGES या IGS मॉडल को STEP में बदलें। मॉडल का वास्तविक आकार बनाए रखते हुए CAD कर्व, सतहें और सॉलिड ट्रांसफ़र करें।",
+      },
+      id: {
+        name: "Konverter IGES ke STEP",
+        description:
+          "Konversi model IGES atau IGS menjadi STEP di browser. Pindahkan kurva, permukaan, dan benda padat CAD dengan mempertahankan ukuran fisik model.",
+      },
+      it: {
+        name: "Convertitore da IGES a STEP",
+        description:
+          "Converti un modello IGES o IGS in STEP nel browser. Trasferisci curve, superfici e solidi CAD mantenendo le dimensioni reali del modello.",
+      },
+      ja: {
+        name: "IGES STEP 変換",
+        description:
+          "ブラウザーで IGES または IGS モデルを STEP に変換。モデルの実際のサイズを維持しながら、CAD の曲線、サーフェス、ソリッドを引き継ぎます。",
+      },
+      ko: {
+        name: "IGES STEP 변환기",
+        description:
+          "브라우저에서 IGES 또는 IGS 모델을 STEP으로 변환하세요. 모델의 실제 크기를 유지하면서 CAD 곡선, 곡면과 솔리드를 전송합니다.",
+      },
+      ms: {
+        name: "Penukar IGES kepada STEP",
+        description:
+          "Tukar model IGES atau IGS kepada STEP dalam pelayar. Pindahkan lengkung, permukaan dan jasad pepejal CAD dengan mengekalkan saiz fizikal model.",
+      },
+      nl: {
+        name: "IGES naar STEP-converter",
+        description:
+          "Converteer een IGES- of IGS-model naar STEP in je browser. Zet CAD-krommen, oppervlakken en volumedelen over met behoud van de fysieke afmetingen.",
+      },
+      no: {
+        name: "IGES til STEP-konverterer",
+        description:
+          "Konverter en IGES- eller IGS-modell til STEP i nettleseren. Overfør CAD-kurver, flater og volumlegemer, og behold modellens fysiske mål.",
+      },
+      pl: {
+        name: "Konwerter IGES na STEP",
+        description:
+          "Konwertuj model IGES lub IGS na STEP w przeglądarce. Przenoś krzywe, powierzchnie i bryły CAD z zachowaniem rzeczywistych wymiarów modelu.",
+      },
+      pt: {
+        name: "Conversor de IGES para STEP",
+        description:
+          "Converta um modelo IGES ou IGS em STEP no navegador. Transfira curvas, superfícies e sólidos CAD preservando as dimensões reais do modelo.",
+      },
+      ru: {
+        name: "Конвертер IGES в STEP",
+        description:
+          "Преобразуйте модели IGES или IGS в STEP прямо в браузере. Переносите кривые, поверхности и твёрдые тела САПР с сохранением физических размеров модели.",
+      },
+      sv: {
+        name: "IGES till STEP-konverterare",
+        description:
+          "Konvertera en IGES- eller IGS-modell till STEP i webbläsaren. Överför CAD-kurvor, ytor och solider med modellens fysiska mått i behåll.",
+      },
+      th: {
+        name: "โปรแกรมแปลง IGES เป็น STEP",
+        description:
+          "แปลงโมเดล IGES หรือ IGS เป็น STEP ในเบราว์เซอร์ ถ่ายโอนเส้นโค้ง พื้นผิว และทรงตันของ CAD โดยคงขนาดจริงของโมเดล",
+      },
+      tr: {
+        name: "IGES’ten STEP’e Dönüştürücü",
+        description:
+          "IGES veya IGS modelini tarayıcınızda STEP’e dönüştürün. Modelin fiziksel boyutlarını koruyarak CAD eğrilerini, yüzeylerini ve katı gövdelerini aktarın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi IGES sang STEP",
+        description:
+          "Chuyển mô hình IGES hoặc IGS sang STEP ngay trong trình duyệt. Chuyển các đường cong, bề mặt và khối đặc CAD mà vẫn giữ nguyên kích thước thực của mô hình.",
+      },
+      "zh-CN": {
+        name: "IGES 转 STEP 转换器",
+        description:
+          "在浏览器中将 IGES 或 IGS 模型转换为 STEP。传输 CAD 曲线、曲面和实体，同时保持模型的实际尺寸。",
+      },
+      "zh-TW": {
+        name: "IGES 轉 STEP 轉換器",
+        description:
+          "在瀏覽器中將 IGES 或 IGS 模型轉換為 STEP。傳輸 CAD 曲線、曲面和實體，同時保留模型的實際尺寸。",
+      },
+    },
+    relatedTools: ["iges-viewer", "step-viewer", "step-to-glb-converter"],
+  },
+  {
     slug: "iges-viewer",
     category: "3d-cad",
     icon: "box",
@@ -115606,6 +115739,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-cropper", "image-resizer", "image-to-pdf-converter"],
+  },
+  "iges-to-step-converter": {
+    slug: "iges-to-step-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "iges to step",
+      "iges",
+      "igs",
+      "step",
+      "stp",
+      "b-rep",
+      "cad",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل IGES إلى STEP",
+        description:
+          "حوّل نموذج IGES أو IGS إلى STEP في متصفحك. انقل منحنيات CAD وأسطحه وأجسامه الصلبة مع الحفاظ على الأبعاد الفعلية للنموذج.",
+      },
+      de: {
+        name: "IGES-zu-STEP-Konverter",
+        description:
+          "Wandle ein IGES- oder IGS-Modell im Browser in STEP um. Übertrage CAD-Kurven, Flächen und Volumenkörper unter Beibehaltung der tatsächlichen Modellabmessungen.",
+      },
+      en: {
+        name: "IGES to STEP Converter",
+        description:
+          "Convert an IGES or IGS model to STEP in your browser. Transfer CAD curves, surfaces, and solids while keeping the model's physical size.",
+      },
+      es: {
+        name: "Conversor de IGES a STEP",
+        description:
+          "Convierte un modelo IGES o IGS a STEP en tu navegador. Transfiere curvas, superficies y sólidos CAD y conserva las dimensiones reales del modelo.",
+      },
+      fr: {
+        name: "Convertisseur IGES en STEP",
+        description:
+          "Convertissez un modèle IGES ou IGS en STEP dans votre navigateur. Transférez les courbes, les surfaces et les solides CAO en conservant les dimensions réelles du modèle.",
+      },
+      he: {
+        name: "ממיר IGES ל־STEP",
+        description:
+          "המירו מודל IGES או IGS ל־STEP בדפדפן. העבירו עקומות, משטחים וגופים מוצקים של CAD תוך שמירה על המידות הפיזיות של המודל.",
+      },
+      hi: {
+        name: "IGES से STEP कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में IGES या IGS मॉडल को STEP में बदलें। मॉडल का वास्तविक आकार बनाए रखते हुए CAD कर्व, सतहें और सॉलिड ट्रांसफ़र करें।",
+      },
+      id: {
+        name: "Konverter IGES ke STEP",
+        description:
+          "Konversi model IGES atau IGS menjadi STEP di browser. Pindahkan kurva, permukaan, dan benda padat CAD dengan mempertahankan ukuran fisik model.",
+      },
+      it: {
+        name: "Convertitore da IGES a STEP",
+        description:
+          "Converti un modello IGES o IGS in STEP nel browser. Trasferisci curve, superfici e solidi CAD mantenendo le dimensioni reali del modello.",
+      },
+      ja: {
+        name: "IGES STEP 変換",
+        description:
+          "ブラウザーで IGES または IGS モデルを STEP に変換。モデルの実際のサイズを維持しながら、CAD の曲線、サーフェス、ソリッドを引き継ぎます。",
+      },
+      ko: {
+        name: "IGES STEP 변환기",
+        description:
+          "브라우저에서 IGES 또는 IGS 모델을 STEP으로 변환하세요. 모델의 실제 크기를 유지하면서 CAD 곡선, 곡면과 솔리드를 전송합니다.",
+      },
+      ms: {
+        name: "Penukar IGES kepada STEP",
+        description:
+          "Tukar model IGES atau IGS kepada STEP dalam pelayar. Pindahkan lengkung, permukaan dan jasad pepejal CAD dengan mengekalkan saiz fizikal model.",
+      },
+      nl: {
+        name: "IGES naar STEP-converter",
+        description:
+          "Converteer een IGES- of IGS-model naar STEP in je browser. Zet CAD-krommen, oppervlakken en volumedelen over met behoud van de fysieke afmetingen.",
+      },
+      no: {
+        name: "IGES til STEP-konverterer",
+        description:
+          "Konverter en IGES- eller IGS-modell til STEP i nettleseren. Overfør CAD-kurver, flater og volumlegemer, og behold modellens fysiske mål.",
+      },
+      pl: {
+        name: "Konwerter IGES na STEP",
+        description:
+          "Konwertuj model IGES lub IGS na STEP w przeglądarce. Przenoś krzywe, powierzchnie i bryły CAD z zachowaniem rzeczywistych wymiarów modelu.",
+      },
+      pt: {
+        name: "Conversor de IGES para STEP",
+        description:
+          "Converta um modelo IGES ou IGS em STEP no navegador. Transfira curvas, superfícies e sólidos CAD preservando as dimensões reais do modelo.",
+      },
+      ru: {
+        name: "Конвертер IGES в STEP",
+        description:
+          "Преобразуйте модели IGES или IGS в STEP прямо в браузере. Переносите кривые, поверхности и твёрдые тела САПР с сохранением физических размеров модели.",
+      },
+      sv: {
+        name: "IGES till STEP-konverterare",
+        description:
+          "Konvertera en IGES- eller IGS-modell till STEP i webbläsaren. Överför CAD-kurvor, ytor och solider med modellens fysiska mått i behåll.",
+      },
+      th: {
+        name: "โปรแกรมแปลง IGES เป็น STEP",
+        description:
+          "แปลงโมเดล IGES หรือ IGS เป็น STEP ในเบราว์เซอร์ ถ่ายโอนเส้นโค้ง พื้นผิว และทรงตันของ CAD โดยคงขนาดจริงของโมเดล",
+      },
+      tr: {
+        name: "IGES’ten STEP’e Dönüştürücü",
+        description:
+          "IGES veya IGS modelini tarayıcınızda STEP’e dönüştürün. Modelin fiziksel boyutlarını koruyarak CAD eğrilerini, yüzeylerini ve katı gövdelerini aktarın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi IGES sang STEP",
+        description:
+          "Chuyển mô hình IGES hoặc IGS sang STEP ngay trong trình duyệt. Chuyển các đường cong, bề mặt và khối đặc CAD mà vẫn giữ nguyên kích thước thực của mô hình.",
+      },
+      "zh-CN": {
+        name: "IGES 转 STEP 转换器",
+        description:
+          "在浏览器中将 IGES 或 IGS 模型转换为 STEP。传输 CAD 曲线、曲面和实体，同时保持模型的实际尺寸。",
+      },
+      "zh-TW": {
+        name: "IGES 轉 STEP 轉換器",
+        description:
+          "在瀏覽器中將 IGES 或 IGS 模型轉換為 STEP。傳輸 CAD 曲線、曲面和實體，同時保留模型的實際尺寸。",
+      },
+    },
+    relatedTools: ["iges-viewer", "step-viewer", "step-to-glb-converter"],
   },
   "iges-viewer": {
     slug: "iges-viewer",

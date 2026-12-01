@@ -1,0 +1,12 @@
+{
+  "chooseFile": "اختيار ملف IGES",
+  "changeFile": "تغيير الملف",
+  "dropHint": "أو أفلت نموذجًا بصيغة IGS أو IGES هنا",
+  "privacy": "يبقى ملف CAD على جهازك.",
+  "example": "تجربة نموذج IGES",
+  "working": "جارٍ تحويل IGES إلى STEP…",
+  "failed": "تعذّر تحويل هذا الملف. جرّب نموذج IGS أو IGES يتضمّن عناصر هندسية قابلة للنقل.",
+  "ready": "ملف STEP جاهز",
+  "download": "تنزيل STEP",
+  "units": "يستخدم ملف STEP المليمتر كوحدة طول."
+}

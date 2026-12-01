@@ -1274,6 +1274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "IGES 轉 STEP 轉換器",
+    slug: "iges-to-step-converter",
+  },
+  {
+    category: "3d-cad",
     name: "IGES 檢視器",
     slug: "iges-viewer",
   },

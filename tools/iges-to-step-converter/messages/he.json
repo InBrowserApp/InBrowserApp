@@ -1,0 +1,12 @@
+{
+  "chooseFile": "בחירת קובץ IGES",
+  "changeFile": "החלפת קובץ",
+  "dropHint": "או גררו לכאן מודל בפורמט IGS או IGES",
+  "privacy": "קובץ ה־CAD נשאר במכשיר שלכם.",
+  "example": "פתיחת מודל IGES לדוגמה",
+  "working": "מתבצעת המרה מ־IGES ל־STEP…",
+  "failed": "לא ניתן להמיר את הקובץ. נסו מודל IGS או IGES עם גאומטריית CAD שאפשר להעביר.",
+  "ready": "קובץ STEP מוכן",
+  "download": "הורדת STEP",
+  "units": "קובץ ה־STEP משתמש במילימטרים."
+}

@@ -1,0 +1,12 @@
+{
+  "chooseFile": "IGES ファイルを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "または IGS か IGES モデルをここにドロップ",
+  "privacy": "CAD ファイルはこのデバイス内に留まります。",
+  "example": "IGES のサンプルを試す",
+  "working": "IGES を STEP に変換しています…",
+  "failed": "このファイルを変換できませんでした。変換可能な CAD ジオメトリを含む IGS または IGES モデルをお試しください。",
+  "ready": "STEP の準備ができました",
+  "download": "STEP をダウンロード",
+  "units": "STEP ファイルの単位はミリメートルです。"
+}

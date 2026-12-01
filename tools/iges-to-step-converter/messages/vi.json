@@ -1,0 +1,12 @@
+{
+  "chooseFile": "Chọn tệp IGES",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả mô hình IGS hay IGES vào đây",
+  "privacy": "Tệp CAD được giữ trên thiết bị của bạn.",
+  "example": "Thử mẫu IGES",
+  "working": "Đang chuyển IGES sang STEP…",
+  "failed": "Không chuyển đổi được tệp này. Hãy thử một mô hình IGS hoặc IGES chứa hình học CAD có thể xuất sang STEP.",
+  "ready": "Tệp STEP đã sẵn sàng",
+  "download": "Tải xuống STEP",
+  "units": "Tệp STEP sử dụng đơn vị milimét."
+}

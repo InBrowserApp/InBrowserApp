@@ -1274,6 +1274,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Конвертер IGES в STEP",
+    slug: "iges-to-step-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Просмотр IGES",
     slug: "iges-viewer",
   },

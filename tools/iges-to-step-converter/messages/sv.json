@@ -1,0 +1,12 @@
+{
+  "chooseFile": "Välj IGES-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en IGS- eller IGES-modell här",
+  "privacy": "CAD-filen stannar på den här enheten.",
+  "example": "Prova ett IGES-exempel",
+  "working": "Konverterar IGES till STEP…",
+  "failed": "Det gick inte att konvertera filen. Prova en IGS- eller IGES-modell med CAD-geometri som går att överföra.",
+  "ready": "STEP-filen är klar",
+  "download": "Ladda ner STEP",
+  "units": "STEP-filen använder millimeter."
+}

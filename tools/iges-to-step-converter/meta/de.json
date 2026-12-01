@@ -1,0 +1,4 @@
+{
+  "name": "IGES-zu-STEP-Konverter",
+  "description": "Wandle ein IGES- oder IGS-Modell im Browser in STEP um. Übertrage CAD-Kurven, Flächen und Volumenkörper unter Beibehaltung der tatsächlichen Modellabmessungen."
+}

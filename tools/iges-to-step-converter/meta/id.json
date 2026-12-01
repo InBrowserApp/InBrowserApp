@@ -1,0 +1,4 @@
+{
+  "name": "Konverter IGES ke STEP",
+  "description": "Konversi model IGES atau IGS menjadi STEP di browser. Pindahkan kurva, permukaan, dan benda padat CAD dengan mempertahankan ukuran fisik model."
+}

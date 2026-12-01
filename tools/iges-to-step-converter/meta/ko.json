@@ -1,0 +1,4 @@
+{
+  "name": "IGES STEP 변환기",
+  "description": "브라우저에서 IGES 또는 IGS 모델을 STEP으로 변환하세요. 모델의 실제 크기를 유지하면서 CAD 곡선, 곡면과 솔리드를 전송합니다."
+}

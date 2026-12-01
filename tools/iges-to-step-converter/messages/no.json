@@ -1,0 +1,12 @@
+{
+  "chooseFile": "Velg IGES-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "eller slipp en IGS- eller IGES-modell her",
+  "privacy": "CAD-filen blir på enheten din.",
+  "example": "Prøv et IGES-eksempel",
+  "working": "Konverterer IGES til STEP …",
+  "failed": "Kunne ikke konvertere filen. Prøv en IGS- eller IGES-modell med CAD-geometri som kan overføres.",
+  "ready": "STEP-filen er klar",
+  "download": "Last ned STEP",
+  "units": "STEP-filen bruker millimeter."
+}

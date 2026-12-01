@@ -1,0 +1,4 @@
+{
+  "name": "IGES naar STEP-converter",
+  "description": "Converteer een IGES- of IGS-model naar STEP in je browser. Zet CAD-krommen, oppervlakken en volumedelen over met behoud van de fysieke afmetingen."
+}

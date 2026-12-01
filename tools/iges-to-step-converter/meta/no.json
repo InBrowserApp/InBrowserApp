@@ -1,0 +1,4 @@
+{
+  "name": "IGES til STEP-konverterer",
+  "description": "Konverter en IGES- eller IGS-modell til STEP i nettleseren. Overfør CAD-kurver, flater og volumlegemer, og behold modellens fysiske mål."
+}

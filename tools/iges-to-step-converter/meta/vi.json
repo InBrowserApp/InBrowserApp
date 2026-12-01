@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi IGES sang STEP",
+  "description": "Chuyển mô hình IGES hoặc IGS sang STEP ngay trong trình duyệt. Chuyển các đường cong, bề mặt và khối đặc CAD mà vẫn giữ nguyên kích thước thực của mô hình."
+}

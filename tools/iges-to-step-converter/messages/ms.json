@@ -1,0 +1,12 @@
+{
+  "chooseFile": "Pilih fail IGES",
+  "changeFile": "Ganti fail",
+  "dropHint": "atau lepaskan model IGS atau IGES di sini",
+  "privacy": "Fail CAD kekal pada peranti anda.",
+  "example": "Cuba contoh IGES",
+  "working": "Menukar IGES kepada STEP…",
+  "failed": "Fail ini tidak dapat ditukar. Cuba model IGS atau IGES yang mengandungi geometri CAD yang boleh dipindahkan.",
+  "ready": "STEP sedia dimuat turun",
+  "download": "Muat turun STEP",
+  "units": "Fail STEP menggunakan milimeter."
+}
