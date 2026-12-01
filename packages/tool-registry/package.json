@@ -398,6 +398,7 @@
     "@tool/placeholder-image-generator": "workspace:*",
     "@tool/ply-viewer": "workspace:*",
     "@tool/png-optimizer": "workspace:*",
+    "@tool/polygon-area-perimeter-calculator": "workspace:*",
     "@tool/port-number-lookup": "workspace:*",
     "@tool/ppt-to-pdf-converter": "workspace:*",
     "@tool/ppt-viewer": "workspace:*",

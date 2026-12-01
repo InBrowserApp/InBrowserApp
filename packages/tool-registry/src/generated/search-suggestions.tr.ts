@@ -1958,6 +1958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "Çokgen Alanı ve Çevresi Hesaplama",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "Port Numarası Arama",
     slug: "port-number-lookup",

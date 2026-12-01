@@ -1,0 +1,19 @@
+{
+  "input": "Polygondaten",
+  "placeholder": "GeoJSON oder je Zeile ein Paar aus Breiten- und Längengrad einfügen",
+  "hint": "Verwende Dezimalgrad. In einer Liste steht der Breitengrad zuerst. In GeoJSON steht der Längengrad zuerst.",
+  "open": "GeoJSON-Datei öffnen",
+  "example": "Beispiel ausprobieren",
+  "calculate": "Berechnen",
+  "invalid": "Gib ein GeoJSON-Polygon oder mindestens drei gültige Paare aus Breiten- und Längengrad ein.",
+  "readError": "Die Datei konnte nicht gelesen werden. Versuche erneut, sie zu öffnen.",
+  "area": "Fläche",
+  "perimeter": "Umfang",
+  "areaUnit": "Flächeneinheit",
+  "perimeterUnit": "Einheit für den Umfang",
+  "polygons": "Gemessene Polygone",
+  "map": "Karte der Polygone",
+  "fit": "Auf Polygone zoomen",
+  "zoomIn": "Vergrößern",
+  "zoomOut": "Verkleinern"
+}

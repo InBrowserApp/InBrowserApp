@@ -1958,6 +1958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "حاسبة مساحة المضلّع ومحيطه",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "البحث عن أرقام المنافذ",
     slug: "port-number-lookup",

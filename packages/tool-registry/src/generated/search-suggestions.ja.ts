@@ -1958,6 +1958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "ポリゴンの面積・周長計算",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "ポート番号検索",
     slug: "port-number-lookup",

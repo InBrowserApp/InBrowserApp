@@ -1,0 +1,19 @@
+{
+  "input": "Polygon input",
+  "placeholder": "Paste GeoJSON or one latitude, longitude pair per line",
+  "hint": "Use decimal degrees. Enter latitude first in a text list, or use GeoJSON’s longitude-first order.",
+  "open": "Open GeoJSON file",
+  "example": "Try an example",
+  "calculate": "Calculate",
+  "invalid": "Enter a GeoJSON polygon or at least three valid latitude and longitude pairs.",
+  "readError": "Could not read this file. Try opening it again.",
+  "area": "Area",
+  "perimeter": "Perimeter",
+  "areaUnit": "Area unit",
+  "perimeterUnit": "Perimeter unit",
+  "polygons": "Polygons measured",
+  "map": "Polygon map",
+  "fit": "Fit polygons",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out"
+}

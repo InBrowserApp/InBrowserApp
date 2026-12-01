@@ -1958,6 +1958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "Beräkna area och omkrets för polygoner",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "Portnummerssökning",
     slug: "port-number-lookup",

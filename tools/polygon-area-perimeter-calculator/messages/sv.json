@@ -1,0 +1,19 @@
+{
+  "input": "Polygondata",
+  "placeholder": "Klistra in GeoJSON eller ett par latitud, longitud per rad",
+  "hint": "Använd decimalgrader. I en textlista anges latitud först. I GeoJSON kommer longitud först.",
+  "open": "Öppna en GeoJSON-fil",
+  "example": "Prova ett exempel",
+  "calculate": "Beräkna",
+  "invalid": "Ange en GeoJSON-polygon eller minst tre giltiga par av latitud och longitud.",
+  "readError": "Det gick inte att läsa filen. Försök öppna den igen.",
+  "area": "Area",
+  "perimeter": "Omkrets",
+  "areaUnit": "Areaenhet",
+  "perimeterUnit": "Enhet för omkrets",
+  "polygons": "Uppmätta polygoner",
+  "map": "Karta över polygonerna",
+  "fit": "Anpassa kartan till polygonerna",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator pola i obwodu wielokąta",
+  "description": "Oblicz pole i obwód wielokąta ze współrzędnych GPS lub danych GeoJSON. Sprawdź kształt na mapie i odczytaj wyniki w hektarach, akrach lub innych jednostkach."
+}

@@ -1958,6 +1958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "폴리곤 면적 및 둘레 계산기",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "포트 번호 조회",
     slug: "port-number-lookup",

@@ -1,0 +1,19 @@
+{
+  "input": "ポリゴンの入力",
+  "placeholder": "GeoJSONを貼り付けるか、緯度・経度の組を1行ずつ入力",
+  "hint": "小数度を使用します。テキストでは緯度を先に、GeoJSONでは経度を先に入力します。",
+  "open": "GeoJSONファイルを開く",
+  "example": "サンプルを試す",
+  "calculate": "計算",
+  "invalid": "GeoJSONポリゴンまたは有効な緯度・経度の組を3つ以上入力してください。",
+  "readError": "ファイルを読み込めませんでした。もう一度開いてください。",
+  "area": "面積",
+  "perimeter": "周長",
+  "areaUnit": "面積の単位",
+  "perimeterUnit": "周長の単位",
+  "polygons": "計測したポリゴン",
+  "map": "ポリゴンの地図",
+  "fit": "ポリゴン全体を表示",
+  "zoomIn": "拡大",
+  "zoomOut": "縮小"
+}

@@ -1958,6 +1958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "多边形面积与周长计算器",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "端口号查询",
     slug: "port-number-lookup",

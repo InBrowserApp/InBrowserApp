@@ -1958,6 +1958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "Kalkulator Luas & Perimeter Poligon",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "Carian Nombor Port",
     slug: "port-number-lookup",

@@ -1,0 +1,19 @@
+{
+  "input": "Dữ liệu đa giác",
+  "placeholder": "Dán GeoJSON hoặc nhập mỗi dòng một cặp vĩ độ, kinh độ",
+  "hint": "Dùng độ thập phân. Danh sách văn bản ghi vĩ độ trước; GeoJSON ghi kinh độ trước.",
+  "open": "Mở tệp GeoJSON",
+  "example": "Dùng thử ví dụ",
+  "calculate": "Tính",
+  "invalid": "Nhập đa giác GeoJSON hoặc ít nhất ba cặp vĩ độ và kinh độ hợp lệ.",
+  "readError": "Không đọc được tệp. Hãy thử mở lại.",
+  "area": "Diện tích",
+  "perimeter": "Chu vi",
+  "areaUnit": "Đơn vị diện tích",
+  "perimeterUnit": "Đơn vị chu vi",
+  "polygons": "Đa giác đã đo",
+  "map": "Bản đồ đa giác",
+  "fit": "Hiển thị toàn bộ đa giác",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ"
+}

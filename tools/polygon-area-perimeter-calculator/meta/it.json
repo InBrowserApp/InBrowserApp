@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di area e perimetro dei poligoni",
+  "description": "Calcola l’area e il perimetro di un poligono da coordinate GPS o da GeoJSON. Controlla la forma sulla mappa e visualizza i risultati in ettari, acri e altre unità."
+}

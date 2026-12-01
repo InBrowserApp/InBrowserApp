@@ -1958,6 +1958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "बहुभुज का क्षेत्रफल और परिमाप कैलकुलेटर",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "पोर्ट नंबर खोज",
     slug: "port-number-lookup",

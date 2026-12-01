@@ -1,0 +1,19 @@
+{
+  "input": "Dane wielokąta",
+  "placeholder": "Wklej GeoJSON lub wpisz po jednej parze szerokość, długość na wiersz",
+  "hint": "Użyj stopni dziesiętnych. W liście tekstowej wpisz najpierw szerokość geograficzną, a w GeoJSON najpierw długość.",
+  "open": "Otwórz plik GeoJSON",
+  "example": "Wypróbuj przykład",
+  "calculate": "Oblicz",
+  "invalid": "Wprowadź wielokąt GeoJSON lub co najmniej trzy prawidłowe pary szerokości i długości geograficznej.",
+  "readError": "Nie udało się odczytać pliku. Spróbuj otworzyć go ponownie.",
+  "area": "Pole",
+  "perimeter": "Obwód",
+  "areaUnit": "Jednostka pola",
+  "perimeterUnit": "Jednostka obwodu",
+  "polygons": "Zmierzone wielokąty",
+  "map": "Mapa wielokąta",
+  "fit": "Pokaż wszystkie wielokąty",
+  "zoomIn": "Przybliż",
+  "zoomOut": "Oddal"
+}

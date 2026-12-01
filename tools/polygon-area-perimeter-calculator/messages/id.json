@@ -1,0 +1,19 @@
+{
+  "input": "Input poligon",
+  "placeholder": "Tempel GeoJSON atau satu pasangan lintang, bujur per baris",
+  "hint": "Gunakan derajat desimal. Tulis lintang lebih dahulu dalam daftar teks, atau ikuti urutan GeoJSON dengan bujur lebih dahulu.",
+  "open": "Buka file GeoJSON",
+  "example": "Coba contoh",
+  "calculate": "Hitung",
+  "invalid": "Masukkan poligon GeoJSON atau setidaknya tiga pasangan lintang dan bujur yang valid.",
+  "readError": "File tidak dapat dibaca. Coba buka lagi.",
+  "area": "Luas",
+  "perimeter": "Keliling",
+  "areaUnit": "Satuan luas",
+  "perimeterUnit": "Satuan keliling",
+  "polygons": "Poligon yang diukur",
+  "map": "Peta poligon",
+  "fit": "Tampilkan semua poligon",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil"
+}

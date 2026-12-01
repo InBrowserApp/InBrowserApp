@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna area och omkrets för polygoner",
+  "description": "Beräkna en polygons area och omkrets från GPS-koordinater eller GeoJSON. Granska formen på kartan och visa resultat i hektar, acre och andra enheter."
+}

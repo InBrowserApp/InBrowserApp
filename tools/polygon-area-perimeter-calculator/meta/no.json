@@ -1,0 +1,4 @@
+{
+  "name": "Areal- og omkretskalkulator for polygoner",
+  "description": "Beregn arealet og omkretsen til et polygon fra GPS-koordinater eller GeoJSON. Se formen på kartet og vis resultatene i hektar, acre og andre enheter."
+}

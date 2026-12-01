@@ -1,0 +1,4 @@
+{
+  "name": "Flächen- und Umfangsrechner für Polygone",
+  "description": "Berechne Fläche und Umfang eines Polygons aus GPS-Koordinaten oder GeoJSON. Prüfe die Form auf der Karte und zeige das Ergebnis in Hektar, Acres oder anderen Einheiten an."
+}

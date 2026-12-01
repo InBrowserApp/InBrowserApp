@@ -1958,6 +1958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "geo",
+    name: "Kalkulator pola i obwodu wielokąta",
+    slug: "polygon-area-perimeter-calculator",
+  },
+  {
     category: "network",
     name: "Wyszukiwanie Portów",
     slug: "port-number-lookup",
