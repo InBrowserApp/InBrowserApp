@@ -759,6 +759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Sammenlign DXF-tegninger",
+    slug: "dxf-drawing-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "DXF til PDF-konverterer",
     slug: "dxf-to-pdf-converter",
   },

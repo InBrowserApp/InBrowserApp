@@ -69,10 +69,7 @@ function shape({ type, paths, color }: ShapeGroup) {
   return `<path d="${d}" fill="none" stroke="${color}"${style} vector-effect="non-scaling-stroke"/>`
 }
 
-export async function readVectorDrawing(
-  file: File,
-  fonts: string[] = []
-): Promise<VectorDrawing> {
+export async function readDrawingGeometry(file: File, fonts: string[] = []) {
   const encoding = dxfEncoding(await file.slice(0, 65536).text())
   const url = URL.createObjectURL(file)
   try {
@@ -85,63 +82,93 @@ export async function readVectorDrawing(
       },
     })
     const reader = new SceneReader(scene)
-    const layers = new Map(
-      [...reader.GetLayers()].map((layer) => [
-        layer.name,
-        {
-          bounds: emptyBounds(),
-          groups: new Map<string, ShapeGroup>(),
-          visible: layer.visible ?? true,
-          label: layer.displayName,
-          color: lineColor(layer.color),
-        },
-      ])
+    const layers = [...reader.GetLayers()]
+    const hiddenLayers = new Set(
+      layers
+        .filter((layer) => layer.visible === false)
+        .map((layer) => layer.name)
     )
-    for (const primitive of reader.ReadPrimitives()) {
-      if (
-        !primitive.vertices.length ||
-        !primitive.vertices.every(
-          ([x, y]) => Number.isFinite(x) && Number.isFinite(y)
+    function* readPrimitives({ visibleOnly = false } = {}) {
+      for (const primitive of reader.ReadPrimitives()) {
+        if (
+          primitive.vertices.length &&
+          primitive.vertices.every(
+            ([x, y]) => Number.isFinite(x) && Number.isFinite(y)
+          ) &&
+          (!visibleOnly || !hiddenLayers.has(primitive.layer ?? "0"))
         )
-      )
-        continue
-      const name = primitive.layer ?? "0"
-      const color = lineColor(primitive.color)
-      let layer = layers.get(name)
-      if (!layer) {
-        layer = {
-          bounds: emptyBounds(),
-          groups: new Map(),
-          visible: true,
-          label: name,
-          color,
-        }
-        layers.set(name, layer)
+          yield primitive
       }
-      for (const [x, y] of primitive.vertices) include(layer.bounds, x, y)
-      const key = `${primitive.type}:${color}`
-      let group = layer.groups.get(key)
-      if (!group) {
-        group = { type: primitive.type, color, paths: [] }
-        layer.groups.set(key, group)
-      }
-      group.paths.push(primitivePath(primitive))
     }
+
     return {
-      layers: [...layers].flatMap(([name, { groups, ...layer }]) =>
-        groups.size
-          ? [
-              {
-                ...layer,
-                name,
-                content: [...groups.values()].map(shape).join("\n"),
-              },
-            ]
-          : []
-      ),
+      layers,
+      readPrimitives,
       millimetersPerUnit: millimetersByUnit[Number(dxf.header?.$INSUNITS)],
     }
   } finally {
     URL.revokeObjectURL(url)
+  }
+}
+
+export type DrawingPrimitive = Primitive
+
+export async function readVectorDrawing(
+  file: File,
+  fonts: string[] = []
+): Promise<VectorDrawing> {
+  const {
+    layers: sourceLayers,
+    readPrimitives,
+    millimetersPerUnit,
+  } = await readDrawingGeometry(file, fonts)
+  const layers = new Map(
+    sourceLayers.map((layer) => [
+      layer.name,
+      {
+        bounds: emptyBounds(),
+        groups: new Map<string, ShapeGroup>(),
+        visible: layer.visible ?? true,
+        label: layer.displayName,
+        color: lineColor(layer.color),
+      },
+    ])
+  )
+  for (const primitive of readPrimitives()) {
+    const name = primitive.layer ?? "0"
+    const color = lineColor(primitive.color)
+    let layer = layers.get(name)
+    if (!layer) {
+      layer = {
+        bounds: emptyBounds(),
+        groups: new Map(),
+        visible: true,
+        label: name,
+        color,
+      }
+      layers.set(name, layer)
+    }
+    for (const [x, y] of primitive.vertices) include(layer.bounds, x, y)
+    const key = `${primitive.type}:${color}`
+    let group = layer.groups.get(key)
+    if (!group) {
+      group = { type: primitive.type, color, paths: [] }
+      layer.groups.set(key, group)
+    }
+    group.paths.push(primitivePath(primitive))
+  }
+  return {
+    layers: [...layers].flatMap(([name, { groups, ...layer }]) =>
+      groups.size
+        ? [
+            {
+              ...layer,
+              name,
+              content: [...groups.values()].map(shape).join("\n"),
+            },
+          ]
+        : []
+    ),
+    millimetersPerUnit,
   }
 }

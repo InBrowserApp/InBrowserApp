@@ -158,6 +158,7 @@
     "@tool/dwg-to-dxf-converter": "workspace:*",
     "@tool/dwg-to-pdf-converter": "workspace:*",
     "@tool/dwg-viewer": "workspace:*",
+    "@tool/dxf-drawing-comparison": "workspace:*",
     "@tool/dxf-to-pdf-converter": "workspace:*",
     "@tool/dxf-to-svg-converter": "workspace:*",
     "@tool/dxf-viewer": "workspace:*",

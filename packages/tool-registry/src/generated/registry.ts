@@ -19818,6 +19818,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dwg-to-dxf-converter", "dxf-viewer"],
   },
   {
+    slug: "dxf-drawing-comparison",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "columns-2",
+    tags: [
+      "dxf",
+      "compare",
+      "drawing comparison",
+      "cad",
+      "revisions",
+      "overlay",
+      "diff",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة رسومات DXF",
+        description:
+          "قارن نسختين من رسم DXF في متصفحك. شاهد العناصر الهندسية ثنائية الأبعاد المضافة والمحذوفة في عرض متراكب ملوّن، واعثر على التغييرات حسب الطبقة.",
+      },
+      de: {
+        name: "DXF-Zeichnungsvergleich",
+        description:
+          "Vergleiche zwei Versionen einer DXF-Zeichnung im Browser. Erkenne hinzugefügte und entfernte 2D-CAD-Geometrie in einer farbigen Überlagerung und finde Änderungen nach Layer.",
+      },
+      en: {
+        name: "DXF Drawing Comparison",
+        description:
+          "Compare two DXF drawing revisions in your browser. See added and removed 2D CAD geometry in a color-coded overlay and find changes by layer.",
+      },
+      es: {
+        name: "Comparador de dibujos DXF",
+        description:
+          "Compara dos versiones de un dibujo DXF en tu navegador. Identifica la geometría CAD 2D añadida o eliminada en una vista superpuesta por colores y localiza los cambios por capa.",
+      },
+      fr: {
+        name: "Comparateur de dessins DXF",
+        description:
+          "Comparez deux versions d’un dessin DXF dans votre navigateur. Repérez les ajouts et les suppressions de géométrie CAO 2D dans une superposition colorée et retrouvez les modifications par calque.",
+      },
+      he: {
+        name: "השוואת שרטוטי DXF",
+        description:
+          "השוו שתי גרסאות של שרטוט DXF בדפדפן. ראו אילו רכיבי CAD דו־ממדיים נוספו או הוסרו בתצוגה משולבת בצבעים, ואתרו שינויים לפי שכבה.",
+      },
+      hi: {
+        name: "DXF ड्रॉइंग की तुलना",
+        description:
+          "अपने ब्राउज़र में DXF ड्रॉइंग के दो वर्शन की तुलना करें। रंगों वाले ओवरले में जोड़ी और हटाई गई 2D CAD ज्यामिति देखें, और लेयर के हिसाब से बदलाव ढूँढें।",
+      },
+      id: {
+        name: "Perbandingan Gambar DXF",
+        description:
+          "Bandingkan dua versi gambar DXF di browser. Lihat geometri CAD 2D yang ditambahkan dan dihapus dalam tampilan tumpang tindih berkode warna dan temukan perubahan per lapisan.",
+      },
+      it: {
+        name: "Confronto di disegni DXF",
+        description:
+          "Confronta due revisioni di un disegno DXF nel browser. Individua la geometria CAD 2D aggiunta o rimossa in una sovrapposizione a colori e trova le modifiche per layer.",
+      },
+      ja: {
+        name: "DXF 図面比較",
+        description:
+          "ブラウザーで 2 つの DXF 図面の改訂版を比較。追加・削除された 2D CAD 図形を色分けした重ね合わせで表示し、画層ごとの変更を確認できます。",
+      },
+      ko: {
+        name: "DXF 도면 비교",
+        description:
+          "브라우저에서 두 DXF 도면의 수정 버전을 비교하세요. 색상으로 구분된 중첩 화면에서 추가되거나 제거된 2D CAD 형상을 보고 도면층별 변경 사항을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Perbandingan Lukisan DXF",
+        description:
+          "Bandingkan dua semakan lukisan DXF dalam pelayar. Lihat geometri CAD 2D yang ditambah dan dibuang dalam paparan bertindih berkod warna dan cari perubahan mengikut lapisan.",
+      },
+      nl: {
+        name: "DXF-tekeningen vergelijken",
+        description:
+          "Vergelijk twee versies van een DXF-tekening in je browser. Bekijk toegevoegde en verwijderde 2D-geometrie in een gekleurde overlay en vind wijzigingen per laag.",
+      },
+      no: {
+        name: "Sammenlign DXF-tegninger",
+        description:
+          "Sammenlign to versjoner av en DXF-tegning i nettleseren. Se tillagt og fjernet 2D-geometri i et fargekodet overlegg, og finn endringer per lag.",
+      },
+      pl: {
+        name: "Porównanie rysunków DXF",
+        description:
+          "Porównaj dwie wersje rysunku DXF w przeglądarce. Kolorowa nakładka pokazuje dodaną i usuniętą geometrię 2D, a zestawienie warstw ułatwia znalezienie zmian.",
+      },
+      pt: {
+        name: "Comparador de desenhos DXF",
+        description:
+          "Compare duas revisões de um desenho DXF no navegador. Veja a geometria CAD 2D adicionada ou removida em uma sobreposição colorida e localize as alterações por camada.",
+      },
+      ru: {
+        name: "Сравнение чертежей DXF",
+        description:
+          "Сравните две версии чертежа DXF прямо в браузере. Цветовое наложение показывает добавленную и удалённую геометрию 2D. Изменения можно найти по слоям.",
+      },
+      sv: {
+        name: "Jämför DXF-ritningar",
+        description:
+          "Jämför två versioner av en DXF-ritning i webbläsaren. Se tillagd och borttagen 2D-geometri i en färgkodad överlagring och hitta ändringar per lager.",
+      },
+      th: {
+        name: "เปรียบเทียบแบบเขียน DXF",
+        description:
+          "เปรียบเทียบแบบเขียน DXF สองฉบับในเบราว์เซอร์ ดูรูปทรง CAD 2 มิติที่เพิ่มหรือลบด้วยสีที่แยกกันบนภาพซ้อน และค้นหาการเปลี่ยนแปลงตามเลเยอร์",
+      },
+      tr: {
+        name: "DXF Çizim Karşılaştırma",
+        description:
+          "Bir DXF çiziminin iki sürümünü tarayıcınızda karşılaştırın. Eklenen ve kaldırılan 2B CAD geometrisini renklerle ayırt edin ve değişiklikleri katmanlara göre bulun.",
+      },
+      vi: {
+        name: "So sánh bản vẽ DXF",
+        description:
+          "So sánh hai phiên bản bản vẽ DXF ngay trong trình duyệt. Xem hình học CAD 2D được thêm và xóa qua các màu trên bản vẽ chồng và tìm thay đổi theo từng lớp.",
+      },
+      "zh-CN": {
+        name: "DXF 图纸比较",
+        description:
+          "在浏览器中比较两个 DXF 图纸版本。在颜色区分的叠加视图中查看新增和删除的二维 CAD 图形，并按图层查找更改。",
+      },
+      "zh-TW": {
+        name: "DXF 圖面比較",
+        description:
+          "在瀏覽器中比較兩個 DXF 圖面修訂版本。透過色彩區分的疊加檢視查看新增和移除的 2D CAD 圖形，並依圖層尋找變更。",
+      },
+    },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-viewer", "dwg-to-dxf-converter"],
+  },
+  {
     slug: "dxf-to-pdf-converter",
     category: "3d-cad",
     secondaryCategories: ["diagram", "pdf"],
@@ -97016,6 +97150,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["cad-drawings"],
     relatedTools: ["dwg-to-dxf-converter", "dxf-viewer"],
+  },
+  "dxf-drawing-comparison": {
+    slug: "dxf-drawing-comparison",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "columns-2",
+    tags: [
+      "dxf",
+      "compare",
+      "drawing comparison",
+      "cad",
+      "revisions",
+      "overlay",
+      "diff",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة رسومات DXF",
+        description:
+          "قارن نسختين من رسم DXF في متصفحك. شاهد العناصر الهندسية ثنائية الأبعاد المضافة والمحذوفة في عرض متراكب ملوّن، واعثر على التغييرات حسب الطبقة.",
+      },
+      de: {
+        name: "DXF-Zeichnungsvergleich",
+        description:
+          "Vergleiche zwei Versionen einer DXF-Zeichnung im Browser. Erkenne hinzugefügte und entfernte 2D-CAD-Geometrie in einer farbigen Überlagerung und finde Änderungen nach Layer.",
+      },
+      en: {
+        name: "DXF Drawing Comparison",
+        description:
+          "Compare two DXF drawing revisions in your browser. See added and removed 2D CAD geometry in a color-coded overlay and find changes by layer.",
+      },
+      es: {
+        name: "Comparador de dibujos DXF",
+        description:
+          "Compara dos versiones de un dibujo DXF en tu navegador. Identifica la geometría CAD 2D añadida o eliminada en una vista superpuesta por colores y localiza los cambios por capa.",
+      },
+      fr: {
+        name: "Comparateur de dessins DXF",
+        description:
+          "Comparez deux versions d’un dessin DXF dans votre navigateur. Repérez les ajouts et les suppressions de géométrie CAO 2D dans une superposition colorée et retrouvez les modifications par calque.",
+      },
+      he: {
+        name: "השוואת שרטוטי DXF",
+        description:
+          "השוו שתי גרסאות של שרטוט DXF בדפדפן. ראו אילו רכיבי CAD דו־ממדיים נוספו או הוסרו בתצוגה משולבת בצבעים, ואתרו שינויים לפי שכבה.",
+      },
+      hi: {
+        name: "DXF ड्रॉइंग की तुलना",
+        description:
+          "अपने ब्राउज़र में DXF ड्रॉइंग के दो वर्शन की तुलना करें। रंगों वाले ओवरले में जोड़ी और हटाई गई 2D CAD ज्यामिति देखें, और लेयर के हिसाब से बदलाव ढूँढें।",
+      },
+      id: {
+        name: "Perbandingan Gambar DXF",
+        description:
+          "Bandingkan dua versi gambar DXF di browser. Lihat geometri CAD 2D yang ditambahkan dan dihapus dalam tampilan tumpang tindih berkode warna dan temukan perubahan per lapisan.",
+      },
+      it: {
+        name: "Confronto di disegni DXF",
+        description:
+          "Confronta due revisioni di un disegno DXF nel browser. Individua la geometria CAD 2D aggiunta o rimossa in una sovrapposizione a colori e trova le modifiche per layer.",
+      },
+      ja: {
+        name: "DXF 図面比較",
+        description:
+          "ブラウザーで 2 つの DXF 図面の改訂版を比較。追加・削除された 2D CAD 図形を色分けした重ね合わせで表示し、画層ごとの変更を確認できます。",
+      },
+      ko: {
+        name: "DXF 도면 비교",
+        description:
+          "브라우저에서 두 DXF 도면의 수정 버전을 비교하세요. 색상으로 구분된 중첩 화면에서 추가되거나 제거된 2D CAD 형상을 보고 도면층별 변경 사항을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Perbandingan Lukisan DXF",
+        description:
+          "Bandingkan dua semakan lukisan DXF dalam pelayar. Lihat geometri CAD 2D yang ditambah dan dibuang dalam paparan bertindih berkod warna dan cari perubahan mengikut lapisan.",
+      },
+      nl: {
+        name: "DXF-tekeningen vergelijken",
+        description:
+          "Vergelijk twee versies van een DXF-tekening in je browser. Bekijk toegevoegde en verwijderde 2D-geometrie in een gekleurde overlay en vind wijzigingen per laag.",
+      },
+      no: {
+        name: "Sammenlign DXF-tegninger",
+        description:
+          "Sammenlign to versjoner av en DXF-tegning i nettleseren. Se tillagt og fjernet 2D-geometri i et fargekodet overlegg, og finn endringer per lag.",
+      },
+      pl: {
+        name: "Porównanie rysunków DXF",
+        description:
+          "Porównaj dwie wersje rysunku DXF w przeglądarce. Kolorowa nakładka pokazuje dodaną i usuniętą geometrię 2D, a zestawienie warstw ułatwia znalezienie zmian.",
+      },
+      pt: {
+        name: "Comparador de desenhos DXF",
+        description:
+          "Compare duas revisões de um desenho DXF no navegador. Veja a geometria CAD 2D adicionada ou removida em uma sobreposição colorida e localize as alterações por camada.",
+      },
+      ru: {
+        name: "Сравнение чертежей DXF",
+        description:
+          "Сравните две версии чертежа DXF прямо в браузере. Цветовое наложение показывает добавленную и удалённую геометрию 2D. Изменения можно найти по слоям.",
+      },
+      sv: {
+        name: "Jämför DXF-ritningar",
+        description:
+          "Jämför två versioner av en DXF-ritning i webbläsaren. Se tillagd och borttagen 2D-geometri i en färgkodad överlagring och hitta ändringar per lager.",
+      },
+      th: {
+        name: "เปรียบเทียบแบบเขียน DXF",
+        description:
+          "เปรียบเทียบแบบเขียน DXF สองฉบับในเบราว์เซอร์ ดูรูปทรง CAD 2 มิติที่เพิ่มหรือลบด้วยสีที่แยกกันบนภาพซ้อน และค้นหาการเปลี่ยนแปลงตามเลเยอร์",
+      },
+      tr: {
+        name: "DXF Çizim Karşılaştırma",
+        description:
+          "Bir DXF çiziminin iki sürümünü tarayıcınızda karşılaştırın. Eklenen ve kaldırılan 2B CAD geometrisini renklerle ayırt edin ve değişiklikleri katmanlara göre bulun.",
+      },
+      vi: {
+        name: "So sánh bản vẽ DXF",
+        description:
+          "So sánh hai phiên bản bản vẽ DXF ngay trong trình duyệt. Xem hình học CAD 2D được thêm và xóa qua các màu trên bản vẽ chồng và tìm thay đổi theo từng lớp.",
+      },
+      "zh-CN": {
+        name: "DXF 图纸比较",
+        description:
+          "在浏览器中比较两个 DXF 图纸版本。在颜色区分的叠加视图中查看新增和删除的二维 CAD 图形，并按图层查找更改。",
+      },
+      "zh-TW": {
+        name: "DXF 圖面比較",
+        description:
+          "在瀏覽器中比較兩個 DXF 圖面修訂版本。透過色彩區分的疊加檢視查看新增和移除的 2D CAD 圖形，並依圖層尋找變更。",
+      },
+    },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-viewer", "dwg-to-dxf-converter"],
   },
   "dxf-to-pdf-converter": {
     slug: "dxf-to-pdf-converter",

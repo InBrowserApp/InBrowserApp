@@ -1,0 +1,4 @@
+{
+  "name": "DXF-Zeichnungsvergleich",
+  "description": "Vergleiche zwei Versionen einer DXF-Zeichnung im Browser. Erkenne hinzugefügte und entfernte 2D-CAD-Geometrie in einer farbigen Überlagerung und finde Änderungen nach Layer."
+}

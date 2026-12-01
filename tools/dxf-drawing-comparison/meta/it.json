@@ -1,0 +1,4 @@
+{
+  "name": "Confronto di disegni DXF",
+  "description": "Confronta due revisioni di un disegno DXF nel browser. Individua la geometria CAD 2D aggiunta o rimossa in una sovrapposizione a colori e trova le modifiche per layer."
+}

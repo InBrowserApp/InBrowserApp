@@ -194,6 +194,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dwg-to-dxf-converter": () => import("@tool/dwg-to-dxf-converter/page"),
   "dwg-to-pdf-converter": () => import("@tool/dwg-to-pdf-converter/page"),
   "dwg-viewer": () => import("@tool/dwg-viewer/page"),
+  "dxf-drawing-comparison": () => import("@tool/dxf-drawing-comparison/page"),
   "dxf-to-pdf-converter": () => import("@tool/dxf-to-pdf-converter/page"),
   "dxf-to-svg-converter": () => import("@tool/dxf-to-svg-converter/page"),
   "dxf-viewer": () => import("@tool/dxf-viewer/page"),

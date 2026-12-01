@@ -759,6 +759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DXF 도면 비교",
+    slug: "dxf-drawing-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "DXF → PDF 변환기",
     slug: "dxf-to-pdf-converter",
   },

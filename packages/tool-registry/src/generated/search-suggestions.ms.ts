@@ -759,6 +759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Perbandingan Lukisan DXF",
+    slug: "dxf-drawing-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "Penukar DXF kepada PDF",
     slug: "dxf-to-pdf-converter",
   },

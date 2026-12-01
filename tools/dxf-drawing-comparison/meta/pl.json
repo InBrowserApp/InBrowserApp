@@ -1,0 +1,4 @@
+{
+  "name": "Porównanie rysunków DXF",
+  "description": "Porównaj dwie wersje rysunku DXF w przeglądarce. Kolorowa nakładka pokazuje dodaną i usuniętą geometrię 2D, a zestawienie warstw ułatwia znalezienie zmian."
+}

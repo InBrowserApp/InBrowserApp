@@ -1,0 +1,4 @@
+{
+  "name": "DXF-tekeningen vergelijken",
+  "description": "Vergelijk twee versies van een DXF-tekening in je browser. Bekijk toegevoegde en verwijderde 2D-geometrie in een gekleurde overlay en vind wijzigingen per laag."
+}

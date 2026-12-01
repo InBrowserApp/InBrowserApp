@@ -759,6 +759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DXF ड्रॉइंग की तुलना",
+    slug: "dxf-drawing-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "DXF से PDF कन्वर्टर",
     slug: "dxf-to-pdf-converter",
   },

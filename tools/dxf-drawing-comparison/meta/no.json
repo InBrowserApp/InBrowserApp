@@ -1,0 +1,4 @@
+{
+  "name": "Sammenlign DXF-tegninger",
+  "description": "Sammenlign to versjoner av en DXF-tegning i nettleseren. Se tillagt og fjernet 2D-geometri i et fargekodet overlegg, og finn endringer per lag."
+}

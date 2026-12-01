@@ -13894,6 +13894,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dxf-drawing-comparison",
+    language: "ar",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "de",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "en",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "es",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "fr",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "he",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "hi",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "id",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "it",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "ja",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "ko",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "ms",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "nl",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "no",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "pl",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "pt",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "ru",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "sv",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "th",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "tr",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "vi",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "zh-CN",
+  },
+  {
+    slug: "dxf-drawing-comparison",
+    language: "zh-TW",
+  },
+  {
     slug: "dxf-to-pdf-converter",
     language: "ar",
   },

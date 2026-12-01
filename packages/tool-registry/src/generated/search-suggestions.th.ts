@@ -759,6 +759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "เปรียบเทียบแบบเขียน DXF",
+    slug: "dxf-drawing-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมแปลง DXF เป็น PDF",
     slug: "dxf-to-pdf-converter",
   },
