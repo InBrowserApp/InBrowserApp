@@ -1,0 +1,4 @@
+{
+  "name": "Łączenie zrzutów ekranu",
+  "description": "Połącz nakładające się zrzuty ekranu w jeden długi PNG. Wykrywaj wspólne wiersze pikseli, zmieniaj kolejność zrzutów, przycinaj stałe paski i dostosowuj łączenia w przeglądarce."
+}

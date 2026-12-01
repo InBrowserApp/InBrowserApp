@@ -477,6 +477,7 @@
     "@tool/sales-tax-calculator": "workspace:*",
     "@tool/screen-recorder": "workspace:*",
     "@tool/screen-size-ppi-calculator": "workspace:*",
+    "@tool/screenshot-stitcher": "workspace:*",
     "@tool/scrypt-key-derivation": "workspace:*",
     "@tool/serial-terminal": "workspace:*",
     "@tool/sha1-hash-text-or-file": "workspace:*",

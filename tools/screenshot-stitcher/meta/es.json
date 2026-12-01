@@ -1,0 +1,4 @@
+{
+  "name": "Unir capturas de pantalla",
+  "description": "Une capturas de pantalla que se solapan en un PNG largo. Detecta las filas comunes, reordena las capturas, recorta las barras fijas y ajusta las uniones en el navegador."
+}

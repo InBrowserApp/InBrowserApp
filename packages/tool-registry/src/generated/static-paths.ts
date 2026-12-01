@@ -43242,6 +43242,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "screenshot-stitcher",
+    language: "ar",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "de",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "en",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "es",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "fr",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "he",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "hi",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "id",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "it",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "ja",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "ko",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "ms",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "nl",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "no",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "pl",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "pt",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "ru",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "sv",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "th",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "tr",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "vi",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "zh-CN",
+  },
+  {
+    slug: "screenshot-stitcher",
+    language: "zh-TW",
+  },
+  {
     slug: "scrypt-key-derivation",
     language: "ar",
   },
