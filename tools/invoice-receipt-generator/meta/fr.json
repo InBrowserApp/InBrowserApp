@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de factures et de reçus",
+  "description": "Créez une facture ou un reçu de paiement avec les coordonnées du client, les lignes de détail, la taxe et les totaux. Vérifiez l’aperçu, puis imprimez le document ou enregistrez-le en PDF."
+}

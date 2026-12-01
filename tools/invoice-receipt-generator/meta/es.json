@@ -1,0 +1,4 @@
+{
+  "name": "Generador de facturas y recibos",
+  "description": "Crea una factura comercial o un recibo de pago con los datos del cliente, los conceptos, el impuesto y los totales. Revisa el documento, imprímelo o guárdalo en PDF."
+}

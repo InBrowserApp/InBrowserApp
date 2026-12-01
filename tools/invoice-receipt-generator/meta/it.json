@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di fatture e ricevute",
+  "description": "Crea una fattura commerciale o una ricevuta di pagamento con dati del cliente, voci, imposta e totali. Controlla l’anteprima, poi stampa il documento o salvalo in PDF."
+}

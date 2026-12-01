@@ -1,0 +1,4 @@
+{
+  "name": "Skapa faktura och kvitto",
+  "description": "Skapa en faktura eller ett kvitto med kunduppgifter, rader, skatt och totalsummor. Förhandsgranska dokumentet och skriv ut det eller spara det som PDF."
+}

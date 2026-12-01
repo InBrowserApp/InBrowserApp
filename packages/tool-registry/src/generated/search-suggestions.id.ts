@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
+    category: "misc",
+    name: "Pembuat Invoice dan Kuitansi",
+    slug: "invoice-receipt-generator",
+  },
+  {
     category: "network",
     name: "Normalizer IP/CIDR",
     slug: "ip-cidr-normalizer",

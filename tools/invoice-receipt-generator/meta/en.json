@@ -1,0 +1,4 @@
+{
+  "name": "Invoice & Receipt Generator",
+  "description": "Create a commercial invoice or payment receipt with customer details, line items, tax, and totals. Preview your document, then print it or save it as a PDF."
+}

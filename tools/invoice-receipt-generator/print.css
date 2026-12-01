@@ -1,0 +1,52 @@
+.invoice-print {
+  display: none;
+}
+
+@media print {
+  @page invoice-document {
+    margin: 14mm;
+  }
+
+  body:has(> .invoice-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+
+  body:has(> .invoice-print) > :not(.invoice-print) {
+    display: none !important;
+  }
+
+  .invoice-print {
+    --card: white;
+    --border: #ccc;
+    --muted-foreground: #444;
+    display: block;
+    page: invoice-document;
+    color: #171717;
+    background: white;
+  }
+
+  .invoice-print .invoice-paper {
+    display: block;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .invoice-print .invoice-paper > * + * {
+    margin-block-start: 5mm;
+  }
+
+  .invoice-print :is(.invoice-heading, .invoice-parties, .invoice-totals, tr) {
+    break-inside: avoid;
+  }
+
+  .invoice-print thead {
+    display: table-header-group;
+  }
+
+  .invoice-print .invoice-lines td {
+    padding-block: 1.2mm;
+  }
+}

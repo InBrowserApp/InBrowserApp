@@ -1,0 +1,4 @@
+{
+  "name": "Rechnung und Quittung erstellen",
+  "description": "Erstelle eine Rechnung oder Quittung mit Kundendaten, Positionen, Steuer und Gesamtbetrag. Prüfe den Beleg in der Vorschau und drucke ihn oder speichere ihn als PDF."
+}
