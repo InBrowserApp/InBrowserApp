@@ -1,0 +1,4 @@
+{
+  "name": "Hreflang-checker",
+  "description": "Controleer hreflang in geplakte HTML of een XML-sitemap. Valideer taalcodes, alternatieve URL’s, zelfverwijzingen en teruglinks tussen de opgegeven pagina’s."
+}

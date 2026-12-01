@@ -27547,6 +27547,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "hreflang-checker",
+    category: "web",
+    icon: "languages",
+    tags: ["hreflang", "seo", "international", "html", "sitemap", "validator"],
+    locales: {
+      ar: {
+        name: "أداة التحقّق من hreflang",
+        description:
+          "تحقّق من علامات hreflang في شيفرة HTML تلصقها أو في خريطة موقع XML. افحص رموز اللغات وعناوين URL البديلة والروابط إلى الصفحة نفسها وروابط الرجوع بين الصفحات التي تقدّمها.",
+      },
+      de: {
+        name: "hreflang-Checker",
+        description:
+          "Prüfen Sie hreflang in eingefügtem HTML oder einer XML-Sitemap. Kontrollieren Sie Sprachcodes, alternative URLs, Selbstverweise und Rückverweise zwischen den bereitgestellten Seiten.",
+      },
+      en: {
+        name: "Hreflang Checker",
+        description:
+          "Check hreflang in pasted HTML or an XML sitemap. Validate language codes, alternate URLs, self-references, and return links between supplied pages.",
+      },
+      es: {
+        name: "Verificador de hreflang",
+        description:
+          "Comprueba hreflang en código HTML o en un mapa del sitio XML. Verifica códigos de idioma, URLs alternativas, referencias a la propia página y enlaces de retorno entre las páginas proporcionadas.",
+      },
+      fr: {
+        name: "Vérificateur de balises hreflang",
+        description:
+          "Vérifiez les balises hreflang dans du HTML ou un sitemap XML. Contrôlez les codes de langue, les URL des variantes, les liens vers la page elle-même et les liens retour entre les pages fournies.",
+      },
+      he: {
+        name: "בודק hreflang",
+        description:
+          "בדקו תגיות hreflang בקוד HTML שהדבקתם או במפת אתר בפורמט XML. אמתו קודי שפה, כתובות URL חלופיות, קישורים של דפים לעצמם וקישורים חזרה בין הדפים שסיפקתם.",
+      },
+      hi: {
+        name: "hreflang जाँच टूल",
+        description:
+          "पेस्ट किए गए HTML या XML साइटमैप में hreflang जाँचें। भाषा कोड, वैकल्पिक URL, पेज के अपने लिंक और दिए गए पेजों के बीच वापसी लिंक की पुष्टि करें।",
+      },
+      id: {
+        name: "Pemeriksa Hreflang",
+        description:
+          "Periksa hreflang dari HTML atau peta situs XML. Validasi kode bahasa, URL alternatif, tautan ke halaman itu sendiri, dan tautan balik antarhalaman yang disertakan.",
+      },
+      it: {
+        name: "Verificatore hreflang",
+        description:
+          "Controlla hreflang nel codice HTML incollato o in una sitemap XML. Verifica i codici lingua, gli URL alternativi, i riferimenti alla stessa pagina e i link di ritorno tra le pagine fornite.",
+      },
+      ja: {
+        name: "hreflang チェッカー",
+        description:
+          "貼り付けた HTML や XML サイトマップの hreflang をチェック。言語コード、代替 URL、自己参照、入力されたページ間の相互リンクを確認できます。",
+      },
+      ko: {
+        name: "hreflang 태그 검사기",
+        description:
+          "붙여 넣은 HTML 또는 XML 사이트맵의 hreflang을 검사하세요. 언어 코드, 대체 URL, 자기 참조와 제공된 페이지 간 반환 링크를 확인합니다.",
+      },
+      ms: {
+        name: "Penyemak hreflang",
+        description:
+          "Semak hreflang dalam HTML yang ditampal atau peta laman XML. Sahkan kod bahasa, URL alternatif, rujukan kendiri dan pautan balik antara halaman yang diberikan.",
+      },
+      nl: {
+        name: "Hreflang-checker",
+        description:
+          "Controleer hreflang in geplakte HTML of een XML-sitemap. Valideer taalcodes, alternatieve URL’s, zelfverwijzingen en teruglinks tussen de opgegeven pagina’s.",
+      },
+      no: {
+        name: "hreflang-sjekk",
+        description:
+          "Sjekk hreflang i innlimt HTML eller et XML-nettstedskart. Kontroller språkkoder, alternative nettadresser, selvreferanser og returlenker mellom sidene du legger inn.",
+      },
+      pl: {
+        name: "Sprawdzanie znaczników hreflang",
+        description:
+          "Sprawdź hreflang we wklejonym kodzie HTML lub w mapie witryny XML. Zweryfikuj kody języków, adresy wersji alternatywnych oraz linki do tej samej strony i linki zwrotne między dostarczonymi stronami.",
+      },
+      pt: {
+        name: "Verificador de hreflang",
+        description:
+          "Verifique hreflang em código HTML ou em um sitemap XML. Valide códigos de idioma, URLs alternativas, autorreferências e links de retorno entre as páginas fornecidas.",
+      },
+      ru: {
+        name: "Проверка hreflang",
+        description:
+          "Проверьте hreflang во вставленном HTML или в файле Sitemap (XML). Найдите ошибки в кодах языков, URL альтернативных версий, ссылках страниц на себя и обратных ссылках между предоставленными страницами.",
+      },
+      sv: {
+        name: "Kontroll av hreflang",
+        description:
+          "Kontrollera hreflang i inklistrad HTML eller en XML-webbplatskarta. Granska språkkoder, alternativa webbadresser, länkar till den egna sidan och returlänkar mellan de angivna sidorna.",
+      },
+      th: {
+        name: "ตัวตรวจสอบ hreflang",
+        description:
+          "ตรวจสอบ hreflang ใน HTML ที่วางหรือ Sitemap XML ตรวจรหัสภาษา URL ของหน้าเวอร์ชันอื่น ลิงก์ที่ชี้กลับมาหาหน้าตัวเอง และลิงก์ย้อนกลับระหว่างหน้าที่ให้มา",
+      },
+      tr: {
+        name: "hreflang Denetleyicisi",
+        description:
+          "Yapıştırdığınız HTML kodunda veya XML site haritasında hreflang etiketlerini kontrol edin. Dil kodlarını, alternatif URL’leri, sayfanın kendisine verdiği bağlantıları ve sağlanan sayfalar arasındaki dönüş bağlantılarını doğrulayın.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra hreflang",
+        description:
+          "Kiểm tra hreflang trong HTML được dán hoặc sơ đồ trang web XML. Xác thực mã ngôn ngữ, URL thay thế, liên kết tự tham chiếu và liên kết trả về giữa các trang được cung cấp.",
+      },
+      "zh-CN": {
+        name: "hreflang 标记检查器",
+        description:
+          "检查粘贴的 HTML 或 XML 站点地图中的 hreflang 标记，验证语言代码、备用网址、自引用以及已提供页面之间的回链。",
+      },
+      "zh-TW": {
+        name: "hreflang 檢查工具",
+        description:
+          "檢查貼上的 HTML 或 XML 網站地圖中的 hreflang。驗證語言代碼、替代網址、自我參照，以及所提供頁面之間的回指連結。",
+      },
+    },
+  },
+  {
     slug: "html-color-names",
     category: "web",
     icon: "image",

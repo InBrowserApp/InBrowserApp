@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de hreflang",
+  "description": "Comprueba hreflang en código HTML o en un mapa del sitio XML. Verifica códigos de idioma, URLs alternativas, referencias a la propia página y enlaces de retorno entre las páginas proporcionadas."
+}

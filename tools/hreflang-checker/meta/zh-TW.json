@@ -1,0 +1,4 @@
+{
+  "name": "hreflang 檢查工具",
+  "description": "檢查貼上的 HTML 或 XML 網站地圖中的 hreflang。驗證語言代碼、替代網址、自我參照，以及所提供頁面之間的回指連結。"
+}

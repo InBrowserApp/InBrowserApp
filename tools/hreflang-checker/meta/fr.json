@@ -1,0 +1,4 @@
+{
+  "name": "Vérificateur de balises hreflang",
+  "description": "Vérifiez les balises hreflang dans du HTML ou un sitemap XML. Contrôlez les codes de langue, les URL des variantes, les liens vers la page elle-même et les liens retour entre les pages fournies."
+}

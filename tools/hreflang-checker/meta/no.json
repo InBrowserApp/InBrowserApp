@@ -1,0 +1,4 @@
+{
+  "name": "hreflang-sjekk",
+  "description": "Sjekk hreflang i innlimt HTML eller et XML-nettstedskart. Kontroller språkkoder, alternative nettadresser, selvreferanser og returlenker mellom sidene du legger inn."
+}
