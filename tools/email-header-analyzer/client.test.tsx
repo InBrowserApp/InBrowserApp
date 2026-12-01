@@ -71,6 +71,7 @@ test("reads headers from a local EML and preserves them if a file read fails", a
     await screen.findByRole("region", { name: messages.timeline })
   ).toBeTruthy()
   expect(editor().value).toBe(headers)
+  expect(screen.queryByText(messages.elapsed)).toBeNull()
   fireEvent.change(input, {
     target: {
       files: [

@@ -35,6 +35,7 @@ test("unfolds messages, reverses recorded hops, and compares absolute times", ()
     },
   ])
   expect(trace?.hops[1]?.raw).toContain("\r\n\tTue")
+  expect(trace?.hops[1]?.raw).toMatch(/^rEcEiVeD:/)
   expect(messageHeaders("\uFEFF" + source)).toBe(source.split("\r\n\r\n")[0])
 })
 
@@ -50,7 +51,7 @@ test("distinguishes missing trace and incomplete hop values", () => {
       via: "",
       at: null,
       delay: null,
-      raw: "from (unknown) by local.example with",
+      raw: "Received: from (unknown) by local.example with",
     },
   ])
   expect(analyzeTrace("Received:")?.hops[0]?.by).toBe("")
@@ -89,4 +90,16 @@ test("keeps decreasing timestamps and gaps visible without inferring a delay", (
   const incomplete = analyzeTrace([unknown, early].join("\n"))
   expect(incomplete?.hops[1]?.delay).toBeNull()
   expect(incomplete?.elapsed).toBeNull()
+})
+
+test("keeps quoted SMTP mailbox contents separate from trace clauses", () => {
+  const trace = analyzeTrace(
+    'Received: from sender.example by relay.example for <"test with ESMTPS here"@example.net>; Tue, 1 Dec 2026 10:00:00 +0000'
+  )
+  expect(trace?.hops[0]).toMatchObject({
+    from: "sender.example",
+    by: "relay.example",
+    via: "",
+    at: Date.UTC(2026, 11, 1, 10),
+  })
 })

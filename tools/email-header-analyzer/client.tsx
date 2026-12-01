@@ -39,13 +39,12 @@ export default function Client({
   const hasInput = source.trim().length > 0
   const trace = hasInput ? analyzeTrace(source) : undefined
   const invalid = hasInput && !trace
-  const hint = readError
+  const issue = readError
     ? messages.readError
     : invalid
       ? messages.invalid
-      : trace?.hops.length === 0
-        ? messages.empty
-        : ""
+      : undefined
+  const hint = issue ?? (trace?.hops.length === 0 ? messages.empty : undefined)
 
   function edit(text: string) {
     importer.cancel()
@@ -109,7 +108,7 @@ export default function Client({
               id={`${id}-hint`}
               role="status"
               className={
-                readError || invalid
+                issue
                   ? "text-sm text-destructive"
                   : "text-sm text-muted-foreground"
               }
@@ -159,14 +158,18 @@ function TraceResults({
             {number.format(trace.hops.length)}
           </dd>
         </div>
-        <div>
-          <dt className="text-sm text-muted-foreground">{messages.elapsed}</dt>
-          <dd className="text-lg font-semibold">
-            {trace.elapsed === null
-              ? messages.unknown
-              : duration.format(trace.elapsed)}
-          </dd>
-        </div>
+        {trace.hops.length > 1 && (
+          <div>
+            <dt className="text-sm text-muted-foreground">
+              {messages.elapsed}
+            </dt>
+            <dd className="text-lg font-semibold">
+              {trace.elapsed === null
+                ? messages.unknown
+                : duration.format(trace.elapsed)}
+            </dd>
+          </div>
+        )}
       </dl>
       <ol className="grid min-w-0 gap-3">
         {trace.hops.map((hop, index) => (
@@ -240,7 +243,7 @@ function TraceResults({
                     dir="ltr"
                     className="mt-2 rounded-md bg-muted/50 p-3 font-mono text-xs break-all whitespace-pre-wrap"
                   >
-                    {"Received: " + hop.raw}
+                    {hop.raw}
                   </pre>
                 </details>
               </CardContent>

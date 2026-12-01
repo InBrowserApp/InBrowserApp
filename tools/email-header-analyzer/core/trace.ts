@@ -108,11 +108,11 @@ function readDate(text: string) {
   return local - offset * 60_000 + (second === 60 ? 1000 : 0)
 }
 
-function readHop(raw: string) {
-  const clean = withoutComments(raw.replace(/\r?\n[ \t]+/g, " "))
+function readHop(value: string) {
+  const clean = withoutComments(value.replace(/\r?\n[ \t]+/g, " "))
   const separator = clean.lastIndexOf(";")
   const trace = separator < 0 ? clean : clean.slice(0, separator)
-  const tokens = trace.match(/"(?:[^"\\]|\\.)*"|\S+/g) ?? []
+  const tokens = trace.match(/(?:[^\s"]+|"(?:[^"\\]|\\.)*")+/g) ?? []
 
   function clause(name: string) {
     const index = tokens.findIndex((token) => token.toLowerCase() === name)
@@ -122,7 +122,6 @@ function readHop(raw: string) {
   }
 
   return {
-    raw,
     from: clause("from"),
     by: clause("by"),
     via: clause("with"),
@@ -141,7 +140,9 @@ export function analyzeTrace(source: string) {
   const received = fields.filter(
     (field) => field[1]!.toLowerCase() === "received"
   )
-  const hops = received.reverse().map((field) => readHop(field[2]!))
+  const hops = received
+    .reverse()
+    .map((field) => ({ raw: field[0], ...readHop(field[2]!) }))
   const timed = hops.map((hop, index) => {
     const previous = hops[index - 1]?.at
     const delay =
