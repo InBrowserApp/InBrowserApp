@@ -929,6 +929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "分数计算器",
+    slug: "fraction-calculator",
+  },
+  {
+    category: "misc",
     name: "游戏手柄测试器",
     slug: "gamepad-tester",
   },

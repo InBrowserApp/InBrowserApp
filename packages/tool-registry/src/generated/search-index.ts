@@ -23786,6 +23786,135 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "fraction-calculator",
+    category: "misc",
+    icon: "calculator",
+    tags: [
+      "fractions",
+      "mixed numbers",
+      "simplify fractions",
+      "fraction arithmetic",
+      "common denominator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الكسور",
+        description:
+          "اجمع الكسور والأعداد الكسرية أو اطرحها أو اضربها أو اقسمها أو بسّطها. شاهد الناتج الدقيق ومكافئه العشري وخطوات الحساب.",
+      },
+      de: {
+        name: "Bruchrechner",
+        description:
+          "Addiere, subtrahiere, multipliziere, dividiere oder kürze Brüche und gemischte Zahlen. Sieh das genaue Ergebnis, den Dezimalwert und den Rechenweg.",
+      },
+      en: {
+        name: "Fraction Calculator",
+        description:
+          "Add, subtract, multiply, divide, or simplify fractions and mixed numbers. See the exact answer, its decimal equivalent, and the steps.",
+      },
+      es: {
+        name: "Calculadora de fracciones",
+        description:
+          "Suma, resta, multiplica, divide o simplifica fracciones y números mixtos. Consulta el resultado exacto, su equivalente decimal y los pasos del cálculo.",
+      },
+      fr: {
+        name: "Calculatrice de fractions",
+        description:
+          "Additionnez, soustrayez, multipliez, divisez ou simplifiez des fractions et des nombres mixtes. Affichez le résultat exact, sa valeur décimale et le détail du calcul.",
+      },
+      he: {
+        name: "מחשבון שברים",
+        description:
+          "חברו, חסרו, הכפילו, חלקו או צמצמו שברים ומספרים מעורבים. ראו את התוצאה המדויקת, הערך העשרוני ושלבי החישוב.",
+      },
+      hi: {
+        name: "भिन्न कैलकुलेटर",
+        description:
+          "भिन्नों और मिश्र भिन्नों को जोड़ें, घटाएँ, गुणा या भाग करें, या सरल रूप में लिखें। सटीक नतीजा, उसका दशमलव रूप और गणना के चरण देखें।",
+      },
+      id: {
+        name: "Kalkulator Pecahan",
+        description:
+          "Tambah, kurangi, kalikan, bagi, atau sederhanakan pecahan dan pecahan campuran. Lihat hasil eksak, bentuk desimalnya, dan langkah perhitungannya.",
+      },
+      it: {
+        name: "Calcolatrice per frazioni",
+        description:
+          "Somma, sottrai, moltiplica, dividi o semplifica frazioni e numeri misti. Visualizza il risultato esatto, l’equivalente decimale e i passaggi.",
+      },
+      ja: {
+        name: "分数計算機",
+        description:
+          "分数や帯分数の足し算、引き算、掛け算、割り算、約分ができます。正確な分数の答えと小数、計算過程を確認できます。",
+      },
+      ko: {
+        name: "분수 계산기",
+        description:
+          "분수와 대분수를 더하고, 빼고, 곱하고, 나누거나 약분하세요. 정확한 결과와 소수 값, 계산 과정을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pecahan",
+        description:
+          "Tambah, tolak, darab, bahagi atau permudahkan pecahan dan nombor bercampur. Lihat jawapan tepat, nilai dalam bentuk perpuluhan dan langkah pengiraan.",
+      },
+      nl: {
+        name: "Breukencalculator",
+        description:
+          "Tel breuken en gemengde getallen op, trek ze af, vermenigvuldig ze, deel ze of vereenvoudig ze. Bekijk de exacte uitkomst, de decimale vorm en de rekenstappen.",
+      },
+      no: {
+        name: "Brøkkalkulator",
+        description:
+          "Legg sammen, trekk fra, gang, del og forkort brøker og blandede tall. Se det nøyaktige svaret, desimaltallet og utregningen trinn for trinn.",
+      },
+      pl: {
+        name: "Kalkulator ułamków",
+        description:
+          "Dodawaj, odejmuj, mnóż, dziel i skracaj ułamki oraz liczby mieszane. Sprawdź dokładny wynik, jego zapis dziesiętny i kolejne kroki obliczeń.",
+      },
+      pt: {
+        name: "Calculadora de frações",
+        description:
+          "Some, subtraia, multiplique, divida ou simplifique frações e números mistos. Veja o resultado exato, o equivalente decimal e o passo a passo.",
+      },
+      ru: {
+        name: "Калькулятор дробей",
+        description:
+          "Складывайте, вычитайте, умножайте, делите и сокращайте дроби и смешанные числа. Смотрите точный ответ, его десятичную запись и ход вычислений.",
+      },
+      sv: {
+        name: "Bråkkalkylator",
+        description:
+          "Addera, subtrahera, multiplicera, dividera och förkorta bråk och tal i blandad form. Se det exakta svaret, decimalformen och uträkningen steg för steg.",
+      },
+      th: {
+        name: "เครื่องคำนวณเศษส่วน",
+        description:
+          "บวก ลบ คูณ หาร และย่อเศษส่วนหรือจำนวนคละ ดูคำตอบที่แน่นอน ค่าทศนิยม และวิธีทำทีละขั้น",
+      },
+      tr: {
+        name: "Kesir Hesaplayıcı",
+        description:
+          "Kesirleri ve tam sayılı kesirleri toplayın, çıkarın, çarpın, bölün veya sadeleştirin. Tam sonucu, ondalık karşılığını ve işlem adımlarını görün.",
+      },
+      vi: {
+        name: "Máy tính phân số",
+        description:
+          "Cộng, trừ, nhân, chia và rút gọn phân số hoặc hỗn số. Xem kết quả chính xác, dạng thập phân và các bước tính.",
+      },
+      "zh-CN": {
+        name: "分数计算器",
+        description:
+          "分数和带分数的加、减、乘、除与约分。查看精确结果、对应小数和计算步骤。",
+      },
+      "zh-TW": {
+        name: "分數計算機",
+        description:
+          "計算分數與帶分數的加減乘除或約分。查看精確結果、對應小數及計算步驟。",
+      },
+    },
+  },
+  {
     slug: "gamepad-tester",
     category: "misc",
     icon: "gamepad-2",

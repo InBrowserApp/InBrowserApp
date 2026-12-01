@@ -929,6 +929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Kalkulator Pecahan",
+    slug: "fraction-calculator",
+  },
+  {
+    category: "misc",
     name: "Penguji Gamepad",
     slug: "gamepad-tester",
   },

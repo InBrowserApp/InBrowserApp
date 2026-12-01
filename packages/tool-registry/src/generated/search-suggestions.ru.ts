@@ -929,6 +929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Калькулятор дробей",
+    slug: "fraction-calculator",
+  },
+  {
+    category: "misc",
     name: "Тест геймпада",
     slug: "gamepad-tester",
   },

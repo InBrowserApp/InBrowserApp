@@ -929,6 +929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Kesir Hesaplayıcı",
+    slug: "fraction-calculator",
+  },
+  {
+    category: "misc",
     name: "Oyun Kumandası Testi",
     slug: "gamepad-tester",
   },

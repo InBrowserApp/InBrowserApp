@@ -192,6 +192,7 @@
     "@tool/fit-viewer": "workspace:*",
     "@tool/font-subset-generator": "workspace:*",
     "@tool/font-to-woff2": "workspace:*",
+    "@tool/fraction-calculator": "workspace:*",
     "@tool/gamepad-tester": "workspace:*",
     "@tool/gcode-viewer": "workspace:*",
     "@tool/geojson-simplifier": "workspace:*",
