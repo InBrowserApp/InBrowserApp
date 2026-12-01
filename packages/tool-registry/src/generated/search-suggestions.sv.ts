@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pgp-key-generator",
   },
   {
+    category: "image",
+    name: "Skapa en kontaktkarta",
+    slug: "photo-contact-sheet-generator",
+  },
+  {
     category: "geo",
     name: "GPS-karta för foton",
     slug: "photo-gps-map",

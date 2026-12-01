@@ -1,10 +1,8 @@
 import {
   canvasBlob,
-  loadImageSource,
+  loadStillPhotoSource,
   type LoadedImageSource,
 } from "@workspace/raster-image/browser-canvas"
-import { detectImage } from "@workspace/raster-image/detect"
-import { readChunkType } from "@workspace/raster-image/png-chunks"
 
 import type { VisionType } from "./core/matrices"
 import { simulate } from "./core/simulation"
@@ -34,30 +32,8 @@ function makeCanvas(width: number, height: number) {
   return { canvas, context }
 }
 
-async function checkImage(file: File) {
-  const data = await file.arrayBuffer()
-  const bytes = new Uint8Array(data)
-  const image = detectImage(bytes)
-  const animatedWebp =
-    image.format === "WEBP" &&
-    bytes.length >= 21 &&
-    readChunkType(new DataView(data), 12) === "VP8X" &&
-    (bytes[20]! & 2) !== 0
-
-  if (
-    (image.format !== "PNG" &&
-      image.format !== "JPEG" &&
-      image.format !== "WEBP") ||
-    image.poster ||
-    animatedWebp
-  ) {
-    throw new Error("Unsupported source format")
-  }
-}
-
 async function openImage(file: File): Promise<OpenImage> {
-  await checkImage(file)
-  const source = await loadImageSource(file)
+  const source = await loadStillPhotoSource(file)
   try {
     const scale = Math.min(
       1,

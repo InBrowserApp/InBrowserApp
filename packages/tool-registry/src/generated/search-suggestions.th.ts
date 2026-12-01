@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pgp-key-generator",
   },
   {
+    category: "image",
+    name: "สร้างแผ่นรวมภาพขนาดย่อ",
+    slug: "photo-contact-sheet-generator",
+  },
+  {
     category: "geo",
     name: "แผนที่ GPS ของรูปภาพ",
     slug: "photo-gps-map",
