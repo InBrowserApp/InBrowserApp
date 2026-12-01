@@ -1,0 +1,23 @@
+{
+  "chooseFile": "GeoJSON-bestanden openen",
+  "changeFile": "Andere bestanden kiezen",
+  "dropHint": "of sleep ze hierheen",
+  "privacy": "Je bestanden blijven in je browser.",
+  "example": "Voorbeeldbestanden proberen",
+  "batch": "GeoJSON-bestanden",
+  "source": "Broncoördinatenstelsel",
+  "sourcePlaceholder": "Stelsel uit bestand of WGS 84",
+  "sourceHint": "Laat dit veld leeg om het coördinatenstelsel uit elk bestand te lezen. Zonder die informatie geldt WGS 84.",
+  "target": "Doelcoördinatenstelsel",
+  "targetHint": "Voer een ondersteunde EPSG-code, PROJ-tekenreeks of WKT-definitie in.",
+  "reproject": "Bestanden herprojecteren",
+  "working": "Bestanden herprojecteren…",
+  "results": "Resultaten",
+  "download": "GeoJSON downloaden",
+  "zip": "ZIP downloaden",
+  "invalidFile": "Kies een geldig GeoJSON-bestand.",
+  "sourceError": "Kan het broncoördinatenstelsel niet lezen. Voer een ondersteund stelsel in bij ‘Broncoördinatenstelsel’.",
+  "targetError": "Voer een ondersteund doelcoördinatenstelsel in.",
+  "conversionError": "Sommige coördinaten konden niet worden getransformeerd. Controleer het bron- en doelcoördinatenstelsel.",
+  "batchError": "Kan de bestanden niet verwerken. Probeer het opnieuw."
+}

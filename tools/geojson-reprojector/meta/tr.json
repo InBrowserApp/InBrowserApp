@@ -1,0 +1,4 @@
+{
+  "name": "Toplu GeoJSON Projeksiyon Dönüştürücü",
+  "description": "Birden fazla GeoJSON dosyasının projeksiyonunu tarayıcıda değiştirin. Kaynak ve hedef koordinat sistemlerini seçip sonuçları tek tek veya bir ZIP dosyası olarak indirin."
+}

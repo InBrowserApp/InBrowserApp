@@ -1,0 +1,4 @@
+{
+  "name": "Reprojection GeoJSON par lot",
+  "description": "Reprojetez plusieurs fichiers GeoJSON dans votre navigateur. Choisissez les systèmes de coordonnées source et cible, puis téléchargez les résultats séparément ou dans une archive ZIP."
+}

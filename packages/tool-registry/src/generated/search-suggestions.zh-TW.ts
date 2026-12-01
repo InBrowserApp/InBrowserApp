@@ -959,6 +959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoJSON 批次重投影",
+    slug: "geojson-reprojector",
+  },
+  {
+    category: "geo",
     name: "GeoJSON 幾何簡化",
     slug: "geojson-simplifier",
   },

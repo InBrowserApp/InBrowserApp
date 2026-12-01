@@ -959,6 +959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Unjuran Semula GeoJSON secara Berkelompok",
+    slug: "geojson-reprojector",
+  },
+  {
+    category: "geo",
     name: "Pemudah GeoJSON",
     slug: "geojson-simplifier",
   },

@@ -959,6 +959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Chuyển hệ tọa độ GeoJSON hàng loạt",
+    slug: "geojson-reprojector",
+  },
+  {
+    category: "geo",
     name: "Đơn giản hóa GeoJSON",
     slug: "geojson-simplifier",
   },

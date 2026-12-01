@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Buka berkas GeoJSON",
+  "changeFile": "Ganti berkas",
+  "dropHint": "atau seret berkas ke sini",
+  "privacy": "Berkas tetap di browser Anda.",
+  "example": "Coba kumpulan berkas contoh",
+  "batch": "Kumpulan berkas GeoJSON",
+  "source": "CRS asal",
+  "sourcePlaceholder": "Gunakan CRS berkas atau WGS 84",
+  "sourceHint": "Kosongkan untuk memakai CRS masing-masing berkas. Berkas tanpa CRS memakai WGS 84.",
+  "target": "CRS tujuan",
+  "targetHint": "Masukkan kode EPSG, string PROJ, atau definisi WKT yang didukung.",
+  "reproject": "Proyeksikan ulang berkas",
+  "working": "Memproyeksikan ulang berkas…",
+  "results": "Hasil",
+  "download": "Unduh GeoJSON",
+  "zip": "Unduh ZIP",
+  "invalidFile": "Pilih berkas GeoJSON yang valid.",
+  "sourceError": "CRS asal tidak dapat dibaca. Masukkan sistem yang didukung di kolom “CRS asal”.",
+  "targetError": "Masukkan CRS tujuan yang didukung.",
+  "conversionError": "Sebagian koordinat tidak dapat ditransformasi. Periksa CRS asal dan tujuan.",
+  "batchError": "Kumpulan berkas tidak dapat diproses. Coba lagi."
+}

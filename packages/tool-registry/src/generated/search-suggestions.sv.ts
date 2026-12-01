@@ -959,6 +959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Projicera om flera GeoJSON-filer",
+    slug: "geojson-reprojector",
+  },
+  {
+    category: "geo",
     name: "Förenkla GeoJSON",
     slug: "geojson-simplifier",
   },

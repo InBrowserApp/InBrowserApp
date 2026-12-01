@@ -1,0 +1,23 @@
+{
+  "chooseFile": "開啟 GeoJSON 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖放到這裡",
+  "privacy": "檔案不會離開你的瀏覽器。",
+  "example": "試用批次範例",
+  "batch": "GeoJSON 批次",
+  "source": "來源座標參考系統",
+  "sourcePlaceholder": "使用檔案中的座標參考系統或 WGS 84",
+  "sourceHint": "留白以讀取各檔案的座標參考系統。未宣告的檔案使用 WGS 84。",
+  "target": "目標座標參考系統",
+  "targetHint": "輸入支援的 EPSG 代碼、PROJ 字串或 WKT 定義。",
+  "reproject": "重投影檔案",
+  "working": "正在重投影檔案…",
+  "results": "結果",
+  "download": "下載 GeoJSON",
+  "zip": "下載 ZIP",
+  "invalidFile": "請選擇有效的 GeoJSON 檔案。",
+  "sourceError": "無法讀取來源座標參考系統。請在來源座標參考系統輸入支援的定義。",
+  "targetError": "請輸入支援的目標座標參考系統。",
+  "conversionError": "部分座標無法轉換。請檢查來源和目標座標參考系統。",
+  "batchError": "無法處理此批次。請再試一次。"
+}

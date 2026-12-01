@@ -959,6 +959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "إعادة إسقاط ملفات GeoJSON دفعةً واحدة",
+    slug: "geojson-reprojector",
+  },
+  {
+    category: "geo",
     name: "أداة تبسيط GeoJSON",
     slug: "geojson-simplifier",
   },

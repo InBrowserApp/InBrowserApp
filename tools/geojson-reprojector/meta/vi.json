@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển hệ tọa độ GeoJSON hàng loạt",
+  "description": "Chuyển hệ tọa độ cho nhiều tệp GeoJSON trong trình duyệt. Chọn hệ tọa độ nguồn và đích, rồi tải từng kết quả hoặc một tệp ZIP."
+}

@@ -198,6 +198,7 @@
     "@tool/gamepad-tester": "workspace:*",
     "@tool/gcode-viewer": "workspace:*",
     "@tool/geojson-geometry-editor": "workspace:*",
+    "@tool/geojson-reprojector": "workspace:*",
     "@tool/geojson-simplifier": "workspace:*",
     "@tool/geojson-validator": "workspace:*",
     "@tool/geojson-viewer": "workspace:*",

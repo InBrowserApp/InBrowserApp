@@ -1,0 +1,23 @@
+{
+  "chooseFile": "打开 GeoJSON 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到这里",
+  "privacy": "文件不会离开你的浏览器。",
+  "example": "试用批处理示例",
+  "batch": "GeoJSON 批次",
+  "source": "源坐标参考系统",
+  "sourcePlaceholder": "使用文件中的坐标参考系统或 WGS 84",
+  "sourceHint": "留空以读取每个文件的坐标参考系统。未声明的文件使用 WGS 84。",
+  "target": "目标坐标参考系统",
+  "targetHint": "输入受支持的 EPSG 代码、PROJ 字符串或 WKT 定义。",
+  "reproject": "重投影文件",
+  "working": "正在重投影文件…",
+  "results": "结果",
+  "download": "下载 GeoJSON",
+  "zip": "下载 ZIP",
+  "invalidFile": "请选择有效的 GeoJSON 文件。",
+  "sourceError": "无法读取源坐标参考系统。请在源坐标参考系统中输入受支持的定义。",
+  "targetError": "请输入受支持的目标坐标参考系统。",
+  "conversionError": "部分坐标无法转换。请检查源和目标坐标参考系统。",
+  "batchError": "无法处理此批次。请重试。"
+}

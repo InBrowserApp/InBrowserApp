@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Ouvrir des fichiers GeoJSON",
+  "changeFile": "Changer de fichiers",
+  "dropHint": "ou déposez-les ici",
+  "privacy": "Vos fichiers restent dans votre navigateur.",
+  "example": "Essayer un lot d’exemple",
+  "batch": "Lot de fichiers GeoJSON",
+  "source": "SCR source",
+  "sourcePlaceholder": "Utiliser le SCR du fichier ou WGS 84",
+  "sourceHint": "Laissez ce champ vide pour utiliser le SCR déclaré dans chaque fichier. WGS 84 est utilisé par défaut.",
+  "target": "SCR cible",
+  "targetHint": "Saisissez un code EPSG, une chaîne PROJ ou une définition WKT pris en charge.",
+  "reproject": "Reprojeter les fichiers",
+  "working": "Reprojection des fichiers…",
+  "results": "Résultats",
+  "download": "Télécharger le GeoJSON",
+  "zip": "Télécharger le ZIP",
+  "invalidFile": "Choisissez un fichier GeoJSON valide.",
+  "sourceError": "Le SCR source n’a pas pu être lu. Saisissez un SCR pris en charge dans le champ SCR source.",
+  "targetError": "Saisissez un SCR cible pris en charge.",
+  "conversionError": "Certaines coordonnées n’ont pas pu être transformées. Vérifiez les SCR source et cible.",
+  "batchError": "Impossible de traiter le lot. Réessayez."
+}

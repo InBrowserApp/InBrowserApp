@@ -242,6 +242,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gamepad-tester": () => import("@tool/gamepad-tester/page"),
   "gcode-viewer": () => import("@tool/gcode-viewer/page"),
   "geojson-geometry-editor": () => import("@tool/geojson-geometry-editor/page"),
+  "geojson-reprojector": () => import("@tool/geojson-reprojector/page"),
   "geojson-simplifier": () => import("@tool/geojson-simplifier/page"),
   "geojson-validator": () => import("@tool/geojson-validator/page"),
   "geojson-viewer": () => import("@tool/geojson-viewer/page"),
