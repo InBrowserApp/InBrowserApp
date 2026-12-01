@@ -26,14 +26,14 @@ export type Shape = {
   parameter?: number
 }
 
-export type Line = {
+type Line = {
   type: "line"
   start: Point
   vector: Point
   range: [number, number]
 }
-export type Circle = { type: "circle"; center: Point; radius: number }
-export type Curve = Line | Circle
+type Circle = { type: "circle"; center: Point; radius: number }
+type Curve = Line | Circle
 export type Geometry =
   | Curve
   | { type: "point"; position: Point }
@@ -41,10 +41,10 @@ export type Geometry =
   | { type: "measure"; position: Point; value: number; unit: string }
 
 const epsilon = 1e-8
-export const add = (a: Point, b: Point) => ({ x: a.x + b.x, y: a.y + b.y })
-export const subtract = (a: Point, b: Point) => ({ x: a.x - b.x, y: a.y - b.y })
-export const scale = (a: Point, n: number) => ({ x: a.x * n, y: a.y * n })
-export const length = (a: Point) => Math.hypot(a.x, a.y)
+const add = (a: Point, b: Point) => ({ x: a.x + b.x, y: a.y + b.y })
+const subtract = (a: Point, b: Point) => ({ x: a.x - b.x, y: a.y - b.y })
+const scale = (a: Point, n: number) => ({ x: a.x * n, y: a.y * n })
+const length = (a: Point) => Math.hypot(a.x, a.y)
 const dot = (a: Point, b: Point) => a.x * b.x + a.y * b.y
 const cross = (a: Point, b: Point) => a.x * b.y - a.y * b.x
 const rotate = (a: Point) => ({ x: -a.y, y: a.x })
