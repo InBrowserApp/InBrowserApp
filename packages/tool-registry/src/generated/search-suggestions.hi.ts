@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "misc",
+    name: "बिजली खर्च कैलकुलेटर",
+    slug: "electricity-cost-calculator",
+  },
+  {
     category: "document",
     name: "ईमेल अटैचमेंट निकालने का टूल",
     slug: "email-attachment-extractor",

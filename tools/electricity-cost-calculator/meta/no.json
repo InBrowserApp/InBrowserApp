@@ -1,0 +1,4 @@
+{
+  "name": "Beregn strømkostnaden",
+  "description": "Anslå strømkostnaden for et apparat ut fra effekt og brukstid, eller beregn strømregningen med kjent forbruk i kWh, strømpris og fastbeløp."
+}

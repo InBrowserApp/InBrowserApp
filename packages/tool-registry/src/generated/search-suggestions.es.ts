@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "misc",
+    name: "Calculadora del coste de la electricidad",
+    slug: "electricity-cost-calculator",
+  },
+  {
     category: "document",
     name: "Extractor de adjuntos de correo electrónico",
     slug: "email-attachment-extractor",

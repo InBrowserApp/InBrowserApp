@@ -149,6 +149,7 @@ export {
   Unlink2,
   Redo2,
   X,
+  Zap,
   ZoomIn,
   ZoomOut,
 } from "lucide-react"

@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "misc",
+    name: "Elektrik Maliyeti Hesaplayıcı",
+    slug: "electricity-cost-calculator",
+  },
+  {
     category: "document",
     name: "E-posta Eki Çıkarıcı",
     slug: "email-attachment-extractor",

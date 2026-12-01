@@ -1,0 +1,4 @@
+{
+  "name": "Elektrik Maliyeti Hesaplayıcı",
+  "description": "Cihazın gücünden, kullanım saatlerinden ve gün sayısından elektrik maliyetini hesaplayın. Bilinen kWh tüketimini, birim fiyatı ve sabit ücreti girerek fatura tutarını tahmin edin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kosztów prądu",
+  "description": "Oszacuj koszt pracy urządzenia na podstawie mocy i czasu. Oblicz przybliżony rachunek za prąd z podanego zużycia w kWh, stawki i opłaty stałej."
+}

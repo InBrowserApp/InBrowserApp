@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du coût de l’électricité",
+  "description": "Estimez le coût d’utilisation d’un appareil à partir de sa puissance, des heures et des jours d’utilisation. Estimez aussi votre facture d’électricité à partir des kWh consommés, du prix du kWh et des frais fixes."
+}

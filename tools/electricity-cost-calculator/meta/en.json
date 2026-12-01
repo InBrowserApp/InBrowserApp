@@ -1,0 +1,4 @@
+{
+  "name": "Electricity Cost Calculator",
+  "description": "Estimate appliance running costs from watts, hours, and days, or calculate an electricity bill estimate from known kWh usage, your rate, and a fixed charge."
+}

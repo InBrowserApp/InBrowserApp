@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "misc",
+    name: "전기 사용 비용 계산기",
+    slug: "electricity-cost-calculator",
+  },
+  {
     category: "document",
     name: "이메일 첨부 파일 추출기",
     slug: "email-attachment-extractor",
