@@ -1,0 +1,4 @@
+{
+  "name": "Comparer les autorisations APK",
+  "description": "Comparez les autorisations Android de deux fichiers APK. Consultez les ajouts et suppressions, les modifications des limites SDK et attributs, ainsi que le package et la version de chaque application."
+}

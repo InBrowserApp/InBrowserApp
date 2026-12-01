@@ -3,10 +3,13 @@ import { readFileSync } from "node:fs"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { openArchive } from "@workspace/archive/archive"
 import { afterAll, afterEach, beforeAll, expect, test, vi } from "vitest"
-import { decodeBinaryXml } from "./binary-xml"
+import { decodeBinaryXml } from "@workspace/android-manifest/binary-xml"
 import Client from "./client"
 import m from "./messages/en.json"
-import { openManifest, readManifestBytes } from "./read"
+import {
+  openManifest,
+  readManifestBytes,
+} from "@workspace/android-manifest/read"
 
 const android = "http://schemas.android.com/apk/res/android"
 const apk = readFileSync("tools/apk-manifest-viewer/fixtures/trail-notes.apk")
@@ -112,6 +115,23 @@ test("reads text XML, de-duplicates declared permissions and normalizes UTF-16 d
   expect(() =>
     readManifestBytes(new TextEncoder().encode("<example/>"))
   ).toThrow("Missing manifest element")
+})
+
+test("normalizes a spaced XML declaration and preserves stylesheet instructions", () => {
+  const declaration =
+    "<?xml \tversion='1.0'\nencoding \t= 'UTF-16' standalone='yes'?>"
+  const stylesheet = "<?xml-stylesheet encoding='UTF-16' href='manifest.xsl'?>"
+  const manifest = '<manifest package="example.text"/>'
+  const input = Buffer.from(
+    `\uFEFF${declaration}${stylesheet}${manifest}`,
+    "utf16le"
+  )
+  expect(readManifestBytes(input).xml).toBe(
+    declaration.replace("'UTF-16'", '"utf-8"') + stylesheet + manifest
+  )
+  expect(
+    readManifestBytes(new TextEncoder().encode(stylesheet + manifest)).xml
+  ).toBe(stylesheet + manifest)
 })
 
 test("rejects truncated binary XML and invalid chunk/attribute boundaries", async () => {

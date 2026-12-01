@@ -27,6 +27,7 @@
     "@tool/animated-webp-to-apng-converter": "workspace:*",
     "@tool/animated-webp-to-gif-converter": "workspace:*",
     "@tool/apk-manifest-viewer": "workspace:*",
+    "@tool/apk-permission-comparison": "workspace:*",
     "@tool/apng-maker": "workspace:*",
     "@tool/apng-to-animated-webp-converter": "workspace:*",
     "@tool/apng-to-gif-converter": "workspace:*",

@@ -19,7 +19,7 @@ import {
   TabsTrigger,
 } from "@workspace/ui/components/ui/tabs"
 import { FileCog, FileText, Folder, List } from "@workspace/ui/icons"
-import type { openManifest } from "./read"
+import type { openManifest } from "@workspace/android-manifest/read"
 import type English from "./messages/en.json"
 import sample from "./fixtures/trail-notes.apk?url&inline"
 
@@ -42,7 +42,7 @@ export default function Client({
   useEffect(() => {
     if (!file) return
     let obsolete = false
-    void import("./read")
+    void import("@workspace/android-manifest/read")
       .then(({ openManifest }) => openManifest(file))
       .then((output) => {
         if (obsolete) return

@@ -31,6 +31,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "animated-webp-to-gif-converter": () =>
     import("@tool/animated-webp-to-gif-converter/page"),
   "apk-manifest-viewer": () => import("@tool/apk-manifest-viewer/page"),
+  "apk-permission-comparison": () =>
+    import("@tool/apk-permission-comparison/page"),
   "apng-maker": () => import("@tool/apng-maker/page"),
   "apng-to-animated-webp-converter": () =>
     import("@tool/apng-to-animated-webp-converter/page"),

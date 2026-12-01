@@ -1842,6 +1842,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "apk-permission-comparison",
+    language: "ar",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "de",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "en",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "es",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "fr",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "he",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "hi",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "id",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "it",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "ja",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "ko",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "ms",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "nl",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "no",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "pl",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "pt",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "ru",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "sv",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "th",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "tr",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "vi",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "zh-CN",
+  },
+  {
+    slug: "apk-permission-comparison",
+    language: "zh-TW",
+  },
+  {
     slug: "apng-maker",
     language: "ar",
   },
