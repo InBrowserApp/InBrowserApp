@@ -14,7 +14,7 @@
   "loadingSound": "正在加载钢琴音色…",
   "soundError": "无法加载钢琴音色。请按琴键重试。",
   "tempo": "速度（BPM）",
-  "metronome": "节拍器",
+  "metronome": "录制时播放节拍",
   "record": "录制",
   "stopRecording": "停止录制",
   "recording": "正在录制…",

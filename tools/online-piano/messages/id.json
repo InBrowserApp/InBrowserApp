@@ -14,7 +14,7 @@
   "loadingSound": "Memuat bunyi piano…",
   "soundError": "Bunyi piano tidak dapat dimuat. Tekan tuts untuk mencoba lagi.",
   "tempo": "Tempo (BPM)",
-  "metronome": "Metronom",
+  "metronome": "Bunyi metronom saat merekam",
   "record": "Mulai rekam",
   "stopRecording": "Hentikan rekaman",
   "recording": "Sedang merekam permainan…",

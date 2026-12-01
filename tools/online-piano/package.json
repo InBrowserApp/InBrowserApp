@@ -3,6 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
+  "scripts": {
+    "generate:samples": "node assets/generate.mjs"
+  },
   "exports": {
     "./manifest": "./manifest.ts",
     "./page": "./index.astro"

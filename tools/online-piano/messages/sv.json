@@ -14,7 +14,7 @@
   "loadingSound": "Laddar pianoljud …",
   "soundError": "Det gick inte att ladda pianoljuden. Tryck på en tangent för att försöka igen.",
   "tempo": "Tempo (BPM)",
-  "metronome": "Metronom",
+  "metronome": "Metronom vid inspelning",
   "record": "Spela in",
   "stopRecording": "Stoppa inspelningen",
   "recording": "Spelar in …",

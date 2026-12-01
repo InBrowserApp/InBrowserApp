@@ -2,13 +2,13 @@ import { writeMidi, type MidiEvent } from "midi-file"
 
 export type Sound = "grand" | "electric"
 
-export type KeyEvent = {
+type KeyEvent = {
   type: "key"
   time: number
   note: number
   velocity: number
 }
-export type PedalEvent = { type: "pedal"; time: number; down: boolean }
+type PedalEvent = { type: "pedal"; time: number; down: boolean }
 export type PerformanceEvent = KeyEvent | PedalEvent
 
 export type Take = {
@@ -94,5 +94,7 @@ export function readMidiKey(data: Uint8Array) {
   }
   if (kind === 0xb0 && note === 64)
     return { type: "pedal" as const, down: velocity >= 64 }
+  if (kind === 0xb0 && note === 123)
+    return { type: "allNotesOff" as const, prefix: `midi:${status & 0x0f}:` }
   return null
 }

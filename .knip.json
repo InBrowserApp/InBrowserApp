@@ -13,6 +13,9 @@
     },
     "tools/bip39-mnemonic-generator": {
       "ignoreDependencies": ["buffer"]
+    },
+    "tools/online-piano": {
+      "ignoreBinaries": ["ffmpeg"]
     }
   }
 }

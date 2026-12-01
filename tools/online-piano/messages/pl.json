@@ -14,7 +14,7 @@
   "loadingSound": "Wczytywanie brzmień pianina…",
   "soundError": "Nie udało się wczytać brzmień pianina. Naciśnij klawisz, aby spróbować ponownie.",
   "tempo": "Tempo (BPM)",
-  "metronome": "Metronom",
+  "metronome": "Metronom podczas nagrania",
   "record": "Nagraj",
   "stopRecording": "Zatrzymaj nagrywanie",
   "recording": "Nagrywanie…",

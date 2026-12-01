@@ -46,6 +46,7 @@ it("decodes note-on, note-off, zero velocity and sustain from MIDI input", () =>
   })
   expect(send(0xb0, 64, 127)).toEqual({ type: "pedal", down: true })
   expect(send(0xb0, 64, 63)).toEqual({ type: "pedal", down: false })
+  expect(send(0xb3, 123, 0)).toEqual({ type: "allNotesOff", prefix: "midi:3:" })
   for (const bytes of [
     [],
     [0x90],

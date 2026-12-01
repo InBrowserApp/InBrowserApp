@@ -43,10 +43,11 @@ export class PianoSession {
 
   release(id: string) {
     const key = this.keys.get(id)
-    if (!key) return
+    if (!key) return false
     this.keys.delete(id)
     if (!this.activeNotes.has(key.note))
       this.dispatch({ type: "key", note: key.note, velocity: 0 })
+    return true
   }
 
   releaseSource(prefix: string) {

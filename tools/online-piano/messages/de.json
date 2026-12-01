@@ -14,7 +14,7 @@
   "loadingSound": "Klavierklänge werden geladen…",
   "soundError": "Klavierklänge konnten nicht geladen werden. Drücke eine Taste, um es erneut zu versuchen.",
   "tempo": "Tempo (BPM)",
-  "metronome": "Metronom",
+  "metronome": "Metronom bei Aufnahme",
   "record": "Aufnehmen",
   "stopRecording": "Aufnahme beenden",
   "recording": "Aufnahme läuft…",

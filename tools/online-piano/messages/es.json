@@ -14,7 +14,7 @@
   "loadingSound": "Cargando los sonidos de piano…",
   "soundError": "No se pudieron cargar los sonidos del piano. Pulsa una tecla para intentarlo de nuevo.",
   "tempo": "Tempo (BPM)",
-  "metronome": "Metrónomo",
+  "metronome": "Metrónomo al grabar",
   "record": "Grabar",
   "stopRecording": "Detener grabación",
   "recording": "Grabando…",

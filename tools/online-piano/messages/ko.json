@@ -14,7 +14,7 @@
   "loadingSound": "피아노 음색 불러오는 중…",
   "soundError": "피아노 음색을 불러올 수 없습니다. 건반을 눌러 다시 시도하세요.",
   "tempo": "템포(BPM)",
-  "metronome": "메트로놈",
+  "metronome": "기록 중 메트로놈 소리",
   "record": "연주 기록 시작",
   "stopRecording": "기록 중지",
   "recording": "연주 기록 중…",

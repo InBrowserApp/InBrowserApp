@@ -5,38 +5,38 @@ const samples = {
   electric: new URL("./assets/electric.mp3", import.meta.url).href,
 }
 const sampleLength = 3
-const banks = new Map<Sound, Promise<AudioBuffer>>()
-const decoded = new Map<Sound, AudioBuffer>()
+const banks = new Map<Sound, AudioBuffer | Promise<AudioBuffer>>()
 
 export function loadSound(sound: Sound) {
-  let bank = banks.get(sound)
-  if (!bank) {
-    bank = (async () => {
-      const response = await fetch(samples[sound])
-      if (!response.ok) throw new Error("Piano sample download failed")
-      const decoder = new OfflineAudioContext(1, 1, 32_000)
-      const buffer = await decoder.decodeAudioData(await response.arrayBuffer())
-      decoded.set(sound, buffer)
-      return buffer
-    })().catch((error: unknown) => {
-      banks.delete(sound)
-      throw error
-    })
-    banks.set(sound, bank)
-  }
-  return bank
+  const bank = banks.get(sound)
+  if (bank) return Promise.resolve(bank)
+
+  const pending = (async () => {
+    const response = await fetch(samples[sound])
+    if (!response.ok) throw new Error("Piano sample download failed")
+    const decoder = new OfflineAudioContext(1, 1, 32_000)
+    const buffer = await decoder.decodeAudioData(await response.arrayBuffer())
+    banks.set(sound, buffer)
+    return buffer
+  })().catch((error: unknown) => {
+    banks.delete(sound)
+    throw error
+  })
+  banks.set(sound, pending)
+  return pending
 }
 
 type Release = (time: number, immediate?: boolean) => void
 
 function playSample(
-  context: AudioContext,
+  output: AudioNode,
   bank: AudioBuffer,
   note: number,
   velocity: number,
   start: number,
   onEnd: () => void
 ): Release {
+  const context = output.context
   const index = Math.max(0, Math.min(13, Math.round((note - 24) / 6)))
   const root = 24 + index * 6
   const source = context.createBufferSource()
@@ -44,8 +44,8 @@ function playSample(
   source.buffer = bank
   source.playbackRate.value = 2 ** ((note - root) / 12)
   envelope.gain.setValueAtTime(0, start)
-  envelope.gain.linearRampToValueAtTime((velocity / 127) * 0.55, start + 0.004)
-  source.connect(envelope).connect(context.destination)
+  envelope.gain.linearRampToValueAtTime((velocity / 127) * 0.5, start + 0.004)
+  source.connect(envelope).connect(output)
   source.onended = () => {
     source.disconnect()
     envelope.disconnect()
@@ -105,8 +105,16 @@ export function openPianoAudio(
   onSoundStatus: (state: "loadingSound" | "soundError" | undefined) => void
 ) {
   const context = new AudioContext()
+  const output = context.createDynamicsCompressor()
+  output.threshold.value = -8
+  output.knee.value = 6
+  output.ratio.value = 12
+  output.attack.value = 0.001
+  output.release.value = 0.12
+  output.connect(context.destination)
+
   let sound: Sound = "grand"
-  let loading = 0
+  let lastNoteRequest = 0
   let generation = 0
 
   function resume() {
@@ -114,12 +122,13 @@ export function openPianoAudio(
   }
 
   const live = voices((note, velocity) => {
-    const warmed = decoded.get(sound)
-    if (warmed && context.state === "running") {
+    const request = ++lastNoteRequest
+    const bank = banks.get(sound)
+    if (bank && !(bank instanceof Promise) && context.state === "running") {
       onSoundStatus(undefined)
       return playSample(
-        context,
-        warmed,
+        output,
+        bank,
         note,
         velocity,
         context.currentTime,
@@ -129,20 +138,24 @@ export function openPianoAudio(
     let release: Release | undefined
     let released = false
     let cancelled = false
-    const request = ++loading
     const started = generation
     onSoundStatus("loadingSound")
     void Promise.all([resume(), loadSound(sound)])
       .then(([, bank]) => {
-        if (request === loading) onSoundStatus(undefined)
-        if (cancelled || started !== generation || context.state === "closed")
+        if (request === lastNoteRequest) onSoundStatus(undefined)
+        if (
+          cancelled ||
+          started !== generation ||
+          (released && request !== lastNoteRequest) ||
+          context.state === "closed"
+        )
           return
         const time = context.currentTime
-        release = playSample(context, bank, note, velocity, time, () => {})
+        release = playSample(output, bank, note, velocity, time, () => {})
         if (released) release(time + 0.06)
       })
       .catch(() => {
-        if (request === loading) onSoundStatus("soundError")
+        if (request === lastNoteRequest) onSoundStatus("soundError")
       })
     return (time, immediate) => {
       released = true
@@ -166,7 +179,7 @@ export function openPianoAudio(
         const playing = new Set<Release>()
         const start = context.currentTime + 0.025
         const player = voices((note, velocity, time) => {
-          const release = playSample(context, bank, note, velocity, time, () =>
+          const release = playSample(output, bank, note, velocity, time, () =>
             playing.delete(release)
           )
           playing.add(release)
@@ -185,7 +198,7 @@ export function openPianoAudio(
       oscillator.frequency.value = accent ? 1420 : 960
       envelope.gain.setValueAtTime(0.12, time)
       envelope.gain.exponentialRampToValueAtTime(0.001, time + 0.04)
-      oscillator.connect(envelope).connect(context.destination)
+      oscillator.connect(envelope).connect(output)
       oscillator.onended = () => {
         oscillator.disconnect()
         envelope.disconnect()
@@ -199,6 +212,7 @@ export function openPianoAudio(
       live.clear(context.currentTime)
     },
     close() {
+      lastNoteRequest++
       void context.close().catch(() => {})
     },
   }

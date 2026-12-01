@@ -14,7 +14,7 @@
   "loadingSound": "Laster pianolyder …",
   "soundError": "Kunne ikke laste pianolydene. Trykk på en tangent for å prøve igjen.",
   "tempo": "Tempo (BPM)",
-  "metronome": "Metronom",
+  "metronome": "Metronom under opptak",
   "record": "Ta opp",
   "stopRecording": "Stopp opptaket",
   "recording": "Tar opp …",

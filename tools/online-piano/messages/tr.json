@@ -14,7 +14,7 @@
   "loadingSound": "Piyano sesleri yükleniyor…",
   "soundError": "Piyano sesleri yüklenemedi. Tekrar denemek için bir tuşa basın.",
   "tempo": "Tempo (BPM)",
-  "metronome": "Metronom",
+  "metronome": "Kayıt sırasında metronom",
   "record": "Kaydet",
   "stopRecording": "Kaydı durdur",
   "recording": "Kayıt yapılıyor…",

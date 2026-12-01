@@ -52,7 +52,7 @@ vi.mock("@workspace/score-export/musicxml", () => ({
 vi.mock("@workspace/score-export", () => ({ exportScore: fake.pdf }))
 
 function button(name: string) {
-  return screen.getByRole("button", { name, exact: true })
+  return screen.getByRole("button", { name })
 }
 function key(key: string, code = `Key${key.toUpperCase()}`) {
   fireEvent.keyDown(window, { key, code })
@@ -197,6 +197,10 @@ it("uses hardware MIDI velocity and releases held notes on input disconnect", as
   receive(0xb0, 64, 127)
   receive(0x93, 72, 110)
   expect(button("C5 (K)").getAttribute("data-active")).toBe("true")
+  receive(0xb0, 123, 0)
+  expect(button("C5 (K)").getAttribute("data-active")).toBe("true")
+  receive(0xb3, 123, 0)
+  expect(button("C5 (K)").getAttribute("data-active")).toBe("false")
   receive(0x83, 72, 0)
   receive(0x93, 72, 107)
   act(() => {
@@ -251,6 +255,10 @@ it("plays a key activated by its accessible button and ignores text input shortc
   await waitFor(() =>
     expect(button("C4 (A)").getAttribute("data-active")).toBe("false")
   )
+  fireEvent.keyDown(window, { key: "a", code: "KeyA" })
+  expect(button("C4 (A)").getAttribute("data-active")).toBe("true")
+  fireEvent.keyUp(window, { key: "ф", code: "KeyA" })
+  expect(button("C4 (A)").getAttribute("data-active")).toBe("false")
 })
 
 it("plays through a dragged pointer, cancels when it leaves, and can re-enter", () => {

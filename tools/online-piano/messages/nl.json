@@ -14,7 +14,7 @@
   "loadingSound": "Pianoklanken worden geladen…",
   "soundError": "De pianoklanken konden niet worden geladen. Druk op een toets om het opnieuw te proberen.",
   "tempo": "Tempo (BPM)",
-  "metronome": "Metronoom",
+  "metronome": "Metronoom bij opname",
   "record": "Opnemen",
   "stopRecording": "Opname stoppen",
   "recording": "Opname loopt…",

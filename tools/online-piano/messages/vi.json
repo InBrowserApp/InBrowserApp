@@ -14,7 +14,7 @@
   "loadingSound": "Đang tải âm thanh piano…",
   "soundError": "Không tải được âm thanh piano. Nhấn một phím để thử lại.",
   "tempo": "Nhịp độ (BPM)",
-  "metronome": "Máy đếm nhịp",
+  "metronome": "Tiếng đếm nhịp khi ghi",
   "record": "Ghi phần chơi",
   "stopRecording": "Dừng ghi",
   "recording": "Đang ghi phần chơi…",

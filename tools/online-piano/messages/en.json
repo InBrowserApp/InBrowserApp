@@ -14,7 +14,7 @@
   "loadingSound": "Loading piano sounds…",
   "soundError": "Could not load piano sounds. Press a key to try again.",
   "tempo": "Tempo (BPM)",
-  "metronome": "Metronome",
+  "metronome": "Click while recording",
   "record": "Record",
   "stopRecording": "Stop recording",
   "recording": "Recording…",

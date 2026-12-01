@@ -16,12 +16,11 @@ import {
   Play,
   Plus,
   Square,
-  Usb,
 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { useMidiInput } from "@workspace/ui/lib/use-midi-input"
 import { writeTake, type Sound } from "./core/performance"
 import { PianoKeyboard } from "./keyboard"
+import { MidiControls } from "./midi-controls"
 import { ScoreResult, selectClass } from "./score-result"
 import { usePiano } from "./use-piano"
 
@@ -42,7 +41,6 @@ export default function OnlinePiano({
   const [metronome, setMetronome] = useState(false)
   const [scoreOpen, setScoreOpen] = useState(false)
   const piano = usePiano(octave, sound)
-  const input = useMidiInput(piano.receiveMidi, piano.resetMidi)
   const midi = useMemo(() => piano.take && writeTake(piano.take), [piano.take])
 
   useEffect(() => setHydrated(true), [])
@@ -117,6 +115,7 @@ export default function OnlinePiano({
             enabled={hydrated}
             press={piano.press}
             release={piano.release}
+            activate={piano.prepareAudio}
           />
           <p className="text-sm text-muted-foreground">{m.keyboardHint}</p>
           <div className="flex flex-wrap items-center gap-3">
@@ -130,47 +129,13 @@ export default function OnlinePiano({
             >
               {m.sustain}
             </Button>
-            {input.supported && !input.enabled && (
-              <Button
-                type="button"
-                variant="outline"
-                className="h-auto min-h-10 text-start whitespace-normal"
-                disabled={input.enabling}
-                onClick={() => {
-                  piano.prepareAudio()
-                  void input.enable()
-                }}
-              >
-                <Usb aria-hidden="true" data-icon="inline-start" />
-                {m.connectMidi}
-              </Button>
-            )}
-            {input.enabled && input.inputs.length > 0 && (
-              <div className="flex min-w-0 flex-wrap items-center gap-2">
-                <Label htmlFor={`${id}-midi`}>{m.midiInput}</Label>
-                <select
-                  id={`${id}-midi`}
-                  className={selectClass}
-                  value={input.input?.id ?? ""}
-                  onChange={(event) => input.select(event.currentTarget.value)}
-                >
-                  {input.inputs.map((port) => (
-                    <option value={port.id} key={port.id}>
-                      {port.name ?? port.id}
-                    </option>
-                  ))}
-                </select>
-              </div>
-            )}
-            {input.enabled && input.inputs.length === 0 && (
-              <p className="text-sm text-muted-foreground">{m.noMidiInputs}</p>
-            )}
+            <MidiControls
+              messages={m}
+              activate={piano.prepareAudio}
+              receive={piano.receiveMidi}
+              reset={piano.resetMidi}
+            />
           </div>
-          {input.error && (
-            <p role="alert" className="text-sm text-destructive">
-              {m.midiError}
-            </p>
-          )}
           {piano.audioStatus && (
             <p
               role={piano.audioStatus === "soundError" ? "alert" : "status"}

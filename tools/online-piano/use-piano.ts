@@ -55,20 +55,24 @@ export function usePiano(octave: number, sound: Sound) {
       })
   )
 
-  const prepareAudio = useCallback(() => {
+  const getAudio = useCallback(() => {
     try {
       if (!audio.current) {
         audio.current = openPianoAudio(setAudioStatus)
         audio.current.setSound(soundRef.current)
       }
-      const ready = audio.current.resume()
-      void ready.catch(() => setAudioStatus("soundError"))
       return audio.current
     } catch {
       setAudioStatus("soundError")
       return null
     }
   }, [])
+
+  function prepareAudio() {
+    const player = getAudio()
+    void player?.resume().catch(() => setAudioStatus("soundError"))
+    return player
+  }
 
   useEffect(() => {
     soundRef.current = sound
@@ -78,17 +82,16 @@ export function usePiano(octave: number, sound: Sound) {
 
   const press = useCallback(
     (id: string, note: number, velocity = keyVelocity) => {
-      prepareAudio()
+      getAudio()
       session.press(id, note, velocity)
       setActive(session.activeNotes)
     },
-    [prepareAudio, session]
+    [getAudio, session]
   )
 
   const release = useCallback(
     (id: string) => {
-      session.release(id)
-      setActive(session.activeNotes)
+      if (session.release(id)) setActive(session.activeNotes)
     },
     [session]
   )
@@ -120,8 +123,7 @@ export function usePiano(octave: number, sound: Sound) {
       )
     }
     function up(event: KeyboardEvent) {
-      if (letterOffset(event.key) >= 0)
-        release(`typing:${event.code || event.key.toUpperCase()}`)
+      release(`typing:${event.code || event.key.toUpperCase()}`)
     }
     function blur() {
       session.releaseSource("")
@@ -159,7 +161,10 @@ export function usePiano(octave: number, sound: Sound) {
       const event = readMidiKey(data)
       if (!event) return
       if (event.type === "pedal") session.sustain("midi", event.down)
-      else if (event.velocity) press(event.id, event.note, event.velocity)
+      else if (event.type === "allNotesOff") {
+        session.releaseSource(event.prefix)
+        setActive(session.activeNotes)
+      } else if (event.velocity) press(event.id, event.note, event.velocity)
       else release(event.id)
     },
     [press, release, session]
@@ -198,7 +203,7 @@ export function usePiano(octave: number, sound: Sound) {
 
   async function playTake() {
     if (!take || playback.current) return
-    const player = prepareAudio()
+    const player = getAudio()
     if (!player) return
     const run: Playing = {}
     playback.current = run

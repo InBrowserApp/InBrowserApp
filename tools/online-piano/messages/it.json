@@ -14,7 +14,7 @@
   "loadingSound": "Caricamento dei suoni del pianoforte…",
   "soundError": "Impossibile caricare i suoni del pianoforte. Premi un tasto per riprovare.",
   "tempo": "Tempo (BPM)",
-  "metronome": "Metronomo",
+  "metronome": "Metronomo in registrazione",
   "record": "Registra",
   "stopRecording": "Ferma la registrazione",
   "recording": "Registrazione in corso…",

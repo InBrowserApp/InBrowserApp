@@ -8,6 +8,7 @@ type Props = {
   enabled: boolean
   press: (id: string, note: number) => void
   release: (id: string) => void
+  activate: () => void
 }
 
 export function PianoKeyboard({
@@ -17,6 +18,7 @@ export function PianoKeyboard({
   enabled,
   press,
   release,
+  activate,
 }: Props) {
   const pointers = useRef(new Map<number, number>())
   const keys = pianoKeys(octave)
@@ -47,7 +49,15 @@ export function PianoKeyboard({
       dir="ltr"
       className="relative isolate flex h-35 touch-none overflow-hidden rounded-lg border border-zinc-400 bg-zinc-800 p-0.5 shadow-sm select-none sm:h-49"
       onPointerMove={move}
-      onPointerUp={end}
+      onPointerUp={(event) => {
+        // A touchscreen may grant audio activation on release.
+        if (
+          pointers.current.has(event.pointerId) &&
+          event.pointerType === "touch"
+        )
+          activate()
+        end(event)
+      }}
       onPointerCancel={end}
       onLostPointerCapture={end}
     >
@@ -66,7 +76,7 @@ export function PianoKeyboard({
           }
           style={
             key.black
-              ? { left: `${key.position * 12.5}%`, width: "7.6%" }
+              ? { left: `${key.position * 12.5}%`, width: "max(24px, 7.6%)" }
               : undefined
           }
           onPointerDown={(event) => {
