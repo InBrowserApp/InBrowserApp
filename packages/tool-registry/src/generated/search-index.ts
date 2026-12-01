@@ -11225,6 +11225,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "chemical-equation-editor",
+    category: "text",
+    icon: "flask-conical",
+    tags: [
+      "chemistry",
+      "chemical-formula",
+      "chemical-equation",
+      "reaction",
+      "mhchem",
+      "latex",
+      "svg",
+    ],
+    locales: {
+      ar: {
+        name: "محرر الصيغ والمعادلات الكيميائية",
+        description:
+          "اكتب الصيغ والمعادلات الكيميائية وعاينها عبر الإنترنت. أدرج الشحنات والنظائر والأسهم، ثم انسخ LaTeX أو نزّل PNG / SVG.",
+      },
+      de: {
+        name: "Editor für chemische Formeln und Reaktionsgleichungen",
+        description:
+          "Chemische Formeln und Reaktionsgleichungen online eingeben und ansehen. Ladungen, Isotope und Pfeile einfügen, LaTeX kopieren oder PNG / SVG herunterladen.",
+      },
+      en: {
+        name: "Chemical Formula & Equation Editor",
+        description:
+          "Write and preview chemical formulas and reaction equations online. Insert charges, isotopes, and arrows, then copy LaTeX or download a PNG or SVG.",
+      },
+      es: {
+        name: "Editor de fórmulas y ecuaciones químicas",
+        description:
+          "Escribe y previsualiza fórmulas y ecuaciones químicas en línea. Inserta cargas, isótopos y flechas; copia LaTeX o descarga un PNG / SVG.",
+      },
+      fr: {
+        name: "Éditeur de formules et d’équations chimiques",
+        description:
+          "Saisissez et prévisualisez des formules et équations chimiques en ligne. Insérez charges, isotopes et flèches, puis copiez le LaTeX ou téléchargez un PNG / SVG.",
+      },
+      he: {
+        name: "עורך נוסחאות ומשוואות כימיות",
+        description:
+          "כתיבה ותצוגה מקדימה של נוסחאות ומשוואות תגובה באינטרנט. הוסיפו מטענים, איזוטופים וחצים, העתיקו LaTeX או הורידו PNG / SVG.",
+      },
+      hi: {
+        name: "रासायनिक सूत्र और समीकरण संपादक",
+        description:
+          "ऑनलाइन रासायनिक सूत्र और अभिक्रिया समीकरण लिखें और देखें। आवेश, समस्थानिक और तीर डालें, फिर LaTeX कॉपी करें या PNG / SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Rumus dan Persamaan Kimia",
+        description:
+          "Tulis dan lihat rumus serta persamaan reaksi kimia secara online. Sisipkan muatan, isotop, dan panah, lalu salin LaTeX atau unduh PNG / SVG.",
+      },
+      it: {
+        name: "Editor di formule ed equazioni chimiche",
+        description:
+          "Scrivi e visualizza formule ed equazioni chimiche online. Inserisci cariche, isotopi e frecce, copia LaTeX o scarica un PNG / SVG.",
+      },
+      ja: {
+        name: "化学式・化学反応式エディタ",
+        description:
+          "化学式や化学反応式をオンラインで入力してプレビュー。電荷、同位体、矢印を挿入し、LaTeX をコピーまたは PNG / SVG をダウンロードできます。",
+      },
+      ko: {
+        name: "화학식 및 화학 반응식 편집기",
+        description:
+          "화학식과 화학 반응식을 온라인으로 입력하고 미리 보세요. 전하, 동위원소, 화살표를 삽입하고 LaTeX를 복사하거나 PNG / SVG를 다운로드합니다.",
+      },
+      ms: {
+        name: "Editor Formula dan Persamaan Kimia",
+        description:
+          "Tulis dan pratonton formula serta persamaan tindak balas kimia dalam talian. Sisipkan cas, isotop dan anak panah, kemudian salin LaTeX atau muat turun PNG / SVG.",
+      },
+      nl: {
+        name: "Editor voor chemische formules en vergelijkingen",
+        description:
+          "Schrijf en bekijk chemische formules en reactievergelijkingen online. Voeg ladingen, isotopen en pijlen toe en kopieer LaTeX of download een PNG / SVG.",
+      },
+      no: {
+        name: "Redigering av kjemiske formler og reaksjonsligninger",
+        description:
+          "Skriv og forhåndsvis kjemiske formler og reaksjonsligninger på nettet. Sett inn ladninger, isotoper og piler, kopier LaTeX eller last ned PNG / SVG.",
+      },
+      pl: {
+        name: "Edytor wzorów i równań chemicznych",
+        description:
+          "Pisz i przeglądaj wzory oraz równania chemiczne online. Wstawiaj ładunki, izotopy i strzałki, kopiuj LaTeX lub pobierz PNG / SVG.",
+      },
+      pt: {
+        name: "Editor de fórmulas e equações químicas",
+        description:
+          "Escreva e visualize fórmulas e equações químicas online. Insira cargas, isótopos e setas, copie LaTeX ou baixe um PNG / SVG.",
+      },
+      ru: {
+        name: "Редактор химических формул и уравнений",
+        description:
+          "Создавайте и просматривайте химические формулы и уравнения онлайн. Вставляйте заряды, изотопы и стрелки, копируйте LaTeX или скачивайте PNG / SVG.",
+      },
+      sv: {
+        name: "Redigerare för kemiska formler och reaktionsformler",
+        description:
+          "Skriv och förhandsgranska kemiska formler och reaktionsformler på nätet. Infoga laddningar, isotoper och pilar, kopiera LaTeX eller ladda ner PNG / SVG.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขสูตรและสมการเคมี",
+        description:
+          "เขียนและดูตัวอย่างสูตรและสมการเคมีออนไลน์ แทรกประจุ ไอโซโทป และลูกศร แล้วคัดลอก LaTeX หรือดาวน์โหลด PNG / SVG",
+      },
+      tr: {
+        name: "Kimyasal Formül ve Denklem Düzenleyici",
+        description:
+          "Kimyasal formülleri ve tepkime denklemlerini çevrimiçi yazıp önizleyin. Yükleri, izotopları ve okları ekleyin; LaTeX kopyalayın veya PNG / SVG indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa công thức và phương trình hóa học",
+        description:
+          "Viết và xem trước công thức, phương trình hóa học trực tuyến. Chèn điện tích, đồng vị, mũi tên; sao chép LaTeX hoặc tải PNG / SVG.",
+      },
+      "zh-CN": {
+        name: "化学式与方程式编辑器",
+        description:
+          "在线输入并预览化学式和化学方程式。插入电荷、同位素和箭头，复制 LaTeX 或下载 PNG / SVG。",
+      },
+      "zh-TW": {
+        name: "化學式與方程式編輯器",
+        description:
+          "在線上輸入並預覽化學式和化學方程式。插入電荷、同位素和箭頭，複製 LaTeX 或下載 PNG / SVG。",
+      },
+    },
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     category: "time",
     icon: "calendar-days",

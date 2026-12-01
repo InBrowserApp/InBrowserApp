@@ -68,6 +68,7 @@ export {
   FilePenLine,
   FileText,
   Film,
+  FlaskConical,
   Flashlight,
   FlashlightOff,
   Folder,

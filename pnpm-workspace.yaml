@@ -393,6 +393,7 @@ catalog:
   tailwind-merge: ^3.7.0
   tailwindcss: ^4.3.5
   temml: ^0.14.0
+  mathjax-full: 3.2.2
   transliteration: ^2.7.0
   tsx: ^4.23.15
   turndown: ^7.2.5

@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "text",
+    name: "Trình chỉnh sửa công thức và phương trình hóa học",
+    slug: "chemical-equation-editor",
+  },
+  {
     category: "time",
     name: "Đổi ngày dương lịch và âm lịch Trung Quốc",
     slug: "chinese-lunar-calendar-converter",

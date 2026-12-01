@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "text",
+    name: "Редактор химических формул и уравнений",
+    slug: "chemical-equation-editor",
+  },
+  {
     category: "time",
     name: "Конвертер китайского лунного календаря",
     slug: "chinese-lunar-calendar-converter",
