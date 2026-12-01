@@ -16,6 +16,14 @@ function isValidName(name: string) {
   )
 }
 
+function filenameKey(name: string) {
+  return name.normalize("NFC").replace(/\p{Lowercase}/gu, (character) => {
+    const uppercase = character.toUpperCase()
+    // Filesystem case tables map single characters without expansions like ß to SS.
+    return /^.$/u.test(uppercase) ? uppercase : character
+  })
+}
+
 function splitName(name: string, keepExtensions: boolean): [string, string] {
   const dot = name.lastIndexOf(".")
   return keepExtensions && dot > 0
@@ -63,7 +71,7 @@ export function previewRenames(
         break
     }
     const name = next + suffix
-    const key = name.normalize("NFC").toLowerCase()
+    const key = filenameKey(name)
     counts.set(key, (counts.get(key) ?? 0) + 1)
     return { file, name, key }
   })

@@ -94,11 +94,19 @@ describe("Batch File Renamer", () => {
       .closest("li")!
     fireEvent.click(within(row).getByRole("button"))
     expect(screen.queryByText(messages.resolveNames)).toBeNull()
+    expect(document.activeElement).toBe(
+      screen.getByRole("button", { name: "Remove IMG_003.jpg" })
+    )
     expect(
       screen.getByRole("button", { name: messages.download })
     ).toHaveProperty("disabled", false)
     fireEvent.click(screen.getByRole("button", { name: messages.clearFiles }))
     expect(screen.queryByText(messages.preview)).toBeNull()
+    expect(screen.getByRole("button", { name: messages.chooseFiles })).toBe(
+      document.activeElement
+    )
+    add([inputFiles[0]!])
+    fireEvent.click(screen.getByRole("button", { name: "Remove IMG_002.jpg" }))
     expect(screen.getByRole("button", { name: messages.chooseFiles })).toBe(
       document.activeElement
     )
@@ -132,10 +140,16 @@ describe("Batch File Renamer", () => {
       .mockImplementationOnce((_items, _level, request, progress) => {
         signal = request
         progress({ path: "Trip_002.jpg", percent: 26 })
-        return new Promise((_, reject) => {
-          request.addEventListener("abort", () => reject(request.reason), {
-            once: true,
-          })
+        return new Promise((resolve) => {
+          request.addEventListener(
+            "abort",
+            () =>
+              queueMicrotask(() => {
+                progress({ path: "Trip_002.jpg", percent: 98 })
+                resolve(new Blob(["late result"]))
+              }),
+            { once: true }
+          )
         })
       })
       .mockRejectedValueOnce(new Error("device could not read file"))
@@ -149,6 +163,7 @@ describe("Batch File Renamer", () => {
       fireEvent.click(screen.getByRole("button", { name: messages.cancel }))
     )
     expect(signal?.aborted).toBe(true)
+    expect(screen.queryByRole("progressbar")).toBeNull()
     expect(downloadBlob).not.toHaveBeenCalled()
 
     fireEvent.click(screen.getByRole("button", { name: messages.download }))

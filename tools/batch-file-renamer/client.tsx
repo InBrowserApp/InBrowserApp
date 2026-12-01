@@ -31,6 +31,8 @@ type Status = "idle" | "error" | { progress: number }
 export default function BatchFileRenamer({ lang, messages }: Props) {
   const input = useRef<HTMLInputElement>(null)
   const picker = useRef<HTMLButtonElement>(null)
+  const preview = useRef<HTMLUListElement>(null)
+  const focusAfterRemoval = useRef<number | null>(null)
   const active = useRef<AbortController>(null)
   const [files, setFiles] = useState<File[]>([])
   const [settings, setSettings] = useState(initialSettings)
@@ -49,9 +51,21 @@ export default function BatchFileRenamer({ lang, messages }: Props) {
     [files, settings, start, lang]
   )
   const blocked = rows.some((row) => row.error)
-  const changed = rows.some((row) => row.file.name !== row.name)
+  const canDownload =
+    !invalidStart && !blocked && rows.some((row) => row.file.name !== row.name)
 
   useEffect(() => () => active.current?.abort(), [])
+  useEffect(() => {
+    const index = focusAfterRemoval.current
+    if (index === null) return
+    focusAfterRemoval.current = null
+    const target = files.length
+      ? preview.current?.children[
+          Math.min(index, files.length - 1)
+        ]?.querySelector<HTMLButtonElement>("button")
+      : picker.current
+    target?.focus({ preventScroll: files.length > 0 })
+  }, [files.length])
 
   function cancel() {
     active.current?.abort()
@@ -60,7 +74,7 @@ export default function BatchFileRenamer({ lang, messages }: Props) {
   }
 
   async function download() {
-    if (active.current || invalidStart || blocked || !changed) return
+    if (active.current || !canDownload) return
     const request = new AbortController()
     active.current = request
     setStatus({ progress: 0 })
@@ -69,8 +83,11 @@ export default function BatchFileRenamer({ lang, messages }: Props) {
         rows.map((row) => ({ path: row.name, file: row.file })),
         0,
         request.signal,
-        ({ percent }) => setStatus({ progress: percent })
+        ({ percent }) => {
+          if (active.current === request) setStatus({ progress: percent })
+        }
       )
+      request.signal.throwIfAborted()
       downloadBlob(blob, "renamed-files.zip")
       setStatus("idle")
     } catch {
@@ -163,7 +180,10 @@ export default function BatchFileRenamer({ lang, messages }: Props) {
               <span>{messages.original}</span>
               <span>{messages.renamed}</span>
             </div>
-            <ul className="max-h-96 min-w-0 divide-y overflow-y-auto rounded-lg border">
+            <ul
+              ref={preview}
+              className="max-h-96 min-w-0 divide-y overflow-y-auto rounded-lg border"
+            >
               {rows.map(({ file, name, error }, index) => (
                 <li
                   key={`${file.name}-${file.lastModified}-${index}`}
@@ -203,12 +223,12 @@ export default function BatchFileRenamer({ lang, messages }: Props) {
                     className="size-11 sm:size-8"
                     disabled={working}
                     onClick={() => {
+                      focusAfterRemoval.current = index
                       setFiles((current) => {
                         const removal = current.indexOf(file)
                         return current.filter((_, index) => index !== removal)
                       })
                       setStatus("idle")
-                      picker.current?.focus()
                     }}
                   >
                     <X aria-hidden="true" />
@@ -225,7 +245,7 @@ export default function BatchFileRenamer({ lang, messages }: Props) {
               <Button
                 type="button"
                 className="min-h-11 aria-disabled:opacity-50 sm:min-h-0"
-                disabled={invalidStart || blocked || !changed}
+                disabled={!canDownload}
                 aria-disabled={working || undefined}
                 onClick={() => void download()}
               >

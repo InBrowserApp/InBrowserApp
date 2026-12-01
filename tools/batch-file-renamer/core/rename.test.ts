@@ -106,6 +106,21 @@ describe("previewRenames", () => {
     expect(path[0]!.error).toBe("invalidName")
   })
 
+  it("compares uppercase filename forms without expanding into multiple letters", () => {
+    const rows = previewRenames(
+      files("#σ.jpg", "ς.jpg", "ß.jpg", "SS.jpg"),
+      replace("#", ""),
+      true,
+      "en"
+    )
+    expect(rows.map(({ error }) => error)).toEqual([
+      "duplicateName",
+      "duplicateName",
+      null,
+      null,
+    ])
+  })
+
   it("round trips exact file bytes under the previewed names", async () => {
     const input = files("IMG_020.txt", "IMG_033.txt")
     const rows = previewRenames(input, replace("IMG_", "Trip_"), true, "en")
