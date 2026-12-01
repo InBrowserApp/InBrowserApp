@@ -1,0 +1,4 @@
+{
+  "name": "Visning av molekylstruktur",
+  "description": "Tegn en 2D-molekylstruktur fra SMILES, se nærmere på atomer, bindinger og ladninger og last ned bildet som PNG eller SVG."
+}

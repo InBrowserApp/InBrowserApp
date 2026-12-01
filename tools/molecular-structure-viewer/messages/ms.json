@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "Muatkan contoh",
+  "preview": "Struktur 2D",
+  "empty": "Masukkan rentetan SMILES untuk melukis molekul.",
+  "invalid": "Semak notasi SMILES dan cuba lagi.",
+  "loading": "Memuatkan pemapar molekul…",
+  "unavailable": "Pemapar molekul tidak dapat dimuatkan.",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar",
+  "fit": "Muatkan pada paparan",
+  "download": "Muat turun",
+  "exportError": "PNG tidak dapat dihasilkan. Muat turun SVG tersedia."
+}

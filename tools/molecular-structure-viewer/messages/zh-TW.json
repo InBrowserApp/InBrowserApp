@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "載入範例",
+  "preview": "二維結構",
+  "empty": "輸入 SMILES 字串以繪製分子。",
+  "invalid": "請檢查 SMILES 表示法後再試一次。",
+  "loading": "正在載入分子結構繪製工具…",
+  "unavailable": "無法載入分子結構繪製工具。",
+  "zoomIn": "放大",
+  "zoomOut": "縮小",
+  "fit": "符合視圖",
+  "download": "下載",
+  "exportError": "無法產生 PNG，可以下載 SVG。"
+}

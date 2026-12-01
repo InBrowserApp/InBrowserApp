@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "Carica esempio",
+  "preview": "Struttura 2D",
+  "empty": "Inserisci una stringa SMILES per disegnare una molecola.",
+  "invalid": "Controlla la notazione SMILES e riprova.",
+  "loading": "Caricamento del visualizzatore molecolare…",
+  "unavailable": "Impossibile caricare il visualizzatore molecolare.",
+  "zoomIn": "Ingrandisci",
+  "zoomOut": "Riduci",
+  "fit": "Adatta alla vista",
+  "download": "Scarica",
+  "exportError": "Impossibile creare il PNG. Puoi scaricare il file SVG."
+}

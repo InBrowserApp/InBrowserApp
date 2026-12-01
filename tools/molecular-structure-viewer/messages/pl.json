@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "Wczytaj przykład",
+  "preview": "Struktura 2D",
+  "empty": "Wpisz ciąg SMILES, aby narysować cząsteczkę.",
+  "invalid": "Sprawdź zapis SMILES i spróbuj ponownie.",
+  "loading": "Ładowanie narzędzia do rysowania cząsteczek…",
+  "unavailable": "Nie udało się wczytać narzędzia do rysowania cząsteczek.",
+  "zoomIn": "Powiększ",
+  "zoomOut": "Pomniejsz",
+  "fit": "Dopasuj do widoku",
+  "download": "Pobierz",
+  "exportError": "Nie udało się utworzyć pliku PNG. Możesz pobrać plik SVG."
+}

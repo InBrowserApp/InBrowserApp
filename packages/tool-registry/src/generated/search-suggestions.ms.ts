@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Pemapar Struktur Molekul",
+    slug: "molecular-structure-viewer",
+  },
+  {
+    category: "misc",
     name: "Ujian Gradien Monitor",
     slug: "monitor-gradient-test",
   },

@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Molekylstrukturvisare",
+    slug: "molecular-structure-viewer",
+  },
+  {
+    category: "misc",
     name: "Test av skärmens färgövergångar",
     slug: "monitor-gradient-test",
   },

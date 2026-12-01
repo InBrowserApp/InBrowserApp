@@ -10,7 +10,7 @@ import {
 import { Check, ChevronDown, Download, ImageIcon } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 
-import { exportPng } from "./export-png"
+import { exportPng } from "@workspace/ui/lib/svg-to-png"
 import type { Messages } from "./types"
 
 export function ExportActions({

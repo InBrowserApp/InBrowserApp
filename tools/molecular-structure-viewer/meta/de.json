@@ -1,0 +1,4 @@
+{
+  "name": "Molekülstruktur-Viewer",
+  "description": "Erstelle aus SMILES eine zweidimensionale Molekülstruktur. Vergrößere Bindungen, Atome und Ladungen und lade die Zeichnung als PNG oder SVG herunter."
+}

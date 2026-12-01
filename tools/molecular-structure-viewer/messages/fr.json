@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "Charger un exemple",
+  "preview": "Structure 2D",
+  "empty": "Saisissez une chaîne SMILES pour dessiner une molécule.",
+  "invalid": "Vérifiez la notation SMILES et réessayez.",
+  "loading": "Chargement du moteur de rendu moléculaire…",
+  "unavailable": "Impossible de charger le moteur de rendu moléculaire.",
+  "zoomIn": "Zoom avant",
+  "zoomOut": "Zoom arrière",
+  "fit": "Ajuster à la vue",
+  "download": "Télécharger",
+  "exportError": "Impossible de créer le PNG. Le téléchargement SVG reste disponible."
+}

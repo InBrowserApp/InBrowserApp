@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "โปรแกรมดูโครงสร้างโมเลกุล",
+    slug: "molecular-structure-viewer",
+  },
+  {
+    category: "misc",
     name: "ทดสอบการไล่ระดับสีของจอ",
     slug: "monitor-gradient-test",
   },

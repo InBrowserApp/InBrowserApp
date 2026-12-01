@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Penampil Struktur Molekul",
+    slug: "molecular-structure-viewer",
+  },
+  {
+    category: "misc",
     name: "Tes Gradien Monitor",
     slug: "monitor-gradient-test",
   },

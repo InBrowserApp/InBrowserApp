@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Trình xem cấu trúc phân tử",
+    slug: "molecular-structure-viewer",
+  },
+  {
+    category: "misc",
     name: "Kiểm tra dải chuyển màu màn hình",
     slug: "monitor-gradient-test",
   },

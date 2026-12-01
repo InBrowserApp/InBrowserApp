@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Visualiseur de structures moléculaires",
+    slug: "molecular-structure-viewer",
+  },
+  {
+    category: "misc",
     name: "Test de dégradés à l’écran",
     slug: "monitor-gradient-test",
   },

@@ -1,0 +1,14 @@
+{
+  "input": "SMILES",
+  "example": "Ladda exempel",
+  "preview": "2D-struktur",
+  "empty": "Ange en SMILES-sträng för att rita en molekyl.",
+  "invalid": "Kontrollera SMILES-notationen och försök igen.",
+  "loading": "Laddar molekylvisaren…",
+  "unavailable": "Molekylvisaren kunde inte laddas.",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut",
+  "fit": "Anpassa till vyn",
+  "download": "Ladda ner",
+  "exportError": "Kunde inte skapa PNG. Det går att ladda ner SVG."
+}
