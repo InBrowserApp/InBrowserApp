@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Shapefile 데이터셋 열기",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 놓기",
+  "privacy": "파일은 브라우저에서 처리됩니다.",
+  "example": "일괄 변환 예제 사용",
+  "batch": "변환할 Shapefile 데이터셋",
+  "source": "원본 좌표계",
+  "sourcePlaceholder": "데이터셋마다 해당 .prj 사용",
+  "sourceHint": "비워 두면 각 .prj를 읽습니다. .prj가 없는 데이터셋은 원본 좌표계를 입력하세요.",
+  "target": "대상 좌표계",
+  "targetHint": "지원하는 EPSG 코드, PROJ 문자열 또는 WKT 정의를 입력하세요.",
+  "reproject": "데이터셋 재투영",
+  "working": "데이터셋 재투영 중…",
+  "results": "변환 결과",
+  "download": "데이터셋 ZIP 다운로드",
+  "zip": "모든 결과를 ZIP으로 다운로드",
+  "invalidFile": "유효한 .shp 파일 또는 Shapefile이 포함된 ZIP을 선택하세요.",
+  "sourceError": "원본 좌표계를 읽을 수 없습니다. 해당 .prj를 추가하거나 원본 좌표계를 입력하세요.",
+  "targetError": "지원되는 대상 좌표계를 입력하세요.",
+  "conversionError": "일부 좌표를 변환할 수 없습니다. 원본 좌표계와 대상 좌표계를 확인하세요.",
+  "batchError": "파일을 일괄 처리할 수 없습니다. 다시 시도하세요."
+}

@@ -63899,6 +63899,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["shapefile-viewer", "geojson-viewer", "geojson-validator"],
   },
   {
+    slug: "shapefile-reprojector",
+    category: "geo",
+    icon: "globe",
+    tags: [
+      "shapefile",
+      "shp",
+      "reproject",
+      "projection",
+      "crs",
+      "epsg",
+      "gis",
+      "batch",
+    ],
+    locales: {
+      ar: {
+        name: "إعادة إسقاط ملفات Shapefile دفعةً واحدة",
+        description:
+          "أعِد إسقاط أرشيفات Shapefile بصيغة ZIP أو ملفاتها المرافقة في متصفحك. احتفظ بالسمات وقيم Z وM، ونزّل مجموعات البيانات مع ملف ⁦.prj⁩ محدّث.",
+      },
+      de: {
+        name: "Mehrere Shapefiles reprojizieren",
+        description:
+          "Reprojiziere Shapefiles aus ZIP-Archiven oder als zusammengehörige Dateien direkt im Browser. Attribute und Z- und M-Werte bleiben erhalten. Lade die Datensätze mit aktualisierter .prj-Datei herunter.",
+      },
+      en: {
+        name: "Batch Shapefile Reprojection",
+        description:
+          "Reproject Shapefile ZIPs or companion files in your browser. Keep attributes and Z/M values, and download the datasets with an updated .prj.",
+      },
+      es: {
+        name: "Reproyección de Shapefiles por lotes",
+        description:
+          "Reproyecta Shapefiles en ZIP o sus archivos asociados desde el navegador. Conserva los atributos y los valores Z y M y descarga los conjuntos de datos con el .prj actualizado.",
+      },
+      fr: {
+        name: "Reprojection de Shapefiles par lot",
+        description:
+          "Reprojetez des Shapefiles en ZIP ou avec leurs fichiers associés dans votre navigateur. Conservez les attributs et les valeurs Z et M, puis téléchargez les jeux de données avec un .prj mis à jour.",
+      },
+      he: {
+        name: "המרת היטל של קובצי Shapefile באצווה",
+        description:
+          "המירו בדפדפן את ההיטל של ארכיוני ZIP של Shapefile או של קבצים נלווים. שמרו את המאפיינים ואת ערכי Z ו־M והורידו את מערכי הנתונים עם קובץ ⁦.prj⁩ מעודכן.",
+      },
+      hi: {
+        name: "Shapefile का प्रक्षेपण एक साथ बदलें",
+        description:
+          "ब्राउज़र में Shapefile की ZIP या उसकी संबंधित फ़ाइलों का प्रक्षेपण बदलें। विशेषताएँ और Z/M मान बनाए रखें और नई .prj के साथ डेटासेट डाउनलोड करें।",
+      },
+      id: {
+        name: "Proyeksi Ulang Shapefile Secara Massal",
+        description:
+          "Proyeksikan ulang ZIP Shapefile atau berkas pendampingnya di browser. Pertahankan atribut serta nilai Z dan M, lalu unduh set data dengan .prj yang diperbarui.",
+      },
+      it: {
+        name: "Riproiezione in batch di Shapefile",
+        description:
+          "Riproietta Shapefile in formato ZIP o con i file associati, direttamente nel browser. Conserva gli attributi e i valori Z e M e scarica i dati con un file .prj aggiornato.",
+      },
+      ja: {
+        name: "Shapefile の一括再投影",
+        description:
+          "Shapefile の ZIP や関連ファイルをブラウザーで一括再投影します。属性と Z・M 値を保持したまま、新しい .prj を含むデータセットをダウンロードできます。",
+      },
+      ko: {
+        name: "Shapefile 일괄 재투영",
+        description:
+          "브라우저에서 Shapefile ZIP 또는 관련 파일을 재투영하세요. 속성과 Z·M 값을 유지하고 새 .prj가 포함된 데이터셋을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Unjuran Semula Shapefile secara Berkelompok",
+        description:
+          "Unjur semula ZIP Shapefile atau fail iringan dalam pelayar. Kekalkan atribut dan nilai Z/M, kemudian muat turun set data dengan .prj yang dikemas kini.",
+      },
+      nl: {
+        name: "Meerdere Shapefiles herprojecteren",
+        description:
+          "Herprojecteer Shapefiles uit ZIP-archieven of selecteer de bijbehorende bestanden in je browser. Behoud attributen en Z- en M-waarden en download de datasets met een bijgewerkt .prj-bestand.",
+      },
+      no: {
+        name: "Reprojiser flere Shapefiler",
+        description:
+          "Reprojiser Shapefiler fra ZIP-arkiver eller som tilhørende enkeltfiler i nettleseren. Behold egenskaper og Z- og M-verdier, og last ned datasettene med en oppdatert .prj-fil.",
+      },
+      pl: {
+        name: "Wsadowa reprojekcja Shapefile",
+        description:
+          "Zmień układ współrzędnych plików Shapefile w ZIP-ie lub wraz z plikami towarzyszącymi. Zachowaj atrybuty i wartości Z oraz M i pobierz zestawy z nowym plikiem .prj.",
+      },
+      pt: {
+        name: "Reprojeção de Shapefiles em lote",
+        description:
+          "Reprojete Shapefiles em ZIP ou seus arquivos associados no navegador. Preserve os atributos e os valores Z e M e baixe os conjuntos de dados com o .prj atualizado.",
+      },
+      ru: {
+        name: "Пакетное перепроецирование Shapefile",
+        description:
+          "Перепроецируйте Shapefile из ZIP-архивов или вместе с сопутствующими файлами в браузере. Сохраняйте атрибуты и значения Z и M и скачивайте наборы с обновлённым файлом .prj.",
+      },
+      sv: {
+        name: "Projicera om flera Shapefiler",
+        description:
+          "Projicera om Shapefiler från ZIP-arkiv eller tillhörande filer i webbläsaren. Behåll attribut och Z- och M-värden och ladda ned datamängderna med en uppdaterad .prj-fil.",
+      },
+      th: {
+        name: "แปลงระบบพิกัด Shapefile แบบกลุ่ม",
+        description:
+          "แปลงระบบพิกัด ZIP ของ Shapefile หรือไฟล์ประกอบในเบราว์เซอร์ เก็บแอตทริบิวต์และค่า Z/M แล้วดาวน์โหลดชุดข้อมูลพร้อม .prj ที่อัปเดต",
+      },
+      tr: {
+        name: "Toplu Shapefile Projeksiyon Dönüştürücü",
+        description:
+          "Shapefile ZIP arşivlerinin veya eşlik eden dosyaların projeksiyonunu tarayıcıda değiştirin. Öznitelikleri ve Z/M değerlerini koruyarak veri kümelerini güncel .prj dosyasıyla indirin.",
+      },
+      vi: {
+        name: "Chuyển hệ tọa độ Shapefile hàng loạt",
+        description:
+          "Chuyển hệ tọa độ các tệp ZIP Shapefile hoặc tệp đi kèm trong trình duyệt. Giữ thuộc tính và giá trị Z/M, rồi tải bộ dữ liệu với .prj đã cập nhật.",
+      },
+      "zh-CN": {
+        name: "Shapefile 批量重投影",
+        description:
+          "在浏览器中重投影 Shapefile ZIP 或配套文件。保留属性和 Z/M 值，并下载含更新后 .prj 的数据集。",
+      },
+      "zh-TW": {
+        name: "Shapefile 批次重投影",
+        description:
+          "在瀏覽器中重投影 Shapefile ZIP 或配套檔案。保留屬性和 Z/M 值，並下載含更新後 .prj 的資料集。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: [
+      "geojson-reprojector",
+      "shapefile-viewer",
+      "shapefile-geojson-converter",
+      "epsg-coordinate-transformer",
+    ],
+  },
+  {
     slug: "shapefile-viewer",
     category: "geo",
     icon: "layers",
@@ -142028,6 +142167,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geospatial-conversion"],
     relatedTools: ["shapefile-viewer", "geojson-viewer", "geojson-validator"],
+  },
+  "shapefile-reprojector": {
+    slug: "shapefile-reprojector",
+    category: "geo",
+    icon: "globe",
+    tags: [
+      "shapefile",
+      "shp",
+      "reproject",
+      "projection",
+      "crs",
+      "epsg",
+      "gis",
+      "batch",
+    ],
+    locales: {
+      ar: {
+        name: "إعادة إسقاط ملفات Shapefile دفعةً واحدة",
+        description:
+          "أعِد إسقاط أرشيفات Shapefile بصيغة ZIP أو ملفاتها المرافقة في متصفحك. احتفظ بالسمات وقيم Z وM، ونزّل مجموعات البيانات مع ملف ⁦.prj⁩ محدّث.",
+      },
+      de: {
+        name: "Mehrere Shapefiles reprojizieren",
+        description:
+          "Reprojiziere Shapefiles aus ZIP-Archiven oder als zusammengehörige Dateien direkt im Browser. Attribute und Z- und M-Werte bleiben erhalten. Lade die Datensätze mit aktualisierter .prj-Datei herunter.",
+      },
+      en: {
+        name: "Batch Shapefile Reprojection",
+        description:
+          "Reproject Shapefile ZIPs or companion files in your browser. Keep attributes and Z/M values, and download the datasets with an updated .prj.",
+      },
+      es: {
+        name: "Reproyección de Shapefiles por lotes",
+        description:
+          "Reproyecta Shapefiles en ZIP o sus archivos asociados desde el navegador. Conserva los atributos y los valores Z y M y descarga los conjuntos de datos con el .prj actualizado.",
+      },
+      fr: {
+        name: "Reprojection de Shapefiles par lot",
+        description:
+          "Reprojetez des Shapefiles en ZIP ou avec leurs fichiers associés dans votre navigateur. Conservez les attributs et les valeurs Z et M, puis téléchargez les jeux de données avec un .prj mis à jour.",
+      },
+      he: {
+        name: "המרת היטל של קובצי Shapefile באצווה",
+        description:
+          "המירו בדפדפן את ההיטל של ארכיוני ZIP של Shapefile או של קבצים נלווים. שמרו את המאפיינים ואת ערכי Z ו־M והורידו את מערכי הנתונים עם קובץ ⁦.prj⁩ מעודכן.",
+      },
+      hi: {
+        name: "Shapefile का प्रक्षेपण एक साथ बदलें",
+        description:
+          "ब्राउज़र में Shapefile की ZIP या उसकी संबंधित फ़ाइलों का प्रक्षेपण बदलें। विशेषताएँ और Z/M मान बनाए रखें और नई .prj के साथ डेटासेट डाउनलोड करें।",
+      },
+      id: {
+        name: "Proyeksi Ulang Shapefile Secara Massal",
+        description:
+          "Proyeksikan ulang ZIP Shapefile atau berkas pendampingnya di browser. Pertahankan atribut serta nilai Z dan M, lalu unduh set data dengan .prj yang diperbarui.",
+      },
+      it: {
+        name: "Riproiezione in batch di Shapefile",
+        description:
+          "Riproietta Shapefile in formato ZIP o con i file associati, direttamente nel browser. Conserva gli attributi e i valori Z e M e scarica i dati con un file .prj aggiornato.",
+      },
+      ja: {
+        name: "Shapefile の一括再投影",
+        description:
+          "Shapefile の ZIP や関連ファイルをブラウザーで一括再投影します。属性と Z・M 値を保持したまま、新しい .prj を含むデータセットをダウンロードできます。",
+      },
+      ko: {
+        name: "Shapefile 일괄 재투영",
+        description:
+          "브라우저에서 Shapefile ZIP 또는 관련 파일을 재투영하세요. 속성과 Z·M 값을 유지하고 새 .prj가 포함된 데이터셋을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Unjuran Semula Shapefile secara Berkelompok",
+        description:
+          "Unjur semula ZIP Shapefile atau fail iringan dalam pelayar. Kekalkan atribut dan nilai Z/M, kemudian muat turun set data dengan .prj yang dikemas kini.",
+      },
+      nl: {
+        name: "Meerdere Shapefiles herprojecteren",
+        description:
+          "Herprojecteer Shapefiles uit ZIP-archieven of selecteer de bijbehorende bestanden in je browser. Behoud attributen en Z- en M-waarden en download de datasets met een bijgewerkt .prj-bestand.",
+      },
+      no: {
+        name: "Reprojiser flere Shapefiler",
+        description:
+          "Reprojiser Shapefiler fra ZIP-arkiver eller som tilhørende enkeltfiler i nettleseren. Behold egenskaper og Z- og M-verdier, og last ned datasettene med en oppdatert .prj-fil.",
+      },
+      pl: {
+        name: "Wsadowa reprojekcja Shapefile",
+        description:
+          "Zmień układ współrzędnych plików Shapefile w ZIP-ie lub wraz z plikami towarzyszącymi. Zachowaj atrybuty i wartości Z oraz M i pobierz zestawy z nowym plikiem .prj.",
+      },
+      pt: {
+        name: "Reprojeção de Shapefiles em lote",
+        description:
+          "Reprojete Shapefiles em ZIP ou seus arquivos associados no navegador. Preserve os atributos e os valores Z e M e baixe os conjuntos de dados com o .prj atualizado.",
+      },
+      ru: {
+        name: "Пакетное перепроецирование Shapefile",
+        description:
+          "Перепроецируйте Shapefile из ZIP-архивов или вместе с сопутствующими файлами в браузере. Сохраняйте атрибуты и значения Z и M и скачивайте наборы с обновлённым файлом .prj.",
+      },
+      sv: {
+        name: "Projicera om flera Shapefiler",
+        description:
+          "Projicera om Shapefiler från ZIP-arkiv eller tillhörande filer i webbläsaren. Behåll attribut och Z- och M-värden och ladda ned datamängderna med en uppdaterad .prj-fil.",
+      },
+      th: {
+        name: "แปลงระบบพิกัด Shapefile แบบกลุ่ม",
+        description:
+          "แปลงระบบพิกัด ZIP ของ Shapefile หรือไฟล์ประกอบในเบราว์เซอร์ เก็บแอตทริบิวต์และค่า Z/M แล้วดาวน์โหลดชุดข้อมูลพร้อม .prj ที่อัปเดต",
+      },
+      tr: {
+        name: "Toplu Shapefile Projeksiyon Dönüştürücü",
+        description:
+          "Shapefile ZIP arşivlerinin veya eşlik eden dosyaların projeksiyonunu tarayıcıda değiştirin. Öznitelikleri ve Z/M değerlerini koruyarak veri kümelerini güncel .prj dosyasıyla indirin.",
+      },
+      vi: {
+        name: "Chuyển hệ tọa độ Shapefile hàng loạt",
+        description:
+          "Chuyển hệ tọa độ các tệp ZIP Shapefile hoặc tệp đi kèm trong trình duyệt. Giữ thuộc tính và giá trị Z/M, rồi tải bộ dữ liệu với .prj đã cập nhật.",
+      },
+      "zh-CN": {
+        name: "Shapefile 批量重投影",
+        description:
+          "在浏览器中重投影 Shapefile ZIP 或配套文件。保留属性和 Z/M 值，并下载含更新后 .prj 的数据集。",
+      },
+      "zh-TW": {
+        name: "Shapefile 批次重投影",
+        description:
+          "在瀏覽器中重投影 Shapefile ZIP 或配套檔案。保留屬性和 Z/M 值，並下載含更新後 .prj 的資料集。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: [
+      "geojson-reprojector",
+      "shapefile-viewer",
+      "shapefile-geojson-converter",
+      "epsg-coordinate-transformer",
+    ],
   },
   "shapefile-viewer": {
     slug: "shapefile-viewer",

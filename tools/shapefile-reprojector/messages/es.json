@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Abrir conjuntos de datos Shapefile",
+  "changeFile": "Cambiar archivos",
+  "dropHint": "o arrástralos aquí",
+  "privacy": "Tus archivos se quedan en el navegador.",
+  "example": "Probar un lote de ejemplo",
+  "batch": "Lote de Shapefiles",
+  "source": "SRC de origen",
+  "sourcePlaceholder": "Usar el .prj de cada conjunto de datos",
+  "sourceHint": "Deja el campo en blanco para usar cada .prj. Introduce el SRC de origen si algún conjunto de datos no tiene .prj.",
+  "target": "SRC de destino",
+  "targetHint": "Introduce un código EPSG, una cadena PROJ o una definición WKT compatible.",
+  "reproject": "Reproyectar conjuntos de datos",
+  "working": "Reproyectando conjuntos de datos…",
+  "results": "Resultados",
+  "download": "Descargar el conjunto de datos en ZIP",
+  "zip": "Descargar todo en ZIP",
+  "invalidFile": "Elige un archivo .shp válido o un ZIP que contenga un Shapefile.",
+  "sourceError": "No se pudo leer el SRC de origen. Añade el archivo .prj correspondiente o introduce el SRC de origen.",
+  "targetError": "Introduce un SRC de destino compatible.",
+  "conversionError": "No se pudieron transformar algunas coordenadas. Comprueba el SRC de origen y el de destino.",
+  "batchError": "No se pudo procesar el lote. Vuelve a intentarlo."
+}

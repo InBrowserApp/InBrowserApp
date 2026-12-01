@@ -2449,6 +2449,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Shapefile 批次重投影",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "Shapefile 檢視器",
     slug: "shapefile-viewer",
   },

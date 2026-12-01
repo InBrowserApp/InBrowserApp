@@ -1,0 +1,4 @@
+{
+  "name": "Reprojiser flere Shapefiler",
+  "description": "Reprojiser Shapefiler fra ZIP-arkiver eller som tilhørende enkeltfiler i nettleseren. Behold egenskaper og Z- og M-verdier, og last ned datasettene med en oppdatert .prj-fil."
+}

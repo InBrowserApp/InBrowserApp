@@ -1,0 +1,4 @@
+{
+  "name": "Mehrere Shapefiles reprojizieren",
+  "description": "Reprojiziere Shapefiles aus ZIP-Archiven oder als zusammengehörige Dateien direkt im Browser. Attribute und Z- und M-Werte bleiben erhalten. Lade die Datensätze mit aktualisierter .prj-Datei herunter."
+}

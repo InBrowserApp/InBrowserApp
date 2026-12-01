@@ -1,0 +1,4 @@
+{
+  "name": "Reproyección de Shapefiles por lotes",
+  "description": "Reproyecta Shapefiles en ZIP o sus archivos asociados desde el navegador. Conserva los atributos y los valores Z y M y descarga los conjuntos de datos con el .prj actualizado."
+}

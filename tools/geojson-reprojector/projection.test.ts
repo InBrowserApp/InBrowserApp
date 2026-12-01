@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest"
-import { projectFile, resolveCrs } from "./projection"
+import { resolveCrs } from "@workspace/geospatial/crs"
+import { projectFile } from "./projection"
 
 const radians = Math.PI / 180
 const point = { type: "Point", coordinates: [2.2945, 48.8584, 33, 9] }
@@ -185,4 +186,10 @@ it("validates custom geographic bounds and produces right-hand polygon rings in 
       [0, 0],
     ],
   ])
+})
+
+it("rejects geographic WKT with angular units other than degrees", () => {
+  const grad =
+    'GEOGCS["NTF (Paris)",DATUM["Nouvelle_Triangulation_Francaise_Paris",SPHEROID["Clarke 1880 (IGN)",6378249.2,293.4660212936269]],PRIMEM["Paris",2.5969213],UNIT["grad",0.01570796326794897]]'
+  expect(() => resolveCrs(grad)).toThrow("Geographic CRS must use degrees")
 })

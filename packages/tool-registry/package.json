@@ -496,6 +496,7 @@
     "@tool/shake128-hash-text-or-file": "workspace:*",
     "@tool/shake256-hash-text-or-file": "workspace:*",
     "@tool/shapefile-geojson-converter": "workspace:*",
+    "@tool/shapefile-reprojector": "workspace:*",
     "@tool/shapefile-viewer": "workspace:*",
     "@tool/siphash-128-2-4-hash-text-or-file": "workspace:*",
     "@tool/siphash-2-4-hash-text-or-file": "workspace:*",

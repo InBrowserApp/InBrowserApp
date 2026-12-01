@@ -2449,6 +2449,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "إعادة إسقاط ملفات Shapefile دفعةً واحدة",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "عارض Shapefile",
     slug: "shapefile-viewer",
   },

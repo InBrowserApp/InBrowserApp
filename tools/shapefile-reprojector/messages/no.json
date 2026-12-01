@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Åpne Shapefiler",
+  "changeFile": "Bytt filer",
+  "dropHint": "eller slipp dem her",
+  "privacy": "Filene blir værende i nettleseren.",
+  "example": "Prøv med eksempelfiler",
+  "batch": "Shapefile-datasett",
+  "source": "Koordinatsystem for inndata",
+  "sourcePlaceholder": "Bruk .prj-filen for hvert datasett",
+  "sourceHint": "La feltet stå tomt for å lese hver .prj-fil. Angi koordinatsystemet for inndata hvis et datasett mangler .prj.",
+  "target": "Koordinatsystem for resultat",
+  "targetHint": "Skriv inn en EPSG-kode, PROJ-streng eller WKT-definisjon som støttes.",
+  "reproject": "Reprojiser datasett",
+  "working": "Reprojiserer datasett …",
+  "results": "Resultater",
+  "download": "Last ned datasettet som ZIP",
+  "zip": "Last ned alle som ZIP",
+  "invalidFile": "Velg en gyldig .shp-fil eller et ZIP-arkiv som inneholder en Shapefile.",
+  "sourceError": "Kunne ikke lese koordinatsystemet for inndata. Legg til den tilhørende .prj-filen eller angi koordinatsystemet for inndata.",
+  "targetError": "Angi et koordinatsystem for resultatet som støttes.",
+  "conversionError": "Noen koordinater kunne ikke transformeres. Sjekk koordinatsystemene for inndata og resultat.",
+  "batchError": "Kunne ikke behandle filene. Prøv igjen."
+}

@@ -2449,6 +2449,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Batch Shapefile Reprojection",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "Shapefile Viewer",
     slug: "shapefile-viewer",
   },

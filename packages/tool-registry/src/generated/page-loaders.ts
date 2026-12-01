@@ -619,6 +619,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/shake256-hash-text-or-file/page"),
   "shapefile-geojson-converter": () =>
     import("@tool/shapefile-geojson-converter/page"),
+  "shapefile-reprojector": () => import("@tool/shapefile-reprojector/page"),
   "shapefile-viewer": () => import("@tool/shapefile-viewer/page"),
   "siphash-128-2-4-hash-text-or-file": () =>
     import("@tool/siphash-128-2-4-hash-text-or-file/page"),

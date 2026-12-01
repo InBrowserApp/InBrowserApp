@@ -1,0 +1,23 @@
+{
+  "chooseFile": "打开 Shapefile 数据集",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到这里",
+  "privacy": "文件不会离开你的浏览器。",
+  "example": "试用批处理示例",
+  "batch": "Shapefile 批次",
+  "source": "源坐标参考系统",
+  "sourcePlaceholder": "使用各数据集的 .prj",
+  "sourceHint": "留空以读取各个 .prj。数据集没有 .prj 时请输入源坐标参考系统。",
+  "target": "目标坐标参考系统",
+  "targetHint": "输入受支持的 EPSG 代码、PROJ 字符串或 WKT 定义。",
+  "reproject": "重投影数据集",
+  "working": "正在重投影数据集…",
+  "results": "结果",
+  "download": "下载数据集 ZIP",
+  "zip": "将全部结果下载为 ZIP",
+  "invalidFile": "请选择有效的 .shp 或包含 Shapefile 的 ZIP。",
+  "sourceError": "无法读取源坐标参考系统。请添加其 .prj 或输入源坐标参考系统。",
+  "targetError": "请输入受支持的目标坐标参考系统。",
+  "conversionError": "部分坐标无法转换。请检查源和目标坐标参考系统。",
+  "batchError": "无法处理此批次。请重试。"
+}

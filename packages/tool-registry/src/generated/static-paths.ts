@@ -44990,6 +44990,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "shapefile-reprojector",
+    language: "ar",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "de",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "en",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "es",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "fr",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "he",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "hi",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "id",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "it",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "ja",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "ko",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "ms",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "nl",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "no",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "pl",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "pt",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "ru",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "sv",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "th",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "tr",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "vi",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "zh-CN",
+  },
+  {
+    slug: "shapefile-reprojector",
+    language: "zh-TW",
+  },
+  {
     slug: "shapefile-viewer",
     language: "ar",
   },

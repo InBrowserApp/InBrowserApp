@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Ouvrir des jeux de données Shapefile",
+  "changeFile": "Changer de fichiers",
+  "dropHint": "ou déposez-les ici",
+  "privacy": "Vos fichiers restent dans votre navigateur.",
+  "example": "Essayer un lot d’exemple",
+  "batch": "Lot de Shapefiles",
+  "source": "SCR source",
+  "sourcePlaceholder": "Utiliser le .prj de chaque jeu de données",
+  "sourceHint": "Laissez ce champ vide pour lire chaque .prj. Indiquez un SCR source si un jeu de données ne contient pas de .prj.",
+  "target": "SCR cible",
+  "targetHint": "Saisissez un code EPSG, une chaîne PROJ ou une définition WKT pris en charge.",
+  "reproject": "Reprojeter les jeux de données",
+  "working": "Reprojection des jeux de données…",
+  "results": "Résultats",
+  "download": "Télécharger le jeu de données en ZIP",
+  "zip": "Tout télécharger en ZIP",
+  "invalidFile": "Choisissez un fichier .shp valide ou un ZIP contenant un Shapefile.",
+  "sourceError": "Le SCR source n’a pas pu être lu. Ajoutez le fichier .prj ou saisissez le SCR source.",
+  "targetError": "Saisissez un SCR cible pris en charge.",
+  "conversionError": "Certaines coordonnées n’ont pas pu être transformées. Vérifiez les SCR source et cible.",
+  "batchError": "Impossible de traiter le lot. Réessayez."
+}

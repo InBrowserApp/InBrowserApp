@@ -1,0 +1,4 @@
+{
+  "name": "Reprojection de Shapefiles par lot",
+  "description": "Reprojetez des Shapefiles en ZIP ou avec leurs fichiers associés dans votre navigateur. Conservez les attributs et les valeurs Z et M, puis téléchargez les jeux de données avec un .prj mis à jour."
+}

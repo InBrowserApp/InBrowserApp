@@ -2449,6 +2449,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "แปลงระบบพิกัด Shapefile แบบกลุ่ม",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "โปรแกรมดู Shapefile",
     slug: "shapefile-viewer",
   },

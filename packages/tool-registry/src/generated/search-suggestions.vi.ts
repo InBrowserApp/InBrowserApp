@@ -2449,6 +2449,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Chuyển hệ tọa độ Shapefile hàng loạt",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "Trình xem Shapefile",
     slug: "shapefile-viewer",
   },

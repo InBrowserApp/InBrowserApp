@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Öppna Shapefiler",
+  "changeFile": "Byt filer",
+  "dropHint": "eller släpp dem här",
+  "privacy": "Filerna stannar i webbläsaren.",
+  "example": "Prova med exempelfiler",
+  "batch": "Shapefile-datamängder",
+  "source": "Källkoordinatsystem",
+  "sourcePlaceholder": "Använd varje datamängds .prj-fil",
+  "sourceHint": "Lämna fältet tomt för att läsa varje .prj-fil. Ange ett källkoordinatsystem om en datamängd saknar .prj-fil.",
+  "target": "Målkoordinatsystem",
+  "targetHint": "Ange en EPSG-kod, PROJ-sträng eller WKT-definition som stöds.",
+  "reproject": "Projicera om datamängder",
+  "working": "Projicerar om datamängder …",
+  "results": "Resultat",
+  "download": "Ladda ned datamängden som ZIP",
+  "zip": "Ladda ned alla som ZIP",
+  "invalidFile": "Välj en giltig .shp-fil eller ett ZIP-arkiv som innehåller en Shapefile.",
+  "sourceError": "Det gick inte att läsa källkoordinatsystemet. Lägg till den tillhörande .prj-filen eller ange källkoordinatsystemet.",
+  "targetError": "Ange ett målkoordinatsystem som stöds.",
+  "conversionError": "Vissa koordinater kunde inte transformeras. Kontrollera käll- och målkoordinatsystemet.",
+  "batchError": "Det gick inte att bearbeta filerna. Försök igen."
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Buka set data Shapefile",
+  "changeFile": "Tukar fail",
+  "dropHint": "atau lepaskan fail di sini",
+  "privacy": "Fail anda kekal dalam pelayar.",
+  "example": "Cuba kelompok contoh",
+  "batch": "Kelompok Shapefile",
+  "source": "CRS sumber",
+  "sourcePlaceholder": "Gunakan .prj setiap set data",
+  "sourceHint": "Biarkan kosong untuk membaca setiap .prj. Masukkan CRS sumber jika set data tiada .prj.",
+  "target": "CRS sasaran",
+  "targetHint": "Masukkan kod EPSG, rentetan PROJ atau takrif WKT yang disokong.",
+  "reproject": "Unjur semula set data",
+  "working": "Mengunjur semula set data…",
+  "results": "Hasil",
+  "download": "Muat turun ZIP set data",
+  "zip": "Muat turun semua sebagai ZIP",
+  "invalidFile": "Pilih .shp yang sah atau ZIP yang mengandungi Shapefile.",
+  "sourceError": "CRS sumber tidak dapat dibaca. Tambahkan .prj atau masukkan CRS sumber.",
+  "targetError": "Masukkan CRS sasaran yang disokong.",
+  "conversionError": "Sesetengah koordinat tidak dapat ditukar. Semak CRS sumber dan sasaran.",
+  "batchError": "Kelompok tidak dapat diproses. Cuba lagi."
+}
