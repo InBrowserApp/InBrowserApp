@@ -108,6 +108,7 @@ export default function PercentageChangeCalculator({
                       variant="outline"
                       size="icon"
                       className="hidden size-11 text-lg pointer-coarse:inline-flex"
+                      disabled={!inputs[key].trim()}
                       aria-label={messages.toggleSign.replace(
                         "{field}",
                         messages[key]
