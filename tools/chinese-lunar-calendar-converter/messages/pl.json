@@ -1,0 +1,17 @@
+{
+  "toLunar": "Z gregoriańskiego na księżycowy",
+  "toGregorian": "Z księżycowego na gregoriański",
+  "gregorianDate": "Data gregoriańska",
+  "lunarDate": "Data w chińskim kalendarzu księżycowym",
+  "today": "Dzisiaj",
+  "year": "Rok księżycowy",
+  "month": "Miesiąc księżycowy",
+  "day": "Dzień księżycowy",
+  "monthNumber": "Miesiąc {month}",
+  "leapMonth": "Miesiąc przestępny {month}",
+  "lunarDateTemplate": "{year} r., {month}, dzień {day}",
+  "gregorianRange": "Dostępne daty od {start} do {end}.",
+  "yearRange": "Wpisz rok od {start} do {end}.",
+  "copy": "Kopiuj datę",
+  "copied": "Skopiowano"
+}

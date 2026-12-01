@@ -408,6 +408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "time",
+    name: "Datoomregner for den kinesiske månekalenderen",
+    slug: "chinese-lunar-calendar-converter",
+  },
+  {
     category: "text",
     name: "Konvertering mellom forenklet og tradisjonell kinesisk",
     slug: "chinese-text-converter",

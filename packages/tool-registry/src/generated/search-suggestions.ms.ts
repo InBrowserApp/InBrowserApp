@@ -408,6 +408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "time",
+    name: "Penukar Kalendar Lunar Cina",
+    slug: "chinese-lunar-calendar-converter",
+  },
+  {
     category: "text",
     name: "Penukar Aksara Cina Ringkas dan Tradisional",
     slug: "chinese-text-converter",

@@ -1,0 +1,17 @@
+{
+  "toLunar": "ग्रेगोरियन से चीनी चंद्र",
+  "toGregorian": "चीनी चंद्र से ग्रेगोरियन",
+  "gregorianDate": "ग्रेगोरियन तारीख",
+  "lunarDate": "चीनी चंद्र तारीख",
+  "today": "आज",
+  "year": "चंद्र वर्ष",
+  "month": "चंद्र महीना",
+  "day": "चंद्र महीने का दिन",
+  "monthNumber": "महीना {month}",
+  "leapMonth": "अतिरिक्त महीना {month}",
+  "lunarDateTemplate": "{year}, {month}, दिन {day}",
+  "gregorianRange": "उपलब्ध तारीखें {start} से {end} तक हैं।",
+  "yearRange": "{start} से {end} के बीच का वर्ष दर्ज करें।",
+  "copy": "तारीख कॉपी करें",
+  "copied": "कॉपी हो गई"
+}

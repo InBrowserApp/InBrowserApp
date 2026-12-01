@@ -408,6 +408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "time",
+    name: "Convertisseur de calendrier lunaire chinois",
+    slug: "chinese-lunar-calendar-converter",
+  },
+  {
     category: "text",
     name: "Convertisseur de chinois simplifié et traditionnel",
     slug: "chinese-text-converter",

@@ -1,0 +1,17 @@
+{
+  "toLunar": "מגרגוריאני לסיני ירחי",
+  "toGregorian": "מסיני ירחי לגרגוריאני",
+  "gregorianDate": "תאריך גרגוריאני",
+  "lunarDate": "תאריך סיני ירחי",
+  "today": "היום",
+  "year": "שנה ירחית",
+  "month": "חודש ירחי",
+  "day": "יום בחודש הירחי",
+  "monthNumber": "חודש {month}",
+  "leapMonth": "חודש מעובר {month}",
+  "lunarDateTemplate": "{year}, {month}, יום {day}",
+  "gregorianRange": "טווח התאריכים הזמין הוא מ־{start} עד {end}.",
+  "yearRange": "יש להזין שנה בין {start} ל־{end}.",
+  "copy": "העתקת התאריך",
+  "copied": "הועתק"
+}

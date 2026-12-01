@@ -408,6 +408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "time",
+    name: "Đổi ngày dương lịch và âm lịch Trung Quốc",
+    slug: "chinese-lunar-calendar-converter",
+  },
+  {
     category: "text",
     name: "Chuyển đổi tiếng Trung giản thể và phồn thể",
     slug: "chinese-text-converter",

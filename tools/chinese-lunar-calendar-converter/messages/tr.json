@@ -1,0 +1,17 @@
+{
+  "toLunar": "Miladi takvimden Çin ay takvimine",
+  "toGregorian": "Çin ay takviminden miladi takvime",
+  "gregorianDate": "Miladi tarih",
+  "lunarDate": "Çin ay takvimi tarihi",
+  "today": "Bugün",
+  "year": "Ay takvimi yılı",
+  "month": "Ay takvimi ayı",
+  "day": "Ayın günü",
+  "monthNumber": "{month}. ay",
+  "leapMonth": "{month}. artık ay",
+  "lunarDateTemplate": "{year}, {month}, {day}. gün",
+  "gregorianRange": "Kullanılabilir tarih aralığı {start} – {end}.",
+  "yearRange": "{start} ile {end} arasında bir yıl girin.",
+  "copy": "Tarihi kopyala",
+  "copied": "Kopyalandı"
+}

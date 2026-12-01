@@ -1,0 +1,17 @@
+{
+  "toLunar": "國曆轉農曆",
+  "toGregorian": "農曆轉國曆",
+  "gregorianDate": "國曆日期",
+  "lunarDate": "中國農曆日期",
+  "today": "今天",
+  "year": "農曆年",
+  "month": "農曆月",
+  "day": "農曆日",
+  "monthNumber": "{month}月",
+  "leapMonth": "閏{month}月",
+  "lunarDateTemplate": "{year}年{month}{day}日",
+  "gregorianRange": "可用日期：{start}至{end}。",
+  "yearRange": "請輸入 {start} 至 {end} 之間的年份。",
+  "copy": "複製日期",
+  "copied": "已複製"
+}

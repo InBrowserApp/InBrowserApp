@@ -7454,6 +7454,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chinese-lunar-calendar-converter",
+    language: "ar",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "de",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "en",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "es",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "fr",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "he",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "hi",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "id",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "it",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "ja",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "ko",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "ms",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "nl",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "no",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "pl",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "pt",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "ru",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "sv",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "th",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "tr",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "vi",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "chinese-lunar-calendar-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "chinese-text-converter",
     language: "ar",
   },

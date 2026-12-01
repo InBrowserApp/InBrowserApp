@@ -408,6 +408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "time",
+    name: "แปลงวันที่ปฏิทินจันทรคติจีน",
+    slug: "chinese-lunar-calendar-converter",
+  },
+  {
     category: "text",
     name: "ตัวแปลงอักษรจีนตัวย่อและตัวเต็ม",
     slug: "chinese-text-converter",

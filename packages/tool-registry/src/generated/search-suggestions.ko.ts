@@ -408,6 +408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "time",
+    name: "중국 음력·양력 변환기",
+    slug: "chinese-lunar-calendar-converter",
+  },
+  {
     category: "text",
     name: "중국어 간체·번체 변환기",
     slug: "chinese-text-converter",
