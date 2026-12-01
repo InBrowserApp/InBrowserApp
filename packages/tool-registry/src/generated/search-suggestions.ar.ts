@@ -953,6 +953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "3d-cad",
+    name: "قياس مخطط الطابق",
+    slug: "floor-plan-measurement",
+  },
+  {
     category: "web",
     name: "مولّد مجموعات الخطوط الفرعية",
     slug: "font-subset-generator",

@@ -1,6 +1,7 @@
 import { expect, test } from "vitest"
-import { addPoint, measure, snapPoint } from "./measure"
-import type { Point } from "./measure"
+import { addPoint, measure } from "@workspace/ui/lib/planar-measurement"
+import { snapPoint } from "./measure"
+import type { Point } from "@workspace/ui/lib/planar-measurement"
 
 test("measures two picked points in the selected unit", () => {
   expect(measure("distance", [[0, 0]], 1)).toBeUndefined()

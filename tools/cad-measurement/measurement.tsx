@@ -1,9 +1,9 @@
 import { useId, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Eraser, Undo2 } from "@workspace/ui/icons"
-import { addPoint, measure, units } from "./core/measure"
+import { addPoint, measure, units } from "@workspace/ui/lib/planar-measurement"
 import { DrawingView } from "./drawing-view"
-import type { Mode, Point } from "./core/measure"
+import type { Mode, Point } from "@workspace/ui/lib/planar-measurement"
 import type English from "./messages/en.json"
 import type { CadDrawing } from "./worker"
 

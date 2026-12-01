@@ -197,6 +197,7 @@
     "@tool/filecoin-piece-cid-calculator": "workspace:*",
     "@tool/filecoin-storage-cost-calculator": "workspace:*",
     "@tool/fit-viewer": "workspace:*",
+    "@tool/floor-plan-measurement": "workspace:*",
     "@tool/font-subset-generator": "workspace:*",
     "@tool/font-to-woff2": "workspace:*",
     "@tool/fraction-calculator": "workspace:*",

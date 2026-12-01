@@ -953,6 +953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Pomiary na rzucie kondygnacji",
+    slug: "floor-plan-measurement",
+  },
+  {
     category: "web",
     name: "Generator podzbiorów fontów",
     slug: "font-subset-generator",

@@ -244,6 +244,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "filecoin-storage-cost-calculator": () =>
     import("@tool/filecoin-storage-cost-calculator/page"),
   "fit-viewer": () => import("@tool/fit-viewer/page"),
+  "floor-plan-measurement": () => import("@tool/floor-plan-measurement/page"),
   "font-subset-generator": () => import("@tool/font-subset-generator/page"),
   "font-to-woff2": () => import("@tool/font-to-woff2/page"),
   "fraction-calculator": () => import("@tool/fraction-calculator/page"),

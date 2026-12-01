@@ -953,6 +953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "3d-cad",
+    name: "平面圖比例測量",
+    slug: "floor-plan-measurement",
+  },
+  {
     category: "web",
     name: "字型子集產生器",
     slug: "font-subset-generator",

@@ -953,6 +953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Pengukuran Denah Berskala",
+    slug: "floor-plan-measurement",
+  },
+  {
     category: "web",
     name: "Pembuat Subset Font",
     slug: "font-subset-generator",
