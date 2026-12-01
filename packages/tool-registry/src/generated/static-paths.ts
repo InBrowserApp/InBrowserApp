@@ -8006,6 +8006,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chemical-equation-balancer",
+    language: "ar",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "de",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "en",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "es",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "fr",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "he",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "hi",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "id",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "it",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "ja",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "ko",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "ms",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "nl",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "no",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "pl",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "pt",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "ru",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "sv",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "th",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "tr",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "vi",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "zh-CN",
+  },
+  {
+    slug: "chemical-equation-balancer",
+    language: "zh-TW",
+  },
+  {
     slug: "chemical-equation-editor",
     language: "ar",
   },

@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "Расстановка коэффициентов в химических уравнениях",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "Редактор химических формул и уравнений",
     slug: "chemical-equation-editor",

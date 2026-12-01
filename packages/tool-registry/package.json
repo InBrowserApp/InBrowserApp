@@ -94,6 +94,7 @@
     "@tool/cbz-to-epub-converter": "workspace:*",
     "@tool/cbz-to-pdf-converter": "workspace:*",
     "@tool/certificate-public-key-parser": "workspace:*",
+    "@tool/chemical-equation-balancer": "workspace:*",
     "@tool/chemical-equation-editor": "workspace:*",
     "@tool/chinese-lunar-calendar-converter": "workspace:*",
     "@tool/chinese-text-converter": "workspace:*",

@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "Kimyasal denklemleri denkleştirme",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "Kimyasal Formül ve Denklem Düzenleyici",
     slug: "chemical-equation-editor",

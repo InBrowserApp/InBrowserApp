@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "Bilansowanie równań chemicznych",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "Edytor wzorów i równań chemicznych",
     slug: "chemical-equation-editor",

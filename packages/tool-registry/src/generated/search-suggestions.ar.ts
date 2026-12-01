@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "موازنة المعادلات الكيميائية",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "محرر الصيغ والمعادلات الكيميائية",
     slug: "chemical-equation-editor",

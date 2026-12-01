@@ -1,0 +1,18 @@
+{
+  "input": "Ecuación química",
+  "example": "Cargar ejemplo",
+  "result": "Ecuación balanceada",
+  "atoms": "Recuento de átomos",
+  "element": "Elemento",
+  "before": "Antes",
+  "after": "Después",
+  "sides": "Reactivos / productos",
+  "empty": "Ingresa una ecuación para balancearla.",
+  "invalid": "Revisa las fórmulas y separa ambos lados con una flecha.",
+  "impossible": "No se puede balancear esta ecuación con todas las sustancias indicadas.",
+  "ambiguous": "La ecuación no determina coeficientes únicos. Revisa qué sustancias participan en la reacción.",
+  "copy": "Copiar ecuación",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "openEditor": "Abrir en el editor"
+}

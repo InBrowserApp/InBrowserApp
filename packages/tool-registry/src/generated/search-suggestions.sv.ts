@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "Balansera reaktionsformler",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "Redigerare för kemiska formler och reaktionsformler",
     slug: "chemical-equation-editor",

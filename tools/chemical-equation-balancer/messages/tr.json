@@ -1,0 +1,18 @@
+{
+  "input": "Kimyasal denklem",
+  "example": "Örnek yükle",
+  "result": "Denkleştirilmiş denklem",
+  "atoms": "Atom sayıları",
+  "element": "Element",
+  "before": "Önce",
+  "after": "Sonra",
+  "sides": "Girenler / ürünler",
+  "empty": "Denkleştirmek için bir denklem girin.",
+  "invalid": "Formülleri kontrol edin ve iki tarafı okla ayırın.",
+  "impossible": "Bu denklem, yazıldığı şekilde tüm bileşiklerle denkleştirilemez.",
+  "ambiguous": "Denklem katsayılar için tek bir çözüm belirlemiyor. Tepkimeye hangi bileşiklerin katıldığını kontrol edin.",
+  "copy": "Denklemi kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "openEditor": "Düzenleyicide aç"
+}

@@ -11225,6 +11225,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "chemical-equation-balancer",
+    category: "misc",
+    icon: "flask-conical",
+    tags: [
+      "chemistry",
+      "chemical equation",
+      "balance chemical equations",
+      "stoichiometry",
+      "atom count",
+      "coefficients",
+    ],
+    locales: {
+      ar: {
+        name: "موازنة المعادلات الكيميائية",
+        description:
+          "وازن المعادلات الكيميائية عبر الإنترنت وتحقق من عدد الذرات على كلا الجانبين. أدخل تفاعلًا، أو انسخ النتيجة، أو افتحها في المحرر.",
+      },
+      de: {
+        name: "Chemische Gleichungen ausgleichen",
+        description:
+          "Gleichen Sie chemische Gleichungen online aus und überprüfen Sie die Atomzahlen auf beiden Seiten. Geben Sie eine Reaktion ein, kopieren Sie das Ergebnis oder öffnen Sie es im Editor.",
+      },
+      en: {
+        name: "Chemical Equation Balancer",
+        description:
+          "Balance chemical equations online and check atom counts on both sides. Enter a reaction, copy the result, or open it in the editor.",
+      },
+      es: {
+        name: "Balanceador de ecuaciones químicas",
+        description:
+          "Equilibre ecuaciones químicas en línea y verifique el recuento de átomos en ambos lados. Ingrese una reacción, copie el resultado o ábralo en el editor.",
+      },
+      fr: {
+        name: "Équilibrage des équations chimiques",
+        description:
+          "Équilibrez les équations chimiques en ligne et vérifiez le nombre d'atomes des deux côtés. Saisissez une réaction, copiez le résultat ou ouvrez-le dans l'éditeur.",
+      },
+      he: {
+        name: "איזון משוואות כימיות",
+        description:
+          "איזון משוואות כימיות באינטרנט ובדוק את ספירת האטומים משני הצדדים. הזן תגובה, העתק את התוצאה או פתח אותה בעורך.",
+      },
+      hi: {
+        name: "रासायनिक समीकरण संतुलन कैलकुलेटर",
+        description:
+          "रासायनिक समीकरणों को ऑनलाइन संतुलित करें और दोनों तरफ परमाणुओं की संख्या की जाँच करें। एक अभिक्रिया दर्ज करें, परिणाम की प्रतिलिपि बनाएँ, या इसे संपादक में खोलें।",
+      },
+      id: {
+        name: "Penyetaraan persamaan reaksi kimia",
+        description:
+          "Setarakan persamaan kimia secara online dan periksa jumlah atom di kedua sisi. Masukkan reaksi, salin hasilnya, atau buka di editor.",
+      },
+      it: {
+        name: "Bilanciatore di equazioni chimiche",
+        description:
+          "Bilancia le equazioni chimiche online e controlla il conteggio degli atomi su entrambi i lati. Inserisci una reazione, copia il risultato o aprilo nell'editor.",
+      },
+      ja: {
+        name: "化学反応式の係数合わせ",
+        description:
+          "化学反応式の係数をオンラインで合わせ、両辺の原子数を確認できます。結果のコピーやエディターでの編集もできます。",
+      },
+      ko: {
+        name: "화학 반응식 계수 맞추기",
+        description:
+          "화학 반응식의 계수를 맞추고 양쪽의 원자 수를 확인하세요. 결과를 복사하거나 편집기에서 열 수 있습니다.",
+      },
+      ms: {
+        name: "Penyeimbang persamaan kimia",
+        description:
+          "Seimbangkan persamaan kimia dalam talian dan semak kiraan atom pada kedua-dua belah. Masukkan tindak balas, salin hasilnya atau bukanya dalam editor.",
+      },
+      nl: {
+        name: "Reactievergelijkingen kloppend maken",
+        description:
+          "Breng reactievergelijkingen online kloppend en controleer het atoomaantal aan beide kanten. Voer een reactie in, kopieer het resultaat of open deze in de editor.",
+      },
+      no: {
+        name: "Avstemme reaksjonslikninger",
+        description:
+          "Balanser kjemiske ligninger online og sjekk atomantall på begge sider. Skriv inn en reaksjon, kopier resultatet eller åpne det i redigeringsprogrammet.",
+      },
+      pl: {
+        name: "Bilansowanie równań chemicznych",
+        description:
+          "Bilansuj równania chemiczne online i sprawdzaj liczbę atomów po obu stronach. Wpisz reakcję, skopiuj wynik lub otwórz go w edytorze.",
+      },
+      pt: {
+        name: "Balanceador de equações químicas",
+        description:
+          "Equilibre as equações químicas on-line e verifique a contagem de átomos em ambos os lados. Insira uma reação, copie o resultado ou abra-o no editor.",
+      },
+      ru: {
+        name: "Расстановка коэффициентов в химических уравнениях",
+        description:
+          "Сбалансируйте химические уравнения онлайн и проверьте количество атомов в обеих сторонах. Введите реакцию, скопируйте результат или откройте его в редакторе.",
+      },
+      sv: {
+        name: "Balansera reaktionsformler",
+        description:
+          "Balansera reaktionsformler online och kontrollera atomantal på båda sidor. Skriv in en reaktion, kopiera resultatet eller öppna det i redigeraren.",
+      },
+      th: {
+        name: "เครื่องมือดุลสมการเคมี",
+        description:
+          "ปรับสมดุลสมการเคมีออนไลน์และตรวจสอบจำนวนอะตอมทั้งสองด้าน ป้อนปฏิกิริยา คัดลอกผลลัพธ์ หรือเปิดในตัวแก้ไข",
+      },
+      tr: {
+        name: "Kimyasal denklemleri denkleştirme",
+        description:
+          "Kimyasal denklemleri çevrimiçi denkleştirin ve her iki taraftaki atom sayılarını kontrol edin. Bir tepkime girin, sonucu kopyalayın veya düzenleyicide açın.",
+      },
+      vi: {
+        name: "Cân bằng phương trình hóa học",
+        description:
+          "Cân bằng phương trình hóa học trực tuyến và kiểm tra số lượng nguyên tử ở cả hai bên. Nhập phản ứng, sao chép kết quả hoặc mở nó trong trình chỉnh sửa.",
+      },
+      "zh-CN": {
+        name: "化学方程式配平器",
+        description:
+          "在线配平化学方程式，检查反应前后的原子数。输入反应式后可复制结果，或在编辑器中打开。",
+      },
+      "zh-TW": {
+        name: "化學反應式平衡工具",
+        description:
+          "線上平衡化學反應式並檢查兩側原子數。輸入反應式後，可複製結果或在編輯器中開啟。",
+      },
+    },
+  },
+  {
     slug: "chemical-equation-editor",
     category: "text",
     icon: "flask-conical",

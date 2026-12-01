@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "रासायनिक समीकरण संतुलन कैलकुलेटर",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "रासायनिक सूत्र और समीकरण संपादक",
     slug: "chemical-equation-editor",

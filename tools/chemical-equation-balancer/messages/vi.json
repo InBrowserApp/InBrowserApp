@@ -1,0 +1,18 @@
+{
+  "input": "Phương trình hóa học",
+  "example": "Tải ví dụ",
+  "result": "Phương trình cân bằng",
+  "atoms": "Số lượng nguyên tử",
+  "element": "Nguyên tố",
+  "before": "Trước",
+  "after": "Sau",
+  "sides": "Chất phản ứng/sản phẩm",
+  "empty": "Nhập phương trình để cân bằng.",
+  "invalid": "Kiểm tra công thức và phân cách hai vế bằng mũi tên.",
+  "impossible": "Phương trình này không thể cân bằng với tất cả các hợp chất như đã viết.",
+  "ambiguous": "Phương trình không xác định được một bộ hệ số duy nhất. Hãy kiểm tra các chất tham gia phản ứng.",
+  "copy": "Sao chép phương trình",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép",
+  "openEditor": "Mở trong trình chỉnh sửa"
+}

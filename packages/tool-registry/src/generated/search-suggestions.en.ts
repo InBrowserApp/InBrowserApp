@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "Chemical Equation Balancer",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "Chemical Formula & Equation Editor",
     slug: "chemical-equation-editor",

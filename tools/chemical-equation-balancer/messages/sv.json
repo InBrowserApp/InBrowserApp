@@ -1,0 +1,18 @@
+{
+  "input": "Reaktionsformel",
+  "example": "Ladda exempel",
+  "result": "Balanserad reaktionsformel",
+  "atoms": "Antal atomer",
+  "element": "Grundämne",
+  "before": "Före",
+  "after": "Efter",
+  "sides": "Reaktanter/produkter",
+  "empty": "Ange en reaktionsformel för att balansera den.",
+  "invalid": "Kontrollera formlerna och separera de två sidorna med en pil.",
+  "impossible": "Reaktionsformeln kan inte balanseras med alla ämnen så som de är angivna.",
+  "ambiguous": "Reaktionsformeln ger inte en entydig uppsättning koefficienter. Kontrollera vilka ämnen som ingår i reaktionen.",
+  "copy": "Kopiera ekvationen",
+  "copied": "Kopierat",
+  "copyFailed": "Kunde inte kopiera",
+  "openEditor": "Öppna i redigeraren"
+}

@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "Penyetaraan persamaan reaksi kimia",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "Editor Rumus dan Persamaan Kimia",
     slug: "chemical-equation-editor",

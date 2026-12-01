@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "화학 반응식 계수 맞추기",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "화학식 및 화학 반응식 편집기",
     slug: "chemical-equation-editor",

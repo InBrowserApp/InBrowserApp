@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "Cân bằng phương trình hóa học",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "Trình chỉnh sửa công thức và phương trình hóa học",
     slug: "chemical-equation-editor",
