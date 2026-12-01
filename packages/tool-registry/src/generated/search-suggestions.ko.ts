@@ -1493,6 +1493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "misc",
+    name: "주소 라벨 일괄 인쇄",
+    slug: "mailing-label-printer",
+  },
+  {
     category: "document",
     name: "Markdown 및 HTML EPUB 변환기",
     slug: "markdown-html-to-epub-converter",

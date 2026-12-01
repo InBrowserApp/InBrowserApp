@@ -1,0 +1,23 @@
+{
+  "addresses": "Alamat penerima",
+  "addressHint": "Pisahkan setiap alamat dengan satu baris kosong.",
+  "importCsv": "Import CSV",
+  "csvHint": "Import akan menggantikan teks di atas. Baris pertama ialah tajuk lajur.",
+  "csvError": "Pilih CSV UTF-8 dengan baris tajuk lajur dan sekurang-kurangnya satu baris alamat.",
+  "layout": "Helaian label",
+  "letter": "US Letter · Avery 5160 · 30 label",
+  "a4": "A4 · Avery L7163 · 14 label",
+  "start": "Kedudukan label pertama",
+  "startError": "Masukkan nombor bulat dari 1 hingga {max}.",
+  "textSize": "Saiz teks",
+  "preview": "Pratonton helaian",
+  "labels": "Bilangan label",
+  "sheets": "Bilangan helaian",
+  "sheetPage": "Helaian {page} daripada {total}",
+  "previous": "Helaian sebelumnya",
+  "next": "Helaian seterusnya",
+  "empty": "Masukkan alamat untuk melihat pratonton label.",
+  "tooLong": "Alamat {number} tidak muat. Kecilkan teks atau pendekkan alamat itu.",
+  "print": "Cetak / Simpan sebagai PDF",
+  "printHint": "Gunakan saiz sebenar (100%) dan matikan pengepala dan pengaki pelayar."
+}

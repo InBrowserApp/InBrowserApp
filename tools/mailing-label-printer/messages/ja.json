@@ -1,0 +1,23 @@
+{
+  "addresses": "宛先",
+  "addressHint": "住所の間は1行空けてください。",
+  "importCsv": "CSVを読み込む",
+  "csvHint": "読み込むと上のテキストが置き換わります。先頭行は見出しです。",
+  "csvError": "見出しと1行以上の住所を含むUTF-8のCSVを選んでください。",
+  "layout": "ラベル用紙",
+  "letter": "US Letter · Avery 5160 · 30面",
+  "a4": "A4 · Avery L7163 · 14面",
+  "start": "最初のラベル位置",
+  "startError": "1から{max}までの整数を入力してください。",
+  "textSize": "文字サイズ",
+  "preview": "用紙プレビュー",
+  "labels": "ラベル数",
+  "sheets": "用紙枚数",
+  "sheetPage": "用紙 {page} / {total}",
+  "previous": "前の用紙",
+  "next": "次の用紙",
+  "empty": "住所を入力するとラベルをプレビューできます。",
+  "tooLong": "住所 {number} が収まりません。文字を小さくするか住所を短くしてください。",
+  "print": "印刷／PDFに保存",
+  "printHint": "実際のサイズ（100%）で印刷し、ブラウザーのヘッダーとフッターをオフにしてください。"
+}

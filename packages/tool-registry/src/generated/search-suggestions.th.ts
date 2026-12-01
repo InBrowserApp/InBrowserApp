@@ -1493,6 +1493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "misc",
+    name: "พิมพ์ฉลากจ่าหน้าซอง",
+    slug: "mailing-label-printer",
+  },
+  {
     category: "document",
     name: "ตัวแปลง Markdown และ HTML เป็น EPUB",
     slug: "markdown-html-to-epub-converter",

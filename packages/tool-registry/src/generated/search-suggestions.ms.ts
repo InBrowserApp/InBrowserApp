@@ -1493,6 +1493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "misc",
+    name: "Cetak Label Alamat Pos",
+    slug: "mailing-label-printer",
+  },
+  {
     category: "document",
     name: "Penukar Markdown dan HTML kepada EPUB",
     slug: "markdown-html-to-epub-converter",

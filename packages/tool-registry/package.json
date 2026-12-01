@@ -305,6 +305,7 @@
     "@tool/mac-address-vendor-lookup": "workspace:*",
     "@tool/mac-to-ipv6-eui-64-converter": "workspace:*",
     "@tool/magnet-link-viewer": "workspace:*",
+    "@tool/mailing-label-printer": "workspace:*",
     "@tool/markdown-html-to-epub-converter": "workspace:*",
     "@tool/markdown-local-link-checker": "workspace:*",
     "@tool/markdown-previewer": "workspace:*",

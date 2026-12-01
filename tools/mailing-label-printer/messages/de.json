@@ -1,0 +1,23 @@
+{
+  "addresses": "Empfängeradressen",
+  "addressHint": "Trenne die Adressen durch eine Leerzeile.",
+  "importCsv": "CSV importieren",
+  "csvHint": "Beim Import wird der Text oben ersetzt. Die erste Zeile enthält die Spaltenüberschriften.",
+  "csvError": "Wähle eine UTF-8-CSV-Datei mit Kopfzeile und mindestens einer Adresszeile.",
+  "layout": "Etikettenbogen",
+  "letter": "US Letter · Avery 5160 · 30 Etiketten",
+  "a4": "A4 · Avery L7163 · 14 Etiketten",
+  "start": "Position des ersten Etiketts",
+  "startError": "Gib eine ganze Zahl von 1 bis {max} ein.",
+  "textSize": "Schriftgröße",
+  "preview": "Bogenvorschau",
+  "labels": "Etiketten",
+  "sheets": "Bögen",
+  "sheetPage": "Bogen {page} von {total}",
+  "previous": "Vorheriger Bogen",
+  "next": "Nächster Bogen",
+  "empty": "Gib Adressen ein, um die Etiketten in der Vorschau zu sehen.",
+  "tooLong": "Adresse {number} passt nicht auf das Etikett. Verkleinere die Schrift oder kürze die Adresse.",
+  "print": "Drucken / Als PDF speichern",
+  "printHint": "Drucke in tatsächlicher Größe (100 %) und deaktiviere Kopf- und Fußzeilen des Browsers."
+}

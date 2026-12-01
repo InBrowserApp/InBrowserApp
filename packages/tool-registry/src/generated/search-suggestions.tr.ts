@@ -1493,6 +1493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "misc",
+    name: "Posta Adres Etiketi Yazdırma Aracı",
+    slug: "mailing-label-printer",
+  },
+  {
     category: "document",
     name: "Markdown ve HTML’den EPUB’a Dönüştürücü",
     slug: "markdown-html-to-epub-converter",

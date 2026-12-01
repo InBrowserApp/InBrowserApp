@@ -1,0 +1,23 @@
+{
+  "addresses": "Mottakeradresser",
+  "addressHint": "Skill adressene med en tom linje.",
+  "importCsv": "Importer CSV",
+  "csvHint": "Importen erstatter teksten over. Den første raden inneholder kolonneoverskriftene.",
+  "csvError": "Velg en UTF-8-kodet CSV-fil med kolonneoverskrifter og minst én rad med en adresse.",
+  "layout": "Etikettark",
+  "letter": "US Letter · Avery 5160 · 30 etiketter",
+  "a4": "A4 · Avery L7163 · 14 etiketter",
+  "start": "Posisjon for første etikett",
+  "startError": "Oppgi et heltall fra 1 til {max}.",
+  "textSize": "Tekststørrelse",
+  "preview": "Forhåndsvisning av arket",
+  "labels": "Etiketter",
+  "sheets": "Ark",
+  "sheetPage": "Ark {page} av {total}",
+  "previous": "Forrige ark",
+  "next": "Neste ark",
+  "empty": "Legg inn adresser for å forhåndsvise etikettene.",
+  "tooLong": "Adresse {number} får ikke plass. Bruk mindre skrift eller forkort adressen.",
+  "print": "Skriv ut / Lagre som PDF",
+  "printHint": "Skriv ut i faktisk størrelse (100 %) og slå av topp- og bunntekst i nettleseren."
+}

@@ -1493,6 +1493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "misc",
+    name: "Mailing Label Printer",
+    slug: "mailing-label-printer",
+  },
+  {
     category: "document",
     name: "Markdown & HTML to EPUB Converter",
     slug: "markdown-html-to-epub-converter",

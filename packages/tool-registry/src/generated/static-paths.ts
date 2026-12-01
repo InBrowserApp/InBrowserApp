@@ -27418,6 +27418,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mailing-label-printer",
+    language: "ar",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "de",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "en",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "es",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "fr",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "he",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "hi",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "id",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "it",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "ja",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "ko",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "ms",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "nl",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "no",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "pl",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "pt",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "ru",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "sv",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "th",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "tr",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "vi",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "zh-CN",
+  },
+  {
+    slug: "mailing-label-printer",
+    language: "zh-TW",
+  },
+  {
     slug: "markdown-html-to-epub-converter",
     language: "ar",
   },

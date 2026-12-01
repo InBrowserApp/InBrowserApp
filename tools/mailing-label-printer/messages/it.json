@@ -1,0 +1,23 @@
+{
+  "addresses": "Indirizzi dei destinatari",
+  "addressHint": "Separa gli indirizzi con una riga vuota.",
+  "importCsv": "Importa CSV",
+  "csvHint": "L’importazione sostituisce il testo qui sopra. La prima riga contiene le intestazioni.",
+  "csvError": "Scegli un CSV in UTF-8 con una riga di intestazione e almeno una riga con un indirizzo.",
+  "layout": "Foglio di etichette",
+  "letter": "US Letter · Avery 5160 · 30 etichette",
+  "a4": "A4 · Avery L7163 · 14 etichette",
+  "start": "Posizione della prima etichetta",
+  "startError": "Inserisci un numero intero da 1 a {max}.",
+  "textSize": "Dimensione del testo",
+  "preview": "Anteprima del foglio",
+  "labels": "Etichette",
+  "sheets": "Fogli",
+  "sheetPage": "Foglio {page} di {total}",
+  "previous": "Foglio precedente",
+  "next": "Foglio successivo",
+  "empty": "Inserisci gli indirizzi per vedere l’anteprima delle etichette.",
+  "tooLong": "L’indirizzo {number} non entra nell’etichetta. Riduci la dimensione del testo o abbrevia l’indirizzo.",
+  "print": "Stampa / Salva in PDF",
+  "printHint": "Usa le dimensioni effettive (100%) e disattiva le intestazioni e i piè di pagina del browser."
+}

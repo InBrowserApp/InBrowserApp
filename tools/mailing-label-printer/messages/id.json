@@ -1,0 +1,23 @@
+{
+  "addresses": "Alamat penerima",
+  "addressHint": "Pisahkan setiap alamat dengan satu baris kosong.",
+  "importCsv": "Impor CSV",
+  "csvHint": "Impor mengganti teks di atas. Baris pertama adalah judul kolom.",
+  "csvError": "Pilih CSV UTF-8 dengan baris judul kolom dan setidaknya satu baris alamat.",
+  "layout": "Lembar label",
+  "letter": "US Letter · Avery 5160 · 30 label",
+  "a4": "A4 · Avery L7163 · 14 label",
+  "start": "Posisi label pertama",
+  "startError": "Masukkan bilangan bulat dari 1 hingga {max}.",
+  "textSize": "Ukuran teks",
+  "preview": "Pratinjau lembar",
+  "labels": "Jumlah label",
+  "sheets": "Jumlah lembar",
+  "sheetPage": "Lembar {page} dari {total}",
+  "previous": "Lembar sebelumnya",
+  "next": "Lembar berikutnya",
+  "empty": "Masukkan alamat untuk melihat pratinjau label.",
+  "tooLong": "Alamat {number} tidak muat. Perkecil teks atau persingkat alamat itu.",
+  "print": "Cetak / Simpan sebagai PDF",
+  "printHint": "Gunakan ukuran sebenarnya (100%) dan nonaktifkan kepala serta kaki halaman peramban."
+}

@@ -1,0 +1,23 @@
+{
+  "addresses": "Địa chỉ người nhận",
+  "addressHint": "Cách mỗi địa chỉ bằng một dòng trống.",
+  "importCsv": "Nhập CSV",
+  "csvHint": "Dữ liệu nhập sẽ thay nội dung phía trên. Dòng đầu là dòng tiêu đề.",
+  "csvError": "Chọn tệp CSV mã hóa UTF-8 có dòng tiêu đề và ít nhất một dòng địa chỉ.",
+  "layout": "Tờ nhãn",
+  "letter": "US Letter · Avery 5160 · 30 nhãn",
+  "a4": "A4 · Avery L7163 · 14 nhãn",
+  "start": "Vị trí nhãn đầu tiên",
+  "startError": "Nhập số nguyên từ 1 đến {max}.",
+  "textSize": "Cỡ chữ",
+  "preview": "Xem trước tờ nhãn",
+  "labels": "Số nhãn",
+  "sheets": "Số tờ",
+  "sheetPage": "Tờ {page} trên {total}",
+  "previous": "Tờ trước",
+  "next": "Tờ sau",
+  "empty": "Nhập địa chỉ để xem trước nhãn.",
+  "tooLong": "Địa chỉ {number} không vừa nhãn. Giảm cỡ chữ hoặc rút gọn địa chỉ đó.",
+  "print": "In / Lưu dưới dạng PDF",
+  "printHint": "Dùng kích thước thực (100%) và tắt đầu trang, chân trang của trình duyệt."
+}

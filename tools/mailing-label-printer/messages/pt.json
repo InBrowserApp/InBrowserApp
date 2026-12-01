@@ -1,0 +1,23 @@
+{
+  "addresses": "Endereços dos destinatários",
+  "addressHint": "Separe os endereços com uma linha em branco.",
+  "importCsv": "Importar CSV",
+  "csvHint": "A importação substitui o texto acima. A primeira linha é o cabeçalho.",
+  "csvError": "Escolha um CSV em UTF-8 com cabeçalho e pelo menos uma linha com endereço.",
+  "layout": "Folha de etiquetas",
+  "letter": "US Letter · Avery 5160 · 30 etiquetas",
+  "a4": "A4 · Avery L7163 · 14 etiquetas",
+  "start": "Posição da primeira etiqueta",
+  "startError": "Informe um número inteiro de 1 a {max}.",
+  "textSize": "Tamanho do texto",
+  "preview": "Prévia da folha",
+  "labels": "Etiquetas",
+  "sheets": "Folhas",
+  "sheetPage": "Folha {page} de {total}",
+  "previous": "Folha anterior",
+  "next": "Próxima folha",
+  "empty": "Informe os endereços para ver a prévia das etiquetas.",
+  "tooLong": "O endereço {number} não cabe. Diminua o tamanho do texto ou abrevie o endereço.",
+  "print": "Imprimir / Salvar em PDF",
+  "printHint": "Use o tamanho real (100%) e desative os cabeçalhos e rodapés do navegador."
+}

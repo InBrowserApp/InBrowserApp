@@ -38072,6 +38072,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mailing-label-printer",
+    category: "misc",
+    icon: "mails",
+    tags: [
+      "address labels",
+      "mailing",
+      "Avery 5160",
+      "Avery L7163",
+      "CSV",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "طباعة ملصقات العناوين البريدية",
+        description:
+          "الصق العناوين أو استورد ملف CSV لطباعة ملصقات العناوين دفعة واحدة. عاين أوراق Avery 5160 بحجم US Letter أو L7163 بحجم A4 وحدّد موضع الملصق الأول.",
+      },
+      de: {
+        name: "Adressetiketten drucken",
+        description:
+          "Füge Adressen ein oder importiere eine CSV-Datei, um mehrere Adressetiketten zu drucken. Prüfe die Vorschau für Avery 5160 auf US Letter oder L7163 auf A4 und lege die Startposition fest.",
+      },
+      en: {
+        name: "Mailing Label Printer",
+        description:
+          "Paste addresses or import a CSV to print batches of mailing labels. Preview Avery 5160 US Letter or L7163 A4 sheets and choose where the first label starts.",
+      },
+      es: {
+        name: "Impresión de etiquetas de dirección",
+        description:
+          "Pega direcciones o importa un CSV para imprimir etiquetas postales en lote. Previsualiza hojas Avery 5160 en US Letter o L7163 en A4 y elige dónde empieza la primera etiqueta.",
+      },
+      fr: {
+        name: "Impression d’étiquettes d’adresse",
+        description:
+          "Collez des adresses ou importez un CSV pour imprimer des étiquettes d’adresse par lot. Prévisualisez les planches Avery 5160 au format US Letter ou L7163 au format A4 et choisissez la première position.",
+      },
+      he: {
+        name: "הדפסת מדבקות כתובת לדואר",
+        description:
+          "הדביקו כתובות או ייבאו קובץ CSV להדפסת מדבקות כתובת בכמות גדולה. בדקו תצוגה מקדימה של גיליונות Avery 5160 בגודל US Letter או L7163 בגודל A4 וקבעו את מיקום המדבקה הראשונה.",
+      },
+      hi: {
+        name: "डाक पता लेबल प्रिंटर",
+        description:
+          "कई डाक पता लेबल एक साथ प्रिंट करने के लिए पते पेस्ट करें या CSV इंपोर्ट करें। Avery 5160 US Letter या L7163 A4 शीट का प्रीव्यू देखें और पहले लेबल की जगह चुनें।",
+      },
+      id: {
+        name: "Cetak Label Alamat Surat",
+        description:
+          "Tempel alamat atau impor CSV untuk mencetak banyak label alamat surat. Pratinjau lembar Avery 5160 US Letter atau L7163 A4 dan pilih posisi label pertama.",
+      },
+      it: {
+        name: "Stampa di etichette per indirizzi",
+        description:
+          "Incolla gli indirizzi o importa un CSV per stampare più etichette in una volta. Controlla l’anteprima dei fogli Avery 5160 in formato US Letter o L7163 in A4 e scegli da quale posizione iniziare.",
+      },
+      ja: {
+        name: "宛名ラベル一括印刷ツール",
+        description:
+          "住所を貼り付けるかCSVを読み込み、宛名ラベルをまとめて印刷します。Avery 5160 US LetterまたはL7163 A4の用紙をプレビューし、最初のラベル位置を選べます。",
+      },
+      ko: {
+        name: "주소 라벨 일괄 인쇄",
+        description:
+          "주소를 붙여넣거나 CSV를 불러와 주소 라벨을 일괄 인쇄하세요. Avery 5160 US Letter 또는 L7163 A4 라벨지를 미리 보고 첫 라벨 위치를 선택할 수 있습니다.",
+      },
+      ms: {
+        name: "Cetak Label Alamat Pos",
+        description:
+          "Tampal alamat atau import CSV untuk mencetak banyak label alamat pos sekali gus. Pratonton helaian Avery 5160 US Letter atau L7163 A4 dan pilih kedudukan label pertama.",
+      },
+      nl: {
+        name: "Adresetiketten afdrukken",
+        description:
+          "Plak adressen of importeer een CSV-bestand om meerdere adresetiketten af te drukken. Bekijk vellen Avery 5160 op US Letter of L7163 op A4 en kies de positie van het eerste etiket.",
+      },
+      no: {
+        name: "Skriv ut adresseetiketter",
+        description:
+          "Lim inn adresser eller importer en CSV-fil for å skrive ut flere adresseetiketter. Se en forhåndsvisning av Avery 5160 på US Letter eller L7163 på A4, og velg hvor den første etiketten skal stå.",
+      },
+      pl: {
+        name: "Drukowanie etykiet adresowych",
+        description:
+          "Wklej adresy lub zaimportuj CSV, aby wydrukować serię etykiet adresowych. Sprawdź podgląd arkusza Avery 5160 US Letter lub L7163 A4 i wybierz pozycję pierwszej etykiety.",
+      },
+      pt: {
+        name: "Impressão de etiquetas de endereço",
+        description:
+          "Cole endereços ou importe um CSV para imprimir etiquetas de endereço em lote. Confira folhas Avery 5160 em US Letter ou L7163 em A4 e escolha a posição da primeira etiqueta.",
+      },
+      ru: {
+        name: "Печать адресных этикеток",
+        description:
+          "Вставьте адреса или импортируйте CSV для пакетной печати адресных этикеток. Просмотрите лист Avery 5160 US Letter или L7163 A4 и выберите позицию первой этикетки.",
+      },
+      sv: {
+        name: "Skriv ut adressetiketter",
+        description:
+          "Klistra in adresser eller importera en CSV-fil för att skriva ut flera adressetiketter. Förhandsgranska Avery 5160 på US Letter eller L7163 på A4 och välj var första etiketten ska börja.",
+      },
+      th: {
+        name: "พิมพ์ฉลากจ่าหน้าซอง",
+        description:
+          "วางที่อยู่หรือนำเข้า CSV เพื่อพิมพ์ฉลากจ่าหน้าซองหลายรายการ ดูตัวอย่างแผ่น Avery 5160 ขนาด US Letter หรือ L7163 ขนาด A4 แล้วเลือกตำแหน่งฉลากแรก",
+      },
+      tr: {
+        name: "Posta Adres Etiketi Yazdırma Aracı",
+        description:
+          "Adresleri yapıştırın veya bir CSV içe aktararak posta adresi etiketlerini toplu yazdırın. Avery 5160 (US Letter) veya Avery L7163 (A4) yaprağının önizlemesini açın ve ilk etiketin konumunu seçin.",
+      },
+      vi: {
+        name: "In nhãn địa chỉ gửi thư",
+        description:
+          "Dán địa chỉ hoặc nhập CSV để in hàng loạt nhãn địa chỉ gửi thư. Xem trước tờ nhãn Avery 5160 khổ US Letter hoặc L7163 khổ A4 và chọn vị trí nhãn đầu tiên.",
+      },
+      "zh-CN": {
+        name: "批量地址标签打印工具",
+        description:
+          "粘贴收件地址或导入 CSV，批量打印地址标签。预览 Avery 5160 美式 Letter 或 L7163 A4 标签纸，并选择第一个标签的起始位置。",
+      },
+      "zh-TW": {
+        name: "批次地址標籤列印工具",
+        description:
+          "貼上收件地址或匯入 CSV，批次列印地址標籤。預覽 Avery 5160 美式 Letter 或 L7163 A4 標籤紙，並選擇第一張標籤的起始位置。",
+      },
+    },
+  },
+  {
     slug: "markdown-html-to-epub-converter",
     category: "document",
     icon: "book-open",

@@ -1,0 +1,23 @@
+{
+  "addresses": "Mottagaradresser",
+  "addressHint": "Skilj adresserna åt med en tom rad.",
+  "importCsv": "Importera CSV",
+  "csvHint": "Importen ersätter texten ovan. Den första raden innehåller kolumnrubriker.",
+  "csvError": "Välj en UTF-8-kodad CSV-fil med en rubrikrad och minst en adressrad.",
+  "layout": "Etikettark",
+  "letter": "US Letter · Avery 5160 · 30 etiketter",
+  "a4": "A4 · Avery L7163 · 14 etiketter",
+  "start": "Första etikettens position",
+  "startError": "Ange ett heltal från 1 till {max}.",
+  "textSize": "Textstorlek",
+  "preview": "Förhandsvisning av arket",
+  "labels": "Etiketter",
+  "sheets": "Ark",
+  "sheetPage": "Ark {page} av {total}",
+  "previous": "Föregående ark",
+  "next": "Nästa ark",
+  "empty": "Ange adresser för att förhandsgranska etiketterna.",
+  "tooLong": "Adress {number} ryms inte på etiketten. Minska textstorleken eller korta adressen.",
+  "print": "Skriv ut / Spara som PDF",
+  "printHint": "Skriv ut i faktisk storlek (100 %) och stäng av webbläsarens sidhuvud och sidfot."
+}

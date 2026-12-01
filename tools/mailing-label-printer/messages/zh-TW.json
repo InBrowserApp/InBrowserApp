@@ -1,0 +1,23 @@
+{
+  "addresses": "收件人地址",
+  "addressHint": "地址之間請空一行。",
+  "importCsv": "匯入 CSV",
+  "csvHint": "匯入會取代上方文字。第一列為標題列。",
+  "csvError": "請選擇含標題列和至少一列地址的 UTF-8 CSV。",
+  "layout": "標籤紙規格",
+  "letter": "美式 Letter · Avery 5160 · 30 張標籤",
+  "a4": "A4 · Avery L7163 · 14 張標籤",
+  "start": "第一張標籤的位置",
+  "startError": "請輸入 1 至 {max} 之間的整數。",
+  "textSize": "文字大小",
+  "preview": "標籤紙預覽",
+  "labels": "標籤數",
+  "sheets": "紙張數",
+  "sheetPage": "第 {page} 張，共 {total} 張",
+  "previous": "上一張",
+  "next": "下一張",
+  "empty": "輸入地址以預覽標籤。",
+  "tooLong": "地址 {number} 放不下。請縮小文字或縮短該地址。",
+  "print": "列印／另存為 PDF",
+  "printHint": "請以實際大小（100%）列印，並關閉瀏覽器頁首和頁尾。"
+}

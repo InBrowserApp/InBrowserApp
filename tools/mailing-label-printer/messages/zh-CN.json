@@ -1,0 +1,23 @@
+{
+  "addresses": "收件人地址",
+  "addressHint": "地址之间请空一行。",
+  "importCsv": "导入 CSV",
+  "csvHint": "导入会替换上方文本。第一行为表头。",
+  "csvError": "请选择含表头和至少一行地址的 UTF-8 CSV。",
+  "layout": "标签纸规格",
+  "letter": "美式 Letter · Avery 5160 · 30 张标签",
+  "a4": "A4 · Avery L7163 · 14 张标签",
+  "start": "第一个标签的位置",
+  "startError": "请输入 1 至 {max} 之间的整数。",
+  "textSize": "文字大小",
+  "preview": "标签纸预览",
+  "labels": "标签数",
+  "sheets": "纸张数",
+  "sheetPage": "第 {page} 张，共 {total} 张",
+  "previous": "上一张",
+  "next": "下一张",
+  "empty": "输入地址以预览标签。",
+  "tooLong": "地址 {number} 放不下。请缩小文字或缩短该地址。",
+  "print": "打印／另存为 PDF",
+  "printHint": "请按实际尺寸（100%）打印，并关闭浏览器页眉和页脚。"
+}

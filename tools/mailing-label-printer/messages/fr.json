@@ -1,0 +1,23 @@
+{
+  "addresses": "Adresses des destinataires",
+  "addressHint": "Séparez les adresses par une ligne vide.",
+  "importCsv": "Importer un CSV",
+  "csvHint": "L’importation remplace le texte ci-dessus. La première ligne contient les en-têtes.",
+  "csvError": "Choisissez un CSV en UTF-8 avec une ligne d’en-têtes et au moins une ligne d’adresse.",
+  "layout": "Planche d’étiquettes",
+  "letter": "US Letter · Avery 5160 · 30 étiquettes",
+  "a4": "A4 · Avery L7163 · 14 étiquettes",
+  "start": "Position de la première étiquette",
+  "startError": "Saisissez un entier compris entre 1 et {max}.",
+  "textSize": "Taille du texte",
+  "preview": "Aperçu de la planche",
+  "labels": "Étiquettes",
+  "sheets": "Planches",
+  "sheetPage": "Planche {page} sur {total}",
+  "previous": "Planche précédente",
+  "next": "Planche suivante",
+  "empty": "Saisissez des adresses pour afficher l’aperçu des étiquettes.",
+  "tooLong": "L’adresse {number} ne tient pas sur l’étiquette. Réduisez la taille du texte ou raccourcissez l’adresse.",
+  "print": "Imprimer / Enregistrer en PDF",
+  "printHint": "Imprimez en taille réelle (100 %) et désactivez les en-têtes et pieds de page du navigateur."
+}

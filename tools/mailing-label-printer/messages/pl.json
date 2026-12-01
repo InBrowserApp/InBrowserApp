@@ -1,0 +1,23 @@
+{
+  "addresses": "Adresy odbiorców",
+  "addressHint": "Oddzielaj adresy pustym wierszem.",
+  "importCsv": "Importuj CSV",
+  "csvHint": "Import zastąpi tekst powyżej. Pierwszy wiersz pliku zawiera nagłówki kolumn.",
+  "csvError": "Wybierz plik CSV w kodowaniu UTF-8 z nagłówkami i co najmniej jednym wierszem z adresem.",
+  "layout": "Arkusz etykiet",
+  "letter": "US Letter · Avery 5160 · 30 etykiet",
+  "a4": "A4 · Avery L7163 · 14 etykiet",
+  "start": "Pozycja pierwszej etykiety",
+  "startError": "Wpisz liczbę całkowitą od 1 do {max}.",
+  "textSize": "Rozmiar tekstu",
+  "preview": "Podgląd arkusza",
+  "labels": "Etykiety",
+  "sheets": "Arkusze",
+  "sheetPage": "Arkusz {page} z {total}",
+  "previous": "Poprzedni arkusz",
+  "next": "Następny arkusz",
+  "empty": "Wpisz adresy, aby zobaczyć podgląd etykiet.",
+  "tooLong": "Adres {number} się nie mieści. Zmniejsz tekst lub skróć ten adres.",
+  "print": "Drukuj / zapisz jako PDF",
+  "printHint": "Ustaw rzeczywisty rozmiar (100%) i wyłącz nagłówki oraz stopki przeglądarki."
+}
