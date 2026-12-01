@@ -223,6 +223,7 @@
     "@tool/gltf-viewer": "workspace:*",
     "@tool/gpu-information": "workspace:*",
     "@tool/gpx-kml-converter": "workspace:*",
+    "@tool/gpx-to-csv-converter": "workspace:*",
     "@tool/gpx-to-geojson-converter": "workspace:*",
     "@tool/gpx-track-merge-split": "workspace:*",
     "@tool/gpx-track-trimmer": "workspace:*",

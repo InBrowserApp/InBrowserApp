@@ -1084,6 +1084,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Trình chuyển đổi GPX sang CSV",
+    slug: "gpx-to-csv-converter",
+  },
+  {
+    category: "geo",
     name: "Trình chuyển đổi GPX sang GeoJSON",
     slug: "gpx-to-geojson-converter",
   },

@@ -1084,6 +1084,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX를 CSV로 변환",
+    slug: "gpx-to-csv-converter",
+  },
+  {
+    category: "geo",
     name: "GPX → GeoJSON 변환기",
     slug: "gpx-to-geojson-converter",
   },

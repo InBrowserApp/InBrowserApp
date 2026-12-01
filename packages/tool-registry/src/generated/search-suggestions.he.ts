@@ -1084,6 +1084,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "ממיר GPX ל־CSV",
+    slug: "gpx-to-csv-converter",
+  },
+  {
+    category: "geo",
     name: "ממיר GPX ל־GeoJSON",
     slug: "gpx-to-geojson-converter",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de GPX para CSV",
+  "description": "Converta trilhas, rotas e pontos de passagem de GPX para CSV. Preserve coordenadas, elevação, horários e números dos trechos. Confira as linhas e baixe o arquivo no navegador."
+}

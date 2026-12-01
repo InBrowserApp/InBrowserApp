@@ -48,10 +48,10 @@ export function readCsv(
   })
 }
 
-export function writeCsv(headers: string[], rows: string[][]): string {
-  return (
-    Papa.unparse([headers, ...rows], {
-      escapeFormulae: /^(?:[=\t\r\n]|[+\-@](?![\d(). -]+$))/,
-    }) + "\r\n"
-  )
+export function writeCsv(
+  headers: string[],
+  rows: (string | number)[][],
+  escapeFormulae = /^(?:[=\t\r\n]|[+\-@](?![\d(). -]+$))/
+): string {
+  return Papa.unparse([headers, ...rows], { escapeFormulae }) + "\r\n"
 }

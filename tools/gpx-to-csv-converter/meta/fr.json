@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur GPX vers CSV",
+  "description": "Convertissez les traces, itinéraires et points de cheminement GPX en CSV. Conservez les coordonnées, l’altitude, les horodatages et les numéros de segment. Prévisualisez les lignes et téléchargez le résultat dans votre navigateur."
+}

@@ -115,16 +115,3 @@ export function convertGpx(input: string) {
   const result: FeatureCollection = { type: "FeatureCollection", features }
   return JSON.stringify(result, null, 2)
 }
-
-export async function readGpxFile(file: File) {
-  const bytes = new Uint8Array(await file.arrayBuffer())
-  const little =
-    (bytes[0] === 0xff && bytes[1] === 0xfe) ||
-    (bytes[0] === 0x3c && bytes[1] === 0)
-  const big =
-    (bytes[0] === 0xfe && bytes[1] === 0xff) ||
-    (bytes[0] === 0 && bytes[1] === 0x3c)
-  return new TextDecoder(
-    little ? "utf-16le" : big ? "utf-16be" : "utf-8"
-  ).decode(bytes)
-}

@@ -1,0 +1,4 @@
+{
+  "name": "Omformer fra GPX til CSV",
+  "description": "Konverter GPX-spor, ruter og veipunkter til CSV. Behold koordinater, høyde, tidsstempler og segmentnumre. Se radene og last ned CSV-filen i nettleseren."
+}

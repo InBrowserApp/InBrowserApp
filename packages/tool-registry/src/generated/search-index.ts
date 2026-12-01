@@ -27794,6 +27794,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gpx-to-csv-converter",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "gpx",
+      "csv",
+      "spreadsheet",
+      "gps",
+      "track",
+      "route",
+      "waypoint",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل GPX إلى CSV",
+        description:
+          "حوّل المسارات المسجّلة والمخطّطة ونقاط المرور من GPX إلى CSV. احتفظ بالإحداثيات والارتفاع والطوابع الزمنية وأرقام المقاطع. عاين الصفوف ونزّل النتيجة من متصفحك.",
+      },
+      de: {
+        name: "GPX-zu-CSV-Konverter",
+        description:
+          "Wandle GPX-Tracks, Routen und Wegpunkte in CSV um. Koordinaten, Höhen, Zeitstempel und Segmentnummern bleiben erhalten. Prüfe die Vorschau und lade CSV im Browser herunter.",
+      },
+      en: {
+        name: "GPX to CSV Converter",
+        description:
+          "Convert GPX tracks, routes, and waypoints to CSV. Keep coordinates, elevation, timestamps, and segment numbers. Preview rows and download in your browser.",
+      },
+      es: {
+        name: "Conversor de GPX a CSV",
+        description:
+          "Convierte trayectos, rutas y puntos de paso de GPX a CSV. Conserva las coordenadas, la elevación, las marcas de tiempo y los números de segmento. Revisa las filas y descarga el archivo en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur GPX vers CSV",
+        description:
+          "Convertissez les traces, itinéraires et points de cheminement GPX en CSV. Conservez les coordonnées, l’altitude, les horodatages et les numéros de segment. Prévisualisez les lignes et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר GPX ל־CSV",
+        description:
+          "המירו מסלולים מוקלטים, מסלולים מתוכננים ונקודות ציון מ־GPX ל־CSV. שמרו את הקואורדינטות, הגובה, חותמות הזמן ומספרי המקטעים. בדקו את השורות והורידו את התוצאה מהדפדפן.",
+      },
+      hi: {
+        name: "GPX से CSV कन्वर्टर",
+        description:
+          "GPX ट्रैक, मार्ग और वेपॉइंट को CSV में बदलें। निर्देशांक, ऊँचाई, टाइमस्टैम्प और खंड संख्या बनाए रखें। पंक्तियों का पूर्वावलोकन देखें और CSV ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter GPX ke CSV",
+        description:
+          "Konversi jejak, rute, dan titik penanda GPX ke CSV. Pertahankan koordinat, elevasi, cap waktu, dan nomor segmen. Lihat pratinjau baris dan unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Convertitore da GPX a CSV",
+        description:
+          "Converti tracce, percorsi e waypoint GPX in CSV. Conserva coordinate, quota, data e ora e numeri di segmento. Controlla l’anteprima delle righe e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "GPX から CSV への変換",
+        description:
+          "GPX のトラック、ルート、ウェイポイントを CSV に変換します。座標、標高、時刻、セグメント番号を保持し、ブラウザーで行を確認してダウンロードできます。",
+      },
+      ko: {
+        name: "GPX를 CSV로 변환",
+        description:
+          "GPX 트랙, 경로, 웨이포인트를 CSV로 변환하세요. 좌표, 고도, 시각, 구간 번호를 유지하고 브라우저에서 행을 미리 본 뒤 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar GPX kepada CSV",
+        description:
+          "Tukar trek, laluan dan titik laluan GPX kepada CSV. Kekalkan koordinat, ketinggian, cap masa dan nombor segmen. Pratonton baris dan muat turun dalam pelayar.",
+      },
+      nl: {
+        name: "Converter van GPX naar CSV",
+        description:
+          "Zet GPX-tracks, routes en waypoints om naar CSV. Behoud coördinaten, hoogte, tijdstempels en segmentnummers. Bekijk de rijen en download de CSV in je browser.",
+      },
+      no: {
+        name: "Omformer fra GPX til CSV",
+        description:
+          "Konverter GPX-spor, ruter og veipunkter til CSV. Behold koordinater, høyde, tidsstempler og segmentnumre. Se radene og last ned CSV-filen i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter GPX na CSV",
+        description:
+          "Konwertuj ślady, trasy i punkty nawigacyjne z GPX na CSV. Zachowaj współrzędne, wysokość, znaczniki czasu i numery segmentów. Sprawdź wiersze i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de GPX para CSV",
+        description:
+          "Converta trilhas, rotas e pontos de passagem de GPX para CSV. Preserve coordenadas, elevação, horários e números dos trechos. Confira as linhas e baixe o arquivo no navegador.",
+      },
+      ru: {
+        name: "Конвертер GPX в CSV",
+        description:
+          "Преобразуйте треки, маршруты и путевые точки GPX в CSV. Сохраните координаты, высоту, метки времени и номера сегментов. Просматривайте строки и скачивайте результат в браузере.",
+      },
+      sv: {
+        name: "Konverterare från GPX till CSV",
+        description:
+          "Konvertera GPX-spår, rutter och waypoints till CSV. Behåll koordinater, höjd, tidsstämplar och segmentnummer. Förhandsvisa raderna och ladda ned CSV-filen i webbläsaren.",
+      },
+      th: {
+        name: "ตัวแปลง GPX เป็น CSV",
+        description:
+          "แปลงแทร็ก เส้นทาง และจุดอ้างอิง GPX เป็น CSV โดยเก็บพิกัด ระดับความสูง เวลา และหมายเลขช่วง ดูตัวอย่างแถวและดาวน์โหลดในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GPX’ten CSV’ye Dönüştürücü",
+        description:
+          "GPX izlerini, rotaları ve yol noktalarını CSV’ye dönüştürün. Koordinatları, yüksekliği, zaman damgalarını ve bölüm numaralarını koruyun. Satırları tarayıcıda önizleyip dosyayı indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi GPX sang CSV",
+        description:
+          "Chuyển vệt đường, tuyến đường và điểm đánh dấu GPX sang CSV. Giữ tọa độ, độ cao, dấu thời gian và số đoạn; xem trước các hàng và tải về trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GPX 转 CSV 转换器",
+        description:
+          "将 GPX 轨迹、路线和航点转换为 CSV，保留坐标、海拔、时间戳和轨迹段编号。在浏览器中预览行并下载。",
+      },
+      "zh-TW": {
+        name: "GPX 轉 CSV 轉換器",
+        description:
+          "將 GPX 軌跡、路線和航點轉換為 CSV，保留座標、海拔、時間戳記和軌跡段編號。在瀏覽器中預覽資料列並下載。",
+      },
+    },
+  },
+  {
     slug: "gpx-to-geojson-converter",
     category: "geo",
     secondaryCategories: ["json"],
