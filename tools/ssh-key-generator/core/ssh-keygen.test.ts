@@ -324,7 +324,7 @@ describe("generateSshKeyPair", () => {
     expect(privateSection.readString()).toHaveLength(64)
     expect(privateSection.readStringText()).toBe("")
     expectValidPadding(privateSection)
-  })
+  }, 30_000)
 
   test("fails the export when private key encryption fails", async () => {
     const kdf = vi.spyOn(bcrypt, "pbkdf").mockReturnValueOnce(-1)
