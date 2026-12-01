@@ -2419,6 +2419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "민감한 텍스트 마스킹",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "텍스트 통계",
     slug: "text-statistics",
   },

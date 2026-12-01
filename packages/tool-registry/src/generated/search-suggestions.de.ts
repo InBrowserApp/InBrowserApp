@@ -2419,6 +2419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Vertrauliche Textdaten schwärzen",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "Textstatistik",
     slug: "text-statistics",
   },

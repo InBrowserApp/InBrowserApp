@@ -317,6 +317,7 @@ catalog:
   highlight.js: ^11.12.0
   highwayhasher: ^0.4.4
   husky: ^9.1.7
+  ip-regex: 5.0.0
   is-ip: ^5.0.1
   jmespath: ^0.16.0
   jpeg-lossless-decoder-js: ^2.1.2
@@ -329,6 +330,7 @@ catalog:
   jsqr: ^1.4.0
   jspdf: ^4.2.1
   knip: ^6.45.1
+  libphonenumber-js: 1.13.17
   lint-staged: ^17.6.1
   lucide-react: ^1.74.0
   lunar-typescript: 1.8.7

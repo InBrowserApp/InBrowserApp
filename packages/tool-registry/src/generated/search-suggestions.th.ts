@@ -2419,6 +2419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "ซ่อนข้อมูลอ่อนไหวในข้อความ",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "สถิติข้อความ",
     slug: "text-statistics",
   },

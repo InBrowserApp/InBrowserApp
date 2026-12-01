@@ -2419,6 +2419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "テキストの機密情報マスキング",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "テキスト統計",
     slug: "text-statistics",
   },

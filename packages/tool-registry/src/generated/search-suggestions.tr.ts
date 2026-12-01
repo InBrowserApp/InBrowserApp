@@ -2419,6 +2419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Hassas Metin Maskeleme",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "Metin İstatistikleri",
     slug: "text-statistics",
   },

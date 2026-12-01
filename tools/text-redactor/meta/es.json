@@ -1,0 +1,4 @@
+{
+  "name": "Ocultar datos sensibles en texto",
+  "description": "Oculta direcciones de correo, teléfonos internacionales, direcciones IP, números de tarjetas de pago y frases personalizadas. Revisa y copia el resultado en el navegador."
+}

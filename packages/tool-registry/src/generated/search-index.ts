@@ -61791,6 +61791,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "text-redactor",
+    category: "text",
+    icon: "eye-off",
+    tags: [
+      "text",
+      "redact",
+      "mask",
+      "PII",
+      "privacy",
+      "email",
+      "phone",
+      "IP address",
+    ],
+    locales: {
+      ar: {
+        name: "إخفاء المعلومات الحساسة من النص",
+        description:
+          "أخفِ عناوين البريد الإلكتروني وأرقام الهواتف الدولية وعناوين IP وأرقام بطاقات الدفع والعبارات المخصصة في النص. راجع النتيجة وانسخها في متصفحك.",
+      },
+      de: {
+        name: "Vertrauliche Textdaten schwärzen",
+        description:
+          "Verberge E-Mail-Adressen, internationale Telefonnummern, IP-Adressen, Zahlungskartennummern und eigene Ausdrücke. Prüfe und kopiere das Ergebnis im Browser.",
+      },
+      en: {
+        name: "Sensitive Text Redactor",
+        description:
+          "Hide email addresses, international phone numbers, IP addresses, payment card numbers, and custom phrases in text. Review and copy the redacted result in your browser.",
+      },
+      es: {
+        name: "Ocultar datos sensibles en texto",
+        description:
+          "Oculta direcciones de correo, teléfonos internacionales, direcciones IP, números de tarjetas de pago y frases personalizadas. Revisa y copia el resultado en el navegador.",
+      },
+      fr: {
+        name: "Masquer les données sensibles dans un texte",
+        description:
+          "Masquez adresses e-mail, numéros de téléphone internationaux, adresses IP, numéros de carte de paiement et expressions personnalisées. Vérifiez et copiez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "הסתרת מידע רגיש בטקסט",
+        description:
+          "הסתירו כתובות דוא״ל, מספרי טלפון בינלאומיים, כתובות IP, מספרי כרטיסי תשלום וביטויים מותאמים בטקסט. בדקו והעתיקו את התוצאה בדפדפן.",
+      },
+      hi: {
+        name: "संवेदनशील टेक्स्ट छिपाएँ",
+        description:
+          "टेक्स्ट में ईमेल पते, अंतरराष्ट्रीय फ़ोन नंबर, IP पते, भुगतान कार्ड नंबर और अपनी लिखी पंक्तियाँ छिपाएँ। ब्राउज़र में परिणाम जाँचें और कॉपी करें।",
+      },
+      id: {
+        name: "Penyamaran Teks Sensitif",
+        description:
+          "Sembunyikan alamat email, nomor telepon internasional, alamat IP, nomor kartu pembayaran, dan frasa khusus dalam teks. Tinjau dan salin hasilnya di peramban.",
+      },
+      it: {
+        name: "Oscura dati sensibili nel testo",
+        description:
+          "Nascondi indirizzi email, numeri di telefono internazionali, indirizzi IP, numeri di carte di pagamento e frasi personalizzate. Controlla e copia il risultato nel browser.",
+      },
+      ja: {
+        name: "テキストの機密情報マスキング",
+        description:
+          "テキスト内のメールアドレス、国際電話番号、IPアドレス、決済カード番号、指定した語句を隠します。ブラウザーで処理結果を確認してコピーできます。",
+      },
+      ko: {
+        name: "민감한 텍스트 마스킹",
+        description:
+          "텍스트의 이메일 주소, 국제 전화번호, IP 주소, 결제 카드 번호와 지정한 문구를 가립니다. 브라우저에서 결과를 확인하고 복사하세요.",
+      },
+      ms: {
+        name: "Penyamaran Teks Sensitif",
+        description:
+          "Sembunyikan alamat e-mel, nombor telefon antarabangsa, alamat IP, nombor kad pembayaran dan frasa tersuai dalam teks. Semak dan salin hasilnya dalam pelayar.",
+      },
+      nl: {
+        name: "Gevoelige tekstgegevens afschermen",
+        description:
+          "Scherm e-mailadressen, internationale telefoonnummers, IP-adressen, betaalkaartnummers en eigen tekst af. Controleer en kopieer het resultaat in je browser.",
+      },
+      no: {
+        name: "Skjul sensitive opplysninger i tekst",
+        description:
+          "Skjul e-postadresser, internasjonale telefonnumre, IP-adresser, betalingskortnumre og egne uttrykk. Kontroller og kopier resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Ukrywanie poufnych danych w tekście",
+        description:
+          "Ukryj adresy e-mail, międzynarodowe numery telefonów, adresy IP, numery kart płatniczych i własne frazy. Sprawdź i skopiuj wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Ocultar dados sensíveis em texto",
+        description:
+          "Oculte endereços de email, telefones internacionais, endereços IP, números de cartões de pagamento e frases personalizadas. Reveja e copie o resultado no navegador.",
+      },
+      ru: {
+        name: "Скрытие конфиденциальных данных в тексте",
+        description:
+          "Скрывайте адреса электронной почты, международные телефоны, IP-адреса, номера платёжных карт и собственные фразы. Проверяйте и копируйте результат в браузере.",
+      },
+      sv: {
+        name: "Dölj känsliga uppgifter i text",
+        description:
+          "Dölj e-postadresser, internationella telefonnummer, IP-adresser, betalkortsnummer och egna fraser. Granska och kopiera resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ซ่อนข้อมูลอ่อนไหวในข้อความ",
+        description:
+          "ซ่อนอีเมล หมายเลขโทรศัพท์ระหว่างประเทศ ที่อยู่ IP หมายเลขบัตรชำระเงิน และข้อความที่กำหนดเอง ตรวจสอบและคัดลอกผลลัพธ์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Hassas Metin Maskeleme",
+        description:
+          "Metindeki e-posta adreslerini, uluslararası telefon numaralarını, IP adreslerini, ödeme kartı numaralarını ve özel ifadeleri gizleyin. Sonucu tarayıcınızda inceleyip kopyalayın.",
+      },
+      vi: {
+        name: "Ẩn thông tin nhạy cảm trong văn bản",
+        description:
+          "Ẩn địa chỉ email, số điện thoại quốc tế, địa chỉ IP, số thẻ thanh toán và cụm từ tùy chọn trong văn bản. Xem lại và sao chép kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "文本敏感信息脱敏",
+        description:
+          "在浏览器中隐藏文本里的邮箱地址、国际电话号码、IP 地址、银行卡号和自定义词句，预览并复制脱敏后的文本。",
+      },
+      "zh-TW": {
+        name: "敏感文字遮蔽工具",
+        description:
+          "隱藏文字中的電子郵件地址、國際電話號碼、IP 位址、付款卡號和自訂詞句，並在瀏覽器中檢查及複製結果。",
+      },
+    },
+  },
+  {
     slug: "text-statistics",
     category: "text",
     icon: "file-text",
