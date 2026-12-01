@@ -25091,6 +25091,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "graphql-schema-explorer",
+    category: "developer",
+    icon: "network",
+    tags: [
+      "graphql",
+      "schema",
+      "sdl",
+      "introspection",
+      "viewer",
+      "explorer",
+      "api",
+    ],
+    locales: {
+      ar: {
+        name: "مستكشف مخطط GraphQL",
+        description:
+          "تصفّح مخطط GraphQL بصيغة SDL أو نتيجة الاستبطان بصيغة JSON. ابحث عن الأنواع والحقول والوسائط وقيم التعداد والتوجيهات، ثم تتبّع مراجع الأنواع في متصفحك.",
+      },
+      de: {
+        name: "GraphQL-Schema-Explorer",
+        description:
+          "Durchsuchen Sie GraphQL-SDL oder Introspektions-JSON nach Typen, Feldern, Argumenten, Enum-Werten und Direktiven. Folgen Sie Typreferenzen direkt im Browser.",
+      },
+      en: {
+        name: "GraphQL Schema Explorer",
+        description:
+          "Browse GraphQL SDL or introspection JSON. Search types, fields, arguments, enum values, and directives, then follow type references in your browser.",
+      },
+      es: {
+        name: "Explorador de esquemas GraphQL",
+        description:
+          "Explora esquemas GraphQL en SDL o resultados de introspección en JSON. Busca tipos, campos, argumentos, valores de enumeración y directivas, y sigue las referencias entre tipos en tu navegador.",
+      },
+      fr: {
+        name: "Explorateur de schéma GraphQL",
+        description:
+          "Parcourez un schéma GraphQL en SDL ou un résultat d’introspection JSON. Recherchez des types, champs, arguments, valeurs d’énumération et directives, puis suivez les références de types dans votre navigateur.",
+      },
+      he: {
+        name: "סייר סכמות GraphQL",
+        description:
+          "עיינו בסכמת GraphQL ב-SDL או בתוצאת אינטרוספקציה ב-JSON. חפשו טיפוסים, שדות, ארגומנטים, ערכי Enum והנחיות ועקבו אחר הפניות לטיפוסים בדפדפן.",
+      },
+      hi: {
+        name: "GraphQL स्कीमा एक्सप्लोरर",
+        description:
+          "GraphQL SDL या इंट्रोस्पेक्शन JSON ब्राउज़ करें। टाइप, फ़ील्ड, आर्ग्युमेंट, एनम के मान और डायरेक्टिव खोजें, फिर उनके ज़रिए संबंधित टाइप ब्राउज़र में खोलें।",
+      },
+      id: {
+        name: "Penjelajah Skema GraphQL",
+        description:
+          "Jelajahi skema GraphQL dalam format SDL atau hasil introspeksi JSON. Cari tipe, field, argumen, nilai enum, dan direktif, lalu ikuti referensi tipe di browser.",
+      },
+      it: {
+        name: "Esploratore di schemi GraphQL",
+        description:
+          "Esplora schemi GraphQL in SDL o risultati di introspezione in JSON. Cerca tipi, campi, argomenti, valori enum e direttive e segui i riferimenti tra tipi nel browser.",
+      },
+      ja: {
+        name: "GraphQL スキーマエクスプローラー",
+        description:
+          "GraphQL の SDL やイントロスペクション JSON をブラウザで閲覧。型、フィールド、引数、列挙値、ディレクティブを検索し、参照先の型を確認できます。",
+      },
+      ko: {
+        name: "GraphQL 스키마 탐색기",
+        description:
+          "GraphQL SDL 또는 인트로스펙션 JSON을 살펴보세요. 타입, 필드, 인자, 열거형 값과 지시어를 검색하고 브라우저에서 참조된 타입으로 이동할 수 있습니다.",
+      },
+      ms: {
+        name: "Peneroka Skema GraphQL",
+        description:
+          "Terokai skema GraphQL dalam SDL atau hasil introspeksi dalam JSON. Cari jenis, medan, argumen, nilai enum dan arahan, kemudian ikuti rujukan antara jenis dalam pelayar anda.",
+      },
+      nl: {
+        name: "GraphQL-schemaverkenner",
+        description:
+          "Bekijk GraphQL SDL of introspectieresultaten in JSON. Zoek naar types, velden, argumenten, enumwaarden en directives en volg typeverwijzingen in je browser.",
+      },
+      no: {
+        name: "GraphQL-skjemautforsker",
+        description:
+          "Utforsk GraphQL-skjemaer i SDL eller introspeksjonsresultater i JSON. Søk etter typer, felter, argumenter, enum-verdier og direktiver, og følg typereferanser i nettleseren.",
+      },
+      pl: {
+        name: "Eksplorator schematów GraphQL",
+        description:
+          "Przeglądaj schematy GraphQL w SDL lub wyniki introspekcji w JSON. Wyszukuj typy, pola, argumenty, wartości wyliczeniowe i dyrektywy oraz przechodź między powiązanymi typami w przeglądarce.",
+      },
+      pt: {
+        name: "Explorador de esquemas GraphQL",
+        description:
+          "Explore esquemas GraphQL em SDL ou resultados de introspecção em JSON. Busque tipos, campos, argumentos, valores de enumeração e diretivas. Siga as referências de tipos no navegador.",
+      },
+      ru: {
+        name: "Обозреватель схем GraphQL",
+        description:
+          "Откройте GraphQL SDL или результат интроспекции в JSON. Ищите типы, поля, аргументы, значения перечислений и директивы и переходите по ссылкам на типы прямо в браузере.",
+      },
+      sv: {
+        name: "Utforskare för GraphQL-scheman",
+        description:
+          "Utforska GraphQL-scheman i SDL eller introspektionsresultat i JSON. Sök typer, fält, argument, enumvärden och direktiv och följ typreferenser i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือสำรวจสคีมา GraphQL",
+        description:
+          "เปิดดู GraphQL SDL หรือผลลัพธ์ introspection ในรูปแบบ JSON ค้นหาชนิดข้อมูล ฟิลด์ อาร์กิวเมนต์ ค่า enum และไดเรกทีฟ แล้วไปยังชนิดข้อมูลที่อ้างอิงได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GraphQL Şema Gezgini",
+        description:
+          "GraphQL SDL belgelerini veya JSON biçimindeki introspection sonuçlarını açın. Türleri, alanları, argümanları, enum değerlerini ve direktifleri arayın, ardından tür başvurularını tarayıcınızda izleyin.",
+      },
+      vi: {
+        name: "Trình khám phá schema GraphQL",
+        description:
+          "Duyệt GraphQL SDL hoặc JSON introspection. Tìm kiểu, trường, đối số, giá trị enum và directive, rồi theo các tham chiếu kiểu ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GraphQL Schema 浏览器",
+        description:
+          "浏览 GraphQL SDL 或内省结果 JSON。搜索类型、字段、参数、枚举值和指令，并在浏览器中跳转查看引用的类型。",
+      },
+      "zh-TW": {
+        name: "GraphQL Schema 瀏覽器",
+        description:
+          "在瀏覽器中開啟 GraphQL SDL 或內省查詢的 JSON 結果，搜尋型別、欄位、引數、列舉值與指令，並依型別參照繼續瀏覽。",
+      },
+    },
+  },
+  {
     slug: "graphviz-dot-previewer",
     category: "diagram",
     secondaryCategories: ["developer"],

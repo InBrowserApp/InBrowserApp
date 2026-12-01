@@ -1,0 +1,4 @@
+{
+  "name": "GraphQL Schema 浏览器",
+  "description": "浏览 GraphQL SDL 或内省结果 JSON。搜索类型、字段、参数、枚举值和指令，并在浏览器中跳转查看引用的类型。"
+}

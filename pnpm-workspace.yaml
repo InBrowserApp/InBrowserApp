@@ -321,6 +321,7 @@ catalog:
   jmespath: ^0.16.0
   jpeg-lossless-decoder-js: ^2.1.2
   js-yaml: ^5.5.0
+  graphql: ^17.1.0
   jsbarcode: ^3.12.3
   jsdom: ^31.0.1
   jsonc-parser: ^3.3.1

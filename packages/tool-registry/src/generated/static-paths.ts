@@ -17942,6 +17942,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "graphql-schema-explorer",
+    language: "ar",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "de",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "en",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "es",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "fr",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "he",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "hi",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "id",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "it",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "ja",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "ko",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "ms",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "nl",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "no",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "pl",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "pt",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "ru",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "sv",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "th",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "tr",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "vi",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "zh-CN",
+  },
+  {
+    slug: "graphql-schema-explorer",
+    language: "zh-TW",
+  },
+  {
     slug: "graphviz-dot-previewer",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Peneroka Skema GraphQL",
+  "description": "Terokai skema GraphQL dalam SDL atau hasil introspeksi dalam JSON. Cari jenis, medan, argumen, nilai enum dan arahan, kemudian ikuti rujukan antara jenis dalam pelayar anda."
+}

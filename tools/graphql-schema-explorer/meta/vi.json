@@ -1,0 +1,4 @@
+{
+  "name": "Trình khám phá schema GraphQL",
+  "description": "Duyệt GraphQL SDL hoặc JSON introspection. Tìm kiểu, trường, đối số, giá trị enum và directive, rồi theo các tham chiếu kiểu ngay trong trình duyệt."
+}

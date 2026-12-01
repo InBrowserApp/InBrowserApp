@@ -1,0 +1,4 @@
+{
+  "name": "Penjelajah Skema GraphQL",
+  "description": "Jelajahi skema GraphQL dalam format SDL atau hasil introspeksi JSON. Cari tipe, field, argumen, nilai enum, dan direktif, lalu ikuti referensi tipe di browser."
+}

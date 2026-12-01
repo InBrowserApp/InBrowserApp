@@ -202,6 +202,7 @@
     "@tool/gpx-to-geojson-converter": "workspace:*",
     "@tool/gpx-track-trimmer": "workspace:*",
     "@tool/gpx-viewer": "workspace:*",
+    "@tool/graphql-schema-explorer": "workspace:*",
     "@tool/graphviz-dot-previewer": "workspace:*",
     "@tool/gross-margin-markup-calculator": "workspace:*",
     "@tool/guitar-chord-finder": "workspace:*",

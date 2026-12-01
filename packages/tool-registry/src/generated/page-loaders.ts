@@ -245,6 +245,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/gpx-to-geojson-converter/page"),
   "gpx-track-trimmer": () => import("@tool/gpx-track-trimmer/page"),
   "gpx-viewer": () => import("@tool/gpx-viewer/page"),
+  "graphql-schema-explorer": () => import("@tool/graphql-schema-explorer/page"),
   "graphviz-dot-previewer": () => import("@tool/graphviz-dot-previewer/page"),
   "gross-margin-markup-calculator": () =>
     import("@tool/gross-margin-markup-calculator/page"),

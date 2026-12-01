@@ -1,0 +1,4 @@
+{
+  "name": "GraphQL Şema Gezgini",
+  "description": "GraphQL SDL belgelerini veya JSON biçimindeki introspection sonuçlarını açın. Türleri, alanları, argümanları, enum değerlerini ve direktifleri arayın, ardından tür başvurularını tarayıcınızda izleyin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "GraphQL-schemaverkenner",
+  "description": "Bekijk GraphQL SDL of introspectieresultaten in JSON. Zoek naar types, velden, argumenten, enumwaarden en directives en volg typeverwijzingen in je browser."
+}
