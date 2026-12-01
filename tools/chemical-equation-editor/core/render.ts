@@ -6,15 +6,20 @@ import "mathjax-full/js/input/tex/ams/AmsConfiguration.js"
 import "mathjax-full/js/input/tex/mhchem/MhchemConfiguration.js"
 import { mathjax } from "mathjax-full/js/mathjax.js"
 import { SVG } from "mathjax-full/js/output/svg.js"
+import { SafeHandler } from "mathjax-full/js/ui/safe/SafeHandler.js"
 
 const adaptor = liteAdaptor()
-RegisterHTMLHandler(adaptor)
+SafeHandler(RegisterHTMLHandler(adaptor))
 
 const tex = new TeX({ packages: ["base", "ams", "mhchem"] })
 const math = mathjax.document("", {
   InputJax: tex,
   // Keep text labels in one run so the browser can shape scripts like Arabic.
   OutputJax: new SVG({ fontCache: "local", mtextFont: "serif" }),
+  // SVG downloads contain notation without user-supplied links or styles.
+  safeOptions: {
+    allow: { URLs: "none", classes: "none", cssIDs: "none", styles: "none" },
+  },
 })
 
 type RenderResult =

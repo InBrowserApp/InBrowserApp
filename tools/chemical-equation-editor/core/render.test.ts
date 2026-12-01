@@ -35,6 +35,15 @@ describe("renderChemistry", () => {
     })
   })
 
+  it("omits links from exported SVG", () => {
+    const result = renderChemistry(
+      String.raw`A ->[{\mmlToken{mi}[href="https://example.test/"]{label}}] B`
+    )
+    expect(result.status).toBe("ready")
+    if (result.status === "ready")
+      expect(result.svg).not.toContain("example.test")
+  })
+
   it("distinguishes blank input from invalid notation and permits correction", () => {
     expect(renderChemistry("  ")).toEqual({ status: "empty" })
     expect(renderChemistry("SO4^{")).toEqual({ status: "invalid" })
