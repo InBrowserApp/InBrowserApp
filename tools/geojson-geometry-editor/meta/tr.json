@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON Geometri Düzenleyici",
+  "description": "GeoJSON'u harita üzerinde düzenleyin. Nokta, çizgi ve çokgen çizin, köşe noktalarını taşıyın veya araya yenilerini ekleyin. Düzenlenen GeoJSON'u tarayıcınızdan indirin."
+}

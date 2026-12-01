@@ -22,3 +22,14 @@
   background: var(--color-background);
   color: var(--color-muted-foreground);
 }
+
+.offline-map-vertex {
+  border: 2px solid var(--offline-map-accent);
+  border-radius: 999px;
+  background: var(--background);
+  cursor: grab;
+}
+
+.offline-map[data-drawing="true"] .leaflet-container {
+  cursor: crosshair;
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Editor de geometrias GeoJSON",
+  "description": "Edite GeoJSON em um mapa. Desenhe pontos, linhas e polígonos, mova ou insira vértices e baixe o GeoJSON editado no navegador."
+}

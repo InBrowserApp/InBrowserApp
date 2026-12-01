@@ -954,6 +954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Editor Geometri GeoJSON",
+    slug: "geojson-geometry-editor",
+  },
+  {
+    category: "geo",
     name: "Penyederhana GeoJSON",
     slug: "geojson-simplifier",
   },

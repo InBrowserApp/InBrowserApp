@@ -241,6 +241,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fraction-calculator": () => import("@tool/fraction-calculator/page"),
   "gamepad-tester": () => import("@tool/gamepad-tester/page"),
   "gcode-viewer": () => import("@tool/gcode-viewer/page"),
+  "geojson-geometry-editor": () => import("@tool/geojson-geometry-editor/page"),
   "geojson-simplifier": () => import("@tool/geojson-simplifier/page"),
   "geojson-validator": () => import("@tool/geojson-validator/page"),
   "geojson-viewer": () => import("@tool/geojson-viewer/page"),

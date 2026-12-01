@@ -197,6 +197,7 @@
     "@tool/fraction-calculator": "workspace:*",
     "@tool/gamepad-tester": "workspace:*",
     "@tool/gcode-viewer": "workspace:*",
+    "@tool/geojson-geometry-editor": "workspace:*",
     "@tool/geojson-simplifier": "workspace:*",
     "@tool/geojson-validator": "workspace:*",
     "@tool/geojson-viewer": "workspace:*",

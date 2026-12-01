@@ -17482,6 +17482,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "geojson-geometry-editor",
+    language: "ar",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "de",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "en",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "es",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "fr",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "he",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "hi",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "id",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "it",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "ja",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "ko",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "ms",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "nl",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "no",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "pl",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "pt",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "ru",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "sv",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "th",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "tr",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "vi",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "geojson-geometry-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "geojson-simplifier",
     language: "ar",
   },

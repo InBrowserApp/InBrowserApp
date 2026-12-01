@@ -1,0 +1,4 @@
+{
+  "name": "Éditeur de géométries GeoJSON",
+  "description": "Modifiez du GeoJSON sur une carte. Dessinez des points, des lignes et des polygones, déplacez ou insérez des sommets, puis téléchargez le GeoJSON modifié dans votre navigateur."
+}
