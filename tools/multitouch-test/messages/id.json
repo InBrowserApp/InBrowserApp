@@ -1,0 +1,10 @@
+{
+  "active": "Sentuhan aktif",
+  "peak": "Sentuhan terbanyak",
+  "reported": "Batas dari browser",
+  "unavailable": "Tidak tersedia",
+  "area": "Area tes sentuhan",
+  "hint": "Sentuh dan tahan dengan beberapa jari.",
+  "tryTouchscreen": "Buka tes ini di perangkat berlayar sentuh untuk mencobanya.",
+  "reset": "Mulai ulang tes"
+}

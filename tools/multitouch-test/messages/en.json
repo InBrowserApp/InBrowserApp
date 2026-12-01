@@ -1,0 +1,10 @@
+{
+  "active": "Active touches",
+  "peak": "Peak touches",
+  "reported": "Browser-reported limit",
+  "unavailable": "Unavailable",
+  "area": "Touch test area",
+  "hint": "Touch and hold with multiple fingers.",
+  "tryTouchscreen": "Open this test on a touchscreen to try it.",
+  "reset": "Reset test"
+}

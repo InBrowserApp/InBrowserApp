@@ -1,0 +1,10 @@
+{
+  "active": "Aktywne dotknięcia",
+  "peak": "Maks. w teście",
+  "reported": "Limit przeglądarki",
+  "unavailable": "Niedostępny",
+  "area": "Obszar testu dotyku",
+  "hint": "Dotknij obszaru kilkoma palcami i przytrzymaj.",
+  "tryTouchscreen": "Otwórz test na ekranie dotykowym, aby go wypróbować.",
+  "reset": "Zresetuj test"
+}

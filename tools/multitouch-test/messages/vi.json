@@ -1,0 +1,10 @@
+{
+  "active": "Điểm chạm hiện tại",
+  "peak": "Số điểm chạm cao nhất",
+  "reported": "Giới hạn trình duyệt báo",
+  "unavailable": "Không có dữ liệu",
+  "area": "Vùng kiểm tra cảm ứng",
+  "hint": "Chạm và giữ bằng nhiều ngón tay.",
+  "tryTouchscreen": "Mở công cụ này trên thiết bị có màn hình cảm ứng để thử.",
+  "reset": "Đặt lại phép thử"
+}

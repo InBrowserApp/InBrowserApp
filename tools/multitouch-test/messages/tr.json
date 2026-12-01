@@ -1,0 +1,10 @@
+{
+  "active": "Etkin temas sayısı",
+  "peak": "En yüksek temas sayısı",
+  "reported": "Tarayıcının bildirdiği sınır",
+  "unavailable": "Kullanılamıyor",
+  "area": "Dokunma testi alanı",
+  "hint": "Birden fazla parmağınızı alana dokundurun ve kaldırmadan bekleyin.",
+  "tryTouchscreen": "Denemek için bu testi dokunmatik ekranlı bir cihazda açın.",
+  "reset": "Testi sıfırla"
+}

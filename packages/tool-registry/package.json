@@ -383,6 +383,7 @@
     "@tool/mouse-tester": "workspace:*",
     "@tool/mp3-tag-editor": "workspace:*",
     "@tool/msg-emlx-to-eml-converter": "workspace:*",
+    "@tool/multitouch-test": "workspace:*",
     "@tool/murmurhash3-x64-128-hash-text-or-file": "workspace:*",
     "@tool/murmurhash3-x86-128-hash-text-or-file": "workspace:*",
     "@tool/murmurhash3-x86-32-hash-text-or-file": "workspace:*",

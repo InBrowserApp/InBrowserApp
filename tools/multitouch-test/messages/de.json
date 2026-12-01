@@ -1,0 +1,10 @@
+{
+  "active": "Aktive Kontakte",
+  "peak": "Höchstwert",
+  "reported": "Browserlimit",
+  "unavailable": "Nicht verfügbar",
+  "area": "Touch-Testbereich",
+  "hint": "Lege mehrere Finger auf und halte sie dort.",
+  "tryTouchscreen": "Öffne diesen Test auf einem Gerät mit Touchscreen.",
+  "reset": "Test zurücksetzen"
+}

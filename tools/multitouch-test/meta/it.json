@@ -1,0 +1,4 @@
+{
+  "name": "Test dello schermo multitouch",
+  "description": "Verifica quante dita rileva contemporaneamente il touchscreen. Segui gli indicatori in tempo reale, controlla il massimo osservato e consulta il limite dichiarato dal browser."
+}

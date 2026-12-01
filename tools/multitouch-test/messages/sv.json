@@ -1,0 +1,10 @@
+{
+  "active": "Aktiva beröringar",
+  "peak": "Uppmätt max",
+  "reported": "Webbläsarens gräns",
+  "unavailable": "Ej tillgängligt",
+  "area": "Testyta för beröring",
+  "hint": "Håll flera fingrar mot testytan.",
+  "tryTouchscreen": "Öppna testet på en pekskärm för att prova.",
+  "reset": "Återställ testet"
+}

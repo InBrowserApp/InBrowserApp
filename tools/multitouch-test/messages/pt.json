@@ -1,0 +1,10 @@
+{
+  "active": "Toques ativos",
+  "peak": "Máximo observado",
+  "reported": "Limite do navegador",
+  "unavailable": "Indisponível",
+  "area": "Área de teste de toque",
+  "hint": "Mantenha vários dedos sobre a tela.",
+  "tryTouchscreen": "Abra este teste em um dispositivo com tela sensível ao toque.",
+  "reset": "Reiniciar teste"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Test av pekskärm och multitouch",
+  "description": "Testa hur många fingrar pekskärmen registrerar samtidigt. Följ markörerna live, se det högsta uppmätta antalet samtidiga beröringar och kontrollera vilken gräns webbläsaren rapporterar."
+}

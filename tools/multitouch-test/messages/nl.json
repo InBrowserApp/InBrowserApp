@@ -1,0 +1,10 @@
+{
+  "active": "Actieve aanraakpunten",
+  "peak": "Gemeten maximum",
+  "reported": "Browserlimiet",
+  "unavailable": "Niet beschikbaar",
+  "area": "Testvlak voor aanrakingen",
+  "hint": "Houd meerdere vingers op het testvlak.",
+  "tryTouchscreen": "Open deze test op een touchscreen om hem uit te proberen.",
+  "reset": "Test resetten"
+}

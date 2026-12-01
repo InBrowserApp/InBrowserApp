@@ -1,0 +1,10 @@
+{
+  "active": "Contatti attivi",
+  "peak": "Massimo osservato",
+  "reported": "Limite del browser",
+  "unavailable": "Non disponibile",
+  "area": "Area di test tattile",
+  "hint": "Appoggia più dita e tienile sullo schermo.",
+  "tryTouchscreen": "Apri questo test su un dispositivo con touchscreen.",
+  "reset": "Azzera il test"
+}

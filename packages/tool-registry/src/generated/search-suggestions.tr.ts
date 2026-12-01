@@ -1883,6 +1883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "msg-emlx-to-eml-converter",
   },
   {
+    category: "misc",
+    name: "Dokunmatik Ekran ve Çoklu Dokunma Testi",
+    slug: "multitouch-test",
+  },
+  {
     category: "crypto",
     name: "MurmurHash3 (x64 128-bit) Metin veya Dosya Hash'i",
     slug: "murmurhash3-x64-128-hash-text-or-file",

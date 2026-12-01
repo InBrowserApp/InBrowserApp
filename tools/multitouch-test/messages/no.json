@@ -1,0 +1,10 @@
+{
+  "active": "Aktive berøringer",
+  "peak": "Målt maksimum",
+  "reported": "Nettleserens grense",
+  "unavailable": "Ikke tilgjengelig",
+  "area": "Testområde for berøring",
+  "hint": "Hold flere fingre mot testområdet.",
+  "tryTouchscreen": "Åpne testen på en berøringsskjerm for å prøve.",
+  "reset": "Tilbakestill testen"
+}

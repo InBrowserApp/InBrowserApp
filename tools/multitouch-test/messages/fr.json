@@ -1,0 +1,10 @@
+{
+  "active": "Contacts actifs",
+  "peak": "Maximum observé",
+  "reported": "Limite du navigateur",
+  "unavailable": "Indisponible",
+  "area": "Zone de test tactile",
+  "hint": "Posez plusieurs doigts et gardez-les sur l’écran.",
+  "tryTouchscreen": "Ouvrez ce test sur un appareil à écran tactile pour l’essayer.",
+  "reset": "Réinitialiser le test"
+}
