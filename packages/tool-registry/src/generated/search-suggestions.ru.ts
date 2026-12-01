@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "Пакетное переименование файлов",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "Пакетный конвертер изображений – JPG, PNG и WebP",
     slug: "batch-image-converter",

@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "Dateien stapelweise umbenennen",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "Bilder stapelweise konvertieren – JPG, PNG & WebP",
     slug: "batch-image-converter",

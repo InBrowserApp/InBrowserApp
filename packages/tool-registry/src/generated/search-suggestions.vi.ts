@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "Đổi tên tệp hàng loạt",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "Chuyển đổi ảnh hàng loạt – JPG, PNG và WebP",
     slug: "batch-image-converter",

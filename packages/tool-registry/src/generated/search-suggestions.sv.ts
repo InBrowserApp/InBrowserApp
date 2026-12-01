@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "Byt namn på flera filer",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "Konvertera bilder i grupp – JPG, PNG och WebP",
     slug: "batch-image-converter",

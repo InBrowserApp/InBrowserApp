@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "שינוי שמות קבצים באצווה",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "ממיר תמונות באצווה – JPG, PNG ו-WebP",
     slug: "batch-image-converter",

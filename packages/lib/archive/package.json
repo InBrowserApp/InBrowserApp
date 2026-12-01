@@ -10,7 +10,8 @@
     "./mime": "./src/core/mime.ts",
     "./path": "./src/core/path.ts",
     "./types": "./src/core/types.ts",
-    "./worker": "./src/workers/open-worker-archive.ts"
+    "./worker": "./src/workers/open-worker-archive.ts",
+    "./write-zip": "./src/core/write-zip.ts"
   },
   "dependencies": {
     "@zip.js/zip.js": "catalog:"

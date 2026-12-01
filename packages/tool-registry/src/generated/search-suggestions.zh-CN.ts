@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "批量文件重命名",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "批量图片转换 – JPG、PNG 和 WebP",
     slug: "batch-image-converter",

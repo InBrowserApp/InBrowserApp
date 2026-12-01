@@ -1,0 +1,4 @@
+{
+  "name": "Renombrador de archivos por lotes",
+  "description": "Cambia el nombre de varios archivos con búsqueda y sustitución, prefijos, sufijos o numeración. Previsualiza los nombres nuevos y descarga las copias renombradas en un ZIP."
+}

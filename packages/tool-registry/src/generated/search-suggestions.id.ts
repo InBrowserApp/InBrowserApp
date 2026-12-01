@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "Pengubah Nama Berkas Massal",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "Konverter Gambar Massal – JPG, PNG dan WebP",
     slug: "batch-image-converter",

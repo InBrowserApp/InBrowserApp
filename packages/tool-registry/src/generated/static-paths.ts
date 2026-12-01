@@ -4602,6 +4602,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "batch-file-renamer",
+    language: "ar",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "de",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "en",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "es",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "fr",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "he",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "hi",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "id",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "it",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "ja",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "ko",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "ms",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "nl",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "no",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "pl",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "pt",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "ru",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "sv",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "th",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "tr",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "vi",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "zh-CN",
+  },
+  {
+    slug: "batch-file-renamer",
+    language: "zh-TW",
+  },
+  {
     slug: "batch-image-converter",
     language: "ar",
   },
