@@ -89,14 +89,18 @@ export default function ChemicalEquationBalancer({
                 failedLabel={messages.copyFailed}
                 className="min-h-9"
               />
-              <Button asChild className="min-h-9">
-                <a
-                  href={`${prefix}/tools/chemical-equation-editor/#equation=${encodeURIComponent(equation)}`}
-                  data-astro-prefetch="false"
-                >
-                  <FilePenLine data-icon="inline-start" aria-hidden="true" />
-                  {messages.openEditor}
-                </a>
+              <Button
+                type="button"
+                className="min-h-9"
+                onClick={() => {
+                  const fragment = new URLSearchParams({ equation })
+                  window.location.assign(
+                    `${prefix}/tools/chemical-equation-editor/#${fragment}`
+                  )
+                }}
+              >
+                <FilePenLine data-icon="inline-start" aria-hidden="true" />
+                {messages.openEditor}
               </Button>
             </div>
           )}
