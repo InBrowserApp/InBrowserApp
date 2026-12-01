@@ -4,7 +4,7 @@ import { webcrypto } from "node:crypto"
 
 import {
   BasicConstraintsExtension,
-  type JsonNameParams,
+  type JsonName,
   KeyUsageFlags,
   KeyUsagesExtension,
   X509Certificate,
@@ -157,10 +157,10 @@ test("normalizes textual name differences and preserves the RDN sequence", async
     notBefore: new Date("2020-01-01T00:00:00Z"),
     notAfter: new Date("2040-01-01T00:00:00Z"),
   }
-  const matchingIssuer: JsonNameParams = [
+  const matchingIssuer: JsonName = [
     { OU: ["  cert   TEAM  "], CN: ["certificate authority"] },
   ]
-  const separateRdns: JsonNameParams = [
+  const separateRdns: JsonName = [
     { OU: ["Cert Team"] },
     { CN: ["Certificate Authority"] },
   ]
