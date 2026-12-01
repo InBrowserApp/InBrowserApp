@@ -154,23 +154,28 @@ function GrossMarginMarkupCalculator({
   return (
     <div className="grid items-start gap-5 lg:grid-cols-2">
       <section className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-6">
-        <div className="grid min-w-0 gap-2">
-          <Label htmlFor={id + "-mode"}>{messages.calculateFrom}</Label>
-          <select
-            id={id + "-mode"}
-            className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2.5 text-base outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 md:text-sm dark:scheme-dark"
-            value={mode}
-            onChange={(event) =>
-              setMode(event.currentTarget.value as PricingMode)
-            }
-          >
+        <fieldset className="min-w-0">
+          <legend className="mb-2 text-sm font-medium">
+            {messages.calculateFrom}
+          </legend>
+          <div className="flex flex-wrap gap-2">
             {pricingModes.map((option) => (
-              <option key={option} value={option}>
+              <label
+                key={option}
+                className="flex min-h-11 min-w-0 cursor-pointer items-center gap-2 rounded-lg border border-input px-2.5 py-2 text-sm leading-snug has-checked:border-foreground/40 has-checked:bg-muted/60"
+              >
+                <input
+                  type="radio"
+                  name={id + "-mode"}
+                  checked={mode === option}
+                  className="size-4 shrink-0 accent-foreground"
+                  onChange={() => setMode(option)}
+                />
                 {messages[option]}
-              </option>
+              </label>
             ))}
-          </select>
-        </div>
+          </div>
+        </fieldset>
         <div className="grid gap-4 sm:grid-cols-2">
           {fields.map(({ key, label, value: input, error, change }) => {
             const fieldId = id + "-" + key

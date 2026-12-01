@@ -7,7 +7,13 @@ import messages from "./messages/en.json"
 afterEach(cleanup)
 
 function change(label: string, value: string) {
-  fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  fireEvent.change(screen.getByRole("textbox", { name: label }), {
+    target: { value },
+  })
+}
+
+function chooseMode(label: string) {
+  fireEvent.click(screen.getByRole("radio", { name: label }))
 }
 
 test("compares profit and rates, reports zero denominators, and recovers from invalid prices", () => {
@@ -31,22 +37,22 @@ test("switches between target modes while keeping each input", () => {
   render(<Client lang="en" messages={messages} />)
   change(messages.sellingPrice, "17")
   change(messages.unitCost, "10")
-  change(messages.calculateFrom, "targetMargin")
+  chooseMode(messages.targetMargin)
   change(messages.targetMargin, "30")
   expect(screen.getByText("14.29")).toBeTruthy()
   expect(screen.getByText("30.02%")).toBeTruthy()
   change(messages.targetMargin, "100")
   expect(screen.getByText(messages.marginError)).toBeTruthy()
-  change(messages.calculateFrom, "targetMarkup")
+  chooseMode(messages.targetMarkup)
   expect(screen.getByText("12.50")).toBeTruthy()
   change(messages.targetMarkup, "-100")
   expect(screen.getByText(messages.minimumPrice)).toBeTruthy()
   change(messages.unitCost, "0")
   expect(screen.getByText(messages.positiveCostError)).toBeTruthy()
-  change(messages.calculateFrom, "sellingPrice")
+  chooseMode(messages.sellingPrice)
   expect(
-    screen.getByLabelText<HTMLInputElement>(messages.sellingPrice).value
-  ).toBe("17")
+    screen.getByRole("textbox", { name: messages.sellingPrice })
+  ).toHaveProperty("value", "17")
   change(messages.unitCost, "")
   expect(screen.getByText(messages.emptyResult)).toBeTruthy()
 })
@@ -60,7 +66,7 @@ test("preserves a small loss and renders large finite results as finite values",
   change(messages.sellingPrice, "1e308")
   expect(screen.getByRole("status").textContent).toContain("1.00000e+610%")
   change(messages.unitCost, "1e308")
-  change(messages.calculateFrom, "targetMarkup")
+  chooseMode(messages.targetMarkup)
   change(messages.targetMarkup, "1e308")
   expect(screen.getByText("≈1.00000e+614")).toBeTruthy()
 })
