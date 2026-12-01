@@ -1619,6 +1619,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "نقل نغمات MusicXML",
+    slug: "musicxml-transposer",
+  },
+  {
+    category: "music",
     name: "عارض MusicXML",
     slug: "musicxml-viewer",
   },

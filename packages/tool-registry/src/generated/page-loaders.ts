@@ -403,6 +403,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/musicxml-to-midi-converter/page"),
   "musicxml-to-pdf-converter": () =>
     import("@tool/musicxml-to-pdf-converter/page"),
+  "musicxml-transposer": () => import("@tool/musicxml-transposer/page"),
   "musicxml-viewer": () => import("@tool/musicxml-viewer/page"),
   "my-ip-address": () => import("@tool/my-ip-address/page"),
   "nanoid-generator": () => import("@tool/nanoid-generator/page"),

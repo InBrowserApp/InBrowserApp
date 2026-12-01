@@ -1,0 +1,14 @@
+{
+  "chooseFile": "楽譜を選択",
+  "changeFile": "楽譜を変更",
+  "dropHint": "または MusicXML や MXL ファイルをここにドロップ",
+  "privacy": "楽譜はこの端末内で処理されます。",
+  "example": "サンプル楽譜を試す",
+  "semitones": "移調幅（半音）",
+  "hint": "音を上げるには正の数を、下げるには負の数を入力します。",
+  "download": "移調した MusicXML をダウンロード",
+  "processing": "楽譜を移調しています…",
+  "invalidScore": "このファイルを MusicXML の楽譜として読み込めませんでした。別の .musicxml、.xml、.mxl ファイルをお試しください。",
+  "unsupportedNotation": "この楽譜にはタブ譜、コードダイアグラム、または標準的でない音高表記が使われています。楽譜編集ソフトで移調してください。",
+  "pitchOutOfRange": "MusicXML が扱えるオクターブの範囲を外れる音符があります。移調幅を小さくしてください。"
+}

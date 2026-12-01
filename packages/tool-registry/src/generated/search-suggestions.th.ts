@@ -1619,6 +1619,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "เครื่องมือเปลี่ยนคีย์ MusicXML",
+    slug: "musicxml-transposer",
+  },
+  {
+    category: "music",
     name: "โปรแกรมดูโน้ตเพลง MusicXML",
     slug: "musicxml-viewer",
   },

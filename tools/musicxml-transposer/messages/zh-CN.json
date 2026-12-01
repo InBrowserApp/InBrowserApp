@@ -1,0 +1,14 @@
+{
+  "chooseFile": "选择乐谱",
+  "changeFile": "更换乐谱",
+  "dropHint": "或将 MusicXML 或 MXL 文件拖放到这里",
+  "privacy": "乐谱保留在此设备上。",
+  "example": "试用示例乐谱",
+  "semitones": "移调半音数",
+  "hint": "输入正数升高音高，输入负数降低音高。",
+  "download": "下载移调后的 MusicXML",
+  "processing": "正在移调乐谱…",
+  "invalidScore": "无法将此文件读取为 MusicXML 乐谱。请尝试其他 .musicxml、.xml 或 .mxl 文件。",
+  "unsupportedNotation": "乐谱使用了六线谱、和弦图或非标准音高记谱法。请使用记谱软件移调。",
+  "pitchOutOfRange": "部分音符将超出 MusicXML 的八度范围。请尝试较小的移调幅度。"
+}

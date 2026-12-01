@@ -330,6 +330,7 @@
     "@tool/musicxml-to-image-converter": "workspace:*",
     "@tool/musicxml-to-midi-converter": "workspace:*",
     "@tool/musicxml-to-pdf-converter": "workspace:*",
+    "@tool/musicxml-transposer": "workspace:*",
     "@tool/musicxml-viewer": "workspace:*",
     "@tool/my-ip-address": "workspace:*",
     "@tool/nanoid-generator": "workspace:*",

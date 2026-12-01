@@ -1619,6 +1619,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "MusicXML-Partituren transponieren",
+    slug: "musicxml-transposer",
+  },
+  {
+    category: "music",
     name: "MusicXML-Betrachter",
     slug: "musicxml-viewer",
   },

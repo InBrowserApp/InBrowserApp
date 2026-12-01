@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Wybierz partyturę",
+  "changeFile": "Wybierz inną partyturę",
+  "dropHint": "lub przeciągnij tutaj plik MusicXML lub MXL",
+  "privacy": "Partytura pozostaje na tym urządzeniu.",
+  "example": "Wypróbuj przykładową partyturę",
+  "semitones": "Przesunięcie w półtonach",
+  "hint": "Liczba dodatnia podwyższa dźwięki, a ujemna je obniża.",
+  "download": "Pobierz transponowany plik MusicXML",
+  "processing": "Transponowanie partytury…",
+  "invalidScore": "Nie udało się odczytać pliku jako partytury MusicXML. Spróbuj użyć innego pliku .musicxml, .xml lub .mxl.",
+  "unsupportedNotation": "Partytura zawiera tabulaturę, diagramy akordów lub nietypowy zapis wysokości dźwięku. Użyj edytora nut do transpozycji.",
+  "pitchOutOfRange": "Niektóre nuty wykroczyłyby poza zakres oktaw formatu MusicXML. Zmniejsz liczbę półtonów."
+}

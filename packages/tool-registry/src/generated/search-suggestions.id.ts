@@ -1619,6 +1619,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Transposisi Partitur MusicXML",
+    slug: "musicxml-transposer",
+  },
+  {
+    category: "music",
     name: "Penampil MusicXML",
     slug: "musicxml-viewer",
   },

@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Pilih skor muzik",
+  "changeFile": "Tukar skor muzik",
+  "dropHint": "atau lepaskan fail MusicXML atau MXL di sini",
+  "privacy": "Skor anda kekal pada peranti ini.",
+  "example": "Cuba skor contoh",
+  "semitones": "Peralihan nada (semiton)",
+  "hint": "Masukkan nombor positif untuk menaikkan pic atau nombor negatif untuk menurunkannya.",
+  "download": "Muat turun MusicXML yang telah dilaraskan",
+  "processing": "Melaraskan nada skor…",
+  "invalidScore": "Fail ini tidak dapat dibaca sebagai skor MusicXML. Cuba fail .musicxml, .xml atau .mxl yang lain.",
+  "unsupportedNotation": "Skor ini menggunakan tablatur, rajah kord atau notasi pic yang tidak standard. Gunakan penyunting skor untuk melaraskan nadanya.",
+  "pitchOutOfRange": "Sesetengah not akan berada di luar julat oktaf MusicXML. Cuba peralihan yang lebih kecil."
+}

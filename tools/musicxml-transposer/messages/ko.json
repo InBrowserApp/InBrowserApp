@@ -1,0 +1,14 @@
+{
+  "chooseFile": "악보 선택",
+  "changeFile": "악보 변경",
+  "dropHint": "또는 MusicXML이나 MXL 파일을 여기에 끌어다 놓으세요",
+  "privacy": "악보는 이 기기에서 처리됩니다.",
+  "example": "예제 악보로 해보기",
+  "semitones": "조옮김 간격(반음 단위)",
+  "hint": "음을 높이려면 양수를, 낮추려면 음수를 입력하세요.",
+  "download": "조옮김한 MusicXML 다운로드",
+  "processing": "악보 조옮김 중…",
+  "invalidScore": "이 파일을 MusicXML 악보로 읽을 수 없습니다. 다른 .musicxml, .xml 또는 .mxl 파일을 선택하세요.",
+  "unsupportedNotation": "태블러처, 코드 운지표 또는 표준과 다른 음높이 표기가 포함된 악보입니다. 악보 편집 프로그램에서 조옮김하세요.",
+  "pitchOutOfRange": "일부 음표가 MusicXML의 옥타브 범위를 벗어납니다. 조옮김 간격을 줄여 보세요."
+}

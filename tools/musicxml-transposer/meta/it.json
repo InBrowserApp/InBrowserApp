@@ -1,0 +1,4 @@
+{
+  "name": "Trasposizione di spartiti MusicXML",
+  "description": "Trasponi uno spartito MusicXML o MXL verso l’alto o verso il basso per semitoni. Sposta note, armature di chiave e sigle degli accordi, poi scarica il MusicXML modificabile."
+}

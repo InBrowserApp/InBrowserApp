@@ -1619,6 +1619,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Chuyển giọng bản nhạc MusicXML",
+    slug: "musicxml-transposer",
+  },
+  {
+    category: "music",
     name: "Trình xem MusicXML",
     slug: "musicxml-viewer",
   },

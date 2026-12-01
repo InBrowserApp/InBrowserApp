@@ -29718,6 +29718,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "musicxml-transposer",
+    language: "ar",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "de",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "en",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "es",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "fr",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "he",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "hi",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "id",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "it",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "ja",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "ko",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "ms",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "nl",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "no",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "pl",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "pt",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "ru",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "sv",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "th",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "tr",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "vi",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "zh-CN",
+  },
+  {
+    slug: "musicxml-transposer",
+    language: "zh-TW",
+  },
+  {
     slug: "musicxml-viewer",
     language: "ar",
   },
