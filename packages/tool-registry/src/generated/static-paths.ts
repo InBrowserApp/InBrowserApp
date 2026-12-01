@@ -54006,6 +54006,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "xpath-tester",
+    language: "ar",
+  },
+  {
+    slug: "xpath-tester",
+    language: "de",
+  },
+  {
+    slug: "xpath-tester",
+    language: "en",
+  },
+  {
+    slug: "xpath-tester",
+    language: "es",
+  },
+  {
+    slug: "xpath-tester",
+    language: "fr",
+  },
+  {
+    slug: "xpath-tester",
+    language: "he",
+  },
+  {
+    slug: "xpath-tester",
+    language: "hi",
+  },
+  {
+    slug: "xpath-tester",
+    language: "id",
+  },
+  {
+    slug: "xpath-tester",
+    language: "it",
+  },
+  {
+    slug: "xpath-tester",
+    language: "ja",
+  },
+  {
+    slug: "xpath-tester",
+    language: "ko",
+  },
+  {
+    slug: "xpath-tester",
+    language: "ms",
+  },
+  {
+    slug: "xpath-tester",
+    language: "nl",
+  },
+  {
+    slug: "xpath-tester",
+    language: "no",
+  },
+  {
+    slug: "xpath-tester",
+    language: "pl",
+  },
+  {
+    slug: "xpath-tester",
+    language: "pt",
+  },
+  {
+    slug: "xpath-tester",
+    language: "ru",
+  },
+  {
+    slug: "xpath-tester",
+    language: "sv",
+  },
+  {
+    slug: "xpath-tester",
+    language: "th",
+  },
+  {
+    slug: "xpath-tester",
+    language: "tr",
+  },
+  {
+    slug: "xpath-tester",
+    language: "vi",
+  },
+  {
+    slug: "xpath-tester",
+    language: "zh-CN",
+  },
+  {
+    slug: "xpath-tester",
+    language: "zh-TW",
+  },
+  {
     slug: "xxhash-xxh3-128-hash-text-or-file",
     language: "ar",
   },

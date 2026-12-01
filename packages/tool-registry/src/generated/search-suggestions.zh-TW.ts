@@ -2938,6 +2938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xml-to-json-converter",
   },
   {
+    category: "json",
+    name: "XPath 測試器",
+    slug: "xpath-tester",
+  },
+  {
     category: "crypto",
     name: "xxHash (XXH3 128) 雜湊文字或檔案",
     slug: "xxhash-xxh3-128-hash-text-or-file",

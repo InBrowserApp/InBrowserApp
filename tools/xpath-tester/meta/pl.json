@@ -1,0 +1,4 @@
+{
+  "name": "Tester XPath",
+  "description": "Testuj wyrażenia XPath 1.0 na danych XML w przeglądarce. Sprawdzaj pasujące węzły, atrybuty i wartości skalarne także w XML z przestrzeniami nazw."
+}

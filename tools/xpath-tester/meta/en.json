@@ -1,0 +1,4 @@
+{
+  "name": "XPath Tester",
+  "description": "Test XPath 1.0 expressions against XML in your browser. Inspect matching nodes, attributes and scalar values, including XML with namespaces."
+}

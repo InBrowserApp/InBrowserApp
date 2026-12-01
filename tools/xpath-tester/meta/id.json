@@ -1,0 +1,4 @@
+{
+  "name": "Penguji XPath",
+  "description": "Uji ekspresi XPath 1.0 pada XML di browser. Periksa simpul dan atribut yang cocok serta nilai skalar, termasuk pada XML yang menggunakan namespace."
+}
