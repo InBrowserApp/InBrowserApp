@@ -2558,6 +2558,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "3d-cad",
+    name: "โปรแกรมแปลง SVG เป็น DXF",
+    slug: "svg-to-dxf-converter",
+  },
+  {
     category: "image",
     name: "ตัวแปลง SVG เป็นรูปภาพ",
     slug: "svg-to-image-converter",

@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Chọn tệp SVG",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả bản vẽ SVG vào đây",
+  "privacy": "Tệp được giữ trên thiết bị của bạn.",
+  "example": "Thử ví dụ",
+  "reading": "Đang đọc các đường bao vector…",
+  "failed": "Không mở được tệp SVG này. Hãy kiểm tra tệp hoặc xuất một tệp SVG mới từ trình chỉnh sửa.",
+  "empty": "Không tìm thấy đường bao vector được hỗ trợ. Hãy chuyển văn bản hoặc ký hiệu thành đường dẫn rồi thử lại.",
+  "preview": "Bản xem trước đường bao DXF",
+  "units": "Đơn vị DXF",
+  "millimeters": "Milimét (mm)",
+  "inches": "Inch (in)",
+  "size": "Kích thước đường bao",
+  "omitted": "Một phần nội dung SVG đã bị bỏ qua. Hãy kiểm tra các đường bao trước khi dùng tệp DXF.",
+  "download": "Tải xuống DXF"
+}

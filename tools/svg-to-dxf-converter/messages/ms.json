@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih fail SVG",
+  "changeFile": "Ganti fail",
+  "dropHint": "atau lepaskan lukisan SVG di sini",
+  "privacy": "Fail kekal pada peranti anda.",
+  "example": "Cuba contoh",
+  "reading": "Membaca garis luar vektor…",
+  "failed": "Fail SVG ini tidak dapat dibuka. Semak fail atau eksport SVG baharu daripada penyunting anda.",
+  "empty": "Tiada garis luar vektor yang disokong. Tukar teks atau simbol kepada laluan dan cuba lagi.",
+  "preview": "Pratonton garis luar DXF",
+  "units": "Unit DXF",
+  "millimeters": "Milimeter (mm)",
+  "inches": "Inci (in)",
+  "size": "Saiz garis luar",
+  "omitted": "Sebahagian kandungan SVG dilangkau. Semak garis luar sebelum menggunakan DXF.",
+  "download": "Muat turun DXF"
+}

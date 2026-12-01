@@ -65423,6 +65423,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "svg-to-dxf-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram", "image"],
+    icon: "arrow-left-right",
+    tags: [
+      "svg",
+      "dxf",
+      "svg to dxf",
+      "cad",
+      "vector",
+      "polyline",
+      "laser cutting",
+      "cnc",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل SVG إلى DXF",
+        description:
+          "حوّل الحدود المتجهية في SVG إلى DXF في متصفحك. عاين أبعاد الرسم ونزّل خطوطًا متعددة قابلة للتحرير في برامج CAD بالمليمتر أو البوصة.",
+      },
+      de: {
+        name: "SVG-zu-DXF-Konverter",
+        description:
+          "Wandle SVG-Vektorkonturen im Browser in DXF um. Prüfe die Zeichnungsmaße und lade bearbeitbare CAD-Polylinien in Millimetern oder Zoll herunter.",
+      },
+      en: {
+        name: "SVG to DXF Converter",
+        description:
+          "Convert SVG vector outlines to DXF in your browser. Preview the drawing size and download editable CAD polylines in millimeters or inches.",
+      },
+      es: {
+        name: "Conversor de SVG a DXF",
+        description:
+          "Convierte contornos vectoriales SVG a DXF en tu navegador. Revisa las dimensiones del dibujo y descarga polilíneas CAD editables en milímetros o pulgadas.",
+      },
+      fr: {
+        name: "Convertisseur SVG en DXF",
+        description:
+          "Convertissez des contours vectoriels SVG en DXF dans votre navigateur. Vérifiez les dimensions du dessin et téléchargez des polylignes CAO modifiables en millimètres ou en pouces.",
+      },
+      he: {
+        name: "ממיר SVG ל־DXF",
+        description:
+          "המירו קווי מתאר וקטוריים מ־SVG ל־DXF בדפדפן. בדקו את מידות השרטוט והורידו קווים מרובי מקטעים שאפשר לערוך בתוכנת CAD, במילימטרים או באינצ׳ים.",
+      },
+      hi: {
+        name: "SVG से DXF कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में SVG की वेक्टर आउटलाइन को DXF में बदलें। ड्रॉइंग का आकार देखें और मिलीमीटर या इंच में एडिट करने योग्य CAD पॉलीलाइन डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter SVG ke DXF",
+        description:
+          "Konversi kontur vektor SVG ke DXF di browser. Pratinjau ukuran gambar dan unduh polyline yang dapat diedit di aplikasi CAD dalam satuan milimeter atau inci.",
+      },
+      it: {
+        name: "Convertitore da SVG a DXF",
+        description:
+          "Converti i contorni vettoriali SVG in DXF nel browser. Controlla le dimensioni del disegno e scarica polilinee CAD modificabili in millimetri o pollici.",
+      },
+      ja: {
+        name: "SVG DXF 変換",
+        description:
+          "ブラウザーで SVG のベクター輪郭を DXF に変換。図形のサイズを確認し、編集可能な CAD ポリラインをミリメートルまたはインチでダウンロードできます。",
+      },
+      ko: {
+        name: "SVG DXF 변환기",
+        description:
+          "브라우저에서 SVG 벡터 윤곽선을 DXF로 변환하세요. 도면 크기를 미리 보고 밀리미터 또는 인치 단위의 편집 가능한 CAD 폴리선을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar SVG kepada DXF",
+        description:
+          "Tukar garis luar vektor SVG kepada DXF dalam pelayar. Semak saiz lukisan dan muat turun poligaris yang boleh disunting dalam perisian CAD, dalam unit milimeter atau inci.",
+      },
+      nl: {
+        name: "SVG naar DXF-converter",
+        description:
+          "Converteer SVG-vectorcontouren naar DXF in je browser. Bekijk de afmetingen en download bewerkbare CAD-polylijnen in millimeters of inches.",
+      },
+      no: {
+        name: "SVG til DXF-konverterer",
+        description:
+          "Konverter vektorkonturer fra SVG til DXF i nettleseren. Se de faktiske målene og last ned redigerbare CAD-polylinjer i millimeter eller tommer.",
+      },
+      pl: {
+        name: "Konwerter SVG na DXF",
+        description:
+          "Konwertuj kontury wektorowe z SVG na DXF w przeglądarce. Sprawdź rozmiar rysunku i pobierz edytowalne polilinie CAD w milimetrach lub calach.",
+      },
+      pt: {
+        name: "Conversor de SVG para DXF",
+        description:
+          "Converta contornos vetoriais SVG em DXF no navegador. Confira as dimensões do desenho e baixe polilinhas CAD editáveis em milímetros ou polegadas.",
+      },
+      ru: {
+        name: "Конвертер SVG в DXF",
+        description:
+          "Преобразуйте векторные контуры SVG в DXF прямо в браузере. Проверьте размеры чертежа и скачайте редактируемые полилинии для САПР в миллиметрах или дюймах.",
+      },
+      sv: {
+        name: "SVG till DXF-konverterare",
+        description:
+          "Konvertera vektorkonturer från SVG till DXF i webbläsaren. Granska ritningens mått och ladda ner redigerbara CAD-polylinjer i millimeter eller tum.",
+      },
+      th: {
+        name: "โปรแกรมแปลง SVG เป็น DXF",
+        description:
+          "แปลงเส้นขอบเวกเตอร์ SVG เป็น DXF ในเบราว์เซอร์ ดูขนาดแบบเขียนก่อนดาวน์โหลดไฟล์เส้นโพลีไลน์ที่แก้ไขได้ในโปรแกรม CAD โดยเลือกหน่วยมิลลิเมตรหรือนิ้ว",
+      },
+      tr: {
+        name: "SVG’den DXF’e Dönüştürücü",
+        description:
+          "SVG vektör dış hatlarını tarayıcınızda DXF’e dönüştürün. Çizimin boyutlarını önizleyin ve milimetre veya inç cinsinden düzenlenebilir CAD çoklu çizgileri indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi SVG sang DXF",
+        description:
+          "Chuyển đường bao vector SVG sang DXF ngay trong trình duyệt. Xem trước kích thước bản vẽ và tải tệp chứa các đường đa tuyến có thể chỉnh sửa trong CAD, theo đơn vị milimét hoặc inch.",
+      },
+      "zh-CN": {
+        name: "SVG 转 DXF 转换器",
+        description:
+          "在浏览器中将 SVG 矢量轮廓转换为 DXF。预览图形尺寸，下载以毫米或英寸为单位的可编辑 CAD 多段线。",
+      },
+      "zh-TW": {
+        name: "SVG 轉 DXF 轉換器",
+        description:
+          "在瀏覽器中將 SVG 向量輪廓轉換為 DXF。預覽圖形尺寸，下載以公釐或英吋為單位的可編輯 CAD 聚合線。",
+      },
+    },
+  },
+  {
     slug: "svg-to-image-converter",
     category: "image",
     icon: "image",

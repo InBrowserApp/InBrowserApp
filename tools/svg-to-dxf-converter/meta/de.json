@@ -1,0 +1,4 @@
+{
+  "name": "SVG-zu-DXF-Konverter",
+  "description": "Wandle SVG-Vektorkonturen im Browser in DXF um. Prüfe die Zeichnungsmaße und lade bearbeitbare CAD-Polylinien in Millimetern oder Zoll herunter."
+}

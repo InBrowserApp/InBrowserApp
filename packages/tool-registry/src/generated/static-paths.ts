@@ -47014,6 +47014,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "svg-to-dxf-converter",
+    language: "ar",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "de",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "en",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "es",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "fr",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "he",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "hi",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "id",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "it",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "ja",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "ko",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "ms",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "nl",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "no",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "pl",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "pt",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "ru",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "sv",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "th",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "tr",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "vi",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "svg-to-image-converter",
     language: "ar",
   },

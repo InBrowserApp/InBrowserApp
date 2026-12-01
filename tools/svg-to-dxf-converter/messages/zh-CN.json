@@ -1,0 +1,17 @@
+{
+  "chooseFile": "选择 SVG 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将 SVG 图形拖放到此处",
+  "privacy": "文件始终保留在此设备上。",
+  "example": "试用示例",
+  "reading": "正在读取矢量轮廓…",
+  "failed": "无法打开此 SVG。请检查文件，或在编辑器中重新导出 SVG。",
+  "empty": "未找到受支持的矢量轮廓。请将文字或符号转换为路径后重试。",
+  "preview": "DXF 轮廓预览",
+  "units": "DXF 单位",
+  "millimeters": "毫米 (mm)",
+  "inches": "英寸 (in)",
+  "size": "轮廓尺寸",
+  "omitted": "部分 SVG 内容已跳过。使用 DXF 前请检查轮廓。",
+  "download": "下载 DXF"
+}

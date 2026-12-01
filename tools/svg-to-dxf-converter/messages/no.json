@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Velg SVG-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "eller slipp en SVG-tegning her",
+  "privacy": "Filen blir på enheten din.",
+  "example": "Prøv et eksempel",
+  "reading": "Leser vektorkonturene …",
+  "failed": "Kunne ikke åpne SVG-filen. Sjekk filen, eller eksporter en ny SVG-fil fra redigeringsprogrammet.",
+  "empty": "Fant ingen vektorkonturer som støttes. Gjør om tekst eller symboler til baner, og prøv igjen.",
+  "preview": "Forhåndsvisning av DXF-konturene",
+  "units": "DXF-enheter",
+  "millimeters": "Millimeter (mm)",
+  "inches": "Tommer (in)",
+  "size": "Konturens mål",
+  "omitted": "Noe av SVG-innholdet ble hoppet over. Sjekk konturene før du bruker DXF-filen.",
+  "download": "Last ned DXF"
+}

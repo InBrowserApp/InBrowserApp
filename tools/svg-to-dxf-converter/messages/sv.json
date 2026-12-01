@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Välj SVG-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en SVG-ritning här",
+  "privacy": "Filen stannar på den här enheten.",
+  "example": "Prova ett exempel",
+  "reading": "Läser vektorkonturer…",
+  "failed": "Det gick inte att öppna SVG-filen. Kontrollera filen eller exportera en ny SVG-fil från ditt redigeringsprogram.",
+  "empty": "Hittade inga vektorkonturer som stöds. Gör om text eller symboler till banor och försök igen.",
+  "preview": "Förhandsvisning av DXF-konturer",
+  "units": "DXF-enheter",
+  "millimeters": "Millimeter (mm)",
+  "inches": "Tum (in)",
+  "size": "Konturens mått",
+  "omitted": "En del av SVG-innehållet hoppades över. Kontrollera konturerna innan du använder DXF-filen.",
+  "download": "Ladda ner DXF"
+}

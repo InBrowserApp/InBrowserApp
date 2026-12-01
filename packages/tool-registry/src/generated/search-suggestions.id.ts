@@ -2558,6 +2558,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "3d-cad",
+    name: "Konverter SVG ke DXF",
+    slug: "svg-to-dxf-converter",
+  },
+  {
     category: "image",
     name: "Konverter SVG ke gambar",
     slug: "svg-to-image-converter",
