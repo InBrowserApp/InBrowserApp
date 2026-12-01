@@ -1223,6 +1223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
+    category: "misc",
+    name: "Penjana Invois dan Resit",
+    slug: "invoice-receipt-generator",
+  },
+  {
     category: "network",
     name: "Penormal IP/CIDR",
     slug: "ip-cidr-normalizer",

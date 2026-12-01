@@ -1223,6 +1223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
+    category: "misc",
+    name: "Générateur de factures et de reçus",
+    slug: "invoice-receipt-generator",
+  },
+  {
     category: "network",
     name: "Normalisateur IP/CIDR",
     slug: "ip-cidr-normalizer",

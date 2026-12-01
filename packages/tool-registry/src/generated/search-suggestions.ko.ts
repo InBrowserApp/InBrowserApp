@@ -1223,6 +1223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
+    category: "misc",
+    name: "청구서·영수증 만들기",
+    slug: "invoice-receipt-generator",
+  },
+  {
     category: "network",
     name: "IP/CIDR 정규화 도구",
     slug: "ip-cidr-normalizer",

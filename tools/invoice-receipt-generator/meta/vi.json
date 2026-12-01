@@ -1,0 +1,4 @@
+{
+  "name": "Tạo yêu cầu thanh toán và biên nhận",
+  "description": "Tạo chứng từ yêu cầu thanh toán (invoice) hoặc biên nhận thanh toán, có thông tin khách hàng, từng mặt hàng, tiền thuế và tổng tiền. Xem trước rồi in hoặc lưu PDF."
+}

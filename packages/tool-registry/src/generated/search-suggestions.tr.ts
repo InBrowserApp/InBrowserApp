@@ -1223,6 +1223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
+    category: "misc",
+    name: "Fatura ve Ödeme Makbuzu Oluşturucu",
+    slug: "invoice-receipt-generator",
+  },
+  {
     category: "network",
     name: "IP/CIDR Normalleştirici",
     slug: "ip-cidr-normalizer",

@@ -31299,6 +31299,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "invoice-receipt-generator",
+    category: "misc",
+    icon: "file-text",
+    tags: ["invoice", "receipt", "payment", "line items", "print", "PDF"],
+    locales: {
+      ar: {
+        name: "مولّد الفواتير وإيصالات الدفع",
+        description:
+          "أنشئ فاتورة تجارية أو إيصال دفع يضم بيانات العميل والبنود والضريبة والإجماليات. عاين المستند ثم اطبعه أو احفظه بصيغة PDF.",
+      },
+      de: {
+        name: "Rechnung und Quittung erstellen",
+        description:
+          "Erstelle eine Rechnung oder Quittung mit Kundendaten, Positionen, Steuer und Gesamtbetrag. Prüfe den Beleg in der Vorschau und drucke ihn oder speichere ihn als PDF.",
+      },
+      en: {
+        name: "Invoice & Receipt Generator",
+        description:
+          "Create a commercial invoice or payment receipt with customer details, line items, tax, and totals. Preview your document, then print it or save it as a PDF.",
+      },
+      es: {
+        name: "Generador de facturas y recibos",
+        description:
+          "Crea una factura comercial o un recibo de pago con los datos del cliente, los conceptos, el impuesto y los totales. Revisa el documento, imprímelo o guárdalo en PDF.",
+      },
+      fr: {
+        name: "Générateur de factures et de reçus",
+        description:
+          "Créez une facture ou un reçu de paiement avec les coordonnées du client, les lignes de détail, la taxe et les totaux. Vérifiez l’aperçu, puis imprimez le document ou enregistrez-le en PDF.",
+      },
+      he: {
+        name: "מחולל חשבוניות וקבלות",
+        description:
+          "צרו חשבונית מסחרית או קבלה על תשלום עם פרטי הלקוח, סעיפים, מס וסכומים כוללים. בדקו את התצוגה המקדימה והדפיסו או שמרו כ־PDF.",
+      },
+      hi: {
+        name: "इनवॉइस और रसीद जनरेटर",
+        description:
+          "ग्राहक की जानकारी, मदों, कर और कुल राशि के साथ व्यावसायिक इनवॉइस या भुगतान की रसीद बनाएँ। दस्तावेज़ देखकर उसे प्रिंट करें या PDF के रूप में सेव करें।",
+      },
+      id: {
+        name: "Pembuat Invoice dan Kuitansi",
+        description:
+          "Buat tagihan penjualan atau kuitansi pembayaran berisi data pelanggan, rincian barang atau jasa, pajak, dan total. Lihat pratinjau lalu cetak atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di fatture e ricevute",
+        description:
+          "Crea una fattura commerciale o una ricevuta di pagamento con dati del cliente, voci, imposta e totali. Controlla l’anteprima, poi stampa il documento o salvalo in PDF.",
+      },
+      ja: {
+        name: "請求書・領収書作成ツール",
+        description:
+          "取引先情報、明細、税額、合計を入力して一般的な請求書や領収書を作成します。プレビュー後に印刷またはPDFとして保存できます。",
+      },
+      ko: {
+        name: "청구서·영수증 만들기",
+        description:
+          "고객 정보, 품목, 세액과 합계를 입력해 일반 청구서나 영수증을 만듭니다. 문서를 미리 보고 인쇄하거나 PDF로 저장하세요.",
+      },
+      ms: {
+        name: "Penjana Invois dan Resit",
+        description:
+          "Sediakan invois jualan atau resit bayaran dengan butiran pelanggan, senarai item, cukai dan jumlah. Pratonton dokumen sebelum mencetak atau menyimpannya sebagai PDF.",
+      },
+      nl: {
+        name: "Factuur en kwitantie maken",
+        description:
+          "Maak een factuur of kwitantie met klantgegevens, regels, belasting en totalen. Controleer het document in het voorbeeld en druk het af of sla het op als pdf.",
+      },
+      no: {
+        name: "Lag faktura og kvittering",
+        description:
+          "Lag en faktura eller kvittering med kundeopplysninger, varelinjer, avgift og totalbeløp. Se over dokumentet og skriv det ut eller lagre det som PDF.",
+      },
+      pl: {
+        name: "Generator faktur i pokwitowań zapłaty",
+        description:
+          "Utwórz fakturę lub pokwitowanie zapłaty z danymi nabywcy, pozycjami, podatkiem i podsumowaniem. Sprawdź podgląd, a następnie wydrukuj dokument lub zapisz go jako PDF.",
+      },
+      pt: {
+        name: "Gerador de faturas e recibos",
+        description:
+          "Crie uma fatura comercial ou um recibo de pagamento com dados do cliente, itens, imposto e totais. Confira a prévia e imprima o documento ou salve-o em PDF.",
+      },
+      ru: {
+        name: "Генератор счетов и квитанций",
+        description:
+          "Создайте счёт на оплату или квитанцию об оплате с данными клиента, позициями, налогом и итоговой суммой. Проверьте документ, распечатайте его или сохраните в PDF.",
+      },
+      sv: {
+        name: "Skapa faktura och kvitto",
+        description:
+          "Skapa en faktura eller ett kvitto med kunduppgifter, rader, skatt och totalsummor. Förhandsgranska dokumentet och skriv ut det eller spara det som PDF.",
+      },
+      th: {
+        name: "เครื่องมือสร้างใบแจ้งหนี้และใบเสร็จรับเงิน",
+        description:
+          "สร้างใบแจ้งหนี้หรือใบเสร็จรับเงินพร้อมข้อมูลลูกค้า รายการสินค้าและบริการ ภาษี และยอดรวม ดูตัวอย่างก่อนพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Fatura ve Ödeme Makbuzu Oluşturucu",
+        description:
+          "Müşteri bilgileri, kalemler, vergi ve toplamları içeren bir ticari fatura veya ödeme makbuzu oluşturun. Belgeyi önizleyin, ardından yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo yêu cầu thanh toán và biên nhận",
+        description:
+          "Tạo chứng từ yêu cầu thanh toán (invoice) hoặc biên nhận thanh toán, có thông tin khách hàng, từng mặt hàng, tiền thuế và tổng tiền. Xem trước rồi in hoặc lưu PDF.",
+      },
+      "zh-CN": {
+        name: "商业账单与收据生成器",
+        description:
+          "填写客户信息、项目明细、税额和合计，制作商业付款账单或收据。预览后可打印或另存为 PDF。",
+      },
+      "zh-TW": {
+        name: "請款單與收據產生器",
+        description:
+          "填寫客戶資料、品項明細、稅額和合計，製作商業請款單或收據。預覽後可列印或另存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "ip-cidr-normalizer",
     category: "network",
     icon: "network",

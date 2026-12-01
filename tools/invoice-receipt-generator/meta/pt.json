@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de faturas e recibos",
+  "description": "Crie uma fatura comercial ou um recibo de pagamento com dados do cliente, itens, imposto e totais. Confira a prévia e imprima o documento ou salve-o em PDF."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Invoice dan Kuitansi",
+  "description": "Buat tagihan penjualan atau kuitansi pembayaran berisi data pelanggan, rincian barang atau jasa, pajak, dan total. Lihat pratinjau lalu cetak atau simpan sebagai PDF."
+}

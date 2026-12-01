@@ -22450,6 +22450,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "invoice-receipt-generator",
+    language: "ar",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "de",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "en",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "es",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "fr",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "he",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "hi",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "id",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "it",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "ja",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "ko",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "ms",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "nl",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "no",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "pl",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "pt",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "ru",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "sv",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "th",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "tr",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "vi",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "invoice-receipt-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "ip-cidr-normalizer",
     language: "ar",
   },

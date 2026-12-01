@@ -301,6 +301,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "image-watermark": () => import("@tool/image-watermark/page"),
   "images-to-cbz-converter": () => import("@tool/images-to-cbz-converter/page"),
   "imei-validator": () => import("@tool/imei-validator/page"),
+  "invoice-receipt-generator": () =>
+    import("@tool/invoice-receipt-generator/page"),
   "ip-cidr-normalizer": () => import("@tool/ip-cidr-normalizer/page"),
   "ip-info-lookup": () => import("@tool/ip-info-lookup/page"),
   "ip-range-to-cidr-converter": () =>
