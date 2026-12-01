@@ -1,10 +1,28 @@
 import { Decimal } from "decimal.js"
+import { memo } from "react"
 
 import { predict } from "./core/regression"
 import { formatNumber } from "./format"
 import type { Fit, Point } from "./core/regression"
 
-function RegressionPlot({
+function formatAxis(name: string, min: Decimal, max: Decimal, lang: string) {
+  if (min.eq(max)) {
+    return { name: `${name} ${formatNumber(min, lang, 4)}`, min: "", max: "" }
+  }
+  for (const digits of [4, 8, 13, 17, 21]) {
+    const low = formatNumber(min, lang, digits)
+    const high = formatNumber(max, lang, digits)
+    if (low !== high) return { name, min: low, max: high }
+  }
+  return {
+    name: `Δ${name}`,
+    min: "0",
+    max: formatNumber(max.minus(min), lang, 4),
+    title: `${name} − ${min.toString()}`,
+  }
+}
+
+const RegressionPlot = memo(function RegressionPlot({
   fit,
   points,
   lang,
@@ -35,6 +53,8 @@ function RegressionPlot({
   const lineStart = yPosition(startY)
   // The plotting area is twice as wide as it is tall.
   const verticalChange = (yPosition(endY) - lineStart) / 200
+  const xAxis = formatAxis("X", fit.minX, fit.maxX, lang)
+  const yAxis = formatAxis("Y", minY, maxY, lang)
 
   return (
     <figure className="grid min-w-0 gap-3 border-t pt-4">
@@ -46,11 +66,11 @@ function RegressionPlot({
       >
         <div
           aria-hidden="true"
-          className="flex flex-col items-end justify-between text-right tabular-nums"
+          className="flex max-w-24 flex-col items-end justify-between text-right [overflow-wrap:anywhere] tabular-nums"
         >
-          <span>{flatY ? "" : formatNumber(maxY, lang, 4)}</span>
-          <span>{flatY ? `Y ${formatNumber(minY, lang, 4)}` : "Y"}</span>
-          <span>{flatY ? "" : formatNumber(minY, lang, 4)}</span>
+          <span>{yAxis.max}</span>
+          <span title={yAxis.title}>{yAxis.name}</span>
+          <span>{yAxis.min}</span>
         </div>
         <div
           aria-hidden="true"
@@ -77,11 +97,11 @@ function RegressionPlot({
         </div>
         <div
           aria-hidden="true"
-          className="col-start-2 flex justify-between gap-2 tabular-nums"
+          className="col-start-2 flex justify-between gap-2 [overflow-wrap:anywhere] tabular-nums [&>span]:min-w-0"
         >
-          <span>{formatNumber(fit.minX, lang, 4)}</span>
-          <span>X</span>
-          <span>{formatNumber(fit.maxX, lang, 4)}</span>
+          <span>{xAxis.min}</span>
+          <span title={xAxis.title}>{xAxis.name}</span>
+          <span className="text-right">{xAxis.max}</span>
         </div>
       </div>
       <figcaption className="flex flex-wrap gap-x-5 gap-y-1 text-xs text-muted-foreground">
@@ -99,6 +119,6 @@ function RegressionPlot({
       </figcaption>
     </figure>
   )
-}
+})
 
 export { RegressionPlot }

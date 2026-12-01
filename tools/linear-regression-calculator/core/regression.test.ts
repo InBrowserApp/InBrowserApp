@@ -86,4 +86,19 @@ describe("ordinary least squares", () => {
     expect(result.rSquared?.toString()).toBe("1")
     expect(predict(result, parseValue(second, "en")!).toString()).toBe("5")
   })
+
+  it("keeps the slope and R squared consistent when covariance cancels", () => {
+    const rows = ["1e50 1e50", "-1e50 1e50", "1 1", "-1 -1"]
+    const results = [
+      rows,
+      [...rows].reverse(),
+      [rows[2], rows[0], rows[3], rows[1]],
+    ].map((order) => fit(order.join("\n")))
+    for (const result of results) {
+      expect(result.kind).toBe("fit")
+      if (result.kind !== "fit") continue
+      expect(result.slope.toSignificantDigits(8).toString()).toBe("1e-100")
+      expect(result.rSquared?.toSignificantDigits(8).toString()).toBe("2e-200")
+    }
+  })
 })

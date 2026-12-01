@@ -52,15 +52,19 @@ function fitLine(points: readonly Point[]) {
 
   let highest = -Infinity
   let lowest = Infinity
+  let minX = points[0]!.x
+  let maxX = minX
   for (const { x, y } of points) {
     highest = Math.max(highest, x.e, y.e)
     lowest = Math.min(lowest, x.e - x.precision() + 1, y.e - y.precision() + 1)
+    if (x.lt(minX)) minX = x
+    if (x.gt(maxX)) maxX = x
   }
-  // Keep closely spaced points distinct even when their coordinates are large.
+  // Covariance and variance multiply differences before summing them.
   const Working = Decimal.clone({
     precision: Math.max(
       40,
-      highest - lowest + String(points.length).length + 30
+      2 * (highest - lowest + String(points.length).length) + 30
     ),
   })
   const zero = new Working(0)
@@ -73,8 +77,6 @@ function fitLine(points: readonly Point[]) {
   let sxx = zero
   let sxy = zero
   let syy = zero
-  let minX = points[0]!.x
-  let maxX = minX
 
   for (const { x, y } of points) {
     const dx = new Working(x).minus(meanX)
@@ -82,8 +84,6 @@ function fitLine(points: readonly Point[]) {
     sxx = sxx.plus(dx.pow(2))
     sxy = sxy.plus(dx.times(dy))
     syy = syy.plus(dy.pow(2))
-    minX = Working.min(minX, x)
-    maxX = Working.max(maxX, x)
   }
   if (sxx.isZero()) return { kind: "constantX" } as const
 
@@ -97,8 +97,8 @@ function fitLine(points: readonly Point[]) {
     rSquared: syy.isZero()
       ? null
       : Working.min(1, sxy.pow(2).div(sxx.times(syy))),
-    minX,
-    maxX,
+    minX: new Working(minX),
+    maxX: new Working(maxX),
   }
   return fit
 }

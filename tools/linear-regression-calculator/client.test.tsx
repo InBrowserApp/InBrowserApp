@@ -4,6 +4,7 @@ import {
   render,
   screen,
   waitFor,
+  within,
 } from "@testing-library/react"
 import { afterEach, describe, expect, it, vi } from "vitest"
 
@@ -91,7 +92,32 @@ describe("Linear Regression Calculator", () => {
   it("displays slopes outside the floating point range without overflowing the plot", () => {
     const { pairs } = mount()
     fireEvent.change(pairs, { target: { value: "0 0\n0.001 1e308" } })
-    expect(screen.getByText("1.000000000e+311")).toBeTruthy()
+    expect(screen.getByText("1e+311")).toBeTruthy()
     expect(screen.getByRole("img", { name: messages.plot })).toBeTruthy()
+  })
+
+  it("keeps the equation and distinct chart bounds for timestamp data", () => {
+    const { pairs, x } = mount()
+    fireEvent.change(pairs, {
+      target: { value: "1700000000000 2\n1700000000001 5" },
+    })
+    fireEvent.change(x, { target: { value: "1700000000000" } })
+    expect(screen.getByText("ŷ = 3x − 5.099999999998E12")).toBeTruthy()
+    expect(
+      screen.getByRole("status", { name: messages.outputY }).textContent
+    ).toBe("2")
+    const chart = within(screen.getByRole("img", { name: messages.plot }))
+    expect(chart.getByText("1.7E12")).toBeTruthy()
+    expect(chart.getByText("1.700000000001E12")).toBeTruthy()
+  })
+
+  it("offers a relative axis for closer values and indicates rounded equations", () => {
+    const { pairs } = mount()
+    const large = `1${"0".repeat(100)}`
+    const next = `1${"0".repeat(99)}1`
+    fireEvent.change(pairs, { target: { value: `${large} 2\n${next} 5` } })
+    expect(screen.getByText("ΔX").getAttribute("title")).toBe("X − 1e+100")
+    fireEvent.change(pairs, { target: { value: "0 0\n3 1" } })
+    expect(screen.getByText(/^ŷ ≈/)).toBeTruthy()
   })
 })
