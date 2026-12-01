@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "उपकरण जोड़े जा रहे हैं — जल्द ही फिर से देखें।",
     "emptySearchTitle": "कोई मेल खाने वाले उपकरण नहीं।",
     "emptySearchDescription": "कोई अन्य कीवर्ड आज़माएँ या खोज साफ़ करें।",
+    "relatedToolsTitle": "संबंधित टूल",
+    "showMoreRelatedTools": "और संबंधित टूल दिखाएँ",
+    "showFewerRelatedTools": "कम टूल दिखाएँ",
     "categories": {
       "3d-cad": "3D और CAD",
       "audio": "ऑडियो",

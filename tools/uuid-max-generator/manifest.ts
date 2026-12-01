@@ -11,4 +11,5 @@ export const tool = defineTool({
     "upper bound",
     "rfc 9562",
   ],
+  relatedGroups: ["uuid"],
 })

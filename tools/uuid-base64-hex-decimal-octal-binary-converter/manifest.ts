@@ -13,4 +13,5 @@ export const tool = defineTool({
     "converter",
     "identifier",
   ],
+  relatedGroups: ["uuid"],
 })

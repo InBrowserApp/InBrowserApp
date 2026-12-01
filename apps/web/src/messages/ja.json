@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "ツールは順次追加されています — またご確認ください。",
     "emptySearchTitle": "一致するツールがありません。",
     "emptySearchDescription": "別のキーワードを試すか、検索をクリアしてください。",
+    "relatedToolsTitle": "関連ツール",
+    "showMoreRelatedTools": "関連ツールをもっと見る",
+    "showFewerRelatedTools": "表示を減らす",
     "categories": {
       "3d-cad": "3D・CAD",
       "audio": "音声",

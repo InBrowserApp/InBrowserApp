@@ -12,4 +12,5 @@ export const tool = defineTool({
     "sha1",
     "generator",
   ],
+  relatedGroups: ["uuid"],
 })

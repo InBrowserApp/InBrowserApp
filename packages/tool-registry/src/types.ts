@@ -14,7 +14,7 @@ type ToolStaticPathEntry = Readonly<{
 
 type ToolSearchLocaleEntry = ToolMeta
 
-type ToolRegistryEntry = Readonly<{
+type ToolSearchIndexEntry = Readonly<{
   slug: string
   category: string
   secondaryCategories?: readonly string[]
@@ -23,7 +23,8 @@ type ToolRegistryEntry = Readonly<{
   locales: Readonly<Record<string, ToolSearchLocaleEntry>>
 }>
 
-type ToolSearchIndexEntry = ToolRegistryEntry
+type ToolRegistryEntry = ToolSearchIndexEntry &
+  Pick<ToolManifest, "relatedGroups" | "relatedTools">
 
 type ToolSearchSuggestionEntry = Readonly<{
   slug: string

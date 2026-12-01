@@ -12,4 +12,5 @@ export const tool = defineTool({
     "generator",
     "rfc",
   ],
+  relatedGroups: ["uuid"],
 })

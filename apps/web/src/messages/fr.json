@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "Des outils sont en cours d'ajout — revenez bientôt.",
     "emptySearchTitle": "Aucun outil correspondant.",
     "emptySearchDescription": "Essayez un autre mot-clé ou effacez la recherche.",
+    "relatedToolsTitle": "Outils associés",
+    "showMoreRelatedTools": "Afficher plus d’outils associés",
+    "showFewerRelatedTools": "Afficher moins d’outils",
     "categories": {
       "3d-cad": "3D et CAO",
       "audio": "Audio",

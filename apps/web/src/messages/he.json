@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "כלים מתווספים — חזור בקרוב.",
     "emptySearchTitle": "אין כלים תואמים.",
     "emptySearchDescription": "נסה מילת מפתח אחרת או נקה את החיפוש.",
+    "relatedToolsTitle": "כלים קשורים",
+    "showMoreRelatedTools": "הצגת כלים קשורים נוספים",
+    "showFewerRelatedTools": "הצגת פחות כלים",
     "categories": {
       "3d-cad": "תלת־ממד ו־CAD",
       "audio": "אודיו",

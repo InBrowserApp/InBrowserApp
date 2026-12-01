@@ -1,0 +1,48 @@
+import { describe, expect, test } from "vitest"
+import { assertRelatedToolTargets } from "./generate/load"
+import { createRelatedToolIndex } from "./related-tools"
+
+describe("related tool recommendations", () => {
+  test("prioritizes ordered pins and ranks mutual matches without duplicates", () => {
+    const tools = [
+      {
+        slug: "source",
+        relatedGroups: ["one", "two"],
+        relatedTools: ["outside", "alpha"],
+      },
+      { slug: "charlie", relatedGroups: ["one"] },
+      { slug: "alpha", relatedGroups: ["one", "two"] },
+      { slug: "delta", relatedGroups: ["one", "two"] },
+      { slug: "bravo", relatedGroups: ["two"] },
+      { slug: "outside" },
+      { slug: "singleton", relatedGroups: ["three"] },
+    ]
+
+    const index = createRelatedToolIndex(tools)
+
+    expect(index.get("source")).toEqual([
+      "outside",
+      "alpha",
+      "delta",
+      "bravo",
+      "charlie",
+    ])
+    expect(index.get("alpha")).toEqual(["delta", "source", "bravo", "charlie"])
+    expect(index.get("outside")).toEqual([])
+    expect(index.get("singleton")).toEqual([])
+    expect(createRelatedToolIndex([...tools].reverse()).get("source")).toEqual(
+      index.get("source")
+    )
+  })
+
+  test("identifies missing targets and self-links together", () => {
+    expect(() =>
+      assertRelatedToolTargets([
+        { slug: "source", relatedTools: ["source", "missing", "target"] },
+        { slug: "target" },
+      ])
+    ).toThrowError(
+      'tools/source/manifest.ts (relatedTools): a tool cannot recommend itself.\n- tools/source/manifest.ts (relatedTools): unknown tool "missing".'
+    )
+  })
+})

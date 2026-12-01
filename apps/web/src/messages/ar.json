@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "تتم إضافة الأدوات — تحقق مرة أخرى قريبًا.",
     "emptySearchTitle": "لا توجد أدوات مطابقة.",
     "emptySearchDescription": "جرب كلمة مفتاحية مختلفة أو امسح البحث.",
+    "relatedToolsTitle": "أدوات ذات صلة",
+    "showMoreRelatedTools": "عرض المزيد من الأدوات ذات الصلة",
+    "showFewerRelatedTools": "عرض أدوات أقل",
     "categories": {
       "3d-cad": "النماذج ثلاثية الأبعاد وCAD",
       "audio": "الصوت",

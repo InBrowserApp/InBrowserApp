@@ -12,4 +12,5 @@ export const tool = defineTool({
     "variant",
     "timestamp",
   ],
+  relatedGroups: ["uuid"],
 })

@@ -171,6 +171,8 @@ function buildRegistryEntry(
     icon: manifest.icon,
     tags: manifest.tags ?? [],
     locales: catalogs,
+    relatedGroups: manifest.relatedGroups?.map((group) => group.trim()),
+    relatedTools: manifest.relatedTools?.map((slug) => slug.trim()),
   }
 }
 
@@ -184,6 +186,28 @@ function buildStaticPaths(
       slug: source.directoryName,
       language,
     }))
+}
+
+export function assertRelatedToolTargets(
+  tools: readonly Pick<ToolRegistryEntry, "slug" | "relatedTools">[]
+) {
+  const slugs = new Set(tools.map(({ slug }) => slug))
+  const issues: string[] = []
+
+  for (const tool of tools) {
+    for (const target of tool.relatedTools ?? []) {
+      const source = `tools/${tool.slug}/manifest.ts (relatedTools)`
+      if (target === tool.slug) {
+        issues.push(`${source}: a tool cannot recommend itself.`)
+      } else if (!slugs.has(target)) {
+        issues.push(`${source}: unknown tool "${target}".`)
+      }
+    }
+  }
+
+  if (issues.length > 0) {
+    throw new ToolContractError("Invalid related tool targets.", issues)
+  }
 }
 
 export async function loadToolManifests(
@@ -217,6 +241,8 @@ export async function loadToolManifests(
       staticPaths: buildStaticPaths(source, catalogs),
     })
   }
+
+  assertRelatedToolTargets(manifests.map(({ registryEntry }) => registryEntry))
 
   return manifests.sort((left, right) =>
     left.registryEntry.slug.localeCompare(right.registryEntry.slug)

@@ -16,4 +16,6 @@ export const tool = defineTool({
     "svg",
     "png",
   ],
+  relatedGroups: ["qr-code"],
+  relatedTools: ["qr-code-reader", "barcode-generator"],
 })

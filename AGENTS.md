@@ -50,6 +50,18 @@ second set of rules. Keep detailed policies in the linked references.
   verified behavior from untested assumptions. Write tests for meaningful
   behavior and regressions; do not add tests that merely repeat implementation.
 
+## Related tools
+
+- In a tool's manifest, reuse a `relatedGroups` slug when another tool serves
+  the same concrete task. A group can start with one member, and both
+  recommendation fields are optional.
+- Use ordered `relatedTools` slugs for obvious next steps or high-priority
+  alternatives. Pins apply to that page. Tools in the same group automatically
+  become candidates for one another, including when a new member is added.
+- The registry validates declarations. The tool page shows pins first, then
+  group matches by shared group count, with slug as the tiebreaker. It shows
+  up to four links initially and twelve after expansion.
+
 ## Skill selection
 
 Use `add-tool` as the end-to-end entrypoint for new utilities, `tool-authoring`

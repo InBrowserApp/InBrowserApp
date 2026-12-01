@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "Alat sedang ditambah — sila semak semula tidak lama lagi.",
     "emptySearchTitle": "Tiada alat yang sepadan.",
     "emptySearchDescription": "Cuba kata kunci lain atau kosongkan carian.",
+    "relatedToolsTitle": "Alat berkaitan",
+    "showMoreRelatedTools": "Tunjukkan lebih banyak alat berkaitan",
+    "showFewerRelatedTools": "Tunjukkan lebih sedikit alat",
     "categories": {
       "3d-cad": "3D dan CAD",
       "audio": "Audio",

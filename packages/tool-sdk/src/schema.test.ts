@@ -108,6 +108,29 @@ describe("toolDefinitionSchema", () => {
     })
     expect(result.tags).toEqual(["a", "b"])
   })
+
+  test.each(["relatedGroups", "relatedTools"] as const)(
+    "validates unique kebab-case slugs in %s",
+    (field) => {
+      const definition = { category: "text", icon: "binary" }
+      expect(
+        toolDefinitionSchema.safeParse({
+          ...definition,
+          [field]: ["first", "second-tool"],
+        }).success
+      ).toBe(true)
+      expect(
+        toolDefinitionSchema.safeParse({
+          ...definition,
+          [field]: ["tool", " tool "],
+        }).success
+      ).toBe(false)
+      expect(
+        toolDefinitionSchema.safeParse({ ...definition, [field]: ["bad slug"] })
+          .success
+      ).toBe(false)
+    }
+  )
 })
 
 describe("toolManifestSchema", () => {

@@ -5,4 +5,5 @@ export const tool = defineTool({
   secondaryCategories: ["image"],
   icon: "file-image",
   tags: ["pdf", "image", "extractor", "embedded", "jpg", "png", "zip"],
+  relatedGroups: ["pdf-content-extraction"],
 })

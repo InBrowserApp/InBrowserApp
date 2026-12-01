@@ -1,9 +1,10 @@
 ---
 import MainLayout from "@/layouts/main.astro"
 import PageBreadcrumbs from "@/components/page-breadcrumbs.astro"
+import RelatedTools from "@/components/pages/related-tools.astro"
 import { createPageSeo } from "@/lib/seo"
 import { loadSiteMessages } from "@/lib/site-messages"
-import { loadToolPageData } from "@/lib/tool-pages"
+import { getRelatedToolLinks, loadToolPageData } from "@/lib/tool-pages"
 import { getCategoryLabel } from "@/lib/tool-directory"
 
 import type { AstroComponentFactory } from "astro/runtime/server/index.js"
@@ -30,6 +31,7 @@ const seo = createPageSeo({
   title: `${pageData.meta.name} · ${catalog.metadata.toolTitleSuffix}`,
 })
 const Page = pageData.Page as AstroComponentFactory | null
+const relatedTools = getRelatedToolLinks(slug, language)
 ---
 
 <MainLayout
@@ -56,4 +58,12 @@ const Page = pageData.Page as AstroComponentFactory | null
       </div>
     )
   }
+  {relatedTools.length > 0 && (
+    <RelatedTools
+      entries={relatedTools}
+      title={catalog.tools.relatedToolsTitle}
+      showMoreLabel={catalog.tools.showMoreRelatedTools}
+      showFewerLabel={catalog.tools.showFewerRelatedTools}
+    />
+  )}
 </MainLayout>

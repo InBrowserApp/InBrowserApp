@@ -15,4 +15,5 @@ export const tool = defineTool({
     "jxl",
     "jpeg2000",
   ],
+  relatedTools: ["pdf-viewer", "pdf-merger"],
 })

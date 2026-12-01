@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "Araçlar ekleniyor — yakında tekrar kontrol edin.",
     "emptySearchTitle": "Eşleşen araç yok.",
     "emptySearchDescription": "Farklı bir anahtar kelime deneyin veya aramayı temizleyin.",
+    "relatedToolsTitle": "İlgili araçlar",
+    "showMoreRelatedTools": "Daha fazla ilgili araç göster",
+    "showFewerRelatedTools": "Daha az araç göster",
     "categories": {
       "3d-cad": "3B ve CAD",
       "audio": "Ses",

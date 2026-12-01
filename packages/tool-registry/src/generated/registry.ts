@@ -4885,6 +4885,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器內產生條碼（CODE128、EAN、UPC 等），可下載為 PNG / SVG / JPEG / WebP。",
       },
     },
+    relatedGroups: ["barcode"],
   },
   {
     slug: "barcode-reader",
@@ -5018,6 +5019,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從圖片檔或即時相機畫面解碼條碼與 QR Code，全程在瀏覽器中完成。",
       },
     },
+    relatedGroups: ["barcode"],
+    relatedTools: ["barcode-generator", "qr-code-reader"],
   },
   {
     slug: "base16-decoder",
@@ -13898,6 +13901,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 CSV 轉為 JSON。貼上 CSV 或匯入檔案；調整選項（表頭、分隔符、裁剪 等），預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-csv"],
   },
   {
     slug: "csv-to-parquet-converter",
@@ -27552,6 +27556,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將本機圖片與選取的 TIFF 頁面合併為 PDF。無須上傳檔案，即可開啟 HEIC、JPEG XL 和 JPEG 2000，重新排列頁面、旋轉圖片並調整版面配置。",
       },
     },
+    relatedTools: ["pdf-viewer", "pdf-merger"],
   },
   {
     slug: "image-to-png-converter",
@@ -30303,6 +30308,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "比較兩份 JSON 文件，並產生以路徑為基礎的差異，輸出 JSON Pointer 路徑與 RFC 6902 JSON Patch。",
       },
     },
+    relatedGroups: ["json-inspection"],
   },
   {
     slug: "json-formatter",
@@ -30426,6 +30432,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "格式化和美化JSON，並提供正確的縮進。貼上JSON或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-inspection"],
+    relatedTools: ["json-schema-validator", "jsonpath-tester"],
   },
   {
     slug: "json-patch-applier",
@@ -30651,6 +30659,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "從範例 JSON 資料產生 JSON Schema",
       },
     },
+    relatedGroups: ["json-schema"],
   },
   {
     slug: "json-schema-validator",
@@ -30774,6 +30783,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依據 JSON Schema 驗證 JSON 資料，支援草案偵測並輸出易讀的錯誤訊息。",
       },
     },
+    relatedGroups: ["json-inspection", "json-schema"],
   },
   {
     slug: "json-to-csv-converter",
@@ -30898,6 +30908,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 JSON 轉為 CSV。貼上 JSON 或匯入檔案；調整選項、預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-csv"],
   },
   {
     slug: "json-to-excel-converter",
@@ -31153,6 +31164,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 JSON 轉為 TOML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-toml"],
   },
   {
     slug: "json-to-typescript-zod",
@@ -31399,6 +31411,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 JSON 轉為 XML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-xml"],
   },
   {
     slug: "json-to-yaml-converter",
@@ -31522,6 +31535,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 JSON 轉為 YAML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-yaml"],
+    relatedTools: ["yaml-to-json-converter", "json-formatter"],
   },
   {
     slug: "jsonl-viewer",
@@ -31774,6 +31789,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "對 JSON 資料執行 JSONPath 查詢，檢視匹配的值與路徑。",
       },
     },
+    relatedGroups: ["json-inspection"],
   },
   {
     slug: "jwk-pem-converter",
@@ -43968,6 +43984,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "以 PDF 內儲存的解析度擷取照片與其他嵌入的圖片。支援預覽、逐張下載 JPG 或 PNG，也能將所有圖片打包成 ZIP，無須上傳。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
   },
   {
     slug: "pdf-info-viewer",
@@ -44214,6 +44231,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將多個 PDF 檔案合併成一份文件，並提供預覽、排序控制和自訂檔名。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-splitter", "pdf-compressor"],
   },
   {
     slug: "pdf-metadata-remover",
@@ -44470,6 +44489,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "直接在瀏覽器中使用免費 OCR，將掃描檔轉成可搜尋的 PDF。保留原始頁面，下載後即可搜尋、選取和複製文字。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
+    relatedTools: ["pdf-text-extractor"],
   },
   {
     slug: "pdf-page-number-adder",
@@ -44593,6 +44614,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中本機為選取的 PDF 頁面新增頁碼，可設定格式、位置、字體和邊距。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
   },
   {
     slug: "pdf-page-organizer",
@@ -44716,6 +44738,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "拖曳 PDF 頁面以重新排序、旋轉掃描頁面，或移除不需要的頁面，再下載新的 PDF。在瀏覽器中免費處理，保護你的隱私。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
   },
   {
     slug: "pdf-redactor",
@@ -44969,6 +44992,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依頁面範圍分割 PDF、將選取的頁面擷取成一個 PDF，或將多個分割檔案下載為 ZIP 壓縮檔。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
   },
   {
     slug: "pdf-text-extractor",
@@ -45092,6 +45116,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "在瀏覽器本機從 PDF 檔案擷取可選取文字，並匯出為純文字。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
   },
   {
     slug: "pdf-to-cbz-converter",
@@ -45464,6 +45489,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用 DPI 控制、頁面預覽和 ZIP 匯出，將 PDF 頁面轉換成 PNG、JPG 或 WebP 圖片。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
   },
   {
     slug: "pdf-to-pdfa-converter",
@@ -45841,6 +45867,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為指定 PDF 頁面加上文字或圖片浮水印。在瀏覽器中私密調整旋轉角度、不透明度、位置及平鋪配置。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
   },
   {
     slug: "pgp-key-generator",
@@ -47927,6 +47954,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為文字、連結、Wi-Fi 認證資料、聯絡人、電話操作、位置和行事曆活動產生 QR Code。可將結果下載為 PNG、JPG、WebP 或 SVG。",
       },
     },
+    relatedGroups: ["qr-code"],
+    relatedTools: ["qr-code-reader", "barcode-generator"],
   },
   {
     slug: "qr-code-reader",
@@ -48052,6 +48081,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "完全在瀏覽器中從圖片檔案或即時攝影機畫面解碼 QR Code。",
       },
     },
+    relatedGroups: ["qr-code"],
+    relatedTools: ["qr-code-generator", "barcode-reader"],
   },
   {
     slug: "radio-timecode",
@@ -58746,6 +58777,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 TOML 轉為 JSON。貼上 TOML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-toml"],
   },
   {
     slug: "toml-to-yaml-converter",
@@ -58869,6 +58901,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 TOML 轉為 YAML。貼上 TOML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["yaml-toml"],
   },
   {
     slug: "torrent-downloader",
@@ -60901,6 +60934,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 UUID 轉換為 Base64、十六進位、十進位、八進位和 128-bit 二進位值，或從這些格式轉回 UUID。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   {
     slug: "uuid-decoder",
@@ -61030,6 +61064,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "將 UUID 解碼為其版本、變體、時間戳欄位與數值表示法。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   {
     slug: "uuid-max-generator",
@@ -61160,6 +61195,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生並複製標準化的全 1 max UUID，可用於上限、哨兵值和範圍測試。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   {
     slug: "uuid-nil-generator",
@@ -61291,6 +61327,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "產生並複製標準化的全零 nil UUID，可用於預留位置、預設值與哨兵值。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   {
     slug: "uuid-v1-generator",
@@ -61425,6 +61462,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中產生一個或多個以時間為基礎的 UUID v1 識別碼，可設定 MAC 位址與時鐘序列。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   {
     slug: "uuid-v1-v6-converter",
@@ -61556,6 +61594,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中將 UUID v1 值轉換為可排序的 UUID v6 值，或將 UUID v6 值轉回 UUID v1。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   {
     slug: "uuid-v3-generator",
@@ -61687,6 +61726,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從命名空間 UUID 和名稱產生確定性的命名式 UUID v3 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   {
     slug: "uuid-v4-bulk-generator",
@@ -61818,6 +61858,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "在瀏覽器中本機產生多筆隨機 RFC 4122 UUID v4 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   {
     slug: "uuid-v4-generator",
@@ -61948,6 +61989,13 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
         description: "直接在你的瀏覽器本機產生隨機 RFC 4122/RFC 9562 UUID v4。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: [
+      "uuid-validator",
+      "uuid-decoder",
+      "uuid-v4-bulk-generator",
+      "uuid-v7-generator",
+    ],
   },
   {
     slug: "uuid-v5-generator",
@@ -62079,6 +62127,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "完全在瀏覽器中，從命名空間 UUID 和名稱產生確定性的名稱型 UUID v5 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   {
     slug: "uuid-v6-generator",
@@ -62209,6 +62258,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中於本機產生可排序、以時間為基礎的 UUID v6 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   {
     slug: "uuid-v7-generator",
@@ -62343,6 +62393,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中產生可依時間戳記排序的 UUID v7 識別碼，適用於資料庫、事件與分散式系統。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   {
     slug: "uuid-validator",
@@ -62474,6 +62525,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "驗證 UUID 字串、檢查其版本與變體，並確認識別碼使用符合 RFC 的標準格式。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-decoder", "uuid-v4-generator"],
   },
   {
     slug: "vcard-csv-converter",
@@ -65163,6 +65216,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 XML 轉為 JSON。貼上 XML 或匯入檔案；調整選項、預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-xml"],
   },
   {
     slug: "xxhash-xxh3-128-hash-text-or-file",
@@ -65817,6 +65871,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 YAML 轉為 JSON。貼上 YAML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-yaml"],
+    relatedTools: ["json-to-yaml-converter", "json-formatter"],
   },
   {
     slug: "yaml-to-toml-converter",
@@ -65940,6 +65996,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "將 YAML 轉為 TOML。貼上 YAML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["yaml-toml"],
   },
   {
     slug: "zip-creator",
@@ -70961,6 +71018,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器內產生條碼（CODE128、EAN、UPC 等），可下載為 PNG / SVG / JPEG / WebP。",
       },
     },
+    relatedGroups: ["barcode"],
   },
   "barcode-reader": {
     slug: "barcode-reader",
@@ -71094,6 +71152,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從圖片檔或即時相機畫面解碼條碼與 QR Code，全程在瀏覽器中完成。",
       },
     },
+    relatedGroups: ["barcode"],
+    relatedTools: ["barcode-generator", "qr-code-reader"],
   },
   "base16-decoder": {
     slug: "base16-decoder",
@@ -79974,6 +80034,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 CSV 轉為 JSON。貼上 CSV 或匯入檔案；調整選項（表頭、分隔符、裁剪 等），預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-csv"],
   },
   "csv-to-parquet-converter": {
     slug: "csv-to-parquet-converter",
@@ -93628,6 +93689,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將本機圖片與選取的 TIFF 頁面合併為 PDF。無須上傳檔案，即可開啟 HEIC、JPEG XL 和 JPEG 2000，重新排列頁面、旋轉圖片並調整版面配置。",
       },
     },
+    relatedTools: ["pdf-viewer", "pdf-merger"],
   },
   "image-to-png-converter": {
     slug: "image-to-png-converter",
@@ -96379,6 +96441,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "比較兩份 JSON 文件，並產生以路徑為基礎的差異，輸出 JSON Pointer 路徑與 RFC 6902 JSON Patch。",
       },
     },
+    relatedGroups: ["json-inspection"],
   },
   "json-formatter": {
     slug: "json-formatter",
@@ -96502,6 +96565,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "格式化和美化JSON，並提供正確的縮進。貼上JSON或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-inspection"],
+    relatedTools: ["json-schema-validator", "jsonpath-tester"],
   },
   "json-patch-applier": {
     slug: "json-patch-applier",
@@ -96727,6 +96792,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "從範例 JSON 資料產生 JSON Schema",
       },
     },
+    relatedGroups: ["json-schema"],
   },
   "json-schema-validator": {
     slug: "json-schema-validator",
@@ -96850,6 +96916,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依據 JSON Schema 驗證 JSON 資料，支援草案偵測並輸出易讀的錯誤訊息。",
       },
     },
+    relatedGroups: ["json-inspection", "json-schema"],
   },
   "json-to-csv-converter": {
     slug: "json-to-csv-converter",
@@ -96974,6 +97041,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 JSON 轉為 CSV。貼上 JSON 或匯入檔案；調整選項、預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-csv"],
   },
   "json-to-excel-converter": {
     slug: "json-to-excel-converter",
@@ -97229,6 +97297,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 JSON 轉為 TOML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-toml"],
   },
   "json-to-typescript-zod": {
     slug: "json-to-typescript-zod",
@@ -97475,6 +97544,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 JSON 轉為 XML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-xml"],
   },
   "json-to-yaml-converter": {
     slug: "json-to-yaml-converter",
@@ -97598,6 +97668,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 JSON 轉為 YAML。貼上 JSON 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-yaml"],
+    relatedTools: ["yaml-to-json-converter", "json-formatter"],
   },
   "jsonl-viewer": {
     slug: "jsonl-viewer",
@@ -97850,6 +97922,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "對 JSON 資料執行 JSONPath 查詢，檢視匹配的值與路徑。",
       },
     },
+    relatedGroups: ["json-inspection"],
   },
   "jwk-pem-converter": {
     slug: "jwk-pem-converter",
@@ -110044,6 +110117,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "以 PDF 內儲存的解析度擷取照片與其他嵌入的圖片。支援預覽、逐張下載 JPG 或 PNG，也能將所有圖片打包成 ZIP，無須上傳。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
   },
   "pdf-info-viewer": {
     slug: "pdf-info-viewer",
@@ -110290,6 +110364,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將多個 PDF 檔案合併成一份文件，並提供預覽、排序控制和自訂檔名。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-page-organizer", "pdf-splitter", "pdf-compressor"],
   },
   "pdf-metadata-remover": {
     slug: "pdf-metadata-remover",
@@ -110546,6 +110622,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "直接在瀏覽器中使用免費 OCR，將掃描檔轉成可搜尋的 PDF。保留原始頁面，下載後即可搜尋、選取和複製文字。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
+    relatedTools: ["pdf-text-extractor"],
   },
   "pdf-page-number-adder": {
     slug: "pdf-page-number-adder",
@@ -110669,6 +110747,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中本機為選取的 PDF 頁面新增頁碼，可設定格式、位置、字體和邊距。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
   },
   "pdf-page-organizer": {
     slug: "pdf-page-organizer",
@@ -110792,6 +110871,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "拖曳 PDF 頁面以重新排序、旋轉掃描頁面，或移除不需要的頁面，再下載新的 PDF。在瀏覽器中免費處理，保護你的隱私。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
   },
   "pdf-redactor": {
     slug: "pdf-redactor",
@@ -111045,6 +111125,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依頁面範圍分割 PDF、將選取的頁面擷取成一個 PDF，或將多個分割檔案下載為 ZIP 壓縮檔。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
   },
   "pdf-text-extractor": {
     slug: "pdf-text-extractor",
@@ -111168,6 +111249,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "在瀏覽器本機從 PDF 檔案擷取可選取文字，並匯出為純文字。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
   },
   "pdf-to-cbz-converter": {
     slug: "pdf-to-cbz-converter",
@@ -111540,6 +111622,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用 DPI 控制、頁面預覽和 ZIP 匯出，將 PDF 頁面轉換成 PNG、JPG 或 WebP 圖片。",
       },
     },
+    relatedGroups: ["pdf-content-extraction"],
   },
   "pdf-to-pdfa-converter": {
     slug: "pdf-to-pdfa-converter",
@@ -111917,6 +112000,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為指定 PDF 頁面加上文字或圖片浮水印。在瀏覽器中私密調整旋轉角度、不透明度、位置及平鋪配置。",
       },
     },
+    relatedGroups: ["pdf-page-editing"],
   },
   "pgp-key-generator": {
     slug: "pgp-key-generator",
@@ -114003,6 +114087,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為文字、連結、Wi-Fi 認證資料、聯絡人、電話操作、位置和行事曆活動產生 QR Code。可將結果下載為 PNG、JPG、WebP 或 SVG。",
       },
     },
+    relatedGroups: ["qr-code"],
+    relatedTools: ["qr-code-reader", "barcode-generator"],
   },
   "qr-code-reader": {
     slug: "qr-code-reader",
@@ -114128,6 +114214,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "完全在瀏覽器中從圖片檔案或即時攝影機畫面解碼 QR Code。",
       },
     },
+    relatedGroups: ["qr-code"],
+    relatedTools: ["qr-code-generator", "barcode-reader"],
   },
   "radio-timecode": {
     slug: "radio-timecode",
@@ -124822,6 +124910,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 TOML 轉為 JSON。貼上 TOML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-toml"],
   },
   "toml-to-yaml-converter": {
     slug: "toml-to-yaml-converter",
@@ -124945,6 +125034,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 TOML 轉為 YAML。貼上 TOML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["yaml-toml"],
   },
   "torrent-downloader": {
     slug: "torrent-downloader",
@@ -126977,6 +127067,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 UUID 轉換為 Base64、十六進位、十進位、八進位和 128-bit 二進位值，或從這些格式轉回 UUID。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   "uuid-decoder": {
     slug: "uuid-decoder",
@@ -127106,6 +127197,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "將 UUID 解碼為其版本、變體、時間戳欄位與數值表示法。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   "uuid-max-generator": {
     slug: "uuid-max-generator",
@@ -127236,6 +127328,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生並複製標準化的全 1 max UUID，可用於上限、哨兵值和範圍測試。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   "uuid-nil-generator": {
     slug: "uuid-nil-generator",
@@ -127367,6 +127460,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "產生並複製標準化的全零 nil UUID，可用於預留位置、預設值與哨兵值。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   "uuid-v1-generator": {
     slug: "uuid-v1-generator",
@@ -127501,6 +127595,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中產生一個或多個以時間為基礎的 UUID v1 識別碼，可設定 MAC 位址與時鐘序列。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   "uuid-v1-v6-converter": {
     slug: "uuid-v1-v6-converter",
@@ -127632,6 +127727,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中將 UUID v1 值轉換為可排序的 UUID v6 值，或將 UUID v6 值轉回 UUID v1。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   "uuid-v3-generator": {
     slug: "uuid-v3-generator",
@@ -127763,6 +127859,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從命名空間 UUID 和名稱產生確定性的命名式 UUID v3 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   "uuid-v4-bulk-generator": {
     slug: "uuid-v4-bulk-generator",
@@ -127894,6 +127991,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "在瀏覽器中本機產生多筆隨機 RFC 4122 UUID v4 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   "uuid-v4-generator": {
     slug: "uuid-v4-generator",
@@ -128024,6 +128122,13 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
         description: "直接在你的瀏覽器本機產生隨機 RFC 4122/RFC 9562 UUID v4。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: [
+      "uuid-validator",
+      "uuid-decoder",
+      "uuid-v4-bulk-generator",
+      "uuid-v7-generator",
+    ],
   },
   "uuid-v5-generator": {
     slug: "uuid-v5-generator",
@@ -128155,6 +128260,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "完全在瀏覽器中，從命名空間 UUID 和名稱產生確定性的名稱型 UUID v5 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   "uuid-v6-generator": {
     slug: "uuid-v6-generator",
@@ -128285,6 +128391,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中於本機產生可排序、以時間為基礎的 UUID v6 識別碼。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   "uuid-v7-generator": {
     slug: "uuid-v7-generator",
@@ -128419,6 +128526,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中產生可依時間戳記排序的 UUID v7 識別碼，適用於資料庫、事件與分散式系統。",
       },
     },
+    relatedGroups: ["uuid"],
   },
   "uuid-validator": {
     slug: "uuid-validator",
@@ -128550,6 +128658,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "驗證 UUID 字串、檢查其版本與變體，並確認識別碼使用符合 RFC 的標準格式。",
       },
     },
+    relatedGroups: ["uuid"],
+    relatedTools: ["uuid-decoder", "uuid-v4-generator"],
   },
   "vcard-csv-converter": {
     slug: "vcard-csv-converter",
@@ -131239,6 +131349,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 XML 轉為 JSON。貼上 XML 或匯入檔案；調整選項、預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-xml"],
   },
   "xxhash-xxh3-128-hash-text-or-file": {
     slug: "xxhash-xxh3-128-hash-text-or-file",
@@ -131893,6 +132004,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 YAML 轉為 JSON。貼上 YAML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["json-yaml"],
+    relatedTools: ["json-to-yaml-converter", "json-formatter"],
   },
   "yaml-to-toml-converter": {
     slug: "yaml-to-toml-converter",
@@ -132016,6 +132129,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "將 YAML 轉為 TOML。貼上 YAML 或匯入檔案；預覽、複製並下載。",
       },
     },
+    relatedGroups: ["yaml-toml"],
   },
   "zip-creator": {
     slug: "zip-creator",

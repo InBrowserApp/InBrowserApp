@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "Ferramentas estão a ser adicionadas — volte em breve.",
     "emptySearchTitle": "Nenhuma ferramenta correspondente.",
     "emptySearchDescription": "Tente uma palavra-chave diferente ou limpe a pesquisa.",
+    "relatedToolsTitle": "Ferramentas relacionadas",
+    "showMoreRelatedTools": "Mostrar mais ferramentas relacionadas",
+    "showFewerRelatedTools": "Mostrar menos ferramentas",
     "categories": {
       "3d-cad": "3D e CAD",
       "audio": "Áudio",

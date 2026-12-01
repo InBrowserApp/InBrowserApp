@@ -56,6 +56,9 @@
     "emptyRegistryDescription": "Verktøy legges til — kom tilbake snart.",
     "emptySearchTitle": "Ingen treff på verktøy.",
     "emptySearchDescription": "Prøv et annet søkeord eller tøm søket.",
+    "relatedToolsTitle": "Relaterte verktøy",
+    "showMoreRelatedTools": "Vis flere relaterte verktøy",
+    "showFewerRelatedTools": "Vis færre verktøy",
     "categories": {
       "3d-cad": "3D og CAD",
       "audio": "Lyd",

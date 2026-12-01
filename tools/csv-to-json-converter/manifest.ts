@@ -5,4 +5,5 @@ export const tool = defineTool({
   secondaryCategories: ["spreadsheet"],
   icon: "file-json-2",
   tags: ["code", "csv", "json", "converter"],
+  relatedGroups: ["json-csv"],
 })
