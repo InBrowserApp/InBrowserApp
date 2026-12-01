@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-size-ppi-calculator",
   },
   {
+    category: "image",
+    name: "Ekran Görüntüsü Birleştirme",
+    slug: "screenshot-stitcher",
+  },
+  {
     category: "crypto",
     name: "scrypt Anahtar Türetme",
     slug: "scrypt-key-derivation",

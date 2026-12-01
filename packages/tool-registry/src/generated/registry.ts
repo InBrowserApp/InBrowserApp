@@ -61760,6 +61760,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["device-information", "unit-converter"],
   },
   {
+    slug: "screenshot-stitcher",
+    category: "image",
+    icon: "merge",
+    tags: ["screenshot", "stitch", "overlap", "scroll", "merge", "png"],
+    locales: {
+      ar: {
+        name: "دمج لقطات الشاشة",
+        description:
+          "ادمج لقطات الشاشة المتداخلة في صورة PNG طويلة. تكتشف الأداة الصفوف المشتركة تلقائيًا، ويمكنك ترتيب اللقطات وقصّ الأشرطة الثابتة وضبط مواضع الدمج في متصفحك.",
+      },
+      de: {
+        name: "Screenshots zusammenfügen",
+        description:
+          "Füge überlappende Screenshots zu einem langen PNG zusammen. Erkenne gemeinsame Zeilen, sortiere Screenshots, entferne feste Leisten und passe die Übergänge im Browser an.",
+      },
+      en: {
+        name: "Screenshot Stitcher",
+        description:
+          "Join overlapping screenshots into one long PNG. Detect shared rows, reorder captures, trim fixed bars, and adjust the joins in your browser.",
+      },
+      es: {
+        name: "Unir capturas de pantalla",
+        description:
+          "Une capturas de pantalla que se solapan en un PNG largo. Detecta las filas comunes, reordena las capturas, recorta las barras fijas y ajusta las uniones en el navegador.",
+      },
+      fr: {
+        name: "Assembler des captures d’écran",
+        description:
+          "Assemblez des captures d’écran qui se chevauchent en un long PNG. Détectez les lignes communes, réordonnez les captures, rognez les barres fixes et ajustez les raccords dans votre navigateur.",
+      },
+      he: {
+        name: "חיבור צילומי מסך",
+        description:
+          "חברו צילומי מסך חופפים לתמונת PNG ארוכה. הכלי מזהה שורות משותפות אוטומטית ומאפשר לסדר את הצילומים, לחתוך סרגלים קבועים ולכוון את החיבורים בדפדפן.",
+      },
+      hi: {
+        name: "स्क्रीनशॉट स्टिचर",
+        description:
+          "ओवरलैप वाले स्क्रीनशॉट जोड़कर एक लंबी PNG बनाएँ। टूल समान पंक्तियाँ अपने आप पहचानता है। ब्राउज़र में ही स्क्रीनशॉट का क्रम बदलें, फ़िक्स्ड बार काटें और जोड़ ठीक करें।",
+      },
+      id: {
+        name: "Gabungkan Tangkapan Layar",
+        description:
+          "Gabungkan tangkapan layar yang tumpang tindih menjadi satu PNG panjang. Deteksi baris yang cocok, atur urutan, pangkas bilah tetap, dan sesuaikan sambungan di peramban.",
+      },
+      it: {
+        name: "Unisci screenshot",
+        description:
+          "Unisci screenshot sovrapposti in un unico PNG lungo. Individua le righe comuni, riordina le schermate, ritaglia le barre fisse e regola i punti di unione nel browser.",
+      },
+      ja: {
+        name: "スクショ結合",
+        description:
+          "重なりのあるスクリーンショットをつなげて、縦長の PNG を作ります。重なる行の検出、並べ替え、固定バーのトリミング、つなぎ目の調整をブラウザー内で行えます。",
+      },
+      ko: {
+        name: "스크린샷 이어 붙이기",
+        description:
+          "겹치는 스크린샷을 세로로 긴 PNG 한 장으로 이어 붙이세요. 브라우저에서 겹치는 줄을 찾고 캡처 순서를 바꿀 수 있습니다. 반복되는 고정 바를 잘라내고 이음새도 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Gabungkan Tangkapan Skrin",
+        description:
+          "Cantumkan tangkapan skrin bertindih menjadi satu PNG panjang. Kesan baris yang sepadan, susun semula tangkapan, pangkas bar tetap dan laraskan sambungan dalam pelayar.",
+      },
+      nl: {
+        name: "Screenshots samenvoegen",
+        description:
+          "Voeg overlappende screenshots samen tot één lange PNG. Vind gelijke rijen pixels, wijzig de volgorde, snijd vaste balken weg en pas de overgangen aan in je browser.",
+      },
+      no: {
+        name: "Sett sammen skjermbilder",
+        description:
+          "Sett sammen overlappende skjermbilder til én lang PNG. Finn samsvarende pikselrader, endre rekkefølgen, beskjær faste felt og juster skjøtene i nettleseren.",
+      },
+      pl: {
+        name: "Łączenie zrzutów ekranu",
+        description:
+          "Połącz nakładające się zrzuty ekranu w jeden długi PNG. Wykrywaj wspólne wiersze pikseli, zmieniaj kolejność zrzutów, przycinaj stałe paski i dostosowuj łączenia w przeglądarce.",
+      },
+      pt: {
+        name: "Juntar capturas de tela",
+        description:
+          "Junte capturas de tela sobrepostas em um único PNG longo. Detecte linhas em comum, reordene as capturas, recorte barras fixas e ajuste as junções no navegador.",
+      },
+      ru: {
+        name: "Склейка скриншотов",
+        description:
+          "Склейте скриншоты с перекрытием в один длинный PNG. Инструмент находит совпадающие ряды пикселей. Меняйте порядок снимков, обрезайте повторяющиеся панели и настраивайте стыки в браузере.",
+      },
+      sv: {
+        name: "Slå ihop skärmbilder",
+        description:
+          "Slå ihop överlappande skärmbilder till en lång PNG. Hitta matchande pixelrader, ändra ordningen, beskär fasta fält och justera skarvarna i webbläsaren.",
+      },
+      th: {
+        name: "ต่อภาพหน้าจอเป็นภาพยาว",
+        description:
+          "ต่อภาพหน้าจอที่มีส่วนซ้อนกันเป็น PNG ภาพยาว ตรวจหาแถวภาพที่ตรงกัน จัดลำดับ ตัดแถบคงที่ และปรับรอยต่อในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Ekran Görüntüsü Birleştirme",
+        description:
+          "Örtüşen ekran görüntülerini tek bir uzun PNG’de birleştirin. Araç ortak satırları otomatik bulur. Görüntüleri sıralayın, sabit çubukları kırpın ve birleşimleri tarayıcınızda ayarlayın.",
+      },
+      vi: {
+        name: "Ghép ảnh chụp màn hình",
+        description:
+          "Ghép các ảnh chụp màn hình có phần chồng lấp thành một ảnh PNG dài. Tìm các hàng ảnh trùng, đổi thứ tự, cắt thanh cố định và chỉnh điểm nối ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "长截图拼接",
+        description:
+          "把有重叠区域的多张截图拼成长图 PNG。自动匹配相同行，调整截图顺序、裁掉重复的固定栏，也可手动调整接缝。全程在浏览器内处理。",
+      },
+      "zh-TW": {
+        name: "長截圖拼接",
+        description:
+          "將有重疊區域的截圖拼成一張 PNG 長圖。可自動比對相同的像素列、重新排序截圖、裁掉重複的固定列，並手動調整接合位置。截圖在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-combiner", "image-cropper", "image-resizer"],
+  },
+  {
     slug: "scrypt-key-derivation",
     category: "crypto",
     icon: "lock",
@@ -140028,6 +140153,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["display-tests"],
     relatedTools: ["device-information", "unit-converter"],
+  },
+  "screenshot-stitcher": {
+    slug: "screenshot-stitcher",
+    category: "image",
+    icon: "merge",
+    tags: ["screenshot", "stitch", "overlap", "scroll", "merge", "png"],
+    locales: {
+      ar: {
+        name: "دمج لقطات الشاشة",
+        description:
+          "ادمج لقطات الشاشة المتداخلة في صورة PNG طويلة. تكتشف الأداة الصفوف المشتركة تلقائيًا، ويمكنك ترتيب اللقطات وقصّ الأشرطة الثابتة وضبط مواضع الدمج في متصفحك.",
+      },
+      de: {
+        name: "Screenshots zusammenfügen",
+        description:
+          "Füge überlappende Screenshots zu einem langen PNG zusammen. Erkenne gemeinsame Zeilen, sortiere Screenshots, entferne feste Leisten und passe die Übergänge im Browser an.",
+      },
+      en: {
+        name: "Screenshot Stitcher",
+        description:
+          "Join overlapping screenshots into one long PNG. Detect shared rows, reorder captures, trim fixed bars, and adjust the joins in your browser.",
+      },
+      es: {
+        name: "Unir capturas de pantalla",
+        description:
+          "Une capturas de pantalla que se solapan en un PNG largo. Detecta las filas comunes, reordena las capturas, recorta las barras fijas y ajusta las uniones en el navegador.",
+      },
+      fr: {
+        name: "Assembler des captures d’écran",
+        description:
+          "Assemblez des captures d’écran qui se chevauchent en un long PNG. Détectez les lignes communes, réordonnez les captures, rognez les barres fixes et ajustez les raccords dans votre navigateur.",
+      },
+      he: {
+        name: "חיבור צילומי מסך",
+        description:
+          "חברו צילומי מסך חופפים לתמונת PNG ארוכה. הכלי מזהה שורות משותפות אוטומטית ומאפשר לסדר את הצילומים, לחתוך סרגלים קבועים ולכוון את החיבורים בדפדפן.",
+      },
+      hi: {
+        name: "स्क्रीनशॉट स्टिचर",
+        description:
+          "ओवरलैप वाले स्क्रीनशॉट जोड़कर एक लंबी PNG बनाएँ। टूल समान पंक्तियाँ अपने आप पहचानता है। ब्राउज़र में ही स्क्रीनशॉट का क्रम बदलें, फ़िक्स्ड बार काटें और जोड़ ठीक करें।",
+      },
+      id: {
+        name: "Gabungkan Tangkapan Layar",
+        description:
+          "Gabungkan tangkapan layar yang tumpang tindih menjadi satu PNG panjang. Deteksi baris yang cocok, atur urutan, pangkas bilah tetap, dan sesuaikan sambungan di peramban.",
+      },
+      it: {
+        name: "Unisci screenshot",
+        description:
+          "Unisci screenshot sovrapposti in un unico PNG lungo. Individua le righe comuni, riordina le schermate, ritaglia le barre fisse e regola i punti di unione nel browser.",
+      },
+      ja: {
+        name: "スクショ結合",
+        description:
+          "重なりのあるスクリーンショットをつなげて、縦長の PNG を作ります。重なる行の検出、並べ替え、固定バーのトリミング、つなぎ目の調整をブラウザー内で行えます。",
+      },
+      ko: {
+        name: "스크린샷 이어 붙이기",
+        description:
+          "겹치는 스크린샷을 세로로 긴 PNG 한 장으로 이어 붙이세요. 브라우저에서 겹치는 줄을 찾고 캡처 순서를 바꿀 수 있습니다. 반복되는 고정 바를 잘라내고 이음새도 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Gabungkan Tangkapan Skrin",
+        description:
+          "Cantumkan tangkapan skrin bertindih menjadi satu PNG panjang. Kesan baris yang sepadan, susun semula tangkapan, pangkas bar tetap dan laraskan sambungan dalam pelayar.",
+      },
+      nl: {
+        name: "Screenshots samenvoegen",
+        description:
+          "Voeg overlappende screenshots samen tot één lange PNG. Vind gelijke rijen pixels, wijzig de volgorde, snijd vaste balken weg en pas de overgangen aan in je browser.",
+      },
+      no: {
+        name: "Sett sammen skjermbilder",
+        description:
+          "Sett sammen overlappende skjermbilder til én lang PNG. Finn samsvarende pikselrader, endre rekkefølgen, beskjær faste felt og juster skjøtene i nettleseren.",
+      },
+      pl: {
+        name: "Łączenie zrzutów ekranu",
+        description:
+          "Połącz nakładające się zrzuty ekranu w jeden długi PNG. Wykrywaj wspólne wiersze pikseli, zmieniaj kolejność zrzutów, przycinaj stałe paski i dostosowuj łączenia w przeglądarce.",
+      },
+      pt: {
+        name: "Juntar capturas de tela",
+        description:
+          "Junte capturas de tela sobrepostas em um único PNG longo. Detecte linhas em comum, reordene as capturas, recorte barras fixas e ajuste as junções no navegador.",
+      },
+      ru: {
+        name: "Склейка скриншотов",
+        description:
+          "Склейте скриншоты с перекрытием в один длинный PNG. Инструмент находит совпадающие ряды пикселей. Меняйте порядок снимков, обрезайте повторяющиеся панели и настраивайте стыки в браузере.",
+      },
+      sv: {
+        name: "Slå ihop skärmbilder",
+        description:
+          "Slå ihop överlappande skärmbilder till en lång PNG. Hitta matchande pixelrader, ändra ordningen, beskär fasta fält och justera skarvarna i webbläsaren.",
+      },
+      th: {
+        name: "ต่อภาพหน้าจอเป็นภาพยาว",
+        description:
+          "ต่อภาพหน้าจอที่มีส่วนซ้อนกันเป็น PNG ภาพยาว ตรวจหาแถวภาพที่ตรงกัน จัดลำดับ ตัดแถบคงที่ และปรับรอยต่อในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Ekran Görüntüsü Birleştirme",
+        description:
+          "Örtüşen ekran görüntülerini tek bir uzun PNG’de birleştirin. Araç ortak satırları otomatik bulur. Görüntüleri sıralayın, sabit çubukları kırpın ve birleşimleri tarayıcınızda ayarlayın.",
+      },
+      vi: {
+        name: "Ghép ảnh chụp màn hình",
+        description:
+          "Ghép các ảnh chụp màn hình có phần chồng lấp thành một ảnh PNG dài. Tìm các hàng ảnh trùng, đổi thứ tự, cắt thanh cố định và chỉnh điểm nối ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "长截图拼接",
+        description:
+          "把有重叠区域的多张截图拼成长图 PNG。自动匹配相同行，调整截图顺序、裁掉重复的固定栏，也可手动调整接缝。全程在浏览器内处理。",
+      },
+      "zh-TW": {
+        name: "長截圖拼接",
+        description:
+          "將有重疊區域的截圖拼成一張 PNG 長圖。可自動比對相同的像素列、重新排序截圖、裁掉重複的固定列，並手動調整接合位置。截圖在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-combiner", "image-cropper", "image-resizer"],
   },
   "scrypt-key-derivation": {
     slug: "scrypt-key-derivation",
