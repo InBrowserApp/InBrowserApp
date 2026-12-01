@@ -769,6 +769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Porównanie rysunków DXF",
+    slug: "dxf-drawing-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "Konwerter DXF na PDF",
     slug: "dxf-to-pdf-converter",
   },

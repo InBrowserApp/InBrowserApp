@@ -1,3 +1,5 @@
+import type { Primitive } from "dxf-viewer/src/SceneReader.js"
+
 type Bounds = { x1: number; y1: number; x2: number; y2: number }
 export type VectorLayer = {
   name: string
@@ -67,4 +69,24 @@ export function exportSvg(
     width: width * scale,
     height: height * scale,
   }
+}
+
+export function primitivePath({
+  type,
+  vertices,
+}: Pick<Primitive, "type" | "vertices">) {
+  if (type === "TRIANGLE") {
+    const [a, b, c] = vertices as [
+      [number, number],
+      [number, number],
+      [number, number],
+    ]
+    const winding =
+      (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0])
+    if (winding < 0) vertices = [a, c, b]
+  }
+  const path = vertices
+    .map(([x, y], i) => `${i ? "L" : "M"}${x} ${-y}`)
+    .join("")
+  return path + (type === "TRIANGLE" ? "Z" : type === "POINT" ? "h0" : "")
 }

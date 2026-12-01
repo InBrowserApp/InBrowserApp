@@ -1,0 +1,4 @@
+{
+  "name": "DXF Drawing Comparison",
+  "description": "Compare two DXF drawing revisions in your browser. See added and removed 2D CAD geometry in a color-coded overlay and find changes by layer."
+}

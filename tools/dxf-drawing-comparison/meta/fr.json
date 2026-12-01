@@ -1,0 +1,4 @@
+{
+  "name": "Comparateur de dessins DXF",
+  "description": "Comparez deux versions d’un dessin DXF dans votre navigateur. Repérez les ajouts et les suppressions de géométrie CAO 2D dans une superposition colorée et retrouvez les modifications par calque."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Comparador de dibujos DXF",
+  "description": "Compara dos versiones de un dibujo DXF en tu navegador. Identifica la geometría CAD 2D añadida o eliminada en una vista superpuesta por colores y localiza los cambios por capa."
+}
