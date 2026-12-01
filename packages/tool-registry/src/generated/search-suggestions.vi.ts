@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Tạo video xoay 360° cho mô hình 3D",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "Máy tính chi phí in 3D",
     slug: "3d-printing-cost-calculator",
   },

@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "יצירת סרטון 360° למודל תלת־ממדי",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "מחשבון עלות הדפסת תלת־ממד",
     slug: "3d-printing-cost-calculator",
   },

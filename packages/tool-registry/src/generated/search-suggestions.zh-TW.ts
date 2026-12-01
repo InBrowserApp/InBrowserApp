@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D 模型轉台影片製作",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "3D 列印成本計算器",
     slug: "3d-printing-cost-calculator",
   },

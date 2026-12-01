@@ -186,6 +186,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "3d-model-turntable-video",
+    language: "ar",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "de",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "en",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "es",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "fr",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "he",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "hi",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "id",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "it",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "ja",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "ko",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "ms",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "nl",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "no",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "pl",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "pt",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "ru",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "sv",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "th",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "tr",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "vi",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "zh-CN",
+  },
+  {
+    slug: "3d-model-turntable-video",
+    language: "zh-TW",
+  },
+  {
     slug: "3d-printing-cost-calculator",
     language: "ar",
   },

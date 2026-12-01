@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D Model Turntable Video Maker",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "3D Printing Cost Calculator",
     slug: "3d-printing-cost-calculator",
   },

@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Создание видео 360° из 3D-модели",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "Калькулятор стоимости 3D-печати",
     slug: "3d-printing-cost-calculator",
   },

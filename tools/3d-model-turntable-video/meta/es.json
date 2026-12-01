@@ -1,0 +1,4 @@
+{
+  "name": "Creador de vídeos 360° para modelos 3D",
+  "description": "Crea un vídeo con un giro de 360° alrededor de un modelo GLB, glTF, STL, OBJ o 3MF. Previsualiza la órbita de la cámara y exporta a MP4 o WebM en tu navegador."
+}

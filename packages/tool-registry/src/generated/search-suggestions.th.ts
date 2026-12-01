@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "สร้างวิดีโอหมุนรอบโมเดล 3 มิติ",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "เครื่องคำนวณต้นทุนการพิมพ์ 3 มิติ",
     slug: "3d-printing-cost-calculator",
   },

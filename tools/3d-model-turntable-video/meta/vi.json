@@ -1,0 +1,4 @@
+{
+  "name": "Tạo video xoay 360° cho mô hình 3D",
+  "description": "Tạo video xoay 360° từ mô hình GLB, glTF, STL, OBJ hoặc 3MF. Xem trước góc nhìn xoay quanh mô hình và xuất MP4 hoặc WebM ngay trong trình duyệt."
+}

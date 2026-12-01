@@ -1,0 +1,4 @@
+{
+  "name": "360°-Videos aus 3D-Modellen erstellen",
+  "description": "Erstelle ein 360°-Video mit einer Kamerafahrt um ein GLB-, glTF-, STL-, OBJ- oder 3MF-Modell. Prüfe die Vorschau und exportiere als MP4 oder WebM im Browser."
+}

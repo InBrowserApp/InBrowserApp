@@ -1,0 +1,4 @@
+{
+  "name": "Lag 360°-video av en 3D-modell",
+  "description": "Lag en video der kameraet går én runde rundt en GLB-, glTF-, STL-, OBJ- eller 3MF-modell. Forhåndsvis rotasjonen og eksporter MP4 eller WebM i nettleseren."
+}

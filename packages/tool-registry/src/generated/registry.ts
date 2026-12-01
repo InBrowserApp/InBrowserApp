@@ -273,6 +273,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mesh-inspector", "mesh-simplifier"],
   },
   {
+    slug: "3d-model-turntable-video",
+    category: "3d-cad",
+    icon: "video",
+    tags: [
+      "3d model",
+      "turntable",
+      "360",
+      "animation",
+      "video",
+      "orbit",
+      "glb",
+      "gltf",
+      "stl",
+      "obj",
+      "3mf",
+      "mp4",
+      "webm",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء فيديو دوران لنموذج ثلاثي الأبعاد",
+        description:
+          "أنشئ فيديو دوران بزاوية 360° من نموذج GLB أو glTF أو STL أو OBJ أو 3MF. عاين حركة الكاميرا حول النموذج وصدّر الفيديو بصيغة MP4 أو WebM في متصفحك.",
+      },
+      de: {
+        name: "360°-Videos aus 3D-Modellen erstellen",
+        description:
+          "Erstelle ein 360°-Video mit einer Kamerafahrt um ein GLB-, glTF-, STL-, OBJ- oder 3MF-Modell. Prüfe die Vorschau und exportiere als MP4 oder WebM im Browser.",
+      },
+      en: {
+        name: "3D Model Turntable Video Maker",
+        description:
+          "Create a 360° turntable video from a GLB, glTF, STL, OBJ, or 3MF model. Preview the orbit and export MP4 or WebM in your browser.",
+      },
+      es: {
+        name: "Creador de vídeos 360° para modelos 3D",
+        description:
+          "Crea un vídeo con un giro de 360° alrededor de un modelo GLB, glTF, STL, OBJ o 3MF. Previsualiza la órbita de la cámara y exporta a MP4 o WebM en tu navegador.",
+      },
+      fr: {
+        name: "Créateur de vidéos à 360° pour modèles 3D",
+        description:
+          "Créez une vidéo à 360° autour d’un modèle GLB, glTF, STL, OBJ ou 3MF. Prévisualisez la rotation de la caméra et exportez en MP4 ou WebM dans votre navigateur.",
+      },
+      he: {
+        name: "יצירת סרטון 360° למודל תלת־ממדי",
+        description:
+          "צרו סרטון שמקיף ב־360° מודל GLB, glTF, STL, OBJ או 3MF. צפו בתנועת המצלמה וייצאו קובץ MP4 או WebM בדפדפן.",
+      },
+      hi: {
+        name: "3D मॉडल का टर्नटेबल वीडियो मेकर",
+        description:
+          "GLB, glTF, STL, OBJ या 3MF मॉडल से 360° टर्नटेबल वीडियो बनाएँ। मॉडल के चारों ओर कैमरे की गति का प्रीव्यू देखें और ब्राउज़र में MP4 या WebM निर्यात करें।",
+      },
+      id: {
+        name: "Pembuat Video Putaran Model 3D",
+        description:
+          "Buat video putaran 360° dari model GLB, glTF, STL, OBJ, atau 3MF. Lihat pratinjau kamera mengelilingi model dan ekspor ke MP4 atau WebM di browser.",
+      },
+      it: {
+        name: "Creazione video a 360° da modelli 3D",
+        description:
+          "Crea un video con un giro di 360° attorno a un modello GLB, glTF, STL, OBJ o 3MF. Guarda l’anteprima della rotazione ed esporta in MP4 o WebM nel browser.",
+      },
+      ja: {
+        name: "3D モデル ターンテーブル動画作成",
+        description:
+          "GLB、glTF、STL、OBJ、3MF モデルから 360° のターンテーブル動画を作成。ブラウザーでカメラの周回を確認し、MP4 または WebM で書き出せます。",
+      },
+      ko: {
+        name: "3D 모델 턴테이블 동영상 제작",
+        description:
+          "GLB, glTF, STL, OBJ 또는 3MF 모델로 360° 턴테이블 동영상을 만드세요. 브라우저에서 회전을 미리 보고 MP4 또는 WebM으로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Video Putaran Model 3D",
+        description:
+          "Cipta video putaran 360° daripada model GLB, glTF, STL, OBJ atau 3MF. Pratonton kamera mengelilingi model dan eksport MP4 atau WebM dalam pelayar.",
+      },
+      nl: {
+        name: "360°-video van een 3D-model maken",
+        description:
+          "Maak een video met een volledige cameraomloop rond een GLB-, glTF-, STL-, OBJ- of 3MF-model. Bekijk de rotatie en exporteer MP4 of WebM in je browser.",
+      },
+      no: {
+        name: "Lag 360°-video av en 3D-modell",
+        description:
+          "Lag en video der kameraet går én runde rundt en GLB-, glTF-, STL-, OBJ- eller 3MF-modell. Forhåndsvis rotasjonen og eksporter MP4 eller WebM i nettleseren.",
+      },
+      pl: {
+        name: "Wideo 360° z modelu 3D",
+        description:
+          "Stwórz film z pełnym obrotem kamery wokół modelu GLB, glTF, STL, OBJ lub 3MF. Sprawdź podgląd i wyeksportuj MP4 lub WebM w przeglądarce.",
+      },
+      pt: {
+        name: "Criador de vídeos 360° para modelos 3D",
+        description:
+          "Crie um vídeo com um giro de 360° em torno de um modelo GLB, glTF, STL, OBJ ou 3MF. Confira a órbita na prévia e exporte em MP4 ou WebM no navegador.",
+      },
+      ru: {
+        name: "Создание видео 360° из 3D-модели",
+        description:
+          "Создайте видео с круговым обзором модели GLB, glTF, STL, OBJ или 3MF. Проверьте движение камеры и экспортируйте MP4 или WebM прямо в браузере.",
+      },
+      sv: {
+        name: "Skapa 360°-video av en 3D-modell",
+        description:
+          "Skapa en video där kameran gör ett helt varv runt en GLB-, glTF-, STL-, OBJ- eller 3MF-modell. Förhandsgranska rotationen och exportera MP4 eller WebM i webbläsaren.",
+      },
+      th: {
+        name: "สร้างวิดีโอหมุนรอบโมเดล 3 มิติ",
+        description:
+          "สร้างวิดีโอหมุนรอบ 360° จากโมเดล GLB, glTF, STL, OBJ หรือ 3MF ดูตัวอย่างมุมกล้องที่หมุนรอบโมเดลแล้วส่งออกเป็น MP4 หรือ WebM ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "3B Modelden 360° Video Oluşturucu",
+        description:
+          "GLB, glTF, STL, OBJ veya 3MF modelinden 360° dönüş videosu oluşturun. Kamera hareketini önizleyin ve tarayıcınızda MP4 veya WebM olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Tạo video xoay 360° cho mô hình 3D",
+        description:
+          "Tạo video xoay 360° từ mô hình GLB, glTF, STL, OBJ hoặc 3MF. Xem trước góc nhìn xoay quanh mô hình và xuất MP4 hoặc WebM ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "3D 模型转台视频制作",
+        description:
+          "使用 GLB、glTF、STL、OBJ 或 3MF 模型制作 360° 转台视频。在浏览器中预览环绕效果并导出 MP4 或 WebM。",
+      },
+      "zh-TW": {
+        name: "3D 模型轉台影片製作",
+        description:
+          "使用 GLB、glTF、STL、OBJ 或 3MF 模型製作 360° 轉台影片。在瀏覽器中預覽環繞效果並匯出 MP4 或 WebM。",
+      },
+    },
+    relatedTools: ["gltf-viewer", "stl-obj-to-glb-converter", "video-to-gif"],
+  },
+  {
     slug: "3d-printing-cost-calculator",
     category: "3d-cad",
     icon: "calculator",
@@ -83240,6 +83378,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["mesh-inspection"],
     relatedTools: ["mesh-inspector", "mesh-simplifier"],
+  },
+  "3d-model-turntable-video": {
+    slug: "3d-model-turntable-video",
+    category: "3d-cad",
+    icon: "video",
+    tags: [
+      "3d model",
+      "turntable",
+      "360",
+      "animation",
+      "video",
+      "orbit",
+      "glb",
+      "gltf",
+      "stl",
+      "obj",
+      "3mf",
+      "mp4",
+      "webm",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء فيديو دوران لنموذج ثلاثي الأبعاد",
+        description:
+          "أنشئ فيديو دوران بزاوية 360° من نموذج GLB أو glTF أو STL أو OBJ أو 3MF. عاين حركة الكاميرا حول النموذج وصدّر الفيديو بصيغة MP4 أو WebM في متصفحك.",
+      },
+      de: {
+        name: "360°-Videos aus 3D-Modellen erstellen",
+        description:
+          "Erstelle ein 360°-Video mit einer Kamerafahrt um ein GLB-, glTF-, STL-, OBJ- oder 3MF-Modell. Prüfe die Vorschau und exportiere als MP4 oder WebM im Browser.",
+      },
+      en: {
+        name: "3D Model Turntable Video Maker",
+        description:
+          "Create a 360° turntable video from a GLB, glTF, STL, OBJ, or 3MF model. Preview the orbit and export MP4 or WebM in your browser.",
+      },
+      es: {
+        name: "Creador de vídeos 360° para modelos 3D",
+        description:
+          "Crea un vídeo con un giro de 360° alrededor de un modelo GLB, glTF, STL, OBJ o 3MF. Previsualiza la órbita de la cámara y exporta a MP4 o WebM en tu navegador.",
+      },
+      fr: {
+        name: "Créateur de vidéos à 360° pour modèles 3D",
+        description:
+          "Créez une vidéo à 360° autour d’un modèle GLB, glTF, STL, OBJ ou 3MF. Prévisualisez la rotation de la caméra et exportez en MP4 ou WebM dans votre navigateur.",
+      },
+      he: {
+        name: "יצירת סרטון 360° למודל תלת־ממדי",
+        description:
+          "צרו סרטון שמקיף ב־360° מודל GLB, glTF, STL, OBJ או 3MF. צפו בתנועת המצלמה וייצאו קובץ MP4 או WebM בדפדפן.",
+      },
+      hi: {
+        name: "3D मॉडल का टर्नटेबल वीडियो मेकर",
+        description:
+          "GLB, glTF, STL, OBJ या 3MF मॉडल से 360° टर्नटेबल वीडियो बनाएँ। मॉडल के चारों ओर कैमरे की गति का प्रीव्यू देखें और ब्राउज़र में MP4 या WebM निर्यात करें।",
+      },
+      id: {
+        name: "Pembuat Video Putaran Model 3D",
+        description:
+          "Buat video putaran 360° dari model GLB, glTF, STL, OBJ, atau 3MF. Lihat pratinjau kamera mengelilingi model dan ekspor ke MP4 atau WebM di browser.",
+      },
+      it: {
+        name: "Creazione video a 360° da modelli 3D",
+        description:
+          "Crea un video con un giro di 360° attorno a un modello GLB, glTF, STL, OBJ o 3MF. Guarda l’anteprima della rotazione ed esporta in MP4 o WebM nel browser.",
+      },
+      ja: {
+        name: "3D モデル ターンテーブル動画作成",
+        description:
+          "GLB、glTF、STL、OBJ、3MF モデルから 360° のターンテーブル動画を作成。ブラウザーでカメラの周回を確認し、MP4 または WebM で書き出せます。",
+      },
+      ko: {
+        name: "3D 모델 턴테이블 동영상 제작",
+        description:
+          "GLB, glTF, STL, OBJ 또는 3MF 모델로 360° 턴테이블 동영상을 만드세요. 브라우저에서 회전을 미리 보고 MP4 또는 WebM으로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Video Putaran Model 3D",
+        description:
+          "Cipta video putaran 360° daripada model GLB, glTF, STL, OBJ atau 3MF. Pratonton kamera mengelilingi model dan eksport MP4 atau WebM dalam pelayar.",
+      },
+      nl: {
+        name: "360°-video van een 3D-model maken",
+        description:
+          "Maak een video met een volledige cameraomloop rond een GLB-, glTF-, STL-, OBJ- of 3MF-model. Bekijk de rotatie en exporteer MP4 of WebM in je browser.",
+      },
+      no: {
+        name: "Lag 360°-video av en 3D-modell",
+        description:
+          "Lag en video der kameraet går én runde rundt en GLB-, glTF-, STL-, OBJ- eller 3MF-modell. Forhåndsvis rotasjonen og eksporter MP4 eller WebM i nettleseren.",
+      },
+      pl: {
+        name: "Wideo 360° z modelu 3D",
+        description:
+          "Stwórz film z pełnym obrotem kamery wokół modelu GLB, glTF, STL, OBJ lub 3MF. Sprawdź podgląd i wyeksportuj MP4 lub WebM w przeglądarce.",
+      },
+      pt: {
+        name: "Criador de vídeos 360° para modelos 3D",
+        description:
+          "Crie um vídeo com um giro de 360° em torno de um modelo GLB, glTF, STL, OBJ ou 3MF. Confira a órbita na prévia e exporte em MP4 ou WebM no navegador.",
+      },
+      ru: {
+        name: "Создание видео 360° из 3D-модели",
+        description:
+          "Создайте видео с круговым обзором модели GLB, glTF, STL, OBJ или 3MF. Проверьте движение камеры и экспортируйте MP4 или WebM прямо в браузере.",
+      },
+      sv: {
+        name: "Skapa 360°-video av en 3D-modell",
+        description:
+          "Skapa en video där kameran gör ett helt varv runt en GLB-, glTF-, STL-, OBJ- eller 3MF-modell. Förhandsgranska rotationen och exportera MP4 eller WebM i webbläsaren.",
+      },
+      th: {
+        name: "สร้างวิดีโอหมุนรอบโมเดล 3 มิติ",
+        description:
+          "สร้างวิดีโอหมุนรอบ 360° จากโมเดล GLB, glTF, STL, OBJ หรือ 3MF ดูตัวอย่างมุมกล้องที่หมุนรอบโมเดลแล้วส่งออกเป็น MP4 หรือ WebM ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "3B Modelden 360° Video Oluşturucu",
+        description:
+          "GLB, glTF, STL, OBJ veya 3MF modelinden 360° dönüş videosu oluşturun. Kamera hareketini önizleyin ve tarayıcınızda MP4 veya WebM olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Tạo video xoay 360° cho mô hình 3D",
+        description:
+          "Tạo video xoay 360° từ mô hình GLB, glTF, STL, OBJ hoặc 3MF. Xem trước góc nhìn xoay quanh mô hình và xuất MP4 hoặc WebM ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "3D 模型转台视频制作",
+        description:
+          "使用 GLB、glTF、STL、OBJ 或 3MF 模型制作 360° 转台视频。在浏览器中预览环绕效果并导出 MP4 或 WebM。",
+      },
+      "zh-TW": {
+        name: "3D 模型轉台影片製作",
+        description:
+          "使用 GLB、glTF、STL、OBJ 或 3MF 模型製作 360° 轉台影片。在瀏覽器中預覽環繞效果並匯出 MP4 或 WebM。",
+      },
+    },
+    relatedTools: ["gltf-viewer", "stl-obj-to-glb-converter", "video-to-gif"],
   },
   "3d-printing-cost-calculator": {
     slug: "3d-printing-cost-calculator",

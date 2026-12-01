@@ -1,0 +1,4 @@
+{
+  "name": "Skapa 360°-video av en 3D-modell",
+  "description": "Skapa en video där kameran gör ett helt varv runt en GLB-, glTF-, STL-, OBJ- eller 3MF-modell. Förhandsgranska rotationen och exportera MP4 eller WebM i webbläsaren."
+}

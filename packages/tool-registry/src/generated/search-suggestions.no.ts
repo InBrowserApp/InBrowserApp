@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Lag 360°-video av en 3D-modell",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "Kostnadskalkulator for 3D-utskrift",
     slug: "3d-printing-cost-calculator",
   },
