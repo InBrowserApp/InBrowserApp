@@ -76,7 +76,9 @@ function RotatingShiftScheduleGenerator({
   const dayCount =
     start && end && end >= start ? calendarDayDifference(start, end) + 1 : 0
   const startError =
-    dates.startDate && !start ? messages.invalidDate : undefined
+    badDates.startDate || (dates.startDate && !start)
+      ? messages.invalidDate
+      : undefined
   let endError: string | undefined
   if (badDates.endDate || (dates.endDate && !end))
     endError = messages.invalidDate
