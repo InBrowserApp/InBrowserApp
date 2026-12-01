@@ -1,17 +1,17 @@
 import { expect, it } from "vitest"
 import { atlasCoordinates, readCoordinates } from "./coordinates"
-import { gridFrames, packSprites, uniqueNames } from "./layout"
+import { gridFrames, packSprites, reserveSpriteName } from "./layout"
 
 it("keeps unique extractable PNG names for duplicate and path-like inputs", () => {
   expect(
-    uniqueNames([
+    [
       "walk.png",
       "a/walk.png",
       "b\\walk.png",
       "walk-2.png",
       "../.png",
       "bad:name.jpg",
-    ])
+    ].map(reserveSpriteName())
   ).toEqual([
     "walk.png",
     "walk-2.png",
@@ -19,6 +19,30 @@ it("keeps unique extractable PNG names for duplicate and path-like inputs", () =
     "walk-2-2.png",
     "sprite.png",
     "bad-name.png",
+  ])
+})
+
+it("reserves portable ZIP names for case aliases, Unicode equivalents, and controls", () => {
+  expect(
+    [
+      "UI/Idle.png",
+      "ui/idle.png",
+      "caf\u00e9.png",
+      "cafe\u0301.png",
+      "CON.png",
+      "lpt1.asset.png",
+      "name\u0000red.png",
+      "name\u0000green.png",
+    ].map(reserveSpriteName())
+  ).toEqual([
+    "Idle.png",
+    "idle-2.png",
+    "café.png",
+    "café-2.png",
+    "_CON.png",
+    "_lpt1.asset.png",
+    "name-red.png",
+    "name-green.png",
   ])
 })
 

@@ -4,7 +4,9 @@ export const ZIP_ENTRY_LIMIT = 0xffff
 export type Size = { width: number; height: number }
 export type Sprite = Size & { name: string }
 export type Frame = Sprite & { x: number; y: number }
-export type Layout = Size & { frames: Frame[] }
+export type Layout<T extends Sprite = Sprite> = Size & {
+  frames: (Omit<T, "name"> & Frame)[]
+}
 export type Grid = {
   columns: number
   rows: number
@@ -12,38 +14,46 @@ export type Grid = {
   margin: number
 }
 
-export function uniqueNames(names: string[]) {
+export function reserveSpriteName() {
   const used = new Set<string>()
-  return names.map((name) => {
+  return (name: string) => {
     const leaf = name.split(/[\\/]/).at(-1)!
-    const base =
+    let base =
       leaf
+        .normalize("NFC")
         .replace(/\.[^.]+$/, "")
-        .replace(/[<>:"|?*]/g, "-")
+        .replace(/[<>:"|?*\p{Cc}]/gu, "-")
         .trim() || "sprite"
+    if (/^(?:con|prn|aux|nul|com[1-9¹²³]|lpt[1-9¹²³])(?:\.|$)/i.test(base)) {
+      base = `_${base}`
+    }
     let filename = `${base}.png`
     let index = 2
-    while (used.has(filename)) filename = `${base}-${index++}.png`
-    used.add(filename)
+    while (used.has(filename.toLowerCase())) filename = `${base}-${index++}.png`
+    used.add(filename.toLowerCase())
     return filename
-  })
+  }
 }
 
-export function packSprites(sprites: Sprite[], gap: number): Layout {
-  const names = uniqueNames(sprites.map(({ name }) => name))
-  const boxes = sprites.map(({ width, height }) => ({
-    w: width + gap,
-    h: height + gap,
+export function packSprites<T extends Sprite>(
+  sprites: T[],
+  gap: number
+): Layout<T> {
+  const reserve = reserveSpriteName()
+  const boxes = sprites.map((sprite) => ({
+    sprite,
+    w: sprite.width + gap,
+    h: sprite.height + gap,
     x: 0,
     y: 0,
   }))
   // potpack reorders its input while placing the same box objects.
   const size = potpack([...boxes])
-  const frames = sprites.map((sprite, index) => ({
+  const frames = boxes.map(({ sprite, x, y }) => ({
     ...sprite,
-    name: names[index]!,
-    x: boxes[index]!.x,
-    y: boxes[index]!.y,
+    name: reserve(sprite.name),
+    x,
+    y,
   }))
   return { width: size.w - gap, height: size.h - gap, frames }
 }

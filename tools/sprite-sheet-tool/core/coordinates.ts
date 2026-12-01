@@ -1,6 +1,6 @@
 import {
   ZIP_ENTRY_LIMIT,
-  uniqueNames,
+  reserveSpriteName,
   type Frame,
   type Layout,
   type Size,
@@ -53,9 +53,9 @@ export function readCoordinates(input: unknown, size: Size): Frame[] | null {
     (input.meta.size.w !== size.width || input.meta.size.h !== size.height)
   )
     return null
-  const names = uniqueNames(entries.map(([name]) => name))
+  const reserve = reserveSpriteName()
   const frames: Frame[] = []
-  for (const [index, [, entry]] of entries.entries()) {
+  for (const [name, entry] of entries) {
     if (
       !record(entry) ||
       entry.rotated ||
@@ -77,7 +77,7 @@ export function readCoordinates(input: unknown, size: Size): Frame[] | null {
       y + h > size.height
     )
       return null
-    frames.push({ name: names[index]!, x, y, width: w, height: h })
+    frames.push({ name: reserve(name), x, y, width: w, height: h })
   }
   return frames
 }

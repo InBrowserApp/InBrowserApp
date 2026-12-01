@@ -1,4 +1,4 @@
-import { useId, useMemo, useRef, useState } from "react"
+import { useId, useMemo, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import {
   ToolPanelCard,
@@ -15,12 +15,12 @@ import {
 import { FileJson2, ImageIcon } from "@workspace/ui/icons"
 import { NumberField, ZipDownload } from "./controls"
 import { readCoordinates } from "./core/coordinates"
-import { gridFrames, type Grid } from "./core/layout"
+import { gridFrames } from "./core/layout"
 import { exportSprites, readSprite, type SpriteFile } from "./images"
 import type { Messages } from "./messages"
 import { SheetPreview } from "./preview"
 
-const DEFAULT_GRID = { columns: 1, rows: 1, gap: 0, margin: 0 }
+const DEFAULT_GRID = { columns: "1", rows: "1", gap: "0", margin: "0" }
 const GRID_FIELDS = [
   ["columns", "columns", 1],
   ["rows", "rows", 1],
@@ -29,6 +29,9 @@ const GRID_FIELDS = [
 ] as const
 
 type JsonFile = { file: File; reading?: boolean; data?: unknown }
+type Selection =
+  | { status: "opening" | "failed"; file: File }
+  | { status: "ready"; file: File; sheet: SpriteFile }
 
 export function SplitPanel({
   messages: m,
@@ -37,18 +40,21 @@ export function SplitPanel({
   messages: Messages
   lang: string
 }) {
-  const [selected, setSelected] = useState<File>()
-  const [sheet, setSheet] = useState<SpriteFile>()
-  const [status, setStatus] = useState<"idle" | "opening" | "failed">("idle")
-  const [grid, setGrid] = useState<Grid>(DEFAULT_GRID)
+  const [selected, setSelected] = useState<Selection>()
+  const sheet = selected?.status === "ready" ? selected.sheet : undefined
+  const [grid, setGrid] = useState(DEFAULT_GRID)
   const [method, setMethod] = useState<"grid" | "coordinates">("grid")
   const [json, setJson] = useState<JsonFile>()
-  const latest = useRef<File | undefined>(undefined)
   const methodId = useId()
   const frames = useMemo(() => {
     if (!sheet) return null
     return method === "grid"
-      ? gridFrames(sheet, grid)
+      ? gridFrames(sheet, {
+          columns: Number(grid.columns),
+          rows: Number(grid.rows),
+          gap: Number(grid.gap),
+          margin: Number(grid.margin),
+        })
       : readCoordinates(json?.data, sheet)
   }, [sheet, method, grid, json])
   const preview = useMemo(
@@ -64,18 +70,14 @@ export function SplitPanel({
         : undefined)
 
   async function open(file: File) {
-    latest.current = file
-    setSelected(file)
-    setSheet(undefined)
-    setStatus("opening")
+    setSelected({ status: "opening", file })
+    let result: Selection
     try {
-      const image = await readSprite(file)
-      if (latest.current !== file) return
-      setSheet(image)
-      setStatus("idle")
+      result = { status: "ready", file, sheet: await readSprite(file) }
     } catch {
-      if (latest.current === file) setStatus("failed")
+      result = { status: "failed", file }
     }
+    setSelected((previous) => (previous?.file === file ? result : previous))
   }
 
   async function openJson(file: File) {
@@ -92,7 +94,7 @@ export function SplitPanel({
   return (
     <div className="grid gap-4">
       <FileDropPicker
-        name={selected?.name ?? ""}
+        name={selected?.file.name ?? ""}
         accept="image/png,.png"
         formats="PNG"
         icon={ImageIcon}
@@ -103,12 +105,12 @@ export function SplitPanel({
         }}
         onFile={(file) => void open(file)}
       />
-      {status === "opening" && (
+      {selected?.status === "opening" && (
         <p role="status" className="text-sm text-muted-foreground">
           {m.reading}
         </p>
       )}
-      {status === "failed" && (
+      {selected?.status === "failed" && (
         <p role="alert" className="text-sm text-destructive">
           {m.loadError}
         </p>

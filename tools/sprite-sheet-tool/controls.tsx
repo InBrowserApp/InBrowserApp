@@ -13,11 +13,12 @@ export function NumberField({
   onChange,
 }: {
   label: string
-  value: number
+  value: string
   min?: number
-  onChange: (value: number) => void
+  onChange: (value: string) => void
 }) {
   const id = useId()
+  const number = Number(value)
   return (
     <div className="grid min-w-0 gap-2">
       <Label htmlFor={id}>{label}</Label>
@@ -30,10 +31,8 @@ export function NumberField({
         inputMode="numeric"
         className="min-h-11 sm:min-h-9"
         value={value}
-        onChange={(event) => {
-          const value = event.currentTarget.valueAsNumber
-          onChange(Number.isSafeInteger(value) ? Math.max(min, value) : min)
-        }}
+        aria-invalid={!Number.isSafeInteger(number) || number < min}
+        onChange={(event) => onChange(event.currentTarget.value)}
       />
     </div>
   )

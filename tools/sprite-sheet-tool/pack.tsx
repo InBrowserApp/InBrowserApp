@@ -22,18 +22,21 @@ export function PackPanel({
   lang: string
 }) {
   const [sprites, setSprites] = useState<Row[]>([])
-  const [gap, setGap] = useState(2)
+  const [gap, setGap] = useState("2")
   const [pending, setPending] = useState(0)
   const [loadError, setLoadError] = useState(false)
   const queue = useRef(Promise.resolve())
   const nextId = useRef(1)
+  const pixels = Number(gap)
+  const validGap = Number.isSafeInteger(pixels) && pixels >= 0
   const layout = useMemo(
-    () => (sprites.length > 0 ? packSprites(sprites, gap) : null),
-    [sprites, gap]
+    () =>
+      sprites.length > 0 ? packSprites(sprites, validGap ? pixels : 0) : null,
+    [sprites, pixels, validGap]
   )
   const preview = useMemo(
-    () => layout && ({ kind: "pack", layout, sprites } as const),
-    [layout, sprites]
+    () => layout && ({ kind: "pack", layout } as const),
+    [layout]
   )
   const number = new Intl.NumberFormat(lang)
 
@@ -96,7 +99,7 @@ export function PackPanel({
               <ZipDownload
                 label={m.downloadAtlas}
                 filename="sprite-atlas.zip"
-                onExport={() => exportAtlas(sprites, layout)}
+                onExport={validGap ? () => exportAtlas(layout) : undefined}
                 messages={m}
               />
             </div>
@@ -104,11 +107,11 @@ export function PackPanel({
               <div className="min-w-0">
                 <h2 className="mb-2 text-sm font-medium">{m.spriteList}</h2>
                 <ul className="grid max-h-76 gap-1 overflow-y-auto rounded-md border p-1">
-                  {sprites.map(({ id, width, height }, index) => (
+                  {layout.frames.map(({ id, width, height, name }) => (
                     <li
                       key={id}
                       className="flex min-w-0 items-center gap-2 rounded-sm bg-muted/35 px-2 py-1"
-                      aria-label={layout.frames[index]!.name}
+                      aria-label={name}
                     >
                       <ImageIcon
                         className="size-4 shrink-0 text-muted-foreground"
@@ -116,7 +119,7 @@ export function PackPanel({
                       />
                       <div className="min-w-0 flex-1">
                         <p className="text-sm wrap-anywhere">
-                          <bdi>{layout.frames[index]!.name}</bdi>
+                          <bdi>{name}</bdi>
                         </p>
                         <bdo
                           dir="ltr"

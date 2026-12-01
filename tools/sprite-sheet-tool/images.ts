@@ -49,15 +49,14 @@ async function encodePng(canvas: HTMLCanvasElement) {
 
 export async function paintAtlas(
   context: CanvasRenderingContext2D,
-  sprites: SpriteFile[],
-  layout: Layout,
+  layout: Layout<SpriteFile>,
   signal?: AbortSignal
 ) {
   const scaleX = context.canvas.width / layout.width
   const scaleY = context.canvas.height / layout.height
-  for (const [index, frame] of layout.frames.entries()) {
+  for (const frame of layout.frames) {
     if (signal?.aborted) return
-    const source = await loadImageSource(sprites[index]!.file)
+    const source = await loadImageSource(frame.file)
     try {
       if (signal?.aborted) return
       context.drawImage(
@@ -97,10 +96,10 @@ function zipOutput(count: number) {
   }
 }
 
-export async function exportAtlas(sprites: SpriteFile[], layout: Layout) {
+export async function exportAtlas(layout: Layout<SpriteFile>) {
   const { canvas, context } = createCanvas(layout)
   try {
-    await paintAtlas(context, sprites, layout)
+    await paintAtlas(context, layout)
     const archive = zipOutput(2)
     await archive.add(ATLAS_IMAGE, await encodePng(canvas))
     await archive.add(

@@ -1,15 +1,14 @@
 import { useEffect, useRef, useState } from "react"
-import { loadImageSource } from "@workspace/raster-image/browser-canvas"
-import { cn } from "@workspace/ui/lib/utils"
+import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 import type { Frame, Layout, Size } from "./core/layout"
 import { paintAtlas, type SpriteFile } from "./images"
 import type { Messages } from "./messages"
 
 const checkerboard =
-  "bg-[#f7f7f7] bg-[conic-gradient(#e7e7e7_25%,transparent_0_50%,#e7e7e7_0_75%,transparent_0)] bg-size-[16px_16px]"
+  "conic-gradient(#e7e7e7 25%, transparent 0 50%, #e7e7e7 0 75%, transparent 0)"
 
 type Preview =
-  | { kind: "pack"; sprites: SpriteFile[]; layout: Layout }
+  | { kind: "pack"; layout: Layout<SpriteFile> }
   | { kind: "split"; sheet: SpriteFile; frames: Frame[] }
 
 function drawBoxes(
@@ -50,33 +49,21 @@ export function SheetPreview({
   const width = Math.max(1, Math.round(size.width * scale))
   const height = Math.max(1, Math.round(size.height * scale))
   const number = new Intl.NumberFormat(lang)
+  const sheetUrl = useObjectUrl(
+    preview.kind === "split" ? preview.sheet.file : null
+  )
   useEffect(() => {
     const context = canvas.current?.getContext("2d")
     if (!context) return
-    const controller = new AbortController()
     setFailed(false)
     context.clearRect(0, 0, width, height)
-    context.imageSmoothingEnabled = false
-    async function paint(context: CanvasRenderingContext2D) {
-      if (preview.kind === "pack") {
-        await paintAtlas(
-          context,
-          preview.sprites,
-          preview.layout,
-          controller.signal
-        )
-      } else {
-        const source = await loadImageSource(preview.sheet.file)
-        try {
-          if (controller.signal.aborted) return
-          context.drawImage(source.image, 0, 0, width, height)
-          drawBoxes(context, preview.sheet, preview.frames)
-        } finally {
-          source.cleanup?.()
-        }
-      }
+    if (preview.kind === "split") {
+      drawBoxes(context, preview.sheet, preview.frames)
+      return
     }
-    void paint(context).catch(() => {
+    const controller = new AbortController()
+    context.imageSmoothingEnabled = false
+    void paintAtlas(context, preview.layout, controller.signal).catch(() => {
       if (!controller.signal.aborted) setFailed(true)
     })
     return () => controller.abort()
@@ -97,10 +84,14 @@ export function SheetPreview({
           height={height}
           role="img"
           aria-label={m.atlas}
-          className={cn(
-            "max-h-full max-w-full rounded border object-contain [image-rendering:pixelated]",
-            checkerboard
-          )}
+          className="max-h-full max-w-full rounded border bg-[#f7f7f7] object-contain [image-rendering:pixelated]"
+          style={{
+            backgroundImage: sheetUrl
+              ? `url("${sheetUrl}"), ${checkerboard}`
+              : checkerboard,
+            backgroundSize: sheetUrl ? "100% 100%, 16px 16px" : "16px 16px",
+            backgroundRepeat: sheetUrl ? "no-repeat, repeat" : "repeat",
+          }}
         />
       </div>
       {preview.kind === "split" && frames.length > 0 && (
