@@ -1903,6 +1903,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pgp-key-generator",
   },
   {
+    category: "geo",
+    name: "Bản đồ GPS của ảnh",
+    slug: "photo-gps-map",
+  },
+  {
     category: "image",
     name: "Trình tạo ảnh giữ chỗ",
     slug: "placeholder-image-generator",

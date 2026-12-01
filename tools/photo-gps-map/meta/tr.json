@@ -1,0 +1,4 @@
+{
+  "name": "GPS Fotoğraf Haritası",
+  "description": "Fotoğrafları içlerindeki GPS koordinatlarına göre haritaya yerleştirin. Birden fazla JPEG, HEIC, PNG veya TIFF dosyası açın, nerede çekildiklerini görün ve konumları GeoJSON olarak dışa aktarın."
+}

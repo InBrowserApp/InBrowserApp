@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih foto",
+  "changeFile": "Pilih foto lain",
+  "dropHint": "Lepaskan foto di sini atau pilih daripada peranti",
+  "privacy": "Foto diproses dalam pelayar anda.",
+  "example": "Cuba contoh",
+  "exampleName": "Foto contoh",
+  "batch": "Foto dipilih",
+  "reading": "Membaca lokasi foto…",
+  "readError": "Pembaca foto tidak dapat dimulakan. Muat semula halaman dan cuba lagi.",
+  "nothing": "Tiada foto dengan lokasi GPS yang boleh dibaca.",
+  "mapped": "Pada peta",
+  "noGps": "Tiada data GPS",
+  "unreadable": "Tidak boleh dibaca",
+  "map": "Peta lokasi foto",
+  "fit": "Paparkan semua foto",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar",
+  "photos": "Foto pada peta",
+  "latitude": "Latitud",
+  "longitude": "Longitud",
+  "download": "Muat turun GeoJSON"
+}

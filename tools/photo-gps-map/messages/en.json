@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choose photos",
+  "changeFile": "Choose different photos",
+  "dropHint": "Drop photos here or choose them from your device",
+  "privacy": "Your photos stay in your browser.",
+  "example": "Try an example",
+  "exampleName": "Example photos",
+  "batch": "Photos selected",
+  "reading": "Reading photo locations…",
+  "readError": "The photo reader couldn't start. Reload the page and try again.",
+  "nothing": "None of these photos has a readable GPS location.",
+  "mapped": "On map",
+  "noGps": "No GPS data",
+  "unreadable": "Unreadable",
+  "map": "Photo locations map",
+  "fit": "Fit all photos",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "photos": "Photos on the map",
+  "latitude": "Latitude",
+  "longitude": "Longitude",
+  "download": "Download GeoJSON"
+}

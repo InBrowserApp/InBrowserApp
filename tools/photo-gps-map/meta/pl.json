@@ -1,0 +1,4 @@
+{
+  "name": "Mapa zdjęć według GPS",
+  "description": "Nanieś zdjęcia na mapę według zapisanych w nich współrzędnych GPS. Otwórz wiele plików JPEG, HEIC, PNG lub TIFF, sprawdź miejsca wykonania zdjęć i zapisz je w GeoJSON."
+}

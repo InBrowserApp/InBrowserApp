@@ -48590,6 +48590,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "photo-gps-map",
+    category: "geo",
+    secondaryCategories: ["image"],
+    icon: "camera",
+    tags: [
+      "photo",
+      "gps",
+      "exif",
+      "location",
+      "geotag",
+      "map",
+      "heic",
+      "geojson",
+    ],
+    locales: {
+      ar: {
+        name: "خريطة المواقع الجغرافية للصور",
+        description:
+          "اعرض الصور على الخريطة حسب إحداثيات GPS المضمّنة فيها. افتح عدة صور بتنسيق JPEG أو HEIC أو PNG أو TIFF لمعرفة أماكن التقاطها وتصدير مواقعها بتنسيق GeoJSON.",
+      },
+      de: {
+        name: "GPS-Karte für Fotos",
+        description:
+          "Zeige Fotos anhand ihrer eingebetteten GPS-Koordinaten auf einer Karte an. Öffne mehrere JPEG-, HEIC-, PNG- oder TIFF-Dateien, prüfe die Aufnahmeorte und exportiere sie als GeoJSON.",
+      },
+      en: {
+        name: "Photo GPS Map",
+        description:
+          "Map photos by their embedded GPS coordinates. Open a batch of JPEG, HEIC, PNG, or TIFF files, see where they were taken, and export locations as GeoJSON.",
+      },
+      es: {
+        name: "Mapa GPS de fotos",
+        description:
+          "Ubica fotos en un mapa a partir de sus coordenadas GPS integradas. Abre varios archivos JPEG, HEIC, PNG o TIFF, descubre dónde se hicieron y exporta sus ubicaciones como GeoJSON.",
+      },
+      fr: {
+        name: "Carte GPS des photos",
+        description:
+          "Placez vos photos sur une carte à partir de leurs coordonnées GPS intégrées. Ouvrez plusieurs fichiers JPEG, HEIC, PNG ou TIFF, retrouvez les lieux de prise de vue et exportez-les en GeoJSON.",
+      },
+      he: {
+        name: "מפת תמונות לפי GPS",
+        description:
+          "הציגו תמונות במפה לפי קואורדינטות ה־GPS השמורות בהן. פתחו כמה קובצי JPEG,‏ HEIC,‏ PNG או TIFF, ראו איפה צולמו וייצאו את המיקומים בפורמט GeoJSON.",
+      },
+      hi: {
+        name: "फ़ोटो का GPS मानचित्र",
+        description:
+          "फ़ोटो में दर्ज GPS निर्देशांकों के आधार पर उन्हें मानचित्र पर दिखाएँ। कई JPEG, HEIC, PNG या TIFF फ़ाइलें एक साथ खोलें, देखें कि वे कहाँ ली गई थीं और उनकी जगहें GeoJSON में एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Peta GPS Foto",
+        description:
+          "Petakan foto berdasarkan koordinat GPS yang tertanam. Buka sekumpulan file JPEG, HEIC, PNG, atau TIFF, lihat lokasi pengambilan, dan ekspor lokasi sebagai GeoJSON.",
+      },
+      it: {
+        name: "Mappa GPS delle foto",
+        description:
+          "Mostra le foto su una mappa usando le coordinate GPS incorporate. Apri più file JPEG, HEIC, PNG o TIFF, scopri dove sono state scattate le foto ed esporta le posizioni come GeoJSON.",
+      },
+      ja: {
+        name: "写真のGPSマップ",
+        description:
+          "写真に埋め込まれたGPS座標を地図に表示します。JPEG、HEIC、PNG、TIFFをまとめて開き、撮影場所を確認して位置をGeoJSONで出力できます。",
+      },
+      ko: {
+        name: "사진 GPS 지도",
+        description:
+          "사진에 포함된 GPS 좌표를 지도에 표시합니다. JPEG, HEIC, PNG 또는 TIFF 파일을 한꺼번에 열어 촬영 위치를 확인하고 GeoJSON으로 내보내세요.",
+      },
+      ms: {
+        name: "Peta GPS Foto",
+        description:
+          "Petakan foto menggunakan koordinat GPS yang dibenamkan. Buka sekumpulan fail JPEG, HEIC, PNG atau TIFF, lihat lokasi foto diambil dan eksport lokasi sebagai GeoJSON.",
+      },
+      nl: {
+        name: "GPS-kaart voor foto’s",
+        description:
+          "Zet foto’s op de kaart met hun opgeslagen gps-coördinaten. Open meerdere JPEG-, HEIC-, PNG- of TIFF-bestanden, bekijk waar ze zijn gemaakt en exporteer de locaties als GeoJSON.",
+      },
+      no: {
+        name: "GPS-kart for bilder",
+        description:
+          "Vis bilder på et kart med de innebygde GPS-koordinatene. Åpne flere JPEG-, HEIC-, PNG- eller TIFF-filer, se hvor bildene ble tatt, og eksporter stedene som GeoJSON.",
+      },
+      pl: {
+        name: "Mapa zdjęć według GPS",
+        description:
+          "Nanieś zdjęcia na mapę według zapisanych w nich współrzędnych GPS. Otwórz wiele plików JPEG, HEIC, PNG lub TIFF, sprawdź miejsca wykonania zdjęć i zapisz je w GeoJSON.",
+      },
+      pt: {
+        name: "Mapa GPS de fotos",
+        description:
+          "Coloque fotos no mapa usando as coordenadas GPS gravadas nos arquivos. Abra várias imagens JPEG, HEIC, PNG ou TIFF, veja onde foram tiradas e exporte os locais em GeoJSON.",
+      },
+      ru: {
+        name: "Карта фотографий по GPS",
+        description:
+          "Отметьте фотографии на карте по встроенным GPS-координатам. Откройте несколько файлов JPEG, HEIC, PNG или TIFF, посмотрите места съёмки и экспортируйте их в GeoJSON.",
+      },
+      sv: {
+        name: "GPS-karta för foton",
+        description:
+          "Visa foton på kartan med deras inbäddade GPS-koordinater. Öppna flera JPEG-, HEIC-, PNG- eller TIFF-filer, se var fotona togs och exportera platserna som GeoJSON.",
+      },
+      th: {
+        name: "แผนที่ GPS ของรูปภาพ",
+        description:
+          "แสดงรูปภาพบนแผนที่ด้วยพิกัด GPS ที่ฝังอยู่ เปิดไฟล์ JPEG, HEIC, PNG หรือ TIFF หลายไฟล์ ดูสถานที่ถ่ายและส่งออกตำแหน่งเป็น GeoJSON",
+      },
+      tr: {
+        name: "GPS Fotoğraf Haritası",
+        description:
+          "Fotoğrafları içlerindeki GPS koordinatlarına göre haritaya yerleştirin. Birden fazla JPEG, HEIC, PNG veya TIFF dosyası açın, nerede çekildiklerini görün ve konumları GeoJSON olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Bản đồ GPS của ảnh",
+        description:
+          "Đưa ảnh lên bản đồ bằng tọa độ GPS được nhúng. Mở nhiều tệp JPEG, HEIC, PNG hoặc TIFF, xem địa điểm chụp và xuất vị trí dưới dạng GeoJSON.",
+      },
+      "zh-CN": {
+        name: "照片 GPS 地图",
+        description:
+          "根据照片中嵌入的 GPS 坐标批量制图。打开 JPEG、HEIC、PNG 或 TIFF 文件，查看拍摄位置并将位置导出为 GeoJSON。",
+      },
+      "zh-TW": {
+        name: "照片 GPS 地圖",
+        description:
+          "根據照片中內嵌的 GPS 座標批次製圖。開啟 JPEG、HEIC、PNG 或 TIFF 檔案，查看拍攝地點並將位置匯出為 GeoJSON。",
+      },
+    },
+  },
+  {
     slug: "placeholder-image-generator",
     category: "image",
     icon: "image",

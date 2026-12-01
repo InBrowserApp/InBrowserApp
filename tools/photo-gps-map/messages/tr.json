@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Fotoğraf seç",
+  "changeFile": "Başka fotoğraflar seç",
+  "dropHint": "Fotoğrafları buraya bırakın veya cihazınızdan seçin",
+  "privacy": "Fotoğraflarınız tarayıcınızda kalır.",
+  "example": "Örneği dene",
+  "exampleName": "Örnek fotoğraflar",
+  "batch": "Seçilen fotoğraflar",
+  "reading": "Fotoğraf konumları okunuyor…",
+  "readError": "Fotoğraf okuma işlemi başlatılamadı. Sayfayı yenileyip tekrar deneyin.",
+  "nothing": "Bu fotoğrafların hiçbirinde okunabilir GPS konumu bulunamadı.",
+  "mapped": "Haritada",
+  "noGps": "GPS verisi yok",
+  "unreadable": "Okunamadı",
+  "map": "Fotoğrafların çekildiği yerlerin haritası",
+  "fit": "Tüm fotoğraf konumlarını göster",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır",
+  "photos": "Haritadaki fotoğraflar",
+  "latitude": "Enlem",
+  "longitude": "Boylam",
+  "download": "GeoJSON indir"
+}

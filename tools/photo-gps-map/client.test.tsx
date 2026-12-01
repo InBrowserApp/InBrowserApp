@@ -1,0 +1,60 @@
+// @vitest-environment jsdom
+
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { parse } from "exifr"
+import { afterEach, expect, it, vi } from "vitest"
+import Client from "./client"
+import messages from "./messages/en.json"
+
+vi.mock("exifr", () => ({ parse: vi.fn() }))
+vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
+vi.mock("@workspace/ui/components/tool/offline-map", () => ({
+  OfflineMap: ({ onSelect }: { onSelect: (index: number) => void }) => (
+    <button type="button" onClick={() => onSelect(1)}>
+      Second map marker
+    </button>
+  ),
+}))
+
+afterEach(() => {
+  cleanup()
+  vi.resetAllMocks()
+})
+
+it("lets users inspect a photo from the list or map and download the example", () => {
+  render(<Client messages={messages} lang="en" />)
+  fireEvent.click(screen.getByRole("button", { name: messages.example }))
+  const photo = screen.getByRole("button", { name: "Praça do Comércio.jpg" })
+  fireEvent.click(photo)
+  expect(photo.getAttribute("aria-pressed")).toBe("true")
+  expect(screen.getByText("-9.1365°")).toBeTruthy()
+  fireEvent.click(screen.getByRole("button", { name: "Second map marker" }))
+  expect(photo.getAttribute("aria-pressed")).toBe("false")
+  expect(screen.getByText("38.7139°")).toBeTruthy()
+  fireEvent.click(screen.getByRole("button", { name: messages.download }))
+  expect(downloadBlob).toHaveBeenCalledWith(
+    expect.any(Blob),
+    "photo-locations.geojson"
+  )
+})
+
+it("uses a multi-file picker and gives clear feedback when nothing can be mapped", async () => {
+  vi.mocked(parse)
+    .mockResolvedValueOnce(undefined)
+    .mockRejectedValueOnce(new Error())
+  const { container } = render(<Client messages={messages} lang="en" />)
+  const input = container.querySelector<HTMLInputElement>("input[type=file]")!
+  expect(input.multiple).toBe(true)
+  fireEvent.change(input, {
+    target: { files: [new File([], "plain.jpg"), new File([], "broken.jpg")] },
+  })
+  expect(await screen.findByText(messages.nothing)).toBeTruthy()
+  expect(screen.getByText(messages.noGps).nextElementSibling?.textContent).toBe(
+    "1"
+  )
+  expect(
+    screen.getByText(messages.unreadable).nextElementSibling?.textContent
+  ).toBe("1")
+  expect(screen.queryByRole("button", { name: messages.download })).toBeNull()
+})

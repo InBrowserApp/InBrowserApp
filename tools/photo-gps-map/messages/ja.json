@@ -1,0 +1,23 @@
+{
+  "chooseFile": "写真を選択",
+  "changeFile": "別の写真を選択",
+  "dropHint": "写真をここにドロップするか、デバイスから選択",
+  "privacy": "写真はブラウザ内で処理されます。",
+  "example": "サンプルを試す",
+  "exampleName": "サンプル写真",
+  "batch": "選択した写真",
+  "reading": "写真の位置情報を読み込み中…",
+  "readError": "写真リーダーを起動できませんでした。ページを再読み込みしてお試しください。",
+  "nothing": "読み取れるGPS位置情報を持つ写真がありません。",
+  "mapped": "地図に表示",
+  "noGps": "GPSデータなし",
+  "unreadable": "読み取り不可",
+  "map": "写真の撮影場所マップ",
+  "fit": "すべての写真を表示",
+  "zoomIn": "拡大",
+  "zoomOut": "縮小",
+  "photos": "地図上の写真",
+  "latitude": "緯度",
+  "longitude": "経度",
+  "download": "GeoJSONをダウンロード"
+}

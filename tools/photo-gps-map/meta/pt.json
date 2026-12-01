@@ -1,0 +1,4 @@
+{
+  "name": "Mapa GPS de fotos",
+  "description": "Coloque fotos no mapa usando as coordenadas GPS gravadas nos arquivos. Abra várias imagens JPEG, HEIC, PNG ou TIFF, veja onde foram tiradas e exporte os locais em GeoJSON."
+}

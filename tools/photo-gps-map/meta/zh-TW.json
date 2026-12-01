@@ -1,0 +1,4 @@
+{
+  "name": "照片 GPS 地圖",
+  "description": "根據照片中內嵌的 GPS 座標批次製圖。開啟 JPEG、HEIC、PNG 或 TIFF 檔案，查看拍攝地點並將位置匯出為 GeoJSON。"
+}

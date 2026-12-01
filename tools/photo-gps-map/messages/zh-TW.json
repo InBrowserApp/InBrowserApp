@@ -1,0 +1,23 @@
+{
+  "chooseFile": "選擇照片",
+  "changeFile": "重新選擇照片",
+  "dropHint": "將照片拖放至此或從裝置選擇",
+  "privacy": "照片只在瀏覽器中處理。",
+  "example": "試用範例",
+  "exampleName": "範例照片",
+  "batch": "已選照片",
+  "reading": "正在讀取照片地點…",
+  "readError": "照片讀取器無法啟動，請重新整理頁面後再試。",
+  "nothing": "這些照片都沒有可讀取的 GPS 位置。",
+  "mapped": "已顯示於地圖",
+  "noGps": "無 GPS 資料",
+  "unreadable": "無法讀取",
+  "map": "照片位置地圖",
+  "fit": "顯示所有照片",
+  "zoomIn": "放大",
+  "zoomOut": "縮小",
+  "photos": "地圖上的照片",
+  "latitude": "緯度",
+  "longitude": "經度",
+  "download": "下載 GeoJSON"
+}

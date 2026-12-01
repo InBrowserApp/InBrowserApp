@@ -11,11 +11,11 @@ import {
   ToolPanelCardContent,
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { TriangleAlert } from "@workspace/ui/icons"
+import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 
 import { ImageSummary } from "./components/image-summary"
 import { MetadataResults } from "./components/metadata-results"
 import { UploadCard } from "./components/upload-card"
-import { useObjectUrl } from "./client/object-url"
 import {
   formatBytes,
   getMetadataFieldCount,

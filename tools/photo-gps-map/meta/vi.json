@@ -1,0 +1,4 @@
+{
+  "name": "Bản đồ GPS của ảnh",
+  "description": "Đưa ảnh lên bản đồ bằng tọa độ GPS được nhúng. Mở nhiều tệp JPEG, HEIC, PNG hoặc TIFF, xem địa điểm chụp và xuất vị trí dưới dạng GeoJSON."
+}

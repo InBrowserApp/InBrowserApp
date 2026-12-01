@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choisir des photos",
+  "changeFile": "Choisir d’autres photos",
+  "dropHint": "Déposez les photos ici ou sélectionnez-les sur votre appareil",
+  "privacy": "Vos photos restent dans votre navigateur.",
+  "example": "Essayer un exemple",
+  "exampleName": "Photos d’exemple",
+  "batch": "Photos sélectionnées",
+  "reading": "Lecture des lieux de prise de vue…",
+  "readError": "Impossible de démarrer le lecteur de photos. Actualisez la page et réessayez.",
+  "nothing": "Aucune de ces photos ne contient de coordonnées GPS lisibles.",
+  "mapped": "Sur la carte",
+  "noGps": "Sans données GPS",
+  "unreadable": "Illisibles",
+  "map": "Carte des lieux de prise de vue",
+  "fit": "Cadrer sur toutes les photos",
+  "zoomIn": "Zoom avant",
+  "zoomOut": "Zoom arrière",
+  "photos": "Photos sur la carte",
+  "latitude": "Latitude",
+  "longitude": "Longitude",
+  "download": "Télécharger le GeoJSON"
+}

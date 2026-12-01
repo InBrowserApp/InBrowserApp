@@ -1,0 +1,4 @@
+{
+  "name": "Peta GPS Foto",
+  "description": "Petakan foto menggunakan koordinat GPS yang dibenamkan. Buka sekumpulan fail JPEG, HEIC, PNG atau TIFF, lihat lokasi foto diambil dan eksport lokasi sebagai GeoJSON."
+}

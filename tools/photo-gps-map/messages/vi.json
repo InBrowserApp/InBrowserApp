@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Chọn ảnh khác",
+  "dropHint": "Thả ảnh vào đây hoặc chọn từ thiết bị",
+  "privacy": "Ảnh được xử lý trong trình duyệt.",
+  "example": "Dùng thử ví dụ",
+  "exampleName": "Ảnh mẫu",
+  "batch": "Ảnh đã chọn",
+  "reading": "Đang đọc vị trí ảnh…",
+  "readError": "Không thể khởi động bộ đọc ảnh. Hãy tải lại trang và thử lại.",
+  "nothing": "Không ảnh nào có vị trí GPS đọc được.",
+  "mapped": "Trên bản đồ",
+  "noGps": "Không có dữ liệu GPS",
+  "unreadable": "Không đọc được",
+  "map": "Bản đồ vị trí ảnh",
+  "fit": "Hiển thị tất cả ảnh",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ",
+  "photos": "Ảnh trên bản đồ",
+  "latitude": "Vĩ độ",
+  "longitude": "Kinh độ",
+  "download": "Tải GeoJSON"
+}
