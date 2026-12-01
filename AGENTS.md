@@ -52,9 +52,9 @@ second set of rules. Keep detailed policies in the linked references.
 
 ## Related tools
 
-- In a tool's manifest, reuse a `relatedGroups` slug when another tool serves
-  the same concrete task. A group can start with one member, and both
-  recommendation fields are optional.
+- Every tool manifest needs at least one entry in `relatedGroups` or
+  `relatedTools`. Reuse a group slug when another tool serves the same
+  concrete task. A group can start with one member.
 - Use ordered `relatedTools` slugs for obvious next steps or high-priority
   alternatives. Pins apply to that page. Tools in the same group automatically
   become candidates for one another, including when a new member is added.

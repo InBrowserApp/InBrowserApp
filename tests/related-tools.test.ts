@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest"
-import { assertRelatedToolTargets } from "../packages/tool-registry/src/generate/load"
+import { assertRelatedToolDeclarations } from "../packages/tool-registry/src/generate/load"
 import { createRelatedToolIndex } from "../packages/tool-registry/src/related-tools"
 
 describe("related tool recommendations", () => {
@@ -37,12 +37,30 @@ describe("related tool recommendations", () => {
 
   test("identifies missing targets and self-links together", () => {
     expect(() =>
-      assertRelatedToolTargets([
+      assertRelatedToolDeclarations([
         { slug: "source", relatedTools: ["source", "missing", "target"] },
-        { slug: "target" },
+        { slug: "target", relatedGroups: ["one"] },
       ])
     ).toThrowError(
       'tools/source/manifest.ts (relatedTools): a tool cannot recommend itself.\n- tools/source/manifest.ts (relatedTools): unknown tool "missing".'
+    )
+  })
+
+  test("accepts either type of recommendation", () => {
+    expect(() =>
+      assertRelatedToolDeclarations([
+        { slug: "group-only", relatedGroups: ["one"] },
+        { slug: "pin-only", relatedTools: ["group-only"] },
+      ])
+    ).not.toThrow()
+  })
+
+  test.each([
+    { slug: "undeclared" },
+    { slug: "empty", relatedGroups: [], relatedTools: [] },
+  ])("rejects $slug recommendations", (tool) => {
+    expect(() => assertRelatedToolDeclarations([tool])).toThrowError(
+      `tools/${tool.slug}/manifest.ts: add a relatedGroups entry or a relatedTools entry.`
     )
   })
 })
