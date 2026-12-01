@@ -1,0 +1,4 @@
+{
+  "name": "Git 补丁查看器",
+  "description": "查看 Git 补丁和统一差异。粘贴 git diff 输出或打开 .patch、.diff 文件，按文件浏览变更、新增行、删除行和行号。"
+}

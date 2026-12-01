@@ -1,0 +1,4 @@
+{
+  "name": "Viser for Git-patcher",
+  "description": "Les Git-patcher og samlede differ. Lim inn resultatet fra git diff eller åpne en .patch- eller .diff-fil for å se endrede filer, nye og fjernede linjer og linjenumre."
+}

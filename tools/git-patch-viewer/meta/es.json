@@ -1,0 +1,4 @@
+{
+  "name": "Visor de parches de Git",
+  "description": "Lee parches de Git y diferencias unificadas. Pega la salida de git diff o abre un archivo .patch o .diff para revisar los archivos modificados, las líneas añadidas y eliminadas y sus números de línea."
+}

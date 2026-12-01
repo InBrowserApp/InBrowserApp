@@ -244,6 +244,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gif-to-animated-webp-converter": () =>
     import("@tool/gif-to-animated-webp-converter/page"),
   "gif-to-apng-converter": () => import("@tool/gif-to-apng-converter/page"),
+  "git-patch-viewer": () => import("@tool/git-patch-viewer/page"),
   "github-actions-workflow-validator": () =>
     import("@tool/github-actions-workflow-validator/page"),
   "gitignore-generator": () => import("@tool/gitignore-generator/page"),

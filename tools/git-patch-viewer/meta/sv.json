@@ -1,0 +1,4 @@
+{
+  "name": "Visare för Git-patchar",
+  "description": "Läs Git-patchar och diffar i unified-format. Klistra in utdata från git diff eller öppna en .patch- eller .diff-fil för att granska ändrade filer, tillägg, borttagningar och radnummer."
+}

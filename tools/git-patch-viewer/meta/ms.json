@@ -1,0 +1,4 @@
+{
+  "name": "Pemapar Patch Git",
+  "description": "Baca patch Git dan diff bersepadu. Tampal output git diff atau buka fail .patch atau .diff untuk melihat fail yang berubah, baris yang ditambah dan dibuang serta nombor baris."
+}

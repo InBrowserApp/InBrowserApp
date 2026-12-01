@@ -1,0 +1,4 @@
+{
+  "name": "Git Patch Viewer",
+  "description": "Read Git patches and unified diffs. Paste git diff output or open a .patch or .diff file to browse changed files, additions, deletions, and line numbers."
+}

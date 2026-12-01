@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka łatek Git",
+  "description": "Przeglądaj łatki Git i zmiany w formacie unified diff. Wklej wynik git diff lub otwórz plik .patch albo .diff, aby zobaczyć zmienione pliki, dodane i usunięte wiersze oraz ich numery."
+}

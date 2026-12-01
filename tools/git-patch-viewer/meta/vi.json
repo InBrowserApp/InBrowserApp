@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem bản vá Git",
+  "description": "Đọc bản vá Git và unified diff. Dán kết quả git diff hoặc mở tệp .patch hay .diff để xem các tệp thay đổi, dòng thêm, dòng xóa và số dòng."
+}

@@ -24830,6 +24830,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "git-patch-viewer",
+    category: "developer",
+    icon: "file-diff",
+    tags: ["git", "patch", "diff", "unified", "code", "review", "changes"],
+    locales: {
+      ar: {
+        name: "عارض رقع Git",
+        description:
+          "اقرأ رقع Git والفروق بالتنسيق الموحّد. ألصق مخرجات ⁦git diff⁩ أو افتح ملفًا بامتداد ⁦.patch⁩ أو ⁦.diff⁩ لتصفّح الملفات المتغيّرة والأسطر المضافة والمحذوفة وأرقامها.",
+      },
+      de: {
+        name: "Git-Patch-Betrachter",
+        description:
+          "Lesen Sie Git-Patches und Unified-Diffs. Fügen Sie die Ausgabe von git diff ein oder öffnen Sie eine .patch- oder .diff-Datei, um geänderte Dateien, hinzugefügte und entfernte Zeilen sowie Zeilennummern zu prüfen.",
+      },
+      en: {
+        name: "Git Patch Viewer",
+        description:
+          "Read Git patches and unified diffs. Paste git diff output or open a .patch or .diff file to browse changed files, additions, deletions, and line numbers.",
+      },
+      es: {
+        name: "Visor de parches de Git",
+        description:
+          "Lee parches de Git y diferencias unificadas. Pega la salida de git diff o abre un archivo .patch o .diff para revisar los archivos modificados, las líneas añadidas y eliminadas y sus números de línea.",
+      },
+      fr: {
+        name: "Visionneuse de patchs Git",
+        description:
+          "Lisez des patchs Git et des diffs unifiés. Collez la sortie de git diff ou ouvrez un fichier .patch ou .diff pour parcourir les fichiers concernés, les ajouts, les suppressions et les numéros de ligne.",
+      },
+      he: {
+        name: "מציג קובצי Patch של Git",
+        description:
+          "קראו קובצי Patch של Git והבדלים בפורמט מאוחד. הדביקו את הפלט של ⁦git diff⁩ או פתחו קובץ ⁦.patch⁩ או ⁦.diff⁩ כדי לראות אילו קבצים השתנו, אילו שורות נוספו או הוסרו ומה מספריהן.",
+      },
+      hi: {
+        name: "Git पैच व्यूअर",
+        description:
+          "Git पैच और एकीकृत डिफ़ पढ़ें। git diff का आउटपुट पेस्ट करें या .patch या .diff फ़ाइल खोलें। बदली हुई फ़ाइलें, जोड़ी और हटाई गई पंक्तियाँ और उनके नंबर देखें।",
+      },
+      id: {
+        name: "Penampil Patch Git",
+        description:
+          "Baca patch Git dan unified diff. Tempel keluaran git diff atau buka file .patch atau .diff untuk meninjau file yang berubah, baris yang ditambah atau dihapus, dan nomor baris.",
+      },
+      it: {
+        name: "Visualizzatore di patch Git",
+        description:
+          "Leggi patch Git e diff unificati. Incolla l’output di git diff o apri un file .patch o .diff per esaminare i file modificati, le aggiunte, le rimozioni e i numeri di riga.",
+      },
+      ja: {
+        name: "Git パッチビューアー",
+        description:
+          "Git パッチや統合差分を閲覧できます。git diff の出力を貼り付けるか .patch や .diff ファイルを開き、変更されたファイル、追加行、削除行、行番号を確認できます。",
+      },
+      ko: {
+        name: "Git 패치 뷰어",
+        description:
+          "Git 패치와 통합 diff를 읽어 보세요. git diff 출력을 붙여 넣거나 .patch 또는 .diff 파일을 열어 변경된 파일, 추가 및 삭제된 줄과 줄 번호를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Patch Git",
+        description:
+          "Baca patch Git dan diff bersepadu. Tampal output git diff atau buka fail .patch atau .diff untuk melihat fail yang berubah, baris yang ditambah dan dibuang serta nombor baris.",
+      },
+      nl: {
+        name: "Git-patchviewer",
+        description:
+          "Lees Git-patches en unified diffs. Plak de uitvoer van git diff of open een .patch- of .diff-bestand om gewijzigde bestanden, toevoegingen, verwijderingen en regelnummers te bekijken.",
+      },
+      no: {
+        name: "Viser for Git-patcher",
+        description:
+          "Les Git-patcher og samlede differ. Lim inn resultatet fra git diff eller åpne en .patch- eller .diff-fil for å se endrede filer, nye og fjernede linjer og linjenumre.",
+      },
+      pl: {
+        name: "Przeglądarka łatek Git",
+        description:
+          "Przeglądaj łatki Git i zmiany w formacie unified diff. Wklej wynik git diff lub otwórz plik .patch albo .diff, aby zobaczyć zmienione pliki, dodane i usunięte wiersze oraz ich numery.",
+      },
+      pt: {
+        name: "Visualizador de patches Git",
+        description:
+          "Leia patches Git e diffs unificados. Cole a saída de git diff ou abra um arquivo .patch ou .diff para examinar os arquivos alterados, as linhas adicionadas ou removidas e sua numeração.",
+      },
+      ru: {
+        name: "Просмотр патчей Git",
+        description:
+          "Просматривайте патчи Git и различия в формате unified diff. Вставьте вывод git diff или откройте файл .patch или .diff, чтобы увидеть изменённые файлы, добавленные и удалённые строки и их номера.",
+      },
+      sv: {
+        name: "Visare för Git-patchar",
+        description:
+          "Läs Git-patchar och diffar i unified-format. Klistra in utdata från git diff eller öppna en .patch- eller .diff-fil för att granska ändrade filer, tillägg, borttagningar och radnummer.",
+      },
+      th: {
+        name: "โปรแกรมดูแพตช์ Git",
+        description:
+          "อ่านแพตช์ Git และผลต่างในรูปแบบ unified diff วางผลลัพธ์จาก git diff หรือเปิดไฟล์ .patch หรือ .diff เพื่อดูไฟล์ที่เปลี่ยน บรรทัดที่เพิ่มหรือลบ และเลขบรรทัด",
+      },
+      tr: {
+        name: "Git Yama Görüntüleyicisi",
+        description:
+          "Git yamalarını ve birleşik farkları inceleyin. Değişen dosyaları, eklenen ve silinen satırları ve satır numaralarını görmek için git diff çıktısını yapıştırın veya .patch ya da .diff dosyası açın.",
+      },
+      vi: {
+        name: "Trình xem bản vá Git",
+        description:
+          "Đọc bản vá Git và unified diff. Dán kết quả git diff hoặc mở tệp .patch hay .diff để xem các tệp thay đổi, dòng thêm, dòng xóa và số dòng.",
+      },
+      "zh-CN": {
+        name: "Git 补丁查看器",
+        description:
+          "查看 Git 补丁和统一差异。粘贴 git diff 输出或打开 .patch、.diff 文件，按文件浏览变更、新增行、删除行和行号。",
+      },
+      "zh-TW": {
+        name: "Git 修補檔檢視器",
+        description:
+          "讀取 Git 修補檔與統一 diff。貼上 git diff 的輸出，或開啟 .patch 或 .diff 檔案，即可瀏覽變更的檔案、新增與刪除的內容及行號。",
+      },
+    },
+  },
+  {
     slug: "github-actions-workflow-validator",
     category: "developer",
     icon: "workflow",

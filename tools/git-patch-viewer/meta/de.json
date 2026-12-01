@@ -1,0 +1,4 @@
+{
+  "name": "Git-Patch-Betrachter",
+  "description": "Lesen Sie Git-Patches und Unified-Diffs. Fügen Sie die Ausgabe von git diff ein oder öffnen Sie eine .patch- oder .diff-Datei, um geänderte Dateien, hinzugefügte und entfernte Zeilen sowie Zeilennummern zu prüfen."
+}

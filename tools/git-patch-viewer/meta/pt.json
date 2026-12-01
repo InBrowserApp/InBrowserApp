@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de patches Git",
+  "description": "Leia patches Git e diffs unificados. Cole a saída de git diff ou abra um arquivo .patch ou .diff para examinar os arquivos alterados, as linhas adicionadas ou removidas e sua numeração."
+}

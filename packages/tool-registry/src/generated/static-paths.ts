@@ -17758,6 +17758,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "git-patch-viewer",
+    language: "ar",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "de",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "en",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "es",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "fr",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "he",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "hi",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "id",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "it",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "ja",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "ko",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "ms",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "nl",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "no",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "pl",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "pt",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "ru",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "sv",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "th",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "tr",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "vi",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "git-patch-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "github-actions-workflow-validator",
     language: "ar",
   },
