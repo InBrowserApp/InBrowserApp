@@ -44,6 +44,7 @@
     "@tool/audio-spectrum-analyzer": "workspace:*",
     "@tool/audio-to-text": "workspace:*",
     "@tool/audio-trimmer-merger": "workspace:*",
+    "@tool/audio-video-sync-test": "workspace:*",
     "@tool/azw3-to-pdf-converter": "workspace:*",
     "@tool/barcode-generator": "workspace:*",
     "@tool/barcode-reader": "workspace:*",

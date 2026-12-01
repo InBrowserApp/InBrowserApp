@@ -3406,6 +3406,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-video-sync-test",
+    language: "ar",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "de",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "en",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "es",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "fr",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "he",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "hi",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "id",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "it",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "ja",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "ko",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "ms",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "nl",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "no",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "pl",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "pt",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "ru",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "sv",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "th",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "tr",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "vi",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-video-sync-test",
+    language: "zh-TW",
+  },
+  {
     slug: "azw3-to-pdf-converter",
     language: "ar",
   },

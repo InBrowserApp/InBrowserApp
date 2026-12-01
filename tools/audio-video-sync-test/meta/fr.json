@@ -1,0 +1,4 @@
+{
+  "name": "Test de synchronisation audio-vidéo",
+  "description": "Vérifiez si le son devance l’image ou arrive en retard sur un téléviseur, un moniteur ou un système de capture. Lancez le signal visuel et sonore dans le navigateur ou téléchargez le MP4 à 60 i/s."
+}

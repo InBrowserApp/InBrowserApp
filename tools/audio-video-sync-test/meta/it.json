@@ -1,0 +1,4 @@
+{
+  "name": "Test di sincronizzazione audio e video",
+  "description": "Verifica se il suono arriva prima o dopo l’immagine su TV, monitor o dispositivi di acquisizione. Riproduci il segnale visivo e sonoro nel browser oppure scarica l’MP4 a 60 fps."
+}

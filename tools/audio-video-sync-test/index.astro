@@ -1,0 +1,58 @@
+---
+import { resolveLocale } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import { buttonVariants } from "@workspace/ui/components/ui/button"
+import { Download } from "@workspace/ui/icons"
+
+import clip from "./assets/audio-video-sync-test.mp4?url"
+import poster from "./assets/poster.png?url"
+
+import type { AstroComponentFactory } from "astro/runtime/server/index.js"
+import type { ToolMeta } from "@workspace/tool-sdk"
+import type English from "./messages/en.json"
+
+interface Props {
+  lang: string
+}
+
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(
+  import.meta.glob("./meta/*.json", { eager: true, import: "default" }), lang
+)!
+const messages = resolveLocale<typeof English>(
+  import.meta.glob("./messages/*.json", { eager: true, import: "default" }), lang
+)!
+const Intro = resolveLocale<AstroComponentFactory>(
+  import.meta.glob("./sections/intro/*.md", { eager: true, import: "default" }), lang
+)!
+---
+
+<ToolPageShell title={meta.name} description={meta.description}>
+  <section class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_16rem] lg:items-start">
+    <video
+      aria-label={messages.player}
+      aria-describedby="sync-test-help"
+      class="aspect-video w-full rounded-xl border bg-slate-950"
+      src={clip}
+      poster={poster}
+      preload="auto"
+      controls
+      playsinline
+    >
+    </video>
+    <div class="space-y-3 rounded-xl border p-4">
+      <p class="text-sm" id="sync-test-help">{messages.instruction}</p>
+      <a
+        class:list={[buttonVariants({ variant: "outline" }), "h-auto min-h-11 max-w-full whitespace-normal text-start"]}
+        href={clip}
+        download="audio-video-sync-test-60fps.mp4"
+      >
+        <Download aria-hidden="true" data-icon="inline-start" />
+        {messages.download}
+      </a>
+      <p class="text-xs text-muted-foreground">{messages.details}</p>
+    </div>
+  </section>
+  <ToolArticle><Intro /></ToolArticle>
+</ToolPageShell>
