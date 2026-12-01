@@ -2503,6 +2503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unit-converter",
   },
   {
+    category: "misc",
+    name: "Birim Fiyat Hesaplayıcı",
+    slug: "unit-price-calculator",
+  },
+  {
     category: "time",
     name: "Unix Zaman Damgası Dönüştürücü",
     slug: "unix-timestamp-converter",

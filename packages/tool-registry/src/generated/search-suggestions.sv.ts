@@ -2503,6 +2503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unit-converter",
   },
   {
+    category: "misc",
+    name: "Räkna ut jämförpris",
+    slug: "unit-price-calculator",
+  },
+  {
     category: "time",
     name: "Unix Tidsstämpel Konverterare",
     slug: "unix-timestamp-converter",

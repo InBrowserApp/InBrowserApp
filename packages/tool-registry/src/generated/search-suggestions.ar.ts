@@ -2503,6 +2503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unit-converter",
   },
   {
+    category: "misc",
+    name: "حاسبة سعر الوحدة",
+    slug: "unit-price-calculator",
+  },
+  {
     category: "time",
     name: "محول الطابع الزمني Unix",
     slug: "unix-timestamp-converter",

@@ -2503,6 +2503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unit-converter",
   },
   {
+    category: "misc",
+    name: "Eenheidsprijs berekenen",
+    slug: "unit-price-calculator",
+  },
+  {
     category: "time",
     name: "Unix Tijdstempel Converter",
     slug: "unix-timestamp-converter",

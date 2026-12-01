@@ -2503,6 +2503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unit-converter",
   },
   {
+    category: "misc",
+    name: "Kalkulator Harga Seunit",
+    slug: "unit-price-calculator",
+  },
+  {
     category: "time",
     name: "Penukar Cap Masa Unix",
     slug: "unix-timestamp-converter",

@@ -2503,6 +2503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unit-converter",
   },
   {
+    category: "misc",
+    name: "Comparador de preços por unidade de medida",
+    slug: "unit-price-calculator",
+  },
+  {
     category: "time",
     name: "Conversor de Timestamp Unix",
     slug: "unix-timestamp-converter",
