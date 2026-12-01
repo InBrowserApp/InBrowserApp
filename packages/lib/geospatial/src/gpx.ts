@@ -1,15 +1,12 @@
+import { xmlChildren as gpxChildren } from "./xml"
+
 export type GpxPoint = Readonly<{
   lon: number
   lat: number
   elevation?: number
 }>
 
-export function gpxChildren(element: Element, name: string) {
-  return Array.from(element.children).filter(
-    (child) =>
-      child.localName === name && child.namespaceURI === element.namespaceURI
-  )
-}
+export { gpxChildren }
 
 function numeric(text: string | null | undefined) {
   return text?.trim() ? Number(text) : Number.NaN
@@ -38,4 +35,15 @@ export function gpxDistanceBetween(first: GpxPoint, second: GpxPoint) {
     sinLat ** 2 +
     sinLon ** 2 * Math.cos(first.lat * radians) * Math.cos(second.lat * radians)
   return 2 * 6371008.8 * Math.asin(Math.sqrt(Math.min(1, h)))
+}
+
+const timePattern =
+  /^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d+)?(?:Z|[+-](?:(?:0\d|1[0-3]):[0-5]\d|14:00))?$/
+
+export function gpxTimestamp(text?: string | null) {
+  const time = text?.trim()
+  if (!time || !timePattern.test(time) || time.startsWith("0000"))
+    return undefined
+  const date = new Date(time.slice(0, 10))
+  return date.getUTCDate() === Number(time.slice(8, 10)) ? time : undefined
 }

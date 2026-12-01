@@ -1,6 +1,7 @@
 import {
   gpxChildren as children,
   gpxDistanceBetween,
+  gpxTimestamp,
   readGpxPosition,
   type GpxPoint,
 } from "@workspace/geospatial/gpx"
@@ -25,17 +26,6 @@ type Trim = {
   distance: number
 }
 
-const timePattern =
-  /^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d+)?(?:Z|[+-](?:(?:0\d|1[0-3]):[0-5]\d|14:00))?$/
-
-function readTime(element: Element) {
-  const time = children(element, "time")[0]?.textContent?.trim()
-  if (!time || !timePattern.test(time) || time.startsWith("0000"))
-    return undefined
-  const date = new Date(time.slice(0, 10))
-  return date.getUTCDate() === Number(time.slice(8, 10)) ? time : undefined
-}
-
 function readPaths(text: string): Path[] {
   const root = parseXml(text, "gpx").documentElement
   const paths: Path[] = []
@@ -53,7 +43,11 @@ function readPaths(text: string): Path[] {
         const previous = segment.at(-1)
         const position = { ...point, lon }
         if (previous) distance += gpxDistanceBetween(previous, position)
-        segment.push({ ...position, distance, time: readTime(element) })
+        segment.push({
+          ...position,
+          distance,
+          time: gpxTimestamp(children(element, "time")[0]?.textContent),
+        })
       }
       if (distance > start) segments.push(segment)
     }

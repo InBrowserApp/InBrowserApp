@@ -1,0 +1,4 @@
+{
+  "name": "GPX & KML Converter",
+  "description": "Convert GPX tracks, routes, and waypoints to KML for Google Earth, or convert KML points and paths to GPX. Open a file or paste XML, then download the result."
+}

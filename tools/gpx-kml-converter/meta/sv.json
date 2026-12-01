@@ -1,0 +1,4 @@
+{
+  "name": "GPX ↔ KML-konverterare",
+  "description": "Konvertera GPX-spår, rutter och waypoints till KML för Google Earth eller KML-punkter och linjer till GPX. Öppna en fil eller klistra in XML och ladda ned resultatet."
+}

@@ -5,38 +5,8 @@ import {
   parseGeoJson,
   positionsOf,
 } from "@workspace/geospatial/geojson"
-import { parseXml } from "@workspace/geospatial/xml"
+import { escapeXml, parseXml, xmlText } from "@workspace/geospatial/xml"
 import type { Feature, Geometry, Position } from "geojson"
-
-const xmlEntities = {
-  "&": "&amp;",
-  "<": "&lt;",
-  ">": "&gt;",
-  '"': "&quot;",
-  "'": "&apos;",
-}
-
-function xmlText(value: unknown) {
-  const text = typeof value === "string" ? value : JSON.stringify(value)
-  return Array.from(text, (char) => {
-    const code = char.codePointAt(0)!
-    return code === 9 ||
-      code === 10 ||
-      code === 13 ||
-      (code >= 32 && code <= 0xd7ff) ||
-      (code >= 0xe000 && code <= 0xfffd) ||
-      code >= 0x10000
-      ? char
-      : "�"
-  }).join("")
-}
-
-function escapeXml(value: unknown) {
-  return xmlText(value).replace(
-    /[&<>"']/g,
-    (char) => xmlEntities[char as keyof typeof xmlEntities]
-  )
-}
 
 function descriptionXml(value: unknown) {
   if (

@@ -1,0 +1,4 @@
+{
+  "name": "GPX ↔ KML-omformer",
+  "description": "Konverter GPX-spor, ruter og veipunkter til KML for Google Earth, eller KML-punkter og linjer til GPX. Åpne en fil eller lim inn XML, og last ned resultatet."
+}

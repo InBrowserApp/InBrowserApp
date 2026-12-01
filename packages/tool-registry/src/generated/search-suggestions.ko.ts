@@ -939,6 +939,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX·KML 변환",
+    slug: "gpx-kml-converter",
+  },
+  {
+    category: "geo",
     name: "GPX → GeoJSON 변환기",
     slug: "gpx-to-geojson-converter",
   },
