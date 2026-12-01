@@ -8,6 +8,6 @@ O conversor usa o tamanho da página do SVG e o atributo `viewBox` para posicion
 
 ## O que é convertido?
 
-Caminhos, retângulos, círculos, elipses, linhas e polígonos viram polilinhas. As transformações dos grupos são aplicadas e os contornos fechados continuam fechados. As curvas são aproximadas por segmentos retos curtos para que o arquivo possa ser aberto em programas que trabalham com polilinhas. A prévia mostra essa geometria sem as cores, os preenchimentos ou a espessura dos traços do SVG.
+Caminhos, retângulos, círculos, elipses, linhas e polígonos viram polilinhas. O conversor aplica os atributos SVG `transform` dos grupos e mantém os contornos fechados. As curvas são aproximadas por segmentos retos curtos para que o arquivo possa ser aberto em programas que trabalham com polilinhas. A prévia mostra essa geometria sem as cores, os preenchimentos ou a espessura dos traços do SVG.
 
-Antes de abrir o SVG, converta o texto e os símbolos vinculados em caminhos no seu editor vetorial. Imagens raster, conteúdo recortado ou mascarado e SVGs aninhados são ignorados. Use o [Visualizador de DXF](../dxf-viewer/) para inspecionar o desenho exportado ou experimente o [Conversor de DXF para SVG](../dxf-to-svg-converter/) para fazer a conversão inversa.
+Antes de abrir o SVG, converta o texto e os símbolos vinculados em caminhos no seu editor vetorial. Imagens raster, conteúdo recortado ou mascarado, SVGs aninhados e formas posicionadas por CSS são ignorados. Para incluir a geometria que usa CSS, exporte-a como caminhos no seu editor. Use o [Visualizador de DXF](../dxf-viewer/) para inspecionar o desenho exportado ou experimente o [Conversor de DXF para SVG](../dxf-to-svg-converter/) para fazer a conversão inversa.

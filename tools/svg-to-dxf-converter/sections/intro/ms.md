@@ -8,6 +8,6 @@ Penukar menggunakan saiz halaman SVG dan atribut `viewBox` untuk meletakkan geom
 
 ## Apakah yang ditukar?
 
-Laluan, segi empat tepat, bulatan, elips, garis dan poligon ditukar menjadi poligaris. Transformasi kumpulan digunakan dan garis luar tertutup kekal tertutup. Lengkung dianggarkan menggunakan segmen garis lurus yang pendek supaya fail boleh dibuka dalam aplikasi yang menyokong poligaris. Pratonton memaparkan geometri tanpa warna, isian atau ketebalan garis asal SVG.
+Laluan, segi empat tepat, bulatan, elips, garis dan poligon ditukar menjadi poligaris. Penukar menggunakan atribut `transform` SVG pada kumpulan dan mengekalkan garis luar yang tertutup. Lengkung dianggarkan menggunakan segmen garis lurus yang pendek supaya fail boleh dibuka dalam aplikasi yang menyokong poligaris. Pratonton memaparkan geometri tanpa warna, isian atau ketebalan garis asal SVG.
 
-Tukar teks dan simbol terpaut kepada laluan dalam penyunting vektor sebelum membuka SVG. Imej raster, kandungan yang menggunakan pemangkasan atau topeng dan SVG yang bersarang dilangkau. Gunakan [Pemapar DXF](../dxf-viewer/) untuk memeriksa lukisan yang dieksport, atau cuba [Penukar DXF kepada SVG](../dxf-to-svg-converter/) untuk penukaran sebaliknya.
+Tukar teks dan simbol terpaut kepada laluan dalam penyunting vektor sebelum membuka SVG. Penukar melangkau imej raster, kandungan yang menggunakan pemangkasan atau topeng, SVG yang bersarang dan bentuk yang kedudukannya ditetapkan melalui CSS. Untuk menyertakan geometri berasaskan CSS, eksport geometri itu sebagai laluan daripada penyunting anda. Gunakan [Pemapar DXF](../dxf-viewer/) untuk memeriksa lukisan yang dieksport, atau cuba [Penukar DXF kepada SVG](../dxf-to-svg-converter/) untuk penukaran sebaliknya.

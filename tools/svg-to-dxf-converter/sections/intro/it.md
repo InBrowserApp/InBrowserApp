@@ -8,6 +8,6 @@ Il convertitore usa le dimensioni della pagina SVG e l’attributo `viewBox` per
 
 ## Quali elementi vengono convertiti?
 
-Tracciati, rettangoli, cerchi, ellissi, linee e poligoni diventano polilinee. Le trasformazioni dei gruppi vengono applicate e i contorni chiusi restano chiusi. Le curve sono approssimate con brevi segmenti rettilinei, così puoi aprire il file nelle applicazioni che lavorano con polilinee. L’anteprima mostra la geometria senza i colori, i riempimenti o lo spessore dei tratti dell’SVG.
+Tracciati, rettangoli, cerchi, ellissi, linee e poligoni diventano polilinee. Il convertitore applica gli attributi SVG `transform` dei gruppi. I contorni chiusi rimangono tali. Le curve sono approssimate con brevi segmenti rettilinei, così puoi aprire il file nelle applicazioni che lavorano con polilinee. L’anteprima mostra la geometria senza i colori, i riempimenti o lo spessore dei tratti dell’SVG.
 
-Prima di aprire l’SVG, converti il testo e i simboli collegati in tracciati nell’editor vettoriale. Le immagini raster, i contenuti ritagliati o mascherati e gli SVG annidati vengono ignorati. Usa il [Visualizzatore DXF](../dxf-viewer/) per esaminare il disegno esportato o prova il [Convertitore da DXF a SVG](../dxf-to-svg-converter/) per la conversione inversa.
+Prima di aprire l’SVG, converti il testo e i simboli collegati in tracciati nell’editor vettoriale. Le immagini raster, i contenuti ritagliati o mascherati, gli SVG annidati e le forme posizionate tramite CSS vengono ignorati. Per includere la geometria che usa il CSS, esportala come tracciati dal tuo editor. Usa il [Visualizzatore DXF](../dxf-viewer/) per esaminare il disegno esportato o prova il [Convertitore da DXF a SVG](../dxf-to-svg-converter/) per la conversione inversa.

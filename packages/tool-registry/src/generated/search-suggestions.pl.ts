@@ -2524,7 +2524,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
-    name: "SVG to DXF Converter",
+    name: "Konwerter SVG na DXF",
     slug: "svg-to-dxf-converter",
   },
   {

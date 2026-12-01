@@ -8,6 +8,6 @@ Konverter menggunakan ukuran halaman SVG dan atribut `viewBox` untuk menempatkan
 
 ## Bagian mana yang dikonversi?
 
-Jalur, persegi panjang, lingkaran, elips, garis, dan poligon menjadi polyline. Transformasi grup diterapkan dan kontur tertutup tetap tertutup. Kurva dibentuk dari segmen garis lurus pendek agar file dapat dibuka di aplikasi yang mendukung polyline. Pratinjau menampilkan geometri tanpa warna, isian, atau ketebalan garis SVG.
+Jalur, persegi panjang, lingkaran, elips, garis, dan poligon menjadi polyline. Konverter menerapkan atribut `transform` SVG pada grup dan menjaga kontur tertutup tetap tertutup. Kurva dibentuk dari segmen garis lurus pendek agar file dapat dibuka di aplikasi yang mendukung polyline. Pratinjau menampilkan geometri tanpa warna, isian, atau ketebalan garis SVG.
 
-Ubah teks dan simbol tertaut menjadi jalur di editor vektor sebelum membuka SVG. Gambar raster, konten yang memakai klip atau masker, dan SVG yang bersarang akan dilewati. Gunakan [Penampil DXF](../dxf-viewer/) untuk memeriksa hasil ekspor, atau coba [Konverter DXF ke SVG](../dxf-to-svg-converter/) untuk konversi sebaliknya.
+Ubah teks dan simbol tertaut menjadi jalur di editor vektor sebelum membuka SVG. Konverter melewati gambar raster, konten yang memakai klip atau masker, SVG yang bersarang, dan bentuk yang posisinya diatur melalui CSS. Agar geometri berbasis CSS ikut dikonversi, ekspor sebagai jalur dari editor Anda. Gunakan [Penampil DXF](../dxf-viewer/) untuk memeriksa hasil ekspor, atau coba [Konverter DXF ke SVG](../dxf-to-svg-converter/) untuk konversi sebaliknya.

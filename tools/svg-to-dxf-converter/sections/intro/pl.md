@@ -8,6 +8,6 @@ Konwerter rozmieszcza geometrię na podstawie rozmiaru strony SVG i atrybutu vie
 
 ## Co podlega konwersji?
 
-Ścieżki, prostokąty, okręgi, elipsy, odcinki i wielokąty są zamieniane na polilinie. Konwerter uwzględnia przekształcenia grup, a kontury zamknięte pozostają zamknięte. Krzywe są przybliżane krótkimi odcinkami, aby plik można było otworzyć w aplikacjach obsługujących polilinie. Podgląd pokazuje geometrię bez kolorów, wypełnień i grubości obrysu z SVG.
+Ścieżki, prostokąty, okręgi, elipsy, odcinki i wielokąty są zamieniane na polilinie. Konwerter stosuje atrybuty transform przypisane grupom SVG, a zamknięte kontury pozostają zamknięte. Krzywe są przybliżane krótkimi odcinkami, aby plik można było otworzyć w aplikacjach obsługujących polilinie. Podgląd pokazuje geometrię bez kolorów, wypełnień i grubości obrysu z SVG.
 
-Przed otwarciem SVG zamień w edytorze wektorowym tekst i symbole wstawione przez odwołanie na ścieżki. Obrazy rastrowe, elementy przycięte lub zamaskowane oraz zagnieżdżone pliki SVG są pomijane. Sprawdź wyeksportowany rysunek w [przeglądarce plików DXF](../dxf-viewer/) albo użyj [konwertera DXF na SVG](../dxf-to-svg-converter/) do konwersji w odwrotnym kierunku.
+Przed otwarciem SVG zamień w edytorze wektorowym tekst i symbole wstawione przez odwołanie na ścieżki. Obrazy rastrowe, elementy przycięte lub zamaskowane, zagnieżdżone elementy SVG i kształty rozmieszczone za pomocą CSS są pomijane. Aby uwzględnić geometrię określoną przez CSS, wyeksportuj ją z edytora jako ścieżki. Sprawdź wyeksportowany rysunek w [przeglądarce plików DXF](../dxf-viewer/) albo użyj [konwertera DXF na SVG](../dxf-to-svg-converter/) do konwersji w odwrotnym kierunku.

@@ -1,5 +1,7 @@
 import { prepareArtwork } from "@workspace/svg-pdf/svg"
 import { SVGLoader } from "three/addons/loaders/SVGLoader.js"
+import { clampRect } from "./rect"
+import { hasInlineGeometry, styledOutlines } from "./styles"
 import { svgViewport } from "./viewport"
 import type { Curve, Vector2 } from "three"
 import type { Vertex } from "./viewport"
@@ -21,8 +23,17 @@ const shapes = new Set([
   "polyline",
 ])
 const definitions = new Set(["defs", "title", "desc", "metadata", "style"])
+const closedShapes = new Set(["rect", "circle", "ellipse"])
+const requiredSizes = new Map([
+  ["rect", ["width", "height"]],
+  ["circle", ["r"]],
+  ["ellipse", ["rx", "ry"]],
+])
 const xAttributes = ["x", "x1", "x2", "cx", "rx", "width"]
 const yAttributes = ["y", "y1", "y2", "cy", "ry", "height"]
+const radialAttributes = ["r"]
+const rectXAttributes = xAttributes.filter((key) => key !== "rx")
+const rectYAttributes = yAttributes.filter((key) => key !== "ry")
 
 function convertPercentages(node: SVGElement, keys: string[], span: number) {
   for (const key of keys) {
@@ -35,9 +46,17 @@ function convertPercentages(node: SVGElement, keys: string[], span: number) {
 
 function prepareOutlines(root: SVGSVGElement, spanX: number, spanY: number) {
   let skipped = false
+  const radialSpan = Math.hypot(spanX, spanY) / Math.SQRT2
+  const styled = styledOutlines(root)
+
+  function discard(node: SVGElement) {
+    if (node === root) node.replaceChildren()
+    else node.remove()
+  }
 
   function visit(node: SVGElement, inheritedVisibility = "visible") {
     const kind = node.localName
+    const isShape = shapes.has(kind)
     const property = (name: string) =>
       node.style.getPropertyValue(name) || node.getAttribute(name)
     const visibility = property("visibility") || inheritedVisibility
@@ -47,8 +66,7 @@ function prepareOutlines(root: SVGSVGElement, spanX: number, spanY: number) {
       property("display") === "none" ||
       Number.parseFloat(property("opacity") ?? "") === 0
     ) {
-      if (node === root) node.replaceChildren()
-      else node.remove()
+      discard(node)
       return
     }
 
@@ -56,37 +74,44 @@ function prepareOutlines(root: SVGSVGElement, spanX: number, spanY: number) {
       const value = property(name)
       return value && value !== "none"
     })
-    if (hasEffect || (!shapes.has(kind) && kind !== "g" && node !== root)) {
+    if (
+      hasEffect ||
+      styled.has(node) ||
+      hasInlineGeometry(node, root) ||
+      (!isShape && kind !== "g" && node !== root)
+    ) {
       skipped = true
-      node.replaceChildren()
-      if (node !== root) node.remove()
+      discard(node)
       return
     }
 
-    if (shapes.has(kind)) {
+    if (isShape) {
       if (visibility === "hidden" || visibility === "collapse") {
         node.remove()
         return
       }
-      convertPercentages(node, xAttributes, spanX)
-      convertPercentages(node, yAttributes, spanY)
-      convertPercentages(node, ["r"], Math.hypot(spanX, spanY) / Math.SQRT2)
-      const required =
-        kind === "rect"
-          ? ["width", "height"]
-          : kind === "circle"
-            ? ["r"]
-            : kind === "ellipse"
-              ? ["rx", "ry"]
-              : []
+      convertPercentages(
+        node,
+        kind === "rect" ? rectXAttributes : xAttributes,
+        spanX
+      )
+      convertPercentages(
+        node,
+        kind === "rect" ? rectYAttributes : yAttributes,
+        spanY
+      )
+      convertPercentages(node, radialAttributes, radialSpan)
       if (
-        required.some(
-          (key) => !(Number.parseFloat(node.getAttribute(key) ?? "") > 0)
-        )
+        requiredSizes
+          .get(kind)
+          ?.some(
+            (key) => !(Number.parseFloat(node.getAttribute(key) ?? "") > 0)
+          )
       ) {
         node.remove()
         return
       }
+      if (kind === "rect") clampRect(node)
       if (kind === "polygon" || kind === "polyline") {
         const points = node
           .getAttribute("points")
@@ -99,6 +124,13 @@ function prepareOutlines(root: SVGSVGElement, spanX: number, spanY: number) {
       }
     }
 
+    const transform = node.getAttribute("transform")
+    if (transform) {
+      node.setAttribute(
+        "transform",
+        transform.replace(/\)\s*,\s*/g, ") ").replace(/([a-z]+)\s+\(/gi, "$1(")
+      )
+    }
     node.removeAttribute("style")
     node.removeAttribute("class")
     for (const child of Array.from(node.children)) {
@@ -190,6 +222,7 @@ export function readDrawing(source: string): Drawing | undefined {
 
   for (const path of paths) {
     const kind = (path.userData as { node: SVGElement }).node.localName
+    const closedByShape = closedShapes.has(kind)
     for (const subpath of path.subPaths) {
       const vertices: Vertex[] = []
       for (const curve of subpath.curves) appendCurve(vertices, curve, toCad)
@@ -197,11 +230,7 @@ export function readDrawing(source: string): Drawing | undefined {
         (vertex, index) =>
           index === 0 || !coincides(vertex, vertices[index - 1]!)
       )
-      const closed =
-        subpath.autoClose ||
-        kind === "rect" ||
-        kind === "circle" ||
-        kind === "ellipse"
+      const closed = subpath.autoClose || closedByShape
       if (
         closed &&
         distinct.length > 1 &&

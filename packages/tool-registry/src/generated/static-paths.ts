@@ -46419,7 +46419,27 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "svg-to-dxf-converter",
+    language: "nl",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "no",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "pl",
+  },
+  {
+    slug: "svg-to-dxf-converter",
     language: "pt",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "ru",
+  },
+  {
+    slug: "svg-to-dxf-converter",
+    language: "sv",
   },
   {
     slug: "svg-to-dxf-converter",

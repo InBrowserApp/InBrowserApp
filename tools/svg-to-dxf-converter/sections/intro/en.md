@@ -8,6 +8,6 @@ The converter uses the SVG page size and viewBox to place the geometry. Pixel di
 
 ## What gets converted?
 
-Paths, rectangles, circles, ellipses, lines, and polygons become polylines. Group transforms are applied and closed outlines stay closed. Curves are approximated with short straight segments, so the file opens in applications that work with polylines. The preview shows this geometry without SVG colors, fills, or stroke thickness.
+Paths, rectangles, circles, ellipses, lines, and polygons become polylines. SVG transform attributes on groups are applied, and closed outlines stay closed. Curves are approximated with short straight segments, so the file opens in applications that work with polylines. The preview shows this geometry without SVG colors, fills, or stroke thickness.
 
-Convert text and linked symbols to paths in your vector editor before opening the SVG. Raster images, clipped or masked content, and nested SVGs are skipped. Use the [DXF Viewer](../dxf-viewer/) to inspect the exported drawing, or try the [DXF to SVG Converter](../dxf-to-svg-converter/) for the reverse conversion.
+Convert text and linked symbols to paths in your vector editor before opening the SVG. Raster images, clipped or masked content, nested SVGs, and shapes positioned through CSS are skipped. Export CSS-based geometry as paths from your editor to include it. Use the [DXF Viewer](../dxf-viewer/) to inspect the exported drawing, or try the [DXF to SVG Converter](../dxf-to-svg-converter/) for the reverse conversion.

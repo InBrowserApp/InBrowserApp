@@ -8,6 +8,6 @@ Dönüştürücü, geometrinin konumunu belirlemek için SVG’nin sayfa boyutun
 
 ## Hangi öğeler dönüştürülür?
 
-Yollar, dikdörtgenler, daireler, elipsler, çizgiler ve çokgenler çoklu çizgilere dönüştürülür. Grup dönüşümleri uygulanır ve kapalı dış hatlar kapalı kalır. Eğriler kısa, düz parçalarla yaklaşık olarak çizilir. Böylece dosya çoklu çizgilerle çalışan uygulamalarda açılabilir. Önizleme, geometriyi SVG renkleri, dolguları ve çizgi kalınlıkları olmadan gösterir.
+Yollar, dikdörtgenler, daireler, elipsler, çizgiler ve çokgenler çoklu çizgilere dönüştürülür. SVG gruplarındaki `transform` öznitelikleri uygulanır ve kapalı dış hatlar kapalı kalır. Eğriler kısa, düz parçalarla yaklaşık olarak çizilir. Böylece dosya çoklu çizgilerle çalışan uygulamalarda açılabilir. Önizleme, geometriyi SVG renkleri, dolguları ve çizgi kalınlıkları olmadan gösterir.
 
-SVG dosyasını açmadan önce metinleri ve bağlantılı sembolleri vektör düzenleyicinizde yollara dönüştürün. Raster görüntüler, kırpılmış veya maskelenmiş içerik ve iç içe SVG öğeleri atlanır. Dışa aktardığınız çizimi [DXF Görüntüleyici](../dxf-viewer/) ile inceleyin veya ters yönde dönüşüm için [DXF’ten SVG’ye Dönüştürücü](../dxf-to-svg-converter/) aracını deneyin.
+SVG dosyasını açmadan önce metinleri ve bağlantılı sembolleri vektör düzenleyicinizde yollara dönüştürün. Raster görüntüler, kırpılmış veya maskelenmiş içerik, iç içe SVG öğeleri ve CSS ile konumlandırılan şekiller atlanır. CSS’ye bağlı geometriyi dahil etmek için düzenleyicinizden yol olarak dışa aktarın. Dışa aktardığınız çizimi [DXF Görüntüleyici](../dxf-viewer/) ile inceleyin veya ters yönde dönüşüm için [DXF’ten SVG’ye Dönüştürücü](../dxf-to-svg-converter/) aracını deneyin.

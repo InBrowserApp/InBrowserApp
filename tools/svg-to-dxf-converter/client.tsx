@@ -125,8 +125,8 @@ export default function Client({
       {ready && output && (
         <div className="grid min-w-0 items-start gap-3 md:grid-cols-[minmax(0,1fr)_minmax(15rem,20rem)]">
           <OutlinePreview drawing={ready.drawing} label={m.preview} />
-          <ToolPanelCard>
-            <ToolPanelCardContent className="gap-4">
+          <ToolPanelCard className="h-auto">
+            <ToolPanelCardContent className="gap-4 [&>a]:min-h-11">
               <div className="grid gap-2">
                 <label htmlFor={unitId} className="text-sm font-medium">
                   {m.units}

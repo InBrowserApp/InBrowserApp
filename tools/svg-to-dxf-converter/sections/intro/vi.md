@@ -8,6 +8,6 @@ Công cụ dùng kích thước trang SVG và thuộc tính `viewBox` để xác
 
 ## Nội dung nào được chuyển đổi?
 
-Đường dẫn, hình chữ nhật, hình tròn, hình elip, đoạn thẳng và đa giác được chuyển thành đường đa tuyến. Công cụ áp dụng phép biến đổi của nhóm và giữ kín các đường bao khép kín. Đường cong được xấp xỉ bằng các đoạn thẳng ngắn để tệp có thể mở trong những ứng dụng hỗ trợ đường đa tuyến. Bản xem trước hiển thị hình học, bỏ qua màu, phần tô và độ dày nét của SVG.
+Đường dẫn, hình chữ nhật, hình tròn, hình elip, đoạn thẳng và đa giác được chuyển thành đường đa tuyến. Công cụ áp dụng thuộc tính `transform` của SVG trên các nhóm và giữ nguyên các đường bao khép kín. Đường cong được xấp xỉ bằng các đoạn thẳng ngắn để tệp có thể mở trong những ứng dụng hỗ trợ đường đa tuyến. Bản xem trước hiển thị hình học, bỏ qua màu, phần tô và độ dày nét của SVG.
 
-Hãy chuyển văn bản và ký hiệu liên kết thành đường dẫn trong trình chỉnh sửa vector trước khi mở SVG. Công cụ bỏ qua ảnh raster, nội dung dùng vùng cắt hoặc mặt nạ và các SVG lồng nhau. Dùng [Trình xem DXF](../dxf-viewer/) để kiểm tra bản vẽ đã xuất, hoặc dùng [Trình chuyển đổi DXF sang SVG](../dxf-to-svg-converter/) để chuyển đổi theo chiều ngược lại.
+Hãy chuyển văn bản và ký hiệu liên kết thành đường dẫn trong trình chỉnh sửa vector trước khi mở SVG. Công cụ bỏ qua ảnh raster, nội dung dùng vùng cắt hoặc mặt nạ, các SVG lồng nhau và hình được định vị bằng CSS. Để đưa hình học dựa trên CSS vào tệp kết quả, hãy xuất chúng thành đường dẫn từ trình chỉnh sửa. Dùng [Trình xem DXF](../dxf-viewer/) để kiểm tra bản vẽ đã xuất, hoặc dùng [Trình chuyển đổi DXF sang SVG](../dxf-to-svg-converter/) để chuyển đổi theo chiều ngược lại.

@@ -129,3 +129,57 @@ test("bounds subdivision work for an unusually large arc", () => {
       .outlines[0]!.vertices.length
   ).toBe(16384)
 })
+
+test("omits shapes controlled by unsupported stylesheet geometry instead of emitting incorrect outlines", () => {
+  const drawing = readDrawing(
+    svg(`
+      <style>
+        @font-face { font-family: unused; }
+        .paint { fill: red; }
+        .hidden { display: none; }
+        @media screen { .moved { transform: translateX(20px); } }
+      </style>
+      <g style="transform: translateX(25px)"><rect x="40" width="10" height="10" /></g>
+      <rect class="hidden" x="70" width="10" height="10" />
+      <rect class="moved" x="50" width="10" height="10" />
+      <rect class="paint" width="10" height="10" />
+    `)
+  )!
+  expect(drawing.skipped).toBe(true)
+  expect(drawing.outlines).toHaveLength(1)
+  expect(drawing.bounds.maxX).toBeCloseTo((25.4 * 10) / 96)
+
+  expect(
+    readDrawing(svg('<style>svg { display: none; }</style><line x2="96" />'))
+  ).toBeUndefined()
+})
+
+test("caps rounded corners at the rectangle edges", () => {
+  const drawing = readDrawing(
+    svg(
+      `
+        <rect width="20" height="10" rx="30" ry="30" />
+        <rect y="20" width="20" height="10" ry="100%" />
+        <rect y="40" width="20" height="10" rx="2mm" ry="0" />
+        <rect y="60" width="20" height="10" rx="-1" />
+      `,
+      'width="100mm" height="100mm" viewBox="0 0 100 100"'
+    )
+  )!
+  expect(drawing.bounds.maxX).toBeCloseTo(20)
+  expect(drawing.outlines[0]!.vertices[0]![0]).toBeCloseTo(10)
+  expect(drawing.outlines[1]!.vertices[0]![0]).toBeCloseTo(10)
+  expect(drawing.outlines[2]!.vertices).toHaveLength(4)
+  expect(drawing.outlines[3]!.vertices).toHaveLength(4)
+})
+
+test("normalizes the SVG transform-list separators and function whitespace", () => {
+  const drawing = readDrawing(
+    svg(
+      '<g transform="translate (30 0), scale (2)"><rect width="20" height="20"/></g>',
+      'width="100mm" height="100mm" viewBox="0 0 100 100"'
+    )
+  )!
+  expect(drawing.bounds.minX).toBeCloseTo(30)
+  expect(drawing.bounds.maxX).toBeCloseTo(70)
+})

@@ -8,6 +8,6 @@ Konverteraren placerar geometrin utifrån SVG-sidans storlek och attributet view
 
 ## Vad konverteras?
 
-Banor, rektanglar, cirklar, ellipser, linjer och polygoner blir polylinjer. Gruppernas transformationer följer med och slutna konturer förblir slutna. Kurvor approximeras med korta, raka linjesegment så att filen kan öppnas i program som stöder polylinjer. Förhandsvisningen visar geometrin utan SVG-färger, fyllningar eller linjebredder.
+Banor, rektanglar, cirklar, ellipser, linjer och polygoner blir polylinjer. Konverteraren tillämpar SVG-gruppernas transform-attribut och bevarar slutna konturer. Kurvor approximeras med korta, raka linjesegment så att filen kan öppnas i program som stöder polylinjer. Förhandsvisningen visar geometrin utan SVG-färger, fyllningar eller linjebredder.
 
-Gör om text och symboler som infogats via referenser till banor i ditt vektorprogram innan du öppnar SVG-filen. Rasterbilder, innehåll med klippbanor eller masker och inbäddade SVG-element hoppas över. Granska den exporterade ritningen i [DXF-visaren](../dxf-viewer/) eller använd [DXF till SVG-konverteraren](../dxf-to-svg-converter/) för att konvertera åt andra hållet.
+Gör om text och symboler som infogats via referenser till banor i ditt vektorprogram innan du öppnar SVG-filen. Rasterbilder, innehåll med klippbanor eller masker, nästlade SVG-element och former som placeras med CSS hoppas över. Exportera CSS-styrd geometri som banor från ditt redigeringsprogram för att få med den. Granska den exporterade ritningen i [DXF-visaren](../dxf-viewer/) eller använd [DXF till SVG-konverteraren](../dxf-to-svg-converter/) för att konvertera åt andra hållet.

@@ -8,6 +8,6 @@ Konvertereren plasserer geometrien ut fra SVG-sidens størrelse og attributtet v
 
 ## Hva blir konvertert?
 
-Baner, rektangler, sirkler, ellipser, linjer og polygoner blir til polylinjer. Konvertereren tar med gruppetransformasjoner og bevarer lukkede konturer som lukkede polylinjer. Kurver tilnærmes med korte, rette linjestykker, slik at filen kan åpnes i programmer som støtter polylinjer. Forhåndsvisningen viser geometrien uten farger, fyll eller strekbredder fra SVG-filen.
+Baner, rektangler, sirkler, ellipser, linjer og polygoner blir til polylinjer. Konvertereren bruker transform-attributtene på SVG-grupper og bevarer lukkede konturer som lukkede polylinjer. Kurver tilnærmes med korte, rette linjestykker, slik at filen kan åpnes i programmer som støtter polylinjer. Forhåndsvisningen viser geometrien uten farger, fyll eller strekbredder fra SVG-filen.
 
-Gjør om tekst og symboler som er satt inn via referanser, til baner i vektorprogrammet før du åpner SVG-filen. Rasterbilder, innhold med klippebaner eller masker og nøstede SVG-elementer hoppes over. Bruk [DXF-viseren](../dxf-viewer/) til å kontrollere den eksporterte tegningen, eller prøv [DXF til SVG-konvertereren](../dxf-to-svg-converter/) for å konvertere den andre veien.
+Gjør om tekst og symboler som er satt inn via referanser, til baner i vektorprogrammet før du åpner SVG-filen. Rasterbilder, innhold med klippebaner eller masker, nøstede SVG-elementer og former plassert med CSS hoppes over. Eksporter CSS-styrt geometri som baner fra redigeringsprogrammet for å få den med. Bruk [DXF-viseren](../dxf-viewer/) til å kontrollere den eksporterte tegningen, eller prøv [DXF til SVG-konvertereren](../dxf-to-svg-converter/) for å konvertere den andre veien.

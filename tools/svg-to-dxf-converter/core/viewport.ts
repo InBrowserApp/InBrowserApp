@@ -1,7 +1,5 @@
 import { millimeters } from "@workspace/svg-pdf/svg"
-import type { prepareArtwork } from "@workspace/svg-pdf/svg"
-
-type SvgArtwork = ReturnType<typeof prepareArtwork>
+import type { SvgArtwork } from "@workspace/svg-pdf/svg"
 
 export type DrawingUnit = "mm" | "in"
 
