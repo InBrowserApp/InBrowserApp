@@ -18,6 +18,7 @@ function Row({
   screenshot,
   index,
   count,
+  showWidth,
   overlap,
   messages: m,
   onMove,
@@ -27,6 +28,7 @@ function Row({
   screenshot: Screenshot
   index: number
   count: number
+  showWidth: boolean
   overlap?: Overlap
   messages: Messages
   onMove: (index: number, offset: number) => void
@@ -40,18 +42,25 @@ function Row({
       className="grid gap-2 rounded-lg border p-3"
       aria-label={screenshot.file.name}
     >
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex items-center gap-2">
         {url && (
           <img
             src={url}
             alt=""
-            className="size-11 rounded-xs bg-muted object-cover object-top"
+            className="size-11 shrink-0 rounded-xs bg-muted object-cover object-top"
           />
         )}
-        <bdi className="min-w-0 flex-1 basis-18 text-sm font-medium wrap-anywhere">
-          {screenshot.file.name}
-        </bdi>
-        <div className="flex gap-1">
+        <div className="min-w-0 flex-1">
+          <bdi className="text-sm font-medium wrap-anywhere">
+            {screenshot.file.name}
+          </bdi>
+          {showWidth && (
+            <p dir="ltr" className="text-xs text-muted-foreground">
+              {screenshot.width} px
+            </p>
+          )}
+        </div>
+        <div className="flex shrink-0 gap-1">
           <Button
             type="button"
             size="icon"
@@ -117,6 +126,7 @@ function Row({
 
 export function ScreenshotQueue({
   screenshots,
+  showWidths,
   overlaps,
   messages: m,
   onMove,
@@ -128,6 +138,7 @@ export function ScreenshotQueue({
   onResetOverlaps,
 }: {
   screenshots: Screenshot[]
+  showWidths: boolean
   overlaps: Overlap[]
   messages: Messages
   onMove: (index: number, offset: number) => void
@@ -136,7 +147,7 @@ export function ScreenshotQueue({
   trim: Trim
   maxTrim: number
   onTrim: (side: keyof Trim, height: number) => void
-  onResetOverlaps: () => void
+  onResetOverlaps?: () => void
 }) {
   const topId = useId()
   const bottomId = useId()
@@ -197,6 +208,7 @@ export function ScreenshotQueue({
               screenshot={screenshot}
               index={index}
               count={screenshots.length}
+              showWidth={showWidths}
               overlap={overlaps[index - 1]}
               messages={m}
               onMove={onMove}
@@ -205,7 +217,7 @@ export function ScreenshotQueue({
             />
           ))}
         </ol>
-        {overlaps.length > 0 && (
+        {onResetOverlaps && (
           <Button
             type="button"
             variant="outline"

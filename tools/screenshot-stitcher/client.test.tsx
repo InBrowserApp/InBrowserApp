@@ -31,6 +31,7 @@ beforeEach(() => {
       id,
       width: file.name === "wide.png" ? 480 : 460,
       height: 300,
+      png: true,
       strip: {
         height: 300,
         pixels: new Uint8ClampedArray(STRIP_WIDTH * 300 * 4),
@@ -62,8 +63,8 @@ it("keeps manual joins in reading order and exports the visible region sizes", a
   await waitFor(() =>
     expect(downloadBlob).toHaveBeenCalledWith(png, "stitched-screenshot.png")
   )
-  const [, regions, height] = vi.mocked(exportStitch).mock.calls[0]!
-  expect(regions).toEqual([
+  const [slices, height] = vi.mocked(exportStitch).mock.calls[0]!
+  expect(slices.map(({ top, height }) => ({ top, height }))).toEqual([
     { top: 0, height: 300 },
     { top: 100, height: 200 },
   ])

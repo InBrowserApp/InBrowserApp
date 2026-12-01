@@ -1,5 +1,6 @@
-export const STRIP_WIDTH = 24
+export const STRIP_WIDTH = 120
 const STRIDE = STRIP_WIDTH * 4
+const SAMPLE_STEP = 5
 
 export type Trim = { top: number; bottom: number }
 export type Strip = {
@@ -48,7 +49,7 @@ function rowDistance(first: Strip, second: Strip, a: number, b: number) {
   const aStart = a * STRIDE
   const bStart = b * STRIDE
   let difference = 0
-  for (let channel = 0; channel < STRIDE; channel += 4) {
+  for (let channel = 0; channel < STRIDE; channel += 4 * SAMPLE_STEP) {
     difference += Math.abs(
       first.pixels[aStart + channel]! - second.pixels[bStart + channel]!
     )
@@ -59,7 +60,38 @@ function rowDistance(first: Strip, second: Strip, a: number, b: number) {
       first.pixels[aStart + channel + 2]! - second.pixels[bStart + channel + 2]!
     )
   }
-  return difference / (STRIP_WIDTH * 3)
+  return difference / ((STRIP_WIDTH / SAMPLE_STEP) * 3)
+}
+
+function verifyRows(
+  first: Strip,
+  second: Strip,
+  trim: Trim,
+  overlap: number,
+  exact: boolean
+) {
+  const start = (first.height - trim.bottom - overlap) * STRIDE
+  const offset = trim.top * STRIDE
+  let changedRows = 0
+  for (let row = 0; row < overlap; row++) {
+    let changedPixels = 0
+    for (let column = 0; column < STRIDE; column += 4) {
+      const a = start + row * STRIDE + column
+      const b = offset + row * STRIDE + column
+      const difference = Math.max(
+        Math.abs(first.pixels[a]! - second.pixels[b]!),
+        Math.abs(first.pixels[a + 1]! - second.pixels[b + 1]!),
+        Math.abs(first.pixels[a + 2]! - second.pixels[b + 2]!)
+      )
+      if (exact && difference > 0) return false
+      if (difference > 24) changedPixels++
+    }
+    // A group of changed pixels spanning adjacent rows can be a different word
+    // in an otherwise identical card. Isolated compression noise is normal.
+    changedRows = changedPixels >= 2 ? changedRows + 1 : 0
+    if (changedRows >= 3) return false
+  }
+  return true
 }
 
 function scoreOverlap(
@@ -92,25 +124,29 @@ function scoreOverlap(
 export function findOverlap(
   first: Strip,
   second: Strip,
-  trim: Trim
+  trim: Trim,
+  exact = false
 ): number | null {
-  const candidates: { overlap: number; score: number }[] = []
-  for (
-    let overlap = 24;
-    overlap <= maxOverlap(first, second, trim);
-    overlap++
-  ) {
+  type Candidate = { overlap: number; score: number }
+  const candidates: Candidate[] = []
+  let best: Candidate | undefined
+  const maximum = maxOverlap(first, second, trim)
+  for (let overlap = 24; overlap <= maximum; overlap++) {
     const score = scoreOverlap(first, second, trim, overlap)
-    if (score !== null) candidates.push({ overlap, score })
+    if (score === null) continue
+    const candidate = { overlap, score }
+    candidates.push(candidate)
+    if (!best || score < best.score) best = candidate
   }
-  candidates.sort((a, b) => a.score - b.score)
-  const [best] = candidates
   if (!best) return null
+  const { overlap: bestOverlap, score: bestScore } = best
   const ambiguous = candidates.some(
     ({ score, overlap }) =>
-      Math.abs(best.overlap - overlap) > 3 && score - best.score < 0.12
+      Math.abs(bestOverlap - overlap) > 3 && score - bestScore < 0.12
   )
-  return ambiguous ? null : best.overlap
+  return ambiguous || !verifyRows(first, second, trim, bestOverlap, exact)
+    ? null
+    : bestOverlap
 }
 
 export function stitchRegions(

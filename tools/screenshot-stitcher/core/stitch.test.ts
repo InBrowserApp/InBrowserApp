@@ -30,10 +30,23 @@ function strip(
 }
 
 it("finds the shared rows with exact and slightly changed colors", () => {
-  expect(findOverlap(strip(10, 240), strip(170, 240), noTrim)).toBe(80)
+  expect(findOverlap(strip(10, 240), strip(170, 240), noTrim, true)).toBe(80)
   expect(
     findOverlap(strip(10, 240), strip(170, 240, "content", 2), noTrim)
   ).toBe(80)
+})
+
+it("keeps near-identical rows when a small detail in a repeated card changes", () => {
+  const first = strip(10, 240)
+  const second = strip(170, 240)
+  for (let row = 20; row < 26; row++) {
+    for (const column of [6, 7, 8]) {
+      const offset = (row * STRIP_WIDTH + column) * 4
+      second.pixels.set([255, 255, 255, 255], offset)
+    }
+  }
+  expect(findOverlap(first, second, noTrim, true)).toBeNull()
+  expect(findOverlap(first, second, noTrim)).toBeNull()
 })
 
 it("compares the cropped bodies when the outer bars stay fixed", () => {

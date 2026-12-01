@@ -9,7 +9,14 @@ export type Screenshot = {
   file: File
   width: number
   height: number
+  png: boolean
   strip: Strip
+}
+
+export type StitchSlice = {
+  screenshot: Screenshot
+  top: number
+  height: number
 }
 
 export async function readScreenshot(
@@ -44,6 +51,8 @@ export async function readScreenshot(
       file,
       width: source.width,
       height: source.height,
+      png:
+        file.type === "image/png" || (!file.type && /\.png$/i.test(file.name)),
       strip: profile(source.height, pixels),
     }
   } finally {
@@ -51,13 +60,9 @@ export async function readScreenshot(
   }
 }
 
-export async function exportStitch(
-  screenshots: Screenshot[],
-  regions: { top: number; height: number }[],
-  height: number
-) {
+export async function exportStitch(slices: StitchSlice[], height: number) {
   const canvas = document.createElement("canvas")
-  canvas.width = screenshots[0]!.width
+  canvas.width = slices[0]!.screenshot.width
   canvas.height = height
   const context = canvas.getContext("2d", { willReadFrequently: true })
   if (!context) throw new Error("Canvas unavailable")
@@ -70,23 +75,21 @@ export async function exportStitch(
   context.clearRect(canvas.width - 1, height - 1, 1, 1)
 
   let y = 0
-  for (const [index, screenshot] of screenshots.entries()) {
-    const region = regions[index]!
-    if (region.height === 0) continue
+  for (const { screenshot, top, height: sliceHeight } of slices) {
     const source = await loadImageSource(screenshot.file)
     try {
       context.drawImage(
         source.image,
         0,
-        region.top,
+        top,
         canvas.width,
-        region.height,
+        sliceHeight,
         0,
         y,
         canvas.width,
-        region.height
+        sliceHeight
       )
-      y += region.height
+      y += sliceHeight
     } finally {
       source.cleanup?.()
     }

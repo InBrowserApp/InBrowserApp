@@ -54,7 +54,12 @@ export default function ScreenshotStitcher({
             return {
               key: `${previous.id}-${shot.id}`,
               max: maxOverlap(previous, shot, safeTrim),
-              amount: findOverlap(previous.strip, shot.strip, safeTrim),
+              amount: findOverlap(
+                previous.strip,
+                shot.strip,
+                safeTrim,
+                previous.png && shot.png
+              ),
             }
           })
         : [],
@@ -66,14 +71,19 @@ export default function ScreenshotStitcher({
     amount: bounded(userOverlaps[key] ?? amount ?? 0, max),
     review: amount === null && userOverlaps[key] === undefined,
   }))
-  const regions = ready
+  const slices = ready
     ? stitchRegions(
         screenshots,
         overlaps.map(({ amount }) => amount),
         safeTrim
       )
+        .map((region, index) => ({
+          screenshot: screenshots[index]!,
+          ...region,
+        }))
+        .filter(({ height }) => height > 0)
     : []
-  const height = regions.reduce((total, region) => total + region.height, 0)
+  const height = slices.reduce((total, slice) => total + slice.height, 0)
 
   function add(files: File[]) {
     setPending((value) => value + 1)
@@ -111,7 +121,9 @@ export default function ScreenshotStitcher({
 
   function changeTrim(side: keyof Trim, value: number) {
     const other = side === "top" ? safeTrim.bottom : safeTrim.top
-    setTrim({ ...safeTrim, [side]: bounded(value, maxTrim - other) })
+    const next = bounded(value, maxTrim - other)
+    if (next === safeTrim[side]) return
+    setTrim({ ...safeTrim, [side]: next })
     setUserOverlaps({})
   }
 
@@ -119,7 +131,7 @@ export default function ScreenshotStitcher({
     setExportStatus("exporting")
     try {
       downloadBlob(
-        await exportStitch(screenshots, regions, height),
+        await exportStitch(slices, height),
         "stitched-screenshot.png"
       )
       setExportStatus("idle")
@@ -174,6 +186,7 @@ export default function ScreenshotStitcher({
         >
           <ScreenshotQueue
             screenshots={screenshots}
+            showWidths={!sameWidth}
             overlaps={overlaps}
             messages={m}
             onMove={move}
@@ -186,12 +199,15 @@ export default function ScreenshotStitcher({
             trim={safeTrim}
             maxTrim={maxTrim}
             onTrim={changeTrim}
-            onResetOverlaps={() => setUserOverlaps({})}
+            onResetOverlaps={
+              matches.some(({ key }) => userOverlaps[key] !== undefined)
+                ? () => setUserOverlaps({})
+                : undefined
+            }
           />
           {ready && (
             <StitchPreview
-              screenshots={screenshots}
-              regions={regions}
+              slices={slices}
               height={height}
               exporting={exportStatus === "exporting"}
               failed={exportStatus === "failed"}

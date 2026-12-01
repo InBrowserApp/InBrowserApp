@@ -5,28 +5,22 @@ import {
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download, LoaderCircle, Merge } from "@workspace/ui/icons"
 import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
-import type { Screenshot } from "../images"
+import type { StitchSlice } from "../images"
 import type { Messages } from "../messages"
 
-function Slice({
-  screenshot,
-  region,
-}: {
-  screenshot: Screenshot
-  region: { top: number; height: number }
-}) {
+function Slice({ screenshot, top, height }: StitchSlice) {
   const url = useObjectUrl(screenshot.file)
   return (
     <div
       className="relative overflow-hidden"
-      style={{ aspectRatio: screenshot.width / region.height }}
+      style={{ aspectRatio: screenshot.width / height }}
     >
       {url && (
         <img
           src={url}
           alt=""
           className="absolute w-full"
-          style={{ top: `${(-100 * region.top) / region.height}%` }}
+          style={{ top: `${(-100 * top) / height}%` }}
         />
       )}
     </div>
@@ -34,8 +28,7 @@ function Slice({
 }
 
 export function StitchPreview({
-  screenshots,
-  regions,
+  slices,
   height,
   exporting,
   failed,
@@ -43,8 +36,7 @@ export function StitchPreview({
   lang,
   onExport,
 }: {
-  screenshots: Screenshot[]
-  regions: { top: number; height: number }[]
+  slices: StitchSlice[]
   height: number
   exporting: boolean
   failed: boolean
@@ -61,7 +53,8 @@ export function StitchPreview({
             <Merge className="size-4 shrink-0" aria-hidden="true" /> {m.preview}
           </h2>
           <bdo dir="ltr" className="text-sm text-muted-foreground tabular-nums">
-            {number.format(screenshots[0]!.width)} × {number.format(height)} px
+            {number.format(slices[0]!.screenshot.width)} ×{" "}
+            {number.format(height)} px
           </bdo>
         </div>
         <div
@@ -72,16 +65,9 @@ export function StitchPreview({
           className="max-h-[36rem] overflow-y-auto rounded-md bg-muted/50 p-3 focus-visible:ring-2 focus-visible:ring-ring"
         >
           <div className="mx-auto w-full max-w-100 overflow-hidden rounded-sm bg-white shadow-sm">
-            {screenshots.map((screenshot, index) => {
-              const region = regions[index]!
-              return region.height > 0 ? (
-                <Slice
-                  key={screenshot.id}
-                  screenshot={screenshot}
-                  region={region}
-                />
-              ) : null
-            })}
+            {slices.map((slice) => (
+              <Slice key={slice.screenshot.id} {...slice} />
+            ))}
           </div>
         </div>
         <Button
