@@ -1,61 +1,45 @@
-import { useEffect, useRef, useState } from "react"
-
-type Session = {
-  blob: Blob
-  player: HTMLAudioElement
-  dispose: () => void
-}
+import { useCallback, useEffect, useRef, useState } from "react"
 
 function useSignalPreview() {
-  const active = useRef<Session | null>(null)
+  const active = useRef<{ player: HTMLAudioElement; url: string } | null>(null)
   const [status, setStatus] = useState<"idle" | "playing" | "error">("idle")
 
-  useEffect(
-    () => () => {
-      active.current?.dispose()
-      active.current = null
-    },
-    []
-  )
+  const dispose = useCallback(() => {
+    const session = active.current
+    if (!session) return
+    active.current = null
+    const { player, url } = session
+    player.onplaying = player.onpause = player.onended = null
+    player.pause()
+    player.removeAttribute("src")
+    player.load()
+    URL.revokeObjectURL(url)
+  }, [])
+
+  useEffect(() => dispose, [dispose])
 
   function stop() {
-    active.current?.player.pause()
+    dispose()
     setStatus("idle")
   }
 
   function toggle(blob: Blob) {
-    if (active.current?.blob !== blob) {
-      active.current?.dispose()
-      const url = URL.createObjectURL(blob)
-      const player = new Audio(url)
-      player.onplaying = () => setStatus("playing")
-      player.onpause = player.onended = () => setStatus("idle")
-      active.current = {
-        blob,
-        player,
-        dispose() {
-          player.onplaying = player.onpause = player.onended = null
-          player.pause()
-          player.removeAttribute("src")
-          URL.revokeObjectURL(url)
-        },
-      }
-    }
-    const { player } = active.current
-    if (!player.paused) {
+    if (active.current) {
       stop()
       return
     }
 
     setStatus("idle")
-    player.currentTime = 0
-    void player.play().catch((error: unknown) => {
-      if (
-        active.current?.player === player &&
-        !(error instanceof DOMException && error.name === "AbortError")
-      ) {
-        setStatus("error")
-      }
+    const url = URL.createObjectURL(blob)
+    const player = new Audio(url)
+    active.current = { player, url }
+    player.onplaying = () => setStatus("playing")
+    player.onpause = player.onended = stop
+
+    void player.play().catch(() => {
+      if (active.current?.player !== player) return
+      dispose()
+      setStatus("error")
     })
   }
 

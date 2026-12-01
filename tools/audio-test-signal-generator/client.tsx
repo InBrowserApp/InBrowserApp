@@ -81,7 +81,7 @@ function NumericInput({
   const isDuration = field === "duration"
   return (
     <div className="grid min-w-0 gap-2">
-      <Label htmlFor={id} className="leading-snug">
+      <Label htmlFor={id} className="leading-snug wrap-anywhere">
         {messages[field]}
       </Label>
       <Input
@@ -200,9 +200,9 @@ export default function AudioTestSignalGenerator({
     <form
       ref={form}
       onSubmit={preview}
-      className="space-y-5 rounded-xl border bg-card p-4 sm:p-5"
+      className="space-y-4 rounded-xl border bg-card p-4 sm:space-y-5 sm:p-5"
     >
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid gap-3 sm:grid-cols-2 sm:gap-4">
         <Choice
           id="audio-signal-kind"
           label={messages.signal}
@@ -222,8 +222,11 @@ export default function AudioTestSignalGenerator({
           direction={direction}
         />
       </div>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {frequencies.map((field) => (
+      <div
+        data-sweep={controls.kind === "sweep"}
+        className="grid grid-cols-2 items-end gap-3 sm:gap-4 sm:data-[sweep=true]:grid-cols-3"
+      >
+        {([...frequencies, "duration"] as const).map((field) => (
           <NumericInput
             key={field}
             field={field}
@@ -232,12 +235,6 @@ export default function AudioTestSignalGenerator({
             change={change}
           />
         ))}
-        <NumericInput
-          field="duration"
-          controls={controls}
-          messages={messages}
-          change={change}
-        />
       </div>
       <div className="grid max-w-lg gap-2">
         <div className="flex flex-wrap items-baseline justify-between gap-1">
