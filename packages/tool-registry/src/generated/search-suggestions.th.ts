@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "โปรแกรมแปลง STL / OBJ เป็น GLB",
+    slug: "stl-obj-to-glb-converter",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมแปลง STL เป็น 3MF",
     slug: "stl-to-3mf-converter",
   },

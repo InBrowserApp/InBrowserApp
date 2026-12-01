@@ -1,0 +1,91 @@
+import { useEffect, useRef, useState } from "react"
+import { Button } from "@workspace/ui/components/ui/button"
+import { ScanLine } from "@workspace/ui/icons"
+import type { OpenModel } from "@workspace/ui/model-viewer-loader"
+import type { createModelViewport } from "@workspace/ui/model-viewport"
+import type English from "./messages/en.json"
+
+export function Preview({
+  glb,
+  name,
+  messages: m,
+}: {
+  glb: Blob
+  name: string
+  messages: typeof English
+}) {
+  const host = useRef<HTMLDivElement>(null)
+  const viewport = useRef<ReturnType<typeof createModelViewport>>(null)
+  const [failed, setFailed] = useState(false)
+
+  useEffect(() => {
+    const controller = new AbortController()
+    let model: OpenModel | undefined
+    async function open() {
+      const [{ loadModel }, { createModelViewport }] = await Promise.all([
+        import("@workspace/ui/model-viewer-loader"),
+        import("@workspace/ui/model-viewport"),
+      ])
+      model = await loadModel(
+        [new File([glb], name, { type: glb.type })],
+        "gltf",
+        controller.signal
+      )
+      if (controller.signal.aborted) {
+        model.dispose()
+        return
+      }
+      viewport.current = createModelViewport(host.current!, model)
+    }
+    void open().catch(() => {
+      if (!controller.signal.aborted) setFailed(true)
+    })
+    return () => {
+      controller.abort()
+      viewport.current?.dispose()
+      viewport.current = null
+      model?.dispose()
+    }
+  }, [glb, name])
+
+  if (failed)
+    return <p className="text-sm text-muted-foreground">{m.previewFailed}</p>
+
+  return (
+    <div className="min-w-0 overflow-hidden rounded-xl border">
+      <div className="flex items-center justify-between gap-2 border-b px-3 py-1">
+        <h2 className="text-sm font-medium">{m.preview}</h2>
+        <Button
+          type="button"
+          variant="ghost"
+          className="min-h-11"
+          onClick={() => viewport.current?.fit()}
+        >
+          <ScanLine data-icon="inline-start" aria-hidden="true" />
+          {m.fit}
+        </Button>
+      </div>
+      <div
+        ref={host}
+        role="region"
+        aria-label={m.preview}
+        aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight"
+        // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The preview supports keyboard rotation.
+        tabIndex={0}
+        className="relative h-64 touch-none bg-muted/25 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring sm:h-[24rem]"
+        onKeyDown={(event) => {
+          const step = Math.PI / 12
+          const rotation = {
+            ArrowLeft: [-step, 0],
+            ArrowRight: [step, 0],
+            ArrowUp: [0, -step],
+            ArrowDown: [0, step],
+          }[event.key]
+          if (!rotation) return
+          event.preventDefault()
+          viewport.current?.rotate(rotation[0]!, rotation[1]!)
+        }}
+      />
+    </div>
+  )
+}

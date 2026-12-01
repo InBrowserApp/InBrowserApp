@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter STL / OBJ na GLB",
+  "description": "Konwertuj STL lub OBJ na jeden plik GLB. Dołącz materiały i tekstury OBJ, wybierz jednostki źródłowe i oś pionową oraz sprawdź wynik w przeglądarce."
+}

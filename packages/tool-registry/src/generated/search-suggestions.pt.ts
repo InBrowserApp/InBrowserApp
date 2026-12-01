@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Conversor de STL / OBJ para GLB",
+    slug: "stl-obj-to-glb-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Conversor de STL para 3MF",
     slug: "stl-to-3mf-converter",
   },

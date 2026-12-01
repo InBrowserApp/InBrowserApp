@@ -1,0 +1,9 @@
+newmtl Timber
+Kd 1 1 1
+map_Kd wood.png
+
+newmtl Stained frame
+Kd 0.36 0.19 0.095
+
+newmtl Hardware
+Kd 0.54 0.63 0.65

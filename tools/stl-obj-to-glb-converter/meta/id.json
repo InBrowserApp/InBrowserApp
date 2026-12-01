@@ -1,0 +1,4 @@
+{
+  "name": "Konverter STL / OBJ ke GLB",
+  "description": "Konversi STL atau OBJ menjadi satu file GLB. Sertakan material dan tekstur OBJ, pilih satuan sumber dan sumbu vertikal, lalu lihat pratinjau hasilnya di browser."
+}

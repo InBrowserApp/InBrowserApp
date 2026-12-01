@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "STL / OBJ 转 GLB 转换器",
+    slug: "stl-obj-to-glb-converter",
+  },
+  {
+    category: "3d-cad",
     name: "STL 转 3MF 转换器",
     slug: "stl-to-3mf-converter",
   },

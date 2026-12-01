@@ -6,6 +6,7 @@ import type { LengthUnit } from "../../../lib/model-length-format"
 type ParsedModel = {
   object: Object3D
   missingResources?: boolean
+  missingPaths?: string[]
   animations?: AnimationClip[]
   ply?: PlySummary
   las?: LasSummary
@@ -152,6 +153,7 @@ export type OpenModel = {
   center: Vector3
   size: Vector3
   missingResources?: boolean
+  missingPaths?: string[]
   animations?: AnimationClip[]
   ply?: PlySummary
   las?: LasSummary
@@ -183,7 +185,7 @@ export async function loadModel(
   if (!file) throw new Error("Missing model")
 
   const [
-    { object, missingResources, animations, ply, las },
+    { object, missingResources, missingPaths, animations, ply, las },
     { Box3, Vector3 },
     { disposeModel },
   ] = await Promise.all([
@@ -209,6 +211,7 @@ export async function loadModel(
     size,
     center,
     missingResources,
+    missingPaths,
     animations,
     ply,
     las,

@@ -1,0 +1,4 @@
+{
+  "name": "STL / OBJ 转 GLB 转换器",
+  "description": "将 STL 或 OBJ 转换为单个 GLB 文件。包含 OBJ 材质和贴图，选择源单位和向上轴，并在浏览器中预览结果。"
+}

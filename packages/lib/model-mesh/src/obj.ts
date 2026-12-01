@@ -59,19 +59,24 @@ export async function loadObj(model: File, companions: File[]) {
   const manager = new LoadingManager()
   let loading = false
   let missingResources = false
+  const missingPaths = new Set<string>()
   const ready = new Promise<void>((resolve) => {
     manager.onStart = () => {
       loading = true
     }
     manager.onLoad = resolve
   })
-  manager.onError = () => {
+  manager.onError = (url) => {
     missingResources = true
+    for (const [file, local] of textureUrls) {
+      if (local === url) missingPaths.add(file.webkitRelativePath || file.name)
+    }
   }
   manager.setURLModifier((url) => {
     const file = findLocalFile(companions, url)
     if (!file) {
       missingResources = true
+      missingPaths.add(url)
       return emptyTexture
     }
     let local = textureUrls.get(file)
@@ -98,6 +103,7 @@ export async function loadObj(model: File, companions: File[]) {
       const file = findLocalFile(companions, folder + reference)
       if (!file) {
         missingResources = true
+        missingPaths.add(reference)
         continue
       }
       const base =
@@ -147,7 +153,7 @@ export async function loadObj(model: File, companions: File[]) {
         }
       }
     }
-    return { object, missingResources }
+    return { object, missingResources, missingPaths: [...missingPaths] }
   } finally {
     for (const url of textureUrls.values()) URL.revokeObjectURL(url)
   }

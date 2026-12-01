@@ -48486,6 +48486,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "stl-obj-to-glb-converter",
+    language: "ar",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "de",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "en",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "es",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "fr",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "he",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "hi",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "id",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "it",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "ja",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "ko",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "ms",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "nl",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "no",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "pl",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "pt",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "ru",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "sv",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "th",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "tr",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "vi",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "stl-obj-to-glb-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "stl-to-3mf-converter",
     language: "ar",
   },

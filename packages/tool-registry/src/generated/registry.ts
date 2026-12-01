@@ -68937,6 +68937,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["stl-viewer", "mesh-inspector"],
   },
   {
+    slug: "stl-obj-to-glb-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "stl to glb",
+      "obj to glb",
+      "stl",
+      "obj",
+      "glb",
+      "gltf",
+      "mtl",
+      "texture",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل STL وOBJ إلى GLB",
+        description:
+          "حوّل نموذج STL أو OBJ إلى ملف GLB واحد. أدرج مواد OBJ وصور خاماته، واختر وحدات المصدر والمحور الرأسي، ثم عاين النتيجة في متصفحك.",
+      },
+      de: {
+        name: "STL-/OBJ-zu-GLB-Konverter",
+        description:
+          "Wandle STL oder OBJ in eine einzelne GLB-Datei um. Binde OBJ-Materialien und -Texturen ein, wähle die Ausgangseinheiten und die vertikale Achse und prüfe das Ergebnis im Browser.",
+      },
+      en: {
+        name: "STL / OBJ to GLB Converter",
+        description:
+          "Convert STL or OBJ to a single GLB file. Include OBJ materials and textures, choose the source units and up axis, and preview the result in your browser.",
+      },
+      es: {
+        name: "Conversor de STL / OBJ a GLB",
+        description:
+          "Convierte STL u OBJ en un solo archivo GLB. Incluye los materiales y las texturas del OBJ, elige las unidades de origen y el eje vertical, y revisa la vista previa en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur STL / OBJ en GLB",
+        description:
+          "Convertissez un STL ou un OBJ en un seul fichier GLB. Incluez les matériaux et les textures de l’OBJ, choisissez les unités et l’axe vertical du modèle source, puis vérifiez l’aperçu dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר STL או OBJ ל־GLB",
+        description:
+          "המירו STL או OBJ לקובץ GLB אחד. כללו חומרים ומרקמים של OBJ, בחרו את יחידות המקור ואת הציר האנכי ובדקו את התוצאה בדפדפן.",
+      },
+      hi: {
+        name: "STL / OBJ से GLB कन्वर्टर",
+        description:
+          "STL या OBJ को एक GLB फ़ाइल में बदलें। OBJ के मटीरियल और टेक्सचर शामिल करें, सोर्स की इकाई और ऊपर की दिशा का अक्ष चुनें और ब्राउज़र में नतीजे का प्रीव्यू देखें।",
+      },
+      id: {
+        name: "Konverter STL / OBJ ke GLB",
+        description:
+          "Konversi STL atau OBJ menjadi satu file GLB. Sertakan material dan tekstur OBJ, pilih satuan sumber dan sumbu vertikal, lalu lihat pratinjau hasilnya di browser.",
+      },
+      it: {
+        name: "Convertitore da STL / OBJ a GLB",
+        description:
+          "Converti un modello STL o OBJ in un unico file GLB. Includi materiali e texture dell’OBJ, scegli le unità di origine e l’asse verticale, quindi controlla l’anteprima nel browser.",
+      },
+      ja: {
+        name: "STL / OBJ GLB 変換",
+        description:
+          "STL または OBJ を単一の GLB ファイルに変換。OBJ のマテリアルとテクスチャを含め、元の単位と上向き軸を選んでブラウザーで結果を確認できます。",
+      },
+      ko: {
+        name: "STL / OBJ GLB 변환기",
+        description:
+          "STL 또는 OBJ를 하나의 GLB 파일로 변환하세요. OBJ 재질과 텍스처를 포함하고 원본 단위와 위쪽 축을 선택한 뒤 브라우저에서 결과를 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar STL / OBJ kepada GLB",
+        description:
+          "Tukar STL atau OBJ kepada satu fail GLB. Sertakan bahan dan tekstur OBJ, pilih unit sumber dan paksi menegak, kemudian pratonton hasilnya dalam pelayar.",
+      },
+      nl: {
+        name: "STL / OBJ naar GLB-converter",
+        description:
+          "Converteer STL of OBJ naar één GLB-bestand. Voeg OBJ-materialen en texturen toe, kies de broneenheid en verticale as en bekijk het resultaat in je browser.",
+      },
+      no: {
+        name: "STL / OBJ til GLB-konverterer",
+        description:
+          "Konverter STL eller OBJ til én GLB-fil. Ta med OBJ-materialer og teksturer, velg lengdeenhet og hvilken akse som peker opp i kildemodellen, og se resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter STL / OBJ na GLB",
+        description:
+          "Konwertuj STL lub OBJ na jeden plik GLB. Dołącz materiały i tekstury OBJ, wybierz jednostki źródłowe i oś pionową oraz sprawdź wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de STL / OBJ para GLB",
+        description:
+          "Converta STL ou OBJ em um único arquivo GLB. Inclua os materiais e as texturas do OBJ, escolha as unidades de origem e o eixo vertical e confira a prévia no navegador.",
+      },
+      ru: {
+        name: "Конвертер STL / OBJ в GLB",
+        description:
+          "Преобразуйте STL или OBJ в один файл GLB. Добавляйте материалы и текстуры OBJ, выбирайте исходные единицы и вертикальную ось и проверяйте результат в браузере.",
+      },
+      sv: {
+        name: "STL / OBJ till GLB-konverterare",
+        description:
+          "Konvertera STL eller OBJ till en enda GLB-fil. Ta med OBJ-material och texturer, välj längdenhet och uppåtriktad axel för källmodellen och granska resultatet i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมแปลง STL / OBJ เป็น GLB",
+        description:
+          "แปลง STL หรือ OBJ เป็นไฟล์ GLB ไฟล์เดียว รวมวัสดุและเท็กซ์เจอร์ของ OBJ เลือกหน่วยและแกนแนวตั้งของโมเดลต้นทาง แล้วดูตัวอย่างในเบราว์เซอร์",
+      },
+      tr: {
+        name: "STL / OBJ’den GLB’ye Dönüştürücü",
+        description:
+          "STL veya OBJ modelini tek bir GLB dosyasına dönüştürün. OBJ malzemelerini ve dokularını ekleyin, kaynak birimini ve yukarı ekseni seçin, sonucu tarayıcınızda önizleyin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi STL / OBJ sang GLB",
+        description:
+          "Chuyển STL hoặc OBJ thành một tệp GLB. Nhúng vật liệu và họa tiết OBJ, chọn đơn vị và trục hướng lên của mô hình gốc, rồi xem trước kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "STL / OBJ 转 GLB 转换器",
+        description:
+          "将 STL 或 OBJ 转换为单个 GLB 文件。包含 OBJ 材质和贴图，选择源单位和向上轴，并在浏览器中预览结果。",
+      },
+      "zh-TW": {
+        name: "STL / OBJ 轉 GLB 轉換器",
+        description:
+          "將 STL 或 OBJ 轉換為單一 GLB 檔案。包含 OBJ 材質和貼圖，選擇來源單位與向上軸，並在瀏覽器中預覽結果。",
+      },
+    },
+    relatedGroups: ["gltf-conversion"],
+    relatedTools: [
+      "gltf-viewer",
+      "obj-viewer",
+      "stl-viewer",
+      "gltf-to-glb-converter",
+    ],
+  },
+  {
     slug: "stl-to-3mf-converter",
     category: "3d-cad",
     icon: "arrow-left-right",
@@ -149613,6 +149753,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["stl-printing"],
     relatedTools: ["stl-viewer", "mesh-inspector"],
+  },
+  "stl-obj-to-glb-converter": {
+    slug: "stl-obj-to-glb-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "stl to glb",
+      "obj to glb",
+      "stl",
+      "obj",
+      "glb",
+      "gltf",
+      "mtl",
+      "texture",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل STL وOBJ إلى GLB",
+        description:
+          "حوّل نموذج STL أو OBJ إلى ملف GLB واحد. أدرج مواد OBJ وصور خاماته، واختر وحدات المصدر والمحور الرأسي، ثم عاين النتيجة في متصفحك.",
+      },
+      de: {
+        name: "STL-/OBJ-zu-GLB-Konverter",
+        description:
+          "Wandle STL oder OBJ in eine einzelne GLB-Datei um. Binde OBJ-Materialien und -Texturen ein, wähle die Ausgangseinheiten und die vertikale Achse und prüfe das Ergebnis im Browser.",
+      },
+      en: {
+        name: "STL / OBJ to GLB Converter",
+        description:
+          "Convert STL or OBJ to a single GLB file. Include OBJ materials and textures, choose the source units and up axis, and preview the result in your browser.",
+      },
+      es: {
+        name: "Conversor de STL / OBJ a GLB",
+        description:
+          "Convierte STL u OBJ en un solo archivo GLB. Incluye los materiales y las texturas del OBJ, elige las unidades de origen y el eje vertical, y revisa la vista previa en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur STL / OBJ en GLB",
+        description:
+          "Convertissez un STL ou un OBJ en un seul fichier GLB. Incluez les matériaux et les textures de l’OBJ, choisissez les unités et l’axe vertical du modèle source, puis vérifiez l’aperçu dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר STL או OBJ ל־GLB",
+        description:
+          "המירו STL או OBJ לקובץ GLB אחד. כללו חומרים ומרקמים של OBJ, בחרו את יחידות המקור ואת הציר האנכי ובדקו את התוצאה בדפדפן.",
+      },
+      hi: {
+        name: "STL / OBJ से GLB कन्वर्टर",
+        description:
+          "STL या OBJ को एक GLB फ़ाइल में बदलें। OBJ के मटीरियल और टेक्सचर शामिल करें, सोर्स की इकाई और ऊपर की दिशा का अक्ष चुनें और ब्राउज़र में नतीजे का प्रीव्यू देखें।",
+      },
+      id: {
+        name: "Konverter STL / OBJ ke GLB",
+        description:
+          "Konversi STL atau OBJ menjadi satu file GLB. Sertakan material dan tekstur OBJ, pilih satuan sumber dan sumbu vertikal, lalu lihat pratinjau hasilnya di browser.",
+      },
+      it: {
+        name: "Convertitore da STL / OBJ a GLB",
+        description:
+          "Converti un modello STL o OBJ in un unico file GLB. Includi materiali e texture dell’OBJ, scegli le unità di origine e l’asse verticale, quindi controlla l’anteprima nel browser.",
+      },
+      ja: {
+        name: "STL / OBJ GLB 変換",
+        description:
+          "STL または OBJ を単一の GLB ファイルに変換。OBJ のマテリアルとテクスチャを含め、元の単位と上向き軸を選んでブラウザーで結果を確認できます。",
+      },
+      ko: {
+        name: "STL / OBJ GLB 변환기",
+        description:
+          "STL 또는 OBJ를 하나의 GLB 파일로 변환하세요. OBJ 재질과 텍스처를 포함하고 원본 단위와 위쪽 축을 선택한 뒤 브라우저에서 결과를 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar STL / OBJ kepada GLB",
+        description:
+          "Tukar STL atau OBJ kepada satu fail GLB. Sertakan bahan dan tekstur OBJ, pilih unit sumber dan paksi menegak, kemudian pratonton hasilnya dalam pelayar.",
+      },
+      nl: {
+        name: "STL / OBJ naar GLB-converter",
+        description:
+          "Converteer STL of OBJ naar één GLB-bestand. Voeg OBJ-materialen en texturen toe, kies de broneenheid en verticale as en bekijk het resultaat in je browser.",
+      },
+      no: {
+        name: "STL / OBJ til GLB-konverterer",
+        description:
+          "Konverter STL eller OBJ til én GLB-fil. Ta med OBJ-materialer og teksturer, velg lengdeenhet og hvilken akse som peker opp i kildemodellen, og se resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter STL / OBJ na GLB",
+        description:
+          "Konwertuj STL lub OBJ na jeden plik GLB. Dołącz materiały i tekstury OBJ, wybierz jednostki źródłowe i oś pionową oraz sprawdź wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de STL / OBJ para GLB",
+        description:
+          "Converta STL ou OBJ em um único arquivo GLB. Inclua os materiais e as texturas do OBJ, escolha as unidades de origem e o eixo vertical e confira a prévia no navegador.",
+      },
+      ru: {
+        name: "Конвертер STL / OBJ в GLB",
+        description:
+          "Преобразуйте STL или OBJ в один файл GLB. Добавляйте материалы и текстуры OBJ, выбирайте исходные единицы и вертикальную ось и проверяйте результат в браузере.",
+      },
+      sv: {
+        name: "STL / OBJ till GLB-konverterare",
+        description:
+          "Konvertera STL eller OBJ till en enda GLB-fil. Ta med OBJ-material och texturer, välj längdenhet och uppåtriktad axel för källmodellen och granska resultatet i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมแปลง STL / OBJ เป็น GLB",
+        description:
+          "แปลง STL หรือ OBJ เป็นไฟล์ GLB ไฟล์เดียว รวมวัสดุและเท็กซ์เจอร์ของ OBJ เลือกหน่วยและแกนแนวตั้งของโมเดลต้นทาง แล้วดูตัวอย่างในเบราว์เซอร์",
+      },
+      tr: {
+        name: "STL / OBJ’den GLB’ye Dönüştürücü",
+        description:
+          "STL veya OBJ modelini tek bir GLB dosyasına dönüştürün. OBJ malzemelerini ve dokularını ekleyin, kaynak birimini ve yukarı ekseni seçin, sonucu tarayıcınızda önizleyin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi STL / OBJ sang GLB",
+        description:
+          "Chuyển STL hoặc OBJ thành một tệp GLB. Nhúng vật liệu và họa tiết OBJ, chọn đơn vị và trục hướng lên của mô hình gốc, rồi xem trước kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "STL / OBJ 转 GLB 转换器",
+        description:
+          "将 STL 或 OBJ 转换为单个 GLB 文件。包含 OBJ 材质和贴图，选择源单位和向上轴，并在浏览器中预览结果。",
+      },
+      "zh-TW": {
+        name: "STL / OBJ 轉 GLB 轉換器",
+        description:
+          "將 STL 或 OBJ 轉換為單一 GLB 檔案。包含 OBJ 材質和貼圖，選擇來源單位與向上軸，並在瀏覽器中預覽結果。",
+      },
+    },
+    relatedGroups: ["gltf-conversion"],
+    relatedTools: [
+      "gltf-viewer",
+      "obj-viewer",
+      "stl-viewer",
+      "gltf-to-glb-converter",
+    ],
   },
   "stl-to-3mf-converter": {
     slug: "stl-to-3mf-converter",

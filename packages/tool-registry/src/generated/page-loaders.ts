@@ -667,6 +667,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "stereo-to-mono": () => import("@tool/stereo-to-mono/page"),
   "stl-cut-and-scale": () => import("@tool/stl-cut-and-scale/page"),
   "stl-mesh-repair": () => import("@tool/stl-mesh-repair/page"),
+  "stl-obj-to-glb-converter": () =>
+    import("@tool/stl-obj-to-glb-converter/page"),
   "stl-to-3mf-converter": () => import("@tool/stl-to-3mf-converter/page"),
   "stl-to-obj-converter": () => import("@tool/stl-to-obj-converter/page"),
   "stl-viewer": () => import("@tool/stl-viewer/page"),

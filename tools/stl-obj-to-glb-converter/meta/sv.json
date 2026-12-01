@@ -1,0 +1,4 @@
+{
+  "name": "STL / OBJ till GLB-konverterare",
+  "description": "Konvertera STL eller OBJ till en enda GLB-fil. Ta med OBJ-material och texturer, välj längdenhet och uppåtriktad axel för källmodellen och granska resultatet i webbläsaren."
+}
