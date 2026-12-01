@@ -193,4 +193,4 @@ function mapFeatures(tracks: readonly Track[]): Feature<LineString | Point>[] {
 }
 
 export { mapFeatures, mergeGpx, nearestCut, readSource, splitGpx }
-export type { Cut, Source, Track }
+export type { Source, Track }

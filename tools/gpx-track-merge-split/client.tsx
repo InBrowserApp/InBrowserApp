@@ -8,8 +8,6 @@ import { MergePanel } from "./merge-panel"
 import { SplitPanel } from "./split-panel"
 import type { ToolProps } from "./messages"
 
-export type { Messages } from "./messages"
-
 type Batch = {
   id: number
   sources: Source[]
