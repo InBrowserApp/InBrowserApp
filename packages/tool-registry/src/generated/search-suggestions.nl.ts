@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Breukencalculator",
+    slug: "fraction-calculator",
+  },
+  {
+    category: "misc",
     name: "Gamepadtester",
     slug: "gamepad-tester",
   },

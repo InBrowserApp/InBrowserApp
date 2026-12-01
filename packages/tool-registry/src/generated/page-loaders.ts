@@ -234,6 +234,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/filecoin-storage-cost-calculator/page"),
   "font-subset-generator": () => import("@tool/font-subset-generator/page"),
   "font-to-woff2": () => import("@tool/font-to-woff2/page"),
+  "fraction-calculator": () => import("@tool/fraction-calculator/page"),
   "gamepad-tester": () => import("@tool/gamepad-tester/page"),
   "gcode-viewer": () => import("@tool/gcode-viewer/page"),
   "geojson-simplifier": () => import("@tool/geojson-simplifier/page"),

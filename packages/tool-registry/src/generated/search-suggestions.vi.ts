@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Máy tính phân số",
+    slug: "fraction-calculator",
+  },
+  {
+    category: "misc",
     name: "Kiểm tra tay cầm chơi game",
     slug: "gamepad-tester",
   },

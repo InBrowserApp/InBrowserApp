@@ -16930,6 +16930,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fraction-calculator",
+    language: "ar",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "de",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "en",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "es",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "fr",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "he",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "hi",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "id",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "it",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "ja",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "ko",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "ms",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "nl",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "no",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "pl",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "pt",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "ru",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "sv",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "th",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "tr",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "vi",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fraction-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gamepad-tester",
     language: "ar",
   },

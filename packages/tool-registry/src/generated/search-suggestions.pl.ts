@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Kalkulator ułamków",
+    slug: "fraction-calculator",
+  },
+  {
+    category: "misc",
     name: "Tester pada",
     slug: "gamepad-tester",
   },

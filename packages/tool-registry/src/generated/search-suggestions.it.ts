@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Calcolatrice per frazioni",
+    slug: "fraction-calculator",
+  },
+  {
+    category: "misc",
     name: "Test del controller",
     slug: "gamepad-tester",
   },
