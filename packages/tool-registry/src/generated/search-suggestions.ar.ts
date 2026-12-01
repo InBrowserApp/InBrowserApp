@@ -984,6 +984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "دمج مسارات GPX وتقسيمها",
+    slug: "gpx-track-merge-split",
+  },
+  {
+    category: "geo",
     name: "قصّ مسار GPX وحماية الخصوصية",
     slug: "gpx-track-trimmer",
   },

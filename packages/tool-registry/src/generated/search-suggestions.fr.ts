@@ -984,6 +984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Fusionner et scinder des traces GPX",
+    slug: "gpx-track-merge-split",
+  },
+  {
+    category: "geo",
     name: "Découpage de traces GPX et confidentialité",
     slug: "gpx-track-trimmer",
   },

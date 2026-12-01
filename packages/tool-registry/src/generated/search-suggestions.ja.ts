@@ -984,6 +984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPXトラックの結合・分割",
+    slug: "gpx-track-merge-split",
+  },
+  {
+    category: "geo",
     name: "GPXトラックのトリミングとプライバシー保護",
     slug: "gpx-track-trimmer",
   },

@@ -984,6 +984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX İzi Birleştirme ve Bölme",
+    slug: "gpx-track-merge-split",
+  },
+  {
+    category: "geo",
     name: "GPX İzi Kırpma ve Gizlilik",
     slug: "gpx-track-trimmer",
   },
