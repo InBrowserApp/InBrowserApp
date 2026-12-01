@@ -1,0 +1,4 @@
+{
+  "name": "OpenAPI Belge Görüntüleyici",
+  "description": "YAML veya JSON biçiminde bir OpenAPI 3.0 ya da 3.1 dosyası açın. API uç noktalarını ve şemaları arayın, parametreleri, istek gövdelerini ve yanıtları tarayıcınızda inceleyin."
+}

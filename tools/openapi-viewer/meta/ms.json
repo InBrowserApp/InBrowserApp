@@ -1,0 +1,4 @@
+{
+  "name": "Pemapar Dokumentasi OpenAPI",
+  "description": "Buka fail OpenAPI 3.0 atau 3.1 dalam format YAML atau JSON. Cari titik akhir dan skema API, kemudian semak parameter, badan permintaan dan respons dalam pelayar anda."
+}

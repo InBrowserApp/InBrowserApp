@@ -1,0 +1,4 @@
+{
+  "name": "Betrachter für OpenAPI-Dokumentation",
+  "description": "Öffnen Sie OpenAPI-3.0- und OpenAPI-3.1-Dateien im YAML- oder JSON-Format. Durchsuchen Sie API-Endpunkte und Schemas und prüfen Sie Parameter, Anfrageinhalte und Antworten direkt im Browser."
+}

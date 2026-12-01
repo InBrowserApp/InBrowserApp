@@ -1,0 +1,4 @@
+{
+  "name": "Visare för OpenAPI-dokumentation",
+  "description": "Öppna en OpenAPI 3.0- eller 3.1-fil i YAML eller JSON. Sök bland API-slutpunkter och scheman och granska parametrar, begärans innehåll och svar i webbläsaren."
+}

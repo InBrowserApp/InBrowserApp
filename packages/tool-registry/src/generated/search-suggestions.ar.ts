@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "openapi-to-typescript-converter",
   },
   {
+    category: "developer",
+    name: "عارض توثيق OpenAPI",
+    slug: "openapi-viewer",
+  },
+  {
     category: "web",
     name: "محرّر OPML",
     slug: "opml-editor",

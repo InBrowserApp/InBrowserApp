@@ -32294,6 +32294,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "openapi-viewer",
+    language: "ar",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "de",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "en",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "es",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "fr",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "he",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "hi",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "id",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "it",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "ja",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "ko",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "ms",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "nl",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "no",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "pl",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "pt",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "ru",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "sv",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "th",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "tr",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "vi",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "openapi-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "opml-editor",
     language: "ar",
   },

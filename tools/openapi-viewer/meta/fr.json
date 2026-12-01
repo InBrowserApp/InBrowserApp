@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de documentation OpenAPI",
+  "description": "Ouvrez un fichier OpenAPI 3.0 ou 3.1 en YAML ou JSON. Recherchez des points de terminaison et des schémas, puis consultez leurs paramètres, corps de requête et réponses dans votre navigateur."
+}

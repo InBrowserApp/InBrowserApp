@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka dokumentacji OpenAPI",
+  "description": "Otwórz plik OpenAPI 3.0 lub 3.1 w formacie YAML albo JSON. Wyszukuj punkty końcowe i schematy API oraz przeglądaj parametry, treści żądań i odpowiedzi w przeglądarce."
+}

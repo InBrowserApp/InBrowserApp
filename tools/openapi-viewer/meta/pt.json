@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de documentação OpenAPI",
+  "description": "Abra arquivos OpenAPI 3.0 ou 3.1 em YAML ou JSON. Busque endpoints e esquemas da API e consulte parâmetros, corpos de requisição e respostas no navegador."
+}

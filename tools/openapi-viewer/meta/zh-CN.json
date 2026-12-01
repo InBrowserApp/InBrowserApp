@@ -1,0 +1,4 @@
+{
+  "name": "OpenAPI 文档查看器",
+  "description": "打开 YAML 或 JSON 格式的 OpenAPI 3.0 或 3.1 文件，在浏览器中搜索 API 端点和 Schema，查看参数、请求体和响应。"
+}
