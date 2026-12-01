@@ -1,0 +1,20 @@
+{
+  "headers": "Phần đầu email gốc",
+  "open": "Mở tệp EML hoặc tệp văn bản",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "readError": "Không đọc được tệp. Hãy mở tệp khác hoặc dán phần đầu thư gốc.",
+  "invalid": "Dán phần đầu email gốc, mỗi trường tiêu đề trên một dòng.",
+  "empty": "Không tìm thấy trường Received. Hãy sao chép đầy đủ phần đầu thư để theo dõi đường chuyển thư.",
+  "timeline": "Đường chuyển thư",
+  "hops": "Chặng đã ghi",
+  "elapsed": "Từ chặng đầu đến chặng cuối",
+  "from": "Máy chủ gửi",
+  "by": "Máy chủ nhận",
+  "via": "Giao thức",
+  "time": "Thời điểm ghi nhận (UTC)",
+  "delay": "Từ chặng trước",
+  "unknown": "Không có dữ liệu",
+  "earlier": "Thời điểm ghi nhận sớm hơn chặng trước",
+  "raw": "Trường Received"
+}

@@ -1,0 +1,20 @@
+{
+  "headers": "Intestazioni originali dell’email",
+  "open": "Apri un file EML o di testo",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "readError": "Impossibile leggere il file. Apri un altro file o incolla le intestazioni originali.",
+  "invalid": "Incolla le intestazioni originali dell’email, con un campo di intestazione per riga.",
+  "empty": "Nessuna intestazione Received trovata. Copia tutte le intestazioni del messaggio per ricostruire la consegna.",
+  "timeline": "Percorso di recapito",
+  "hops": "Passaggi registrati",
+  "elapsed": "Dal primo all’ultimo passaggio",
+  "from": "Server di invio",
+  "by": "Server ricevente",
+  "via": "Protocollo",
+  "time": "Ora registrata (UTC)",
+  "delay": "Dal passaggio precedente",
+  "unknown": "Non disponibile",
+  "earlier": "L’orario è anteriore a quello del passaggio precedente",
+  "raw": "Intestazione Received"
+}

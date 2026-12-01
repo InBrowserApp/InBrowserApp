@@ -1,0 +1,20 @@
+{
+  "headers": "Header email asli",
+  "open": "Buka file EML atau teks",
+  "example": "Coba contoh",
+  "clear": "Kosongkan",
+  "readError": "File tidak dapat dibaca. Buka file lain atau tempel header asli.",
+  "invalid": "Tempel header email asli, satu header per baris.",
+  "empty": "Header Received tidak ditemukan. Salin header pesan lengkap untuk melacak pengiriman.",
+  "timeline": "Jalur pengiriman",
+  "hops": "Titik penerusan tercatat",
+  "elapsed": "Titik pertama ke terakhir",
+  "from": "Server pengirim",
+  "by": "Server penerima",
+  "via": "Protokol",
+  "time": "Waktu tercatat (UTC)",
+  "delay": "Sejak titik sebelumnya",
+  "unknown": "Tidak tersedia",
+  "earlier": "Waktu tercatat mendahului titik sebelumnya",
+  "raw": "Header Received"
+}

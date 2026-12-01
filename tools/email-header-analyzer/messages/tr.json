@@ -1,0 +1,20 @@
+{
+  "headers": "Orijinal e-posta üstbilgileri",
+  "open": "EML veya metin dosyası aç",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "readError": "Dosya okunamadı. Başka bir dosya açın veya orijinal üstbilgileri yapıştırın.",
+  "invalid": "Orijinal e-posta üstbilgilerini her satırda bir alan olacak şekilde yapıştırın.",
+  "empty": "Received üstbilgisi bulunamadı. Teslimatı izlemek için iletinin tüm üstbilgilerini kopyalayın.",
+  "timeline": "Teslimat yolu",
+  "hops": "Kaydedilen aktarım adımları",
+  "elapsed": "İlk ve son adım arası",
+  "from": "Gönderen sunucu",
+  "by": "Alan sunucu",
+  "via": "Protokol",
+  "time": "Kaydedilen zaman (UTC)",
+  "delay": "Önceki adımdan bu yana",
+  "unknown": "Bilgi yok",
+  "earlier": "Bu zaman damgası önceki adımdan daha erken",
+  "raw": "Received üstbilgisi"
+}

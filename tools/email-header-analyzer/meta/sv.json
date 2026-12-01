@@ -1,0 +1,4 @@
+{
+  "name": "Analys av e-posthuvuden",
+  "description": "Klistra in de ursprungliga meddelandehuvudena eller öppna en EML-fil. Följ den registrerade leveransvägen, se SMTP-reläerna och jämför tiden mellan hoppen lokalt i webbläsaren."
+}

@@ -1,0 +1,20 @@
+{
+  "headers": "Original-Kopfzeilen der E-Mail",
+  "open": "EML- oder Textdatei öffnen",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "readError": "Die Datei konnte nicht gelesen werden. Öffne eine andere Datei oder füge die Original-Kopfzeilen ein.",
+  "invalid": "Füge die Original-Kopfzeilen der E-Mail ein, ein Kopffeld pro Zeile.",
+  "empty": "Keine Received-Kopfzeilen gefunden. Kopiere alle Kopfzeilen der Nachricht, um den Zustellweg nachzuvollziehen.",
+  "timeline": "Zustellweg",
+  "hops": "Erfasste Stationen",
+  "elapsed": "Von der ersten bis zur letzten Station",
+  "from": "Sendender Server",
+  "by": "Empfangender Server",
+  "via": "Protokoll",
+  "time": "Erfasste Zeit (UTC)",
+  "delay": "Seit der vorherigen Station",
+  "unknown": "Nicht verfügbar",
+  "earlier": "Zeitstempel liegt vor dem der vorherigen Station",
+  "raw": "Received-Kopfzeile"
+}

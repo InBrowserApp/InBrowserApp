@@ -1,0 +1,20 @@
+{
+  "headers": "Pengepala e-mel asal",
+  "open": "Buka fail EML atau teks",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "readError": "Fail tidak dapat dibaca. Buka fail lain atau tampal pengepala asal.",
+  "invalid": "Tampal pengepala e-mel asal, satu medan pengepala setiap baris.",
+  "empty": "Tiada pengepala Received ditemui. Salin pengepala mesej penuh untuk menjejaki penghantaran.",
+  "timeline": "Laluan penghantaran",
+  "hops": "Peringkat yang direkodkan",
+  "elapsed": "Peringkat pertama hingga terakhir",
+  "from": "Pelayan penghantar",
+  "by": "Pelayan penerima",
+  "via": "Protokol",
+  "time": "Masa direkodkan (UTC)",
+  "delay": "Sejak peringkat sebelumnya",
+  "unknown": "Tidak tersedia",
+  "earlier": "Cap masa mendahului peringkat sebelumnya",
+  "raw": "Pengepala Received"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Analizador de encabezados de correo electrónico",
+  "description": "Pega los encabezados originales de un correo o abre un archivo EML para ver la ruta de entrega registrada, los servidores SMTP y el tiempo entre saltos. El análisis se realiza en tu navegador."
+}

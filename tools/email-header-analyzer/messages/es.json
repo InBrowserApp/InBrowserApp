@@ -1,0 +1,20 @@
+{
+  "headers": "Encabezados originales del correo",
+  "open": "Abrir archivo EML o de texto",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "readError": "No se pudo leer el archivo. Abre otro archivo o pega los encabezados originales.",
+  "invalid": "Pega los encabezados originales del correo, con un campo de encabezado por línea.",
+  "empty": "No se encontraron encabezados Received. Copia todos los encabezados del mensaje para seguir la ruta de entrega.",
+  "timeline": "Ruta de entrega",
+  "hops": "Saltos registrados",
+  "elapsed": "Del primer al último salto",
+  "from": "Servidor de origen",
+  "by": "Servidor receptor",
+  "via": "Protocolo",
+  "time": "Hora registrada (UTC)",
+  "delay": "Desde el salto anterior",
+  "unknown": "No disponible",
+  "earlier": "La hora registrada es anterior a la del salto previo",
+  "raw": "Encabezado Received"
+}

@@ -723,6 +723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-content-export",
   },
   {
+    category: "network",
+    name: "メールヘッダー分析ツール",
+    slug: "email-header-analyzer",
+  },
+  {
     category: "document",
     name: "メールから PDF への変換ツール",
     slug: "email-to-pdf-converter",

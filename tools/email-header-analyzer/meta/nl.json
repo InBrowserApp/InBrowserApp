@@ -1,0 +1,4 @@
+{
+  "name": "Analyzer voor e-mailheaders",
+  "description": "Plak de originele e-mailheaders of open een EML-bestand. Volg de vastgelegde bezorgroute, zie welke SMTP-relays het bericht doorgaven en vergelijk de tijden per stap lokaal in je browser."
+}

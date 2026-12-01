@@ -185,6 +185,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "email-attachment-extractor": () =>
     import("@tool/email-attachment-extractor/page"),
   "email-content-export": () => import("@tool/email-content-export/page"),
+  "email-header-analyzer": () => import("@tool/email-header-analyzer/page"),
   "email-to-pdf-converter": () => import("@tool/email-to-pdf-converter/page"),
   "email-validator": () => import("@tool/email-validator/page"),
   "email-viewer": () => import("@tool/email-viewer/page"),

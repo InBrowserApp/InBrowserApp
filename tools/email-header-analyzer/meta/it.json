@@ -1,0 +1,4 @@
+{
+  "name": "Analizzatore di intestazioni email",
+  "description": "Incolla le intestazioni originali o apri un file EML per ricostruire il percorso di recapito registrato, i relay SMTP e i tempi tra i passaggi direttamente nel browser."
+}
