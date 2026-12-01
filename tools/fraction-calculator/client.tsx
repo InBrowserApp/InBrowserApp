@@ -5,6 +5,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { RotateCcw } from "@workspace/ui/icons"
+import { cn } from "@workspace/ui/lib/utils"
 
 import {
   calculate,
@@ -110,7 +111,12 @@ export default function FractionCalculator({
             ))}
           </select>
         </div>
-        <div className="grid items-start gap-4 sm:grid-cols-2">
+        <div
+          className={cn(
+            "grid items-start gap-4",
+            !unary && "min-[360px]:grid-cols-2"
+          )}
+        >
           {fields.map(({ key, parsed, placeholder }) => {
             if (key === "second" && unary) return null
             const fieldId = id + "-" + key
@@ -137,14 +143,12 @@ export default function FractionCalculator({
                   aria-describedby={
                     error ? fieldId + "-error" : id + "-formats"
                   }
-                  onFocus={() =>
-                    setTouched((previous) => ({ ...previous, [key]: false }))
-                  }
                   onBlur={() =>
                     setTouched((previous) => ({ ...previous, [key]: true }))
                   }
                   onChange={(event) => {
                     const value = event.currentTarget.value
+                    setTouched((previous) => ({ ...previous, [key]: false }))
                     setInputs((previous) => ({ ...previous, [key]: value }))
                   }}
                 />

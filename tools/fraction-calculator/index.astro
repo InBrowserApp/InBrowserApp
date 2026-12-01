@@ -28,7 +28,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <FractionCalculator client:load lang={lang} messages={messages} />
-  <ToolArticle>
+  <ToolArticle className="[&_p_code]:whitespace-nowrap">
     <Intro />
   </ToolArticle>
 </ToolPageShell>
