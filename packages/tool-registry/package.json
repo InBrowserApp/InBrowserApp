@@ -202,6 +202,7 @@
     "@tool/geojson-viewer": "workspace:*",
     "@tool/geopackage-viewer": "workspace:*",
     "@tool/geotiff-viewer": "workspace:*",
+    "@tool/gif-compressor": "workspace:*",
     "@tool/gif-maker": "workspace:*",
     "@tool/gif-to-animated-webp-converter": "workspace:*",
     "@tool/gif-to-apng-converter": "workspace:*",

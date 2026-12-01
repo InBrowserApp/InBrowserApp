@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj en GIF-fil",
+  "changeFile": "Byt GIF-fil",
+  "dropHint": "eller släpp en GIF-fil här",
+  "method": "Komprimering",
+  "lossless": "Förlustfri",
+  "balanced": "Balanserad",
+  "smaller": "Mindre fil",
+  "losslessHelp": "Behåller originalfärgerna och förenklar områden som upprepas mellan bildrutorna.",
+  "balancedHelp": "Använder upp till 128 färger för att minska filstorleken.",
+  "smallerHelp": "Använder upp till 64 färger. Färgövergångarna kan bli mindre jämna.",
+  "compress": "Komprimera GIF",
+  "working": "Komprimerar…",
+  "cancel": "Avbryt",
+  "original": "Original-GIF",
+  "result": "Komprimerad GIF",
+  "replay": "Spela upp förhandsvisningarna igen",
+  "savings": "{percent} mindre",
+  "noReduction": "GIF-filen blev inte mindre med den här inställningen. Prova en annan.",
+  "download": "Ladda ned GIF",
+  "invalid": "Välj en giltig GIF-fil.",
+  "error": "Det gick inte att komprimera GIF-filen. Prova en annan fil."
+}

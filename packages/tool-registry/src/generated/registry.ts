@@ -25628,6 +25628,135 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["epsg-coordinate-transformer"],
   },
   {
+    slug: "gif-compressor",
+    category: "image",
+    icon: "minimize-2",
+    tags: ["gif", "animation", "compress", "optimize", "lossless", "file-size"],
+    locales: {
+      ar: {
+        name: "ضاغط GIF",
+        description:
+          "قلّل حجم ملفات GIF المتحركة بتحسين بيانات الإطارات دون فقدان أو بتقليل عدد الألوان. قارن الحركتين وتحقّق من فرق الحجم ونزّل الملف من متصفحك.",
+      },
+      de: {
+        name: "GIF-Kompressor",
+        description:
+          "Verkleinere animierte GIFs durch verlustfreie Optimierung oder weniger Farben. Vergleiche die Animationen, prüfe die Dateigrößen und lade das GIF direkt im Browser herunter.",
+      },
+      en: {
+        name: "GIF Compressor",
+        description:
+          "Make an animated GIF smaller with lossless frame optimization or fewer colors. Compare the animations, check size savings, and download the GIF locally.",
+      },
+      es: {
+        name: "Compresor de GIF",
+        description:
+          "Reduce el tamaño de un GIF animado con optimización sin pérdidas o con menos colores. Compara las animaciones, comprueba el ahorro y descarga el GIF en tu navegador.",
+      },
+      fr: {
+        name: "Compresseur de GIF",
+        description:
+          "Réduisez la taille d’un GIF animé grâce à une optimisation sans perte ou à une palette réduite. Comparez les animations, vérifiez le gain et téléchargez le GIF dans votre navigateur.",
+      },
+      he: {
+        name: "דחיסת GIF",
+        description:
+          "הקטינו קובץ GIF מונפש באמצעות מיטוב פריימים ללא אובדן או צמצום מספר הצבעים. השוו בין ההנפשות, בדקו את החיסכון בגודל והורידו את הקובץ מהדפדפן.",
+      },
+      hi: {
+        name: "GIF कंप्रेसर",
+        description:
+          "फ़्रेम डेटा को बिना क्वालिटी घटाए ऑप्टिमाइज़ करके या कम रंगों का इस्तेमाल करके ऐनिमेटेड GIF की साइज़ घटाएँ। दोनों ऐनिमेशन और उनकी फ़ाइल साइज़ की तुलना करें और ब्राउज़र में ही GIF डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompres GIF",
+        description:
+          "Perkecil GIF animasi dengan pengoptimalan frame tanpa kehilangan kualitas atau dengan mengurangi jumlah warna. Bandingkan hasil, lihat penghematan, dan unduh GIF di peramban.",
+      },
+      it: {
+        name: "Compressore GIF",
+        description:
+          "Riduci le dimensioni di una GIF animata con l’ottimizzazione senza perdite o con meno colori. Confronta le animazioni, verifica quanto spazio risparmi e scarica la GIF nel browser.",
+      },
+      ja: {
+        name: "GIF圧縮",
+        description:
+          "フレームを可逆圧縮するか、色数を減らして GIF アニメーションの容量を抑えます。圧縮前後の見た目とサイズを比較し、ブラウザー内で処理した GIF を保存できます。",
+      },
+      ko: {
+        name: "GIF 용량 줄이기",
+        description:
+          "프레임을 무손실로 최적화하거나 색상 수를 줄여 움짤 GIF의 용량을 줄이세요. 압축 전후의 움직임과 용량 차이를 비교하고 브라우저에서 처리한 GIF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Mampatkan GIF",
+        description:
+          "Kecilkan GIF beranimasi dengan mengoptimumkan bingkai tanpa kehilangan kualiti atau mengurangkan warna. Bandingkan animasi, semak penjimatan saiz dan muat turun GIF dalam pelayar.",
+      },
+      nl: {
+        name: "GIF comprimeren",
+        description:
+          "Verklein een geanimeerde GIF met verliesloze frameoptimalisatie of minder kleuren. Vergelijk de animaties en bestandsgroottes en download de GIF vanuit je browser.",
+      },
+      no: {
+        name: "Komprimer GIF",
+        description:
+          "Gjør en animert GIF mindre med tapsfri optimalisering av bilderuter eller færre farger. Sammenlign animasjonene og filstørrelsene, og last ned GIF-en.",
+      },
+      pl: {
+        name: "Kompresja GIF",
+        description:
+          "Zmniejsz rozmiar animowanego GIF-a, optymalizując klatki bezstratnie lub ograniczając liczbę kolorów. Porównaj animacje i rozmiary plików, a następnie pobierz GIF.",
+      },
+      pt: {
+        name: "Compressor de GIF",
+        description:
+          "Reduza o tamanho de um GIF animado com otimização sem perdas ou menos cores. Compare as animações, confira a redução e baixe o GIF no navegador.",
+      },
+      ru: {
+        name: "Сжатие GIF",
+        description:
+          "Уменьшите размер анимированного GIF оптимизацией кадров без потерь или сокращением числа цветов. Сравните анимации и размеры файлов, затем скачайте GIF.",
+      },
+      sv: {
+        name: "Komprimera GIF",
+        description:
+          "Minska storleken på en animerad GIF med förlustfri optimering av bildrutor eller färre färger. Jämför animationerna och filstorlekarna och ladda ned GIF-filen.",
+      },
+      th: {
+        name: "บีบอัด GIF",
+        description:
+          "ลดขนาดไฟล์ GIF แบบเคลื่อนไหวด้วยการปรับเฟรมแบบไม่สูญเสียข้อมูลหรือลดจำนวนสี เปรียบเทียบภาพเคลื่อนไหว ดูขนาดไฟล์ที่ลดลง แล้วดาวน์โหลด GIF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GIF Sıkıştırma",
+        description:
+          "Animasyonlu GIF dosyalarını kayıpsız kare optimizasyonuyla veya renk sayısını azaltarak küçültün. Animasyonları karşılaştırın, dosya boyutundaki farkı görün ve GIF dosyasını tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Nén GIF",
+        description:
+          "Giảm dung lượng ảnh GIF động bằng cách tối ưu khung hình không mất dữ liệu hoặc giảm số màu. So sánh hai ảnh động, xem dung lượng giảm được và tải GIF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GIF 压缩",
+        description:
+          "通过无损帧优化或减少颜色数量，缩小 GIF 动图的文件体积。对比压缩前后的动画，查看压缩幅度，并在浏览器中直接下载 GIF。",
+      },
+      "zh-TW": {
+        name: "GIF 壓縮",
+        description:
+          "透過無損影格最佳化或減少色彩數量，縮小 GIF 動畫的檔案大小。比較壓縮前後的動畫、查看縮小幅度，並直接在瀏覽器中下載 GIF。",
+      },
+    },
+    relatedGroups: ["image-file-optimization"],
+    relatedTools: [
+      "gif-maker",
+      "gif-to-animated-webp-converter",
+      "gif-to-apng-converter",
+    ],
+  },
+  {
     slug: "gif-maker",
     category: "image",
     icon: "film",
@@ -102162,6 +102291,135 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geospatial-file-viewing"],
     relatedTools: ["epsg-coordinate-transformer"],
+  },
+  "gif-compressor": {
+    slug: "gif-compressor",
+    category: "image",
+    icon: "minimize-2",
+    tags: ["gif", "animation", "compress", "optimize", "lossless", "file-size"],
+    locales: {
+      ar: {
+        name: "ضاغط GIF",
+        description:
+          "قلّل حجم ملفات GIF المتحركة بتحسين بيانات الإطارات دون فقدان أو بتقليل عدد الألوان. قارن الحركتين وتحقّق من فرق الحجم ونزّل الملف من متصفحك.",
+      },
+      de: {
+        name: "GIF-Kompressor",
+        description:
+          "Verkleinere animierte GIFs durch verlustfreie Optimierung oder weniger Farben. Vergleiche die Animationen, prüfe die Dateigrößen und lade das GIF direkt im Browser herunter.",
+      },
+      en: {
+        name: "GIF Compressor",
+        description:
+          "Make an animated GIF smaller with lossless frame optimization or fewer colors. Compare the animations, check size savings, and download the GIF locally.",
+      },
+      es: {
+        name: "Compresor de GIF",
+        description:
+          "Reduce el tamaño de un GIF animado con optimización sin pérdidas o con menos colores. Compara las animaciones, comprueba el ahorro y descarga el GIF en tu navegador.",
+      },
+      fr: {
+        name: "Compresseur de GIF",
+        description:
+          "Réduisez la taille d’un GIF animé grâce à une optimisation sans perte ou à une palette réduite. Comparez les animations, vérifiez le gain et téléchargez le GIF dans votre navigateur.",
+      },
+      he: {
+        name: "דחיסת GIF",
+        description:
+          "הקטינו קובץ GIF מונפש באמצעות מיטוב פריימים ללא אובדן או צמצום מספר הצבעים. השוו בין ההנפשות, בדקו את החיסכון בגודל והורידו את הקובץ מהדפדפן.",
+      },
+      hi: {
+        name: "GIF कंप्रेसर",
+        description:
+          "फ़्रेम डेटा को बिना क्वालिटी घटाए ऑप्टिमाइज़ करके या कम रंगों का इस्तेमाल करके ऐनिमेटेड GIF की साइज़ घटाएँ। दोनों ऐनिमेशन और उनकी फ़ाइल साइज़ की तुलना करें और ब्राउज़र में ही GIF डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompres GIF",
+        description:
+          "Perkecil GIF animasi dengan pengoptimalan frame tanpa kehilangan kualitas atau dengan mengurangi jumlah warna. Bandingkan hasil, lihat penghematan, dan unduh GIF di peramban.",
+      },
+      it: {
+        name: "Compressore GIF",
+        description:
+          "Riduci le dimensioni di una GIF animata con l’ottimizzazione senza perdite o con meno colori. Confronta le animazioni, verifica quanto spazio risparmi e scarica la GIF nel browser.",
+      },
+      ja: {
+        name: "GIF圧縮",
+        description:
+          "フレームを可逆圧縮するか、色数を減らして GIF アニメーションの容量を抑えます。圧縮前後の見た目とサイズを比較し、ブラウザー内で処理した GIF を保存できます。",
+      },
+      ko: {
+        name: "GIF 용량 줄이기",
+        description:
+          "프레임을 무손실로 최적화하거나 색상 수를 줄여 움짤 GIF의 용량을 줄이세요. 압축 전후의 움직임과 용량 차이를 비교하고 브라우저에서 처리한 GIF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Mampatkan GIF",
+        description:
+          "Kecilkan GIF beranimasi dengan mengoptimumkan bingkai tanpa kehilangan kualiti atau mengurangkan warna. Bandingkan animasi, semak penjimatan saiz dan muat turun GIF dalam pelayar.",
+      },
+      nl: {
+        name: "GIF comprimeren",
+        description:
+          "Verklein een geanimeerde GIF met verliesloze frameoptimalisatie of minder kleuren. Vergelijk de animaties en bestandsgroottes en download de GIF vanuit je browser.",
+      },
+      no: {
+        name: "Komprimer GIF",
+        description:
+          "Gjør en animert GIF mindre med tapsfri optimalisering av bilderuter eller færre farger. Sammenlign animasjonene og filstørrelsene, og last ned GIF-en.",
+      },
+      pl: {
+        name: "Kompresja GIF",
+        description:
+          "Zmniejsz rozmiar animowanego GIF-a, optymalizując klatki bezstratnie lub ograniczając liczbę kolorów. Porównaj animacje i rozmiary plików, a następnie pobierz GIF.",
+      },
+      pt: {
+        name: "Compressor de GIF",
+        description:
+          "Reduza o tamanho de um GIF animado com otimização sem perdas ou menos cores. Compare as animações, confira a redução e baixe o GIF no navegador.",
+      },
+      ru: {
+        name: "Сжатие GIF",
+        description:
+          "Уменьшите размер анимированного GIF оптимизацией кадров без потерь или сокращением числа цветов. Сравните анимации и размеры файлов, затем скачайте GIF.",
+      },
+      sv: {
+        name: "Komprimera GIF",
+        description:
+          "Minska storleken på en animerad GIF med förlustfri optimering av bildrutor eller färre färger. Jämför animationerna och filstorlekarna och ladda ned GIF-filen.",
+      },
+      th: {
+        name: "บีบอัด GIF",
+        description:
+          "ลดขนาดไฟล์ GIF แบบเคลื่อนไหวด้วยการปรับเฟรมแบบไม่สูญเสียข้อมูลหรือลดจำนวนสี เปรียบเทียบภาพเคลื่อนไหว ดูขนาดไฟล์ที่ลดลง แล้วดาวน์โหลด GIF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GIF Sıkıştırma",
+        description:
+          "Animasyonlu GIF dosyalarını kayıpsız kare optimizasyonuyla veya renk sayısını azaltarak küçültün. Animasyonları karşılaştırın, dosya boyutundaki farkı görün ve GIF dosyasını tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Nén GIF",
+        description:
+          "Giảm dung lượng ảnh GIF động bằng cách tối ưu khung hình không mất dữ liệu hoặc giảm số màu. So sánh hai ảnh động, xem dung lượng giảm được và tải GIF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GIF 压缩",
+        description:
+          "通过无损帧优化或减少颜色数量，缩小 GIF 动图的文件体积。对比压缩前后的动画，查看压缩幅度，并在浏览器中直接下载 GIF。",
+      },
+      "zh-TW": {
+        name: "GIF 壓縮",
+        description:
+          "透過無損影格最佳化或減少色彩數量，縮小 GIF 動畫的檔案大小。比較壓縮前後的動畫、查看縮小幅度，並直接在瀏覽器中下載 GIF。",
+      },
+    },
+    relatedGroups: ["image-file-optimization"],
+    relatedTools: [
+      "gif-maker",
+      "gif-to-animated-webp-converter",
+      "gif-to-apng-converter",
+    ],
   },
   "gif-maker": {
     slug: "gif-maker",

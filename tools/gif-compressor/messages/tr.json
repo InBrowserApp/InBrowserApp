@@ -1,0 +1,23 @@
+{
+  "chooseFile": "GIF seç",
+  "changeFile": "GIF dosyasını değiştir",
+  "dropHint": "veya bir GIF dosyasını buraya bırakın",
+  "method": "Sıkıştırma",
+  "lossless": "Kayıpsız",
+  "balanced": "Dengeli",
+  "smaller": "Daha küçük dosya",
+  "losslessHelp": "Özgün renkleri korur ve karelerde tekrarlanan bölgelerin daha az yer kaplamasını sağlar.",
+  "balancedHelp": "Dosya boyutunu azaltmak için en fazla 128 renk kullanır.",
+  "smallerHelp": "Daha küçük bir dosya için en fazla 64 renk kullanır. Renk geçişleri daha keskin görünebilir.",
+  "compress": "GIF sıkıştır",
+  "working": "Sıkıştırılıyor…",
+  "cancel": "İptal",
+  "original": "Özgün GIF",
+  "result": "Sıkıştırılmış GIF",
+  "replay": "Önizlemeleri yeniden oynat",
+  "savings": "{percent} daha küçük",
+  "noReduction": "Bu ayarla GIF dosyası küçülmedi. Başka bir ayar deneyin.",
+  "download": "GIF indir",
+  "invalid": "Geçerli bir GIF dosyası seçin.",
+  "error": "Bu GIF sıkıştırılamadı. Başka bir dosya deneyin."
+}

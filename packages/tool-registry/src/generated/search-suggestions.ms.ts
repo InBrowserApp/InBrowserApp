@@ -979,6 +979,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Mampatkan GIF",
+    slug: "gif-compressor",
+  },
+  {
+    category: "image",
     name: "Pembuat GIF",
     slug: "gif-maker",
   },

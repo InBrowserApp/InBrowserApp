@@ -1,0 +1,23 @@
+{
+  "chooseFile": "選擇 GIF",
+  "changeFile": "更換 GIF",
+  "dropHint": "或將 GIF 拖曳到這裡",
+  "method": "壓縮方式",
+  "lossless": "無損",
+  "balanced": "平衡",
+  "smaller": "更小檔案",
+  "losslessHelp": "保留原始色彩，最佳化相鄰影格的重複區域。",
+  "balancedHelp": "最多使用 128 色，以縮小檔案。",
+  "smallerHelp": "最多使用 64 色，可進一步縮小檔案。漸層可能變得較不平滑。",
+  "compress": "壓縮 GIF",
+  "working": "正在壓縮…",
+  "cancel": "取消",
+  "original": "原始 GIF",
+  "result": "壓縮後的 GIF",
+  "replay": "重新播放預覽",
+  "savings": "檔案縮小 {percent}",
+  "noReduction": "目前的設定未能縮小 GIF。請試試其他設定。",
+  "download": "下載 GIF",
+  "invalid": "請選擇有效的 GIF 檔案。",
+  "error": "無法壓縮這個 GIF。請試試其他檔案。"
+}

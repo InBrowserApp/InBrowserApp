@@ -17942,6 +17942,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gif-compressor",
+    language: "ar",
+  },
+  {
+    slug: "gif-compressor",
+    language: "de",
+  },
+  {
+    slug: "gif-compressor",
+    language: "en",
+  },
+  {
+    slug: "gif-compressor",
+    language: "es",
+  },
+  {
+    slug: "gif-compressor",
+    language: "fr",
+  },
+  {
+    slug: "gif-compressor",
+    language: "he",
+  },
+  {
+    slug: "gif-compressor",
+    language: "hi",
+  },
+  {
+    slug: "gif-compressor",
+    language: "id",
+  },
+  {
+    slug: "gif-compressor",
+    language: "it",
+  },
+  {
+    slug: "gif-compressor",
+    language: "ja",
+  },
+  {
+    slug: "gif-compressor",
+    language: "ko",
+  },
+  {
+    slug: "gif-compressor",
+    language: "ms",
+  },
+  {
+    slug: "gif-compressor",
+    language: "nl",
+  },
+  {
+    slug: "gif-compressor",
+    language: "no",
+  },
+  {
+    slug: "gif-compressor",
+    language: "pl",
+  },
+  {
+    slug: "gif-compressor",
+    language: "pt",
+  },
+  {
+    slug: "gif-compressor",
+    language: "ru",
+  },
+  {
+    slug: "gif-compressor",
+    language: "sv",
+  },
+  {
+    slug: "gif-compressor",
+    language: "th",
+  },
+  {
+    slug: "gif-compressor",
+    language: "tr",
+  },
+  {
+    slug: "gif-compressor",
+    language: "vi",
+  },
+  {
+    slug: "gif-compressor",
+    language: "zh-CN",
+  },
+  {
+    slug: "gif-compressor",
+    language: "zh-TW",
+  },
+  {
     slug: "gif-maker",
     language: "ar",
   },

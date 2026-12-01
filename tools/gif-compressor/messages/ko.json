@@ -1,0 +1,23 @@
+{
+  "chooseFile": "GIF 선택",
+  "changeFile": "GIF 변경",
+  "dropHint": "또는 여기에 GIF를 끌어다 놓으세요",
+  "method": "압축 방식",
+  "lossless": "무손실",
+  "balanced": "균형",
+  "smaller": "작은 용량",
+  "losslessHelp": "원래 색상을 유지하면서 프레임 사이에 반복되는 영역을 최적화합니다.",
+  "balancedHelp": "최대 128색을 사용해 파일 용량을 줄입니다.",
+  "smallerHelp": "최대 64색을 사용해 파일을 더 작게 만듭니다. 색의 변화가 덜 부드럽게 보일 수 있습니다.",
+  "compress": "GIF 압축",
+  "working": "압축 중…",
+  "cancel": "취소",
+  "original": "원본 GIF",
+  "result": "압축된 GIF",
+  "replay": "미리보기 다시 재생",
+  "savings": "용량 {percent} 감소",
+  "noReduction": "이 설정으로는 GIF 용량이 줄지 않았습니다. 다른 설정을 시도해 보세요.",
+  "download": "GIF 다운로드",
+  "invalid": "유효한 GIF 파일을 선택하세요.",
+  "error": "이 GIF를 압축할 수 없습니다. 다른 파일을 사용해 보세요."
+}

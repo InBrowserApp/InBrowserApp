@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih GIF",
+  "changeFile": "Ganti GIF",
+  "dropHint": "atau letakkan GIF di sini",
+  "method": "Kompresi",
+  "lossless": "Tanpa kehilangan kualitas",
+  "balanced": "Seimbang",
+  "smaller": "Berkas lebih kecil",
+  "losslessHelp": "Pertahankan warna asli dan sederhanakan area yang berulang di antara frame.",
+  "balancedHelp": "Gunakan hingga 128 warna untuk mengurangi ukuran berkas.",
+  "smallerHelp": "Gunakan hingga 64 warna agar berkas lebih kecil. Gradasi bisa terlihat kurang halus.",
+  "compress": "Kompres GIF",
+  "working": "Mengompres…",
+  "cancel": "Batal",
+  "original": "GIF asli",
+  "result": "GIF terkompresi",
+  "replay": "Putar ulang pratinjau",
+  "savings": "{percent} lebih kecil",
+  "noReduction": "Pengaturan ini tidak memperkecil GIF. Coba pengaturan lain.",
+  "download": "Unduh GIF",
+  "invalid": "Pilih berkas GIF yang valid.",
+  "error": "GIF ini tidak dapat dikompres. Coba berkas lain."
+}

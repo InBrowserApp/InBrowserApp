@@ -1,0 +1,23 @@
+{
+  "chooseFile": "选择 GIF",
+  "changeFile": "更换 GIF",
+  "dropHint": "或将 GIF 拖到此处",
+  "method": "压缩方式",
+  "lossless": "无损",
+  "balanced": "均衡",
+  "smaller": "更小体积",
+  "losslessHelp": "保留原有颜色，优化相邻帧中的重复区域。",
+  "balancedHelp": "使用最多 128 种颜色，缩小文件体积。",
+  "smallerHelp": "使用最多 64 种颜色，进一步缩小文件。渐变可能会显得不够平滑。",
+  "compress": "压缩 GIF",
+  "working": "正在压缩…",
+  "cancel": "取消",
+  "original": "原始 GIF",
+  "result": "压缩后的 GIF",
+  "replay": "重新播放预览",
+  "savings": "体积缩小 {percent}",
+  "noReduction": "当前设置没有缩小 GIF。请试试其他设置。",
+  "download": "下载 GIF",
+  "invalid": "请选择有效的 GIF 文件。",
+  "error": "无法压缩此 GIF。请试试其他文件。"
+}

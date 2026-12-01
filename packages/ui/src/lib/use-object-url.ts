@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react"
 
-function useObjectUrl(blob: Blob | null) {
+function useObjectUrl(blob: Blob | null, revision?: number) {
   const [url, setUrl] = useState<string | null>(null)
 
   useEffect(() => {
@@ -15,7 +15,7 @@ function useObjectUrl(blob: Blob | null) {
     return () => {
       URL.revokeObjectURL(objectUrl)
     }
-  }, [blob])
+  }, [blob, revision])
 
   return url
 }

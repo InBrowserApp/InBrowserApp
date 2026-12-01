@@ -1,0 +1,23 @@
+{
+  "chooseFile": "GIF を選ぶ",
+  "changeFile": "GIF を変更",
+  "dropHint": "またはここに GIF をドロップ",
+  "method": "圧縮方式",
+  "lossless": "可逆",
+  "balanced": "バランス",
+  "smaller": "容量優先",
+  "losslessHelp": "元の色を保ち、フレーム間で変化しない部分のデータを減らします。",
+  "balancedHelp": "色数を最大 128 色に抑えて、ファイルサイズを減らします。",
+  "smallerHelp": "最大 64 色に抑え、さらに容量を減らします。グラデーションに段差が出ることがあります。",
+  "compress": "GIF を圧縮",
+  "working": "圧縮しています…",
+  "cancel": "キャンセル",
+  "original": "元の GIF",
+  "result": "圧縮後の GIF",
+  "replay": "プレビューを再生し直す",
+  "savings": "{percent} 削減",
+  "noReduction": "この設定では GIF の容量が減りませんでした。別の設定をお試しください。",
+  "download": "GIF をダウンロード",
+  "invalid": "有効な GIF ファイルを選択してください。",
+  "error": "この GIF を圧縮できませんでした。別のファイルをお試しください。"
+}
