@@ -1,0 +1,4 @@
+{
+  "name": "应用图标生成器（iOS 和 Android）",
+  "description": "将 PNG、JPG 或 WebP 生成 iOS 的 Xcode 图标集、Android 自适应和旧版启动器图标，以及 512 像素的 Google Play 图标。可预览图标并下载 ZIP。"
+}

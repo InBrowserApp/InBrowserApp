@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Choose an image",
+  "replaceImage": "Replace image",
+  "dropImage": "Or drop an image here",
+  "reading": "Opening image…",
+  "readError": "Could not open this file. Choose a still PNG, JPG, or WebP.",
+  "background": "Background color",
+  "pickBackground": "Pick a background color",
+  "invalidColor": "Enter a six-digit HEX color, such as #FFFFFF.",
+  "artworkSize": "Artwork size",
+  "preview": "Icon previews",
+  "ios": "iOS home screen",
+  "androidRounded": "Android rounded",
+  "androidCircle": "Android circle",
+  "playStore": "Google Play",
+  "download": "Download ZIP",
+  "exporting": "Creating icons…",
+  "exportError": "Could not create the icon ZIP. Try again."
+}

@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Görüntü seç",
+  "replaceImage": "Görüntüyü değiştir",
+  "dropImage": "Ya da görüntüyü buraya bırakın",
+  "reading": "Görüntü açılıyor…",
+  "readError": "Bu dosya açılamadı. Durağan bir PNG, JPG veya WebP seçin.",
+  "background": "Arka plan rengi",
+  "pickBackground": "Arka plan rengi seç",
+  "invalidColor": "#FFFFFF gibi altı basamaklı bir HEX renk kodu girin.",
+  "artworkSize": "Görsel boyutu",
+  "preview": "Simge önizlemeleri",
+  "ios": "iOS ana ekranı",
+  "androidRounded": "Android yuvarlak köşeli",
+  "androidCircle": "Android dairesel",
+  "playStore": "Google Play",
+  "download": "ZIP indir",
+  "exporting": "Simgeler oluşturuluyor…",
+  "exportError": "Simge ZIP dosyası oluşturulamadı. Yeniden deneyin."
+}

@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Afbeelding kiezen",
+  "replaceImage": "Afbeelding vervangen",
+  "dropImage": "Of sleep hier een afbeelding naartoe",
+  "reading": "Afbeelding openen…",
+  "readError": "Het bestand kon niet worden geopend. Kies een PNG, JPG of WebP zonder animatie.",
+  "background": "Achtergrondkleur",
+  "pickBackground": "Achtergrondkleur kiezen",
+  "invalidColor": "Voer een HEX-kleur met zes tekens in, zoals #FFFFFF.",
+  "artworkSize": "Afbeeldingsgrootte",
+  "preview": "Voorbeelden van pictogrammen",
+  "ios": "Beginscherm van iOS",
+  "androidRounded": "Android met afgeronde hoeken",
+  "androidCircle": "Rond Android-pictogram",
+  "playStore": "Google Play",
+  "download": "ZIP downloaden",
+  "exporting": "Pictogrammen maken…",
+  "exportError": "De ZIP met pictogrammen kon niet worden gemaakt. Probeer het opnieuw."
+}

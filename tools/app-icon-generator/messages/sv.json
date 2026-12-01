@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Välj en bild",
+  "replaceImage": "Byt bild",
+  "dropImage": "Eller släpp en bild här",
+  "reading": "Öppnar bilden…",
+  "readError": "Det gick inte att öppna filen. Välj en PNG-, JPG- eller WebP-bild utan animering.",
+  "background": "Bakgrundsfärg",
+  "pickBackground": "Välj bakgrundsfärg",
+  "invalidColor": "Ange en sexsiffrig HEX-färg, till exempel #FFFFFF.",
+  "artworkSize": "Bildstorlek",
+  "preview": "Förhandsgranskning av ikoner",
+  "ios": "Hemskärm i iOS",
+  "androidRounded": "Android med rundade hörn",
+  "androidCircle": "Rund Android-ikon",
+  "playStore": "Google Play",
+  "download": "Ladda ned ZIP",
+  "exporting": "Skapar ikoner…",
+  "exportError": "Det gick inte att skapa ZIP-filen med ikoner. Försök igen."
+}

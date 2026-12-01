@@ -1,0 +1,19 @@
+{
+  "chooseImage": "이미지 선택",
+  "replaceImage": "이미지 교체",
+  "dropImage": "또는 여기에 이미지 끌어다 놓기",
+  "reading": "이미지를 여는 중…",
+  "readError": "이 파일을 열 수 없습니다. PNG, JPG, WebP 정지 이미지를 선택하세요.",
+  "background": "배경색",
+  "pickBackground": "배경색 선택",
+  "invalidColor": "#FFFFFF처럼 6자리 HEX 색상 코드를 입력하세요.",
+  "artworkSize": "그림 크기",
+  "preview": "아이콘 미리보기",
+  "ios": "iOS 홈 화면",
+  "androidRounded": "Android 둥근 모서리",
+  "androidCircle": "Android 원형",
+  "playStore": "Google Play",
+  "download": "ZIP 다운로드",
+  "exporting": "아이콘을 만드는 중…",
+  "exportError": "아이콘 ZIP을 만들 수 없습니다. 다시 시도하세요."
+}

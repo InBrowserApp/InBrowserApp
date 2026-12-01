@@ -1,0 +1,4 @@
+{
+  "name": "Generador de iconos de aplicaciones para iOS y Android",
+  "description": "Genera iconos de iOS para Xcode, iconos de Android adaptativos y clásicos, y un icono de 512 px para Google Play desde PNG, JPG o WebP. Previsualiza y descarga el ZIP."
+}

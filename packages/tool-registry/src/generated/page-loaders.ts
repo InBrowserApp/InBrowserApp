@@ -40,6 +40,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "apng-to-animated-webp-converter": () =>
     import("@tool/apng-to-animated-webp-converter/page"),
   "apng-to-gif-converter": () => import("@tool/apng-to-gif-converter/page"),
+  "app-icon-generator": () => import("@tool/app-icon-generator/page"),
   "archive-viewer": () => import("@tool/archive-viewer/page"),
   "argon2-hash-password": () => import("@tool/argon2-hash-password/page"),
   "argon2-hash-password-verifier": () =>

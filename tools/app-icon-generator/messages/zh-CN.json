@@ -1,0 +1,19 @@
+{
+  "chooseImage": "选择图片",
+  "replaceImage": "更换图片",
+  "dropImage": "或将图片拖放到这里",
+  "reading": "正在打开图片…",
+  "readError": "无法打开此文件。请选择静态 PNG、JPG 或 WebP。",
+  "background": "背景色",
+  "pickBackground": "选择背景色",
+  "invalidColor": "请输入六位 HEX 颜色值，例如 #FFFFFF。",
+  "artworkSize": "图案大小",
+  "preview": "图标预览",
+  "ios": "iOS 主屏幕图标",
+  "androidRounded": "Android 圆角图标",
+  "androidCircle": "Android 圆形图标",
+  "playStore": "Google Play",
+  "download": "下载 ZIP",
+  "exporting": "正在生成图标…",
+  "exportError": "无法生成图标 ZIP。请重试。"
+}

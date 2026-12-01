@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Chọn ảnh",
+  "replaceImage": "Đổi ảnh",
+  "dropImage": "Hoặc thả ảnh vào đây",
+  "reading": "Đang mở ảnh…",
+  "readError": "Không mở được tệp này. Hãy chọn ảnh tĩnh PNG, JPG hoặc WebP.",
+  "background": "Màu nền",
+  "pickBackground": "Chọn màu nền",
+  "invalidColor": "Nhập mã màu HEX gồm sáu ký tự, chẳng hạn #FFFFFF.",
+  "artworkSize": "Kích thước hình chính",
+  "preview": "Xem trước biểu tượng",
+  "ios": "Màn hình chính iOS",
+  "androidRounded": "Android bo góc",
+  "androidCircle": "Android hình tròn",
+  "playStore": "Google Play",
+  "download": "Tải ZIP",
+  "exporting": "Đang tạo biểu tượng…",
+  "exportError": "Không tạo được tệp ZIP chứa biểu tượng. Hãy thử lại."
+}

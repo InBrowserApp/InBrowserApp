@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Bild auswählen",
+  "replaceImage": "Bild ersetzen",
+  "dropImage": "Oder ziehe ein Bild hierher",
+  "reading": "Bild wird geöffnet…",
+  "readError": "Die Datei konnte nicht geöffnet werden. Wähle ein statisches Bild im PNG-, JPG- oder WebP-Format.",
+  "background": "Hintergrundfarbe",
+  "pickBackground": "Hintergrundfarbe auswählen",
+  "invalidColor": "Gib einen sechsstelligen HEX-Farbwert wie #FFFFFF ein.",
+  "artworkSize": "Motivgröße",
+  "preview": "Icon-Vorschauen",
+  "ios": "iOS-Home-Bildschirm",
+  "androidRounded": "Android abgerundet",
+  "androidCircle": "Android rund",
+  "playStore": "Google Play",
+  "download": "ZIP herunterladen",
+  "exporting": "Icons werden erstellt…",
+  "exportError": "Die ZIP-Datei mit den Icons konnte nicht erstellt werden. Versuche es erneut."
+}

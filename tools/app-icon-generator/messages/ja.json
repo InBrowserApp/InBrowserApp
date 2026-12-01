@@ -1,0 +1,19 @@
+{
+  "chooseImage": "画像を選択",
+  "replaceImage": "画像を差し替え",
+  "dropImage": "または画像をここにドロップ",
+  "reading": "画像を開いています…",
+  "readError": "このファイルを開けませんでした。PNG、JPG、WebP の静止画を選んでください。",
+  "background": "背景色",
+  "pickBackground": "背景色を選択",
+  "invalidColor": "#FFFFFF のように 6 桁の HEX カラーコードを入力してください。",
+  "artworkSize": "絵柄の大きさ",
+  "preview": "アイコンのプレビュー",
+  "ios": "iOS ホーム画面",
+  "androidRounded": "Android 角丸",
+  "androidCircle": "Android 円形",
+  "playStore": "Google Play",
+  "download": "ZIP をダウンロード",
+  "exporting": "アイコンを作成しています…",
+  "exportError": "アイコンの ZIP を作成できませんでした。もう一度お試しください。"
+}

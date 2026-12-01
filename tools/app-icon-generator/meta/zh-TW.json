@@ -1,0 +1,4 @@
+{
+  "name": "App 圖示產生器（iOS 和 Android）",
+  "description": "將 PNG、JPG 或 WebP 製成 iOS 的 Xcode 圖示集、Android 自動調整圖示和舊版啟動器圖示，以及 512 像素的 Google Play 圖示。可預覽圖示並下載 ZIP。"
+}
