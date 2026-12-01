@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "Chemische Gleichungen ausgleichen",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "Editor für chemische Formeln und Reaktionsgleichungen",
     slug: "chemical-equation-editor",

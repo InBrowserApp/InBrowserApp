@@ -29,6 +29,17 @@ export default function ChemicalEquationEditor({
   const [renderer, setRenderer] = useState<Renderer>({ status: "loading" })
 
   useEffect(() => {
+    const equation = new URLSearchParams(window.location.hash.slice(1)).get(
+      "equation"
+    )
+    const field = editor.current
+    if (equation && field && field.value === initialSource) {
+      field.value = equation
+      setSource(equation)
+    }
+  }, [])
+
+  useEffect(() => {
     let mounted = true
     void import("./core/render").then(
       ({ renderChemistry }) => {

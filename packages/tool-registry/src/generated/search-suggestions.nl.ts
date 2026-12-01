@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "Reactievergelijkingen kloppend maken",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "Editor voor chemische formules en vergelijkingen",
     slug: "chemical-equation-editor",

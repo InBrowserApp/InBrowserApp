@@ -1,0 +1,18 @@
+{
+  "input": "Równanie chemiczne",
+  "example": "Załaduj przykład",
+  "result": "Zbilansowane równanie",
+  "atoms": "Liczba atomów",
+  "element": "Pierwiastek",
+  "before": "Przed",
+  "after": "Po",
+  "sides": "Substraty / produkty",
+  "empty": "Wprowadź równanie, aby je zbilansować.",
+  "invalid": "Sprawdź wzory i oddziel obie strony strzałką.",
+  "impossible": "Nie można zbilansować równania ze wszystkimi substancjami w podanej postaci.",
+  "ambiguous": "Równanie nie wyznacza jednoznacznego zestawu współczynników. Sprawdź, które substancje biorą udział w reakcji.",
+  "copy": "Skopiuj równanie",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "openEditor": "Otwórz w edytorze"
+}

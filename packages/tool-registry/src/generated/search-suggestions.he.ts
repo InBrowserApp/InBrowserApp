@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "איזון משוואות כימיות",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "עורך נוסחאות ומשוואות כימיות",
     slug: "chemical-equation-editor",

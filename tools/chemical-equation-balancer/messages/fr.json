@@ -1,0 +1,18 @@
+{
+  "input": "Équation chimique",
+  "example": "Charger un exemple",
+  "result": "Équation équilibrée",
+  "atoms": "Nombre d’atomes",
+  "element": "Élément",
+  "before": "Avant",
+  "after": "Après",
+  "sides": "Réactifs / produits",
+  "empty": "Entrez une équation pour l’équilibrer.",
+  "invalid": "Vérifiez les formules et séparez les deux côtés avec une flèche.",
+  "impossible": "Cette équation ne peut pas être équilibrée avec toutes les espèces indiquées.",
+  "ambiguous": "L’équation ne permet pas de déterminer des coefficients uniques. Vérifiez les espèces présentes dans la réaction.",
+  "copy": "Copier l'équation",
+  "copied": "Copié",
+  "copyFailed": "Impossible de copier",
+  "openEditor": "Ouvrir dans l'éditeur"
+}

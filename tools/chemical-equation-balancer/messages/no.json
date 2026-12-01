@@ -1,0 +1,18 @@
+{
+  "input": "Reaksjonsligning",
+  "example": "Last inn eksempel",
+  "result": "Balansert reaksjonsligning",
+  "atoms": "Antall atomer",
+  "element": "Grunnstoff",
+  "before": "Før",
+  "after": "Etter",
+  "sides": "Reaktanter / produkter",
+  "empty": "Skriv inn en ligning for å balansere den.",
+  "invalid": "Kontroller formlene og skill de to sidene med en pil.",
+  "impossible": "Ligningen kan ikke balanseres med alle stoffene slik de er oppgitt.",
+  "ambiguous": "Ligningen gir ikke ett entydig sett med koeffisienter. Kontroller hvilke stoffer som inngår i reaksjonen.",
+  "copy": "Kopier ligningen",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "openEditor": "Åpne i redigeringsprogrammet"
+}

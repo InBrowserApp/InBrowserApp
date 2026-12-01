@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "化学反応式の係数合わせ",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "化学式・化学反応式エディタ",
     slug: "chemical-equation-editor",

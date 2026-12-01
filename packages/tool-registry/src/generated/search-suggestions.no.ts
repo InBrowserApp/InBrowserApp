@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "misc",
+    name: "Avstemme reaksjonslikninger",
+    slug: "chemical-equation-balancer",
+  },
+  {
     category: "text",
     name: "Redigering av kjemiske formler og reaksjonsligninger",
     slug: "chemical-equation-editor",
