@@ -1,0 +1,19 @@
+{
+  "selectImage": "Pilih imej",
+  "replaceImage": "Gantikan imej",
+  "dropImage": "Atau seret dan lepas imej di sini",
+  "tryExample": "Cuba imej contoh",
+  "exampleName": "Laluan berwarna.png",
+  "readingImage": "Membuka imej…",
+  "visionType": "Jenis penglihatan warna",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Keamatan simulasi",
+  "original": "Imej asal",
+  "simulated": "Hasil simulasi",
+  "download": "Muat turun PNG",
+  "exporting": "Mengeksport PNG…",
+  "readError": "Buka imej pegun dalam format PNG, JPG atau WebP.",
+  "exportError": "Imej tidak dapat dieksport. Cuba imej dengan dimensi yang lebih kecil."
+}

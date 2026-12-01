@@ -1,0 +1,19 @@
+{
+  "selectImage": "Välj en bild",
+  "replaceImage": "Byt bild",
+  "dropImage": "Eller dra en bild hit",
+  "tryExample": "Testa ett exempel",
+  "exampleName": "Färgade rutter.png",
+  "readingImage": "Öppnar bilden…",
+  "visionType": "Typ av färgseende",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Simuleringens styrka",
+  "original": "Original",
+  "simulated": "Simulering",
+  "download": "Ladda ner PNG",
+  "exporting": "Exporterar PNG…",
+  "readError": "Öppna en PNG-, JPG- eller WebP-bild utan animering.",
+  "exportError": "Det gick inte att exportera bilden. Prova en mindre bild."
+}

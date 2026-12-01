@@ -9846,6 +9846,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "color-blindness-simulator",
+    language: "ar",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "de",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "en",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "es",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "fr",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "he",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "hi",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "id",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "it",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "ja",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "ko",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "ms",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "nl",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "no",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "pl",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "pt",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "ru",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "sv",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "th",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "tr",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "vi",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "zh-CN",
+  },
+  {
+    slug: "color-blindness-simulator",
+    language: "zh-TW",
+  },
+  {
     slug: "color-contrast-checker",
     language: "ar",
   },

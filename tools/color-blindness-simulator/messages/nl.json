@@ -1,0 +1,19 @@
+{
+  "selectImage": "Kies een afbeelding",
+  "replaceImage": "Vervang afbeelding",
+  "dropImage": "Of sleep hier een afbeelding naartoe",
+  "tryExample": "Probeer een voorbeeld",
+  "exampleName": "Gekleurde routes.png",
+  "readingImage": "Afbeelding openen…",
+  "visionType": "Type kleurenzicht",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Simulatiesterkte",
+  "original": "Origineel",
+  "simulated": "Simulatie",
+  "download": "Download PNG",
+  "exporting": "PNG exporteren…",
+  "readError": "Open een PNG-, JPG- of WebP-afbeelding zonder animatie.",
+  "exportError": "De afbeelding kon niet worden geëxporteerd. Probeer een kleinere afbeelding."
+}

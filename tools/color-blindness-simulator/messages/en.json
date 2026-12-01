@@ -1,0 +1,19 @@
+{
+  "selectImage": "Choose an image",
+  "replaceImage": "Replace image",
+  "dropImage": "Or drop an image here",
+  "tryExample": "Try an example",
+  "exampleName": "Color routes.png",
+  "readingImage": "Opening image…",
+  "visionType": "Color vision type",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Simulation strength",
+  "original": "Original",
+  "simulated": "Simulation",
+  "download": "Download PNG",
+  "exporting": "Exporting PNG…",
+  "readError": "Open a still PNG, JPG, or WebP image.",
+  "exportError": "Could not export the image. Try a smaller image."
+}

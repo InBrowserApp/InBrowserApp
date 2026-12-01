@@ -1,0 +1,19 @@
+{
+  "selectImage": "Scegli un’immagine",
+  "replaceImage": "Sostituisci l’immagine",
+  "dropImage": "O trascina qui un’immagine",
+  "tryExample": "Prova un esempio",
+  "exampleName": "Percorsi colorati.png",
+  "readingImage": "Apertura dell’immagine…",
+  "visionType": "Tipo di daltonismo",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Intensità della simulazione",
+  "original": "Originale",
+  "simulated": "Simulazione",
+  "download": "Scarica PNG",
+  "exporting": "Esportazione del PNG…",
+  "readError": "Apri un’immagine PNG, JPG o WebP statica.",
+  "exportError": "Impossibile esportare l’immagine. Prova con un’immagine più piccola."
+}

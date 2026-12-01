@@ -1,0 +1,19 @@
+{
+  "selectImage": "इमेज चुनें",
+  "replaceImage": "इमेज बदलें",
+  "dropImage": "या इमेज यहाँ छोड़ें",
+  "tryExample": "उदाहरण आज़माएँ",
+  "exampleName": "रंगीन रास्ते.png",
+  "readingImage": "इमेज खोली जा रही है…",
+  "visionType": "रंग दृष्टि का प्रकार",
+  "protan": "प्रोटान (P)",
+  "deutan": "ड्यूटान (D)",
+  "tritan": "ट्राइटान (T)",
+  "strength": "सिमुलेशन की तीव्रता",
+  "original": "मूल इमेज",
+  "simulated": "सिमुलेशन",
+  "download": "PNG डाउनलोड करें",
+  "exporting": "PNG एक्सपोर्ट हो रही है…",
+  "readError": "बिना ऐनिमेशन वाली PNG, JPG या WebP इमेज खोलें।",
+  "exportError": "इमेज एक्सपोर्ट नहीं हो सकी। छोटी इमेज आज़माएँ।"
+}

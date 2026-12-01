@@ -538,6 +538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "code-screenshot-generator",
   },
   {
+    category: "image",
+    name: "Simulador de daltonismo",
+    slug: "color-blindness-simulator",
+  },
+  {
     category: "web",
     name: "Verificador de Contraste de Cores",
     slug: "color-contrast-checker",

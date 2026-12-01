@@ -142,6 +142,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "code-minifier": () => import("@tool/code-minifier/page"),
   "code-screenshot-generator": () =>
     import("@tool/code-screenshot-generator/page"),
+  "color-blindness-simulator": () =>
+    import("@tool/color-blindness-simulator/page"),
   "color-contrast-checker": () => import("@tool/color-contrast-checker/page"),
   "color-converter": () => import("@tool/color-converter/page"),
   "color-picker": () => import("@tool/color-picker/page"),

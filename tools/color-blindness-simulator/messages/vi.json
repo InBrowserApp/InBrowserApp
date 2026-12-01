@@ -1,0 +1,19 @@
+{
+  "selectImage": "Chọn ảnh",
+  "replaceImage": "Thay ảnh",
+  "dropImage": "Hoặc thả ảnh vào đây",
+  "tryExample": "Thử ảnh mẫu",
+  "exampleName": "Các tuyến đường theo màu.png",
+  "readingImage": "Đang mở ảnh…",
+  "visionType": "Dạng rối loạn sắc giác",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Cường độ mô phỏng",
+  "original": "Ảnh gốc",
+  "simulated": "Ảnh mô phỏng",
+  "download": "Tải PNG",
+  "exporting": "Đang xuất PNG…",
+  "readError": "Hãy mở một ảnh tĩnh định dạng PNG, JPG hoặc WebP.",
+  "exportError": "Không thể xuất ảnh. Hãy thử ảnh có kích thước nhỏ hơn."
+}

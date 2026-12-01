@@ -1,0 +1,19 @@
+{
+  "selectImage": "Elegir una imagen",
+  "replaceImage": "Reemplazar la imagen",
+  "dropImage": "O arrastra una imagen aquí",
+  "tryExample": "Probar un ejemplo",
+  "exampleName": "Rutas de colores.png",
+  "readingImage": "Abriendo la imagen…",
+  "visionType": "Tipo de daltonismo",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Intensidad de la simulación",
+  "original": "Original",
+  "simulated": "Simulación",
+  "download": "Descargar PNG",
+  "exporting": "Exportando PNG…",
+  "readError": "Abre una imagen PNG, JPG o WebP sin animación.",
+  "exportError": "No se pudo exportar la imagen. Prueba con una imagen más pequeña."
+}

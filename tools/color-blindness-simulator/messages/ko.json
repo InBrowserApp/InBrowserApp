@@ -1,0 +1,19 @@
+{
+  "selectImage": "이미지 선택",
+  "replaceImage": "이미지 바꾸기",
+  "dropImage": "또는 여기에 이미지를 끌어다 놓으세요",
+  "tryExample": "예제 사용해 보기",
+  "exampleName": "색으로 구분한 경로.png",
+  "readingImage": "이미지를 여는 중…",
+  "visionType": "색각 유형",
+  "protan": "1형 색각 이상(P형)",
+  "deutan": "2형 색각 이상(D형)",
+  "tritan": "3형 색각 이상(T형)",
+  "strength": "시뮬레이션 강도",
+  "original": "원본",
+  "simulated": "시뮬레이션 결과",
+  "download": "PNG 다운로드",
+  "exporting": "PNG를 내보내는 중…",
+  "readError": "PNG, JPG, WebP 형식의 정지 이미지를 열어 주세요.",
+  "exportError": "이미지를 내보낼 수 없습니다. 더 작은 이미지를 사용해 보세요."
+}

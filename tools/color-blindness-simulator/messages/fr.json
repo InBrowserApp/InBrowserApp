@@ -1,0 +1,19 @@
+{
+  "selectImage": "Choisir une image",
+  "replaceImage": "Remplacer l’image",
+  "dropImage": "Ou déposez une image ici",
+  "tryExample": "Essayer un exemple",
+  "exampleName": "Itinéraires colorés.png",
+  "readingImage": "Ouverture de l’image…",
+  "visionType": "Type de daltonisme",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Intensité de la simulation",
+  "original": "Original",
+  "simulated": "Simulation",
+  "download": "Télécharger le PNG",
+  "exporting": "Exportation du PNG…",
+  "readError": "Ouvrez une image PNG, JPG ou WebP fixe.",
+  "exportError": "Impossible d’exporter l’image. Essayez une image plus petite."
+}

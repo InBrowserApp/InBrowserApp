@@ -1,0 +1,4 @@
+{
+  "name": "Simulador de daltonismo",
+  "description": "Simula deficiencias de la visión del color en imágenes PNG, JPG o WebP. Compara los tipos Protan, Deutan y Tritan, ajusta la intensidad y descarga un PNG."
+}

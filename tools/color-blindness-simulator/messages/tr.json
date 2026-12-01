@@ -1,0 +1,19 @@
+{
+  "selectImage": "Görsel seç",
+  "replaceImage": "Görseli değiştir",
+  "dropImage": "Veya görseli buraya bırak",
+  "tryExample": "Örnek dene",
+  "exampleName": "Renkli rotalar.png",
+  "readingImage": "Görsel açılıyor…",
+  "visionType": "Renk görme türü",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Simülasyon düzeyi",
+  "original": "Orijinal",
+  "simulated": "Simülasyon",
+  "download": "PNG indir",
+  "exporting": "PNG dışa aktarılıyor…",
+  "readError": "Hareketsiz bir PNG, JPG veya WebP görseli açın.",
+  "exportError": "Görsel dışa aktarılamadı. Daha küçük bir görsel deneyin."
+}
