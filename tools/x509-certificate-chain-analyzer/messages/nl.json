@@ -16,6 +16,7 @@
   "future": "Nog niet geldig",
   "linked": "Handtekening komt overeen met het volgende certificaat",
   "selfSigned": "Zelfondertekend certificaat",
+  "selfSignatureMismatch": "Controle van de zelfondertekening mislukt. Zoek naar een oudere uitgeverssleutel met dezelfde naam.",
   "missing": "Uitgever staat buiten deze bundel",
   "nameMismatch": "Naam van de uitgever wijkt af van die in het volgende certificaat",
   "signatureMismatch": "Verificatie van de handtekening mislukt",

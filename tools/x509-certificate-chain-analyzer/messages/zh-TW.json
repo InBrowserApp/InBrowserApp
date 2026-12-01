@@ -16,6 +16,7 @@
   "future": "尚未生效",
   "linked": "簽章與下一張憑證相符",
   "selfSigned": "自簽憑證",
+  "selfSignatureMismatch": "自簽章驗證失敗。請檢查是否有同名的舊簽發者金鑰。",
   "missing": "簽發者不在此憑證組合中",
   "nameMismatch": "簽發者名稱與下一張憑證不符",
   "signatureMismatch": "簽章驗證失敗",

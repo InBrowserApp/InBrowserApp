@@ -16,6 +16,7 @@
   "future": "Geçerlilik süresi henüz başlamadı",
   "linked": "İmza sonraki sertifikayla doğrulandı",
   "selfSigned": "Kendinden imzalı sertifika",
+  "selfSignatureMismatch": "İmza sertifikanın kendi anahtarıyla doğrulanamadı. Aynı düzenleyen adına ait daha eski bir anahtar olup olmadığını kontrol edin.",
   "missing": "Düzenleyenin sertifikası pakette yok",
   "nameMismatch": "Düzenleyen adı, sonraki sertifikanın konu adıyla eşleşmiyor",
   "signatureMismatch": "İmza doğrulanamadı",

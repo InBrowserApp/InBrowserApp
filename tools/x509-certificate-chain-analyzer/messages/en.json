@@ -16,6 +16,7 @@
   "future": "Validity starts later",
   "linked": "Signature matches the next certificate",
   "selfSigned": "Self-signed certificate",
+  "selfSignatureMismatch": "Self-signature failed. Check for an older issuer key with the same name.",
   "missing": "Issuer is outside this bundle",
   "nameMismatch": "Issuer name differs from the next certificate",
   "signatureMismatch": "Signature verification failed",

@@ -16,6 +16,7 @@
   "future": "Tempoh sah belum bermula",
   "linked": "Tandatangan disahkan dengan sijil seterusnya",
   "selfSigned": "Sijil ditandatangani sendiri",
+  "selfSignatureMismatch": "Pengesahan dengan kunci sijil itu sendiri gagal. Semak sama ada terdapat kunci lama daripada pengeluar dengan nama yang sama.",
   "missing": "Sijil pengeluar tiada dalam himpunan ini",
   "nameMismatch": "Nama pengeluar berbeza daripada nama dalam sijil seterusnya",
   "signatureMismatch": "Pengesahan tandatangan gagal",

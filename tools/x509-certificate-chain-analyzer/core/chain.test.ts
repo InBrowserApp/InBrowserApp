@@ -4,6 +4,7 @@ import { webcrypto } from "node:crypto"
 
 import {
   BasicConstraintsExtension,
+  type JsonNameParams,
   KeyUsageFlags,
   KeyUsagesExtension,
   X509Certificate,
@@ -133,4 +134,96 @@ test("rejects incomplete or malformed certificate blocks instead of skipping the
   await expect(
     inspectChain("-----BEGIN CERTIFICATE-----\nYQ==\n-----END CERTIFICATE-----")
   ).rejects.toThrow(/ASN|buffer|encode|length|sequence|data/i)
+})
+
+test("normalizes textual name differences and preserves the RDN sequence", async () => {
+  const signingAlgorithm = {
+    name: "ECDSA",
+    namedCurve: "P-256",
+    hash: "SHA-256",
+  }
+  const issuerKeys = await crypto.subtle.generateKey(signingAlgorithm, true, [
+    "sign",
+    "verify",
+  ])
+  const leafKeys = await crypto.subtle.generateKey(signingAlgorithm, true, [
+    "sign",
+    "verify",
+  ])
+  const signingKey = issuerKeys.privateKey
+  const name = [{ CN: ["Certificate Authority"], OU: ["Cert Team"] }]
+  const options = {
+    signingAlgorithm,
+    notBefore: new Date("2020-01-01T00:00:00Z"),
+    notAfter: new Date("2040-01-01T00:00:00Z"),
+  }
+  const matchingIssuer: JsonNameParams = [
+    { OU: ["  cert   TEAM  "], CN: ["certificate authority"] },
+  ]
+  const separateRdns: JsonNameParams = [
+    { OU: ["Cert Team"] },
+    { CN: ["Certificate Authority"] },
+  ]
+  const certificate = await X509CertificateGenerator.createSelfSigned({
+    ...options,
+    name,
+    keys: issuerKeys,
+    extensions: [new BasicConstraintsExtension(true, 0, true)],
+  })
+  for (const [dn, link] of [
+    [matchingIssuer, "linked"],
+    [separateRdns, "nameMismatch"],
+  ] as const) {
+    const child = await X509CertificateGenerator.create({
+      ...options,
+      subject: "CN=www.example.com",
+      issuer: [...dn],
+      publicKey: leafKeys.publicKey,
+      signingKey,
+    })
+    const result = await inspectChain(
+      [child.toString("pem"), certificate.toString("pem")].join("\n"),
+      active
+    )
+    expect(result[0]?.link).toBe(link)
+  }
+})
+
+test("distinguishes a self-issued rollover certificate from one signed with its own key", async () => {
+  const algorithm = { name: "ECDSA", namedCurve: "P-256", hash: "SHA-256" }
+  const oldKeys = await crypto.subtle.generateKey(algorithm, true, [
+    "sign",
+    "verify",
+  ])
+  const newKeys = await crypto.subtle.generateKey(algorithm, true, [
+    "sign",
+    "verify",
+  ])
+  const name = "CN=Rotating Example CA"
+  const options = {
+    signingAlgorithm: algorithm,
+    notBefore: new Date("2020-01-01T00:00:00Z"),
+    notAfter: new Date("2040-01-01T00:00:00Z"),
+    extensions: [new BasicConstraintsExtension(true)],
+  }
+  const original = await X509CertificateGenerator.createSelfSigned({
+    ...options,
+    name,
+    keys: oldKeys,
+  })
+  const rotated = await X509CertificateGenerator.create({
+    ...options,
+    subject: name,
+    issuer: name,
+    publicKey: newKeys.publicKey,
+    signingKey: oldKeys.privateKey,
+  })
+  expect((await inspectChain(rotated.toString("pem"), active))[0]?.link).toBe(
+    "selfSignatureMismatch"
+  )
+  const bundle = [rotated.toString("pem"), original.toString("pem")].join("\n")
+  expect((await inspectChain(bundle, active)).map(({ link }) => link)).toEqual([
+    "linked",
+    "selfSigned",
+  ])
 })

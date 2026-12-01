@@ -16,6 +16,7 @@
   "future": "有効期間の開始前",
   "linked": "署名は次の証明書と一致",
   "selfSigned": "自己署名証明書",
+  "selfSignatureMismatch": "自己署名の検証に失敗しました。同じ名前の古い発行者の鍵がないか確認してください。",
   "missing": "発行者はこのバンドルの外にあります",
   "nameMismatch": "発行者名が次の証明書と一致しません",
   "signatureMismatch": "署名の検証に失敗しました",

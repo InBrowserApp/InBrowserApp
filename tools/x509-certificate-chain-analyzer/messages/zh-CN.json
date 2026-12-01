@@ -16,6 +16,7 @@
   "future": "尚未生效",
   "linked": "签名与下一个证书匹配",
   "selfSigned": "自签名证书",
+  "selfSignatureMismatch": "自签名验证失败。请检查是否存在同名的旧颁发者密钥。",
   "missing": "颁发者不在此证书包中",
   "nameMismatch": "颁发者名称与下一个证书不符",
   "signatureMismatch": "签名验证失败",

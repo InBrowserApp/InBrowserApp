@@ -16,6 +16,7 @@
   "future": "Aún no es válido",
   "linked": "Firma verificada con el certificado siguiente",
   "selfSigned": "Certificado autofirmado",
+  "selfSignatureMismatch": "Falló la verificación de la autofirma. Comprueba si hay una clave anterior de un emisor con el mismo nombre.",
   "missing": "El emisor no está en este conjunto",
   "nameMismatch": "El nombre del emisor no coincide con el del certificado siguiente",
   "signatureMismatch": "No se pudo verificar la firma",

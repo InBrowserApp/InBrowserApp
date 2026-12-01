@@ -4,6 +4,7 @@ import {
   BasicConstraintsExtension,
   KeyUsageFlags,
   KeyUsagesExtension,
+  type Name,
   X509Certificate,
 } from "@peculiar/x509"
 
@@ -11,11 +12,28 @@ type SignatureCheck = "linked" | "signatureMismatch" | "unavailable"
 type LinkCheck =
   | SignatureCheck
   | "selfSigned"
+  | "selfSignatureMismatch"
   | "missing"
   | "nameMismatch"
   | "issuerNotCa"
   | "issuerKeyUsage"
   | "issuerPathLength"
+
+function comparableName(name: Name) {
+  // Preserve RDN sequence. Attribute order within a single RDN is insignificant.
+  return JSON.stringify(
+    name.toJSON().map((rdn) =>
+      Object.keys(rdn)
+        .sort()
+        .map((attribute) => [
+          attribute,
+          rdn[attribute]!.map((value) =>
+            value.normalize("NFKC").trim().replace(/\s+/gu, " ").toLowerCase()
+          ).sort(),
+        ])
+    )
+  )
+}
 
 async function checkSignature(
   certificate: X509Certificate,
@@ -35,15 +53,21 @@ async function checkSignature(
 async function checkLink(
   certificate: X509Certificate,
   next: X509Certificate | undefined,
-  intermediatesBelow: number
+  intermediatesBelow: number,
+  selfIssued: boolean
 ): Promise<LinkCheck> {
   if (!next) {
-    if (certificate.issuer !== certificate.subject) return "missing"
+    if (!selfIssued) return "missing"
     const self = await checkSignature(certificate, certificate)
-    return self === "linked" ? "selfSigned" : self
+    if (self === "linked") return "selfSigned"
+    return self === "signatureMismatch" ? "selfSignatureMismatch" : self
   }
 
-  if (certificate.issuer !== next.subject) return "nameMismatch"
+  if (
+    comparableName(certificate.issuerName) !== comparableName(next.subjectName)
+  ) {
+    return "nameMismatch"
+  }
   const constraints = next.getExtension(BasicConstraintsExtension)
   if (!constraints?.ca) return "issuerNotCa"
   const keyUsage = next.getExtension(KeyUsagesExtension)
@@ -75,9 +99,12 @@ export async function inspectChain(input: string, now = new Date()) {
   const checks = []
   for (const [index, certificate] of certificates.entries()) {
     const { subject, issuer, notBefore, notAfter } = certificate
+    const selfIssued =
+      comparableName(certificate.subjectName) ===
+      comparableName(certificate.issuerName)
     if (
       index > 0 &&
-      subject !== issuer &&
+      !selfIssued &&
       certificate.getExtension(BasicConstraintsExtension)?.ca
     ) {
       intermediatesBelow++
@@ -87,7 +114,8 @@ export async function inspectChain(input: string, now = new Date()) {
     const link = await checkLink(
       certificate,
       certificates[index + 1],
-      intermediatesBelow
+      intermediatesBelow,
+      selfIssued
     )
     checks.push({
       subject,

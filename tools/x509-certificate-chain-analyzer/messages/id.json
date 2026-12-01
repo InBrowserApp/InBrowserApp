@@ -16,6 +16,7 @@
   "future": "Belum berlaku",
   "linked": "Tanda tangan terverifikasi dengan sertifikat berikutnya",
   "selfSigned": "Sertifikat bertanda tangan sendiri",
+  "selfSignatureMismatch": "Verifikasi dengan kunci sertifikat sendiri gagal. Periksa apakah ada kunci lama dari penerbit dengan nama yang sama.",
   "missing": "Sertifikat penerbit tidak ada dalam bundel ini",
   "nameMismatch": "Nama penerbit berbeda dari nama pada sertifikat berikutnya",
   "signatureMismatch": "Verifikasi tanda tangan gagal",

@@ -16,6 +16,7 @@
   "future": "Chưa có hiệu lực",
   "linked": "Chữ ký được xác minh bằng chứng chỉ tiếp theo",
   "selfSigned": "Chứng chỉ tự ký",
+  "selfSignatureMismatch": "Không xác minh được chữ ký bằng chính khóa của chứng chỉ. Hãy kiểm tra xem bên phát hành cùng tên có khóa cũ hơn không.",
   "missing": "Chứng chỉ của bên phát hành nằm ngoài bộ này",
   "nameMismatch": "Tên bên phát hành khác với tên trong chứng chỉ tiếp theo",
   "signatureMismatch": "Xác minh chữ ký thất bại",

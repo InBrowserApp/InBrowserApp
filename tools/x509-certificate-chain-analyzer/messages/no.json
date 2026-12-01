@@ -16,6 +16,7 @@
   "future": "Ennå ikke gyldig",
   "linked": "Signaturen samsvarer med neste sertifikat",
   "selfSigned": "Selvsignert sertifikat",
+  "selfSignatureMismatch": "Selvsignaturen kunne ikke verifiseres. Se etter en eldre utstedernøkkel med samme navn.",
   "missing": "Utstederen er ikke med i pakken",
   "nameMismatch": "Navnet på utstederen avviker fra neste sertifikat",
   "signatureMismatch": "Signaturkontrollen mislyktes",

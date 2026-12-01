@@ -16,6 +16,7 @@
   "future": "Jeszcze nieważny",
   "linked": "Podpis pasuje do następnego certyfikatu",
   "selfSigned": "Certyfikat z podpisem własnym",
+  "selfSignatureMismatch": "Nie udało się zweryfikować podpisu własnego. Sprawdź, czy wystawca o tej samej nazwie używał wcześniej innego klucza.",
   "missing": "Wystawcy nie ma w tym pakiecie",
   "nameMismatch": "Nazwa wystawcy nie zgadza się z nazwą w następnym certyfikacie",
   "signatureMismatch": "Weryfikacja podpisu nie powiodła się",

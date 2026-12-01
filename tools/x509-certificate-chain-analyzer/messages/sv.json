@@ -16,6 +16,7 @@
   "future": "Ännu inte giltigt",
   "linked": "Signaturen stämmer med nästa certifikat",
   "selfSigned": "Självsignerat certifikat",
+  "selfSignatureMismatch": "Självsignaturen kunde inte verifieras. Kontrollera om det finns en äldre utfärdarnyckel med samma namn.",
   "missing": "Utfärdaren finns utanför paketet",
   "nameMismatch": "Utfärdarens namn stämmer inte med nästa certifikat",
   "signatureMismatch": "Signaturkontrollen misslyckades",

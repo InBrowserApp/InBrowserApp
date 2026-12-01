@@ -16,6 +16,7 @@
   "future": "아직 유효하지 않음",
   "linked": "서명이 다음 인증서와 일치함",
   "selfSigned": "자체 서명 인증서",
+  "selfSignatureMismatch": "자체 서명 확인에 실패했습니다. 같은 이름의 이전 발급자 키가 있는지 확인하세요.",
   "missing": "발급자가 이 묶음에 없음",
   "nameMismatch": "발급자 이름이 다음 인증서와 다름",
   "signatureMismatch": "서명 확인 실패",

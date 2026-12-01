@@ -191,29 +191,24 @@ function ChainResults({
                   <div className="sm:col-span-2">
                     <dt className="text-muted-foreground">{messages.issuer}</dt>
                     <dd className="[overflow-wrap:anywhere]">
-                      <bdi>{item.issuer || messages.unnamed}</bdi>
+                      <bdi>{item.issuer || "—"}</bdi>
                     </dd>
                   </div>
-                  <div>
-                    <dt className="text-muted-foreground">
-                      {messages.validFrom}
-                    </dt>
-                    <dd>
-                      <time dateTime={item.notBefore.toISOString()}>
-                        {format.format(item.notBefore)}
-                      </time>
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="text-muted-foreground">
-                      {messages.validUntil}
-                    </dt>
-                    <dd>
-                      <time dateTime={item.notAfter.toISOString()}>
-                        {format.format(item.notAfter)}
-                      </time>
-                    </dd>
-                  </div>
+                  {(
+                    [
+                      [messages.validFrom, item.notBefore],
+                      [messages.validUntil, item.notAfter],
+                    ] as const
+                  ).map(([label, date]) => (
+                    <div key={label}>
+                      <dt className="text-muted-foreground">{label}</dt>
+                      <dd>
+                        <time dateTime={date.toISOString()}>
+                          {format.format(date)}
+                        </time>
+                      </dd>
+                    </div>
+                  ))}
                 </dl>
                 <p className="border-t pt-3 text-sm font-medium">
                   {messages[item.link]}

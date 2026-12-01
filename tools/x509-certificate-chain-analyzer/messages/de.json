@@ -16,6 +16,7 @@
   "future": "Noch nicht gültig",
   "linked": "Signatur mit dem nächsten Zertifikat verifiziert",
   "selfSigned": "Selbstsigniertes Zertifikat",
+  "selfSignatureMismatch": "Selbstsignaturprüfung fehlgeschlagen. Prüfe, ob es einen älteren Schlüssel für denselben Ausstellernamen gibt.",
   "missing": "Aussteller fehlt in dieser Sammlung",
   "nameMismatch": "Ausstellername weicht vom Namen des nächsten Zertifikats ab",
   "signatureMismatch": "Signaturprüfung fehlgeschlagen",
