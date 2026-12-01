@@ -1,0 +1,4 @@
+{
+  "name": "GPX 与 KML 互转",
+  "description": "将 GPX 轨迹、路线和航点转换为适用于 Google 地球的 KML，或将 KML 点和路径转换为 GPX。打开文件或粘贴 XML，然后下载结果。"
+}

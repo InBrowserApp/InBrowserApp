@@ -24304,6 +24304,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gpx-kml-converter",
+    category: "geo",
+    icon: "arrow-left-right",
+    tags: [
+      "gpx",
+      "kml",
+      "converter",
+      "google-earth",
+      "gps",
+      "track",
+      "route",
+      "waypoint",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل بين GPX وKML",
+        description:
+          "حوّل المسارات المسجّلة والمخطّطة ونقاط المرور من GPX إلى KML لاستخدامها في Google Earth، أو حوّل النقاط والمسارات من KML إلى GPX. افتح ملفًا أو ألصق نص XML، ثم نزّل النتيجة.",
+      },
+      de: {
+        name: "GPX ↔ KML-Konverter",
+        description:
+          "Konvertiere GPX-Tracks, Routen und Wegpunkte in KML für Google Earth oder KML-Punkte und Pfade in GPX. Öffne eine Datei oder füge XML ein und lade das Ergebnis herunter.",
+      },
+      en: {
+        name: "GPX & KML Converter",
+        description:
+          "Convert GPX tracks, routes, and waypoints to KML for Google Earth, or convert KML points and paths to GPX. Open a file or paste XML, then download the result.",
+      },
+      es: {
+        name: "Convertidor GPX ↔ KML",
+        description:
+          "Convierte trayectos, rutas y puntos de paso GPX a KML para Google Earth, o pasa puntos y recorridos KML a GPX. Abre un archivo o pega el XML y descarga el resultado.",
+      },
+      fr: {
+        name: "Convertisseur GPX ↔ KML",
+        description:
+          "Convertissez les traces, itinéraires et points de cheminement GPX en KML pour Google Earth, ou les points et tracés KML en GPX. Ouvrez un fichier ou collez du XML, puis téléchargez le résultat.",
+      },
+      he: {
+        name: "ממיר GPX ↔ KML",
+        description:
+          "המירו מסלולים מוקלטים, מסלולים מתוכננים ונקודות ציון מ־GPX ל־KML לשימוש ב־Google Earth, או המירו נקודות ומסלולים מ־KML ל־GPX. פתחו קובץ או הדביקו טקסט XML, ואז הורידו את התוצאה.",
+      },
+      hi: {
+        name: "GPX ↔ KML कन्वर्टर",
+        description:
+          "GPX ट्रैक, मार्ग और वेपॉइंट Google Earth के लिए KML में बदलें या KML के बिंदु और पथ GPX में बदलें। फ़ाइल खोलें या XML पेस्ट करें, फिर नतीजा डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter GPX & KML",
+        description:
+          "Konversi jalur, rute, dan titik arah GPX ke KML untuk Google Earth, atau ubah titik dan lintasan KML menjadi GPX. Buka file atau tempel XML, lalu unduh hasilnya.",
+      },
+      it: {
+        name: "Convertitore GPX ↔ KML",
+        description:
+          "Converti tracce, percorsi e waypoint GPX in KML per Google Earth, oppure converti punti e tracciati KML in GPX. Apri un file o incolla il codice XML, poi scarica il risultato.",
+      },
+      ja: {
+        name: "GPX・KML変換",
+        description:
+          "GPXのトラック、ルート、ウェイポイントをGoogle Earth向けのKMLに変換したり、KMLのポイントやパスをGPXに変換したりできます。ファイルを開くかXMLを貼り付けて、結果をダウンロードします。",
+      },
+      ko: {
+        name: "GPX·KML 변환",
+        description:
+          "GPX 트랙, 경로 및 웨이포인트를 Google Earth용 KML로 변환하거나 KML 점과 경로를 GPX로 변환합니다. 파일을 열거나 XML을 붙여 넣은 후 결과를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar GPX & KML",
+        description:
+          "Tukar jejak, laluan dan titik laluan GPX kepada KML untuk Google Earth, atau tukar titik dan laluan KML kepada GPX. Buka fail atau tampal XML, kemudian muat turun hasilnya.",
+      },
+      nl: {
+        name: "GPX ↔ KML-converter",
+        description:
+          "Zet GPX-tracks, routes en waypoints om naar KML voor Google Earth, of zet KML-punten en -paden om naar GPX. Open een bestand of plak XML en download het resultaat.",
+      },
+      no: {
+        name: "GPX ↔ KML-omformer",
+        description:
+          "Konverter GPX-spor, ruter og veipunkter til KML for Google Earth, eller KML-punkter og linjer til GPX. Åpne en fil eller lim inn XML, og last ned resultatet.",
+      },
+      pl: {
+        name: "Konwerter GPX ↔ KML",
+        description:
+          "Konwertuj ślady, trasy i punkty trasy z GPX na KML do Google Earth lub przekształć punkty i linie KML w GPX. Otwórz plik lub wklej kod XML, a następnie pobierz wynik.",
+      },
+      pt: {
+        name: "Conversor GPX ↔ KML",
+        description:
+          "Converta trilhas, rotas e pontos de passagem GPX para KML no Google Earth, ou converta pontos e trajetos KML para GPX. Abra um arquivo ou cole o XML e baixe o resultado.",
+      },
+      ru: {
+        name: "Конвертер GPX ↔ KML",
+        description:
+          "Преобразуйте треки, маршруты и путевые точки GPX в KML для Google Earth или точки и линии KML в GPX. Откройте файл или вставьте XML, затем скачайте результат.",
+      },
+      sv: {
+        name: "GPX ↔ KML-konverterare",
+        description:
+          "Konvertera GPX-spår, rutter och waypoints till KML för Google Earth eller KML-punkter och linjer till GPX. Öppna en fil eller klistra in XML och ladda ned resultatet.",
+      },
+      th: {
+        name: "แปลง GPX และ KML",
+        description:
+          "แปลงแทร็ก เส้นทาง และเวย์พอยต์ GPX เป็น KML สำหรับ Google Earth หรือแปลงจุดและเส้นทาง KML เป็น GPX เปิดไฟล์หรือวาง XML แล้วดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "GPX ↔ KML Dönüştürücü",
+        description:
+          "GPX izlerini, rotalarını ve yol noktalarını Google Earth için KML’ye dönüştürün veya KML noktalarını ve çizgilerini GPX’e aktarın. Dosyayı açın ya da XML metnini yapıştırın, ardından sonucu indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi GPX và KML",
+        description:
+          "Chuyển hành trình, tuyến đường và điểm đánh dấu GPX sang KML cho Google Earth, hoặc chuyển điểm và đường dẫn KML sang GPX. Mở tệp hoặc dán XML rồi tải kết quả.",
+      },
+      "zh-CN": {
+        name: "GPX 与 KML 互转",
+        description:
+          "将 GPX 轨迹、路线和航点转换为适用于 Google 地球的 KML，或将 KML 点和路径转换为 GPX。打开文件或粘贴 XML，然后下载结果。",
+      },
+      "zh-TW": {
+        name: "GPX 與 KML 互轉",
+        description:
+          "將 GPX 航跡、路線和航點轉換為適用於 Google 地球的 KML，或將 KML 點和路徑轉換為 GPX。開啟檔案或貼上 XML，然後下載結果。",
+      },
+    },
+  },
+  {
     slug: "gpx-to-geojson-converter",
     category: "geo",
     secondaryCategories: ["json"],

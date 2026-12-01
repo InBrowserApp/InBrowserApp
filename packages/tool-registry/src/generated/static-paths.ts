@@ -17390,6 +17390,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gpx-kml-converter",
+    language: "ar",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "de",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "en",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "es",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "fr",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "he",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "hi",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "id",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "it",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "ja",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "ko",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "ms",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "nl",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "no",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "pl",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "pt",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "ru",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "sv",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "th",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "tr",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "vi",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "gpx-kml-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "gpx-to-geojson-converter",
     language: "ar",
   },

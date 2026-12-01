@@ -1,0 +1,4 @@
+{
+  "name": "GPX·KML 변환",
+  "description": "GPX 트랙, 경로 및 웨이포인트를 Google Earth용 KML로 변환하거나 KML 점과 경로를 GPX로 변환합니다. 파일을 열거나 XML을 붙여 넣은 후 결과를 다운로드하세요."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "GPX・KML変換",
+  "description": "GPXのトラック、ルート、ウェイポイントをGoogle Earth向けのKMLに変換したり、KMLのポイントやパスをGPXに変換したりできます。ファイルを開くかXMLを貼り付けて、結果をダウンロードします。"
+}

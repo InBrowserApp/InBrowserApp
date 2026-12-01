@@ -196,6 +196,7 @@
     "@tool/gltf-to-glb-converter": "workspace:*",
     "@tool/gltf-viewer": "workspace:*",
     "@tool/gpu-information": "workspace:*",
+    "@tool/gpx-kml-converter": "workspace:*",
     "@tool/gpx-to-geojson-converter": "workspace:*",
     "@tool/gpx-track-trimmer": "workspace:*",
     "@tool/gpx-viewer": "workspace:*",

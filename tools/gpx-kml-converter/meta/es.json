@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor GPX ↔ KML",
+  "description": "Convierte trayectos, rutas y puntos de paso GPX a KML para Google Earth, o pasa puntos y recorridos KML a GPX. Abre un archivo o pega el XML y descarga el resultado."
+}
