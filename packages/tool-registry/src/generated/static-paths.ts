@@ -14446,6 +14446,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dynamic-geometry",
+    language: "ar",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "de",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "en",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "es",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "fr",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "he",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "hi",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "id",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "it",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "ja",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "ko",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "ms",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "nl",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "no",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "pl",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "pt",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "ru",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "sv",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "th",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "tr",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "vi",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "zh-CN",
+  },
+  {
+    slug: "dynamic-geometry",
+    language: "zh-TW",
+  },
+  {
     slug: "ebook-text-html-export",
     language: "ar",
   },

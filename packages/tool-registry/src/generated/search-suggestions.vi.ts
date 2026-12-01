@@ -788,6 +788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dxf-viewer",
   },
   {
+    category: "misc",
+    name: "Bảng vẽ hình học",
+    slug: "dynamic-geometry",
+  },
+  {
     category: "ebook",
     name: "Trình chuyển đổi sách điện tử sang TXT / HTML",
     slug: "ebook-text-html-export",

@@ -788,6 +788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dxf-viewer",
   },
   {
+    category: "misc",
+    name: "Tablica do geometrii",
+    slug: "dynamic-geometry",
+  },
+  {
     category: "ebook",
     name: "Konwerter e-booków na TXT / HTML",
     slug: "ebook-text-html-export",

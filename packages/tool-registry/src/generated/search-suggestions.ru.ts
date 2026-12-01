@@ -788,6 +788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dxf-viewer",
   },
   {
+    category: "misc",
+    name: "Геометрическая доска",
+    slug: "dynamic-geometry",
+  },
+  {
     category: "ebook",
     name: "Конвертер электронных книг в TXT / HTML",
     slug: "ebook-text-html-export",

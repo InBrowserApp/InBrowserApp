@@ -788,6 +788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dxf-viewer",
   },
   {
+    category: "misc",
+    name: "กระดานเรขาคณิต",
+    slug: "dynamic-geometry",
+  },
+  {
     category: "ebook",
     name: "โปรแกรมแปลงอีบุ๊กเป็น TXT / HTML",
     slug: "ebook-text-html-export",

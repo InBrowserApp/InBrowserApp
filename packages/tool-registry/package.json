@@ -164,6 +164,7 @@
     "@tool/dxf-to-pdf-converter": "workspace:*",
     "@tool/dxf-to-svg-converter": "workspace:*",
     "@tool/dxf-viewer": "workspace:*",
+    "@tool/dynamic-geometry": "workspace:*",
     "@tool/ebook-text-html-export": "workspace:*",
     "@tool/electricity-cost-calculator": "workspace:*",
     "@tool/email-attachment-extractor": "workspace:*",

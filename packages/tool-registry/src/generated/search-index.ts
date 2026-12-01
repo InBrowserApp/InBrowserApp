@@ -20195,6 +20195,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "dynamic-geometry",
+    category: "misc",
+    icon: "drafting-compass",
+    tags: ["geometry", "math", "sketchpad", "compass", "construction"],
+    locales: {
+      ar: {
+        name: "لوحة الرسم الهندسي",
+        description:
+          "أنشئ أشكالًا هندسية تفاعلية واستكشفها عبر الإنترنت. ارسم مستقيمات متعامدة ومتوازية ودوائر ومضلعات، وقِس الزوايا والمسافات، واسحب النقاط لمشاهدة تغيّر الأشكال المرتبطة بها. احفظ رسوماتك لتعديلها لاحقًا أو صدّرها بصيغة SVG.",
+      },
+      de: {
+        name: "Geometrie-Zeichenbrett",
+        description:
+          "Konstruiere und erkunde dynamische Geometrie online. Zeichne senkrechte und parallele Geraden, Kreise und Vielecke, miss Winkel und Abstände und ziehe Punkte, um zu sehen, wie sich abhängige Konstruktionen mitbewegen. Speichere bearbeitbare Zeichnungen oder exportiere SVG-Grafiken.",
+      },
+      en: {
+        name: "Geometry Sketchpad",
+        description:
+          "Construct and explore dynamic geometry online. Draw perpendicular and parallel lines, circles and polygons, measure angles and distances, and drag points to see linked constructions update. Save editable sketches or export SVG diagrams.",
+      },
+      es: {
+        name: "Pizarra de geometría",
+        description:
+          "Construye y explora figuras de geometría dinámica en línea. Traza rectas perpendiculares y paralelas, circunferencias y polígonos, mide ángulos y distancias y arrastra los puntos para ver cómo se actualizan las construcciones vinculadas. Guarda tus construcciones editables o exporta diagramas en SVG.",
+      },
+      fr: {
+        name: "Atelier de géométrie",
+        description:
+          "Créez et explorez des constructions de géométrie dynamique en ligne. Tracez des droites perpendiculaires et parallèles, des cercles et des polygones. Mesurez des angles et des distances, puis déplacez les points pour voir les figures qui en dépendent se mettre à jour. Enregistrez vos figures modifiables ou exportez-les au format SVG.",
+      },
+      he: {
+        name: "לוח שרטוט גאומטרי",
+        description:
+          "בצעו וחקרו בניות גאומטריות דינמיות בדפדפן. שרטטו ישרים מאונכים ומקבילים, מעגלים ומצולעים, מדדו זוויות ומרחקים וגררו נקודות כדי לראות איך הבניות שתלויות בהן משתנות. שמרו שרטוטים לעריכה או ייצאו אותם בפורמט SVG.",
+      },
+      hi: {
+        name: "ज्यामिति चित्रपट",
+        description:
+          "ऑनलाइन गतिशील ज्यामितीय आकृतियाँ बनाएँ और उनका अध्ययन करें। लंब और समांतर रेखाएँ, वृत्त और बहुभुज बनाएँ। कोण और दूरियाँ मापें, और बिंदुओं को खींचकर देखें कि उनसे बनी आकृतियाँ कैसे बदलती हैं। रचनाएँ संपादन योग्य रूप में सहेजें या SVG में निर्यात करें।",
+      },
+      id: {
+        name: "Papan Geometri",
+        description:
+          "Buat dan jelajahi konstruksi geometri dinamis secara online. Gambar garis tegak lurus dan sejajar, lingkaran, serta poligon. Ukur sudut dan jarak, lalu seret titik untuk melihat perubahan pada konstruksi yang terkait. Simpan konstruksi yang bisa diedit atau ekspor diagram sebagai SVG.",
+      },
+      it: {
+        name: "Lavagna di geometria",
+        description:
+          "Costruisci ed esplora figure geometriche dinamiche online. Traccia rette perpendicolari e parallele, circonferenze e poligoni, misura angoli e distanze e trascina i punti per vedere come cambiano le costruzioni collegate. Salva le figure in un formato modificabile o esportale in SVG.",
+      },
+      ja: {
+        name: "幾何作図ツール",
+        description:
+          "ブラウザー上で点や図形を動かしながら幾何学を学べる作図ツールです。垂線・平行線・円・多角形を作図したり、角度や距離を測ったりできます。点をドラッグすると、その点をもとに作図した図形も変化します。図を編集可能な形式で保存したり、SVG画像として書き出したりできます。",
+      },
+      ko: {
+        name: "기하 작도 도구",
+        description:
+          "온라인에서 도형을 작도하고 움직이며 탐구하세요. 수선, 평행선, 원, 다각형을 그리고 각도와 거리를 측정하세요. 점을 끌어 연결된 도형이 어떻게 변하는지 살펴볼 수 있습니다. 작도 파일을 저장하거나 도형을 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Lakaran Geometri",
+        description:
+          "Bina dan teroka geometri dinamik dalam talian. Lukis garis serenjang dan selari, bulatan dan poligon, ukur sudut dan jarak, kemudian seret titik untuk melihat perubahan pada binaan yang berkaitan. Simpan lakaran yang boleh disunting atau eksport rajah SVG.",
+      },
+      nl: {
+        name: "Meetkundig tekenbord",
+        description:
+          "Maak en verken online dynamische meetkundige constructies. Teken loodrechte en evenwijdige lijnen, cirkels en veelhoeken, meet hoeken en afstanden en versleep punten om te zien hoe afhankelijke constructies veranderen. Sla bewerkbare tekeningen op of exporteer ze als SVG.",
+      },
+      no: {
+        name: "Geometrisk tegnebrett",
+        description:
+          "Konstruer og utforsk dynamisk geometri på nett. Tegn parallelle og vinkelrette linjer, sirkler og mangekanter, og mål vinkler og avstander. Dra i punkter for å se hvordan konstruksjonene endrer seg. Lagre redigerbare tegninger eller eksporter figurer til SVG.",
+      },
+      pl: {
+        name: "Tablica do geometrii",
+        description:
+          "Twórz i badaj dynamiczne konstrukcje geometryczne online. Rysuj proste prostopadłe i równoległe, okręgi i wielokąty, mierz kąty i odległości oraz przeciągaj punkty, aby zobaczyć, jak zmieniają się powiązane elementy. Zapisuj rysunki do dalszej edycji lub eksportuj je do formatu SVG.",
+      },
+      pt: {
+        name: "Prancheta de geometria",
+        description:
+          "Explore a geometria dinâmica online. Construa retas perpendiculares e paralelas, circunferências e polígonos, meça ângulos e distâncias e arraste pontos para ver as construções ligadas a eles se atualizarem. Guarde construções editáveis ou exporte diagramas em SVG.",
+      },
+      ru: {
+        name: "Геометрическая доска",
+        description:
+          "Выполняйте динамические геометрические построения онлайн. Стройте перпендикулярные и параллельные прямые, окружности и многоугольники, измеряйте углы и расстояния. Перетаскивайте точки и наблюдайте, как меняются связанные объекты. Сохраняйте редактируемые чертежи или экспортируйте их в SVG.",
+      },
+      sv: {
+        name: "Geometriverktyg",
+        description:
+          "Konstruera och utforska dynamisk geometri online. Rita vinkelräta och parallella linjer, cirklar och polygoner. Mät vinklar och avstånd och dra i punkterna för att se hur de beroende konstruktionerna förändras. Spara redigerbara ritningar eller exportera figurer som SVG.",
+      },
+      th: {
+        name: "กระดานเรขาคณิต",
+        description:
+          "สร้างและสำรวจรูปเรขาคณิตแบบพลวัตออนไลน์ วาดเส้นตั้งฉาก เส้นขนาน วงกลม และรูปหลายเหลี่ยม วัดมุมและระยะทาง แล้วลากจุดเพื่อดูว่ารูปที่สร้างจากจุดนั้นเปลี่ยนไปอย่างไร บันทึกงานไว้แก้ไขต่อหรือส่งออกเป็นภาพ SVG",
+      },
+      tr: {
+        name: "Geometri Çizim Tahtası",
+        description:
+          "Dinamik geometrik çizimler oluşturun ve bunları çevrimiçi keşfedin. Dik ve paralel doğrular, çemberler ve çokgenler çizin, açıları ve uzaklıkları ölçün. Noktaları sürükleyerek onlara bağlı çizimlerin nasıl değiştiğini görün. Düzenlenebilir çizimleri kaydedin veya şekilleri SVG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Bảng vẽ hình học",
+        description:
+          "Dựng hình và khám phá hình học động trực tuyến. Vẽ đường vuông góc, đường song song, đường tròn và đa giác, đo góc và khoảng cách, rồi kéo các điểm để xem những hình đã dựng thay đổi theo. Lưu bản vẽ để chỉnh sửa tiếp hoặc xuất sơ đồ SVG.",
+      },
+      "zh-CN": {
+        name: "几何画板",
+        description:
+          "在线进行动态几何作图。绘制垂线、平行线、圆和多边形，测量角度和距离，拖动点即可查看关联图形如何变化。支持保存可编辑的绘图文件或导出 SVG 图形。",
+      },
+      "zh-TW": {
+        name: "幾何畫板",
+        description:
+          "在線上進行動態幾何作圖。繪製垂直線、平行線、圓和多邊形，測量角度與距離，並拖曳點來觀察相關圖形如何隨之變動。儲存可編輯的圖稿，或匯出為 SVG 圖檔。",
+      },
+    },
+  },
+  {
     slug: "ebook-text-html-export",
     category: "ebook",
     icon: "book-open",
