@@ -4,7 +4,11 @@ Pilih berkas .tif atau .tiff, atau seret dan lepas berkas ke penampil. Jika belu
 
 ## Lihat raster atau satu kanal
 
-Gunakan menu **Tampilan** untuk beralih antara gambar berwarna, jika tersedia, dan kanal tertentu. Saat menampilkan satu kanal, penampil merentangkan nilainya di sepanjang skala abu-abu agar detail lebih terlihat. Piksel yang nilainya sama dengan nilai NoData dalam berkas akan terlihat transparan. Untuk raster besar, penampil mengambil sampel untuk membuat pratinjau. Perbesar pratinjau untuk memeriksa detail, lalu pilih **Tampilkan seluruh raster** untuk kembali melihat gambar utuh.
+Gunakan menu **Tampilan** untuk beralih antara gambar berwarna, jika tersedia, dan kanal tertentu. Saat menampilkan satu kanal, penampil merentangkan nilainya di sepanjang skala abu-abu agar detail lebih terlihat. Dalam pratinjau satu kanal, piksel yang nilainya sama dengan nilai NoData dalam berkas akan terlihat transparan. Untuk raster besar, penampil mengambil sampel untuk membuat pratinjau. Perbesar pratinjau untuk memeriksa detail, lalu pilih **Tampilkan seluruh raster** untuk kembali melihat gambar utuh.
+
+## Ekspor GeoTIFF ke PNG
+
+Pilih gambar berwarna atau kanal yang ingin dibagikan, lalu pilih **Unduh PNG**. Hasil ekspor berisi seluruh pratinjau yang dirender meskipun tampilan diperbesar, serta mempertahankan area transparan. Dimensi di samping unduhan adalah ukuran PNG. Raster besar disampel menjadi pratinjau dengan sisi terpanjang hingga 1.400 piksel. PNG berisi piksel yang ditampilkan. Nilai raster sumber, sistem referensi koordinat, dan informasi georeferensi tetap berada dalam GeoTIFF.
 
 ## Baca metadata GeoTIFF
 

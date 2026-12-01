@@ -1,4 +1,4 @@
 {
-  "name": "Visualizzatore GeoTIFF",
-  "description": "Apri un GeoTIFF (.tif o .tiff) nel browser, visualizza le bande raster e consulta le dimensioni in pixel, il sistema di riferimento e l’estensione."
+  "name": "Visualizzatore GeoTIFF con esportazione PNG",
+  "description": "Apri un GeoTIFF (.tif o .tiff), esamina le bande raster e i metadati spaziali e scarica l’anteprima a colori o di una singola banda come PNG."
 }

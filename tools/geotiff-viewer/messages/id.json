@@ -25,5 +25,8 @@
   "crs": "Sistem referensi koordinat",
   "bounds": "Batas cakupan (X min., Y min., X maks., Y maks.)",
   "noData": "Nilai NoData",
-  "unavailable": "Tidak tersedia"
+  "unavailable": "Tidak tersedia",
+  "downloadPng": "Unduh PNG",
+  "pngDimensions": "Dimensi PNG",
+  "pngError": "PNG tidak dapat dibuat. Coba unduh lagi."
 }

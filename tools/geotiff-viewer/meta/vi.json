@@ -1,4 +1,4 @@
 {
-  "name": "Trình xem GeoTIFF",
-  "description": "Mở GeoTIFF (.tif hoặc .tiff), xem trước các kênh raster và kiểm tra kích thước pixel, hệ quy chiếu tọa độ và phạm vi tọa độ ngay trong trình duyệt."
+  "name": "Trình xem GeoTIFF và xuất PNG",
+  "description": "Mở GeoTIFF (.tif hoặc .tiff), xem trước các kênh raster và kiểm tra kích thước pixel, hệ quy chiếu tọa độ và phạm vi tọa độ ngay trong trình duyệt. Bạn cũng có thể tải bản xem trước ảnh màu hoặc một kênh dưới dạng PNG."
 }

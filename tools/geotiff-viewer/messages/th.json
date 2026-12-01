@@ -25,5 +25,8 @@
   "crs": "ระบบพิกัดอ้างอิง",
   "bounds": "ขอบเขต (X ต่ำสุด, Y ต่ำสุด, X สูงสุด, Y สูงสุด)",
   "noData": "ค่า NoData",
-  "unavailable": "ไม่มีข้อมูล"
+  "unavailable": "ไม่มีข้อมูล",
+  "downloadPng": "ดาวน์โหลด PNG",
+  "pngDimensions": "ขนาด PNG",
+  "pngError": "สร้าง PNG ไม่ได้ โปรดลองดาวน์โหลดอีกครั้ง"
 }

@@ -909,7 +909,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "מציג GeoTIFF",
+    name: "מציג GeoTIFF וייצוא ל־PNG",
     slug: "geotiff-viewer",
   },
   {

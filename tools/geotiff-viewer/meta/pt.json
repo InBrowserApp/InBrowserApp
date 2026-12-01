@@ -1,4 +1,4 @@
 {
-  "name": "Visualizador de GeoTIFF",
-  "description": "Abra um GeoTIFF (.tif ou .tiff) no navegador, visualize as bandas raster e consulte as dimensões em pixels, o sistema de referência de coordenadas e a extensão."
+  "name": "Visualizador de GeoTIFF com exportação PNG",
+  "description": "Abra um GeoTIFF (.tif ou .tiff), consulte suas bandas raster e metadados espaciais e baixe a pré-visualização colorida ou de uma única banda em PNG."
 }

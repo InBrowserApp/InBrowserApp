@@ -25,5 +25,8 @@
   "crs": "座標參考系統",
   "bounds": "範圍（最小 X、最小 Y、最大 X、最大 Y）",
   "noData": "NoData 值",
-  "unavailable": "無法取得"
+  "unavailable": "無法取得",
+  "downloadPng": "下載 PNG",
+  "pngDimensions": "PNG 尺寸",
+  "pngError": "無法建立 PNG，請重新下載。"
 }

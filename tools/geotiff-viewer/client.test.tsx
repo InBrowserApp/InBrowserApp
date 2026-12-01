@@ -1,8 +1,11 @@
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { afterEach, beforeEach, expect, test, vi } from "vitest"
 import Client from "./client"
 import m from "./messages/en.json"
 import type { RasterPreview } from "./raster"
+
+vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 
 const workers: MockWorker[] = []
 const currentWorker = () => workers.at(-1)!
@@ -109,4 +112,48 @@ test("keeps an unreadable file available to replace", () => {
   expect(screen.queryByText(m.error)).toBeNull()
   expect(screen.getAllByText(m.unavailable)).toHaveLength(3)
   expect(screen.queryByRole("option", { name: m.color })).toBeNull()
+})
+
+test("downloads the rendered preview size at any zoom and recovers from encoding failure", () => {
+  const png = new Blob(["png"], { type: "image/png" })
+  const toBlob = vi
+    .spyOn(HTMLCanvasElement.prototype, "toBlob")
+    .mockImplementationOnce((callback) => callback(null))
+    .mockImplementationOnce((callback) => callback(png))
+  render(<Client messages={m} lang="en" />)
+  fireEvent.click(button(m.example))
+  expect(screen.queryByRole("button", { name: m.downloadPng })).toBeNull()
+  currentWorker().send({ file: new File([], "Terrain.TIFF"), preview })
+  expect(screen.getByText("2 × 1 px")).toBeTruthy()
+  fireEvent.click(button(m.zoomIn))
+  fireEvent.click(button(m.downloadPng))
+  expect(screen.getByRole("alert").textContent).toBe(m.pngError)
+  fireEvent.click(button(m.downloadPng))
+  expect(toBlob).toHaveBeenLastCalledWith(expect.any(Function), "image/png")
+  expect(downloadBlob).toHaveBeenCalledWith(png, "Terrain.png")
+  expect(screen.queryByText(m.pngError)).toBeNull()
+
+  fireEvent.change(screen.getByLabelText(m.display), { target: { value: "1" } })
+  expect(screen.queryByRole("button", { name: m.downloadPng })).toBeNull()
+  currentWorker().send({ file: sample, preview: { ...preview, band: 1 } })
+  expect(button(m.downloadPng)).toBeTruthy()
+})
+
+test("keeps an older worker response out of the current preview and PNG download", () => {
+  render(<Client messages={m} lang="en" />)
+  fireEvent.change(screen.getByLabelText(m.open), {
+    target: { files: [sample] },
+  })
+  const previous = currentWorker()
+  const replacement = new File([], "new.tif")
+  fireEvent.change(screen.getByLabelText(m.open), {
+    target: { files: [replacement] },
+  })
+  expect(previous.terminate).toHaveBeenCalled()
+
+  previous.send({ file: sample, preview })
+  expect(screen.queryByRole("button", { name: m.downloadPng })).toBeNull()
+  expect(screen.getByRole("status").textContent).toContain(m.loading)
+  currentWorker().send({ file: replacement, preview })
+  expect(button(m.downloadPng)).toBeTruthy()
 })

@@ -23780,125 +23780,127 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "raster",
       "gis",
       "viewer",
+      "png",
+      "export",
       "cog",
       "elevation",
       "crs",
     ],
     locales: {
       ar: {
-        name: "عارض GeoTIFF",
+        name: "عارض GeoTIFF وتصدير PNG",
         description:
-          "افتح ملف GeoTIFF بامتداد .tif أو .tiff. عاين نطاقات البيانات النقطية وتحقّق من الأبعاد بالبكسل ونظام الإسناد الإحداثي والحدود المكانية في متصفحك.",
+          "افتح ملف GeoTIFF بامتداد .tif أو .tiff، وافحص نطاقات البيانات النقطية والبيانات الوصفية المكانية، ونزّل معاينة الصورة الملوّنة أو نطاق واحد بتنسيق PNG.",
       },
       de: {
-        name: "GeoTIFF-Betrachter",
+        name: "GeoTIFF-Betrachter mit PNG-Export",
         description:
-          "Öffne eine GeoTIFF-Datei (.tif oder .tiff) im Browser, zeige Rasterbänder an und prüfe Pixelmaße, Koordinatenreferenzsystem und Ausdehnung.",
+          "Öffne eine GeoTIFF-Datei (.tif oder .tiff), prüfe Rasterbänder und räumliche Metadaten und lade das Farbbild oder die Vorschau eines Bands als PNG herunter.",
       },
       en: {
-        name: "GeoTIFF Viewer",
+        name: "GeoTIFF Viewer & PNG Export",
         description:
-          "Open a GeoTIFF (.tif or .tiff), preview raster bands, and inspect its pixel dimensions, coordinate reference system and bounds in your browser.",
+          "Open a GeoTIFF (.tif or .tiff), inspect raster bands and spatial metadata, and download the color or single-band preview as PNG.",
       },
       es: {
-        name: "Visor de GeoTIFF",
+        name: "Visor de GeoTIFF con exportación a PNG",
         description:
-          "Abre un GeoTIFF (.tif o .tiff) en tu navegador. Visualiza sus bandas ráster y consulta las dimensiones en píxeles, el sistema de referencia de coordenadas y la extensión.",
+          "Abre un GeoTIFF (.tif o .tiff) en tu navegador. Visualiza las bandas ráster, consulta los metadatos espaciales y descarga la vista en color o de una banda como PNG.",
       },
       fr: {
-        name: "Visionneuse GeoTIFF",
+        name: "Visionneuse GeoTIFF avec export PNG",
         description:
-          "Ouvrez un fichier GeoTIFF (.tif ou .tiff) dans votre navigateur, visualisez ses bandes raster et consultez ses dimensions en pixels, son système de coordonnées et son emprise.",
+          "Ouvrez un fichier GeoTIFF (.tif ou .tiff), examinez les bandes raster et les métadonnées spatiales, puis téléchargez l’aperçu en couleur ou d’une bande au format PNG.",
       },
       he: {
-        name: "מציג GeoTIFF",
+        name: "מציג GeoTIFF וייצוא ל־PNG",
         description:
-          "פתחו קובץ GeoTIFF בסיומת .tif או .tiff, צפו בערוצי הרסטר ובדקו את הממדים בפיקסלים, את מערכת הייחוס לקואורדינטות ואת תחום הכיסוי בדפדפן.",
+          "פתחו קובץ GeoTIFF בסיומת .tif או .tiff ובדקו את ערוצי הרסטר ואת המטא־נתונים המרחביים. הורידו את התצוגה הצבעונית המקדימה או תצוגה של ערוץ יחיד בפורמט PNG.",
       },
       hi: {
-        name: "GeoTIFF व्यूअर",
+        name: "GeoTIFF व्यूअर और PNG एक्सपोर्ट",
         description:
-          "ब्राउज़र में GeoTIFF (.tif या .tiff) खोलें, रास्टर बैंड देखें और पिक्सेल में आकार, निर्देशांक संदर्भ प्रणाली और स्थानिक सीमाएँ जाँचें।",
+          "GeoTIFF (.tif या .tiff) खोलें, रास्टर बैंड और स्थानिक मेटाडेटा देखें और रंगीन या एक बैंड वाला पूर्वावलोकन PNG में डाउनलोड करें।",
       },
       id: {
-        name: "Penampil GeoTIFF",
+        name: "Penampil GeoTIFF & Ekspor PNG",
         description:
-          "Buka GeoTIFF (.tif atau .tiff), pratinjau kanal raster, serta periksa dimensi piksel, sistem referensi koordinat, dan batas cakupan di browser.",
+          "Buka GeoTIFF (.tif atau .tiff), pratinjau kanal raster, serta periksa dimensi piksel, sistem referensi koordinat, dan batas cakupan di browser. Anda juga dapat mengunduh pratinjau warna atau satu kanal sebagai PNG.",
       },
       it: {
-        name: "Visualizzatore GeoTIFF",
+        name: "Visualizzatore GeoTIFF con esportazione PNG",
         description:
-          "Apri un GeoTIFF (.tif o .tiff) nel browser, visualizza le bande raster e consulta le dimensioni in pixel, il sistema di riferimento e l’estensione.",
+          "Apri un GeoTIFF (.tif o .tiff), esamina le bande raster e i metadati spaziali e scarica l’anteprima a colori o di una singola banda come PNG.",
       },
       ja: {
-        name: "GeoTIFF ビューアー",
+        name: "GeoTIFF ビューアーとPNG出力",
         description:
-          "ブラウザーで GeoTIFF（.tif または .tiff）を開き、ラスターバンドをプレビューして、ピクセル寸法、座標参照系、範囲を確認できます。",
+          "ブラウザーで GeoTIFF（.tif または .tiff）を開き、ラスターバンドをプレビューして、ピクセル寸法、座標参照系、範囲を確認できます。 カラー画像または単一バンドのプレビューをPNGでダウンロードすることもできます。",
       },
       ko: {
-        name: "GeoTIFF 뷰어",
+        name: "GeoTIFF 뷰어 및 PNG 내보내기",
         description:
-          "브라우저에서 GeoTIFF(.tif 또는 .tiff)를 열어 래스터 밴드를 미리 보고 픽셀 크기, 좌표계와 범위를 확인하세요.",
+          "브라우저에서 GeoTIFF(.tif 또는 .tiff)를 열어 래스터 밴드를 미리 보고 픽셀 크기, 좌표계와 범위를 확인하세요. 컬러 또는 단일 밴드 미리보기를 PNG로 다운로드할 수도 있습니다.",
       },
       ms: {
-        name: "Pemapar GeoTIFF",
+        name: "Pemapar GeoTIFF & Eksport PNG",
         description:
-          "Buka GeoTIFF (.tif atau .tiff), pratonton jalur raster dan semak dimensi piksel, sistem rujukan koordinat serta sempadan liputan dalam pelayar.",
+          "Buka GeoTIFF (.tif atau .tiff), pratonton jalur raster dan semak dimensi piksel, sistem rujukan koordinat serta sempadan liputan dalam pelayar. Anda juga boleh memuat turun pratonton warna atau satu jalur sebagai PNG.",
       },
       nl: {
-        name: "GeoTIFF-viewer",
+        name: "GeoTIFF-viewer met PNG-export",
         description:
-          "Open een GeoTIFF-bestand (.tif of .tiff), bekijk rasterbanden en controleer de pixelafmetingen, het coördinatenreferentiesysteem en het ruimtelijk bereik in je browser.",
+          "Open een GeoTIFF-bestand (.tif of .tiff), bekijk rasterbanden en ruimtelijke metadata en download de kleurweergave of de weergave van één band als PNG.",
       },
       no: {
-        name: "GeoTIFF-viser",
+        name: "GeoTIFF-viser med PNG-eksport",
         description:
-          "Åpne GeoTIFF-filer (.tif eller .tiff), se rasterbånd og undersøk pikselmål, koordinatreferansesystem og geografisk utstrekning i nettleseren.",
+          "Åpne en GeoTIFF-fil (.tif eller .tiff), se rasterbånd og geografiske metadata, og last ned fargebildet eller visningen av ett bånd som PNG.",
       },
       pl: {
-        name: "Przeglądarka GeoTIFF",
+        name: "Przeglądarka GeoTIFF i eksport do PNG",
         description:
-          "Otwórz plik GeoTIFF (.tif lub .tiff), wyświetl pasma rastra i sprawdź w przeglądarce wymiary w pikselach, układ odniesienia oraz zasięg danych.",
+          "Otwórz plik GeoTIFF (.tif lub .tiff), sprawdź pasma rastra i metadane przestrzenne, a podgląd kolorowy lub jednopasmowy pobierz jako PNG.",
       },
       pt: {
-        name: "Visualizador de GeoTIFF",
+        name: "Visualizador de GeoTIFF com exportação PNG",
         description:
-          "Abra um GeoTIFF (.tif ou .tiff) no navegador, visualize as bandas raster e consulte as dimensões em pixels, o sistema de referência de coordenadas e a extensão.",
+          "Abra um GeoTIFF (.tif ou .tiff), consulte suas bandas raster e metadados espaciais e baixe a pré-visualização colorida ou de uma única banda em PNG.",
       },
       ru: {
-        name: "Просмотр GeoTIFF",
+        name: "Просмотр GeoTIFF и экспорт в PNG",
         description:
-          "Откройте файл GeoTIFF (.tif или .tiff) в браузере, чтобы просмотреть растровые каналы, размеры в пикселях, систему координат и границы растра.",
+          "Откройте файл GeoTIFF (.tif или .tiff), чтобы просмотреть каналы растра и пространственные метаданные, а затем скачать предпросмотр цветного изображения или отдельного канала в формате PNG.",
       },
       sv: {
-        name: "GeoTIFF-visare",
+        name: "GeoTIFF-visare med PNG-export",
         description:
-          "Öppna en GeoTIFF-fil (.tif eller .tiff), förhandsgranska rasterband och kontrollera pixelmått, koordinatreferenssystem och utbredning i webbläsaren.",
+          "Öppna en GeoTIFF-fil (.tif eller .tiff), granska rasterband och geografiska metadata och ladda ned förhandsvisningen i färg eller av ett enskilt band som PNG.",
       },
       th: {
-        name: "โปรแกรมดู GeoTIFF",
+        name: "โปรแกรมดู GeoTIFF และส่งออก PNG",
         description:
-          "เปิด GeoTIFF (.tif หรือ .tiff) ดูตัวอย่างแบนด์ราสเตอร์ และตรวจสอบขนาดภาพเป็นพิกเซล ระบบพิกัดอ้างอิง และขอบเขตในเบราว์เซอร์",
+          "เปิด GeoTIFF (.tif หรือ .tiff) ดูตัวอย่างแบนด์ราสเตอร์ และตรวจสอบขนาดภาพเป็นพิกเซล ระบบพิกัดอ้างอิง และขอบเขตในเบราว์เซอร์ คุณยังดาวน์โหลดตัวอย่างภาพสีหรือแบนด์เดียวเป็น PNG ได้",
       },
       tr: {
-        name: "GeoTIFF Görüntüleyici",
+        name: "GeoTIFF Görüntüleyici ve PNG Dışa Aktarma",
         description:
-          "Tarayıcınızda GeoTIFF (.tif veya .tiff) dosyası açın, raster bantlarını önizleyin ve piksel boyutlarını, koordinat referans sistemini ve coğrafi kapsamı inceleyin.",
+          "GeoTIFF (.tif veya .tiff) dosyalarını açın, raster bantlarını ve konumsal meta verileri inceleyin. Renkli veya tek bantlı önizlemeyi PNG olarak indirin.",
       },
       vi: {
-        name: "Trình xem GeoTIFF",
+        name: "Trình xem GeoTIFF và xuất PNG",
         description:
-          "Mở GeoTIFF (.tif hoặc .tiff), xem trước các kênh raster và kiểm tra kích thước pixel, hệ quy chiếu tọa độ và phạm vi tọa độ ngay trong trình duyệt.",
+          "Mở GeoTIFF (.tif hoặc .tiff), xem trước các kênh raster và kiểm tra kích thước pixel, hệ quy chiếu tọa độ và phạm vi tọa độ ngay trong trình duyệt. Bạn cũng có thể tải bản xem trước ảnh màu hoặc một kênh dưới dạng PNG.",
       },
       "zh-CN": {
-        name: "GeoTIFF 查看器",
+        name: "GeoTIFF 查看与 PNG 导出",
         description:
-          "在浏览器中打开 GeoTIFF（.tif 或 .tiff），预览栅格波段并查看像素尺寸、坐标参考系和范围。",
+          "在浏览器中打开 GeoTIFF（.tif 或 .tiff），查看栅格波段、像素尺寸、坐标参考系和范围，并将彩色或单波段预览下载为 PNG。",
       },
       "zh-TW": {
-        name: "GeoTIFF 檢視器",
+        name: "GeoTIFF 檢視與 PNG 匯出",
         description:
-          "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），預覽網格波段並查看像素尺寸、座標參考系統和範圍。",
+          "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），檢視網格波段、像素尺寸、座標參考系統和範圍，並將彩色或單一波段預覽下載為 PNG。",
       },
     },
     relatedGroups: ["geospatial-file-viewing"],
@@ -95299,125 +95301,127 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "raster",
       "gis",
       "viewer",
+      "png",
+      "export",
       "cog",
       "elevation",
       "crs",
     ],
     locales: {
       ar: {
-        name: "عارض GeoTIFF",
+        name: "عارض GeoTIFF وتصدير PNG",
         description:
-          "افتح ملف GeoTIFF بامتداد .tif أو .tiff. عاين نطاقات البيانات النقطية وتحقّق من الأبعاد بالبكسل ونظام الإسناد الإحداثي والحدود المكانية في متصفحك.",
+          "افتح ملف GeoTIFF بامتداد .tif أو .tiff، وافحص نطاقات البيانات النقطية والبيانات الوصفية المكانية، ونزّل معاينة الصورة الملوّنة أو نطاق واحد بتنسيق PNG.",
       },
       de: {
-        name: "GeoTIFF-Betrachter",
+        name: "GeoTIFF-Betrachter mit PNG-Export",
         description:
-          "Öffne eine GeoTIFF-Datei (.tif oder .tiff) im Browser, zeige Rasterbänder an und prüfe Pixelmaße, Koordinatenreferenzsystem und Ausdehnung.",
+          "Öffne eine GeoTIFF-Datei (.tif oder .tiff), prüfe Rasterbänder und räumliche Metadaten und lade das Farbbild oder die Vorschau eines Bands als PNG herunter.",
       },
       en: {
-        name: "GeoTIFF Viewer",
+        name: "GeoTIFF Viewer & PNG Export",
         description:
-          "Open a GeoTIFF (.tif or .tiff), preview raster bands, and inspect its pixel dimensions, coordinate reference system and bounds in your browser.",
+          "Open a GeoTIFF (.tif or .tiff), inspect raster bands and spatial metadata, and download the color or single-band preview as PNG.",
       },
       es: {
-        name: "Visor de GeoTIFF",
+        name: "Visor de GeoTIFF con exportación a PNG",
         description:
-          "Abre un GeoTIFF (.tif o .tiff) en tu navegador. Visualiza sus bandas ráster y consulta las dimensiones en píxeles, el sistema de referencia de coordenadas y la extensión.",
+          "Abre un GeoTIFF (.tif o .tiff) en tu navegador. Visualiza las bandas ráster, consulta los metadatos espaciales y descarga la vista en color o de una banda como PNG.",
       },
       fr: {
-        name: "Visionneuse GeoTIFF",
+        name: "Visionneuse GeoTIFF avec export PNG",
         description:
-          "Ouvrez un fichier GeoTIFF (.tif ou .tiff) dans votre navigateur, visualisez ses bandes raster et consultez ses dimensions en pixels, son système de coordonnées et son emprise.",
+          "Ouvrez un fichier GeoTIFF (.tif ou .tiff), examinez les bandes raster et les métadonnées spatiales, puis téléchargez l’aperçu en couleur ou d’une bande au format PNG.",
       },
       he: {
-        name: "מציג GeoTIFF",
+        name: "מציג GeoTIFF וייצוא ל־PNG",
         description:
-          "פתחו קובץ GeoTIFF בסיומת .tif או .tiff, צפו בערוצי הרסטר ובדקו את הממדים בפיקסלים, את מערכת הייחוס לקואורדינטות ואת תחום הכיסוי בדפדפן.",
+          "פתחו קובץ GeoTIFF בסיומת .tif או .tiff ובדקו את ערוצי הרסטר ואת המטא־נתונים המרחביים. הורידו את התצוגה הצבעונית המקדימה או תצוגה של ערוץ יחיד בפורמט PNG.",
       },
       hi: {
-        name: "GeoTIFF व्यूअर",
+        name: "GeoTIFF व्यूअर और PNG एक्सपोर्ट",
         description:
-          "ब्राउज़र में GeoTIFF (.tif या .tiff) खोलें, रास्टर बैंड देखें और पिक्सेल में आकार, निर्देशांक संदर्भ प्रणाली और स्थानिक सीमाएँ जाँचें।",
+          "GeoTIFF (.tif या .tiff) खोलें, रास्टर बैंड और स्थानिक मेटाडेटा देखें और रंगीन या एक बैंड वाला पूर्वावलोकन PNG में डाउनलोड करें।",
       },
       id: {
-        name: "Penampil GeoTIFF",
+        name: "Penampil GeoTIFF & Ekspor PNG",
         description:
-          "Buka GeoTIFF (.tif atau .tiff), pratinjau kanal raster, serta periksa dimensi piksel, sistem referensi koordinat, dan batas cakupan di browser.",
+          "Buka GeoTIFF (.tif atau .tiff), pratinjau kanal raster, serta periksa dimensi piksel, sistem referensi koordinat, dan batas cakupan di browser. Anda juga dapat mengunduh pratinjau warna atau satu kanal sebagai PNG.",
       },
       it: {
-        name: "Visualizzatore GeoTIFF",
+        name: "Visualizzatore GeoTIFF con esportazione PNG",
         description:
-          "Apri un GeoTIFF (.tif o .tiff) nel browser, visualizza le bande raster e consulta le dimensioni in pixel, il sistema di riferimento e l’estensione.",
+          "Apri un GeoTIFF (.tif o .tiff), esamina le bande raster e i metadati spaziali e scarica l’anteprima a colori o di una singola banda come PNG.",
       },
       ja: {
-        name: "GeoTIFF ビューアー",
+        name: "GeoTIFF ビューアーとPNG出力",
         description:
-          "ブラウザーで GeoTIFF（.tif または .tiff）を開き、ラスターバンドをプレビューして、ピクセル寸法、座標参照系、範囲を確認できます。",
+          "ブラウザーで GeoTIFF（.tif または .tiff）を開き、ラスターバンドをプレビューして、ピクセル寸法、座標参照系、範囲を確認できます。 カラー画像または単一バンドのプレビューをPNGでダウンロードすることもできます。",
       },
       ko: {
-        name: "GeoTIFF 뷰어",
+        name: "GeoTIFF 뷰어 및 PNG 내보내기",
         description:
-          "브라우저에서 GeoTIFF(.tif 또는 .tiff)를 열어 래스터 밴드를 미리 보고 픽셀 크기, 좌표계와 범위를 확인하세요.",
+          "브라우저에서 GeoTIFF(.tif 또는 .tiff)를 열어 래스터 밴드를 미리 보고 픽셀 크기, 좌표계와 범위를 확인하세요. 컬러 또는 단일 밴드 미리보기를 PNG로 다운로드할 수도 있습니다.",
       },
       ms: {
-        name: "Pemapar GeoTIFF",
+        name: "Pemapar GeoTIFF & Eksport PNG",
         description:
-          "Buka GeoTIFF (.tif atau .tiff), pratonton jalur raster dan semak dimensi piksel, sistem rujukan koordinat serta sempadan liputan dalam pelayar.",
+          "Buka GeoTIFF (.tif atau .tiff), pratonton jalur raster dan semak dimensi piksel, sistem rujukan koordinat serta sempadan liputan dalam pelayar. Anda juga boleh memuat turun pratonton warna atau satu jalur sebagai PNG.",
       },
       nl: {
-        name: "GeoTIFF-viewer",
+        name: "GeoTIFF-viewer met PNG-export",
         description:
-          "Open een GeoTIFF-bestand (.tif of .tiff), bekijk rasterbanden en controleer de pixelafmetingen, het coördinatenreferentiesysteem en het ruimtelijk bereik in je browser.",
+          "Open een GeoTIFF-bestand (.tif of .tiff), bekijk rasterbanden en ruimtelijke metadata en download de kleurweergave of de weergave van één band als PNG.",
       },
       no: {
-        name: "GeoTIFF-viser",
+        name: "GeoTIFF-viser med PNG-eksport",
         description:
-          "Åpne GeoTIFF-filer (.tif eller .tiff), se rasterbånd og undersøk pikselmål, koordinatreferansesystem og geografisk utstrekning i nettleseren.",
+          "Åpne en GeoTIFF-fil (.tif eller .tiff), se rasterbånd og geografiske metadata, og last ned fargebildet eller visningen av ett bånd som PNG.",
       },
       pl: {
-        name: "Przeglądarka GeoTIFF",
+        name: "Przeglądarka GeoTIFF i eksport do PNG",
         description:
-          "Otwórz plik GeoTIFF (.tif lub .tiff), wyświetl pasma rastra i sprawdź w przeglądarce wymiary w pikselach, układ odniesienia oraz zasięg danych.",
+          "Otwórz plik GeoTIFF (.tif lub .tiff), sprawdź pasma rastra i metadane przestrzenne, a podgląd kolorowy lub jednopasmowy pobierz jako PNG.",
       },
       pt: {
-        name: "Visualizador de GeoTIFF",
+        name: "Visualizador de GeoTIFF com exportação PNG",
         description:
-          "Abra um GeoTIFF (.tif ou .tiff) no navegador, visualize as bandas raster e consulte as dimensões em pixels, o sistema de referência de coordenadas e a extensão.",
+          "Abra um GeoTIFF (.tif ou .tiff), consulte suas bandas raster e metadados espaciais e baixe a pré-visualização colorida ou de uma única banda em PNG.",
       },
       ru: {
-        name: "Просмотр GeoTIFF",
+        name: "Просмотр GeoTIFF и экспорт в PNG",
         description:
-          "Откройте файл GeoTIFF (.tif или .tiff) в браузере, чтобы просмотреть растровые каналы, размеры в пикселях, систему координат и границы растра.",
+          "Откройте файл GeoTIFF (.tif или .tiff), чтобы просмотреть каналы растра и пространственные метаданные, а затем скачать предпросмотр цветного изображения или отдельного канала в формате PNG.",
       },
       sv: {
-        name: "GeoTIFF-visare",
+        name: "GeoTIFF-visare med PNG-export",
         description:
-          "Öppna en GeoTIFF-fil (.tif eller .tiff), förhandsgranska rasterband och kontrollera pixelmått, koordinatreferenssystem och utbredning i webbläsaren.",
+          "Öppna en GeoTIFF-fil (.tif eller .tiff), granska rasterband och geografiska metadata och ladda ned förhandsvisningen i färg eller av ett enskilt band som PNG.",
       },
       th: {
-        name: "โปรแกรมดู GeoTIFF",
+        name: "โปรแกรมดู GeoTIFF และส่งออก PNG",
         description:
-          "เปิด GeoTIFF (.tif หรือ .tiff) ดูตัวอย่างแบนด์ราสเตอร์ และตรวจสอบขนาดภาพเป็นพิกเซล ระบบพิกัดอ้างอิง และขอบเขตในเบราว์เซอร์",
+          "เปิด GeoTIFF (.tif หรือ .tiff) ดูตัวอย่างแบนด์ราสเตอร์ และตรวจสอบขนาดภาพเป็นพิกเซล ระบบพิกัดอ้างอิง และขอบเขตในเบราว์เซอร์ คุณยังดาวน์โหลดตัวอย่างภาพสีหรือแบนด์เดียวเป็น PNG ได้",
       },
       tr: {
-        name: "GeoTIFF Görüntüleyici",
+        name: "GeoTIFF Görüntüleyici ve PNG Dışa Aktarma",
         description:
-          "Tarayıcınızda GeoTIFF (.tif veya .tiff) dosyası açın, raster bantlarını önizleyin ve piksel boyutlarını, koordinat referans sistemini ve coğrafi kapsamı inceleyin.",
+          "GeoTIFF (.tif veya .tiff) dosyalarını açın, raster bantlarını ve konumsal meta verileri inceleyin. Renkli veya tek bantlı önizlemeyi PNG olarak indirin.",
       },
       vi: {
-        name: "Trình xem GeoTIFF",
+        name: "Trình xem GeoTIFF và xuất PNG",
         description:
-          "Mở GeoTIFF (.tif hoặc .tiff), xem trước các kênh raster và kiểm tra kích thước pixel, hệ quy chiếu tọa độ và phạm vi tọa độ ngay trong trình duyệt.",
+          "Mở GeoTIFF (.tif hoặc .tiff), xem trước các kênh raster và kiểm tra kích thước pixel, hệ quy chiếu tọa độ và phạm vi tọa độ ngay trong trình duyệt. Bạn cũng có thể tải bản xem trước ảnh màu hoặc một kênh dưới dạng PNG.",
       },
       "zh-CN": {
-        name: "GeoTIFF 查看器",
+        name: "GeoTIFF 查看与 PNG 导出",
         description:
-          "在浏览器中打开 GeoTIFF（.tif 或 .tiff），预览栅格波段并查看像素尺寸、坐标参考系和范围。",
+          "在浏览器中打开 GeoTIFF（.tif 或 .tiff），查看栅格波段、像素尺寸、坐标参考系和范围，并将彩色或单波段预览下载为 PNG。",
       },
       "zh-TW": {
-        name: "GeoTIFF 檢視器",
+        name: "GeoTIFF 檢視與 PNG 匯出",
         description:
-          "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），預覽網格波段並查看像素尺寸、座標參考系統和範圍。",
+          "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），檢視網格波段、像素尺寸、座標參考系統和範圍，並將彩色或單一波段預覽下載為 PNG。",
       },
     },
     relatedGroups: ["geospatial-file-viewing"],

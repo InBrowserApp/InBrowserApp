@@ -25,5 +25,8 @@
   "crs": "座標参照系",
   "bounds": "範囲（最小 X、最小 Y、最大 X、最大 Y）",
   "noData": "NoData 値",
-  "unavailable": "取得できません"
+  "unavailable": "取得できません",
+  "downloadPng": "PNGをダウンロード",
+  "pngDimensions": "PNGの寸法",
+  "pngError": "PNGを作成できませんでした。もう一度ダウンロードしてください。"
 }

@@ -25,5 +25,8 @@
   "crs": "निर्देशांक संदर्भ प्रणाली",
   "bounds": "सीमाएँ (न्यूनतम X, न्यूनतम Y, अधिकतम X, अधिकतम Y)",
   "noData": "NoData मान",
-  "unavailable": "उपलब्ध नहीं"
+  "unavailable": "उपलब्ध नहीं",
+  "downloadPng": "PNG डाउनलोड करें",
+  "pngDimensions": "PNG का आकार",
+  "pngError": "PNG फ़ाइल नहीं बन सकी। दोबारा डाउनलोड करके देखें।"
 }

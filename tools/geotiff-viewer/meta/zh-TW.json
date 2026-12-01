@@ -1,4 +1,4 @@
 {
-  "name": "GeoTIFF 檢視器",
-  "description": "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），預覽網格波段並查看像素尺寸、座標參考系統和範圍。"
+  "name": "GeoTIFF 檢視與 PNG 匯出",
+  "description": "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），檢視網格波段、像素尺寸、座標參考系統和範圍，並將彩色或單一波段預覽下載為 PNG。"
 }

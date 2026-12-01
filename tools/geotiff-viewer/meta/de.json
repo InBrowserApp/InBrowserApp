@@ -1,4 +1,4 @@
 {
-  "name": "GeoTIFF-Betrachter",
-  "description": "Öffne eine GeoTIFF-Datei (.tif oder .tiff) im Browser, zeige Rasterbänder an und prüfe Pixelmaße, Koordinatenreferenzsystem und Ausdehnung."
+  "name": "GeoTIFF-Betrachter mit PNG-Export",
+  "description": "Öffne eine GeoTIFF-Datei (.tif oder .tiff), prüfe Rasterbänder und räumliche Metadaten und lade das Farbbild oder die Vorschau eines Bands als PNG herunter."
 }

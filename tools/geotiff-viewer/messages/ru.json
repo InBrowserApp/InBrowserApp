@@ -25,5 +25,8 @@
   "crs": "Система координат",
   "bounds": "Границы (мин. X, мин. Y, макс. X, макс. Y)",
   "noData": "Значение NoData",
-  "unavailable": "Нет сведений"
+  "unavailable": "Нет сведений",
+  "downloadPng": "Скачать PNG",
+  "pngDimensions": "Размеры PNG",
+  "pngError": "Не удалось создать PNG. Попробуйте скачать его ещё раз."
 }

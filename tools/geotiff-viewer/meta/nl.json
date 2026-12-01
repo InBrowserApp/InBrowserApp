@@ -1,4 +1,4 @@
 {
-  "name": "GeoTIFF-viewer",
-  "description": "Open een GeoTIFF-bestand (.tif of .tiff), bekijk rasterbanden en controleer de pixelafmetingen, het coördinatenreferentiesysteem en het ruimtelijk bereik in je browser."
+  "name": "GeoTIFF-viewer met PNG-export",
+  "description": "Open een GeoTIFF-bestand (.tif of .tiff), bekijk rasterbanden en ruimtelijke metadata en download de kleurweergave of de weergave van één band als PNG."
 }

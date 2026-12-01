@@ -909,7 +909,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "Pemapar GeoTIFF",
+    name: "Pemapar GeoTIFF & Eksport PNG",
     slug: "geotiff-viewer",
   },
   {

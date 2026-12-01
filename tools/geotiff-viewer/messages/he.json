@@ -25,5 +25,8 @@
   "crs": "מערכת ייחוס לקואורדינטות",
   "bounds": "תחום הכיסוי (X מזערי, Y מזערי, X מרבי, Y מרבי)",
   "noData": "ערך NoData",
-  "unavailable": "לא זמין"
+  "unavailable": "לא זמין",
+  "downloadPng": "הורדת PNG",
+  "pngDimensions": "ממדי PNG",
+  "pngError": "לא ניתן ליצור את קובץ ה־PNG. נסו להוריד אותו שוב."
 }

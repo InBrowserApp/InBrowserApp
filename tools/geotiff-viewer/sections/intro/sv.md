@@ -4,7 +4,11 @@ Välj en .tif- eller .tiff-fil eller dra filen till visaren. Välj **Prova ett e
 
 ## Visa rastret eller ett enskilt band
 
-Under **Visning** kan du växla mellan färgbilden, om en sådan finns, och enskilda band. För ett enskilt band fördelas värdena över hela gråskalan så att detaljerna syns tydligare. Pixlar med filens NoData-värde visas som genomskinliga. Stora raster återges med färre pixlar. Zooma in för att granska detaljer och välj **Visa hela rastret** för att återgå till hela bilden.
+Under **Visning** kan du växla mellan färgbilden, om en sådan finns, och enskilda band. För ett enskilt band fördelas värdena över hela gråskalan så att detaljerna syns tydligare. I förhandsvisningen av ett enskilt band är pixlar med filens NoData-värde genomskinliga. Stora raster återges med färre pixlar. Zooma in för att granska detaljer och välj **Visa hela rastret** för att återgå till hela bilden.
+
+## Exportera GeoTIFF som PNG
+
+Välj färgbilden eller bandet du vill dela och välj **Ladda ned PNG**. Filen innehåller hela den återgivna förhandsvisningen oavsett zoomnivå och behåller genomskinliga områden. Måtten bredvid knappen gäller PNG-filen. För stora raster skapas en förhandsvisning med ett urval av pixlar och högst 1 400 pixlar på den längsta sidan. PNG-filen innehåller de pixlar som visas. Rastervärdena från källan, koordinatreferenssystemet och georefereringen finns kvar i GeoTIFF-filen.
 
 ## Läs metadata i en GeoTIFF-fil
 

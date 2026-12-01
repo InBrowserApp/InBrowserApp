@@ -25,5 +25,8 @@
   "crs": "Coordinate reference system",
   "bounds": "Bounds (min X, min Y, max X, max Y)",
   "noData": "NoData value",
-  "unavailable": "Unavailable"
+  "unavailable": "Unavailable",
+  "downloadPng": "Download PNG",
+  "pngDimensions": "PNG dimensions",
+  "pngError": "Could not create the PNG. Try downloading again."
 }

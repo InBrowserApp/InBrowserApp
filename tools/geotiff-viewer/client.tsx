@@ -19,50 +19,13 @@ import {
   Scan,
   Sparkles,
 } from "@workspace/ui/icons"
+import { Preview } from "./preview"
 import type english from "./messages/en.json"
 import type { RasterDetails, RasterPreview } from "./raster"
 
 export type Messages = { readonly [Key in keyof typeof english]: string }
 
-function Preview({
-  data,
-  label,
-  zoom,
-}: {
-  data: RasterPreview
-  label: string
-  zoom: number
-}) {
-  const canvas = useRef<HTMLCanvasElement>(null)
-  useEffect(() => {
-    canvas.current
-      ?.getContext("2d")
-      ?.putImageData(new ImageData(data.pixels, data.width, data.height), 0, 0)
-  }, [data])
-  return (
-    <div
-      role="region"
-      aria-label={label}
-      // Allow keyboard scrolling when the raster is zoomed.
-      // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex
-      tabIndex={0}
-      dir="ltr"
-      className="max-h-[min(58vh,34rem)] min-w-0 overflow-auto rounded-lg bg-muted p-2 focus-visible:outline-2 focus-visible:outline-ring"
-    >
-      <canvas
-        ref={canvas}
-        aria-hidden="true"
-        width={data.width}
-        height={data.height}
-        className="mx-auto block h-auto max-w-none rounded-sm object-contain"
-        style={{
-          width: `${zoom * 100}%`,
-          maxHeight: `calc((min(58vh, 34rem) - 1rem) * ${zoom})`,
-        }}
-      />
-    </div>
-  )
-}
+type RasterRequest = { source: File | "example"; band?: number }
 
 function Details({
   details,
@@ -118,10 +81,8 @@ export default function Client({
   messages: Messages
   lang: string
 }) {
-  const [request, setRequest] = useState<{
-    source: File | "example"
-    band?: number
-  }>()
+  const [request, setRequest] = useState<RasterRequest>()
+  const activeRequest = useRef<RasterRequest>(undefined)
   const source = request?.source
   const band = request?.band
   const [loaded, setLoaded] = useState<{ file: File; preview: RasterPreview }>()
@@ -131,11 +92,16 @@ export default function Client({
   const file = source === "example" ? (loaded?.file ?? null) : (source ?? null)
   const result = loaded?.preview
 
+  function read(next: RasterRequest | undefined) {
+    activeRequest.current = next
+    setRequest(next)
+  }
+
   function open(next: File | "example" | null) {
     setZoom(1)
     setLoaded(undefined)
     setError(false)
-    setRequest(next ? { source: next } : undefined)
+    read(next ? { source: next } : undefined)
   }
 
   useEffect(() => {
@@ -147,13 +113,14 @@ export default function Client({
       data,
     }: MessageEvent<{ file: File; preview: RasterPreview } | null>) => {
       worker.terminate()
+      if (activeRequest.current !== request) return
       if (data) setLoaded(data)
       else setError(true)
     }
     worker.onerror = (event) => {
       event.preventDefault()
       worker.terminate()
-      setError(true)
+      if (activeRequest.current === request) setError(true)
     }
     worker.postMessage(request)
     return () => worker.terminate()
@@ -228,7 +195,7 @@ export default function Client({
                   value={band ?? result.band}
                   onChange={(event) => {
                     setError(false)
-                    setRequest({
+                    read({
                       source: file!,
                       band: Number(event.target.value),
                     })
@@ -264,8 +231,14 @@ export default function Client({
                 </DocumentIconButton>
               </div>
             </div>
-            {!error && !loading && (
-              <Preview data={result} label={m.preview} zoom={zoom} />
+            {loaded && !error && !loading && (
+              <Preview
+                data={loaded.preview}
+                filename={loaded.file.name}
+                messages={m}
+                lang={lang}
+                zoom={zoom}
+              />
             )}
           </div>
           <Details details={result.details} lang={lang} messages={m} />

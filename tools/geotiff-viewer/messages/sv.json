@@ -25,5 +25,8 @@
   "crs": "Koordinatreferenssystem",
   "bounds": "Utbredning (min. X, min. Y, max. X, max. Y)",
   "noData": "NoData-värde",
-  "unavailable": "Saknas"
+  "unavailable": "Saknas",
+  "downloadPng": "Ladda ned PNG",
+  "pngDimensions": "PNG-mått",
+  "pngError": "Det gick inte att skapa PNG-filen. Försök ladda ned den igen."
 }

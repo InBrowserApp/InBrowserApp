@@ -25,5 +25,8 @@
   "crs": "نظام الإسناد الإحداثي",
   "bounds": "الحدود (أدنى X، أدنى Y، أقصى X، أقصى Y)",
   "noData": "قيمة NoData",
-  "unavailable": "غير متاح"
+  "unavailable": "غير متاح",
+  "downloadPng": "تنزيل PNG",
+  "pngDimensions": "أبعاد PNG",
+  "pngError": "تعذّر إنشاء ملف PNG. حاول تنزيله مجددًا."
 }
