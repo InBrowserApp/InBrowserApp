@@ -31,6 +31,17 @@ it("returns element markup and attribute or text values", () => {
   })
 })
 
+it("retains processing instruction targets and comment delimiters", () => {
+  const document = "<?demo a=b?><root><!--literal--></root>"
+  expect(
+    evaluateXPath(document, "/processing-instruction() | //comment()", "")
+  ).toMatchObject({
+    kind: "nodes",
+    count: 2,
+    value: "<?demo a=b?>\n<!--literal-->",
+  })
+})
+
 it("preserves numeric, Boolean, and string result types", () => {
   expect(evaluateXPath(xml, "count(//book)", "")).toMatchObject({
     kind: "number",
@@ -65,7 +76,7 @@ it("reports XML syntax separately from XPath and bad namespace declarations", ()
 
 it("reads the concise error text from a Chromium-style parser error", () => {
   const failure = new DOMParser().parseFromString(
-    '<parsererror xmlns="http://www.w3.org/1999/xhtml"><div style="font-family:monospace">Unexpected closing tag</div><h3>Technical details</h3></parsererror>',
+    '<root><parsererror xmlns="http://www.w3.org/1999/xhtml" style="display:block"><h3>XML errors</h3><div style="font-family:monospace">Unexpected closing tag</div><h3>Document preview</h3></parsererror></root>',
     "application/xml"
   )
   vi.spyOn(DOMParser.prototype, "parseFromString").mockReturnValueOnce(failure)
@@ -82,11 +93,31 @@ it("treats ordinary elements named parsererror as XML data", () => {
   })
   expect(
     evaluateXPath(
-      '<parsererror xmlns="http://www.w3.org/1999/xhtml"><div>data</div></parsererror>',
-      "/*",
+      '<root xmlns="http://www.w3.org/1999/xhtml"><parsererror><div style="color:red">data</div></parsererror></root>',
+      "count(//*)",
       ""
     )
-  ).toMatchObject({ kind: "nodes", count: 1 })
+  ).toMatchObject({ kind: "number", value: "3" })
+  for (const children of [
+    "<h3>Report</h3>",
+    "<h2>Report</h2><div style='color:red'>Data</div><h3>End</h3>",
+    "<h3>Report</h3><p>Data</p><h3>End</h3>",
+    "<h3>Report</h3><div>Data</div><h3>End</h3>",
+    "<h3>Report</h3><div style='color:red'>Data</div><p>End</p>",
+  ]) {
+    const input = `<parsererror xmlns="http://www.w3.org/1999/xhtml" style="display:block">${children}</parsererror>`
+    expect(evaluateXPath(input, "/*", "")).toMatchObject({
+      kind: "nodes",
+      count: 1,
+    })
+  }
+  expect(
+    evaluateXPath(
+      '<root><parsererror xmlns="http://www.mozilla.org/newlayout/xml/parsererror.xml">Data</parsererror></root>',
+      "count(//*)",
+      ""
+    )
+  ).toMatchObject({ kind: "number", value: "2" })
 })
 
 it("passes declared, custom and collision-free default namespace prefixes to the XPath engine", () => {

@@ -24,6 +24,7 @@ export function XPathResults({
 }) {
   const format = new Intl.NumberFormat(lang)
   const invalid = outcome && ("detail" in outcome || "line" in outcome)
+  const result = outcome && "value" in outcome ? outcome : null
   let status = outcome ? m[outcome.kind] : m.empty
   if (outcome?.kind === "nodes") {
     status = outcome.count
@@ -65,35 +66,29 @@ export function XPathResults({
             {outcome.detail}
           </p>
         )}
-        {outcome && "value" in outcome && (
+        {result?.value ? (
           <>
-            {outcome.value ? (
-              <>
-                <Textarea
-                  aria-label={m.results}
-                  readOnly
-                  value={outcome.value.slice(0, previewLimit)}
-                  dir="ltr"
-                  className="h-40 resize-y font-mono leading-6"
-                />
-                {outcome.value.length > previewLimit && (
-                  <p className="text-sm text-muted-foreground">{m.preview}</p>
-                )}
-                <ToolCopyButton
-                  className="justify-self-start"
-                  value={outcome.value}
-                  copyLabel={m.copy}
-                  copiedLabel={m.copied}
-                  failedLabel={m.copyFailed}
-                />
-              </>
-            ) : (
-              (outcome.kind !== "nodes" || !!outcome.count) && (
-                <p className="text-sm">{m.emptyValue}</p>
-              )
+            <Textarea
+              aria-label={m.results}
+              readOnly
+              value={result.value.slice(0, previewLimit)}
+              dir="ltr"
+              className="h-40 resize-y font-mono leading-6"
+            />
+            {result.value.length > previewLimit && (
+              <p className="text-sm text-muted-foreground">{m.preview}</p>
             )}
+            <ToolCopyButton
+              className="justify-self-start"
+              value={result.value}
+              copyLabel={m.copy}
+              copiedLabel={m.copied}
+              failedLabel={m.copyFailed}
+            />
           </>
-        )}
+        ) : result && (result.kind !== "nodes" || result.count > 0) ? (
+          <p className="text-sm">{m.emptyValue}</p>
+        ) : null}
       </CardContent>
     </Card>
   )

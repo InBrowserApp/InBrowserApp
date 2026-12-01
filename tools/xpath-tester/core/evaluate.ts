@@ -27,7 +27,8 @@ function readBindings(
 }
 
 function getDefaultPrefix(root: Element, bindings: Map<string, string>) {
-  if (!root.lookupNamespaceURI(null)) return undefined
+  const uri = root.lookupNamespaceURI(null)
+  if (!uri) return undefined
   let candidate = "ns"
   for (
     let index = 2;
@@ -36,7 +37,34 @@ function getDefaultPrefix(root: Element, bindings: Map<string, string>) {
   ) {
     candidate = "ns" + index
   }
+  bindings.set(candidate, uri)
   return candidate
+}
+
+function readParserError(document: Document) {
+  const root = document.documentElement
+  if (
+    root.namespaceURI === parserErrorNamespace &&
+    root.localName === "parsererror"
+  ) {
+    return root.textContent
+  }
+  for (const marker of document.getElementsByTagNameNS(
+    htmlNamespace,
+    "parsererror"
+  )) {
+    if (!marker.hasAttribute("style") || marker.children.length !== 3) continue
+    const [heading, detail, footer] = marker.children
+    if (
+      heading.localName === "h3" &&
+      detail.localName === "div" &&
+      detail.hasAttribute("style") &&
+      footer.localName === "h3"
+    ) {
+      return detail.textContent
+    }
+  }
+  return null
 }
 
 function evaluateXPath(
@@ -45,15 +73,9 @@ function evaluateXPath(
   namespaces: string
 ): XPathOutcome {
   const document = new DOMParser().parseFromString(xml, "application/xml")
-  const parserError =
-    document.getElementsByTagNameNS(parserErrorNamespace, "parsererror")[0] ??
-    Array.from(
-      document.getElementsByTagNameNS(htmlNamespace, "parsererror")
-    ).find((marker) => marker.querySelector("div[style]"))
-  if (parserError) {
-    const detail =
-      parserError.querySelector("div")?.textContent ?? parserError.textContent!
-    return { kind: "invalidXml", detail: detail.trim() }
+  const parserError = readParserError(document)
+  if (parserError !== null) {
+    return { kind: "invalidXml", detail: parserError.trim() }
   }
 
   const bindingResult = readBindings(namespaces)
@@ -64,7 +86,6 @@ function evaluateXPath(
   const defaultPrefix = getDefaultPrefix(root, bindings)
   const resolve = (prefix: string | null) => {
     if (!prefix) return null
-    if (prefix === defaultPrefix) return root.lookupNamespaceURI(null)
     return bindings.get(prefix) ?? root.lookupNamespaceURI(prefix)
   }
 
@@ -99,7 +120,15 @@ function evaluateXPath(
           node;
           node = result.iterateNext()
         ) {
-          values.push(node.nodeValue ?? serializer.serializeToString(node))
+          switch (node.nodeType) {
+            case Node.ATTRIBUTE_NODE:
+            case Node.TEXT_NODE:
+            case Node.CDATA_SECTION_NODE:
+              values.push(node.nodeValue!)
+              break
+            default:
+              values.push(serializer.serializeToString(node))
+          }
         }
         return {
           kind: "nodes",
