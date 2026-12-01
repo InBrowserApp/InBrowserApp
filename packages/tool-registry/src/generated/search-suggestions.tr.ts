@@ -2153,6 +2153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "KDV ve Satış Vergisi Hesaplayıcı",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "Ekran Kaydedici",
     slug: "screen-recorder",

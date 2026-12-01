@@ -1,0 +1,17 @@
+{
+  "conversion": "Konversi",
+  "addTax": "Tambah pajak",
+  "removeTax": "Pisahkan pajak",
+  "beforeTax": "Harga sebelum pajak",
+  "includingTax": "Harga termasuk pajak",
+  "taxRate": "Tarif pajak (%)",
+  "decimalPlaces": "Jumlah angka desimal",
+  "breakdown": "Rincian harga",
+  "taxAmount": "Jumlah pajak",
+  "priceError": "Masukkan harga sebesar nol atau lebih.",
+  "rateError": "Masukkan tarif pajak sebesar nol atau lebih.",
+  "emptyResult": "Masukkan harga dan tarif pajak untuk melihat rinciannya.",
+  "copyResult": "Salin harga hasil konversi",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

@@ -1,0 +1,17 @@
+{
+  "conversion": "Conversion",
+  "addTax": "Add tax",
+  "removeTax": "Remove tax",
+  "beforeTax": "Price before tax",
+  "includingTax": "Price including tax",
+  "taxRate": "Tax rate (%)",
+  "decimalPlaces": "Decimal places",
+  "breakdown": "Price breakdown",
+  "taxAmount": "Tax amount",
+  "priceError": "Enter a price of zero or more.",
+  "rateError": "Enter a tax rate of zero or more.",
+  "emptyResult": "Enter a price and tax rate to see the breakdown.",
+  "copyResult": "Copy converted price",
+  "copied": "Copied",
+  "copyFailed": "Could not copy"
+}

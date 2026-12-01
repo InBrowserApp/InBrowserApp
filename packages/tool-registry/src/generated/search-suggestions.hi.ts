@@ -2153,6 +2153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "GST, वैट और बिक्री कर कैलकुलेटर",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "स्क्रीन रिकॉर्डर",
     slug: "screen-recorder",

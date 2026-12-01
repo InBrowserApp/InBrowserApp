@@ -2153,6 +2153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "세금 포함·제외 가격 계산기",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "화면 녹화기",
     slug: "screen-recorder",

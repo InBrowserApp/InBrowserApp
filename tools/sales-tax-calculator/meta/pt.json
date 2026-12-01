@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de impostos sobre vendas e IVA",
+  "description": "Adicione IVA, GST ou outro imposto sobre vendas a um preço ou retire o valor do imposto do total. Informe a alíquota para ver o preço sem imposto, o imposto e o preço final."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de TVA et taxes de vente",
+  "description": "Ajoutez la TVA, la TPS ou une autre taxe de vente à un prix, ou retirez-la du total. Saisissez le taux pour afficher le prix HT, le montant de la taxe et le prix TTC."
+}

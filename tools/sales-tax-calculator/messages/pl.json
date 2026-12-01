@@ -1,0 +1,17 @@
+{
+  "conversion": "Tryb przeliczenia",
+  "addTax": "Dolicz podatek",
+  "removeTax": "Wyodrębnij podatek",
+  "beforeTax": "Cena netto",
+  "includingTax": "Cena brutto",
+  "taxRate": "Stawka podatku (%)",
+  "decimalPlaces": "Miejsca po przecinku",
+  "breakdown": "Składniki ceny",
+  "taxAmount": "Kwota podatku",
+  "priceError": "Wpisz cenę wynoszącą co najmniej 0.",
+  "rateError": "Wpisz stawkę podatku wynoszącą co najmniej 0.",
+  "emptyResult": "Wpisz cenę i stawkę podatku, aby zobaczyć wyniki.",
+  "copyResult": "Skopiuj przeliczoną cenę",
+  "copied": "Skopiowano",
+  "copyFailed": "Kopiowanie się nie powiodło"
+}

@@ -2153,6 +2153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "misc",
+    name: "Tính giá trước thuế và giá đã gồm thuế",
+    slug: "sales-tax-calculator",
+  },
+  {
     category: "video",
     name: "Trình ghi màn hình",
     slug: "screen-recorder",

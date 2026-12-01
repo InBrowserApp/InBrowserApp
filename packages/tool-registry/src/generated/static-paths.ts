@@ -39562,6 +39562,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sales-tax-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "de",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "en",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "es",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "he",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "id",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "it",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "no",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "th",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sales-tax-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "screen-recorder",
     language: "ar",
   },

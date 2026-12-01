@@ -1,0 +1,4 @@
+{
+  "name": "Mehrwertsteuer-Rechner",
+  "description": "Berechne Nettopreis, Bruttopreis und Steuerbetrag für Mehrwertsteuer, GST oder eine andere Verkaufssteuer. Gib dazu den Preis und den passenden Steuersatz ein."
+}

@@ -1,0 +1,17 @@
+{
+  "conversion": "המרה",
+  "addTax": "הוספת מס",
+  "removeTax": "הסרת מס",
+  "beforeTax": "מחיר לפני מס",
+  "includingTax": "מחיר כולל מס",
+  "taxRate": "שיעור המס (%)",
+  "decimalPlaces": "ספרות אחרי הנקודה",
+  "breakdown": "פירוט המחיר",
+  "taxAmount": "סכום המס",
+  "priceError": "הזינו מחיר של אפס ומעלה.",
+  "rateError": "הזינו שיעור מס של אפס ומעלה.",
+  "emptyResult": "הזינו מחיר ושיעור מס כדי לראות את הפירוט.",
+  "copyResult": "העתקת המחיר לאחר המרה",
+  "copied": "הועתק",
+  "copyFailed": "ההעתקה נכשלה"
+}

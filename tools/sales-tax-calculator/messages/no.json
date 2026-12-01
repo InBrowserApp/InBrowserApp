@@ -1,0 +1,17 @@
+{
+  "conversion": "Omregning",
+  "addTax": "Legg til mva.",
+  "removeTax": "Trekk ut mva.",
+  "beforeTax": "Pris ekskl. mva.",
+  "includingTax": "Pris inkl. mva.",
+  "taxRate": "Avgiftssats (%)",
+  "decimalPlaces": "Desimaler",
+  "breakdown": "Prisoversikt",
+  "taxAmount": "Avgiftsbeløp",
+  "priceError": "Oppgi en pris på null eller mer.",
+  "rateError": "Oppgi en avgiftssats på null eller mer.",
+  "emptyResult": "Oppgi pris og avgiftssats for å se prisoversikten.",
+  "copyResult": "Kopier omregnet pris",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

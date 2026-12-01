@@ -1,0 +1,17 @@
+{
+  "conversion": "Dönüştürme",
+  "addTax": "Vergi ekle",
+  "removeTax": "Vergiyi çıkar",
+  "beforeTax": "Vergi hariç fiyat",
+  "includingTax": "Vergi dahil fiyat",
+  "taxRate": "Vergi oranı (%)",
+  "decimalPlaces": "Ondalık basamak",
+  "breakdown": "Fiyat dökümü",
+  "taxAmount": "Vergi tutarı",
+  "priceError": "Sıfır veya daha yüksek bir fiyat girin.",
+  "rateError": "Sıfır veya daha yüksek bir vergi oranı girin.",
+  "emptyResult": "Fiyat dökümünü görmek için fiyatı ve vergi oranını girin.",
+  "copyResult": "Hesaplanan fiyatı kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

@@ -1,0 +1,17 @@
+{
+  "conversion": "Omrekening",
+  "addTax": "Btw toevoegen",
+  "removeTax": "Btw terugrekenen",
+  "beforeTax": "Prijs excl. btw",
+  "includingTax": "Prijs incl. btw",
+  "taxRate": "Btw-tarief (%)",
+  "decimalPlaces": "Decimalen",
+  "breakdown": "Prijsopbouw",
+  "taxAmount": "Btw-bedrag",
+  "priceError": "Vul een prijs van nul of hoger in.",
+  "rateError": "Vul een btw-tarief van nul of hoger in.",
+  "emptyResult": "Vul een prijs en btw-tarief in om de prijsopbouw te zien.",
+  "copyResult": "Omgerekende prijs kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

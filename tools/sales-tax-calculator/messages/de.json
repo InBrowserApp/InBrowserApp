@@ -1,0 +1,17 @@
+{
+  "conversion": "Umrechnung",
+  "addTax": "Steuer aufschlagen",
+  "removeTax": "Steuer herausrechnen",
+  "beforeTax": "Nettopreis",
+  "includingTax": "Bruttopreis",
+  "taxRate": "Steuersatz (%)",
+  "decimalPlaces": "Dezimalstellen",
+  "breakdown": "Preisaufschlüsselung",
+  "taxAmount": "Steuerbetrag",
+  "priceError": "Gib einen Preis von null oder mehr ein.",
+  "rateError": "Gib einen Steuersatz von null oder mehr ein.",
+  "emptyResult": "Gib einen Preis und einen Steuersatz ein, um die Aufschlüsselung zu sehen.",
+  "copyResult": "Umgerechneten Preis kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}
