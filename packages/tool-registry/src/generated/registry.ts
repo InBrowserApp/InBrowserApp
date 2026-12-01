@@ -2653,7 +2653,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["mobile-app-inspection"],
-    relatedTools: ["ipa-metadata-viewer", "archive-viewer"],
+    relatedTools: [
+      "apk-permission-comparison",
+      "ipa-metadata-viewer",
+      "archive-viewer",
+    ],
+  },
+  {
+    slug: "apk-permission-comparison",
+    category: "developer",
+    icon: "columns-2",
+    tags: [
+      "apk",
+      "android",
+      "permission",
+      "manifest",
+      "compare",
+      "diff",
+      "sdk",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة أذونات APK",
+        description:
+          "قارن أذونات Android في ملفي APK. اطّلع على الأذونات المضافة والمحذوفة وتغييرات حدود SDK والعلامات واسم الحزمة والإصدار لكل تطبيق في متصفحك.",
+      },
+      de: {
+        name: "APK-Berechtigungen vergleichen",
+        description:
+          "Vergleiche Android-Berechtigungen in zwei APK-Dateien. Sieh hinzugefügte und entfernte Berechtigungen, geänderte SDK-Grenzen und Flags sowie Paket und Version jeder App.",
+      },
+      en: {
+        name: "APK Permission Comparison",
+        description:
+          "Compare Android permissions in two APK files. See added and removed permissions, changed SDK bounds and flags, and each app's package and version in your browser.",
+      },
+      es: {
+        name: "Comparar permisos de APK",
+        description:
+          "Compara los permisos de Android en dos archivos APK. Consulta permisos añadidos y eliminados, cambios en límites y atributos del SDK, y el paquete y versión de cada aplicación.",
+      },
+      fr: {
+        name: "Comparer les autorisations APK",
+        description:
+          "Comparez les autorisations Android de deux fichiers APK. Consultez les ajouts et suppressions, les modifications des limites SDK et attributs, ainsi que le package et la version de chaque application.",
+      },
+      he: {
+        name: "השוואת הרשאות APK",
+        description:
+          "השוו הרשאות Android בשני קובצי APK. הציגו בדפדפן הרשאות שנוספו והוסרו, שינויים במגבלות SDK ובדגלים ואת שם החבילה והגרסה של כל אפליקציה.",
+      },
+      hi: {
+        name: "APK अनुमति तुलना",
+        description:
+          "दो APK फ़ाइलों में Android अनुमतियों की तुलना करें। जोड़ी और हटाई गई अनुमतियाँ, SDK सीमाओं और फ़्लैग में बदलाव तथा प्रत्येक ऐप का पैकेज नाम और संस्करण ब्राउज़र में देखें।",
+      },
+      id: {
+        name: "Perbandingan Izin APK",
+        description:
+          "Bandingkan izin Android dalam dua berkas APK. Lihat izin yang ditambahkan dan dihapus, perubahan batas SDK dan flag, serta nama paket dan versi setiap aplikasi di peramban.",
+      },
+      it: {
+        name: "Confronto permessi APK",
+        description:
+          "Confronta i permessi Android di due file APK. Visualizza permessi aggiunti e rimossi, modifiche a limiti SDK e flag, pacchetto e versione di ogni app.",
+      },
+      ja: {
+        name: "APK権限比較",
+        description:
+          "2つのAPKファイルのAndroid権限を比較します。追加・削除された権限、SDKの制限やフラグの変更、各アプリのパッケージ名とバージョンをブラウザーで確認できます。",
+      },
+      ko: {
+        name: "APK 권한 비교",
+        description:
+          "두 APK 파일의 Android 권한을 비교합니다. 추가 및 제거된 권한, 변경된 SDK 제한과 플래그, 각 앱의 패키지 이름과 버전을 브라우저에서 확인하세요.",
+      },
+      ms: {
+        name: "Perbandingan Kebenaran APK",
+        description:
+          "Bandingkan kebenaran Android dalam dua fail APK. Lihat kebenaran yang ditambah dan dibuang, perubahan had SDK dan bendera, serta nama pakej dan versi setiap aplikasi dalam pelayar.",
+      },
+      nl: {
+        name: "APK-machtigingen vergelijken",
+        description:
+          "Vergelijk Android-machtigingen in twee APK-bestanden. Bekijk toegevoegde en verwijderde machtigingen, gewijzigde SDK-limieten en vlaggen, en pakket en versie van elke app.",
+      },
+      no: {
+        name: "Sammenlign APK-tillatelser",
+        description:
+          "Sammenlign Android-tillatelser i to APK-filer. Se tillatelser som er lagt til og fjernet, endrede SDK-grenser og flagg samt pakken og versjonen til hver app.",
+      },
+      pl: {
+        name: "Porównanie uprawnień APK",
+        description:
+          "Porównaj uprawnienia Androida w dwóch plikach APK. Sprawdź dodane i usunięte uprawnienia, zmienione limity SDK i flagi oraz pakiet i wersję każdej aplikacji.",
+      },
+      pt: {
+        name: "Comparar permissões de APK",
+        description:
+          "Compare permissões Android em dois ficheiros APK. Veja permissões adicionadas e removidas, alterações de limites SDK e sinalizadores, e o pacote e versão de cada aplicação.",
+      },
+      ru: {
+        name: "Сравнение разрешений APK",
+        description:
+          "Сравните разрешения Android в двух APK-файлах. Посмотрите добавленные и удалённые разрешения, изменения ограничений SDK и флагов, пакет и версию каждого приложения.",
+      },
+      sv: {
+        name: "Jämför APK-behörigheter",
+        description:
+          "Jämför Android-behörigheter i två APK-filer. Se tillagda och borttagna behörigheter, ändrade SDK-gränser och flaggor samt varje apps paket och version.",
+      },
+      th: {
+        name: "เปรียบเทียบสิทธิ์ APK",
+        description:
+          "เปรียบเทียบสิทธิ์ Android ในไฟล์ APK สองไฟล์ ดูสิทธิ์ที่เพิ่มและลบ ขอบเขต SDK และแฟล็กที่เปลี่ยน รวมถึงชื่อแพ็กเกจและเวอร์ชันของแต่ละแอปในเบราว์เซอร์",
+      },
+      tr: {
+        name: "APK İzin Karşılaştırma",
+        description:
+          "İki APK dosyasındaki Android izinlerini karşılaştırın. Eklenen ve kaldırılan izinleri, değişen SDK sınırlarını ve işaretlerini, uygulamaların paket adı ve sürümünü tarayıcınızda görün.",
+      },
+      vi: {
+        name: "So sánh quyền APK",
+        description:
+          "So sánh quyền Android trong hai tệp APK. Xem quyền được thêm, bị xóa, giới hạn SDK và cờ thay đổi, cùng tên gói và phiên bản của từng ứng dụng trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "APK 权限对比",
+        description:
+          "在浏览器中对比两个 APK 声明的 Android 权限，查看新增和移除的权限、SDK 限制和标志变化，以及应用包名和版本。",
+      },
+      "zh-TW": {
+        name: "APK 權限比較",
+        description:
+          "比較兩個 APK 檔案中的 Android 權限，查看新增與移除的權限、SDK 限制及旗標變更，以及各應用程式的套件名稱和版本。",
+      },
+    },
+    relatedGroups: ["mobile-app-inspection"],
+    relatedTools: [
+      "apk-manifest-viewer",
+      "file-checksum-verifier",
+      "binary-file-comparison",
+    ],
   },
   {
     slug: "apng-maker",
@@ -76296,7 +76437,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["mobile-app-inspection"],
-    relatedTools: ["ipa-metadata-viewer", "archive-viewer"],
+    relatedTools: [
+      "apk-permission-comparison",
+      "ipa-metadata-viewer",
+      "archive-viewer",
+    ],
+  },
+  "apk-permission-comparison": {
+    slug: "apk-permission-comparison",
+    category: "developer",
+    icon: "columns-2",
+    tags: [
+      "apk",
+      "android",
+      "permission",
+      "manifest",
+      "compare",
+      "diff",
+      "sdk",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة أذونات APK",
+        description:
+          "قارن أذونات Android في ملفي APK. اطّلع على الأذونات المضافة والمحذوفة وتغييرات حدود SDK والعلامات واسم الحزمة والإصدار لكل تطبيق في متصفحك.",
+      },
+      de: {
+        name: "APK-Berechtigungen vergleichen",
+        description:
+          "Vergleiche Android-Berechtigungen in zwei APK-Dateien. Sieh hinzugefügte und entfernte Berechtigungen, geänderte SDK-Grenzen und Flags sowie Paket und Version jeder App.",
+      },
+      en: {
+        name: "APK Permission Comparison",
+        description:
+          "Compare Android permissions in two APK files. See added and removed permissions, changed SDK bounds and flags, and each app's package and version in your browser.",
+      },
+      es: {
+        name: "Comparar permisos de APK",
+        description:
+          "Compara los permisos de Android en dos archivos APK. Consulta permisos añadidos y eliminados, cambios en límites y atributos del SDK, y el paquete y versión de cada aplicación.",
+      },
+      fr: {
+        name: "Comparer les autorisations APK",
+        description:
+          "Comparez les autorisations Android de deux fichiers APK. Consultez les ajouts et suppressions, les modifications des limites SDK et attributs, ainsi que le package et la version de chaque application.",
+      },
+      he: {
+        name: "השוואת הרשאות APK",
+        description:
+          "השוו הרשאות Android בשני קובצי APK. הציגו בדפדפן הרשאות שנוספו והוסרו, שינויים במגבלות SDK ובדגלים ואת שם החבילה והגרסה של כל אפליקציה.",
+      },
+      hi: {
+        name: "APK अनुमति तुलना",
+        description:
+          "दो APK फ़ाइलों में Android अनुमतियों की तुलना करें। जोड़ी और हटाई गई अनुमतियाँ, SDK सीमाओं और फ़्लैग में बदलाव तथा प्रत्येक ऐप का पैकेज नाम और संस्करण ब्राउज़र में देखें।",
+      },
+      id: {
+        name: "Perbandingan Izin APK",
+        description:
+          "Bandingkan izin Android dalam dua berkas APK. Lihat izin yang ditambahkan dan dihapus, perubahan batas SDK dan flag, serta nama paket dan versi setiap aplikasi di peramban.",
+      },
+      it: {
+        name: "Confronto permessi APK",
+        description:
+          "Confronta i permessi Android di due file APK. Visualizza permessi aggiunti e rimossi, modifiche a limiti SDK e flag, pacchetto e versione di ogni app.",
+      },
+      ja: {
+        name: "APK権限比較",
+        description:
+          "2つのAPKファイルのAndroid権限を比較します。追加・削除された権限、SDKの制限やフラグの変更、各アプリのパッケージ名とバージョンをブラウザーで確認できます。",
+      },
+      ko: {
+        name: "APK 권한 비교",
+        description:
+          "두 APK 파일의 Android 권한을 비교합니다. 추가 및 제거된 권한, 변경된 SDK 제한과 플래그, 각 앱의 패키지 이름과 버전을 브라우저에서 확인하세요.",
+      },
+      ms: {
+        name: "Perbandingan Kebenaran APK",
+        description:
+          "Bandingkan kebenaran Android dalam dua fail APK. Lihat kebenaran yang ditambah dan dibuang, perubahan had SDK dan bendera, serta nama pakej dan versi setiap aplikasi dalam pelayar.",
+      },
+      nl: {
+        name: "APK-machtigingen vergelijken",
+        description:
+          "Vergelijk Android-machtigingen in twee APK-bestanden. Bekijk toegevoegde en verwijderde machtigingen, gewijzigde SDK-limieten en vlaggen, en pakket en versie van elke app.",
+      },
+      no: {
+        name: "Sammenlign APK-tillatelser",
+        description:
+          "Sammenlign Android-tillatelser i to APK-filer. Se tillatelser som er lagt til og fjernet, endrede SDK-grenser og flagg samt pakken og versjonen til hver app.",
+      },
+      pl: {
+        name: "Porównanie uprawnień APK",
+        description:
+          "Porównaj uprawnienia Androida w dwóch plikach APK. Sprawdź dodane i usunięte uprawnienia, zmienione limity SDK i flagi oraz pakiet i wersję każdej aplikacji.",
+      },
+      pt: {
+        name: "Comparar permissões de APK",
+        description:
+          "Compare permissões Android em dois ficheiros APK. Veja permissões adicionadas e removidas, alterações de limites SDK e sinalizadores, e o pacote e versão de cada aplicação.",
+      },
+      ru: {
+        name: "Сравнение разрешений APK",
+        description:
+          "Сравните разрешения Android в двух APK-файлах. Посмотрите добавленные и удалённые разрешения, изменения ограничений SDK и флагов, пакет и версию каждого приложения.",
+      },
+      sv: {
+        name: "Jämför APK-behörigheter",
+        description:
+          "Jämför Android-behörigheter i två APK-filer. Se tillagda och borttagna behörigheter, ändrade SDK-gränser och flaggor samt varje apps paket och version.",
+      },
+      th: {
+        name: "เปรียบเทียบสิทธิ์ APK",
+        description:
+          "เปรียบเทียบสิทธิ์ Android ในไฟล์ APK สองไฟล์ ดูสิทธิ์ที่เพิ่มและลบ ขอบเขต SDK และแฟล็กที่เปลี่ยน รวมถึงชื่อแพ็กเกจและเวอร์ชันของแต่ละแอปในเบราว์เซอร์",
+      },
+      tr: {
+        name: "APK İzin Karşılaştırma",
+        description:
+          "İki APK dosyasındaki Android izinlerini karşılaştırın. Eklenen ve kaldırılan izinleri, değişen SDK sınırlarını ve işaretlerini, uygulamaların paket adı ve sürümünü tarayıcınızda görün.",
+      },
+      vi: {
+        name: "So sánh quyền APK",
+        description:
+          "So sánh quyền Android trong hai tệp APK. Xem quyền được thêm, bị xóa, giới hạn SDK và cờ thay đổi, cùng tên gói và phiên bản của từng ứng dụng trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "APK 权限对比",
+        description:
+          "在浏览器中对比两个 APK 声明的 Android 权限，查看新增和移除的权限、SDK 限制和标志变化，以及应用包名和版本。",
+      },
+      "zh-TW": {
+        name: "APK 權限比較",
+        description:
+          "比較兩個 APK 檔案中的 Android 權限，查看新增與移除的權限、SDK 限制及旗標變更，以及各應用程式的套件名稱和版本。",
+      },
+    },
+    relatedGroups: ["mobile-app-inspection"],
+    relatedTools: [
+      "apk-manifest-viewer",
+      "file-checksum-verifier",
+      "binary-file-comparison",
+    ],
   },
   "apng-maker": {
     slug: "apng-maker",

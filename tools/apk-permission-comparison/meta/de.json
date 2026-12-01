@@ -1,0 +1,4 @@
+{
+  "name": "APK-Berechtigungen vergleichen",
+  "description": "Vergleiche Android-Berechtigungen in zwei APK-Dateien. Sieh hinzugefügte und entfernte Berechtigungen, geänderte SDK-Grenzen und Flags sowie Paket und Version jeder App."
+}

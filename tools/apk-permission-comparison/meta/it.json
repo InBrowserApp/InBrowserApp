@@ -1,0 +1,4 @@
+{
+  "name": "Confronto permessi APK",
+  "description": "Confronta i permessi Android di due file APK. Visualizza permessi aggiunti e rimossi, modifiche a limiti SDK e flag, pacchetto e versione di ogni app."
+}

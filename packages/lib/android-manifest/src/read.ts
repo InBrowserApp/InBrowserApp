@@ -9,6 +9,45 @@ const permissionElements = new Set([
   "uses-permission-sdk-m",
 ])
 
+export type PermissionDeclaration = {
+  name: string
+  minApi: number | null
+  attributes: { name: string; value: string }[]
+}
+
+function permissionValue({ localName, value }: Attr) {
+  if (localName === "usesPermissionFlags" && Number(value) === 0x10000)
+    return "neverForLocation"
+  if (localName === "maxSdkVersion" && /^(?:0x[\da-f]+|\d+)$/i.test(value))
+    return String(Number(value))
+  return value
+}
+
+function permissionDeclarations(children: Element[]) {
+  const declarations: PermissionDeclaration[] = []
+  for (const child of children) {
+    if (!permissionElements.has(child.localName)) continue
+    const name = child.getAttributeNS(android, "name")
+    if (!name) continue
+    const attributes = Array.from(child.attributes)
+      .filter(
+        (attribute) =>
+          attribute.namespaceURI === android && attribute.localName !== "name"
+      )
+      .map((attribute) => ({
+        name: attribute.localName,
+        value: permissionValue(attribute),
+      }))
+      .sort((left, right) => (left.name < right.name ? -1 : 1))
+    declarations.push({
+      name,
+      minApi: child.localName === "uses-permission" ? null : 23,
+      attributes,
+    })
+  }
+  return declarations
+}
+
 function decodeText(bytes: Uint8Array) {
   const encoding =
     bytes[0] === 0xff && bytes[1] === 0xfe
@@ -59,7 +98,7 @@ function versionCode(root: Element) {
   }
 }
 
-export function readManifestBytes(bytes: Uint8Array) {
+function decodeManifest(bytes: Uint8Array) {
   const isBinary = bytes[0] === 3 && bytes[1] === 0
   const text = isBinary ? null : decodeText(bytes)
   const document =
@@ -68,25 +107,31 @@ export function readManifestBytes(bytes: Uint8Array) {
       : new DOMParser().parseFromString(text, "application/xml")
   const root = document.documentElement
   if (root.localName !== "manifest") throw new Error("Missing manifest element")
+  return { text, document, root }
+}
+
+function manifestInfo(root: Element) {
   const children = Array.from(root.children)
   const sdk = children.find((child) => child.localName === "uses-sdk")
-  const permissions = Array.from(
-    new Set(
-      children
-        .filter((child) => permissionElements.has(child.localName))
-        .flatMap((child) => {
-          const permission = child.getAttributeNS(android, "name")
-          return permission ? [permission] : []
-        })
-    )
-  )
+  const declarations = permissionDeclarations(children)
   return {
     packageName: root.getAttribute("package"),
     versionName: root.getAttributeNS(android, "versionName"),
     versionCode: versionCode(root),
     minSdk: sdk?.getAttributeNS(android, "minSdkVersion"),
     targetSdk: sdk?.getAttributeNS(android, "targetSdkVersion"),
-    permissions,
+    declarations,
+  }
+}
+
+export type ManifestInfo = ReturnType<typeof manifestInfo>
+
+export function readManifestBytes(bytes: Uint8Array) {
+  const { root, text, document } = decodeManifest(bytes)
+  const info = manifestInfo(root)
+  return {
+    ...info,
+    permissions: [...new Set(info.declarations.map(({ name }) => name))],
     xml:
       text === null
         ? formatBinaryDocument(document)
@@ -97,10 +142,12 @@ export function readManifestBytes(bytes: Uint8Array) {
   }
 }
 
-export async function openManifest(file: File) {
+async function isZip(file: File) {
   const prefix = new Uint8Array(await file.slice(0, 4).arrayBuffer())
-  const isZip = prefix[0] === 0x50 && prefix[1] === 0x4b
-  if (!isZip) return readManifestBytes(new Uint8Array(await file.arrayBuffer()))
+  return prefix[0] === 0x50 && prefix[1] === 0x4b
+}
+
+async function readApkManifest(file: File) {
   const archive = await openArchive(file)
   try {
     if (
@@ -110,8 +157,21 @@ export async function openManifest(file: File) {
     )
       return null
     const manifest = await archive.readEntry(manifestName)
-    return readManifestBytes(new Uint8Array(await manifest.arrayBuffer()))
+    return new Uint8Array(await manifest.arrayBuffer())
   } finally {
     await archive.dispose()
   }
+}
+
+export async function openManifest(file: File) {
+  const bytes = (await isZip(file))
+    ? await readApkManifest(file)
+    : new Uint8Array(await file.arrayBuffer())
+  return bytes ? readManifestBytes(bytes) : null
+}
+
+export async function openApkInfo(file: File) {
+  if (!(await isZip(file))) throw new Error("Expected an Android APK archive")
+  const bytes = await readApkManifest(file)
+  return bytes ? manifestInfo(decodeManifest(bytes).root) : null
 }

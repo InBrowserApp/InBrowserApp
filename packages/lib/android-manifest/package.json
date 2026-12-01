@@ -1,0 +1,13 @@
+{
+  "name": "@workspace/android-manifest",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./read": "./src/read.ts",
+    "./binary-xml": "./src/binary-xml.ts"
+  },
+  "dependencies": {
+    "@workspace/archive": "workspace:*"
+  }
+}

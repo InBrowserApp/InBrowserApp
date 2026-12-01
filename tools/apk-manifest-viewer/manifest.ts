@@ -13,5 +13,9 @@ export const tool = defineTool({
     "viewer",
   ],
   relatedGroups: ["mobile-app-inspection"],
-  relatedTools: ["ipa-metadata-viewer", "archive-viewer"],
+  relatedTools: [
+    "apk-permission-comparison",
+    "ipa-metadata-viewer",
+    "archive-viewer",
+  ],
 })

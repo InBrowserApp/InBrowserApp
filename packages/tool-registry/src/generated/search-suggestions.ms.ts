@@ -103,6 +103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apk-manifest-viewer",
   },
   {
+    category: "developer",
+    name: "Perbandingan Kebenaran APK",
+    slug: "apk-permission-comparison",
+  },
+  {
     category: "image",
     name: "Pembuat APNG",
     slug: "apng-maker",

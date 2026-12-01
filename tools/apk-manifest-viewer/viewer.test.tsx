@@ -3,10 +3,13 @@ import { readFileSync } from "node:fs"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { openArchive } from "@workspace/archive/archive"
 import { afterAll, afterEach, beforeAll, expect, test, vi } from "vitest"
-import { decodeBinaryXml } from "./binary-xml"
+import { decodeBinaryXml } from "@workspace/android-manifest/binary-xml"
 import Client from "./client"
 import m from "./messages/en.json"
-import { openManifest, readManifestBytes } from "./read"
+import {
+  openManifest,
+  readManifestBytes,
+} from "@workspace/android-manifest/read"
 
 const android = "http://schemas.android.com/apk/res/android"
 const apk = readFileSync("tools/apk-manifest-viewer/fixtures/trail-notes.apk")
