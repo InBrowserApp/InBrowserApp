@@ -2144,7 +2144,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "판매세·부가가치세 계산기",
+    name: "세금 포함·제외 가격 계산기",
     slug: "sales-tax-calculator",
   },
   {

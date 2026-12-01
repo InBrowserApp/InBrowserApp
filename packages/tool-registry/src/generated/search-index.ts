@@ -54787,12 +54787,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Aggiungi o scorpora l’IVA, la GST o un’altra imposta sulle vendite. Inserisci l’aliquota per vedere il prezzo al netto dell’imposta, l’importo dell’imposta e il prezzo finale.",
       },
       ja: {
-        name: "販売税・付加価値税計算ツール",
+        name: "税込・税抜価格計算ツール",
         description:
           "入力した税率で価格に販売税・VAT・GSTを加算するか、税込価格から税額を求めます。税抜価格、税額、税込価格を確認できます。",
       },
       ko: {
-        name: "판매세·부가가치세 계산기",
+        name: "세금 포함·제외 가격 계산기",
         description:
           "입력한 세율로 가격에 판매세, VAT 또는 GST를 더하거나 포함된 세금을 분리합니다. 세금 제외 가격, 세액, 세금 포함 가격을 확인하세요.",
       },
@@ -54847,12 +54847,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Cộng hoặc tách thuế bán hàng, thuế GTGT (VAT) hay GST. Nhập thuế suất để xem giá chưa thuế, tiền thuế và giá đã gồm thuế.",
       },
       "zh-CN": {
-        name: "销售税与增值税计算器",
+        name: "含税与不含税价格计算器",
         description:
           "根据输入的税率为价格加税，或从含税总价中拆出销售税、增值税或 GST，查看不含税价格、税额和含税价格。",
       },
       "zh-TW": {
-        name: "銷售稅與加值稅計算機",
+        name: "含稅與未稅價格計算機",
         description:
           "根據輸入的稅率為價格加稅，或從含稅總價中拆出銷售稅、加值稅或 GST，查看未稅價格、稅額和含稅價格。",
       },

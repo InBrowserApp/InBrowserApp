@@ -1,6 +1,6 @@
 ## Add sales tax, VAT, or GST to a price
 
-Choose **Add tax** if you know the price before tax. Enter that price and the tax rate as a percentage. The calculator applies the rate to the base price and adds the tax to find the final amount.
+Choose **Add tax** if you know the price before tax. Enter that price, then enter the tax rate as a percentage. The calculator applies the rate to the base price and adds the tax to find the final amount.
 
 - **Tax amount** = price before tax × (tax rate ÷ 100).
 - **Price including tax** = price before tax + tax amount.

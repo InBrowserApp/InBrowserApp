@@ -49,12 +49,16 @@ function SalesTaxCalculator({
   const percent = readAmount(rate, lang)
   const result =
     amount && percent ? convertTax(amount, percent, mode, places) : null
-  const inputKey = mode === "addTax" ? "beforeTax" : "includingTax"
-  const outputKey = mode === "addTax" ? "includingTax" : "beforeTax"
-  const moneyFormat = new Intl.NumberFormat(lang, {
+  const [inputKey, outputKey] =
+    mode === "addTax"
+      ? (["beforeTax", "includingTax"] as const)
+      : (["includingTax", "beforeTax"] as const)
+  const resultKeys = [outputKey, inputKey, "taxAmount"] as const
+  const moneyOptions = {
     minimumFractionDigits: places,
     maximumFractionDigits: places,
-  })
+  }
+  const moneyFormat = new Intl.NumberFormat(lang, moneyOptions)
   const fields = [
     {
       key: "price",
@@ -75,8 +79,7 @@ function SalesTaxCalculator({
     result &&
     formatAmount(
       new Intl.NumberFormat(lang, {
-        minimumFractionDigits: places,
-        maximumFractionDigits: places,
+        ...moneyOptions,
         useGrouping: false,
       }),
       result[outputKey],
@@ -159,7 +162,7 @@ function SalesTaxCalculator({
         <div role="status">
           {result ? (
             <dl className="grid grid-cols-2 gap-x-4 gap-y-3">
-              {[outputKey, inputKey, "taxAmount" as const].map((key) => (
+              {resultKeys.map((key) => (
                 <div
                   key={key}
                   className="min-w-0 first:col-span-2 first:border-b first:pb-3"

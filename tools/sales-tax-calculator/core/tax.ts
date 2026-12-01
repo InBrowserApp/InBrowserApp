@@ -13,12 +13,11 @@ export function convertTax(
   mode: TaxMode,
   places: DecimalPlaces
 ) {
-  const amount = price.toDecimalPlaces(places, Decimal.ROUND_HALF_UP)
+  const round = (value: Decimal) =>
+    value.toDecimalPlaces(places, Decimal.ROUND_HALF_UP)
+  const amount = round(price)
   const divisor = mode === "addTax" ? 100 : percent.plus(100)
-  const tax = amount
-    .times(percent)
-    .div(divisor)
-    .toDecimalPlaces(places, Decimal.ROUND_HALF_UP)
+  const tax = round(amount.times(percent).div(divisor))
 
   return mode === "addTax"
     ? { beforeTax: amount, taxAmount: tax, includingTax: amount.plus(tax) }

@@ -2144,7 +2144,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "销售税与增值税计算器",
+    name: "含税与不含税价格计算器",
     slug: "sales-tax-calculator",
   },
   {
