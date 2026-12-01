@@ -1,0 +1,23 @@
+{
+  "language": "Format kod",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "Kod sumber",
+  "output": "Kod yang dikecilkan",
+  "sourceHint": "Tampal kod atau buka fail setempat.",
+  "empty": "Kecilkan kod sumber untuk melihat hasilnya di sini.",
+  "openFile": "Buka fail",
+  "useSample": "Guna contoh",
+  "minify": "Kecilkan",
+  "working": "Sedang mengecilkan…",
+  "fileError": "Fail tidak dapat dibaca. Cuba lagi atau tampal kandungannya.",
+  "minifyError": "Kod tidak dapat dikecilkan. Semak format yang dipilih dan sintaksnya.",
+  "copy": "Salin kod",
+  "copied": "Disalin",
+  "download": "Muat turun",
+  "originalSize": "Asal",
+  "minifiedSize": "Dikecilkan",
+  "reduction": "Pengurangan saiz",
+  "bytes": "{size} bait"
+}

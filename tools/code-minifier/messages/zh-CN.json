@@ -1,0 +1,23 @@
+{
+  "language": "代码格式",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "源代码",
+  "output": "压缩后的代码",
+  "sourceHint": "粘贴代码或打开本地文件。",
+  "empty": "压缩源代码后，结果将显示在这里。",
+  "openFile": "打开文件",
+  "useSample": "使用示例",
+  "minify": "压缩",
+  "working": "正在压缩…",
+  "fileError": "无法读取文件。请重试或粘贴其内容。",
+  "minifyError": "无法压缩代码。请检查所选格式和语法。",
+  "copy": "复制代码",
+  "copied": "已复制",
+  "download": "下载",
+  "originalSize": "原始大小",
+  "minifiedSize": "压缩后大小",
+  "reduction": "体积减少",
+  "bytes": "{size} 字节"
+}

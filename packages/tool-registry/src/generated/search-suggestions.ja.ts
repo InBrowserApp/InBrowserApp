@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "HTML・CSS・JavaScript 圧縮ツール",
+    slug: "code-minifier",
+  },
+  {
+    category: "developer",
     name: "コードスクリーンショット生成ツール",
     slug: "code-screenshot-generator",
   },

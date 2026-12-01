@@ -1,0 +1,23 @@
+{
+  "language": "Formato do código",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "Código-fonte",
+  "output": "Código minificado",
+  "sourceHint": "Cole o código ou abra um arquivo local.",
+  "empty": "Minifique o código-fonte para ver o resultado aqui.",
+  "openFile": "Abrir arquivo",
+  "useSample": "Usar exemplo",
+  "minify": "Minificar",
+  "working": "Minificando…",
+  "fileError": "Não foi possível ler o arquivo. Tente novamente ou cole o conteúdo.",
+  "minifyError": "Não foi possível minificar o código. Confira o formato selecionado e a sintaxe.",
+  "copy": "Copiar código",
+  "copied": "Copiado",
+  "download": "Baixar",
+  "originalSize": "Original",
+  "minifiedSize": "Minificado",
+  "reduction": "Redução de tamanho",
+  "bytes": "{size} bytes"
+}

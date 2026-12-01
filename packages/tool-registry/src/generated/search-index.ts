@@ -12514,6 +12514,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "code-minifier",
+    category: "developer",
+    icon: "minimize-2",
+    tags: ["html", "css", "javascript", "js", "minifier", "minify", "compress"],
+    locales: {
+      ar: {
+        name: "أداة تصغير شيفرات HTML وCSS وJavaScript",
+        description:
+          "صغّر شيفرة HTML أو CSS أو JavaScript في متصفحك. ألصق الشيفرة أو افتح ملفًا محليًا، وقارن الحجم بترميز UTF-8، ثم انسخ النتيجة أو نزّلها.",
+      },
+      de: {
+        name: "Minifier für HTML, CSS und JavaScript",
+        description:
+          "Minifizieren Sie HTML, CSS oder JavaScript direkt im Browser. Fügen Sie Code ein oder öffnen Sie eine lokale Datei, vergleichen Sie die UTF-8-Größen und kopieren oder laden Sie den minifizierten Code herunter.",
+      },
+      en: {
+        name: "HTML, CSS & JavaScript Minifier",
+        description:
+          "Minify HTML, CSS, or JavaScript in your browser. Paste code or open a local file, compare UTF-8 sizes, then copy or download the minified result.",
+      },
+      es: {
+        name: "Minificador de HTML, CSS y JavaScript",
+        description:
+          "Minifica HTML, CSS o JavaScript en tu navegador. Pega el código o abre un archivo local, compara los tamaños en UTF-8 y copia o descarga el resultado minificado.",
+      },
+      fr: {
+        name: "Minificateur HTML, CSS et JavaScript",
+        description:
+          "Minifiez du code HTML, CSS ou JavaScript dans votre navigateur. Collez le code ou ouvrez un fichier local, comparez les tailles en UTF-8, puis copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "מזעור קוד HTML, CSS ו-JavaScript",
+        description:
+          "מזערו קוד HTML, CSS או JavaScript ישירות בדפדפן. הדביקו קוד או פתחו קובץ מקומי, השוו את הגדלים בקידוד UTF-8 והעתיקו או הורידו את התוצאה.",
+      },
+      hi: {
+        name: "HTML, CSS और JavaScript मिनिफ़ायर",
+        description:
+          "HTML, CSS या JavaScript कोड का आकार ब्राउज़र में घटाएँ। कोड पेस्ट करें या अपने डिवाइस से फ़ाइल खोलें, UTF-8 में आकार की तुलना करें और मिनिफ़ाइड कोड कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Minifikasi HTML, CSS, dan JavaScript",
+        description:
+          "Minifikasi HTML, CSS, atau JavaScript di browser. Tempel kode atau buka file lokal, bandingkan ukuran dalam UTF-8, lalu salin atau unduh hasilnya.",
+      },
+      it: {
+        name: "Minificatore di HTML, CSS e JavaScript",
+        description:
+          "Minifica HTML, CSS o JavaScript nel browser. Incolla il codice o apri un file locale, confronta le dimensioni in UTF-8, quindi copia o scarica il risultato.",
+      },
+      ja: {
+        name: "HTML・CSS・JavaScript 圧縮ツール",
+        description:
+          "HTML、CSS、JavaScript をブラウザで圧縮。コードを貼り付けるかファイルを開き、UTF-8 のバイト数を比較して、圧縮後のコードをコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "HTML, CSS 및 JavaScript 압축기",
+        description:
+          "브라우저에서 HTML, CSS 또는 JavaScript를 압축하세요. 코드를 붙여 넣거나 로컬 파일을 열고 UTF-8 크기를 비교한 뒤 압축된 결과를 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengecil HTML, CSS dan JavaScript",
+        description:
+          "Kecilkan HTML, CSS atau JavaScript dalam pelayar anda. Tampal kod atau buka fail setempat, bandingkan saiz UTF-8, kemudian salin atau muat turun hasilnya.",
+      },
+      nl: {
+        name: "Minifier voor HTML, CSS en JavaScript",
+        description:
+          "Minificeer HTML, CSS of JavaScript in je browser. Plak code of open een lokaal bestand, vergelijk de grootte in UTF-8-bytes en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Minifisering av HTML, CSS og JavaScript",
+        description:
+          "Minifiser HTML, CSS eller JavaScript i nettleseren. Lim inn kode eller åpne en lokal fil, sammenlign størrelsene i UTF-8-byte og kopier eller last ned resultatet.",
+      },
+      pl: {
+        name: "Minifikator HTML, CSS i JavaScript",
+        description:
+          "Minifikuj HTML, CSS lub JavaScript w przeglądarce. Wklej kod lub otwórz plik lokalny, porównaj rozmiary w UTF-8, a następnie skopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Minificador de HTML, CSS e JavaScript",
+        description:
+          "Minifique HTML, CSS ou JavaScript no navegador. Cole o código ou abra um arquivo local, compare os tamanhos em UTF-8 e copie ou baixe o resultado minificado.",
+      },
+      ru: {
+        name: "Минификатор HTML, CSS и JavaScript",
+        description:
+          "Минифицируйте HTML, CSS или JavaScript прямо в браузере. Вставьте код или откройте локальный файл, сравните размеры в байтах UTF-8 и скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Minifierare för HTML, CSS och JavaScript",
+        description:
+          "Minifiera HTML, CSS eller JavaScript i webbläsaren. Klistra in kod eller öppna en lokal fil, jämför storlekarna i UTF-8 och kopiera eller ladda ned resultatet.",
+      },
+      th: {
+        name: "เครื่องมือย่อโค้ด HTML, CSS และ JavaScript",
+        description:
+          "ลดขนาดโค้ด HTML, CSS หรือ JavaScript ในเบราว์เซอร์ วางโค้ดหรือเปิดไฟล์จากอุปกรณ์ เปรียบเทียบขนาดเป็นไบต์ UTF-8 แล้วคัดลอกหรือดาวน์โหลดโค้ดที่ย่อแล้ว",
+      },
+      tr: {
+        name: "HTML, CSS ve JavaScript Küçültme Aracı",
+        description:
+          "HTML, CSS veya JavaScript kodunu tarayıcınızda küçültün. Kodu yapıştırın veya yerel dosya açın, UTF-8 boyutlarını karşılaştırın ve sonucu kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Công cụ rút gọn HTML, CSS và JavaScript",
+        description:
+          "Rút gọn HTML, CSS hoặc JavaScript ngay trong trình duyệt. Dán mã hoặc mở tệp trên máy, so sánh kích thước UTF-8, rồi sao chép hoặc tải kết quả đã rút gọn.",
+      },
+      "zh-CN": {
+        name: "HTML、CSS 和 JavaScript 压缩工具",
+        description:
+          "在浏览器中压缩 HTML、CSS 或 JavaScript。粘贴代码或打开本地文件，对比 UTF-8 字节大小，然后复制或下载压缩结果。",
+      },
+      "zh-TW": {
+        name: "HTML、CSS 與 JavaScript 壓縮工具",
+        description:
+          "在瀏覽器中壓縮 HTML、CSS 或 JavaScript。貼上程式碼或開啟本機檔案，比較壓縮前後的 UTF-8 大小，再複製或下載結果。",
+      },
+    },
+  },
+  {
     slug: "code-screenshot-generator",
     category: "developer",
     icon: "braces",

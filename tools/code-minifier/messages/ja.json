@@ -1,0 +1,23 @@
+{
+  "language": "コードの形式",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "ソースコード",
+  "output": "圧縮後のコード",
+  "sourceHint": "コードを貼り付けるか、ファイルを開きます。",
+  "empty": "ソースコードを圧縮すると、ここに結果が表示されます。",
+  "openFile": "ファイルを開く",
+  "useSample": "サンプルを使用",
+  "minify": "圧縮する",
+  "working": "圧縮中…",
+  "fileError": "ファイルを読み込めませんでした。開き直すか、内容を貼り付けてください。",
+  "minifyError": "コードを圧縮できませんでした。選択した形式とコードの構文を確認してください。",
+  "copy": "コードをコピー",
+  "copied": "コピーしました",
+  "download": "ダウンロード",
+  "originalSize": "圧縮前",
+  "minifiedSize": "圧縮後",
+  "reduction": "削減率",
+  "bytes": "{size} バイト"
+}

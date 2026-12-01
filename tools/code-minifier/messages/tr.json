@@ -1,0 +1,23 @@
+{
+  "language": "Kod biçimi",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "Kaynak kod",
+  "output": "Küçültülmüş kod",
+  "sourceHint": "Kodu yapıştırın veya yerel bir dosya açın.",
+  "empty": "Sonucu burada görmek için kaynak kodu küçültün.",
+  "openFile": "Dosya aç",
+  "useSample": "Örneği kullan",
+  "minify": "Kodu küçült",
+  "working": "Kod küçültülüyor…",
+  "fileError": "Dosya okunamadı. Yeniden deneyin veya içeriğini yapıştırın.",
+  "minifyError": "Kod küçültülemedi. Seçili biçimi ve sözdizimini kontrol edin.",
+  "copy": "Kodu kopyala",
+  "copied": "Kopyalandı",
+  "download": "İndir",
+  "originalSize": "Özgün",
+  "minifiedSize": "Küçültülmüş",
+  "reduction": "Boyut azalması",
+  "bytes": "{size} bayt"
+}

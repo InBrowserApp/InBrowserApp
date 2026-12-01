@@ -1,0 +1,4 @@
+{
+  "name": "HTML・CSS・JavaScript 圧縮ツール",
+  "description": "HTML、CSS、JavaScript をブラウザで圧縮。コードを貼り付けるかファイルを開き、UTF-8 のバイト数を比較して、圧縮後のコードをコピーまたはダウンロードできます。"
+}

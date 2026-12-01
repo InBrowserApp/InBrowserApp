@@ -1,0 +1,23 @@
+{
+  "language": "程式碼格式",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "原始程式碼",
+  "output": "壓縮後的程式碼",
+  "sourceHint": "貼上程式碼或開啟本機檔案。",
+  "empty": "壓縮原始程式碼後，結果會顯示在這裡。",
+  "openFile": "開啟檔案",
+  "useSample": "使用範例",
+  "minify": "壓縮",
+  "working": "壓縮中…",
+  "fileError": "無法讀取檔案。請再試一次，或直接貼上檔案內容。",
+  "minifyError": "無法壓縮程式碼。請檢查所選格式與語法。",
+  "copy": "複製程式碼",
+  "copied": "已複製",
+  "download": "下載",
+  "originalSize": "壓縮前",
+  "minifiedSize": "壓縮後",
+  "reduction": "縮減幅度",
+  "bytes": "{size} 位元組"
+}

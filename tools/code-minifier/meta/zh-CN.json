@@ -1,0 +1,4 @@
+{
+  "name": "HTML、CSS 和 JavaScript 压缩工具",
+  "description": "在浏览器中压缩 HTML、CSS 或 JavaScript。粘贴代码或打开本地文件，对比 UTF-8 字节大小，然后复制或下载压缩结果。"
+}

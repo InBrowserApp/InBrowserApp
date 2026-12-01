@@ -125,6 +125,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cidrs-merger-excluder": () => import("@tool/cidrs-merger-excluder/page"),
   "cityhash64-hash-text-or-file": () =>
     import("@tool/cityhash64-hash-text-or-file/page"),
+  "code-minifier": () => import("@tool/code-minifier/page"),
   "code-screenshot-generator": () =>
     import("@tool/code-screenshot-generator/page"),
   "color-contrast-checker": () => import("@tool/color-contrast-checker/page"),

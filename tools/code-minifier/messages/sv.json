@@ -1,0 +1,23 @@
+{
+  "language": "Kodformat",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "Källkod",
+  "output": "Minifierad kod",
+  "sourceHint": "Klistra in kod eller öppna en lokal fil.",
+  "empty": "Minifiera källkoden för att se resultatet här.",
+  "openFile": "Öppna fil",
+  "useSample": "Använd exempel",
+  "minify": "Minifiera",
+  "working": "Minifierar…",
+  "fileError": "Det gick inte att läsa filen. Försök igen eller klistra in innehållet.",
+  "minifyError": "Det gick inte att minifiera koden. Kontrollera valt format och syntaxen.",
+  "copy": "Kopiera kod",
+  "copied": "Kopierad",
+  "download": "Ladda ned",
+  "originalSize": "Original",
+  "minifiedSize": "Minifierat",
+  "reduction": "Storleksminskning",
+  "bytes": "{size} byte"
+}

@@ -1,0 +1,23 @@
+{
+  "language": "Kodeformat",
+  "html": "HTML",
+  "css": "CSS",
+  "javascript": "JavaScript",
+  "source": "Kildekode",
+  "output": "Minifisert kode",
+  "sourceHint": "Lim inn kode eller åpne en lokal fil.",
+  "empty": "Minifiser kildekoden for å se resultatet her.",
+  "openFile": "Åpne fil",
+  "useSample": "Bruk eksempel",
+  "minify": "Minifiser",
+  "working": "Minifiserer …",
+  "fileError": "Kunne ikke lese filen. Prøv igjen eller lim inn innholdet.",
+  "minifyError": "Kunne ikke minifisere koden. Sjekk formatet du valgte og syntaksen.",
+  "copy": "Kopier kode",
+  "copied": "Kopiert",
+  "download": "Last ned",
+  "originalSize": "Original",
+  "minifiedSize": "Minifisert",
+  "reduction": "Størrelsesreduksjon",
+  "bytes": "{size} byte"
+}

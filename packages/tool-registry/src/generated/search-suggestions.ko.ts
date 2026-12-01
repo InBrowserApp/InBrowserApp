@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "HTML, CSS 및 JavaScript 압축기",
+    slug: "code-minifier",
+  },
+  {
+    category: "developer",
     name: "코드 스크린샷 생성기",
     slug: "code-screenshot-generator",
   },
