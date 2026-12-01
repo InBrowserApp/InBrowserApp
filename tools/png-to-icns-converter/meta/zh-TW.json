@@ -1,0 +1,4 @@
+{
+  "name": "PNG 轉 ICNS",
+  "description": "將支援透明背景的 PNG 轉成 macOS ICNS 圖示，包含 16 至 1024 像素的標準與 Retina 尺寸。可在瀏覽器中預覽並下載 ICNS 檔案。"
+}

@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "image",
+    name: "Konverter PNG ke ICNS",
+    slug: "png-to-icns-converter",
+  },
+  {
     category: "geo",
     name: "Kalkulator Luas & Keliling Poligon",
     slug: "polygon-area-perimeter-calculator",

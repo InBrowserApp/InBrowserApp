@@ -1,0 +1,16 @@
+{
+  "choosePng": "PNG を選択",
+  "replacePng": "PNG を差し替え",
+  "dropPng": "または PNG をここにドロップ",
+  "reading": "PNG を開いています…",
+  "readError": "このファイルを開けませんでした。PNG の静止画を選んでください。",
+  "framing": "正方形への収め方",
+  "fit": "画像全体を収める",
+  "fill": "中央でトリミング",
+  "preview": "アイコンのプレビュー",
+  "sizePreview": "{size} px のアイコン",
+  "sizes": "収録サイズ",
+  "download": "ICNS をダウンロード",
+  "exporting": "ICNS を作成しています…",
+  "exportError": "ICNS を作成できませんでした。PNG を開き直してください。"
+}

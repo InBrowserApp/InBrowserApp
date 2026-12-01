@@ -1,0 +1,16 @@
+{
+  "choosePng": "Choose a PNG",
+  "replacePng": "Replace PNG",
+  "dropPng": "Or drop a PNG here",
+  "reading": "Opening PNG…",
+  "readError": "Could not open this file. Choose a still PNG.",
+  "framing": "Square framing",
+  "fit": "Fit entire image",
+  "fill": "Crop from center",
+  "preview": "Icon preview",
+  "sizePreview": "{size} px icon",
+  "sizes": "Included sizes",
+  "download": "Download ICNS",
+  "exporting": "Creating ICNS…",
+  "exportError": "Could not create the ICNS. Try opening the PNG again."
+}

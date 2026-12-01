@@ -1,0 +1,16 @@
+{
+  "choosePng": "Wybierz PNG",
+  "replacePng": "Zastąp PNG",
+  "dropPng": "Lub upuść tutaj plik PNG",
+  "reading": "Otwieranie PNG…",
+  "readError": "Nie udało się otworzyć pliku. Wybierz PNG bez animacji.",
+  "framing": "Dopasowanie do kwadratu",
+  "fit": "Dopasuj cały obraz",
+  "fill": "Przytnij wokół środka",
+  "preview": "Podgląd ikony",
+  "sizePreview": "Ikona {size} px",
+  "sizes": "Rozmiary w pliku",
+  "download": "Pobierz ICNS",
+  "exporting": "Tworzenie ICNS…",
+  "exportError": "Nie udało się utworzyć ICNS. Spróbuj ponownie otworzyć PNG."
+}

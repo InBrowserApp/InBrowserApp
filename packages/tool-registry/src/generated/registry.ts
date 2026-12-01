@@ -58442,6 +58442,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-size-compressor", "image-to-webp-converter"],
   },
   {
+    slug: "png-to-icns-converter",
+    category: "image",
+    icon: "file-image",
+    tags: [
+      "image",
+      "png",
+      "icns",
+      "macos",
+      "mac",
+      "icon",
+      "retina",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول PNG إلى ICNS",
+        description:
+          "حوّل صورة PNG شفافة إلى ملف ICNS لأيقونات macOS بأحجام قياسية وأحجام Retina من 16 إلى 1024 بكسل. عاين الأيقونة ونزّل الملف بعد إنشائه محليًا.",
+      },
+      de: {
+        name: "PNG-zu-ICNS-Konverter",
+        description:
+          "Wandle ein transparentes PNG in ein macOS-Symbol im ICNS-Format um. Prüfe Standard- und Retina-Größen von 16 bis 1024 px und lade die ICNS-Datei im Browser herunter.",
+      },
+      en: {
+        name: "PNG to ICNS Converter",
+        description:
+          "Convert a transparent PNG to a macOS ICNS file with standard and Retina sizes from 16 to 1024 px. Preview the icon and download the ICNS locally.",
+      },
+      es: {
+        name: "Convertidor de PNG a ICNS",
+        description:
+          "Convierte un PNG transparente en un icono ICNS para macOS, con tamaños estándar y Retina de 16 a 1024 px. Previsualiza y descarga el archivo desde el navegador.",
+      },
+      fr: {
+        name: "Convertisseur PNG vers ICNS",
+        description:
+          "Convertissez un PNG transparent en icône ICNS pour macOS. Prévisualisez les tailles standard et Retina de 16 à 1024 px, puis téléchargez l’ICNS dans le navigateur.",
+      },
+      he: {
+        name: "ממיר PNG ל-ICNS",
+        description:
+          "המירו תמונת PNG שקופה לקובץ ICNS עבור macOS בגדלים רגילים ובגדלים למסכי Retina, מ־16 עד 1024 פיקסלים. צפו בסמל והורידו את הקובץ שנוצר מקומית.",
+      },
+      hi: {
+        name: "PNG से ICNS कन्वर्टर",
+        description:
+          "पारदर्शी PNG को macOS के लिए ICNS फ़ाइल में बदलें, जिसमें 16 से 1024 पिक्सेल तक के मानक और Retina आकार हों। आइकन का प्रीव्यू देखें और स्थानीय रूप से बनी ICNS फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter PNG ke ICNS",
+        description:
+          "Ubah PNG transparan menjadi file ICNS untuk macOS dengan ukuran standar dan Retina dari 16 hingga 1024 px. Lihat pratinjau ikon dan unduh ICNS langsung di browser.",
+      },
+      it: {
+        name: "Convertitore da PNG a ICNS",
+        description:
+          "Converti un PNG trasparente in un’icona ICNS per macOS con dimensioni standard e Retina da 16 a 1024 px. Controlla l’anteprima e scarica il file dal browser.",
+      },
+      ja: {
+        name: "PNG から ICNS へ変換",
+        description:
+          "透過 PNG を macOS 用の ICNS ファイルに変換します。16 ～ 1024 px の標準サイズと Retina サイズを収録し、ブラウザー内でプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "PNG를 ICNS로 변환",
+        description:
+          "투명 PNG를 16~1024px의 표준 및 Retina 크기가 포함된 macOS ICNS 파일로 변환하세요. 브라우저에서 아이콘을 미리 보고 ICNS를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar PNG kepada ICNS",
+        description:
+          "Tukar PNG lutsinar kepada fail ICNS untuk macOS dengan saiz standard dan Retina dari 16 hingga 1024 px. Pratonton ikon dan muat turun ICNS terus dalam pelayar.",
+      },
+      nl: {
+        name: "PNG naar ICNS converteren",
+        description:
+          "Zet een transparante PNG om in een macOS-pictogram met standaard- en Retina-formaten van 16 tot 1024 pixels. Bekijk het resultaat en download het ICNS-bestand.",
+      },
+      no: {
+        name: "Konverter PNG til ICNS",
+        description:
+          "Gjør en gjennomsiktig PNG om til et macOS-ikon med standard- og Retina-størrelser fra 16 til 1024 piksler. Forhåndsvis og last ned ICNS-filen.",
+      },
+      pl: {
+        name: "Konwerter PNG na ICNS",
+        description:
+          "Konwertuj PNG z przezroczystością na ikonę macOS w formacie ICNS. Podejrzyj i pobierz plik z rozmiarami standardowymi i Retina od 16 do 1024 pikseli.",
+      },
+      pt: {
+        name: "Conversor de PNG para ICNS",
+        description:
+          "Converta um PNG transparente em um ícone ICNS para macOS com tamanhos padrão e Retina de 16 a 1024 px. Confira a prévia e baixe o arquivo pelo navegador.",
+      },
+      ru: {
+        name: "Конвертер PNG в ICNS",
+        description:
+          "Преобразуйте PNG с прозрачностью в значок macOS в формате ICNS. Стандартные и Retina-размеры от 16 до 1024 пикселей, предпросмотр и скачивание в браузере.",
+      },
+      sv: {
+        name: "Konvertera PNG till ICNS",
+        description:
+          "Gör en transparent PNG till en macOS-ikon med standard- och Retina-storlekar från 16 till 1024 pixlar. Förhandsgranska och ladda ned ICNS-filen.",
+      },
+      th: {
+        name: "ตัวแปลง PNG เป็น ICNS",
+        description:
+          "แปลง PNG โปร่งใสเป็นไฟล์ ICNS สำหรับ macOS พร้อมขนาดมาตรฐานและ Retina ตั้งแต่ 16 ถึง 1024 px ดูตัวอย่างไอคอนแล้วดาวน์โหลด ICNS ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PNG'den ICNS'ye Dönüştürücü",
+        description:
+          "Saydam PNG'yi 16–1024 piksel arası standart ve Retina boyutlarıyla macOS için ICNS dosyasına dönüştürün. Simgeyi önizleyin ve yerel olarak oluşturulan ICNS dosyasını indirin.",
+      },
+      vi: {
+        name: "Trình chuyển PNG sang ICNS",
+        description:
+          "Tạo ICNS cho macOS từ PNG có vùng trong suốt. Tệp gồm kích thước chuẩn và Retina từ 16 đến 1024 px. Xem trước và tải ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "PNG 转 ICNS",
+        description:
+          "将支持透明背景的 PNG 转成 macOS ICNS 图标，包含 16 至 1024 像素的标准和 Retina 尺寸。在浏览器中预览并下载 ICNS 文件。",
+      },
+      "zh-TW": {
+        name: "PNG 轉 ICNS",
+        description:
+          "將支援透明背景的 PNG 轉成 macOS ICNS 圖示，包含 16 至 1024 像素的標準與 Retina 尺寸。可在瀏覽器中預覽並下載 ICNS 檔案。",
+      },
+    },
+    relatedGroups: ["app-icon-creation"],
+    relatedTools: [
+      "image-to-ico",
+      "image-resizer",
+      "transparent-image-trimmer",
+    ],
+  },
+  {
     slug: "polygon-area-perimeter-calculator",
     category: "geo",
     icon: "ruler",
@@ -141135,6 +141273,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-file-optimization"],
     relatedTools: ["image-size-compressor", "image-to-webp-converter"],
+  },
+  "png-to-icns-converter": {
+    slug: "png-to-icns-converter",
+    category: "image",
+    icon: "file-image",
+    tags: [
+      "image",
+      "png",
+      "icns",
+      "macos",
+      "mac",
+      "icon",
+      "retina",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول PNG إلى ICNS",
+        description:
+          "حوّل صورة PNG شفافة إلى ملف ICNS لأيقونات macOS بأحجام قياسية وأحجام Retina من 16 إلى 1024 بكسل. عاين الأيقونة ونزّل الملف بعد إنشائه محليًا.",
+      },
+      de: {
+        name: "PNG-zu-ICNS-Konverter",
+        description:
+          "Wandle ein transparentes PNG in ein macOS-Symbol im ICNS-Format um. Prüfe Standard- und Retina-Größen von 16 bis 1024 px und lade die ICNS-Datei im Browser herunter.",
+      },
+      en: {
+        name: "PNG to ICNS Converter",
+        description:
+          "Convert a transparent PNG to a macOS ICNS file with standard and Retina sizes from 16 to 1024 px. Preview the icon and download the ICNS locally.",
+      },
+      es: {
+        name: "Convertidor de PNG a ICNS",
+        description:
+          "Convierte un PNG transparente en un icono ICNS para macOS, con tamaños estándar y Retina de 16 a 1024 px. Previsualiza y descarga el archivo desde el navegador.",
+      },
+      fr: {
+        name: "Convertisseur PNG vers ICNS",
+        description:
+          "Convertissez un PNG transparent en icône ICNS pour macOS. Prévisualisez les tailles standard et Retina de 16 à 1024 px, puis téléchargez l’ICNS dans le navigateur.",
+      },
+      he: {
+        name: "ממיר PNG ל-ICNS",
+        description:
+          "המירו תמונת PNG שקופה לקובץ ICNS עבור macOS בגדלים רגילים ובגדלים למסכי Retina, מ־16 עד 1024 פיקסלים. צפו בסמל והורידו את הקובץ שנוצר מקומית.",
+      },
+      hi: {
+        name: "PNG से ICNS कन्वर्टर",
+        description:
+          "पारदर्शी PNG को macOS के लिए ICNS फ़ाइल में बदलें, जिसमें 16 से 1024 पिक्सेल तक के मानक और Retina आकार हों। आइकन का प्रीव्यू देखें और स्थानीय रूप से बनी ICNS फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter PNG ke ICNS",
+        description:
+          "Ubah PNG transparan menjadi file ICNS untuk macOS dengan ukuran standar dan Retina dari 16 hingga 1024 px. Lihat pratinjau ikon dan unduh ICNS langsung di browser.",
+      },
+      it: {
+        name: "Convertitore da PNG a ICNS",
+        description:
+          "Converti un PNG trasparente in un’icona ICNS per macOS con dimensioni standard e Retina da 16 a 1024 px. Controlla l’anteprima e scarica il file dal browser.",
+      },
+      ja: {
+        name: "PNG から ICNS へ変換",
+        description:
+          "透過 PNG を macOS 用の ICNS ファイルに変換します。16 ～ 1024 px の標準サイズと Retina サイズを収録し、ブラウザー内でプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "PNG를 ICNS로 변환",
+        description:
+          "투명 PNG를 16~1024px의 표준 및 Retina 크기가 포함된 macOS ICNS 파일로 변환하세요. 브라우저에서 아이콘을 미리 보고 ICNS를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar PNG kepada ICNS",
+        description:
+          "Tukar PNG lutsinar kepada fail ICNS untuk macOS dengan saiz standard dan Retina dari 16 hingga 1024 px. Pratonton ikon dan muat turun ICNS terus dalam pelayar.",
+      },
+      nl: {
+        name: "PNG naar ICNS converteren",
+        description:
+          "Zet een transparante PNG om in een macOS-pictogram met standaard- en Retina-formaten van 16 tot 1024 pixels. Bekijk het resultaat en download het ICNS-bestand.",
+      },
+      no: {
+        name: "Konverter PNG til ICNS",
+        description:
+          "Gjør en gjennomsiktig PNG om til et macOS-ikon med standard- og Retina-størrelser fra 16 til 1024 piksler. Forhåndsvis og last ned ICNS-filen.",
+      },
+      pl: {
+        name: "Konwerter PNG na ICNS",
+        description:
+          "Konwertuj PNG z przezroczystością na ikonę macOS w formacie ICNS. Podejrzyj i pobierz plik z rozmiarami standardowymi i Retina od 16 do 1024 pikseli.",
+      },
+      pt: {
+        name: "Conversor de PNG para ICNS",
+        description:
+          "Converta um PNG transparente em um ícone ICNS para macOS com tamanhos padrão e Retina de 16 a 1024 px. Confira a prévia e baixe o arquivo pelo navegador.",
+      },
+      ru: {
+        name: "Конвертер PNG в ICNS",
+        description:
+          "Преобразуйте PNG с прозрачностью в значок macOS в формате ICNS. Стандартные и Retina-размеры от 16 до 1024 пикселей, предпросмотр и скачивание в браузере.",
+      },
+      sv: {
+        name: "Konvertera PNG till ICNS",
+        description:
+          "Gör en transparent PNG till en macOS-ikon med standard- och Retina-storlekar från 16 till 1024 pixlar. Förhandsgranska och ladda ned ICNS-filen.",
+      },
+      th: {
+        name: "ตัวแปลง PNG เป็น ICNS",
+        description:
+          "แปลง PNG โปร่งใสเป็นไฟล์ ICNS สำหรับ macOS พร้อมขนาดมาตรฐานและ Retina ตั้งแต่ 16 ถึง 1024 px ดูตัวอย่างไอคอนแล้วดาวน์โหลด ICNS ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PNG'den ICNS'ye Dönüştürücü",
+        description:
+          "Saydam PNG'yi 16–1024 piksel arası standart ve Retina boyutlarıyla macOS için ICNS dosyasına dönüştürün. Simgeyi önizleyin ve yerel olarak oluşturulan ICNS dosyasını indirin.",
+      },
+      vi: {
+        name: "Trình chuyển PNG sang ICNS",
+        description:
+          "Tạo ICNS cho macOS từ PNG có vùng trong suốt. Tệp gồm kích thước chuẩn và Retina từ 16 đến 1024 px. Xem trước và tải ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "PNG 转 ICNS",
+        description:
+          "将支持透明背景的 PNG 转成 macOS ICNS 图标，包含 16 至 1024 像素的标准和 Retina 尺寸。在浏览器中预览并下载 ICNS 文件。",
+      },
+      "zh-TW": {
+        name: "PNG 轉 ICNS",
+        description:
+          "將支援透明背景的 PNG 轉成 macOS ICNS 圖示，包含 16 至 1024 像素的標準與 Retina 尺寸。可在瀏覽器中預覽並下載 ICNS 檔案。",
+      },
+    },
+    relatedGroups: ["app-icon-creation"],
+    relatedTools: [
+      "image-to-ico",
+      "image-resizer",
+      "transparent-image-trimmer",
+    ],
   },
   "polygon-area-perimeter-calculator": {
     slug: "polygon-area-perimeter-calculator",

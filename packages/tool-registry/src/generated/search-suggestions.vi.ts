@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "image",
+    name: "Trình chuyển PNG sang ICNS",
+    slug: "png-to-icns-converter",
+  },
+  {
     category: "geo",
     name: "Tính diện tích và chu vi đa giác",
     slug: "polygon-area-perimeter-calculator",

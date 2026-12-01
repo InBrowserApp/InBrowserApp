@@ -1,0 +1,4 @@
+{
+  "name": "PNG-zu-ICNS-Konverter",
+  "description": "Wandle ein transparentes PNG in ein macOS-Symbol im ICNS-Format um. Prüfe Standard- und Retina-Größen von 16 bis 1024 px und lade die ICNS-Datei im Browser herunter."
+}

@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "image",
+    name: "Konvertera PNG till ICNS",
+    slug: "png-to-icns-converter",
+  },
+  {
     category: "geo",
     name: "Beräkna area och omkrets för polygoner",
     slug: "polygon-area-perimeter-calculator",

@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-optimizer",
   },
   {
+    category: "image",
+    name: "Convertitore da PNG a ICNS",
+    slug: "png-to-icns-converter",
+  },
+  {
     category: "geo",
     name: "Calcolatore di area e perimetro dei poligoni",
     slug: "polygon-area-perimeter-calculator",

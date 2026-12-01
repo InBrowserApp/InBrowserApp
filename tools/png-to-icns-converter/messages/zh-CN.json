@@ -1,0 +1,16 @@
+{
+  "choosePng": "选择 PNG",
+  "replacePng": "更换 PNG",
+  "dropPng": "或将 PNG 拖放到这里",
+  "reading": "正在打开 PNG…",
+  "readError": "无法打开此文件。请选择静态 PNG。",
+  "framing": "方形构图",
+  "fit": "完整显示",
+  "fill": "居中裁剪",
+  "preview": "图标预览",
+  "sizePreview": "{size} 像素图标",
+  "sizes": "包含的尺寸",
+  "download": "下载 ICNS",
+  "exporting": "正在生成 ICNS…",
+  "exportError": "无法生成 ICNS。请尝试重新打开 PNG。"
+}

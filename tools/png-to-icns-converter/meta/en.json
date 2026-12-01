@@ -1,0 +1,4 @@
+{
+  "name": "PNG to ICNS Converter",
+  "description": "Convert a transparent PNG to a macOS ICNS file with standard and Retina sizes from 16 to 1024 px. Preview the icon and download the ICNS locally."
+}

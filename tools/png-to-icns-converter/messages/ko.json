@@ -1,0 +1,16 @@
+{
+  "choosePng": "PNG 선택",
+  "replacePng": "PNG 교체",
+  "dropPng": "또는 여기에 PNG 끌어다 놓기",
+  "reading": "PNG를 여는 중…",
+  "readError": "이 파일을 열 수 없습니다. PNG 정지 이미지를 선택하세요.",
+  "framing": "정사각형에 맞추기",
+  "fit": "전체 이미지 맞추기",
+  "fill": "중앙을 기준으로 잘라 채우기",
+  "preview": "아이콘 미리보기",
+  "sizePreview": "{size}px 아이콘",
+  "sizes": "포함된 크기",
+  "download": "ICNS 다운로드",
+  "exporting": "ICNS를 만드는 중…",
+  "exportError": "ICNS를 만들 수 없습니다. PNG를 다시 열어 보세요."
+}
