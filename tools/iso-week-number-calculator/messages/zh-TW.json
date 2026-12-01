@@ -1,0 +1,16 @@
+{
+  "direction": "轉換方向",
+  "dateToWeek": "日期轉週數",
+  "weekToDates": "週數轉日期",
+  "date": "日期",
+  "today": "今天",
+  "weekYear": "ISO 週所屬年份",
+  "week": "週數",
+  "isoWeek": "ISO 週",
+  "weekRange": "週一至週日",
+  "invalidDate": "請輸入有效的國曆日期。",
+  "invalidYear": "請輸入 1 至 9999 之間的整數年份。",
+  "weekLimit": "請輸入 1 至 {max} 之間的整數週數。",
+  "copy": "複製週代碼",
+  "copied": "已複製"
+}

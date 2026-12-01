@@ -1,0 +1,16 @@
+{
+  "direction": "変換方向",
+  "dateToWeek": "日付から週番号",
+  "weekToDates": "週番号から日付",
+  "date": "日付",
+  "today": "今日",
+  "weekYear": "ISO週年",
+  "week": "週番号",
+  "isoWeek": "ISO週",
+  "weekRange": "月曜から日曜",
+  "invalidDate": "有効なグレゴリオ暦の日付を入力してください。",
+  "invalidYear": "1から9999までの整数の年を入力してください。",
+  "weekLimit": "1から{max}までの整数の週番号を入力してください。",
+  "copy": "週コードをコピー",
+  "copied": "コピーしました"
+}

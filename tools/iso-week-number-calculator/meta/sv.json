@@ -1,0 +1,4 @@
+{
+  "name": "Räkna ut ISO-veckonummer",
+  "description": "Hitta veckonumret enligt ISO 8601 för ett datum eller slå upp måndagens och söndagens datum för en ISO-vecka. Kopiera veckokoden i formatet YYYY-Www."
+}

@@ -1,0 +1,16 @@
+{
+  "direction": "Arah penukaran",
+  "dateToWeek": "Tarikh ke minggu",
+  "weekToDates": "Minggu ke julat tarikh",
+  "date": "Tarikh",
+  "today": "Hari ini",
+  "weekYear": "Tahun minggu ISO",
+  "week": "Nombor minggu",
+  "isoWeek": "Minggu ISO",
+  "weekRange": "Isnin hingga Ahad",
+  "invalidDate": "Masukkan tarikh Gregorian yang sah.",
+  "invalidYear": "Masukkan tahun sebagai nombor bulat dari 1 hingga 9999.",
+  "weekLimit": "Masukkan nombor minggu sebagai nombor bulat dari 1 hingga {max}.",
+  "copy": "Salin kod minggu",
+  "copied": "Disalin"
+}

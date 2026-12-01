@@ -30854,6 +30854,135 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "iso-week-number-calculator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "week number",
+      "calendar week",
+      "ISO 8601",
+      "ISO week year",
+      "week 53",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة رقم الأسبوع وفق ISO",
+        description:
+          "اعرف رقم الأسبوع وفق ISO 8601 لأي تاريخ، أو ابحث عن تواريخ أسبوع محدد من الاثنين إلى الأحد. انسخ رمز الأسبوع بصيغة YYYY-Www.",
+      },
+      de: {
+        name: "ISO-Kalenderwochen-Rechner",
+        description:
+          "Finde die Kalenderwoche nach ISO 8601 für ein Datum oder ermittle den Montag und Sonntag einer ISO-Woche. Kopiere den Wochencode im Format YYYY-Www.",
+      },
+      en: {
+        name: "ISO Week Number Calculator",
+        description:
+          "Find the ISO 8601 week number for a date or look up the Monday–Sunday date range for an ISO week. Copy the week code in YYYY-Www format.",
+      },
+      es: {
+        name: "Calculadora del número de semana ISO",
+        description:
+          "Calcula el número de semana ISO 8601 de una fecha o consulta el intervalo de lunes a domingo de una semana ISO. Copia el código de la semana en formato YYYY-Www.",
+      },
+      fr: {
+        name: "Calculateur du numéro de semaine ISO",
+        description:
+          "Trouvez le numéro de semaine ISO 8601 d’une date ou les dates du lundi au dimanche d’une semaine ISO. Copiez le code de la semaine au format YYYY-Www.",
+      },
+      he: {
+        name: "מחשבון מספר שבוע לפי ISO",
+        description:
+          "מצאו את מספר השבוע לפי ISO 8601 עבור תאריך, או בדקו את טווח התאריכים מיום שני עד יום ראשון בשבוע נתון. העתיקו את קוד השבוע בפורמט YYYY-Www.",
+      },
+      hi: {
+        name: "ISO सप्ताह संख्या कैलकुलेटर",
+        description:
+          "किसी तारीख की ISO 8601 सप्ताह संख्या पता करें या किसी ISO सप्ताह में सोमवार से रविवार तक की तारीखें देखें। सप्ताह का कोड YYYY-Www फ़ॉर्मेट में कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Nomor Minggu ISO",
+        description:
+          "Cari nomor minggu ISO 8601 untuk suatu tanggal atau lihat rentang tanggal Senin hingga Minggu untuk minggu ISO. Salin kode minggu dalam format YYYY-Www.",
+      },
+      it: {
+        name: "Calcolatore del numero di settimana ISO",
+        description:
+          "Trova il numero di settimana ISO 8601 di una data o consulta le date dal lunedì alla domenica di una settimana ISO. Copia il codice della settimana nel formato YYYY-Www.",
+      },
+      ja: {
+        name: "ISO週番号計算ツール",
+        description:
+          "日付に対応するISO 8601週番号や、ISO週の月曜から日曜までの日付範囲を調べます。YYYY-Www形式の週コードをコピーできます。",
+      },
+      ko: {
+        name: "ISO 주차 계산기",
+        description:
+          "날짜의 ISO 8601 주차를 찾거나 ISO 주차의 월요일부터 일요일까지 날짜 범위를 확인합니다. YYYY-Www 형식의 주 코드를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nombor Minggu ISO",
+        description:
+          "Cari nombor minggu ISO 8601 bagi sesuatu tarikh atau semak julat tarikh Isnin hingga Ahad bagi minggu ISO. Salin kod minggu dalam format YYYY-Www.",
+      },
+      nl: {
+        name: "ISO-weeknummer berekenen",
+        description:
+          "Vind het ISO 8601-weeknummer bij een datum of zoek de maandag en zondag van een ISO-week op. Kopieer de weekcode in het formaat YYYY-Www.",
+      },
+      no: {
+        name: "Beregn ISO-ukenummer",
+        description:
+          "Finn ukenummeret etter ISO 8601 for en dato, eller slå opp datoene for mandag og søndag i en ISO-uke. Kopier ukekoden i formatet YYYY-Www.",
+      },
+      pl: {
+        name: "Kalkulator numeru tygodnia ISO",
+        description:
+          "Sprawdź numer tygodnia ISO 8601 dla podanej daty lub znajdź daty od poniedziałku do niedzieli dla wybranego tygodnia ISO. Skopiuj kod tygodnia w formacie YYYY-Www.",
+      },
+      pt: {
+        name: "Calculadora do número da semana ISO",
+        description:
+          "Descubra o número da semana ISO 8601 de uma data ou consulte as datas de segunda a domingo de uma semana ISO. Copie o código da semana no formato YYYY-Www.",
+      },
+      ru: {
+        name: "Калькулятор номера недели ISO",
+        description:
+          "Узнайте номер недели по ISO 8601 для выбранной даты или найдите даты с понедельника по воскресенье для нужной недели. Скопируйте код недели в формате YYYY-Www.",
+      },
+      sv: {
+        name: "Räkna ut ISO-veckonummer",
+        description:
+          "Hitta veckonumret enligt ISO 8601 för ett datum eller slå upp måndagens och söndagens datum för en ISO-vecka. Kopiera veckokoden i formatet YYYY-Www.",
+      },
+      th: {
+        name: "เครื่องคำนวณเลขสัปดาห์ ISO",
+        description:
+          "หาเลขสัปดาห์ตาม ISO 8601 ของวันที่ที่ระบุ หรือดูช่วงวันที่ตั้งแต่วันจันทร์ถึงวันอาทิตย์ของสัปดาห์ ISO พร้อมคัดลอกรหัสสัปดาห์ในรูปแบบ YYYY-Www",
+      },
+      tr: {
+        name: "ISO Hafta Numarası Hesaplayıcı",
+        description:
+          "Bir tarihin ISO 8601 hafta numarasını bulun veya bir ISO haftasının pazartesiden pazara tarih aralığını öğrenin. Hafta kodunu YYYY-Www biçiminde kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính số tuần ISO",
+        description:
+          "Tra số tuần ISO 8601 của một ngày hoặc tìm khoảng ngày từ thứ Hai đến Chủ nhật của một tuần ISO. Sao chép mã tuần theo định dạng YYYY-Www.",
+      },
+      "zh-CN": {
+        name: "ISO 周数计算器",
+        description:
+          "查询日期对应的 ISO 8601 周数，或查找 ISO 周的周一至周日日期范围。支持复制 YYYY-Www 格式的周代码。",
+      },
+      "zh-TW": {
+        name: "ISO 週數計算機",
+        description:
+          "查詢日期對應的 ISO 8601 週數，或查找 ISO 週的週一至週日日期範圍。支援複製 YYYY-Www 格式的週代碼。",
+      },
+    },
+  },
+  {
     slug: "jmespath-tester",
     category: "json",
     icon: "search",

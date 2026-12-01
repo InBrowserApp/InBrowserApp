@@ -1208,6 +1208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "isbn-validator",
   },
   {
+    category: "time",
+    name: "Räkna ut ISO-veckonummer",
+    slug: "iso-week-number-calculator",
+  },
+  {
     category: "json",
     name: "JMESPath-testare",
     slug: "jmespath-tester",

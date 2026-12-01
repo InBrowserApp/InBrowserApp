@@ -1,0 +1,4 @@
+{
+  "name": "ISO-Kalenderwochen-Rechner",
+  "description": "Finde die Kalenderwoche nach ISO 8601 für ein Datum oder ermittle den Montag und Sonntag einer ISO-Woche. Kopiere den Wochencode im Format YYYY-Www."
+}

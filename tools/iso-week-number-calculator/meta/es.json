@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del número de semana ISO",
+  "description": "Calcula el número de semana ISO 8601 de una fecha o consulta el intervalo de lunes a domingo de una semana ISO. Copia el código de la semana en formato YYYY-Www."
+}

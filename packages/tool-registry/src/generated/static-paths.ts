@@ -22174,6 +22174,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "iso-week-number-calculator",
+    language: "ar",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "de",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "en",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "es",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "fr",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "he",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "hi",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "id",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "it",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "ja",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "ko",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "ms",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "nl",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "no",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "pl",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "pt",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "ru",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "sv",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "th",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "tr",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "vi",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "iso-week-number-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "jmespath-tester",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "ISO Hafta Numarası Hesaplayıcı",
+  "description": "Bir tarihin ISO 8601 hafta numarasını bulun veya bir ISO haftasının pazartesiden pazara tarih aralığını öğrenin. Hafta kodunu YYYY-Www biçiminde kopyalayın."
+}

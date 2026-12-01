@@ -1,0 +1,16 @@
+{
+  "direction": "Omvandlingsriktning",
+  "dateToWeek": "Datum → vecka",
+  "weekToDates": "Vecka → datum",
+  "date": "Datum",
+  "today": "I dag",
+  "weekYear": "ISO-veckoår",
+  "week": "Veckonummer",
+  "isoWeek": "ISO-vecka",
+  "weekRange": "Måndag till söndag",
+  "invalidDate": "Ange ett giltigt gregorianskt datum.",
+  "invalidYear": "Ange ett helt årtal mellan 1 och 9999.",
+  "weekLimit": "Ange ett helt veckonummer från 1 till {max}.",
+  "copy": "Kopiera veckokod",
+  "copied": "Kopierat"
+}

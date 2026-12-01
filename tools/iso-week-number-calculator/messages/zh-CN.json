@@ -1,0 +1,16 @@
+{
+  "direction": "转换方向",
+  "dateToWeek": "日期转周数",
+  "weekToDates": "周数转日期",
+  "date": "日期",
+  "today": "今天",
+  "weekYear": "ISO 周所属年份",
+  "week": "周数",
+  "isoWeek": "ISO 周",
+  "weekRange": "周一至周日",
+  "invalidDate": "请输入有效的公历日期。",
+  "invalidYear": "请输入 1 至 9999 之间的整数年份。",
+  "weekLimit": "请输入 1 至 {max} 之间的整数周数。",
+  "copy": "复制周代码",
+  "copied": "已复制"
+}
