@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Escolher pasta",
+  "changeFolder": "Escolher outra pasta",
+  "folderHelp": "Inclui subpastas. Os ficheiros são lidos localmente e permanecem no dispositivo.",
+  "scanning": "A analisar pasta…",
+  "cancel": "Cancelar",
+  "scanError": "Não foi possível analisar a pasta. Selecione-a novamente para tentar outra vez.",
+  "filesSelected": "Ficheiros selecionados",
+  "duplicateGroups": "Grupos de duplicados",
+  "extraCopies": "Cópias adicionais",
+  "extraBytes": "Tamanho das cópias adicionais",
+  "noDuplicates": "Não foram encontrados ficheiros duplicados.",
+  "results": "Ficheiros duplicados",
+  "groupCopies": "{count} cópias",
+  "copyPaths": "Copiar caminhos",
+  "copied": "Copiados",
+  "copyFailed": "Não foi possível copiar",
+  "showMore": "Mostrar mais grupos",
+  "skipped": "Ficheiros que não foi possível ler ({count})"
+}

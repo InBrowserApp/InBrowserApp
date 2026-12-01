@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "选择文件夹",
+  "changeFolder": "选择其他文件夹",
+  "folderHelp": "同时扫描子文件夹。文件仅在当前设备上读取。",
+  "scanning": "正在扫描文件夹…",
+  "cancel": "取消",
+  "scanError": "无法扫描文件夹。请重新选择文件夹后再试。",
+  "filesSelected": "所选文件",
+  "duplicateGroups": "重复文件组",
+  "extraCopies": "多余副本",
+  "extraBytes": "多余副本大小",
+  "noDuplicates": "未找到重复文件。",
+  "results": "重复文件",
+  "groupCopies": "{count} 份副本",
+  "copyPaths": "复制路径",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "showMore": "显示更多组",
+  "skipped": "无法读取的文件（{count}）"
+}

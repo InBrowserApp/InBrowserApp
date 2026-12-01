@@ -1,0 +1,4 @@
+{
+  "name": "Duplicate File Finder",
+  "description": "Find duplicate files in a folder and its subfolders. Compare file contents, see where copies are stored, and check how much space the extra copies use."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Velg mappe",
+  "changeFolder": "Velg en annen mappe",
+  "folderHelp": "Inkluderer undermapper. Filene leses lokalt og blir på enheten din.",
+  "scanning": "Søker gjennom mappen…",
+  "cancel": "Avbryt",
+  "scanError": "Kunne ikke søke gjennom mappen. Velg den på nytt for å prøve igjen.",
+  "filesSelected": "Valgte filer",
+  "duplicateGroups": "Duplikatgrupper",
+  "extraCopies": "Ekstra kopier",
+  "extraBytes": "Størrelse på ekstra kopier",
+  "noDuplicates": "Ingen dupliserte filer funnet.",
+  "results": "Dupliserte filer",
+  "groupCopies": "{count} kopier",
+  "copyPaths": "Kopier stier",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "showMore": "Vis flere grupper",
+  "skipped": "Filer som ikke kunne leses ({count})"
+}

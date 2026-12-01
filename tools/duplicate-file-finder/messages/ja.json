@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "フォルダーを選択",
+  "changeFolder": "別のフォルダーを選択",
+  "folderHelp": "サブフォルダーも含みます。ファイルは端末内で読み取られ、端末から送信されません。",
+  "scanning": "フォルダーをスキャン中…",
+  "cancel": "キャンセル",
+  "scanError": "フォルダーをスキャンできませんでした。もう一度選択してください。",
+  "filesSelected": "選択されたファイル",
+  "duplicateGroups": "重複グループ",
+  "extraCopies": "余分なコピー",
+  "extraBytes": "余分なコピーの容量",
+  "noDuplicates": "重複ファイルは見つかりませんでした。",
+  "results": "重複ファイル",
+  "groupCopies": "{count}個のコピー",
+  "copyPaths": "パスをコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした",
+  "showMore": "さらにグループを表示",
+  "skipped": "読み取れなかったファイル（{count}）"
+}

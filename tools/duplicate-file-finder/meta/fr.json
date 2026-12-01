@@ -1,0 +1,4 @@
+{
+  "name": "Recherche de fichiers en double",
+  "description": "Trouvez les fichiers en double dans un dossier et ses sous-dossiers. Comparez leur contenu, localisez les copies et voyez l’espace occupé par les copies supplémentaires."
+}

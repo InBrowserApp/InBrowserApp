@@ -11870,6 +11870,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "duplicate-file-finder",
+    language: "ar",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "de",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "en",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "es",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "fr",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "he",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "hi",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "id",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "it",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "ja",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "ko",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "ms",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "nl",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "no",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "pl",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "pt",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "ru",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "sv",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "th",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "tr",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "vi",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "zh-CN",
+  },
+  {
+    slug: "duplicate-file-finder",
+    language: "zh-TW",
+  },
+  {
     slug: "duration-calculator",
     language: "ar",
   },

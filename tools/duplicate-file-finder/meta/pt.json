@@ -1,0 +1,4 @@
+{
+  "name": "Localizador de ficheiros duplicados",
+  "description": "Encontre ficheiros duplicados numa pasta e nas respetivas subpastas. Compare os conteúdos, veja onde estão as cópias e quanto espaço ocupam as cópias adicionais."
+}

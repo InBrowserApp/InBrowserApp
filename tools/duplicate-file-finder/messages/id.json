@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Pilih folder",
+  "changeFolder": "Pilih folder lain",
+  "folderHelp": "Termasuk subfolder. Berkas dibaca secara lokal dan tetap berada di perangkat Anda.",
+  "scanning": "Memindai folder…",
+  "cancel": "Batal",
+  "scanError": "Folder tidak dapat dipindai. Pilih lagi untuk mencoba ulang.",
+  "filesSelected": "Berkas dipilih",
+  "duplicateGroups": "Grup duplikat",
+  "extraCopies": "Salinan tambahan",
+  "extraBytes": "Ukuran salinan tambahan",
+  "noDuplicates": "Tidak ada berkas duplikat yang ditemukan.",
+  "results": "Berkas duplikat",
+  "groupCopies": "{count} salinan",
+  "copyPaths": "Salin jalur",
+  "copied": "Tersalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "showMore": "Tampilkan lebih banyak grup",
+  "skipped": "Berkas yang tidak dapat dibaca ({count})"
+}

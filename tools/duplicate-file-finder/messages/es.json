@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Elegir carpeta",
+  "changeFolder": "Elegir otra carpeta",
+  "folderHelp": "Incluye subcarpetas. Los archivos se leen localmente y permanecen en tu dispositivo.",
+  "scanning": "Analizando carpeta…",
+  "cancel": "Cancelar",
+  "scanError": "No se pudo analizar la carpeta. Selecciónala de nuevo para reintentar.",
+  "filesSelected": "Archivos seleccionados",
+  "duplicateGroups": "Grupos de duplicados",
+  "extraCopies": "Copias adicionales",
+  "extraBytes": "Tamaño de las copias adicionales",
+  "noDuplicates": "No se encontraron archivos duplicados.",
+  "results": "Archivos duplicados",
+  "groupCopies": "{count} copias",
+  "copyPaths": "Copiar rutas",
+  "copied": "Copiadas",
+  "copyFailed": "No se pudo copiar",
+  "showMore": "Mostrar más grupos",
+  "skipped": "Archivos que no se pudieron leer ({count})"
+}

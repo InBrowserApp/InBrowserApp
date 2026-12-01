@@ -1,0 +1,4 @@
+{
+  "name": "Trova file duplicati",
+  "description": "Trova i file duplicati in una cartella e nelle sue sottocartelle. Confronta il contenuto, individua le copie e controlla lo spazio occupato da quelle aggiuntive."
+}

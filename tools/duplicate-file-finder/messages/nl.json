@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Map kiezen",
+  "changeFolder": "Andere map kiezen",
+  "folderHelp": "Inclusief submappen. Bestanden worden lokaal gelezen en blijven op je apparaat.",
+  "scanning": "Map doorzoeken…",
+  "cancel": "Annuleren",
+  "scanError": "De map kon niet worden doorzocht. Selecteer deze opnieuw om het nog eens te proberen.",
+  "filesSelected": "Geselecteerde bestanden",
+  "duplicateGroups": "Groepen duplicaten",
+  "extraCopies": "Extra kopieën",
+  "extraBytes": "Grootte van extra kopieën",
+  "noDuplicates": "Geen dubbele bestanden gevonden.",
+  "results": "Dubbele bestanden",
+  "groupCopies": "{count} kopieën",
+  "copyPaths": "Paden kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "showMore": "Meer groepen tonen",
+  "skipped": "Bestanden die niet konden worden gelezen ({count})"
+}

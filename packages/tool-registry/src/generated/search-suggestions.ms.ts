@@ -648,6 +648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-markdown-converter",
   },
   {
+    category: "developer",
+    name: "Pencari Fail Pendua",
+    slug: "duplicate-file-finder",
+  },
+  {
     category: "time",
     name: "Pengira tambah/tolak durasi",
     slug: "duration-calculator",

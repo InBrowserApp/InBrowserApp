@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "選擇資料夾",
+  "changeFolder": "選擇其他資料夾",
+  "folderHelp": "包含子資料夾。檔案在本機讀取並留在您的裝置上。",
+  "scanning": "正在掃描資料夾…",
+  "cancel": "取消",
+  "scanError": "無法掃描資料夾。請重新選取以再試一次。",
+  "filesSelected": "已選取的檔案",
+  "duplicateGroups": "重複檔案群組",
+  "extraCopies": "額外副本",
+  "extraBytes": "額外副本大小",
+  "noDuplicates": "找不到重複檔案。",
+  "results": "重複檔案",
+  "groupCopies": "{count} 個副本",
+  "copyPaths": "複製路徑",
+  "copied": "已複製",
+  "copyFailed": "無法複製",
+  "showMore": "顯示更多群組",
+  "skipped": "無法讀取的檔案（{count}）"
+}

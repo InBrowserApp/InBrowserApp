@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Pilih folder",
+  "changeFolder": "Pilih folder lain",
+  "folderHelp": "Termasuk subfolder. Fail dibaca secara setempat dan kekal pada peranti anda.",
+  "scanning": "Mengimbas folder…",
+  "cancel": "Batal",
+  "scanError": "Folder tidak dapat diimbas. Pilih semula untuk mencuba lagi.",
+  "filesSelected": "Fail dipilih",
+  "duplicateGroups": "Kumpulan pendua",
+  "extraCopies": "Salinan tambahan",
+  "extraBytes": "Saiz salinan tambahan",
+  "noDuplicates": "Tiada fail pendua ditemui.",
+  "results": "Fail pendua",
+  "groupCopies": "{count} salinan",
+  "copyPaths": "Salin laluan",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "showMore": "Tunjukkan lebih banyak kumpulan",
+  "skipped": "Fail yang tidak dapat dibaca ({count})"
+}

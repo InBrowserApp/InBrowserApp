@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Choisir un dossier",
+  "changeFolder": "Choisir un autre dossier",
+  "folderHelp": "Les sous-dossiers sont inclus. Les fichiers sont lus localement et restent sur votre appareil.",
+  "scanning": "Analyse du dossier…",
+  "cancel": "Annuler",
+  "scanError": "Impossible d’analyser le dossier. Sélectionnez-le à nouveau pour réessayer.",
+  "filesSelected": "Fichiers sélectionnés",
+  "duplicateGroups": "Groupes de doublons",
+  "extraCopies": "Copies supplémentaires",
+  "extraBytes": "Taille des copies supplémentaires",
+  "noDuplicates": "Aucun fichier en double trouvé.",
+  "results": "Fichiers en double",
+  "groupCopies": "{count} copies",
+  "copyPaths": "Copier les chemins",
+  "copied": "Copiés",
+  "copyFailed": "Copie impossible",
+  "showMore": "Afficher plus de groupes",
+  "skipped": "Fichiers illisibles ({count})"
+}

@@ -16568,6 +16568,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "duplicate-file-finder",
+    category: "developer",
+    icon: "layers",
+    tags: [
+      "duplicate",
+      "file",
+      "folder",
+      "directory",
+      "deduplicate",
+      "storage",
+      "checksum",
+    ],
+    locales: {
+      ar: {
+        name: "البحث عن الملفات المكررة",
+        description:
+          "اعثر على الملفات المكررة في مجلد ومجلداته الفرعية. قارن محتويات الملفات واعرف أماكن النسخ والمساحة التي تشغلها النسخ الإضافية.",
+      },
+      de: {
+        name: "Doppelte Dateien finden",
+        description:
+          "Finde doppelte Dateien in einem Ordner und seinen Unterordnern. Vergleiche Dateiinhalte, sieh die Speicherorte der Kopien und ihren zusätzlichen Speicherbedarf.",
+      },
+      en: {
+        name: "Duplicate File Finder",
+        description:
+          "Find duplicate files in a folder and its subfolders. Compare file contents, see where copies are stored, and check how much space the extra copies use.",
+      },
+      es: {
+        name: "Buscador de archivos duplicados",
+        description:
+          "Encuentra archivos duplicados en una carpeta y sus subcarpetas. Compara su contenido, consulta dónde están las copias y cuánto espacio ocupan las adicionales.",
+      },
+      fr: {
+        name: "Recherche de fichiers en double",
+        description:
+          "Trouvez les fichiers en double dans un dossier et ses sous-dossiers. Comparez leur contenu, localisez les copies et voyez l’espace occupé par les copies supplémentaires.",
+      },
+      he: {
+        name: "איתור קבצים כפולים",
+        description:
+          "מצאו קבצים כפולים בתיקייה ובתיקיות המשנה שלה. השוו את תוכן הקבצים, ראו היכן העותקים שמורים ובדקו כמה מקום תופסים העותקים הנוספים.",
+      },
+      hi: {
+        name: "डुप्लिकेट फ़ाइल खोजक",
+        description:
+          "किसी फ़ोल्डर और उसके सबफ़ोल्डर में डुप्लिकेट फ़ाइलें खोजें। फ़ाइलों की सामग्री की तुलना करें, कॉपियों की जगह देखें और अतिरिक्त कॉपियों का आकार जाँचें।",
+      },
+      id: {
+        name: "Pencari Berkas Duplikat",
+        description:
+          "Temukan berkas duplikat dalam folder dan subfoldernya. Bandingkan isi berkas, lihat lokasi salinan, dan periksa ruang yang digunakan salinan tambahan.",
+      },
+      it: {
+        name: "Trova file duplicati",
+        description:
+          "Trova i file duplicati in una cartella e nelle sue sottocartelle. Confronta il contenuto, individua le copie e controlla lo spazio occupato da quelle aggiuntive.",
+      },
+      ja: {
+        name: "重複ファイル検索",
+        description:
+          "フォルダーとそのサブフォルダーから重複ファイルを探します。ファイルの内容を比較し、コピーの保存場所と余分なコピーの容量を確認できます。",
+      },
+      ko: {
+        name: "중복 파일 찾기",
+        description:
+          "폴더와 하위 폴더에서 중복 파일을 찾습니다. 파일 내용을 비교하고 각 복사본의 위치와 추가 복사본이 차지하는 공간을 확인하세요.",
+      },
+      ms: {
+        name: "Pencari Fail Pendua",
+        description:
+          "Cari fail pendua dalam folder dan subfoldernya. Bandingkan kandungan fail, lihat lokasi salinan dan semak ruang yang digunakan oleh salinan tambahan.",
+      },
+      nl: {
+        name: "Dubbele bestanden zoeken",
+        description:
+          "Vind dubbele bestanden in een map en de submappen. Vergelijk de inhoud, bekijk waar kopieën staan en hoeveel ruimte de extra kopieën innemen.",
+      },
+      no: {
+        name: "Finn dupliserte filer",
+        description:
+          "Finn dupliserte filer i en mappe og undermappene. Sammenlign filinnhold, se hvor kopiene ligger og hvor mye plass de ekstra kopiene bruker.",
+      },
+      pl: {
+        name: "Wyszukiwarka duplikatów plików",
+        description:
+          "Znajdź duplikaty plików w folderze i jego podfolderach. Porównaj zawartość, sprawdź położenie kopii i ilość miejsca zajmowanego przez dodatkowe kopie.",
+      },
+      pt: {
+        name: "Localizador de ficheiros duplicados",
+        description:
+          "Encontre ficheiros duplicados numa pasta e nas respetivas subpastas. Compare os conteúdos, veja onde estão as cópias e quanto espaço ocupam as cópias adicionais.",
+      },
+      ru: {
+        name: "Поиск дубликатов файлов",
+        description:
+          "Найдите дубликаты файлов в папке и её вложенных папках. Сравните содержимое, посмотрите расположение копий и объём, который занимают лишние копии.",
+      },
+      sv: {
+        name: "Hitta dubblettfiler",
+        description:
+          "Hitta dubblettfiler i en mapp och dess undermappar. Jämför filinnehåll, se var kopiorna finns och hur mycket utrymme de extra kopiorna tar.",
+      },
+      th: {
+        name: "ค้นหาไฟล์ซ้ำ",
+        description:
+          "ค้นหาไฟล์ซ้ำในโฟลเดอร์และโฟลเดอร์ย่อย เปรียบเทียบเนื้อหา ดูตำแหน่งสำเนา และตรวจสอบพื้นที่ที่สำเนาส่วนเกินใช้",
+      },
+      tr: {
+        name: "Yinelenen Dosya Bulucu",
+        description:
+          "Bir klasördeki ve alt klasörlerindeki yinelenen dosyaları bulun. Dosya içeriklerini karşılaştırın, kopyaların konumlarını ve fazladan kopyaların kullandığı alanı görün.",
+      },
+      vi: {
+        name: "Tìm tệp trùng lặp",
+        description:
+          "Tìm tệp trùng lặp trong một thư mục và các thư mục con. So sánh nội dung, xem vị trí các bản sao và dung lượng của những bản sao thừa.",
+      },
+      "zh-CN": {
+        name: "重复文件查找",
+        description:
+          "按内容查找文件夹及其子文件夹中的重复文件，查看每份副本的路径，以及多余副本占用的空间。",
+      },
+      "zh-TW": {
+        name: "重複檔案搜尋器",
+        description:
+          "搜尋資料夾及其子資料夾中的重複檔案。比較檔案內容，查看副本的位置與額外副本占用的空間。",
+      },
+    },
+  },
+  {
     slug: "duration-calculator",
     category: "time",
     icon: "globe",

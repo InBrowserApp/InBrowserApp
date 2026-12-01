@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Chọn thư mục",
+  "changeFolder": "Chọn thư mục khác",
+  "folderHelp": "Bao gồm các thư mục con. Tệp được đọc cục bộ và nằm trên thiết bị của bạn.",
+  "scanning": "Đang quét thư mục…",
+  "cancel": "Hủy",
+  "scanError": "Không thể quét thư mục. Hãy chọn lại để thử lại.",
+  "filesSelected": "Tệp đã chọn",
+  "duplicateGroups": "Nhóm trùng lặp",
+  "extraCopies": "Bản sao thừa",
+  "extraBytes": "Dung lượng bản sao thừa",
+  "noDuplicates": "Không tìm thấy tệp trùng lặp.",
+  "results": "Tệp trùng lặp",
+  "groupCopies": "{count} bản sao",
+  "copyPaths": "Sao chép đường dẫn",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép",
+  "showMore": "Hiện thêm nhóm",
+  "skipped": "Tệp không đọc được ({count})"
+}
