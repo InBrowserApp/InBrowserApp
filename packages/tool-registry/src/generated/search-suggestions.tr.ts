@@ -918,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "music",
+    name: "Gitar Akorları ve Basışları",
+    slug: "guitar-chord-finder",
+  },
+  {
     category: "network",
     name: "HAR Ağ Analizörü",
     slug: "har-analyzer",

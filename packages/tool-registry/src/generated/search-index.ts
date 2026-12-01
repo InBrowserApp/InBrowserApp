@@ -23517,6 +23517,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "guitar-chord-finder",
+    category: "music",
+    icon: "guitar",
+    tags: [
+      "guitar",
+      "chords",
+      "fingering",
+      "chord chart",
+      "fretboard",
+      "barre",
+    ],
+    locales: {
+      ar: {
+        name: "البحث عن كوردات الغيتار",
+        description:
+          "ابحث عن كوردات الغيتار بالضبط القياسي. تعرّف على مواضع الأصابع في مخططات الكوردات المفتوحة وكوردات الباريه، واستمع إلى صوت كل وضعية.",
+      },
+      de: {
+        name: "Gitarrenakkorde mit Griffbildern",
+        description:
+          "Schlage Gitarrenakkorde in Standardstimmung nach. Sieh offene Griffe und Barrégriffe mit Fingersatz und hör dir an, wie sie klingen.",
+      },
+      en: {
+        name: "Guitar Chord Finder",
+        description:
+          "Look up guitar chords in standard tuning. See open and barre chord diagrams with finger numbers, and hear how each shape sounds.",
+      },
+      es: {
+        name: "Buscador de acordes de guitarra",
+        description:
+          "Busca acordes de guitarra en afinación estándar. Consulta los diagramas de acordes abiertos y con cejilla, con los dedos numerados, y escucha cómo suena cada posición.",
+      },
+      fr: {
+        name: "Dictionnaire d’accords de guitare",
+        description:
+          "Trouvez les accords de guitare en accordage standard. Consultez les diagrammes des accords ouverts et barrés avec les numéros des doigts, puis écoutez chaque position.",
+      },
+      he: {
+        name: "חיפוש אקורדים לגיטרה",
+        description:
+          "מצאו אקורדים לגיטרה בכיוון סטנדרטי. ראו תרשימים לאקורדים פתוחים ולאקורדים עם בארה, כולל מספרי אצבעות, והאזינו לצליל של כל אצבוע.",
+      },
+      hi: {
+        name: "गिटार कॉर्ड चार्ट",
+        description:
+          "स्टैंडर्ड ट्यूनिंग में गिटार कॉर्ड खोजें। उँगलियों के नंबर वाले ओपन और बार कॉर्ड चार्ट देखें और सुनें कि हर फ़िंगरिंग कैसी बजती है।",
+      },
+      id: {
+        name: "Pencari Kunci Gitar",
+        description:
+          "Cari kunci gitar dalam penyeteman standar. Lihat diagram kunci terbuka dan kunci barre beserta nomor jari, lalu dengarkan bunyi setiap posisi.",
+      },
+      it: {
+        name: "Dizionario degli accordi per chitarra",
+        description:
+          "Cerca accordi per chitarra in accordatura standard. Consulta i diagrammi degli accordi aperti e con barré, con le dita numerate, e ascolta il suono di ogni posizione.",
+      },
+      ja: {
+        name: "ギターコード検索",
+        description:
+          "レギュラーチューニングのギターコードを検索。開放弦を使うコードやセーハの押さえ方を指番号付きのコード表で確認でき、それぞれの響きも試聴できます。",
+      },
+      ko: {
+        name: "기타 코드 운지법 찾기",
+        description:
+          "표준 튜닝의 기타 코드를 찾아보세요. 오픈 코드와 바레 코드의 운지법을 손가락 번호가 표시된 코드표로 확인하고, 각 운지법의 소리를 들어볼 수 있습니다.",
+      },
+      ms: {
+        name: "Carian Kord Gitar",
+        description:
+          "Cari kord gitar untuk talaan standard. Lihat rajah kord terbuka dan kord barre dengan nombor jari, kemudian dengar bunyi setiap bentuk kord.",
+      },
+      nl: {
+        name: "Gitaarakkoorden zoeken",
+        description:
+          "Zoek gitaarakkoorden in standaardstemming. Bekijk schema's van open akkoorden en barréakkoorden met vingernummers en beluister hoe elke greep klinkt.",
+      },
+      no: {
+        name: "Gitarakkorder med grepdiagrammer",
+        description:
+          "Slå opp gitarakkorder i standardstemming. Se fingersettingen til åpne akkorder og barréakkorder, og hør hvordan hvert grep låter.",
+      },
+      pl: {
+        name: "Wyszukiwarka akordów gitarowych",
+        description:
+          "Znajdź akordy na gitarę w standardowym stroju. Zobacz diagramy akordów otwartych i barowych z numerami palców oraz posłuchaj, jak brzmi każdy chwyt.",
+      },
+      pt: {
+        name: "Dicionário de acordes de violão e guitarra",
+        description:
+          "Consulte acordes de violão e guitarra na afinação padrão. Veja diagramas de acordes abertos e com pestana, confira a numeração dos dedos e ouça cada posição.",
+      },
+      ru: {
+        name: "Гитарные аккорды и аппликатуры",
+        description:
+          "Найдите аккорды для гитары в стандартном строе. Смотрите схемы открытых аккордов и аккордов с баррэ, узнавайте, какими пальцами их брать, и слушайте звучание каждого варианта.",
+      },
+      sv: {
+        name: "Gitarrackord med greppdiagram",
+        description:
+          "Slå upp gitarrackord i standardstämning. Se fingersättningen för öppna ackord och barréackord och lyssna på hur varje grepp låter.",
+      },
+      th: {
+        name: "ค้นหาคอร์ดกีตาร์",
+        description:
+          "ค้นหาวิธีจับคอร์ดกีตาร์สำหรับการตั้งสายมาตรฐาน ดูแผนภาพคอร์ดเปิดและคอร์ดทาบพร้อมหมายเลขนิ้ว แล้วฟังเสียงของแต่ละแบบได้",
+      },
+      tr: {
+        name: "Gitar Akorları ve Basışları",
+        description:
+          "Standart akortta gitar akorlarına bakın. Açık ve bareli akor şemalarında parmak numaralarını görün, her pozisyonun sesini dinleyin.",
+      },
+      vi: {
+        name: "Tra cứu hợp âm guitar",
+        description:
+          "Tra cứu hợp âm guitar ở cách lên dây chuẩn. Xem sơ đồ thế bấm dây buông và hợp âm chặn có đánh số ngón tay, rồi nghe thử từng thế bấm.",
+      },
+      "zh-CN": {
+        name: "吉他和弦指法查询",
+        description:
+          "查询标准调弦的吉他和弦，查看带指法编号的开放和弦和横按和弦图，并试听各指法的声音。",
+      },
+      "zh-TW": {
+        name: "吉他和弦指法查詢",
+        description:
+          "查詢標準調弦的吉他和弦，查看附有手指編號的開放和弦與橫按和弦圖，並試聽各種指法的聲音。",
+      },
+    },
+  },
+  {
     slug: "har-analyzer",
     category: "network",
     icon: "network",

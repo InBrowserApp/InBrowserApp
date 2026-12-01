@@ -73,6 +73,7 @@ export {
   FolderPlus,
   Gamepad2,
   Globe,
+  Guitar,
   GripVertical,
   Hand,
   Image as ImageIcon,
