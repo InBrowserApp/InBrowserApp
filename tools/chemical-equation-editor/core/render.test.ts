@@ -1,0 +1,46 @@
+import { describe, expect, it } from "vitest"
+
+import { renderChemistry } from "./render"
+
+describe("renderChemistry", () => {
+  it.each([
+    ["Ca(OH)2", 'data-mml-node="msub"'],
+    ["SO4^2-", 'data-mml-node="msup"'],
+    ["^{14}_{6}C", 'data-mml-node="msubsup"'],
+    ["CuSO4 . 5H2O", 'data-c="22C5"'],
+    ["2H2(g) + O2(g) -> 2H2O(l)", 'data-c="27F6"'],
+    ["A <=> B", 'data-mml-node="mover"'],
+    ["A ->[heat][light] B", 'data-mml-node="munderover"'],
+  ])("typesets %s as a standalone SVG", (source, notation) => {
+    const result = renderChemistry(source)
+    expect(result).toEqual({
+      status: "ready",
+      latex: `\\ce{${source}}`,
+      svg: expect.stringMatching(
+        /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" width="[1-9]\d*" height="[1-9]\d*".*<defs>.*<\/svg>$/s
+      ),
+    })
+    expect(result.status === "ready" && result.svg).toContain(notation)
+  })
+
+  it("keeps an Arabic text label together for SVG text shaping", () => {
+    const result = renderChemistry("A ->[{حرارة}] B")
+    expect(result.status === "ready" && result.svg).toContain(">حرارة</text>")
+  })
+
+  it("accepts the copied mhchem LaTeX as input", () => {
+    expect(renderChemistry(String.raw` \ce{ H2O } `)).toMatchObject({
+      status: "ready",
+      latex: String.raw`\ce{H2O}`,
+    })
+  })
+
+  it("distinguishes blank input from invalid notation and permits correction", () => {
+    expect(renderChemistry("  ")).toEqual({ status: "empty" })
+    expect(renderChemistry("SO4^{")).toEqual({ status: "invalid" })
+    expect(renderChemistry(String.raw`A ->[\unknownCommand] B`)).toEqual({
+      status: "invalid",
+    })
+    expect(renderChemistry("SO4^{2-}")).toMatchObject({ status: "ready" })
+  })
+})

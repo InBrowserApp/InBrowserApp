@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "text",
+    name: "เครื่องมือแก้ไขสูตรและสมการเคมี",
+    slug: "chemical-equation-editor",
+  },
+  {
     category: "time",
     name: "แปลงวันที่ปฏิทินจันทรคติจีน",
     slug: "chinese-lunar-calendar-converter",

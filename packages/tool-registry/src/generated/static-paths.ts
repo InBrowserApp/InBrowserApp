@@ -8006,6 +8006,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chemical-equation-editor",
+    language: "ar",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "de",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "en",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "es",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "fr",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "he",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "hi",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "id",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "it",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "ja",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "ko",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "ms",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "nl",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "no",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "pl",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "pt",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "ru",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "sv",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "th",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "tr",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "vi",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "chemical-equation-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     language: "ar",
   },

@@ -438,6 +438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "text",
+    name: "Editor Formula dan Persamaan Kimia",
+    slug: "chemical-equation-editor",
+  },
+  {
     category: "time",
     name: "Penukar Kalendar Lunar Cina",
     slug: "chinese-lunar-calendar-converter",
