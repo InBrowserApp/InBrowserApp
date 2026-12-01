@@ -10,6 +10,8 @@ import {
 } from "@workspace/ui/icons"
 import { useFullscreenDialog } from "@workspace/ui/lib/use-fullscreen-dialog"
 
+import TestImageExport from "./test-image-export"
+
 import type { MouseEvent } from "react"
 import type English from "./messages/en.json"
 
@@ -87,6 +89,7 @@ export default function DeadPixelTest({
       <p id={helpId} className="text-sm text-muted-foreground">
         {messages.controlsHelp}
       </p>
+      <TestImageExport color={color} messages={messages} />
 
       <dialog
         ref={dialog}

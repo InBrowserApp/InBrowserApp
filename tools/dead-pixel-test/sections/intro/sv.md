@@ -9,3 +9,9 @@ Leta efter små mörka punkter på vitt och efter pixlar som fortsätter lysa p�
 ## Testa en bärbar dator, en mobil eller en extern bildskärm
 
 Använd skärmen du vill undersöka. Om du har flera skärmar går du ur helskärmsläget och flyttar webbläsaren till nästa skärm innan du startar om testet. På mobilen kan du prova att vrida skärmen om det blir lättare att titta. Testet hjälper dig att leta efter pixelfel med ögat. Om du vill göra ett garantiärende jämför du det du ser med tillverkarens policy för pixelfel.
+
+## Ladda ner en enfärgad PNG för att testa offline
+
+Välj en testfärg, öppna **Exportera testbild** och ange bredd och höjd i pixlar. Välj **Ladda ner PNG** för att spara färgen med de mått du valt. Ange till exempel 3840 × 2160 för en 4K UHD-tv. Upprepa för de andra färgerna du vill testa.
+
+Kopiera PNG-filerna till ett USB-minne eller öppna dem i en bildvisare på skärmen du vill testa. Visa varje bild i helskärm och dölj kontrollerna för att kunna granska kanterna och hörnen. Om bildens upplösning matchar skärmens blir det lättare att fylla hela skärmen utan svarta fält på sidorna.

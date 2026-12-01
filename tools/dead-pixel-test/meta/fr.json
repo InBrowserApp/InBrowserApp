@@ -1,4 +1,4 @@
 {
   "name": "Test de pixels morts",
-  "description": "Repérez les pixels morts, les points lumineux et les sous-pixels bloqués sur cinq fonds unis en plein écran, en blanc, noir, rouge, vert et bleu."
+  "description": "Repérez les pixels morts ou bloqués sur des fonds blancs, noirs, rouges, verts et bleus en plein écran. Téléchargez un PNG de couleur unie pour tester un téléviseur ou un autre écran hors ligne."
 }

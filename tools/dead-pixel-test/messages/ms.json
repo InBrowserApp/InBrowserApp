@@ -12,5 +12,11 @@
   "next": "Warna seterusnya",
   "hideControls": "Sembunyikan kawalan",
   "showControls": "Tunjukkan kawalan",
-  "controlsHelp": "Klik atau ketik kawasan warna untuk ke warna seterusnya. Gunakan kekunci anak panah untuk menukar warna dan Esc untuk keluar."
+  "controlsHelp": "Klik atau ketik kawasan warna untuk ke warna seterusnya. Gunakan kekunci anak panah untuk menukar warna dan Esc untuk keluar.",
+  "exportImage": "Eksport imej ujian",
+  "imageWidth": "Lebar (px)",
+  "imageHeight": "Tinggi (px)",
+  "downloadPng": "Muat turun PNG",
+  "invalidDimensions": "Masukkan nombor bulat antara 1 hingga 8192 untuk setiap sisi. Jumlah keseluruhan dihadkan kepada 16,777,216 piksel.",
+  "exportFailed": "PNG tidak dapat dihasilkan. Cuba saiz imej yang lebih kecil."
 }

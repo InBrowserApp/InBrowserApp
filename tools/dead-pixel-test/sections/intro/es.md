@@ -9,3 +9,9 @@ Sobre el fondo blanco, busca puntos oscuros diminutos. Sobre el negro, busca pí
 ## Cómo probar un portátil, un móvil o un monitor externo
 
 Haz la prueba en la pantalla que quieras examinar. Si tienes varios monitores, sal de la pantalla completa y mueve el navegador al siguiente antes de empezar de nuevo. En el móvil, prueba otra orientación si te resulta más cómoda. Esta es una comprobación visual para detectar defectos de píxeles. Si quieres recurrir a la garantía, compara lo que has observado con la política de píxeles defectuosos del fabricante.
+
+## Descarga un PNG de color uniforme para hacer la prueba sin conexión
+
+Elige un color de prueba, abre **Exportar imagen de prueba** e indica la anchura y la altura en píxeles. Selecciona **Descargar PNG** para guardar el color con las dimensiones que hayas elegido. Para un televisor 4K UHD, por ejemplo, usa 3840 × 2160. Repite el proceso con los demás colores que quieras comprobar.
+
+Copia los archivos PNG a una memoria USB o ábrelos en un visor de fotos en la pantalla que quieras probar. Muestra cada imagen a pantalla completa y oculta los controles del visor para inspeccionar los bordes y las esquinas. Usa la resolución de la pantalla para que la imagen ocupe toda la superficie sin franjas laterales.

@@ -12,5 +12,11 @@
   "next": "Màu tiếp theo",
   "hideControls": "Ẩn nút điều khiển",
   "showControls": "Hiện nút điều khiển",
-  "controlsHelp": "Nhấp hoặc chạm vào vùng màu để chuyển sang màu tiếp theo. Dùng phím mũi tên để đổi màu và Esc để thoát."
+  "controlsHelp": "Nhấp hoặc chạm vào vùng màu để chuyển sang màu tiếp theo. Dùng phím mũi tên để đổi màu và Esc để thoát.",
+  "exportImage": "Xuất ảnh kiểm tra",
+  "imageWidth": "Chiều rộng (px)",
+  "imageHeight": "Chiều cao (px)",
+  "downloadPng": "Tải PNG",
+  "invalidDimensions": "Nhập số nguyên từ 1 đến 8192 cho mỗi chiều. Tổng số điểm ảnh tối đa là 16.777.216.",
+  "exportFailed": "Không tạo được tệp PNG. Hãy thử kích thước ảnh nhỏ hơn."
 }

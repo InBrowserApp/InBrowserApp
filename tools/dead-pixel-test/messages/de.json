@@ -12,5 +12,11 @@
   "next": "Nächste Farbe",
   "hideControls": "Bedienelemente ausblenden",
   "showControls": "Bedienelemente einblenden",
-  "controlsHelp": "Klicke oder tippe auf die Testfläche, um zur nächsten Farbe zu wechseln. Nutze die Pfeiltasten zum Farbwechsel und Esc zum Beenden."
+  "controlsHelp": "Klicke oder tippe auf die Testfläche, um zur nächsten Farbe zu wechseln. Nutze die Pfeiltasten zum Farbwechsel und Esc zum Beenden.",
+  "exportImage": "Testbild exportieren",
+  "imageWidth": "Breite (px)",
+  "imageHeight": "Höhe (px)",
+  "downloadPng": "PNG herunterladen",
+  "invalidDimensions": "Gib für jede Seite eine ganze Zahl von 1 bis 8192 ein. Das Bild darf insgesamt höchstens 16.777.216 Pixel haben.",
+  "exportFailed": "Das PNG konnte nicht erstellt werden. Wähle eine kleinere Bildgröße."
 }

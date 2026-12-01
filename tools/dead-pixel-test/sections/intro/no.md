@@ -9,3 +9,9 @@ Se etter små mørke prikker på hvitt og etter piksler som fortsetter å lyse p
 ## Test en bærbar PC, mobil eller ekstern skjerm
 
 Bruk skjermen du vil undersøke. Hvis du har flere skjermer, avslutter du fullskjerm og flytter nettleseren til den neste skjermen før du starter på nytt. På mobil kan du prøve å snu skjermen hvis det gjør det lettere å se. Dette er en visuell sjekk av pikselfeil. Hvis du vil bruke garantien, kan du sammenligne det du ser med produsentens regler for pikselfeil.
+
+## Last ned en ensfarget PNG for å teste uten nett
+
+Velg en testfarge, åpne **Eksporter testbilde** og oppgi bredde og høyde i piksler. Velg **Last ned PNG** for å lagre bildet i fargen og størrelsen du har valgt. Bruk for eksempel 3840 × 2160 for en 4K UHD-TV. Gjenta for de andre fargene du vil teste.
+
+Kopier PNG-filene til en USB-pinne eller åpne dem i et bildevisningsprogram på skjermen du vil sjekke. Vis hvert bilde i fullskjerm og skjul kontrollene slik at du kan undersøke kantene og hjørnene. Med samme oppløsning som skjermen er det lettere å fylle hele skjermen uten kanter på sidene.

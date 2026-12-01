@@ -9,3 +9,9 @@ Sur fond blanc, cherchez de minuscules points sombres. Sur fond noir, cherchez l
 ## Tester un ordinateur portable, un téléphone ou un moniteur externe
 
 Ouvrez le test sur l’écran à examiner. Si vous avez plusieurs moniteurs, quittez le plein écran et déplacez le navigateur sur le suivant avant de relancer le test. Sur un téléphone, changez l’orientation si cela facilite l’examen. Ce test permet de repérer les défauts de pixels à l’œil nu. Pour une demande de prise en charge sous garantie, comparez vos observations aux critères du fabricant de l’écran.
+
+## Télécharger un PNG de couleur unie pour un test hors ligne
+
+Choisissez une couleur de test, ouvrez **Exporter une image de test** et indiquez la largeur et la hauteur en pixels. Sélectionnez **Télécharger le PNG** pour enregistrer la couleur aux dimensions choisies. Pour un téléviseur 4K UHD, utilisez par exemple 3840 × 2160. Répétez l’opération avec les autres couleurs à vérifier.
+
+Copiez les fichiers PNG sur une clé USB ou ouvrez-les dans une visionneuse de photos sur l’écran à tester. Affichez chaque image en plein écran et masquez les commandes de la visionneuse pour examiner les bords et les coins. Utilisez la résolution de l’écran pour que l’image remplisse la surface sans bandes latérales.

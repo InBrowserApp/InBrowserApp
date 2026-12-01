@@ -1,4 +1,4 @@
 {
   "name": "Kiểm tra điểm chết màn hình",
-  "description": "Kiểm tra điểm ảnh chết, đốm sáng và điểm ảnh phụ bị kẹt bằng các mẫu màu toàn màn hình trắng, đen, đỏ, xanh lá và xanh dương."
+  "description": "Kiểm tra điểm ảnh chết hoặc bị kẹt bằng các mẫu màu toàn màn hình trắng, đen, đỏ, xanh lá và xanh dương. Tải PNG màu trơn để kiểm tra TV hoặc màn hình khác khi không có mạng."
 }

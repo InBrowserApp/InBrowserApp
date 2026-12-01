@@ -12,5 +12,11 @@
   "next": "Cor seguinte",
   "hideControls": "Ocultar controlos",
   "showControls": "Mostrar controlos",
-  "controlsHelp": "Clique ou toque na cor para avançar. Use as teclas de seta para mudar de cor e Esc para sair."
+  "controlsHelp": "Clique ou toque na cor para avançar. Use as teclas de seta para mudar de cor e Esc para sair.",
+  "exportImage": "Exportar imagem de teste",
+  "imageWidth": "Largura (px)",
+  "imageHeight": "Altura (px)",
+  "downloadPng": "Descarregar PNG",
+  "invalidDimensions": "Introduza um número inteiro de 1 a 8192 para cada lado. A imagem pode ter, no máximo, 16 777 216 píxeis no total.",
+  "exportFailed": "Não foi possível criar o PNG. Experimente dimensões mais pequenas."
 }

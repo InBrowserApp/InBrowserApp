@@ -1,4 +1,4 @@
 {
   "name": "Ölü Piksel Testi",
-  "description": "Ekranınızı tam ekran beyaz, siyah, kırmızı, yeşil ve mavi desenlerle ölü piksel, parlak nokta ve takılı alt piksel açısından kontrol edin."
+  "description": "Beyaz, siyah, kırmızı, yeşil ve mavi tam ekran desenleriyle ölü veya takılı pikselleri bulun. TV ya da başka bir ekranı çevrimdışı sınamak için tek renkli PNG indirin."
 }

@@ -12,5 +12,11 @@
   "next": "Color siguiente",
   "hideControls": "Ocultar controles",
   "showControls": "Mostrar controles",
-  "controlsHelp": "Haz clic en el color o tócalo para avanzar. Usa las flechas para cambiar de color y Esc para salir."
+  "controlsHelp": "Haz clic en el color o tócalo para avanzar. Usa las flechas para cambiar de color y Esc para salir.",
+  "exportImage": "Exportar imagen de prueba",
+  "imageWidth": "Anchura (px)",
+  "imageHeight": "Altura (px)",
+  "downloadPng": "Descargar PNG",
+  "invalidDimensions": "Introduce un número entero del 1 al 8192 para cada lado. La imagen puede tener como máximo 16 777 216 píxeles en total.",
+  "exportFailed": "No se pudo crear el PNG. Prueba con una imagen más pequeña."
 }

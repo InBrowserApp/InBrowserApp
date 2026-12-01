@@ -12,5 +12,11 @@
   "next": "다음 색상",
   "hideControls": "조작 버튼 숨기기",
   "showControls": "조작 버튼 표시",
-  "controlsHelp": "테스트 색상을 클릭하거나 탭하면 다음 색상으로 바뀝니다. 방향키로 색상을 바꾸고 Esc 키로 종료할 수 있습니다."
+  "controlsHelp": "테스트 색상을 클릭하거나 탭하면 다음 색상으로 바뀝니다. 방향키로 색상을 바꾸고 Esc 키로 종료할 수 있습니다.",
+  "exportImage": "테스트 이미지 내보내기",
+  "imageWidth": "너비(px)",
+  "imageHeight": "높이(px)",
+  "downloadPng": "PNG 다운로드",
+  "invalidDimensions": "너비와 높이에 각각 1~8192 사이의 정수를 입력하세요. 전체 화소 수는 16,777,216개까지입니다.",
+  "exportFailed": "PNG를 만들 수 없습니다. 이미지 크기를 줄여 다시 시도하세요."
 }

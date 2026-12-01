@@ -1,4 +1,4 @@
 {
   "name": "Pixelfehler-Test",
-  "description": "Prüfe deinen Bildschirm mit weißen, schwarzen, roten, grünen und blauen Vollbildern auf tote Pixel, helle Punkte und festhängende Subpixel."
+  "description": "Prüfe deinen Bildschirm mit weißen, schwarzen, roten, grünen und blauen Vollbildern auf tote oder festhängende Pixel. Lade ein einfarbiges PNG herunter, um einen Fernseher oder anderen Bildschirm offline zu testen."
 }

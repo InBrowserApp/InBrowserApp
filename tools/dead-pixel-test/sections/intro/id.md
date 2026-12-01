@@ -9,3 +9,9 @@ Pada layar putih, cari titik gelap kecil. Pada layar hitam, cari piksel yang tet
 ## Menguji layar laptop, ponsel, atau monitor eksternal
 
 Jalankan tes di layar yang ingin diperiksa. Jika menggunakan beberapa monitor, keluar dari layar penuh dan pindahkan browser ke monitor berikutnya sebelum memulai kembali. Di ponsel, coba ubah orientasi layar supaya mudah diamati. Tes ini membantu Anda mencari cacat piksel secara visual. Jika ingin mengajukan klaim garansi, bandingkan hasil pengamatan dengan ketentuan cacat piksel dari produsen layar.
+
+## Unduh PNG warna polos untuk tes tanpa internet
+
+Pilih warna uji, buka **Ekspor gambar uji**, lalu tentukan lebar dan tinggi dalam piksel. Pilih **Unduh PNG** untuk menyimpan gambar dengan warna dan ukuran yang dipilih. Misalnya, gunakan 3840 × 2160 untuk TV 4K UHD. Ulangi untuk warna lain yang ingin diperiksa.
+
+Salin berkas PNG ke drive USB atau buka di penampil foto pada layar yang ingin diuji. Tampilkan setiap gambar dalam layar penuh dan sembunyikan kontrol penampil agar tepi dan sudut dapat diperiksa. Menyesuaikan ukuran dengan resolusi layar membantu gambar tampil penuh tanpa bilah kosong di kedua sisinya.

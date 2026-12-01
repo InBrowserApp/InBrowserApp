@@ -1,4 +1,4 @@
 {
   "name": "Prueba de píxeles muertos",
-  "description": "Comprueba si tu pantalla tiene píxeles muertos, puntos brillantes o subpíxeles atascados con fondos blancos, negros, rojos, verdes y azules a pantalla completa."
+  "description": "Busca píxeles muertos o atascados con fondos blanco, negro, rojo, verde y azul a pantalla completa. Descarga un PNG de color uniforme para probar un televisor u otra pantalla sin conexión."
 }

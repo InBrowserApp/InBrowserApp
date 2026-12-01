@@ -12,5 +12,11 @@
   "next": "Następny kolor",
   "hideControls": "Ukryj elementy sterujące",
   "showControls": "Pokaż elementy sterujące",
-  "controlsHelp": "Kliknij lub dotknij koloru, aby przejść dalej. Używaj klawiszy strzałek, aby zmieniać kolory, a klawisza Esc, aby wyjść."
+  "controlsHelp": "Kliknij lub dotknij koloru, aby przejść dalej. Używaj klawiszy strzałek, aby zmieniać kolory, a klawisza Esc, aby wyjść.",
+  "exportImage": "Eksportuj obraz testowy",
+  "imageWidth": "Szerokość (px)",
+  "imageHeight": "Wysokość (px)",
+  "downloadPng": "Pobierz PNG",
+  "invalidDimensions": "Podaj szerokość i wysokość jako liczby całkowite od 1 do 8192. Łącznie obraz może mieć najwyżej 16 777 216 pikseli.",
+  "exportFailed": "Nie udało się utworzyć pliku PNG. Spróbuj zmniejszyć wymiary obrazu."
 }

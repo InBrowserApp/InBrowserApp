@@ -9,3 +9,9 @@ Pada skrin putih, cari titik gelap yang kecil. Pada skrin hitam, cari piksel yan
 ## Menguji skrin komputer riba, telefon atau monitor luaran
 
 Jalankan ujian pada skrin yang ingin diperiksa. Jika anda menggunakan beberapa monitor, keluar daripada skrin penuh dan alihkan pelayar ke monitor seterusnya sebelum memulakan ujian semula. Pada telefon, cuba ubah orientasi skrin supaya lebih mudah dilihat. Ujian ini membantu anda melihat sendiri kecacatan piksel. Untuk membuat tuntutan waranti, bandingkan hasil pemerhatian dengan dasar pengeluar skrin berkenaan kecacatan piksel.
+
+## Muat turun PNG satu warna untuk ujian luar talian
+
+Pilih warna ujian, buka **Eksport imej ujian**, kemudian tetapkan lebar dan tinggi dalam piksel. Pilih **Muat turun PNG** untuk menyimpan imej dalam warna dan saiz yang dipilih. Contohnya, gunakan 3840 × 2160 untuk TV 4K UHD. Ulangi bagi warna lain yang ingin diperiksa.
+
+Salin fail PNG ke pemacu USB atau buka fail dalam pemapar foto pada skrin yang hendak diuji. Paparkan setiap imej dalam skrin penuh dan sembunyikan kawalan pemapar supaya anda boleh memeriksa tepi dan penjuru. Saiz yang sepadan dengan resolusi skrin membantu imej memenuhi paparan tanpa jalur kosong di kedua-dua sisi.
