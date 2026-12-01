@@ -1,3 +1,5 @@
+import { compileExpression } from "../expression"
+
 export type Point = { x: number; y: number }
 export type Kind =
   | "point"
@@ -17,6 +19,8 @@ export type Kind =
   | "reflect"
   | "distance"
   | "angle"
+  | "graph"
+  | "locus"
 
 export type Shape = {
   id: number
@@ -24,6 +28,8 @@ export type Shape = {
   refs: number[]
   position?: Point
   parameter?: number
+  expression?: string
+  color?: string
 }
 
 type Line = {
@@ -34,8 +40,11 @@ type Line = {
 }
 type Circle = { type: "circle"; center: Point; radius: number }
 type Curve = Line | Circle
+type Graph = { type: "graph"; evaluate: (x: number) => number }
+type Path = Curve | Graph
 export type Geometry =
-  | Curve
+  | Path
+  | { type: "locus" }
   | { type: "point"; position: Point }
   | { type: "polygon"; vertices: Point[] }
   | { type: "measure"; position: Point; value: number; unit: string }
@@ -67,13 +76,15 @@ function line(
   }
 }
 
-export function pointOnCurve(curve: Curve, t: number): Point {
+export function pointOnCurve(curve: Path, t: number): Point {
+  if (curve.type === "graph") return { x: t, y: -curve.evaluate(t) }
   return curve.type === "line"
     ? at(curve, Math.max(curve.range[0], Math.min(curve.range[1], t)))
     : add(curve.center, scale({ x: Math.cos(t), y: Math.sin(t) }, curve.radius))
 }
 
-export function curveParameter(curve: Curve, position: Point) {
+export function curveParameter(curve: Path, position: Point) {
+  if (curve.type === "graph") return position.x
   if (curve.type === "circle") {
     const delta = subtract(position, curve.center)
     return Math.atan2(delta.y, delta.x)
@@ -123,6 +134,9 @@ function intersections(a: Curve, b: Curve): (Point | undefined)[] {
 export const isCurve = (g: Geometry | undefined): g is Curve =>
   g?.type === "line" || g?.type === "circle"
 
+export const isPath = (g: Geometry | undefined): g is Path =>
+  isCurve(g) || g?.type === "graph"
+
 function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
   const points = refs.flatMap((g) => (g.type === "point" ? [g.position] : []))
   const [a, b, c] = points
@@ -132,9 +146,15 @@ function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
     case "point":
       return shape.position && point(shape.position)
     case "onCurve":
-      return isCurve(first)
-        ? point(pointOnCurve(first, shape.parameter ?? 0))
-        : undefined
+      if (isPath(first)) {
+        const position = pointOnCurve(first, shape.parameter ?? 0)
+        if (Number.isFinite(position.y)) return point(position)
+      }
+      return undefined
+    case "graph":
+      return { type: "graph", evaluate: compileExpression(shape.expression!) }
+    case "locus":
+      return { type: "locus" }
     case "line":
     case "segment":
     case "ray":
@@ -217,7 +237,8 @@ function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
 export function resolve(shapes: Shape[]) {
   const geometry = new Map<number, Geometry>()
   for (const shape of shapes) {
-    const refs = shape.refs.map((id) => geometry.get(id))
+    const refs =
+      shape.kind === "locus" ? [] : shape.refs.map((id) => geometry.get(id))
     if (refs.some((ref) => !ref)) continue
     const result = evaluate(shape, refs as Geometry[])
     if (result) geometry.set(shape.id, result)

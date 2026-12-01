@@ -1,6 +1,7 @@
 import {
   curveParameter,
   isCurve,
+  isPath,
   resolve,
   type Geometry,
   type Kind,
@@ -26,12 +27,13 @@ export const requirements = {
   reflect: ["line", "point"],
   distance: ["point", "point"],
   angle: ["point", "point", "point"],
+  locus: [],
 } as const
 
 export type Tool = keyof typeof requirements
 
 export function construct(
-  tool: Exclude<Tool, "move">,
+  tool: Exclude<Tool, "move" | "locus">,
   shapes: Shape[],
   input: number[],
   position: Point,
@@ -50,7 +52,7 @@ export function construct(
   if (tool === "point") {
     if (hit?.type === "point") return { shapes, input, selected: target }
     const selected =
-      target !== undefined && isCurve(hit)
+      target !== undefined && isPath(hit)
         ? append("onCurve", [target], {
             parameter: curveParameter(hit, position),
           })
@@ -67,7 +69,7 @@ export function construct(
   if (target !== undefined && input.includes(target)) return
   const reference =
     requirement === "point" && hit?.type !== "point"
-      ? target !== undefined && isCurve(hit)
+      ? target !== undefined && isPath(hit)
         ? append("onCurve", [target], {
             parameter: curveParameter(hit, position),
           })

@@ -1,4 +1,5 @@
 import {
+  act,
   cleanup,
   fireEvent,
   render,
@@ -7,7 +8,7 @@ import {
 } from "@testing-library/react"
 import { afterEach, describe, expect, it, vi } from "vitest"
 import GeometryClient from "./client"
-import { example, serializeSketch } from "./document"
+import { example, newSketch, serializeSketch } from "./document"
 import messages from "./messages/en.json"
 
 const button = (name: string) => screen.getByRole("button", { name })
@@ -109,7 +110,7 @@ describe("geometry sketchpad", () => {
   })
 
   it("changes the viewport without changing the sketch and exports the SVG", () => {
-    localStorage.setItem(storeKey, serializeSketch(example))
+    localStorage.setItem(storeKey, serializeSketch(newSketch(example)))
     show()
     enableCanvasInput()
     const before = canvas().querySelector("polygon")?.getAttribute("points")
@@ -140,7 +141,9 @@ describe("geometry sketchpad", () => {
     click(messages.exportImage)
     click(messages.saveSketch)
     expect(link).toHaveBeenCalledTimes(2)
-    expect(localStorage.getItem(storeKey)).toBe(serializeSketch(example))
+    expect(JSON.parse(localStorage.getItem(storeKey)!)).toEqual(
+      JSON.parse(serializeSketch(newSketch(example)))
+    )
   })
 
   it("preserves an open sketch when an import fails and replaces it on successful import", async () => {
@@ -158,8 +161,75 @@ describe("geometry sketchpad", () => {
     )
     expect(objects()).toHaveLength(7)
     fireEvent.change(input, {
-      target: { files: [{ text: async () => serializeSketch([]) }] },
+      target: { files: [{ text: async () => serializeSketch(newSketch()) }] },
     })
     await waitFor(() => expect(objects()).toHaveLength(0))
   })
+})
+
+it("adds, renames and revisits pages with independent shapes and undo", () => {
+  show()
+  click(messages.example)
+  click(messages.addPage)
+  expect(objects()).toHaveLength(0)
+  const name = screen.getByLabelText(messages.pageName)
+  fireEvent.change(name, { target: { value: "Functions" } })
+  fireEvent.blur(name)
+  const pages = screen.getByLabelText(messages.pages)
+  expect(screen.getByRole("option", { name: "Functions" })).toBeTruthy()
+  fireEvent.change(pages, { target: { value: "0" } })
+  expect(objects()).toHaveLength(7)
+  click(messages.duplicatePage)
+  expect(objects()).toHaveLength(7)
+  click(messages.deletePage)
+  expect(objects()).toHaveLength(0)
+  click(messages.undo)
+  expect(objects()).toHaveLength(7)
+})
+
+it("can correct a formula, edit it in place and save an object color in the sketch", () => {
+  show()
+  click(messages.graph)
+  const field = screen.getByLabelText(messages.expression)
+  fireEvent.change(field, { target: { value: "x+" } })
+  click(messages.plot)
+  expect(screen.getByRole("status").textContent).toBe(
+    messages.invalidExpression
+  )
+  fireEvent.change(field, { target: { value: "x^2" } })
+  click(messages.plot)
+  expect(canvas().querySelector('[data-id="1"] path')).toBeTruthy()
+  const color = screen.getByLabelText(messages.objectColor)
+  fireEvent.input(color, { target: { value: "#e11d48" } })
+  fireEvent.change(color, { target: { value: "#e11d48" } })
+  click(messages.editGraph)
+  fireEvent.change(screen.getByLabelText(messages.expression), {
+    target: { value: "sin(x)" },
+  })
+  click(messages.apply)
+  expect(objects()).toHaveLength(1)
+  expect(
+    JSON.parse(localStorage.getItem(storeKey)!).pages[0].shapes[0]
+  ).toMatchObject({
+    expression: "sin(x)",
+    color: "#e11d48",
+  })
+})
+
+it("keeps the latest selected sketch when an older file finishes reading afterward", async () => {
+  const { container } = show()
+  const input = container.querySelector('input[type="file"]')!
+  let finishFirst!: (value: string) => void
+  const first = new Promise<string>((resolve) => {
+    finishFirst = resolve
+  })
+  fireEvent.change(input, { target: { files: [{ text: () => first }] } })
+  fireEvent.change(input, {
+    target: {
+      files: [{ text: async () => serializeSketch(newSketch(example)) }],
+    },
+  })
+  await waitFor(() => expect(objects()).toHaveLength(7))
+  await act(async () => finishFirst(serializeSketch(newSketch())))
+  expect(objects()).toHaveLength(7)
 })

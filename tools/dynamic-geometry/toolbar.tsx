@@ -4,6 +4,8 @@ import {
   Download,
   File,
   FileJson2,
+  FileImage,
+  FileText,
   Folder,
   Grid2X2,
   Minus,
@@ -21,6 +23,7 @@ import {
 } from "@workspace/ui/icons"
 import { Button } from "@workspace/ui/components/ui/button"
 import { requirements, type Tool } from "./construction"
+import type { ImageFormat } from "./export-page"
 
 export type Messages = typeof import("./messages/en.json")
 
@@ -91,6 +94,8 @@ export function ToolPicker({
 function constructionHint(messages: Messages, tool: Tool, inputCount: number) {
   if (tool === "move") return messages.moveHint
   if (tool === "point") return messages.pointHint
+  if (tool === "locus")
+    return inputCount ? messages.locusOutput : messages.locusDriver
   if (tool === "polygon" && inputCount >= 3) return messages.closePolygon
   const step = requirements[tool][inputCount]
   if (step === "line") return messages.nextLine
@@ -169,7 +174,7 @@ export function DocumentBar({
   onNew: () => void
   onOpen: () => void
   onSave: () => void
-  onExport: () => void
+  onExport: (format: ImageFormat) => void
   onToggleGrid: () => void
   onZoom: (factor: number) => void
   onResetView: () => void
@@ -178,7 +183,14 @@ export function DocumentBar({
     { label: messages.newSketch, Icon: File, run: onNew },
     { label: messages.importSketch, Icon: Folder, run: onOpen },
     { label: messages.saveSketch, Icon: FileJson2, run: onSave },
-    { label: messages.exportImage, Icon: Download, run: onExport },
+    { label: messages.exportImage, Icon: Download, run: () => onExport("svg") },
+    { label: messages.exportPng, Icon: FileImage, run: () => onExport("png") },
+    {
+      label: messages.exportJpeg,
+      Icon: FileImage,
+      run: () => onExport("jpeg"),
+    },
+    { label: messages.exportPdf, Icon: FileText, run: () => onExport("pdf") },
   ]
   const view = [
     { label: messages.grid, Icon: Grid2X2, run: onToggleGrid, pressed: grid },
