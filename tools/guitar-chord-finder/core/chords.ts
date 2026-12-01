@@ -16,7 +16,7 @@ export const roots = [
 ]
 
 const rootSymbols = roots.map((root) => root.split(" / ")[0]!)
-export const tuning = [40, 45, 50, 55, 59, 64]
+const tuning = [40, 45, 50, 55, 59, 64]
 export const stringNames = ["E", "A", "D", "G", "B", "E"]
 
 export const qualities = [
