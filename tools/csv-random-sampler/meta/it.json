@@ -1,0 +1,4 @@
+{
+  "name": "Campionamento casuale CSV",
+  "description": "Estrai righe casuali da un CSV o TSV per numero o percentuale. Mantieni l’intestazione, ripeti l’estrazione con un seme e copia o scarica il campione."
+}

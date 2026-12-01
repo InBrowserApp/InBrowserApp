@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "דגימה אקראית מ־CSV",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "ממיר CSV → JSON",
     slug: "csv-to-json-converter",

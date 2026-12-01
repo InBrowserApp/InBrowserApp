@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "Công cụ lấy mẫu ngẫu nhiên CSV",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "Trình chuyển CSV → JSON",
     slug: "csv-to-json-converter",

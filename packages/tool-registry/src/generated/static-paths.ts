@@ -11410,6 +11410,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-random-sampler",
+    language: "ar",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "de",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "en",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "es",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "fr",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "he",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "hi",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "id",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "it",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "ja",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "ko",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "ms",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "nl",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "no",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "pl",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "pt",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "ru",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "sv",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "th",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "tr",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "vi",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-json-converter",
     language: "ar",
   },

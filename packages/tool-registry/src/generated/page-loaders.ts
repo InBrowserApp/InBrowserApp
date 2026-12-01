@@ -162,6 +162,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-excel-coordinate-map": () =>
     import("@tool/csv-excel-coordinate-map/page"),
   "csv-excel-to-sqlite": () => import("@tool/csv-excel-to-sqlite/page"),
+  "csv-random-sampler": () => import("@tool/csv-random-sampler/page"),
   "csv-to-json-converter": () => import("@tool/csv-to-json-converter/page"),
   "csv-to-parquet-converter": () =>
     import("@tool/csv-to-parquet-converter/page"),

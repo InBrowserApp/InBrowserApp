@@ -131,6 +131,7 @@
     "@tool/csv-editor": "workspace:*",
     "@tool/csv-excel-coordinate-map": "workspace:*",
     "@tool/csv-excel-to-sqlite": "workspace:*",
+    "@tool/csv-random-sampler": "workspace:*",
     "@tool/csv-to-json-converter": "workspace:*",
     "@tool/csv-to-parquet-converter": "workspace:*",
     "@tool/csv-to-sql-insert-converter": "workspace:*",
