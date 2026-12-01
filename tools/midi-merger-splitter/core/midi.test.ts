@@ -230,7 +230,7 @@ describe("merge MIDI files in order", () => {
       ])
     )
     expect(
-      timed(result.tracks[3]!).find((event) => event.type === "noteOn")
+      timed(result.tracks[2]!).find((event) => event.type === "noteOn")
     ).toMatchObject({ tick: 480, noteNumber: 67 })
   })
 
@@ -249,6 +249,32 @@ describe("merge MIDI files in order", () => {
     expect(result.tracks[2]!.some((event) => event.type === "portPrefix")).toBe(
       false
     )
+  })
+
+  it("retains setup for a following source containing only controller events", () => {
+    const first = readMidi(smf([[noteOn(0, 60), noteOff(0, 60, 480), end()]]))
+    const second = readMidi(
+      smf([
+        [
+          {
+            type: "controller",
+            deltaTime: 0,
+            channel: 0,
+            controllerType: 7,
+            value: 90,
+          },
+          end(),
+        ],
+      ])
+    )
+    const result = parseMidi(mergeMidi([first, second]))
+    expect(
+      result.tracks[2]?.some((event) => event.type === "programChange")
+    ).toBe(true)
+    expect(result.tracks[3]?.[0]).toMatchObject({
+      type: "controller",
+      value: 90,
+    })
   })
 
   it("reports output beyond the track count or MIDI delta range", () => {

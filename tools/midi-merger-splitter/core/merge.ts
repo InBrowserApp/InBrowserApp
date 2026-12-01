@@ -63,7 +63,7 @@ function boundarySetup(
   previous: Map<number, Set<number>>,
   tick: number
 ) {
-  const tracks: Track[] = []
+  const tracks: { port: number; track: Track }[] = []
   for (const [port, channels] of routes) {
     const before = previous.get(port) ?? new Set<number>()
     const resets = [...channels]
@@ -76,7 +76,7 @@ function boundarySetup(
           tick: 0,
           event: { type: "portPrefix", deltaTime: 0, port },
         })
-      tracks.push({ events, end: tick })
+      tracks.push({ port, track: { events, end: tick } })
     }
     for (const value of channels) before.add(value)
     previous.set(port, before)
@@ -122,17 +122,13 @@ export function mergeMidi(sources: MidiSource[]) {
       }
     }
 
-    // Put resets before the new performance tracks so each source starts with
-    // a fresh program and common controller state on shared MIDI outputs.
-    tracks.push(
-      ...boundarySetup(usedChannels(source), previousChannels, offset)
-    )
+    const performance: Track[] = []
     for (const track of source.tracks) {
       const events = track.events.filter(
         (item) => !isTiming(item) && !fileMeta.has(item.event.type)
       )
       if (events.every(({ event }) => event.type === "trackName")) continue
-      tracks.push({
+      performance.push({
         end: at(track.end),
         events: events.map(({ tick, event }) => ({
           tick: event.type === "trackName" ? 0 : at(tick),
@@ -140,6 +136,27 @@ export function mergeMidi(sources: MidiSource[]) {
         })),
       })
     }
+
+    for (const { port, track } of boundarySetup(
+      usedChannels(source),
+      previousChannels,
+      offset
+    )) {
+      // The site's synth ignores controller-only lanes in multi-port files.
+      // Put boundary messages on a performance track routed to the same port.
+      const carrier = performance.find(({ events }) => {
+        const prefix = events.find(
+          ({ tick, event }) => tick === offset && event.type === "portPrefix"
+        )?.event
+        const route = prefix?.type === "portPrefix" ? prefix.port : 0
+        return (
+          route === port && events.some(({ event }) => event.type === "noteOn")
+        )
+      })
+      if (carrier) carrier.events.unshift(...track.events)
+      else tracks.push(track)
+    }
+    tracks.push(...performance)
     offset = at(
       source.tracks.reduce((end, track) => Math.max(end, track.end), 0)
     )
