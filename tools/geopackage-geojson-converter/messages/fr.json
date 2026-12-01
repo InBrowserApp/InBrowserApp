@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Ouvrir un fichier GeoPackage ou GeoJSON",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Ou déposez un fichier ici pour le convertir",
+  "example": "Essayer un exemple GeoPackage",
+  "privacy": "Votre fichier reste dans votre navigateur.",
+  "reading": "Lecture du fichier…",
+  "converting": "Conversion de la couche…",
+  "invalid": "Impossible de lire ce fichier. Choisissez un fichier .gpkg, .geojson ou .json complet.",
+  "empty": "Ce GeoPackage ne contient aucune couche vectorielle ni table attributaire à convertir.",
+  "projection": "Impossible de transformer les coordonnées de cette couche en WGS 84. Choisissez une autre couche ou reprojetez-la d’abord dans votre SIG.",
+  "geometry": "Cette couche contient une géométrie que GeoJSON ne peut pas représenter. Choisissez une autre couche ou convertissez ses géométries en formes vectorielles standard dans votre SIG.",
+  "invalidCoordinates": "GeoJSON exige des longitudes et des latitudes en WGS 84. Reprojetez d’abord la source en EPSG:4326.",
+  "layer": "Couche ou table",
+  "features": "Entités",
+  "preview": "Entités affichées sur la carte ({shown} sur {total}).",
+  "map": "Aperçu cartographique de la conversion",
+  "fit": "Cadrer sur les données",
+  "zoomIn": "Zoom avant",
+  "zoomOut": "Zoom arrière",
+  "downloadGeojson": "Télécharger le GeoJSON",
+  "downloadGeopackage": "Télécharger le GeoPackage"
+}

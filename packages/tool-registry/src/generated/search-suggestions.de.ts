@@ -1004,6 +1004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Konverter für GeoPackage und GeoJSON",
+    slug: "geopackage-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "GeoPackage-Betrachter",
     slug: "geopackage-viewer",
   },

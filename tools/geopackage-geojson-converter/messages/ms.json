@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Buka GeoPackage atau GeoJSON",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini untuk menukarnya",
+  "example": "Cuba contoh GeoPackage",
+  "privacy": "Fail anda kekal dalam pelayar.",
+  "reading": "Membaca fail…",
+  "converting": "Menukar lapisan…",
+  "invalid": "Fail ini tidak dapat dibaca. Pilih fail .gpkg, .geojson atau .json yang lengkap.",
+  "empty": "GeoPackage ini tiada lapisan vektor atau jadual atribut untuk ditukar.",
+  "projection": "Sistem koordinat lapisan ini tidak dapat ditukar kepada WGS 84. Pilih lapisan lain atau unjur semula dalam GIS dahulu.",
+  "geometry": "Lapisan ini mengandungi geometri yang tidak dapat diwakili oleh GeoJSON. Pilih lapisan lain atau tukar geometrinya kepada bentuk vektor standard dalam GIS.",
+  "invalidCoordinates": "GeoJSON memerlukan longitud dan latitud WGS 84. Unjur semula sumber kepada EPSG:4326 dahulu.",
+  "layer": "Lapisan atau jadual",
+  "features": "Ciri",
+  "preview": "Pratonton peta menunjukkan {shown} daripada {total} ciri.",
+  "map": "Pratonton peta penukaran",
+  "fit": "Muatkan seluruh data",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar",
+  "downloadGeojson": "Muat turun GeoJSON",
+  "downloadGeopackage": "Muat turun GeoPackage"
+}

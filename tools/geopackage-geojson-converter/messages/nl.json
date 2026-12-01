@@ -1,0 +1,23 @@
+{
+  "chooseFile": "GeoPackage of GeoJSON openen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of sleep hier een bestand heen om het om te zetten",
+  "example": "GeoPackage-voorbeeld proberen",
+  "privacy": "Je bestand blijft in je browser.",
+  "reading": "Bestand lezen…",
+  "converting": "Laag omzetten…",
+  "invalid": "Kan dit bestand niet lezen. Kies een volledig .gpkg-, .geojson- of .json-bestand.",
+  "empty": "Dit GeoPackage bevat geen vectorlagen of attribuuttabellen om om te zetten.",
+  "projection": "Kan het coördinatenstelsel van deze laag niet omzetten naar WGS 84. Kies een andere laag of herprojecteer deze laag eerst in je GIS.",
+  "geometry": "Deze laag bevat een geometrie die GeoJSON niet kan weergeven. Kies een andere laag of zet de geometrieën in je GIS om naar standaardvectorgeometrieën.",
+  "invalidCoordinates": "GeoJSON vereist lengte- en breedtegraden in WGS 84. Herprojecteer de brongegevens eerst naar EPSG:4326.",
+  "layer": "Laag of tabel",
+  "features": "Objecten",
+  "preview": "De kaart toont {shown} van {total} objecten.",
+  "map": "Voorvertoning van de conversie op de kaart",
+  "fit": "Zoomen naar gegevens",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen",
+  "downloadGeojson": "GeoJSON downloaden",
+  "downloadGeopackage": "GeoPackage downloaden"
+}

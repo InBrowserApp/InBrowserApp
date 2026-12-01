@@ -1,0 +1,4 @@
+{
+  "name": "Penukar GeoPackage dan GeoJSON",
+  "description": "Tukar lapisan GeoPackage kepada GeoJSON atau GeoJSON kepada fail .gpkg. Pratonton ciri, unjur semula koordinat GeoPackage ke WGS 84 dan muat turun secara setempat."
+}

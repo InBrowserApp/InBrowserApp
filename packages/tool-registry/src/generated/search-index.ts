@@ -25759,6 +25759,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "geopackage-geojson-converter",
+    category: "geo",
+    secondaryCategories: ["json"],
+    icon: "arrow-left-right",
+    tags: [
+      "geopackage",
+      "gpkg",
+      "geojson",
+      "converter",
+      "sqlite",
+      "gis",
+      "vector",
+      "wgs84",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل GeoPackage وGeoJSON",
+        description:
+          "حوّل طبقات GeoPackage إلى GeoJSON أو حوّل GeoJSON إلى ملف ⁦.gpkg⁩. عاين المعالم، وأعِد إسقاط إحداثيات GeoPackage إلى WGS 84، ونزّل النتيجة من متصفحك.",
+      },
+      de: {
+        name: "Konverter für GeoPackage und GeoJSON",
+        description:
+          "Wandle GeoPackage-Layer in GeoJSON um oder erstelle eine .gpkg-Datei aus GeoJSON. Sieh dir Objekte auf der Karte an, transformiere GeoPackage-Koordinaten in WGS 84 und lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "GeoPackage & GeoJSON Converter",
+        description:
+          "Convert GeoPackage layers to GeoJSON or turn GeoJSON into a .gpkg file. Preview features, reproject GeoPackage coordinates to WGS 84, and download locally.",
+      },
+      es: {
+        name: "Conversor de GeoPackage y GeoJSON",
+        description:
+          "Convierte capas de GeoPackage a GeoJSON o crea un archivo .gpkg a partir de GeoJSON. Previsualiza las entidades, reproyecta las coordenadas de GeoPackage a WGS 84 y descarga el resultado en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur GeoPackage et GeoJSON",
+        description:
+          "Convertissez des couches GeoPackage en GeoJSON ou créez un fichier .gpkg à partir de GeoJSON. Prévisualisez les entités, reprojetez les coordonnées en WGS 84 et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר GeoPackage ו־GeoJSON",
+        description:
+          "המירו שכבות GeoPackage ל־GeoJSON או הפכו GeoJSON לקובץ ⁦.gpkg⁩. בדקו ישויות בתצוגה מקדימה, המירו קואורדינטות של GeoPackage ל־WGS 84 והורידו את התוצאה מהדפדפן.",
+      },
+      hi: {
+        name: "GeoPackage और GeoJSON कन्वर्टर",
+        description:
+          "GeoPackage की परतों को GeoJSON में बदलें या GeoJSON से .gpkg फ़ाइल बनाएँ। फ़ीचर का पूर्वावलोकन देखें, GeoPackage के निर्देशांक WGS 84 में बदलें और ब्राउज़र से नतीजा डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter GeoPackage dan GeoJSON",
+        description:
+          "Konversi lapisan GeoPackage ke GeoJSON atau buat berkas .gpkg dari GeoJSON. Lihat pratinjau fitur, proyeksikan ulang koordinat GeoPackage ke WGS 84, dan unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Convertitore GeoPackage e GeoJSON",
+        description:
+          "Converti i layer GeoPackage in GeoJSON o crea un file .gpkg da GeoJSON. Visualizza gli elementi, riproietta le coordinate in WGS 84 e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "GeoPackage と GeoJSON の相互変換",
+        description:
+          "GeoPackage のレイヤーを GeoJSON に変換したり、GeoJSON から .gpkg ファイルを作成したりできます。地物をプレビューし、GeoPackage の座標を WGS 84 に変換して、結果をブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "GeoPackage와 GeoJSON 변환기",
+        description:
+          "GeoPackage 레이어를 GeoJSON으로 변환하거나 GeoJSON에서 .gpkg 파일을 만드세요. 피처를 미리 보고 GeoPackage 좌표를 WGS 84로 재투영한 뒤 결과를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar GeoPackage dan GeoJSON",
+        description:
+          "Tukar lapisan GeoPackage kepada GeoJSON atau GeoJSON kepada fail .gpkg. Pratonton ciri, unjur semula koordinat GeoPackage ke WGS 84 dan muat turun secara setempat.",
+      },
+      nl: {
+        name: "GeoPackage- en GeoJSON-converter",
+        description:
+          "Zet GeoPackage-lagen om naar GeoJSON of maak een .gpkg-bestand van GeoJSON. Bekijk objecten op de kaart, herprojecteer GeoPackage-coördinaten naar WGS 84 en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Konvertering mellom GeoPackage og GeoJSON",
+        description:
+          "Konverter GeoPackage-lag til GeoJSON, eller lag en .gpkg-fil fra GeoJSON. Se objektene på kartet, reprojiser GeoPackage-koordinater til WGS 84 og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter GeoPackage i GeoJSON",
+        description:
+          "Konwertuj warstwy GeoPackage na GeoJSON lub utwórz plik .gpkg z GeoJSON. Wyświetl obiekty, przelicz współrzędne do WGS 84 i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de GeoPackage e GeoJSON",
+        description:
+          "Converta camadas de GeoPackage para GeoJSON ou crie um arquivo .gpkg a partir de GeoJSON. Veja a prévia das feições, reprojete as coordenadas do GeoPackage para WGS 84 e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Конвертер GeoPackage и GeoJSON",
+        description:
+          "Конвертируйте слои GeoPackage в GeoJSON или создавайте файл .gpkg из GeoJSON. Просматривайте объекты, преобразуйте координаты в WGS 84 и скачивайте результат в браузере.",
+      },
+      sv: {
+        name: "Konverterare för GeoPackage och GeoJSON",
+        description:
+          "Konvertera GeoPackage-lager till GeoJSON eller skapa en .gpkg-fil från GeoJSON. Se objekten på kartan, projicera om GeoPackage-koordinater till WGS 84 och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ตัวแปลง GeoPackage และ GeoJSON",
+        description:
+          "แปลงเลเยอร์ GeoPackage เป็น GeoJSON หรือแปลง GeoJSON เป็นไฟล์ .gpkg ดูตัวอย่างฟีเจอร์ แปลงพิกัด GeoPackage เป็น WGS 84 และดาวน์โหลดในเครื่อง",
+      },
+      tr: {
+        name: "GeoPackage ve GeoJSON Dönüştürücü",
+        description:
+          "GeoPackage katmanlarını GeoJSON'a dönüştürün veya GeoJSON'dan bir .gpkg dosyası oluşturun. Coğrafi detayları önizleyin, GeoPackage koordinatlarını WGS 84'e dönüştürün ve sonucu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi GeoPackage và GeoJSON",
+        description:
+          "Chuyển lớp GeoPackage sang GeoJSON hoặc chuyển GeoJSON thành tệp .gpkg. Xem trước đối tượng, chuyển tọa độ GeoPackage sang WGS 84 và tải về trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "GeoPackage 与 GeoJSON 转换器",
+        description:
+          "将 GeoPackage 图层转换为 GeoJSON，或将 GeoJSON 转换为 .gpkg 文件。预览要素，将 GeoPackage 坐标重投影至 WGS 84，并在本地下载。",
+      },
+      "zh-TW": {
+        name: "GeoPackage 與 GeoJSON 轉換器",
+        description:
+          "將 GeoPackage 圖層轉換為 GeoJSON，或將 GeoJSON 轉換為 .gpkg 檔案。預覽圖徵、將 GeoPackage 座標重投影至 WGS 84，並在本機下載。",
+      },
+    },
+  },
+  {
     slug: "geopackage-viewer",
     category: "geo",
     icon: "database",

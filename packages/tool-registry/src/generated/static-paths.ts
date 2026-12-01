@@ -18402,6 +18402,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "geopackage-geojson-converter",
+    language: "ar",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "de",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "en",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "es",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "fr",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "he",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "hi",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "id",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "it",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "ja",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "ko",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "ms",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "nl",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "no",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "pl",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "pt",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "ru",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "sv",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "th",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "tr",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "vi",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "geopackage-viewer",
     language: "ar",
   },

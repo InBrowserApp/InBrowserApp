@@ -1,8 +1,9 @@
 import initSqlJs from "sql.js/dist/sql-wasm-browser.js"
+import { geopackageExampleUrl } from "@workspace/geospatial/geopackage-example"
 import wasmUrl from "sql.js/dist/sql-wasm-browser.wasm?url"
 import type { Database } from "sql.js"
-import { entriesOf, previewLayer } from "./read"
-import type { Entry } from "./read"
+import { entriesOf, previewLayer } from "@workspace/geospatial/geopackage"
+import type { Entry } from "@workspace/geospatial/geopackage"
 
 type Request =
   | { kind: "open"; file: File | "example" }
@@ -16,7 +17,7 @@ async function open(file: File | "example") {
   const SQL = await initSqlJs(config)
   let bytes: ArrayBuffer
   if (file === "example") {
-    const response = await fetch(new URL("./bay-example.gpkg", import.meta.url))
+    const response = await fetch(geopackageExampleUrl)
     if (!response.ok) throw new Error("Sample is unavailable")
     bytes = await response.arrayBuffer()
   } else bytes = await file.arrayBuffer()

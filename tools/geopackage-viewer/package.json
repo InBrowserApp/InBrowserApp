@@ -10,12 +10,9 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "@types/geojson": "catalog:",
     "@workspace/geospatial": "workspace:*",
     "sql.js": "catalog:",
-    "@types/sql.js": "catalog:",
-    "proj4": "catalog:",
-    "@uwdata/wk-geojson": "catalog:"
+    "@types/sql.js": "catalog:"
   },
   "peerDependencies": {
     "astro": "catalog:",

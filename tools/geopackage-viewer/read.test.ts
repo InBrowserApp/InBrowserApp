@@ -1,13 +1,17 @@
 import { readFileSync } from "node:fs"
 import initSqlJs from "sql.js"
 import { expect, test } from "vitest"
-import { decodeGeometry, entriesOf, previewLayer } from "./read"
+import {
+  decodeGeometry,
+  entriesOf,
+  previewLayer,
+} from "@workspace/geospatial/geopackage"
 
 const SQL = await initSqlJs()
 
 test("lists and maps the bundled GeoPackage's points and projected polygons", () => {
   const db = new SQL.Database(
-    readFileSync("tools/geopackage-viewer/bay-example.gpkg")
+    readFileSync("packages/lib/geospatial/examples/bay-example.gpkg")
   )
   try {
     const [notes, piers, areas] = entriesOf(db)

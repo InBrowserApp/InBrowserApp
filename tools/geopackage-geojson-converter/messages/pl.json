@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Otwórz plik GeoPackage lub GeoJSON",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub przeciągnij tutaj plik do konwersji",
+  "example": "Wypróbuj przykład GeoPackage",
+  "privacy": "Plik pozostaje w przeglądarce.",
+  "reading": "Odczytywanie pliku…",
+  "converting": "Konwertowanie warstwy…",
+  "invalid": "Nie udało się odczytać pliku. Wybierz kompletny plik .gpkg, .geojson lub .json.",
+  "empty": "Ten GeoPackage nie zawiera warstw wektorowych ani tabel atrybutów do konwersji.",
+  "projection": "Nie udało się przeliczyć współrzędnych tej warstwy do WGS 84. Wybierz inną warstwę lub najpierw zmień jej układ współrzędnych w systemie GIS.",
+  "geometry": "Warstwa zawiera geometrię, której nie można zapisać w GeoJSON. Wybierz inną warstwę lub zamień jej geometrie na standardowe kształty wektorowe w systemie GIS.",
+  "invalidCoordinates": "GeoJSON wymaga długości i szerokości geograficznej w WGS 84. Najpierw przelicz współrzędne źródłowe do EPSG:4326.",
+  "layer": "Warstwa lub tabela",
+  "features": "Obiekty",
+  "preview": "Obiekty widoczne na mapie ({shown} z {total}).",
+  "map": "Podgląd konwersji na mapie",
+  "fit": "Dopasuj widok do danych",
+  "zoomIn": "Przybliż",
+  "zoomOut": "Oddal",
+  "downloadGeojson": "Pobierz GeoJSON",
+  "downloadGeopackage": "Pobierz GeoPackage"
+}

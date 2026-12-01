@@ -1,0 +1,23 @@
+{
+  "chooseFile": "打开 GeoPackage 或 GeoJSON",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到这里进行转换",
+  "example": "试用 GeoPackage 示例",
+  "privacy": "文件不会离开你的浏览器。",
+  "reading": "正在读取文件…",
+  "converting": "正在转换图层…",
+  "invalid": "无法读取此文件。请选择完整的 .gpkg、.geojson 或 .json 文件。",
+  "empty": "此 GeoPackage 没有可转换的矢量图层或属性表。",
+  "projection": "无法将此图层的坐标参考系统转换为 WGS 84。请选择其他图层，或先在 GIS 中重投影。",
+  "geometry": "此图层包含 GeoJSON 无法表示的几何。请选择其他图层，或先在 GIS 中将几何转换为标准矢量形状。",
+  "invalidCoordinates": "GeoJSON 需要 WGS 84 经纬度。请先将源数据重投影至 EPSG:4326。",
+  "layer": "图层或表",
+  "features": "要素",
+  "preview": "地图预览显示 {total} 个要素中的 {shown} 个。",
+  "map": "转换地图预览",
+  "fit": "缩放至数据范围",
+  "zoomIn": "放大",
+  "zoomOut": "缩小",
+  "downloadGeojson": "下载 GeoJSON",
+  "downloadGeopackage": "下载 GeoPackage"
+}

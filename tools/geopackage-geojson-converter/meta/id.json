@@ -1,0 +1,4 @@
+{
+  "name": "Konverter GeoPackage dan GeoJSON",
+  "description": "Konversi lapisan GeoPackage ke GeoJSON atau buat berkas .gpkg dari GeoJSON. Lihat pratinjau fitur, proyeksikan ulang koordinat GeoPackage ke WGS 84, dan unduh hasilnya di browser."
+}

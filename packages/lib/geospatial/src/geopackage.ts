@@ -1,6 +1,6 @@
-import proj4 from "proj4"
 import { wkbToGeoJSON } from "@uwdata/wk-geojson"
-import { geoJsonValue, positionsOf } from "@workspace/geospatial/geojson"
+import { geoJsonValue, positionsOf } from "./geojson"
+import { coordinateTransform, resolveCrs, wgs84 } from "./crs"
 import type { Feature, Geometry, Position } from "geojson"
 import type { Database, SqlValue } from "sql.js"
 
@@ -44,17 +44,16 @@ export function entriesOf(database: Database): Entry[] {
     if (dataType === "features") {
       const [, column, authority, code, definition, modern] =
         byName.get(name) ?? []
-      const builtin = authority === "EPSG" && (code === 4326 || code === 3857)
+      const epsg =
+        String(authority).toUpperCase() === "EPSG" && typeof code === "number"
+          ? `EPSG:${code}`
+          : undefined
       return {
         name,
         title,
         type: "features",
         geometryColumn: typeof column === "string" ? column : undefined,
-        projections: [
-          builtin ? `EPSG:${code}` : undefined,
-          modern,
-          definition,
-        ].filter(
+        projections: [epsg, modern, definition].filter(
           (value): value is string =>
             typeof value === "string" &&
             value !== "undefined" &&
@@ -84,7 +83,10 @@ function projectCoordinates(
   ) as Coordinates
 }
 
-function projectGeometry(geometry: Geometry, transform: Project): Geometry {
+export function projectGeometry(
+  geometry: Geometry,
+  transform: Project
+): Geometry {
   return geometry.type === "GeometryCollection"
     ? {
         ...geometry,
@@ -108,10 +110,14 @@ export function decodeGeometry(bytes: Uint8Array): Geometry | null {
     return null
   const flags = bytes[3]!
   const envelope = envelopeBytes[(flags >> 1) & 7]
-  if (flags & 0x30 || envelope === undefined || 8 + envelope >= bytes.length)
+  if (flags & 0x20 || envelope === undefined || 8 + envelope >= bytes.length)
     return null
   try {
-    const geometry = geoJsonValue(wkbToGeoJSON(bytes.subarray(8 + envelope)))
+    const decoded = wkbToGeoJSON(bytes.subarray(8 + envelope))
+    for (const position of positionsOf(decoded)) {
+      if (position.length === 3 && Number.isNaN(position[2])) position.pop()
+    }
+    const geometry = geoJsonValue(decoded)
     return geometry.type === "Feature" || geometry.type === "FeatureCollection"
       ? null
       : geometry
@@ -131,12 +137,14 @@ type ExactDatabase = Database & {
   }[]
 }
 
-function projector(projections: readonly string[]): Project | undefined {
+export function projector(projections: readonly string[]): Project | undefined {
   for (const definition of projections) {
-    if (definition === "EPSG:4326") return (position) => position
     try {
-      const projection = proj4(definition, "EPSG:4326")
-      return (position) => projection.forward(position)
+      const transform = coordinateTransform(
+        resolveCrs(definition),
+        resolveCrs(wgs84)
+      )
+      return ([x, y, ...rest]) => [...transform(x!, y!), ...rest]
     } catch {
       // Try the other CRS definitions before falling back to attributes.
     }
@@ -151,8 +159,12 @@ function attributeValue(value: SqlValue | bigint | undefined) {
   return Number.isSafeInteger(number) ? number : value.toString()
 }
 
+export function sqlIdentifier(name: string) {
+  return '"' + name.replaceAll('"', '""') + '"'
+}
+
 export function previewLayer(database: Database, entry: Entry): LayerPreview {
-  const table = '"' + entry.name.replaceAll('"', '""') + '"'
+  const table = sqlIdentifier(entry.name)
   const [data] = (database as ExactDatabase).exec(
     `SELECT * FROM ${table} LIMIT ${previewLimit + 1}`,
     undefined,
@@ -175,20 +187,14 @@ export function previewLayer(database: Database, entry: Entry): LayerPreview {
       if (blob instanceof Uint8Array && project) {
         const decoded = decodeGeometry(blob)
         if (decoded) {
-          const mapped = projectGeometry(decoded, project)
-          const positions = positionsOf(mapped)
-          if (
-            positions.length &&
-            positions.every(
-              ([lon, lat]) =>
-                Number.isFinite(lon) &&
-                Number.isFinite(lat) &&
-                Math.abs(lon!) <= 180 &&
-                Math.abs(lat!) <= 90
-            )
-          ) {
-            geometry = mapped
-            hasGeometry = true
+          try {
+            const mapped = projectGeometry(decoded, project)
+            if (positionsOf(mapped).length) {
+              geometry = mapped
+              hasGeometry = true
+            }
+          } catch {
+            // A bad coordinate still leaves the feature's attributes inspectable.
           }
         }
       }

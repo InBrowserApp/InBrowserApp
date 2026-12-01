@@ -207,6 +207,7 @@
     "@tool/geojson-simplifier": "workspace:*",
     "@tool/geojson-validator": "workspace:*",
     "@tool/geojson-viewer": "workspace:*",
+    "@tool/geopackage-geojson-converter": "workspace:*",
     "@tool/geopackage-viewer": "workspace:*",
     "@tool/geotiff-viewer": "workspace:*",
     "@tool/gif-compressor": "workspace:*",

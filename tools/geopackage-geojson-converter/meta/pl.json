@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter GeoPackage i GeoJSON",
+  "description": "Konwertuj warstwy GeoPackage na GeoJSON lub utwórz plik .gpkg z GeoJSON. Wyświetl obiekty, przelicz współrzędne do WGS 84 i pobierz wynik w przeglądarce."
+}

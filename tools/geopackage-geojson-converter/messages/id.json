@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Buka GeoPackage atau GeoJSON",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Atau seret berkas ke sini untuk dikonversi",
+  "example": "Coba contoh GeoPackage",
+  "privacy": "Berkas tetap di browser Anda.",
+  "reading": "Membaca berkas…",
+  "converting": "Mengonversi lapisan…",
+  "invalid": "Berkas ini tidak dapat dibaca. Pilih berkas .gpkg, .geojson, atau .json yang utuh.",
+  "empty": "GeoPackage ini tidak berisi lapisan vektor atau tabel atribut yang dapat dikonversi.",
+  "projection": "Koordinat lapisan ini tidak dapat ditransformasi ke WGS 84. Pilih lapisan lain atau proyeksikan ulang lapisan ini terlebih dahulu di perangkat lunak GIS Anda.",
+  "geometry": "Lapisan ini berisi geometri yang tidak dapat ditampung dalam GeoJSON. Pilih lapisan lain atau ubah geometrinya ke bentuk vektor standar di perangkat lunak GIS Anda.",
+  "invalidCoordinates": "GeoJSON memerlukan koordinat bujur dan lintang WGS 84. Proyeksikan ulang data sumber ke EPSG:4326 terlebih dahulu.",
+  "layer": "Lapisan atau tabel",
+  "features": "Fitur",
+  "preview": "Pratinjau peta menampilkan {shown} dari {total} fitur.",
+  "map": "Pratinjau hasil konversi di peta",
+  "fit": "Sesuaikan tampilan dengan data",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil",
+  "downloadGeojson": "Unduh GeoJSON",
+  "downloadGeopackage": "Unduh GeoPackage"
+}

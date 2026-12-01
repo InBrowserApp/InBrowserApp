@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur GeoPackage et GeoJSON",
+  "description": "Convertissez des couches GeoPackage en GeoJSON ou créez un fichier .gpkg à partir de GeoJSON. Prévisualisez les entités, reprojetez les coordonnées en WGS 84 et téléchargez le résultat dans votre navigateur."
+}
