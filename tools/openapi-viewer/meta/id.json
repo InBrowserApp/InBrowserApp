@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Dokumentasi OpenAPI",
+  "description": "Buka file OpenAPI 3.0 atau 3.1 dalam format YAML atau JSON. Cari endpoint dan skema API, lalu periksa parameter, isi permintaan, dan respons di browser."
+}

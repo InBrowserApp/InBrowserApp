@@ -45110,6 +45110,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-to-typescript-zod", "prettier-code-formatter"],
   },
   {
+    slug: "openapi-viewer",
+    category: "developer",
+    icon: "book-open",
+    tags: [
+      "openapi",
+      "swagger",
+      "api",
+      "documentation",
+      "viewer",
+      "yaml",
+      "json",
+    ],
+    locales: {
+      ar: {
+        name: "عارض توثيق OpenAPI",
+        description:
+          "افتح ملف OpenAPI 3.0 أو 3.1 بصيغة YAML أو JSON. ابحث عن نقاط نهاية واجهة API ومخططاتها، ثم افحص المعلمات وأجسام الطلبات والاستجابات مباشرةً في متصفحك.",
+      },
+      de: {
+        name: "Betrachter für OpenAPI-Dokumentation",
+        description:
+          "Öffnen Sie OpenAPI-3.0- und OpenAPI-3.1-Dateien im YAML- oder JSON-Format. Durchsuchen Sie API-Endpunkte und Schemas und prüfen Sie Parameter, Anfrageinhalte und Antworten direkt im Browser.",
+      },
+      en: {
+        name: "OpenAPI Documentation Viewer",
+        description:
+          "Open an OpenAPI 3.0 or 3.1 file in YAML or JSON. Search API endpoints and schemas, then inspect parameters, request bodies, and responses in your browser.",
+      },
+      es: {
+        name: "Visor de documentación OpenAPI",
+        description:
+          "Abre un archivo OpenAPI 3.0 o 3.1 en YAML o JSON. Busca endpoints y esquemas de la API y consulta sus parámetros, cuerpos de solicitud y respuestas en el navegador.",
+      },
+      fr: {
+        name: "Visionneuse de documentation OpenAPI",
+        description:
+          "Ouvrez un fichier OpenAPI 3.0 ou 3.1 en YAML ou JSON. Recherchez des points de terminaison et des schémas, puis consultez leurs paramètres, corps de requête et réponses dans votre navigateur.",
+      },
+      he: {
+        name: "מציג תיעוד OpenAPI",
+        description:
+          "פתחו קובץ OpenAPI בגרסה 3.0 או 3.1 בפורמט YAML או JSON. חפשו נקודות קצה וסכמות, ובדקו פרמטרים, גופי בקשות ותגובות ישירות בדפדפן.",
+      },
+      hi: {
+        name: "OpenAPI दस्तावेज़ व्यूअर",
+        description:
+          "YAML या JSON फ़ॉर्मैट की OpenAPI 3.0 या 3.1 फ़ाइल खोलें। API एंडपॉइंट और स्कीमा खोजें, फिर ब्राउज़र में पैरामीटर, रिक्वेस्ट बॉडी और रिस्पॉन्स देखें।",
+      },
+      id: {
+        name: "Penampil Dokumentasi OpenAPI",
+        description:
+          "Buka file OpenAPI 3.0 atau 3.1 dalam format YAML atau JSON. Cari endpoint dan skema API, lalu periksa parameter, isi permintaan, dan respons di browser.",
+      },
+      it: {
+        name: "Visualizzatore di documentazione OpenAPI",
+        description:
+          "Apri un file OpenAPI 3.0 o 3.1 in formato YAML o JSON. Cerca endpoint e schemi dell’API, poi consulta parametri, corpi delle richieste e risposte nel browser.",
+      },
+      ja: {
+        name: "OpenAPI ドキュメントビューアー",
+        description:
+          "YAML または JSON 形式の OpenAPI 3.0・3.1 ファイルを開き、エンドポイントやスキーマを検索。パラメータ、リクエストボディ、レスポンスをブラウザで確認できます。",
+      },
+      ko: {
+        name: "OpenAPI 문서 뷰어",
+        description:
+          "YAML 또는 JSON 형식의 OpenAPI 3.0 및 3.1 파일을 여세요. 브라우저에서 API 엔드포인트와 스키마를 검색하고 매개변수, 요청 본문, 응답을 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Dokumentasi OpenAPI",
+        description:
+          "Buka fail OpenAPI 3.0 atau 3.1 dalam format YAML atau JSON. Cari titik akhir dan skema API, kemudian semak parameter, badan permintaan dan respons dalam pelayar anda.",
+      },
+      nl: {
+        name: "OpenAPI-documentatieviewer",
+        description:
+          "Open een OpenAPI 3.0- of 3.1-bestand in YAML of JSON. Zoek API-eindpunten en schema’s en bekijk parameters, verzoekbody’s en antwoorden in je browser.",
+      },
+      no: {
+        name: "Viser for OpenAPI-dokumentasjon",
+        description:
+          "Åpne en OpenAPI 3.0- eller 3.1-fil i YAML- eller JSON-format. Søk i API-endepunkter og skjemaer, og se parametere, forespørselsinnhold og svar direkte i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka dokumentacji OpenAPI",
+        description:
+          "Otwórz plik OpenAPI 3.0 lub 3.1 w formacie YAML albo JSON. Wyszukuj punkty końcowe i schematy API oraz przeglądaj parametry, treści żądań i odpowiedzi w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de documentação OpenAPI",
+        description:
+          "Abra arquivos OpenAPI 3.0 ou 3.1 em YAML ou JSON. Busque endpoints e esquemas da API e consulte parâmetros, corpos de requisição e respostas no navegador.",
+      },
+      ru: {
+        name: "Просмотр документации OpenAPI",
+        description:
+          "Откройте файл OpenAPI 3.0 или 3.1 в формате YAML или JSON. Ищите эндпоинты и схемы API и просматривайте параметры, тела запросов и ответы прямо в браузере.",
+      },
+      sv: {
+        name: "Visare för OpenAPI-dokumentation",
+        description:
+          "Öppna en OpenAPI 3.0- eller 3.1-fil i YAML eller JSON. Sök bland API-slutpunkter och scheman och granska parametrar, begärans innehåll och svar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดูเอกสาร OpenAPI",
+        description:
+          "เปิดไฟล์ OpenAPI 3.0 หรือ 3.1 ในรูปแบบ YAML หรือ JSON ค้นหาเอนด์พอยต์และสคีมาของ API แล้วดูพารามิเตอร์ เนื้อหาคำขอ และการตอบกลับได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "OpenAPI Belge Görüntüleyici",
+        description:
+          "YAML veya JSON biçiminde bir OpenAPI 3.0 ya da 3.1 dosyası açın. API uç noktalarını ve şemaları arayın, parametreleri, istek gövdelerini ve yanıtları tarayıcınızda inceleyin.",
+      },
+      vi: {
+        name: "Trình xem tài liệu OpenAPI",
+        description:
+          "Mở tệp OpenAPI 3.0 hoặc 3.1 ở định dạng YAML hoặc JSON. Tìm kiếm endpoint và schema API, rồi xem tham số, nội dung yêu cầu và phản hồi ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "OpenAPI 文档查看器",
+        description:
+          "打开 YAML 或 JSON 格式的 OpenAPI 3.0 或 3.1 文件，在浏览器中搜索 API 端点和 Schema，查看参数、请求体和响应。",
+      },
+      "zh-TW": {
+        name: "OpenAPI 文件檢視器",
+        description:
+          "在瀏覽器中開啟 YAML 或 JSON 格式的 OpenAPI 3.0 或 3.1 檔案，搜尋 API 端點與結構描述，並檢視參數、請求本文及回應。",
+      },
+    },
+    relatedGroups: ["openapi"],
+    relatedTools: ["openapi-to-typescript-converter", "json-schema-validator"],
+  },
+  {
     slug: "opml-editor",
     category: "web",
     icon: "list-tree",
@@ -114223,6 +114356,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["typescript-generation"],
     relatedTools: ["json-to-typescript-zod", "prettier-code-formatter"],
+  },
+  "openapi-viewer": {
+    slug: "openapi-viewer",
+    category: "developer",
+    icon: "book-open",
+    tags: [
+      "openapi",
+      "swagger",
+      "api",
+      "documentation",
+      "viewer",
+      "yaml",
+      "json",
+    ],
+    locales: {
+      ar: {
+        name: "عارض توثيق OpenAPI",
+        description:
+          "افتح ملف OpenAPI 3.0 أو 3.1 بصيغة YAML أو JSON. ابحث عن نقاط نهاية واجهة API ومخططاتها، ثم افحص المعلمات وأجسام الطلبات والاستجابات مباشرةً في متصفحك.",
+      },
+      de: {
+        name: "Betrachter für OpenAPI-Dokumentation",
+        description:
+          "Öffnen Sie OpenAPI-3.0- und OpenAPI-3.1-Dateien im YAML- oder JSON-Format. Durchsuchen Sie API-Endpunkte und Schemas und prüfen Sie Parameter, Anfrageinhalte und Antworten direkt im Browser.",
+      },
+      en: {
+        name: "OpenAPI Documentation Viewer",
+        description:
+          "Open an OpenAPI 3.0 or 3.1 file in YAML or JSON. Search API endpoints and schemas, then inspect parameters, request bodies, and responses in your browser.",
+      },
+      es: {
+        name: "Visor de documentación OpenAPI",
+        description:
+          "Abre un archivo OpenAPI 3.0 o 3.1 en YAML o JSON. Busca endpoints y esquemas de la API y consulta sus parámetros, cuerpos de solicitud y respuestas en el navegador.",
+      },
+      fr: {
+        name: "Visionneuse de documentation OpenAPI",
+        description:
+          "Ouvrez un fichier OpenAPI 3.0 ou 3.1 en YAML ou JSON. Recherchez des points de terminaison et des schémas, puis consultez leurs paramètres, corps de requête et réponses dans votre navigateur.",
+      },
+      he: {
+        name: "מציג תיעוד OpenAPI",
+        description:
+          "פתחו קובץ OpenAPI בגרסה 3.0 או 3.1 בפורמט YAML או JSON. חפשו נקודות קצה וסכמות, ובדקו פרמטרים, גופי בקשות ותגובות ישירות בדפדפן.",
+      },
+      hi: {
+        name: "OpenAPI दस्तावेज़ व्यूअर",
+        description:
+          "YAML या JSON फ़ॉर्मैट की OpenAPI 3.0 या 3.1 फ़ाइल खोलें। API एंडपॉइंट और स्कीमा खोजें, फिर ब्राउज़र में पैरामीटर, रिक्वेस्ट बॉडी और रिस्पॉन्स देखें।",
+      },
+      id: {
+        name: "Penampil Dokumentasi OpenAPI",
+        description:
+          "Buka file OpenAPI 3.0 atau 3.1 dalam format YAML atau JSON. Cari endpoint dan skema API, lalu periksa parameter, isi permintaan, dan respons di browser.",
+      },
+      it: {
+        name: "Visualizzatore di documentazione OpenAPI",
+        description:
+          "Apri un file OpenAPI 3.0 o 3.1 in formato YAML o JSON. Cerca endpoint e schemi dell’API, poi consulta parametri, corpi delle richieste e risposte nel browser.",
+      },
+      ja: {
+        name: "OpenAPI ドキュメントビューアー",
+        description:
+          "YAML または JSON 形式の OpenAPI 3.0・3.1 ファイルを開き、エンドポイントやスキーマを検索。パラメータ、リクエストボディ、レスポンスをブラウザで確認できます。",
+      },
+      ko: {
+        name: "OpenAPI 문서 뷰어",
+        description:
+          "YAML 또는 JSON 형식의 OpenAPI 3.0 및 3.1 파일을 여세요. 브라우저에서 API 엔드포인트와 스키마를 검색하고 매개변수, 요청 본문, 응답을 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Dokumentasi OpenAPI",
+        description:
+          "Buka fail OpenAPI 3.0 atau 3.1 dalam format YAML atau JSON. Cari titik akhir dan skema API, kemudian semak parameter, badan permintaan dan respons dalam pelayar anda.",
+      },
+      nl: {
+        name: "OpenAPI-documentatieviewer",
+        description:
+          "Open een OpenAPI 3.0- of 3.1-bestand in YAML of JSON. Zoek API-eindpunten en schema’s en bekijk parameters, verzoekbody’s en antwoorden in je browser.",
+      },
+      no: {
+        name: "Viser for OpenAPI-dokumentasjon",
+        description:
+          "Åpne en OpenAPI 3.0- eller 3.1-fil i YAML- eller JSON-format. Søk i API-endepunkter og skjemaer, og se parametere, forespørselsinnhold og svar direkte i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka dokumentacji OpenAPI",
+        description:
+          "Otwórz plik OpenAPI 3.0 lub 3.1 w formacie YAML albo JSON. Wyszukuj punkty końcowe i schematy API oraz przeglądaj parametry, treści żądań i odpowiedzi w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de documentação OpenAPI",
+        description:
+          "Abra arquivos OpenAPI 3.0 ou 3.1 em YAML ou JSON. Busque endpoints e esquemas da API e consulte parâmetros, corpos de requisição e respostas no navegador.",
+      },
+      ru: {
+        name: "Просмотр документации OpenAPI",
+        description:
+          "Откройте файл OpenAPI 3.0 или 3.1 в формате YAML или JSON. Ищите эндпоинты и схемы API и просматривайте параметры, тела запросов и ответы прямо в браузере.",
+      },
+      sv: {
+        name: "Visare för OpenAPI-dokumentation",
+        description:
+          "Öppna en OpenAPI 3.0- eller 3.1-fil i YAML eller JSON. Sök bland API-slutpunkter och scheman och granska parametrar, begärans innehåll och svar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดูเอกสาร OpenAPI",
+        description:
+          "เปิดไฟล์ OpenAPI 3.0 หรือ 3.1 ในรูปแบบ YAML หรือ JSON ค้นหาเอนด์พอยต์และสคีมาของ API แล้วดูพารามิเตอร์ เนื้อหาคำขอ และการตอบกลับได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "OpenAPI Belge Görüntüleyici",
+        description:
+          "YAML veya JSON biçiminde bir OpenAPI 3.0 ya da 3.1 dosyası açın. API uç noktalarını ve şemaları arayın, parametreleri, istek gövdelerini ve yanıtları tarayıcınızda inceleyin.",
+      },
+      vi: {
+        name: "Trình xem tài liệu OpenAPI",
+        description:
+          "Mở tệp OpenAPI 3.0 hoặc 3.1 ở định dạng YAML hoặc JSON. Tìm kiếm endpoint và schema API, rồi xem tham số, nội dung yêu cầu và phản hồi ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "OpenAPI 文档查看器",
+        description:
+          "打开 YAML 或 JSON 格式的 OpenAPI 3.0 或 3.1 文件，在浏览器中搜索 API 端点和 Schema，查看参数、请求体和响应。",
+      },
+      "zh-TW": {
+        name: "OpenAPI 文件檢視器",
+        description:
+          "在瀏覽器中開啟 YAML 或 JSON 格式的 OpenAPI 3.0 或 3.1 檔案，搜尋 API 端點與結構描述，並檢視參數、請求本文及回應。",
+      },
+    },
+    relatedGroups: ["openapi"],
+    relatedTools: ["openapi-to-typescript-converter", "json-schema-validator"],
   },
   "opml-editor": {
     slug: "opml-editor",

@@ -353,6 +353,7 @@
     "@tool/ofd-to-pdf-converter": "workspace:*",
     "@tool/ofd-viewer": "workspace:*",
     "@tool/openapi-to-typescript-converter": "workspace:*",
+    "@tool/openapi-viewer": "workspace:*",
     "@tool/opml-editor": "workspace:*",
     "@tool/osm-pbf-preview": "workspace:*",
     "@tool/parquet-viewer": "workspace:*",
