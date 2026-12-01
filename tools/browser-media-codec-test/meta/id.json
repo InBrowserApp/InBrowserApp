@@ -1,0 +1,4 @@
+{
+  "name": "Tes Codec Media di Browser",
+  "description": "Cek codec audio dan video yang dilaporkan browser untuk pemutaran dan perekaman. Bandingkan MP4, WebM, H.264, HEVC, AV1, dan Opus, atau cek tipe MIME."
+}

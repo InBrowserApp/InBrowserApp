@@ -1,0 +1,18 @@
+{
+  "formatGroups": "मीडिया फ़ॉर्मैट",
+  "video": "वीडियो",
+  "audio": "ऑडियो",
+  "format": "फ़ॉर्मैट",
+  "playback": "प्लेबैक",
+  "recording": "रिकॉर्डिंग",
+  "probably": "संभवतः समर्थित",
+  "maybe": "अनिश्चित",
+  "supported": "समर्थित",
+  "unsupported": "असमर्थित",
+  "unavailable": "उपलब्ध नहीं",
+  "checking": "ब्राउज़र का समर्थन जाँचा जा रहा है…",
+  "customTitle": "MIME प्रकार जाँचें",
+  "mimeType": "MIME प्रकार",
+  "check": "जाँचें",
+  "resultNote": "नतीजे आपके मौजूदा ब्राउज़र और डिवाइस पर लागू होते हैं।"
+}

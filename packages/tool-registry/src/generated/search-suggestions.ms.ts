@@ -363,6 +363,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "video",
+    name: "Ujian Kodek Media Pelayar",
+    slug: "browser-media-codec-test",
+  },
+  {
     category: "time",
     name: "Pengira hari bekerja",
     slug: "business-days-calculator",

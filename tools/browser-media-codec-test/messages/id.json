@@ -1,0 +1,18 @@
+{
+  "formatGroups": "Format media",
+  "video": "Video",
+  "audio": "Audio",
+  "format": "Format",
+  "playback": "Putar",
+  "recording": "Rekam",
+  "probably": "Kemungkinan besar",
+  "maybe": "Belum pasti",
+  "supported": "Didukung",
+  "unsupported": "Tidak didukung",
+  "unavailable": "Tak dapat dicek",
+  "checking": "Sedang memeriksa dukungan browser…",
+  "customTitle": "Periksa tipe MIME",
+  "mimeType": "Tipe MIME",
+  "check": "Periksa",
+  "resultNote": "Hasil ini berlaku untuk browser dan perangkat yang sedang Anda gunakan."
+}

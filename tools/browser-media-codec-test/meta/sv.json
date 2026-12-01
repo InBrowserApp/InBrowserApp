@@ -1,0 +1,4 @@
+{
+  "name": "Test av mediekodekar i webbläsaren",
+  "description": "Kontrollera vilka ljud- och videokodekar webbläsaren rapporterar för uppspelning och inspelning. Jämför MP4, WebM, H.264, HEVC, AV1 och Opus eller testa en MIME-typ."
+}

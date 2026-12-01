@@ -1,0 +1,4 @@
+{
+  "name": "Kiểm tra codec đa phương tiện trên trình duyệt",
+  "description": "Xem trình duyệt báo hỗ trợ những codec âm thanh và video nào khi phát hoặc ghi. So sánh MP4, WebM, H.264, HEVC, AV1 và Opus, hoặc kiểm tra một loại MIME."
+}

@@ -1,0 +1,18 @@
+{
+  "formatGroups": "รูปแบบสื่อ",
+  "video": "วิดีโอ",
+  "audio": "เสียง",
+  "format": "รูปแบบ",
+  "playback": "เล่น",
+  "recording": "บันทึก",
+  "probably": "น่าจะรองรับ",
+  "maybe": "ไม่แน่ชัด",
+  "supported": "รองรับ",
+  "unsupported": "ไม่รองรับ",
+  "unavailable": "ตรวจสอบไม่ได้",
+  "checking": "กำลังตรวจสอบการรองรับของเบราว์เซอร์…",
+  "customTitle": "ตรวจสอบประเภท MIME",
+  "mimeType": "ประเภท MIME",
+  "check": "ตรวจสอบ",
+  "resultNote": "ผลลัพธ์นี้ใช้กับเบราว์เซอร์และอุปกรณ์ที่ใช้อยู่"
+}

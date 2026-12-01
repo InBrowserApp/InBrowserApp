@@ -1,0 +1,4 @@
+{
+  "name": "Test av mediekodeker i nettleseren",
+  "description": "Sjekk hvilke lyd- og videokodeker nettleseren rapporterer støtte for ved avspilling og opptak. Sammenlign MP4, WebM, H.264, HEVC, AV1 og Opus, eller sjekk en MIME-type."
+}

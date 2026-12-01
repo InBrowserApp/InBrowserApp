@@ -1,0 +1,4 @@
+{
+  "name": "Browsertest voor mediacodecs",
+  "description": "Controleer welke audio- en videocodecs je browser meldt voor afspelen en opnemen. Vergelijk MP4, WebM, H.264, HEVC, AV1 en Opus of controleer een MIME-type."
+}

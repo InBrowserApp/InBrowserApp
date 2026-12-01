@@ -1,0 +1,18 @@
+{
+  "formatGroups": "Formatos de mídia",
+  "video": "Vídeo",
+  "audio": "Áudio",
+  "format": "Formato",
+  "playback": "Reprodução",
+  "recording": "Gravação",
+  "probably": "Provável",
+  "maybe": "Incerto",
+  "supported": "Compatível",
+  "unsupported": "Incompatível",
+  "unavailable": "Indisponível",
+  "checking": "Verificando a compatibilidade…",
+  "customTitle": "Verificar um tipo MIME",
+  "mimeType": "Tipo MIME",
+  "check": "Verificar",
+  "resultNote": "Os resultados se aplicam ao navegador e ao dispositivo em uso."
+}

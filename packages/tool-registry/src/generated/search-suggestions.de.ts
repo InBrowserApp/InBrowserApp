@@ -363,6 +363,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "video",
+    name: "Browser-Codec-Test",
+    slug: "browser-media-codec-test",
+  },
+  {
     category: "time",
     name: "Arbeitstage-Rechner",
     slug: "business-days-calculator",

@@ -1,0 +1,18 @@
+{
+  "formatGroups": "メディア形式",
+  "video": "動画",
+  "audio": "音声",
+  "format": "形式",
+  "playback": "再生",
+  "recording": "録音・録画",
+  "probably": "おそらく対応",
+  "maybe": "不明",
+  "supported": "対応",
+  "unsupported": "非対応",
+  "unavailable": "利用不可",
+  "checking": "ブラウザーの対応状況を確認中…",
+  "customTitle": "任意の MIME タイプを調べる",
+  "mimeType": "MIME タイプ",
+  "check": "確認",
+  "resultNote": "結果はお使いのブラウザーと端末での対応状況を示します。"
+}

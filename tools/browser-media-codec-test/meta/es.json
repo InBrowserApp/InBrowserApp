@@ -1,0 +1,4 @@
+{
+  "name": "Prueba de códecs del navegador",
+  "description": "Comprueba qué códecs de audio y vídeo indica tu navegador que admite para reproducir y grabar. Compara MP4, WebM, H.264, HEVC, AV1 y Opus, o comprueba un tipo MIME."
+}

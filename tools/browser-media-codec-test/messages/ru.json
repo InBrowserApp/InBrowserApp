@@ -1,0 +1,18 @@
+{
+  "formatGroups": "Медиаформаты",
+  "video": "Видео",
+  "audio": "Аудио",
+  "format": "Формат",
+  "playback": "Проигрывание",
+  "recording": "Запись",
+  "probably": "Скорее да",
+  "maybe": "Неясно",
+  "supported": "Да",
+  "unsupported": "Нет поддержки",
+  "unavailable": "Недоступно",
+  "checking": "Проверка поддержки…",
+  "customTitle": "Проверить MIME-тип",
+  "mimeType": "MIME-тип",
+  "check": "Проверить",
+  "resultNote": "Результаты относятся к текущему браузеру и устройству."
+}

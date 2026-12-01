@@ -1,0 +1,18 @@
+{
+  "formatGroups": "Mediaformaten",
+  "video": "Video",
+  "audio": "Audio",
+  "format": "Formaat",
+  "playback": "Afspelen",
+  "recording": "Opnemen",
+  "probably": "Waarschijnlijk",
+  "maybe": "Onzeker",
+  "supported": "Ondersteund",
+  "unsupported": "Geen ondersteuning",
+  "unavailable": "Niet beschikbaar",
+  "checking": "Browserondersteuning controleren…",
+  "customTitle": "Een MIME-type controleren",
+  "mimeType": "MIME-type",
+  "check": "Controleren",
+  "resultNote": "De resultaten gelden voor je huidige browser en apparaat."
+}

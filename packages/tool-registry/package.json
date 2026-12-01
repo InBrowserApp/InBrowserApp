@@ -79,6 +79,7 @@
     "@tool/bpm-detector": "workspace:*",
     "@tool/bpmn-to-pdf-converter": "workspace:*",
     "@tool/bpmn-viewer": "workspace:*",
+    "@tool/browser-media-codec-test": "workspace:*",
     "@tool/business-days-calculator": "workspace:*",
     "@tool/cad-measurement": "workspace:*",
     "@tool/caj-to-pdf-converter": "workspace:*",

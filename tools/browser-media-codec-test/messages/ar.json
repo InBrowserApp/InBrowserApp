@@ -1,0 +1,18 @@
+{
+  "formatGroups": "تنسيقات الوسائط",
+  "video": "الفيديو",
+  "audio": "الصوت",
+  "format": "التنسيق",
+  "playback": "التشغيل",
+  "recording": "التسجيل",
+  "probably": "مدعوم على الأرجح",
+  "maybe": "غير مؤكّد",
+  "supported": "مدعوم",
+  "unsupported": "غير مدعوم",
+  "unavailable": "غير متاح",
+  "checking": "جارٍ التحقّق من دعم المتصفّح…",
+  "customTitle": "فحص نوع MIME",
+  "mimeType": "نوع MIME",
+  "check": "افحص",
+  "resultNote": "تنطبق النتائج على متصفّحك وجهازك الحاليين."
+}
