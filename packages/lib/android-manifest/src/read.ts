@@ -126,6 +126,19 @@ function manifestInfo(root: Element) {
 
 export type ManifestInfo = ReturnType<typeof manifestInfo>
 
+function normalizeXmlEncoding(text: string) {
+  if (!/^<\?xml[ \t\r\n]/.test(text)) return text
+  const end = text.indexOf("?>", 6)
+  if (end === -1) return text
+  const declaration = text.slice(0, end)
+  return (
+    declaration.replace(
+      /(\bencoding[ \t\r\n]*=[ \t\r\n]*)["'][A-Za-z0-9._-]+["']/,
+      '$1"utf-8"'
+    ) + text.slice(end)
+  )
+}
+
 export function readManifestBytes(bytes: Uint8Array) {
   const { root, text, document } = decodeManifest(bytes)
   const info = manifestInfo(root)
@@ -135,10 +148,7 @@ export function readManifestBytes(bytes: Uint8Array) {
     xml:
       text === null
         ? formatBinaryDocument(document)
-        : text.replace(
-            /^(<\?xml\s+[^?]*?\bencoding\s*=\s*)["'][^"']+["']/i,
-            '$1"utf-8"'
-          ),
+        : normalizeXmlEncoding(text),
   }
 }
 
