@@ -34,5 +34,6 @@
   "currencyError": "Introduce un código de moneda de tres letras.",
   "taxError": "Introduce un tipo impositivo igual o superior a cero.",
   "quantityError": "Introduce una cantidad mayor que cero.",
-  "priceError": "Introduce un precio unitario igual o superior a cero."
+  "priceError": "Introduce un precio unitario igual o superior a cero.",
+  "invalidDate": "Elige una fecha válida."
 }

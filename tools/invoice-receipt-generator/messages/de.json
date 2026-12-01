@@ -34,5 +34,6 @@
   "currencyError": "Gib einen Währungscode mit drei Buchstaben ein.",
   "taxError": "Gib einen Steuersatz von null oder mehr ein.",
   "quantityError": "Gib eine Menge über null ein.",
-  "priceError": "Gib einen Einzelpreis von null oder mehr ein."
+  "priceError": "Gib einen Einzelpreis von null oder mehr ein.",
+  "invalidDate": "Wähle ein gültiges Datum."
 }

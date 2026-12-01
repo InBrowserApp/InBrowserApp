@@ -34,5 +34,6 @@
   "currencyError": "Oppgi en valutakode med tre bokstaver.",
   "taxError": "Oppgi en avgiftssats på null eller mer.",
   "quantityError": "Oppgi et antall over null.",
-  "priceError": "Oppgi en enhetspris på null eller mer."
+  "priceError": "Oppgi en enhetspris på null eller mer.",
+  "invalidDate": "Velg en gyldig dato."
 }

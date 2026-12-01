@@ -34,5 +34,6 @@
   "currencyError": "請輸入三個英文字母的幣別代碼。",
   "taxError": "請輸入大於或等於零的稅率。",
   "quantityError": "請輸入大於零的數量。",
-  "priceError": "請輸入大於或等於零的單價。"
+  "priceError": "請輸入大於或等於零的單價。",
+  "invalidDate": "請選擇有效日期。"
 }

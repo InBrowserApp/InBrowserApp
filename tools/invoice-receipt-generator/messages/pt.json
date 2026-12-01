@@ -34,5 +34,6 @@
   "currencyError": "Informe um código de moeda de três letras.",
   "taxError": "Informe uma alíquota igual ou maior que zero.",
   "quantityError": "Informe uma quantidade maior que zero.",
-  "priceError": "Informe um preço unitário igual ou maior que zero."
+  "priceError": "Informe um preço unitário igual ou maior que zero.",
+  "invalidDate": "Escolha uma data válida."
 }

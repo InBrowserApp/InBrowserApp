@@ -1,8 +1,6 @@
 import { useEffect, useId, useRef, useState } from "react"
 import { createPortal } from "react-dom"
 
-import type { Decimal } from "decimal.js"
-
 import { parseISODateInput } from "@workspace/calendar-date"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -10,13 +8,14 @@ import { Label } from "@workspace/ui/components/ui/label"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Plus, Printer } from "@workspace/ui/icons"
 
-import { parseAmount, readLine, totalLines, zero } from "./core/amounts"
+import { parseAmount, readLine, zero } from "./core/amounts"
 import type { ItemDraft } from "./core/amounts"
 import {
   DocumentDetailsEditor,
   initialDetails,
 } from "./document-details-editor"
-import { DocumentPaper } from "./document-preview"
+import type { DateField } from "./document-details-editor"
+import { DocumentPaper, formatInvoiceAmounts } from "./document-preview"
 import type {
   DocumentMode,
   DocumentPreview,
@@ -28,13 +27,6 @@ import "./print.css"
 export type { Messages } from "./document-preview"
 
 const modes = ["invoice", "receipt"] as const
-function formatExact(format: Intl.NumberFormat, value: Decimal) {
-  const localize = format.format as (amount: string | number) => string
-  return Number.isFinite(value.toNumber())
-    ? localize(value.toString())
-    : value.toString()
-}
-
 function InvoiceReceiptGenerator({
   lang,
   messages,
@@ -67,6 +59,9 @@ function InvoiceReceiptGenerator({
   const [items, setItems] = useState(() => [blankItem(1)])
   const [mounted, setMounted] = useState(false)
   const [addedId, setAddedId] = useState<number | null>(null)
+  const [badDates, setBadDates] = useState<Partial<Record<DateField, boolean>>>(
+    {}
+  )
   const nextId = useRef(2)
   const newDescription = useRef<HTMLInputElement>(null)
   const addButton = useRef<HTMLButtonElement>(null)
@@ -83,6 +78,11 @@ function InvoiceReceiptGenerator({
   const dateKey = invoice ? "issueDate" : "paymentDate"
   const date = parseISODateInput(draft[dateKey])
   const dueDate = parseISODateInput(draft.dueDate)
+  const dateErrors = {
+    [dateKey]: Boolean(badDates[dateKey] || (draft[dateKey] && !date)),
+    dueDate:
+      invoice && Boolean(badDates.dueDate || (draft.dueDate && !dueDate)),
+  }
   const currency = draft.currency.trim().toUpperCase()
   const validCurrency = /^[A-Z]{3}$/.test(currency)
   const taxRate = draft.taxRate.trim() ? parseAmount(draft.taxRate, lang) : zero
@@ -90,40 +90,18 @@ function InvoiceReceiptGenerator({
   const prepared = items.map((item) => ({ item, ...readLine(item, lang) }))
   const incomplete = prepared.some((entry) => entry.started && !entry.line)
   const lines = prepared.flatMap(({ line }) => (line ? [line] : []))
-  const places = validCurrency
-    ? (new Intl.NumberFormat(lang, {
-        style: "currency",
-        currency,
-      }).resolvedOptions().maximumFractionDigits ?? 2)
-    : null
-  const money =
-    places === null
-      ? null
-      : new Intl.NumberFormat(lang, {
-          minimumFractionDigits: places,
-          maximumFractionDigits: places,
-        })
-  const unitMoney =
-    places === null
-      ? null
-      : new Intl.NumberFormat(lang, {
-          minimumFractionDigits: places,
-          maximumFractionDigits: 8,
-        })
-  const quantityFormat = new Intl.NumberFormat(lang, {
-    maximumFractionDigits: 8,
-  })
-  const totals =
-    places !== null && taxRate && validTax
-      ? totalLines(lines, taxRate, places)
-      : null
+  const amounts =
+    validCurrency && validTax && taxRate && lines.length
+      ? formatInvoiceAmounts(lines, taxRate, currency, lang)
+      : { lines: [], amounts: null }
   const ready = Boolean(
-    totals &&
+    amounts.amounts &&
     date &&
+    !dateErrors[dateKey] &&
+    !dateErrors.dueDate &&
     draft.number.trim() &&
     draft.seller.trim() &&
     (!invoice || draft.customer.trim()) &&
-    lines.length &&
     !incomplete
   )
   const preview: DocumentPreview = {
@@ -139,25 +117,9 @@ function InvoiceReceiptGenerator({
     seller: draft.seller.trim(),
     customer: draft.customer.trim(),
     notes: draft.notes.trim(),
-    lines:
-      totals && unitMoney && money
-        ? totals.lines.map((line) => ({
-            id: line.id,
-            description: line.description,
-            quantity: formatExact(quantityFormat, line.quantity),
-            unitPrice: formatExact(unitMoney, line.unitPrice),
-            amount: formatExact(money, line.amount),
-          }))
-        : [],
-    amounts:
-      totals && money && lines.length > 0
-        ? {
-            subtotal: formatExact(money, totals.subtotal),
-            tax: formatExact(money, totals.tax),
-            total: formatExact(money, totals.total),
-          }
-        : null,
+    ...amounts,
   }
+  const canPrint = mounted && ready
 
   return (
     <div className="grid items-start gap-5 lg:grid-cols-2">
@@ -177,7 +139,10 @@ function InvoiceReceiptGenerator({
                   name={id + "-mode"}
                   checked={mode === option}
                   className="size-4 shrink-0 accent-foreground"
-                  onChange={() => setMode(option)}
+                  onChange={() => {
+                    setMode(option)
+                    setBadDates({})
+                  }}
                 />
                 {messages[option]}
               </label>
@@ -189,8 +154,16 @@ function InvoiceReceiptGenerator({
           draft={draft}
           invoice={invoice}
           validCurrency={validCurrency}
+          dateErrors={dateErrors}
           messages={messages}
           onChange={updateDraft}
+          onDateInput={(field, badInput) => {
+            setBadDates((previous) =>
+              previous[field] === badInput
+                ? previous
+                : { ...previous, [field]: badInput }
+            )
+          }}
         />
 
         <div className="grid gap-3">
@@ -283,7 +256,7 @@ function InvoiceReceiptGenerator({
           <Button
             type="button"
             className="h-11"
-            disabled={!mounted || !ready}
+            disabled={!canPrint}
             onClick={() => window.print()}
           >
             <Printer data-icon="inline-start" />
@@ -297,8 +270,7 @@ function InvoiceReceiptGenerator({
         )}
         <DocumentPaper preview={preview} messages={messages} />
       </section>
-      {mounted &&
-        ready &&
+      {canPrint &&
         createPortal(
           <div className="invoice-print">
             <DocumentPaper preview={preview} messages={messages} />

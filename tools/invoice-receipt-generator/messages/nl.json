@@ -34,5 +34,6 @@
   "currencyError": "Vul een valutacode van drie letters in.",
   "taxError": "Vul een belastingtarief van nul of hoger in.",
   "quantityError": "Vul een aantal groter dan nul in.",
-  "priceError": "Vul een eenheidsprijs van nul of hoger in."
+  "priceError": "Vul een eenheidsprijs van nul of hoger in.",
+  "invalidDate": "Kies een geldige datum."
 }

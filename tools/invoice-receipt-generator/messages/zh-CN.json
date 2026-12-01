@@ -34,5 +34,6 @@
   "currencyError": "请输入三个字母的货币代码。",
   "taxError": "请输入大于或等于零的税率。",
   "quantityError": "请输入大于零的数量。",
-  "priceError": "请输入大于或等于零的单价。"
+  "priceError": "请输入大于或等于零的单价。",
+  "invalidDate": "请选择有效日期。"
 }

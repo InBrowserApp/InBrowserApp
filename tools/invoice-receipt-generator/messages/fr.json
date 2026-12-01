@@ -34,5 +34,6 @@
   "currencyError": "Saisissez un code de devise à trois lettres.",
   "taxError": "Saisissez un taux de taxe supérieur ou égal à zéro.",
   "quantityError": "Saisissez une quantité supérieure à zéro.",
-  "priceError": "Saisissez un prix unitaire supérieur ou égal à zéro."
+  "priceError": "Saisissez un prix unitaire supérieur ou égal à zéro.",
+  "invalidDate": "Choisissez une date valide."
 }

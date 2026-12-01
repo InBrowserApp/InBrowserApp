@@ -13,6 +13,7 @@ import messages from "./messages/en.json"
 afterEach(() => {
   cleanup()
   vi.unstubAllGlobals()
+  vi.restoreAllMocks()
 })
 
 const item = (number: number) =>
@@ -104,6 +105,8 @@ test("handles incomplete lines, editable currency, and invalid numeric values", 
   change(screen.getByLabelText(messages.currency), "JP")
   expect(screen.getByText(messages.currencyError)).toBeTruthy()
   expect(printButton().disabled).toBe(true)
+  change(screen.getByLabelText(messages.currency), "")
+  expect(screen.getByText(messages.currencyError)).toBeTruthy()
   change(screen.getByLabelText(messages.currency), "jpy")
   change(screen.getByLabelText(messages.taxRate), "-1")
   expect(screen.getByText(messages.taxError)).toBeTruthy()
@@ -122,4 +125,27 @@ test("handles incomplete lines, editable currency, and invalid numeric values", 
   fireEvent.click(item(2).getByRole("button", { name: "Remove item 2" }))
   expect(document.activeElement).toBe(add)
   expect(printButton().disabled).toBe(false)
+})
+
+test("keeps precise line factors visible and blocks an invalid supplied due date", () => {
+  render(<Client lang="en" messages={messages} />)
+  documentDetails()
+  change(item(1).getByLabelText(messages.description), "Units")
+  change(item(1).getByLabelText(messages.quantity), "10000000000")
+  change(item(1).getByLabelText(messages.unitPrice), "0.0000000002")
+  const cells = document.querySelectorAll(".invoice-print tbody td")
+  expect(cells[2]?.textContent).toBe("0.0000000002")
+  expect(cells[3]?.textContent).toBe("2.00")
+  const dueDate = screen.getByLabelText<HTMLInputElement>(messages.dueDate)
+  const validity = vi.spyOn(dueDate, "validity", "get").mockReturnValue({
+    ...dueDate.validity,
+    badInput: true,
+  })
+  fireEvent.input(dueDate)
+  expect(printButton().disabled).toBe(true)
+  expect(screen.getByText(messages.invalidDate)).toBeTruthy()
+  validity.mockRestore()
+  fireEvent.input(dueDate)
+  expect(printButton().disabled).toBe(false)
+  expect(screen.queryByText(messages.invalidDate)).toBeNull()
 })

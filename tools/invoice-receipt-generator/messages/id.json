@@ -34,5 +34,6 @@
   "currencyError": "Masukkan kode mata uang tiga huruf.",
   "taxError": "Masukkan tarif pajak sebesar nol atau lebih.",
   "quantityError": "Masukkan jumlah yang lebih besar dari nol.",
-  "priceError": "Masukkan harga satuan sebesar nol atau lebih."
+  "priceError": "Masukkan harga satuan sebesar nol atau lebih.",
+  "invalidDate": "Pilih tanggal yang valid."
 }

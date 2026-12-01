@@ -24,19 +24,24 @@ export const initialDetails = {
 }
 
 type Details = typeof initialDetails
+export type DateField = "issueDate" | "paymentDate" | "dueDate"
 
 export function DocumentDetailsEditor({
   draft,
   invoice,
   validCurrency,
+  dateErrors,
   messages,
   onChange,
+  onDateInput,
 }: {
   draft: Details
   invoice: boolean
   validCurrency: boolean
+  dateErrors: Partial<Record<DateField, boolean>>
   messages: Messages
   onChange: (key: keyof Details, value: string) => void
+  onDateInput: (key: DateField, badInput: boolean) => void
 }) {
   const id = useId()
   const dateKey = invoice ? "issueDate" : "paymentDate"
@@ -52,8 +57,12 @@ export function DocumentDetailsEditor({
           const fieldId = id + "-" + key
           const isDate =
             key === "issueDate" || key === "paymentDate" || key === "dueDate"
-          const currencyError =
-            key === "currency" && draft.currency.trim() && !validCurrency
+          const error =
+            isDate && dateErrors[key]
+              ? messages.invalidDate
+              : key === "currency" && !validCurrency
+                ? messages.currencyError
+                : undefined
           return (
             <div key={key} className="grid min-w-0 content-start gap-2">
               <Label htmlFor={fieldId}>{messages[key]}</Label>
@@ -71,14 +80,18 @@ export function DocumentDetailsEditor({
                 }
                 value={draft[key]}
                 onChange={(event) => onChange(key, event.currentTarget.value)}
-                aria-invalid={currencyError ? true : undefined}
-                aria-describedby={
-                  currencyError ? fieldId + "-error" : undefined
+                onInput={
+                  isDate
+                    ? (event) =>
+                        onDateInput(key, event.currentTarget.validity.badInput)
+                    : undefined
                 }
+                aria-invalid={error ? true : undefined}
+                aria-describedby={error ? fieldId + "-error" : undefined}
               />
-              {currencyError && (
+              {error && (
                 <p id={fieldId + "-error"} className="text-sm text-destructive">
-                  {messages.currencyError}
+                  {error}
                 </p>
               )}
             </div>

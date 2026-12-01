@@ -34,5 +34,6 @@
   "currencyError": "Nhập mã tiền tệ gồm ba chữ cái.",
   "taxError": "Nhập thuế suất từ 0 trở lên.",
   "quantityError": "Nhập số lượng lớn hơn 0.",
-  "priceError": "Nhập đơn giá từ 0 trở lên."
+  "priceError": "Nhập đơn giá từ 0 trở lên.",
+  "invalidDate": "Chọn ngày hợp lệ."
 }

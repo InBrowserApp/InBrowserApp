@@ -12,7 +12,7 @@ export type ItemDraft = {
   unitPrice: string
 }
 
-type Line = {
+export type InvoiceLine = {
   id: number
   description: string
   quantity: Decimal
@@ -47,7 +47,7 @@ export function readLine(item: ItemDraft, lang: string) {
 }
 
 export function totalLines(
-  items: readonly Line[],
+  items: readonly InvoiceLine[],
   rate: Decimal,
   places: number
 ) {

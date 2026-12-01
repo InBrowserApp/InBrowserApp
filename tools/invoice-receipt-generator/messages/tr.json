@@ -34,5 +34,6 @@
   "currencyError": "Üç harfli bir para birimi kodu girin.",
   "taxError": "Sıfır veya daha yüksek bir vergi oranı girin.",
   "quantityError": "Sıfırdan büyük bir miktar girin.",
-  "priceError": "Sıfır veya daha yüksek bir birim fiyat girin."
+  "priceError": "Sıfır veya daha yüksek bir birim fiyat girin.",
+  "invalidDate": "Geçerli bir tarih seçin."
 }

@@ -34,5 +34,6 @@
   "currencyError": "Wpisz trzyliterowy kod waluty.",
   "taxError": "Wpisz stawkę podatku wynoszącą co najmniej 0.",
   "quantityError": "Wpisz ilość większą od zera.",
-  "priceError": "Wpisz cenę jednostkową wynoszącą co najmniej 0."
+  "priceError": "Wpisz cenę jednostkową wynoszącą co najmniej 0.",
+  "invalidDate": "Wybierz poprawną datę."
 }

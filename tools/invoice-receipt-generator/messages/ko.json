@@ -34,5 +34,6 @@
   "currencyError": "영문 세 글자의 통화 코드를 입력하세요.",
   "taxError": "0 이상의 세율을 입력하세요.",
   "quantityError": "0보다 큰 수량을 입력하세요.",
-  "priceError": "0 이상의 단가를 입력하세요."
+  "priceError": "0 이상의 단가를 입력하세요.",
+  "invalidDate": "올바른 날짜를 선택하세요."
 }

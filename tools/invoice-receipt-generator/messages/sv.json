@@ -34,5 +34,6 @@
   "currencyError": "Ange en valutakod med tre bokstäver.",
   "taxError": "Ange en skattesats på noll eller mer.",
   "quantityError": "Ange ett antal större än noll.",
-  "priceError": "Ange ett styckpris på noll eller mer."
+  "priceError": "Ange ett styckpris på noll eller mer.",
+  "invalidDate": "Välj ett giltigt datum."
 }

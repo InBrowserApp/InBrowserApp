@@ -1,3 +1,7 @@
+import type { Decimal } from "decimal.js"
+
+import { totalLines } from "./core/amounts"
+import type { InvoiceLine } from "./core/amounts"
 import type englishMessages from "./messages/en.json"
 
 export type Messages = typeof englishMessages
@@ -20,6 +24,54 @@ export type DocumentPreview = {
     amount: string
   }[]
   amounts: { subtotal: string; tax: string; total: string } | null
+}
+
+function formatExact(format: Intl.NumberFormat, value: Decimal) {
+  const exact = value.toString()
+  const places = format.resolvedOptions().maximumFractionDigits ?? 20
+  // Preserve line factors beyond Intl's configured precision.
+  if (value.decimalPlaces() > places || !Number.isFinite(value.toNumber()))
+    return exact
+
+  return (format.format as (amount: string | number) => string)(exact)
+}
+
+export function formatInvoiceAmounts(
+  lines: readonly InvoiceLine[],
+  taxRate: Decimal,
+  currency: string,
+  lang: string
+): Pick<DocumentPreview, "lines" | "amounts"> {
+  const places =
+    new Intl.NumberFormat(lang, {
+      style: "currency",
+      currency,
+    }).resolvedOptions().maximumFractionDigits ?? 2
+  const money = new Intl.NumberFormat(lang, {
+    minimumFractionDigits: places,
+    maximumFractionDigits: places,
+  })
+  const unitMoney = new Intl.NumberFormat(lang, {
+    minimumFractionDigits: places,
+    maximumFractionDigits: 20,
+  })
+  const quantity = new Intl.NumberFormat(lang, { maximumFractionDigits: 20 })
+  const totals = totalLines(lines, taxRate, places)
+
+  return {
+    lines: totals.lines.map((line) => ({
+      id: line.id,
+      description: line.description,
+      quantity: formatExact(quantity, line.quantity),
+      unitPrice: formatExact(unitMoney, line.unitPrice),
+      amount: formatExact(money, line.amount),
+    })),
+    amounts: {
+      subtotal: formatExact(money, totals.subtotal),
+      tax: formatExact(money, totals.tax),
+      total: formatExact(money, totals.total),
+    },
+  }
 }
 
 export function DocumentPaper({
@@ -139,24 +191,24 @@ export function DocumentPaper({
       </table>
 
       <dl className="invoice-totals ms-auto grid w-full max-w-72 gap-2 text-sm">
-        <div className="flex items-baseline justify-between gap-3">
-          <dt>{messages.subtotal}</dt>
-          <dd className="min-w-0 text-end [overflow-wrap:anywhere]">
-            <bdi>{preview.amounts?.subtotal ?? "—"}</bdi>
-          </dd>
-        </div>
-        <div className="flex items-baseline justify-between gap-3">
-          <dt>{messages.tax}</dt>
-          <dd className="min-w-0 text-end [overflow-wrap:anywhere]">
-            <bdi>{preview.amounts?.tax ?? "—"}</bdi>
-          </dd>
-        </div>
-        <div className="flex items-baseline justify-between gap-3 border-t pt-2 font-semibold">
-          <dt>{invoice ? messages.amountDue : messages.amountPaid}</dt>
-          <dd className="min-w-0 text-end [overflow-wrap:anywhere]">
-            <bdi>{preview.amounts?.total ?? "—"}</bdi>
-          </dd>
-        </div>
+        {[
+          { label: messages.subtotal, amount: preview.amounts?.subtotal },
+          { label: messages.tax, amount: preview.amounts?.tax },
+          {
+            label: invoice ? messages.amountDue : messages.amountPaid,
+            amount: preview.amounts?.total,
+          },
+        ].map(({ label, amount }) => (
+          <div
+            key={label}
+            className="flex items-baseline justify-between gap-3 last:border-t last:pt-2 last:font-semibold"
+          >
+            <dt>{label}</dt>
+            <dd className="min-w-0 text-end [overflow-wrap:anywhere]">
+              <bdi>{amount ?? "—"}</bdi>
+            </dd>
+          </div>
+        ))}
       </dl>
       {preview.notes && (
         <div className="text-sm">

@@ -34,5 +34,6 @@
   "currencyError": "Masukkan kod mata wang tiga huruf.",
   "taxError": "Masukkan kadar cukai sifar atau lebih.",
   "quantityError": "Masukkan kuantiti yang melebihi sifar.",
-  "priceError": "Masukkan harga seunit sifar atau lebih."
+  "priceError": "Masukkan harga seunit sifar atau lebih.",
+  "invalidDate": "Pilih tarikh yang sah."
 }

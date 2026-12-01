@@ -34,5 +34,6 @@
   "currencyError": "Enter a three-letter currency code.",
   "taxError": "Enter a tax rate of zero or more.",
   "quantityError": "Enter a quantity greater than zero.",
-  "priceError": "Enter a unit price of zero or more."
+  "priceError": "Enter a unit price of zero or more.",
+  "invalidDate": "Choose a valid date."
 }
