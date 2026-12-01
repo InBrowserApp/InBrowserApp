@@ -17,7 +17,7 @@ beforeAll(async () => {
   })
 })
 
-function trace(data: Uint8ClampedArray, options: TraceOptions) {
+function trace(data: Uint8ClampedArray<ArrayBuffer>, options: TraceOptions) {
   const sample = preparePixels({ data, width: 64, height: 64 }, options)
   if (!sample) return null
   const svg = to_svg(
