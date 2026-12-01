@@ -823,6 +823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "developer",
+    name: "Dateien teilen und zusammenfügen",
+    slug: "file-splitter-joiner",
+  },
+  {
     category: "web",
     name: "Datei-zu-Data-URI-Konverter",
     slug: "file-to-data-uri-converter",

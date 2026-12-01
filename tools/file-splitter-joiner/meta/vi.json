@@ -1,0 +1,4 @@
+{
+  "name": "Chia và ghép tệp",
+  "description": "Chia tệp thành các phần được đánh số theo kích thước, tải từng phần hoặc tệp ZIP và ghép đầy đủ các phần thành tệp gốc ngay trong trình duyệt."
+}

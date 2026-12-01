@@ -15090,6 +15090,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "file-splitter-joiner",
+    language: "ar",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "de",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "en",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "es",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "fr",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "he",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "hi",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "id",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "it",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "ja",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "ko",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "ms",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "nl",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "no",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "pl",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "pt",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "ru",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "sv",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "th",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "tr",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "vi",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "zh-CN",
+  },
+  {
+    slug: "file-splitter-joiner",
+    language: "zh-TW",
+  },
+  {
     slug: "file-to-data-uri-converter",
     language: "ar",
   },

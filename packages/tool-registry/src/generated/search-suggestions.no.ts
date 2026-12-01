@@ -823,6 +823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "file-checksum-verifier",
   },
   {
+    category: "developer",
+    name: "Del og sett sammen filer",
+    slug: "file-splitter-joiner",
+  },
+  {
     category: "web",
     name: "Fil til Data URI-konverterer",
     slug: "file-to-data-uri-converter",

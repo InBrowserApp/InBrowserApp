@@ -1,0 +1,4 @@
+{
+  "name": "Dividir e juntar ficheiros",
+  "description": "Divida um ficheiro em partes numeradas por tamanho, descarregue cada parte ou um ZIP e volte a juntar o conjunto completo no navegador."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Dividir y unir archivos",
+  "description": "Divide un archivo en partes numeradas por tamaño, descarga cada parte o un ZIP y vuelve a unir el conjunto completo en el navegador."
+}

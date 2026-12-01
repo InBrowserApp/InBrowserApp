@@ -21497,6 +21497,134 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "file-splitter-joiner",
+    category: "developer",
+    icon: "split",
+    tags: ["file", "split", "join", "merge", "chunk", "parts", "zip", "001"],
+    locales: {
+      ar: {
+        name: "تقسيم الملفات وضمها",
+        description:
+          "قسّم ملفًا إلى أجزاء مرقمة حسب الحجم، ونزّل كل جزء أو ملف ZIP، ثم ضم المجموعة الكاملة لاستعادة الملف الأصلي في متصفحك.",
+      },
+      de: {
+        name: "Dateien teilen und zusammenfügen",
+        description:
+          "Teile eine Datei nach Größe in nummerierte Teile, lade einzelne Teile oder ein ZIP herunter und füge den vollständigen Satz im Browser wieder zusammen.",
+      },
+      en: {
+        name: "File Splitter and Joiner",
+        description:
+          "Split a file into numbered parts by size, download each part or a ZIP, and join the complete set back into the original file in your browser.",
+      },
+      es: {
+        name: "Dividir y unir archivos",
+        description:
+          "Divide un archivo en partes numeradas por tamaño, descarga cada parte o un ZIP y vuelve a unir el conjunto completo en el navegador.",
+      },
+      fr: {
+        name: "Fractionner et réunir des fichiers",
+        description:
+          "Fractionnez un fichier en parties numérotées selon leur taille, téléchargez chaque partie ou un ZIP, puis réunissez le jeu complet dans votre navigateur.",
+      },
+      he: {
+        name: "פיצול וחיבור קבצים",
+        description:
+          "פצלו קובץ לחלקים ממוספרים לפי גודל, הורידו כל חלק או קובץ ZIP וחברו את כל החלקים בחזרה לקובץ המקורי בדפדפן.",
+      },
+      hi: {
+        name: "फ़ाइल विभाजक और जोड़क",
+        description:
+          "फ़ाइल को आकार के अनुसार क्रमांकित हिस्सों में बाँटें, हर हिस्सा या ZIP डाउनलोड करें और पूरे सेट को ब्राउज़र में मूल फ़ाइल के रूप में जोड़ें।",
+      },
+      id: {
+        name: "Pemecah dan Penggabung Berkas",
+        description:
+          "Pecah berkas menjadi bagian bernomor berdasarkan ukuran, unduh setiap bagian atau ZIP, lalu gabungkan seluruh bagian kembali menjadi berkas asli di peramban.",
+      },
+      it: {
+        name: "Dividi e unisci file",
+        description:
+          "Dividi un file in parti numerate per dimensione, scarica ogni parte o un ZIP e ricomponi il file originale nel browser.",
+      },
+      ja: {
+        name: "ファイル分割・結合",
+        description:
+          "ファイルを指定サイズの番号付きパーツに分割し、個別またはZIPでダウンロードできます。すべてのパーツをブラウザーで元のファイルに結合できます。",
+      },
+      ko: {
+        name: "파일 분할 및 결합",
+        description:
+          "파일을 크기별로 번호가 붙은 조각으로 나누어 개별 또는 ZIP으로 다운로드하고, 전체 조각을 브라우저에서 원래 파일로 결합합니다.",
+      },
+      ms: {
+        name: "Pemecah dan Penggabung Fail",
+        description:
+          "Pecahkan fail kepada bahagian bernombor mengikut saiz, muat turun setiap bahagian atau ZIP dan gabungkan set lengkap menjadi fail asal dalam pelayar anda.",
+      },
+      nl: {
+        name: "Bestanden splitsen en samenvoegen",
+        description:
+          "Splits een bestand op grootte in genummerde delen, download elk deel of een ZIP en voeg de complete set weer samen in je browser.",
+      },
+      no: {
+        name: "Del og sett sammen filer",
+        description:
+          "Del en fil i nummererte deler etter størrelse, last ned hver del eller en ZIP-fil, og sett sammen hele settet i nettleseren.",
+      },
+      pl: {
+        name: "Dzielenie i łączenie plików",
+        description:
+          "Podziel plik na ponumerowane części według rozmiaru, pobierz je osobno lub w ZIP i połącz kompletny zestaw w przeglądarce.",
+      },
+      pt: {
+        name: "Dividir e juntar ficheiros",
+        description:
+          "Divida um ficheiro em partes numeradas por tamanho, descarregue cada parte ou um ZIP e volte a juntar o conjunto completo no navegador.",
+      },
+      ru: {
+        name: "Разделение и объединение файлов",
+        description:
+          "Разделите файл на пронумерованные части заданного размера, скачайте их по отдельности или в ZIP и объедините полный набор в браузере.",
+      },
+      sv: {
+        name: "Dela och sammanfoga filer",
+        description:
+          "Dela en fil i numrerade delar efter storlek, ladda ned varje del eller en ZIP-fil och sammanfoga hela uppsättningen i webbläsaren.",
+      },
+      th: {
+        name: "แบ่งและรวมไฟล์",
+        description:
+          "แบ่งไฟล์เป็นส่วนที่มีหมายเลขตามขนาด ดาวน์โหลดแต่ละส่วนหรือ ZIP และรวมทุกส่วนกลับเป็นไฟล์เดิมในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Dosya Bölücü ve Birleştirici",
+        description:
+          "Bir dosyayı boyuta göre numaralı parçalara bölün, parçaları tek tek veya ZIP olarak indirin ve tüm parçaları tarayıcınızda özgün dosyaya birleştirin.",
+      },
+      vi: {
+        name: "Chia và ghép tệp",
+        description:
+          "Chia tệp thành các phần được đánh số theo kích thước, tải từng phần hoặc tệp ZIP và ghép đầy đủ các phần thành tệp gốc ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "文件分片与合并",
+        description:
+          "按大小将文件拆成编号分片，可逐个下载或打包为 ZIP，也可在浏览器中将完整的分片重新合并成原文件。",
+      },
+      "zh-TW": {
+        name: "檔案分割與合併",
+        description:
+          "依大小將檔案分割為編號的部分，逐一下載或下載 ZIP，並在瀏覽器中將完整部分合併回原始檔案。",
+      },
+    },
+    relatedTools: [
+      "file-checksum-verifier",
+      "zip-creator",
+      "binary-file-comparison",
+    ],
+  },
+  {
     slug: "file-to-data-uri-converter",
     category: "web",
     icon: "file-text",
@@ -91541,6 +91669,134 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "sha256-hash-text-or-file",
       "sha512-hash-text-or-file",
       "md5-hash-text-or-file",
+    ],
+  },
+  "file-splitter-joiner": {
+    slug: "file-splitter-joiner",
+    category: "developer",
+    icon: "split",
+    tags: ["file", "split", "join", "merge", "chunk", "parts", "zip", "001"],
+    locales: {
+      ar: {
+        name: "تقسيم الملفات وضمها",
+        description:
+          "قسّم ملفًا إلى أجزاء مرقمة حسب الحجم، ونزّل كل جزء أو ملف ZIP، ثم ضم المجموعة الكاملة لاستعادة الملف الأصلي في متصفحك.",
+      },
+      de: {
+        name: "Dateien teilen und zusammenfügen",
+        description:
+          "Teile eine Datei nach Größe in nummerierte Teile, lade einzelne Teile oder ein ZIP herunter und füge den vollständigen Satz im Browser wieder zusammen.",
+      },
+      en: {
+        name: "File Splitter and Joiner",
+        description:
+          "Split a file into numbered parts by size, download each part or a ZIP, and join the complete set back into the original file in your browser.",
+      },
+      es: {
+        name: "Dividir y unir archivos",
+        description:
+          "Divide un archivo en partes numeradas por tamaño, descarga cada parte o un ZIP y vuelve a unir el conjunto completo en el navegador.",
+      },
+      fr: {
+        name: "Fractionner et réunir des fichiers",
+        description:
+          "Fractionnez un fichier en parties numérotées selon leur taille, téléchargez chaque partie ou un ZIP, puis réunissez le jeu complet dans votre navigateur.",
+      },
+      he: {
+        name: "פיצול וחיבור קבצים",
+        description:
+          "פצלו קובץ לחלקים ממוספרים לפי גודל, הורידו כל חלק או קובץ ZIP וחברו את כל החלקים בחזרה לקובץ המקורי בדפדפן.",
+      },
+      hi: {
+        name: "फ़ाइल विभाजक और जोड़क",
+        description:
+          "फ़ाइल को आकार के अनुसार क्रमांकित हिस्सों में बाँटें, हर हिस्सा या ZIP डाउनलोड करें और पूरे सेट को ब्राउज़र में मूल फ़ाइल के रूप में जोड़ें।",
+      },
+      id: {
+        name: "Pemecah dan Penggabung Berkas",
+        description:
+          "Pecah berkas menjadi bagian bernomor berdasarkan ukuran, unduh setiap bagian atau ZIP, lalu gabungkan seluruh bagian kembali menjadi berkas asli di peramban.",
+      },
+      it: {
+        name: "Dividi e unisci file",
+        description:
+          "Dividi un file in parti numerate per dimensione, scarica ogni parte o un ZIP e ricomponi il file originale nel browser.",
+      },
+      ja: {
+        name: "ファイル分割・結合",
+        description:
+          "ファイルを指定サイズの番号付きパーツに分割し、個別またはZIPでダウンロードできます。すべてのパーツをブラウザーで元のファイルに結合できます。",
+      },
+      ko: {
+        name: "파일 분할 및 결합",
+        description:
+          "파일을 크기별로 번호가 붙은 조각으로 나누어 개별 또는 ZIP으로 다운로드하고, 전체 조각을 브라우저에서 원래 파일로 결합합니다.",
+      },
+      ms: {
+        name: "Pemecah dan Penggabung Fail",
+        description:
+          "Pecahkan fail kepada bahagian bernombor mengikut saiz, muat turun setiap bahagian atau ZIP dan gabungkan set lengkap menjadi fail asal dalam pelayar anda.",
+      },
+      nl: {
+        name: "Bestanden splitsen en samenvoegen",
+        description:
+          "Splits een bestand op grootte in genummerde delen, download elk deel of een ZIP en voeg de complete set weer samen in je browser.",
+      },
+      no: {
+        name: "Del og sett sammen filer",
+        description:
+          "Del en fil i nummererte deler etter størrelse, last ned hver del eller en ZIP-fil, og sett sammen hele settet i nettleseren.",
+      },
+      pl: {
+        name: "Dzielenie i łączenie plików",
+        description:
+          "Podziel plik na ponumerowane części według rozmiaru, pobierz je osobno lub w ZIP i połącz kompletny zestaw w przeglądarce.",
+      },
+      pt: {
+        name: "Dividir e juntar ficheiros",
+        description:
+          "Divida um ficheiro em partes numeradas por tamanho, descarregue cada parte ou um ZIP e volte a juntar o conjunto completo no navegador.",
+      },
+      ru: {
+        name: "Разделение и объединение файлов",
+        description:
+          "Разделите файл на пронумерованные части заданного размера, скачайте их по отдельности или в ZIP и объедините полный набор в браузере.",
+      },
+      sv: {
+        name: "Dela och sammanfoga filer",
+        description:
+          "Dela en fil i numrerade delar efter storlek, ladda ned varje del eller en ZIP-fil och sammanfoga hela uppsättningen i webbläsaren.",
+      },
+      th: {
+        name: "แบ่งและรวมไฟล์",
+        description:
+          "แบ่งไฟล์เป็นส่วนที่มีหมายเลขตามขนาด ดาวน์โหลดแต่ละส่วนหรือ ZIP และรวมทุกส่วนกลับเป็นไฟล์เดิมในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Dosya Bölücü ve Birleştirici",
+        description:
+          "Bir dosyayı boyuta göre numaralı parçalara bölün, parçaları tek tek veya ZIP olarak indirin ve tüm parçaları tarayıcınızda özgün dosyaya birleştirin.",
+      },
+      vi: {
+        name: "Chia và ghép tệp",
+        description:
+          "Chia tệp thành các phần được đánh số theo kích thước, tải từng phần hoặc tệp ZIP và ghép đầy đủ các phần thành tệp gốc ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "文件分片与合并",
+        description:
+          "按大小将文件拆成编号分片，可逐个下载或打包为 ZIP，也可在浏览器中将完整的分片重新合并成原文件。",
+      },
+      "zh-TW": {
+        name: "檔案分割與合併",
+        description:
+          "依大小將檔案分割為編號的部分，逐一下載或下載 ZIP，並在瀏覽器中將完整部分合併回原始檔案。",
+      },
+    },
+    relatedTools: [
+      "file-checksum-verifier",
+      "zip-creator",
+      "binary-file-comparison",
     ],
   },
   "file-to-data-uri-converter": {

@@ -1,0 +1,4 @@
+{
+  "name": "Fractionner et réunir des fichiers",
+  "description": "Fractionnez un fichier en parties numérotées selon leur taille, téléchargez chaque partie ou un ZIP, puis réunissez le jeu complet dans votre navigateur."
+}
