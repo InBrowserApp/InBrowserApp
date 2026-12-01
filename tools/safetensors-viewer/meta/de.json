@@ -1,0 +1,4 @@
+{
+  "name": "Safetensors-Betrachter",
+  "description": "Öffne eine .safetensors-Modelldatei und prüfe Tensornamen, Formen, Datentypen und Metadaten. Dein Browser liest nur den Dateikopf."
+}

@@ -477,6 +477,7 @@
     "@tool/rtf-to-pdf-converter": "workspace:*",
     "@tool/rtf-viewer": "workspace:*",
     "@tool/s3-file-manager": "workspace:*",
+    "@tool/safetensors-viewer": "workspace:*",
     "@tool/sales-tax-calculator": "workspace:*",
     "@tool/screen-recorder": "workspace:*",
     "@tool/screen-size-ppi-calculator": "workspace:*",

@@ -43242,6 +43242,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "safetensors-viewer",
+    language: "ar",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "de",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "en",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "es",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "fr",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "he",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "hi",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "id",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "it",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "ja",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "ko",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "ms",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "nl",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "no",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "pl",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "pt",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "ru",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "sv",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "th",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "tr",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "vi",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "safetensors-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "sales-tax-calculator",
     language: "ar",
   },

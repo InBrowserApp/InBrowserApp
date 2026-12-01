@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "developer",
+    name: "Pemapar Safetensors",
+    slug: "safetensors-viewer",
+  },
+  {
     category: "misc",
     name: "Kalkulator Cukai Jualan dan VAT",
     slug: "sales-tax-calculator",

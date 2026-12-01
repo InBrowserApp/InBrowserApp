@@ -1,0 +1,4 @@
+{
+  "name": "Safetensors 查看器",
+  "description": "打开 .safetensors 模型文件，查看张量名称、形状、数据类型和元数据。浏览器只读取文件头。"
+}

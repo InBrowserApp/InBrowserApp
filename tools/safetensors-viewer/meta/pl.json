@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka Safetensors",
+  "description": "Otwórz plik modelu .safetensors, aby sprawdzić nazwy, kształty i typy danych tensorów oraz metadane. Przeglądarka odczytuje tylko nagłówek pliku."
+}

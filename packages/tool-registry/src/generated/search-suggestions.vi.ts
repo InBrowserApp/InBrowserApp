@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "developer",
+    name: "Trình xem Safetensors",
+    slug: "safetensors-viewer",
+  },
+  {
     category: "misc",
     name: "Tính giá trước thuế và giá đã gồm thuế",
     slug: "sales-tax-calculator",

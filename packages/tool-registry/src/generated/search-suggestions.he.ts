@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "developer",
+    name: "מציג Safetensors",
+    slug: "safetensors-viewer",
+  },
+  {
     category: "misc",
     name: "מחשבון מע״מ ומס מכירה",
     slug: "sales-tax-calculator",

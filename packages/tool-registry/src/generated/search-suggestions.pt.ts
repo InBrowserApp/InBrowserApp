@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "developer",
+    name: "Visualizador de Safetensors",
+    slug: "safetensors-viewer",
+  },
+  {
     category: "misc",
     name: "Calculadora de impostos sobre vendas e IVA",
     slug: "sales-tax-calculator",

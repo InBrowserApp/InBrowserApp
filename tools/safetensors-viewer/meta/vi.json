@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem Safetensors",
+  "description": "Mở tệp mô hình .safetensors để xem tên, hình dạng và kiểu dữ liệu của tensor cùng siêu dữ liệu. Trình duyệt chỉ đọc phần đầu tệp."
+}

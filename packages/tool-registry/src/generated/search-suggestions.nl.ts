@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "developer",
+    name: "Safetensors-viewer",
+    slug: "safetensors-viewer",
+  },
+  {
     category: "misc",
     name: "Btw-calculator",
     slug: "sales-tax-calculator",

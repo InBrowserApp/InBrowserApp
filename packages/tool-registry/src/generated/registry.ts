@@ -61360,6 +61360,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["file-type-detector"],
   },
   {
+    slug: "safetensors-viewer",
+    category: "developer",
+    icon: "layers",
+    tags: [
+      "safetensors",
+      "tensor",
+      "model",
+      "checkpoint",
+      "lora",
+      "metadata",
+      "hugging-face",
+      "viewer",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "عارض Safetensors",
+        description:
+          "افتح ملف نموذج بامتداد ⁦.safetensors⁩ لفحص أسماء الموترات وأبعادها وأنواع بياناتها والبيانات الوصفية. يقرأ متصفحك ترويسة الملف فقط.",
+      },
+      de: {
+        name: "Safetensors-Betrachter",
+        description:
+          "Öffne eine .safetensors-Modelldatei und prüfe Tensornamen, Formen, Datentypen und Metadaten. Dein Browser liest nur den Dateikopf.",
+      },
+      en: {
+        name: "Safetensors Viewer",
+        description:
+          "Open a .safetensors model file to inspect tensor names, shapes, data types and metadata. Only the file header is read in your browser.",
+      },
+      es: {
+        name: "Visor de Safetensors",
+        description:
+          "Abre un archivo de modelo .safetensors para inspeccionar los nombres, las dimensiones y los tipos de datos de los tensores, así como los metadatos. El navegador solo lee la cabecera.",
+      },
+      fr: {
+        name: "Visionneuse Safetensors",
+        description:
+          "Ouvrez un fichier de modèle .safetensors pour examiner les noms, les dimensions et les types des tenseurs, ainsi que les métadonnées. Le navigateur lit uniquement l’en-tête.",
+      },
+      he: {
+        name: "מציג Safetensors",
+        description:
+          "פתחו קובץ מודל מסוג ⁦.safetensors⁩ כדי לבדוק את שמות הטנזורים, את הממדים, את סוגי הנתונים ואת המטא־נתונים. הדפדפן קורא רק את כותרת הקובץ.",
+      },
+      hi: {
+        name: "Safetensors व्यूअर",
+        description:
+          ".safetensors मॉडल फ़ाइल खोलकर टेंसर के नाम, आकार, डेटा टाइप और मेटाडेटा देखें। आपका ब्राउज़र सिर्फ़ फ़ाइल का हेडर पढ़ता है।",
+      },
+      id: {
+        name: "Penampil Safetensors",
+        description:
+          "Buka file model .safetensors untuk melihat nama, bentuk, dan tipe data tensor serta metadata. Browser hanya membaca header file.",
+      },
+      it: {
+        name: "Visualizzatore Safetensors",
+        description:
+          "Apri un file di modello .safetensors per esaminare nomi, dimensioni e tipi dei tensori, oltre ai metadati. Il browser legge solo l’intestazione.",
+      },
+      ja: {
+        name: "Safetensors ビューアー",
+        description:
+          ".safetensorsモデルファイルを開き、テンソル名、形状、データ型、メタデータを確認します。ブラウザではファイルのヘッダーのみを読み取ります。",
+      },
+      ko: {
+        name: "Safetensors 뷰어",
+        description:
+          ".safetensors 모델 파일을 열어 텐서 이름, 형태, 데이터 형식과 메타데이터를 확인합니다. 브라우저에서 파일 헤더만 읽습니다.",
+      },
+      ms: {
+        name: "Pemapar Safetensors",
+        description:
+          "Buka fail model .safetensors untuk memeriksa nama, bentuk dan jenis data tensor serta metadata. Pelayar hanya membaca pengepala fail.",
+      },
+      nl: {
+        name: "Safetensors-viewer",
+        description:
+          "Open een .safetensors-modelbestand om tensornamen, dimensies, gegevenstypen en metadata te bekijken. Je browser leest alleen de bestandsheader.",
+      },
+      no: {
+        name: "Safetensors-viser",
+        description:
+          "Åpne en .safetensors-modellfil for å se tensornavn, former, datatyper og metadata. Nettleseren leser bare filhodet.",
+      },
+      pl: {
+        name: "Przeglądarka Safetensors",
+        description:
+          "Otwórz plik modelu .safetensors, aby sprawdzić nazwy, kształty i typy danych tensorów oraz metadane. Przeglądarka odczytuje tylko nagłówek pliku.",
+      },
+      pt: {
+        name: "Visualizador de Safetensors",
+        description:
+          "Abra um arquivo de modelo .safetensors para inspecionar nomes, dimensões e tipos de dados dos tensores, além dos metadados. O navegador lê apenas o cabeçalho.",
+      },
+      ru: {
+        name: "Просмотр Safetensors",
+        description:
+          "Откройте файл модели .safetensors, чтобы посмотреть имена, формы и типы данных тензоров, а также метаданные. Браузер читает только заголовок файла.",
+      },
+      sv: {
+        name: "Safetensors-visare",
+        description:
+          "Öppna en .safetensors-modellfil för att granska tensornamn, former, datatyper och metadata. Webbläsaren läser bara filhuvudet.",
+      },
+      th: {
+        name: "โปรแกรมดู Safetensors",
+        description:
+          "เปิดไฟล์โมเดล .safetensors เพื่อดูชื่อเทนเซอร์ รูปร่าง ชนิดข้อมูล และข้อมูลเมตา เบราว์เซอร์จะอ่านเฉพาะส่วนหัวของไฟล์",
+      },
+      tr: {
+        name: "Safetensors Görüntüleyici",
+        description:
+          "Tensör adlarını, boyutlarını, veri türlerini ve meta verileri incelemek için .safetensors model dosyası açın. Tarayıcınız yalnızca dosya başlığını okur.",
+      },
+      vi: {
+        name: "Trình xem Safetensors",
+        description:
+          "Mở tệp mô hình .safetensors để xem tên, hình dạng và kiểu dữ liệu của tensor cùng siêu dữ liệu. Trình duyệt chỉ đọc phần đầu tệp.",
+      },
+      "zh-CN": {
+        name: "Safetensors 查看器",
+        description:
+          "打开 .safetensors 模型文件，查看张量名称、形状、数据类型和元数据。浏览器只读取文件头。",
+      },
+      "zh-TW": {
+        name: "Safetensors 檢視器",
+        description:
+          "開啟 .safetensors 模型檔案，檢視張量名稱、形狀、資料類型與中繼資料。瀏覽器只會讀取檔案標頭。",
+      },
+    },
+    relatedGroups: ["file-inspection"],
+    relatedTools: [
+      "file-type-detector",
+      "hex-editor",
+      "file-checksum-verifier",
+    ],
+  },
+  {
     slug: "sales-tax-calculator",
     category: "misc",
     icon: "calculator",
@@ -139753,6 +139892,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["object-storage"],
     relatedTools: ["file-type-detector"],
+  },
+  "safetensors-viewer": {
+    slug: "safetensors-viewer",
+    category: "developer",
+    icon: "layers",
+    tags: [
+      "safetensors",
+      "tensor",
+      "model",
+      "checkpoint",
+      "lora",
+      "metadata",
+      "hugging-face",
+      "viewer",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "عارض Safetensors",
+        description:
+          "افتح ملف نموذج بامتداد ⁦.safetensors⁩ لفحص أسماء الموترات وأبعادها وأنواع بياناتها والبيانات الوصفية. يقرأ متصفحك ترويسة الملف فقط.",
+      },
+      de: {
+        name: "Safetensors-Betrachter",
+        description:
+          "Öffne eine .safetensors-Modelldatei und prüfe Tensornamen, Formen, Datentypen und Metadaten. Dein Browser liest nur den Dateikopf.",
+      },
+      en: {
+        name: "Safetensors Viewer",
+        description:
+          "Open a .safetensors model file to inspect tensor names, shapes, data types and metadata. Only the file header is read in your browser.",
+      },
+      es: {
+        name: "Visor de Safetensors",
+        description:
+          "Abre un archivo de modelo .safetensors para inspeccionar los nombres, las dimensiones y los tipos de datos de los tensores, así como los metadatos. El navegador solo lee la cabecera.",
+      },
+      fr: {
+        name: "Visionneuse Safetensors",
+        description:
+          "Ouvrez un fichier de modèle .safetensors pour examiner les noms, les dimensions et les types des tenseurs, ainsi que les métadonnées. Le navigateur lit uniquement l’en-tête.",
+      },
+      he: {
+        name: "מציג Safetensors",
+        description:
+          "פתחו קובץ מודל מסוג ⁦.safetensors⁩ כדי לבדוק את שמות הטנזורים, את הממדים, את סוגי הנתונים ואת המטא־נתונים. הדפדפן קורא רק את כותרת הקובץ.",
+      },
+      hi: {
+        name: "Safetensors व्यूअर",
+        description:
+          ".safetensors मॉडल फ़ाइल खोलकर टेंसर के नाम, आकार, डेटा टाइप और मेटाडेटा देखें। आपका ब्राउज़र सिर्फ़ फ़ाइल का हेडर पढ़ता है।",
+      },
+      id: {
+        name: "Penampil Safetensors",
+        description:
+          "Buka file model .safetensors untuk melihat nama, bentuk, dan tipe data tensor serta metadata. Browser hanya membaca header file.",
+      },
+      it: {
+        name: "Visualizzatore Safetensors",
+        description:
+          "Apri un file di modello .safetensors per esaminare nomi, dimensioni e tipi dei tensori, oltre ai metadati. Il browser legge solo l’intestazione.",
+      },
+      ja: {
+        name: "Safetensors ビューアー",
+        description:
+          ".safetensorsモデルファイルを開き、テンソル名、形状、データ型、メタデータを確認します。ブラウザではファイルのヘッダーのみを読み取ります。",
+      },
+      ko: {
+        name: "Safetensors 뷰어",
+        description:
+          ".safetensors 모델 파일을 열어 텐서 이름, 형태, 데이터 형식과 메타데이터를 확인합니다. 브라우저에서 파일 헤더만 읽습니다.",
+      },
+      ms: {
+        name: "Pemapar Safetensors",
+        description:
+          "Buka fail model .safetensors untuk memeriksa nama, bentuk dan jenis data tensor serta metadata. Pelayar hanya membaca pengepala fail.",
+      },
+      nl: {
+        name: "Safetensors-viewer",
+        description:
+          "Open een .safetensors-modelbestand om tensornamen, dimensies, gegevenstypen en metadata te bekijken. Je browser leest alleen de bestandsheader.",
+      },
+      no: {
+        name: "Safetensors-viser",
+        description:
+          "Åpne en .safetensors-modellfil for å se tensornavn, former, datatyper og metadata. Nettleseren leser bare filhodet.",
+      },
+      pl: {
+        name: "Przeglądarka Safetensors",
+        description:
+          "Otwórz plik modelu .safetensors, aby sprawdzić nazwy, kształty i typy danych tensorów oraz metadane. Przeglądarka odczytuje tylko nagłówek pliku.",
+      },
+      pt: {
+        name: "Visualizador de Safetensors",
+        description:
+          "Abra um arquivo de modelo .safetensors para inspecionar nomes, dimensões e tipos de dados dos tensores, além dos metadados. O navegador lê apenas o cabeçalho.",
+      },
+      ru: {
+        name: "Просмотр Safetensors",
+        description:
+          "Откройте файл модели .safetensors, чтобы посмотреть имена, формы и типы данных тензоров, а также метаданные. Браузер читает только заголовок файла.",
+      },
+      sv: {
+        name: "Safetensors-visare",
+        description:
+          "Öppna en .safetensors-modellfil för att granska tensornamn, former, datatyper och metadata. Webbläsaren läser bara filhuvudet.",
+      },
+      th: {
+        name: "โปรแกรมดู Safetensors",
+        description:
+          "เปิดไฟล์โมเดล .safetensors เพื่อดูชื่อเทนเซอร์ รูปร่าง ชนิดข้อมูล และข้อมูลเมตา เบราว์เซอร์จะอ่านเฉพาะส่วนหัวของไฟล์",
+      },
+      tr: {
+        name: "Safetensors Görüntüleyici",
+        description:
+          "Tensör adlarını, boyutlarını, veri türlerini ve meta verileri incelemek için .safetensors model dosyası açın. Tarayıcınız yalnızca dosya başlığını okur.",
+      },
+      vi: {
+        name: "Trình xem Safetensors",
+        description:
+          "Mở tệp mô hình .safetensors để xem tên, hình dạng và kiểu dữ liệu của tensor cùng siêu dữ liệu. Trình duyệt chỉ đọc phần đầu tệp.",
+      },
+      "zh-CN": {
+        name: "Safetensors 查看器",
+        description:
+          "打开 .safetensors 模型文件，查看张量名称、形状、数据类型和元数据。浏览器只读取文件头。",
+      },
+      "zh-TW": {
+        name: "Safetensors 檢視器",
+        description:
+          "開啟 .safetensors 模型檔案，檢視張量名稱、形狀、資料類型與中繼資料。瀏覽器只會讀取檔案標頭。",
+      },
+    },
+    relatedGroups: ["file-inspection"],
+    relatedTools: [
+      "file-type-detector",
+      "hex-editor",
+      "file-checksum-verifier",
+    ],
   },
   "sales-tax-calculator": {
     slug: "sales-tax-calculator",

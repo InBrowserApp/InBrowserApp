@@ -586,6 +586,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "rtf-to-pdf-converter": () => import("@tool/rtf-to-pdf-converter/page"),
   "rtf-viewer": () => import("@tool/rtf-viewer/page"),
   "s3-file-manager": () => import("@tool/s3-file-manager/page"),
+  "safetensors-viewer": () => import("@tool/safetensors-viewer/page"),
   "sales-tax-calculator": () => import("@tool/sales-tax-calculator/page"),
   "screen-recorder": () => import("@tool/screen-recorder/page"),
   "screen-size-ppi-calculator": () =>

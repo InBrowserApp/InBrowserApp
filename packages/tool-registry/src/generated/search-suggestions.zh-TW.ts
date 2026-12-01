@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "developer",
+    name: "Safetensors 檢視器",
+    slug: "safetensors-viewer",
+  },
+  {
     category: "misc",
     name: "含稅與未稅價格計算機",
     slug: "sales-tax-calculator",

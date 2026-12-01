@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "developer",
+    name: "Penampil Safetensors",
+    slug: "safetensors-viewer",
+  },
+  {
     category: "misc",
     name: "Kalkulator Pajak Penjualan dan PPN",
     slug: "sales-tax-calculator",
