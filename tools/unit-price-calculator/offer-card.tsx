@@ -11,7 +11,7 @@ import type { Category, Unit } from "./core/price"
 import type englishMessages from "./messages/en.json"
 
 export type Messages = typeof englishMessages
-export type NumericField = "price" | "size" | "packs"
+type NumericField = "price" | "size" | "packs"
 export type OfferDraft = Record<NumericField, string> & {
   id: number
   unit: Unit
