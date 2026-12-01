@@ -1,0 +1,4 @@
+{
+  "name": "Matrice de contraste des couleurs",
+  "description": "Comparez le contraste du texte sur les fonds d’une palette HEX. Testez les critères WCAG AA et AAA, prévisualisez les paires et exportez le tableau en CSV."
+}

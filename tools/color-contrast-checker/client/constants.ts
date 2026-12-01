@@ -1,3 +1,4 @@
+import { textContrastThresholds } from "@workspace/color-contrast"
 import type { RGBA } from "../core/color"
 import type { ContrastCheckKey } from "./types"
 
@@ -28,10 +29,10 @@ const SWATCHES = [
 const CONTRAST_THRESHOLDS: ReadonlyArray<
   Readonly<{ key: ContrastCheckKey; minimumRatio: number }>
 > = [
-  { key: "aa-normal", minimumRatio: 4.5 },
-  { key: "aa-large", minimumRatio: 3 },
-  { key: "aaa-normal", minimumRatio: 7 },
-  { key: "aaa-large", minimumRatio: 4.5 },
+  { key: "aa-normal", minimumRatio: textContrastThresholds.aaNormal },
+  { key: "aa-large", minimumRatio: textContrastThresholds.aaLarge },
+  { key: "aaa-normal", minimumRatio: textContrastThresholds.aaaNormal },
+  { key: "aaa-large", minimumRatio: textContrastThresholds.aaaLarge },
 ] as const
 
 export {

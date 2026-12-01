@@ -549,6 +549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Matrice de contraste des couleurs",
+    slug: "color-contrast-matrix",
+  },
+  {
+    category: "web",
     name: "Convertisseur de Couleurs",
     slug: "color-converter",
   },

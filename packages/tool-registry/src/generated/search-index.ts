@@ -14073,6 +14073,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "color-contrast-matrix",
+    category: "web",
+    icon: "table-2",
+    tags: [
+      "color",
+      "contrast",
+      "palette",
+      "matrix",
+      "accessibility",
+      "wcag",
+      "hex",
+    ],
+    locales: {
+      ar: {
+        name: "مصفوفة تباين الألوان",
+        description:
+          "قارن جميع أزواج ألوان النص والخلفية في لوحة ألوان HEX. افحص تباين النص العادي والكبير وفق WCAG AA أو AAA، وعاين الأزواج ونزّل المصفوفة بصيغة CSV.",
+      },
+      de: {
+        name: "Farbkontrast-Matrix",
+        description:
+          "Prüfe Text- und Hintergrundfarben einer HEX-Palette nach WCAG AA und AAA für normalen und großen Text. Sieh dir Farbpaare an und exportiere die Matrix als CSV.",
+      },
+      en: {
+        name: "Color Contrast Matrix",
+        description:
+          "Compare every text and background pair in a HEX color palette. Check WCAG AA or AAA contrast for normal and large text, preview pairs, and download a CSV.",
+      },
+      es: {
+        name: "Matriz de contraste de colores",
+        description:
+          "Compara el contraste de texto y fondo en una paleta HEX. Comprueba los niveles WCAG AA y AAA para texto normal y grande, prueba pares y exporta en CSV.",
+      },
+      fr: {
+        name: "Matrice de contraste des couleurs",
+        description:
+          "Comparez le contraste du texte sur les fonds d’une palette HEX. Testez les critères WCAG AA et AAA, prévisualisez les paires et exportez le tableau en CSV.",
+      },
+      he: {
+        name: "מטריצת ניגודיות צבעים",
+        description:
+          "השוו את כל השילובים של צבעי טקסט ורקע בפלטת HEX. בדקו את הניגודיות לטקסט רגיל או גדול לפי WCAG AA או AAA, צפו בתצוגה מקדימה והורידו קובץ CSV.",
+      },
+      hi: {
+        name: "कलर कंट्रास्ट मैट्रिक्स",
+        description:
+          "HEX कलर पैलेट में टेक्स्ट और बैकग्राउंड के सभी रंग संयोजनों की तुलना करें। सामान्य और बड़े टेक्स्ट के लिए WCAG AA या AAA कंट्रास्ट जाँचें, संयोजन का प्रीव्यू देखें और CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Matriks Kontras Warna",
+        description:
+          "Bandingkan semua pasangan warna teks dan latar belakang dalam palet HEX. Periksa kontras WCAG AA atau AAA untuk teks normal dan besar, lihat pratinjau, lalu unduh CSV.",
+      },
+      it: {
+        name: "Matrice di contrasto dei colori",
+        description:
+          "Confronta il contrasto tra testo e sfondo in una palette HEX. Verifica i livelli WCAG AA e AAA per testo normale e grande, visualizza le coppie e scarica un CSV.",
+      },
+      ja: {
+        name: "色のコントラストマトリックス",
+        description:
+          "HEX カラーパレットの文字色と背景色を全組み合わせで比較。通常の文字と大きな文字の WCAG AA・AAA 基準を確認し、配色のプレビューや CSV のダウンロードができます。",
+      },
+      ko: {
+        name: "색상 대비 매트릭스",
+        description:
+          "HEX 팔레트에서 글자색과 배경색의 모든 조합을 비교하세요. 일반 텍스트와 큰 텍스트가 WCAG AA 또는 AAA 기준을 충족하는지 확인하고, 조합을 미리 보거나 CSV로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Matriks Kontras Warna",
+        description:
+          "Bandingkan setiap pasangan warna teks dan latar dalam palet HEX. Semak kontras WCAG AA atau AAA untuk teks biasa dan besar, lihat pratonton dan muat turun CSV.",
+      },
+      nl: {
+        name: "Kleurcontrastmatrix",
+        description:
+          "Vergelijk alle combinaties van tekst- en achtergrondkleuren in een HEX-palet. Controleer WCAG AA of AAA voor normale en grote tekst, bekijk combinaties en download een CSV.",
+      },
+      no: {
+        name: "Fargekontrastmatrise",
+        description:
+          "Sammenlign alle par av tekst- og bakgrunnsfarger i en HEX-palett. Sjekk WCAG AA eller AAA for vanlig og stor tekst, forhåndsvis fargepar og last ned CSV.",
+      },
+      pl: {
+        name: "Macierz kontrastu kolorów",
+        description:
+          "Porównaj każdą parę kolorów tekstu i tła w palecie HEX. Sprawdź kontrast według WCAG AA lub AAA dla zwykłego i dużego tekstu, zobacz podgląd i pobierz CSV.",
+      },
+      pt: {
+        name: "Matriz de contraste de cores",
+        description:
+          "Compare o contraste entre texto e fundo em uma paleta HEX. Verifique os níveis WCAG AA e AAA para texto normal e grande, visualize os pares e baixe um CSV.",
+      },
+      ru: {
+        name: "Матрица контрастности цветов",
+        description:
+          "Сравните все сочетания цветов текста и фона в HEX-палитре. Проверьте контраст по WCAG AA или AAA для обычного и крупного текста, просмотрите пары и скачайте CSV.",
+      },
+      sv: {
+        name: "Färgkontrastmatris",
+        description:
+          "Jämför alla kombinationer av text- och bakgrundsfärger i en HEX-palett. Kontrollera WCAG AA eller AAA för normal och stor text, förhandsgranska färgparen och hämta CSV.",
+      },
+      th: {
+        name: "เมทริกซ์ความต่างสี",
+        description:
+          "เปรียบเทียบสีข้อความและสีพื้นหลังทุกคู่ในชุดสี HEX ตรวจอัตราส่วนความต่างสีตาม WCAG ระดับ AA หรือ AAA สำหรับข้อความขนาดปกติและขนาดใหญ่ ดูตัวอย่างและดาวน์โหลด CSV",
+      },
+      tr: {
+        name: "Renk Kontrast Matrisi",
+        description:
+          "HEX renk paletindeki tüm metin ve arka plan eşleşmelerini karşılaştırın. Normal ve büyük metin için WCAG AA veya AAA kontrastını denetleyin, eşleşmeleri önizleyin ve CSV dosyasını indirin.",
+      },
+      vi: {
+        name: "Ma trận độ tương phản màu",
+        description:
+          "So sánh mọi cặp màu chữ và màu nền trong bảng màu HEX. Kiểm tra độ tương phản WCAG AA hoặc AAA cho chữ cỡ thường và cỡ lớn, xem trước từng cặp và tải CSV.",
+      },
+      "zh-CN": {
+        name: "颜色对比度矩阵",
+        description:
+          "比较 HEX 色板中每组文字颜色与背景色的对比度。检查普通文字和大号文字是否达到 WCAG AA 或 AAA，预览配色并下载 CSV。",
+      },
+      "zh-TW": {
+        name: "色彩對比度矩陣",
+        description:
+          "比較 HEX 色票中各組文字顏色與背景色的對比度。檢查一般文字和大字體是否符合 WCAG AA 或 AAA、預覽配色並下載 CSV。",
+      },
+    },
+  },
+  {
     slug: "color-converter",
     category: "web",
     icon: "image",

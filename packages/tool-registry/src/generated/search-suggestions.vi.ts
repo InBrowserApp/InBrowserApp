@@ -549,6 +549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Ma trận độ tương phản màu",
+    slug: "color-contrast-matrix",
+  },
+  {
+    category: "web",
     name: "Trình Chuyển Đổi Màu",
     slug: "color-converter",
   },

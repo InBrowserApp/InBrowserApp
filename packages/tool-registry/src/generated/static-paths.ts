@@ -10030,6 +10030,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "color-contrast-matrix",
+    language: "ar",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "de",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "en",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "es",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "fr",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "he",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "hi",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "id",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "it",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "ja",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "ko",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "ms",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "nl",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "no",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "pl",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "pt",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "ru",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "sv",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "th",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "tr",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "vi",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "zh-CN",
+  },
+  {
+    slug: "color-contrast-matrix",
+    language: "zh-TW",
+  },
+  {
     slug: "color-converter",
     language: "ar",
   },
