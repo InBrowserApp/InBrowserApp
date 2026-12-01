@@ -1,0 +1,4 @@
+{
+  "name": "HTML to PNG Converter",
+  "description": "Convert self-contained HTML to a PNG image. Paste markup or open a local file, choose pixel dimensions, preview the rendered result, and download it in your browser."
+}

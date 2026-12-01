@@ -1,0 +1,18 @@
+{
+  "source": "HTML source",
+  "sourceHint": "Use inline CSS and embedded images for a self-contained capture.",
+  "openFile": "Open file",
+  "useSample": "Use sample",
+  "width": "Width (px)",
+  "height": "Height (px)",
+  "convert": "Convert to PNG",
+  "working": "Rendering…",
+  "result": "PNG preview",
+  "resultAlt": "Rendered PNG preview",
+  "empty": "Convert your HTML to preview the image here.",
+  "download": "Download PNG",
+  "fileError": "Could not read the file. Try again or paste its contents.",
+  "sizeError": "Use whole numbers up to 16,384 per edge and at most 16,777,216 total pixels.",
+  "renderError": "Could not render the PNG. Check the markup or try smaller dimensions.",
+  "imageSize": "{width} × {height} px"
+}

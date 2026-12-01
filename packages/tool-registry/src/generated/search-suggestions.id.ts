@@ -1053,6 +1053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "html-to-pdf-converter",
   },
   {
+    category: "web",
+    name: "Konverter HTML ke PNG",
+    slug: "html-to-png-converter",
+  },
+  {
     category: "document",
     name: "Penampil Dokumen HTML",
     slug: "html-viewer",

@@ -1,0 +1,18 @@
+{
+  "source": "Sumber HTML",
+  "sourceHint": "Gunakan CSS sebaris dan imej terbenam supaya kandungan serba lengkap.",
+  "openFile": "Buka fail",
+  "useSample": "Guna contoh",
+  "width": "Lebar (px)",
+  "height": "Tinggi (px)",
+  "convert": "Tukar kepada PNG",
+  "working": "Sedang merender…",
+  "result": "Pratonton PNG",
+  "resultAlt": "Pratonton PNG yang dirender",
+  "empty": "Tukar HTML anda untuk melihat pratonton imej di sini.",
+  "download": "Muat turun PNG",
+  "fileError": "Fail tidak dapat dibaca. Cuba lagi atau tampal kandungannya.",
+  "sizeError": "Gunakan nombor bulat sehingga 16,384 piksel bagi setiap sisi dan maksimum 16,777,216 piksel keseluruhannya.",
+  "renderError": "PNG tidak dapat dirender. Semak kod penanda atau cuba dimensi yang lebih kecil.",
+  "imageSize": "{width} × {height} px"
+}

@@ -1,0 +1,18 @@
+{
+  "source": "Codice HTML",
+  "sourceHint": "Includi il CSS e le immagini nel codice per ottenere una cattura autonoma.",
+  "openFile": "Apri file",
+  "useSample": "Usa esempio",
+  "width": "Larghezza (px)",
+  "height": "Altezza (px)",
+  "convert": "Converti in PNG",
+  "working": "Rendering in corso…",
+  "result": "Anteprima PNG",
+  "resultAlt": "Anteprima dell’immagine PNG generata",
+  "empty": "Converti il codice HTML per vedere qui l’anteprima dell’immagine.",
+  "download": "Scarica PNG",
+  "fileError": "Impossibile leggere il file. Riprova o incollane il contenuto.",
+  "sizeError": "Usa numeri interi fino a 16.384 pixel per lato e un massimo di 16.777.216 pixel in totale.",
+  "renderError": "Impossibile generare il PNG. Controlla il codice HTML o prova con dimensioni più piccole.",
+  "imageSize": "{width} × {height} px"
+}

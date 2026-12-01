@@ -1,0 +1,18 @@
+{
+  "source": "HTML 原始碼",
+  "sourceHint": "將 CSS 和圖片內嵌在 HTML 中，讓畫面可獨立擷取。",
+  "openFile": "開啟檔案",
+  "useSample": "使用範例",
+  "width": "寬度（px）",
+  "height": "高度（px）",
+  "convert": "轉成 PNG",
+  "working": "繪製中…",
+  "result": "PNG 預覽",
+  "resultAlt": "轉換後的 PNG 預覽",
+  "empty": "轉換 HTML 後，圖片會顯示在這裡。",
+  "download": "下載 PNG",
+  "fileError": "無法讀取檔案。請再試一次，或直接貼上檔案內容。",
+  "sizeError": "寬度和高度請使用不超過 16,384 的整數，總像素數不得超過 16,777,216。",
+  "renderError": "無法繪製 PNG。請檢查 HTML 標記或試用較小的尺寸。",
+  "imageSize": "{width} × {height} px"
+}

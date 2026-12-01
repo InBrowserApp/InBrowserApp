@@ -1053,6 +1053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "html-to-pdf-converter",
   },
   {
+    category: "web",
+    name: "HTML을 PNG로 변환",
+    slug: "html-to-png-converter",
+  },
+  {
     category: "document",
     name: "HTML 문서 뷰어",
     slug: "html-viewer",

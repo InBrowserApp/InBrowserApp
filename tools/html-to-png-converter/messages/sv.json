@@ -1,0 +1,18 @@
+{
+  "source": "HTML-kod",
+  "sourceHint": "Lägg CSS och bilder direkt i HTML-koden för en bild som inte behöver externa resurser.",
+  "openFile": "Öppna fil",
+  "useSample": "Använd exempel",
+  "width": "Bredd (px)",
+  "height": "Höjd (px)",
+  "convert": "Konvertera till PNG",
+  "working": "Skapar bild…",
+  "result": "Förhandsvisning av PNG",
+  "resultAlt": "Förhandsvisning av den genererade PNG-bilden",
+  "empty": "Konvertera HTML-koden för att förhandsgranska bilden här.",
+  "download": "Ladda ned PNG",
+  "fileError": "Det gick inte att läsa filen. Försök igen eller klistra in innehållet.",
+  "sizeError": "Ange heltal upp till 16 384 pixlar per sida och högst 16 777 216 pixlar totalt.",
+  "renderError": "Det gick inte att skapa PNG-bilden. Kontrollera HTML-koden eller prova mindre mått.",
+  "imageSize": "{width} × {height} px"
+}

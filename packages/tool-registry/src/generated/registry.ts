@@ -27543,6 +27543,135 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["html-viewer"],
   },
   {
+    slug: "html-to-png-converter",
+    category: "web",
+    icon: "file-image",
+    tags: ["html", "png", "image", "screenshot", "markup", "css", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل HTML إلى PNG",
+        description:
+          "حوّل شيفرة HTML مكتفية بذاتها إلى صورة PNG. ألصق الشيفرة أو افتح ملفًا محليًا، وحدّد الأبعاد بالبكسل، ثم عاين الصورة الناتجة ونزّلها من متصفحك.",
+      },
+      de: {
+        name: "HTML-zu-PNG-Konverter",
+        description:
+          "Wandle eigenständigen HTML-Code in ein PNG-Bild um. Füge HTML ein oder öffne eine lokale Datei, lege die Pixelmaße fest und lade das Bild nach der Vorschau direkt im Browser herunter.",
+      },
+      en: {
+        name: "HTML to PNG Converter",
+        description:
+          "Convert self-contained HTML to a PNG image. Paste markup or open a local file, choose pixel dimensions, preview the rendered result, and download it in your browser.",
+      },
+      es: {
+        name: "Conversor de HTML a PNG",
+        description:
+          "Convierte HTML autónomo en una imagen PNG. Pega el código o abre un archivo local, elige las dimensiones en píxeles y previsualiza y descarga el resultado en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur HTML en PNG",
+        description:
+          "Convertissez du HTML autonome en image PNG. Collez le code ou ouvrez un fichier local, choisissez les dimensions en pixels, prévisualisez le rendu et téléchargez l’image depuis votre navigateur.",
+      },
+      he: {
+        name: "ממיר HTML ל־PNG",
+        description:
+          "המירו קוד HTML עצמאי לתמונת PNG. הדביקו קוד או פתחו קובץ מקומי, בחרו מידות בפיקסלים, צפו בתמונה והורידו אותה ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "HTML से PNG कन्वर्टर",
+        description:
+          "ज़रूरी संसाधन एम्बेड करके HTML को PNG इमेज में बदलें। मार्कअप पेस्ट करें या फ़ाइल खोलें, पिक्सेल में आकार चुनें, फिर ब्राउज़र में प्रीव्यू देखें और डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter HTML ke PNG",
+        description:
+          "Konversikan HTML dengan sumber daya yang tertanam menjadi gambar PNG. Tempel kode atau buka file lokal, atur ukuran dalam piksel, lihat pratinjau, lalu unduh gambar di browser.",
+      },
+      it: {
+        name: "Convertitore da HTML a PNG",
+        description:
+          "Converti HTML autonomo in un’immagine PNG. Incolla il codice o apri un file locale, scegli le dimensioni in pixel, controlla l’anteprima e scarica il risultato dal browser.",
+      },
+      ja: {
+        name: "HTML から PNG への変換ツール",
+        description:
+          "必要なリソースを含む HTML を PNG 画像に変換。コードを貼り付けるかファイルを開き、幅と高さをピクセル単位で指定して、ブラウザでプレビューとダウンロードができます。",
+      },
+      ko: {
+        name: "HTML을 PNG로 변환",
+        description:
+          "외부 리소스가 필요 없는 HTML을 PNG 이미지로 변환하세요. 마크업을 붙여 넣거나 로컬 파일을 열고, 픽셀 크기를 정한 뒤 렌더링 결과를 미리 보고 브라우저에서 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar HTML kepada PNG",
+        description:
+          "Tukar HTML serba lengkap kepada imej PNG. Tampal kod penanda atau buka fail setempat, pilih dimensi piksel, pratonton hasil yang dirender dan muat turunnya dalam pelayar anda.",
+      },
+      nl: {
+        name: "HTML naar PNG-converter",
+        description:
+          "Zet zelfstandige HTML om in een PNG-afbeelding. Plak HTML-code of open een lokaal bestand, kies de afmetingen in pixels en bekijk en download de afbeelding in je browser.",
+      },
+      no: {
+        name: "HTML til PNG-konverterer",
+        description:
+          "Konverter selvstendig HTML-kode til et PNG-bilde. Lim inn koden eller åpne en lokal fil, velg mål i piksler, og forhåndsvis og last ned bildet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter HTML na PNG",
+        description:
+          "Konwertuj kod HTML z osadzonymi zasobami na obraz PNG. Wklej kod lub otwórz plik lokalny, ustaw wymiary w pikselach, a następnie wyświetl podgląd i pobierz obraz w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de HTML para PNG",
+        description:
+          "Converta HTML com recursos incorporados em uma imagem PNG. Cole o código ou abra um arquivo local, escolha as dimensões em pixels, confira a prévia e baixe a imagem pelo navegador.",
+      },
+      ru: {
+        name: "Конвертер HTML в PNG",
+        description:
+          "Преобразуйте HTML со встроенными ресурсами в изображение PNG. Вставьте разметку или откройте локальный файл, задайте размеры в пикселях, просмотрите и скачайте результат прямо в браузере.",
+      },
+      sv: {
+        name: "Konverterare för HTML till PNG",
+        description:
+          "Konvertera fristående HTML till en PNG-bild. Klistra in HTML-kod eller öppna en lokal fil, välj mått i pixlar, förhandsgranska bilden och ladda ned den i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมแปลง HTML เป็น PNG",
+        description:
+          "แปลง HTML ที่รวมทรัพยากรไว้ในไฟล์เดียวเป็นภาพ PNG วางมาร์กอัปหรือเปิดไฟล์จากอุปกรณ์ กำหนดขนาดเป็นพิกเซล แล้วดูตัวอย่างและดาวน์โหลดภาพในเบราว์เซอร์",
+      },
+      tr: {
+        name: "HTML’den PNG’ye Dönüştürücü",
+        description:
+          "Tüm kaynaklarını içinde barındıran HTML’yi PNG görseline dönüştürün. Kodu yapıştırın veya yerel bir dosya açın, piksel boyutlarını seçin, sonucu tarayıcınızda önizleyip indirin.",
+      },
+      vi: {
+        name: "Chuyển HTML sang PNG",
+        description:
+          "Chuyển HTML tự chứa thành ảnh PNG. Dán mã đánh dấu hoặc mở tệp trên máy, chọn kích thước pixel, xem trước kết quả và tải ảnh xuống ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "HTML 转 PNG 图片",
+        description:
+          "将自包含的 HTML 转换为 PNG 图片。粘贴标记或打开本地文件，设置像素尺寸，预览渲染结果并在浏览器中下载。",
+      },
+      "zh-TW": {
+        name: "HTML 轉 PNG 轉換器",
+        description:
+          "將資源已內嵌的 HTML 轉成 PNG 圖片。貼上標記內容或開啟本機檔案，設定像素尺寸，在瀏覽器中預覽並下載圖片。",
+      },
+    },
+    relatedGroups: ["html-document"],
+    relatedTools: [
+      "html-viewer",
+      "html-to-pdf-converter",
+      "code-screenshot-generator",
+    ],
+  },
+  {
     slug: "html-viewer",
     category: "document",
     icon: "file-text",
@@ -99453,6 +99582,135 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["html-document"],
     relatedTools: ["html-viewer"],
+  },
+  "html-to-png-converter": {
+    slug: "html-to-png-converter",
+    category: "web",
+    icon: "file-image",
+    tags: ["html", "png", "image", "screenshot", "markup", "css", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل HTML إلى PNG",
+        description:
+          "حوّل شيفرة HTML مكتفية بذاتها إلى صورة PNG. ألصق الشيفرة أو افتح ملفًا محليًا، وحدّد الأبعاد بالبكسل، ثم عاين الصورة الناتجة ونزّلها من متصفحك.",
+      },
+      de: {
+        name: "HTML-zu-PNG-Konverter",
+        description:
+          "Wandle eigenständigen HTML-Code in ein PNG-Bild um. Füge HTML ein oder öffne eine lokale Datei, lege die Pixelmaße fest und lade das Bild nach der Vorschau direkt im Browser herunter.",
+      },
+      en: {
+        name: "HTML to PNG Converter",
+        description:
+          "Convert self-contained HTML to a PNG image. Paste markup or open a local file, choose pixel dimensions, preview the rendered result, and download it in your browser.",
+      },
+      es: {
+        name: "Conversor de HTML a PNG",
+        description:
+          "Convierte HTML autónomo en una imagen PNG. Pega el código o abre un archivo local, elige las dimensiones en píxeles y previsualiza y descarga el resultado en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur HTML en PNG",
+        description:
+          "Convertissez du HTML autonome en image PNG. Collez le code ou ouvrez un fichier local, choisissez les dimensions en pixels, prévisualisez le rendu et téléchargez l’image depuis votre navigateur.",
+      },
+      he: {
+        name: "ממיר HTML ל־PNG",
+        description:
+          "המירו קוד HTML עצמאי לתמונת PNG. הדביקו קוד או פתחו קובץ מקומי, בחרו מידות בפיקסלים, צפו בתמונה והורידו אותה ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "HTML से PNG कन्वर्टर",
+        description:
+          "ज़रूरी संसाधन एम्बेड करके HTML को PNG इमेज में बदलें। मार्कअप पेस्ट करें या फ़ाइल खोलें, पिक्सेल में आकार चुनें, फिर ब्राउज़र में प्रीव्यू देखें और डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter HTML ke PNG",
+        description:
+          "Konversikan HTML dengan sumber daya yang tertanam menjadi gambar PNG. Tempel kode atau buka file lokal, atur ukuran dalam piksel, lihat pratinjau, lalu unduh gambar di browser.",
+      },
+      it: {
+        name: "Convertitore da HTML a PNG",
+        description:
+          "Converti HTML autonomo in un’immagine PNG. Incolla il codice o apri un file locale, scegli le dimensioni in pixel, controlla l’anteprima e scarica il risultato dal browser.",
+      },
+      ja: {
+        name: "HTML から PNG への変換ツール",
+        description:
+          "必要なリソースを含む HTML を PNG 画像に変換。コードを貼り付けるかファイルを開き、幅と高さをピクセル単位で指定して、ブラウザでプレビューとダウンロードができます。",
+      },
+      ko: {
+        name: "HTML을 PNG로 변환",
+        description:
+          "외부 리소스가 필요 없는 HTML을 PNG 이미지로 변환하세요. 마크업을 붙여 넣거나 로컬 파일을 열고, 픽셀 크기를 정한 뒤 렌더링 결과를 미리 보고 브라우저에서 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar HTML kepada PNG",
+        description:
+          "Tukar HTML serba lengkap kepada imej PNG. Tampal kod penanda atau buka fail setempat, pilih dimensi piksel, pratonton hasil yang dirender dan muat turunnya dalam pelayar anda.",
+      },
+      nl: {
+        name: "HTML naar PNG-converter",
+        description:
+          "Zet zelfstandige HTML om in een PNG-afbeelding. Plak HTML-code of open een lokaal bestand, kies de afmetingen in pixels en bekijk en download de afbeelding in je browser.",
+      },
+      no: {
+        name: "HTML til PNG-konverterer",
+        description:
+          "Konverter selvstendig HTML-kode til et PNG-bilde. Lim inn koden eller åpne en lokal fil, velg mål i piksler, og forhåndsvis og last ned bildet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter HTML na PNG",
+        description:
+          "Konwertuj kod HTML z osadzonymi zasobami na obraz PNG. Wklej kod lub otwórz plik lokalny, ustaw wymiary w pikselach, a następnie wyświetl podgląd i pobierz obraz w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de HTML para PNG",
+        description:
+          "Converta HTML com recursos incorporados em uma imagem PNG. Cole o código ou abra um arquivo local, escolha as dimensões em pixels, confira a prévia e baixe a imagem pelo navegador.",
+      },
+      ru: {
+        name: "Конвертер HTML в PNG",
+        description:
+          "Преобразуйте HTML со встроенными ресурсами в изображение PNG. Вставьте разметку или откройте локальный файл, задайте размеры в пикселях, просмотрите и скачайте результат прямо в браузере.",
+      },
+      sv: {
+        name: "Konverterare för HTML till PNG",
+        description:
+          "Konvertera fristående HTML till en PNG-bild. Klistra in HTML-kod eller öppna en lokal fil, välj mått i pixlar, förhandsgranska bilden och ladda ned den i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมแปลง HTML เป็น PNG",
+        description:
+          "แปลง HTML ที่รวมทรัพยากรไว้ในไฟล์เดียวเป็นภาพ PNG วางมาร์กอัปหรือเปิดไฟล์จากอุปกรณ์ กำหนดขนาดเป็นพิกเซล แล้วดูตัวอย่างและดาวน์โหลดภาพในเบราว์เซอร์",
+      },
+      tr: {
+        name: "HTML’den PNG’ye Dönüştürücü",
+        description:
+          "Tüm kaynaklarını içinde barındıran HTML’yi PNG görseline dönüştürün. Kodu yapıştırın veya yerel bir dosya açın, piksel boyutlarını seçin, sonucu tarayıcınızda önizleyip indirin.",
+      },
+      vi: {
+        name: "Chuyển HTML sang PNG",
+        description:
+          "Chuyển HTML tự chứa thành ảnh PNG. Dán mã đánh dấu hoặc mở tệp trên máy, chọn kích thước pixel, xem trước kết quả và tải ảnh xuống ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "HTML 转 PNG 图片",
+        description:
+          "将自包含的 HTML 转换为 PNG 图片。粘贴标记或打开本地文件，设置像素尺寸，预览渲染结果并在浏览器中下载。",
+      },
+      "zh-TW": {
+        name: "HTML 轉 PNG 轉換器",
+        description:
+          "將資源已內嵌的 HTML 轉成 PNG 圖片。貼上標記內容或開啟本機檔案，設定像素尺寸，在瀏覽器中預覽並下載圖片。",
+      },
+    },
+    relatedGroups: ["html-document"],
+    relatedTools: [
+      "html-viewer",
+      "html-to-pdf-converter",
+      "code-screenshot-generator",
+    ],
   },
   "html-viewer": {
     slug: "html-viewer",

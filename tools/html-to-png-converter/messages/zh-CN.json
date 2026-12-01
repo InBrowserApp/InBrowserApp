@@ -1,0 +1,18 @@
+{
+  "source": "HTML 源代码",
+  "sourceHint": "使用内联 CSS 和嵌入图片，确保内容自包含。",
+  "openFile": "打开文件",
+  "useSample": "使用示例",
+  "width": "宽度（px）",
+  "height": "高度（px）",
+  "convert": "转换为 PNG",
+  "working": "正在渲染…",
+  "result": "PNG 预览",
+  "resultAlt": "渲染后的 PNG 预览",
+  "empty": "转换 HTML 后，图片预览将显示在这里。",
+  "download": "下载 PNG",
+  "fileError": "无法读取文件。请重试或粘贴其内容。",
+  "sizeError": "请输入整数：每边不超过 16,384 像素，总像素不超过 16,777,216。",
+  "renderError": "无法渲染 PNG。请检查标记或尝试较小的尺寸。",
+  "imageSize": "{width} × {height} px"
+}
