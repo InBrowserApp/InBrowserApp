@@ -366,6 +366,7 @@
     "@tool/odt-viewer": "workspace:*",
     "@tool/ofd-to-pdf-converter": "workspace:*",
     "@tool/ofd-viewer": "workspace:*",
+    "@tool/online-piano": "workspace:*",
     "@tool/openapi-diff": "workspace:*",
     "@tool/openapi-to-typescript-converter": "workspace:*",
     "@tool/openapi-viewer": "workspace:*",

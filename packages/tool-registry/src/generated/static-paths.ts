@@ -33030,6 +33030,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-piano",
+    language: "ar",
+  },
+  {
+    slug: "online-piano",
+    language: "de",
+  },
+  {
+    slug: "online-piano",
+    language: "en",
+  },
+  {
+    slug: "online-piano",
+    language: "es",
+  },
+  {
+    slug: "online-piano",
+    language: "fr",
+  },
+  {
+    slug: "online-piano",
+    language: "he",
+  },
+  {
+    slug: "online-piano",
+    language: "hi",
+  },
+  {
+    slug: "online-piano",
+    language: "id",
+  },
+  {
+    slug: "online-piano",
+    language: "it",
+  },
+  {
+    slug: "online-piano",
+    language: "ja",
+  },
+  {
+    slug: "online-piano",
+    language: "ko",
+  },
+  {
+    slug: "online-piano",
+    language: "ms",
+  },
+  {
+    slug: "online-piano",
+    language: "nl",
+  },
+  {
+    slug: "online-piano",
+    language: "no",
+  },
+  {
+    slug: "online-piano",
+    language: "pl",
+  },
+  {
+    slug: "online-piano",
+    language: "pt",
+  },
+  {
+    slug: "online-piano",
+    language: "ru",
+  },
+  {
+    slug: "online-piano",
+    language: "sv",
+  },
+  {
+    slug: "online-piano",
+    language: "th",
+  },
+  {
+    slug: "online-piano",
+    language: "tr",
+  },
+  {
+    slug: "online-piano",
+    language: "vi",
+  },
+  {
+    slug: "online-piano",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-piano",
+    language: "zh-TW",
+  },
+  {
     slug: "openapi-diff",
     language: "ar",
   },
