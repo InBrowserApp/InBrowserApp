@@ -9503,6 +9503,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["bpmn-to-pdf-converter"],
   },
   {
+    slug: "browser-media-codec-test",
+    category: "video",
+    secondaryCategories: ["audio"],
+    icon: "film",
+    tags: [
+      "browser codec test",
+      "media codec support",
+      "video playback",
+      "audio playback",
+      "recording format",
+      "MediaRecorder",
+      "canPlayType",
+      "MIME type",
+      "H.264",
+      "HEVC",
+      "AV1",
+      "VP9",
+      "Opus",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار ترميزات الوسائط في المتصفّح",
+        description:
+          "تحقّق من ترميزات الصوت والفيديو التي يبلّغ المتصفّح عن دعمها للتشغيل والتسجيل. قارن MP4 وWebM وH.264 وHEVC وAV1 وOpus، أو افحص نوع MIME.",
+      },
+      de: {
+        name: "Browser-Codec-Test",
+        description:
+          "Prüfe, welche Audio- und Videocodecs dein Browser für Wiedergabe und Aufnahme meldet. Vergleiche MP4, WebM, H.264, HEVC, AV1 und Opus oder teste einen MIME-Typ.",
+      },
+      en: {
+        name: "Browser Media Codec Test",
+        description:
+          "Check which audio and video codecs your browser reports for playback and recording. Compare MP4, WebM, H.264, HEVC, AV1, and Opus, or check a MIME type.",
+      },
+      es: {
+        name: "Prueba de códecs del navegador",
+        description:
+          "Comprueba qué códecs de audio y vídeo indica tu navegador que admite para reproducir y grabar. Compara MP4, WebM, H.264, HEVC, AV1 y Opus, o comprueba un tipo MIME.",
+      },
+      fr: {
+        name: "Test des codecs du navigateur",
+        description:
+          "Vérifiez les codecs audio et vidéo que votre navigateur indique prendre en charge en lecture et en enregistrement. Comparez MP4, WebM, H.264, HEVC, AV1 et Opus, ou testez un type MIME.",
+      },
+      he: {
+        name: "בדיקת קודקי מדיה בדפדפן",
+        description:
+          "בדקו אילו קודקי שמע ווידאו הדפדפן מדווח שהוא תומך בהם לניגון ולהקלטה. השוו MP4, WebM, H.264, HEVC, AV1 ו־Opus, או בדקו סוג MIME.",
+      },
+      hi: {
+        name: "ब्राउज़र मीडिया कोडेक टेस्ट",
+        description:
+          "देखें कि आपका ब्राउज़र प्लेबैक और रिकॉर्डिंग के लिए किन ऑडियो और वीडियो कोडेक का समर्थन बताता है। MP4, WebM, H.264, HEVC, AV1 और Opus की तुलना करें या कोई MIME प्रकार जाँचें।",
+      },
+      id: {
+        name: "Tes Codec Media di Browser",
+        description:
+          "Cek codec audio dan video yang dilaporkan browser untuk pemutaran dan perekaman. Bandingkan MP4, WebM, H.264, HEVC, AV1, dan Opus, atau cek tipe MIME.",
+      },
+      it: {
+        name: "Test dei codec del browser",
+        description:
+          "Controlla quali codec audio e video il browser dichiara di supportare in riproduzione e registrazione. Confronta MP4, WebM, H.264, HEVC, AV1 e Opus o verifica un tipo MIME.",
+      },
+      ja: {
+        name: "ブラウザーのメディアコーデック対応チェック",
+        description:
+          "お使いのブラウザーで再生や録音・録画に対応する動画・音声形式を確認できます。MP4、WebM、H.264、HEVC、AV1、Opus を比較し、任意の MIME タイプも調べられます。",
+      },
+      ko: {
+        name: "브라우저 미디어 코덱 지원 확인",
+        description:
+          "현재 브라우저에서 재생하거나 녹음·녹화할 수 있는 오디오 및 비디오 형식을 확인하세요. MP4, WebM, H.264, HEVC, AV1, Opus를 비교하거나 원하는 MIME 타입을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Ujian Kodek Media Pelayar",
+        description:
+          "Semak kodek audio dan video yang dilaporkan pelayar untuk main semula dan rakaman. Bandingkan MP4, WebM, H.264, HEVC, AV1 dan Opus, atau semak jenis MIME.",
+      },
+      nl: {
+        name: "Browsertest voor mediacodecs",
+        description:
+          "Controleer welke audio- en videocodecs je browser meldt voor afspelen en opnemen. Vergelijk MP4, WebM, H.264, HEVC, AV1 en Opus of controleer een MIME-type.",
+      },
+      no: {
+        name: "Test av mediekodeker i nettleseren",
+        description:
+          "Sjekk hvilke lyd- og videokodeker nettleseren rapporterer støtte for ved avspilling og opptak. Sammenlign MP4, WebM, H.264, HEVC, AV1 og Opus, eller sjekk en MIME-type.",
+      },
+      pl: {
+        name: "Test kodeków multimedialnych w przeglądarce",
+        description:
+          "Sprawdź, które kodeki audio i wideo przeglądarka zgłasza jako obsługiwane przy odtwarzaniu i nagrywaniu. Porównaj MP4, WebM, H.264, HEVC, AV1 i Opus lub sprawdź typ MIME.",
+      },
+      pt: {
+        name: "Teste de codecs do navegador",
+        description:
+          "Confira quais codecs de áudio e vídeo o navegador informa que aceita para reprodução e gravação. Compare MP4, WebM, H.264, HEVC, AV1 e Opus ou teste um tipo MIME.",
+      },
+      ru: {
+        name: "Тест медиакодеков в браузере",
+        description:
+          "Проверьте заявленную браузером поддержку аудио- и видеокодеков для воспроизведения и записи. Сравните MP4, WebM, H.264, HEVC, AV1 и Opus или проверьте MIME-тип.",
+      },
+      sv: {
+        name: "Test av mediekodekar i webbläsaren",
+        description:
+          "Kontrollera vilka ljud- och videokodekar webbläsaren rapporterar för uppspelning och inspelning. Jämför MP4, WebM, H.264, HEVC, AV1 och Opus eller testa en MIME-typ.",
+      },
+      th: {
+        name: "ทดสอบการรองรับโคเดกในเบราว์เซอร์",
+        description:
+          "ตรวจสอบโคเดกเสียงและวิดีโอที่เบราว์เซอร์ระบุว่าเล่นหรือบันทึกได้ เปรียบเทียบ MP4, WebM, H.264, HEVC, AV1 และ Opus หรือตรวจสอบประเภท MIME",
+      },
+      tr: {
+        name: "Tarayıcı Medya Kodeği Testi",
+        description:
+          "Tarayıcınızın oynatma ve kayıt için hangi ses ve video kodeklerini desteklediğini kontrol edin. MP4, WebM, H.264, HEVC, AV1 ve Opus'u karşılaştırın veya bir MIME türünü denetleyin.",
+      },
+      vi: {
+        name: "Kiểm tra codec đa phương tiện trên trình duyệt",
+        description:
+          "Xem trình duyệt báo hỗ trợ những codec âm thanh và video nào khi phát hoặc ghi. So sánh MP4, WebM, H.264, HEVC, AV1 và Opus, hoặc kiểm tra một loại MIME.",
+      },
+      "zh-CN": {
+        name: "浏览器媒体编解码器检测",
+        description:
+          "查看当前浏览器能播放和录制哪些音视频格式。比较 MP4、WebM、H.264、HEVC、AV1 和 Opus，也可检查自定义 MIME 类型。",
+      },
+      "zh-TW": {
+        name: "瀏覽器媒體編解碼器支援檢測",
+        description:
+          "查看目前瀏覽器支援哪些音訊與視訊格式的播放及錄製。比較 MP4、WebM、H.264、HEVC、AV1 和 Opus，也可檢查自訂 MIME 類型。",
+      },
+    },
+    relatedGroups: ["media-inspection"],
+    relatedTools: ["media-info-viewer", "audio-recorder", "screen-recorder"],
+  },
+  {
     slug: "business-days-calculator",
     category: "time",
     icon: "clock3",
@@ -90590,6 +90730,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["bpmn"],
     relatedTools: ["bpmn-to-pdf-converter"],
+  },
+  "browser-media-codec-test": {
+    slug: "browser-media-codec-test",
+    category: "video",
+    secondaryCategories: ["audio"],
+    icon: "film",
+    tags: [
+      "browser codec test",
+      "media codec support",
+      "video playback",
+      "audio playback",
+      "recording format",
+      "MediaRecorder",
+      "canPlayType",
+      "MIME type",
+      "H.264",
+      "HEVC",
+      "AV1",
+      "VP9",
+      "Opus",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار ترميزات الوسائط في المتصفّح",
+        description:
+          "تحقّق من ترميزات الصوت والفيديو التي يبلّغ المتصفّح عن دعمها للتشغيل والتسجيل. قارن MP4 وWebM وH.264 وHEVC وAV1 وOpus، أو افحص نوع MIME.",
+      },
+      de: {
+        name: "Browser-Codec-Test",
+        description:
+          "Prüfe, welche Audio- und Videocodecs dein Browser für Wiedergabe und Aufnahme meldet. Vergleiche MP4, WebM, H.264, HEVC, AV1 und Opus oder teste einen MIME-Typ.",
+      },
+      en: {
+        name: "Browser Media Codec Test",
+        description:
+          "Check which audio and video codecs your browser reports for playback and recording. Compare MP4, WebM, H.264, HEVC, AV1, and Opus, or check a MIME type.",
+      },
+      es: {
+        name: "Prueba de códecs del navegador",
+        description:
+          "Comprueba qué códecs de audio y vídeo indica tu navegador que admite para reproducir y grabar. Compara MP4, WebM, H.264, HEVC, AV1 y Opus, o comprueba un tipo MIME.",
+      },
+      fr: {
+        name: "Test des codecs du navigateur",
+        description:
+          "Vérifiez les codecs audio et vidéo que votre navigateur indique prendre en charge en lecture et en enregistrement. Comparez MP4, WebM, H.264, HEVC, AV1 et Opus, ou testez un type MIME.",
+      },
+      he: {
+        name: "בדיקת קודקי מדיה בדפדפן",
+        description:
+          "בדקו אילו קודקי שמע ווידאו הדפדפן מדווח שהוא תומך בהם לניגון ולהקלטה. השוו MP4, WebM, H.264, HEVC, AV1 ו־Opus, או בדקו סוג MIME.",
+      },
+      hi: {
+        name: "ब्राउज़र मीडिया कोडेक टेस्ट",
+        description:
+          "देखें कि आपका ब्राउज़र प्लेबैक और रिकॉर्डिंग के लिए किन ऑडियो और वीडियो कोडेक का समर्थन बताता है। MP4, WebM, H.264, HEVC, AV1 और Opus की तुलना करें या कोई MIME प्रकार जाँचें।",
+      },
+      id: {
+        name: "Tes Codec Media di Browser",
+        description:
+          "Cek codec audio dan video yang dilaporkan browser untuk pemutaran dan perekaman. Bandingkan MP4, WebM, H.264, HEVC, AV1, dan Opus, atau cek tipe MIME.",
+      },
+      it: {
+        name: "Test dei codec del browser",
+        description:
+          "Controlla quali codec audio e video il browser dichiara di supportare in riproduzione e registrazione. Confronta MP4, WebM, H.264, HEVC, AV1 e Opus o verifica un tipo MIME.",
+      },
+      ja: {
+        name: "ブラウザーのメディアコーデック対応チェック",
+        description:
+          "お使いのブラウザーで再生や録音・録画に対応する動画・音声形式を確認できます。MP4、WebM、H.264、HEVC、AV1、Opus を比較し、任意の MIME タイプも調べられます。",
+      },
+      ko: {
+        name: "브라우저 미디어 코덱 지원 확인",
+        description:
+          "현재 브라우저에서 재생하거나 녹음·녹화할 수 있는 오디오 및 비디오 형식을 확인하세요. MP4, WebM, H.264, HEVC, AV1, Opus를 비교하거나 원하는 MIME 타입을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Ujian Kodek Media Pelayar",
+        description:
+          "Semak kodek audio dan video yang dilaporkan pelayar untuk main semula dan rakaman. Bandingkan MP4, WebM, H.264, HEVC, AV1 dan Opus, atau semak jenis MIME.",
+      },
+      nl: {
+        name: "Browsertest voor mediacodecs",
+        description:
+          "Controleer welke audio- en videocodecs je browser meldt voor afspelen en opnemen. Vergelijk MP4, WebM, H.264, HEVC, AV1 en Opus of controleer een MIME-type.",
+      },
+      no: {
+        name: "Test av mediekodeker i nettleseren",
+        description:
+          "Sjekk hvilke lyd- og videokodeker nettleseren rapporterer støtte for ved avspilling og opptak. Sammenlign MP4, WebM, H.264, HEVC, AV1 og Opus, eller sjekk en MIME-type.",
+      },
+      pl: {
+        name: "Test kodeków multimedialnych w przeglądarce",
+        description:
+          "Sprawdź, które kodeki audio i wideo przeglądarka zgłasza jako obsługiwane przy odtwarzaniu i nagrywaniu. Porównaj MP4, WebM, H.264, HEVC, AV1 i Opus lub sprawdź typ MIME.",
+      },
+      pt: {
+        name: "Teste de codecs do navegador",
+        description:
+          "Confira quais codecs de áudio e vídeo o navegador informa que aceita para reprodução e gravação. Compare MP4, WebM, H.264, HEVC, AV1 e Opus ou teste um tipo MIME.",
+      },
+      ru: {
+        name: "Тест медиакодеков в браузере",
+        description:
+          "Проверьте заявленную браузером поддержку аудио- и видеокодеков для воспроизведения и записи. Сравните MP4, WebM, H.264, HEVC, AV1 и Opus или проверьте MIME-тип.",
+      },
+      sv: {
+        name: "Test av mediekodekar i webbläsaren",
+        description:
+          "Kontrollera vilka ljud- och videokodekar webbläsaren rapporterar för uppspelning och inspelning. Jämför MP4, WebM, H.264, HEVC, AV1 och Opus eller testa en MIME-typ.",
+      },
+      th: {
+        name: "ทดสอบการรองรับโคเดกในเบราว์เซอร์",
+        description:
+          "ตรวจสอบโคเดกเสียงและวิดีโอที่เบราว์เซอร์ระบุว่าเล่นหรือบันทึกได้ เปรียบเทียบ MP4, WebM, H.264, HEVC, AV1 และ Opus หรือตรวจสอบประเภท MIME",
+      },
+      tr: {
+        name: "Tarayıcı Medya Kodeği Testi",
+        description:
+          "Tarayıcınızın oynatma ve kayıt için hangi ses ve video kodeklerini desteklediğini kontrol edin. MP4, WebM, H.264, HEVC, AV1 ve Opus'u karşılaştırın veya bir MIME türünü denetleyin.",
+      },
+      vi: {
+        name: "Kiểm tra codec đa phương tiện trên trình duyệt",
+        description:
+          "Xem trình duyệt báo hỗ trợ những codec âm thanh và video nào khi phát hoặc ghi. So sánh MP4, WebM, H.264, HEVC, AV1 và Opus, hoặc kiểm tra một loại MIME.",
+      },
+      "zh-CN": {
+        name: "浏览器媒体编解码器检测",
+        description:
+          "查看当前浏览器能播放和录制哪些音视频格式。比较 MP4、WebM、H.264、HEVC、AV1 和 Opus，也可检查自定义 MIME 类型。",
+      },
+      "zh-TW": {
+        name: "瀏覽器媒體編解碼器支援檢測",
+        description:
+          "查看目前瀏覽器支援哪些音訊與視訊格式的播放及錄製。比較 MP4、WebM、H.264、HEVC、AV1 和 Opus，也可檢查自訂 MIME 類型。",
+      },
+    },
+    relatedGroups: ["media-inspection"],
+    relatedTools: ["media-info-viewer", "audio-recorder", "screen-recorder"],
   },
   "business-days-calculator": {
     slug: "business-days-calculator",

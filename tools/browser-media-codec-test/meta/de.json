@@ -1,0 +1,4 @@
+{
+  "name": "Browser-Codec-Test",
+  "description": "Prüfe, welche Audio- und Videocodecs dein Browser für Wiedergabe und Aufnahme meldet. Vergleiche MP4, WebM, H.264, HEVC, AV1 und Opus oder teste einen MIME-Typ."
+}

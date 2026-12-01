@@ -363,6 +363,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "video",
+    name: "Test dei codec del browser",
+    slug: "browser-media-codec-test",
+  },
+  {
     category: "time",
     name: "Calcolatore di giorni lavorativi",
     slug: "business-days-calculator",

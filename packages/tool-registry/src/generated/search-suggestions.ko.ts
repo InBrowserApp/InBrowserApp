@@ -363,6 +363,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "video",
+    name: "브라우저 미디어 코덱 지원 확인",
+    slug: "browser-media-codec-test",
+  },
+  {
     category: "time",
     name: "영업일 계산기",
     slug: "business-days-calculator",

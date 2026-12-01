@@ -1,0 +1,18 @@
+{
+  "formatGroups": "Medieformater",
+  "video": "Video",
+  "audio": "Lyd",
+  "format": "Format",
+  "playback": "Avspilling",
+  "recording": "Opptak",
+  "probably": "Trolig støttet",
+  "maybe": "Usikkert",
+  "supported": "Støttes",
+  "unsupported": "Støttes ikke",
+  "unavailable": "Utilgjengelig",
+  "checking": "Sjekker nettleserstøtte…",
+  "customTitle": "Sjekk en MIME-type",
+  "mimeType": "MIME-type",
+  "check": "Sjekk",
+  "resultNote": "Resultatene gjelder nettleseren og enheten du bruker nå."
+}

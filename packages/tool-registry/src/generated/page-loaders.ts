@@ -96,6 +96,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bpm-detector": () => import("@tool/bpm-detector/page"),
   "bpmn-to-pdf-converter": () => import("@tool/bpmn-to-pdf-converter/page"),
   "bpmn-viewer": () => import("@tool/bpmn-viewer/page"),
+  "browser-media-codec-test": () =>
+    import("@tool/browser-media-codec-test/page"),
   "business-days-calculator": () =>
     import("@tool/business-days-calculator/page"),
   "cad-measurement": () => import("@tool/cad-measurement/page"),

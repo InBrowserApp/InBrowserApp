@@ -1,0 +1,4 @@
+{
+  "name": "Test kodeków multimedialnych w przeglądarce",
+  "description": "Sprawdź, które kodeki audio i wideo przeglądarka zgłasza jako obsługiwane przy odtwarzaniu i nagrywaniu. Porównaj MP4, WebM, H.264, HEVC, AV1 i Opus lub sprawdź typ MIME."
+}

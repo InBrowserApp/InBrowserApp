@@ -1,0 +1,18 @@
+{
+  "formatGroups": "Medya biçimleri",
+  "video": "Video",
+  "audio": "Ses",
+  "format": "Biçim",
+  "playback": "Oynatma",
+  "recording": "Kayıt",
+  "probably": "Muhtemelen destekli",
+  "maybe": "Belirsiz",
+  "supported": "Destekleniyor",
+  "unsupported": "Desteklenmiyor",
+  "unavailable": "Kullanılamıyor",
+  "checking": "Tarayıcı desteği denetleniyor…",
+  "customTitle": "MIME türünü denetle",
+  "mimeType": "MIME türü",
+  "check": "Denetle",
+  "resultNote": "Sonuçlar şu an kullandığınız tarayıcı ve cihaz için geçerlidir."
+}

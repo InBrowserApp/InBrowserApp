@@ -1,0 +1,18 @@
+{
+  "formatGroups": "Format media",
+  "video": "Video",
+  "audio": "Audio",
+  "format": "Format",
+  "playback": "Main semula",
+  "recording": "Rakaman",
+  "probably": "Dijangka disokong",
+  "maybe": "Belum pasti",
+  "supported": "Disokong",
+  "unsupported": "Tidak disokong",
+  "unavailable": "Tiada semakan",
+  "checking": "Sedang menyemak sokongan pelayar…",
+  "customTitle": "Semak jenis MIME",
+  "mimeType": "Jenis MIME",
+  "check": "Semak",
+  "resultNote": "Hasil ini terpakai pada pelayar dan peranti yang sedang anda gunakan."
+}

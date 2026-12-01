@@ -1,0 +1,4 @@
+{
+  "name": "Browser Media Codec Test",
+  "description": "Check which audio and video codecs your browser reports for playback and recording. Compare MP4, WebM, H.264, HEVC, AV1, and Opus, or check a MIME type."
+}

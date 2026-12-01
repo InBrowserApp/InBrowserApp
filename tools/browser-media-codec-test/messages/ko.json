@@ -1,0 +1,18 @@
+{
+  "formatGroups": "미디어 형식",
+  "video": "비디오",
+  "audio": "오디오",
+  "format": "형식",
+  "playback": "재생",
+  "recording": "녹음·녹화",
+  "probably": "지원 가능성 높음",
+  "maybe": "불확실",
+  "supported": "지원",
+  "unsupported": "미지원",
+  "unavailable": "사용 불가",
+  "checking": "브라우저 지원 여부 확인 중…",
+  "customTitle": "사용자 지정 MIME 타입 확인",
+  "mimeType": "MIME 타입",
+  "check": "확인",
+  "resultNote": "결과는 현재 브라우저와 기기에 해당합니다."
+}

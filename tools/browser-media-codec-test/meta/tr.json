@@ -1,0 +1,4 @@
+{
+  "name": "Tarayıcı Medya Kodeği Testi",
+  "description": "Tarayıcınızın oynatma ve kayıt için hangi ses ve video kodeklerini desteklediğini kontrol edin. MP4, WebM, H.264, HEVC, AV1 ve Opus'u karşılaştırın veya bir MIME türünü denetleyin."
+}

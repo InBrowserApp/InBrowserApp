@@ -1,0 +1,18 @@
+{
+  "formatGroups": "Định dạng đa phương tiện",
+  "video": "Video",
+  "audio": "Âm thanh",
+  "format": "Định dạng",
+  "playback": "Phát",
+  "recording": "Ghi",
+  "probably": "Có lẽ hỗ trợ",
+  "maybe": "Chưa rõ",
+  "supported": "Hỗ trợ",
+  "unsupported": "Không hỗ trợ",
+  "unavailable": "Thiếu API",
+  "checking": "Đang kiểm tra trình duyệt…",
+  "customTitle": "Kiểm tra một loại MIME",
+  "mimeType": "Loại MIME",
+  "check": "Kiểm tra",
+  "resultNote": "Kết quả áp dụng cho trình duyệt và thiết bị hiện tại."
+}

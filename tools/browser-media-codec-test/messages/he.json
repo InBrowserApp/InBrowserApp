@@ -1,0 +1,18 @@
+{
+  "formatGroups": "פורמטי מדיה",
+  "video": "וידאו",
+  "audio": "שמע",
+  "format": "פורמט",
+  "playback": "ניגון",
+  "recording": "הקלטה",
+  "probably": "כנראה נתמך",
+  "maybe": "לא ודאי",
+  "supported": "נתמך",
+  "unsupported": "לא נתמך",
+  "unavailable": "לא זמין",
+  "checking": "בודק את תמיכת הדפדפן…",
+  "customTitle": "בדיקת סוג MIME",
+  "mimeType": "סוג MIME",
+  "check": "בדיקה",
+  "resultNote": "התוצאות מתייחסות לדפדפן ולמכשיר הנוכחיים."
+}

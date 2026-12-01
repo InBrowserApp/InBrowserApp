@@ -6626,6 +6626,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "browser-media-codec-test",
+    language: "ar",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "de",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "en",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "es",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "fr",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "he",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "hi",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "id",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "it",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "ja",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "ko",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "ms",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "nl",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "no",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "pl",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "pt",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "ru",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "sv",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "th",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "tr",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "vi",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "zh-CN",
+  },
+  {
+    slug: "browser-media-codec-test",
+    language: "zh-TW",
+  },
+  {
     slug: "business-days-calculator",
     language: "ar",
   },

@@ -1,0 +1,18 @@
+{
+  "formatGroups": "Medieformat",
+  "video": "Video",
+  "audio": "Ljud",
+  "format": "Format",
+  "playback": "Spela upp",
+  "recording": "Spela in",
+  "probably": "Troligt stöd",
+  "maybe": "Osäkert",
+  "supported": "Stöds",
+  "unsupported": "Stöds inte",
+  "unavailable": "Ej tillgängligt",
+  "checking": "Kontrollerar webbläsarens stöd…",
+  "customTitle": "Kontrollera en MIME-typ",
+  "mimeType": "MIME-typ",
+  "check": "Kontrollera",
+  "resultNote": "Resultaten gäller din nuvarande webbläsare och enhet."
+}
