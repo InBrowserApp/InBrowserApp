@@ -1,0 +1,4 @@
+{
+  "name": "Matriskalkylator",
+  "description": "Addera, subtrahera och multiplicera matriser. Beräkna transponat, determinant, invers, rang och reducerad trappstegsform. Klistra in rader från ett kalkylblad och kopiera exakta resultat."
+}

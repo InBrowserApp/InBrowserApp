@@ -1,6 +1,13 @@
-import { parseDecimalText } from "@workspace/localized-number"
+import {
+  abs,
+  commonDenominatorTerms,
+  formatFraction,
+  fraction,
+  gcd,
+  parseFraction,
+} from "@workspace/fraction-math"
+import type { Fraction } from "@workspace/fraction-math"
 
-type Fraction = { numerator: bigint; denominator: bigint }
 type Operation = "add" | "subtract" | "multiply" | "divide" | "simplify"
 type Step = {
   label: "rewrite" | "commonDenominator" | "reciprocal" | "combine" | "reduce"
@@ -8,103 +15,8 @@ type Step = {
 }
 
 const symbols = { add: "+", subtract: "−", multiply: "×", divide: "÷" }
-const integerPattern = /^[+-]?\d+$/
-const decimalPattern = /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/
 const decimalPlaces = 12
 const decimalScale = 10n ** BigInt(decimalPlaces)
-
-function abs(value: bigint) {
-  return value < 0n ? -value : value
-}
-
-function gcd(left: bigint, right: bigint): bigint {
-  let a = abs(left)
-  let b = abs(right)
-  while (b !== 0n) {
-    const remainder = a % b
-    a = b
-    b = remainder
-  }
-  return a
-}
-
-function fraction(numerator: bigint, denominator: bigint): Fraction {
-  return denominator < 0n
-    ? { numerator: -numerator, denominator: -denominator }
-    : { numerator, denominator }
-}
-
-function decimalText(input: string, lang: string): string | undefined {
-  if (decimalPattern.test(input)) return input
-  if (!/^[+-]?\p{Nd}*(?:[.,٫]\p{Nd}*)?$/u.test(input)) return
-  const parsed = parseDecimalText(input, lang)
-  if (parsed.kind !== "valid") return
-  if (/[.,٫]/.test(input) && !parsed.value.includes(".")) return
-  return parsed.value
-}
-
-function parseFraction(input: string, lang: string) {
-  const text = input
-    .replace(/[０-９＋－／．]/g, (character) => character.normalize("NFKC"))
-    .replaceAll(/[⁄∕]/g, "/")
-    .replaceAll("−", "-")
-    .replaceAll(/\p{Bidi_Control}/gu, "")
-    .trim()
-  if (!text) return { kind: "empty" } as const
-
-  if (!text.includes("/")) {
-    const decimal = decimalText(text, lang)
-    if (decimal === undefined) return { kind: "invalid" } as const
-    const [whole, digits = ""] = decimal.split(".")
-    const value = fraction(BigInt(whole + digits), 10n ** BigInt(digits.length))
-    return { kind: "valid", value, text } as const
-  }
-
-  const pieces = text.split("/")
-  if (pieces.length !== 2) return { kind: "invalid" } as const
-  const left = pieces[0]!.trim().split(/\s+/)
-  const denominatorText = decimalText(pieces[1]!.trim(), lang)
-  const numeratorText = decimalText(left.at(-1)!, lang)
-  if (
-    left.length > 2 ||
-    numeratorText === undefined ||
-    denominatorText === undefined ||
-    !integerPattern.test(numeratorText) ||
-    !integerPattern.test(denominatorText)
-  ) {
-    return { kind: "invalid" } as const
-  }
-
-  const denominator = BigInt(denominatorText)
-  let numerator = BigInt(numeratorText)
-  if (denominator === 0n) return { kind: "zeroDenominator" } as const
-
-  if (left.length === 2) {
-    const whole = decimalText(left[0]!, lang)
-    if (
-      whole === undefined ||
-      !integerPattern.test(whole) ||
-      /^[+-]/.test(numeratorText) ||
-      /^[+-]/.test(denominatorText) ||
-      numerator >= denominator
-    ) {
-      return { kind: "invalid" } as const
-    }
-    numerator = abs(BigInt(whole)) * denominator + numerator
-    if (whole.startsWith("-")) numerator = -numerator
-  }
-  return {
-    kind: "valid",
-    value: fraction(numerator, denominator),
-    text,
-  } as const
-}
-
-function formatFraction(value: Fraction) {
-  return value.denominator === 1n
-    ? String(value.numerator)
-    : `${value.numerator}/${value.denominator}`
-}
 
 function formatMixed({ numerator, denominator }: Fraction) {
   const whole = numerator / denominator
@@ -144,11 +56,11 @@ function calculate(
   if (operation !== "simplify") {
     const symbol = symbols[operation]
     if (operation === "add" || operation === "subtract") {
-      const common =
-        (first.denominator / gcd(first.denominator, right.denominator)) *
-        right.denominator
-      const leftNumerator = first.numerator * (common / first.denominator)
-      const rightNumerator = right.numerator * (common / right.denominator)
+      const {
+        denominator: common,
+        leftNumerator,
+        rightNumerator,
+      } = commonDenominatorTerms(first, right)
       if (common !== first.denominator || common !== right.denominator) {
         steps.push({
           label: "commonDenominator",

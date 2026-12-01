@@ -8,7 +8,7 @@
     "./page": "./index.astro"
   },
   "dependencies": {
-    "@workspace/localized-number": "workspace:*",
+    "@workspace/fraction-math": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*"
   },

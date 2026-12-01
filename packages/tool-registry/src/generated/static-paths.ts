@@ -30914,6 +30914,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "matrix-calculator",
+    language: "ar",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "de",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "en",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "es",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "fr",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "he",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "hi",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "id",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "it",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "ja",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "ko",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "ms",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "nl",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "no",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "pl",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "pt",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "ru",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "sv",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "th",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "tr",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "vi",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "matrix-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "mbox-to-eml-converter",
     language: "ar",
   },

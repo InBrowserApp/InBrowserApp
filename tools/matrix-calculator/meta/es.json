@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de matrices",
+  "description": "Suma, resta o multiplica matrices y calcula la transpuesta, el determinante, la inversa, el rango o la forma escalonada reducida. Pega filas de una hoja de cálculo y copia resultados exactos."
+}

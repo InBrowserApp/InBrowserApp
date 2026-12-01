@@ -1683,6 +1683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-toc-generator",
   },
   {
+    category: "misc",
+    name: "행렬 계산기",
+    slug: "matrix-calculator",
+  },
+  {
     category: "document",
     name: "MBOX를 EML로 변환",
     slug: "mbox-to-eml-converter",

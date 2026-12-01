@@ -421,6 +421,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "markdown-to-pdf-converter": () =>
     import("@tool/markdown-to-pdf-converter/page"),
   "markdown-toc-generator": () => import("@tool/markdown-toc-generator/page"),
+  "matrix-calculator": () => import("@tool/matrix-calculator/page"),
   "mbox-to-eml-converter": () => import("@tool/mbox-to-eml-converter/page"),
   "mbox-viewer": () => import("@tool/mbox-viewer/page"),
   "mbtiles-viewer": () => import("@tool/mbtiles-viewer/page"),
