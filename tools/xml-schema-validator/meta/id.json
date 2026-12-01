@@ -1,0 +1,4 @@
+{
+  "name": "Validator XML dengan XSD",
+  "description": "Validasi dokumen XML terhadap skema XSD 1.0 di browser. Tempel atau buka kedua file, lalu periksa kesalahan dengan nomor baris dan jalur XML."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Validateur XML avec schéma XSD",
+  "description": "Vérifiez la conformité d’un document XML à un schéma XSD 1.0 dans votre navigateur. Collez les deux contenus ou ouvrez les fichiers pour voir les erreurs avec les numéros de ligne et les chemins XML."
+}

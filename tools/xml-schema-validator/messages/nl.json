@@ -1,0 +1,23 @@
+{
+  "xml": "XML-document",
+  "xsd": "XSD-schema",
+  "pasteXml": "Plak hier je XML…",
+  "pasteXsd": "Plak hier het XSD-hoofdschema…",
+  "open": "Bestand openen",
+  "example": "Voorbeeld laden",
+  "readError": "Het bestand kon niet worden gelezen. Open een UTF-8-bestand of plak de inhoud.",
+  "dependencies": "Opgenomen of geïmporteerde schema’s",
+  "addDependencies": "XSD-bestanden toevoegen",
+  "removeDependency": "{name} verwijderen",
+  "validate": "XML valideren",
+  "validating": "Bezig met valideren…",
+  "results": "Validatieresultaten",
+  "empty": "Voeg een XML-document en een schema toe om te controleren.",
+  "valid": "Het XML-document voldoet aan het schema.",
+  "invalidXml": "Het XML-document kon niet worden ingelezen.",
+  "invalidSchema": "Het XSD-schema kon niet worden geladen.",
+  "mismatch": "Het XML-document voldoet niet aan het schema.",
+  "failed": "De validatie is gestopt. Controleer de bestanden en probeer het opnieuw.",
+  "line": "Regel {line}",
+  "position": "Regel {line}, kolom {column}"
+}

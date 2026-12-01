@@ -1,0 +1,23 @@
+{
+  "xml": "Documento XML",
+  "xsd": "Schema XSD",
+  "pasteXml": "Incolla qui l’XML…",
+  "pasteXsd": "Incolla qui l’XSD principale…",
+  "open": "Apri file",
+  "example": "Carica esempio",
+  "readError": "Impossibile leggere il file. Apri un file UTF-8 o incollane il contenuto.",
+  "dependencies": "Schemi inclusi o importati",
+  "addDependencies": "Aggiungi file XSD",
+  "removeDependency": "Rimuovi {name}",
+  "validate": "Convalida XML",
+  "validating": "Convalida in corso…",
+  "results": "Risultati della convalida",
+  "empty": "Inserisci un documento XML e uno schema da verificare.",
+  "valid": "Il documento XML è conforme allo schema.",
+  "invalidXml": "Impossibile analizzare il documento XML.",
+  "invalidSchema": "Impossibile caricare lo schema XSD.",
+  "mismatch": "Il documento XML non è conforme allo schema.",
+  "failed": "La convalida si è interrotta. Controlla i file e riprova.",
+  "line": "Riga {line}",
+  "position": "Riga {line}, colonna {column}"
+}

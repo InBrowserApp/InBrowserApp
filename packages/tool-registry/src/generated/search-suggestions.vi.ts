@@ -2889,6 +2889,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Trình xác thực XML theo XSD",
+    slug: "xml-schema-validator",
+  },
+  {
+    category: "json",
     name: "Trình chuyển XML → JSON",
     slug: "xml-to-json-converter",
   },

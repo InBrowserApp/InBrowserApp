@@ -1,0 +1,4 @@
+{
+  "name": "XML Schema Validator (XSD)",
+  "description": "Validate an XML document against an XSD 1.0 schema in your browser. Paste or open both files and inspect errors with line numbers and XML paths."
+}

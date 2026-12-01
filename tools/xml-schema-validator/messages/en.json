@@ -1,0 +1,23 @@
+{
+  "xml": "XML document",
+  "xsd": "XSD schema",
+  "pasteXml": "Paste XML here…",
+  "pasteXsd": "Paste the main XSD here…",
+  "open": "Open file",
+  "example": "Load example",
+  "readError": "Could not read this file. Open a UTF-8 file or paste its contents.",
+  "dependencies": "Included or imported schemas",
+  "addDependencies": "Add XSD files",
+  "removeDependency": "Remove {name}",
+  "validate": "Validate XML",
+  "validating": "Validating…",
+  "results": "Validation results",
+  "empty": "Provide an XML document and schema to check.",
+  "valid": "The XML matches the schema.",
+  "invalidXml": "The XML document could not be parsed.",
+  "invalidSchema": "The XSD schema could not be loaded.",
+  "mismatch": "The XML does not match the schema.",
+  "failed": "Validation stopped. Check the files and try again.",
+  "line": "Line {line}",
+  "position": "Line {line}, column {column}"
+}

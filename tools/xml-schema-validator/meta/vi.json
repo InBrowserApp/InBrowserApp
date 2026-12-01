@@ -1,0 +1,4 @@
+{
+  "name": "Trình xác thực XML theo XSD",
+  "description": "Xác thực tài liệu XML theo schema XSD 1.0 ngay trong trình duyệt. Dán hoặc mở cả hai tệp rồi xem lỗi theo số dòng và đường dẫn XML."
+}

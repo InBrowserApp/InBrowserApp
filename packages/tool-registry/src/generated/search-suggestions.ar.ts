@@ -2889,6 +2889,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "مدقّق مخططات XML ⁦(XSD)⁩",
+    slug: "xml-schema-validator",
+  },
+  {
+    category: "json",
     name: "محول XML → JSON",
     slug: "xml-to-json-converter",
   },

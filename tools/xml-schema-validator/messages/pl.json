@@ -1,0 +1,23 @@
+{
+  "xml": "Dokument XML",
+  "xsd": "Schemat XSD",
+  "pasteXml": "Wklej tutaj kod XML…",
+  "pasteXsd": "Wklej tutaj główny schemat XSD…",
+  "open": "Otwórz plik",
+  "example": "Wczytaj przykład",
+  "readError": "Nie udało się odczytać pliku. Otwórz plik w UTF-8 lub wklej jego zawartość.",
+  "dependencies": "Dołączane lub importowane schematy",
+  "addDependencies": "Dodaj pliki XSD",
+  "removeDependency": "Usuń {name}",
+  "validate": "Sprawdź XML",
+  "validating": "Sprawdzanie…",
+  "results": "Wyniki walidacji",
+  "empty": "Dodaj dokument XML i schemat, aby sprawdzić zgodność.",
+  "valid": "Dokument XML jest zgodny ze schematem.",
+  "invalidXml": "Nie udało się przeanalizować dokumentu XML.",
+  "invalidSchema": "Nie udało się wczytać schematu XSD.",
+  "mismatch": "Dokument XML jest niezgodny ze schematem.",
+  "failed": "Walidacja została przerwana. Sprawdź pliki i spróbuj ponownie.",
+  "line": "Wiersz {line}",
+  "position": "Wiersz {line}, kolumna {column}"
+}

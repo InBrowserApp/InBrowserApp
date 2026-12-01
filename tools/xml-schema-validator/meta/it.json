@@ -1,0 +1,4 @@
+{
+  "name": "Validatore XML con schema XSD",
+  "description": "Convalida un documento XML rispetto a uno schema XSD 1.0 nel browser. Incolla il contenuto o apri entrambi i file per esaminare gli errori con i numeri di riga e i percorsi XML."
+}

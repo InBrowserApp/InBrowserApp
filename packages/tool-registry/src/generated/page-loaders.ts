@@ -717,6 +717,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "xls-to-xlsx-converter": () => import("@tool/xls-to-xlsx-converter/page"),
   "xlsx-to-ods-converter": () => import("@tool/xlsx-to-ods-converter/page"),
   "xlsx-viewer": () => import("@tool/xlsx-viewer/page"),
+  "xml-schema-validator": () => import("@tool/xml-schema-validator/page"),
   "xml-to-json-converter": () => import("@tool/xml-to-json-converter/page"),
   "xxhash-xxh3-128-hash-text-or-file": () =>
     import("@tool/xxhash-xxh3-128-hash-text-or-file/page"),

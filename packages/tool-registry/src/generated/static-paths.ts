@@ -53086,6 +53086,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "xml-schema-validator",
+    language: "ar",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "de",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "en",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "es",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "fr",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "he",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "hi",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "id",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "it",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "ja",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "ko",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "ms",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "nl",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "no",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "pl",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "pt",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "ru",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "sv",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "th",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "tr",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "vi",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "zh-CN",
+  },
+  {
+    slug: "xml-schema-validator",
+    language: "zh-TW",
+  },
+  {
     slug: "xml-to-json-converter",
     language: "ar",
   },

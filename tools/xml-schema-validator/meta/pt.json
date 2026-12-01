@@ -1,0 +1,4 @@
+{
+  "name": "Validador de XML com esquema XSD",
+  "description": "Valide um documento XML com um esquema XSD 1.0 no navegador. Cole o conteúdo ou abra os dois arquivos para ver os erros com números de linha e caminhos XML."
+}

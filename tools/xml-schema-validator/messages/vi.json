@@ -1,0 +1,23 @@
+{
+  "xml": "Tài liệu XML",
+  "xsd": "Schema XSD",
+  "pasteXml": "Dán XML vào đây…",
+  "pasteXsd": "Dán XSD chính vào đây…",
+  "open": "Mở tệp",
+  "example": "Dùng ví dụ",
+  "readError": "Không đọc được tệp này. Hãy mở tệp UTF-8 hoặc dán nội dung.",
+  "dependencies": "Schema được nhúng hoặc nhập",
+  "addDependencies": "Thêm tệp XSD",
+  "removeDependency": "Xóa {name}",
+  "validate": "Xác thực XML",
+  "validating": "Đang xác thực…",
+  "results": "Kết quả xác thực",
+  "empty": "Cung cấp tài liệu XML và schema để kiểm tra.",
+  "valid": "Tài liệu XML phù hợp với schema.",
+  "invalidXml": "Không phân tích được cú pháp của tài liệu XML.",
+  "invalidSchema": "Không tải được schema XSD.",
+  "mismatch": "Tài liệu XML không đáp ứng các quy tắc của schema.",
+  "failed": "Quá trình xác thực đã dừng. Hãy kiểm tra các tệp rồi thử lại.",
+  "line": "Dòng {line}",
+  "position": "Dòng {line}, cột {column}"
+}

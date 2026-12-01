@@ -1,0 +1,23 @@
+{
+  "xml": "XML-dokument",
+  "xsd": "XSD-schema",
+  "pasteXml": "Klistra in XML här …",
+  "pasteXsd": "Klistra in huvudschemat (XSD) här …",
+  "open": "Öppna fil",
+  "example": "Läs in exempel",
+  "readError": "Det gick inte att läsa filen. Öppna en UTF-8-fil eller klistra in innehållet.",
+  "dependencies": "Inkluderade eller importerade scheman",
+  "addDependencies": "Lägg till XSD-filer",
+  "removeDependency": "Ta bort {name}",
+  "validate": "Validera XML",
+  "validating": "Validerar …",
+  "results": "Valideringsresultat",
+  "empty": "Lägg till ett XML-dokument och ett schema att kontrollera.",
+  "valid": "XML-dokumentet följer schemat.",
+  "invalidXml": "Det gick inte att tolka XML-dokumentet.",
+  "invalidSchema": "Det gick inte att läsa in XSD-schemat.",
+  "mismatch": "XML-dokumentet följer inte schemat.",
+  "failed": "Valideringen avbröts. Kontrollera filerna och försök igen.",
+  "line": "Rad {line}",
+  "position": "Rad {line}, kolumn {column}"
+}

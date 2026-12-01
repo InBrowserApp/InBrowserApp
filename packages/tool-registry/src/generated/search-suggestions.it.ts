@@ -2889,6 +2889,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Validatore XML con schema XSD",
+    slug: "xml-schema-validator",
+  },
+  {
+    category: "json",
     name: "Convertitore XML → JSON",
     slug: "xml-to-json-converter",
   },

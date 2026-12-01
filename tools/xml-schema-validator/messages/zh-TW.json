@@ -1,0 +1,23 @@
+{
+  "xml": "XML 文件",
+  "xsd": "XSD 結構描述",
+  "pasteXml": "在此貼上 XML…",
+  "pasteXsd": "在此貼上主要 XSD…",
+  "open": "開啟檔案",
+  "example": "載入範例",
+  "readError": "無法讀取此檔案。請開啟 UTF-8 檔案或貼上其內容。",
+  "dependencies": "包含或匯入的結構描述",
+  "addDependencies": "新增 XSD 檔案",
+  "removeDependency": "移除 {name}",
+  "validate": "驗證 XML",
+  "validating": "驗證中…",
+  "results": "驗證結果",
+  "empty": "請提供要檢查的 XML 文件和結構描述。",
+  "valid": "XML 符合結構描述。",
+  "invalidXml": "無法剖析 XML 文件。",
+  "invalidSchema": "無法載入 XSD 結構描述。",
+  "mismatch": "XML 不符合結構描述。",
+  "failed": "驗證已停止。請檢查檔案後再試一次。",
+  "line": "第 {line} 行",
+  "position": "第 {line} 行，第 {column} 欄"
+}

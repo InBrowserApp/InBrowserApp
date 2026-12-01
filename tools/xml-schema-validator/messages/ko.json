@@ -1,0 +1,23 @@
+{
+  "xml": "XML 문서",
+  "xsd": "XSD 스키마",
+  "pasteXml": "여기에 XML 붙여넣기…",
+  "pasteXsd": "여기에 기본 XSD 붙여넣기…",
+  "open": "파일 열기",
+  "example": "예제 불러오기",
+  "readError": "이 파일을 읽을 수 없습니다. UTF-8 파일을 열거나 내용을 붙여넣으세요.",
+  "dependencies": "포함하거나 가져온 스키마",
+  "addDependencies": "XSD 파일 추가",
+  "removeDependency": "{name} 제거",
+  "validate": "XML 유효성 검사",
+  "validating": "검사 중…",
+  "results": "검사 결과",
+  "empty": "검사할 XML 문서와 스키마를 입력하세요.",
+  "valid": "XML이 스키마에 맞습니다.",
+  "invalidXml": "XML 문서를 파싱할 수 없습니다.",
+  "invalidSchema": "XSD 스키마를 불러올 수 없습니다.",
+  "mismatch": "XML이 스키마에 맞지 않습니다.",
+  "failed": "검사가 중단되었습니다. 파일을 확인하고 다시 시도하세요.",
+  "line": "{line}번째 줄",
+  "position": "{line}번째 줄, {column}번째 열"
+}

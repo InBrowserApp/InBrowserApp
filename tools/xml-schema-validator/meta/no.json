@@ -1,0 +1,4 @@
+{
+  "name": "Valider XML mot et XSD-skjema",
+  "description": "Valider et XML-dokument mot et XSD 1.0-skjema i nettleseren. Lim inn innholdet eller åpne begge filene, og finn feil med linjenumre og XML-stier."
+}

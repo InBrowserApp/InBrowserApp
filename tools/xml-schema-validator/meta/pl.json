@@ -1,0 +1,4 @@
+{
+  "name": "Walidator XML według schematu XSD",
+  "description": "Sprawdź dokument XML względem schematu XSD 1.0 w przeglądarce. Otwórz oba pliki lub wklej ich zawartość i przejrzyj błędy z numerami wierszy i ścieżkami XML."
+}
