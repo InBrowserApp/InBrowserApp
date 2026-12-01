@@ -102,14 +102,14 @@ describe("age file operations", () => {
         credential: { kind: "keys", value: recipient },
       })
     )
-    expect(encrypted.name).toBe(`${"🚀".repeat(61)}.bin.age`)
+    expect(encrypted.name).toBe(`${"🚀".repeat(59)}.bin.age`)
     expect(new TextEncoder().encode(encrypted.name).length).toBeLessThanOrEqual(
-      255
+      244
     )
     const decrypted = await ready(produce(encrypted.blob, identity, longName))
     expect(decrypted.name).toMatch(/\.bin\.decrypted$/)
     expect(new TextEncoder().encode(decrypted.name).length).toBeLessThanOrEqual(
-      255
+      244
     )
     expect(
       Buffer.compare(new Uint8Array(await decrypted.blob.arrayBuffer()), bytes)

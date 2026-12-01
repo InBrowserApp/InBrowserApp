@@ -47,12 +47,16 @@ describe("split planning", () => {
   it("keeps long Unicode names usable after extraction and joining", () => {
     const plan = planSplit(file(`${"🚀".repeat(62)}.bin`), 3)
     const parts = [makePart(plan, 0), makePart(plan, 1)]
-    expect(plan.name).toBe(`${"🚀".repeat(59)}.bin`)
-    expect(new TextEncoder().encode(parts[0]!.name).length).toBe(255)
+    expect(plan.name).toBe(`${"🚀".repeat(56)}.bin`)
+    expect(new TextEncoder().encode(parts[0]!.name).length).toBe(243)
     expect(planJoin(parts)).toMatchObject({ kind: "ready", name: plan.name })
-    expect(planSplit(file(`name.${"a".repeat(250)}`), 3).name).toHaveLength(240)
-    expect(planSplit(file("a".repeat(255)), 3).name).toBe("a".repeat(240))
+    expect(planSplit(file(`name.${"a".repeat(250)}`), 3).name).toHaveLength(229)
+    expect(planSplit(file("a".repeat(255)), 3).name).toBe("a".repeat(229))
     expect(planSplit(file(`${".".repeat(251)}.bin`), 3).name).toBe("_.bin")
+    expect(planJoin([file(`${"a".repeat(247)}.bin.001`)])).toMatchObject({
+      kind: "ready",
+      name: `${"a".repeat(240)}.bin`,
+    })
   })
 
   it("packages numbered parts and reconstructs exactly the original file", async () => {

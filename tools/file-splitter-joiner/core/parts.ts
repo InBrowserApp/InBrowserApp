@@ -108,7 +108,7 @@ export function planJoin(files: readonly File[]): JoinPlan | undefined {
   }
   return {
     kind: "ready",
-    name: selected.name,
+    name: fitDownloadName(selected.name),
     files: ordered,
     size,
     totalKnown: selected.total !== null,

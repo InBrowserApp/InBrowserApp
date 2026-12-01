@@ -3,7 +3,8 @@ const decoder = new TextDecoder("utf-8", { ignoreBOM: true })
 
 export function fitDownloadName(name: string, reservedBytes = 0) {
   const flatName = name.replace(/[/\\]/g, "_")
-  const maxBytes = 255 - reservedBytes
+  // Chromium can append this suffix before the completed download is renamed.
+  const maxBytes = 255 - ".crdownload".length - reservedBytes
   if (encoder.encode(flatName).length <= maxBytes) return flatName
 
   const dot = flatName.lastIndexOf(".")
