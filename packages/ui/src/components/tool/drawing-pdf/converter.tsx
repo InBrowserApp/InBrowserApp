@@ -48,12 +48,16 @@ export function DrawingPdfConverter({
   const source =
     !status && result?.data.kind === "ready" ? result.data.drawing : undefined
   const drawing = useMemo(() => source && exportSvg(source), [source])
-  const error =
-    kind === "ready" && !drawing
-      ? m.empty
-      : kind && kind !== "ready" && kind !== "working"
-        ? (m[kind] ?? m.failed)
-        : undefined
+  const name = result?.file.name ?? ""
+  const stem = name.toLowerCase().endsWith(format)
+    ? name.slice(0, -format.length)
+    : name
+  let error: string | undefined
+  if (kind === "empty" || (kind === "ready" && !drawing)) {
+    error = m.empty
+  } else if (kind === "failed" || kind === "binary") {
+    error = m[kind] ?? m.failed
+  }
 
   function open(file?: File) {
     setFilename(file?.name ?? "")
@@ -63,7 +67,7 @@ export function DrawingPdfConverter({
   return (
     <div className="grid min-w-0 gap-3">
       <FileDropPicker
-        name={filename || (source && result ? result.file.name : "")}
+        name={filename || (source ? name : "")}
         accept={format}
         formats={format}
         icon={Ruler}
@@ -93,7 +97,7 @@ export function DrawingPdfConverter({
         <PlotPanel
           key={result.id}
           drawing={drawing}
-          filename={result.file.name}
+          filename={`${stem || "drawing"}.pdf`}
           messages={m}
           lang={lang}
           size={size}

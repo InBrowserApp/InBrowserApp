@@ -64,16 +64,14 @@ export function PlotPanel({
     .replace("{height}", number.format(millimeters(sheet.height)))
 
   async function save() {
+    if (status === "working") return
     const controller = new AbortController()
     active.current = controller
     setStatus("working")
     try {
       const pdf = await plotPdf(drawing, size)
       if (controller.signal.aborted) return
-      downloadBlob(
-        pdf,
-        `${filename.replace(/\.(?:dwg|dxf)$/i, "") || "drawing"}.pdf`
-      )
+      downloadBlob(pdf, filename)
       setStatus(undefined)
     } catch {
       if (!controller.signal.aborted) setStatus("failed")
@@ -91,10 +89,8 @@ export function PlotPanel({
             <img
               src={preview}
               alt={m.preview}
-              className="absolute object-contain"
+              className="absolute inset-0 m-auto object-contain"
               style={{
-                left: `${(sheet.x / sheet.width) * 100}%`,
-                top: `${(sheet.y / sheet.height) * 100}%`,
                 width: `${(sheet.artworkWidth / sheet.width) * 100}%`,
                 height: `${(sheet.artworkHeight / sheet.height) * 100}%`,
               }}
@@ -130,8 +126,8 @@ export function PlotPanel({
           </div>
           <Button
             type="button"
-            className="h-auto min-h-11 py-2 whitespace-normal"
-            disabled={status === "working"}
+            className="h-auto min-h-11 py-2 whitespace-normal aria-disabled:opacity-50"
+            aria-disabled={status === "working"}
             onClick={() => void save()}
           >
             {status === "working" ? (
