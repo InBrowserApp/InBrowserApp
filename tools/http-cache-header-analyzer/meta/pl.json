@@ -1,0 +1,4 @@
+{
+  "name": "Analizator nagłówków buforowania HTTP",
+  "description": "Wklej nagłówki odpowiedzi HTTP, aby porównać czas ważności wpisów w pamięci podręcznej przeglądarki i CDN. Sprawdź Cache-Control, Age, Expires, ETag i Vary lokalnie w przeglądarce."
+}

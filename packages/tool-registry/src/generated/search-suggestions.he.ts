@@ -974,6 +974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "מנתח כותרות מטמון HTTP",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "חיפוש קוד סטטוס HTTP",
     slug: "http-status-code-lookup",
   },

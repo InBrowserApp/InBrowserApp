@@ -1,0 +1,4 @@
+{
+  "name": "Analyse av HTTP-hoder for hurtigbufring",
+  "description": "Lim inn HTTP-svarhoder for å sammenligne levetiden i nettleserens hurtigbuffer og i et CDN. Undersøk Cache-Control, Age, Expires, ETag og Vary lokalt i nettleseren."
+}

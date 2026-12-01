@@ -974,6 +974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Penganalisis Header Cache HTTP",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "Pencarian Kode Status HTTP",
     slug: "http-status-code-lookup",
   },

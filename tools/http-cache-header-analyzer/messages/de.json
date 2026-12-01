@@ -1,0 +1,19 @@
+{
+  "input": "HTTP-Antwortheader",
+  "clear": "Leeren",
+  "example": "Beispiel ausprobieren",
+  "invalid": "Füge pro Zeile einen Antwortheader im Format Name: Wert ein.",
+  "browser": "Browser-Cache",
+  "shared": "Gemeinsamer Cache (CDN oder Proxy)",
+  "candidate": "Speicherung durch diese Header erlaubt",
+  "noStore": "Nicht speichern",
+  "revalidate": "Vor Wiederverwendung prüfen",
+  "varyAll": "Keine Wiederverwendung durch Header-Abgleich",
+  "lifetime": "Gültigkeitsdauer",
+  "unknown": "Unbestimmt",
+  "unspecified": "Keine explizite Gültigkeitsdauer",
+  "privateNote": "Nur private Caches dürfen private Antworten speichern.",
+  "malformed": "Prüfe die Werte dieser Header",
+  "headers": "Cache-Header",
+  "noHeaders": "Diese Antwort enthält keine expliziten Cache-Header."
+}

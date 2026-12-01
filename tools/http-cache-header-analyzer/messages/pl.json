@@ -1,0 +1,19 @@
+{
+  "input": "Nagłówki odpowiedzi HTTP",
+  "clear": "Wyczyść",
+  "example": "Wypróbuj przykład",
+  "invalid": "Wklej po jednym nagłówku odpowiedzi w wierszu, w formacie Nazwa: wartość.",
+  "browser": "Pamięć podręczna przeglądarki",
+  "shared": "Współdzielona pamięć podręczna (CDN lub proxy)",
+  "candidate": "Nagłówki zezwalają na przechowywanie",
+  "noStore": "Nie przechowuj",
+  "revalidate": "Sprawdź przed ponownym użyciem",
+  "varyAll": "Dopasowanie nagłówków nie pozwala na ponowne użycie",
+  "lifetime": "Czas zachowania świeżości",
+  "unknown": "Nie można ustalić",
+  "unspecified": "Brak jawnie określonego czasu",
+  "privateNote": "Prywatne odpowiedzi trafiają do pamięci podręcznej poszczególnych użytkowników.",
+  "malformed": "Sprawdź wartości tych nagłówków",
+  "headers": "Nagłówki buforowania",
+  "noHeaders": "W tej odpowiedzi brak jawnych nagłówków buforowania."
+}

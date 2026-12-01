@@ -974,6 +974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Analyse av HTTP-hoder for hurtigbufring",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "HTTP Statuskodesok",
     slug: "http-status-code-lookup",
   },

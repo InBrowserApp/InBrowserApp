@@ -1,0 +1,4 @@
+{
+  "name": "Trình phân tích tiêu đề bộ nhớ đệm HTTP",
+  "description": "Dán tiêu đề phản hồi HTTP để so sánh thời hạn bộ nhớ đệm của trình duyệt và CDN. Kiểm tra Cache-Control, Age, Expires, ETag và Vary ngay trong trình duyệt."
+}

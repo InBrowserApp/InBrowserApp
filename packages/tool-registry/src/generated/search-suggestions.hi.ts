@@ -974,6 +974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "HTTP कैश हेडर विश्लेषक",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "HTTP स्थिति कोड खोज",
     slug: "http-status-code-lookup",
   },

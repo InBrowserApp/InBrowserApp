@@ -1,0 +1,4 @@
+{
+  "name": "HTTP 快取標頭分析器",
+  "description": "貼上 HTTP 回應標頭，比較瀏覽器和 CDN 的快取有效期。在瀏覽器本機檢視 Cache-Control、Age、Expires、ETag 和 Vary。"
+}

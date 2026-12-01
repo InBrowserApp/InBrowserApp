@@ -1,0 +1,19 @@
+{
+  "input": "HTTP response headers",
+  "clear": "Clear",
+  "example": "Try example",
+  "invalid": "Paste response headers in Name: value format, one per line.",
+  "browser": "Browser cache",
+  "shared": "Shared cache (CDN or proxy)",
+  "candidate": "Storage allowed by these headers",
+  "noStore": "Do not store",
+  "revalidate": "Check before reuse",
+  "varyAll": "No reuse by header matching",
+  "lifetime": "Freshness lifetime",
+  "unknown": "Indeterminate",
+  "unspecified": "No explicit lifetime",
+  "privateNote": "Private responses are for individual caches.",
+  "malformed": "Check the values of these headers",
+  "headers": "Cache-related headers",
+  "noHeaders": "This response has no explicit caching headers."
+}

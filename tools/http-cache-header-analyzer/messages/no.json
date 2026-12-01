@@ -1,0 +1,19 @@
+{
+  "input": "HTTP-svarhoder",
+  "clear": "Tøm",
+  "example": "Prøv et eksempel",
+  "invalid": "Lim inn ett svarhode per linje i formatet Navn: verdi.",
+  "browser": "Nettleserens hurtigbuffer",
+  "shared": "Delt hurtigbuffer (CDN eller proxy)",
+  "candidate": "Hodene tillater lagring",
+  "noStore": "Ikke lagre",
+  "revalidate": "Kontroller før gjenbruk",
+  "varyAll": "Ingen gjenbruk ved samsvar mellom hoder",
+  "lifetime": "Gyldighetstid",
+  "unknown": "Kan ikke fastslås",
+  "unspecified": "Ingen uttrykkelig gyldighetstid",
+  "privateNote": "Private svar kan lagres i brukerens egen hurtigbuffer.",
+  "malformed": "Kontroller verdiene i disse hodene",
+  "headers": "Hoder for hurtigbufring",
+  "noHeaders": "Svaret har ingen uttrykkelige hoder for hurtigbufring."
+}

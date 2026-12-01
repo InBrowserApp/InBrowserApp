@@ -1,0 +1,4 @@
+{
+  "name": "HTTP-Cache-Header-Analyse",
+  "description": "Füge HTTP-Antwortheader ein und vergleiche die Gültigkeitsdauer im Browser- und CDN-Cache. Prüfe Cache-Control, Age, Expires, ETag und Vary lokal im Browser."
+}

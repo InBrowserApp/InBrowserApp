@@ -1,0 +1,19 @@
+{
+  "input": "HTTP 响应标头",
+  "clear": "清除",
+  "example": "试用示例",
+  "invalid": "请按“名称: 值”的格式粘贴响应标头，每行一个。",
+  "browser": "浏览器缓存",
+  "shared": "共享缓存（CDN 或代理）",
+  "candidate": "这些标头允许存储",
+  "noStore": "不存储",
+  "revalidate": "重用前检查",
+  "varyAll": "无法通过标头匹配重用",
+  "lifetime": "新鲜度有效期",
+  "unknown": "无法确定",
+  "unspecified": "未指定明确的有效期",
+  "privateNote": "私有响应仅供个人缓存使用。",
+  "malformed": "请检查这些标头的值",
+  "headers": "缓存相关标头",
+  "noHeaders": "此响应没有明确的缓存标头。"
+}

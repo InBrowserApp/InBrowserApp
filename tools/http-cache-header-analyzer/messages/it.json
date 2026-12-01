@@ -1,0 +1,19 @@
+{
+  "input": "Intestazioni di risposta HTTP",
+  "clear": "Cancella",
+  "example": "Prova un esempio",
+  "invalid": "Incolla un’intestazione di risposta per riga nel formato Nome: valore.",
+  "browser": "Cache del browser",
+  "shared": "Cache condivisa (CDN o proxy)",
+  "candidate": "Le intestazioni consentono il salvataggio",
+  "noStore": "Non salvare in cache",
+  "revalidate": "Verifica prima del riutilizzo",
+  "varyAll": "Nessun riutilizzo in base alle intestazioni",
+  "lifetime": "Durata di validità",
+  "unknown": "Indeterminata",
+  "unspecified": "Nessuna durata di validità esplicita",
+  "privateNote": "Solo le cache individuali possono salvare le risposte private.",
+  "malformed": "Controlla i valori di queste intestazioni",
+  "headers": "Intestazioni della cache",
+  "noHeaders": "Questa risposta non contiene intestazioni esplicite per la cache."
+}

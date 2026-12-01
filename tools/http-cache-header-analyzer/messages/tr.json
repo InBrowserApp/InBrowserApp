@@ -1,0 +1,19 @@
+{
+  "input": "HTTP yanıt üstbilgileri",
+  "clear": "Temizle",
+  "example": "Örneği dene",
+  "invalid": "Yanıt üstbilgilerini her satıra bir tane gelecek şekilde Ad: değer biçiminde yapıştırın.",
+  "browser": "Tarayıcı önbelleği",
+  "shared": "Paylaşılan önbellek (CDN veya proxy)",
+  "candidate": "Üstbilgiler saklamaya izin veriyor",
+  "noStore": "Saklanmamalı",
+  "revalidate": "Yeniden kullanmadan önce doğrula",
+  "varyAll": "Üstbilgi eşleşmesiyle yeniden kullanılamaz",
+  "lifetime": "Tazelik süresi",
+  "unknown": "Belirlenemedi",
+  "unspecified": "Süre açıkça belirtilmemiş",
+  "privateNote": "Özel yanıtlar kişiye ait önbelleklerde saklanabilir.",
+  "malformed": "Bu üstbilgilerin değerlerini kontrol edin",
+  "headers": "Önbellekle ilgili üstbilgiler",
+  "noHeaders": "Bu yanıtta açık önbellekleme üstbilgisi bulunmuyor."
+}

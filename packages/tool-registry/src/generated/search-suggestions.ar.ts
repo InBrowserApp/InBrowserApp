@@ -974,6 +974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "محلّل ترويسات التخزين المؤقت في HTTP",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "البحث عن رموز حالة HTTP",
     slug: "http-status-code-lookup",
   },

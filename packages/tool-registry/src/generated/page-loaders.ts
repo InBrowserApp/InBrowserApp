@@ -245,6 +245,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/html-to-markdown-converter/page"),
   "html-to-pdf-converter": () => import("@tool/html-to-pdf-converter/page"),
   "html-viewer": () => import("@tool/html-viewer/page"),
+  "http-cache-header-analyzer": () =>
+    import("@tool/http-cache-header-analyzer/page"),
   "http-status-code-lookup": () => import("@tool/http-status-code-lookup/page"),
   "hwp-to-pdf-converter": () => import("@tool/hwp-to-pdf-converter/page"),
   "hwp-viewer": () => import("@tool/hwp-viewer/page"),

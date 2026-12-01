@@ -1,0 +1,19 @@
+{
+  "input": "En-têtes de réponse HTTP",
+  "clear": "Effacer",
+  "example": "Essayer un exemple",
+  "invalid": "Collez un en-tête de réponse par ligne au format Nom: valeur.",
+  "browser": "Cache du navigateur",
+  "shared": "Cache partagé (CDN ou proxy)",
+  "candidate": "Stockage autorisé par ces en-têtes",
+  "noStore": "Ne pas stocker",
+  "revalidate": "Vérifier avant réutilisation",
+  "varyAll": "Aucune réutilisation par correspondance d’en-têtes",
+  "lifetime": "Durée de fraîcheur",
+  "unknown": "Indéterminée",
+  "unspecified": "Aucune durée explicite",
+  "privateNote": "Seuls les caches individuels peuvent stocker les réponses privées.",
+  "malformed": "Vérifiez les valeurs de ces en-têtes",
+  "headers": "En-têtes de cache",
+  "noHeaders": "Cette réponse ne contient aucun en-tête de cache explicite."
+}

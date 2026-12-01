@@ -1,0 +1,19 @@
+{
+  "input": "HTTP 응답 헤더",
+  "clear": "지우기",
+  "example": "예제 사용",
+  "invalid": "응답 헤더를 한 줄에 하나씩 이름: 값 형식으로 붙여 넣으세요.",
+  "browser": "브라우저 캐시",
+  "shared": "공유 캐시(CDN 또는 프록시)",
+  "candidate": "이 헤더에서 저장 허용",
+  "noStore": "저장하지 않음",
+  "revalidate": "재사용 전 확인",
+  "varyAll": "헤더 일치로 재사용할 수 없음",
+  "lifetime": "신선도 유지 기간",
+  "unknown": "판별 불가",
+  "unspecified": "명시된 유효 기간 없음",
+  "privateNote": "비공개 응답은 개인 캐시용입니다.",
+  "malformed": "이 헤더의 값을 확인하세요",
+  "headers": "캐시 관련 헤더",
+  "noHeaders": "이 응답에는 명시적인 캐시 헤더가 없습니다."
+}

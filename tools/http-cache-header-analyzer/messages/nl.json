@@ -1,0 +1,19 @@
+{
+  "input": "HTTP-responsheaders",
+  "clear": "Wissen",
+  "example": "Voorbeeld proberen",
+  "invalid": "Plak één responsheader per regel in de notatie Naam: waarde.",
+  "browser": "Browsercache",
+  "shared": "Gedeelde cache (CDN of proxy)",
+  "candidate": "Deze headers staan opslag toe",
+  "noStore": "Niet opslaan",
+  "revalidate": "Controleren vóór hergebruik",
+  "varyAll": "Geen hergebruik op basis van overeenkomstige headers",
+  "lifetime": "Geldigheidsduur",
+  "unknown": "Niet te bepalen",
+  "unspecified": "Geen expliciete geldigheidsduur",
+  "privateNote": "Privéresponsen zijn bestemd voor individuele caches.",
+  "malformed": "Controleer de waarden van deze headers",
+  "headers": "Cacheheaders",
+  "noHeaders": "Deze respons bevat geen expliciete cacheheaders."
+}

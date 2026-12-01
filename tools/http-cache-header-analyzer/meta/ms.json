@@ -1,0 +1,4 @@
+{
+  "name": "Penganalisis Pengepala Cache HTTP",
+  "description": "Tampal pengepala respons HTTP untuk membandingkan tempoh sah cache pelayar dan CDN. Semak Cache-Control, Age, Expires, ETag dan Vary terus dalam pelayar anda."
+}

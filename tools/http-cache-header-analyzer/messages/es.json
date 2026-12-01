@@ -1,0 +1,19 @@
+{
+  "input": "Encabezados de respuesta HTTP",
+  "clear": "Borrar",
+  "example": "Probar un ejemplo",
+  "invalid": "Pega un encabezado de respuesta por línea con el formato Nombre: valor.",
+  "browser": "Caché del navegador",
+  "shared": "Caché compartida (CDN o proxy)",
+  "candidate": "Los encabezados permiten almacenar",
+  "noStore": "No almacenar",
+  "revalidate": "Validar antes de reutilizar",
+  "varyAll": "Sin reutilización por coincidencia de encabezados",
+  "lifetime": "Tiempo de validez",
+  "unknown": "Indeterminado",
+  "unspecified": "Sin tiempo de validez explícito",
+  "privateNote": "Las respuestas privadas solo se pueden almacenar en cachés individuales.",
+  "malformed": "Revisa los valores de estos encabezados",
+  "headers": "Encabezados de caché",
+  "noHeaders": "Esta respuesta no incluye encabezados explícitos de caché."
+}

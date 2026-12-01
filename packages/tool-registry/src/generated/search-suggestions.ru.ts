@@ -974,6 +974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Анализатор заголовков кэширования HTTP",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "Поиск HTTP Кодов Состояния",
     slug: "http-status-code-lookup",
   },

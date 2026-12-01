@@ -1,0 +1,4 @@
+{
+  "name": "Analisador de cabeçalhos de cache HTTP",
+  "description": "Cole os cabeçalhos de resposta HTTP para comparar a validade no cache do navegador e da CDN. Confira Cache-Control, Age, Expires, ETag e Vary no próprio navegador."
+}

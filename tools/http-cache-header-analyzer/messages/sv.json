@@ -1,0 +1,19 @@
+{
+  "input": "HTTP-svarshuvuden",
+  "clear": "Rensa",
+  "example": "Prova ett exempel",
+  "invalid": "Klistra in ett svarshuvud per rad i formatet Namn: värde.",
+  "browser": "Webbläsarens cache",
+  "shared": "Delad cache (CDN eller proxy)",
+  "candidate": "Huvudena tillåter lagring",
+  "noStore": "Lagra inte",
+  "revalidate": "Kontrollera före återanvändning",
+  "varyAll": "Ingen återanvändning genom huvudmatchning",
+  "lifetime": "Giltighetstid",
+  "unknown": "Går inte att fastställa",
+  "unspecified": "Ingen uttrycklig giltighetstid",
+  "privateNote": "Privata svar får lagras i användarens egen cache.",
+  "malformed": "Kontrollera värdena i de här huvudena",
+  "headers": "Cacherelaterade huvuden",
+  "noHeaders": "Svaret har inga uttryckliga cachehuvuden."
+}

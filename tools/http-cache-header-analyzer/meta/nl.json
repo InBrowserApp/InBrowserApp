@@ -1,0 +1,4 @@
+{
+  "name": "Analyse van HTTP-cacheheaders",
+  "description": "Plak HTTP-responsheaders om de cacheduur van browsers en CDN’s te vergelijken. Bekijk Cache-Control, Age, Expires, ETag en Vary lokaal in je browser."
+}

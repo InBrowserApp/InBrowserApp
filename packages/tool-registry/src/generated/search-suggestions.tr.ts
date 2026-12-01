@@ -974,6 +974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "HTTP Önbellek Üstbilgisi Analizörü",
+    slug: "http-cache-header-analyzer",
+  },
+  {
+    category: "network",
     name: "HTTP Durum Kodu Arama",
     slug: "http-status-code-lookup",
   },

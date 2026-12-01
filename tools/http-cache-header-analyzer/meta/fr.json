@@ -1,0 +1,4 @@
+{
+  "name": "Analyseur d’en-têtes de cache HTTP",
+  "description": "Collez des en-têtes de réponse HTTP pour comparer la durée de fraîcheur dans le cache du navigateur et celui du CDN. Examinez Cache-Control, Age, Expires, ETag et Vary directement dans votre navigateur."
+}

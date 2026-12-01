@@ -1,0 +1,19 @@
+{
+  "input": "Pengepala respons HTTP",
+  "clear": "Kosongkan",
+  "example": "Cuba contoh",
+  "invalid": "Tampal pengepala respons dalam format Nama: nilai, satu pengepala setiap baris.",
+  "browser": "Cache pelayar",
+  "shared": "Cache kongsi (CDN atau proksi)",
+  "candidate": "Pengepala ini membenarkan penyimpanan",
+  "noStore": "Jangan simpan",
+  "revalidate": "Semak sebelum guna semula",
+  "varyAll": "Padanan pengepala tidak membolehkan guna semula",
+  "lifetime": "Tempoh sah cache",
+  "unknown": "Tidak dapat ditentukan",
+  "unspecified": "Tempoh sah tidak dinyatakan",
+  "privateNote": "Respons peribadi hanya boleh disimpan dalam cache pengguna sendiri.",
+  "malformed": "Semak nilai pengepala berikut",
+  "headers": "Pengepala berkaitan cache",
+  "noHeaders": "Respons ini tidak mengandungi pengepala yang menetapkan dasar cache."
+}
