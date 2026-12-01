@@ -113,4 +113,10 @@ describe("fraction calculations", () => {
       "≈ 0.000000000002"
     )
   })
+
+  it("localizes decimals beyond the floating point magnitude range", () => {
+    const digits = "9".repeat(310)
+    expect(formatDecimal(read(digits), "en")).toBe(digits)
+    expect(formatDecimal(read(`-${digits}.125`), "de")).toBe(`-${digits},125`)
+  })
 })

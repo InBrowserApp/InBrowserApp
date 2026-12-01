@@ -15,7 +15,7 @@ import {
   symbols,
 } from "./core/fractions"
 
-import type { Operation, Step } from "./core/fractions"
+import type { Operation } from "./core/fractions"
 import type englishMessages from "./messages/en.json"
 
 export type Messages = typeof englishMessages
@@ -48,35 +48,35 @@ export default function FractionCalculator({
     second.kind === "valid" &&
     second.value.numerator === 0n
 
-  const calculation =
-    first.kind !== "valid"
-      ? null
-      : unary
-        ? calculate(first.value, operation)
-        : second.kind === "valid" && !divideByZero
-          ? calculate(first.value, operation, second.value)
-          : null
-
-  const steps: Step[] = []
-  if (calculation && first.kind === "valid") {
+  function getCalculation() {
+    if (first.kind !== "valid") return null
     const left = formatFraction(first.value)
     if (operation === "simplify") {
+      const calculation = calculate(first.value, operation)
       if (first.text !== left) {
-        steps.push({ label: "rewrite", equation: `${first.text} = ${left}` })
-      }
-    } else if (second.kind === "valid") {
-      const right = formatFraction(second.value)
-      const symbol = symbols[operation]
-      if (first.text !== left || second.text !== right) {
-        steps.push({
+        calculation.steps.unshift({
           label: "rewrite",
-          equation: `(${first.text}) ${symbol} (${second.text}) = (${left}) ${symbol} (${right})`,
+          equation: `${first.text} = ${left}`,
         })
       }
+      return calculation
     }
-    steps.push(...calculation.steps)
+
+    if (second.kind !== "valid" || divideByZero) return null
+    const calculation = calculate(first.value, operation, second.value)
+    const right = formatFraction(second.value)
+    if (first.text !== left || second.text !== right) {
+      const symbol = symbols[operation]
+      calculation.steps.unshift({
+        label: "rewrite",
+        equation: `(${first.text}) ${symbol} (${second.text}) = (${left}) ${symbol} (${right})`,
+      })
+    }
+    return calculation
   }
 
+  const calculation = getCalculation()
+  const steps = calculation?.steps ?? []
   const exact = calculation ? formatFraction(calculation.result) : ""
   const mixed = calculation ? formatMixed(calculation.result) : null
   const fields = [
@@ -136,6 +136,9 @@ export default function FractionCalculator({
                   aria-invalid={error ? true : undefined}
                   aria-describedby={
                     error ? fieldId + "-error" : id + "-formats"
+                  }
+                  onFocus={() =>
+                    setTouched((previous) => ({ ...previous, [key]: false }))
                   }
                   onBlur={() =>
                     setTouched((previous) => ({ ...previous, [key]: true }))

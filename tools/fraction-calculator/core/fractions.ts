@@ -34,11 +34,6 @@ function fraction(numerator: bigint, denominator: bigint): Fraction {
     : { numerator, denominator }
 }
 
-function simplify({ numerator, denominator }: Fraction): Fraction {
-  const divisor = gcd(numerator, denominator)
-  return { numerator: numerator / divisor, denominator: denominator / divisor }
-}
-
 function decimalText(input: string, lang: string): string | undefined {
   if (decimalPattern.test(input)) return input
   if (!/^[+-]?\p{Nd}*(?:[.,٫]\p{Nd}*)?$/u.test(input)) return
@@ -120,60 +115,53 @@ function formatMixed({ numerator, denominator }: Fraction) {
 function formatDecimal({ numerator, denominator }: Fraction, lang: string) {
   const scaled = abs(numerator) * decimalScale
   const units = (scaled + denominator / 2n) / denominator
-  const digits = String(units).padStart(decimalPlaces + 1, "0")
-  const sign = numerator < 0n && units > 0n ? "-" : ""
-  const text = `${sign}${digits.slice(0, -decimalPlaces)}.${digits.slice(-decimalPlaces)}`
+  const whole = units / decimalScale
+  const tail = Number(units % decimalScale) / Number(decimalScale)
+  const signedWhole =
+    numerator < 0n && units > 0n ? (whole === 0n ? -0 : -whole) : whole
   const formatter = new Intl.NumberFormat(lang, {
     maximumFractionDigits: decimalPlaces,
     useGrouping: false,
   })
-  // Intl accepts a decimal string and preserves its precision, including for large integers.
-  const formatted = (formatter.format as (value: string) => string)(text)
+  const fractionalText = formatter
+    .formatToParts(tail)
+    .filter(({ type }) => type === "decimal" || type === "fraction")
+    .map(({ value }) => value)
+    .join("")
+  const formatted = formatter.format(signedWhole) + fractionalText
   return scaled % denominator === 0n ? formatted : `≈ ${formatted}`
 }
 
 function calculate(
   first: Fraction,
-  operation: "simplify"
-): {
-  result: Fraction
-  steps: Step[]
-}
-function calculate(
-  first: Fraction,
-  operation: Exclude<Operation, "simplify">,
-  second: Fraction
-): {
-  result: Fraction
-  steps: Step[]
-}
-function calculate(first: Fraction, operation: Operation, second?: Fraction) {
+  ...[operation, right]:
+    | [operation: "simplify"]
+    | [operation: Exclude<Operation, "simplify">, right: Fraction]
+) {
   const steps: Step[] = []
   let raw = first
 
   if (operation !== "simplify") {
-    const right = second!
     const symbol = symbols[operation]
-    let leftNumerator = first.numerator
-    let rightNumerator = right.numerator
     if (operation === "add" || operation === "subtract") {
       const common =
         (first.denominator / gcd(first.denominator, right.denominator)) *
         right.denominator
-      leftNumerator *= common / first.denominator
-      rightNumerator *= common / right.denominator
+      const leftNumerator = first.numerator * (common / first.denominator)
+      const rightNumerator = right.numerator * (common / right.denominator)
       if (common !== first.denominator || common !== right.denominator) {
         steps.push({
           label: "commonDenominator",
           equation: `${leftNumerator}/${common} ${symbol} ${rightNumerator}/${common}`,
         })
       }
-      raw = fraction(
-        operation === "add"
-          ? leftNumerator + rightNumerator
-          : leftNumerator - rightNumerator,
-        common
-      )
+      raw = {
+        numerator:
+          operation === "add"
+            ? leftNumerator + rightNumerator
+            : leftNumerator - rightNumerator,
+        denominator: common,
+      }
       steps.push({
         label: "combine",
         equation: `(${leftNumerator} ${symbol} ${rightNumerator})/${common} = ${formatFraction(raw)}`,
@@ -189,10 +177,10 @@ function calculate(first: Fraction, operation: Operation, second?: Fraction) {
           equation: `${formatFraction(first)} × ${formatFraction(factor)}`,
         })
       }
-      raw = fraction(
-        first.numerator * factor.numerator,
-        first.denominator * factor.denominator
-      )
+      raw = {
+        numerator: first.numerator * factor.numerator,
+        denominator: first.denominator * factor.denominator,
+      }
       steps.push({
         label: "combine",
         equation: `(${first.numerator} × ${factor.numerator})/(${first.denominator} × ${factor.denominator}) = ${formatFraction(raw)}`,
@@ -200,9 +188,12 @@ function calculate(first: Fraction, operation: Operation, second?: Fraction) {
     }
   }
 
-  const result = simplify(raw)
-  if (result.denominator !== raw.denominator) {
-    const divisor = gcd(raw.numerator, raw.denominator)
+  const divisor = gcd(raw.numerator, raw.denominator)
+  const result = {
+    numerator: raw.numerator / divisor,
+    denominator: raw.denominator / divisor,
+  }
+  if (divisor > 1n) {
     steps.push({
       label: "reduce",
       equation: `(${raw.numerator} ÷ ${divisor})/(${raw.denominator} ÷ ${divisor}) = ${formatFraction(result)}`,
@@ -219,4 +210,4 @@ export {
   parseFraction,
   symbols,
 }
-export type { Operation, Step }
+export type { Operation }
