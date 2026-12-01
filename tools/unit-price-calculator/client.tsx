@@ -149,9 +149,11 @@ function UnitPriceCalculator({
     galUk: messages.galUk,
     item: messages.item,
   }
-  const prepared = offers.map((offer) =>
-    readOffer(offer, category, lang, messages)
-  )
+  const perUnit = messages.perUnit.replace("{unit}", labels[basis])
+  const prepared = offers.map((draft) => ({
+    draft,
+    ...readOffer(draft, category, lang, messages),
+  }))
   const results = compareOffers(
     prepared.map(({ values }) => values),
     basis
@@ -232,7 +234,7 @@ function UnitPriceCalculator({
       </div>
 
       <div className="grid items-start gap-4 md:grid-cols-2">
-        {offers.map((draft, index) => {
+        {prepared.map(({ draft, errors }, index) => {
           const number = integers.format(index + 1)
           const result = results[index]
           return (
@@ -243,10 +245,10 @@ function UnitPriceCalculator({
               messages={messages}
               name={messages.offer.replace("{number}", number)}
               labels={labels}
-              errors={prepared[index]!.errors}
+              errors={errors}
               amountRef={draft.id === addedId ? newOfferPrice : undefined}
               price={result ? formatUnitPrice(result.price, lang) : undefined}
-              perUnit={messages.perUnit.replace("{unit}", labels[basis])}
+              perUnit={perUnit}
               winner={
                 result?.lowest
                   ? tied

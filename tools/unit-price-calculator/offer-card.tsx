@@ -81,64 +81,73 @@ function OfferCard({
           </Button>
         )}
       </div>
-      <div className="grid grid-cols-2 items-start gap-3">
+      <div className="grid grid-cols-2 gap-x-3 gap-y-2">
         {fields.map(({ key, label }) => {
           const fieldId = id + "-" + key
           const error = errors[key]
           const showUnit = key === "size" && category !== "count"
           return (
-            <div key={key} className="grid min-w-0 gap-2 last:col-span-2">
+            <div
+              key={key}
+              className="row-span-2 grid min-w-0 grid-rows-subgrid last:col-span-2"
+            >
               <Label className="leading-snug" htmlFor={fieldId}>
                 {label}
               </Label>
-              <div
-                className={
-                  showUnit
-                    ? category === "volume"
-                      ? "grid gap-2 min-[420px]:grid-cols-[minmax(6rem,1fr)_minmax(0,auto)]"
-                      : "grid grid-cols-[minmax(0,1fr)_auto] gap-2"
-                    : undefined
-                }
-              >
-                <Input
-                  ref={key === "price" ? amountRef : undefined}
-                  id={fieldId}
-                  className="h-11"
-                  inputMode={
-                    key === "packs" || (key === "size" && category === "count")
-                      ? "numeric"
-                      : "decimal"
+              <div className="grid content-start gap-2">
+                <div
+                  className={
+                    showUnit
+                      ? category === "volume"
+                        ? "grid gap-2 min-[420px]:grid-cols-[minmax(6rem,1fr)_minmax(0,auto)]"
+                        : "grid grid-cols-[minmax(0,1fr)_auto] gap-2"
+                      : undefined
                   }
-                  dir="ltr"
-                  value={draft[key]}
-                  onChange={(event) =>
-                    onChange({ [key]: event.currentTarget.value })
-                  }
-                  aria-invalid={error ? true : undefined}
-                  aria-describedby={error ? fieldId + "-error" : undefined}
-                />
-                {showUnit && (
-                  <select
-                    className={selectClass}
-                    aria-label={messages.quantityUnit}
-                    value={draft.unit}
-                    onChange={(event) =>
-                      onChange({ unit: event.currentTarget.value as Unit })
+                >
+                  <Input
+                    ref={key === "price" ? amountRef : undefined}
+                    id={fieldId}
+                    className="h-11"
+                    inputMode={
+                      key === "packs" ||
+                      (key === "size" && category === "count")
+                        ? "numeric"
+                        : "decimal"
                     }
+                    dir="ltr"
+                    value={draft[key]}
+                    onChange={(event) =>
+                      onChange({ [key]: event.currentTarget.value })
+                    }
+                    aria-invalid={error ? true : undefined}
+                    aria-describedby={error ? fieldId + "-error" : undefined}
+                  />
+                  {showUnit && (
+                    <select
+                      className={selectClass}
+                      aria-label={messages.quantityUnit}
+                      value={draft.unit}
+                      onChange={(event) =>
+                        onChange({ unit: event.currentTarget.value as Unit })
+                      }
+                    >
+                      {categoryUnits[category].input.map((unit) => (
+                        <option value={unit} key={unit}>
+                          {labels[unit]}
+                        </option>
+                      ))}
+                    </select>
+                  )}
+                </div>
+                {error && (
+                  <p
+                    className="text-sm text-destructive"
+                    id={fieldId + "-error"}
                   >
-                    {categoryUnits[category].input.map((unit) => (
-                      <option value={unit} key={unit}>
-                        {labels[unit]}
-                      </option>
-                    ))}
-                  </select>
+                    {error}
+                  </p>
                 )}
               </div>
-              {error && (
-                <p className="text-sm text-destructive" id={fieldId + "-error"}>
-                  {error}
-                </p>
-              )}
             </div>
           )
         })}

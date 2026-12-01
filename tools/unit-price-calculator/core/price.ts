@@ -64,16 +64,18 @@ export function compareOffers(
       }
   )
   const complete = normalized.filter((value) => value !== null)
-  const lowest = complete.reduce<PriceFraction | null>(
-    (best, offer) => (!best || compare(offer, best) < 0 ? offer : best),
-    null
-  )
+  const lowest =
+    complete.length > 1
+      ? complete.reduce((best, offer) =>
+          compare(offer, best) < 0 ? offer : best
+        )
+      : null
 
   return normalized.map(
     (offer) =>
       offer && {
         price: offer.price.times(factors[basis]).div(offer.quantity),
-        lowest: complete.length > 1 && compare(offer, lowest!) === 0,
+        lowest: lowest !== null && compare(offer, lowest) === 0,
       }
   )
 }
