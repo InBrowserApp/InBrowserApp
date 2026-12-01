@@ -1,0 +1,17 @@
+{
+  "toLunar": "Dương lịch sang âm lịch",
+  "toGregorian": "Âm lịch sang dương lịch",
+  "gregorianDate": "Ngày dương lịch",
+  "lunarDate": "Ngày âm lịch Trung Quốc",
+  "today": "Hôm nay",
+  "year": "Năm âm lịch",
+  "month": "Tháng âm lịch",
+  "day": "Ngày âm lịch",
+  "monthNumber": "Tháng {month}",
+  "leapMonth": "Tháng {month} nhuận",
+  "lunarDateTemplate": "Ngày {day}, {month}, năm {year}",
+  "gregorianRange": "Phạm vi ngày: từ {start} đến {end}.",
+  "yearRange": "Nhập năm từ {start} đến {end}.",
+  "copy": "Sao chép ngày",
+  "copied": "Đã sao chép"
+}

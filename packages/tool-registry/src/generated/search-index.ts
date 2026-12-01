@@ -10313,6 +10313,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "chinese-lunar-calendar-converter",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "Chinese lunar calendar",
+      "Gregorian date",
+      "lunisolar",
+      "leap month",
+      "lunar birthday",
+      "农历",
+      "農曆",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل التقويم القمري الصيني",
+        description:
+          "حوّل التواريخ بين التقويم الميلادي والتقويم القمري الصيني. ابحث عن أعياد الميلاد القمرية ورأس السنة الصينية وتواريخ الأشهر الكبيسة للسنوات القمرية من 1900 إلى 2100.",
+      },
+      de: {
+        name: "Umrechner für den chinesischen Mondkalender",
+        description:
+          "Rechne gregorianische Daten in chinesische Monddaten um und umgekehrt. Finde Geburtstage, chinesische Neujahrstage und Daten in Schaltmonaten für die Mondjahre 1900 bis 2100.",
+      },
+      en: {
+        name: "Chinese Lunar Calendar Converter",
+        description:
+          "Convert Gregorian dates to Chinese lunar dates and back. Look up lunar birthdays, Lunar New Year, and leap-month dates from lunar years 1900 to 2100.",
+      },
+      es: {
+        name: "Conversor del calendario lunar chino",
+        description:
+          "Convierte fechas del calendario gregoriano al lunar chino y viceversa. Consulta cumpleaños lunares, el Año Nuevo chino y las fechas de meses intercalares en los años lunares de 1900 a 2100.",
+      },
+      fr: {
+        name: "Convertisseur de calendrier lunaire chinois",
+        description:
+          "Convertissez les dates grégoriennes en dates lunaires chinoises et inversement. Retrouvez les anniversaires lunaires, le Nouvel An chinois et les dates des mois intercalaires pour les années lunaires 1900 à 2100.",
+      },
+      he: {
+        name: "ממיר תאריכים ללוח הסיני הירחי",
+        description:
+          "המירו תאריכים בין הלוח הגרגוריאני ללוח הסיני הירחי. מצאו ימי הולדת לפי הלוח הירחי, את ראש השנה הסיני ותאריכים בחודשים מעוברים בשנים הירחיות 1900 עד 2100.",
+      },
+      hi: {
+        name: "चीनी चंद्र कैलेंडर कन्वर्टर",
+        description:
+          "ग्रेगोरियन और चीनी चंद्र कैलेंडर के बीच तारीखें बदलें। चंद्र वर्ष 1900 से 2100 तक चंद्र कैलेंडर के जन्मदिन, चीनी नववर्ष और अतिरिक्त महीनों की तारीखें खोजें।",
+      },
+      id: {
+        name: "Konverter Kalender Imlek",
+        description:
+          "Ubah tanggal Masehi ke kalender Imlek dan sebaliknya. Cari ulang tahun menurut kalender Imlek, tanggal Tahun Baru Imlek, dan tanggal pada bulan kabisat untuk tahun Imlek 1900 hingga 2100.",
+      },
+      it: {
+        name: "Convertitore del calendario lunare cinese",
+        description:
+          "Converti le date gregoriane in date del calendario lunare cinese e viceversa. Cerca compleanni lunari, date del Capodanno cinese e dei mesi intercalari negli anni lunari dal 1900 al 2100.",
+      },
+      ja: {
+        name: "中国農暦・西暦変換",
+        description:
+          "西暦と中国農暦の日付を相互に変換します。農暦1900年から2100年までの誕生日、春節、閏月の日付を調べられます。",
+      },
+      ko: {
+        name: "중국 음력·양력 변환기",
+        description:
+          "양력과 중국 음력 날짜를 양방향으로 변환합니다. 음력 1900년부터 2100년까지 생일, 설날 및 윤달 날짜를 확인하세요.",
+      },
+      ms: {
+        name: "Penukar Kalendar Lunar Cina",
+        description:
+          "Tukar tarikh Gregorian kepada tarikh lunar Cina dan sebaliknya. Semak hari lahir, tarikh Tahun Baru Cina dan tarikh dalam bulan lompat bagi tahun lunar 1900 hingga 2100.",
+      },
+      nl: {
+        name: "Datumomrekenaar voor de Chinese maankalender",
+        description:
+          "Reken gregoriaanse datums om naar de Chinese maankalender en terug. Zoek verjaardagen, Chinees Nieuwjaar en datums in schrikkelmaanden op voor de maanjaren 1900 tot en met 2100.",
+      },
+      no: {
+        name: "Datoomregner for den kinesiske månekalenderen",
+        description:
+          "Regn om gregorianske datoer til kinesiske månedatoer og tilbake. Slå opp fødselsdager, kinesisk nyttår og datoer i skuddmåneder for måneårene 1900 til 2100.",
+      },
+      pl: {
+        name: "Konwerter chińskiego kalendarza księżycowego",
+        description:
+          "Przeliczaj daty między kalendarzem gregoriańskim a chińskim kalendarzem księżycowym. Sprawdź daty urodzin, Chińskiego Nowego Roku i miesięcy przestępnych w latach księżycowych 1900–2100.",
+      },
+      pt: {
+        name: "Conversor do calendário lunar chinês",
+        description:
+          "Converta datas do calendário gregoriano para o lunar chinês e vice-versa. Consulte aniversários lunares, o Ano-Novo Chinês e datas de meses intercalares nos anos lunares de 1900 a 2100.",
+      },
+      ru: {
+        name: "Конвертер китайского лунного календаря",
+        description:
+          "Переводите даты между григорианским и китайским лунным календарями. Узнавайте лунные даты рождения, даты Китайского Нового года и вставных месяцев в лунных годах с 1900 по 2100.",
+      },
+      sv: {
+        name: "Datumomvandlare för den kinesiska månkalendern",
+        description:
+          "Omvandla gregorianska datum till kinesiska måndatum och tillbaka. Slå upp födelsedagar, kinesiskt nyår och datum i skottmånader för månåren 1900 till 2100.",
+      },
+      th: {
+        name: "แปลงวันที่ปฏิทินจันทรคติจีน",
+        description:
+          "แปลงวันที่ระหว่างปฏิทินเกรกอเรียนกับปฏิทินจันทรคติจีน ค้นหาวันเกิดตามปฏิทินจีน วันตรุษจีน และวันที่ในเดือนอธิกมาสของปีจันทรคติ 1900 ถึง 2100",
+      },
+      tr: {
+        name: "Çin Ay Takvimi Dönüştürücüsü",
+        description:
+          "Miladi takvim ile Çin ay takvimi arasında tarih dönüştürün. 1900 ile 2100 arasındaki Çin ay takvimi yıllarında doğum günlerini, Çin Yeni Yılı'nı ve artık ay tarihlerini bulun.",
+      },
+      vi: {
+        name: "Đổi ngày dương lịch và âm lịch Trung Quốc",
+        description:
+          "Đổi ngày dương lịch sang âm lịch Trung Quốc và ngược lại. Tra ngày sinh âm lịch, ngày Tết Nguyên đán Trung Quốc và ngày trong tháng nhuận, từ năm âm lịch 1900 đến 2100.",
+      },
+      "zh-CN": {
+        name: "农历公历转换器",
+        description:
+          "公历与中国农历日期互转，查询农历生日、春节和闰月日期，支持农历 1900 年至 2100 年。",
+      },
+      "zh-TW": {
+        name: "農曆國曆轉換器",
+        description:
+          "國曆與中國農曆日期互轉，查詢農曆生日、農曆新年和閏月日期，支援農曆 1900 年至 2100 年。",
+      },
+    },
+  },
+  {
     slug: "chinese-text-converter",
     category: "text",
     icon: "languages",

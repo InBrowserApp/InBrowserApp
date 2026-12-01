@@ -1,0 +1,17 @@
+{
+  "toLunar": "เกรกอเรียนเป็นจันทรคติจีน",
+  "toGregorian": "จันทรคติจีนเป็นเกรกอเรียน",
+  "gregorianDate": "วันที่เกรกอเรียน (ค.ศ.)",
+  "lunarDate": "วันที่จันทรคติจีน",
+  "today": "วันนี้",
+  "year": "ปีจันทรคติจีน",
+  "month": "เดือนจันทรคติ",
+  "day": "วันที่จันทรคติ",
+  "monthNumber": "เดือน {month}",
+  "leapMonth": "เดือน {month} อธิกมาส",
+  "lunarDateTemplate": "วันที่ {day} {month} ปี {year}",
+  "gregorianRange": "เลือกวันที่ได้ตั้งแต่ {start} ถึง {end}",
+  "yearRange": "ระบุปีตั้งแต่ {start} ถึง {end}",
+  "copy": "คัดลอกวันที่",
+  "copied": "คัดลอกแล้ว"
+}

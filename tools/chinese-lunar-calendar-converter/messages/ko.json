@@ -1,0 +1,17 @@
+{
+  "toLunar": "양력 → 중국 음력",
+  "toGregorian": "중국 음력 → 양력",
+  "gregorianDate": "양력 날짜",
+  "lunarDate": "중국 음력 날짜",
+  "today": "오늘",
+  "year": "음력 연도",
+  "month": "음력 월",
+  "day": "음력 일",
+  "monthNumber": "{month}월",
+  "leapMonth": "윤{month}월",
+  "lunarDateTemplate": "{year}년 {month} {day}일",
+  "gregorianRange": "사용 가능한 날짜: {start}~{end}.",
+  "yearRange": "{start}부터 {end}까지의 연도를 입력하세요.",
+  "copy": "날짜 복사",
+  "copied": "복사됨"
+}

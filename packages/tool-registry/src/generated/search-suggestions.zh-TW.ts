@@ -403,6 +403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "time",
+    name: "農曆國曆轉換器",
+    slug: "chinese-lunar-calendar-converter",
+  },
+  {
     category: "text",
     name: "繁簡轉換器",
     slug: "chinese-text-converter",

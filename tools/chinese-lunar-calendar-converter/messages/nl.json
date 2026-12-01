@@ -1,0 +1,17 @@
+{
+  "toLunar": "Gregoriaans → maankalender",
+  "toGregorian": "Maankalender → gregoriaans",
+  "gregorianDate": "Gregoriaanse datum",
+  "lunarDate": "Datum in de Chinese maankalender",
+  "today": "Vandaag",
+  "year": "Maanjaar",
+  "month": "Maanmaand",
+  "day": "Dag van de maanmaand",
+  "monthNumber": "Maand {month}",
+  "leapMonth": "Schrikkelmaand {month}",
+  "lunarDateTemplate": "{year}, {month}, dag {day}",
+  "gregorianRange": "Beschikbare datums van {start} tot en met {end}.",
+  "yearRange": "Vul een jaar van {start} tot en met {end} in.",
+  "copy": "Datum kopiëren",
+  "copied": "Gekopieerd"
+}

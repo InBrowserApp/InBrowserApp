@@ -326,6 +326,7 @@ catalog:
   knip: ^6.45.1
   lint-staged: ^17.6.1
   lucide-react: ^1.74.0
+  lunar-typescript: 1.8.7
   manifold-3d: 3.5.5
   marked: ^18.2.1
   micromark: ^4.0.3

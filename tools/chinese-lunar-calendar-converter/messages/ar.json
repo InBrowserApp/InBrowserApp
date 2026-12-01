@@ -1,0 +1,17 @@
+{
+  "toLunar": "من الميلادي إلى القمري الصيني",
+  "toGregorian": "من القمري الصيني إلى الميلادي",
+  "gregorianDate": "التاريخ الميلادي",
+  "lunarDate": "التاريخ القمري الصيني",
+  "today": "اليوم",
+  "year": "السنة القمرية",
+  "month": "الشهر القمري",
+  "day": "اليوم القمري",
+  "monthNumber": "الشهر {month}",
+  "leapMonth": "الشهر الكبيس {month}",
+  "lunarDateTemplate": "{year}، {month}، اليوم {day}",
+  "gregorianRange": "التواريخ المتاحة من {start} إلى {end}.",
+  "yearRange": "أدخل سنة من {start} إلى {end}.",
+  "copy": "نسخ التاريخ",
+  "copied": "تم النسخ"
+}

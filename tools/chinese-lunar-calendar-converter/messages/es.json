@@ -1,0 +1,17 @@
+{
+  "toLunar": "De gregoriano a lunar",
+  "toGregorian": "De lunar a gregoriano",
+  "gregorianDate": "Fecha gregoriana",
+  "lunarDate": "Fecha lunar china",
+  "today": "Hoy",
+  "year": "Año lunar",
+  "month": "Mes lunar",
+  "day": "Día lunar",
+  "monthNumber": "Mes {month}",
+  "leapMonth": "Mes {month} intercalar",
+  "lunarDateTemplate": "Día {day}, {month}, año {year}",
+  "gregorianRange": "Fechas disponibles del {start} al {end}.",
+  "yearRange": "Introduce un año entre {start} y {end}.",
+  "copy": "Copiar fecha",
+  "copied": "Fecha copiada"
+}

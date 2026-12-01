@@ -1,0 +1,17 @@
+{
+  "toLunar": "Gregorian ke lunar Cina",
+  "toGregorian": "Lunar Cina ke Gregorian",
+  "gregorianDate": "Tarikh Gregorian",
+  "lunarDate": "Tarikh lunar Cina",
+  "today": "Hari ini",
+  "year": "Tahun lunar",
+  "month": "Bulan lunar",
+  "day": "Hari dalam bulan lunar",
+  "monthNumber": "Bulan {month}",
+  "leapMonth": "Bulan lompat {month}",
+  "lunarDateTemplate": "Hari ke-{day}, {month}, tahun {year}",
+  "gregorianRange": "Julat tarikh: {start} hingga {end}.",
+  "yearRange": "Masukkan tahun dari {start} hingga {end}.",
+  "copy": "Salin tarikh",
+  "copied": "Disalin"
+}

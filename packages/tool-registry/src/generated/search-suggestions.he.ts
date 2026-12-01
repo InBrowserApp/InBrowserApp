@@ -403,6 +403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "time",
+    name: "ממיר תאריכים ללוח הסיני הירחי",
+    slug: "chinese-lunar-calendar-converter",
+  },
+  {
     category: "text",
     name: "ממיר בין סינית מפושטת לסינית מסורתית",
     slug: "chinese-text-converter",

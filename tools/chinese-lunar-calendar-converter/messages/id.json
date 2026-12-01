@@ -1,0 +1,17 @@
+{
+  "toLunar": "Masehi ke Imlek",
+  "toGregorian": "Imlek ke Masehi",
+  "gregorianDate": "Tanggal Masehi",
+  "lunarDate": "Tanggal Imlek",
+  "today": "Hari ini",
+  "year": "Tahun Imlek",
+  "month": "Bulan Imlek",
+  "day": "Hari dalam bulan Imlek",
+  "monthNumber": "Bulan {month}",
+  "leapMonth": "Bulan kabisat {month}",
+  "lunarDateTemplate": "Hari ke-{day}, {month}, tahun {year}",
+  "gregorianRange": "Tanggal yang tersedia: {start} hingga {end}.",
+  "yearRange": "Masukkan tahun dari {start} hingga {end}.",
+  "copy": "Salin tanggal",
+  "copied": "Disalin"
+}

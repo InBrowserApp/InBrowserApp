@@ -1,0 +1,17 @@
+{
+  "toLunar": "Gregoriansk → månekalender",
+  "toGregorian": "Månekalender → gregoriansk",
+  "gregorianDate": "Gregoriansk dato",
+  "lunarDate": "Kinesisk månedato",
+  "today": "I dag",
+  "year": "Måneår",
+  "month": "Månemåned",
+  "day": "Dag i månemåneden",
+  "monthNumber": "Måned {month}",
+  "leapMonth": "Skuddmåned {month}",
+  "lunarDateTemplate": "{year}, {month}, dag {day}",
+  "gregorianRange": "Tilgjengelige datoer fra {start} til {end}.",
+  "yearRange": "Oppgi et år fra {start} til {end}.",
+  "copy": "Kopier dato",
+  "copied": "Kopiert"
+}

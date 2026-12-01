@@ -1,0 +1,17 @@
+{
+  "toLunar": "Из григорианского в лунный",
+  "toGregorian": "Из лунного в григорианский",
+  "gregorianDate": "Григорианская дата",
+  "lunarDate": "Дата по китайскому лунному календарю",
+  "today": "Сегодня",
+  "year": "Лунный год",
+  "month": "Лунный месяц",
+  "day": "Лунный день",
+  "monthNumber": "Месяц {month}",
+  "leapMonth": "Вставной месяц {month}",
+  "lunarDateTemplate": "{year} год, {month}, день {day}",
+  "gregorianRange": "Доступны даты с {start} по {end}.",
+  "yearRange": "Введите год с {start} по {end}.",
+  "copy": "Скопировать дату",
+  "copied": "Скопировано"
+}

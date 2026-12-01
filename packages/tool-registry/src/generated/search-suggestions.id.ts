@@ -403,6 +403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "time",
+    name: "Konverter Kalender Imlek",
+    slug: "chinese-lunar-calendar-converter",
+  },
+  {
     category: "text",
     name: "Konverter Aksara Tionghoa Sederhana dan Tradisional",
     slug: "chinese-text-converter",

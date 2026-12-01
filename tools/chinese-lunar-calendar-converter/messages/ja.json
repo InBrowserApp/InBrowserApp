@@ -1,0 +1,17 @@
+{
+  "toLunar": "西暦から農暦へ",
+  "toGregorian": "農暦から西暦へ",
+  "gregorianDate": "西暦の日付",
+  "lunarDate": "中国農暦の日付",
+  "today": "今日",
+  "year": "農暦の年",
+  "month": "農暦の月",
+  "day": "農暦の日",
+  "monthNumber": "{month}月",
+  "leapMonth": "閏{month}月",
+  "lunarDateTemplate": "{year}年{month}{day}日",
+  "gregorianRange": "利用可能な日付：{start}〜{end}。",
+  "yearRange": "{start}〜{end}の年を入力してください。",
+  "copy": "日付をコピー",
+  "copied": "コピーしました"
+}
