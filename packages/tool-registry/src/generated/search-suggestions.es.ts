@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Recorte de trayectos GPX y privacidad",
+    slug: "gpx-track-trimmer",
+  },
+  {
+    category: "geo",
     name: "Visor GPX con perfil de elevación",
     slug: "gpx-viewer",
   },

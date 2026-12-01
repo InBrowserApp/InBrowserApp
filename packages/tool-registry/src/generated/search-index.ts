@@ -22995,6 +22995,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gpx-track-trimmer",
+    category: "geo",
+    icon: "scissors",
+    tags: [
+      "gpx",
+      "gps",
+      "track",
+      "trimmer",
+      "crop",
+      "privacy",
+      "anonymize",
+      "hiking",
+      "cycling",
+    ],
+    locales: {
+      ar: {
+        name: "قصّ مسار GPX وحماية الخصوصية",
+        description:
+          "قصّ بداية مسار GPX أو نهايته حسب المسافة، وعاين الجزء المتبقي على الخريطة ثم نزّل نسخة GPX. يمكنك إزالة الطوابع الزمنية وبيانات الارتفاع قبل المشاركة.",
+      },
+      de: {
+        name: "GPX-Tracks kürzen und Privatsphäre schützen",
+        description:
+          "Kürze einen GPX-Track am Anfang oder Ende um eine bestimmte Strecke und prüfe den verbleibenden Verlauf auf der Karte. Lade die GPX-Kopie auf Wunsch ohne Zeitstempel oder Höhenwerte herunter.",
+      },
+      en: {
+        name: "GPX Track Trimmer & Privacy",
+        description:
+          "Trim the start or end of a GPX track by distance, preview the remaining route, and download a GPX copy. Remove timestamps and elevation before sharing.",
+      },
+      es: {
+        name: "Recorte de trayectos GPX y privacidad",
+        description:
+          "Recorta el inicio o el final de un trayecto GPX por distancia, consulta el recorrido restante y descarga una copia en GPX. Elimina las marcas de tiempo y los datos de elevación antes de compartirla.",
+      },
+      fr: {
+        name: "Découpage de traces GPX et confidentialité",
+        description:
+          "Coupez le début ou la fin d’une trace GPX selon la distance, visualisez le tracé restant et téléchargez une copie GPX. Supprimez l’heure et l’altitude des points avant le partage.",
+      },
+      he: {
+        name: "חיתוך מסלולי GPX והגנה על הפרטיות",
+        description:
+          "חתכו את תחילת מסלול ה־GPX או את סופו לפי מרחק, בדקו את החלק שנותר במפה והורידו עותק GPX. אפשר להסיר חותמות זמן ונתוני גובה לפני השיתוף.",
+      },
+      hi: {
+        name: "GPX ट्रैक की काट-छाँट और निजता",
+        description:
+          "GPX ट्रैक की शुरुआत या अंत से तय दूरी हटाएँ, बचा हिस्सा मानचित्र पर देखें और GPX की एक प्रति डाउनलोड करें। साझा करने से पहले समय और ऊँचाई का डेटा हटा सकते हैं।",
+      },
+      id: {
+        name: "Pangkas Jalur GPX & Privasi",
+        description:
+          "Pangkas awal atau akhir jalur GPX berdasarkan jarak, lihat rute yang tersisa, lalu unduh salinan GPX. Hapus cap waktu dan ketinggian sebelum berbagi.",
+      },
+      it: {
+        name: "Ritaglio tracce GPX e privacy",
+        description:
+          "Taglia l’inizio o la fine di una traccia GPX in base alla distanza, controlla il percorso rimanente e scarica una copia GPX. Rimuovi gli orari e le quote prima di condividerla.",
+      },
+      ja: {
+        name: "GPXトラックのトリミングとプライバシー保護",
+        description:
+          "GPXトラックの開始地点や終了地点を距離でトリミングし、残りの経路を確認してGPXをダウンロード。共有前にタイムスタンプや標高を削除できます。",
+      },
+      ko: {
+        name: "GPX 트랙 자르기 및 개인정보 보호",
+        description:
+          "GPX 트랙의 시작이나 끝을 거리로 자르고 남은 경로를 미리 본 뒤 GPX 파일을 다운로드하세요. 공유하기 전에 타임스탬프와 고도를 제거할 수 있습니다.",
+      },
+      ms: {
+        name: "Pangkas Jejak GPX & Privasi",
+        description:
+          "Pangkas permulaan atau penghujung jejak GPX mengikut jarak, pratonton laluan yang tinggal dan muat turun salinan GPX. Buang cap masa dan ketinggian sebelum berkongsi.",
+      },
+      nl: {
+        name: "GPX-tracks inkorten en privacy beschermen",
+        description:
+          "Kort het begin of einde van een GPX-track in op afstand, bekijk het resterende traject en download een GPX-kopie. Verwijder tijdstempels en hoogtegegevens voordat je de track deelt.",
+      },
+      no: {
+        name: "Beskjær GPX-spor og beskytt personvernet",
+        description:
+          "Kort ned starten eller slutten av et GPX-spor etter avstand, se den gjenværende strekningen og last ned en GPX-kopi. Fjern tidsstempler og høydedata før du deler.",
+      },
+      pl: {
+        name: "Przycinanie śladu GPX i ochrona prywatności",
+        description:
+          "Przytnij początek lub koniec śladu GPX o podany dystans, sprawdź pozostały odcinek na mapie i pobierz kopię GPX. Przed udostępnieniem możesz usunąć znaczniki czasu i dane o wysokości.",
+      },
+      pt: {
+        name: "Recorte de trilhas GPX e privacidade",
+        description:
+          "Recorte o início ou o fim de uma trilha GPX pela distância, confira o trajeto restante e baixe uma cópia em GPX. Remova os horários dos pontos e a elevação antes de compartilhar.",
+      },
+      ru: {
+        name: "Обрезка GPX-треков и защита приватности",
+        description:
+          "Обрежьте начало или конец GPX-трека на заданное расстояние. Посмотрите, что осталось, на карте и скачайте копию GPX. Перед отправкой можно удалить отметки времени и данные о высоте.",
+      },
+      sv: {
+        name: "Korta GPX-spår och skydda din integritet",
+        description:
+          "Korta början eller slutet av ett GPX-spår efter avstånd, granska den återstående sträckan och ladda ned en GPX-kopia. Ta bort tidsstämplar och höjddata innan du delar spåret.",
+      },
+      th: {
+        name: "ตัดแทร็ก GPX และปกป้องความเป็นส่วนตัว",
+        description:
+          "ตัดต้นทางหรือปลายทางของแทร็ก GPX ตามระยะทาง ดูตัวอย่างเส้นทางที่เหลือและดาวน์โหลดสำเนา GPX ลบเวลาและความสูงก่อนแชร์ได้",
+      },
+      tr: {
+        name: "GPX İzi Kırpma ve Gizlilik",
+        description:
+          "GPX izinin başlangıcını veya sonunu mesafeye göre kırpın, kalan bölümü haritada görün ve bir GPX kopyası indirin. Paylaşmadan önce zaman damgalarını ve yükseklik verilerini kaldırabilirsiniz.",
+      },
+      vi: {
+        name: "Cắt hành trình GPX và bảo vệ quyền riêng tư",
+        description:
+          "Cắt đầu hoặc cuối hành trình GPX theo khoảng cách, xem trước phần còn lại và tải bản GPX. Xóa dấu thời gian và độ cao trước khi chia sẻ.",
+      },
+      "zh-CN": {
+        name: "GPX 轨迹裁剪与隐私保护",
+        description:
+          "按距离裁剪 GPX 轨迹的起点或终点，预览剩余路线并下载 GPX 副本。分享前可移除时间戳和海拔。",
+      },
+      "zh-TW": {
+        name: "GPX 航跡裁剪與隱私保護",
+        description:
+          "依距離裁剪 GPX 航跡的起點或終點，預覽剩餘路線並下載 GPX 副本。分享前可移除時間戳記和海拔。",
+      },
+    },
+  },
+  {
     slug: "gpx-viewer",
     category: "geo",
     icon: "route",

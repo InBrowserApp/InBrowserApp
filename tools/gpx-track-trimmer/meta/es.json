@@ -1,0 +1,4 @@
+{
+  "name": "Recorte de trayectos GPX y privacidad",
+  "description": "Recorta el inicio o el final de un trayecto GPX por distancia, consulta el recorrido restante y descarga una copia en GPX. Elimina las marcas de tiempo y los datos de elevación antes de compartirla."
+}

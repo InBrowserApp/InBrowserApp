@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX 航跡裁剪與隱私保護",
+    slug: "gpx-track-trimmer",
+  },
+  {
+    category: "geo",
     name: "GPX 檢視器與海拔剖面圖",
     slug: "gpx-viewer",
   },

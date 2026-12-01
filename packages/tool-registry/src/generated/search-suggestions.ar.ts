@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "قصّ مسار GPX وحماية الخصوصية",
+    slug: "gpx-track-trimmer",
+  },
+  {
+    category: "geo",
     name: "عارض GPX مع منحنى الارتفاع",
     slug: "gpx-viewer",
   },

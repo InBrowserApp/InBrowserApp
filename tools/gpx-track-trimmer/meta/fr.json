@@ -1,0 +1,4 @@
+{
+  "name": "Découpage de traces GPX et confidentialité",
+  "description": "Coupez le début ou la fin d’une trace GPX selon la distance, visualisez le tracé restant et téléchargez une copie GPX. Supprimez l’heure et l’altitude des points avant le partage."
+}

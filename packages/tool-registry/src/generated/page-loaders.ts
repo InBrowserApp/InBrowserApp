@@ -227,6 +227,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gpu-information": () => import("@tool/gpu-information/page"),
   "gpx-to-geojson-converter": () =>
     import("@tool/gpx-to-geojson-converter/page"),
+  "gpx-track-trimmer": () => import("@tool/gpx-track-trimmer/page"),
   "gpx-viewer": () => import("@tool/gpx-viewer/page"),
   "graphviz-dot-previewer": () => import("@tool/graphviz-dot-previewer/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),

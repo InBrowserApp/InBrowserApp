@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Korta GPX-spår och skydda din integritet",
+    slug: "gpx-track-trimmer",
+  },
+  {
+    category: "geo",
     name: "GPX-visare och höjdprofil",
     slug: "gpx-viewer",
   },

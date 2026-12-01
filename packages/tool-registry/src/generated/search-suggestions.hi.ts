@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX ट्रैक की काट-छाँट और निजता",
+    slug: "gpx-track-trimmer",
+  },
+  {
+    category: "geo",
     name: "GPX व्यूअर और ऊँचाई प्रोफ़ाइल",
     slug: "gpx-viewer",
   },

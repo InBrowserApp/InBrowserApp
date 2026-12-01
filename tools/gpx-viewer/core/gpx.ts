@@ -1,22 +1,13 @@
 import { parseXml } from "@workspace/geospatial/xml"
 import {
   gpxChildren as children,
+  gpxDistanceBetween,
   readGpxPosition as position,
 } from "@workspace/geospatial/gpx"
 import type { GpxPoint as Point } from "@workspace/geospatial/gpx"
 import type { Feature } from "geojson"
 
 type Sample = Point & Readonly<{ distance: number; elevation: number }>
-
-function distanceBetween(first: Point, second: Point) {
-  const radians = Math.PI / 180
-  const sinLat = Math.sin(((second.lat - first.lat) * radians) / 2)
-  const sinLon = Math.sin(((second.lon - first.lon) * radians) / 2)
-  const h =
-    sinLat ** 2 +
-    sinLon ** 2 * Math.cos(first.lat * radians) * Math.cos(second.lat * radians)
-  return 2 * 6371008.8 * Math.asin(Math.sqrt(Math.min(1, h)))
-}
 
 function summarize(segments: Point[][]) {
   const profile: Sample[][] = []
@@ -27,7 +18,7 @@ function summarize(segments: Point[][]) {
     let previous: Point | undefined
     let line: Sample[] = []
     for (const point of segment) {
-      if (previous) distance += distanceBetween(previous, point)
+      if (previous) distance += gpxDistanceBetween(previous, point)
       if (point.elevation !== undefined) {
         if (previous?.elevation !== undefined) {
           const change = point.elevation - previous.elevation

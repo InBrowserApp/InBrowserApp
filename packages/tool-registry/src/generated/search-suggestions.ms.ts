@@ -899,6 +899,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Pangkas Jejak GPX & Privasi",
+    slug: "gpx-track-trimmer",
+  },
+  {
+    category: "geo",
     name: "Pemapar GPX dan Profil Ketinggian",
     slug: "gpx-viewer",
   },

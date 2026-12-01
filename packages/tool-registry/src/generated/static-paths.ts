@@ -16470,6 +16470,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gpx-track-trimmer",
+    language: "ar",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "de",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "en",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "es",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "fr",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "he",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "hi",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "id",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "it",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "ja",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "ko",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "ms",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "nl",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "no",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "pl",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "pt",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "ru",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "sv",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "th",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "tr",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "vi",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "zh-CN",
+  },
+  {
+    slug: "gpx-track-trimmer",
+    language: "zh-TW",
+  },
+  {
     slug: "gpx-viewer",
     language: "ar",
   },
