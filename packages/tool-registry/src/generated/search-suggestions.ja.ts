@@ -1254,6 +1254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "画像のDPI変更",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "画像ヒストグラムビューアー",
     slug: "image-histogram",
   },

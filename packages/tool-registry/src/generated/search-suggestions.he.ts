@@ -1254,6 +1254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "שינוי DPI של תמונות",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "מציג היסטוגרמה לתמונות",
     slug: "image-histogram",
   },

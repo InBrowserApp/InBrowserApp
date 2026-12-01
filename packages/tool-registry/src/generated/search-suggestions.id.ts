@@ -1254,6 +1254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Ubah DPI Gambar",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "Penampil Histogram Gambar",
     slug: "image-histogram",
   },

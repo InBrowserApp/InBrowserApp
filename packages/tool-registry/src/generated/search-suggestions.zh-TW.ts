@@ -1254,6 +1254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "圖片 DPI 修改",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "影像色階分佈圖檢視器",
     slug: "image-histogram",
   },

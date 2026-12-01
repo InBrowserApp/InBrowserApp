@@ -1254,6 +1254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "DPI van afbeeldingen wijzigen",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "Histogramviewer voor afbeeldingen",
     slug: "image-histogram",
   },

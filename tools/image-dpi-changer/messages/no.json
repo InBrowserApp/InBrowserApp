@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg bilder",
+  "changeFile": "Legg til bilder",
+  "dropHint": "eller slipp bilder her",
+  "sourceCount": "Antall bilder lagt til: {count}",
+  "reading": "Leser bildeinformasjon…",
+  "resolution": "Utskriftsoppløsning (DPI)",
+  "resolutionHelp": "Oppgi et heltall fra 1 til 65 535.",
+  "images": "Bilder",
+  "image": "Bilde",
+  "pixels": "Pikselmål",
+  "current": "Gjeldende DPI",
+  "printSize": "Størrelse ved ny DPI",
+  "notSet": "Ikke angitt",
+  "remove": "Fjern",
+  "loadError": "Kunne ikke lese bildet. Velg en JPEG- eller PNG-fil.",
+  "download": "Last ned bildet",
+  "downloadZip": "Last ned alle som ZIP",
+  "preparing": "Klargjør nedlastinger…",
+  "exportError": "Kunne ikke klargjøre nedlastingen. Prøv igjen eller last ned bildene hver for seg."
+}

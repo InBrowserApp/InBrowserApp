@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Tambah gambar",
+  "dropHint": "atau letakkan gambar di sini",
+  "sourceCount": "{count} gambar ditambahkan",
+  "reading": "Membaca informasi gambar…",
+  "resolution": "Resolusi cetak (DPI)",
+  "resolutionHelp": "Gunakan bilangan bulat dari 1 hingga 65.535.",
+  "images": "Daftar gambar",
+  "image": "Gambar",
+  "pixels": "Dimensi piksel",
+  "current": "DPI saat ini",
+  "printSize": "Ukuran cetak dengan DPI baru",
+  "notSet": "Belum diatur",
+  "remove": "Hapus",
+  "loadError": "Gambar ini tidak dapat dibaca. Pilih berkas JPEG atau PNG.",
+  "download": "Unduh gambar",
+  "downloadZip": "Unduh semua sebagai ZIP",
+  "preparing": "Menyiapkan unduhan…",
+  "exportError": "Unduhan tidak dapat disiapkan. Coba lagi atau unduh gambar satu per satu."
+}

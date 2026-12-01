@@ -1254,6 +1254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Endre DPI for bilder",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "Histogramviser for bilder",
     slug: "image-histogram",
   },

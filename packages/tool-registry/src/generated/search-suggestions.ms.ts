@@ -1254,6 +1254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Tukar DPI Imej",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "Pemapar Histogram Imej",
     slug: "image-histogram",
   },

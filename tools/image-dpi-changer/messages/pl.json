@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz obrazy",
+  "changeFile": "Dodaj obrazy",
+  "dropHint": "lub upuść obrazy tutaj",
+  "sourceCount": "Liczba dodanych obrazów: {count}",
+  "reading": "Odczytywanie danych obrazów…",
+  "resolution": "Rozdzielczość druku (DPI)",
+  "resolutionHelp": "Wpisz liczbę całkowitą od 1 do 65 535.",
+  "images": "Obrazy",
+  "image": "Obraz",
+  "pixels": "Wymiary w pikselach",
+  "current": "Bieżące DPI",
+  "printSize": "Rozmiar przy nowym DPI",
+  "notSet": "Nie ustawiono",
+  "remove": "Usuń",
+  "loadError": "Nie udało się odczytać obrazu. Wybierz plik JPEG lub PNG.",
+  "download": "Pobierz obraz",
+  "downloadZip": "Pobierz wszystko jako ZIP",
+  "preparing": "Przygotowywanie pobierania…",
+  "exportError": "Nie udało się przygotować plików do pobrania. Spróbuj ponownie lub pobierz obrazy osobno."
+}

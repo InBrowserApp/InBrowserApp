@@ -1254,6 +1254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "เปลี่ยนค่า DPI ของรูปภาพ",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "โปรแกรมดูฮิสโตแกรมรูปภาพ",
     slug: "image-histogram",
   },

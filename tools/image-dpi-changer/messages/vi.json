@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Thêm ảnh",
+  "dropHint": "hoặc thả ảnh vào đây",
+  "sourceCount": "Đã thêm {count} ảnh",
+  "reading": "Đang đọc thông tin ảnh…",
+  "resolution": "Độ phân giải in (DPI)",
+  "resolutionHelp": "Nhập số nguyên từ 1 đến 65.535.",
+  "images": "Danh sách ảnh",
+  "image": "Ảnh",
+  "pixels": "Kích thước pixel",
+  "current": "DPI hiện tại",
+  "printSize": "Kích thước in ở DPI mới",
+  "notSet": "Chưa đặt",
+  "remove": "Xóa",
+  "loadError": "Không đọc được ảnh này. Hãy chọn tệp JPEG hoặc PNG.",
+  "download": "Tải ảnh xuống",
+  "downloadZip": "Tải tất cả dưới dạng ZIP",
+  "preparing": "Đang chuẩn bị tệp tải xuống…",
+  "exportError": "Không chuẩn bị được tệp tải xuống. Hãy thử lại hoặc tải từng ảnh."
+}

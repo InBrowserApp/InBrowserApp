@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Kies afbeeldingen",
+  "changeFile": "Afbeeldingen toevoegen",
+  "dropHint": "of sleep hier afbeeldingen naartoe",
+  "sourceCount": "Afbeeldingen toegevoegd: {count}",
+  "reading": "Afbeeldingsgegevens lezen…",
+  "resolution": "Afdrukresolutie (DPI)",
+  "resolutionHelp": "Voer een geheel getal in van 1 tot en met 65.535.",
+  "images": "Afbeeldingen",
+  "image": "Afbeelding",
+  "pixels": "Pixelafmetingen",
+  "current": "Huidige DPI",
+  "printSize": "Formaat bij nieuwe DPI",
+  "notSet": "Niet ingesteld",
+  "remove": "Verwijderen",
+  "loadError": "Kan deze afbeelding niet lezen. Kies een JPEG- of PNG-bestand.",
+  "download": "Afbeelding downloaden",
+  "downloadZip": "Alles downloaden als ZIP",
+  "preparing": "Downloads voorbereiden…",
+  "exportError": "Kan de download niet voorbereiden. Probeer het opnieuw of download de afbeeldingen afzonderlijk."
+}

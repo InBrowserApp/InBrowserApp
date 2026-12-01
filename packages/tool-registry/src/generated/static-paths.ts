@@ -23002,6 +23002,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-dpi-changer",
+    language: "ar",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "de",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "en",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "es",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "fr",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "he",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "hi",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "id",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "it",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "ja",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "ko",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "ms",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "nl",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "no",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "pl",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "pt",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "ru",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "sv",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "th",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "tr",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "vi",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "zh-TW",
+  },
+  {
     slug: "image-histogram",
     language: "ar",
   },
