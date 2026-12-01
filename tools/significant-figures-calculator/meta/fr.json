@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de chiffres significatifs",
+  "description": "Comptez les chiffres significatifs en notation décimale ou scientifique, puis arrondissez à la précision de votre choix. Copiez le résultat en conservant les zéros finaux."
+}

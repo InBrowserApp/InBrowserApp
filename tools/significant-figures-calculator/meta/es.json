@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de cifras significativas",
+  "description": "Cuenta las cifras significativas en notación decimal o científica y redondea a la cantidad que elijas. Copia el resultado con los ceros finales."
+}

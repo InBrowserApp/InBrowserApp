@@ -1,0 +1,18 @@
+{
+  "number": "Sayı",
+  "numberHint": "0.0045600 veya 1.20e3 değerini deneyin.",
+  "target": "Hedef anlamlı basamak sayısı",
+  "rounding": "Yuvarlama kuralı",
+  "halfUp": "Tam ortada sıfırdan uzağa",
+  "halfEven": "Tam ortada çift basamağa",
+  "example": "Örneği yükle",
+  "count": "Girilen sayının anlamlı basamakları",
+  "rounded": "Yuvarlanmış sonuç",
+  "scientific": "Bilimsel gösterim",
+  "empty": "Anlamlı basamakları saymak için bir sayı girin.",
+  "invalidNumber": "Ondalık bir sayı girin veya e ile bilimsel gösterim kullanın.",
+  "invalidTarget": "1 ile 100 arasında bir tam sayı girin.",
+  "copy": "Yuvarlanmış sonucu kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

@@ -1,0 +1,18 @@
+{
+  "number": "Tall",
+  "numberHint": "Prøv 0,0045600 eller 1,20e3.",
+  "target": "Ønsket antall gjeldende siffer",
+  "rounding": "Avrundingsregel",
+  "halfUp": "Halvveis bort fra null",
+  "halfEven": "Halvveis til partall",
+  "example": "Last inn eksempel",
+  "count": "Gjeldende siffer i tallet",
+  "rounded": "Avrundet resultat",
+  "scientific": "Standardform",
+  "empty": "Oppgi et tall for å telle gjeldende siffer.",
+  "invalidNumber": "Oppgi et desimaltall eller bruk standardform med e.",
+  "invalidTarget": "Oppgi et heltall fra 1 til 100.",
+  "copy": "Kopier avrundet resultat",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

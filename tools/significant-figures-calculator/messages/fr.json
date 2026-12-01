@@ -1,0 +1,18 @@
+{
+  "number": "Nombre",
+  "numberHint": "Essayez 0,0045600 ou 1,20e3.",
+  "target": "Nombre de chiffres significatifs souhaité",
+  "rounding": "Règle d’arrondi",
+  "halfUp": "Arrondi arithmétique",
+  "halfEven": "Arrondi au pair",
+  "example": "Charger un exemple",
+  "count": "Chiffres significatifs du nombre saisi",
+  "rounded": "Résultat arrondi",
+  "scientific": "Notation scientifique",
+  "empty": "Saisissez un nombre pour compter ses chiffres significatifs.",
+  "invalidNumber": "Saisissez un nombre décimal ou utilisez la notation scientifique avec e.",
+  "invalidTarget": "Saisissez un entier de 1 à 100.",
+  "copy": "Copier le résultat arrondi",
+  "copied": "Copié",
+  "copyFailed": "Impossible de copier"
+}

@@ -1,0 +1,18 @@
+{
+  "number": "Liczba",
+  "numberHint": "Wypróbuj 0,0045600 lub 1,20e3.",
+  "target": "Docelowa liczba cyfr znaczących",
+  "rounding": "Reguła zaokrąglania",
+  "halfUp": "Połówki od zera",
+  "halfEven": "Połówki do parzystej",
+  "example": "Wczytaj przykład",
+  "count": "Cyfry znaczące w podanej liczbie",
+  "rounded": "Wynik zaokrąglenia",
+  "scientific": "Notacja naukowa",
+  "empty": "Wpisz liczbę, aby policzyć jej cyfry znaczące.",
+  "invalidNumber": "Wpisz liczbę dziesiętną lub użyj notacji naukowej z e.",
+  "invalidTarget": "Wpisz liczbę całkowitą od 1 do 100.",
+  "copy": "Skopiuj zaokrąglony wynik",
+  "copied": "Skopiowano",
+  "copyFailed": "Kopiowanie się nie powiodło"
+}

@@ -1,0 +1,18 @@
+{
+  "number": "Zahl",
+  "numberHint": "Probiere 0,0045600 oder 1,20e3.",
+  "target": "Gewünschte Stellenzahl",
+  "rounding": "Rundungsregel",
+  "halfUp": "Kaufmännisch",
+  "halfEven": "Zur geraden Endziffer",
+  "example": "Beispiel laden",
+  "count": "Signifikante Stellen",
+  "rounded": "Gerundetes Ergebnis",
+  "scientific": "Wissenschaftliche Schreibweise",
+  "empty": "Gib eine Zahl ein, um ihre signifikanten Stellen zu zählen.",
+  "invalidNumber": "Gib eine Dezimalzahl ein oder verwende die wissenschaftliche Schreibweise mit e.",
+  "invalidTarget": "Gib eine ganze Zahl von 1 bis 100 ein.",
+  "copy": "Gerundetes Ergebnis kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

@@ -1,0 +1,18 @@
+{
+  "number": "Número",
+  "numberHint": "Prueba con 0,0045600 o 1,20e3.",
+  "target": "Cifras significativas deseadas",
+  "rounding": "Regla de redondeo",
+  "halfUp": "Mitades alejándose de cero",
+  "halfEven": "Mitades al par",
+  "example": "Cargar ejemplo",
+  "count": "Cifras significativas del número",
+  "rounded": "Resultado redondeado",
+  "scientific": "Notación científica",
+  "empty": "Introduce un número para contar sus cifras significativas.",
+  "invalidNumber": "Introduce un número decimal o usa la notación científica con e.",
+  "invalidTarget": "Introduce un número entero de 1 a 100.",
+  "copy": "Copiar resultado redondeado",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

@@ -1,0 +1,18 @@
+{
+  "number": "Số",
+  "numberHint": "Thử nhập 0,0045600 hoặc 1.20e3.",
+  "target": "Số chữ số có nghĩa cần giữ",
+  "rounding": "Quy tắc làm tròn",
+  "halfUp": "Điểm giữa làm tròn ra xa 0",
+  "halfEven": "Điểm giữa làm tròn về chữ số chẵn",
+  "example": "Dùng ví dụ",
+  "count": "Số chữ số có nghĩa của số đã nhập",
+  "rounded": "Kết quả làm tròn",
+  "scientific": "Ký hiệu khoa học",
+  "empty": "Nhập một số để đếm chữ số có nghĩa.",
+  "invalidNumber": "Nhập số thập phân hoặc dùng ký hiệu khoa học với e.",
+  "invalidTarget": "Nhập số nguyên từ 1 đến 100.",
+  "copy": "Sao chép kết quả làm tròn",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được"
+}

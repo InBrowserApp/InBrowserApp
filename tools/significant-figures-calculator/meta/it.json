@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di cifre significative",
+  "description": "Conta le cifre significative in notazione decimale o scientifica e arrotonda al numero di cifre desiderato. Copia il risultato mantenendo gli zeri finali."
+}
