@@ -1,6 +1,6 @@
 ## Como calcular o desvio padrão e os percentis
 
-Cole uma lista de observações em **Conjunto de dados**. Ao copiar uma coluna de uma planilha, use um valor por linha. Também é possível separar os números com espaços ou pontos e vírgulas. Mantenha o sinal de menos nos valores negativos. Escolha **Amostra** ou **População** e digite um percentil entre 0 e 100.
+Cole uma lista de observações em **Conjunto de dados**. Ao copiar uma coluna de uma planilha, use um valor por linha para preservar os separadores de milhar. Se os números não tiverem separadores de milhar, separe-os com espaços ou pontos e vírgulas. Mantenha o sinal de menos nos valores negativos. Escolha **Amostra** ou **População** e digite um percentil entre 0 e 100.
 
 Por exemplo, digite os cinco valores `2`, `4`, `6`, `8` e `10`. A média e a mediana são iguais a `6`. A variância amostral é `10` e o desvio padrão amostral é de aproximadamente `3,1623`. Com **População** selecionada, a variância é `8` e o desvio padrão é de aproximadamente `2,8284`. O percentil 90 é `9,2` nos dois casos.
 

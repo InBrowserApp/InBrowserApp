@@ -1,6 +1,6 @@
 ## Calculer l’écart type et les percentiles
 
-Collez une liste d’observations dans **Jeu de données**. Si vous copiez une colonne de tableur, utilisez une valeur par ligne. Vous pouvez aussi séparer les nombres par des espaces ou des points-virgules. Conservez le signe moins des valeurs négatives. Choisissez **Échantillon** ou **Population**, puis saisissez un percentile compris entre 0 et 100.
+Collez une liste d’observations dans **Jeu de données**. Si vous copiez une colonne de tableur, placez une valeur par ligne pour conserver les séparateurs de milliers. Si les nombres ne contiennent pas de séparateurs de milliers, séparez-les par des espaces ou des points-virgules. Conservez le signe moins des valeurs négatives. Choisissez **Échantillon** ou **Population**, puis saisissez un percentile compris entre 0 et 100.
 
 Prenons les cinq valeurs `2`, `4`, `6`, `8` et `10`. La moyenne et la médiane valent chacune `6`. La variance de l’échantillon vaut `10` et son écart type environ `3,1623`. Si vous sélectionnez **Population**, la variance vaut `8` et l’écart type environ `2,8284`. Le 90e percentile vaut `9,2` dans les deux cas.
 

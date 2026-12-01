@@ -1,6 +1,6 @@
 ## Standardabweichung und Perzentile berechnen
 
-Füge eine Liste von Beobachtungen in **Datensatz** ein. Wenn du eine Tabellenspalte kopierst, verwende einen Wert pro Zeile. Du kannst die Zahlen auch mit Leerzeichen oder Semikolons trennen. Behalte bei negativen Werten das Minuszeichen bei. Wähle **Stichprobe** oder **Grundgesamtheit** und gib ein Perzentil zwischen 0 und 100 ein.
+Füge eine Liste von Beobachtungen in **Datensatz** ein. Wenn du eine Tabellenspalte kopierst, verwende einen Wert pro Zeile, damit die Tausendertrennzeichen erhalten bleiben. Enthalten die Zahlen keine Tausendertrennzeichen, trenne die Werte mit Leerzeichen oder Semikolons. Behalte bei negativen Werten das Minuszeichen bei. Wähle **Stichprobe** oder **Grundgesamtheit** und gib ein Perzentil zwischen 0 und 100 ein.
 
 Gib zum Beispiel die fünf Werte `2`, `4`, `6`, `8` und `10` ein. Der Mittelwert und der Median betragen beide `6`. Die Stichprobenvarianz beträgt `10` und die Stichprobenstandardabweichung etwa `3,1623`. Wählst du **Grundgesamtheit**, beträgt die Varianz `8` und die Standardabweichung etwa `2,8284`. Das 90. Perzentil ist in beiden Fällen `9,2`.
 

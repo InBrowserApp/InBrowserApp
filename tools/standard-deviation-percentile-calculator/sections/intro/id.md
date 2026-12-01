@@ -1,6 +1,6 @@
 ## Cara menghitung simpangan baku dan persentil
 
-Tempel daftar nilai pengamatan ke kolom **Kumpulan data**. Jika menyalin kolom dari spreadsheet, gunakan satu nilai per baris. Anda juga bisa memisahkan angka dengan spasi atau titik koma. Pertahankan tanda minus pada angka negatif. Pilih **Sampel** atau **Populasi**, lalu masukkan persentil dari 0 hingga 100.
+Tempel daftar nilai pengamatan ke kolom **Kumpulan data**. Saat menyalin kolom dari spreadsheet, letakkan satu nilai per baris agar pemisah ribuan tetap utuh. Jika angkanya tidak menggunakan pemisah ribuan, pisahkan nilai dengan spasi atau titik koma. Pertahankan tanda minus pada angka negatif. Pilih **Sampel** atau **Populasi**, lalu masukkan persentil dari 0 hingga 100.
 
 Misalnya, masukkan lima nilai `2`, `4`, `6`, `8`, dan `10`. Rata-rata dan median sama-sama bernilai `6`. Varians sampel adalah `10` dan simpangan bakunya sekitar `3,1623`. Jika memilih **Populasi**, variansnya `8` dan simpangan bakunya sekitar `2,8284`. Persentil ke-90 bernilai `9,2` untuk keduanya.
 

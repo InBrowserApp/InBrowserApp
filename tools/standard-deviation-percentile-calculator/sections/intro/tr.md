@@ -1,6 +1,6 @@
 ## Standart sapma ve yüzdelikleri hesaplama
 
-Gözlem listenizi **Veri kümesi** alanına yapıştırın. Bir elektronik tablo sütunundan kopyalıyorsanız her satıra bir değer girin. Sayıları boşlukla veya noktalı virgülle de ayırabilirsiniz. Negatif değerlerin başındaki eksi işaretini koruyun. **Örneklem** veya **Evren** seçeneğini seçip 0 ile 100 arasında bir yüzdelik girin.
+Gözlem listenizi **Veri kümesi** alanına yapıştırın. Bir elektronik tablo sütunundan kopyalarken binlik ayraçları korumak için her satıra bir değer yazın. Binlik ayraç içermeyen bir listede değerleri boşlukla veya noktalı virgülle ayırın. Negatif değerlerin başındaki eksi işaretini koruyun. **Örneklem** veya **Evren** seçeneğini seçip 0 ile 100 arasında bir yüzdelik girin.
 
 Örneğin `2`, `4`, `6`, `8` ve `10` değerlerini girin. Ortalama ve medyan `6` olur. Örneklem varyansı `10`, örneklem standart sapması ise yaklaşık `3,1623` olur. **Evren** seçildiğinde varyans `8`, standart sapma yaklaşık `2,8284` olur. Her iki durumda da 90. yüzdelik `9,2` olur.
 

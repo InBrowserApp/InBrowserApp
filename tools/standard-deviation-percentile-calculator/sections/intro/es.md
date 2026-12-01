@@ -1,6 +1,6 @@
 ## Cómo calcular la desviación estándar y los percentiles
 
-Pega una lista de observaciones en **Conjunto de datos**. Si copias una columna de una hoja de cálculo, usa un valor por línea. También puedes separar los números con espacios o puntos y coma. Conserva el signo menos de los valores negativos. Elige **Muestra** o **Población** e introduce un percentil entre 0 y 100.
+Pega una lista de observaciones en **Conjunto de datos**. Si copias una columna de una hoja de cálculo, usa un valor por línea para conservar los separadores de miles. Si los números no llevan separadores de miles, sepáralos con espacios o puntos y coma. Conserva el signo menos de los valores negativos. Elige **Muestra** o **Población** e introduce un percentil entre 0 y 100.
 
 Por ejemplo, introduce los cinco valores `2`, `4`, `6`, `8` y `10`. La media y la mediana son `6`. La varianza muestral es `10` y la desviación estándar muestral es aproximadamente `3,1623`. Si seleccionas **Población**, la varianza es `8` y la desviación estándar es aproximadamente `2,8284`. En ambos casos, el percentil 90 es `9,2`.
 

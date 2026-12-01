@@ -1,6 +1,6 @@
 ## Tính độ lệch chuẩn và bách phân vị
 
-Dán danh sách các giá trị quan sát vào ô **Tập dữ liệu**. Khi sao chép một cột trong bảng tính, để mỗi giá trị trên một dòng. Bạn cũng có thể tách các số bằng dấu cách hoặc dấu chấm phẩy. Giữ dấu trừ trước các giá trị âm. Chọn **Mẫu** hoặc **Tổng thể**, rồi nhập mức bách phân vị từ 0 đến 100.
+Dán danh sách các giá trị quan sát vào ô **Tập dữ liệu**. Khi sao chép một cột từ bảng tính, hãy đặt mỗi giá trị trên một dòng để giữ dấu phân cách hàng nghìn. Nếu các số không có dấu phân cách hàng nghìn, hãy tách các giá trị bằng dấu cách hoặc dấu chấm phẩy. Giữ dấu trừ trước các giá trị âm. Chọn **Mẫu** hoặc **Tổng thể**, rồi nhập mức bách phân vị từ 0 đến 100.
 
 Ví dụ, nhập năm giá trị `2`, `4`, `6`, `8` và `10`. Số trung bình và trung vị đều bằng `6`. Phương sai mẫu bằng `10` và độ lệch chuẩn mẫu xấp xỉ `3,1623`. Nếu chọn **Tổng thể**, phương sai bằng `8` và độ lệch chuẩn xấp xỉ `2,8284`. Bách phân vị thứ 90 bằng `9,2` trong cả hai trường hợp.
 

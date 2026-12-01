@@ -1,6 +1,6 @@
 ## Obliczanie odchylenia standardowego i percentyli
 
-Wklej listę obserwacji do pola **Zbiór danych**. Jeśli kopiujesz kolumnę z arkusza kalkulacyjnego, wklej jedną wartość w każdym wierszu. Możesz też oddzielać liczby spacjami lub średnikami. Przy wartościach ujemnych zachowaj znak minus. Wybierz **Próba** lub **Populacja**, a następnie wpisz percentyl od 0 do 100.
+Wklej listę obserwacji do pola **Zbiór danych**. Jeśli kopiujesz kolumnę z arkusza kalkulacyjnego, wklej po jednej wartości w wierszu, aby zachować separatory tysięcy. Wartości bez separatorów tysięcy oddziel spacjami lub średnikami. Przy wartościach ujemnych zachowaj znak minus. Wybierz **Próba** lub **Populacja**, a następnie wpisz percentyl od 0 do 100.
 
 Wpisz na przykład pięć wartości `2`, `4`, `6`, `8` i `10`. Zarówno średnia, jak i mediana wynoszą `6`. Wariancja próby wynosi `10`, a odchylenie standardowe około `3,1623`. Po wybraniu opcji **Populacja** wariancja wynosi `8`, a odchylenie standardowe około `2,8284`. W obu przypadkach 90. percentyl wynosi `9,2`.
 

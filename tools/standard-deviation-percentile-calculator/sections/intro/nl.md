@@ -1,6 +1,6 @@
 ## Standaardafwijking en percentielen berekenen
 
-Plak een lijst met waarnemingen in **Gegevensreeks**. Kopieer je een kolom uit een spreadsheet, zet dan één waarde per regel. Je kunt de getallen ook scheiden met spaties of puntkomma’s. Laat het minteken bij negatieve waarden staan. Kies **Steekproef** of **Populatie** en vul een percentiel tussen 0 en 100 in.
+Plak een lijst met waarnemingen in **Gegevensreeks**. Kopieer je een kolom uit een spreadsheet, zet dan één waarde per regel om de duizendtalscheidingstekens te behouden. Scheid getallen zonder duizendtalscheidingstekens met spaties of puntkomma’s. Laat het minteken bij negatieve waarden staan. Kies **Steekproef** of **Populatie** en vul een percentiel tussen 0 en 100 in.
 
 Vul bijvoorbeeld de vijf waarden `2`, `4`, `6`, `8` en `10` in. Het gemiddelde en de mediaan zijn beide `6`. De steekproefvariantie is `10` en de steekproefstandaardafwijking ongeveer `3,1623`. Kies je **Populatie**, dan is de variantie `8` en de standaardafwijking ongeveer `2,8284`. Het 90e percentiel is in beide gevallen `9,2`.
 

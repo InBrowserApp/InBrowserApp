@@ -50,6 +50,13 @@ describe("dataset and percentile input", () => {
     expect(result.mean.toString()).toBe("1789.5")
   })
 
+  it("preserves grouping within a single observation or a space-separated list", () => {
+    expect(stats("1 234", "fr").mean.toString()).toBe("1234")
+    const result = stats("1 234 2 345", "ru")
+    expect(result.count).toBe(2)
+    expect(result.mean.toString()).toBe("1789.5")
+  })
+
   it("distinguishes no input from an invalid observation", () => {
     expect(parseDataset(" \n\t", "en")).toEqual({ kind: "empty" })
     expect(parseDataset(";,,;", "en")).toEqual({ kind: "empty" })
@@ -122,5 +129,12 @@ describe("descriptive statistics", () => {
     const low = `-1${"0".repeat(100)}`
     const high = `1${"0".repeat(99)}1`
     expect(stats(`${low} ${high}`).median.toString()).toBe("0.5")
+  })
+
+  it("does not round a precise percentile request to an endpoint", () => {
+    const result = stats("-1e100 0")
+    expect(percentile(result.ordered, `99.${"9".repeat(50)}`).toString()).toBe(
+      "-1e+48"
+    )
   })
 })

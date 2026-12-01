@@ -14,7 +14,9 @@ function parseDataset(text: string, lang: string) {
   const decimalComma = new Intl.NumberFormat(lang)
     .formatToParts(1.1)
     .some(({ type, value }) => type === "decimal" && value === ",")
-  const separator = decimalComma ? /\s+/u : /[,،，\s]+/u
+  const separator = decimalComma
+    ? /[^\S\u00a0\u202f]+/u
+    : /(?:[,،，]|[^\S\u00a0\u202f])+/u
   const fields = text.split(/[;؛；\t\r\n]+/u)
   const values: Decimal[] = []
   for (const field of fields) {
@@ -24,7 +26,7 @@ function parseDataset(text: string, lang: string) {
       values.push(cell.value)
       continue
     }
-    for (const token of field.split(separator).filter(Boolean)) {
+    for (const token of field.trim().split(separator).filter(Boolean)) {
       const parsed = parseValue(token, lang)
       if (parsed.kind !== "valid") {
         return { kind: "invalid", position: values.length + 1 } as const
@@ -58,15 +60,15 @@ function workingDecimal(values: readonly Decimal[]) {
 }
 
 function percentile(sorted: readonly Decimal[], percentage: Decimal.Value) {
-  const rank = new StatDecimal(percentage).times(sorted.length - 1).div(100)
+  const requested = new StatDecimal(percentage)
+  const Rank = workingDecimal([requested])
+  const rank = new Rank(requested).times(sorted.length - 1).div(100)
   const lowerIndex = rank.floor().toNumber()
   const lower = sorted[lowerIndex]!
   const upper = sorted[rank.ceil().toNumber()]!
-  const Interpolate = workingDecimal([lower, upper])
-  return new Interpolate(upper)
-    .minus(lower)
-    .times(rank.minus(lowerIndex))
-    .plus(lower)
+  const weight = rank.minus(lowerIndex)
+  const Interpolate = workingDecimal([lower, upper, weight])
+  return new Interpolate(upper).minus(lower).times(weight).plus(lower)
 }
 
 function summarize(values: readonly Decimal[]) {

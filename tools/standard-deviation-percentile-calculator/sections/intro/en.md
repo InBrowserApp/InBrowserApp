@@ -1,6 +1,6 @@
 ## Calculate standard deviation and percentiles
 
-Paste a list of observations into **Dataset**. Use one value per line when copying a spreadsheet column, or separate the numbers with spaces or semicolons. Keep the minus sign for negative values. Choose **Sample** or **Population**, then enter a percentile between 0 and 100.
+Paste a list of observations into **Dataset**. When copying a spreadsheet column, put one value per line to preserve thousands separators. For an ungrouped list, separate values with spaces or semicolons. Keep the minus sign for negative values. Choose **Sample** or **Population**, then enter a percentile between 0 and 100.
 
 For example, enter the five values `2`, `4`, `6`, `8`, and `10`. The mean and median are both `6`. The sample variance is `10` and the sample standard deviation is about `3.1623`. With **Population** selected, the variance is `8` and the standard deviation is about `2.8284`. The 90th percentile is `9.2` in both cases.
 

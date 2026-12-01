@@ -1,6 +1,6 @@
 ## Come calcolare deviazione standard e percentili
 
-Incolla un elenco di osservazioni in **Insieme di dati**. Se copi una colonna da un foglio di calcolo, usa un valore per riga. Puoi anche separare i numeri con spazi o punti e virgola. Mantieni il segno meno per i valori negativi. Scegli **Campione** o **Popolazione** e inserisci un percentile compreso tra 0 e 100.
+Incolla un elenco di osservazioni in **Insieme di dati**. Se copi una colonna da un foglio di calcolo, usa un valore per riga per conservare i separatori delle migliaia. Se i numeri non contengono separatori delle migliaia, separali con spazi o punti e virgola. Mantieni il segno meno per i valori negativi. Scegli **Campione** o **Popolazione** e inserisci un percentile compreso tra 0 e 100.
 
 Per esempio, inserisci i cinque valori `2`, `4`, `6`, `8` e `10`. Media e mediana valgono entrambe `6`. La varianza campionaria è `10` e la deviazione standard campionaria è circa `3,1623`. Se selezioni **Popolazione**, la varianza è `8` e la deviazione standard è circa `2,8284`. Il 90º percentile è `9,2` in entrambi i casi.
 

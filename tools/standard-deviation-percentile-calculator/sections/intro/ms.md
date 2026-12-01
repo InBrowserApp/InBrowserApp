@@ -1,6 +1,6 @@
 ## Cara mengira sisihan piawai dan persentil
 
-Tampal senarai nilai cerapan ke dalam ruang **Set data**. Jika menyalin lajur hamparan, letakkan satu nilai pada setiap baris. Anda juga boleh memisahkan nombor dengan ruang atau koma bertitik. Kekalkan tanda tolak bagi nilai negatif. Pilih **Sampel** atau **Populasi**, kemudian masukkan persentil antara 0 dengan 100.
+Tampal senarai nilai cerapan ke dalam ruang **Set data**. Apabila menyalin lajur daripada hamparan, letakkan satu nilai pada setiap baris untuk mengekalkan pemisah ribuan. Jika nombor tiada pemisah ribuan, pisahkan nilai dengan ruang atau koma bertitik. Kekalkan tanda tolak bagi nilai negatif. Pilih **Sampel** atau **Populasi**, kemudian masukkan persentil antara 0 dengan 100.
 
 Sebagai contoh, masukkan lima nilai `2`, `4`, `6`, `8` dan `10`. Min dan median masing-masing ialah `6`. Varians sampel ialah `10` dan sisihan piawainya kira-kira `3.1623`. Jika **Populasi** dipilih, variansnya ialah `8` dan sisihan piawainya kira-kira `2.8284`. Persentil ke-90 ialah `9.2` dalam kedua-dua kes.
 

@@ -1,6 +1,6 @@
 ## Beräkna standardavvikelse och percentiler
 
-Klistra in en lista med observationer i **Datamaterial**. Använd ett värde per rad om du kopierar en kalkylbladskolumn, eller skilj talen åt med mellanslag eller semikolon. Behåll minustecknet för negativa värden. Välj **Stickprov** eller **Population** och ange sedan en percentil mellan 0 och 100.
+Klistra in en lista med observationer i **Datamaterial**. Använd ett värde per rad när du kopierar en kolumn från ett kalkylblad för att behålla tusentalsavgränsarna. Skilj värden utan tusentalsavgränsare åt med mellanslag eller semikolon. Behåll minustecknet för negativa värden. Välj **Stickprov** eller **Population** och ange sedan en percentil mellan 0 och 100.
 
 Ange till exempel de fem värdena `2`, `4`, `6`, `8` och `10`. Medelvärdet och medianen är båda `6`. Stickprovsvariansen är `10` och stickprovets standardavvikelse är ungefär `3,1623`. Om du väljer **Population** blir variansen `8` och standardavvikelsen ungefär `2,8284`. Den 90:e percentilen är `9,2` i båda fallen.
 

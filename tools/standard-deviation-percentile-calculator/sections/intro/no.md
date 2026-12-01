@@ -1,6 +1,6 @@
 ## Beregn standardavvik og persentiler
 
-Lim inn en liste med observasjoner i **Datasett**. Bruk én verdi per linje når du kopierer en kolonne fra et regneark, eller skill tallene med mellomrom eller semikolon. Behold minustegnet for negative verdier. Velg **Utvalg** eller **Populasjon**, og oppgi en persentil mellom 0 og 100.
+Lim inn en liste med observasjoner i **Datasett**. Bruk én verdi per linje når du kopierer en kolonne fra et regneark, slik at tusenskilletegnene beholdes. Skill verdier uten tusenskilletegn med mellomrom eller semikolon. Behold minustegnet for negative verdier. Velg **Utvalg** eller **Populasjon**, og oppgi en persentil mellom 0 og 100.
 
 Oppgi for eksempel de fem verdiene `2`, `4`, `6`, `8` og `10`. Både gjennomsnittet og medianen er `6`. Utvalgsvariansen er `10` og utvalgets standardavvik er omtrent `3,1623`. Velger du **Populasjon**, er variansen `8` og standardavviket omtrent `2,8284`. Den 90. persentilen er `9,2` i begge tilfeller.
 
