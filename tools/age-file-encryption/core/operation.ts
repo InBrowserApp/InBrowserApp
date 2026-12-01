@@ -29,6 +29,7 @@ class AgeInputError extends Error {
 const maxWorkFactor = 18
 const armorHeader = "-----BEGIN AGE ENCRYPTED FILE-----"
 const binaryHeader = "age-encryption.org/v1\n"
+const maxArmorWhitespace = 1024
 
 async function keyLines(input: string | File) {
   const value = typeof input === "string" ? input : await input.text()
@@ -91,7 +92,10 @@ async function decrypt(file: File, credential: Credential) {
     )
   }
 
-  const header = await file.slice(0, 256).text()
+  // Include the leading whitespace accepted by the age command-line decoder.
+  const header = await file
+    .slice(0, maxArmorWhitespace + armorHeader.length)
+    .text()
   const armored = header.trimStart().startsWith(armorHeader)
   if (!armored && !header.startsWith(binaryHeader))
     throw new Error("Expected an age file")

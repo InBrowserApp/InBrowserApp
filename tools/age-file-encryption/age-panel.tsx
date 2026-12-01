@@ -55,12 +55,11 @@ export function AgePanel({
   const isEncrypt = mode === "encrypt"
   const running = job.kind === "running"
   const keyLabel = isEncrypt ? messages.recipientKeys : messages.secretKey
-  const ready =
-    file !== null &&
-    (credential.kind === "passphrase"
-      ? credential.value.length > 0
-      : typeof credential.value !== "string" ||
-        credential.value.trim().length > 0)
+  const { value } = credential
+  const hasCredential =
+    typeof value !== "string" ||
+    (credential.kind === "keys" ? value.trim() !== "" : value !== "")
+  const ready = file !== null && hasCredential
   const activeLabel = isEncrypt ? messages.encrypting : messages.decrypting
   const doneLabel = isEncrypt ? messages.encrypted : messages.decrypted
   const ActionIcon = isEncrypt ? Lock : LockOpen
@@ -136,8 +135,8 @@ export function AgePanel({
         }}
       />
       <Card>
-        <CardContent className="grid min-w-0 items-start gap-4 md:grid-cols-[minmax(0,16rem)_minmax(0,1fr)]">
-          <Field>
+        <CardContent className="grid min-w-0 grid-cols-1 items-start gap-4 md:grid-cols-[minmax(0,16rem)_minmax(0,1fr)]">
+          <Field className="min-w-0">
             <FieldLabel htmlFor={methodId}>{messages.method}</FieldLabel>
             <Select
               value={credential.kind}

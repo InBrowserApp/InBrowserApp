@@ -51,7 +51,7 @@ export function CredentialFields({
   }, [credential.value])
 
   return (
-    <Field>
+    <Field className="min-w-0">
       <div className="flex min-w-0 flex-wrap items-center justify-between gap-2">
         <FieldLabel
           htmlFor={typeof credential.value === "string" ? id : undefined}
@@ -118,7 +118,7 @@ export function CredentialFields({
             autoCapitalize="off"
             autoCorrect="off"
             placeholder="age1…"
-            className="max-h-36 min-h-20 resize-y font-mono"
+            className="field-sizing-fixed h-20 max-h-36 min-w-0 resize-y font-mono"
             value={credential.value}
             onChange={(event) =>
               onChange({ kind: "keys", value: event.currentTarget.value })

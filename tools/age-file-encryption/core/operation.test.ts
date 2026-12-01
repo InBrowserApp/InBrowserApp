@@ -68,11 +68,11 @@ describe("age file operations", () => {
     }
   })
 
-  it("decrypts ASCII armor with an identity file and verifies complete bytes", async () => {
+  it("decrypts ASCII armor with CLI-compatible leading whitespace and an identity file", async () => {
     const encrypter = new Encrypter()
     encrypter.addRecipient(recipient)
     const input = new File(
-      [armor.encode(await encrypter.encrypt(bytes))],
+      ["\n".repeat(1024), armor.encode(await encrypter.encrypt(bytes))],
       "report.bin.age.asc"
     )
     const result = await ready(
