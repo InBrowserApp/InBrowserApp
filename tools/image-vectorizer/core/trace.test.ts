@@ -61,6 +61,23 @@ it("retains one colored detail completely surrounded by a different fill", () =>
   expect(svg?.match(/<path /g)).toHaveLength(2)
 })
 
+it("maps a fully opaque scanline across the original width", () => {
+  const original = { width: 10000, height: 1 }
+  const { width, height } = sampleSize(original)
+  const data = new Uint8ClampedArray(width * height * 4).fill(255)
+  const options = { mode: "color", detail: 3 } as const
+  const sample = preparePixels({ data, width, height }, options)!
+  expect(sample).toMatchObject({ width: 3072, height: 1, top: 0 })
+  const svg = finishTrace(
+    to_svg(sample.rgba, width, height, traceConfig(options)),
+    sample,
+    original
+  )
+  expect(svg).toContain(
+    'width="10000" height="1" viewBox="0 0 3072 1" preserveAspectRatio="none"'
+  )
+})
+
 it("reports no trace for a clear image or a color speck with no visible path", () => {
   const pixels = new Uint8ClampedArray(64 * 64 * 4)
   const options = { mode: "color", detail: 3 } as const
