@@ -125,7 +125,9 @@ export default function CsvRandomSampler({
               type="button"
               variant="ghost"
               size="sm"
-              className="min-h-10 whitespace-normal"
+              aria-label={messages.example}
+              title={messages.example}
+              className="min-h-10 whitespace-normal max-[360px]:size-10 max-[360px]:px-0"
               onClick={() => {
                 setFile(null)
                 setSource(example)
@@ -134,7 +136,7 @@ export default function CsvRandomSampler({
               }}
             >
               <RotateCcw data-icon="inline-start" aria-hidden="true" />
-              {messages.example}
+              <span className="max-[360px]:sr-only">{messages.example}</span>
             </Button>
           </div>
           {file ? (
@@ -173,11 +175,13 @@ export default function CsvRandomSampler({
               type="button"
               variant="outline"
               size="sm"
-              className="min-h-10 whitespace-normal"
+              aria-label={messages.open}
+              title={messages.open}
+              className="min-h-10 whitespace-normal max-[360px]:size-10 max-[360px]:px-0"
               onClick={() => fileInput.current?.click()}
             >
               <FileText data-icon="inline-start" aria-hidden="true" />
-              {messages.open}
+              <span className="max-[360px]:sr-only">{messages.open}</span>
             </Button>
             <input
               ref={fileInput}
