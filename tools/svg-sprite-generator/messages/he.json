@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "בחירת קובצי SVG",
+  "addIcons": "הוספת קובצי SVG",
+  "dropIcons": "או גררו לכאן קובצי SVG",
+  "iconCount": "אייקונים שנוספו ({count})",
+  "tryExample": "טעינת דוגמה",
+  "reading": "מכין את אייקוני ה־SVG…",
+  "symbols": "סמלי SVG",
+  "symbolId": "מזהה הסמל",
+  "downloadSprite": "הורדת הספרייט",
+  "copySnippet": "העתקת HTML",
+  "copiedSnippet": "הקוד הועתק",
+  "copyFailed": "ההעתקה נכשלה",
+  "removeIcon": "הסרת \u2068{name}\u2069",
+  "invalidSvg": "פתחו קובץ SVG בעל מבנה תקין.",
+  "invalidSize": "הגדירו ב־SVG מאפיין viewBox תקין או ערכי רוחב וגובה חיוביים.",
+  "unsupportedStyle": "המירו את גיליון הסגנונות המוטמע למאפייני סגנון בתוך התגיות או למאפייני SVG, ונסו שוב.",
+  "duplicateId": "שנו את המזהים הכפולים בתוך ה־SVG כדי שכל מזהה יהיה ייחודי.",
+  "readError": "לא ניתן לקרוא את הקובץ. נסו לפתוח אותו שוב.",
+  "loadError": "לא ניתן לטעון את מחולל הספרייטים. רעננו את הדף ונסו שוב."
+}

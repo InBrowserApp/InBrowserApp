@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "SVGファイルを選択",
+  "addIcons": "SVGファイルを追加",
+  "dropIcons": "SVGファイルをここにドロップすることもできます",
+  "iconCount": "追加したアイコン（{count}個）",
+  "tryExample": "サンプルを試す",
+  "reading": "SVGアイコンを処理中…",
+  "symbols": "SVGシンボル",
+  "symbolId": "シンボルID",
+  "downloadSprite": "スプライトを保存",
+  "copySnippet": "HTMLをコピー",
+  "copiedSnippet": "コピーしました",
+  "copyFailed": "コピーできませんでした",
+  "removeIcon": "{name}を削除",
+  "invalidSvg": "正しい形式のSVGファイルを開いてください。",
+  "invalidSize": "SVGに有効な viewBox を指定するか、幅と高さに正の値を指定してください。",
+  "unsupportedStyle": "埋め込みスタイルシートをインラインスタイルかSVG属性に置き換えてから、もう一度お試しください。",
+  "duplicateId": "このSVG内の要素には重複しないIDを指定してください。",
+  "readError": "ファイルを読み込めませんでした。もう一度開いてください。",
+  "loadError": "生成ツールを読み込めませんでした。ページを再読み込みして、もう一度お試しください。"
+}

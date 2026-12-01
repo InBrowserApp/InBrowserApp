@@ -2688,6 +2688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "image",
+    name: "Генератор SVG-спрайтов",
+    slug: "svg-sprite-generator",
+  },
+  {
     category: "3d-cad",
     name: "Конвертер SVG в DXF",
     slug: "svg-to-dxf-converter",

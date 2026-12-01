@@ -544,6 +544,7 @@
     "@tool/subtitle-converter": "workspace:*",
     "@tool/survey-sample-size-calculator": "workspace:*",
     "@tool/svg-optimizer": "workspace:*",
+    "@tool/svg-sprite-generator": "workspace:*",
     "@tool/svg-to-dxf-converter": "workspace:*",
     "@tool/svg-to-image-converter": "workspace:*",
     "@tool/svg-to-pdf-converter": "workspace:*",

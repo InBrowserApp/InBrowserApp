@@ -70258,6 +70258,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["svg-viewer", "svg-to-image-converter"],
   },
   {
+    slug: "svg-sprite-generator",
+    category: "image",
+    icon: "layers",
+    tags: ["svg", "sprite", "icon", "symbol", "html"],
+    locales: {
+      ar: {
+        name: "مولّد سبرايت SVG",
+        description:
+          "اجمع أيقونات SVG في ملف سبرايت واحد يحتوي على رموز قابلة لإعادة الاستخدام. عاين كل أيقونة، وانسخ كود HTML لاستدعائها، ونزّل الملف من متصفحك.",
+      },
+      de: {
+        name: "SVG-Sprite-Generator",
+        description:
+          "Fasse SVG-Symbole in einem Sprite zusammen. Prüfe die Vorschau, kopiere den HTML-Code für ein Symbol und lade das Sprite im Browser herunter.",
+      },
+      en: {
+        name: "SVG Sprite Generator",
+        description:
+          "Combine SVG icons into one sprite with reusable symbols. Preview each icon, copy its HTML use snippet, and download the sprite from your browser.",
+      },
+      es: {
+        name: "Generador de sprites SVG",
+        description:
+          "Combina iconos SVG en un solo sprite con símbolos reutilizables. Previsualiza los iconos, copia su código HTML y descarga el sprite desde tu navegador.",
+      },
+      fr: {
+        name: "Générateur de sprites SVG",
+        description:
+          "Regroupez des icônes SVG dans un sprite composé de symboles réutilisables. Prévisualisez chaque icône, copiez son code HTML et téléchargez le sprite dans votre navigateur.",
+      },
+      he: {
+        name: "מחולל ספרייטים של SVG",
+        description:
+          "אחדו אייקוני SVG לקובץ ספרייט אחד עם סמלים לשימוש חוזר. בדקו כל אייקון בתצוגה המקדימה, העתיקו את קוד ה־HTML להפניה אליו והורידו את הספרייט בדפדפן.",
+      },
+      hi: {
+        name: "SVG स्प्राइट जेनरेटर",
+        description:
+          "SVG आइकनों को एक स्प्राइट में जोड़ें, जिसमें हर आइकन का दोबारा इस्तेमाल किया जा सके। प्रीव्यू देखें, HTML कोड कॉपी करें और स्प्राइट ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Sprite SVG",
+        description:
+          "Gabungkan ikon SVG menjadi satu sprite berisi simbol yang dapat digunakan ulang. Lihat pratinjau tiap ikon, salin cuplikan HTML dengan elemen use, lalu unduh sprite dari peramban.",
+      },
+      it: {
+        name: "Generatore di sprite SVG",
+        description:
+          "Riunisci le icone SVG in uno sprite con simboli riutilizzabili. Guarda l’anteprima delle icone, copia il codice HTML e scarica lo sprite dal browser.",
+      },
+      ja: {
+        name: "SVG スプライト生成ツール",
+        description:
+          "複数のSVGアイコンを、個別に参照できるシンボルとして一つのスプライトにまとめます。アイコンをプレビューし、HTMLの参照コードをコピーして、スプライトをブラウザーから保存できます。",
+      },
+      ko: {
+        name: "SVG 스프라이트 생성기",
+        description:
+          "여러 SVG 아이콘을 각각 참조할 수 있는 심볼로 만들어 스프라이트 파일 하나에 담으세요. 브라우저에서 아이콘을 미리 보고 HTML 참조 코드를 복사하거나 스프라이트를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Sprite SVG",
+        description:
+          "Gabungkan ikon SVG menjadi satu sprite yang mengandungi simbol untuk digunakan semula. Pratonton setiap ikon, salin petikan kod HTML dengan elemen use dan muat turun sprite daripada pelayar.",
+      },
+      nl: {
+        name: "SVG-sprites maken",
+        description:
+          "Bundel SVG-iconen in één sprite met herbruikbare symbolen. Bekijk elk icoon, kopieer de HTML-code voor invoeging en download de sprite in je browser.",
+      },
+      no: {
+        name: "Lag en SVG-sprite",
+        description:
+          "Samle SVG-ikoner i én sprite med gjenbrukbare symboler. Forhåndsvis hvert ikon, kopier HTML-koden og last ned spriten i nettleseren.",
+      },
+      pl: {
+        name: "Generator sprite’ów SVG",
+        description:
+          "Połącz ikony SVG w jeden sprite z symbolami wielokrotnego użytku. Zobacz podgląd ikon, skopiuj kod do wstawienia ich w HTML i pobierz sprite w przeglądarce.",
+      },
+      pt: {
+        name: "Gerador de sprites SVG",
+        description:
+          "Reúna ícones SVG em um sprite com símbolos reutilizáveis. Confira a prévia, copie o código HTML de cada ícone e baixe o sprite no navegador.",
+      },
+      ru: {
+        name: "Генератор SVG-спрайтов",
+        description:
+          "Объедините SVG-иконки в один спрайт с символами для повторного использования. Просмотрите иконки, скопируйте HTML-код для вставки и скачайте спрайт в браузере.",
+      },
+      sv: {
+        name: "Skapa en SVG-sprite",
+        description:
+          "Samla SVG-ikoner i en sprite med återanvändbara symboler. Förhandsgranska varje ikon, kopiera dess HTML-kod och ladda ner spriten i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือสร้างสไปรต์ SVG",
+        description:
+          "รวมไอคอน SVG เป็นไฟล์สไปรต์เดียวที่ประกอบด้วยสัญลักษณ์สำหรับนำกลับมาใช้ซ้ำ ดูตัวอย่างแต่ละไอคอน คัดลอกโค้ด HTML ที่ใช้แท็ก use และดาวน์โหลดสไปรต์จากเบราว์เซอร์",
+      },
+      tr: {
+        name: "SVG Sprite Oluşturucu",
+        description:
+          "SVG simgelerini yeniden kullanılabilir semboller içeren tek bir sprite dosyasında birleştirin. Her simgeyi önizleyin, HTML kodunu kopyalayın ve sprite dosyasını tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Trình tạo sprite SVG",
+        description:
+          "Gộp các biểu tượng SVG thành một sprite chứa các symbol có thể tái sử dụng. Xem trước từng biểu tượng, sao chép đoạn mã HTML dùng thẻ use và tải sprite ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "SVG Sprite 生成器",
+        description:
+          "将多个 SVG 图标合并到一个 Sprite 文件中，每个图标都可单独引用。逐个预览图标、复制 HTML 引用代码，并在浏览器中下载。",
+      },
+      "zh-TW": {
+        name: "SVG Sprite 產生器",
+        description:
+          "將多個 SVG 圖示合併成一個 Sprite 檔案，每個圖示都能單獨引用。可逐一預覽圖示、複製 HTML 引用程式碼，並直接在瀏覽器中下載。",
+      },
+    },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-viewer", "svg-to-react-converter", "sprite-sheet-tool"],
+  },
+  {
     slug: "svg-to-dxf-converter",
     category: "3d-cad",
     secondaryCategories: ["diagram", "image"],
@@ -151470,6 +151595,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["svg-processing"],
     relatedTools: ["svg-viewer", "svg-to-image-converter"],
+  },
+  "svg-sprite-generator": {
+    slug: "svg-sprite-generator",
+    category: "image",
+    icon: "layers",
+    tags: ["svg", "sprite", "icon", "symbol", "html"],
+    locales: {
+      ar: {
+        name: "مولّد سبرايت SVG",
+        description:
+          "اجمع أيقونات SVG في ملف سبرايت واحد يحتوي على رموز قابلة لإعادة الاستخدام. عاين كل أيقونة، وانسخ كود HTML لاستدعائها، ونزّل الملف من متصفحك.",
+      },
+      de: {
+        name: "SVG-Sprite-Generator",
+        description:
+          "Fasse SVG-Symbole in einem Sprite zusammen. Prüfe die Vorschau, kopiere den HTML-Code für ein Symbol und lade das Sprite im Browser herunter.",
+      },
+      en: {
+        name: "SVG Sprite Generator",
+        description:
+          "Combine SVG icons into one sprite with reusable symbols. Preview each icon, copy its HTML use snippet, and download the sprite from your browser.",
+      },
+      es: {
+        name: "Generador de sprites SVG",
+        description:
+          "Combina iconos SVG en un solo sprite con símbolos reutilizables. Previsualiza los iconos, copia su código HTML y descarga el sprite desde tu navegador.",
+      },
+      fr: {
+        name: "Générateur de sprites SVG",
+        description:
+          "Regroupez des icônes SVG dans un sprite composé de symboles réutilisables. Prévisualisez chaque icône, copiez son code HTML et téléchargez le sprite dans votre navigateur.",
+      },
+      he: {
+        name: "מחולל ספרייטים של SVG",
+        description:
+          "אחדו אייקוני SVG לקובץ ספרייט אחד עם סמלים לשימוש חוזר. בדקו כל אייקון בתצוגה המקדימה, העתיקו את קוד ה־HTML להפניה אליו והורידו את הספרייט בדפדפן.",
+      },
+      hi: {
+        name: "SVG स्प्राइट जेनरेटर",
+        description:
+          "SVG आइकनों को एक स्प्राइट में जोड़ें, जिसमें हर आइकन का दोबारा इस्तेमाल किया जा सके। प्रीव्यू देखें, HTML कोड कॉपी करें और स्प्राइट ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Sprite SVG",
+        description:
+          "Gabungkan ikon SVG menjadi satu sprite berisi simbol yang dapat digunakan ulang. Lihat pratinjau tiap ikon, salin cuplikan HTML dengan elemen use, lalu unduh sprite dari peramban.",
+      },
+      it: {
+        name: "Generatore di sprite SVG",
+        description:
+          "Riunisci le icone SVG in uno sprite con simboli riutilizzabili. Guarda l’anteprima delle icone, copia il codice HTML e scarica lo sprite dal browser.",
+      },
+      ja: {
+        name: "SVG スプライト生成ツール",
+        description:
+          "複数のSVGアイコンを、個別に参照できるシンボルとして一つのスプライトにまとめます。アイコンをプレビューし、HTMLの参照コードをコピーして、スプライトをブラウザーから保存できます。",
+      },
+      ko: {
+        name: "SVG 스프라이트 생성기",
+        description:
+          "여러 SVG 아이콘을 각각 참조할 수 있는 심볼로 만들어 스프라이트 파일 하나에 담으세요. 브라우저에서 아이콘을 미리 보고 HTML 참조 코드를 복사하거나 스프라이트를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Sprite SVG",
+        description:
+          "Gabungkan ikon SVG menjadi satu sprite yang mengandungi simbol untuk digunakan semula. Pratonton setiap ikon, salin petikan kod HTML dengan elemen use dan muat turun sprite daripada pelayar.",
+      },
+      nl: {
+        name: "SVG-sprites maken",
+        description:
+          "Bundel SVG-iconen in één sprite met herbruikbare symbolen. Bekijk elk icoon, kopieer de HTML-code voor invoeging en download de sprite in je browser.",
+      },
+      no: {
+        name: "Lag en SVG-sprite",
+        description:
+          "Samle SVG-ikoner i én sprite med gjenbrukbare symboler. Forhåndsvis hvert ikon, kopier HTML-koden og last ned spriten i nettleseren.",
+      },
+      pl: {
+        name: "Generator sprite’ów SVG",
+        description:
+          "Połącz ikony SVG w jeden sprite z symbolami wielokrotnego użytku. Zobacz podgląd ikon, skopiuj kod do wstawienia ich w HTML i pobierz sprite w przeglądarce.",
+      },
+      pt: {
+        name: "Gerador de sprites SVG",
+        description:
+          "Reúna ícones SVG em um sprite com símbolos reutilizáveis. Confira a prévia, copie o código HTML de cada ícone e baixe o sprite no navegador.",
+      },
+      ru: {
+        name: "Генератор SVG-спрайтов",
+        description:
+          "Объедините SVG-иконки в один спрайт с символами для повторного использования. Просмотрите иконки, скопируйте HTML-код для вставки и скачайте спрайт в браузере.",
+      },
+      sv: {
+        name: "Skapa en SVG-sprite",
+        description:
+          "Samla SVG-ikoner i en sprite med återanvändbara symboler. Förhandsgranska varje ikon, kopiera dess HTML-kod och ladda ner spriten i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือสร้างสไปรต์ SVG",
+        description:
+          "รวมไอคอน SVG เป็นไฟล์สไปรต์เดียวที่ประกอบด้วยสัญลักษณ์สำหรับนำกลับมาใช้ซ้ำ ดูตัวอย่างแต่ละไอคอน คัดลอกโค้ด HTML ที่ใช้แท็ก use และดาวน์โหลดสไปรต์จากเบราว์เซอร์",
+      },
+      tr: {
+        name: "SVG Sprite Oluşturucu",
+        description:
+          "SVG simgelerini yeniden kullanılabilir semboller içeren tek bir sprite dosyasında birleştirin. Her simgeyi önizleyin, HTML kodunu kopyalayın ve sprite dosyasını tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Trình tạo sprite SVG",
+        description:
+          "Gộp các biểu tượng SVG thành một sprite chứa các symbol có thể tái sử dụng. Xem trước từng biểu tượng, sao chép đoạn mã HTML dùng thẻ use và tải sprite ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "SVG Sprite 生成器",
+        description:
+          "将多个 SVG 图标合并到一个 Sprite 文件中，每个图标都可单独引用。逐个预览图标、复制 HTML 引用代码，并在浏览器中下载。",
+      },
+      "zh-TW": {
+        name: "SVG Sprite 產生器",
+        description:
+          "將多個 SVG 圖示合併成一個 Sprite 檔案，每個圖示都能單獨引用。可逐一預覽圖示、複製 HTML 引用程式碼，並直接在瀏覽器中下載。",
+      },
+    },
+    relatedGroups: ["svg-processing"],
+    relatedTools: ["svg-viewer", "svg-to-react-converter", "sprite-sheet-tool"],
   },
   "svg-to-dxf-converter": {
     slug: "svg-to-dxf-converter",

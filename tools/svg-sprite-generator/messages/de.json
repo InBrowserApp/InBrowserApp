@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "SVG-Dateien auswählen",
+  "addIcons": "SVG-Dateien hinzufügen",
+  "dropIcons": "Oder SVG-Dateien hierher ziehen",
+  "iconCount": "Hinzugefügte Symbole ({count})",
+  "tryExample": "Beispiel ausprobieren",
+  "reading": "SVG-Symbole werden vorbereitet …",
+  "symbols": "SVG-Symbole",
+  "symbolId": "Symbol-ID",
+  "downloadSprite": "Sprite herunterladen",
+  "copySnippet": "HTML kopieren",
+  "copiedSnippet": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "removeIcon": "{name} entfernen",
+  "invalidSvg": "Öffne eine wohlgeformte SVG-Datei.",
+  "invalidSize": "Gib in der SVG-Datei ein gültiges viewBox-Attribut oder eine positive Breite und Höhe an.",
+  "unsupportedStyle": "Ersetze das eingebettete Stylesheet durch Inline-Stile oder SVG-Attribute und versuche es erneut.",
+  "duplicateId": "Vergib eindeutige IDs für die Elemente in dieser SVG.",
+  "readError": "Die Datei lässt sich nicht lesen. Versuche, sie erneut zu öffnen.",
+  "loadError": "Der Generator konnte nicht geladen werden. Lade die Seite neu und versuche es erneut."
+}

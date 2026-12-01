@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "Välj SVG-filer",
+  "addIcons": "Lägg till SVG-filer",
+  "dropIcons": "Eller dra SVG-filer hit",
+  "iconCount": "Tillagda ikoner ({count})",
+  "tryExample": "Testa ett exempel",
+  "reading": "Förbereder SVG-ikoner…",
+  "symbols": "SVG-symboler",
+  "symbolId": "Symbol-ID",
+  "downloadSprite": "Ladda ner sprite",
+  "copySnippet": "Kopiera HTML",
+  "copiedSnippet": "Kopierat",
+  "copyFailed": "Kunde inte kopiera",
+  "removeIcon": "Ta bort {name}",
+  "invalidSvg": "Öppna en SVG-fil med giltig syntax.",
+  "invalidSize": "Ange en giltig viewBox eller en bredd och höjd större än noll i SVG-filen.",
+  "unsupportedStyle": "Byt ut den inbäddade stilmallen mot stilar direkt på elementen eller SVG-attribut och försök igen.",
+  "duplicateId": "Ge elementen i SVG-filen unika ID:n.",
+  "readError": "Filen gick inte att läsa. Försök öppna den igen.",
+  "loadError": "Generatorn gick inte att ladda. Uppdatera sidan och försök igen."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "SVG Sprite 生成器",
+  "description": "将多个 SVG 图标合并到一个 Sprite 文件中，每个图标都可单独引用。逐个预览图标、复制 HTML 引用代码，并在浏览器中下载。"
+}

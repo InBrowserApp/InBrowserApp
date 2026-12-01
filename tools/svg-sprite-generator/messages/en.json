@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "Choose SVG files",
+  "addIcons": "Add SVG files",
+  "dropIcons": "Or drop SVG files here",
+  "iconCount": "Icons added ({count})",
+  "tryExample": "Try an example",
+  "reading": "Preparing SVG icons…",
+  "symbols": "SVG symbols",
+  "symbolId": "Symbol ID",
+  "downloadSprite": "Download sprite",
+  "copySnippet": "Copy HTML",
+  "copiedSnippet": "Copied",
+  "copyFailed": "Copy failed",
+  "removeIcon": "Remove {name}",
+  "invalidSvg": "Open a well-formed SVG file.",
+  "invalidSize": "Add a valid viewBox or positive width and height to the SVG.",
+  "unsupportedStyle": "Convert the embedded stylesheet to inline styles or SVG attributes and try again.",
+  "duplicateId": "Give the elements inside this SVG distinct IDs.",
+  "readError": "Could not read this file. Try opening it again.",
+  "loadError": "Could not load the generator. Refresh the page and try again."
+}

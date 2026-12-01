@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "Chọn tệp SVG",
+  "addIcons": "Thêm tệp SVG",
+  "dropIcons": "Hoặc thả tệp SVG vào đây",
+  "iconCount": "Đã thêm {count} biểu tượng",
+  "tryExample": "Thử ví dụ",
+  "reading": "Đang chuẩn bị biểu tượng SVG…",
+  "symbols": "Các symbol SVG",
+  "symbolId": "ID của symbol",
+  "downloadSprite": "Tải sprite",
+  "copySnippet": "Sao chép HTML",
+  "copiedSnippet": "Đã sao chép",
+  "copyFailed": "Không thể sao chép",
+  "removeIcon": "Xóa {name}",
+  "invalidSvg": "Hãy mở tệp SVG có cú pháp hợp lệ.",
+  "invalidSize": "Hãy thêm viewBox hợp lệ hoặc đặt chiều rộng và chiều cao của SVG lớn hơn 0.",
+  "unsupportedStyle": "Hãy chuyển CSS nhúng thành kiểu nội tuyến hoặc thuộc tính SVG rồi thử lại.",
+  "duplicateId": "Hãy đặt ID riêng cho từng phần tử có ID trong SVG này.",
+  "readError": "Không đọc được tệp này. Hãy thử mở lại.",
+  "loadError": "Không tải được trình tạo sprite. Hãy tải lại trang rồi thử lại."
+}

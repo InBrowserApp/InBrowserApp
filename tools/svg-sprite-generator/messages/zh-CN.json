@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "选择 SVG 文件",
+  "addIcons": "添加 SVG 文件",
+  "dropIcons": "也可以将 SVG 文件拖到此处",
+  "iconCount": "已添加 {count} 个图标",
+  "tryExample": "试用示例",
+  "reading": "正在处理 SVG 图标…",
+  "symbols": "SVG 符号",
+  "symbolId": "符号 ID",
+  "downloadSprite": "下载 Sprite",
+  "copySnippet": "复制 HTML",
+  "copiedSnippet": "已复制",
+  "copyFailed": "复制失败",
+  "removeIcon": "移除 {name}",
+  "invalidSvg": "请打开格式正确的 SVG 文件。",
+  "invalidSize": "请为 SVG 添加有效的 viewBox，或将宽度和高度都设为正数。",
+  "unsupportedStyle": "请将内嵌样式表改为内联样式或 SVG 属性后重试。",
+  "duplicateId": "请为这个 SVG 中的元素设置各不相同的 ID。",
+  "readError": "无法读取此文件。请重新打开。",
+  "loadError": "生成工具加载失败。请刷新页面后重试。"
+}

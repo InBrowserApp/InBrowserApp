@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "اختيار ملفات SVG",
+  "addIcons": "إضافة ملفات SVG",
+  "dropIcons": "أو أفلت ملفات SVG هنا",
+  "iconCount": "الأيقونات المضافة ({count})",
+  "tryExample": "جرّب مثالًا",
+  "reading": "جارٍ تجهيز أيقونات SVG…",
+  "symbols": "رموز SVG",
+  "symbolId": "معرّف الرمز",
+  "downloadSprite": "تنزيل ملف السبرايت",
+  "copySnippet": "نسخ كود HTML",
+  "copiedSnippet": "تم النسخ",
+  "copyFailed": "تعذّر النسخ",
+  "removeIcon": "إزالة \u2068{name}\u2069",
+  "invalidSvg": "افتح ملف SVG سليم البنية.",
+  "invalidSize": "أضف سمة viewBox صالحة أو حدّد عرضًا وارتفاعًا بقيم موجبة في ملف SVG.",
+  "unsupportedStyle": "حوّل ورقة الأنماط المضمّنة إلى أنماط داخل عناصر SVG أو إلى سمات SVG، ثم حاول مجددًا.",
+  "duplicateId": "غيّر المعرّفات المكرّرة داخل ملف SVG لتصبح فريدة.",
+  "readError": "تعذّرت قراءة هذا الملف. حاول فتحه مجددًا.",
+  "loadError": "تعذّر تحميل مولّد السبرايت. حدّث الصفحة وحاول مجددًا."
+}

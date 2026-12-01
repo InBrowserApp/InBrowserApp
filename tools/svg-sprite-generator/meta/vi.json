@@ -1,0 +1,4 @@
+{
+  "name": "Trình tạo sprite SVG",
+  "description": "Gộp các biểu tượng SVG thành một sprite chứa các symbol có thể tái sử dụng. Xem trước từng biểu tượng, sao chép đoạn mã HTML dùng thẻ use và tải sprite ngay trong trình duyệt."
+}

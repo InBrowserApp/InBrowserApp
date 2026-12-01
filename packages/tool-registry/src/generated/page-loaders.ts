@@ -678,6 +678,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "survey-sample-size-calculator": () =>
     import("@tool/survey-sample-size-calculator/page"),
   "svg-optimizer": () => import("@tool/svg-optimizer/page"),
+  "svg-sprite-generator": () => import("@tool/svg-sprite-generator/page"),
   "svg-to-dxf-converter": () => import("@tool/svg-to-dxf-converter/page"),
   "svg-to-image-converter": () => import("@tool/svg-to-image-converter/page"),
   "svg-to-pdf-converter": () => import("@tool/svg-to-pdf-converter/page"),
