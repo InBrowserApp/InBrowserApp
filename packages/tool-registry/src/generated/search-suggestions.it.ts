@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "Rinomina file in blocco",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "Convertitore di immagini in blocco – JPG, PNG e WebP",
     slug: "batch-image-converter",

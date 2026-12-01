@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "إعادة تسمية الملفات دفعة واحدة",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "محول الصور دفعة واحدة – JPG وPNG وWebP",
     slug: "batch-image-converter",

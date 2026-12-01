@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "Renomear ficheiros em lote",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "Conversor de imagens em lote – JPG, PNG e WebP",
     slug: "batch-image-converter",

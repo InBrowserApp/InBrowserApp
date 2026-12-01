@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "파일 일괄 이름 변경",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "이미지 일괄 변환기 – JPG, PNG 및 WebP",
     slug: "batch-image-converter",

@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "Bestanden in batches hernoemen",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "Afbeeldingen in bulk converteren – JPG, PNG en WebP",
     slug: "batch-image-converter",

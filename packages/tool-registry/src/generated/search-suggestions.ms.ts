@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "Penukar Nama Fail Secara Pukal",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "Penukar Imej Pukal – JPG, PNG dan WebP",
     slug: "batch-image-converter",

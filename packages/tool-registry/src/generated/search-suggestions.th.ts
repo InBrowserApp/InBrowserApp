@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "เปลี่ยนชื่อไฟล์หลายไฟล์",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "แปลงรูปภาพหลายไฟล์ – JPG, PNG และ WebP",
     slug: "batch-image-converter",

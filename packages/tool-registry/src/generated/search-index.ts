@@ -6452,6 +6452,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "batch-file-renamer",
+    category: "developer",
+    icon: "file-pen-line",
+    tags: [
+      "file",
+      "bulk",
+      "batch",
+      "rename",
+      "filename",
+      "number files",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "إعادة تسمية الملفات دفعة واحدة",
+        description:
+          "أعد تسمية عدة ملفات باستخدام البحث والاستبدال أو البادئات أو اللواحق أو الترقيم. عاين أسماء الملفات الجديدة ونزّل النسخ المعاد تسميتها في ملف ZIP.",
+      },
+      de: {
+        name: "Dateien stapelweise umbenennen",
+        description:
+          "Benenne mehrere Dateien per Suchen und Ersetzen, Präfix, Suffix oder Nummerierung um. Prüfe die neuen Dateinamen und lade umbenannte Kopien als ZIP herunter.",
+      },
+      en: {
+        name: "Batch File Renamer",
+        description:
+          "Rename multiple files with find and replace, prefixes, suffixes, or numbering. Preview new filenames and download the renamed copies in a ZIP.",
+      },
+      es: {
+        name: "Renombrador de archivos por lotes",
+        description:
+          "Cambia el nombre de varios archivos con búsqueda y sustitución, prefijos, sufijos o numeración. Previsualiza los nombres nuevos y descarga las copias renombradas en un ZIP.",
+      },
+      fr: {
+        name: "Renommer des fichiers par lot",
+        description:
+          "Renommez plusieurs fichiers par recherche et remplacement, ajout de préfixes ou suffixes, ou numérotation. Prévisualisez les nouveaux noms et téléchargez les copies renommées dans un ZIP.",
+      },
+      he: {
+        name: "שינוי שמות קבצים באצווה",
+        description:
+          "שנו שמות של כמה קבצים באמצעות חיפוש והחלפה, תחיליות, סופיות או מספור. הציגו תצוגה מקדימה של השמות החדשים והורידו עותקים ששמם שונה בקובץ ZIP.",
+      },
+      hi: {
+        name: "एक साथ फ़ाइल नाम बदलें",
+        description:
+          "ढूँढ़ें और बदलें, प्रीफ़िक्स, सफ़िक्स या नंबरिंग से कई फ़ाइलों के नाम बदलें। नए नामों का प्रीव्यू देखें और बदले नाम वाली कॉपियाँ ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengubah Nama Berkas Massal",
+        description:
+          "Ubah nama banyak berkas dengan cari dan ganti, awalan, akhiran, atau penomoran. Pratinjau nama baru dan unduh salinan yang telah diubah namanya dalam ZIP.",
+      },
+      it: {
+        name: "Rinomina file in blocco",
+        description:
+          "Rinomina più file con trova e sostituisci, prefissi, suffissi o numerazione. Visualizza i nuovi nomi e scarica le copie rinominate in un ZIP.",
+      },
+      ja: {
+        name: "ファイル一括リネーム",
+        description:
+          "検索と置換、接頭辞、接尾辞、連番で複数のファイル名を変更します。新しいファイル名を確認し、変更したコピーをZIPでダウンロードできます。",
+      },
+      ko: {
+        name: "파일 일괄 이름 변경",
+        description:
+          "찾기 및 바꾸기, 접두사, 접미사 또는 번호로 여러 파일의 이름을 변경합니다. 새 파일 이름을 미리 보고 이름이 변경된 복사본을 ZIP으로 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar Nama Fail Secara Pukal",
+        description:
+          "Tukar nama beberapa fail dengan cari dan ganti, awalan, akhiran atau penomboran. Pratonton nama fail baharu dan muat turun salinan yang ditukar nama dalam ZIP.",
+      },
+      nl: {
+        name: "Bestanden in batches hernoemen",
+        description:
+          "Hernoem meerdere bestanden met zoeken en vervangen, voorvoegsels, achtervoegsels of nummering. Bekijk de nieuwe bestandsnamen en download de hernoemde kopieën in een ZIP.",
+      },
+      no: {
+        name: "Gi flere filer nytt navn",
+        description:
+          "Gi flere filer nytt navn med søk og erstatt, prefiks, suffiks eller nummerering. Forhåndsvis nye filnavn og last ned kopiene med nye navn i en ZIP-fil.",
+      },
+      pl: {
+        name: "Grupowa zmiana nazw plików",
+        description:
+          "Zmień nazwy wielu plików przez wyszukiwanie i zastępowanie, dodawanie prefiksów, sufiksów lub numerowanie. Sprawdź podgląd i pobierz kopie w pliku ZIP.",
+      },
+      pt: {
+        name: "Renomear ficheiros em lote",
+        description:
+          "Altere o nome de vários ficheiros com pesquisa e substituição, prefixos, sufixos ou numeração. Pré-visualize os novos nomes e descarregue as cópias renomeadas num ZIP.",
+      },
+      ru: {
+        name: "Пакетное переименование файлов",
+        description:
+          "Переименуйте несколько файлов с помощью поиска и замены, префиксов, суффиксов или нумерации. Просмотрите новые имена и скачайте переименованные копии в ZIP.",
+      },
+      sv: {
+        name: "Byt namn på flera filer",
+        description:
+          "Byt namn på flera filer med sök och ersätt, prefix, suffix eller numrering. Förhandsgranska nya filnamn och ladda ned de omdöpta kopiorna i en ZIP-fil.",
+      },
+      th: {
+        name: "เปลี่ยนชื่อไฟล์หลายไฟล์",
+        description:
+          "เปลี่ยนชื่อไฟล์หลายไฟล์ด้วยการค้นหาและแทนที่ เพิ่มข้อความนำหน้า ต่อท้าย หรือใส่หมายเลข ดูตัวอย่างชื่อใหม่และดาวน์โหลดสำเนาที่เปลี่ยนชื่อเป็น ZIP",
+      },
+      tr: {
+        name: "Toplu Dosya Yeniden Adlandırıcı",
+        description:
+          "Bul ve değiştir, önek, sonek veya numaralandırma ile birden fazla dosyayı yeniden adlandırın. Yeni dosya adlarını önizleyin ve yeniden adlandırılmış kopyaları ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Đổi tên tệp hàng loạt",
+        description:
+          "Đổi tên nhiều tệp bằng cách tìm và thay thế, thêm tiền tố, hậu tố hoặc đánh số. Xem trước tên tệp mới và tải các bản sao đã đổi tên trong tệp ZIP.",
+      },
+      "zh-CN": {
+        name: "批量文件重命名",
+        description:
+          "用查找替换、前缀、后缀或编号批量重命名文件。实时预览新文件名，再下载包含重命名副本的 ZIP。",
+      },
+      "zh-TW": {
+        name: "批次重新命名檔案",
+        description:
+          "使用尋找並取代、前綴、後綴或編號重新命名多個檔案。預覽新檔名並將重新命名的副本下載為 ZIP。",
+      },
+    },
+  },
+  {
     slug: "batch-image-converter",
     category: "image",
     icon: "image",

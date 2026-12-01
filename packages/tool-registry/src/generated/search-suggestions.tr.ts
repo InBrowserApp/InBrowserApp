@@ -253,6 +253,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "developer",
+    name: "Toplu Dosya Yeniden Adlandırıcı",
+    slug: "batch-file-renamer",
+  },
+  {
     category: "image",
     name: "Toplu görsel dönüştürücü – JPG, PNG ve WebP",
     slug: "batch-image-converter",
