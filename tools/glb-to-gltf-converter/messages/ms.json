@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Pilih fail GLB",
+  "changeFile": "Ganti fail",
+  "dropHint": "atau lepaskan model .glb di sini",
+  "privacy": "Model kekal pada peranti anda.",
+  "example": "Cuba GLB bertekstur",
+  "working": "Memisahkan kandungan GLB…",
+  "failed": "GLB ini tidak dapat dibuka. Cuba model glTF 2.0 binari lain.",
+  "unsupported": "GLB ini mengandungi blok data binari tambahan yang tidak boleh disimpan dalam fail glTF berasingan.",
+  "ready": "Pakej glTF sedia",
+  "downloadZip": "Muat turun ZIP glTF",
+  "textures": "Tekstur yang diekstrak",
+  "downloadTexture": "Muat turun",
+  "noTextures": "Model ini tiada tekstur terbenam.",
+  "external": "Model ini merujuk kepada fail luaran. Simpan fail itu pada laluan yang disenaraikan relatif kepada fail glTF yang dieksport."
+}

@@ -19874,6 +19874,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "glb-to-gltf-converter",
+    language: "ar",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "de",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "en",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "es",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "fr",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "he",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "hi",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "id",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "it",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "ja",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "ko",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "ms",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "nl",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "no",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "pl",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "pt",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "ru",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "sv",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "th",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "tr",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "vi",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "glb-to-gltf-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "gltf-to-glb-converter",
     language: "ar",
   },

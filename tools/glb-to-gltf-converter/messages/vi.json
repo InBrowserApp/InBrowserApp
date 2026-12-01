@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Chọn tệp GLB",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả mô hình .glb vào đây",
+  "privacy": "Mô hình được giữ trên thiết bị của bạn.",
+  "example": "Thử GLB có họa tiết",
+  "working": "Đang tách các tệp từ GLB…",
+  "failed": "Không mở được tệp GLB này. Hãy thử một mô hình glTF 2.0 nhị phân khác.",
+  "unsupported": "Tệp GLB này chứa các khối dữ liệu nhị phân bổ sung không thể lưu trong các tệp glTF riêng.",
+  "ready": "Gói glTF đã sẵn sàng",
+  "downloadZip": "Tải xuống ZIP glTF",
+  "textures": "Họa tiết đã trích xuất",
+  "downloadTexture": "Tải xuống",
+  "noTextures": "Mô hình này không có họa tiết nhúng.",
+  "external": "Mô hình này tham chiếu đến các tệp bên ngoài. Hãy giữ các tệp đó ở đường dẫn đã liệt kê, tính từ vị trí của tệp glTF đã xuất."
+}

@@ -1,0 +1,16 @@
+{
+  "chooseFile": "GLB dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya .glb modelini buraya bırakın",
+  "privacy": "Modeliniz cihazınızda kalır.",
+  "example": "Dokulu GLB örneğini dene",
+  "working": "GLB içeriği ayrı dosyalara çıkarılıyor…",
+  "failed": "Bu GLB dosyası açılamadı. Başka bir ikili glTF 2.0 modeli deneyin.",
+  "unsupported": "Bu GLB dosyası, ayrı glTF dosyalarında saklanamayan ek ikili veri blokları içeriyor.",
+  "ready": "glTF paketi hazır",
+  "downloadZip": "glTF ZIP dosyasını indir",
+  "textures": "Çıkarılan dokular",
+  "downloadTexture": "İndir",
+  "noTextures": "Bu model gömülü doku içermiyor.",
+  "external": "Bu model harici dosyalara başvuruyor. Bu dosyaları dışa aktarılan glTF dosyasına göre listelenen yollarda tutun."
+}

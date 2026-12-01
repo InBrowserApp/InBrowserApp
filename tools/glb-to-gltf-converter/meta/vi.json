@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi GLB sang glTF",
+  "description": "Chuyển GLB thành các tệp glTF, BIN và họa tiết riêng. Tải mô hình dưới dạng ZIP hoặc trích xuất từng ảnh ở định dạng gốc."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "GLB 轉 glTF 轉換器",
+  "description": "將 GLB 轉換為分離的 glTF、BIN 和紋理檔案。以 ZIP 下載模型，或以原始格式擷取個別圖片。"
+}

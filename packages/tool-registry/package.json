@@ -223,6 +223,7 @@
     "@tool/github-actions-workflow-validator": "workspace:*",
     "@tool/gitignore-generator": "workspace:*",
     "@tool/glb-compressor": "workspace:*",
+    "@tool/glb-to-gltf-converter": "workspace:*",
     "@tool/gltf-to-glb-converter": "workspace:*",
     "@tool/gltf-viewer": "workspace:*",
     "@tool/gpu-information": "workspace:*",

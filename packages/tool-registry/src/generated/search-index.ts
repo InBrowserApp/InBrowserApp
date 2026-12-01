@@ -27817,6 +27817,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "glb-to-gltf-converter",
+    category: "3d-cad",
+    icon: "archive",
+    tags: [
+      "glb to gltf",
+      "glb",
+      "gltf",
+      "textures",
+      "extract",
+      "binary gltf",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل GLB إلى glTF",
+        description:
+          "حوّل ملف GLB إلى ملفات glTF وBIN وصور خامات منفصلة. نزّل النموذج في أرشيف ZIP أو استخرج كل صورة بصيغتها الأصلية.",
+      },
+      de: {
+        name: "GLB-zu-glTF-Konverter",
+        description:
+          "Wandle ein GLB-Modell in separate glTF-, BIN- und Texturdateien um. Lade das Modell als ZIP-Datei herunter oder extrahiere einzelne Bilder in ihren Originalformaten.",
+      },
+      en: {
+        name: "GLB to glTF Converter",
+        description:
+          "Convert a GLB to separate glTF, BIN, and texture files. Download the model as a ZIP or extract individual images in their original formats.",
+      },
+      es: {
+        name: "Conversor de GLB a glTF",
+        description:
+          "Convierte un GLB en archivos glTF, BIN y texturas separados. Descarga el modelo en un ZIP o extrae imágenes individuales en su formato original.",
+      },
+      fr: {
+        name: "Convertisseur GLB en glTF",
+        description:
+          "Convertissez un GLB en fichiers glTF, BIN et textures séparés. Téléchargez le modèle dans une archive ZIP ou extrayez les images une par une dans leur format d’origine.",
+      },
+      he: {
+        name: "ממיר GLB ל־glTF",
+        description:
+          "המירו קובץ GLB לקובצי glTF, BIN ומרקמים נפרדים. הורידו את המודל כקובץ ZIP או חלצו תמונות בודדות בפורמט המקורי שלהן.",
+      },
+      hi: {
+        name: "GLB से glTF कन्वर्टर",
+        description:
+          "GLB को अलग-अलग glTF, BIN और टेक्सचर फ़ाइलों में बदलें। मॉडल को ZIP के रूप में डाउनलोड करें या अलग-अलग इमेज उनके मूल फ़ॉर्मैट में निकालें।",
+      },
+      id: {
+        name: "Konverter GLB ke glTF",
+        description:
+          "Konversi GLB menjadi file glTF, BIN, dan tekstur terpisah. Unduh model sebagai ZIP atau ekstrak setiap gambar dalam format aslinya.",
+      },
+      it: {
+        name: "Convertitore da GLB a glTF",
+        description:
+          "Converti un GLB in file glTF, BIN e texture separati. Scarica il modello in un archivio ZIP o estrai singole immagini nei formati originali.",
+      },
+      ja: {
+        name: "GLB glTF 変換",
+        description:
+          "GLB を分離形式の glTF、BIN、テクスチャファイルに変換。モデルを ZIP でダウンロードするか、画像を元の形式で個別に取り出せます。",
+      },
+      ko: {
+        name: "GLB glTF 변환기",
+        description:
+          "GLB를 분리된 glTF, BIN 및 텍스처 파일로 변환하세요. 모델을 ZIP으로 다운로드하거나 개별 이미지를 원래 형식으로 추출할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar GLB kepada glTF",
+        description:
+          "Tukar GLB kepada fail glTF, BIN dan tekstur yang berasingan. Muat turun model sebagai ZIP atau ekstrak imej satu demi satu dalam format asalnya.",
+      },
+      nl: {
+        name: "GLB naar glTF-converter",
+        description:
+          "Converteer GLB naar losse glTF-, BIN- en textuurbestanden. Download het model als ZIP of haal afzonderlijke afbeeldingen op in hun oorspronkelijke indeling.",
+      },
+      no: {
+        name: "GLB til glTF-konverterer",
+        description:
+          "Konverter en GLB-fil til separate glTF-, BIN- og teksturfiler. Last ned modellen som ZIP, eller trekk ut enkeltbilder i originalformatet.",
+      },
+      pl: {
+        name: "Konwerter GLB na glTF",
+        description:
+          "Konwertuj GLB na osobne pliki glTF, BIN i tekstury. Pobierz model jako ZIP lub wyodrębnij pojedyncze obrazy w ich oryginalnych formatach.",
+      },
+      pt: {
+        name: "Conversor de GLB para glTF",
+        description:
+          "Converta um GLB em arquivos glTF, BIN e texturas separados. Baixe o modelo em um ZIP ou extraia imagens individuais nos formatos originais.",
+      },
+      ru: {
+        name: "Конвертер GLB в glTF",
+        description:
+          "Преобразуйте GLB в отдельные файлы glTF, BIN и текстур. Скачайте модель как ZIP-архив или извлеките отдельные изображения в исходных форматах.",
+      },
+      sv: {
+        name: "GLB till glTF-konverterare",
+        description:
+          "Konvertera en GLB-fil till separata glTF-, BIN- och texturfiler. Ladda ner modellen som ZIP eller extrahera enskilda bilder i originalformat.",
+      },
+      th: {
+        name: "โปรแกรมแปลง GLB เป็น glTF",
+        description:
+          "แปลง GLB เป็นไฟล์ glTF, BIN และเท็กซ์เจอร์แยกกัน ดาวน์โหลดโมเดลเป็น ZIP หรือแยกรูปภาพทีละไฟล์ในรูปแบบเดิม",
+      },
+      tr: {
+        name: "GLB’den glTF’ye Dönüştürücü",
+        description:
+          "GLB dosyasını ayrı glTF, BIN ve doku dosyalarına dönüştürün. Modeli ZIP olarak indirin veya görselleri özgün biçimlerinde tek tek çıkarın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi GLB sang glTF",
+        description:
+          "Chuyển GLB thành các tệp glTF, BIN và họa tiết riêng. Tải mô hình dưới dạng ZIP hoặc trích xuất từng ảnh ở định dạng gốc.",
+      },
+      "zh-CN": {
+        name: "GLB 转 glTF 转换器",
+        description:
+          "将 GLB 转换为分离的 glTF、BIN 和纹理文件。以 ZIP 下载模型，或以原始格式提取单张图片。",
+      },
+      "zh-TW": {
+        name: "GLB 轉 glTF 轉換器",
+        description:
+          "將 GLB 轉換為分離的 glTF、BIN 和紋理檔案。以 ZIP 下載模型，或以原始格式擷取個別圖片。",
+      },
+    },
+  },
+  {
     slug: "gltf-to-glb-converter",
     category: "3d-cad",
     icon: "arrow-left-right",

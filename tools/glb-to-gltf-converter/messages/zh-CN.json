@@ -1,0 +1,16 @@
+{
+  "chooseFile": "选择 GLB 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将 .glb 模型拖放到此处",
+  "privacy": "模型始终保留在此设备上。",
+  "example": "试用带贴图的 GLB",
+  "working": "正在分离 GLB 文件…",
+  "failed": "无法打开此 GLB。请尝试其他 glTF 2.0 二进制模型。",
+  "unsupported": "此 GLB 包含无法保存到分离式 glTF 文件中的额外二进制区块。",
+  "ready": "glTF 文件包已就绪",
+  "downloadZip": "下载 glTF ZIP",
+  "textures": "提取的纹理",
+  "downloadTexture": "下载",
+  "noTextures": "此模型没有嵌入的纹理。",
+  "external": "此模型引用了外部文件。请将这些文件保留在导出的 glTF 旁边所列的路径中。"
+}

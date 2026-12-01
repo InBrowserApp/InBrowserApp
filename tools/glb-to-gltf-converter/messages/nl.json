@@ -1,0 +1,16 @@
+{
+  "chooseFile": "GLB-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een .glb-model hierheen",
+  "privacy": "Je model blijft op dit apparaat.",
+  "example": "GLB met textuur proberen",
+  "working": "Bestanden uit GLB worden uitgepakt…",
+  "failed": "Het GLB-bestand kon niet worden geopend. Probeer een ander binair glTF 2.0-model.",
+  "unsupported": "Dit GLB-bestand bevat extra binaire blokken die niet in losse glTF-bestanden kunnen worden opgeslagen.",
+  "ready": "glTF-pakket klaar",
+  "downloadZip": "glTF-ZIP downloaden",
+  "textures": "Uitgepakte texturen",
+  "downloadTexture": "Downloaden",
+  "noTextures": "Dit model heeft geen ingesloten texturen.",
+  "external": "Dit model verwijst naar externe bestanden. Bewaar die op de vermelde paden ten opzichte van het geëxporteerde glTF-bestand."
+}
