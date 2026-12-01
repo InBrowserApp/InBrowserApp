@@ -158,6 +158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-noise-reduction",
   },
   {
+    category: "music",
+    name: "Analiza wysokości dźwięku w nagraniu",
+    slug: "audio-pitch-analyzer",
+  },
+  {
     category: "audio",
     name: "Rejestrator audio",
     slug: "audio-recorder",

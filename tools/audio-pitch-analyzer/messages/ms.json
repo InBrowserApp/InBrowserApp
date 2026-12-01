@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih fail audio",
+  "changeFile": "Tukar fail audio",
+  "dropHint": "atau lepaskan fail audio di sini",
+  "privacy": "Audio kekal pada peranti ini.",
+  "example": "Cuba contoh",
+  "record": "Rakam dengan mikrofon",
+  "starting": "Membuka mikrofon…",
+  "stop": "Hentikan rakaman",
+  "recording": "Sedang merakam…",
+  "analyzing": "Menganalisis pic…",
+  "unreadable": "Audio ini tidak dapat dianalisis. Cuba rakaman atau fail lain.",
+  "micError": "Audio tidak dapat dirakam. Semak kebenaran mikrofon atau buka fail audio.",
+  "chart": "Pic mengikut masa",
+  "frequency": "Pic (Hz)",
+  "time": "Masa (s)",
+  "noPitch": "Tiada pic yang dapat dikesan dengan yakin dalam rakaman ini.",
+  "pitchGap": "Pic tidak dikesan",
+  "playback": "Mainkan rakaman asal"
+}

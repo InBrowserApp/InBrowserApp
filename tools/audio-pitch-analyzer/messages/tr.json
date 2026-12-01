@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Ses dosyası seç",
+  "changeFile": "Ses dosyasını değiştir",
+  "dropHint": "veya bir ses dosyasını buraya bırakın",
+  "privacy": "Ses kaydınız bu cihazda kalır.",
+  "example": "Bir örnek dene",
+  "record": "Mikrofonla kaydet",
+  "starting": "Mikrofon açılıyor…",
+  "stop": "Kaydı durdur",
+  "recording": "Kaydediliyor…",
+  "analyzing": "Perde analiz ediliyor…",
+  "unreadable": "Bu ses analiz edilemedi. Başka bir kayıt veya dosya deneyin.",
+  "micError": "Ses kaydedilemedi. Mikrofon iznini kontrol edin veya bir ses dosyası açın.",
+  "chart": "Zamana göre perde",
+  "frequency": "Perde (Hz)",
+  "time": "Zaman (s)",
+  "noPitch": "Bu kayıtta güvenilir bir perde değeri belirlenemedi.",
+  "pitchGap": "Perde belirlenemedi",
+  "playback": "Özgün kaydı dinle"
+}

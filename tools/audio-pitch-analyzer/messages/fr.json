@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choisir un fichier audio",
+  "changeFile": "Changer de fichier audio",
+  "dropHint": "ou déposez ici un fichier audio",
+  "privacy": "L’audio reste sur cet appareil.",
+  "example": "Essayer un exemple",
+  "record": "Enregistrer avec le microphone",
+  "starting": "Activation du microphone…",
+  "stop": "Arrêter l’enregistrement",
+  "recording": "Enregistrement en cours…",
+  "analyzing": "Analyse de la hauteur en cours…",
+  "unreadable": "Impossible d’analyser cet audio. Essayez un autre enregistrement ou fichier.",
+  "micError": "Impossible d’enregistrer. Vérifiez l’autorisation d’accès au microphone ou ouvrez un fichier audio.",
+  "chart": "Hauteur dans le temps",
+  "frequency": "Hauteur (Hz)",
+  "time": "Temps (s)",
+  "noPitch": "Aucune hauteur fiable n’a été détectée dans cet enregistrement.",
+  "pitchGap": "Hauteur indétectable",
+  "playback": "Écouter l’enregistrement original"
+}

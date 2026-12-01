@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     ".": "./src/wav.ts",
-    "./fft": "./src/fft.ts"
+    "./fft": "./src/fft.ts",
+    "./pitch": "./src/pitch.ts"
   }
 }

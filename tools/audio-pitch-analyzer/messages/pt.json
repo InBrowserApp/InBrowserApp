@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Escolher arquivo de áudio",
+  "changeFile": "Trocar arquivo de áudio",
+  "dropHint": "ou solte um arquivo de áudio aqui",
+  "privacy": "O áudio fica neste dispositivo.",
+  "example": "Testar um exemplo",
+  "record": "Gravar com o microfone",
+  "starting": "Ativando o microfone…",
+  "stop": "Parar gravação",
+  "recording": "Gravando…",
+  "analyzing": "Analisando a altura…",
+  "unreadable": "Não foi possível analisar este áudio. Tente outra gravação ou outro arquivo.",
+  "micError": "Não foi possível gravar. Confira a permissão de acesso ao microfone ou abra um arquivo de áudio.",
+  "chart": "Altura ao longo do tempo",
+  "frequency": "Altura (Hz)",
+  "time": "Tempo (s)",
+  "noPitch": "Não foi possível detectar a altura com segurança nesta gravação.",
+  "pitchGap": "Altura não detectada",
+  "playback": "Reproduzir a gravação original"
+}

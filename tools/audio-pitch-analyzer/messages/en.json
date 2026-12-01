@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choose an audio file",
+  "changeFile": "Change audio file",
+  "dropHint": "or drop an audio file here",
+  "privacy": "Audio stays on this device.",
+  "example": "Try an example",
+  "record": "Record with microphone",
+  "starting": "Opening microphone…",
+  "stop": "Stop recording",
+  "recording": "Recording…",
+  "analyzing": "Analyzing pitch…",
+  "unreadable": "Could not analyze this audio. Try another recording or file.",
+  "micError": "Could not record audio. Check microphone access or open an audio file.",
+  "chart": "Pitch over time",
+  "frequency": "Pitch (Hz)",
+  "time": "Time (s)",
+  "noPitch": "No reliable pitch was detected in this recording.",
+  "pitchGap": "No pitch detected",
+  "playback": "Play the original recording"
+}

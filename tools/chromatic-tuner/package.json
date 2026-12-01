@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "@workspace/localized-number": "workspace:*",
+    "@workspace/pcm-audio": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*"
   },

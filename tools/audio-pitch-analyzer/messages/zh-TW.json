@@ -1,0 +1,20 @@
+{
+  "chooseFile": "選擇音訊檔案",
+  "changeFile": "更換音訊檔案",
+  "dropHint": "或將音訊檔案拖放到這裡",
+  "privacy": "音訊保留在此裝置上。",
+  "example": "試用範例",
+  "record": "使用麥克風錄音",
+  "starting": "正在開啟麥克風…",
+  "stop": "停止錄音",
+  "recording": "正在錄音…",
+  "analyzing": "正在分析音高…",
+  "unreadable": "無法分析此音訊。請試試其他錄音或檔案。",
+  "micError": "無法錄音。請檢查麥克風存取權限，或開啟音訊檔案。",
+  "chart": "音高隨時間變化",
+  "frequency": "音高（Hz）",
+  "time": "時間（秒）",
+  "noPitch": "未在此錄音中偵測到可靠的音高。",
+  "pitchGap": "未偵測到音高",
+  "playback": "播放原始錄音"
+}

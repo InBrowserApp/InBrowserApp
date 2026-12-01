@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Välj en ljudfil",
+  "changeFile": "Byt ljudfil",
+  "dropHint": "eller dra hit en ljudfil",
+  "privacy": "Ljudet stannar på din enhet.",
+  "example": "Prova ett exempel",
+  "record": "Spela in med mikrofon",
+  "starting": "Startar mikrofonen …",
+  "stop": "Stoppa inspelningen",
+  "recording": "Spelar in …",
+  "analyzing": "Analyserar tonhöjd …",
+  "unreadable": "Det gick inte att analysera ljudet. Prova med en annan inspelning eller fil.",
+  "micError": "Det gick inte att spela in ljud. Kontrollera mikrofonbehörigheten eller öppna en ljudfil.",
+  "chart": "Tonhöjd över tid",
+  "frequency": "Tonhöjd (Hz)",
+  "time": "Tid (s)",
+  "noPitch": "Det gick inte att hitta någon tillförlitlig tonhöjd i inspelningen.",
+  "pitchGap": "Ingen tonhöjd hittades",
+  "playback": "Spela upp originalinspelningen"
+}

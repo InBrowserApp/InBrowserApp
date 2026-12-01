@@ -1,0 +1,20 @@
+{
+  "chooseFile": "选择音频文件",
+  "changeFile": "更换音频文件",
+  "dropHint": "或将音频文件拖放到这里",
+  "privacy": "音频保留在此设备上。",
+  "example": "试用示例",
+  "record": "使用麦克风录音",
+  "starting": "正在打开麦克风…",
+  "stop": "停止录音",
+  "recording": "正在录音…",
+  "analyzing": "正在分析音高…",
+  "unreadable": "无法分析此音频。请尝试其他录音或文件。",
+  "micError": "无法录音。请检查麦克风访问权限，或打开音频文件。",
+  "chart": "音高随时间变化",
+  "frequency": "音高（Hz）",
+  "time": "时间（秒）",
+  "noPitch": "未在此录音中检测到可靠音高。",
+  "pitchGap": "未检测到音高",
+  "playback": "播放原始录音"
+}

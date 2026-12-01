@@ -4,7 +4,10 @@ import { Volume2 } from "@workspace/ui/icons"
 import type { ComponentProps } from "react"
 
 export function AudioFilePicker(
-  props: Pick<ComponentProps<typeof FileDropPicker>, "name" | "labels"> & {
+  props: Pick<
+    ComponentProps<typeof FileDropPicker>,
+    "name" | "labels" | "example"
+  > & {
     onFile: (file: File) => void
   }
 ) {

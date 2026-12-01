@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Elegir un archivo de audio",
+  "changeFile": "Cambiar archivo de audio",
+  "dropHint": "o arrastra aquí un archivo de audio",
+  "privacy": "El audio se queda en este dispositivo.",
+  "example": "Probar un ejemplo",
+  "record": "Grabar con el micrófono",
+  "starting": "Activando el micrófono…",
+  "stop": "Detener grabación",
+  "recording": "Grabando…",
+  "analyzing": "Analizando la altura tonal…",
+  "unreadable": "No se pudo analizar este audio. Prueba con otra grabación u otro archivo.",
+  "micError": "No se pudo grabar el audio. Comprueba el acceso al micrófono o abre un archivo de audio.",
+  "chart": "Altura tonal a lo largo del tiempo",
+  "frequency": "Altura tonal (Hz)",
+  "time": "Tiempo (s)",
+  "noPitch": "No se detectó ninguna altura tonal con suficiente fiabilidad en esta grabación.",
+  "pitchGap": "Sin altura tonal detectada",
+  "playback": "Reproducir la grabación original"
+}
