@@ -1,0 +1,17 @@
+{
+  "starting": "原始值",
+  "ending": "新值",
+  "swap": "交換數值",
+  "result": "百分比變化",
+  "difference": "數值變化量",
+  "increase": "增加",
+  "decrease": "減少",
+  "unchanged": "無變化",
+  "zeroBase": "原始值為零時，百分比變化無定義。",
+  "negativeBase": "原始值為負時，計算使用其絕對值。",
+  "invalidNumber": "請輸入有效數字。",
+  "emptyResult": "請輸入兩個數值以查看變化。",
+  "copyPercentage": "複製百分比",
+  "copied": "已複製",
+  "copyFailed": "複製失敗"
+}

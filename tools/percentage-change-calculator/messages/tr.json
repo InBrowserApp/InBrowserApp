@@ -1,0 +1,17 @@
+{
+  "starting": "Başlangıç değeri",
+  "ending": "Son değer",
+  "swap": "Değerlerin yerini değiştir",
+  "result": "Yüzde değişim",
+  "difference": "Değer farkı",
+  "increase": "Artış",
+  "decrease": "Azalış",
+  "unchanged": "Değişim yok",
+  "zeroBase": "Başlangıç değeri sıfırsa yüzde değişim tanımsızdır.",
+  "negativeBase": "Başlangıç değeri negatifse paydada mutlak değeri kullanılır.",
+  "invalidNumber": "Geçerli bir sayı girin.",
+  "emptyResult": "Değişimi görmek için iki değeri de girin.",
+  "copyPercentage": "Yüzdeyi kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

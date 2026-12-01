@@ -1,0 +1,17 @@
+{
+  "starting": "元の値",
+  "ending": "新しい値",
+  "swap": "値を入れ替える",
+  "result": "増減率",
+  "difference": "増減量",
+  "increase": "増加",
+  "decrease": "減少",
+  "unchanged": "変化なし",
+  "zeroBase": "元の値がゼロの場合、増減率は定義できません。",
+  "negativeBase": "元の値が負の場合、その絶対値を使います。",
+  "invalidNumber": "有効な数値を入力してください。",
+  "emptyResult": "変化を見るには両方の値を入力してください。",
+  "copyPercentage": "増減率をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした"
+}

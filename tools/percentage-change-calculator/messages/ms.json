@@ -1,0 +1,17 @@
+{
+  "starting": "Nilai asal",
+  "ending": "Nilai akhir",
+  "swap": "Tukar nilai",
+  "result": "Perubahan peratusan",
+  "difference": "Beza nilai",
+  "increase": "Kenaikan",
+  "decrease": "Penurunan",
+  "unchanged": "Tiada perubahan",
+  "zeroBase": "Perubahan peratusan tidak tertakrif apabila nilai asal sifar.",
+  "negativeBase": "Jika nilai asal negatif, nilai mutlaknya digunakan sebagai pembahagi.",
+  "invalidNumber": "Masukkan nombor yang sah.",
+  "emptyResult": "Masukkan kedua-dua nilai untuk melihat perubahannya.",
+  "copyPercentage": "Salin peratusan",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

@@ -1,0 +1,17 @@
+{
+  "starting": "Wartość początkowa",
+  "ending": "Wartość końcowa",
+  "swap": "Zamień wartości",
+  "result": "Zmiana procentowa",
+  "difference": "Różnica wartości",
+  "increase": "Wzrost",
+  "decrease": "Spadek",
+  "unchanged": "Bez zmian",
+  "zeroBase": "Przy zerowej wartości początkowej zmiana procentowa jest nieokreślona.",
+  "negativeBase": "Gdy wartość początkowa jest ujemna, dzielnik to jej wartość bezwzględna.",
+  "invalidNumber": "Wpisz poprawną liczbę.",
+  "emptyResult": "Wpisz obie wartości, aby zobaczyć zmianę.",
+  "copyPercentage": "Skopiuj wynik procentowy",
+  "copied": "Skopiowano",
+  "copyFailed": "Kopiowanie się nie powiodło"
+}

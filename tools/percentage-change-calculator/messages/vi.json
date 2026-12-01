@@ -1,0 +1,17 @@
+{
+  "starting": "Giá trị ban đầu",
+  "ending": "Giá trị mới",
+  "swap": "Hoán đổi giá trị",
+  "result": "Mức thay đổi theo phần trăm",
+  "difference": "Chênh lệch giá trị",
+  "increase": "Tăng",
+  "decrease": "Giảm",
+  "unchanged": "Không đổi",
+  "zeroBase": "Không xác định được phần trăm thay đổi khi giá trị ban đầu bằng 0.",
+  "negativeBase": "Khi giá trị ban đầu âm, công cụ dùng giá trị tuyệt đối làm mẫu số.",
+  "invalidNumber": "Nhập số hợp lệ.",
+  "emptyResult": "Nhập cả hai giá trị để xem mức thay đổi.",
+  "copyPercentage": "Sao chép phần trăm",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được"
+}

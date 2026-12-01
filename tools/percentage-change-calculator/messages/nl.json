@@ -1,0 +1,17 @@
+{
+  "starting": "Beginwaarde",
+  "ending": "Eindwaarde",
+  "swap": "Wissel waarden om",
+  "result": "Procentuele verandering",
+  "difference": "Verschil in waarde",
+  "increase": "Stijging",
+  "decrease": "Daling",
+  "unchanged": "Geen verandering",
+  "zeroBase": "Bij een beginwaarde van nul is de procentuele verandering niet gedefinieerd.",
+  "negativeBase": "Bij een negatieve beginwaarde deelt de calculator door de absolute waarde ervan.",
+  "invalidNumber": "Vul een geldig getal in.",
+  "emptyResult": "Vul beide waarden in om de verandering te zien.",
+  "copyPercentage": "Percentage kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

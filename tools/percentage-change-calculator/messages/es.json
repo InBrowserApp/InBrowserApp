@@ -1,0 +1,17 @@
+{
+  "starting": "Valor inicial",
+  "ending": "Valor final",
+  "swap": "Intercambiar valores",
+  "result": "Variación porcentual",
+  "difference": "Diferencia con signo",
+  "increase": "Aumento",
+  "decrease": "Disminución",
+  "unchanged": "Sin cambios",
+  "zeroBase": "La variación porcentual no está definida si el valor inicial es cero.",
+  "negativeBase": "Si el valor inicial es negativo, se divide entre su valor absoluto.",
+  "invalidNumber": "Introduce un número válido.",
+  "emptyResult": "Introduce ambos valores para ver la variación.",
+  "copyPercentage": "Copiar porcentaje",
+  "copied": "Porcentaje copiado",
+  "copyFailed": "No se pudo copiar"
+}

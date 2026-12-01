@@ -36526,6 +36526,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "percentage-change-calculator",
+    language: "ar",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "de",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "en",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "es",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "fr",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "he",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "hi",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "id",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "it",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "ja",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "ko",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "ms",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "nl",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "no",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "pl",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "pt",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "ru",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "sv",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "th",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "tr",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "vi",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "percentage-change-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pgp-key-generator",
     language: "ar",
   },

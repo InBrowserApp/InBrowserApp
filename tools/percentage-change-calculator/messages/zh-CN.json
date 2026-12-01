@@ -1,0 +1,17 @@
+{
+  "starting": "初始值",
+  "ending": "最终值",
+  "swap": "交换数值",
+  "result": "百分比变化",
+  "difference": "数值变化量",
+  "increase": "增加",
+  "decrease": "减少",
+  "unchanged": "无变化",
+  "zeroBase": "初始值为零时，百分比变化无定义。",
+  "negativeBase": "初始值为负时，计算使用其绝对值。",
+  "invalidNumber": "请输入有效数字。",
+  "emptyResult": "请输入两个数值以查看变化。",
+  "copyPercentage": "复制百分比",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}
