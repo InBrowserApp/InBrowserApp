@@ -1,0 +1,4 @@
+{
+  "name": "Git-patchviewer",
+  "description": "Lees Git-patches en unified diffs. Plak de uitvoer van git diff of open een .patch- of .diff-bestand om gewijzigde bestanden, toevoegingen, verwijderingen en regelnummers te bekijken."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de patchs Git",
+  "description": "Lisez des patchs Git et des diffs unifiés. Collez la sortie de git diff ou ouvrez un fichier .patch ou .diff pour parcourir les fichiers concernés, les ajouts, les suppressions et les numéros de ligne."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Git 修補檔檢視器",
+  "description": "讀取 Git 修補檔與統一 diff。貼上 git diff 的輸出，或開啟 .patch 或 .diff 檔案，即可瀏覽變更的檔案、新增與刪除的內容及行號。"
+}

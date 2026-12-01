@@ -969,6 +969,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Git Yama Görüntüleyicisi",
+    slug: "git-patch-viewer",
+  },
+  {
+    category: "developer",
     name: "GitHub Actions İş Akışı Doğrulayıcı",
     slug: "github-actions-workflow-validator",
   },

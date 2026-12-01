@@ -57,6 +57,7 @@ describe("ToolIcon", () => {
       "binary",
       "braces",
       "credit-card",
+      "file-diff",
       "file-json-2",
       "file-text",
       "globe",

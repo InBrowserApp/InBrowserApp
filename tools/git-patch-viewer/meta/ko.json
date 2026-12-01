@@ -1,0 +1,4 @@
+{
+  "name": "Git 패치 뷰어",
+  "description": "Git 패치와 통합 diff를 읽어 보세요. git diff 출력을 붙여 넣거나 .patch 또는 .diff 파일을 열어 변경된 파일, 추가 및 삭제된 줄과 줄 번호를 살펴볼 수 있습니다."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Git Yama Görüntüleyicisi",
+  "description": "Git yamalarını ve birleşik farkları inceleyin. Değişen dosyaları, eklenen ve silinen satırları ve satır numaralarını görmek için git diff çıktısını yapıştırın veya .patch ya da .diff dosyası açın."
+}

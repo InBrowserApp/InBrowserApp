@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Patch Git",
+  "description": "Baca patch Git dan unified diff. Tempel keluaran git diff atau buka file .patch atau .diff untuk meninjau file yang berubah, baris yang ditambah atau dihapus, dan nomor baris."
+}

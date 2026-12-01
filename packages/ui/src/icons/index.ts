@@ -60,6 +60,7 @@ export {
   File,
   FileArchive,
   FileCheck,
+  FileDiff,
   FileCog,
   FileImage,
   FileJson2,
