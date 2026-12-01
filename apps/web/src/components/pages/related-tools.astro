@@ -20,7 +20,7 @@ const moreEntries = entries.slice(initialCount)
   <h2 id="related-tools-heading" class="font-heading text-xl tracking-[var(--tracking-display)] sm:text-2xl">
     {title}
   </h2>
-  <div class="overflow-hidden rounded-xl border border-border">
+  <div>
     <RelatedToolList entries={entries.slice(0, initialCount)} />
     {moreEntries.length > 0 && (
       <details class="group border-t border-border/70">
