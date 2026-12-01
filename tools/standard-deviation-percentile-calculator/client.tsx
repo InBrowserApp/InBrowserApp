@@ -126,7 +126,7 @@ export default function StatisticsCalculator({
           </div>
           <Textarea
             id={id + "-dataset"}
-            className="min-h-36 resize-y font-mono leading-6"
+            className="max-h-80 min-h-36 resize-y overflow-y-auto font-mono leading-6"
             dir="ltr"
             value={input}
             autoComplete="off"
