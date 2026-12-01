@@ -1,0 +1,4 @@
+{
+  "name": "Safetensors 뷰어",
+  "description": ".safetensors 모델 파일을 열어 텐서 이름, 형태, 데이터 형식과 메타데이터를 확인합니다. 브라우저에서 파일 헤더만 읽습니다."
+}

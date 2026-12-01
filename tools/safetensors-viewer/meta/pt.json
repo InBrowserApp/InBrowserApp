@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de Safetensors",
+  "description": "Abra um arquivo de modelo .safetensors para inspecionar nomes, dimensões e tipos de dados dos tensores, além dos metadados. O navegador lê apenas o cabeçalho."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Safetensors-viewer",
+  "description": "Open een .safetensors-modelbestand om tensornamen, dimensies, gegevenstypen en metadata te bekijken. Je browser leest alleen de bestandsheader."
+}

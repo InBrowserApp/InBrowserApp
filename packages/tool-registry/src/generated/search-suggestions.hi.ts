@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "developer",
+    name: "Safetensors व्यूअर",
+    slug: "safetensors-viewer",
+  },
+  {
     category: "misc",
     name: "GST, वैट और बिक्री कर कैलकुलेटर",
     slug: "sales-tax-calculator",

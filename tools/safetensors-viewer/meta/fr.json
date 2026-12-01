@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse Safetensors",
+  "description": "Ouvrez un fichier de modèle .safetensors pour examiner les noms, les dimensions et les types des tenseurs, ainsi que les métadonnées. Le navigateur lit uniquement l’en-tête."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Safetensors",
+  "description": "Buka file model .safetensors untuk melihat nama, bentuk, dan tipe data tensor serta metadata. Browser hanya membaca header file."
+}

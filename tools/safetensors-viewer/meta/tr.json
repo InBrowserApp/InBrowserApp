@@ -1,0 +1,4 @@
+{
+  "name": "Safetensors Görüntüleyici",
+  "description": "Tensör adlarını, boyutlarını, veri türlerini ve meta verileri incelemek için .safetensors model dosyası açın. Tarayıcınız yalnızca dosya başlığını okur."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Safetensors 檢視器",
+  "description": "開啟 .safetensors 模型檔案，檢視張量名稱、形狀、資料類型與中繼資料。瀏覽器只會讀取檔案標頭。"
+}

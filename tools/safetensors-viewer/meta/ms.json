@@ -1,0 +1,4 @@
+{
+  "name": "Pemapar Safetensors",
+  "description": "Buka fail model .safetensors untuk memeriksa nama, bentuk dan jenis data tensor serta metadata. Pelayar hanya membaca pengepala fail."
+}

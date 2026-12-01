@@ -1,0 +1,4 @@
+{
+  "name": "Safetensors-viser",
+  "description": "Åpne en .safetensors-modellfil for å se tensornavn, former, datatyper og metadata. Nettleseren leser bare filhodet."
+}

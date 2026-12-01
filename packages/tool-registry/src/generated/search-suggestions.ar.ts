@@ -2338,6 +2338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "s3-file-manager",
   },
   {
+    category: "developer",
+    name: "عارض Safetensors",
+    slug: "safetensors-viewer",
+  },
+  {
     category: "misc",
     name: "حاسبة ضريبة المبيعات والقيمة المضافة",
     slug: "sales-tax-calculator",
