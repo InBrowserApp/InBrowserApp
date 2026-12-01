@@ -2493,6 +2493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "misc",
+    name: "용액 농도 및 희석 계산기",
+    slug: "solution-concentration-calculator",
+  },
+  {
     category: "network",
     name: "SPF 레코드 구문 검사기",
     slug: "spf-record-validator",

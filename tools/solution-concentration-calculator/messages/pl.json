@@ -1,0 +1,17 @@
+{
+  "prepare": "Przygotuj roztwór",
+  "dilute": "Rozcieńcz roztwór",
+  "target": "Stężenie docelowe",
+  "stock": "Stężenie roztworu wyjściowego",
+  "concentrationUnit": "Jednostka stężenia",
+  "volume": "Objętość końcowa",
+  "volumeUnit": "Jednostka objętości",
+  "molarMass": "Masa molowa (g/mol)",
+  "solute": "Masa substancji",
+  "stockVolume": "Objętość roztworu wyjściowego",
+  "empty": "Wprowadź dane, aby obliczyć wynik.",
+  "invalid": "Stężenie docelowe może wynosić zero. Pozostałe wartości muszą być dodatnie.",
+  "tooConcentrated": "Stężenie docelowe nie może przekraczać stężenia roztworu wyjściowego.",
+  "prepareHint": "Rozpuść substancję i uzupełnij roztwór do objętości końcowej.",
+  "diluteHint": "Odmierz roztwór wyjściowy i uzupełnij roztwór do objętości końcowej."
+}

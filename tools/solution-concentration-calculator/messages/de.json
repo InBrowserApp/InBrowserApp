@@ -1,0 +1,17 @@
+{
+  "prepare": "Lösung herstellen",
+  "dilute": "Lösung verdünnen",
+  "target": "Zielkonzentration",
+  "stock": "Konzentration der Stammlösung",
+  "concentrationUnit": "Konzentrationseinheit",
+  "volume": "Endvolumen",
+  "volumeUnit": "Volumeneinheit",
+  "molarMass": "Molare Masse (g/mol)",
+  "solute": "Masse des gelösten Stoffes",
+  "stockVolume": "Volumen der Stammlösung",
+  "empty": "Gib die Werte ein, um ein Ergebnis zu berechnen.",
+  "invalid": "Die Zielkonzentration darf null sein. Geben Sie für die übrigen Größen positive Werte ein.",
+  "tooConcentrated": "Die Zielkonzentration darf die Konzentration der Stammlösung nicht überschreiten.",
+  "prepareHint": "Löse den Stoff und fülle die Lösung auf das Endvolumen auf.",
+  "diluteHint": "Miss die Stammlösung ab und fülle die Lösung auf das Endvolumen auf."
+}

@@ -1,0 +1,17 @@
+{
+  "prepare": "Sediakan larutan",
+  "dilute": "Cairkan larutan",
+  "target": "Kepekatan sasaran",
+  "stock": "Kepekatan larutan stok",
+  "concentrationUnit": "Unit kepekatan",
+  "volume": "Isi padu akhir",
+  "volumeUnit": "Unit isi padu",
+  "molarMass": "Jisim molar (g/mol)",
+  "solute": "Jisim zat terlarut",
+  "stockVolume": "Isi padu larutan stok",
+  "empty": "Masukkan nilai untuk mengira hasil.",
+  "invalid": "Kepekatan sasaran boleh sifar. Masukkan nilai positif untuk kuantiti lain.",
+  "tooConcentrated": "Kepekatan sasaran tidak boleh melebihi kepekatan stok.",
+  "prepareHint": "Larutkan zat terlarut dan tambah pelarut sehingga larutan mencapai isi padu akhir.",
+  "diluteHint": "Sukat larutan stok dan tambah pelarut sehingga larutan mencapai isi padu akhir."
+}

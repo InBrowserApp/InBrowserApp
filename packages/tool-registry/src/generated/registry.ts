@@ -65081,6 +65081,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["sha256-hash-text-or-file", "sha3-256-hash-text-or-file"],
   },
   {
+    slug: "solution-concentration-calculator",
+    category: "misc",
+    icon: "flask-conical",
+    tags: [
+      "solution concentration",
+      "dilution",
+      "molarity",
+      "C1V1 C2V2",
+      "stock solution",
+      "solute mass",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تركيز المحاليل والتخفيف",
+        description:
+          "احسب كتلة المذاب لتحضير محلول أو حجم المحلول الأصلي اللازم للتخفيف من التركيز والحجم النهائي.",
+      },
+      de: {
+        name: "Rechner für Lösungskonzentration und Verdünnung",
+        description:
+          "Berechne die benötigte Masse eines gelösten Stoffes oder das Volumen einer Stammlösung für eine Verdünnung.",
+      },
+      en: {
+        name: "Solution Concentration & Dilution Calculator",
+        description:
+          "Calculate solute mass to prepare a solution or stock volume for a dilution from concentration and final volume.",
+      },
+      es: {
+        name: "Calculadora de concentración y dilución de soluciones",
+        description:
+          "Calcula la masa de soluto para preparar una solución o el volumen de solución madre necesario para una dilución.",
+      },
+      fr: {
+        name: "Calculateur de concentration et de dilution de solutions",
+        description:
+          "Calculez la masse de soluté pour préparer une solution ou le volume de solution mère nécessaire à une dilution.",
+      },
+      he: {
+        name: "מחשבון ריכוז ודילול תמיסות",
+        description:
+          "חישוב מסת מומס להכנת תמיסה או נפח תמיסת אם לדילול, לפי הריכוז והנפח הסופי.",
+      },
+      hi: {
+        name: "विलयन सांद्रता और तनुकरण कैलकुलेटर",
+        description:
+          "सांद्रता और अंतिम आयतन से विलयन बनाने के लिए विलेय का द्रव्यमान या तनुकरण के लिए स्टॉक विलयन का आयतन निकालें।",
+      },
+      id: {
+        name: "Kalkulator Konsentrasi dan Pengenceran Larutan",
+        description:
+          "Hitung massa zat terlarut untuk membuat larutan atau volume larutan stok untuk pengenceran berdasarkan konsentrasi dan volume akhir.",
+      },
+      it: {
+        name: "Calcolatore di concentrazione e diluizione delle soluzioni",
+        description:
+          "Calcola la massa di soluto per preparare una soluzione o il volume di soluzione madre necessario per una diluizione.",
+      },
+      ja: {
+        name: "溶液の濃度・希釈計算機",
+        description:
+          "溶液の調製に必要な溶質の質量や、希釈に必要な原液の体積を計算します。",
+      },
+      ko: {
+        name: "용액 농도 및 희석 계산기",
+        description:
+          "용액을 만드는 데 필요한 용질 질량이나 희석에 필요한 원액 부피를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kepekatan dan Pencairan Larutan",
+        description:
+          "Kira jisim zat terlarut untuk menyediakan larutan atau isi padu larutan stok untuk pencairan berdasarkan kepekatan dan isi padu akhir.",
+      },
+      nl: {
+        name: "Calculator voor concentratie en verdunning van oplossingen",
+        description:
+          "Bereken de massa opgeloste stof voor een oplossing of het volume stockoplossing voor een verdunning.",
+      },
+      no: {
+        name: "Kalkulator for konsentrasjon og fortynning av løsninger",
+        description:
+          "Beregn massen av løst stoff for å lage en løsning eller volumet av stamløsning som trengs til en fortynning.",
+      },
+      pl: {
+        name: "Kalkulator stężenia i rozcieńczania roztworów",
+        description:
+          "Oblicz masę substancji potrzebną do przygotowania roztworu lub objętość roztworu wyjściowego potrzebną do rozcieńczenia.",
+      },
+      pt: {
+        name: "Calculadora de concentração e diluição de soluções",
+        description:
+          "Calcule a massa de soluto para preparar uma solução ou o volume de solução estoque necessário para uma diluição.",
+      },
+      ru: {
+        name: "Калькулятор концентрации и разбавления растворов",
+        description:
+          "Рассчитайте массу растворённого вещества для приготовления раствора или объём исходного раствора для разбавления.",
+      },
+      sv: {
+        name: "Kalkylator för lösningskoncentration och spädning",
+        description:
+          "Beräkna mängden löst ämne för en lösning eller volymen stamlösning som behövs för en spädning.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเข้มข้นและการเจือจางสารละลาย",
+        description:
+          "คำนวณมวลตัวถูกละลายสำหรับเตรียมสารละลาย หรือปริมาตรสารละลายตั้งต้นสำหรับเจือจาง จากความเข้มข้นและปริมาตรสุดท้าย",
+      },
+      tr: {
+        name: "Çözelti Derişimi ve Seyreltme Hesaplayıcı",
+        description:
+          "Derişim ve son hacimden çözelti hazırlamak için gereken çözünen kütlesini veya seyreltme için stok çözelti hacmini hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính nồng độ và pha loãng dung dịch",
+        description:
+          "Tính khối lượng chất tan để pha dung dịch hoặc thể tích dung dịch gốc để pha loãng từ nồng độ và thể tích cuối.",
+      },
+      "zh-CN": {
+        name: "溶液浓度与稀释计算器",
+        description:
+          "根据目标浓度和最终体积，计算配制溶液所需的溶质质量或稀释所需的原液体积。",
+      },
+      "zh-TW": {
+        name: "溶液濃度與稀釋計算機",
+        description:
+          "根據目標濃度和最終體積，計算配製溶液所需的溶質質量或稀釋所需的原液體積。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["molar-mass-calculator", "unit-converter"],
+  },
+  {
     slug: "spf-record-validator",
     category: "network",
     icon: "mail",
@@ -143613,6 +143745,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["sm3-hash"],
     relatedTools: ["sha256-hash-text-or-file", "sha3-256-hash-text-or-file"],
+  },
+  "solution-concentration-calculator": {
+    slug: "solution-concentration-calculator",
+    category: "misc",
+    icon: "flask-conical",
+    tags: [
+      "solution concentration",
+      "dilution",
+      "molarity",
+      "C1V1 C2V2",
+      "stock solution",
+      "solute mass",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تركيز المحاليل والتخفيف",
+        description:
+          "احسب كتلة المذاب لتحضير محلول أو حجم المحلول الأصلي اللازم للتخفيف من التركيز والحجم النهائي.",
+      },
+      de: {
+        name: "Rechner für Lösungskonzentration und Verdünnung",
+        description:
+          "Berechne die benötigte Masse eines gelösten Stoffes oder das Volumen einer Stammlösung für eine Verdünnung.",
+      },
+      en: {
+        name: "Solution Concentration & Dilution Calculator",
+        description:
+          "Calculate solute mass to prepare a solution or stock volume for a dilution from concentration and final volume.",
+      },
+      es: {
+        name: "Calculadora de concentración y dilución de soluciones",
+        description:
+          "Calcula la masa de soluto para preparar una solución o el volumen de solución madre necesario para una dilución.",
+      },
+      fr: {
+        name: "Calculateur de concentration et de dilution de solutions",
+        description:
+          "Calculez la masse de soluté pour préparer une solution ou le volume de solution mère nécessaire à une dilution.",
+      },
+      he: {
+        name: "מחשבון ריכוז ודילול תמיסות",
+        description:
+          "חישוב מסת מומס להכנת תמיסה או נפח תמיסת אם לדילול, לפי הריכוז והנפח הסופי.",
+      },
+      hi: {
+        name: "विलयन सांद्रता और तनुकरण कैलकुलेटर",
+        description:
+          "सांद्रता और अंतिम आयतन से विलयन बनाने के लिए विलेय का द्रव्यमान या तनुकरण के लिए स्टॉक विलयन का आयतन निकालें।",
+      },
+      id: {
+        name: "Kalkulator Konsentrasi dan Pengenceran Larutan",
+        description:
+          "Hitung massa zat terlarut untuk membuat larutan atau volume larutan stok untuk pengenceran berdasarkan konsentrasi dan volume akhir.",
+      },
+      it: {
+        name: "Calcolatore di concentrazione e diluizione delle soluzioni",
+        description:
+          "Calcola la massa di soluto per preparare una soluzione o il volume di soluzione madre necessario per una diluizione.",
+      },
+      ja: {
+        name: "溶液の濃度・希釈計算機",
+        description:
+          "溶液の調製に必要な溶質の質量や、希釈に必要な原液の体積を計算します。",
+      },
+      ko: {
+        name: "용액 농도 및 희석 계산기",
+        description:
+          "용액을 만드는 데 필요한 용질 질량이나 희석에 필요한 원액 부피를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kepekatan dan Pencairan Larutan",
+        description:
+          "Kira jisim zat terlarut untuk menyediakan larutan atau isi padu larutan stok untuk pencairan berdasarkan kepekatan dan isi padu akhir.",
+      },
+      nl: {
+        name: "Calculator voor concentratie en verdunning van oplossingen",
+        description:
+          "Bereken de massa opgeloste stof voor een oplossing of het volume stockoplossing voor een verdunning.",
+      },
+      no: {
+        name: "Kalkulator for konsentrasjon og fortynning av løsninger",
+        description:
+          "Beregn massen av løst stoff for å lage en løsning eller volumet av stamløsning som trengs til en fortynning.",
+      },
+      pl: {
+        name: "Kalkulator stężenia i rozcieńczania roztworów",
+        description:
+          "Oblicz masę substancji potrzebną do przygotowania roztworu lub objętość roztworu wyjściowego potrzebną do rozcieńczenia.",
+      },
+      pt: {
+        name: "Calculadora de concentração e diluição de soluções",
+        description:
+          "Calcule a massa de soluto para preparar uma solução ou o volume de solução estoque necessário para uma diluição.",
+      },
+      ru: {
+        name: "Калькулятор концентрации и разбавления растворов",
+        description:
+          "Рассчитайте массу растворённого вещества для приготовления раствора или объём исходного раствора для разбавления.",
+      },
+      sv: {
+        name: "Kalkylator för lösningskoncentration och spädning",
+        description:
+          "Beräkna mängden löst ämne för en lösning eller volymen stamlösning som behövs för en spädning.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเข้มข้นและการเจือจางสารละลาย",
+        description:
+          "คำนวณมวลตัวถูกละลายสำหรับเตรียมสารละลาย หรือปริมาตรสารละลายตั้งต้นสำหรับเจือจาง จากความเข้มข้นและปริมาตรสุดท้าย",
+      },
+      tr: {
+        name: "Çözelti Derişimi ve Seyreltme Hesaplayıcı",
+        description:
+          "Derişim ve son hacimden çözelti hazırlamak için gereken çözünen kütlesini veya seyreltme için stok çözelti hacmini hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính nồng độ và pha loãng dung dịch",
+        description:
+          "Tính khối lượng chất tan để pha dung dịch hoặc thể tích dung dịch gốc để pha loãng từ nồng độ và thể tích cuối.",
+      },
+      "zh-CN": {
+        name: "溶液浓度与稀释计算器",
+        description:
+          "根据目标浓度和最终体积，计算配制溶液所需的溶质质量或稀释所需的原液体积。",
+      },
+      "zh-TW": {
+        name: "溶液濃度與稀釋計算機",
+        description:
+          "根據目標濃度和最終體積，計算配製溶液所需的溶質質量或稀釋所需的原液體積。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["molar-mass-calculator", "unit-converter"],
   },
   "spf-record-validator": {
     slug: "spf-record-validator",

@@ -1,0 +1,17 @@
+{
+  "prepare": "配製溶液",
+  "dilute": "稀釋溶液",
+  "target": "目標濃度",
+  "stock": "原液濃度",
+  "concentrationUnit": "濃度單位",
+  "volume": "最終體積",
+  "volumeUnit": "體積單位",
+  "molarMass": "莫耳質量（g/mol）",
+  "solute": "溶質質量",
+  "stockVolume": "原液體積",
+  "empty": "輸入數值以計算結果。",
+  "invalid": "目標濃度可以為零或正數，其他數值須大於零。",
+  "tooConcentrated": "目標濃度不可高於原液濃度。",
+  "prepareHint": "溶解溶質，將溶液定容至最終體積。",
+  "diluteHint": "量取原液，將溶液定容至最終體積。"
+}

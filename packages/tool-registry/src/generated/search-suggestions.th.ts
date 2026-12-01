@@ -2493,6 +2493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "misc",
+    name: "เครื่องคำนวณความเข้มข้นและการเจือจางสารละลาย",
+    slug: "solution-concentration-calculator",
+  },
+  {
     category: "network",
     name: "เครื่องมือตรวจสอบไวยากรณ์ระเบียน SPF",
     slug: "spf-record-validator",

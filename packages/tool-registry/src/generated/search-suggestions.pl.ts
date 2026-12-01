@@ -2493,6 +2493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "misc",
+    name: "Kalkulator stężenia i rozcieńczania roztworów",
+    slug: "solution-concentration-calculator",
+  },
+  {
     category: "network",
     name: "Sprawdzanie składni rekordu SPF",
     slug: "spf-record-validator",

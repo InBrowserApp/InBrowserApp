@@ -2493,6 +2493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "misc",
+    name: "Kalkylator för lösningskoncentration och spädning",
+    slug: "solution-concentration-calculator",
+  },
+  {
     category: "network",
     name: "Syntaxkontroll för SPF-poster",
     slug: "spf-record-validator",

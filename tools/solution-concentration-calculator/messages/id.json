@@ -1,0 +1,17 @@
+{
+  "prepare": "Siapkan larutan",
+  "dilute": "Encerkan larutan",
+  "target": "Konsentrasi target",
+  "stock": "Konsentrasi larutan stok",
+  "concentrationUnit": "Satuan konsentrasi",
+  "volume": "Volume akhir",
+  "volumeUnit": "Satuan volume",
+  "molarMass": "Massa molar (g/mol)",
+  "solute": "Massa zat terlarut",
+  "stockVolume": "Volume larutan stok",
+  "empty": "Masukkan nilai untuk menghitung hasil.",
+  "invalid": "Konsentrasi target boleh nol. Masukkan nilai positif untuk besaran lainnya.",
+  "tooConcentrated": "Konsentrasi target tidak boleh melebihi konsentrasi stok.",
+  "prepareHint": "Larutkan zat terlarut dan tambahkan pelarut hingga mencapai volume akhir.",
+  "diluteHint": "Ukur larutan stok dan tambahkan pelarut hingga mencapai volume akhir."
+}

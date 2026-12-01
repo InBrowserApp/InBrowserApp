@@ -1,0 +1,17 @@
+{
+  "prepare": "Preparar solução",
+  "dilute": "Diluir solução",
+  "target": "Concentração desejada",
+  "stock": "Concentração da solução estoque",
+  "concentrationUnit": "Unidade de concentração",
+  "volume": "Volume final",
+  "volumeUnit": "Unidade de volume",
+  "molarMass": "Massa molar (g/mol)",
+  "solute": "Massa de soluto",
+  "stockVolume": "Volume da solução estoque",
+  "empty": "Insira os dados para calcular o resultado.",
+  "invalid": "A concentração desejada pode ser zero. Os demais valores devem ser positivos.",
+  "tooConcentrated": "A concentração desejada não pode ser maior que a da solução estoque.",
+  "prepareHint": "Dissolva o soluto e complete a solução até o volume final.",
+  "diluteHint": "Meça a solução estoque e complete a solução até o volume final."
+}
