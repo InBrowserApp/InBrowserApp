@@ -50,6 +50,7 @@ const moreEntries = entries.slice(initialCount)
     @media (prefers-reduced-motion: no-preference) {
       details::details-content {
         interpolate-size: allow-keywords;
+        min-block-size: 0;
         block-size: 0;
         overflow: clip;
         transition:
