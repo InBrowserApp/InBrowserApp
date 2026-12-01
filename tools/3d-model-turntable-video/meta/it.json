@@ -1,0 +1,4 @@
+{
+  "name": "Creazione video a 360° da modelli 3D",
+  "description": "Crea un video con un giro di 360° attorno a un modello GLB, glTF, STL, OBJ o 3MF. Guarda l’anteprima della rotazione ed esporta in MP4 o WebM nel browser."
+}

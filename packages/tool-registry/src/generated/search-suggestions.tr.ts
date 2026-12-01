@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3B Modelden 360° Video Oluşturucu",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "3B Baskı Maliyeti Hesaplayıcı",
     slug: "3d-printing-cost-calculator",
   },

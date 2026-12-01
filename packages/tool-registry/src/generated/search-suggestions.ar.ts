@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "إنشاء فيديو دوران لنموذج ثلاثي الأبعاد",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "حاسبة تكلفة الطباعة ثلاثية الأبعاد",
     slug: "3d-printing-cost-calculator",
   },

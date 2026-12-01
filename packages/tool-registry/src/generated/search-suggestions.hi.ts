@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D मॉडल का टर्नटेबल वीडियो मेकर",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "3D प्रिंटिंग लागत कैलकुलेटर",
     slug: "3d-printing-cost-calculator",
   },

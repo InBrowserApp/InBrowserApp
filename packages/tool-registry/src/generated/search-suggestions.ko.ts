@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D 모델 턴테이블 동영상 제작",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "3D 프린팅 비용 계산기",
     slug: "3d-printing-cost-calculator",
   },

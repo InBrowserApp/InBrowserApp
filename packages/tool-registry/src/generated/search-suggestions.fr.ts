@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Créateur de vidéos à 360° pour modèles 3D",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "Calculateur de coût d’impression 3D",
     slug: "3d-printing-cost-calculator",
   },

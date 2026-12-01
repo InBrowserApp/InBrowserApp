@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "360°-video van een 3D-model maken",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "Kosten van 3D-printen berekenen",
     slug: "3d-printing-cost-calculator",
   },

@@ -14,6 +14,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Pembuat Video Putaran Model 3D",
+    slug: "3d-model-turntable-video",
+  },
+  {
+    category: "3d-cad",
     name: "Kalkulator Kos Cetakan 3D",
     slug: "3d-printing-cost-calculator",
   },
