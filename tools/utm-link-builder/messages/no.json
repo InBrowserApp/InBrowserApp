@@ -1,0 +1,20 @@
+{
+  "settings": "Kampanjeopplysninger",
+  "sample": "Bruk eksempel",
+  "destination": "Destinasjonsadresse",
+  "source": "Kilde",
+  "medium": "Medium",
+  "campaign": "Kampanjenavn",
+  "id": "Kampanje-ID",
+  "platform": "Kildeplattform",
+  "term": "Søkeord",
+  "content": "Innhold",
+  "optional": "Flere UTM-felt",
+  "fieldHint": "Utfylte felt erstatter de tilsvarende UTM-parameterne. Tomme felt lar eksisterende parametere i nettadressen stå.",
+  "result": "Kampanjeadresse",
+  "copy": "Kopier nettadresse",
+  "copied": "Kopiert",
+  "empty": "Oppgi en destinasjonsadresse og kampanjeopplysninger for å lage en lenke med UTM-parametere.",
+  "badUrl": "Bruk en fullstendig nettadresse som begynner med https:// eller http://.",
+  "missingTags": "Oppgi minst én UTM-verdi for å lage en kampanjelenke."
+}

@@ -2654,6 +2654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Pembuat Tautan UTM",
+    slug: "utm-link-builder",
+  },
+  {
+    category: "web",
     name: "Konverter UUID Base64 Hex Desimal Oktal Biner",
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
   },

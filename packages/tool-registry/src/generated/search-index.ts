@@ -67767,6 +67767,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "utm-link-builder",
+    category: "web",
+    icon: "link-2",
+    tags: ["utm", "url", "link", "campaign", "analytics", "ga4", "builder"],
+    locales: {
+      ar: {
+        name: "مولّد روابط UTM",
+        description:
+          "أضف معلمات UTM إلى رابط الحملة لتحليل الزيارات. حدّد المصدر والوسيط والحملة، ثم انسخ الرابط مع الاحتفاظ بمعلمات الاستعلام الأخرى والجزء الذي يلي علامة الشباك.",
+      },
+      de: {
+        name: "UTM-Link-Generator",
+        description:
+          "Ergänzen Sie Kampagnen-URLs um UTM-Parameter für die Analyse. Legen Sie Quelle, Medium und Kampagne fest und kopieren Sie den Link. Andere Abfrageparameter und das URL-Fragment bleiben erhalten.",
+      },
+      en: {
+        name: "UTM Link Builder",
+        description:
+          "Add UTM parameters to a campaign URL for analytics. Set the source, medium, and campaign, then copy the link while keeping its other query parameters and fragment.",
+      },
+      es: {
+        name: "Generador de enlaces UTM",
+        description:
+          "Añade parámetros UTM a una URL para medir campañas. Define la fuente, el medio y la campaña, y copia el enlace conservando los demás parámetros de consulta y el fragmento.",
+      },
+      fr: {
+        name: "Générateur de liens UTM",
+        description:
+          "Ajoutez des paramètres UTM à une URL pour suivre une campagne. Renseignez la source, le support et la campagne, puis copiez le lien en conservant les autres paramètres de requête et le fragment.",
+      },
+      he: {
+        name: "מחולל קישורי UTM",
+        description:
+          "הוסיפו פרמטרים של UTM לכתובת קמפיין כדי למדוד את התנועה. הגדירו מקור, אמצעי הגעה ושם קמפיין, והעתיקו את הקישור עם הפרמטרים הקיימים והמקטע שמתחיל בסימן הסולמית.",
+      },
+      hi: {
+        name: "UTM लिंक जनरेटर",
+        description:
+          "एनालिटिक्स के लिए कैंपेन URL में UTM पैरामीटर जोड़ें। सोर्स, मीडियम और कैंपेन तय करें, फिर बाकी क्वेरी पैरामीटर और फ़्रैगमेंट बरकरार रखते हुए लिंक कॉपी करें।",
+      },
+      id: {
+        name: "Pembuat Tautan UTM",
+        description:
+          "Tambahkan parameter UTM ke URL untuk menganalisis kunjungan dari kampanye. Atur sumber, media, dan nama kampanye, lalu salin tautan dengan parameter kueri lain dan fragmennya tetap utuh.",
+      },
+      it: {
+        name: "Generatore di link UTM",
+        description:
+          "Aggiungi parametri UTM a un URL per misurare il traffico di una campagna. Imposta sorgente, mezzo e campagna e copia il link, mantenendo gli altri parametri di query e il frammento.",
+      },
+      ja: {
+        name: "UTM リンク生成ツール",
+        description:
+          "分析用の UTM パラメータをキャンペーン URL に追加。参照元、メディア、キャンペーン名を設定し、元のクエリパラメータやフラグメントを保持したリンクをコピーできます。",
+      },
+      ko: {
+        name: "UTM 링크 생성기",
+        description:
+          "분석을 위해 캠페인 URL에 UTM 매개변수를 추가하세요. 소스, 매체, 캠페인을 설정하고 다른 쿼리 매개변수와 프래그먼트를 유지한 채 링크를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Pautan UTM",
+        description:
+          "Tambahkan parameter UTM pada URL kempen untuk analisis. Tetapkan sumber, medium dan kempen, kemudian salin pautan sambil mengekalkan parameter pertanyaan dan fragmen lain.",
+      },
+      nl: {
+        name: "UTM-linkgenerator",
+        description:
+          "Voeg UTM-parameters toe aan een campagne-URL voor verkeersanalyse. Stel bron, medium en campagnenaam in en kopieer de link met behoud van de overige queryparameters en het URL-fragment.",
+      },
+      no: {
+        name: "UTM-lenkebygger",
+        description:
+          "Legg til UTM-parametere i en kampanjelenke for å måle trafikk. Angi kilde, medium og kampanjenavn, og kopier lenken med de andre spørringsparameterne og URL-fragmentet intakt.",
+      },
+      pl: {
+        name: "Generator linków UTM",
+        description:
+          "Dodaj parametry UTM do adresu URL, aby mierzyć ruch z kampanii. Ustaw źródło, medium i kampanię, a następnie skopiuj link z zachowaniem pozostałych parametrów zapytania i fragmentu.",
+      },
+      pt: {
+        name: "Gerador de links UTM",
+        description:
+          "Adicione parâmetros UTM a uma URL para acompanhar uma campanha. Defina a origem, a mídia e a campanha, depois copie o link mantendo os outros parâmetros de consulta e o fragmento.",
+      },
+      ru: {
+        name: "Генератор UTM-ссылок",
+        description:
+          "Добавьте UTM-метки к URL для анализа трафика кампании. Укажите источник, канал и название кампании. Скопируйте ссылку, сохранив остальные параметры запроса и фрагмент URL.",
+      },
+      sv: {
+        name: "Generator för UTM-länkar",
+        description:
+          "Lägg till UTM-parametrar i en kampanjlänk för trafikanalys. Ange källa, medium och kampanj och kopiera sedan länken med övriga frågeparametrar och fragment bevarade.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลิงก์ UTM",
+        description:
+          "เพิ่มพารามิเตอร์ UTM ใน URL ของแคมเปญเพื่อวิเคราะห์การเข้าชม ระบุแหล่งที่มา สื่อ และชื่อแคมเปญ แล้วคัดลอกลิงก์ที่ยังเก็บพารามิเตอร์คิวรีอื่นและแฟรกเมนต์ไว้",
+      },
+      tr: {
+        name: "UTM Bağlantı Oluşturucu",
+        description:
+          "Kampanya trafiğini ölçmek için URL’ye UTM parametreleri ekleyin. Kaynağı, pazarlama ortamını ve kampanyayı belirleyin, diğer sorgu parametrelerini ve URL parçasını koruyarak bağlantıyı kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo liên kết UTM",
+        description:
+          "Thêm tham số UTM vào URL chiến dịch để phân tích. Đặt nguồn, phương tiện và chiến dịch, rồi sao chép liên kết đồng thời giữ các tham số truy vấn và đoạn định danh khác.",
+      },
+      "zh-CN": {
+        name: "UTM 链接生成器",
+        description:
+          "为广告系列网址添加 UTM 参数以便分析。设置来源、媒介和广告系列名称，复制链接时保留其他查询参数和片段。",
+      },
+      "zh-TW": {
+        name: "UTM 連結產生器",
+        description:
+          "在網址中加入 UTM 參數，以分析行銷活動的流量。設定來源、媒介和廣告活動名稱，再複製連結。原有的其他查詢參數和網址片段會保留。",
+      },
+    },
+  },
+  {
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
     category: "web",
     icon: "binary",

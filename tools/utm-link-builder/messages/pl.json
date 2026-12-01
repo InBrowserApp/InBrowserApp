@@ -1,0 +1,20 @@
+{
+  "settings": "Szczegóły kampanii",
+  "sample": "Użyj przykładu",
+  "destination": "Docelowy adres URL",
+  "source": "Źródło",
+  "medium": "Medium",
+  "campaign": "Nazwa kampanii",
+  "id": "Identyfikator kampanii",
+  "platform": "Platforma źródłowa",
+  "term": "Słowo kluczowe",
+  "content": "Treść",
+  "optional": "Dodatkowe pola UTM",
+  "fieldHint": "Wypełnione pola zastępują odpowiadające im tagi UTM. Puste pola zachowują tagi, które już są w adresie URL.",
+  "result": "Adres URL kampanii",
+  "copy": "Kopiuj URL",
+  "copied": "Skopiowano",
+  "empty": "Wpisz docelowy adres URL i szczegóły kampanii, aby utworzyć link z tagami UTM.",
+  "badUrl": "Użyj pełnego adresu URL zaczynającego się od https:// lub http://.",
+  "missingTags": "Wpisz co najmniej jedną wartość UTM, aby utworzyć link kampanii."
+}

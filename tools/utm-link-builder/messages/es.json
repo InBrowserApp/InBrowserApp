@@ -1,0 +1,20 @@
+{
+  "settings": "Datos de la campaña",
+  "sample": "Usar ejemplo",
+  "destination": "URL de destino",
+  "source": "Fuente",
+  "medium": "Medio",
+  "campaign": "Nombre de la campaña",
+  "id": "ID de campaña",
+  "platform": "Plataforma de origen",
+  "term": "Palabra clave",
+  "content": "Contenido",
+  "optional": "Campos UTM adicionales",
+  "fieldHint": "Los campos rellenados sustituyen las etiquetas UTM correspondientes. Los campos vacíos conservan las etiquetas que ya están en la URL.",
+  "result": "URL de campaña",
+  "copy": "Copiar URL",
+  "copied": "Copiado",
+  "empty": "Introduce una URL de destino y los datos de la campaña para generar un enlace con etiquetas.",
+  "badUrl": "Usa una URL completa que empiece por https:// o http://.",
+  "missingTags": "Introduce al menos un valor UTM para generar el enlace de campaña."
+}

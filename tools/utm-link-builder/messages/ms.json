@@ -1,0 +1,20 @@
+{
+  "settings": "Butiran kempen",
+  "sample": "Guna contoh",
+  "destination": "URL destinasi",
+  "source": "Sumber",
+  "medium": "Medium",
+  "campaign": "Nama kempen",
+  "id": "ID kempen",
+  "platform": "Platform sumber",
+  "term": "Kata kunci",
+  "content": "Kandungan",
+  "optional": "Medan UTM tambahan",
+  "fieldHint": "Medan yang diisi menggantikan tag UTM yang sepadan. Medan kosong mengekalkan tag yang sudah ada dalam URL.",
+  "result": "URL kempen",
+  "copy": "Salin URL",
+  "copied": "Disalin",
+  "empty": "Masukkan URL destinasi dan butiran kempen untuk membina pautan bertag.",
+  "badUrl": "Gunakan URL lengkap yang bermula dengan https:// atau http://.",
+  "missingTags": "Masukkan sekurang-kurangnya satu nilai UTM untuk membina pautan kempen."
+}

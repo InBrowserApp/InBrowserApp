@@ -1,0 +1,4 @@
+{
+  "name": "UTM-Link-Generator",
+  "description": "Ergänzen Sie Kampagnen-URLs um UTM-Parameter für die Analyse. Legen Sie Quelle, Medium und Kampagne fest und kopieren Sie den Link. Andere Abfrageparameter und das URL-Fragment bleiben erhalten."
+}

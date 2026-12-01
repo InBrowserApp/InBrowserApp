@@ -1,0 +1,20 @@
+{
+  "settings": "Kampanjuppgifter",
+  "sample": "Använd exempel",
+  "destination": "Måladress",
+  "source": "Källa",
+  "medium": "Medium",
+  "campaign": "Kampanjnamn",
+  "id": "Kampanj-id",
+  "platform": "Källplattform",
+  "term": "Sökord",
+  "content": "Innehåll",
+  "optional": "Ytterligare UTM-fält",
+  "fieldHint": "Ifyllda fält ersätter motsvarande UTM-parametrar. Tomma fält lämnar befintliga parametrar oförändrade.",
+  "result": "Kampanjens webbadress",
+  "copy": "Kopiera webbadress",
+  "copied": "Kopierad",
+  "empty": "Ange en måladress och kampanjuppgifter för att skapa en länk med UTM-parametrar.",
+  "badUrl": "Använd en fullständig webbadress som börjar med https:// eller http://.",
+  "missingTags": "Fyll i minst ett UTM-värde för att skapa en kampanjlänk."
+}

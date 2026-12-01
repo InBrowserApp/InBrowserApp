@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de liens UTM",
+  "description": "Ajoutez des paramètres UTM à une URL pour suivre une campagne. Renseignez la source, le support et la campagne, puis copiez le lien en conservant les autres paramètres de requête et le fragment."
+}

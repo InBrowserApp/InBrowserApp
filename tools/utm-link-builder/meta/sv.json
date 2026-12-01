@@ -1,0 +1,4 @@
+{
+  "name": "Generator för UTM-länkar",
+  "description": "Lägg till UTM-parametrar i en kampanjlänk för trafikanalys. Ange källa, medium och kampanj och kopiera sedan länken med övriga frågeparametrar och fragment bevarade."
+}

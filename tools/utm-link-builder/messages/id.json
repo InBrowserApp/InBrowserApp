@@ -1,0 +1,20 @@
+{
+  "settings": "Detail kampanye",
+  "sample": "Gunakan contoh",
+  "destination": "URL tujuan",
+  "source": "Sumber",
+  "medium": "Media",
+  "campaign": "Nama kampanye",
+  "id": "ID kampanye",
+  "platform": "Platform sumber",
+  "term": "Kata kunci",
+  "content": "Konten",
+  "optional": "Isian UTM tambahan",
+  "fieldHint": "Nilai yang Anda masukkan menggantikan parameter UTM terkait. Jika isian kosong, parameter yang sudah ada di URL tetap dipakai.",
+  "result": "URL kampanye",
+  "copy": "Salin URL",
+  "copied": "Disalin",
+  "empty": "Masukkan URL tujuan dan detail kampanye untuk membuat tautan dengan parameter UTM.",
+  "badUrl": "Gunakan URL lengkap yang diawali https:// atau http://.",
+  "missingTags": "Masukkan setidaknya satu nilai UTM untuk membuat tautan kampanye."
+}

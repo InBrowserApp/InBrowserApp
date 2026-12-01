@@ -1,0 +1,20 @@
+{
+  "settings": "Chi tiết chiến dịch",
+  "sample": "Dùng mẫu",
+  "destination": "URL đích",
+  "source": "Nguồn",
+  "medium": "Phương tiện",
+  "campaign": "Tên chiến dịch",
+  "id": "Mã chiến dịch",
+  "platform": "Nền tảng nguồn",
+  "term": "Từ khóa",
+  "content": "Nội dung",
+  "optional": "Các trường UTM bổ sung",
+  "fieldHint": "Trường có giá trị sẽ thay thế thẻ UTM tương ứng. Trường để trống sẽ giữ thẻ đã có trong URL.",
+  "result": "URL chiến dịch",
+  "copy": "Sao chép URL",
+  "copied": "Đã sao chép",
+  "empty": "Nhập URL đích và chi tiết chiến dịch để tạo liên kết có gắn thẻ.",
+  "badUrl": "Dùng URL đầy đủ bắt đầu bằng https:// hoặc http://.",
+  "missingTags": "Nhập ít nhất một giá trị UTM để tạo liên kết chiến dịch."
+}

@@ -1,0 +1,20 @@
+{
+  "settings": "Campaign details",
+  "sample": "Use sample",
+  "destination": "Destination URL",
+  "source": "Source",
+  "medium": "Medium",
+  "campaign": "Campaign name",
+  "id": "Campaign ID",
+  "platform": "Source platform",
+  "term": "Keyword",
+  "content": "Content",
+  "optional": "Additional UTM fields",
+  "fieldHint": "Filled fields replace matching UTM tags. Blank fields keep tags already in the URL.",
+  "result": "Campaign URL",
+  "copy": "Copy URL",
+  "copied": "Copied",
+  "empty": "Enter a destination URL and campaign details to build a tagged link.",
+  "badUrl": "Use a complete URL that begins with https:// or http://.",
+  "missingTags": "Enter at least one UTM value to build a campaign link."
+}

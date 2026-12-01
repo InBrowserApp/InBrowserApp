@@ -1,0 +1,4 @@
+{
+  "name": "UTM Link Builder",
+  "description": "Add UTM parameters to a campaign URL for analytics. Set the source, medium, and campaign, then copy the link while keeping its other query parameters and fragment."
+}

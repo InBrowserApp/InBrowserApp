@@ -1,0 +1,20 @@
+{
+  "settings": "Informations sur la campagne",
+  "sample": "Ouvrir l’exemple",
+  "destination": "URL de destination",
+  "source": "Source",
+  "medium": "Support",
+  "campaign": "Nom de la campagne",
+  "id": "ID de campagne",
+  "platform": "Plateforme source",
+  "term": "Mot-clé",
+  "content": "Contenu",
+  "optional": "Paramètres UTM supplémentaires",
+  "fieldHint": "Les champs remplis remplacent les paramètres UTM correspondants. Les champs vides laissent les paramètres existants tels quels.",
+  "result": "URL de la campagne",
+  "copy": "Copier l’URL",
+  "copied": "Copiée",
+  "empty": "Saisissez une URL de destination et les informations de la campagne pour créer un lien avec des paramètres UTM.",
+  "badUrl": "Utilisez une URL complète qui commence par https:// ou http://.",
+  "missingTags": "Renseignez au moins un paramètre UTM pour créer un lien de campagne."
+}
