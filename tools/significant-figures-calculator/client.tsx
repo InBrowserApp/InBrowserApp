@@ -6,6 +6,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { RotateCcw } from "@workspace/ui/icons"
+import { cn } from "@workspace/ui/lib/utils"
 
 import {
   readSignificantNumber,
@@ -51,6 +52,7 @@ export default function SignificantFiguresCalculator({
     number.kind === "valid" && validTarget
       ? roundSignificantFigures(number.value, targetCount, rule)
       : null
+  const roundedText = rounded ? display(rounded.value) : ""
 
   function loadExample() {
     setRaw(display(exampleNumber))
@@ -85,24 +87,19 @@ export default function SignificantFiguresCalculator({
             spellCheck={false}
             autoComplete="off"
             aria-invalid={numberError || undefined}
-            aria-describedby={
-              id + (numberError ? "-number-error" : "-number-hint")
-            }
+            aria-describedby={id + "-number-help"}
             onBlur={() => setNumberTouched(true)}
             onChange={(event) => setRaw(event.currentTarget.value)}
           />
-          {numberError ? (
-            <p id={id + "-number-error"} className="text-sm text-destructive">
-              {messages.invalidNumber}
-            </p>
-          ) : (
-            <p
-              id={id + "-number-hint"}
-              className="text-sm text-muted-foreground"
-            >
-              {messages.numberHint}
-            </p>
-          )}
+          <p
+            id={id + "-number-help"}
+            className={cn(
+              "text-sm",
+              numberError ? "text-destructive" : "text-muted-foreground"
+            )}
+          >
+            {numberError ? messages.invalidNumber : messages.numberHint}
+          </p>
         </div>
 
         <div className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] sm:gap-x-3 sm:gap-y-2">
@@ -154,7 +151,7 @@ export default function SignificantFiguresCalculator({
 
       <section
         aria-label={messages.count}
-        className="grid min-w-0 gap-4 rounded-xl border bg-muted/40 p-4 sm:p-6"
+        className="grid min-w-0 gap-3 rounded-xl border bg-muted/40 p-4 sm:gap-4 sm:p-6"
       >
         <div aria-live="polite" className="min-w-0">
           {number.kind === "valid" ? (
@@ -169,32 +166,31 @@ export default function SignificantFiguresCalculator({
           )}
         </div>
         {rounded && (
-          <div className="grid min-w-0 gap-3 border-t pt-4">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h2 className="font-medium">{messages.rounded}</h2>
-              <ToolCopyButton
-                value={rounded.value}
-                copyLabel={messages.copy}
-                copiedLabel={messages.copied}
-                failedLabel={messages.copyFailed}
-                className="min-h-10 max-w-full whitespace-normal"
-              />
-            </div>
-            <div aria-live="polite" className="grid min-w-0 gap-3">
-              <p className="font-mono text-2xl font-semibold [overflow-wrap:anywhere] tabular-nums sm:text-3xl">
-                <bdi dir="ltr">{display(rounded.value)}</bdi>
-              </p>
-              {rounded.scientific && (
-                <dl className="flex flex-wrap items-baseline justify-between gap-2 text-sm">
-                  <dt className="text-muted-foreground">
-                    {messages.scientific}
-                  </dt>
-                  <dd className="min-w-0 font-mono [overflow-wrap:anywhere] tabular-nums">
-                    <bdi dir="ltr">{display(rounded.scientific)}</bdi>
-                  </dd>
-                </dl>
-              )}
-            </div>
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 border-t pt-3 sm:pt-4">
+            <h2 className="col-span-2 font-medium">{messages.rounded}</h2>
+            <p
+              aria-live="polite"
+              className="font-mono text-2xl font-semibold [overflow-wrap:anywhere] tabular-nums sm:text-3xl"
+            >
+              <bdi dir="ltr">{roundedText}</bdi>
+            </p>
+            <ToolCopyButton
+              value={roundedText}
+              ariaLabel={messages.copy}
+              copyLabel={messages.copy}
+              copiedLabel={messages.copied}
+              failedLabel={messages.copyFailed}
+              size="icon-sm"
+              className="size-11 sm:w-auto sm:px-3 sm:[&_span]:not-sr-only"
+            />
+            {rounded.scientific && (
+              <dl className="col-span-2 mt-1 flex flex-wrap items-baseline justify-between gap-2 text-sm">
+                <dt className="text-muted-foreground">{messages.scientific}</dt>
+                <dd className="min-w-0 font-mono [overflow-wrap:anywhere] tabular-nums">
+                  <bdi dir="ltr">{display(rounded.scientific)}</bdi>
+                </dd>
+              </dl>
+            )}
           </div>
         )}
       </section>

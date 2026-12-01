@@ -64324,7 +64324,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       en: {
         name: "Significant Figures Calculator",
         description:
-          "Count significant figures in a decimal or scientific notation and round to a chosen number of sig figs. Copy the result with trailing zeros preserved.",
+          "Count significant figures in decimal numbers and scientific notation. Round to a chosen number of sig figs and copy the result with trailing zeros preserved.",
       },
       es: {
         name: "Calculadora de cifras significativas",
@@ -142851,7 +142851,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       en: {
         name: "Significant Figures Calculator",
         description:
-          "Count significant figures in a decimal or scientific notation and round to a chosen number of sig figs. Copy the result with trailing zeros preserved.",
+          "Count significant figures in decimal numbers and scientific notation. Round to a chosen number of sig figs and copy the result with trailing zeros preserved.",
       },
       es: {
         name: "Calculadora de cifras significativas",
