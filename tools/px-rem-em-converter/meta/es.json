@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de PX, REM y EM",
+  "description": "Convierte entre px, rem y em en CSS. Edita cualquiera de los valores, ajusta los tamaños de fuente raíz y de referencia y copia el resultado como longitud CSS."
+}

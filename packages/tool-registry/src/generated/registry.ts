@@ -54420,6 +54420,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mbox-viewer", "email-viewer"],
   },
   {
+    slug: "px-rem-em-converter",
+    category: "web",
+    icon: "ruler",
+    tags: ["css", "px", "rem", "em", "length", "typography", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل وحدات PX وREM وEM",
+        description:
+          "حوّل بين وحدات px وrem وem في أي اتجاه. عدّل أي قيمة واضبط حجم خط العنصر الجذري وحجم الخط المرجعي، ثم انسخ الناتج كقيمة طول في CSS.",
+      },
+      de: {
+        name: "Umrechner für PX, REM und EM",
+        description:
+          "Rechnen Sie die CSS-Einheiten px, rem und em in jede Richtung um. Bearbeiten Sie einen beliebigen Wert, legen Sie Root- und Referenzschriftgröße fest und kopieren Sie das Ergebnis als CSS-Längenwert.",
+      },
+      en: {
+        name: "PX, REM and EM Converter",
+        description:
+          "Convert CSS px, rem, and em in either direction. Edit any value, set the root and reference font sizes, and copy the result as a CSS length.",
+      },
+      es: {
+        name: "Conversor de PX, REM y EM",
+        description:
+          "Convierte entre px, rem y em en CSS. Edita cualquiera de los valores, ajusta los tamaños de fuente raíz y de referencia y copia el resultado como longitud CSS.",
+      },
+      fr: {
+        name: "Convertisseur px, rem et em",
+        description:
+          "Convertissez les unités CSS px, rem et em dans les deux sens. Modifiez une valeur, réglez les tailles de police de référence et à la racine, puis copiez le résultat comme longueur CSS.",
+      },
+      he: {
+        name: "ממיר יחידות ⁦PX⁩, ⁦REM⁩ ו־⁦EM⁩",
+        description:
+          "המירו בין יחידות ⁦px⁩, ⁦rem⁩ ו־⁦em⁩ ב־CSS בכל כיוון. ערכו ערך כלשהו, הגדירו את גודל הגופן ברכיב השורש ואת גודל הגופן לייחוס, והעתיקו את התוצאה כערך אורך ב־CSS.",
+      },
+      hi: {
+        name: "px, rem और em कन्वर्टर",
+        description:
+          "CSS के px, rem और em को एक-दूसरे में बदलें। कोई भी मान बदलें, रूट और संदर्भ फ़ॉन्ट आकार सेट करें, फिर नतीजे को CSS लंबाई के तौर पर कॉपी करें।",
+      },
+      id: {
+        name: "Konverter px, rem, dan em",
+        description:
+          "Konversikan nilai CSS antara px, rem, dan em. Ubah nilai mana saja, atur ukuran font elemen akar dan ukuran acuan, lalu salin hasilnya sebagai nilai panjang CSS.",
+      },
+      it: {
+        name: "Convertitore di PX, REM ed EM",
+        description:
+          "Converti tra le unità CSS px, rem ed em. Modifica un valore qualsiasi, imposta le dimensioni del font alla radice e di riferimento e copia il risultato come lunghezza CSS.",
+      },
+      ja: {
+        name: "px・rem・em 換算ツール",
+        description:
+          "CSS の px、rem、em を相互に換算。値を入力し、ルート要素と em の基準フォントサイズを指定して、結果を CSS の長さとしてコピーできます。",
+      },
+      ko: {
+        name: "px, rem, em 단위 변환기",
+        description:
+          "CSS의 px, rem, em을 서로 변환하세요. 값을 수정하고 루트 및 기준 글꼴 크기를 설정한 뒤 CSS 길이 값으로 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar px, rem dan em",
+        description:
+          "Tukar antara px, rem dan em CSS dalam kedua-dua arah. Sunting mana-mana nilai, tetapkan saiz fon akar dan rujukan, kemudian salin hasil sebagai panjang CSS.",
+      },
+      nl: {
+        name: "Converter voor PX, REM en EM",
+        description:
+          "Reken CSS-waarden om tussen px, rem en em. Wijzig een van de waarden, stel de basislettergroottes in en kopieer het resultaat als CSS-lengte.",
+      },
+      no: {
+        name: "Omregner for PX, REM og EM",
+        description:
+          "Regn om mellom CSS-enhetene px, rem og em i alle retninger. Endre en verdi, angi skriftstørrelsene for rotelementet og em-referansen, og kopier resultatet som en CSS-lengde.",
+      },
+      pl: {
+        name: "Konwerter PX, REM i EM",
+        description:
+          "Przeliczaj jednostki CSS px, rem i em w dowolnym kierunku. Edytuj dowolną wartość, ustaw rozmiary czcionki do przeliczeń i skopiuj wynik jako długość CSS.",
+      },
+      pt: {
+        name: "Conversor de px, rem e em",
+        description:
+          "Converta entre as unidades CSS px, rem e em. Edite um valor, ajuste os tamanhos da fonte no elemento raiz e da fonte de referência e copie o comprimento CSS resultante.",
+      },
+      ru: {
+        name: "Конвертер PX, REM и EM",
+        description:
+          "Переводите значения CSS между px, rem и em в любом направлении. Измените любое значение, укажите размеры шрифта для rem и em и скопируйте результат с единицей измерения.",
+      },
+      sv: {
+        name: "Omvandlare för px, rem och em",
+        description:
+          "Omvandla mellan CSS-enheterna px, rem och em i valfri riktning. Ändra ett värde, ställ in rotelementets teckenstorlek och referensstorleken och kopiera resultatet som en CSS-längd.",
+      },
+      th: {
+        name: "ตัวแปลงหน่วย PX, REM และ EM",
+        description:
+          "แปลงค่าความยาว CSS ระหว่าง px, rem และ em แก้ไขค่าใดก็ได้ ตั้งขนาดตัวอักษรขององค์ประกอบรากและขนาดอ้างอิง แล้วคัดลอกผลลัพธ์พร้อมหน่วย CSS",
+      },
+      tr: {
+        name: "PX, REM ve EM Dönüştürücüsü",
+        description:
+          "CSS’te px, rem ve em birimleri arasında dönüşüm yapın. Herhangi bir değeri düzenleyin, kök ve referans yazı boyutlarını ayarlayın ve sonucu CSS uzunluğu olarak kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi px, rem và em",
+        description:
+          "Chuyển đổi hai chiều giữa px, rem và em trong CSS. Sửa bất kỳ giá trị nào, đặt cỡ chữ gốc và cỡ chữ tham chiếu, rồi sao chép kết quả dưới dạng độ dài CSS.",
+      },
+      "zh-CN": {
+        name: "px、rem、em 单位转换器",
+        description:
+          "双向转换 CSS 的 px、rem 和 em 单位。编辑任意数值，设置根字体大小和参考字体大小，然后复制带 CSS 单位的结果。",
+      },
+      "zh-TW": {
+        name: "PX、REM 與 EM 單位換算器",
+        description:
+          "在 CSS 的 px、rem 與 em 之間雙向換算。編輯任一數值，設定根元素字級與基準字級，再複製帶有單位的 CSS 長度值。",
+      },
+    },
+    relatedGroups: ["css-sizing"],
+    relatedTools: ["css-clamp-calculator", "unit-converter"],
+  },
+  {
     slug: "qr-code-generator",
     category: "image",
     icon: "image",
@@ -128585,6 +128710,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["mailbox-files"],
     relatedTools: ["mbox-viewer", "email-viewer"],
+  },
+  "px-rem-em-converter": {
+    slug: "px-rem-em-converter",
+    category: "web",
+    icon: "ruler",
+    tags: ["css", "px", "rem", "em", "length", "typography", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل وحدات PX وREM وEM",
+        description:
+          "حوّل بين وحدات px وrem وem في أي اتجاه. عدّل أي قيمة واضبط حجم خط العنصر الجذري وحجم الخط المرجعي، ثم انسخ الناتج كقيمة طول في CSS.",
+      },
+      de: {
+        name: "Umrechner für PX, REM und EM",
+        description:
+          "Rechnen Sie die CSS-Einheiten px, rem und em in jede Richtung um. Bearbeiten Sie einen beliebigen Wert, legen Sie Root- und Referenzschriftgröße fest und kopieren Sie das Ergebnis als CSS-Längenwert.",
+      },
+      en: {
+        name: "PX, REM and EM Converter",
+        description:
+          "Convert CSS px, rem, and em in either direction. Edit any value, set the root and reference font sizes, and copy the result as a CSS length.",
+      },
+      es: {
+        name: "Conversor de PX, REM y EM",
+        description:
+          "Convierte entre px, rem y em en CSS. Edita cualquiera de los valores, ajusta los tamaños de fuente raíz y de referencia y copia el resultado como longitud CSS.",
+      },
+      fr: {
+        name: "Convertisseur px, rem et em",
+        description:
+          "Convertissez les unités CSS px, rem et em dans les deux sens. Modifiez une valeur, réglez les tailles de police de référence et à la racine, puis copiez le résultat comme longueur CSS.",
+      },
+      he: {
+        name: "ממיר יחידות ⁦PX⁩, ⁦REM⁩ ו־⁦EM⁩",
+        description:
+          "המירו בין יחידות ⁦px⁩, ⁦rem⁩ ו־⁦em⁩ ב־CSS בכל כיוון. ערכו ערך כלשהו, הגדירו את גודל הגופן ברכיב השורש ואת גודל הגופן לייחוס, והעתיקו את התוצאה כערך אורך ב־CSS.",
+      },
+      hi: {
+        name: "px, rem और em कन्वर्टर",
+        description:
+          "CSS के px, rem और em को एक-दूसरे में बदलें। कोई भी मान बदलें, रूट और संदर्भ फ़ॉन्ट आकार सेट करें, फिर नतीजे को CSS लंबाई के तौर पर कॉपी करें।",
+      },
+      id: {
+        name: "Konverter px, rem, dan em",
+        description:
+          "Konversikan nilai CSS antara px, rem, dan em. Ubah nilai mana saja, atur ukuran font elemen akar dan ukuran acuan, lalu salin hasilnya sebagai nilai panjang CSS.",
+      },
+      it: {
+        name: "Convertitore di PX, REM ed EM",
+        description:
+          "Converti tra le unità CSS px, rem ed em. Modifica un valore qualsiasi, imposta le dimensioni del font alla radice e di riferimento e copia il risultato come lunghezza CSS.",
+      },
+      ja: {
+        name: "px・rem・em 換算ツール",
+        description:
+          "CSS の px、rem、em を相互に換算。値を入力し、ルート要素と em の基準フォントサイズを指定して、結果を CSS の長さとしてコピーできます。",
+      },
+      ko: {
+        name: "px, rem, em 단위 변환기",
+        description:
+          "CSS의 px, rem, em을 서로 변환하세요. 값을 수정하고 루트 및 기준 글꼴 크기를 설정한 뒤 CSS 길이 값으로 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar px, rem dan em",
+        description:
+          "Tukar antara px, rem dan em CSS dalam kedua-dua arah. Sunting mana-mana nilai, tetapkan saiz fon akar dan rujukan, kemudian salin hasil sebagai panjang CSS.",
+      },
+      nl: {
+        name: "Converter voor PX, REM en EM",
+        description:
+          "Reken CSS-waarden om tussen px, rem en em. Wijzig een van de waarden, stel de basislettergroottes in en kopieer het resultaat als CSS-lengte.",
+      },
+      no: {
+        name: "Omregner for PX, REM og EM",
+        description:
+          "Regn om mellom CSS-enhetene px, rem og em i alle retninger. Endre en verdi, angi skriftstørrelsene for rotelementet og em-referansen, og kopier resultatet som en CSS-lengde.",
+      },
+      pl: {
+        name: "Konwerter PX, REM i EM",
+        description:
+          "Przeliczaj jednostki CSS px, rem i em w dowolnym kierunku. Edytuj dowolną wartość, ustaw rozmiary czcionki do przeliczeń i skopiuj wynik jako długość CSS.",
+      },
+      pt: {
+        name: "Conversor de px, rem e em",
+        description:
+          "Converta entre as unidades CSS px, rem e em. Edite um valor, ajuste os tamanhos da fonte no elemento raiz e da fonte de referência e copie o comprimento CSS resultante.",
+      },
+      ru: {
+        name: "Конвертер PX, REM и EM",
+        description:
+          "Переводите значения CSS между px, rem и em в любом направлении. Измените любое значение, укажите размеры шрифта для rem и em и скопируйте результат с единицей измерения.",
+      },
+      sv: {
+        name: "Omvandlare för px, rem och em",
+        description:
+          "Omvandla mellan CSS-enheterna px, rem och em i valfri riktning. Ändra ett värde, ställ in rotelementets teckenstorlek och referensstorleken och kopiera resultatet som en CSS-längd.",
+      },
+      th: {
+        name: "ตัวแปลงหน่วย PX, REM และ EM",
+        description:
+          "แปลงค่าความยาว CSS ระหว่าง px, rem และ em แก้ไขค่าใดก็ได้ ตั้งขนาดตัวอักษรขององค์ประกอบรากและขนาดอ้างอิง แล้วคัดลอกผลลัพธ์พร้อมหน่วย CSS",
+      },
+      tr: {
+        name: "PX, REM ve EM Dönüştürücüsü",
+        description:
+          "CSS’te px, rem ve em birimleri arasında dönüşüm yapın. Herhangi bir değeri düzenleyin, kök ve referans yazı boyutlarını ayarlayın ve sonucu CSS uzunluğu olarak kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi px, rem và em",
+        description:
+          "Chuyển đổi hai chiều giữa px, rem và em trong CSS. Sửa bất kỳ giá trị nào, đặt cỡ chữ gốc và cỡ chữ tham chiếu, rồi sao chép kết quả dưới dạng độ dài CSS.",
+      },
+      "zh-CN": {
+        name: "px、rem、em 单位转换器",
+        description:
+          "双向转换 CSS 的 px、rem 和 em 单位。编辑任意数值，设置根字体大小和参考字体大小，然后复制带 CSS 单位的结果。",
+      },
+      "zh-TW": {
+        name: "PX、REM 與 EM 單位換算器",
+        description:
+          "在 CSS 的 px、rem 與 em 之間雙向換算。編輯任一數值，設定根元素字級與基準字級，再複製帶有單位的 CSS 長度值。",
+      },
+    },
+    relatedGroups: ["css-sizing"],
+    relatedTools: ["css-clamp-calculator", "unit-converter"],
   },
   "qr-code-generator": {
     slug: "qr-code-generator",

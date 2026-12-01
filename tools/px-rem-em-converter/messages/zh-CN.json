@@ -1,0 +1,15 @@
+{
+  "conversion": "CSS 数值",
+  "editAny": "编辑任意输入框，另外两个值会随之更新。",
+  "settings": "参考字体大小",
+  "root": "根字体大小（px）",
+  "rootHint": "决定 1 rem 的大小。",
+  "reference": "em 参考字体大小（px）",
+  "referenceHint": "请填写 CSS 中 em 所参照的字体大小。",
+  "copy": "复制 {unit}",
+  "copied": "已复制",
+  "rootError": "请输入大于零的根字体大小。",
+  "referenceError": "请输入大于零的 em 参考字体大小。",
+  "valueError": "请输入有限的 CSS 长度值。",
+  "rangeError": "请尝试较小的数值或较大的参考字体大小。"
+}

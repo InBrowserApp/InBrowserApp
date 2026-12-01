@@ -1,0 +1,15 @@
+{
+  "conversion": "Valeurs CSS",
+  "editAny": "Modifiez un champ pour mettre à jour les deux autres.",
+  "settings": "Tailles de police de référence",
+  "root": "Taille de police à la racine (px)",
+  "rootHint": "Définit la valeur de 1 rem.",
+  "reference": "Taille de police de référence pour em (px)",
+  "referenceHint": "Utilisez la taille de police à laquelle em se rapporte dans votre CSS.",
+  "copy": "Copier en {unit}",
+  "copied": "Copié",
+  "rootError": "Saisissez une taille de police à la racine supérieure à zéro.",
+  "referenceError": "Saisissez une taille de police de référence pour em supérieure à zéro.",
+  "valueError": "Saisissez une longueur CSS finie.",
+  "rangeError": "Essayez une valeur plus petite ou une taille de police de référence plus grande."
+}

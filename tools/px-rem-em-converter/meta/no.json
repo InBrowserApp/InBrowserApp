@@ -1,0 +1,4 @@
+{
+  "name": "Omregner for PX, REM og EM",
+  "description": "Regn om mellom CSS-enhetene px, rem og em i alle retninger. Endre en verdi, angi skriftstørrelsene for rotelementet og em-referansen, og kopier resultatet som en CSS-lengde."
+}

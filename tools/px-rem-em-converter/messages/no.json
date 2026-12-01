@@ -1,0 +1,15 @@
+{
+  "conversion": "CSS-verdier",
+  "editAny": "Endre et felt for å oppdatere de to andre.",
+  "settings": "Skriftstørrelser for omregning",
+  "root": "Skriftstørrelse for rotelementet (px)",
+  "rootHint": "Bestemmer størrelsen på 1 rem.",
+  "reference": "Referansestørrelse for em (px)",
+  "referenceHint": "Bruk skriftstørrelsen som em beregnes ut fra i CSS-koden din.",
+  "copy": "Kopier {unit}",
+  "copied": "Kopiert",
+  "rootError": "Oppgi en skriftstørrelse større enn null for rotelementet.",
+  "referenceError": "Oppgi en referansestørrelse for em som er større enn null.",
+  "valueError": "Oppgi en endelig CSS-lengde.",
+  "rangeError": "Prøv en mindre verdi eller en større referansestørrelse."
+}

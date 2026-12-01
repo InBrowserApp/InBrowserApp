@@ -1,0 +1,15 @@
+{
+  "conversion": "Valores CSS",
+  "editAny": "Edite qualquer campo para atualizar os outros dois.",
+  "settings": "Tamanhos de fonte de referência",
+  "root": "Tamanho da fonte no elemento raiz (px)",
+  "rootHint": "Define o tamanho de 1 rem.",
+  "reference": "Tamanho de fonte de referência para em (px)",
+  "referenceHint": "Use o tamanho de fonte que serve de referência para em no seu CSS.",
+  "copy": "Copiar em {unit}",
+  "copied": "Copiado",
+  "rootError": "Insira um tamanho de fonte no elemento raiz maior que zero.",
+  "referenceError": "Insira um tamanho de fonte de referência para em maior que zero.",
+  "valueError": "Insira um valor finito de comprimento CSS.",
+  "rangeError": "Tente um valor menor ou um tamanho de fonte de referência maior."
+}

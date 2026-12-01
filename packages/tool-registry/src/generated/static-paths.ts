@@ -38366,6 +38366,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "px-rem-em-converter",
+    language: "ar",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "de",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "en",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "es",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "fr",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "he",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "hi",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "id",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "it",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "ja",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "ko",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "ms",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "nl",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "no",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "pl",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "pt",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "ru",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "sv",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "th",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "tr",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "vi",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "px-rem-em-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "qr-code-generator",
     language: "ar",
   },

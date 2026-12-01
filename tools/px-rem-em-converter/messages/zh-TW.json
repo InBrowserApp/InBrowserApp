@@ -1,0 +1,15 @@
+{
+  "conversion": "CSS 數值",
+  "editAny": "編輯任一欄位，另外兩個欄位便會更新。",
+  "settings": "基準字級",
+  "root": "根元素字級（px）",
+  "rootHint": "決定 1 rem 的大小。",
+  "reference": "EM 基準字級（px）",
+  "referenceHint": "請使用 CSS 中 em 所依據的字級。",
+  "copy": "複製 {unit}",
+  "copied": "已複製",
+  "rootError": "請輸入大於 0 的根元素字級。",
+  "referenceError": "請輸入大於 0 的 em 基準字級。",
+  "valueError": "請輸入有限的 CSS 長度值。",
+  "rangeError": "請試用較小的數值或較大的基準字級。"
+}

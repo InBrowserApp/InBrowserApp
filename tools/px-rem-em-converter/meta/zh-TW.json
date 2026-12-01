@@ -1,0 +1,4 @@
+{
+  "name": "PX、REM 與 EM 單位換算器",
+  "description": "在 CSS 的 px、rem 與 em 之間雙向換算。編輯任一數值，設定根元素字級與基準字級，再複製帶有單位的 CSS 長度值。"
+}

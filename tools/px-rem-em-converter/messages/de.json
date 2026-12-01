@@ -1,0 +1,15 @@
+{
+  "conversion": "CSS-Werte",
+  "editAny": "Ändern Sie einen Wert, um die beiden anderen zu aktualisieren.",
+  "settings": "Referenzschriftgrößen",
+  "root": "Root-Schriftgröße (px)",
+  "rootHint": "Legt fest, wie groß 1 rem ist.",
+  "reference": "EM-Referenzschriftgröße (px)",
+  "referenceHint": "Geben Sie die Schriftgröße ein, auf die sich em in Ihrem CSS bezieht.",
+  "copy": "{unit} kopieren",
+  "copied": "Kopiert",
+  "rootError": "Geben Sie eine Root-Schriftgröße größer als null ein.",
+  "referenceError": "Geben Sie eine em-Referenzschriftgröße größer als null ein.",
+  "valueError": "Geben Sie einen endlichen CSS-Längenwert ein.",
+  "rangeError": "Versuchen Sie es mit einem kleineren Wert oder einer größeren Referenzschriftgröße."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "PX, REM ve EM Dönüştürücüsü",
+  "description": "CSS’te px, rem ve em birimleri arasında dönüşüm yapın. Herhangi bir değeri düzenleyin, kök ve referans yazı boyutlarını ayarlayın ve sonucu CSS uzunluğu olarak kopyalayın."
+}

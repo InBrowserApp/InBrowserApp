@@ -1,0 +1,4 @@
+{
+  "name": "Omvandlare för px, rem och em",
+  "description": "Omvandla mellan CSS-enheterna px, rem och em i valfri riktning. Ändra ett värde, ställ in rotelementets teckenstorlek och referensstorleken och kopiera resultatet som en CSS-längd."
+}

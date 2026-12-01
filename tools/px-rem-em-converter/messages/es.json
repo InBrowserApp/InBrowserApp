@@ -1,0 +1,15 @@
+{
+  "conversion": "Valores CSS",
+  "editAny": "Edita cualquier campo para actualizar los otros dos.",
+  "settings": "Tamaños de fuente de referencia",
+  "root": "Tamaño de fuente raíz (px)",
+  "rootHint": "Define cuánto vale 1 rem.",
+  "reference": "Tamaño de fuente de referencia para em (px)",
+  "referenceHint": "Usa el tamaño de fuente del que depende em en tu CSS.",
+  "copy": "Copiar {unit}",
+  "copied": "Copiado",
+  "rootError": "Introduce un tamaño de fuente raíz mayor que cero.",
+  "referenceError": "Introduce un tamaño de fuente de referencia para em mayor que cero.",
+  "valueError": "Introduce una longitud CSS finita.",
+  "rangeError": "Prueba con un valor menor o un tamaño de fuente de referencia mayor."
+}

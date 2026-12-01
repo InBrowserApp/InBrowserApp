@@ -2088,6 +2088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "web",
+    name: "Umrechner für PX, REM und EM",
+    slug: "px-rem-em-converter",
+  },
+  {
     category: "image",
     name: "QR-Code-Generator",
     slug: "qr-code-generator",

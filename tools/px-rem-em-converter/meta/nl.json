@@ -1,0 +1,4 @@
+{
+  "name": "Converter voor PX, REM en EM",
+  "description": "Reken CSS-waarden om tussen px, rem en em. Wijzig een van de waarden, stel de basislettergroottes in en kopieer het resultaat als CSS-lengte."
+}

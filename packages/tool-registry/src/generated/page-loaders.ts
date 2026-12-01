@@ -515,6 +515,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printer-test-page-generator/page"),
   "protect-pdf": () => import("@tool/protect-pdf/page"),
   "pst-viewer": () => import("@tool/pst-viewer/page"),
+  "px-rem-em-converter": () => import("@tool/px-rem-em-converter/page"),
   "qr-code-generator": () => import("@tool/qr-code-generator/page"),
   "qr-code-reader": () => import("@tool/qr-code-reader/page"),
   "radio-timecode": () => import("@tool/radio-timecode/page"),

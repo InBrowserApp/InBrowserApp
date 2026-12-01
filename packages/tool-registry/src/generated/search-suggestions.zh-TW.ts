@@ -2088,6 +2088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "web",
+    name: "PX、REM 與 EM 單位換算器",
+    slug: "px-rem-em-converter",
+  },
+  {
     category: "image",
     name: "QR Code 產生器",
     slug: "qr-code-generator",

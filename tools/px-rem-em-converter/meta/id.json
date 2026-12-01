@@ -1,0 +1,4 @@
+{
+  "name": "Konverter px, rem, dan em",
+  "description": "Konversikan nilai CSS antara px, rem, dan em. Ubah nilai mana saja, atur ukuran font elemen akar dan ukuran acuan, lalu salin hasilnya sebagai nilai panjang CSS."
+}

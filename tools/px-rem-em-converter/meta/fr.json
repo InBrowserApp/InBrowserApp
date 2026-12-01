@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur px, rem et em",
+  "description": "Convertissez les unités CSS px, rem et em dans les deux sens. Modifiez une valeur, réglez les tailles de police de référence et à la racine, puis copiez le résultat comme longueur CSS."
+}

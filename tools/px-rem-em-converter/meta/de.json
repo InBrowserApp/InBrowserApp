@@ -1,0 +1,4 @@
+{
+  "name": "Umrechner für PX, REM und EM",
+  "description": "Rechnen Sie die CSS-Einheiten px, rem und em in jede Richtung um. Bearbeiten Sie einen beliebigen Wert, legen Sie Root- und Referenzschriftgröße fest und kopieren Sie das Ergebnis als CSS-Längenwert."
+}
