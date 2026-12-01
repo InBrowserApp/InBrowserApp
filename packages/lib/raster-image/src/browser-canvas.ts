@@ -1,3 +1,6 @@
+import { detectImage } from "./core/detect"
+import { readChunkType } from "./png-chunks"
+
 export type LoadedImageSource = Readonly<{
   cleanup?: () => void
   height: number
@@ -60,6 +63,33 @@ export async function loadImageSource(file: File): Promise<LoadedImageSource> {
     URL.revokeObjectURL(objectUrl)
     throw error
   }
+}
+
+export async function loadStillPhotoSource(
+  file: File,
+  formats: readonly ("JPEG" | "PNG" | "WEBP")[] = ["JPEG", "PNG", "WEBP"]
+): Promise<LoadedImageSource> {
+  const data = await file.arrayBuffer()
+  const bytes = new Uint8Array(data)
+  const image = detectImage(bytes)
+  const animatedWebp =
+    image.format === "WEBP" &&
+    bytes.length >= 21 &&
+    readChunkType(new DataView(data), 12) === "VP8X" &&
+    (bytes[20]! & 2) !== 0
+
+  if (
+    (image.format !== "PNG" &&
+      image.format !== "JPEG" &&
+      image.format !== "WEBP") ||
+    !formats.includes(image.format) ||
+    image.poster ||
+    animatedWebp
+  ) {
+    throw new Error("Unsupported source format")
+  }
+
+  return loadImageSource(file)
 }
 
 export function canvasBlob(

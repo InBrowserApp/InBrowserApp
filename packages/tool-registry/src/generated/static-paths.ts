@@ -40482,6 +40482,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "photo-contact-sheet-generator",
+    language: "ar",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "de",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "en",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "es",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "fr",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "he",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "hi",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "id",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "it",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "ja",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "ko",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "ms",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "nl",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "no",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "pl",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "pt",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "ru",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "sv",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "th",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "tr",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "vi",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "photo-contact-sheet-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "photo-gps-map",
     language: "ar",
   },

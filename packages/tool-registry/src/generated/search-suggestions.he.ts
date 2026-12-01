@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pgp-key-generator",
   },
   {
+    category: "image",
+    name: "מחולל דפי אינדקס לתמונות",
+    slug: "photo-contact-sheet-generator",
+  },
+  {
     category: "geo",
     name: "מפת תמונות לפי GPS",
     slug: "photo-gps-map",

@@ -1,0 +1,4 @@
+{
+  "name": "照片縮圖目錄產生器",
+  "description": "將 JPG、PNG 和 WebP 照片排成 A4 或美式 Letter 縮圖目錄。可逐頁預覽並選擇是否顯示檔案名稱，再下載列印用 PDF 或目前頁面的 PNG。"
+}

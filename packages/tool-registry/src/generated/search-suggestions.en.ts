@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pgp-key-generator",
   },
   {
+    category: "image",
+    name: "Photo Contact Sheet Generator",
+    slug: "photo-contact-sheet-generator",
+  },
+  {
     category: "geo",
     name: "Photo GPS Map",
     slug: "photo-gps-map",

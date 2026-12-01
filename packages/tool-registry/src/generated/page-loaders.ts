@@ -548,6 +548,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "percentage-change-calculator": () =>
     import("@tool/percentage-change-calculator/page"),
   "pgp-key-generator": () => import("@tool/pgp-key-generator/page"),
+  "photo-contact-sheet-generator": () =>
+    import("@tool/photo-contact-sheet-generator/page"),
   "photo-gps-map": () => import("@tool/photo-gps-map/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),

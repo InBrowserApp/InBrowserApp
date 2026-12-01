@@ -1,0 +1,4 @@
+{
+  "name": "照片索引页生成器",
+  "description": "将 JPG、PNG 和 WebP 照片排成 A4 或美式 Letter 索引页，也称为照片联系表。逐页预览，可选择显示文件名，再下载打印用 PDF 或当前页的 PNG。"
+}

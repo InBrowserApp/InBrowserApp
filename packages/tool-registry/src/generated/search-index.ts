@@ -56345,6 +56345,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "photo-contact-sheet-generator",
+    category: "image",
+    secondaryCategories: ["pdf"],
+    icon: "layout-grid",
+    tags: [
+      "photo",
+      "image",
+      "contact-sheet",
+      "print",
+      "layout",
+      "pdf",
+      "photo-index",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء ورقة فهرس الصور",
+        description:
+          "رتّب صور JPG وPNG وWebP في أوراق فهرس بمقاس A4 أو Letter. عاين الصفحات مع إمكانية إظهار أسماء الملفات، ثم نزّل ملف PDF للطباعة أو صورة PNG.",
+      },
+      de: {
+        name: "Kontaktabzug erstellen",
+        description:
+          "Ordne JPG-, PNG- und WebP-Fotos auf Kontaktbögen in A4 oder US-Letter an. Prüfe die Seiten mit optionalen Dateinamen und lade eine druckfertige PDF oder ein PNG herunter.",
+      },
+      en: {
+        name: "Photo Contact Sheet Generator",
+        description:
+          "Arrange JPG, PNG, and WebP photos on A4 or Letter contact sheets. Preview each page with optional filenames, then download a printable PDF or PNG.",
+      },
+      es: {
+        name: "Generador de hojas de contactos",
+        description:
+          "Organiza fotos JPG, PNG y WebP en hojas de contactos A4 o carta. Previsualiza cada página con nombres de archivo opcionales y descarga un PDF para imprimir o un PNG.",
+      },
+      fr: {
+        name: "Créateur de planches contact",
+        description:
+          "Disposez vos photos JPG, PNG et WebP sur des planches contact A4 ou Lettre US. Vérifiez chaque page avec ou sans noms de fichiers, puis téléchargez un PDF ou un PNG.",
+      },
+      he: {
+        name: "מחולל דפי אינדקס לתמונות",
+        description:
+          "סדרו תמונות JPG,‏ PNG ו-WebP בדפי אינדקס בגודל A4 או Letter. צפו בכל עמוד עם אפשרות להציג שמות קבצים והורידו PDF להדפסה או PNG.",
+      },
+      hi: {
+        name: "फ़ोटो इंडेक्स शीट बनाएँ",
+        description:
+          "JPG, PNG और WebP फ़ोटो को A4 या Letter इंडेक्स शीट पर सजाएँ। चाहें तो फ़ाइल नामों के साथ हर पेज का प्रीव्यू देखें और प्रिंट करने योग्य PDF या PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Lembar Indeks Foto",
+        description:
+          "Susun foto JPG, PNG, dan WebP pada lembar indeks A4 atau Letter. Tinjau tiap halaman, tampilkan nama file bila perlu, lalu unduh PDF siap cetak atau PNG.",
+      },
+      it: {
+        name: "Generatore di provini a contatto",
+        description:
+          "Disponi foto JPG, PNG e WebP su provini a contatto in formato A4 o Letter. Controlla ogni pagina con o senza nomi dei file e scarica un PDF da stampare o un PNG.",
+      },
+      ja: {
+        name: "コンタクトシート作成ツール",
+        description:
+          "JPG、PNG、WebP の写真を A4 またはレターサイズのコンタクトシートに並べます。ファイル名の表示を選んで各ページをプレビューし、印刷用 PDF や選択したページの PNG をダウンロードできます。",
+      },
+      ko: {
+        name: "사진 밀착 인화 만들기",
+        description:
+          "JPG, PNG, WebP 사진을 A4 또는 Letter 용지에 밀착 인화용으로 배치하세요. 파일 이름 표시 여부를 선택해 페이지별로 미리 보고, 인쇄용 PDF 또는 현재 페이지의 PNG를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Helaian Indeks Foto",
+        description:
+          "Susun foto JPG, PNG dan WebP pada helaian indeks A4 atau Letter. Pratonton setiap halaman, pilih sama ada mahu memaparkan nama fail, kemudian muat turun PDF untuk cetakan atau PNG.",
+      },
+      nl: {
+        name: "Contactblad maken",
+        description:
+          "Zet JPG-, PNG- en WebP-foto’s op contactbladen in A4- of Letter-formaat. Bekijk elke pagina met of zonder bestandsnamen en download een PDF of een losse pagina als PNG.",
+      },
+      no: {
+        name: "Lag kontaktark av bilder",
+        description:
+          "Legg JPG-, PNG- og WebP-bilder på kontaktark i A4- eller Letter-format. Forhåndsvis med eller uten filnavn og last ned en PDF eller én side som PNG.",
+      },
+      pl: {
+        name: "Tworzenie stykówki ze zdjęć",
+        description:
+          "Ułóż zdjęcia JPG, PNG i WebP na stykówkach w formacie A4 lub Letter. Przejrzyj strony z opcjonalnymi nazwami plików i pobierz PDF do druku lub pojedynczą stronę w PNG.",
+      },
+      pt: {
+        name: "Gerador de folhas de contato",
+        description:
+          "Organize fotos JPG, PNG e WebP em folhas de contato A4 ou Carta. Confira cada página com nomes de arquivo opcionais e baixe um PDF para imprimir ou um PNG.",
+      },
+      ru: {
+        name: "Контактный лист из фотографий",
+        description:
+          "Разместите фото JPG, PNG и WebP на контактных листах A4 или Letter. Проверьте страницы с именами файлов и скачайте PDF для печати или PNG отдельной страницы.",
+      },
+      sv: {
+        name: "Skapa en kontaktkarta",
+        description:
+          "Lägg JPG-, PNG- och WebP-foton på kontaktkartor i A4- eller Letter-format. Förhandsgranska med eller utan filnamn och ladda ned en PDF eller en enskild sida som PNG.",
+      },
+      th: {
+        name: "สร้างแผ่นรวมภาพขนาดย่อ",
+        description:
+          "จัดรูป JPG, PNG และ WebP เป็นแผ่นรวมภาพขนาดย่อบนกระดาษ A4 หรือ Letter ดูตัวอย่างแต่ละหน้า เลือกแสดงชื่อไฟล์ แล้วดาวน์โหลด PDF สำหรับพิมพ์หรือ PNG",
+      },
+      tr: {
+        name: "Fotoğraf Kontak Sayfası Oluşturucu",
+        description:
+          "JPG, PNG ve WebP fotoğrafları A4 veya Letter kontak sayfalarına dizin. Dosya adlarını isteğe bağlı gösterin, sayfaları önizleyip PDF ya da PNG indirin.",
+      },
+      vi: {
+        name: "Tạo bảng ảnh thu nhỏ",
+        description:
+          "Xếp ảnh JPG, PNG và WebP thành bảng ảnh thu nhỏ trên khổ A4 hoặc Letter. Xem trước từng trang, tùy chọn hiện tên tệp rồi tải PDF để in hoặc lưu PNG.",
+      },
+      "zh-CN": {
+        name: "照片索引页生成器",
+        description:
+          "将 JPG、PNG 和 WebP 照片排成 A4 或美式 Letter 索引页，也称为照片联系表。逐页预览，可选择显示文件名，再下载打印用 PDF 或当前页的 PNG。",
+      },
+      "zh-TW": {
+        name: "照片縮圖目錄產生器",
+        description:
+          "將 JPG、PNG 和 WebP 照片排成 A4 或美式 Letter 縮圖目錄。可逐頁預覽並選擇是否顯示檔案名稱，再下載列印用 PDF 或目前頁面的 PNG。",
+      },
+    },
+  },
+  {
     slug: "photo-gps-map",
     category: "geo",
     secondaryCategories: ["image"],

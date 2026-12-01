@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pgp-key-generator",
   },
   {
+    category: "image",
+    name: "Tworzenie stykówki ze zdjęć",
+    slug: "photo-contact-sheet-generator",
+  },
+  {
     category: "geo",
     name: "Mapa zdjęć według GPS",
     slug: "photo-gps-map",
