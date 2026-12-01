@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Máy tính khối lượng mol",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "Kiểm tra dải chuyển màu màn hình",
     slug: "monitor-gradient-test",
   },

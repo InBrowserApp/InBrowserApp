@@ -1,0 +1,16 @@
+{
+  "formula": "Fórmula química",
+  "example": "Carregar exemplo",
+  "result": "Massa molar",
+  "empty": "Insira uma fórmula para calcular sua massa molar.",
+  "invalid": "Verifique a fórmula e os símbolos dos elementos.",
+  "unavailable": "Não há peso atômico padrão disponível para estes elementos.",
+  "composition": "Composição elementar",
+  "element": "Elemento",
+  "atoms": "Átomos",
+  "percent": "Porcentagem em massa",
+  "conversion": "Converter massa e quantidade de matéria",
+  "mass": "Massa (g)",
+  "amount": "Quantidade de matéria (mol)",
+  "quantityInvalid": "Digite um número não negativo no intervalo aceito."
+}

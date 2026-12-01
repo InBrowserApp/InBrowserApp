@@ -1,4 +1,4 @@
-import { normalizeSubscripts, parseFormula } from "./formula"
+import { normalizeSubscripts, parseFormula } from "@workspace/chemical-formula"
 
 type Compound = {
   formula: string

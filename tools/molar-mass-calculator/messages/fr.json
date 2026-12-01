@@ -1,0 +1,16 @@
+{
+  "formula": "Formule chimique",
+  "example": "Charger un exemple",
+  "result": "Masse molaire",
+  "empty": "Entrez une formule pour calculer sa masse molaire.",
+  "invalid": "Vérifiez la formule et les symboles des éléments.",
+  "unavailable": "Aucune masse atomique standard n’est disponible pour ces éléments.",
+  "composition": "Composition élémentaire",
+  "element": "Élément",
+  "atoms": "Atomes",
+  "percent": "Pourcentage massique",
+  "conversion": "Convertir masse et quantité de matière",
+  "mass": "Masse (g)",
+  "amount": "Quantité de matière (mol)",
+  "quantityInvalid": "Saisissez un nombre positif ou nul dans la plage admise."
+}

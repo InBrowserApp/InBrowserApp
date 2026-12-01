@@ -1,0 +1,16 @@
+{
+  "formula": "Rumus kimia",
+  "example": "Muat contoh",
+  "result": "Massa molar",
+  "empty": "Masukkan rumus untuk menghitung massa molarnya.",
+  "invalid": "Periksa rumus dan simbol unsur.",
+  "unavailable": "Tidak tersedia berat atom standar untuk unsur-unsur ini.",
+  "composition": "Komposisi unsur",
+  "element": "Unsur",
+  "atoms": "Jumlah atom",
+  "percent": "Persen massa",
+  "conversion": "Konversi massa dan jumlah zat",
+  "mass": "Massa (g)",
+  "amount": "Jumlah zat (mol)",
+  "quantityInvalid": "Masukkan bilangan tidak negatif dalam rentang yang didukung."
+}

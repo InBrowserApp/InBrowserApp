@@ -1,0 +1,16 @@
+{
+  "formula": "화학식",
+  "example": "예제 불러오기",
+  "result": "몰 질량",
+  "empty": "몰 질량을 계산할 화학식을 입력하세요.",
+  "invalid": "화학식과 원소 기호를 확인하세요.",
+  "unavailable": "이 원소들의 표준 원자량을 사용할 수 없습니다.",
+  "composition": "원소 구성",
+  "element": "원소",
+  "atoms": "원자 수",
+  "percent": "질량 백분율",
+  "conversion": "질량과 물질량 변환",
+  "mass": "질량 (g)",
+  "amount": "물질량 (mol)",
+  "quantityInvalid": "계산할 수 있는 범위에서 0 이상의 수를 입력하세요."
+}

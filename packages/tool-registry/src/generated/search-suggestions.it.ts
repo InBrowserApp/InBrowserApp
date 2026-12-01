@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Calcolatore della massa molare",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "Test dei gradienti del monitor",
     slug: "monitor-gradient-test",
   },

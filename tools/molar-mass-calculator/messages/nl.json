@@ -1,0 +1,16 @@
+{
+  "formula": "Chemische formule",
+  "example": "Voorbeeld laden",
+  "result": "Molaire massa",
+  "empty": "Voer een formule in om de molaire massa te berekenen.",
+  "invalid": "Controleer de formule en de elementsymbolen.",
+  "unavailable": "Voor deze elementen is geen standaard atoomgewicht beschikbaar.",
+  "composition": "Elementsamenstelling",
+  "element": "Element",
+  "atoms": "Atomen",
+  "percent": "Massapercentage",
+  "conversion": "Massa en stofhoeveelheid omrekenen",
+  "mass": "Massa (g)",
+  "amount": "Stofhoeveelheid (mol)",
+  "quantityInvalid": "Voer een niet-negatief getal binnen het ondersteunde bereik in."
+}

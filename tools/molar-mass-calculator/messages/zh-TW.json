@@ -1,0 +1,16 @@
+{
+  "formula": "化學式",
+  "example": "載入範例",
+  "result": "莫耳質量",
+  "empty": "輸入化學式以計算莫耳質量。",
+  "invalid": "請檢查化學式和元素符號。",
+  "unavailable": "這些元素沒有可用的標準原子量。",
+  "composition": "元素組成",
+  "element": "元素",
+  "atoms": "原子數",
+  "percent": "質量百分比",
+  "conversion": "質量與莫耳數換算",
+  "mass": "質量（g）",
+  "amount": "物質的量（mol）",
+  "quantityInvalid": "請輸入範圍內的非負數。"
+}

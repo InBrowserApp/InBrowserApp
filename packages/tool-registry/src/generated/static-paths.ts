@@ -33030,6 +33030,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "molar-mass-calculator",
+    language: "ar",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "de",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "en",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "es",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "fr",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "he",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "hi",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "id",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "it",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "ja",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "ko",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "ms",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "nl",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "no",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "pl",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "pt",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "ru",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "sv",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "th",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "tr",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "vi",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "molar-mass-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "monitor-gradient-test",
     language: "ar",
   },

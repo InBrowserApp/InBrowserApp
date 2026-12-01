@@ -1,0 +1,16 @@
+{
+  "formula": "Chemische Formel",
+  "example": "Beispiel laden",
+  "result": "Molare Masse",
+  "empty": "Geben Sie eine Formel ein, um die Molmasse zu berechnen.",
+  "invalid": "Überprüfen Sie die Formel und die Elementsymbole.",
+  "unavailable": "Für diese Elemente ist kein Standardatomgewicht verfügbar.",
+  "composition": "Elementzusammensetzung",
+  "element": "Element",
+  "atoms": "Atome",
+  "percent": "Massenanteil",
+  "conversion": "Masse und Stoffmenge umrechnen",
+  "mass": "Masse (g)",
+  "amount": "Stoffmenge (mol)",
+  "quantityInvalid": "Geben Sie eine nichtnegative Zahl im darstellbaren Bereich ein."
+}

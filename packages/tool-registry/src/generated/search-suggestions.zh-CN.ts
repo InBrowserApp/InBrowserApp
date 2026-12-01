@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "摩尔质量计算器",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "显示器色阶测试",
     slug: "monitor-gradient-test",
   },

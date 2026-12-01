@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "मोलर द्रव्यमान कैलकुलेटर",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "मॉनिटर ग्रेडिएंट टेस्ट",
     slug: "monitor-gradient-test",
   },

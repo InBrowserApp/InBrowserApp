@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Kalkulator jisim molar",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "Ujian Gradien Monitor",
     slug: "monitor-gradient-test",
   },

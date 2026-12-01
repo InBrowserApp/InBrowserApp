@@ -1,0 +1,16 @@
+{
+  "formula": "Công thức hóa học",
+  "example": "Tải ví dụ",
+  "result": "Khối lượng mol",
+  "empty": "Nhập công thức để tính khối lượng mol của nó.",
+  "invalid": "Kiểm tra công thức và ký hiệu nguyên tố.",
+  "unavailable": "Không có trọng lượng nguyên tử tiêu chuẩn cho các nguyên tố này.",
+  "composition": "Thành phần nguyên tố",
+  "element": "Nguyên tố",
+  "atoms": "Số nguyên tử",
+  "percent": "Phần trăm khối lượng",
+  "conversion": "Quy đổi khối lượng và lượng chất",
+  "mass": "Khối lượng (g)",
+  "amount": "Lượng chất (mol)",
+  "quantityInvalid": "Nhập một số không âm trong phạm vi được hỗ trợ."
+}

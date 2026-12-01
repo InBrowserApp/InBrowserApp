@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Калькулятор молярной массы",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "Тест градиентов монитора",
     slug: "monitor-gradient-test",
   },

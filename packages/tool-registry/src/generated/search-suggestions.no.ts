@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Kalkulator for molar masse",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "Test av skjermens fargeoverganger",
     slug: "monitor-gradient-test",
   },

@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "حاسبة الكتلة المولية",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "اختبار تدرجات ألوان الشاشة",
     slug: "monitor-gradient-test",
   },

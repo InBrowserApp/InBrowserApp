@@ -45907,6 +45907,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "molar-mass-calculator",
+    category: "misc",
+    icon: "flask-conical",
+    tags: [
+      "chemistry",
+      "molar mass",
+      "molecular weight",
+      "g/mol",
+      "grams to moles",
+      "element composition",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الكتلة المولية",
+        description:
+          "حساب الكتلة المولية ونسب الكتلة العنصرية من الصيغة الكيميائية، والتحويل بين الجرامات والمولات.",
+      },
+      de: {
+        name: "Molmassenrechner",
+        description:
+          "Berechnen Sie die molare Masse und die Massenanteile der Elemente aus einer chemischen Formel und rechnen Sie zwischen Gramm und Mol um.",
+      },
+      en: {
+        name: "Molar Mass Calculator",
+        description:
+          "Calculate molar mass and elemental mass percentages from a chemical formula, and convert between grams and moles.",
+      },
+      es: {
+        name: "Calculadora de masa molar",
+        description:
+          "Calcula la masa molar y el porcentaje en masa de cada elemento a partir de una fórmula química, y convierte entre gramos y moles.",
+      },
+      fr: {
+        name: "Calculateur de masse molaire",
+        description:
+          "Calculez la masse molaire et la composition massique des éléments à partir d’une formule chimique, puis convertissez les grammes en moles et inversement.",
+      },
+      he: {
+        name: "מחשבון מסה מולרית",
+        description:
+          "חשב מסה מולרית ואחוזי מסה יסודיים מנוסחה כימית, והמר בין גרם למול.",
+      },
+      hi: {
+        name: "मोलर द्रव्यमान कैलकुलेटर",
+        description:
+          "रासायनिक सूत्र से मोलर द्रव्यमान और तत्व द्रव्यमान प्रतिशत की गणना करें, और ग्राम और मोल के बीच परिवर्तित करें।",
+      },
+      id: {
+        name: "Kalkulator massa molar",
+        description:
+          "Hitung massa molar dan persentase massa unsur dari rumus kimia, dan konversikan antara gram dan mol.",
+      },
+      it: {
+        name: "Calcolatore della massa molare",
+        description:
+          "Calcola la massa molare e la percentuale in massa di ogni elemento da una formula chimica e converti tra grammi e moli.",
+      },
+      ja: {
+        name: "モル質量計算機",
+        description:
+          "化学式からモル質量と元素質量パーセンテージを計算し、グラムとモルの間で変換します。",
+      },
+      ko: {
+        name: "몰 질량 계산기",
+        description:
+          "화학식에서 몰 질량과 원소 질량 백분율을 계산하고 그램과 몰 사이를 변환합니다.",
+      },
+      ms: {
+        name: "Kalkulator jisim molar",
+        description:
+          "Kira jisim molar dan peratusan jisim unsur daripada formula kimia, dan tukar antara gram dan mol.",
+      },
+      nl: {
+        name: "Molaire massa berekenen",
+        description:
+          "Bereken de molaire massa en massapercentages van de elementen op basis van een chemische formule en reken om tussen gram en mol.",
+      },
+      no: {
+        name: "Kalkulator for molar masse",
+        description:
+          "Beregn molar masse og masseprosenten til hvert grunnstoff fra en kjemisk formel, og konverter mellom gram og mol.",
+      },
+      pl: {
+        name: "Kalkulator masy molowej",
+        description:
+          "Oblicz masę molową i procentowy udział masowy pierwiastków ze wzoru chemicznego oraz przeliczaj gramy i mole.",
+      },
+      pt: {
+        name: "Calculadora de massa molar",
+        description:
+          "Calcule a massa molar e a porcentagem em massa de cada elemento de uma fórmula química e converta entre gramas e mols.",
+      },
+      ru: {
+        name: "Калькулятор молярной массы",
+        description:
+          "Рассчитайте молярную массу и массовую долю каждого элемента по химической формуле и переводите граммы в моли и обратно.",
+      },
+      sv: {
+        name: "Beräkna molmassa",
+        description:
+          "Beräkna molmassa och grundämnesmassa i procent från en kemisk formel och konvertera mellan gram och mol.",
+      },
+      th: {
+        name: "เครื่องคำนวณมวลโมลาร์",
+        description:
+          "คำนวณมวลโมลาร์และเปอร์เซ็นต์มวลธาตุจากสูตรทางเคมี และแปลงค่าระหว่างกรัมและโมล",
+      },
+      tr: {
+        name: "Molar kütle hesaplayıcı",
+        description:
+          "Kimyasal bir formülden molar kütle ve element kütle yüzdelerini hesaplayın ve gram ile mol arasında dönüşüm yapın.",
+      },
+      vi: {
+        name: "Máy tính khối lượng mol",
+        description:
+          "Tính khối lượng mol và phần trăm khối lượng nguyên tố từ một công thức hóa học và chuyển đổi giữa gam và mol.",
+      },
+      "zh-CN": {
+        name: "摩尔质量计算器",
+        description:
+          "根据化学式计算摩尔质量和各元素的质量百分比，并在克与摩尔之间换算。",
+      },
+      "zh-TW": {
+        name: "莫耳質量計算機",
+        description:
+          "根據化學式計算莫耳質量和各元素的質量百分比，並換算克數與莫耳數。",
+      },
+    },
+  },
+  {
     slug: "monitor-gradient-test",
     category: "misc",
     icon: "columns-2",

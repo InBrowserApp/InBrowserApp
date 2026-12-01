@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Molar kütle hesaplayıcı",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "Monitör Renk Geçişi Testi",
     slug: "monitor-gradient-test",
   },

@@ -1,0 +1,16 @@
+{
+  "formula": "化学式",
+  "example": "加载示例",
+  "result": "摩尔质量",
+  "empty": "输入化学式以计算摩尔质量。",
+  "invalid": "请检查化学式和元素符号。",
+  "unavailable": "这些元素没有可用的标准原子量。",
+  "composition": "元素组成",
+  "element": "元素",
+  "atoms": "原子数",
+  "percent": "质量百分比",
+  "conversion": "质量与物质的量换算",
+  "mass": "质量（g）",
+  "amount": "物质的量（mol）",
+  "quantityInvalid": "请输入范围内的非负数。"
+}

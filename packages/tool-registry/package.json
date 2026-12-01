@@ -366,6 +366,7 @@
     "@tool/mobi-reader": "workspace:*",
     "@tool/mobi-to-epub-converter": "workspace:*",
     "@tool/mobi-to-pdf-converter": "workspace:*",
+    "@tool/molar-mass-calculator": "workspace:*",
     "@tool/monitor-gradient-test": "workspace:*",
     "@tool/morse-code-converter": "workspace:*",
     "@tool/mouse-tester": "workspace:*",
