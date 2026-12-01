@@ -1368,6 +1368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "Calcolatore dell’ammortamento di un prestito",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "Catalogo dei font locali",
     slug: "local-font-book",

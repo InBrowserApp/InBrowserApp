@@ -1368,6 +1368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "เครื่องคำนวณตารางผ่อนเงินกู้",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "แคตตาล็อกฟอนต์ในเครื่อง",
     slug: "local-font-book",

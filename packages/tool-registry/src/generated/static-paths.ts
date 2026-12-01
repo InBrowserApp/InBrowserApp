@@ -25118,6 +25118,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "loan-amortization-calculator",
+    language: "ar",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "de",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "en",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "es",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "fr",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "he",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "hi",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "id",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "it",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "ja",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "ko",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "ms",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "nl",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "no",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "pl",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "pt",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "ru",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "sv",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "th",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "tr",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "vi",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "loan-amortization-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "local-font-book",
     language: "ar",
   },

@@ -1368,6 +1368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "Kredi Geri Ödeme Hesaplayıcı",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "Yerel Yazı Tipi Kataloğu",
     slug: "local-font-book",

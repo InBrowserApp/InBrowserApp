@@ -335,6 +335,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "legacy-motorola-system-key-generator": () =>
     import("@tool/legacy-motorola-system-key-generator/page"),
   "list-comparer": () => import("@tool/list-comparer/page"),
+  "loan-amortization-calculator": () =>
+    import("@tool/loan-amortization-calculator/page"),
   "local-font-book": () => import("@tool/local-font-book/page"),
   "local-network-file-transfer": () =>
     import("@tool/local-network-file-transfer/page"),

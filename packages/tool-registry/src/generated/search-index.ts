@@ -34911,6 +34911,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "loan-amortization-calculator",
+    category: "misc",
+    icon: "calculator",
+    tags: [
+      "loan",
+      "amortization",
+      "monthly payment",
+      "equal principal",
+      "interest rate",
+      "mortgage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سداد القروض",
+        description:
+          "احسب أقساط القرض الشهرية بقسط ثابت أو بحصص متساوية من أصل القرض. اعرض إجمالي الفائدة والرصيد المتبقي كل شهر ونزّل جدول السداد.",
+      },
+      de: {
+        name: "Tilgungsrechner für Kredite",
+        description:
+          "Berechne die Monatsraten für Kredite mit fester Rate oder gleichbleibender Tilgung. Sieh Gesamtzinsen und monatliche Restschuld und lade den Tilgungsplan herunter.",
+      },
+      en: {
+        name: "Loan Amortization Calculator",
+        description:
+          "Calculate monthly loan payments for fixed-payment or equal-principal repayment. See total interest, the remaining balance each month, and a downloadable schedule.",
+      },
+      es: {
+        name: "Calculadora de amortización de préstamos",
+        description:
+          "Calcula las cuotas mensuales de un préstamo con cuota fija o amortización de capital constante. Consulta los intereses totales y el saldo pendiente de cada mes, y descarga el cuadro de amortización.",
+      },
+      fr: {
+        name: "Calculateur d’amortissement de prêt",
+        description:
+          "Calculez les mensualités d’un prêt à mensualité fixe ou à amortissement constant du capital. Consultez le total des intérêts et le capital restant dû chaque mois, et téléchargez le tableau d’amortissement.",
+      },
+      he: {
+        name: "מחשבון החזר הלוואה",
+        description:
+          "חשבו את התשלומים החודשיים במסלול החזר קבוע או במסלול קרן שווה. בדקו את סך הריבית ואת יתרת ההלוואה בכל חודש והורידו את לוח הסילוקין.",
+      },
+      hi: {
+        name: "लोन चुकौती कैलकुलेटर",
+        description:
+          "तय मासिक किस्त या मूलधन की बराबर किस्तों के आधार पर लोन की मासिक किस्तें निकालें। कुल ब्याज और हर महीने की बकाया राशि देखें और भुगतान तालिका डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Angsuran Pinjaman",
+        description:
+          "Hitung angsuran bulanan dengan metode angsuran tetap atau pokok tetap. Lihat total bunga dan sisa pinjaman setiap bulan, lalu unduh jadwal angsuran.",
+      },
+      it: {
+        name: "Calcolatore dell’ammortamento di un prestito",
+        description:
+          "Calcola le rate mensili di un prestito a rata fissa o a quota capitale costante. Esamina gli interessi totali e il debito residuo di ogni mese e scarica il piano di ammortamento.",
+      },
+      ja: {
+        name: "ローン返済シミュレーション",
+        description:
+          "元利均等返済または元金均等返済の毎月の返済額を計算します。利息総額と毎月の元金残高を確認し、返済予定表をダウンロードできます。",
+      },
+      ko: {
+        name: "대출 상환 계산기",
+        description:
+          "원리금균등 또는 원금균등 방식의 월 상환액을 계산합니다. 총이자와 매월 남은 원금을 확인하고 상환표를 다운로드하세요.",
+      },
+      ms: {
+        name: "Kalkulator Bayaran Balik Pinjaman",
+        description:
+          "Kira ansuran bulanan menggunakan kaedah ansuran tetap atau bayaran pokok sama rata. Semak jumlah faedah dan baki pinjaman setiap bulan serta muat turun jadual bayaran.",
+      },
+      nl: {
+        name: "Aflossingscalculator voor leningen",
+        description:
+          "Bereken maandbedragen bij annuïtaire of lineaire aflossing. Bekijk de totale rente en de restschuld per maand en download het aflossingsschema.",
+      },
+      no: {
+        name: "Lånekalkulator med nedbetalingsplan",
+        description:
+          "Regn ut månedsbeløp for annuitetslån eller serielån. Se totale renter og restgjeld per måned, og last ned nedbetalingsplanen.",
+      },
+      pl: {
+        name: "Kalkulator rat kredytu",
+        description:
+          "Oblicz miesięczne raty równe lub malejące. Sprawdź sumę odsetek i saldo kredytu po każdej racie. Pobierz harmonogram spłat.",
+      },
+      pt: {
+        name: "Calculadora de amortização de empréstimo",
+        description:
+          "Calcule as parcelas mensais de um empréstimo com parcela fixa ou amortização constante. Confira o total de juros e o saldo devedor a cada mês e baixe a tabela de amortização.",
+      },
+      ru: {
+        name: "Кредитный калькулятор с графиком платежей",
+        description:
+          "Рассчитайте ежемесячные аннуитетные или дифференцированные платежи по кредиту. Узнайте общую сумму процентов и остаток долга по месяцам. Скачайте график погашения.",
+      },
+      sv: {
+        name: "Lånekalkylator med amorteringsplan",
+        description:
+          "Räkna ut månadskostnaden för annuitetslån eller lån med rak amortering. Se den totala räntan och restskulden varje månad och ladda ner amorteringsplanen.",
+      },
+      th: {
+        name: "เครื่องคำนวณตารางผ่อนเงินกู้",
+        description:
+          "คำนวณค่างวดรายเดือนแบบค่างวดคงที่หรือแบบจ่ายเงินต้นเท่ากัน ดูดอกเบี้ยรวม ยอดเงินต้นคงเหลือในแต่ละเดือน และดาวน์โหลดตารางผ่อนชำระ",
+      },
+      tr: {
+        name: "Kredi Geri Ödeme Hesaplayıcı",
+        description:
+          "Sabit taksitli veya eşit anaparalı kredilerin aylık ödemelerini hesaplayın. Toplam faizi ve her ay kalan borcu görün, ödeme planını indirin.",
+      },
+      vi: {
+        name: "Công cụ tính lịch trả nợ khoản vay",
+        description:
+          "Tính số tiền trả hằng tháng theo phương thức trả góp đều hoặc trả gốc đều. Xem tổng tiền lãi, dư nợ còn lại từng tháng và tải lịch trả nợ.",
+      },
+      "zh-CN": {
+        name: "贷款还款计算器",
+        description:
+          "计算等额本息或等额本金的每月贷款还款额，查看利息总额、每月剩余本金并下载还款计划。",
+      },
+      "zh-TW": {
+        name: "貸款攤還試算",
+        description:
+          "計算本息平均攤還或本金平均攤還的每月還款金額，查看利息總額、每月剩餘本金並下載還款明細。",
+      },
+    },
+  },
+  {
     slug: "local-font-book",
     category: "web",
     icon: "globe",

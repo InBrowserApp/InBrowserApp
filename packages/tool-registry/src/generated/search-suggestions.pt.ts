@@ -1368,6 +1368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "Calculadora de amortização de empréstimo",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "Catálogo de fontes locais",
     slug: "local-font-book",

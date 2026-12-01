@@ -1368,6 +1368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "حاسبة سداد القروض",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "كتالوج الخطوط المحلية",
     slug: "local-font-book",

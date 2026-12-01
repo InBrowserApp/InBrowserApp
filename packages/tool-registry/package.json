@@ -280,6 +280,7 @@
     "@tool/latex-to-mathml-converter": "workspace:*",
     "@tool/legacy-motorola-system-key-generator": "workspace:*",
     "@tool/list-comparer": "workspace:*",
+    "@tool/loan-amortization-calculator": "workspace:*",
     "@tool/local-font-book": "workspace:*",
     "@tool/local-network-file-transfer": "workspace:*",
     "@tool/lorem-ipsum-generator": "workspace:*",

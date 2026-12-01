@@ -1368,6 +1368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "ローン返済シミュレーション",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "ローカルフォントカタログ",
     slug: "local-font-book",

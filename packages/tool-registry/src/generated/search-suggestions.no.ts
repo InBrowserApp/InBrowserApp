@@ -1368,6 +1368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "misc",
+    name: "Lånekalkulator med nedbetalingsplan",
+    slug: "loan-amortization-calculator",
+  },
+  {
     category: "web",
     name: "Katalog over lokale fonter",
     slug: "local-font-book",
