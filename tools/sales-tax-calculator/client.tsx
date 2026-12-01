@@ -187,6 +187,7 @@ function SalesTaxCalculator({
         </div>
         {copyPrice && (
           <ToolCopyButton
+            key={copyPrice}
             className="min-h-10 justify-self-start"
             value={copyPrice}
             copyLabel={messages.copyResult}
