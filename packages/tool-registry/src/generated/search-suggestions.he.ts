@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "דגימה אקראית מ־CSV",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "ממיר CSV → JSON",
     slug: "csv-to-json-converter",
@@ -1009,6 +1014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "ממיר GeoPackage ו־GeoJSON",
+    slug: "geopackage-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "מציג GeoPackage",
     slug: "geopackage-viewer",
   },
@@ -1256,6 +1266,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "כלי חיתוך תמונות",
     slug: "image-cropper",
+  },
+  {
+    category: "image",
+    name: "שינוי DPI של תמונות",
+    slug: "image-dpi-changer",
   },
   {
     category: "image",
@@ -2151,6 +2166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "מציג PLY",
     slug: "ply-viewer",
+  },
+  {
+    category: "geo",
+    name: "מציג PMTiles",
+    slug: "pmtiles-viewer",
   },
   {
     category: "image",

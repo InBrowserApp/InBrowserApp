@@ -11410,6 +11410,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-random-sampler",
+    language: "ar",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "de",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "en",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "es",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "fr",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "he",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "hi",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "id",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "it",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "ja",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "ko",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "ms",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "nl",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "no",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "pl",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "pt",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "ru",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "sv",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "th",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "tr",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "vi",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-random-sampler",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-json-converter",
     language: "ar",
   },
@@ -18494,6 +18586,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "geopackage-geojson-converter",
+    language: "ar",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "de",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "en",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "es",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "fr",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "he",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "hi",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "id",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "it",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "ja",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "ko",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "ms",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "nl",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "no",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "pl",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "pt",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "ru",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "sv",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "th",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "tr",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "vi",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "geopackage-geojson-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "geopackage-viewer",
     language: "ar",
   },
@@ -23091,6 +23275,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "image-cropper",
+    language: "zh-TW",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "ar",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "de",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "en",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "es",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "fr",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "he",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "hi",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "id",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "it",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "ja",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "ko",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "ms",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "nl",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "no",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "pl",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "pt",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "ru",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "sv",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "th",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "tr",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "vi",
+  },
+  {
+    slug: "image-dpi-changer",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-dpi-changer",
     language: "zh-TW",
   },
   {
@@ -39559,6 +39835,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "ply-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "ar",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "de",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "en",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "es",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "fr",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "he",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "hi",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "id",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "it",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "ja",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "ko",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "ms",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "nl",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "no",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "pl",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "pt",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "ru",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "sv",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "th",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "tr",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "vi",
+  },
+  {
+    slug: "pmtiles-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "pmtiles-viewer",
     language: "zh-TW",
   },
   {

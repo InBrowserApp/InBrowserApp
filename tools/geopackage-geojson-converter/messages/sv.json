@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Öppna GeoPackage eller GeoJSON",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp en fil här för att konvertera den",
+  "example": "Prova ett GeoPackage-exempel",
+  "privacy": "Filen stannar i webbläsaren.",
+  "reading": "Läser in filen …",
+  "converting": "Konverterar lagret …",
+  "invalid": "Det gick inte att läsa filen. Välj en fullständig .gpkg-, .geojson- eller .json-fil.",
+  "empty": "Den här GeoPackage-filen har inga vektorlager eller attributtabeller att konvertera.",
+  "projection": "Det gick inte att omvandla lagrets koordinater till WGS 84. Välj ett annat lager eller projicera först om det i ditt GIS-program.",
+  "geometry": "Det här lagret innehåller en geometri som GeoJSON inte kan representera. Välj ett annat lager eller omvandla geometrin till standardiserad vektorgeometri i ditt GIS-program.",
+  "invalidCoordinates": "GeoJSON kräver longitud och latitud i WGS 84. Projicera först om källdata till EPSG:4326.",
+  "layer": "Lager eller tabell",
+  "features": "Objekt",
+  "preview": "Kartan visar {shown} av {total} objekt.",
+  "map": "Förhandsvisning av konverteringen på karta",
+  "fit": "Anpassa till data",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut",
+  "downloadGeojson": "Ladda ned GeoJSON",
+  "downloadGeopackage": "Ladda ned GeoPackage"
+}

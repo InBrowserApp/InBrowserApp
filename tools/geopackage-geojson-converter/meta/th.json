@@ -1,0 +1,4 @@
+{
+  "name": "ตัวแปลง GeoPackage และ GeoJSON",
+  "description": "แปลงเลเยอร์ GeoPackage เป็น GeoJSON หรือแปลง GeoJSON เป็นไฟล์ .gpkg ดูตัวอย่างฟีเจอร์ แปลงพิกัด GeoPackage เป็น WGS 84 และดาวน์โหลดในเครื่อง"
+}

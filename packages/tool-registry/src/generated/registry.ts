@@ -16292,6 +16292,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["sqlite-viewer", "sqlite-to-sql", "csv-editor"],
   },
   {
+    slug: "csv-random-sampler",
+    category: "spreadsheet",
+    secondaryCategories: ["random"],
+    icon: "table-2",
+    tags: [
+      "random sample",
+      "csv sampler",
+      "tsv",
+      "random rows",
+      "sampling without replacement",
+      "seeded sampling",
+    ],
+    locales: {
+      ar: {
+        name: "أداة أخذ عينات عشوائية من CSV",
+        description:
+          "اختر صفوفًا عشوائيًا من بيانات CSV أو TSV حسب العدد أو النسبة المئوية. احتفظ بعناوين الأعمدة، وكرّر السحب باستخدام البذرة نفسها، ثم انسخ العينة أو نزّلها.",
+      },
+      de: {
+        name: "Zufallsstichprobe aus CSV",
+        description:
+          "Ziehe zufällig Zeilen aus CSV oder TSV nach Anzahl oder Prozentsatz. Behalte die Kopfzeile, wiederhole die Ziehung mit einem Startwert und kopiere die Stichprobe oder lade sie herunter.",
+      },
+      en: {
+        name: "CSV Random Sampler",
+        description:
+          "Randomly sample rows from a CSV or TSV dataset by count or percentage. Keep the header, repeat the draw with a seed, and copy or download the sample.",
+      },
+      es: {
+        name: "Muestreo aleatorio de CSV",
+        description:
+          "Extrae una muestra aleatoria de filas de un CSV o TSV por cantidad o porcentaje. Conserva el encabezado, repite el sorteo con una semilla y copia o descarga la muestra.",
+      },
+      fr: {
+        name: "Échantillonnage aléatoire de CSV",
+        description:
+          "Tirez au hasard des lignes d’un CSV ou TSV selon un nombre ou un pourcentage. Gardez l’en-tête, répétez le tirage avec une graine, puis copiez ou téléchargez l’échantillon.",
+      },
+      he: {
+        name: "דגימה אקראית מ־CSV",
+        description:
+          "דגמו באקראי שורות מנתוני CSV או TSV לפי כמות או אחוזים. שמרו את שורת הכותרת, שחזרו את הדגימה בעזרת ערך זרע והעתיקו או הורידו את המדגם.",
+      },
+      hi: {
+        name: "CSV से यादृच्छिक नमूना",
+        description:
+          "CSV या TSV की पंक्तियों से संख्या या प्रतिशत के हिसाब से यादृच्छिक नमूना लें। शीर्षक पंक्ति रखें, सीड से वही नमूना दोबारा बनाएँ और उसे कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengambil Sampel Acak CSV",
+        description:
+          "Ambil sampel baris CSV atau TSV secara acak berdasarkan jumlah atau persentase. Pertahankan header, ulangi pengambilan dengan seed, lalu salin atau unduh sampel.",
+      },
+      it: {
+        name: "Campionamento casuale CSV",
+        description:
+          "Estrai righe casuali da un CSV o TSV per numero o percentuale. Mantieni l’intestazione, ripeti l’estrazione con un seme e copia o scarica il campione.",
+      },
+      ja: {
+        name: "CSVランダム抽出",
+        description:
+          "CSVやTSVのデータから、行数または割合を指定してランダムに抽出します。見出しを保持し、シードで同じ抽出を再現して、結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "CSV 무작위 추출",
+        description:
+          "CSV 또는 TSV 데이터에서 행 수나 비율을 지정해 무작위로 추출하세요. 머리글을 유지하고 시드로 추출을 재현하며 표본을 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Alat Persampelan Rawak CSV",
+        description:
+          "Pilih baris CSV atau TSV secara rawak mengikut bilangan atau peratusan. Kekalkan pengepala, ulangi persampelan dengan nilai permulaan, kemudian salin atau muat turun sampel.",
+      },
+      nl: {
+        name: "Willekeurige steekproef uit CSV",
+        description:
+          "Trek een willekeurige steekproef uit CSV- of TSV-rijen op basis van een aantal of percentage. Behoud de koprij, herhaal de trekking met een startwaarde en kopieer of download de steekproef.",
+      },
+      no: {
+        name: "Tilfeldig utvalg fra CSV",
+        description:
+          "Trekk et tilfeldig utvalg rader fra CSV eller TSV etter antall eller prosent. Behold overskriftsraden, gjenta trekningen med en startverdi og kopier eller last ned utvalget.",
+      },
+      pl: {
+        name: "Losowe próbkowanie CSV",
+        description:
+          "Wylosuj wiersze z danych CSV lub TSV według liczby lub procentu. Zachowaj nagłówek, powtórz losowanie przy użyciu ziarna i skopiuj lub pobierz próbę.",
+      },
+      pt: {
+        name: "Amostragem aleatória de CSV",
+        description:
+          "Selecione linhas aleatórias de um CSV ou TSV por quantidade ou porcentagem. Mantenha o cabeçalho, repita o sorteio com uma semente e copie ou baixe a amostra.",
+      },
+      ru: {
+        name: "Случайная выборка из CSV",
+        description:
+          "Случайно выберите строки из CSV или TSV по количеству или доле в процентах. Сохраните заголовок, повторите выборку с тем же начальным значением и скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Slumpmässigt urval från CSV",
+        description:
+          "Dra ett slumpmässigt urval av rader från CSV eller TSV efter antal eller procent. Behåll rubrikraden, upprepa dragningen med ett slumpfrö och kopiera eller ladda ned urvalet.",
+      },
+      th: {
+        name: "เครื่องมือสุ่มตัวอย่าง CSV",
+        description:
+          "สุ่มเลือกแถวจากข้อมูล CSV หรือ TSV ตามจำนวนหรือเปอร์เซ็นต์ เก็บหัวตาราง สุ่มซ้ำด้วยค่าตั้งต้นเดิม แล้วคัดลอกหรือดาวน์โหลดตัวอย่าง",
+      },
+      tr: {
+        name: "CSV Rastgele Örnekleme Aracı",
+        description:
+          "CSV veya TSV satırlarından sayı ya da yüzdeye göre rastgele örnek alın. Başlığı koruyun, tohumla aynı seçimi tekrarlayın ve örneği kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Công cụ lấy mẫu ngẫu nhiên CSV",
+        description:
+          "Lấy mẫu ngẫu nhiên các hàng trong CSV hoặc TSV theo số lượng hoặc tỷ lệ phần trăm. Giữ hàng tiêu đề, lặp lại lần lấy mẫu bằng giá trị khởi tạo, rồi sao chép hoặc tải mẫu xuống.",
+      },
+      "zh-CN": {
+        name: "CSV 随机抽样",
+        description:
+          "按行数或百分比从 CSV 或 TSV 数据中随机抽样。保留表头，用种子重现抽样，并复制或下载样本。",
+      },
+      "zh-TW": {
+        name: "CSV 隨機抽樣",
+        description:
+          "依列數或百分比從 CSV 或 TSV 資料中隨機抽樣。保留表頭、用種子重現抽樣，並複製或下載樣本。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: ["csv-editor", "random-number-generator"],
+  },
+  {
     slug: "csv-to-json-converter",
     category: "json",
     secondaryCategories: ["spreadsheet"],
@@ -26432,6 +26565,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geojson-validator", "kml-geojson-converter"],
   },
   {
+    slug: "geopackage-geojson-converter",
+    category: "geo",
+    secondaryCategories: ["json"],
+    icon: "arrow-left-right",
+    tags: [
+      "geopackage",
+      "gpkg",
+      "geojson",
+      "converter",
+      "sqlite",
+      "gis",
+      "vector",
+      "wgs84",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل GeoPackage وGeoJSON",
+        description:
+          "حوّل طبقات GeoPackage إلى GeoJSON أو حوّل GeoJSON إلى ملف ⁦.gpkg⁩. عاين المعالم، وأعِد إسقاط إحداثيات GeoPackage إلى WGS 84، ونزّل النتيجة من متصفحك.",
+      },
+      de: {
+        name: "Konverter für GeoPackage und GeoJSON",
+        description:
+          "Wandle GeoPackage-Layer in GeoJSON um oder erstelle eine .gpkg-Datei aus GeoJSON. Sieh dir Objekte auf der Karte an, transformiere GeoPackage-Koordinaten in WGS 84 und lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "GeoPackage & GeoJSON Converter",
+        description:
+          "Convert GeoPackage layers to GeoJSON or turn GeoJSON into a .gpkg file. Preview features, reproject GeoPackage coordinates to WGS 84, and download locally.",
+      },
+      es: {
+        name: "Conversor de GeoPackage y GeoJSON",
+        description:
+          "Convierte capas de GeoPackage a GeoJSON o crea un archivo .gpkg a partir de GeoJSON. Previsualiza las entidades, reproyecta las coordenadas de GeoPackage a WGS 84 y descarga el resultado en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur GeoPackage et GeoJSON",
+        description:
+          "Convertissez des couches GeoPackage en GeoJSON ou créez un fichier .gpkg à partir de GeoJSON. Prévisualisez les entités, reprojetez les coordonnées en WGS 84 et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר GeoPackage ו־GeoJSON",
+        description:
+          "המירו שכבות GeoPackage ל־GeoJSON או הפכו GeoJSON לקובץ ⁦.gpkg⁩. בדקו ישויות בתצוגה מקדימה, המירו קואורדינטות של GeoPackage ל־WGS 84 והורידו את התוצאה מהדפדפן.",
+      },
+      hi: {
+        name: "GeoPackage और GeoJSON कन्वर्टर",
+        description:
+          "GeoPackage की परतों को GeoJSON में बदलें या GeoJSON से .gpkg फ़ाइल बनाएँ। फ़ीचर का पूर्वावलोकन देखें, GeoPackage के निर्देशांक WGS 84 में बदलें और ब्राउज़र से नतीजा डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter GeoPackage dan GeoJSON",
+        description:
+          "Konversi lapisan GeoPackage ke GeoJSON atau buat berkas .gpkg dari GeoJSON. Lihat pratinjau fitur, proyeksikan ulang koordinat GeoPackage ke WGS 84, dan unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Convertitore GeoPackage e GeoJSON",
+        description:
+          "Converti i layer GeoPackage in GeoJSON o crea un file .gpkg da GeoJSON. Visualizza gli elementi, riproietta le coordinate in WGS 84 e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "GeoPackage と GeoJSON の相互変換",
+        description:
+          "GeoPackage のレイヤーを GeoJSON に変換したり、GeoJSON から .gpkg ファイルを作成したりできます。地物をプレビューし、GeoPackage の座標を WGS 84 に変換して、結果をブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "GeoPackage와 GeoJSON 변환기",
+        description:
+          "GeoPackage 레이어를 GeoJSON으로 변환하거나 GeoJSON에서 .gpkg 파일을 만드세요. 피처를 미리 보고 GeoPackage 좌표를 WGS 84로 재투영한 뒤 결과를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar GeoPackage dan GeoJSON",
+        description:
+          "Tukar lapisan GeoPackage kepada GeoJSON atau GeoJSON kepada fail .gpkg. Pratonton ciri, unjur semula koordinat GeoPackage ke WGS 84 dan muat turun secara setempat.",
+      },
+      nl: {
+        name: "GeoPackage- en GeoJSON-converter",
+        description:
+          "Zet GeoPackage-lagen om naar GeoJSON of maak een .gpkg-bestand van GeoJSON. Bekijk objecten op de kaart, herprojecteer GeoPackage-coördinaten naar WGS 84 en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Konvertering mellom GeoPackage og GeoJSON",
+        description:
+          "Konverter GeoPackage-lag til GeoJSON, eller lag en .gpkg-fil fra GeoJSON. Se objektene på kartet, reprojiser GeoPackage-koordinater til WGS 84 og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter GeoPackage i GeoJSON",
+        description:
+          "Konwertuj warstwy GeoPackage na GeoJSON lub utwórz plik .gpkg z GeoJSON. Wyświetl obiekty, przelicz współrzędne do WGS 84 i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de GeoPackage e GeoJSON",
+        description:
+          "Converta camadas de GeoPackage para GeoJSON ou crie um arquivo .gpkg a partir de GeoJSON. Veja a prévia das feições, reprojete as coordenadas do GeoPackage para WGS 84 e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Конвертер GeoPackage и GeoJSON",
+        description:
+          "Конвертируйте слои GeoPackage в GeoJSON или создавайте файл .gpkg из GeoJSON. Просматривайте объекты, преобразуйте координаты в WGS 84 и скачивайте результат в браузере.",
+      },
+      sv: {
+        name: "Konverterare för GeoPackage och GeoJSON",
+        description:
+          "Konvertera GeoPackage-lager till GeoJSON eller skapa en .gpkg-fil från GeoJSON. Se objekten på kartan, projicera om GeoPackage-koordinater till WGS 84 och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ตัวแปลง GeoPackage และ GeoJSON",
+        description:
+          "แปลงเลเยอร์ GeoPackage เป็น GeoJSON หรือแปลง GeoJSON เป็นไฟล์ .gpkg ดูตัวอย่างฟีเจอร์ แปลงพิกัด GeoPackage เป็น WGS 84 และดาวน์โหลดในเครื่อง",
+      },
+      tr: {
+        name: "GeoPackage ve GeoJSON Dönüştürücü",
+        description:
+          "GeoPackage katmanlarını GeoJSON'a dönüştürün veya GeoJSON'dan bir .gpkg dosyası oluşturun. Coğrafi detayları önizleyin, GeoPackage koordinatlarını WGS 84'e dönüştürün ve sonucu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi GeoPackage và GeoJSON",
+        description:
+          "Chuyển lớp GeoPackage sang GeoJSON hoặc chuyển GeoJSON thành tệp .gpkg. Xem trước đối tượng, chuyển tọa độ GeoPackage sang WGS 84 và tải về trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "GeoPackage 与 GeoJSON 转换器",
+        description:
+          "将 GeoPackage 图层转换为 GeoJSON，或将 GeoJSON 转换为 .gpkg 文件。预览要素，将 GeoPackage 坐标重投影至 WGS 84，并在本地下载。",
+      },
+      "zh-TW": {
+        name: "GeoPackage 與 GeoJSON 轉換器",
+        description:
+          "將 GeoPackage 圖層轉換為 GeoJSON，或將 GeoJSON 轉換為 .gpkg 檔案。預覽圖徵、將 GeoPackage 座標重投影至 WGS 84，並在本機下載。",
+      },
+    },
+    relatedGroups: ["geospatial-conversion", "geojson-data"],
+    relatedTools: [
+      "geopackage-viewer",
+      "geojson-viewer",
+      "geojson-reprojector",
+    ],
+  },
+  {
     slug: "geopackage-viewer",
     category: "geo",
     icon: "database",
@@ -32872,6 +33144,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-resizer", "image-combiner"],
+  },
+  {
+    slug: "image-dpi-changer",
+    category: "image",
+    icon: "printer",
+    tags: [
+      "dpi",
+      "ppi",
+      "print",
+      "resolution",
+      "density",
+      "batch",
+      "jpeg",
+      "png",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير دقة طباعة الصور (DPI)",
+        description:
+          "غيّر قيمة DPI لمجموعة صور JPEG أو PNG دون تغيير أبعادها أو إعادة ضغطها. تحقّق من حجم الطباعة عند 300 DPI أو أي قيمة تختارها، ثم نزّل الصور من متصفحك.",
+      },
+      de: {
+        name: "Bild-DPI ändern",
+        description:
+          "Ändere die DPI mehrerer JPEG- oder PNG-Bilder ohne Änderung der Pixelmaße oder erneute Komprimierung. Prüfe die Druckgröße bei 300 DPI oder einem eigenen Wert und lade die Bilder im Browser herunter.",
+      },
+      en: {
+        name: "Image DPI Changer",
+        description:
+          "Change DPI for JPEG and PNG images in batches without resizing or recompressing. See the print size at 300 DPI or any custom value, then download locally.",
+      },
+      es: {
+        name: "Cambiar DPI de imágenes",
+        description:
+          "Cambia los DPI de imágenes JPEG y PNG por lotes sin redimensionarlas ni recomprimirlas. Consulta el tamaño de impresión a 300 DPI o con un valor personalizado y descarga el resultado en tu navegador.",
+      },
+      fr: {
+        name: "Modifier les DPI des images",
+        description:
+          "Modifiez les DPI de vos images JPEG et PNG par lot sans redimensionnement ni recompression. Vérifiez la taille d’impression à 300 DPI ou à une valeur personnalisée, puis téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "שינוי DPI של תמונות",
+        description:
+          "שנו DPI למספר תמונות JPEG או PNG בבת אחת, בלי לשנות את ממדיהן או לדחוס אותן מחדש. בדקו את גודל ההדפסה ב־300 DPI או בערך שתבחרו והורידו את התמונות מהדפדפן.",
+      },
+      hi: {
+        name: "इमेज DPI चेंजर",
+        description:
+          "साइज़ बदले या दोबारा कंप्रेस किए बिना कई JPEG और PNG इमेज का DPI बदलें। 300 DPI या अपनी चुनी वैल्यू पर प्रिंट साइज़ देखें और ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah DPI Gambar",
+        description:
+          "Ubah DPI banyak gambar JPEG dan PNG sekaligus sambil mempertahankan dimensi piksel dan data kompresi. Cek ukuran cetak pada 300 DPI atau nilai kustom, lalu unduh di peramban.",
+      },
+      it: {
+        name: "Modifica i DPI delle immagini",
+        description:
+          "Cambia i DPI delle immagini JPEG e PNG in blocco senza ridimensionarle o ricomprimerle. Controlla le dimensioni di stampa a 300 DPI o con un valore personalizzato, poi scarica i file nel browser.",
+      },
+      ja: {
+        name: "画像のDPI変更",
+        description:
+          "JPEG、PNG の DPI を、リサイズや再圧縮をせずに一括で変更します。300 DPI や任意の値での印刷サイズを確認して、ブラウザー内で処理した画像を保存できます。",
+      },
+      ko: {
+        name: "이미지 DPI 변경",
+        description:
+          "JPEG와 PNG 이미지의 픽셀 크기와 화질을 유지하면서 DPI를 한꺼번에 바꾸세요. 300 DPI 또는 원하는 값에서 인쇄 크기를 확인하고 브라우저에서 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar DPI Imej",
+        description:
+          "Tukar DPI imej JPEG dan PNG secara kelompok sambil mengekalkan dimensi piksel dan data termampat. Semak saiz cetakan pada 300 DPI atau nilai tersuai, kemudian muat turun dalam pelayar.",
+      },
+      nl: {
+        name: "DPI van afbeeldingen wijzigen",
+        description:
+          "Wijzig de DPI van meerdere JPEG- en PNG-bestanden zonder ze te schalen of opnieuw te comprimeren. Bekijk het afdrukformaat bij 300 DPI of een eigen waarde en download de bestanden in je browser.",
+      },
+      no: {
+        name: "Endre DPI for bilder",
+        description:
+          "Endre DPI for flere JPEG- og PNG-bilder uten å endre pikselmålene eller komprimere på nytt. Se utskriftsstørrelsen ved 300 DPI eller en egen verdi, og last ned i nettleseren.",
+      },
+      pl: {
+        name: "Zmiana DPI obrazów",
+        description:
+          "Zmień DPI wielu plików JPEG i PNG bez zmiany wymiarów i ponownej kompresji. Sprawdź rozmiar wydruku przy 300 DPI lub własnej wartości i pobierz pliki w przeglądarce.",
+      },
+      pt: {
+        name: "Alterar DPI de imagens",
+        description:
+          "Altere o DPI de imagens JPEG e PNG em lote sem redimensionar ou recomprimir. Confira o tamanho de impressão a 300 DPI ou com um valor personalizado e baixe os arquivos no navegador.",
+      },
+      ru: {
+        name: "Изменение DPI изображений",
+        description:
+          "Изменяйте DPI сразу у нескольких JPEG и PNG, сохраняя пиксели и сжатые данные. Проверьте размер отпечатка при 300 DPI или своём значении и скачайте файлы в браузере.",
+      },
+      sv: {
+        name: "Ändra DPI för bilder",
+        description:
+          "Ändra DPI för flera JPEG- och PNG-bilder med bibehållna pixelmått och utan omkomprimering. Se utskriftsstorleken vid 300 DPI eller ett eget värde och ladda ned i webbläsaren.",
+      },
+      th: {
+        name: "เปลี่ยนค่า DPI ของรูปภาพ",
+        description:
+          "เปลี่ยนค่า DPI ของภาพ JPEG และ PNG ทีละหลายไฟล์โดยคงขนาดพิกเซลและข้อมูลภาพเดิม ดูขนาดพิมพ์ที่ 300 DPI หรือค่าที่กำหนดเอง แล้วดาวน์โหลดในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görsel DPI Değiştirme",
+        description:
+          "JPEG ve PNG görsellerini yeniden boyutlandırmadan veya sıkıştırmadan DPI değerlerini topluca değiştirin. 300 DPI veya seçtiğiniz değerde baskı boyutunu görüp tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Thay đổi DPI ảnh",
+        description:
+          "Đổi DPI hàng loạt cho ảnh JPEG và PNG mà vẫn giữ nguyên số pixel và dữ liệu nén. Xem kích thước in ở 300 DPI hoặc mức tùy chỉnh, rồi tải ảnh ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "图片 DPI 修改",
+        description:
+          "批量修改 JPEG 和 PNG 图片的 DPI，保留原有像素尺寸和图像质量。查看 300 DPI 或自定义 DPI 对应的打印尺寸，再在浏览器中下载。",
+      },
+      "zh-TW": {
+        name: "圖片 DPI 修改",
+        description:
+          "批次修改 JPEG 和 PNG 圖片的 DPI，保留原始像素尺寸與畫質。查看 300 DPI 或自訂 DPI 對應的列印尺寸，再直接在瀏覽器下載。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-resizer", "id-photo-maker", "image-metadata-cleaner"],
   },
   {
     slug: "image-histogram",
@@ -44231,7 +44637,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["geospatial-file-viewing", "map-tile-archives"],
-    relatedTools: ["geopackage-viewer", "geojson-viewer"],
+    relatedTools: ["pmtiles-viewer", "geopackage-viewer", "geojson-viewer"],
   },
   {
     slug: "md4-hash-text-or-file",
@@ -56154,6 +56560,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["3d-model-viewing"],
     relatedTools: ["mesh-inspector", "mesh-simplifier"],
+  },
+  {
+    slug: "pmtiles-viewer",
+    category: "geo",
+    icon: "layers",
+    tags: [
+      "pmtiles",
+      "protomaps",
+      "raster",
+      "mvt",
+      "mlt",
+      "vector tiles",
+      "map viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض PMTiles",
+        description:
+          "افتح خرائط PMTiles v3 المخزّنة على جهازك في المتصفح. عاين البلاطات النقطية والمتجهة، وأظهر الطبقات أو أخفها، وافحص نطاق التغطية بتحميل البلاطات عند الحاجة.",
+      },
+      de: {
+        name: "PMTiles-Betrachter",
+        description:
+          "Öffne lokale PMTiles-v3-Karten im Browser. Zeige Raster- und Vektorkacheln an, blende Layer ein oder aus und prüfe die Abdeckung, ohne das gesamte Archiv zu laden.",
+      },
+      en: {
+        name: "PMTiles Viewer",
+        description:
+          "Open local PMTiles v3 maps in your browser. Preview raster and vector tiles, toggle layers, and inspect coverage without loading the entire archive.",
+      },
+      es: {
+        name: "Visor de PMTiles",
+        description:
+          "Abre mapas PMTiles v3 locales en el navegador. Explora teselas ráster y vectoriales, activa o desactiva capas y consulta la cobertura sin cargar todo el archivo.",
+      },
+      fr: {
+        name: "Visionneuse PMTiles",
+        description:
+          "Ouvrez des cartes PMTiles v3 locales dans votre navigateur. Affichez les tuiles raster et vectorielles, choisissez les couches visibles et inspectez la couverture sans charger l’archive entière.",
+      },
+      he: {
+        name: "מציג PMTiles",
+        description:
+          "פתחו בדפדפן מפות PMTiles v3 ששמורות במכשיר שלכם. עיינו באריחי רסטר ובאריחים וקטוריים, הציגו או הסתירו שכבות ובדקו את שטח הכיסוי תוך טעינת אריחים לפי הצורך.",
+      },
+      hi: {
+        name: "PMTiles व्यूअर",
+        description:
+          "ब्राउज़र में अपने डिवाइस पर सहेजे गए PMTiles v3 मानचित्र खोलें। पूरा आर्काइव लोड किए बिना रास्टर और वेक्टर टाइलें देखें, परतें दिखाएँ या छिपाएँ और टाइलों का क्षेत्र जाँचें।",
+      },
+      id: {
+        name: "Penampil PMTiles",
+        description:
+          "Buka peta PMTiles v3 lokal di browser. Lihat tile raster dan vektor, tampilkan atau sembunyikan lapisan, lalu periksa cakupan tanpa memuat seluruh arsip.",
+      },
+      it: {
+        name: "Visualizzatore PMTiles",
+        description:
+          "Apri mappe PMTiles v3 locali nel browser. Visualizza tile raster e vettoriali, mostra o nascondi i layer e controlla la copertura senza caricare l’intero archivio.",
+      },
+      ja: {
+        name: "PMTiles ビューアー",
+        description:
+          "端末に保存した PMTiles v3 の地図をブラウザーで開けます。アーカイブ全体を読み込まずに、ラスタータイルやベクタータイルを表示し、レイヤーを切り替えてタイルの範囲を確認できます。",
+      },
+      ko: {
+        name: "PMTiles 뷰어",
+        description:
+          "브라우저에서 로컬 PMTiles v3 지도를 여세요. 아카이브 전체를 불러오지 않고도 래스터 타일과 벡터 타일을 미리 보고 레이어를 켜거나 끄고 타일 범위를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar PMTiles",
+        description:
+          "Buka peta PMTiles v3 setempat dalam pelayar. Pratonton jubin raster dan vektor, tukar paparan lapisan dan periksa liputan tanpa memuatkan seluruh arkib.",
+      },
+      nl: {
+        name: "PMTiles-viewer",
+        description:
+          "Open lokale PMTiles v3-kaarten in je browser. Bekijk raster- en vectortegels, schakel lagen in of uit en controleer de dekking zonder het hele archief te laden.",
+      },
+      no: {
+        name: "PMTiles-viser",
+        description:
+          "Åpne lokale PMTiles v3-kart i nettleseren. Se raster- og vektorfliser, slå lag av og på, og sjekk dekningen uten å laste inn hele arkivet.",
+      },
+      pl: {
+        name: "Przeglądarka PMTiles",
+        description:
+          "Otwieraj lokalne mapy PMTiles v3 w przeglądarce. Wyświetlaj kafelki rastrowe i wektorowe, przełączaj warstwy i sprawdzaj zasięg bez wczytywania całego archiwum.",
+      },
+      pt: {
+        name: "Visualizador de PMTiles",
+        description:
+          "Abra mapas PMTiles v3 locais no navegador. Visualize blocos raster e vetoriais, alterne camadas e consulte a cobertura sem carregar o arquivo inteiro.",
+      },
+      ru: {
+        name: "Просмотр PMTiles",
+        description:
+          "Открывайте локальные карты PMTiles v3 в браузере. Просматривайте растровые и векторные тайлы, переключайте слои и проверяйте покрытие без загрузки всего архива.",
+      },
+      sv: {
+        name: "PMTiles-visare",
+        description:
+          "Öppna lokala PMTiles v3-kartor i webbläsaren. Förhandsvisa raster- och vektorplattor, visa eller dölj lager och granska täckningen utan att läsa in hela arkivet.",
+      },
+      th: {
+        name: "โปรแกรมดู PMTiles",
+        description:
+          "เปิดแผนที่ PMTiles v3 จากเครื่องในเบราว์เซอร์ ดูตัวอย่างไทล์แรสเตอร์และเวกเตอร์ เปิดปิดเลเยอร์ และตรวจสอบพื้นที่ครอบคลุมโดยไม่ต้องโหลดทั้งไฟล์",
+      },
+      tr: {
+        name: "PMTiles Görüntüleyici",
+        description:
+          "Yerel PMTiles v3 haritalarını tarayıcınızda açın. Arşivin tamamını yüklemeden raster ve vektör döşemelerini görüntüleyin, katmanları açıp kapatın ve kapsamı inceleyin.",
+      },
+      vi: {
+        name: "Trình xem PMTiles",
+        description:
+          "Mở bản đồ PMTiles v3 trên thiết bị trong trình duyệt. Xem trước ô raster và vector, bật tắt lớp và kiểm tra vùng phủ mà không cần tải toàn bộ tệp.",
+      },
+      "zh-CN": {
+        name: "PMTiles 查看器",
+        description:
+          "在浏览器中打开本地 PMTiles v3 地图。预览栅格和矢量瓦片、切换图层并查看覆盖范围，无需加载整个归档文件。",
+      },
+      "zh-TW": {
+        name: "PMTiles 檢視器",
+        description:
+          "在瀏覽器中開啟本機 PMTiles v3 地圖。預覽點陣和向量圖磚、切換圖層並查看涵蓋範圍，不必載入整個封存檔。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing", "map-tile-archives"],
+    relatedTools: ["mbtiles-viewer", "geopackage-viewer"],
   },
   {
     slug: "png-optimizer",
@@ -95889,6 +96428,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["sqlite-data"],
     relatedTools: ["sqlite-viewer", "sqlite-to-sql", "csv-editor"],
   },
+  "csv-random-sampler": {
+    slug: "csv-random-sampler",
+    category: "spreadsheet",
+    secondaryCategories: ["random"],
+    icon: "table-2",
+    tags: [
+      "random sample",
+      "csv sampler",
+      "tsv",
+      "random rows",
+      "sampling without replacement",
+      "seeded sampling",
+    ],
+    locales: {
+      ar: {
+        name: "أداة أخذ عينات عشوائية من CSV",
+        description:
+          "اختر صفوفًا عشوائيًا من بيانات CSV أو TSV حسب العدد أو النسبة المئوية. احتفظ بعناوين الأعمدة، وكرّر السحب باستخدام البذرة نفسها، ثم انسخ العينة أو نزّلها.",
+      },
+      de: {
+        name: "Zufallsstichprobe aus CSV",
+        description:
+          "Ziehe zufällig Zeilen aus CSV oder TSV nach Anzahl oder Prozentsatz. Behalte die Kopfzeile, wiederhole die Ziehung mit einem Startwert und kopiere die Stichprobe oder lade sie herunter.",
+      },
+      en: {
+        name: "CSV Random Sampler",
+        description:
+          "Randomly sample rows from a CSV or TSV dataset by count or percentage. Keep the header, repeat the draw with a seed, and copy or download the sample.",
+      },
+      es: {
+        name: "Muestreo aleatorio de CSV",
+        description:
+          "Extrae una muestra aleatoria de filas de un CSV o TSV por cantidad o porcentaje. Conserva el encabezado, repite el sorteo con una semilla y copia o descarga la muestra.",
+      },
+      fr: {
+        name: "Échantillonnage aléatoire de CSV",
+        description:
+          "Tirez au hasard des lignes d’un CSV ou TSV selon un nombre ou un pourcentage. Gardez l’en-tête, répétez le tirage avec une graine, puis copiez ou téléchargez l’échantillon.",
+      },
+      he: {
+        name: "דגימה אקראית מ־CSV",
+        description:
+          "דגמו באקראי שורות מנתוני CSV או TSV לפי כמות או אחוזים. שמרו את שורת הכותרת, שחזרו את הדגימה בעזרת ערך זרע והעתיקו או הורידו את המדגם.",
+      },
+      hi: {
+        name: "CSV से यादृच्छिक नमूना",
+        description:
+          "CSV या TSV की पंक्तियों से संख्या या प्रतिशत के हिसाब से यादृच्छिक नमूना लें। शीर्षक पंक्ति रखें, सीड से वही नमूना दोबारा बनाएँ और उसे कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengambil Sampel Acak CSV",
+        description:
+          "Ambil sampel baris CSV atau TSV secara acak berdasarkan jumlah atau persentase. Pertahankan header, ulangi pengambilan dengan seed, lalu salin atau unduh sampel.",
+      },
+      it: {
+        name: "Campionamento casuale CSV",
+        description:
+          "Estrai righe casuali da un CSV o TSV per numero o percentuale. Mantieni l’intestazione, ripeti l’estrazione con un seme e copia o scarica il campione.",
+      },
+      ja: {
+        name: "CSVランダム抽出",
+        description:
+          "CSVやTSVのデータから、行数または割合を指定してランダムに抽出します。見出しを保持し、シードで同じ抽出を再現して、結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "CSV 무작위 추출",
+        description:
+          "CSV 또는 TSV 데이터에서 행 수나 비율을 지정해 무작위로 추출하세요. 머리글을 유지하고 시드로 추출을 재현하며 표본을 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Alat Persampelan Rawak CSV",
+        description:
+          "Pilih baris CSV atau TSV secara rawak mengikut bilangan atau peratusan. Kekalkan pengepala, ulangi persampelan dengan nilai permulaan, kemudian salin atau muat turun sampel.",
+      },
+      nl: {
+        name: "Willekeurige steekproef uit CSV",
+        description:
+          "Trek een willekeurige steekproef uit CSV- of TSV-rijen op basis van een aantal of percentage. Behoud de koprij, herhaal de trekking met een startwaarde en kopieer of download de steekproef.",
+      },
+      no: {
+        name: "Tilfeldig utvalg fra CSV",
+        description:
+          "Trekk et tilfeldig utvalg rader fra CSV eller TSV etter antall eller prosent. Behold overskriftsraden, gjenta trekningen med en startverdi og kopier eller last ned utvalget.",
+      },
+      pl: {
+        name: "Losowe próbkowanie CSV",
+        description:
+          "Wylosuj wiersze z danych CSV lub TSV według liczby lub procentu. Zachowaj nagłówek, powtórz losowanie przy użyciu ziarna i skopiuj lub pobierz próbę.",
+      },
+      pt: {
+        name: "Amostragem aleatória de CSV",
+        description:
+          "Selecione linhas aleatórias de um CSV ou TSV por quantidade ou porcentagem. Mantenha o cabeçalho, repita o sorteio com uma semente e copie ou baixe a amostra.",
+      },
+      ru: {
+        name: "Случайная выборка из CSV",
+        description:
+          "Случайно выберите строки из CSV или TSV по количеству или доле в процентах. Сохраните заголовок, повторите выборку с тем же начальным значением и скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Slumpmässigt urval från CSV",
+        description:
+          "Dra ett slumpmässigt urval av rader från CSV eller TSV efter antal eller procent. Behåll rubrikraden, upprepa dragningen med ett slumpfrö och kopiera eller ladda ned urvalet.",
+      },
+      th: {
+        name: "เครื่องมือสุ่มตัวอย่าง CSV",
+        description:
+          "สุ่มเลือกแถวจากข้อมูล CSV หรือ TSV ตามจำนวนหรือเปอร์เซ็นต์ เก็บหัวตาราง สุ่มซ้ำด้วยค่าตั้งต้นเดิม แล้วคัดลอกหรือดาวน์โหลดตัวอย่าง",
+      },
+      tr: {
+        name: "CSV Rastgele Örnekleme Aracı",
+        description:
+          "CSV veya TSV satırlarından sayı ya da yüzdeye göre rastgele örnek alın. Başlığı koruyun, tohumla aynı seçimi tekrarlayın ve örneği kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Công cụ lấy mẫu ngẫu nhiên CSV",
+        description:
+          "Lấy mẫu ngẫu nhiên các hàng trong CSV hoặc TSV theo số lượng hoặc tỷ lệ phần trăm. Giữ hàng tiêu đề, lặp lại lần lấy mẫu bằng giá trị khởi tạo, rồi sao chép hoặc tải mẫu xuống.",
+      },
+      "zh-CN": {
+        name: "CSV 随机抽样",
+        description:
+          "按行数或百分比从 CSV 或 TSV 数据中随机抽样。保留表头，用种子重现抽样，并复制或下载样本。",
+      },
+      "zh-TW": {
+        name: "CSV 隨機抽樣",
+        description:
+          "依列數或百分比從 CSV 或 TSV 資料中隨機抽樣。保留表頭、用種子重現抽樣，並複製或下載樣本。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: ["csv-editor", "random-number-generator"],
+  },
   "csv-to-json-converter": {
     slug: "csv-to-json-converter",
     category: "json",
@@ -106029,6 +106701,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["geojson-data"],
     relatedTools: ["geojson-validator", "kml-geojson-converter"],
   },
+  "geopackage-geojson-converter": {
+    slug: "geopackage-geojson-converter",
+    category: "geo",
+    secondaryCategories: ["json"],
+    icon: "arrow-left-right",
+    tags: [
+      "geopackage",
+      "gpkg",
+      "geojson",
+      "converter",
+      "sqlite",
+      "gis",
+      "vector",
+      "wgs84",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل GeoPackage وGeoJSON",
+        description:
+          "حوّل طبقات GeoPackage إلى GeoJSON أو حوّل GeoJSON إلى ملف ⁦.gpkg⁩. عاين المعالم، وأعِد إسقاط إحداثيات GeoPackage إلى WGS 84، ونزّل النتيجة من متصفحك.",
+      },
+      de: {
+        name: "Konverter für GeoPackage und GeoJSON",
+        description:
+          "Wandle GeoPackage-Layer in GeoJSON um oder erstelle eine .gpkg-Datei aus GeoJSON. Sieh dir Objekte auf der Karte an, transformiere GeoPackage-Koordinaten in WGS 84 und lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "GeoPackage & GeoJSON Converter",
+        description:
+          "Convert GeoPackage layers to GeoJSON or turn GeoJSON into a .gpkg file. Preview features, reproject GeoPackage coordinates to WGS 84, and download locally.",
+      },
+      es: {
+        name: "Conversor de GeoPackage y GeoJSON",
+        description:
+          "Convierte capas de GeoPackage a GeoJSON o crea un archivo .gpkg a partir de GeoJSON. Previsualiza las entidades, reproyecta las coordenadas de GeoPackage a WGS 84 y descarga el resultado en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur GeoPackage et GeoJSON",
+        description:
+          "Convertissez des couches GeoPackage en GeoJSON ou créez un fichier .gpkg à partir de GeoJSON. Prévisualisez les entités, reprojetez les coordonnées en WGS 84 et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר GeoPackage ו־GeoJSON",
+        description:
+          "המירו שכבות GeoPackage ל־GeoJSON או הפכו GeoJSON לקובץ ⁦.gpkg⁩. בדקו ישויות בתצוגה מקדימה, המירו קואורדינטות של GeoPackage ל־WGS 84 והורידו את התוצאה מהדפדפן.",
+      },
+      hi: {
+        name: "GeoPackage और GeoJSON कन्वर्टर",
+        description:
+          "GeoPackage की परतों को GeoJSON में बदलें या GeoJSON से .gpkg फ़ाइल बनाएँ। फ़ीचर का पूर्वावलोकन देखें, GeoPackage के निर्देशांक WGS 84 में बदलें और ब्राउज़र से नतीजा डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter GeoPackage dan GeoJSON",
+        description:
+          "Konversi lapisan GeoPackage ke GeoJSON atau buat berkas .gpkg dari GeoJSON. Lihat pratinjau fitur, proyeksikan ulang koordinat GeoPackage ke WGS 84, dan unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Convertitore GeoPackage e GeoJSON",
+        description:
+          "Converti i layer GeoPackage in GeoJSON o crea un file .gpkg da GeoJSON. Visualizza gli elementi, riproietta le coordinate in WGS 84 e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "GeoPackage と GeoJSON の相互変換",
+        description:
+          "GeoPackage のレイヤーを GeoJSON に変換したり、GeoJSON から .gpkg ファイルを作成したりできます。地物をプレビューし、GeoPackage の座標を WGS 84 に変換して、結果をブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "GeoPackage와 GeoJSON 변환기",
+        description:
+          "GeoPackage 레이어를 GeoJSON으로 변환하거나 GeoJSON에서 .gpkg 파일을 만드세요. 피처를 미리 보고 GeoPackage 좌표를 WGS 84로 재투영한 뒤 결과를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar GeoPackage dan GeoJSON",
+        description:
+          "Tukar lapisan GeoPackage kepada GeoJSON atau GeoJSON kepada fail .gpkg. Pratonton ciri, unjur semula koordinat GeoPackage ke WGS 84 dan muat turun secara setempat.",
+      },
+      nl: {
+        name: "GeoPackage- en GeoJSON-converter",
+        description:
+          "Zet GeoPackage-lagen om naar GeoJSON of maak een .gpkg-bestand van GeoJSON. Bekijk objecten op de kaart, herprojecteer GeoPackage-coördinaten naar WGS 84 en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Konvertering mellom GeoPackage og GeoJSON",
+        description:
+          "Konverter GeoPackage-lag til GeoJSON, eller lag en .gpkg-fil fra GeoJSON. Se objektene på kartet, reprojiser GeoPackage-koordinater til WGS 84 og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter GeoPackage i GeoJSON",
+        description:
+          "Konwertuj warstwy GeoPackage na GeoJSON lub utwórz plik .gpkg z GeoJSON. Wyświetl obiekty, przelicz współrzędne do WGS 84 i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de GeoPackage e GeoJSON",
+        description:
+          "Converta camadas de GeoPackage para GeoJSON ou crie um arquivo .gpkg a partir de GeoJSON. Veja a prévia das feições, reprojete as coordenadas do GeoPackage para WGS 84 e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Конвертер GeoPackage и GeoJSON",
+        description:
+          "Конвертируйте слои GeoPackage в GeoJSON или создавайте файл .gpkg из GeoJSON. Просматривайте объекты, преобразуйте координаты в WGS 84 и скачивайте результат в браузере.",
+      },
+      sv: {
+        name: "Konverterare för GeoPackage och GeoJSON",
+        description:
+          "Konvertera GeoPackage-lager till GeoJSON eller skapa en .gpkg-fil från GeoJSON. Se objekten på kartan, projicera om GeoPackage-koordinater till WGS 84 och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ตัวแปลง GeoPackage และ GeoJSON",
+        description:
+          "แปลงเลเยอร์ GeoPackage เป็น GeoJSON หรือแปลง GeoJSON เป็นไฟล์ .gpkg ดูตัวอย่างฟีเจอร์ แปลงพิกัด GeoPackage เป็น WGS 84 และดาวน์โหลดในเครื่อง",
+      },
+      tr: {
+        name: "GeoPackage ve GeoJSON Dönüştürücü",
+        description:
+          "GeoPackage katmanlarını GeoJSON'a dönüştürün veya GeoJSON'dan bir .gpkg dosyası oluşturun. Coğrafi detayları önizleyin, GeoPackage koordinatlarını WGS 84'e dönüştürün ve sonucu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi GeoPackage và GeoJSON",
+        description:
+          "Chuyển lớp GeoPackage sang GeoJSON hoặc chuyển GeoJSON thành tệp .gpkg. Xem trước đối tượng, chuyển tọa độ GeoPackage sang WGS 84 và tải về trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "GeoPackage 与 GeoJSON 转换器",
+        description:
+          "将 GeoPackage 图层转换为 GeoJSON，或将 GeoJSON 转换为 .gpkg 文件。预览要素，将 GeoPackage 坐标重投影至 WGS 84，并在本地下载。",
+      },
+      "zh-TW": {
+        name: "GeoPackage 與 GeoJSON 轉換器",
+        description:
+          "將 GeoPackage 圖層轉換為 GeoJSON，或將 GeoJSON 轉換為 .gpkg 檔案。預覽圖徵、將 GeoPackage 座標重投影至 WGS 84，並在本機下載。",
+      },
+    },
+    relatedGroups: ["geospatial-conversion", "geojson-data"],
+    relatedTools: [
+      "geopackage-viewer",
+      "geojson-viewer",
+      "geojson-reprojector",
+    ],
+  },
   "geopackage-viewer": {
     slug: "geopackage-viewer",
     category: "geo",
@@ -112470,6 +113281,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-resizer", "image-combiner"],
+  },
+  "image-dpi-changer": {
+    slug: "image-dpi-changer",
+    category: "image",
+    icon: "printer",
+    tags: [
+      "dpi",
+      "ppi",
+      "print",
+      "resolution",
+      "density",
+      "batch",
+      "jpeg",
+      "png",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير دقة طباعة الصور (DPI)",
+        description:
+          "غيّر قيمة DPI لمجموعة صور JPEG أو PNG دون تغيير أبعادها أو إعادة ضغطها. تحقّق من حجم الطباعة عند 300 DPI أو أي قيمة تختارها، ثم نزّل الصور من متصفحك.",
+      },
+      de: {
+        name: "Bild-DPI ändern",
+        description:
+          "Ändere die DPI mehrerer JPEG- oder PNG-Bilder ohne Änderung der Pixelmaße oder erneute Komprimierung. Prüfe die Druckgröße bei 300 DPI oder einem eigenen Wert und lade die Bilder im Browser herunter.",
+      },
+      en: {
+        name: "Image DPI Changer",
+        description:
+          "Change DPI for JPEG and PNG images in batches without resizing or recompressing. See the print size at 300 DPI or any custom value, then download locally.",
+      },
+      es: {
+        name: "Cambiar DPI de imágenes",
+        description:
+          "Cambia los DPI de imágenes JPEG y PNG por lotes sin redimensionarlas ni recomprimirlas. Consulta el tamaño de impresión a 300 DPI o con un valor personalizado y descarga el resultado en tu navegador.",
+      },
+      fr: {
+        name: "Modifier les DPI des images",
+        description:
+          "Modifiez les DPI de vos images JPEG et PNG par lot sans redimensionnement ni recompression. Vérifiez la taille d’impression à 300 DPI ou à une valeur personnalisée, puis téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "שינוי DPI של תמונות",
+        description:
+          "שנו DPI למספר תמונות JPEG או PNG בבת אחת, בלי לשנות את ממדיהן או לדחוס אותן מחדש. בדקו את גודל ההדפסה ב־300 DPI או בערך שתבחרו והורידו את התמונות מהדפדפן.",
+      },
+      hi: {
+        name: "इमेज DPI चेंजर",
+        description:
+          "साइज़ बदले या दोबारा कंप्रेस किए बिना कई JPEG और PNG इमेज का DPI बदलें। 300 DPI या अपनी चुनी वैल्यू पर प्रिंट साइज़ देखें और ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah DPI Gambar",
+        description:
+          "Ubah DPI banyak gambar JPEG dan PNG sekaligus sambil mempertahankan dimensi piksel dan data kompresi. Cek ukuran cetak pada 300 DPI atau nilai kustom, lalu unduh di peramban.",
+      },
+      it: {
+        name: "Modifica i DPI delle immagini",
+        description:
+          "Cambia i DPI delle immagini JPEG e PNG in blocco senza ridimensionarle o ricomprimerle. Controlla le dimensioni di stampa a 300 DPI o con un valore personalizzato, poi scarica i file nel browser.",
+      },
+      ja: {
+        name: "画像のDPI変更",
+        description:
+          "JPEG、PNG の DPI を、リサイズや再圧縮をせずに一括で変更します。300 DPI や任意の値での印刷サイズを確認して、ブラウザー内で処理した画像を保存できます。",
+      },
+      ko: {
+        name: "이미지 DPI 변경",
+        description:
+          "JPEG와 PNG 이미지의 픽셀 크기와 화질을 유지하면서 DPI를 한꺼번에 바꾸세요. 300 DPI 또는 원하는 값에서 인쇄 크기를 확인하고 브라우저에서 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar DPI Imej",
+        description:
+          "Tukar DPI imej JPEG dan PNG secara kelompok sambil mengekalkan dimensi piksel dan data termampat. Semak saiz cetakan pada 300 DPI atau nilai tersuai, kemudian muat turun dalam pelayar.",
+      },
+      nl: {
+        name: "DPI van afbeeldingen wijzigen",
+        description:
+          "Wijzig de DPI van meerdere JPEG- en PNG-bestanden zonder ze te schalen of opnieuw te comprimeren. Bekijk het afdrukformaat bij 300 DPI of een eigen waarde en download de bestanden in je browser.",
+      },
+      no: {
+        name: "Endre DPI for bilder",
+        description:
+          "Endre DPI for flere JPEG- og PNG-bilder uten å endre pikselmålene eller komprimere på nytt. Se utskriftsstørrelsen ved 300 DPI eller en egen verdi, og last ned i nettleseren.",
+      },
+      pl: {
+        name: "Zmiana DPI obrazów",
+        description:
+          "Zmień DPI wielu plików JPEG i PNG bez zmiany wymiarów i ponownej kompresji. Sprawdź rozmiar wydruku przy 300 DPI lub własnej wartości i pobierz pliki w przeglądarce.",
+      },
+      pt: {
+        name: "Alterar DPI de imagens",
+        description:
+          "Altere o DPI de imagens JPEG e PNG em lote sem redimensionar ou recomprimir. Confira o tamanho de impressão a 300 DPI ou com um valor personalizado e baixe os arquivos no navegador.",
+      },
+      ru: {
+        name: "Изменение DPI изображений",
+        description:
+          "Изменяйте DPI сразу у нескольких JPEG и PNG, сохраняя пиксели и сжатые данные. Проверьте размер отпечатка при 300 DPI или своём значении и скачайте файлы в браузере.",
+      },
+      sv: {
+        name: "Ändra DPI för bilder",
+        description:
+          "Ändra DPI för flera JPEG- och PNG-bilder med bibehållna pixelmått och utan omkomprimering. Se utskriftsstorleken vid 300 DPI eller ett eget värde och ladda ned i webbläsaren.",
+      },
+      th: {
+        name: "เปลี่ยนค่า DPI ของรูปภาพ",
+        description:
+          "เปลี่ยนค่า DPI ของภาพ JPEG และ PNG ทีละหลายไฟล์โดยคงขนาดพิกเซลและข้อมูลภาพเดิม ดูขนาดพิมพ์ที่ 300 DPI หรือค่าที่กำหนดเอง แล้วดาวน์โหลดในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görsel DPI Değiştirme",
+        description:
+          "JPEG ve PNG görsellerini yeniden boyutlandırmadan veya sıkıştırmadan DPI değerlerini topluca değiştirin. 300 DPI veya seçtiğiniz değerde baskı boyutunu görüp tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Thay đổi DPI ảnh",
+        description:
+          "Đổi DPI hàng loạt cho ảnh JPEG và PNG mà vẫn giữ nguyên số pixel và dữ liệu nén. Xem kích thước in ở 300 DPI hoặc mức tùy chỉnh, rồi tải ảnh ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "图片 DPI 修改",
+        description:
+          "批量修改 JPEG 和 PNG 图片的 DPI，保留原有像素尺寸和图像质量。查看 300 DPI 或自定义 DPI 对应的打印尺寸，再在浏览器中下载。",
+      },
+      "zh-TW": {
+        name: "圖片 DPI 修改",
+        description:
+          "批次修改 JPEG 和 PNG 圖片的 DPI，保留原始像素尺寸與畫質。查看 300 DPI 或自訂 DPI 對應的列印尺寸，再直接在瀏覽器下載。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: ["image-resizer", "id-photo-maker", "image-metadata-cleaner"],
   },
   "image-histogram": {
     slug: "image-histogram",
@@ -123829,7 +124774,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["geospatial-file-viewing", "map-tile-archives"],
-    relatedTools: ["geopackage-viewer", "geojson-viewer"],
+    relatedTools: ["pmtiles-viewer", "geopackage-viewer", "geojson-viewer"],
   },
   "md4-hash-text-or-file": {
     slug: "md4-hash-text-or-file",
@@ -135752,6 +136697,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["3d-model-viewing"],
     relatedTools: ["mesh-inspector", "mesh-simplifier"],
+  },
+  "pmtiles-viewer": {
+    slug: "pmtiles-viewer",
+    category: "geo",
+    icon: "layers",
+    tags: [
+      "pmtiles",
+      "protomaps",
+      "raster",
+      "mvt",
+      "mlt",
+      "vector tiles",
+      "map viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض PMTiles",
+        description:
+          "افتح خرائط PMTiles v3 المخزّنة على جهازك في المتصفح. عاين البلاطات النقطية والمتجهة، وأظهر الطبقات أو أخفها، وافحص نطاق التغطية بتحميل البلاطات عند الحاجة.",
+      },
+      de: {
+        name: "PMTiles-Betrachter",
+        description:
+          "Öffne lokale PMTiles-v3-Karten im Browser. Zeige Raster- und Vektorkacheln an, blende Layer ein oder aus und prüfe die Abdeckung, ohne das gesamte Archiv zu laden.",
+      },
+      en: {
+        name: "PMTiles Viewer",
+        description:
+          "Open local PMTiles v3 maps in your browser. Preview raster and vector tiles, toggle layers, and inspect coverage without loading the entire archive.",
+      },
+      es: {
+        name: "Visor de PMTiles",
+        description:
+          "Abre mapas PMTiles v3 locales en el navegador. Explora teselas ráster y vectoriales, activa o desactiva capas y consulta la cobertura sin cargar todo el archivo.",
+      },
+      fr: {
+        name: "Visionneuse PMTiles",
+        description:
+          "Ouvrez des cartes PMTiles v3 locales dans votre navigateur. Affichez les tuiles raster et vectorielles, choisissez les couches visibles et inspectez la couverture sans charger l’archive entière.",
+      },
+      he: {
+        name: "מציג PMTiles",
+        description:
+          "פתחו בדפדפן מפות PMTiles v3 ששמורות במכשיר שלכם. עיינו באריחי רסטר ובאריחים וקטוריים, הציגו או הסתירו שכבות ובדקו את שטח הכיסוי תוך טעינת אריחים לפי הצורך.",
+      },
+      hi: {
+        name: "PMTiles व्यूअर",
+        description:
+          "ब्राउज़र में अपने डिवाइस पर सहेजे गए PMTiles v3 मानचित्र खोलें। पूरा आर्काइव लोड किए बिना रास्टर और वेक्टर टाइलें देखें, परतें दिखाएँ या छिपाएँ और टाइलों का क्षेत्र जाँचें।",
+      },
+      id: {
+        name: "Penampil PMTiles",
+        description:
+          "Buka peta PMTiles v3 lokal di browser. Lihat tile raster dan vektor, tampilkan atau sembunyikan lapisan, lalu periksa cakupan tanpa memuat seluruh arsip.",
+      },
+      it: {
+        name: "Visualizzatore PMTiles",
+        description:
+          "Apri mappe PMTiles v3 locali nel browser. Visualizza tile raster e vettoriali, mostra o nascondi i layer e controlla la copertura senza caricare l’intero archivio.",
+      },
+      ja: {
+        name: "PMTiles ビューアー",
+        description:
+          "端末に保存した PMTiles v3 の地図をブラウザーで開けます。アーカイブ全体を読み込まずに、ラスタータイルやベクタータイルを表示し、レイヤーを切り替えてタイルの範囲を確認できます。",
+      },
+      ko: {
+        name: "PMTiles 뷰어",
+        description:
+          "브라우저에서 로컬 PMTiles v3 지도를 여세요. 아카이브 전체를 불러오지 않고도 래스터 타일과 벡터 타일을 미리 보고 레이어를 켜거나 끄고 타일 범위를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar PMTiles",
+        description:
+          "Buka peta PMTiles v3 setempat dalam pelayar. Pratonton jubin raster dan vektor, tukar paparan lapisan dan periksa liputan tanpa memuatkan seluruh arkib.",
+      },
+      nl: {
+        name: "PMTiles-viewer",
+        description:
+          "Open lokale PMTiles v3-kaarten in je browser. Bekijk raster- en vectortegels, schakel lagen in of uit en controleer de dekking zonder het hele archief te laden.",
+      },
+      no: {
+        name: "PMTiles-viser",
+        description:
+          "Åpne lokale PMTiles v3-kart i nettleseren. Se raster- og vektorfliser, slå lag av og på, og sjekk dekningen uten å laste inn hele arkivet.",
+      },
+      pl: {
+        name: "Przeglądarka PMTiles",
+        description:
+          "Otwieraj lokalne mapy PMTiles v3 w przeglądarce. Wyświetlaj kafelki rastrowe i wektorowe, przełączaj warstwy i sprawdzaj zasięg bez wczytywania całego archiwum.",
+      },
+      pt: {
+        name: "Visualizador de PMTiles",
+        description:
+          "Abra mapas PMTiles v3 locais no navegador. Visualize blocos raster e vetoriais, alterne camadas e consulte a cobertura sem carregar o arquivo inteiro.",
+      },
+      ru: {
+        name: "Просмотр PMTiles",
+        description:
+          "Открывайте локальные карты PMTiles v3 в браузере. Просматривайте растровые и векторные тайлы, переключайте слои и проверяйте покрытие без загрузки всего архива.",
+      },
+      sv: {
+        name: "PMTiles-visare",
+        description:
+          "Öppna lokala PMTiles v3-kartor i webbläsaren. Förhandsvisa raster- och vektorplattor, visa eller dölj lager och granska täckningen utan att läsa in hela arkivet.",
+      },
+      th: {
+        name: "โปรแกรมดู PMTiles",
+        description:
+          "เปิดแผนที่ PMTiles v3 จากเครื่องในเบราว์เซอร์ ดูตัวอย่างไทล์แรสเตอร์และเวกเตอร์ เปิดปิดเลเยอร์ และตรวจสอบพื้นที่ครอบคลุมโดยไม่ต้องโหลดทั้งไฟล์",
+      },
+      tr: {
+        name: "PMTiles Görüntüleyici",
+        description:
+          "Yerel PMTiles v3 haritalarını tarayıcınızda açın. Arşivin tamamını yüklemeden raster ve vektör döşemelerini görüntüleyin, katmanları açıp kapatın ve kapsamı inceleyin.",
+      },
+      vi: {
+        name: "Trình xem PMTiles",
+        description:
+          "Mở bản đồ PMTiles v3 trên thiết bị trong trình duyệt. Xem trước ô raster và vector, bật tắt lớp và kiểm tra vùng phủ mà không cần tải toàn bộ tệp.",
+      },
+      "zh-CN": {
+        name: "PMTiles 查看器",
+        description:
+          "在浏览器中打开本地 PMTiles v3 地图。预览栅格和矢量瓦片、切换图层并查看覆盖范围，无需加载整个归档文件。",
+      },
+      "zh-TW": {
+        name: "PMTiles 檢視器",
+        description:
+          "在瀏覽器中開啟本機 PMTiles v3 地圖。預覽點陣和向量圖磚、切換圖層並查看涵蓋範圍，不必載入整個封存檔。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing", "map-tile-archives"],
+    relatedTools: ["mbtiles-viewer", "geopackage-viewer"],
   },
   "png-optimizer": {
     slug: "png-optimizer",

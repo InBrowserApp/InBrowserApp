@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "CSV 무작위 추출",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "CSV → JSON 변환기",
     slug: "csv-to-json-converter",
@@ -1009,6 +1014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoPackage와 GeoJSON 변환기",
+    slug: "geopackage-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "GeoPackage 뷰어",
     slug: "geopackage-viewer",
   },
@@ -1256,6 +1266,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "이미지 자르기",
     slug: "image-cropper",
+  },
+  {
+    category: "image",
+    name: "이미지 DPI 변경",
+    slug: "image-dpi-changer",
   },
   {
     category: "image",
@@ -2151,6 +2166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "PLY 뷰어",
     slug: "ply-viewer",
+  },
+  {
+    category: "geo",
+    name: "PMTiles 뷰어",
+    slug: "pmtiles-viewer",
   },
   {
     category: "image",

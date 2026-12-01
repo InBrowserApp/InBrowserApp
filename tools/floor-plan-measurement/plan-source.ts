@@ -71,9 +71,7 @@ export async function openPlan(
   }
   const blob =
     file ??
-    (await fetch(new URL("./sample.png", import.meta.url), { signal }).then(
-      (response) => response.blob()
-    ))
-  const image = await readImage(blob, signal)
+    (await fetch(new URL("./sample.png", import.meta.url), { signal })).blob()
+  const image = await readImage(await blob, signal)
   return { pageCount: 1, renderPage: async () => image }
 }

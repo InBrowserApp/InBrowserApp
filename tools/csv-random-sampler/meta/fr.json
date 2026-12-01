@@ -1,0 +1,4 @@
+{
+  "name": "Échantillonnage aléatoire de CSV",
+  "description": "Tirez au hasard des lignes d’un CSV ou TSV selon un nombre ou un pourcentage. Gardez l’en-tête, répétez le tirage avec une graine, puis copiez ou téléchargez l’échantillon."
+}

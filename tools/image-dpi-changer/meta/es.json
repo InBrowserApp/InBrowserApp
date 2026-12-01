@@ -1,0 +1,4 @@
+{
+  "name": "Cambiar DPI de imágenes",
+  "description": "Cambia los DPI de imágenes JPEG y PNG por lotes sin redimensionarlas ni recomprimirlas. Consulta el tamaño de impresión a 300 DPI o con un valor personalizado y descarga el resultado en tu navegador."
+}

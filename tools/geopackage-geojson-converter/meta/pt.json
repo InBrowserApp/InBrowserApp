@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de GeoPackage e GeoJSON",
+  "description": "Converta camadas de GeoPackage para GeoJSON ou crie um arquivo .gpkg a partir de GeoJSON. Veja a prévia das feições, reprojete as coordenadas do GeoPackage para WGS 84 e baixe o resultado no navegador."
+}

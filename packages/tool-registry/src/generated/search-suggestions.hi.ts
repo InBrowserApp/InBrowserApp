@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "CSV से यादृच्छिक नमूना",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "CSV → JSON परिवर्तक",
     slug: "csv-to-json-converter",
@@ -1009,6 +1014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoPackage और GeoJSON कन्वर्टर",
+    slug: "geopackage-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "GeoPackage व्यूअर",
     slug: "geopackage-viewer",
   },
@@ -1256,6 +1266,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "इमेज क्रॉपर",
     slug: "image-cropper",
+  },
+  {
+    category: "image",
+    name: "इमेज DPI चेंजर",
+    slug: "image-dpi-changer",
   },
   {
     category: "image",
@@ -2151,6 +2166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "PLY व्यूअर",
     slug: "ply-viewer",
+  },
+  {
+    category: "geo",
+    name: "PMTiles व्यूअर",
+    slug: "pmtiles-viewer",
   },
   {
     category: "image",

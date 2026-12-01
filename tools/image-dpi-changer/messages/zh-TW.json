@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇圖片",
+  "changeFile": "新增圖片",
+  "dropHint": "或將圖片拖曳到這裡",
+  "sourceCount": "已新增 {count} 張圖片",
+  "reading": "正在讀取圖片資訊…",
+  "resolution": "列印解析度（DPI）",
+  "resolutionHelp": "請輸入 1 到 65,535 之間的整數。",
+  "images": "圖片",
+  "image": "圖片",
+  "pixels": "像素尺寸",
+  "current": "目前 DPI",
+  "printSize": "修改後的列印尺寸",
+  "notSet": "未設定",
+  "remove": "移除",
+  "loadError": "無法讀取這張圖片。請選擇 JPEG 或 PNG 檔案。",
+  "download": "下載圖片",
+  "downloadZip": "下載全部圖片（ZIP）",
+  "preparing": "正在準備下載…",
+  "exportError": "無法準備下載。請重試，或逐張下載圖片。"
+}

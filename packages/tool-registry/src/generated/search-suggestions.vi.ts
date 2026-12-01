@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "Công cụ lấy mẫu ngẫu nhiên CSV",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "Trình chuyển CSV → JSON",
     slug: "csv-to-json-converter",
@@ -1009,6 +1014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Trình chuyển đổi GeoPackage và GeoJSON",
+    slug: "geopackage-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "Trình xem GeoPackage",
     slug: "geopackage-viewer",
   },
@@ -1256,6 +1266,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Công cụ cắt ảnh",
     slug: "image-cropper",
+  },
+  {
+    category: "image",
+    name: "Thay đổi DPI ảnh",
+    slug: "image-dpi-changer",
   },
   {
     category: "image",
@@ -2151,6 +2166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Trình xem PLY",
     slug: "ply-viewer",
+  },
+  {
+    category: "geo",
+    name: "Trình xem PMTiles",
+    slug: "pmtiles-viewer",
   },
   {
     category: "image",

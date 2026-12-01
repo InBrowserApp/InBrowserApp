@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj bilder",
+  "changeFile": "Lägg till bilder",
+  "dropHint": "eller släpp bilder här",
+  "sourceCount": "Antal tillagda bilder: {count}",
+  "reading": "Läser bildinformation…",
+  "resolution": "Utskriftsupplösning (DPI)",
+  "resolutionHelp": "Ange ett heltal mellan 1 och 65 535.",
+  "images": "Bilder",
+  "image": "Bild",
+  "pixels": "Pixelmått",
+  "current": "Nuvarande DPI",
+  "printSize": "Storlek med nytt DPI-värde",
+  "notSet": "Ej angivet",
+  "remove": "Ta bort",
+  "loadError": "Det gick inte att läsa bilden. Välj en JPEG- eller PNG-fil.",
+  "download": "Ladda ned bilden",
+  "downloadZip": "Ladda ned alla som ZIP",
+  "preparing": "Förbereder nedladdningar…",
+  "exportError": "Det gick inte att förbereda nedladdningen. Försök igen eller ladda ned bilderna var för sig."
+}

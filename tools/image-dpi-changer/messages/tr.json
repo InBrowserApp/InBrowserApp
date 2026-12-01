@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Görsel seç",
+  "changeFile": "Görsel ekle",
+  "dropHint": "veya görselleri buraya bırakın",
+  "sourceCount": "Eklenen görsel sayısı ({count})",
+  "reading": "Görsel bilgileri okunuyor…",
+  "resolution": "Baskı çözünürlüğü (DPI)",
+  "resolutionHelp": "1 ile 65.535 arasında bir tam sayı girin.",
+  "images": "Görseller",
+  "image": "Görsel",
+  "pixels": "Piksel boyutları",
+  "current": "Geçerli DPI",
+  "printSize": "Yeni DPI ile baskı boyutu",
+  "notSet": "Ayarlanmamış",
+  "remove": "Kaldır",
+  "loadError": "Bu görsel okunamadı. Bir JPEG veya PNG dosyası seçin.",
+  "download": "Görseli indir",
+  "downloadZip": "Tümünü ZIP olarak indir",
+  "preparing": "Dosyalar indirmeye hazırlanıyor…",
+  "exportError": "Dosya indirmeye hazırlanamadı. Tekrar deneyin veya görselleri ayrı ayrı indirin."
+}

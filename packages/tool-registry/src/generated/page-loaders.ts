@@ -162,6 +162,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-excel-coordinate-map": () =>
     import("@tool/csv-excel-coordinate-map/page"),
   "csv-excel-to-sqlite": () => import("@tool/csv-excel-to-sqlite/page"),
+  "csv-random-sampler": () => import("@tool/csv-random-sampler/page"),
   "csv-to-json-converter": () => import("@tool/csv-to-json-converter/page"),
   "csv-to-parquet-converter": () =>
     import("@tool/csv-to-parquet-converter/page"),
@@ -255,6 +256,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "geojson-simplifier": () => import("@tool/geojson-simplifier/page"),
   "geojson-validator": () => import("@tool/geojson-validator/page"),
   "geojson-viewer": () => import("@tool/geojson-viewer/page"),
+  "geopackage-geojson-converter": () =>
+    import("@tool/geopackage-geojson-converter/page"),
   "geopackage-viewer": () => import("@tool/geopackage-viewer/page"),
   "geotiff-viewer": () => import("@tool/geotiff-viewer/page"),
   "gif-compressor": () => import("@tool/gif-compressor/page"),
@@ -314,6 +317,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "image-combiner": () => import("@tool/image-combiner/page"),
   "image-comparator": () => import("@tool/image-comparator/page"),
   "image-cropper": () => import("@tool/image-cropper/page"),
+  "image-dpi-changer": () => import("@tool/image-dpi-changer/page"),
   "image-histogram": () => import("@tool/image-histogram/page"),
   "image-metadata-cleaner": () => import("@tool/image-metadata-cleaner/page"),
   "image-palette-extractor": () => import("@tool/image-palette-extractor/page"),
@@ -534,6 +538,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
   "ply-viewer": () => import("@tool/ply-viewer/page"),
+  "pmtiles-viewer": () => import("@tool/pmtiles-viewer/page"),
   "png-optimizer": () => import("@tool/png-optimizer/page"),
   "polygon-area-perimeter-calculator": () =>
     import("@tool/polygon-area-perimeter-calculator/page"),

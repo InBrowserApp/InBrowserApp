@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "เครื่องมือสุ่มตัวอย่าง CSV",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "ตัวแปลง CSV → JSON",
     slug: "csv-to-json-converter",
@@ -1009,6 +1014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "ตัวแปลง GeoPackage และ GeoJSON",
+    slug: "geopackage-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "โปรแกรมดู GeoPackage",
     slug: "geopackage-viewer",
   },
@@ -1256,6 +1266,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "เครื่องมือครอบตัดรูปภาพ",
     slug: "image-cropper",
+  },
+  {
+    category: "image",
+    name: "เปลี่ยนค่า DPI ของรูปภาพ",
+    slug: "image-dpi-changer",
   },
   {
     category: "image",
@@ -2151,6 +2166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "โปรแกรมดู PLY",
     slug: "ply-viewer",
+  },
+  {
+    category: "geo",
+    name: "โปรแกรมดู PMTiles",
+    slug: "pmtiles-viewer",
   },
   {
     category: "image",

@@ -1,0 +1,4 @@
+{
+  "name": "Visor de PMTiles",
+  "description": "Abre mapas PMTiles v3 locales en el navegador. Explora teselas ráster y vectoriales, activa o desactiva capas y consulta la cobertura sin cargar todo el archivo."
+}

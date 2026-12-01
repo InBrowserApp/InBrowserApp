@@ -1,0 +1,21 @@
+{
+  "chooseFile": "画像を選ぶ",
+  "changeFile": "画像を追加",
+  "dropHint": "またはここに画像をドロップ",
+  "sourceCount": "{count} 枚の画像を追加済み",
+  "reading": "画像情報を読み込んでいます…",
+  "resolution": "印刷解像度（DPI）",
+  "resolutionHelp": "1〜65,535 の整数を入力してください。",
+  "images": "画像",
+  "image": "画像",
+  "pixels": "ピクセル寸法",
+  "current": "現在の DPI",
+  "printSize": "変更後の印刷サイズ",
+  "notSet": "未設定",
+  "remove": "削除",
+  "loadError": "画像を読み込めませんでした。JPEG または PNG のファイルを選択してください。",
+  "download": "画像をダウンロード",
+  "downloadZip": "すべて ZIP でダウンロード",
+  "preparing": "ダウンロードを準備しています…",
+  "exportError": "ダウンロードを準備できませんでした。もう一度試すか、画像を個別に保存してください。"
+}

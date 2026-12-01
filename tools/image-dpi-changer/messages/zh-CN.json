@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "添加图片",
+  "dropHint": "或将图片拖到此处",
+  "sourceCount": "已添加 {count} 张图片",
+  "reading": "正在读取图片信息…",
+  "resolution": "打印分辨率（DPI）",
+  "resolutionHelp": "请输入 1 至 65,535 之间的整数。",
+  "images": "图片",
+  "image": "图片",
+  "pixels": "像素尺寸",
+  "current": "当前 DPI",
+  "printSize": "修改后的打印尺寸",
+  "notSet": "未设置",
+  "remove": "移除",
+  "loadError": "无法读取这张图片。请选择 JPEG 或 PNG 文件。",
+  "download": "下载图片",
+  "downloadZip": "打包下载全部图片（ZIP）",
+  "preparing": "正在准备下载…",
+  "exportError": "无法准备下载。请重试，或逐张下载图片。"
+}

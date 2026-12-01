@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "CSV Rastgele Örnekleme Aracı",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "CSV → JSON Dönüştürücü",
     slug: "csv-to-json-converter",
@@ -1009,6 +1014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoPackage ve GeoJSON Dönüştürücü",
+    slug: "geopackage-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "GeoPackage Görüntüleyici",
     slug: "geopackage-viewer",
   },
@@ -1256,6 +1266,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Görüntü Kırpıcı",
     slug: "image-cropper",
+  },
+  {
+    category: "image",
+    name: "Görsel DPI Değiştirme",
+    slug: "image-dpi-changer",
   },
   {
     category: "image",
@@ -2151,6 +2166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "PLY Görüntüleyici",
     slug: "ply-viewer",
+  },
+  {
+    category: "geo",
+    name: "PMTiles Görüntüleyici",
+    slug: "pmtiles-viewer",
   },
   {
     category: "image",

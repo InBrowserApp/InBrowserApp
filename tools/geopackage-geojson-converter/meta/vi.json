@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi GeoPackage và GeoJSON",
+  "description": "Chuyển lớp GeoPackage sang GeoJSON hoặc chuyển GeoJSON thành tệp .gpkg. Xem trước đối tượng, chuyển tọa độ GeoPackage sang WGS 84 và tải về trên thiết bị."
+}

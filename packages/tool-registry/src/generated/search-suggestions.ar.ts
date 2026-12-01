@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "أداة أخذ عينات عشوائية من CSV",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "محول CSV → JSON",
     slug: "csv-to-json-converter",
@@ -1009,6 +1014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "محوّل GeoPackage وGeoJSON",
+    slug: "geopackage-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "عارض GeoPackage",
     slug: "geopackage-viewer",
   },
@@ -1256,6 +1266,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "أداة قص الصور",
     slug: "image-cropper",
+  },
+  {
+    category: "image",
+    name: "تغيير دقة طباعة الصور (DPI)",
+    slug: "image-dpi-changer",
   },
   {
     category: "image",
@@ -2151,6 +2166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "عارض PLY",
     slug: "ply-viewer",
+  },
+  {
+    category: "geo",
+    name: "عارض PMTiles",
+    slug: "pmtiles-viewer",
   },
   {
     category: "image",

@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka PMTiles",
+  "description": "Otwieraj lokalne mapy PMTiles v3 w przeglądarce. Wyświetlaj kafelki rastrowe i wektorowe, przełączaj warstwy i sprawdzaj zasięg bez wczytywania całego archiwum."
+}

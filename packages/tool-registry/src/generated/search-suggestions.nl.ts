@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "Willekeurige steekproef uit CSV",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "CSV → JSON-converter",
     slug: "csv-to-json-converter",
@@ -1009,6 +1014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoPackage- en GeoJSON-converter",
+    slug: "geopackage-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "GeoPackage-viewer",
     slug: "geopackage-viewer",
   },
@@ -1256,6 +1266,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Afbeelding bijsnijden",
     slug: "image-cropper",
+  },
+  {
+    category: "image",
+    name: "DPI van afbeeldingen wijzigen",
+    slug: "image-dpi-changer",
   },
   {
     category: "image",
@@ -2151,6 +2166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "PLY-viewer",
     slug: "ply-viewer",
+  },
+  {
+    category: "geo",
+    name: "PMTiles-viewer",
+    slug: "pmtiles-viewer",
   },
   {
     category: "image",

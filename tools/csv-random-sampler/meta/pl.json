@@ -1,0 +1,4 @@
+{
+  "name": "Losowe próbkowanie CSV",
+  "description": "Wylosuj wiersze z danych CSV lub TSV według liczby lub procentu. Zachowaj nagłówek, powtórz losowanie przy użyciu ziarna i skopiuj lub pobierz próbę."
+}

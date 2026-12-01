@@ -1,0 +1,4 @@
+{
+  "name": "Zufallsstichprobe aus CSV",
+  "description": "Ziehe zufällig Zeilen aus CSV oder TSV nach Anzahl oder Prozentsatz. Behalte die Kopfzeile, wiederhole die Ziehung mit einem Startwert und kopiere die Stichprobe oder lade sie herunter."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Konvertering mellom GeoPackage og GeoJSON",
+  "description": "Konverter GeoPackage-lag til GeoJSON, eller lag en .gpkg-fil fra GeoJSON. Se objektene på kartet, reprojiser GeoPackage-koordinater til WGS 84 og last ned resultatet i nettleseren."
+}

@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "Pengambil Sampel Acak CSV",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "Pengonversi CSV → JSON",
     slug: "csv-to-json-converter",
@@ -1009,6 +1014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Konverter GeoPackage dan GeoJSON",
+    slug: "geopackage-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "Penampil GeoPackage",
     slug: "geopackage-viewer",
   },
@@ -1256,6 +1266,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Pemotong Gambar",
     slug: "image-cropper",
+  },
+  {
+    category: "image",
+    name: "Ubah DPI Gambar",
+    slug: "image-dpi-changer",
   },
   {
     category: "image",
@@ -2151,6 +2166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Penampil PLY",
     slug: "ply-viewer",
+  },
+  {
+    category: "geo",
+    name: "Penampil PMTiles",
+    slug: "pmtiles-viewer",
   },
   {
     category: "image",

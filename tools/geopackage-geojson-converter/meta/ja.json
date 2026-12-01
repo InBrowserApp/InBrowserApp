@@ -1,0 +1,4 @@
+{
+  "name": "GeoPackage と GeoJSON の相互変換",
+  "description": "GeoPackage のレイヤーを GeoJSON に変換したり、GeoJSON から .gpkg ファイルを作成したりできます。地物をプレビューし、GeoPackage の座標を WGS 84 に変換して、結果をブラウザーからダウンロードできます。"
+}

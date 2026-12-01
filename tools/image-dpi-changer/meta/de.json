@@ -1,0 +1,4 @@
+{
+  "name": "Bild-DPI ändern",
+  "description": "Ändere die DPI mehrerer JPEG- oder PNG-Bilder ohne Änderung der Pixelmaße oder erneute Komprimierung. Prüfe die Druckgröße bei 300 DPI oder einem eigenen Wert und lade die Bilder im Browser herunter."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "محوّل GeoPackage وGeoJSON",
+  "description": "حوّل طبقات GeoPackage إلى GeoJSON أو حوّل GeoJSON إلى ملف \u2066.gpkg\u2069. عاين المعالم، وأعِد إسقاط إحداثيات GeoPackage إلى WGS 84، ونزّل النتيجة من متصفحك."
+}

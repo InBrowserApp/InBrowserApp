@@ -623,6 +623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-excel-to-sqlite",
   },
   {
+    category: "spreadsheet",
+    name: "CSV 隨機抽樣",
+    slug: "csv-random-sampler",
+  },
+  {
     category: "json",
     name: "CSV 轉 JSON 轉換器",
     slug: "csv-to-json-converter",
@@ -1009,6 +1014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoPackage 與 GeoJSON 轉換器",
+    slug: "geopackage-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "GeoPackage 檢視器",
     slug: "geopackage-viewer",
   },
@@ -1256,6 +1266,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "圖片裁剪器",
     slug: "image-cropper",
+  },
+  {
+    category: "image",
+    name: "圖片 DPI 修改",
+    slug: "image-dpi-changer",
   },
   {
     category: "image",
@@ -2151,6 +2166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "PLY 檢視器",
     slug: "ply-viewer",
+  },
+  {
+    category: "geo",
+    name: "PMTiles 檢視器",
+    slug: "pmtiles-viewer",
   },
   {
     category: "image",

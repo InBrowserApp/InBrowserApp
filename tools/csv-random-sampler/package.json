@@ -1,0 +1,26 @@
+{
+  "name": "@tool/csv-random-sampler",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./manifest": "./manifest.ts",
+    "./page": "./index.astro"
+  },
+  "dependencies": {
+    "@workspace/localized-number": "workspace:*",
+    "@workspace/record-csv": "workspace:*",
+    "@workspace/tool-sdk": "workspace:*",
+    "@workspace/ui": "workspace:*"
+  },
+  "peerDependencies": {
+    "astro": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@types/papaparse": "catalog:",
+    "papaparse": "catalog:",
+    "vitest": "catalog:"
+  }
+}

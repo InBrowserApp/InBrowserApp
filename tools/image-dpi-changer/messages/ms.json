@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tambah imej",
+  "dropHint": "atau lepaskan imej di sini",
+  "sourceCount": "{count} imej ditambah",
+  "reading": "Membaca maklumat imej…",
+  "resolution": "Resolusi cetakan (DPI)",
+  "resolutionHelp": "Gunakan nombor bulat dari 1 hingga 65,535.",
+  "images": "Senarai imej",
+  "image": "Imej",
+  "pixels": "Dimensi piksel",
+  "current": "DPI semasa",
+  "printSize": "Saiz cetakan pada DPI baharu",
+  "notSet": "Belum ditetapkan",
+  "remove": "Alih keluar",
+  "loadError": "Imej ini tidak dapat dibaca. Pilih fail JPEG atau PNG.",
+  "download": "Muat turun imej",
+  "downloadZip": "Muat turun semua sebagai ZIP",
+  "preparing": "Menyediakan muat turun…",
+  "exportError": "Muat turun tidak dapat disediakan. Cuba lagi atau muat turun imej satu demi satu."
+}

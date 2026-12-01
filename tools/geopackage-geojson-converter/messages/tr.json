@@ -1,0 +1,23 @@
+{
+  "chooseFile": "GeoPackage veya GeoJSON aç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Veya dönüştürülecek dosyayı buraya bırakın",
+  "example": "GeoPackage örneğini dene",
+  "privacy": "Dosyanız tarayıcınızda kalır.",
+  "reading": "Dosya okunuyor…",
+  "converting": "Katman dönüştürülüyor…",
+  "invalid": "Bu dosya okunamadı. Eksiksiz bir .gpkg, .geojson veya .json dosyası seçin.",
+  "empty": "Bu GeoPackage dosyasında dönüştürülecek vektör katmanı veya öznitelik tablosu yok.",
+  "projection": "Bu katmanın koordinatları WGS 84'e dönüştürülemedi. Başka bir katman seçin veya önce CBS yazılımınızda koordinat sistemini değiştirin.",
+  "geometry": "Bu katmanda GeoJSON ile temsil edilemeyen bir geometri var. Başka bir katman seçin veya CBS yazılımınızda geometrileri standart vektör geometrilerine dönüştürün.",
+  "invalidCoordinates": "GeoJSON için WGS 84 boylam ve enlem koordinatları gerekir. Önce kaynak veriyi EPSG:4326'ya dönüştürün.",
+  "layer": "Katman veya tablo",
+  "features": "Coğrafi detaylar",
+  "preview": "Harita önizlemesi {total} detayın {shown} tanesini gösterir.",
+  "map": "Dönüşümün harita önizlemesi",
+  "fit": "Verileri haritaya sığdır",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır",
+  "downloadGeojson": "GeoJSON indir",
+  "downloadGeopackage": "GeoPackage indir"
+}
