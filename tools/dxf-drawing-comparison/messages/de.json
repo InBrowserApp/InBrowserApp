@@ -20,6 +20,7 @@
   "zoomOut": "Verkleinern",
   "changes": "Änderungen nach Layer",
   "layer": "Layer",
+  "countHint": "Die Zahlen umfassen dargestellte Formen und Liniensegmente.",
   "match": "Die sichtbare Geometrie stimmt überein.",
   "panHint": "Vergrößere die Ansicht und ziehe sie, um Details zu prüfen."
 }

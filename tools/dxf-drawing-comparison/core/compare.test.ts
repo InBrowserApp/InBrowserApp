@@ -86,3 +86,67 @@ test("allows an empty revision and handles drawings with only a point", () => {
     layers: [{ name: "Points", added: 1, removed: 0 }],
   })
 })
+
+test("matches readback coordinates near adjacent spatial buckets", () => {
+  const base = line([0, 0], [100, 0])
+  const original = {
+    primitives: [base, line([60.00001, 1], [80.00001, 1])],
+    millimetersPerUnit: 1,
+  }
+  const reordered = {
+    primitives: [line([60.00000763, 1], [80.00000763, 1]), base],
+    millimetersPerUnit: 1,
+  }
+  expect(compareDrawings(original, reordered)?.layers).toEqual([])
+})
+
+test("joins neighboring removed segments so dashes continue along a contour", () => {
+  const output = compareDrawings(
+    { primitives: [line([0, 0], [10, 0], [10, 10])] },
+    { primitives: [] }
+  )!
+  expect(output.groups.removed.POLYLINE).toBe("M0 0L10 0L10 -10")
+  expect(output.layers).toEqual([{ name: "Profile", added: 0, removed: 2 }])
+})
+
+test("keeps different contours that share an index cell", () => {
+  const first = line([0, 0], [10, 10])
+  const second = line([0, 10], [10, 0])
+  const output = compareDrawings(
+    { primitives: [first, second] },
+    { primitives: [first] }
+  )!
+  expect(output.groups.removed.POLYLINE).toBe("M0 -10L10 0")
+  expect(output.layers).toEqual([{ name: "Profile", added: 0, removed: 1 }])
+})
+
+test("keeps overlapping triangle fills visible regardless of input winding", () => {
+  const fill: DrawingPrimitive = {
+    type: "TRIANGLE",
+    layer: "FillA",
+    color: 7,
+    vertices: [
+      [0, 0],
+      [10, 0],
+      [0, 10],
+    ],
+  }
+  const output = compareDrawings(
+    { primitives: [] },
+    {
+      primitives: [
+        fill,
+        {
+          ...fill,
+          layer: "FillB",
+          vertices: [
+            [0, 0],
+            [0, 10],
+            [10, 0],
+          ],
+        },
+      ],
+    }
+  )!
+  expect(output.groups.added.TRIANGLE).toBe("M0 0L10 0L0 -10ZM0 0L10 0L0 -10Z")
+})

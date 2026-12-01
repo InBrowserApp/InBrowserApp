@@ -20,6 +20,7 @@
   "zoomOut": "Zoom out",
   "changes": "Changes by layer",
   "layer": "Layer",
+  "countHint": "Counts include rendered shapes and line segments.",
   "match": "The visible geometry matches.",
   "panHint": "Zoom in and drag to inspect details."
 }

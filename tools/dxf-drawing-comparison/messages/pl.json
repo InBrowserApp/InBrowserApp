@@ -20,6 +20,7 @@
   "zoomOut": "Pomniejsz",
   "changes": "Zmiany według warstw",
   "layer": "Warstwa",
+  "countHint": "Zliczane są wyświetlane kształty i odcinki.",
   "match": "Widoczna geometria jest zgodna.",
   "panHint": "Powiększ i przeciągnij rysunek, aby przyjrzeć się szczegółom."
 }

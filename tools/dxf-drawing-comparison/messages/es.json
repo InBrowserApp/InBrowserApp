@@ -20,6 +20,7 @@
   "zoomOut": "Alejar",
   "changes": "Cambios por capa",
   "layer": "Capa",
+  "countHint": "Los recuentos incluyen las formas y los segmentos de línea que se muestran.",
   "match": "La geometría visible coincide.",
   "panHint": "Acerca la vista y arrastra para revisar los detalles."
 }

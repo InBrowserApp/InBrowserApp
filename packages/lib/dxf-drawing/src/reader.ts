@@ -3,7 +3,7 @@ import { DxfWorker } from "dxf-viewer/src/DxfWorker.js"
 import { SceneReader } from "dxf-viewer/src/SceneReader.js"
 import { dxfEncoding } from "./encoding"
 
-import { emptyBounds, include } from "./vector"
+import { emptyBounds, include, primitivePath } from "./vector"
 import type { Primitive } from "dxf-viewer/src/SceneReader.js"
 import type { VectorDrawing } from "./vector"
 
@@ -42,23 +42,6 @@ const millimetersByUnit = [
 function lineColor(color: number) {
   const rgb = TransformColor(color, 0xffffff, true, true) & 0xffffff
   return `#${rgb.toString(16).padStart(6, "0")}`
-}
-
-function primitivePath({ type, vertices }: Primitive) {
-  if (type === "TRIANGLE") {
-    const [a, b, c] = vertices as [
-      [number, number],
-      [number, number],
-      [number, number],
-    ]
-    const winding =
-      (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0])
-    if (winding < 0) vertices = [a, c, b]
-  }
-  const path = vertices
-    .map(([x, y], i) => `${i ? "L" : "M"}${x} ${-y}`)
-    .join("")
-  return path + (type === "TRIANGLE" ? "Z" : type === "POINT" ? "h0" : "")
 }
 
 function shape({ type, paths, color }: ShapeGroup) {

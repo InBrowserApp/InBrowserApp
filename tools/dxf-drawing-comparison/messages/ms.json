@@ -20,6 +20,7 @@
   "zoomOut": "Zum keluar",
   "changes": "Perubahan mengikut lapisan",
   "layer": "Lapisan",
+  "countHint": "Kiraan merangkumi bentuk dan segmen garisan yang dipaparkan.",
   "match": "Geometri yang kelihatan adalah sama.",
   "panHint": "Zum masuk dan seret untuk memeriksa perincian."
 }

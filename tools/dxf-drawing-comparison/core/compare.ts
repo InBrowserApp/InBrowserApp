@@ -1,4 +1,8 @@
-import { emptyBounds, include } from "@workspace/dxf-drawing/vector"
+import {
+  emptyBounds,
+  include,
+  primitivePath,
+} from "@workspace/dxf-drawing/vector"
 import type { DrawingPrimitive } from "@workspace/dxf-drawing/reader"
 
 export type OverlayKind = "unchanged" | "added" | "removed"
@@ -49,11 +53,57 @@ function marks(drawing: Drawing, scale: number): Mark[] {
   return result
 }
 
-function outline({ type, vertices }: Mark) {
-  const path = vertices
-    .map(([x, y], index) => `${index ? "L" : "M"}${x} ${-y}`)
-    .join("")
-  return path + (type === "TRIANGLE" ? "Z" : type === "POINT" ? "h0" : "")
+function indexMarks(version: Mark[], origin: Point, tolerance: number) {
+  const buckets = new Map<string, Mark[]>()
+  const unique: Mark[] = []
+
+  function position(mark: Mark) {
+    const center = mark.vertices.reduce(
+      ([x, y], [nextX, nextY]): Point => [
+        x + (nextX - origin[0]),
+        y + (nextY - origin[1]),
+      ],
+      [0, 0]
+    )
+    const size = mark.vertices.length * tolerance
+    const [x, y] = center.map((coordinate) =>
+      Math.floor(coordinate / size)
+    ) as Point
+    return { x, y, group: JSON.stringify([mark.type, mark.layer, mark.color]) }
+  }
+
+  function find(mark: Mark, { x, y, group } = position(mark)) {
+    for (let dx = -1; dx <= 1; dx++) {
+      for (let dy = -1; dy <= 1; dy++) {
+        const candidates = buckets.get(`${group}:${x + dx},${y + dy}`)
+        if (
+          candidates?.some((candidate) =>
+            mark.vertices.every(([x1, y1]) =>
+              candidate.vertices.some(
+                ([x2, y2]) =>
+                  Math.abs(x1 - x2) <= tolerance &&
+                  Math.abs(y1 - y2) <= tolerance
+              )
+            )
+          )
+        )
+          return true
+      }
+    }
+    return false
+  }
+
+  for (const mark of version) {
+    const location = position(mark)
+    if (find(mark, location)) continue
+    const key = `${location.group}:${location.x},${location.y}`
+    const list = buckets.get(key)
+    if (list) list.push(mark)
+    else buckets.set(key, [mark])
+    unique.push(mark)
+  }
+
+  return { unique, find }
 }
 
 function paths(): OverlayPaths {
@@ -61,9 +111,12 @@ function paths(): OverlayPaths {
 }
 
 export function compareDrawings(original: Drawing, revised: Drawing) {
-  const hasUnits = original.millimetersPerUnit && revised.millimetersPerUnit
-  const before = marks(original, hasUnits ? original.millimetersPerUnit! : 1)
-  const after = marks(revised, hasUnits ? revised.millimetersPerUnit! : 1)
+  const oldUnit = original.millimetersPerUnit
+  const newUnit = revised.millimetersPerUnit
+  const [beforeScale, afterScale]: [number, number] =
+    oldUnit && newUnit ? [oldUnit, newUnit] : [1, 1]
+  const before = marks(original, beforeScale)
+  const after = marks(revised, afterScale)
   if (!before.length && !after.length) return
 
   const bounds = emptyBounds()
@@ -86,31 +139,24 @@ export function compareDrawings(original: Drawing, revised: Drawing) {
     height + 2 * margin,
   ]
 
-  function keyed(version: Mark[]) {
-    return new Map(
-      version.map((mark) => {
-        const vertices = mark.vertices.map(
-          ([x, y]) =>
-            `${Math.round((x - bounds.x1) / tolerance)},${Math.round((y - bounds.y1) / tolerance)}`
-        )
-        const id = JSON.stringify([
-          mark.type,
-          mark.layer,
-          mark.color,
-          vertices.sort(),
-        ])
-        return [id, mark]
-      })
-    )
-  }
-
-  const originalById = keyed(before)
-  const revisedById = keyed(after)
+  const origin: Point = [bounds.x1, bounds.y1]
+  const originalIndex = indexMarks(before, origin, tolerance)
+  const revisedIndex = indexMarks(after, origin, tolerance)
   const groups = { unchanged: paths(), added: paths(), removed: paths() }
   const changes = new Map<string, LayerDelta>()
+  const lineEnds: Partial<Record<OverlayKind, Point>> = {}
 
   function record(kind: OverlayKind, mark: Mark) {
-    groups[kind][mark.type] += outline(mark)
+    let path = primitivePath(mark)
+    if (mark.type === "POLYLINE") {
+      const [start, end] = mark.vertices as [Point, Point]
+      const previous = lineEnds[kind]
+      if (previous?.[0] === start[0] && previous[1] === start[1]) {
+        path = `L${end[0]} ${-end[1]}`
+      }
+      lineEnds[kind] = end
+    }
+    groups[kind][mark.type] += path
     if (kind === "unchanged") return
     const layer = changes.get(mark.layer) ?? {
       name: mark.layer,
@@ -121,11 +167,11 @@ export function compareDrawings(original: Drawing, revised: Drawing) {
     changes.set(layer.name, layer)
   }
 
-  for (const [key, mark] of originalById) {
-    record(revisedById.has(key) ? "unchanged" : "removed", mark)
+  for (const mark of originalIndex.unique) {
+    record(revisedIndex.find(mark) ? "unchanged" : "removed", mark)
   }
-  for (const [key, mark] of revisedById) {
-    if (!originalById.has(key)) record("added", mark)
+  for (const mark of revisedIndex.unique) {
+    if (!originalIndex.find(mark)) record("added", mark)
   }
   const layers = [...changes.values()].sort((a, b) =>
     a.name.localeCompare(b.name)

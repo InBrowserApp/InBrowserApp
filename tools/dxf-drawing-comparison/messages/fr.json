@@ -20,6 +20,7 @@
   "zoomOut": "Réduire",
   "changes": "Modifications par calque",
   "layer": "Calque",
+  "countHint": "Les nombres affichés incluent les formes et les segments de ligne représentés.",
   "match": "La géométrie visible est identique.",
   "panHint": "Agrandissez, puis faites glisser la vue pour examiner les détails."
 }

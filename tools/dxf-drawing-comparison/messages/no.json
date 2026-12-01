@@ -20,6 +20,7 @@
   "zoomOut": "Zoom ut",
   "changes": "Endringer per lag",
   "layer": "Lag",
+  "countHint": "Tallene gjelder former og linjestykker som vises.",
   "match": "Den synlige geometrien er lik.",
   "panHint": "Zoom inn og dra for å se på detaljer."
 }

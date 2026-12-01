@@ -3,6 +3,14 @@ import { readDrawingGeometry } from "@workspace/dxf-drawing/reader"
 import { compareDrawings } from "./core/compare"
 import type { ComparisonRequest, ComparisonResponse, Side } from "./worker"
 
+async function readVisibleDrawing(file: File, fonts: string[]) {
+  const drawing = await readDrawingGeometry(file, fonts)
+  return {
+    primitives: drawing.readPrimitives({ visibleOnly: true }),
+    millimetersPerUnit: drawing.millimetersPerUnit,
+  }
+}
+
 self.onmessage = async ({ data }: MessageEvent<ComparisonRequest>) => {
   function finish(output: ComparisonResponse) {
     self.postMessage(output)
@@ -12,20 +20,11 @@ self.onmessage = async ({ data }: MessageEvent<ComparisonRequest>) => {
   try {
     const fonts = await drawingFonts(data.lang)
     side = "before"
-    const before = await readDrawingGeometry(data.before, fonts)
+    const before = await readVisibleDrawing(data.before, fonts)
     side = "after"
-    const after = await readDrawingGeometry(data.after, fonts)
+    const after = await readVisibleDrawing(data.after, fonts)
     side = undefined
-    const result = compareDrawings(
-      {
-        primitives: before.readPrimitives({ visibleOnly: true }),
-        millimetersPerUnit: before.millimetersPerUnit,
-      },
-      {
-        primitives: after.readPrimitives({ visibleOnly: true }),
-        millimetersPerUnit: after.millimetersPerUnit,
-      }
-    )
+    const result = compareDrawings(before, after)
     finish(result ? { kind: "ready", result } : { kind: "empty" })
   } catch (error) {
     if (!side) {

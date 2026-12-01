@@ -20,6 +20,7 @@
   "zoomOut": "Zooma ut",
   "changes": "Ändringar per lager",
   "layer": "Lager",
+  "countHint": "Antalen avser former och linjesegment som visas.",
   "match": "Den synliga geometrin stämmer överens.",
   "panHint": "Zooma in och dra för att granska detaljer."
 }

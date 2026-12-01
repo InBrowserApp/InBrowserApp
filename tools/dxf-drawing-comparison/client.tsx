@@ -109,8 +109,9 @@ export default function Client({
   }
 
   function errorFor(side: Side) {
-    if (response?.kind === "rejected" && response.side === side)
-      return m[response.reason]
+    return response?.kind === "rejected" && response.side === side
+      ? m[response.reason]
+      : undefined
   }
   const error =
     response?.kind === "empty"
@@ -124,20 +125,16 @@ export default function Client({
   return (
     <div className="grid min-w-0 gap-4">
       <div className="grid min-w-0 items-start gap-3 sm:grid-cols-2">
-        <DrawingPicker
-          title={m.before}
-          file={before}
-          messages={m}
-          error={errorFor("before")}
-          onFile={(file) => pick("before", file)}
-        />
-        <DrawingPicker
-          title={m.after}
-          file={after}
-          messages={m}
-          error={errorFor("after")}
-          onFile={(file) => pick("after", file)}
-        />
+        {(["before", "after"] as const).map((side) => (
+          <DrawingPicker
+            key={side}
+            title={m[side]}
+            file={files[side]}
+            messages={m}
+            error={errorFor(side)}
+            onFile={(file) => pick(side, file)}
+          />
+        ))}
       </div>
       <div className="grid justify-items-center gap-2">
         {!before && !after && (
@@ -157,11 +154,14 @@ export default function Client({
         role="status"
         className={busy ? "flex items-center gap-2 text-sm" : "sr-only"}
       >
-        {busy && (
+        {busy ? (
           <>
             <Spinner aria-hidden="true" />
             {m.reading}
           </>
+        ) : (
+          response?.kind === "ready" &&
+          (response.result.layers.length ? m.changes : m.match)
         )}
       </p>
       {error && (
@@ -174,7 +174,10 @@ export default function Client({
           <Overlay comparison={response.result} messages={m} />
           {response.result.layers.length ? (
             <section className="min-w-0 rounded-xl border p-4">
-              <h2 className="mb-3 text-sm font-medium">{m.changes}</h2>
+              <h2 className="text-sm font-medium">{m.changes}</h2>
+              <p className="mb-3 text-xs text-muted-foreground">
+                {m.countHint}
+              </p>
               <table className="w-full table-fixed text-sm">
                 <thead>
                   <tr className="text-muted-foreground">

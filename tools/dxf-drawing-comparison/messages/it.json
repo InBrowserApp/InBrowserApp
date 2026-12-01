@@ -20,6 +20,7 @@
   "zoomOut": "Riduci",
   "changes": "Modifiche per layer",
   "layer": "Layer",
+  "countHint": "I conteggi includono le forme e i segmenti di linea visualizzati.",
   "match": "La geometria visibile coincide.",
   "panHint": "Ingrandisci e trascina la vista per esaminare i dettagli."
 }

@@ -20,6 +20,7 @@
   "zoomOut": "Uzaklaştır",
   "changes": "Katmana göre değişiklikler",
   "layer": "Katman",
+  "countHint": "Sayılara görüntülenen şekiller ve çizgi parçaları dahildir.",
   "match": "Görünür geometri iki çizimde de aynı.",
   "panHint": "Ayrıntıları incelemek için yakınlaştırıp çizimi sürükleyin."
 }
