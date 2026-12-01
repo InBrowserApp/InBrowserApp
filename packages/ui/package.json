@@ -34,7 +34,9 @@
     "three": "catalog:",
     "@workspace/legacy-doc": "workspace:*",
     "@workspace/dxf-drawing": "workspace:*",
-    "dxf-viewer": "catalog:"
+    "dxf-viewer": "catalog:",
+    "maplibre-gl": "catalog:",
+    "@workspace/geospatial": "workspace:*"
   },
   "peerDependencies": {
     "react": "catalog:",

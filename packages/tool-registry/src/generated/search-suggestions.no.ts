@@ -1673,6 +1673,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbox-viewer",
   },
   {
+    category: "geo",
+    name: "MBTiles-viser",
+    slug: "mbtiles-viewer",
+  },
+  {
     category: "crypto",
     name: "MD4-hash tekst eller fil",
     slug: "md4-hash-text-or-file",

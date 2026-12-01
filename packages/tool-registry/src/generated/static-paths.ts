@@ -30730,6 +30730,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mbtiles-viewer",
+    language: "ar",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "de",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "en",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "es",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "fr",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "he",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "hi",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "id",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "it",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "ja",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "ko",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "ms",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "nl",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "no",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "pl",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "pt",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "ru",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "sv",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "th",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "tr",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "vi",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "mbtiles-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "md4-hash-text-or-file",
     language: "ar",
   },
