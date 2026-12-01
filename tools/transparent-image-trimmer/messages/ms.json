@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Gantikan imej",
+  "dropHint": "atau lepaskan imej di sini",
+  "opening": "Mencari tepi lutsinar…",
+  "loadError": "Imej ini tidak dapat dibuka. Pilih fail PNG atau WebP.",
+  "animated": "Pilih imej pegun. PNG dan WebP beranimasi tidak disokong.",
+  "empty": "Imej ini lutsinar sepenuhnya. Tiada kandungan yang kelihatan untuk dipangkas.",
+  "tight": "Imej ini tiada tepi yang lutsinar sepenuhnya untuk dipangkas.",
+  "original": "Asal",
+  "trimmed": "Hasil pangkasan",
+  "padding": "Jidar lutsinar (px)",
+  "paddingHint": "Tambah ruang yang sama pada keempat-empat sisi.",
+  "download": "Muat turun PNG",
+  "exporting": "Menyediakan PNG…",
+  "exportError": "PNG tidak dapat dieksport. Cuba imej yang lebih kecil atau kurangkan jidar."
+}

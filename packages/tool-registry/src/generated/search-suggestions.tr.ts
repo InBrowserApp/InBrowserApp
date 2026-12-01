@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "image",
+    name: "Saydam Kenarları Kırpma",
+    slug: "transparent-image-trimmer",
+  },
+  {
     category: "document",
     name: "Typst’ten PDF’ye Dönüştürücü",
     slug: "typst-to-pdf-converter",

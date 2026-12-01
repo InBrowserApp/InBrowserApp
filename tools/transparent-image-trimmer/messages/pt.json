@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Escolher uma imagem",
+  "changeFile": "Substituir imagem",
+  "dropHint": "ou solte uma imagem aqui",
+  "opening": "Procurando bordas transparentes…",
+  "loadError": "Não foi possível abrir a imagem. Escolha um arquivo PNG ou WebP.",
+  "animated": "Escolha uma imagem estática. Arquivos PNG e WebP animados não são aceitos.",
+  "empty": "A imagem é totalmente transparente. Não há conteúdo visível para recortar.",
+  "tight": "A imagem já está sem bordas totalmente transparentes.",
+  "original": "Original",
+  "trimmed": "Recortada",
+  "padding": "Margem transparente (px)",
+  "paddingHint": "Adicione a mesma margem nos quatro lados.",
+  "download": "Baixar PNG",
+  "exporting": "Preparando o PNG…",
+  "exportError": "Não foi possível exportar o PNG. Tente uma imagem menor ou reduza a margem."
+}

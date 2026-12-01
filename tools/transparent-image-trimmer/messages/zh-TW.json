@@ -1,0 +1,17 @@
+{
+  "chooseFile": "選擇圖片",
+  "changeFile": "更換圖片",
+  "dropHint": "或將圖片拖曳到這裡",
+  "opening": "正在尋找透明邊緣…",
+  "loadError": "無法開啟這張圖片。請選擇 PNG 或 WebP 檔案。",
+  "animated": "請選擇靜態圖片。目前支援靜態 PNG 和 WebP。",
+  "empty": "這張圖片完全透明，沒有可裁切的可見內容。",
+  "tight": "這張圖片四周沒有可裁切的全透明邊緣。",
+  "original": "原始圖片",
+  "trimmed": "裁切結果",
+  "padding": "透明留白（像素）",
+  "paddingHint": "在四邊加入等寬的透明留白。",
+  "download": "下載 PNG",
+  "exporting": "正在準備 PNG…",
+  "exportError": "無法匯出 PNG。請試用較小的圖片，或減少留白。"
+}

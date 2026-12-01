@@ -1,0 +1,4 @@
+{
+  "name": "Trim Transparent Edges",
+  "description": "Crop transparent space from PNG or WebP logos, icons, and stickers. Keep translucent edges, add optional padding, and download a tightly cropped PNG locally."
+}

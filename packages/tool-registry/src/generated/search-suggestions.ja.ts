@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "image",
+    name: "透明な余白をトリミング",
+    slug: "transparent-image-trimmer",
+  },
+  {
     category: "document",
     name: "Typst → PDF 変換",
     slug: "typst-to-pdf-converter",

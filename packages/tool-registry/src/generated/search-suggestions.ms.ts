@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "image",
+    name: "Pangkas Tepi Lutsinar",
+    slug: "transparent-image-trimmer",
+  },
+  {
     category: "document",
     name: "Penukar Typst kepada PDF",
     slug: "typst-to-pdf-converter",

@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Scegli un’immagine",
+  "changeFile": "Sostituisci immagine",
+  "dropHint": "o trascina qui un’immagine",
+  "opening": "Ricerca dei bordi trasparenti…",
+  "loadError": "Impossibile aprire l’immagine. Scegli un file PNG o WebP.",
+  "animated": "Scegli un’immagine statica. I file PNG e WebP animati non sono supportati.",
+  "empty": "L’immagine è completamente trasparente. Non c’è contenuto visibile da ritagliare.",
+  "tight": "L’immagine non presenta bordi completamente trasparenti da ritagliare.",
+  "original": "Originale",
+  "trimmed": "Ritagliata",
+  "padding": "Margine trasparente (px)",
+  "paddingHint": "Aggiungi lo stesso margine su tutti e quattro i lati.",
+  "download": "Scarica PNG",
+  "exporting": "Preparazione del PNG…",
+  "exportError": "Impossibile esportare il PNG. Prova con un’immagine più piccola o riduci il margine."
+}

@@ -6,6 +6,7 @@
   "exports": {
     ".": "./src/session.ts",
     "./types": "./src/types.ts",
+    "./detect": "./src/core/detect.ts",
     "./failure": "./src/core/failure.ts",
     "./png": "./src/png.ts",
     "./browser-canvas": "./src/browser-canvas.ts",

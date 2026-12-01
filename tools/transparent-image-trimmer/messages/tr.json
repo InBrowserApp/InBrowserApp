@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Görsel seç",
+  "changeFile": "Görseli değiştir",
+  "dropHint": "veya görseli buraya bırakın",
+  "opening": "Saydam kenarlar bulunuyor…",
+  "loadError": "Görsel açılamadı. PNG veya WebP dosyası seçin.",
+  "animated": "Durağan bir görsel seçin. Animasyonlu PNG ve WebP desteklenmez.",
+  "empty": "Bu görsel tamamen saydam. Kırpılacak görünür içerik yok.",
+  "tight": "Görselin çevresinde tamamen saydam kenar boşluğu yok.",
+  "original": "Özgün görsel",
+  "trimmed": "Kırpılmış görsel",
+  "padding": "Saydam kenar boşluğu (px)",
+  "paddingHint": "Dört kenara da eşit boşluk ekleyin.",
+  "download": "PNG indir",
+  "exporting": "PNG hazırlanıyor…",
+  "exportError": "PNG dışa aktarılamadı. Daha küçük bir görsel veya daha dar kenar boşluğu deneyin."
+}

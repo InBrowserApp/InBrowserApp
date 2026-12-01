@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "image",
+    name: "Cắt viền trong suốt",
+    slug: "transparent-image-trimmer",
+  },
+  {
     category: "document",
     name: "Trình chuyển đổi Typst sang PDF",
     slug: "typst-to-pdf-converter",

@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "image",
+    name: "투명 여백 자동 자르기",
+    slug: "transparent-image-trimmer",
+  },
+  {
     category: "document",
     name: "Typst PDF 변환기",
     slug: "typst-to-pdf-converter",

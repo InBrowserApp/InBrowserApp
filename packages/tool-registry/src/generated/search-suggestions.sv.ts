@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "image",
+    name: "Beskär genomskinliga kanter",
+    slug: "transparent-image-trimmer",
+  },
+  {
     category: "document",
     name: "Konverterare från Typst till PDF",
     slug: "typst-to-pdf-converter",

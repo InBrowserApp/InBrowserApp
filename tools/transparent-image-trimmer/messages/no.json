@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Velg et bilde",
+  "changeFile": "Bytt bilde",
+  "dropHint": "eller slipp et bilde her",
+  "opening": "Ser etter gjennomsiktige kanter…",
+  "loadError": "Kunne ikke åpne bildet. Velg en PNG- eller WebP-fil.",
+  "animated": "Filen er animert. Velg et stillbilde i PNG- eller WebP-format.",
+  "empty": "Bildet er helt gjennomsiktig. Det er ikke noe synlig innhold å beskjære.",
+  "tight": "Bildet har ingen helt gjennomsiktige kanter å beskjære.",
+  "original": "Original",
+  "trimmed": "Beskåret",
+  "padding": "Gjennomsiktig marg (px)",
+  "paddingHint": "Legg til like mye plass på alle fire sider.",
+  "download": "Last ned PNG",
+  "exporting": "Klargjør PNG…",
+  "exportError": "Kunne ikke lagre PNG-filen. Prøv et mindre bilde eller en smalere marg."
+}

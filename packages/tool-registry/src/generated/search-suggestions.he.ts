@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "image",
+    name: "חיתוך שוליים שקופים",
+    slug: "transparent-image-trimmer",
+  },
+  {
     category: "document",
     name: "ממיר Typst ל-PDF",
     slug: "typst-to-pdf-converter",
