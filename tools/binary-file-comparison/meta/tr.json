@@ -1,0 +1,4 @@
+{
+  "name": "İkili Dosya Karşılaştırma",
+  "description": "İki dosyayı bayt bayt karşılaştırın. İçeriklerinin eşleşip eşleşmediğini görün, ilk farklı uzaklığı bulun ve değişen baytları onaltılık biçimde inceleyin."
+}

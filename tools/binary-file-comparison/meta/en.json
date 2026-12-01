@@ -1,0 +1,4 @@
+{
+  "name": "Binary File Comparison",
+  "description": "Compare two files byte by byte. See whether their contents match, find the first differing offset, and inspect changed bytes in hexadecimal."
+}

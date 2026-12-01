@@ -1,0 +1,22 @@
+{
+  "firstFile": "Eerste bestand",
+  "secondFile": "Tweede bestand",
+  "chooseFirst": "Eerste bestand kiezen",
+  "chooseSecond": "Tweede bestand kiezen",
+  "replaceFirst": "Eerste bestand vervangen",
+  "replaceSecond": "Tweede bestand vervangen",
+  "dropHint": "of zet het hier neer",
+  "anyType": "Elk bestandstype",
+  "compare": "Bestanden vergelijken",
+  "comparing": "Bestanden vergelijken…",
+  "cancel": "Annuleren",
+  "error": "De bestanden konden niet worden gelezen. Selecteer ze opnieuw.",
+  "identical": "Bestanden zijn identiek",
+  "different": "Bestanden verschillen",
+  "differingBytes": "Afwijkende byteposities",
+  "firstOffset": "Eerste afwijkende offset",
+  "differences": "Byteverschillen",
+  "firstDifferences": "Eerste {count} verschillen",
+  "offset": "Offset",
+  "pastEnd": "Einde van bestand"
+}

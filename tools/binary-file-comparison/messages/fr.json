@@ -1,0 +1,22 @@
+{
+  "firstFile": "Premier fichier",
+  "secondFile": "Second fichier",
+  "chooseFirst": "Choisir le premier fichier",
+  "chooseSecond": "Choisir le second fichier",
+  "replaceFirst": "Remplacer le premier fichier",
+  "replaceSecond": "Remplacer le second fichier",
+  "dropHint": "ou déposez-le ici",
+  "anyType": "Tout type de fichier",
+  "compare": "Comparer les fichiers",
+  "comparing": "Comparaison des fichiers…",
+  "cancel": "Annuler",
+  "error": "Impossible de lire les fichiers. Essayez de les sélectionner à nouveau.",
+  "identical": "Les fichiers sont identiques",
+  "different": "Les fichiers diffèrent",
+  "differingBytes": "Positions d’octets différentes",
+  "firstOffset": "Premier décalage différent",
+  "differences": "Différences d’octets",
+  "firstDifferences": "{count} premières différences",
+  "offset": "Décalage",
+  "pastEnd": "Fin de fichier"
+}

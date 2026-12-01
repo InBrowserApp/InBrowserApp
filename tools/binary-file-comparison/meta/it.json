@@ -1,0 +1,4 @@
+{
+  "name": "Confronto di file binari",
+  "description": "Confronta due file byte per byte. Verifica se i contenuti coincidono, trova il primo offset diverso ed esamina i byte modificati in esadecimale."
+}

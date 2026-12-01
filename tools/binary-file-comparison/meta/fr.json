@@ -1,0 +1,4 @@
+{
+  "name": "Comparaison de fichiers binaires",
+  "description": "Comparez deux fichiers octet par octet. Vérifiez si leur contenu correspond, trouvez le premier décalage différent et examinez les octets en hexadécimal."
+}

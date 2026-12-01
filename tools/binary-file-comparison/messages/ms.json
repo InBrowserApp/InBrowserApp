@@ -1,0 +1,22 @@
+{
+  "firstFile": "Fail pertama",
+  "secondFile": "Fail kedua",
+  "chooseFirst": "Pilih fail pertama",
+  "chooseSecond": "Pilih fail kedua",
+  "replaceFirst": "Ganti fail pertama",
+  "replaceSecond": "Ganti fail kedua",
+  "dropHint": "atau lepaskan fail di sini",
+  "anyType": "Semua jenis fail",
+  "compare": "Bandingkan fail",
+  "comparing": "Membandingkan fail…",
+  "cancel": "Batal",
+  "error": "Fail tidak dapat dibaca. Cuba pilih semula.",
+  "identical": "Fail adalah sama",
+  "different": "Fail berbeza",
+  "differingBytes": "Kedudukan bait yang berbeza",
+  "firstOffset": "Ofset pertama yang berbeza",
+  "differences": "Perbezaan bait",
+  "firstDifferences": "{count} perbezaan pertama",
+  "offset": "Ofset",
+  "pastEnd": "Akhir fail"
+}

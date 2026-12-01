@@ -1,0 +1,4 @@
+{
+  "name": "Porównywanie plików binarnych",
+  "description": "Porównaj dwa pliki bajt po bajcie. Sprawdź zgodność zawartości, znajdź pierwsze różniące się przesunięcie i obejrzyj zmienione bajty szesnastkowo."
+}

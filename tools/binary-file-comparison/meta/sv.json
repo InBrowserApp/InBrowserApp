@@ -1,0 +1,4 @@
+{
+  "name": "Jämför binära filer",
+  "description": "Jämför två filer byte för byte. Se om innehållet matchar, hitta den första avvikande positionen och granska ändrade byte hexadecimalt."
+}

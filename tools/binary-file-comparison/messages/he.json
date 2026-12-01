@@ -1,0 +1,22 @@
+{
+  "firstFile": "הקובץ הראשון",
+  "secondFile": "הקובץ השני",
+  "chooseFirst": "בחירת הקובץ הראשון",
+  "chooseSecond": "בחירת הקובץ השני",
+  "replaceFirst": "החלפת הקובץ הראשון",
+  "replaceSecond": "החלפת הקובץ השני",
+  "dropHint": "או גרירה לכאן",
+  "anyType": "כל סוגי הקבצים",
+  "compare": "השוואת קבצים",
+  "comparing": "הקבצים מושווים…",
+  "cancel": "ביטול",
+  "error": "לא ניתן לקרוא את הקבצים. כדאי לבחור אותם מחדש.",
+  "identical": "הקבצים זהים",
+  "different": "הקבצים שונים",
+  "differingBytes": "מיקומי בתים שונים",
+  "firstOffset": "ההיסט הראשון שבו יש הבדל",
+  "differences": "הבדלים בין בתים",
+  "firstDifferences": "{count} ההבדלים הראשונים",
+  "offset": "היסט",
+  "pastEnd": "סוף הקובץ"
+}

@@ -1,0 +1,22 @@
+{
+  "firstFile": "Berkas pertama",
+  "secondFile": "Berkas kedua",
+  "chooseFirst": "Pilih berkas pertama",
+  "chooseSecond": "Pilih berkas kedua",
+  "replaceFirst": "Ganti berkas pertama",
+  "replaceSecond": "Ganti berkas kedua",
+  "dropHint": "atau letakkan di sini",
+  "anyType": "Semua jenis berkas",
+  "compare": "Bandingkan berkas",
+  "comparing": "Membandingkan berkas…",
+  "cancel": "Batal",
+  "error": "Berkas tidak dapat dibaca. Coba pilih lagi.",
+  "identical": "Berkas identik",
+  "different": "Berkas berbeda",
+  "differingBytes": "Posisi byte yang berbeda",
+  "firstOffset": "Offset pertama yang berbeda",
+  "differences": "Perbedaan byte",
+  "firstDifferences": "{count} perbedaan pertama",
+  "offset": "Offset",
+  "pastEnd": "Akhir berkas"
+}

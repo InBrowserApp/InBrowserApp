@@ -288,6 +288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bill-splitter",
   },
   {
+    category: "developer",
+    name: "バイナリファイル比較",
+    slug: "binary-file-comparison",
+  },
+  {
     category: "json",
     name: "バイナリ Plist ↔ JSON 変換ツール",
     slug: "binary-plist-json-converter",

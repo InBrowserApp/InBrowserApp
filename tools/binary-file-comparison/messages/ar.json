@@ -1,0 +1,22 @@
+{
+  "firstFile": "الملف الأول",
+  "secondFile": "الملف الثاني",
+  "chooseFirst": "اختيار الملف الأول",
+  "chooseSecond": "اختيار الملف الثاني",
+  "replaceFirst": "استبدال الملف الأول",
+  "replaceSecond": "استبدال الملف الثاني",
+  "dropHint": "أو أفلته هنا",
+  "anyType": "أي نوع ملف",
+  "compare": "مقارنة الملفات",
+  "comparing": "جارٍ مقارنة الملفات…",
+  "cancel": "إلغاء",
+  "error": "تعذرت قراءة الملفات. حاول اختيارها مجددًا.",
+  "identical": "الملفان متطابقان",
+  "different": "الملفان مختلفان",
+  "differingBytes": "مواضع البايتات المختلفة",
+  "firstOffset": "أول إزاحة مختلفة",
+  "differences": "اختلافات البايتات",
+  "firstDifferences": "أول {count} من الاختلافات",
+  "offset": "الإزاحة",
+  "pastEnd": "نهاية الملف"
+}

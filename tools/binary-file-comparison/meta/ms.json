@@ -1,0 +1,4 @@
+{
+  "name": "Perbandingan Fail Binari",
+  "description": "Bandingkan dua fail bait demi bait. Lihat sama ada kandungannya sepadan, cari ofset pertama yang berbeza dan periksa bait yang berubah dalam perenambelasan."
+}

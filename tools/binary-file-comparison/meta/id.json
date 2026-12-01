@@ -1,0 +1,4 @@
+{
+  "name": "Perbandingan Berkas Biner",
+  "description": "Bandingkan dua berkas byte demi byte. Lihat apakah isinya cocok, temukan offset pertama yang berbeda, dan periksa byte yang berubah dalam heksadesimal."
+}
