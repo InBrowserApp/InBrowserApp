@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "सकल लाभ मार्जिन और मार्कअप कैलकुलेटर",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "गिटार कॉर्ड चार्ट",
     slug: "guitar-chord-finder",

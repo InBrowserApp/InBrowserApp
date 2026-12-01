@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Calcolatore di margine lordo e ricarico",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Dizionario degli accordi per chitarra",
     slug: "guitar-chord-finder",

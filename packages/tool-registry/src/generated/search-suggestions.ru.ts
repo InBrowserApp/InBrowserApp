@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Калькулятор валовой маржи и наценки",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Гитарные аккорды и аппликатуры",
     slug: "guitar-chord-finder",

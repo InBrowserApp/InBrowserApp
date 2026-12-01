@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Kalkulator Margin Laba Kotor dan Markup",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Pencari Kunci Gitar",
     slug: "guitar-chord-finder",

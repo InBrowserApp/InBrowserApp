@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Kalkulator marży brutto i narzutu",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Wyszukiwarka akordów gitarowych",
     slug: "guitar-chord-finder",

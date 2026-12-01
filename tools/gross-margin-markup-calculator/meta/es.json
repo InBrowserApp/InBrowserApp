@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de margen bruto y recargo sobre coste",
+  "description": "Calcula el beneficio bruto, el margen y el recargo sobre coste a partir del coste unitario y el precio de venta. Obtén el precio mínimo para alcanzar tu margen o recargo objetivo."
+}

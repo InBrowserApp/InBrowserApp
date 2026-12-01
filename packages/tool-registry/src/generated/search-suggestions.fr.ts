@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Calculateur de taux de marque et de taux de marge",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Dictionnaire d’accords de guitare",
     slug: "guitar-chord-finder",

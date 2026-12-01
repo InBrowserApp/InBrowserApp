@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Brüt Kâr Marjı ve Markup Hesaplayıcı",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Gitar Akorları ve Basışları",
     slug: "guitar-chord-finder",

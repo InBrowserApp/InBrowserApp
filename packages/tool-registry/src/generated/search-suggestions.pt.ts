@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Calculadora de margem bruta e markup",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Dicionário de acordes de violão e guitarra",
     slug: "guitar-chord-finder",

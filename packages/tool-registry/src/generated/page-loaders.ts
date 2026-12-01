@@ -246,6 +246,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gpx-track-trimmer": () => import("@tool/gpx-track-trimmer/page"),
   "gpx-viewer": () => import("@tool/gpx-viewer/page"),
   "graphviz-dot-previewer": () => import("@tool/graphviz-dot-previewer/page"),
+  "gross-margin-markup-calculator": () =>
+    import("@tool/gross-margin-markup-calculator/page"),
   "guitar-chord-finder": () => import("@tool/guitar-chord-finder/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),
   "har-sanitizer": () => import("@tool/har-sanitizer/page"),

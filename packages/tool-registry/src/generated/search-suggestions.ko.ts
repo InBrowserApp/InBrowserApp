@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "마진율·마크업 계산기",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "기타 코드 운지법 찾기",
     slug: "guitar-chord-finder",

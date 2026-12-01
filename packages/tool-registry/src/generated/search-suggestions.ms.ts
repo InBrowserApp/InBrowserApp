@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Kalkulator Margin Untung Kasar dan Tokokan",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Carian Kord Gitar",
     slug: "guitar-chord-finder",

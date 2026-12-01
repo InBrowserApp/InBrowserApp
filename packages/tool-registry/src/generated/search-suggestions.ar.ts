@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "حاسبة هامش الربح الإجمالي ونسبة الزيادة على التكلفة",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "البحث عن كوردات الغيتار",
     slug: "guitar-chord-finder",

@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Tính biên lợi nhuận gộp và tỷ lệ cộng giá",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Tra cứu hợp âm guitar",
     slug: "guitar-chord-finder",

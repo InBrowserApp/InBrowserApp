@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "מחשבון שיעור רווח גולמי ותוספת על העלות",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "חיפוש אקורדים לגיטרה",
     slug: "guitar-chord-finder",

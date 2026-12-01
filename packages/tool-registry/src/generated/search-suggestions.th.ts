@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "คำนวณอัตรากำไรขั้นต้นและมาร์กอัป",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "ค้นหาคอร์ดกีตาร์",
     slug: "guitar-chord-finder",

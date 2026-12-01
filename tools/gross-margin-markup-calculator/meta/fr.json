@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de taux de marque et de taux de marge",
+  "description": "Calculez la marge brute, le taux de marque et le taux de marge à partir du coût unitaire et du prix de vente. Trouvez le prix de vente minimum pour atteindre le taux visé."
+}

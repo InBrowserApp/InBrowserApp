@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Brutomarge en opslag berekenen",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Gitaarakkoorden zoeken",
     slug: "guitar-chord-finder",

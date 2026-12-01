@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest"
 
-import { parseNumber } from "./parse"
+import { parseDecimalText, parseNumber } from "./parse"
 
 describe("parseNumber", () => {
   test("treats blank input as empty", () => {
@@ -101,6 +101,19 @@ describe("parseNumber", () => {
     expect(parseNumber("5e-324", "en")).toEqual({
       kind: "valid",
       value: Number.MIN_VALUE,
+    })
+  })
+})
+
+describe("parseDecimalText", () => {
+  test("normalizes localized syntax without losing precision", () => {
+    expect(parseDecimalText("1.000.000.000.000.000,07", "de")).toEqual({
+      kind: "valid",
+      value: "1000000000000000.07",
+    })
+    expect(parseDecimalText("؜-١٫٥e٣", "ar")).toEqual({
+      kind: "valid",
+      value: "-1.5e3",
     })
   })
 })

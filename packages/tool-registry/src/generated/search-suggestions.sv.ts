@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Räkna ut bruttomarginal och pålägg",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Gitarrackord med greppdiagram",
     slug: "guitar-chord-finder",

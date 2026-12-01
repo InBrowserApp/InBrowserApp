@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "misc",
+    name: "Calculadora de margen bruto y recargo sobre coste",
+    slug: "gross-margin-markup-calculator",
+  },
+  {
     category: "music",
     name: "Buscador de acordes de guitarra",
     slug: "guitar-chord-finder",
