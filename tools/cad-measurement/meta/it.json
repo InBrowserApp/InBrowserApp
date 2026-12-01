@@ -1,0 +1,4 @@
+{
+  "name": "Misurazione CAD 2D",
+  "description": "Misura distanze, aree e perimetri in un disegno DWG o DXF. Seleziona punti nell’anteprima 2D, agganciali ai vertici vicini e leggi il risultato nelle unità del disegno o in un’unità standard."
+}

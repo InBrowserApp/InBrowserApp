@@ -100,11 +100,14 @@ export async function readVectorDrawing(
   file: File,
   fonts: string[] = []
 ): Promise<VectorDrawing> {
-  const {
-    layers: sourceLayers,
-    readPrimitives,
-    millimetersPerUnit,
-  } = await readDrawingGeometry(file, fonts)
+  return vectorDrawing(await readDrawingGeometry(file, fonts))
+}
+
+export function vectorDrawing({
+  layers: sourceLayers,
+  readPrimitives,
+  millimetersPerUnit,
+}: Awaited<ReturnType<typeof readDrawingGeometry>>): VectorDrawing {
   const layers = new Map(
     sourceLayers.map((layer) => [
       layer.name,

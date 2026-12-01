@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "2D CAD माप",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "CAJ से PDF कन्वर्टर",
     slug: "caj-to-pdf-converter",

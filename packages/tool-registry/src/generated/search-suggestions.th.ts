@@ -368,6 +368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "business-days-calculator",
   },
   {
+    category: "3d-cad",
+    name: "วัดแบบเขียน CAD 2 มิติ",
+    slug: "cad-measurement",
+  },
+  {
     category: "document",
     name: "โปรแกรมแปลง CAJ เป็น PDF",
     slug: "caj-to-pdf-converter",

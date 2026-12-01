@@ -56,14 +56,20 @@ export function exportSvg(
   const unit = drawing.millimetersPerUnit ? "mm" : ""
   const w = width + margin * 2
   const h = height + margin * 2
-  const viewBox = [bounds.x1 - margin, -bounds.y2 - margin, w, h].join(" ")
-  const start = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox}" width="${w * scale}${unit}" height="${h * scale}${unit}">\n`
+  const viewBox: [number, number, number, number] = [
+    bounds.x1 - margin,
+    -bounds.y2 - margin,
+    w,
+    h,
+  ]
+  const start = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox.join(" ")}" width="${w * scale}${unit}" height="${h * scale}${unit}">\n`
   const groups = layers.map(
     ({ name, content }) =>
       `<g data-layer="${escapeAttribute(name)}">\n${content}\n</g>\n`
   )
   return {
     svg: new Blob([start, ...groups, "</svg>\n"], { type: "image/svg+xml" }),
+    viewBox,
     viewBoxWidth: w,
     viewBoxHeight: h,
     width: width * scale,

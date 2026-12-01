@@ -1,0 +1,4 @@
+{
+  "name": "2D CAD Measurement",
+  "description": "Measure distance, area, and perimeter in a DWG or DXF drawing. Pick points on the 2D preview, snap to nearby vertices, and read the result in drawing units or a standard unit."
+}

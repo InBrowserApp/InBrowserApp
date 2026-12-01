@@ -1,0 +1,4 @@
+{
+  "name": "Mesure CAO 2D",
+  "description": "Mesurez des distances, des surfaces et des périmètres dans un dessin DWG ou DXF. Placez des points dans l’aperçu 2D, accrochez-les aux sommets proches et lisez le résultat en unités du dessin ou dans une unité standard."
+}
