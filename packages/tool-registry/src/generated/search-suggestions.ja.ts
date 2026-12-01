@@ -969,6 +969,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoJSON の一括再投影",
+    slug: "geojson-reprojector",
+  },
+  {
+    category: "geo",
     name: "GeoJSONジオメトリの簡素化",
     slug: "geojson-simplifier",
   },

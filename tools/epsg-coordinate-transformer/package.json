@@ -10,7 +10,8 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "proj4": "catalog:"
+    "proj4": "catalog:",
+    "@workspace/geospatial": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",

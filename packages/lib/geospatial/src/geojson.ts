@@ -134,3 +134,42 @@ export {
   parseWgs84GeoJson,
   positionsOf,
 }
+
+export function polygonSignedArea(points: readonly Position[]) {
+  const [lon, lat] = points[0] ?? [0, 0]
+  let area = 0
+  for (let i = 2; i < points.length; i++) {
+    const [x, y] = points[i - 1]!
+    const [nextX, nextY] = points[i]!
+    area += (x! - lon!) * (nextY! - lat!) - (nextX! - lon!) * (y! - lat!)
+  }
+  return area
+}
+
+function orientRings(rings: Position[][]) {
+  return rings.map((ring, index) => {
+    const area = polygonSignedArea(ring)
+    const wrongDirection = index === 0 ? area < 0 : area > 0
+    return wrongDirection ? [...ring].reverse() : ring
+  })
+}
+
+export function orientPolygonGeometry(
+  geometry: Geometry | null
+): Geometry | null {
+  switch (geometry?.type) {
+    case "Polygon":
+      return { ...geometry, coordinates: orientRings(geometry.coordinates) }
+    case "MultiPolygon":
+      return { ...geometry, coordinates: geometry.coordinates.map(orientRings) }
+    case "GeometryCollection":
+      return {
+        ...geometry,
+        geometries: geometry.geometries.map((part) =>
+          orientPolygonGeometry(part)!
+        ),
+      }
+    default:
+      return geometry
+  }
+}

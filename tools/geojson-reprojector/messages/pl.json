@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Otwórz pliki GeoJSON",
+  "changeFile": "Zmień pliki",
+  "dropHint": "lub przeciągnij je tutaj",
+  "privacy": "Twoje pliki pozostają w przeglądarce.",
+  "example": "Wypróbuj przykładowe pliki",
+  "batch": "Zestaw plików GeoJSON",
+  "source": "Źródłowy układ współrzędnych",
+  "sourcePlaceholder": "Użyj układu z pliku lub WGS 84",
+  "sourceHint": "Pozostaw puste, aby użyć układu współrzędnych zapisanego w każdym pliku. Jeśli go brak, użyty zostanie WGS 84.",
+  "target": "Docelowy układ współrzędnych",
+  "targetHint": "Wpisz obsługiwany kod EPSG, ciąg PROJ lub definicję WKT.",
+  "reproject": "Przelicz współrzędne",
+  "working": "Przeliczanie współrzędnych…",
+  "results": "Wyniki",
+  "download": "Pobierz GeoJSON",
+  "zip": "Pobierz ZIP",
+  "invalidFile": "Wybierz prawidłowy plik GeoJSON.",
+  "sourceError": "Nie udało się odczytać układu źródłowego. Wpisz obsługiwany układ współrzędnych w polu Źródłowy układ współrzędnych.",
+  "targetError": "Wpisz obsługiwany docelowy układ współrzędnych.",
+  "conversionError": "Nie udało się przeliczyć niektórych współrzędnych. Sprawdź układ źródłowy i docelowy.",
+  "batchError": "Nie udało się przetworzyć zestawu plików. Spróbuj ponownie."
+}

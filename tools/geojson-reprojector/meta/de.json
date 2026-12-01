@@ -1,0 +1,4 @@
+{
+  "name": "Mehrere GeoJSON-Dateien reprojizieren",
+  "description": "Reprojiziere mehrere GeoJSON-Dateien im Browser. Wähle Quell- und Zielkoordinatensystem und lade die Ergebnisse einzeln oder als ZIP herunter."
+}

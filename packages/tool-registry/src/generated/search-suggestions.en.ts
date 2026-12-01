@@ -969,6 +969,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Batch GeoJSON Reprojection",
+    slug: "geojson-reprojector",
+  },
+  {
+    category: "geo",
     name: "GeoJSON Simplifier",
     slug: "geojson-simplifier",
   },

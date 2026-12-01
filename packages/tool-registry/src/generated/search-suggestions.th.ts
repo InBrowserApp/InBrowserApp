@@ -969,6 +969,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "แปลงระบบพิกัด GeoJSON แบบกลุ่ม",
+    slug: "geojson-reprojector",
+  },
+  {
+    category: "geo",
     name: "ลดความซับซ้อน GeoJSON",
     slug: "geojson-simplifier",
   },

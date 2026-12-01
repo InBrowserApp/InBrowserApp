@@ -1,0 +1,4 @@
+{
+  "name": "Riproiezione in batch di GeoJSON",
+  "description": "Riproietta più file GeoJSON nel browser. Scegli i sistemi di riferimento di origine e di destinazione, poi scarica i risultati singolarmente o in un unico ZIP."
+}

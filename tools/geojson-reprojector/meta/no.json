@@ -1,0 +1,4 @@
+{
+  "name": "Reprojiser flere GeoJSON-filer",
+  "description": "Reprojiser flere GeoJSON-filer i nettleseren. Velg koordinatsystem for inndata og resultat, og last ned resultatene enkeltvis eller som én ZIP-fil."
+}

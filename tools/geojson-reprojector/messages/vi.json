@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Mở các tệp GeoJSON",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả tệp vào đây",
+  "privacy": "Các tệp của bạn không rời khỏi trình duyệt.",
+  "example": "Dùng thử lô ví dụ",
+  "batch": "Lô GeoJSON",
+  "source": "Hệ tọa độ nguồn",
+  "sourcePlaceholder": "Dùng hệ tọa độ của tệp hoặc WGS 84",
+  "sourceHint": "Để trống để đọc hệ tọa độ của từng tệp. Tệp không khai báo sẽ dùng WGS 84.",
+  "target": "Hệ tọa độ đích",
+  "targetHint": "Nhập mã EPSG, chuỗi PROJ hoặc định nghĩa WKT được hỗ trợ.",
+  "reproject": "Chuyển hệ tọa độ các tệp",
+  "working": "Đang chuyển hệ tọa độ…",
+  "results": "Kết quả",
+  "download": "Tải GeoJSON",
+  "zip": "Tải ZIP",
+  "invalidFile": "Hãy chọn tệp GeoJSON hợp lệ.",
+  "sourceError": "Không thể đọc hệ tọa độ nguồn. Hãy nhập hệ được hỗ trợ vào ô Hệ tọa độ nguồn.",
+  "targetError": "Hãy nhập hệ tọa độ đích được hỗ trợ.",
+  "conversionError": "Không thể chuyển đổi một số tọa độ. Hãy kiểm tra hệ tọa độ nguồn và đích.",
+  "batchError": "Không thể xử lý lô tệp. Hãy thử lại."
+}

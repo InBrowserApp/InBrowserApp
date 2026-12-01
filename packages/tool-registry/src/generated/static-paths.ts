@@ -17758,6 +17758,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "geojson-reprojector",
+    language: "ar",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "de",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "en",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "es",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "fr",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "he",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "hi",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "id",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "it",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "ja",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "ko",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "ms",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "nl",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "no",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "pl",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "pt",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "ru",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "sv",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "th",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "tr",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "vi",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "zh-CN",
+  },
+  {
+    slug: "geojson-reprojector",
+    language: "zh-TW",
+  },
+  {
     slug: "geojson-simplifier",
     language: "ar",
   },

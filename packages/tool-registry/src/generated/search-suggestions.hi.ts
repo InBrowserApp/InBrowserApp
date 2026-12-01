@@ -969,6 +969,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoJSON फ़ाइलों का प्रक्षेपण एक साथ बदलें",
+    slug: "geojson-reprojector",
+  },
+  {
+    category: "geo",
     name: "GeoJSON की आकृतियाँ सरल करें",
     slug: "geojson-simplifier",
   },

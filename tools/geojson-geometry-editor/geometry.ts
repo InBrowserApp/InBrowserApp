@@ -1,4 +1,9 @@
-import { featuresOf, parseWgs84GeoJson } from "@workspace/geospatial/geojson"
+import {
+  featuresOf,
+  orientPolygonGeometry,
+  parseWgs84GeoJson,
+  polygonSignedArea,
+} from "@workspace/geospatial/geojson"
 import type { FeatureCollection, Geometry, Position } from "geojson"
 
 export type Collection = FeatureCollection<Geometry | null>
@@ -142,53 +147,18 @@ export function midpoint(start: Position, end: Position): Position {
   })
 }
 
-function signedArea(points: Position[]) {
-  const [lon, lat] = points[0] ?? [0, 0]
-  let area = 0
-  for (let i = 2; i < points.length; i++) {
-    const [x, y] = points[i - 1]!
-    const [nextX, nextY] = points[i]!
-    area += (x! - lon!) * (nextY! - lat!) - (nextX! - lon!) * (y! - lat!)
-  }
-  return area
-}
-
 export function canFinishDrawing(type: DrawType, points: Position[]) {
   return (
     new Set(points.map((point) => point.join(","))).size >=
       minimumPoints[type] &&
-    (type !== "polygon" || signedArea(points) !== 0)
+    (type !== "polygon" || polygonSignedArea(points) !== 0)
   )
-}
-
-function orientRings(rings: Position[][]) {
-  return rings.map((ring, index) => {
-    const area = signedArea(ring)
-    const wrongDirection = index === 0 ? area < 0 : area > 0
-    return wrongDirection ? [...ring].reverse() : ring
-  })
-}
-
-function orientGeometry(geometry: Geometry | null): Geometry | null {
-  switch (geometry?.type) {
-    case "Polygon":
-      return { ...geometry, coordinates: orientRings(geometry.coordinates) }
-    case "MultiPolygon":
-      return { ...geometry, coordinates: geometry.coordinates.map(orientRings) }
-    case "GeometryCollection":
-      return {
-        ...geometry,
-        geometries: geometry.geometries.map((part) => orientGeometry(part)!),
-      }
-    default:
-      return geometry
-  }
 }
 
 export function writeCollection(collection: Collection) {
   const features = collection.features.map((feature) => ({
     ...feature,
-    geometry: orientGeometry(feature.geometry),
+    geometry: orientPolygonGeometry(feature.geometry),
   }))
   return JSON.stringify({ ...collection, features }, null, 2) + "\n"
 }

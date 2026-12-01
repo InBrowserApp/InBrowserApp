@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Apri file GeoJSON",
+  "changeFile": "Cambia file",
+  "dropHint": "oppure trascinali qui",
+  "privacy": "I file rimangono nel browser.",
+  "example": "Prova un batch di esempio",
+  "batch": "File GeoJSON del batch",
+  "source": "SR di origine",
+  "sourcePlaceholder": "Usa l’SR del file o WGS 84",
+  "sourceHint": "Lascia vuoto per usare l’SR dichiarato in ciascun file. Se manca, viene usato WGS 84.",
+  "target": "SR di destinazione",
+  "targetHint": "Inserisci un codice EPSG, una stringa PROJ o una definizione WKT supportati.",
+  "reproject": "Riproietta file",
+  "working": "Riproiezione dei file…",
+  "results": "Risultati",
+  "download": "Scarica GeoJSON",
+  "zip": "Scarica ZIP",
+  "invalidFile": "Scegli un file GeoJSON valido.",
+  "sourceError": "Impossibile leggere l’SR di origine. Inserisci un sistema supportato nel campo SR di origine.",
+  "targetError": "Inserisci un SR di destinazione supportato.",
+  "conversionError": "Impossibile trasformare alcune coordinate. Verifica gli SR di origine e di destinazione.",
+  "batchError": "Impossibile elaborare il batch. Riprova."
+}

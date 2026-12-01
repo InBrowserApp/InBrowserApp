@@ -969,6 +969,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "המרת היטל של קובצי GeoJSON באצווה",
+    slug: "geojson-reprojector",
+  },
+  {
+    category: "geo",
     name: "פישוט גאומטריה של GeoJSON",
     slug: "geojson-simplifier",
   },

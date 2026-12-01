@@ -24827,6 +24827,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "geojson-reprojector",
+    category: "geo",
+    secondaryCategories: ["json"],
+    icon: "globe",
+    tags: [
+      "geojson",
+      "reproject",
+      "projection",
+      "crs",
+      "epsg",
+      "coordinate system",
+      "gis",
+      "batch",
+    ],
+    locales: {
+      ar: {
+        name: "إعادة إسقاط ملفات GeoJSON دفعةً واحدة",
+        description:
+          "أعِد إسقاط عدة ملفات GeoJSON في متصفحك. حدّد نظامَي الإسناد الإحداثي للمصدر والوجهة، ثم نزّل النتائج منفردة أو في أرشيف ZIP واحد.",
+      },
+      de: {
+        name: "Mehrere GeoJSON-Dateien reprojizieren",
+        description:
+          "Reprojiziere mehrere GeoJSON-Dateien im Browser. Wähle Quell- und Zielkoordinatensystem und lade die Ergebnisse einzeln oder als ZIP herunter.",
+      },
+      en: {
+        name: "Batch GeoJSON Reprojection",
+        description:
+          "Reproject multiple GeoJSON files in your browser. Choose source and target coordinate systems, then download individual results or one ZIP.",
+      },
+      es: {
+        name: "Reproyección de GeoJSON por lotes",
+        description:
+          "Reproyecta varios archivos GeoJSON en el navegador. Elige los sistemas de referencia de origen y destino y descarga cada resultado por separado o todos en un ZIP.",
+      },
+      fr: {
+        name: "Reprojection GeoJSON par lot",
+        description:
+          "Reprojetez plusieurs fichiers GeoJSON dans votre navigateur. Choisissez les systèmes de coordonnées source et cible, puis téléchargez les résultats séparément ou dans une archive ZIP.",
+      },
+      he: {
+        name: "המרת היטל של קובצי GeoJSON באצווה",
+        description:
+          "המירו את ההיטל של כמה קובצי GeoJSON בדפדפן. בחרו מערכות קואורדינטות למקור וליעד, והורידו תוצאות בודדות או קובץ ZIP אחד.",
+      },
+      hi: {
+        name: "GeoJSON फ़ाइलों का प्रक्षेपण एक साथ बदलें",
+        description:
+          "ब्राउज़र में कई GeoJSON फ़ाइलों की निर्देशांक प्रणाली एक साथ बदलें। स्रोत और लक्ष्य निर्देशांक प्रणालियाँ चुनें, फिर नतीजे अलग-अलग या एक ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Proyeksi Ulang GeoJSON Secara Massal",
+        description:
+          "Proyeksikan ulang beberapa berkas GeoJSON di browser. Pilih sistem referensi koordinat asal dan tujuan, lalu unduh hasilnya satu per satu atau dalam satu ZIP.",
+      },
+      it: {
+        name: "Riproiezione in batch di GeoJSON",
+        description:
+          "Riproietta più file GeoJSON nel browser. Scegli i sistemi di riferimento di origine e di destinazione, poi scarica i risultati singolarmente o in un unico ZIP.",
+      },
+      ja: {
+        name: "GeoJSON の一括再投影",
+        description:
+          "複数の GeoJSON ファイルをブラウザーで一括再投影します。変換元と変換先の座標参照系を選び、結果を個別に、または 1 つの ZIP にまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "GeoJSON 일괄 재투영",
+        description:
+          "브라우저에서 여러 GeoJSON 파일을 한 번에 재투영하세요. 원본과 대상 좌표계를 지정한 뒤 결과를 개별 파일이나 하나의 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Unjuran Semula GeoJSON secara Berkelompok",
+        description:
+          "Unjur semula berbilang fail GeoJSON dalam pelayar. Pilih sistem koordinat sumber dan sasaran, kemudian muat turun hasil secara berasingan atau sebagai satu ZIP.",
+      },
+      nl: {
+        name: "Meerdere GeoJSON-bestanden herprojecteren",
+        description:
+          "Herprojecteer meerdere GeoJSON-bestanden in je browser. Kies het bron- en doelcoördinatenstelsel en download de resultaten afzonderlijk of als één ZIP.",
+      },
+      no: {
+        name: "Reprojiser flere GeoJSON-filer",
+        description:
+          "Reprojiser flere GeoJSON-filer i nettleseren. Velg koordinatsystem for inndata og resultat, og last ned resultatene enkeltvis eller som én ZIP-fil.",
+      },
+      pl: {
+        name: "Wsadowa reprojekcja GeoJSON",
+        description:
+          "Zmień układ współrzędnych wielu plików GeoJSON w przeglądarce. Wybierz układ źródłowy i docelowy, a potem pobierz wyniki osobno lub w jednym ZIP-ie.",
+      },
+      pt: {
+        name: "Reprojeção de GeoJSON em lote",
+        description:
+          "Reprojete vários arquivos GeoJSON no navegador. Escolha os sistemas de referência de origem e destino e baixe os resultados separadamente ou em um único ZIP.",
+      },
+      ru: {
+        name: "Пакетное перепроецирование GeoJSON",
+        description:
+          "Преобразуйте координаты сразу в нескольких файлах GeoJSON. Выберите исходную и целевую системы координат и скачайте результаты по отдельности или одним ZIP-архивом.",
+      },
+      sv: {
+        name: "Projicera om flera GeoJSON-filer",
+        description:
+          "Projicera om flera GeoJSON-filer i webbläsaren. Välj käll- och målkoordinatsystem och ladda ned resultaten var för sig eller som en ZIP-fil.",
+      },
+      th: {
+        name: "แปลงระบบพิกัด GeoJSON แบบกลุ่ม",
+        description:
+          "แปลงระบบพิกัดไฟล์ GeoJSON หลายไฟล์ในเบราว์เซอร์ เลือกระบบพิกัดต้นทางและปลายทาง แล้วดาวน์โหลดผลลัพธ์แยกไฟล์หรือเป็น ZIP",
+      },
+      tr: {
+        name: "Toplu GeoJSON Projeksiyon Dönüştürücü",
+        description:
+          "Birden fazla GeoJSON dosyasının projeksiyonunu tarayıcıda değiştirin. Kaynak ve hedef koordinat sistemlerini seçip sonuçları tek tek veya bir ZIP dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển hệ tọa độ GeoJSON hàng loạt",
+        description:
+          "Chuyển hệ tọa độ cho nhiều tệp GeoJSON trong trình duyệt. Chọn hệ tọa độ nguồn và đích, rồi tải từng kết quả hoặc một tệp ZIP.",
+      },
+      "zh-CN": {
+        name: "GeoJSON 批量重投影",
+        description:
+          "在浏览器中批量重投影 GeoJSON 文件。选择源和目标坐标参考系统，然后分别下载结果或下载一个 ZIP。",
+      },
+      "zh-TW": {
+        name: "GeoJSON 批次重投影",
+        description:
+          "在瀏覽器中批次重投影 GeoJSON 檔案。選擇來源和目標座標參考系統，再分別下載結果或下載一個 ZIP。",
+      },
+    },
+  },
+  {
     slug: "geojson-simplifier",
     category: "geo",
     secondaryCategories: ["json"],

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "GeoJSON-Dateien öffnen",
+  "changeFile": "Dateien wechseln",
+  "dropHint": "oder hier ablegen",
+  "privacy": "Deine Dateien bleiben in deinem Browser.",
+  "example": "Beispieldateien ausprobieren",
+  "batch": "GeoJSON-Dateien",
+  "source": "Quellkoordinatensystem",
+  "sourcePlaceholder": "Datei-CRS oder WGS 84",
+  "sourceHint": "Lass das Feld leer, um das Koordinatensystem aus jeder Datei zu lesen. Fehlt die Angabe, gilt WGS 84.",
+  "target": "Zielkoordinatensystem",
+  "targetHint": "Gib einen unterstützten EPSG-Code, eine PROJ-Zeichenfolge oder eine WKT-Definition ein.",
+  "reproject": "Dateien reprojizieren",
+  "working": "Dateien werden reprojiziert …",
+  "results": "Ergebnisse",
+  "download": "GeoJSON herunterladen",
+  "zip": "ZIP herunterladen",
+  "invalidFile": "Wähle eine gültige GeoJSON-Datei.",
+  "sourceError": "Das Quellkoordinatensystem konnte nicht gelesen werden. Gib im Feld „Quellkoordinatensystem“ ein unterstütztes System ein.",
+  "targetError": "Gib ein unterstütztes Zielkoordinatensystem ein.",
+  "conversionError": "Einige Koordinaten konnten nicht transformiert werden. Prüfe Quell- und Zielkoordinatensystem.",
+  "batchError": "Die Dateien konnten nicht verarbeitet werden. Versuch es erneut."
+}
