@@ -8,4 +8,4 @@ Compare the original and trimmed previews, including their pixel dimensions. Set
 
 ## Download the trimmed PNG
 
-Select **Download PNG** to save the result with transparency. Trimming changes the canvas dimensions while keeping the artwork at its original pixel scale. This is useful for aligning logos, reducing empty space around stickers, and preparing icons or other assets for layout. Your image is processed locally in the browser.
+Select **Download PNG** to save the result with transparency. Trimming changes the canvas dimensions while keeping the artwork at its original pixel scale. This is useful for aligning logos, reducing empty space around stickers, and preparing icons or other assets for layout. The exported PNG uses 8 bits per channel, so 16-bit PNGs can lose color and alpha precision. Your image is processed locally in the browser.

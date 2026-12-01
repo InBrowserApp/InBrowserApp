@@ -8,4 +8,4 @@ Bandingkan pratonton imej asal dan hasil pangkasan, termasuk dimensi pikselnya. 
 
 ## Muat turun PNG yang dipangkas
 
-Pilih **Muat turun PNG** untuk menyimpan hasil dengan kelutsinaran. Pangkasan mengubah dimensi kanvas sambil mengekalkan skala piksel asal karya. Ini berguna untuk menjajarkan logo, mengurangkan ruang kosong di sekeliling pelekat dan menyediakan ikon atau aset lain untuk susun atur. Imej diproses terus dalam pelayar anda.
+Pilih **Muat turun PNG** untuk menyimpan hasil dengan kelutsinaran. Pangkasan mengubah dimensi kanvas sambil mengekalkan skala piksel asal karya. Ini berguna untuk menjajarkan logo, mengurangkan ruang kosong di sekeliling pelekat dan menyediakan ikon atau aset lain untuk susun atur. PNG yang dieksport menggunakan 8 bit bagi setiap saluran, jadi ketepatan warna dan kelutsinaran PNG 16 bit mungkin berkurang. Imej diproses terus dalam pelayar anda.

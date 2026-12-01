@@ -8,4 +8,4 @@ Vergleiche die Vorschauen des Originals und des Zuschnitts sowie ihre Pixelmaße
 
 ## Das zugeschnittene PNG herunterladen
 
-Wähle **PNG herunterladen**, um das Ergebnis mit Transparenz zu speichern. Der Zuschnitt verändert die Größe der Bildfläche und behält die ursprünglichen Pixelmaße des Motivs bei. So kannst du Logos leichter ausrichten, Leerraum um Sticker verkleinern oder Symbole und andere Grafiken für ein Layout vorbereiten. Das Bild wird lokal im Browser verarbeitet.
+Wähle **PNG herunterladen**, um das Ergebnis mit Transparenz zu speichern. Der Zuschnitt verändert die Größe der Bildfläche und behält die ursprünglichen Pixelmaße des Motivs bei. So kannst du Logos leichter ausrichten, Leerraum um Sticker verkleinern oder Symbole und andere Grafiken für ein Layout vorbereiten. Das exportierte PNG verwendet 8 Bit pro Kanal, sodass bei 16-Bit-PNGs die Farb- und Alphawerte an Genauigkeit verlieren können. Das Bild wird lokal im Browser verarbeitet.

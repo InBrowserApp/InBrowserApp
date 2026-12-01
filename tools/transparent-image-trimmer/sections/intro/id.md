@@ -8,4 +8,4 @@ Bandingkan pratinjau gambar asli dan hasil pangkas, termasuk dimensi pikselnya. 
 
 ## Unduh PNG hasil pangkas
 
-Pilih **Unduh PNG** untuk menyimpan hasil dengan transparansi. Pemangkasan mengubah dimensi kanvas sambil mempertahankan skala piksel gambar asli. Ini berguna untuk menyelaraskan logo, mengurangi ruang kosong di sekitar stiker, dan menyiapkan ikon atau aset lain untuk tata letak. Gambar diproses langsung di peramban Anda.
+Pilih **Unduh PNG** untuk menyimpan hasil dengan transparansi. Pemangkasan mengubah dimensi kanvas sambil mempertahankan skala piksel gambar asli. Ini berguna untuk menyelaraskan logo, mengurangi ruang kosong di sekitar stiker, dan menyiapkan ikon atau aset lain untuk tata letak. PNG hasil ekspor menggunakan 8 bit per kanal, sehingga ketelitian warna dan transparansi PNG 16 bit dapat berkurang. Gambar diproses langsung di peramban Anda.

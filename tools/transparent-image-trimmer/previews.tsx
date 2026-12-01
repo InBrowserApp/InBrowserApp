@@ -71,16 +71,19 @@ export function Previews({
   image,
   padding,
   lang,
+  compare,
   messages: m,
 }: {
   image: OpenImage
   padding: number
   lang: string
+  compare: boolean
   messages: Messages
 }) {
   const [mobile, setMobile] = useState<"original" | "trimmed">("trimmed")
   const detailsId = useId()
-  const { source, crop } = image
+  const { source } = image
+  const crop = compare ? image.crop : null
   const original = { x: 0, y: 0, width: source.width, height: source.height }
   const numbers = new Intl.NumberFormat(lang)
   const labelSize = (size: Size) =>

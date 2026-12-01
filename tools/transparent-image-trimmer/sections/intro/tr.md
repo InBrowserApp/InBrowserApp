@@ -8,4 +8,4 @@ Durağan bir PNG veya WebP logo, simge, çıkartma ya da arka planı çıkarılm
 
 ## Kırpılmış PNG’yi indirin
 
-Sonucu saydamlığı korunarak kaydetmek için **PNG indir** seçeneğini kullanın. Kırpma işlemi tuval boyutlarını değiştirirken görselin özgün piksel ölçeğini korur. Logoları hizalamak, çıkartmaların etrafındaki boşluğu azaltmak ve simge gibi görselleri bir tasarıma hazırlamak için kullanabilirsiniz. Görseliniz tarayıcınızda işlenir.
+Sonucu saydamlığı korunarak kaydetmek için **PNG indir** seçeneğini kullanın. Kırpma işlemi tuval boyutlarını değiştirirken görselin özgün piksel ölçeğini korur. Logoları hizalamak, çıkartmaların etrafındaki boşluğu azaltmak ve simge gibi görselleri bir tasarıma hazırlamak için kullanabilirsiniz. Dışa aktarılan PNG kanal başına 8 bit kullandığından 16 bitlik PNG’lerde renk ve saydamlık hassasiyeti azalabilir. Görseliniz tarayıcınızda işlenir.

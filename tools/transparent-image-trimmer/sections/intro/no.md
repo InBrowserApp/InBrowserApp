@@ -8,4 +8,4 @@ Sammenlign forhåndsvisningen av originalen med det beskårne bildet, og sjekk p
 
 ## Last ned den beskårne PNG-filen
 
-Velg **Last ned PNG** for å lagre resultatet med gjennomsiktighet. Beskjæringen endrer størrelsen på bildeflaten og beholder den opprinnelige pikselskalaen. Dette gjør det enklere å justere plasseringen av logoer, redusere tom plass rundt klistremerker og klargjøre ikoner og annen grafikk. Bildet behandles lokalt i nettleseren.
+Velg **Last ned PNG** for å lagre resultatet med gjennomsiktighet. Beskjæringen endrer størrelsen på bildeflaten og beholder den opprinnelige pikselskalaen. Dette gjør det enklere å justere plasseringen av logoer, redusere tom plass rundt klistremerker og klargjøre ikoner og annen grafikk. Den eksporterte PNG-filen bruker 8 biter per kanal, så farger og gjennomsiktighet kan gjengis mindre presist når originalen er en 16-biters PNG-fil. Bildet behandles lokalt i nettleseren.

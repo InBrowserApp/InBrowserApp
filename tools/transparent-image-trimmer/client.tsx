@@ -172,6 +172,7 @@ export default function TransparentImageTrimmer({
               image={image}
               padding={validPadding ? padding : 0}
               lang={lang}
+              compare={!unchanged || (validPadding && padding > 0)}
               messages={m}
             />
           </ToolPanelCardContent>

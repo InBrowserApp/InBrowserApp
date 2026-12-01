@@ -8,4 +8,4 @@ Vergelijk de voorbeelden van het origineel en de bijgesneden afbeelding, inclusi
 
 ## De bijgesneden PNG downloaden
 
-Kies **PNG downloaden** om het resultaat met transparantie op te slaan. Bijsnijden verandert de canvasafmetingen en behoudt de oorspronkelijke pixelschaal van de afbeelding. Dit is handig om logo’s uit te lijnen, lege ruimte rond stickers te verkleinen en pictogrammen of andere afbeeldingen voor je ontwerp klaar te maken. Je afbeelding wordt lokaal in je browser verwerkt.
+Kies **PNG downloaden** om het resultaat met transparantie op te slaan. Bijsnijden verandert de canvasafmetingen en behoudt de oorspronkelijke pixelschaal van de afbeelding. Dit is handig om logo’s uit te lijnen, lege ruimte rond stickers te verkleinen en pictogrammen of andere afbeeldingen voor je ontwerp klaar te maken. De geëxporteerde PNG gebruikt 8 bits per kanaal, waardoor bij 16-bits PNG-bestanden precisie in kleur en transparantie verloren kan gaan. Je afbeelding wordt lokaal in je browser verwerkt.

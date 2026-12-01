@@ -8,4 +8,4 @@ Porównaj podglądy oryginału i przyciętego obrazu oraz ich wymiary w pikselac
 
 ## Pobieranie przyciętego pliku PNG
 
-Wybierz **Pobierz PNG**, aby zapisać wynik z przezroczystością. Przycięcie zmienia wymiary obszaru roboczego i zachowuje oryginalną skalę grafiki w pikselach. Ułatwia wyrównywanie logo, zmniejszanie pustego obszaru wokół naklejek i przygotowywanie ikon lub innych grafik do składu. Obraz jest przetwarzany lokalnie w przeglądarce.
+Wybierz **Pobierz PNG**, aby zapisać wynik z przezroczystością. Przycięcie zmienia wymiary obszaru roboczego i zachowuje oryginalną skalę grafiki w pikselach. Ułatwia wyrównywanie logo, zmniejszanie pustego obszaru wokół naklejek i przygotowywanie ikon lub innych grafik do składu. Wyeksportowany PNG używa 8 bitów na kanał, więc w przypadku 16-bitowych plików PNG dokładność odwzorowania kolorów i przezroczystości może się zmniejszyć. Obraz jest przetwarzany lokalnie w przeglądarce.

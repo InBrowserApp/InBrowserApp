@@ -8,4 +8,4 @@ Comparez les aperçus de l’image originale et de l’image rognée, ainsi que 
 
 ## Télécharger le PNG rogné
 
-Sélectionnez **Télécharger le PNG** pour enregistrer le résultat avec sa transparence. Le rognage change les dimensions du cadre tout en conservant la taille du contenu en pixels. C’est utile pour aligner des logos, réduire l’espace vide autour d’autocollants et préparer des icônes ou d’autres éléments graphiques à intégrer dans une mise en page. L’image est traitée localement dans votre navigateur.
+Sélectionnez **Télécharger le PNG** pour enregistrer le résultat avec sa transparence. Le rognage change les dimensions du cadre tout en conservant la taille du contenu en pixels. C’est utile pour aligner des logos, réduire l’espace vide autour d’autocollants et préparer des icônes ou d’autres éléments graphiques à intégrer dans une mise en page. Le PNG exporté utilise 8 bits par canal, ce qui peut réduire la précision des couleurs et du canal alpha des PNG 16 bits. L’image est traitée localement dans votre navigateur.

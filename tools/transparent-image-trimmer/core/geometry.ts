@@ -5,22 +5,24 @@ type AlphaRegion = { data: Uint8ClampedArray; width: number; height: number }
 
 export function includeAlphaBounds(
   { data, width, height }: AlphaRegion,
-  top: number,
+  origin: { x: number; y: number },
   previous: Crop | null
 ): Crop | null {
-  let left = previous?.x ?? width
+  let left = previous?.x ?? origin.x + width
   let right = previous ? previous.x + previous.width - 1 : -1
-  let first = previous?.y ?? top + height
+  let first = previous?.y ?? origin.y + height
   let last = previous ? previous.y + previous.height - 1 : -1
   for (let y = 0; y < height; y++) {
     const row = y * width * 4
-    for (let x = 0; x < width; x++) {
-      if (data[row + x * 4 + 3] === 0) continue
-      left = Math.min(left, x)
-      right = Math.max(right, x)
-      first = Math.min(first, top + y)
-      last = top + y
-    }
+    let start = 0
+    while (start < width && data[row + start * 4 + 3] === 0) start++
+    if (start === width) continue
+    let end = width - 1
+    while (end > start && data[row + end * 4 + 3] === 0) end--
+    left = Math.min(left, origin.x + start)
+    right = Math.max(right, origin.x + end)
+    first = Math.min(first, origin.y + y)
+    last = Math.max(last, origin.y + y)
   }
   return right < 0
     ? null

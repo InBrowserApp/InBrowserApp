@@ -8,4 +8,4 @@ So sánh bản xem trước của ảnh gốc và ảnh đã cắt viền, bao g
 
 ## Tải ảnh PNG đã cắt viền
 
-Chọn **Tải PNG xuống** để lưu kết quả có độ trong suốt. Cắt viền thay đổi kích thước khung ảnh và giữ nguyên tỷ lệ pixel của hình. Bạn có thể dùng thao tác này để căn logo, giảm khoảng trống quanh nhãn dán hoặc chuẩn bị biểu tượng và hình ảnh cho bố cục. Ảnh được xử lý ngay trong trình duyệt của bạn.
+Chọn **Tải PNG xuống** để lưu kết quả có độ trong suốt. Cắt viền thay đổi kích thước khung ảnh và giữ nguyên tỷ lệ pixel của hình. Bạn có thể dùng thao tác này để căn logo, giảm khoảng trống quanh nhãn dán hoặc chuẩn bị biểu tượng và hình ảnh cho bố cục. PNG xuất ra dùng 8 bit mỗi kênh, nên ảnh PNG 16 bit có thể mất độ chính xác của màu sắc và độ trong suốt. Ảnh được xử lý ngay trong trình duyệt của bạn.

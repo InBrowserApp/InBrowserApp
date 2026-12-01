@@ -8,4 +8,4 @@ Compare as prévias das imagens original e recortada, junto com suas dimensões 
 
 ## Baixe o PNG recortado
 
-Selecione **Baixar PNG** para salvar o resultado com transparência. O recorte altera as dimensões da área da imagem e mantém o tamanho original do conteúdo em pixels. Isso ajuda a alinhar logotipos, reduzir o espaço vazio ao redor de adesivos e preparar ícones ou outros elementos gráficos para um layout. A imagem é processada localmente no navegador.
+Selecione **Baixar PNG** para salvar o resultado com transparência. O recorte altera as dimensões da área da imagem e mantém o tamanho original do conteúdo em pixels. Isso ajuda a alinhar logotipos, reduzir o espaço vazio ao redor de adesivos e preparar ícones ou outros elementos gráficos para um layout. O PNG exportado usa 8 bits por canal, por isso os PNGs de 16 bits podem perder precisão nas cores e no canal alfa. A imagem é processada localmente no navegador.

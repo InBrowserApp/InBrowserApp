@@ -12,7 +12,9 @@ function alphaRegion(
 }
 
 it("keeps a faint shadow or single visible pixel in the crop", () => {
-  expect(includeAlphaBounds(alphaRegion(12, 9, [[6, 4, 1]]), 0, null)).toEqual({
+  expect(
+    includeAlphaBounds(alphaRegion(12, 9, [[6, 4, 1]]), { x: 0, y: 0 }, null)
+  ).toEqual({
     x: 6,
     y: 4,
     width: 1,
@@ -25,7 +27,7 @@ it("keeps a faint shadow or single visible pixel in the crop", () => {
         [0, 8, 128],
         [11, 0, 1],
       ]),
-      0,
+      { x: 0, y: 0 },
       null
     )
   ).toEqual({ x: 0, y: 0, width: 12, height: 9 })
@@ -37,10 +39,14 @@ it("combines row strips without losing earlier or later content", () => {
       [4, 110, 255],
       [6, 127, 255],
     ]),
-    0,
+    { x: 0, y: 0 },
     null
   )
-  const empty = includeAlphaBounds(alphaRegion(10, 128, []), 128, first)
+  const empty = includeAlphaBounds(
+    alphaRegion(10, 128, []),
+    { x: 0, y: 128 },
+    first
+  )
   expect(empty).toEqual(first)
   expect(
     includeAlphaBounds(
@@ -48,14 +54,31 @@ it("combines row strips without losing earlier or later content", () => {
         [2, 6, 64],
         [8, 16, 255],
       ]),
-      256,
+      { x: 0, y: 256 },
       empty
     )
   ).toEqual({ x: 2, y: 110, width: 7, height: 163 })
 })
 
+it("merges horizontal tiles even when their visible rows have different bounds", () => {
+  const left = includeAlphaBounds(
+    alphaRegion(10, 10, [[7, 8, 255]]),
+    { x: 0, y: 128 },
+    null
+  )
+  expect(
+    includeAlphaBounds(
+      alphaRegion(10, 10, [[3, 2, 255]]),
+      { x: 10, y: 128 },
+      left
+    )
+  ).toEqual({ x: 7, y: 130, width: 7, height: 7 })
+})
+
 it("reports an entirely clear image as no crop", () => {
-  expect(includeAlphaBounds(alphaRegion(80, 40, []), 0, null)).toBeNull()
+  expect(
+    includeAlphaBounds(alphaRegion(80, 40, []), { x: 0, y: 0 }, null)
+  ).toBeNull()
 })
 
 it("adds uniform padding and scales only large previews", () => {

@@ -78,18 +78,29 @@ export async function openImage(
     return null
   }
   try {
-    const { canvas, context } = createCanvas(source, true)
+    const tile = { width: Math.min(4096, width), height: Math.min(128, height) }
+    const { canvas, context } = createCanvas(tile, true)
     try {
-      context.drawImage(source.image, 0, 0, width, height)
       let crop: Crop | null = null
-      for (let top = 0; top < height; top += 128) {
-        const pixels = context.getImageData(
-          0,
-          top,
-          width,
-          Math.min(128, height - top)
-        )
-        crop = includeAlphaBounds(pixels, top, crop)
+      for (let y = 0; y < height; y += tile.height) {
+        const rows = Math.min(tile.height, height - y)
+        for (let x = 0; x < width; x += tile.width) {
+          const columns = Math.min(tile.width, width - x)
+          context.clearRect(0, 0, columns, rows)
+          context.drawImage(
+            source.image,
+            x,
+            y,
+            columns,
+            rows,
+            0,
+            0,
+            columns,
+            rows
+          )
+          const pixels = context.getImageData(0, 0, columns, rows)
+          crop = includeAlphaBounds(pixels, { x, y }, crop)
+        }
       }
       return { source, crop }
     } finally {

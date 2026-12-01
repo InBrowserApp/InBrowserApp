@@ -8,4 +8,4 @@ Jämför förhandsvisningarna av originalet och den beskurna bilden, inklusive d
 
 ## Ladda ned den beskurna PNG-filen
 
-Välj **Ladda ned PNG** för att spara resultatet med genomskinlighet. Beskärningen ändrar arbetsytans storlek och behåller den ursprungliga pixelskalan. Det är praktiskt för att justera logotyper, minska utrymmet runt dekaler och förbereda ikoner och annan grafik för en layout. Bilden bearbetas lokalt i webbläsaren.
+Välj **Ladda ned PNG** för att spara resultatet med genomskinlighet. Beskärningen ändrar arbetsytans storlek och behåller den ursprungliga pixelskalan. Det är praktiskt för att justera logotyper, minska utrymmet runt dekaler och förbereda ikoner och annan grafik för en layout. Den exporterade PNG-filen använder 8 bitar per kanal, vilket kan göra att färger och genomskinlighet återges mindre exakt när originalet är en 16-bitars PNG-fil. Bilden bearbetas lokalt i webbläsaren.

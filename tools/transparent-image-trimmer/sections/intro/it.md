@@ -8,4 +8,4 @@ Confronta le anteprime dell’originale e dell’immagine ritagliata con le rela
 
 ## Scarica il PNG ritagliato
 
-Seleziona **Scarica PNG** per salvare il risultato con la trasparenza. Il ritaglio cambia le dimensioni dell’area di lavoro e mantiene le dimensioni in pixel del contenuto. Puoi così allineare più facilmente i loghi, ridurre lo spazio vuoto attorno agli adesivi e preparare icone o altri elementi grafici per un’impaginazione. L’immagine viene elaborata in locale nel browser.
+Seleziona **Scarica PNG** per salvare il risultato con la trasparenza. Il ritaglio cambia le dimensioni dell’area di lavoro e mantiene le dimensioni in pixel del contenuto. Puoi così allineare più facilmente i loghi, ridurre lo spazio vuoto attorno agli adesivi e preparare icone o altri elementi grafici per un’impaginazione. Il PNG esportato usa 8 bit per canale, quindi nei PNG a 16 bit la precisione dei colori e del canale alfa può diminuire. L’immagine viene elaborata in locale nel browser.
