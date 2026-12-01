@@ -103,6 +103,27 @@ describe("cleanLinks", () => {
     })
   })
 
+  it("preserves ambiguous semicolon fields and protects signatures after semicolons", () => {
+    const signed = "https://example.com/?utm_source=x;%73ig=sample&gclid=keep"
+    const source = [
+      "https://example.com/search?utm_source=x;q=keep&gclid=drop",
+      "https://example.com/?utm_source=x%3Bq%3Dstill-tracking&q=keep",
+      signed,
+      "  https://example.com/?q=unchanged  ",
+    ].join("\n")
+    expect(cleanLinks(source)).toMatchObject({
+      text: [
+        "https://example.com/search?utm_source=x;q=keep",
+        "https://example.com/?q=keep",
+        signed,
+        "  https://example.com/?q=unchanged  ",
+      ].join("\n"),
+      removedCount: 2,
+      removedNames: ["gclid", "utm_source"],
+      signedCount: 1,
+    })
+  })
+
   it("only accepts explicit HTTP(S) links and keeps invalid input intact", () => {
     const source = [
       "javascript:alert(1)",

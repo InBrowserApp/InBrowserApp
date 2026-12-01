@@ -85,18 +85,20 @@ function cleanAddress(value: string, host: string) {
   const removed: string[] = []
   if (question === -1) return { value, removed, signed: false }
 
-  const parts = base.slice(question + 1).split("&")
-  const names = parts.map(decodeName)
-  if (names.some((name) => signatureKeys.has(name))) {
+  const rawQuery = base.slice(question + 1)
+  if (
+    rawQuery.split(/[&;]/).some((part) => signatureKeys.has(decodeName(part)))
+  ) {
     return { value, removed, signed: true }
   }
 
-  const kept = parts.filter((_, index) => {
-    const name = names[index]!
-    if (!isTracker(name, host)) return true
-    removed.push(name)
-    return false
-  })
+  const kept: string[] = []
+  for (const field of rawQuery.split("&")) {
+    const name = decodeName(field)
+    // Some servers also treat a literal semicolon as a field separator.
+    if (!field.includes(";") && isTracker(name, host)) removed.push(name)
+    else kept.push(field)
+  }
   if (!removed.length) return { value, removed, signed: false }
 
   // The URL object is for validation only. Original escapes and field order matter.
@@ -134,7 +136,7 @@ export function cleanLinks(source: string) {
 
     removedCount += result.removed.length
     for (const name of result.removed) names.add(name)
-    return result.value
+    return result.removed.length ? result.value : line
   })
 
   return {
