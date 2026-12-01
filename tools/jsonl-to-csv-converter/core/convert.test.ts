@@ -90,3 +90,17 @@ describe("JSONL to CSV", () => {
     expect(convertJsonlToCsv("{}\n{}", defaults)).toEqual({ kind: "noColumns" })
   })
 })
+
+it("keeps distinct headers when spreadsheet escaping adds an apostrophe", () => {
+  const result = convertJsonlToCsv(
+    JSON.stringify({ "=x": 1, "'=x": 2 }),
+    defaults
+  )
+  expect(result).toMatchObject({ csv: "'=x,''=x\r\n1,2" })
+})
+
+it("quotes a literal header that looks like a separator directive", () => {
+  expect(convertJsonlToCsv('{"sep=;":"value"}', defaults)).toMatchObject({
+    csv: '"sep=;"\r\nvalue',
+  })
+})

@@ -48,9 +48,10 @@ function JsonlToCsv({
   const delimiterId = useId()
   const escapeId = useId()
   const worker = useRef<Worker | null>(null)
-  const fileImport = useTextFileImport()
-  const [input, setInput] = useState("")
-  const [filename, setFilename] = useState("")
+  const fileImport = useTextFileImport(async (file) =>
+    new TextDecoder("utf-8", { fatal: true }).decode(await file.arrayBuffer())
+  )
+  const [{ input, filename }, setSource] = useState({ input: "", filename: "" })
   const [readError, setReadError] = useState(false)
   const [delimiter, setDelimiter] = useState<Delimiter>(",")
   const [escapeFormulas, setEscapeFormulas] = useState(true)
@@ -68,8 +69,7 @@ function JsonlToCsv({
     fileImport.cancel()
     resetConversion()
     setReadError(false)
-    setInput(text)
-    setFilename(name)
+    setSource({ input: text, filename: name })
   }
 
   function convert() {
@@ -103,14 +103,19 @@ function JsonlToCsv({
   const format = new Intl.NumberFormat(lang)
   const result = conversion?.kind === "success" ? conversion : null
   const busy = conversion?.kind === "working"
-  const error =
-    conversion && "line" in conversion
-      ? m[conversion.kind].replace("{line}", format.format(conversion.line))
-      : conversion &&
-          conversion.kind !== "success" &&
-          conversion.kind !== "working"
-        ? m[conversion.kind]
-        : ""
+  const hasInput = !!(input || filename)
+  const SourceActionIcon = hasInput ? Eraser : Sparkles
+  let error = ""
+  if (
+    conversion &&
+    conversion.kind !== "success" &&
+    conversion.kind !== "working"
+  ) {
+    error = m[conversion.kind]
+    if ("line" in conversion) {
+      error = error.replace("{line}", format.format(conversion.line))
+    }
+  }
 
   return (
     <div className="grid min-w-0 gap-4 lg:grid-cols-2">
@@ -138,27 +143,15 @@ function JsonlToCsv({
                 )
               }}
             />
-            {input || filename ? (
-              <Button
-                type="button"
-                variant="ghost"
-                size="sm"
-                onClick={() => updateInput("")}
-              >
-                <Eraser data-icon="inline-start" aria-hidden="true" />
-                {m.clear}
-              </Button>
-            ) : (
-              <Button
-                type="button"
-                variant="ghost"
-                size="sm"
-                onClick={() => updateInput(example)}
-              >
-                <Sparkles data-icon="inline-start" aria-hidden="true" />
-                {m.example}
-              </Button>
-            )}
+            <Button
+              type="button"
+              variant="ghost"
+              size="sm"
+              onClick={() => updateInput(hasInput ? "" : example)}
+            >
+              <SourceActionIcon data-icon="inline-start" aria-hidden="true" />
+              {hasInput ? m.clear : m.example}
+            </Button>
           </div>
           {filename && (
             <bdi className="text-sm wrap-anywhere text-muted-foreground">
@@ -231,7 +224,7 @@ function JsonlToCsv({
           <Button
             type="button"
             className="justify-self-start"
-            disabled={!input}
+            disabled={!hasInput}
             aria-disabled={busy}
             onClick={convert}
           >
@@ -252,6 +245,7 @@ function JsonlToCsv({
         result={result}
         busy={busy}
         filename={filename}
+        delimiter={delimiter}
       />
     </div>
   )

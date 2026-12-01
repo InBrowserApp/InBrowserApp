@@ -15,7 +15,8 @@ type ConversionResult =
   | LineError
   | { kind: "noRecords" | "noColumns" }
 
-const formulaPrefix = /^[=+@\t\r\n\uFF1D\uFF0B\uFF0D\uFF20-]/u
+const formulaPrefix = /^['=+@\t\r\n\uFF1D\uFF0B\uFF0D\uFF20-]/u
+const separatorDirective = /^sep=[,;\t|]$/iu
 
 function escapeText(value: string, enabled: boolean): string {
   return enabled && formulaPrefix.test(value) ? "'" + value : value
@@ -67,8 +68,10 @@ function convertJsonlToCsv(
     },
     {
       delimiter,
-      // A one-column empty row must remain a record in spreadsheet imports.
-      quotes: (value) => columns.length === 1 && value === "",
+      // Preserve blank single-cell records and literal spreadsheet separator directives.
+      quotes: (value) =>
+        columns.length === 1 &&
+        (value === "" || separatorDirective.test(value)),
     }
   )
   return { kind: "success", csv, rows: records.length, columns: fields.size }

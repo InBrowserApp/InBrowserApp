@@ -7,7 +7,14 @@ import {
   type ConversionOptions,
   type ConversionResult,
 } from "./core/convert"
-import m from "./messages/en.json"
+import messages from "./messages/en.json"
+
+const m = {
+  ...messages,
+  output: messages.output.replace("{format}", "CSV"),
+  copy: messages.copy.replace("{format}", "CSV"),
+  download: messages.download.replace("{format}", "CSV"),
+}
 
 class ConversionWorker {
   static latest: ConversionWorker
@@ -43,7 +50,7 @@ afterEach(() => {
 })
 
 function setup() {
-  const { container } = render(<JsonlToCsv messages={m} lang="en" />)
+  const { container } = render(<JsonlToCsv messages={messages} lang="en" />)
   const input = screen.getByRole<HTMLTextAreaElement>("textbox", {
     name: m.input,
   })
@@ -90,6 +97,21 @@ it("converts the example, copies it, and downloads the full result", async () =>
   expect(createUrl).toHaveBeenCalledWith(expect.any(Blob))
   expect(download).toHaveBeenCalledOnce()
 
+  fireEvent.change(screen.getByLabelText(m.delimiter), {
+    target: { value: "\t" },
+  })
+  run().finish()
+  const tabOutput = screen.getByRole<HTMLTextAreaElement>("textbox", {
+    name: "TSV output",
+  })
+  expect(tabOutput.value).toContain("id\tevent\temail")
+  fireEvent.click(button("Download TSV"))
+  expect(createUrl).toHaveBeenLastCalledWith(
+    expect.objectContaining({
+      type: "text/tab-separated-values;charset=utf-8",
+    })
+  )
+
   fireEvent.click(button(m.clear))
   expect(input.value).toBe("")
   expect(screen.queryByRole("textbox", { name: m.output })).toBeNull()
@@ -121,8 +143,7 @@ it("imports and edits a local file, preserves the source on read failure, and ig
   open(new File(['{"id":9}'], "events.ndjson"))
   await screen.findByText("events.ndjson")
   expect(input.value).toBe('{"id":9}')
-  const bad = new File([], "bad.jsonl")
-  vi.spyOn(bad, "text").mockRejectedValueOnce(new Error("read failed"))
+  const bad = new File(['{"text":"', new Uint8Array([0xe9]), '"}'], "bad.jsonl")
   open(bad)
   expect((await screen.findByRole("alert")).textContent).toBe(m.readError)
   expect(input.value).toBe('{"id":9}')
