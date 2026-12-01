@@ -27,6 +27,7 @@ export default function Studio({
   lang: string
 }) {
   const heading = useId()
+  const previewHeading = useRef<HTMLHeadingElement>(null)
   const canvas = useRef<HTMLCanvasElement>(null)
   const active = useRef<AbortController>(null)
   const [scene, setScene] = useState<Turntable | null>()
@@ -43,6 +44,8 @@ export default function Studio({
   const [playing, setPlaying] = useState(false)
   const [position, setPosition] = useState(0)
   const rendering = job?.kind === "rendering"
+  const video = job?.kind === "ready" ? job.file : undefined
+  const degrees = Math.floor(position * 360)
   const size = frames[settings.frame]
   const ratio = size.width / size.height
   const encodings =
@@ -53,6 +56,8 @@ export default function Studio({
   const number = new Intl.NumberFormat(lang)
 
   useEffect(() => {
+    if (document.activeElement === document.body)
+      previewHeading.current?.focus({ preventScroll: true })
     const element = canvas.current!
     let next: Turntable
     try {
@@ -82,11 +87,9 @@ export default function Studio({
     let current = true
     void import("./encode")
       .then(({ availableEncodings }) => availableEncodings(frames[frame]))
+      .catch(() => [])
       .then((encodings) => {
         if (current) setSupport({ frame, encodings })
-      })
-      .catch(() => {
-        if (current) setSupport({ frame, encodings: [] })
       })
     return () => {
       current = false
@@ -94,13 +97,17 @@ export default function Studio({
   }, [settings.frame])
 
   useEffect(() => {
-    if (!scene || rendering) return
-    scene.configure(
-      { width: size.width / 2, height: size.height / 2 },
-      settings
-    )
-    scene.render(position)
-  }, [scene, rendering, size, settings, position])
+    if (!rendering) {
+      scene?.configure(
+        { width: size.width / 2, height: size.height / 2 },
+        settings
+      )
+    }
+  }, [scene, rendering, size, settings])
+
+  useEffect(() => {
+    if (!rendering) scene?.render(position)
+  }, [scene, rendering, settings, position])
 
   useEffect(() => {
     if (!playing || rendering) return
@@ -126,33 +133,41 @@ export default function Studio({
     active.current = request
     setPlaying(false)
     setJob({ kind: "rendering", progress: 0 })
+    let next: Job
     try {
       const { encodeTurntable } = await import("./encode")
       request.signal.throwIfAborted()
       scene.configure(size, settings)
-      const video = await encodeTurntable({
+      const file = await encodeTurntable({
         canvas: canvas.current!,
         render: scene.render,
         encoding,
         duration: settings.duration,
         name: model.name,
         signal: request.signal,
-        onProgress: (progress) => setJob({ kind: "rendering", progress }),
+        onProgress: (progress) => {
+          if (!request.signal.aborted) setJob({ kind: "rendering", progress })
+        },
       })
-      if (active.current === request) setJob({ kind: "ready", file: video })
+      next = { kind: "ready", file }
     } catch {
-      if (active.current === request)
-        setJob(request.signal.aborted ? undefined : { kind: "failed" })
-    } finally {
-      if (active.current === request) active.current = null
+      next = { kind: "failed" }
     }
+    if (active.current !== request) return
+    active.current = null
+    setJob(request.signal.aborted ? undefined : next)
   }
 
   return (
     <div className="grid min-w-0 items-start gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,19rem)]">
       <section aria-labelledby={heading} className="grid min-w-0 gap-2">
         <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-          <h2 id={heading} className="text-base font-semibold">
+          <h2
+            ref={previewHeading}
+            id={heading}
+            tabIndex={-1}
+            className="text-base font-semibold outline-none"
+          >
             {m.preview}
           </h2>
           <bdi className="text-xs text-muted-foreground tabular-nums">
@@ -165,9 +180,12 @@ export default function Studio({
         >
           <canvas
             ref={canvas}
-            className="block h-auto rounded-md bg-muted"
+            className="block h-auto rounded-md bg-muted [--preview-height:18rem] sm:[--preview-height:25rem]"
             aria-hidden="true"
-            style={{ aspectRatio: ratio, width: `min(100%, ${ratio * 25}rem)` }}
+            style={{
+              aspectRatio: ratio,
+              width: `min(100%, calc(var(--preview-height) * ${ratio}))`,
+            }}
           />
         </div>
         {scene === null ? (
@@ -196,8 +214,8 @@ export default function Studio({
               max="359"
               step="1"
               aria-label={m.position}
-              aria-valuetext={number.format(Math.floor(position * 360)) + "°"}
-              value={Math.floor(position * 360)}
+              aria-valuetext={number.format(degrees) + "°"}
+              value={degrees}
               disabled={!scene || rendering}
               onChange={(event) => {
                 setPlaying(false)
@@ -218,38 +236,35 @@ export default function Studio({
             setJob(undefined)
           }}
         />
-        {encoding ? (
-          rendering ? (
-            <div className="grid gap-2">
-              <div className="flex flex-wrap justify-between gap-2 text-sm">
-                <p role="status">{m.rendering}</p>
-                <bdi>{percent.format(job.progress)}</bdi>
-              </div>
-              <progress
-                className="h-2 w-full accent-primary"
-                aria-label={m.rendering}
-                value={job.progress}
-              />
-              <Button
-                type="button"
-                variant="outline"
-                className="min-h-11"
-                onClick={() => active.current?.abort()}
-              >
-                {m.cancel}
-              </Button>
+        {rendering && (
+          <div className="grid gap-2">
+            <div className="flex flex-wrap justify-between gap-2 text-sm">
+              <p role="status">{m.rendering}</p>
+              <bdi>{percent.format(job.progress)}</bdi>
             </div>
-          ) : (
-            <Button
-              type="button"
-              className="min-h-11"
-              disabled={!scene}
-              onClick={() => void createVideo()}
-            >
+            <progress
+              className="h-2 w-full accent-primary"
+              aria-label={m.rendering}
+              value={job.progress}
+            />
+          </div>
+        )}
+        {encoding ? (
+          <Button
+            type="button"
+            variant={rendering || video ? "outline" : "default"}
+            className="min-h-11"
+            disabled={!scene}
+            onClick={() => {
+              if (rendering) active.current?.abort()
+              else void createVideo()
+            }}
+          >
+            {!rendering && (
               <Video data-icon="inline-start" aria-hidden="true" />
-              {m.export}
-            </Button>
-          )
+            )}
+            {rendering ? m.cancel : m.export}
+          </Button>
         ) : (
           <p role="status" className="text-sm text-muted-foreground">
             {encodings ? m.unsupported : m.checking}
@@ -260,17 +275,17 @@ export default function Studio({
             <AlertDescription>{m.exportFailed}</AlertDescription>
           </Alert>
         )}
-        {job?.kind === "ready" && (
+        {video && (
           <div className="grid min-w-0 gap-2 border-t pt-3 [&>a]:min-h-11">
             <p role="status" className="text-sm font-medium">
               {m.ready}
             </p>
             <p className="text-sm wrap-anywhere text-muted-foreground">
-              <bdi>{job.file.name}</bdi>
+              <bdi>{video.name}</bdi>
             </p>
             <DocumentDownload
-              file={job.file}
-              filename={job.file.name}
+              file={video}
+              filename={video.name}
               label={m.download}
               focusOnReady
             />

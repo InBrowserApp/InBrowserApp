@@ -6,20 +6,20 @@ import type { ModelFormat, OpenModel } from "@workspace/ui/model-viewer-loader"
 import type Messages from "./messages/en.json"
 
 const Studio = lazy(() => import("./studio"))
-const types = {
-  glb: "gltf",
-  gltf: "gltf",
-  stl: "stl",
-  obj: "obj",
-  "3mf": "3mf",
-} satisfies Record<string, ModelFormat>
+const formats: Partial<Record<string, ModelFormat>> = {
+  ".glb": "gltf",
+  ".gltf": "gltf",
+  ".stl": "stl",
+  ".obj": "obj",
+  ".3mf": "3mf",
+}
 
 type Entry =
   | { kind: "loading" | "failed"; name: string }
-  | { kind: "ready"; name: string; model: OpenModel }
+  | { kind: "ready"; model: OpenModel }
 
-function extension(file: File) {
-  return file.name.slice(file.name.lastIndexOf(".") + 1).toLowerCase()
+function formatOf(file: File) {
+  return formats[file.name.slice(file.name.lastIndexOf(".")).toLowerCase()]
 }
 
 export default function Client({
@@ -37,20 +37,23 @@ export default function Client({
 
   async function open(files?: File[]) {
     active.current?.abort()
+    const file = files?.find(formatOf)
+    const name = file?.name ?? files?.[0]?.name ?? ""
+    const format = files ? file && formatOf(file) : "gltf"
+    if (!format) {
+      active.current = null
+      setEntry({ kind: "failed", name })
+      return
+    }
+
     const request = new AbortController()
     active.current = request
-    const file = files?.find((file) => Object.hasOwn(types, extension(file)))
-    let name = file?.name ?? files?.[0]?.name ?? ""
     setEntry({ kind: "loading", name })
     try {
       const { exampleFile, loadModel } =
         await import("@workspace/ui/model-viewer-loader")
-      const source = files ? file : await exampleFile("gltf")
-      if (!source) throw new Error("Missing supported model")
-      name = source.name
-      const format = types[extension(source) as keyof typeof types]
       const next = await loadModel(
-        [source, ...(files ?? []).filter((file) => file !== source)],
+        files ?? [await exampleFile(format)],
         format,
         request.signal
       )
@@ -58,7 +61,7 @@ export default function Client({
         next.dispose()
         return
       }
-      setEntry({ kind: "ready", name, model: next })
+      setEntry({ kind: "ready", model: next })
     } catch {
       if (!request.signal.aborted) setEntry({ kind: "failed", name })
     } finally {
@@ -69,8 +72,8 @@ export default function Client({
   return (
     <div className="grid min-w-0 gap-4">
       <FileDropPicker
-        name={entry?.name ?? ""}
-        accept=".glb,.gltf,.stl,.obj,.3mf,.bin,.mtl,.ktx2,image/*"
+        name={entry?.kind === "ready" ? entry.model.name : (entry?.name ?? "")}
+        accept=".glb,.gltf,.stl,.obj,.3mf,.bin,.mtl,image/*"
         formats="GLB · glTF · STL · OBJ · 3MF"
         icon={Video}
         labels={{
