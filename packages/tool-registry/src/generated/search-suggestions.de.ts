@@ -1518,6 +1518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "misc",
+    name: "Adressetiketten drucken",
+    slug: "mailing-label-printer",
+  },
+  {
     category: "document",
     name: "Markdown- und HTML-zu-EPUB-Konverter",
     slug: "markdown-html-to-epub-converter",

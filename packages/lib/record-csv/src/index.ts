@@ -14,16 +14,20 @@ const normalize = (header: string) =>
     .toLowerCase()
     .replace(/[\s_–-]+/g, " ")
 
-export function readCsv(
-  source: string,
-  columns: readonly CsvColumn[]
-): { row: number; values: string[] }[] {
+export function readCsvRows(source: string): string[][] {
   const { data, errors } = Papa.parse<string[]>(source.trim(), {
     delimitersToGuess: [",", ";", "\t"],
   })
   const error = errors.find((issue) => issue.code !== "UndetectableDelimiter")
   if (error) throw new CsvRowError((error.row ?? 0) + 1)
-  const [header = [], ...records] = data
+  return data
+}
+
+export function readCsv(
+  source: string,
+  columns: readonly CsvColumn[]
+): { row: number; values: string[] }[] {
+  const [header = [], ...records] = readCsvRows(source)
   const headers = header.map(normalize)
   const indices = columns.map((column) =>
     (typeof column === "string" ? [column] : column)

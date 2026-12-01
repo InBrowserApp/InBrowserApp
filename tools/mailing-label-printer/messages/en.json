@@ -1,0 +1,23 @@
+{
+  "addresses": "Recipient addresses",
+  "addressHint": "Separate addresses with a blank line.",
+  "importCsv": "Import CSV",
+  "csvHint": "Imports replace the text above. The first row is the header.",
+  "csvError": "Choose a UTF-8 CSV with a header and at least one address row.",
+  "layout": "Label sheet",
+  "letter": "US Letter · Avery 5160 · 30 labels",
+  "a4": "A4 · Avery L7163 · 14 labels",
+  "start": "First label position",
+  "startError": "Enter a whole number from 1 to {max}.",
+  "textSize": "Text size",
+  "preview": "Sheet preview",
+  "labels": "Labels",
+  "sheets": "Sheets",
+  "sheetPage": "Sheet {page} of {total}",
+  "previous": "Previous sheet",
+  "next": "Next sheet",
+  "empty": "Enter addresses to preview your labels.",
+  "tooLong": "Address {number} does not fit. Use smaller text or shorten that address.",
+  "print": "Print / Save as PDF",
+  "printHint": "Use actual size (100%) and turn off browser headers and footers."
+}

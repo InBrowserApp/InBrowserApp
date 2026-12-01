@@ -1518,6 +1518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "misc",
+    name: "طباعة ملصقات العناوين البريدية",
+    slug: "mailing-label-printer",
+  },
+  {
     category: "document",
     name: "محوّل Markdown وHTML إلى EPUB",
     slug: "markdown-html-to-epub-converter",

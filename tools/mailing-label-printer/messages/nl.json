@@ -1,0 +1,23 @@
+{
+  "addresses": "Adressen van ontvangers",
+  "addressHint": "Scheid de adressen met een lege regel.",
+  "importCsv": "CSV importeren",
+  "csvHint": "Een import vervangt de tekst hierboven. De eerste rij bevat de kolomkoppen.",
+  "csvError": "Kies een UTF-8 CSV-bestand met kolomkoppen en minstens één rij met een adres.",
+  "layout": "Etikettenvel",
+  "letter": "US Letter · Avery 5160 · 30 etiketten",
+  "a4": "A4 · Avery L7163 · 14 etiketten",
+  "start": "Positie van het eerste etiket",
+  "startError": "Vul een geheel getal van 1 tot en met {max} in.",
+  "textSize": "Tekstgrootte",
+  "preview": "Afdrukvoorbeeld",
+  "labels": "Etiketten",
+  "sheets": "Vellen",
+  "sheetPage": "Vel {page} van {total}",
+  "previous": "Vorig vel",
+  "next": "Volgend vel",
+  "empty": "Vul adressen in om de etiketten te bekijken.",
+  "tooLong": "Adres {number} past niet op het etiket. Kies kleinere tekst of kort het adres in.",
+  "print": "Afdrukken / Opslaan als pdf",
+  "printHint": "Druk af op ware grootte (100%) en schakel kop- en voetteksten van de browser uit."
+}

@@ -1518,6 +1518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "misc",
+    name: "In nhãn địa chỉ gửi thư",
+    slug: "mailing-label-printer",
+  },
+  {
     category: "document",
     name: "Trình chuyển đổi Markdown và HTML sang EPUB",
     slug: "markdown-html-to-epub-converter",

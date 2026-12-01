@@ -1,0 +1,23 @@
+{
+  "addresses": "받는 사람 주소",
+  "addressHint": "주소 사이에 빈 줄을 하나 넣으세요.",
+  "importCsv": "CSV 불러오기",
+  "csvHint": "불러오면 위의 텍스트가 바뀝니다. 첫 행은 머리글입니다.",
+  "csvError": "머리글과 주소 행이 하나 이상 있는 UTF-8 CSV를 선택하세요.",
+  "layout": "라벨지 규격",
+  "letter": "US Letter · Avery 5160 · 라벨 30칸",
+  "a4": "A4 · Avery L7163 · 라벨 14칸",
+  "start": "첫 라벨 위치",
+  "startError": "1부터 {max}까지의 정수를 입력하세요.",
+  "textSize": "글자 크기",
+  "preview": "라벨지 미리보기",
+  "labels": "라벨 수",
+  "sheets": "용지 수",
+  "sheetPage": "용지 {page} / {total}",
+  "previous": "이전 용지",
+  "next": "다음 용지",
+  "empty": "주소를 입력하면 라벨을 미리 볼 수 있습니다.",
+  "tooLong": "주소 {number}이(가) 들어가지 않습니다. 글자를 줄이거나 주소를 짧게 입력하세요.",
+  "print": "인쇄 / PDF로 저장",
+  "printHint": "실제 크기(100%)로 인쇄하고 브라우저 머리글과 바닥글을 끄세요."
+}

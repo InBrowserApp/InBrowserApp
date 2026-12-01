@@ -1,0 +1,23 @@
+{
+  "addresses": "Alıcı adresleri",
+  "addressHint": "Adreslerin arasına boş bir satır bırakın.",
+  "importCsv": "CSV içe aktar",
+  "csvHint": "İçe aktarılan adresler yukarıdaki metnin yerini alır. İlk satır sütun başlıklarını içerir.",
+  "csvError": "Başlık satırı ve en az bir adres satırı içeren UTF-8 kodlamalı bir CSV seçin.",
+  "layout": "Etiket yaprağı",
+  "letter": "US Letter · Avery 5160 · 30 etiket",
+  "a4": "A4 · Avery L7163 · 14 etiket",
+  "start": "İlk etiket konumu",
+  "startError": "1 ile {max} arasında bir tam sayı girin.",
+  "textSize": "Yazı boyutu",
+  "preview": "Yaprak önizlemesi",
+  "labels": "Etiket",
+  "sheets": "Yaprak",
+  "sheetPage": "Yaprak {page} / {total}",
+  "previous": "Önceki yaprak",
+  "next": "Sonraki yaprak",
+  "empty": "Etiketlerin önizlemesini görmek için adres girin.",
+  "tooLong": "{number}. adres etikete sığmıyor. Yazıyı küçültün veya bu adresi kısaltın.",
+  "print": "Yazdır / PDF olarak kaydet",
+  "printHint": "Gerçek boyutu (%100) kullanın ve tarayıcının üstbilgi ve altbilgilerini kapatın."
+}

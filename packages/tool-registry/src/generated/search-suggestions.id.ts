@@ -1518,6 +1518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "misc",
+    name: "Cetak Label Alamat Surat",
+    slug: "mailing-label-printer",
+  },
+  {
     category: "document",
     name: "Konverter Markdown dan HTML ke EPUB",
     slug: "markdown-html-to-epub-converter",

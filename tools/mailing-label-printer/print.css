@@ -1,0 +1,103 @@
+.mailing-sheet {
+  position: relative;
+  color: #171717;
+  background: white;
+  font-family: Arial, sans-serif;
+}
+
+.mailing-sheet-preview {
+  container-type: inline-size;
+  overflow: hidden;
+}
+
+.mailing-label {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: var(--mail-label-padding);
+}
+
+.mailing-sheet-preview .mailing-label {
+  outline: 1px dashed #9ca3af;
+  outline-offset: -1px;
+}
+
+.mailing-sheet-preview .mailing-label[data-overflow="true"] {
+  outline: 2px solid #dc2626;
+  outline-offset: -2px;
+}
+
+.mailing-label-text {
+  min-width: 0;
+  width: 100%;
+  max-height: 100%;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font-size: var(--mail-label-font);
+  line-height: 1.2;
+  text-align: start;
+}
+
+.mailing-slot-number {
+  color: #6b7280;
+  font-size: max(9px, var(--mail-label-font));
+}
+
+@media screen {
+  .mailing-print {
+    position: fixed;
+    inset: 0 0 auto auto;
+    width: 0;
+    height: 0;
+    visibility: hidden;
+    overflow: hidden;
+  }
+}
+
+@media print {
+  @page mailing-letter {
+    size: letter;
+    margin: 0;
+  }
+
+  @page mailing-a4 {
+    size: A4;
+    margin: 0;
+  }
+
+  body:has(> .mailing-print[data-ready="true"]) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+
+  body:has(> .mailing-print[data-ready="true"]) > :not(.mailing-print) {
+    display: none !important;
+  }
+
+  .mailing-print[data-ready="false"] {
+    display: none;
+  }
+
+  .mailing-print[data-layout="letter"] .mailing-sheet {
+    page: mailing-letter;
+  }
+
+  .mailing-print[data-layout="a4"] .mailing-sheet {
+    page: mailing-a4;
+  }
+
+  .mailing-sheet-print {
+    overflow: hidden;
+    break-inside: avoid;
+    break-after: page;
+  }
+
+  .mailing-sheet-print:last-child {
+    break-after: auto;
+  }
+}

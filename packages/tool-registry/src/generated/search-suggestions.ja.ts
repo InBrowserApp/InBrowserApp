@@ -1518,6 +1518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "misc",
+    name: "宛名ラベル一括印刷ツール",
+    slug: "mailing-label-printer",
+  },
+  {
     category: "document",
     name: "Markdown・HTML EPUB 変換",
     slug: "markdown-html-to-epub-converter",
