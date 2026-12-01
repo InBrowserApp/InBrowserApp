@@ -36,6 +36,9 @@ describe("redactText", () => {
       count: 4,
     })
     expect(redactText("1:2:3:4:5:6:7:8:9", ["ip"], "", tokens).count).toBe(0)
+    expect(
+      redactText(`${"ffff:".repeat(12)}:1`, ["ip"], "", tokens).count
+    ).toBe(0)
   })
 
   it("redacts complete emails containing apostrophes, exclamation marks, and internationalized domains", () => {
@@ -88,6 +91,18 @@ describe("redactText", () => {
       text: "🚀 ID Alpha.[CUSTOM]; Project [CUSTOM] / Project [CUSTOM]",
       count: 3,
     })
+  })
+
+  it("redacts every match in an excerpt with repeated requests", () => {
+    const input =
+      "request=12 origin=192.0.2.24 user=demo@example.com status=OK\n"
+    const expected = "request=12 origin=[IP] user=[EMAIL] status=OK\n"
+    expect(redactText(input.repeat(500), informationTypes, "", tokens)).toEqual(
+      {
+        text: expected.repeat(500),
+        count: 1000,
+      }
+    )
   })
 
   it("redacts the full union of overlapping matches while keeping adjacent matches distinct", () => {

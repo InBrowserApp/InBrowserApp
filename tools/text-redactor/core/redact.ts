@@ -1,4 +1,4 @@
-import { isIPv4, isIPv6 } from "is-ip"
+import ipRegex from "ip-regex"
 import { findPhoneNumbersInText } from "libphonenumber-js/min"
 
 export const informationTypes = ["email", "phone", "ip", "card"] as const
@@ -14,6 +14,8 @@ const ipv4Pattern =
   /(?<![\p{L}\p{N}_.])(?:\d{1,3}\.){3}\d{1,3}(?![\p{L}\p{N}_]|\.\d)/gu
 const ipv6Candidate =
   /(?<![\p{L}\p{N}_.:])([\p{L}_][\p{L}\p{N}_-]*:)?[0-9a-f:][0-9a-f:.]*(?:%[\w.-]+)?/giu
+const ipv4Exact = ipRegex.v4({ exact: true })
+const ipv6Exact = ipRegex.v6({ exact: true })
 const compactCard = /(?<![\p{L}\p{N}])[1-9]\d{12,18}(?![\p{L}\p{N}])/gu
 const cardSpace = "[ \\u00a0\\u202f-]+"
 // Common group widths after the first four digits. Keep following expiry dates separate.
@@ -48,7 +50,7 @@ function validCard(value: string) {
 function findIPs(text: string): Range[] {
   const ranges: Range[] = []
   for (const match of text.matchAll(ipv4Pattern)) {
-    if (isIPv4(match[0])) {
+    if (ipv4Exact.test(match[0])) {
       ranges.push({
         start: match.index,
         end: match.index + match[0].length,
@@ -63,7 +65,11 @@ function findIPs(text: string): Range[] {
     const offset = /^[a-f0-9]+:$/i.test(label) ? 0 : label.length
     const address = value.slice(offset).split("%", 1)[0]!
     const next = text.slice(match.index + match[0].length)
-    if (!/^[\p{L}\p{N}_]/u.test(next) && isIPv6(address)) {
+    if (
+      address.length <= 45 &&
+      !/^[\p{L}\p{N}_]/u.test(next) &&
+      ipv6Exact.test(address)
+    ) {
       ranges.push({
         start: match.index + offset,
         end: match.index + value.length,
@@ -102,11 +108,13 @@ const findRanges: Record<InformationType, (text: string) => Range[]> = {
       kind: "email",
     })),
   phone: (text) =>
-    findPhoneNumbersInText(text).map(({ startsAt, endsAt }) => ({
-      start: startsAt,
-      end: endsAt,
-      kind: "phone",
-    })),
+    /[+＋]/u.test(text)
+      ? findPhoneNumbersInText(text).map(({ startsAt, endsAt }) => ({
+          start: startsAt,
+          end: endsAt,
+          kind: "phone",
+        }))
+      : [],
   ip: findIPs,
   card: (text) =>
     [compactCard, ...groupedCards].flatMap((pattern) =>

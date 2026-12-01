@@ -10,7 +10,7 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "is-ip": "catalog:",
+    "ip-regex": "catalog:",
     "libphonenumber-js": "catalog:"
   },
   "peerDependencies": {

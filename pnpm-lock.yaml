@@ -974,6 +974,9 @@ catalogs:
     iconv-lite:
       specifier: 0.7.3
       version: 0.7.3
+    ip-regex:
+      specifier: 5.0.0
+      version: 5.0.0
     ipfs-unixfs-exporter:
       specifier: ^16.2.3
       version: 16.2.3
@@ -17689,9 +17692,9 @@ importers:
       astro:
         specifier: 'catalog:'
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
-      is-ip:
+      ip-regex:
         specifier: 'catalog:'
-        version: 5.0.1
+        version: 5.0.0
       libphonenumber-js:
         specifier: 'catalog:'
         version: 1.13.17

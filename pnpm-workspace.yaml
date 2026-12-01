@@ -317,6 +317,7 @@ catalog:
   highlight.js: ^11.12.0
   highwayhasher: ^0.4.4
   husky: ^9.1.7
+  ip-regex: 5.0.0
   is-ip: ^5.0.1
   jmespath: ^0.16.0
   jpeg-lossless-decoder-js: ^2.1.2
