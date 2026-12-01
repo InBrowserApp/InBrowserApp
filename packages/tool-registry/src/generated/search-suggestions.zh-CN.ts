@@ -1079,6 +1079,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "GLB 转 glTF 转换器",
+    slug: "glb-to-gltf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "glTF 转 GLB 转换器",
     slug: "gltf-to-glb-converter",
   },

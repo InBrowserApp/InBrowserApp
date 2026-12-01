@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih file GLB",
+  "changeFile": "Ganti file",
+  "dropHint": "atau letakkan model .glb di sini",
+  "privacy": "Model tetap di perangkat Anda.",
+  "example": "Coba GLB bertekstur",
+  "working": "Memisahkan isi GLB…",
+  "failed": "GLB ini tidak dapat dibuka. Coba model glTF 2.0 biner lain.",
+  "ready": "Paket glTF siap diunduh",
+  "downloadZip": "Unduh ZIP glTF",
+  "textures": "Tekstur yang diekstrak",
+  "downloadTexture": "Unduh",
+  "noTextures": "Model ini tidak memiliki tekstur tersemat.",
+  "external": "Model ini merujuk ke file eksternal. Pertahankan file tersebut di jalur yang tercantum relatif terhadap glTF hasil ekspor."
+}

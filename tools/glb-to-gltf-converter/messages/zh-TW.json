@@ -1,0 +1,15 @@
+{
+  "chooseFile": "選擇 GLB 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將 .glb 模型拖放到這裡",
+  "privacy": "模型會留在此裝置上。",
+  "example": "試用帶貼圖的 GLB",
+  "working": "正在分離 GLB 檔案…",
+  "failed": "無法開啟此 GLB。請試用其他 glTF 2.0 二進位模型。",
+  "ready": "glTF 檔案包已準備好",
+  "downloadZip": "下載 glTF ZIP",
+  "textures": "擷取的紋理",
+  "downloadTexture": "下載",
+  "noTextures": "此模型沒有嵌入的紋理。",
+  "external": "此模型參照了外部檔案。請將這些檔案保留在匯出的 glTF 旁所列的路徑中。"
+}

@@ -1079,6 +1079,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "GLB till glTF-konverterare",
+    slug: "glb-to-gltf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "glTF till GLB-konverterare",
     slug: "gltf-to-glb-converter",
   },

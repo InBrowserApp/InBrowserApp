@@ -1,0 +1,15 @@
+{
+  "chooseFile": "GLB 파일 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 .glb 모델을 놓으세요",
+  "privacy": "모델은 이 기기에 보관됩니다.",
+  "example": "텍스처가 있는 GLB 사용하기",
+  "working": "GLB 파일을 분리하는 중…",
+  "failed": "이 GLB를 열 수 없습니다. 다른 glTF 2.0 바이너리 모델을 사용해 보세요.",
+  "ready": "glTF 패키지 준비됨",
+  "downloadZip": "glTF ZIP 다운로드",
+  "textures": "추출된 텍스처",
+  "downloadTexture": "다운로드",
+  "noTextures": "이 모델에는 내장된 텍스처가 없습니다.",
+  "external": "이 모델은 외부 파일을 참조합니다. 내보낸 glTF 옆에 표시된 경로를 유지하여 해당 파일을 보관하세요."
+}

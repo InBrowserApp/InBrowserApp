@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Choose GLB file",
+  "changeFile": "Change file",
+  "dropHint": "or drop a .glb model here",
+  "privacy": "Your model stays on this device.",
+  "example": "Try a textured GLB",
+  "working": "Separating GLB files…",
+  "failed": "Could not open this GLB. Try another glTF 2.0 binary model.",
+  "ready": "glTF package ready",
+  "downloadZip": "Download glTF ZIP",
+  "textures": "Extracted textures",
+  "downloadTexture": "Download",
+  "noTextures": "This model has no embedded textures.",
+  "external": "This model refers to external files. Keep them at the listed paths next to the exported glTF."
+}

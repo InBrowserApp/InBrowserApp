@@ -1,0 +1,4 @@
+{
+  "name": "GLB til glTF-konverterer",
+  "description": "Konverter en GLB-fil til separate glTF-, BIN- og teksturfiler. Last ned modellen som ZIP, eller trekk ut enkeltbilder i originalformatet."
+}

@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Välj GLB-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en .glb-modell här",
+  "privacy": "Din modell stannar på den här enheten.",
+  "example": "Prova GLB med textur",
+  "working": "Extraherar filer ur GLB…",
+  "failed": "Det gick inte att öppna GLB-filen. Prova en annan binär glTF 2.0-modell.",
+  "ready": "glTF-paketet är klart",
+  "downloadZip": "Ladda ner glTF som ZIP",
+  "textures": "Extraherade texturer",
+  "downloadTexture": "Ladda ner",
+  "noTextures": "Modellen har inga inbäddade texturer.",
+  "external": "Modellen hänvisar till externa filer. Behåll dem på de angivna sökvägarna i förhållande till den exporterade glTF-filen."
+}
