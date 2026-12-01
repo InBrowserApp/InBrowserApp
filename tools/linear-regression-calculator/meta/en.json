@@ -1,0 +1,4 @@
+{
+  "name": "Linear Regression Calculator",
+  "description": "Paste paired X and Y values to find the least-squares line, slope, intercept, and R². See the scatter plot and predict Y at any X."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for lineær regresjon",
+  "description": "Lim inn par med X- og Y-verdier for å finne regresjonslinjen med minste kvadraters metode, stigningstallet, konstantleddet og R². Se spredningsdiagrammet og prediker Y for valgfri X."
+}

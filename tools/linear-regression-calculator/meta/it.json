@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di regressione lineare",
+  "description": "Incolla coppie di valori X e Y per trovare la retta dei minimi quadrati, il coefficiente angolare, l’intercetta e R². Visualizza il grafico a dispersione e prevedi Y per qualsiasi X."
+}

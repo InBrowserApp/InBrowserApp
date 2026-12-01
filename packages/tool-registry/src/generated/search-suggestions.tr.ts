@@ -1528,6 +1528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "misc",
+    name: "Doğrusal Regresyon Hesaplayıcı",
+    slug: "linear-regression-calculator",
+  },
+  {
     category: "text",
     name: "Liste Karşılaştırıcı",
     slug: "list-comparer",

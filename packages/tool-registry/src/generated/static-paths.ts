@@ -28062,6 +28062,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "linear-regression-calculator",
+    language: "ar",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "de",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "en",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "es",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "fr",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "he",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "hi",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "id",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "it",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "ja",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "ko",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "ms",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "nl",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "no",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "pl",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "pt",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "ru",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "sv",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "th",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "tr",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "vi",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "linear-regression-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "list-comparer",
     language: "ar",
   },

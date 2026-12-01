@@ -1528,6 +1528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "misc",
+    name: "रैखिक प्रतिगमन कैलकुलेटर",
+    slug: "linear-regression-calculator",
+  },
+  {
     category: "text",
     name: "सूची तुलना टूल",
     slug: "list-comparer",

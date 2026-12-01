@@ -1,0 +1,4 @@
+{
+  "name": "Calculator voor lineaire regressie",
+  "description": "Plak X- en Y-waarden in paren en bereken de kleinste-kwadratenlijn, de richtingscoëfficiënt, het snijpunt met de Y-as en R². Bekijk het spreidingsdiagram en voorspel Y voor elke X."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Doğrusal Regresyon Hesaplayıcı",
+  "description": "X ve Y değer çiftlerini yapıştırın. En küçük kareler doğrusunu, eğimi, Y eksenini kestiği değeri ve R²'yi hesaplayın. Saçılım grafiğini görün ve istediğiniz X değeri için Y'yi tahmin edin."
+}

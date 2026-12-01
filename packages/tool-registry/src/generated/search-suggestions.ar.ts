@@ -1528,6 +1528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "misc",
+    name: "حاسبة الانحدار الخطي",
+    slug: "linear-regression-calculator",
+  },
+  {
     category: "text",
     name: "مقارن القوائم",
     slug: "list-comparer",

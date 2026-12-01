@@ -39010,6 +39010,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "linear-regression-calculator",
+    category: "misc",
+    icon: "activity",
+    tags: [
+      "linear regression",
+      "least squares",
+      "scatter plot",
+      "line of best fit",
+      "slope",
+      "intercept",
+      "r squared",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الانحدار الخطي",
+        description:
+          "الصق أزواج قيم X وY لحساب خط المربعات الصغرى وميله وتقاطعه مع محور Y ومعامل التحديد ⁦R²⁩. اعرض مخطط التشتت وتنبّأ بقيمة Y عند أي قيمة لـ X.",
+      },
+      de: {
+        name: "Rechner für lineare Regression",
+        description:
+          "Füge X-Y-Wertepaare ein und berechne die Regressionsgerade nach kleinsten Quadraten, Steigung, y-Achsenabschnitt und R². Sieh das Streudiagramm und prognostiziere Y für beliebige X-Werte.",
+      },
+      en: {
+        name: "Linear Regression Calculator",
+        description:
+          "Paste paired X and Y values to find the least-squares line, slope, intercept, and R². See the scatter plot and predict Y at any X.",
+      },
+      es: {
+        name: "Calculadora de regresión lineal",
+        description:
+          "Pega pares de valores X e Y para obtener la recta de mínimos cuadrados, la pendiente, la ordenada en el origen y R². Consulta el diagrama de dispersión y predice Y para cualquier X.",
+      },
+      fr: {
+        name: "Calculateur de régression linéaire",
+        description:
+          "Collez des couples de valeurs X et Y pour obtenir la droite des moindres carrés, sa pente, son ordonnée à l’origine et R². Visualisez le nuage de points et estimez Y pour tout X.",
+      },
+      he: {
+        name: "מחשבון רגרסיה ליניארית",
+        description:
+          "הדביקו זוגות של ערכי X ו־Y כדי לחשב את קו הריבועים הפחותים, השיפוע, החיתוך עם ציר Y ו־R². צפו בתרשים הפיזור וחזו את Y לכל ערך של X.",
+      },
+      hi: {
+        name: "रैखिक प्रतिगमन कैलकुलेटर",
+        description:
+          "X और Y के जोड़े पेस्ट करके न्यूनतम वर्ग रेखा, ढलान, Y-अंतःखंड और R² निकालें। प्रकीर्णन आरेख देखें और किसी भी X के लिए Y का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Regresi Linear",
+        description:
+          "Tempel pasangan X dan Y untuk mencari garis kuadrat terkecil, kemiringan, intersep Y, dan R². Lihat diagram pencar dan prediksi Y untuk nilai X pilihan Anda.",
+      },
+      it: {
+        name: "Calcolatore di regressione lineare",
+        description:
+          "Incolla coppie di valori X e Y per trovare la retta dei minimi quadrati, il coefficiente angolare, l’intercetta e R². Visualizza il grafico a dispersione e prevedi Y per qualsiasi X.",
+      },
+      ja: {
+        name: "線形回帰計算機",
+        description:
+          "対応する X と Y の値を貼り付け、最小二乗法による回帰直線、傾き、切片、R² を求めます。散布図を確認し、任意の X に対する Y を予測できます。",
+      },
+      ko: {
+        name: "선형 회귀 계산기",
+        description:
+          "짝을 이룬 X와 Y 값을 붙여 넣어 최소제곱 회귀선, 기울기, 절편과 R²를 구하세요. 산점도를 확인하고 원하는 X에서 Y를 예측할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Regresi Linear",
+        description:
+          "Tampal pasangan nilai X dan Y untuk mencari garis kuasa dua terkecil, kecerunan, pintasan-Y dan R². Lihat plot serakan dan ramalkan Y bagi sebarang nilai X.",
+      },
+      nl: {
+        name: "Calculator voor lineaire regressie",
+        description:
+          "Plak X- en Y-waarden in paren en bereken de kleinste-kwadratenlijn, de richtingscoëfficiënt, het snijpunt met de Y-as en R². Bekijk het spreidingsdiagram en voorspel Y voor elke X.",
+      },
+      no: {
+        name: "Kalkulator for lineær regresjon",
+        description:
+          "Lim inn par med X- og Y-verdier for å finne regresjonslinjen med minste kvadraters metode, stigningstallet, konstantleddet og R². Se spredningsdiagrammet og prediker Y for valgfri X.",
+      },
+      pl: {
+        name: "Kalkulator regresji liniowej",
+        description:
+          "Wklej pary wartości X i Y, aby wyznaczyć prostą metodą najmniejszych kwadratów oraz obliczyć współczynnik kierunkowy, wyraz wolny i R². Zobacz wykres punktowy i przewiduj Y dla dowolnego X.",
+      },
+      pt: {
+        name: "Calculadora de regressão linear",
+        description:
+          "Cole pares de valores X e Y para obter a reta de mínimos quadrados, a inclinação, o intercepto e R². Veja o gráfico de dispersão e preveja Y para qualquer X.",
+      },
+      ru: {
+        name: "Калькулятор линейной регрессии",
+        description:
+          "Вставьте пары значений X и Y, чтобы найти прямую методом наименьших квадратов, её коэффициенты и R². Посмотрите диаграмму рассеяния и спрогнозируйте Y при любом X.",
+      },
+      sv: {
+        name: "Kalkylator för linjär regression",
+        description:
+          "Klistra in par av X- och Y-värden för att beräkna regressionslinjen enligt minsta kvadratmetoden, lutningen, skärningen med Y-axeln och R². Se spridningsdiagrammet och förutsäg Y för valfritt X.",
+      },
+      th: {
+        name: "เครื่องคำนวณการถดถอยเชิงเส้น",
+        description:
+          "วางข้อมูล X และ Y เป็นคู่เพื่อหาเส้นถดถอยด้วยวิธีกำลังสองน้อยที่สุด พร้อมความชัน จุดตัดแกน Y และ R² ดูแผนภาพการกระจายและทำนายค่า Y จากค่า X ที่ระบุ",
+      },
+      tr: {
+        name: "Doğrusal Regresyon Hesaplayıcı",
+        description:
+          "X ve Y değer çiftlerini yapıştırın. En küçük kareler doğrusunu, eğimi, Y eksenini kestiği değeri ve R²'yi hesaplayın. Saçılım grafiğini görün ve istediğiniz X değeri için Y'yi tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính hồi quy tuyến tính",
+        description:
+          "Dán các cặp giá trị X và Y để tìm đường hồi quy theo phương pháp bình phương tối thiểu, hệ số góc, tung độ gốc và R². Xem biểu đồ phân tán và dự đoán Y tại mọi giá trị X.",
+      },
+      "zh-CN": {
+        name: "线性回归计算器",
+        description:
+          "粘贴成对的 X 和 Y 值，求出最小二乘回归直线、斜率、截距和 R²。查看散点图，并根据任意 X 预测 Y。",
+      },
+      "zh-TW": {
+        name: "線性迴歸計算機",
+        description:
+          "貼上成對的 X 和 Y 值，求出最小平方法迴歸直線、斜率、截距和 R²。查看散佈圖，並根據任意 X 預測 Y。",
+      },
+    },
+  },
+  {
     slug: "list-comparer",
     category: "text",
     icon: "file-text",
