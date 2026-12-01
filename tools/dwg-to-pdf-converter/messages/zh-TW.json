@@ -1,0 +1,18 @@
+{
+  "chooseFile": "選擇 DWG 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將 DWG 圖面拖放到這裡",
+  "privacy": "圖面會留在此裝置上。",
+  "example": "試用範例",
+  "reading": "正在讀取圖面…",
+  "failed": "無法開啟此 DWG。請試用其他副本，或在 CAD 軟體中將圖面另存為新的 DWG 檔案。",
+  "empty": "找不到可見的 2D 模型空間圖形。",
+  "preview": "圖面列印預覽",
+  "paperSize": "紙張大小",
+  "letter": "美規 Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "圖面已縮放至一張紙內。",
+  "download": "下載 PDF",
+  "working": "正在產生 PDF…",
+  "saveFailed": "無法產生 PDF。請再試一次下載。"
+}

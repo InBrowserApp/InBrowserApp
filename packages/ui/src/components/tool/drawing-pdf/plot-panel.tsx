@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react"
-import { millimeters } from "@workspace/svg-pdf/svg"
+import { millimeters, plotLayout, plotPdf } from "@workspace/dxf-drawing/plot"
 import {
   ToolPanelCard,
   ToolPanelCardContent,
@@ -9,10 +9,18 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { plotLayout, plotPdf } from "./plot"
-import type { PaperSize } from "@workspace/svg-pdf/svg"
-import type { PlotDrawing } from "./plot"
-import type English from "./messages/en.json"
+import type { PaperSize, PlotDrawing } from "@workspace/dxf-drawing/plot"
+
+export type PlotMessages = {
+  preview: string
+  paperSize: string
+  letter: string
+  dimensions: string
+  fitPaper: string
+  download: string
+  working: string
+  saveFailed: string
+}
 
 export function PlotPanel({
   drawing,
@@ -24,7 +32,7 @@ export function PlotPanel({
 }: {
   drawing: PlotDrawing
   filename: string
-  messages: typeof English
+  messages: PlotMessages
   lang: string
   size: PaperSize
   onSize: (size: PaperSize) => void
@@ -62,7 +70,10 @@ export function PlotPanel({
     try {
       const pdf = await plotPdf(drawing, size)
       if (controller.signal.aborted) return
-      downloadBlob(pdf, `${filename.replace(/\.dxf$/i, "") || "drawing"}.pdf`)
+      downloadBlob(
+        pdf,
+        `${filename.replace(/\.(?:dwg|dxf)$/i, "") || "drawing"}.pdf`
+      )
       setStatus(undefined)
     } catch {
       if (!controller.signal.aborted) setStatus("failed")

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "DWG-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een DWG-tekening hierheen",
+  "privacy": "Je tekening blijft op dit apparaat.",
+  "example": "Voorbeeld proberen",
+  "reading": "Tekening wordt gelezen…",
+  "failed": "Het DWG-bestand kon niet worden geopend. Probeer een andere kopie of sla de tekening op als een nieuw DWG-bestand in je CAD-programma.",
+  "empty": "Er is geen zichtbare 2D-geometrie in de modelruimte gevonden.",
+  "preview": "Voorbeeld van de tekening op papier",
+  "paperSize": "Papierformaat",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "De tekening wordt passend gemaakt op één vel.",
+  "download": "PDF downloaden",
+  "working": "PDF wordt gemaakt…",
+  "saveFailed": "De pdf kon niet worden gemaakt. Probeer opnieuw te downloaden."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "DWG-zu-PDF-Konverter",
+  "description": "Wandle AutoCAD-Zeichnungen im DWG-Format im Browser in Vektor-PDFs um. Prüfe die Vorschau auf A4, A3 oder US-Letter und lade das PDF herunter, ohne die Datei hochzuladen."
+}

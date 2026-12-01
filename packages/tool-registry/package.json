@@ -155,6 +155,7 @@
     "@tool/duplicate-file-finder": "workspace:*",
     "@tool/duration-calculator": "workspace:*",
     "@tool/dwg-to-dxf-converter": "workspace:*",
+    "@tool/dwg-to-pdf-converter": "workspace:*",
     "@tool/dwg-viewer": "workspace:*",
     "@tool/dxf-to-pdf-converter": "workspace:*",
     "@tool/dxf-to-svg-converter": "workspace:*",

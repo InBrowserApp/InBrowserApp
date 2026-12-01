@@ -13618,6 +13618,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dwg-to-pdf-converter",
+    language: "ar",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "de",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "en",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "es",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "fr",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "he",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "hi",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "id",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "it",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "ja",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "ko",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "ms",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "nl",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "no",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "pl",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "pt",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "ru",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "sv",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "th",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "tr",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "vi",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "dwg-to-pdf-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "dwg-viewer",
     language: "ar",
   },

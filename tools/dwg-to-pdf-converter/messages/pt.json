@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Escolher arquivo DWG",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "ou solte aqui um desenho DWG",
+  "privacy": "Seu desenho fica neste dispositivo.",
+  "example": "Experimentar um exemplo",
+  "reading": "Lendo o desenho…",
+  "failed": "Não foi possível abrir o arquivo DWG. Tente outra cópia ou salve o desenho como um novo arquivo DWG no seu programa CAD.",
+  "empty": "Nenhuma geometria 2D visível foi encontrada no espaço do modelo.",
+  "preview": "Prévia do desenho no papel",
+  "paperSize": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "O desenho é ajustado a uma única folha.",
+  "download": "Baixar PDF",
+  "working": "Criando PDF…",
+  "saveFailed": "Não foi possível criar o PDF. Tente baixar novamente."
+}
