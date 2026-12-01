@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tamaño de muestra para encuestas",
+  "description": "Estima cuántas respuestas completas necesitas para una encuesta según el nivel de confianza y el margen de error. Indica el tamaño de una población finita para ajustar el cálculo."
+}

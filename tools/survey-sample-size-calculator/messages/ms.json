@@ -1,0 +1,18 @@
+{
+  "confidence": "Aras keyakinan (%)",
+  "margin": "Margin ralat (%)",
+  "proportion": "Perkadaran populasi dijangka (%)",
+  "population": "Saiz populasi (pilihan)",
+  "populationHint": "Biarkan kosong jika populasi besar atau saiznya tidak diketahui.",
+  "example": "Guna contoh",
+  "required": "Saiz sampel yang diperlukan",
+  "responses": "Respons tinjauan lengkap",
+  "largePopulation": "Bagi populasi besar",
+  "empty": "Masukkan tetapan tinjauan untuk melihat saiz sampel.",
+  "invalidPercentage": "Masukkan peratusan yang lebih daripada 0 dan kurang daripada 100.",
+  "invalidPopulation": "Masukkan integer positif.",
+  "outOfRange": "Cuba gunakan margin ralat yang lebih besar atau masukkan saiz populasi.",
+  "copy": "Salin saiz sampel",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

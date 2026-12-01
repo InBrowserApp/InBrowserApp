@@ -2658,6 +2658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "misc",
+    name: "Kalkulator Saiz Sampel Tinjauan",
+    slug: "survey-sample-size-calculator",
+  },
+  {
     category: "image",
     name: "Pengoptimum SVG",
     slug: "svg-optimizer",

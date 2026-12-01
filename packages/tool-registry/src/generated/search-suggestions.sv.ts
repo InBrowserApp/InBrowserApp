@@ -2658,6 +2658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "misc",
+    name: "Kalkylator för stickprovsstorlek i enkäter",
+    slug: "survey-sample-size-calculator",
+  },
+  {
     category: "image",
     name: "SVG-optimerare",
     slug: "svg-optimizer",

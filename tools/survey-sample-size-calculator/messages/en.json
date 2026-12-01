@@ -1,0 +1,18 @@
+{
+  "confidence": "Confidence level (%)",
+  "margin": "Margin of error (%)",
+  "proportion": "Expected proportion (%)",
+  "population": "Population size (optional)",
+  "populationHint": "Leave blank for a large or unknown population.",
+  "example": "Load example",
+  "required": "Required sample size",
+  "responses": "Completed responses",
+  "largePopulation": "For a large population",
+  "empty": "Enter the survey settings to see the sample size.",
+  "invalidPercentage": "Enter a percentage greater than 0 and less than 100.",
+  "invalidPopulation": "Enter a positive whole number.",
+  "outOfRange": "Try a larger margin of error or enter the population size.",
+  "copy": "Copy sample size",
+  "copied": "Copied",
+  "copyFailed": "Could not copy"
+}

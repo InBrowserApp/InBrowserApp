@@ -1,0 +1,18 @@
+{
+  "confidence": "Konfidenzniveau (%)",
+  "margin": "Fehlermarge (%)",
+  "proportion": "Erwarteter Anteil (%)",
+  "population": "Populationsgröße (optional)",
+  "populationHint": "Lass das Feld bei einer großen oder unbekannten Grundgesamtheit leer.",
+  "example": "Beispiel laden",
+  "required": "Nötige Stichprobengröße",
+  "responses": "Vollständige Antworten",
+  "largePopulation": "Für eine große Grundgesamtheit",
+  "empty": "Gib die Umfrageparameter ein, um die Stichprobengröße zu sehen.",
+  "invalidPercentage": "Gib einen Prozentwert größer als 0 und kleiner als 100 ein.",
+  "invalidPopulation": "Gib eine positive ganze Zahl ein.",
+  "outOfRange": "Versuche es mit einer größeren Fehlermarge oder gib die Populationsgröße an.",
+  "copy": "Stichprobengröße kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

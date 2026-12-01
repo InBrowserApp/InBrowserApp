@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for utvalgsstørrelse i spørreundersøkelser",
+  "description": "Anslå hvor mange fullførte svar du trenger for et valgt konfidensnivå og en valgt feilmargin. Oppgi populasjonsstørrelsen for å ta hensyn til en endelig gruppe."
+}

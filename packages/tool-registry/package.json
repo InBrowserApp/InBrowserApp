@@ -538,6 +538,7 @@
     "@tool/stl-viewer": "workspace:*",
     "@tool/stopwatch": "workspace:*",
     "@tool/subtitle-converter": "workspace:*",
+    "@tool/survey-sample-size-calculator": "workspace:*",
     "@tool/svg-optimizer": "workspace:*",
     "@tool/svg-to-dxf-converter": "workspace:*",
     "@tool/svg-to-image-converter": "workspace:*",

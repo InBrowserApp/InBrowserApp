@@ -1,0 +1,18 @@
+{
+  "confidence": "Tingkat kepercayaan (%)",
+  "margin": "Margin galat (%)",
+  "proportion": "Perkiraan proporsi populasi (%)",
+  "population": "Ukuran populasi (opsional)",
+  "populationHint": "Kosongkan jika populasinya besar atau ukurannya tidak diketahui.",
+  "example": "Gunakan contoh",
+  "required": "Ukuran sampel yang diperlukan",
+  "responses": "Respons survei lengkap",
+  "largePopulation": "Untuk populasi besar",
+  "empty": "Masukkan pengaturan survei untuk melihat ukuran sampel.",
+  "invalidPercentage": "Masukkan persentase yang lebih dari 0 dan kurang dari 100.",
+  "invalidPopulation": "Masukkan bilangan bulat positif.",
+  "outOfRange": "Coba gunakan margin galat yang lebih besar atau masukkan ukuran populasi.",
+  "copy": "Salin ukuran sampel",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

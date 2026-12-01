@@ -1,0 +1,18 @@
+{
+  "confidence": "信頼水準 (%)",
+  "margin": "許容誤差 (%)",
+  "proportion": "想定する母比率 (%)",
+  "population": "母集団の大きさ（任意）",
+  "populationHint": "母集団が大きいか不明な場合は空欄にします。",
+  "example": "例を入力",
+  "required": "必要なサンプルサイズ",
+  "responses": "完了した回答数",
+  "largePopulation": "母集団が大きい場合",
+  "empty": "調査条件を入力するとサンプルサイズが表示されます。",
+  "invalidPercentage": "0より大きく100未満の割合を入力してください。",
+  "invalidPopulation": "正の整数を入力してください。",
+  "outOfRange": "許容誤差を大きくするか、母集団の大きさを入力してください。",
+  "copy": "サンプルサイズをコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした"
+}

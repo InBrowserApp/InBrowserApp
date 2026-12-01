@@ -1,0 +1,4 @@
+{
+  "name": "Survey Sample Size Calculator",
+  "description": "Estimate how many completed survey responses you need for a chosen confidence level and margin of error. Enter a population size to account for a finite group."
+}

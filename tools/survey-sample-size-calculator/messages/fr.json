@@ -1,0 +1,18 @@
+{
+  "confidence": "Niveau de confiance (%)",
+  "margin": "Marge d’erreur (%)",
+  "proportion": "Proportion attendue (%)",
+  "population": "Taille de la population (facultative)",
+  "populationHint": "Laissez ce champ vide si la population est grande ou de taille inconnue.",
+  "example": "Charger un exemple",
+  "required": "Taille d’échantillon requise",
+  "responses": "Réponses complètes",
+  "largePopulation": "Pour une grande population",
+  "empty": "Saisissez les paramètres du sondage pour afficher la taille de l’échantillon.",
+  "invalidPercentage": "Saisissez un pourcentage strictement compris entre 0 et 100.",
+  "invalidPopulation": "Saisissez un entier strictement positif.",
+  "outOfRange": "Essayez une marge d’erreur plus grande ou indiquez la taille de la population.",
+  "copy": "Copier la taille d’échantillon",
+  "copied": "Copié",
+  "copyFailed": "Impossible de copier"
+}

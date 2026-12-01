@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för stickprovsstorlek i enkäter",
+  "description": "Uppskatta hur många fullständiga enkätsvar du behöver för en vald konfidensnivå och felmarginal. Ange populationens storlek för att ta hänsyn till en ändlig grupp."
+}

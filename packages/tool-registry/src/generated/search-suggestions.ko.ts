@@ -2658,6 +2658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "misc",
+    name: "설문 표본 크기 계산기",
+    slug: "survey-sample-size-calculator",
+  },
+  {
     category: "image",
     name: "SVG 최적화 도구",
     slug: "svg-optimizer",

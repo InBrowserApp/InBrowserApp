@@ -2658,6 +2658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "misc",
+    name: "Kalkulator Ukuran Sampel Survei",
+    slug: "survey-sample-size-calculator",
+  },
+  {
     category: "image",
     name: "Pengoptimal SVG",
     slug: "svg-optimizer",

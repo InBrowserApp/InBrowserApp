@@ -1,0 +1,18 @@
+{
+  "confidence": "Poziom ufności (%)",
+  "margin": "Margines błędu (%)",
+  "proportion": "Oczekiwany odsetek (%)",
+  "population": "Liczebność populacji (opcjonalnie)",
+  "populationHint": "Pozostaw pole puste, jeśli populacja jest duża lub jej liczebność jest nieznana.",
+  "example": "Wczytaj przykład",
+  "required": "Wymagana wielkość próby",
+  "responses": "Wypełnione ankiety",
+  "largePopulation": "Dla dużej populacji",
+  "empty": "Podaj parametry ankiety, aby zobaczyć wielkość próby.",
+  "invalidPercentage": "Wpisz procent większy od 0 i mniejszy od 100.",
+  "invalidPopulation": "Wpisz dodatnią liczbę całkowitą.",
+  "outOfRange": "Zwiększ margines błędu lub podaj liczebność populacji.",
+  "copy": "Skopiuj wielkość próby",
+  "copied": "Skopiowano",
+  "copyFailed": "Kopiowanie się nie powiodło"
+}

@@ -1,0 +1,18 @@
+{
+  "confidence": "Konfidensnivå (%)",
+  "margin": "Felmarginal (%)",
+  "proportion": "Förväntad andel (%)",
+  "population": "Populationsstorlek (valfritt)",
+  "populationHint": "Lämna fältet tomt för en stor eller okänd population.",
+  "example": "Ladda exempel",
+  "required": "Nödvändig stickprovsstorlek",
+  "responses": "Fullständiga enkätsvar",
+  "largePopulation": "För en stor population",
+  "empty": "Ange enkätens inställningar för att se stickprovsstorleken.",
+  "invalidPercentage": "Ange ett procenttal som är större än 0 och mindre än 100.",
+  "invalidPopulation": "Ange ett positivt heltal.",
+  "outOfRange": "Prova en större felmarginal eller ange populationsstorleken.",
+  "copy": "Kopiera stickprovsstorlek",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

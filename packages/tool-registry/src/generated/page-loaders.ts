@@ -671,6 +671,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "stl-viewer": () => import("@tool/stl-viewer/page"),
   stopwatch: () => import("@tool/stopwatch/page"),
   "subtitle-converter": () => import("@tool/subtitle-converter/page"),
+  "survey-sample-size-calculator": () =>
+    import("@tool/survey-sample-size-calculator/page"),
   "svg-optimizer": () => import("@tool/svg-optimizer/page"),
   "svg-to-dxf-converter": () => import("@tool/svg-to-dxf-converter/page"),
   "svg-to-image-converter": () => import("@tool/svg-to-image-converter/page"),

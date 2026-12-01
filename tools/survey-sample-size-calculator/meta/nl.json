@@ -1,0 +1,4 @@
+{
+  "name": "Steekproefgrootte voor enquêtes berekenen",
+  "description": "Schat hoeveel ingevulde enquêtes je nodig hebt voor een gekozen betrouwbaarheidsniveau en foutmarge. Vul de populatiegrootte in om rekening te houden met een eindige groep."
+}

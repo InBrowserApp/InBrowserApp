@@ -1,0 +1,18 @@
+{
+  "confidence": "置信水平 (%)",
+  "margin": "误差范围 (%)",
+  "proportion": "预期总体比例 (%)",
+  "population": "总体规模（可选）",
+  "populationHint": "总体很大或未知时留空。",
+  "example": "加载示例",
+  "required": "所需样本量",
+  "responses": "完整回复数",
+  "largePopulation": "总体很大时",
+  "empty": "输入调查设置以查看样本量。",
+  "invalidPercentage": "请输入大于 0 且小于 100 的百分比。",
+  "invalidPopulation": "请输入正整数。",
+  "outOfRange": "请尝试增大误差范围或输入总体规模。",
+  "copy": "复制样本量",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}
