@@ -23,7 +23,7 @@ Gunakan `(s)`, `(l)`, `(g)` dan `(aq)` untuk pepejal, cecair, gas dan larutan ak
 
 Pilih **Salin LaTeX** untuk mendapatkan perintah seperti `\ce{H2O}`. Gunakannya dalam dokumen LaTeX dengan pakej `mhchem` atau editor yang menyokongnya. Anda juga boleh menampal perintah `\ce{...}` sedia ada.
 
-Pilih **Muat turun SVG** untuk imej vektor yang boleh diubah saiznya. Penyuntingan, pratonton dan eksport berjalan dalam pelayar anda.
+Pilih **SVG** untuk imej vektor yang boleh diubah saiznya. Penyuntingan, pratonton dan eksport berjalan dalam pelayar anda.
 
 **Salin imej** menyalin pratonton sebagai PNG berlatar belakang lutsinar. Untuk menyimpan fail, pilih PNG dalam menu muat turun.
 

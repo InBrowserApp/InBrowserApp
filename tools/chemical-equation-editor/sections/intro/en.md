@@ -23,7 +23,7 @@ Use `(s)`, `(l)`, `(g)`, and `(aq)` for solid, liquid, gas, and aqueous species.
 
 Choose **Copy LaTeX** to get a command such as `\ce{H2O}`. Use it in a LaTeX document with the `mhchem` package or in another editor that supports mhchem. You can also paste an existing `\ce{...}` command into this editor.
 
-Choose **Download SVG** for a vector image you can resize in a presentation, diagram, or document. Editing, preview, and export run in your browser.
+Choose **SVG** for a vector image you can resize in a presentation, diagram, or document. Editing, preview, and export run in your browser.
 
 **Copy image** copies the preview as a transparent PNG. Choose PNG from the download menu to save the same image as a file.
 

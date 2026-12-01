@@ -23,7 +23,7 @@ Użyj `(s)`, `(l)`, `(g)` i `(aq)` dla ciała stałego, cieczy, gazu i roztworu 
 
 Wybierz **Kopiuj LaTeX**, by otrzymać polecenie takie jak `\ce{H2O}`. Użyj go w LaTeX z pakietem `mhchem` lub w obsługującym go edytorze. Możesz też wkleić istniejące polecenie `\ce{...}`.
 
-Wybierz **Pobierz SVG**, aby uzyskać skalowalny obraz wektorowy. Edycja, podgląd i eksport działają w przeglądarce.
+Wybierz **SVG**, aby uzyskać skalowalny obraz wektorowy. Edycja, podgląd i eksport działają w przeglądarce.
 
 **Kopiuj obraz** kopiuje podgląd w formacie PNG z przezroczystym tłem. Aby zapisać plik, wybierz PNG w menu pobierania.
 

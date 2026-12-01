@@ -23,7 +23,7 @@ Katı, sıvı, gaz ve sulu çözelti için `(s)`, `(l)`, `(g)` ve `(aq)` kullan�
 
 `\ce{H2O}` gibi bir komut almak için **LaTeX kopyala** seçin; bunu `mhchem` paketli LaTeX belgesinde veya destekleyen bir düzenleyicide kullanın. Mevcut `\ce{...}` komutunu da yapıştırabilirsiniz.
 
-Boyutlandırılabilir vektör görseli için **SVG indir** seçin. Düzenleme, önizleme ve dışa aktarma tarayıcınızda çalışır.
+Boyutlandırılabilir vektör görseli için **SVG** seçin. Düzenleme, önizleme ve dışa aktarma tarayıcınızda çalışır.
 
 **Görseli kopyala** önizlemeyi şeffaf arka planlı PNG olarak kopyalar. Dosyayı kaydetmek için indirme menüsünden PNG’yi seçin.
 

@@ -28,9 +28,7 @@
   "copy": "LaTeX をコピー",
   "copied": "コピーしました",
   "copyFailed": "コピーできませんでした",
-  "download": "SVG をダウンロード",
+  "download": "ダウンロード",
   "copyImage": "画像をコピー",
-  "downloadMenu": "ダウンロード",
-  "downloadPng": "PNG をダウンロード",
   "exportError": "PNG を作成できませんでした。代わりに SVG をダウンロードしてください。"
 }

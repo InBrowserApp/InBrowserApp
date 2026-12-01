@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
@@ -23,6 +23,12 @@ export function ExportActions({
   const [exportStatus, setExportStatus] = useState<
     "idle" | "busy" | "copied" | "copyFailed" | "downloadFailed"
   >("idle")
+
+  useEffect(() => {
+    if (exportStatus !== "copied") return
+    const timer = window.setTimeout(() => setExportStatus("idle"), 1600)
+    return () => window.clearTimeout(timer)
+  }, [exportStatus])
 
   async function usePng(action: "copy" | "download") {
     if (!preview) return
@@ -78,7 +84,7 @@ export function ExportActions({
               disabled={!preview}
             >
               <Download data-icon="inline-start" aria-hidden="true" />
-              {messages.downloadMenu}
+              {messages.download}
               <ChevronDown data-icon="inline-end" aria-hidden="true" />
             </Button>
           </DropdownMenuTrigger>
@@ -90,7 +96,7 @@ export function ExportActions({
               disabled={exportStatus === "busy"}
               onSelect={() => void usePng("download")}
             >
-              {messages.downloadPng}
+              <bdi>PNG</bdi>
             </DropdownMenuItem>
             <DropdownMenuItem
               onSelect={() => {
@@ -101,7 +107,7 @@ export function ExportActions({
                 )
               }}
             >
-              {messages.download}
+              <bdi>SVG</bdi>
             </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>

@@ -28,9 +28,7 @@
   "copy": "העתקת LaTeX",
   "copied": "הועתק",
   "copyFailed": "לא ניתן להעתיק",
-  "download": "הורדת SVG",
+  "download": "הורדה",
   "copyImage": "העתקת תמונה",
-  "downloadMenu": "הורדה",
-  "downloadPng": "הורדת PNG",
   "exportError": "לא ניתן ליצור קובץ PNG. אפשר לנסות להוריד את התרשים כ-SVG."
 }

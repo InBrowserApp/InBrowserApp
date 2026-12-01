@@ -28,9 +28,7 @@
   "copy": "Salin LaTeX",
   "copied": "Disalin",
   "copyFailed": "Tidak dapat menyalin",
-  "download": "Unduh SVG",
+  "download": "Unduh",
   "copyImage": "Salin gambar",
-  "downloadMenu": "Unduh",
-  "downloadPng": "Unduh PNG",
   "exportError": "PNG tidak dapat dibuat. Coba unduh diagram dalam format SVG."
 }

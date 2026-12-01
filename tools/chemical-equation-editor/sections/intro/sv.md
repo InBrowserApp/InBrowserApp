@@ -23,7 +23,7 @@ Använd `(s)`, `(l)`, `(g)` och `(aq)` för fast, flytande, gas och vattenlösni
 
 Välj **Kopiera LaTeX** för ett kommando som `\ce{H2O}`. Använd det i LaTeX med paketet `mhchem` eller i en redigerare med stöd för det. Du kan också klistra in ett befintligt `\ce{...}`-kommando.
 
-Välj **Ladda ner SVG** för en skalbar vektorbild. Redigering, förhandsvisning och export sker i webbläsaren.
+Välj **SVG** för en skalbar vektorbild. Redigering, förhandsvisning och export sker i webbläsaren.
 
 **Kopiera bild** kopierar förhandsvisningen som en PNG med genomskinlig bakgrund. Välj PNG i nedladdningsmenyn för att spara bilden.
 

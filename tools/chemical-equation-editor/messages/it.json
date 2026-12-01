@@ -28,9 +28,7 @@
   "copy": "Copia LaTeX",
   "copied": "Copiato",
   "copyFailed": "Impossibile copiare",
-  "download": "Scarica SVG",
+  "download": "Scarica",
   "copyImage": "Copia immagine",
-  "downloadMenu": "Scarica",
-  "downloadPng": "Scarica PNG",
   "exportError": "Impossibile creare il PNG. Prova a scaricare l’SVG."
 }

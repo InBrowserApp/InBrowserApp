@@ -23,7 +23,7 @@ Gebruik `(s)`, `(l)`, `(g)` en `(aq)` voor vast, vloeibaar, gas en waterige oplo
 
 Kies **LaTeX kopiëren** voor een opdracht zoals `\ce{H2O}`. Gebruik die in LaTeX met het pakket `mhchem` of een ondersteunde editor. Je kunt ook een bestaande opdracht `\ce{...}` plakken.
 
-Kies **SVG downloaden** voor een schaalbare vectorafbeelding. Bewerken, voorbeeld en export werken in je browser.
+Kies **SVG** voor een schaalbare vectorafbeelding. Bewerken, voorbeeld en export werken in je browser.
 
 **Afbeelding kopiëren** kopieert het voorbeeld als PNG met een transparante achtergrond. Kies PNG in het downloadmenu om het bestand op te slaan.
 
