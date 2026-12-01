@@ -49,12 +49,15 @@ function readParserError(document: Document) {
   ) {
     return root.textContent
   }
+  // Chromium inserts a diagnostic block into the parsed document.
   for (const marker of document.getElementsByTagNameNS(
     htmlNamespace,
     "parsererror"
   )) {
     if (!marker.hasAttribute("style") || marker.children.length !== 3) continue
-    const [heading, detail, footer] = marker.children
+    const heading = marker.children[0]!
+    const detail = marker.children[1]!
+    const footer = marker.children[2]!
     if (
       heading.localName === "h3" &&
       detail.localName === "div" &&
