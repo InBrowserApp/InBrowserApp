@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "MIDI 合并与音轨拆分",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "MIDI 监视器",
     slug: "midi-monitor",
   },

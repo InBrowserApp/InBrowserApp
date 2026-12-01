@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "איחוד קובצי MIDI ופיצול רצועות",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "מוניטור MIDI",
     slug: "midi-monitor",
   },

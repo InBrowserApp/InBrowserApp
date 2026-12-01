@@ -1,0 +1,4 @@
+{
+  "name": "MIDI-Dateien zusammenfügen und aufteilen",
+  "description": "Reihe MIDI-Dateien aneinander oder teile eine Datei nach Spuren oder Kanälen auf. Lade bearbeitbare MIDI-Dateien oder alle Teile als ZIP herunter. Tempowechsel bleiben erhalten."
+}

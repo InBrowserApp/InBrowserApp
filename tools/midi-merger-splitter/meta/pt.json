@@ -1,0 +1,4 @@
+{
+  "name": "Unir arquivos MIDI e separar faixas",
+  "description": "Junte arquivos MIDI em sequência ou separe um MIDI por faixa ou canal. Preserve as mudanças de andamento e baixe arquivos MIDI editáveis ou um ZIP com todas as partes."
+}

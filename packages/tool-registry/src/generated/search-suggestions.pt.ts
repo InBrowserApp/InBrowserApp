@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Unir arquivos MIDI e separar faixas",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "Monitor MIDI",
     slug: "midi-monitor",
   },

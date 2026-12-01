@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Penggabung MIDI dan Pemisah Track",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "Monitor MIDI",
     slug: "midi-monitor",
   },

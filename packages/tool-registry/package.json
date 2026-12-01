@@ -316,6 +316,7 @@
     "@tool/microphone-test": "workspace:*",
     "@tool/microsoft-word-to-pdf-converter": "workspace:*",
     "@tool/microsoft-word-viewer": "workspace:*",
+    "@tool/midi-merger-splitter": "workspace:*",
     "@tool/midi-monitor": "workspace:*",
     "@tool/midi-player": "workspace:*",
     "@tool/midi-to-musicxml-converter": "workspace:*",

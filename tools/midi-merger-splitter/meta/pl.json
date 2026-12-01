@@ -1,0 +1,4 @@
+{
+  "name": "Łączenie plików MIDI i rozdzielanie ścieżek",
+  "description": "Połącz pliki MIDI w jedną sekwencję lub rozdziel plik na ścieżki albo kanały. Zachowaj zmiany tempa i pobierz edytowalne pliki MIDI lub wszystkie części w pliku ZIP."
+}

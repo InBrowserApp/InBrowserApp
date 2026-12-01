@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Gabung Fail MIDI dan Pisahkan Trek",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "Monitor MIDI",
     slug: "midi-monitor",
   },

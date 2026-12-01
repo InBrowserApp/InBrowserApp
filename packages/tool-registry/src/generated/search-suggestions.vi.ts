@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Ghép tệp MIDI và tách rãnh",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "Bộ theo dõi MIDI",
     slug: "midi-monitor",
   },

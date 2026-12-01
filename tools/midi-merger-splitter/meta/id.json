@@ -1,0 +1,4 @@
+{
+  "name": "Penggabung MIDI dan Pemisah Track",
+  "description": "Gabungkan berkas MIDI secara berurutan atau pisahkan berkas MIDI berdasarkan track atau kanal. Pertahankan perubahan tempo dan unduh berkas MIDI yang dapat diedit atau ZIP berisi semua bagian."
+}

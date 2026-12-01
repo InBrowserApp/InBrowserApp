@@ -34,6 +34,7 @@ export function FileMergePanel({
   onRemove,
   sample,
   children,
+  fileActions,
 }: {
   lang: string
   accept: string
@@ -45,6 +46,7 @@ export function FileMergePanel({
   onRemove: (id: number) => void
   sample: () => File[]
   children: ReactNode
+  fileActions?: (id: number, index: number) => ReactNode
 }) {
   const input = useRef<HTMLInputElement>(null)
   const picker = useRef<HTMLButtonElement>(null)
@@ -108,7 +110,7 @@ export function FileMergePanel({
               </Button>
             </div>
             <ul aria-label={m.files} className="divide-y rounded-lg border">
-              {files.map(({ id, name, count }) => (
+              {files.map(({ id, name, count }, index) => (
                 <li
                   key={id}
                   className="flex min-w-0 items-center gap-3 py-2 ps-3 pe-2"
@@ -141,6 +143,7 @@ export function FileMergePanel({
                       )}
                     </p>
                   </div>
+                  {fileActions?.(id, index)}
                   <Button
                     variant="ghost"
                     size="icon"

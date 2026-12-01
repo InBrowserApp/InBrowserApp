@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Fusion de fichiers MIDI et séparation de pistes",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "Moniteur MIDI",
     slug: "midi-monitor",
   },

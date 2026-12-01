@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "MIDI-bestanden samenvoegen en sporen splitsen",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "MIDI-monitor",
     slug: "midi-monitor",
   },

@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "دمج ملفات MIDI وتقسيم مساراتها",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "مراقب MIDI",
     slug: "midi-monitor",
   },

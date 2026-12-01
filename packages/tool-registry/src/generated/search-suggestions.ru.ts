@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Объединение MIDI и разделение на дорожки",
+    slug: "midi-merger-splitter",
+  },
+  {
+    category: "music",
     name: "MIDI-монитор",
     slug: "midi-monitor",
   },
