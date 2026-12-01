@@ -46278,6 +46278,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tcx-viewer",
+    language: "ar",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "de",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "en",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "es",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "fr",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "he",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "hi",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "id",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "it",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "ja",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "ko",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "ms",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "nl",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "no",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "pl",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "pt",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "ru",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "sv",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "th",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "tr",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "vi",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "tcx-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "test-email-address-generator",
     language: "ar",
   },

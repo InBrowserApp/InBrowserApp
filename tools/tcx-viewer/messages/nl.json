@@ -1,0 +1,20 @@
+{
+  "chooseFile": "TCX-bestand openen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep het hierheen",
+  "privacy": "Je TCX-bestand blijft in je browser.",
+  "example": "Voorbeeld proberen",
+  "map": "Kaart met TCX-track",
+  "fit": "Hele track tonen",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen",
+  "loading": "TCX-bestand lezen…",
+  "invalid": "Kan dit TCX-bestand niet lezen. Kies een geldig TCX-bestand met een activiteit of route.",
+  "noGps": "Dit bestand bevat geen gps-punten om op de kaart te tonen of naar GPX te exporteren.",
+  "download": "GPX downloaden",
+  "gpsPoints": "Gps-punten",
+  "distance": "Vastgelegde afstand",
+  "duration": "Vastgelegde duur",
+  "heartRate": "Gemiddelde hartslag",
+  "beats": "{value} bpm"
+}

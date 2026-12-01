@@ -2,15 +2,13 @@ import FitParser, {
   fitTimestampToUnixMilliseconds,
   type ParsedFit,
 } from "fit-file-parser"
-import { escapeXml } from "@workspace/geospatial/xml"
-import type { Feature } from "geojson"
+import {
+  gpxTrackFeatures,
+  writeGpxTracks,
+  type GpxTrackPoint,
+} from "@workspace/geospatial/gpx"
 
-type TrackPoint = {
-  lat: number
-  lon: number
-  elevation?: number
-  time?: Date
-}
+export { gpxTrackFeatures as mapFeatures }
 
 const parser = new FitParser({ force: false, strict: true })
 // Below this FIT timestamp threshold, the value represents a relative offset.
@@ -44,8 +42,8 @@ function readPart(data: ParsedFit) {
     .flatMap((time) => (time ? [+time] : []))
     .sort((first, second) => first - second)
 
-  const segments: TrackPoint[][] = []
-  let active: TrackPoint[] | undefined
+  const segments: GpxTrackPoint[][] = []
+  let active: GpxTrackPoint[] | undefined
   let boundary = 0
   let recordedDistance: number | undefined
   let heartRateSum = 0
@@ -81,7 +79,10 @@ function readPart(data: ParsedFit) {
     active.push({
       lat,
       lon,
-      time: time && +time >= firstAbsoluteTimestamp ? time : undefined,
+      time:
+        time && +time >= firstAbsoluteTimestamp
+          ? time.toISOString()
+          : undefined,
       elevation: record.enhanced_altitude ?? record.altitude,
     })
   }
@@ -123,37 +124,6 @@ export async function readFit(buffer: ArrayBuffer) {
   }
 }
 
-export function mapFeatures(segments: TrackPoint[][]): Feature[] {
-  return segments.map((segment) => ({
-    type: "Feature",
-    properties: {},
-    geometry:
-      segment.length === 1
-        ? { type: "Point", coordinates: [segment[0]!.lon, segment[0]!.lat] }
-        : {
-            type: "LineString",
-            coordinates: segment.map(({ lon, lat }) => [lon, lat]),
-          },
-  }))
-}
-
-function decimal(value: number) {
-  return value.toFixed(9).replace(/\.?0+$/, "")
-}
-
-export function exportGpx(segments: TrackPoint[][], name: string) {
-  const track = segments.map((segment) => {
-    const points = segment.map(
-      ({ lat, lon, elevation, time }) =>
-        `<trkpt lat="${decimal(lat)}" lon="${decimal(lon)}">${elevation === undefined ? "" : `<ele>${decimal(elevation)}</ele>`}${time ? `<time>${time.toISOString()}</time>` : ""}</trkpt>`
-    )
-    return `<trkseg>\n${points.join("\n")}\n</trkseg>`
-  })
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="InBrowser.App" xmlns="http://www.topografix.com/GPX/1/1">
-<trk><name>${escapeXml(name)}</name>
-${track.join("\n")}
-</trk>
-</gpx>
-`
+export function exportGpx(segments: GpxTrackPoint[][], name: string) {
+  return writeGpxTracks([{ name, segments }])
 }

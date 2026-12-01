@@ -1,0 +1,20 @@
+{
+  "chooseFile": "TCX ファイルを開く",
+  "changeFile": "ファイルを変更",
+  "dropHint": "または、ここにドロップ",
+  "privacy": "TCX ファイルはブラウザー内で処理されます。",
+  "example": "サンプルを試す",
+  "map": "TCX トラックの地図",
+  "fit": "全体を表示",
+  "zoomIn": "拡大",
+  "zoomOut": "縮小",
+  "loading": "TCX ファイルを読み込み中…",
+  "invalid": "TCX ファイルを読み込めませんでした。有効なアクティビティまたはコースのファイルを選択してください。",
+  "noGps": "このファイルには GPS の記録地点がありません。地図表示と GPX の書き出しには GPS の記録が必要です。",
+  "download": "GPX をダウンロード",
+  "gpsPoints": "GPS の記録地点数",
+  "distance": "記録距離",
+  "duration": "記録時間",
+  "heartRate": "平均心拍数",
+  "beats": "{value} bpm"
+}

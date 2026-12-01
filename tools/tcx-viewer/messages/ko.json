@@ -1,0 +1,20 @@
+{
+  "chooseFile": "TCX 파일 열기",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 파일을 놓으세요",
+  "privacy": "TCX 파일은 브라우저 안에서 처리됩니다.",
+  "example": "예제 사용하기",
+  "map": "TCX 트랙 지도",
+  "fit": "트랙 전체 보기",
+  "zoomIn": "확대",
+  "zoomOut": "축소",
+  "loading": "TCX 파일을 읽는 중…",
+  "invalid": "TCX 파일을 읽을 수 없습니다. 올바른 활동 또는 코스 파일을 선택하세요.",
+  "noGps": "이 파일에 GPS 지점이 없습니다. 지도를 표시하거나 GPX로 내보내려면 GPS 기록이 필요합니다.",
+  "download": "GPX 다운로드",
+  "gpsPoints": "GPS 지점 수",
+  "distance": "기록된 거리",
+  "duration": "기록된 운동 시간",
+  "heartRate": "평균 심박수",
+  "beats": "{value} bpm"
+}

@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "geo",
+    name: "Penampil TCX dan Konverter ke GPX",
+    slug: "tcx-viewer",
+  },
+  {
     category: "random",
     name: "Pembuat Alamat Email Uji",
     slug: "test-email-address-generator",

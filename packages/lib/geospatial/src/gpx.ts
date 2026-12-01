@@ -1,4 +1,5 @@
-import { xmlChildren as gpxChildren } from "./xml"
+import { escapeXml, xmlChildren as gpxChildren } from "./xml"
+import type { Feature } from "geojson"
 
 export type GpxPoint = Readonly<{
   lon: number
@@ -46,4 +47,58 @@ export function gpxTimestamp(text?: string | null) {
     return undefined
   const date = new Date(time.slice(0, 10))
   return date.getUTCDate() === Number(time.slice(8, 10)) ? time : undefined
+}
+
+export type GpxTrackPoint = GpxPoint & { readonly time?: string }
+export type GpxTrack = Readonly<{
+  name?: string
+  segments: readonly (readonly GpxTrackPoint[])[]
+}>
+
+export function gpxTrackFeatures(segments: GpxTrack["segments"]): Feature[] {
+  return segments.map((segment) => ({
+    type: "Feature",
+    properties: {},
+    geometry:
+      segment.length === 1
+        ? { type: "Point", coordinates: [segment[0]!.lon, segment[0]!.lat] }
+        : {
+            type: "LineString",
+            coordinates: segment.map(({ lon, lat }) => [lon, lat]),
+          },
+  }))
+}
+
+const decimal = new Intl.NumberFormat("en-US", {
+  useGrouping: false,
+  maximumFractionDigits: 20,
+})
+
+export function writeGpxTracks(tracks: readonly GpxTrack[]) {
+  const lines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<gpx version="1.1" creator="InBrowser.App" xmlns="http://www.topografix.com/GPX/1/1">',
+  ]
+  for (const { name, segments } of tracks) {
+    if (!segments.length) continue
+    lines.push("<trk>")
+    if (name) lines.push(`<name>${escapeXml(name)}</name>`)
+    for (const segment of segments) {
+      lines.push("<trkseg>")
+      for (const { lat, lon, elevation, time } of segment) {
+        const altitude =
+          elevation === undefined
+            ? ""
+            : `<ele>${decimal.format(elevation)}</ele>`
+        const timestamp = time ? `<time>${escapeXml(time)}</time>` : ""
+        lines.push(
+          `<trkpt lat="${decimal.format(lat)}" lon="${decimal.format(lon === 180 ? -180 : lon)}">${altitude}${timestamp}</trkpt>`
+        )
+      }
+      lines.push("</trkseg>")
+    }
+    lines.push("</trk>")
+  }
+  lines.push("</gpx>", "")
+  return lines.join("\n")
 }

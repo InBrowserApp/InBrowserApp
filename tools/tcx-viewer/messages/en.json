@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Open a TCX file",
+  "changeFile": "Change file",
+  "dropHint": "or drop it here",
+  "privacy": "Your TCX file stays in your browser.",
+  "example": "Try an example",
+  "map": "TCX track map",
+  "fit": "Fit to track",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "loading": "Reading TCX file…",
+  "invalid": "Could not read this TCX file. Choose a valid activity or course file.",
+  "noGps": "This file has no GPS points to show on the map or export to GPX.",
+  "download": "Download GPX",
+  "gpsPoints": "GPS points",
+  "distance": "Recorded distance",
+  "duration": "Recorded duration",
+  "heartRate": "Average heart rate",
+  "beats": "{value} bpm"
+}
