@@ -20,16 +20,23 @@ async function* fileChunks(file: Blob) {
   }
 }
 
-export async function decodeLas(file: Blob): Promise<LasData> {
+function hasRgbChannels(values: ArrayLike<number>) {
+  for (let index = 0; index < values.length; index += 4) {
+    if (values[index] || values[index + 1] || values[index + 2]) return true
+  }
+  return false
+}
+
+async function readLas(file: Blob, colorDepth: 8 | 16) {
   const batches = LASLoaderWithParser.parseInBatches(fileChunks(file), {
-    las: { fp64: true, colorDepth: 16, columns: ["POSITION", "COLOR_0"] },
+    las: { fp64: true, colorDepth, columns: ["POSITION", "COLOR_0"] },
   })
   let points = 0
   let sampleSize = 0
   let sampleStep = 1
   let positions: Float32Array<ArrayBuffer> | undefined
   let colors: Float32Array<ArrayBuffer> | undefined
-  let hasColor = false
+  let wideColor = false
   let consumed = 0
   let drawn = 0
   let origin: readonly number[] = []
@@ -37,6 +44,10 @@ export async function decodeLas(file: Blob): Promise<LasData> {
     if ("attributes" in batch) throw new Error("Unexpected LAS data shape")
     const xyz = batch.getChild("POSITION")
     const rgb = batch.getChild("COLOR_0")
+    if (colorDepth === 16 && rgb && !wideColor) {
+      const channels = rgb.getChildAt(0)?.toArray()
+      wideColor = !!channels && hasRgbChannels(channels)
+    }
     if (!positions) {
       points = Number(batch.schema.metadata.get("las_pointsCount"))
       if (!Number.isSafeInteger(points) || points < 1)
@@ -58,9 +69,7 @@ export async function decodeLas(file: Blob): Promise<LasData> {
       for (let axis = 0; axis < 3; axis++) {
         positions[drawn * 3 + axis] = point.get(axis) - origin[axis]!
         if (colors && color) {
-          const value = linearColor[color.get(axis)]!
-          colors[drawn * 3 + axis] = value
-          hasColor ||= value > 0
+          colors[drawn * 3 + axis] = linearColor[color.get(axis)]!
         }
       }
       drawn++
@@ -70,5 +79,19 @@ export async function decodeLas(file: Blob): Promise<LasData> {
   if (!positions || consumed !== points || drawn !== sampleSize) {
     throw new Error("Incomplete LAS point cloud")
   }
-  return { positions, colors: hasColor ? colors : undefined, points }
+  return {
+    data: {
+      positions,
+      colors: colors?.some((value) => value > 0) ? colors : undefined,
+      points,
+    },
+    tryLegacyColors: colorDepth === 16 && !!colors && !wideColor,
+  }
+}
+
+export async function decodeLas(file: Blob): Promise<LasData> {
+  // Decide depth for the entire file. Some producers put 8-bit RGB in LAS's
+  // 16-bit fields. A zero high byte throughout is the signal to read those.
+  const preview = await readLas(file, 16)
+  return preview.tryLegacyColors ? (await readLas(file, 8)).data : preview.data
 }

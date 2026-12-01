@@ -55,6 +55,20 @@ test("reads dark 16-bit colors with the same scale as the rest of the file", asy
   expect(colors!.at(-2)).toBeGreaterThan(0.1)
 })
 
+test("keeps colors from files with all RGB channels stored as 8-bit values", async () => {
+  const file = terrainLas()
+  const view = new DataView(file)
+  for (let rgb = 227 + 20; rgb < file.byteLength; rgb += 26) {
+    view.setUint16(rgb, 42, true)
+    view.setUint16(rgb + 2, 111, true)
+    view.setUint16(rgb + 4, 129, true)
+  }
+  const { colors } = await decodeLas(new Blob([file]))
+  expect(colors?.[0]).toBeGreaterThan(0)
+  expect(colors?.[1]).toBeGreaterThan(0.1)
+  expect(colors?.[2]).toBeGreaterThan(colors![1]!)
+})
+
 test("rejects malformed files instead of returning a blank point cloud", async () => {
   await expect(decodeLas(new Blob(["Not a LAS file"]))).rejects.toThrow(
     /LAS header/
