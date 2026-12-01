@@ -4,7 +4,7 @@
 
 ## Lagre alle bilderutene og visningstidene
 
-Velg **Last ned alle bilderutene som ZIP** for å lagre en serie nummererte PNG-filer. ZIP-filen inneholder `timing.csv` med filnavnet og visningstiden i millisekunder for hver rute. En visningstid på 100 ms betyr for eksempel at bilderuten vises i et tidels sekund. Bruk tidsdataene hvis du vil gjenskape en animasjon der bilderutene vises i ulik tid.
+Velg **Last ned alle bilderutene som ZIP** for å lagre en serie nummererte PNG-filer. ZIP-filen inneholder `timing.csv` med filnavnet for hver PNG og visningstiden i millisekunder slik den er lagret i animasjonen. I noen bildevisere blir svært korte ruter vist lenger enn den lagrede tiden. For eksempel tilsvarer 100 ms et tidels sekund. Bruk tidsdataene hvis du vil gjenskape en animasjon der bilderutene vises i ulik tid.
 
 ## Hvordan henter verktøyet bilderutene ut av animasjonen?
 

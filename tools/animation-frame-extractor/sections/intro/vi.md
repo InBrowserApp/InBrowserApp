@@ -4,7 +4,7 @@ Mở ảnh động, sau đó nhập số thứ tự khung hình hoặc dùng cá
 
 ## Lưu tất cả khung hình và thời lượng
 
-Chọn **Tải tất cả khung hình dưới dạng ZIP** để lưu chuỗi ảnh PNG được đánh số. Tệp ZIP có kèm `timing.csv`, ghi tên từng tệp PNG và thời lượng hiển thị tính bằng mili giây. Ví dụ, 100 ms nghĩa là khung hình xuất hiện trong một phần mười giây. Dùng thông tin thời lượng này nếu cần tái tạo ảnh động có các khung hình hiển thị trong thời gian khác nhau.
+Chọn **Tải tất cả khung hình dưới dạng ZIP** để lưu chuỗi ảnh PNG được đánh số. Tệp ZIP có kèm `timing.csv`, ghi tên từng tệp PNG và thời lượng khung hình được lưu trong ảnh động, tính bằng mili giây. Một số trình xem có thể hiển thị các khung hình rất ngắn lâu hơn thời lượng đã lưu. Ví dụ, 100 ms bằng một phần mười giây. Dùng dữ liệu thời lượng này nếu cần tái tạo ảnh động có thời lượng khung hình khác nhau.
 
 ## Công cụ xử lý ảnh động như thế nào?
 

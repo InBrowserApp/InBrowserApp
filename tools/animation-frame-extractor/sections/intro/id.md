@@ -4,7 +4,7 @@ Buka animasi, lalu gunakan nomor frame atau tombol panah untuk memeriksa gambar 
 
 ## Simpan semua frame beserta durasinya
 
-Pilih **Unduh semua frame sebagai ZIP** untuk menyimpan rangkaian berkas PNG bernomor. ZIP berisi `timing.csv` yang mencatat nama setiap berkas PNG dan durasi tampilnya dalam milidetik. Misalnya, durasi 100 ms berarti frame ditampilkan selama sepersepuluh detik. Gunakan data durasi untuk membuat ulang animasi jika durasi tiap frame berbeda.
+Pilih **Unduh semua frame sebagai ZIP** untuk menyimpan rangkaian berkas PNG bernomor. ZIP berisi `timing.csv` yang mencatat nama setiap berkas PNG dan durasi frame yang tersimpan dalam animasi, dalam milidetik. Sebagian penampil menayangkan frame yang sangat singkat lebih lama daripada durasi yang tercatat. Sebagai contoh, 100 ms sama dengan sepersepuluh detik. Gunakan data durasi untuk membuat ulang animasi jika durasi tiap frame berbeda.
 
 ## Bagaimana alat ini memproses animasi?
 

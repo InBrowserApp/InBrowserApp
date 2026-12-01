@@ -4,7 +4,7 @@ Open an animation and use the frame number or arrow buttons to inspect individua
 
 ## Save all frames and their timing
 
-Choose **Download all frames as ZIP** to save a sequence of numbered PNG files. The ZIP includes `timing.csv` with each PNG filename and its display duration in milliseconds. For example, a duration of 100 ms means the frame appears for one tenth of a second. Use the timing data if you need to recreate an animation with variable frame durations.
+Choose **Download all frames as ZIP** to save a sequence of numbered PNG files. The ZIP includes `timing.csv` with each PNG filename and the frame duration stored in the animation, in milliseconds. Some viewers play very short frames for longer than the stored duration. For example, 100 ms is one tenth of a second. Use the timing data if you need to recreate an animation with variable frame durations.
 
 ## What does the extractor do with the animation?
 

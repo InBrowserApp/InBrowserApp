@@ -4,7 +4,7 @@ Otwórz animację i użyj numeru klatki lub przycisków ze strzałkami, aby prze
 
 ## Zapisywanie wszystkich klatek i czasów ich wyświetlania
 
-Wybierz **Pobierz wszystkie klatki jako ZIP**, aby zapisać serię ponumerowanych plików PNG. Archiwum zawiera plik `timing.csv` z nazwami plików PNG i czasem wyświetlania każdej klatki w milisekundach. Na przykład 100 ms oznacza, że klatka jest widoczna przez jedną dziesiątą sekundy. Użyj tych danych, aby odtworzyć animację o różnych czasach wyświetlania klatek.
+Wybierz **Pobierz wszystkie klatki jako ZIP**, aby zapisać serię ponumerowanych plików PNG. Archiwum zawiera plik `timing.csv` z nazwami plików PNG i czasem trwania każdej klatki w milisekundach, zapisanym w animacji. Niektóre programy wyświetlają bardzo krótkie klatki dłużej, niż wynika z danych w pliku. Na przykład 100 ms to jedna dziesiąta sekundy. Użyj tych danych, aby odtworzyć animację o różnych czasach wyświetlania klatek.
 
 ## Jak działa wyodrębnianie klatek z animacji?
 

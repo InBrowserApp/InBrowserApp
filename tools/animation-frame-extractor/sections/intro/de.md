@@ -4,7 +4,7 @@
 
 ## Alle Einzelbilder und ihre Anzeigedauer speichern
 
-Wähle **Alle Einzelbilder als ZIP herunterladen**, um eine Folge nummerierter PNG-Dateien zu speichern. Die ZIP-Datei enthält `timing.csv` mit den PNG-Dateinamen und ihrer jeweiligen Anzeigedauer in Millisekunden. Bei 100 ms erscheint ein Bild beispielsweise eine Zehntelsekunde lang. Nutze die Zeitangaben, wenn du eine Animation mit unterschiedlich langen Einzelbildern nachbauen möchtest.
+Wähle **Alle Einzelbilder als ZIP herunterladen**, um eine Folge nummerierter PNG-Dateien zu speichern. Die ZIP-Datei enthält `timing.csv` mit den PNG-Dateinamen und der in der Animation hinterlegten Anzeigedauer jedes Einzelbilds in Millisekunden. Manche Bildbetrachter zeigen sehr kurze Einzelbilder länger an als angegeben. 100 ms entsprechen zum Beispiel einer Zehntelsekunde. Nutze die Zeitangaben, wenn du eine Animation mit unterschiedlich langen Einzelbildern nachbauen möchtest.
 
 ## Wie setzt das Werkzeug die Einzelbilder zusammen?
 

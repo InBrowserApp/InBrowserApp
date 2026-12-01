@@ -4,7 +4,7 @@ Bir animasyon açın ve kareleri tek tek incelemek için kare numarasını veya 
 
 ## Tüm kareleri görüntülenme süreleriyle birlikte kaydedin
 
-Numaralandırılmış PNG dosyalarını kaydetmek için **Tüm kareleri ZIP olarak indir** seçeneğini kullanın. ZIP dosyasındaki `timing.csv` her PNG dosyasının adını ve milisaniye cinsinden görüntülenme süresini içerir. Örneğin 100 ms süreli bir kare, saniyenin onda biri boyunca görünür. Kare süreleri değişken bir animasyonu yeniden oluşturmak için bu süre verilerini kullanın.
+Numaralandırılmış PNG dosyalarını kaydetmek için **Tüm kareleri ZIP olarak indir** seçeneğini kullanın. ZIP dosyasındaki `timing.csv` her PNG dosyasının adını ve animasyonda o kare için kayıtlı süreyi milisaniye cinsinden içerir. Bazı görüntüleyiciler çok kısa süreli kareleri kayıtlı süreden daha uzun gösterir. Örneğin 100 ms, saniyenin onda biridir. Kare süreleri değişken bir animasyonu yeniden oluşturmak için bu süre verilerini kullanın.
 
 ## Araç kareleri animasyondan nasıl çıkarır?
 

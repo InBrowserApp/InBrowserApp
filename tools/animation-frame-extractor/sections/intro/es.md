@@ -4,7 +4,7 @@ Abre una animación y usa el número de fotograma o los botones de flecha para v
 
 ## Guarda todos los fotogramas y su duración
 
-Selecciona **Descargar todos los fotogramas en ZIP** para guardar una secuencia de archivos PNG numerados. El ZIP incluye `timing.csv`, con el nombre de cada PNG y su duración en milisegundos. Una duración de 100 ms, por ejemplo, significa que el fotograma se ve durante una décima de segundo. Usa esos datos si necesitas recrear una animación con fotogramas de distintas duraciones.
+Selecciona **Descargar todos los fotogramas en ZIP** para guardar una secuencia de archivos PNG numerados. El ZIP incluye `timing.csv`, con el nombre de cada PNG y la duración del fotograma registrada en la animación, en milisegundos. Algunos visores muestran los fotogramas muy breves durante más tiempo del indicado. Por ejemplo, 100 ms equivalen a una décima de segundo. Usa esos datos si necesitas recrear una animación con fotogramas de distintas duraciones.
 
 ## ¿Cómo se extraen los fotogramas de la animación?
 

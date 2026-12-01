@@ -81,7 +81,7 @@ it("shows real ZIP progress and lets the user cancel or download all frames", ()
     file: source,
     action: "zip",
   })
-  reply({ kind: "progress", done: 2, total: 3 })
+  reply({ kind: "progress", done: 2 })
   expect(screen.getByText("Preparing ZIP: 2 of 3 frames")).toBeTruthy()
   fireEvent.click(button(messages.cancel))
   expect(TestWorker.current.terminate).toHaveBeenCalledOnce()
@@ -96,7 +96,7 @@ it("keeps the previous animation after a failed replacement", () => {
   pick()
   reply(frame())
   pick(new File(["invalid"], "broken.png"))
-  reply({ kind: "invalid" })
+  reply({ kind: "failed" })
   expect(screen.getByText(messages.invalid)).toBeTruthy()
   expect(screen.getByText("preview.apng")).toBeTruthy()
 })

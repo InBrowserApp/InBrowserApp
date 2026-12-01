@@ -4,7 +4,7 @@ Buka animasi dan gunakan nombor bingkai atau butang anak panah untuk menyemak im
 
 ## Simpan semua bingkai dan tempoh paparannya
 
-Pilih **Muat turun semua bingkai sebagai ZIP** untuk menyimpan jujukan fail PNG bernombor. ZIP menyertakan `timing.csv` yang merekodkan nama setiap fail PNG dan tempoh paparannya dalam milisaat. Sebagai contoh, 100 ms bermakna bingkai dipaparkan selama satu persepuluh saat. Gunakan data tempoh paparan untuk mencipta semula animasi jika tempoh setiap bingkai berbeza.
+Pilih **Muat turun semua bingkai sebagai ZIP** untuk menyimpan jujukan fail PNG bernombor. ZIP menyertakan `timing.csv` yang merekodkan nama setiap fail PNG dan tempoh bingkai yang disimpan dalam animasi, dalam milisaat. Sesetengah pemapar memaparkan bingkai yang sangat singkat lebih lama daripada tempoh yang disimpan. Sebagai contoh, 100 ms bersamaan satu persepuluh saat. Gunakan data tempoh ini untuk mencipta semula animasi jika tempoh setiap bingkai berbeza.
 
 ## Bagaimanakah alat ini memproses animasi?
 

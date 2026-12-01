@@ -6,11 +6,16 @@ export function frameFilename(index: number, count: number) {
 }
 
 export function createFrameArchive(count: number) {
+  // fflate writes classic ZIP records. Keep one entry for timing.csv.
+  if (count > 65_534) throw new Error("ZIP entry limit exceeded")
+  let size = 0
   const chunks: Uint8Array<ArrayBuffer>[] = []
   const timing = ["filename,duration_ms"]
   const zip = new Zip((error, chunk) => {
     if (error) throw error
-    chunks.push(new Uint8Array(chunk))
+    size += chunk.byteLength
+    if (size > 0xffff_ffff) throw new Error("ZIP size limit exceeded")
+    chunks.push(chunk)
   })
 
   function append(name: string, bytes: Uint8Array) {

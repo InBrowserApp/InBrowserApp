@@ -13,7 +13,6 @@ import {
   ChevronRight,
   Download,
   Layers,
-  LoaderCircle,
 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
@@ -24,6 +23,7 @@ import type { FrameResult, Request, Response } from "./worker"
 type Work = "idle" | "opening" | "frame" | "zip"
 type Failure = "invalid" | "frameError" | "zipError"
 type Selection = { file: File; frame: FrameResult }
+const formats = { gif: "GIF", apng: "APNG", webp: "WebP" }
 
 export default function FrameExtractor({
   messages: m,
@@ -46,7 +46,7 @@ export default function FrameExtractor({
 
   useEffect(() => () => stop(worker), [])
 
-  function start(request: Request, action: Work) {
+  function start(request: Request, action: Exclude<Work, "idle">) {
     stop(worker)
     setWork(action)
     setFailure(undefined)
@@ -138,7 +138,7 @@ export default function FrameExtractor({
                 dir="ltr"
                 className="text-sm text-muted-foreground tabular-nums"
               >
-                {frame.format.toUpperCase()} · {number.format(frame.width)} ×{" "}
+                {formats[frame.format]} · {number.format(frame.width)} ×{" "}
                 {number.format(frame.height)} px
               </bdo>
             </div>
@@ -268,14 +268,7 @@ export default function FrameExtractor({
                     start({ file: selection.file, action: "zip" }, "zip")
                   }
                 >
-                  {work === "frame" ? (
-                    <LoaderCircle
-                      className="motion-safe:animate-spin"
-                      aria-hidden="true"
-                    />
-                  ) : (
-                    <FileArchive aria-hidden="true" />
-                  )}
+                  <FileArchive aria-hidden="true" />
                   {m.downloadZip}
                 </Button>
               )}

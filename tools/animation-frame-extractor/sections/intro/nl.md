@@ -4,7 +4,7 @@ Open een animatie en gebruik het framenummer of de pijlknoppen om de afzonderlij
 
 ## Alle frames en hun weergaveduur opslaan
 
-Kies **Alle frames downloaden als ZIP** om een reeks genummerde PNG-bestanden op te slaan. De ZIP bevat `timing.csv` met de naam van elk PNG-bestand en de bijbehorende weergaveduur in milliseconden. Een duur van 100 ms betekent bijvoorbeeld dat een frame een tiende seconde zichtbaar is. Gebruik deze gegevens om een animatie met verschillende frameduren opnieuw te maken.
+Kies **Alle frames downloaden als ZIP** om een reeks genummerde PNG-bestanden op te slaan. De ZIP bevat `timing.csv` met de naam van elk PNG-bestand en de frameduur in milliseconden zoals die in de animatie is opgeslagen. Zeer korte frames blijven in sommige afbeeldingsviewers langer in beeld dan de opgeslagen duur. Zo is 100 ms gelijk aan een tiende seconde. Gebruik deze gegevens om een animatie met verschillende frameduren opnieuw te maken.
 
 ## Hoe haalt de tool frames uit een animatie?
 

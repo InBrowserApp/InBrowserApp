@@ -1,5 +1,5 @@
-import { strFromU8, unzipSync } from "fflate"
-import { expect, it } from "vitest"
+import { strFromU8, unzipSync, Zip } from "fflate"
+import { afterEach, expect, it, vi } from "vitest"
 import { createFrameArchive, frameFilename } from "./archive"
 
 it("builds sortable names at the animation's frame count", () => {
@@ -20,4 +20,22 @@ it("writes numbered frames and their timings to a ZIP", async () => {
     "filename,duration_ms\nframe-001.png,40\nframe-002.png,125\n"
   )
   expect(() => archive.finish()).toThrow(/stream finish/)
+})
+
+afterEach(() => vi.restoreAllMocks())
+
+it("reserves one entry for timing.csv without wrapping the ZIP entry count", () => {
+  expect(() => createFrameArchive(65535)).toThrow("ZIP entry limit exceeded")
+})
+
+it("rejects a classic ZIP size overflow before retaining the emitted chunk", async () => {
+  vi.spyOn(Zip.prototype, "add").mockImplementationOnce(function (this: Zip) {
+    const chunk = new Uint8Array(0)
+    Object.defineProperty(chunk, "byteLength", { value: 0x1_0000_0000 })
+    this.ondata?.(null, chunk, false)
+  })
+  const archive = createFrameArchive(1)
+  await expect(archive.addFrame(0, 40, new Blob(["image"]))).rejects.toThrow(
+    "ZIP size limit exceeded"
+  )
 })

@@ -65,7 +65,7 @@ export function createFrameRenderer(input: DecodedAnimation) {
     async visitFrames(
       visit: (
         context: OffscreenCanvasRenderingContext2D,
-        delay: number,
+        frame: Frame<Blob | ImageData>,
         index: number
       ) => Promise<void | false>
     ) {
@@ -81,7 +81,7 @@ export function createFrameRenderer(input: DecodedAnimation) {
           output.clearRect(0, 0, width, height)
           output.drawImage(canvas, 0, 0)
         }
-        if ((await visit(output, frame.delay, index++)) === false) break
+        if ((await visit(output, frame, index++)) === false) break
         if (previous) context.putImageData(previous, x, y)
         if (frame.dispose === "background") context.clearRect(...bounds)
       }

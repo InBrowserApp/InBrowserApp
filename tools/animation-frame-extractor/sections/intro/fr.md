@@ -4,7 +4,7 @@ Ouvrez une animation et utilisez le numéro d’image ou les boutons fléchés p
 
 ## Enregistrer toutes les images et leur durée d’affichage
 
-Choisissez **Télécharger toutes les images en ZIP** pour enregistrer une suite de PNG numérotés. Le ZIP contient le fichier `timing.csv`, qui indique le nom de chaque PNG et sa durée d’affichage en millisecondes. Une durée de 100 ms signifie par exemple que l’image apparaît pendant un dixième de seconde. Utilisez ces durées si vous devez recréer une animation dont les images s’affichent plus ou moins longtemps.
+Choisissez **Télécharger toutes les images en ZIP** pour enregistrer une suite de PNG numérotés. Le ZIP contient le fichier `timing.csv`, qui indique le nom de chaque PNG et la durée inscrite dans le fichier d’animation, en millisecondes. Certaines visionneuses affichent les images très brèves plus longtemps que la durée indiquée. Par exemple, 100 ms correspondent à un dixième de seconde. Utilisez ces durées si vous devez recréer une animation dont les images s’affichent plus ou moins longtemps.
 
 ## Comment l’outil reconstitue-t-il les images ?
 

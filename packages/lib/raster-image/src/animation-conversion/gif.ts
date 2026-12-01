@@ -59,6 +59,7 @@ export function readGif(buffer: ArrayBuffer): DecodedAnimation {
             width: w,
             height: h,
             delay: delay ?? 100,
+            storedDelay: (source.gce?.delay ?? 0) * 10,
             blend: true,
             dispose:
               disposalType === 3

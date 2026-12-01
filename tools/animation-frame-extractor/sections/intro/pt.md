@@ -4,7 +4,7 @@ Abra uma animação e use o número do quadro ou os botões de seta para conferi
 
 ## Salve todos os quadros e suas durações
 
-Escolha **Baixar todos os quadros em ZIP** para salvar uma sequência de arquivos PNG numerados. O ZIP inclui o arquivo `timing.csv`, com o nome de cada PNG e sua duração de exibição em milissegundos. Uma duração de 100 ms, por exemplo, significa que o quadro aparece por um décimo de segundo. Use esses dados se precisar recriar uma animação com quadros de durações diferentes.
+Escolha **Baixar todos os quadros em ZIP** para salvar uma sequência de arquivos PNG numerados. O ZIP inclui o arquivo `timing.csv`, com o nome de cada PNG e a duração do quadro registrada na animação, em milissegundos. Alguns visualizadores exibem quadros muito curtos por mais tempo do que o valor indicado. Por exemplo, 100 ms equivalem a um décimo de segundo. Use esses dados se precisar recriar uma animação com quadros de durações diferentes.
 
 ## Como os quadros da animação são reconstruídos?
 

@@ -139,9 +139,9 @@ export async function encodeAnimation(
       target === "avif"
         ? avifPreview(outputWidth, outputHeight, count, plays)
         : undefined
-    await renderer.visitFrames(async (frame, delay) => {
-      await encoder!.addFrame(frame, delay)
-      preview?.addFrame(frame, delay)
+    await renderer.visitFrames(async (context, { delay }) => {
+      await encoder!.addFrame(context, delay)
+      preview?.addFrame(context, delay)
     })
 
     const animation = await encoder.finish()

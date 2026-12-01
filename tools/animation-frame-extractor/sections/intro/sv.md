@@ -4,7 +4,7 @@
 
 ## Spara alla bildrutor och deras visningstider
 
-Välj **Ladda ned alla bildrutor som ZIP** för att spara en serie numrerade PNG-filer. ZIP-filen innehåller `timing.csv` med filnamn och visningstid i millisekunder för varje ruta. En visningstid på 100 ms innebär till exempel att rutan visas i en tiondels sekund. Använd tiderna om du behöver återskapa en animation där bildrutorna visas olika länge.
+Välj **Ladda ned alla bildrutor som ZIP** för att spara en serie numrerade PNG-filer. ZIP-filen innehåller `timing.csv` med filnamnet för varje PNG och bildrutans visningstid i millisekunder, som den är lagrad i animationen. I vissa bildvisare ligger mycket korta rutor kvar längre än den angivna tiden. Till exempel är 100 ms en tiondels sekund. Använd tiderna om du behöver återskapa en animation där bildrutorna visas olika länge.
 
 ## Hur hämtar verktyget bildrutor ur animationen?
 

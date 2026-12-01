@@ -20,9 +20,9 @@ export type FrameResult = {
 }
 export type Response =
   | FrameResult
-  | { kind: "progress"; done: number; total: number }
+  | { kind: "progress"; done: number }
   | { kind: "zip"; blob: Blob }
-  | { kind: "invalid" | "failed" }
+  | { kind: "failed" }
 
 self.onmessage = async ({ data: request }: MessageEvent<Request>) => {
   const send = (result: Response) => self.postMessage(result)
@@ -38,14 +38,14 @@ self.onmessage = async ({ data: request }: MessageEvent<Request>) => {
       if (request.action === "frame") {
         if (request.index < 0 || request.index >= input.count)
           throw new Error("invalid")
-        await renderer.visitFrames(async (context, delay, index) => {
+        await renderer.visitFrames(async (context, frame, index) => {
           if (index !== request.index) return
           const blob = await toPng(context)
           send({
             kind: "frame",
             count: input.count,
             index,
-            delay,
+            delay: frame.storedDelay ?? frame.delay,
             width: renderer.width,
             height: renderer.height,
             format,
@@ -55,21 +55,20 @@ self.onmessage = async ({ data: request }: MessageEvent<Request>) => {
         })
       } else {
         const archive = createFrameArchive(input.count)
-        await renderer.visitFrames(async (context, delay, index) => {
-          await archive.addFrame(index, delay, await toPng(context))
-          send({ kind: "progress", done: index + 1, total: input.count })
+        await renderer.visitFrames(async (context, frame, index) => {
+          await archive.addFrame(
+            index,
+            frame.storedDelay ?? frame.delay,
+            await toPng(context)
+          )
+          send({ kind: "progress", done: index + 1 })
         })
         send({ kind: "zip", blob: archive.finish() })
       }
     } finally {
       input.close?.()
     }
-  } catch (error) {
-    send({
-      kind:
-        error instanceof Error && error.message === "invalid"
-          ? "invalid"
-          : "failed",
-    })
+  } catch {
+    send({ kind: "failed" })
   }
 }
