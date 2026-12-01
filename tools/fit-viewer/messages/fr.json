@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Ouvrir un fichier FIT",
+  "changeFile": "Changer de fichier",
+  "dropHint": "ou déposez-le ici",
+  "privacy": "Votre fichier FIT reste dans votre navigateur.",
+  "example": "Essayer un exemple",
+  "map": "Carte de la trace FIT",
+  "fit": "Cadrer sur la trace",
+  "zoomIn": "Zoom avant",
+  "zoomOut": "Zoom arrière",
+  "loading": "Lecture du fichier FIT…",
+  "invalid": "Impossible de lire ce fichier FIT. Choisissez un fichier d’activité ou de parcours valide.",
+  "noGps": "Ce fichier ne contient aucun point GPS à afficher sur la carte ou à exporter en GPX.",
+  "download": "Télécharger le GPX",
+  "gpsPoints": "Points GPS",
+  "distance": "Distance enregistrée",
+  "duration": "Durée du chronomètre",
+  "heartRate": "Fréquence cardiaque moyenne",
+  "beats": "{value} bpm"
+}

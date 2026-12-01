@@ -913,6 +913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "Visionneuse FIT et conversion en GPX",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "Générateur de sous-ensembles de polices",
     slug: "font-subset-generator",

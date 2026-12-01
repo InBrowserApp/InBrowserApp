@@ -913,6 +913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "geo",
+    name: "Pemapar FIT dan Penukar GPX",
+    slug: "fit-viewer",
+  },
+  {
     category: "web",
     name: "Penjana Subset Fon",
     slug: "font-subset-generator",

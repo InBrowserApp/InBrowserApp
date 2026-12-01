@@ -16746,6 +16746,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fit-viewer",
+    language: "ar",
+  },
+  {
+    slug: "fit-viewer",
+    language: "de",
+  },
+  {
+    slug: "fit-viewer",
+    language: "en",
+  },
+  {
+    slug: "fit-viewer",
+    language: "es",
+  },
+  {
+    slug: "fit-viewer",
+    language: "fr",
+  },
+  {
+    slug: "fit-viewer",
+    language: "he",
+  },
+  {
+    slug: "fit-viewer",
+    language: "hi",
+  },
+  {
+    slug: "fit-viewer",
+    language: "id",
+  },
+  {
+    slug: "fit-viewer",
+    language: "it",
+  },
+  {
+    slug: "fit-viewer",
+    language: "ja",
+  },
+  {
+    slug: "fit-viewer",
+    language: "ko",
+  },
+  {
+    slug: "fit-viewer",
+    language: "ms",
+  },
+  {
+    slug: "fit-viewer",
+    language: "nl",
+  },
+  {
+    slug: "fit-viewer",
+    language: "no",
+  },
+  {
+    slug: "fit-viewer",
+    language: "pl",
+  },
+  {
+    slug: "fit-viewer",
+    language: "pt",
+  },
+  {
+    slug: "fit-viewer",
+    language: "ru",
+  },
+  {
+    slug: "fit-viewer",
+    language: "sv",
+  },
+  {
+    slug: "fit-viewer",
+    language: "th",
+  },
+  {
+    slug: "fit-viewer",
+    language: "tr",
+  },
+  {
+    slug: "fit-viewer",
+    language: "vi",
+  },
+  {
+    slug: "fit-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "fit-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "font-subset-generator",
     language: "ar",
   },

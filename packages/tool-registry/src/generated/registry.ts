@@ -23885,6 +23885,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["filecoin-piece-cid-calculator", "filecoin-deal-lookup"],
   },
   {
+    slug: "fit-viewer",
+    category: "geo",
+    icon: "activity",
+    tags: ["fit", "fit to gpx", "garmin", "gps", "activity", "course", "map"],
+    locales: {
+      ar: {
+        name: "عارض FIT ومحوّل إلى GPX",
+        description:
+          "افتح ملف Garmin FIT لنشاط مسجّل أو مسار مخطّط، واعرض مسار GPS والإحصاءات المسجّلة، وحوّل FIT إلى GPX في متصفحك.",
+      },
+      de: {
+        name: "FIT-Betrachter mit GPX-Konverter",
+        description:
+          "Öffne FIT-Aktivitäten und -Strecken von Garmin im Browser, sieh dir den GPS-Track und die aufgezeichneten Werte an und wandle FIT in GPX um.",
+      },
+      en: {
+        name: "FIT Viewer & GPX Converter",
+        description:
+          "Open a Garmin FIT activity or course, view its GPS track and recorded stats, and convert FIT to GPX in your browser.",
+      },
+      es: {
+        name: "Visor FIT y conversor de FIT a GPX",
+        description:
+          "Abre una actividad o ruta FIT de Garmin, consulta el trayecto GPS y los datos registrados, y convierte archivos FIT a GPX en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse FIT et conversion en GPX",
+        description:
+          "Ouvrez une activité ou un parcours Garmin au format FIT, consultez la trace GPS et les statistiques enregistrées, puis convertissez le fichier FIT en GPX dans votre navigateur.",
+      },
+      he: {
+        name: "מציג FIT וממיר ל־GPX",
+        description:
+          "פתחו קובץ Garmin FIT של פעילות מוקלטת או מסלול מתוכנן, הציגו את מסלול ה־GPS ואת הנתונים שנרשמו והמירו את הקובץ ל־GPX בדפדפן.",
+      },
+      hi: {
+        name: "FIT व्यूअर और GPX कन्वर्टर",
+        description:
+          "Garmin की FIT गतिविधि या कोर्स फ़ाइल खोलें, उसका GPS ट्रैक और दर्ज आँकड़े देखें और ब्राउज़र में FIT को GPX में बदलें।",
+      },
+      id: {
+        name: "Penampil FIT dan Konverter ke GPX",
+        description:
+          "Buka berkas aktivitas atau rute FIT Garmin, lihat jejak GPS dan statistik yang terekam, lalu konversi FIT ke GPX di browser.",
+      },
+      it: {
+        name: "Visualizzatore FIT e conversione in GPX",
+        description:
+          "Apri un’attività o un percorso Garmin in formato FIT, consulta la traccia GPS e le statistiche registrate e converti il file FIT in GPX dal browser.",
+      },
+      ja: {
+        name: "FIT ビューアー・GPX 変換",
+        description:
+          "Garmin の FIT アクティビティやコースを開き、GPS トラックや記録データを確認できます。FIT から GPX への変換もブラウザー内で行えます。",
+      },
+      ko: {
+        name: "FIT 뷰어 및 GPX 변환기",
+        description:
+          "Garmin FIT 활동이나 코스 파일을 열어 GPS 트랙과 기록을 확인하고 브라우저에서 FIT를 GPX로 변환하세요.",
+      },
+      ms: {
+        name: "Pemapar FIT dan Penukar GPX",
+        description:
+          "Buka aktiviti atau laluan Garmin FIT, lihat trek GPS dan statistik yang direkodkan, serta tukar FIT kepada GPX dalam pelayar.",
+      },
+      nl: {
+        name: "FIT-viewer en GPX-converter",
+        description:
+          "Open een Garmin-activiteit of -route in FIT-formaat, bekijk de gps-track en de vastgelegde gegevens en zet FIT om naar GPX in je browser.",
+      },
+      no: {
+        name: "FIT-viser med GPX-eksport",
+        description:
+          "Åpne en Garmin-aktivitet eller -løype i FIT-format, se GPS-sporet og de registrerte tallene, og konverter FIT til GPX i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka FIT i konwerter do GPX",
+        description:
+          "Otwórz plik FIT z aktywnością lub trasą Garmin, zobacz ślad GPS i zapisane statystyki oraz przekonwertuj FIT na GPX w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador FIT e conversor para GPX",
+        description:
+          "Abra uma atividade ou rota FIT da Garmin, veja a trilha GPS e os dados registrados e converta arquivos FIT para GPX no navegador.",
+      },
+      ru: {
+        name: "Просмотр FIT и конвертация в GPX",
+        description:
+          "Откройте FIT-файл с тренировкой или маршрутом Garmin, просмотрите GPS-трек и записанные показатели и конвертируйте FIT в GPX в браузере.",
+      },
+      sv: {
+        name: "FIT-visare med GPX-export",
+        description:
+          "Öppna en Garmin-aktivitet eller -bana i FIT-format, se GPS-spåret och de registrerade värdena och konvertera FIT till GPX i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู FIT และแปลงเป็น GPX",
+        description:
+          "เปิดไฟล์กิจกรรมหรือเส้นทาง Garmin FIT ดูเส้นทาง GPS และสถิติที่บันทึกไว้ พร้อมแปลง FIT เป็น GPX ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "FIT Görüntüleyici ve GPX Dönüştürücü",
+        description:
+          "Garmin FIT etkinlik veya parkur dosyasını açın, GPS izini ve kaydedilen istatistikleri inceleyin, FIT dosyanızı tarayıcıda GPX'e dönüştürün.",
+      },
+      vi: {
+        name: "Trình xem FIT và chuyển đổi sang GPX",
+        description:
+          "Mở hoạt động hoặc tuyến đường Garmin FIT, xem vệt đường GPS và số liệu đã ghi, rồi chuyển FIT sang GPX trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "FIT 查看器与 GPX 转换器",
+        description:
+          "打开 Garmin FIT 活动或路线文件，在浏览器中查看 GPS 轨迹和记录的统计数据，并将 FIT 转换为 GPX。",
+      },
+      "zh-TW": {
+        name: "FIT 檢視器與 GPX 轉換器",
+        description:
+          "開啟 Garmin FIT 活動或路線檔案，在瀏覽器中查看 GPS 軌跡與記錄的統計資料，並將 FIT 轉換為 GPX。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["gpx-viewer", "gpx-to-geojson-converter"],
+  },
+  {
     slug: "font-subset-generator",
     category: "web",
     icon: "case-sensitive",
@@ -99092,6 +99217,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["filecoin-storage"],
     relatedTools: ["filecoin-piece-cid-calculator", "filecoin-deal-lookup"],
+  },
+  "fit-viewer": {
+    slug: "fit-viewer",
+    category: "geo",
+    icon: "activity",
+    tags: ["fit", "fit to gpx", "garmin", "gps", "activity", "course", "map"],
+    locales: {
+      ar: {
+        name: "عارض FIT ومحوّل إلى GPX",
+        description:
+          "افتح ملف Garmin FIT لنشاط مسجّل أو مسار مخطّط، واعرض مسار GPS والإحصاءات المسجّلة، وحوّل FIT إلى GPX في متصفحك.",
+      },
+      de: {
+        name: "FIT-Betrachter mit GPX-Konverter",
+        description:
+          "Öffne FIT-Aktivitäten und -Strecken von Garmin im Browser, sieh dir den GPS-Track und die aufgezeichneten Werte an und wandle FIT in GPX um.",
+      },
+      en: {
+        name: "FIT Viewer & GPX Converter",
+        description:
+          "Open a Garmin FIT activity or course, view its GPS track and recorded stats, and convert FIT to GPX in your browser.",
+      },
+      es: {
+        name: "Visor FIT y conversor de FIT a GPX",
+        description:
+          "Abre una actividad o ruta FIT de Garmin, consulta el trayecto GPS y los datos registrados, y convierte archivos FIT a GPX en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse FIT et conversion en GPX",
+        description:
+          "Ouvrez une activité ou un parcours Garmin au format FIT, consultez la trace GPS et les statistiques enregistrées, puis convertissez le fichier FIT en GPX dans votre navigateur.",
+      },
+      he: {
+        name: "מציג FIT וממיר ל־GPX",
+        description:
+          "פתחו קובץ Garmin FIT של פעילות מוקלטת או מסלול מתוכנן, הציגו את מסלול ה־GPS ואת הנתונים שנרשמו והמירו את הקובץ ל־GPX בדפדפן.",
+      },
+      hi: {
+        name: "FIT व्यूअर और GPX कन्वर्टर",
+        description:
+          "Garmin की FIT गतिविधि या कोर्स फ़ाइल खोलें, उसका GPS ट्रैक और दर्ज आँकड़े देखें और ब्राउज़र में FIT को GPX में बदलें।",
+      },
+      id: {
+        name: "Penampil FIT dan Konverter ke GPX",
+        description:
+          "Buka berkas aktivitas atau rute FIT Garmin, lihat jejak GPS dan statistik yang terekam, lalu konversi FIT ke GPX di browser.",
+      },
+      it: {
+        name: "Visualizzatore FIT e conversione in GPX",
+        description:
+          "Apri un’attività o un percorso Garmin in formato FIT, consulta la traccia GPS e le statistiche registrate e converti il file FIT in GPX dal browser.",
+      },
+      ja: {
+        name: "FIT ビューアー・GPX 変換",
+        description:
+          "Garmin の FIT アクティビティやコースを開き、GPS トラックや記録データを確認できます。FIT から GPX への変換もブラウザー内で行えます。",
+      },
+      ko: {
+        name: "FIT 뷰어 및 GPX 변환기",
+        description:
+          "Garmin FIT 활동이나 코스 파일을 열어 GPS 트랙과 기록을 확인하고 브라우저에서 FIT를 GPX로 변환하세요.",
+      },
+      ms: {
+        name: "Pemapar FIT dan Penukar GPX",
+        description:
+          "Buka aktiviti atau laluan Garmin FIT, lihat trek GPS dan statistik yang direkodkan, serta tukar FIT kepada GPX dalam pelayar.",
+      },
+      nl: {
+        name: "FIT-viewer en GPX-converter",
+        description:
+          "Open een Garmin-activiteit of -route in FIT-formaat, bekijk de gps-track en de vastgelegde gegevens en zet FIT om naar GPX in je browser.",
+      },
+      no: {
+        name: "FIT-viser med GPX-eksport",
+        description:
+          "Åpne en Garmin-aktivitet eller -løype i FIT-format, se GPS-sporet og de registrerte tallene, og konverter FIT til GPX i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka FIT i konwerter do GPX",
+        description:
+          "Otwórz plik FIT z aktywnością lub trasą Garmin, zobacz ślad GPS i zapisane statystyki oraz przekonwertuj FIT na GPX w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador FIT e conversor para GPX",
+        description:
+          "Abra uma atividade ou rota FIT da Garmin, veja a trilha GPS e os dados registrados e converta arquivos FIT para GPX no navegador.",
+      },
+      ru: {
+        name: "Просмотр FIT и конвертация в GPX",
+        description:
+          "Откройте FIT-файл с тренировкой или маршрутом Garmin, просмотрите GPS-трек и записанные показатели и конвертируйте FIT в GPX в браузере.",
+      },
+      sv: {
+        name: "FIT-visare med GPX-export",
+        description:
+          "Öppna en Garmin-aktivitet eller -bana i FIT-format, se GPS-spåret och de registrerade värdena och konvertera FIT till GPX i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู FIT และแปลงเป็น GPX",
+        description:
+          "เปิดไฟล์กิจกรรมหรือเส้นทาง Garmin FIT ดูเส้นทาง GPS และสถิติที่บันทึกไว้ พร้อมแปลง FIT เป็น GPX ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "FIT Görüntüleyici ve GPX Dönüştürücü",
+        description:
+          "Garmin FIT etkinlik veya parkur dosyasını açın, GPS izini ve kaydedilen istatistikleri inceleyin, FIT dosyanızı tarayıcıda GPX'e dönüştürün.",
+      },
+      vi: {
+        name: "Trình xem FIT và chuyển đổi sang GPX",
+        description:
+          "Mở hoạt động hoặc tuyến đường Garmin FIT, xem vệt đường GPS và số liệu đã ghi, rồi chuyển FIT sang GPX trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "FIT 查看器与 GPX 转换器",
+        description:
+          "打开 Garmin FIT 活动或路线文件，在浏览器中查看 GPS 轨迹和记录的统计数据，并将 FIT 转换为 GPX。",
+      },
+      "zh-TW": {
+        name: "FIT 檢視器與 GPX 轉換器",
+        description:
+          "開啟 Garmin FIT 活動或路線檔案，在瀏覽器中查看 GPS 軌跡與記錄的統計資料，並將 FIT 轉換為 GPX。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["gpx-viewer", "gpx-to-geojson-converter"],
   },
   "font-subset-generator": {
     slug: "font-subset-generator",
