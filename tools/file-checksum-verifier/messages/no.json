@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg fil",
+  "replaceFile": "Bytt fil",
+  "dropFile": "eller slipp den her",
+  "expected": "Publisert kontrollsum",
+  "expectedHelp": "Lim inn en heksadesimal kontrollsum, en linje fra en kontrollsumfil eller hele listen.",
+  "verify": "Kontroller kontrollsum",
+  "verifying": "Beregner kontrollsum…",
+  "cancel": "Avbryt",
+  "invalidChecksum": "Skriv inn en heksadesimal MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsum.",
+  "missingEntry": "Ingen støttet kontrollsum i listen samsvarer med filnavnet. Lim inn linjen for filen din.",
+  "ambiguousEntry": "Flere kontrollsummer samsvarer med filnavnet. Lim inn linjen du vil kontrollere.",
+  "readError": "Kunne ikke beregne kontrollsummen. Prøv å velge filen på nytt.",
+  "match": "Kontrollsummene samsvarer",
+  "mismatch": "Kontrollsummene samsvarer ikke",
+  "mismatchHelp": "Kontroller at den publiserte kontrollsummen gjelder akkurat denne versjonen av filen.",
+  "computed": "Beregnet kontrollsum",
+  "copy": "Kopier kontrollsum",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

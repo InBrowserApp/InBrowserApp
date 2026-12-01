@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Bestand kiezen",
+  "replaceFile": "Bestand vervangen",
+  "dropFile": "of zet het hier neer",
+  "expected": "Gepubliceerde controlesom",
+  "expectedHelp": "Plak een hexadecimale controlesom, een regel uit een controlesombestand of de volledige lijst.",
+  "verify": "Controlesom controleren",
+  "verifying": "Controlesom berekenen…",
+  "cancel": "Annuleren",
+  "invalidChecksum": "Voer een hexadecimale MD5-, SHA-1-, SHA-256-, SHA-384- of SHA-512-controlesom in.",
+  "missingEntry": "Geen ondersteunde controlesom in de lijst komt overeen met deze bestandsnaam. Plak de regel voor je bestand.",
+  "ambiguousEntry": "Meerdere controlesommen komen overeen met deze bestandsnaam. Plak de regel die je wilt controleren.",
+  "readError": "De controlesom kon niet worden berekend. Selecteer het bestand opnieuw.",
+  "match": "Controlesommen komen overeen",
+  "mismatch": "Controlesommen komen niet overeen",
+  "mismatchHelp": "Controleer of de gepubliceerde controlesom bij precies deze versie van het bestand hoort.",
+  "computed": "Berekende controlesom",
+  "copy": "Controlesom kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

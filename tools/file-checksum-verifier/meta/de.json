@@ -1,0 +1,4 @@
+{
+  "name": "Datei-Prüfsumme prüfen",
+  "description": "Prüfe eine heruntergeladene Datei anhand ihrer veröffentlichten MD5-, SHA-1-, SHA-256-, SHA-384- oder SHA-512-Prüfsumme. Vergleiche Hashwerte lokal im Browser."
+}

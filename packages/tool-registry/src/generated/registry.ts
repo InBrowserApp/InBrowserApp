@@ -20295,6 +20295,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["fb2-reader", "fb2-to-epub-converter"],
   },
   {
+    slug: "file-checksum-verifier",
+    category: "crypto",
+    icon: "file-check",
+    tags: [
+      "checksum",
+      "file",
+      "verification",
+      "integrity",
+      "hash",
+      "sha256",
+      "sha512",
+      "md5",
+    ],
+    locales: {
+      ar: {
+        name: "التحقق من المجموع الاختباري للملف",
+        description:
+          "تحقق من ملف تم تنزيله بمقارنته بمجموع MD5 أو SHA-1 أو SHA-256 أو SHA-384 أو SHA-512 المنشور. تُقارن قيم التجزئة محليًا في متصفحك.",
+      },
+      de: {
+        name: "Datei-Prüfsumme prüfen",
+        description:
+          "Prüfe eine heruntergeladene Datei anhand ihrer veröffentlichten MD5-, SHA-1-, SHA-256-, SHA-384- oder SHA-512-Prüfsumme. Vergleiche Hashwerte lokal im Browser.",
+      },
+      en: {
+        name: "File Checksum Verifier",
+        description:
+          "Verify a downloaded file against its published MD5, SHA-1, SHA-256, SHA-384, or SHA-512 checksum. Compare the hashes locally in your browser.",
+      },
+      es: {
+        name: "Verificador de sumas de comprobación de archivos",
+        description:
+          "Comprueba un archivo descargado con su suma de comprobación MD5, SHA-1, SHA-256, SHA-384 o SHA-512 publicada. Compara los hashes localmente en el navegador.",
+      },
+      fr: {
+        name: "Vérificateur de sommes de contrôle de fichiers",
+        description:
+          "Vérifiez un fichier téléchargé avec sa somme de contrôle MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 publiée. Comparez les empreintes localement dans votre navigateur.",
+      },
+      he: {
+        name: "אימות סכום ביקורת של קובץ",
+        description:
+          "אימות קובץ שהורד מול סכום ביקורת מפורסם מסוג MD5, SHA-1, SHA-256, SHA-384 או SHA-512. ערכי הגיבוב מושווים מקומית בדפדפן.",
+      },
+      hi: {
+        name: "फ़ाइल चेकसम सत्यापन",
+        description:
+          "डाउनलोड की गई फ़ाइल को प्रकाशित MD5, SHA-1, SHA-256, SHA-384 या SHA-512 चेकसम से सत्यापित करें। हैश की तुलना अपने ब्राउज़र में ही करें।",
+      },
+      id: {
+        name: "Verifikasi Checksum Berkas",
+        description:
+          "Verifikasi berkas yang diunduh dengan checksum MD5, SHA-1, SHA-256, SHA-384, atau SHA-512 yang diterbitkan. Bandingkan hash secara lokal di peramban.",
+      },
+      it: {
+        name: "Verifica checksum dei file",
+        description:
+          "Verifica un file scaricato confrontandolo con il checksum MD5, SHA-1, SHA-256, SHA-384 o SHA-512 pubblicato. Confronta gli hash localmente nel browser.",
+      },
+      ja: {
+        name: "ファイルチェックサム検証",
+        description:
+          "ダウンロードしたファイルを公開済みのMD5、SHA-1、SHA-256、SHA-384、SHA-512チェックサムと照合します。ブラウザー内でハッシュを比較します。",
+      },
+      ko: {
+        name: "파일 체크섬 검증기",
+        description:
+          "다운로드한 파일을 공개된 MD5, SHA-1, SHA-256, SHA-384 또는 SHA-512 체크섬과 대조합니다. 브라우저에서 해시를 비교합니다.",
+      },
+      ms: {
+        name: "Pengesah Checksum Fail",
+        description:
+          "Sahkan fail yang dimuat turun dengan checksum MD5, SHA-1, SHA-256, SHA-384 atau SHA-512 yang diterbitkan. Bandingkan hash secara setempat dalam pelayar anda.",
+      },
+      nl: {
+        name: "Bestandscontrolesom verifiëren",
+        description:
+          "Controleer een gedownload bestand met de gepubliceerde MD5-, SHA-1-, SHA-256-, SHA-384- of SHA-512-controlesom. Vergelijk de hashes lokaal in je browser.",
+      },
+      no: {
+        name: "Kontroller filens kontrollsum",
+        description:
+          "Kontroller en nedlastet fil mot den publiserte MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsummen. Sammenlign hashverdier lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Weryfikator sum kontrolnych plików",
+        description:
+          "Sprawdź pobrany plik za pomocą opublikowanej sumy kontrolnej MD5, SHA-1, SHA-256, SHA-384 lub SHA-512. Porównuj skróty lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Verificador de somas de verificação de ficheiros",
+        description:
+          "Verifique um ficheiro transferido com a soma de verificação MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 publicada. Compare os hashes localmente no navegador.",
+      },
+      ru: {
+        name: "Проверка контрольной суммы файла",
+        description:
+          "Проверьте скачанный файл по опубликованной контрольной сумме MD5, SHA-1, SHA-256, SHA-384 или SHA-512. Хеши сравниваются локально в браузере.",
+      },
+      sv: {
+        name: "Verifiera filens kontrollsumma",
+        description:
+          "Kontrollera en nedladdad fil mot dess publicerade MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsumma. Jämför hashvärden lokalt i webbläsaren.",
+      },
+      th: {
+        name: "ตรวจสอบเช็กซัมไฟล์",
+        description:
+          "ตรวจสอบไฟล์ที่ดาวน์โหลดกับเช็กซัม MD5, SHA-1, SHA-256, SHA-384 หรือ SHA-512 ที่เผยแพร่ เปรียบเทียบแฮชภายในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "Dosya Sağlama Toplamı Doğrulayıcı",
+        description:
+          "İndirilen bir dosyayı yayımlanmış MD5, SHA-1, SHA-256, SHA-384 veya SHA-512 sağlama toplamıyla doğrulayın. Karma değerleri tarayıcınızda yerel olarak karşılaştırın.",
+      },
+      vi: {
+        name: "Xác minh mã kiểm tra tệp",
+        description:
+          "Xác minh tệp tải xuống bằng mã kiểm tra MD5, SHA-1, SHA-256, SHA-384 hoặc SHA-512 được công bố. So sánh mã băm ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "文件校验和验证",
+        description:
+          "使用发布方提供的 MD5、SHA-1、SHA-256、SHA-384 或 SHA-512 校验和验证下载文件。校验和在浏览器本地计算和比对。",
+      },
+      "zh-TW": {
+        name: "檔案校驗碼驗證器",
+        description:
+          "使用發布的 MD5、SHA-1、SHA-256、SHA-384 或 SHA-512 校驗碼驗證下載的檔案，在瀏覽器本機比較雜湊值。",
+      },
+    },
+    relatedGroups: ["sha-2-hashes"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha512-hash-text-or-file",
+      "md5-hash-text-or-file",
+    ],
+  },
+  {
     slug: "file-to-data-uri-converter",
     category: "web",
     icon: "file-text",
@@ -87930,6 +88068,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["fb2-ebook"],
     relatedTools: ["fb2-reader", "fb2-to-epub-converter"],
+  },
+  "file-checksum-verifier": {
+    slug: "file-checksum-verifier",
+    category: "crypto",
+    icon: "file-check",
+    tags: [
+      "checksum",
+      "file",
+      "verification",
+      "integrity",
+      "hash",
+      "sha256",
+      "sha512",
+      "md5",
+    ],
+    locales: {
+      ar: {
+        name: "التحقق من المجموع الاختباري للملف",
+        description:
+          "تحقق من ملف تم تنزيله بمقارنته بمجموع MD5 أو SHA-1 أو SHA-256 أو SHA-384 أو SHA-512 المنشور. تُقارن قيم التجزئة محليًا في متصفحك.",
+      },
+      de: {
+        name: "Datei-Prüfsumme prüfen",
+        description:
+          "Prüfe eine heruntergeladene Datei anhand ihrer veröffentlichten MD5-, SHA-1-, SHA-256-, SHA-384- oder SHA-512-Prüfsumme. Vergleiche Hashwerte lokal im Browser.",
+      },
+      en: {
+        name: "File Checksum Verifier",
+        description:
+          "Verify a downloaded file against its published MD5, SHA-1, SHA-256, SHA-384, or SHA-512 checksum. Compare the hashes locally in your browser.",
+      },
+      es: {
+        name: "Verificador de sumas de comprobación de archivos",
+        description:
+          "Comprueba un archivo descargado con su suma de comprobación MD5, SHA-1, SHA-256, SHA-384 o SHA-512 publicada. Compara los hashes localmente en el navegador.",
+      },
+      fr: {
+        name: "Vérificateur de sommes de contrôle de fichiers",
+        description:
+          "Vérifiez un fichier téléchargé avec sa somme de contrôle MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 publiée. Comparez les empreintes localement dans votre navigateur.",
+      },
+      he: {
+        name: "אימות סכום ביקורת של קובץ",
+        description:
+          "אימות קובץ שהורד מול סכום ביקורת מפורסם מסוג MD5, SHA-1, SHA-256, SHA-384 או SHA-512. ערכי הגיבוב מושווים מקומית בדפדפן.",
+      },
+      hi: {
+        name: "फ़ाइल चेकसम सत्यापन",
+        description:
+          "डाउनलोड की गई फ़ाइल को प्रकाशित MD5, SHA-1, SHA-256, SHA-384 या SHA-512 चेकसम से सत्यापित करें। हैश की तुलना अपने ब्राउज़र में ही करें।",
+      },
+      id: {
+        name: "Verifikasi Checksum Berkas",
+        description:
+          "Verifikasi berkas yang diunduh dengan checksum MD5, SHA-1, SHA-256, SHA-384, atau SHA-512 yang diterbitkan. Bandingkan hash secara lokal di peramban.",
+      },
+      it: {
+        name: "Verifica checksum dei file",
+        description:
+          "Verifica un file scaricato confrontandolo con il checksum MD5, SHA-1, SHA-256, SHA-384 o SHA-512 pubblicato. Confronta gli hash localmente nel browser.",
+      },
+      ja: {
+        name: "ファイルチェックサム検証",
+        description:
+          "ダウンロードしたファイルを公開済みのMD5、SHA-1、SHA-256、SHA-384、SHA-512チェックサムと照合します。ブラウザー内でハッシュを比較します。",
+      },
+      ko: {
+        name: "파일 체크섬 검증기",
+        description:
+          "다운로드한 파일을 공개된 MD5, SHA-1, SHA-256, SHA-384 또는 SHA-512 체크섬과 대조합니다. 브라우저에서 해시를 비교합니다.",
+      },
+      ms: {
+        name: "Pengesah Checksum Fail",
+        description:
+          "Sahkan fail yang dimuat turun dengan checksum MD5, SHA-1, SHA-256, SHA-384 atau SHA-512 yang diterbitkan. Bandingkan hash secara setempat dalam pelayar anda.",
+      },
+      nl: {
+        name: "Bestandscontrolesom verifiëren",
+        description:
+          "Controleer een gedownload bestand met de gepubliceerde MD5-, SHA-1-, SHA-256-, SHA-384- of SHA-512-controlesom. Vergelijk de hashes lokaal in je browser.",
+      },
+      no: {
+        name: "Kontroller filens kontrollsum",
+        description:
+          "Kontroller en nedlastet fil mot den publiserte MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsummen. Sammenlign hashverdier lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Weryfikator sum kontrolnych plików",
+        description:
+          "Sprawdź pobrany plik za pomocą opublikowanej sumy kontrolnej MD5, SHA-1, SHA-256, SHA-384 lub SHA-512. Porównuj skróty lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Verificador de somas de verificação de ficheiros",
+        description:
+          "Verifique um ficheiro transferido com a soma de verificação MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 publicada. Compare os hashes localmente no navegador.",
+      },
+      ru: {
+        name: "Проверка контрольной суммы файла",
+        description:
+          "Проверьте скачанный файл по опубликованной контрольной сумме MD5, SHA-1, SHA-256, SHA-384 или SHA-512. Хеши сравниваются локально в браузере.",
+      },
+      sv: {
+        name: "Verifiera filens kontrollsumma",
+        description:
+          "Kontrollera en nedladdad fil mot dess publicerade MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsumma. Jämför hashvärden lokalt i webbläsaren.",
+      },
+      th: {
+        name: "ตรวจสอบเช็กซัมไฟล์",
+        description:
+          "ตรวจสอบไฟล์ที่ดาวน์โหลดกับเช็กซัม MD5, SHA-1, SHA-256, SHA-384 หรือ SHA-512 ที่เผยแพร่ เปรียบเทียบแฮชภายในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "Dosya Sağlama Toplamı Doğrulayıcı",
+        description:
+          "İndirilen bir dosyayı yayımlanmış MD5, SHA-1, SHA-256, SHA-384 veya SHA-512 sağlama toplamıyla doğrulayın. Karma değerleri tarayıcınızda yerel olarak karşılaştırın.",
+      },
+      vi: {
+        name: "Xác minh mã kiểm tra tệp",
+        description:
+          "Xác minh tệp tải xuống bằng mã kiểm tra MD5, SHA-1, SHA-256, SHA-384 hoặc SHA-512 được công bố. So sánh mã băm ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "文件校验和验证",
+        description:
+          "使用发布方提供的 MD5、SHA-1、SHA-256、SHA-384 或 SHA-512 校验和验证下载文件。校验和在浏览器本地计算和比对。",
+      },
+      "zh-TW": {
+        name: "檔案校驗碼驗證器",
+        description:
+          "使用發布的 MD5、SHA-1、SHA-256、SHA-384 或 SHA-512 校驗碼驗證下載的檔案，在瀏覽器本機比較雜湊值。",
+      },
+    },
+    relatedGroups: ["sha-2-hashes"],
+    relatedTools: [
+      "sha256-hash-text-or-file",
+      "sha512-hash-text-or-file",
+      "md5-hash-text-or-file",
+    ],
   },
   "file-to-data-uri-converter": {
     slug: "file-to-data-uri-converter",

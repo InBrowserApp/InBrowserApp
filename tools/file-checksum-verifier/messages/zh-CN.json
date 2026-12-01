@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择文件",
+  "replaceFile": "更换文件",
+  "dropFile": "或将文件拖到这里",
+  "expected": "发布方提供的校验和",
+  "expectedHelp": "可粘贴十六进制校验值、校验和文件中的一行或完整列表。",
+  "verify": "验证校验和",
+  "verifying": "正在计算校验和…",
+  "cancel": "取消",
+  "invalidChecksum": "请输入十六进制的 MD5、SHA-1、SHA-256、SHA-384 或 SHA-512 校验值。",
+  "missingEntry": "列表中没有找到与当前文件名匹配的受支持校验和。请粘贴此文件对应的那一行。",
+  "ambiguousEntry": "当前文件名对应多个校验和。请粘贴你要比对的那一行。",
+  "readError": "无法计算校验和。请重新选择文件后再试。",
+  "match": "校验和一致",
+  "mismatch": "校验和不一致",
+  "mismatchHelp": "请确认发布方的校验和对应的是当前文件的这个版本。",
+  "computed": "计算得到的校验和",
+  "copy": "复制校验和",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}

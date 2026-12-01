@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de sumas de comprobación de archivos",
+  "description": "Comprueba un archivo descargado con su suma de comprobación MD5, SHA-1, SHA-256, SHA-384 o SHA-512 publicada. Compara los hashes localmente en el navegador."
+}

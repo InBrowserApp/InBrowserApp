@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn tệp",
+  "replaceFile": "Thay tệp",
+  "dropFile": "hoặc thả tệp vào đây",
+  "expected": "Mã kiểm tra được công bố",
+  "expectedHelp": "Dán mã kiểm tra thập lục phân, một dòng trong tệp mã kiểm tra hoặc toàn bộ danh sách.",
+  "verify": "Xác minh mã kiểm tra",
+  "verifying": "Đang tính mã kiểm tra…",
+  "cancel": "Hủy",
+  "invalidChecksum": "Nhập mã kiểm tra MD5, SHA-1, SHA-256, SHA-384 hoặc SHA-512 ở dạng thập lục phân.",
+  "missingEntry": "Không có mã kiểm tra được hỗ trợ nào trong danh sách khớp với tên tệp này. Hãy dán dòng dành riêng cho tệp.",
+  "ambiguousEntry": "Có nhiều mã kiểm tra khớp với tên tệp này. Hãy dán dòng bạn muốn kiểm tra.",
+  "readError": "Không thể tính mã kiểm tra. Hãy thử chọn lại tệp.",
+  "match": "Mã kiểm tra khớp nhau",
+  "mismatch": "Mã kiểm tra không khớp",
+  "mismatchHelp": "Kiểm tra xem mã được công bố có dành cho đúng phiên bản tệp này không.",
+  "computed": "Mã kiểm tra đã tính",
+  "copy": "Sao chép mã kiểm tra",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép"
+}

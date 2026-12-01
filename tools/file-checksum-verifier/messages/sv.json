@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj fil",
+  "replaceFile": "Byt fil",
+  "dropFile": "eller släpp den här",
+  "expected": "Publicerad kontrollsumma",
+  "expectedHelp": "Klistra in en hexadecimal kontrollsumma, en rad ur en kontrollsummefil eller hela listan.",
+  "verify": "Verifiera kontrollsumma",
+  "verifying": "Beräknar kontrollsumma…",
+  "cancel": "Avbryt",
+  "invalidChecksum": "Ange en hexadecimal MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsumma.",
+  "missingEntry": "Ingen kontrollsumma som stöds i listan matchar filnamnet. Klistra in raden för din fil.",
+  "ambiguousEntry": "Flera kontrollsummor matchar filnamnet. Klistra in den rad du vill kontrollera.",
+  "readError": "Kunde inte beräkna kontrollsumman. Försök välja filen igen.",
+  "match": "Kontrollsummorna matchar",
+  "mismatch": "Kontrollsummorna matchar inte",
+  "mismatchHelp": "Kontrollera att den publicerade kontrollsumman gäller just denna version av filen.",
+  "computed": "Beräknad kontrollsumma",
+  "copy": "Kopiera kontrollsumma",
+  "copied": "Kopierad",
+  "copyFailed": "Kunde inte kopiera"
+}

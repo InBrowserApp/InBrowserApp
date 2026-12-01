@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de somas de verificação de ficheiros",
+  "description": "Verifique um ficheiro transferido com a soma de verificação MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 publicada. Compare os hashes localmente no navegador."
+}

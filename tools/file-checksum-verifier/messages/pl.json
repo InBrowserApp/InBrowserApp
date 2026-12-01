@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz plik",
+  "replaceFile": "Zmień plik",
+  "dropFile": "lub upuść go tutaj",
+  "expected": "Opublikowana suma kontrolna",
+  "expectedHelp": "Wklej szesnastkową sumę kontrolną, wiersz z pliku sum lub całą listę.",
+  "verify": "Sprawdź sumę",
+  "verifying": "Obliczanie sumy…",
+  "cancel": "Anuluj",
+  "invalidChecksum": "Wprowadź szesnastkową sumę MD5, SHA-1, SHA-256, SHA-384 lub SHA-512.",
+  "missingEntry": "Żadna obsługiwana suma na liście nie pasuje do tej nazwy pliku. Wklej wiersz dotyczący pliku.",
+  "ambiguousEntry": "Do tej nazwy pliku pasuje kilka sum. Wklej wiersz, który chcesz sprawdzić.",
+  "readError": "Nie udało się obliczyć sumy. Spróbuj ponownie wybrać plik.",
+  "match": "Sumy kontrolne są zgodne",
+  "mismatch": "Sumy kontrolne nie są zgodne",
+  "mismatchHelp": "Sprawdź, czy opublikowana suma dotyczy dokładnie tej wersji pliku.",
+  "computed": "Obliczona suma kontrolna",
+  "copy": "Kopiuj sumę",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

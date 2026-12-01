@@ -1,0 +1,4 @@
+{
+  "name": "Dosya Sağlama Toplamı Doğrulayıcı",
+  "description": "İndirilen bir dosyayı yayımlanmış MD5, SHA-1, SHA-256, SHA-384 veya SHA-512 sağlama toplamıyla doğrulayın. Karma değerleri tarayıcınızda yerel olarak karşılaştırın."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir archivo",
+  "replaceFile": "Cambiar archivo",
+  "dropFile": "o suéltalo aquí",
+  "expected": "Suma de comprobación publicada",
+  "expectedHelp": "Pega una suma hexadecimal, una línea de un archivo de sumas o la lista completa.",
+  "verify": "Verificar suma",
+  "verifying": "Calculando suma…",
+  "cancel": "Cancelar",
+  "invalidChecksum": "Introduce una suma MD5, SHA-1, SHA-256, SHA-384 o SHA-512 en hexadecimal.",
+  "missingEntry": "Ninguna suma compatible de la lista coincide con este nombre de archivo. Pega la línea específica de tu archivo.",
+  "ambiguousEntry": "Hay varias sumas para este nombre de archivo. Pega la línea que quieras comprobar.",
+  "readError": "No se pudo calcular la suma. Prueba a seleccionar el archivo de nuevo.",
+  "match": "Las sumas coinciden",
+  "mismatch": "Las sumas no coinciden",
+  "mismatchHelp": "Comprueba que la suma publicada corresponde a esta versión exacta del archivo.",
+  "computed": "Suma calculada",
+  "copy": "Copiar suma",
+  "copied": "Copiada",
+  "copyFailed": "No se pudo copiar"
+}

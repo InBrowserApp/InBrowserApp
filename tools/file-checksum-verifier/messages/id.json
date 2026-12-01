@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih berkas",
+  "replaceFile": "Ganti berkas",
+  "dropFile": "atau letakkan di sini",
+  "expected": "Checksum yang diterbitkan",
+  "expectedHelp": "Tempel checksum heksadesimal, satu baris dari berkas checksum, atau seluruh daftar.",
+  "verify": "Verifikasi checksum",
+  "verifying": "Menghitung checksum…",
+  "cancel": "Batal",
+  "invalidChecksum": "Masukkan checksum MD5, SHA-1, SHA-256, SHA-384, atau SHA-512 dalam format heksadesimal.",
+  "missingEntry": "Tidak ada checksum yang didukung dalam daftar yang cocok dengan nama berkas ini. Tempel baris khusus untuk berkas Anda.",
+  "ambiguousEntry": "Ada lebih dari satu checksum yang cocok dengan nama berkas ini. Tempel baris yang ingin diperiksa.",
+  "readError": "Checksum tidak dapat dihitung. Coba pilih berkas lagi.",
+  "match": "Checksum cocok",
+  "mismatch": "Checksum tidak cocok",
+  "mismatchHelp": "Pastikan checksum yang diterbitkan sesuai dengan versi berkas ini.",
+  "computed": "Checksum hasil perhitungan",
+  "copy": "Salin checksum",
+  "copied": "Tersalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Escolher ficheiro",
+  "replaceFile": "Substituir ficheiro",
+  "dropFile": "ou largue-o aqui",
+  "expected": "Soma de verificação publicada",
+  "expectedHelp": "Cole uma soma hexadecimal, uma linha de um ficheiro de somas ou a lista completa.",
+  "verify": "Verificar soma",
+  "verifying": "A calcular a soma…",
+  "cancel": "Cancelar",
+  "invalidChecksum": "Introduza uma soma MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 em hexadecimal.",
+  "missingEntry": "Nenhuma soma suportada na lista corresponde a este nome de ficheiro. Cole a linha específica do ficheiro.",
+  "ambiguousEntry": "Mais de uma soma corresponde a este nome de ficheiro. Cole a linha que pretende verificar.",
+  "readError": "Não foi possível calcular a soma. Tente selecionar novamente o ficheiro.",
+  "match": "As somas coincidem",
+  "mismatch": "As somas não coincidem",
+  "mismatchHelp": "Confirme que a soma publicada corresponde a esta versão exata do ficheiro.",
+  "computed": "Soma calculada",
+  "copy": "Copiar soma",
+  "copied": "Copiada",
+  "copyFailed": "Não foi possível copiar"
+}
