@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fb2-to-pdf-converter",
   },
   {
+    category: "crypto",
+    name: "Datei-Prüfsumme prüfen",
+    slug: "file-checksum-verifier",
+  },
+  {
     category: "web",
     name: "Datei-zu-Data-URI-Konverter",
     slug: "file-to-data-uri-converter",

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir un fichier",
+  "replaceFile": "Remplacer le fichier",
+  "dropFile": "ou déposez-le ici",
+  "expected": "Somme de contrôle publiée",
+  "expectedHelp": "Collez une somme hexadécimale, une ligne de fichier de sommes ou la liste complète.",
+  "verify": "Vérifier la somme",
+  "verifying": "Calcul de la somme…",
+  "cancel": "Annuler",
+  "invalidChecksum": "Saisissez une somme MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 en hexadécimal.",
+  "missingEntry": "Aucune somme compatible de la liste ne correspond à ce nom de fichier. Collez la ligne propre à votre fichier.",
+  "ambiguousEntry": "Plusieurs sommes correspondent à ce nom de fichier. Collez la ligne à vérifier.",
+  "readError": "Impossible de calculer la somme. Essayez de sélectionner à nouveau le fichier.",
+  "match": "Les sommes correspondent",
+  "mismatch": "Les sommes ne correspondent pas",
+  "mismatchHelp": "Vérifiez que la somme publiée correspond à cette version exacte du fichier.",
+  "computed": "Somme calculée",
+  "copy": "Copier la somme",
+  "copied": "Copiée",
+  "copyFailed": "Copie impossible"
+}

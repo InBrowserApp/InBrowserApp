@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Datei auswählen",
+  "replaceFile": "Datei ersetzen",
+  "dropFile": "oder hier ablegen",
+  "expected": "Veröffentlichte Prüfsumme",
+  "expectedHelp": "Füge eine hexadezimale Prüfsumme, eine Zeile aus einer Prüfsummendatei oder die gesamte Liste ein.",
+  "verify": "Prüfsumme prüfen",
+  "verifying": "Prüfsumme wird berechnet…",
+  "cancel": "Abbrechen",
+  "invalidChecksum": "Gib eine MD5-, SHA-1-, SHA-256-, SHA-384- oder SHA-512-Prüfsumme im Hexadezimalformat ein.",
+  "missingEntry": "Keine unterstützte Prüfsumme in der Liste passt zu diesem Dateinamen. Füge die Zeile für deine Datei ein.",
+  "ambiguousEntry": "Mehrere Prüfsummen passen zu diesem Dateinamen. Füge die gewünschte Zeile ein.",
+  "readError": "Die Prüfsumme konnte nicht berechnet werden. Wähle die Datei erneut aus.",
+  "match": "Prüfsummen stimmen überein",
+  "mismatch": "Prüfsummen stimmen nicht überein",
+  "mismatchHelp": "Prüfe, ob die veröffentlichte Prüfsumme genau zu dieser Dateiversion gehört.",
+  "computed": "Berechnete Prüfsumme",
+  "copy": "Prüfsumme kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Bestandscontrolesom verifiëren",
+  "description": "Controleer een gedownload bestand met de gepubliceerde MD5-, SHA-1-, SHA-256-, SHA-384- of SHA-512-controlesom. Vergelijk de hashes lokaal in je browser."
+}

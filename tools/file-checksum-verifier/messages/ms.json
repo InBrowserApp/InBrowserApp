@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih fail",
+  "replaceFile": "Ganti fail",
+  "dropFile": "atau lepaskan fail di sini",
+  "expected": "Checksum yang diterbitkan",
+  "expectedHelp": "Tampal checksum perenambelasan, satu baris daripada fail checksum atau keseluruhan senarai.",
+  "verify": "Sahkan checksum",
+  "verifying": "Mengira checksum…",
+  "cancel": "Batal",
+  "invalidChecksum": "Masukkan checksum MD5, SHA-1, SHA-256, SHA-384 atau SHA-512 dalam format perenambelasan.",
+  "missingEntry": "Tiada checksum yang disokong dalam senarai sepadan dengan nama fail ini. Tampal baris khusus untuk fail anda.",
+  "ambiguousEntry": "Lebih daripada satu checksum sepadan dengan nama fail ini. Tampal baris yang ingin diperiksa.",
+  "readError": "Checksum tidak dapat dikira. Cuba pilih fail sekali lagi.",
+  "match": "Checksum sepadan",
+  "mismatch": "Checksum tidak sepadan",
+  "mismatchHelp": "Pastikan checksum yang diterbitkan adalah untuk versi fail yang tepat ini.",
+  "computed": "Checksum yang dikira",
+  "copy": "Salin checksum",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

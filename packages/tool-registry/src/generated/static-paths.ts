@@ -14262,6 +14262,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "file-checksum-verifier",
+    language: "ar",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "de",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "en",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "es",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "fr",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "he",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "hi",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "id",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "it",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "ja",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "ko",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "ms",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "nl",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "no",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "pl",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "pt",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "ru",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "sv",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "th",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "tr",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "vi",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "zh-CN",
+  },
+  {
+    slug: "file-checksum-verifier",
+    language: "zh-TW",
+  },
+  {
     slug: "file-to-data-uri-converter",
     language: "ar",
   },

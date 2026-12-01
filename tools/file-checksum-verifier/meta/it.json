@@ -1,0 +1,4 @@
+{
+  "name": "Verifica checksum dei file",
+  "description": "Verifica un file scaricato confrontandolo con il checksum MD5, SHA-1, SHA-256, SHA-384 o SHA-512 pubblicato. Confronta gli hash localmente nel browser."
+}

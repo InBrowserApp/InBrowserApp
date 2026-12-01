@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Dosya seç",
+  "replaceFile": "Dosyayı değiştir",
+  "dropFile": "veya buraya bırak",
+  "expected": "Yayımlanan sağlama toplamı",
+  "expectedHelp": "Onaltılık bir sağlama toplamı, sağlama toplamı dosyasından bir satır veya listenin tamamını yapıştırın.",
+  "verify": "Sağlama toplamını doğrula",
+  "verifying": "Sağlama toplamı hesaplanıyor…",
+  "cancel": "İptal",
+  "invalidChecksum": "Onaltılık biçimde MD5, SHA-1, SHA-256, SHA-384 veya SHA-512 sağlama toplamı girin.",
+  "missingEntry": "Listede bu dosya adıyla eşleşen desteklenen bir sağlama toplamı yok. Dosyanıza ait satırı yapıştırın.",
+  "ambiguousEntry": "Bu dosya adıyla eşleşen birden fazla sağlama toplamı var. Kontrol etmek istediğiniz satırı yapıştırın.",
+  "readError": "Sağlama toplamı hesaplanamadı. Dosyayı yeniden seçmeyi deneyin.",
+  "match": "Sağlama toplamları eşleşiyor",
+  "mismatch": "Sağlama toplamları eşleşmiyor",
+  "mismatchHelp": "Yayımlanan sağlama toplamının dosyanın tam olarak bu sürümüne ait olduğunu kontrol edin.",
+  "computed": "Hesaplanan sağlama toplamı",
+  "copy": "Sağlama toplamını kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

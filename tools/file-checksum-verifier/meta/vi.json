@@ -1,0 +1,4 @@
+{
+  "name": "Xác minh mã kiểm tra tệp",
+  "description": "Xác minh tệp tải xuống bằng mã kiểm tra MD5, SHA-1, SHA-256, SHA-384 hoặc SHA-512 được công bố. So sánh mã băm ngay trong trình duyệt."
+}

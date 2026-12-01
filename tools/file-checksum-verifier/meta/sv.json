@@ -1,0 +1,4 @@
+{
+  "name": "Verifiera filens kontrollsumma",
+  "description": "Kontrollera en nedladdad fil mot dess publicerade MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsumma. Jämför hashvärden lokalt i webbläsaren."
+}

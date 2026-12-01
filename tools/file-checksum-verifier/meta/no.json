@@ -1,0 +1,4 @@
+{
+  "name": "Kontroller filens kontrollsum",
+  "description": "Kontroller en nedlastet fil mot den publiserte MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsummen. Sammenlign hashverdier lokalt i nettleseren."
+}

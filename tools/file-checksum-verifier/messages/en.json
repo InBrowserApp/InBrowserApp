@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose file",
+  "replaceFile": "Replace file",
+  "dropFile": "or drop it here",
+  "expected": "Published checksum",
+  "expectedHelp": "Paste a hexadecimal checksum, a line from a checksum file, or the full list.",
+  "verify": "Verify checksum",
+  "verifying": "Calculating checksum…",
+  "cancel": "Cancel",
+  "invalidChecksum": "Enter an MD5, SHA-1, SHA-256, SHA-384, or SHA-512 checksum in hexadecimal.",
+  "missingEntry": "No supported checksum in the list matches this filename. Paste the specific line for your file.",
+  "ambiguousEntry": "More than one checksum matches this filename. Paste the specific line you want to check.",
+  "readError": "Could not calculate the checksum. Try selecting the file again.",
+  "match": "Checksums match",
+  "mismatch": "Checksums don’t match",
+  "mismatchHelp": "Check that the published checksum is for this exact version of the file.",
+  "computed": "Calculated checksum",
+  "copy": "Copy checksum",
+  "copied": "Copied",
+  "copyFailed": "Could not copy"
+}

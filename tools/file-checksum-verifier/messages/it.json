@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Scegli file",
+  "replaceFile": "Sostituisci file",
+  "dropFile": "oppure trascinalo qui",
+  "expected": "Checksum pubblicato",
+  "expectedHelp": "Incolla un checksum esadecimale, una riga di un file di checksum o l’intero elenco.",
+  "verify": "Verifica checksum",
+  "verifying": "Calcolo del checksum…",
+  "cancel": "Annulla",
+  "invalidChecksum": "Inserisci un checksum MD5, SHA-1, SHA-256, SHA-384 o SHA-512 in formato esadecimale.",
+  "missingEntry": "Nessun checksum supportato nell’elenco corrisponde al nome del file. Incolla la riga specifica del file.",
+  "ambiguousEntry": "Più checksum corrispondono al nome del file. Incolla la riga da verificare.",
+  "readError": "Impossibile calcolare il checksum. Prova a selezionare di nuovo il file.",
+  "match": "I checksum corrispondono",
+  "mismatch": "I checksum non corrispondono",
+  "mismatchHelp": "Verifica che il checksum pubblicato sia relativo a questa esatta versione del file.",
+  "computed": "Checksum calcolato",
+  "copy": "Copia checksum",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare"
+}

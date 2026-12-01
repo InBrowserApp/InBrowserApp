@@ -1,0 +1,21 @@
+{
+  "chooseFile": "파일 선택",
+  "replaceFile": "파일 바꾸기",
+  "dropFile": "또는 여기에 놓기",
+  "expected": "공개된 체크섬",
+  "expectedHelp": "16진수 체크섬, 체크섬 파일의 한 줄 또는 전체 목록을 붙여 넣으세요.",
+  "verify": "체크섬 검증",
+  "verifying": "체크섬 계산 중…",
+  "cancel": "취소",
+  "invalidChecksum": "16진수 MD5, SHA-1, SHA-256, SHA-384 또는 SHA-512 체크섬을 입력하세요.",
+  "missingEntry": "목록에 이 파일 이름과 일치하는 지원 체크섬이 없습니다. 해당 파일의 줄을 붙여 넣으세요.",
+  "ambiguousEntry": "이 파일 이름과 일치하는 체크섬이 여러 개입니다. 확인할 줄을 붙여 넣으세요.",
+  "readError": "체크섬을 계산하지 못했습니다. 파일을 다시 선택하세요.",
+  "match": "체크섬이 일치합니다",
+  "mismatch": "체크섬이 일치하지 않습니다",
+  "mismatchHelp": "공개된 체크섬이 이 파일의 정확한 버전에 해당하는지 확인하세요.",
+  "computed": "계산된 체크섬",
+  "copy": "체크섬 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사하지 못했습니다"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Weryfikator sum kontrolnych plików",
+  "description": "Sprawdź pobrany plik za pomocą opublikowanej sumy kontrolnej MD5, SHA-1, SHA-256, SHA-384 lub SHA-512. Porównuj skróty lokalnie w przeglądarce."
+}

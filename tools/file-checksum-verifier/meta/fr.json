@@ -1,0 +1,4 @@
+{
+  "name": "Vérificateur de sommes de contrôle de fichiers",
+  "description": "Vérifiez un fichier téléchargé avec sa somme de contrôle MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 publiée. Comparez les empreintes localement dans votre navigateur."
+}

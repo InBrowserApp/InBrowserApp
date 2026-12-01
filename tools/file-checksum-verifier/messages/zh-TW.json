@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇檔案",
+  "replaceFile": "更換檔案",
+  "dropFile": "或將檔案拖曳至此",
+  "expected": "發布的校驗碼",
+  "expectedHelp": "貼上十六進位校驗碼、校驗碼檔案中的一行或完整清單。",
+  "verify": "驗證校驗碼",
+  "verifying": "正在計算校驗碼…",
+  "cancel": "取消",
+  "invalidChecksum": "請輸入十六進位的 MD5、SHA-1、SHA-256、SHA-384 或 SHA-512 校驗碼。",
+  "missingEntry": "清單中沒有符合此檔名的支援校驗碼。請貼上此檔案專屬的那一行。",
+  "ambiguousEntry": "多個校驗碼符合此檔名。請貼上要檢查的那一行。",
+  "readError": "無法計算校驗碼，請重新選取檔案。",
+  "match": "校驗碼相符",
+  "mismatch": "校驗碼不相符",
+  "mismatchHelp": "請確認發布的校驗碼適用於這個確切的檔案版本。",
+  "computed": "計算出的校驗碼",
+  "copy": "複製校驗碼",
+  "copied": "已複製",
+  "copyFailed": "無法複製"
+}
