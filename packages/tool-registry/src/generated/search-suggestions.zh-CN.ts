@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "html-to-pdf-converter",
   },
   {
+    category: "web",
+    name: "HTML 转 PNG 图片",
+    slug: "html-to-png-converter",
+  },
+  {
     category: "document",
     name: "HTML 文档查看器",
     slug: "html-viewer",

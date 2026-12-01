@@ -1,0 +1,18 @@
+{
+  "source": "Kod źródłowy HTML",
+  "sourceHint": "Umieść style CSS i obrazy bezpośrednio w dokumencie, aby utworzyć obraz bez zewnętrznych zasobów.",
+  "openFile": "Otwórz plik",
+  "useSample": "Użyj przykładu",
+  "width": "Szerokość (px)",
+  "height": "Wysokość (px)",
+  "convert": "Konwertuj na PNG",
+  "working": "Trwa renderowanie…",
+  "result": "Podgląd PNG",
+  "resultAlt": "Podgląd wygenerowanego obrazu PNG",
+  "empty": "Przekonwertuj kod HTML, aby zobaczyć tu podgląd obrazu.",
+  "download": "Pobierz PNG",
+  "fileError": "Nie udało się odczytać pliku. Spróbuj ponownie lub wklej jego zawartość.",
+  "sizeError": "Użyj liczb całkowitych do 16 384 pikseli na bok i nie przekraczaj 16 777 216 pikseli łącznie.",
+  "renderError": "Nie udało się wygenerować PNG. Sprawdź kod HTML lub spróbuj ustawić mniejsze wymiary.",
+  "imageSize": "{width} × {height} px"
+}

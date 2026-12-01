@@ -1,0 +1,18 @@
+{
+  "source": "HTML 소스",
+  "sourceHint": "인라인 CSS와 내장 이미지를 사용해 필요한 내용을 모두 포함하세요.",
+  "openFile": "파일 열기",
+  "useSample": "예제 사용",
+  "width": "너비 (px)",
+  "height": "높이 (px)",
+  "convert": "PNG로 변환",
+  "working": "렌더링 중…",
+  "result": "PNG 미리보기",
+  "resultAlt": "렌더링된 PNG 미리보기",
+  "empty": "HTML을 변환하면 이미지 미리보기가 여기에 표시됩니다.",
+  "download": "PNG 다운로드",
+  "fileError": "파일을 읽을 수 없습니다. 다시 시도하거나 내용을 붙여 넣으세요.",
+  "sizeError": "각 변은 최대 16,384픽셀, 전체는 최대 16,777,216픽셀까지 정수로 입력하세요.",
+  "renderError": "PNG를 렌더링할 수 없습니다. 마크업을 확인하거나 크기를 줄여 보세요.",
+  "imageSize": "{width} × {height} px"
+}

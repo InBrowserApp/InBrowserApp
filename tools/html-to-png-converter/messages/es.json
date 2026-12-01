@@ -1,0 +1,18 @@
+{
+  "source": "Código HTML",
+  "sourceHint": "Usa CSS en el documento e imágenes incrustadas para capturar el contenido sin depender de archivos externos.",
+  "openFile": "Abrir archivo",
+  "useSample": "Usar ejemplo",
+  "width": "Ancho (px)",
+  "height": "Alto (px)",
+  "convert": "Convertir a PNG",
+  "working": "Renderizando…",
+  "result": "Vista previa del PNG",
+  "resultAlt": "Vista previa de la imagen PNG generada",
+  "empty": "Convierte el HTML para ver aquí la imagen resultante.",
+  "download": "Descargar PNG",
+  "fileError": "No se pudo leer el archivo. Inténtalo de nuevo o pega su contenido.",
+  "sizeError": "Usa números enteros de hasta 16 384 píxeles por lado y un máximo de 16 777 216 píxeles en total.",
+  "renderError": "No se pudo generar el PNG. Revisa el código o prueba con dimensiones menores.",
+  "imageSize": "{width} × {height} px"
+}

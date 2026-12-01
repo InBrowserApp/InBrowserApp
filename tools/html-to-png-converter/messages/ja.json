@@ -1,0 +1,18 @@
+{
+  "source": "HTML ソース",
+  "sourceHint": "HTML 単体で描画できるように、CSS と画像を埋め込んでください。",
+  "openFile": "ファイルを開く",
+  "useSample": "サンプルを使用",
+  "width": "幅（px）",
+  "height": "高さ（px）",
+  "convert": "PNG に変換",
+  "working": "描画中…",
+  "result": "PNG プレビュー",
+  "resultAlt": "変換した PNG 画像のプレビュー",
+  "empty": "HTML を変換すると、ここに画像をプレビューできます。",
+  "download": "PNG をダウンロード",
+  "fileError": "ファイルを読み込めませんでした。開き直すか、内容を貼り付けてください。",
+  "sizeError": "幅と高さをそれぞれ 16,384 以下の整数で指定し、画像全体の画素数を 16,777,216 以下にしてください。",
+  "renderError": "PNG を描画できませんでした。HTML を確認するか、画像サイズを小さくしてお試しください。",
+  "imageSize": "{width} × {height} px"
+}

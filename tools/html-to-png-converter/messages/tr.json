@@ -1,0 +1,18 @@
+{
+  "source": "HTML kaynak kodu",
+  "sourceHint": "Harici dosyalara ihtiyaç duymadan görüntü almak için satır içi CSS ve gömülü görseller kullanın.",
+  "openFile": "Dosya aç",
+  "useSample": "Örneği kullan",
+  "width": "Genişlik (px)",
+  "height": "Yükseklik (px)",
+  "convert": "PNG’ye dönüştür",
+  "working": "Görsel oluşturuluyor…",
+  "result": "PNG önizlemesi",
+  "resultAlt": "Oluşturulan PNG görselinin önizlemesi",
+  "empty": "Görseli burada önizlemek için HTML’yi dönüştürün.",
+  "download": "PNG’yi indir",
+  "fileError": "Dosya okunamadı. Yeniden deneyin veya içeriğini yapıştırın.",
+  "sizeError": "Her kenar için en fazla 16.384 olacak şekilde tam sayılar kullanın. Toplam piksel sayısı 16.777.216’yı aşmamalı.",
+  "renderError": "PNG oluşturulamadı. HTML kodunu kontrol edin veya daha küçük boyutlar deneyin.",
+  "imageSize": "{width} × {height} px"
+}

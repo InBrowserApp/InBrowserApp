@@ -1,0 +1,18 @@
+{
+  "source": "HTML-broncode",
+  "sourceHint": "Neem de CSS en afbeeldingen op in je HTML zodat alle bronnen beschikbaar zijn.",
+  "openFile": "Bestand openen",
+  "useSample": "Voorbeeld openen",
+  "width": "Breedte (px)",
+  "height": "Hoogte (px)",
+  "convert": "Omzetten naar PNG",
+  "working": "Afbeelding renderen…",
+  "result": "PNG-voorvertoning",
+  "resultAlt": "Voorvertoning van de gerenderde PNG-afbeelding",
+  "empty": "Na de omzetting verschijnt je afbeelding hier.",
+  "download": "PNG downloaden",
+  "fileError": "Het bestand kon niet worden gelezen. Probeer het opnieuw of plak de inhoud.",
+  "sizeError": "Gebruik hele getallen tot 16.384 pixels per zijde en maximaal 16.777.216 pixels in totaal.",
+  "renderError": "De PNG kon niet worden gerenderd. Controleer de HTML-code of kies kleinere afmetingen.",
+  "imageSize": "{width} × {height} px"
+}

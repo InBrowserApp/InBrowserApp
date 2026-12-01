@@ -1,0 +1,18 @@
+{
+  "source": "Mã nguồn HTML",
+  "sourceHint": "Dùng CSS nội tuyến và hình ảnh nhúng để nội dung tự chứa.",
+  "openFile": "Mở tệp",
+  "useSample": "Dùng mẫu",
+  "width": "Chiều rộng (px)",
+  "height": "Chiều cao (px)",
+  "convert": "Chuyển sang PNG",
+  "working": "Đang kết xuất…",
+  "result": "Xem trước PNG",
+  "resultAlt": "Ảnh PNG đã kết xuất",
+  "empty": "Chuyển đổi HTML để xem trước ảnh tại đây.",
+  "download": "Tải PNG xuống",
+  "fileError": "Không thể đọc tệp. Hãy thử lại hoặc dán nội dung tệp.",
+  "sizeError": "Nhập số nguyên, tối đa 16.384 pixel mỗi cạnh và tổng cộng 16.777.216 pixel.",
+  "renderError": "Không thể kết xuất PNG. Hãy kiểm tra mã đánh dấu hoặc thử kích thước nhỏ hơn.",
+  "imageSize": "{width} × {height} px"
+}

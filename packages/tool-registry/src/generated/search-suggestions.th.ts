@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "html-to-pdf-converter",
   },
   {
+    category: "web",
+    name: "โปรแกรมแปลง HTML เป็น PNG",
+    slug: "html-to-png-converter",
+  },
+  {
     category: "document",
     name: "โปรแกรมดูเอกสาร HTML",
     slug: "html-viewer",

@@ -1,0 +1,18 @@
+{
+  "source": "HTML-kildekode",
+  "sourceHint": "Legg CSS og bilder direkte inn i HTML-koden for å lage bildet uten eksterne filer.",
+  "openFile": "Åpne fil",
+  "useSample": "Bruk eksempel",
+  "width": "Bredde (px)",
+  "height": "Høyde (px)",
+  "convert": "Konverter til PNG",
+  "working": "Gjengir bildet …",
+  "result": "PNG-forhåndsvisning",
+  "resultAlt": "Forhåndsvisning av PNG-bildet som ble laget",
+  "empty": "Konverter HTML-koden for å se bildet her.",
+  "download": "Last ned PNG",
+  "fileError": "Kunne ikke lese filen. Prøv igjen eller lim inn innholdet.",
+  "sizeError": "Bruk heltall opptil 16 384 piksler per side og høyst 16 777 216 piksler totalt.",
+  "renderError": "Kunne ikke gjengi PNG-bildet. Sjekk HTML-koden eller prøv mindre mål.",
+  "imageSize": "{width} × {height} px"
+}

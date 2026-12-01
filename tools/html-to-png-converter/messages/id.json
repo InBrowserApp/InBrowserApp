@@ -1,0 +1,18 @@
+{
+  "source": "Kode HTML",
+  "sourceHint": "Sertakan CSS dan gambar langsung di dalam HTML agar hasilnya tidak bergantung pada file eksternal.",
+  "openFile": "Buka file",
+  "useSample": "Gunakan contoh",
+  "width": "Lebar (px)",
+  "height": "Tinggi (px)",
+  "convert": "Konversi ke PNG",
+  "working": "Membuat gambar…",
+  "result": "Pratinjau PNG",
+  "resultAlt": "Pratinjau gambar PNG hasil konversi",
+  "empty": "Konversikan HTML untuk melihat pratinjau gambar di sini.",
+  "download": "Unduh PNG",
+  "fileError": "File tidak dapat dibaca. Coba lagi atau tempel isinya.",
+  "sizeError": "Gunakan bilangan bulat hingga 16.384 piksel per sisi, dengan total maksimal 16.777.216 piksel.",
+  "renderError": "Gambar PNG tidak dapat dibuat. Periksa kode HTML atau coba ukuran yang lebih kecil.",
+  "imageSize": "{width} × {height} px"
+}
