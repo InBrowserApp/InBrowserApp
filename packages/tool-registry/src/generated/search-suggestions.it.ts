@@ -2473,6 +2473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "misc",
+    name: "Calcolatore di deviazione standard e percentili",
+    slug: "standard-deviation-percentile-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Convertitore da STEP a GLB",
     slug: "step-to-glb-converter",

@@ -2473,6 +2473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "misc",
+    name: "標準差與百分位數計算機",
+    slug: "standard-deviation-percentile-calculator",
+  },
+  {
     category: "3d-cad",
     name: "STEP 轉 GLB 轉換器",
     slug: "step-to-glb-converter",

@@ -2473,6 +2473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "misc",
+    name: "Standart Sapma ve Yüzdelik Hesaplayıcı",
+    slug: "standard-deviation-percentile-calculator",
+  },
+  {
     category: "3d-cad",
     name: "STEP’ten GLB’ye Dönüştürücü",
     slug: "step-to-glb-converter",

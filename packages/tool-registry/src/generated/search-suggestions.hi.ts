@@ -2473,6 +2473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "misc",
+    name: "मानक विचलन और प्रतिशतक कैलकुलेटर",
+    slug: "standard-deviation-percentile-calculator",
+  },
+  {
     category: "3d-cad",
     name: "STEP से GLB कन्वर्टर",
     slug: "step-to-glb-converter",
