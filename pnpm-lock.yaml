@@ -9295,9 +9295,6 @@ importers:
 
   tools/fit-viewer:
     dependencies:
-      '@types/geojson':
-        specifier: 'catalog:'
-        version: 7946.0.16
       '@workspace/geospatial':
         specifier: workspace:*
         version: link:../../packages/lib/geospatial
@@ -18536,9 +18533,6 @@ importers:
 
   tools/tcx-viewer:
     dependencies:
-      '@types/geojson':
-        specifier: 'catalog:'
-        version: 7946.0.16
       '@workspace/geospatial':
         specifier: workspace:*
         version: link:../../packages/lib/geospatial

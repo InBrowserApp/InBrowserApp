@@ -10,8 +10,7 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "@workspace/geospatial": "workspace:*",
-    "@types/geojson": "catalog:"
+    "@workspace/geospatial": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",
