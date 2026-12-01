@@ -38,7 +38,7 @@ function MailingLabelPrinter({
   const [layout, setLayout] = useState<Layout>("a4")
   const [start, setStart] = useState(() => number.format(1))
   const [size, setSize] = useState(10)
-  const [requestedPage, setRequestedPage] = useState(0)
+  const [page, setPage] = useState(0)
   const [csvError, setCsvError] = useState(false)
   const [mounted, setMounted] = useState(false)
   const fileInput = useRef<HTMLInputElement>(null)
@@ -64,7 +64,6 @@ function MailingLabelPrinter({
     size: number
     overflow: number[]
   } | null>(null)
-  const page = Math.min(requestedPage, Math.max(0, sheets.length - 1))
   const fitCurrent = fit?.sheets === sheets && fit.size === size
   const overflow = fitCurrent ? fit.overflow : []
   const canPrint =
@@ -78,7 +77,11 @@ function MailingLabelPrinter({
     const root = printRoot.current
     if (!mounted || !root) return
 
-    function measure(root: HTMLDivElement) {
+    let current = true
+    const fontsReady = document.fonts?.ready ?? Promise.resolve()
+    void fontsReady.then(() => {
+      if (!current) return
+
       const overflow = [
         ...root.querySelectorAll<HTMLElement>("[data-address-index]"),
       ]
@@ -89,12 +92,6 @@ function MailingLabelPrinter({
         )
         .map((text) => Number(text.dataset.addressIndex))
       setFit({ sheets, size, overflow })
-    }
-
-    measure(root)
-    let current = true
-    void document.fonts?.ready.then(() => {
-      if (current) measure(root)
     })
     return () => {
       current = false
@@ -103,7 +100,7 @@ function MailingLabelPrinter({
 
   function changeAddresses(value: string) {
     setText(value)
-    setRequestedPage(0)
+    setPage(0)
     setCsvError(false)
   }
 
@@ -196,7 +193,7 @@ function MailingLabelPrinter({
                   onChange={() => {
                     setLayout(option)
                     setStart(number.format(1))
-                    setRequestedPage(0)
+                    setPage(0)
                   }}
                 />
                 {messages[option]}
@@ -223,7 +220,7 @@ function MailingLabelPrinter({
                 }
                 onChange={(event) => {
                   setStart(event.currentTarget.value)
-                  setRequestedPage(0)
+                  setPage(0)
                 }}
               />
               {first === null && (
@@ -267,7 +264,7 @@ function MailingLabelPrinter({
         size={size}
         overflow={overflow}
         canPrint={canPrint}
-        onPageChange={setRequestedPage}
+        onPageChange={setPage}
       />
       {mounted &&
         sheets.length > 0 &&

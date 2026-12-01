@@ -88,7 +88,7 @@ export function SheetPreview({
             type="button"
             variant="outline"
             size="icon"
-            className="size-11"
+            className="size-11 aria-disabled:opacity-50"
             aria-label={messages.previous}
             aria-disabled={page === 0}
             onClick={() => onPageChange(Math.max(0, page - 1))}
@@ -104,7 +104,7 @@ export function SheetPreview({
             type="button"
             variant="outline"
             size="icon"
-            className="size-11"
+            className="size-11 aria-disabled:opacity-50"
             aria-label={messages.next}
             aria-disabled={page === sheetCount - 1}
             onClick={() => onPageChange(Math.min(sheetCount - 1, page + 1))}

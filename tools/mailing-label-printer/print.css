@@ -47,13 +47,15 @@
   font-size: max(9px, var(--mail-label-font));
 }
 
-.mailing-print {
-  position: fixed;
-  inset: 0 0 auto auto;
-  width: 0;
-  height: 0;
-  visibility: hidden;
-  overflow: hidden;
+@media screen {
+  .mailing-print {
+    position: fixed;
+    inset: 0 0 auto auto;
+    width: 0;
+    height: 0;
+    visibility: hidden;
+    overflow: hidden;
+  }
 }
 
 @media print {
@@ -77,12 +79,8 @@
     display: none !important;
   }
 
-  .mailing-print[data-ready="true"] {
-    position: static;
-    width: auto;
-    height: auto;
-    visibility: visible;
-    overflow: visible;
+  .mailing-print[data-ready="false"] {
+    display: none;
   }
 
   .mailing-print[data-layout="letter"] .mailing-sheet {
