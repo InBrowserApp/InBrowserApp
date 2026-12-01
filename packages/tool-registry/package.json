@@ -80,6 +80,7 @@
     "@tool/bpmn-to-pdf-converter": "workspace:*",
     "@tool/bpmn-viewer": "workspace:*",
     "@tool/business-days-calculator": "workspace:*",
+    "@tool/cad-measurement": "workspace:*",
     "@tool/caj-to-pdf-converter": "workspace:*",
     "@tool/caj-viewer": "workspace:*",
     "@tool/camera": "workspace:*",

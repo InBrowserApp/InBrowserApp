@@ -98,6 +98,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bpmn-viewer": () => import("@tool/bpmn-viewer/page"),
   "business-days-calculator": () =>
     import("@tool/business-days-calculator/page"),
+  "cad-measurement": () => import("@tool/cad-measurement/page"),
   "caj-to-pdf-converter": () => import("@tool/caj-to-pdf-converter/page"),
   "caj-viewer": () => import("@tool/caj-viewer/page"),
   camera: () => import("@tool/camera/page"),

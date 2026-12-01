@@ -39,7 +39,7 @@ const millimetersByUnit = [
   surveyFoot * 5280,
 ]
 
-function lineColor(color: number) {
+export function drawingColor(color: number) {
   const rgb = TransformColor(color, 0xffffff, true, true) & 0xffffff
   return `#${rgb.toString(16).padStart(6, "0")}`
 }
@@ -86,6 +86,7 @@ export async function readDrawingGeometry(file: File, fonts: string[] = []) {
 
     return {
       layers,
+      origin: reader.GetOrigin(),
       readPrimitives,
       millimetersPerUnit: millimetersByUnit[Number(dxf.header?.$INSUNITS)],
     }
@@ -113,13 +114,13 @@ export async function readVectorDrawing(
         groups: new Map<string, ShapeGroup>(),
         visible: layer.visible ?? true,
         label: layer.displayName,
-        color: lineColor(layer.color),
+        color: drawingColor(layer.color),
       },
     ])
   )
   for (const primitive of readPrimitives()) {
     const name = primitive.layer ?? "0"
-    const color = lineColor(primitive.color)
+    const color = drawingColor(primitive.color)
     let layer = layers.get(name)
     if (!layer) {
       layer = {

@@ -9628,6 +9628,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["date-age-calculator", "random-date-generator"],
   },
   {
+    slug: "cad-measurement",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "ruler",
+    tags: [
+      "cad",
+      "measure",
+      "distance",
+      "area",
+      "perimeter",
+      "dwg",
+      "dxf",
+      "2d",
+    ],
+    locales: {
+      ar: {
+        name: "القياس في رسومات CAD ثنائية الأبعاد",
+        description:
+          "قِس المسافة والمساحة والمحيط في رسومات DWG أو DXF. اختر نقاطًا في المعاينة ثنائية الأبعاد، والتقط الرؤوس القريبة، واقرأ النتائج بوحدات الرسم أو بوحدة قياس قياسية.",
+      },
+      de: {
+        name: "2D-CAD-Messung",
+        description:
+          "Miss Abstände, Flächen und Umfänge in DWG- oder DXF-Zeichnungen. Wähle Punkte in der 2D-Vorschau, fange nahe Eckpunkte und lies das Ergebnis in Zeichnungseinheiten oder einer Standardeinheit ab.",
+      },
+      en: {
+        name: "2D CAD Measurement",
+        description:
+          "Measure distance, area, and perimeter in a DWG or DXF drawing. Pick points on the 2D preview, snap to nearby vertices, and read the result in drawing units or a standard unit.",
+      },
+      es: {
+        name: "Medición CAD 2D",
+        description:
+          "Mide distancias, áreas y perímetros en un dibujo DWG o DXF. Selecciona puntos en la vista previa 2D, ajústalos a vértices cercanos y consulta el resultado en unidades del dibujo o en una unidad estándar.",
+      },
+      fr: {
+        name: "Mesure CAO 2D",
+        description:
+          "Mesurez des distances, des surfaces et des périmètres dans un dessin DWG ou DXF. Placez des points dans l’aperçu 2D, accrochez-les aux sommets proches et lisez le résultat en unités du dessin ou dans une unité standard.",
+      },
+      he: {
+        name: "מדידה בשרטוטי CAD דו־ממדיים",
+        description:
+          "מדדו מרחק, שטח והיקף בשרטוט DWG או DXF. בחרו נקודות בתצוגה הדו־ממדית, היצמדו לקודקודים סמוכים וקראו את התוצאה ביחידות השרטוט או ביחידת מידה מקובלת.",
+      },
+      hi: {
+        name: "2D CAD माप",
+        description:
+          "DWG या DXF ड्रॉइंग में दूरी, क्षेत्रफल और परिमाप मापें। 2D प्रीव्यू पर पॉइंट चुनें, पास के वर्टेक्स पर स्नैप करें और नतीजे ड्रॉइंग की इकाइयों या मानक इकाइयों में देखें।",
+      },
+      id: {
+        name: "Pengukuran CAD 2D",
+        description:
+          "Ukur jarak, luas, dan keliling pada gambar DWG atau DXF. Pilih titik di pratinjau 2D, tangkap titik sudut terdekat, dan baca hasil dalam satuan gambar atau satuan standar.",
+      },
+      it: {
+        name: "Misurazione CAD 2D",
+        description:
+          "Misura distanze, aree e perimetri in un disegno DWG o DXF. Seleziona punti nell’anteprima 2D, agganciali ai vertici vicini e leggi il risultato nelle unità del disegno o in un’unità standard.",
+      },
+      ja: {
+        name: "2D CAD 計測",
+        description:
+          "DWG または DXF 図面の距離、面積、周長を計測。2D プレビューで点を選び、近くの頂点にスナップして、作図単位または標準単位で結果を確認できます。",
+      },
+      ko: {
+        name: "2D CAD 측정",
+        description:
+          "DWG 또는 DXF 도면에서 거리, 면적, 둘레를 측정하세요. 2D 미리보기에서 점을 선택하고 가까운 정점에 스냅하여 도면 단위 또는 표준 단위로 결과를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengukuran CAD 2D",
+        description:
+          "Ukur jarak, luas dan perimeter dalam lukisan DWG atau DXF. Pilih titik pada pratonton 2D, lekapkan pilihan pada bucu berdekatan, dan lihat hasil dalam unit lukisan atau unit piawai.",
+      },
+      nl: {
+        name: "Meten in 2D-CAD",
+        description:
+          "Meet afstand, oppervlakte en omtrek in een DWG- of DXF-tekening. Kies punten in het 2D-voorbeeld, klik vast aan hoekpunten en lees het resultaat af in tekeneenheden of een standaardeenheid.",
+      },
+      no: {
+        name: "Måling i 2D-CAD",
+        description:
+          "Mål avstand, areal og omkrets i en DWG- eller DXF-tegning. Velg punkter i 2D-visningen, fest dem til hjørnepunkter i nærheten og les av resultatet i tegningsenheter eller en standardenhet.",
+      },
+      pl: {
+        name: "Pomiary CAD 2D",
+        description:
+          "Mierz odległość, pole i obwód na rysunkach DWG lub DXF. Wskazuj punkty z przyciąganiem do wierzchołków i odczytuj wynik w jednostkach rysunku lub jednostkach standardowych.",
+      },
+      pt: {
+        name: "Medição CAD 2D",
+        description:
+          "Meça distâncias, áreas e perímetros em um desenho DWG ou DXF. Marque pontos na prévia 2D, ajuste-os aos vértices próximos e consulte o resultado em unidades do desenho ou em uma unidade padrão.",
+      },
+      ru: {
+        name: "Измерения на 2D-чертежах САПР",
+        description:
+          "Измеряйте расстояние, площадь и периметр на чертежах DWG и DXF. Ставьте точки с привязкой к ближайшим вершинам и получайте результат в единицах чертежа или стандартных единицах.",
+      },
+      sv: {
+        name: "Mätning i 2D-CAD",
+        description:
+          "Mät avstånd, area och omkrets i en DWG- eller DXF-ritning. Välj punkter i 2D-vyn, fäst dem vid närliggande hörnpunkter och läs av resultatet i ritningsenheter eller en standardenhet.",
+      },
+      th: {
+        name: "วัดแบบเขียน CAD 2 มิติ",
+        description:
+          "วัดระยะ พื้นที่ และความยาวรอบรูปในแบบเขียน DWG หรือ DXF เลือกจุดในภาพตัวอย่าง 2 มิติ จับจุดยอดใกล้เคียง และอ่านผลเป็นหน่วยแบบเขียนหรือหน่วยมาตรฐาน",
+      },
+      tr: {
+        name: "2B CAD Ölçümü",
+        description:
+          "DWG veya DXF çiziminde mesafe, alan ve çevre ölçün. 2B önizlemede noktaları seçin, yakındaki köşe noktalarını yakalayın ve sonucu çizim biriminde veya standart bir ölçü biriminde görün.",
+      },
+      vi: {
+        name: "Đo lường CAD 2D",
+        description:
+          "Đo khoảng cách, diện tích và chu vi trên bản vẽ DWG hoặc DXF. Chọn điểm trên bản xem trước 2D, bắt điểm tại đỉnh gần đó và đọc kết quả theo đơn vị bản vẽ hoặc đơn vị chuẩn.",
+      },
+      "zh-CN": {
+        name: "二维 CAD 测量",
+        description:
+          "测量 DWG 或 DXF 图纸中的距离、面积和周长。在二维预览中选点、捕捉附近顶点，并以图形单位或标准单位查看结果。",
+      },
+      "zh-TW": {
+        name: "2D CAD 測量",
+        description:
+          "測量 DWG 或 DXF 圖面中的距離、面積和周長。在 2D 預覽中選點、鎖點至附近頂點，並以圖面單位或標準單位查看結果。",
+      },
+    },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-viewer", "dwg-viewer", "dxf-drawing-comparison"],
+  },
+  {
     slug: "caj-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -88830,6 +88965,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["date-calculations"],
     relatedTools: ["date-age-calculator", "random-date-generator"],
+  },
+  "cad-measurement": {
+    slug: "cad-measurement",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "ruler",
+    tags: [
+      "cad",
+      "measure",
+      "distance",
+      "area",
+      "perimeter",
+      "dwg",
+      "dxf",
+      "2d",
+    ],
+    locales: {
+      ar: {
+        name: "القياس في رسومات CAD ثنائية الأبعاد",
+        description:
+          "قِس المسافة والمساحة والمحيط في رسومات DWG أو DXF. اختر نقاطًا في المعاينة ثنائية الأبعاد، والتقط الرؤوس القريبة، واقرأ النتائج بوحدات الرسم أو بوحدة قياس قياسية.",
+      },
+      de: {
+        name: "2D-CAD-Messung",
+        description:
+          "Miss Abstände, Flächen und Umfänge in DWG- oder DXF-Zeichnungen. Wähle Punkte in der 2D-Vorschau, fange nahe Eckpunkte und lies das Ergebnis in Zeichnungseinheiten oder einer Standardeinheit ab.",
+      },
+      en: {
+        name: "2D CAD Measurement",
+        description:
+          "Measure distance, area, and perimeter in a DWG or DXF drawing. Pick points on the 2D preview, snap to nearby vertices, and read the result in drawing units or a standard unit.",
+      },
+      es: {
+        name: "Medición CAD 2D",
+        description:
+          "Mide distancias, áreas y perímetros en un dibujo DWG o DXF. Selecciona puntos en la vista previa 2D, ajústalos a vértices cercanos y consulta el resultado en unidades del dibujo o en una unidad estándar.",
+      },
+      fr: {
+        name: "Mesure CAO 2D",
+        description:
+          "Mesurez des distances, des surfaces et des périmètres dans un dessin DWG ou DXF. Placez des points dans l’aperçu 2D, accrochez-les aux sommets proches et lisez le résultat en unités du dessin ou dans une unité standard.",
+      },
+      he: {
+        name: "מדידה בשרטוטי CAD דו־ממדיים",
+        description:
+          "מדדו מרחק, שטח והיקף בשרטוט DWG או DXF. בחרו נקודות בתצוגה הדו־ממדית, היצמדו לקודקודים סמוכים וקראו את התוצאה ביחידות השרטוט או ביחידת מידה מקובלת.",
+      },
+      hi: {
+        name: "2D CAD माप",
+        description:
+          "DWG या DXF ड्रॉइंग में दूरी, क्षेत्रफल और परिमाप मापें। 2D प्रीव्यू पर पॉइंट चुनें, पास के वर्टेक्स पर स्नैप करें और नतीजे ड्रॉइंग की इकाइयों या मानक इकाइयों में देखें।",
+      },
+      id: {
+        name: "Pengukuran CAD 2D",
+        description:
+          "Ukur jarak, luas, dan keliling pada gambar DWG atau DXF. Pilih titik di pratinjau 2D, tangkap titik sudut terdekat, dan baca hasil dalam satuan gambar atau satuan standar.",
+      },
+      it: {
+        name: "Misurazione CAD 2D",
+        description:
+          "Misura distanze, aree e perimetri in un disegno DWG o DXF. Seleziona punti nell’anteprima 2D, agganciali ai vertici vicini e leggi il risultato nelle unità del disegno o in un’unità standard.",
+      },
+      ja: {
+        name: "2D CAD 計測",
+        description:
+          "DWG または DXF 図面の距離、面積、周長を計測。2D プレビューで点を選び、近くの頂点にスナップして、作図単位または標準単位で結果を確認できます。",
+      },
+      ko: {
+        name: "2D CAD 측정",
+        description:
+          "DWG 또는 DXF 도면에서 거리, 면적, 둘레를 측정하세요. 2D 미리보기에서 점을 선택하고 가까운 정점에 스냅하여 도면 단위 또는 표준 단위로 결과를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengukuran CAD 2D",
+        description:
+          "Ukur jarak, luas dan perimeter dalam lukisan DWG atau DXF. Pilih titik pada pratonton 2D, lekapkan pilihan pada bucu berdekatan, dan lihat hasil dalam unit lukisan atau unit piawai.",
+      },
+      nl: {
+        name: "Meten in 2D-CAD",
+        description:
+          "Meet afstand, oppervlakte en omtrek in een DWG- of DXF-tekening. Kies punten in het 2D-voorbeeld, klik vast aan hoekpunten en lees het resultaat af in tekeneenheden of een standaardeenheid.",
+      },
+      no: {
+        name: "Måling i 2D-CAD",
+        description:
+          "Mål avstand, areal og omkrets i en DWG- eller DXF-tegning. Velg punkter i 2D-visningen, fest dem til hjørnepunkter i nærheten og les av resultatet i tegningsenheter eller en standardenhet.",
+      },
+      pl: {
+        name: "Pomiary CAD 2D",
+        description:
+          "Mierz odległość, pole i obwód na rysunkach DWG lub DXF. Wskazuj punkty z przyciąganiem do wierzchołków i odczytuj wynik w jednostkach rysunku lub jednostkach standardowych.",
+      },
+      pt: {
+        name: "Medição CAD 2D",
+        description:
+          "Meça distâncias, áreas e perímetros em um desenho DWG ou DXF. Marque pontos na prévia 2D, ajuste-os aos vértices próximos e consulte o resultado em unidades do desenho ou em uma unidade padrão.",
+      },
+      ru: {
+        name: "Измерения на 2D-чертежах САПР",
+        description:
+          "Измеряйте расстояние, площадь и периметр на чертежах DWG и DXF. Ставьте точки с привязкой к ближайшим вершинам и получайте результат в единицах чертежа или стандартных единицах.",
+      },
+      sv: {
+        name: "Mätning i 2D-CAD",
+        description:
+          "Mät avstånd, area och omkrets i en DWG- eller DXF-ritning. Välj punkter i 2D-vyn, fäst dem vid närliggande hörnpunkter och läs av resultatet i ritningsenheter eller en standardenhet.",
+      },
+      th: {
+        name: "วัดแบบเขียน CAD 2 มิติ",
+        description:
+          "วัดระยะ พื้นที่ และความยาวรอบรูปในแบบเขียน DWG หรือ DXF เลือกจุดในภาพตัวอย่าง 2 มิติ จับจุดยอดใกล้เคียง และอ่านผลเป็นหน่วยแบบเขียนหรือหน่วยมาตรฐาน",
+      },
+      tr: {
+        name: "2B CAD Ölçümü",
+        description:
+          "DWG veya DXF çiziminde mesafe, alan ve çevre ölçün. 2B önizlemede noktaları seçin, yakındaki köşe noktalarını yakalayın ve sonucu çizim biriminde veya standart bir ölçü biriminde görün.",
+      },
+      vi: {
+        name: "Đo lường CAD 2D",
+        description:
+          "Đo khoảng cách, diện tích và chu vi trên bản vẽ DWG hoặc DXF. Chọn điểm trên bản xem trước 2D, bắt điểm tại đỉnh gần đó và đọc kết quả theo đơn vị bản vẽ hoặc đơn vị chuẩn.",
+      },
+      "zh-CN": {
+        name: "二维 CAD 测量",
+        description:
+          "测量 DWG 或 DXF 图纸中的距离、面积和周长。在二维预览中选点、捕捉附近顶点，并以图形单位或标准单位查看结果。",
+      },
+      "zh-TW": {
+        name: "2D CAD 測量",
+        description:
+          "測量 DWG 或 DXF 圖面中的距離、面積和周長。在 2D 預覽中選點、鎖點至附近頂點，並以圖面單位或標準單位查看結果。",
+      },
+    },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: ["dxf-viewer", "dwg-viewer", "dxf-drawing-comparison"],
   },
   "caj-to-pdf-converter": {
     slug: "caj-to-pdf-converter",

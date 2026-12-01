@@ -1,0 +1,4 @@
+{
+  "name": "Måling i 2D-CAD",
+  "description": "Mål avstand, areal og omkrets i en DWG- eller DXF-tegning. Velg punkter i 2D-visningen, fest dem til hjørnepunkter i nærheten og les av resultatet i tegningsenheter eller en standardenhet."
+}
