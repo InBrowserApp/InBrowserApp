@@ -56,7 +56,7 @@ export default function MusicXmlTransposer({
   }
 
   return (
-    <fieldset className="space-y-4" aria-busy={busy} disabled={busy}>
+    <fieldset className="min-w-0 space-y-4" aria-busy={busy} disabled={busy}>
       <FileDropPicker
         name={file?.name ?? ""}
         accept={`.musicxml,.xml,.mxl,${mime},application/vnd.recordare.musicxml`}
@@ -103,7 +103,7 @@ export default function MusicXmlTransposer({
             <Button
               type="submit"
               disabled={!file}
-              className="min-h-11 w-full sm:w-auto"
+              className="h-auto min-h-11 w-full py-2 whitespace-normal sm:w-auto"
             >
               <Download data-icon="inline-start" aria-hidden="true" />
               {busy ? messages.processing : messages.download}
