@@ -18,17 +18,16 @@ const WRONG = "f".repeat(64)
 const file = new File(["hello"], "release.zip")
 
 function setup() {
-  const { container, unmount } = render(
+  const { container } = render(
     <ChecksumVerifier lang="en" messages={messages} />
   )
-  const input = container.querySelector("input[type=file]")!
+  const input = container.querySelector<HTMLInputElement>("input[type=file]")!
   const expected = screen.getByRole("textbox", { name: messages.expected })
   const submit = screen.getByRole("button", { name: messages.verify })
   return {
     input,
     expected,
     submit,
-    unmount,
     choose: (next: File) =>
       fireEvent.change(input, { target: { files: [next] } }),
     paste: (value: string) => fireEvent.change(expected, { target: { value } }),
@@ -133,7 +132,9 @@ describe("File Checksum Verifier", () => {
     setup()
     const picker = screen.getByRole("button", { name: messages.chooseFile })
       .parentElement!.parentElement!
-    const dataTransfer = { files: [file], dropEffect: "none" }
+    const dataTransfer = { files: [file], types: ["Files"], dropEffect: "none" }
+    fireEvent.dragOver(picker, { dataTransfer: { types: ["text/plain"] } })
+    expect(picker.className).not.toContain("border-primary")
     fireEvent.dragOver(picker, { dataTransfer })
     expect(picker.className).toContain("border-primary")
     fireEvent.dragLeave(picker)

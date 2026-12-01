@@ -7,26 +7,29 @@ const ALGORITHMS_BY_LENGTH = new Map<number, Algorithm>([
 ])
 
 type Algorithm = "MD5" | "SHA-1" | "SHA-256" | "SHA-384" | "SHA-512"
-type Checksum = Readonly<{ algorithm: Algorithm; hex: string }>
+export type Checksum = Readonly<{ algorithm: Algorithm; hex: string }>
 type Entry = Checksum & { filename?: string }
-type ParseError = "invalidChecksum" | "missingEntry" | "ambiguousEntry"
+export type ParseError = "invalidChecksum" | "missingEntry" | "ambiguousEntry"
 
 function parseLine(line: string): Entry | undefined {
+  const escaped = line.startsWith("\\")
+  const text = escaped ? line.slice(1) : line
   const tagged =
-    /^(MD5|SHA-?(?:1|256|384|512)) \((.+)\)\s*=\s*([a-f\d]+)\s*$/i.exec(line)
-  const untagged =
-    /^(\\?)([a-f\d]+)(?:[\t ][ *](.+)|[\t ]+(\S.*))?[\t ]*$/i.exec(line)
-  const hex = (tagged?.[3] ?? untagged?.[2])?.toLowerCase()
+    /^(MD5|SHA-?(?:1|256|384|512)) \((.+)\)\s*=\s*([a-f\d]+)\s*$/i.exec(text)
+  const untagged = /^([a-f\d]+)(?:[\t ][ *](.+)|[\t ]+(\S.*))?[\t ]*$/i.exec(
+    text
+  )
+  const hex = (tagged?.[3] ?? untagged?.[1])?.toLowerCase()
   if (!hex) return
 
   const algorithm = ALGORITHMS_BY_LENGTH.get(hex.length)
   if (!algorithm) return
 
-  const tag = tagged?.[1].toUpperCase().replace("-", "")
+  const tag = tagged && tagged[1]!.toUpperCase().replace("-", "")
   if (tag && tag !== algorithm.replace("-", "")) return
 
-  let filename = tagged?.[2] ?? untagged?.[3] ?? untagged?.[4]
-  if (filename && untagged?.[1]) {
+  let filename = tagged?.[2] ?? untagged?.[2] ?? untagged?.[3]
+  if (filename && escaped) {
     filename = filename.replace(/\\([nr\\])/g, (_, char: string) =>
       char === "n" ? "\n" : char === "r" ? "\r" : "\\"
     )
@@ -42,7 +45,7 @@ export function parseChecksum(
     .split(/\r?\n/)
     .map((line) => line.trimStart())
     .filter((line) => line && !line.startsWith("#"))
-  if (lines.length === 1) return parseLine(lines[0]) ?? "invalidChecksum"
+  if (lines.length === 1) return parseLine(lines[0]!) ?? "invalidChecksum"
 
   const entries = lines.flatMap((line) => {
     const entry = parseLine(line)

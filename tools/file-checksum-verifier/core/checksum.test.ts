@@ -37,6 +37,13 @@ describe("parseChecksum", () => {
     expect(parseChecksum(list, "*filename.zip ")).toMatchObject({ hex: SHA256 })
   })
 
+  it("finds an escaped GNU tagged checksum entry", () => {
+    const list = `\\SHA256 (with\\\\backslash) = ${SHA256}\n${OTHER}  other.zip`
+    expect(parseChecksum(list, "with\\backslash")).toMatchObject({
+      hex: SHA256,
+    })
+  })
+
   it("asks for a single line when there is no unambiguous match", () => {
     const list = `${OTHER}  first/release.zip\nSHA256 (second/release.zip) = ${SHA256}\n${MD5}`
     expect(parseChecksum(list, "release.zip")).toBe("ambiguousEntry")

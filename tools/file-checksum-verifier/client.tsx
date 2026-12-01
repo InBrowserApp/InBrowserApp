@@ -6,6 +6,7 @@ import { Card, CardContent } from "@workspace/ui/components/ui/card"
 import {
   Field,
   FieldDescription,
+  FieldError,
   FieldLabel,
 } from "@workspace/ui/components/ui/field"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
@@ -20,19 +21,20 @@ import {
 import { fileSizeFormatter } from "@workspace/ui/lib/format-file-size"
 import { cn } from "@workspace/ui/lib/utils"
 
-import { hashFile, parseChecksum } from "./core/checksum"
+import {
+  hashFile,
+  parseChecksum,
+  type Checksum,
+  type ParseError,
+} from "./core/checksum"
 
 export type ChecksumMessages = typeof import("./messages/en.json")
 
 type Props = Readonly<{ lang: string; messages: ChecksumMessages }>
-type Checksum = Exclude<ReturnType<typeof parseChecksum>, string>
-type ErrorMessage =
-  | Extract<ReturnType<typeof parseChecksum>, string>
-  | "readError"
 type State =
   | { kind: "idle" }
   | { kind: "working"; progress: number }
-  | { kind: "error"; message: ErrorMessage }
+  | { kind: "error"; message: ParseError | "readError" }
   | { kind: "result"; checksum: Checksum; matches: boolean }
 
 export default function ChecksumVerifier({ lang, messages }: Props) {
@@ -111,12 +113,16 @@ export default function ChecksumVerifier({ lang, messages }: Props) {
               dragging && "border-primary bg-accent"
             )}
             onDragOver={(event) => {
+              if (!event.dataTransfer.types.includes("Files")) return
               event.preventDefault()
               event.dataTransfer.dropEffect = working ? "none" : "copy"
               setDragging(!working)
             }}
             onDragLeave={(event) => {
-              if (!event.currentTarget.contains(event.relatedTarget))
+              if (
+                !(event.relatedTarget instanceof Node) ||
+                !event.currentTarget.contains(event.relatedTarget)
+              )
                 setDragging(false)
             }}
             onDrop={(event) => {
@@ -144,7 +150,7 @@ export default function ChecksumVerifier({ lang, messages }: Props) {
                   aria-hidden="true"
                 />
                 <div className="min-w-0">
-                  <p className="text-sm font-medium [overflow-wrap:anywhere]">
+                  <p className="text-sm font-medium wrap-anywhere">
                     <bdi>{file.name}</bdi>
                   </p>
                   <p className="text-sm text-muted-foreground">
@@ -181,7 +187,7 @@ export default function ChecksumVerifier({ lang, messages }: Props) {
                 invalidExpected ? `${helpId} ${errorId}` : helpId
               }
               aria-invalid={invalidExpected || undefined}
-              className="min-h-24 resize-y font-mono text-sm [overflow-wrap:anywhere]"
+              className="max-h-56 min-h-24 resize-y overflow-y-auto font-mono text-sm wrap-anywhere"
               autoCapitalize="off"
               spellCheck={false}
               readOnly={working}
@@ -195,16 +201,16 @@ export default function ChecksumVerifier({ lang, messages }: Props) {
               {messages.expectedHelp}
             </FieldDescription>
             {invalidExpected && (
-              <p id={errorId} role="alert" className="text-sm text-destructive">
-                {messages[state.message]}
-              </p>
+              <FieldError id={errorId}>{messages[state.message]}</FieldError>
             )}
           </Field>
 
           <div className="flex flex-wrap items-center gap-2">
             <Button
               type="submit"
-              disabled={!file || !expected.trim() || working}
+              disabled={!file || !expected.trim()}
+              aria-disabled={working || undefined}
+              className="aria-disabled:opacity-50"
             >
               {working ? (
                 <LoaderCircle
@@ -238,37 +244,51 @@ export default function ChecksumVerifier({ lang, messages }: Props) {
           )}
         </form>
 
-        {state.kind === "result" && (
-          <div className="grid gap-3 rounded-lg border bg-muted/25 p-4 sm:p-5">
-            <div role="status" className="grid gap-1">
-              <p
-                className={cn(
-                  "flex items-center gap-2 text-sm font-semibold",
-                  state.matches
-                    ? "text-green-700 dark:text-green-400"
-                    : "text-destructive"
-                )}
-              >
-                {state.matches ? (
-                  <Check className="size-4 shrink-0" aria-hidden="true" />
-                ) : (
-                  <X className="size-4 shrink-0" aria-hidden="true" />
-                )}
-                {state.matches ? messages.match : messages.mismatch}
-              </p>
-              {!state.matches && (
-                <p className="text-sm text-muted-foreground">
-                  {messages.mismatchHelp}
+        <div
+          className={
+            state.kind === "result"
+              ? "grid gap-3 rounded-lg border bg-muted/25 p-4 sm:p-5"
+              : "contents"
+          }
+        >
+          <div
+            role="status"
+            className={state.kind === "result" ? "grid gap-1" : "sr-only"}
+          >
+            {working && messages.verifying}
+            {state.kind === "result" && (
+              <>
+                <p
+                  className={cn(
+                    "flex items-center gap-2 text-sm font-semibold",
+                    state.matches
+                      ? "text-green-700 dark:text-green-400"
+                      : "text-destructive"
+                  )}
+                >
+                  {state.matches ? (
+                    <Check className="size-4 shrink-0" aria-hidden="true" />
+                  ) : (
+                    <X className="size-4 shrink-0" aria-hidden="true" />
+                  )}
+                  {state.matches ? messages.match : messages.mismatch}
                 </p>
-              )}
-            </div>
+                {!state.matches && (
+                  <p className="text-sm text-muted-foreground">
+                    {messages.mismatchHelp}
+                  </p>
+                )}
+              </>
+            )}
+          </div>
+          {state.kind === "result" && (
             <div className="grid gap-2">
               <p className="text-sm font-medium">
                 {messages.computed} <bdi>({state.checksum.algorithm})</bdi>
               </p>
               <code
                 dir="ltr"
-                className="rounded-md border bg-background p-2 text-sm [overflow-wrap:anywhere] select-all"
+                className="rounded-md border bg-background p-2 text-sm wrap-anywhere select-all"
               >
                 {state.checksum.hex}
               </code>
@@ -280,8 +300,8 @@ export default function ChecksumVerifier({ lang, messages }: Props) {
                 failedLabel={messages.copyFailed}
               />
             </div>
-          </div>
-        )}
+          )}
+        </div>
       </CardContent>
     </Card>
   )
