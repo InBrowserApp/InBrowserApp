@@ -25,5 +25,8 @@
   "crs": "좌표계",
   "bounds": "범위(최소 X, 최소 Y, 최대 X, 최대 Y)",
   "noData": "NoData 값",
-  "unavailable": "사용할 수 없음"
+  "unavailable": "사용할 수 없음",
+  "downloadPng": "PNG 다운로드",
+  "pngDimensions": "PNG 크기",
+  "pngError": "PNG를 만들 수 없습니다. 다시 다운로드해 보세요."
 }

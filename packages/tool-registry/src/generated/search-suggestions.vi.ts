@@ -909,7 +909,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "Trình xem GeoTIFF",
+    name: "Trình xem GeoTIFF và xuất PNG",
     slug: "geotiff-viewer",
   },
   {

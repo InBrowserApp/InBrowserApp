@@ -25,5 +25,8 @@
   "crs": "Sistema de referencia de coordenadas",
   "bounds": "Extensión (X mín., Y mín., X máx., Y máx.)",
   "noData": "Valor NoData",
-  "unavailable": "No disponible"
+  "unavailable": "No disponible",
+  "downloadPng": "Descargar PNG",
+  "pngDimensions": "Dimensiones del PNG",
+  "pngError": "No se pudo crear el PNG. Vuelve a intentar la descarga."
 }

@@ -25,5 +25,8 @@
   "crs": "Coördinatenreferentiesysteem",
   "bounds": "Bereik (min. X, min. Y, max. X, max. Y)",
   "noData": "NoData-waarde",
-  "unavailable": "Niet beschikbaar"
+  "unavailable": "Niet beschikbaar",
+  "downloadPng": "PNG downloaden",
+  "pngDimensions": "PNG-afmetingen",
+  "pngError": "Kan de PNG niet maken. Probeer opnieuw te downloaden."
 }

@@ -25,5 +25,8 @@
   "crs": "Układ odniesienia współrzędnych",
   "bounds": "Zasięg (min. X, min. Y, maks. X, maks. Y)",
   "noData": "Wartość NoData",
-  "unavailable": "Brak danych"
+  "unavailable": "Brak danych",
+  "downloadPng": "Pobierz PNG",
+  "pngDimensions": "Wymiary PNG",
+  "pngError": "Nie udało się utworzyć pliku PNG. Spróbuj pobrać go ponownie."
 }

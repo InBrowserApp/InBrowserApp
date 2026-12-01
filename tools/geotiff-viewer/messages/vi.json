@@ -25,5 +25,8 @@
   "crs": "Hệ quy chiếu tọa độ",
   "bounds": "Phạm vi tọa độ (X nhỏ nhất, Y nhỏ nhất, X lớn nhất, Y lớn nhất)",
   "noData": "Giá trị NoData",
-  "unavailable": "Không có"
+  "unavailable": "Không có",
+  "downloadPng": "Tải PNG",
+  "pngDimensions": "Kích thước PNG",
+  "pngError": "Không thể tạo PNG. Hãy thử tải lại."
 }

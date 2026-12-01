@@ -1,4 +1,4 @@
 {
-  "name": "GeoTIFF-viser",
-  "description": "Åpne GeoTIFF-filer (.tif eller .tiff), se rasterbånd og undersøk pikselmål, koordinatreferansesystem og geografisk utstrekning i nettleseren."
+  "name": "GeoTIFF-viser med PNG-eksport",
+  "description": "Åpne en GeoTIFF-fil (.tif eller .tiff), se rasterbånd og geografiske metadata, og last ned fargebildet eller visningen av ett bånd som PNG."
 }

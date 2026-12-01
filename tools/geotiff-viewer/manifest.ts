@@ -12,6 +12,8 @@ export const tool = defineTool({
     "raster",
     "gis",
     "viewer",
+    "png",
+    "export",
     "cog",
     "elevation",
     "crs",

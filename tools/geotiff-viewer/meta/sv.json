@@ -1,4 +1,4 @@
 {
-  "name": "GeoTIFF-visare",
-  "description": "Öppna en GeoTIFF-fil (.tif eller .tiff), förhandsgranska rasterband och kontrollera pixelmått, koordinatreferenssystem och utbredning i webbläsaren."
+  "name": "GeoTIFF-visare med PNG-export",
+  "description": "Öppna en GeoTIFF-fil (.tif eller .tiff), granska rasterband och geografiska metadata och ladda ned förhandsvisningen i färg eller av ett enskilt band som PNG."
 }

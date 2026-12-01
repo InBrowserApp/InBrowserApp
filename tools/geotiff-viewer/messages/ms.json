@@ -25,5 +25,8 @@
   "crs": "Sistem rujukan koordinat",
   "bounds": "Sempadan liputan (X min., Y min., X maks., Y maks.)",
   "noData": "Nilai NoData",
-  "unavailable": "Tidak tersedia"
+  "unavailable": "Tidak tersedia",
+  "downloadPng": "Muat turun PNG",
+  "pngDimensions": "Dimensi PNG",
+  "pngError": "PNG tidak dapat dicipta. Cuba muat turun semula."
 }

@@ -1,4 +1,4 @@
 {
-  "name": "Penampil GeoTIFF",
-  "description": "Buka GeoTIFF (.tif atau .tiff), pratinjau kanal raster, serta periksa dimensi piksel, sistem referensi koordinat, dan batas cakupan di browser."
+  "name": "Penampil GeoTIFF & Ekspor PNG",
+  "description": "Buka GeoTIFF (.tif atau .tiff), pratinjau kanal raster, serta periksa dimensi piksel, sistem referensi koordinat, dan batas cakupan di browser. Anda juga dapat mengunduh pratinjau warna atau satu kanal sebagai PNG."
 }

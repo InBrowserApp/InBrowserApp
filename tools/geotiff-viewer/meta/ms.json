@@ -1,4 +1,4 @@
 {
-  "name": "Pemapar GeoTIFF",
-  "description": "Buka GeoTIFF (.tif atau .tiff), pratonton jalur raster dan semak dimensi piksel, sistem rujukan koordinat serta sempadan liputan dalam pelayar."
+  "name": "Pemapar GeoTIFF & Eksport PNG",
+  "description": "Buka GeoTIFF (.tif atau .tiff), pratonton jalur raster dan semak dimensi piksel, sistem rujukan koordinat serta sempadan liputan dalam pelayar. Anda juga boleh memuat turun pratonton warna atau satu jalur sebagai PNG."
 }

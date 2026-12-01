@@ -25,5 +25,8 @@
   "crs": "Koordinatreferansesystem",
   "bounds": "Utstrekning (min. X, min. Y, maks. X, maks. Y)",
   "noData": "NoData-verdi",
-  "unavailable": "Utilgjengelig"
+  "unavailable": "Utilgjengelig",
+  "downloadPng": "Last ned PNG",
+  "pngDimensions": "PNG-mål",
+  "pngError": "Kunne ikke lage PNG-filen. Prøv å laste den ned på nytt."
 }

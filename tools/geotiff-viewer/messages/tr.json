@@ -25,5 +25,8 @@
   "crs": "Koordinat referans sistemi",
   "bounds": "Kapsam (en küçük X, en küçük Y, en büyük X, en büyük Y)",
   "noData": "NoData değeri",
-  "unavailable": "Mevcut değil"
+  "unavailable": "Mevcut değil",
+  "downloadPng": "PNG indir",
+  "pngDimensions": "PNG boyutları",
+  "pngError": "PNG oluşturulamadı. Yeniden indirmeyi deneyin."
 }

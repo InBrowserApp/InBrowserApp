@@ -1,4 +1,4 @@
 {
-  "name": "Przeglądarka GeoTIFF",
-  "description": "Otwórz plik GeoTIFF (.tif lub .tiff), wyświetl pasma rastra i sprawdź w przeglądarce wymiary w pikselach, układ odniesienia oraz zasięg danych."
+  "name": "Przeglądarka GeoTIFF i eksport do PNG",
+  "description": "Otwórz plik GeoTIFF (.tif lub .tiff), sprawdź pasma rastra i metadane przestrzenne, a podgląd kolorowy lub jednopasmowy pobierz jako PNG."
 }

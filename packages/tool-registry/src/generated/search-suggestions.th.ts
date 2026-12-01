@@ -909,7 +909,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "โปรแกรมดู GeoTIFF",
+    name: "โปรแกรมดู GeoTIFF และส่งออก PNG",
     slug: "geotiff-viewer",
   },
   {

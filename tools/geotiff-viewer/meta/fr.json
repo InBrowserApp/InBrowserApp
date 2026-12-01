@@ -1,4 +1,4 @@
 {
-  "name": "Visionneuse GeoTIFF",
-  "description": "Ouvrez un fichier GeoTIFF (.tif ou .tiff) dans votre navigateur, visualisez ses bandes raster et consultez ses dimensions en pixels, son système de coordonnées et son emprise."
+  "name": "Visionneuse GeoTIFF avec export PNG",
+  "description": "Ouvrez un fichier GeoTIFF (.tif ou .tiff), examinez les bandes raster et les métadonnées spatiales, puis téléchargez l’aperçu en couleur ou d’une bande au format PNG."
 }
