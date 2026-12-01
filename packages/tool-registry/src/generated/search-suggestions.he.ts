@@ -908,6 +908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
+    category: "music",
+    name: "חיפוש אקורדים לגיטרה",
+    slug: "guitar-chord-finder",
+  },
+  {
     category: "network",
     name: "מנתח תעבורת רשת HAR",
     slug: "har-analyzer",

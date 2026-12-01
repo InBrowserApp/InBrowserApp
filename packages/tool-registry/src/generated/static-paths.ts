@@ -16654,6 +16654,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "guitar-chord-finder",
+    language: "ar",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "de",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "en",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "es",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "fr",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "he",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "hi",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "id",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "it",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "ja",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "ko",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "ms",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "nl",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "no",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "pl",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "pt",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "ru",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "sv",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "th",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "tr",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "vi",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "zh-CN",
+  },
+  {
+    slug: "guitar-chord-finder",
+    language: "zh-TW",
+  },
+  {
     slug: "har-analyzer",
     language: "ar",
   },
