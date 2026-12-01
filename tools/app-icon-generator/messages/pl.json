@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Wybierz obraz",
+  "replaceImage": "Zastąp obraz",
+  "dropImage": "Lub upuść tutaj obraz",
+  "reading": "Otwieranie obrazu…",
+  "readError": "Nie udało się otworzyć pliku. Wybierz PNG, JPG lub WebP bez animacji.",
+  "background": "Kolor tła",
+  "pickBackground": "Wybierz kolor tła",
+  "invalidColor": "Wpisz sześciocyfrowy kod HEX, np. #FFFFFF.",
+  "artworkSize": "Rozmiar grafiki",
+  "preview": "Podgląd ikon",
+  "ios": "Ekran początkowy iOS",
+  "androidRounded": "Android z zaokrąglonymi rogami",
+  "androidCircle": "Okrągła ikona Androida",
+  "playStore": "Google Play",
+  "download": "Pobierz ZIP",
+  "exporting": "Tworzenie ikon…",
+  "exportError": "Nie udało się utworzyć archiwum ZIP z ikonami. Spróbuj ponownie."
+}

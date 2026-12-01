@@ -1,0 +1,19 @@
+{
+  "chooseImage": "เลือกรูปภาพ",
+  "replaceImage": "เปลี่ยนรูปภาพ",
+  "dropImage": "หรือวางรูปภาพที่นี่",
+  "reading": "กำลังเปิดรูปภาพ…",
+  "readError": "เปิดไฟล์นี้ไม่ได้ โปรดเลือกภาพนิ่ง PNG, JPG หรือ WebP",
+  "background": "สีพื้นหลัง",
+  "pickBackground": "เลือกสีพื้นหลัง",
+  "invalidColor": "กรอกรหัสสี HEX หกหลัก เช่น #FFFFFF",
+  "artworkSize": "ขนาดรูปในไอคอน",
+  "preview": "ตัวอย่างไอคอน",
+  "ios": "หน้าจอหลัก iOS",
+  "androidRounded": "Android มุมมน",
+  "androidCircle": "Android วงกลม",
+  "playStore": "Google Play",
+  "download": "ดาวน์โหลด ZIP",
+  "exporting": "กำลังสร้างไอคอน…",
+  "exportError": "สร้างไฟล์ ZIP ของไอคอนไม่ได้ ลองอีกครั้ง"
+}

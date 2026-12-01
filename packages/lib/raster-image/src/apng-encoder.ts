@@ -1,18 +1,5 @@
-import { crc32 } from "./png-chunks"
+import { pngChunk, pngSignature } from "./png-chunks"
 import { zlibSync } from "fflate"
-
-const PNG_SIGNATURE = new Uint8Array([137, 80, 78, 71, 13, 10, 26, 10])
-const ascii = new TextEncoder()
-
-function chunk(type: string, data: Uint8Array) {
-  const bytes = new Uint8Array(data.length + 12)
-  const view = new DataView(bytes.buffer)
-  view.setUint32(0, data.length)
-  bytes.set(ascii.encode(type), 4)
-  bytes.set(data, 8)
-  view.setUint32(bytes.length - 4, crc32(bytes.subarray(4, bytes.length - 4)))
-  return bytes
-}
 
 function compressFrame(rgba: Uint8ClampedArray, width: number, height: number) {
   const stride = width * 4
@@ -50,9 +37,9 @@ export function createApngEncoder(
   animationView.setUint32(4, plays)
 
   const parts: BlobPart[] = [
-    PNG_SIGNATURE,
-    chunk("IHDR", header),
-    chunk("acTL", animation),
+    pngSignature,
+    pngChunk("IHDR", header),
+    pngChunk("acTL", animation),
   ]
   let sequence = 0
 
@@ -68,20 +55,20 @@ export function createApngEncoder(
       view.setUint16(20, Math.round((duration * scale) / 1000))
       view.setUint16(22, scale)
       // Offset, disposal, and blend are zero: replace the full canvas.
-      parts.push(chunk("fcTL", control))
+      parts.push(pngChunk("fcTL", control))
 
       const compressed = compressFrame(rgba, width, height)
       if (sequence === 1) {
-        parts.push(chunk("IDAT", compressed))
+        parts.push(pngChunk("IDAT", compressed))
       } else {
         const frame = new Uint8Array(compressed.length + 4)
         new DataView(frame.buffer).setUint32(0, sequence++)
         frame.set(compressed, 4)
-        parts.push(chunk("fdAT", frame))
+        parts.push(pngChunk("fdAT", frame))
       }
     },
     finish() {
-      parts.push(chunk("IEND", new Uint8Array()))
+      parts.push(pngChunk("IEND", new Uint8Array()))
       return new Blob(parts, { type: "image/png" })
     },
   }

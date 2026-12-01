@@ -1,0 +1,19 @@
+{
+  "chooseImage": "בחירת תמונה",
+  "replaceImage": "החלפת תמונה",
+  "dropImage": "או גררו לכאן תמונה",
+  "reading": "פותח תמונה…",
+  "readError": "לא ניתן לפתוח את הקובץ. בחרו תמונת PNG,‏ JPG או WebP סטטית.",
+  "background": "צבע רקע",
+  "pickBackground": "בחירת צבע רקע",
+  "invalidColor": "הזינו צבע HEX בן שש ספרות, למשל ⁦#FFFFFF⁩.",
+  "artworkSize": "גודל האיור",
+  "preview": "תצוגה מקדימה של האייקונים",
+  "ios": "מסך הבית של iOS",
+  "androidRounded": "Android עם פינות מעוגלות",
+  "androidCircle": "Android עגול",
+  "playStore": "Google Play",
+  "download": "הורדת ZIP",
+  "exporting": "יוצר אייקונים…",
+  "exportError": "לא ניתן ליצור ZIP עם האייקונים. נסו שוב."
+}

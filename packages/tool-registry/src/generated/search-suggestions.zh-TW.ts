@@ -128,6 +128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apng-to-gif-converter",
   },
   {
+    category: "image",
+    name: "App 圖示產生器（iOS 和 Android）",
+    slug: "app-icon-generator",
+  },
+  {
     category: "developer",
     name: "壓縮檔檢視器",
     slug: "archive-viewer",

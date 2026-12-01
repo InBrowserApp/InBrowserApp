@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Pilih gambar",
+  "replaceImage": "Ganti gambar",
+  "dropImage": "Atau jatuhkan gambar di sini",
+  "reading": "Membuka gambar…",
+  "readError": "File ini tidak dapat dibuka. Pilih PNG, JPG, atau WebP nonanimasi.",
+  "background": "Warna latar belakang",
+  "pickBackground": "Pilih warna latar belakang",
+  "invalidColor": "Masukkan kode warna HEX enam digit, misalnya #FFFFFF.",
+  "artworkSize": "Ukuran gambar ikon",
+  "preview": "Pratinjau ikon",
+  "ios": "Layar utama iOS",
+  "androidRounded": "Android sudut membulat",
+  "androidCircle": "Android lingkaran",
+  "playStore": "Google Play",
+  "download": "Unduh ZIP",
+  "exporting": "Membuat ikon…",
+  "exportError": "File ZIP ikon tidak dapat dibuat. Coba lagi."
+}

@@ -128,6 +128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apng-to-gif-converter",
   },
   {
+    category: "image",
+    name: "เครื่องมือสร้างไอคอนแอปสำหรับ iOS และ Android",
+    slug: "app-icon-generator",
+  },
+  {
     category: "developer",
     name: "โปรแกรมดูไฟล์อาร์ไคฟ์",
     slug: "archive-viewer",

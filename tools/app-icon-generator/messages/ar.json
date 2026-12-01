@@ -1,0 +1,19 @@
+{
+  "chooseImage": "اختر صورة",
+  "replaceImage": "استبدل الصورة",
+  "dropImage": "أو أفلت صورة هنا",
+  "reading": "جارٍ فتح الصورة…",
+  "readError": "تعذّر فتح هذا الملف. اختر صورة ثابتة بصيغة PNG أو JPG أو WebP.",
+  "background": "لون الخلفية",
+  "pickBackground": "اختر لون الخلفية",
+  "invalidColor": "أدخل لون HEX من ست خانات، مثل ⁦#FFFFFF⁩.",
+  "artworkSize": "حجم الرسم",
+  "preview": "معاينة الأيقونات",
+  "ios": "شاشة iOS الرئيسية",
+  "androidRounded": "Android بحواف مستديرة",
+  "androidCircle": "Android دائري",
+  "playStore": "Google Play",
+  "download": "تنزيل ZIP",
+  "exporting": "جارٍ إنشاء الأيقونات…",
+  "exportError": "تعذّر إنشاء ملف ZIP للأيقونات. جرّب مرة أخرى."
+}

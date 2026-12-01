@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Escolher uma imagem",
+  "replaceImage": "Substituir imagem",
+  "dropImage": "Ou arraste uma imagem para cá",
+  "reading": "Abrindo imagem…",
+  "readError": "Não foi possível abrir este arquivo. Escolha uma imagem estática em PNG, JPG ou WebP.",
+  "background": "Cor de fundo",
+  "pickBackground": "Escolher uma cor de fundo",
+  "invalidColor": "Digite uma cor HEX de seis dígitos, como #FFFFFF.",
+  "artworkSize": "Tamanho da arte",
+  "preview": "Prévias dos ícones",
+  "ios": "Tela de Início do iOS",
+  "androidRounded": "Android arredondado",
+  "androidCircle": "Android circular",
+  "playStore": "Google Play",
+  "download": "Baixar ZIP",
+  "exporting": "Criando ícones…",
+  "exportError": "Não foi possível criar o ZIP de ícones. Tente novamente."
+}

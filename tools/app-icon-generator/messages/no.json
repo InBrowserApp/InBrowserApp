@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Velg et bilde",
+  "replaceImage": "Bytt bilde",
+  "dropImage": "Eller slipp et bilde her",
+  "reading": "Åpner bildet…",
+  "readError": "Kunne ikke åpne filen. Velg en PNG-, JPG- eller WebP-fil uten animasjon.",
+  "background": "Bakgrunnsfarge",
+  "pickBackground": "Velg bakgrunnsfarge",
+  "invalidColor": "Skriv inn en HEX-farge med seks tegn, for eksempel #FFFFFF.",
+  "artworkSize": "Bildestørrelse",
+  "preview": "Forhåndsvisning av ikonene",
+  "ios": "Hjem-skjerm på iOS",
+  "androidRounded": "Android med avrundede hjørner",
+  "androidCircle": "Rundt Android-ikon",
+  "playStore": "Google Play",
+  "download": "Last ned ZIP",
+  "exporting": "Lager ikoner…",
+  "exportError": "Kunne ikke lage ZIP-filen med ikoner. Prøv på nytt."
+}

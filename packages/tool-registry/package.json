@@ -32,6 +32,7 @@
     "@tool/apng-maker": "workspace:*",
     "@tool/apng-to-animated-webp-converter": "workspace:*",
     "@tool/apng-to-gif-converter": "workspace:*",
+    "@tool/app-icon-generator": "workspace:*",
     "@tool/archive-viewer": "workspace:*",
     "@tool/argon2-hash-password": "workspace:*",
     "@tool/argon2-hash-password-verifier": "workspace:*",

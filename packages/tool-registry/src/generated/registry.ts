@@ -3297,6 +3297,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["gif-to-apng-converter", "apng-to-animated-webp-converter"],
   },
   {
+    slug: "app-icon-generator",
+    category: "image",
+    icon: "layout-grid",
+    tags: [
+      "app",
+      "icon",
+      "ios",
+      "android",
+      "xcode",
+      "adaptive",
+      "launcher",
+      "google play",
+      "app store",
+      "mipmap",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أيقونات التطبيقات لنظامَي iOS وAndroid",
+        description:
+          "حوّل صورة PNG أو JPG أو WebP إلى أيقونات iOS لـ Xcode وأيقونات مشغّل Android تكيّفية وتقليدية وأيقونة Google Play بحجم 512 بكسل. عاين الأيقونات ونزّلها في ZIP.",
+      },
+      de: {
+        name: "App-Icon-Generator für iOS und Android",
+        description:
+          "Erstelle aus PNG, JPG oder WebP App-Icons für iOS in Xcode, adaptive und klassische Android-Icons sowie ein Google-Play-Icon mit 512 px. Mit Vorschau und ZIP-Download.",
+      },
+      en: {
+        name: "App Icon Generator for iOS and Android",
+        description:
+          "Turn a PNG, JPG, or WebP into an iOS Xcode icon set, Android adaptive and legacy launcher icons, and a 512 px Google Play icon. Preview and download a ZIP.",
+      },
+      es: {
+        name: "Generador de iconos de aplicaciones para iOS y Android",
+        description:
+          "Genera iconos de iOS para Xcode, iconos de Android adaptativos y clásicos, y un icono de 512 px para Google Play desde PNG, JPG o WebP. Previsualiza y descarga el ZIP.",
+      },
+      fr: {
+        name: "Générateur d’icônes d’application pour iOS et Android",
+        description:
+          "Créez des icônes iOS pour Xcode, Android adaptatives et classiques, et Google Play (512 px) à partir d’un PNG, JPG ou WebP. Aperçu et export ZIP.",
+      },
+      he: {
+        name: "מחולל אייקונים לאפליקציות iOS ו-Android",
+        description:
+          "הפכו תמונת PNG,‏ JPG או WebP לערכת אייקונים ל-iOS ב-Xcode, לאייקוני הפעלה אדפטיביים ורגילים ל-Android ולאייקון Google Play בגודל 512 פיקסלים. צפו בתצוגה מקדימה והורידו ZIP.",
+      },
+      hi: {
+        name: "iOS और Android के लिए ऐप आइकन जेनरेटर",
+        description:
+          "PNG, JPG या WebP से Xcode के लिए iOS आइकन सेट, Android के अडैप्टिव और पुराने लॉन्चर आइकन और 512 पिक्सेल का Google Play आइकन बनाएँ। प्रीव्यू देखें और ZIP डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Ikon Aplikasi iOS dan Android",
+        description:
+          "Buat set ikon iOS untuk Xcode, ikon peluncur Android adaptif dan versi lama, serta ikon Google Play 512 px dari PNG, JPG, atau WebP. Tinjau dan unduh ZIP.",
+      },
+      it: {
+        name: "Generatore di icone per app iOS e Android",
+        description:
+          "Crea da PNG, JPG o WebP icone iOS per Xcode, icone Android adattive e classiche e un’icona Google Play da 512 px. Controlla l’anteprima e scarica lo ZIP.",
+      },
+      ja: {
+        name: "アプリアイコン生成ツール（iOS・Android）",
+        description:
+          "PNG、JPG、WebP から iOS の Xcode アイコンセット、Android のアダプティブ アイコンと従来のランチャー アイコン、512 px の Google Play アイコンを作成します。プレビューして ZIP をダウンロードできます。",
+      },
+      ko: {
+        name: "앱 아이콘 생성기 (iOS 및 Android)",
+        description:
+          "PNG, JPG, WebP 이미지로 iOS용 Xcode 아이콘 세트, Android 적응형 및 구형 런처 아이콘, 512px Google Play 아이콘을 만드세요. 미리 보고 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Ikon Aplikasi iOS dan Android",
+        description:
+          "Jana set ikon iOS untuk Xcode, ikon pelancar Android adaptif dan versi lama, serta ikon Google Play 512 px daripada PNG, JPG atau WebP. Pratonton dan muat turun ZIP.",
+      },
+      nl: {
+        name: "App-pictogrammen maken voor iOS en Android",
+        description:
+          "Maak iOS-pictogrammen voor Xcode, adaptieve en klassieke Android-startpictogrammen en een Google Play-pictogram van 512 px uit PNG, JPG of WebP. Bekijk ze en download de ZIP.",
+      },
+      no: {
+        name: "Lag appikoner for iOS og Android",
+        description:
+          "Lag et iOS-ikonsett for Xcode, adaptive og eldre startikoner for Android og et Google Play-ikon på 512 px fra PNG, JPG eller WebP. Forhåndsvis og last ned ZIP.",
+      },
+      pl: {
+        name: "Generator ikon aplikacji na iOS i Androida",
+        description:
+          "Utwórz z PNG, JPG lub WebP zestaw ikon iOS do Xcode, adaptacyjne i klasyczne ikony Androida oraz ikonę Google Play 512 px. Sprawdź podgląd i pobierz ZIP.",
+      },
+      pt: {
+        name: "Gerador de ícones de apps para iOS e Android",
+        description:
+          "Crie ícones para iOS no Xcode, ícones adaptáveis e legados do Android e um ícone de 512 px para o Google Play usando PNG, JPG ou WebP. Confira a prévia e baixe o ZIP.",
+      },
+      ru: {
+        name: "Генератор значков приложений для iOS и Android",
+        description:
+          "Создайте из PNG, JPG или WebP набор значков iOS для Xcode, адаптивные и обычные значки Android и значок Google Play на 512 пикселей. Проверьте результат и скачайте ZIP.",
+      },
+      sv: {
+        name: "Skapa appikoner för iOS och Android",
+        description:
+          "Skapa iOS-ikoner för Xcode, adaptiva och äldre startikoner för Android samt en Google Play-ikon på 512 px från PNG, JPG eller WebP. Förhandsgranska och ladda ned en ZIP-fil.",
+      },
+      th: {
+        name: "เครื่องมือสร้างไอคอนแอปสำหรับ iOS และ Android",
+        description:
+          "สร้างชุดไอคอน Xcode สำหรับ iOS ไอคอน Android แบบปรับตามรูปทรงและแบบเดิม และไอคอน Google Play ขนาด 512 px จาก PNG, JPG หรือ WebP ดูตัวอย่างแล้วดาวน์โหลด ZIP",
+      },
+      tr: {
+        name: "iOS ve Android Uygulama Simgesi Oluşturucu",
+        description:
+          "PNG, JPG veya WebP'den iOS için Xcode simge seti, uyarlanabilir ve klasik Android başlatıcı simgeleri ve 512 piksellik Google Play simgesi oluşturun. Önizleyip ZIP indirin.",
+      },
+      vi: {
+        name: "Trình tạo biểu tượng ứng dụng cho iOS và Android",
+        description:
+          "Tạo bộ biểu tượng Xcode cho iOS, biểu tượng Android thích ứng và kiểu cũ, cùng biểu tượng Google Play 512 px từ PNG, JPG hoặc WebP. Xem trước rồi tải ZIP.",
+      },
+      "zh-CN": {
+        name: "应用图标生成器（iOS 和 Android）",
+        description:
+          "将 PNG、JPG 或 WebP 生成 iOS 的 Xcode 图标集、Android 自适应和旧版启动器图标，以及 512 像素的 Google Play 图标。可预览图标并下载 ZIP。",
+      },
+      "zh-TW": {
+        name: "App 圖示產生器（iOS 和 Android）",
+        description:
+          "將 PNG、JPG 或 WebP 製成 iOS 的 Xcode 圖示集、Android 自動調整圖示和舊版啟動器圖示，以及 512 像素的 Google Play 圖示。可預覽圖示並下載 ZIP。",
+      },
+    },
+    relatedGroups: ["app-icon-creation"],
+    relatedTools: [
+      "png-to-icns-converter",
+      "favicon-assets-generator",
+      "image-resizer",
+    ],
+  },
+  {
     slug: "archive-viewer",
     category: "developer",
     icon: "archive",
@@ -86128,6 +86268,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["animated-image-conversion"],
     relatedTools: ["gif-to-apng-converter", "apng-to-animated-webp-converter"],
+  },
+  "app-icon-generator": {
+    slug: "app-icon-generator",
+    category: "image",
+    icon: "layout-grid",
+    tags: [
+      "app",
+      "icon",
+      "ios",
+      "android",
+      "xcode",
+      "adaptive",
+      "launcher",
+      "google play",
+      "app store",
+      "mipmap",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أيقونات التطبيقات لنظامَي iOS وAndroid",
+        description:
+          "حوّل صورة PNG أو JPG أو WebP إلى أيقونات iOS لـ Xcode وأيقونات مشغّل Android تكيّفية وتقليدية وأيقونة Google Play بحجم 512 بكسل. عاين الأيقونات ونزّلها في ZIP.",
+      },
+      de: {
+        name: "App-Icon-Generator für iOS und Android",
+        description:
+          "Erstelle aus PNG, JPG oder WebP App-Icons für iOS in Xcode, adaptive und klassische Android-Icons sowie ein Google-Play-Icon mit 512 px. Mit Vorschau und ZIP-Download.",
+      },
+      en: {
+        name: "App Icon Generator for iOS and Android",
+        description:
+          "Turn a PNG, JPG, or WebP into an iOS Xcode icon set, Android adaptive and legacy launcher icons, and a 512 px Google Play icon. Preview and download a ZIP.",
+      },
+      es: {
+        name: "Generador de iconos de aplicaciones para iOS y Android",
+        description:
+          "Genera iconos de iOS para Xcode, iconos de Android adaptativos y clásicos, y un icono de 512 px para Google Play desde PNG, JPG o WebP. Previsualiza y descarga el ZIP.",
+      },
+      fr: {
+        name: "Générateur d’icônes d’application pour iOS et Android",
+        description:
+          "Créez des icônes iOS pour Xcode, Android adaptatives et classiques, et Google Play (512 px) à partir d’un PNG, JPG ou WebP. Aperçu et export ZIP.",
+      },
+      he: {
+        name: "מחולל אייקונים לאפליקציות iOS ו-Android",
+        description:
+          "הפכו תמונת PNG,‏ JPG או WebP לערכת אייקונים ל-iOS ב-Xcode, לאייקוני הפעלה אדפטיביים ורגילים ל-Android ולאייקון Google Play בגודל 512 פיקסלים. צפו בתצוגה מקדימה והורידו ZIP.",
+      },
+      hi: {
+        name: "iOS और Android के लिए ऐप आइकन जेनरेटर",
+        description:
+          "PNG, JPG या WebP से Xcode के लिए iOS आइकन सेट, Android के अडैप्टिव और पुराने लॉन्चर आइकन और 512 पिक्सेल का Google Play आइकन बनाएँ। प्रीव्यू देखें और ZIP डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Ikon Aplikasi iOS dan Android",
+        description:
+          "Buat set ikon iOS untuk Xcode, ikon peluncur Android adaptif dan versi lama, serta ikon Google Play 512 px dari PNG, JPG, atau WebP. Tinjau dan unduh ZIP.",
+      },
+      it: {
+        name: "Generatore di icone per app iOS e Android",
+        description:
+          "Crea da PNG, JPG o WebP icone iOS per Xcode, icone Android adattive e classiche e un’icona Google Play da 512 px. Controlla l’anteprima e scarica lo ZIP.",
+      },
+      ja: {
+        name: "アプリアイコン生成ツール（iOS・Android）",
+        description:
+          "PNG、JPG、WebP から iOS の Xcode アイコンセット、Android のアダプティブ アイコンと従来のランチャー アイコン、512 px の Google Play アイコンを作成します。プレビューして ZIP をダウンロードできます。",
+      },
+      ko: {
+        name: "앱 아이콘 생성기 (iOS 및 Android)",
+        description:
+          "PNG, JPG, WebP 이미지로 iOS용 Xcode 아이콘 세트, Android 적응형 및 구형 런처 아이콘, 512px Google Play 아이콘을 만드세요. 미리 보고 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Ikon Aplikasi iOS dan Android",
+        description:
+          "Jana set ikon iOS untuk Xcode, ikon pelancar Android adaptif dan versi lama, serta ikon Google Play 512 px daripada PNG, JPG atau WebP. Pratonton dan muat turun ZIP.",
+      },
+      nl: {
+        name: "App-pictogrammen maken voor iOS en Android",
+        description:
+          "Maak iOS-pictogrammen voor Xcode, adaptieve en klassieke Android-startpictogrammen en een Google Play-pictogram van 512 px uit PNG, JPG of WebP. Bekijk ze en download de ZIP.",
+      },
+      no: {
+        name: "Lag appikoner for iOS og Android",
+        description:
+          "Lag et iOS-ikonsett for Xcode, adaptive og eldre startikoner for Android og et Google Play-ikon på 512 px fra PNG, JPG eller WebP. Forhåndsvis og last ned ZIP.",
+      },
+      pl: {
+        name: "Generator ikon aplikacji na iOS i Androida",
+        description:
+          "Utwórz z PNG, JPG lub WebP zestaw ikon iOS do Xcode, adaptacyjne i klasyczne ikony Androida oraz ikonę Google Play 512 px. Sprawdź podgląd i pobierz ZIP.",
+      },
+      pt: {
+        name: "Gerador de ícones de apps para iOS e Android",
+        description:
+          "Crie ícones para iOS no Xcode, ícones adaptáveis e legados do Android e um ícone de 512 px para o Google Play usando PNG, JPG ou WebP. Confira a prévia e baixe o ZIP.",
+      },
+      ru: {
+        name: "Генератор значков приложений для iOS и Android",
+        description:
+          "Создайте из PNG, JPG или WebP набор значков iOS для Xcode, адаптивные и обычные значки Android и значок Google Play на 512 пикселей. Проверьте результат и скачайте ZIP.",
+      },
+      sv: {
+        name: "Skapa appikoner för iOS och Android",
+        description:
+          "Skapa iOS-ikoner för Xcode, adaptiva och äldre startikoner för Android samt en Google Play-ikon på 512 px från PNG, JPG eller WebP. Förhandsgranska och ladda ned en ZIP-fil.",
+      },
+      th: {
+        name: "เครื่องมือสร้างไอคอนแอปสำหรับ iOS และ Android",
+        description:
+          "สร้างชุดไอคอน Xcode สำหรับ iOS ไอคอน Android แบบปรับตามรูปทรงและแบบเดิม และไอคอน Google Play ขนาด 512 px จาก PNG, JPG หรือ WebP ดูตัวอย่างแล้วดาวน์โหลด ZIP",
+      },
+      tr: {
+        name: "iOS ve Android Uygulama Simgesi Oluşturucu",
+        description:
+          "PNG, JPG veya WebP'den iOS için Xcode simge seti, uyarlanabilir ve klasik Android başlatıcı simgeleri ve 512 piksellik Google Play simgesi oluşturun. Önizleyip ZIP indirin.",
+      },
+      vi: {
+        name: "Trình tạo biểu tượng ứng dụng cho iOS và Android",
+        description:
+          "Tạo bộ biểu tượng Xcode cho iOS, biểu tượng Android thích ứng và kiểu cũ, cùng biểu tượng Google Play 512 px từ PNG, JPG hoặc WebP. Xem trước rồi tải ZIP.",
+      },
+      "zh-CN": {
+        name: "应用图标生成器（iOS 和 Android）",
+        description:
+          "将 PNG、JPG 或 WebP 生成 iOS 的 Xcode 图标集、Android 自适应和旧版启动器图标，以及 512 像素的 Google Play 图标。可预览图标并下载 ZIP。",
+      },
+      "zh-TW": {
+        name: "App 圖示產生器（iOS 和 Android）",
+        description:
+          "將 PNG、JPG 或 WebP 製成 iOS 的 Xcode 圖示集、Android 自動調整圖示和舊版啟動器圖示，以及 512 像素的 Google Play 圖示。可預覽圖示並下載 ZIP。",
+      },
+    },
+    relatedGroups: ["app-icon-creation"],
+    relatedTools: [
+      "png-to-icns-converter",
+      "favicon-assets-generator",
+      "image-resizer",
+    ],
   },
   "archive-viewer": {
     slug: "archive-viewer",

@@ -1,3 +1,6 @@
+const pngSignature = new Uint8Array([137, 80, 78, 71, 13, 10, 26, 10])
+const ascii = new TextEncoder()
+
 function readChunkType(view: DataView, offset: number) {
   return String.fromCharCode(
     view.getUint8(offset),
@@ -68,4 +71,14 @@ function setApngLoop(buffer: ArrayBuffer, loopCount: number) {
   return buffer
 }
 
-export { crc32, readChunkType, setApngLoop }
+function pngChunk(type: string, data: Uint8Array) {
+  const bytes = new Uint8Array(data.length + 12)
+  const view = new DataView(bytes.buffer)
+  view.setUint32(0, data.length)
+  bytes.set(ascii.encode(type), 4)
+  bytes.set(data, 8)
+  view.setUint32(bytes.length - 4, crc32(bytes.subarray(4, bytes.length - 4)))
+  return bytes
+}
+
+export { crc32, pngChunk, pngSignature, readChunkType, setApngLoop }

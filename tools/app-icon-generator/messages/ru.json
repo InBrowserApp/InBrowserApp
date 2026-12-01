@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Выбрать изображение",
+  "replaceImage": "Заменить изображение",
+  "dropImage": "Или перетащите изображение сюда",
+  "reading": "Открываем изображение…",
+  "readError": "Не удалось открыть файл. Выберите PNG, JPG или WebP без анимации.",
+  "background": "Цвет фона",
+  "pickBackground": "Выбрать цвет фона",
+  "invalidColor": "Введите шестизначный HEX-код цвета, например #FFFFFF.",
+  "artworkSize": "Размер изображения",
+  "preview": "Предпросмотр значков",
+  "ios": "Экран «Домой» iOS",
+  "androidRounded": "Android со скруглёнными углами",
+  "androidCircle": "Круглый значок Android",
+  "playStore": "Google Play",
+  "download": "Скачать ZIP",
+  "exporting": "Создаём значки…",
+  "exportError": "Не удалось создать ZIP со значками. Попробуйте снова."
+}

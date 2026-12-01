@@ -2302,6 +2302,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "app-icon-generator",
+    language: "ar",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "de",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "en",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "es",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "fr",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "he",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "hi",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "id",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "it",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "ja",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "ko",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "ms",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "nl",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "no",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "pl",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "pt",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "ru",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "sv",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "th",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "tr",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "vi",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "app-icon-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "archive-viewer",
     language: "ar",
   },

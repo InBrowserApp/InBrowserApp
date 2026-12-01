@@ -1,0 +1,4 @@
+{
+  "name": "アプリアイコン生成ツール（iOS・Android）",
+  "description": "PNG、JPG、WebP から iOS の Xcode アイコンセット、Android のアダプティブ アイコンと従来のランチャー アイコン、512 px の Google Play アイコンを作成します。プレビューして ZIP をダウンロードできます。"
+}

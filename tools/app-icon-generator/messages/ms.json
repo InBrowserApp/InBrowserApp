@@ -1,0 +1,19 @@
+{
+  "chooseImage": "Pilih imej",
+  "replaceImage": "Tukar imej",
+  "dropImage": "Atau lepaskan imej di sini",
+  "reading": "Membuka imej…",
+  "readError": "Fail ini tidak dapat dibuka. Pilih imej pegun dalam format PNG, JPG atau WebP.",
+  "background": "Warna latar belakang",
+  "pickBackground": "Pilih warna latar belakang",
+  "invalidColor": "Masukkan kod warna HEX enam digit, seperti #FFFFFF.",
+  "artworkSize": "Saiz imej ikon",
+  "preview": "Pratonton ikon",
+  "ios": "Skrin utama iOS",
+  "androidRounded": "Android bucu bulat",
+  "androidCircle": "Android bulatan",
+  "playStore": "Google Play",
+  "download": "Muat turun ZIP",
+  "exporting": "Menjana ikon…",
+  "exportError": "Fail ZIP ikon tidak dapat dijana. Cuba lagi."
+}

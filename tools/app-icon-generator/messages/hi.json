@@ -1,0 +1,19 @@
+{
+  "chooseImage": "इमेज चुनें",
+  "replaceImage": "इमेज बदलें",
+  "dropImage": "या इमेज यहाँ छोड़ें",
+  "reading": "इमेज खोली जा रही है…",
+  "readError": "यह फ़ाइल नहीं खुल सकी। स्थिर PNG, JPG या WebP इमेज चुनें।",
+  "background": "बैकग्राउंड का रंग",
+  "pickBackground": "बैकग्राउंड का रंग चुनें",
+  "invalidColor": "छह अंकों का HEX रंग डालें, जैसे #FFFFFF।",
+  "artworkSize": "आर्टवर्क का आकार",
+  "preview": "आइकन प्रीव्यू",
+  "ios": "iOS होम स्क्रीन",
+  "androidRounded": "Android · गोल किनारे",
+  "androidCircle": "Android · वृत्ताकार",
+  "playStore": "Google Play",
+  "download": "ZIP डाउनलोड करें",
+  "exporting": "आइकन बनाए जा रहे हैं…",
+  "exportError": "आइकन की ZIP फ़ाइल नहीं बन सकी। फिर से कोशिश करें।"
+}
