@@ -14,6 +14,6 @@ A starting value of zero leaves the percentage undefined, including when both va
 
 ## Compare percentages and percentage points
 
-When the inputs are themselves percentages, the difference between them is measured in percentage points. Going from 5% to 6% adds 1 percentage point. The relative percentage change is +20%, because the 1-point difference is one fifth of the starting rate.
+When the inputs are themselves percentages, the difference between them is measured in percentage points. For a change from 5% to 6%, enter 5 and 6 without the percent signs. The difference is 1 percentage point. The relative percentage change is +20%, because the 1-point difference is one fifth of the starting rate.
 
 Use percentage change for relative comparisons such as prices, visitor counts, or measurements. Use the signed difference to report how many units the value moved.

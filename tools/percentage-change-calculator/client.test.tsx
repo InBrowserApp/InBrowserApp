@@ -97,6 +97,33 @@ test("parses decimal commas and copies the localized displayed percentage", asyn
   ).toBeTruthy()
 })
 
+test("toggles the input sign while keeping the typed decimal and bidi mark", () => {
+  render(<Client lang="en" messages={english} />)
+  const starting = screen.getByRole("textbox", { name: english.starting })
+  const toggle = screen.getByRole("button", {
+    name: english.toggleSign.replace("{field}", english.starting),
+  })
+
+  change(english.starting, "\u061c+10.0")
+  fireEvent.click(toggle)
+  expect(starting).toHaveProperty("value", "\u061c-10.0")
+  expect(screen.getByText("+1,350%")).toBeTruthy()
+  fireEvent.click(toggle)
+  expect(starting).toHaveProperty("value", "\u061c10.0")
+
+  change(english.starting, "−10")
+  fireEvent.click(toggle)
+  expect(starting).toHaveProperty("value", "10")
+
+  change(english.starting, "")
+  fireEvent.click(toggle)
+  expect(starting).toHaveProperty("value", "-")
+  expect(starting.getAttribute("aria-invalid")).toBeNull()
+  expect(screen.getByText(english.emptyResult)).toBeTruthy()
+  fireEvent.click(toggle)
+  expect(starting).toHaveProperty("value", "")
+})
+
 test("keeps small nonzero changes and very large finite results visible", () => {
   render(<Client lang="en" messages={english} />)
   change(english.starting, "100")

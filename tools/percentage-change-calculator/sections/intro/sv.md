@@ -14,6 +14,6 @@ Om startvärdet är noll är den procentuella förändringen odefinierad. Det g�
 
 ## Skilj mellan procent och procentenheter
 
-När de inmatade värdena själva är procenttal mäts skillnaden i procentenheter. Från 5 % till 6 % är ökningen 1 procentenhet. Den relativa procentuella förändringen är +20 %, eftersom skillnaden på 1 procentenhet är en femtedel av den ursprungliga procentsatsen.
+När de inmatade värdena själva är procenttal mäts skillnaden i procentenheter. För en ökning från 5 % till 6 % anger du 5 och 6 utan procenttecken. Skillnaden är 1 procentenhet. Den relativa procentuella förändringen är +20 %, eftersom skillnaden på 1 procentenhet är en femtedel av den ursprungliga procentsatsen.
 
 Använd procentuell förändring för relativa jämförelser av till exempel priser, besöksantal eller mätvärden. Använd skillnaden med tecken för att visa hur många enheter värdet har förändrats.

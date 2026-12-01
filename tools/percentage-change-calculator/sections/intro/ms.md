@@ -14,6 +14,6 @@ Apabila nilai asal sifar, perubahan peratusan tidak tertakrif, termasuk apabila 
 
 ## Membezakan peratusan dengan mata peratusan
 
-Jika kedua-dua input ialah peratusan, bezanya diukur dalam mata peratusan. Perubahan daripada 5% kepada 6% ialah kenaikan 1 mata peratusan. Perubahan relatif ialah +20% kerana beza 1 mata ialah satu perlima kadar asal.
+Jika kedua-dua input ialah peratusan, bezanya diukur dalam mata peratusan. Untuk mengira perubahan daripada 5% kepada 6%, masukkan 5 dan 6 tanpa tanda peratus. Bezanya ialah 1 mata peratusan. Perubahan relatif ialah +20% kerana beza 1 mata ialah satu perlima kadar asal.
 
 Gunakan perubahan peratusan untuk membandingkan harga, bilangan pelawat atau ukuran secara relatif. Gunakan beza bersama tandanya untuk menyatakan berapa unit nilai itu naik atau turun.

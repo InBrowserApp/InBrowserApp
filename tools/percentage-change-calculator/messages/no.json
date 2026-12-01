@@ -2,6 +2,7 @@
   "starting": "Startverdi",
   "ending": "Sluttverdi",
   "swap": "Bytt om verdiene",
+  "toggleSign": "Bytt fortegn for {field}",
   "result": "Prosentvis endring",
   "difference": "Forskjell i verdi",
   "increase": "Økning",

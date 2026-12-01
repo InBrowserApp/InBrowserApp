@@ -2,6 +2,7 @@
   "starting": "ערך התחלתי",
   "ending": "ערך סופי",
   "swap": "החלפה בין הערכים",
+  "toggleSign": "שינוי הסימן של {field}",
   "result": "שינוי באחוזים",
   "difference": "הפרש בין הערכים",
   "increase": "עלייה",

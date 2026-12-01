@@ -14,6 +14,6 @@ Når startverdien er null, er den prosentvise endringen udefinert. Det gjelder o
 
 ## Skill mellom prosent og prosentpoeng
 
-Når verdiene du oppgir selv er prosenttall, måles forskjellen i prosentpoeng. Fra 5 % til 6 % øker verdien med 1 prosentpoeng. Den relative prosentvise endringen er +20 %, fordi forskjellen på 1 prosentpoeng utgjør en femtedel av den opprinnelige prosentsatsen.
+Når verdiene du oppgir selv er prosenttall, måles forskjellen i prosentpoeng. For en økning fra 5 % til 6 % oppgir du 5 og 6 uten prosenttegn. Forskjellen er 1 prosentpoeng. Den relative prosentvise endringen er +20 %, fordi forskjellen på 1 prosentpoeng utgjør en femtedel av den opprinnelige prosentsatsen.
 
 Bruk prosentvis endring til relative sammenligninger av for eksempel priser, besøkstall eller målinger. Bruk forskjellen med fortegn til å vise hvor mange enheter verdien har endret seg.

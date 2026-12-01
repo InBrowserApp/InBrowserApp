@@ -13,5 +13,6 @@
   "emptyResult": "변화를 보려면 두 값을 모두 입력하세요.",
   "copyPercentage": "증감률 복사",
   "copied": "복사됨",
-  "copyFailed": "복사하지 못했습니다"
+  "copyFailed": "복사하지 못했습니다",
+  "toggleSign": "{field} 부호 변경"
 }

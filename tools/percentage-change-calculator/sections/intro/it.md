@@ -14,6 +14,6 @@ Se il valore iniziale è zero, la percentuale è indefinita, anche quando entram
 
 ## Confrontare percentuali e punti percentuali
 
-Quando i valori inseriti sono già percentuali, la differenza si misura in punti percentuali. Passare dal 5% al 6% significa aumentare di 1 punto percentuale. La variazione percentuale relativa è del +20%, perché un punto equivale a un quinto del tasso iniziale.
+Quando i valori inseriti sono già percentuali, la differenza si misura in punti percentuali. Per passare dal 5% al 6%, inserisci 5 e 6 senza il simbolo di percentuale. La differenza è di 1 punto percentuale. La variazione percentuale relativa è del +20%, perché un punto equivale a un quinto del tasso iniziale.
 
 Usa la variazione percentuale per confronti relativi tra prezzi, numeri di visitatori o misure. Usa la differenza con segno per indicare di quante unità è cambiato il valore.

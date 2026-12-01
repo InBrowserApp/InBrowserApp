@@ -2,6 +2,7 @@
   "starting": "Giá trị ban đầu",
   "ending": "Giá trị mới",
   "swap": "Hoán đổi giá trị",
+  "toggleSign": "Đổi dấu của {field}",
   "result": "Mức thay đổi theo phần trăm",
   "difference": "Chênh lệch giá trị",
   "increase": "Tăng",

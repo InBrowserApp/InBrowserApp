@@ -2,6 +2,7 @@
   "starting": "Beginwaarde",
   "ending": "Eindwaarde",
   "swap": "Wissel waarden om",
+  "toggleSign": "Keer het teken van {field} om",
   "result": "Procentuele verandering",
   "difference": "Verschil in waarde",
   "increase": "Stijging",

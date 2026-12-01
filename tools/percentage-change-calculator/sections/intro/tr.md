@@ -14,6 +14,6 @@ Başlangıç değeri sıfır olduğunda, iki değer de sıfır olsa bile yüzde 
 
 ## Yüzde ile yüzde puanı karşılaştırma
 
-Girilen iki değer de yüzdeyse aralarındaki fark yüzde puanla ölçülür. %5'ten %6'ya çıkış 1 yüzde puanlık artıştır. Göreli yüzde değişim +%20'dir, çünkü 1 puanlık fark başlangıç oranının beşte biridir.
+Girilen iki değer de yüzdeyse aralarındaki fark yüzde puanla ölçülür. %5'ten %6'ya geçişi hesaplamak için yüzde işareti olmadan 5 ve 6 girin. Aradaki fark 1 yüzde puanıdır. Göreli yüzde değişim +%20'dir, çünkü 1 puanlık fark başlangıç oranının beşte biridir.
 
 Fiyatları, ziyaretçi sayılarını veya ölçümleri göreli olarak karşılaştırmak için yüzde değişimi kullanın. Değerin kaç birim arttığını veya azaldığını belirtmek için işaretli farkı kullanın.

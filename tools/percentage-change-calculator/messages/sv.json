@@ -2,6 +2,7 @@
   "starting": "Startvärde",
   "ending": "Slutvärde",
   "swap": "Byt plats på värdena",
+  "toggleSign": "Byt tecken för {field}",
   "result": "Procentuell förändring",
   "difference": "Skillnad i värde",
   "increase": "Ökning",

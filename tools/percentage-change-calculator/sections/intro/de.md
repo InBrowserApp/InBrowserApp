@@ -14,6 +14,6 @@ Bei einem Ausgangswert von null ist die prozentuale Veränderung nicht definiert
 
 ## Prozentwerte und Prozentpunkte unterscheiden
 
-Wenn die eingegebenen Werte selbst Prozentsätze sind, wird ihre Differenz in Prozentpunkten gemessen. Der Wechsel von 5 % auf 6 % entspricht einem Anstieg um 1 Prozentpunkt. Die relative Veränderung beträgt +20 %, denn die Differenz von 1 Prozentpunkt ist ein Fünftel des Ausgangswerts.
+Wenn die eingegebenen Werte selbst Prozentsätze sind, wird ihre Differenz in Prozentpunkten gemessen. Für den Wechsel von 5 % auf 6 % gibst du 5 und 6 ohne Prozentzeichen ein. Die Differenz beträgt 1 Prozentpunkt. Die relative Veränderung beträgt +20 %, denn die Differenz von 1 Prozentpunkt ist ein Fünftel des Ausgangswerts.
 
 Verwende die prozentuale Veränderung für relative Vergleiche, etwa bei Preisen, Besucherzahlen oder Messwerten. Mit der Differenz samt Vorzeichen gibst du an, um wie viele Einheiten sich der Wert verändert hat.

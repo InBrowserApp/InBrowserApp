@@ -14,6 +14,6 @@ Jika nilai awal nol, perubahan persentase tidak terdefinisi, termasuk jika kedua
 
 ## Membedakan persentase dan poin persentase
 
-Jika kedua nilai yang dimasukkan berupa persentase, selisihnya diukur dalam poin persentase. Dari 5% ke 6% berarti naik 1 poin persentase. Perubahan relatifnya +20% karena selisih 1 poin itu adalah seperlima dari persentase awal.
+Jika kedua nilai yang dimasukkan berupa persentase, selisihnya diukur dalam poin persentase. Untuk menghitung perubahan dari 5% ke 6%, masukkan angka 5 dan 6 tanpa tanda persen. Selisihnya 1 poin persentase. Perubahan relatifnya +20% karena selisih 1 poin itu adalah seperlima dari persentase awal.
 
 Gunakan perubahan persentase untuk perbandingan relatif seperti harga, jumlah pengunjung, atau hasil pengukuran. Gunakan selisih beserta tandanya untuk menyatakan berapa satuan nilainya naik atau turun.

@@ -2,6 +2,7 @@
   "starting": "Nilai asal",
   "ending": "Nilai akhir",
   "swap": "Tukar nilai",
+  "toggleSign": "Tukar tanda bagi {field}",
   "result": "Perubahan peratusan",
   "difference": "Beza nilai",
   "increase": "Kenaikan",

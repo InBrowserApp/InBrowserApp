@@ -14,6 +14,6 @@ Przy zerowej wartości początkowej zmiana procentowa jest nieokreślona, także
 
 ## Jak porównywać procenty i punkty procentowe
 
-Gdy obie podane wartości są procentami, różnicę między nimi wyraża się w punktach procentowych. Przejście z 5% do 6% oznacza wzrost o 1 punkt procentowy. Względna zmiana to +20%, ponieważ różnica jednego punktu stanowi jedną piątą wartości początkowej.
+Gdy obie podane wartości są procentami, różnicę między nimi wyraża się w punktach procentowych. Aby obliczyć zmianę z 5% do 6%, wpisz 5 i 6 bez znaków procentu. Różnica wynosi 1 punkt procentowy. Względna zmiana to +20%, ponieważ różnica jednego punktu stanowi jedną piątą wartości początkowej.
 
 Użyj zmiany procentowej, aby porównać względne zmiany cen, liczby odwiedzających lub wyników pomiarów. Różnica ze znakiem wskazuje, o ile jednostek zmieniła się wartość.

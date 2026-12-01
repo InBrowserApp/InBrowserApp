@@ -2,6 +2,7 @@
   "starting": "Wartość początkowa",
   "ending": "Wartość końcowa",
   "swap": "Zamień wartości",
+  "toggleSign": "Zmień znak w polu „{field}”",
   "result": "Zmiana procentowa",
   "difference": "Różnica wartości",
   "increase": "Wzrost",

@@ -14,6 +14,6 @@ Quando o valor inicial é zero, a porcentagem é indefinida, mesmo se os dois va
 
 ## Comparar porcentagens e pontos percentuais
 
-Quando os valores informados já são porcentagens, a diferença entre eles é medida em pontos percentuais. Passar de 5% para 6% acrescenta 1 ponto percentual. A variação percentual relativa é de +20%, pois esse ponto equivale a um quinto da taxa inicial.
+Quando os valores informados já são porcentagens, a diferença entre eles é medida em pontos percentuais. Para passar de 5% para 6%, informe 5 e 6 sem o sinal de porcentagem. A diferença é de 1 ponto percentual. A variação percentual relativa é de +20%, pois esse ponto equivale a um quinto da taxa inicial.
 
 Use a variação percentual para comparar preços, números de visitantes ou medidas em termos relativos. Use a diferença com sinal para indicar quantas unidades o valor ganhou ou perdeu.

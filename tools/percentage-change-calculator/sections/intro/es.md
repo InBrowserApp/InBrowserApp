@@ -14,6 +14,6 @@ Si el valor inicial es cero, el porcentaje queda indefinido, incluso cuando ambo
 
 ## Comparar porcentajes y puntos porcentuales
 
-Cuando los valores introducidos ya son porcentajes, la diferencia se mide en puntos porcentuales. Pasar del 5 % al 6 % supone un aumento de 1 punto porcentual. La variación porcentual relativa es del +20 %, porque ese punto representa una quinta parte del porcentaje inicial.
+Cuando los valores introducidos ya son porcentajes, la diferencia se mide en puntos porcentuales. Para pasar del 5 % al 6 %, introduce 5 y 6 sin el signo de porcentaje. La diferencia es de 1 punto porcentual. La variación porcentual relativa es del +20 %, porque ese punto representa una quinta parte del porcentaje inicial.
 
 Usa la variación porcentual para comparaciones relativas de precios, visitas o mediciones. Usa la diferencia con signo para indicar en cuántas unidades cambió el valor.

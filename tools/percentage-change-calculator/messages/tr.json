@@ -2,6 +2,7 @@
   "starting": "Başlangıç değeri",
   "ending": "Son değer",
   "swap": "Değerlerin yerini değiştir",
+  "toggleSign": "{field} için işareti değiştir",
   "result": "Yüzde değişim",
   "difference": "Değer farkı",
   "increase": "Artış",

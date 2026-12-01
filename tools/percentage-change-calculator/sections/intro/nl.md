@@ -14,6 +14,6 @@ Bij een beginwaarde van nul is de procentuele verandering niet gedefinieerd, ook
 
 ## Percentages en procentpunten onderscheiden
 
-Als de ingevoerde waarden zelf percentages zijn, druk je hun verschil uit in procentpunten. Van 5% naar 6% is een stijging van 1 procentpunt. De relatieve procentuele verandering is +20%, omdat het verschil van 1 procentpunt een vijfde van het oorspronkelijke percentage is.
+Als de ingevoerde waarden zelf percentages zijn, druk je hun verschil uit in procentpunten. Voor een stijging van 5% naar 6% vul je 5 en 6 in zonder procenttekens. Het verschil is 1 procentpunt. De relatieve procentuele verandering is +20%, omdat het verschil van 1 procentpunt een vijfde van het oorspronkelijke percentage is.
 
 Gebruik de procentuele verandering voor relatieve vergelijkingen van bijvoorbeeld prijzen, bezoekersaantallen of metingen. Het verschil met plus- of minteken geeft aan met hoeveel eenheden de waarde is veranderd.

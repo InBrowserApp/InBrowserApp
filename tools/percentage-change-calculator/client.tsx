@@ -18,13 +18,14 @@ function formatChange(
   value: Decimal,
   style: "decimal" | "percent"
 ) {
-  const scaled = style === "percent" ? value.times(100) : value
+  const isPercent = style === "percent"
+  const scaled = isPercent ? value.times(100) : value
   const magnitude = scaled.abs()
   if (!Number.isFinite(scaled.toNumber())) {
     return (
       (value.gt(0) ? "+" : "") +
       scaled.toExponential(5) +
-      (style === "percent" ? "%" : "")
+      (isPercent ? "%" : "")
     )
   }
 
@@ -39,7 +40,7 @@ function formatChange(
     ...options,
   })
   // Pass a decimal string so that Intl does not round through binary floating point.
-  return (format.format as (value: string) => string)(value.toString())
+  return (format.format as (value: string | number) => string)(value.toString())
 }
 
 export default function PercentageChangeCalculator({
@@ -54,8 +55,13 @@ export default function PercentageChangeCalculator({
     const format = new Intl.NumberFormat(lang, { useGrouping: false })
     return { starting: format.format(100), ending: format.format(125) }
   })
-  const parse = (input: string) =>
-    parseDecimalText(input.replaceAll("−", "-"), lang)
+  const parse = (input: string) => {
+    const normalized = input.replaceAll("−", "-")
+    const signOnly = /^[\s\p{Bidi_Control}]*[+-][\s\p{Bidi_Control}]*$/u.test(
+      normalized
+    )
+    return parseDecimalText(signOnly ? "" : normalized, lang)
+  }
   const starting = parse(inputs.starting)
   const ending = parse(inputs.ending)
   const result =
@@ -66,9 +72,9 @@ export default function PercentageChangeCalculator({
     ? formatChange(lang, result.ratio, "percent")
     : null
   const fields = [
-    { key: "starting" as const, error: starting.kind === "invalid" },
-    { key: "ending" as const, error: ending.kind === "invalid" },
-  ]
+    { key: "starting", error: starting.kind === "invalid" },
+    { key: "ending", error: ending.kind === "invalid" },
+  ] as const
 
   return (
     <div className="grid items-start gap-5 lg:grid-cols-2">
@@ -83,19 +89,43 @@ export default function PercentageChangeCalculator({
               >
                 <Label htmlFor={fieldId}>{messages[key]}</Label>
                 <div className="grid gap-2">
-                  <Input
-                    id={fieldId}
-                    className="h-11"
-                    dir="ltr"
-                    inputMode="decimal"
-                    value={inputs[key]}
-                    aria-invalid={error ? true : undefined}
-                    aria-describedby={error ? fieldId + "-error" : undefined}
-                    onChange={(event) => {
-                      const value = event.currentTarget.value
-                      setInputs((previous) => ({ ...previous, [key]: value }))
-                    }}
-                  />
+                  <div className="flex gap-2">
+                    <Input
+                      id={fieldId}
+                      className="h-11"
+                      dir="ltr"
+                      inputMode="decimal"
+                      value={inputs[key]}
+                      aria-invalid={error ? true : undefined}
+                      aria-describedby={error ? fieldId + "-error" : undefined}
+                      onChange={(event) => {
+                        const value = event.currentTarget.value
+                        setInputs((previous) => ({ ...previous, [key]: value }))
+                      }}
+                    />
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="icon"
+                      className="hidden size-11 text-lg pointer-coarse:inline-flex"
+                      aria-label={messages.toggleSign.replace(
+                        "{field}",
+                        messages[key]
+                      )}
+                      onClick={() =>
+                        setInputs((previous) => ({
+                          ...previous,
+                          [key]: previous[key].replace(
+                            /^([\s\p{Bidi_Control}]*)([+−-]?)/u,
+                            (_match, prefix: string, sign: string) =>
+                              prefix + (sign === "-" || sign === "−" ? "" : "-")
+                          ),
+                        }))
+                      }
+                    >
+                      <span aria-hidden="true">±</span>
+                    </Button>
+                  </div>
                   {error && (
                     <p
                       id={fieldId + "-error"}
@@ -134,11 +164,9 @@ export default function PercentageChangeCalculator({
           </div>
           {result ? (
             <>
-              <div>
-                <span className="inline-block max-w-full rounded-full bg-muted px-2.5 py-1 text-sm font-medium [overflow-wrap:anywhere]">
-                  {messages[result.direction]}
-                </span>
-              </div>
+              <span className="max-w-full justify-self-start rounded-full bg-muted px-2.5 py-1 text-sm font-medium [overflow-wrap:anywhere]">
+                {messages[result.direction]}
+              </span>
               <dl className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t pt-3">
                 <dt className="text-sm text-muted-foreground">
                   {messages.difference}

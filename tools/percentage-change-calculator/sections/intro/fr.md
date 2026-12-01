@@ -14,6 +14,6 @@ Si la valeur initiale est nulle, le pourcentage est indéfini, même si les deux
 
 ## Comparer pourcentages et points de pourcentage
 
-Lorsque les valeurs saisies sont déjà des pourcentages, leur écart se mesure en points de pourcentage. Passer de 5 % à 6 % représente une hausse de 1 point de pourcentage. La variation relative est de +20 %, car cet écart d’un point représente un cinquième du taux initial.
+Lorsque les valeurs saisies sont déjà des pourcentages, leur écart se mesure en points de pourcentage. Pour passer de 5 % à 6 %, saisissez 5 et 6 sans le symbole de pourcentage. L’écart est de 1 point de pourcentage. La variation relative est de +20 %, car cet écart d’un point représente un cinquième du taux initial.
 
 Utilisez la variation en pourcentage pour comparer des prix, des nombres de visiteurs ou des mesures sur une base relative. Utilisez l’écart signé pour indiquer de combien d’unités la valeur a changé.

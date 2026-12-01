@@ -13,5 +13,6 @@
   "emptyResult": "変化を見るには両方の値を入力してください。",
   "copyPercentage": "増減率をコピー",
   "copied": "コピーしました",
-  "copyFailed": "コピーできませんでした"
+  "copyFailed": "コピーできませんでした",
+  "toggleSign": "{field}の符号を変更"
 }

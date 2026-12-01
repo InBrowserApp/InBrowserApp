@@ -14,6 +14,6 @@ Khi giá trị ban đầu bằng 0, phần trăm thay đổi không xác định
 
 ## Phân biệt phần trăm và điểm phần trăm
 
-Khi cả hai giá trị nhập đều là tỷ lệ phần trăm, chênh lệch được tính bằng điểm phần trăm. Từ 5% lên 6% là tăng 1 điểm phần trăm. Mức thay đổi tương đối là +20% vì chênh lệch 1 điểm bằng một phần năm tỷ lệ ban đầu.
+Khi cả hai giá trị nhập đều là tỷ lệ phần trăm, chênh lệch được tính bằng điểm phần trăm. Để tính mức tăng từ 5% lên 6%, nhập 5 và 6, bỏ ký hiệu %. Chênh lệch là 1 điểm phần trăm. Mức thay đổi tương đối là +20% vì chênh lệch 1 điểm bằng một phần năm tỷ lệ ban đầu.
 
 Dùng mức thay đổi theo phần trăm để so sánh tương đối giá cả, lượt truy cập hoặc số đo. Dùng chênh lệch có dấu để cho biết giá trị tăng hoặc giảm bao nhiêu đơn vị.

@@ -2,6 +2,7 @@
   "starting": "Valeur initiale",
   "ending": "Valeur finale",
   "swap": "Intervertir les valeurs",
+  "toggleSign": "Changer le signe de « {field} »",
   "result": "Variation en pourcentage",
   "difference": "Écart signé",
   "increase": "Hausse",
