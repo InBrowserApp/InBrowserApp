@@ -1,5 +1,6 @@
 import { useId, useRef, useState } from "react"
 
+import { ToolOpenTextFile } from "@workspace/ui/components/tool/tool-open-text-file"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent, CardHeader } from "@workspace/ui/components/ui/card"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
@@ -10,21 +11,24 @@ import {
   LoaderCircle,
   Trash2,
   TriangleAlert,
-  Upload,
 } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 
-type YamlValidationIssue = {
+type TextValidationIssue = {
   message: string
   path?: string
-  location: { offset: number; line: number; column: number }
+  detail?: string
+  location: { offset: number; endOffset?: number; line: number; column: number }
   language?: "en"
   warning?: boolean
 }
 
-type YamlValidationWorkspaceProps = {
+type TextValidationWorkspaceProps = {
   example: string
-  check: (source: string) => Promise<YamlValidationIssue[]>
+  fileAccept?: string
+  editorClassName?: string
+  severityLabels?: { error: string; warning: string }
+  check: (source: string) => Promise<TextValidationIssue[]>
   messages: {
     inputLabel: string
     placeholder: string
@@ -42,17 +46,19 @@ type YamlValidationWorkspaceProps = {
   }
 }
 
-function YamlValidationWorkspace({
+function TextValidationWorkspace({
   example,
+  fileAccept,
+  editorClassName,
+  severityLabels,
   check,
   messages,
-}: YamlValidationWorkspaceProps) {
+}: TextValidationWorkspaceProps) {
   const id = useId()
   const editor = useRef<HTMLTextAreaElement>(null)
-  const filePicker = useRef<HTMLInputElement>(null)
   const revision = useRef(0)
   const [source, setSource] = useState("")
-  const [issues, setIssues] = useState<YamlValidationIssue[]>()
+  const [issues, setIssues] = useState<TextValidationIssue[]>()
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState("")
   const invalid = issues && issues.length > 0
@@ -96,11 +102,18 @@ function YamlValidationWorkspace({
     }
   }
 
-  function goToIssue(offset: number, line: number) {
+  function goToIssue({
+    offset,
+    endOffset,
+    line,
+  }: TextValidationIssue["location"]) {
     const input = editor.current!
     input.focus()
-    const end = input.value.indexOf("\n", offset)
-    input.setSelectionRange(offset, end < 0 ? input.value.length : end)
+    const lineEnd = input.value.indexOf("\n", offset)
+    input.setSelectionRange(
+      offset,
+      endOffset ?? (lineEnd < 0 ? input.value.length : lineEnd)
+    )
     input.scrollTop =
       (line - 1) * parseFloat(getComputedStyle(input).lineHeight)
   }
@@ -113,15 +126,12 @@ function YamlValidationWorkspace({
             {messages.inputLabel}
           </label>
           <div className="flex flex-wrap gap-1">
-            <Button
-              type="button"
-              variant="outline"
+            <ToolOpenTextFile
+              accept={fileAccept ?? ""}
+              label={messages.openFile}
               size="sm"
-              onClick={() => filePicker.current?.click()}
-            >
-              <Upload aria-hidden="true" />
-              {messages.openFile}
-            </Button>
+              onFile={(file) => void openFile(file)}
+            />
             <Button
               type="button"
               variant="ghost"
@@ -134,17 +144,6 @@ function YamlValidationWorkspace({
           </div>
         </CardHeader>
         <CardContent className="grid gap-3">
-          <input
-            ref={filePicker}
-            hidden
-            type="file"
-            accept=".yaml,.yml"
-            onChange={(event) => {
-              const file = event.currentTarget.files?.[0]
-              event.currentTarget.value = ""
-              if (file) void openFile(file)
-            }}
-          />
           <Textarea
             id={id}
             ref={editor}
@@ -153,7 +152,10 @@ function YamlValidationWorkspace({
             spellCheck={false}
             autoCapitalize="off"
             autoComplete="off"
-            className="[field-sizing:fixed] h-72 min-w-0 resize-y overflow-auto font-mono leading-6"
+            className={cn(
+              "[field-sizing:fixed] h-72 min-w-0 resize-y overflow-auto font-mono leading-6",
+              editorClassName
+            )}
             value={source}
             placeholder={messages.placeholder}
             onChange={(event) => replaceSource(event.currentTarget.value)}
@@ -226,40 +228,65 @@ function YamlValidationWorkspace({
           </p>
           {invalid && (
             <ol className="grid max-h-80 gap-2 overflow-y-auto">
-              {issues.map(({ path, message, language, location }) => (
-                <li key={JSON.stringify([location.offset, path, message])}>
-                  <button
-                    type="button"
-                    className="grid w-full gap-1 rounded-md border bg-muted/30 p-3 text-start text-sm hover:bg-muted focus-visible:outline-2 focus-visible:outline-ring"
-                    onClick={() => goToIssue(location.offset, location.line)}
-                  >
-                    <span className="text-xs text-muted-foreground">
-                      {messages.location
-                        .replace("{line}", String(location.line))
-                        .replace("{column}", String(location.column))}
-                    </span>
-                    {path ? (
-                      <code
-                        dir="ltr"
-                        className="w-fit max-w-full font-medium break-all"
-                      >
-                        {path}
-                      </code>
-                    ) : null}
-                    {language === "en" ? (
-                      <bdi
-                        dir="ltr"
-                        lang={language}
-                        className="block min-w-0 text-left wrap-anywhere"
-                      >
-                        {message}
-                      </bdi>
-                    ) : (
-                      <span className="min-w-0 wrap-anywhere">{message}</span>
-                    )}
-                  </button>
-                </li>
-              ))}
+              {issues.map(
+                ({ path, message, detail, language, location, warning }) => (
+                  <li key={JSON.stringify([location.offset, path, message])}>
+                    <button
+                      type="button"
+                      className="grid w-full gap-1 rounded-md border bg-muted/30 p-3 text-start text-sm hover:bg-muted focus-visible:outline-2 focus-visible:outline-ring"
+                      onClick={() => goToIssue(location)}
+                    >
+                      <span className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-xs text-muted-foreground">
+                        {severityLabels && (
+                          <span
+                            className={cn(
+                              "font-medium",
+                              warning
+                                ? "text-amber-700 dark:text-amber-400"
+                                : "text-destructive"
+                            )}
+                          >
+                            {warning
+                              ? severityLabels.warning
+                              : severityLabels.error}
+                          </span>
+                        )}
+                        {messages.location
+                          .replace("{line}", String(location.line))
+                          .replace("{column}", String(location.column))}
+                      </span>
+                      {path ? (
+                        <code
+                          dir="ltr"
+                          className="w-fit max-w-full font-medium break-all"
+                        >
+                          {path}
+                        </code>
+                      ) : null}
+                      {language === "en" ? (
+                        <bdi
+                          dir="ltr"
+                          lang={language}
+                          className="block min-w-0 text-left wrap-anywhere"
+                        >
+                          {message}
+                        </bdi>
+                      ) : (
+                        <span className="min-w-0 wrap-anywhere">{message}</span>
+                      )}
+                      {detail && (
+                        <bdi
+                          dir="ltr"
+                          lang="en"
+                          className="block min-w-0 text-left text-xs wrap-anywhere text-muted-foreground"
+                        >
+                          {detail}
+                        </bdi>
+                      )}
+                    </button>
+                  </li>
+                )
+              )}
             </ol>
           )}
         </CardContent>
@@ -268,5 +295,4 @@ function YamlValidationWorkspace({
   )
 }
 
-export { YamlValidationWorkspace }
-export type { YamlValidationIssue }
+export { TextValidationWorkspace }

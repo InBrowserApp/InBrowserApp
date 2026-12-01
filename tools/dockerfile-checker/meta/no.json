@@ -1,0 +1,4 @@
+{
+  "name": "Dockerfile-sjekk",
+  "description": "Sjekk Dockerfile-syntaks og vanlige feil i nettleseren. Finn manglende instruksjoner, ugyldige argumenter og like navn på byggefaser, med linje- og kolonnenummer."
+}

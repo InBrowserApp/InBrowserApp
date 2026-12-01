@@ -1,0 +1,4 @@
+{
+  "name": "Sprawdzanie plików Dockerfile",
+  "description": "Sprawdź składnię Dockerfile i typowe problemy w przeglądarce. Znajdź brakujące instrukcje, nieprawidłowe argumenty i powtarzające się nazwy etapów budowania wraz z numerami wierszy i kolumn."
+}

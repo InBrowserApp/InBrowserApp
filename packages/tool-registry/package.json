@@ -148,6 +148,7 @@
     "@tool/dnslink-generator-checker": "workspace:*",
     "@tool/docker-compose-validator": "workspace:*",
     "@tool/docker-run-to-compose-converter": "workspace:*",
+    "@tool/dockerfile-checker": "workspace:*",
     "@tool/docx-to-epub-converter": "workspace:*",
     "@tool/docx-to-markdown-converter": "workspace:*",
     "@tool/drum-machine": "workspace:*",

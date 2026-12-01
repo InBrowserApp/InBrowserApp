@@ -1,4 +1,4 @@
-import { YamlValidationWorkspace } from "@workspace/ui/components/tool/yaml-validation-workspace"
+import { TextValidationWorkspace } from "@workspace/ui/components/tool/text-validation-workspace"
 import { checkWorkflow } from "./engine/check-workflow"
 import type EnglishMessages from "./messages/en.json"
 
@@ -16,7 +16,8 @@ jobs:
 
 function WorkflowValidator({ messages }: { messages: typeof EnglishMessages }) {
   return (
-    <YamlValidationWorkspace
+    <TextValidationWorkspace
+      fileAccept=".yaml,.yml"
       example={example}
       check={async (source) =>
         (await checkWorkflow(source)).map((issue) => ({

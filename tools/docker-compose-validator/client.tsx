@@ -1,4 +1,4 @@
-import { YamlValidationWorkspace } from "@workspace/ui/components/tool/yaml-validation-workspace"
+import { TextValidationWorkspace } from "@workspace/ui/components/tool/text-validation-workspace"
 import type EnglishMessages from "./messages/en.json"
 
 const example = `services:
@@ -17,7 +17,8 @@ volumes:
 
 function ComposeValidator({ messages }: { messages: typeof EnglishMessages }) {
   return (
-    <YamlValidationWorkspace
+    <TextValidationWorkspace
+      fileAccept=".yaml,.yml"
       example={example}
       messages={messages}
       check={async (source) => {

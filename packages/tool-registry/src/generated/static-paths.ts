@@ -12974,6 +12974,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dockerfile-checker",
+    language: "ar",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "de",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "en",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "es",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "fr",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "he",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "hi",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "id",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "it",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "ja",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "ko",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "ms",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "nl",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "no",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "pl",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "pt",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "ru",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "sv",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "th",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "tr",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "vi",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "dockerfile-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "docx-to-epub-converter",
     language: "ar",
   },

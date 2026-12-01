@@ -1,0 +1,4 @@
+{
+  "name": "Dockerfile 检查器",
+  "description": "在浏览器中检查 Dockerfile 语法和常见问题，定位缺失指令、无效参数和重复的构建阶段，并查看行号和列号。"
+}

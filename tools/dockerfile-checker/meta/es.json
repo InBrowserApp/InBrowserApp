@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de Dockerfile",
+  "description": "Comprueba la sintaxis de Dockerfile y detecta problemas comunes en tu navegador. Identifica instrucciones que faltan, argumentos no válidos y etapas de compilación duplicadas, con su línea y columna."
+}

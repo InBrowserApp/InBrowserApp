@@ -1,0 +1,4 @@
+{
+  "name": "Pemeriksa Dockerfile",
+  "description": "Periksa sintaks Dockerfile dan masalah umum di browser. Temukan instruksi yang hilang, argumen yang tidak valid, dan tahap build duplikat beserta nomor baris dan kolomnya."
+}
