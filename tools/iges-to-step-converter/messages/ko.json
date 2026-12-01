@@ -1,0 +1,12 @@
+{
+  "chooseFile": "IGES 파일 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 IGS나 IGES 모델을 놓으세요",
+  "privacy": "CAD 파일은 이 기기에 보관됩니다.",
+  "example": "IGES 예제 사용하기",
+  "working": "IGES를 STEP으로 변환하는 중…",
+  "failed": "이 파일을 변환할 수 없습니다. 전송 가능한 CAD 형상이 포함된 IGS 또는 IGES 모델을 사용해 보세요.",
+  "ready": "STEP 준비됨",
+  "download": "STEP 다운로드",
+  "units": "STEP 파일은 밀리미터를 사용합니다."
+}

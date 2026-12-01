@@ -23462,6 +23462,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "iges-to-step-converter",
+    language: "ar",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "de",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "en",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "es",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "fr",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "he",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "hi",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "id",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "it",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "ja",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "ko",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "ms",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "nl",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "no",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "pl",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "pt",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "ru",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "sv",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "th",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "tr",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "vi",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "iges-to-step-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "iges-viewer",
     language: "ar",
   },

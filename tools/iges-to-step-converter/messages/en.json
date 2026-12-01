@@ -1,0 +1,12 @@
+{
+  "chooseFile": "Choose IGES file",
+  "changeFile": "Change file",
+  "dropHint": "or drop an IGS or IGES model here",
+  "privacy": "Your CAD file stays on this device.",
+  "example": "Try an IGES sample",
+  "working": "Converting IGES to STEP…",
+  "failed": "Could not convert this file. Try an IGS or IGES model with transferable CAD geometry.",
+  "ready": "STEP ready",
+  "download": "Download STEP",
+  "units": "The STEP file uses millimeters."
+}

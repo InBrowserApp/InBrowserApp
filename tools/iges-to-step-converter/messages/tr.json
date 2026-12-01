@@ -1,0 +1,12 @@
+{
+  "chooseFile": "IGES dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya IGS ya da IGES modelini buraya bırakın",
+  "privacy": "CAD dosyanız cihazınızda kalır.",
+  "example": "IGES örneğini dene",
+  "working": "IGES, STEP’e dönüştürülüyor…",
+  "failed": "Bu dosya dönüştürülemedi. Aktarılabilir CAD geometrisi içeren bir IGS veya IGES modeli deneyin.",
+  "ready": "STEP dosyası hazır",
+  "download": "STEP indir",
+  "units": "STEP dosyasında uzunluk birimi milimetredir."
+}

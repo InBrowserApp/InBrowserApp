@@ -1,0 +1,12 @@
+{
+  "chooseFile": "Wybierz plik IGES",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj model IGS lub IGES",
+  "privacy": "Plik CAD pozostaje na Twoim urządzeniu.",
+  "example": "Wypróbuj przykład IGES",
+  "working": "Konwertowanie IGES na STEP…",
+  "failed": "Nie udało się przekonwertować pliku. Spróbuj użyć modelu IGS lub IGES z geometrią CAD, którą można przenieść.",
+  "ready": "Plik STEP jest gotowy",
+  "download": "Pobierz STEP",
+  "units": "W pliku STEP wymiary są podane w milimetrach."
+}

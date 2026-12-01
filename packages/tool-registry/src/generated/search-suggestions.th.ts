@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "โปรแกรมแปลง IGES เป็น STEP",
+    slug: "iges-to-step-converter",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมดู IGES",
     slug: "iges-viewer",
   },

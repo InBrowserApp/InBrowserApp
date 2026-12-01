@@ -1,0 +1,12 @@
+{
+  "chooseFile": "选择 IGES 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将 IGS 或 IGES 模型拖放到此处",
+  "privacy": "CAD 文件始终保留在此设备上。",
+  "example": "试用 IGES 示例",
+  "working": "正在将 IGES 转换为 STEP…",
+  "failed": "无法转换此文件。请尝试包含可传输 CAD 几何图形的 IGS 或 IGES 模型。",
+  "ready": "STEP 已就绪",
+  "download": "下载 STEP",
+  "units": "STEP 文件使用毫米。"
+}

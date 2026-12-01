@@ -1,0 +1,4 @@
+{
+  "name": "IGES 转 STEP 转换器",
+  "description": "在浏览器中将 IGES 或 IGS 模型转换为 STEP。传输 CAD 曲线、曲面和实体，同时保持模型的实际尺寸。"
+}

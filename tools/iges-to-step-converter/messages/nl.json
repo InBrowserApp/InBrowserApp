@@ -1,0 +1,12 @@
+{
+  "chooseFile": "IGES-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een IGS- of IGES-model hierheen",
+  "privacy": "Je CAD-bestand blijft op dit apparaat.",
+  "example": "IGES-voorbeeld proberen",
+  "working": "Wordt geconverteerd van IGES naar STEP…",
+  "failed": "Dit bestand kon niet worden geconverteerd. Probeer een IGS- of IGES-model met CAD-geometrie die kan worden overgezet.",
+  "ready": "STEP-bestand klaar",
+  "download": "STEP downloaden",
+  "units": "Het STEP-bestand gebruikt millimeters."
+}

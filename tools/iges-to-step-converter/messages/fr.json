@@ -1,0 +1,12 @@
+{
+  "chooseFile": "Choisir un fichier IGES",
+  "changeFile": "Changer de fichier",
+  "dropHint": "ou déposez un modèle IGS ou IGES ici",
+  "privacy": "Votre fichier CAO reste sur votre appareil.",
+  "example": "Essayer un exemple IGES",
+  "working": "Conversion d’IGES en STEP…",
+  "failed": "Impossible de convertir ce fichier. Essayez un modèle IGS ou IGES contenant de la géométrie CAO compatible avec la conversion.",
+  "ready": "STEP prêt",
+  "download": "Télécharger le STEP",
+  "units": "Le fichier STEP utilise les millimètres."
+}

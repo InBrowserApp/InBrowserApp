@@ -1,0 +1,12 @@
+{
+  "chooseFile": "Pilih file IGES",
+  "changeFile": "Ganti file",
+  "dropHint": "atau letakkan model IGS atau IGES di sini",
+  "privacy": "File CAD tetap di perangkat Anda.",
+  "example": "Coba contoh IGES",
+  "working": "Mengonversi IGES ke STEP…",
+  "failed": "File ini tidak dapat dikonversi. Coba model IGS atau IGES dengan geometri CAD yang dapat ditransfer.",
+  "ready": "STEP siap diunduh",
+  "download": "Unduh STEP",
+  "units": "File STEP menggunakan milimeter."
+}

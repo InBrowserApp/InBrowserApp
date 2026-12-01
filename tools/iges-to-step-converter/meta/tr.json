@@ -1,0 +1,4 @@
+{
+  "name": "IGES’ten STEP’e Dönüştürücü",
+  "description": "IGES veya IGS modelini tarayıcınızda STEP’e dönüştürün. Modelin fiziksel boyutlarını koruyarak CAD eğrilerini, yüzeylerini ve katı gövdelerini aktarın."
+}

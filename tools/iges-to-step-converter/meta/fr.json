@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur IGES en STEP",
+  "description": "Convertissez un modèle IGES ou IGS en STEP dans votre navigateur. Transférez les courbes, les surfaces et les solides CAO en conservant les dimensions réelles du modèle."
+}
