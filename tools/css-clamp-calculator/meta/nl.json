@@ -1,0 +1,4 @@
+{
+  "name": "Calculator voor CSS clamp()",
+  "description": "Genereer een CSS clamp()-waarde voor vloeiend schalende typografie en tussenruimtes. Stel twee viewportbreedtes en bijbehorende groottes in, bekijk hoe de grootte verandert en kopieer de expressie in px of rem."
+}

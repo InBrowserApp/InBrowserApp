@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för CSS clamp()",
+  "description": "Skapa ett CSS-värde med clamp() för flytande typografi och mellanrum. Ange två visningsbredder och motsvarande storlekar, förhandsgranska skalningen och kopiera uttrycket i px eller rem."
+}

@@ -1,0 +1,23 @@
+{
+  "settings": "Boyut ayarları",
+  "start": "Başlangıç",
+  "end": "Bitiş",
+  "viewport": "Görünüm alanı genişliği (px)",
+  "size": "Boyut (px)",
+  "outputUnit": "Çıktı birimi",
+  "rootFont": "Kök öğenin yazı boyutu (px)",
+  "rootHelp": "px değerlerini rem birimine dönüştürmek için kullanılır.",
+  "preview": "Canlı önizleme",
+  "sample": "Akışkan tipografi",
+  "previewViewport": "Önizleme genişliği (px)",
+  "previewSlider": "Önizleme genişliğini ayarla",
+  "computedSize": "Hesaplanan boyut",
+  "code": "CSS ifadesi",
+  "copy": "clamp() ifadesini kopyala",
+  "copied": "Kopyalandı",
+  "widthError": "Sıfır veya daha büyük iki görünüm alanı genişliği girin. Bitiş genişliği başlangıç genişliğinden büyük olmalı.",
+  "sizeError": "Her genişlik için sıfır veya daha büyük bir boyut girin.",
+  "rootError": "Kök öğe için sıfırdan büyük bir yazı boyutu girin.",
+  "rangeError": "Hesabın geçerli aralıkta kalması için daha küçük değerler kullanın.",
+  "empty": "CSS ifadesi oluşturmak için geçerli boyutlar ve genişlikler girin."
+}

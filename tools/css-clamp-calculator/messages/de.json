@@ -1,0 +1,23 @@
+{
+  "settings": "Größeneinstellungen",
+  "start": "Start",
+  "end": "Ende",
+  "viewport": "Viewport-Breite (px)",
+  "size": "Größe (px)",
+  "outputUnit": "Ausgabeeinheit",
+  "rootFont": "Root-Schriftgröße (px)",
+  "rootHelp": "Dient zur Umrechnung von px in rem.",
+  "preview": "Live-Vorschau",
+  "sample": "Fluide Typografie",
+  "previewViewport": "Vorschaubreite (px)",
+  "previewSlider": "Vorschaubreite ändern",
+  "computedSize": "Berechnete Größe",
+  "code": "CSS-Ausdruck",
+  "copy": "clamp() kopieren",
+  "copied": "Kopiert",
+  "widthError": "Geben Sie zwei Viewport-Breiten ab null ein. Die Breite am Ende muss größer sein als am Start.",
+  "sizeError": "Geben Sie für jede Breite eine Größe ab null ein.",
+  "rootError": "Geben Sie eine Root-Schriftgröße größer als null ein.",
+  "rangeError": "Verwenden Sie kleinere Werte, damit die Berechnung im zulässigen Bereich bleibt.",
+  "empty": "Geben Sie gültige Größen und Breiten ein, um einen CSS-Ausdruck zu erzeugen."
+}

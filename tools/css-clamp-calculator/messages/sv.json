@@ -1,0 +1,23 @@
+{
+  "settings": "Storleksinställningar",
+  "start": "Start",
+  "end": "Slut",
+  "viewport": "Visningsbredd (px)",
+  "size": "Storlek (px)",
+  "outputUnit": "Enhet för resultatet",
+  "rootFont": "Rotelementets teckenstorlek (px)",
+  "rootHelp": "Används för att omvandla px till rem.",
+  "preview": "Förhandsvisning i realtid",
+  "sample": "Flytande typografi",
+  "previewViewport": "Förhandsvisningens bredd (px)",
+  "previewSlider": "Justera förhandsvisningens bredd",
+  "computedSize": "Beräknad storlek",
+  "code": "CSS-uttryck",
+  "copy": "Kopiera clamp()",
+  "copied": "Kopierat",
+  "widthError": "Ange två visningsbredder på noll eller mer. Slutbredden måste vara större än startbredden.",
+  "sizeError": "Ange en storlek på noll eller mer för varje bredd.",
+  "rootError": "Ange en teckenstorlek större än noll för rotelementet.",
+  "rangeError": "Använd mindre värden för att hålla beräkningen inom det tillåtna intervallet.",
+  "empty": "Ange giltiga storlekar och bredder för att skapa ett CSS-uttryck."
+}

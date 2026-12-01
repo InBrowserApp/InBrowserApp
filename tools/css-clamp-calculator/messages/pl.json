@@ -1,0 +1,23 @@
+{
+  "settings": "Ustawienia rozmiaru",
+  "start": "Początek",
+  "end": "Koniec",
+  "viewport": "Szerokość viewportu (px)",
+  "size": "Rozmiar (px)",
+  "outputUnit": "Jednostka wyniku",
+  "rootFont": "Rozmiar czcionki elementu głównego (px)",
+  "rootHelp": "Służy do przeliczania px na rem.",
+  "preview": "Podgląd na żywo",
+  "sample": "Płynna typografia",
+  "previewViewport": "Szerokość podglądu (px)",
+  "previewSlider": "Dostosuj szerokość podglądu",
+  "computedSize": "Obliczony rozmiar",
+  "code": "Wyrażenie CSS",
+  "copy": "Kopiuj clamp()",
+  "copied": "Skopiowano",
+  "widthError": "Podaj dwie szerokości viewportu o wartości co najmniej zero. Szerokość końcowa musi być większa od początkowej.",
+  "sizeError": "Dla każdej szerokości podaj rozmiar o wartości co najmniej zero.",
+  "rootError": "Podaj rozmiar czcionki elementu głównego większy od zera.",
+  "rangeError": "Użyj mniejszych wartości, aby wynik mieścił się w obsługiwanym zakresie.",
+  "empty": "Wprowadź prawidłowe rozmiary i szerokości, aby wygenerować wyrażenie CSS."
+}

@@ -1,0 +1,23 @@
+{
+  "settings": "크기 설정",
+  "start": "시작",
+  "end": "끝",
+  "viewport": "뷰포트 너비 (px)",
+  "size": "크기 (px)",
+  "outputUnit": "출력 단위",
+  "rootFont": "루트 글꼴 크기 (px)",
+  "rootHelp": "px를 rem으로 변환할 때 사용합니다.",
+  "preview": "실시간 미리보기",
+  "sample": "유동적인 타이포그래피",
+  "previewViewport": "미리보기 너비 (px)",
+  "previewSlider": "미리보기 너비 조절",
+  "computedSize": "계산된 크기",
+  "code": "CSS 표현식",
+  "copy": "clamp() 복사",
+  "copied": "복사됨",
+  "widthError": "0 이상의 뷰포트 너비 두 개를 입력하세요. 끝 너비는 시작 너비보다 커야 합니다.",
+  "sizeError": "각 너비에 대해 0 이상의 크기를 입력하세요.",
+  "rootError": "0보다 큰 루트 글꼴 크기를 입력하세요.",
+  "rangeError": "계산 결과가 허용 범위를 벗어나지 않도록 더 작은 값을 사용하세요.",
+  "empty": "유효한 크기와 너비를 입력하면 CSS 표현식이 생성됩니다."
+}

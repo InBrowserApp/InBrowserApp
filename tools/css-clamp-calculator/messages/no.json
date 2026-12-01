@@ -1,0 +1,23 @@
+{
+  "settings": "Størrelsesinnstillinger",
+  "start": "Start",
+  "end": "Slutt",
+  "viewport": "Bredde på visningsområdet (px)",
+  "size": "Størrelse (px)",
+  "outputUnit": "Enhet for resultatet",
+  "rootFont": "Skriftstørrelse for rotelementet (px)",
+  "rootHelp": "Brukes til å konvertere px til rem.",
+  "preview": "Direkte forhåndsvisning",
+  "sample": "Flytende typografi",
+  "previewViewport": "Bredde i forhåndsvisningen (px)",
+  "previewSlider": "Juster bredden i forhåndsvisningen",
+  "computedSize": "Beregnet størrelse",
+  "code": "CSS-uttrykk",
+  "copy": "Kopier clamp()",
+  "copied": "Kopiert",
+  "widthError": "Oppgi to bredder på null eller mer. Bredden ved sluttpunktet må være større enn ved startpunktet.",
+  "sizeError": "Oppgi en størrelse på null eller mer for hver bredde.",
+  "rootError": "Oppgi en skriftstørrelse større enn null for rotelementet.",
+  "rangeError": "Bruk mindre verdier slik at beregningen holder seg innenfor det gyldige området.",
+  "empty": "Oppgi gyldige størrelser og bredder for å lage et CSS-uttrykk."
+}

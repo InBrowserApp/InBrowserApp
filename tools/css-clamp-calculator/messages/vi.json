@@ -1,0 +1,23 @@
+{
+  "settings": "Cài đặt kích thước",
+  "start": "Điểm đầu",
+  "end": "Điểm cuối",
+  "viewport": "Chiều rộng khung nhìn (px)",
+  "size": "Kích thước (px)",
+  "outputUnit": "Đơn vị đầu ra",
+  "rootFont": "Cỡ chữ gốc (px)",
+  "rootHelp": "Dùng để đổi px sang rem.",
+  "preview": "Xem trước trực tiếp",
+  "sample": "Cỡ chữ co giãn",
+  "previewViewport": "Chiều rộng xem trước (px)",
+  "previewSlider": "Điều chỉnh chiều rộng xem trước",
+  "computedSize": "Kích thước tính được",
+  "code": "Biểu thức CSS",
+  "copy": "Sao chép clamp()",
+  "copied": "Đã sao chép",
+  "widthError": "Nhập hai chiều rộng khung nhìn lớn hơn hoặc bằng không. Chiều rộng cuối phải lớn hơn chiều rộng đầu.",
+  "sizeError": "Nhập kích thước lớn hơn hoặc bằng không cho mỗi chiều rộng.",
+  "rootError": "Nhập cỡ chữ gốc lớn hơn không.",
+  "rangeError": "Dùng giá trị nhỏ hơn để kết quả tính nằm trong phạm vi cho phép.",
+  "empty": "Nhập kích thước và chiều rộng hợp lệ để tạo biểu thức CSS."
+}

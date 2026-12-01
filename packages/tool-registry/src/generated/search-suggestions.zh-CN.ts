@@ -559,6 +559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS clamp() 计算器",
+    slug: "css-clamp-calculator",
+  },
+  {
+    category: "web",
     name: "CSS 渐变生成器",
     slug: "css-gradient-generator",
   },

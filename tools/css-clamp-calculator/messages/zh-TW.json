@@ -1,0 +1,23 @@
+{
+  "settings": "尺寸設定",
+  "start": "起點",
+  "end": "終點",
+  "viewport": "視窗寬度（px）",
+  "size": "尺寸（px）",
+  "outputUnit": "輸出單位",
+  "rootFont": "根元素字級（px）",
+  "rootHelp": "用於將 px 換算成 rem。",
+  "preview": "即時預覽",
+  "sample": "流動式字級",
+  "previewViewport": "預覽寬度（px）",
+  "previewSlider": "調整預覽寬度",
+  "computedSize": "計算後的尺寸",
+  "code": "CSS 運算式",
+  "copy": "複製 clamp()",
+  "copied": "已複製",
+  "widthError": "兩個視窗寬度都必須大於或等於 0，且終點寬度必須大於起點寬度。",
+  "sizeError": "請在每個寬度下輸入大於或等於 0 的尺寸。",
+  "rootError": "請輸入大於 0 的根元素字級。",
+  "rangeError": "請改用較小的數值，以免超出計算範圍。",
+  "empty": "輸入有效的尺寸與寬度，即可產生 CSS 運算式。"
+}

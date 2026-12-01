@@ -1,0 +1,23 @@
+{
+  "settings": "Réglages des tailles",
+  "start": "Début",
+  "end": "Fin",
+  "viewport": "Largeur d’affichage (px)",
+  "size": "Taille (px)",
+  "outputUnit": "Unité du résultat",
+  "rootFont": "Taille de police à la racine (px)",
+  "rootHelp": "Sert à convertir les px en rem.",
+  "preview": "Aperçu en direct",
+  "sample": "Typographie fluide",
+  "previewViewport": "Largeur de l’aperçu (px)",
+  "previewSlider": "Ajuster la largeur de l’aperçu",
+  "computedSize": "Taille calculée",
+  "code": "Expression CSS",
+  "copy": "Copier clamp()",
+  "copied": "Copié",
+  "widthError": "Saisissez deux largeurs d’affichage positives ou nulles. La largeur de fin doit dépasser celle de début.",
+  "sizeError": "Pour chaque largeur, saisissez une taille positive ou nulle.",
+  "rootError": "Saisissez une taille de police à la racine supérieure à zéro.",
+  "rangeError": "Utilisez des valeurs plus petites pour rester dans la plage de calcul.",
+  "empty": "Saisissez des tailles et des largeurs valides pour générer une expression CSS."
+}

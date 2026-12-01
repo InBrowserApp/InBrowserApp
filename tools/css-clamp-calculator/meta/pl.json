@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator CSS clamp()",
+  "description": "Wygeneruj wartość CSS clamp() dla płynnej typografii i odstępów. Ustaw dwie szerokości viewportu i odpowiadające im rozmiary, sprawdź podgląd i skopiuj wyrażenie w px lub rem."
+}

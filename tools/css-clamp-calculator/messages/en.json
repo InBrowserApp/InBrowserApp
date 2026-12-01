@@ -1,0 +1,23 @@
+{
+  "settings": "Sizing settings",
+  "start": "Start",
+  "end": "End",
+  "viewport": "Viewport width (px)",
+  "size": "Size (px)",
+  "outputUnit": "Output unit",
+  "rootFont": "Root font size (px)",
+  "rootHelp": "Used to convert px to rem.",
+  "preview": "Live preview",
+  "sample": "Fluid typography",
+  "previewViewport": "Preview width (px)",
+  "previewSlider": "Adjust preview width",
+  "computedSize": "Computed size",
+  "code": "CSS expression",
+  "copy": "Copy clamp()",
+  "copied": "Copied",
+  "widthError": "Enter two viewport widths of zero or more. The end width must be greater than the start width.",
+  "sizeError": "Enter a size of zero or more at each width.",
+  "rootError": "Enter a root font size greater than zero.",
+  "rangeError": "Use smaller values to keep the calculation within range.",
+  "empty": "Enter valid sizes and widths to generate a CSS expression."
+}
