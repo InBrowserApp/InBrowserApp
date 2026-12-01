@@ -56,6 +56,7 @@ function RotatingShiftScheduleGenerator({
   const number = new Intl.NumberFormat(lang, { useGrouping: false })
   const limit = new Intl.NumberFormat(lang).format(MAX_SCHEDULE_DAYS)
   const [dates, setDates] = useState({ startDate: "", endDate: "" })
+  const [badDates, setBadDates] = useState({ startDate: false, endDate: false })
   const [preset, setPreset] = useState<Preset | "custom">(defaultPreset)
   const [blocks, setBlocks] = useState(() =>
     makeDraft(defaultPreset, number.format)
@@ -77,16 +78,20 @@ function RotatingShiftScheduleGenerator({
   const startError =
     dates.startDate && !start ? messages.invalidDate : undefined
   let endError: string | undefined
-  if (dates.endDate && !end) endError = messages.invalidDate
+  if (badDates.endDate || (dates.endDate && !end))
+    endError = messages.invalidDate
   if (start && end && end < start) endError = messages.endBeforeStart
   if (dayCount > MAX_SCHEDULE_DAYS)
     endError = messages.rangeLimit.replace("{max}", limit)
 
-  const dayCounts = blocks.map((block) => validDayCount(block.days, lang))
-  const [firstBlock, ...laterBlocks] = blocks.flatMap((block, index) => {
-    const days = dayCounts[index]
-    return typeof days === "number" ? [{ shift: block.shift, days }] : []
-  })
+  const evaluatedBlocks = blocks.map((block) => ({
+    ...block,
+    dayCount: validDayCount(block.days, lang),
+  }))
+  const [firstBlock, ...laterBlocks] = evaluatedBlocks.flatMap(
+    ({ shift, dayCount }) =>
+      dayCount === null ? [] : [{ shift, days: dayCount }]
+  )
   const schedule =
     start &&
     dayCount > 0 &&
@@ -103,6 +108,12 @@ function RotatingShiftScheduleGenerator({
     nextId.current = draft.length
     setBlocks(draft)
     setPage(0)
+  }
+
+  function editRotation(nextBlocks: DraftBlock[]) {
+    setPreset("custom")
+    setPage(0)
+    setBlocks(nextBlocks)
   }
 
   return (
@@ -131,6 +142,10 @@ function RotatingShiftScheduleGenerator({
                     aria-describedby={error ? fieldId + "-error" : undefined}
                     onChange={(event) => {
                       setDates({ ...dates, [field]: event.currentTarget.value })
+                      setBadDates({
+                        ...badDates,
+                        [field]: event.currentTarget.validity.badInput,
+                      })
                       setPage(0)
                     }}
                   />
@@ -151,34 +166,29 @@ function RotatingShiftScheduleGenerator({
         <RotationEditor
           messages={messages}
           lang={lang}
-          blocks={blocks}
-          dayCounts={dayCounts}
+          blocks={evaluatedBlocks}
           activePreset={preset}
           formatNumber={number.format}
           daysError={messages.invalidDays.replace("{max}", limit)}
           onPreset={changePreset}
-          onUpdate={(id, change) => {
-            setPreset("custom")
-            setPage(0)
-            setBlocks(
+          onUpdate={(id, change) =>
+            editRotation(
               blocks.map((block) =>
                 block.id === id ? { ...block, ...change } : block
               )
             )
-          }}
+          }
           onAdd={() => {
-            setPreset("custom")
-            setPage(0)
-            setBlocks([
+            const id = nextId.current++
+            editRotation([
               ...blocks,
-              { id: nextId.current++, shift: "off", days: number.format(1) },
+              { id, shift: "off", days: number.format(1) },
             ])
+            return id
           }}
-          onRemove={(id) => {
-            setPreset("custom")
-            setPage(0)
-            setBlocks(blocks.filter((block) => block.id !== id))
-          }}
+          onRemove={(id) =>
+            editRotation(blocks.filter((block) => block.id !== id))
+          }
         />
       </div>
 

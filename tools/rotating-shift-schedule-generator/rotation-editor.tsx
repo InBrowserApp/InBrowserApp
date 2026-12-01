@@ -1,4 +1,4 @@
-import { useId } from "react"
+import { useId, useRef } from "react"
 
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -24,8 +24,7 @@ const selectClass =
 type EditorProps = {
   messages: Messages
   lang: string
-  blocks: DraftBlock[]
-  dayCounts: (number | null)[]
+  blocks: (DraftBlock & { dayCount: number | null })[]
   activePreset: Preset | "custom"
   formatNumber: (value: number) => string
   daysError: string
@@ -34,7 +33,7 @@ type EditorProps = {
     id: number,
     change: Partial<Pick<DraftBlock, "shift" | "days">>
   ) => void
-  onAdd: () => void
+  onAdd: () => number
   onRemove: (id: number) => void
 }
 
@@ -42,7 +41,6 @@ export function RotationEditor({
   messages,
   lang,
   blocks,
-  dayCounts,
   activePreset,
   formatNumber,
   daysError,
@@ -52,6 +50,7 @@ export function RotationEditor({
   onRemove,
 }: EditorProps) {
   const id = useId()
+  const shiftInputs = useRef(new Map<number, HTMLSelectElement>())
 
   return (
     <section className="grid gap-4 rounded-xl border bg-card p-4 sm:p-5">
@@ -95,7 +94,7 @@ export function RotationEditor({
         {blocks.map((block, index) => {
           const blockId = `${id}-${block.id}`
           const blockNumber = formatNumber(index + 1)
-          const invalid = block.days.trim() !== "" && dayCounts[index] === null
+          const invalid = block.days.trim() !== "" && block.dayCount === null
 
           return (
             <fieldset
@@ -107,6 +106,10 @@ export function RotationEditor({
                 <Label htmlFor={blockId + "-shift"}>{messages.shift}</Label>
                 <select
                   id={blockId + "-shift"}
+                  ref={(input) => {
+                    if (input) shiftInputs.current.set(block.id, input)
+                    else shiftInputs.current.delete(block.id)
+                  }}
                   value={block.shift}
                   className={selectClass}
                   onChange={(event) =>
@@ -147,7 +150,11 @@ export function RotationEditor({
                   "{number}",
                   blockNumber
                 )}
-                onClick={() => onRemove(block.id)}
+                onClick={() => {
+                  const neighbor = blocks[index + 1] ?? blocks[index - 1]
+                  onRemove(block.id)
+                  if (neighbor) shiftInputs.current.get(neighbor.id)?.focus()
+                }}
               >
                 <Trash2 aria-hidden="true" />
               </Button>
@@ -168,7 +175,10 @@ export function RotationEditor({
         type="button"
         variant="outline"
         className="justify-self-start"
-        onClick={onAdd}
+        onClick={() => {
+          const added = onAdd()
+          requestAnimationFrame(() => shiftInputs.current.get(added)?.focus())
+        }}
       >
         <Plus aria-hidden="true" />
         {messages.addBlock}

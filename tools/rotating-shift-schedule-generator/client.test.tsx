@@ -30,9 +30,10 @@ test("previews pages and exports the complete inclusive date range", async () =>
   fireEvent.click(screen.getByRole("button", { name: messages.next }))
   expect(screen.getByRole("status").textContent).toBe("15–18 of 18")
   expect(
-    screen.getByRole<HTMLButtonElement>("button", { name: messages.next })
-      .disabled
-  ).toBe(true)
+    screen
+      .getByRole("button", { name: messages.next })
+      .getAttribute("aria-disabled")
+  ).toBe("true")
   fireEvent.click(screen.getByRole("button", { name: messages.previous }))
   expect(screen.getByRole("status").textContent).toBe("1–14 of 18")
 

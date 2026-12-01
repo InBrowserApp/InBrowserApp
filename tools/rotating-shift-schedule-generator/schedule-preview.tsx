@@ -23,6 +23,8 @@ export function SchedulePreview({
 }) {
   const first = page * pageSize
   const visible = schedule.slice(first, first + pageSize)
+  const hasPrevious = page > 0
+  const hasNext = first + pageSize < schedule.length
   const date = new Intl.DateTimeFormat(lang, {
     calendar: "gregory",
     weekday: "short",
@@ -113,8 +115,11 @@ export function SchedulePreview({
                   type="button"
                   size="sm"
                   variant="outline"
-                  disabled={page === 0}
-                  onClick={() => onPage(page - 1)}
+                  aria-disabled={!hasPrevious}
+                  className="aria-disabled:opacity-50"
+                  onClick={() => {
+                    if (hasPrevious) onPage(page - 1)
+                  }}
                 >
                   <ChevronLeft aria-hidden="true" className="rtl:rotate-180" />
                   {messages.previous}
@@ -123,8 +128,11 @@ export function SchedulePreview({
                   type="button"
                   size="sm"
                   variant="outline"
-                  disabled={first + pageSize >= schedule.length}
-                  onClick={() => onPage(page + 1)}
+                  aria-disabled={!hasNext}
+                  className="aria-disabled:opacity-50"
+                  onClick={() => {
+                    if (hasNext) onPage(page + 1)
+                  }}
                 >
                   {messages.next}
                   <ChevronRight aria-hidden="true" className="rtl:rotate-180" />
