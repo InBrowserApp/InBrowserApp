@@ -744,6 +744,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Convertisseur DWG en PDF",
+    slug: "dwg-to-pdf-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Visionneuse DWG",
     slug: "dwg-viewer",
   },

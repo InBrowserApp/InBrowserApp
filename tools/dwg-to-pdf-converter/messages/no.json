@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Velg DWG-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "eller slipp en DWG-tegning her",
+  "privacy": "Tegningen blir på enheten din.",
+  "example": "Prøv et eksempel",
+  "reading": "Leser tegningen …",
+  "failed": "Kunne ikke åpne DWG-filen. Prøv en annen kopi, eller lagre tegningen som en ny DWG-fil i CAD-programmet.",
+  "empty": "Fant ingen synlig 2D-geometri i modellområdet.",
+  "preview": "Forhåndsvisning av tegningen på arket",
+  "paperSize": "Papirstørrelse",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Tegningen tilpasses ett ark.",
+  "download": "Last ned PDF",
+  "working": "Oppretter PDF …",
+  "saveFailed": "Kunne ikke opprette PDF-en. Prøv å laste ned på nytt."
+}

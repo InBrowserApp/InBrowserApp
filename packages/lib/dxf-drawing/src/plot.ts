@@ -1,6 +1,9 @@
 import { millimeters, pageLayout, prepareArtwork } from "@workspace/svg-pdf/svg"
 import type { PaperSize } from "@workspace/svg-pdf/svg"
-import type { exportSvg } from "@workspace/dxf-drawing/vector"
+import type { exportSvg } from "./vector"
+
+export { millimeters }
+export type { PaperSize }
 
 export type PlotDrawing = NonNullable<ReturnType<typeof exportSvg>>
 

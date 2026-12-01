@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Wybierz plik DWG",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj rysunek DWG",
+  "privacy": "Rysunek pozostaje na Twoim urządzeniu.",
+  "example": "Wypróbuj przykład",
+  "reading": "Odczytywanie rysunku…",
+  "failed": "Nie udało się otworzyć pliku DWG. Spróbuj użyć innej kopii lub zapisz rysunek jako nowy plik DWG w programie CAD.",
+  "empty": "Nie znaleziono widocznej geometrii 2D w obszarze modelu.",
+  "preview": "Podgląd rysunku na arkuszu",
+  "paperSize": "Format papieru",
+  "letter": "US Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Rysunek jest dopasowany do jednego arkusza.",
+  "download": "Pobierz PDF",
+  "working": "Tworzenie PDF…",
+  "saveFailed": "Nie udało się utworzyć pliku PDF. Spróbuj pobrać go ponownie."
+}

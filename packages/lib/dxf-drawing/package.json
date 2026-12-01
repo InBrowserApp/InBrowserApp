@@ -7,6 +7,7 @@
     "./encoding": "./src/encoding.ts",
     "./example": "./src/example.ts",
     "./fonts": "./src/fonts.ts",
+    "./plot": "./src/plot.ts",
     "./reader": "./src/reader.ts",
     "./vector": "./src/vector.ts",
     "./worker": "./src/worker.ts"

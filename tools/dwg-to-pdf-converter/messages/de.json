@@ -1,0 +1,18 @@
+{
+  "chooseFile": "DWG-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "oder eine DWG-Zeichnung hier ablegen",
+  "privacy": "Deine Zeichnung bleibt auf deinem Gerät.",
+  "example": "Beispiel ausprobieren",
+  "reading": "Zeichnung wird gelesen …",
+  "failed": "Die DWG-Datei ließ sich nicht öffnen. Versuche es mit einer anderen Kopie oder speichere die Zeichnung in deinem CAD-Programm als neue DWG-Datei.",
+  "empty": "Im Modellbereich wurde keine sichtbare 2D-Geometrie gefunden.",
+  "preview": "Druckvorschau der Zeichnung",
+  "paperSize": "Papierformat",
+  "letter": "US-Letter",
+  "dimensions": "{width} × {height} mm",
+  "fitPaper": "Die Zeichnung wird auf eine Seite eingepasst.",
+  "download": "PDF herunterladen",
+  "working": "PDF wird erstellt …",
+  "saveFailed": "Das PDF ließ sich nicht erstellen. Versuche den Download erneut."
+}
