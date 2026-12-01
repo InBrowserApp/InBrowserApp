@@ -1,0 +1,4 @@
+{
+  "name": "Transposition de partitions MusicXML",
+  "description": "Transposez une partition MusicXML ou MXL d’un nombre de demi-tons vers l’aigu ou le grave. L’outil transpose les notes, les armures et les symboles d’accord, puis vous permet de télécharger un fichier MusicXML modifiable."
+}

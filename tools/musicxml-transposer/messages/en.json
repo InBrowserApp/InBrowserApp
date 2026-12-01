@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Choose a score",
+  "changeFile": "Change score",
+  "dropHint": "or drop a MusicXML or MXL file here",
+  "privacy": "Your score stays on this device.",
+  "example": "Try an example score",
+  "semitones": "Transpose by (semitones)",
+  "hint": "Use a positive number to raise the pitch or a negative number to lower it.",
+  "download": "Download transposed MusicXML",
+  "processing": "Transposing score…",
+  "invalidScore": "This file could not be read as a MusicXML score. Try another .musicxml, .xml, or .mxl file.",
+  "unsupportedNotation": "The score uses tablature, chord diagrams, or nonstandard pitch notation. Use a notation editor to transpose it.",
+  "pitchOutOfRange": "Some notes would fall outside the MusicXML octave range. Try a smaller shift."
+}

@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Pilih partitur",
+  "changeFile": "Ganti partitur",
+  "dropHint": "atau letakkan berkas MusicXML atau MXL di sini",
+  "privacy": "Partitur Anda tetap berada di perangkat ini.",
+  "example": "Coba partitur contoh",
+  "semitones": "Transposisi sebanyak (semiton)",
+  "hint": "Gunakan angka positif untuk menaikkan nada atau angka negatif untuk menurunkannya.",
+  "download": "Unduh MusicXML hasil transposisi",
+  "processing": "Mentransposisi partitur…",
+  "invalidScore": "Berkas ini tidak dapat dibaca sebagai partitur MusicXML. Coba berkas .musicxml, .xml, atau .mxl lain.",
+  "unsupportedNotation": "Partitur menggunakan tabulatur, diagram akor, atau notasi tinggi nada nonstandar. Gunakan editor notasi untuk mentransposisikannya.",
+  "pitchOutOfRange": "Beberapa not akan berada di luar rentang oktaf MusicXML. Coba pergeseran yang lebih kecil."
+}

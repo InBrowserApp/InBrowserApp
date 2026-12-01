@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Scegli uno spartito",
+  "changeFile": "Cambia spartito",
+  "dropHint": "oppure trascina qui un file MusicXML o MXL",
+  "privacy": "Lo spartito rimane su questo dispositivo.",
+  "example": "Prova uno spartito di esempio",
+  "semitones": "Intervallo in semitoni",
+  "hint": "Usa un numero positivo per alzare le note o uno negativo per abbassarle.",
+  "download": "Scarica il MusicXML trasposto",
+  "processing": "Trasposizione dello spartito in corso…",
+  "invalidScore": "Impossibile leggere il file come spartito MusicXML. Prova con un altro file .musicxml, .xml o .mxl.",
+  "unsupportedNotation": "Lo spartito contiene tablature, diagrammi degli accordi o notazione delle altezze non convenzionale. Usa un programma di notazione musicale per trasporlo.",
+  "pitchOutOfRange": "Alcune note finirebbero fuori dall’intervallo di ottave previsto da MusicXML. Riduci il numero di semitoni."
+}

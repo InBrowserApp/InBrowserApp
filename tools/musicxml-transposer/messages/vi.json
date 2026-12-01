@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Chọn bản nhạc",
+  "changeFile": "Đổi bản nhạc",
+  "dropHint": "hoặc thả tệp MusicXML hay MXL vào đây",
+  "privacy": "Bản nhạc chỉ được xử lý trên thiết bị này.",
+  "example": "Thử bản nhạc mẫu",
+  "semitones": "Số nửa cung cần dịch",
+  "hint": "Nhập số dương để nâng cao độ hoặc số âm để hạ cao độ.",
+  "download": "Tải MusicXML đã chuyển giọng",
+  "processing": "Đang chuyển giọng bản nhạc…",
+  "invalidScore": "Không đọc được tệp này dưới dạng bản nhạc MusicXML. Hãy thử một tệp .musicxml, .xml hoặc .mxl khác.",
+  "unsupportedNotation": "Bản nhạc có tab guitar, sơ đồ thế bấm hợp âm hoặc ký hiệu cao độ không chuẩn. Hãy dùng trình biên tập bản nhạc để chuyển giọng.",
+  "pitchOutOfRange": "Một số nốt sẽ vượt phạm vi quãng tám của MusicXML. Hãy giảm số nửa cung cần dịch."
+}

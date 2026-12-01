@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Choisir une partition",
+  "changeFile": "Changer de partition",
+  "dropHint": "ou déposez ici un fichier MusicXML ou MXL",
+  "privacy": "Votre partition reste sur cet appareil.",
+  "example": "Essayer une partition d’exemple",
+  "semitones": "Transposition (en demi-tons)",
+  "hint": "Saisissez un nombre positif pour monter vers l’aigu ou négatif pour descendre vers le grave.",
+  "download": "Télécharger le MusicXML transposé",
+  "processing": "Transposition en cours…",
+  "invalidScore": "Impossible de lire ce fichier comme une partition MusicXML. Essayez un autre fichier .musicxml, .xml ou .mxl.",
+  "unsupportedNotation": "Cette partition contient des tablatures, des diagrammes d’accord ou une notation des hauteurs non standard. Transposez-la dans un éditeur de partitions.",
+  "pitchOutOfRange": "Certaines notes sortiraient de la plage d’octaves de MusicXML. Essayez un intervalle plus petit."
+}

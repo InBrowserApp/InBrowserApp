@@ -1,0 +1,4 @@
+{
+  "name": "Transponera MusicXML-partitur",
+  "description": "Transponera ett MusicXML- eller MXL-partitur i halvtonssteg. Flytta noter, tonartsförtecken och ackordsymboler och ladda ner en redigerbar MusicXML-fil."
+}

@@ -42633,6 +42633,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "musicxml-transposer",
+    category: "music",
+    icon: "file-music",
+    tags: [
+      "musicxml",
+      "mxl",
+      "transpose",
+      "sheet music",
+      "key signature",
+      "semitones",
+    ],
+    locales: {
+      ar: {
+        name: "نقل نغمات MusicXML",
+        description:
+          "ارفع طبقة نوتة MusicXML أو MXL أو اخفضها بأنصاف الدرجات. انقل النغمات وعلامات السُلّم ورموز الكوردات، ثم نزّل ملف MusicXML قابلًا للتعديل.",
+      },
+      de: {
+        name: "MusicXML-Partituren transponieren",
+        description:
+          "Transponiere MusicXML- und MXL-Partituren in Halbtonschritten. Verschiebe Noten, Tonartvorzeichnungen und Akkordsymbole und lade die Partitur als bearbeitbare MusicXML-Datei herunter.",
+      },
+      en: {
+        name: "MusicXML Transposer",
+        description:
+          "Transpose a MusicXML or MXL score up or down by semitones. Shift notes, key signatures and chord symbols, then download editable MusicXML.",
+      },
+      es: {
+        name: "Transposición de partituras MusicXML",
+        description:
+          "Sube o baja una partitura MusicXML o MXL por semitonos. Transpón las notas, las armaduras y los símbolos de acordes, y descarga un MusicXML editable.",
+      },
+      fr: {
+        name: "Transposition de partitions MusicXML",
+        description:
+          "Transposez une partition MusicXML ou MXL d’un nombre de demi-tons vers l’aigu ou le grave. L’outil transpose les notes, les armures et les symboles d’accord, puis vous permet de télécharger un fichier MusicXML modifiable.",
+      },
+      he: {
+        name: "טרנספוזיציה לתווי MusicXML",
+        description:
+          "העלו או הנמיכו תווים בפורמט MusicXML או MXL בחצאי טונים. הזיזו את התווים, סימני הסולם וסמלי האקורדים והורידו קובץ MusicXML לעריכה.",
+      },
+      hi: {
+        name: "MusicXML ट्रांसपोज़र",
+        description:
+          "MusicXML या MXL स्कोर की पिच सेमीटोन में ऊपर या नीचे करें। नोट, की सिग्नेचर और कॉर्ड के चिह्न बदलें, फिर संपादन योग्य MusicXML डाउनलोड करें।",
+      },
+      id: {
+        name: "Transposisi Partitur MusicXML",
+        description:
+          "Transposisikan partitur MusicXML atau MXL naik atau turun berdasarkan jumlah semiton. Geser not, tanda mula, dan simbol akor, lalu unduh MusicXML yang dapat diedit.",
+      },
+      it: {
+        name: "Trasposizione di spartiti MusicXML",
+        description:
+          "Trasponi uno spartito MusicXML o MXL verso l’alto o verso il basso per semitoni. Sposta note, armature di chiave e sigle degli accordi, poi scarica il MusicXML modificabile.",
+      },
+      ja: {
+        name: "MusicXML 移調ツール",
+        description:
+          "MusicXML や MXL の楽譜を半音単位で上下に移調します。音符、調号、コードネームを移し、編集できる MusicXML をダウンロードできます。",
+      },
+      ko: {
+        name: "MusicXML 조옮김",
+        description:
+          "MusicXML 또는 MXL 악보를 반음 단위로 높이거나 낮추세요. 음표, 조표, 코드 기호를 함께 옮기고 편집 가능한 MusicXML로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pelarasan Nada MusicXML",
+        description:
+          "Naikkan atau turunkan nada skor MusicXML atau MXL dalam langkah semiton. Laraskan not, tanda nada dan simbol kord, kemudian muat turun fail MusicXML yang boleh disunting.",
+      },
+      nl: {
+        name: "MusicXML transponeren",
+        description:
+          "Transponeer een MusicXML- of MXL-partituur met halve tonen omhoog of omlaag. Verschuif noten, voortekens en akkoordsymbolen en download een bewerkbaar MusicXML-bestand.",
+      },
+      no: {
+        name: "Transponer MusicXML-partiturer",
+        description:
+          "Transponer et MusicXML- eller MXL-partitur i halvtonetrinn. Flytt noter, toneartsfortegn og akkordsymboler, og last ned en redigerbar MusicXML-fil.",
+      },
+      pl: {
+        name: "Transpozycja partytur MusicXML",
+        description:
+          "Transponuj partyturę MusicXML lub MXL w górę albo w dół o wybraną liczbę półtonów. Zmień nuty, znaki przykluczowe i symbole akordów, a następnie pobierz edytowalny plik MusicXML.",
+      },
+      pt: {
+        name: "Transpositor de partituras MusicXML",
+        description:
+          "Transponha uma partitura MusicXML ou MXL para cima ou para baixo em semitons. Transponha notas, armaduras de clave e cifras, depois baixe um MusicXML editável.",
+      },
+      ru: {
+        name: "Транспонирование партитур MusicXML",
+        description:
+          "Транспонируйте партитуру MusicXML или MXL вверх или вниз на нужное число полутонов. Перенесите ноты, ключевые знаки и обозначения аккордов, затем скачайте редактируемый MusicXML.",
+      },
+      sv: {
+        name: "Transponera MusicXML-partitur",
+        description:
+          "Transponera ett MusicXML- eller MXL-partitur i halvtonssteg. Flytta noter, tonartsförtecken och ackordsymboler och ladda ner en redigerbar MusicXML-fil.",
+      },
+      th: {
+        name: "เครื่องมือเปลี่ยนคีย์ MusicXML",
+        description:
+          "เปลี่ยนคีย์โน้ตเพลง MusicXML หรือ MXL ขึ้นหรือลงทีละครึ่งเสียง ปรับตัวโน้ต เครื่องหมายประจำกุญแจเสียง และสัญลักษณ์คอร์ด แล้วดาวน์โหลดไฟล์ MusicXML ที่แก้ไขต่อได้",
+      },
+      tr: {
+        name: "MusicXML Transpoze Aracı",
+        description:
+          "MusicXML veya MXL partisyonunu yarım ses adımlarıyla tiz ya da pes yöne transpoze edin. Notaları, donanımı ve akor simgelerini kaydırıp düzenlenebilir bir MusicXML dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển giọng bản nhạc MusicXML",
+        description:
+          "Chuyển giọng bản nhạc MusicXML hoặc MXL lên hoặc xuống theo nửa cung. Dịch các nốt, hóa biểu và ký hiệu hợp âm, rồi tải xuống tệp MusicXML có thể biên tập.",
+      },
+      "zh-CN": {
+        name: "MusicXML 乐谱移调",
+        description:
+          "按半音数将 MusicXML 或 MXL 乐谱向上或向下移调，同步移动音符、调号和和弦符号，然后下载可编辑的 MusicXML 文件。",
+      },
+      "zh-TW": {
+        name: "MusicXML 樂譜移調",
+        description:
+          "依半音數將 MusicXML 或 MXL 樂譜向上或向下移調，同時移動音符、調號與和弦符號，再下載可編輯的 MusicXML 檔案。",
+      },
+    },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: [
+      "musicxml-viewer",
+      "midi-transposer",
+      "musicxml-to-midi-converter",
+    ],
+  },
+  {
     slug: "musicxml-viewer",
     category: "music",
     icon: "file-music",
@@ -111339,6 +111475,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "musicxml-to-image-converter",
       "midi-to-sheet-music",
       "pdf-viewer",
+    ],
+  },
+  "musicxml-transposer": {
+    slug: "musicxml-transposer",
+    category: "music",
+    icon: "file-music",
+    tags: [
+      "musicxml",
+      "mxl",
+      "transpose",
+      "sheet music",
+      "key signature",
+      "semitones",
+    ],
+    locales: {
+      ar: {
+        name: "نقل نغمات MusicXML",
+        description:
+          "ارفع طبقة نوتة MusicXML أو MXL أو اخفضها بأنصاف الدرجات. انقل النغمات وعلامات السُلّم ورموز الكوردات، ثم نزّل ملف MusicXML قابلًا للتعديل.",
+      },
+      de: {
+        name: "MusicXML-Partituren transponieren",
+        description:
+          "Transponiere MusicXML- und MXL-Partituren in Halbtonschritten. Verschiebe Noten, Tonartvorzeichnungen und Akkordsymbole und lade die Partitur als bearbeitbare MusicXML-Datei herunter.",
+      },
+      en: {
+        name: "MusicXML Transposer",
+        description:
+          "Transpose a MusicXML or MXL score up or down by semitones. Shift notes, key signatures and chord symbols, then download editable MusicXML.",
+      },
+      es: {
+        name: "Transposición de partituras MusicXML",
+        description:
+          "Sube o baja una partitura MusicXML o MXL por semitonos. Transpón las notas, las armaduras y los símbolos de acordes, y descarga un MusicXML editable.",
+      },
+      fr: {
+        name: "Transposition de partitions MusicXML",
+        description:
+          "Transposez une partition MusicXML ou MXL d’un nombre de demi-tons vers l’aigu ou le grave. L’outil transpose les notes, les armures et les symboles d’accord, puis vous permet de télécharger un fichier MusicXML modifiable.",
+      },
+      he: {
+        name: "טרנספוזיציה לתווי MusicXML",
+        description:
+          "העלו או הנמיכו תווים בפורמט MusicXML או MXL בחצאי טונים. הזיזו את התווים, סימני הסולם וסמלי האקורדים והורידו קובץ MusicXML לעריכה.",
+      },
+      hi: {
+        name: "MusicXML ट्रांसपोज़र",
+        description:
+          "MusicXML या MXL स्कोर की पिच सेमीटोन में ऊपर या नीचे करें। नोट, की सिग्नेचर और कॉर्ड के चिह्न बदलें, फिर संपादन योग्य MusicXML डाउनलोड करें।",
+      },
+      id: {
+        name: "Transposisi Partitur MusicXML",
+        description:
+          "Transposisikan partitur MusicXML atau MXL naik atau turun berdasarkan jumlah semiton. Geser not, tanda mula, dan simbol akor, lalu unduh MusicXML yang dapat diedit.",
+      },
+      it: {
+        name: "Trasposizione di spartiti MusicXML",
+        description:
+          "Trasponi uno spartito MusicXML o MXL verso l’alto o verso il basso per semitoni. Sposta note, armature di chiave e sigle degli accordi, poi scarica il MusicXML modificabile.",
+      },
+      ja: {
+        name: "MusicXML 移調ツール",
+        description:
+          "MusicXML や MXL の楽譜を半音単位で上下に移調します。音符、調号、コードネームを移し、編集できる MusicXML をダウンロードできます。",
+      },
+      ko: {
+        name: "MusicXML 조옮김",
+        description:
+          "MusicXML 또는 MXL 악보를 반음 단위로 높이거나 낮추세요. 음표, 조표, 코드 기호를 함께 옮기고 편집 가능한 MusicXML로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pelarasan Nada MusicXML",
+        description:
+          "Naikkan atau turunkan nada skor MusicXML atau MXL dalam langkah semiton. Laraskan not, tanda nada dan simbol kord, kemudian muat turun fail MusicXML yang boleh disunting.",
+      },
+      nl: {
+        name: "MusicXML transponeren",
+        description:
+          "Transponeer een MusicXML- of MXL-partituur met halve tonen omhoog of omlaag. Verschuif noten, voortekens en akkoordsymbolen en download een bewerkbaar MusicXML-bestand.",
+      },
+      no: {
+        name: "Transponer MusicXML-partiturer",
+        description:
+          "Transponer et MusicXML- eller MXL-partitur i halvtonetrinn. Flytt noter, toneartsfortegn og akkordsymboler, og last ned en redigerbar MusicXML-fil.",
+      },
+      pl: {
+        name: "Transpozycja partytur MusicXML",
+        description:
+          "Transponuj partyturę MusicXML lub MXL w górę albo w dół o wybraną liczbę półtonów. Zmień nuty, znaki przykluczowe i symbole akordów, a następnie pobierz edytowalny plik MusicXML.",
+      },
+      pt: {
+        name: "Transpositor de partituras MusicXML",
+        description:
+          "Transponha uma partitura MusicXML ou MXL para cima ou para baixo em semitons. Transponha notas, armaduras de clave e cifras, depois baixe um MusicXML editável.",
+      },
+      ru: {
+        name: "Транспонирование партитур MusicXML",
+        description:
+          "Транспонируйте партитуру MusicXML или MXL вверх или вниз на нужное число полутонов. Перенесите ноты, ключевые знаки и обозначения аккордов, затем скачайте редактируемый MusicXML.",
+      },
+      sv: {
+        name: "Transponera MusicXML-partitur",
+        description:
+          "Transponera ett MusicXML- eller MXL-partitur i halvtonssteg. Flytta noter, tonartsförtecken och ackordsymboler och ladda ner en redigerbar MusicXML-fil.",
+      },
+      th: {
+        name: "เครื่องมือเปลี่ยนคีย์ MusicXML",
+        description:
+          "เปลี่ยนคีย์โน้ตเพลง MusicXML หรือ MXL ขึ้นหรือลงทีละครึ่งเสียง ปรับตัวโน้ต เครื่องหมายประจำกุญแจเสียง และสัญลักษณ์คอร์ด แล้วดาวน์โหลดไฟล์ MusicXML ที่แก้ไขต่อได้",
+      },
+      tr: {
+        name: "MusicXML Transpoze Aracı",
+        description:
+          "MusicXML veya MXL partisyonunu yarım ses adımlarıyla tiz ya da pes yöne transpoze edin. Notaları, donanımı ve akor simgelerini kaydırıp düzenlenebilir bir MusicXML dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển giọng bản nhạc MusicXML",
+        description:
+          "Chuyển giọng bản nhạc MusicXML hoặc MXL lên hoặc xuống theo nửa cung. Dịch các nốt, hóa biểu và ký hiệu hợp âm, rồi tải xuống tệp MusicXML có thể biên tập.",
+      },
+      "zh-CN": {
+        name: "MusicXML 乐谱移调",
+        description:
+          "按半音数将 MusicXML 或 MXL 乐谱向上或向下移调，同步移动音符、调号和和弦符号，然后下载可编辑的 MusicXML 文件。",
+      },
+      "zh-TW": {
+        name: "MusicXML 樂譜移調",
+        description:
+          "依半音數將 MusicXML 或 MXL 樂譜向上或向下移調，同時移動音符、調號與和弦符號，再下載可編輯的 MusicXML 檔案。",
+      },
+    },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: [
+      "musicxml-viewer",
+      "midi-transposer",
+      "musicxml-to-midi-converter",
     ],
   },
   "musicxml-viewer": {

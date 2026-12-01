@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Elegir partitura",
+  "changeFile": "Cambiar partitura",
+  "dropHint": "o arrastra aquí un archivo MusicXML o MXL",
+  "privacy": "La partitura se queda en este dispositivo.",
+  "example": "Probar una partitura de ejemplo",
+  "semitones": "Transposición en semitonos",
+  "hint": "Usa un número positivo para subir la altura y uno negativo para bajarla.",
+  "download": "Descargar MusicXML transpuesto",
+  "processing": "Transponiendo la partitura…",
+  "invalidScore": "No se pudo leer el archivo como partitura MusicXML. Prueba con otro archivo .musicxml, .xml o .mxl.",
+  "unsupportedNotation": "La partitura usa tablatura, diagramas de acordes o una notación de alturas no convencional. Usa un editor de partituras para transponerla.",
+  "pitchOutOfRange": "Algunas notas quedarían fuera del rango de octavas de MusicXML. Prueba con un intervalo menor."
+}

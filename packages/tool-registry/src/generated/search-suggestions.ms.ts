@@ -1639,6 +1639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Pelarasan Nada MusicXML",
+    slug: "musicxml-transposer",
+  },
+  {
+    category: "music",
     name: "Pemapar MusicXML",
     slug: "musicxml-viewer",
   },

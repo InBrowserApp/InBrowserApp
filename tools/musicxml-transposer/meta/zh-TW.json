@@ -1,0 +1,4 @@
+{
+  "name": "MusicXML 樂譜移調",
+  "description": "依半音數將 MusicXML 或 MXL 樂譜向上或向下移調，同時移動音符、調號與和弦符號，再下載可編輯的 MusicXML 檔案。"
+}

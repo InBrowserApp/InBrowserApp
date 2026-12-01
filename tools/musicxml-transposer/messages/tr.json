@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Partisyon seç",
+  "changeFile": "Partisyonu değiştir",
+  "dropHint": "veya MusicXML ya da MXL dosyasını buraya bırakın",
+  "privacy": "Partisyonunuz bu cihazda kalır.",
+  "example": "Örnek partisyonu dene",
+  "semitones": "Transpoze (yarım ses)",
+  "hint": "Notaları tizleştirmek için pozitif, pesleştirmek için negatif bir sayı girin.",
+  "download": "Transpoze edilmiş MusicXML’i indir",
+  "processing": "Partisyon transpoze ediliyor…",
+  "invalidScore": "Bu dosya MusicXML partisyonu olarak okunamadı. Başka bir .musicxml, .xml veya .mxl dosyası deneyin.",
+  "unsupportedNotation": "Partisyon tablatür, akor şemaları veya standart dışı perde gösterimi içeriyor. Transpoze etmek için bir nota yazım programı kullanın.",
+  "pitchOutOfRange": "Bazı notalar MusicXML’in oktav aralığının dışında kalacak. Daha küçük bir aralık deneyin."
+}

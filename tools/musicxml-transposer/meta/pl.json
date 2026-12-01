@@ -1,0 +1,4 @@
+{
+  "name": "Transpozycja partytur MusicXML",
+  "description": "Transponuj partyturę MusicXML lub MXL w górę albo w dół o wybraną liczbę półtonów. Zmień nuty, znaki przykluczowe i symbole akordów, a następnie pobierz edytowalny plik MusicXML."
+}

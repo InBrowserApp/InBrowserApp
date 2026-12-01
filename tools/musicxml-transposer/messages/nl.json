@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Partituur kiezen",
+  "changeFile": "Andere partituur kiezen",
+  "dropHint": "of sleep hier een MusicXML- of MXL-bestand naartoe",
+  "privacy": "Je partituur blijft op dit apparaat.",
+  "example": "Voorbeeldpartituur proberen",
+  "semitones": "Transponeren met (halve tonen)",
+  "hint": "Gebruik een positief getal om de toonhoogte te verhogen of een negatief getal om die te verlagen.",
+  "download": "Getransponeerde MusicXML downloaden",
+  "processing": "Partituur transponeren…",
+  "invalidScore": "Dit bestand kon niet als MusicXML-partituur worden gelezen. Probeer een ander .musicxml-, .xml- of .mxl-bestand.",
+  "unsupportedNotation": "De partituur bevat tabulatuur, akkoorddiagrammen of afwijkende toonhoogtenotatie. Gebruik een notatieprogramma om deze te transponeren.",
+  "pitchOutOfRange": "Sommige noten zouden buiten het octaafbereik van MusicXML vallen. Probeer een kleinere verschuiving."
+}

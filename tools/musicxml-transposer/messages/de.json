@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Partitur auswählen",
+  "changeFile": "Partitur wechseln",
+  "dropHint": "oder eine MusicXML- oder MXL-Datei hier ablegen",
+  "privacy": "Deine Partitur bleibt auf diesem Gerät.",
+  "example": "Beispielpartitur ausprobieren",
+  "semitones": "Transponieren um (Halbtöne)",
+  "hint": "Eine positive Zahl erhöht die Tonhöhe, eine negative Zahl senkt sie.",
+  "download": "Transponierte MusicXML-Datei herunterladen",
+  "processing": "Partitur wird transponiert …",
+  "invalidScore": "Diese Datei ließ sich nicht als MusicXML-Partitur lesen. Versuche es mit einer anderen .musicxml-, .xml- oder .mxl-Datei.",
+  "unsupportedNotation": "Die Partitur enthält Tabulatur, Akkordgriffbilder oder eine besondere Tonhöhenschreibweise. Transponiere sie in einem Notensatzprogramm.",
+  "pitchOutOfRange": "Einige Noten würden außerhalb des MusicXML-Oktavbereichs liegen. Wähle ein kleineres Intervall."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "MusicXML 移調ツール",
+  "description": "MusicXML や MXL の楽譜を半音単位で上下に移調します。音符、調号、コードネームを移し、編集できる MusicXML をダウンロードできます。"
+}

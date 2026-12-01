@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Välj partitur",
+  "changeFile": "Byt partitur",
+  "dropHint": "eller dra hit en MusicXML- eller MXL-fil",
+  "privacy": "Partituret stannar på din enhet.",
+  "example": "Prova ett exempelpartitur",
+  "semitones": "Transponera med (halvtonssteg)",
+  "hint": "Ange ett positivt tal för att höja tonhöjden eller ett negativt tal för att sänka den.",
+  "download": "Ladda ner transponerad MusicXML-fil",
+  "processing": "Transponerar partituret …",
+  "invalidScore": "Det gick inte att läsa filen som ett MusicXML-partitur. Prova en annan .musicxml-, .xml- eller .mxl-fil.",
+  "unsupportedNotation": "Partituret innehåller tabulatur, greppdiagram eller ovanlig tonhöjdsnotation. Använd ett notprogram för att transponera det.",
+  "pitchOutOfRange": "Vissa noter skulle hamna utanför det oktavomfång MusicXML stöder. Prova ett mindre intervall."
+}

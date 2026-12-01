@@ -1,0 +1,4 @@
+{
+  "name": "MusicXML Transposer",
+  "description": "Transpose a MusicXML or MXL score up or down by semitones. Shift notes, key signatures and chord symbols, then download editable MusicXML."
+}

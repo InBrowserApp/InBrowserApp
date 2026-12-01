@@ -1,0 +1,4 @@
+{
+  "name": "Transpositor de partituras MusicXML",
+  "description": "Transponha uma partitura MusicXML ou MXL para cima ou para baixo em semitons. Transponha notas, armaduras de clave e cifras, depois baixe um MusicXML editável."
+}
