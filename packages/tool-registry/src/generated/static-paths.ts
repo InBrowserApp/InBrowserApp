@@ -15734,6 +15734,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "geojson-simplifier",
+    language: "ar",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "de",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "en",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "es",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "fr",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "he",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "hi",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "id",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "it",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "ja",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "ko",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "ms",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "nl",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "no",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "pl",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "pt",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "ru",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "sv",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "th",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "tr",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "vi",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "zh-CN",
+  },
+  {
+    slug: "geojson-simplifier",
+    language: "zh-TW",
+  },
+  {
     slug: "geojson-validator",
     language: "ar",
   },

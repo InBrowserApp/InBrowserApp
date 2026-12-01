@@ -218,6 +218,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "font-to-woff2": () => import("@tool/font-to-woff2/page"),
   "gamepad-tester": () => import("@tool/gamepad-tester/page"),
   "gcode-viewer": () => import("@tool/gcode-viewer/page"),
+  "geojson-simplifier": () => import("@tool/geojson-simplifier/page"),
   "geojson-validator": () => import("@tool/geojson-validator/page"),
   "geojson-viewer": () => import("@tool/geojson-viewer/page"),
   "geopackage-viewer": () => import("@tool/geopackage-viewer/page"),

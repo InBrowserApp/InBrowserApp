@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON Geometri Sadeleştirme",
+  "description": "Çizgi ve çokgenleri sadeleştirerek GeoJSON dosyasının boyutunu küçültün. Önceki ve sonraki geometriyi ve köşe noktası sayılarını karşılaştırın, sonucu tarayıcınızdan indirin."
+}

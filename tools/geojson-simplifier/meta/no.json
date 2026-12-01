@@ -1,0 +1,4 @@
+{
+  "name": "Forenkle GeoJSON",
+  "description": "Reduser størrelsen på GeoJSON-filer ved å forenkle linjer og polygoner. Sammenlign geometrien og antallet knekkpunkter før og etter, og last ned resultatet i nettleseren."
+}

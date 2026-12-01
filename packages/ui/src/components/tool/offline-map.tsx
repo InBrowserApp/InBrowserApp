@@ -49,6 +49,7 @@ function OfflineMap({
   onSelect,
   highlight,
   labels,
+  preserveView = false,
 }: Readonly<{
   messages: MapMessages
   features: readonly Feature<Geometry | null>[]
@@ -56,6 +57,7 @@ function OfflineMap({
   onSelect?: (index: number) => void
   highlight?: readonly [number, number]
   labels?: ReadonlyMap<number, string>
+  preserveView?: boolean
 }>) {
   const container = useRef<HTMLDivElement>(null)
   const dataLayer = useRef<GeoJSON | null>(null)
@@ -137,12 +139,12 @@ function OfflineMap({
       },
     })
     layer.addTo(map)
+    if (!preserveView || !dataLayer.current) fit(map, layer)
     dataLayer.current = layer
-    fit(map, layer)
     return () => {
       layer.remove()
     }
-  }, [features, labels, onSelect, state])
+  }, [features, labels, onSelect, preserveView, state])
 
   useEffect(() => {
     if (!state) return

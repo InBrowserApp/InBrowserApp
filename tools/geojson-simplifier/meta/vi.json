@@ -1,0 +1,4 @@
+{
+  "name": "Đơn giản hóa GeoJSON",
+  "description": "Giảm kích thước tệp GeoJSON bằng cách đơn giản hóa đường và đa giác. So sánh hình học, số đỉnh trước và sau, rồi tải kết quả trong trình duyệt."
+}

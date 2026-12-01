@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON vereenvoudigen",
+  "description": "Verklein GeoJSON-bestanden door lijnen en polygonen te vereenvoudigen. Vergelijk de geometrie en het aantal hoekpunten voor en na de wijziging en download het resultaat in je browser."
+}

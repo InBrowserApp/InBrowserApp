@@ -1,0 +1,4 @@
+{
+  "name": "Semplificatore GeoJSON",
+  "description": "Riduci le dimensioni di un file GeoJSON semplificando linee e poligoni. Confronta la geometria e il numero di vertici prima e dopo, poi scarica il risultato dal browser."
+}

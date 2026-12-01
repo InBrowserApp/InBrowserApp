@@ -178,6 +178,7 @@
     "@tool/font-to-woff2": "workspace:*",
     "@tool/gamepad-tester": "workspace:*",
     "@tool/gcode-viewer": "workspace:*",
+    "@tool/geojson-simplifier": "workspace:*",
     "@tool/geojson-validator": "workspace:*",
     "@tool/geojson-viewer": "workspace:*",
     "@tool/geopackage-viewer": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON vereinfachen",
+  "description": "Verkleinere GeoJSON-Dateien, indem du Linien und Polygone vereinfachst. Vergleiche die Geometrien und die Anzahl der Stützpunkte vor und nach der Änderung. Lade das Ergebnis im Browser herunter."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Upraszczanie geometrii GeoJSON",
+  "description": "Zmniejsz rozmiar pliku GeoJSON przez uproszczenie linii i poligonów. Porównaj geometrię przed zmianą i po niej, sprawdź liczbę wierzchołków i pobierz wynik w przeglądarce."
+}
