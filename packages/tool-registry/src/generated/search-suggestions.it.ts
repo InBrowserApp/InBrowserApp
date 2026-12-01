@@ -1398,6 +1398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "geo",
+    name: "Visualizzatore di nuvole di punti LAS e LAZ",
+    slug: "las-laz-viewer",
+  },
+  {
     category: "document",
     name: "Anteprima LaTeX",
     slug: "latex-previewer",

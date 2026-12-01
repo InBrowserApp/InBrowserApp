@@ -2,6 +2,12 @@ import { resolveLocale } from "@workspace/tool-sdk"
 import type English from "./messages/en.json"
 
 export type ModelViewerMessages = typeof English & {
+  las?: {
+    pointSize: string
+    points: string
+    shown: string
+    previewSize: string
+  }
   ply?: {
     pointSize: string
     points: string

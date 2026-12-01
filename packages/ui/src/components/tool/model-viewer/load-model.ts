@@ -1,4 +1,5 @@
 import type { AnimationClip, Object3D, Vector3 } from "three"
+import type { LasSummary } from "@workspace/model-mesh/las"
 import type { PlySummary } from "@workspace/model-mesh/ply"
 import type { LengthUnit } from "../../../lib/model-length-format"
 
@@ -7,6 +8,7 @@ type ParsedModel = {
   missingResources?: boolean
   animations?: AnimationClip[]
   ply?: PlySummary
+  las?: LasSummary
 }
 
 type FormatOptions = {
@@ -64,6 +66,19 @@ const formats = {
     async parse(file, _files, signal) {
       const { loadPly } = await import("@workspace/model-mesh/ply")
       return loadPly(file, signal)
+    },
+  },
+  las: {
+    extensions: [".las", ".laz"],
+    example: {
+      name: "terrain.las",
+      read: async () =>
+        (await import("@workspace/model-mesh/las-example")).terrainLas(),
+    },
+    zUp: true,
+    async parse(file, _files, signal) {
+      const { loadLas } = await import("@workspace/model-mesh/las")
+      return loadLas(file, signal)
     },
   },
   gltf: {
@@ -139,6 +154,7 @@ export type OpenModel = {
   missingResources?: boolean
   animations?: AnimationClip[]
   ply?: PlySummary
+  las?: LasSummary
   zUp: boolean
   unit?: LengthUnit
   dispose: () => void
@@ -167,7 +183,7 @@ export async function loadModel(
   if (!file) throw new Error("Missing model")
 
   const [
-    { object, missingResources, animations, ply },
+    { object, missingResources, animations, ply, las },
     { Box3, Vector3 },
     { disposeModel },
   ] = await Promise.all([
@@ -180,7 +196,7 @@ export async function loadModel(
   const center = bounds.getCenter(new Vector3())
   if (
     bounds.isEmpty() ||
-    (size.lengthSq() === 0 && ply?.pointSize === undefined) ||
+    (size.lengthSq() === 0 && ply?.pointSize === undefined && !las) ||
     !Number.isFinite(size.lengthSq()) ||
     !Number.isFinite(center.lengthSq())
   ) {
@@ -195,6 +211,7 @@ export async function loadModel(
     missingResources,
     animations,
     ply,
+    las,
     zUp: options.zUp,
     unit: options.unit,
     dispose: () => disposeModel(object),

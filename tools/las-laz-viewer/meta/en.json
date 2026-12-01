@@ -1,0 +1,4 @@
+{
+  "name": "LAS & LAZ Point Cloud Viewer",
+  "description": "Open LAS and LAZ LiDAR files in your browser. Explore the 3D point cloud, adjust point size, and see how many points are shown in large files."
+}

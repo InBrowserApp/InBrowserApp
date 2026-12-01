@@ -36381,6 +36381,132 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["docker-compose-validator", "yaml-to-json-converter"],
   },
   {
+    slug: "las-laz-viewer",
+    category: "geo",
+    secondaryCategories: ["3d-cad"],
+    icon: "box",
+    tags: ["las", "laz", "lidar", "point cloud", "3d scan", "viewer"],
+    locales: {
+      ar: {
+        name: "عارض السحب النقطية LAS وLAZ",
+        description:
+          "افتح ملفات LiDAR بصيغتي LAS وLAZ في متصفحك. استكشف السحابة النقطية ثلاثية الأبعاد واضبط حجم النقاط وتحقّق من عدد النقاط المعروضة من الملفات الكبيرة.",
+      },
+      de: {
+        name: "LAS- und LAZ-Betrachter für Punktwolken",
+        description:
+          "Öffne LiDAR-Dateien im LAS- oder LAZ-Format im Browser. Erkunde die Punktwolke in 3D, passe die Punktgröße an und sieh, wie viele Punkte bei großen Dateien angezeigt werden.",
+      },
+      en: {
+        name: "LAS & LAZ Point Cloud Viewer",
+        description:
+          "Open LAS and LAZ LiDAR files in your browser. Explore the 3D point cloud, adjust point size, and see how many points are shown in large files.",
+      },
+      es: {
+        name: "Visor de nubes de puntos LAS y LAZ",
+        description:
+          "Abre archivos LiDAR LAS y LAZ en el navegador. Explora la nube de puntos en 3D, ajusta el tamaño de los puntos y consulta cuántos se muestran en archivos grandes.",
+      },
+      fr: {
+        name: "Visionneuse de nuages de points LAS et LAZ",
+        description:
+          "Ouvrez des fichiers LiDAR LAS et LAZ dans votre navigateur. Explorez le nuage de points en 3D, ajustez la taille des points et voyez combien sont affichés dans les gros fichiers.",
+      },
+      he: {
+        name: "מציג ענני נקודות LAS ו־LAZ",
+        description:
+          "פתחו קובצי LiDAR בפורמט LAS או LAZ בדפדפן. עיינו בענן הנקודות בתלת־ממד, התאימו את גודל הנקודות ובדקו כמה מהן מוצגות מקבצים גדולים.",
+      },
+      hi: {
+        name: "LAS और LAZ पॉइंट क्लाउड व्यूअर",
+        description:
+          "ब्राउज़र में LAS और LAZ फ़ॉर्मैट की LiDAR फ़ाइलें खोलें। 3D पॉइंट क्लाउड देखें, बिंदुओं का आकार बदलें और जाँचें कि बड़ी फ़ाइलों से कितने बिंदु दिख रहे हैं।",
+      },
+      id: {
+        name: "Penampil Awan Titik LAS & LAZ",
+        description:
+          "Buka file LiDAR LAS dan LAZ di browser. Jelajahi awan titik 3D, sesuaikan ukuran titik, dan lihat jumlah titik yang ditampilkan dari file besar.",
+      },
+      it: {
+        name: "Visualizzatore di nuvole di punti LAS e LAZ",
+        description:
+          "Apri file LiDAR LAS e LAZ nel browser. Esplora la nuvola di punti in 3D, regola le dimensioni dei punti e verifica quanti ne vengono mostrati nei file di grandi dimensioni.",
+      },
+      ja: {
+        name: "LAS・LAZ点群ビューアー",
+        description:
+          "LAS・LAZ形式のLiDARファイルをブラウザで開き、3D点群の確認や点の大きさの調整、大きなファイルの表示点数の確認ができます。",
+      },
+      ko: {
+        name: "LAS·LAZ 점군 뷰어",
+        description:
+          "브라우저에서 LAS 및 LAZ LiDAR 파일을 열어 3D 점군을 살펴보고 점 크기와 대용량 파일의 표시 점 수를 확인하세요.",
+      },
+      ms: {
+        name: "Pemapar Awan Titik LAS & LAZ",
+        description:
+          "Buka fail LiDAR LAS dan LAZ dalam pelayar. Terokai awan titik 3D, laraskan saiz titik dan lihat bilangan titik yang dipaparkan daripada fail besar.",
+      },
+      nl: {
+        name: "LAS- en LAZ-viewer voor puntenwolken",
+        description:
+          "Open LAS- en LAZ-LiDAR-bestanden in je browser. Verken de puntenwolk in 3D, pas het puntgrootte aan en zie hoeveel punten er bij grote bestanden worden getoond.",
+      },
+      no: {
+        name: "LAS- og LAZ-viser for punktskyer",
+        description:
+          "Åpne LiDAR-filer i LAS- eller LAZ-format i nettleseren. Utforsk punktskyen i 3D, juster punktstørrelsen og se hvor mange punkter som vises i store filer.",
+      },
+      pl: {
+        name: "Przeglądarka chmur punktów LAS i LAZ",
+        description:
+          "Otwieraj pliki LiDAR w formacie LAS lub LAZ w przeglądarce. Oglądaj chmurę punktów w 3D, dostosuj rozmiar punktów i sprawdź, ile z nich wyświetla się z dużych plików.",
+      },
+      pt: {
+        name: "Visualizador de nuvens de pontos LAS e LAZ",
+        description:
+          "Abra arquivos LiDAR LAS e LAZ no navegador. Explore a nuvem de pontos em 3D, ajuste o tamanho dos pontos e veja quantos são exibidos em arquivos grandes.",
+      },
+      ru: {
+        name: "Просмотр облаков точек LAS и LAZ",
+        description:
+          "Открывайте файлы LiDAR в форматах LAS и LAZ в браузере. Изучайте облако точек в 3D, настраивайте размер точек и проверяйте, сколько точек отображается из больших файлов.",
+      },
+      sv: {
+        name: "LAS- och LAZ-visare för punktmoln",
+        description:
+          "Öppna LiDAR-filer i LAS- eller LAZ-format i webbläsaren. Utforska punktmolnet i 3D, justera punktstorleken och se hur många punkter som visas i stora filer.",
+      },
+      th: {
+        name: "โปรแกรมดูพอยต์คลาวด์ LAS และ LAZ",
+        description:
+          "เปิดไฟล์ LiDAR แบบ LAS และ LAZ ในเบราว์เซอร์ สำรวจพอยต์คลาวด์ 3 มิติ ปรับขนาดจุด และดูจำนวนจุดที่แสดงจากไฟล์ขนาดใหญ่",
+      },
+      tr: {
+        name: "LAS ve LAZ Nokta Bulutu Görüntüleyici",
+        description:
+          "LAS ve LAZ biçimindeki LiDAR dosyalarını tarayıcınızda açın. Nokta bulutunu 3B olarak inceleyin, nokta boyutunu ayarlayın ve büyük dosyalarda kaç noktanın gösterildiğini görün.",
+      },
+      vi: {
+        name: "Trình xem đám mây điểm LAS & LAZ",
+        description:
+          "Mở tệp LiDAR LAS và LAZ trong trình duyệt. Khám phá đám mây điểm 3D, điều chỉnh kích thước điểm và xem số điểm hiển thị trong tệp lớn.",
+      },
+      "zh-CN": {
+        name: "LAS / LAZ 点云查看器",
+        description:
+          "在浏览器中打开 LAS 和 LAZ 激光雷达文件，查看三维点云、调整点大小，并了解大文件中显示的点数。",
+      },
+      "zh-TW": {
+        name: "LAS / LAZ 點雲檢視器",
+        description:
+          "在瀏覽器中開啟 LAS 和 LAZ 光達檔案，查看三維點雲、調整點大小，並了解大型檔案中顯示的點數。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing", "geospatial-file-viewing"],
+    relatedTools: ["ply-viewer"],
+  },
+  {
     slug: "latex-previewer",
     category: "document",
     icon: "file-text",
@@ -108560,6 +108686,132 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["configuration-validation"],
     relatedTools: ["docker-compose-validator", "yaml-to-json-converter"],
+  },
+  "las-laz-viewer": {
+    slug: "las-laz-viewer",
+    category: "geo",
+    secondaryCategories: ["3d-cad"],
+    icon: "box",
+    tags: ["las", "laz", "lidar", "point cloud", "3d scan", "viewer"],
+    locales: {
+      ar: {
+        name: "عارض السحب النقطية LAS وLAZ",
+        description:
+          "افتح ملفات LiDAR بصيغتي LAS وLAZ في متصفحك. استكشف السحابة النقطية ثلاثية الأبعاد واضبط حجم النقاط وتحقّق من عدد النقاط المعروضة من الملفات الكبيرة.",
+      },
+      de: {
+        name: "LAS- und LAZ-Betrachter für Punktwolken",
+        description:
+          "Öffne LiDAR-Dateien im LAS- oder LAZ-Format im Browser. Erkunde die Punktwolke in 3D, passe die Punktgröße an und sieh, wie viele Punkte bei großen Dateien angezeigt werden.",
+      },
+      en: {
+        name: "LAS & LAZ Point Cloud Viewer",
+        description:
+          "Open LAS and LAZ LiDAR files in your browser. Explore the 3D point cloud, adjust point size, and see how many points are shown in large files.",
+      },
+      es: {
+        name: "Visor de nubes de puntos LAS y LAZ",
+        description:
+          "Abre archivos LiDAR LAS y LAZ en el navegador. Explora la nube de puntos en 3D, ajusta el tamaño de los puntos y consulta cuántos se muestran en archivos grandes.",
+      },
+      fr: {
+        name: "Visionneuse de nuages de points LAS et LAZ",
+        description:
+          "Ouvrez des fichiers LiDAR LAS et LAZ dans votre navigateur. Explorez le nuage de points en 3D, ajustez la taille des points et voyez combien sont affichés dans les gros fichiers.",
+      },
+      he: {
+        name: "מציג ענני נקודות LAS ו־LAZ",
+        description:
+          "פתחו קובצי LiDAR בפורמט LAS או LAZ בדפדפן. עיינו בענן הנקודות בתלת־ממד, התאימו את גודל הנקודות ובדקו כמה מהן מוצגות מקבצים גדולים.",
+      },
+      hi: {
+        name: "LAS और LAZ पॉइंट क्लाउड व्यूअर",
+        description:
+          "ब्राउज़र में LAS और LAZ फ़ॉर्मैट की LiDAR फ़ाइलें खोलें। 3D पॉइंट क्लाउड देखें, बिंदुओं का आकार बदलें और जाँचें कि बड़ी फ़ाइलों से कितने बिंदु दिख रहे हैं।",
+      },
+      id: {
+        name: "Penampil Awan Titik LAS & LAZ",
+        description:
+          "Buka file LiDAR LAS dan LAZ di browser. Jelajahi awan titik 3D, sesuaikan ukuran titik, dan lihat jumlah titik yang ditampilkan dari file besar.",
+      },
+      it: {
+        name: "Visualizzatore di nuvole di punti LAS e LAZ",
+        description:
+          "Apri file LiDAR LAS e LAZ nel browser. Esplora la nuvola di punti in 3D, regola le dimensioni dei punti e verifica quanti ne vengono mostrati nei file di grandi dimensioni.",
+      },
+      ja: {
+        name: "LAS・LAZ点群ビューアー",
+        description:
+          "LAS・LAZ形式のLiDARファイルをブラウザで開き、3D点群の確認や点の大きさの調整、大きなファイルの表示点数の確認ができます。",
+      },
+      ko: {
+        name: "LAS·LAZ 점군 뷰어",
+        description:
+          "브라우저에서 LAS 및 LAZ LiDAR 파일을 열어 3D 점군을 살펴보고 점 크기와 대용량 파일의 표시 점 수를 확인하세요.",
+      },
+      ms: {
+        name: "Pemapar Awan Titik LAS & LAZ",
+        description:
+          "Buka fail LiDAR LAS dan LAZ dalam pelayar. Terokai awan titik 3D, laraskan saiz titik dan lihat bilangan titik yang dipaparkan daripada fail besar.",
+      },
+      nl: {
+        name: "LAS- en LAZ-viewer voor puntenwolken",
+        description:
+          "Open LAS- en LAZ-LiDAR-bestanden in je browser. Verken de puntenwolk in 3D, pas het puntgrootte aan en zie hoeveel punten er bij grote bestanden worden getoond.",
+      },
+      no: {
+        name: "LAS- og LAZ-viser for punktskyer",
+        description:
+          "Åpne LiDAR-filer i LAS- eller LAZ-format i nettleseren. Utforsk punktskyen i 3D, juster punktstørrelsen og se hvor mange punkter som vises i store filer.",
+      },
+      pl: {
+        name: "Przeglądarka chmur punktów LAS i LAZ",
+        description:
+          "Otwieraj pliki LiDAR w formacie LAS lub LAZ w przeglądarce. Oglądaj chmurę punktów w 3D, dostosuj rozmiar punktów i sprawdź, ile z nich wyświetla się z dużych plików.",
+      },
+      pt: {
+        name: "Visualizador de nuvens de pontos LAS e LAZ",
+        description:
+          "Abra arquivos LiDAR LAS e LAZ no navegador. Explore a nuvem de pontos em 3D, ajuste o tamanho dos pontos e veja quantos são exibidos em arquivos grandes.",
+      },
+      ru: {
+        name: "Просмотр облаков точек LAS и LAZ",
+        description:
+          "Открывайте файлы LiDAR в форматах LAS и LAZ в браузере. Изучайте облако точек в 3D, настраивайте размер точек и проверяйте, сколько точек отображается из больших файлов.",
+      },
+      sv: {
+        name: "LAS- och LAZ-visare för punktmoln",
+        description:
+          "Öppna LiDAR-filer i LAS- eller LAZ-format i webbläsaren. Utforska punktmolnet i 3D, justera punktstorleken och se hur många punkter som visas i stora filer.",
+      },
+      th: {
+        name: "โปรแกรมดูพอยต์คลาวด์ LAS และ LAZ",
+        description:
+          "เปิดไฟล์ LiDAR แบบ LAS และ LAZ ในเบราว์เซอร์ สำรวจพอยต์คลาวด์ 3 มิติ ปรับขนาดจุด และดูจำนวนจุดที่แสดงจากไฟล์ขนาดใหญ่",
+      },
+      tr: {
+        name: "LAS ve LAZ Nokta Bulutu Görüntüleyici",
+        description:
+          "LAS ve LAZ biçimindeki LiDAR dosyalarını tarayıcınızda açın. Nokta bulutunu 3B olarak inceleyin, nokta boyutunu ayarlayın ve büyük dosyalarda kaç noktanın gösterildiğini görün.",
+      },
+      vi: {
+        name: "Trình xem đám mây điểm LAS & LAZ",
+        description:
+          "Mở tệp LiDAR LAS và LAZ trong trình duyệt. Khám phá đám mây điểm 3D, điều chỉnh kích thước điểm và xem số điểm hiển thị trong tệp lớn.",
+      },
+      "zh-CN": {
+        name: "LAS / LAZ 点云查看器",
+        description:
+          "在浏览器中打开 LAS 和 LAZ 激光雷达文件，查看三维点云、调整点大小，并了解大文件中显示的点数。",
+      },
+      "zh-TW": {
+        name: "LAS / LAZ 點雲檢視器",
+        description:
+          "在瀏覽器中開啟 LAS 和 LAZ 光達檔案，查看三維點雲、調整點大小，並了解大型檔案中顯示的點數。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing", "geospatial-file-viewing"],
+    relatedTools: ["ply-viewer"],
   },
   "latex-previewer": {
     slug: "latex-previewer",

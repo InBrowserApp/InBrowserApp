@@ -20,7 +20,7 @@ import { Button } from "../../ui/button"
 import { modelLengthFormat } from "../../../lib/model-length-format"
 import { useModelMeasurement } from "../../../lib/use-model-measurement"
 import { ModelInfo } from "./model-info"
-import { PlyPointSize } from "./ply-panel"
+import { PointSize } from "./ply-panel"
 import { createModelViewport } from "./viewport"
 import type { KeyboardEvent } from "react"
 import type { OpenModel } from "./load-model"
@@ -52,7 +52,8 @@ export default function ModelPanel({
   const viewport = viewportState === "error" ? undefined : viewportState
   const measurement = useModelMeasurement(viewport)
   const [wireframe, setWireframe] = useState(false)
-  const pointSize = model.ply?.pointSize
+  const pointSize = model.ply?.pointSize ?? model.las?.pointSize
+  const pointMessages = model.las ? m.las : m.ply
   const [clip, setClip] = useState(0)
   const [playing, setPlaying] = useState(false)
   const [unit, setUnit] = useState(model.unit)
@@ -148,9 +149,9 @@ export default function ModelPanel({
               {m.wireframe}
             </Button>
           ) : (
-            m.ply && (
-              <PlyPointSize
-                label={m.ply.pointSize}
+            pointMessages && (
+              <PointSize
+                label={pointMessages.pointSize}
                 initial={pointSize}
                 numberFormat={numberFormat}
                 onChange={viewport?.setPointSize}

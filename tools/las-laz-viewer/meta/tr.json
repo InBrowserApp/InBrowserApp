@@ -1,0 +1,4 @@
+{
+  "name": "LAS ve LAZ Nokta Bulutu Görüntüleyici",
+  "description": "LAS ve LAZ biçimindeki LiDAR dosyalarını tarayıcınızda açın. Nokta bulutunu 3B olarak inceleyin, nokta boyutunu ayarlayın ve büyük dosyalarda kaç noktanın gösterildiğini görün."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de nuvens de pontos LAS e LAZ",
+  "description": "Abra arquivos LiDAR LAS e LAZ no navegador. Explore a nuvem de pontos em 3D, ajuste o tamanho dos pontos e veja quantos são exibidos em arquivos grandes."
+}

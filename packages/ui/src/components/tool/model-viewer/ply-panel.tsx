@@ -3,7 +3,7 @@ import { useState } from "react"
 import type { PlySummary } from "@workspace/model-mesh/ply"
 import type { ModelViewerMessages } from "./messages"
 
-export function PlyPointSize({
+export function PointSize({
   label,
   initial,
   numberFormat,
