@@ -1,0 +1,4 @@
+{
+  "name": "PMTiles Viewer",
+  "description": "Open local PMTiles v3 maps in your browser. Preview raster and vector tiles, toggle layers, and inspect coverage without loading the entire archive."
+}

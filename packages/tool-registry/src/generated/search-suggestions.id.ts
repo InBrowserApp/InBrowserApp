@@ -2128,6 +2128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ply-viewer",
   },
   {
+    category: "geo",
+    name: "Penampil PMTiles",
+    slug: "pmtiles-viewer",
+  },
+  {
     category: "image",
     name: "Pengoptimal PNG",
     slug: "png-optimizer",

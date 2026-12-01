@@ -54378,6 +54378,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pmtiles-viewer",
+    category: "geo",
+    icon: "layers",
+    tags: [
+      "pmtiles",
+      "protomaps",
+      "raster",
+      "mvt",
+      "mlt",
+      "vector tiles",
+      "map viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض PMTiles",
+        description:
+          "افتح خرائط PMTiles v3 المخزّنة على جهازك في المتصفح. عاين البلاطات النقطية والمتجهة، وأظهر الطبقات أو أخفها، وافحص نطاق التغطية بتحميل البلاطات عند الحاجة.",
+      },
+      de: {
+        name: "PMTiles-Betrachter",
+        description:
+          "Öffne lokale PMTiles-v3-Karten im Browser. Zeige Raster- und Vektorkacheln an, blende Layer ein oder aus und prüfe die Abdeckung, ohne das gesamte Archiv zu laden.",
+      },
+      en: {
+        name: "PMTiles Viewer",
+        description:
+          "Open local PMTiles v3 maps in your browser. Preview raster and vector tiles, toggle layers, and inspect coverage without loading the entire archive.",
+      },
+      es: {
+        name: "Visor de PMTiles",
+        description:
+          "Abre mapas PMTiles v3 locales en el navegador. Explora teselas ráster y vectoriales, activa o desactiva capas y consulta la cobertura sin cargar todo el archivo.",
+      },
+      fr: {
+        name: "Visionneuse PMTiles",
+        description:
+          "Ouvrez des cartes PMTiles v3 locales dans votre navigateur. Affichez les tuiles raster et vectorielles, choisissez les couches visibles et inspectez la couverture sans charger l’archive entière.",
+      },
+      he: {
+        name: "מציג PMTiles",
+        description:
+          "פתחו בדפדפן מפות PMTiles v3 ששמורות במכשיר שלכם. עיינו באריחי רסטר ובאריחים וקטוריים, הציגו או הסתירו שכבות ובדקו את שטח הכיסוי תוך טעינת אריחים לפי הצורך.",
+      },
+      hi: {
+        name: "PMTiles व्यूअर",
+        description:
+          "ब्राउज़र में अपने डिवाइस पर सहेजे गए PMTiles v3 मानचित्र खोलें। पूरा आर्काइव लोड किए बिना रास्टर और वेक्टर टाइलें देखें, परतें दिखाएँ या छिपाएँ और टाइलों का क्षेत्र जाँचें।",
+      },
+      id: {
+        name: "Penampil PMTiles",
+        description:
+          "Buka peta PMTiles v3 lokal di browser. Lihat tile raster dan vektor, tampilkan atau sembunyikan lapisan, lalu periksa cakupan tanpa memuat seluruh arsip.",
+      },
+      it: {
+        name: "Visualizzatore PMTiles",
+        description:
+          "Apri mappe PMTiles v3 locali nel browser. Visualizza tile raster e vettoriali, mostra o nascondi i layer e controlla la copertura senza caricare l’intero archivio.",
+      },
+      ja: {
+        name: "PMTiles ビューアー",
+        description:
+          "端末に保存した PMTiles v3 の地図をブラウザーで開けます。アーカイブ全体を読み込まずに、ラスタータイルやベクタータイルを表示し、レイヤーを切り替えてタイルの範囲を確認できます。",
+      },
+      ko: {
+        name: "PMTiles 뷰어",
+        description:
+          "브라우저에서 로컬 PMTiles v3 지도를 여세요. 아카이브 전체를 불러오지 않고도 래스터 타일과 벡터 타일을 미리 보고 레이어를 켜거나 끄고 타일 범위를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar PMTiles",
+        description:
+          "Buka peta PMTiles v3 setempat dalam pelayar. Pratonton jubin raster dan vektor, tukar paparan lapisan dan periksa liputan tanpa memuatkan seluruh arkib.",
+      },
+      nl: {
+        name: "PMTiles-viewer",
+        description:
+          "Open lokale PMTiles v3-kaarten in je browser. Bekijk raster- en vectortegels, schakel lagen in of uit en controleer de dekking zonder het hele archief te laden.",
+      },
+      no: {
+        name: "PMTiles-viser",
+        description:
+          "Åpne lokale PMTiles v3-kart i nettleseren. Se raster- og vektorfliser, slå lag av og på, og sjekk dekningen uten å laste inn hele arkivet.",
+      },
+      pl: {
+        name: "Przeglądarka PMTiles",
+        description:
+          "Otwieraj lokalne mapy PMTiles v3 w przeglądarce. Wyświetlaj kafelki rastrowe i wektorowe, przełączaj warstwy i sprawdzaj zasięg bez wczytywania całego archiwum.",
+      },
+      pt: {
+        name: "Visualizador de PMTiles",
+        description:
+          "Abra mapas PMTiles v3 locais no navegador. Visualize blocos raster e vetoriais, alterne camadas e consulte a cobertura sem carregar o arquivo inteiro.",
+      },
+      ru: {
+        name: "Просмотр PMTiles",
+        description:
+          "Открывайте локальные карты PMTiles v3 в браузере. Просматривайте растровые и векторные тайлы, переключайте слои и проверяйте покрытие без загрузки всего архива.",
+      },
+      sv: {
+        name: "PMTiles-visare",
+        description:
+          "Öppna lokala PMTiles v3-kartor i webbläsaren. Förhandsvisa raster- och vektorplattor, visa eller dölj lager och granska täckningen utan att läsa in hela arkivet.",
+      },
+      th: {
+        name: "โปรแกรมดู PMTiles",
+        description:
+          "เปิดแผนที่ PMTiles v3 จากเครื่องในเบราว์เซอร์ ดูตัวอย่างไทล์แรสเตอร์และเวกเตอร์ เปิดปิดเลเยอร์ และตรวจสอบพื้นที่ครอบคลุมโดยไม่ต้องโหลดทั้งไฟล์",
+      },
+      tr: {
+        name: "PMTiles Görüntüleyici",
+        description:
+          "Yerel PMTiles v3 haritalarını tarayıcınızda açın. Arşivin tamamını yüklemeden raster ve vektör döşemelerini görüntüleyin, katmanları açıp kapatın ve kapsamı inceleyin.",
+      },
+      vi: {
+        name: "Trình xem PMTiles",
+        description:
+          "Mở bản đồ PMTiles v3 trên thiết bị trong trình duyệt. Xem trước ô raster và vector, bật tắt lớp và kiểm tra vùng phủ mà không cần tải toàn bộ tệp.",
+      },
+      "zh-CN": {
+        name: "PMTiles 查看器",
+        description:
+          "在浏览器中打开本地 PMTiles v3 地图。预览栅格和矢量瓦片、切换图层并查看覆盖范围，无需加载整个归档文件。",
+      },
+      "zh-TW": {
+        name: "PMTiles 檢視器",
+        description:
+          "在瀏覽器中開啟本機 PMTiles v3 地圖。預覽點陣和向量圖磚、切換圖層並查看涵蓋範圍，不必載入整個封存檔。",
+      },
+    },
+  },
+  {
     slug: "png-optimizer",
     category: "image",
     icon: "image",

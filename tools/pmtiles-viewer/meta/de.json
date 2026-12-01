@@ -1,0 +1,4 @@
+{
+  "name": "PMTiles-Betrachter",
+  "description": "Öffne lokale PMTiles-v3-Karten im Browser. Zeige Raster- und Vektorkacheln an, blende Layer ein oder aus und prüfe die Abdeckung, ohne das gesamte Archiv zu laden."
+}

@@ -527,6 +527,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
   "ply-viewer": () => import("@tool/ply-viewer/page"),
+  "pmtiles-viewer": () => import("@tool/pmtiles-viewer/page"),
   "png-optimizer": () => import("@tool/png-optimizer/page"),
   "polygon-area-perimeter-calculator": () =>
     import("@tool/polygon-area-perimeter-calculator/page"),
