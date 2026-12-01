@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Bild auswählen",
+  "changeFile": "Bild ersetzen",
+  "dropHint": "oder ein Bild hierher ziehen",
+  "opening": "Transparente Ränder werden gesucht …",
+  "loadError": "Das Bild lässt sich nicht öffnen. Wähle eine PNG- oder WebP-Datei.",
+  "animated": "Wähle ein statisches Bild. Animierte PNG- und WebP-Dateien werden nicht unterstützt.",
+  "empty": "Das Bild ist vollständig transparent. Es gibt keinen sichtbaren Inhalt zum Zuschneiden.",
+  "tight": "Das Bild hat keine durchgehend transparenten Ränder zum Zuschneiden.",
+  "original": "Original",
+  "trimmed": "Zugeschnitten",
+  "padding": "Transparenter Rand (px)",
+  "paddingHint": "Füge auf allen vier Seiten denselben Abstand hinzu.",
+  "download": "PNG herunterladen",
+  "exporting": "PNG wird vorbereitet …",
+  "exportError": "Das PNG lässt sich nicht exportieren. Wähle ein kleineres Bild oder einen schmaleren Rand."
+}

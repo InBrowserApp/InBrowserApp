@@ -2753,6 +2753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "image",
+    name: "ตัดขอบโปร่งใสของภาพ",
+    slug: "transparent-image-trimmer",
+  },
+  {
     category: "document",
     name: "โปรแกรมแปลง Typst เป็น PDF",
     slug: "typst-to-pdf-converter",

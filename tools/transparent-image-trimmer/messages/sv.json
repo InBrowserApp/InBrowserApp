@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Välj en bild",
+  "changeFile": "Byt bild",
+  "dropHint": "eller släpp en bild här",
+  "opening": "Söker efter genomskinliga kanter…",
+  "loadError": "Det gick inte att öppna bilden. Välj en PNG- eller WebP-fil.",
+  "animated": "Filen är animerad. Välj en stillbild i PNG- eller WebP-format.",
+  "empty": "Bilden är helt genomskinlig. Det finns inget synligt innehåll att beskära.",
+  "tight": "Det finns inga helt genomskinliga kanter att beskära.",
+  "original": "Original",
+  "trimmed": "Beskuren",
+  "padding": "Genomskinlig marginal (px)",
+  "paddingHint": "Lägg till lika mycket utrymme på alla fyra sidor.",
+  "download": "Ladda ned PNG",
+  "exporting": "Förbereder PNG…",
+  "exportError": "Det gick inte att spara PNG-filen. Prova en mindre bild eller en smalare marginal."
+}

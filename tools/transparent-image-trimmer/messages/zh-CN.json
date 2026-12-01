@@ -1,0 +1,17 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "更换图片",
+  "dropHint": "或将图片拖到此处",
+  "opening": "正在查找透明边缘…",
+  "loadError": "无法打开这张图片。请选择 PNG 或 WebP 文件。",
+  "animated": "请选择静态图片。目前支持静态 PNG 和 WebP。",
+  "empty": "这张图片完全透明，没有可裁剪的可见内容。",
+  "tight": "这张图片四周没有可裁剪的全透明边缘。",
+  "original": "原图",
+  "trimmed": "裁剪结果",
+  "padding": "透明留白（像素）",
+  "paddingHint": "在四边添加等宽的透明留白。",
+  "download": "下载 PNG",
+  "exporting": "正在准备 PNG…",
+  "exportError": "无法导出 PNG。请试试更小的图片，或减少留白。"
+}

@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Wybierz obraz",
+  "changeFile": "Zmień obraz",
+  "dropHint": "lub upuść obraz tutaj",
+  "opening": "Szukanie przezroczystych krawędzi…",
+  "loadError": "Nie można otworzyć obrazu. Wybierz plik PNG lub WebP.",
+  "animated": "Plik jest animowany. Wybierz statyczny obraz PNG lub WebP.",
+  "empty": "Obraz jest całkowicie przezroczysty. Brak widocznej zawartości do przycięcia.",
+  "tight": "Obraz nie ma całkowicie przezroczystych obrzeży do przycięcia.",
+  "original": "Oryginał",
+  "trimmed": "Po przycięciu",
+  "padding": "Przezroczysty margines (px)",
+  "paddingHint": "Dodaj taki sam odstęp z każdej z czterech stron.",
+  "download": "Pobierz PNG",
+  "exporting": "Przygotowywanie PNG…",
+  "exportError": "Nie udało się zapisać pliku PNG. Spróbuj użyć mniejszego obrazu lub zmniejsz margines."
+}

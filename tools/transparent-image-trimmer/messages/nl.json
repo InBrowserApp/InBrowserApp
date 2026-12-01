@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Kies een afbeelding",
+  "changeFile": "Andere afbeelding kiezen",
+  "dropHint": "of sleep hier een afbeelding naartoe",
+  "opening": "Transparante randen zoeken…",
+  "loadError": "Kan deze afbeelding niet openen. Kies een PNG- of WebP-bestand.",
+  "animated": "Dit bestand bevat animatie. Kies een stilstaande PNG- of WebP-afbeelding.",
+  "empty": "Deze afbeelding is volledig transparant. Er is geen zichtbare inhoud om bij te snijden.",
+  "tight": "Er zijn geen volledig transparante randen om bij te snijden.",
+  "original": "Origineel",
+  "trimmed": "Bijgesneden",
+  "padding": "Transparante marge (px)",
+  "paddingHint": "Voeg aan alle vier de kanten evenveel ruimte toe.",
+  "download": "PNG downloaden",
+  "exporting": "PNG voorbereiden…",
+  "exportError": "Kan de PNG niet opslaan. Probeer een kleinere afbeelding of een smallere marge."
+}

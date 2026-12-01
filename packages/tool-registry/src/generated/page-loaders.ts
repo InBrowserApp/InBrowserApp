@@ -690,6 +690,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "toml-to-yaml-converter": () => import("@tool/toml-to-yaml-converter/page"),
   "torrent-downloader": () => import("@tool/torrent-downloader/page"),
   "torrent-file-viewer": () => import("@tool/torrent-file-viewer/page"),
+  "transparent-image-trimmer": () =>
+    import("@tool/transparent-image-trimmer/page"),
   "typst-to-pdf-converter": () => import("@tool/typst-to-pdf-converter/page"),
   "typst-viewer": () => import("@tool/typst-viewer/page"),
   "ulid-generator": () => import("@tool/ulid-generator/page"),

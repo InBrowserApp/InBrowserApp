@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Thay ảnh",
+  "dropHint": "hoặc thả ảnh vào đây",
+  "opening": "Đang tìm viền trong suốt…",
+  "loadError": "Không mở được ảnh này. Hãy chọn tệp PNG hoặc WebP.",
+  "animated": "Hãy chọn ảnh tĩnh. Công cụ chưa hỗ trợ PNG và WebP động.",
+  "empty": "Ảnh hoàn toàn trong suốt. Không có nội dung hiển thị để cắt.",
+  "tight": "Ảnh không có viền trong suốt hoàn toàn để cắt.",
+  "original": "Ảnh gốc",
+  "trimmed": "Ảnh đã cắt viền",
+  "padding": "Lề trong suốt (px)",
+  "paddingHint": "Thêm khoảng trống bằng nhau ở cả bốn cạnh.",
+  "download": "Tải PNG xuống",
+  "exporting": "Đang chuẩn bị PNG…",
+  "exportError": "Không thể xuất PNG. Hãy thử ảnh nhỏ hơn hoặc giảm lề."
+}

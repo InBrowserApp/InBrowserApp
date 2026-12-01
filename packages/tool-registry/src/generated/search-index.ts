@@ -70385,6 +70385,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "transparent-image-trimmer",
+    category: "image",
+    icon: "scissors",
+    tags: [
+      "image",
+      "crop",
+      "trim",
+      "transparent",
+      "alpha",
+      "padding",
+      "png",
+      "webp",
+    ],
+    locales: {
+      ar: {
+        name: "قصّ الحواف الشفافة",
+        description:
+          "قصّ المساحات الشفافة حول الشعارات والأيقونات والملصقات بصيغة PNG أو WebP. احتفظ بالحواف شبه الشفافة، وأضف هامشًا إن أردت، ونزّل صورة PNG مقتصّة من متصفحك.",
+      },
+      de: {
+        name: "Transparente Ränder entfernen",
+        description:
+          "Entferne transparente Ränder um Logos, Symbole und Sticker als PNG oder WebP. Behalte halbtransparente Konturen, füge bei Bedarf Abstand hinzu und lade das zugeschnittene PNG im Browser herunter.",
+      },
+      en: {
+        name: "Trim Transparent Edges",
+        description:
+          "Crop transparent space from PNG or WebP logos, icons, and stickers. Keep translucent edges, add optional padding, and download a tightly cropped PNG locally.",
+      },
+      es: {
+        name: "Recortar bordes transparentes",
+        description:
+          "Recorta el espacio transparente de logotipos, iconos y pegatinas en PNG o WebP. Conserva los contornos semitransparentes, añade un margen opcional y descarga el PNG recortado en tu navegador.",
+      },
+      fr: {
+        name: "Rogner les bords transparents",
+        description:
+          "Rognez l’espace transparent autour des logos, icônes et autocollants PNG ou WebP. Conservez les contours semi-transparents, ajoutez une marge au besoin et téléchargez le PNG dans votre navigateur.",
+      },
+      he: {
+        name: "חיתוך שוליים שקופים",
+        description:
+          "חתכו שטח שקוף מסביב ללוגואים, לסמלים ולמדבקות בקובצי PNG או WebP. שמרו על קצוות שקופים למחצה, הוסיפו שוליים לפי הצורך והורידו PNG חתוך מהדפדפן.",
+      },
+      hi: {
+        name: "पारदर्शी किनारे काटें",
+        description:
+          "PNG या WebP लोगो, आइकन और स्टिकर के आसपास की पारदर्शी जगह क्रॉप करें। आंशिक रूप से पारदर्शी किनारे बनाए रखें, चाहें तो मार्जिन जोड़ें और ब्राउज़र से PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pangkas Tepi Transparan",
+        description:
+          "Pangkas ruang transparan di sekitar logo, ikon, dan stiker PNG atau WebP. Pertahankan tepi semitransparan, tambahkan margin bila perlu, dan unduh PNG yang sudah dirapikan di peramban.",
+      },
+      it: {
+        name: "Ritaglia bordi trasparenti",
+        description:
+          "Elimina lo spazio trasparente intorno a loghi, icone e adesivi in PNG o WebP. Conserva i contorni semitrasparenti, aggiungi un margine a piacere e scarica il PNG ritagliato nel browser.",
+      },
+      ja: {
+        name: "透明な余白をトリミング",
+        description:
+          "PNG・WebP のロゴ、アイコン、ステッカーから透明な余白を切り取ります。半透明の縁を残し、必要に応じて余白を加えて、ブラウザー内で処理した PNG を保存できます。",
+      },
+      ko: {
+        name: "투명 여백 자동 자르기",
+        description:
+          "PNG 또는 WebP 로고, 아이콘, 스티커 주위의 투명 여백을 자르세요. 반투명 가장자리를 유지하고 필요한 만큼 여백을 더해 브라우저에서 PNG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pangkas Tepi Lutsinar",
+        description:
+          "Pangkas ruang lutsinar di sekeliling logo, ikon dan pelekat PNG atau WebP. Kekalkan tepi separa lutsinar, tambah jidar jika perlu dan muat turun PNG yang dipangkas dalam pelayar.",
+      },
+      nl: {
+        name: "Transparante randen bijsnijden",
+        description:
+          "Snijd transparante ruimte rond PNG- of WebP-logo’s, pictogrammen en stickers weg. Behoud halfdoorzichtige randen, voeg een marge toe en download de bijgesneden PNG in je browser.",
+      },
+      no: {
+        name: "Beskjær gjennomsiktige kanter",
+        description:
+          "Fjern gjennomsiktige kanter rundt logoer, ikoner og klistremerker i PNG eller WebP. Behold delvis gjennomsiktige kanter, legg til en marg om du vil, og last ned PNG i nettleseren.",
+      },
+      pl: {
+        name: "Przycinanie przezroczystych krawędzi",
+        description:
+          "Przytnij przezroczyste obrzeża logo, ikon i naklejek w plikach PNG lub WebP. Zachowaj półprzezroczyste krawędzie, dodaj margines w razie potrzeby i pobierz przycięty PNG w przeglądarce.",
+      },
+      pt: {
+        name: "Recortar bordas transparentes",
+        description:
+          "Recorte o espaço transparente de logotipos, ícones e adesivos em PNG ou WebP. Preserve bordas semitransparentes, adicione uma margem opcional e baixe o PNG recortado no navegador.",
+      },
+      ru: {
+        name: "Обрезка прозрачных краёв",
+        description:
+          "Обрежьте прозрачные поля по краям логотипов, значков и стикеров в PNG или WebP. Сохраните полупрозрачные края, добавьте поля при необходимости и скачайте PNG в браузере.",
+      },
+      sv: {
+        name: "Beskär genomskinliga kanter",
+        description:
+          "Beskär genomskinliga ytor runt logotyper, ikoner och dekaler i PNG eller WebP. Behåll halvgenomskinliga kanter, lägg till en marginal om du vill och ladda ned en beskuren PNG i webbläsaren.",
+      },
+      th: {
+        name: "ตัดขอบโปร่งใสของภาพ",
+        description:
+          "ตัดพื้นที่โปร่งใสรอบโลโก้ ไอคอน และสติกเกอร์ PNG หรือ WebP เก็บขอบโปร่งแสง เพิ่มระยะขอบได้ แล้วดาวน์โหลด PNG ที่ตัดพอดีในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Saydam Kenarları Kırpma",
+        description:
+          "PNG veya WebP logo, simge ve çıkartmaların çevresindeki saydam boşluğu kırpın. Yarı saydam kenarları koruyun, isterseniz kenar boşluğu ekleyin ve kırpılan PNG’yi tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Cắt viền trong suốt",
+        description:
+          "Cắt khoảng trống trong suốt quanh logo, biểu tượng và nhãn dán PNG hoặc WebP. Giữ viền bán trong suốt, thêm lề tùy ý và tải ảnh PNG đã cắt gọn ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "裁剪透明边缘",
+        description:
+          "裁掉 PNG 或 WebP 标志、图标和贴纸四周的透明留白，保留半透明边缘。可以添加等宽留白，并在浏览器中下载裁剪后的 PNG。",
+      },
+      "zh-TW": {
+        name: "裁切透明邊緣",
+        description:
+          "裁掉 PNG 或 WebP 標誌、圖示及貼圖周圍的透明留白，保留半透明邊緣。可加入等寬留白，並在瀏覽器中下載裁切後的 PNG。",
+      },
+    },
+  },
+  {
     slug: "typst-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],

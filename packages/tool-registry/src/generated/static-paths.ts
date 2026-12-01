@@ -50602,6 +50602,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "transparent-image-trimmer",
+    language: "ar",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "de",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "en",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "es",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "fr",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "he",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "hi",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "id",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "it",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "ja",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "ko",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "ms",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "nl",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "no",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "pl",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "pt",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "ru",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "sv",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "th",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "tr",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "vi",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "zh-CN",
+  },
+  {
+    slug: "transparent-image-trimmer",
+    language: "zh-TW",
+  },
+  {
     slug: "typst-to-pdf-converter",
     language: "ar",
   },

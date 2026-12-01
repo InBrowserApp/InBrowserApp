@@ -2753,6 +2753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "image",
+    name: "裁切透明邊緣",
+    slug: "transparent-image-trimmer",
+  },
+  {
     category: "document",
     name: "Typst 轉 PDF 轉換器",
     slug: "typst-to-pdf-converter",

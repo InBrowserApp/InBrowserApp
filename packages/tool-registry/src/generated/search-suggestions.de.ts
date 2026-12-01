@@ -2753,6 +2753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "image",
+    name: "Transparente Ränder entfernen",
+    slug: "transparent-image-trimmer",
+  },
+  {
     category: "document",
     name: "Typst-zu-PDF-Konverter",
     slug: "typst-to-pdf-converter",

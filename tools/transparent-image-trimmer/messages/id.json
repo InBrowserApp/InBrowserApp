@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "dropHint": "atau letakkan gambar di sini",
+  "opening": "Mencari tepi transparan…",
+  "loadError": "Gambar ini tidak dapat dibuka. Pilih berkas PNG atau WebP.",
+  "animated": "Pilih gambar diam. PNG dan WebP animasi tidak didukung.",
+  "empty": "Gambar ini sepenuhnya transparan. Tidak ada konten yang terlihat untuk dipangkas.",
+  "tight": "Gambar ini tidak memiliki tepi yang sepenuhnya transparan untuk dipangkas.",
+  "original": "Asli",
+  "trimmed": "Hasil pangkas",
+  "padding": "Margin transparan (px)",
+  "paddingHint": "Tambahkan ruang yang sama pada keempat sisi.",
+  "download": "Unduh PNG",
+  "exporting": "Menyiapkan PNG…",
+  "exportError": "PNG tidak dapat diekspor. Coba gunakan gambar atau margin yang lebih kecil."
+}

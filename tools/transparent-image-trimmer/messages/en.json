@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Choose an image",
+  "changeFile": "Replace image",
+  "dropHint": "or drop an image here",
+  "opening": "Finding transparent edges…",
+  "loadError": "Could not open this image. Choose a PNG or WebP file.",
+  "animated": "Choose a still image. Animated PNG and WebP are not supported.",
+  "empty": "This image is fully transparent. There is no visible content to crop.",
+  "tight": "The image already has no fully transparent edges.",
+  "original": "Original",
+  "trimmed": "Trimmed",
+  "padding": "Transparent padding (px)",
+  "paddingHint": "Add the same space on all four sides.",
+  "download": "Download PNG",
+  "exporting": "Preparing PNG…",
+  "exportError": "Could not export the PNG. Try a smaller image or less padding."
+}
