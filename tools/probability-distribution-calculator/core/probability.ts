@@ -73,10 +73,10 @@ function narrowNormalInterval(
   const start = standardize(lower, distribution.mean, distribution.deviation)
   const density = (z: number) => Math.exp(-0.5 * z * z) / Math.sqrt(2 * Math.PI)
   // Integrate directly when subtracting nearly equal tails would lose digits.
-  return (
-    (width / 6) *
-    (density(start) + 4 * density(start + width / 2) + density(start + width))
-  )
+  const averageDensity =
+    (density(start) + 4 * density(start + width / 2) + density(start + width)) /
+    6
+  return width * averageDensity
 }
 
 function evaluate(distribution: Distribution, event: Event) {

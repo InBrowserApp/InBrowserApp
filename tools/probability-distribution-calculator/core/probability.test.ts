@@ -43,6 +43,9 @@ describe("normal distribution", () => {
     expect(probability(normal, { kind: "atLeast", lower: 38 })).toBe(
       2.88542835e-316
     )
+    expect(
+      probability(normal, { kind: "between", lower: 0, upper: 1e-323 })
+    ).toBe(Number.MIN_VALUE)
   })
 
   it("standardizes finite parameters when their difference would overflow", () => {
