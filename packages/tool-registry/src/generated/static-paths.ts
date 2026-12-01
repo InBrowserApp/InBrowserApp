@@ -49590,6 +49590,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "svg-sprite-generator",
+    language: "ar",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "de",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "en",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "es",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "fr",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "he",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "hi",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "id",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "it",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "ja",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "ko",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "ms",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "nl",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "no",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "pl",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "pt",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "ru",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "sv",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "th",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "tr",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "vi",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "svg-sprite-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "svg-to-dxf-converter",
     language: "ar",
   },

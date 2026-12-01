@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "Velg SVG-filer",
+  "addIcons": "Legg til SVG-filer",
+  "dropIcons": "Eller slipp SVG-filer her",
+  "iconCount": "Ikoner lagt til ({count})",
+  "tryExample": "Prøv et eksempel",
+  "reading": "Klargjør SVG-ikoner…",
+  "symbols": "SVG-symboler",
+  "symbolId": "Symbol-ID",
+  "downloadSprite": "Last ned sprite",
+  "copySnippet": "Kopier HTML",
+  "copiedSnippet": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "removeIcon": "Fjern {name}",
+  "invalidSvg": "Åpne en SVG-fil med gyldig syntaks.",
+  "invalidSize": "Angi en gyldig viewBox eller en bredde og høyde større enn null i SVG-filen.",
+  "unsupportedStyle": "Erstatt det innebygde stilarket med stilattributter på elementene eller SVG-attributter, og prøv på nytt.",
+  "duplicateId": "Gi hvert element i SVG-filen en unik ID.",
+  "readError": "Kunne ikke lese filen. Prøv å åpne den på nytt.",
+  "loadError": "Kunne ikke laste generatoren. Last inn siden på nytt og prøv igjen."
+}

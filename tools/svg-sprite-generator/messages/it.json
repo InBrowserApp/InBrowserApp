@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "Scegli file SVG",
+  "addIcons": "Aggiungi file SVG",
+  "dropIcons": "Oppure trascina qui i file SVG",
+  "iconCount": "Icone aggiunte ({count})",
+  "tryExample": "Prova un esempio",
+  "reading": "Preparazione delle icone SVG…",
+  "symbols": "Simboli SVG",
+  "symbolId": "ID del simbolo",
+  "downloadSprite": "Scarica sprite",
+  "copySnippet": "Copia HTML",
+  "copiedSnippet": "Copiato",
+  "copyFailed": "Copia non riuscita",
+  "removeIcon": "Rimuovi {name}",
+  "invalidSvg": "Apri un file SVG con sintassi valida.",
+  "invalidSize": "Aggiungi all’SVG un viewBox valido oppure una larghezza e un’altezza maggiori di zero.",
+  "unsupportedStyle": "Converti il foglio di stile incorporato in stili in linea o in attributi SVG e riprova.",
+  "duplicateId": "Assegna un ID diverso a ogni elemento di questo SVG.",
+  "readError": "Impossibile leggere il file. Prova ad aprirlo di nuovo.",
+  "loadError": "Impossibile caricare il generatore. Ricarica la pagina e riprova."
+}

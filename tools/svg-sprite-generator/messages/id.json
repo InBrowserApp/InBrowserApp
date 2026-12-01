@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "Pilih berkas SVG",
+  "addIcons": "Tambah berkas SVG",
+  "dropIcons": "Atau letakkan berkas SVG di sini",
+  "iconCount": "{count} ikon ditambahkan",
+  "tryExample": "Coba contoh",
+  "reading": "Menyiapkan ikon SVG…",
+  "symbols": "Simbol SVG",
+  "symbolId": "ID simbol",
+  "downloadSprite": "Unduh sprite",
+  "copySnippet": "Salin HTML",
+  "copiedSnippet": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "removeIcon": "Hapus {name}",
+  "invalidSvg": "Buka berkas SVG dengan sintaks yang valid.",
+  "invalidSize": "Tambahkan viewBox yang valid atau tetapkan lebar dan tinggi SVG lebih besar dari nol.",
+  "unsupportedStyle": "Ubah stylesheet yang disematkan menjadi gaya sebaris atau atribut SVG, lalu coba lagi.",
+  "duplicateId": "Berikan ID yang berbeda untuk setiap elemen yang memiliki ID di SVG ini.",
+  "readError": "Berkas ini tidak dapat dibaca. Coba buka lagi.",
+  "loadError": "Alat pembuat sprite tidak dapat dimuat. Muat ulang halaman dan coba lagi."
+}

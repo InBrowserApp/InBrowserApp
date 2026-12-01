@@ -1,0 +1,4 @@
+{
+  "name": "SVG Sprite 產生器",
+  "description": "將多個 SVG 圖示合併成一個 Sprite 檔案，每個圖示都能單獨引用。可逐一預覽圖示、複製 HTML 引用程式碼，並直接在瀏覽器中下載。"
+}

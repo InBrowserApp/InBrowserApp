@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "SVG dosyaları seç",
+  "addIcons": "SVG dosyaları ekle",
+  "dropIcons": "Veya SVG dosyalarını buraya bırak",
+  "iconCount": "Eklenen simgeler ({count})",
+  "tryExample": "Örnek dene",
+  "reading": "SVG simgeleri hazırlanıyor…",
+  "symbols": "SVG sembolleri",
+  "symbolId": "Sembol kimliği",
+  "downloadSprite": "Sprite dosyasını indir",
+  "copySnippet": "HTML kodunu kopyala",
+  "copiedSnippet": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "removeIcon": "{name} simgesini kaldır",
+  "invalidSvg": "Yapısı geçerli bir SVG dosyası açın.",
+  "invalidSize": "SVG dosyasına geçerli bir viewBox veya pozitif genişlik ve yükseklik değerleri ekleyin.",
+  "unsupportedStyle": "Gömülü stil sayfasını satır içi stillere veya SVG özniteliklerine dönüştürüp yeniden deneyin.",
+  "duplicateId": "Bu SVG'de birden çok öğenin kullandığı kimlikleri benzersiz yapın.",
+  "readError": "Dosya okunamadı. Dosyayı yeniden açmayı deneyin.",
+  "loadError": "Sprite oluşturucu yüklenemedi. Sayfayı yenileyip yeniden deneyin."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "選擇 SVG 檔案",
+  "addIcons": "新增 SVG 檔案",
+  "dropIcons": "也可以將 SVG 檔案拖曳到這裡",
+  "iconCount": "已新增 {count} 個圖示",
+  "tryExample": "試用範例",
+  "reading": "正在處理 SVG 圖示…",
+  "symbols": "SVG 符號",
+  "symbolId": "符號 ID",
+  "downloadSprite": "下載 Sprite",
+  "copySnippet": "複製 HTML",
+  "copiedSnippet": "已複製",
+  "copyFailed": "複製失敗",
+  "removeIcon": "移除 {name}",
+  "invalidSvg": "請開啟格式正確的 SVG 檔案。",
+  "invalidSize": "請為 SVG 加入有效的 viewBox，或將寬度與高度都設為正數。",
+  "unsupportedStyle": "請將內嵌樣式表改成行內樣式或 SVG 屬性，再試一次。",
+  "duplicateId": "請為這份 SVG 中的元素設定各不相同的 ID。",
+  "readError": "無法讀取這個檔案。請重新開啟。",
+  "loadError": "無法載入產生工具。請重新整理頁面後再試一次。"
+}

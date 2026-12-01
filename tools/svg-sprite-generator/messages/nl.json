@@ -1,0 +1,21 @@
+{
+  "chooseIcons": "Kies SVG-bestanden",
+  "addIcons": "Voeg SVG-bestanden toe",
+  "dropIcons": "Of sleep SVG-bestanden hierheen",
+  "iconCount": "Toegevoegde iconen ({count})",
+  "tryExample": "Probeer een voorbeeld",
+  "reading": "SVG-iconen voorbereiden…",
+  "symbols": "SVG-symbolen",
+  "symbolId": "Symbool-ID",
+  "downloadSprite": "Download sprite",
+  "copySnippet": "Kopieer HTML",
+  "copiedSnippet": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "removeIcon": "Verwijder {name}",
+  "invalidSvg": "Open een geldig SVG-bestand.",
+  "invalidSize": "Geef de SVG een geldige viewBox of een breedte en hoogte groter dan nul.",
+  "unsupportedStyle": "Vervang de ingesloten stylesheet door inline stijlen of SVG-attributen en probeer het opnieuw.",
+  "duplicateId": "Geef de elementen in deze SVG unieke ID’s.",
+  "readError": "Dit bestand kon niet worden gelezen. Probeer het opnieuw te openen.",
+  "loadError": "De generator kon niet worden geladen. Vernieuw de pagina en probeer het opnieuw."
+}
