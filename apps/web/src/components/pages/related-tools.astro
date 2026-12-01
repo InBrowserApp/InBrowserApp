@@ -36,6 +36,16 @@ const moreEntries = entries.slice(initialCount)
 </section>
 
 <style>
+  details {
+    display: flex;
+    flex-direction: column;
+    reading-flow: flex-visual;
+  }
+
+  summary {
+    order: 1;
+  }
+
   @supports (interpolate-size: allow-keywords) {
     @media (prefers-reduced-motion: no-preference) {
       details::details-content {

@@ -11,7 +11,7 @@ interface Props {
 const { entries, continued = false } = Astro.props
 ---
 
-<ul class="divide-y divide-border/70" class:list={{ "border-t border-border/70": continued }}>
+<ul class="divide-y divide-border/70" class:list={{ "border-b border-border/70": continued }}>
   {entries.map(({ description, href, icon, name }) => (
     <li>
       <a
