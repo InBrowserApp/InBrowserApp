@@ -1,0 +1,19 @@
+{
+  "selectImage": "בחירת תמונה",
+  "replaceImage": "החלפת תמונה",
+  "dropImage": "או גררו תמונה לכאן",
+  "tryExample": "טעינת דוגמה",
+  "exampleName": "מסלולים צבעוניים.png",
+  "readingImage": "פותח את התמונה…",
+  "visionType": "סוג ראיית הצבעים",
+  "protan": "פרוטן \u2066(P)\u2069",
+  "deutan": "דאוטן \u2066(D)\u2069",
+  "tritan": "טריטן \u2066(T)\u2069",
+  "strength": "עוצמת ההדמיה",
+  "original": "מקור",
+  "simulated": "הדמיה",
+  "download": "הורדת PNG",
+  "exporting": "מייצא תמונת PNG…",
+  "readError": "פתחו תמונה סטטית בפורמט PNG,‏ JPG או WebP.",
+  "exportError": "לא ניתן לייצא את התמונה. נסו תמונה קטנה יותר."
+}

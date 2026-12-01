@@ -1,0 +1,19 @@
+{
+  "selectImage": "選擇圖片",
+  "replaceImage": "更換圖片",
+  "dropImage": "或將圖片拖曳到這裡",
+  "tryExample": "試用範例",
+  "exampleName": "彩色路線.png",
+  "readingImage": "正在開啟圖片…",
+  "visionType": "色覺類型",
+  "protan": "1 型色覺（P 型）",
+  "deutan": "2 型色覺（D 型）",
+  "tritan": "3 型色覺（T 型）",
+  "strength": "模擬強度",
+  "original": "原始圖片",
+  "simulated": "模擬結果",
+  "download": "下載 PNG",
+  "exporting": "正在匯出 PNG…",
+  "readError": "請開啟靜態 PNG、JPG 或 WebP 圖片。",
+  "exportError": "無法匯出圖片。請試用尺寸較小的圖片。"
+}

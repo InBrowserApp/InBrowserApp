@@ -1,0 +1,19 @@
+{
+  "selectImage": "画像を選ぶ",
+  "replaceImage": "画像を差し替え",
+  "dropImage": "またはここに画像をドロップ",
+  "tryExample": "サンプルを試す",
+  "exampleName": "色分けルート.png",
+  "readingImage": "画像を開いています…",
+  "visionType": "色覚のタイプ",
+  "protan": "1型色覚（P型）",
+  "deutan": "2型色覚（D型）",
+  "tritan": "3型色覚（T型）",
+  "strength": "シミュレーション強度",
+  "original": "元の画像",
+  "simulated": "シミュレーション結果",
+  "download": "PNG をダウンロード",
+  "exporting": "PNG を書き出しています…",
+  "readError": "PNG、JPG、WebP の静止画を選んでください。",
+  "exportError": "画像を書き出せませんでした。サイズの小さい画像を試してください。"
+}

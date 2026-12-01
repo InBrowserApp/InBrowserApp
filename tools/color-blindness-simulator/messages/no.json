@@ -1,0 +1,19 @@
+{
+  "selectImage": "Velg et bilde",
+  "replaceImage": "Bytt bilde",
+  "dropImage": "Eller dra et bilde hit",
+  "tryExample": "Prøv et eksempel",
+  "exampleName": "Fargede ruter.png",
+  "readingImage": "Åpner bildet…",
+  "visionType": "Type fargesyn",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Simuleringsstyrke",
+  "original": "Original",
+  "simulated": "Simulering",
+  "download": "Last ned PNG",
+  "exporting": "Eksporterer PNG…",
+  "readError": "Åpne et PNG-, JPG- eller WebP-bilde uten animasjon.",
+  "exportError": "Kunne ikke eksportere bildet. Prøv et mindre bilde."
+}

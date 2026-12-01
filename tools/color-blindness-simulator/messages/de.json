@@ -1,0 +1,19 @@
+{
+  "selectImage": "Bild auswählen",
+  "replaceImage": "Bild ersetzen",
+  "dropImage": "Oder ein Bild hierher ziehen",
+  "tryExample": "Beispiel ausprobieren",
+  "exampleName": "Routen.png",
+  "readingImage": "Bild wird geöffnet …",
+  "visionType": "Typ der Farbsehschwäche",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Simulationsstärke",
+  "original": "Original",
+  "simulated": "Simulation",
+  "download": "PNG herunterladen",
+  "exporting": "PNG wird exportiert …",
+  "readError": "Öffne ein statisches PNG-, JPG- oder WebP-Bild.",
+  "exportError": "Das Bild lässt sich nicht exportieren. Versuche es mit einem kleineren Bild."
+}

@@ -1,0 +1,19 @@
+{
+  "selectImage": "Escolher uma imagem",
+  "replaceImage": "Substituir imagem",
+  "dropImage": "Ou solte uma imagem aqui",
+  "tryExample": "Testar um exemplo",
+  "exampleName": "Rotas coloridas.png",
+  "readingImage": "Abrindo a imagem…",
+  "visionType": "Tipo de daltonismo",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Intensidade da simulação",
+  "original": "Original",
+  "simulated": "Simulação",
+  "download": "Baixar PNG",
+  "exporting": "Exportando PNG…",
+  "readError": "Abra uma imagem PNG, JPG ou WebP estática.",
+  "exportError": "Não foi possível exportar a imagem. Tente usar uma imagem menor."
+}

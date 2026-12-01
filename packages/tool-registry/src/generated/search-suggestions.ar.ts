@@ -538,6 +538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "code-screenshot-generator",
   },
   {
+    category: "image",
+    name: "محاكي عمى الألوان",
+    slug: "color-blindness-simulator",
+  },
+  {
     category: "web",
     name: "مدقق تباين الألوان",
     slug: "color-contrast-checker",

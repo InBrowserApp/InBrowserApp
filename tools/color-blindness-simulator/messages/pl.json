@@ -1,0 +1,19 @@
+{
+  "selectImage": "Wybierz obraz",
+  "replaceImage": "Zmień obraz",
+  "dropImage": "Lub przeciągnij tutaj obraz",
+  "tryExample": "Wypróbuj przykład",
+  "exampleName": "Kolorowe trasy.png",
+  "readingImage": "Otwieranie obrazu…",
+  "visionType": "Typ widzenia barw",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Siła symulacji",
+  "original": "Oryginał",
+  "simulated": "Symulacja",
+  "download": "Pobierz PNG",
+  "exporting": "Eksportowanie PNG…",
+  "readError": "Otwórz statyczny obraz PNG, JPG lub WebP.",
+  "exportError": "Nie udało się wyeksportować obrazu. Spróbuj użyć mniejszego obrazu."
+}

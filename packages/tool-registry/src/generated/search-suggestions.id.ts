@@ -538,6 +538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "code-screenshot-generator",
   },
   {
+    category: "image",
+    name: "Simulator Buta Warna",
+    slug: "color-blindness-simulator",
+  },
+  {
     category: "web",
     name: "Pemeriksa Kontras Warna",
     slug: "color-contrast-checker",

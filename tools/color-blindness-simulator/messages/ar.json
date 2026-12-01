@@ -1,0 +1,19 @@
+{
+  "selectImage": "اختر صورة",
+  "replaceImage": "استبدل الصورة",
+  "dropImage": "أو أفلت صورة هنا",
+  "tryExample": "جرّب مثالًا",
+  "exampleName": "مسارات ملوّنة.png",
+  "readingImage": "جارٍ فتح الصورة…",
+  "visionType": "نوع رؤية الألوان",
+  "protan": "بروتان \u2066(P)\u2069",
+  "deutan": "ديوتان \u2066(D)\u2069",
+  "tritan": "تريتان \u2066(T)\u2069",
+  "strength": "شدّة المحاكاة",
+  "original": "الصورة الأصلية",
+  "simulated": "المحاكاة",
+  "download": "تنزيل PNG",
+  "exporting": "جارٍ تصدير صورة PNG…",
+  "readError": "افتح صورة ثابتة بصيغة PNG أو JPG أو WebP.",
+  "exportError": "تعذّر تصدير الصورة. جرّب صورةً أصغر."
+}

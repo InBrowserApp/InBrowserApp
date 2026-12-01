@@ -1,0 +1,19 @@
+{
+  "selectImage": "选择图片",
+  "replaceImage": "更换图片",
+  "dropImage": "或将图片拖到此处",
+  "tryExample": "试用示例",
+  "exampleName": "彩色路线.png",
+  "readingImage": "正在打开图片…",
+  "visionType": "色觉类型",
+  "protan": "1 型色觉（P 型）",
+  "deutan": "2 型色觉（D 型）",
+  "tritan": "3 型色觉（T 型）",
+  "strength": "模拟强度",
+  "original": "原图",
+  "simulated": "模拟结果",
+  "download": "下载 PNG",
+  "exporting": "正在导出 PNG…",
+  "readError": "请打开静态 PNG、JPG 或 WebP 图片。",
+  "exportError": "无法导出图片。请试用尺寸更小的图片。"
+}

@@ -14084,6 +14084,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["prettier-code-formatter"],
   },
   {
+    slug: "color-blindness-simulator",
+    category: "image",
+    icon: "eye",
+    tags: [
+      "color",
+      "color-blindness",
+      "image",
+      "accessibility",
+      "protan",
+      "deutan",
+      "tritan",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي عمى الألوان",
+        description:
+          "حاكِ قصور رؤية الألوان في صورة PNG أو JPG أو WebP. قارن أنواع بروتان وديوتان وتريتان، واضبط شدّة المحاكاة، ونزّل النتيجة بصيغة PNG من متصفحك.",
+      },
+      de: {
+        name: "Farbenblindheit-Simulator",
+        description:
+          "Simuliere Farbsehschwächen in PNG-, JPG- oder WebP-Bildern. Vergleiche Protan, Deutan und Tritan, passe die Stärke an und lade das PNG im Browser herunter.",
+      },
+      en: {
+        name: "Color Blindness Simulator",
+        description:
+          "Simulate color vision deficiency on a PNG, JPG, or WebP image. Compare protan, deutan, and tritan views, adjust the strength, and download a PNG locally.",
+      },
+      es: {
+        name: "Simulador de daltonismo",
+        description:
+          "Simula deficiencias de la visión del color en imágenes PNG, JPG o WebP. Compara los tipos Protan, Deutan y Tritan, ajusta la intensidad y descarga un PNG.",
+      },
+      fr: {
+        name: "Simulateur de daltonisme",
+        description:
+          "Simulez le daltonisme sur une image PNG, JPG ou WebP. Comparez les types protan, deutan et tritan, réglez l’intensité et téléchargez le PNG depuis votre navigateur.",
+      },
+      he: {
+        name: "סימולטור עיוורון צבעים",
+        description:
+          "הדמו לקות בראיית צבעים בתמונת PNG,‏ JPG או WebP. השוו בין פרוטן, דאוטן וטריטן, התאימו את עוצמת ההדמיה והורידו את התוצאה כ־PNG ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "कलर ब्लाइंडनेस सिमुलेटर",
+        description:
+          "PNG, JPG या WebP इमेज में रंग दृष्टि की कमी का असर देखें। प्रोटान, ड्यूटान और ट्राइटान सिमुलेशन की तुलना करें, तीव्रता बदलें और ब्राउज़र से PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Simulator Buta Warna",
+        description:
+          "Simulasikan gangguan penglihatan warna pada gambar PNG, JPG, atau WebP. Bandingkan tipe Protan, Deutan, dan Tritan, atur intensitas, lalu unduh PNG dari browser.",
+      },
+      it: {
+        name: "Simulatore di daltonismo",
+        description:
+          "Simula il daltonismo su immagini PNG, JPG o WebP. Confronta i tipi Protan, Deutan e Tritan, regola l’intensità e scarica un PNG dal browser.",
+      },
+      ja: {
+        name: "色覚シミュレーター",
+        description:
+          "色覚の違いによる PNG、JPG、WebP 画像の見え方をシミュレーションします。P型、D型、T型を比較し、強度を調整して結果を PNG で保存できます。",
+      },
+      ko: {
+        name: "색각 이상 시뮬레이터",
+        description:
+          "색각 이상(색약·색맹)이 있는 경우 PNG, JPG, WebP 이미지가 어떻게 보이는지 비교해 보세요. P형, D형, T형의 시뮬레이션 강도를 조절하고 브라우저에서 PNG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Simulator Buta Warna",
+        description:
+          "Simulasikan kekurangan penglihatan warna pada imej PNG, JPG atau WebP. Bandingkan jenis Protan, Deutan dan Tritan, laraskan keamatan dan muat turun PNG daripada pelayar.",
+      },
+      nl: {
+        name: "Kleurenblindheid simuleren",
+        description:
+          "Simuleer kleurenblindheid op een PNG-, JPG- of WebP-afbeelding. Vergelijk protan, deutan en tritan, stel de sterkte in en download een PNG in je browser.",
+      },
+      no: {
+        name: "Simuler fargeblindhet",
+        description:
+          "Se hvordan fargene i et PNG-, JPG- eller WebP-bilde endrer seg ved fargeblindhet. Sammenlign protan, deutan og tritan, juster styrken og last ned en PNG.",
+      },
+      pl: {
+        name: "Symulator daltonizmu",
+        description:
+          "Zobacz, jak zmieniają się kolory obrazu PNG, JPG lub WebP przy daltonizmie. Porównaj typy protan, deutan i tritan, ustaw siłę efektu i pobierz PNG.",
+      },
+      pt: {
+        name: "Simulador de daltonismo",
+        description:
+          "Simule o daltonismo em imagens PNG, JPG ou WebP. Compare os tipos Protan, Deutan e Tritan, ajuste a intensidade e baixe um PNG no navegador.",
+      },
+      ru: {
+        name: "Симулятор дальтонизма",
+        description:
+          "Посмотрите, как меняются цвета PNG, JPG или WebP при дальтонизме. Сравните типы P, D и T, настройте силу эффекта и скачайте PNG прямо из браузера.",
+      },
+      sv: {
+        name: "Simulera färgblindhet",
+        description:
+          "Se hur färgerna i en PNG-, JPG- eller WebP-bild förändras vid färgblindhet. Jämför protan, deutan och tritan, justera styrkan och ladda ner en PNG.",
+      },
+      th: {
+        name: "เครื่องมือจำลองภาวะตาบอดสี",
+        description:
+          "จำลองความบกพร่องในการมองเห็นสีบนภาพ PNG, JPG หรือ WebP เปรียบเทียบแบบโพรแทน ดิวแทน และไตรแทน ปรับระดับการจำลอง แล้วดาวน์โหลด PNG จากเบราว์เซอร์",
+      },
+      tr: {
+        name: "Renk Körlüğü Simülatörü",
+        description:
+          "PNG, JPG veya WebP görselinde renk görme farklılıklarını simüle edin. Protan, Deutan ve Tritan görünümlerini karşılaştırın, düzeyi ayarlayın ve PNG'yi tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Trình mô phỏng mù màu",
+        description:
+          "Mô phỏng rối loạn sắc giác trên ảnh PNG, JPG hoặc WebP. So sánh ba dạng Protan, Deutan và Tritan, điều chỉnh cường độ và tải ảnh PNG ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "色觉模拟器",
+        description:
+          "模拟 PNG、JPG 或 WebP 图片在色盲或色弱情况下的观感。对照原图查看 P 型、D 型和 T 型色觉，调整模拟强度，并在浏览器中下载 PNG。",
+      },
+      "zh-TW": {
+        name: "色覺模擬器",
+        description:
+          "模擬 PNG、JPG 或 WebP 圖片在色盲或色弱情況下的觀感。對照原始圖片檢視 P 型、D 型與 T 型色覺，調整模擬強度，並在瀏覽器中下載 PNG。",
+      },
+    },
+    relatedGroups: ["web-colors"],
+    relatedTools: ["color-contrast-checker", "color-picker", "color-converter"],
+  },
+  {
     slug: "color-contrast-checker",
     category: "web",
     icon: "image",
@@ -95825,6 +95958,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["code-presentation"],
     relatedTools: ["prettier-code-formatter"],
+  },
+  "color-blindness-simulator": {
+    slug: "color-blindness-simulator",
+    category: "image",
+    icon: "eye",
+    tags: [
+      "color",
+      "color-blindness",
+      "image",
+      "accessibility",
+      "protan",
+      "deutan",
+      "tritan",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي عمى الألوان",
+        description:
+          "حاكِ قصور رؤية الألوان في صورة PNG أو JPG أو WebP. قارن أنواع بروتان وديوتان وتريتان، واضبط شدّة المحاكاة، ونزّل النتيجة بصيغة PNG من متصفحك.",
+      },
+      de: {
+        name: "Farbenblindheit-Simulator",
+        description:
+          "Simuliere Farbsehschwächen in PNG-, JPG- oder WebP-Bildern. Vergleiche Protan, Deutan und Tritan, passe die Stärke an und lade das PNG im Browser herunter.",
+      },
+      en: {
+        name: "Color Blindness Simulator",
+        description:
+          "Simulate color vision deficiency on a PNG, JPG, or WebP image. Compare protan, deutan, and tritan views, adjust the strength, and download a PNG locally.",
+      },
+      es: {
+        name: "Simulador de daltonismo",
+        description:
+          "Simula deficiencias de la visión del color en imágenes PNG, JPG o WebP. Compara los tipos Protan, Deutan y Tritan, ajusta la intensidad y descarga un PNG.",
+      },
+      fr: {
+        name: "Simulateur de daltonisme",
+        description:
+          "Simulez le daltonisme sur une image PNG, JPG ou WebP. Comparez les types protan, deutan et tritan, réglez l’intensité et téléchargez le PNG depuis votre navigateur.",
+      },
+      he: {
+        name: "סימולטור עיוורון צבעים",
+        description:
+          "הדמו לקות בראיית צבעים בתמונת PNG,‏ JPG או WebP. השוו בין פרוטן, דאוטן וטריטן, התאימו את עוצמת ההדמיה והורידו את התוצאה כ־PNG ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "कलर ब्लाइंडनेस सिमुलेटर",
+        description:
+          "PNG, JPG या WebP इमेज में रंग दृष्टि की कमी का असर देखें। प्रोटान, ड्यूटान और ट्राइटान सिमुलेशन की तुलना करें, तीव्रता बदलें और ब्राउज़र से PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Simulator Buta Warna",
+        description:
+          "Simulasikan gangguan penglihatan warna pada gambar PNG, JPG, atau WebP. Bandingkan tipe Protan, Deutan, dan Tritan, atur intensitas, lalu unduh PNG dari browser.",
+      },
+      it: {
+        name: "Simulatore di daltonismo",
+        description:
+          "Simula il daltonismo su immagini PNG, JPG o WebP. Confronta i tipi Protan, Deutan e Tritan, regola l’intensità e scarica un PNG dal browser.",
+      },
+      ja: {
+        name: "色覚シミュレーター",
+        description:
+          "色覚の違いによる PNG、JPG、WebP 画像の見え方をシミュレーションします。P型、D型、T型を比較し、強度を調整して結果を PNG で保存できます。",
+      },
+      ko: {
+        name: "색각 이상 시뮬레이터",
+        description:
+          "색각 이상(색약·색맹)이 있는 경우 PNG, JPG, WebP 이미지가 어떻게 보이는지 비교해 보세요. P형, D형, T형의 시뮬레이션 강도를 조절하고 브라우저에서 PNG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Simulator Buta Warna",
+        description:
+          "Simulasikan kekurangan penglihatan warna pada imej PNG, JPG atau WebP. Bandingkan jenis Protan, Deutan dan Tritan, laraskan keamatan dan muat turun PNG daripada pelayar.",
+      },
+      nl: {
+        name: "Kleurenblindheid simuleren",
+        description:
+          "Simuleer kleurenblindheid op een PNG-, JPG- of WebP-afbeelding. Vergelijk protan, deutan en tritan, stel de sterkte in en download een PNG in je browser.",
+      },
+      no: {
+        name: "Simuler fargeblindhet",
+        description:
+          "Se hvordan fargene i et PNG-, JPG- eller WebP-bilde endrer seg ved fargeblindhet. Sammenlign protan, deutan og tritan, juster styrken og last ned en PNG.",
+      },
+      pl: {
+        name: "Symulator daltonizmu",
+        description:
+          "Zobacz, jak zmieniają się kolory obrazu PNG, JPG lub WebP przy daltonizmie. Porównaj typy protan, deutan i tritan, ustaw siłę efektu i pobierz PNG.",
+      },
+      pt: {
+        name: "Simulador de daltonismo",
+        description:
+          "Simule o daltonismo em imagens PNG, JPG ou WebP. Compare os tipos Protan, Deutan e Tritan, ajuste a intensidade e baixe um PNG no navegador.",
+      },
+      ru: {
+        name: "Симулятор дальтонизма",
+        description:
+          "Посмотрите, как меняются цвета PNG, JPG или WebP при дальтонизме. Сравните типы P, D и T, настройте силу эффекта и скачайте PNG прямо из браузера.",
+      },
+      sv: {
+        name: "Simulera färgblindhet",
+        description:
+          "Se hur färgerna i en PNG-, JPG- eller WebP-bild förändras vid färgblindhet. Jämför protan, deutan och tritan, justera styrkan och ladda ner en PNG.",
+      },
+      th: {
+        name: "เครื่องมือจำลองภาวะตาบอดสี",
+        description:
+          "จำลองความบกพร่องในการมองเห็นสีบนภาพ PNG, JPG หรือ WebP เปรียบเทียบแบบโพรแทน ดิวแทน และไตรแทน ปรับระดับการจำลอง แล้วดาวน์โหลด PNG จากเบราว์เซอร์",
+      },
+      tr: {
+        name: "Renk Körlüğü Simülatörü",
+        description:
+          "PNG, JPG veya WebP görselinde renk görme farklılıklarını simüle edin. Protan, Deutan ve Tritan görünümlerini karşılaştırın, düzeyi ayarlayın ve PNG'yi tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Trình mô phỏng mù màu",
+        description:
+          "Mô phỏng rối loạn sắc giác trên ảnh PNG, JPG hoặc WebP. So sánh ba dạng Protan, Deutan và Tritan, điều chỉnh cường độ và tải ảnh PNG ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "色觉模拟器",
+        description:
+          "模拟 PNG、JPG 或 WebP 图片在色盲或色弱情况下的观感。对照原图查看 P 型、D 型和 T 型色觉，调整模拟强度，并在浏览器中下载 PNG。",
+      },
+      "zh-TW": {
+        name: "色覺模擬器",
+        description:
+          "模擬 PNG、JPG 或 WebP 圖片在色盲或色弱情況下的觀感。對照原始圖片檢視 P 型、D 型與 T 型色覺，調整模擬強度，並在瀏覽器中下載 PNG。",
+      },
+    },
+    relatedGroups: ["web-colors"],
+    relatedTools: ["color-contrast-checker", "color-picker", "color-converter"],
   },
   "color-contrast-checker": {
     slug: "color-contrast-checker",

@@ -1,0 +1,4 @@
+{
+  "name": "Color Blindness Simulator",
+  "description": "Simulate color vision deficiency on a PNG, JPG, or WebP image. Compare protan, deutan, and tritan views, adjust the strength, and download a PNG locally."
+}

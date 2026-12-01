@@ -114,6 +114,7 @@
     "@tool/cityhash64-hash-text-or-file": "workspace:*",
     "@tool/code-minifier": "workspace:*",
     "@tool/code-screenshot-generator": "workspace:*",
+    "@tool/color-blindness-simulator": "workspace:*",
     "@tool/color-contrast-checker": "workspace:*",
     "@tool/color-converter": "workspace:*",
     "@tool/color-picker": "workspace:*",

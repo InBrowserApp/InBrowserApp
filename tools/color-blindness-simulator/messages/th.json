@@ -1,0 +1,19 @@
+{
+  "selectImage": "เลือกภาพ",
+  "replaceImage": "เปลี่ยนภาพ",
+  "dropImage": "หรือลากภาพมาวางที่นี่",
+  "tryExample": "ลองใช้ภาพตัวอย่าง",
+  "exampleName": "เส้นทางแยกตามสี.png",
+  "readingImage": "กำลังเปิดภาพ…",
+  "visionType": "ประเภทการมองเห็นสี",
+  "protan": "โพรแทน (P)",
+  "deutan": "ดิวแทน (D)",
+  "tritan": "ไตรแทน (T)",
+  "strength": "ระดับการจำลอง",
+  "original": "ภาพต้นฉบับ",
+  "simulated": "ภาพจำลอง",
+  "download": "ดาวน์โหลด PNG",
+  "exporting": "กำลังส่งออก PNG…",
+  "readError": "โปรดเปิดภาพนิ่งรูปแบบ PNG, JPG หรือ WebP",
+  "exportError": "ส่งออกภาพไม่ได้ ลองใช้ภาพที่มีขนาดเล็กลง"
+}

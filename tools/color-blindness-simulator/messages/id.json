@@ -1,0 +1,19 @@
+{
+  "selectImage": "Pilih gambar",
+  "replaceImage": "Ganti gambar",
+  "dropImage": "Atau letakkan gambar di sini",
+  "tryExample": "Coba gambar contoh",
+  "exampleName": "Rute berwarna.png",
+  "readingImage": "Membuka gambar…",
+  "visionType": "Jenis penglihatan warna",
+  "protan": "Protan (P)",
+  "deutan": "Deutan (D)",
+  "tritan": "Tritan (T)",
+  "strength": "Intensitas simulasi",
+  "original": "Gambar asli",
+  "simulated": "Hasil simulasi",
+  "download": "Unduh PNG",
+  "exporting": "Mengekspor PNG…",
+  "readError": "Buka gambar statis berformat PNG, JPG, atau WebP.",
+  "exportError": "Gambar tidak dapat diekspor. Coba gambar dengan dimensi lebih kecil."
+}
