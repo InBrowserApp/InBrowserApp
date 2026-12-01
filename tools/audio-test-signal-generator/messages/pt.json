@@ -1,0 +1,21 @@
+{
+  "signal": "Sinal",
+  "tone": "Tom senoidal",
+  "sweep": "Varredura de frequência",
+  "whiteNoise": "Ruído branco",
+  "frequency": "Frequência (Hz)",
+  "startFrequency": "Frequência inicial (Hz)",
+  "endFrequency": "Frequência final (Hz)",
+  "duration": "Duração (segundos)",
+  "channel": "Canal estéreo",
+  "both": "Ambos os canais",
+  "left": "Só o esquerdo",
+  "right": "Só o direito",
+  "level": "Nível do sinal",
+  "play": "Reproduzir sinal",
+  "stop": "Parar",
+  "download": "Baixar WAV",
+  "playing": "Reproduzindo…",
+  "playError": "Não foi possível reproduzir o sinal. Tente novamente ou baixe o WAV.",
+  "fileFormat": "WAV estéreo · 48 kHz · PCM de 16 bits"
+}

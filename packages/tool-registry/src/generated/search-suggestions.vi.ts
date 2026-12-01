@@ -194,6 +194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Trình tạo tín hiệu kiểm tra âm thanh",
+    slug: "audio-test-signal-generator",
+  },
+  {
+    category: "audio",
     name: "Chuyển âm thanh thành văn bản",
     slug: "audio-to-text",
   },

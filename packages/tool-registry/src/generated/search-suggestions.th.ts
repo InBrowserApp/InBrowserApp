@@ -194,6 +194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "เครื่องสร้างสัญญาณทดสอบเสียง",
+    slug: "audio-test-signal-generator",
+  },
+  {
+    category: "audio",
     name: "แปลงเสียงเป็นข้อความ",
     slug: "audio-to-text",
   },

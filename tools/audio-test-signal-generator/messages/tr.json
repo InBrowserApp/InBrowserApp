@@ -1,0 +1,21 @@
+{
+  "signal": "Sinyal",
+  "tone": "Sinüs tonu",
+  "sweep": "Frekans taraması",
+  "whiteNoise": "Beyaz gürültü",
+  "frequency": "Frekans (Hz)",
+  "startFrequency": "Başlangıç frekansı (Hz)",
+  "endFrequency": "Bitiş frekansı (Hz)",
+  "duration": "Süre (saniye)",
+  "channel": "Stereo kanal",
+  "both": "İki kanal",
+  "left": "Yalnızca sol",
+  "right": "Yalnızca sağ",
+  "level": "Sinyal düzeyi",
+  "play": "Sinyali çal",
+  "stop": "Durdur",
+  "download": "WAV indir",
+  "playing": "Çalıyor…",
+  "playError": "Ses çalınamadı. Tekrar deneyin veya WAV dosyasını indirin.",
+  "fileFormat": "Stereo WAV · 48 kHz · 16 bit PCM"
+}

@@ -194,6 +194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音訊測試訊號產生器",
+    slug: "audio-test-signal-generator",
+  },
+  {
+    category: "audio",
     name: "錄音轉文字",
     slug: "audio-to-text",
   },

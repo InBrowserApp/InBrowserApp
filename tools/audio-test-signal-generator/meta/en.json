@@ -1,0 +1,4 @@
+{
+  "name": "Audio Test Signal Generator",
+  "description": "Generate a sine tone, frequency sweep, or white noise for speakers and headphones. Adjust the level, duration, and stereo channel, then play it or download a WAV."
+}

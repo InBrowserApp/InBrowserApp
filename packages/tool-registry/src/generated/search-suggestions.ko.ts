@@ -194,6 +194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "오디오 테스트 신호 생성기",
+    slug: "audio-test-signal-generator",
+  },
+  {
+    category: "audio",
     name: "음성을 텍스트로 변환",
     slug: "audio-to-text",
   },

@@ -4877,6 +4877,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-test-signal-generator",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "audio test signal",
+      "tone generator",
+      "sine wave",
+      "frequency sweep",
+      "white noise",
+      "speaker test",
+      "headphone channel test",
+      "WAV",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد إشارات اختبار الصوت",
+        description:
+          "ولّد نغمة جيبية أو مسحًا تردديًا أو ضوضاء بيضاء لاختبار مكبّرات الصوت وسماعات الرأس. اضبط المستوى والمدّة وقناة الستريو، ثم شغّل الإشارة أو نزّل ملف WAV.",
+      },
+      de: {
+        name: "Audio-Testsignalgenerator",
+        description:
+          "Erzeuge Sinustöne, Frequenzsweeps oder weißes Rauschen für Lautsprecher und Kopfhörer. Stelle Pegel, Dauer und Stereokanal ein und spiele das Signal ab oder lade es als WAV herunter.",
+      },
+      en: {
+        name: "Audio Test Signal Generator",
+        description:
+          "Generate a sine tone, frequency sweep, or white noise for speakers and headphones. Adjust the level, duration, and stereo channel, then play it or download a WAV.",
+      },
+      es: {
+        name: "Generador de señales de prueba de audio",
+        description:
+          "Genera un tono sinusoidal, un barrido de frecuencia o ruido blanco para probar altavoces y auriculares. Ajusta el nivel, la duración y el canal estéreo. Reproduce la señal o descarga un WAV.",
+      },
+      fr: {
+        name: "Générateur de signaux de test audio",
+        description:
+          "Générez un son sinusoïdal, un balayage de fréquences ou du bruit blanc pour tester des enceintes et des écouteurs. Réglez le niveau, la durée et le canal stéréo, puis écoutez ou téléchargez un WAV.",
+      },
+      he: {
+        name: "מחולל אותות לבדיקת שמע",
+        description:
+          "צרו צליל סינוס, סריקת תדרים או רעש לבן לבדיקת רמקולים ואוזניות. התאימו את רמת האות, את משכו ואת ערוץ הסטריאו, ואז נגנו אותו או הורידו קובץ WAV.",
+      },
+      hi: {
+        name: "ऑडियो टेस्ट सिग्नल जनरेटर",
+        description:
+          "स्पीकर और हेडफ़ोन की जाँच के लिए साइन टोन, फ़्रीक्वेंसी स्वीप या व्हाइट नॉइज़ बनाएँ। सिग्नल का स्तर, अवधि और स्टीरियो चैनल तय करें, फिर सुनें या WAV डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Sinyal Uji Audio",
+        description:
+          "Buat nada sinus, sapuan frekuensi, atau derau putih untuk menguji speaker dan headphone. Atur level, durasi, dan kanal stereo, lalu putar atau unduh WAV.",
+      },
+      it: {
+        name: "Generatore di segnali di test audio",
+        description:
+          "Genera un tono sinusoidale, uno sweep di frequenza o rumore bianco per provare altoparlanti e cuffie. Regola livello, durata e canale stereo, quindi riproduci il segnale o scarica un WAV.",
+      },
+      ja: {
+        name: "オーディオテスト信号ジェネレーター",
+        description:
+          "スピーカーやヘッドフォンのテスト用にサイン波、対数スイープ、ホワイトノイズを生成します。レベル、長さ、出力チャンネルを調整し、試聴や WAV の保存ができます。",
+      },
+      ko: {
+        name: "오디오 테스트 신호 생성기",
+        description:
+          "스피커와 헤드폰을 테스트할 사인파, 로그 스윕, 화이트 노이즈를 만드세요. 레벨, 길이, 스테레오 채널을 조절해 재생하거나 WAV로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Isyarat Ujian Audio",
+        description:
+          "Jana nada sinus, sapuan frekuensi atau hingar putih untuk menguji pembesar suara dan fon kepala. Laraskan aras, tempoh dan saluran stereo, kemudian mainkan atau muat turun WAV.",
+      },
+      nl: {
+        name: "Generator voor audiotestsignalen",
+        description:
+          "Genereer een sinustoon, frequentiesweep of witte ruis voor luidsprekers en koptelefoons. Stel niveau, duur en stereokanaal in en speel het signaal af of download een WAV-bestand.",
+      },
+      no: {
+        name: "Generator for lydtestsignaler",
+        description:
+          "Generer en sinustone, et frekvenssveip eller hvit støy for høyttalere og hodetelefoner. Velg nivå, varighet og stereokanal, og spill av signalet eller last ned en WAV-fil.",
+      },
+      pl: {
+        name: "Generator testowych sygnałów audio",
+        description:
+          "Generuj ton sinusoidalny, przemiatanie częstotliwości lub biały szum do testowania głośników i słuchawek. Ustaw poziom, czas trwania i kanał stereo, a następnie odsłuchaj sygnał lub pobierz plik WAV.",
+      },
+      pt: {
+        name: "Gerador de sinais de teste de áudio",
+        description:
+          "Gere um tom senoidal, uma varredura de frequência ou ruído branco para testar alto-falantes e fones. Ajuste o nível, a duração e o canal estéreo, depois reproduza o sinal ou baixe um WAV.",
+      },
+      ru: {
+        name: "Генератор тестовых аудиосигналов",
+        description:
+          "Генерируйте синусоидальный тон, частотный свип или белый шум для проверки колонок и наушников. Настройте уровень, длительность и стереоканал, затем воспроизведите сигнал или скачайте WAV.",
+      },
+      sv: {
+        name: "Generator för ljudtestsignaler",
+        description:
+          "Generera en sinuston, ett frekvenssvep eller vitt brus för högtalare och hörlurar. Ställ in nivå, längd och stereokanal och spela upp signalen eller ladda ned en WAV-fil.",
+      },
+      th: {
+        name: "เครื่องสร้างสัญญาณทดสอบเสียง",
+        description:
+          "สร้างเสียงคลื่นไซน์ สัญญาณกวาดความถี่ หรือสัญญาณรบกวนสีขาวเพื่อทดสอบลำโพงและหูฟัง ปรับระดับ ระยะเวลา และช่องสัญญาณสเตอริโอ แล้วเล่นหรือดาวน์โหลด WAV",
+      },
+      tr: {
+        name: "Ses Test Sinyali Üreteci",
+        description:
+          "Hoparlör ve kulaklıkları test etmek için sinüs tonu, frekans taraması veya beyaz gürültü oluşturun. Sinyal düzeyini, süreyi ve stereo kanalı ayarlayıp sesi çalın veya WAV olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo tín hiệu kiểm tra âm thanh",
+        description:
+          "Tạo âm sin, tín hiệu quét tần số hoặc nhiễu trắng để kiểm tra loa và tai nghe. Chỉnh mức tín hiệu, thời lượng và kênh stereo rồi phát hoặc tải tệp WAV.",
+      },
+      "zh-CN": {
+        name: "音频测试信号生成器",
+        description:
+          "生成正弦波、对数扫频或白噪声，测试扬声器和耳机。调整电平、时长和左右声道，在浏览器中试听或下载 WAV。",
+      },
+      "zh-TW": {
+        name: "音訊測試訊號產生器",
+        description:
+          "產生正弦波、對數掃頻或白噪音，測試喇叭與耳機。調整訊號位準、長度與輸出聲道，可在瀏覽器試聽或下載 WAV。",
+      },
+    },
+  },
+  {
     slug: "audio-to-text",
     category: "audio",
     secondaryCategories: ["text"],

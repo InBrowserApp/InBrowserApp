@@ -1,0 +1,21 @@
+{
+  "signal": "Signal",
+  "tone": "Sinuston",
+  "sweep": "Frequenzsweep",
+  "whiteNoise": "Weißes Rauschen",
+  "frequency": "Frequenz (Hz)",
+  "startFrequency": "Startfrequenz (Hz)",
+  "endFrequency": "Endfrequenz (Hz)",
+  "duration": "Dauer (Sekunden)",
+  "channel": "Stereokanal",
+  "both": "Beide Kanäle",
+  "left": "Nur links",
+  "right": "Nur rechts",
+  "level": "Signalpegel",
+  "play": "Signal abspielen",
+  "stop": "Stopp",
+  "download": "WAV herunterladen",
+  "playing": "Wird abgespielt…",
+  "playError": "Die Wiedergabe ist fehlgeschlagen. Versuche es erneut oder lade die WAV-Datei herunter.",
+  "fileFormat": "Stereo-WAV · 48 kHz · 16-Bit-PCM"
+}

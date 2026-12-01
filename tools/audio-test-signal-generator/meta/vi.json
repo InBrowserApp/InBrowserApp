@@ -1,0 +1,4 @@
+{
+  "name": "Trình tạo tín hiệu kiểm tra âm thanh",
+  "description": "Tạo âm sin, tín hiệu quét tần số hoặc nhiễu trắng để kiểm tra loa và tai nghe. Chỉnh mức tín hiệu, thời lượng và kênh stereo rồi phát hoặc tải tệp WAV."
+}

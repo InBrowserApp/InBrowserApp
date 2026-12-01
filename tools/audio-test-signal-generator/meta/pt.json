@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de sinais de teste de áudio",
+  "description": "Gere um tom senoidal, uma varredura de frequência ou ruído branco para testar alto-falantes e fones. Ajuste o nível, a duração e o canal estéreo, depois reproduza o sinal ou baixe um WAV."
+}

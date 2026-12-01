@@ -1,0 +1,4 @@
+{
+  "name": "Generator voor audiotestsignalen",
+  "description": "Genereer een sinustoon, frequentiesweep of witte ruis voor luidsprekers en koptelefoons. Stel niveau, duur en stereokanaal in en speel het signaal af of download een WAV-bestand."
+}

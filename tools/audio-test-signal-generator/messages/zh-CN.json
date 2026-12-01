@@ -1,0 +1,21 @@
+{
+  "signal": "信号类型",
+  "tone": "正弦波",
+  "sweep": "对数扫频",
+  "whiteNoise": "白噪声",
+  "frequency": "频率（Hz）",
+  "startFrequency": "起始频率（Hz）",
+  "endFrequency": "结束频率（Hz）",
+  "duration": "时长（秒）",
+  "channel": "输出声道",
+  "both": "双声道",
+  "left": "仅左声道",
+  "right": "仅右声道",
+  "level": "信号电平",
+  "play": "播放信号",
+  "stop": "停止",
+  "download": "下载 WAV",
+  "playing": "正在播放…",
+  "playError": "播放失败。请重试或下载 WAV。",
+  "fileFormat": "立体声 WAV · 48 kHz · 16 位 PCM"
+}

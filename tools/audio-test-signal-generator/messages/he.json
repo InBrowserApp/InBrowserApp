@@ -1,0 +1,21 @@
+{
+  "signal": "אות",
+  "tone": "צליל סינוס",
+  "sweep": "סריקת תדרים",
+  "whiteNoise": "רעש לבן",
+  "frequency": "תדר \u2066(Hz)\u2069",
+  "startFrequency": "תדר התחלה \u2066(Hz)\u2069",
+  "endFrequency": "תדר סיום \u2066(Hz)\u2069",
+  "duration": "משך (שניות)",
+  "channel": "ערוץ סטריאו",
+  "both": "שני הערוצים",
+  "left": "שמאל בלבד",
+  "right": "ימין בלבד",
+  "level": "רמת האות",
+  "play": "ניגון האות",
+  "stop": "עצירה",
+  "download": "הורדת WAV",
+  "playing": "מנגן…",
+  "playError": "הניגון נכשל. נסו שוב או הורידו את קובץ ה־WAV.",
+  "fileFormat": "WAV סטריאו · \u206648 kHz\u2069 · \u206616-bit PCM\u2069"
+}

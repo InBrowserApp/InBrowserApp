@@ -1,0 +1,21 @@
+{
+  "signal": "Signal",
+  "tone": "Sinustone",
+  "sweep": "Frekvenssveip",
+  "whiteNoise": "Hvit støy",
+  "frequency": "Frekvens (Hz)",
+  "startFrequency": "Startfrekvens (Hz)",
+  "endFrequency": "Sluttfrekvens (Hz)",
+  "duration": "Varighet (sekunder)",
+  "channel": "Stereokanal",
+  "both": "Begge kanaler",
+  "left": "Bare venstre",
+  "right": "Bare høyre",
+  "level": "Signalnivå",
+  "play": "Spill av signal",
+  "stop": "Stopp",
+  "download": "Last ned WAV",
+  "playing": "Spiller av…",
+  "playError": "Avspilling mislyktes. Prøv på nytt eller last ned WAV-filen.",
+  "fileFormat": "Stereo-WAV · 48 kHz · 16-biters PCM"
+}

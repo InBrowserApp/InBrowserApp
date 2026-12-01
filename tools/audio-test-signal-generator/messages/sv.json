@@ -1,0 +1,21 @@
+{
+  "signal": "Signal",
+  "tone": "Sinuston",
+  "sweep": "Frekvenssvep",
+  "whiteNoise": "Vitt brus",
+  "frequency": "Frekvens (Hz)",
+  "startFrequency": "Startfrekvens (Hz)",
+  "endFrequency": "Slutfrekvens (Hz)",
+  "duration": "Längd (sekunder)",
+  "channel": "Stereokanal",
+  "both": "Båda kanalerna",
+  "left": "Bara vänster",
+  "right": "Bara höger",
+  "level": "Signalnivå",
+  "play": "Spela upp signal",
+  "stop": "Stoppa",
+  "download": "Ladda ned WAV",
+  "playing": "Spelar upp…",
+  "playError": "Uppspelningen misslyckades. Försök igen eller ladda ned WAV-filen.",
+  "fileFormat": "Stereo-WAV · 48 kHz · 16-bitars PCM"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generator för ljudtestsignaler",
+  "description": "Generera en sinuston, ett frekvenssvep eller vitt brus för högtalare och hörlurar. Ställ in nivå, längd och stereokanal och spela upp signalen eller ladda ned en WAV-fil."
+}

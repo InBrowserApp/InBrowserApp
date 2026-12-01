@@ -1,0 +1,21 @@
+{
+  "signal": "Signaal",
+  "tone": "Sinustoon",
+  "sweep": "Frequentiesweep",
+  "whiteNoise": "Witte ruis",
+  "frequency": "Frequentie (Hz)",
+  "startFrequency": "Startfrequentie (Hz)",
+  "endFrequency": "Eindfrequentie (Hz)",
+  "duration": "Duur (seconden)",
+  "channel": "Stereokanaal",
+  "both": "Beide kanalen",
+  "left": "Alleen links",
+  "right": "Alleen rechts",
+  "level": "Signaalniveau",
+  "play": "Signaal afspelen",
+  "stop": "Stoppen",
+  "download": "WAV downloaden",
+  "playing": "Wordt afgespeeld…",
+  "playError": "Afspelen mislukt. Probeer het opnieuw of download het WAV-bestand.",
+  "fileFormat": "Stereo-WAV · 48 kHz · 16-bits PCM"
+}
