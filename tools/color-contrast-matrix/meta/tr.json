@@ -1,0 +1,4 @@
+{
+  "name": "Renk Kontrast Matrisi",
+  "description": "HEX renk paletindeki tüm metin ve arka plan eşleşmelerini karşılaştırın. Normal ve büyük metin için WCAG AA veya AAA kontrastını denetleyin, eşleşmeleri önizleyin ve CSV dosyasını indirin."
+}

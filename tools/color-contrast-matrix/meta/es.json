@@ -1,0 +1,4 @@
+{
+  "name": "Matriz de contraste de colores",
+  "description": "Compara el contraste de texto y fondo en una paleta HEX. Comprueba los niveles WCAG AA y AAA para texto normal y grande, prueba pares y exporta en CSV."
+}

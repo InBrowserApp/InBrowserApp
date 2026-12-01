@@ -1,0 +1,4 @@
+{
+  "name": "Fargekontrastmatrise",
+  "description": "Sammenlign alle par av tekst- og bakgrunnsfarger i en HEX-palett. Sjekk WCAG AA eller AAA for vanlig og stor tekst, forhåndsvis fargepar og last ned CSV."
+}

@@ -1,3 +1,4 @@
+import { colorLuminance, luminanceContrast } from "@workspace/color-contrast"
 import convert from "color-convert"
 import colorNames from "color-name"
 
@@ -187,11 +188,11 @@ export function resolveContrastColors(
 }
 
 export function relativeLuminance(rgba: RGBA): number {
-  const r = linearizeChannel(clampChannel(rgba.r) / MAX_CHANNEL)
-  const g = linearizeChannel(clampChannel(rgba.g) / MAX_CHANNEL)
-  const b = linearizeChannel(clampChannel(rgba.b) / MAX_CHANNEL)
-
-  return 0.2126 * r + 0.7152 * g + 0.0722 * b
+  return colorLuminance({
+    r: clampChannel(rgba.r),
+    g: clampChannel(rgba.g),
+    b: clampChannel(rgba.b),
+  })
 }
 
 export function contrastRatio(
@@ -200,12 +201,10 @@ export function contrastRatio(
   canvas: RGBA = WHITE
 ): number {
   const resolved = resolveContrastColors(foreground, background, canvas)
-  const foregroundLuminance = relativeLuminance(resolved.foreground)
-  const backgroundLuminance = relativeLuminance(resolved.background)
-  const lighter = Math.max(foregroundLuminance, backgroundLuminance)
-  const darker = Math.min(foregroundLuminance, backgroundLuminance)
-
-  return (lighter + 0.05) / (darker + 0.05)
+  return luminanceContrast(
+    relativeLuminance(resolved.foreground),
+    relativeLuminance(resolved.background)
+  )
 }
 
 function splitFunctionalArgs(body: string): Readonly<{
@@ -304,11 +303,6 @@ function parseNamedColor(input: string): RGBA | null {
     b: clampChannel(named[2]),
     a: 1,
   }
-}
-
-function linearizeChannel(channel: number): number {
-  if (channel <= 0.03928) return channel / 12.92
-  return ((channel + 0.055) / 1.055) ** 2.4
 }
 
 function formatAlpha(value: number): string {

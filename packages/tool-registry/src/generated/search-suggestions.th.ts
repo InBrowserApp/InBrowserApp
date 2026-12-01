@@ -549,6 +549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เมทริกซ์ความต่างสี",
+    slug: "color-contrast-matrix",
+  },
+  {
+    category: "web",
     name: "ตัวแปลงสี",
     slug: "color-converter",
   },

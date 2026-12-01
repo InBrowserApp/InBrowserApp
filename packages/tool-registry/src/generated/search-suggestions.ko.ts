@@ -549,6 +549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "색상 대비 매트릭스",
+    slug: "color-contrast-matrix",
+  },
+  {
+    category: "web",
     name: "색상 변환기",
     slug: "color-converter",
   },

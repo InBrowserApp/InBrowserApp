@@ -116,6 +116,7 @@
     "@tool/code-screenshot-generator": "workspace:*",
     "@tool/color-blindness-simulator": "workspace:*",
     "@tool/color-contrast-checker": "workspace:*",
+    "@tool/color-contrast-matrix": "workspace:*",
     "@tool/color-converter": "workspace:*",
     "@tool/color-picker": "workspace:*",
     "@tool/comic-image-extractor": "workspace:*",

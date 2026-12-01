@@ -1,0 +1,4 @@
+{
+  "name": "Matrice di contrasto dei colori",
+  "description": "Confronta il contrasto tra testo e sfondo in una palette HEX. Verifica i livelli WCAG AA e AAA per testo normale e grande, visualizza le coppie e scarica un CSV."
+}

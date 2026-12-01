@@ -1,0 +1,4 @@
+{
+  "name": "Macierz kontrastu kolorów",
+  "description": "Porównaj każdą parę kolorów tekstu i tła w palecie HEX. Sprawdź kontrast według WCAG AA lub AAA dla zwykłego i dużego tekstu, zobacz podgląd i pobierz CSV."
+}

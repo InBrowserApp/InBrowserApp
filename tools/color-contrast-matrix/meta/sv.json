@@ -1,0 +1,4 @@
+{
+  "name": "Färgkontrastmatris",
+  "description": "Jämför alla kombinationer av text- och bakgrundsfärger i en HEX-palett. Kontrollera WCAG AA eller AAA för normal och stor text, förhandsgranska färgparen och hämta CSV."
+}

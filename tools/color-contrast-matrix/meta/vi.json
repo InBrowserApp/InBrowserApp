@@ -1,0 +1,4 @@
+{
+  "name": "Ma trận độ tương phản màu",
+  "description": "So sánh mọi cặp màu chữ và màu nền trong bảng màu HEX. Kiểm tra độ tương phản WCAG AA hoặc AAA cho chữ cỡ thường và cỡ lớn, xem trước từng cặp và tải CSV."
+}

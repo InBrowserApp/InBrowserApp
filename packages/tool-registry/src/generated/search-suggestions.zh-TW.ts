@@ -549,6 +549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "色彩對比度矩陣",
+    slug: "color-contrast-matrix",
+  },
+  {
+    category: "web",
     name: "顏色轉換器",
     slug: "color-converter",
   },

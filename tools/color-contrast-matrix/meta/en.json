@@ -1,0 +1,4 @@
+{
+  "name": "Color Contrast Matrix",
+  "description": "Compare every text and background pair in a HEX color palette. Check WCAG AA or AAA contrast for normal and large text, preview pairs, and download a CSV."
+}

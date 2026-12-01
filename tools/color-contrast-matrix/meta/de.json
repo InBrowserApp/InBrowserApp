@@ -1,0 +1,4 @@
+{
+  "name": "Farbkontrast-Matrix",
+  "description": "Prüfe Text- und Hintergrundfarben einer HEX-Palette nach WCAG AA und AAA für normalen und großen Text. Sieh dir Farbpaare an und exportiere die Matrix als CSV."
+}

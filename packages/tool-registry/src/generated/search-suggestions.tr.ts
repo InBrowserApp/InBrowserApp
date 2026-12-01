@@ -549,6 +549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Renk Kontrast Matrisi",
+    slug: "color-contrast-matrix",
+  },
+  {
+    category: "web",
     name: "Renk Dönüştürücü",
     slug: "color-converter",
   },
