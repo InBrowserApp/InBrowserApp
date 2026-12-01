@@ -2144,6 +2144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Shapefile과 GeoJSON 변환",
+    slug: "shapefile-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "Shapefile 뷰어",
     slug: "shapefile-viewer",
   },

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Mở Shapefile hoặc GeoJSON",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả tệp vào đây",
+  "privacy": "Các tệp được xử lý trong trình duyệt.",
+  "example": "Dùng thử GeoJSON mẫu",
+  "reading": "Đang chuyển đổi tệp…",
+  "invalid": "Không thể chuyển đổi các tệp này. Hãy chọn một tệp GeoJSON, ZIP Shapefile hoặc các tệp thành phần tương ứng.",
+  "invalidCoordinates": "Hãy dùng GeoJSON có tọa độ kinh độ và vĩ độ WGS 84.",
+  "layer": "Lớp Shapefile",
+  "features": "Đối tượng",
+  "assumedCrs": "Lớp này không có tệp phép chiếu. Tọa độ được coi là kinh độ và vĩ độ WGS 84.",
+  "unmapped": "Hãy cung cấp tệp .prj tương ứng với hệ tọa độ được hỗ trợ để chuyển lớp này sang WGS 84.",
+  "empty": "Lớp này không có hình học để hiển thị.",
+  "map": "Xem trước hình học",
+  "fit": "Hiển thị toàn bộ hình học",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ",
+  "downloadGeojson": "Tải GeoJSON",
+  "downloadShapefile": "Tải ZIP Shapefile",
+  "skipped": "Đối tượng không có hình học đã bỏ qua"
+}

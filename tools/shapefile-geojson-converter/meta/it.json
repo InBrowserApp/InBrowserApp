@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore Shapefile e GeoJSON",
+  "description": "Converti uno Shapefile Esri in ZIP o i file associati in GeoJSON, oppure crea uno Shapefile ZIP da GeoJSON. Visualizza l’anteprima della geometria e scarica il risultato nel browser."
+}

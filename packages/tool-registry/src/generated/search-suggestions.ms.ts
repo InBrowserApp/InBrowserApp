@@ -2144,6 +2144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Penukar Shapefile & GeoJSON",
+    slug: "shapefile-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "Pemapar Shapefile",
     slug: "shapefile-viewer",
   },

@@ -2144,6 +2144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Konwerter Shapefile i GeoJSON",
+    slug: "shapefile-geojson-converter",
+  },
+  {
+    category: "geo",
     name: "Przeglądarka Shapefile",
     slug: "shapefile-viewer",
   },

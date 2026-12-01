@@ -1,0 +1,22 @@
+{
+  "chooseFile": "פתיחת Shapefile או GeoJSON",
+  "changeFile": "החלפת קבצים",
+  "dropHint": "או גררו לכאן קבצים",
+  "privacy": "הקבצים נשארים בדפדפן שלכם.",
+  "example": "טעינת דוגמת GeoJSON",
+  "reading": "הקבצים עוברים המרה…",
+  "invalid": "לא ניתן להמיר את הקבצים. בחרו קובץ GeoJSON אחד, ארכיון ZIP של Shapefile או קובצי Shapefile תואמים.",
+  "invalidCoordinates": "השתמשו בקובץ GeoJSON עם קואורדינטות של קו אורך וקו רוחב ב־WGS 84.",
+  "layer": "שכבת Shapefile",
+  "features": "ישויות גאוגרפיות",
+  "skipped": "ישויות ללא גאומטריה שדולגו",
+  "assumedCrs": "לשכבה הזאת אין קובץ היטל. הקואורדינטות שלה מזוהות כקווי אורך ורוחב ב־WGS 84.",
+  "unmapped": "צרפו קובץ ‎.prj תואם עם מערכת קואורדינטות נתמכת כדי להמיר את השכבה ל־WGS 84.",
+  "empty": "בשכבה הזאת אין גאומטריות להצגה.",
+  "map": "תצוגה מקדימה של הגאומטריה",
+  "fit": "התאמת המפה לגאומטריה",
+  "zoomIn": "התקרבות",
+  "zoomOut": "התרחקות",
+  "downloadGeojson": "הורדת GeoJSON",
+  "downloadShapefile": "הורדת Shapefile כ־ZIP"
+}

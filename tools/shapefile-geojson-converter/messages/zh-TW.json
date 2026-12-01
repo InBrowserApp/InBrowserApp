@@ -1,0 +1,22 @@
+{
+  "chooseFile": "開啟 Shapefile 或 GeoJSON",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖放至此",
+  "privacy": "檔案只在瀏覽器中處理。",
+  "example": "試用 GeoJSON 範例",
+  "reading": "正在轉換檔案…",
+  "invalid": "無法轉換這些檔案。請選擇一個 GeoJSON 檔案、Shapefile ZIP 或配套的 Shapefile 檔案。",
+  "invalidCoordinates": "請使用 WGS 84 經緯度座標的 GeoJSON。",
+  "layer": "Shapefile 圖層",
+  "features": "圖徵",
+  "assumedCrs": "此圖層沒有投影檔，座標會按 WGS 84 經緯度處理。",
+  "unmapped": "請提供使用受支援座標系統的配套 .prj 檔案，以便將此圖層轉換為 WGS 84。",
+  "empty": "此圖層沒有可顯示的幾何。",
+  "map": "幾何預覽",
+  "fit": "縮放至幾何範圍",
+  "zoomIn": "放大",
+  "zoomOut": "縮小",
+  "downloadGeojson": "下載 GeoJSON",
+  "downloadShapefile": "下載 Shapefile ZIP",
+  "skipped": "已略過無幾何的圖徵"
+}

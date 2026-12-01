@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Buka Shapefile atau GeoJSON",
+  "changeFile": "Tukar fail",
+  "dropHint": "atau lepaskan fail di sini",
+  "privacy": "Fail diproses dalam pelayar anda.",
+  "example": "Cuba contoh GeoJSON",
+  "reading": "Menukar fail…",
+  "invalid": "Fail ini tidak dapat ditukar. Pilih satu fail GeoJSON, ZIP Shapefile atau komponen Shapefile yang sepadan.",
+  "invalidCoordinates": "Gunakan GeoJSON dengan koordinat longitud dan latitud WGS 84.",
+  "layer": "Lapisan Shapefile",
+  "features": "Ciri",
+  "assumedCrs": "Lapisan ini tiada fail unjuran. Koordinatnya dianggap sebagai longitud dan latitud WGS 84.",
+  "unmapped": "Sertakan fail .prj yang sepadan dengan sistem koordinat yang disokong untuk menukar lapisan ini kepada WGS 84.",
+  "empty": "Lapisan ini tiada geometri untuk dipaparkan.",
+  "map": "Pratonton geometri",
+  "fit": "Muatkan keseluruhan geometri",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar",
+  "downloadGeojson": "Muat turun GeoJSON",
+  "downloadShapefile": "Muat turun ZIP Shapefile",
+  "skipped": "Ciri tanpa geometri yang dilangkau"
+}

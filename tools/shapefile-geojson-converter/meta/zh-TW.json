@@ -1,0 +1,4 @@
+{
+  "name": "Shapefile 與 GeoJSON 互轉",
+  "description": "將 Esri Shapefile ZIP 或配套檔案轉換為 GeoJSON，也可將 GeoJSON 轉換為 Shapefile ZIP。在瀏覽器中預覽幾何並下載結果。"
+}

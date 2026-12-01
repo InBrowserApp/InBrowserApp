@@ -1,7 +1,7 @@
 import { unzipSync } from "fflate"
 import proj4 from "proj4"
 import { parseDbf, parseShp } from "shpjs"
-import { positionsOf } from "@workspace/geospatial/geojson"
+import { positionsOf } from "./geojson"
 import type { Feature, Geometry, GeoJsonProperties } from "geojson"
 
 type LayerFeature = Feature<Geometry | null>

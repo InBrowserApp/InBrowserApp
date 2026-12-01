@@ -38,6 +38,7 @@ catalog:
   three: 0.187.0
   "@types/three": 0.187.0
   world-atlas: ^2.0.2
+  mapshaper: 0.8.14
   topojson-client: ^3.1.0
   leaflet: ^1.9.4
   "@types/topojson-client": ^3.1.5
@@ -416,6 +417,9 @@ allowBuilds:
   ip-set: false
   node-datachannel: false
   utp-native: false
+  # Mapshaper uses its prebuilt browser assets.
+  better-sqlite3: false
+  msgpackr-extract: false
   core-js: false
   core-js-pure: false
   es5-ext: false

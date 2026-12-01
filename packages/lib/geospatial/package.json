@@ -6,10 +6,17 @@
   "exports": {
     "./geojson": "./src/geojson.ts",
     "./gpx": "./src/gpx.ts",
-    "./xml": "./src/xml.ts"
+    "./xml": "./src/xml.ts",
+    "./shapefile": "./src/shapefile.ts",
+    "./mapshaper": "./src/mapshaper.ts"
   },
   "dependencies": {
     "@types/geojson": "catalog:",
-    "saxes": "catalog:"
+    "saxes": "catalog:",
+    "shpjs": "catalog:",
+    "fflate": "catalog:",
+    "proj4": "catalog:",
+    "@types/shpjs": "catalog:",
+    "mapshaper": "catalog:"
   }
 }

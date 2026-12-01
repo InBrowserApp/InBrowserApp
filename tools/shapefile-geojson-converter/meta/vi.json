@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển đổi Shapefile và GeoJSON",
+  "description": "Chuyển ZIP Esri Shapefile hoặc các tệp đi kèm sang GeoJSON, hay chuyển GeoJSON thành ZIP Shapefile. Xem trước hình học và tải kết quả trong trình duyệt."
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "فتح Shapefile أو GeoJSON",
+  "changeFile": "تغيير الملفات",
+  "dropHint": "أو أفلت الملفات هنا",
+  "privacy": "تبقى ملفاتك في متصفحك.",
+  "example": "تجربة مثال GeoJSON",
+  "reading": "جارٍ تحويل الملفات…",
+  "invalid": "تعذّر تحويل الملفات. اختر ملف GeoJSON واحدًا أو أرشيف Shapefile بصيغة ZIP أو ملفات Shapefile المتطابقة.",
+  "invalidCoordinates": "استخدم ملف GeoJSON بإحداثيات خط الطول وخط العرض وفق نظام WGS 84.",
+  "layer": "طبقة Shapefile",
+  "features": "المعالم",
+  "skipped": "معالم بلا أشكال هندسية تم تخطّيها",
+  "assumedCrs": "لا يوجد ملف إسقاط لهذه الطبقة. تُفسَّر إحداثياتها على أنها خطوط طول وعرض بنظام WGS 84.",
+  "unmapped": "أرفق ملف ‎.prj مطابقًا يحدد نظام إحداثيات مدعومًا لتحويل هذه الطبقة إلى WGS 84.",
+  "empty": "لا تحتوي هذه الطبقة على أشكال هندسية يمكن عرضها.",
+  "map": "معاينة الأشكال الهندسية",
+  "fit": "إظهار جميع الأشكال",
+  "zoomIn": "تكبير",
+  "zoomOut": "تصغير",
+  "downloadGeojson": "تنزيل GeoJSON",
+  "downloadShapefile": "تنزيل Shapefile بصيغة ZIP"
+}

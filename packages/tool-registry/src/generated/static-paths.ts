@@ -39378,6 +39378,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "shapefile-geojson-converter",
+    language: "ar",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "de",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "en",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "es",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "fr",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "he",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "hi",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "id",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "it",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "ja",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "ko",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "ms",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "nl",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "no",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "pl",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "pt",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "ru",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "sv",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "th",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "tr",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "vi",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "shapefile-geojson-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "shapefile-viewer",
     language: "ar",
   },

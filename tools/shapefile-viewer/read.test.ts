@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs"
 import { unzipSync } from "fflate"
 import { expect, test } from "vitest"
-import { readShapefiles } from "./read"
+import { readShapefiles } from "@workspace/geospatial/shapefile"
 
 function archive(name: string) {
   return new Uint8Array(readFileSync(`tools/shapefile-viewer/${name}`))

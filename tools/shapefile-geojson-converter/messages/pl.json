@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Otwórz Shapefile lub GeoJSON",
+  "changeFile": "Zmień pliki",
+  "dropHint": "lub upuść tutaj pliki",
+  "privacy": "Pliki pozostają w przeglądarce.",
+  "example": "Wypróbuj przykład GeoJSON",
+  "reading": "Konwertowanie plików…",
+  "invalid": "Nie udało się przekonwertować plików. Wybierz jeden plik GeoJSON, archiwum Shapefile ZIP albo zestaw odpowiadających sobie plików Shapefile.",
+  "invalidCoordinates": "Użyj pliku GeoJSON z długością i szerokością geograficzną w układzie WGS 84.",
+  "layer": "Warstwa Shapefile",
+  "features": "Obiekty",
+  "skipped": "Pominięte obiekty bez geometrii",
+  "assumedCrs": "Ta warstwa nie ma pliku odwzorowania. Współrzędne są interpretowane jako długość i szerokość geograficzna w układzie WGS 84.",
+  "unmapped": "Dołącz odpowiedni plik .prj z obsługiwanym układem współrzędnych, aby przeliczyć współrzędne tej warstwy do WGS 84.",
+  "empty": "Ta warstwa nie zawiera geometrii do wyświetlenia.",
+  "map": "Podgląd geometrii",
+  "fit": "Dopasuj widok do geometrii",
+  "zoomIn": "Przybliż",
+  "zoomOut": "Oddal",
+  "downloadGeojson": "Pobierz GeoJSON",
+  "downloadShapefile": "Pobierz Shapefile ZIP"
+}

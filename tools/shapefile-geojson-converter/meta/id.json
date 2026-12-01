@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Shapefile & GeoJSON",
+  "description": "Konversi ZIP Esri Shapefile atau file komponennya ke GeoJSON, atau ubah GeoJSON menjadi ZIP Shapefile. Pratinjau geometri dan unduh hasilnya di browser."
+}

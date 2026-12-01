@@ -1,0 +1,22 @@
+{
+  "chooseFile": "シェープファイルまたはGeoJSONを開く",
+  "changeFile": "ファイルを変更",
+  "dropHint": "またはここにファイルをドロップ",
+  "privacy": "ファイルはブラウザ内で処理されます。",
+  "example": "GeoJSONのサンプルを試す",
+  "reading": "ファイルを変換中…",
+  "invalid": "ファイルを変換できませんでした。GeoJSONファイル1つ、シェープファイルのZIP、または対応する関連ファイルを選択してください。",
+  "invalidCoordinates": "WGS 84の経度・緯度を使ったGeoJSONを指定してください。",
+  "layer": "シェープファイルのレイヤー",
+  "features": "地物",
+  "assumedCrs": "このレイヤーには投影ファイルがありません。座標はWGS 84の経度・緯度として扱われます。",
+  "unmapped": "このレイヤーをWGS 84に変換するには、対応する座標参照系の.prjファイルを含めてください。",
+  "empty": "このレイヤーには表示できるジオメトリがありません。",
+  "map": "ジオメトリのプレビュー",
+  "fit": "ジオメトリ全体を表示",
+  "zoomIn": "拡大",
+  "zoomOut": "縮小",
+  "downloadGeojson": "GeoJSONをダウンロード",
+  "downloadShapefile": "シェープファイルのZIPをダウンロード",
+  "skipped": "ジオメトリがなくスキップした地物"
+}
