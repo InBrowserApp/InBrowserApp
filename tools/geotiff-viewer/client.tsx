@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react"
+import { useEffect, useId, useRef, useState } from "react"
 import { DocumentIconButton } from "@workspace/ui/components/tool/document-icon-button"
 import { DocumentWorkspace } from "@workspace/ui/components/tool/document-workspace"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
@@ -24,6 +24,8 @@ import type english from "./messages/en.json"
 import type { RasterDetails, RasterPreview } from "./raster"
 
 export type Messages = { readonly [Key in keyof typeof english]: string }
+
+type RasterRequest = { source: File | "example"; band?: number }
 
 function Details({
   details,
@@ -79,10 +81,8 @@ export default function Client({
   messages: Messages
   lang: string
 }) {
-  const [request, setRequest] = useState<{
-    source: File | "example"
-    band?: number
-  }>()
+  const [request, setRequest] = useState<RasterRequest>()
+  const activeRequest = useRef<RasterRequest>(undefined)
   const source = request?.source
   const band = request?.band
   const [loaded, setLoaded] = useState<{ file: File; preview: RasterPreview }>()
@@ -92,11 +92,16 @@ export default function Client({
   const file = source === "example" ? (loaded?.file ?? null) : (source ?? null)
   const result = loaded?.preview
 
+  function read(next: RasterRequest | undefined) {
+    activeRequest.current = next
+    setRequest(next)
+  }
+
   function open(next: File | "example" | null) {
     setZoom(1)
     setLoaded(undefined)
     setError(false)
-    setRequest(next ? { source: next } : undefined)
+    read(next ? { source: next } : undefined)
   }
 
   useEffect(() => {
@@ -108,13 +113,14 @@ export default function Client({
       data,
     }: MessageEvent<{ file: File; preview: RasterPreview } | null>) => {
       worker.terminate()
+      if (activeRequest.current !== request) return
       if (data) setLoaded(data)
       else setError(true)
     }
     worker.onerror = (event) => {
       event.preventDefault()
       worker.terminate()
-      setError(true)
+      if (activeRequest.current === request) setError(true)
     }
     worker.postMessage(request)
     return () => worker.terminate()
@@ -189,7 +195,7 @@ export default function Client({
                   value={band ?? result.band}
                   onChange={(event) => {
                     setError(false)
-                    setRequest({
+                    read({
                       source: file!,
                       band: Number(event.target.value),
                     })

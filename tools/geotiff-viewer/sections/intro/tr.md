@@ -4,7 +4,7 @@ Bir .tif veya .tiff dosyası seçin ya da dosyayı görüntüleyiciye sürükley
 
 ## Rasterı veya tek bir bandı görüntüleyin
 
-**Görünüm** menüsünden tek bir bandı ya da varsa renkli görüntüyü seçin. Görüntüleyici, ayrıntıları belirginleştirmek için tek banttaki değerleri tüm gri ton aralığına yayar. Dosyanın NoData değerine eşit pikseller saydam görünür. Büyük rasterların önizlemesi, pikseller örneklenerek oluşturulur. Ayrıntıları görmek için yakınlaştırın, görüntünün tamamına dönmek için **Rasterı ekrana sığdır** seçeneğini kullanın.
+**Görünüm** menüsünden tek bir bandı ya da varsa renkli görüntüyü seçin. Görüntüleyici, ayrıntıları belirginleştirmek için tek banttaki değerleri tüm gri ton aralığına yayar. Tek bant önizlemesinde, değeri dosyanın NoData değerine eşit olan pikseller saydam görünür. Büyük rasterların önizlemesi, pikseller örneklenerek oluşturulur. Ayrıntıları görmek için yakınlaştırın, görüntünün tamamına dönmek için **Rasterı ekrana sığdır** seçeneğini kullanın.
 
 ## GeoTIFF’i PNG olarak dışa aktarın
 

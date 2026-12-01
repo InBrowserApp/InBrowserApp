@@ -4,7 +4,7 @@ Kies een .tif- of .tiff-bestand of sleep het naar de viewer. Wil je de viewer zo
 
 ## Het raster of afzonderlijke banden bekijken
 
-Gebruik **Weergave** om het kleurenbeeld te kiezen, als dat beschikbaar is, of een afzonderlijke band. De viewer spreidt de waarden van één band over het grijswaardenbereik, zodat details beter zichtbaar worden. Pixels met de NoData-waarde uit het bestand worden transparant weergegeven. Van grote rasters toont de viewer een weergave met minder pixels. Zoom in om details te bekijken en kies **Hele raster tonen** om terug te keren naar de volledige afbeelding.
+Gebruik **Weergave** om het kleurenbeeld te kiezen, als dat beschikbaar is, of een afzonderlijke band. De viewer spreidt de waarden van één band over het grijswaardenbereik, zodat details beter zichtbaar worden. In de weergave van één band zijn pixels met de NoData-waarde uit het bestand transparant. Van grote rasters toont de viewer een weergave met minder pixels. Zoom in om details te bekijken en kies **Hele raster tonen** om terug te keren naar de volledige afbeelding.
 
 ## GeoTIFF exporteren als PNG
 

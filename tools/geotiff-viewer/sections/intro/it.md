@@ -4,7 +4,7 @@ Scegli un file .tif o .tiff oppure trascinalo nel visualizzatore. Se non hai un 
 
 ## Visualizzare un raster o una singola banda
 
-In **Visualizzazione**, scegli l’immagine a colori, se disponibile, o seleziona una singola banda. Il visualizzatore distribuisce i valori della banda sull’intera scala di grigi per evidenziare i dettagli. I pixel che corrispondono al valore NoData del file appaiono trasparenti. Per i raster di grandi dimensioni, l’anteprima si basa su un campionamento. Ingrandisci l’immagine per esaminarla e seleziona **Inquadra il raster** per tornare alla vista completa.
+In **Visualizzazione**, scegli l’immagine a colori, se disponibile, o seleziona una singola banda. Il visualizzatore distribuisce i valori della banda sull’intera scala di grigi per evidenziare i dettagli. Nell’anteprima di una singola banda, i pixel che corrispondono al valore NoData del file appaiono trasparenti. Per i raster di grandi dimensioni, l’anteprima si basa su un campionamento. Ingrandisci l’immagine per esaminarla e seleziona **Inquadra il raster** per tornare alla vista completa.
 
 ## Esportare un GeoTIFF come PNG
 

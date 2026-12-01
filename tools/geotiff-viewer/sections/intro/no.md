@@ -4,7 +4,7 @@ Velg en .tif- eller .tiff-fil eller dra den inn i viseren. Vil du prøve uten eg
 
 ## Vis rasteret eller ett bånd om gangen
 
-Under **Visning** kan du velge fargebildet, hvis det finnes, eller et enkelt bånd. Viseren fordeler verdiene fra ett bånd over hele gråtoneskalaen for å få fram detaljene. Piksler med filens NoData-verdi vises som gjennomsiktige. Store rastere vises med færre piksler. Zoom inn for å undersøke forhåndsvisningen, og velg **Vis hele rasteret** for å gå tilbake til hele bildet.
+Under **Visning** kan du velge fargebildet, hvis det finnes, eller et enkelt bånd. Viseren fordeler verdiene fra ett bånd over hele gråtoneskalaen for å få fram detaljene. I forhåndsvisningen av ett enkelt bånd er piksler med filens NoData-verdi gjennomsiktige. Store rastere vises med færre piksler. Zoom inn for å undersøke forhåndsvisningen, og velg **Vis hele rasteret** for å gå tilbake til hele bildet.
 
 ## Eksporter GeoTIFF som PNG
 

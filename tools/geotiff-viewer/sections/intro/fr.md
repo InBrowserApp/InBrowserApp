@@ -4,7 +4,7 @@ Choisissez un fichier .tif ou .tiff, ou déposez-le dans la visionneuse. Pour d�
 
 ## Visualiser un raster ou une seule bande
 
-Dans **Affichage**, choisissez l’image en couleurs si elle est disponible, ou sélectionnez une bande. La visionneuse étend les valeurs de chaque bande sur toute la gamme de gris pour faire ressortir les détails. Les pixels qui correspondent à la valeur NoData du fichier apparaissent transparents. L’aperçu des grands rasters repose sur un échantillonnage. Utilisez le zoom avant pour examiner les détails et sélectionnez **Cadrer sur le raster** pour retrouver l’image entière.
+Dans **Affichage**, choisissez l’image en couleurs si elle est disponible, ou sélectionnez une bande. La visionneuse étend les valeurs de chaque bande sur toute la gamme de gris pour faire ressortir les détails. Dans l’aperçu d’une seule bande, les pixels qui correspondent à la valeur NoData du fichier apparaissent transparents. L’aperçu des grands rasters repose sur un échantillonnage. Utilisez le zoom avant pour examiner les détails et sélectionnez **Cadrer sur le raster** pour retrouver l’image entière.
 
 ## Exporter un GeoTIFF en PNG
 

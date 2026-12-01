@@ -4,7 +4,7 @@ Elige un archivo .tif o .tiff o suéltalo en el visor. Si no tienes un archivo a
 
 ## Visualizar un ráster o una sola banda
 
-En **Vista**, elige la imagen en color si está disponible o selecciona una banda. El visor distribuye los valores de la banda por toda la escala de grises para resaltar los detalles. Los píxeles que coinciden con el valor NoData del archivo se muestran transparentes. Para los rásteres grandes, la vista previa se genera mediante muestreo. Acerca la imagen para examinar los detalles y selecciona **Ajustar al ráster** para volver a verla completa.
+En **Vista**, elige la imagen en color si está disponible o selecciona una banda. El visor distribuye los valores de la banda por toda la escala de grises para resaltar los detalles. En la vista previa de una sola banda, los píxeles que coinciden con el valor NoData del archivo se muestran transparentes. Para los rásteres grandes, la vista previa se genera mediante muestreo. Acerca la imagen para examinar los detalles y selecciona **Ajustar al ráster** para volver a verla completa.
 
 ## Exportar GeoTIFF a PNG
 

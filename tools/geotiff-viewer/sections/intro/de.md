@@ -4,7 +4,7 @@ Wähle eine .tif- oder .tiff-Datei aus oder ziehe sie in den Betrachter. Wenn du
 
 ## Das Raster oder einzelne Bänder ansehen
 
-Unter **Anzeige** wechselst du zwischen dem Farbbild, sofern vorhanden, und einzelnen Bändern. In der Einzelbandansicht verteilt der Betrachter die Werte über den Graustufenbereich, damit Details sichtbar werden. Pixel mit dem NoData-Wert der Datei erscheinen transparent. Bei großen Rastern basiert die Vorschau auf einer Stichprobe der Pixel. Vergrößere die Vorschau, um Details zu sehen, und wähle **Ganzes Raster anzeigen**, um das gesamte Bild wieder einzupassen.
+Unter **Anzeige** wechselst du zwischen dem Farbbild, sofern vorhanden, und einzelnen Bändern. In der Einzelbandansicht verteilt der Betrachter die Werte über den Graustufenbereich, damit Details sichtbar werden. In der Einzelbandvorschau erscheinen Pixel mit dem NoData-Wert der Datei transparent. Bei großen Rastern basiert die Vorschau auf einer Stichprobe der Pixel. Vergrößere die Vorschau, um Details zu sehen, und wähle **Ganzes Raster anzeigen**, um das gesamte Bild wieder einzupassen.
 
 ## GeoTIFF als PNG exportieren
 

@@ -4,7 +4,7 @@ Escolha um arquivo .tif ou .tiff ou solte-o no visualizador. Se não tiver um ar
 
 ## Visualizar um raster ou uma única banda
 
-Em **Exibição**, escolha a imagem colorida, quando disponível, ou selecione uma banda. O visualizador distribui os valores da banda por toda a escala de cinza para realçar os detalhes. Pixels que correspondem ao valor NoData do arquivo aparecem transparentes. A pré-visualização de rasters grandes usa uma amostra dos pixels. Aproxime a imagem para examinar os detalhes e selecione **Ajustar ao raster** para voltar à imagem inteira.
+Em **Exibição**, escolha a imagem colorida, quando disponível, ou selecione uma banda. O visualizador distribui os valores da banda por toda a escala de cinza para realçar os detalhes. Na pré-visualização de uma única banda, os pixels que correspondem ao valor NoData do arquivo aparecem transparentes. A pré-visualização de rasters grandes usa uma amostra dos pixels. Aproxime a imagem para examinar os detalhes e selecione **Ajustar ao raster** para voltar à imagem inteira.
 
 ## Exportar GeoTIFF para PNG
 

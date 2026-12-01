@@ -4,7 +4,7 @@ Wybierz plik .tif lub .tiff albo przeciągnij go do przeglądarki GeoTIFF. Jeśl
 
 ## Wyświetlanie rastra i pojedynczych pasm
 
-W polu **Widok** wybierz obraz kolorowy, jeśli jest dostępny, lub jedno z pasm. Dla pojedynczego pasma przeglądarka rozciąga zakres wartości na całą skalę szarości, aby uwidocznić szczegóły. Piksele o wartości NoData określonej w pliku są przezroczyste. Duże rastry są wyświetlane z mniejszą liczbą pikseli. Przybliż podgląd, aby obejrzeć szczegóły. Wybierz **Pokaż cały raster**, aby wrócić do pełnego obrazu.
+W polu **Widok** wybierz obraz kolorowy, jeśli jest dostępny, lub jedno z pasm. Dla pojedynczego pasma przeglądarka rozciąga zakres wartości na całą skalę szarości, aby uwidocznić szczegóły. W podglądzie pojedynczego pasma piksele o wartości NoData określonej w pliku są przezroczyste. Duże rastry są wyświetlane z mniejszą liczbą pikseli. Przybliż podgląd, aby obejrzeć szczegóły. Wybierz **Pokaż cały raster**, aby wrócić do pełnego obrazu.
 
 ## Eksport GeoTIFF do PNG
 

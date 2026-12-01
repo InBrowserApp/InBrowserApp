@@ -138,3 +138,22 @@ test("downloads the rendered preview size at any zoom and recovers from encoding
   currentWorker().send({ file: sample, preview: { ...preview, band: 1 } })
   expect(button(m.downloadPng)).toBeTruthy()
 })
+
+test("keeps an older worker response out of the current preview and PNG download", () => {
+  render(<Client messages={m} lang="en" />)
+  fireEvent.change(screen.getByLabelText(m.open), {
+    target: { files: [sample] },
+  })
+  const previous = currentWorker()
+  const replacement = new File([], "new.tif")
+  fireEvent.change(screen.getByLabelText(m.open), {
+    target: { files: [replacement] },
+  })
+  expect(previous.terminate).toHaveBeenCalled()
+
+  previous.send({ file: sample, preview })
+  expect(screen.queryByRole("button", { name: m.downloadPng })).toBeNull()
+  expect(screen.getByRole("status").textContent).toContain(m.loading)
+  currentWorker().send({ file: replacement, preview })
+  expect(button(m.downloadPng)).toBeTruthy()
+})

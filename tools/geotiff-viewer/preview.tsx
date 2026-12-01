@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react"
+import { useLayoutEffect, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
@@ -25,7 +25,7 @@ export function Preview({
 }) {
   const canvas = useRef<HTMLCanvasElement>(null)
   const [exportError, setExportError] = useState(false)
-  useEffect(() => {
+  useLayoutEffect(() => {
     canvas.current
       ?.getContext("2d")
       ?.putImageData(new ImageData(data.pixels, data.width, data.height), 0, 0)
@@ -46,27 +46,6 @@ export function Preview({
   const number = new Intl.NumberFormat(lang)
   return (
     <>
-      <div
-        role="region"
-        aria-label={m.preview}
-        // Allow keyboard scrolling when the raster is zoomed.
-        // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex
-        tabIndex={0}
-        dir="ltr"
-        className="max-h-[min(58vh,34rem)] min-w-0 overflow-auto rounded-lg bg-muted p-2 focus-visible:outline-2 focus-visible:outline-ring"
-      >
-        <canvas
-          ref={canvas}
-          aria-hidden="true"
-          width={data.width}
-          height={data.height}
-          className="mx-auto block h-auto max-w-none rounded-sm object-contain"
-          style={{
-            width: `${zoom * 100}%`,
-            maxHeight: `calc((min(58vh, 34rem) - 1rem) * ${zoom})`,
-          }}
-        />
-      </div>
       <div className="flex flex-wrap items-center justify-between gap-2">
         <p className="flex flex-wrap gap-x-2 text-sm text-muted-foreground">
           <span>{m.pngDimensions}</span>
@@ -88,6 +67,27 @@ export function Preview({
           {m.pngError}
         </p>
       )}
+      <div
+        role="region"
+        aria-label={m.preview}
+        // Allow keyboard scrolling when the raster is zoomed.
+        // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex
+        tabIndex={0}
+        dir="ltr"
+        className="max-h-[min(58vh,34rem)] min-w-0 overflow-auto rounded-lg bg-muted p-2 focus-visible:outline-2 focus-visible:outline-ring"
+      >
+        <canvas
+          ref={canvas}
+          aria-hidden="true"
+          width={data.width}
+          height={data.height}
+          className="mx-auto block h-auto max-w-none rounded-sm object-contain"
+          style={{
+            width: `${zoom * 100}%`,
+            maxHeight: `calc((min(58vh, 34rem) - 1rem) * ${zoom})`,
+          }}
+        />
+      </div>
     </>
   )
 }

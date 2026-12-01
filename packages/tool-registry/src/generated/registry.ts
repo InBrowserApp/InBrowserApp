@@ -23893,14 +23893,14 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Mở GeoTIFF (.tif hoặc .tiff), xem trước các kênh raster và kiểm tra kích thước pixel, hệ quy chiếu tọa độ và phạm vi tọa độ ngay trong trình duyệt. Bạn cũng có thể tải bản xem trước ảnh màu hoặc một kênh dưới dạng PNG.",
       },
       "zh-CN": {
-        name: "GeoTIFF 查看器 与 PNG 导出",
+        name: "GeoTIFF 查看器与 PNG 导出",
         description:
-          "在浏览器中打开 GeoTIFF（.tif 或 .tiff），预览栅格波段并查看像素尺寸、坐标参考系和范围。 还可将彩色或单波段预览下载为 PNG。",
+          "在浏览器中打开 GeoTIFF（.tif 或 .tiff），查看栅格波段、像素尺寸、坐标参考系和范围，并将彩色或单波段预览下载为 PNG。",
       },
       "zh-TW": {
         name: "GeoTIFF 檢視器與 PNG 匯出",
         description:
-          "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），預覽網格波段並查看像素尺寸、座標參考系統和範圍。 也可將彩色或單一波段預覽下載為 PNG。",
+          "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），檢視網格波段、像素尺寸、座標參考系統和範圍，並將彩色或單一波段預覽下載為 PNG。",
       },
     },
     relatedGroups: ["geospatial-file-viewing"],
@@ -95145,14 +95145,14 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Mở GeoTIFF (.tif hoặc .tiff), xem trước các kênh raster và kiểm tra kích thước pixel, hệ quy chiếu tọa độ và phạm vi tọa độ ngay trong trình duyệt. Bạn cũng có thể tải bản xem trước ảnh màu hoặc một kênh dưới dạng PNG.",
       },
       "zh-CN": {
-        name: "GeoTIFF 查看器 与 PNG 导出",
+        name: "GeoTIFF 查看器与 PNG 导出",
         description:
-          "在浏览器中打开 GeoTIFF（.tif 或 .tiff），预览栅格波段并查看像素尺寸、坐标参考系和范围。 还可将彩色或单波段预览下载为 PNG。",
+          "在浏览器中打开 GeoTIFF（.tif 或 .tiff），查看栅格波段、像素尺寸、坐标参考系和范围，并将彩色或单波段预览下载为 PNG。",
       },
       "zh-TW": {
         name: "GeoTIFF 檢視器與 PNG 匯出",
         description:
-          "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），預覽網格波段並查看像素尺寸、座標參考系統和範圍。 也可將彩色或單一波段預覽下載為 PNG。",
+          "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），檢視網格波段、像素尺寸、座標參考系統和範圍，並將彩色或單一波段預覽下載為 PNG。",
       },
     },
     relatedGroups: ["geospatial-file-viewing"],

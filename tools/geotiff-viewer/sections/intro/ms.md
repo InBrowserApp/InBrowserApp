@@ -4,7 +4,7 @@ Pilih fail .tif atau .tiff, atau seret dan lepaskan fail ke dalam pemapar. Jika 
 
 ## Lihat raster atau satu jalur
 
-Gunakan **Paparan** untuk bertukar antara imej berwarna, jika tersedia, dengan jalur individu. Apabila satu jalur dipilih, pemapar merentangkan nilainya pada skala kelabu supaya butiran lebih jelas. Piksel yang sepadan dengan nilai NoData dalam fail dipaparkan secara lut sinar. Pemapar mengambil sampel raster besar untuk pratonton. Zum masuk untuk melihat butiran, kemudian pilih **Papar seluruh raster** untuk kembali ke imej penuh.
+Gunakan **Paparan** untuk bertukar antara imej berwarna, jika tersedia, dengan jalur individu. Apabila satu jalur dipilih, pemapar merentangkan nilainya pada skala kelabu supaya butiran lebih jelas. Dalam pratonton satu jalur, piksel yang sepadan dengan nilai NoData dalam fail dipaparkan secara lut sinar. Pemapar mengambil sampel raster besar untuk pratonton. Zum masuk untuk melihat butiran, kemudian pilih **Papar seluruh raster** untuk kembali ke imej penuh.
 
 ## Eksport GeoTIFF kepada PNG
 
