@@ -17,6 +17,7 @@ const weekdayDates = Array.from(
   { length: 7 },
   (_, index) => new Date(Date.UTC(2024, 0, index + 1))
 )
+const emptyWeek = weekdayDates.map(() => emptyShift)
 const exampleWeek = [
   ...Array<Shift>(4).fill({ start: "09:00", end: "17:30", breakMinutes: "30" }),
   { start: "22:00", end: "06:00", breakMinutes: "30" },
@@ -37,7 +38,7 @@ function WorkHoursCalculator({
   messages: Messages
 }) {
   const id = useId()
-  const [shifts, setShifts] = useState(() => weekdayDates.map(() => emptyShift))
+  const [shifts, setShifts] = useState(emptyWeek)
   const weekday = new Intl.DateTimeFormat(lang, {
     weekday: "long",
     timeZone: "UTC",
@@ -112,26 +113,15 @@ function WorkHoursCalculator({
         <h2 id={`${id}-heading`} className="font-heading text-lg font-semibold">
           {messages.timesheet}
         </h2>
-        {hasEntries ? (
-          <Button
-            type="button"
-            variant="ghost"
-            size="sm"
-            onClick={() => setShifts(weekdayDates.map(() => emptyShift))}
-          >
-            <RotateCcw aria-hidden="true" />
-            {messages.clear}
-          </Button>
-        ) : (
-          <Button
-            type="button"
-            variant="outline"
-            size="sm"
-            onClick={() => setShifts(exampleWeek)}
-          >
-            {messages.example}
-          </Button>
-        )}
+        <Button
+          type="button"
+          variant={hasEntries ? "ghost" : "outline"}
+          size="sm"
+          onClick={() => setShifts(hasEntries ? emptyWeek : exampleWeek)}
+        >
+          {hasEntries && <RotateCcw aria-hidden="true" />}
+          {hasEntries ? messages.clear : messages.example}
+        </Button>
       </div>
 
       <div className="px-4 sm:px-6">
@@ -156,7 +146,7 @@ function WorkHoursCalculator({
 
             return (
               <div
-                key={day}
+                key={index}
                 className={`grid grid-cols-2 items-center gap-x-3 gap-y-2 py-3 sm:grid-cols-6 lg:gap-x-4 ${desktopColumns}`}
               >
                 <span
@@ -167,10 +157,11 @@ function WorkHoursCalculator({
                 </span>
                 {fields.map((field) => {
                   const inputId = `${rowId}-${field}`
+                  const isBreak = field === "breakMinutes"
                   const invalid =
                     result.status === "missingTime"
-                      ? field !== "breakMinutes" && !shift[field]
-                      : Boolean(error) && field === "breakMinutes"
+                      ? !isBreak && !shift[field]
+                      : Boolean(error) && isBreak
                   return (
                     <div
                       key={field}
@@ -185,13 +176,9 @@ function WorkHoursCalculator({
                       </label>
                       <Input
                         id={inputId}
-                        type={field === "breakMinutes" ? "text" : "time"}
-                        inputMode={
-                          field === "breakMinutes" ? "numeric" : undefined
-                        }
-                        placeholder={
-                          field === "breakMinutes" ? hours.format(0) : undefined
-                        }
+                        type={isBreak ? "text" : "time"}
+                        inputMode={isBreak ? "numeric" : undefined}
+                        placeholder={isBreak ? hours.format(0) : undefined}
                         dir="ltr"
                         className="min-w-0 tabular-nums"
                         value={shift[field]}

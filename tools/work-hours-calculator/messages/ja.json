@@ -9,7 +9,7 @@
   "worked": "勤務時間",
   "nextDay": "翌日",
   "missingTime": "出勤時刻と退勤時刻の両方を入力してください。",
-  "invalidBreak": "休憩時間は整数の分数で入力してください。",
+  "invalidBreak": "休憩時間は0以上の整数（分）で入力してください。",
   "breakTooLong": "休憩時間が勤務時間を超えています。",
   "weeklyTotal": "週間合計",
   "decimalHours": "小数表示の時間",

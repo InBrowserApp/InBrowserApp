@@ -16,8 +16,7 @@ type ShiftResult =
     }
 
 function clockMinutes(time: string) {
-  const [hours, minutes] = time.split(":").map(Number)
-  return hours * 60 + minutes
+  return Number(time.slice(0, 2)) * 60 + Number(time.slice(3, 5))
 }
 
 // Native time inputs supply HH:mm values or an empty string.

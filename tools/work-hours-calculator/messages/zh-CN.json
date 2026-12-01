@@ -2,7 +2,7 @@
   "timesheet": "每周工时表",
   "example": "加载示例",
   "clear": "清空本周",
-  "day": "日期",
+  "day": "星期",
   "start": "上班时间",
   "end": "下班时间",
   "breakMinutes": "无薪休息（分钟）",

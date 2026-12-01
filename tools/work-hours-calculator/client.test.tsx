@@ -26,7 +26,7 @@ test("loads an overnight example, exports the completed days, and clears the wee
   expect(screen.getByRole("status").textContent).toContain("39.50")
 
   fireEvent.click(download)
-  const [blob, name] = vi.mocked(downloadBlob).mock.calls[0]
+  const [blob, name] = vi.mocked(downloadBlob).mock.calls[0]!
   expect(name).toBe("timesheet.csv")
   expect(blob.type).toContain("text/csv")
   const csv = await blob.text()
