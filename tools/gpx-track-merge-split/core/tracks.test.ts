@@ -128,6 +128,34 @@ test.each([
   }
 )
 
+test("keeps namespaces, text and attribute references inside nested device extensions", () => {
+  const source = readSource(
+    `<gpx xmlns="${ns}" xmlns:v="urn:example:vendor" version="1.1" creator="Recorder">
+      <trk><trkseg><trkpt lat="5" lon="4"><extensions>
+        <v:outer xmlns="urn:example:vendor">
+          <v:inner xmlns="urn:example:types" type="Value" notes="A&#9;B&#10;C&#13;D &amp; &quot;">a&#13;<![CDATA[<b>]]></v:inner>
+        </v:outer>
+      </extensions></trkpt></trkseg></trk>
+    </gpx>`,
+    "nested-extension.gpx",
+    0
+  )
+  const outputs = [
+    mergeGpx([source]),
+    mergeGpx([source], "Combined"),
+    ...splitGpx(source.tracks[0]!),
+  ]
+  for (const output of outputs) {
+    const element = root(output).getElementsByTagNameNS(
+      "urn:example:vendor",
+      "inner"
+    )[0]!
+    expect(element.lookupNamespaceURI(null)).toBe("urn:example:types")
+    expect(element.getAttribute("notes")).toBe('A\tB\nC\rD & "')
+    expect(element.textContent).toBe("a\r<b>")
+  }
+})
+
 test("snaps a distance cut to an interior point and preserves it with its data in both parts", () => {
   const track = first().tracks[0]!
   expect(track.distance).toBeLessThan(450_000)

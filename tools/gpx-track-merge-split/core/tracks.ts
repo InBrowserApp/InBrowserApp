@@ -4,7 +4,7 @@ import {
   readGpxPosition,
   type GpxPoint,
 } from "@workspace/geospatial/gpx"
-import { parseXml } from "@workspace/geospatial/xml"
+import { escapeXml, parseXml } from "@workspace/geospatial/xml"
 import type { Feature, LineString, Point } from "geojson"
 
 type TrackPoint = { node: Element; position: GpxPoint; distance: number }
@@ -86,7 +86,9 @@ function partsAt(track: Track, cut: Cut): [Segment[], Segment[]] {
 function copyElement(xml: XMLDocument, node: Element, deep: boolean) {
   const copy = xml.importNode(node, deep)
   // Extension QName values can rely on namespace declarations higher in the source.
-  copy.setAttributeNS(xmlns, "xmlns", node.lookupNamespaceURI(null) ?? "")
+  const defaultNamespace = node.lookupNamespaceURI(null)
+  if (defaultNamespace !== gpx)
+    copy.setAttributeNS(xmlns, "xmlns", defaultNamespace ?? "")
   for (let parent = node.parentElement; parent; parent = parent.parentElement) {
     for (const attribute of Array.from(parent.attributes)) {
       if (
@@ -101,24 +103,32 @@ function copyElement(xml: XMLDocument, node: Element, deep: boolean) {
 
 function outputDocument() {
   const xml = document.implementation.createDocument(gpx, "gpx")
+  xml.documentElement.setAttributeNS(xmlns, "xmlns", gpx)
   xml.documentElement.setAttribute("version", "1.1")
   xml.documentElement.setAttribute("creator", "InBrowser.App")
   return xml
 }
 
+function serializeElement(element: Element): string {
+  // The parser builds only elements, text, and CDATA. Keep qualified names and
+  // namespace declarations as written so extension QName values keep their scope.
+  const attributes = Array.from(element.attributes, ({ name, value }) => {
+    const escaped = escapeXml(value)
+      .replaceAll("\t", "&#9;")
+      .replaceAll("\n", "&#10;")
+      .replaceAll("\r", "&#13;")
+    return ` ${name}="${escaped}"`
+  }).join("")
+  const content = Array.from(element.childNodes, (child) =>
+    child instanceof Element
+      ? serializeElement(child)
+      : escapeXml((child as Text).data).replaceAll("\r", "&#13;")
+  ).join("")
+  return `<${element.tagName}${attributes}>${content}</${element.tagName}>`
+}
+
 function serialize(xml: XMLDocument) {
-  for (const extensions of Array.from(
-    xml.getElementsByTagNameNS(gpx, "extensions")
-  )) {
-    for (const entry of Array.from(extensions.children)) {
-      const defaultNamespace = entry.lookupNamespaceURI(null)
-      // XMLSerializer can drop a default binding from a prefixed GPX ancestor.
-      if (defaultNamespace !== gpx) {
-        entry.setAttributeNS(xmlns, "xmlns", defaultNamespace ?? "")
-      }
-    }
-  }
-  return `<?xml version="1.0" encoding="UTF-8"?>\n${new XMLSerializer().serializeToString(xml)}\n`
+  return `<?xml version="1.0" encoding="UTF-8"?>\n${serializeElement(xml.documentElement)}\n`
 }
 
 function mergeGpx(sources: readonly Source[], name?: string) {
