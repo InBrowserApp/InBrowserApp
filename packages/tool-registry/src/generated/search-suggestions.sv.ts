@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "audio-trimmer-merger",
   },
   {
+    category: "video",
+    name: "Synktest för ljud och bild",
+    slug: "audio-video-sync-test",
+  },
+  {
     category: "ebook",
     name: "Konvertera AZW3 till PDF",
     slug: "azw3-to-pdf-converter",

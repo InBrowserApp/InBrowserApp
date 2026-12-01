@@ -4762,6 +4762,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-video-sync-test",
+    category: "video",
+    secondaryCategories: ["audio"],
+    icon: "film",
+    tags: [
+      "audio video sync",
+      "av sync",
+      "lip sync",
+      "audio delay",
+      "latency",
+      "mp4",
+      "capture card",
+      "test",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار تزامن الصوت والصورة",
+        description:
+          "تحقّق مما إذا كان الصوت يسبق الصورة أو يتأخر عنها على تلفاز أو شاشة أو جهاز التقاط فيديو. شغّل اختبار الوميض والنغمة في متصفحك أو نزّل ملف MP4 بمعدل 60 إطارًا في الثانية.",
+      },
+      de: {
+        name: "Test für Audio-Video-Synchronisation",
+        description:
+          "Prüfe am Fernseher, Monitor oder Aufnahmegerät, ob der Ton vor oder nach dem Bild kommt. Spiele das Video mit Licht- und Tonsignalen im Browser ab oder lade die MP4-Datei mit 60 fps herunter.",
+      },
+      en: {
+        name: "Audio Video Sync Test",
+        description:
+          "Check whether sound plays before or after the picture on a TV, monitor, or capture setup. Play the flash and tone in your browser or download the 60 fps MP4.",
+      },
+      es: {
+        name: "Prueba de sincronización de audio y video",
+        description:
+          "Comprueba si el sonido se adelanta o se retrasa respecto a la imagen de un televisor, monitor o equipo de captura. Reproduce la señal visual y el pitido en el navegador o descarga el MP4 de 60 fps.",
+      },
+      fr: {
+        name: "Test de synchronisation audio-vidéo",
+        description:
+          "Vérifiez si le son devance l’image ou arrive en retard sur un téléviseur, un moniteur ou un système de capture. Lancez le signal visuel et sonore dans le navigateur ou téléchargez le MP4 à 60 i/s.",
+      },
+      he: {
+        name: "בדיקת סנכרון שמע ווידאו",
+        description:
+          "בדקו אם השמע מקדים את התמונה או מגיע אחריה בטלוויזיה, במסך או במערכת לכידת וידאו. הפעילו את ההבזק והצליל בדפדפן או הורידו קובץ MP4 ב־60 פריימים לשנייה.",
+      },
+      hi: {
+        name: "ऑडियो-वीडियो सिंक टेस्ट",
+        description:
+          "टीवी, मॉनिटर या वीडियो कैप्चर सेटअप में देखें कि आवाज़ तस्वीर से पहले आती है या बाद में। ब्राउज़र में फ़्लैश और टोन चलाएँ या 60 fps की MP4 फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Tes Sinkronisasi Audio dan Video",
+        description:
+          "Periksa apakah suara terdengar sebelum atau sesudah gambar pada TV, monitor, atau perangkat perekam video. Putar klip dengan kilatan dan nada di browser atau unduh MP4 60 fps.",
+      },
+      it: {
+        name: "Test di sincronizzazione audio e video",
+        description:
+          "Verifica se il suono arriva prima o dopo l’immagine su TV, monitor o dispositivi di acquisizione. Riproduci il segnale visivo e sonoro nel browser oppure scarica l’MP4 a 60 fps.",
+      },
+      ja: {
+        name: "映像と音声の同期テスト",
+        description:
+          "テレビ、モニター、映像キャプチャー環境で、音が映像より先か後に出るかを確認します。ブラウザーで点灯と短い音を再生するか、60 fps の MP4 をダウンロードできます。",
+      },
+      ko: {
+        name: "오디오·비디오 동기화 테스트",
+        description:
+          "TV, 모니터 또는 캡처 환경에서 소리가 영상보다 빠른지 늦은지 확인하세요. 브라우저에서 점멸 표시와 짧은 소리가 담긴 영상을 재생하거나 60 fps MP4를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ujian Penyegerakan Audio dan Video",
+        description:
+          "Semak sama ada bunyi terlalu awal atau lewat berbanding gambar pada TV, monitor atau sistem tangkapan video. Mainkan klip dengan kelipan dan nada dalam pelayar atau muat turun MP4 60 fps.",
+      },
+      nl: {
+        name: "Synchronisatietest voor beeld en geluid",
+        description:
+          "Controleer of geluid vóór of na het beeld komt op een tv, monitor of opnameopstelling. Speel de testclip met flits en pieptoon af in je browser of download de MP4 met 60 fps.",
+      },
+      no: {
+        name: "Synkroniseringstest for lyd og bilde",
+        description:
+          "Sjekk om lyden kommer før eller etter bildet på en TV, skjerm eller i et opptaksoppsett. Spill av glimtet og tonen i nettleseren, eller last ned MP4-filen med 60 bilder/s.",
+      },
+      pl: {
+        name: "Test synchronizacji dźwięku i obrazu",
+        description:
+          "Sprawdź, czy dźwięk pojawia się przed obrazem czy po nim na telewizorze, monitorze lub podczas przechwytywania wideo. Odtwórz klip w przeglądarce lub pobierz MP4 w 60 kl./s.",
+      },
+      pt: {
+        name: "Teste de sincronização de áudio e vídeo",
+        description:
+          "Verifique se o som chega antes ou depois da imagem na TV, no monitor ou no sistema de captura. Reproduza o sinal visual e sonoro no navegador ou baixe o MP4 a 60 fps.",
+      },
+      ru: {
+        name: "Тест синхронизации звука и видео",
+        description:
+          "Проверьте, опережает ли звук изображение или отстаёт от него на телевизоре, мониторе или при захвате видео. Запустите ролик со вспышкой и звуковым сигналом в браузере или скачайте MP4 с частотой 60 кадров/с.",
+      },
+      sv: {
+        name: "Synktest för ljud och bild",
+        description:
+          "Kontrollera om ljudet kommer före eller efter bilden på en tv, bildskärm eller i en inspelningskedja. Spela upp blixten och tonen i webbläsaren eller ladda ner MP4-filen med 60 bilder/s.",
+      },
+      th: {
+        name: "ทดสอบการซิงก์เสียงกับภาพ",
+        description:
+          "ตรวจว่าเสียงมาก่อนหรือหลังภาพบนทีวี จอภาพ หรือชุดอุปกรณ์จับภาพ เล่นภาพกะพริบพร้อมเสียงสั้นในเบราว์เซอร์ หรือดาวน์โหลด MP4 ที่ 60 fps",
+      },
+      tr: {
+        name: "Ses ve Görüntü Senkronizasyon Testi",
+        description:
+          "TV, monitör veya görüntü yakalama sisteminizde sesin görüntüden önce mi sonra mı geldiğini kontrol edin. Işık ve ses testini tarayıcıda oynatın veya 60 fps MP4 dosyasını indirin.",
+      },
+      vi: {
+        name: "Kiểm tra đồng bộ âm thanh và hình ảnh",
+        description:
+          "Kiểm tra âm thanh phát trước hay sau hình ảnh trên TV, màn hình hoặc thiết bị ghi hình. Phát video có chớp sáng và tiếng bíp trong trình duyệt hoặc tải MP4 60 fps.",
+      },
+      "zh-CN": {
+        name: "音画同步测试",
+        description:
+          "检查电视、显示器或采集设备的声音是在画面之前还是之后播放。在浏览器中播放闪光和提示音，或下载 60 fps MP4。",
+      },
+      "zh-TW": {
+        name: "影音同步測試",
+        description:
+          "檢查電視、螢幕或擷取設備的聲音是在畫面之前還是之後播放。在瀏覽器中播放閃光和提示音，或下載 60 fps MP4。",
+      },
+    },
+  },
+  {
     slug: "azw3-to-pdf-converter",
     category: "ebook",
     secondaryCategories: ["pdf"],

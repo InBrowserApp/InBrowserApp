@@ -1,0 +1,4 @@
+{
+  "name": "Prueba de sincronización de audio y video",
+  "description": "Comprueba si el sonido se adelanta o se retrasa respecto a la imagen de un televisor, monitor o equipo de captura. Reproduce la señal visual y el pitido en el navegador o descarga el MP4 de 60 fps."
+}
