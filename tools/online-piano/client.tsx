@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useState } from "react"
+import { useEffect, useId, useMemo, useRef, useState } from "react"
 import {
   ToolPanelCard,
   ToolPanelCardContent,
@@ -40,10 +40,17 @@ export default function OnlinePiano({
   const [bpm, setBpm] = useState("120")
   const [metronome, setMetronome] = useState(false)
   const [scoreOpen, setScoreOpen] = useState(false)
+  const resultTitle = useRef<HTMLHeadingElement>(null)
+  const scoreSummary = useRef<HTMLElement>(null)
   const piano = usePiano(octave, sound)
   const midi = useMemo(() => piano.take && writeTake(piano.take), [piano.take])
 
   useEffect(() => setHydrated(true), [])
+  useEffect(() => {
+    if (!piano.take) return
+    resultTitle.current?.focus({ preventScroll: true })
+    scoreSummary.current?.scrollIntoView({ block: "nearest" })
+  }, [piano.take])
 
   function start() {
     const tempo = Math.max(30, Math.min(240, Math.round(Number(bpm) || 120)))
@@ -213,7 +220,9 @@ export default function OnlinePiano({
       {midi && (
         <ToolPanelCard>
           <ToolPanelCardContent className="gap-3">
-            <h2 className="font-medium">{m.recordingResult}</h2>
+            <h2 ref={resultTitle} tabIndex={-1} className="font-medium">
+              {m.recordingResult}
+            </h2>
             <div className="flex flex-wrap gap-2">
               <Button
                 type="button"
@@ -252,7 +261,10 @@ export default function OnlinePiano({
               className="group overflow-hidden rounded-lg border"
               onToggle={(event) => setScoreOpen(event.currentTarget.open)}
             >
-              <summary className="flex min-h-11 cursor-pointer items-center gap-2 px-3 py-2 text-sm font-medium focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-ring [&::-webkit-details-marker]:hidden">
+              <summary
+                ref={scoreSummary}
+                className="flex min-h-11 cursor-pointer scroll-mb-4 items-center gap-2 px-3 py-2 text-sm font-medium focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-ring [&::-webkit-details-marker]:hidden"
+              >
                 <FileMusic aria-hidden="true" className="size-4 shrink-0" />
                 {m.showScore}
                 <ChevronDown
