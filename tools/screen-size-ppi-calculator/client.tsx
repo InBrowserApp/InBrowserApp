@@ -57,28 +57,37 @@ export default function ScreenSizePpiCalculator({
   )
   const horizontal = readPositive(resolution.horizontalResolution, lang, true)
   const vertical = readPositive(resolution.verticalResolution, lang, true)
+  const pixels =
+    horizontal.kind === "valid" && vertical.kind === "valid"
+      ? {
+          width: horizontal.value.toNumber(),
+          height: vertical.value.toNumber(),
+        }
+      : null
   const size = readPositive(diagonal.text, lang)
   const converted =
     size.kind === "valid" && diagonal.unit !== unit
       ? formatDiagonal(convertLength(size.value, diagonal.unit, unit), lang)
       : diagonal.text
   const result =
-    horizontal.kind === "valid" &&
-    vertical.kind === "valid" &&
-    size.kind === "valid"
-      ? calculateScreen(
-          horizontal.value.toNumber(),
-          vertical.value.toNumber(),
-          size.value,
-          diagonal.unit
-        )
+    pixels && size.kind === "valid"
+      ? calculateScreen(pixels.width, pixels.height, size.value, diagonal.unit)
       : null
+  const formatDimension = (value: Decimal, displayUnit: LengthUnit) =>
+    formatMetric(
+      convertLength(value, "inch", displayUnit),
+      lang,
+      2,
+      displayUnit
+    )
   const secondaryUnit = unit === "inch" ? "centimeter" : "inch"
+  const unitLabels = { inch: messages.inches, centimeter: messages.centimeters }
   const resolutionInputs = {
     horizontalResolution: horizontal,
     verticalResolution: vertical,
   }
   const diagonalId = id + "-diagonal"
+  const diagonalUnitId = diagonalId + "-unit"
   const diagonalError = size.kind === "invalid"
 
   return (
@@ -136,17 +145,14 @@ export default function ScreenSizePpiCalculator({
           <div className="flex flex-wrap gap-2">
             {presets.map(([width, height]) => {
               const selected =
-                horizontal.kind === "valid" &&
-                horizontal.value.eq(width) &&
-                vertical.kind === "valid" &&
-                vertical.value.eq(height)
+                pixels?.width === width && pixels.height === height
               return (
                 <Button
                   key={width}
                   type="button"
                   variant={selected ? "secondary" : "outline"}
                   aria-pressed={selected}
-                  className="min-h-11 max-w-full"
+                  className="min-h-11 max-w-full px-2"
                   onClick={() =>
                     setResolution({
                       horizontalResolution: formatInput.format(width),
@@ -164,6 +170,9 @@ export default function ScreenSizePpiCalculator({
         </fieldset>
         <div className="grid gap-2 border-t pt-4">
           <Label htmlFor={diagonalId}>{messages.diagonal}</Label>
+          <span className="sr-only" id={diagonalUnitId}>
+            {unitLabels[unit]}
+          </span>
           <Input
             id={diagonalId}
             className="h-11"
@@ -171,7 +180,10 @@ export default function ScreenSizePpiCalculator({
             inputMode="decimal"
             value={converted}
             aria-invalid={diagonalError ? true : undefined}
-            aria-describedby={diagonalError ? diagonalId + "-error" : undefined}
+            aria-describedby={
+              diagonalUnitId +
+              (diagonalError ? " " + diagonalId + "-error" : "")
+            }
             onChange={(event) =>
               setDiagonal({ text: event.currentTarget.value, unit })
             }
@@ -196,7 +208,7 @@ export default function ScreenSizePpiCalculator({
                     className="size-4 shrink-0 accent-foreground"
                     onChange={() => setUnit(option)}
                   />
-                  {option === "inch" ? messages.inches : messages.centimeters}
+                  {unitLabels[option]}
                 </label>
               ))}
             </div>
@@ -229,33 +241,22 @@ export default function ScreenSizePpiCalculator({
               { label: messages.screenWidth, value: result.width },
               { label: messages.screenHeight, value: result.height },
             ].map(({ label, value }) => (
-              <div key={label} className="grid min-w-0 content-start gap-1">
+              <div
+                key={label}
+                className="row-span-3 grid min-w-0 grid-rows-subgrid gap-1"
+              >
                 <dt className="text-sm [overflow-wrap:anywhere] text-muted-foreground">
                   {label}
                 </dt>
                 <dd className="font-semibold [overflow-wrap:anywhere] tabular-nums">
-                  <bdi>
-                    {formatMetric(
-                      convertLength(value, "inch", unit),
-                      lang,
-                      2,
-                      unit
-                    )}
-                  </bdi>
+                  <bdi>{formatDimension(value, unit)}</bdi>
                 </dd>
                 <dd className="text-sm [overflow-wrap:anywhere] text-muted-foreground tabular-nums">
-                  <bdi>
-                    {formatMetric(
-                      convertLength(value, "inch", secondaryUnit),
-                      lang,
-                      2,
-                      secondaryUnit
-                    )}
-                  </bdi>
+                  <bdi>{formatDimension(value, secondaryUnit)}</bdi>
                 </dd>
               </div>
             ))}
-            <div className="grid min-w-0 content-start gap-1">
+            <div className="row-span-2 grid min-w-0 grid-rows-subgrid gap-1">
               <dt className="text-sm [overflow-wrap:anywhere] text-muted-foreground">
                 {messages.aspectRatio}
               </dt>
@@ -267,7 +268,7 @@ export default function ScreenSizePpiCalculator({
                 </bdi>
               </dd>
             </div>
-            <div className="grid min-w-0 content-start gap-1">
+            <div className="row-span-2 grid min-w-0 grid-rows-subgrid gap-1">
               <dt className="text-sm [overflow-wrap:anywhere] text-muted-foreground">
                 {messages.pixelPitch}
               </dt>

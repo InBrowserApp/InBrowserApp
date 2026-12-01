@@ -42,12 +42,24 @@ test("uses common resolutions without changing the diagonal", () => {
 test("converts an entered diagonal and restores its original text without drift", () => {
   render(<Client lang="fr" messages={french} />)
   const diagonal = screen.getByRole("textbox", { name: french.diagonal })
+  expect(
+    screen.getByRole("textbox", {
+      name: french.diagonal,
+      description: french.inches,
+    })
+  ).toBe(diagonal)
   const result = screen.getByRole("status")
   change(french.diagonal, "27,00")
   const initial = result.textContent?.match(/108,79 PPI/)
   expect(initial).toBeTruthy()
   fireEvent.click(screen.getByRole("radio", { name: french.centimeters }))
   expect(diagonal).toHaveProperty("value", "68,58")
+  expect(
+    screen.getByRole("textbox", {
+      name: french.diagonal,
+      description: french.centimeters,
+    })
+  ).toBe(diagonal)
   expect(result.textContent).toContain("108,79 PPI")
   change(french.diagonal, "12,7")
   change(french.horizontalResolution, "300")
