@@ -38,11 +38,7 @@ export function Results({
       <CardContent className="grid min-w-0 gap-3">
         <p
           role="status"
-          className={
-            failed
-              ? "flex items-start gap-2 text-sm text-destructive"
-              : "flex items-start gap-2 text-sm text-muted-foreground"
-          }
+          className={`flex items-start gap-2 text-sm ${failed ? "text-destructive" : "text-muted-foreground"}`}
         >
           {validation?.kind === "valid" && (
             <Check className="mt-0.5 size-4 shrink-0" aria-hidden="true" />

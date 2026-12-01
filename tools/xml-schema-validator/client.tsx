@@ -117,18 +117,31 @@ function XmlSchemaValidator({
       setValidation(result)
     }
 
-    worker.onmessage = (event: MessageEvent<ValidationState>) =>
-      complete(event.data)
+    worker.onmessage = (
+      event: MessageEvent<Exclude<ValidationState, { kind: "validating" }>>
+    ) => complete(event.data)
     worker.onerror = () => complete({ kind: "failed" })
     worker.postMessage({
       xml: sources.xml.text,
       xsd: sources.xsd.text,
+      xmlName: sources.xml.filename || undefined,
+      xsdName: sources.xsd.filename || undefined,
       files: dependencies,
     })
   }
 
   return (
     <div className="grid min-w-0 gap-4">
+      <Button
+        type="button"
+        size="sm"
+        variant="outline"
+        className="justify-self-start"
+        onClick={applyExample}
+      >
+        <Sparkles data-icon="inline-start" aria-hidden="true" />
+        {m.example}
+      </Button>
       <div className="grid min-w-0 items-start gap-4 lg:grid-cols-2">
         {(["xml", "xsd"] as const).map((kind) => (
           <SourceCard
@@ -141,19 +154,6 @@ function XmlSchemaValidator({
             readError={m.readError}
             onText={(text) => updateSource(kind, text, sources[kind].filename)}
             onFile={(file) => open(kind, file)}
-            action={
-              kind === "xml" && (
-                <Button
-                  type="button"
-                  size="sm"
-                  variant="ghost"
-                  onClick={applyExample}
-                >
-                  <Sparkles data-icon="inline-start" aria-hidden="true" />
-                  {m.example}
-                </Button>
-              )
-            }
           >
             {kind === "xsd" && (
               <details className="min-w-0 rounded-lg border border-border px-3 py-2">

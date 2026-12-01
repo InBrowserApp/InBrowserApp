@@ -98,3 +98,118 @@ it("keeps a useful fallback for engine errors without diagnostic locations", () 
     issues: [{ message: expect.stringContaining("no diagnostics") }],
   })
 })
+
+it("accepts a dependency named schema.xsd and displays uploaded filenames in errors", () => {
+  const deps = [
+    {
+      name: "schema.xsd",
+      bytes: new TextEncoder().encode(simpleTypes),
+    },
+  ]
+  const xsd = depends.replace("types.xsd", "schema.xsd")
+  expect(validate("<price>1</price>", xsd, deps)).toEqual({ kind: "valid" })
+  expect(
+    validateXmlSchema({
+      xml: "<price>unknown</price>",
+      xsd,
+      xmlName: "prices.xml",
+      xsdName: "invoice.xsd",
+      dependencies: deps,
+    })
+  ).toMatchObject({
+    kind: "mismatch",
+    issues: [expect.objectContaining({ file: "prices.xml" })],
+  })
+  expect(
+    validateXmlSchema({
+      xml: "<price>1</price>",
+      xsd: "<unsupported>",
+      xsdName: "invoice.xsd",
+      dependencies: [],
+    })
+  ).toMatchObject({
+    kind: "invalidSchema",
+    issues: [expect.objectContaining({ file: "invoice.xsd" })],
+  })
+})
+
+it("does not report a match when libxml2 skips an unresolved import", () => {
+  const xsd = `<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:import namespace="urn:types" schemaLocation="types.xsd"/>
+    <xs:element name="root"><xs:complexType><xs:sequence>
+      <xs:any namespace="urn:types" processContents="lax"/>
+    </xs:sequence></xs:complexType></xs:element>
+  </xs:schema>`
+  const imported = `<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="urn:types">
+    <xs:element name="price" type="xs:decimal"/>
+  </xs:schema>`
+  const xml = '<root><price xmlns="urn:types">unknown</price></root>'
+  expect(validate(xml, xsd)).toEqual({
+    kind: "invalidSchema",
+    issues: [{ message: "Could not load referenced schema types.xsd" }],
+  })
+  expect(
+    validate(xml, xsd, [
+      { name: "types.xsd", bytes: new TextEncoder().encode(imported) },
+    ])
+  ).toMatchObject({ kind: "mismatch" })
+})
+
+it("shows the original filename of an included XSD with percent-encoded path characters", () => {
+  const xsd = depends.replace("types.xsd", "shared%20types.xsd")
+  const dependencies = [
+    { name: "shared types.xsd", bytes: new TextEncoder().encode("<broken>") },
+  ]
+  const outcome = validate("<price>49.50</price>", xsd, dependencies)
+  expect(outcome).toMatchObject({
+    kind: "invalidSchema",
+    issues: expect.arrayContaining([
+      expect.objectContaining({ file: "shared types.xsd" }),
+    ]),
+  })
+})
+
+it("reports imports whose supplied schema declares a different target namespace", () => {
+  const xsd = `<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:import namespace="urn:expected" schemaLocation="types.xsd"/>
+    <xs:element name="root" type="xs:string"/>
+  </xs:schema>`
+  const wrongNamespace =
+    '<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="urn:wrong"/>'
+  expect(
+    validate("<root>sample</root>", xsd, [
+      { name: "types.xsd", bytes: new TextEncoder().encode(wrongNamespace) },
+    ])
+  ).toEqual({
+    kind: "invalidSchema",
+    issues: [
+      {
+        file: "schema.xsd",
+        line: 2,
+        message: "The target namespace in types.xsd does not match the import.",
+      },
+    ],
+  })
+})
+
+it("checks import declarations in attached schemas without requiring unused declarations", () => {
+  const main = `<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:include schemaLocation="types.xsd"/>
+    <xs:element name="root" type="xs:string"/>
+  </xs:schema>`
+  const types = `<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:import namespace="urn:unused"/>
+    <xs:import namespace="urn:expected" schemaLocation="other.xsd"/>
+  </xs:schema>`
+  const other =
+    '<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="urn:wrong"/>'
+  expect(
+    validate("<root>sample</root>", main, [
+      { name: "types.xsd", bytes: new TextEncoder().encode(types) },
+      { name: "other.xsd", bytes: new TextEncoder().encode(other) },
+    ])
+  ).toMatchObject({
+    kind: "invalidSchema",
+    issues: [expect.objectContaining({ file: "types.xsd", line: 3 })],
+  })
+})

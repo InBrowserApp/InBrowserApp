@@ -25,7 +25,6 @@ export function SourceCard({
   readError,
   onText,
   onFile,
-  action,
   children,
 }: {
   kind: "xml" | "xsd"
@@ -36,7 +35,6 @@ export function SourceCard({
   readError: string
   onText: (text: string) => void
   onFile: (file: File) => void
-  action?: ReactNode
   children?: ReactNode
 }) {
   const id = useId()
@@ -60,7 +58,6 @@ export function SourceCard({
             size="sm"
             onFile={onFile}
           />
-          {action}
           {source.filename && (
             <bdi className="min-w-0 text-sm wrap-anywhere text-muted-foreground">
               {source.filename}
