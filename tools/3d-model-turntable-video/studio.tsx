@@ -45,7 +45,7 @@ export default function Studio({
   const [position, setPosition] = useState(0)
   const rendering = job?.kind === "rendering"
   const video = job?.kind === "ready" ? job.file : undefined
-  const degrees = Math.floor(position * 360)
+  const degrees = Math.min(359, Math.round(position * 360))
   const size = frames[settings.frame]
   const ratio = size.width / size.height
   const encodings =
