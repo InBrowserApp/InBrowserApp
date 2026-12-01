@@ -36,7 +36,7 @@ import {
 import type { PanelProps } from "./messages"
 import { PartsList } from "./parts-list"
 
-// Keep the ZIP entry count readable by extractors that lack ZIP64 support.
+// Bound eager ZIP entry preparation for very small part sizes.
 const MAX_ZIP_ENTRIES = 65_535
 type Job = "idle" | "error" | { progress: number }
 
@@ -183,6 +183,12 @@ export function SplitPanel({ lang, messages }: PanelProps) {
             </CardTitle>
           </CardHeader>
           <CardContent className="grid min-w-0 gap-4">
+            {plan.name !== plan.file.name && (
+              <p className="text-sm wrap-anywhere text-muted-foreground">
+                {messages.outputName}
+                <bdi className="block font-mono">{plan.name}</bdi>
+              </p>
+            )}
             <div className="flex flex-wrap items-center gap-2">
               {canZip ? (
                 <Button

@@ -9,6 +9,7 @@
   "sizeUnit": "Boyut birimi",
   "invalidSize": "En az bir baytlık bir boyut girin.",
   "parts": "Parçalar ({count})",
+  "outputName": "Birleştirilen dosya bu düzenlenmiş adı kullanacak",
   "downloadPart": "{name} indir",
   "downloadZip": "Parçaları ZIP olarak indir",
   "packaging": "ZIP oluşturuluyor…",
@@ -20,6 +21,7 @@
   "page": "Sayfa {page} / {count}",
   "chooseParts": "Parçaları seç",
   "addParts": "Parça ekle",
+  "undoAddition": "Son eklemeyi geri al",
   "clearParts": "Parçaları temizle",
   "joinHelp": "Bir dosyanın numaralı parçalarının tümünü seçin. Seçim sırası farklı olabilir.",
   "selectedParts": "Seçilen parçalar ({count})",
@@ -27,6 +29,7 @@
   "mixedParts": "Tek bir dosyanın aynı numaralandırma biçimindeki parçalarını seçin.",
   "duplicatePart": "Birden fazla dosya {count} parça numarasını kullanıyor. Her parçadan bir kopya seçin.",
   "missingPart": "{count} numaralı parça eksik. Devam etmek için ekleyin.",
+  "inconsistentPartSize": "Bu parçaların boyutları tutarsız. Aynı bölme işleminden gelen tam kümeyi seçin.",
   "ready": "Birleştirmeye hazır",
   "downloadJoined": "Birleştirilmiş dosyayı indir",
   "checkFinalPart": "İndirmeden önce son numaralı parçanın dahil olduğunu kontrol edin."

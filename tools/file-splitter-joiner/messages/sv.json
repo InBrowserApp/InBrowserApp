@@ -9,6 +9,7 @@
   "sizeUnit": "Storleksenhet",
   "invalidSize": "Ange en storlek på minst en byte.",
   "parts": "Delar ({count})",
+  "outputName": "Den sammanfogade filen får detta justerade namn",
   "downloadPart": "Ladda ned {name}",
   "downloadZip": "Ladda ned delar som ZIP",
   "packaging": "Skapar ZIP…",
@@ -20,6 +21,7 @@
   "page": "Sida {page} av {count}",
   "chooseParts": "Välj delar",
   "addParts": "Lägg till delar",
+  "undoAddition": "Ångra senaste tillägget",
   "clearParts": "Rensa delar",
   "joinHelp": "Välj alla numrerade delar av en fil. De kan väljas i valfri ordning.",
   "selectedParts": "Valda delar ({count})",
@@ -27,6 +29,7 @@
   "mixedParts": "Välj delar från en fil och ett numreringsformat.",
   "duplicatePart": "Flera filer använder delnummer {count}. Välj en kopia av varje del.",
   "missingPart": "Del {count} saknas. Lägg till den för att fortsätta.",
+  "inconsistentPartSize": "Delarnas storlekar stämmer inte överens. Välj hela uppsättningen från samma delning.",
   "ready": "Redo att sammanfoga",
   "downloadJoined": "Ladda ned sammanfogad fil",
   "checkFinalPart": "Kontrollera att den sista numrerade delen finns med före nedladdning."

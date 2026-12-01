@@ -38,6 +38,21 @@ describe("split planning", () => {
       end: 0,
     })
     expect(makePart(plan, 0).size).toBe(0)
+    expect(planJoin([makePart(plan, 0)])).toMatchObject({
+      kind: "ready",
+      size: 0,
+    })
+  })
+
+  it("keeps long Unicode names usable after extraction and joining", () => {
+    const plan = planSplit(file(`${"🚀".repeat(62)}.bin`), 3)
+    const parts = [makePart(plan, 0), makePart(plan, 1)]
+    expect(plan.name).toBe(`${"🚀".repeat(59)}.bin`)
+    expect(new TextEncoder().encode(parts[0]!.name).length).toBe(255)
+    expect(planJoin(parts)).toMatchObject({ kind: "ready", name: plan.name })
+    expect(planSplit(file(`name.${"a".repeat(250)}`), 3).name).toHaveLength(240)
+    expect(planSplit(file("a".repeat(255)), 3).name).toBe("a".repeat(240))
+    expect(planSplit(file(`${".".repeat(251)}.bin`), 3).name).toBe("_.bin")
   })
 
   it("packages numbered parts and reconstructs exactly the original file", async () => {
@@ -123,6 +138,27 @@ describe("join planning", () => {
     "identifies incomplete or invalid selections %j",
     (names, expected) => {
       expect(planJoin(names.map((name) => file(name)))).toEqual(expected)
+    }
+  )
+
+  it.each([
+    ["1234", "1", "123"],
+    ["1234", "1234", ""],
+    ["1234", "1234", "12345"],
+  ])(
+    "rejects generated sets with incompatible contents lengths %j",
+    (...contents) => {
+      const generated = contents.map((data, index) =>
+        file(`b.part00${index + 1}-of-003`, data)
+      )
+      expect(planJoin(generated)).toEqual({ kind: "inconsistentPartSize" })
+      const plain = contents.map((data, index) =>
+        file(`b.00${index + 1}`, data)
+      )
+      expect(planJoin(plain)).toMatchObject({
+        kind: "ready",
+        totalKnown: false,
+      })
     }
   )
 

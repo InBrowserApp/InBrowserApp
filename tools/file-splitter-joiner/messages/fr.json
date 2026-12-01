@@ -9,6 +9,7 @@
   "sizeUnit": "Unité de taille",
   "invalidSize": "Saisissez une taille d’au moins un octet.",
   "parts": "Parties ({count})",
+  "outputName": "Le fichier réuni utilisera ce nom ajusté",
   "downloadPart": "Télécharger {name}",
   "downloadZip": "Télécharger les parties en ZIP",
   "packaging": "Création du ZIP…",
@@ -20,6 +21,7 @@
   "page": "Page {page} sur {count}",
   "chooseParts": "Choisir les parties",
   "addParts": "Ajouter des parties",
+  "undoAddition": "Annuler le dernier ajout",
   "clearParts": "Effacer les parties",
   "joinHelp": "Sélectionnez toutes les parties numérotées d’un fichier. Leur ordre de sélection peut varier.",
   "selectedParts": "Parties sélectionnées ({count})",
@@ -27,6 +29,7 @@
   "mixedParts": "Choisissez les parties d’un même fichier et d’un seul format de numérotation.",
   "duplicatePart": "Plusieurs fichiers portent le numéro de partie {count}. Sélectionnez une copie de chaque partie.",
   "missingPart": "La partie {count} manque. Ajoutez-la pour continuer.",
+  "inconsistentPartSize": "Les tailles de ces parties sont incohérentes. Sélectionnez le jeu complet issu du même fractionnement.",
   "ready": "Prêt à réunir",
   "downloadJoined": "Télécharger le fichier réuni",
   "checkFinalPart": "Vérifiez que la dernière partie numérotée est incluse avant de télécharger."

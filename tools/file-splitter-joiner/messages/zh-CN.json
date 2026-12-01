@@ -9,6 +9,7 @@
   "sizeUnit": "大小单位",
   "invalidSize": "请输入至少为 1 字节的大小。",
   "parts": "分片（{count}）",
+  "outputName": "合并后的文件将使用调整过的名称",
   "downloadPart": "下载 {name}",
   "downloadZip": "将分片打包下载为 ZIP",
   "packaging": "正在创建 ZIP…",
@@ -20,6 +21,7 @@
   "page": "第 {page} 页，共 {count} 页",
   "chooseParts": "选择分片",
   "addParts": "添加分片",
+  "undoAddition": "撤销上次添加",
   "clearParts": "清空分片",
   "joinHelp": "选择同一个文件的所有编号分片，选择顺序不限。",
   "selectedParts": "已选分片（{count}）",
@@ -27,6 +29,7 @@
   "mixedParts": "请选择同一个文件的分片，并使用同一种编号格式。",
   "duplicatePart": "有多个文件使用分片编号 {count}。每个分片只需选择一份。",
   "missingPart": "缺少编号为 {count} 的分片。添加后即可继续。",
+  "inconsistentPartSize": "分片大小不一致。请选择同一次拆分生成的完整分片。",
   "ready": "可以合并",
   "downloadJoined": "下载合并后的文件",
   "checkFinalPart": "下载前，请确认最后一个编号分片也已选中。"

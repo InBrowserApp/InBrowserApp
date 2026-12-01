@@ -14,11 +14,18 @@ import { fileSizeFormatter } from "@workspace/ui/lib/format-file-size"
 import { planJoin } from "./core/parts"
 import type { PanelProps } from "./messages"
 
+const emptySelection = { parts: [] as File[], addedCount: 0 }
+
 export function JoinPanel({ lang, messages }: PanelProps) {
   const input = useRef<HTMLInputElement>(null)
   const choose = useRef<HTMLButtonElement>(null)
-  const [parts, setParts] = useState<File[]>([])
+  const [{ parts, addedCount }, setSelection] = useState(emptySelection)
   const plan = useMemo(() => planJoin(parts), [parts])
+  const canUndo =
+    addedCount > 0 &&
+    addedCount < parts.length &&
+    plan?.kind !== "missingPart" &&
+    plan?.kind !== "ready"
   const count = new Intl.NumberFormat(lang).format
 
   return (
@@ -35,13 +42,29 @@ export function JoinPanel({ lang, messages }: PanelProps) {
               <Plus data-icon="inline-start" />
               {parts.length ? messages.addParts : messages.chooseParts}
             </Button>
+            {canUndo && (
+              <Button
+                type="button"
+                variant="outline"
+                className="min-h-11 sm:min-h-0"
+                onClick={() => {
+                  setSelection({
+                    parts: parts.slice(0, -addedCount),
+                    addedCount: 0,
+                  })
+                  choose.current?.focus()
+                }}
+              >
+                {messages.undoAddition}
+              </Button>
+            )}
             {parts.length > 0 && (
               <Button
                 type="button"
                 variant="outline"
                 className="min-h-11 sm:min-h-0"
                 onClick={() => {
-                  setParts([])
+                  setSelection(emptySelection)
                   choose.current?.focus()
                 }}
               >
@@ -56,7 +79,12 @@ export function JoinPanel({ lang, messages }: PanelProps) {
               onChange={(event) => {
                 const added = Array.from(event.currentTarget.files ?? [])
                 event.currentTarget.value = ""
-                if (added.length) setParts((current) => [...current, ...added])
+                if (added.length) {
+                  setSelection((current) => ({
+                    parts: [...current.parts, ...added],
+                    addedCount: added.length,
+                  }))
+                }
               }}
             />
           </div>

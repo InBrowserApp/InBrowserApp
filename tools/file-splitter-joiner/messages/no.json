@@ -9,6 +9,7 @@
   "sizeUnit": "Størrelsesenhet",
   "invalidSize": "Skriv inn en størrelse på minst én byte.",
   "parts": "Deler ({count})",
+  "outputName": "Den sammensatte filen får dette justerte navnet",
   "downloadPart": "Last ned {name}",
   "downloadZip": "Last ned deler som ZIP",
   "packaging": "Oppretter ZIP…",
@@ -20,6 +21,7 @@
   "page": "Side {page} av {count}",
   "chooseParts": "Velg deler",
   "addParts": "Legg til deler",
+  "undoAddition": "Angre siste tillegg",
   "clearParts": "Tøm deler",
   "joinHelp": "Velg alle nummererte deler av én fil. De kan velges i vilkårlig rekkefølge.",
   "selectedParts": "Valgte deler ({count})",
@@ -27,6 +29,7 @@
   "mixedParts": "Velg deler fra én fil og ett nummereringsformat.",
   "duplicatePart": "Flere filer bruker delnummer {count}. Velg én kopi av hver del.",
   "missingPart": "Del {count} mangler. Legg den til for å fortsette.",
+  "inconsistentPartSize": "Størrelsene på delene stemmer ikke overens. Velg hele settet fra samme deling.",
   "ready": "Klar til å sette sammen",
   "downloadJoined": "Last ned sammensatt fil",
   "checkFinalPart": "Kontroller at den siste nummererte delen er med før nedlasting."

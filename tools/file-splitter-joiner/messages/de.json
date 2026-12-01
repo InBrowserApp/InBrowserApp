@@ -9,6 +9,7 @@
   "sizeUnit": "Größeneinheit",
   "invalidSize": "Gib eine Größe von mindestens einem Byte ein.",
   "parts": "Teile ({count})",
+  "outputName": "Die zusammengefügte Datei verwendet diesen angepassten Namen",
   "downloadPart": "{name} herunterladen",
   "downloadZip": "Teile als ZIP herunterladen",
   "packaging": "ZIP wird erstellt…",
@@ -20,6 +21,7 @@
   "page": "Seite {page} von {count}",
   "chooseParts": "Teile auswählen",
   "addParts": "Teile hinzufügen",
+  "undoAddition": "Letztes Hinzufügen rückgängig machen",
   "clearParts": "Teile entfernen",
   "joinHelp": "Wähle alle nummerierten Teile einer Datei aus. Die Reihenfolge der Auswahl spielt keine Rolle.",
   "selectedParts": "Ausgewählte Teile ({count})",
@@ -27,6 +29,7 @@
   "mixedParts": "Wähle Teile einer Datei und eines Nummerierungsformats aus.",
   "duplicatePart": "Mehrere Dateien verwenden die Teilnummer {count}. Wähle von jedem Teil eine Kopie.",
   "missingPart": "Teil {count} fehlt. Füge ihn hinzu, um fortzufahren.",
+  "inconsistentPartSize": "Diese Teile haben unterschiedliche, nicht zusammenpassende Größen. Wähle den vollständigen Satz aus demselben Teilungsvorgang.",
   "ready": "Bereit zum Zusammenfügen",
   "downloadJoined": "Zusammengefügte Datei herunterladen",
   "checkFinalPart": "Prüfe vor dem Download, ob der letzte nummerierte Teil enthalten ist."

@@ -9,6 +9,7 @@
   "sizeUnit": "Satuan ukuran",
   "invalidSize": "Masukkan ukuran minimal satu byte.",
   "parts": "Bagian ({count})",
+  "outputName": "Berkas gabungan akan menggunakan nama yang telah disesuaikan ini",
   "downloadPart": "Unduh {name}",
   "downloadZip": "Unduh bagian sebagai ZIP",
   "packaging": "Membuat ZIP…",
@@ -20,6 +21,7 @@
   "page": "Halaman {page} dari {count}",
   "chooseParts": "Pilih bagian",
   "addParts": "Tambah bagian",
+  "undoAddition": "Urungkan penambahan terakhir",
   "clearParts": "Kosongkan bagian",
   "joinHelp": "Pilih semua bagian bernomor dari satu berkas. Urutan pemilihan boleh berbeda.",
   "selectedParts": "Bagian dipilih ({count})",
@@ -27,6 +29,7 @@
   "mixedParts": "Pilih bagian dari satu berkas dengan satu format penomoran.",
   "duplicatePart": "Lebih dari satu berkas menggunakan nomor bagian {count}. Pilih satu salinan dari setiap bagian.",
   "missingPart": "Bagian {count} tidak ada. Tambahkan untuk melanjutkan.",
+  "inconsistentPartSize": "Ukuran bagian ini tidak konsisten. Pilih seluruh bagian dari pemecahan yang sama.",
   "ready": "Siap digabungkan",
   "downloadJoined": "Unduh berkas gabungan",
   "checkFinalPart": "Pastikan bagian bernomor terakhir sudah disertakan sebelum mengunduh."

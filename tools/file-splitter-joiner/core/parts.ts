@@ -13,11 +13,31 @@ export type SplitPlan = Readonly<{
   size: number
 }>
 
+const encoder = new TextEncoder()
+const decoder = new TextDecoder("utf-8", { ignoreBOM: true })
+
+function partBaseName(name: string, count: number) {
+  const flatName = name.replace(/[/\\]/g, "_")
+  const digits = Math.max(3, String(count).length)
+  const maxBytes = 255 - ".part-of-".length - digits * 2
+  if (encoder.encode(flatName).length <= maxBytes) return flatName
+
+  const dot = flatName.lastIndexOf(".")
+  const suffix = dot > 0 ? flatName.slice(dot) : ""
+  const suffixBytes = encoder.encode(suffix).length
+  const extension = suffixBytes <= 32 ? suffix : ""
+  const prefix = new Uint8Array(maxBytes - (extension ? suffixBytes : 0))
+  const { written } = encoder.encodeInto(flatName, prefix)
+  const stem = decoder.decode(prefix.subarray(0, written)).replace(/[. ]+$/, "")
+  return (stem || "_") + extension
+}
+
 export function planSplit(file: File, size: number): SplitPlan {
+  const count = Math.max(1, Math.ceil(file.size / size))
   return {
     file,
-    name: file.name.replace(/[/\\]/g, "_"),
-    count: Math.max(1, Math.ceil(file.size / size)),
+    name: partBaseName(file.name, count),
+    count,
     size,
   }
 }
@@ -51,6 +71,7 @@ function parsePart(name: string) {
 type JoinPlan =
   | { kind: "invalidPart" | "mixedParts" }
   | { kind: "duplicatePart" | "missingPart"; index: number }
+  | { kind: "inconsistentPartSize" }
   | {
       kind: "ready"
       name: string
@@ -84,6 +105,18 @@ export function planJoin(files: readonly File[]): JoinPlan | undefined {
     const file = byIndex.get(index)
     if (!file) return { kind: "missingPart", index }
     ordered.push(file)
+  }
+  if (selected.total !== null && ordered.length > 1) {
+    const fullSize = ordered[0]!.size
+    const lastSize = ordered.at(-1)!.size
+    if (
+      lastSize === 0 ||
+      lastSize > fullSize ||
+      ordered.some(
+        (file, index) => index < ordered.length - 1 && file.size !== fullSize
+      )
+    )
+      return { kind: "inconsistentPartSize" }
   }
   return {
     kind: "ready",

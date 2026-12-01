@@ -9,6 +9,7 @@
   "sizeUnit": "サイズの単位",
   "invalidSize": "1バイト以上のサイズを入力してください。",
   "parts": "パーツ（{count}）",
+  "outputName": "結合したファイルには、この調整後の名前が使われます",
   "downloadPart": "{name}をダウンロード",
   "downloadZip": "パーツをZIPでダウンロード",
   "packaging": "ZIPを作成中…",
@@ -20,6 +21,7 @@
   "page": "{count}ページ中{page}ページ",
   "chooseParts": "パーツを選択",
   "addParts": "パーツを追加",
+  "undoAddition": "直前の追加を元に戻す",
   "clearParts": "パーツをクリア",
   "joinHelp": "1つのファイルの番号付きパーツをすべて選択してください。選択順は問いません。",
   "selectedParts": "選択したパーツ（{count}）",
@@ -27,6 +29,7 @@
   "mixedParts": "1つのファイルのパーツを、同じ番号形式で選択してください。",
   "duplicatePart": "パーツ番号{count}を使うファイルが複数あります。各パーツを1つずつ選択してください。",
   "missingPart": "パーツ{count}がありません。追加して続行してください。",
+  "inconsistentPartSize": "パーツのサイズに一貫性がありません。同じ分割で作成されたすべてのパーツを選択してください。",
   "ready": "結合の準備ができました",
   "downloadJoined": "結合したファイルをダウンロード",
   "checkFinalPart": "ダウンロードする前に、番号付きの最後のパーツが含まれていることを確認してください。"

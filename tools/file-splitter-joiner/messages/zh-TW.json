@@ -9,6 +9,7 @@
   "sizeUnit": "大小單位",
   "invalidSize": "請輸入至少一個位元組的大小。",
   "parts": "部分（{count}）",
+  "outputName": "合併後的檔案將使用這個調整後的名稱",
   "downloadPart": "下載 {name}",
   "downloadZip": "以 ZIP 下載所有部分",
   "packaging": "正在建立 ZIP…",
@@ -20,6 +21,7 @@
   "page": "第 {page} 頁，共 {count} 頁",
   "chooseParts": "選擇部分",
   "addParts": "新增部分",
+  "undoAddition": "復原上次新增",
   "clearParts": "清除部分",
   "joinHelp": "選取同一檔案的所有編號部分，選取順序不限。",
   "selectedParts": "已選取的部分（{count}）",
@@ -27,6 +29,7 @@
   "mixedParts": "請選擇同一檔案且使用相同編號格式的部分。",
   "duplicatePart": "多個檔案使用部分編號 {count}。請為每個部分選取一份副本。",
   "missingPart": "缺少部分 {count}，請新增後繼續。",
+  "inconsistentPartSize": "這些部分的大小不一致。請選取同一次分割產生的完整部分。",
   "ready": "可開始合併",
   "downloadJoined": "下載合併後的檔案",
   "checkFinalPart": "下載前請確認已包含最後一個編號部分。"

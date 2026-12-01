@@ -9,6 +9,7 @@
   "sizeUnit": "Unit saiz",
   "invalidSize": "Masukkan saiz sekurang-kurangnya satu bait.",
   "parts": "Bahagian ({count})",
+  "outputName": "Fail gabungan akan menggunakan nama yang dilaraskan ini",
   "downloadPart": "Muat turun {name}",
   "downloadZip": "Muat turun bahagian sebagai ZIP",
   "packaging": "Mencipta ZIP…",
@@ -20,6 +21,7 @@
   "page": "Halaman {page} daripada {count}",
   "chooseParts": "Pilih bahagian",
   "addParts": "Tambah bahagian",
+  "undoAddition": "Buat asal penambahan terakhir",
   "clearParts": "Kosongkan bahagian",
   "joinHelp": "Pilih semua bahagian bernombor bagi satu fail. Urutan pemilihan boleh berbeza.",
   "selectedParts": "Bahagian dipilih ({count})",
@@ -27,6 +29,7 @@
   "mixedParts": "Pilih bahagian daripada satu fail dan satu format penomboran.",
   "duplicatePart": "Lebih daripada satu fail menggunakan nombor bahagian {count}. Pilih satu salinan bagi setiap bahagian.",
   "missingPart": "Bahagian {count} tiada. Tambahkannya untuk meneruskan.",
+  "inconsistentPartSize": "Saiz bahagian ini tidak konsisten. Pilih set lengkap daripada pemecahan yang sama.",
   "ready": "Sedia untuk digabungkan",
   "downloadJoined": "Muat turun fail gabungan",
   "checkFinalPart": "Pastikan bahagian bernombor terakhir disertakan sebelum memuat turun."

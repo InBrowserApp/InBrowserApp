@@ -9,6 +9,7 @@
   "sizeUnit": "Jednostka rozmiaru",
   "invalidSize": "Wprowadź rozmiar co najmniej jednego bajtu.",
   "parts": "Części ({count})",
+  "outputName": "Połączony plik otrzyma tę zmienioną nazwę",
   "downloadPart": "Pobierz {name}",
   "downloadZip": "Pobierz części jako ZIP",
   "packaging": "Tworzenie ZIP…",
@@ -20,6 +21,7 @@
   "page": "Strona {page} z {count}",
   "chooseParts": "Wybierz części",
   "addParts": "Dodaj części",
+  "undoAddition": "Cofnij ostatnie dodanie",
   "clearParts": "Wyczyść części",
   "joinHelp": "Wybierz wszystkie ponumerowane części jednego pliku. Kolejność wyboru jest dowolna.",
   "selectedParts": "Wybrane części ({count})",
@@ -27,6 +29,7 @@
   "mixedParts": "Wybierz części jednego pliku i jednego formatu numeracji.",
   "duplicatePart": "Więcej niż jeden plik używa numeru części {count}. Wybierz jedną kopię każdej części.",
   "missingPart": "Brakuje części {count}. Dodaj ją, aby kontynuować.",
+  "inconsistentPartSize": "Rozmiary tych części są niespójne. Wybierz kompletny zestaw z tego samego podziału.",
   "ready": "Gotowe do połączenia",
   "downloadJoined": "Pobierz połączony plik",
   "checkFinalPart": "Przed pobraniem sprawdź, czy uwzględniono ostatnią ponumerowaną część."

@@ -9,6 +9,7 @@
   "sizeUnit": "Unità di misura",
   "invalidSize": "Inserisci una dimensione di almeno un byte.",
   "parts": "Parti ({count})",
+  "outputName": "Il file unito userà questo nome modificato",
   "downloadPart": "Scarica {name}",
   "downloadZip": "Scarica parti in ZIP",
   "packaging": "Creazione ZIP…",
@@ -20,6 +21,7 @@
   "page": "Pagina {page} di {count}",
   "chooseParts": "Scegli parti",
   "addParts": "Aggiungi parti",
+  "undoAddition": "Annulla ultima aggiunta",
   "clearParts": "Rimuovi parti",
   "joinHelp": "Seleziona tutte le parti numerate di un file. Puoi sceglierle in qualsiasi ordine.",
   "selectedParts": "Parti selezionate ({count})",
@@ -27,6 +29,7 @@
   "mixedParts": "Scegli parti di un solo file e con un unico formato di numerazione.",
   "duplicatePart": "Più file usano il numero di parte {count}. Seleziona una copia di ogni parte.",
   "missingPart": "Manca la parte {count}. Aggiungila per continuare.",
+  "inconsistentPartSize": "Le dimensioni di queste parti non sono coerenti. Seleziona il gruppo completo ottenuto dalla stessa divisione.",
   "ready": "Pronto per l’unione",
   "downloadJoined": "Scarica file unito",
   "checkFinalPart": "Prima di scaricare, verifica che sia inclusa l’ultima parte numerata."

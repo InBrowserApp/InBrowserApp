@@ -139,6 +139,23 @@ describe("File Splitter and Joiner", () => {
     expect(screen.getByText(messages.checkFinalPart)).toBeTruthy()
   })
 
+  it("undoes an incompatible addition and preserves the earlier parts", () => {
+    const { selectParts } = setup()
+    switchTab(messages.join)
+    selectParts(part(1), part(2))
+    selectParts(part(2))
+    expect(screen.getByRole("alert").textContent).toBe(
+      messages.duplicatePart.replace("{count}", "2")
+    )
+    fireEvent.click(button(messages.undoAddition))
+    expect(document.activeElement).toBe(button(messages.addParts))
+    expect(screen.getByRole("alert").textContent).toBe(
+      messages.missingPart.replace("{count}", "3")
+    )
+    selectParts(part(3))
+    expect(button(messages.downloadJoined)).toBeTruthy()
+  })
+
   it("pages through long part lists and still offers individual download for very many parts", () => {
     const large = new File(["a"], "backup.bin")
     Object.defineProperty(large, "size", { value: 65_536 })

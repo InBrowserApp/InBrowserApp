@@ -9,6 +9,7 @@
   "sizeUnit": "Size unit",
   "invalidSize": "Enter a size of at least one byte.",
   "parts": "Parts ({count})",
+  "outputName": "The joined file will use this adjusted name",
   "downloadPart": "Download {name}",
   "downloadZip": "Download parts as ZIP",
   "packaging": "Creating ZIP…",
@@ -20,6 +21,7 @@
   "page": "Page {page} of {count}",
   "chooseParts": "Choose parts",
   "addParts": "Add parts",
+  "undoAddition": "Undo last addition",
   "clearParts": "Clear parts",
   "joinHelp": "Select all numbered parts of one file. Their selection order can vary.",
   "selectedParts": "Parts selected ({count})",
@@ -27,6 +29,7 @@
   "mixedParts": "Choose parts from one file and one numbering format.",
   "duplicatePart": "More than one file uses part number {count}. Select one copy of each part.",
   "missingPart": "Part {count} is missing. Add it to continue.",
+  "inconsistentPartSize": "These parts have inconsistent sizes. Select the complete set from the same split.",
   "ready": "Ready to join",
   "downloadJoined": "Download joined file",
   "checkFinalPart": "Check that the final numbered part is included before downloading."
