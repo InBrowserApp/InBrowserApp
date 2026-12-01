@@ -1,0 +1,4 @@
+{
+  "name": "Penyederhana GeoJSON",
+  "description": "Kurangi ukuran file GeoJSON dengan menyederhanakan garis dan poligon. Bandingkan geometri dan jumlah simpul sebelum dan sesudah, lalu unduh hasilnya di browser."
+}

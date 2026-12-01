@@ -22698,6 +22698,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["3d-printing-cost-calculator", "stl-viewer"],
   },
   {
+    slug: "geojson-simplifier",
+    category: "geo",
+    secondaryCategories: ["json"],
+    icon: "scissors",
+    tags: [
+      "geojson",
+      "simplify",
+      "geometry",
+      "vertices",
+      "polygon",
+      "linestring",
+      "topology",
+      "gis",
+    ],
+    locales: {
+      ar: {
+        name: "أداة تبسيط GeoJSON",
+        description:
+          "قلّل حجم ملفات GeoJSON بتبسيط الخطوط والمضلّعات. قارن الأشكال الهندسية قبل التبسيط وبعده، وتحقّق من عدد الرؤوس ونزّل النتيجة في متصفحك.",
+      },
+      de: {
+        name: "GeoJSON vereinfachen",
+        description:
+          "Verkleinere GeoJSON-Dateien, indem du Linien und Polygone vereinfachst. Vergleiche die Geometrien und die Anzahl der Stützpunkte vor und nach der Änderung. Lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "GeoJSON Simplifier",
+        description:
+          "Reduce GeoJSON file size by simplifying lines and polygons. Compare the geometry before and after, check vertex counts, and download the result in your browser.",
+      },
+      es: {
+        name: "Simplificador de GeoJSON",
+        description:
+          "Reduce el tamaño de un archivo GeoJSON al simplificar líneas y polígonos. Compara la geometría antes y después, consulta el número de vértices y descarga el resultado en el navegador.",
+      },
+      fr: {
+        name: "Simplificateur GeoJSON",
+        description:
+          "Réduisez la taille d’un fichier GeoJSON en simplifiant lignes et polygones. Comparez les géométries, vérifiez le nombre de sommets et téléchargez le résultat depuis votre navigateur.",
+      },
+      he: {
+        name: "פישוט גאומטריה של GeoJSON",
+        description:
+          "הקטינו קובצי GeoJSON על ידי פישוט קווים ומצולעים. השוו את הגאומטריה לפני הפישוט ואחריו, בדקו את מספר הקודקודים והורידו את התוצאה מהדפדפן.",
+      },
+      hi: {
+        name: "GeoJSON की आकृतियाँ सरल करें",
+        description:
+          "रेखाओं और बहुभुजों को सरल बनाकर GeoJSON फ़ाइल का आकार घटाएँ। पहले और बाद की आकृतियों व शीर्ष बिंदुओं की संख्या की तुलना करें, फिर ब्राउज़र से नतीजा डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyederhana GeoJSON",
+        description:
+          "Kurangi ukuran file GeoJSON dengan menyederhanakan garis dan poligon. Bandingkan geometri dan jumlah simpul sebelum dan sesudah, lalu unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Semplificatore GeoJSON",
+        description:
+          "Riduci le dimensioni di un file GeoJSON semplificando linee e poligoni. Confronta la geometria e il numero di vertici prima e dopo, poi scarica il risultato dal browser.",
+      },
+      ja: {
+        name: "GeoJSONジオメトリの簡素化",
+        description:
+          "ラインやポリゴンを簡素化してGeoJSONファイルを軽量化します。簡素化前後のジオメトリと頂点数を比較し、ブラウザで結果をダウンロードできます。",
+      },
+      ko: {
+        name: "GeoJSON 단순화",
+        description:
+          "선과 폴리곤을 단순화해 GeoJSON 파일 크기를 줄입니다. 단순화 전후의 도형과 꼭짓점 수를 비교하고 브라우저에서 결과를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemudah GeoJSON",
+        description:
+          "Kurangkan saiz fail GeoJSON dengan memudahkan garisan dan poligon. Bandingkan geometri dan bilangan bucu sebelum dan selepas, kemudian muat turun hasil dalam pelayar.",
+      },
+      nl: {
+        name: "GeoJSON vereenvoudigen",
+        description:
+          "Verklein GeoJSON-bestanden door lijnen en polygonen te vereenvoudigen. Vergelijk de geometrie en het aantal hoekpunten voor en na de wijziging en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Forenkle GeoJSON",
+        description:
+          "Reduser størrelsen på GeoJSON-filer ved å forenkle linjer og polygoner. Sammenlign geometrien og antallet knekkpunkter før og etter, og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Upraszczanie geometrii GeoJSON",
+        description:
+          "Zmniejsz rozmiar pliku GeoJSON przez uproszczenie linii i poligonów. Porównaj geometrię przed zmianą i po niej, sprawdź liczbę wierzchołków i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Simplificador de GeoJSON",
+        description:
+          "Reduza o tamanho do GeoJSON simplificando linhas e polígonos. Compare a geometria antes e depois, confira o número de vértices e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Упрощение GeoJSON",
+        description:
+          "Уменьшите размер GeoJSON, упростив линии и полигоны. Сравните геометрию до и после упрощения, проверьте число вершин и скачайте результат в браузере.",
+      },
+      sv: {
+        name: "Förenkla GeoJSON",
+        description:
+          "Minska storleken på en GeoJSON-fil genom att förenkla linjer och polygoner. Jämför geometrin och antalet brytpunkter före och efter och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ลดความซับซ้อน GeoJSON",
+        description:
+          "ลดขนาดไฟล์ GeoJSON ด้วยการลดความซับซ้อนของเส้นและรูปหลายเหลี่ยม เปรียบเทียบรูปทรงและจำนวนจุดยอดก่อนและหลัง แล้วดาวน์โหลดผลลัพธ์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GeoJSON Geometri Sadeleştirme",
+        description:
+          "Çizgi ve çokgenleri sadeleştirerek GeoJSON dosyasının boyutunu küçültün. Önceki ve sonraki geometriyi ve köşe noktası sayılarını karşılaştırın, sonucu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Đơn giản hóa GeoJSON",
+        description:
+          "Giảm kích thước tệp GeoJSON bằng cách đơn giản hóa đường và đa giác. So sánh hình học, số đỉnh trước và sau, rồi tải kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GeoJSON 几何简化",
+        description:
+          "简化线和多边形以减小 GeoJSON 文件大小。对比简化前后的几何和顶点数量，并在浏览器中下载结果。",
+      },
+      "zh-TW": {
+        name: "GeoJSON 幾何簡化",
+        description:
+          "簡化線和多邊形以縮小 GeoJSON 檔案。比較簡化前後的幾何與頂點數量，並在瀏覽器中下載結果。",
+      },
+    },
+    relatedGroups: ["geojson-data"],
+    relatedTools: [
+      "geojson-viewer",
+      "geojson-validator",
+      "shapefile-geojson-converter",
+    ],
+  },
+  {
     slug: "geojson-validator",
     category: "geo",
     secondaryCategories: ["json"],
@@ -92479,6 +92618,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["stl-printing"],
     relatedTools: ["3d-printing-cost-calculator", "stl-viewer"],
+  },
+  "geojson-simplifier": {
+    slug: "geojson-simplifier",
+    category: "geo",
+    secondaryCategories: ["json"],
+    icon: "scissors",
+    tags: [
+      "geojson",
+      "simplify",
+      "geometry",
+      "vertices",
+      "polygon",
+      "linestring",
+      "topology",
+      "gis",
+    ],
+    locales: {
+      ar: {
+        name: "أداة تبسيط GeoJSON",
+        description:
+          "قلّل حجم ملفات GeoJSON بتبسيط الخطوط والمضلّعات. قارن الأشكال الهندسية قبل التبسيط وبعده، وتحقّق من عدد الرؤوس ونزّل النتيجة في متصفحك.",
+      },
+      de: {
+        name: "GeoJSON vereinfachen",
+        description:
+          "Verkleinere GeoJSON-Dateien, indem du Linien und Polygone vereinfachst. Vergleiche die Geometrien und die Anzahl der Stützpunkte vor und nach der Änderung. Lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "GeoJSON Simplifier",
+        description:
+          "Reduce GeoJSON file size by simplifying lines and polygons. Compare the geometry before and after, check vertex counts, and download the result in your browser.",
+      },
+      es: {
+        name: "Simplificador de GeoJSON",
+        description:
+          "Reduce el tamaño de un archivo GeoJSON al simplificar líneas y polígonos. Compara la geometría antes y después, consulta el número de vértices y descarga el resultado en el navegador.",
+      },
+      fr: {
+        name: "Simplificateur GeoJSON",
+        description:
+          "Réduisez la taille d’un fichier GeoJSON en simplifiant lignes et polygones. Comparez les géométries, vérifiez le nombre de sommets et téléchargez le résultat depuis votre navigateur.",
+      },
+      he: {
+        name: "פישוט גאומטריה של GeoJSON",
+        description:
+          "הקטינו קובצי GeoJSON על ידי פישוט קווים ומצולעים. השוו את הגאומטריה לפני הפישוט ואחריו, בדקו את מספר הקודקודים והורידו את התוצאה מהדפדפן.",
+      },
+      hi: {
+        name: "GeoJSON की आकृतियाँ सरल करें",
+        description:
+          "रेखाओं और बहुभुजों को सरल बनाकर GeoJSON फ़ाइल का आकार घटाएँ। पहले और बाद की आकृतियों व शीर्ष बिंदुओं की संख्या की तुलना करें, फिर ब्राउज़र से नतीजा डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyederhana GeoJSON",
+        description:
+          "Kurangi ukuran file GeoJSON dengan menyederhanakan garis dan poligon. Bandingkan geometri dan jumlah simpul sebelum dan sesudah, lalu unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Semplificatore GeoJSON",
+        description:
+          "Riduci le dimensioni di un file GeoJSON semplificando linee e poligoni. Confronta la geometria e il numero di vertici prima e dopo, poi scarica il risultato dal browser.",
+      },
+      ja: {
+        name: "GeoJSONジオメトリの簡素化",
+        description:
+          "ラインやポリゴンを簡素化してGeoJSONファイルを軽量化します。簡素化前後のジオメトリと頂点数を比較し、ブラウザで結果をダウンロードできます。",
+      },
+      ko: {
+        name: "GeoJSON 단순화",
+        description:
+          "선과 폴리곤을 단순화해 GeoJSON 파일 크기를 줄입니다. 단순화 전후의 도형과 꼭짓점 수를 비교하고 브라우저에서 결과를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemudah GeoJSON",
+        description:
+          "Kurangkan saiz fail GeoJSON dengan memudahkan garisan dan poligon. Bandingkan geometri dan bilangan bucu sebelum dan selepas, kemudian muat turun hasil dalam pelayar.",
+      },
+      nl: {
+        name: "GeoJSON vereenvoudigen",
+        description:
+          "Verklein GeoJSON-bestanden door lijnen en polygonen te vereenvoudigen. Vergelijk de geometrie en het aantal hoekpunten voor en na de wijziging en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Forenkle GeoJSON",
+        description:
+          "Reduser størrelsen på GeoJSON-filer ved å forenkle linjer og polygoner. Sammenlign geometrien og antallet knekkpunkter før og etter, og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Upraszczanie geometrii GeoJSON",
+        description:
+          "Zmniejsz rozmiar pliku GeoJSON przez uproszczenie linii i poligonów. Porównaj geometrię przed zmianą i po niej, sprawdź liczbę wierzchołków i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Simplificador de GeoJSON",
+        description:
+          "Reduza o tamanho do GeoJSON simplificando linhas e polígonos. Compare a geometria antes e depois, confira o número de vértices e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Упрощение GeoJSON",
+        description:
+          "Уменьшите размер GeoJSON, упростив линии и полигоны. Сравните геометрию до и после упрощения, проверьте число вершин и скачайте результат в браузере.",
+      },
+      sv: {
+        name: "Förenkla GeoJSON",
+        description:
+          "Minska storleken på en GeoJSON-fil genom att förenkla linjer och polygoner. Jämför geometrin och antalet brytpunkter före och efter och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "ลดความซับซ้อน GeoJSON",
+        description:
+          "ลดขนาดไฟล์ GeoJSON ด้วยการลดความซับซ้อนของเส้นและรูปหลายเหลี่ยม เปรียบเทียบรูปทรงและจำนวนจุดยอดก่อนและหลัง แล้วดาวน์โหลดผลลัพธ์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GeoJSON Geometri Sadeleştirme",
+        description:
+          "Çizgi ve çokgenleri sadeleştirerek GeoJSON dosyasının boyutunu küçültün. Önceki ve sonraki geometriyi ve köşe noktası sayılarını karşılaştırın, sonucu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Đơn giản hóa GeoJSON",
+        description:
+          "Giảm kích thước tệp GeoJSON bằng cách đơn giản hóa đường và đa giác. So sánh hình học, số đỉnh trước và sau, rồi tải kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GeoJSON 几何简化",
+        description:
+          "简化线和多边形以减小 GeoJSON 文件大小。对比简化前后的几何和顶点数量，并在浏览器中下载结果。",
+      },
+      "zh-TW": {
+        name: "GeoJSON 幾何簡化",
+        description:
+          "簡化線和多邊形以縮小 GeoJSON 檔案。比較簡化前後的幾何與頂點數量，並在瀏覽器中下載結果。",
+      },
+    },
+    relatedGroups: ["geojson-data"],
+    relatedTools: [
+      "geojson-viewer",
+      "geojson-validator",
+      "shapefile-geojson-converter",
+    ],
   },
   "geojson-validator": {
     slug: "geojson-validator",

@@ -1,6 +1,6 @@
 import {
   featuresOf,
-  parseGeoJson,
+  parseWgs84GeoJson,
   positionsOf,
 } from "@workspace/geospatial/geojson"
 import type { MapshaperFile } from "@workspace/geospatial/mapshaper"
@@ -19,33 +19,15 @@ export type Conversion =
     }
   | { kind: "error"; error: "invalid" | "invalidCoordinates" }
 
-const wgs84 =
-  /^(?:CRS84|OGC:CRS84|EPSG:4326|urn:ogc:def:crs:OGC:1\.3:CRS84|urn:ogc:def:crs:EPSG::4326)$/i
-
 export function readGeoJson(
   name: string,
   text: string
 ): Layer & { skipped: number } {
-  const value = parseGeoJson(text)
-  const { crs } = value as { crs?: { properties?: { name?: unknown } } | null }
-  if (crs != null) {
-    const declared = crs.properties?.name
-    if (typeof declared !== "string" || !wgs84.test(declared)) {
-      throw new Error("invalidCoordinates")
-    }
-  }
-
+  const value = parseWgs84GeoJson(text)
   const source = featuresOf(value)
-  const features = source.filter(({ geometry }) => {
-    if (!geometry) return false
-    const positions = positionsOf(geometry)
-    for (const [longitude, latitude] of positions) {
-      if (Math.abs(longitude!) > 180 || Math.abs(latitude!) > 90) {
-        throw new Error("invalidCoordinates")
-      }
-    }
-    return positions.length > 0
-  })
+  const features = source.filter(
+    ({ geometry }) => geometry && positionsOf(geometry).length > 0
+  )
   if (!features.length) throw new Error("No GeoJSON coordinates")
   return {
     name,

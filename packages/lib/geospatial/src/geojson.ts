@@ -105,4 +105,32 @@ function positionsOf(geometry: Geometry): Position[] {
   }
 }
 
-export { featuresOf, geoJsonValue, parseGeoJson, positionsOf }
+const wgs84 =
+  /^(?:CRS84|OGC:CRS84|EPSG:4326|urn:ogc:def:crs:OGC:1\.3:CRS84|urn:ogc:def:crs:EPSG::4326)$/i
+
+function parseWgs84GeoJson(text: string): GeoJson {
+  const value = parseGeoJson(text)
+  const { crs } = value as { crs?: { properties?: { name?: unknown } } | null }
+  if (crs != null) {
+    const declared = crs.properties?.name
+    if (typeof declared !== "string" || !wgs84.test(declared))
+      throw new Error("invalidCoordinates")
+  }
+
+  for (const { geometry } of featuresOf(value)) {
+    if (!geometry) continue
+    for (const [longitude, latitude] of positionsOf(geometry)) {
+      if (Math.abs(longitude!) > 180 || Math.abs(latitude!) > 90)
+        throw new Error("invalidCoordinates")
+    }
+  }
+  return value
+}
+
+export {
+  featuresOf,
+  geoJsonValue,
+  parseGeoJson,
+  parseWgs84GeoJson,
+  positionsOf,
+}

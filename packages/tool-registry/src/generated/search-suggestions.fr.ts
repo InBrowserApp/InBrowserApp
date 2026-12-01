@@ -869,6 +869,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Simplificateur GeoJSON",
+    slug: "geojson-simplifier",
+  },
+  {
+    category: "geo",
     name: "Validateur GeoJSON",
     slug: "geojson-validator",
   },
