@@ -18,6 +18,9 @@ self.onmessage = async ({ data: { file, mode } }: MessageEvent<Request>) => {
     configuration.policy.data = `<policymap>
       <policy domain="delegate" rights="none" pattern="*"/>
       <policy domain="filter" rights="none" pattern="*"/>
+      <policy domain="resource" name="memory" value="512MiB"/>
+      <policy domain="resource" name="map" value="0"/>
+      <policy domain="resource" name="disk" value="0"/>
       <policy domain="coder" rights="none" pattern="*"/>
       <policy domain="coder" rights="read|write" pattern="GIF"/>
       <policy domain="path" rights="none" pattern="*"/>

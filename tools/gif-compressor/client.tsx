@@ -13,7 +13,13 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@workspace/ui/components/ui/select"
-import { Download, Film, LoaderCircle, Minimize2 } from "@workspace/ui/icons"
+import {
+  Download,
+  Film,
+  LoaderCircle,
+  Minimize2,
+  RotateCcw,
+} from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 import { hasGifHeader } from "./core/gif-header"
@@ -22,6 +28,11 @@ import type { Messages } from "./messages"
 import type { Request, Result } from "./worker"
 
 type Progress = Result | { kind: "idle" | "working" }
+
+function stopWorker(ref: { current: Worker | null }) {
+  ref.current?.terminate()
+  ref.current = null
+}
 
 function fileSize(size: number, lang: string) {
   const [scale, unit] =
@@ -85,14 +96,15 @@ export default function GifCompressor({
   const [mode, setMode] = useState<Mode>("lossless")
   const [progress, setProgress] = useState<Progress>({ kind: "idle" })
   const [invalid, setInvalid] = useState(false)
+  const [revision, setRevision] = useState(0)
   const request = useRef<File | null>(null)
   const workerRef = useRef<Worker | null>(null)
   const modeId = useId()
   const hintId = useId()
 
   const blob = progress.kind === "success" ? progress.blob : null
-  const originalUrl = useObjectUrl(file)
-  const resultUrl = useObjectUrl(blob)
+  const originalUrl = useObjectUrl(file, revision)
+  const resultUrl = useObjectUrl(blob, revision)
   const hints = {
     lossless: m.losslessHelp,
     balanced: m.balancedHelp,
@@ -102,8 +114,7 @@ export default function GifCompressor({
   useEffect(
     () => () => {
       request.current = null
-      workerRef.current?.terminate()
-      workerRef.current = null
+      stopWorker(workerRef)
     },
     []
   )
@@ -118,8 +129,7 @@ export default function GifCompressor({
     const isGif = hasGifHeader(new Uint8Array(header))
     setInvalid(!isGif)
     if (!isGif) return
-    workerRef.current?.terminate()
-    workerRef.current = null
+    stopWorker(workerRef)
     setFile(next)
     setProgress({ kind: "idle" })
   }
@@ -134,16 +144,15 @@ export default function GifCompressor({
       workerRef.current = worker
       const finish = (next: Result) => {
         if (workerRef.current !== worker) return
-        worker.terminate()
-        workerRef.current = null
+        stopWorker(workerRef)
+        if (next.kind === "success") setRevision((value) => value + 1)
         setProgress(next)
       }
       worker.onmessage = ({ data }: MessageEvent<Result>) => finish(data)
       worker.onerror = () => finish({ kind: "failed" })
       worker.postMessage({ file, mode } satisfies Request)
     } catch {
-      workerRef.current?.terminate()
-      workerRef.current = null
+      stopWorker(workerRef)
       setProgress({ kind: "failed" })
     }
   }
@@ -194,22 +203,37 @@ export default function GifCompressor({
                     </SelectContent>
                   </Select>
                 </div>
-                <Button
-                  type="button"
-                  onClick={compress}
-                  disabled={working}
-                  className="h-auto min-h-11 whitespace-normal sm:min-h-9"
-                >
-                  {working ? (
-                    <LoaderCircle
-                      className="motion-safe:animate-spin"
-                      aria-hidden="true"
-                    />
-                  ) : (
-                    <Minimize2 aria-hidden="true" />
+                <div className="flex flex-wrap gap-2">
+                  {working && (
+                    <Button
+                      type="button"
+                      variant="outline"
+                      onClick={() => {
+                        stopWorker(workerRef)
+                        setProgress({ kind: "idle" })
+                      }}
+                      className="min-h-11 flex-1 sm:min-h-9"
+                    >
+                      {m.cancel}
+                    </Button>
                   )}
-                  {working ? m.working : m.compress}
-                </Button>
+                  <Button
+                    type="button"
+                    onClick={compress}
+                    disabled={working}
+                    className="h-auto min-h-11 flex-1 whitespace-normal sm:min-h-9"
+                  >
+                    {working ? (
+                      <LoaderCircle
+                        className="motion-safe:animate-spin"
+                        aria-hidden="true"
+                      />
+                    ) : (
+                      <Minimize2 aria-hidden="true" />
+                    )}
+                    {working ? m.working : m.compress}
+                  </Button>
+                </div>
               </div>
               <p id={hintId} className="text-sm text-muted-foreground">
                 {hints[mode]}
@@ -226,6 +250,16 @@ export default function GifCompressor({
               )}
             </ToolPanelCardContent>
           </ToolPanelCard>
+          {blob && (
+            <Button
+              type="button"
+              variant="outline"
+              onClick={() => setRevision((value) => value + 1)}
+              className="h-auto min-h-11 max-w-full justify-self-start whitespace-normal sm:min-h-9"
+            >
+              <RotateCcw aria-hidden="true" /> {m.replay}
+            </Button>
+          )}
           <div className={blob ? "grid items-start gap-4 md:grid-cols-2" : ""}>
             <AnimationPreview
               url={originalUrl}

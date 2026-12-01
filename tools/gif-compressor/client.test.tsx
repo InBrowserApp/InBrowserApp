@@ -102,3 +102,34 @@ it("leaves a valid selection in place after a non-GIF replacement or worker erro
   await waitFor(() => expect(screen.getByText(messages.error)).toBeTruthy())
   expect(button(messages.compress)).toBeTruthy()
 })
+
+it("restarts both preview URLs together and lets a user cancel a running compression", async () => {
+  const { pick } = setup()
+  pick()
+  await screen.findByText("motion.gif")
+  fireEvent.click(button(messages.compress))
+  const first = currentWorker()
+  await act(async () =>
+    first.onmessage?.({
+      data: {
+        kind: "success",
+        blob: new Blob(["smaller"], { type: "image/gif" }),
+      },
+    })
+  )
+  const original = await screen.findByRole("img", { name: messages.original })
+  const result = await screen.findByRole("img", { name: messages.result })
+  const originalUrl = original.getAttribute("src")
+  const resultUrl = result.getAttribute("src")
+  fireEvent.click(button(messages.replay))
+  await waitFor(() => {
+    expect(original.getAttribute("src")).not.toBe(originalUrl)
+    expect(result.getAttribute("src")).not.toBe(resultUrl)
+  })
+
+  fireEvent.click(button(messages.compress))
+  const second = currentWorker()
+  fireEvent.click(button(messages.cancel))
+  expect(second.terminate).toHaveBeenCalledOnce()
+  expect(button(messages.compress)).toBeTruthy()
+})
