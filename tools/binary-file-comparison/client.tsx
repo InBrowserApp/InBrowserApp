@@ -112,7 +112,9 @@ function Results({
             <div
               role="region"
               aria-label={tableLabel}
-              className="max-h-80 overflow-auto rounded-lg border"
+              // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling through the differences.
+              tabIndex={0}
+              className="max-h-80 overflow-auto rounded-lg border focus-visible:ring-2 focus-visible:ring-ring"
             >
               <table className="w-full text-sm">
                 <TableHeader className="sticky top-0 bg-background">
@@ -170,6 +172,7 @@ export default function BinaryFileComparison({ lang, messages }: Props) {
   const active = useRef<AbortController>(null)
   const compareButton = useRef<HTMLButtonElement>(null)
   const working = state.kind === "working"
+  const haveFiles = first !== null && second !== null
 
   useEffect(() => () => active.current?.abort(), [])
 
@@ -180,7 +183,7 @@ export default function BinaryFileComparison({ lang, messages }: Props) {
   }
 
   async function compare() {
-    if (!first || !second || active.current) return
+    if (!haveFiles || active.current) return
     const request = new AbortController()
     active.current = request
     setState({ kind: "working", progress: 0 })
@@ -239,7 +242,7 @@ export default function BinaryFileComparison({ lang, messages }: Props) {
           ref={compareButton}
           type="button"
           className="min-h-11 aria-disabled:opacity-50 sm:min-h-0"
-          disabled={!first || !second}
+          disabled={!haveFiles}
           aria-disabled={working || undefined}
           onClick={() => void compare()}
         >
@@ -285,7 +288,7 @@ export default function BinaryFileComparison({ lang, messages }: Props) {
           {messages.error}
         </p>
       )}
-      {state.kind === "ready" && first && second && (
+      {state.kind === "ready" && haveFiles && (
         <Results
           result={state.result}
           first={first}
