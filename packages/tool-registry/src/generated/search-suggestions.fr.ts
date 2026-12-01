@@ -1414,6 +1414,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Convertisseur JSONL en CSV",
+    slug: "jsonl-to-csv-converter",
+  },
+  {
+    category: "json",
     name: "Visionneuse et validateur JSONL",
     slug: "jsonl-viewer",
   },

@@ -1414,6 +1414,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSONL을 CSV로 변환",
+    slug: "jsonl-to-csv-converter",
+  },
+  {
+    category: "json",
     name: "JSONL 뷰어 및 검증기",
     slug: "jsonl-viewer",
   },

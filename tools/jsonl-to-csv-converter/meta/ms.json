@@ -1,0 +1,4 @@
+{
+  "name": "Penukar JSONL kepada CSV",
+  "description": "Tukar JSON Lines (.jsonl atau .ndjson) kepada CSV dalam pelayar anda. Tampal rekod atau buka fail, pratonton hasil, kemudian salin atau muat turun."
+}
