@@ -1,0 +1,4 @@
+{
+  "name": "Generera JSON-exempel från JSON Schema",
+  "description": "Skapa och validera JSON-exempel från ett JSON Schema i webbläsaren. Klistra in eller öppna ett schema i Draft 7 eller 2020-12. Kopiera eller ladda ner resultatet."
+}

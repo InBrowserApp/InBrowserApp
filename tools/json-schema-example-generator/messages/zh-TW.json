@@ -1,0 +1,22 @@
+{
+  "input": "JSON Schema",
+  "paste": "貼上 JSON Schema…",
+  "open": "開啟檔案",
+  "example": "載入範例",
+  "clear": "清除",
+  "generate": "產生範例",
+  "generating": "產生中…",
+  "output": "JSON 範例",
+  "empty": "產生的範例會顯示在這裡。",
+  "valid": "範例符合結構描述",
+  "copy": "複製 JSON",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "download": "下載 JSON",
+  "readError": "無法讀取檔案。請開啟 UTF-8 檔案或貼上結構描述。",
+  "invalidJson": "請修正結構描述中的 JSON 語法後再試一次。",
+  "invalidSchema": "請檢查結構描述的關鍵字，並確認所有參照都能在此文件中解析。",
+  "unsupportedDraft": "請使用 JSON Schema Draft 7 或 2020-12 結構描述。",
+  "noExample": "找不到符合的範例。請檢查限制條件或再次產生。",
+  "failed": "產生程序已停止。請使用較小的結構描述再試一次。"
+}

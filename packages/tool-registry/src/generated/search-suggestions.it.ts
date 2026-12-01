@@ -1384,6 +1384,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Genera esempi JSON da un JSON Schema",
+    slug: "json-schema-example-generator",
+  },
+  {
+    category: "json",
     name: "Generatore di JSON Schema",
     slug: "json-schema-generator",
   },

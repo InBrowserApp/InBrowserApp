@@ -1,0 +1,4 @@
+{
+  "name": "JSON-Beispiel aus einem JSON-Schema generieren",
+  "description": "Generiere und prüfe Beispiel-JSON anhand eines JSON-Schemas direkt im Browser. Füge ein Schema nach Draft 7 oder 2020-12 ein oder öffne es als Datei. Kopiere das Ergebnis oder lade es herunter."
+}

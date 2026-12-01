@@ -1,0 +1,22 @@
+{
+  "input": "JSON Schema",
+  "paste": "Tempel JSON Schema…",
+  "open": "Buka file",
+  "example": "Gunakan contoh skema",
+  "clear": "Kosongkan",
+  "generate": "Buat contoh JSON",
+  "generating": "Sedang membuat…",
+  "output": "Contoh JSON",
+  "empty": "Contoh JSON akan tampil di sini.",
+  "valid": "Contoh sesuai dengan skema",
+  "copy": "Salin JSON",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Unduh JSON",
+  "readError": "File tidak dapat dibaca. Buka file UTF-8 atau tempel skemanya.",
+  "invalidJson": "Perbaiki sintaks JSON dalam skema, lalu coba lagi.",
+  "invalidSchema": "Periksa kata kunci skema dan pastikan semua referensi mengarah ke bagian dalam dokumen ini.",
+  "unsupportedDraft": "Gunakan JSON Schema Draft 7 atau 2020-12.",
+  "noExample": "Tidak ditemukan contoh yang sesuai. Periksa batasan skema atau coba buat lagi.",
+  "failed": "Pembuatan contoh terhenti. Coba lagi dengan skema yang lebih kecil."
+}

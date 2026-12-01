@@ -25394,6 +25394,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-schema-example-generator",
+    language: "ar",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "de",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "en",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "es",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "fr",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "he",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "hi",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "id",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "it",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "ja",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "ko",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "ms",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "nl",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "no",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "pl",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "pt",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "ru",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "sv",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "th",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "tr",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "vi",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-schema-example-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "json-schema-generator",
     language: "ar",
   },

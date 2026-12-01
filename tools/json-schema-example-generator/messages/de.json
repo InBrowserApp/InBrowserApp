@@ -1,0 +1,22 @@
+{
+  "input": "JSON-Schema",
+  "paste": "JSON-Schema einfügen …",
+  "open": "Datei öffnen",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "generate": "Beispiel generieren",
+  "generating": "Wird generiert …",
+  "output": "Beispiel-JSON",
+  "empty": "Hier erscheint das generierte Beispiel.",
+  "valid": "Beispiel entspricht dem Schema",
+  "copy": "JSON kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "JSON herunterladen",
+  "readError": "Die Datei konnte nicht gelesen werden. Öffne eine UTF-8-Datei oder füge das Schema ein.",
+  "invalidJson": "Korrigiere die JSON-Syntax des Schemas und versuche es erneut.",
+  "invalidSchema": "Prüfe die Schema-Schlüsselwörter und stelle sicher, dass alle Verweise Ziele im selben Dokument haben.",
+  "unsupportedDraft": "Verwende ein JSON-Schema nach Draft 7 oder 2020-12.",
+  "noExample": "Es wurde kein passendes Beispiel gefunden. Prüfe die Vorgaben oder starte die Generierung erneut.",
+  "failed": "Die Generierung wurde abgebrochen. Versuche es erneut mit einem kleineren Schema."
+}

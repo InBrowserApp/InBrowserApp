@@ -1384,6 +1384,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON Schema से उदाहरण JSON बनाएँ",
+    slug: "json-schema-example-generator",
+  },
+  {
+    category: "json",
     name: "JSON स्कीमा जनरेटर",
     slug: "json-schema-generator",
   },

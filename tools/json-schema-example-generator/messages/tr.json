@@ -1,0 +1,22 @@
+{
+  "input": "JSON Schema",
+  "paste": "JSON Schema yapıştırın…",
+  "open": "Dosya aç",
+  "example": "Örnek yükle",
+  "clear": "Temizle",
+  "generate": "Örnek oluştur",
+  "generating": "Örnek oluşturuluyor…",
+  "output": "Örnek JSON",
+  "empty": "Oluşturulan örnek burada görünür.",
+  "valid": "Örnek şemaya uyuyor",
+  "copy": "JSON’u kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "download": "JSON’u indir",
+  "readError": "Dosya okunamadı. UTF-8 kodlu bir dosya açın veya şemayı yapıştırın.",
+  "invalidJson": "Şemadaki JSON söz dizimini düzeltip yeniden deneyin.",
+  "invalidSchema": "Şema anahtar sözcüklerini kontrol edin ve tüm başvuruların bu belge içindeki tanımlara yöneldiğinden emin olun.",
+  "unsupportedDraft": "JSON Schema Draft 7 veya 2020-12 sürümünü kullanın.",
+  "noExample": "Şemaya uyan bir örnek bulunamadı. Kısıtları kontrol edin veya yeniden örnek oluşturmayı deneyin.",
+  "failed": "Örnek oluşturma durdu. Daha küçük bir şemayla yeniden deneyin."
+}

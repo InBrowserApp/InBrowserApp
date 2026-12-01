@@ -1,0 +1,22 @@
+{
+  "input": "JSON Schema",
+  "paste": "Dán JSON Schema…",
+  "open": "Mở tệp",
+  "example": "Dùng schema mẫu",
+  "clear": "Xóa",
+  "generate": "Tạo JSON mẫu",
+  "generating": "Đang tạo…",
+  "output": "JSON mẫu",
+  "empty": "JSON mẫu sẽ hiển thị ở đây.",
+  "valid": "JSON mẫu hợp lệ theo schema",
+  "copy": "Sao chép JSON",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được",
+  "download": "Tải JSON",
+  "readError": "Không đọc được tệp. Hãy mở tệp UTF-8 hoặc dán schema.",
+  "invalidJson": "Hãy sửa cú pháp JSON trong schema rồi thử lại.",
+  "invalidSchema": "Hãy kiểm tra các từ khóa của schema và đảm bảo mọi tham chiếu đều trỏ đến định nghĩa trong tài liệu này.",
+  "unsupportedDraft": "Hãy dùng JSON Schema phiên bản Draft 7 hoặc 2020-12.",
+  "noExample": "Chưa tìm được mẫu phù hợp. Hãy kiểm tra các ràng buộc hoặc thử tạo lại.",
+  "failed": "Quá trình tạo mẫu đã dừng. Hãy thử lại với schema nhỏ hơn."
+}

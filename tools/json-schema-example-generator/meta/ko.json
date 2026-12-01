@@ -1,0 +1,4 @@
+{
+  "name": "JSON Schema로 JSON 예제 생성",
+  "description": "브라우저에서 JSON Schema로 JSON 예제를 생성하고 검증합니다. Draft 7 또는 2020-12 스키마를 붙여넣거나 열고 결과를 복사하거나 다운로드하세요."
+}

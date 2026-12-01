@@ -1,0 +1,4 @@
+{
+  "name": "JSON Schema Example Generator",
+  "description": "Generate and validate sample JSON from a JSON Schema in your browser. Paste or open a Draft 7 or 2020-12 schema, then copy or download the result."
+}

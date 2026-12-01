@@ -1,0 +1,22 @@
+{
+  "input": "JSON Schema",
+  "paste": "Wklej schemat JSON…",
+  "open": "Otwórz plik",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "generate": "Generuj przykład",
+  "generating": "Generowanie…",
+  "output": "Przykładowy JSON",
+  "empty": "Tutaj pojawi się wygenerowany przykład.",
+  "valid": "Przykład jest zgodny ze schematem",
+  "copy": "Kopiuj JSON",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "download": "Pobierz JSON",
+  "readError": "Nie udało się odczytać pliku. Otwórz plik w UTF-8 lub wklej schemat.",
+  "invalidJson": "Popraw składnię JSON w schemacie i spróbuj ponownie.",
+  "invalidSchema": "Sprawdź słowa kluczowe schematu i upewnij się, że wszystkie odwołania prowadzą do definicji w tym samym dokumencie.",
+  "unsupportedDraft": "Użyj schematu JSON Schema w wersji Draft 7 lub 2020-12.",
+  "noExample": "Nie znaleziono przykładu zgodnego ze schematem. Sprawdź ograniczenia lub ponów generowanie.",
+  "failed": "Generowanie zostało przerwane. Spróbuj ponownie z mniejszym schematem."
+}

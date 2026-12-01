@@ -35317,6 +35317,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-schema-example-generator",
+    category: "json",
+    icon: "file-json-2",
+    tags: [
+      "json schema",
+      "sample json",
+      "example data",
+      "mock data",
+      "test fixtures",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مثال JSON من JSON Schema",
+        description:
+          "أنشئ مثال JSON من مخطط JSON Schema وتحقّق من مطابقته داخل متصفحك. الصق مخططًا بإصدار Draft 7 أو 2020-12 أو افتحه من ملف، ثم انسخ النتيجة أو نزّلها.",
+      },
+      de: {
+        name: "JSON-Beispiel aus einem JSON-Schema generieren",
+        description:
+          "Generiere und prüfe Beispiel-JSON anhand eines JSON-Schemas direkt im Browser. Füge ein Schema nach Draft 7 oder 2020-12 ein oder öffne es als Datei. Kopiere das Ergebnis oder lade es herunter.",
+      },
+      en: {
+        name: "JSON Schema Example Generator",
+        description:
+          "Generate and validate sample JSON from a JSON Schema in your browser. Paste or open a Draft 7 or 2020-12 schema, then copy or download the result.",
+      },
+      es: {
+        name: "Generador de ejemplos JSON a partir de JSON Schema",
+        description:
+          "Genera y valida ejemplos JSON a partir de un JSON Schema en tu navegador. Pega o abre un esquema Draft 7 o 2020-12 y copia o descarga el resultado.",
+      },
+      fr: {
+        name: "Générer un exemple JSON à partir d’un JSON Schema",
+        description:
+          "Générez et validez un exemple JSON à partir d’un JSON Schema dans votre navigateur. Collez ou ouvrez un schéma Draft 7 ou 2020-12, puis copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "יצירת JSON לדוגמה מתוך JSON Schema",
+        description:
+          "צרו JSON לדוגמה מתוך JSON Schema ובדקו שהוא תואם לסכמה בדפדפן. הדביקו סכמה בגרסת Draft 7 או 2020-12 או פתחו אותה מקובץ, ואז העתיקו או הורידו את התוצאה.",
+      },
+      hi: {
+        name: "JSON Schema से उदाहरण JSON बनाएँ",
+        description:
+          "ब्राउज़र में JSON Schema से उदाहरण JSON बनाएँ और जाँचें कि वह स्कीमा से मेल खाता है। Draft 7 या 2020-12 स्कीमा पेस्ट करें या फ़ाइल से खोलें, फिर नतीजा कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Buat contoh JSON dari JSON Schema",
+        description:
+          "Buat contoh JSON dari JSON Schema dan validasi hasilnya di browser. Tempel atau buka skema Draft 7 atau 2020-12, lalu salin atau unduh JSON.",
+      },
+      it: {
+        name: "Genera esempi JSON da un JSON Schema",
+        description:
+          "Genera e convalida esempi JSON a partire da un JSON Schema nel browser. Incolla o apri uno schema Draft 7 o 2020-12, poi copia o scarica il risultato.",
+      },
+      ja: {
+        name: "JSON SchemaからJSONサンプルを生成",
+        description:
+          "JSON SchemaからJSONサンプルをブラウザ内で生成し、検証します。Draft 7または2020-12のスキーマを貼り付けるか開いて、結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "JSON Schema로 JSON 예제 생성",
+        description:
+          "브라우저에서 JSON Schema로 JSON 예제를 생성하고 검증합니다. Draft 7 또는 2020-12 스키마를 붙여넣거나 열고 결과를 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Jana contoh JSON daripada JSON Schema",
+        description:
+          "Jana contoh JSON daripada JSON Schema dan sahkan hasilnya dalam pelayar. Tampal atau buka skema Draft 7 atau 2020-12, kemudian salin atau muat turun JSON.",
+      },
+      nl: {
+        name: "JSON-voorbeelden genereren uit een JSON Schema",
+        description:
+          "Genereer en valideer JSON-voorbeelden op basis van een JSON Schema in je browser. Plak of open een Draft 7- of 2020-12-schema en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Generer JSON-eksempler fra JSON Schema",
+        description:
+          "Lag og valider JSON-eksempler fra et JSON-skjema i nettleseren. Lim inn eller åpne et skjema i Draft 7 eller 2020-12, og kopier eller last ned resultatet.",
+      },
+      pl: {
+        name: "Generator przykładów JSON ze schematu",
+        description:
+          "Generuj przykładowe dane JSON na podstawie JSON Schema i sprawdzaj ich zgodność w przeglądarce. Wklej lub otwórz schemat Draft 7 albo 2020-12, a następnie skopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Gerador de exemplos JSON a partir de JSON Schema",
+        description:
+          "Gere e valide exemplos JSON a partir de um JSON Schema no navegador. Cole ou abra um esquema Draft 7 ou 2020-12 e copie ou baixe o resultado.",
+      },
+      ru: {
+        name: "Генератор примеров JSON по схеме",
+        description:
+          "Создавайте и проверяйте примеры JSON по JSON Schema в браузере. Вставьте схему Draft 7 или 2020-12 либо откройте файл, а затем скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Generera JSON-exempel från JSON Schema",
+        description:
+          "Skapa och validera JSON-exempel från ett JSON Schema i webbläsaren. Klistra in eller öppna ett schema i Draft 7 eller 2020-12. Kopiera eller ladda ner resultatet.",
+      },
+      th: {
+        name: "สร้าง JSON ตัวอย่างจาก JSON Schema",
+        description:
+          "สร้าง JSON ตัวอย่างจาก JSON Schema และตรวจสอบผลลัพธ์ในเบราว์เซอร์ วางหรือเปิดสคีมา Draft 7 หรือ 2020-12 แล้วคัดลอกหรือดาวน์โหลด JSON",
+      },
+      tr: {
+        name: "JSON Schema’dan JSON Örneği Oluşturma",
+        description:
+          "Tarayıcınızda bir JSON Schema’dan örnek JSON oluşturup doğrulayın. Draft 7 veya 2020-12 şemasını yapıştırın ya da dosyadan açın, ardından sonucu kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Tạo JSON mẫu từ JSON Schema",
+        description:
+          "Tạo JSON mẫu từ JSON Schema và kiểm tra kết quả ngay trong trình duyệt. Dán hoặc mở schema Draft 7 hay 2020-12, rồi sao chép hoặc tải JSON.",
+      },
+      "zh-CN": {
+        name: "JSON Schema 示例生成器",
+        description:
+          "根据 JSON Schema 在浏览器中生成并验证 JSON 示例。粘贴或打开 Draft 7 或 2020-12 规范，然后复制或下载结果。",
+      },
+      "zh-TW": {
+        name: "JSON Schema 範例產生器",
+        description:
+          "根據 JSON Schema 在瀏覽器中產生並驗證 JSON 範例。貼上或開啟 Draft 7 或 2020-12 結構描述，再複製或下載結果。",
+      },
+    },
+  },
+  {
     slug: "json-schema-generator",
     category: "json",
     icon: "braces",
