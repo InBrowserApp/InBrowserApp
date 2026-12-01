@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj en bild",
+  "changeFile": "Byt bild",
+  "dropHint": "eller släpp en bild här",
+  "opening": "Öppnar bilden…",
+  "openError": "Det gick inte att öppna bilden. Prova en JPG-, PNG- eller WebP-fil.",
+  "corners": "Justera hörnen",
+  "cornerHelp": "Dra markörerna till motivets hörn. Välj en markör och tryck på bilden för att placera den, eller finjustera med piltangenterna.",
+  "topLeft": "Övre vänster",
+  "topRight": "Övre höger",
+  "bottomRight": "Nedre höger",
+  "bottomLeft": "Nedre vänster",
+  "reset": "Återställ hörnen",
+  "result": "Korrigerad bild",
+  "ratio": "Bildförhållande",
+  "auto": "Uppskatta från hörnen",
+  "portrait": "Stående",
+  "landscape": "Liggande",
+  "format": "Filformat",
+  "download": "Ladda ned {format}",
+  "exporting": "Förbereder nedladdning…",
+  "exportError": "Det gick inte att spara bilden. Prova att markera ett mindre område."
+}

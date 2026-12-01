@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Escolher uma imagem",
+  "changeFile": "Trocar imagem",
+  "dropHint": "ou solte uma imagem aqui",
+  "opening": "Abrindo a imagem…",
+  "openError": "Não foi possível abrir a imagem. Tente um arquivo JPG, PNG ou WebP.",
+  "corners": "Ajustar cantos",
+  "cornerHelp": "Arraste os marcadores até os cantos. Você também pode selecionar um marcador e tocar na imagem para posicioná-lo ou ajustá-lo com as teclas de seta.",
+  "topLeft": "Superior esquerdo",
+  "topRight": "Superior direito",
+  "bottomRight": "Inferior direito",
+  "bottomLeft": "Inferior esquerdo",
+  "reset": "Restaurar cantos",
+  "result": "Imagem corrigida",
+  "ratio": "Proporção",
+  "auto": "Estimar pelos cantos",
+  "portrait": "Retrato",
+  "landscape": "Paisagem",
+  "format": "Formato do arquivo",
+  "download": "Baixar {format}",
+  "exporting": "Preparando o download…",
+  "exportError": "Não foi possível exportar a imagem. Tente selecionar uma área menor."
+}

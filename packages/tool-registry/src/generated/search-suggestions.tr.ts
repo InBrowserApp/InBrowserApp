@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görüntüde Perspektif Düzeltme",
+    slug: "image-perspective-corrector",
+  },
+  {
+    category: "image",
     name: "Görselde Bilgi Gizleme",
     slug: "image-redactor",
   },

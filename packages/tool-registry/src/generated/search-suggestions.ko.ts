@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지 원근 보정",
+    slug: "image-perspective-corrector",
+  },
+  {
+    category: "image",
     name: "이미지 가리기 도구",
     slug: "image-redactor",
   },

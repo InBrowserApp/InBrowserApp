@@ -22450,6 +22450,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-perspective-corrector",
+    language: "ar",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "de",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "en",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "es",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "fr",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "he",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "hi",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "id",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "it",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "ja",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "ko",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "ms",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "nl",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "no",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "pl",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "pt",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "ru",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "sv",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "th",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "tr",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "vi",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-perspective-corrector",
+    language: "zh-TW",
+  },
+  {
     slug: "image-redactor",
     language: "ar",
   },

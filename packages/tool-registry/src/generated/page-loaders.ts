@@ -303,6 +303,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "image-histogram": () => import("@tool/image-histogram/page"),
   "image-metadata-cleaner": () => import("@tool/image-metadata-cleaner/page"),
   "image-palette-extractor": () => import("@tool/image-palette-extractor/page"),
+  "image-perspective-corrector": () =>
+    import("@tool/image-perspective-corrector/page"),
   "image-redactor": () => import("@tool/image-redactor/page"),
   "image-resizer": () => import("@tool/image-resizer/page"),
   "image-size-compressor": () => import("@tool/image-size-compressor/page"),

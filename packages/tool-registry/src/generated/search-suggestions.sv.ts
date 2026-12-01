@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Perspektivkorrigering för bilder",
+    slug: "image-perspective-corrector",
+  },
+  {
+    category: "image",
     name: "Bildmaskering",
     slug: "image-redactor",
   },

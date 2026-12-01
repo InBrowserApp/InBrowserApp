@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choose an image",
+  "changeFile": "Change image",
+  "dropHint": "or drop an image here",
+  "opening": "Opening image…",
+  "openError": "Could not open this image. Try a JPG, PNG, or WebP file.",
+  "corners": "Adjust corners",
+  "cornerHelp": "Drag the corners onto the edges. Select a corner and tap the image to place it, or use the arrow keys to fine-tune it.",
+  "topLeft": "Top left",
+  "topRight": "Top right",
+  "bottomRight": "Bottom right",
+  "bottomLeft": "Bottom left",
+  "reset": "Reset corners",
+  "result": "Corrected image",
+  "ratio": "Aspect ratio",
+  "auto": "Estimate from corners",
+  "portrait": "Portrait",
+  "landscape": "Landscape",
+  "format": "File format",
+  "download": "Download {format}",
+  "exporting": "Preparing download…",
+  "exportError": "Could not export the image. Try selecting a smaller area."
+}

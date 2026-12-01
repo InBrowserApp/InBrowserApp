@@ -1,0 +1,23 @@
+{
+  "chooseFile": "이미지 선택",
+  "changeFile": "이미지 변경",
+  "dropHint": "또는 여기에 이미지를 끌어다 놓으세요",
+  "opening": "이미지를 여는 중…",
+  "openError": "이미지를 열 수 없습니다. JPG, PNG 또는 WebP 파일을 사용해 보세요.",
+  "corners": "모서리 조정",
+  "cornerHelp": "조절점을 끌어 대상의 네 모서리에 맞추세요. 조절점을 선택한 뒤 이미지를 눌러 배치하거나 방향키로 미세 조정할 수도 있습니다.",
+  "topLeft": "왼쪽 위",
+  "topRight": "오른쪽 위",
+  "bottomRight": "오른쪽 아래",
+  "bottomLeft": "왼쪽 아래",
+  "reset": "모서리 초기화",
+  "result": "보정된 이미지",
+  "ratio": "가로세로 비율",
+  "auto": "모서리에서 추정",
+  "portrait": "세로",
+  "landscape": "가로",
+  "format": "파일 형식",
+  "download": "{format} 다운로드",
+  "exporting": "다운로드 준비 중…",
+  "exportError": "이미지를 내보내지 못했습니다. 선택 영역을 줄여 보세요."
+}

@@ -31305,6 +31305,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "image-perspective-corrector",
+    category: "image",
+    icon: "scan-line",
+    tags: [
+      "image",
+      "perspective",
+      "document",
+      "scan",
+      "deskew",
+      "crop",
+      "photo",
+    ],
+    locales: {
+      ar: {
+        name: "تصحيح منظور الصور",
+        description:
+          "سوِّ صور المستندات والإيصالات والملصقات والسبورات البيضاء الملتقطة بزاوية مائلة. اضبط الزوايا الأربع، وعاين النتيجة، ثم نزّلها بصيغة JPG أو PNG.",
+      },
+      de: {
+        name: "Perspektivkorrektur",
+        description:
+          "Richte schräg fotografierte Dokumente, Belege, Poster oder Whiteboards gerade. Passe die vier Ecken an, prüfe die Vorschau und lade ein JPG oder PNG herunter.",
+      },
+      en: {
+        name: "Image Perspective Correction",
+        description:
+          "Straighten an angled photo of a document, receipt, poster, or whiteboard. Adjust the four corners, preview the result, and download a JPG or PNG.",
+      },
+      es: {
+        name: "Corrección de perspectiva",
+        description:
+          "Endereza fotos inclinadas de documentos, recibos, carteles o pizarras. Ajusta las cuatro esquinas, revisa la vista previa y descarga un JPG o PNG.",
+      },
+      fr: {
+        name: "Correction de perspective",
+        description:
+          "Redressez une photo de document, de reçu, d’affiche ou de tableau blanc prise de biais. Ajustez les quatre coins, vérifiez l’aperçu et téléchargez un JPG ou un PNG.",
+      },
+      he: {
+        name: "תיקון פרספקטיבה בתמונות",
+        description:
+          "ישרו תמונה של מסמך, קבלה, פוסטר או לוח לבן שצולמה בזווית. כוונו את ארבע הפינות, בדקו את התוצאה והורידו JPG או PNG.",
+      },
+      hi: {
+        name: "इमेज का पर्सपेक्टिव सुधारें",
+        description:
+          "तिरछे एंगल से ली गई दस्तावेज़, रसीद, पोस्टर या व्हाइटबोर्ड की फ़ोटो सीधी करें। चारों कोने मिलाएँ, नतीजा देखें और JPG या PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Koreksi Perspektif Gambar",
+        description:
+          "Luruskan foto dokumen, struk, poster, atau papan tulis yang diambil dari sudut miring. Sesuaikan keempat sudut, lihat pratinjau, lalu unduh JPG atau PNG.",
+      },
+      it: {
+        name: "Correzione della prospettiva",
+        description:
+          "Raddrizza le foto di documenti, ricevute, poster o lavagne scattate di sbieco. Regola i quattro angoli, controlla l’anteprima e scarica un JPG o un PNG.",
+      },
+      ja: {
+        name: "画像の遠近補正",
+        description:
+          "斜めから撮った書類、レシート、ポスター、ホワイトボードの写真を正面から見た形に補正します。四隅を調整し、プレビューで確認して JPG または PNG を保存できます。",
+      },
+      ko: {
+        name: "이미지 원근 보정",
+        description:
+          "비스듬히 찍은 문서, 영수증, 포스터, 화이트보드 사진을 바로잡으세요. 네 모서리를 맞추고 결과를 확인한 뒤 JPG 또는 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembetulan Perspektif Imej",
+        description:
+          "Luruskan foto dokumen, resit, poster atau papan putih yang diambil dari sudut serong. Laraskan keempat-empat bucu, pratonton hasilnya dan muat turun JPG atau PNG.",
+      },
+      nl: {
+        name: "Perspectief corrigeren",
+        description:
+          "Zet een scheef gefotografeerd document, bonnetje, poster of whiteboard recht. Stel de vier hoeken in, bekijk het resultaat en download een JPG of PNG.",
+      },
+      no: {
+        name: "Perspektivkorrigering av bilder",
+        description:
+          "Rett opp et foto av et dokument, en kvittering, en plakat eller en tavle tatt på skrå. Juster de fire hjørnene, kontroller resultatet og last ned JPG eller PNG.",
+      },
+      pl: {
+        name: "Korekcja perspektywy zdjęcia",
+        description:
+          "Wyprostuj zdjęcie dokumentu, paragonu, plakatu lub tablicy zrobione pod kątem. Ustaw cztery narożniki, sprawdź podgląd i pobierz plik JPG lub PNG.",
+      },
+      pt: {
+        name: "Correção de perspectiva",
+        description:
+          "Endireite fotos de documentos, recibos, cartazes ou quadros brancos tiradas em ângulo. Ajuste os quatro cantos, confira a prévia e baixe em JPG ou PNG.",
+      },
+      ru: {
+        name: "Коррекция перспективы фото",
+        description:
+          "Исправьте перспективу на фото документа, чека, плаката или доски, снятых под углом. Настройте четыре угла, проверьте результат и скачайте JPG или PNG.",
+      },
+      sv: {
+        name: "Perspektivkorrigering för bilder",
+        description:
+          "Räta upp ett snett foto av ett dokument, ett kvitto, en affisch eller en whiteboard. Justera de fyra hörnen, granska resultatet och ladda ned JPG eller PNG.",
+      },
+      th: {
+        name: "ปรับเพอร์สเปกทีฟภาพ",
+        description:
+          "ปรับรูปถ่ายเอกสาร ใบเสร็จ โปสเตอร์ หรือไวต์บอร์ดที่ถ่ายเอียงให้ตรง ปรับตำแหน่งทั้งสี่มุม ดูตัวอย่าง แล้วดาวน์โหลดเป็น JPG หรือ PNG",
+      },
+      tr: {
+        name: "Görüntüde Perspektif Düzeltme",
+        description:
+          "Eğik açıdan çekilmiş belge, fiş, afiş veya yazı tahtası fotoğraflarını düzeltin. Dört köşeyi ayarlayın, sonucu önizleyin ve JPG veya PNG olarak indirin.",
+      },
+      vi: {
+        name: "Hiệu chỉnh phối cảnh ảnh",
+        description:
+          "Chỉnh thẳng ảnh chụp nghiêng của tài liệu, biên lai, áp phích hoặc bảng trắng. Chỉnh bốn góc, xem trước kết quả và tải xuống dưới dạng JPG hoặc PNG.",
+      },
+      "zh-CN": {
+        name: "图片透视校正",
+        description:
+          "拉正斜拍的文档、收据、海报或白板照片。调整四个角点，预览校正效果，再下载 JPG 或 PNG。",
+      },
+      "zh-TW": {
+        name: "圖片透視校正",
+        description:
+          "拉正斜拍的文件、收據、海報或白板照片。調整四個角點，預覽校正結果，再下載 JPG 或 PNG。",
+      },
+    },
+  },
+  {
     slug: "image-redactor",
     category: "image",
     icon: "eye-off",

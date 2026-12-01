@@ -1,0 +1,23 @@
+{
+  "chooseFile": "画像を選ぶ",
+  "changeFile": "画像を変更",
+  "dropHint": "またはここに画像をドロップ",
+  "opening": "画像を開いています…",
+  "openError": "画像を開けませんでした。JPG、PNG、WebP のファイルをお試しください。",
+  "corners": "四隅を調整",
+  "cornerHelp": "ハンドルをドラッグして対象の四隅に合わせます。ハンドルを選んで画像をタップすると配置でき、矢印キーで微調整できます。",
+  "topLeft": "左上",
+  "topRight": "右上",
+  "bottomRight": "右下",
+  "bottomLeft": "左下",
+  "reset": "四隅をリセット",
+  "result": "補正後の画像",
+  "ratio": "縦横比",
+  "auto": "四隅から推定",
+  "portrait": "縦",
+  "landscape": "横",
+  "format": "ファイル形式",
+  "download": "{format} をダウンロード",
+  "exporting": "ダウンロードを準備しています…",
+  "exportError": "画像を書き出せませんでした。選択範囲を小さくしてお試しください。"
+}

@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "इमेज का पर्सपेक्टिव सुधारें",
+    slug: "image-perspective-corrector",
+  },
+  {
+    category: "image",
     name: "इमेज में जानकारी छिपाने का टूल",
     slug: "image-redactor",
   },
