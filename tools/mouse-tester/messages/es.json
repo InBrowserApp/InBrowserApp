@@ -20,5 +20,12 @@
   "vertical": "Vertical",
   "pixels": "Píxeles",
   "lines": "Líneas",
-  "pages": "Páginas"
+  "pages": "Páginas",
+  "pollingTitle": "Tasa de sondeo estimada",
+  "pollingStart": "Medir tasa de sondeo",
+  "pollingPrompt": "Mueve el ratón sin parar por la zona de prueba durante unos tres segundos.",
+  "pollingMeasuring": "Midiendo las actualizaciones del ratón…",
+  "pollingRetry": "Mueve el ratón durante más tiempo en la zona de prueba y vuelve a intentarlo.",
+  "pollingRaw": "Actualizaciones brutas del puntero",
+  "pollingMoves": "Eventos de movimiento"
 }

@@ -11,6 +11,7 @@ import {
   wheelUnit,
 } from "./core/measure"
 import { MotionTrail } from "./motion-trail"
+import { MousePollingRatePanel, useMousePollingRate } from "./polling-rate"
 
 import type { MouseEvent } from "react"
 import type { Drag, Point } from "./core/measure"
@@ -33,6 +34,7 @@ export default function MouseTester({
   const [drag, setDrag] = useState<Drag | null>(null)
   const [points, setPoints] = useState<(Point | null)[]>([])
   const area = useRef<HTMLDivElement>(null)
+  const rateTest = useMousePollingRate(area)
   const format = useMemo(
     () => new Intl.NumberFormat(language, { maximumFractionDigits: 1 }),
     [language]
@@ -93,6 +95,7 @@ export default function MouseTester({
   }
 
   function reset() {
+    rateTest.reset()
     setCounts(initialCounts)
     setButtons(0)
     setDoubleClicks(0)
@@ -111,6 +114,11 @@ export default function MouseTester({
             {messages.reset}
           </Button>
         </div>
+        <MousePollingRatePanel
+          test={rateTest}
+          messages={messages}
+          format={format}
+        />
         <div
           ref={area}
           role="region"

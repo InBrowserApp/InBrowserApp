@@ -10,6 +10,12 @@ Test alanında yukarı ve aşağı kaydırın. Yatay kaydırmayı test etmek iç
 
 İşaretçinin son izini incelemek için daire çizin veya yavaşça düz bir çizgi çizin. Sürüklemeyi test etmek için bir fare düğmesini basılı tutun, işaretçiyi hareket ettirin ve düğmeyi bırakın. Mesafe, bu sürükleme sırasında işaretçinin başlangıç noktasından ne kadar uzaklaştığını CSS pikseli cinsinden gösterir. Yeni bir karşılaştırma için izi ve sayaçları temizlemek üzere **Sıfırla** seçeneğini kullanın.
 
+## Farenin rapor hızını tahmin edin
+
+**Hız testini başlat** seçeneğine tıklayın, ardından farenizi test alanında yaklaşık üç saniye boyunca sürekli hareket ettirin. Sonuç, gözlemlenen güncelleme hızını hertz (Hz) cinsinden, yani saniyedeki güncelleme sayısı olarak gösterir. Hareketler arasındaki uzun duraklamalar hesaba katılmaz. **Sıfırla**, bu hızla birlikte diğer ölçümleri de temizler.
+
+Test, varsa ham işaretçi güncellemelerini, yoksa işaretçi hareketi olaylarını kullanır. Tarayıcı birleştirilmiş olaylara ait ayrı örnekleri sağlarsa, test bunları tek tek sayar. Ölçüm bu sayfaya ulaşan güncellemeleri yansıtır. Tarayıcının olayları birleştirmesi, işletim sisteminin zamanlaması ve ekranın yenileme hızı sonucu etkileyebilir.
+
 ## Bir düğme neden algılanmıyor?
 
 Fare yazılımı, erişilebilirlik ayarları, işletim sistemi veya tarayıcınız bazı düğmeleri yeniden atayabilir ya da kendisi için ayırabilir. Çift tıklama, sisteminizdeki tıklama zamanlamasına bağlıdır. Test, bu sayfaya ulaşan olayları yansıtır; bu nedenle bir düğme beklenmedik şekilde davranıyorsa sonuçları başka bir fare veya tarayıcıyla da karşılaştırın. Diğer giriş cihazlarını [Klavye Testi](../keyboard-tester/) ve [Oyun Kolu Testi](../gamepad-tester/) ile kontrol edebilirsiniz.

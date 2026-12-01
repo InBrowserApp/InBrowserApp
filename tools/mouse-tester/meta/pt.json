@@ -1,4 +1,4 @@
 {
   "name": "Testador de mouse",
-  "description": "Teste os botões do mouse, botões laterais, cliques duplos, arraste e rolagem horizontal ou vertical. Acompanhe o rastro do ponteiro no navegador."
+  "description": "Teste os botões do mouse, o clique duplo, o arraste e a rolagem. Acompanhe o rastro do ponteiro e estime a taxa de polling com as atualizações que o navegador recebe."
 }

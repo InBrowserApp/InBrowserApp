@@ -20,5 +20,12 @@
   "vertical": "Vertical",
   "pixels": "Pixels",
   "lines": "Lines",
-  "pages": "Pages"
+  "pages": "Pages",
+  "pollingTitle": "Mouse polling rate estimate",
+  "pollingStart": "Start rate test",
+  "pollingPrompt": "Move your mouse continuously in the test area for about three seconds.",
+  "pollingMeasuring": "Measuring mouse updates…",
+  "pollingRetry": "Keep moving in the test area for longer, then try again.",
+  "pollingRaw": "Raw pointer updates",
+  "pollingMoves": "Pointer move events"
 }

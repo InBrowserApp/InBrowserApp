@@ -20,5 +20,12 @@
   "vertical": "Loddrett",
   "pixels": "Piksler",
   "lines": "Linjer",
-  "pages": "Sider"
+  "pages": "Sider",
+  "pollingTitle": "Anslått pollingfrekvens",
+  "pollingStart": "Start frekvenstest",
+  "pollingPrompt": "Beveg musen uten avbrudd i testområdet i omtrent tre sekunder.",
+  "pollingMeasuring": "Måler museoppdateringer…",
+  "pollingRetry": "Beveg musen lenger i testområdet og prøv på nytt.",
+  "pollingRaw": "Rå pekeroppdateringer",
+  "pollingMoves": "Hendelser for pekerbevegelse"
 }

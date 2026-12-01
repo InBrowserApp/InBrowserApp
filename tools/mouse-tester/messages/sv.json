@@ -20,5 +20,12 @@
   "vertical": "Vertikal",
   "pixels": "Pixlar",
   "lines": "Rader",
-  "pages": "Sidor"
+  "pages": "Sidor",
+  "pollingTitle": "Uppskattad rapporteringsfrekvens",
+  "pollingStart": "Starta frekvenstest",
+  "pollingPrompt": "Rör musen utan avbrott på testytan i ungefär tre sekunder.",
+  "pollingMeasuring": "Mäter musens uppdateringar…",
+  "pollingRetry": "Fortsätt röra musen lite längre på testytan och försök igen.",
+  "pollingRaw": "Råa pekaruppdateringar",
+  "pollingMoves": "Händelser för pekarrörelse"
 }

@@ -20,5 +20,12 @@
   "vertical": "세로",
   "pixels": "픽셀",
   "lines": "줄",
-  "pages": "페이지"
+  "pages": "페이지",
+  "pollingTitle": "마우스 폴링레이트 추정",
+  "pollingStart": "속도 테스트 시작",
+  "pollingPrompt": "테스트 영역에서 마우스를 약 3초 동안 계속 움직이세요.",
+  "pollingMeasuring": "마우스 업데이트 측정 중…",
+  "pollingRetry": "테스트 영역에서 더 오래 움직인 다음 다시 시도하세요.",
+  "pollingRaw": "원시 포인터 업데이트",
+  "pollingMoves": "포인터 이동 이벤트"
 }

@@ -20,5 +20,12 @@
   "vertical": "Verticaal",
   "pixels": "Pixels",
   "lines": "Regels",
-  "pages": "Pagina’s"
+  "pages": "Pagina’s",
+  "pollingTitle": "Geschatte pollingfrequentie",
+  "pollingStart": "Frequentietest starten",
+  "pollingPrompt": "Beweeg je muis ongeveer drie seconden onafgebroken over het testvlak.",
+  "pollingMeasuring": "Muisupdates meten…",
+  "pollingRetry": "Blijf langer bewegen op het testvlak en probeer het opnieuw.",
+  "pollingRaw": "Ruwe aanwijzerupdates",
+  "pollingMoves": "Bewegingsmeldingen van de aanwijzer"
 }

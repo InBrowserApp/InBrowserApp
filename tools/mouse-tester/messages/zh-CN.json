@@ -20,5 +20,12 @@
   "vertical": "垂直",
   "pixels": "像素",
   "lines": "行",
-  "pages": "页"
+  "pages": "页",
+  "pollingTitle": "鼠标回报率估算",
+  "pollingStart": "开始速率测试",
+  "pollingPrompt": "在测试区域内持续移动鼠标约三秒。",
+  "pollingMeasuring": "正在测量鼠标更新…",
+  "pollingRetry": "请在测试区域内继续移动更长时间，然后重试。",
+  "pollingRaw": "原始指针更新",
+  "pollingMoves": "指针移动事件"
 }

@@ -20,5 +20,12 @@
   "vertical": "垂直",
   "pixels": "ピクセル",
   "lines": "行",
-  "pages": "ページ"
+  "pages": "ページ",
+  "pollingTitle": "ポーリングレートの推定",
+  "pollingStart": "レートテストを開始",
+  "pollingPrompt": "テスト領域内でマウスを約3秒間動かし続けてください。",
+  "pollingMeasuring": "マウスの更新を測定中…",
+  "pollingRetry": "テスト領域でもう少し長く動かしてから、再試行してください。",
+  "pollingRaw": "生のポインター更新",
+  "pollingMoves": "ポインター移動イベント"
 }
