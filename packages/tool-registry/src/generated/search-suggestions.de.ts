@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Molmassenrechner",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "Farbverlaufstest für Monitore",
     slug: "monitor-gradient-test",
   },

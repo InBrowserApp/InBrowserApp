@@ -1,0 +1,16 @@
+{
+  "formula": "化学式",
+  "example": "例を読み込む",
+  "result": "モル質量",
+  "empty": "モル質量を計算する式を入力します。",
+  "invalid": "式や元素記号を確認してください。",
+  "unavailable": "これらの元素には標準原子量がありません。",
+  "composition": "元素組成",
+  "element": "元素",
+  "atoms": "原子数",
+  "percent": "質量百分率",
+  "conversion": "質量と物質量の換算",
+  "mass": "質量（g）",
+  "amount": "物質量（mol）",
+  "quantityInvalid": "計算可能な範囲で 0 以上の数を入力してください。"
+}

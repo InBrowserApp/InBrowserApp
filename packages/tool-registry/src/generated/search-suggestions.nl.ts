@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Molaire massa berekenen",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "Kleurverloop van je monitor testen",
     slug: "monitor-gradient-test",
   },

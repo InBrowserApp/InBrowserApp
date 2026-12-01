@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "เครื่องคำนวณมวลโมลาร์",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "ทดสอบการไล่ระดับสีของจอ",
     slug: "monitor-gradient-test",
   },

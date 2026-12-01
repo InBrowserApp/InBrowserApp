@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "몰 질량 계산기",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "모니터 그라데이션 테스트",
     slug: "monitor-gradient-test",
   },

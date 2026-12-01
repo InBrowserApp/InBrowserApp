@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "מחשבון מסה מולרית",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "בדיקת מעברי צבע במסך",
     slug: "monitor-gradient-test",
   },

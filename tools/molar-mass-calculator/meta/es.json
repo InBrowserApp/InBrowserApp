@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de masa molar",
+  "description": "Calcula la masa molar y el porcentaje en masa de cada elemento a partir de una fórmula química, y convierte entre gramos y moles."
+}

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest"
 import { balanceEquation } from "./balance"
-import { parseFormula } from "./formula"
+import { parseFormula } from "@workspace/chemical-formula"
 
 describe("formula parsing", () => {
   it("counts nested groups, repeated elements, hydrates, and a physical state", () => {
@@ -18,6 +18,12 @@ describe("formula parsing", () => {
         ["S", 1n],
         ["O", 9n],
         ["H", 10n],
+      ])
+    )
+    expect(parseFormula(" H₂O ")).toEqual(
+      new Map([
+        ["H", 2n],
+        ["O", 1n],
       ])
     )
     expect(parseFormula("CH3OH")).toEqual(
@@ -40,7 +46,6 @@ describe("formula parsing", () => {
     "",
     "H0",
     "Xx",
-    "H₂O",
     "()2",
     "Ca(OH",
     "K[Fe)",

@@ -1,0 +1,16 @@
+{
+  "formula": "Kimyasal formül",
+  "example": "Örnek yükle",
+  "result": "Molar kütle",
+  "empty": "Molar kütlesini hesaplamak için bir formül girin.",
+  "invalid": "Formülü ve element sembollerini kontrol edin.",
+  "unavailable": "Bu elementler için standart bir atom ağırlığı mevcut değildir.",
+  "composition": "Element bileşimi",
+  "element": "Element",
+  "atoms": "Atom sayısı",
+  "percent": "Kütlece yüzde",
+  "conversion": "Kütle ve madde miktarını dönüştür",
+  "mass": "Kütle (g)",
+  "amount": "Madde miktarı (mol)",
+  "quantityInvalid": "Desteklenen aralıkta sıfır veya pozitif bir sayı girin."
+}

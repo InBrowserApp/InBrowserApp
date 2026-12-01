@@ -1,0 +1,16 @@
+{
+  "formula": "Kjemisk formel",
+  "example": "Last inn eksempel",
+  "result": "Molar masse",
+  "empty": "Skriv inn en formel for å beregne dens molare masse.",
+  "invalid": "Kontroller formelen og grunnstoffsymbolene.",
+  "unavailable": "Ingen standard atomvekt er tilgjengelig for disse grunnstoffene.",
+  "composition": "Grunnstoffsammensetning",
+  "element": "Grunnstoff",
+  "atoms": "Antall atomer",
+  "percent": "Masseprosent",
+  "conversion": "Omregning mellom masse og stoffmengde",
+  "mass": "Masse (g)",
+  "amount": "Stoffmengde (mol)",
+  "quantityInvalid": "Skriv inn et ikke-negativt tall innenfor gyldig område."
+}

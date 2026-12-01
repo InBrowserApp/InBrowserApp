@@ -1,0 +1,16 @@
+{
+  "formula": "Formula kimia",
+  "example": "Muat contoh",
+  "result": "Jisim molar",
+  "empty": "Masukkan formula untuk mengira jisim molarnya.",
+  "invalid": "Semak formula dan simbol unsur.",
+  "unavailable": "Berat atom piawai tidak tersedia untuk unsur-unsur ini.",
+  "composition": "Komposisi unsur",
+  "element": "Unsur",
+  "atoms": "Bilangan atom",
+  "percent": "Peratus jisim",
+  "conversion": "Tukar jisim dan kuantiti bahan",
+  "mass": "Jisim (g)",
+  "amount": "Kuantiti bahan (mol)",
+  "quantityInvalid": "Masukkan nombor bukan negatif dalam julat yang disokong."
+}

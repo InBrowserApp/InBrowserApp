@@ -1,0 +1,16 @@
+{
+  "formula": "Kemisk formel",
+  "example": "Ladda exempel",
+  "result": "Molmassa",
+  "empty": "Ange en formel för att beräkna dess molmassa.",
+  "invalid": "Kontrollera formeln och grundämnessymbolerna.",
+  "unavailable": "Ingen standardatomvikt är tillgänglig för dessa grundämnen.",
+  "composition": "Grundämnessammansättning",
+  "element": "Grundämne",
+  "atoms": "Antal atomer",
+  "percent": "Massprocent",
+  "conversion": "Omvandla massa och substansmängd",
+  "mass": "Massa (g)",
+  "amount": "Substansmängd (mol)",
+  "quantityInvalid": "Ange ett icke-negativt tal inom giltigt intervall."
+}

@@ -1,0 +1,16 @@
+{
+  "formula": "Chemical formula",
+  "example": "Load example",
+  "result": "Molar mass",
+  "empty": "Enter a formula to calculate its molar mass.",
+  "invalid": "Check the formula and element symbols.",
+  "unavailable": "No standard atomic weight is available for these elements.",
+  "composition": "Element composition",
+  "element": "Element",
+  "atoms": "Atoms",
+  "percent": "Mass percent",
+  "conversion": "Convert mass and amount",
+  "mass": "Mass (g)",
+  "amount": "Amount (mol)",
+  "quantityInvalid": "Enter a non-negative number within range."
+}

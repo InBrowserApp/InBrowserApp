@@ -448,6 +448,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mobi-reader": () => import("@tool/mobi-reader/page"),
   "mobi-to-epub-converter": () => import("@tool/mobi-to-epub-converter/page"),
   "mobi-to-pdf-converter": () => import("@tool/mobi-to-pdf-converter/page"),
+  "molar-mass-calculator": () => import("@tool/molar-mass-calculator/page"),
   "monitor-gradient-test": () => import("@tool/monitor-gradient-test/page"),
   "morse-code-converter": () => import("@tool/morse-code-converter/page"),
   "mouse-tester": () => import("@tool/mouse-tester/page"),

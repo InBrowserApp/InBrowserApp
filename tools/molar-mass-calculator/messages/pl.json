@@ -1,0 +1,16 @@
+{
+  "formula": "Wzór chemiczny",
+  "example": "Wczytaj przykład",
+  "result": "Masa molowa",
+  "empty": "Wprowadź wzór, aby obliczyć jego masę molową.",
+  "invalid": "Sprawdź wzór i symbole pierwiastków.",
+  "unavailable": "Dla tych pierwiastków nie jest dostępna żadna standardowa masa atomowa.",
+  "composition": "Skład pierwiastkowy",
+  "element": "Pierwiastek",
+  "atoms": "Liczba atomów",
+  "percent": "Procent masowy",
+  "conversion": "Przelicz masę i liczbę moli",
+  "mass": "Masa (g)",
+  "amount": "Liczba moli (mol)",
+  "quantityInvalid": "Wpisz liczbę nieujemną z obsługiwanego zakresu."
+}

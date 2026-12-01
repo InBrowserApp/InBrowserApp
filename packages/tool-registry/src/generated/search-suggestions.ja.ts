@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "モル質量計算機",
+    slug: "molar-mass-calculator",
+  },
+  {
+    category: "misc",
     name: "モニターのグラデーションテスト",
     slug: "monitor-gradient-test",
   },

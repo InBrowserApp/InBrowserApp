@@ -45,7 +45,10 @@ function parseGroup(formula: string): Counts | null {
 
 export function parseFormula(source: string): Counts | null {
   const result: Counts = new Map()
-  const formula = source.replace(/\s*\((?:aq|s|l|g)\)$/, "")
+  const formula = normalizeSubscripts(source.trim()).replace(
+    /\s*\((?:aq|s|l|g)\)$/,
+    ""
+  )
   const parts = formula.split(/[.·]/)
   for (const [index, section] of parts.entries()) {
     const part = section.trim()
