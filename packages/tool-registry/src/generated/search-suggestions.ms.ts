@@ -2654,6 +2654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penjana Pautan UTM",
+    slug: "utm-link-builder",
+  },
+  {
+    category: "web",
     name: "Penukar UUID Base64 Heksadesimal Perpuluhan Perlapanan Perduaan",
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
   },

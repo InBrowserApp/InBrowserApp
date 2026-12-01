@@ -1,0 +1,4 @@
+{
+  "name": "Generador de enlaces UTM",
+  "description": "Añade parámetros UTM a una URL para medir campañas. Define la fuente, el medio y la campaña, y copia el enlace conservando los demás parámetros de consulta y el fragmento."
+}

@@ -662,6 +662,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "url-tracking-cleaner": () => import("@tool/url-tracking-cleaner/page"),
   "usb-device-inspector": () => import("@tool/usb-device-inspector/page"),
   "user-agent-parser": () => import("@tool/user-agent-parser/page"),
+  "utm-link-builder": () => import("@tool/utm-link-builder/page"),
   "uuid-base64-hex-decimal-octal-binary-converter": () =>
     import("@tool/uuid-base64-hex-decimal-octal-binary-converter/page"),
   "uuid-decoder": () => import("@tool/uuid-decoder/page"),

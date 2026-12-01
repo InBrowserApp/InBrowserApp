@@ -2654,6 +2654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "UTM 링크 생성기",
+    slug: "utm-link-builder",
+  },
+  {
+    category: "web",
     name: "UUID Base64 16진수 10진수 8진수 2진수 변환기",
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
   },

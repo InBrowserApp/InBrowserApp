@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de links UTM",
+  "description": "Adicione parâmetros UTM a uma URL para acompanhar uma campanha. Defina a origem, a mídia e a campanha, depois copie o link mantendo os outros parâmetros de consulta e o fragmento."
+}

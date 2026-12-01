@@ -2654,6 +2654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "UTM लिंक जनरेटर",
+    slug: "utm-link-builder",
+  },
+  {
+    category: "web",
     name: "UUID Base64 हेक्स दशमलव अष्टाधारी बाइनरी कन्वर्टर",
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
   },

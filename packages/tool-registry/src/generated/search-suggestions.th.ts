@@ -2654,6 +2654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องมือสร้างลิงก์ UTM",
+    slug: "utm-link-builder",
+  },
+  {
+    category: "web",
     name: "ตัวแปลง UUID Base64 Hex Decimal Octal Binary",
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
   },

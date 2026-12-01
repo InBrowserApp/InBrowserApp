@@ -1,0 +1,20 @@
+{
+  "settings": "廣告活動詳細資訊",
+  "sample": "使用範例",
+  "destination": "到達網址",
+  "source": "來源",
+  "medium": "媒介",
+  "campaign": "廣告活動名稱",
+  "id": "廣告活動 ID",
+  "platform": "來源平台",
+  "term": "關鍵字",
+  "content": "廣告活動內容",
+  "optional": "其他 UTM 欄位",
+  "fieldHint": "已填寫的欄位會取代對應的 UTM 參數。欄位留空時，會保留網址中已有的參數。",
+  "result": "廣告活動網址",
+  "copy": "複製網址",
+  "copied": "已複製",
+  "empty": "輸入到達網址和廣告活動資訊，即可產生加上標記的連結。",
+  "badUrl": "請使用以 https:// 或 http:// 開頭的完整網址。",
+  "missingTags": "至少輸入一個 UTM 值，即可產生廣告活動連結。"
+}

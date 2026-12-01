@@ -2654,6 +2654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "מחולל קישורי UTM",
+    slug: "utm-link-builder",
+  },
+  {
+    category: "web",
     name: "ממיר UUID Base64 Hex Decimal Octal Binary",
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
   },

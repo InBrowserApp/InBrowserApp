@@ -1,0 +1,20 @@
+{
+  "settings": "Campagnegegevens",
+  "sample": "Voorbeeld openen",
+  "destination": "Bestemmings-URL",
+  "source": "Bron",
+  "medium": "Medium",
+  "campaign": "Campagnenaam",
+  "id": "Campagne-ID",
+  "platform": "Bronplatform",
+  "term": "Zoekwoord",
+  "content": "Content",
+  "optional": "Extra UTM-velden",
+  "fieldHint": "Ingevulde velden vervangen de bijbehorende UTM-tags. Bij lege velden blijven bestaande tags in de URL staan.",
+  "result": "Campagne-URL",
+  "copy": "URL kopiëren",
+  "copied": "Gekopieerd",
+  "empty": "Voer een bestemmings-URL en campagnegegevens in om een link met UTM-tags te maken.",
+  "badUrl": "Gebruik een volledige URL die begint met https:// of http://.",
+  "missingTags": "Voer minstens één UTM-waarde in om een campagnelink te maken."
+}

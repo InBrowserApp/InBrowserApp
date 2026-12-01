@@ -2654,6 +2654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "UTM リンク生成ツール",
+    slug: "utm-link-builder",
+  },
+  {
+    category: "web",
     name: "UUIDのBase64・16進数・10進数・8進数・2進数変換ツール",
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
   },

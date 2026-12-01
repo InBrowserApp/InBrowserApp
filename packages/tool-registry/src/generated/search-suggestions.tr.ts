@@ -2654,6 +2654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "UTM Bağlantı Oluşturucu",
+    slug: "utm-link-builder",
+  },
+  {
+    category: "web",
     name: "UUID Base64 Onaltılık Ondalık Sekizlik İkilik Dönüştürücü",
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
   },

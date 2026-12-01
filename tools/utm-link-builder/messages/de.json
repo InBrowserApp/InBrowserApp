@@ -1,0 +1,20 @@
+{
+  "settings": "Kampagnenangaben",
+  "sample": "Beispiel verwenden",
+  "destination": "Ziel-URL",
+  "source": "Quelle",
+  "medium": "Medium",
+  "campaign": "Kampagnenname",
+  "id": "Kampagnen-ID",
+  "platform": "Quellplattform",
+  "term": "Keyword",
+  "content": "Inhalt",
+  "optional": "Weitere UTM-Felder",
+  "fieldHint": "Ausgefüllte Felder ersetzen die entsprechenden UTM-Parameter. Bei leeren Feldern bleiben vorhandene Parameter erhalten.",
+  "result": "Kampagnen-URL",
+  "copy": "URL kopieren",
+  "copied": "Kopiert",
+  "empty": "Geben Sie eine Ziel-URL und Kampagnenangaben ein, um einen Link mit UTM-Parametern zu erstellen.",
+  "badUrl": "Verwenden Sie eine vollständige URL, die mit https:// oder http:// beginnt.",
+  "missingTags": "Geben Sie mindestens einen UTM-Wert ein, um einen Kampagnenlink zu erstellen."
+}

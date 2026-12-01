@@ -1,0 +1,4 @@
+{
+  "name": "UTM-linkgenerator",
+  "description": "Voeg UTM-parameters toe aan een campagne-URL voor verkeersanalyse. Stel bron, medium en campagnenaam in en kopieer de link met behoud van de overige queryparameters en het URL-fragment."
+}

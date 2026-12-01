@@ -1,0 +1,20 @@
+{
+  "settings": "广告系列详情",
+  "sample": "使用示例",
+  "destination": "目标网址",
+  "source": "来源",
+  "medium": "媒介",
+  "campaign": "广告系列名称",
+  "id": "广告系列 ID",
+  "platform": "来源平台",
+  "term": "关键词",
+  "content": "内容",
+  "optional": "其他 UTM 字段",
+  "fieldHint": "已填写的字段会替换对应的 UTM 标记；留空的字段会保留网址中已有的标记。",
+  "result": "广告系列网址",
+  "copy": "复制网址",
+  "copied": "已复制",
+  "empty": "输入目标网址和广告系列详情以生成带标记的链接。",
+  "badUrl": "请输入以 https:// 或 http:// 开头的完整网址。",
+  "missingTags": "请至少输入一个 UTM 值以生成广告系列链接。"
+}

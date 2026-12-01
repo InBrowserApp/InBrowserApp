@@ -1,0 +1,20 @@
+{
+  "settings": "Dettagli della campagna",
+  "sample": "Usa esempio",
+  "destination": "URL di destinazione",
+  "source": "Sorgente",
+  "medium": "Mezzo",
+  "campaign": "Nome della campagna",
+  "id": "ID campagna",
+  "platform": "Piattaforma di origine",
+  "term": "Parola chiave",
+  "content": "Contenuto",
+  "optional": "Campi UTM aggiuntivi",
+  "fieldHint": "I campi compilati sostituiscono i tag UTM corrispondenti. I campi vuoti conservano i tag già presenti nell’URL.",
+  "result": "URL della campagna",
+  "copy": "Copia URL",
+  "copied": "Copiato",
+  "empty": "Inserisci un URL di destinazione e i dati della campagna per creare un link con tag UTM.",
+  "badUrl": "Usa un URL completo che inizi con https:// o http://.",
+  "missingTags": "Inserisci almeno un valore UTM per creare il link della campagna."
+}

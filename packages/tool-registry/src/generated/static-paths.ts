@@ -48762,6 +48762,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "utm-link-builder",
+    language: "ar",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "de",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "en",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "es",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "fr",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "he",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "hi",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "id",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "it",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "ja",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "ko",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "ms",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "nl",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "no",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "pl",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "pt",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "ru",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "sv",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "th",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "tr",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "vi",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "zh-CN",
+  },
+  {
+    slug: "utm-link-builder",
+    language: "zh-TW",
+  },
+  {
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
     language: "ar",
   },

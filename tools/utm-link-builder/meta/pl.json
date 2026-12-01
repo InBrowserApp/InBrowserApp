@@ -1,0 +1,4 @@
+{
+  "name": "Generator linków UTM",
+  "description": "Dodaj parametry UTM do adresu URL, aby mierzyć ruch z kampanii. Ustaw źródło, medium i kampanię, a następnie skopiuj link z zachowaniem pozostałych parametrów zapytania i fragmentu."
+}

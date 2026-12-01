@@ -1,0 +1,20 @@
+{
+  "settings": "Kampanya ayrıntıları",
+  "sample": "Örneği kullan",
+  "destination": "Hedef URL",
+  "source": "Kaynak",
+  "medium": "Pazarlama ortamı",
+  "campaign": "Kampanya adı",
+  "id": "Kampanya kimliği",
+  "platform": "Kaynak platformu",
+  "term": "Anahtar kelime",
+  "content": "İçerik",
+  "optional": "Ek UTM alanları",
+  "fieldHint": "Doldurduğunuz alanlar ilgili UTM etiketlerini değiştirir. Boş bıraktığınız alanlar için URL’deki etiketler korunur.",
+  "result": "Kampanya URL’si",
+  "copy": "URL’yi kopyala",
+  "copied": "Kopyalandı",
+  "empty": "UTM etiketli bir bağlantı oluşturmak için hedef URL’yi ve kampanya ayrıntılarını girin.",
+  "badUrl": "https:// veya http:// ile başlayan tam bir URL kullanın.",
+  "missingTags": "Kampanya bağlantısı oluşturmak için en az bir UTM değeri girin."
+}

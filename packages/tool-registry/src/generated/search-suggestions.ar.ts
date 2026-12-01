@@ -2654,6 +2654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "مولّد روابط UTM",
+    slug: "utm-link-builder",
+  },
+  {
+    category: "web",
     name: "محول UUID Base64 والسداسي والعشري والثماني والثنائي",
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
   },

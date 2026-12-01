@@ -1,0 +1,4 @@
+{
+  "name": "UTM-lenkebygger",
+  "description": "Legg til UTM-parametere i en kampanjelenke for å måle trafikk. Angi kilde, medium og kampanjenavn, og kopier lenken med de andre spørringsparameterne og URL-fragmentet intakt."
+}

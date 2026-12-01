@@ -2654,6 +2654,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Генератор UTM-ссылок",
+    slug: "utm-link-builder",
+  },
+  {
+    category: "web",
     name: "Конвертер UUID Base64 Hex Decimal Octal Binary",
     slug: "uuid-base64-hex-decimal-octal-binary-converter",
   },

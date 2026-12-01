@@ -537,6 +537,7 @@
     "@tool/url-tracking-cleaner": "workspace:*",
     "@tool/usb-device-inspector": "workspace:*",
     "@tool/user-agent-parser": "workspace:*",
+    "@tool/utm-link-builder": "workspace:*",
     "@tool/uuid-base64-hex-decimal-octal-binary-converter": "workspace:*",
     "@tool/uuid-decoder": "workspace:*",
     "@tool/uuid-max-generator": "workspace:*",

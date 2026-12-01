@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di link UTM",
+  "description": "Aggiungi parametri UTM a un URL per misurare il traffico di una campagna. Imposta sorgente, mezzo e campagna e copia il link, mantenendo gli altri parametri di query e il frammento."
+}
