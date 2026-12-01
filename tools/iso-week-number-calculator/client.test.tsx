@@ -44,7 +44,18 @@ test("carries the week-year across modes and recovers from a nonexistent week 53
       .disabled
   ).toBe(true)
 
-  change(week, "1")
+  openTab(messages.dateToWeek)
+  openTab(messages.weekToDates)
+  const retainedYear = screen.getByRole<HTMLInputElement>("textbox", {
+    name: messages.weekYear,
+  })
+  const retainedWeek = screen.getByRole<HTMLInputElement>("textbox", {
+    name: messages.week,
+  })
+  expect(retainedYear.value).toBe("2027")
+  expect(retainedWeek.value).toBe("53")
+
+  change(retainedWeek, "1")
   expect(status().textContent).toContain("2027-W01")
   openTab(messages.dateToWeek)
   expect(screen.getByLabelText<HTMLInputElement>(messages.date).value).toBe(

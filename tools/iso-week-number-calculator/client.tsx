@@ -50,8 +50,11 @@ function IsoWeekNumberCalculator({
   const id = useId()
   const dir = lang === "ar" || lang === "he" ? "rtl" : "ltr"
   const [mode, setMode] = useState<Mode>("dateToWeek")
-  const [date, setDate] = useState("")
-  const [draft, setDraft] = useState({ year: "", week: "" })
+  const [dateInput, setDateInput] = useState({ value: "", badInput: false })
+  const [weekDraft, setWeekDraft] = useState<{
+    year: string
+    week: string
+  } | null>(null)
   const number = new Intl.NumberFormat(lang, { useGrouping: false })
   const dateRange = new Intl.DateTimeFormat(lang, {
     dateStyle: "long",
@@ -59,43 +62,46 @@ function IsoWeekNumberCalculator({
     timeZone: "UTC",
   })
 
-  useEffect(() => setDate(today()), [])
+  useEffect(() => setDateInput({ value: today(), badInput: false }), [])
 
   const dateMode = mode === "dateToWeek"
-  const fromDate = isoWeekFromDate(date)
+  const fromDate = isoWeekFromDate(dateInput.value)
+  const draft = weekDraft ?? {
+    year: fromDate ? number.format(fromDate.year) : "",
+    week: fromDate ? number.format(fromDate.week) : "",
+  }
   const year = enteredNumber(draft.year, lang)
   const week = enteredNumber(draft.week, lang)
   const maxWeeks = isoWeeksInYear(year)
-  const result = dateMode ? fromDate : isoWeekRange(year, week)
+  const fromWeek = isoWeekRange(year, week)
+  const result = dateMode ? fromDate : fromWeek
   const code = result ? isoWeekCode(result.year, result.week) : ""
-  const invalidDate = date !== "" && fromDate === null
+  const invalidDate =
+    dateInput.badInput || (dateInput.value !== "" && fromDate === null)
+  const dateError =
+    dateInput.value.length > MAX_ISO_DATE.length ||
+    (dateInput.value && dateInput.value < MIN_ISO_DATE)
+      ? messages.invalidYear
+      : messages.invalidDate
   const invalidYear = draft.year.trim() !== "" && maxWeeks === null
   const invalidWeek =
-    draft.week.trim() !== "" && maxWeeks !== null && result === null
-  const weekHint =
-    maxWeeks === null
-      ? undefined
-      : messages.weekLimit.replace("{max}", number.format(maxWeeks))
+    draft.week.trim() !== "" && maxWeeks !== null && fromWeek === null
+
+  function enterDate(value: string, badInput = false) {
+    setDateInput({ value, badInput })
+    if (isoWeekFromDate(value)) setWeekDraft(null)
+  }
 
   function switchMode(value: string) {
-    if (value === "weekToDates") {
-      if (fromDate) {
-        setDraft({
-          year: number.format(fromDate.year),
-          week: number.format(fromDate.week),
-        })
-      }
-      setMode("weekToDates")
-      return
-    }
-
+    const next = value === "weekToDates" ? "weekToDates" : "dateToWeek"
     if (
-      result &&
-      (fromDate?.year !== result.year || fromDate.week !== result.week)
+      next === "dateToWeek" &&
+      fromWeek &&
+      (fromDate?.year !== fromWeek.year || fromDate.week !== fromWeek.week)
     ) {
-      setDate(toISODate(result.start))
+      setDateInput({ value: toISODate(fromWeek.start), badInput: false })
     }
-    setMode("dateToWeek")
+    setMode(next)
   }
 
   const panel = (
@@ -111,23 +117,28 @@ function IsoWeekNumberCalculator({
               type="date"
               min={MIN_ISO_DATE}
               max={MAX_ISO_DATE}
-              value={date}
+              value={dateInput.value}
               aria-invalid={invalidDate || undefined}
               aria-describedby={invalidDate ? id + "-date-error" : undefined}
-              onChange={(event) => setDate(event.currentTarget.value)}
+              onChange={(event) =>
+                enterDate(
+                  event.currentTarget.value,
+                  event.currentTarget.validity.badInput
+                )
+              }
             />
             <Button
               type="button"
               variant="outline"
               className="h-11"
-              onClick={() => setDate(today())}
+              onClick={() => enterDate(today())}
             >
               {messages.today}
             </Button>
           </div>
           {invalidDate && (
             <p id={id + "-date-error"} className="text-destructive">
-              {messages.invalidDate}
+              {dateError}
             </p>
           )}
         </div>
@@ -144,7 +155,7 @@ function IsoWeekNumberCalculator({
               aria-invalid={invalidYear || undefined}
               aria-describedby={invalidYear ? id + "-year-error" : undefined}
               onChange={(event) =>
-                setDraft({ ...draft, year: event.currentTarget.value })
+                setWeekDraft({ ...draft, year: event.currentTarget.value })
               }
             />
             {invalidYear && (
@@ -162,19 +173,27 @@ function IsoWeekNumberCalculator({
               inputMode="numeric"
               value={draft.week}
               aria-invalid={invalidWeek || undefined}
-              aria-describedby={weekHint ? id + "-week-hint" : undefined}
+              aria-describedby={
+                maxWeeks === null ? undefined : id + "-week-hint"
+              }
               onChange={(event) =>
-                setDraft({ ...draft, week: event.currentTarget.value })
+                setWeekDraft({ ...draft, week: event.currentTarget.value })
               }
             />
-            {weekHint && (
+            {maxWeeks !== null && (
               <p
                 id={id + "-week-hint"}
                 className={
                   invalidWeek ? "text-destructive" : "text-muted-foreground"
                 }
               >
-                {weekHint}
+                {invalidWeek ? (
+                  messages.weekLimit.replace("{max}", number.format(maxWeeks))
+                ) : (
+                  <bdi dir="ltr">
+                    {number.format(1)}–{number.format(maxWeeks)}
+                  </bdi>
+                )}
               </p>
             )}
           </div>
