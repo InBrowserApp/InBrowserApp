@@ -1,0 +1,14 @@
+{
+  "paper": "Pappersformat",
+  "mode": "Testmönster",
+  "letter": "US Letter",
+  "color": "Färg (CMYK)",
+  "grayscale": "Gråskala",
+  "download": "Ladda ner PDF",
+  "printHint": "Välj Verklig storlek eller 100 % i utskriftsdialogen för att använda linjalen.",
+  "preview": "Förhandsgranskning av skrivarens testsida",
+  "preparing": "Förbereder testsidan …",
+  "previewFailed": "Förhandsgranskningen är inte tillgänglig. Du kan ändå ladda ner PDF-filen.",
+  "generationFailed": "Det gick inte att skapa PDF-filen.",
+  "retry": "Försök igen"
+}

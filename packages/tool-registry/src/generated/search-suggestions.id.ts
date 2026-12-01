@@ -1994,6 +1994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Pembuat Halaman Uji Printer",
+    slug: "printer-test-page-generator",
+  },
+  {
+    category: "pdf",
     name: "Lindungi PDF dengan Kata Sandi",
     slug: "protect-pdf",
   },

@@ -1994,6 +1994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "打印机测试页生成器",
+    slug: "printer-test-page-generator",
+  },
+  {
+    category: "pdf",
     name: "为 PDF 添加密码",
     slug: "protect-pdf",
   },

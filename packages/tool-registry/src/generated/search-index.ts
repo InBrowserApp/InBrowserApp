@@ -50920,6 +50920,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printer-test-page-generator",
+    category: "pdf",
+    icon: "printer",
+    tags: [
+      "printer test page",
+      "print quality",
+      "cmyk",
+      "grayscale",
+      "alignment",
+      "a4",
+      "us letter",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد صفحة اختبار الطابعة",
+        description:
+          "أنشئ صفحة اختبار للطابعة بحجم A4 أو US Letter وعاينها. نزّل ملف PDF بالألوان أو بتدرّج الرمادي يتضمّن عينات ألوان وخطوطًا دقيقة وعلامات محاذاة ومسطرة بطول 100 مم.",
+      },
+      de: {
+        name: "Generator für Druckertestseiten",
+        description:
+          "Erstelle eine Druckertestseite in A4 oder US Letter und sieh dir die Vorschau an. Lade ein PDF in Farbe oder Graustufen mit Testfeldern, feinen Linien, Ausrichtungsmarken und einem 100-mm-Lineal herunter.",
+      },
+      en: {
+        name: "Printer Test Page Generator",
+        description:
+          "Create and preview an A4 or US Letter test page. Download a color or grayscale PDF with swatches, fine lines, alignment marks, and a 100 mm ruler.",
+      },
+      es: {
+        name: "Generador de páginas de prueba para impresoras",
+        description:
+          "Crea y previsualiza una página de prueba en A4 o Carta (EE. UU.). Descarga un PDF en color o escala de grises con muestras, líneas finas, marcas de alineación y una regla de 100 mm.",
+      },
+      fr: {
+        name: "Générateur de page de test d’imprimante",
+        description:
+          "Créez et prévisualisez une page de test au format A4 ou Lettre US. Téléchargez un PDF en couleur ou en niveaux de gris avec des aplats, des lignes fines, des repères d’alignement et une règle de 100 mm.",
+      },
+      he: {
+        name: "מחולל דף בדיקה למדפסת",
+        description:
+          "צרו דף בדיקה בגודל A4 או US Letter והציגו אותו בתצוגה מקדימה. הורידו PDF בצבע או בגוני אפור, עם משטחי צבע, קווים דקים, סימני יישור וסרגל באורך 100 מ״מ.",
+      },
+      hi: {
+        name: "प्रिंटर टेस्ट पेज जनरेटर",
+        description:
+          "A4 या US Letter आकार का प्रिंटर टेस्ट पेज बनाएँ और उसका प्रीव्यू देखें। रंगों के नमूने, बारीक रेखाएँ, अलाइनमेंट के निशान और 100 मिमी के रूलर वाला रंगीन या ग्रेस्केल PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Halaman Uji Printer",
+        description:
+          "Buat dan pratinjau halaman uji ukuran A4 atau US Letter. Unduh PDF warna atau skala abu-abu yang berisi petak warna, garis halus, tanda penjajaran, dan penggaris 100 mm.",
+      },
+      it: {
+        name: "Generatore di pagine di prova per stampanti",
+        description:
+          "Crea una pagina di prova in formato A4 o Lettera USA e visualizza l’anteprima. Scarica un PDF a colori o in scala di grigi con campioni, linee sottili, riferimenti di allineamento e un righello da 100 mm.",
+      },
+      ja: {
+        name: "プリンターのテストページ作成",
+        description:
+          "A4 または US レターのテストページを作成してプレビューします。色見本、細線、位置合わせマーク、100 mm の定規が入ったカラーまたはグレースケールの PDF をダウンロードできます。",
+      },
+      ko: {
+        name: "프린터 테스트 페이지 생성기",
+        description:
+          "A4 또는 US Letter 프린터 테스트 페이지를 만들고 미리 보세요. 색상 패치, 가는 선, 정렬 표시, 100 mm 자가 들어 있는 컬러 또는 회색조 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Halaman Ujian Pencetak",
+        description:
+          "Cipta dan pratonton halaman ujian A4 atau US Letter. Muat turun PDF warna atau skala kelabu dengan petak warna, garisan halus, tanda penjajaran dan pembaris 100 mm.",
+      },
+      nl: {
+        name: "Printertestpagina maken",
+        description:
+          "Maak en bekijk een testpagina op A4 of US Letter. Download een PDF in kleur of grijstinten met testvlakken, dunne lijnen, uitlijnmarkeringen en een liniaal van 100 mm.",
+      },
+      no: {
+        name: "Lag en testside for skriveren",
+        description:
+          "Lag og forhåndsvis en testside i A4 eller US Letter. Last ned en PDF i farger eller gråtoner med prøvefelt, tynne linjer, hjørnemerker og en linjal på 100 mm.",
+      },
+      pl: {
+        name: "Generator strony testowej drukarki",
+        description:
+          "Utwórz i obejrzyj stronę testową w formacie A4 lub US Letter. Pobierz kolorowy PDF lub PDF w skali szarości z polami testowymi, cienkimi liniami, znacznikami i linijką 100 mm.",
+      },
+      pt: {
+        name: "Gerador de página de teste para impressora",
+        description:
+          "Crie e visualize uma página de teste em A4 ou Carta (EUA). Baixe um PDF colorido ou em escala de cinza com amostras, linhas finas, marcas de alinhamento e uma régua de 100 mm.",
+      },
+      ru: {
+        name: "Генератор тестовой страницы для принтера",
+        description:
+          "Создайте и просмотрите тестовую страницу A4 или US Letter. Скачайте цветной PDF или PDF в оттенках серого с контрольными полями, тонкими линиями, угловыми метками и линейкой 100 мм.",
+      },
+      sv: {
+        name: "Skapa en testsida för skrivare",
+        description:
+          "Skapa och förhandsgranska en testsida i A4 eller US Letter. Ladda ner en PDF i färg eller gråskala med testfält, tunna linjer, hörnmarkeringar och en linjal på 100 mm.",
+      },
+      th: {
+        name: "เครื่องมือสร้างหน้าทดสอบเครื่องพิมพ์",
+        description:
+          "สร้างและดูตัวอย่างหน้าทดสอบขนาด A4 หรือ US Letter ดาวน์โหลด PDF แบบสีหรือระดับสีเทาที่มีช่องตัวอย่างสี เส้นบาง เครื่องหมายจัดแนว และไม้บรรทัด 100 มม.",
+      },
+      tr: {
+        name: "Yazıcı Test Sayfası Oluşturucu",
+        description:
+          "A4 veya US Letter boyutunda bir yazıcı test sayfası oluşturup önizleyin. Renk örnekleri, ince çizgiler, hizalama işaretleri ve 100 mm'lik cetvel içeren renkli veya gri tonlamalı PDF indirin.",
+      },
+      vi: {
+        name: "Tạo trang kiểm tra máy in",
+        description:
+          "Tạo và xem trước trang kiểm tra khổ A4 hoặc US Letter. Tải PDF màu hoặc thang xám có các ô mẫu, đường nét mảnh, dấu căn chỉnh và thước 100 mm.",
+      },
+      "zh-CN": {
+        name: "打印机测试页生成器",
+        description:
+          "创建并预览 A4 或 US Letter 测试页。下载包含色块、细线、对齐标记和 100 毫米标尺的彩色或灰阶 PDF。",
+      },
+      "zh-TW": {
+        name: "印表機測試頁產生器",
+        description:
+          "建立並預覽 A4 或 US Letter 測試頁。下載包含色塊、細線、對齊標記和 100 毫米尺規的彩色或灰階 PDF。",
+      },
+    },
+  },
+  {
     slug: "protect-pdf",
     category: "pdf",
     icon: "lock",

@@ -1,0 +1,14 @@
+{
+  "paper": "Formato della carta",
+  "mode": "Motivo di prova",
+  "letter": "Lettera USA",
+  "color": "Colore (CMYK)",
+  "grayscale": "Scala di grigi",
+  "download": "Scarica PDF",
+  "printHint": "Nella finestra di stampa, scegli «Dimensioni effettive» o «100%» per usare il righello.",
+  "preview": "Anteprima della pagina di prova della stampante",
+  "preparing": "Preparazione della pagina di prova…",
+  "previewFailed": "Anteprima non disponibile. Puoi comunque scaricare il PDF.",
+  "generationFailed": "Impossibile creare il PDF.",
+  "retry": "Riprova"
+}

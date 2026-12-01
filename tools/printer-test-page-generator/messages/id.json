@@ -1,0 +1,14 @@
+{
+  "paper": "Ukuran kertas",
+  "mode": "Pola uji",
+  "letter": "US Letter",
+  "color": "Warna (CMYK)",
+  "grayscale": "Skala abu-abu",
+  "download": "Unduh PDF",
+  "printHint": "Di dialog cetak, pilih Ukuran sebenarnya atau 100% agar penggaris dapat digunakan.",
+  "preview": "Pratinjau halaman uji printer",
+  "preparing": "Menyiapkan halaman uji…",
+  "previewFailed": "Pratinjau tidak tersedia. Anda tetap dapat mengunduh PDF.",
+  "generationFailed": "PDF tidak dapat dibuat.",
+  "retry": "Coba lagi"
+}

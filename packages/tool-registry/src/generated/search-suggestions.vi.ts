@@ -1994,6 +1994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Tạo trang kiểm tra máy in",
+    slug: "printer-test-page-generator",
+  },
+  {
+    category: "pdf",
     name: "Đặt mật khẩu cho PDF",
     slug: "protect-pdf",
   },

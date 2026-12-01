@@ -1994,6 +1994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Skapa en testsida för skrivare",
+    slug: "printer-test-page-generator",
+  },
+  {
+    category: "pdf",
     name: "Lösenordsskydda PDF",
     slug: "protect-pdf",
   },

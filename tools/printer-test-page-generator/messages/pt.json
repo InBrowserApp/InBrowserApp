@@ -1,0 +1,14 @@
+{
+  "paper": "Tamanho do papel",
+  "mode": "Padrão de teste",
+  "letter": "Carta (EUA)",
+  "color": "Colorido (CMYK)",
+  "grayscale": "Escala de cinza",
+  "download": "Baixar PDF",
+  "printHint": "Na janela de impressão, escolha “Tamanho real” ou “100%” para usar a régua.",
+  "preview": "Prévia da página de teste da impressora",
+  "preparing": "Preparando a página de teste…",
+  "previewFailed": "A prévia não está disponível. Você ainda pode baixar o PDF.",
+  "generationFailed": "Não foi possível criar o PDF.",
+  "retry": "Tentar novamente"
+}

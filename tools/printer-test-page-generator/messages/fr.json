@@ -1,0 +1,14 @@
+{
+  "paper": "Format du papier",
+  "mode": "Motif de test",
+  "letter": "Lettre US",
+  "color": "Couleur (CMJN)",
+  "grayscale": "Niveaux de gris",
+  "download": "Télécharger le PDF",
+  "printHint": "Dans la boîte de dialogue d’impression, sélectionnez « Taille réelle » ou « 100 % » pour utiliser la règle.",
+  "preview": "Aperçu de la page de test d’imprimante",
+  "preparing": "Préparation de la page de test…",
+  "previewFailed": "L’aperçu est indisponible. Vous pouvez quand même télécharger le PDF.",
+  "generationFailed": "Impossible de créer le PDF.",
+  "retry": "Réessayer"
+}

@@ -1,0 +1,14 @@
+{
+  "paper": "Papierformat",
+  "mode": "Testmuster",
+  "letter": "US Letter",
+  "color": "Farbe (CMYK)",
+  "grayscale": "Graustufen",
+  "download": "PDF herunterladen",
+  "printHint": "Wähle im Druckdialog „Tatsächliche Größe“ oder „100 %“, um das Lineal zu verwenden.",
+  "preview": "Vorschau der Druckertestseite",
+  "preparing": "Testseite wird vorbereitet…",
+  "previewFailed": "Die Vorschau ist nicht verfügbar. Du kannst das PDF trotzdem herunterladen.",
+  "generationFailed": "Das PDF konnte nicht erstellt werden.",
+  "retry": "Erneut versuchen"
+}

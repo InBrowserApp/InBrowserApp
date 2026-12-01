@@ -1,0 +1,14 @@
+{
+  "paper": "Paper size",
+  "mode": "Test pattern",
+  "letter": "US Letter",
+  "color": "Color (CMYK)",
+  "grayscale": "Grayscale",
+  "download": "Download PDF",
+  "printHint": "In your print dialog, choose Actual size or 100% to use the ruler.",
+  "preview": "Preview of the printer test page",
+  "preparing": "Preparing the test page…",
+  "previewFailed": "Preview unavailable. You can still download the PDF.",
+  "generationFailed": "Could not create the PDF.",
+  "retry": "Try again"
+}

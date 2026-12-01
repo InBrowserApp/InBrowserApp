@@ -1,0 +1,14 @@
+{
+  "paper": "紙張大小",
+  "mode": "測試圖案",
+  "letter": "US Letter",
+  "color": "彩色（CMYK）",
+  "grayscale": "灰階",
+  "download": "下載 PDF",
+  "printHint": "在列印對話框中選擇「實際大小」或「100%」，以便使用尺規。",
+  "preview": "印表機測試頁預覽",
+  "preparing": "正在準備測試頁…",
+  "previewFailed": "無法預覽，仍可下載 PDF。",
+  "generationFailed": "無法建立 PDF。",
+  "retry": "再試一次"
+}
