@@ -1,0 +1,4 @@
+{
+  "name": "Trình kiểm tra XPath",
+  "description": "Kiểm tra biểu thức XPath 1.0 trên XML ngay trong trình duyệt. Xem các nút, thuộc tính và giá trị đơn mà biểu thức trả về, kể cả với XML có không gian tên."
+}

@@ -2913,6 +2913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xml-to-json-converter",
   },
   {
+    category: "json",
+    name: "בודק XPath",
+    slug: "xpath-tester",
+  },
+  {
     category: "crypto",
     name: "האש xxHash (XXH3 128) טקסט או קובץ",
     slug: "xxhash-xxh3-128-hash-text-or-file",

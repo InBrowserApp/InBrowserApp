@@ -74467,6 +74467,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "xpath-tester",
+    category: "json",
+    icon: "route",
+    tags: ["xml", "xpath", "xpath 1.0", "query", "selector", "tester"],
+    locales: {
+      ar: {
+        name: "مختبر XPath",
+        description:
+          "اختبر تعبيرات ⁦XPath 1.0⁩ على مستندات XML في متصفحك. افحص العُقد والسمات المطابقة والقيم المفردة، حتى في المستندات التي تستخدم مساحات الأسماء.",
+      },
+      de: {
+        name: "XPath-Tester",
+        description:
+          "Teste XPath-1.0-Ausdrücke direkt im Browser an XML-Dokumenten. Untersuche passende Knoten, Attribute und skalare Werte auch bei XML mit Namensräumen.",
+      },
+      en: {
+        name: "XPath Tester",
+        description:
+          "Test XPath 1.0 expressions against XML in your browser. Inspect matching nodes, attributes and scalar values, including XML with namespaces.",
+      },
+      es: {
+        name: "Probador de XPath",
+        description:
+          "Prueba expresiones XPath 1.0 con XML en tu navegador. Inspecciona los nodos y atributos coincidentes y los valores escalares, incluso si el XML usa espacios de nombres.",
+      },
+      fr: {
+        name: "Testeur XPath",
+        description:
+          "Testez des expressions XPath 1.0 sur du XML dans votre navigateur. Examinez les nœuds, les attributs et les valeurs scalaires obtenus, y compris avec des espaces de noms.",
+      },
+      he: {
+        name: "בודק XPath",
+        description:
+          "בדקו ביטויי ⁦XPath 1.0⁩ על מסמכי XML בדפדפן. עיינו בצמתים ובמאפיינים תואמים ובערכים סקלריים, גם במסמכי XML עם מרחבי שמות.",
+      },
+      hi: {
+        name: "XPath परीक्षक",
+        description:
+          "ब्राउज़र में XML पर XPath 1.0 एक्सप्रेशन चलाएँ। मेल खाने वाले नोड और एट्रिब्यूट देखें या स्ट्रिंग, संख्या और बूलियन मान जाँचें। नेमस्पेस वाले XML पर भी काम करता है।",
+      },
+      id: {
+        name: "Penguji XPath",
+        description:
+          "Uji ekspresi XPath 1.0 pada XML di browser. Periksa simpul dan atribut yang cocok serta nilai skalar, termasuk pada XML yang menggunakan namespace.",
+      },
+      it: {
+        name: "Tester XPath",
+        description:
+          "Prova espressioni XPath 1.0 su XML nel browser. Esamina i nodi e gli attributi corrispondenti e i valori scalari, anche quando l’XML usa namespace.",
+      },
+      ja: {
+        name: "XPath テスター",
+        description:
+          "ブラウザ内でXMLに対してXPath 1.0式をテストします。名前空間を含むXMLにも対応し、一致するノード、属性、スカラー値を確認できます。",
+      },
+      ko: {
+        name: "XPath 테스트기",
+        description:
+          "브라우저에서 XML에 대해 XPath 1.0 표현식을 테스트합니다. 네임스페이스가 있는 XML을 포함하여 일치하는 노드, 특성, 스칼라 값을 확인하세요.",
+      },
+      ms: {
+        name: "Penguji XPath",
+        description:
+          "Uji ungkapan XPath 1.0 pada XML dalam pelayar. Semak nod dan atribut yang sepadan serta nilai skalar, termasuk pada XML yang menggunakan ruang nama.",
+      },
+      nl: {
+        name: "XPath-tester",
+        description:
+          "Test XPath 1.0-expressies op XML in je browser. Bekijk de gevonden knooppunten, attributen en scalaire waarden, ook bij XML met naamruimten.",
+      },
+      no: {
+        name: "XPath-tester",
+        description:
+          "Test XPath 1.0-uttrykk mot XML i nettleseren. Se samsvarende noder, attributter og skalarverdier, også i XML med navnerom.",
+      },
+      pl: {
+        name: "Tester XPath",
+        description:
+          "Testuj wyrażenia XPath 1.0 na danych XML w przeglądarce. Sprawdzaj pasujące węzły, atrybuty i wartości skalarne także w XML z przestrzeniami nazw.",
+      },
+      pt: {
+        name: "Testador de XPath",
+        description:
+          "Teste expressões XPath 1.0 em XML no navegador. Confira os nós e atributos encontrados e os valores escalares, inclusive em XML com namespaces.",
+      },
+      ru: {
+        name: "Тестер XPath",
+        description:
+          "Проверяйте выражения XPath 1.0 на XML в браузере. Просматривайте найденные узлы, атрибуты и скалярные значения, в том числе для XML с пространствами имён.",
+      },
+      sv: {
+        name: "XPath-testare",
+        description:
+          "Testa XPath 1.0-uttryck mot XML i webbläsaren. Granska matchande noder, attribut och skalära värden även i XML med namnrymder.",
+      },
+      th: {
+        name: "เครื่องมือทดสอบ XPath",
+        description:
+          "ทดสอบนิพจน์ XPath 1.0 กับ XML ในเบราว์เซอร์ ดูโหนดและแอตทริบิวต์ที่ตรงกัน รวมถึงค่าสเกลาร์ที่ได้ รองรับ XML ที่ใช้เนมสเปซ",
+      },
+      tr: {
+        name: "XPath Test Aracı",
+        description:
+          "XPath 1.0 ifadelerini tarayıcınızda XML üzerinde test edin. Ad alanları içeren XML’de de eşleşen düğümleri, öznitelikleri ve tekil değerleri inceleyin.",
+      },
+      vi: {
+        name: "Trình kiểm tra XPath",
+        description:
+          "Kiểm tra biểu thức XPath 1.0 trên XML ngay trong trình duyệt. Xem các nút, thuộc tính và giá trị đơn mà biểu thức trả về, kể cả với XML có không gian tên.",
+      },
+      "zh-CN": {
+        name: "XPath 测试器",
+        description:
+          "在浏览器中针对 XML 测试 XPath 1.0 表达式。查看匹配的节点、属性和标量值，支持带命名空间的 XML。",
+      },
+      "zh-TW": {
+        name: "XPath 測試器",
+        description:
+          "在瀏覽器中針對 XML 測試 XPath 1.0 運算式。檢視符合的節點、屬性和純量值，包含使用命名空間的 XML。",
+      },
+    },
+  },
+  {
     slug: "xxhash-xxh3-128-hash-text-or-file",
     category: "crypto",
     icon: "lock",

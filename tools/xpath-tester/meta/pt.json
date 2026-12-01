@@ -1,0 +1,4 @@
+{
+  "name": "Testador de XPath",
+  "description": "Teste expressões XPath 1.0 em XML no navegador. Confira os nós e atributos encontrados e os valores escalares, inclusive em XML com namespaces."
+}

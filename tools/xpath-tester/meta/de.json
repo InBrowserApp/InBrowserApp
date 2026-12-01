@@ -1,0 +1,4 @@
+{
+  "name": "XPath-Tester",
+  "description": "Teste XPath-1.0-Ausdrücke direkt im Browser an XML-Dokumenten. Untersuche passende Knoten, Attribute und skalare Werte auch bei XML mit Namensräumen."
+}

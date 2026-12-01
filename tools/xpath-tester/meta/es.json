@@ -1,0 +1,4 @@
+{
+  "name": "Probador de XPath",
+  "description": "Prueba expresiones XPath 1.0 con XML en tu navegador. Inspecciona los nodos y atributos coincidentes y los valores escalares, incluso si el XML usa espacios de nombres."
+}

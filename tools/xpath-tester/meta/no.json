@@ -1,0 +1,4 @@
+{
+  "name": "XPath-tester",
+  "description": "Test XPath 1.0-uttrykk mot XML i nettleseren. Se samsvarende noder, attributter og skalarverdier, også i XML med navnerom."
+}
