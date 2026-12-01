@@ -1,0 +1,17 @@
+{
+  "direction": "Arah konversi",
+  "toSound": "Bentuk kunci ke akor yang terdengar",
+  "toShapes": "Akor yang terdengar ke bentuk kunci",
+  "capo": "Fret capo",
+  "noCapo": "0 (tanpa capo)",
+  "spelling": "Tanda kromatis",
+  "sharps": "Kres (♯)",
+  "flats": "Mol (♭)",
+  "shapes": "Bentuk kunci yang dimainkan",
+  "sounding": "Akor yang terdengar",
+  "example": "Coba contoh",
+  "inputHelp": "Masukkan simbol akor yang dipisahkan dengan spasi, koma, atau garis birama.",
+  "invalid": "Periksa {chord}. Masukkan simbol akor seperti G, Em7, atau D/F#.",
+  "copy": "Salin akor",
+  "copied": "Disalin"
+}

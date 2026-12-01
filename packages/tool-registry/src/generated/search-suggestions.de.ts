@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Gitarrenakkorde mit Kapodaster umrechnen",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Schreibweisenkonverter",
     slug: "case-converter",

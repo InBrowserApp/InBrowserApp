@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "移調夾和弦換算",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "大小寫轉換器",
     slug: "case-converter",

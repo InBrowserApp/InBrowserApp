@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Пересчёт аккордов для каподастра",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Конвертер регистра",
     slug: "case-converter",

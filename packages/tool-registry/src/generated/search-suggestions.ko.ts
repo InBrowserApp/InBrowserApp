@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "기타 카포 코드 변환기",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "대소문자 변환기",
     slug: "case-converter",

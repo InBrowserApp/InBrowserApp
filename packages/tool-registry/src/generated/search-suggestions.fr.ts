@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Transposition d’accords avec capodastre",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Convertisseur de casse",
     slug: "case-converter",

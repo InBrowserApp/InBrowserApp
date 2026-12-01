@@ -1,0 +1,17 @@
+{
+  "direction": "Dönüştürme yönü",
+  "toSound": "Basışlar → duyulan akorlar",
+  "toShapes": "Duyulan akorlar → basışlar",
+  "capo": "Kapo perdesi",
+  "noCapo": "0 (kaposuz)",
+  "spelling": "Nota yazımı",
+  "sharps": "Diyez (♯)",
+  "flats": "Bemol (♭)",
+  "shapes": "Basılacak akorlar",
+  "sounding": "Duyulan akorlar",
+  "example": "Örneği dene",
+  "inputHelp": "Akor simgelerini boşluk, virgül veya ölçü çizgisiyle ayırın.",
+  "invalid": "{chord} simgesini kontrol edin. G, Em7 veya D/F# gibi bir akor simgesi girin.",
+  "copy": "Akorları kopyala",
+  "copied": "Kopyalandı"
+}

@@ -9081,6 +9081,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["webcam-test", "image-cropper"],
   },
   {
+    slug: "capo-chord-transposer",
+    category: "music",
+    icon: "arrow-left-right",
+    tags: [
+      "guitar",
+      "capo",
+      "chords",
+      "transpose",
+      "chord shapes",
+      "slash chords",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل كوردات الغيتار بالكابو",
+        description:
+          "حوّل وضعيات الأصابع إلى الكوردات التي تسمعها، أو اعرف الوضعيات المناسبة لأي خانة تضع عليها الكابو. الصق تتابع كوردات، حتى لو تضمن نغمات باص بعد شرطة مائلة، وانسخ النتيجة.",
+      },
+      de: {
+        name: "Gitarrenakkorde mit Kapodaster umrechnen",
+        description:
+          "Rechne Gitarrengriffe mit Kapodaster in klingende Akkorde um oder finde die passenden Griffe. Füge Akkordfolgen mit Slash-Akkorden ein und kopiere das Ergebnis.",
+      },
+      en: {
+        name: "Capo Chord Transposer",
+        description:
+          "Convert guitar chord shapes to sounding chords, or find which shapes to play at any capo fret. Paste a progression with slash chords and copy the result.",
+      },
+      es: {
+        name: "Calculadora de acordes con cejilla",
+        description:
+          "Descubre qué acordes suenan con cejilla o qué posiciones tocar según el traste. Pega una progresión de guitarra con acordes con barra y copia el resultado.",
+      },
+      fr: {
+        name: "Transposition d’accords avec capodastre",
+        description:
+          "Trouvez les accords qui sonnent avec un capodastre ou les positions à jouer à la case choisie. Collez une grille, même avec des accords comme D/F#, et copiez le résultat.",
+      },
+      he: {
+        name: "מחשבון אקורדים לקאפו",
+        description:
+          "גלו אילו אקורדים נשמעים כשמנגנים עם קאפו, או מצאו את האצבוע המתאים לכל שריג. הדביקו מהלך אקורדים, כולל אקורדים עם תו בס אחרי לוכסן, והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "गिटार कैपो कॉर्ड कैलकुलेटर",
+        description:
+          "जानें कि कैपो लगाने पर गिटार की फ़िंगरिंग से कौन-से कॉर्ड सुनाई देंगे, या किसी भी फ़्रेट पर बजाने की फ़िंगरिंग निकालें। स्लैश कॉर्ड वाला क्रम भी पेस्ट करें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Konversi Kunci Gitar dengan Capo",
+        description:
+          "Ubah bentuk kunci gitar menjadi akor yang terdengar, atau cari bentuk kunci untuk posisi capo tertentu. Tempel progresi dengan akor slash dan salin hasilnya.",
+      },
+      it: {
+        name: "Traspositore di accordi per capotasto",
+        description:
+          "Scopri quali accordi suonano con il capotasto mobile o quali posizioni usare al tasto scelto. Incolla una sequenza di accordi, anche con il basso dopo la barra, e copia il risultato.",
+      },
+      ja: {
+        name: "ギターのカポ・コード変換",
+        description:
+          "カポの位置に合わせて、ギターで押さえるコードと実際に鳴るコードを相互に変換。分数コードを含むコード進行を貼り付けて、変換結果をコピーできます。",
+      },
+      ko: {
+        name: "기타 카포 코드 변환기",
+        description:
+          "카포를 끼운 프렛에 맞춰 기타에서 잡는 코드와 실제로 울리는 코드를 서로 변환하세요. 분수 코드가 포함된 코드 진행을 붙여넣고 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Kord Gitar Mengikut Capo",
+        description:
+          "Tukar bentuk kord gitar kepada kord yang kedengaran atau cari bentuk yang perlu dimainkan pada fret capo pilihan anda. Tampal urutan kord, termasuk kord bergaris condong, dan salin hasilnya.",
+      },
+      nl: {
+        name: "Akkoorden omrekenen met een capo",
+        description:
+          "Reken gitaarakkoordgrepen om naar klinkende akkoorden, of zoek welke grepen je bij een capopositie speelt. Plak een akkoordenschema met slashakkoorden en kopieer het resultaat.",
+      },
+      no: {
+        name: "Transponer gitarakkorder med capo",
+        description:
+          "Finn akkordene som klinger med capo, eller finn grepene som passer til et bestemt bånd. Lim inn en akkordrekke, også med skråstreker, og kopier resultatet.",
+      },
+      pl: {
+        name: "Transpozycja akordów z kapodastrem",
+        description:
+          "Sprawdź, jakie akordy zabrzmią z kapodastrem, lub dobierz chwyty dla wybranego progu. Wklej progresję gitarową, także z osobno zapisanym basem, i skopiuj wynik.",
+      },
+      pt: {
+        name: "Transpositor de acordes com capotraste",
+        description:
+          "Descubra quais acordes soam ou quais posições tocar no violão ou na guitarra com capotraste em qualquer casa. Cole uma sequência, inclusive com acordes como D/F#, e copie o resultado.",
+      },
+      ru: {
+        name: "Пересчёт аккордов для каподастра",
+        description:
+          "Узнайте, как звучат гитарные аккорды с каподастром, или подберите аппликатуры для нужного лада. Вставьте последовательность, в том числе аккорды с отдельным басом, и скопируйте результат.",
+      },
+      sv: {
+        name: "Transponera gitarrackord med capo",
+        description:
+          "Se vilka ackord som klingar med ett capo, eller hitta rätt grepp för det band du väljer. Klistra in en ackordföljd, även med snedstrecksackord, och kopiera resultatet.",
+      },
+      th: {
+        name: "แปลงคอร์ดกีตาร์ตามตำแหน่งคาโป้",
+        description:
+          "แปลงระหว่างคอร์ดที่จับกับคอร์ดที่ได้ยินจริงตามเฟรตที่หนีบคาโป้ วางชุดคอร์ดที่มีคอร์ดทับได้ แล้วคัดลอกผลลัพธ์ไปใช้",
+      },
+      tr: {
+        name: "Gitar Kaposu İçin Akor Dönüştürücü",
+        description:
+          "Kapo takılıyken hangi akorların duyulacağını veya hangi akorları basmanız gerektiğini bulun. D/F# gibi bas notalı akorları da içeren bir dizi yapıştırıp sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Đổi hợp âm guitar theo capo",
+        description:
+          "Đổi giữa thế bấm guitar và hợp âm thực tế vang lên theo ngăn kẹp capo. Dán vòng hợp âm, kể cả hợp âm có dấu gạch chéo, rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "变调夹和弦换算",
+        description:
+          "将吉他和弦指型换算为实际响起的和弦，或根据变调夹品位查找要弹的指型。粘贴包含斜杠和弦的和弦进行，并复制结果。",
+      },
+      "zh-TW": {
+        name: "移調夾和弦換算",
+        description:
+          "將吉他和弦指型換算成實際響起的和弦，或依移調夾格數查找要彈的指型。貼上含斜線和弦的和弦進行，並複製結果。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["guitar-chord-finder", "chromatic-tuner"],
+  },
+  {
     slug: "case-converter",
     category: "text",
     icon: "case-sensitive",
@@ -77120,6 +77252,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["camera-capture"],
     relatedTools: ["webcam-test", "image-cropper"],
+  },
+  "capo-chord-transposer": {
+    slug: "capo-chord-transposer",
+    category: "music",
+    icon: "arrow-left-right",
+    tags: [
+      "guitar",
+      "capo",
+      "chords",
+      "transpose",
+      "chord shapes",
+      "slash chords",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل كوردات الغيتار بالكابو",
+        description:
+          "حوّل وضعيات الأصابع إلى الكوردات التي تسمعها، أو اعرف الوضعيات المناسبة لأي خانة تضع عليها الكابو. الصق تتابع كوردات، حتى لو تضمن نغمات باص بعد شرطة مائلة، وانسخ النتيجة.",
+      },
+      de: {
+        name: "Gitarrenakkorde mit Kapodaster umrechnen",
+        description:
+          "Rechne Gitarrengriffe mit Kapodaster in klingende Akkorde um oder finde die passenden Griffe. Füge Akkordfolgen mit Slash-Akkorden ein und kopiere das Ergebnis.",
+      },
+      en: {
+        name: "Capo Chord Transposer",
+        description:
+          "Convert guitar chord shapes to sounding chords, or find which shapes to play at any capo fret. Paste a progression with slash chords and copy the result.",
+      },
+      es: {
+        name: "Calculadora de acordes con cejilla",
+        description:
+          "Descubre qué acordes suenan con cejilla o qué posiciones tocar según el traste. Pega una progresión de guitarra con acordes con barra y copia el resultado.",
+      },
+      fr: {
+        name: "Transposition d’accords avec capodastre",
+        description:
+          "Trouvez les accords qui sonnent avec un capodastre ou les positions à jouer à la case choisie. Collez une grille, même avec des accords comme D/F#, et copiez le résultat.",
+      },
+      he: {
+        name: "מחשבון אקורדים לקאפו",
+        description:
+          "גלו אילו אקורדים נשמעים כשמנגנים עם קאפו, או מצאו את האצבוע המתאים לכל שריג. הדביקו מהלך אקורדים, כולל אקורדים עם תו בס אחרי לוכסן, והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "गिटार कैपो कॉर्ड कैलकुलेटर",
+        description:
+          "जानें कि कैपो लगाने पर गिटार की फ़िंगरिंग से कौन-से कॉर्ड सुनाई देंगे, या किसी भी फ़्रेट पर बजाने की फ़िंगरिंग निकालें। स्लैश कॉर्ड वाला क्रम भी पेस्ट करें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Konversi Kunci Gitar dengan Capo",
+        description:
+          "Ubah bentuk kunci gitar menjadi akor yang terdengar, atau cari bentuk kunci untuk posisi capo tertentu. Tempel progresi dengan akor slash dan salin hasilnya.",
+      },
+      it: {
+        name: "Traspositore di accordi per capotasto",
+        description:
+          "Scopri quali accordi suonano con il capotasto mobile o quali posizioni usare al tasto scelto. Incolla una sequenza di accordi, anche con il basso dopo la barra, e copia il risultato.",
+      },
+      ja: {
+        name: "ギターのカポ・コード変換",
+        description:
+          "カポの位置に合わせて、ギターで押さえるコードと実際に鳴るコードを相互に変換。分数コードを含むコード進行を貼り付けて、変換結果をコピーできます。",
+      },
+      ko: {
+        name: "기타 카포 코드 변환기",
+        description:
+          "카포를 끼운 프렛에 맞춰 기타에서 잡는 코드와 실제로 울리는 코드를 서로 변환하세요. 분수 코드가 포함된 코드 진행을 붙여넣고 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Kord Gitar Mengikut Capo",
+        description:
+          "Tukar bentuk kord gitar kepada kord yang kedengaran atau cari bentuk yang perlu dimainkan pada fret capo pilihan anda. Tampal urutan kord, termasuk kord bergaris condong, dan salin hasilnya.",
+      },
+      nl: {
+        name: "Akkoorden omrekenen met een capo",
+        description:
+          "Reken gitaarakkoordgrepen om naar klinkende akkoorden, of zoek welke grepen je bij een capopositie speelt. Plak een akkoordenschema met slashakkoorden en kopieer het resultaat.",
+      },
+      no: {
+        name: "Transponer gitarakkorder med capo",
+        description:
+          "Finn akkordene som klinger med capo, eller finn grepene som passer til et bestemt bånd. Lim inn en akkordrekke, også med skråstreker, og kopier resultatet.",
+      },
+      pl: {
+        name: "Transpozycja akordów z kapodastrem",
+        description:
+          "Sprawdź, jakie akordy zabrzmią z kapodastrem, lub dobierz chwyty dla wybranego progu. Wklej progresję gitarową, także z osobno zapisanym basem, i skopiuj wynik.",
+      },
+      pt: {
+        name: "Transpositor de acordes com capotraste",
+        description:
+          "Descubra quais acordes soam ou quais posições tocar no violão ou na guitarra com capotraste em qualquer casa. Cole uma sequência, inclusive com acordes como D/F#, e copie o resultado.",
+      },
+      ru: {
+        name: "Пересчёт аккордов для каподастра",
+        description:
+          "Узнайте, как звучат гитарные аккорды с каподастром, или подберите аппликатуры для нужного лада. Вставьте последовательность, в том числе аккорды с отдельным басом, и скопируйте результат.",
+      },
+      sv: {
+        name: "Transponera gitarrackord med capo",
+        description:
+          "Se vilka ackord som klingar med ett capo, eller hitta rätt grepp för det band du väljer. Klistra in en ackordföljd, även med snedstrecksackord, och kopiera resultatet.",
+      },
+      th: {
+        name: "แปลงคอร์ดกีตาร์ตามตำแหน่งคาโป้",
+        description:
+          "แปลงระหว่างคอร์ดที่จับกับคอร์ดที่ได้ยินจริงตามเฟรตที่หนีบคาโป้ วางชุดคอร์ดที่มีคอร์ดทับได้ แล้วคัดลอกผลลัพธ์ไปใช้",
+      },
+      tr: {
+        name: "Gitar Kaposu İçin Akor Dönüştürücü",
+        description:
+          "Kapo takılıyken hangi akorların duyulacağını veya hangi akorları basmanız gerektiğini bulun. D/F# gibi bas notalı akorları da içeren bir dizi yapıştırıp sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Đổi hợp âm guitar theo capo",
+        description:
+          "Đổi giữa thế bấm guitar và hợp âm thực tế vang lên theo ngăn kẹp capo. Dán vòng hợp âm, kể cả hợp âm có dấu gạch chéo, rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "变调夹和弦换算",
+        description:
+          "将吉他和弦指型换算为实际响起的和弦，或根据变调夹品位查找要弹的指型。粘贴包含斜杠和弦的和弦进行，并复制结果。",
+      },
+      "zh-TW": {
+        name: "移調夾和弦換算",
+        description:
+          "將吉他和弦指型換算成實際響起的和弦，或依移調夾格數查找要彈的指型。貼上含斜線和弦的和弦進行，並複製結果。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["guitar-chord-finder", "chromatic-tuner"],
   },
   "case-converter": {
     slug: "case-converter",

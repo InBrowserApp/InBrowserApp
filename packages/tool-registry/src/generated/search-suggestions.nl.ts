@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Akkoorden omrekenen met een capo",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Hoofdletterconverter",
     slug: "case-converter",

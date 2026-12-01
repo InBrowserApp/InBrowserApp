@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "تحويل كوردات الغيتار بالكابو",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "محوّل حالة الأحرف",
     slug: "case-converter",

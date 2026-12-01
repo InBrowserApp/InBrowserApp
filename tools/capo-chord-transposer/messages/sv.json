@@ -1,0 +1,17 @@
+{
+  "direction": "Omvandlingsriktning",
+  "toSound": "Grepp till klingande ackord",
+  "toShapes": "Klingande ackord till grepp",
+  "capo": "Band för capo",
+  "noCapo": "0 (utan capo)",
+  "spelling": "Förtecken",
+  "sharps": "Korsförtecken (♯)",
+  "flats": "b-förtecken (♭)",
+  "shapes": "Grepp att spela",
+  "sounding": "Klingande ackord",
+  "example": "Prova exempel",
+  "inputHelp": "Skriv ackordsymbolerna med mellanslag, kommatecken eller taktstreck emellan.",
+  "invalid": "Kontrollera {chord}. Ange ett ackord som G, Em7 eller D/F#.",
+  "copy": "Kopiera ackord",
+  "copied": "Kopierat"
+}

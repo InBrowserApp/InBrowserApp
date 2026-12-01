@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "गिटार कैपो कॉर्ड कैलकुलेटर",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "केस कन्वर्टर",
     slug: "case-converter",

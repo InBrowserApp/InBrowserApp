@@ -1,0 +1,17 @@
+{
+  "direction": "Sentido de la conversión",
+  "toSound": "De posiciones a acordes que suenan",
+  "toShapes": "De acordes que suenan a posiciones",
+  "capo": "Traste de la cejilla",
+  "noCapo": "0 (sin cejilla)",
+  "spelling": "Alteraciones",
+  "sharps": "Sostenidos (♯)",
+  "flats": "Bemoles (♭)",
+  "shapes": "Posiciones que debes tocar",
+  "sounding": "Acordes que suenan",
+  "example": "Probar ejemplo",
+  "inputHelp": "Separa los acordes con espacios, comas o barras de compás.",
+  "invalid": "Revisa {chord}. Escribe un símbolo de acorde como G, Em7 o D/F#.",
+  "copy": "Copiar acordes",
+  "copied": "Copiados"
+}

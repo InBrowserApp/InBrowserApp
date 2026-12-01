@@ -1,0 +1,17 @@
+{
+  "direction": "Omregningsretning",
+  "toSound": "Fra grep til klingende akkorder",
+  "toShapes": "Fra klingende akkorder til grep",
+  "capo": "Capo på bånd",
+  "noCapo": "0 (uten capo)",
+  "spelling": "Fortegn",
+  "sharps": "Kryss (♯)",
+  "flats": "B-fortegn (♭)",
+  "shapes": "Grep du skal spille",
+  "sounding": "Klingende akkorder",
+  "example": "Prøv eksempelet",
+  "inputHelp": "Skill akkordsymbolene med mellomrom, komma eller taktstreker.",
+  "invalid": "Sjekk {chord}. Skriv inn et akkordsymbol som G, Em7 eller D/F#.",
+  "copy": "Kopier akkordene",
+  "copied": "Kopiert"
+}

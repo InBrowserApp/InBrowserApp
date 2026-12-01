@@ -1,0 +1,17 @@
+{
+  "direction": "Omrekenrichting",
+  "toSound": "Grepen naar klinkende akkoorden",
+  "toShapes": "Klinkende akkoorden naar grepen",
+  "capo": "Capopositie",
+  "noCapo": "0 (zonder capo)",
+  "spelling": "Voortekens",
+  "sharps": "Kruisen (♯)",
+  "flats": "Mollen (♭)",
+  "shapes": "Te spelen akkoordgrepen",
+  "sounding": "Klinkende akkoorden",
+  "example": "Voorbeeld proberen",
+  "inputHelp": "Voer akkoordsymbolen in, gescheiden door spaties, komma's of maatstrepen.",
+  "invalid": "Controleer {chord}. Voer een akkoordsymbool in zoals G, Em7 of D/F#.",
+  "copy": "Akkoorden kopiëren",
+  "copied": "Gekopieerd"
+}

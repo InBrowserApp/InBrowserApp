@@ -1,0 +1,17 @@
+{
+  "direction": "Kierunek transpozycji",
+  "toSound": "Z chwytów na brzmiące akordy",
+  "toShapes": "Z brzmiących akordów na chwyty",
+  "capo": "Próg kapodastra",
+  "noCapo": "0 (bez kapodastra)",
+  "spelling": "Znaki chromatyczne",
+  "sharps": "Krzyżyki (♯)",
+  "flats": "Bemole (♭)",
+  "shapes": "Chwyty do zagrania",
+  "sounding": "Brzmiące akordy",
+  "example": "Wypróbuj przykład",
+  "inputHelp": "Oddziel symbole akordów spacjami, przecinkami lub kreskami taktowymi.",
+  "invalid": "Sprawdź {chord}. Wpisz symbol akordu, np. G, Em7 lub D/F#.",
+  "copy": "Kopiuj akordy",
+  "copied": "Skopiowano"
+}

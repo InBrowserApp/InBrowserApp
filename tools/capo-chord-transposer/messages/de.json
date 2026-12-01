@@ -1,0 +1,17 @@
+{
+  "direction": "Umrechnungsrichtung",
+  "toSound": "Griffe in klingende Akkorde",
+  "toShapes": "Klingende Akkorde in Griffe",
+  "capo": "Kapodaster am Bund",
+  "noCapo": "0 (ohne Kapodaster)",
+  "spelling": "Vorzeichen",
+  "sharps": "Kreuz (♯)",
+  "flats": "b-Vorzeichen (♭)",
+  "shapes": "Zu spielende Akkordgriffe",
+  "sounding": "Klingende Akkorde",
+  "example": "Beispiel ausprobieren",
+  "inputHelp": "Trenne die Akkordsymbole durch Leerzeichen, Kommas oder Taktstriche.",
+  "invalid": "Überprüfe {chord}. Gib ein Akkordsymbol wie G, Em7 oder D/F# ein.",
+  "copy": "Akkorde kopieren",
+  "copied": "Kopiert"
+}

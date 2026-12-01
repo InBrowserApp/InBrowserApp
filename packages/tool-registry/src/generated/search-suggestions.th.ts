@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "แปลงคอร์ดกีตาร์ตามตำแหน่งคาโป้",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "ตัวแปลงรูปแบบตัวอักษร",
     slug: "case-converter",

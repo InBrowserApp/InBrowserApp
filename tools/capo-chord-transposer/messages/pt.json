@@ -1,0 +1,17 @@
+{
+  "direction": "Sentido da conversão",
+  "toSound": "Posições → acordes que soam",
+  "toShapes": "Acordes que soam → posições",
+  "capo": "Casa do capotraste",
+  "noCapo": "0 (sem capotraste)",
+  "spelling": "Acidentes",
+  "sharps": "Sustenidos (♯)",
+  "flats": "Bemóis (♭)",
+  "shapes": "Posições para tocar",
+  "sounding": "Acordes que soam",
+  "example": "Testar exemplo",
+  "inputHelp": "Separe as cifras dos acordes com espaços, vírgulas ou barras de compasso.",
+  "invalid": "Confira {chord}. Digite uma cifra de acorde como G, Em7 ou D/F#.",
+  "copy": "Copiar acordes",
+  "copied": "Copiado"
+}

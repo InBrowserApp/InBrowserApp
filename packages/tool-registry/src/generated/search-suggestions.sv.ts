@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "music",
+    name: "Transponera gitarrackord med capo",
+    slug: "capo-chord-transposer",
+  },
+  {
     category: "text",
     name: "Konvertera skiftläge",
     slug: "case-converter",
