@@ -2399,6 +2399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Penyamaran Teks Sensitif",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "Statistik Teks",
     slug: "text-statistics",
   },

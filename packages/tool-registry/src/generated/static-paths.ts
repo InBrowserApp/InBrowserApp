@@ -44070,6 +44070,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "text-redactor",
+    language: "ar",
+  },
+  {
+    slug: "text-redactor",
+    language: "de",
+  },
+  {
+    slug: "text-redactor",
+    language: "en",
+  },
+  {
+    slug: "text-redactor",
+    language: "es",
+  },
+  {
+    slug: "text-redactor",
+    language: "fr",
+  },
+  {
+    slug: "text-redactor",
+    language: "he",
+  },
+  {
+    slug: "text-redactor",
+    language: "hi",
+  },
+  {
+    slug: "text-redactor",
+    language: "id",
+  },
+  {
+    slug: "text-redactor",
+    language: "it",
+  },
+  {
+    slug: "text-redactor",
+    language: "ja",
+  },
+  {
+    slug: "text-redactor",
+    language: "ko",
+  },
+  {
+    slug: "text-redactor",
+    language: "ms",
+  },
+  {
+    slug: "text-redactor",
+    language: "nl",
+  },
+  {
+    slug: "text-redactor",
+    language: "no",
+  },
+  {
+    slug: "text-redactor",
+    language: "pl",
+  },
+  {
+    slug: "text-redactor",
+    language: "pt",
+  },
+  {
+    slug: "text-redactor",
+    language: "ru",
+  },
+  {
+    slug: "text-redactor",
+    language: "sv",
+  },
+  {
+    slug: "text-redactor",
+    language: "th",
+  },
+  {
+    slug: "text-redactor",
+    language: "tr",
+  },
+  {
+    slug: "text-redactor",
+    language: "vi",
+  },
+  {
+    slug: "text-redactor",
+    language: "zh-CN",
+  },
+  {
+    slug: "text-redactor",
+    language: "zh-TW",
+  },
+  {
     slug: "text-statistics",
     language: "ar",
   },

@@ -2399,6 +2399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Oscura dati sensibili nel testo",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "Statistiche del Testo",
     slug: "text-statistics",
   },

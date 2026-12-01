@@ -2399,6 +2399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Gevoelige tekstgegevens afschermen",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "Tekststatistieken",
     slug: "text-statistics",
   },

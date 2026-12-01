@@ -2399,6 +2399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "संवेदनशील टेक्स्ट छिपाएँ",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "टेक्स्ट आँकड़े",
     slug: "text-statistics",
   },

@@ -2399,6 +2399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Ẩn thông tin nhạy cảm trong văn bản",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "Thống Kê Văn Bản",
     slug: "text-statistics",
   },

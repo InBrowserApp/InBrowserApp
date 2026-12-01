@@ -2399,6 +2399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "הסתרת מידע רגיש בטקסט",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "סטטיסטיקת טקסט",
     slug: "text-statistics",
   },

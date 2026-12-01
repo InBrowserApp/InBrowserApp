@@ -2399,6 +2399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "文本敏感信息脱敏",
+    slug: "text-redactor",
+  },
+  {
+    category: "text",
     name: "文本统计",
     slug: "text-statistics",
   },
