@@ -1,6 +1,6 @@
 import type { Kind, Shape } from "./core/model"
 import type { Page } from "./document"
-import { curveKinds, fitPagePoints, lineKinds, pointKinds } from "./legacy-page"
+import { fitPagePoints } from "./legacy-page"
 
 const chunk = {
   document: 900,
@@ -13,6 +13,8 @@ const chunk = {
   objectEnd: 2007,
   coordinates: 2201,
 } as const
+
+type Imported = { shape: Shape; category: number }
 
 type RecordData = {
   header: DataView
@@ -35,7 +37,7 @@ function readReferences(payload: DataView) {
 function convert(
   record: RecordData,
   id: number,
-  objects: Map<number, Shape>
+  objects: Map<number, Imported>
 ): Shape | undefined {
   const { header, refs = [], coordinates, parameters } = record
   if (header.byteLength < 16) return
@@ -54,11 +56,11 @@ function convert(
     color,
     ...fields,
   })
-  const hasRefs = (kinds: Set<Kind>, count: number) =>
+  const hasRefs = (categories: number[], count: number) =>
     refs.length === count &&
     refs.every((ref) => {
       const object = objects.get(ref)
-      return object && kinds.has(object.kind)
+      return object && categories.includes(object.category)
     })
 
   // The code, category and subtype are checked together. Different operations
@@ -75,19 +77,19 @@ function convert(
       return create("point", { position: { x, y } })
   }
   if (code === 1 && category === 1 && subtype === 11 && refs.length === 1) {
-    const segment = objects.get(refs[0]!)
+    const segment = objects.get(refs[0]!)?.shape
     if (segment?.kind === "segment")
       return create("midpoint", { refs: segment.refs })
   }
-  if (code === 2 && category === 2 && subtype === 14 && hasRefs(pointKinds, 2))
+  if (code === 2 && category === 2 && subtype === 14 && hasRefs([1], 2))
     return create("segment")
-  if (code === 3 && category === 3 && subtype === 28 && hasRefs(pointKinds, 2))
+  if (code === 3 && category === 3 && subtype === 28 && hasRefs([1], 2))
     return create("circle")
-  if (code === 5 && category === 2 && subtype === 47 && hasRefs(pointKinds, 2))
+  if (code === 5 && category === 2 && subtype === 47 && hasRefs([1], 2))
     return create("line")
   if (code === 6 && category === 2 && subtype === 46 && refs.length === 2) {
     const [point, line] = refs.map((ref) => objects.get(ref))
-    if (point && line && pointKinds.has(point.kind) && lineKinds.has(line.kind))
+    if (point && line && point.category === 1 && line.category === 2)
       return create("parallel")
   }
   if (
@@ -95,22 +97,22 @@ function convert(
     category === 4 &&
     subtype === 52 &&
     refs.length >= 3 &&
-    hasRefs(pointKinds, refs.length)
+    hasRefs([1], refs.length)
   ) {
     return create("polygon")
   }
-  if (code === 9 && category === 1 && subtype === 45 && hasRefs(lineKinds, 2))
+  if (code === 9 && category === 1 && subtype === 45 && hasRefs([2], 2))
     return create("intersection")
 
   if (
     code === 15 &&
     category === 1 &&
     subtype === 10 &&
-    hasRefs(curveKinds, 1) &&
+    hasRefs([2, 3], 1) &&
     parameters
   ) {
     const path = objects.get(refs[0]!)!
-    const onCircle = path.kind === "circle"
+    const onCircle = path.category === 3
     if (
       parameters.byteLength === (onCircle ? 20 : 12) &&
       parameters.getUint16(0, true) === 15
@@ -120,6 +122,27 @@ function convert(
         ? Math.atan2(parameters.getFloat64(12, true), value)
         : value
       if (Number.isFinite(parameter)) return create("onCurve", { parameter })
+    }
+  }
+  if (
+    code === 27 &&
+    refs.length === 2 &&
+    parameters &&
+    (parameters.byteLength === 32 || parameters.byteLength === 36) &&
+    parameters.getUint16(0, true) === 27
+  ) {
+    const [source, center] = refs.map((ref) => objects.get(ref))
+    if (
+      source?.category === category &&
+      [1, 2, 3, 4].includes(category) &&
+      center?.category === 1
+    ) {
+      const sine = parameters.getFloat64(4, true)
+      const cosine = parameters.getFloat64(12, true)
+      // These GSP4 rotation records store the screen-space sine and cosine.
+      if (Math.abs(Math.hypot(sine, cosine) - 1) < 1e-8) {
+        return create("rotate", { parameter: Math.atan2(sine, cosine) })
+      }
     }
   }
   return undefined
@@ -138,7 +161,7 @@ export function readGsp4(buffer: ArrayBuffer): {
     throw new Error("Invalid or unsupported GSP4 sketch")
 
   const pages: Page[] = []
-  let objects: Map<number, Shape> | undefined
+  let objects: Map<number, Imported> | undefined
   let pending: RecordData | undefined
   let name = ""
   let index = 0
@@ -179,14 +202,21 @@ export function readGsp4(buffer: ArrayBuffer): {
       if (type === chunk.coordinates) pending.coordinates = payload
       if (type === chunk.objectEnd) {
         const object = convert(pending, ++index, objects)
-        if (object) objects.set(index, object)
+        if (object)
+          objects.set(index, {
+            shape: object,
+            category: pending.header.getUint16(6, true),
+          })
         else skipped++
         pending = undefined
       }
     }
     if (type === chunk.pageEnd) {
       if (pending) throw new Error("Invalid or unsupported GSP4 sketch")
-      pages.push({ name, shapes: fitPagePoints([...objects.values()]) })
+      pages.push({
+        name,
+        shapes: fitPagePoints([...objects.values()].map(({ shape }) => shape)),
+      })
       objects = undefined
     }
   }

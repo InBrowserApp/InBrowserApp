@@ -29,6 +29,7 @@ const refCounts = {
   angle: 3,
   graph: 0,
   locus: 2,
+  rotate: 2,
 } satisfies Record<Kind, number>
 
 function readShapes(value: unknown): Shape[] {

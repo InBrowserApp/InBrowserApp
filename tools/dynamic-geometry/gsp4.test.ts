@@ -47,6 +47,14 @@ function point(x: number, y: number) {
   return geometryObject(0, 1, 4, chunk(2201, payload))
 }
 
+function rotationParameters() {
+  const bytes = words(36, [[0, 27]])
+  const view = new DataView(bytes.buffer)
+  view.setFloat64(4, -1, true)
+  view.setFloat64(12, 0, true)
+  return bytes
+}
+
 function file() {
   return Uint8Array.from([
     0x47,
@@ -84,6 +92,20 @@ function file() {
         ])
       )
     ),
+    ...geometryObject(
+      27,
+      2,
+      14,
+      chunk(
+        2002,
+        words(12, [
+          [0, 2],
+          [4, 4],
+          [8, 5],
+        ])
+      ),
+      chunk(2003, rotationParameters())
+    ),
     ...chunk(1001),
     ...chunk(1000, new Uint8Array(36)),
     ...point(0, 0),
@@ -97,16 +119,22 @@ describe("GSP4 import", () => {
     expect(sketch.skipped).toBe(1)
     expect(sketch.pages.map((page) => page.name)).toEqual(["Baseline", ""])
     const shapes = sketch.pages[0]!.shapes
-    expect(shapes.map((shape) => shape.id)).toEqual([1, 3, 4, 5])
+    expect(shapes.map((shape) => shape.id)).toEqual([1, 3, 4, 5, 6])
     expect(shapes[0]).toMatchObject({
       color: "#ff5500",
       position: { x: -2, y: 0 },
     })
     expect(shapes[2]).toMatchObject({ kind: "segment", refs: [1, 3] })
-    expect(resolve(shapes).get(5)).toEqual({
+    const geometry = resolve(shapes)
+    expect(geometry.get(5)).toEqual({
       type: "point",
       position: { x: 0, y: 0 },
     })
+    const rotated = geometry.get(6)
+    if (rotated?.type !== "line") throw Error()
+    expect(rotated.start.x).toBeCloseTo(0)
+    expect(rotated.start.y).toBeCloseTo(2)
+    expect(rotated.vector.y).toBeCloseTo(-4)
   })
 
   it("rejects a truncated file without replacing the active sketch", () => {

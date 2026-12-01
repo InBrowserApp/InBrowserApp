@@ -133,3 +133,35 @@ describe("workbooks and reusable constructions", () => {
     )
   })
 })
+
+it("updates rotated legacy geometry when the source moves", () => {
+  const original: Shape = {
+    id: 1,
+    kind: "point",
+    refs: [],
+    position: { x: 2, y: 0 },
+  }
+  const shapes: Shape[] = [
+    original,
+    { id: 2, kind: "point", refs: [], position: { x: 0, y: 0 } },
+    { id: 3, kind: "rotate", refs: [1, 2] },
+    { id: 4, kind: "circle", refs: [1, 2] },
+    { id: 5, kind: "rotate", refs: [4, 2], parameter: Math.PI / 2 },
+    { id: 6, kind: "polygon", refs: [1, 2, 3] },
+    { id: 7, kind: "rotate", refs: [6, 2], parameter: Math.PI / 2 },
+  ]
+  expect(resolve(shapes).get(3)).toEqual({
+    type: "point",
+    position: original.position,
+  })
+  const moved = resolve(
+    shapes.map((shape) =>
+      shape.id === 1 ? { ...shape, position: { x: 3, y: 0 } } : shape
+    )
+  )
+  const circle = moved.get(5)
+  const polygon = moved.get(7)
+  if (circle?.type !== "circle" || polygon?.type !== "polygon") throw Error()
+  expect(circle.center.y).toBeCloseTo(3)
+  expect(polygon.vertices[0]?.y).toBeCloseTo(3)
+})

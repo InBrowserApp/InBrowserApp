@@ -1,4 +1,5 @@
 import { compileExpression } from "../expression"
+import { rotatedGeometry } from "../rotation"
 
 export type Point = { x: number; y: number }
 export type Kind =
@@ -21,6 +22,7 @@ export type Kind =
   | "angle"
   | "graph"
   | "locus"
+  | "rotate"
 
 export type Shape = {
   id: number
@@ -155,6 +157,8 @@ function evaluate(shape: Shape, refs: Geometry[]): Geometry | undefined {
       return { type: "graph", evaluate: compileExpression(shape.expression!) }
     case "locus":
       return { type: "locus" }
+    case "rotate":
+      return rotatedGeometry(first, second, shape.parameter ?? 0)
     case "line":
     case "segment":
     case "ray":
