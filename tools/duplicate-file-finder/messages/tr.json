@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Klasör seç",
+  "changeFolder": "Başka klasör seç",
+  "folderHelp": "Alt klasörler dahildir. Dosyalar yerel olarak okunur ve cihazınızda kalır.",
+  "scanning": "Klasör taranıyor…",
+  "cancel": "İptal",
+  "scanError": "Klasör taranamadı. Yeniden denemek için klasörü tekrar seçin.",
+  "filesSelected": "Seçilen dosyalar",
+  "duplicateGroups": "Yinelenen gruplar",
+  "extraCopies": "Fazladan kopyalar",
+  "extraBytes": "Fazladan kopyaların boyutu",
+  "noDuplicates": "Yinelenen dosya bulunamadı.",
+  "results": "Yinelenen dosyalar",
+  "groupCopies": "{count} kopya",
+  "copyPaths": "Yolları kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "showMore": "Daha fazla grup göster",
+  "skipped": "Okunamayan dosyalar ({count})"
+}

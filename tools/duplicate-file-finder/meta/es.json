@@ -1,0 +1,4 @@
+{
+  "name": "Buscador de archivos duplicados",
+  "description": "Encuentra archivos duplicados en una carpeta y sus subcarpetas. Compara su contenido, consulta dónde están las copias y cuánto espacio ocupan las adicionales."
+}

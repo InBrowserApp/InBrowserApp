@@ -1,0 +1,4 @@
+{
+  "name": "Doppelte Dateien finden",
+  "description": "Finde doppelte Dateien in einem Ordner und seinen Unterordnern. Vergleiche Dateiinhalte, sieh die Speicherorte der Kopien und ihren zusätzlichen Speicherbedarf."
+}

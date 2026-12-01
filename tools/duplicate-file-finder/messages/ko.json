@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "폴더 선택",
+  "changeFolder": "다른 폴더 선택",
+  "folderHelp": "하위 폴더가 포함됩니다. 파일은 기기에서 읽히며 기기를 벗어나지 않습니다.",
+  "scanning": "폴더 검사 중…",
+  "cancel": "취소",
+  "scanError": "폴더를 검사하지 못했습니다. 다시 선택하여 재시도하세요.",
+  "filesSelected": "선택한 파일",
+  "duplicateGroups": "중복 그룹",
+  "extraCopies": "추가 복사본",
+  "extraBytes": "추가 복사본 크기",
+  "noDuplicates": "중복 파일을 찾지 못했습니다.",
+  "results": "중복 파일",
+  "groupCopies": "복사본 {count}개",
+  "copyPaths": "경로 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사하지 못했습니다",
+  "showMore": "그룹 더 보기",
+  "skipped": "읽을 수 없는 파일 ({count})"
+}

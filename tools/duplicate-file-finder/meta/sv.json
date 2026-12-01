@@ -1,0 +1,4 @@
+{
+  "name": "Hitta dubblettfiler",
+  "description": "Hitta dubblettfiler i en mapp och dess undermappar. Jämför filinnehåll, se var kopiorna finns och hur mycket utrymme de extra kopiorna tar."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Choose folder",
+  "changeFolder": "Choose another folder",
+  "folderHelp": "Includes subfolders. Files are read locally and stay on your device.",
+  "scanning": "Scanning folder…",
+  "cancel": "Cancel",
+  "scanError": "Could not scan the folder. Select it again to retry.",
+  "filesSelected": "Files selected",
+  "duplicateGroups": "Duplicate groups",
+  "extraCopies": "Extra copies",
+  "extraBytes": "Size of extra copies",
+  "noDuplicates": "No duplicate files found.",
+  "results": "Duplicate files",
+  "groupCopies": "{count} copies",
+  "copyPaths": "Copy paths",
+  "copied": "Copied",
+  "copyFailed": "Could not copy",
+  "showMore": "Show more groups",
+  "skipped": "Files that could not be read ({count})"
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Ordner auswählen",
+  "changeFolder": "Anderen Ordner auswählen",
+  "folderHelp": "Unterordner werden einbezogen. Dateien werden lokal gelesen und bleiben auf deinem Gerät.",
+  "scanning": "Ordner wird durchsucht…",
+  "cancel": "Abbrechen",
+  "scanError": "Der Ordner konnte nicht durchsucht werden. Wähle ihn erneut aus.",
+  "filesSelected": "Ausgewählte Dateien",
+  "duplicateGroups": "Duplikatgruppen",
+  "extraCopies": "Zusätzliche Kopien",
+  "extraBytes": "Größe zusätzlicher Kopien",
+  "noDuplicates": "Keine doppelten Dateien gefunden.",
+  "results": "Doppelte Dateien",
+  "groupCopies": "{count} Kopien",
+  "copyPaths": "Pfade kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "showMore": "Weitere Gruppen anzeigen",
+  "skipped": "Nicht lesbare Dateien ({count})"
+}

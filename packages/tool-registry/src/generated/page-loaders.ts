@@ -170,6 +170,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "docx-to-epub-converter": () => import("@tool/docx-to-epub-converter/page"),
   "docx-to-markdown-converter": () =>
     import("@tool/docx-to-markdown-converter/page"),
+  "duplicate-file-finder": () => import("@tool/duplicate-file-finder/page"),
   "duration-calculator": () => import("@tool/duration-calculator/page"),
   "dwg-to-dxf-converter": () => import("@tool/dwg-to-dxf-converter/page"),
   "dwg-viewer": () => import("@tool/dwg-viewer/page"),

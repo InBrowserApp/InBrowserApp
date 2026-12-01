@@ -1,0 +1,4 @@
+{
+  "name": "Wyszukiwarka duplikatów plików",
+  "description": "Znajdź duplikaty plików w folderze i jego podfolderach. Porównaj zawartość, sprawdź położenie kopii i ilość miejsca zajmowanego przez dodatkowe kopie."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Välj mapp",
+  "changeFolder": "Välj en annan mapp",
+  "folderHelp": "Undermappar ingår. Filerna läses lokalt och stannar på din enhet.",
+  "scanning": "Söker igenom mappen…",
+  "cancel": "Avbryt",
+  "scanError": "Kunde inte söka igenom mappen. Välj den igen för att försöka på nytt.",
+  "filesSelected": "Valda filer",
+  "duplicateGroups": "Dubblettgrupper",
+  "extraCopies": "Extra kopior",
+  "extraBytes": "Storlek på extra kopior",
+  "noDuplicates": "Inga dubblettfiler hittades.",
+  "results": "Dubblettfiler",
+  "groupCopies": "{count} kopior",
+  "copyPaths": "Kopiera sökvägar",
+  "copied": "Kopierat",
+  "copyFailed": "Kunde inte kopiera",
+  "showMore": "Visa fler grupper",
+  "skipped": "Filer som inte kunde läsas ({count})"
+}

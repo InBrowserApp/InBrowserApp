@@ -658,6 +658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-markdown-converter",
   },
   {
+    category: "developer",
+    name: "重复文件查找",
+    slug: "duplicate-file-finder",
+  },
+  {
     category: "time",
     name: "时长加减计算器",
     slug: "duration-calculator",

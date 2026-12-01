@@ -1,0 +1,20 @@
+{
+  "chooseFolder": "Wybierz folder",
+  "changeFolder": "Wybierz inny folder",
+  "folderHelp": "Obejmuje podfoldery. Pliki są odczytywane lokalnie i pozostają na urządzeniu.",
+  "scanning": "Skanowanie folderu…",
+  "cancel": "Anuluj",
+  "scanError": "Nie udało się przeskanować folderu. Wybierz go ponownie, aby spróbować jeszcze raz.",
+  "filesSelected": "Wybrane pliki",
+  "duplicateGroups": "Grupy duplikatów",
+  "extraCopies": "Dodatkowe kopie",
+  "extraBytes": "Rozmiar dodatkowych kopii",
+  "noDuplicates": "Nie znaleziono duplikatów plików.",
+  "results": "Duplikaty plików",
+  "groupCopies": "Liczba kopii: {count}",
+  "copyPaths": "Kopiuj ścieżki",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "showMore": "Pokaż więcej grup",
+  "skipped": "Pliki, których nie udało się odczytać ({count})"
+}
