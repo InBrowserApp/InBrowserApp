@@ -1,0 +1,4 @@
+{
+  "name": "GraphQL Schema Explorer",
+  "description": "Browse GraphQL SDL or introspection JSON. Search types, fields, arguments, enum values, and directives, then follow type references in your browser."
+}

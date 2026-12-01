@@ -243,6 +243,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/gpx-to-geojson-converter/page"),
   "gpx-track-trimmer": () => import("@tool/gpx-track-trimmer/page"),
   "gpx-viewer": () => import("@tool/gpx-viewer/page"),
+  "graphql-schema-explorer": () => import("@tool/graphql-schema-explorer/page"),
   "graphviz-dot-previewer": () => import("@tool/graphviz-dot-previewer/page"),
   "guitar-chord-finder": () => import("@tool/guitar-chord-finder/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),

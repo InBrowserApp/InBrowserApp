@@ -1,0 +1,4 @@
+{
+  "name": "Eksplorator schematów GraphQL",
+  "description": "Przeglądaj schematy GraphQL w SDL lub wyniki introspekcji w JSON. Wyszukuj typy, pola, argumenty, wartości wyliczeniowe i dyrektywy oraz przechodź między powiązanymi typami w przeglądarce."
+}

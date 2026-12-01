@@ -968,6 +968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gpx-viewer",
   },
   {
+    category: "developer",
+    name: "GraphQL Şema Gezgini",
+    slug: "graphql-schema-explorer",
+  },
+  {
     category: "diagram",
     name: "Graphviz DOT Önizleyici",
     slug: "graphviz-dot-previewer",

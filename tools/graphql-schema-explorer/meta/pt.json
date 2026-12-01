@@ -1,0 +1,4 @@
+{
+  "name": "Explorador de esquemas GraphQL",
+  "description": "Explore esquemas GraphQL em SDL ou resultados de introspecção em JSON. Busque tipos, campos, argumentos, valores de enumeração e diretivas. Siga as referências de tipos no navegador."
+}

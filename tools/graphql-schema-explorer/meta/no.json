@@ -1,0 +1,4 @@
+{
+  "name": "GraphQL-skjemautforsker",
+  "description": "Utforsk GraphQL-skjemaer i SDL eller introspeksjonsresultater i JSON. Søk etter typer, felter, argumenter, enum-verdier og direktiver, og følg typereferanser i nettleseren."
+}

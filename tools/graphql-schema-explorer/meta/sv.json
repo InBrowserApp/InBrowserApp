@@ -1,0 +1,4 @@
+{
+  "name": "Utforskare för GraphQL-scheman",
+  "description": "Utforska GraphQL-scheman i SDL eller introspektionsresultat i JSON. Sök typer, fält, argument, enumvärden och direktiv och följ typreferenser i webbläsaren."
+}

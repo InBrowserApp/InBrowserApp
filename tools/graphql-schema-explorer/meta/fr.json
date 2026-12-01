@@ -1,0 +1,4 @@
+{
+  "name": "Explorateur de schéma GraphQL",
+  "description": "Parcourez un schéma GraphQL en SDL ou un résultat d’introspection JSON. Recherchez des types, champs, arguments, valeurs d’énumération et directives, puis suivez les références de types dans votre navigateur."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "GraphQL Schema 瀏覽器",
+  "description": "在瀏覽器中開啟 GraphQL SDL 或內省查詢的 JSON 結果，搜尋型別、欄位、引數、列舉值與指令，並依型別參照繼續瀏覽。"
+}
