@@ -1538,6 +1538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "misc",
+    name: "Kalkulator regresji liniowej",
+    slug: "linear-regression-calculator",
+  },
+  {
     category: "text",
     name: "Porównywanie list",
     slug: "list-comparer",

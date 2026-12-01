@@ -377,6 +377,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/latex-to-mathml-converter/page"),
   "legacy-motorola-system-key-generator": () =>
     import("@tool/legacy-motorola-system-key-generator/page"),
+  "linear-regression-calculator": () =>
+    import("@tool/linear-regression-calculator/page"),
   "list-comparer": () => import("@tool/list-comparer/page"),
   "loan-amortization-calculator": () =>
     import("@tool/loan-amortization-calculator/page"),

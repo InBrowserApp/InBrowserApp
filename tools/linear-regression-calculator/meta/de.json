@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für lineare Regression",
+  "description": "Füge X-Y-Wertepaare ein und berechne die Regressionsgerade nach kleinsten Quadraten, Steigung, y-Achsenabschnitt und R². Sieh das Streudiagramm und prognostiziere Y für beliebige X-Werte."
+}

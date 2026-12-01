@@ -1538,6 +1538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "misc",
+    name: "מחשבון רגרסיה ליניארית",
+    slug: "linear-regression-calculator",
+  },
+  {
     category: "text",
     name: "כלי להשוואת רשימות",
     slug: "list-comparer",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de regresión lineal",
+  "description": "Pega pares de valores X e Y para obtener la recta de mínimos cuadrados, la pendiente, la ordenada en el origen y R². Consulta el diagrama de dispersión y predice Y para cualquier X."
+}

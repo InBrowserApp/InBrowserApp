@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de regressão linear",
+  "description": "Cole pares de valores X e Y para obter a reta de mínimos quadrados, a inclinação, o intercepto e R². Veja o gráfico de dispersão e preveja Y para qualquer X."
+}

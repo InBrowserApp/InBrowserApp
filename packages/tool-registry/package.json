@@ -314,6 +314,7 @@
     "@tool/latex-previewer": "workspace:*",
     "@tool/latex-to-mathml-converter": "workspace:*",
     "@tool/legacy-motorola-system-key-generator": "workspace:*",
+    "@tool/linear-regression-calculator": "workspace:*",
     "@tool/list-comparer": "workspace:*",
     "@tool/loan-amortization-calculator": "workspace:*",
     "@tool/local-font-book": "workspace:*",

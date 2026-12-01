@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator regresji liniowej",
+  "description": "Wklej pary wartości X i Y, aby wyznaczyć prostą metodą najmniejszych kwadratów oraz obliczyć współczynnik kierunkowy, wyraz wolny i R². Zobacz wykres punktowy i przewiduj Y dla dowolnego X."
+}

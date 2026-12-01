@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de régression linéaire",
+  "description": "Collez des couples de valeurs X et Y pour obtenir la droite des moindres carrés, sa pente, son ordonnée à l’origine et R². Visualisez le nuage de points et estimez Y pour tout X."
+}

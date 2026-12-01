@@ -1538,6 +1538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "misc",
+    name: "Máy tính hồi quy tuyến tính",
+    slug: "linear-regression-calculator",
+  },
+  {
     category: "text",
     name: "Trình so sánh danh sách",
     slug: "list-comparer",

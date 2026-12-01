@@ -1538,6 +1538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "misc",
+    name: "線性迴歸計算機",
+    slug: "linear-regression-calculator",
+  },
+  {
     category: "text",
     name: "列表比較",
     slug: "list-comparer",

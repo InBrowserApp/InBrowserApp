@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för linjär regression",
+  "description": "Klistra in par av X- och Y-värden för att beräkna regressionslinjen enligt minsta kvadratmetoden, lutningen, skärningen med Y-axeln och R². Se spridningsdiagrammet och förutsäg Y för valfritt X."
+}
