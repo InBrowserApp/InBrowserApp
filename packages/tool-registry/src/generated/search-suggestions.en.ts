@@ -1259,6 +1259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Image DPI Changer",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "Image Histogram Viewer",
     slug: "image-histogram",
   },

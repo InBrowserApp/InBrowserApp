@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir imágenes",
+  "changeFile": "Añadir imágenes",
+  "dropHint": "o arrastra las imágenes aquí",
+  "sourceCount": "Imágenes añadidas: {count}",
+  "reading": "Leyendo los datos de las imágenes…",
+  "resolution": "Resolución de impresión (DPI)",
+  "resolutionHelp": "Usa un número entero del 1 al 65 535.",
+  "images": "Imágenes",
+  "image": "Imagen",
+  "pixels": "Dimensiones en píxeles",
+  "current": "DPI actuales",
+  "printSize": "Tamaño con los nuevos DPI",
+  "notSet": "Sin definir",
+  "remove": "Quitar",
+  "loadError": "No se pudo leer esta imagen. Elige un archivo JPEG o PNG.",
+  "download": "Descargar imagen",
+  "downloadZip": "Descargar todo en ZIP",
+  "preparing": "Preparando descargas…",
+  "exportError": "No se pudo preparar la descarga. Vuelve a intentarlo o descarga las imágenes por separado."
+}

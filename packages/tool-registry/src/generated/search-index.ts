@@ -32213,6 +32213,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "image-dpi-changer",
+    category: "image",
+    icon: "printer",
+    tags: [
+      "dpi",
+      "ppi",
+      "print",
+      "resolution",
+      "density",
+      "batch",
+      "jpeg",
+      "png",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير دقة طباعة الصور (DPI)",
+        description:
+          "غيّر قيمة DPI لمجموعة صور JPEG أو PNG دون تغيير أبعادها أو إعادة ضغطها. تحقّق من حجم الطباعة عند 300 DPI أو أي قيمة تختارها، ثم نزّل الصور من متصفحك.",
+      },
+      de: {
+        name: "Bild-DPI ändern",
+        description:
+          "Ändere die DPI mehrerer JPEG- oder PNG-Bilder ohne Änderung der Pixelmaße oder erneute Komprimierung. Prüfe die Druckgröße bei 300 DPI oder einem eigenen Wert und lade die Bilder im Browser herunter.",
+      },
+      en: {
+        name: "Image DPI Changer",
+        description:
+          "Change DPI for JPEG and PNG images in batches without resizing or recompressing. See the print size at 300 DPI or any custom value, then download locally.",
+      },
+      es: {
+        name: "Cambiar DPI de imágenes",
+        description:
+          "Cambia los DPI de imágenes JPEG y PNG por lotes sin redimensionarlas ni recomprimirlas. Consulta el tamaño de impresión a 300 DPI o con un valor personalizado y descarga el resultado en tu navegador.",
+      },
+      fr: {
+        name: "Modifier les DPI des images",
+        description:
+          "Modifiez les DPI de vos images JPEG et PNG par lot sans redimensionnement ni recompression. Vérifiez la taille d’impression à 300 DPI ou à une valeur personnalisée, puis téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "שינוי DPI של תמונות",
+        description:
+          "שנו DPI למספר תמונות JPEG או PNG בבת אחת, בלי לשנות את ממדיהן או לדחוס אותן מחדש. בדקו את גודל ההדפסה ב־300 DPI או בערך שתבחרו והורידו את התמונות מהדפדפן.",
+      },
+      hi: {
+        name: "इमेज DPI चेंजर",
+        description:
+          "साइज़ बदले या दोबारा कंप्रेस किए बिना कई JPEG और PNG इमेज का DPI बदलें। 300 DPI या अपनी चुनी वैल्यू पर प्रिंट साइज़ देखें और ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah DPI Gambar",
+        description:
+          "Ubah DPI banyak gambar JPEG dan PNG sekaligus sambil mempertahankan dimensi piksel dan data kompresi. Cek ukuran cetak pada 300 DPI atau nilai kustom, lalu unduh di peramban.",
+      },
+      it: {
+        name: "Modifica i DPI delle immagini",
+        description:
+          "Cambia i DPI delle immagini JPEG e PNG in blocco senza ridimensionarle o ricomprimerle. Controlla le dimensioni di stampa a 300 DPI o con un valore personalizzato, poi scarica i file nel browser.",
+      },
+      ja: {
+        name: "画像のDPI変更",
+        description:
+          "JPEG、PNG の DPI を、リサイズや再圧縮をせずに一括で変更します。300 DPI や任意の値での印刷サイズを確認して、ブラウザー内で処理した画像を保存できます。",
+      },
+      ko: {
+        name: "이미지 DPI 변경",
+        description:
+          "JPEG와 PNG 이미지의 픽셀 크기와 화질을 유지하면서 DPI를 한꺼번에 바꾸세요. 300 DPI 또는 원하는 값에서 인쇄 크기를 확인하고 브라우저에서 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar DPI Imej",
+        description:
+          "Tukar DPI imej JPEG dan PNG secara kelompok sambil mengekalkan dimensi piksel dan data termampat. Semak saiz cetakan pada 300 DPI atau nilai tersuai, kemudian muat turun dalam pelayar.",
+      },
+      nl: {
+        name: "DPI van afbeeldingen wijzigen",
+        description:
+          "Wijzig de DPI van meerdere JPEG- en PNG-bestanden zonder ze te schalen of opnieuw te comprimeren. Bekijk het afdrukformaat bij 300 DPI of een eigen waarde en download de bestanden in je browser.",
+      },
+      no: {
+        name: "Endre DPI for bilder",
+        description:
+          "Endre DPI for flere JPEG- og PNG-bilder uten å endre pikselmålene eller komprimere på nytt. Se utskriftsstørrelsen ved 300 DPI eller en egen verdi, og last ned i nettleseren.",
+      },
+      pl: {
+        name: "Zmiana DPI obrazów",
+        description:
+          "Zmień DPI wielu plików JPEG i PNG bez zmiany wymiarów i ponownej kompresji. Sprawdź rozmiar wydruku przy 300 DPI lub własnej wartości i pobierz pliki w przeglądarce.",
+      },
+      pt: {
+        name: "Alterar DPI de imagens",
+        description:
+          "Altere o DPI de imagens JPEG e PNG em lote sem redimensionar ou recomprimir. Confira o tamanho de impressão a 300 DPI ou com um valor personalizado e baixe os arquivos no navegador.",
+      },
+      ru: {
+        name: "Изменение DPI изображений",
+        description:
+          "Изменяйте DPI сразу у нескольких JPEG и PNG, сохраняя пиксели и сжатые данные. Проверьте размер отпечатка при 300 DPI или своём значении и скачайте файлы в браузере.",
+      },
+      sv: {
+        name: "Ändra DPI för bilder",
+        description:
+          "Ändra DPI för flera JPEG- och PNG-bilder med bibehållna pixelmått och utan omkomprimering. Se utskriftsstorleken vid 300 DPI eller ett eget värde och ladda ned i webbläsaren.",
+      },
+      th: {
+        name: "เปลี่ยนค่า DPI ของรูปภาพ",
+        description:
+          "เปลี่ยนค่า DPI ของภาพ JPEG และ PNG ทีละหลายไฟล์โดยคงขนาดพิกเซลและข้อมูลภาพเดิม ดูขนาดพิมพ์ที่ 300 DPI หรือค่าที่กำหนดเอง แล้วดาวน์โหลดในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Görsel DPI Değiştirme",
+        description:
+          "JPEG ve PNG görsellerini yeniden boyutlandırmadan veya sıkıştırmadan DPI değerlerini topluca değiştirin. 300 DPI veya seçtiğiniz değerde baskı boyutunu görüp tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Thay đổi DPI ảnh",
+        description:
+          "Đổi DPI hàng loạt cho ảnh JPEG và PNG mà vẫn giữ nguyên số pixel và dữ liệu nén. Xem kích thước in ở 300 DPI hoặc mức tùy chỉnh, rồi tải ảnh ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "图片 DPI 修改",
+        description:
+          "批量修改 JPEG 和 PNG 图片的 DPI，保留原有像素尺寸和图像质量。查看 300 DPI 或自定义 DPI 对应的打印尺寸，再在浏览器中下载。",
+      },
+      "zh-TW": {
+        name: "圖片 DPI 修改",
+        description:
+          "批次修改 JPEG 和 PNG 圖片的 DPI，保留原始像素尺寸與畫質。查看 300 DPI 或自訂 DPI 對應的列印尺寸，再直接在瀏覽器下載。",
+      },
+    },
+  },
+  {
     slug: "image-histogram",
     category: "image",
     icon: "chart-no-axes-column-increasing",

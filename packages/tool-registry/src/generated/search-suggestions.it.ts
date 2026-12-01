@@ -1259,6 +1259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Modifica i DPI delle immagini",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "Visualizzatore di istogrammi di immagini",
     slug: "image-histogram",
   },

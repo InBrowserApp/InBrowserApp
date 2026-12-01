@@ -1259,6 +1259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görsel DPI Değiştirme",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "Görsel Histogramı Görüntüleyicisi",
     slug: "image-histogram",
   },

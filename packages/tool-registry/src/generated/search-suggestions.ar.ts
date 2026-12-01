@@ -1259,6 +1259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "تغيير دقة طباعة الصور (DPI)",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "عارض المدرج التكراري للصور",
     slug: "image-histogram",
   },

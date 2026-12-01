@@ -1259,6 +1259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Thay đổi DPI ảnh",
+    slug: "image-dpi-changer",
+  },
+  {
+    category: "image",
     name: "Trình xem histogram ảnh",
     slug: "image-histogram",
   },
