@@ -6,6 +6,7 @@
   "example": "Thử GLB có họa tiết",
   "working": "Đang tách các tệp từ GLB…",
   "failed": "Không mở được tệp GLB này. Hãy thử một mô hình glTF 2.0 nhị phân khác.",
+  "unsupported": "Tệp GLB này chứa các khối dữ liệu nhị phân bổ sung không thể lưu trong các tệp glTF riêng.",
   "ready": "Gói glTF đã sẵn sàng",
   "downloadZip": "Tải xuống ZIP glTF",
   "textures": "Họa tiết đã trích xuất",

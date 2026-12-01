@@ -6,6 +6,7 @@
   "example": "試用帶貼圖的 GLB",
   "working": "正在分離 GLB 檔案…",
   "failed": "無法開啟此 GLB。請試用其他 glTF 2.0 二進位模型。",
+  "unsupported": "此 GLB 包含無法儲存至分離式 glTF 檔案的額外二進位區塊。",
   "ready": "glTF 檔案包已準備好",
   "downloadZip": "下載 glTF ZIP",
   "textures": "擷取的紋理",

@@ -125,7 +125,7 @@ test("extracts data URI images and images in a shared data URI buffer", async ()
       ],
       bufferViews: [{ buffer: 0, byteLength: 2 }],
       images: [
-        { uri: "data:image/png;base64,AAE=" },
+        { uri: "data:image/png;charset=utf-8;base64,AAE=" },
         { bufferView: 0, mimeType: "image/avif" },
         { bufferView: 0, mimeType: "image/custom" },
       ],
@@ -261,4 +261,46 @@ test("keeps generated paths separate from existing external references", async (
     "https://assets.example/model.gltf",
     "%invalid.png",
   ])
+})
+
+test("does not generate a file over an external directory or a directory over an external file", async () => {
+  const result = await unpackGlb(
+    model(
+      {
+        buffers: [{ byteLength: 12 }, { byteLength: 4, uri: "textures" }],
+        bufferViews: [{ buffer: 0, byteLength: 12 }],
+        images: [
+          { bufferView: 0, mimeType: "image/png" },
+          { uri: "textures/../textures-2" },
+          { uri: "model.gltf/paint.png" },
+        ],
+      },
+      bytes
+    )
+  )
+  expect(result.gltf.name).toBe("model-2.gltf")
+  expect(result.textures[0]?.path).toBe("textures-3/01-texture.png")
+  expect(JSON.parse(await result.gltf.text()).images[0].uri).toBe(
+    "textures-3/01-texture.png"
+  )
+})
+
+test("reports additional binary chunks that have no separate glTF representation", async () => {
+  const source = await model({
+    extensionsUsed: ["VENDOR_other_chunk"],
+    extensionsRequired: ["VENDOR_other_chunk"],
+    extensions: { VENDOR_other_chunk: { chunkType: 0x11111111 } },
+  }).arrayBuffer()
+  const contents = new Uint8Array(source.byteLength + 12)
+  contents.set(new Uint8Array(source))
+  const view = new DataView(contents.buffer)
+  view.setUint32(8, contents.byteLength, true)
+  view.setUint32(source.byteLength, 4, true)
+  view.setUint32(source.byteLength + 4, 0x11111111, true)
+  view.setUint32(source.byteLength + 8, 0x1234, true)
+  await expect(
+    unpackGlb(new File([contents], "custom.glb"))
+  ).rejects.toMatchObject({
+    cause: "extraChunks",
+  })
 })

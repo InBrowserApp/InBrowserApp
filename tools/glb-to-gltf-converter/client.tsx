@@ -25,24 +25,35 @@ async function example() {
 }
 
 function TextureRow({ file, label }: { file: File; label: string }) {
-  const [preview, setPreview] = useState(true)
-  const [url, setUrl] = useState("")
+  const [resource, setResource] = useState<{
+    file: File
+    url: string
+    showThumbnail: boolean
+  }>()
+  const texture = resource?.file === file ? resource : undefined
+
   useEffect(() => {
     const url = URL.createObjectURL(file)
-    setUrl(url)
+    setResource({ file, url, showThumbnail: browserImages.has(file.type) })
     return () => URL.revokeObjectURL(url)
   }, [file])
 
   return (
     <li className="flex min-w-0 flex-wrap items-center gap-3 rounded-xl border p-3">
       <div className="grid size-16 shrink-0 place-items-center overflow-hidden rounded-md border bg-muted/35">
-        {url && preview && browserImages.has(file.type) ? (
+        {texture?.showThumbnail ? (
           <img
-            src={url}
+            src={texture.url}
             alt=""
             loading="lazy"
             className="size-full object-contain"
-            onError={() => setPreview(false)}
+            onError={() =>
+              setResource((current) =>
+                current === texture
+                  ? { ...texture, showThumbnail: false }
+                  : current
+              )
+            }
           />
         ) : (
           <FileImage
@@ -54,9 +65,13 @@ function TextureRow({ file, label }: { file: File; label: string }) {
       <p className="min-w-0 flex-1 basis-24 font-medium wrap-anywhere">
         <bdi>{file.name}</bdi>
       </p>
-      {url && (
+      {texture && (
         <Button asChild variant="outline" className="min-h-11">
-          <a href={url} download={file.name} data-astro-prefetch="false">
+          <a
+            href={texture.url}
+            download={file.name}
+            data-astro-prefetch="false"
+          >
             <Download data-icon="inline-start" aria-hidden="true" />
             {label}
             <span className="sr-only"> {file.name}</span>
@@ -76,7 +91,14 @@ export default function Client({ messages: m }: { messages: typeof English }) {
         type: "module",
       })
   )
-  const output = !status ? result?.data : undefined
+  const unpacked = status ? undefined : result
+  const output = unpacked?.data.kind === "ready" ? unpacked.data : undefined
+  const failure =
+    status === "failed"
+      ? m.failed
+      : unpacked?.data.kind === "unsupported"
+        ? m.unsupported
+        : undefined
 
   function open(file?: File) {
     setName(file?.name ?? "")
@@ -86,7 +108,7 @@ export default function Client({ messages: m }: { messages: typeof English }) {
   return (
     <div className="grid min-w-0 gap-4">
       <FileDropPicker
-        name={name || (output ? (result?.file.name ?? "") : "")}
+        name={name || unpacked?.file.name || ""}
         accept=".glb,model/gltf-binary"
         formats=".glb"
         icon={Box}
@@ -107,9 +129,9 @@ export default function Client({ messages: m }: { messages: typeof English }) {
           </>
         )}
       </p>
-      {status === "failed" && (
+      {failure && (
         <Alert variant="destructive">
-          <AlertDescription>{m.failed}</AlertDescription>
+          <AlertDescription>{failure}</AlertDescription>
         </Alert>
       )}
       {output && (

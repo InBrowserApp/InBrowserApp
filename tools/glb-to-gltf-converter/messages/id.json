@@ -6,6 +6,7 @@
   "example": "Coba GLB bertekstur",
   "working": "Memisahkan isi GLB…",
   "failed": "GLB ini tidak dapat dibuka. Coba model glTF 2.0 biner lain.",
+  "unsupported": "GLB ini memuat blok data biner tambahan yang tidak dapat disimpan dalam file glTF terpisah.",
   "ready": "Paket glTF siap diunduh",
   "downloadZip": "Unduh ZIP glTF",
   "textures": "Tekstur yang diekstrak",

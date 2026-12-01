@@ -6,6 +6,7 @@
   "example": "Prøv en GLB med tekstur",
   "working": "Trekker ut filer fra GLB …",
   "failed": "Kunne ikke åpne GLB-filen. Prøv en annen binær glTF 2.0-modell.",
+  "unsupported": "Denne GLB-filen inneholder ekstra binære blokker som ikke kan lagres i separate glTF-filer.",
   "ready": "glTF-pakken er klar",
   "downloadZip": "Last ned glTF som ZIP",
   "textures": "Uthentede teksturer",

@@ -6,6 +6,7 @@
   "example": "Dokulu GLB örneğini dene",
   "working": "GLB içeriği ayrı dosyalara çıkarılıyor…",
   "failed": "Bu GLB dosyası açılamadı. Başka bir ikili glTF 2.0 modeli deneyin.",
+  "unsupported": "Bu GLB dosyası, ayrı glTF dosyalarında saklanamayan ek ikili veri blokları içeriyor.",
   "ready": "glTF paketi hazır",
   "downloadZip": "glTF ZIP dosyasını indir",
   "textures": "Çıkarılan dokular",

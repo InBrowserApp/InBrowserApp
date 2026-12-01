@@ -6,6 +6,7 @@
   "example": "텍스처가 있는 GLB 사용하기",
   "working": "GLB 파일을 분리하는 중…",
   "failed": "이 GLB를 열 수 없습니다. 다른 glTF 2.0 바이너리 모델을 사용해 보세요.",
+  "unsupported": "이 GLB에는 분리된 glTF 파일로 저장할 수 없는 추가 바이너리 청크가 포함되어 있습니다.",
   "ready": "glTF 패키지 준비됨",
   "downloadZip": "glTF ZIP 다운로드",
   "textures": "추출된 텍스처",

@@ -57,20 +57,31 @@ function allocatePaths(externals: string[]) {
       // Preserve unmatched references verbatim in the exported JSON.
     }
   }
-  return (path: string) => {
+  let textureDirectory = "textures"
+  for (let index = 2; paths.has(textureDirectory); index++) {
+    textureDirectory = `textures-${index}`
+  }
+  function conflicts(name: string) {
+    const key = name.toLowerCase()
+    return (
+      paths.has(key) || [...paths].some((path) => path.startsWith(key + "/"))
+    )
+  }
+  function allocateFile(path: string) {
     const dot = path.lastIndexOf(".")
     let name = path
-    for (let index = 2; paths.has(name.toLowerCase()); index++) {
+    for (let index = 2; conflicts(name); index++) {
       name = path.slice(0, dot) + "-" + index + path.slice(dot)
     }
     paths.add(name.toLowerCase())
     return name
   }
+  return { allocateFile, textureDirectory }
 }
 
 function trimImageTail(
   document: Document,
-  binary: Uint8Array,
+  binary: Uint8Array<ArrayBuffer>,
   imageViews: Set<number>
 ) {
   const views = document.bufferViews ?? []
@@ -105,6 +116,10 @@ function trimImageTail(
 
 export async function unpackGlb(file: File) {
   const result = readGlb(await file.arrayBuffer())
+  if (result.extraChunks)
+    throw new Error("Unsupported additional GLB chunks", {
+      cause: "extraChunks",
+    })
   const document = result.document as Document | null
   if (document?.asset?.version !== "2.0") throw new Error("Expected GLB 2.0")
 
@@ -130,7 +145,7 @@ export async function unpackGlb(file: File) {
       )
     ),
   ]
-  const allocatePath = allocatePaths(external)
+  const { allocateFile, textureDirectory } = allocatePaths(external)
   const dataBuffers = new Map<number, Promise<Blob>>()
   const imageViews = new Set<number>()
   const textures: Texture[] = []
@@ -157,7 +172,9 @@ export async function unpackGlb(file: File) {
 
     if (view.buffer === 0 && binaryBuffer) {
       imageViews.add(image.bufferView!)
-      return new Blob([glbBinary.slice(offset, end)], { type: image.mimeType })
+      return new Blob([glbBinary.subarray(offset, end)], {
+        type: image.mimeType,
+      })
     }
     const uri = buffer.uri
     if (!uri || !isDataUri(uri)) return
@@ -174,17 +191,21 @@ export async function unpackGlb(file: File) {
   for (const [index, image] of images.entries()) {
     const blob = await imageBytes(image)
     if (!blob) continue
-    const mime = image.mimeType ?? blob.type
+    const mime = (image.mimeType ?? blob.type)
+      .split(";", 1)[0]!
+      .trim()
+      .toLowerCase()
     const extension = imageExtensions[mime] ?? "bin"
     const stem = safeStem(
       (image.name ?? "").replace(/\.(png|jpe?g|webp|ktx2|avif|dds)$/i, ""),
       "texture"
     )
-    const path = allocatePath(
-      `textures/${String(index + 1).padStart(2, "0")}-${stem}.${extension}`
+    const path = allocateFile(
+      `${textureDirectory}/${String(index + 1).padStart(2, "0")}-${stem}.${extension}`
     )
-    const name = path.slice("textures/".length)
-    image.uri = `textures/${encodeURIComponent(name)}`
+    const name = path.slice(textureDirectory.length + 1)
+    image.uri = `${textureDirectory}/${encodeURIComponent(name)}`
+    if (image.mimeType) image.mimeType = mime
     delete image.bufferView
     textures.push({ file: new File([blob], name, { type: mime }), path })
   }
@@ -192,17 +213,17 @@ export async function unpackGlb(file: File) {
   let bin: File | undefined
   if (binaryBuffer) {
     const bytes = trimImageTail(document, glbBinary, imageViews)
-    const name = allocatePath(`${base}.bin`)
+    const name = allocateFile(`${base}.bin`)
     binaryBuffer.uri = encodeURIComponent(name)
     binaryBuffer.byteLength = bytes.byteLength
-    bin = new File([bytes.slice()], name, { type: "application/octet-stream" })
+    bin = new File([bytes], name, { type: "application/octet-stream" })
   }
 
   return {
     zipName: `${base}-gltf.zip`,
     gltf: new File(
       [JSON.stringify(document, null, 2) + "\n"],
-      allocatePath(`${base}.gltf`),
+      allocateFile(`${base}.gltf`),
       {
         type: "model/gltf+json",
       }

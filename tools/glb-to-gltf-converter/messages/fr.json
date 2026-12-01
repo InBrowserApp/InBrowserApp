@@ -6,6 +6,7 @@
   "example": "Essayer un GLB texturé",
   "working": "Séparation des fichiers du GLB…",
   "failed": "Impossible d’ouvrir ce GLB. Essayez un autre modèle glTF 2.0 binaire.",
+  "unsupported": "Ce GLB contient des blocs binaires supplémentaires qui ne peuvent pas être enregistrés dans des fichiers glTF séparés.",
   "ready": "Archive glTF prête",
   "downloadZip": "Télécharger le ZIP glTF",
   "textures": "Textures extraites",

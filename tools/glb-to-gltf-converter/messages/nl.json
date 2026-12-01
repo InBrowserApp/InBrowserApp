@@ -6,6 +6,7 @@
   "example": "GLB met textuur proberen",
   "working": "Bestanden uit GLB worden uitgepakt…",
   "failed": "Het GLB-bestand kon niet worden geopend. Probeer een ander binair glTF 2.0-model.",
+  "unsupported": "Dit GLB-bestand bevat extra binaire blokken die niet in losse glTF-bestanden kunnen worden opgeslagen.",
   "ready": "glTF-pakket klaar",
   "downloadZip": "glTF-ZIP downloaden",
   "textures": "Uitgepakte texturen",

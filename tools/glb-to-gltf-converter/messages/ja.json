@@ -6,6 +6,7 @@
   "example": "テクスチャ付き GLB を試す",
   "working": "GLB ファイルを分離しています…",
   "failed": "この GLB を開けませんでした。別の glTF 2.0 バイナリモデルをお試しください。",
+  "unsupported": "この GLB には、分離形式の glTF ファイルに保存できない追加のバイナリチャンクが含まれています。",
   "ready": "glTF パッケージの準備ができました",
   "downloadZip": "glTF ZIP をダウンロード",
   "textures": "取り出したテクスチャ",
