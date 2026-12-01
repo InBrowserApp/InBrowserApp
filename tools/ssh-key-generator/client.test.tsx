@@ -8,74 +8,56 @@ import {
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest"
 
 import SshKeyGeneratorClient from "./client"
+import type { SshKeyGenerationOptions, SshKeyPair } from "./core/ssh-keygen"
+import messages from "./messages/en.json"
 
 const { generateMock } = vi.hoisted(() => ({
-  generateMock: vi.fn(async (options: { algorithm: "ed25519" | "rsa" }) => ({
-    algorithm: options.algorithm,
-    bits: options.algorithm === "rsa" ? 2048 : 256,
-    comment: "user@example.com",
-    fingerprintSha256: "SHA256:testfingerprint",
-    keyType: options.algorithm === "rsa" ? "ssh-rsa" : "ssh-ed25519",
-    privateKey:
-      "-----BEGIN OPENSSH PRIVATE KEY-----\ntest\n-----END OPENSSH PRIVATE KEY-----\n",
-    publicKey: `${options.algorithm === "rsa" ? "ssh-rsa" : "ssh-ed25519"} AAAA user@example.com`,
-  })),
+  generateMock: vi.fn(
+    async (options: SshKeyGenerationOptions): Promise<SshKeyPair> => {
+      const keyType = {
+        ed25519: "ssh-ed25519",
+        rsa: "ssh-rsa",
+        ecdsa: "ecdsa-sha2-nistp521",
+        "mldsa44-ed25519": "ssh-mldsa44-ed25519",
+      }[options.algorithm]
+
+      return {
+        algorithm: options.algorithm,
+        bits: options.algorithm === "mldsa44-ed25519" ? undefined : 256,
+        comment: options.comment ?? "",
+        encrypted: Boolean(options.passphrase),
+        fingerprintSha256: "SHA256:testfingerprint",
+        keyType,
+        privateKey:
+          "-----BEGIN OPENSSH PRIVATE KEY-----\ntest\n-----END OPENSSH PRIVATE KEY-----\n",
+        publicKey: `${keyType} AAAA user@example.com`,
+      }
+    }
+  ),
 }))
 
-vi.mock("./core/ssh-keygen", () => ({
-  DEFAULT_RSA_KEY_SIZE: 4096,
-  RSA_KEY_SIZES: [2048, 3072, 4096],
-  generateSshKeyPair: generateMock,
-  isRsaKeySize: (value: number) => [2048, 3072, 4096].includes(value),
+vi.mock("./client/keygen-worker", () => ({
+  generateKeyPairInWorker: generateMock,
 }))
 
-const messages = {
-  meta: {
-    name: "SSH Key Generator",
-    description: "Generate SSH keys locally.",
-  },
-  optionsTitle: "Key options",
-  optionsDescription: "Generate an OpenSSH key pair locally.",
-  algorithmLabel: "Algorithm",
-  algorithmEd25519: "Ed25519",
-  algorithmRsa: "RSA",
-  algorithmDescription: "Choose a key algorithm.",
-  rsaSizeLabel: "RSA key size",
-  rsaSizeDescription: "Choose the RSA modulus size.",
-  commentLabel: "Key comment",
-  commentPlaceholder: "user@example.com",
-  commentDescription: "Optional public key comment.",
-  generateLabel: "Generate key pair",
-  generatingLabel: "Generating...",
-  resetLabel: "Reset",
-  outputTitle: "Generated key pair",
-  outputDescription: "Copy or download the keys.",
-  emptyTitle: "No key pair generated yet",
-  emptyDescription: "Choose options, then generate a key pair.",
-  errorTitle: "Could not generate key pair",
-  errorWebCryptoUnavailable: "Web Crypto is unavailable.",
-  errorGenerationFailed: "Key generation failed.",
-  publicKeyTitle: "Public key",
-  publicKeyDescription: "Share this public key.",
-  privateKeyTitle: "Private key",
-  privateKeyDescription: "Store this private key securely.",
-  fingerprintLabel: "SHA-256 fingerprint",
-  keyDetailsLabel: "Generated SSH key details",
-  keyTypeLabel: "Key type",
-  keySizeLabel: "Key size",
-  commentValueLabel: "Comment",
-  bitsLabel: "bits",
-  noCommentLabel: "No comment",
-  generatedSummary: "{algorithm} key",
-  copyPublicKeyLabel: "Copy public key",
-  copyPrivateKeyLabel: "Copy private key",
-  copyFingerprintLabel: "Copy fingerprint",
-  copiedLabel: "Copied",
-  downloadPublicKeyLabel: "Download .pub",
-  downloadPrivateKeyLabel: "Download private key",
-  privateKeyWarningTitle: "Private key stays local",
-  privateKeyWarningDescription: "The generated private key is unencrypted.",
-} as const
+function enterPassphrase(value: string, confirmation = value) {
+  fireEvent.change(screen.getByLabelText(messages.passphraseLabel), {
+    target: { value },
+  })
+  fireEvent.change(screen.getByLabelText(messages.confirmPassphraseLabel), {
+    target: { value: confirmation },
+  })
+}
+
+function generate() {
+  fireEvent.click(screen.getByRole("button", { name: messages.generateLabel }))
+}
+
+function disableEncryption() {
+  fireEvent.click(
+    screen.getByRole("checkbox", { name: messages.protectPrivateKeyLabel })
+  )
+}
 
 beforeEach(() => {
   window.localStorage.clear()
@@ -99,23 +81,38 @@ describe("SshKeyGeneratorClient", () => {
     ).toBeTruthy()
   })
 
-  test("generates an Ed25519 key pair with a comment", async () => {
+  test("encrypts Ed25519 exports by default and clears the passphrase on success", async () => {
     render(<SshKeyGeneratorClient messages={messages} />)
 
     fireEvent.change(screen.getByLabelText(messages.commentLabel), {
       target: { value: "user@example.com" },
     })
-    fireEvent.click(
-      screen.getByRole("button", { name: messages.generateLabel })
-    )
+    expect(
+      screen
+        .getByRole("checkbox", { name: messages.protectPrivateKeyLabel })
+        .getAttribute("aria-checked")
+    ).toBe("true")
+    enterPassphrase("synthetic test passphrase")
+    generate()
 
-    await waitFor(() => {
-      expect(generateMock).toHaveBeenCalledWith({
-        algorithm: "ed25519",
-        comment: "user@example.com",
-        rsaKeySize: 4096,
-      })
+    await screen.findByText(messages.encryptedPrivateKeyDescription)
+    expect(generateMock).toHaveBeenCalledWith({
+      algorithm: "ed25519",
+      comment: "user@example.com",
+      rsaKeySize: 4096,
+      ecdsaCurve: "P-256",
+      passphrase: "synthetic test passphrase",
     })
+    expect(screen.getByLabelText(messages.passphraseLabel)).toHaveProperty(
+      "value",
+      ""
+    )
+    expect(
+      screen.getByLabelText(messages.confirmPassphraseLabel)
+    ).toHaveProperty("value", "")
+    expect(Object.values(window.localStorage)).not.toContain(
+      "synthetic test passphrase"
+    )
     expect(screen.getByLabelText(messages.publicKeyTitle)).toHaveProperty(
       "value",
       "ssh-ed25519 AAAA user@example.com"
@@ -131,18 +128,21 @@ describe("SshKeyGeneratorClient", () => {
 
     fireEvent.click(screen.getByRole("radio", { name: messages.algorithmRsa }))
     fireEvent.click(screen.getByRole("radio", { name: "2048" }))
-    fireEvent.click(
-      screen.getByRole("button", { name: messages.generateLabel })
-    )
+    disableEncryption()
+    generate()
 
     await waitFor(() => {
       expect(generateMock).toHaveBeenCalledWith({
         algorithm: "rsa",
         comment: "",
         rsaKeySize: 2048,
+        ecdsaCurve: "P-256",
+        passphrase: undefined,
       })
     })
     expect(screen.getByText("ssh-rsa")).toBeTruthy()
+    expect(screen.getByText(messages.privateKeyDescription)).toBeTruthy()
+    expect(screen.queryByLabelText(messages.passphraseLabel)).toBeNull()
     expect(
       window.localStorage.getItem("tools:ssh-key-generator:rsa-key-size")
     ).toBe("2048")
@@ -151,28 +151,107 @@ describe("SshKeyGeneratorClient", () => {
   test("resets options and clears generated output", async () => {
     render(<SshKeyGeneratorClient messages={messages} />)
 
-    fireEvent.click(
-      screen.getByRole("button", { name: messages.generateLabel })
-    )
+    disableEncryption()
+    generate()
     await screen.findByLabelText(messages.privateKeyTitle)
 
     fireEvent.click(screen.getByRole("button", { name: messages.resetLabel }))
 
     expect(screen.getByText(messages.emptyTitle)).toBeTruthy()
     expect(screen.queryByLabelText(messages.privateKeyTitle)).toBeNull()
+    expect(
+      screen
+        .getByRole("checkbox", { name: messages.protectPrivateKeyLabel })
+        .getAttribute("aria-checked")
+    ).toBe("true")
   })
 
   test("shows a Web Crypto specific error", async () => {
     generateMock.mockRejectedValueOnce(new Error("WEB_CRYPTO_UNAVAILABLE"))
     render(<SshKeyGeneratorClient messages={messages} />)
 
-    fireEvent.click(
-      screen.getByRole("button", { name: messages.generateLabel })
-    )
+    enterPassphrase("synthetic test passphrase")
+    generate()
 
+    expect(screen.getByLabelText(messages.passphraseLabel)).toHaveProperty(
+      "value",
+      "synthetic test passphrase"
+    )
     expect(
       await screen.findByText(messages.errorWebCryptoUnavailable)
     ).toBeTruthy()
+  })
+
+  test("requires a nonempty matching passphrase before encrypting", async () => {
+    render(<SshKeyGeneratorClient messages={messages} />)
+
+    generate()
+    expect(screen.getByRole("alert").textContent).toBe(
+      messages.passphraseRequired
+    )
+    expect(
+      screen
+        .getByLabelText(messages.passphraseLabel)
+        .getAttribute("aria-invalid")
+    ).toBe("true")
+
+    enterPassphrase("first", "second")
+    generate()
+    expect(screen.getByRole("alert").textContent).toBe(
+      messages.passphraseMismatch
+    )
+    expect(
+      screen
+        .getByLabelText(messages.confirmPassphraseLabel)
+        .getAttribute("aria-invalid")
+    ).toBe("true")
+    expect(generateMock).not.toHaveBeenCalled()
+
+    enterPassphrase("first")
+    generate()
+    await screen.findByLabelText(messages.privateKeyTitle)
+  })
+
+  test("passes the selected curve to ECDSA generation", async () => {
+    render(<SshKeyGeneratorClient messages={messages} />)
+    fireEvent.click(
+      screen.getByRole("radio", { name: messages.algorithmEcdsa })
+    )
+    fireEvent.click(screen.getByRole("radio", { name: "P-521" }))
+    disableEncryption()
+    generate()
+
+    await screen.findByText("ecdsa-sha2-nistp521")
+    expect(generateMock).toHaveBeenCalledWith(
+      expect.objectContaining({
+        algorithm: "ecdsa",
+        ecdsaCurve: "P-521",
+      })
+    )
+  })
+
+  test("shows the hybrid compatibility guidance and no misleading key size", async () => {
+    render(<SshKeyGeneratorClient messages={messages} />)
+    fireEvent.click(
+      screen.getByRole("radio", { name: messages.algorithmPostQuantum })
+    )
+    expect(screen.getByText(messages.postQuantumDescription)).toBeTruthy()
+    enterPassphrase("synthetic test passphrase")
+    generate()
+
+    await screen.findByText("ssh-mldsa44-ed25519")
+    expect(screen.queryByText(messages.keySizeLabel)).toBeNull()
+  })
+
+  test("shows a retryable error when generation fails", async () => {
+    generateMock.mockRejectedValueOnce(new Error("KEY_GENERATION_FAILED"))
+    render(<SshKeyGeneratorClient messages={messages} />)
+    disableEncryption()
+    generate()
+
+    await screen.findByText(messages.errorGenerationFailed)
+    generate()
+    await screen.findByLabelText(messages.privateKeyTitle)
   })
 
   test("restores stored algorithm and RSA size", () => {

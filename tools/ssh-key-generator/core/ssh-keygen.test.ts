@@ -1,15 +1,16 @@
-import { createHash, webcrypto } from "node:crypto"
+import { createDecipheriv, createHash, webcrypto } from "node:crypto"
 
+import bcrypt from "bcrypt-pbkdf"
 import { beforeAll, describe, expect, test, vi } from "vitest"
 
 import {
   DEFAULT_RSA_KEY_SIZE,
+  ECDSA_CURVES,
   RSA_KEY_SIZES,
-  generateSshKeyPair,
   isRsaKeySize,
   type RsaKeySize,
-  type SshKeygenRuntime,
-} from "./ssh-keygen"
+} from "./key-options"
+import { generateSshKeyPair, type SshKeygenRuntime } from "./ssh-keygen"
 
 const testCrypto = webcrypto as unknown as NonNullable<
   SshKeygenRuntime["crypto"]
@@ -161,6 +162,7 @@ describe("generateSshKeyPair", () => {
     expect(result.algorithm).toBe("ed25519")
     expect(result.keyType).toBe("ssh-ed25519")
     expect(result.bits).toBe(256)
+    expect(result.encrypted).toBe(false)
     expect(result.comment).toBe("user@example.com laptop")
     expect(publicKey.keyType).toBe("ssh-ed25519")
     expect(publicKey.comment).toBe("user@example.com laptop")
@@ -217,6 +219,127 @@ describe("generateSshKeyPair", () => {
     expect(result.bits).toBe(DEFAULT_RSA_KEY_SIZE)
   }, 20_000)
 
+  test.each(ECDSA_CURVES)(
+    "exports an ECDSA %s key in OpenSSH format",
+    async (curve) => {
+      const bits = Number(curve.slice(2))
+      const sshCurve = `nistp${bits}`
+      const result = await generateSshKeyPair(
+        { algorithm: "ecdsa", ecdsaCurve: curve },
+        { crypto: testCrypto }
+      )
+      const publicKey = decodePublicKey(result.publicKey)
+      const envelope = parsePrivateEnvelope(result.privateKey)
+      const privateSection = envelope.privateSection
+
+      expect(result.bits).toBe(bits)
+      expect(result.keyType).toBe(`ecdsa-sha2-${sshCurve}`)
+      expect(publicKey.reader.readStringText()).toBe(result.keyType)
+      expect(publicKey.reader.readStringText()).toBe(sshCurve)
+      const point = publicKey.reader.readString()
+      expect(point).toHaveLength(1 + 2 * Math.ceil(bits / 8))
+      expect(point[0]).toBe(4)
+      expect(envelope.publicBlob).toEqual(publicKey.blob)
+      expectMatchingCheckints(privateSection)
+      expect(privateSection.readStringText()).toBe(result.keyType)
+      expect(privateSection.readStringText()).toBe(sshCurve)
+      expect(privateSection.readString()).toEqual(point)
+      expect(mpintBitLength(privateSection.readString())).toBeLessThanOrEqual(
+        bits
+      )
+      expect(privateSection.readStringText()).toBe("")
+      expectValidPadding(privateSection)
+    }
+  )
+
+  test("defaults to P-256 when generating ECDSA", async () => {
+    const result = await generateSshKeyPair({ algorithm: "ecdsa" })
+    expect(result.keyType).toBe("ecdsa-sha2-nistp256")
+  })
+
+  test("exports a hybrid key in the OpenSSH 10.6 format", async () => {
+    const result = await generateSshKeyPair({ algorithm: "mldsa44-ed25519" })
+    const publicKey = decodePublicKey(result.publicKey)
+    const envelope = parsePrivateEnvelope(result.privateKey)
+    const privateSection = envelope.privateSection
+
+    expect(result.bits).toBeUndefined()
+    expect(result.keyType).toBe("ssh-mldsa44-ed25519")
+    expect(publicKey.reader.readStringText()).toBe(result.keyType)
+    const rawPublicKey = publicKey.reader.readString()
+    expect(rawPublicKey).toHaveLength(1312 + 32)
+    expect(publicKey.reader.remaining).toHaveLength(0)
+    expect(envelope.publicBlob).toEqual(publicKey.blob)
+    expectMatchingCheckints(privateSection)
+    expect(privateSection.readStringText()).toBe(result.keyType)
+    expect(privateSection.readString()).toEqual(rawPublicKey)
+    expect(privateSection.readString()).toHaveLength(64)
+    expect(privateSection.readStringText()).toBe("")
+    expectValidPadding(privateSection)
+  })
+
+  test("wraps the private section with OpenSSH bcrypt and AES-256-CTR", async () => {
+    const passphrase = "  test clé 🗝️  "
+    const key = await generateSshKeyPair({ algorithm: "ed25519", passphrase })
+    const reader = decodePrivateKey(key.privateKey)
+    expect(key.encrypted).toBe(true)
+    expect(reader.readMagic()).toBe("openssh-key-v1\0")
+    expect(reader.readStringText()).toBe("aes256-ctr")
+    expect(reader.readStringText()).toBe("bcrypt")
+
+    const kdfOptions = new SshReader(reader.readString())
+    const salt = kdfOptions.readString()
+    expect(salt).toHaveLength(16)
+    expect(kdfOptions.readUint32()).toBe(32)
+    expect(kdfOptions.remaining).toHaveLength(0)
+    expect(reader.readUint32()).toBe(1)
+    expect(reader.readString()).toEqual(decodePublicKey(key.publicKey).blob)
+
+    const password = new TextEncoder().encode(passphrase)
+    const derived = new Uint8Array(48)
+    expect(
+      bcrypt.pbkdf(
+        password,
+        password.length,
+        salt,
+        salt.length,
+        derived,
+        derived.length,
+        32
+      )
+    ).toBe(0)
+    const decipher = createDecipheriv(
+      "aes-256-ctr",
+      derived.subarray(0, 32),
+      derived.subarray(32)
+    )
+    const encrypted = reader.readString()
+    expect(encrypted.length % 16).toBe(0)
+    const privateSection = new SshReader(
+      Buffer.concat([decipher.update(encrypted), decipher.final()])
+    )
+    expectMatchingCheckints(privateSection)
+    expect(privateSection.readStringText()).toBe("ssh-ed25519")
+    expect(privateSection.readString()).toHaveLength(32)
+    expect(privateSection.readString()).toHaveLength(64)
+    expect(privateSection.readStringText()).toBe("")
+    expectValidPadding(privateSection)
+  }, 30_000)
+
+  test("fails the export when private key encryption fails", async () => {
+    const kdf = vi.spyOn(bcrypt, "pbkdf").mockReturnValueOnce(-1)
+    try {
+      await expect(
+        generateSshKeyPair({
+          algorithm: "ed25519",
+          passphrase: "test passphrase",
+        })
+      ).rejects.toThrow("PRIVATE_KEY_ENCRYPTION_FAILED")
+    } finally {
+      kdf.mockRestore()
+    }
+  })
+
   test("uses global Web Crypto when runtime crypto is omitted", async () => {
     const result = await generateSshKeyPair({ algorithm: "ed25519" })
 
@@ -235,12 +358,27 @@ describe("generateSshKeyPair", () => {
       )
     ).rejects.toThrow("INVALID_RSA_KEY_SIZE")
     await expect(
+      generateSshKeyPair({ algorithm: "ecdsa", ecdsaCurve: "P-224" as never })
+    ).rejects.toThrow("INVALID_ECDSA_CURVE")
+    await expect(
+      generateSshKeyPair({
+        algorithm: "ed25519",
+        passphrase: "unusable\0passphrase",
+      })
+    ).rejects.toThrow("INVALID_PASSPHRASE")
+    await expect(
       generateSshKeyPair({ algorithm: "bad" as never }, { crypto: testCrypto })
     ).rejects.toThrow("UNSUPPORTED_ALGORITHM")
     await expect(
       generateSshKeyPair(
         { algorithm: "ed25519" },
         { crypto: {} as NonNullable<SshKeygenRuntime["crypto"]> }
+      )
+    ).rejects.toThrow("WEB_CRYPTO_UNAVAILABLE")
+    await expect(
+      generateSshKeyPair(
+        { algorithm: "ed25519" },
+        { crypto: { subtle: testCrypto.subtle } as typeof testCrypto }
       )
     ).rejects.toThrow("WEB_CRYPTO_UNAVAILABLE")
   })

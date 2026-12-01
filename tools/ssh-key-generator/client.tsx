@@ -1,111 +1,107 @@
-import { useEffect, useId, useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 
-import { DEFAULT_RSA_KEY_SIZE, STORAGE_KEYS } from "./client/constants"
+import { DEFAULT_KEY_OPTIONS, STORAGE_KEYS } from "./client/constants"
+import { generateKeyPairInWorker } from "./client/keygen-worker"
 import type {
   KeyGenerationState,
+  KeyOptions,
   SshKeyGeneratorMessages,
 } from "./client/types"
 import { KeyOptionsCard } from "./components/key-options-card"
 import { KeyOutputCard } from "./components/key-output-card"
-import {
-  generateSshKeyPair,
-  isRsaKeySize,
-  type RsaKeySize,
-  type SshKeyAlgorithm,
-} from "./core/ssh-keygen"
+import { isRsaKeySize, isSshKeyAlgorithm } from "./core/key-options"
 
 type SshKeyGeneratorClientProps = Readonly<{
   messages: SshKeyGeneratorMessages
 }>
 
 function SshKeyGeneratorClient({ messages }: SshKeyGeneratorClientProps) {
-  const algorithmId = useId()
-  const rsaSizeId = useId()
-  const commentId = useId()
   const generationId = useRef(0)
-  const [algorithm, setAlgorithm] = useState<SshKeyAlgorithm>("ed25519")
-  const [rsaKeySize, setRsaKeySize] = useState<RsaKeySize>(DEFAULT_RSA_KEY_SIZE)
-  const [comment, setComment] = useState("")
+  const [options, setOptions] = useState(DEFAULT_KEY_OPTIONS)
+  const [passphraseError, setPassphraseError] = useState("")
   const [generationState, setGenerationState] = useState<KeyGenerationState>({
     status: "idle",
   })
+  const {
+    algorithm,
+    comment,
+    rsaKeySize,
+    ecdsaCurve,
+    protectPrivateKey,
+    passphrase,
+    confirmation,
+  } = options
 
   useEffect(() => {
-    /* v8 ignore next */
-    if (typeof window === "undefined") return
-
     const storedAlgorithm = window.localStorage.getItem(STORAGE_KEYS.algorithm)
     const storedRsaKeySize = Number(
       window.localStorage.getItem(STORAGE_KEYS.rsaKeySize)
     )
 
-    if (storedAlgorithm === "ed25519" || storedAlgorithm === "rsa") {
-      setAlgorithm(storedAlgorithm)
-    }
-
-    if (isRsaKeySize(storedRsaKeySize)) {
-      setRsaKeySize(storedRsaKeySize)
-    }
+    setOptions((current) => ({
+      ...current,
+      algorithm: isSshKeyAlgorithm(storedAlgorithm)
+        ? storedAlgorithm
+        : current.algorithm,
+      rsaKeySize: isRsaKeySize(storedRsaKeySize)
+        ? storedRsaKeySize
+        : current.rsaKeySize,
+    }))
   }, [])
 
   useEffect(() => {
-    /* v8 ignore next */
-    if (typeof window === "undefined") return
-
     window.localStorage.setItem(STORAGE_KEYS.algorithm, algorithm)
-  }, [algorithm])
-
-  useEffect(() => {
-    /* v8 ignore next */
-    if (typeof window === "undefined") return
-
     window.localStorage.setItem(STORAGE_KEYS.rsaKeySize, String(rsaKeySize))
-  }, [rsaKeySize])
+  }, [algorithm, rsaKeySize])
 
   function resetOutput() {
     generationId.current += 1
     setGenerationState({ status: "idle" })
+    setPassphraseError("")
   }
 
-  function handleAlgorithmChange(nextAlgorithm: SshKeyAlgorithm) {
-    setAlgorithm(nextAlgorithm)
-    resetOutput()
-  }
-
-  function handleRsaKeySizeChange(size: RsaKeySize) {
-    setRsaKeySize(size)
-    resetOutput()
-  }
-
-  function handleCommentChange(value: string) {
-    setComment(value)
+  function handleOptionsChange(changes: Partial<KeyOptions>) {
+    setOptions((current) => ({ ...current, ...changes }))
     resetOutput()
   }
 
   function handleReset() {
-    setAlgorithm("ed25519")
-    setRsaKeySize(DEFAULT_RSA_KEY_SIZE)
-    setComment("")
+    setOptions(DEFAULT_KEY_OPTIONS)
     resetOutput()
   }
 
   async function handleGenerate() {
-    const nextGenerationId = generationId.current + 1
-    generationId.current = nextGenerationId
+    if (protectPrivateKey && !passphrase) {
+      setPassphraseError(messages.passphraseRequired)
+      return
+    }
+    if (protectPrivateKey && passphrase !== confirmation) {
+      setPassphraseError(messages.passphraseMismatch)
+      return
+    }
+
+    const currentGeneration = ++generationId.current
     setGenerationState({ status: "loading" })
 
     try {
-      const result = await generateSshKeyPair({
+      const result = await generateKeyPairInWorker({
         algorithm,
         comment,
         rsaKeySize,
+        ecdsaCurve,
+        passphrase: protectPrivateKey ? passphrase : undefined,
       })
 
-      if (generationId.current === nextGenerationId) {
+      if (generationId.current === currentGeneration) {
+        setOptions((current) => ({
+          ...current,
+          passphrase: "",
+          confirmation: "",
+        }))
         setGenerationState({ status: "ready", result })
       }
     } catch (error) {
-      if (generationId.current === nextGenerationId) {
+      if (generationId.current === currentGeneration) {
         setGenerationState({
           status: "error",
           message: resolveErrorMessage(error, messages),
@@ -117,6 +113,7 @@ function SshKeyGeneratorClient({ messages }: SshKeyGeneratorClientProps) {
   return (
     <form
       className="grid gap-6 xl:grid-cols-[minmax(0,25rem)_minmax(0,1fr)]"
+      noValidate
       onSubmit={(event) => {
         event.preventDefault()
 
@@ -126,18 +123,12 @@ function SshKeyGeneratorClient({ messages }: SshKeyGeneratorClientProps) {
       }}
     >
       <KeyOptionsCard
-        algorithm={algorithm}
-        algorithmId={algorithmId}
-        comment={comment}
-        commentId={commentId}
         generating={generationState.status === "loading"}
         messages={messages}
-        onAlgorithmChange={handleAlgorithmChange}
-        onCommentChange={handleCommentChange}
+        options={options}
+        passphraseError={passphraseError}
+        onChange={handleOptionsChange}
         onReset={handleReset}
-        onRsaKeySizeChange={handleRsaKeySizeChange}
-        rsaKeySize={rsaKeySize}
-        rsaSizeId={rsaSizeId}
       />
 
       <KeyOutputCard messages={messages} state={generationState} />

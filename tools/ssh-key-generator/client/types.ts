@@ -1,54 +1,21 @@
-import type { ToolMeta } from "@workspace/tool-sdk"
+import type {
+  EcdsaCurve,
+  RsaKeySize,
+  SshKeyAlgorithm,
+} from "../core/key-options"
 import type { SshKeyPair } from "../core/ssh-keygen"
 
-type SshKeyGeneratorMessagesCatalog = Readonly<{
-  optionsTitle: string
-  optionsDescription: string
-  algorithmLabel: string
-  algorithmEd25519: string
-  algorithmRsa: string
-  algorithmDescription: string
-  rsaSizeLabel: string
-  rsaSizeDescription: string
-  commentLabel: string
-  commentPlaceholder: string
-  commentDescription: string
-  generateLabel: string
-  generatingLabel: string
-  resetLabel: string
-  outputTitle: string
-  outputDescription: string
-  emptyTitle: string
-  emptyDescription: string
-  errorTitle: string
-  errorWebCryptoUnavailable: string
-  errorGenerationFailed: string
-  publicKeyTitle: string
-  publicKeyDescription: string
-  privateKeyTitle: string
-  privateKeyDescription: string
-  fingerprintLabel: string
-  keyDetailsLabel: string
-  keyTypeLabel: string
-  keySizeLabel: string
-  commentValueLabel: string
-  bitsLabel: string
-  noCommentLabel: string
-  generatedSummary: string
-  copyPublicKeyLabel: string
-  copyPrivateKeyLabel: string
-  copyFingerprintLabel: string
-  copiedLabel: string
-  downloadPublicKeyLabel: string
-  downloadPrivateKeyLabel: string
-  privateKeyWarningTitle: string
-  privateKeyWarningDescription: string
-}>
+type SshKeyGeneratorMessages = typeof import("../messages/en.json")
 
-type SshKeyGeneratorMessages = SshKeyGeneratorMessagesCatalog &
-  Readonly<{
-    meta: ToolMeta
-  }>
+type KeyOptions = Readonly<{
+  algorithm: SshKeyAlgorithm
+  rsaKeySize: RsaKeySize
+  ecdsaCurve: EcdsaCurve
+  comment: string
+  protectPrivateKey: boolean
+  passphrase: string
+  confirmation: string
+}>
 
 type KeyGenerationState =
   | { status: "idle" }
@@ -56,8 +23,4 @@ type KeyGenerationState =
   | { status: "ready"; result: SshKeyPair }
   | { status: "error"; message: string }
 
-export type {
-  KeyGenerationState,
-  SshKeyGeneratorMessages,
-  SshKeyGeneratorMessagesCatalog,
-}
+export type { KeyGenerationState, KeyOptions, SshKeyGeneratorMessages }

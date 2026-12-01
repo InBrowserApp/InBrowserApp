@@ -41,9 +41,9 @@ function concatBytes(...arrays: readonly Uint8Array[]) {
   return result
 }
 
-function addOpenSshPadding(bytes: Uint8Array) {
-  const remainder = bytes.length % 8
-  const paddingLength = remainder === 0 ? 0 : 8 - remainder
+function addOpenSshPadding(bytes: Uint8Array, blockSize = 8) {
+  const remainder = bytes.length % blockSize
+  const paddingLength = remainder === 0 ? 0 : blockSize - remainder
   const padding = new Uint8Array(paddingLength)
 
   for (let index = 0; index < paddingLength; index += 1) {

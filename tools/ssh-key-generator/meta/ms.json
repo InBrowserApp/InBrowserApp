@@ -1,4 +1,4 @@
 {
   "name": "Penjana Kunci SSH",
-  "description": "Jana pasangan kunci OpenSSH Ed25519 atau RSA secara setempat dengan kunci awam, kunci peribadi dan cap jari SHA-256 yang sedia disalin."
+  "description": "Jana kunci OpenSSH secara setempat dengan Ed25519, RSA, ECDSA atau algoritma hibrid pascakuantum. Perlindungan frasa laluan adalah pilihan."
 }

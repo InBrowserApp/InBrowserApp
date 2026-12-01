@@ -1,4 +1,4 @@
 {
   "name": "SSH-nøkkelgenerator",
-  "description": "Generer OpenSSH Ed25519- eller RSA-nøkkelpar lokalt med kopiklare offentlige nøkler, private nøkler og SHA-256-fingeravtrykk."
+  "description": "Generer OpenSSH-nøkler lokalt med Ed25519, RSA, ECDSA eller en hybrid postkvantealgoritme. Du kan beskytte den private nøkkelen med en passfrase."
 }

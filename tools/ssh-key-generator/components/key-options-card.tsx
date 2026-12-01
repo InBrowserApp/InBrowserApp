@@ -1,12 +1,16 @@
+import { useId } from "react"
+
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   CardDescription,
   CardHeader,
   CardTitle,
 } from "@workspace/ui/components/ui/card"
+import { Checkbox } from "@workspace/ui/components/ui/checkbox"
 import {
   Field,
   FieldDescription,
+  FieldError,
   FieldGroup,
   FieldLabel,
 } from "@workspace/ui/components/ui/field"
@@ -22,39 +26,47 @@ import {
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { LoaderCircle, RefreshCcw } from "@workspace/ui/icons"
 
-import { RSA_KEY_SIZES } from "../core/ssh-keygen"
-import type { RsaKeySize, SshKeyAlgorithm } from "../core/ssh-keygen"
-import type { SshKeyGeneratorMessages } from "../client/types"
+import { ALGORITHM_LABELS } from "../client/constants"
+import type { KeyOptions, SshKeyGeneratorMessages } from "../client/types"
+import {
+  ECDSA_CURVES,
+  RSA_KEY_SIZES,
+  SSH_KEY_ALGORITHMS,
+  isEcdsaCurve,
+  isRsaKeySize,
+  isSshKeyAlgorithm,
+} from "../core/key-options"
 
 type KeyOptionsCardProps = Readonly<{
-  algorithm: SshKeyAlgorithm
-  algorithmId: string
-  comment: string
-  commentId: string
   generating: boolean
   messages: SshKeyGeneratorMessages
-  onAlgorithmChange: (algorithm: SshKeyAlgorithm) => void
-  onCommentChange: (comment: string) => void
+  options: KeyOptions
+  passphraseError: string
+  onChange: (changes: Partial<KeyOptions>) => void
   onReset: () => void
-  onRsaKeySizeChange: (size: RsaKeySize) => void
-  rsaKeySize: RsaKeySize
-  rsaSizeId: string
 }>
 
 function KeyOptionsCard({
-  algorithm,
-  algorithmId,
-  comment,
-  commentId,
   generating,
   messages,
-  onAlgorithmChange,
-  onCommentChange,
+  options,
+  passphraseError,
+  onChange,
   onReset,
-  onRsaKeySizeChange,
-  rsaKeySize,
-  rsaSizeId,
 }: KeyOptionsCardProps) {
+  const id = useId()
+  const {
+    algorithm,
+    rsaKeySize,
+    ecdsaCurve,
+    comment,
+    protectPrivateKey,
+    passphrase,
+    confirmation,
+  } = options
+  const invalidPassphrase = Boolean(passphraseError) && !passphrase
+  const invalidConfirmation = Boolean(passphraseError) && Boolean(passphrase)
+
   return (
     <ToolPanelCard className="xl:sticky xl:top-6 xl:h-auto xl:self-start">
       <CardHeader className="border-b">
@@ -64,44 +76,49 @@ function KeyOptionsCard({
       <ToolPanelCardContent className="gap-5">
         <FieldGroup>
           <Field>
-            <FieldLabel id={algorithmId}>{messages.algorithmLabel}</FieldLabel>
+            <FieldLabel id={`${id}-algorithm`}>
+              {messages.algorithmLabel}
+            </FieldLabel>
             <ToggleGroup
               type="single"
               value={algorithm}
-              aria-labelledby={algorithmId}
+              aria-labelledby={`${id}-algorithm`}
+              aria-describedby={`${id}-algorithm-help`}
               variant="outline"
               className="grid w-full grid-cols-2"
               onValueChange={(value) => {
-                if (value === "ed25519" || value === "rsa") {
-                  onAlgorithmChange(value)
-                }
+                if (isSshKeyAlgorithm(value)) onChange({ algorithm: value })
               }}
             >
-              <ToggleGroupItem value="ed25519" className="w-full">
-                {messages.algorithmEd25519}
-              </ToggleGroupItem>
-              <ToggleGroupItem value="rsa" className="w-full">
-                {messages.algorithmRsa}
-              </ToggleGroupItem>
+              {SSH_KEY_ALGORITHMS.map((choice) => (
+                <ToggleGroupItem
+                  key={choice}
+                  value={choice}
+                  className="h-auto min-h-8 w-full min-w-0 whitespace-normal"
+                >
+                  {messages[ALGORITHM_LABELS[choice]]}
+                </ToggleGroupItem>
+              ))}
             </ToggleGroup>
-            <FieldDescription>{messages.algorithmDescription}</FieldDescription>
+            <FieldDescription id={`${id}-algorithm-help`}>
+              {algorithm === "mldsa44-ed25519"
+                ? messages.postQuantumDescription
+                : messages.algorithmDescription}
+            </FieldDescription>
           </Field>
 
           {algorithm === "rsa" ? (
             <Field>
-              <FieldLabel id={rsaSizeId}>{messages.rsaSizeLabel}</FieldLabel>
+              <FieldLabel id={`${id}-size`}>{messages.rsaSizeLabel}</FieldLabel>
               <ToggleGroup
                 type="single"
                 value={String(rsaKeySize)}
-                aria-labelledby={rsaSizeId}
+                aria-labelledby={`${id}-size`}
                 variant="outline"
                 className="grid w-full grid-cols-3"
                 onValueChange={(value) => {
-                  const nextSize = Number(value)
-
-                  if (RSA_KEY_SIZES.includes(nextSize as RsaKeySize)) {
-                    onRsaKeySizeChange(nextSize as RsaKeySize)
-                  }
+                  const size = Number(value)
+                  if (isRsaKeySize(size)) onChange({ rsaKeySize: size })
                 }}
               >
                 {RSA_KEY_SIZES.map((size) => (
@@ -118,22 +135,119 @@ function KeyOptionsCard({
             </Field>
           ) : null}
 
+          {algorithm === "ecdsa" ? (
+            <Field>
+              <FieldLabel id={`${id}-curve`}>{messages.curveLabel}</FieldLabel>
+              <ToggleGroup
+                type="single"
+                value={ecdsaCurve}
+                aria-labelledby={`${id}-curve`}
+                variant="outline"
+                className="grid w-full grid-cols-3"
+                onValueChange={(value) => {
+                  if (isEcdsaCurve(value)) onChange({ ecdsaCurve: value })
+                }}
+              >
+                {ECDSA_CURVES.map((curve) => (
+                  <ToggleGroupItem key={curve} value={curve} className="w-full">
+                    {curve}
+                  </ToggleGroupItem>
+                ))}
+              </ToggleGroup>
+            </Field>
+          ) : null}
+
           <Field>
-            <FieldLabel htmlFor={commentId}>{messages.commentLabel}</FieldLabel>
+            <FieldLabel htmlFor={`${id}-comment`}>
+              {messages.commentLabel}
+            </FieldLabel>
             <Input
-              id={commentId}
+              id={`${id}-comment`}
               name="comment"
               value={comment}
               placeholder={messages.commentPlaceholder}
               autoCapitalize="none"
               autoComplete="off"
               spellCheck={false}
-              onChange={(event) => {
-                onCommentChange(event.target.value)
-              }}
+              onChange={(event) => onChange({ comment: event.target.value })}
             />
             <FieldDescription>{messages.commentDescription}</FieldDescription>
           </Field>
+
+          <Field orientation="horizontal">
+            <Checkbox
+              id={`${id}-encrypt`}
+              checked={protectPrivateKey}
+              onCheckedChange={(checked) =>
+                onChange({
+                  protectPrivateKey: checked === true,
+                  passphrase: "",
+                  confirmation: "",
+                })
+              }
+            />
+            <FieldLabel htmlFor={`${id}-encrypt`}>
+              {messages.protectPrivateKeyLabel}
+            </FieldLabel>
+          </Field>
+
+          {protectPrivateKey ? (
+            <>
+              <Field data-invalid={invalidPassphrase || undefined}>
+                <FieldLabel htmlFor={`${id}-passphrase`}>
+                  {messages.passphraseLabel}
+                </FieldLabel>
+                <Input
+                  id={`${id}-passphrase`}
+                  type="password"
+                  autoComplete="new-password"
+                  required
+                  value={passphrase}
+                  aria-invalid={invalidPassphrase || undefined}
+                  aria-describedby={
+                    invalidPassphrase
+                      ? `${id}-passphrase-error`
+                      : `${id}-passphrase-help`
+                  }
+                  onChange={(event) =>
+                    onChange({ passphrase: event.target.value })
+                  }
+                />
+                <FieldDescription id={`${id}-passphrase-help`}>
+                  {messages.passphraseDescription}
+                </FieldDescription>
+                {invalidPassphrase ? (
+                  <FieldError id={`${id}-passphrase-error`}>
+                    {passphraseError}
+                  </FieldError>
+                ) : null}
+              </Field>
+              <Field data-invalid={invalidConfirmation || undefined}>
+                <FieldLabel htmlFor={`${id}-confirmation`}>
+                  {messages.confirmPassphraseLabel}
+                </FieldLabel>
+                <Input
+                  id={`${id}-confirmation`}
+                  type="password"
+                  autoComplete="new-password"
+                  required
+                  value={confirmation}
+                  aria-invalid={invalidConfirmation || undefined}
+                  aria-describedby={
+                    invalidConfirmation ? `${id}-confirmation-error` : undefined
+                  }
+                  onChange={(event) =>
+                    onChange({ confirmation: event.target.value })
+                  }
+                />
+                {invalidConfirmation ? (
+                  <FieldError id={`${id}-confirmation-error`}>
+                    {passphraseError}
+                  </FieldError>
+                ) : null}
+              </Field>
+            </>
+          ) : null}
         </FieldGroup>
       </ToolPanelCardContent>
       <ToolPanelCardFooter className="justify-between border-t">

@@ -248,6 +248,7 @@ catalog:
   "@libwebp-wasm/img2webp": ^1.0.0
   "@noble/ed25519": ^3.2.0
   "@noble/hashes": ^2.4.0
+  "@noble/post-quantum": ^0.7.1
   "@paralleldrive/cuid2": ^3.3.0
   "@peculiar/x509": ^3.1.0
   "@prettier/plugin-xml": ^3.4.2
@@ -275,6 +276,7 @@ catalog:
   ajv: ^8.20.0
   ajv-formats: ^3.0.1
   astro: ^7.4.12
+  bcrypt-pbkdf: ^1.0.2
   bcrypt-ts: ^9.0.3
   bpmn-js: 18.33.1
   basic-ftp: ^6.2.6
