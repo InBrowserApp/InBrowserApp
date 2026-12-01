@@ -16,6 +16,13 @@ import {
 } from "@workspace/ui/components/ui/field"
 import { Input } from "@workspace/ui/components/ui/input"
 import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@workspace/ui/components/ui/select"
+import {
   ToggleGroup,
   ToggleGroupItem,
 } from "@workspace/ui/components/ui/toggle-group"
@@ -76,30 +83,30 @@ function KeyOptionsCard({
       <ToolPanelCardContent className="gap-5">
         <FieldGroup>
           <Field>
-            <FieldLabel id={`${id}-algorithm`}>
+            <FieldLabel htmlFor={`${id}-algorithm`}>
               {messages.algorithmLabel}
             </FieldLabel>
-            <ToggleGroup
-              type="single"
+            <Select
               value={algorithm}
-              aria-labelledby={`${id}-algorithm`}
-              aria-describedby={`${id}-algorithm-help`}
-              variant="outline"
-              className="grid w-full grid-cols-2"
               onValueChange={(value) => {
                 if (isSshKeyAlgorithm(value)) onChange({ algorithm: value })
               }}
             >
-              {SSH_KEY_ALGORITHMS.map((choice) => (
-                <ToggleGroupItem
-                  key={choice}
-                  value={choice}
-                  className="h-auto min-h-8 w-full min-w-0 whitespace-normal"
-                >
-                  {messages[ALGORITHM_LABELS[choice]]}
-                </ToggleGroupItem>
-              ))}
-            </ToggleGroup>
+              <SelectTrigger
+                id={`${id}-algorithm`}
+                aria-describedby={`${id}-algorithm-help`}
+                className="w-full min-w-0"
+              >
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent>
+                {SSH_KEY_ALGORITHMS.map((choice) => (
+                  <SelectItem key={choice} value={choice}>
+                    {messages[ALGORITHM_LABELS[choice]]}
+                  </SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
             <FieldDescription id={`${id}-algorithm-help`}>
               {algorithm === "mldsa44-ed25519"
                 ? messages.postQuantumDescription

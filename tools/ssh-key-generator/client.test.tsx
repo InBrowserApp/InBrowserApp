@@ -53,6 +53,13 @@ function generate() {
   fireEvent.click(screen.getByRole("button", { name: messages.generateLabel }))
 }
 
+function selectAlgorithm(name: string) {
+  fireEvent.click(
+    screen.getByRole("combobox", { name: messages.algorithmLabel })
+  )
+  fireEvent.click(screen.getByRole("option", { name }))
+}
+
 function disableEncryption() {
   fireEvent.click(
     screen.getByRole("checkbox", { name: messages.protectPrivateKeyLabel })
@@ -126,7 +133,7 @@ describe("SshKeyGeneratorClient", () => {
   test("generates an RSA key pair with the selected size", async () => {
     render(<SshKeyGeneratorClient messages={messages} />)
 
-    fireEvent.click(screen.getByRole("radio", { name: messages.algorithmRsa }))
+    selectAlgorithm(messages.algorithmRsa)
     fireEvent.click(screen.getByRole("radio", { name: "2048" }))
     disableEncryption()
     generate()
@@ -151,6 +158,7 @@ describe("SshKeyGeneratorClient", () => {
   test("resets options and clears generated output", async () => {
     render(<SshKeyGeneratorClient messages={messages} />)
 
+    selectAlgorithm(messages.algorithmRsa)
     disableEncryption()
     generate()
     await screen.findByLabelText(messages.privateKeyTitle)
@@ -159,6 +167,10 @@ describe("SshKeyGeneratorClient", () => {
 
     expect(screen.getByText(messages.emptyTitle)).toBeTruthy()
     expect(screen.queryByLabelText(messages.privateKeyTitle)).toBeNull()
+    expect(
+      screen.getByRole("combobox", { name: messages.algorithmLabel })
+        .textContent
+    ).toBe(messages.algorithmEd25519)
     expect(
       screen
         .getByRole("checkbox", { name: messages.protectPrivateKeyLabel })
@@ -214,9 +226,7 @@ describe("SshKeyGeneratorClient", () => {
 
   test("passes the selected curve to ECDSA generation", async () => {
     render(<SshKeyGeneratorClient messages={messages} />)
-    fireEvent.click(
-      screen.getByRole("radio", { name: messages.algorithmEcdsa })
-    )
+    selectAlgorithm(messages.algorithmEcdsa)
     fireEvent.click(screen.getByRole("radio", { name: "P-521" }))
     disableEncryption()
     generate()
@@ -232,9 +242,7 @@ describe("SshKeyGeneratorClient", () => {
 
   test("shows the hybrid compatibility guidance and no misleading key size", async () => {
     render(<SshKeyGeneratorClient messages={messages} />)
-    fireEvent.click(
-      screen.getByRole("radio", { name: messages.algorithmPostQuantum })
-    )
+    selectAlgorithm(messages.algorithmPostQuantum)
     expect(screen.getByText(messages.postQuantumDescription)).toBeTruthy()
     enterPassphrase("synthetic test passphrase")
     generate()
@@ -261,10 +269,9 @@ describe("SshKeyGeneratorClient", () => {
     render(<SshKeyGeneratorClient messages={messages} />)
 
     expect(
-      screen
-        .getByRole("radio", { name: messages.algorithmRsa })
-        .getAttribute("data-state")
-    ).toBe("on")
+      screen.getByRole("combobox", { name: messages.algorithmLabel })
+        .textContent
+    ).toBe(messages.algorithmRsa)
     expect(
       screen.getByRole("radio", { name: "3072" }).getAttribute("data-state")
     ).toBe("on")
