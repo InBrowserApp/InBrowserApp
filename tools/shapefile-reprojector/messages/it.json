@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Apri set di dati Shapefile",
+  "changeFile": "Cambia file",
+  "dropHint": "oppure trascinali qui",
+  "privacy": "I file rimangono nel browser.",
+  "example": "Prova un batch di esempio",
+  "batch": "Shapefile del batch",
+  "source": "SR di origine",
+  "sourcePlaceholder": "Usa il .prj di ciascun set di dati",
+  "sourceHint": "Lascia vuoto per leggere ogni .prj. Inserisci un SR di origine se un set di dati non ha un .prj.",
+  "target": "SR di destinazione",
+  "targetHint": "Inserisci un codice EPSG, una stringa PROJ o una definizione WKT supportati.",
+  "reproject": "Riproietta i set di dati",
+  "working": "Riproiezione dei set di dati…",
+  "results": "Risultati",
+  "download": "Scarica il set di dati in ZIP",
+  "zip": "Scarica tutto in ZIP",
+  "invalidFile": "Scegli un file .shp valido o uno ZIP contenente uno Shapefile.",
+  "sourceError": "Impossibile leggere l’SR di origine. Aggiungi il file .prj o inserisci l’SR di origine.",
+  "targetError": "Inserisci un SR di destinazione supportato.",
+  "conversionError": "Impossibile trasformare alcune coordinate. Verifica gli SR di origine e di destinazione.",
+  "batchError": "Impossibile elaborare il batch. Riprova."
+}

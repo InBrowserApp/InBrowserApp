@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Toplu Shapefile Projeksiyon Dönüştürücü",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "Shapefile Görüntüleyici",
     slug: "shapefile-viewer",
   },

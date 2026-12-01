@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Otwórz zestawy Shapefile",
+  "changeFile": "Zmień pliki",
+  "dropHint": "lub przeciągnij je tutaj",
+  "privacy": "Twoje pliki pozostają w przeglądarce.",
+  "example": "Wypróbuj przykładowe pliki",
+  "batch": "Zestaw plików Shapefile",
+  "source": "Źródłowy układ współrzędnych",
+  "sourcePlaceholder": "Użyj pliku .prj każdego zestawu",
+  "sourceHint": "Pozostaw puste, aby odczytać pliki .prj. Jeśli w którymś zestawie brakuje pliku .prj, wpisz układ źródłowy.",
+  "target": "Docelowy układ współrzędnych",
+  "targetHint": "Wpisz obsługiwany kod EPSG, ciąg PROJ lub definicję WKT.",
+  "reproject": "Przelicz współrzędne zestawów",
+  "working": "Przeliczanie współrzędnych zestawów…",
+  "results": "Wyniki",
+  "download": "Pobierz zestaw w ZIP-ie",
+  "zip": "Pobierz wszystko w ZIP-ie",
+  "invalidFile": "Wybierz prawidłowy plik .shp lub archiwum ZIP z zestawem Shapefile.",
+  "sourceError": "Nie udało się odczytać układu źródłowego. Dodaj plik .prj lub wpisz układ źródłowy.",
+  "targetError": "Wpisz obsługiwany docelowy układ współrzędnych.",
+  "conversionError": "Nie udało się przeliczyć niektórych współrzędnych. Sprawdź układ źródłowy i docelowy.",
+  "batchError": "Nie udało się przetworzyć zestawu plików. Spróbuj ponownie."
+}

@@ -41,6 +41,7 @@ catalog:
   "@types/three": 0.187.0
   world-atlas: ^2.0.2
   mapshaper: 0.8.14
+  mproj: 0.1.6
   geographiclib-geodesic: 2.2.0
   "@loaders.gl/pointclouds": 5.0.3
   topojson-client: ^3.1.0

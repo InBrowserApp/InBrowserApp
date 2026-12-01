@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Unjuran Semula Shapefile secara Berkelompok",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "Pemapar Shapefile",
     slug: "shapefile-viewer",
   },

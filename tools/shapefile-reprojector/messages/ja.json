@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Shapefile を開く",
+  "changeFile": "ファイルを変更",
+  "dropHint": "または、ここにドロップ",
+  "privacy": "ファイルはブラウザー内で処理されます。",
+  "example": "一括変換のサンプルを試す",
+  "batch": "変換する Shapefile データセット",
+  "source": "変換元の座標参照系",
+  "sourcePlaceholder": "各データセットの .prj を使用",
+  "sourceHint": "空欄の場合は各 .prj を読み込みます。.prj がないデータセットは、変換元の座標参照系を入力してください。",
+  "target": "変換先の座標参照系",
+  "targetHint": "対応する EPSG コード、PROJ 文字列、または WKT 定義を入力してください。",
+  "reproject": "データセットを再投影",
+  "working": "データセットを再投影中…",
+  "results": "変換結果",
+  "download": "データセットの ZIP をダウンロード",
+  "zip": "すべての結果を ZIP でダウンロード",
+  "invalidFile": "有効な .shp ファイル、または Shapefile を含む ZIP を選択してください。",
+  "sourceError": "変換元の座標参照系を読み取れませんでした。.prj を追加するか、変換元を入力してください。",
+  "targetError": "対応する座標参照系を変換先に入力してください。",
+  "conversionError": "一部の座標を変換できませんでした。変換元と変換先の座標参照系を確認してください。",
+  "batchError": "ファイルを一括処理できませんでした。もう一度お試しください。"
+}

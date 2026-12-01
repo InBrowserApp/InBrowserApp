@@ -1,0 +1,4 @@
+{
+  "name": "Shapefile 批次重投影",
+  "description": "在瀏覽器中重投影 Shapefile ZIP 或配套檔案。保留屬性和 Z/M 值，並下載含更新後 .prj 的資料集。"
+}

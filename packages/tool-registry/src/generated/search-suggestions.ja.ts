@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Shapefile の一括再投影",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "Shapefile ビューアー",
     slug: "shapefile-viewer",
   },

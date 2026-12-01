@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "המרת היטל של קובצי Shapefile באצווה",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "מציג Shapefile",
     slug: "shapefile-viewer",
   },

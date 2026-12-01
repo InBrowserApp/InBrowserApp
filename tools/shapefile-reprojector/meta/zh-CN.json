@@ -1,0 +1,4 @@
+{
+  "name": "Shapefile 批量重投影",
+  "description": "在浏览器中重投影 Shapefile ZIP 或配套文件。保留属性和 Z/M 值，并下载含更新后 .prj 的数据集。"
+}

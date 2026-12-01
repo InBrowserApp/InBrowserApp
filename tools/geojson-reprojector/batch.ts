@@ -1,10 +1,14 @@
 import { strToU8, zipSync } from "fflate"
-import { projectFile, resolveCrs, type ProjectedFile } from "./projection"
+import { resolveCrs } from "@workspace/geospatial/crs"
+import { projectFile, type ProjectedFile } from "./projection"
 
 export type Job = Readonly<{ files: File[]; source: string; target: string }>
+type BatchFile =
+  | Exclude<ProjectedFile, { text: string }>
+  | { input: string; name: string; data: string }
 export type Result =
   | { error: "targetError" | "batchError" }
-  | { items: ProjectedFile[]; archive?: Uint8Array<ArrayBuffer> }
+  | { items: BatchFile[]; archive?: Uint8Array<ArrayBuffer> }
 
 export async function runBatch({
   files,
@@ -18,7 +22,7 @@ export async function runBatch({
     return { error: "targetError" }
   }
 
-  const items: ProjectedFile[] = []
+  const items: BatchFile[] = []
   const names = new Set<string>()
   for (const file of files) {
     try {
@@ -35,7 +39,7 @@ export async function runBatch({
           name = `${stem}-${suffix}.geojson`
         }
         names.add(name.toLowerCase())
-        items.push({ ...result, name })
+        items.push({ input: result.input, name, data: result.text })
       } else {
         items.push(result)
       }
@@ -46,7 +50,7 @@ export async function runBatch({
 
   if (files.length < 2) return { items }
   const entries = items.flatMap((item) =>
-    "text" in item ? [[item.name, strToU8(item.text)] as const] : []
+    "data" in item ? [[item.name, strToU8(item.data)] as const] : []
   )
   if (!entries.length) return { items }
   try {

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Buka set data Shapefile",
+  "changeFile": "Ganti berkas",
+  "dropHint": "atau seret berkas ke sini",
+  "privacy": "Berkas tetap di browser Anda.",
+  "example": "Coba kumpulan berkas contoh",
+  "batch": "Kumpulan Shapefile",
+  "source": "CRS asal",
+  "sourcePlaceholder": "Gunakan .prj tiap set data",
+  "sourceHint": "Kosongkan untuk memakai .prj masing-masing. Masukkan CRS asal jika set data tidak memiliki .prj.",
+  "target": "CRS tujuan",
+  "targetHint": "Masukkan kode EPSG, string PROJ, atau definisi WKT yang didukung.",
+  "reproject": "Proyeksikan ulang set data",
+  "working": "Memproyeksikan ulang set data…",
+  "results": "Hasil",
+  "download": "Unduh ZIP set data",
+  "zip": "Unduh semua sebagai ZIP",
+  "invalidFile": "Pilih berkas .shp yang valid atau ZIP yang berisi Shapefile.",
+  "sourceError": "CRS asal tidak dapat dibaca. Tambahkan berkas .prj yang sesuai atau masukkan CRS asal.",
+  "targetError": "Masukkan CRS tujuan yang didukung.",
+  "conversionError": "Sebagian koordinat tidak dapat ditransformasi. Periksa CRS asal dan tujuan.",
+  "batchError": "Kumpulan berkas tidak dapat diproses. Coba lagi."
+}

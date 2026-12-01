@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Proyeksi Ulang Shapefile Secara Massal",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "Penampil Shapefile",
     slug: "shapefile-viewer",
   },

@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Пакетное перепроецирование Shapefile",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "Просмотр Shapefile",
     slug: "shapefile-viewer",
   },

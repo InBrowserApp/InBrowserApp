@@ -2434,6 +2434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Reprojection de Shapefiles par lot",
+    slug: "shapefile-reprojector",
+  },
+  {
+    category: "geo",
     name: "Visionneuse Shapefile",
     slug: "shapefile-viewer",
   },
