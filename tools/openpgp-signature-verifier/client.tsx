@@ -32,7 +32,6 @@ type Job =
 
 const signatureExtensions =
   ".asc,.sig,.sign,.gpg,.pgp,application/pgp-signature"
-const keyExtensions = ".asc,.gpg,.pgp,.pub,.key,application/pgp-keys"
 
 export default function OpenPgpSignatureVerifier({
   messages,
@@ -44,10 +43,9 @@ export default function OpenPgpSignatureVerifier({
   const active = useRef<AbortController>(null)
   const [file, setFile] = useState<File | null>(null)
   const [signature, setSignature] = useState<File | null>(null)
-  const [keyFile, setKeyFile] = useState<File | null>(null)
-  const [keyText, setKeyText] = useState("")
+  const [key, setKey] = useState<File | string>("")
   const [job, setJob] = useState<Job>({ kind: "idle" })
-  const publicKey = keyFile ?? keyText.trim()
+  const publicKey = typeof key === "string" ? key.trim() : key
   const ready = file !== null && signature !== null && Boolean(publicKey)
   const running = job.kind === "running"
 
@@ -162,24 +160,22 @@ export default function OpenPgpSignatureVerifier({
           <input
             ref={publicKeyPicker}
             type="file"
-            accept={keyExtensions}
             hidden
             onChange={(event) => {
               const nextFile = event.currentTarget.files?.[0]
               event.currentTarget.value = ""
               if (nextFile) {
                 clearJob()
-                setKeyText("")
-                setKeyFile(nextFile)
+                setKey(nextFile)
               }
             }}
           />
         </CardHeader>
         <CardContent>
-          {keyFile ? (
+          {typeof key !== "string" ? (
             <div className="flex min-w-0 flex-wrap items-center gap-3 rounded-lg border p-3">
               <p className="min-w-0 flex-1 basis-24 text-sm font-medium wrap-anywhere">
-                <bdi>{keyFile.name}</bdi>
+                <bdi>{key.name}</bdi>
               </p>
               <Button
                 type="button"
@@ -188,7 +184,7 @@ export default function OpenPgpSignatureVerifier({
                 className="min-h-11 sm:min-h-0"
                 onClick={() => {
                   clearJob()
-                  setKeyFile(null)
+                  setKey("")
                   requestAnimationFrame(() => keyTextInput.current?.focus())
                 }}
               >
@@ -206,10 +202,10 @@ export default function OpenPgpSignatureVerifier({
               autoComplete="off"
               autoCapitalize="off"
               autoCorrect="off"
-              value={keyText}
+              value={key}
               onChange={(event) => {
                 clearJob()
-                setKeyText(event.currentTarget.value)
+                setKey(event.currentTarget.value)
               }}
             />
           )}

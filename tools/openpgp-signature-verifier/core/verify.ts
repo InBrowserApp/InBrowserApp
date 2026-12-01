@@ -1,4 +1,4 @@
-import type { Key } from "openpgp"
+import type { Key, SignaturePacket } from "openpgp"
 
 type OpenPgp = typeof import("openpgp")
 type InputError = "invalidSignature" | "invalidKey"
@@ -23,25 +23,40 @@ type VerificationInput = {
 }
 
 const decoder = new TextDecoder()
+const signatureHeader = /^[\t ]*-----BEGIN PGP SIGNATURE-----[\t \r]*$/gm
+const keyHeader =
+  /^[\t ]*-----BEGIN PGP (?:PUBLIC|PRIVATE) KEY BLOCK-----[\t \r]*$/gm
 
-async function readMaterial(input: File | string) {
-  if (typeof input === "string") return input.trim()
+function armorSections(text: string, header: RegExp) {
+  const value = text.trim()
+  const starts = [...value.matchAll(header)]
+  return starts.map((match, index) =>
+    value.slice(match.index, starts[index + 1]?.index).trim()
+  )
+}
+
+async function readMaterial(input: File | string, header: RegExp) {
+  if (typeof input === "string") return armorSections(input, header)
   const bytes = new Uint8Array(await input.arrayBuffer())
-  const prefix = decoder.decode(bytes.subarray(0, 256)).trimStart()
-  return prefix.startsWith("-----BEGIN PGP ")
-    ? decoder.decode(bytes).trim()
-    : bytes
+  const sections = armorSections(decoder.decode(bytes), header)
+  return sections.length ? sections : bytes
 }
 
 async function readDetached(pgp: OpenPgp, input: File) {
   try {
-    const material = await readMaterial(input)
-    const signature = await (typeof material === "string"
-      ? pgp.readSignature({ armoredSignature: material })
-      : pgp.readSignature({ binarySignature: material }))
+    const material = await readMaterial(input, signatureHeader)
+    const signatures = Array.isArray(material)
+      ? await Promise.all(
+          material.map((armoredSignature) =>
+            pgp.readSignature({ armoredSignature })
+          )
+        )
+      : [await pgp.readSignature({ binarySignature: material })]
+    const packets = new pgp.PacketList<SignaturePacket>()
+    for (const signature of signatures) packets.push(...signature.packets)
     if (
-      !signature.packets.length ||
-      signature.packets.some(
+      !packets.length ||
+      packets.some(
         (packet) =>
           packet.signatureType !== pgp.enums.signature.binary &&
           packet.signatureType !== pgp.enums.signature.text
@@ -49,7 +64,7 @@ async function readDetached(pgp: OpenPgp, input: File) {
     ) {
       throw new Error("Expected detached document signature packets")
     }
-    return signature
+    return new pgp.Signature(packets)
   } catch {
     throw new SignatureInputError("invalidSignature")
   }
@@ -59,17 +74,22 @@ async function readPublicKeys(
   pgp: OpenPgp,
   input: File | string
 ): Promise<Key[]> {
+  let keys: Key[]
   try {
-    const material = await readMaterial(input)
-    const keys = await (typeof material === "string"
-      ? pgp.readKeys({ armoredKeys: material })
-      : pgp.readKeys({ binaryKeys: material }))
-    if (keys.some((key) => key.isPrivate()))
-      throw new Error("Expected public keys")
-    return keys
+    const material = await readMaterial(input, keyHeader)
+    keys = Array.isArray(material)
+      ? (
+          await Promise.all(
+            material.map((armoredKeys) => pgp.readKeys({ armoredKeys }))
+          )
+        ).flat()
+      : await pgp.readKeys({ binaryKeys: material })
   } catch {
     throw new SignatureInputError("invalidKey")
   }
+  if (!keys.length || keys.some((key) => key.isPrivate()))
+    throw new SignatureInputError("invalidKey")
+  return keys
 }
 
 export async function verifyFileSignature(

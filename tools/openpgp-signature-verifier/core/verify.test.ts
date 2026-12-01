@@ -105,6 +105,33 @@ describe("verifyFileSignature", () => {
     ])
   })
 
+  it("loads multiple armored signatures and publisher keys, with or without bundle prose", async () => {
+    const secondSignature = await sign({
+      message: await createMessage({ binary: bytes }),
+      signingKeys: other.privateKey,
+      detached: true,
+    })
+    const signature = asFile(
+      (await armoredSignature.text()) + "\n" + secondSignature,
+      "release.asc"
+    )
+    const firstKey = publisher.publicKey.armor()
+    const secondKey = other.publicKey.armor()
+    for (const publicKey of [
+      firstKey + "\n" + secondKey,
+      asFile(
+        "Release signing keys\n\n" + firstKey + "\nOther signer\n" + secondKey,
+        "KEYS"
+      ),
+    ]) {
+      const checks = await verifyFileSignature(
+        { file: data, signature, publicKey },
+        controller().signal
+      )
+      expect(checks.map(({ status }) => status)).toEqual(["valid", "valid"])
+    }
+  })
+
   it("reports text-mode newline normalization", async () => {
     const message = await createMessage({ text: "one\ntwo\n" })
     const signature = asFile(
@@ -148,6 +175,9 @@ describe("verifyFileSignature", () => {
     for (const publicKey of [
       "invalid public key",
       publisher.privateKey.armor(),
+      publisher.publicKey.armor() + "\n" + other.privateKey.armor(),
+      publisher.publicKey.armor() +
+        "\n-----BEGIN PGP PUBLIC KEY BLOCK-----\ninvalid",
     ]) {
       await expect(
         verifyFileSignature(

@@ -93,7 +93,7 @@ export function VerificationResults({
             </li>
           ))}
         </ul>
-        {checks.some((check) => check.status === "valid") && (
+        {summary !== "failed" && (
           <p className="text-sm text-muted-foreground">{messages.trustHint}</p>
         )}
       </CardContent>
