@@ -9938,6 +9938,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-excel-coordinate-map",
+    language: "ar",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "de",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "en",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "es",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "fr",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "he",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "hi",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "id",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "it",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "ja",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "ko",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "ms",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "nl",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "no",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "pl",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "pt",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "ru",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "sv",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "th",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "tr",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "vi",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-excel-coordinate-map",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-excel-to-sqlite",
     language: "ar",
   },

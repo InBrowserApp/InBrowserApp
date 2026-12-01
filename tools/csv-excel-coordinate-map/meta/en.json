@@ -1,0 +1,4 @@
+{
+  "name": "CSV & Excel Coordinate Map",
+  "description": "Plot latitude and longitude from a CSV or Excel file. Choose the coordinate columns, label points, and download a GeoJSON map in your browser."
+}

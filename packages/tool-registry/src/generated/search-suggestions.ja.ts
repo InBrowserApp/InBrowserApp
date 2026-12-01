@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-editor",
   },
   {
+    category: "geo",
+    name: "CSV・Excelの座標を地図に表示",
+    slug: "csv-excel-coordinate-map",
+  },
+  {
     category: "spreadsheet",
     name: "CSV・ExcelをSQLiteに変換",
     slug: "csv-excel-to-sqlite",

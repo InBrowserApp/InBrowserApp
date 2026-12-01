@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-editor",
   },
   {
+    category: "geo",
+    name: "Mappa di coordinate CSV ed Excel",
+    slug: "csv-excel-coordinate-map",
+  },
+  {
     category: "spreadsheet",
     name: "Convertitore da CSV ed Excel a SQLite",
     slug: "csv-excel-to-sqlite",

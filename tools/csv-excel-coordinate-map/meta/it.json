@@ -1,0 +1,4 @@
+{
+  "name": "Mappa di coordinate CSV ed Excel",
+  "description": "Mostra su una mappa latitudine e longitudine da un file CSV o Excel. Scegli le colonne, assegna un’etichetta ai punti e scarica il GeoJSON dal browser."
+}

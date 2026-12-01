@@ -1,0 +1,4 @@
+{
+  "name": "Koordinatkarta för CSV och Excel",
+  "description": "Visa latitud och longitud från en CSV- eller Excel-fil på en karta. Välj kolumner, märk punkterna och ladda ned kartdata som GeoJSON i webbläsaren."
+}

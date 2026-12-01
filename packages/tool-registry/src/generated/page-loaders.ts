@@ -140,6 +140,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/css-box-shadow-generator/page"),
   "css-gradient-generator": () => import("@tool/css-gradient-generator/page"),
   "csv-editor": () => import("@tool/csv-editor/page"),
+  "csv-excel-coordinate-map": () =>
+    import("@tool/csv-excel-coordinate-map/page"),
   "csv-excel-to-sqlite": () => import("@tool/csv-excel-to-sqlite/page"),
   "csv-to-json-converter": () => import("@tool/csv-to-json-converter/page"),
   "csv-to-parquet-converter": () =>

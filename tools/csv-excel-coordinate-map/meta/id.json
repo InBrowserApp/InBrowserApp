@@ -1,0 +1,4 @@
+{
+  "name": "Peta Koordinat CSV & Excel",
+  "description": "Tampilkan lintang dan bujur dari file CSV atau Excel di peta. Pilih kolom koordinat, beri label titik, dan unduh GeoJSON di browser."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Koordinatenkarte für CSV und Excel",
+  "description": "Zeige Breiten- und Längengrade aus einer CSV- oder Excel-Datei auf einer Karte an. Wähle die Spalten, beschrifte Punkte und lade die Daten im Browser als GeoJSON herunter."
+}

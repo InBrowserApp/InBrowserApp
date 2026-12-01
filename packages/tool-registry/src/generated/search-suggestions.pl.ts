@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-editor",
   },
   {
+    category: "geo",
+    name: "Mapa współrzędnych z CSV i Excela",
+    slug: "csv-excel-coordinate-map",
+  },
+  {
     category: "spreadsheet",
     name: "Konwerter plików CSV i Excel do SQLite",
     slug: "csv-excel-to-sqlite",

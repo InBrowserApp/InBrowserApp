@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-editor",
   },
   {
+    category: "geo",
+    name: "Bản đồ tọa độ CSV và Excel",
+    slug: "csv-excel-coordinate-map",
+  },
+  {
     category: "spreadsheet",
     name: "Chuyển đổi CSV và Excel sang SQLite",
     slug: "csv-excel-to-sqlite",
