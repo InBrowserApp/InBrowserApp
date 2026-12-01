@@ -16,6 +16,7 @@
   "readError": "無法讀取檔案。請開啟 UTF-8 檔案或貼上結構描述。",
   "invalidJson": "請修正結構描述中的 JSON 語法後再試一次。",
   "invalidSchema": "請檢查結構描述的關鍵字，並確認所有參照都能在此文件中解析。",
+  "numberPrecision": "結構描述中包含會被四捨五入的數字：{value}。請使用位數較少的數字，或將其表示為字串。",
   "unsupportedDraft": "請使用 JSON Schema Draft 7 或 2020-12 結構描述。",
   "noExample": "找不到符合的範例。請檢查限制條件或再次產生。",
   "failed": "產生程序已停止。請使用較小的結構描述再試一次。"

@@ -16,6 +16,7 @@
   "readError": "Die Datei konnte nicht gelesen werden. Öffne eine UTF-8-Datei oder füge das Schema ein.",
   "invalidJson": "Korrigiere die JSON-Syntax des Schemas und versuche es erneut.",
   "invalidSchema": "Prüfe die Schema-Schlüsselwörter und stelle sicher, dass alle Verweise Ziele im selben Dokument haben.",
+  "numberPrecision": "Die Zahl {value} in diesem Schema würde gerundet. Verwende eine Zahl mit weniger Stellen oder gib sie als Zeichenkette an.",
   "unsupportedDraft": "Verwende ein JSON-Schema nach Draft 7 oder 2020-12.",
   "noExample": "Es wurde kein passendes Beispiel gefunden. Prüfe die Vorgaben oder starte die Generierung erneut.",
   "failed": "Die Generierung wurde abgebrochen. Versuche es erneut mit einem kleineren Schema."

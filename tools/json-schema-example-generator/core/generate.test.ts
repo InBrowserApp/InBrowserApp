@@ -103,3 +103,64 @@ describe("schema examples", () => {
     })
   })
 })
+
+it("rejects numbers that would change when read as JavaScript numbers", () => {
+  expect(generateExample('{"const":9007199254740993,"default":5}', 42)).toEqual(
+    {
+      kind: "numberPrecision",
+      value: "9007199254740993",
+    }
+  )
+  expect(generateExample('{"const":1e400}', 42)).toEqual({
+    kind: "numberPrecision",
+    value: "1e400",
+  })
+  expect(generateExample('{"const":0.10000000000000001}', 42)).toEqual({
+    kind: "numberPrecision",
+    value: "0.10000000000000001",
+  })
+  expect(generateExample('{"const":-1.500E+01}', 42)).toEqual({
+    kind: "success",
+    json: "-15",
+  })
+  expect(generateExample('{"const":1.00e-1000}', 42)).toEqual({
+    kind: "numberPrecision",
+    value: "1.00e-1000",
+  })
+  expect(generateExample('{"const":0.0e7}', 42)).toEqual({
+    kind: "success",
+    json: "0",
+  })
+  expect(fromSchema({ const: "9007199254740993" })).toEqual({
+    kind: "success",
+    json: '"9007199254740993"',
+  })
+})
+
+it("does not certify asynchronous schemas or inherited properties as a match", () => {
+  expect(
+    fromSchema({ type: "integer", default: "not an integer", $async: true })
+  ).toEqual({
+    kind: "invalidSchema",
+  })
+  for (const $schema of [
+    undefined,
+    "http://json-schema.org/draft-07/schema#",
+  ]) {
+    expect(
+      fromSchema({
+        $schema,
+        type: "object",
+        properties: { constructor: { const: "present" } },
+        required: ["constructor"],
+        examples: [{}],
+      })
+    ).toEqual({ kind: "success", json: '{\n  "constructor": "present"\n}' })
+  }
+})
+
+it("does not show an object with a field that Ajv does not check", () => {
+  expect(generateExample('{"const":{"__proto__":"test"}}', 42)).toEqual({
+    kind: "noExample",
+  })
+})

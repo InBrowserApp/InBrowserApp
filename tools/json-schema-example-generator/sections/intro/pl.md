@@ -8,4 +8,4 @@ Generator uwzględnia właściwości i ograniczenia, w tym wymagane pola, warto�
 
 ## Wersje schematu i odwołania
 
-Użyj JSON Schema Draft 7 lub 2020-12. Schemat bez `$schema` jest interpretowany jako 2020-12. Definicje wskazywane przez odwołania umieść w tym samym pliku, jak w przykładzie `"$ref": "#/$defs/user"`. Jeśli narzędzie nie znajdzie pasującego przykładu, sprawdź, czy wszystkie ograniczenia można spełnić jednocześnie.
+Użyj JSON Schema Draft 7 lub 2020-12. Schemat bez `$schema` jest interpretowany jako 2020-12. Aby odwołać się do definicji w tym samym pliku, użyj lokalnego wskaźnika JSON Pointer, jak w przykładzie `"$ref": "#/$defs/user"`. Jeśli nie uda się znaleźć pasującego przykładu, wypróbuj prostszy schemat. Generator może nie znaleźć pasującej wartości nawet dla poprawnego schematu.

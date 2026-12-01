@@ -8,4 +8,4 @@ Araç zorunlu alanlar, `enum` ile belirlenen değerler, dizi öğeleri ve yaygı
 
 ## Şema sürümleri ve başvurular
 
-JSON Schema Draft 7 veya 2020-12 sürümünü kullanın. `$schema` belirtilmemişse şema, 2020-12 olarak yorumlanır. Başvurulan tanımları `"$ref": "#/$defs/user"` örneğindeki gibi aynı dosyada tutun. Araç şemaya uyan bir örnek bulamazsa tüm kısıtların aynı anda karşılanıp karşılanamayacağını kontrol edin.
+JSON Schema Draft 7 veya 2020-12 sürümünü kullanın. `$schema` belirtilmemişse şema 2020-12 olarak yorumlanır. Aynı dosyadaki tanımlara yerel bir JSON Pointer ile başvurun. Örneğin `"$ref": "#/$defs/user"` yazabilirsiniz. Araç uygun bir örnek bulamazsa daha basit bir şema deneyin. Araç geçerli bir şema için de uygun bir değer bulamayabilir.

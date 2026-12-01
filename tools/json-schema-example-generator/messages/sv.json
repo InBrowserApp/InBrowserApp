@@ -16,6 +16,7 @@
   "readError": "Det gick inte att läsa filen. Öppna en UTF-8-fil eller klistra in schemat.",
   "invalidJson": "Rätta JSON-syntaxen i schemat och försök igen.",
   "invalidSchema": "Kontrollera schemats nyckelord och se till att alla referenser pekar på innehåll i samma dokument.",
+  "numberPrecision": "Talet {value} i schemat skulle avrundas. Använd ett tal med färre siffror eller ange värdet som en sträng.",
   "unsupportedDraft": "Använd JSON Schema Draft 7 eller 2020-12.",
   "noExample": "Inget exempel som följer schemat hittades. Kontrollera villkoren eller försök generera igen.",
   "failed": "Genereringen avbröts. Försök igen med ett mindre schema."

@@ -8,4 +8,4 @@ The generator considers properties and constraints such as required fields, enum
 
 ## Drafts and references
 
-Use JSON Schema Draft 7 or 2020-12. A schema without `$schema` is treated as 2020-12. Keep referenced definitions in the same file, for example with `"$ref": "#/$defs/user"`. If the tool cannot find a matching example, check whether the constraints can all be satisfied together.
+Use JSON Schema Draft 7 or 2020-12. A schema without `$schema` is treated as 2020-12. Use a local JSON Pointer to reference definitions in the same file, for example `"$ref": "#/$defs/user"`. If the tool cannot find a matching example, try a simpler schema. A schema can be valid even when the generator cannot find a matching value.

@@ -16,6 +16,7 @@
   "readError": "Nie udało się odczytać pliku. Otwórz plik w UTF-8 lub wklej schemat.",
   "invalidJson": "Popraw składnię JSON w schemacie i spróbuj ponownie.",
   "invalidSchema": "Sprawdź słowa kluczowe schematu i upewnij się, że wszystkie odwołania prowadzą do definicji w tym samym dokumencie.",
+  "numberPrecision": "Liczba {value} w tym schemacie zostałaby zaokrąglona. Użyj liczby o mniejszej liczbie cyfr lub zapisz ją jako ciąg znaków.",
   "unsupportedDraft": "Użyj schematu JSON Schema w wersji Draft 7 lub 2020-12.",
   "noExample": "Nie znaleziono przykładu zgodnego ze schematem. Sprawdź ograniczenia lub ponów generowanie.",
   "failed": "Generowanie zostało przerwane. Spróbuj ponownie z mniejszym schematem."

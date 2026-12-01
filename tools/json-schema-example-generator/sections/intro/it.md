@@ -8,4 +8,4 @@ Il generatore tiene conto delle proprietà e dei vincoli dello schema, come i ca
 
 ## Versioni e riferimenti
 
-Usa JSON Schema Draft 7 o 2020-12. Se lo schema non contiene `$schema`, lo strumento usa la versione 2020-12. Mantieni le definizioni a cui rimandano i riferimenti nello stesso file, come in `"$ref": "#/$defs/user"`. Se lo strumento non trova un esempio conforme, verifica che tutti i vincoli possano essere rispettati insieme.
+Usa JSON Schema Draft 7 o 2020-12. Se lo schema non contiene `$schema`, lo strumento usa la versione 2020-12. Usa un JSON Pointer locale per fare riferimento a definizioni nello stesso file, per esempio `"$ref": "#/$defs/user"`. Se lo strumento non trova un esempio conforme, prova con uno schema più semplice. Uno schema può essere valido anche se il generatore non trova un valore conforme.

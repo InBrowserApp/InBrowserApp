@@ -8,4 +8,4 @@ Der Generator ber체cksichtigt Eigenschaften und Vorgaben wie Pflichtfelder, zul�
 
 ## Entw체rfe und Verweise
 
-Verwende JSON Schema Draft 7 oder 2020-12. Ein Schema ohne `$schema` wird als 2020-12 behandelt. Lege referenzierte Definitionen in derselben Datei ab, wie bei `"$ref": "#/$defs/user"`. Falls das Tool kein passendes Beispiel findet, pr체fe, ob alle Vorgaben gleichzeitig erf체llbar sind.
+Verwende JSON Schema Draft 7 oder 2020-12. Ein Schema ohne `$schema` wird als 2020-12 behandelt. Verweise mit einem lokalen JSON Pointer auf Definitionen in derselben Datei, etwa mit `"$ref": "#/$defs/user"`. Falls das Tool kein passendes Beispiel findet, probiere ein einfacheres Schema. Auch bei einem g체ltigen Schema findet der Generator nicht immer einen passenden Wert.

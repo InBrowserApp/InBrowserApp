@@ -16,6 +16,7 @@
   "readError": "Dosya okunamadı. UTF-8 kodlu bir dosya açın veya şemayı yapıştırın.",
   "invalidJson": "Şemadaki JSON söz dizimini düzeltip yeniden deneyin.",
   "invalidSchema": "Şema anahtar sözcüklerini kontrol edin ve tüm başvuruların bu belge içindeki tanımlara yöneldiğinden emin olun.",
+  "numberPrecision": "Bu şemadaki {value} sayısı yuvarlanır. Daha az basamaklı bir sayı kullanın veya değeri metin olarak yazın.",
   "unsupportedDraft": "JSON Schema Draft 7 veya 2020-12 sürümünü kullanın.",
   "noExample": "Şemaya uyan bir örnek bulunamadı. Kısıtları kontrol edin veya yeniden örnek oluşturmayı deneyin.",
   "failed": "Örnek oluşturma durdu. Daha küçük bir şemayla yeniden deneyin."

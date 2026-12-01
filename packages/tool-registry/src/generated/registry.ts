@@ -36039,7 +36039,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ar: {
         name: "إنشاء مثال JSON من JSON Schema",
         description:
-          "أنشئ مثال JSON من مخطط JSON Schema وتحقّق من مطابقته داخل متصفحك. الصق مخططًا بإصدار Draft 7 أو 2020-12 أو افتحه من ملف، ثم انسخ النتيجة أو نزّلها.",
+          "أنشئ مثال JSON من مخطط JSON Schema وتحقّق من مطابقته داخل متصفحك. الصق مخططًا بإصدار ⁦Draft 7⁩ أو ⁦2020-12⁩ أو افتحه من ملف، ثم انسخ النتيجة أو نزّلها.",
       },
       de: {
         name: "JSON-Beispiel aus einem JSON-Schema generieren",
@@ -36064,7 +36064,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       he: {
         name: "יצירת JSON לדוגמה מתוך JSON Schema",
         description:
-          "צרו JSON לדוגמה מתוך JSON Schema ובדקו שהוא תואם לסכמה בדפדפן. הדביקו סכמה בגרסת Draft 7 או 2020-12 או פתחו אותה מקובץ, ואז העתיקו או הורידו את התוצאה.",
+          "צרו JSON לדוגמה מתוך JSON Schema ובדקו שהוא תואם לסכמה בדפדפן. הדביקו סכמה בגרסת ⁦Draft 7⁩ או ⁦2020-12⁩ או פתחו אותה מקובץ, ואז העתיקו או הורידו את התוצאה.",
       },
       hi: {
         name: "JSON Schema से उदाहरण JSON बनाएँ",
@@ -111772,7 +111772,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ar: {
         name: "إنشاء مثال JSON من JSON Schema",
         description:
-          "أنشئ مثال JSON من مخطط JSON Schema وتحقّق من مطابقته داخل متصفحك. الصق مخططًا بإصدار Draft 7 أو 2020-12 أو افتحه من ملف، ثم انسخ النتيجة أو نزّلها.",
+          "أنشئ مثال JSON من مخطط JSON Schema وتحقّق من مطابقته داخل متصفحك. الصق مخططًا بإصدار ⁦Draft 7⁩ أو ⁦2020-12⁩ أو افتحه من ملف، ثم انسخ النتيجة أو نزّلها.",
       },
       de: {
         name: "JSON-Beispiel aus einem JSON-Schema generieren",
@@ -111797,7 +111797,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       he: {
         name: "יצירת JSON לדוגמה מתוך JSON Schema",
         description:
-          "צרו JSON לדוגמה מתוך JSON Schema ובדקו שהוא תואם לסכמה בדפדפן. הדביקו סכמה בגרסת Draft 7 או 2020-12 או פתחו אותה מקובץ, ואז העתיקו או הורידו את התוצאה.",
+          "צרו JSON לדוגמה מתוך JSON Schema ובדקו שהוא תואם לסכמה בדפדפן. הדביקו סכמה בגרסת ⁦Draft 7⁩ או ⁦2020-12⁩ או פתחו אותה מקובץ, ואז העתיקו או הורידו את התוצאה.",
       },
       hi: {
         name: "JSON Schema से उदाहरण JSON बनाएँ",

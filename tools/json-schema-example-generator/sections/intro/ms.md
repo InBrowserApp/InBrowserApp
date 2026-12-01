@@ -8,4 +8,4 @@ Penjana mengambil kira sifat dan kekangan seperti medan wajib, senarai nilai yan
 
 ## Versi skema dan rujukan
 
-Gunakan JSON Schema Draft 7 atau 2020-12. Jika skema tiada `$schema`, alat ini menggunakan versi 2020-12. Simpan takrif yang dirujuk dalam fail yang sama, misalnya dengan `"$ref": "#/$defs/user"`. Jika alat ini tidak menemui contoh yang sepadan, semak sama ada semua kekangan boleh dipenuhi serentak.
+Gunakan JSON Schema Draft 7 atau 2020-12. Jika skema tiada `$schema`, alat ini menggunakan versi 2020-12. Gunakan JSON Pointer setempat untuk merujuk takrif dalam fail yang sama, misalnya `"$ref": "#/$defs/user"`. Jika alat ini tidak menemui contoh yang sepadan, cuba skema yang lebih ringkas. Skema masih boleh sah walaupun alat ini tidak menemui nilai yang sepadan.

@@ -8,4 +8,4 @@ O gerador considera as propriedades e restrições do esquema, como campos obrig
 
 ## Versões e referências
 
-Use JSON Schema Draft 7 ou 2020-12. A ferramenta usa a versão 2020-12 quando o esquema não tem `$schema`. Mantenha as definições referenciadas no mesmo arquivo, como em `"$ref": "#/$defs/user"`. Se a ferramenta não encontrar um exemplo compatível, confira se todas as restrições podem ser atendidas ao mesmo tempo.
+Use JSON Schema Draft 7 ou 2020-12. A ferramenta usa a versão 2020-12 quando o esquema não tem `$schema`. Use um ponteiro JSON local para referenciar definições do mesmo arquivo, como em `"$ref": "#/$defs/user"`. Se a ferramenta não encontrar um exemplo que atenda ao esquema, tente com um esquema mais simples. Um esquema pode ser válido mesmo quando o gerador não encontra um valor que o satisfaça.

@@ -8,4 +8,4 @@ Generatoren tar hensyn til egenskaper og krav som obligatoriske felt, tillatte v
 
 ## Skjemaversjoner og referanser
 
-Bruk JSON Schema Draft 7 eller 2020-12. Et skjema uten `$schema` tolkes som 2020-12. Legg refererte definisjoner i samme fil, som i `"$ref": "#/$defs/user"`. Hvis verktøyet ikke finner et eksempel som passer, sjekk om alle kravene kan oppfylles samtidig.
+Bruk JSON Schema Draft 7 eller 2020-12. Et skjema uten `$schema` tolkes som 2020-12. Bruk en lokal JSON Pointer for å vise til definisjoner i samme fil, som i `"$ref": "#/$defs/user"`. Prøv et enklere skjema hvis verktøyet ikke finner et passende eksempel. Også med et gyldig skjema kan det hende at generatoren ikke finner en verdi som passer.

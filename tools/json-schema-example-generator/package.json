@@ -12,7 +12,8 @@
     "@workspace/ui": "workspace:*",
     "ajv": "catalog:",
     "ajv-formats": "catalog:",
-    "json-schema-faker": "catalog:"
+    "json-schema-faker": "catalog:",
+    "jsonc-parser": "catalog:"
   },
   "peerDependencies": {
     "astro": "catalog:",

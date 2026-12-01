@@ -8,4 +8,4 @@ Le générateur tient compte des propriétés et des contraintes, notamment des 
 
 ## Versions et références
 
-Utilisez JSON Schema dans sa version Draft 7 ou 2020-12. Si `$schema` est absent, l’outil utilise la version 2020-12. Conservez les définitions référencées dans le même fichier, comme dans `"$ref": "#/$defs/user"`. Si l’outil ne trouve aucun exemple conforme, vérifiez que toutes les contraintes peuvent être satisfaites ensemble.
+Utilisez JSON Schema dans sa version Draft 7 ou 2020-12. En l’absence de `$schema`, l’outil utilise la version 2020-12. Utilisez un pointeur JSON local pour référencer les définitions du même fichier, par exemple `"$ref": "#/$defs/user"`. Si l’outil ne trouve aucun exemple conforme, essayez avec un schéma plus simple. Un schéma peut être valide même si le générateur ne trouve aucune valeur conforme.

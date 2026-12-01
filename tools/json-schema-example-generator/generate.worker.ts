@@ -1,6 +1,7 @@
 import { generateExample } from "./core/generate"
 
-self.onmessage = (event: MessageEvent<{ schema: string; seed: number }>) => {
-  const { schema, seed } = event.data
-  self.postMessage(generateExample(schema, seed))
+self.onmessage = (event: MessageEvent<string>) => {
+  self.postMessage(
+    generateExample(event.data, Math.floor(Math.random() * 2 ** 32))
+  )
 }

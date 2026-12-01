@@ -16,6 +16,7 @@
   "readError": "Không đọc được tệp. Hãy mở tệp UTF-8 hoặc dán schema.",
   "invalidJson": "Hãy sửa cú pháp JSON trong schema rồi thử lại.",
   "invalidSchema": "Hãy kiểm tra các từ khóa của schema và đảm bảo mọi tham chiếu đều trỏ đến định nghĩa trong tài liệu này.",
+  "numberPrecision": "Số {value} trong schema sẽ bị làm tròn. Hãy dùng số có ít chữ số hơn hoặc biểu diễn giá trị này dưới dạng chuỗi.",
   "unsupportedDraft": "Hãy dùng JSON Schema phiên bản Draft 7 hoặc 2020-12.",
   "noExample": "Chưa tìm được mẫu phù hợp. Hãy kiểm tra các ràng buộc hoặc thử tạo lại.",
   "failed": "Quá trình tạo mẫu đã dừng. Hãy thử lại với schema nhỏ hơn."

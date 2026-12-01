@@ -8,4 +8,4 @@ Generator mempertimbangkan properti dan batasan seperti bidang wajib, daftar nil
 
 ## Versi skema dan referensi
 
-Gunakan JSON Schema Draft 7 atau 2020-12. Jika skema tidak memiliki `$schema`, alat ini menggunakan versi 2020-12. Simpan definisi yang dirujuk dalam file yang sama, misalnya dengan `"$ref": "#/$defs/user"`. Jika alat ini tidak menemukan contoh yang sesuai, periksa apakah semua batasan dapat dipenuhi sekaligus.
+Gunakan JSON Schema Draft 7 atau 2020-12. Jika skema tidak memiliki `$schema`, alat ini menggunakan versi 2020-12. Gunakan JSON Pointer lokal untuk merujuk ke definisi dalam file yang sama, misalnya `"$ref": "#/$defs/user"`. Jika alat ini tidak menemukan contoh yang sesuai, coba skema yang lebih sederhana. Skema tetap bisa valid meskipun alat ini tidak menemukan nilai yang sesuai.

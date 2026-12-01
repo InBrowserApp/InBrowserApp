@@ -27,22 +27,18 @@ import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import type { GenerationResult } from "./core/generate"
 import type Messages from "./messages/en.json"
 
-const example = JSON.stringify(
-  {
-    $schema: "https://json-schema.org/draft/2020-12/schema",
-    type: "object",
-    properties: {
-      id: { type: "integer", minimum: 1, maximum: 1000 },
-      email: { type: "string", format: "email" },
-      role: { enum: ["admin", "member"] },
-      active: { type: "boolean", default: true },
-    },
-    required: ["id", "email", "role"],
-    additionalProperties: false,
+const example = `{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer", "minimum": 1, "maximum": 1000 },
+    "email": { "type": "string", "format": "email" },
+    "role": { "enum": ["admin", "member"] },
+    "active": { "type": "boolean", "default": true }
   },
-  null,
-  2
-)
+  "required": ["id", "email", "role"],
+  "additionalProperties": false
+}`
 
 type GenerationState = GenerationResult | { kind: "working" | "failed" }
 
@@ -89,20 +85,20 @@ function ExampleGenerator({ messages: m }: { messages: typeof Messages }) {
     worker.onmessage = (event: MessageEvent<GenerationResult>) =>
       complete(event.data)
     worker.onerror = () => complete({ kind: "failed" })
-    worker.postMessage({
-      schema: source,
-      seed: Math.floor(Math.random() * 2 ** 32),
-    })
+    worker.postMessage(source)
   }
 
   const hasInput = !!(source || filename)
   const ActionIcon = hasInput ? Eraser : Sparkles
   const working = generation?.kind === "working"
   const result = generation?.kind === "success" ? generation.json : ""
-  const error =
+  let error =
     generation && generation.kind !== "success" && generation.kind !== "working"
       ? m[generation.kind]
       : ""
+  if (generation?.kind === "numberPrecision") {
+    error = error.replace("{value}", generation.value)
+  }
   const detail = generation && "detail" in generation ? generation.detail : ""
   const outputName =
     (filename.replace(/\.[^.]+$/, "") || "schema") + ".example.json"
@@ -185,7 +181,7 @@ function ExampleGenerator({ messages: m }: { messages: typeof Messages }) {
           <Button
             type="button"
             className="justify-self-start"
-            disabled={!hasInput}
+            disabled={!source.trim()}
             aria-disabled={working}
             onClick={generate}
           >

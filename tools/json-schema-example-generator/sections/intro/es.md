@@ -8,4 +8,4 @@ El generador tiene en cuenta las propiedades y las restricciones del esquema, co
 
 ## Versiones y referencias
 
-Usa JSON Schema Draft 7 o 2020-12. Si el esquema no contiene `$schema`, se interpreta como 2020-12. Mantén las definiciones referenciadas en el mismo archivo, como en `"$ref": "#/$defs/user"`. Si la herramienta no encuentra un ejemplo válido, comprueba que todas las restricciones se puedan cumplir a la vez.
+Usa JSON Schema Draft 7 o 2020-12. Si el esquema no contiene `$schema`, se interpreta como 2020-12. Usa un puntero JSON local para referirte a definiciones del mismo archivo, como en `"$ref": "#/$defs/user"`. Si la herramienta no encuentra un ejemplo que cumpla el esquema, prueba con uno más sencillo. El esquema puede ser válido aunque el generador no encuentre un valor que lo cumpla.

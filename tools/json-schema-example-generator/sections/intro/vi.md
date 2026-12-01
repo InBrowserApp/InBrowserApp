@@ -8,4 +8,4 @@ Công cụ xét các thuộc tính và ràng buộc như trường bắt buộc,
 
 ## Phiên bản schema và tham chiếu
 
-Dùng JSON Schema Draft 7 hoặc 2020-12. Nếu không có `$schema`, công cụ dùng phiên bản 2020-12. Hãy giữ các định nghĩa được tham chiếu trong cùng một tệp, chẳng hạn với `"$ref": "#/$defs/user"`. Nếu công cụ không tìm được mẫu phù hợp, hãy kiểm tra xem tất cả ràng buộc có thể được đáp ứng cùng lúc hay không.
+Dùng JSON Schema Draft 7 hoặc 2020-12. Nếu không có `$schema`, công cụ dùng phiên bản 2020-12. Dùng JSON Pointer cục bộ để tham chiếu đến định nghĩa trong cùng một tệp, chẳng hạn `"$ref": "#/$defs/user"`. Nếu công cụ không tìm được mẫu phù hợp, hãy thử một schema đơn giản hơn. Schema vẫn có thể hợp lệ dù công cụ không tìm được giá trị phù hợp.

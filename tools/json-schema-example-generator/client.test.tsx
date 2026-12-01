@@ -7,7 +7,7 @@ import m from "./messages/en.json"
 
 class TestWorker {
   static latest: TestWorker
-  request!: { schema: string; seed: number }
+  request!: string
   onmessage!: (event: MessageEvent<GenerationResult>) => void
   onerror!: () => void
   terminate = vi.fn()
@@ -21,7 +21,7 @@ class TestWorker {
     act(() =>
       this.onmessage(
         new MessageEvent("message", {
-          data: generateExample(this.request.schema, this.request.seed),
+          data: generateExample(this.request, 42),
         })
       )
     )
@@ -121,4 +121,15 @@ it("opens a schema file for editing and keeps it after a failed replacement", as
   open(new File([new Uint8Array([0xff])], "bad.json"))
   expect((await screen.findByRole("alert")).textContent).toBe(m.readError)
   expect(JSON.parse(output().value)).toEqual([1, 2])
+})
+
+it("skips whitespace input and shows a precise message for rounded numbers", () => {
+  const { button, enter, run } = setup()
+  enter("  ")
+  expect(button(m.generate).disabled).toBe(true)
+  enter('{"const":9007199254740993}')
+  run().finish()
+  expect(screen.getByRole("alert").textContent).toBe(
+    m.numberPrecision.replace("{value}", "9007199254740993")
+  )
 })

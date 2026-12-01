@@ -16,6 +16,7 @@
   "readError": "Het bestand kon niet worden gelezen. Open een UTF-8-bestand of plak het schema.",
   "invalidJson": "Corrigeer de JSON-syntaxis van het schema en probeer het opnieuw.",
   "invalidSchema": "Controleer de trefwoorden van het schema en zorg dat alle verwijzingen binnen dit document kunnen worden gevolgd.",
+  "numberPrecision": "Het getal {value} zou bij het inlezen van het schema worden afgerond. Gebruik een getal met minder cijfers of geef het op als tekenreeks.",
   "unsupportedDraft": "Gebruik JSON Schema Draft 7 of 2020-12.",
   "noExample": "Er is geen passend voorbeeld gevonden. Controleer de voorwaarden of probeer opnieuw een voorbeeld te genereren.",
   "failed": "Het genereren is gestopt. Probeer het opnieuw met een kleiner schema."

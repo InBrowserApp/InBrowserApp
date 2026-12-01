@@ -8,4 +8,4 @@ De generator houdt rekening met eigenschappen en voorwaarden, zoals verplichte v
 
 ## Versies en verwijzingen
 
-Gebruik JSON Schema Draft 7 of 2020-12. Als het schema geen `$schema` bevat, gebruikt de tool versie 2020-12. Houd definities waarnaar je verwijst in hetzelfde bestand, bijvoorbeeld met `"$ref": "#/$defs/user"`. Als de tool geen passend voorbeeld vindt, controleer dan of aan alle voorwaarden tegelijk kan worden voldaan.
+Gebruik JSON Schema Draft 7 of 2020-12. Als het schema geen `$schema` bevat, gebruikt de tool versie 2020-12. Gebruik een lokale JSON Pointer om naar definities in hetzelfde bestand te verwijzen, bijvoorbeeld met `"$ref": "#/$defs/user"`. Probeer een eenvoudiger schema als de tool geen passend voorbeeld vindt. Een schema kan geldig zijn, ook als de generator geen waarde vindt die aan het schema voldoet.

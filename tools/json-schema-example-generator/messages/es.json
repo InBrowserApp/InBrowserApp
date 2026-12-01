@@ -16,6 +16,7 @@
   "readError": "No se pudo leer el archivo. Abre un archivo UTF-8 o pega el esquema.",
   "invalidJson": "Corrige la sintaxis JSON del esquema y vuelve a intentarlo.",
   "invalidSchema": "Revisa las palabras clave del esquema y comprueba que todas las referencias apunten a definiciones de este documento.",
+  "numberPrecision": "El número {value} se redondearía al leer el esquema. Usa un número con menos dígitos o escríbelo como texto.",
   "unsupportedDraft": "Usa un esquema JSON Schema Draft 7 o 2020-12.",
   "noExample": "No se encontró un ejemplo válido. Revisa las restricciones o vuelve a generar el ejemplo.",
   "failed": "Se detuvo la generación. Vuelve a intentarlo con un esquema más pequeño."
