@@ -135,13 +135,16 @@ test("omits shapes controlled by unsupported stylesheet geometry instead of emit
     svg(`
       <style>
         @font-face { font-family: unused; }
-        .paint { fill: red; }
+        .paint { fill: red; transform: none; }
+        .absent { d: none; }
         .hidden { display: none; }
         @media screen { .moved { transform: translateX(20px); } }
       </style>
       <g style="transform: translateX(25px)"><rect x="40" width="10" height="10" /></g>
       <rect class="hidden" x="70" width="10" height="10" />
       <rect class="moved" x="50" width="10" height="10" />
+      <path class="absent" d="M25 25H90" />
+      <rect style="translate: 30px 0" x="45" width="10" height="10" />
       <rect class="paint" width="10" height="10" />
     `)
   )!
@@ -159,7 +162,7 @@ test("caps rounded corners at the rectangle edges", () => {
     svg(
       `
         <rect width="20" height="10" rx="30" ry="30" />
-        <rect y="20" width="20" height="10" ry="100%" />
+        <rect y="20" width="20" height="10" ry="10%" />
         <rect y="40" width="20" height="10" rx="2mm" ry="0" />
         <rect y="60" width="20" height="10" rx="-1" />
       `,

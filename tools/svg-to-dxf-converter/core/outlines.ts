@@ -32,8 +32,6 @@ const requiredSizes = new Map([
 const xAttributes = ["x", "x1", "x2", "cx", "rx", "width"]
 const yAttributes = ["y", "y1", "y2", "cy", "ry", "height"]
 const radialAttributes = ["r"]
-const rectXAttributes = xAttributes.filter((key) => key !== "rx")
-const rectYAttributes = yAttributes.filter((key) => key !== "ry")
 
 function convertPercentages(node: SVGElement, keys: string[], span: number) {
   for (const key of keys) {
@@ -90,16 +88,8 @@ function prepareOutlines(root: SVGSVGElement, spanX: number, spanY: number) {
         node.remove()
         return
       }
-      convertPercentages(
-        node,
-        kind === "rect" ? rectXAttributes : xAttributes,
-        spanX
-      )
-      convertPercentages(
-        node,
-        kind === "rect" ? rectYAttributes : yAttributes,
-        spanY
-      )
+      convertPercentages(node, xAttributes, spanX)
+      convertPercentages(node, yAttributes, spanY)
       convertPercentages(node, radialAttributes, radialSpan)
       if (
         requiredSizes

@@ -8,6 +8,9 @@ const geometryProperties = [
   "rx",
   "ry",
   "transform",
+  "translate",
+  "rotate",
+  "scale",
   "transform-origin",
   "transform-box",
 ]
@@ -26,7 +29,7 @@ function hasGeometry(
 ) {
   return properties.some((name) => {
     const value = style.getPropertyValue(name)
-    return value && value !== "none"
+    return value && (value !== "none" || name === "d")
   })
 }
 

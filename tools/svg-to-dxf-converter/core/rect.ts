@@ -7,22 +7,21 @@ const pixelsPerUnit = new Map([
   ["pc", 16],
 ])
 
-function length(value: string, span: number) {
-  const scale = value.endsWith("%")
-    ? span / 100
-    : (pixelsPerUnit.get(value.match(/[a-z]+$/i)?.[0].toLowerCase() ?? "") ?? 1)
+function length(value: string) {
+  const scale =
+    pixelsPerUnit.get(value.match(/[a-z]+$/i)?.[0].toLowerCase() ?? "") ?? 1
   return Number.parseFloat(value) * scale
 }
 
 export function clampRect(node: SVGElement) {
-  const width = length(node.getAttribute("width")!, 0)
-  const height = length(node.getAttribute("height")!, 0)
-  const readRadius = (key: string, span: number) => {
-    const value = length(node.getAttribute(key)?.trim() ?? "", span)
+  const width = length(node.getAttribute("width")!)
+  const height = length(node.getAttribute("height")!)
+  const readRadius = (key: string) => {
+    const value = length(node.getAttribute(key)?.trim() ?? "")
     return value >= 0 ? value : undefined
   }
-  const rx = readRadius("rx", width)
-  const ry = readRadius("ry", height)
+  const rx = readRadius("rx")
+  const ry = readRadius("ry")
   const x = rx ?? ry ?? 0
   const y = ry ?? rx ?? 0
   node.setAttribute("rx", String(y ? Math.min(x, width / 2) : 0))
