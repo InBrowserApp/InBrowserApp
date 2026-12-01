@@ -25,6 +25,10 @@ const selectClass =
 
 const fields = ["amount", "annualRate", "term"] as const
 type Field = (typeof fields)[number]
+type LoanDraft = Record<Field, string> & {
+  unit: "years" | "months"
+  method: LoanMethod
+}
 
 function numericInput(value: string, lang: string) {
   const parsed = parseNumber(value, lang)
@@ -47,39 +51,40 @@ function LoanAmortizationCalculator({
   // Decimal strings preserve cents without a conversion to binary floating point.
   const localizedDecimal = money.format as (value: string | number) => string
   const formatMoney = (amount: Decimal) => localizedDecimal(amount.toFixed(2))
-  const [inputs, setInputs] = useState({
+  const [draft, setDraft] = useState<LoanDraft>({
     amount: integer.format(12_000),
     annualRate: integer.format(12),
     term: integer.format(1),
+    unit: "years",
+    method: "fixedPayment",
   })
-  const [unit, setUnit] = useState<"years" | "months">("years")
-  const [method, setMethod] = useState<LoanMethod>("fixedPayment")
   const [page, setPage] = useState(0)
 
-  const amount = numericInput(inputs.amount, lang)
-  const annualRate = numericInput(inputs.annualRate, lang)
-  const months = numericInput(inputs.term, lang) * (unit === "years" ? 12 : 1)
+  const amount = numericInput(draft.amount, lang)
+  const annualRate = numericInput(draft.annualRate, lang)
+  const months =
+    numericInput(draft.term, lang) * (draft.unit === "years" ? 12 : 1)
   const validAmount = amount >= MIN_AMOUNT && amount <= MAX_AMOUNT
   const validRate = annualRate >= 0 && annualRate <= MAX_ANNUAL_RATE
   const validTerm =
     Number.isInteger(months) && months >= 1 && months <= MAX_MONTHS
   const result =
     validAmount && validRate && validTerm
-      ? amortizeLoan({ amount, annualRate, months, method })
+      ? amortizeLoan({ amount, annualRate, months, method: draft.method })
       : null
   const errors: Record<Field, string | undefined> = {
     amount:
-      inputs.amount.trim() && !validAmount
+      draft.amount.trim() && !validAmount
         ? messages.amountError
             .replace("{min}", money.format(MIN_AMOUNT))
             .replace("{max}", money.format(MAX_AMOUNT))
         : undefined,
     annualRate:
-      inputs.annualRate.trim() && !validRate
+      draft.annualRate.trim() && !validRate
         ? messages.rateError.replace("{max}", integer.format(MAX_ANNUAL_RATE))
         : undefined,
     term:
-      inputs.term.trim() && !validTerm
+      draft.term.trim() && !validTerm
         ? messages.termError.replace("{max}", integer.format(MAX_MONTHS))
         : undefined,
   }
@@ -89,6 +94,11 @@ function LoanAmortizationCalculator({
     { label: messages.totalInterest, value: result.totalInterest },
     { label: messages.totalPaid, value: result.totalPaid },
   ]
+
+  function updateLoan(change: Partial<LoanDraft>) {
+    setDraft((previous) => ({ ...previous, ...change }))
+    setPage(0)
+  }
 
   return (
     <div className="grid gap-5">
@@ -116,30 +126,26 @@ function LoanAmortizationCalculator({
                       className="h-11"
                       dir="ltr"
                       inputMode="decimal"
-                      value={inputs[field]}
+                      value={draft[field]}
                       aria-invalid={error ? true : undefined}
                       aria-describedby={error ? fieldId + "-error" : undefined}
-                      onChange={(event) => {
-                        setInputs({
-                          ...inputs,
-                          [field]: event.currentTarget.value,
-                        })
-                        setPage(0)
-                      }}
+                      onChange={(event) =>
+                        updateLoan({ [field]: event.currentTarget.value })
+                      }
                     />
                     {field === "term" && (
                       <select
                         className={selectClass}
                         aria-label={messages.termUnit}
-                        value={unit}
-                        onChange={(event) => {
-                          setUnit(
-                            event.currentTarget.value === "years"
-                              ? "years"
-                              : "months"
-                          )
-                          setPage(0)
-                        }}
+                        value={draft.unit}
+                        onChange={(event) =>
+                          updateLoan({
+                            unit:
+                              event.currentTarget.value === "years"
+                                ? "years"
+                                : "months",
+                          })
+                        }
                       >
                         <option value="years">{messages.years}</option>
                         <option value="months">{messages.months}</option>
@@ -171,11 +177,8 @@ function LoanAmortizationCalculator({
                       type="radio"
                       name={id + "-method"}
                       className="size-4 shrink-0 accent-foreground"
-                      checked={method === type}
-                      onChange={() => {
-                        setMethod(type)
-                        setPage(0)
-                      }}
+                      checked={draft.method === type}
+                      onChange={() => updateLoan({ method: type })}
                     />
                     {messages[type]}
                   </label>

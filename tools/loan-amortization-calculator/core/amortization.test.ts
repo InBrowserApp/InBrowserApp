@@ -80,3 +80,31 @@ test("rounds half a cent of interest up and never produces a negative balance", 
   expect(tiny.payments[0]!.payment.toFixed(2)).toBe("0.01")
   expect(tiny.payments[0]!.balance.toFixed(2)).toBe("0.00")
 })
+
+test("keeps payments even when a tiny annual rate rounds all interest to zero", () => {
+  const result = amortizeLoan({
+    amount: 12_000,
+    annualRate: 1e-35,
+    months: 12,
+    method: "fixedPayment",
+  })
+  expect(result.totalInterest.toFixed(2)).toBe("0.00")
+  expect(result.payments.map((row) => row.payment.toFixed(2))).toEqual(
+    Array(12).fill("1000.00")
+  )
+})
+
+test("rounds the exact half-cent annuity tie up", () => {
+  const result = amortizeLoan({
+    amount: 1_602,
+    annualRate: 3,
+    months: 2,
+    method: "fixedPayment",
+  })
+  expect(result.payments.map((row) => row.payment.toFixed(2))).toEqual([
+    "804.01",
+    "804.01",
+  ])
+  expect(result.payments[0]!.principal.toFixed(2)).toBe("800.00")
+  expect(result.totalInterest.toFixed(2)).toBe("6.02")
+})
