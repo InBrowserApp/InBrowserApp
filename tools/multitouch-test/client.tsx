@@ -18,6 +18,17 @@ function relativePosition(event: PointerEvent<HTMLDivElement>) {
   }
 }
 
+function releaseTouches(
+  area: HTMLDivElement | null,
+  session: ReturnType<typeof createSession>
+) {
+  for (const pointerId of session.touches.keys()) {
+    if (area?.hasPointerCapture(pointerId))
+      area.releasePointerCapture(pointerId)
+  }
+  session.touches.clear()
+}
+
 export default function MultitouchTest({
   lang,
   messages,
@@ -54,7 +65,7 @@ export default function MultitouchTest({
     setReported(navigator.maxTouchPoints ?? null)
     function clearActive() {
       if (session.current.touches.size === 0) return
-      session.current.touches.clear()
+      releaseTouches(pad.current, session.current)
       publish()
     }
     function onVisibilityChange() {
@@ -78,13 +89,8 @@ export default function MultitouchTest({
   }
 
   function reset() {
-    const previous = session.current
-    session.current = createSession()
-    const area = pad.current
-    for (const pointerId of previous.touches.keys()) {
-      if (area?.hasPointerCapture(pointerId))
-        area.releasePointerCapture(pointerId)
-    }
+    releaseTouches(pad.current, session.current)
+    session.current.peak = 0
     publish()
   }
 
@@ -93,10 +99,13 @@ export default function MultitouchTest({
       <div className="flex min-w-0 items-center justify-between gap-3 px-4 py-3 sm:px-6">
         <dl
           aria-live="polite"
-          className="grid min-w-0 flex-1 grid-cols-2 gap-x-3 sm:max-w-100 sm:gap-6"
+          className="grid min-w-0 flex-1 grid-cols-2 gap-x-3 gap-y-1 sm:max-w-100 sm:gap-x-6"
         >
           {(["active", "peak"] as const).map((key) => (
-            <div key={key} className="grid min-w-0 gap-1">
+            <div
+              key={key}
+              className="row-span-2 grid min-w-0 grid-rows-subgrid"
+            >
               <dt className="text-sm [overflow-wrap:anywhere] text-muted-foreground">
                 {messages[key]}
               </dt>
@@ -126,17 +135,17 @@ export default function MultitouchTest({
         aria-label={messages.area}
         className="relative isolate grid h-[clamp(16rem,45dvh,24rem)] touch-none place-items-center overflow-hidden border-y bg-muted/55 bg-[radial-gradient(var(--border)_1px,transparent_1px)] bg-[size:18px_18px] select-none"
         onPointerDown={(event) => {
-          if (event.pointerType !== "touch") return
           if (
-            startTouch(
+            event.pointerType !== "touch" ||
+            !startTouch(
               session.current,
               event.pointerId,
               relativePosition(event)
             )
-          ) {
-            event.currentTarget.setPointerCapture(event.pointerId)
-            publish()
-          }
+          )
+            return
+          event.currentTarget.setPointerCapture(event.pointerId)
+          publish()
         }}
         onPointerMove={(event) => {
           if (
@@ -159,7 +168,9 @@ export default function MultitouchTest({
         {counts.active === 0 && (
           <p className="pointer-events-none grid place-items-center gap-2 px-4 text-center text-sm font-medium text-muted-foreground sm:text-base">
             <Hand aria-hidden="true" className="size-7" />
-            {reported === 0 ? messages.tryTouchscreen : messages.hint}
+            {reported === 0 && counts.peak === 0
+              ? messages.tryTouchscreen
+              : messages.hint}
           </p>
         )}
       </div>
