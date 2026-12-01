@@ -10,12 +10,7 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "@types/geojson": "catalog:",
-    "@workspace/geospatial": "workspace:*",
-    "shpjs": "catalog:",
-    "@types/shpjs": "catalog:",
-    "fflate": "catalog:",
-    "proj4": "catalog:"
+    "@workspace/geospatial": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",
@@ -24,6 +19,7 @@
   },
   "devDependencies": {
     "@testing-library/react": "catalog:",
-    "vitest": "catalog:"
+    "vitest": "catalog:",
+    "fflate": "catalog:"
   }
 }

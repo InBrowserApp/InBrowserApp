@@ -14,6 +14,10 @@ type Labels = {
   privacy?: string
 }
 
+type FileSelection =
+  | { onFile: (file: File) => void; onFiles?: never }
+  | { onFile?: never; onFiles: (files: File[]) => void }
+
 export function FileDropPicker({
   name,
   accept,
@@ -22,6 +26,7 @@ export function FileDropPicker({
   labels,
   example,
   onFile,
+  onFiles,
 }: {
   name: string
   accept: string
@@ -29,10 +34,15 @@ export function FileDropPicker({
   icon?: typeof File
   labels: Labels
   example?: { label: string; onClick: () => void }
-  onFile: (file: File) => void
-}) {
+} & FileSelection) {
   const input = useRef<HTMLInputElement>(null)
   const [dragging, setDragging] = useState(false)
+  function pick(files: FileList | null) {
+    if (!files?.length) return
+    if (onFiles) onFiles(Array.from(files))
+    else onFile(files[0]!)
+  }
+
   return (
     <ToolPanelCard>
       <ToolPanelCardContent className="gap-3">
@@ -56,18 +66,17 @@ export function FileDropPicker({
           onDrop={(event) => {
             event.preventDefault()
             setDragging(false)
-            const file = event.dataTransfer.files[0]
-            if (file) onFile(file)
+            pick(event.dataTransfer.files)
           }}
         >
           <input
             ref={input}
             type="file"
             accept={accept}
+            multiple={Boolean(onFiles)}
             className="hidden"
             onChange={(event) => {
-              const file = event.currentTarget.files?.[0]
-              if (file) onFile(file)
+              pick(event.currentTarget.files)
               event.currentTarget.value = ""
             }}
           />

@@ -1,0 +1,4 @@
+{
+  "name": "Penukar Shapefile & GeoJSON",
+  "description": "Tukar ZIP Esri Shapefile atau fail komponennya kepada GeoJSON, atau tukar GeoJSON kepada ZIP Shapefile. Pratonton geometri dan muat turun hasil dalam pelayar."
+}

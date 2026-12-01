@@ -56075,6 +56075,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "shapefile-geojson-converter",
+    category: "geo",
+    secondaryCategories: ["json"],
+    icon: "arrow-left-right",
+    tags: [
+      "shapefile",
+      "shp",
+      "geojson",
+      "converter",
+      "gis",
+      "esri",
+      "zip",
+      "dbf",
+      "wgs84",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل Shapefile وGeoJSON",
+        description:
+          "حوّل أرشيف Esri Shapefile بصيغة ZIP أو مجموعة ملفاته المتطابقة إلى GeoJSON، أو حوّل GeoJSON إلى Shapefile بصيغة ZIP. عاين الأشكال الهندسية ونزّل النتيجة في متصفحك.",
+      },
+      de: {
+        name: "Konverter für Shapefile und GeoJSON",
+        description:
+          "Wandle ein Esri-Shapefile als ZIP oder mit den zugehörigen Dateien in GeoJSON um. Erstelle aus GeoJSON ein Shapefile-ZIP, prüfe die Geometrien und lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "Shapefile & GeoJSON Converter",
+        description:
+          "Convert an Esri Shapefile ZIP or matching files to GeoJSON, or turn GeoJSON into a Shapefile ZIP. Preview the geometry and download the result in your browser.",
+      },
+      es: {
+        name: "Conversor de Shapefile y GeoJSON",
+        description:
+          "Convierte un Shapefile de Esri en ZIP o sus archivos asociados a GeoJSON, o convierte GeoJSON a un Shapefile en ZIP. Previsualiza la geometría y descarga el resultado en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur Shapefile et GeoJSON",
+        description:
+          "Convertissez un Shapefile Esri en ZIP ou ses fichiers associés en GeoJSON, ou créez un Shapefile ZIP à partir de GeoJSON. Prévisualisez la géométrie et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר Shapefile ו־GeoJSON",
+        description:
+          "המירו ארכיון ZIP של Esri Shapefile או את הקבצים התואמים שלו ל־GeoJSON, או המירו GeoJSON לארכיון ZIP של Shapefile. בדקו את הגאומטריה בתצוגה מקדימה והורידו את התוצאה מהדפדפן.",
+      },
+      hi: {
+        name: "Shapefile और GeoJSON कन्वर्टर",
+        description:
+          "Esri Shapefile ZIP या उससे जुड़ी फ़ाइलों को GeoJSON में बदलें, या GeoJSON से Shapefile ZIP बनाएँ। आकृतियों का प्रीव्यू देखें और ब्राउज़र से नतीजा डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Shapefile & GeoJSON",
+        description:
+          "Konversi ZIP Esri Shapefile atau file komponennya ke GeoJSON, atau ubah GeoJSON menjadi ZIP Shapefile. Pratinjau geometri dan unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Convertitore Shapefile e GeoJSON",
+        description:
+          "Converti uno Shapefile Esri in ZIP o i file associati in GeoJSON, oppure crea uno Shapefile ZIP da GeoJSON. Visualizza l’anteprima della geometria e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "シェープファイルとGeoJSONの相互変換",
+        description:
+          "EsriシェープファイルのZIPまたは関連ファイルをGeoJSONに、GeoJSONをシェープファイルのZIPに変換します。ブラウザでジオメトリを確認し、結果をダウンロードできます。",
+      },
+      ko: {
+        name: "Shapefile과 GeoJSON 변환",
+        description:
+          "Esri Shapefile ZIP 또는 관련 파일을 GeoJSON으로 변환하거나 GeoJSON을 Shapefile ZIP으로 변환합니다. 브라우저에서 도형을 미리 보고 결과를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar Shapefile & GeoJSON",
+        description:
+          "Tukar ZIP Esri Shapefile atau fail komponennya kepada GeoJSON, atau tukar GeoJSON kepada ZIP Shapefile. Pratonton geometri dan muat turun hasil dalam pelayar.",
+      },
+      nl: {
+        name: "Shapefile- en GeoJSON-converter",
+        description:
+          "Zet een Esri Shapefile als ZIP of als losse bestanden om naar GeoJSON. Maak ook een Shapefile-ZIP van GeoJSON, bekijk de geometrie en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Konvertering mellom Shapefile og GeoJSON",
+        description:
+          "Konverter en Esri Shapefile i et ZIP-arkiv eller de tilhørende filene til GeoJSON. Lag også en Shapefile i ZIP-format fra GeoJSON, forhåndsvis geometrien og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter Shapefile i GeoJSON",
+        description:
+          "Przekonwertuj archiwum ZIP Esri Shapefile lub odpowiadające sobie pliki na GeoJSON albo utwórz archiwum Shapefile ZIP z pliku GeoJSON. Sprawdź geometrię i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de Shapefile e GeoJSON",
+        description:
+          "Converta um Shapefile da Esri em ZIP ou seus arquivos associados para GeoJSON, ou gere um Shapefile ZIP a partir de GeoJSON. Confira a geometria e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Конвертер Shapefile и GeoJSON",
+        description:
+          "Преобразуйте ZIP-архив Esri Shapefile или комплект файлов в GeoJSON, а GeoJSON — в ZIP-архив Shapefile. Просмотрите геометрию на карте и скачайте результат в браузере.",
+      },
+      sv: {
+        name: "Konverterare för Shapefile och GeoJSON",
+        description:
+          "Konvertera en Esri Shapefile i ett ZIP-arkiv eller dess tillhörande filer till GeoJSON. Skapa även en Shapefile i ZIP-format från GeoJSON, förhandsvisa geometrin och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "แปลง Shapefile และ GeoJSON",
+        description:
+          "แปลงไฟล์ ZIP ของ Esri Shapefile หรือไฟล์ส่วนประกอบเป็น GeoJSON หรือแปลง GeoJSON เป็น ZIP ของ Shapefile ดูตัวอย่างรูปทรงและดาวน์โหลดผลลัพธ์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Shapefile ve GeoJSON Dönüştürücü",
+        description:
+          "Esri Shapefile ZIP arşivini veya eşleşen bileşenleri GeoJSON'a dönüştürün ya da GeoJSON'dan Shapefile ZIP oluşturun. Geometriyi önizleyin ve sonucu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi Shapefile và GeoJSON",
+        description:
+          "Chuyển ZIP Esri Shapefile hoặc các tệp đi kèm sang GeoJSON, hay chuyển GeoJSON thành ZIP Shapefile. Xem trước hình học và tải kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Shapefile 与 GeoJSON 互转",
+        description:
+          "将 Esri Shapefile ZIP 或配套文件转换为 GeoJSON，也可将 GeoJSON 转换为 Shapefile ZIP。在浏览器中预览几何并下载结果。",
+      },
+      "zh-TW": {
+        name: "Shapefile 與 GeoJSON 互轉",
+        description:
+          "將 Esri Shapefile ZIP 或配套檔案轉換為 GeoJSON，也可將 GeoJSON 轉換為 Shapefile ZIP。在瀏覽器中預覽幾何並下載結果。",
+      },
+    },
+    relatedGroups: ["geospatial-conversion"],
+    relatedTools: ["shapefile-viewer", "geojson-viewer", "geojson-validator"],
+  },
+  {
     slug: "shapefile-viewer",
     category: "geo",
     icon: "layers",
@@ -125188,6 +125324,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "sha3-512-hash-text-or-file",
       "sha3-384-hash-text-or-file",
     ],
+  },
+  "shapefile-geojson-converter": {
+    slug: "shapefile-geojson-converter",
+    category: "geo",
+    secondaryCategories: ["json"],
+    icon: "arrow-left-right",
+    tags: [
+      "shapefile",
+      "shp",
+      "geojson",
+      "converter",
+      "gis",
+      "esri",
+      "zip",
+      "dbf",
+      "wgs84",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل Shapefile وGeoJSON",
+        description:
+          "حوّل أرشيف Esri Shapefile بصيغة ZIP أو مجموعة ملفاته المتطابقة إلى GeoJSON، أو حوّل GeoJSON إلى Shapefile بصيغة ZIP. عاين الأشكال الهندسية ونزّل النتيجة في متصفحك.",
+      },
+      de: {
+        name: "Konverter für Shapefile und GeoJSON",
+        description:
+          "Wandle ein Esri-Shapefile als ZIP oder mit den zugehörigen Dateien in GeoJSON um. Erstelle aus GeoJSON ein Shapefile-ZIP, prüfe die Geometrien und lade das Ergebnis im Browser herunter.",
+      },
+      en: {
+        name: "Shapefile & GeoJSON Converter",
+        description:
+          "Convert an Esri Shapefile ZIP or matching files to GeoJSON, or turn GeoJSON into a Shapefile ZIP. Preview the geometry and download the result in your browser.",
+      },
+      es: {
+        name: "Conversor de Shapefile y GeoJSON",
+        description:
+          "Convierte un Shapefile de Esri en ZIP o sus archivos asociados a GeoJSON, o convierte GeoJSON a un Shapefile en ZIP. Previsualiza la geometría y descarga el resultado en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur Shapefile et GeoJSON",
+        description:
+          "Convertissez un Shapefile Esri en ZIP ou ses fichiers associés en GeoJSON, ou créez un Shapefile ZIP à partir de GeoJSON. Prévisualisez la géométrie et téléchargez le résultat dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר Shapefile ו־GeoJSON",
+        description:
+          "המירו ארכיון ZIP של Esri Shapefile או את הקבצים התואמים שלו ל־GeoJSON, או המירו GeoJSON לארכיון ZIP של Shapefile. בדקו את הגאומטריה בתצוגה מקדימה והורידו את התוצאה מהדפדפן.",
+      },
+      hi: {
+        name: "Shapefile और GeoJSON कन्वर्टर",
+        description:
+          "Esri Shapefile ZIP या उससे जुड़ी फ़ाइलों को GeoJSON में बदलें, या GeoJSON से Shapefile ZIP बनाएँ। आकृतियों का प्रीव्यू देखें और ब्राउज़र से नतीजा डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Shapefile & GeoJSON",
+        description:
+          "Konversi ZIP Esri Shapefile atau file komponennya ke GeoJSON, atau ubah GeoJSON menjadi ZIP Shapefile. Pratinjau geometri dan unduh hasilnya di browser.",
+      },
+      it: {
+        name: "Convertitore Shapefile e GeoJSON",
+        description:
+          "Converti uno Shapefile Esri in ZIP o i file associati in GeoJSON, oppure crea uno Shapefile ZIP da GeoJSON. Visualizza l’anteprima della geometria e scarica il risultato nel browser.",
+      },
+      ja: {
+        name: "シェープファイルとGeoJSONの相互変換",
+        description:
+          "EsriシェープファイルのZIPまたは関連ファイルをGeoJSONに、GeoJSONをシェープファイルのZIPに変換します。ブラウザでジオメトリを確認し、結果をダウンロードできます。",
+      },
+      ko: {
+        name: "Shapefile과 GeoJSON 변환",
+        description:
+          "Esri Shapefile ZIP 또는 관련 파일을 GeoJSON으로 변환하거나 GeoJSON을 Shapefile ZIP으로 변환합니다. 브라우저에서 도형을 미리 보고 결과를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar Shapefile & GeoJSON",
+        description:
+          "Tukar ZIP Esri Shapefile atau fail komponennya kepada GeoJSON, atau tukar GeoJSON kepada ZIP Shapefile. Pratonton geometri dan muat turun hasil dalam pelayar.",
+      },
+      nl: {
+        name: "Shapefile- en GeoJSON-converter",
+        description:
+          "Zet een Esri Shapefile als ZIP of als losse bestanden om naar GeoJSON. Maak ook een Shapefile-ZIP van GeoJSON, bekijk de geometrie en download het resultaat in je browser.",
+      },
+      no: {
+        name: "Konvertering mellom Shapefile og GeoJSON",
+        description:
+          "Konverter en Esri Shapefile i et ZIP-arkiv eller de tilhørende filene til GeoJSON. Lag også en Shapefile i ZIP-format fra GeoJSON, forhåndsvis geometrien og last ned resultatet i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter Shapefile i GeoJSON",
+        description:
+          "Przekonwertuj archiwum ZIP Esri Shapefile lub odpowiadające sobie pliki na GeoJSON albo utwórz archiwum Shapefile ZIP z pliku GeoJSON. Sprawdź geometrię i pobierz wynik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de Shapefile e GeoJSON",
+        description:
+          "Converta um Shapefile da Esri em ZIP ou seus arquivos associados para GeoJSON, ou gere um Shapefile ZIP a partir de GeoJSON. Confira a geometria e baixe o resultado no navegador.",
+      },
+      ru: {
+        name: "Конвертер Shapefile и GeoJSON",
+        description:
+          "Преобразуйте ZIP-архив Esri Shapefile или комплект файлов в GeoJSON, а GeoJSON — в ZIP-архив Shapefile. Просмотрите геометрию на карте и скачайте результат в браузере.",
+      },
+      sv: {
+        name: "Konverterare för Shapefile och GeoJSON",
+        description:
+          "Konvertera en Esri Shapefile i ett ZIP-arkiv eller dess tillhörande filer till GeoJSON. Skapa även en Shapefile i ZIP-format från GeoJSON, förhandsvisa geometrin och ladda ned resultatet i webbläsaren.",
+      },
+      th: {
+        name: "แปลง Shapefile และ GeoJSON",
+        description:
+          "แปลงไฟล์ ZIP ของ Esri Shapefile หรือไฟล์ส่วนประกอบเป็น GeoJSON หรือแปลง GeoJSON เป็น ZIP ของ Shapefile ดูตัวอย่างรูปทรงและดาวน์โหลดผลลัพธ์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Shapefile ve GeoJSON Dönüştürücü",
+        description:
+          "Esri Shapefile ZIP arşivini veya eşleşen bileşenleri GeoJSON'a dönüştürün ya da GeoJSON'dan Shapefile ZIP oluşturun. Geometriyi önizleyin ve sonucu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi Shapefile và GeoJSON",
+        description:
+          "Chuyển ZIP Esri Shapefile hoặc các tệp đi kèm sang GeoJSON, hay chuyển GeoJSON thành ZIP Shapefile. Xem trước hình học và tải kết quả trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Shapefile 与 GeoJSON 互转",
+        description:
+          "将 Esri Shapefile ZIP 或配套文件转换为 GeoJSON，也可将 GeoJSON 转换为 Shapefile ZIP。在浏览器中预览几何并下载结果。",
+      },
+      "zh-TW": {
+        name: "Shapefile 與 GeoJSON 互轉",
+        description:
+          "將 Esri Shapefile ZIP 或配套檔案轉換為 GeoJSON，也可將 GeoJSON 轉換為 Shapefile ZIP。在瀏覽器中預覽幾何並下載結果。",
+      },
+    },
+    relatedGroups: ["geospatial-conversion"],
+    relatedTools: ["shapefile-viewer", "geojson-viewer", "geojson-validator"],
   },
   "shapefile-viewer": {
     slug: "shapefile-viewer",

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Buka Shapefile atau GeoJSON",
+  "changeFile": "Ganti file",
+  "dropHint": "atau letakkan file di sini",
+  "privacy": "File diproses di browser Anda.",
+  "example": "Coba contoh GeoJSON",
+  "reading": "Mengonversi file…",
+  "invalid": "File tidak dapat dikonversi. Pilih satu file GeoJSON, ZIP Shapefile, atau komponen Shapefile yang sesuai.",
+  "invalidCoordinates": "Gunakan GeoJSON dengan koordinat bujur dan lintang WGS 84.",
+  "layer": "Lapisan Shapefile",
+  "features": "Fitur",
+  "assumedCrs": "Lapisan ini tidak memiliki file proyeksi. Koordinatnya diperlakukan sebagai bujur dan lintang WGS 84.",
+  "unmapped": "Sertakan file .prj yang sesuai dengan sistem koordinat yang didukung untuk mengonversi lapisan ini ke WGS 84.",
+  "empty": "Lapisan ini tidak memiliki geometri untuk ditampilkan.",
+  "map": "Pratinjau geometri",
+  "fit": "Sesuaikan dengan geometri",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil",
+  "downloadGeojson": "Unduh GeoJSON",
+  "downloadShapefile": "Unduh ZIP Shapefile",
+  "skipped": "Fitur tanpa geometri yang dilewati"
+}

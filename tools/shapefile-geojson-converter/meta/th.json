@@ -1,0 +1,4 @@
+{
+  "name": "แปลง Shapefile และ GeoJSON",
+  "description": "แปลงไฟล์ ZIP ของ Esri Shapefile หรือไฟล์ส่วนประกอบเป็น GeoJSON หรือแปลง GeoJSON เป็น ZIP ของ Shapefile ดูตัวอย่างรูปทรงและดาวน์โหลดผลลัพธ์ในเบราว์เซอร์"
+}

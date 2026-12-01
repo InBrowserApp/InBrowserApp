@@ -1,0 +1,4 @@
+{
+  "name": "محوّل Shapefile وGeoJSON",
+  "description": "حوّل أرشيف Esri Shapefile بصيغة ZIP أو مجموعة ملفاته المتطابقة إلى GeoJSON، أو حوّل GeoJSON إلى Shapefile بصيغة ZIP. عاين الأشكال الهندسية ونزّل النتيجة في متصفحك."
+}

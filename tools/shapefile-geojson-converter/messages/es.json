@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Abrir Shapefile o GeoJSON",
+  "changeFile": "Cambiar archivos",
+  "dropHint": "o arrastra los archivos aquí",
+  "privacy": "Tus archivos se quedan en el navegador.",
+  "example": "Probar un ejemplo de GeoJSON",
+  "reading": "Convirtiendo los archivos…",
+  "invalid": "No se pudieron convertir estos archivos. Elige un GeoJSON, un Shapefile en ZIP o los archivos que componen un mismo Shapefile.",
+  "invalidCoordinates": "Usa un GeoJSON con coordenadas de longitud y latitud en WGS 84.",
+  "layer": "Capa del Shapefile",
+  "features": "Entidades",
+  "skipped": "Entidades sin geometría omitidas",
+  "assumedCrs": "Esta capa no tiene un archivo de proyección. Sus coordenadas se interpretan como longitud y latitud en WGS 84.",
+  "unmapped": "Incluye el archivo .prj correspondiente con un sistema de coordenadas compatible para convertir esta capa a WGS 84.",
+  "empty": "Esta capa no tiene geometría para mostrar.",
+  "map": "Vista previa de la geometría",
+  "fit": "Ajustar vista a la geometría",
+  "zoomIn": "Acercar",
+  "zoomOut": "Alejar",
+  "downloadGeojson": "Descargar GeoJSON",
+  "downloadShapefile": "Descargar Shapefile en ZIP"
+}

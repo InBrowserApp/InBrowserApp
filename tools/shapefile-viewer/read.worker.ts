@@ -1,4 +1,4 @@
-import { readShapefiles } from "./read"
+import { readShapefiles } from "@workspace/geospatial/shapefile"
 
 async function example() {
   const response = await fetch(new URL("./bay-example.zip", import.meta.url))

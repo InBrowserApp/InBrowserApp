@@ -1,0 +1,4 @@
+{
+  "name": "Shapefile과 GeoJSON 변환",
+  "description": "Esri Shapefile ZIP 또는 관련 파일을 GeoJSON으로 변환하거나 GeoJSON을 Shapefile ZIP으로 변환합니다. 브라우저에서 도형을 미리 보고 결과를 다운로드하세요."
+}

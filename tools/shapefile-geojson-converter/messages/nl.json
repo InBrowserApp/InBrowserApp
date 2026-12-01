@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Shapefile of GeoJSON openen",
+  "changeFile": "Andere bestanden kiezen",
+  "dropHint": "of sleep bestanden hierheen",
+  "privacy": "Je bestanden blijven in je browser.",
+  "example": "GeoJSON-voorbeeld proberen",
+  "reading": "Bestanden worden geconverteerd…",
+  "invalid": "Kan deze bestanden niet converteren. Kies één GeoJSON-bestand, een Shapefile-ZIP of de bijbehorende bestanden van één Shapefile.",
+  "invalidCoordinates": "Gebruik GeoJSON met lengte- en breedtegraden in WGS 84.",
+  "layer": "Shapefile-laag",
+  "features": "Objecten",
+  "skipped": "Overgeslagen objecten zonder geometrie",
+  "assumedCrs": "Deze laag heeft geen projectiebestand. De coördinaten worden geïnterpreteerd als lengte- en breedtegraden in WGS 84.",
+  "unmapped": "Voeg het bijbehorende .prj-bestand met een ondersteund coördinatenstelsel toe om deze laag naar WGS 84 om te zetten.",
+  "empty": "Deze laag bevat geen geometrie om te tonen.",
+  "map": "Geometrievoorbeeld",
+  "fit": "Kaart aanpassen aan geometrie",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen",
+  "downloadGeojson": "GeoJSON downloaden",
+  "downloadShapefile": "Shapefile-ZIP downloaden"
+}

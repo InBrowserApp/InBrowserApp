@@ -1,0 +1,4 @@
+{
+  "name": "Shapefile ve GeoJSON Dönüştürücü",
+  "description": "Esri Shapefile ZIP arşivini veya eşleşen bileşenleri GeoJSON'a dönüştürün ya da GeoJSON'dan Shapefile ZIP oluşturun. Geometriyi önizleyin ve sonucu tarayıcınızdan indirin."
+}

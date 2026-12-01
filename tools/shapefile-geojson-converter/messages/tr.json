@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Shapefile veya GeoJSON aç",
+  "changeFile": "Dosyaları değiştir",
+  "dropHint": "veya dosyaları buraya bırakın",
+  "privacy": "Dosyalarınız tarayıcınızda kalır.",
+  "example": "GeoJSON örneğini dene",
+  "reading": "Dosyalar dönüştürülüyor…",
+  "invalid": "Dosyalar dönüştürülemedi. Bir GeoJSON dosyası, bir Shapefile ZIP arşivi veya birbiriyle eşleşen Shapefile bileşenleri seçin.",
+  "invalidCoordinates": "WGS 84 boylam ve enlem koordinatlarını kullanan bir GeoJSON dosyası açın.",
+  "layer": "Shapefile katmanı",
+  "features": "Coğrafi detaylar",
+  "skipped": "Geometrisi olmadığı için atlanan detaylar",
+  "assumedCrs": "Bu katmanın projeksiyon dosyası yok. Koordinatlar WGS 84 boylam ve enlem değerleri olarak yorumlanır.",
+  "unmapped": "Bu katmanı WGS 84'e dönüştürmek için desteklenen bir koordinat sistemi tanımlayan ilgili .prj dosyasını ekleyin.",
+  "empty": "Bu katmanda gösterilecek geometri yok.",
+  "map": "Geometri önizlemesi",
+  "fit": "Geometriyi haritaya sığdır",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır",
+  "downloadGeojson": "GeoJSON indir",
+  "downloadShapefile": "Shapefile ZIP indir"
+}

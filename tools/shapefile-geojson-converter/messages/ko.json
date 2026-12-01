@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Shapefile 또는 GeoJSON 열기",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 파일 놓기",
+  "privacy": "파일은 브라우저에서 처리됩니다.",
+  "example": "GeoJSON 예제 사용",
+  "reading": "파일 변환 중…",
+  "invalid": "파일을 변환할 수 없습니다. GeoJSON 파일 하나, Shapefile ZIP 또는 짝이 맞는 Shapefile 구성 파일을 선택하세요.",
+  "invalidCoordinates": "WGS 84 경도와 위도 좌표를 사용하는 GeoJSON을 사용하세요.",
+  "layer": "Shapefile 레이어",
+  "features": "피처",
+  "assumedCrs": "이 레이어에는 투영 파일이 없어 좌표를 WGS 84 경도와 위도로 처리합니다.",
+  "unmapped": "이 레이어를 WGS 84로 변환하려면 지원되는 좌표계를 지정한 .prj 파일을 함께 제공하세요.",
+  "empty": "이 레이어에 표시할 도형이 없습니다.",
+  "map": "도형 미리보기",
+  "fit": "도형에 맞추기",
+  "zoomIn": "확대",
+  "zoomOut": "축소",
+  "downloadGeojson": "GeoJSON 다운로드",
+  "downloadShapefile": "Shapefile ZIP 다운로드",
+  "skipped": "도형이 없어 건너뛴 피처"
+}

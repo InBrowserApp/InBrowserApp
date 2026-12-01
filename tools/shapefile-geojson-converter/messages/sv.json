@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Öppna Shapefile eller GeoJSON",
+  "changeFile": "Byt filer",
+  "dropHint": "eller släpp filerna här",
+  "privacy": "Filerna stannar i webbläsaren.",
+  "example": "Prova ett GeoJSON-exempel",
+  "reading": "Konverterar filerna…",
+  "invalid": "Det gick inte att konvertera filerna. Välj en GeoJSON-fil, ett ZIP-arkiv med en Shapefile eller filerna som hör till samma Shapefile.",
+  "invalidCoordinates": "Använd GeoJSON med longitud och latitud i WGS 84.",
+  "layer": "Shapefile-lager",
+  "features": "Objekt",
+  "skipped": "Överhoppade objekt utan geometri",
+  "assumedCrs": "Lagret saknar projektionsfil. Koordinaterna tolkas som longitud och latitud i WGS 84.",
+  "unmapped": "Lägg till den tillhörande .prj-filen med ett koordinatsystem som stöds för att konvertera lagret till WGS 84.",
+  "empty": "Lagret innehåller ingen geometri att visa.",
+  "map": "Förhandsvisning av geometrin",
+  "fit": "Anpassa kartan till geometrin",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut",
+  "downloadGeojson": "Ladda ned GeoJSON",
+  "downloadShapefile": "Ladda ned Shapefile som ZIP"
+}

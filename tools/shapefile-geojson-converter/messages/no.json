@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Åpne Shapefile eller GeoJSON",
+  "changeFile": "Bytt filer",
+  "dropHint": "eller slipp filene her",
+  "privacy": "Filene blir værende i nettleseren.",
+  "example": "Prøv et GeoJSON-eksempel",
+  "reading": "Konverterer filene …",
+  "invalid": "Kunne ikke konvertere filene. Velg én GeoJSON-fil, et ZIP-arkiv med en Shapefile eller filene som hører til samme Shapefile.",
+  "invalidCoordinates": "Bruk GeoJSON med lengdegrad og breddegrad i WGS 84.",
+  "layer": "Shapefile-lag",
+  "features": "Objekter",
+  "skipped": "Objekter uten geometri utelatt",
+  "assumedCrs": "Dette laget mangler en projeksjonsfil. Koordinatene tolkes som lengdegrad og breddegrad i WGS 84.",
+  "unmapped": "Legg til den tilhørende .prj-filen med et støttet koordinatsystem for å konvertere dette laget til WGS 84.",
+  "empty": "Dette laget har ingen geometri å vise.",
+  "map": "Forhåndsvisning av geometri",
+  "fit": "Tilpass kartet til geometrien",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut",
+  "downloadGeojson": "Last ned GeoJSON",
+  "downloadShapefile": "Last ned Shapefile som ZIP"
+}

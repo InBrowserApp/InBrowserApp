@@ -2,7 +2,7 @@ import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Client from "./client"
 import messages from "./messages/en.json"
-import type { readShapefiles } from "./read"
+import type { readShapefiles } from "@workspace/geospatial/shapefile"
 
 vi.mock("@workspace/ui/components/tool/offline-map", () => ({
   OfflineMap: () => null,
