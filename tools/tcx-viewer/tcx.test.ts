@@ -49,16 +49,17 @@ describe("TCX activity and course", () => {
         <Trackpoint><Time>2024-05-15T00:00:00Z</Time></Trackpoint>
         ${point(91, 50)}${point(0, 0, "invalid")}
       </Track></Course>
-      <Course><Track>${point(2, 3)}</Track></Course>
+      <Course><Track>${point(2, 3, "2024-05-15T24:00:00Z")}${point(3, 4)}</Track></Course>
     </Courses>`)
     )
-    expect(result.segments.map((segment) => segment.length)).toEqual([1, 1, 1])
+    expect(result.segments.map((segment) => segment.length)).toEqual([1, 1, 2])
     expect(mapFeatures(result.segments)[0]?.geometry.type).toBe("Point")
     const xml = exportGpx(result.tracks, "filename")
     expect(xml).toContain("<name>Ride &amp; climb</name>")
     expect(xml).toContain("<name>filename</name>")
     expect(xml).toContain('lon="179.9999999999"')
     expect(xml).toContain("<time>2024-05-15T01:00:00-07:00</time>")
+    expect(xml).toContain("<time>2024-05-15T24:00:00Z</time>")
     expect(xml).not.toContain("<time>invalid</time>")
   })
 
