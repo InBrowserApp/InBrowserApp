@@ -20,5 +20,12 @@
   "vertical": "Pionowo",
   "pixels": "Piksele",
   "lines": "Wiersze",
-  "pages": "Strony"
+  "pages": "Strony",
+  "pollingTitle": "Szacowana częstotliwość odpytywania",
+  "pollingStart": "Rozpocznij test częstotliwości",
+  "pollingPrompt": "Poruszaj myszą bez przerwy w obszarze testu przez około trzy sekundy.",
+  "pollingMeasuring": "Pomiar aktualizacji myszy…",
+  "pollingRetry": "Rozpocznij nowy test i poruszaj myszą bez przerwy w obszarze testu.",
+  "pollingRaw": "Surowe aktualizacje wskaźnika",
+  "pollingMoves": "Zdarzenia ruchu wskaźnika"
 }

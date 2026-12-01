@@ -20,5 +20,12 @@
   "vertical": "Verticale",
   "pixels": "Pixel",
   "lines": "Righe",
-  "pages": "Pagine"
+  "pages": "Pagine",
+  "pollingTitle": "Frequenza di polling stimata",
+  "pollingStart": "Misura la frequenza",
+  "pollingPrompt": "Muovi il mouse senza fermarti nell’area di test per circa tre secondi.",
+  "pollingMeasuring": "Misurazione degli aggiornamenti del mouse…",
+  "pollingRetry": "Avvia un nuovo test e muovi il mouse senza fermarti nell’area di test.",
+  "pollingRaw": "Aggiornamenti grezzi del puntatore",
+  "pollingMoves": "Eventi di movimento"
 }

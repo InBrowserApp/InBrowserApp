@@ -20,5 +20,12 @@
   "vertical": "Vertikal",
   "pixels": "Pixel",
   "lines": "Zeilen",
-  "pages": "Seiten"
+  "pages": "Seiten",
+  "pollingTitle": "Geschätzte Maus-Abfragerate",
+  "pollingStart": "Messung starten",
+  "pollingPrompt": "Bewege die Maus etwa drei Sekunden lang ohne Pause im Testbereich.",
+  "pollingMeasuring": "Mausmeldungen werden erfasst…",
+  "pollingRetry": "Starte die Messung erneut und bewege die Maus ohne Pause im Testbereich.",
+  "pollingRaw": "Rohe Zeigerereignisse",
+  "pollingMoves": "Zeigerbewegungsereignisse"
 }

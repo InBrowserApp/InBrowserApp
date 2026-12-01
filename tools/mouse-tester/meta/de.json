@@ -1,4 +1,4 @@
 {
   "name": "Maustester",
-  "description": "Teste Maustasten, Seitentasten, Doppelklicks, Ziehen und horizontales oder vertikales Scrollen. Verfolge die Spur deines Mauszeigers im Browser."
+  "description": "Teste Maustasten, Doppelklicks, Ziehen und Scrollen. Verfolge die Spur des Mauszeigers und schätze die Abfragerate anhand der Meldungen, die dein Browser empfängt."
 }

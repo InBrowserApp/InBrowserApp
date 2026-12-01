@@ -1,4 +1,4 @@
 {
   "name": "Test del mouse",
-  "description": "Prova i pulsanti del mouse, quelli laterali, il doppio clic, il trascinamento e lo scorrimento orizzontale o verticale. Segui la traccia del puntatore nel browser."
+  "description": "Prova i pulsanti del mouse, il doppio clic, il trascinamento e lo scorrimento. Segui la traccia del puntatore e stima la frequenza di polling dagli aggiornamenti ricevuti dal browser."
 }

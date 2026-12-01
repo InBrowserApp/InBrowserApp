@@ -20,5 +20,12 @@
   "vertical": "Vertikal",
   "pixels": "Piksel",
   "lines": "Baris",
-  "pages": "Halaman"
+  "pages": "Halaman",
+  "pollingTitle": "Perkiraan polling rate mouse",
+  "pollingStart": "Mulai tes polling rate",
+  "pollingPrompt": "Gerakkan mouse terus-menerus di area tes selama sekitar tiga detik.",
+  "pollingMeasuring": "Sedang mengukur pembaruan mouse…",
+  "pollingRetry": "Mulai tes baru, lalu gerakkan mouse terus-menerus di area tes.",
+  "pollingRaw": "Pembaruan penunjuk mentah",
+  "pollingMoves": "Peristiwa gerakan penunjuk"
 }

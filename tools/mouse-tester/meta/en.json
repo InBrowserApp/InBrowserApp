@@ -1,4 +1,4 @@
 {
   "name": "Mouse Tester",
-  "description": "Test mouse buttons, side buttons, double-clicks, dragging, and horizontal or vertical scrolling. Follow your pointer trail in the browser."
+  "description": "Test mouse buttons, double-clicks, dragging, and scrolling. Follow your pointer trail and estimate the mouse polling rate from updates your browser receives."
 }

@@ -20,5 +20,12 @@
   "vertical": "Vertical",
   "pixels": "Pixels",
   "lines": "Linhas",
-  "pages": "Páginas"
+  "pages": "Páginas",
+  "pollingTitle": "Taxa de polling estimada",
+  "pollingStart": "Medir a taxa",
+  "pollingPrompt": "Mova o mouse sem parar na área de teste por cerca de três segundos.",
+  "pollingMeasuring": "Medindo as atualizações do mouse…",
+  "pollingRetry": "Inicie outro teste e mova o mouse sem parar na área de teste.",
+  "pollingRaw": "Atualizações brutas do ponteiro",
+  "pollingMoves": "Eventos de movimento"
 }

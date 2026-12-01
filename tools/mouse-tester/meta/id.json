@@ -1,4 +1,4 @@
 {
   "name": "Penguji Mouse",
-  "description": "Uji tombol mouse, tombol samping, klik ganda, seret, serta gulir horizontal atau vertikal. Lihat jejak penunjuk di browser."
+  "description": "Uji tombol mouse, klik ganda, seret, dan gulir. Ikuti jejak penunjuk dan perkirakan polling rate mouse dari pembaruan yang diterima browser."
 }

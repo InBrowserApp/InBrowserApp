@@ -48008,123 +48008,125 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "drag",
       "pointer",
       "trackpad",
+      "mouse polling rate",
+      "mouse report rate",
       "hardware",
     ],
     locales: {
       ar: {
         name: "اختبار الماوس",
         description:
-          "اختبر أزرار الماوس والأزرار الجانبية والنقر المزدوج والسحب والتمرير الأفقي أو الرأسي. تابع مسار المؤشر في المتصفح.",
+          "اختبر أزرار الماوس والأزرار الجانبية والنقر المزدوج والسحب والتمرير الأفقي أو الرأسي. تابع مسار المؤشر وقدّر معدل إبلاغ الماوس من التحديثات التي يستقبلها المتصفّح.",
       },
       de: {
         name: "Maustester",
         description:
-          "Teste Maustasten, Seitentasten, Doppelklicks, Ziehen und horizontales oder vertikales Scrollen. Verfolge die Spur deines Mauszeigers im Browser.",
+          "Teste Maustasten, Doppelklicks, Ziehen und Scrollen. Verfolge die Spur des Mauszeigers und schätze die Abfragerate anhand der Meldungen, die dein Browser empfängt.",
       },
       en: {
         name: "Mouse Tester",
         description:
-          "Test mouse buttons, side buttons, double-clicks, dragging, and horizontal or vertical scrolling. Follow your pointer trail in the browser.",
+          "Test mouse buttons, double-clicks, dragging, and scrolling. Follow your pointer trail and estimate the mouse polling rate from updates your browser receives.",
       },
       es: {
         name: "Comprobador de ratón",
         description:
-          "Comprueba los botones del ratón y los botones laterales, los dobles clics, el arrastre y el desplazamiento horizontal o vertical. Sigue el recorrido del puntero en el navegador.",
+          "Prueba los botones del ratón, el doble clic, el arrastre y el desplazamiento. Sigue el recorrido del puntero y estima la tasa de sondeo a partir de las actualizaciones que recibe el navegador.",
       },
       fr: {
         name: "Testeur de souris",
         description:
-          "Testez les boutons de la souris, les boutons latéraux, les doubles-clics, le glissement et le défilement horizontal ou vertical. Suivez la trace de votre pointeur dans le navigateur.",
+          "Testez les boutons de la souris, le double-clic, le glissement et le défilement. Suivez le pointeur et estimez la fréquence d’interrogation à partir des mises à jour reçues par le navigateur.",
       },
       he: {
         name: "בודק עכבר",
         description:
-          "בדקו לחצני עכבר ולחצני צד, לחיצות כפולות, גרירה וגלילה אופקית או אנכית. עקבו אחר מסלול המצביע בדפדפן.",
+          "בדקו לחצני עכבר ולחצני צד, לחיצות כפולות, גרירה וגלילה אופקית או אנכית. עקבו אחר מסלול המצביע והעריכו את קצב הדיווח של העכבר לפי העדכונים שהדפדפן מקבל.",
       },
       hi: {
         name: "माउस टेस्टर",
         description:
-          "माउस के बटन, साइड बटन, डबल-क्लिक, ड्रैग और आड़े या लंबवत स्क्रॉल की जाँच करें। ब्राउज़र में पॉइंटर की राह देखें।",
+          "माउस के बटन, साइड बटन, डबल-क्लिक, ड्रैग और आड़े या लंबवत स्क्रॉल की जाँच करें। पॉइंटर की राह देखें और ब्राउज़र को मिले अपडेट से माउस के पोलिंग रेट का अनुमान लगाएँ।",
       },
       id: {
         name: "Penguji Mouse",
         description:
-          "Uji tombol mouse, tombol samping, klik ganda, seret, serta gulir horizontal atau vertikal. Lihat jejak penunjuk di browser.",
+          "Uji tombol mouse, klik ganda, seret, dan gulir. Ikuti jejak penunjuk dan perkirakan polling rate mouse dari pembaruan yang diterima browser.",
       },
       it: {
         name: "Test del mouse",
         description:
-          "Prova i pulsanti del mouse, quelli laterali, il doppio clic, il trascinamento e lo scorrimento orizzontale o verticale. Segui la traccia del puntatore nel browser.",
+          "Prova i pulsanti del mouse, il doppio clic, il trascinamento e lo scorrimento. Segui la traccia del puntatore e stima la frequenza di polling dagli aggiornamenti ricevuti dal browser.",
       },
       ja: {
         name: "マウステスター",
         description:
-          "マウスのボタンやサイドボタン、ダブルクリック、ドラッグ、水平・垂直スクロールをテストします。ブラウザーでポインターの軌跡を確認できます。",
+          "マウスボタン、ダブルクリック、ドラッグ、スクロールをテストします。ポインターの軌跡を確認し、ブラウザーが受け取る更新からポーリングレートを推定できます。",
       },
       ko: {
         name: "마우스 테스터",
         description:
-          "마우스 버튼과 측면 버튼, 더블 클릭, 드래그, 가로 및 세로 스크롤을 테스트하세요. 브라우저에서 포인터 이동 궤적을 확인할 수 있습니다.",
+          "마우스 버튼, 더블 클릭, 드래그와 스크롤을 테스트하세요. 포인터 궤적을 확인하고 브라우저가 받은 업데이트로 마우스 폴링레이트를 추정합니다.",
       },
       ms: {
         name: "Penguji tetikus",
         description:
-          "Uji butang tetikus, butang sisi, dwiklik, seretan dan penatalan mendatar atau menegak. Ikuti jejak penuding dalam pelayar.",
+          "Uji butang tetikus, dwiklik, seretan dan penatalan. Ikuti jejak penuding dan anggarkan kadar pelaporan tetikus daripada kemas kini yang diterima pelayar.",
       },
       nl: {
         name: "Muistester",
         description:
-          "Test muisknoppen, zijknoppen, dubbelklikken, slepen en horizontaal of verticaal scrollen. Volg het spoor van je muisaanwijzer in de browser.",
+          "Test muisknoppen, zijknoppen, dubbelklikken, slepen en horizontaal of verticaal scrollen. Volg het spoor van je muisaanwijzer en schat de pollingfrequentie van je muis op basis van de updates die je browser ontvangt.",
       },
       no: {
         name: "Mustester",
         description:
-          "Test museknapper, sideknapper, dobbeltklikk, draing og vannrett eller loddrett rulling. Følg musepekerens spor i nettleseren.",
+          "Test museknapper, sideknapper, dobbeltklikk, draing og vannrett eller loddrett rulling. Følg musepekerens spor og anslå musens pollingfrekvens ut fra oppdateringene nettleseren mottar.",
       },
       pl: {
         name: "Tester myszy",
         description:
-          "Sprawdź przyciski myszy i przyciski boczne, dwukrotne kliknięcia, przeciąganie oraz przewijanie w poziomie i w pionie. Śledź ruch wskaźnika w przeglądarce.",
+          "Sprawdź przyciski myszy i przyciski boczne, dwukrotne kliknięcia, przeciąganie oraz przewijanie w poziomie i w pionie. Śledź ruch wskaźnika i oszacuj częstotliwość odpytywania myszy na podstawie aktualizacji docierających do przeglądarki.",
       },
       pt: {
         name: "Testador de mouse",
         description:
-          "Teste os botões do mouse, botões laterais, cliques duplos, arraste e rolagem horizontal ou vertical. Acompanhe o rastro do ponteiro no navegador.",
+          "Teste os botões do mouse, o clique duplo, o arraste e a rolagem. Acompanhe o rastro do ponteiro e estime a taxa de polling com as atualizações que o navegador recebe.",
       },
       ru: {
         name: "Тест мыши",
         description:
-          "Проверьте кнопки мыши, включая боковые, двойные щелчки, перетаскивание и прокрутку по горизонтали и вертикали. Следите за траекторией указателя в браузере.",
+          "Проверьте кнопки мыши, включая боковые, двойные щелчки, перетаскивание и прокрутку по горизонтали и вертикали. Следите за траекторией указателя и оцените частоту опроса мыши по обновлениям, которые получает браузер.",
       },
       sv: {
         name: "Mustestare",
         description:
-          "Testa musknappar, sidoknappar, dubbelklick, dragning och horisontell eller vertikal rullning. Följ muspekarens spår i webbläsaren.",
+          "Testa musknappar, sidoknappar, dubbelklick, dragning och horisontell eller vertikal rullning. Följ muspekarens spår och uppskatta musens rapporteringsfrekvens utifrån de uppdateringar som webbläsaren tar emot.",
       },
       th: {
         name: "เครื่องมือทดสอบเมาส์",
         description:
-          "ทดสอบปุ่มเมาส์ ปุ่มด้านข้าง การดับเบิลคลิก การลาก และการเลื่อนแนวนอนหรือแนวตั้ง พร้อมดูรอยการเคลื่อนที่ของตัวชี้ในเบราว์เซอร์",
+          "ทดสอบปุ่มเมาส์ การดับเบิลคลิก การลาก และการเลื่อน ดูรอยตัวชี้และประมาณค่า Polling Rate ของเมาส์จากข้อมูลที่เบราว์เซอร์ได้รับ",
       },
       tr: {
         name: "Fare Testi",
         description:
-          "Fare düğmelerini, yan düğmeleri, çift tıklamayı, sürüklemeyi ve yatay veya dikey kaydırmayı test edin. İşaretçinizin izini tarayıcıda takip edin.",
+          "Fare düğmelerini, yan düğmeleri, çift tıklamayı, sürüklemeyi ve yatay veya dikey kaydırmayı test edin. İşaretçi izini takip edin ve tarayıcıya ulaşan güncellemelerden farenin rapor hızını tahmin edin.",
       },
       vi: {
         name: "Công cụ kiểm tra chuột",
         description:
-          "Kiểm tra các nút chuột, nút bên hông, thao tác nhấp đúp, kéo và cuộn ngang hoặc dọc. Theo dõi vệt di chuyển của con trỏ trong trình duyệt.",
+          "Kiểm tra các nút chuột, nhấp đúp, kéo và cuộn. Theo dõi vệt con trỏ và ước tính tần số báo cáo của chuột từ các cập nhật mà trình duyệt nhận được.",
       },
       "zh-CN": {
         name: "鼠标测试器",
         description:
-          "测试鼠标按键、侧键、双击、拖动以及水平或垂直滚动。在浏览器中查看鼠标指针轨迹。",
+          "测试鼠标按键、双击、拖动和滚动。查看指针轨迹，并根据浏览器收到的更新估算鼠标回报率。",
       },
       "zh-TW": {
         name: "滑鼠測試器",
         description:
-          "測試滑鼠按鍵、側鍵、連按兩下、拖曳及水平或垂直捲動，並在瀏覽器中查看指標軌跡。",
+          "測試滑鼠按鍵、連按兩下、拖曳和捲動。查看指標軌跡，並依瀏覽器收到的更新估算滑鼠回報率。",
       },
     },
   },

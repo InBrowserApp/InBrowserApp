@@ -1,4 +1,4 @@
 {
   "name": "Muistester",
-  "description": "Test muisknoppen, zijknoppen, dubbelklikken, slepen en horizontaal of verticaal scrollen. Volg het spoor van je muisaanwijzer in de browser."
+  "description": "Test muisknoppen, zijknoppen, dubbelklikken, slepen en horizontaal of verticaal scrollen. Volg het spoor van je muisaanwijzer en schat de pollingfrequentie van je muis op basis van de updates die je browser ontvangt."
 }

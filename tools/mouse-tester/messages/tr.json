@@ -20,5 +20,12 @@
   "vertical": "Dikey",
   "pixels": "Piksel",
   "lines": "Satır",
-  "pages": "Sayfa"
+  "pages": "Sayfa",
+  "pollingTitle": "Fare rapor hızı tahmini",
+  "pollingStart": "Hız testini başlat",
+  "pollingPrompt": "Farenizi test alanında yaklaşık üç saniye boyunca sürekli hareket ettirin.",
+  "pollingMeasuring": "Fare güncellemeleri ölçülüyor…",
+  "pollingRetry": "Yeni bir test başlatın ve fareyi test alanında hareket ettirmeyi sürdürün.",
+  "pollingRaw": "Ham işaretçi güncellemeleri",
+  "pollingMoves": "İşaretçi hareketi olayları"
 }

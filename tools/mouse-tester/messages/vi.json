@@ -20,5 +20,12 @@
   "vertical": "Dọc",
   "pixels": "Pixel",
   "lines": "Dòng",
-  "pages": "Trang"
+  "pages": "Trang",
+  "pollingTitle": "Ước tính tần số báo cáo của chuột",
+  "pollingStart": "Bắt đầu đo tần số",
+  "pollingPrompt": "Di chuột liên tục trong vùng kiểm tra khoảng ba giây.",
+  "pollingMeasuring": "Đang đo các cập nhật từ chuột…",
+  "pollingRetry": "Bắt đầu lần đo mới rồi di chuột liên tục trong vùng kiểm tra.",
+  "pollingRaw": "Dữ liệu con trỏ thô",
+  "pollingMoves": "Sự kiện di chuyển con trỏ"
 }
