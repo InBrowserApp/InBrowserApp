@@ -12,4 +12,6 @@ export const tool = defineTool({
     "generator",
     "web",
   ],
+  relatedGroups: ["search-crawler-files"],
+  relatedTools: ["sitemap-xml-generator", "url-parser-builder"],
 })

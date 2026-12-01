@@ -14,4 +14,6 @@ export const tool = defineTool({
     "random",
     "generator",
   ],
+  relatedGroups: ["unique-identifiers"],
+  relatedTools: ["ksuid-generator", "uuid-v7-generator"],
 })

@@ -14,4 +14,10 @@ export const tool = defineTool({
     "extract",
     "zip",
   ],
+  relatedGroups: ["email-files"],
+  relatedTools: [
+    "email-viewer",
+    "email-content-export",
+    "email-to-pdf-converter",
+  ],
 })

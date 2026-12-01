@@ -10,4 +10,6 @@ export const tool = defineTool({
     "sheet music",
     "midi converter",
   ],
+  relatedGroups: ["musicxml-notation"],
+  relatedTools: ["midi-to-musicxml-converter", "musicxml-viewer"],
 })

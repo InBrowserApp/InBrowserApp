@@ -15,4 +15,6 @@ export const tool = defineTool({
     "leading zeros",
     "offline",
   ],
+  relatedGroups: ["columnar-data"],
+  relatedTools: ["parquet-viewer", "csv-editor"],
 })

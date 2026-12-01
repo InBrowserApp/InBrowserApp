@@ -16,4 +16,6 @@ export const tool = defineTool({
     "convert",
     "security",
   ],
+  relatedGroups: ["key-formats"],
+  relatedTools: ["jwt-signer", "jwt-decoder-verifier"],
 })

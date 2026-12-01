@@ -16,4 +16,6 @@ export const tool = defineTool({
     "webp",
     "image",
   ],
+  relatedGroups: ["mermaid-diagram"],
+  relatedTools: ["mermaid-previewer", "mermaid-to-pdf-converter"],
 })

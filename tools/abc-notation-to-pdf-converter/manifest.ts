@@ -13,4 +13,6 @@ export const tool = defineTool({
     "print score",
     "converter",
   ],
+  relatedGroups: ["abc-notation", "music-score-pdf"],
+  relatedTools: ["musicxml-to-pdf-converter", "pdf-viewer"],
 })

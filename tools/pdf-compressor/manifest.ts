@@ -11,4 +11,6 @@ export const tool = defineTool({
     "ocr",
     "offline",
   ],
+  relatedGroups: ["pdf-output"],
+  relatedTools: ["pdf-viewer", "pdf-info-viewer", "pdf-merger"],
 })

@@ -14,4 +14,6 @@ export const tool = defineTool({
     "sha384",
     "sha512",
   ],
+  relatedGroups: ["subresource-integrity"],
+  relatedTools: ["sha256-hash-text-or-file", "sha384-hash-text-or-file"],
 })

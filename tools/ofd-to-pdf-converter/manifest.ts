@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["pdf"],
   icon: "file-text",
   tags: ["ofd", "pdf", "document", "converter", "invoice"],
+  relatedGroups: ["ofd-document"],
+  relatedTools: ["ofd-viewer"],
 })

@@ -12,4 +12,6 @@ export const tool = defineTool({
     "score",
     "midi converter",
   ],
+  relatedGroups: ["musicxml-notation", "midi-notation"],
+  relatedTools: ["musicxml-to-midi-converter", "midi-to-sheet-music"],
 })

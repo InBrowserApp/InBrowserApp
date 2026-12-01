@@ -6,4 +6,5 @@ export const tool = defineTool({
   icon: "file-text",
   tags: ["pdf", "text", "extractor", "document", "offline"],
   relatedGroups: ["pdf-content-extraction"],
+  relatedTools: ["pdf-image-extractor", "pdf-ocr", "pdf-to-image-converter"],
 })

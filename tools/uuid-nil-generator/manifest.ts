@@ -13,4 +13,5 @@ export const tool = defineTool({
     "rfc",
   ],
   relatedGroups: ["uuid"],
+  relatedTools: ["uuid-max-generator", "uuid-validator"],
 })

@@ -14,4 +14,6 @@ export const tool = defineTool({
     "fast",
     "hash-flooding",
   ],
+  relatedGroups: ["siphash"],
+  relatedTools: ["siphash-128-2-4-hash-text-or-file"],
 })

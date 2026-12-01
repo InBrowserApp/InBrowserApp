@@ -5,4 +5,5 @@ export const tool = defineTool({
   icon: "image",
   tags: ["barcode", "code128", "ean", "upc", "generator", "image"],
   relatedGroups: ["barcode"],
+  relatedTools: ["barcode-reader", "qr-code-generator"],
 })

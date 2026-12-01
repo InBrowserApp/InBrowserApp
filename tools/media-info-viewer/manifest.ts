@@ -13,4 +13,6 @@ export const tool = defineTool({
     "bitrate",
     "mediainfo",
   ],
+  relatedGroups: ["media-inspection"],
+  relatedTools: ["exif-viewer", "video-audio-extractor"],
 })

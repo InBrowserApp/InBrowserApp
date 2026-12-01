@@ -6,4 +6,5 @@ export const tool = defineTool({
   icon: "file-json-2",
   tags: ["code", "csv", "json", "converter"],
   relatedGroups: ["json-csv"],
+  relatedTools: ["json-to-csv-converter", "csv-editor"],
 })

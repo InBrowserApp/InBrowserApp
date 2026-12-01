@@ -13,4 +13,6 @@ export const tool = defineTool({
     "hz",
     "dbfs",
   ],
+  relatedGroups: ["audio-cleanup"],
+  relatedTools: ["audio-noise-reduction", "audio-loudness-normalizer"],
 })

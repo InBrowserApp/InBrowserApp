@@ -16,4 +16,6 @@ export const tool = defineTool({
     "export",
     "local",
   ],
+  relatedGroups: ["pptx-presentation"],
+  relatedTools: ["pptx-viewer", "pptx-to-pdf-converter"],
 })

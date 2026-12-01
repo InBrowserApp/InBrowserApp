@@ -5,4 +5,5 @@ export const tool = defineTool({
   icon: "file-text",
   tags: ["pdf", "organize", "reorder", "rotate", "delete", "offline"],
   relatedGroups: ["pdf-page-editing"],
+  relatedTools: ["pdf-merger", "pdf-splitter", "pdf-page-number-adder"],
 })

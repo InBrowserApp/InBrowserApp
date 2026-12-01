@@ -20,4 +20,10 @@ export const tool = defineTool({
     "document",
     "offline",
   ],
+  relatedGroups: ["spreadsheet-data"],
+  relatedTools: [
+    "spreadsheet-data-export",
+    "csv-editor",
+    "xlsx-to-ods-converter",
+  ],
 })

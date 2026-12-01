@@ -14,4 +14,6 @@ export const tool = defineTool({
     "pdf",
     "preview",
   ],
+  relatedGroups: ["mermaid-diagram", "text-diagram-preview"],
+  relatedTools: ["mermaid-to-image-converter", "mermaid-to-pdf-converter"],
 })

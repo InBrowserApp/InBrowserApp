@@ -15,4 +15,6 @@ export const tool = defineTool({
     "viewer",
     "offline",
   ],
+  relatedGroups: ["medical-image-inspection"],
+  relatedTools: ["image-viewer"],
 })

@@ -15,4 +15,6 @@ export const tool = defineTool({
     "webp",
     "zip",
   ],
+  relatedGroups: ["pptx-presentation"],
+  relatedTools: ["pptx-viewer", "pptx-to-pdf-converter"],
 })

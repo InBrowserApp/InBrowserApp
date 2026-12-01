@@ -11,4 +11,6 @@ export const tool = defineTool({
     "temperature",
     "metric imperial",
   ],
+  relatedGroups: ["unit-conversion"],
+  relatedTools: ["number-base-converter"],
 })

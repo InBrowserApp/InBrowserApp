@@ -14,4 +14,6 @@ export const tool = defineTool({
     "webm",
     "mp4",
   ],
+  relatedGroups: ["video-recording"],
+  relatedTools: ["video-trimmer", "video-to-gif"],
 })

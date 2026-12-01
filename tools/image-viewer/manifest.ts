@@ -14,4 +14,6 @@ export const tool = defineTool({
     "ico",
     "animation",
   ],
+  relatedGroups: ["image-inspection"],
+  relatedTools: ["exif-viewer", "image-comparator"],
 })

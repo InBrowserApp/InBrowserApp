@@ -13,4 +13,6 @@ export const tool = defineTool({
     "privacy",
     "offline",
   ],
+  relatedGroups: ["pdf-protection"],
+  relatedTools: ["pdf-info-viewer", "pdf-redactor", "protect-pdf"],
 })

@@ -5,4 +5,5 @@ export const tool = defineTool({
   icon: "braces",
   tags: ["json", "schema", "validator", "developer", "api"],
   relatedGroups: ["json-inspection", "json-schema"],
+  relatedTools: ["json-schema-generator", "json-formatter"],
 })

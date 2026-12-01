@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["pdf"],
   icon: "file-text",
   tags: ["cbr", "rar", "comic", "manga", "pdf", "converter", "offline"],
+  relatedGroups: ["comic-book"],
+  relatedTools: ["cbr-reader", "pdf-viewer", "cbr-to-cbz-converter"],
 })

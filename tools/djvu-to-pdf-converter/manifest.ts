@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["pdf"],
   icon: "scan-text",
   tags: ["djvu", "djv", "pdf", "converter", "scanned", "searchable", "book"],
+  relatedGroups: ["djvu"],
+  relatedTools: ["djvu-viewer"],
 })

@@ -5,4 +5,5 @@ export const tool = defineTool({
   icon: "file-json-2",
   tags: ["code", "xml", "json", "converter"],
   relatedGroups: ["json-xml"],
+  relatedTools: ["json-to-xml-converter", "json-formatter"],
 })

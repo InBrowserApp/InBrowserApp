@@ -15,4 +15,6 @@ export const tool = defineTool({
     "reader",
     "offline",
   ],
+  relatedGroups: ["ppt-presentation"],
+  relatedTools: ["ppt-to-pdf-converter"],
 })

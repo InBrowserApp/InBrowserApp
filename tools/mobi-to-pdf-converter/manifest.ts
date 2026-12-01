@@ -16,4 +16,6 @@ export const tool = defineTool({
     "print",
     "converter",
   ],
+  relatedGroups: ["mobi-ebook"],
+  relatedTools: ["mobi-reader", "mobi-to-epub-converter"],
 })

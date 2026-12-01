@@ -14,4 +14,6 @@ export const tool = defineTool({
     "export",
     "editor",
   ],
+  relatedGroups: ["opml"],
+  relatedTools: ["xml-to-json-converter", "json-to-xml-converter"],
 })

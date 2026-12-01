@@ -4,4 +4,6 @@ export const tool = defineTool({
   category: "web",
   icon: "lock",
   tags: ["cipher", "rot13", "rot47", "encryption", "decryption", "text"],
+  relatedGroups: ["classical-ciphers"],
+  relatedTools: ["base64-encoder-decoder"],
 })

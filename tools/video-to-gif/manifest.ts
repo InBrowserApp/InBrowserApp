@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["image"],
   icon: "film",
   tags: ["video", "gif", "animation", "convert", "mp4", "webm", "clip", "trim"],
+  relatedGroups: ["animated-image-creation"],
+  relatedTools: ["gif-maker", "video-trimmer"],
 })

@@ -14,4 +14,9 @@ export const tool = defineTool({
     "text",
     "fast",
   ],
+  relatedGroups: ["murmurhash"],
+  relatedTools: [
+    "murmurhash3-x86-32-hash-text-or-file",
+    "murmurhash3-x86-128-hash-text-or-file",
+  ],
 })

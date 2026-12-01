@@ -11,4 +11,6 @@ export const tool = defineTool({
     "address book",
     "generator",
   ],
+  relatedGroups: ["vcard-contacts"],
+  relatedTools: ["vcard-csv-converter", "vcf-merger"],
 })

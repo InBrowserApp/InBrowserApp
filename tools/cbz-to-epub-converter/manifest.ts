@@ -13,4 +13,6 @@ export const tool = defineTool({
     "fixed layout",
     "converter",
   ],
+  relatedGroups: ["comic-book"],
+  relatedTools: ["epub-reader", "cbz-reader", "epub-validator"],
 })

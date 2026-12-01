@@ -14,4 +14,6 @@ export const tool = defineTool({
     "converter",
     "compression",
   ],
+  relatedGroups: ["web-fonts"],
+  relatedTools: ["font-subset-generator", "local-font-book"],
 })

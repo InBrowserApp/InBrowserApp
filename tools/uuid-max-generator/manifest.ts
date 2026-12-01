@@ -12,4 +12,5 @@ export const tool = defineTool({
     "rfc 9562",
   ],
   relatedGroups: ["uuid"],
+  relatedTools: ["uuid-nil-generator", "uuid-validator"],
 })

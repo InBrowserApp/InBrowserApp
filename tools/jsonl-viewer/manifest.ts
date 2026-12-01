@@ -14,4 +14,6 @@ export const tool = defineTool({
     "logs",
     "records",
   ],
+  relatedGroups: ["json-inspection"],
+  relatedTools: ["json-formatter", "jsonpath-tester"],
 })

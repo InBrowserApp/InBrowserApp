@@ -13,4 +13,6 @@ export const tool = defineTool({
     "text",
     "crypto",
   ],
+  relatedGroups: ["blake-hashes"],
+  relatedTools: ["blake3-hash-text-or-file", "blake2s-hash-text-or-file"],
 })

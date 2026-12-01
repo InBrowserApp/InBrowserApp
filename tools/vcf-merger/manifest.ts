@@ -12,4 +12,6 @@ export const tool = defineTool({
     "combine",
     "deduplicate",
   ],
+  relatedGroups: ["vcard-contacts"],
+  relatedTools: ["vcard-generator", "vcard-csv-converter"],
 })

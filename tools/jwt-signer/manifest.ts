@@ -17,4 +17,6 @@ export const tool = defineTool({
     "auth",
     "web",
   ],
+  relatedGroups: ["jwt"],
+  relatedTools: ["jwt-decoder-verifier"],
 })

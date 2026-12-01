@@ -13,4 +13,6 @@ export const tool = defineTool({
     "browser",
     "security",
   ],
+  relatedGroups: ["web-request-inspection"],
+  relatedTools: ["url-parser-builder", "jwt-decoder-verifier"],
 })

@@ -11,4 +11,6 @@ export const tool = defineTool({
     "midi converter",
     "tune book",
   ],
+  relatedGroups: ["abc-notation"],
+  relatedTools: ["abc-notation-previewer", "midi-player"],
 })

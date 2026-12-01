@@ -12,4 +12,6 @@ export const tool = defineTool({
     "manifest",
     "web",
   ],
+  relatedGroups: ["favicon-creation"],
+  relatedTools: ["image-to-ico", "image-resizer"],
 })

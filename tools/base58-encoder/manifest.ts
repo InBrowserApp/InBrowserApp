@@ -13,4 +13,6 @@ export const tool = defineTool({
     "file",
     "crypto",
   ],
+  relatedGroups: ["base58-encoding"],
+  relatedTools: ["base58-decoder", "base64-encoder-decoder"],
 })

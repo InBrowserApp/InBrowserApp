@@ -1,6 +1,8 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
+  relatedGroups: ["dns-records"],
+  relatedTools: ["dns-lookup", "ipfs-cid-calculator"],
   category: "ipfs",
   secondaryCategories: ["network"],
   icon: "link-2",

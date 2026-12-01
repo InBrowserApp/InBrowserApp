@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["pdf"],
   icon: "file-text",
   tags: ["rtf", "rich-text", "pdf", "document", "converter"],
+  relatedGroups: ["rtf"],
+  relatedTools: ["rtf-viewer"],
 })

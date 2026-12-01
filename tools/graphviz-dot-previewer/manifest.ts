@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["developer"],
   icon: "network",
   tags: ["graphviz", "dot", "graph", "layout", "preview", "pdf", "svg"],
+  relatedGroups: ["text-diagram-preview"],
+  relatedTools: ["mermaid-previewer", "mermaid-to-image-converter"],
 })

@@ -16,4 +16,6 @@ export const tool = defineTool({
     "offline",
     "document",
   ],
+  relatedGroups: ["mobi-ebook"],
+  relatedTools: ["mobi-to-epub-converter", "mobi-to-pdf-converter"],
 })

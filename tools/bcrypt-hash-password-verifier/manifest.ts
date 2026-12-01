@@ -12,4 +12,6 @@ export const tool = defineTool({
     "security",
     "crypto",
   ],
+  relatedGroups: ["bcrypt-password-hashing"],
+  relatedTools: ["bcrypt-hash-password", "password-strength-checker"],
 })

@@ -16,4 +16,6 @@ export const tool = defineTool({
     "jpg",
     "webp",
   ],
+  relatedGroups: ["image-file-optimization"],
+  relatedTools: ["png-optimizer", "image-resizer"],
 })

@@ -16,4 +16,6 @@ export const tool = defineTool({
     "decode",
     "decoder",
   ],
+  relatedGroups: ["basic-authentication"],
+  relatedTools: ["basic-auth-generator"],
 })

@@ -5,4 +5,5 @@ export const tool = defineTool({
   icon: "file-json-2",
   tags: ["code", "yaml", "toml", "converter"],
   relatedGroups: ["yaml-toml"],
+  relatedTools: ["toml-to-yaml-converter", "yaml-to-json-converter"],
 })

@@ -13,4 +13,6 @@ export const tool = defineTool({
     "token",
     "url",
   ],
+  relatedGroups: ["unique-identifiers"],
+  relatedTools: ["cuid2-generator", "uuid-v4-generator"],
 })

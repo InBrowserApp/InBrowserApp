@@ -13,4 +13,6 @@ export const tool = defineTool({
     "synthesizer",
     "midi to audio",
   ],
+  relatedGroups: ["midi-playback"],
+  relatedTools: ["midi-player", "midi-transposer"],
 })

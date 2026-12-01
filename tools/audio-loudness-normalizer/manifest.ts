@@ -13,4 +13,6 @@ export const tool = defineTool({
     "podcast",
     "wav",
   ],
+  relatedGroups: ["audio-cleanup"],
+  relatedTools: ["audio-noise-reduction", "audio-trimmer-merger"],
 })

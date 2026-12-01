@@ -24,4 +24,6 @@ export const tool = defineTool({
     "jpeg 2000",
     "zip",
   ],
+  relatedGroups: ["still-image-conversion"],
+  relatedTools: ["image-to-webp-converter", "image-to-jpg-converter"],
 })

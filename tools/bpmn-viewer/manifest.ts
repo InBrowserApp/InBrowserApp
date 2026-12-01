@@ -14,4 +14,6 @@ export const tool = defineTool({
     "pdf",
     "svg",
   ],
+  relatedGroups: ["bpmn"],
+  relatedTools: ["bpmn-to-pdf-converter"],
 })

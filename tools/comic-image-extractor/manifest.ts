@@ -16,4 +16,6 @@ export const tool = defineTool({
     "png",
     "zip",
   ],
+  relatedGroups: ["comic-book"],
+  relatedTools: ["images-to-cbz-converter", "cbz-reader", "cbr-reader"],
 })

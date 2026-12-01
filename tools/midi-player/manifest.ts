@@ -11,4 +11,6 @@ export const tool = defineTool({
     "playback",
     "music",
   ],
+  relatedGroups: ["midi-playback"],
+  relatedTools: ["midi-to-wav-converter", "midi-transposer"],
 })

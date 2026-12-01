@@ -1,6 +1,8 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
+  relatedGroups: ["stl-printing"],
+  relatedTools: ["stl-viewer", "step-viewer"],
   category: "3d-cad",
   icon: "arrow-left-right",
   tags: [

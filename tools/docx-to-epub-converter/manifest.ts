@@ -12,4 +12,10 @@ export const tool = defineTool({
     "reflowable",
     "converter",
   ],
+  relatedGroups: ["word-document"],
+  relatedTools: [
+    "microsoft-word-viewer",
+    "microsoft-word-to-pdf-converter",
+    "docx-to-markdown-converter",
+  ],
 })

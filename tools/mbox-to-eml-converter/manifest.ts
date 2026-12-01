@@ -15,4 +15,6 @@ export const tool = defineTool({
     "split",
     "zip",
   ],
+  relatedGroups: ["mailbox-files"],
+  relatedTools: ["mbox-viewer", "pst-viewer"],
 })

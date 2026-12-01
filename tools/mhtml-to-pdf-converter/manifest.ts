@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["pdf"],
   icon: "file-text",
   tags: ["mhtml", "mht", "pdf", "web archive", "document", "converter"],
+  relatedGroups: ["mhtml-document"],
+  relatedTools: ["mhtml-viewer", "mhtml-to-html-converter"],
 })

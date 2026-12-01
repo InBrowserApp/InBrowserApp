@@ -13,4 +13,6 @@ export const tool = defineTool({
     "text",
     "file",
   ],
+  relatedGroups: ["base16-encoding"],
+  relatedTools: ["base16-encoder", "base64-encoder-decoder"],
 })

@@ -16,4 +16,5 @@ export const tool = defineTool({
     "database",
   ],
   relatedGroups: ["uuid"],
+  relatedTools: ["uuid-decoder", "ulid-generator", "uuid-v4-generator"],
 })

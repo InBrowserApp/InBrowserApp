@@ -12,4 +12,6 @@ export const tool = defineTool({
     "salt",
     "offline",
   ],
+  relatedGroups: ["bcrypt-password-hashing"],
+  relatedTools: ["bcrypt-hash-password-verifier", "password-strength-checker"],
 })

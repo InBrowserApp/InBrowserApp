@@ -14,4 +14,6 @@ export const tool = defineTool({
     "export",
     "converter",
   ],
+  relatedGroups: ["epub-reading"],
+  relatedTools: ["epub-reader", "html-viewer", "epub-validator"],
 })

@@ -15,4 +15,6 @@ export const tool = defineTool({
     "jpeg2000",
     "ico",
   ],
+  relatedGroups: ["still-image-conversion"],
+  relatedTools: ["image-to-png-converter", "batch-image-converter"],
 })

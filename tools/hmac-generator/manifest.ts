@@ -12,4 +12,6 @@ export const tool = defineTool({
     "mac",
     "authentication",
   ],
+  relatedGroups: ["message-authentication"],
+  relatedTools: ["sha256-hash-text-or-file", "jwt-signer"],
 })

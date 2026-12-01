@@ -13,4 +13,10 @@ export const tool = defineTool({
     "interface",
     "endpoints",
   ],
+  relatedGroups: ["device-inspection"],
+  relatedTools: [
+    "hid-report-viewer",
+    "serial-terminal",
+    "bluetooth-le-explorer",
+  ],
 })

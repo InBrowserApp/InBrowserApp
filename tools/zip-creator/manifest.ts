@@ -14,4 +14,6 @@ export const tool = defineTool({
     "encryption",
     "aes-256",
   ],
+  relatedGroups: ["archive-files"],
+  relatedTools: ["archive-viewer", "7z-to-zip-converter"],
 })

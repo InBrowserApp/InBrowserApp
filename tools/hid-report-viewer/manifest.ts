@@ -12,4 +12,6 @@ export const tool = defineTool({
     "hex",
     "usage page",
   ],
+  relatedGroups: ["device-inspection"],
+  relatedTools: ["usb-device-inspector", "bluetooth-le-explorer"],
 })

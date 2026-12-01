@@ -5,4 +5,6 @@ export const tool = defineTool({
   secondaryCategories: ["document"],
   icon: "file-text",
   tags: ["ipynb", "jupyter", "notebook", "pdf", "converter", "print", "colab"],
+  relatedGroups: ["notebook-document"],
+  relatedTools: ["notebook-viewer", "notebook-export", "pdf-viewer"],
 })

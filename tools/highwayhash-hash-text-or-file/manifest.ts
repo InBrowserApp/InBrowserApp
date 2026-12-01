@@ -13,4 +13,6 @@ export const tool = defineTool({
     "text",
     "fast",
   ],
+  relatedGroups: ["keyed-hashes"],
+  relatedTools: ["siphash-2-4-hash-text-or-file", "hmac-generator"],
 })

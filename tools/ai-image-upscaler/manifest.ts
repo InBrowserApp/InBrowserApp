@@ -12,4 +12,6 @@ export const tool = defineTool({
     "photo",
     "realesrgan",
   ],
+  relatedGroups: ["image-dimensions"],
+  relatedTools: ["image-resizer", "image-comparator"],
 })

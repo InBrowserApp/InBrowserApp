@@ -15,4 +15,6 @@ export const tool = defineTool({
     "otpauth",
     "qr",
   ],
+  relatedGroups: ["authentication"],
+  relatedTools: ["qr-code-reader", "random-password-generator"],
 })
