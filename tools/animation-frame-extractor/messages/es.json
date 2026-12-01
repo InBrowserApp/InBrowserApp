@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Elegir una animación",
+  "changeFile": "Cambiar animación",
+  "dropHint": "o arrastra una animación aquí",
+  "opening": "Abriendo animación…",
+  "invalid": "Elige un GIF animado, APNG o WebP animado válido.",
+  "preview": "Vista previa del fotograma",
+  "frame": "Número de fotograma",
+  "frameCount": "Fotograma {current} de {total}",
+  "duration": "Duración del fotograma: {duration} ms",
+  "previous": "Fotograma anterior",
+  "next": "Fotograma siguiente",
+  "loadingFrame": "Cargando fotograma…",
+  "downloadFrame": "Descargar fotograma en PNG",
+  "downloadZip": "Descargar todos los fotogramas en ZIP",
+  "zipProgress": "Preparando ZIP: {done} de {total} fotogramas",
+  "cancel": "Cancelar",
+  "frameError": "No se pudo leer el fotograma. Prueba con otro o vuelve a abrir la animación.",
+  "zipError": "No se pudo preparar el ZIP. Vuelve a intentarlo o descarga los fotogramas por separado."
+}

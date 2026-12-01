@@ -1,27 +1,13 @@
 import { createApngEncoder } from "../apng-encoder"
 import { createGifEncoder } from "../gif-encoder"
-import { readApng } from "./apng"
-import { orientationTransform } from "./orientation"
-import type {
-  AnimationFormat,
-  ConversionResult,
-  DecodedAnimation,
-  Frame,
-  OutputFormat,
-} from "./types"
-import { readAnimatedWebp } from "./webp"
+import { canvasContext, createFrameRenderer, readAnimation } from "./frames"
+import type { AnimationFormat, ConversionResult, OutputFormat } from "./types"
 
 const limits = {
   gif: { dimension: 65535, plays: 65536 },
   webp: { dimension: 16383, plays: 65535 },
   apng: { dimension: Infinity, plays: 0xffff_ffff },
   avif: { dimension: 65536, plays: 0x8000_0000 },
-}
-
-function canvasContext(canvas: OffscreenCanvas) {
-  const context = canvas.getContext("2d", { willReadFrequently: true })
-  if (!context) throw new Error("failed")
-  return context
 }
 
 function gifEncoder(width: number, height: number, plays: number) {
@@ -88,41 +74,6 @@ async function createEncoder(
   }
 }
 
-async function readAnimation(
-  buffer: ArrayBuffer,
-  format: AnimationFormat
-): Promise<DecodedAnimation> {
-  if (format === "avif") return (await import("./avif")).readAvif(buffer)
-  if (format === "gif") return (await import("./gif")).readGif(buffer)
-  const parsed = format === "apng" ? readApng(buffer) : readAnimatedWebp(buffer)
-  return { ...parsed, count: parsed.frames.length }
-}
-
-async function drawFrame(
-  context: OffscreenCanvasRenderingContext2D,
-  frame: Frame<Blob | ImageData>
-) {
-  const { x, y, width, height, blend } = frame
-  const media = frame.image()
-  if (media instanceof ImageData && !blend) {
-    context.putImageData(media, x, y)
-    return
-  }
-  const bitmap = await createImageBitmap(media, {
-    imageOrientation: "none",
-  }).catch((reason: unknown) => {
-    throw new Error("invalid", { cause: reason })
-  })
-  try {
-    if (bitmap.width !== width || bitmap.height !== height)
-      throw new Error("invalid")
-    if (!blend) context.clearRect(x, y, width, height)
-    context.drawImage(bitmap, x, y)
-  } finally {
-    bitmap.close()
-  }
-}
-
 // APNG makes motion preview available even where native AVIF animation playback
 // differs. The preview uses the rendered source frames at a smaller resolution.
 function avifPreview(
@@ -158,7 +109,7 @@ export async function encodeAnimation(
   requireAnimation = false
 ): Promise<ConversionResult> {
   const input = await readAnimation(await file.arrayBuffer(), format)
-  const { width, height, plays, frames, count, orientation } = input
+  const { width, height, plays, count } = input
   const limit = limits[target]
   let encoder: Encoder | undefined
   try {
@@ -170,17 +121,12 @@ export async function encodeAnimation(
     ) {
       throw new Error("limit")
     }
-    const canvas = new OffscreenCanvas(width, height)
-    const context = canvasContext(canvas)
-    const outputWidth = orientation >= 5 ? height : width
-    const outputHeight = orientation >= 5 ? width : height
-    const output =
-      orientation === 1
-        ? context
-        : canvasContext(new OffscreenCanvas(outputWidth, outputHeight))
-    if (orientation !== 1) {
-      output.setTransform(...orientationTransform(orientation, width, height))
-    }
+    const renderer = createFrameRenderer(input)
+    const {
+      context: output,
+      width: outputWidth,
+      height: outputHeight,
+    } = renderer
 
     encoder = await createEncoder(
       target,
@@ -193,25 +139,10 @@ export async function encodeAnimation(
       target === "avif"
         ? avifPreview(outputWidth, outputHeight, count, plays)
         : undefined
-    for (const frame of frames) {
-      const { x, y, width: w, height: h } = frame
-      const bounds = [x, y, w, h] as const
-      const previous =
-        frame.dispose === "previous" ? context.getImageData(...bounds) : null
-      await drawFrame(context, frame)
-      // Resolve frame offsets and disposal in source coordinates before orienting.
-      if (output !== context) {
-        output.clearRect(0, 0, width, height)
-        output.drawImage(canvas, 0, 0)
-      }
-      await encoder.addFrame(output, frame.delay)
-      preview?.addFrame(output, frame.delay)
-
-      if (previous) context.putImageData(previous, x, y)
-      if (frame.dispose === "background") {
-        context.clearRect(...bounds)
-      }
-    }
+    await renderer.visitFrames(async (frame, delay) => {
+      await encoder!.addFrame(frame, delay)
+      preview?.addFrame(frame, delay)
+    })
 
     const animation = await encoder.finish()
     const dimensions = { animation, width: outputWidth, height: outputHeight }

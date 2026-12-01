@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Scegli un’animazione",
+  "changeFile": "Cambia animazione",
+  "dropHint": "o trascina qui un’animazione",
+  "opening": "Apertura dell’animazione…",
+  "invalid": "Scegli un file animato valido in formato GIF, APNG o WebP.",
+  "preview": "Anteprima del fotogramma",
+  "frame": "Numero del fotogramma",
+  "frameCount": "Fotogramma {current} di {total}",
+  "duration": "Durata del fotogramma: {duration} ms",
+  "previous": "Fotogramma precedente",
+  "next": "Fotogramma successivo",
+  "loadingFrame": "Caricamento del fotogramma…",
+  "downloadFrame": "Scarica il fotogramma in PNG",
+  "downloadZip": "Scarica tutti i fotogrammi in ZIP",
+  "zipProgress": "Preparazione dello ZIP: {done} fotogrammi su {total}",
+  "cancel": "Annulla",
+  "frameError": "Impossibile leggere il fotogramma. Provane un altro o riapri l’animazione.",
+  "zipError": "Impossibile preparare lo ZIP. Riprova o scarica i fotogrammi singolarmente."
+}

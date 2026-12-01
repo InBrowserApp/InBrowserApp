@@ -2473,6 +2473,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "animation-frame-extractor",
+    category: "image",
+    icon: "layers",
+    tags: ["gif", "apng", "webp", "animation", "frames", "png", "zip"],
+    locales: {
+      ar: {
+        name: "أداة استخراج إطارات الصور المتحركة",
+        description:
+          "استخرج الإطارات من GIF وAPNG وWebP المتحركة. عاين كل إطار، ونزّله بصيغة PNG، أو احفظ كل الإطارات ومدد عرضها في ملف ZIP.",
+      },
+      de: {
+        name: "Einzelbilder aus Animationen extrahieren",
+        description:
+          "Extrahiere Einzelbilder aus GIF, APNG und animiertem WebP. Prüfe jedes Bild, lade ein PNG herunter oder speichere alle Bilder und ihre Anzeigedauer in einer ZIP-Datei.",
+      },
+      en: {
+        name: "Animation Frame Extractor",
+        description:
+          "Extract frames from GIF, APNG, and animated WebP. Preview each frame, download a PNG, or save every frame and its timing in a ZIP file.",
+      },
+      es: {
+        name: "Extraer fotogramas de una animación",
+        description:
+          "Extrae fotogramas de GIF, APNG y WebP animados. Revisa cada fotograma, descarga un PNG o guarda todos los fotogramas y su duración en un ZIP.",
+      },
+      fr: {
+        name: "Extraire les images d’une animation",
+        description:
+          "Extrayez les images des GIF, APNG et WebP animés. Prévisualisez chaque image, téléchargez un PNG ou enregistrez toutes les images et leurs durées dans un ZIP.",
+      },
+      he: {
+        name: "חילוץ פריימים מאנימציה",
+        description:
+          "חלצו פריימים מקובצי GIF,‏ APNG ו-WebP מונפש. צפו בכל פריים והורידו אותו כ-PNG, או שמרו את כל הפריימים עם זמני התצוגה שלהם בקובץ ZIP.",
+      },
+      hi: {
+        name: "ऐनिमेशन फ़्रेम एक्सट्रैक्टर",
+        description:
+          "GIF, APNG और ऐनिमेटेड WebP से फ़्रेम निकालें। हर फ़्रेम का प्रीव्यू देखें, अलग PNG डाउनलोड करें या सभी फ़्रेम और उनके दिखने की अवधि एक ZIP में सेव करें।",
+      },
+      id: {
+        name: "Ekstrak Frame Animasi",
+        description:
+          "Ekstrak frame dari GIF, APNG, dan WebP animasi. Lihat pratinjau tiap frame, unduh PNG, atau simpan semua frame beserta durasinya dalam berkas ZIP.",
+      },
+      it: {
+        name: "Estrai fotogrammi da animazioni",
+        description:
+          "Estrai fotogrammi da GIF, APNG e WebP animati. Visualizza ogni fotogramma, scarica un PNG o salva tutti i fotogrammi con la relativa durata in un file ZIP.",
+      },
+      ja: {
+        name: "アニメーションのフレーム抽出",
+        description:
+          "GIF、APNG、アニメーション WebP からフレームを抽出します。1 フレームずつプレビューし、PNG で保存したり、全フレームと表示時間をまとめて ZIP で保存したりできます。",
+      },
+      ko: {
+        name: "애니메이션 프레임 추출",
+        description:
+          "GIF, APNG, 움직이는 WebP에서 프레임을 추출하세요. 각 프레임을 미리 보고 PNG로 다운로드하거나, 모든 프레임과 표시 시간을 ZIP 파일로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Bingkai Animasi",
+        description:
+          "Ekstrak bingkai daripada GIF, APNG dan WebP beranimasi. Pratonton setiap bingkai, muat turun PNG atau simpan semua bingkai dan tempohnya dalam fail ZIP.",
+      },
+      nl: {
+        name: "Frames uit animaties halen",
+        description:
+          "Haal frames uit GIF, APNG en geanimeerde WebP. Bekijk elk frame, download een PNG of sla alle frames met hun weergaveduur op in één ZIP-bestand.",
+      },
+      no: {
+        name: "Hent ut bilderuter fra animasjoner",
+        description:
+          "Hent ut bilderuter fra GIF, APNG og animert WebP. Forhåndsvis enkeltbilder, last ned som PNG eller lagre alle rutene med visningstider i en ZIP-fil.",
+      },
+      pl: {
+        name: "Wyodrębnianie klatek animacji",
+        description:
+          "Wyodrębnij klatki z GIF, APNG lub animowanego WebP. Sprawdź podgląd, pobierz wybraną klatkę jako PNG lub zapisz wszystkie klatki i czasy ich wyświetlania w ZIP.",
+      },
+      pt: {
+        name: "Extrair quadros de animações",
+        description:
+          "Extraia quadros de GIF, APNG e WebP animados. Confira cada quadro, baixe um PNG ou salve todos os quadros com suas durações em um arquivo ZIP.",
+      },
+      ru: {
+        name: "Извлечение кадров анимации",
+        description:
+          "Извлеките кадры из GIF, APNG и анимированных WebP. Просматривайте отдельные кадры, скачивайте их в PNG или сохраняйте все кадры с их длительностью в ZIP.",
+      },
+      sv: {
+        name: "Extrahera bildrutor från animationer",
+        description:
+          "Extrahera bildrutor från GIF, APNG och animerad WebP. Förhandsgranska varje ruta, ladda ned en PNG-fil eller spara alla rutor med visningstider i en ZIP-fil.",
+      },
+      th: {
+        name: "แยกเฟรมภาพเคลื่อนไหว",
+        description:
+          "แยกเฟรมจาก GIF, APNG และ WebP แบบเคลื่อนไหว ดูตัวอย่างทีละเฟรม ดาวน์โหลดเป็น PNG หรือบันทึกทุกเฟรมพร้อมระยะเวลาแสดงผลในไฟล์ ZIP",
+      },
+      tr: {
+        name: "Animasyondan Kare Çıkarma",
+        description:
+          "GIF, APNG ve animasyonlu WebP dosyalarından kare çıkarın. Her kareyi önizleyin, PNG olarak indirin veya tüm kareleri görüntülenme süreleriyle birlikte bir ZIP dosyasına kaydedin.",
+      },
+      vi: {
+        name: "Tách khung hình từ ảnh động",
+        description:
+          "Tách khung hình từ GIF, APNG và WebP động. Xem trước từng khung hình, tải một ảnh PNG hoặc lưu tất cả khung hình cùng thời lượng vào tệp ZIP.",
+      },
+      "zh-CN": {
+        name: "动图帧提取",
+        description:
+          "从 GIF、APNG 和 WebP 动图中提取帧。逐帧预览、下载单帧 PNG，或将所有帧及其播放时长一起保存为 ZIP。",
+      },
+      "zh-TW": {
+        name: "動畫影格擷取",
+        description:
+          "從 GIF、APNG 和 WebP 動畫擷取影格。逐格預覽並下載 PNG，或將所有影格及顯示時間儲存成 ZIP 檔案。",
+      },
+    },
+  },
+  {
     slug: "apk-manifest-viewer",
     category: "developer",
     icon: "file-cog",

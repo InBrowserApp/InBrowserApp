@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-webp-to-gif-converter",
   },
   {
+    category: "image",
+    name: "Wyodrębnianie klatek animacji",
+    slug: "animation-frame-extractor",
+  },
+  {
     category: "developer",
     name: "Przeglądarka manifestu APK",
     slug: "apk-manifest-viewer",

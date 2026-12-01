@@ -18,7 +18,8 @@
     "./webp-container": "./src/webp-container.ts",
     "./apng-encoder": "./src/apng-encoder.ts",
     "./animation-conversion": "./src/animation-conversion/convert.ts",
-    "./video": "./src/video.ts"
+    "./video": "./src/video.ts",
+    "./animation-frames": "./src/animation-conversion/frames.ts"
   },
   "dependencies": {
     "@bjorn3/browser_wasi_shim": "catalog:",

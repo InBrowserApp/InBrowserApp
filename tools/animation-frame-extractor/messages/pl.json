@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Wybierz animację",
+  "changeFile": "Zmień animację",
+  "dropHint": "lub upuść animację tutaj",
+  "opening": "Otwieranie animacji…",
+  "invalid": "Wybierz prawidłowy animowany plik GIF, APNG lub WebP.",
+  "preview": "Podgląd klatki",
+  "frame": "Numer klatki",
+  "frameCount": "Klatka {current} z {total}",
+  "duration": "Czas wyświetlania klatki: {duration} ms",
+  "previous": "Poprzednia klatka",
+  "next": "Następna klatka",
+  "loadingFrame": "Wczytywanie klatki…",
+  "downloadFrame": "Pobierz klatkę jako PNG",
+  "downloadZip": "Pobierz wszystkie klatki jako ZIP",
+  "zipProgress": "Pakowanie klatek do ZIP: {done} z {total}",
+  "cancel": "Anuluj",
+  "frameError": "Nie udało się odczytać tej klatki. Wybierz inną klatkę lub otwórz animację ponownie.",
+  "zipError": "Nie udało się przygotować archiwum ZIP. Spróbuj ponownie lub pobierz klatki osobno."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih animasi",
+  "changeFile": "Ganti animasi",
+  "dropHint": "atau letakkan animasi di sini",
+  "opening": "Membuka animasi…",
+  "invalid": "Pilih berkas GIF, APNG, atau WebP animasi yang valid.",
+  "preview": "Pratinjau frame",
+  "frame": "Nomor frame",
+  "frameCount": "Frame {current} dari {total}",
+  "duration": "Durasi frame: {duration} ms",
+  "previous": "Frame sebelumnya",
+  "next": "Frame berikutnya",
+  "loadingFrame": "Memuat frame…",
+  "downloadFrame": "Unduh frame PNG",
+  "downloadZip": "Unduh semua frame sebagai ZIP",
+  "zipProgress": "Menyiapkan ZIP ({done}/{total} frame)",
+  "cancel": "Batal",
+  "frameError": "Frame ini tidak dapat dibaca. Coba frame lain atau buka kembali animasinya.",
+  "zipError": "ZIP tidak dapat dibuat. Coba lagi atau unduh frame satu per satu."
+}

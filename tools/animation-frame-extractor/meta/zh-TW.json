@@ -1,0 +1,4 @@
+{
+  "name": "動畫影格擷取",
+  "description": "從 GIF、APNG 和 WebP 動畫擷取影格。逐格預覽並下載 PNG，或將所有影格及顯示時間儲存成 ZIP 檔案。"
+}

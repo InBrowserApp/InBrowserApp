@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih animasi",
+  "changeFile": "Tukar animasi",
+  "dropHint": "atau lepaskan animasi di sini",
+  "opening": "Membuka animasi…",
+  "invalid": "Pilih fail GIF, APNG atau WebP beranimasi yang sah.",
+  "preview": "Pratonton bingkai",
+  "frame": "Nombor bingkai",
+  "frameCount": "Bingkai {current} daripada {total}",
+  "duration": "Tempoh bingkai: {duration} ms",
+  "previous": "Bingkai sebelumnya",
+  "next": "Bingkai seterusnya",
+  "loadingFrame": "Memuatkan bingkai…",
+  "downloadFrame": "Muat turun bingkai PNG",
+  "downloadZip": "Muat turun semua bingkai sebagai ZIP",
+  "zipProgress": "Menyediakan ZIP ({done}/{total} bingkai)",
+  "cancel": "Batal",
+  "frameError": "Bingkai ini tidak dapat dibaca. Cuba bingkai lain atau buka semula animasi.",
+  "zipError": "ZIP tidak dapat disediakan. Cuba lagi atau muat turun bingkai satu demi satu."
+}

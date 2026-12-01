@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choose an animation",
+  "changeFile": "Change animation",
+  "dropHint": "or drop an animation here",
+  "opening": "Opening animation…",
+  "invalid": "Choose a valid animated GIF, APNG, or WebP.",
+  "preview": "Frame preview",
+  "frame": "Frame number",
+  "frameCount": "Frame {current} of {total}",
+  "duration": "Frame duration: {duration} ms",
+  "previous": "Previous frame",
+  "next": "Next frame",
+  "loadingFrame": "Loading frame…",
+  "downloadFrame": "Download frame PNG",
+  "downloadZip": "Download all frames as ZIP",
+  "zipProgress": "Preparing ZIP: {done} of {total} frames",
+  "cancel": "Cancel",
+  "frameError": "Could not read this frame. Try another frame or reopen the animation.",
+  "zipError": "Could not prepare the ZIP. Try again or download frames individually."
+}
