@@ -8198,6 +8198,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["basic-auth-decoder"],
   },
   {
+    slug: "basketball-tactics-board",
+    category: "misc",
+    icon: "circle-dot",
+    tags: [
+      "basketball tactics board",
+      "basketball play designer",
+      "basketball court diagram",
+      "half court basketball",
+      "draw basketball plays",
+      "coaching whiteboard",
+      "basketball plays PNG",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة تكتيكية لكرة السلة",
+        description:
+          "ارسم خطط كرة السلة على نصف الملعب أو الملعب الكامل. حرّك لاعبي الهجوم والدفاع، ووضّح القطع والتمريرات بالأسهم، ونزّل المخطّط بصيغة PNG.",
+      },
+      de: {
+        name: "Basketball-Taktiktafel",
+        description:
+          "Zeichne Basketball-Spielzüge auf dem Halb- oder Ganzfeld. Verschiebe Angreifer und Verteidiger, zeige Cuts und Pässe mit Pfeilen und speichere das Spielzugdiagramm als PNG.",
+      },
+      en: {
+        name: "Basketball Tactics Board",
+        description:
+          "Draw basketball plays on a half court or full court. Move offensive and defensive players, show cuts and passes with arrows, and download a PNG play diagram.",
+      },
+      es: {
+        name: "Pizarra táctica de baloncesto",
+        description:
+          "Dibuja jugadas de baloncesto en media pista o pista completa. Coloca atacantes y defensores, marca cortes y pases con flechas y descarga el esquema en PNG.",
+      },
+      fr: {
+        name: "Tableau tactique de basket",
+        description:
+          "Dessinez des systèmes de basket sur un demi-terrain ou un terrain entier. Placez attaquants et défenseurs, tracez les déplacements et les passes, puis téléchargez le schéma en PNG.",
+      },
+      he: {
+        name: "לוח טקטי לכדורסל",
+        description:
+          "שרטטו תרגילי כדורסל על חצי מגרש או מגרש שלם. הזיזו שחקני התקפה והגנה, סמנו חיתוכים ומסירות בחצים והורידו את התרשים כתמונת PNG.",
+      },
+      hi: {
+        name: "बास्केटबॉल टैक्टिक्स बोर्ड",
+        description:
+          "हाफ़ कोर्ट या फ़ुल कोर्ट पर बास्केटबॉल की रणनीति बनाएँ। अटैक और डिफ़ेंस के खिलाड़ियों की जगह बदलें, कट और पास को तीरों से दिखाएँ और प्ले का चित्र PNG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Papan Taktik Bola Basket",
+        description:
+          "Gambar pola permainan bola basket di setengah lapangan atau lapangan penuh. Pindahkan penyerang dan pemain bertahan, tunjukkan gerakan tanpa bola dan operan dengan panah, lalu unduh diagram sebagai PNG.",
+      },
+      it: {
+        name: "Lavagna tattica di basket",
+        description:
+          "Disegna schemi di basket a metà campo o a campo intero. Posiziona attaccanti e difensori, traccia tagli e passaggi con le frecce e scarica lo schema in PNG.",
+      },
+      ja: {
+        name: "バスケットボール戦術ボード",
+        description:
+          "ハーフコートやフルコートでバスケットボールの戦術図を作れます。攻守の選手を動かし、カットやパスを矢印で示して、PNG で保存できます。",
+      },
+      ko: {
+        name: "농구 전술판",
+        description:
+          "하프 코트나 풀 코트에 농구 전술을 그리세요. 공격과 수비 선수를 배치하고, 컷인과 패스를 화살표로 표시해 전술도를 PNG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Taktik Bola Keranjang",
+        description:
+          "Lakar corak permainan bola keranjang pada separuh gelanggang atau gelanggang penuh. Alih pemain penyerang dan pemain bertahan, tunjukkan larian dan hantaran dengan anak panah, lalu muat turun gambar rajah sebagai PNG.",
+      },
+      nl: {
+        name: "Tactiekbord voor basketbal",
+        description:
+          "Teken basketbaltactieken op een half of heel veld. Verplaats aanvallers en verdedigers, teken cuts en passes met pijlen en download het diagram als PNG.",
+      },
+      no: {
+        name: "Taktikktavle for basketball",
+        description:
+          "Tegn basketballtaktikk på halv- eller helbane. Flytt angreps- og forsvarsspillere, vis kutt og pasninger med piler, og last ned diagrammet som PNG.",
+      },
+      pl: {
+        name: "Tablica taktyczna do koszykówki",
+        description:
+          "Rozrysuj zagrywki na połowie lub na całym boisku do koszykówki. Przesuwaj atakujących i obrońców, zaznaczaj ścięcia i podania strzałkami oraz pobierz schemat jako PNG.",
+      },
+      pt: {
+        name: "Quadro tático de basquete",
+        description:
+          "Desenhe jogadas de basquete em meia quadra ou na quadra inteira. Posicione atacantes e defensores, indique cortes e passes com setas e baixe o esquema em PNG.",
+      },
+      ru: {
+        name: "Баскетбольная тактическая доска",
+        description:
+          "Рисуйте баскетбольные комбинации на половине или на всей площадке. Перемещайте игроков атаки и защиты, отмечайте открывания и передачи стрелками и скачивайте схему в PNG.",
+      },
+      sv: {
+        name: "Taktiktavla för basket",
+        description:
+          "Rita spelupplägg på en halv eller hel basketplan. Flytta anfallare och försvarare, visa cuts och passningar med pilar och ladda ned diagrammet som PNG.",
+      },
+      th: {
+        name: "กระดานแทคติกบาสเกตบอล",
+        description:
+          "วาดแผนบาสเกตบอลแบบครึ่งสนามหรือเต็มสนาม ย้ายผู้เล่นฝ่ายรุกและฝ่ายรับ ใช้ลูกศรแสดงการวิ่งตัดและการจ่ายบอล แล้วดาวน์โหลดภาพแผนการเล่นเป็น PNG",
+      },
+      tr: {
+        name: "Basketbol Taktik Tahtası",
+        description:
+          "Yarı veya tam sahada basketbol setleri çizin. Hücum ve savunma oyuncularını taşıyın, katları ve pasları oklarla gösterin, oyun diyagramını PNG olarak indirin.",
+      },
+      vi: {
+        name: "Bảng chiến thuật bóng rổ",
+        description:
+          "Vẽ chiến thuật bóng rổ trên nửa sân hoặc toàn sân. Bố trí cầu thủ tấn công và phòng ngự, vẽ đường chạy cắt và đường chuyền, rồi tải sơ đồ dưới dạng PNG.",
+      },
+      "zh-CN": {
+        name: "篮球战术板",
+        description:
+          "在半场或全场绘制篮球战术图。摆放进攻和防守球员，用箭头标注空切、跑位和传球路线，并下载 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "籃球戰術板",
+        description:
+          "在半場或全場繪製籃球戰術圖。安排進攻與防守球員，以箭頭標示空手切入、跑位和傳球路線，並下載 PNG 圖片。",
+      },
+    },
+    relatedGroups: ["sports-diagrams"],
+  },
+  {
     slug: "batch-file-renamer",
     category: "developer",
     icon: "file-pen-line",
@@ -102144,6 +102276,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["basic-authentication"],
     relatedTools: ["basic-auth-decoder"],
+  },
+  "basketball-tactics-board": {
+    slug: "basketball-tactics-board",
+    category: "misc",
+    icon: "circle-dot",
+    tags: [
+      "basketball tactics board",
+      "basketball play designer",
+      "basketball court diagram",
+      "half court basketball",
+      "draw basketball plays",
+      "coaching whiteboard",
+      "basketball plays PNG",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة تكتيكية لكرة السلة",
+        description:
+          "ارسم خطط كرة السلة على نصف الملعب أو الملعب الكامل. حرّك لاعبي الهجوم والدفاع، ووضّح القطع والتمريرات بالأسهم، ونزّل المخطّط بصيغة PNG.",
+      },
+      de: {
+        name: "Basketball-Taktiktafel",
+        description:
+          "Zeichne Basketball-Spielzüge auf dem Halb- oder Ganzfeld. Verschiebe Angreifer und Verteidiger, zeige Cuts und Pässe mit Pfeilen und speichere das Spielzugdiagramm als PNG.",
+      },
+      en: {
+        name: "Basketball Tactics Board",
+        description:
+          "Draw basketball plays on a half court or full court. Move offensive and defensive players, show cuts and passes with arrows, and download a PNG play diagram.",
+      },
+      es: {
+        name: "Pizarra táctica de baloncesto",
+        description:
+          "Dibuja jugadas de baloncesto en media pista o pista completa. Coloca atacantes y defensores, marca cortes y pases con flechas y descarga el esquema en PNG.",
+      },
+      fr: {
+        name: "Tableau tactique de basket",
+        description:
+          "Dessinez des systèmes de basket sur un demi-terrain ou un terrain entier. Placez attaquants et défenseurs, tracez les déplacements et les passes, puis téléchargez le schéma en PNG.",
+      },
+      he: {
+        name: "לוח טקטי לכדורסל",
+        description:
+          "שרטטו תרגילי כדורסל על חצי מגרש או מגרש שלם. הזיזו שחקני התקפה והגנה, סמנו חיתוכים ומסירות בחצים והורידו את התרשים כתמונת PNG.",
+      },
+      hi: {
+        name: "बास्केटबॉल टैक्टिक्स बोर्ड",
+        description:
+          "हाफ़ कोर्ट या फ़ुल कोर्ट पर बास्केटबॉल की रणनीति बनाएँ। अटैक और डिफ़ेंस के खिलाड़ियों की जगह बदलें, कट और पास को तीरों से दिखाएँ और प्ले का चित्र PNG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Papan Taktik Bola Basket",
+        description:
+          "Gambar pola permainan bola basket di setengah lapangan atau lapangan penuh. Pindahkan penyerang dan pemain bertahan, tunjukkan gerakan tanpa bola dan operan dengan panah, lalu unduh diagram sebagai PNG.",
+      },
+      it: {
+        name: "Lavagna tattica di basket",
+        description:
+          "Disegna schemi di basket a metà campo o a campo intero. Posiziona attaccanti e difensori, traccia tagli e passaggi con le frecce e scarica lo schema in PNG.",
+      },
+      ja: {
+        name: "バスケットボール戦術ボード",
+        description:
+          "ハーフコートやフルコートでバスケットボールの戦術図を作れます。攻守の選手を動かし、カットやパスを矢印で示して、PNG で保存できます。",
+      },
+      ko: {
+        name: "농구 전술판",
+        description:
+          "하프 코트나 풀 코트에 농구 전술을 그리세요. 공격과 수비 선수를 배치하고, 컷인과 패스를 화살표로 표시해 전술도를 PNG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Taktik Bola Keranjang",
+        description:
+          "Lakar corak permainan bola keranjang pada separuh gelanggang atau gelanggang penuh. Alih pemain penyerang dan pemain bertahan, tunjukkan larian dan hantaran dengan anak panah, lalu muat turun gambar rajah sebagai PNG.",
+      },
+      nl: {
+        name: "Tactiekbord voor basketbal",
+        description:
+          "Teken basketbaltactieken op een half of heel veld. Verplaats aanvallers en verdedigers, teken cuts en passes met pijlen en download het diagram als PNG.",
+      },
+      no: {
+        name: "Taktikktavle for basketball",
+        description:
+          "Tegn basketballtaktikk på halv- eller helbane. Flytt angreps- og forsvarsspillere, vis kutt og pasninger med piler, og last ned diagrammet som PNG.",
+      },
+      pl: {
+        name: "Tablica taktyczna do koszykówki",
+        description:
+          "Rozrysuj zagrywki na połowie lub na całym boisku do koszykówki. Przesuwaj atakujących i obrońców, zaznaczaj ścięcia i podania strzałkami oraz pobierz schemat jako PNG.",
+      },
+      pt: {
+        name: "Quadro tático de basquete",
+        description:
+          "Desenhe jogadas de basquete em meia quadra ou na quadra inteira. Posicione atacantes e defensores, indique cortes e passes com setas e baixe o esquema em PNG.",
+      },
+      ru: {
+        name: "Баскетбольная тактическая доска",
+        description:
+          "Рисуйте баскетбольные комбинации на половине или на всей площадке. Перемещайте игроков атаки и защиты, отмечайте открывания и передачи стрелками и скачивайте схему в PNG.",
+      },
+      sv: {
+        name: "Taktiktavla för basket",
+        description:
+          "Rita spelupplägg på en halv eller hel basketplan. Flytta anfallare och försvarare, visa cuts och passningar med pilar och ladda ned diagrammet som PNG.",
+      },
+      th: {
+        name: "กระดานแทคติกบาสเกตบอล",
+        description:
+          "วาดแผนบาสเกตบอลแบบครึ่งสนามหรือเต็มสนาม ย้ายผู้เล่นฝ่ายรุกและฝ่ายรับ ใช้ลูกศรแสดงการวิ่งตัดและการจ่ายบอล แล้วดาวน์โหลดภาพแผนการเล่นเป็น PNG",
+      },
+      tr: {
+        name: "Basketbol Taktik Tahtası",
+        description:
+          "Yarı veya tam sahada basketbol setleri çizin. Hücum ve savunma oyuncularını taşıyın, katları ve pasları oklarla gösterin, oyun diyagramını PNG olarak indirin.",
+      },
+      vi: {
+        name: "Bảng chiến thuật bóng rổ",
+        description:
+          "Vẽ chiến thuật bóng rổ trên nửa sân hoặc toàn sân. Bố trí cầu thủ tấn công và phòng ngự, vẽ đường chạy cắt và đường chuyền, rồi tải sơ đồ dưới dạng PNG.",
+      },
+      "zh-CN": {
+        name: "篮球战术板",
+        description:
+          "在半场或全场绘制篮球战术图。摆放进攻和防守球员，用箭头标注空切、跑位和传球路线，并下载 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "籃球戰術板",
+        description:
+          "在半場或全場繪製籃球戰術圖。安排進攻與防守球員，以箭頭標示空手切入、跑位和傳球路線，並下載 PNG 圖片。",
+      },
+    },
+    relatedGroups: ["sports-diagrams"],
   },
   "batch-file-renamer": {
     slug: "batch-file-renamer",

@@ -313,6 +313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
+    category: "misc",
+    name: "Баскетбольная тактическая доска",
+    slug: "basketball-tactics-board",
+  },
+  {
     category: "developer",
     name: "Пакетное переименование файлов",
     slug: "batch-file-renamer",

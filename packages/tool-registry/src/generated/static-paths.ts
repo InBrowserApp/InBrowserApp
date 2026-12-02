@@ -5706,6 +5706,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "basketball-tactics-board",
+    language: "ar",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "de",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "en",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "es",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "fr",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "he",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "hi",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "id",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "it",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "ja",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "ko",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "ms",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "nl",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "no",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "pl",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "pt",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "ru",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "sv",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "th",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "tr",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "vi",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "zh-CN",
+  },
+  {
+    slug: "basketball-tactics-board",
+    language: "zh-TW",
+  },
+  {
     slug: "batch-file-renamer",
     language: "ar",
   },

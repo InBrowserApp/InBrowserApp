@@ -1,23 +1,30 @@
-import {
-  BOARD_HEIGHT,
-  BOARD_WIDTH,
-  MIN_ARROW_LENGTH,
-  PADDING,
-  PITCH_HEIGHT,
-  PITCH_WIDTH,
-} from "./core/board"
-import type { Arrow, ArrowKind, Board, Marker, Point, Team } from "./core/board"
+import { MIN_ARROW_LENGTH, boardSize } from "@workspace/ui/lib/tactics-board"
+import type {
+  Arrow,
+  ArrowKind,
+  Board,
+  BoardDimensions,
+  Marker,
+  Point,
+  Team,
+} from "@workspace/ui/lib/tactics-board"
+
+export type TacticsSurface = BoardDimensions & {
+  background: string
+  pathColors: Record<ArrowKind, string> & { outline: string }
+  drawField: (context: CanvasRenderingContext2D) => void
+  drawBall: (
+    context: CanvasRenderingContext2D,
+    point: Point,
+    radius: number
+  ) => void
+}
 
 export const EXPORT_SCALE = 12
 export const TEAM_COLORS: Record<Team, string> = {
   home: "#204ab4",
   away: "#b92342",
 }
-const ARROW_COLORS: Record<ArrowKind, string> = {
-  run: "#ffd27a",
-  pass: "#fffdf3",
-}
-const FIELD_LINE = "#eef7eb"
 const BALL_RADIUS_RATIO = 0.65
 
 function circle(
@@ -28,65 +35,6 @@ function circle(
 ) {
   context.beginPath()
   context.arc(x, y, radius, 0, 2 * Math.PI)
-}
-
-function drawPitch(context: CanvasRenderingContext2D) {
-  const midX = PITCH_WIDTH / 2
-  const midY = PITCH_HEIGHT / 2
-  const goalHalf = 7.32 / 2
-  const penaltyHalf = goalHalf + 16.5
-  const goalAreaHalf = goalHalf + 5.5
-  const angle = Math.acos((16.5 - 11) / 9.15)
-  context.fillStyle = "#104a35"
-  context.fillRect(-PADDING, -PADDING, BOARD_WIDTH, BOARD_HEIGHT)
-  const stripeWidth = PITCH_WIDTH / 10
-  for (let index = 0; index < 10; index++) {
-    context.fillStyle = index % 2 === 0 ? "#206d50" : "#1a6248"
-    context.fillRect(index * stripeWidth, 0, stripeWidth, PITCH_HEIGHT)
-  }
-
-  context.strokeStyle = FIELD_LINE
-  context.fillStyle = FIELD_LINE
-  context.lineWidth = 0.23
-  context.strokeRect(0, 0, PITCH_WIDTH, PITCH_HEIGHT)
-  context.strokeRect(-2.6, midY - goalHalf, 2.6, 2 * goalHalf)
-  context.strokeRect(PITCH_WIDTH, midY - goalHalf, 2.6, 2 * goalHalf)
-  context.strokeRect(0, midY - penaltyHalf, 16.5, 2 * penaltyHalf)
-  context.strokeRect(
-    PITCH_WIDTH - 16.5,
-    midY - penaltyHalf,
-    16.5,
-    2 * penaltyHalf
-  )
-  context.strokeRect(0, midY - goalAreaHalf, 5.5, 2 * goalAreaHalf)
-  context.strokeRect(
-    PITCH_WIDTH - 5.5,
-    midY - goalAreaHalf,
-    5.5,
-    2 * goalAreaHalf
-  )
-  context.beginPath()
-  context.moveTo(midX, 0)
-  context.lineTo(midX, PITCH_HEIGHT)
-  context.stroke()
-  circle(context, midX, midY, 9.15)
-  context.stroke()
-  for (const x of [11, midX, PITCH_WIDTH - 11]) {
-    circle(context, x, midY, 0.36)
-    context.fill()
-  }
-  for (const [x, y, radius, start, end] of [
-    [11, midY, 9.15, -angle, angle],
-    [PITCH_WIDTH - 11, midY, 9.15, Math.PI - angle, Math.PI + angle],
-    [0, 0, 1, 0, Math.PI / 2],
-    [PITCH_WIDTH, 0, 1, Math.PI / 2, Math.PI],
-    [0, PITCH_HEIGHT, 1, -Math.PI / 2, 0],
-    [PITCH_WIDTH, PITCH_HEIGHT, 1, Math.PI, (3 * Math.PI) / 2],
-  ] as const) {
-    context.beginPath()
-    context.arc(x, y, radius, start, end)
-    context.stroke()
-  }
 }
 
 export type Path = Pick<Arrow, "kind" | "from" | "to">
@@ -131,7 +79,8 @@ function drawArrow(
   path: Path,
   selected: boolean,
   markers: Marker[],
-  radius: number
+  radius: number,
+  colors: TacticsSurface["pathColors"]
 ) {
   const { from, kind } = path
   const to = visibleArrowEnd(path, markers, radius)
@@ -150,10 +99,10 @@ function drawArrow(
   context.moveTo(from.x, from.y)
   context.lineTo(shaft.x, shaft.y)
   context.lineWidth = selected ? 1.45 : 1.12
-  context.strokeStyle = "#16392e"
+  context.strokeStyle = colors.outline
   context.stroke()
   context.lineWidth = selected ? 1 : 0.72
-  context.strokeStyle = ARROW_COLORS[kind]
+  context.strokeStyle = colors[kind]
   context.stroke()
   context.setLineDash([])
   context.beginPath()
@@ -165,10 +114,10 @@ function drawArrow(
     )
   }
   context.closePath()
-  context.strokeStyle = "#16392e"
+  context.strokeStyle = colors.outline
   context.lineWidth = 0.26
   context.stroke()
-  context.fillStyle = ARROW_COLORS[kind]
+  context.fillStyle = colors[kind]
   context.fill()
   context.restore()
 }
@@ -197,7 +146,8 @@ function drawMarker(
   context: CanvasRenderingContext2D,
   marker: Marker,
   radius: number,
-  selected: boolean
+  selected: boolean,
+  surface: TacticsSurface
 ) {
   const { x, y } = marker.point
   if (selected) {
@@ -207,24 +157,7 @@ function drawMarker(
     context.stroke()
   }
   if (marker.kind === "ball") {
-    const ballRadius = radius * BALL_RADIUS_RATIO
-    circle(context, x, y, ballRadius)
-    context.fillStyle = "#fffdf3"
-    context.strokeStyle = "#152c22"
-    context.lineWidth = 0.23
-    context.fill()
-    context.stroke()
-    context.beginPath()
-    for (let index = 0; index < 5; index++) {
-      const angle = (index * 2 * Math.PI) / 5 - Math.PI / 2
-      context.lineTo(
-        x + 0.48 * ballRadius * Math.cos(angle),
-        y + 0.48 * ballRadius * Math.sin(angle)
-      )
-    }
-    context.closePath()
-    context.fillStyle = "#152c22"
-    context.fill()
+    surface.drawBall(context, marker.point, radius * BALL_RADIUS_RATIO)
     return
   }
   markerOutline(context, marker, radius)
@@ -243,6 +176,7 @@ function drawMarker(
 export function drawBoard(
   context: CanvasRenderingContext2D,
   board: Board,
+  surface: TacticsSurface,
   {
     radius = 2.4,
     selected = null,
@@ -255,17 +189,26 @@ export function drawBoard(
     anchor?: Point | null
   } = {}
 ) {
-  const scale = context.canvas.width / BOARD_WIDTH
-  context.setTransform(scale, 0, 0, scale, PADDING * scale, PADDING * scale)
-  drawPitch(context)
+  const scale = context.canvas.width / boardSize(surface).width
+  const offset = scale * surface.padding
+  context.setTransform(scale, 0, 0, scale, offset, offset)
+  surface.drawField(context)
   for (const arrow of board.arrows)
-    drawArrow(context, arrow, selected === arrow.id, board.markers, radius)
-  if (preview) drawArrow(context, preview, true, board.markers, radius)
+    drawArrow(
+      context,
+      arrow,
+      selected === arrow.id,
+      board.markers,
+      radius,
+      surface.pathColors
+    )
+  if (preview)
+    drawArrow(context, preview, true, board.markers, radius, surface.pathColors)
   for (const marker of board.markers)
-    drawMarker(context, marker, radius, selected === marker.id)
+    drawMarker(context, marker, radius, selected === marker.id, surface)
   if (anchor) {
     circle(context, anchor.x, anchor.y, 1)
-    context.fillStyle = ARROW_COLORS.run
+    context.fillStyle = surface.pathColors.run
     context.fill()
   }
 }
