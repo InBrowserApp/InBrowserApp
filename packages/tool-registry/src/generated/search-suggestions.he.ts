@@ -1033,6 +1033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "תרגול משולש החשיפה",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "חילוץ טבלאות מ־PDF",
     slug: "extract-pdf-tables",

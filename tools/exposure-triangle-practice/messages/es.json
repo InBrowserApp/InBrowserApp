@@ -1,0 +1,45 @@
+{
+  "scene": "Escena de práctica",
+  "aperture": "Apertura",
+  "shutter": "Velocidad de obturación",
+  "iso": "ISO",
+  "preview": "Vista previa de la exposición",
+  "meter": "Exposímetro",
+  "meterStates": {
+    "under": "Subexposición",
+    "matched": "Coincide con la medición",
+    "over": "Sobreexposición"
+  },
+  "check": "Comprobar ajustes",
+  "reset": "Restablecer ajustes",
+  "success": "Has igualado la medición y cumplido el objetivo de la toma.",
+  "adjustExposure": "Acerca a cero la lectura del exposímetro.",
+  "adjustTechnique": "La exposición coincide con la medición. Ajusta el parámetro que pide el objetivo de la toma.",
+  "exercises": {
+    "sports": {
+      "title": "Deporte a pleno sol",
+      "goal": "Congela el movimiento del atleta. Usa 1/500 s o una velocidad más rápida.",
+      "imageAlt": "Atleta en plena zancada sobre una pista iluminada por el sol"
+    },
+    "portrait": {
+      "title": "Retrato en interior",
+      "goal": "Mantén el fondo desenfocado. Usa f/2,8 o una apertura mayor.",
+      "imageAlt": "Retrato iluminado por una ventana con el fondo desenfocado"
+    },
+    "night": {
+      "title": "Ciudad de noche",
+      "goal": "Usa un trípode para fotografiar la ciudad de noche y mantén el ISO en 400 o menos.",
+      "imageAlt": "Edificios iluminados reflejados en el agua durante la hora azul"
+    }
+  },
+  "article": {
+    "startTitle": "Practica la exposición manual con la cámara",
+    "startBody": "Elige una escena y ajusta la apertura, la velocidad de obturación y el ISO. Consulta el exposímetro en tiempo real y comprueba tus ajustes. En cada ejercicio debes acercarte a la lectura de referencia con un margen de un tercio de paso y cumplir un objetivo de la toma. Cuando resuelvas una escena, prueba otra combinación.",
+    "meterTitle": "Cómo leer el exposímetro",
+    "meterBody": "El cero indica que tus ajustes coinciden con la exposición medida para la escena de práctica. Una lectura positiva da una imagen más clara y una negativa, una más oscura. En este modelo, un paso duplica o reduce a la mitad la luminosidad. La foto de ejemplo muestra un cambio aproximado de luminosidad al mover los controles.",
+    "tradeoffsTitle": "Elige qué ajuste de exposición cambiar",
+    "tradeoffsBody": "Una velocidad de obturación más rápida ayuda a congelar el movimiento. Una apertura mayor, indicada por un número f menor, deja pasar más luz y puede reducir la profundidad de campo. Subir el ISO da una imagen más clara con la misma apertura y velocidad de obturación. Con un sujeto estático de noche, el trípode permite alargar la exposición y mantener el ISO bajo.",
+    "examplesTitle": "Prueba estos ajustes en cada escena",
+    "examplesBody": "Para el deporte a pleno sol, prueba f/8, 1/500 s e ISO 100. Para el retrato en interior, prueba f/2,8, 1/60 s e ISO 100. Para la ciudad de noche con trípode, prueba f/5,6, 1/8 s e ISO 400. Cambia un ajuste en un paso y compénsalo con otro para ver cómo distintas combinaciones pueden dar la misma lectura."
+  }
+}

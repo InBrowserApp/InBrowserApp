@@ -1,0 +1,45 @@
+{
+  "scene": "Adegan latihan",
+  "aperture": "Apertur",
+  "shutter": "Kecepatan rana",
+  "iso": "ISO",
+  "preview": "Pratinjau eksposur",
+  "meter": "Meter eksposur",
+  "meterStates": {
+    "under": "Eksposur kurang",
+    "matched": "Sesuai acuan meter",
+    "over": "Eksposur berlebih"
+  },
+  "check": "Periksa pengaturan",
+  "reset": "Setel ulang",
+  "success": "Eksposur sesuai acuan meter dan sasaran pemotretan tercapai.",
+  "adjustExposure": "Atur eksposur agar bacaan meter mendekati nol.",
+  "adjustTechnique": "Eksposur sudah sesuai acuan meter. Sesuaikan pengaturan yang disebutkan dalam sasaran pemotretan.",
+  "exercises": {
+    "sports": {
+      "title": "Olahraga di bawah sinar matahari",
+      "goal": "Bekukan gerakan atlet. Gunakan kecepatan rana 1/500 detik atau lebih cepat.",
+      "imageAlt": "Pelari tengah melangkah di lintasan yang tersinari matahari"
+    },
+    "portrait": {
+      "title": "Potret di dalam ruangan",
+      "goal": "Jaga agar latar belakang sedikit buram. Gunakan f/2,8 atau apertur yang lebih lebar.",
+      "imageAlt": "Potret dengan cahaya dari jendela dan latar belakang sedikit buram"
+    },
+    "night": {
+      "title": "Panorama kota pada malam hari",
+      "goal": "Gunakan tripod untuk memotret panorama kota pada malam hari dan jaga ISO pada 400 atau lebih rendah.",
+      "imageAlt": "Pantulan gedung-gedung kota yang menyala di permukaan air saat langit senja masih biru"
+    }
+  },
+  "article": {
+    "startTitle": "Berlatih mengatur eksposur kamera secara manual",
+    "startBody": "Pilih adegan dan sesuaikan apertur, kecepatan rana, serta ISO. Lihat perubahan bacaan meter, lalu periksa pengaturan Anda. Pada setiap latihan, usahakan selisih terhadap acuan meter tidak lebih dari sepertiga stop dan penuhi satu sasaran pemotretan. Setelah berhasil, coba kombinasi pengaturan lain untuk adegan yang sama.",
+    "meterTitle": "Cara membaca meter eksposur",
+    "meterBody": "Angka nol berarti pengaturan Anda cocok dengan eksposur yang diukur untuk adegan latihan. Angka positif menunjukkan hasil yang lebih terang, sedangkan angka negatif menunjukkan hasil yang lebih gelap. Dalam model ini, naik satu stop menggandakan kecerahan dan turun satu stop menguranginya menjadi separuh. Foto contoh menunjukkan perkiraan perubahan kecerahan saat Anda menyesuaikan pengaturan.",
+    "tradeoffsTitle": "Memilih pengaturan eksposur yang perlu diubah",
+    "tradeoffsBody": "Rana yang lebih cepat membantu membekukan gerakan. Apertur yang lebih lebar, ditandai dengan angka f yang lebih kecil, meloloskan lebih banyak cahaya dan bisa mempersempit kedalaman bidang. Menaikkan ISO membuat hasil rekaman lebih terang pada apertur dan kecepatan rana yang sama. Untuk subjek diam pada malam hari, tripod memungkinkan eksposur lebih lama dengan ISO tetap rendah.",
+    "examplesTitle": "Coba pengaturan ini untuk setiap adegan",
+    "examplesBody": "Untuk olahraga di bawah sinar matahari, coba f/8, 1/500 detik, dan ISO 100. Untuk potret di dalam ruangan, coba f/2,8, 1/60 detik, dan ISO 100. Untuk panorama kota pada malam hari dengan tripod, coba f/5,6, 1/8 detik, dan ISO 400. Ubah satu pengaturan sebesar satu stop dan imbangi dengan pengaturan lain untuk melihat bagaimana kombinasi berbeda dapat menghasilkan bacaan meter yang sama."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "scene": "Motiv for øvelsen",
+  "aperture": "Blender",
+  "shutter": "Lukkertid",
+  "iso": "ISO",
+  "preview": "Forhåndsvisning av eksponering",
+  "meter": "Lysmåler",
+  "meterStates": {
+    "under": "Undereksponert",
+    "matched": "Stemmer med målingen",
+    "over": "Overeksponert"
+  },
+  "check": "Sjekk innstillingene",
+  "reset": "Tilbakestill innstillingene",
+  "success": "Eksponeringen stemmer, og du har nådd målet for bildet.",
+  "adjustExposure": "Juster eksponeringen til lysmåleren er nærmere null.",
+  "adjustTechnique": "Eksponeringen stemmer med målingen. Juster innstillingen som er nevnt i målet for bildet.",
+  "exercises": {
+    "sports": {
+      "title": "Sport i sollys",
+      "goal": "Frys bevegelsen til utøveren. Bruk 1/500 s eller kortere lukkertid.",
+      "imageAlt": "Løper midt i et steg på en solfylt løpebane"
+    },
+    "portrait": {
+      "title": "Portrett innendørs",
+      "goal": "Hold bakgrunnen uskarp. Bruk f/2,8 eller en større blenderåpning.",
+      "imageAlt": "Portrett i lys fra et vindu med uskarp bakgrunn"
+    },
+    "night": {
+      "title": "By i nattlys",
+      "goal": "Bruk stativ når du fotograferer byen om natten, og hold ISO på 400 eller lavere.",
+      "imageAlt": "Opplyste bybygninger speiler seg i vannet i den blå timen"
+    }
+  },
+  "article": {
+    "startTitle": "Øv på manuell eksponering med kameraet",
+    "startBody": "Velg et motiv og juster blender, lukkertid og ISO. Les av lysmåleren fortløpende, og sjekk deretter innstillingene. I hver øvelse skal eksponeringen være innenfor en tredel av et trinn fra målingen, samtidig som du oppfyller et mål for bildet. Når du har klart øvelsen, kan du prøve en annen kombinasjon.",
+    "meterTitle": "Slik leser du av lysmåleren",
+    "meterBody": "Null betyr at innstillingene dine stemmer med den målte eksponeringen for motivet. En positiv verdi gir et lysere bilde, mens en negativ verdi gir et mørkere bilde. Ett eksponeringstrinn dobler eller halverer lysstyrken i denne modellen. Eksempelbildet viser omtrent hvordan lysstyrken endres når du justerer innstillingene.",
+    "tradeoffsTitle": "Velg hvilken eksponeringsinnstilling du vil endre",
+    "tradeoffsBody": "En kortere lukkertid hjelper deg med å fryse bevegelse. En større blenderåpning, angitt med et lavere blendertall, slipper inn mer lys og kan gi mindre dybdeskarphet. En høyere ISO-verdi gir et lysere bilde ved samme blender og lukkertid. Med et stativ kan du bruke lengre lukkertid og holde ISO lav når du fotograferer stillestående motiver om natten.",
+    "examplesTitle": "Prøv disse innstillingene i hver øvelse",
+    "examplesBody": "For sport i sollys kan du prøve f/8, 1/500 s og ISO 100. For portrett innendørs kan du prøve f/2,8, 1/60 s og ISO 100. For byen i nattlys med stativ kan du prøve f/5,6, 1/8 s og ISO 400. Endre én innstilling med ett trinn og kompenser med en annen for å se hvordan ulike kombinasjoner kan gi samme utslag på måleren."
+  }
+}

@@ -265,6 +265,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "er-diagram-editor": () => import("@tool/er-diagram-editor/page"),
   "eu-vat-number-validator": () => import("@tool/eu-vat-number-validator/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
+  "exposure-triangle-practice": () =>
+    import("@tool/exposure-triangle-practice/page"),
   "extract-pdf-tables": () => import("@tool/extract-pdf-tables/page"),
   "favicon-assets-generator": () =>
     import("@tool/favicon-assets-generator/page"),

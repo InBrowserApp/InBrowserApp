@@ -213,6 +213,7 @@
     "@tool/er-diagram-editor": "workspace:*",
     "@tool/eu-vat-number-validator": "workspace:*",
     "@tool/exif-viewer": "workspace:*",
+    "@tool/exposure-triangle-practice": "workspace:*",
     "@tool/extract-pdf-tables": "workspace:*",
     "@tool/favicon-assets-generator": "workspace:*",
     "@tool/fb2-reader": "workspace:*",

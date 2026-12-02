@@ -1033,6 +1033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "Pozlama Üçgeni Alıştırmaları",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "PDF’den Tablo Çıkar",
     slug: "extract-pdf-tables",

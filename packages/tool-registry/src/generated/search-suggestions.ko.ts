@@ -1033,6 +1033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "노출의 3요소 연습",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "PDF에서 표 추출",
     slug: "extract-pdf-tables",

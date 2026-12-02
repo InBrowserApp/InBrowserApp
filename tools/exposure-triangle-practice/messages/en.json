@@ -1,0 +1,45 @@
+{
+  "scene": "Practice scene",
+  "aperture": "Aperture",
+  "shutter": "Shutter speed",
+  "iso": "ISO",
+  "preview": "Exposure preview",
+  "meter": "Exposure meter",
+  "meterStates": {
+    "under": "Underexposed",
+    "matched": "Matches the meter",
+    "over": "Overexposed"
+  },
+  "check": "Check settings",
+  "reset": "Reset settings",
+  "success": "Exposure and shooting goal met.",
+  "adjustExposure": "Bring the meter closer to zero.",
+  "adjustTechnique": "The exposure matches the meter. Adjust the setting in the shooting goal.",
+  "exercises": {
+    "sports": {
+      "title": "Sunny sports",
+      "goal": "Freeze the athlete in motion. Use 1/500 s or faster.",
+      "imageAlt": "Runner mid-stride on a sunlit track"
+    },
+    "portrait": {
+      "title": "Indoor portrait",
+      "goal": "Keep the background soft. Use f/2.8 or a wider aperture.",
+      "imageAlt": "Portrait lit by a window with a soft background"
+    },
+    "night": {
+      "title": "Night skyline",
+      "goal": "Use a tripod for the night skyline and keep ISO at 400 or lower.",
+      "imageAlt": "Lit city buildings reflected in water at blue hour"
+    }
+  },
+  "article": {
+    "startTitle": "Practice manual camera exposure",
+    "startBody": "Choose a scene and adjust aperture, shutter speed, and ISO. Read the live meter, then check your settings. Each exercise asks you to match the meter within one third of a stop and meet one shooting goal. Try a second combination after you solve a scene.",
+    "meterTitle": "How to read the exposure meter",
+    "meterBody": "Zero means your settings match the metered exposure for the practice scene. A positive reading means a brighter result and a negative reading means a darker one. One stop doubles or halves brightness in this model. The sample photograph shows an approximate brightness change as you adjust the controls.",
+    "tradeoffsTitle": "Choose which exposure setting to change",
+    "tradeoffsBody": "A faster shutter helps freeze motion. A wider aperture, shown by a smaller f-number, lets in more light and can give a shallower depth of field. Increasing ISO raises recorded brightness at the same aperture and shutter speed. For a still subject at night, a tripod lets you use a longer exposure and keep ISO low.",
+    "examplesTitle": "Try these settings in each scene",
+    "examplesBody": "For sunny sports, try f/8, 1/500 s, and ISO 100. For the indoor portrait, try f/2.8, 1/60 s, and ISO 100. For the night skyline on a tripod, try f/5.6, 1/8 s, and ISO 400. Change one setting by a stop and compensate with another to see how different combinations can match the same reading."
+  }
+}

@@ -1033,6 +1033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "แบบฝึกสามเหลี่ยมการรับแสง",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "ดึงตารางจาก PDF",
     slug: "extract-pdf-tables",

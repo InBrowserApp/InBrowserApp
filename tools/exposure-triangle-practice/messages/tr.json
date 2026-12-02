@@ -1,0 +1,45 @@
+{
+  "scene": "Alıştırma sahnesi",
+  "aperture": "Diyafram",
+  "shutter": "Enstantane",
+  "iso": "ISO",
+  "preview": "Pozlama önizlemesi",
+  "meter": "Pozometre",
+  "meterStates": {
+    "under": "Az pozlanmış",
+    "matched": "Pozometreyle uyumlu",
+    "over": "Fazla pozlanmış"
+  },
+  "check": "Ayarları kontrol et",
+  "reset": "Ayarları sıfırla",
+  "success": "Pozlama ölçümle uyumlu ve çekim hedefi karşılandı.",
+  "adjustExposure": "Ayarları değiştirip pozometreyi sıfıra yaklaştırın.",
+  "adjustTechnique": "Pozlama, pozometrenin ölçümüyle uyumlu. Çekim hedefinde belirtilen ayarı değiştirin.",
+  "exercises": {
+    "sports": {
+      "title": "Güneş altında spor",
+      "goal": "Sporcunun hareketini dondurun. 1/500 sn veya daha hızlı bir enstantane kullanın.",
+      "imageAlt": "Güneşli bir koşu pistinde adım atarken görülen koşucu"
+    },
+    "portrait": {
+      "title": "İç mekânda portre",
+      "goal": "Arka planı yumuşak tutun. f/2.8 veya daha açık bir diyafram kullanın.",
+      "imageAlt": "Pencere ışığıyla aydınlatılmış, arka planı yumuşak bir portre"
+    },
+    "night": {
+      "title": "Gece şehir silüeti",
+      "goal": "Gece şehir silüetini tripodla çekin ve ISO'yu 400 veya altında tutun.",
+      "imageAlt": "Mavi saatte, ışıkları suya yansıyan şehir binaları"
+    }
+  },
+  "article": {
+    "startTitle": "Manuel pozlama pratiği yapın",
+    "startBody": "Bir sahne seçip diyaframı, enstantaneyi ve ISO'yu ayarlayın. Pozometrenin anlık değerine bakıp ayarlarınızı kontrol edin. Her alıştırmada pozometrenin sıfır noktasına en fazla üçte bir stop farkla yaklaşmanız ve bir çekim hedefini karşılamanız gerekir. Bir sahneyi tamamladıktan sonra farklı bir ayar kombinasyonu deneyin.",
+    "meterTitle": "Pozometre nasıl okunur?",
+    "meterBody": "Sıfır, ayarlarınızın alıştırma sahnesi için ölçülen pozlamayla eşleştiğini gösterir. Pozitif değer görüntünün daha aydınlık, negatif değer daha karanlık olacağını gösterir. Bu modelde bir stop fark, parlaklığı iki katına çıkarır veya yarıya indirir. Ayarları değiştirirken örnek fotoğraf, parlaklıktaki değişimi yaklaşık olarak gösterir.",
+    "tradeoffsTitle": "Hangi pozlama ayarını değiştirmeli?",
+    "tradeoffsBody": "Daha hızlı bir enstantane hareketi dondurmaya yardımcı olur. Daha küçük bir f sayısıyla gösterilen daha açık diyafram daha fazla ışık alır ve alan derinliğini azaltabilir. Diyafram ve enstantane sabitken ISO'yu artırmak kaydedilen görüntünün parlaklığını artırır. Geceleri sabit konuları çekerken tripod, daha uzun pozlama süresi kullanıp ISO'yu düşük tutmanızı sağlar.",
+    "examplesTitle": "Her sahne için deneyebileceğiniz ayarlar",
+    "examplesBody": "Güneş altında spor çekimi için f/8, 1/500 sn ve ISO 100'ü deneyin. İç mekân portresi için f/2.8, 1/60 sn ve ISO 100'ü deneyin. Tripodla gece şehir silüeti çekmek için f/5.6, 1/8 sn ve ISO 400'ü deneyin. Bir ayarı bir stop değiştirip farkı başka bir ayarla dengeleyin. Böylece farklı kombinasyonların pozometrede nasıl aynı değeri verebildiğini görebilirsiniz."
+  }
+}

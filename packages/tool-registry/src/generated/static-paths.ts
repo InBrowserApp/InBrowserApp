@@ -18954,6 +18954,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "exposure-triangle-practice",
+    language: "ar",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "de",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "en",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "es",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "fr",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "he",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "hi",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "id",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "it",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "ja",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "ko",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "ms",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "nl",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "no",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "pl",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "pt",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "ru",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "sv",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "th",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "tr",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "vi",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "zh-CN",
+  },
+  {
+    slug: "exposure-triangle-practice",
+    language: "zh-TW",
+  },
+  {
     slug: "extract-pdf-tables",
     language: "ar",
   },

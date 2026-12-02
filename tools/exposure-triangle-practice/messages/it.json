@@ -1,0 +1,45 @@
+{
+  "scene": "Scena dell’esercizio",
+  "aperture": "Apertura",
+  "shutter": "Tempo di scatto",
+  "iso": "ISO",
+  "preview": "Anteprima dell’esposizione",
+  "meter": "Esposimetro",
+  "meterStates": {
+    "under": "Sottoesposizione",
+    "matched": "In linea con l’esposimetro",
+    "over": "Sovraesposizione"
+  },
+  "check": "Verifica impostazioni",
+  "reset": "Ripristina impostazioni",
+  "success": "Esposizione in linea con la misurazione e obiettivo di scatto raggiunto.",
+  "adjustExposure": "Porta la lettura dell’esposimetro più vicino a zero.",
+  "adjustTechnique": "L’esposizione corrisponde alla lettura dell’esposimetro. Modifica l’impostazione indicata nell’obiettivo di scatto.",
+  "exercises": {
+    "sports": {
+      "title": "Sport in pieno sole",
+      "goal": "Congela il movimento dell’atleta. Usa 1/500 s o un tempo più breve.",
+      "imageAlt": "Atleta in corsa su una pista illuminata dal sole"
+    },
+    "portrait": {
+      "title": "Ritratto in interni",
+      "goal": "Tieni lo sfondo sfocato. Usa f/2,8 o un’apertura maggiore.",
+      "imageAlt": "Ritratto illuminato da una finestra con lo sfondo sfocato"
+    },
+    "night": {
+      "title": "Panorama urbano di notte",
+      "goal": "Usa un treppiede per fotografare il panorama urbano di notte e mantieni gli ISO a 400 o meno.",
+      "imageAlt": "Edifici illuminati che si riflettono nell’acqua all’ora blu"
+    }
+  },
+  "article": {
+    "startTitle": "Esercitati con l’esposizione manuale",
+    "startBody": "Scegli una scena e regola apertura, tempo di scatto e ISO. Leggi l’esposimetro in tempo reale e poi verifica le impostazioni. Ogni esercizio ti chiede di avvicinarti alla lettura dell’esposimetro entro un terzo di stop e di raggiungere un obiettivo di scatto. Una volta risolta la scena, prova una seconda combinazione.",
+    "meterTitle": "Come leggere l’esposimetro",
+    "meterBody": "Zero significa che le impostazioni corrispondono all’esposizione misurata per la scena dell’esercizio. Un valore positivo dà un’immagine più chiara, uno negativo un’immagine più scura. In questo modello uno stop raddoppia o dimezza la luminosità. La foto di esempio mostra come varia indicativamente la luminosità al cambiare delle impostazioni.",
+    "tradeoffsTitle": "Scegli quale impostazione modificare",
+    "tradeoffsBody": "Un tempo di scatto più breve aiuta a congelare il movimento. Un’apertura maggiore, indicata da un numero f più piccolo, lascia entrare più luce e può ridurre la profondità di campo. A parità di apertura e tempo di scatto, aumentare gli ISO rende più luminosa l’immagine registrata. Di notte, con un soggetto fermo, il treppiede permette di allungare il tempo di esposizione e tenere bassi gli ISO.",
+    "examplesTitle": "Prova queste impostazioni nelle tre scene",
+    "examplesBody": "Per lo sport in pieno sole, prova f/8, 1/500 s e ISO 100. Per il ritratto in interni, prova f/2,8, 1/60 s e ISO 100. Per il panorama urbano di notte con il treppiede, prova f/5,6, 1/8 s e ISO 400. Varia un’impostazione di uno stop e compensa con un’altra per vedere come combinazioni diverse possono dare la stessa lettura."
+  }
+}
