@@ -1,0 +1,20 @@
+{
+  "transcription": "音声表記",
+  "placeholder": "ここに入力するか、下の記号を選択",
+  "example": "入力例を試す",
+  "clear": "テキストを消去",
+  "copy": "音声表記をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "テキストを選択して手動でコピーしてください",
+  "keyboard": "IPA記号の分類",
+  "common": "よく使う記号",
+  "vowels": "母音",
+  "consonants": "子音",
+  "pulmonic": "肺気流子音",
+  "nonPulmonic": "非肺気流子音",
+  "otherConsonants": "その他の子音",
+  "diacritics": "補助記号",
+  "stress": "アクセントと長さ",
+  "tones": "声調",
+  "insertSymbol": "{symbol} を挿入"
+}

@@ -1,0 +1,20 @@
+{
+  "transcription": "Transcrição fonética",
+  "placeholder": "Digite aqui ou escolha os símbolos abaixo",
+  "example": "Testar um exemplo",
+  "clear": "Limpar texto",
+  "copy": "Copiar transcrição",
+  "copied": "Copiado",
+  "copyFailed": "Selecione e copie o texto manualmente",
+  "keyboard": "Grupos de símbolos do IPA",
+  "common": "Símbolos comuns",
+  "vowels": "Vogais",
+  "consonants": "Consoantes",
+  "pulmonic": "Consoantes pulmonares",
+  "nonPulmonic": "Consoantes não pulmonares",
+  "otherConsonants": "Outras consoantes",
+  "diacritics": "Diacríticos",
+  "stress": "Acento e duração",
+  "tones": "Tons",
+  "insertSymbol": "Inserir {symbol}"
+}

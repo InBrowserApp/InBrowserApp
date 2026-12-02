@@ -1,0 +1,20 @@
+{
+  "transcription": "Fonetisk transkripsjon",
+  "placeholder": "Skriv her eller velg tegn nedenfor",
+  "example": "Prøv et eksempel",
+  "clear": "Slett tekst",
+  "copy": "Kopier transkripsjonen",
+  "copied": "Kopiert",
+  "copyFailed": "Merk og kopier teksten manuelt",
+  "keyboard": "Grupper av IPA-tegn",
+  "common": "Vanlige tegn",
+  "vowels": "Vokaler",
+  "consonants": "Konsonanter",
+  "pulmonic": "Pulmoniske konsonanter",
+  "nonPulmonic": "Ikke-pulmoniske konsonanter",
+  "otherConsonants": "Andre konsonanter",
+  "diacritics": "Diakritiske tegn",
+  "stress": "Trykk og lengde",
+  "tones": "Toner",
+  "insertSymbol": "Sett inn {symbol}"
+}

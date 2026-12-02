@@ -1,0 +1,20 @@
+{
+  "transcription": "Bản phiên âm",
+  "placeholder": "Nhập ở đây hoặc chọn ký hiệu bên dưới",
+  "example": "Thử ví dụ",
+  "clear": "Xóa văn bản",
+  "copy": "Sao chép bản phiên âm",
+  "copied": "Đã sao chép",
+  "copyFailed": "Hãy chọn văn bản rồi tự sao chép",
+  "keyboard": "Các nhóm ký hiệu IPA",
+  "common": "Ký hiệu thông dụng",
+  "vowels": "Nguyên âm",
+  "consonants": "Phụ âm",
+  "pulmonic": "Phụ âm dùng luồng hơi từ phổi",
+  "nonPulmonic": "Phụ âm không dùng luồng hơi từ phổi",
+  "otherConsonants": "Phụ âm khác",
+  "diacritics": "Dấu phụ",
+  "stress": "Trọng âm và độ dài",
+  "tones": "Thanh điệu",
+  "insertSymbol": "Chèn {symbol}"
+}

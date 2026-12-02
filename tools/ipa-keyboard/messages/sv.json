@@ -1,0 +1,20 @@
+{
+  "transcription": "Fonetisk transkription",
+  "placeholder": "Skriv här eller välj tecken nedan",
+  "example": "Prova ett exempel",
+  "clear": "Rensa text",
+  "copy": "Kopiera transkription",
+  "copied": "Kopierat",
+  "copyFailed": "Markera och kopiera texten manuellt",
+  "keyboard": "Grupper av IPA-tecken",
+  "common": "Vanliga tecken",
+  "vowels": "Vokaler",
+  "consonants": "Konsonanter",
+  "pulmonic": "Pulmoniska konsonanter",
+  "nonPulmonic": "Icke-pulmoniska konsonanter",
+  "otherConsonants": "Övriga konsonanter",
+  "diacritics": "Diakritiska tecken",
+  "stress": "Betoning och längd",
+  "tones": "Toner",
+  "insertSymbol": "Infoga {symbol}"
+}

@@ -1,0 +1,20 @@
+{
+  "transcription": "Transcription phonétique",
+  "placeholder": "Saisissez du texte ou choisissez les symboles ci-dessous",
+  "example": "Essayer un exemple",
+  "clear": "Effacer le texte",
+  "copy": "Copier la transcription",
+  "copied": "Copié",
+  "copyFailed": "Sélectionnez et copiez le texte manuellement",
+  "keyboard": "Groupes de symboles de l’API",
+  "common": "Symboles courants",
+  "vowels": "Voyelles",
+  "consonants": "Consonnes",
+  "pulmonic": "Consonnes pulmonaires",
+  "nonPulmonic": "Consonnes non pulmonaires",
+  "otherConsonants": "Autres consonnes",
+  "diacritics": "Diacritiques",
+  "stress": "Accent et durée",
+  "tones": "Tons",
+  "insertSymbol": "Insérer {symbol}"
+}

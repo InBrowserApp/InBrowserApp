@@ -1,0 +1,20 @@
+{
+  "transcription": "ध्वन्यात्मक लिप्यंतरण",
+  "placeholder": "यहाँ टाइप करें या नीचे से चिह्न चुनें",
+  "example": "उदाहरण आज़माएँ",
+  "clear": "टेक्स्ट मिटाएँ",
+  "copy": "लिप्यंतरण कॉपी करें",
+  "copied": "कॉपी हो गया",
+  "copyFailed": "टेक्स्ट चुनकर खुद कॉपी करें",
+  "keyboard": "IPA चिह्नों के समूह",
+  "common": "आम चिह्न",
+  "vowels": "स्वर",
+  "consonants": "व्यंजन",
+  "pulmonic": "फुफ्फुसीय व्यंजन",
+  "nonPulmonic": "अफुफ्फुसीय व्यंजन",
+  "otherConsonants": "अन्य व्यंजन",
+  "diacritics": "विशेषक चिह्न",
+  "stress": "बलाघात और अवधि",
+  "tones": "तान",
+  "insertSymbol": "{symbol} जोड़ें"
+}

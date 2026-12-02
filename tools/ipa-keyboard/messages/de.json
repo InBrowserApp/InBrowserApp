@@ -1,0 +1,20 @@
+{
+  "transcription": "Lautschrift",
+  "placeholder": "Hier tippen oder unten Zeichen auswählen",
+  "example": "Beispiel ausprobieren",
+  "clear": "Text löschen",
+  "copy": "Lautschrift kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Text markieren und manuell kopieren",
+  "keyboard": "IPA-Zeichengruppen",
+  "common": "Häufige Zeichen",
+  "vowels": "Vokale",
+  "consonants": "Konsonanten",
+  "pulmonic": "Pulmonische Konsonanten",
+  "nonPulmonic": "Nichtpulmonische Konsonanten",
+  "otherConsonants": "Weitere Konsonanten",
+  "diacritics": "Diakritika",
+  "stress": "Betonung und Länge",
+  "tones": "Töne",
+  "insertSymbol": "{symbol} einfügen"
+}
