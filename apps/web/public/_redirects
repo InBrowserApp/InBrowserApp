@@ -5,7 +5,89 @@
 /tools/docx-viewer/ /tools/microsoft-word-viewer/ 301
 /tools/doc-to-pdf-converter/ /tools/microsoft-word-to-pdf-converter/ 301
 /tools/docx-to-pdf-converter/ /tools/microsoft-word-to-pdf-converter/ 301
+
+# Legacy locale homepages and tool directories
+/en / 301
+/en/ / 301
+/en/tools /tools/ 301
+/en/tools/ /tools/ 301
+/zh /zh-CN/ 301
+/zh/ /zh-CN/ 301
+/zh/tools /zh-CN/tools/ 301
+/zh/tools/ /zh-CN/tools/ 301
+/zh-HK /zh-TW/ 301
+/zh-HK/ /zh-TW/ 301
+/zh-HK/tools /zh-TW/tools/ 301
+/zh-HK/tools/ /zh-TW/tools/ 301
+
+# Renamed or moved Vue tools
+/tools/code/gitignore-generator /tools/gitignore-generator/ 301
+/tools/code/gitignore-generator/ /tools/gitignore-generator/ 301
+/tools/docker-run-to-compose /tools/docker-run-to-compose-converter/ 301
+/tools/docker-run-to-compose/ /tools/docker-run-to-compose-converter/ 301
+/tools/ip-range-to-cidr /tools/ip-range-to-cidr-converter/ 301
+/tools/ip-range-to-cidr/ /tools/ip-range-to-cidr-converter/ 301
+/tools/ipv6-to-mac /tools/ipv6-address-to-mac-address-converter/ 301
+/tools/ipv6-to-mac/ /tools/ipv6-address-to-mac-address-converter/ 301
+/tools/mac-to-ipv6-link-local /tools/mac-address-to-ipv6-link-local-address-converter/ 301
+/tools/mac-to-ipv6-link-local/ /tools/mac-address-to-ipv6-link-local-address-converter/ 301
+/tools/misc/lorem-ipsum-generator /tools/lorem-ipsum-generator/ 301
+/tools/misc/lorem-ipsum-generator/ /tools/lorem-ipsum-generator/ 301
+/tools/openapi-to-typescript /tools/openapi-to-typescript-converter/ 301
+/tools/openapi-to-typescript/ /tools/openapi-to-typescript-converter/ 301
+/tools/random/bip39-mnemonic-generator /tools/bip39-mnemonic-generator/ 301
+/tools/random/bip39-mnemonic-generator/ /tools/bip39-mnemonic-generator/ 301
+/tools/random/cuid2-generator /tools/cuid2-generator/ 301
+/tools/random/cuid2-generator/ /tools/cuid2-generator/ 301
+/tools/random/ksuid-generator /tools/ksuid-generator/ 301
+/tools/random/ksuid-generator/ /tools/ksuid-generator/ 301
+/tools/random/nanoid-generator /tools/nanoid-generator/ 301
+/tools/random/nanoid-generator/ /tools/nanoid-generator/ 301
+/tools/random/password-generator /tools/random-password-generator/ 301
+/tools/random/password-generator/ /tools/random-password-generator/ 301
+/tools/random/random-number-generator /tools/random-number-generator/ 301
+/tools/random/random-number-generator/ /tools/random-number-generator/ 301
+/tools/vat-validator /tools/eu-vat-number-validator/ 301
+/tools/vat-validator/ /tools/eu-vat-number-validator/ 301
+
+# Localized tool moves must match before the locale aliases below.
 /:lang/tools/doc-viewer/ /:lang/tools/microsoft-word-viewer/ 301
 /:lang/tools/docx-viewer/ /:lang/tools/microsoft-word-viewer/ 301
 /:lang/tools/doc-to-pdf-converter/ /:lang/tools/microsoft-word-to-pdf-converter/ 301
 /:lang/tools/docx-to-pdf-converter/ /:lang/tools/microsoft-word-to-pdf-converter/ 301
+/:lang/tools/code/gitignore-generator /:lang/tools/gitignore-generator/ 301
+/:lang/tools/code/gitignore-generator/ /:lang/tools/gitignore-generator/ 301
+/:lang/tools/docker-run-to-compose /:lang/tools/docker-run-to-compose-converter/ 301
+/:lang/tools/docker-run-to-compose/ /:lang/tools/docker-run-to-compose-converter/ 301
+/:lang/tools/ip-range-to-cidr /:lang/tools/ip-range-to-cidr-converter/ 301
+/:lang/tools/ip-range-to-cidr/ /:lang/tools/ip-range-to-cidr-converter/ 301
+/:lang/tools/ipv6-to-mac /:lang/tools/ipv6-address-to-mac-address-converter/ 301
+/:lang/tools/ipv6-to-mac/ /:lang/tools/ipv6-address-to-mac-address-converter/ 301
+/:lang/tools/mac-to-ipv6-link-local /:lang/tools/mac-address-to-ipv6-link-local-address-converter/ 301
+/:lang/tools/mac-to-ipv6-link-local/ /:lang/tools/mac-address-to-ipv6-link-local-address-converter/ 301
+/:lang/tools/misc/lorem-ipsum-generator /:lang/tools/lorem-ipsum-generator/ 301
+/:lang/tools/misc/lorem-ipsum-generator/ /:lang/tools/lorem-ipsum-generator/ 301
+/:lang/tools/openapi-to-typescript /:lang/tools/openapi-to-typescript-converter/ 301
+/:lang/tools/openapi-to-typescript/ /:lang/tools/openapi-to-typescript-converter/ 301
+/:lang/tools/random/bip39-mnemonic-generator /:lang/tools/bip39-mnemonic-generator/ 301
+/:lang/tools/random/bip39-mnemonic-generator/ /:lang/tools/bip39-mnemonic-generator/ 301
+/:lang/tools/random/cuid2-generator /:lang/tools/cuid2-generator/ 301
+/:lang/tools/random/cuid2-generator/ /:lang/tools/cuid2-generator/ 301
+/:lang/tools/random/ksuid-generator /:lang/tools/ksuid-generator/ 301
+/:lang/tools/random/ksuid-generator/ /:lang/tools/ksuid-generator/ 301
+/:lang/tools/random/nanoid-generator /:lang/tools/nanoid-generator/ 301
+/:lang/tools/random/nanoid-generator/ /:lang/tools/nanoid-generator/ 301
+/:lang/tools/random/password-generator /:lang/tools/random-password-generator/ 301
+/:lang/tools/random/password-generator/ /:lang/tools/random-password-generator/ 301
+/:lang/tools/random/random-number-generator /:lang/tools/random-number-generator/ 301
+/:lang/tools/random/random-number-generator/ /:lang/tools/random-number-generator/ 301
+/:lang/tools/vat-validator /:lang/tools/eu-vat-number-validator/ 301
+/:lang/tools/vat-validator/ /:lang/tools/eu-vat-number-validator/ 301
+
+# Legacy locale aliases for individual tools
+/en/tools/:slug /tools/:slug/ 301
+/en/tools/:slug/ /tools/:slug/ 301
+/zh/tools/:slug /zh-CN/tools/:slug/ 301
+/zh/tools/:slug/ /zh-CN/tools/:slug/ 301
+/zh-HK/tools/:slug /zh-TW/tools/:slug/ 301
+/zh-HK/tools/:slug/ /zh-TW/tools/:slug/ 301
