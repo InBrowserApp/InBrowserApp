@@ -354,6 +354,7 @@
     "@tool/loan-amortization-calculator": "workspace:*",
     "@tool/local-font-book": "workspace:*",
     "@tool/local-network-file-transfer": "workspace:*",
+    "@tool/logic-circuit-simulator": "workspace:*",
     "@tool/lorem-ipsum-generator": "workspace:*",
     "@tool/lossless-audio-converter": "workspace:*",
     "@tool/mac-address-block-lookup": "workspace:*",

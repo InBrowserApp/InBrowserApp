@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "输入开关",
+    "output": "输出指示器",
+    "and": "与门（AND）",
+    "or": "或门（OR）",
+    "xor": "异或门（XOR）",
+    "not": "非门（NOT）",
+    "nand": "与非门（NAND）",
+    "nor": "或非门（NOR）",
+    "xnor": "同或门（XNOR）"
+  },
+  "examples": {
+    "half": "半加器",
+    "full": "全加器",
+    "blank": "空白电路"
+  },
+  "component": "元件",
+  "add": "添加",
+  "example": "示例",
+  "undo": "撤销",
+  "board": "电路板",
+  "empty": "添加输入开关、逻辑门和输出指示器，搭建你的第一个电路。",
+  "hint": "切换开关以测试电路。接线时，先选择输出引脚，再选择输入引脚。",
+  "from": "正在从 {node} 接线。请选择一个输入引脚。",
+  "wire": "从 {source} 连接到 {target} 的导线。",
+  "disconnect": "断开连接",
+  "cancel": "取消",
+  "cycle": "这条连线会形成反馈回路。请选择其他输入引脚。",
+  "inputPin": "{node} 的输入引脚 {pin}",
+  "outputPin": "{node} 的输出引脚",
+  "connectedPin": "{pin}，已连接到 {source}",
+  "toggle": "切换输入 {node}",
+  "remove": "移除 {node}",
+  "outputValue": "{node} 的输出值",
+  "unknown": "未知",
+  "scroll": "滚动电路板以查看更多电路。"
+}

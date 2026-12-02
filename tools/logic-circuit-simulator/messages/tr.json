@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Giriş anahtarı",
+    "output": "Çıkış göstergesi",
+    "and": "VE (AND) kapısı",
+    "or": "VEYA (OR) kapısı",
+    "xor": "Özel VEYA (XOR) kapısı",
+    "not": "DEĞİL (NOT) kapısı",
+    "nand": "VE DEĞİL (NAND) kapısı",
+    "nor": "VEYA DEĞİL (NOR) kapısı",
+    "xnor": "XNOR kapısı"
+  },
+  "examples": {
+    "half": "Yarım toplayıcı",
+    "full": "Tam toplayıcı",
+    "blank": "Boş devre"
+  },
+  "component": "Bileşen",
+  "add": "Ekle",
+  "example": "Örnekler",
+  "undo": "Geri al",
+  "board": "Devre alanı",
+  "empty": "İlk devrenizi kurmak için bir giriş anahtarı, bir mantık kapısı ve bir çıkış göstergesi ekleyin.",
+  "hint": "Devreyi sınamak için bir giriş anahtarını değiştirin. Bağlantı kurmak için önce çıkış ucunu, ardından giriş ucunu seçin.",
+  "from": "Bağlantı kaynağı {node}. Bir giriş ucu seçin.",
+  "wire": "{source} ile {target} arasındaki bağlantı.",
+  "disconnect": "Bağlantıyı kaldır",
+  "cancel": "İptal",
+  "cycle": "Bu bağlantı bir geri besleme döngüsü oluşturur. Başka bir giriş ucu seçin.",
+  "inputPin": "{node} bileşeninin {pin} numaralı girişi",
+  "outputPin": "{node} bileşeninin çıkış ucu",
+  "connectedPin": "{pin}, kaynak: {source}",
+  "toggle": "{node} girişini değiştir",
+  "remove": "{node} bileşenini kaldır",
+  "outputValue": "{node} çıkış değeri",
+  "unknown": "Bilinmiyor",
+  "scroll": "Devrenin devamını görmek için devre alanını kaydırın."
+}

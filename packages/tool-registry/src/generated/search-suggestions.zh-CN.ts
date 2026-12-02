@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "local-network-file-transfer",
   },
   {
+    category: "developer",
+    name: "逻辑电路模拟器",
+    slug: "logic-circuit-simulator",
+  },
+  {
     category: "text",
     name: "Lorem Ipsum 生成器",
     slug: "lorem-ipsum-generator",

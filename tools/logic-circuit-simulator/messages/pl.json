@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Przełącznik wejściowy",
+    "output": "Wskaźnik wyjścia",
+    "and": "Bramka AND",
+    "or": "Bramka OR",
+    "xor": "Bramka XOR",
+    "not": "Bramka NOT",
+    "nand": "Bramka NAND",
+    "nor": "Bramka NOR",
+    "xnor": "Bramka XNOR"
+  },
+  "examples": {
+    "half": "Półsumator",
+    "full": "Sumator pełny",
+    "blank": "Pusty układ"
+  },
+  "component": "Element",
+  "add": "Dodaj",
+  "example": "Przykłady",
+  "undo": "Cofnij",
+  "board": "Plansza układu",
+  "empty": "Dodaj przełącznik wejściowy, bramkę i wskaźnik wyjścia, aby zbudować pierwszy układ.",
+  "hint": "Przełącz przełącznik, aby sprawdzić układ. Aby połączyć elementy, wybierz najpierw pin wyjściowy, a potem pin wejściowy.",
+  "from": "Łączenie od {node}. Wybierz pin wejściowy.",
+  "wire": "Przewód od {source} do {target}.",
+  "disconnect": "Rozłącz",
+  "cancel": "Anuluj",
+  "cycle": "Ten przewód utworzyłby pętlę sprzężenia zwrotnego. Wybierz inny pin wejściowy.",
+  "inputPin": "{node}, wejście {pin}",
+  "outputPin": "{node}, pin wyjściowy",
+  "connectedPin": "{pin}, połączono z {source}",
+  "toggle": "Przełącz wejście {node}",
+  "remove": "Usuń {node}",
+  "outputValue": "Wartość wyjścia {node}",
+  "unknown": "Nieznana",
+  "scroll": "Przewiń planszę, aby zobaczyć więcej układu."
+}

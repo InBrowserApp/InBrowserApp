@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Công tắc đầu vào",
+    "output": "Chỉ báo đầu ra",
+    "and": "Cổng AND",
+    "or": "Cổng OR",
+    "xor": "Cổng XOR",
+    "not": "Cổng NOT",
+    "nand": "Cổng NAND",
+    "nor": "Cổng NOR",
+    "xnor": "Cổng XNOR"
+  },
+  "examples": {
+    "half": "Bộ cộng bán phần",
+    "full": "Bộ cộng toàn phần",
+    "blank": "Mạch trống"
+  },
+  "component": "Linh kiện",
+  "add": "Thêm",
+  "example": "Ví dụ",
+  "undo": "Hoàn tác",
+  "board": "Khu vực lắp mạch",
+  "empty": "Thêm công tắc đầu vào, cổng logic và chỉ báo đầu ra để lắp mạch đầu tiên.",
+  "hint": "Gạt công tắc để thử mạch. Để nối dây, chọn chân ra rồi chọn chân vào.",
+  "from": "Đang nối dây từ {node}. Hãy chọn chân vào.",
+  "wire": "Dây nối từ {source} đến {target}.",
+  "disconnect": "Ngắt kết nối",
+  "cancel": "Hủy",
+  "cycle": "Dây này sẽ tạo vòng hồi tiếp. Hãy chọn chân vào khác.",
+  "inputPin": "Chân vào {pin} của {node}",
+  "outputPin": "Chân ra của {node}",
+  "connectedPin": "{pin}, đã nối với {source}",
+  "toggle": "Đổi giá trị đầu vào {node}",
+  "remove": "Xóa {node}",
+  "outputValue": "Giá trị đầu ra của {node}",
+  "unknown": "Chưa xác định",
+  "scroll": "Cuộn khu vực lắp mạch để xem phần còn lại của mạch."
+}

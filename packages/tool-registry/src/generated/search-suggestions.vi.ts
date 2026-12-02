@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "local-network-file-transfer",
   },
   {
+    category: "developer",
+    name: "Trình mô phỏng mạch logic",
+    slug: "logic-circuit-simulator",
+  },
+  {
     category: "text",
     name: "Trình tạo Lorem Ipsum",
     slug: "lorem-ipsum-generator",

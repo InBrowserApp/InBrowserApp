@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "local-network-file-transfer",
   },
   {
+    category: "developer",
+    name: "Simulator Rangkaian Logika",
+    slug: "logic-circuit-simulator",
+  },
+  {
     category: "text",
     name: "Generator Lorem Ipsum",
     slug: "lorem-ipsum-generator",

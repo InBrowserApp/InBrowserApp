@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Ingångsbrytare",
+    "output": "Utgångsindikator",
+    "and": "AND-grind",
+    "or": "OR-grind",
+    "xor": "XOR-grind",
+    "not": "NOT-grind",
+    "nand": "NAND-grind",
+    "nor": "NOR-grind",
+    "xnor": "XNOR-grind"
+  },
+  "examples": {
+    "half": "Halvadderare",
+    "full": "Heladderare",
+    "blank": "Tom krets"
+  },
+  "component": "Komponent",
+  "add": "Lägg till",
+  "example": "Exempel",
+  "undo": "Ångra",
+  "board": "Kopplingsyta",
+  "empty": "Lägg till en ingångsbrytare, en logikgrind och en utgångsindikator för att bygga din första krets.",
+  "hint": "Slå om en brytare för att testa kretsen. Välj först en utgång och sedan en ingång för att koppla ihop dem.",
+  "from": "Utgången på {node} är vald. Välj en ingång.",
+  "wire": "Ledning från {source} till {target}.",
+  "disconnect": "Koppla bort",
+  "cancel": "Avbryt",
+  "cycle": "Den här kopplingen skulle skapa återkoppling. Välj en annan ingång.",
+  "inputPin": "{node}, ingång {pin}",
+  "outputPin": "{node}, utgång",
+  "connectedPin": "{pin}, ansluten till {source}",
+  "toggle": "Växla ingång {node}",
+  "remove": "Ta bort {node}",
+  "outputValue": "Utgångsvärde för {node}",
+  "unknown": "Okänd",
+  "scroll": "Rulla på kopplingsytan för att se mer av kretsen."
+}

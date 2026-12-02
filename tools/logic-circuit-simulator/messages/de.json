@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Eingangsschalter",
+    "output": "Ausgangsanzeige",
+    "and": "AND-Gatter",
+    "or": "OR-Gatter",
+    "xor": "XOR-Gatter",
+    "not": "NOT-Gatter",
+    "nand": "NAND-Gatter",
+    "nor": "NOR-Gatter",
+    "xnor": "XNOR-Gatter"
+  },
+  "examples": {
+    "half": "Halbaddierer",
+    "full": "Volladdierer",
+    "blank": "Leere Schaltung"
+  },
+  "component": "Bauteil",
+  "add": "Hinzufügen",
+  "example": "Beispiele",
+  "undo": "Rückgängig",
+  "board": "Schaltungsfläche",
+  "empty": "Fügen Sie einen Eingangsschalter, ein Gatter und eine Ausgangsanzeige hinzu, um Ihre erste Schaltung aufzubauen.",
+  "hint": "Betätigen Sie einen Schalter, um die Schaltung zu testen. Zum Verdrahten wählen Sie erst einen Ausgangs- und dann einen Eingangsanschluss.",
+  "from": "Ausgang von {node} ausgewählt. Wählen Sie einen Eingangsanschluss.",
+  "wire": "Verbindung von {source} zu {target}.",
+  "disconnect": "Trennen",
+  "cancel": "Abbrechen",
+  "cycle": "Diese Verbindung würde eine Rückkopplung erzeugen. Wählen Sie einen anderen Eingangsanschluss.",
+  "inputPin": "Eingang {pin} von {node}",
+  "outputPin": "Ausgangsanschluss von {node}",
+  "connectedPin": "{pin}, verbunden mit {source}",
+  "toggle": "Eingang {node} umschalten",
+  "remove": "{node} entfernen",
+  "outputValue": "Ausgangswert von {node}",
+  "unknown": "Unbekannt",
+  "scroll": "Scrollen Sie in der Schaltungsfläche, um weitere Bauteile zu sehen."
+}

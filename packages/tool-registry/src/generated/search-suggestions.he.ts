@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "local-network-file-transfer",
   },
   {
+    category: "developer",
+    name: "סימולטור מעגלים לוגיים",
+    slug: "logic-circuit-simulator",
+  },
+  {
     category: "text",
     name: "מחולל Lorem Ipsum",
     slug: "lorem-ipsum-generator",
