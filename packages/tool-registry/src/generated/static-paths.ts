@@ -39930,6 +39930,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mkv-to-mp4-converter",
+    language: "ar",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "de",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "en",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "es",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "fr",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "he",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "hi",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "id",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "it",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "ja",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "ko",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "ms",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "nl",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "no",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "pl",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "pt",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "ru",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "sv",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "th",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "tr",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "vi",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mkv-to-mp4-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "mobi-reader",
     language: "ar",
   },

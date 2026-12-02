@@ -2173,6 +2173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mime-type-lookup",
   },
   {
+    category: "video",
+    name: "MKV to MP4 Converter",
+    slug: "mkv-to-mp4-converter",
+  },
+  {
     category: "ebook",
     name: "MOBI & AZW3 Reader",
     slug: "mobi-reader",

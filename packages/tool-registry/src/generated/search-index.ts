@@ -55622,6 +55622,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mkv-to-mp4-converter",
+    category: "video",
+    icon: "arrow-left-right",
+    tags: [
+      "mkv",
+      "mp4",
+      "matroska",
+      "video",
+      "remux",
+      "lossless",
+      "obs",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل MKV إلى MP4",
+        description:
+          "حوّل MKV إلى MP4 في متصفحك بنسخ مسارات الفيديو والصوت المتوافقة دون إعادة ترميز. تحقّق من المسارات التي سيشملها ملف MP4 قبل تنزيله.",
+      },
+      de: {
+        name: "MKV in MP4 umwandeln",
+        description:
+          "Wandle MKV im Browser in MP4 um. Kompatible Video- und Audiospuren werden ohne Neukodierung kopiert. Prüfe vor dem Download, welche Spuren enthalten sind.",
+      },
+      en: {
+        name: "MKV to MP4 Converter",
+        description:
+          "Convert MKV to MP4 in your browser by copying compatible video and audio without re-encoding. Check which tracks are included before downloading.",
+      },
+      es: {
+        name: "Convertir MKV a MP4",
+        description:
+          "Convierte MKV a MP4 en tu navegador. Copia las pistas de video y audio compatibles sin volver a codificarlas y revisa cuáles se incluyen antes de descargar.",
+      },
+      fr: {
+        name: "Convertir MKV en MP4",
+        description:
+          "Convertissez vos fichiers MKV en MP4 dans votre navigateur en copiant les pistes vidéo et audio compatibles sans réencodage. Vérifiez les pistes incluses avant le téléchargement.",
+      },
+      he: {
+        name: "ממיר MKV ל-MP4",
+        description:
+          "המירו קובצי MKV ל-MP4 בדפדפן. רצועות וידאו ושמע תואמות מועתקות ללא קידוד מחדש. בדקו אילו רצועות ייכללו לפני ההורדה.",
+      },
+      hi: {
+        name: "MKV से MP4 कन्वर्टर",
+        description:
+          "ब्राउज़र में MKV को MP4 में बदलें। संगत वीडियो और ऑडियो ट्रैक बिना दोबारा एन्कोड किए कॉपी होते हैं। डाउनलोड से पहले देखें कि कौन-से ट्रैक शामिल होंगे।",
+      },
+      id: {
+        name: "Konverter MKV ke MP4",
+        description:
+          "Konversi MKV ke MP4 di browser dengan menyalin trek video dan audio yang kompatibel tanpa pengodean ulang. Periksa trek yang disertakan sebelum mengunduh.",
+      },
+      it: {
+        name: "Converti MKV in MP4",
+        description:
+          "Converti video MKV in MP4 nel browser. Copia le tracce video e audio compatibili senza ricodifica e controlla quali sono incluse prima di scaricare il file.",
+      },
+      ja: {
+        name: "MKVをMP4に変換",
+        description:
+          "ブラウザーでMKVをMP4に変換します。対応する映像・音声トラックを再エンコードせずにコピーし、どのトラックが含まれるかを確認してからダウンロードできます。",
+      },
+      ko: {
+        name: "MKV를 MP4로 변환",
+        description:
+          "브라우저에서 MKV를 MP4로 변환하세요. 호환되는 비디오와 오디오 트랙을 재인코딩 없이 복사하며, 다운로드 전에 어떤 트랙이 포함되는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MKV ke MP4",
+        description:
+          "Tukar MKV kepada MP4 dalam pelayar dengan menyalin trek video dan audio yang serasi tanpa pengekodan semula. Semak trek yang disertakan sebelum memuat turun.",
+      },
+      nl: {
+        name: "MKV naar MP4 converteren",
+        description:
+          "Zet MKV om naar MP4 in je browser zonder compatibele beeld- en geluidssporen opnieuw te coderen. Controleer welke sporen meegaan en download de MP4.",
+      },
+      no: {
+        name: "Konverter MKV til MP4",
+        description:
+          "Konverter MKV til MP4 i nettleseren. Kompatible video- og lydspor kopieres uten omkoding. Se hvilke spor som følger med før du laster ned.",
+      },
+      pl: {
+        name: "Konwerter MKV na MP4",
+        description:
+          "Konwertuj MKV na MP4 w przeglądarce. Kopiuj zgodne ścieżki obrazu i dźwięku bez ponownego kodowania. Sprawdź przed pobraniem, które trafią do MP4.",
+      },
+      pt: {
+        name: "Converter MKV para MP4",
+        description:
+          "Converta vídeos MKV para MP4 no navegador. Copie as faixas de vídeo e áudio compatíveis sem recodificar e confira quais serão incluídas antes de baixar.",
+      },
+      ru: {
+        name: "Конвертер MKV в MP4",
+        description:
+          "Конвертируйте MKV в MP4 в браузере. Копируйте совместимые видео- и аудиодорожки без перекодирования и проверяйте состав файла перед скачиванием.",
+      },
+      sv: {
+        name: "MKV till MP4-konverterare",
+        description:
+          "Konvertera MKV till MP4 i webbläsaren. Kompatibla video- och ljudspår kopieras utan omkodning. Se vilka spår som följer med innan du laddar ned.",
+      },
+      th: {
+        name: "แปลง MKV เป็น MP4",
+        description:
+          "แปลง MKV เป็น MP4 ในเบราว์เซอร์ด้วยการคัดลอกวิดีโอและเสียงที่เข้ากันได้โดยไม่ต้องเข้ารหัสใหม่ ตรวจดูแทร็กที่จะรวมในไฟล์ก่อนดาวน์โหลด",
+      },
+      tr: {
+        name: "MKV'den MP4'e Dönüştürme",
+        description:
+          "MKV videolarını tarayıcınızda MP4'e dönüştürün. Uyumlu görüntü ve ses izleri yeniden kodlanmadan kopyalanır. İndirmeden önce hangi izlerin ekleneceğini görün.",
+      },
+      vi: {
+        name: "Trình chuyển đổi MKV sang MP4",
+        description:
+          "Chuyển MKV sang MP4 trong trình duyệt. Sao chép luồng hình ảnh và âm thanh tương thích mà không cần mã hóa lại. Xem các luồng sẽ có trong MP4 trước khi tải.",
+      },
+      "zh-CN": {
+        name: "MKV 转 MP4",
+        description:
+          "在浏览器中将 MKV 转为 MP4，直接复制兼容的视频轨道和音轨，无需重新编码。下载前可查看 MP4 会包含哪些轨道。",
+      },
+      "zh-TW": {
+        name: "MKV 轉 MP4",
+        description:
+          "在瀏覽器中將 MKV 轉成 MP4，直接複製相容的視訊和音訊軌道，無需重新編碼。下載前可查看 MP4 會包含哪些軌道。",
+      },
+    },
+  },
+  {
     slug: "mobi-reader",
     category: "ebook",
     icon: "book-open",
