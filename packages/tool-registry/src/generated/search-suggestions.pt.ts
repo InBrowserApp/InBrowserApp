@@ -748,6 +748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "developer",
+    name: "Laboratório de circuitos de corrente contínua",
+    slug: "dc-circuit-lab",
+  },
+  {
     category: "misc",
     name: "Teste de píxeis mortos",
     slug: "dead-pixel-test",

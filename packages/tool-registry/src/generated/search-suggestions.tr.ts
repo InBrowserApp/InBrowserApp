@@ -748,6 +748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "developer",
+    name: "DC Devre Laboratuvarı",
+    slug: "dc-circuit-lab",
+  },
+  {
     category: "misc",
     name: "Ölü Piksel Testi",
     slug: "dead-pixel-test",

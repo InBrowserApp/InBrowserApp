@@ -1,0 +1,24 @@
+{
+  "settings": "Masukan rangkaian",
+  "topology": "Sambungan",
+  "topologies": {
+    "series": "Seri",
+    "parallel": "Paralel",
+    "mixed": "Seri-paralel"
+  },
+  "source": "Tegangan sumber",
+  "resistorLabel": "Resistansi R{number}",
+  "resistorUnit": "Satuan R{number}",
+  "reset": "Reset",
+  "diagram": "Diagram rangkaian {topology}",
+  "equivalent": "Resistansi ekuivalen",
+  "totalCurrent": "Arus total",
+  "totalPower": "Daya total",
+  "details": "Pengukuran tiap resistor",
+  "resistor": "Resistor",
+  "voltageDrop": "Jatuh tegangan",
+  "current": "Arus",
+  "power": "Daya",
+  "invalid": "Masukkan tegangan sumber dan nilai resistansi lebih dari nol untuk setiap resistor.",
+  "range": "Hasil perhitungan melampaui rentang angka yang didukung. Coba nilai yang lebih kecil."
+}

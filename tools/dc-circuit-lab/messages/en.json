@@ -1,0 +1,24 @@
+{
+  "settings": "Circuit inputs",
+  "topology": "Connection",
+  "topologies": {
+    "series": "Series",
+    "parallel": "Parallel",
+    "mixed": "Series–parallel"
+  },
+  "source": "Source voltage",
+  "resistorLabel": "Resistance of R{number}",
+  "resistorUnit": "Unit for R{number}",
+  "reset": "Reset",
+  "diagram": "{topology} circuit diagram",
+  "equivalent": "Equivalent resistance",
+  "totalCurrent": "Total current",
+  "totalPower": "Total power",
+  "details": "Resistor measurements",
+  "resistor": "Resistor",
+  "voltageDrop": "Voltage drop",
+  "current": "Current",
+  "power": "Power",
+  "invalid": "Enter a source voltage and a resistance greater than zero for each resistor.",
+  "range": "The calculated values exceed the numeric range. Try smaller values."
+}

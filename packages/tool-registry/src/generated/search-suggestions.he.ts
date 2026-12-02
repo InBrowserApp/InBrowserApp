@@ -748,6 +748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "developer",
+    name: "מעבדת מעגלי זרם ישר",
+    slug: "dc-circuit-lab",
+  },
+  {
     category: "misc",
     name: "בדיקת פיקסלים מתים",
     slug: "dead-pixel-test",

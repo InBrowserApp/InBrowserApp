@@ -13710,6 +13710,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dc-circuit-lab",
+    language: "ar",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "de",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "en",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "es",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "fr",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "he",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "hi",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "id",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "it",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "ja",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "ko",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "ms",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "nl",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "no",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "pl",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "pt",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "ru",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "sv",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "th",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "tr",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "vi",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "zh-CN",
+  },
+  {
+    slug: "dc-circuit-lab",
+    language: "zh-TW",
+  },
+  {
     slug: "dead-pixel-test",
     language: "ar",
   },

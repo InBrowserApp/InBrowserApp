@@ -19180,6 +19180,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "dc-circuit-lab",
+    category: "developer",
+    icon: "zap",
+    tags: [
+      "DC circuit",
+      "Ohm's law",
+      "series",
+      "parallel",
+      "voltage drop",
+      "resistance",
+      "power",
+    ],
+    locales: {
+      ar: {
+        name: "مختبر دوائر التيار المستمر",
+        description:
+          "قارن دوائر المقاومات في التيار المستمر عند التوصيل على التوالي أو التوازي أو الجمع بينهما. عدّل جهد المصدر واحسب المقاومة المكافئة والتيار وهبوط الجهد والقدرة.",
+      },
+      de: {
+        name: "Labor für Gleichstromschaltungen",
+        description:
+          "Vergleichen Sie Reihen-, Parallel- und Mischschaltungen mit Widerständen. Ändern Sie die Quellspannung und berechnen Sie Ersatzwiderstand, Strom, Spannungsabfälle und Leistung.",
+      },
+      en: {
+        name: "DC Circuit Lab",
+        description:
+          "Compare series, parallel, and mixed DC resistor circuits. Adjust the source voltage and see equivalent resistance, current, voltage drops, and power.",
+      },
+      es: {
+        name: "Laboratorio de circuitos de corriente continua",
+        description:
+          "Compara circuitos resistivos de corriente continua en serie, en paralelo y mixtos. Ajusta la tensión de la fuente y consulta la resistencia equivalente, la corriente, las caídas de tensión y la potencia.",
+      },
+      fr: {
+        name: "Laboratoire de circuits en courant continu",
+        description:
+          "Comparez des circuits résistifs en série, en parallèle et mixtes. Réglez la tension continue et observez la résistance équivalente, le courant, les chutes de tension et la puissance.",
+      },
+      he: {
+        name: "מעבדת מעגלי זרם ישר",
+        description:
+          "השוו בין חיבור טורי, מקבילי ומשולב של נגדים במעגלי זרם ישר. שנו את מתח המקור וראו את ההתנגדות השקולה, הזרם, מפלי המתח וההספק.",
+      },
+      hi: {
+        name: "डीसी सर्किट लैब",
+        description:
+          "सीरीज़, समानांतर और मिश्रित डीसी प्रतिरोधक सर्किट की तुलना करें। स्रोत वोल्टेज बदलें और समतुल्य प्रतिरोध, धारा, वोल्टेज ड्रॉप और शक्ति देखें।",
+      },
+      id: {
+        name: "Lab Rangkaian DC",
+        description:
+          "Bandingkan rangkaian resistor arus searah (DC) seri, paralel, dan campuran. Ubah tegangan sumber untuk melihat resistansi ekuivalen, arus, jatuh tegangan, dan daya.",
+      },
+      it: {
+        name: "Laboratorio di circuiti in corrente continua",
+        description:
+          "Confronta circuiti resistivi in corrente continua in serie, in parallelo e misti. Regola la tensione della sorgente e osserva resistenza equivalente, corrente, cadute di tensione e potenza.",
+      },
+      ja: {
+        name: "直流回路実験ツール",
+        description:
+          "抵抗を直列、並列、直並列につないだ直流回路を比較できます。電源電圧を変えて、合成抵抗、電流、電圧降下、消費電力を確認しましょう。",
+      },
+      ko: {
+        name: "직류 회로 실험실",
+        description:
+          "직류 저항 회로의 직렬, 병렬, 직병렬 연결을 비교하세요. 전원 전압을 조절하며 합성 저항, 전류, 전압 강하, 소비 전력을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Makmal Litar Arus Terus (DC)",
+        description:
+          "Bandingkan litar perintang arus terus dalam sambungan siri, selari dan gabungan. Ubah voltan sumber untuk melihat rintangan setara, arus, susutan voltan dan kuasa.",
+      },
+      nl: {
+        name: "Lab voor gelijkstroomschakelingen",
+        description:
+          "Vergelijk serie-, parallel- en gemengde schakelingen met weerstanden. Pas de bronspanning aan en bekijk de vervangingsweerstand, stroom, spanningsval en vermogen.",
+      },
+      no: {
+        name: "Lab for likestrømskretser",
+        description:
+          "Sammenlign serie-, parallell- og blandingskoblede likestrømskretser med motstander. Juster kildespenningen og se ekvivalent resistans, strøm, spenningsfall og effekt.",
+      },
+      pl: {
+        name: "Laboratorium obwodów prądu stałego",
+        description:
+          "Porównaj szeregowe, równoległe i mieszane obwody rezystorów prądu stałego. Zmieniaj napięcie źródła i sprawdzaj rezystancję zastępczą, prąd, spadki napięcia oraz moc.",
+      },
+      pt: {
+        name: "Laboratório de circuitos de corrente contínua",
+        description:
+          "Compare circuitos resistivos de corrente contínua em série, em paralelo e mistos. Ajuste a tensão da fonte e veja a resistência equivalente, a corrente, as quedas de tensão e a potência.",
+      },
+      ru: {
+        name: "Лаборатория цепей постоянного тока",
+        description:
+          "Сравнивайте последовательное, параллельное и смешанное соединения резисторов в цепях постоянного тока. Меняйте напряжение источника и рассчитывайте эквивалентное сопротивление, ток, падение напряжения и мощность.",
+      },
+      sv: {
+        name: "Labb för likströmskretsar",
+        description:
+          "Jämför serie-, parallell- och blandkopplade likströmskretsar med resistorer. Ändra källspänningen och se ersättningsresistans, ström, spänningsfall och effekt.",
+      },
+      th: {
+        name: "ห้องทดลองวงจรไฟฟ้ากระแสตรง",
+        description:
+          "เปรียบเทียบวงจรตัวต้านทานไฟฟ้ากระแสตรงแบบอนุกรม ขนาน และแบบผสม ปรับแรงดันแหล่งจ่ายเพื่อดูความต้านทานสมมูล กระแส แรงดันตกคร่อม และกำลังไฟฟ้า",
+      },
+      tr: {
+        name: "DC Devre Laboratuvarı",
+        description:
+          "Seri, paralel ve karma doğru akım direnç devrelerini karşılaştırın. Kaynak gerilimini değiştirerek eşdeğer direnci, akımı, gerilim düşümlerini ve gücü görün.",
+      },
+      vi: {
+        name: "Phòng thí nghiệm mạch điện một chiều",
+        description:
+          "So sánh mạch điện trở một chiều mắc nối tiếp, song song và hỗn hợp. Điều chỉnh điện áp nguồn để xem điện trở tương đương, dòng điện, độ sụt áp và công suất.",
+      },
+      "zh-CN": {
+        name: "直流电路实验室",
+        description:
+          "比较直流电阻电路的串联、并联和串并联。调整电源电压，查看等效电阻、电流、电压降和功率。",
+      },
+      "zh-TW": {
+        name: "直流電路實驗室",
+        description:
+          "比較電阻的串聯、並聯和串並聯直流電路。調整電源電壓，即時查看等效電阻、電流、電壓降與功率。",
+      },
+    },
+  },
+  {
     slug: "dead-pixel-test",
     category: "misc",
     icon: "monitor",

@@ -1,0 +1,24 @@
+{
+  "settings": "Schaltungsparameter",
+  "topology": "Verschaltung",
+  "topologies": {
+    "series": "Reihe",
+    "parallel": "Parallel",
+    "mixed": "Gemischt"
+  },
+  "source": "Quellspannung",
+  "resistorLabel": "Widerstandswert von R{number}",
+  "resistorUnit": "Einheit für R{number}",
+  "reset": "Zurücksetzen",
+  "diagram": "Schaltplan ({topology})",
+  "equivalent": "Ersatz­widerstand",
+  "totalCurrent": "Gesamt­strom",
+  "totalPower": "Gesamt­leistung",
+  "details": "Werte je Widerstand",
+  "resistor": "Wider­stand",
+  "voltageDrop": "Spannungs­abfall",
+  "current": "Strom",
+  "power": "Leistung",
+  "invalid": "Geben Sie eine Quellspannung und für jeden Widerstand einen Wert größer als null ein.",
+  "range": "Die berechneten Werte liegen außerhalb des Zahlenbereichs. Versuchen Sie es mit kleineren Werten."
+}

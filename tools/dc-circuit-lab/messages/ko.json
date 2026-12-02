@@ -1,0 +1,24 @@
+{
+  "settings": "회로 설정",
+  "topology": "연결 방식",
+  "topologies": {
+    "series": "직렬",
+    "parallel": "병렬",
+    "mixed": "직병렬"
+  },
+  "source": "전원 전압",
+  "resistorLabel": "R{number}의 저항값",
+  "resistorUnit": "R{number}의 단위",
+  "reset": "초기화",
+  "diagram": "{topology} 회로도",
+  "equivalent": "합성 저항",
+  "totalCurrent": "전체 전류",
+  "totalPower": "총 소비 전력",
+  "details": "저항별 측정값",
+  "resistor": "저항",
+  "voltageDrop": "전압 강하",
+  "current": "전류",
+  "power": "소비 전력",
+  "invalid": "전원 전압을 입력하고 각 저항값을 0보다 크게 설정하세요.",
+  "range": "계산 결과가 표시할 수 있는 범위를 벗어났습니다. 더 작은 값으로 다시 시도하세요."
+}

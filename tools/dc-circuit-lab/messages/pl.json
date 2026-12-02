@@ -1,0 +1,24 @@
+{
+  "settings": "Parametry obwodu",
+  "topology": "Połączenie",
+  "topologies": {
+    "series": "Szeregowe",
+    "parallel": "Równoległe",
+    "mixed": "Szeregowo-równoległe"
+  },
+  "source": "Napięcie źródła",
+  "resistorLabel": "Rezystancja R{number}",
+  "resistorUnit": "Jednostka R{number}",
+  "reset": "Resetuj",
+  "diagram": "Schemat obwodu: połączenie {topology}",
+  "equivalent": "Rezystancja zastępcza",
+  "totalCurrent": "Prąd całkowity",
+  "totalPower": "Moc całkowita",
+  "details": "Wartości dla rezystorów",
+  "resistor": "Rezystor",
+  "voltageDrop": "Spadek napięcia",
+  "current": "Prąd",
+  "power": "Moc",
+  "invalid": "Podaj napięcie źródła oraz rezystancję większą od zera dla każdego rezystora.",
+  "range": "Obliczone wartości przekraczają zakres liczbowy. Spróbuj użyć mniejszych wartości."
+}

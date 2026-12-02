@@ -1,0 +1,24 @@
+{
+  "settings": "回路の設定",
+  "topology": "接続方式",
+  "topologies": {
+    "series": "直列",
+    "parallel": "並列",
+    "mixed": "直並列"
+  },
+  "source": "電源電圧",
+  "resistorLabel": "R{number} の抵抗値",
+  "resistorUnit": "R{number} の単位",
+  "reset": "リセット",
+  "diagram": "{topology}回路図",
+  "equivalent": "合成抵抗",
+  "totalCurrent": "全電流",
+  "totalPower": "総消費電力",
+  "details": "抵抗ごとの測定値",
+  "resistor": "抵抗",
+  "voltageDrop": "電圧降下",
+  "current": "電流",
+  "power": "消費電力",
+  "invalid": "電源電圧を入力し、すべての抵抗値に 0 より大きい値を指定してください。",
+  "range": "計算結果が扱える数値の範囲を超えています。より小さい値でお試しください。"
+}

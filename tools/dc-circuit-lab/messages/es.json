@@ -1,0 +1,24 @@
+{
+  "settings": "Parámetros del circuito",
+  "topology": "Conexión",
+  "topologies": {
+    "series": "En serie",
+    "parallel": "En paralelo",
+    "mixed": "Mixta"
+  },
+  "source": "Tensión de la fuente",
+  "resistorLabel": "Resistencia de R{number}",
+  "resistorUnit": "Unidad de R{number}",
+  "reset": "Restablecer",
+  "diagram": "Esquema del circuito ({topology})",
+  "equivalent": "Resistencia equivalente",
+  "totalCurrent": "Corriente total",
+  "totalPower": "Potencia total",
+  "details": "Mediciones por resistor",
+  "resistor": "Resistor",
+  "voltageDrop": "Caída de tensión",
+  "current": "Corriente",
+  "power": "Potencia",
+  "invalid": "Indica la tensión de la fuente y un valor de resistencia mayor que cero para cada resistor.",
+  "range": "Los resultados exceden el intervalo numérico. Prueba con valores más pequeños."
+}

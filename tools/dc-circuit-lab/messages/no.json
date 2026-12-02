@@ -1,0 +1,24 @@
+{
+  "settings": "Kretsinnstillinger",
+  "topology": "Kobling",
+  "topologies": {
+    "series": "Serie",
+    "parallel": "Parallell",
+    "mixed": "Blandet"
+  },
+  "source": "Kildespenning",
+  "resistorLabel": "Resistans for R{number}",
+  "resistorUnit": "Enhet for R{number}",
+  "reset": "Tilbakestill",
+  "diagram": "Kretsskjema ({topology})",
+  "equivalent": "Ekvivalent resistans",
+  "totalCurrent": "Total strøm",
+  "totalPower": "Total effekt",
+  "details": "Verdier per motstand",
+  "resistor": "Motstand",
+  "voltageDrop": "Spenningsfall",
+  "current": "Strøm",
+  "power": "Effekt",
+  "invalid": "Oppgi kildespenningen og en resistans større enn null for hver motstand.",
+  "range": "De beregnede verdiene ligger utenfor beregningsområdet. Prøv mindre verdier."
+}

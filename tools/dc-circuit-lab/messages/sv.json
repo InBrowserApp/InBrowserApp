@@ -1,0 +1,24 @@
+{
+  "settings": "Kretsinställningar",
+  "topology": "Koppling",
+  "topologies": {
+    "series": "Serie",
+    "parallel": "Parallell",
+    "mixed": "Blandad"
+  },
+  "source": "Källspänning",
+  "resistorLabel": "Resistans för R{number}",
+  "resistorUnit": "Enhet för R{number}",
+  "reset": "Återställ",
+  "diagram": "Kretsschema ({topology})",
+  "equivalent": "Ersättningsresistans",
+  "totalCurrent": "Total ström",
+  "totalPower": "Total effekt",
+  "details": "Värden per resistor",
+  "resistor": "Resistor",
+  "voltageDrop": "Spänningsfall",
+  "current": "Ström",
+  "power": "Effekt",
+  "invalid": "Ange källspänningen och ett resistansvärde större än noll för varje resistor.",
+  "range": "De beräknade värdena ligger utanför beräkningsområdet. Prova mindre värden."
+}

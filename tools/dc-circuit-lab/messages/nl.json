@@ -1,0 +1,24 @@
+{
+  "settings": "Schakelingsinstellingen",
+  "topology": "Schakeling",
+  "topologies": {
+    "series": "Serie",
+    "parallel": "Parallel",
+    "mixed": "Gemengd"
+  },
+  "source": "Bronspanning",
+  "resistorLabel": "Weerstandswaarde van R{number}",
+  "resistorUnit": "Eenheid voor R{number}",
+  "reset": "Terugzetten",
+  "diagram": "Schakelschema ({topology})",
+  "equivalent": "Vervangingsweerstand",
+  "totalCurrent": "Totale stroom",
+  "totalPower": "Totaal vermogen",
+  "details": "Waarden per weerstand",
+  "resistor": "Weerstand",
+  "voltageDrop": "Spanningsval",
+  "current": "Stroom",
+  "power": "Vermogen",
+  "invalid": "Voer een bronspanning in en kies voor elke weerstand een waarde groter dan nul.",
+  "range": "De berekende waarden vallen buiten het rekenbereik. Probeer kleinere waarden."
+}

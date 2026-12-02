@@ -1,0 +1,24 @@
+{
+  "settings": "ערכי המעגל",
+  "topology": "סוג החיבור",
+  "topologies": {
+    "series": "טורי",
+    "parallel": "מקבילי",
+    "mixed": "טורי־מקבילי"
+  },
+  "source": "מתח המקור",
+  "resistorLabel": "התנגדות של R{number}",
+  "resistorUnit": "יחידת המידה של R{number}",
+  "reset": "איפוס",
+  "diagram": "תרשים מעגל בחיבור {topology}",
+  "equivalent": "התנגדות שקולה",
+  "totalCurrent": "זרם כולל",
+  "totalPower": "הספק כולל",
+  "details": "מדידות לכל נגד",
+  "resistor": "נגד",
+  "voltageDrop": "מפל מתח",
+  "current": "זרם",
+  "power": "הספק",
+  "invalid": "הזינו מתח מקור וערך התנגדות גדול מאפס לכל נגד.",
+  "range": "תוצאות החישוב חורגות מטווח הערכים האפשרי. נסו ערכים קטנים יותר."
+}

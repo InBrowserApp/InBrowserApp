@@ -1,0 +1,24 @@
+{
+  "settings": "電路參數",
+  "topology": "接法",
+  "topologies": {
+    "series": "串聯",
+    "parallel": "並聯",
+    "mixed": "串並聯"
+  },
+  "source": "電源電壓",
+  "resistorLabel": "R{number} 的電阻值",
+  "resistorUnit": "R{number} 的單位",
+  "reset": "重設",
+  "diagram": "{topology}電路圖",
+  "equivalent": "等效電阻",
+  "totalCurrent": "總電流",
+  "totalPower": "總功率",
+  "details": "各電阻的量測值",
+  "resistor": "電阻",
+  "voltageDrop": "電壓降",
+  "current": "電流",
+  "power": "功率",
+  "invalid": "請輸入電源電壓，並將每個電阻值設為大於零的數值。",
+  "range": "計算結果超出可表示的數值範圍。請試用較小的數值。"
+}

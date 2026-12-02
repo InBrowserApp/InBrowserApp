@@ -748,6 +748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "developer",
+    name: "Makmal Litar Arus Terus (DC)",
+    slug: "dc-circuit-lab",
+  },
+  {
     category: "misc",
     name: "Ujian Piksel Mati",
     slug: "dead-pixel-test",
