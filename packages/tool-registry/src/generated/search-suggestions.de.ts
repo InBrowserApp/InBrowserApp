@@ -544,6 +544,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Akkordfolgen-Editor",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "Chromatisches Online-Stimmgerät",
     slug: "chromatic-tuner",
   },

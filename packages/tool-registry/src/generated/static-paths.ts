@@ -9938,6 +9938,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chord-progression-builder",
+    language: "ar",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "de",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "en",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "es",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "fr",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "he",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "hi",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "id",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "it",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "ja",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "ko",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "ms",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "nl",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "no",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "pl",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "pt",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "ru",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "sv",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "th",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "tr",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "vi",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "zh-CN",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "zh-TW",
+  },
+  {
     slug: "chromatic-tuner",
     language: "ar",
   },

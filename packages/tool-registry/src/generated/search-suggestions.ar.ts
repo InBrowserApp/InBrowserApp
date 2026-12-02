@@ -544,6 +544,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "منشئ تتابعات الكوردات",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "موالف كروماتي على الإنترنت",
     slug: "chromatic-tuner",
   },

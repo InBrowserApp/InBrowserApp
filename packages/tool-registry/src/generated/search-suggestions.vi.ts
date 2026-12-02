@@ -544,6 +544,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Trình tạo vòng hợp âm",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "Máy lên dây chromatic trực tuyến",
     slug: "chromatic-tuner",
   },

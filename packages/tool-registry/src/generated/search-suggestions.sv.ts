@@ -544,6 +544,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Skapa ackordföljder",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "Kromatisk stämapparat online",
     slug: "chromatic-tuner",
   },

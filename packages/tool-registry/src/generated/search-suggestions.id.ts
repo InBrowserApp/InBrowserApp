@@ -544,6 +544,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Penyusun Progresi Akor",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "Tuner Kromatik Online",
     slug: "chromatic-tuner",
   },

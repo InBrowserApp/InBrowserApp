@@ -544,6 +544,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Editor de progresiones de acordes",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "Afinador cromático en línea",
     slug: "chromatic-tuner",
   },

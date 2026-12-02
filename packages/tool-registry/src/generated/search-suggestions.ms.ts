@@ -544,6 +544,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Penyusun Urutan Kord",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "Penala Kromatik Dalam Talian",
     slug: "chromatic-tuner",
   },
