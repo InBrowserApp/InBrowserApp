@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "वीडियो थंबनेल ग्रिड",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "वीडियो क्रॉप और रोटेट करें",
     slug: "video-cropper",
   },

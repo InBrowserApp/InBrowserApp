@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Cuadrícula de miniaturas de video",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Recortar encuadre y girar video",
     slug: "video-cropper",
   },

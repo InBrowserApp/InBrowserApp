@@ -64586,6 +64586,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-contact-sheet",
+    language: "ar",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "de",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "en",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "es",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "fr",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "he",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "hi",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "id",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "it",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "ja",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "ko",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "ms",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "nl",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "no",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "pl",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "pt",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "ru",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "sv",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "th",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "tr",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "vi",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-contact-sheet",
+    language: "zh-TW",
+  },
+  {
     slug: "video-cropper",
     language: "ar",
   },

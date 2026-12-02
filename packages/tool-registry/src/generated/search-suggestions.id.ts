@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Kisi Thumbnail Video",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Potong Bingkai dan Putar Video",
     slug: "video-cropper",
   },

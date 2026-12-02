@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih video",
+  "changeFile": "Tukar video",
+  "dropHint": "atau seret dan lepaskan video di sini",
+  "privacy": "Video dan helaian indeks anda kekal pada peranti ini.",
+  "grid": "Grid (lajur × baris)",
+  "timestamps": "Paparkan cap masa",
+  "working": "Menghasilkan helaian indeks…",
+  "preview": "Pratonton helaian indeks",
+  "image": "Grid bingkai yang diambil daripada video",
+  "openPreview": "Buka pratonton saiz penuh",
+  "ready": "Helaian indeks sedia dimuat turun",
+  "download": "Muat turun PNG",
+  "failed": "Helaian indeks tidak dapat dihasilkan. Pilih MP4, WebM atau video lain yang boleh dimainkan dalam pelayar anda."
+}

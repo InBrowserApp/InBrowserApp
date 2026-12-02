@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "视频缩略图拼图",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "视频画面裁剪与旋转",
     slug: "video-cropper",
   },

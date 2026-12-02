@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Tạo ảnh ghép từ khung hình video",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Cắt khung hình và xoay video",
     slug: "video-cropper",
   },

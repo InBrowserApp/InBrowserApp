@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Siatka klatek wideo",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Kadrowanie i obracanie wideo",
     slug: "video-cropper",
   },

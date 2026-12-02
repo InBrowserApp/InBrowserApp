@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Lag kontaktark av en video",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Beskjær og roter video",
     slug: "video-cropper",
   },

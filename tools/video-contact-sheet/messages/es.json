@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Elige un video",
+  "changeFile": "Cambiar video",
+  "dropHint": "o arrastra un video aquí",
+  "privacy": "Tu video y la hoja de contactos permanecen en este dispositivo.",
+  "grid": "Cuadrícula (columnas × filas)",
+  "timestamps": "Mostrar marcas de tiempo",
+  "working": "Creando la hoja de contactos…",
+  "preview": "Vista previa de la hoja de contactos",
+  "image": "Cuadrícula de fotogramas del video",
+  "openPreview": "Abrir la vista previa a tamaño completo",
+  "ready": "Hoja de contactos lista",
+  "download": "Descargar PNG",
+  "failed": "No se pudo crear la hoja de contactos. Elige un video MP4, WebM u otro que tu navegador pueda reproducir."
+}

@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Video kiezen",
+  "changeFile": "Andere video kiezen",
+  "dropHint": "of sleep een video hierheen",
+  "privacy": "Je video en contactblad blijven op dit apparaat.",
+  "grid": "Raster (kolommen × rijen)",
+  "timestamps": "Tijdcodes tonen",
+  "working": "Contactblad maken…",
+  "preview": "Voorbeeld van het contactblad",
+  "image": "Raster met videoframes",
+  "openPreview": "Open het voorbeeld op ware grootte",
+  "ready": "Contactblad klaar",
+  "download": "PNG downloaden",
+  "failed": "Het contactblad kon niet worden gemaakt. Kies een MP4, WebM of ander videobestand dat je browser kan afspelen."
+}
