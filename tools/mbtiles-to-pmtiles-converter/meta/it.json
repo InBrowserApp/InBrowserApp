@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da MBTiles a PMTiles",
+  "description": "Converti un archivio cartografico locale MBTiles in PMTiles v3. Mantieni i tile della mappa, i livelli di zoom e l’attribuzione in un unico file pronto per essere pubblicato sul web."
+}

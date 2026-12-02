@@ -1,0 +1,4 @@
+{
+  "name": "MBTiles → PMTiles 변환기",
+  "description": "로컬 MBTiles 지도 아카이브를 PMTiles v3로 변환합니다. 지도 타일, 확대/축소 수준 및 저작자 표시를 웹 호스팅에 사용할 단일 파일에 유지합니다."
+}

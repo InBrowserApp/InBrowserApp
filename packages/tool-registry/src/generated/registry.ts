@@ -50310,6 +50310,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mbox-to-eml-converter", "pst-viewer"],
   },
   {
+    slug: "mbtiles-to-pmtiles-converter",
+    category: "geo",
+    icon: "layers",
+    tags: [
+      "mbtiles",
+      "pmtiles",
+      "map tiles",
+      "convert",
+      "vector tiles",
+      "raster",
+      "mvt",
+      "web maps",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل MBTiles إلى PMTiles",
+        description:
+          "حوّل أرشيف خريطة MBTiles من جهازك إلى الإصدار 3 من PMTiles. احتفظ بالبلاطات ومستويات التكبير وبيانات نسب الخريطة إلى مصادرها في ملف واحد جاهز للاستضافة على الويب.",
+      },
+      de: {
+        name: "MBTiles-zu-PMTiles-Konverter",
+        description:
+          "Wandle ein lokales MBTiles-Kartenarchiv in PMTiles v3 um. Kacheln, Zoomstufen und Quellenangaben bleiben in einer einzigen Datei für die Veröffentlichung im Web erhalten.",
+      },
+      en: {
+        name: "MBTiles to PMTiles Converter",
+        description:
+          "Convert a local MBTiles map archive to PMTiles v3. Keep the map tiles, zoom levels, and attribution in a single file ready for web hosting.",
+      },
+      es: {
+        name: "Conversor de MBTiles a PMTiles",
+        description:
+          "Convierte un archivo de mapas MBTiles local a PMTiles v3. Conserva las teselas, los niveles de zoom y la atribución en un solo archivo listo para alojar en la web.",
+      },
+      fr: {
+        name: "Convertisseur MBTiles en PMTiles",
+        description:
+          "Convertissez une archive cartographique MBTiles locale en PMTiles v3. Conservez les tuiles, les niveaux de zoom et les mentions d’attribution dans un fichier prêt à être hébergé sur le Web.",
+      },
+      he: {
+        name: "ממיר MBTiles ל־PMTiles",
+        description:
+          "המירו ארכיון מפה מקומי מ־MBTiles ל־PMTiles בגרסה 3. שמרו את אריחי המפה, רמות הזום והקרדיט למקורות בקובץ אחד שמוכן לאירוח באינטרנט.",
+      },
+      hi: {
+        name: "MBTiles से PMTiles कन्वर्टर",
+        description:
+          "अपने डिवाइस पर मौजूद MBTiles मानचित्र आर्काइव को PMTiles v3 में बदलें। टाइलें, ज़ूम स्तर और श्रेय की जानकारी एक ही फ़ाइल में रखें, जिसे वेब पर होस्ट कर सकते हैं।",
+      },
+      id: {
+        name: "Konverter MBTiles ke PMTiles",
+        description:
+          "Konversi arsip peta MBTiles di perangkat Anda ke PMTiles v3. Simpan tile peta, tingkat zoom, dan atribusi dalam satu berkas yang siap dihosting di web.",
+      },
+      it: {
+        name: "Convertitore da MBTiles a PMTiles",
+        description:
+          "Converti un archivio cartografico locale MBTiles in PMTiles v3. Mantieni i tile della mappa, i livelli di zoom e l’attribuzione in un unico file pronto per essere pubblicato sul web.",
+      },
+      ja: {
+        name: "MBTiles → PMTiles 変換",
+        description:
+          "ローカルの MBTiles 地図アーカイブを PMTiles v3 に変換します。地図タイル、ズームレベル、帰属表示を 1 つのファイルに保持し、Web でホストできます。",
+      },
+      ko: {
+        name: "MBTiles → PMTiles 변환기",
+        description:
+          "로컬 MBTiles 지도 아카이브를 PMTiles v3로 변환합니다. 지도 타일, 확대/축소 수준 및 저작자 표시를 웹 호스팅에 사용할 단일 파일에 유지합니다.",
+      },
+      ms: {
+        name: "Penukar MBTiles kepada PMTiles",
+        description:
+          "Tukar arkib peta MBTiles pada peranti anda kepada PMTiles v3. Kekalkan jubin peta, aras zum dan atribusi dalam satu fail yang sedia dihoskan di web.",
+      },
+      nl: {
+        name: "MBTiles naar PMTiles-converter",
+        description:
+          "Converteer een lokaal MBTiles-kaartarchief naar PMTiles v3. Behoud de kaarttegels, zoomniveaus en bronvermelding in één bestand voor publicatie op het web.",
+      },
+      no: {
+        name: "MBTiles til PMTiles-konverterer",
+        description:
+          "Konverter et lokalt MBTiles-kartarkiv til PMTiles v3. Behold kartflisene, zoomnivåene og kildehenvisningene i én fil som er klar for publisering på nett.",
+      },
+      pl: {
+        name: "Konwerter MBTiles na PMTiles",
+        description:
+          "Konwertuj lokalne archiwum mapy MBTiles na PMTiles v3. Zachowaj kafelki, poziomy powiększenia i informacje o autorstwie w jednym pliku gotowym do publikacji w sieci.",
+      },
+      pt: {
+        name: "Conversor de MBTiles para PMTiles",
+        description:
+          "Converta um arquivo cartográfico MBTiles local para PMTiles v3. Preserve os blocos do mapa, os níveis de zoom e os créditos em um único arquivo pronto para hospedar na web.",
+      },
+      ru: {
+        name: "Конвертер MBTiles в PMTiles",
+        description:
+          "Преобразуйте локальный архив карты MBTiles в PMTiles v3. Сохраните тайлы, уровни масштаба и сведения об авторстве в одном файле для размещения в интернете.",
+      },
+      sv: {
+        name: "MBTiles till PMTiles-konverterare",
+        description:
+          "Konvertera ett lokalt MBTiles-kartarkiv till PMTiles v3. Behåll kartplattor, zoomnivåer och källangivelser i en enda fil för publicering på webben.",
+      },
+      th: {
+        name: "โปรแกรมแปลง MBTiles เป็น PMTiles",
+        description:
+          "แปลงไฟล์แผนที่ MBTiles บนอุปกรณ์เป็น PMTiles v3 โดยเก็บไทล์แผนที่ ระดับการซูม และเครดิตแหล่งข้อมูลไว้ในไฟล์เดียว พร้อมนำไปโฮสต์บนเว็บ",
+      },
+      tr: {
+        name: "MBTiles’dan PMTiles’a Dönüştürücü",
+        description:
+          "Cihazınızdaki MBTiles harita arşivini PMTiles v3 biçimine dönüştürün. Harita döşemelerini, yakınlaştırma düzeylerini ve atıf bilgilerini web’de yayımlamaya hazır tek bir dosyada saklayın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi MBTiles sang PMTiles",
+        description:
+          "Chuyển tệp lưu trữ bản đồ MBTiles trên thiết bị sang PMTiles v3. Giữ các ô bản đồ, mức thu phóng và thông tin ghi công trong một tệp sẵn sàng để lưu trữ trên web.",
+      },
+      "zh-CN": {
+        name: "MBTiles 转 PMTiles 转换器",
+        description:
+          "将本地 MBTiles 地图归档转换为 PMTiles v3。在单个文件中保留地图切片、缩放级别和署名信息，便于托管到网络。",
+      },
+      "zh-TW": {
+        name: "MBTiles 轉 PMTiles 轉換器",
+        description:
+          "將本機 MBTiles 地圖封存檔轉換為 PMTiles v3。在單一檔案中保留地圖圖磚、縮放層級及來源署名，方便網路託管。",
+      },
+    },
+    relatedGroups: ["map-tile-archives"],
+    relatedTools: ["pmtiles-viewer", "mbtiles-viewer"],
+  },
+  {
     slug: "mbtiles-viewer",
     category: "geo",
     icon: "layers",
@@ -139193,6 +139327,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["mailbox-files"],
     relatedTools: ["mbox-to-eml-converter", "pst-viewer"],
+  },
+  "mbtiles-to-pmtiles-converter": {
+    slug: "mbtiles-to-pmtiles-converter",
+    category: "geo",
+    icon: "layers",
+    tags: [
+      "mbtiles",
+      "pmtiles",
+      "map tiles",
+      "convert",
+      "vector tiles",
+      "raster",
+      "mvt",
+      "web maps",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل MBTiles إلى PMTiles",
+        description:
+          "حوّل أرشيف خريطة MBTiles من جهازك إلى الإصدار 3 من PMTiles. احتفظ بالبلاطات ومستويات التكبير وبيانات نسب الخريطة إلى مصادرها في ملف واحد جاهز للاستضافة على الويب.",
+      },
+      de: {
+        name: "MBTiles-zu-PMTiles-Konverter",
+        description:
+          "Wandle ein lokales MBTiles-Kartenarchiv in PMTiles v3 um. Kacheln, Zoomstufen und Quellenangaben bleiben in einer einzigen Datei für die Veröffentlichung im Web erhalten.",
+      },
+      en: {
+        name: "MBTiles to PMTiles Converter",
+        description:
+          "Convert a local MBTiles map archive to PMTiles v3. Keep the map tiles, zoom levels, and attribution in a single file ready for web hosting.",
+      },
+      es: {
+        name: "Conversor de MBTiles a PMTiles",
+        description:
+          "Convierte un archivo de mapas MBTiles local a PMTiles v3. Conserva las teselas, los niveles de zoom y la atribución en un solo archivo listo para alojar en la web.",
+      },
+      fr: {
+        name: "Convertisseur MBTiles en PMTiles",
+        description:
+          "Convertissez une archive cartographique MBTiles locale en PMTiles v3. Conservez les tuiles, les niveaux de zoom et les mentions d’attribution dans un fichier prêt à être hébergé sur le Web.",
+      },
+      he: {
+        name: "ממיר MBTiles ל־PMTiles",
+        description:
+          "המירו ארכיון מפה מקומי מ־MBTiles ל־PMTiles בגרסה 3. שמרו את אריחי המפה, רמות הזום והקרדיט למקורות בקובץ אחד שמוכן לאירוח באינטרנט.",
+      },
+      hi: {
+        name: "MBTiles से PMTiles कन्वर्टर",
+        description:
+          "अपने डिवाइस पर मौजूद MBTiles मानचित्र आर्काइव को PMTiles v3 में बदलें। टाइलें, ज़ूम स्तर और श्रेय की जानकारी एक ही फ़ाइल में रखें, जिसे वेब पर होस्ट कर सकते हैं।",
+      },
+      id: {
+        name: "Konverter MBTiles ke PMTiles",
+        description:
+          "Konversi arsip peta MBTiles di perangkat Anda ke PMTiles v3. Simpan tile peta, tingkat zoom, dan atribusi dalam satu berkas yang siap dihosting di web.",
+      },
+      it: {
+        name: "Convertitore da MBTiles a PMTiles",
+        description:
+          "Converti un archivio cartografico locale MBTiles in PMTiles v3. Mantieni i tile della mappa, i livelli di zoom e l’attribuzione in un unico file pronto per essere pubblicato sul web.",
+      },
+      ja: {
+        name: "MBTiles → PMTiles 変換",
+        description:
+          "ローカルの MBTiles 地図アーカイブを PMTiles v3 に変換します。地図タイル、ズームレベル、帰属表示を 1 つのファイルに保持し、Web でホストできます。",
+      },
+      ko: {
+        name: "MBTiles → PMTiles 변환기",
+        description:
+          "로컬 MBTiles 지도 아카이브를 PMTiles v3로 변환합니다. 지도 타일, 확대/축소 수준 및 저작자 표시를 웹 호스팅에 사용할 단일 파일에 유지합니다.",
+      },
+      ms: {
+        name: "Penukar MBTiles kepada PMTiles",
+        description:
+          "Tukar arkib peta MBTiles pada peranti anda kepada PMTiles v3. Kekalkan jubin peta, aras zum dan atribusi dalam satu fail yang sedia dihoskan di web.",
+      },
+      nl: {
+        name: "MBTiles naar PMTiles-converter",
+        description:
+          "Converteer een lokaal MBTiles-kaartarchief naar PMTiles v3. Behoud de kaarttegels, zoomniveaus en bronvermelding in één bestand voor publicatie op het web.",
+      },
+      no: {
+        name: "MBTiles til PMTiles-konverterer",
+        description:
+          "Konverter et lokalt MBTiles-kartarkiv til PMTiles v3. Behold kartflisene, zoomnivåene og kildehenvisningene i én fil som er klar for publisering på nett.",
+      },
+      pl: {
+        name: "Konwerter MBTiles na PMTiles",
+        description:
+          "Konwertuj lokalne archiwum mapy MBTiles na PMTiles v3. Zachowaj kafelki, poziomy powiększenia i informacje o autorstwie w jednym pliku gotowym do publikacji w sieci.",
+      },
+      pt: {
+        name: "Conversor de MBTiles para PMTiles",
+        description:
+          "Converta um arquivo cartográfico MBTiles local para PMTiles v3. Preserve os blocos do mapa, os níveis de zoom e os créditos em um único arquivo pronto para hospedar na web.",
+      },
+      ru: {
+        name: "Конвертер MBTiles в PMTiles",
+        description:
+          "Преобразуйте локальный архив карты MBTiles в PMTiles v3. Сохраните тайлы, уровни масштаба и сведения об авторстве в одном файле для размещения в интернете.",
+      },
+      sv: {
+        name: "MBTiles till PMTiles-konverterare",
+        description:
+          "Konvertera ett lokalt MBTiles-kartarkiv till PMTiles v3. Behåll kartplattor, zoomnivåer och källangivelser i en enda fil för publicering på webben.",
+      },
+      th: {
+        name: "โปรแกรมแปลง MBTiles เป็น PMTiles",
+        description:
+          "แปลงไฟล์แผนที่ MBTiles บนอุปกรณ์เป็น PMTiles v3 โดยเก็บไทล์แผนที่ ระดับการซูม และเครดิตแหล่งข้อมูลไว้ในไฟล์เดียว พร้อมนำไปโฮสต์บนเว็บ",
+      },
+      tr: {
+        name: "MBTiles’dan PMTiles’a Dönüştürücü",
+        description:
+          "Cihazınızdaki MBTiles harita arşivini PMTiles v3 biçimine dönüştürün. Harita döşemelerini, yakınlaştırma düzeylerini ve atıf bilgilerini web’de yayımlamaya hazır tek bir dosyada saklayın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi MBTiles sang PMTiles",
+        description:
+          "Chuyển tệp lưu trữ bản đồ MBTiles trên thiết bị sang PMTiles v3. Giữ các ô bản đồ, mức thu phóng và thông tin ghi công trong một tệp sẵn sàng để lưu trữ trên web.",
+      },
+      "zh-CN": {
+        name: "MBTiles 转 PMTiles 转换器",
+        description:
+          "将本地 MBTiles 地图归档转换为 PMTiles v3。在单个文件中保留地图切片、缩放级别和署名信息，便于托管到网络。",
+      },
+      "zh-TW": {
+        name: "MBTiles 轉 PMTiles 轉換器",
+        description:
+          "將本機 MBTiles 地圖封存檔轉換為 PMTiles v3。在單一檔案中保留地圖圖磚、縮放層級及來源署名，方便網路託管。",
+      },
+    },
+    relatedGroups: ["map-tile-archives"],
+    relatedTools: ["pmtiles-viewer", "mbtiles-viewer"],
   },
   "mbtiles-viewer": {
     slug: "mbtiles-viewer",

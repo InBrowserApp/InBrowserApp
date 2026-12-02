@@ -9,6 +9,7 @@ packages:
 # in the relevant package.json. Tool-local runtime deps belong here too —
 # the catalog is the version registry, not just a "shared deps" list.
 catalog:
+  "@loaders.gl/tiles": 5.0.3
   "@tarikjabiri/dxf": 2.10.1
   "@xmldom/xmldom": 0.9.12
   "@likecoin/epubcheck-ts": 0.7.1

@@ -1929,6 +1929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "MBTiles til PMTiles-konverterer",
+    slug: "mbtiles-to-pmtiles-converter",
+  },
+  {
+    category: "geo",
     name: "MBTiles-viser",
     slug: "mbtiles-viewer",
   },

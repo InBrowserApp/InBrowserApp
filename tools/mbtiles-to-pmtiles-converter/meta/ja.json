@@ -1,0 +1,4 @@
+{
+  "name": "MBTiles → PMTiles 変換",
+  "description": "ローカルの MBTiles 地図アーカイブを PMTiles v3 に変換します。地図タイル、ズームレベル、帰属表示を 1 つのファイルに保持し、Web でホストできます。"
+}

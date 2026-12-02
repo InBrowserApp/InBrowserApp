@@ -1,0 +1,4 @@
+{
+  "name": "MBTiles 转 PMTiles 转换器",
+  "description": "将本地 MBTiles 地图归档转换为 PMTiles v3。在单个文件中保留地图切片、缩放级别和署名信息，便于托管到网络。"
+}

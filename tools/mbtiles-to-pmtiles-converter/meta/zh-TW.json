@@ -1,0 +1,4 @@
+{
+  "name": "MBTiles 轉 PMTiles 轉換器",
+  "description": "將本機 MBTiles 地圖封存檔轉換為 PMTiles v3。在單一檔案中保留地圖圖磚、縮放層級及來源署名，方便網路託管。"
+}

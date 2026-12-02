@@ -481,6 +481,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "matrix-calculator": () => import("@tool/matrix-calculator/page"),
   "mbox-to-eml-converter": () => import("@tool/mbox-to-eml-converter/page"),
   "mbox-viewer": () => import("@tool/mbox-viewer/page"),
+  "mbtiles-to-pmtiles-converter": () =>
+    import("@tool/mbtiles-to-pmtiles-converter/page"),
   "mbtiles-viewer": () => import("@tool/mbtiles-viewer/page"),
   "md4-hash-text-or-file": () => import("@tool/md4-hash-text-or-file/page"),
   "md5-hash-text-or-file": () => import("@tool/md5-hash-text-or-file/page"),

@@ -11,10 +11,8 @@
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
     "@workspace/geospatial": "workspace:*",
-    "@mapbox/vector-tile": "catalog:",
     "@types/sql.js": "catalog:",
     "fflate": "catalog:",
-    "pbf": "catalog:",
     "sql.js": "catalog:"
   },
   "peerDependencies": {

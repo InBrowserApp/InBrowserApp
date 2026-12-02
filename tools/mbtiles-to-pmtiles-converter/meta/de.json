@@ -1,0 +1,4 @@
+{
+  "name": "MBTiles-zu-PMTiles-Konverter",
+  "description": "Wandle ein lokales MBTiles-Kartenarchiv in PMTiles v3 um. Kacheln, Zoomstufen und Quellenangaben bleiben in einer einzigen Datei für die Veröffentlichung im Web erhalten."
+}

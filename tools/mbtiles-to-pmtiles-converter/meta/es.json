@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de MBTiles a PMTiles",
+  "description": "Convierte un archivo de mapas MBTiles local a PMTiles v3. Conserva las teselas, los niveles de zoom y la atribución en un solo archivo listo para alojar en la web."
+}

@@ -3,12 +3,15 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest"
 import { readFileSync } from "node:fs"
 import initSqlJs, { type Database } from "sql.js"
 import { gzipSync } from "fflate"
-import { readDetails, readTile } from "./read"
+import { readDetails, readTile } from "@workspace/geospatial/mbtiles"
 
 const sql = await initSqlJs()
 let db: Database
 const example = readFileSync(
-  new URL("./harbor-example.mbtiles", import.meta.url)
+  new URL(
+    "../../packages/lib/geospatial/src/harbor-example.mbtiles",
+    import.meta.url
+  )
 )
 
 beforeEach(() => {

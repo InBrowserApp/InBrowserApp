@@ -1,0 +1,4 @@
+{
+  "name": "Konverter MBTiles ke PMTiles",
+  "description": "Konversi arsip peta MBTiles di perangkat Anda ke PMTiles v3. Simpan tile peta, tingkat zoom, dan atribusi dalam satu berkas yang siap dihosting di web."
+}

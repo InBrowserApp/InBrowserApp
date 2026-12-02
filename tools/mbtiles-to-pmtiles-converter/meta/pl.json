@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter MBTiles na PMTiles",
+  "description": "Konwertuj lokalne archiwum mapy MBTiles na PMTiles v3. Zachowaj kafelki, poziomy powiększenia i informacje o autorstwie w jednym pliku gotowym do publikacji w sieci."
+}
