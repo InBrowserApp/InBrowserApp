@@ -61550,6 +61550,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "xiangqi-board-editor",
+    language: "ar",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "de",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "en",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "es",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "fr",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "he",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "hi",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "id",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "it",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "ja",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "ko",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "ms",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "nl",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "no",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "pl",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "pt",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "ru",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "sv",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "th",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "tr",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "vi",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "xls-to-xlsx-converter",
     language: "ar",
   },

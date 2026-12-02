@@ -3348,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "x509-certificate-chain-analyzer",
   },
   {
+    category: "misc",
+    name: "Xiangqi Tahtası Düzenleyicisi",
+    slug: "xiangqi-board-editor",
+  },
+  {
     category: "spreadsheet",
     name: "XLS’ten XLSX’e Dönüştürücü",
     slug: "xls-to-xlsx-converter",

@@ -3348,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "x509-certificate-chain-analyzer",
   },
   {
+    category: "misc",
+    name: "เครื่องมือแก้ไขกระดานหมากรุกจีน (Xiangqi)",
+    slug: "xiangqi-board-editor",
+  },
+  {
     category: "spreadsheet",
     name: "โปรแกรมแปลง XLS เป็น XLSX",
     slug: "xls-to-xlsx-converter",

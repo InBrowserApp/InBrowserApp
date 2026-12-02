@@ -837,6 +837,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "wps-viewer": () => import("@tool/wps-viewer/page"),
   "x509-certificate-chain-analyzer": () =>
     import("@tool/x509-certificate-chain-analyzer/page"),
+  "xiangqi-board-editor": () => import("@tool/xiangqi-board-editor/page"),
   "xls-to-xlsx-converter": () => import("@tool/xls-to-xlsx-converter/page"),
   "xlsx-to-ods-converter": () => import("@tool/xlsx-to-ods-converter/page"),
   "xlsx-viewer": () => import("@tool/xlsx-viewer/page"),

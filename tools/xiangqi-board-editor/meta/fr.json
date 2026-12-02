@@ -1,0 +1,4 @@
+{
+  "name": "Éditeur de positions de xiangqi",
+  "description": "Composez une position d’échecs chinois, importez ou copiez sa notation FEN de xiangqi et exportez un diagramme PNG dans l’orientation de votre choix."
+}
