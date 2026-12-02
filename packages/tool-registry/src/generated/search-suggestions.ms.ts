@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "Simulator Lengkung Pentitratan Asid–Bes",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "Hash Adler-32 Teks atau Fail",
     slug: "adler32-hash-text-or-file",

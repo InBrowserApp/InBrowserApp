@@ -1,0 +1,33 @@
+{
+  "mode": "Pasangan pentitratan",
+  "presets": {
+    "strongAcid": "Asid kuat dengan bes kuat",
+    "weakAcid": "Asid lemah dengan bes kuat",
+    "weakBase": "Bes lemah dengan asid kuat"
+  },
+  "sampleVolume": "Isi padu sampel",
+  "sampleConcentration": "Kepekatan sampel",
+  "titrantConcentration": "Kepekatan titran",
+  "acidPKa": "pKₐ asid",
+  "basePKb": "pKᵦ bes",
+  "invalid": "Masukkan nilai dari {min} hingga {max}.",
+  "addedVolume": "Isi padu titran ditambah",
+  "currentPh": "pH semasa",
+  "equivalence": "Titik kesetaraan",
+  "halfEquivalence": "Separuh kesetaraan",
+  "start": "Permulaan",
+  "chart": "Lengkung pentitratan yang menunjukkan pH melawan isi padu titran yang ditambah",
+  "download": "Muat turun CSV",
+  "reset": "Tetapkan semula input",
+  "article": {
+    "plotTitle": "Plot lengkung pentitratan asid–bes",
+    "plotBody": "Pilih pasangan pentitratan. Bahan pertama ialah sampel dan bahan kedua ialah titran. Ubah isi padu sampel, kepekatan molar sampel atau titran, atau pKₐ atau pKᵦ sampel lemah untuk melihat perubahan lengkung. Gerakkan peluncur atau pilih titik pada lengkung untuk membaca pH pada isi padu itu. Gunakan Muat turun CSV untuk menyimpan data lengkung dalam dua lajur nombor yang boleh dibuka dalam hamparan.",
+    "equivalenceTitle": "Baca titik kesetaraan dan kenal pasti kawasan penimbal",
+    "equivalenceBody": "Pada titik kesetaraan, bilangan mol titran yang ditambah menyamai bilangan mol awal sampel bagi tindak balas satu dengan satu ini. Asid kuat dan bes kuat menghasilkan pH 7 pada 25 °C. Bes konjugat bagi asid lemah menaikkan pH pada titik kesetaraan, manakala asid konjugat bagi bes lemah menurunkannya. Dalam kawasan penimbal yang lazim, pH pada separuh kesetaraan menghampiri pKₐ bagi asid lemah dan 14 ditolak pKᵦ bagi bes lemah. Takat akhir yang ditunjukkan oleh perubahan warna penunjuk boleh berlaku pada isi padu yang berbeza.",
+    "exampleTitle": "Cuba asid asetik dengan natrium hidroksida",
+    "exampleBody": "Pilih Asid lemah dengan bes kuat dan kekalkan tetapan asal, iaitu isi padu sampel 25 mL dan kepekatan 0.100 mol/L untuk kedua-dua larutan. Pada 12.5 mL, pH menghampiri 4.75. Kesetaraan dicapai pada 25 mL, dengan pH hampir 8.72. Tukar kepada Asid kuat dengan bes kuat untuk melihat isi padu kesetaraan yang sama pada pH 7.",
+    "modelTitle": "Andaian pengiraan",
+    "modelBody": "Simulator menggunakan imbangan cas dan keseimbangan asid–bes dalam larutan akueus unggul pada 25 °C. Pengiraan mengambil kira pencairan dan pengionan air. Setiap spesies dalam sampel mempunyai satu tapak reaktif yang boleh menderma atau menerima proton. Lengkung menggunakan kepekatan sebagai ganti aktiviti kimia, jadi larutan pekat dan kesan eksperimen boleh memberikan bacaan yang berbeza.",
+    "sources": "Rujukan"
+  }
+}

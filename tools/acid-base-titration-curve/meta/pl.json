@@ -1,0 +1,4 @@
+{
+  "name": "Symulator krzywych miareczkowania kwasowo-zasadowego",
+  "description": "Wykreśl pH w zależności od objętości dodanego titranta dla mocnych i słabych kwasów lub zasad. Zmieniaj objętości i stężenia, wyznacz punkt równoważnikowy i pobierz dane krzywej w pliku CSV."
+}

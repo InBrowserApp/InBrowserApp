@@ -1,0 +1,33 @@
+{
+  "mode": "Titration pair",
+  "presets": {
+    "strongAcid": "Strong acid with strong base",
+    "weakAcid": "Weak acid with strong base",
+    "weakBase": "Weak base with strong acid"
+  },
+  "sampleVolume": "Sample volume",
+  "sampleConcentration": "Sample concentration",
+  "titrantConcentration": "Titrant concentration",
+  "acidPKa": "Acid pKₐ",
+  "basePKb": "Base pKᵦ",
+  "invalid": "Enter a value from {min} to {max}.",
+  "addedVolume": "Titrant added",
+  "currentPh": "Current pH",
+  "equivalence": "Equivalence point",
+  "halfEquivalence": "Half-equivalence",
+  "start": "Start",
+  "chart": "Titration curve showing pH against added titrant volume",
+  "download": "Download CSV",
+  "reset": "Reset inputs",
+  "article": {
+    "plotTitle": "Plot an acid–base titration curve",
+    "plotBody": "Choose a titration pair. The first substance is the sample and the second is the titrant. Change the sample volume, either molar concentration, or the weak sample’s pKₐ or pKᵦ to see how the curve changes. Move the slider or select a spot on the curve to read the pH at that volume. Download CSV saves the curve as two numeric columns for use in a spreadsheet.",
+    "equivalenceTitle": "Read the equivalence point and buffer region",
+    "equivalenceBody": "At equivalence, the moles of titrant added equal the initial moles of sample for this one-to-one reaction. A strong acid and strong base give pH 7 at 25 °C. The conjugate base of a weak acid raises the equivalence pH, and the conjugate acid of a weak base lowers it. In a typical buffer region, the pH at half-equivalence is close to pKₐ for a weak acid and to 14 minus pKᵦ for a weak base. An indicator endpoint is the observed color change and can occur at a different volume.",
+    "exampleTitle": "Try acetic acid with sodium hydroxide",
+    "exampleBody": "Choose the weak acid pair and keep the defaults of 25 mL sample volume and 0.100 mol/L for both solutions. The curve is near pH 4.75 at 12.5 mL and reaches equivalence at 25 mL, near pH 8.72. Switch to the strong acid pair to see the same equivalence volume at pH 7.",
+    "modelTitle": "What the calculation assumes",
+    "modelBody": "The simulator solves charge balance and acid–base equilibrium in an ideal aqueous solution at 25 °C. It includes dilution and the ionization of water. Each sample species has one reactive proton donation or acceptance site. The curve uses concentrations in place of activities, so concentrated solutions and experimental effects can give different readings.",
+    "sources": "References"
+  }
+}

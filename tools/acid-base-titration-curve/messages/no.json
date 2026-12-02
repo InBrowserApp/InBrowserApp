@@ -1,0 +1,33 @@
+{
+  "mode": "Syre og base",
+  "presets": {
+    "strongAcid": "Sterk syre med sterk base",
+    "weakAcid": "Svak syre med sterk base",
+    "weakBase": "Svak base med sterk syre"
+  },
+  "sampleVolume": "Prøvevolum",
+  "sampleConcentration": "Prøvens konsentrasjon",
+  "titrantConcentration": "Titrantens konsentrasjon",
+  "acidPKa": "Syrens pKₐ",
+  "basePKb": "Basens pKᵦ",
+  "invalid": "Angi en verdi mellom {min} og {max}.",
+  "addedVolume": "Tilsatt titrantvolum",
+  "currentPh": "Gjeldende pH",
+  "equivalence": "Ekvivalenspunkt",
+  "halfEquivalence": "Halvtitrerpunkt",
+  "start": "Start",
+  "chart": "Titrerkurve som viser pH som funksjon av tilsatt titrantvolum",
+  "download": "Last ned CSV",
+  "reset": "Tilbakestill verdiene",
+  "article": {
+    "plotTitle": "Tegn en titrerkurve for syre-base-titrering",
+    "plotBody": "Velg syre og base. Det første stoffet er prøven, og det andre er titranten. Endre prøvevolumet, konsentrasjonen til en av løsningene eller den svake syrens pKₐ eller basens pKᵦ for å se hvordan kurven endres. Dra i glidebryteren eller velg et punkt på kurven for å lese av pH ved det volumet. Med Last ned CSV får du kurven som to tallkolonner du kan bruke i et regneark.",
+    "equivalenceTitle": "Les av ekvivalenspunktet og bufferområdet",
+    "equivalenceBody": "Ved ekvivalenspunktet er stoffmengden tilsatt titrant lik stoffmengden syre eller base i prøven før titrering, siden reaksjonsforholdet er én til én. En sterk syre med en sterk base gir pH 7 ved 25 °C. Den korresponderende basen til en svak syre gir høyere pH ved ekvivalenspunktet. Den korresponderende syren til en svak base gir lavere pH. I et typisk bufferområde ligger pH ved halvtitrerpunktet nær pKₐ for en svak syre og nær 14 minus pKᵦ for en svak base. Indikatorens endepunkt er der fargeomslaget observeres, og kan nås ved et annet volum.",
+    "exampleTitle": "Prøv eddiksyre med natriumhydroksid",
+    "exampleBody": "Velg Svak syre med sterk base og behold standardverdiene på 25 mL prøvevolum og 0,100 mol/L for begge løsningene. Kurven ligger nær pH 4,75 ved 12,5 mL og når ekvivalenspunktet ved 25 mL med pH nær 8,72. Bytt til Sterk syre med sterk base for å se at samme titrantvolum gir pH 7 ved ekvivalenspunktet.",
+    "modelTitle": "Dette forutsetter beregningen",
+    "modelBody": "Simulatoren beregner ladningsbalansen og syre-base-likevekten i en ideell vannløsning ved 25 °C. Den tar hensyn til fortynning og vannets autoprotolyse. Hver analytt kan avgi eller ta opp ett proton i reaksjonen. Kurven er beregnet med konsentrasjoner i stedet for aktiviteter, så konsentrerte løsninger og forsøksforhold kan gi andre måleverdier.",
+    "sources": "Kilder"
+  }
+}

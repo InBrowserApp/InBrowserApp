@@ -1,0 +1,33 @@
+{
+  "mode": "Titrasyon çifti",
+  "presets": {
+    "strongAcid": "Kuvvetli asit ve kuvvetli baz",
+    "weakAcid": "Zayıf asit ve kuvvetli baz",
+    "weakBase": "Zayıf baz ve kuvvetli asit"
+  },
+  "sampleVolume": "Numune hacmi",
+  "sampleConcentration": "Numune derişimi",
+  "titrantConcentration": "Titrant derişimi",
+  "acidPKa": "Asidin pKₐ değeri",
+  "basePKb": "Bazın pKᵦ değeri",
+  "invalid": "{min} ile {max} arasında bir değer girin.",
+  "addedVolume": "Eklenen titrant hacmi",
+  "currentPh": "Seçilen hacimde pH",
+  "equivalence": "Eşdeğerlik noktası",
+  "halfEquivalence": "Yarı eşdeğerlik noktası",
+  "start": "Başlangıç",
+  "chart": "Eklenen titrant hacmine göre pH değişimini gösteren titrasyon eğrisi",
+  "download": "CSV indir",
+  "reset": "Girdileri sıfırla",
+  "article": {
+    "plotTitle": "Asit-baz titrasyon eğrisi çizin",
+    "plotBody": "Bir titrasyon çifti seçin. İlk madde numune, ikincisi titranttır. Eğrinin nasıl değiştiğini görmek için numune hacmini, çözeltilerden birinin molar derişimini ya da zayıf asidin pKₐ veya zayıf bazın pKᵦ değerini değiştirin. Belirli bir hacimdeki pH değerini okumak için kaydırıcıyı hareket ettirin veya eğri üzerinde bir nokta seçin. CSV indir seçeneği eğriyi elektronik tabloda kullanabileceğiniz iki sayısal sütun olarak kaydeder.",
+    "equivalenceTitle": "Eşdeğerlik noktasını ve tampon bölgesini okuyun",
+    "equivalenceBody": "Bu bire bir tepkimede eşdeğerlik noktasında eklenen titrantın mol sayısı, numunenin başlangıçtaki mol sayısına eşittir. Kuvvetli asit ile kuvvetli bazın titrasyonunda 25 °C’de pH 7 olur. Zayıf asidin eşlenik bazı eşdeğerlik noktasında pH’ı yükseltir. Zayıf bazın eşlenik asidi ise pH’ı düşürür. Tipik bir tampon bölgesinde yarı eşdeğerlik noktasındaki pH değeri zayıf asit için pKₐ’ya, zayıf baz için 14 eksi pKᵦ’ye yakındır. İndikatörün renk değiştirdiği dönüm noktası farklı bir hacimde görülebilir.",
+    "exampleTitle": "Asetik asit ile sodyum hidroksiti deneyin",
+    "exampleBody": "Zayıf asit ve kuvvetli baz çiftini seçin. Varsayılan değerleri koruyun. Numune hacmi 25 mL, her iki çözeltinin derişimi 0,100 mol/L olsun. Eğri 12,5 mL’de yaklaşık pH 4,75’i gösterir ve 25 mL’de yaklaşık pH 8,72 ile eşdeğerliğe ulaşır. Kuvvetli asit ve kuvvetli baz çiftine geçerek aynı eşdeğerlik hacminde pH’ın 7 olduğunu görün.",
+    "modelTitle": "Hesaplamanın varsayımları",
+    "modelBody": "Simülatör 25 °C’de ideal bir sulu çözeltide yük dengesi ve asit-baz dengesi denklemlerini çözer. Seyrelmeyi ve suyun iyonlaşmasını hesaba katar. Numunedeki her türün proton verebilen veya alabilen tek bir bölgesi olduğu varsayılır. Model, kimyasal etkinlikler yerine derişimleri kullanır. Derişik çözeltiler ve deney koşulları farklı değerler verebilir.",
+    "sources": "Kaynaklar"
+  }
+}

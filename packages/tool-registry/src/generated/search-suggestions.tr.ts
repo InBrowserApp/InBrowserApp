@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "Asit-Baz Titrasyon Eğrisi Simülatörü",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "Adler-32 Hash Metin veya Dosya",
     slug: "adler32-hash-text-or-file",

@@ -1,0 +1,33 @@
+{
+  "mode": "Titrationspaar",
+  "presets": {
+    "strongAcid": "Starke Säure mit starker Base",
+    "weakAcid": "Schwache Säure mit starker Base",
+    "weakBase": "Schwache Base mit starker Säure"
+  },
+  "sampleVolume": "Probenvolumen",
+  "sampleConcentration": "Probenkonzentration",
+  "titrantConcentration": "Konzentration der Maßlösung",
+  "acidPKa": "pKₐ der Säure",
+  "basePKb": "pKᵦ der Base",
+  "invalid": "Gib einen Wert von {min} bis {max} ein.",
+  "addedVolume": "Zugegebene Maßlösung",
+  "currentPh": "Aktueller pH-Wert",
+  "equivalence": "Äquivalenzpunkt",
+  "halfEquivalence": "Halbäquivalenzpunkt",
+  "start": "Start",
+  "chart": "Titrationskurve mit pH-Wert in Abhängigkeit vom zugegebenen Volumen der Maßlösung",
+  "download": "CSV herunterladen",
+  "reset": "Eingaben zurücksetzen",
+  "article": {
+    "plotTitle": "Eine Säure-Base-Titrationskurve zeichnen",
+    "plotBody": "Wähle ein Titrationspaar. Der erste Stoff ist die Probe, der zweite die Maßlösung. Ändere das Probenvolumen, die Stoffmengenkonzentration einer der beiden Lösungen oder den pKₐ- oder pKᵦ-Wert der schwachen Säure oder Base in der Probe. So siehst du, wie sich die Kurve verändert. Bewege den Schieberegler oder wähle eine Stelle auf der Kurve aus, um den pH-Wert bei diesem Zugabevolumen abzulesen. Mit CSV herunterladen speicherst du die Kurve in zwei Zahlenspalten für die Tabellenkalkulation.",
+    "equivalenceTitle": "Äquivalenzpunkt und Pufferbereich ablesen",
+    "equivalenceBody": "Am Äquivalenzpunkt entspricht die zugegebene Stoffmenge der Maßlösung der anfänglichen Stoffmenge der Säure oder Base in der Probe, da die Reaktion im Verhältnis 1:1 abläuft. Eine starke Säure und eine starke Base ergeben bei 25 °C einen Äquivalenzpunkt bei pH 7. Die konjugierte Base einer schwachen Säure erhöht den pH-Wert am Äquivalenzpunkt, die konjugierte Säure einer schwachen Base senkt ihn. In einem typischen Pufferbereich liegt der pH-Wert am Halbäquivalenzpunkt einer schwachen Säure nahe am pKₐ und der einer schwachen Base nahe bei 14 minus pKᵦ. Der Farbumschlag des Indikators markiert den beobachteten Endpunkt und kann bei einem anderen Zugabevolumen auftreten.",
+    "exampleTitle": "Essigsäure mit Natronlauge titrieren",
+    "exampleBody": "Wähle das Paar mit der schwachen Säure und behalte die Vorgaben bei. Das Probenvolumen beträgt 25 mL und die Konzentration beider Lösungen 0,100 mol/L. Bei 12,5 mL liegt die Kurve ungefähr bei pH 4,75. Der Äquivalenzpunkt liegt bei 25 mL und etwa pH 8,72. Wechsle zum Paar mit der starken Säure, um bei demselben Zugabevolumen den Äquivalenzpunkt bei pH 7 zu sehen.",
+    "modelTitle": "Annahmen des Rechenmodells",
+    "modelBody": "Der Simulator berechnet den pH-Wert aus der Ladungsbilanz und dem Säure-Base-Gleichgewicht einer idealen wässrigen Lösung bei 25 °C. Er berücksichtigt die Verdünnung und die Autoprotolyse des Wassers. Die Säure oder Base in der Probe kann pro Teilchen jeweils ein Proton abgeben oder aufnehmen. Das Modell verwendet Konzentrationen anstelle von Aktivitäten. Konzentrierte Lösungen und Versuchsbedingungen können daher zu abweichenden Messwerten führen.",
+    "sources": "Quellen"
+  }
+}

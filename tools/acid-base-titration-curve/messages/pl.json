@@ -1,0 +1,33 @@
+{
+  "mode": "Układ miareczkowania",
+  "presets": {
+    "strongAcid": "Mocny kwas i mocna zasada",
+    "weakAcid": "Słaby kwas i mocna zasada",
+    "weakBase": "Słaba zasada i mocny kwas"
+  },
+  "sampleVolume": "Objętość próbki",
+  "sampleConcentration": "Stężenie próbki",
+  "titrantConcentration": "Stężenie titranta",
+  "acidPKa": "pKₐ kwasu",
+  "basePKb": "pKᵦ zasady",
+  "invalid": "Wpisz wartość od {min} do {max}.",
+  "addedVolume": "Objętość dodanego titranta",
+  "currentPh": "Aktualne pH",
+  "equivalence": "Punkt równoważnikowy",
+  "halfEquivalence": "Połowa zobojętnienia",
+  "start": "Początek",
+  "chart": "Krzywa miareczkowania przedstawiająca pH w zależności od objętości dodanego titranta",
+  "download": "Pobierz CSV",
+  "reset": "Przywróć wartości domyślne",
+  "article": {
+    "plotTitle": "Wykreśl krzywą miareczkowania kwasowo-zasadowego",
+    "plotBody": "Wybierz układ miareczkowania. Pierwsza substancja znajduje się w próbce, a druga jest titrantem. Zmień objętość próbki, stężenie molowe dowolnego roztworu, pKₐ słabego kwasu lub pKᵦ słabej zasady i zobacz, jak zmienia się krzywa. Przesuń suwak lub wybierz punkt na krzywej, aby odczytać pH dla danej objętości. Przycisk „Pobierz CSV” zapisuje dane krzywej w dwóch kolumnach liczbowych do użycia w arkuszu kalkulacyjnym.",
+    "equivalenceTitle": "Odczytaj punkt równoważnikowy i obszar buforowy",
+    "equivalenceBody": "W reakcji o stechiometrii 1:1 w punkcie równoważnikowym liczba moli dodanego titranta jest równa początkowej liczbie moli substancji oznaczanej w próbce. Dla mocnego kwasu i mocnej zasady pH wynosi wtedy 7 w temperaturze 25 °C. Sprzężona zasada słabego kwasu podwyższa pH w tym punkcie, a sprzężony kwas słabej zasady je obniża. W typowym obszarze buforowym pH w punkcie połowicznego zobojętnienia dla roztworu słabego kwasu jest bliskie pKₐ, a dla roztworu słabej zasady jest bliskie wartości 14 − pKᵦ. Obserwowana zmiana barwy wskaźnika wyznacza punkt końcowy, który może wypaść przy innej objętości titranta.",
+    "exampleTitle": "Sprawdź miareczkowanie kwasu octowego wodorotlenkiem sodu",
+    "exampleBody": "Wybierz „Słaby kwas i mocna zasada” i pozostaw domyślne wartości 25 mL dla objętości próbki i 0,100 mol/L dla stężeń obu roztworów. Po dodaniu 12,5 mL titranta odczytasz pH około 4,75. Punkt równoważnikowy wypada przy 25 mL i pH około 8,72. Wybierz „Mocny kwas i mocna zasada”, aby zobaczyć, że w punkcie równoważnikowym objętość pozostaje taka sama, a pH wynosi 7.",
+    "modelTitle": "Jakie założenia przyjęto w obliczeniach",
+    "modelBody": "Symulator wyznacza pH z bilansu ładunku i warunków równowagi kwasowo-zasadowej w idealnym roztworze wodnym w temperaturze 25 °C. Model uwzględnia rozcieńczenie i autodysocjację wody. Cząsteczka substancji miareczkowanej może oddać albo przyjąć jeden proton. W obliczeniach używa się stężeń w miejsce aktywności, dlatego rzeczywiste wyniki mogą się różnić, szczególnie dla stężonych roztworów.",
+    "sources": "Materiały źródłowe"
+  }
+}

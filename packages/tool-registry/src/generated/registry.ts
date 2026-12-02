@@ -1732,6 +1732,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["musicxml-to-pdf-converter", "pdf-viewer"],
   },
   {
+    slug: "acid-base-titration-curve",
+    category: "misc",
+    icon: "activity",
+    tags: [
+      "chemistry",
+      "acid base titration",
+      "pH curve",
+      "equivalence point",
+      "titrant",
+      "weak acid",
+      "buffer",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي منحنى معايرة الأحماض والقواعد",
+        description:
+          "ارسم تغيّر الرقم الهيدروجيني (pH) مع إضافة المحلول المُعايِر للأحماض والقواعد القوية والضعيفة. غيّر الحجوم والتراكيز، وحدّد نقطة التكافؤ، ونزّل بيانات المنحنى بصيغة CSV.",
+      },
+      de: {
+        name: "Simulator für Säure-Base-Titrationskurven",
+        description:
+          "Zeichne den pH-Verlauf bei Zugabe der Maßlösung für starke und schwache Säuren oder Basen. Ändere Volumen und Konzentrationen, bestimme den Äquivalenzpunkt und lade die Kurve als CSV herunter.",
+      },
+      en: {
+        name: "Acid–Base Titration Curve Simulator",
+        description:
+          "Plot pH against added titrant for strong and weak acids or bases. Change volumes and concentrations, find the equivalence point, and download the curve as CSV.",
+      },
+      es: {
+        name: "Simulador de curvas de titulación ácido-base",
+        description:
+          "Grafica el pH según el volumen de titulante añadido para ácidos y bases fuertes o débiles. Ajusta los volúmenes y las concentraciones, encuentra el punto de equivalencia y descarga la curva en CSV.",
+      },
+      fr: {
+        name: "Simulateur de courbe de titrage acido-basique",
+        description:
+          "Tracez le pH en fonction du volume de titrant ajouté pour des acides ou des bases forts et faibles. Modifiez les volumes et les concentrations, repérez le point d’équivalence et téléchargez la courbe en CSV.",
+      },
+      he: {
+        name: "סימולטור לעקומות טיטרציה של חומצה ובסיס",
+        description:
+          "שרטטו את ה־pH כתלות בנפח הטיטרנט שנוסף ובדקו חומצות ובסיסים חזקים וחלשים. שנו נפחים וריכוזים, מצאו את נקודת השקילות והורידו את העקומה כקובץ CSV.",
+      },
+      hi: {
+        name: "अम्ल–क्षार अनुमापन वक्र सिम्युलेटर",
+        description:
+          "प्रबल और दुर्बल अम्लों या क्षारों के अनुमापन में देखें कि अनुमापक डालने पर pH कैसे बदलता है। आयतन और सांद्रता बदलें, समतुल्यता बिंदु पता करें और वक्र के आँकड़े CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Simulator Kurva Titrasi Asam-Basa",
+        description:
+          "Buat kurva pH terhadap volume titran untuk titrasi asam atau basa kuat maupun lemah. Ubah volume dan konsentrasi, temukan titik ekuivalen, lalu unduh kurva sebagai CSV.",
+      },
+      it: {
+        name: "Simulatore di curve di titolazione acido-base",
+        description:
+          "Traccia il pH in funzione del volume di titolante aggiunto per acidi e basi forti o deboli. Modifica volumi e concentrazioni, individua il punto di equivalenza e scarica la curva in formato CSV.",
+      },
+      ja: {
+        name: "酸塩基滴定曲線シミュレーター",
+        description:
+          "強酸・弱酸・強塩基・弱塩基の組み合わせで中和滴定をシミュレーションできます。体積や濃度を変えて滴定液の添加量に対するpHを調べ、当量点を確認し、曲線データをCSVで保存できます。",
+      },
+      ko: {
+        name: "산·염기 적정 곡선 시뮬레이터",
+        description:
+          "강산, 약산, 강염기, 약염기의 적정에서 첨가한 적정액의 부피에 따른 pH를 그래프로 살펴보세요. 부피와 농도를 바꿔 당량점을 확인하고 곡선 데이터를 CSV로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Simulator Lengkung Pentitratan Asid–Bes",
+        description:
+          "Plot pH melawan isi padu titran yang ditambah bagi asid atau bes kuat dan lemah. Ubah isi padu dan kepekatan, cari titik kesetaraan dan muat turun data lengkung sebagai CSV.",
+      },
+      nl: {
+        name: "Zuur-basetitratie simuleren",
+        description:
+          "Bekijk hoe de pH verandert bij titraties met sterke en zwakke zuren en basen. Pas volumes en concentraties aan, bepaal het equivalentiepunt en download de titratiecurve als CSV.",
+      },
+      no: {
+        name: "Simulator for syre-base-titrering",
+        description:
+          "Tegn titrerkurver for sterke og svake syrer eller baser. Endre volum og konsentrasjoner, finn ekvivalenspunktet og last ned kurven som CSV.",
+      },
+      pl: {
+        name: "Symulator krzywych miareczkowania kwasowo-zasadowego",
+        description:
+          "Wykreśl pH w zależności od objętości dodanego titranta dla mocnych i słabych kwasów lub zasad. Zmieniaj objętości i stężenia, wyznacz punkt równoważnikowy i pobierz dane krzywej w pliku CSV.",
+      },
+      pt: {
+        name: "Simulador de curvas de titulação ácido-base",
+        description:
+          "Veja como o pH varia com o volume de titulante adicionado a ácidos ou bases fortes e fracos. Ajuste os volumes e as concentrações, encontre o ponto de equivalência e baixe a curva em CSV.",
+      },
+      ru: {
+        name: "Кривые кислотно-основного титрования",
+        description:
+          "Постройте зависимость pH от объёма добавленного титранта для сильных и слабых кислот и оснований. Меняйте объём и концентрации, находите точку эквивалентности и скачивайте данные кривой в CSV.",
+      },
+      sv: {
+        name: "Simulator för syra-bastitrering",
+        description:
+          "Rita titrerkurvor som visar pH mot tillsatt volym för starka och svaga syror eller baser. Ändra volymer och koncentrationer, hitta ekvivalenspunkten och ladda ner kurvan som CSV.",
+      },
+      th: {
+        name: "ตัวจำลองกราฟไทเทรตกรด–เบส",
+        description:
+          "สร้างกราฟ pH เทียบกับปริมาตรสารไทเทรตที่เติมสำหรับกรดและเบสทั้งชนิดแก่และอ่อน ปรับปริมาตรกับความเข้มข้น หาจุดสมมูล แล้วดาวน์โหลดข้อมูลกราฟเป็น CSV",
+      },
+      tr: {
+        name: "Asit-Baz Titrasyon Eğrisi Simülatörü",
+        description:
+          "Kuvvetli ve zayıf asitlerin veya bazların pH eğrisini eklenen titrant hacmine göre çizin. Hacimleri ve derişimleri değiştirin, eşdeğerlik noktasını bulun ve eğriyi CSV olarak indirin.",
+      },
+      vi: {
+        name: "Mô phỏng đường cong chuẩn độ axit–bazơ",
+        description:
+          "Vẽ đồ thị pH theo thể tích dung dịch chuẩn đã thêm khi chuẩn độ axit hoặc bazơ mạnh và yếu. Thay đổi thể tích và nồng độ, xác định điểm tương đương rồi tải đường cong dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "酸碱滴定曲线模拟器",
+        description:
+          "绘制强酸、弱酸或强碱、弱碱滴定时 pH 随滴定剂加入量变化的曲线。调整体积和浓度，查看化学计量点，并将曲线下载为 CSV。",
+      },
+      "zh-TW": {
+        name: "酸鹼滴定曲線模擬器",
+        description:
+          "繪製強酸、弱酸或弱鹼滴定時，pH 隨滴定液體積變化的曲線。調整體積和濃度、查看當量點，並將曲線資料下載為 CSV。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: [
+      "chemistry-lab-diagram-maker",
+      "solution-concentration-calculator",
+    ],
+  },
+  {
     slug: "adler32-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -94360,6 +94496,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["abc-notation", "music-score-pdf"],
     relatedTools: ["musicxml-to-pdf-converter", "pdf-viewer"],
+  },
+  "acid-base-titration-curve": {
+    slug: "acid-base-titration-curve",
+    category: "misc",
+    icon: "activity",
+    tags: [
+      "chemistry",
+      "acid base titration",
+      "pH curve",
+      "equivalence point",
+      "titrant",
+      "weak acid",
+      "buffer",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي منحنى معايرة الأحماض والقواعد",
+        description:
+          "ارسم تغيّر الرقم الهيدروجيني (pH) مع إضافة المحلول المُعايِر للأحماض والقواعد القوية والضعيفة. غيّر الحجوم والتراكيز، وحدّد نقطة التكافؤ، ونزّل بيانات المنحنى بصيغة CSV.",
+      },
+      de: {
+        name: "Simulator für Säure-Base-Titrationskurven",
+        description:
+          "Zeichne den pH-Verlauf bei Zugabe der Maßlösung für starke und schwache Säuren oder Basen. Ändere Volumen und Konzentrationen, bestimme den Äquivalenzpunkt und lade die Kurve als CSV herunter.",
+      },
+      en: {
+        name: "Acid–Base Titration Curve Simulator",
+        description:
+          "Plot pH against added titrant for strong and weak acids or bases. Change volumes and concentrations, find the equivalence point, and download the curve as CSV.",
+      },
+      es: {
+        name: "Simulador de curvas de titulación ácido-base",
+        description:
+          "Grafica el pH según el volumen de titulante añadido para ácidos y bases fuertes o débiles. Ajusta los volúmenes y las concentraciones, encuentra el punto de equivalencia y descarga la curva en CSV.",
+      },
+      fr: {
+        name: "Simulateur de courbe de titrage acido-basique",
+        description:
+          "Tracez le pH en fonction du volume de titrant ajouté pour des acides ou des bases forts et faibles. Modifiez les volumes et les concentrations, repérez le point d’équivalence et téléchargez la courbe en CSV.",
+      },
+      he: {
+        name: "סימולטור לעקומות טיטרציה של חומצה ובסיס",
+        description:
+          "שרטטו את ה־pH כתלות בנפח הטיטרנט שנוסף ובדקו חומצות ובסיסים חזקים וחלשים. שנו נפחים וריכוזים, מצאו את נקודת השקילות והורידו את העקומה כקובץ CSV.",
+      },
+      hi: {
+        name: "अम्ल–क्षार अनुमापन वक्र सिम्युलेटर",
+        description:
+          "प्रबल और दुर्बल अम्लों या क्षारों के अनुमापन में देखें कि अनुमापक डालने पर pH कैसे बदलता है। आयतन और सांद्रता बदलें, समतुल्यता बिंदु पता करें और वक्र के आँकड़े CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Simulator Kurva Titrasi Asam-Basa",
+        description:
+          "Buat kurva pH terhadap volume titran untuk titrasi asam atau basa kuat maupun lemah. Ubah volume dan konsentrasi, temukan titik ekuivalen, lalu unduh kurva sebagai CSV.",
+      },
+      it: {
+        name: "Simulatore di curve di titolazione acido-base",
+        description:
+          "Traccia il pH in funzione del volume di titolante aggiunto per acidi e basi forti o deboli. Modifica volumi e concentrazioni, individua il punto di equivalenza e scarica la curva in formato CSV.",
+      },
+      ja: {
+        name: "酸塩基滴定曲線シミュレーター",
+        description:
+          "強酸・弱酸・強塩基・弱塩基の組み合わせで中和滴定をシミュレーションできます。体積や濃度を変えて滴定液の添加量に対するpHを調べ、当量点を確認し、曲線データをCSVで保存できます。",
+      },
+      ko: {
+        name: "산·염기 적정 곡선 시뮬레이터",
+        description:
+          "강산, 약산, 강염기, 약염기의 적정에서 첨가한 적정액의 부피에 따른 pH를 그래프로 살펴보세요. 부피와 농도를 바꿔 당량점을 확인하고 곡선 데이터를 CSV로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Simulator Lengkung Pentitratan Asid–Bes",
+        description:
+          "Plot pH melawan isi padu titran yang ditambah bagi asid atau bes kuat dan lemah. Ubah isi padu dan kepekatan, cari titik kesetaraan dan muat turun data lengkung sebagai CSV.",
+      },
+      nl: {
+        name: "Zuur-basetitratie simuleren",
+        description:
+          "Bekijk hoe de pH verandert bij titraties met sterke en zwakke zuren en basen. Pas volumes en concentraties aan, bepaal het equivalentiepunt en download de titratiecurve als CSV.",
+      },
+      no: {
+        name: "Simulator for syre-base-titrering",
+        description:
+          "Tegn titrerkurver for sterke og svake syrer eller baser. Endre volum og konsentrasjoner, finn ekvivalenspunktet og last ned kurven som CSV.",
+      },
+      pl: {
+        name: "Symulator krzywych miareczkowania kwasowo-zasadowego",
+        description:
+          "Wykreśl pH w zależności od objętości dodanego titranta dla mocnych i słabych kwasów lub zasad. Zmieniaj objętości i stężenia, wyznacz punkt równoważnikowy i pobierz dane krzywej w pliku CSV.",
+      },
+      pt: {
+        name: "Simulador de curvas de titulação ácido-base",
+        description:
+          "Veja como o pH varia com o volume de titulante adicionado a ácidos ou bases fortes e fracos. Ajuste os volumes e as concentrações, encontre o ponto de equivalência e baixe a curva em CSV.",
+      },
+      ru: {
+        name: "Кривые кислотно-основного титрования",
+        description:
+          "Постройте зависимость pH от объёма добавленного титранта для сильных и слабых кислот и оснований. Меняйте объём и концентрации, находите точку эквивалентности и скачивайте данные кривой в CSV.",
+      },
+      sv: {
+        name: "Simulator för syra-bastitrering",
+        description:
+          "Rita titrerkurvor som visar pH mot tillsatt volym för starka och svaga syror eller baser. Ändra volymer och koncentrationer, hitta ekvivalenspunkten och ladda ner kurvan som CSV.",
+      },
+      th: {
+        name: "ตัวจำลองกราฟไทเทรตกรด–เบส",
+        description:
+          "สร้างกราฟ pH เทียบกับปริมาตรสารไทเทรตที่เติมสำหรับกรดและเบสทั้งชนิดแก่และอ่อน ปรับปริมาตรกับความเข้มข้น หาจุดสมมูล แล้วดาวน์โหลดข้อมูลกราฟเป็น CSV",
+      },
+      tr: {
+        name: "Asit-Baz Titrasyon Eğrisi Simülatörü",
+        description:
+          "Kuvvetli ve zayıf asitlerin veya bazların pH eğrisini eklenen titrant hacmine göre çizin. Hacimleri ve derişimleri değiştirin, eşdeğerlik noktasını bulun ve eğriyi CSV olarak indirin.",
+      },
+      vi: {
+        name: "Mô phỏng đường cong chuẩn độ axit–bazơ",
+        description:
+          "Vẽ đồ thị pH theo thể tích dung dịch chuẩn đã thêm khi chuẩn độ axit hoặc bazơ mạnh và yếu. Thay đổi thể tích và nồng độ, xác định điểm tương đương rồi tải đường cong dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "酸碱滴定曲线模拟器",
+        description:
+          "绘制强酸、弱酸或强碱、弱碱滴定时 pH 随滴定剂加入量变化的曲线。调整体积和浓度，查看化学计量点，并将曲线下载为 CSV。",
+      },
+      "zh-TW": {
+        name: "酸鹼滴定曲線模擬器",
+        description:
+          "繪製強酸、弱酸或弱鹼滴定時，pH 隨滴定液體積變化的曲線。調整體積和濃度、查看當量點，並將曲線資料下載為 CSV。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: [
+      "chemistry-lab-diagram-maker",
+      "solution-concentration-calculator",
+    ],
   },
   "adler32-hash-text-or-file": {
     slug: "adler32-hash-text-or-file",
