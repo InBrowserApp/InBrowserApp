@@ -131,6 +131,7 @@ export {
   Pause,
   Piano,
   Paintbrush,
+  PaintBucket,
   Phone,
   Play,
   Plus,

@@ -132,6 +132,7 @@
     "@tool/credit-card-validator": "workspace:*",
     "@tool/cron-expression-generator": "workspace:*",
     "@tool/cron-expression-parser": "workspace:*",
+    "@tool/cross-stitch-pattern-maker": "workspace:*",
     "@tool/csr-generator": "workspace:*",
     "@tool/css-box-shadow-generator": "workspace:*",
     "@tool/css-clamp-calculator": "workspace:*",

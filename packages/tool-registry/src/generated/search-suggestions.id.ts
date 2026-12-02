@@ -628,6 +628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cron-expression-parser",
   },
   {
+    category: "image",
+    name: "Pembuat Pola Tusuk Silang (Kristik)",
+    slug: "cross-stitch-pattern-maker",
+  },
+  {
     category: "network",
     name: "Generator CSR",
     slug: "csr-generator",

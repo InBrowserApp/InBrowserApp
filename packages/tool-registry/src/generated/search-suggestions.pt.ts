@@ -628,6 +628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cron-expression-parser",
   },
   {
+    category: "image",
+    name: "Criador de gráficos de ponto de cruz",
+    slug: "cross-stitch-pattern-maker",
+  },
+  {
     category: "network",
     name: "Gerador de CSR",
     slug: "csr-generator",
