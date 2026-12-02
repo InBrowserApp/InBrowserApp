@@ -848,6 +848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dnslink-generator-checker",
   },
   {
+    category: "document",
+    name: "DOC से DOCX कन्वर्टर",
+    slug: "doc-to-docx-converter",
+  },
+  {
     category: "developer",
     name: "Docker Compose वैलिडेटर",
     slug: "docker-compose-validator",

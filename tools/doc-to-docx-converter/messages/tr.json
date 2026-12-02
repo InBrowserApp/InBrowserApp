@@ -1,0 +1,16 @@
+{
+  "chooseFile": "DOC dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Ya da buraya sürükleyip bırakın",
+  "convert": "DOCX’e dönüştür",
+  "download": "DOCX indir",
+  "cancel": "İptal",
+  "opening": "Belge açılıyor…",
+  "engineLoading": "Dönüştürme motoru yükleniyor…",
+  "converting": "DOCX’e dönüştürülüyor…",
+  "invalid": "Belge dönüştürülemedi. Geçerli bir Word 97–2003 .doc dosyası seçin.",
+  "protected": "Bu belgeyi açmak için parola gerekiyor. Önce şifrelenmemiş bir kopya kaydedin.",
+  "unsupported": "Dosya desteklenmeyen bir biçimde veya bağlantılı içerik barındırıyor. Word 97–2003 .doc biçiminde yerel bir kopya kaydedip tekrar deneyin.",
+  "resource": "Bu dosya dönüştürülürken tarayıcınızın belleği yetersiz kaldı. Daha küçük bir belge deneyin.",
+  "engineUnavailable": "Dönüştürücü yüklenemedi. Sayfayı güncel bir tarayıcıda yeniden yüklemeyi deneyin."
+}

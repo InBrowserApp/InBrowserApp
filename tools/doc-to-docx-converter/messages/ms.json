@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Pilih fail DOC",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini",
+  "convert": "Tukar kepada DOCX",
+  "download": "Muat turun DOCX",
+  "cancel": "Batal",
+  "opening": "Sedang membuka dokumen…",
+  "engineLoading": "Sedang memuatkan enjin penukaran…",
+  "converting": "Sedang menukar kepada DOCX…",
+  "invalid": "Dokumen ini tidak dapat ditukar. Pilih fail .doc Word 97–2003 yang sah.",
+  "protected": "Dokumen ini memerlukan kata laluan untuk dibuka. Simpan salinan yang tidak disulitkan dahulu.",
+  "unsupported": "Fail ini menggunakan format atau kandungan berpaut yang tidak disokong. Simpan salinan .doc Word 97–2003 pada peranti anda dan cuba lagi.",
+  "resource": "Pelayar kehabisan memori semasa menukar fail ini. Cuba dokumen yang lebih kecil.",
+  "engineUnavailable": "Penukar tidak dapat dimuatkan. Cuba muat semula halaman ini dalam pelayar versi terkini."
+}

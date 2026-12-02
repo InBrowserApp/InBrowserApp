@@ -4,12 +4,14 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./convert-editable": "./src/convert-editable.ts",
     "./fonts": "./src/font-assets.ts",
     "./load-assets": "./src/load-assets.ts",
     "./scripts": "./src/scripts.ts"
   },
   "dependencies": {
-    "@matbee/libreoffice-converter": "catalog:"
+    "@matbee/libreoffice-converter": "catalog:",
+    "@workspace/legacy-doc": "workspace:*"
   },
   "devDependencies": {
     "vitest": "catalog:"

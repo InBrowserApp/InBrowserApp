@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Wybierz plik DOC",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść plik tutaj",
+  "convert": "Konwertuj na DOCX",
+  "download": "Pobierz DOCX",
+  "cancel": "Anuluj",
+  "opening": "Otwieranie dokumentu…",
+  "engineLoading": "Wczytywanie konwertera…",
+  "converting": "Konwertowanie na DOCX…",
+  "invalid": "Nie udało się przekonwertować dokumentu. Wybierz prawidłowy plik .doc programu Word 97–2003.",
+  "protected": "Do otwarcia dokumentu potrzebne jest hasło. Najpierw zapisz niezaszyfrowaną kopię.",
+  "unsupported": "Plik ma nieobsługiwany format lub zawiera połączoną zawartość. Zapisz lokalną kopię .doc w formacie Word 97–2003 i spróbuj ponownie.",
+  "resource": "Podczas konwersji zabrakło pamięci w przeglądarce. Spróbuj użyć mniejszego dokumentu.",
+  "engineUnavailable": "Nie udało się wczytać konwertera. Spróbuj ponownie załadować tę stronę w aktualnej przeglądarce."
+}

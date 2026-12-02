@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Välj en DOC-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp filen här",
+  "convert": "Konvertera till DOCX",
+  "download": "Ladda ner DOCX",
+  "cancel": "Avbryt",
+  "opening": "Öppnar dokumentet…",
+  "engineLoading": "Laddar konverteraren…",
+  "converting": "Konverterar till DOCX…",
+  "invalid": "Det gick inte att konvertera dokumentet. Välj en giltig .doc-fil från Word 97–2003.",
+  "protected": "Dokumentet kräver ett lösenord. Spara en okrypterad kopia först.",
+  "unsupported": "Filen använder ett format som inte stöds eller innehåller länkat innehåll. Spara en lokal .doc-kopia i Word 97–2003-format och försök igen.",
+  "resource": "Webbläsaren hade inte tillräckligt med minne för att konvertera filen. Prova ett mindre dokument.",
+  "engineUnavailable": "Det gick inte att ladda konverteraren. Prova att ladda om sidan i en aktuell webbläsare."
+}

@@ -223,6 +223,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dns-zone-file-parser": () => import("@tool/dns-zone-file-parser/page"),
   "dnslink-generator-checker": () =>
     import("@tool/dnslink-generator-checker/page"),
+  "doc-to-docx-converter": () => import("@tool/doc-to-docx-converter/page"),
   "docker-compose-validator": () =>
     import("@tool/docker-compose-validator/page"),
   "docker-run-to-compose-converter": () =>

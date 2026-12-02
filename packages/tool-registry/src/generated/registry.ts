@@ -22193,6 +22193,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dns-lookup", "ipfs-cid-calculator"],
   },
   {
+    slug: "doc-to-docx-converter",
+    category: "document",
+    icon: "file-pen-line",
+    tags: ["word", "doc", "docx", "legacy", "office", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل DOC إلى DOCX",
+        description:
+          "حوّل ملفات Microsoft Word 97–2003 القديمة بصيغة DOC إلى ملفات DOCX قابلة للتحرير. نزّل مستند Word بالصيغة الحديثة دون رفع الملف الأصلي.",
+      },
+      de: {
+        name: "DOC-zu-DOCX-Konverter",
+        description:
+          "Wandle alte DOC-Dateien aus Microsoft Word 97–2003 in bearbeitbare DOCX-Dateien um. Lade ein aktuelles Word-Dokument herunter, ohne die Originaldatei hochzuladen.",
+      },
+      en: {
+        name: "DOC to DOCX Converter",
+        description:
+          "Convert legacy Microsoft Word 97–2003 DOC files to editable DOCX. Download a modern Word document without uploading the original.",
+      },
+      es: {
+        name: "Conversor de DOC a DOCX",
+        description:
+          "Convierte archivos DOC de Microsoft Word 97–2003 a DOCX editable. Descarga un documento en el formato actual de Word sin subir el original.",
+      },
+      fr: {
+        name: "Convertisseur DOC en DOCX",
+        description:
+          "Convertissez les fichiers DOC de Microsoft Word 97–2003 en DOCX modifiable. Téléchargez un document Word au format actuel sans envoyer l’original à un serveur.",
+      },
+      he: {
+        name: "ממיר DOC ל־DOCX",
+        description:
+          "המירו קובצי DOC ישנים של Microsoft Word 97–2003 ל־DOCX שאפשר לערוך. הורידו מסמך Word בפורמט עדכני בלי להעלות את הקובץ המקורי.",
+      },
+      hi: {
+        name: "DOC से DOCX कन्वर्टर",
+        description:
+          "Microsoft Word 97–2003 की पुरानी DOC फ़ाइलों को संपादन योग्य DOCX में बदलें। मूल फ़ाइल अपलोड किए बिना नए Word फ़ॉर्मैट में दस्तावेज़ डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DOC ke DOCX",
+        description:
+          "Konversi berkas DOC lama dari Microsoft Word 97–2003 menjadi DOCX yang dapat diedit. Unduh dokumen Word dalam format modern tanpa mengunggah berkas asli.",
+      },
+      it: {
+        name: "Convertitore da DOC a DOCX",
+        description:
+          "Converti i file DOC di Microsoft Word 97–2003 in DOCX modificabili. Scarica un documento nel formato Word attuale senza caricare il file originale.",
+      },
+      ja: {
+        name: "DOCからDOCXへの変換ツール",
+        description:
+          "旧形式のMicrosoft Word 97–2003 DOCファイルを編集可能なDOCXに変換します。元のファイルをアップロードせずに、新しいWord文書をダウンロードできます。",
+      },
+      ko: {
+        name: "DOC → DOCX 변환기",
+        description:
+          "이전 형식인 Microsoft Word 97–2003 DOC 파일을 편집 가능한 DOCX로 변환하세요. 원본을 업로드하지 않고 최신 Word 문서를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar DOC kepada DOCX",
+        description:
+          "Tukar fail DOC lama daripada Microsoft Word 97–2003 kepada DOCX yang boleh disunting. Muat turun dokumen Word dalam format semasa tanpa memuat naik fail asal.",
+      },
+      nl: {
+        name: "DOC-naar-DOCX-converter",
+        description:
+          "Zet oudere DOC-bestanden van Microsoft Word 97–2003 om naar bewerkbare DOCX-bestanden. Download een Word-document in het huidige formaat zonder het origineel te uploaden.",
+      },
+      no: {
+        name: "Konverter DOC til DOCX",
+        description:
+          "Konverter eldre DOC-filer fra Microsoft Word 97–2003 til redigerbare DOCX-filer. Last ned et Word-dokument i dagens format uten å laste opp originalen.",
+      },
+      pl: {
+        name: "Konwerter DOC na DOCX",
+        description:
+          "Konwertuj starsze pliki DOC z programu Microsoft Word 97–2003 na edytowalne pliki DOCX. Pobierz dokument Word w aktualnym formacie bez wysyłania oryginału.",
+      },
+      pt: {
+        name: "Conversor de DOC para DOCX",
+        description:
+          "Converta arquivos DOC do Microsoft Word 97–2003 em DOCX editáveis. Baixe um documento no formato atual do Word sem enviar o original.",
+      },
+      ru: {
+        name: "Конвертер DOC в DOCX",
+        description:
+          "Преобразуйте старые файлы Microsoft Word 97–2003 из DOC в редактируемый DOCX. Скачайте документ Word в современном формате без отправки исходного файла на сервер.",
+      },
+      sv: {
+        name: "Konvertera DOC till DOCX",
+        description:
+          "Konvertera äldre DOC-filer från Microsoft Word 97–2003 till redigerbara DOCX-filer. Ladda ner ett Word-dokument i aktuellt format utan att ladda upp originalet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DOC เป็น DOCX",
+        description:
+          "แปลงไฟล์ DOC รุ่นเก่าของ Microsoft Word 97–2003 เป็น DOCX ที่แก้ไขได้ ดาวน์โหลดเอกสาร Word รูปแบบปัจจุบันโดยไม่ต้องอัปโหลดไฟล์ต้นฉบับ",
+      },
+      tr: {
+        name: "DOC’tan DOCX’e Dönüştürücü",
+        description:
+          "Eski Microsoft Word 97–2003 DOC dosyalarını düzenlenebilir DOCX biçimine dönüştürün. Orijinal dosyayı yüklemeden güncel bir Word belgesi indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DOC sang DOCX",
+        description:
+          "Chuyển tệp DOC của Microsoft Word 97–2003 sang DOCX có thể chỉnh sửa. Tải tài liệu Word ở định dạng mới mà không cần tải tệp gốc lên.",
+      },
+      "zh-CN": {
+        name: "DOC 转 DOCX 转换器",
+        description:
+          "将旧版 Microsoft Word 97–2003 DOC 文件转换为可编辑的 DOCX。无需上传原文件，即可下载新版 Word 文档。",
+      },
+      "zh-TW": {
+        name: "DOC 轉 DOCX 轉換器",
+        description:
+          "將舊版 Microsoft Word 97–2003 DOC 檔案轉換為可編輯的 DOCX。無須上傳原始檔案，即可下載新版 Word 文件。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: ["microsoft-word-viewer", "microsoft-word-to-pdf-converter"],
+  },
+  {
     slug: "docker-compose-validator",
     category: "developer",
     icon: "file-check",
@@ -115214,6 +115339,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["dns-records"],
     relatedTools: ["dns-lookup", "ipfs-cid-calculator"],
+  },
+  "doc-to-docx-converter": {
+    slug: "doc-to-docx-converter",
+    category: "document",
+    icon: "file-pen-line",
+    tags: ["word", "doc", "docx", "legacy", "office", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل DOC إلى DOCX",
+        description:
+          "حوّل ملفات Microsoft Word 97–2003 القديمة بصيغة DOC إلى ملفات DOCX قابلة للتحرير. نزّل مستند Word بالصيغة الحديثة دون رفع الملف الأصلي.",
+      },
+      de: {
+        name: "DOC-zu-DOCX-Konverter",
+        description:
+          "Wandle alte DOC-Dateien aus Microsoft Word 97–2003 in bearbeitbare DOCX-Dateien um. Lade ein aktuelles Word-Dokument herunter, ohne die Originaldatei hochzuladen.",
+      },
+      en: {
+        name: "DOC to DOCX Converter",
+        description:
+          "Convert legacy Microsoft Word 97–2003 DOC files to editable DOCX. Download a modern Word document without uploading the original.",
+      },
+      es: {
+        name: "Conversor de DOC a DOCX",
+        description:
+          "Convierte archivos DOC de Microsoft Word 97–2003 a DOCX editable. Descarga un documento en el formato actual de Word sin subir el original.",
+      },
+      fr: {
+        name: "Convertisseur DOC en DOCX",
+        description:
+          "Convertissez les fichiers DOC de Microsoft Word 97–2003 en DOCX modifiable. Téléchargez un document Word au format actuel sans envoyer l’original à un serveur.",
+      },
+      he: {
+        name: "ממיר DOC ל־DOCX",
+        description:
+          "המירו קובצי DOC ישנים של Microsoft Word 97–2003 ל־DOCX שאפשר לערוך. הורידו מסמך Word בפורמט עדכני בלי להעלות את הקובץ המקורי.",
+      },
+      hi: {
+        name: "DOC से DOCX कन्वर्टर",
+        description:
+          "Microsoft Word 97–2003 की पुरानी DOC फ़ाइलों को संपादन योग्य DOCX में बदलें। मूल फ़ाइल अपलोड किए बिना नए Word फ़ॉर्मैट में दस्तावेज़ डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DOC ke DOCX",
+        description:
+          "Konversi berkas DOC lama dari Microsoft Word 97–2003 menjadi DOCX yang dapat diedit. Unduh dokumen Word dalam format modern tanpa mengunggah berkas asli.",
+      },
+      it: {
+        name: "Convertitore da DOC a DOCX",
+        description:
+          "Converti i file DOC di Microsoft Word 97–2003 in DOCX modificabili. Scarica un documento nel formato Word attuale senza caricare il file originale.",
+      },
+      ja: {
+        name: "DOCからDOCXへの変換ツール",
+        description:
+          "旧形式のMicrosoft Word 97–2003 DOCファイルを編集可能なDOCXに変換します。元のファイルをアップロードせずに、新しいWord文書をダウンロードできます。",
+      },
+      ko: {
+        name: "DOC → DOCX 변환기",
+        description:
+          "이전 형식인 Microsoft Word 97–2003 DOC 파일을 편집 가능한 DOCX로 변환하세요. 원본을 업로드하지 않고 최신 Word 문서를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar DOC kepada DOCX",
+        description:
+          "Tukar fail DOC lama daripada Microsoft Word 97–2003 kepada DOCX yang boleh disunting. Muat turun dokumen Word dalam format semasa tanpa memuat naik fail asal.",
+      },
+      nl: {
+        name: "DOC-naar-DOCX-converter",
+        description:
+          "Zet oudere DOC-bestanden van Microsoft Word 97–2003 om naar bewerkbare DOCX-bestanden. Download een Word-document in het huidige formaat zonder het origineel te uploaden.",
+      },
+      no: {
+        name: "Konverter DOC til DOCX",
+        description:
+          "Konverter eldre DOC-filer fra Microsoft Word 97–2003 til redigerbare DOCX-filer. Last ned et Word-dokument i dagens format uten å laste opp originalen.",
+      },
+      pl: {
+        name: "Konwerter DOC na DOCX",
+        description:
+          "Konwertuj starsze pliki DOC z programu Microsoft Word 97–2003 na edytowalne pliki DOCX. Pobierz dokument Word w aktualnym formacie bez wysyłania oryginału.",
+      },
+      pt: {
+        name: "Conversor de DOC para DOCX",
+        description:
+          "Converta arquivos DOC do Microsoft Word 97–2003 em DOCX editáveis. Baixe um documento no formato atual do Word sem enviar o original.",
+      },
+      ru: {
+        name: "Конвертер DOC в DOCX",
+        description:
+          "Преобразуйте старые файлы Microsoft Word 97–2003 из DOC в редактируемый DOCX. Скачайте документ Word в современном формате без отправки исходного файла на сервер.",
+      },
+      sv: {
+        name: "Konvertera DOC till DOCX",
+        description:
+          "Konvertera äldre DOC-filer från Microsoft Word 97–2003 till redigerbara DOCX-filer. Ladda ner ett Word-dokument i aktuellt format utan att ladda upp originalet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DOC เป็น DOCX",
+        description:
+          "แปลงไฟล์ DOC รุ่นเก่าของ Microsoft Word 97–2003 เป็น DOCX ที่แก้ไขได้ ดาวน์โหลดเอกสาร Word รูปแบบปัจจุบันโดยไม่ต้องอัปโหลดไฟล์ต้นฉบับ",
+      },
+      tr: {
+        name: "DOC’tan DOCX’e Dönüştürücü",
+        description:
+          "Eski Microsoft Word 97–2003 DOC dosyalarını düzenlenebilir DOCX biçimine dönüştürün. Orijinal dosyayı yüklemeden güncel bir Word belgesi indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DOC sang DOCX",
+        description:
+          "Chuyển tệp DOC của Microsoft Word 97–2003 sang DOCX có thể chỉnh sửa. Tải tài liệu Word ở định dạng mới mà không cần tải tệp gốc lên.",
+      },
+      "zh-CN": {
+        name: "DOC 转 DOCX 转换器",
+        description:
+          "将旧版 Microsoft Word 97–2003 DOC 文件转换为可编辑的 DOCX。无需上传原文件，即可下载新版 Word 文档。",
+      },
+      "zh-TW": {
+        name: "DOC 轉 DOCX 轉換器",
+        description:
+          "將舊版 Microsoft Word 97–2003 DOC 檔案轉換為可編輯的 DOCX。無須上傳原始檔案，即可下載新版 Word 文件。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: ["microsoft-word-viewer", "microsoft-word-to-pdf-converter"],
   },
   "docker-compose-validator": {
     slug: "docker-compose-validator",

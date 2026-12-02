@@ -5,7 +5,8 @@ import { expect, test, vi } from "vitest"
 const source = readFileSync("packages/lib/libreoffice/src/bootstrap.js", "utf8")
 async function run(
   format?: string,
-  rectangles = "0, 0, 4000, 6000; 0, 0, 0, 0; 0, 7000, 8000, 4000"
+  rectangles = "0, 0, 4000, 6000; 0, 0, 0, 0; 0, 7000, 8000, 4000",
+  output = "pdf"
 ) {
   const heap = new Uint8Array(new SharedArrayBuffer(8192))
   const encoder = new TextEncoder()
@@ -25,12 +26,13 @@ async function run(
   }
   const save = vi.fn(
     (_document: number, path: number, type: number, options: number) => {
-      expect(strings(path)).toBe("file:///tmp/output.pdf")
-      expect(strings(type)).toBe("pdf")
-      return JSON.parse(strings(options))
+      expect(strings(path)).toBe("file:///tmp/output." + output)
+      expect(strings(type)).toBe(output)
+      return output === "pdf" ? JSON.parse(strings(options)) : strings(options)
     }
   )
   const parts = vi.fn(() => 3)
+  const pageRectangles = vi.fn(() => 4096)
   const free = vi.fn()
   runInNewContext(source, {
     self,
@@ -52,7 +54,10 @@ async function run(
         ENV: {},
         FS: {
           writeFile: vi.fn(),
-          readFile: () => new Uint8Array([37, 80, 68, 70]),
+          readFile: (path: string) => {
+            expect(path).toBe("/tmp/output." + output)
+            return new Uint8Array([1, 2, 3, 4])
+          },
         },
         _libreofficekit_hook: () => 1,
         _lok_documentLoadWithOptions: (
@@ -61,22 +66,19 @@ async function run(
           options: number
         ) => {
           expect(strings(path)).toBe(
-            format === "rtf"
-              ? "file:///tmp/input.rtf"
-              : format === "writer"
-                ? "file:///tmp/input.odt"
-                : "file:///tmp/input.ppt"
+            "file:///tmp/input." +
+              (format === "writer" ? "odt" : (format ?? "ppt"))
           )
           expect(strings(options)).toContain("EnableMacrosExecution=false")
           return 2
         },
         _lok_documentGetDocumentType: () =>
-          ["writer", "rtf"].includes(format ?? "") ? 0 : 2,
+          ["writer", "rtf", "doc"].includes(format ?? "") ? 0 : 2,
         _lok_documentSaveAs: (...args: Parameters<typeof save>) => {
           save(...args)
           return 1
         },
-        _lok_documentGetPartPageRectangles: () => 4096,
+        _lok_documentGetPartPageRectangles: pageRectangles,
         _lok_documentGetParts: parts,
       })
       self.Module.onRuntimeInitialized()
@@ -85,6 +87,7 @@ async function run(
   await self.onmessage({
     data: {
       format,
+      output,
       input: new ArrayBuffer(1),
       guard: "",
       assets: {
@@ -96,6 +99,7 @@ async function run(
   return {
     post: self.postMessage,
     parts,
+    pageRectangles,
     free,
     options: save.mock.results[0]?.value,
   }
@@ -164,4 +168,15 @@ test("loads RTF through Writer and checks native page geometry", async () => {
   )
   expect(result.parts).not.toHaveBeenCalled()
   expect(result.options.IsSkipEmptyPages.value).toBe("false")
+})
+
+test("exports a legacy Word document as editable DOCX without PDF page handling", async () => {
+  const result = await run("doc", undefined, "docx")
+  expect(result.post).toHaveBeenLastCalledWith(
+    { type: "result", bytes: expect.any(ArrayBuffer) },
+    [expect.any(ArrayBuffer)]
+  )
+  expect(result.options).toBe("")
+  expect(result.parts).not.toHaveBeenCalled()
+  expect(result.pageRectangles).not.toHaveBeenCalled()
 })

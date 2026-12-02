@@ -15550,6 +15550,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "doc-to-docx-converter",
+    language: "ar",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "de",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "en",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "es",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "fr",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "he",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "hi",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "id",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "it",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "ja",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "ko",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "ms",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "nl",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "no",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "pl",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "pt",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "ru",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "sv",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "th",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "tr",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "vi",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "docker-compose-validator",
     language: "ar",
   },
