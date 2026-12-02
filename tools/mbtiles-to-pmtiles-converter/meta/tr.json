@@ -1,0 +1,4 @@
+{
+  "name": "MBTiles’dan PMTiles’a Dönüştürücü",
+  "description": "Cihazınızdaki MBTiles harita arşivini PMTiles v3 biçimine dönüştürün. Harita döşemelerini, yakınlaştırma düzeylerini ve atıf bilgilerini web’de yayımlamaya hazır tek bir dosyada saklayın."
+}

@@ -9,7 +9,7 @@ import {
   type TileBounds,
   type TileFormat,
   type TileOpenError,
-} from "@workspace/geospatial/tile-archive"
+} from "./tile-archive"
 import type { Database } from "sql.js"
 
 export class MBTilesError extends Error {
@@ -22,6 +22,19 @@ function numberList(value: string | undefined) {
   return (
     value?.split(",").map((part) => (part.trim() ? Number(part) : NaN)) ?? []
   )
+}
+
+export function metadataBounds(metadata: ReadonlyMap<string, string>) {
+  return tileBounds(numberList(metadata.get("bounds")))
+}
+
+export function isMvtFormat(format?: string) {
+  return [
+    "pbf",
+    "mvt",
+    "application/vnd.mapbox-vector-tile",
+    "application/x-protobuf",
+  ].includes(format?.trim().toLowerCase() ?? "")
 }
 
 function lowestZoomBounds(db: Database, zoom: number): TileBounds | undefined {
@@ -58,7 +71,9 @@ function vectorLayersOf(data: Uint8Array) {
   }
 }
 
-function rasterFormat(data: Uint8Array): TileFormat | undefined {
+export function rasterFormat(
+  data: Uint8Array
+): Exclude<TileFormat, "MVT" | "MLT"> | undefined {
   if (
     data[0] === 0x89 &&
     data[1] === 0x50 &&
@@ -111,13 +126,17 @@ function sampledLayers(db: Database, minZoom: number, maxZoom: number) {
   return [...names]
 }
 
-export function readDetails(db: Database): TileArchiveDetails {
+export function readMetadata(db: Database) {
   const rows = db.exec("SELECT name, value FROM metadata")[0]?.values ?? []
   const metadata = new Map<string, string>()
   for (const [name, value] of rows) {
     if (typeof name === "string" && typeof value === "string")
       metadata.set(name, value)
   }
+  return metadata
+}
+
+export function readDetails(db: Database, metadata = readMetadata(db)) {
   const first = db.exec(
     "SELECT tile_data FROM tiles ORDER BY zoom_level LIMIT 1"
   )[0]?.values[0]?.[0]
@@ -137,12 +156,7 @@ export function readDetails(db: Database): TileArchiveDetails {
     throw new MBTilesError("invalid")
 
   const raster = rasterFormat(first)
-  const declaredVector = [
-    "pbf",
-    "mvt",
-    "application/vnd.mapbox-vector-tile",
-    "application/x-protobuf",
-  ].includes(metadata.get("format")?.trim().toLowerCase() ?? "")
+  const declaredVector = isMvtFormat(metadata.get("format"))
   const catalog = raster ? [] : metadataLayers(metadata.get("json"))
   const layers =
     raster || catalog.length ? catalog : sampledLayers(db, minZoom, maxZoom)
@@ -157,12 +171,10 @@ export function readDetails(db: Database): TileArchiveDetails {
     format,
     minZoom,
     maxZoom,
-    bounds:
-      tileBounds(numberList(metadata.get("bounds"))) ??
-      lowestZoomBounds(db, minZoom),
+    bounds: metadataBounds(metadata) ?? lowestZoomBounds(db, minZoom),
     center: tileCenter(numberList(metadata.get("center"))),
     layers,
-  }
+  } satisfies TileArchiveDetails
 }
 
 export function readTile(db: Database, zoom: number, x: number, y: number) {

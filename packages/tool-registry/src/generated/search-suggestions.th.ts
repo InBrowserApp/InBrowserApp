@@ -1954,6 +1954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "โปรแกรมแปลง MBTiles เป็น PMTiles",
+    slug: "mbtiles-to-pmtiles-converter",
+  },
+  {
+    category: "geo",
     name: "โปรแกรมดู MBTiles",
     slug: "mbtiles-viewer",
   },

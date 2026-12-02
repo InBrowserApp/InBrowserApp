@@ -35882,6 +35882,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "ar",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "de",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "en",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "es",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "fr",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "he",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "hi",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "id",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "it",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "ja",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "ko",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "ms",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "nl",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "no",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "pl",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "pt",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "ru",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "sv",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "th",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "tr",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "vi",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mbtiles-to-pmtiles-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "mbtiles-viewer",
     language: "ar",
   },

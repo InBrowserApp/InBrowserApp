@@ -1,0 +1,4 @@
+{
+  "name": "MBTiles till PMTiles-konverterare",
+  "description": "Konvertera ett lokalt MBTiles-kartarkiv till PMTiles v3. Behåll kartplattor, zoomnivåer och källangivelser i en enda fil för publicering på webben."
+}

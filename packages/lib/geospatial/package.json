@@ -15,7 +15,9 @@
     "./geopackage": "./src/geopackage.ts",
     "./geopackage-example": "./src/geopackage-example.ts",
     "./geotiff": "./src/geotiff.ts",
-    "./geotiff-example": "./src/geotiff-example.ts"
+    "./geotiff-example": "./src/geotiff-example.ts",
+    "./mbtiles": "./src/mbtiles.ts",
+    "./mbtiles-source": "./src/mbtiles-source.ts"
   },
   "dependencies": {
     "@types/geojson": "catalog:",
@@ -27,6 +29,9 @@
     "mapshaper": "catalog:",
     "@types/sql.js": "catalog:",
     "@uwdata/wk-geojson": "catalog:",
-    "geotiff": "catalog:"
+    "geotiff": "catalog:",
+    "@mapbox/vector-tile": "catalog:",
+    "pbf": "catalog:",
+    "sql.js": "catalog:"
   }
 }

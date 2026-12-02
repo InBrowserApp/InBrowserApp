@@ -1,7 +1,12 @@
-import initSqlJs from "sql.js/dist/sql-wasm-browser.js"
-import wasmUrl from "sql.js/dist/sql-wasm-browser.wasm?url"
-import sampleUrl from "./harbor-example.mbtiles?url"
-import { MBTilesError, readDetails, readTile } from "./read"
+import {
+  MBTilesError,
+  readDetails,
+  readTile,
+} from "@workspace/geospatial/mbtiles"
+import {
+  exampleMBTiles,
+  openMBTiles,
+} from "@workspace/geospatial/mbtiles-source"
 import type { Database } from "sql.js"
 import type {
   TileArchiveDetails,
@@ -20,22 +25,11 @@ export type Reply =
 let database: Database | undefined
 
 async function open(file: File | "example") {
-  const config = {
-    locateFile: () => wasmUrl,
-    useOldExtensionFunctions: false,
-  }
-  const SQL = await initSqlJs(config)
-  let buffer: ArrayBuffer
-  if (file === "example") {
-    const response = await fetch(sampleUrl)
-    if (!response.ok) throw new Error("Missing example")
-    buffer = await response.arrayBuffer()
-  } else buffer = await file.arrayBuffer()
-  database = new SQL.Database(new Uint8Array(buffer))
-  database.run(
-    "PRAGMA trusted_schema=OFF; PRAGMA query_only=ON; PRAGMA cell_size_check=ON;"
+  const opened = await openMBTiles(
+    file === "example" ? await exampleMBTiles() : file
   )
-  return readDetails(database)
+  database = opened
+  return readDetails(opened)
 }
 
 self.onmessage = async ({ data }: MessageEvent<Request>) => {
@@ -55,10 +49,9 @@ self.onmessage = async ({ data }: MessageEvent<Request>) => {
   }
   try {
     const bytes = readTile(database!, data.z, data.x, data.y)
-    self.postMessage(
-      { type: "tile", id: data.id, bytes } satisfies Reply,
-      bytes ? [bytes] : []
-    )
+    self.postMessage({ type: "tile", id: data.id, bytes } satisfies Reply, {
+      transfer: bytes ? [bytes] : [],
+    })
   } catch {
     self.postMessage({
       type: "tile",

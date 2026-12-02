@@ -1,0 +1,4 @@
+{
+  "name": "MBTiles to PMTiles Converter",
+  "description": "Convert a local MBTiles map archive to PMTiles v3. Keep the map tiles, zoom levels, and attribution in a single file ready for web hosting."
+}

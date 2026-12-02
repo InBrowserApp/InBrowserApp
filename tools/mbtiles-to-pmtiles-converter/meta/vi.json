@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi MBTiles sang PMTiles",
+  "description": "Chuyển tệp lưu trữ bản đồ MBTiles trên thiết bị sang PMTiles v3. Giữ các ô bản đồ, mức thu phóng và thông tin ghi công trong một tệp sẵn sàng để lưu trữ trên web."
+}
