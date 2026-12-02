@@ -1,0 +1,4 @@
+{
+  "name": "DWG till SVG-konverterare",
+  "description": "Konvertera 2D-ritningar från DWG till SVG i webbläsaren. Förhandsgranska geometrin i modellutrymmet, välj vilka CAD-lager du vill behålla och ladda ner en skalbar vektorfil."
+}

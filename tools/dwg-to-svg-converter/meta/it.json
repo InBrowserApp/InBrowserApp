@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da DWG a SVG",
+  "description": "Converti disegni DWG 2D in SVG nel browser. Visualizza in anteprima la geometria dello spazio modello, scegli i layer CAD da conservare e scarica un file vettoriale scalabile."
+}

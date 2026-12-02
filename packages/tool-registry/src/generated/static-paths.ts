@@ -14998,6 +14998,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dwg-to-svg-converter",
+    language: "ar",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "de",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "en",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "es",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "fr",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "he",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "hi",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "id",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "it",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "ja",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "ko",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "ms",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "nl",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "no",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "pl",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "pt",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "ru",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "sv",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "th",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "tr",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "vi",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "dwg-to-svg-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "dwg-viewer",
     language: "ar",
   },
