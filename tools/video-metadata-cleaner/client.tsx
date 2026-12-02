@@ -123,12 +123,7 @@ function Cleaner({
         )}
         {metadata && metadata !== "error" && (
           <div className="grid min-w-0 items-start gap-5 lg:grid-cols-[minmax(0,1fr)_16rem]">
-            <MetadataSummary
-              metadata={metadata}
-              language={language}
-              messages={m}
-            />
-            <div className="grid min-w-0 gap-3">
+            <div className="grid min-w-0 gap-3 lg:col-start-2 lg:row-start-1">
               <p className="text-sm text-muted-foreground">{m.preserved}</p>
               {resultURL ? (
                 <>
@@ -185,6 +180,11 @@ function Cleaner({
                 </Alert>
               )}
             </div>
+            <MetadataSummary
+              metadata={metadata}
+              language={language}
+              messages={m}
+            />
           </div>
         )}
       </ToolPanelCardContent>

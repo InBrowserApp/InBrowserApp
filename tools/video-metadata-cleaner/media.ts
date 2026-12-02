@@ -162,6 +162,9 @@ export async function cleanVideo(
       ...mapping,
       "-c",
       "copy",
+      // The bundled MP4 muxer still gates copying valid FLAC audio behind this option.
+      "-strict",
+      "experimental",
       "-map_metadata",
       "-1",
       "-map_metadata:s",

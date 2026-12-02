@@ -141,6 +141,8 @@ it("copies picture, audio and subtitles with preserved languages and disables de
     "0:3",
     "-c",
     "copy",
+    "-strict",
+    "experimental",
     "-map_metadata",
     "-1",
     "-map_metadata:s",
