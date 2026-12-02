@@ -50510,6 +50510,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "reverberation-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "reverberation-time-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "reverse-ip-lookup",
     language: "ar",
   },

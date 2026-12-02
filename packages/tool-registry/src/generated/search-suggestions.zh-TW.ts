@@ -2748,6 +2748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "audio",
+    name: "殘響時間計算器",
+    slug: "reverberation-time-calculator",
+  },
+  {
     category: "network",
     name: "反向 IP 查詢",
     slug: "reverse-ip-lookup",

@@ -1,0 +1,4 @@
+{
+  "name": "Reverberation Time Calculator",
+  "description": "Estimate room reverberation time (RT60) with the Sabine and Eyring formulas. Change room dimensions and surface absorption to compare sound decay curves."
+}

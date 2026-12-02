@@ -2748,6 +2748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "audio",
+    name: "Calculadora del tiempo de reverberación",
+    slug: "reverberation-time-calculator",
+  },
+  {
     category: "network",
     name: "Búsqueda inversa de IP",
     slug: "reverse-ip-lookup",

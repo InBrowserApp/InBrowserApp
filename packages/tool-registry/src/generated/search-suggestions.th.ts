@@ -2748,6 +2748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "audio",
+    name: "เครื่องคำนวณระยะเวลาก้อง (RT60)",
+    slug: "reverberation-time-calculator",
+  },
+  {
     category: "network",
     name: "ค้นหา Reverse IP",
     slug: "reverse-ip-lookup",

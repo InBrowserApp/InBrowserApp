@@ -1,0 +1,4 @@
+{
+  "name": "Çınlama Süresi Hesaplayıcısı",
+  "description": "Sabine ve Eyring formülleriyle odanın çınlama süresini (RT60) tahmin edin. Sesin sönüm eğrilerini karşılaştırmak için oda boyutlarını ve yüzeylerin ses yutumunu değiştirin."
+}

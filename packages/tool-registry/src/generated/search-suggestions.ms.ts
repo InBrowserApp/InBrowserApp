@@ -2748,6 +2748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "audio",
+    name: "Kalkulator Masa Gemaan (RT60)",
+    slug: "reverberation-time-calculator",
+  },
+  {
     category: "network",
     name: "Carian IP Songsang",
     slug: "reverse-ip-lookup",

@@ -70400,6 +70400,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "reverberation-time-calculator",
+    category: "audio",
+    icon: "clock3",
+    tags: [
+      "reverberation time",
+      "rt60",
+      "sabine",
+      "eyring",
+      "acoustic treatment",
+      "sound decay",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زمن الارتداد الصوتي",
+        description:
+          "قدّر زمن الارتداد الصوتي (RT60) في غرفة بمعادلتي سابين وإيرينغ. غيّر أبعاد الغرفة وامتصاص أسطحها لمقارنة منحنيات اضمحلال الصوت.",
+      },
+      de: {
+        name: "Nachhallzeit-Rechner",
+        description:
+          "Schätze die Nachhallzeit RT60 eines Raums mit den Formeln von Sabine und Eyring. Ändere die Raummaße und die Schallabsorption der Oberflächen, um die Abklingkurven zu vergleichen.",
+      },
+      en: {
+        name: "Reverberation Time Calculator",
+        description:
+          "Estimate room reverberation time (RT60) with the Sabine and Eyring formulas. Change room dimensions and surface absorption to compare sound decay curves.",
+      },
+      es: {
+        name: "Calculadora del tiempo de reverberación",
+        description:
+          "Estima el tiempo de reverberación (RT60) de una sala con las fórmulas de Sabine y Eyring. Cambia las dimensiones y la absorción de las superficies para comparar las curvas de decaimiento sonoro.",
+      },
+      fr: {
+        name: "Calculateur du temps de réverbération",
+        description:
+          "Estimez le temps de réverbération (RT60) d’une pièce avec les formules de Sabine et d’Eyring. Modifiez les dimensions et l’absorption des surfaces pour comparer les courbes de décroissance sonore.",
+      },
+      he: {
+        name: "מחשבון זמן הדהוד",
+        description:
+          "העריכו את זמן ההדהוד (RT60) בחדר בעזרת נוסחאות סבין ואיירינג. שנו את המידות ואת מקדמי הבליעה של המשטחים והשוו את עקומות דעיכת הקול.",
+      },
+      hi: {
+        name: "अनुरणन समय कैलकुलेटर",
+        description:
+          "Sabine और Eyring के फ़ॉर्मूले से कमरे के अनुरणन समय (RT60) का अनुमान लगाएँ। कमरे के आयाम और सतहों का ध्वनि अवशोषण बदलकर ध्वनि के क्षय की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Dengung (RT60)",
+        description:
+          "Perkirakan waktu dengung (RT60) ruangan dengan rumus Sabine dan Eyring. Ubah dimensi ruangan dan penyerapan bunyi pada permukaan untuk membandingkan kurva peluruhan bunyi.",
+      },
+      it: {
+        name: "Calcolatore del tempo di riverberazione",
+        description:
+          "Stima il tempo di riverberazione (RT60) di una stanza con le formule di Sabine ed Eyring. Modifica le dimensioni e l’assorbimento delle superfici per confrontare le curve di decadimento sonoro.",
+      },
+      ja: {
+        name: "残響時間計算機",
+        description:
+          "サビンとアイリングの公式で部屋の残響時間（RT60）を推定します。部屋の寸法と各面の吸音率を変えて、音の減衰曲線を比較できます。",
+      },
+      ko: {
+        name: "잔향 시간 계산기",
+        description:
+          "세이빈과 아이링 공식으로 방의 잔향 시간(RT60)을 추정하세요. 방 치수와 표면 흡음률을 바꿔 소리 감쇠 곡선을 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Masa Gemaan (RT60)",
+        description:
+          "Anggarkan masa gemaan (RT60) bilik dengan rumus Sabine dan Eyring. Ubah dimensi bilik dan penyerapan bunyi pada permukaan untuk membandingkan lengkung susutan bunyi.",
+      },
+      nl: {
+        name: "Nagalmtijd berekenen",
+        description:
+          "Schat de nagalmtijd (RT60) van een ruimte met de formules van Sabine en Eyring. Pas de afmetingen en de geluidsabsorptie van oppervlakken aan om de uitdovingscurven te vergelijken.",
+      },
+      no: {
+        name: "Beregn etterklangstid",
+        description:
+          "Beregn et anslag for rommets etterklangstid (RT60) med Sabines og Eyrings formler. Endre rommål og overflatenes lydabsorpsjon for å sammenligne avklingingskurvene.",
+      },
+      pl: {
+        name: "Kalkulator czasu pogłosu",
+        description:
+          "Oszacuj czas pogłosu (RT60) w pomieszczeniu ze wzorów Sabine’a i Eyringa. Zmieniaj wymiary pomieszczenia i pochłanianie dźwięku przez powierzchnie, aby porównać krzywe zaniku.",
+      },
+      pt: {
+        name: "Calculadora de tempo de reverberação",
+        description:
+          "Estime o tempo de reverberação (RT60) de uma sala com as fórmulas de Sabine e Eyring. Mude as dimensões e a absorção das superfícies para comparar as curvas de decaimento sonoro.",
+      },
+      ru: {
+        name: "Калькулятор времени реверберации",
+        description:
+          "Оцените время реверберации (RT60) в помещении по формулам Сэбина и Эйринга. Меняйте размеры и звукопоглощение поверхностей, чтобы сравнить кривые затухания звука.",
+      },
+      sv: {
+        name: "Beräkna efterklangstid",
+        description:
+          "Uppskatta rummets efterklangstid (RT60) med Sabines och Eyrings formler. Ändra rummets mått och ytornas ljudabsorption för att jämföra avklingningskurvorna.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะเวลาก้อง (RT60)",
+        description:
+          "ประมาณระยะเวลาก้อง (RT60) ของห้องด้วยสูตร Sabine และ Eyring เปลี่ยนขนาดห้องและการดูดซับเสียงของพื้นผิวเพื่อเปรียบเทียบกราฟการลดระดับเสียง",
+      },
+      tr: {
+        name: "Çınlama Süresi Hesaplayıcısı",
+        description:
+          "Sabine ve Eyring formülleriyle odanın çınlama süresini (RT60) tahmin edin. Sesin sönüm eğrilerini karşılaştırmak için oda boyutlarını ve yüzeylerin ses yutumunu değiştirin.",
+      },
+      vi: {
+        name: "Tính thời gian âm vang (RT60)",
+        description:
+          "Ước tính thời gian âm vang (RT60) của phòng theo công thức Sabine và Eyring. Đổi kích thước phòng và độ hấp thụ âm của bề mặt để so sánh các đường suy giảm âm.",
+      },
+      "zh-CN": {
+        name: "混响时间计算器",
+        description:
+          "用赛宾（Sabine）和依林（Eyring）公式估算房间的混响时间（RT60）。调整房间尺寸和各表面的吸声系数，比较声级衰减曲线。",
+      },
+      "zh-TW": {
+        name: "殘響時間計算器",
+        description:
+          "用賽賓（Sabine）與艾林（Eyring）公式估算室內殘響時間（RT60）。調整房間尺寸與各表面的吸音係數，比較音壓位準衰減曲線。",
+      },
+    },
+  },
+  {
     slug: "reverse-ip-lookup",
     category: "network",
     icon: "network",

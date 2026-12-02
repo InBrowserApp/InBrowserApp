@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del tiempo de reverberación",
+  "description": "Estima el tiempo de reverberación (RT60) de una sala con las fórmulas de Sabine y Eyring. Cambia las dimensiones y la absorción de las superficies para comparar las curvas de decaimiento sonoro."
+}

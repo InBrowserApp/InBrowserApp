@@ -1,0 +1,4 @@
+{
+  "name": "Nagalmtijd berekenen",
+  "description": "Schat de nagalmtijd (RT60) van een ruimte met de formules van Sabine en Eyring. Pas de afmetingen en de geluidsabsorptie van oppervlakken aan om de uitdovingscurven te vergelijken."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Tính thời gian âm vang (RT60)",
+  "description": "Ước tính thời gian âm vang (RT60) của phòng theo công thức Sabine và Eyring. Đổi kích thước phòng và độ hấp thụ âm của bề mặt để so sánh các đường suy giảm âm."
+}

@@ -687,6 +687,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "remove-pdf-owner-password": () =>
     import("@tool/remove-pdf-owner-password/page"),
   "resize-pdf-pages": () => import("@tool/resize-pdf-pages/page"),
+  "reverberation-time-calculator": () =>
+    import("@tool/reverberation-time-calculator/page"),
   "reverse-ip-lookup": () => import("@tool/reverse-ip-lookup/page"),
   "rhythm-dictation": () => import("@tool/rhythm-dictation/page"),
   "rich-text-cleaner": () => import("@tool/rich-text-cleaner/page"),
