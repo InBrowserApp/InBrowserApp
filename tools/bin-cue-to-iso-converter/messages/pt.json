@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Selecionar arquivos",
+  "dropFiles": "Solte os arquivos aqui",
+  "replaceFiles": "Abrir outra imagem",
+  "addFiles": "Adicionar arquivos",
+  "working": "Lendo o arquivo…",
+  "convert": "Converter para ISO",
+  "converting": "Convertendo…",
+  "saveIso": "Baixar ISO",
+  "audioOmitted": "O ISO conterá a faixa de dados. Guarde a imagem original se precisar das outras faixas.",
+  "unsupportedFile": "Selecione um arquivo em um dos formatos indicados.",
+  "missingBin": "Adicione os arquivos de dados indicados no arquivo CUE:",
+  "ambiguousInput": "Selecione uma imagem de disco por vez.",
+  "unsupportedFilesystem": "Um ISO padrão requer uma faixa com 2.048 bytes de dados do usuário por setor.",
+  "invalidImage": "Não foi possível ler este arquivo como imagem de disco. Tente outra imagem ou adicione o arquivo associado.",
+  "operationFailed": "Não foi possível concluir a operação. Tente novamente.",
+  "cancel": "Cancelar",
+  "written": "Arquivo salvo."
+}

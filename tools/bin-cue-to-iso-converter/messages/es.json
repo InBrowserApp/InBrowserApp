@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Seleccionar archivos",
+  "dropFiles": "Arrastra los archivos aquí",
+  "replaceFiles": "Abrir otra imagen",
+  "addFiles": "Añadir archivos",
+  "working": "Leyendo el archivo…",
+  "convert": "Convertir a ISO",
+  "converting": "Convirtiendo…",
+  "saveIso": "Descargar ISO",
+  "audioOmitted": "El ISO contendrá la pista de datos. Conserva la imagen original si necesitas las demás pistas.",
+  "unsupportedFile": "Selecciona un archivo en uno de los formatos indicados.",
+  "missingBin": "Añade los archivos de datos indicados en la hoja CUE:",
+  "ambiguousInput": "Selecciona solo una imagen de disco a la vez.",
+  "unsupportedFilesystem": "Una ISO estándar requiere una pista con 2048 bytes de datos de usuario por sector.",
+  "invalidImage": "No se pudo leer este archivo como imagen de disco. Prueba con otra imagen o añade el archivo complementario.",
+  "operationFailed": "No se pudo completar la operación. Inténtalo de nuevo.",
+  "cancel": "Cancelar",
+  "written": "Archivo guardado."
+}

@@ -334,6 +334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "BIN/CUE에서 ISO로 변환",
+    slug: "bin-cue-to-iso-converter",
+  },
+  {
+    category: "developer",
     name: "BIN 및 CUE 뷰어",
     slug: "bin-cue-viewer",
   },

@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Wybierz pliki",
+  "dropFiles": "Upuść pliki tutaj",
+  "replaceFiles": "Otwórz inny obraz",
+  "addFiles": "Dodaj pliki",
+  "working": "Odczytywanie pliku…",
+  "convert": "Konwertuj na ISO",
+  "converting": "Konwertowanie…",
+  "saveIso": "Pobierz ISO",
+  "audioOmitted": "ISO będzie zawierać ścieżkę danych. Zachowaj obraz źródłowy, jeśli potrzebujesz pozostałych ścieżek.",
+  "unsupportedFile": "Wybierz plik w jednym z podanych formatów.",
+  "missingBin": "Dodaj pliki danych wymienione w pliku CUE:",
+  "ambiguousInput": "Wybierz tylko jeden obraz płyty naraz.",
+  "unsupportedFilesystem": "Standardowy obraz ISO wymaga ścieżki z 2048 bajtami danych użytkownika na sektor.",
+  "invalidImage": "Nie można odczytać tego pliku jako obrazu płyty. Wypróbuj inny obraz lub dodaj plik towarzyszący.",
+  "operationFailed": "Nie udało się zakończyć operacji. Spróbuj ponownie.",
+  "cancel": "Anuluj",
+  "written": "Plik zapisany."
+}

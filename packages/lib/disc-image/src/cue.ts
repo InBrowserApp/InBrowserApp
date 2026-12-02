@@ -6,13 +6,15 @@ import {
   mode2StripSync,
   trackSource,
 } from "./cd-track"
+import { isoOutput } from "./iso-output"
 import { blobSource, DiscError } from "./source"
 import { openDiscVolume, volumeIfReadable } from "./volume"
 
 import type { SectorLayout } from "./cd-track"
 import type { DiscSource } from "./source"
 
-type CueTrack = { mode: string; pregap?: number; start?: number }
+type CueTrack = { mode: string; pregap?: number; start?: number; end?: number }
+type DataSource = { source: DiscSource; raw: boolean }
 type CueFile = { name: string; path: string; type: string; tracks: CueTrack[] }
 
 const layouts = new Map<string, SectorLayout>([
@@ -38,23 +40,57 @@ export class MissingCueFiles extends Error {
 }
 
 export async function openCueImage(files: File[], cue?: Blob) {
-  for (const source of await cueDataSources(files, cue)) {
+  const { sources } = await cueDataSources(files, cue)
+  for (const { source } of sources) {
     const volume = await volumeIfReadable(() => openDiscVolume(source))
     if (volume) return volume
   }
   throw new DiscError("unsupportedFilesystem")
 }
 
-async function cueDataSources(files: File[], descriptor?: Blob) {
+export async function prepareCueIso(files: File[], cue?: File) {
+  const { sources, hasOtherTracks } = await cueDataSources(files, cue, true)
+  for (const { source, raw } of sources) {
+    if (!(await volumeIfReadable(() => openDiscVolume(source)))) continue
+    const name = (cue?.name ?? files[0]!.name).replace(/\.(cue|bin)$/i, ".iso")
+    const output = isoOutput(source, name, hasOtherTracks)
+    // A readable raw XA volume can still have Form 2 sectors past its directory.
+    // Only read the full candidate here if another data track could be used.
+    if (cue && sources.length > 1 && raw) {
+      try {
+        await output.stream().pipeTo(new WritableStream())
+      } catch (error) {
+        if (!(error instanceof DiscError)) throw error
+        continue
+      }
+    }
+    return output
+  }
+  throw new DiscError("unsupportedFilesystem")
+}
+
+async function cueDataSources(
+  files: File[],
+  descriptor?: Blob,
+  verifySectors = false
+) {
   if (!descriptor) {
     const [file] = files
-    if (!file) return []
+    if (!file) return { sources: [], hasOtherTracks: false }
     const image = blobSource(file)
-    return (await inferLayouts(image))
+    const sources = (await inferLayouts(image))
       .filter(({ stride }) => image.size % stride === 0)
-      .map((layout) =>
-        trackSource(image, 0, image.size / layout.stride, layout)
-      )
+      .map((layout) => ({
+        source: trackSource(
+          image,
+          0,
+          image.size / layout.stride,
+          layout,
+          verifySectors
+        ),
+        raw: layout.stride !== 2048,
+      }))
+    return { sources, hasOtherTracks: false }
   }
   const cue = await readCue(descriptor)
   const available = new Map<string, File[]>()
@@ -81,9 +117,13 @@ async function cueDataSources(files: File[], descriptor?: Blob) {
     if (!fileCount) missing.add(name)
   }
   if (missing.size) throw new MissingCueFiles([...missing])
-  return binaryData.flatMap(({ name, tracks }) =>
-    trackSources(available.get(nameKey(name))![0]!, tracks)
+  const sources = binaryData.flatMap(({ name, tracks }) =>
+    trackSources(available.get(nameKey(name))![0]!, tracks, verifySectors)
   )
+  return {
+    sources,
+    hasOtherTracks: cue.reduce((sum, { tracks }) => sum + tracks.length, 0) > 1,
+  }
 }
 
 function nameKey(name: string) {
@@ -109,6 +149,13 @@ async function readCue(blob: Blob) {
   let track: CueTrack | undefined
 
   for (const line of text.split(/\r\n?|\n/)) {
+    const leadOut = line
+      .trim()
+      .match(/^REM\s+LEAD-OUT\s+(\d+):(\d{2}):(\d{2})(?:\s+\(\*\))?$/i)
+    if (leadOut && track) {
+      track.end = cueFrames(leadOut.slice(1))
+      continue
+    }
     const parts = line.trim().match(/^(FILE|TRACK|INDEX)\s+(.+)$/i)
     if (!parts) continue
     const command = parts[1]!.toUpperCase()
@@ -136,13 +183,7 @@ async function readCue(blob: Blob) {
           /^(\d{2})\s+(\d+):(\d{2}):(\d{2})\s*$/
         )
         if (!track || !match) throw new DiscError("invalidImage")
-        const minutes = Number(match[2])
-        const seconds = Number(match[3])
-        const frames = Number(match[4])
-        const time = (minutes * 60 + seconds) * 75 + frames
-        if (seconds >= 60 || frames >= 75 || !Number.isSafeInteger(time)) {
-          throw new DiscError("invalidImage")
-        }
+        const time = cueFrames(match.slice(2))
         if (match[1] === "00") track.pregap = time
         if (match[1] === "01") track.start = time
         break
@@ -153,9 +194,18 @@ async function readCue(blob: Blob) {
   return groups
 }
 
-function trackSources(file: File, tracks: CueTrack[]) {
+function cueFrames(parts: string[]) {
+  const [minutes, seconds, frames] = parts.map(Number)
+  const time = (minutes! * 60 + seconds!) * 75 + frames!
+  if (seconds! >= 60 || frames! >= 75 || !Number.isSafeInteger(time)) {
+    throw new DiscError("invalidImage")
+  }
+  return time
+}
+
+function trackSources(file: File, tracks: CueTrack[], verifySectors: boolean) {
   const image = blobSource(file)
-  const sources: DiscSource[] = []
+  const sources: DataSource[] = []
   const indexes = tracks.map((track) => {
     const layout = layouts.get(track.mode)
     const stride = layout?.stride ?? nonDataStrides.get(track.mode)
@@ -168,7 +218,7 @@ function trackSources(file: File, tracks: CueTrack[]) {
     ) {
       throw new DiscError("invalidImage")
     }
-    return { layout, stride, index, start: track.start }
+    return { layout, stride, index, start: track.start, end: track.end }
   })
   let startByte = indexes[0]!.index * indexes[0]!.stride
   for (let position = 0; position < indexes.length; position++) {
@@ -179,13 +229,29 @@ function trackSources(file: File, tracks: CueTrack[]) {
       : image.size
     const dataByte =
       startByte + (current.start - current.index) * current.stride
-    const length = endByte - dataByte
-    if (length < 0 || endByte > image.size || length % current.stride)
+    const dataEnd =
+      current.end === undefined
+        ? endByte
+        : startByte + (current.end - current.index) * current.stride
+    const length = dataEnd - dataByte
+    if (
+      length < 0 ||
+      endByte > image.size ||
+      dataEnd > endByte ||
+      length % current.stride
+    )
       throw new DiscError("invalidImage")
     if (current.layout && length > 0) {
-      sources.push(
-        trackSource(image, dataByte, length / current.stride, current.layout)
-      )
+      sources.push({
+        source: trackSource(
+          image,
+          dataByte,
+          length / current.stride,
+          current.layout,
+          verifySectors
+        ),
+        raw: current.stride !== 2048,
+      })
     }
     startByte = endByte
   }

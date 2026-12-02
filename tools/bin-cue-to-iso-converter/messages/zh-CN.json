@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "选择文件",
+  "dropFiles": "将文件拖到此处",
+  "replaceFiles": "打开其他镜像",
+  "addFiles": "添加文件",
+  "working": "正在读取文件…",
+  "convert": "转换为 ISO",
+  "converting": "正在转换…",
+  "saveIso": "下载 ISO",
+  "audioOmitted": "ISO 将包含数据轨道。如需其他轨道，请保留源镜像。",
+  "unsupportedFile": "请选择所列格式的文件。",
+  "missingBin": "请添加 CUE 文件中指定的数据文件：",
+  "ambiguousInput": "请一次选择一个光盘镜像。",
+  "unsupportedFilesystem": "标准 ISO 需要一条每个扇区包含 2,048 字节用户数据的数据轨道。",
+  "invalidImage": "无法将此文件读取为光盘镜像。请尝试其他镜像或添加配套文件。",
+  "operationFailed": "操作未能完成，请重试。",
+  "cancel": "取消",
+  "written": "文件已保存。"
+}

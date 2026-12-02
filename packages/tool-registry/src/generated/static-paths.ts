@@ -6074,6 +6074,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bin-cue-to-iso-converter",
+    language: "ar",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "de",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "en",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "es",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "fr",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "he",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "hi",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "id",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "it",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "ja",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "ko",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "ms",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "nl",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "no",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "pl",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "pt",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "ru",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "sv",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "th",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "tr",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "vi",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "bin-cue-to-iso-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "bin-cue-viewer",
     language: "ar",
   },

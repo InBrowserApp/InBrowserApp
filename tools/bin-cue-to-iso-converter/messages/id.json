@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Pilih berkas",
+  "dropFiles": "Letakkan berkas di sini",
+  "replaceFiles": "Buka citra lain",
+  "addFiles": "Tambahkan berkas",
+  "working": "Membaca berkas…",
+  "convert": "Konversi ke ISO",
+  "converting": "Mengonversi…",
+  "saveIso": "Unduh ISO",
+  "audioOmitted": "ISO akan berisi trek data. Simpan citra asli jika Anda memerlukan trek lainnya.",
+  "unsupportedFile": "Pilih berkas dalam salah satu format yang tercantum.",
+  "missingBin": "Tambahkan berkas data yang tercantum di berkas CUE:",
+  "ambiguousInput": "Pilih satu citra cakram pada satu waktu.",
+  "unsupportedFilesystem": "ISO standar memerlukan trek data dengan 2.048 byte data pengguna per sektor.",
+  "invalidImage": "Berkas ini tidak bisa dibaca sebagai citra cakram. Coba buka citra lain atau tambahkan berkas pendampingnya.",
+  "operationFailed": "Proses gagal diselesaikan. Coba lagi.",
+  "cancel": "Batalkan",
+  "written": "File tersimpan."
+}

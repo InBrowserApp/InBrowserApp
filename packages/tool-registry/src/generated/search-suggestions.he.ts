@@ -334,6 +334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "ממיר BIN/CUE ל־ISO",
+    slug: "bin-cue-to-iso-converter",
+  },
+  {
+    category: "developer",
     name: "מציג קובצי BIN ו־CUE",
     slug: "bin-cue-viewer",
   },
