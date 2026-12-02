@@ -7,7 +7,7 @@ const root = `<OFD ${namespace}><DocBody><DocRoot>Doc_0/Document.xml</DocRoot></
 const attachmentDocument =
   "<Document><Attachments>Attachs/Attachments.xml</Attachments></Document>"
 const invoicePart = "Doc_0/Attachs/original_invoice.xml"
-const invoice = `<eInvoice xmlns:fp="urn:invoice">
+const invoice = `<eInvoice xmlns:fp="http://www.edrm.org.cn/schema/e-invoice/2019">
   <fp:InvoiceNo> 00001234 </fp:InvoiceNo><fp:InvoiceCode>012345678901</fp:InvoiceCode>
   <fp:IssueDate>2025-01-10</fp:IssueDate>
   <fp:Buyer><fp:BuyerName>示例采购</fp:BuyerName></fp:Buyer>
@@ -52,10 +52,12 @@ const tagParts = {
 
 function ofd(parts: Record<string, string | Uint8Array> = {}) {
   const entries = Object.fromEntries(
-    Object.entries({ "OFD.xml": root, ...parts }).map(([name, value]) => [
-      name,
-      typeof value === "string" ? strToU8(value) : value,
-    ])
+    Object.entries({ "OFD.xml": root, "Doc_0/": "", ...parts }).map(
+      ([name, value]) => [
+        name,
+        typeof value === "string" ? strToU8(value) : value,
+      ]
+    )
   )
   return new File([zipSync(entries)], "sample.OFD")
 }
@@ -86,7 +88,10 @@ test("reads only complete tagged values and scopes text IDs to their referenced 
   })
 })
 
-test.each(["<unrelated/>", "<eInvoice><InvoiceNo>0</InvoiceNo></eInvoice>"])(
+test.each([
+  "<unrelated/>",
+  "<eInvoice><InvoiceNo>00001234</InvoiceNo></eInvoice>",
+])(
   "tries structured tags if the listed attachment does not supply the needed invoice fields: %s",
   async (attachment) => {
     const parts = {
@@ -198,4 +203,146 @@ test("rejects mislabeled bytes and an oversized XML part", async () => {
   await expect(
     extractInvoiceDetails(ofd({ "OFD.xml": " ".repeat(16 * 1024 * 1024 + 1) }))
   ).rejects.toThrow("invalid")
+})
+
+test("uses the logical invoice attachment name when its filename differs", async () => {
+  await expect(
+    extractInvoiceDetails(
+      ofd({
+        ...attachmentParts,
+        "Doc_0/Attachs/Attachments.xml":
+          '<Attachments><Attachment Name="original_invoice" Format="XML"><FileLoc>different.xml</FileLoc></Attachment></Attachments>',
+        "Doc_0/Attachs/different.xml": invoice,
+      })
+    )
+  ).resolves.toMatchObject({ totalAmount: "-135.74" })
+})
+
+test("reads canonical invoice fields alongside a same-name foreign field", async () => {
+  const shadow = invoice.replace(
+    "<fp:TaxInclusiveTotalAmount>",
+    '<other:TaxInclusiveTotalAmount xmlns:other="urn:foreign">999.00</other:TaxInclusiveTotalAmount><fp:TaxInclusiveTotalAmount>'
+  )
+  await expect(
+    extractInvoiceDetails(ofd({ ...attachmentParts, [invoicePart]: shadow }))
+  ).resolves.toMatchObject({
+    totalAmount: "-135.74",
+  })
+})
+
+const ambiguousParts: Record<string, string>[] = [
+  {
+    ...attachmentParts,
+    [invoicePart]: invoice.replace(
+      "<fp:TaxInclusiveTotalAmount>",
+      "<fp:TaxInclusiveTotalAmount>999.00</fp:TaxInclusiveTotalAmount><fp:TaxInclusiveTotalAmount>"
+    ),
+  },
+  {
+    ...attachmentParts,
+    "Doc_0/Attachs/Attachments.xml": attachmentList.replace(
+      "</Attachments>",
+      "<Attachment><FileLoc>original_invoice.xml</FileLoc></Attachment></Attachments>"
+    ),
+  },
+  {
+    ...tagParts,
+    "Doc_0/Tags/CustomTags.xml": tagList.replace(
+      "</CustomTags>",
+      '<CustomTag TypeID="root"><FileLoc>unused.xml</FileLoc></CustomTag></CustomTags>'
+    ),
+  },
+  {
+    ...tagParts,
+    "Doc_0/Document.xml": tagDocument.replace(
+      "</Pages>",
+      '<Page ID="9" BaseLoc="Other.xml"/></Pages>'
+    ),
+  },
+  {
+    ...tagParts,
+    "Doc_0/Pages/content.xml": tagParts["Doc_0/Pages/content.xml"].replace(
+      "</Page>",
+      object(7, "999.00") + "</Page>"
+    ),
+  },
+]
+
+test.each(ambiguousParts)(
+  "rejects conflicting structured fields or references",
+  async (parts) => {
+    await expect(extractInvoiceDetails(ofd(parts))).rejects.toThrow("invalid")
+  }
+)
+
+test("rejects ambiguous package entries", async () => {
+  const data = zipSync({
+    "OFD.xml": strToU8(root),
+    "AFD.xml": strToU8(root),
+  })
+  // Rename the equal-length second path in the local and central ZIP headers.
+  for (let index = 0; index < data.length - 7; index++) {
+    if (
+      data[index] === 65 &&
+      new TextDecoder().decode(data.subarray(index, index + 7)) === "AFD.xml"
+    )
+      data[index] = 79
+  }
+  await expect(
+    extractInvoiceDetails(new File([data], "duplicate.ofd"))
+  ).rejects.toThrow("invalid")
+})
+
+const unusableParts: Record<string, string>[] = [
+  {
+    ...tagParts,
+    "Doc_0/Pages/content.xml": tagParts["Doc_0/Pages/content.xml"].replace(
+      "0234567890",
+      "Invoice "
+    ),
+  },
+  {
+    ...tagParts,
+    "Doc_0/Pages/content.xml": tagParts["Doc_0/Pages/content.xml"].replace(
+      "-135.70",
+      "TOTAL DUE"
+    ),
+  },
+  {
+    ...tagParts,
+    [tagPath]: tagData.replace(ref(2), "<ObjectRef>2</ObjectRef>"),
+  },
+  { ...tagParts, [tagPath]: tagData.replace(ref(2), ref(2, 11)) },
+  { ...attachmentParts, [invoicePart]: "<eInvoice/>" },
+  {
+    ...attachmentParts,
+    "Doc_0/Attachs/Attachments.xml":
+      '<Attachments><Attachment Name="preview"><FileLoc>unrelated.xml</FileLoc></Attachment></Attachments>',
+  },
+  {
+    ...attachmentParts,
+    [invoicePart]:
+      '<eInvoice xmlns:f="urn:foreign"><f:InvoiceNo>00001234</f:InvoiceNo></eInvoice>',
+  },
+]
+
+test.each(unusableParts)(
+  "reports unsupported for missing or nonnumeric required data",
+  async (parts) => {
+    await expect(extractInvoiceDetails(ofd(parts))).rejects.toThrow(
+      "unsupported"
+    )
+  }
+)
+
+test("ignores duplicate text objects that do not supply any invoice field", async () => {
+  const page = tagParts["Doc_0/Pages/content.xml"].replace(
+    "</Page>",
+    object(30, "first") + object(30, "second") + "</Page>"
+  )
+  await expect(
+    extractInvoiceDetails(ofd({ ...tagParts, "Doc_0/Pages/content.xml": page }))
+  ).resolves.toMatchObject({
+    totalAmount: "¥-135.70",
+  })
 })

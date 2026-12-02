@@ -21,24 +21,24 @@ export default function Client({ messages: m }: { messages: typeof English }) {
   async function select(file: File) {
     const current = ++selection.current
     setState({ file, kind: "reading" })
+    let result: State
     try {
       const { extractInvoiceDetails } = await import("./core/extract")
       const details = await extractInvoiceDetails(file)
-      if (current === selection.current)
-        setState({ file, kind: "ready", details })
+      result = { file, kind: "ready", details }
     } catch (error) {
-      if (current === selection.current) {
-        const kind =
-          error instanceof Error && error.message === "unsupported"
-            ? "unsupported"
-            : "invalid"
-        setState({ file, kind })
-      }
+      const kind =
+        error instanceof Error && error.message === "unsupported"
+          ? "unsupported"
+          : "invalid"
+      result = { file, kind }
     }
+    if (current === selection.current) setState(result)
   }
 
-  const details = state?.kind === "ready" ? state.details : undefined
-  const rows = Object.entries(details ?? {}).map(([key, value]) => ({
+  const reading = state?.kind === "reading"
+  const ready = state?.kind === "ready" ? state : undefined
+  const rows = Object.entries(ready?.details ?? {}).map(([key, value]) => ({
     key,
     label: m[key as keyof InvoiceDetails],
     value,
@@ -62,25 +62,25 @@ export default function Client({ messages: m }: { messages: typeof English }) {
       <div
         role="status"
         className={
-          state?.kind === "reading"
+          reading
             ? "flex items-center gap-2 text-sm text-muted-foreground"
             : "sr-only"
         }
       >
-        {state?.kind === "reading" && (
+        {reading && (
           <>
             <Spinner aria-hidden="true" />
             {m.reading}
           </>
         )}
-        {details && m.results}
+        {ready && m.results}
       </div>
       {(state?.kind === "invalid" || state?.kind === "unsupported") && (
         <Alert variant="destructive">
           <AlertDescription>{m[state.kind]}</AlertDescription>
         </Alert>
       )}
-      {details && state?.kind === "ready" && (
+      {ready && (
         <section
           aria-labelledby="ofd-invoice-results"
           className="min-w-0 space-y-3"
@@ -92,7 +92,10 @@ export default function Client({ messages: m }: { messages: typeof English }) {
             <div className="flex flex-wrap gap-2">
               <ToolCopyButton
                 value={rows
-                  .map(({ label, value }) => `${label}\t${value}`)
+                  .map(
+                    ({ label, value }) =>
+                      `${label}: ${value.replace(/[\t\r\n]+/g, " ")}`
+                  )
                   .join("\n")}
                 copyLabel={m.copyDetails}
                 copiedLabel={m.copied}
@@ -105,10 +108,10 @@ export default function Client({ messages: m }: { messages: typeof English }) {
                 className="min-h-11"
                 onClick={() =>
                   downloadBlob(
-                    new Blob([JSON.stringify(details, null, 2) + "\n"], {
+                    new Blob([JSON.stringify(ready.details, null, 2) + "\n"], {
                       type: "application/json",
                     }),
-                    state.file.name.replace(/\.ofd$/i, "") + ".json"
+                    ready.file.name.replace(/\.ofd$/i, "") + ".json"
                   )
                 }
               >
@@ -126,13 +129,16 @@ export default function Client({ messages: m }: { messages: typeof English }) {
                 <dt className="text-sm font-medium text-muted-foreground">
                   {label}
                 </dt>
-                <dd
-                  dir={
-                    key === "buyerName" || key === "sellerName" ? "auto" : "ltr"
-                  }
-                  className="text-start text-sm wrap-anywhere"
-                >
-                  {value}
+                <dd className="text-start text-sm wrap-anywhere">
+                  <bdi
+                    dir={
+                      key === "buyerName" || key === "sellerName"
+                        ? "auto"
+                        : "ltr"
+                    }
+                  >
+                    {value}
+                  </bdi>
                 </dd>
               </div>
             ))}

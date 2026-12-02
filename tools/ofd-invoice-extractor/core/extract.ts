@@ -23,6 +23,8 @@ export type InvoiceDetails = Partial<Record<keyof typeof fields, string>>
 type Part = { path: string; root: Element }
 type ReadPart = (path: string, source?: string) => Promise<Part>
 const archiveOrigin = "https://ofd-package.invalid"
+const invoiceNamespace =
+  /^http:\/\/www\.edrm\.org\.cn\/schema\/e-invoice\/(?:2016|2019)$/
 
 class InvoiceReadError extends Error {
   constructor(readonly kind: "invalid" | "unsupported") {
@@ -30,18 +32,32 @@ class InvoiceReadError extends Error {
   }
 }
 
-const children = (parent: Element | undefined, name: string) =>
-  Array.from(parent?.children ?? []).filter((node) => node.localName === name)
+const children = (
+  parent: Element | undefined,
+  name: string,
+  namespace = parent?.namespaceURI
+) =>
+  Array.from(parent?.children ?? []).filter(
+    (node) => node.localName === name && node.namespaceURI === namespace
+  )
 
-const child = (parent: Element | undefined, name: string) =>
-  children(parent, name)[0]
+function single<T>(items: T[]) {
+  if (items.length > 1) throw new InvoiceReadError("invalid")
+  return items[0]
+}
+
+const child = (
+  parent: Element | undefined,
+  name: string,
+  namespace = parent?.namespaceURI
+) => single(children(parent, name, namespace))
 
 const text = (element?: Element) => element?.textContent?.trim() ?? ""
 
-function fieldNodes(root: Element) {
+function fieldNodes(root: Element, namespace = root.namespaceURI) {
   return Object.entries(fields).map(([key, path]) => {
     let node: Element | undefined = root
-    for (const name of path) node = child(node, name)
+    for (const name of path) node = child(node, name, namespace)
     return [key, node] as const
   })
 }
@@ -50,9 +66,20 @@ function readDetails(nodes: ReturnType<typeof fieldNodes>, value: typeof text) {
   const details: InvoiceDetails = Object.fromEntries(
     nodes.map(([key, node]) => [key, value(node)]).filter(([, value]) => value)
   )
-  return details.invoiceNumber && details.issueDate && details.totalAmount
+  return details.invoiceNumber &&
+    /^(?:[0-9]{8}|[0-9]{20})$/.test(details.invoiceNumber) &&
+    details.issueDate &&
+    details.totalAmount &&
+    isAmount(details.totalAmount)
     ? details
     : undefined
+}
+
+function isAmount(value: string) {
+  const plain = value.replace(/\s/g, "").replace(/^([+-]?)[¥￥]/, "$1")
+  return /^[+-]?(?:[0-9]+|[0-9]{1,3}(?:[,，][0-9]{3})+)(?:\.[0-9]+)?$/.test(
+    plain
+  )
 }
 
 function packagePath(location: string, source: string) {
@@ -95,14 +122,30 @@ async function attachmentDetails(read: ReadPart, document: Part) {
   if (!location) return
 
   const list = await read(location, document.path)
-  for (const entry of children(list.root, "Attachment")) {
-    const path = text(child(entry, "FileLoc"))
-    if (!/(?:^|\/)original_invoice\.xml$/i.test(path)) continue
-    const { root } = await read(path, list.path)
-    if (root.localName === "eInvoice")
-      return readDetails(fieldNodes(root), text)
-  }
-  return undefined
+  const path = single(
+    children(list.root, "Attachment").flatMap((entry) => {
+      const path = text(child(entry, "FileLoc"))
+      const declared =
+        entry.getAttribute("Name") === "original_invoice" &&
+        entry.getAttribute("Format")?.toLowerCase() === "xml"
+      return declared || /(?:^|\/)original_invoice\.xml$/i.test(path)
+        ? [path]
+        : []
+    })
+  )
+  if (!path) return
+  const { root } = await read(path, list.path)
+  if (root.localName !== "eInvoice") return
+  // Older producers leave eInvoice unqualified and namespace its fields.
+  const number = single(
+    Array.from(root.children).filter(
+      (node) =>
+        node.localName === "InvoiceNo" &&
+        (node.namespaceURI === null || invoiceNamespace.test(node.namespaceURI))
+    )
+  )
+  if (!number) return
+  return readDetails(fieldNodes(root, number.namespaceURI), text)
 }
 
 async function tagDetails(read: ReadPart, document: Part) {
@@ -110,8 +153,10 @@ async function tagDetails(read: ReadPart, document: Part) {
   if (!location) return
 
   const list = await read(location, document.path)
-  const entry = children(list.root, "CustomTag").find(
-    (node) => node.getAttribute("TypeID") === "root"
+  const entry = single(
+    children(list.root, "CustomTag").filter(
+      (node) => node.getAttribute("TypeID") === "root"
+    )
   )
   const tagPath = text(child(entry, "FileLoc"))
   if (!tagPath) return
@@ -119,15 +164,17 @@ async function tagDetails(read: ReadPart, document: Part) {
   if (root.localName !== "root") return
 
   const nodes = fieldNodes(root)
-  const pageIds = new Set(
-    nodes.flatMap(([, node]) =>
-      children(node, "ObjectRef").map((ref) => ref.getAttribute("PageRef"))
-    )
-  )
+  const refs = nodes.flatMap(([, node]) => children(node, "ObjectRef"))
+  const pageIds = new Set(refs.map((ref) => ref.getAttribute("PageRef")))
+  const keys = new Set(refs.map(referenceKey))
+  const pages = children(child(document.root, "Pages"), "Page")
   const values = new Map<string, string>()
-  for (const page of children(child(document.root, "Pages"), "Page")) {
-    const pageId = page.getAttribute("ID")
-    if (!pageIds.has(pageId)) continue
+  for (const pageId of pageIds) {
+    if (!pageId) continue
+    const page = single(
+      pages.filter((node) => node.getAttribute("ID") === pageId)
+    )
+    if (!page) continue
     const { root } = await read(
       page.getAttribute("BaseLoc") ?? "",
       document.path
@@ -136,21 +183,26 @@ async function tagDetails(read: ReadPart, document: Part) {
       root.namespaceURI,
       "TextObject"
     )) {
+      const key = `${pageId}:${object.getAttribute("ID")}`
+      if (!keys.has(key)) continue
+      if (values.has(key)) throw new InvoiceReadError("invalid")
       const value = children(object, "TextCode")
         .map((node) => node.textContent)
         .join("")
-      values.set(`${pageId}:${object.getAttribute("ID")}`, value)
+      values.set(key, value)
     }
   }
 
   return readDetails(nodes, (node) => {
     const parts = children(node, "ObjectRef").map((ref) =>
-      values.get(`${ref.getAttribute("PageRef")}:${text(ref)}`)
+      values.get(referenceKey(ref))
     )
-    return parts.every((part) => part !== undefined)
-      ? parts.join("").trim()
-      : ""
+    return parts.every((part) => part) ? parts.join("").trim() : ""
   })
+}
+
+function referenceKey(ref: Element) {
+  return `${ref.getAttribute("PageRef")}:${text(ref)}`
 }
 
 export async function extractInvoiceDetails(
@@ -158,11 +210,11 @@ export async function extractInvoiceDetails(
 ): Promise<InvoiceDetails> {
   const reader = new ZipReader(new BlobReader(file), { useWebWorkers: false })
   try {
-    const entries = new Map(
-      (await reader.getEntries())
-        .filter((entry): entry is FileEntry => !entry.directory)
-        .map((entry) => [entry.filename, entry])
-    )
+    const entries = new Map<string, FileEntry | null>()
+    for (const entry of await reader.getEntries()) {
+      if (entry.directory) continue
+      entries.set(entry.filename, entries.has(entry.filename) ? null : entry)
+    }
     const read: ReadPart = async (location, source = "") => {
       const path = packagePath(location, source)
       const entry = entries.get(path)
