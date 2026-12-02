@@ -146,7 +146,7 @@ export default function ExposureTrianglePractice({
             {exercise.goal}
           </p>
         </div>
-        <div className="grid grid-cols-2 gap-2.5 border-t pt-4 min-[375px]:grid-cols-3 lg:grid-cols-1">
+        <div className="grid grid-cols-2 gap-2.5 border-t pt-4 min-[440px]:grid-cols-3 lg:grid-cols-1">
           {controls.map(({ key, options, label }) => (
             <Setting
               key={key}
