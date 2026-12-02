@@ -14,6 +14,10 @@ const officeRelationships = new Set([
   "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
   "http://purl.oclc.org/ooxml/officeDocument/relationships",
 ])
+const drawingMl = new Set([
+  "http://schemas.openxmlformats.org/drawingml/2006/main",
+  "http://purl.oclc.org/ooxml/drawingml/main",
+])
 const relationshipsNs =
   "http://schemas.openxmlformats.org/package/2006/relationships"
 const contentTypesNs =
@@ -140,21 +144,27 @@ function inspectDocx(
   if (!isDocument) throw new Error("invalid")
 
   const owners = unzipSync(bytes, {
-    filter: ({ name }) => imageRelationships.has(name),
+    filter: ({ name }) => name === main || imageRelationships.has(name),
   })
   const images = new Set<string>()
   for (const [owner, xml] of Object.entries(owners)) {
-    const relations = imageRelationships.get(owner)!
+    const relations = imageRelationships.get(owner)
     readXml(xml, (tag) => {
+      const isDrawingImage = tag.local === "blip" && drawingMl.has(tag.uri)
       const attributes = Object.values(tag.attributes).filter(({ uri }) =>
         officeRelationships.has(uri)
       )
-      const embedded = attributes.some(({ local }) => local === "embed")
+      const embedId = attributes.find(({ local }) => local === "embed")?.value
+      const embedded = embedId ? relations?.get(embedId) : undefined
       for (const { local, value } of attributes) {
         // Word can save both an embedded copy and a link for the same image.
-        if (embedded && local === "link") continue
-        const image = relations.get(value)
-        if (!image) continue
+        if (embedded?.target && !embedded.external && local === "link") continue
+        const image = relations?.get(value)
+        if (!image) {
+          if (isDrawingImage && (local === "embed" || local === "link"))
+            throw new Error("unsupported")
+          continue
+        }
         if (!image.target || image.external) throw new Error("unsupported")
         images.add(resolvePart(image.target, owner))
       }

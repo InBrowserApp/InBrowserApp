@@ -86,6 +86,7 @@ test("uses a valid embedded copy and ignores an unused external image link", () 
   for (const [attribute, valid] of [
     ['r:embed="rId2" r:link="rId3"', true],
     ['r:link="rId3"', false],
+    ['r:embed="rId88" r:link="rId3"', false],
   ] as const) {
     const source = makeZip({
       ...available,
@@ -95,6 +96,16 @@ test("uses a valid embedded copy and ignores an unused external image link", () 
     else
       expect(() => inspectWriterPackage(source, "docx")).toThrow("unsupported")
   }
+})
+
+test("refuses a missing embedded image relationship in the main document", () => {
+  const members = {
+    ...wordDoc,
+    "content/_rels/main.xml.rels": `<Relationships xmlns="${relsNs}"/>`,
+  }
+  expect(() => inspectWriterPackage(makeZip(members), "docx")).toThrow(
+    "unsupported"
+  )
 })
 
 test("allows an empty optional ODT member and checks a referenced PNG", () => {
