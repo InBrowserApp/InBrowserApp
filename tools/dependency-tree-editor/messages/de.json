@@ -1,0 +1,31 @@
+{
+  "tokens": "Token des Satzes",
+  "tokenHelp": "Trenne Token und Satzzeichen durch Leerzeichen.",
+  "useTokens": "Token übernehmen",
+  "example": "Beispiel laden",
+  "import": "CoNLL-U importieren",
+  "conllu": "Satz im CoNLL-U-Format",
+  "importHelp": "Füge einen einzelnen Satz im CoNLL-U-Format mit tabulatorgetrennten Spalten ein.",
+  "load": "Satz laden",
+  "token": "Token",
+  "head": "Kopf",
+  "relation": "Relation",
+  "chooseHead": "Kopf auswählen",
+  "root": "Wurzel",
+  "relationPlaceholder": "z. B. nsubj",
+  "headFor": "Kopf für {token}",
+  "relationFor": "Relation für {token}",
+  "diagram": "Dependenzbaum",
+  "svg": "SVG herunterladen",
+  "export": "CoNLL-U herunterladen",
+  "emptyDiagram": "Wähle einen Kopf, um die Relation im Baum darzustellen.",
+  "errors": {
+    "empty": "Gib mindestens ein Token ein.",
+    "badFormat": "Prüfe, ob jede CoNLL-U-Zeile zehn tabulatorgetrennte Felder und eine gültige ID enthält.",
+    "multiple": "Lade jeweils nur einen Satz im CoNLL-U-Format.",
+    "head": "Wähle ein anderes Token aus dem Satz als Kopf.",
+    "root": "Wähle genau eine Wurzel und verwende für dieses Token die Relation „root“.",
+    "cycle": "Eine Kette von Köpfen führt zu einem bereits besuchten Token zurück. Ändere einen Kopf, um den Zyklus aufzulösen.",
+    "incomplete": "Wähle für jedes Token einen Kopf und gib eine Relation ein."
+  }
+}

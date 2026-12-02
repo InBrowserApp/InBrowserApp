@@ -1,0 +1,31 @@
+{
+  "tokens": "Tokens de la oración",
+  "tokenHelp": "Separa los tokens y los signos de puntuación con espacios.",
+  "useTokens": "Usar tokens",
+  "example": "Cargar ejemplo",
+  "import": "Importar CoNLL-U",
+  "conllu": "Oración en CoNLL-U",
+  "importHelp": "Pega una sola oración en formato CoNLL-U, con columnas separadas por tabulaciones.",
+  "load": "Cargar oración",
+  "token": "Token",
+  "head": "Núcleo",
+  "relation": "Relación",
+  "chooseHead": "Elegir núcleo",
+  "root": "Raíz",
+  "relationPlaceholder": "p. ej., nsubj",
+  "headFor": "Núcleo de {token}",
+  "relationFor": "Relación de {token}",
+  "diagram": "Árbol de dependencias",
+  "svg": "Descargar SVG",
+  "export": "Descargar CoNLL-U",
+  "emptyDiagram": "Elige un núcleo para dibujar la relación en el árbol.",
+  "errors": {
+    "empty": "Introduce al menos un token.",
+    "badFormat": "Comprueba que cada fila del CoNLL-U tenga diez campos separados por tabulaciones y un ID válido.",
+    "multiple": "Carga una sola oración en CoNLL-U cada vez.",
+    "head": "Elige otro token de la oración como núcleo.",
+    "root": "Elige una sola raíz y asigna la relación «root» a ese token.",
+    "cycle": "Una cadena de núcleos vuelve a un token anterior. Cambia un núcleo para romper el ciclo.",
+    "incomplete": "Elige un núcleo e indica la relación de cada token."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "tokens": "句子词元",
+  "tokenHelp": "用空格分隔词元和标点。",
+  "useTokens": "使用词元",
+  "example": "加载示例",
+  "import": "导入 CoNLL-U",
+  "conllu": "CoNLL-U 句子",
+  "importHelp": "粘贴一个 CoNLL-U 句子，列之间使用制表符分隔。",
+  "load": "加载句子",
+  "token": "词元",
+  "head": "中心词",
+  "relation": "依存关系",
+  "chooseHead": "选择中心词",
+  "root": "根节点",
+  "relationPlaceholder": "例如 nsubj",
+  "headFor": "{token} 的中心词",
+  "relationFor": "{token} 的依存关系",
+  "diagram": "依存句法树",
+  "svg": "下载 SVG",
+  "export": "下载 CoNLL-U",
+  "emptyDiagram": "选择中心词后，即可在树中绘制依存关系。",
+  "errors": {
+    "empty": "请输入至少一个词元。",
+    "badFormat": "请检查每一行 CoNLL-U 是否包含十个以制表符分隔的字段以及有效的 ID。",
+    "multiple": "每次只能加载一个 CoNLL-U 句子。",
+    "head": "请选择除当前词元外的已有词元作为中心词。",
+    "root": "请选择一个根节点，并为该词元使用 root 关系。",
+    "cycle": "中心词链形成了循环，请修改一个中心词以打破循环。",
+    "incomplete": "请为每个词元选择中心词并输入依存关系。"
+  }
+}

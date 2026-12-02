@@ -1,0 +1,31 @@
+{
+  "tokens": "Token della frase",
+  "tokenHelp": "Separa con spazi i token e i segni di punteggiatura.",
+  "useTokens": "Usa i token",
+  "example": "Carica un esempio",
+  "import": "Importa CoNLL-U",
+  "conllu": "Frase in formato CoNLL-U",
+  "importHelp": "Incolla una sola frase in formato CoNLL-U con colonne separate da tabulazioni.",
+  "load": "Carica la frase",
+  "token": "Token",
+  "head": "Testa",
+  "relation": "Relazione",
+  "chooseHead": "Scegli la testa",
+  "root": "Radice",
+  "relationPlaceholder": "ad es. nsubj",
+  "headFor": "Testa di {token}",
+  "relationFor": "Relazione di {token}",
+  "diagram": "Albero di dipendenze",
+  "svg": "Scarica SVG",
+  "export": "Scarica CoNLL-U",
+  "emptyDiagram": "Scegli una testa per rappresentare la relazione nell’albero.",
+  "errors": {
+    "empty": "Inserisci almeno un token.",
+    "badFormat": "Verifica che ogni riga del CoNLL-U contenga dieci campi separati da tabulazioni e un ID valido.",
+    "multiple": "Carica una sola frase in formato CoNLL-U alla volta.",
+    "head": "Scegli un altro token della frase come testa.",
+    "root": "Scegli una sola radice e assegna la relazione «root» a quel token.",
+    "cycle": "Una catena di teste torna a un token già incontrato. Cambia una testa per interrompere il ciclo.",
+    "incomplete": "Scegli una testa e inserisci una relazione per ogni token."
+  }
+}

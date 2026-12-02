@@ -14078,6 +14078,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dependency-tree-editor",
+    language: "ar",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "de",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "en",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "es",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "fr",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "he",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "hi",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "id",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "it",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ja",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ko",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ms",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "nl",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "no",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "pl",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "pt",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ru",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "sv",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "th",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "tr",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "vi",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "device-information",
     language: "ar",
   },

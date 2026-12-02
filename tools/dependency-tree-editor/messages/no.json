@@ -1,0 +1,31 @@
+{
+  "tokens": "Token i setningen",
+  "tokenHelp": "Bruk mellomrom mellom tokenene, også rundt skilletegn.",
+  "useTokens": "Bruk tokenene",
+  "example": "Last inn eksempel",
+  "import": "Importer CoNLL-U",
+  "conllu": "Setning i CoNLL-U-format",
+  "importHelp": "Lim inn én setning i CoNLL-U-format med tabulatordelte kolonner.",
+  "load": "Last inn setning",
+  "token": "Token",
+  "head": "Hode",
+  "relation": "Relasjon",
+  "chooseHead": "Velg hode",
+  "root": "Rot",
+  "relationPlaceholder": "f.eks. nsubj",
+  "headFor": "Hode for {token}",
+  "relationFor": "Relasjon for {token}",
+  "diagram": "Dependenstre",
+  "svg": "Last ned SVG",
+  "export": "Last ned CoNLL-U",
+  "emptyDiagram": "Velg et hode for å vise relasjonen i treet.",
+  "errors": {
+    "empty": "Skriv inn minst ett token.",
+    "badFormat": "Kontroller at hver CoNLL-U-rad har ti tabulatordelte felt og en gyldig ID.",
+    "multiple": "Last inn én setning i CoNLL-U-format om gangen.",
+    "head": "Velg et annet eksisterende token som hode.",
+    "root": "Velg én rot og bruk relasjonen root for dette tokenet.",
+    "cycle": "En kjede av hoder går tilbake til et tidligere token. Endre et hode for å bryte løkken.",
+    "incomplete": "Velg hode og oppgi en relasjon for hvert token."
+  }
+}

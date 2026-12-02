@@ -1,0 +1,31 @@
+{
+  "tokens": "Tümce birimleri",
+  "tokenHelp": "Birimleri ve noktalama işaretlerini boşluklarla ayırın.",
+  "useTokens": "Birimleri kullan",
+  "example": "Örnek yükle",
+  "import": "CoNLL-U içe aktar",
+  "conllu": "CoNLL-U tümcesi",
+  "importHelp": "Sütunları sekmeyle ayrılmış bir CoNLL-U tümcesi yapıştırın.",
+  "load": "Tümceyi yükle",
+  "token": "Birim",
+  "head": "Baş öge",
+  "relation": "İlişki",
+  "chooseHead": "Baş öge seçin",
+  "root": "Kök",
+  "relationPlaceholder": "ör. nsubj",
+  "headFor": "{token} biriminin baş ögesi",
+  "relationFor": "{token} biriminin ilişkisi",
+  "diagram": "Bağımlılık ağacı",
+  "svg": "SVG indir",
+  "export": "CoNLL-U indir",
+  "emptyDiagram": "Bağımlılık ilişkisini ağaçta görmek için bir baş öge seçin.",
+  "errors": {
+    "empty": "En az bir birim girin.",
+    "badFormat": "Her CoNLL-U satırında sekmeyle ayrılmış on alan ve geçerli bir kimlik bulunduğunu kontrol edin.",
+    "multiple": "Her seferinde bir CoNLL-U tümcesi yükleyin.",
+    "head": "Bu birimin baş ögesi olarak listedeki başka bir birimi seçin.",
+    "root": "Tek bir kök seçin ve o birimin ilişkisi olarak root kullanın.",
+    "cycle": "Baş öge zinciri daha önceki bir birime dönüyor. Döngüyü kırmak için bir baş ögeyi değiştirin.",
+    "incomplete": "Her birim için bir baş öge seçip ilişki girin."
+  }
+}

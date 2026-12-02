@@ -20087,6 +20087,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["monitor-gradient-test", "refresh-rate-test"],
   },
   {
+    slug: "dependency-tree-editor",
+    category: "diagram",
+    icon: "network",
+    tags: [
+      "dependency tree",
+      "dependency grammar",
+      "ConLL-U",
+      "universal dependencies",
+      "dependency graph",
+      "syntactic annotation",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر أشجار الاعتماد النحوي",
+        description:
+          "ارسم شجرة الاعتماد النحوي لجملة وعدّلها. عيّن لكل وحدة رأسًا وعلاقة اعتماد، وعاين الأسهم المسمّاة، وصدّر النتيجة بصيغة SVG أو CoNLL-U.",
+      },
+      de: {
+        name: "Dependenzbaum-Editor",
+        description:
+          "Zeichne und bearbeite den Dependenzbaum eines Satzes. Weise jedem Token einen Kopf und eine Relation zu, prüfe die beschrifteten Bögen und exportiere den Baum als SVG oder CoNLL-U.",
+      },
+      en: {
+        name: "Dependency Tree Editor",
+        description:
+          "Draw and edit a dependency tree for a sentence. Assign each token a head and relation, preview labeled arcs, and export SVG or CoNLL-U.",
+      },
+      es: {
+        name: "Editor de árboles de dependencias",
+        description:
+          "Dibuja y edita el árbol de dependencias de una oración. Asigna un núcleo y una relación a cada token, visualiza los arcos etiquetados y exporta en SVG o CoNLL-U.",
+      },
+      fr: {
+        name: "Éditeur d’arbres de dépendances",
+        description:
+          "Dessinez et modifiez l’arbre de dépendances d’une phrase. Associez un gouverneur et une relation à chaque unité, visualisez les arcs étiquetés et exportez en SVG ou CoNLL-U.",
+      },
+      he: {
+        name: "עורך עצי תלות",
+        description:
+          "צרו וערכו עץ תלות תחבירי למשפט. שייכו לכל יחידה ראש ויחס תלות, הציגו את הקשתות עם התוויות שלהן וייצאו בפורמט SVG או CoNLL-U.",
+      },
+      hi: {
+        name: "निर्भरता वृक्ष संपादक",
+        description:
+          "वाक्य का निर्भरता वृक्ष (डिपेंडेंसी ट्री) बनाएँ और संपादित करें। हर टोकन का प्रधान टोकन और संबंध तय करें, लेबल वाले तीर देखें और SVG या CoNLL-U में निर्यात करें।",
+      },
+      id: {
+        name: "Editor Pohon Dependensi",
+        description:
+          "Gambar dan edit pohon dependensi sebuah kalimat. Tentukan token induk dan relasi setiap token, lihat pratinjau panah berlabel, lalu ekspor ke SVG atau CoNLL-U.",
+      },
+      it: {
+        name: "Editor di alberi di dipendenze",
+        description:
+          "Disegna e modifica l’albero di dipendenze di una frase. Assegna una testa e una relazione a ogni token, visualizza gli archi etichettati ed esporta in SVG o CoNLL-U.",
+      },
+      ja: {
+        name: "依存構文木エディター",
+        description:
+          "文の依存構文木を描いて編集します。各トークンの主辞と依存関係を指定し、ラベル付きの弧を確認して、SVG または CoNLL-U で出力できます。",
+      },
+      ko: {
+        name: "의존 구문 트리 편집기",
+        description:
+          "문장의 의존 구문 트리를 그리고 편집합니다. 각 토큰의 지배소와 의존 관계를 지정하고, 관계 이름이 표시된 호를 미리 본 뒤 SVG 또는 CoNLL-U로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Pohon Kebergantungan",
+        description:
+          "Lukis dan sunting pohon kebergantungan bagi sesuatu ayat. Tetapkan token induk dan hubungan bagi setiap token, pratonton anak panah berlabel dan eksport sebagai SVG atau CoNLL-U.",
+      },
+      nl: {
+        name: "Editor voor afhankelijkheidsbomen",
+        description:
+          "Teken en bewerk een syntactische afhankelijkheidsboom voor een zin. Kies voor elk token een hoofd en een relatie, bekijk de gelabelde pijlen en exporteer als SVG of CoNLL-U.",
+      },
+      no: {
+        name: "Redigeringsverktøy for dependenstrær",
+        description:
+          "Tegn og rediger et dependenstre for en setning. Velg hode og relasjon for hvert token, se de merkede pilene og eksporter som SVG eller CoNLL-U.",
+      },
+      pl: {
+        name: "Edytor drzew zależności składniowych",
+        description:
+          "Rysuj i edytuj drzewa zależności składniowych zdań. Wybierz nadrzędnik i relację dla każdego tokenu, obejrzyj opisane łuki i wyeksportuj wynik jako SVG lub CoNLL-U.",
+      },
+      pt: {
+        name: "Editor de árvores de dependências",
+        description:
+          "Desenhe e edite a árvore de dependências de uma frase. Atribua um núcleo e uma relação a cada token, veja os arcos com rótulos e exporte em SVG ou CoNLL-U.",
+      },
+      ru: {
+        name: "Редактор деревьев зависимостей",
+        description:
+          "Стройте и редактируйте деревья синтаксических зависимостей. Выбирайте главное слово и отношение для каждого токена, просматривайте подписанные стрелки и сохраняйте результат в SVG или CoNLL-U.",
+      },
+      sv: {
+        name: "Redigerare för dependensträd",
+        description:
+          "Rita och redigera ett dependensträd för en mening. Ange huvud och relation för varje token, granska de märkta bågarna och exportera som SVG eller CoNLL-U.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขแผนภูมิต้นไม้พึ่งพา",
+        description:
+          "วาดและแก้ไขแผนภูมิต้นไม้พึ่งพาของประโยค กำหนดหน่วยหลักและความสัมพันธ์ของแต่ละหน่วย ดูลูกศรพร้อมป้ายกำกับ และส่งออกเป็น SVG หรือ CoNLL-U",
+      },
+      tr: {
+        name: "Bağımlılık Ağacı Düzenleyici",
+        description:
+          "Bir tümce için bağımlılık ağacı çizin ve düzenleyin. Her birimin baş ögesini ve ilişkisini belirleyin, etiketli okları önizleyin ve SVG veya CoNLL-U olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa cây cú pháp phụ thuộc",
+        description:
+          "Vẽ và chỉnh sửa cây cú pháp phụ thuộc của câu. Chọn từ trung tâm và nhãn quan hệ cho từng đơn vị, xem các cung có nhãn và xuất ra SVG hoặc CoNLL-U.",
+      },
+      "zh-CN": {
+        name: "依存句法树编辑器",
+        description:
+          "为句子绘制和编辑依存句法树。为每个词元指定中心词和依存关系，预览带标签的弧线，并导出 SVG 或 CoNLL-U。",
+      },
+      "zh-TW": {
+        name: "依存句法樹編輯器",
+        description:
+          "為句子繪製並編輯依存句法樹。為每個詞元指定中心語與依存關係，預覽帶標籤的弧線，並匯出 SVG 或 CoNLL-U。",
+      },
+    },
+    relatedGroups: ["linguistics-diagrams"],
+    relatedTools: ["syntax-tree-generator"],
+  },
+  {
     slug: "device-information",
     category: "misc",
     icon: "wrench",
@@ -108558,6 +108690,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["display-tests"],
     relatedTools: ["monitor-gradient-test", "refresh-rate-test"],
+  },
+  "dependency-tree-editor": {
+    slug: "dependency-tree-editor",
+    category: "diagram",
+    icon: "network",
+    tags: [
+      "dependency tree",
+      "dependency grammar",
+      "ConLL-U",
+      "universal dependencies",
+      "dependency graph",
+      "syntactic annotation",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر أشجار الاعتماد النحوي",
+        description:
+          "ارسم شجرة الاعتماد النحوي لجملة وعدّلها. عيّن لكل وحدة رأسًا وعلاقة اعتماد، وعاين الأسهم المسمّاة، وصدّر النتيجة بصيغة SVG أو CoNLL-U.",
+      },
+      de: {
+        name: "Dependenzbaum-Editor",
+        description:
+          "Zeichne und bearbeite den Dependenzbaum eines Satzes. Weise jedem Token einen Kopf und eine Relation zu, prüfe die beschrifteten Bögen und exportiere den Baum als SVG oder CoNLL-U.",
+      },
+      en: {
+        name: "Dependency Tree Editor",
+        description:
+          "Draw and edit a dependency tree for a sentence. Assign each token a head and relation, preview labeled arcs, and export SVG or CoNLL-U.",
+      },
+      es: {
+        name: "Editor de árboles de dependencias",
+        description:
+          "Dibuja y edita el árbol de dependencias de una oración. Asigna un núcleo y una relación a cada token, visualiza los arcos etiquetados y exporta en SVG o CoNLL-U.",
+      },
+      fr: {
+        name: "Éditeur d’arbres de dépendances",
+        description:
+          "Dessinez et modifiez l’arbre de dépendances d’une phrase. Associez un gouverneur et une relation à chaque unité, visualisez les arcs étiquetés et exportez en SVG ou CoNLL-U.",
+      },
+      he: {
+        name: "עורך עצי תלות",
+        description:
+          "צרו וערכו עץ תלות תחבירי למשפט. שייכו לכל יחידה ראש ויחס תלות, הציגו את הקשתות עם התוויות שלהן וייצאו בפורמט SVG או CoNLL-U.",
+      },
+      hi: {
+        name: "निर्भरता वृक्ष संपादक",
+        description:
+          "वाक्य का निर्भरता वृक्ष (डिपेंडेंसी ट्री) बनाएँ और संपादित करें। हर टोकन का प्रधान टोकन और संबंध तय करें, लेबल वाले तीर देखें और SVG या CoNLL-U में निर्यात करें।",
+      },
+      id: {
+        name: "Editor Pohon Dependensi",
+        description:
+          "Gambar dan edit pohon dependensi sebuah kalimat. Tentukan token induk dan relasi setiap token, lihat pratinjau panah berlabel, lalu ekspor ke SVG atau CoNLL-U.",
+      },
+      it: {
+        name: "Editor di alberi di dipendenze",
+        description:
+          "Disegna e modifica l’albero di dipendenze di una frase. Assegna una testa e una relazione a ogni token, visualizza gli archi etichettati ed esporta in SVG o CoNLL-U.",
+      },
+      ja: {
+        name: "依存構文木エディター",
+        description:
+          "文の依存構文木を描いて編集します。各トークンの主辞と依存関係を指定し、ラベル付きの弧を確認して、SVG または CoNLL-U で出力できます。",
+      },
+      ko: {
+        name: "의존 구문 트리 편집기",
+        description:
+          "문장의 의존 구문 트리를 그리고 편집합니다. 각 토큰의 지배소와 의존 관계를 지정하고, 관계 이름이 표시된 호를 미리 본 뒤 SVG 또는 CoNLL-U로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Pohon Kebergantungan",
+        description:
+          "Lukis dan sunting pohon kebergantungan bagi sesuatu ayat. Tetapkan token induk dan hubungan bagi setiap token, pratonton anak panah berlabel dan eksport sebagai SVG atau CoNLL-U.",
+      },
+      nl: {
+        name: "Editor voor afhankelijkheidsbomen",
+        description:
+          "Teken en bewerk een syntactische afhankelijkheidsboom voor een zin. Kies voor elk token een hoofd en een relatie, bekijk de gelabelde pijlen en exporteer als SVG of CoNLL-U.",
+      },
+      no: {
+        name: "Redigeringsverktøy for dependenstrær",
+        description:
+          "Tegn og rediger et dependenstre for en setning. Velg hode og relasjon for hvert token, se de merkede pilene og eksporter som SVG eller CoNLL-U.",
+      },
+      pl: {
+        name: "Edytor drzew zależności składniowych",
+        description:
+          "Rysuj i edytuj drzewa zależności składniowych zdań. Wybierz nadrzędnik i relację dla każdego tokenu, obejrzyj opisane łuki i wyeksportuj wynik jako SVG lub CoNLL-U.",
+      },
+      pt: {
+        name: "Editor de árvores de dependências",
+        description:
+          "Desenhe e edite a árvore de dependências de uma frase. Atribua um núcleo e uma relação a cada token, veja os arcos com rótulos e exporte em SVG ou CoNLL-U.",
+      },
+      ru: {
+        name: "Редактор деревьев зависимостей",
+        description:
+          "Стройте и редактируйте деревья синтаксических зависимостей. Выбирайте главное слово и отношение для каждого токена, просматривайте подписанные стрелки и сохраняйте результат в SVG или CoNLL-U.",
+      },
+      sv: {
+        name: "Redigerare för dependensträd",
+        description:
+          "Rita och redigera ett dependensträd för en mening. Ange huvud och relation för varje token, granska de märkta bågarna och exportera som SVG eller CoNLL-U.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขแผนภูมิต้นไม้พึ่งพา",
+        description:
+          "วาดและแก้ไขแผนภูมิต้นไม้พึ่งพาของประโยค กำหนดหน่วยหลักและความสัมพันธ์ของแต่ละหน่วย ดูลูกศรพร้อมป้ายกำกับ และส่งออกเป็น SVG หรือ CoNLL-U",
+      },
+      tr: {
+        name: "Bağımlılık Ağacı Düzenleyici",
+        description:
+          "Bir tümce için bağımlılık ağacı çizin ve düzenleyin. Her birimin baş ögesini ve ilişkisini belirleyin, etiketli okları önizleyin ve SVG veya CoNLL-U olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa cây cú pháp phụ thuộc",
+        description:
+          "Vẽ và chỉnh sửa cây cú pháp phụ thuộc của câu. Chọn từ trung tâm và nhãn quan hệ cho từng đơn vị, xem các cung có nhãn và xuất ra SVG hoặc CoNLL-U.",
+      },
+      "zh-CN": {
+        name: "依存句法树编辑器",
+        description:
+          "为句子绘制和编辑依存句法树。为每个词元指定中心词和依存关系，预览带标签的弧线，并导出 SVG 或 CoNLL-U。",
+      },
+      "zh-TW": {
+        name: "依存句法樹編輯器",
+        description:
+          "為句子繪製並編輯依存句法樹。為每個詞元指定中心語與依存關係，預覽帶標籤的弧線，並匯出 SVG 或 CoNLL-U。",
+      },
+    },
+    relatedGroups: ["linguistics-diagrams"],
+    relatedTools: ["syntax-tree-generator"],
   },
   "device-information": {
     slug: "device-information",

@@ -1,0 +1,31 @@
+{
+  "tokens": "Các đơn vị trong câu",
+  "tokenHelp": "Dùng dấu cách để tách các đơn vị và dấu câu.",
+  "useTokens": "Dùng các đơn vị đã nhập",
+  "example": "Dùng ví dụ",
+  "import": "Nhập CoNLL-U",
+  "conllu": "Câu ở định dạng CoNLL-U",
+  "importHelp": "Dán một câu ở định dạng CoNLL-U, với các cột được phân cách bằng ký tự tab.",
+  "load": "Nạp câu",
+  "token": "Đơn vị",
+  "head": "Từ trung tâm",
+  "relation": "Quan hệ",
+  "chooseHead": "Chọn từ trung tâm",
+  "root": "Gốc",
+  "relationPlaceholder": "chẳng hạn nsubj",
+  "headFor": "Từ trung tâm của {token}",
+  "relationFor": "Quan hệ của {token}",
+  "diagram": "Cây cú pháp phụ thuộc",
+  "svg": "Tải SVG xuống",
+  "export": "Tải CoNLL-U xuống",
+  "emptyDiagram": "Chọn từ trung tâm để vẽ cung quan hệ trên cây.",
+  "errors": {
+    "empty": "Nhập ít nhất một đơn vị.",
+    "badFormat": "Kiểm tra để mỗi dòng CoNLL-U có đủ mười trường phân cách bằng ký tự tab và ID hợp lệ.",
+    "multiple": "Mỗi lần chỉ nạp một câu CoNLL-U.",
+    "head": "Chọn một đơn vị khác đã có trong câu làm từ trung tâm của đơn vị này.",
+    "root": "Chọn một đơn vị làm gốc và gán quan hệ root cho đơn vị đó.",
+    "cycle": "Chuỗi từ trung tâm quay lại một đơn vị đã đi qua. Hãy đổi một từ trung tâm để phá vòng lặp.",
+    "incomplete": "Chọn từ trung tâm và nhập quan hệ cho từng đơn vị."
+  }
+}

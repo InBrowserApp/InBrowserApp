@@ -1,0 +1,4 @@
+{
+  "name": "Editor de árboles de dependencias",
+  "description": "Dibuja y edita el árbol de dependencias de una oración. Asigna un núcleo y una relación a cada token, visualiza los arcos etiquetados y exporta en SVG o CoNLL-U."
+}

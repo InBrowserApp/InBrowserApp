@@ -1,0 +1,31 @@
+{
+  "tokens": "Tokens in de zin",
+  "tokenHelp": "Scheid tokens en leestekens met spaties.",
+  "useTokens": "Tokens gebruiken",
+  "example": "Voorbeeld laden",
+  "import": "CoNLL-U importeren",
+  "conllu": "CoNLL-U-zin",
+  "importHelp": "Plak één CoNLL-U-zin met tabgescheiden kolommen.",
+  "load": "Zin laden",
+  "token": "Token",
+  "head": "Hoofd",
+  "relation": "Relatie",
+  "chooseHead": "Kies een hoofd",
+  "root": "Wortel",
+  "relationPlaceholder": "bijv. nsubj",
+  "headFor": "Hoofd voor {token}",
+  "relationFor": "Relatie voor {token}",
+  "diagram": "Afhankelijkheidsboom",
+  "svg": "SVG downloaden",
+  "export": "CoNLL-U downloaden",
+  "emptyDiagram": "Kies een hoofd om de relatie in de boom te tekenen.",
+  "errors": {
+    "empty": "Voer ten minste één token in.",
+    "badFormat": "Controleer of elke CoNLL-U-regel tien tabgescheiden velden en een geldige ID heeft.",
+    "multiple": "Laad één CoNLL-U-zin tegelijk.",
+    "head": "Kies een ander bestaand token als hoofd.",
+    "root": "Kies één wortel en gebruik de relatie root voor dat token.",
+    "cycle": "Een reeks hoofden komt weer bij een eerder token uit. Wijzig een hoofd om de lus te doorbreken.",
+    "incomplete": "Kies voor elk token een hoofd en voer een relatie in."
+  }
+}

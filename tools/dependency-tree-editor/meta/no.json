@@ -1,0 +1,4 @@
+{
+  "name": "Redigeringsverktøy for dependenstrær",
+  "description": "Tegn og rediger et dependenstre for en setning. Velg hode og relasjon for hvert token, se de merkede pilene og eksporter som SVG eller CoNLL-U."
+}

@@ -1,0 +1,31 @@
+{
+  "tokens": "Token i meningen",
+  "tokenHelp": "Separera alla token och skiljetecken med mellanslag.",
+  "useTokens": "Använd token",
+  "example": "Ladda exempel",
+  "import": "Importera CoNLL-U",
+  "conllu": "Mening i CoNLL-U-format",
+  "importHelp": "Klistra in en mening i CoNLL-U-format med tabbseparerade kolumner.",
+  "load": "Ladda meningen",
+  "token": "Token",
+  "head": "Huvud",
+  "relation": "Relation",
+  "chooseHead": "Välj huvud",
+  "root": "Rot",
+  "relationPlaceholder": "t.ex. nsubj",
+  "headFor": "Huvud för {token}",
+  "relationFor": "Relation för {token}",
+  "diagram": "Dependensträd",
+  "svg": "Ladda ner SVG",
+  "export": "Ladda ner CoNLL-U",
+  "emptyDiagram": "Välj ett huvud för att visa relationen i trädet.",
+  "errors": {
+    "empty": "Ange minst ett token.",
+    "badFormat": "Kontrollera att varje CoNLL-U-rad har tio tabbseparerade fält och ett giltigt ID.",
+    "multiple": "Ladda en mening i CoNLL-U-format i taget.",
+    "head": "Välj ett annat befintligt token som huvud.",
+    "root": "Välj en rot och ange relationen root för detta token.",
+    "cycle": "Kedjan av huvuden leder tillbaka till ett tidigare token. Ändra ett huvud för att bryta cykeln.",
+    "incomplete": "Välj huvud och ange en relation för varje token."
+  }
+}

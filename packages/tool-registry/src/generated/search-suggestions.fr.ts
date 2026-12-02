@@ -768,6 +768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "Éditeur d’arbres de dépendances",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "Informations sur l'appareil",
     slug: "device-information",

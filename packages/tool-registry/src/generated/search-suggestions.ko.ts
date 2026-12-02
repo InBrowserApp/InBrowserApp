@@ -768,6 +768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "의존 구문 트리 편집기",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "기기 정보",
     slug: "device-information",

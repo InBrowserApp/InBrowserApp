@@ -1,0 +1,31 @@
+{
+  "tokens": "Tokeny w zdaniu",
+  "tokenHelp": "Oddziel spacjami tokeny i znaki interpunkcyjne.",
+  "useTokens": "Użyj tokenów",
+  "example": "Wczytaj przykład",
+  "import": "Importuj CoNLL-U",
+  "conllu": "Zdanie w formacie CoNLL-U",
+  "importHelp": "Wklej jedno zdanie w formacie CoNLL-U z kolumnami oddzielonymi tabulatorami.",
+  "load": "Wczytaj zdanie",
+  "token": "Token",
+  "head": "Nadrzędnik",
+  "relation": "Relacja",
+  "chooseHead": "Wybierz nadrzędnik",
+  "root": "Korzeń",
+  "relationPlaceholder": "np. nsubj",
+  "headFor": "Nadrzędnik tokenu {token}",
+  "relationFor": "Relacja tokenu {token}",
+  "diagram": "Drzewo zależności",
+  "svg": "Pobierz SVG",
+  "export": "Pobierz CoNLL-U",
+  "emptyDiagram": "Wybierz nadrzędnik, aby pokazać relację w drzewie.",
+  "errors": {
+    "empty": "Wpisz co najmniej jeden token.",
+    "badFormat": "Sprawdź, czy każdy wiersz CoNLL-U zawiera dziesięć pól oddzielonych tabulatorami i poprawny identyfikator.",
+    "multiple": "Wczytaj tylko jedno zdanie CoNLL-U naraz.",
+    "head": "Wybierz inny istniejący token jako nadrzędnik.",
+    "root": "Wybierz jeden korzeń i przypisz temu tokenowi relację root.",
+    "cycle": "Łańcuch nadrzędników wraca do wcześniejszego tokenu. Zmień nadrzędnik, aby przerwać cykl.",
+    "incomplete": "Wybierz nadrzędnik i wpisz relację dla każdego tokenu."
+  }
+}
