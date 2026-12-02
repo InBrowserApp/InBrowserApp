@@ -127,6 +127,35 @@ test("keeps both inputs after failure and releases the previous comparison when 
   expect((mocks.compare.mock.calls[2]![1] as AbortSignal).aborted).toBe(true)
 })
 
+test("keeps one zoom setting across visual modes and page pairs", async () => {
+  const { container } = render(<ComparePdf messages={messages} />)
+  selectFiles(container)
+  click(messages.compare)
+  await screen.findByRole("img", { name: "Revised page 2" })
+  click(messages.next)
+  await screen.findByRole("img", { name: "Original page 2" })
+  click(messages.zoomIn)
+  expect(screen.getByRole("region", { name: "Original page 2" }).tabIndex).toBe(
+    0
+  )
+  expect(screen.getByRole("region", { name: "Revised page 3" }).tabIndex).toBe(
+    0
+  )
+
+  tab(messages.highlights)
+  expect(
+    screen.getByRole("region", { name: messages.highlights }).tabIndex
+  ).toBe(0)
+  tab(messages.textChanges)
+  expect(screen.queryByRole("button", { name: messages.zoomOut })).toBeNull()
+  tab(messages.sideBySide)
+
+  click(messages.previous)
+  await screen.findByRole("region", { name: "Revised page 2" })
+  click(messages.zoomOut)
+  expect(screen.getByRole("img", { name: "Revised page 2" })).toBeTruthy()
+})
+
 test("shows progress, cancels comparison, and ignores late results", async () => {
   const { container } = render(<ComparePdf messages={messages} />)
   selectFiles(container)

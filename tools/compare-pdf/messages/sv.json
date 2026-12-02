@@ -23,6 +23,8 @@
   "sideBySide": "Sida vid sida",
   "highlights": "Markera skillnader",
   "textChanges": "Textändringar",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut",
   "originalPage": "Original · sida {page}",
   "revisedPage": "Reviderad version · sida {page}",
   "noPage": "Ingen sida i den här versionen",

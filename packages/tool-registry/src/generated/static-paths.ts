@@ -10950,6 +10950,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "compare-word-documents",
+    language: "ar",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "de",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "en",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "es",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "fr",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "he",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "hi",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "id",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "it",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "ja",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "ko",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "ms",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "nl",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "no",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "pl",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "pt",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "ru",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "sv",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "th",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "tr",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "vi",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "zh-CN",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "zh-TW",
+  },
+  {
     slug: "compound-interest-calculator",
     language: "ar",
   },
@@ -38182,6 +38274,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "nfo-viewer",
+    language: "ar",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "de",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "en",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "es",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "fr",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "he",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "hi",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "id",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "it",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "ja",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "ko",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "ms",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "nl",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "no",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "pl",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "pt",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "ru",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "sv",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "th",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "tr",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "vi",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "nft-metadata-batch-checker",
     language: "ar",
   },
@@ -42503,6 +42687,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "placeholder-image-generator",
+    language: "zh-TW",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ar",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "de",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "en",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "es",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "fr",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "he",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "hi",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "id",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "it",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ja",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ko",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ms",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "nl",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "no",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "pl",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "pt",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ru",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "sv",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "th",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "tr",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "vi",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
     language: "zh-TW",
   },
   {

@@ -144,3 +144,31 @@ test("recognizes shifted diagram pages even when the original graphics also chan
     { original: 3, revised: 4, status: "changed" },
   ])
 })
+
+test("retains an edited page next to an identical copy at the original position", () => {
+  const cover = page("cover")
+  const scanned = page("scan", "", false, [220, 0, 0])
+  const edit = page("edit", "", false, [0, 210, 0])
+  const end = page("end")
+  const original = [cover, scanned, scanned, end]
+  expect(alignPages(original, [cover, edit, scanned, end])).toEqual([
+    { original: 1, revised: 1, status: "same" },
+    { original: 2, revised: 2, status: "changed" },
+    { original: 3, revised: 3, status: "same" },
+    { original: 4, revised: 4, status: "same" },
+  ])
+  expect(alignPages(original, [cover, scanned, edit, scanned, end])).toEqual([
+    { original: 1, revised: 1, status: "same" },
+    { original: 2, revised: 2, status: "same" },
+    { original: undefined, revised: 3, status: "added" },
+    { original: 3, revised: 4, status: "same" },
+    { original: 4, revised: 5, status: "same" },
+  ])
+  expect(alignPages([cover, scanned, edit, scanned, end], original)).toEqual([
+    { original: 1, revised: 1, status: "same" },
+    { original: 2, revised: 2, status: "same" },
+    { original: 3, revised: undefined, status: "removed" },
+    { original: 4, revised: 3, status: "same" },
+    { original: 5, revised: 4, status: "same" },
+  ])
+})

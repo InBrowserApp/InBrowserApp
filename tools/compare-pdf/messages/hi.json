@@ -23,6 +23,8 @@
   "sideBySide": "साथ-साथ",
   "highlights": "अंतर हाइलाइट करें",
   "textChanges": "टेक्स्ट में बदलाव",
+  "zoomIn": "ज़ूम बढ़ाएँ",
+  "zoomOut": "ज़ूम घटाएँ",
   "originalPage": "मूल PDF का पेज {page}",
   "revisedPage": "संशोधित PDF का पेज {page}",
   "noPage": "इस संस्करण में यह पेज नहीं है",

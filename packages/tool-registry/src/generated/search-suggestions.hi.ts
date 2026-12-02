@@ -598,6 +598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-pdf",
   },
   {
+    category: "document",
+    name: "Word दस्तावेज़ों की तुलना",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "चक्रवृद्धि ब्याज कैलकुलेटर",
     slug: "compound-interest-calculator",
@@ -2078,6 +2083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "document",
+    name: "NFO फ़ाइल व्यूअर",
+    slug: "nfo-viewer",
+  },
+  {
     category: "ipfs",
     name: "NFT मेटाडेटा बैच चेकर",
     slug: "nft-metadata-batch-checker",
@@ -2311,6 +2321,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "प्लेसहोल्डर छवि जनरेटर",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY से STL या OBJ कन्वर्टर",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",

@@ -23,6 +23,8 @@
   "sideBySide": "En paralelo",
   "highlights": "Resaltar diferencias",
   "textChanges": "Cambios en el texto",
+  "zoomIn": "Acercar",
+  "zoomOut": "Alejar",
   "originalPage": "Página {page} del original",
   "revisedPage": "Página {page} de la versión revisada",
   "noPage": "Esta página no está en esta versión",

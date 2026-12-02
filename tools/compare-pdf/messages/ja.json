@@ -23,6 +23,8 @@
   "sideBySide": "並べて表示",
   "highlights": "差分を強調表示",
   "textChanges": "テキストの変更箇所",
+  "zoomIn": "拡大",
+  "zoomOut": "縮小",
   "originalPage": "元のPDFの{page}ページ",
   "revisedPage": "改訂版の{page}ページ",
   "noPage": "この版には該当するページがありません",

@@ -598,6 +598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-pdf",
   },
   {
+    category: "document",
+    name: "Sammenlign Word-dokumenter",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "Kalkulator for rentes rente",
     slug: "compound-interest-calculator",
@@ -2078,6 +2083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "document",
+    name: "Viser for NFO-filer",
+    slug: "nfo-viewer",
+  },
+  {
     category: "ipfs",
     name: "Massekontroll av NFT-metadata",
     slug: "nft-metadata-batch-checker",
@@ -2311,6 +2321,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Plassholder-bildegenerator",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY til STL- eller OBJ-konverterer",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",

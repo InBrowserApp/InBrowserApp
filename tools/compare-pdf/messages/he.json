@@ -23,6 +23,8 @@
   "sideBySide": "זה לצד זה",
   "highlights": "הדגשת הבדלים",
   "textChanges": "שינויים בטקסט",
+  "zoomIn": "הגדלה",
+  "zoomOut": "הקטנה",
   "originalPage": "עמוד {page} במקור",
   "revisedPage": "עמוד {page} בגרסה המעודכנת",
   "noPage": "אין עמוד מקביל בגרסה זו",

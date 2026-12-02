@@ -23,6 +23,8 @@
   "sideBySide": "나란히 보기",
   "highlights": "차이 강조",
   "textChanges": "텍스트 변경 사항",
+  "zoomIn": "확대",
+  "zoomOut": "축소",
   "originalPage": "원본 {page}페이지",
   "revisedPage": "수정본 {page}페이지",
   "noPage": "이 버전에는 해당 페이지가 없습니다",

@@ -598,6 +598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-pdf",
   },
   {
+    category: "document",
+    name: "比较 Word 文档",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "复利计算器",
     slug: "compound-interest-calculator",
@@ -2078,6 +2083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "document",
+    name: "NFO 查看器",
+    slug: "nfo-viewer",
+  },
+  {
     category: "ipfs",
     name: "NFT 元数据批量检查工具",
     slug: "nft-metadata-batch-checker",
@@ -2311,6 +2321,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "占位图生成器",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY 转 STL 或 OBJ 转换器",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",

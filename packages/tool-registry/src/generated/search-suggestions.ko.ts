@@ -598,6 +598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-pdf",
   },
   {
+    category: "document",
+    name: "Word 문서 비교",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "복리 계산기",
     slug: "compound-interest-calculator",
@@ -2078,6 +2083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "document",
+    name: "NFO 뷰어",
+    slug: "nfo-viewer",
+  },
+  {
     category: "ipfs",
     name: "NFT 메타데이터 일괄 검사 도구",
     slug: "nft-metadata-batch-checker",
@@ -2311,6 +2321,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "플레이스홀더 이미지 생성기",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY → STL 또는 OBJ 변환기",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",

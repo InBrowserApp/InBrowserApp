@@ -23,6 +23,8 @@
   "sideBySide": "Côte à côte",
   "highlights": "Surligner les différences",
   "textChanges": "Modifications du texte",
+  "zoomIn": "Agrandir",
+  "zoomOut": "Réduire",
   "originalPage": "Page {page} du PDF original",
   "revisedPage": "Page {page} du PDF révisé",
   "noPage": "Page absente de cette version",

@@ -598,6 +598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-pdf",
   },
   {
+    category: "document",
+    name: "השוואת מסמכי Word",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "מחשבון ריבית דריבית",
     slug: "compound-interest-calculator",
@@ -2078,6 +2083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "document",
+    name: "מציג קובצי NFO",
+    slug: "nfo-viewer",
+  },
+  {
     category: "ipfs",
     name: "בדיקה מרוכזת של מטא-נתוני NFT",
     slug: "nft-metadata-batch-checker",
@@ -2311,6 +2321,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "מחולל תמונות שומר מקום",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "ממיר PLY ל־STL או ל־OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",

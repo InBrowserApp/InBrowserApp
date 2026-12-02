@@ -29,10 +29,12 @@ function similarity(a: Fingerprint, b: Fingerprint) {
   return overlap / (union || 1)
 }
 
-function withoutBoilerplate(original: Fingerprint[], revised: Fingerprint[]) {
+function preparePages(original: Fingerprint[], revised: Fingerprint[]) {
   const pageCount = original.length + revised.length
   const frequencies = new Map<string, number>()
+  const occurrences = new Map<string, number>()
   for (const page of [...original, ...revised]) {
+    occurrences.set(page.key, (occurrences.get(page.key) ?? 0) + 1)
     for (const term of page.terms) {
       frequencies.set(term, (frequencies.get(term) ?? 0) + 1)
     }
@@ -45,7 +47,11 @@ function withoutBoilerplate(original: Fingerprint[], revised: Fingerprint[]) {
       [...page.terms].filter((term) => frequencies.get(term)! < threshold)
     ),
   })
-  return [original.map(clean), revised.map(clean)] as const
+  return {
+    leftPages: original.map(clean),
+    rightPages: revised.map(clean),
+    occurrences,
+  }
 }
 
 function findMatch(
@@ -53,13 +59,14 @@ function findMatch(
   candidates: Fingerprint[],
   start: number,
   count: number,
-  threshold: number
+  threshold: number,
+  canSkip: (offset: number) => boolean
 ) {
   let best = threshold
   let skip = 0
   for (let i = 1; i < count; i++) {
     const score = similarity(page, candidates[start + i]!)
-    if (score > best) {
+    if (score > best && canSkip(i)) {
       skip = i
       best = score
     }
@@ -67,12 +74,24 @@ function findMatch(
   return { skip, score: best }
 }
 
+function exactOffset(
+  page: Fingerprint,
+  candidates: Fingerprint[],
+  start: number,
+  surplus: number
+) {
+  for (let i = 1; i <= surplus; i++) {
+    if (candidates[start + i]!.key === page.key) return i
+  }
+  return 0
+}
+
 export function alignPages(
   original: Fingerprint[],
   revised: Fingerprint[]
 ): PagePair[] {
   const pairs: PagePair[] = []
-  const [leftPages, rightPages] = withoutBoilerplate(original, revised)
+  const { leftPages, rightPages, occurrences } = preparePages(original, revised)
   let left = 0
   let right = 0
   let removed = 0
@@ -88,22 +107,50 @@ export function alignPages(
     added--
   }
 
+  function canSkip(offset: number) {
+    // In an equal-length span, keep an exact repeated page at its current
+    // position instead of trading an adjacent edit for an insertion/removal.
+    return (
+      removed !== added ||
+      original[left + offset]!.key !== revised[right + offset]!.key
+    )
+  }
+
   function flushChanges() {
     while (removed && added) {
       const a = leftPages[left]!
       const b = rightPages[right]!
-      const currentScore = similarity(a, b)
-      if (a.key !== b.key && currentScore < 0.82) {
-        // Match an edited page across an insertion or removal when its
-        // text or visual structure is a clearer match than page order alone.
-        const threshold = Math.max(0.35, currentScore + 0.18)
-        const nextRevised = findMatch(a, rightPages, right, added, threshold)
-        const nextOriginal = findMatch(b, leftPages, left, removed, threshold)
-        if (nextOriginal.score > nextRevised.score) {
-          for (let i = 0; i < nextOriginal.skip; i++) removePage()
-        } else {
-          for (let i = 0; i < nextRevised.skip; i++) addPage()
+      if (a.key !== b.key) {
+        // Keep an exact repeated page when the span contains spare pages.
+        let skipOriginal = exactOffset(b, original, left, removed - added)
+        let skipRevised = exactOffset(a, revised, right, added - removed)
+        const currentScore = similarity(a, b)
+        if (!skipOriginal && !skipRevised && currentScore < 0.82) {
+          // Match an edited page across an insertion or removal when text
+          // or visual structure is a clearer match than page order alone.
+          const threshold = Math.max(0.35, currentScore + 0.18)
+          const nextRevised = findMatch(
+            a,
+            rightPages,
+            right,
+            added,
+            threshold,
+            canSkip
+          )
+          const nextOriginal = findMatch(
+            b,
+            leftPages,
+            left,
+            removed,
+            threshold,
+            canSkip
+          )
+          if (nextOriginal.score > nextRevised.score)
+            skipOriginal = nextOriginal.skip
+          else skipRevised = nextRevised.skip
         }
+        for (let i = 0; i < skipOriginal; i++) removePage()
+        for (let i = 0; i < skipRevised; i++) addPage()
       }
       const status =
         original[left]!.key === revised[right]!.key ? "same" : "changed"
@@ -116,9 +163,10 @@ export function alignPages(
   }
 
   for (const chunk of diffArrays(original, revised, {
-    // White spacers can move across edited pages. Match them inside the span
-    // between unchanged content anchors.
-    comparator: (a, b) => !a.blank && !b.blank && a.key === b.key,
+    // Match identical copies and white spacers inside each span so that
+    // ambiguous anchors cannot turn nearby edits into insertions or removals.
+    comparator: (a, b) =>
+      a.key === b.key && !a.blank && occurrences.get(a.key) === 2,
   })) {
     if (chunk.removed) removed += chunk.value.length
     else if (chunk.added) added += chunk.value.length

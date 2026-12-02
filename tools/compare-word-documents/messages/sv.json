@@ -1,0 +1,17 @@
+{
+  "original": "Originaldokument",
+  "revised": "Reviderat dokument",
+  "chooseFile": "Välj en DOCX-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp filen här",
+  "compare": "Jämför dokument",
+  "working": "Jämför dokumenten…",
+  "result": "Textskillnader",
+  "added": "Tillagt",
+  "removed": "Borttaget",
+  "same": "Dokumentens brödtext är identisk.",
+  "invalid": "Det gick inte att läsa {file}. Välj en okrypterad .docx-fil.",
+  "noText": "Ingen brödtext hittades i {file}. Välj en DOCX-fil med läsbar text.",
+  "tooDifferent": "Texterna skiljer sig för mycket för att jämföras på en gång. Prova att jämföra ett kortare avsnitt.",
+  "failed": "Det gick inte att jämföra dokumenten. Försök igen."
+}

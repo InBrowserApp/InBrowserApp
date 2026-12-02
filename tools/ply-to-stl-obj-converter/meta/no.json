@@ -1,0 +1,4 @@
+{
+  "name": "PLY til STL- eller OBJ-konverterer",
+  "description": "Konverter PLY-filer i ASCII- eller binærformat til STL eller OBJ i nettleseren. Eksporter et overflatenett til et slicerprogram eller til 3D-modellering, eller behold en punktsky som OBJ-punkter."
+}

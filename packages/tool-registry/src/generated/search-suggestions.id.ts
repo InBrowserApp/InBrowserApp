@@ -598,6 +598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-pdf",
   },
   {
+    category: "document",
+    name: "Bandingkan Dokumen Word",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "Kalkulator bunga majemuk",
     slug: "compound-interest-calculator",
@@ -2078,6 +2083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "document",
+    name: "Penampil NFO",
+    slug: "nfo-viewer",
+  },
+  {
     category: "ipfs",
     name: "Pemeriksa Metadata NFT Massal",
     slug: "nft-metadata-batch-checker",
@@ -2311,6 +2321,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Generator Gambar Placeholder",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "Konverter PLY ke STL atau OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",

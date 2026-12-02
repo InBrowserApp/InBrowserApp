@@ -23,6 +23,8 @@
   "sideBySide": "Side ved side",
   "highlights": "Fremhev forskjeller",
   "textChanges": "Tekstendringer",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut",
   "originalPage": "Original · side {page}",
   "revisedPage": "Revidert versjon · side {page}",
   "noPage": "Ingen side i denne versjonen",

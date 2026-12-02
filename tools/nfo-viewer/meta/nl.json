@@ -1,0 +1,4 @@
+{
+  "name": "NFO-viewer",
+  "description": "Open NFO-bestanden online met automatische detectie van de tekencodering. Bekijk CP437- en ASCII-art met een vaste tekenbreedte of lees tekst in UTF-8 en UTF-16."
+}

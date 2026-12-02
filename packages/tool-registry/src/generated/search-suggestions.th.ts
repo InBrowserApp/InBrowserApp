@@ -598,6 +598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-pdf",
   },
   {
+    category: "document",
+    name: "เปรียบเทียบเอกสาร Word",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "เครื่องคำนวณดอกเบี้ยทบต้น",
     slug: "compound-interest-calculator",
@@ -2078,6 +2083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "document",
+    name: "โปรแกรมดูไฟล์ NFO",
+    slug: "nfo-viewer",
+  },
+  {
     category: "ipfs",
     name: "เครื่องมือตรวจสอบข้อมูลเมตา NFT แบบกลุ่ม",
     slug: "nft-metadata-batch-checker",
@@ -2311,6 +2321,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "ตัวสร้างภาพตัวยึดตำแหน่ง",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "โปรแกรมแปลง PLY เป็น STL หรือ OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",

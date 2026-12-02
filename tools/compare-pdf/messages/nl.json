@@ -23,6 +23,8 @@
   "sideBySide": "Naast elkaar",
   "highlights": "Verschillen markeren",
   "textChanges": "Tekstwijzigingen",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen",
   "originalPage": "Origineel · pagina {page}",
   "revisedPage": "Herziene versie · pagina {page}",
   "noPage": "Geen pagina in deze versie",

@@ -23,6 +23,8 @@
   "sideBySide": "Sebelah-menyebelah",
   "highlights": "Serlahkan perbezaan",
   "textChanges": "Perubahan teks",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar",
   "originalPage": "Halaman {page} versi asal",
   "revisedPage": "Halaman {page} versi yang disunting",
   "noPage": "Tiada halaman sepadan dalam versi ini",

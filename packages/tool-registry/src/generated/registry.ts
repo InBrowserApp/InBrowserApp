@@ -15683,6 +15683,135 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-comparator", "text-diff", "pdf-viewer"],
   },
   {
+    slug: "compare-word-documents",
+    category: "document",
+    icon: "file-diff",
+    tags: ["docx", "word", "document", "diff", "compare", "revision", "text"],
+    locales: {
+      ar: {
+        name: "مقارنة مستندات Word",
+        description:
+          "قارن مستندَي Word بصيغة DOCX واعرف ما أُضيف وما حُذف من النص، بما في ذلك نص الجداول. يبقى الملفان في متصفحك.",
+      },
+      de: {
+        name: "Word-Dokumente vergleichen",
+        description:
+          "Vergleiche zwei Word-Dokumente (.docx) und sieh, welcher Text hinzugefügt oder entfernt wurde, auch in Tabellen. Beide Dateien bleiben im Browser.",
+      },
+      en: {
+        name: "Compare Word Documents",
+        description:
+          "Compare two Word documents (.docx) and see added and removed text, including text in tables. Both files stay in your browser.",
+      },
+      es: {
+        name: "Comparar documentos de Word",
+        description:
+          "Compara dos documentos de Word (.docx) y revisa el texto añadido y eliminado, también en las tablas. Los dos archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Comparer des documents Word",
+        description:
+          "Comparez deux documents Word (.docx) pour repérer les ajouts et les suppressions de texte, y compris dans les tableaux. Les deux fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "השוואת מסמכי Word",
+        description:
+          "השוו שני מסמכי Word מסוג DOCX וגלו מה נוסף ומה נמחק, גם בטבלאות. שני הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "Word दस्तावेज़ों की तुलना",
+        description:
+          "दो Word (DOCX) दस्तावेज़ों की तुलना करके देखें कि कौन-सा टेक्स्ट जोड़ा या हटाया गया है। इसमें टेबल का टेक्स्ट भी शामिल है। दोनों फ़ाइलें आपके ब्राउज़र में रहती हैं।",
+      },
+      id: {
+        name: "Bandingkan Dokumen Word",
+        description:
+          "Bandingkan dua dokumen Word (.docx) untuk melihat teks yang ditambahkan dan dihapus, termasuk teks di tabel. Kedua berkas diproses di browser Anda.",
+      },
+      it: {
+        name: "Confronta documenti Word",
+        description:
+          "Confronta due documenti Word (.docx) per vedere il testo aggiunto e rimosso, anche nelle tabelle. Entrambi i file restano nel browser.",
+      },
+      ja: {
+        name: "Word文書を比較",
+        description:
+          "2つのWord文書（.docx）を比較し、表内のテキストを含む追加・削除箇所を確認できます。両方のファイルはブラウザー内にとどまります。",
+      },
+      ko: {
+        name: "Word 문서 비교",
+        description:
+          "두 Word 문서(.docx)를 비교하여 표 안의 텍스트를 포함해 추가되거나 삭제된 텍스트를 확인하세요. 두 파일은 모두 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Bandingkan Dokumen Word",
+        description:
+          "Bandingkan dua dokumen Word (.docx) untuk melihat teks yang ditambah dan dipadam, termasuk teks dalam jadual. Kedua-dua fail diproses dalam pelayar anda.",
+      },
+      nl: {
+        name: "Word-documenten vergelijken",
+        description:
+          "Vergelijk twee Word-documenten (.docx) en zie welke tekst is toegevoegd of verwijderd, ook in tabellen. Beide bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Sammenlign Word-dokumenter",
+        description:
+          "Sammenlign to Word-dokumenter (.docx) og se hvilken tekst som er lagt til eller fjernet, også i tabeller. Begge filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Porównaj dokumenty Word",
+        description:
+          "Porównaj dwa dokumenty Word (.docx) i zobacz dodany oraz usunięty tekst, także w tabelach. Oba pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Comparar documentos do Word",
+        description:
+          "Compare dois documentos do Word (.docx) e veja o texto adicionado e removido, inclusive em tabelas. Os dois arquivos ficam no seu navegador.",
+      },
+      ru: {
+        name: "Сравнение документов Word",
+        description:
+          "Сравните два документа Word (.docx) и найдите добавленный и удалённый текст, в том числе в таблицах. Оба файла обрабатываются в браузере.",
+      },
+      sv: {
+        name: "Jämför Word-dokument",
+        description:
+          "Jämför två Word-dokument (.docx) och se vilken text som har lagts till eller tagits bort, även i tabeller. Båda filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "เปรียบเทียบเอกสาร Word",
+        description:
+          "เปรียบเทียบเอกสาร Word (.docx) สองไฟล์เพื่อดูข้อความที่เพิ่มและลบ รวมถึงข้อความในตาราง ประมวลผลทั้งสองไฟล์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Word Belgelerini Karşılaştır",
+        description:
+          "İki Word (DOCX) belgesini karşılaştırın. Tablo metinleri de dâhil olmak üzere eklenen ve silinen metinleri görün. İki dosya da tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "So sánh tài liệu Word",
+        description:
+          "So sánh hai tài liệu Word (.docx) để xem phần văn bản được thêm hoặc xóa, kể cả trong bảng. Cả hai tệp đều được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "比较 Word 文档",
+        description:
+          "比较两个 Word 文档（.docx），查看添加和删除的文本，包括表格中的文本。两个文件均留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "比較 Word 文件",
+        description:
+          "比較兩份 Word 文件（.docx），查看新增和刪除的文字，包括表格中的文字。兩個檔案都留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["word-document", "text-comparison"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "text-diff",
+      "docx-to-markdown-converter",
+    ],
+  },
+  {
     slug: "compound-interest-calculator",
     category: "misc",
     icon: "chart-no-axes-column-increasing",
@@ -54283,6 +54412,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["cuid2-generator", "uuid-v4-generator"],
   },
   {
+    slug: "nfo-viewer",
+    category: "document",
+    icon: "file-text",
+    tags: ["nfo", "diz", "ascii art", "cp437", "dos", "utf-8", "viewer"],
+    locales: {
+      ar: {
+        name: "عارض ملفات NFO",
+        description:
+          "افتح ملفات NFO عبر الإنترنت مع اكتشاف الترميز تلقائيًا. اعرض الرسومات النصية بترميز CP437 وASCII بمحاذاة ثابتة، أو اقرأ نصوص UTF-8 وUTF-16.",
+      },
+      de: {
+        name: "NFO-Dateibetrachter",
+        description:
+          "Öffne NFO-Dateien online mit automatischer Erkennung der Zeichenkodierung. Zeige CP437- und ASCII-Art mit fester Zeichenbreite an oder lies Text in UTF-8 und UTF-16.",
+      },
+      en: {
+        name: "NFO Viewer",
+        description:
+          "Open NFO files online with automatic encoding detection. View CP437 and ASCII art with fixed-width spacing, or read UTF-8 and UTF-16 text.",
+      },
+      es: {
+        name: "Visor de archivos NFO",
+        description:
+          "Abre archivos NFO en línea con detección automática de la codificación. Visualiza arte CP437 y ASCII con caracteres de ancho fijo o lee texto UTF-8 y UTF-16.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers NFO",
+        description:
+          "Ouvrez des fichiers NFO en ligne avec détection automatique de l’encodage. Affichez les dessins en CP437 et en ASCII avec des caractères de largeur fixe ou lisez du texte en UTF-8 et UTF-16.",
+      },
+      he: {
+        name: "מציג קובצי NFO",
+        description:
+          "פתחו קובצי NFO באינטרנט עם זיהוי קידוד אוטומטי. הציגו אמנות טקסטואלית ב־CP437 וב־ASCII עם תווים ברוחב קבוע, או קראו טקסט ב־UTF-8 וב־UTF-16.",
+      },
+      hi: {
+        name: "NFO फ़ाइल व्यूअर",
+        description:
+          "NFO फ़ाइलें ऑनलाइन खोलें। टूल अपने-आप एन्कोडिंग पहचानता है। एकसमान अक्षर चौड़ाई में CP437 और ASCII आर्ट देखें या UTF-8 और UTF-16 टेक्स्ट पढ़ें।",
+      },
+      id: {
+        name: "Penampil NFO",
+        description:
+          "Buka berkas NFO secara online dengan deteksi pengodean otomatis. Lihat seni CP437 dan ASCII dengan karakter berlebar tetap atau baca teks UTF-8 dan UTF-16.",
+      },
+      it: {
+        name: "Visualizzatore di file NFO",
+        description:
+          "Apri file NFO online con il rilevamento automatico della codifica. Visualizza le illustrazioni CP437 e ASCII a larghezza fissa o leggi testo in UTF-8 e UTF-16.",
+      },
+      ja: {
+        name: "NFOビューアー",
+        description:
+          "文字エンコーディングを自動判定してNFOファイルをオンラインで開きます。CP437・ASCIIアートを等幅で表示し、UTF-8・UTF-16のテキストも読めます。",
+      },
+      ko: {
+        name: "NFO 뷰어",
+        description:
+          "인코딩을 자동으로 감지해 NFO 파일을 온라인에서 여세요. CP437 및 ASCII 아트를 고정폭 글꼴로 보거나 UTF-8 및 UTF-16 텍스트를 읽을 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Fail NFO",
+        description:
+          "Buka fail NFO dalam talian dengan pengesanan pengekodan automatik. Lihat seni teks CP437 dan ASCII dalam paparan lebar tetap atau baca teks UTF-8 dan UTF-16.",
+      },
+      nl: {
+        name: "NFO-viewer",
+        description:
+          "Open NFO-bestanden online met automatische detectie van de tekencodering. Bekijk CP437- en ASCII-art met een vaste tekenbreedte of lees tekst in UTF-8 en UTF-16.",
+      },
+      no: {
+        name: "Viser for NFO-filer",
+        description:
+          "Åpne NFO-filer på nett med automatisk gjenkjenning av tegnkoding. Vis CP437- og ASCII-kunst med fast tegnbredde eller les tekst i UTF-8 og UTF-16.",
+      },
+      pl: {
+        name: "Przeglądarka plików NFO",
+        description:
+          "Otwieraj pliki NFO online z automatycznym wykrywaniem kodowania. Przeglądaj grafikę CP437 i ASCII o stałej szerokości znaków albo czytaj tekst w UTF-8 i UTF-16.",
+      },
+      pt: {
+        name: "Visualizador de arquivos NFO",
+        description:
+          "Abra arquivos NFO online com detecção automática de codificação. Veja arte em CP437 e ASCII com caracteres de largura fixa ou leia texto em UTF-8 e UTF-16.",
+      },
+      ru: {
+        name: "Просмотр файлов NFO",
+        description:
+          "Открывайте файлы NFO онлайн с автоматическим определением кодировки. Просматривайте рисунки в CP437 и ASCII с символами фиксированной ширины или читайте текст в UTF-8 и UTF-16.",
+      },
+      sv: {
+        name: "Visare för NFO-filer",
+        description:
+          "Öppna NFO-filer online med automatisk identifiering av teckenkodningen. Visa CP437- och ASCII-konst med fast teckenbredd eller läs text i UTF-8 och UTF-16.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ NFO",
+        description:
+          "เปิดไฟล์ NFO ออนไลน์พร้อมตรวจหาการเข้ารหัสอักขระอัตโนมัติ ดูภาพอักขระ CP437 และ ASCII โดยคงความกว้างตัวอักษรเท่ากัน หรืออ่านข้อความ UTF-8 และ UTF-16",
+      },
+      tr: {
+        name: "NFO Dosya Görüntüleyici",
+        description:
+          "NFO dosyalarını çevrimiçi açın ve kodlamayı otomatik algılayın. CP437 ve ASCII çizimlerini eşit genişlikli karakterlerle görüntüleyin veya UTF-8 ve UTF-16 metinlerini okuyun.",
+      },
+      vi: {
+        name: "Trình xem NFO",
+        description:
+          "Mở tệp NFO trực tuyến với tính năng tự nhận dạng mã hóa. Xem hình vẽ CP437 và ASCII với các ký tự có độ rộng bằng nhau hoặc đọc văn bản UTF-8 và UTF-16.",
+      },
+      "zh-CN": {
+        name: "NFO 查看器",
+        description:
+          "在线打开 NFO 和 DIZ 文件，自动检测 CP437、UTF-8 和 UTF-16 编码。用等宽字体保留 ASCII 字符画的排版和原始间距。",
+      },
+      "zh-TW": {
+        name: "NFO 檢視器",
+        description:
+          "線上開啟 NFO 和 DIZ 檔案，自動偵測 CP437、UTF-8 和 UTF-16 編碼。以等寬字型保留 ASCII 字元畫的排版和原始間距。",
+      },
+    },
+    relatedGroups: ["archive-files", "text-log-inspection"],
+    relatedTools: ["archive-viewer", "text-log-viewer"],
+  },
+  {
     slug: "nft-metadata-batch-checker",
     category: "ipfs",
     icon: "file-check",
@@ -60402,6 +60656,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-resizer", "color-picker"],
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "ply",
+      "stl",
+      "obj",
+      "ply to stl",
+      "ply to obj",
+      "mesh",
+      "point cloud",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل PLY إلى STL أو OBJ",
+        description:
+          "حوّل ملفات PLY النصية (ASCII) أو الثنائية إلى STL أو OBJ في متصفحك. صدّر شبكة سطحية لبرامج التقطيع أو النمذجة، أو احتفظ بسحابة النقاط في ملف OBJ.",
+      },
+      de: {
+        name: "PLY-Konverter für STL und OBJ",
+        description:
+          "Wandle ASCII- oder binäre PLY-Dateien im Browser in STL oder OBJ um. Exportiere ein Oberflächennetz für den Slicer oder die 3D-Modellierung oder speichere eine Punktwolke als OBJ-Punkte.",
+      },
+      en: {
+        name: "PLY to STL or OBJ Converter",
+        description:
+          "Convert ASCII or binary PLY files to STL or OBJ in your browser. Export a surface mesh for slicing or modeling, or keep a point cloud as OBJ points.",
+      },
+      es: {
+        name: "Conversor de PLY a STL u OBJ",
+        description:
+          "Convierte archivos PLY ASCII o binarios a STL u OBJ en tu navegador. Exporta una malla de superficie para impresión 3D o modelado, o conserva la nube de puntos en un archivo OBJ.",
+      },
+      fr: {
+        name: "Convertisseur PLY en STL ou OBJ",
+        description:
+          "Convertissez des fichiers PLY ASCII ou binaires en STL ou OBJ dans votre navigateur. Exportez un maillage de surface pour le tranchage ou la modélisation, ou conservez un nuage de points au format OBJ.",
+      },
+      he: {
+        name: "ממיר PLY ל־STL או ל־OBJ",
+        description:
+          "המירו בדפדפן קובצי PLY בקידוד ASCII או בפורמט בינארי ל־STL או ל־OBJ. ייצאו רשת משטח לתוכנות חיתוך או מידול, או שמרו ענן נקודות כנקודות בקובץ OBJ.",
+      },
+      hi: {
+        name: "PLY से STL या OBJ कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में ASCII या बाइनरी PLY फ़ाइलों को STL या OBJ में बदलें। स्लाइसिंग या मॉडलिंग के लिए सतह का मेश निर्यात करें या पॉइंट क्लाउड को OBJ पॉइंट के रूप में रखें।",
+      },
+      id: {
+        name: "Konverter PLY ke STL atau OBJ",
+        description:
+          "Konversi file PLY ASCII atau biner ke STL atau OBJ di browser. Ekspor mesh permukaan untuk pemodelan atau aplikasi slicer, atau simpan awan titik sebagai titik OBJ.",
+      },
+      it: {
+        name: "Convertitore da PLY a STL o OBJ",
+        description:
+          "Converti file PLY ASCII o binari in STL o OBJ nel browser. Esporta una mesh di superficie per lo slicing o la modellazione, oppure conserva una nuvola di punti in formato OBJ.",
+      },
+      ja: {
+        name: "PLY → STL・OBJ 変換",
+        description:
+          "ASCII またはバイナリの PLY ファイルをブラウザーで STL または OBJ に変換します。スライスやモデリング用にサーフェスメッシュを出力したり、点群を OBJ の点として保持したりできます。",
+      },
+      ko: {
+        name: "PLY → STL 또는 OBJ 변환기",
+        description:
+          "브라우저에서 ASCII 또는 바이너리 PLY 파일을 STL 또는 OBJ로 변환합니다. 슬라이싱이나 모델링을 위한 표면 메시를 내보내거나 점 구름을 OBJ 점으로 유지하세요.",
+      },
+      ms: {
+        name: "Penukar PLY kepada STL atau OBJ",
+        description:
+          "Tukar fail PLY ASCII atau binari kepada STL atau OBJ dalam pelayar. Eksport jejaring permukaan untuk penghirisan atau pemodelan, atau simpan awan titik sebagai titik OBJ.",
+      },
+      nl: {
+        name: "PLY naar STL- of OBJ-converter",
+        description:
+          "Converteer ASCII- of binaire PLY-bestanden naar STL of OBJ in je browser. Exporteer een polygoonnet voor een slicer of 3D-modelleersoftware, of behoud een puntenwolk als OBJ-punten.",
+      },
+      no: {
+        name: "PLY til STL- eller OBJ-konverterer",
+        description:
+          "Konverter PLY-filer i ASCII- eller binærformat til STL eller OBJ i nettleseren. Eksporter et overflatenett til et slicerprogram eller til 3D-modellering, eller behold en punktsky som OBJ-punkter.",
+      },
+      pl: {
+        name: "Konwerter PLY na STL lub OBJ",
+        description:
+          "Konwertuj pliki PLY w formacie ASCII lub binarnym na STL albo OBJ w przeglądarce. Eksportuj siatkę powierzchni do druku 3D lub modelowania albo zapisz chmurę punktów w pliku OBJ.",
+      },
+      pt: {
+        name: "Conversor de PLY para STL ou OBJ",
+        description:
+          "Converta arquivos PLY ASCII ou binários para STL ou OBJ no navegador. Exporte uma malha de superfície para fatiamento ou modelagem, ou preserve uma nuvem de pontos no formato OBJ.",
+      },
+      ru: {
+        name: "Конвертер PLY в STL или OBJ",
+        description:
+          "Преобразуйте текстовые файлы PLY в кодировке ASCII и двоичные файлы PLY в STL или OBJ прямо в браузере. Экспортируйте сетку поверхности для слайсера или 3D-редактора либо сохраните облако точек в OBJ.",
+      },
+      sv: {
+        name: "PLY till STL- eller OBJ-konverterare",
+        description:
+          "Konvertera PLY-filer i ASCII- eller binärformat till STL eller OBJ i webbläsaren. Exportera ett ytnät för slicerprogram eller 3D-modellering, eller behåll ett punktmoln som OBJ-punkter.",
+      },
+      th: {
+        name: "โปรแกรมแปลง PLY เป็น STL หรือ OBJ",
+        description:
+          "แปลงไฟล์ PLY แบบ ASCII หรือไบนารีเป็น STL หรือ OBJ ในเบราว์เซอร์ ส่งออกเมชพื้นผิวเพื่อตัดชั้นหรือสร้างโมเดล หรือเก็บกลุ่มจุดเป็นข้อมูลจุดใน OBJ",
+      },
+      tr: {
+        name: "PLY’den STL veya OBJ’ye Dönüştürücü",
+        description:
+          "ASCII veya ikili PLY dosyalarını tarayıcınızda STL ya da OBJ’ye dönüştürün. Dilimleme veya modelleme için yüzey ağını dışa aktarın ya da nokta bulutunu OBJ noktaları olarak saklayın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi PLY sang STL hoặc OBJ",
+        description:
+          "Chuyển tệp PLY dạng ASCII hoặc nhị phân sang STL hay OBJ ngay trong trình duyệt. Xuất lưới bề mặt để cắt lớp hoặc dựng mô hình, hoặc lưu đám mây điểm dưới dạng các điểm OBJ.",
+      },
+      "zh-CN": {
+        name: "PLY 转 STL 或 OBJ 转换器",
+        description:
+          "在浏览器中将 ASCII 或二进制 PLY 文件转换为 STL 或 OBJ。导出曲面网格用于切片或建模，或将点云保留为 OBJ 点。",
+      },
+      "zh-TW": {
+        name: "PLY 轉 STL 或 OBJ 轉換器",
+        description:
+          "在瀏覽器中將 ASCII 或二進位 PLY 檔案轉換為 STL 或 OBJ。匯出曲面網格以供切片或建模，或將點雲保留為 OBJ 點。",
+      },
+    },
+    relatedGroups: ["3d-model-conversion"],
+    relatedTools: ["ply-viewer", "stl-viewer", "obj-viewer"],
   },
   {
     slug: "ply-viewer",
@@ -101134,6 +101522,135 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["pdf-comparison"],
     relatedTools: ["image-comparator", "text-diff", "pdf-viewer"],
   },
+  "compare-word-documents": {
+    slug: "compare-word-documents",
+    category: "document",
+    icon: "file-diff",
+    tags: ["docx", "word", "document", "diff", "compare", "revision", "text"],
+    locales: {
+      ar: {
+        name: "مقارنة مستندات Word",
+        description:
+          "قارن مستندَي Word بصيغة DOCX واعرف ما أُضيف وما حُذف من النص، بما في ذلك نص الجداول. يبقى الملفان في متصفحك.",
+      },
+      de: {
+        name: "Word-Dokumente vergleichen",
+        description:
+          "Vergleiche zwei Word-Dokumente (.docx) und sieh, welcher Text hinzugefügt oder entfernt wurde, auch in Tabellen. Beide Dateien bleiben im Browser.",
+      },
+      en: {
+        name: "Compare Word Documents",
+        description:
+          "Compare two Word documents (.docx) and see added and removed text, including text in tables. Both files stay in your browser.",
+      },
+      es: {
+        name: "Comparar documentos de Word",
+        description:
+          "Compara dos documentos de Word (.docx) y revisa el texto añadido y eliminado, también en las tablas. Los dos archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Comparer des documents Word",
+        description:
+          "Comparez deux documents Word (.docx) pour repérer les ajouts et les suppressions de texte, y compris dans les tableaux. Les deux fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "השוואת מסמכי Word",
+        description:
+          "השוו שני מסמכי Word מסוג DOCX וגלו מה נוסף ומה נמחק, גם בטבלאות. שני הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "Word दस्तावेज़ों की तुलना",
+        description:
+          "दो Word (DOCX) दस्तावेज़ों की तुलना करके देखें कि कौन-सा टेक्स्ट जोड़ा या हटाया गया है। इसमें टेबल का टेक्स्ट भी शामिल है। दोनों फ़ाइलें आपके ब्राउज़र में रहती हैं।",
+      },
+      id: {
+        name: "Bandingkan Dokumen Word",
+        description:
+          "Bandingkan dua dokumen Word (.docx) untuk melihat teks yang ditambahkan dan dihapus, termasuk teks di tabel. Kedua berkas diproses di browser Anda.",
+      },
+      it: {
+        name: "Confronta documenti Word",
+        description:
+          "Confronta due documenti Word (.docx) per vedere il testo aggiunto e rimosso, anche nelle tabelle. Entrambi i file restano nel browser.",
+      },
+      ja: {
+        name: "Word文書を比較",
+        description:
+          "2つのWord文書（.docx）を比較し、表内のテキストを含む追加・削除箇所を確認できます。両方のファイルはブラウザー内にとどまります。",
+      },
+      ko: {
+        name: "Word 문서 비교",
+        description:
+          "두 Word 문서(.docx)를 비교하여 표 안의 텍스트를 포함해 추가되거나 삭제된 텍스트를 확인하세요. 두 파일은 모두 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Bandingkan Dokumen Word",
+        description:
+          "Bandingkan dua dokumen Word (.docx) untuk melihat teks yang ditambah dan dipadam, termasuk teks dalam jadual. Kedua-dua fail diproses dalam pelayar anda.",
+      },
+      nl: {
+        name: "Word-documenten vergelijken",
+        description:
+          "Vergelijk twee Word-documenten (.docx) en zie welke tekst is toegevoegd of verwijderd, ook in tabellen. Beide bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Sammenlign Word-dokumenter",
+        description:
+          "Sammenlign to Word-dokumenter (.docx) og se hvilken tekst som er lagt til eller fjernet, også i tabeller. Begge filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Porównaj dokumenty Word",
+        description:
+          "Porównaj dwa dokumenty Word (.docx) i zobacz dodany oraz usunięty tekst, także w tabelach. Oba pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Comparar documentos do Word",
+        description:
+          "Compare dois documentos do Word (.docx) e veja o texto adicionado e removido, inclusive em tabelas. Os dois arquivos ficam no seu navegador.",
+      },
+      ru: {
+        name: "Сравнение документов Word",
+        description:
+          "Сравните два документа Word (.docx) и найдите добавленный и удалённый текст, в том числе в таблицах. Оба файла обрабатываются в браузере.",
+      },
+      sv: {
+        name: "Jämför Word-dokument",
+        description:
+          "Jämför två Word-dokument (.docx) och se vilken text som har lagts till eller tagits bort, även i tabeller. Båda filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "เปรียบเทียบเอกสาร Word",
+        description:
+          "เปรียบเทียบเอกสาร Word (.docx) สองไฟล์เพื่อดูข้อความที่เพิ่มและลบ รวมถึงข้อความในตาราง ประมวลผลทั้งสองไฟล์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Word Belgelerini Karşılaştır",
+        description:
+          "İki Word (DOCX) belgesini karşılaştırın. Tablo metinleri de dâhil olmak üzere eklenen ve silinen metinleri görün. İki dosya da tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "So sánh tài liệu Word",
+        description:
+          "So sánh hai tài liệu Word (.docx) để xem phần văn bản được thêm hoặc xóa, kể cả trong bảng. Cả hai tệp đều được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "比较 Word 文档",
+        description:
+          "比较两个 Word 文档（.docx），查看添加和删除的文本，包括表格中的文本。两个文件均留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "比較 Word 文件",
+        description:
+          "比較兩份 Word 文件（.docx），查看新增和刪除的文字，包括表格中的文字。兩個檔案都留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["word-document", "text-comparison"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "text-diff",
+      "docx-to-markdown-converter",
+    ],
+  },
   "compound-interest-calculator": {
     slug: "compound-interest-calculator",
     category: "misc",
@@ -139734,6 +140251,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["unique-identifiers"],
     relatedTools: ["cuid2-generator", "uuid-v4-generator"],
   },
+  "nfo-viewer": {
+    slug: "nfo-viewer",
+    category: "document",
+    icon: "file-text",
+    tags: ["nfo", "diz", "ascii art", "cp437", "dos", "utf-8", "viewer"],
+    locales: {
+      ar: {
+        name: "عارض ملفات NFO",
+        description:
+          "افتح ملفات NFO عبر الإنترنت مع اكتشاف الترميز تلقائيًا. اعرض الرسومات النصية بترميز CP437 وASCII بمحاذاة ثابتة، أو اقرأ نصوص UTF-8 وUTF-16.",
+      },
+      de: {
+        name: "NFO-Dateibetrachter",
+        description:
+          "Öffne NFO-Dateien online mit automatischer Erkennung der Zeichenkodierung. Zeige CP437- und ASCII-Art mit fester Zeichenbreite an oder lies Text in UTF-8 und UTF-16.",
+      },
+      en: {
+        name: "NFO Viewer",
+        description:
+          "Open NFO files online with automatic encoding detection. View CP437 and ASCII art with fixed-width spacing, or read UTF-8 and UTF-16 text.",
+      },
+      es: {
+        name: "Visor de archivos NFO",
+        description:
+          "Abre archivos NFO en línea con detección automática de la codificación. Visualiza arte CP437 y ASCII con caracteres de ancho fijo o lee texto UTF-8 y UTF-16.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers NFO",
+        description:
+          "Ouvrez des fichiers NFO en ligne avec détection automatique de l’encodage. Affichez les dessins en CP437 et en ASCII avec des caractères de largeur fixe ou lisez du texte en UTF-8 et UTF-16.",
+      },
+      he: {
+        name: "מציג קובצי NFO",
+        description:
+          "פתחו קובצי NFO באינטרנט עם זיהוי קידוד אוטומטי. הציגו אמנות טקסטואלית ב־CP437 וב־ASCII עם תווים ברוחב קבוע, או קראו טקסט ב־UTF-8 וב־UTF-16.",
+      },
+      hi: {
+        name: "NFO फ़ाइल व्यूअर",
+        description:
+          "NFO फ़ाइलें ऑनलाइन खोलें। टूल अपने-आप एन्कोडिंग पहचानता है। एकसमान अक्षर चौड़ाई में CP437 और ASCII आर्ट देखें या UTF-8 और UTF-16 टेक्स्ट पढ़ें।",
+      },
+      id: {
+        name: "Penampil NFO",
+        description:
+          "Buka berkas NFO secara online dengan deteksi pengodean otomatis. Lihat seni CP437 dan ASCII dengan karakter berlebar tetap atau baca teks UTF-8 dan UTF-16.",
+      },
+      it: {
+        name: "Visualizzatore di file NFO",
+        description:
+          "Apri file NFO online con il rilevamento automatico della codifica. Visualizza le illustrazioni CP437 e ASCII a larghezza fissa o leggi testo in UTF-8 e UTF-16.",
+      },
+      ja: {
+        name: "NFOビューアー",
+        description:
+          "文字エンコーディングを自動判定してNFOファイルをオンラインで開きます。CP437・ASCIIアートを等幅で表示し、UTF-8・UTF-16のテキストも読めます。",
+      },
+      ko: {
+        name: "NFO 뷰어",
+        description:
+          "인코딩을 자동으로 감지해 NFO 파일을 온라인에서 여세요. CP437 및 ASCII 아트를 고정폭 글꼴로 보거나 UTF-8 및 UTF-16 텍스트를 읽을 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Fail NFO",
+        description:
+          "Buka fail NFO dalam talian dengan pengesanan pengekodan automatik. Lihat seni teks CP437 dan ASCII dalam paparan lebar tetap atau baca teks UTF-8 dan UTF-16.",
+      },
+      nl: {
+        name: "NFO-viewer",
+        description:
+          "Open NFO-bestanden online met automatische detectie van de tekencodering. Bekijk CP437- en ASCII-art met een vaste tekenbreedte of lees tekst in UTF-8 en UTF-16.",
+      },
+      no: {
+        name: "Viser for NFO-filer",
+        description:
+          "Åpne NFO-filer på nett med automatisk gjenkjenning av tegnkoding. Vis CP437- og ASCII-kunst med fast tegnbredde eller les tekst i UTF-8 og UTF-16.",
+      },
+      pl: {
+        name: "Przeglądarka plików NFO",
+        description:
+          "Otwieraj pliki NFO online z automatycznym wykrywaniem kodowania. Przeglądaj grafikę CP437 i ASCII o stałej szerokości znaków albo czytaj tekst w UTF-8 i UTF-16.",
+      },
+      pt: {
+        name: "Visualizador de arquivos NFO",
+        description:
+          "Abra arquivos NFO online com detecção automática de codificação. Veja arte em CP437 e ASCII com caracteres de largura fixa ou leia texto em UTF-8 e UTF-16.",
+      },
+      ru: {
+        name: "Просмотр файлов NFO",
+        description:
+          "Открывайте файлы NFO онлайн с автоматическим определением кодировки. Просматривайте рисунки в CP437 и ASCII с символами фиксированной ширины или читайте текст в UTF-8 и UTF-16.",
+      },
+      sv: {
+        name: "Visare för NFO-filer",
+        description:
+          "Öppna NFO-filer online med automatisk identifiering av teckenkodningen. Visa CP437- och ASCII-konst med fast teckenbredd eller läs text i UTF-8 och UTF-16.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ NFO",
+        description:
+          "เปิดไฟล์ NFO ออนไลน์พร้อมตรวจหาการเข้ารหัสอักขระอัตโนมัติ ดูภาพอักขระ CP437 และ ASCII โดยคงความกว้างตัวอักษรเท่ากัน หรืออ่านข้อความ UTF-8 และ UTF-16",
+      },
+      tr: {
+        name: "NFO Dosya Görüntüleyici",
+        description:
+          "NFO dosyalarını çevrimiçi açın ve kodlamayı otomatik algılayın. CP437 ve ASCII çizimlerini eşit genişlikli karakterlerle görüntüleyin veya UTF-8 ve UTF-16 metinlerini okuyun.",
+      },
+      vi: {
+        name: "Trình xem NFO",
+        description:
+          "Mở tệp NFO trực tuyến với tính năng tự nhận dạng mã hóa. Xem hình vẽ CP437 và ASCII với các ký tự có độ rộng bằng nhau hoặc đọc văn bản UTF-8 và UTF-16.",
+      },
+      "zh-CN": {
+        name: "NFO 查看器",
+        description:
+          "在线打开 NFO 和 DIZ 文件，自动检测 CP437、UTF-8 和 UTF-16 编码。用等宽字体保留 ASCII 字符画的排版和原始间距。",
+      },
+      "zh-TW": {
+        name: "NFO 檢視器",
+        description:
+          "線上開啟 NFO 和 DIZ 檔案，自動偵測 CP437、UTF-8 和 UTF-16 編碼。以等寬字型保留 ASCII 字元畫的排版和原始間距。",
+      },
+    },
+    relatedGroups: ["archive-files", "text-log-inspection"],
+    relatedTools: ["archive-viewer", "text-log-viewer"],
+  },
   "nft-metadata-batch-checker": {
     slug: "nft-metadata-batch-checker",
     category: "ipfs",
@@ -145854,6 +146496,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-resizer", "color-picker"],
+  },
+  "ply-to-stl-obj-converter": {
+    slug: "ply-to-stl-obj-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "ply",
+      "stl",
+      "obj",
+      "ply to stl",
+      "ply to obj",
+      "mesh",
+      "point cloud",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل PLY إلى STL أو OBJ",
+        description:
+          "حوّل ملفات PLY النصية (ASCII) أو الثنائية إلى STL أو OBJ في متصفحك. صدّر شبكة سطحية لبرامج التقطيع أو النمذجة، أو احتفظ بسحابة النقاط في ملف OBJ.",
+      },
+      de: {
+        name: "PLY-Konverter für STL und OBJ",
+        description:
+          "Wandle ASCII- oder binäre PLY-Dateien im Browser in STL oder OBJ um. Exportiere ein Oberflächennetz für den Slicer oder die 3D-Modellierung oder speichere eine Punktwolke als OBJ-Punkte.",
+      },
+      en: {
+        name: "PLY to STL or OBJ Converter",
+        description:
+          "Convert ASCII or binary PLY files to STL or OBJ in your browser. Export a surface mesh for slicing or modeling, or keep a point cloud as OBJ points.",
+      },
+      es: {
+        name: "Conversor de PLY a STL u OBJ",
+        description:
+          "Convierte archivos PLY ASCII o binarios a STL u OBJ en tu navegador. Exporta una malla de superficie para impresión 3D o modelado, o conserva la nube de puntos en un archivo OBJ.",
+      },
+      fr: {
+        name: "Convertisseur PLY en STL ou OBJ",
+        description:
+          "Convertissez des fichiers PLY ASCII ou binaires en STL ou OBJ dans votre navigateur. Exportez un maillage de surface pour le tranchage ou la modélisation, ou conservez un nuage de points au format OBJ.",
+      },
+      he: {
+        name: "ממיר PLY ל־STL או ל־OBJ",
+        description:
+          "המירו בדפדפן קובצי PLY בקידוד ASCII או בפורמט בינארי ל־STL או ל־OBJ. ייצאו רשת משטח לתוכנות חיתוך או מידול, או שמרו ענן נקודות כנקודות בקובץ OBJ.",
+      },
+      hi: {
+        name: "PLY से STL या OBJ कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में ASCII या बाइनरी PLY फ़ाइलों को STL या OBJ में बदलें। स्लाइसिंग या मॉडलिंग के लिए सतह का मेश निर्यात करें या पॉइंट क्लाउड को OBJ पॉइंट के रूप में रखें।",
+      },
+      id: {
+        name: "Konverter PLY ke STL atau OBJ",
+        description:
+          "Konversi file PLY ASCII atau biner ke STL atau OBJ di browser. Ekspor mesh permukaan untuk pemodelan atau aplikasi slicer, atau simpan awan titik sebagai titik OBJ.",
+      },
+      it: {
+        name: "Convertitore da PLY a STL o OBJ",
+        description:
+          "Converti file PLY ASCII o binari in STL o OBJ nel browser. Esporta una mesh di superficie per lo slicing o la modellazione, oppure conserva una nuvola di punti in formato OBJ.",
+      },
+      ja: {
+        name: "PLY → STL・OBJ 変換",
+        description:
+          "ASCII またはバイナリの PLY ファイルをブラウザーで STL または OBJ に変換します。スライスやモデリング用にサーフェスメッシュを出力したり、点群を OBJ の点として保持したりできます。",
+      },
+      ko: {
+        name: "PLY → STL 또는 OBJ 변환기",
+        description:
+          "브라우저에서 ASCII 또는 바이너리 PLY 파일을 STL 또는 OBJ로 변환합니다. 슬라이싱이나 모델링을 위한 표면 메시를 내보내거나 점 구름을 OBJ 점으로 유지하세요.",
+      },
+      ms: {
+        name: "Penukar PLY kepada STL atau OBJ",
+        description:
+          "Tukar fail PLY ASCII atau binari kepada STL atau OBJ dalam pelayar. Eksport jejaring permukaan untuk penghirisan atau pemodelan, atau simpan awan titik sebagai titik OBJ.",
+      },
+      nl: {
+        name: "PLY naar STL- of OBJ-converter",
+        description:
+          "Converteer ASCII- of binaire PLY-bestanden naar STL of OBJ in je browser. Exporteer een polygoonnet voor een slicer of 3D-modelleersoftware, of behoud een puntenwolk als OBJ-punten.",
+      },
+      no: {
+        name: "PLY til STL- eller OBJ-konverterer",
+        description:
+          "Konverter PLY-filer i ASCII- eller binærformat til STL eller OBJ i nettleseren. Eksporter et overflatenett til et slicerprogram eller til 3D-modellering, eller behold en punktsky som OBJ-punkter.",
+      },
+      pl: {
+        name: "Konwerter PLY na STL lub OBJ",
+        description:
+          "Konwertuj pliki PLY w formacie ASCII lub binarnym na STL albo OBJ w przeglądarce. Eksportuj siatkę powierzchni do druku 3D lub modelowania albo zapisz chmurę punktów w pliku OBJ.",
+      },
+      pt: {
+        name: "Conversor de PLY para STL ou OBJ",
+        description:
+          "Converta arquivos PLY ASCII ou binários para STL ou OBJ no navegador. Exporte uma malha de superfície para fatiamento ou modelagem, ou preserve uma nuvem de pontos no formato OBJ.",
+      },
+      ru: {
+        name: "Конвертер PLY в STL или OBJ",
+        description:
+          "Преобразуйте текстовые файлы PLY в кодировке ASCII и двоичные файлы PLY в STL или OBJ прямо в браузере. Экспортируйте сетку поверхности для слайсера или 3D-редактора либо сохраните облако точек в OBJ.",
+      },
+      sv: {
+        name: "PLY till STL- eller OBJ-konverterare",
+        description:
+          "Konvertera PLY-filer i ASCII- eller binärformat till STL eller OBJ i webbläsaren. Exportera ett ytnät för slicerprogram eller 3D-modellering, eller behåll ett punktmoln som OBJ-punkter.",
+      },
+      th: {
+        name: "โปรแกรมแปลง PLY เป็น STL หรือ OBJ",
+        description:
+          "แปลงไฟล์ PLY แบบ ASCII หรือไบนารีเป็น STL หรือ OBJ ในเบราว์เซอร์ ส่งออกเมชพื้นผิวเพื่อตัดชั้นหรือสร้างโมเดล หรือเก็บกลุ่มจุดเป็นข้อมูลจุดใน OBJ",
+      },
+      tr: {
+        name: "PLY’den STL veya OBJ’ye Dönüştürücü",
+        description:
+          "ASCII veya ikili PLY dosyalarını tarayıcınızda STL ya da OBJ’ye dönüştürün. Dilimleme veya modelleme için yüzey ağını dışa aktarın ya da nokta bulutunu OBJ noktaları olarak saklayın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi PLY sang STL hoặc OBJ",
+        description:
+          "Chuyển tệp PLY dạng ASCII hoặc nhị phân sang STL hay OBJ ngay trong trình duyệt. Xuất lưới bề mặt để cắt lớp hoặc dựng mô hình, hoặc lưu đám mây điểm dưới dạng các điểm OBJ.",
+      },
+      "zh-CN": {
+        name: "PLY 转 STL 或 OBJ 转换器",
+        description:
+          "在浏览器中将 ASCII 或二进制 PLY 文件转换为 STL 或 OBJ。导出曲面网格用于切片或建模，或将点云保留为 OBJ 点。",
+      },
+      "zh-TW": {
+        name: "PLY 轉 STL 或 OBJ 轉換器",
+        description:
+          "在瀏覽器中將 ASCII 或二進位 PLY 檔案轉換為 STL 或 OBJ。匯出曲面網格以供切片或建模，或將點雲保留為 OBJ 點。",
+      },
+    },
+    relatedGroups: ["3d-model-conversion"],
+    relatedTools: ["ply-viewer", "stl-viewer", "obj-viewer"],
   },
   "ply-viewer": {
     slug: "ply-viewer",

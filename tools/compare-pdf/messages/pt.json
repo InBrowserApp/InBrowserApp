@@ -23,6 +23,8 @@
   "sideBySide": "Lado a lado",
   "highlights": "Destacar diferenças",
   "textChanges": "Alterações no texto",
+  "zoomIn": "Ampliar",
+  "zoomOut": "Reduzir",
   "originalPage": "Página {page} do PDF original",
   "revisedPage": "Página {page} do PDF revisado",
   "noPage": "Página ausente nesta versão",

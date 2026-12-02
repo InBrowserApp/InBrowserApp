@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih berkas",
+  "dropFiles": "Letakkan berkas di sini",
+  "replaceFile": "Buka berkas lain",
+  "working": "Membaca berkas…",
+  "encoding": "Pengodean karakter",
+  "auto": "Otomatis",
+  "copy": "Salin teks",
+  "copied": "Tersalin",
+  "unsupportedFile": "Pilih berkas dalam salah satu format yang tercantum.",
+  "invalidNfo": "Berkas teks ini tidak bisa dibuka. Coba buka kembali.",
+  "operationFailed": "Proses gagal diselesaikan. Coba lagi.",
+  "empty": "File ini tidak berisi teks.",
+  "documentBody": "Isi teks"
+}

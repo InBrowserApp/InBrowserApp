@@ -1,6 +1,5 @@
-import { useCallback, useEffect, useState } from "react"
+import { useEffect, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
-import { Card, CardHeader, CardTitle } from "@workspace/ui/components/ui/card"
 import {
   Tabs,
   TabsContent,
@@ -13,8 +12,11 @@ import {
   Columns2,
   Eye,
   Text,
+  ZoomIn,
+  ZoomOut,
 } from "@workspace/ui/icons"
 import { diffPageText } from "./core/text-changes"
+import { PageCard } from "./page-card"
 import type { PairPreview } from "./pdf"
 import type { Messages, PagePair, Session } from "./types"
 
@@ -149,6 +151,9 @@ function PairViews({
   preview: PairPreview | null | undefined
   messages: Messages
 }) {
+  const [mode, setMode] = useState("sideBySide")
+  const [zoomed, setZoomed] = useState(false)
+  const ZoomIcon = zoomed ? ZoomOut : ZoomIn
   const original = pair.original
     ? messages.originalPage.replace("{page}", String(pair.original))
     : messages.original
@@ -157,22 +162,37 @@ function PairViews({
     : messages.revised
   return (
     <Tabs
-      defaultValue="sideBySide"
+      value={mode}
+      onValueChange={setMode}
       dir={document.documentElement.dir === "rtl" ? "rtl" : "ltr"}
       className="min-w-0"
     >
-      <TabsList className="flex w-full max-w-full flex-wrap gap-1 group-data-[orientation=horizontal]/tabs:h-auto sm:w-fit">
-        {modes.map(({ key, icon: Icon }) => (
-          <TabsTrigger
-            key={key}
-            value={key}
-            className="h-auto min-h-11 min-w-0 flex-[1_1_min-content] flex-col self-stretch px-2 whitespace-normal sm:flex-none sm:flex-row"
+      <div className="flex flex-wrap items-center gap-2">
+        <TabsList className="flex max-w-full min-w-0 grow basis-64 flex-wrap gap-1 group-data-[orientation=horizontal]/tabs:h-auto sm:grow-0 sm:basis-auto">
+          {modes.map(({ key, icon: Icon }) => (
+            <TabsTrigger
+              key={key}
+              value={key}
+              className="h-auto min-h-11 min-w-0 flex-[1_1_min-content] flex-col self-stretch px-2 whitespace-normal sm:flex-none sm:flex-row"
+            >
+              <Icon aria-hidden="true" />
+              <span className="min-w-0 wrap-break-word">{messages[key]}</span>
+            </TabsTrigger>
+          ))}
+        </TabsList>
+        {mode !== "textChanges" && (
+          <Button
+            type="button"
+            variant="outline"
+            className="min-h-11"
+            disabled={!preview || (mode === "highlights" && !preview.mask)}
+            onClick={() => setZoomed((value) => !value)}
           >
-            <Icon aria-hidden="true" />
-            <span className="min-w-0 wrap-break-word">{messages[key]}</span>
-          </TabsTrigger>
-        ))}
-      </TabsList>
+            <ZoomIcon data-icon="inline-start" aria-hidden="true" />
+            {zoomed ? messages.zoomOut : messages.zoomIn}
+          </Button>
+        )}
+      </div>
       {!preview ? (
         <p
           role="status"
@@ -190,11 +210,13 @@ function PairViews({
               title={original}
               image={preview.original?.image}
               empty={messages.noPage}
+              zoomed={zoomed}
             />
             <PageCard
               title={revised}
               image={preview.revised?.image}
               empty={messages.noPage}
+              zoomed={zoomed}
             />
           </TabsContent>
           <TabsContent value="highlights">
@@ -202,6 +224,7 @@ function PairViews({
               title={messages.highlights}
               image={preview.mask}
               empty={messages.noVisualChanges}
+              zoomed={zoomed}
             />
           </TabsContent>
           <TabsContent value="textChanges">
@@ -214,42 +237,6 @@ function PairViews({
         </>
       )}
     </Tabs>
-  )
-}
-
-function PageCard({
-  title,
-  image,
-  empty,
-}: {
-  title: string
-  image?: HTMLCanvasElement
-  empty: string
-}) {
-  const mount = useCallback(
-    (node: HTMLDivElement | null) => {
-      if (node && image) node.replaceChildren(image)
-    },
-    [image]
-  )
-  return (
-    <Card className="min-w-0 gap-0 overflow-hidden py-0">
-      <CardHeader className="px-4 py-3">
-        <CardTitle>{title}</CardTitle>
-      </CardHeader>
-      <div className="grid min-h-28 grid-cols-1 place-items-center border-t bg-muted/50 p-3 sm:p-5">
-        {image ? (
-          <div
-            role="img"
-            aria-label={title}
-            ref={mount}
-            className="flex w-full min-w-0 justify-center [&>canvas]:block [&>canvas]:h-auto [&>canvas]:max-h-[46rem] [&>canvas]:max-w-full [&>canvas]:object-contain [&>canvas]:shadow-sm"
-          />
-        ) : (
-          <p className="text-sm text-muted-foreground">{empty}</p>
-        )}
-      </div>
-    </Card>
   )
 }
 

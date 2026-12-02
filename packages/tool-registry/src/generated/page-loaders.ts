@@ -157,6 +157,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "color-picker": () => import("@tool/color-picker/page"),
   "comic-image-extractor": () => import("@tool/comic-image-extractor/page"),
   "compare-pdf": () => import("@tool/compare-pdf/page"),
+  "compare-word-documents": () => import("@tool/compare-word-documents/page"),
   "compound-interest-calculator": () =>
     import("@tool/compound-interest-calculator/page"),
   "cookie-parser": () => import("@tool/cookie-parser/page"),
@@ -520,6 +521,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "musicxml-viewer": () => import("@tool/musicxml-viewer/page"),
   "my-ip-address": () => import("@tool/my-ip-address/page"),
   "nanoid-generator": () => import("@tool/nanoid-generator/page"),
+  "nfo-viewer": () => import("@tool/nfo-viewer/page"),
   "nft-metadata-batch-checker": () =>
     import("@tool/nft-metadata-batch-checker/page"),
   "nft-metadata-viewer": () => import("@tool/nft-metadata-viewer/page"),
@@ -575,6 +577,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "photo-gps-map": () => import("@tool/photo-gps-map/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
+  "ply-to-stl-obj-converter": () =>
+    import("@tool/ply-to-stl-obj-converter/page"),
   "ply-viewer": () => import("@tool/ply-viewer/page"),
   "pmtiles-viewer": () => import("@tool/pmtiles-viewer/page"),
   "png-optimizer": () => import("@tool/png-optimizer/page"),

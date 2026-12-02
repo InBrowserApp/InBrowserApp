@@ -1,0 +1,17 @@
+{
+  "original": "Dokument oryginalny",
+  "revised": "Dokument po zmianach",
+  "chooseFile": "Wybierz plik DOCX",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść plik tutaj",
+  "compare": "Porównaj dokumenty",
+  "working": "Porównywanie dokumentów…",
+  "result": "Różnice w tekście",
+  "added": "Dodano",
+  "removed": "Usunięto",
+  "same": "Główna treść obu dokumentów jest taka sama.",
+  "invalid": "Nie udało się odczytać pliku {file}. Wybierz niezaszyfrowany plik .docx.",
+  "noText": "Nie znaleziono głównej treści w pliku {file}. Wybierz plik DOCX z tekstem, który można odczytać.",
+  "tooDifferent": "Teksty różnią się zbyt mocno, by porównać je za jednym razem. Spróbuj porównać krótszy fragment.",
+  "failed": "Nie udało się porównać dokumentów. Spróbuj ponownie."
+}

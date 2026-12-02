@@ -1,0 +1,4 @@
+{
+  "name": "Konverter PLY ke STL atau OBJ",
+  "description": "Konversi file PLY ASCII atau biner ke STL atau OBJ di browser. Ekspor mesh permukaan untuk pemodelan atau aplikasi slicer, atau simpan awan titik sebagai titik OBJ."
+}

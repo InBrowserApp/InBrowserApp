@@ -23,6 +23,8 @@
   "sideBySide": "ดูคู่กัน",
   "highlights": "ไฮไลต์จุดที่ต่าง",
   "textChanges": "การเปลี่ยนแปลงข้อความ",
+  "zoomIn": "ซูมเข้า",
+  "zoomOut": "ซูมออก",
   "originalPage": "หน้าที่ {page} ในต้นฉบับ",
   "revisedPage": "หน้าที่ {page} ในฉบับแก้ไข",
   "noPage": "ไม่มีหน้าที่ตรงกันในฉบับนี้",

@@ -23,6 +23,8 @@
   "sideBySide": "并排查看",
   "highlights": "突出显示差异",
   "textChanges": "文字改动",
+  "zoomIn": "放大",
+  "zoomOut": "缩小",
   "originalPage": "原版第 {page} 页",
   "revisedPage": "修订版第 {page} 页",
   "noPage": "此版本没有对应页面",

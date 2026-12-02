@@ -23,6 +23,8 @@
   "sideBySide": "Xem cạnh nhau",
   "highlights": "Làm nổi bật khác biệt",
   "textChanges": "Thay đổi văn bản",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ",
   "originalPage": "Trang {page} của bản gốc",
   "revisedPage": "Trang {page} của bản đã chỉnh sửa",
   "noPage": "Phiên bản này không có trang tương ứng",

@@ -8,6 +8,7 @@
     "./stl-export": "./src/stl-export.ts",
     "./obj": "./src/obj.ts",
     "./ply": "./src/ply.ts",
+    "./ply-convert": "./src/ply-convert.ts",
     "./las": "./src/las.ts",
     "./las-example": "./src/las-example.ts",
     "./dispose": "./src/dispose.ts",

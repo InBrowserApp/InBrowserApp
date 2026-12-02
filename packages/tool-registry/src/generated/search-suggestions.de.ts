@@ -598,6 +598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-pdf",
   },
   {
+    category: "document",
+    name: "Word-Dokumente vergleichen",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "Zinseszinsrechner",
     slug: "compound-interest-calculator",
@@ -2078,6 +2083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "document",
+    name: "NFO-Dateibetrachter",
+    slug: "nfo-viewer",
+  },
+  {
     category: "ipfs",
     name: "NFT-Metadaten stapelweise prüfen",
     slug: "nft-metadata-batch-checker",
@@ -2311,6 +2321,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Platzhalter-Bildgenerator",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY-Konverter für STL und OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",

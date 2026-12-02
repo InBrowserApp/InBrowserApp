@@ -598,6 +598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-pdf",
   },
   {
+    category: "document",
+    name: "So sánh tài liệu Word",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "Công cụ tính lãi kép",
     slug: "compound-interest-calculator",
@@ -2078,6 +2083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "document",
+    name: "Trình xem NFO",
+    slug: "nfo-viewer",
+  },
+  {
     category: "ipfs",
     name: "Trình kiểm tra hàng loạt siêu dữ liệu NFT",
     slug: "nft-metadata-batch-checker",
@@ -2311,6 +2321,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Trình tạo ảnh giữ chỗ",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "Trình chuyển đổi PLY sang STL hoặc OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",

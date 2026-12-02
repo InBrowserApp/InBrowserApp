@@ -23,6 +23,8 @@
   "sideBySide": "Yan yana",
   "highlights": "Farkları vurgula",
   "textChanges": "Metin değişiklikleri",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır",
   "originalPage": "Orijinalde {page}. sayfa",
   "revisedPage": "Düzenlenmiş sürümde {page}. sayfa",
   "noPage": "Bu sürümde sayfa yok",

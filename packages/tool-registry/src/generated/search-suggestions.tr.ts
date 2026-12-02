@@ -598,6 +598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-pdf",
   },
   {
+    category: "document",
+    name: "Word Belgelerini Karşılaştır",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "Bileşik Faiz Hesaplayıcı",
     slug: "compound-interest-calculator",
@@ -2078,6 +2083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "document",
+    name: "NFO Dosya Görüntüleyici",
+    slug: "nfo-viewer",
+  },
+  {
     category: "ipfs",
     name: "Toplu NFT Meta Veri Kontrolü",
     slug: "nft-metadata-batch-checker",
@@ -2311,6 +2321,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Yer Tutucu Görüntü Oluşturucu",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY’den STL veya OBJ’ye Dönüştürücü",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",

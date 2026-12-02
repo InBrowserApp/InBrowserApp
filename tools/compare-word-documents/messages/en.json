@@ -1,0 +1,17 @@
+{
+  "original": "Original document",
+  "revised": "Revised document",
+  "chooseFile": "Choose a DOCX file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop it here",
+  "compare": "Compare documents",
+  "working": "Comparing documents…",
+  "result": "Text differences",
+  "added": "Added",
+  "removed": "Removed",
+  "same": "The documents have the same body text.",
+  "invalid": "Couldn’t read {file}. Choose an unencrypted .docx file.",
+  "noText": "No body text found in {file}. Choose a DOCX with readable text.",
+  "tooDifferent": "These files have too much different text to compare at once. Try comparing a shorter section.",
+  "failed": "Couldn’t compare the documents. Try again."
+}

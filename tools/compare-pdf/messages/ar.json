@@ -23,6 +23,8 @@
   "sideBySide": "جنبًا إلى جنب",
   "highlights": "إبراز الفروق",
   "textChanges": "تغييرات النص",
+  "zoomIn": "تكبير",
+  "zoomOut": "تصغير",
   "originalPage": "الصفحة {page} من الأصل",
   "revisedPage": "الصفحة {page} من النسخة المعدّلة",
   "noPage": "لا توجد صفحة مقابلة في هذه النسخة",
