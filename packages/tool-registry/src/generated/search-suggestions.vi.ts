@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Xóa siêu dữ liệu video",
+    slug: "video-metadata-cleaner",
+  },
+  {
+    category: "video",
     name: "Che vùng trong video bằng hiệu ứng pixel",
     slug: "video-pixelation",
   },

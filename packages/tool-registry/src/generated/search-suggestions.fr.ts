@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Nettoyeur de métadonnées vidéo",
+    slug: "video-metadata-cleaner",
+  },
+  {
+    category: "video",
     name: "Pixelliser une vidéo",
     slug: "video-pixelation",
   },

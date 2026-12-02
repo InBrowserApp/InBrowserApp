@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "מנקה מטא-נתונים לסרטונים",
+    slug: "video-metadata-cleaner",
+  },
+  {
+    category: "video",
     name: "פיקסול וידאו",
     slug: "video-pixelation",
   },

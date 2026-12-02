@@ -1,0 +1,4 @@
+{
+  "name": "Video Metadata Cleaner",
+  "description": "Remove location, camera information, dates, and other metadata from MP4 and MOV videos. Keep the original picture and audio without re-encoding."
+}

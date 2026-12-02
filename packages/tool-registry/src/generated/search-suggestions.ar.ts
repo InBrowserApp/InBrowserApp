@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "منظف البيانات الوصفية للفيديو",
+    slug: "video-metadata-cleaner",
+  },
+  {
+    category: "video",
     name: "تمويه الفيديو بالبكسلة",
     slug: "video-pixelation",
   },

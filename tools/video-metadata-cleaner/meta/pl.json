@@ -1,0 +1,4 @@
+{
+  "name": "Usuwanie metadanych z filmów",
+  "description": "Usuń dane o lokalizacji, informacje o kamerze, daty i inne metadane z plików MP4 i MOV. Zachowaj oryginalny obraz i dźwięk bez ponownego kodowania."
+}

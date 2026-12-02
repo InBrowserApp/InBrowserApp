@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "เครื่องมือลบข้อมูลเมตาของวิดีโอ",
+    slug: "video-metadata-cleaner",
+  },
+  {
+    category: "video",
     name: "เซ็นเซอร์วิดีโอด้วยโมเสก",
     slug: "video-pixelation",
   },
