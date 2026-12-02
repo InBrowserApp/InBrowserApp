@@ -783,6 +783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dependency-tree-editor",
   },
   {
+    category: "image",
+    name: "Mô phỏng độ sâu trường ảnh",
+    slug: "depth-of-field-simulator",
+  },
+  {
     category: "misc",
     name: "Thông tin thiết bị",
     slug: "device-information",

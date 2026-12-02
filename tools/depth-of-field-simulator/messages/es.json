@@ -1,0 +1,37 @@
+{
+  "sensor": "Formato del sensor",
+  "formats": {
+    "fullFrame": "Formato completo",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Cuatro Tercios"
+  },
+  "aperture": "Apertura",
+  "focalLength": "Distancia focal",
+  "focusDistance": "Distancia de enfoque",
+  "preview": "Vista previa del enfoque",
+  "focusHint": "Elige un elemento para enfocar a su distancia.",
+  "targets": {
+    "foreground": "Primer plano",
+    "subject": "Sujeto",
+    "background": "Fondo"
+  },
+  "withinRange": "Dentro de la zona nítida",
+  "outsideRange": "Fuera de la zona nítida",
+  "range": "Profundidad de campo",
+  "near": "Límite cercano",
+  "far": "Límite lejano",
+  "total": "Profundidad total",
+  "hyperfocal": "Distancia hiperfocal",
+  "infinity": "Infinito",
+  "article": {
+    "apertureTitle": "Compara la profundidad de campo con distintas aperturas",
+    "apertureBody": "Elige el formato del sensor, la distancia focal y la apertura, y ajusta la distancia de enfoque. También puedes seleccionar cualquiera de los tres elementos para enfocarlo. Con un objetivo de 50 mm en formato completo y el enfoque a 4 m, a f/2,8 la zona de nitidez se extiende aproximadamente de 3,53 m a 4,61 m. A f/11 se amplía a unos 2,63 m a 8,36 m e incluye el elemento del fondo.",
+    "limitsTitle": "Cómo interpretar los límites cercano y lejano",
+    "limitsBody": "El límite cercano es la distancia mínima a la que un objeto se percibe con una nitidez aceptable y el límite lejano es la máxima. Una apertura mayor, indicada por un número f menor, reduce la profundidad de campo. Si los demás ajustes se mantienen, una distancia focal más larga o una distancia de enfoque más corta también reducen esa zona.",
+    "sharpnessTitle": "Qué se considera una nitidez aceptable",
+    "sharpnessBody": "La nitidez disminuye de forma gradual a medida que te alejas de la distancia de enfoque. El cálculo usa un modelo de lente delgada y un círculo de confusión típico para cada formato de sensor. Ese círculo indica el diámetro máximo de una mancha de desenfoque que el cálculo considera aceptablemente nítida. Los patrones de la vista previa ilustran el desenfoque relativo a tres distancias. El tamaño de impresión y la distancia de observación también afectan a la nitidez que se percibe en la foto.",
+    "hyperfocalTitle": "Cuándo llega al infinito el límite lejano",
+    "hyperfocalBody": "La distancia hiperfocal es la distancia de enfoque más corta que mantiene el infinito dentro de la profundidad de campo para la apertura, la distancia focal y el sensor elegidos. Si enfocas a esa distancia, el límite cercano queda aproximadamente a la mitad de la distancia hiperfocal. Usa este valor para estimar si tanto el primer plano como el paisaje lejano pueden verse nítidos en una misma foto."
+  }
+}

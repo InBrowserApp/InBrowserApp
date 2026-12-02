@@ -1,0 +1,37 @@
+{
+  "sensor": "Formato del sensore",
+  "formats": {
+    "fullFrame": "Full frame",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Quattro Terzi"
+  },
+  "aperture": "Apertura",
+  "focalLength": "Lunghezza focale",
+  "focusDistance": "Distanza di messa a fuoco",
+  "preview": "Anteprima della messa a fuoco",
+  "focusHint": "Scegli un elemento per mettere a fuoco alla sua distanza.",
+  "targets": {
+    "foreground": "Primo piano",
+    "subject": "Soggetto",
+    "background": "Sfondo"
+  },
+  "withinRange": "Nella zona nitida",
+  "outsideRange": "Fuori dalla zona nitida",
+  "range": "Profondità di campo",
+  "near": "Limite vicino",
+  "far": "Limite lontano",
+  "total": "Profondità totale",
+  "hyperfocal": "Distanza iperfocale",
+  "infinity": "Infinito",
+  "article": {
+    "apertureTitle": "Confronta la profondità di campo a diverse aperture",
+    "apertureBody": "Scegli il formato del sensore, la lunghezza focale e l’apertura, poi imposta la distanza di messa a fuoco. Puoi anche selezionare uno dei tre elementi per metterlo a fuoco. Con un obiettivo da 50 mm su full frame e la messa a fuoco a 4 m, a f/2,8 la zona nitida si estende da circa 3,53 m a 4,61 m. A f/11 si amplia da circa 2,63 m a 8,36 m e include l’elemento sullo sfondo.",
+    "limitsTitle": "Come leggere i limiti vicino e lontano",
+    "limitsBody": "Il limite vicino è la distanza minima a cui un oggetto appare sufficientemente nitido, quello lontano è la distanza massima. Un’apertura maggiore, indicata da un numero f più piccolo, riduce la profondità di campo. A parità delle altre impostazioni, anche una focale più lunga o una distanza di messa a fuoco più breve restringe questa zona.",
+    "sharpnessTitle": "Che cosa si intende per nitidezza accettabile",
+    "sharpnessBody": "La nitidezza diminuisce gradualmente allontanandosi dalla distanza di messa a fuoco. Il calcolo si basa su un modello di lente sottile e su un circolo di confusione tipico per ogni formato di sensore. Il circolo indica il diametro massimo di una macchia sfocata che il calcolo considera ancora sufficientemente nitida. I motivi nell’anteprima illustrano la sfocatura relativa a tre distanze. Anche le dimensioni della stampa e la distanza da cui la si guarda influiscono sulla nitidezza percepita.",
+    "hyperfocalTitle": "Quando il limite lontano raggiunge l’infinito",
+    "hyperfocalBody": "La distanza iperfocale è la distanza di messa a fuoco minima che mantiene l’infinito entro la profondità di campo con l’apertura, la focale e il sensore scelti. Mettendo a fuoco a quella distanza, il limite vicino corrisponde a circa metà della distanza iperfocale. Usa questo valore per valutare se in una foto di paesaggio possono apparire nitidi sia il primo piano sia gli elementi lontani."
+  }
+}

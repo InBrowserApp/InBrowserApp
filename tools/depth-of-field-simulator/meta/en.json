@@ -1,0 +1,4 @@
+{
+  "name": "Depth of Field Simulator",
+  "description": "Preview foreground and background blur as you change aperture, focal length, and focus distance. Calculate near and far focus limits and hyperfocal distance."
+}

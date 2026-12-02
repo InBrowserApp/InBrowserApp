@@ -1,0 +1,37 @@
+{
+  "sensor": "Định dạng cảm biến",
+  "formats": {
+    "fullFrame": "Full-frame",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "aperture": "Khẩu độ",
+  "focalLength": "Tiêu cự",
+  "focusDistance": "Khoảng cách lấy nét",
+  "preview": "Xem trước vùng nét",
+  "focusHint": "Chọn đối tượng để lấy nét ở khoảng cách tương ứng.",
+  "targets": {
+    "foreground": "Tiền cảnh",
+    "subject": "Chủ thể",
+    "background": "Hậu cảnh"
+  },
+  "withinRange": "Trong vùng nét",
+  "outsideRange": "Ngoài vùng nét",
+  "range": "Độ sâu trường ảnh",
+  "near": "Giới hạn gần",
+  "far": "Giới hạn xa",
+  "total": "Tổng độ sâu",
+  "hyperfocal": "Khoảng cách siêu tiêu cự",
+  "infinity": "Vô cực",
+  "article": {
+    "apertureTitle": "So sánh độ sâu trường ảnh ở các khẩu độ khác nhau",
+    "apertureBody": "Chọn định dạng cảm biến, tiêu cự và khẩu độ, sau đó đặt khoảng cách lấy nét. Bạn cũng có thể chọn một trong ba đối tượng để lấy nét trực tiếp. Với ống kính 50 mm trên máy full-frame lấy nét ở 4 m, khẩu độ f/2.8 cho vùng nét ước tính từ 3,53 m đến 4,61 m. Ở f/11, vùng này mở rộng từ khoảng 2,63 m đến 8,36 m và bao gồm cả đối tượng ở hậu cảnh.",
+    "limitsTitle": "Đọc giới hạn gần và xa của vùng nét",
+    "limitsBody": "Giới hạn gần là khoảng cách gần nhất trông đủ nét, còn giới hạn xa là khoảng cách xa nhất. Mở khẩu lớn hơn, tức giảm chỉ số f, sẽ thu hẹp vùng nét. Khi các thông số khác giữ nguyên, tăng tiêu cự hoặc lấy nét gần hơn cũng làm vùng nét thu hẹp.",
+    "sharpnessTitle": "Khi nào ảnh được xem là đủ nét?",
+    "sharpnessBody": "Độ nét giảm dần khi ra xa mặt phẳng lấy nét. Công cụ tính theo mô hình thấu kính mỏng và dùng kích thước vòng nhòe điển hình cho từng định dạng cảm biến. Đây là kích thước lớn nhất mà một điểm nhòe vẫn được tính là đủ nét. Họa tiết trong bản xem trước minh họa độ mờ tương đối ở ba khoảng cách. Kích thước bản in và khoảng cách xem ảnh cũng ảnh hưởng đến độ nét cảm nhận được.",
+    "hyperfocalTitle": "Khi giới hạn xa đạt đến vô cực",
+    "hyperfocalBody": "Khoảng cách siêu tiêu cự là khoảng cách lấy nét gần nhất vẫn giữ vô cực trong vùng nét với khẩu độ, tiêu cự và cảm biến đã chọn. Khi lấy nét ở khoảng cách này, giới hạn gần bằng khoảng một nửa khoảng cách siêu tiêu cự. Dùng giá trị này để ước tính xem tiền cảnh và cảnh vật ở xa có thể cùng trông rõ nét trong ảnh phong cảnh hay không."
+  }
+}

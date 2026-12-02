@@ -1,0 +1,37 @@
+{
+  "sensor": "Sensorformat",
+  "formats": {
+    "fullFrame": "Fullformat",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "aperture": "Bländare",
+  "focalLength": "Brännvidd",
+  "focusDistance": "Fokusavstånd",
+  "preview": "Förhandsvisning av skärpan",
+  "focusHint": "Välj ett objekt för att fokusera på det avståndet.",
+  "targets": {
+    "foreground": "Förgrund",
+    "subject": "Motiv",
+    "background": "Bakgrund"
+  },
+  "withinRange": "Inom skärpedjupet",
+  "outsideRange": "Utanför skärpedjupet",
+  "range": "Skärpedjup",
+  "near": "Främre gräns",
+  "far": "Bakre gräns",
+  "total": "Totalt skärpedjup",
+  "hyperfocal": "Hyperfokalt avstånd",
+  "infinity": "Oändligt",
+  "article": {
+    "apertureTitle": "Jämför skärpedjup vid olika bländare",
+    "apertureBody": "Välj sensorformat, brännvidd och bländare och ställ sedan in fokusavståndet. Du kan också välja något av de tre objekten att fokusera på. Med ett 50 mm-objektiv på fullformat, fokuserat på 4 m, blir det uppskattade skärpedjupet vid f/2,8 från 3,53 m till 4,61 m. Vid f/11 sträcker det sig från cirka 2,63 m till 8,36 m, så att även objektet i bakgrunden hamnar inom skärpedjupet.",
+    "limitsTitle": "Läs av skärpedjupets främre och bakre gräns",
+    "limitsBody": "Den främre gränsen är det kortaste avstånd där något ser tillräckligt skarpt ut. Den bakre gränsen är det längsta. En större bländaröppning, som anges med ett lägre bländartal, ger ett mindre skärpedjup. Om övriga inställningar är oförändrade ger en längre brännvidd eller ett kortare fokusavstånd också ett mindre skärpedjup.",
+    "sharpnessTitle": "När är något tillräckligt skarpt?",
+    "sharpnessBody": "Skärpan avtar gradvis ju längre från fokusplanet ett objekt befinner sig. Beräkningen utgår från en tunn lins och en typisk oskärpecirkel för varje sensorformat. Cirkelns diameter anger hur stor en oskarp punkt får vara för att räknas som tillräckligt skarp. Testmönstren visar den relativa oskärpan på tre avstånd. Utskriftens storlek och betraktningsavståndet påverkar också hur skarpt ett foto ser ut.",
+    "hyperfocalTitle": "När den bakre gränsen når oändligheten",
+    "hyperfocalBody": "Det hyperfokala avståndet är det kortaste fokusavstånd som ger skärpedjup ända till oändligheten med den valda bländaren, brännvidden och sensorstorleken. När du fokuserar på det avståndet ligger den främre gränsen ungefär på halva det hyperfokala avståndet. Använd värdet för att bedöma om både förgrunden och landskapet i fjärran kan se skarpa ut."
+  }
+}

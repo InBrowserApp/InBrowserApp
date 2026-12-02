@@ -1,0 +1,37 @@
+{
+  "sensor": "Sensorformat",
+  "formats": {
+    "fullFrame": "Vollformat",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "aperture": "Blende",
+  "focalLength": "Brennweite",
+  "focusDistance": "Fokusentfernung",
+  "preview": "Schärfevorschau",
+  "focusHint": "Wähle ein Motiv aus, um auf seine Entfernung scharfzustellen.",
+  "targets": {
+    "foreground": "Vordergrund",
+    "subject": "Hauptmotiv",
+    "background": "Hintergrund"
+  },
+  "withinRange": "Im Schärfebereich",
+  "outsideRange": "Außerhalb des Schärfebereichs",
+  "range": "Schärfentiefe",
+  "near": "Nahgrenze",
+  "far": "Ferngrenze",
+  "total": "Tiefe des Schärfebereichs",
+  "hyperfocal": "Hyperfokale Distanz",
+  "infinity": "Unendlich",
+  "article": {
+    "apertureTitle": "Schärfentiefe bei verschiedenen Blenden vergleichen",
+    "apertureBody": "Wähle Sensorformat, Brennweite und Blende und stelle dann die Fokusentfernung ein. Alternativ kannst du auf eines der drei Motive scharfstellen. Mit 50 mm Brennweite im Vollformat und einer Fokusentfernung von 4 m reicht der geschätzte Schärfebereich bei f/2,8 von 3,53 m bis 4,61 m. Bei f/11 reicht er etwa von 2,63 m bis 8,36 m und schließt damit auch das Motiv im Hintergrund ein.",
+    "limitsTitle": "Nahgrenze und Ferngrenze ablesen",
+    "limitsBody": "Die Nahgrenze ist die kürzeste Entfernung, in der ein Motiv ausreichend scharf erscheint, die Ferngrenze die größte. Eine weiter geöffnete Blende hat eine kleinere Blendenzahl und ergibt einen schmaleren Schärfebereich. Bei sonst gleichen Einstellungen verringern auch eine längere Brennweite oder eine kürzere Fokusentfernung die Schärfentiefe.",
+    "sharpnessTitle": "Wann ein Motiv ausreichend scharf erscheint",
+    "sharpnessBody": "Je weiter ein Motiv von der eingestellten Schärfeebene entfernt ist, desto unschärfer erscheint es. Der Rechner verwendet ein Modell mit einer dünnen Linse und für jedes Sensorformat einen typischen zulässigen Zerstreuungskreis. Dieser legt fest, wie groß ein Unschärfefleck sein darf, um in der Berechnung noch als scharf zu gelten. Die Testmuster zeigen die relative Unschärfe bei drei Entfernungen. Die Druckgröße und der Betrachtungsabstand beeinflussen ebenfalls, wie scharf ein Foto wirkt.",
+    "hyperfocalTitle": "Wann die Ferngrenze im Unendlichen liegt",
+    "hyperfocalBody": "Die hyperfokale Distanz ist bei der gewählten Blende, Brennweite und Sensorgröße die kürzeste Fokusentfernung, bei der auch unendlich weit entfernte Motive innerhalb des Schärfebereichs liegen. Wenn du auf diese Entfernung scharfstellst, liegt die Nahgrenze ungefähr bei der Hälfte der hyperfokalen Distanz. Damit kannst du abschätzen, ob in einem Landschaftsfoto der Vordergrund und weit entfernte Motive ausreichend scharf erscheinen."
+  }
+}

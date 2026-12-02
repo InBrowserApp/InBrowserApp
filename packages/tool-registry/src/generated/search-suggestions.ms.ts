@@ -783,6 +783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dependency-tree-editor",
   },
   {
+    category: "image",
+    name: "Simulator Kedalaman Medan",
+    slug: "depth-of-field-simulator",
+  },
+  {
     category: "misc",
     name: "Maklumat Peranti",
     slug: "device-information",

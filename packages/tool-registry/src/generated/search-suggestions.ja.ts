@@ -783,6 +783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dependency-tree-editor",
   },
   {
+    category: "image",
+    name: "被写界深度シミュレーター",
+    slug: "depth-of-field-simulator",
+  },
+  {
     category: "misc",
     name: "デバイス情報",
     slug: "device-information",

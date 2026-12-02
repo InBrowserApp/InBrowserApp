@@ -206,6 +206,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dc-circuit-lab": () => import("@tool/dc-circuit-lab/page"),
   "dead-pixel-test": () => import("@tool/dead-pixel-test/page"),
   "dependency-tree-editor": () => import("@tool/dependency-tree-editor/page"),
+  "depth-of-field-simulator": () =>
+    import("@tool/depth-of-field-simulator/page"),
   "device-information": () => import("@tool/device-information/page"),
   "dicom-viewer": () => import("@tool/dicom-viewer/page"),
   "djvu-to-pdf-converter": () => import("@tool/djvu-to-pdf-converter/page"),

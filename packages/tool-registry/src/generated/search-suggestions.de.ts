@@ -783,6 +783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dependency-tree-editor",
   },
   {
+    category: "image",
+    name: "Schärfentiefe-Simulator",
+    slug: "depth-of-field-simulator",
+  },
+  {
     category: "misc",
     name: "Geräteinformationen",
     slug: "device-information",

@@ -20081,6 +20081,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "depth-of-field-simulator",
+    category: "image",
+    icon: "layers",
+    tags: [
+      "photography",
+      "depth of field",
+      "focus",
+      "aperture",
+      "circle of confusion",
+      "hyperfocal",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي عمق المجال",
+        description:
+          "عاين ضبابية المقدّمة والخلفية عند تغيير فتحة العدسة والبعد البؤري ومسافة التركيز. احسب الحدّ القريب والحدّ البعيد لعمق المجال والمسافة فوق البؤرية.",
+      },
+      de: {
+        name: "Schärfentiefe-Simulator",
+        description:
+          "Sieh, wie Blende, Brennweite und Fokusentfernung die Unschärfe in Vorder- und Hintergrund verändern. Berechne Nahgrenze, Ferngrenze und hyperfokale Distanz.",
+      },
+      en: {
+        name: "Depth of Field Simulator",
+        description:
+          "Preview foreground and background blur as you change aperture, focal length, and focus distance. Calculate near and far focus limits and hyperfocal distance.",
+      },
+      es: {
+        name: "Simulador de profundidad de campo",
+        description:
+          "Previsualiza el desenfoque del primer plano y del fondo al cambiar la apertura, la distancia focal y la distancia de enfoque. Calcula los límites cercano y lejano de la profundidad de campo y la distancia hiperfocal.",
+      },
+      fr: {
+        name: "Simulateur de profondeur de champ",
+        description:
+          "Visualisez le flou du premier plan et de l’arrière-plan selon l’ouverture, la focale et la distance de mise au point. Calculez les limites de netteté et la distance hyperfocale.",
+      },
+      he: {
+        name: "סימולטור עומק שדה",
+        description:
+          "ראו איך הצמצם, אורך המוקד ומרחק המיקוד משפיעים על טשטוש הרקע וקדמת התמונה. חשבו את גבולות עומק השדה ואת המרחק ההיפרפוקלי.",
+      },
+      hi: {
+        name: "डेप्थ ऑफ़ फ़ील्ड सिम्युलेटर",
+        description:
+          "अपर्चर, फ़ोकल लेंथ और फ़ोकस दूरी बदलकर देखें कि सामने और पीछे का हिस्सा कितना धुँधला दिखता है। शार्प दिखने की नज़दीकी और दूर की सीमाएँ तथा हाइपरफ़ोकल दूरी निकालें।",
+      },
+      id: {
+        name: "Simulator Kedalaman Bidang",
+        description:
+          "Lihat keburaman latar depan dan belakang saat Anda mengubah apertur, panjang fokus, dan jarak fokus. Hitung batas fokus dekat dan jauh serta jarak hiperfokal.",
+      },
+      it: {
+        name: "Simulatore di profondità di campo",
+        description:
+          "Osserva la sfocatura di primo piano e sfondo al variare di apertura, focale e distanza di messa a fuoco. Calcola i limiti di nitidezza e la distanza iperfocale.",
+      },
+      ja: {
+        name: "被写界深度シミュレーター",
+        description:
+          "絞り、焦点距離、ピントを合わせる距離を変えて、前景と背景のぼけ方をプレビュー。被写界深度の近点・遠点と過焦点距離も計算できます。",
+      },
+      ko: {
+        name: "피사계 심도 시뮬레이터",
+        description:
+          "조리개, 초점 거리, 초점을 맞추는 거리에 따라 전경과 배경이 얼마나 흐려지는지 확인하세요. 선명 범위의 근거리·원거리 한계와 과초점 거리를 계산합니다.",
+      },
+      ms: {
+        name: "Simulator Kedalaman Medan",
+        description:
+          "Pratonton kekaburan latar depan dan latar belakang apabila apertur, panjang fokus dan jarak fokus berubah. Kira had fokus dekat dan jauh serta jarak hiperfokal.",
+      },
+      nl: {
+        name: "Scherptedieptesimulator",
+        description:
+          "Bekijk hoe diafragma, brandpuntsafstand en scherpstelafstand de onscherpte in de voor- en achtergrond beïnvloeden. Bereken de scherptedieptegrenzen en de hyperfocale afstand.",
+      },
+      no: {
+        name: "Simulator for dybdeskarphet",
+        description:
+          "Se hvordan blender, brennvidde og fokusavstand påvirker uskarpheten i for- og bakgrunnen. Beregn grensene for dybdeskarphet og hyperfokalavstanden.",
+      },
+      pl: {
+        name: "Symulator głębi ostrości",
+        description:
+          "Sprawdź, jak przysłona, ogniskowa i odległość ostrzenia wpływają na rozmycie pierwszego planu i tła. Oblicz granice głębi ostrości i odległość hiperfokalną.",
+      },
+      pt: {
+        name: "Simulador de profundidade de campo",
+        description:
+          "Veja o desfoque no primeiro plano e no fundo ao mudar a abertura, a distância focal e a distância de foco. Calcule os limites de nitidez e a distância hiperfocal.",
+      },
+      ru: {
+        name: "Симулятор глубины резкости",
+        description:
+          "Посмотрите, как диафрагма, фокусное расстояние и дистанция фокусировки влияют на размытие переднего и заднего плана. Рассчитайте границы ГРИП и гиперфокальное расстояние.",
+      },
+      sv: {
+        name: "Simulator för skärpedjup",
+        description:
+          "Se hur bländare, brännvidd och fokusavstånd påverkar oskärpan i förgrund och bakgrund. Beräkna skärpedjupets gränser och det hyperfokala avståndet.",
+      },
+      th: {
+        name: "เครื่องมือจำลองระยะชัดลึก",
+        description:
+          "ดูความเบลอของฉากหน้าและฉากหลังเมื่อเปลี่ยนรูรับแสง ทางยาวโฟกัส และระยะโฟกัส พร้อมคำนวณขอบเขตความชัดด้านใกล้ ด้านไกล และระยะไฮเปอร์โฟกัส",
+      },
+      tr: {
+        name: "Alan Derinliği Simülatörü",
+        description:
+          "Diyafram, odak uzaklığı ve netleme mesafesi değiştiğinde ön ve arka planın nasıl bulanıklaştığını görün. Alan derinliği sınırlarını ve hiperfokal mesafeyi hesaplayın.",
+      },
+      vi: {
+        name: "Mô phỏng độ sâu trường ảnh",
+        description:
+          "Xem độ mờ của tiền cảnh và hậu cảnh khi đổi khẩu độ, tiêu cự và khoảng cách lấy nét. Tính giới hạn gần, giới hạn xa và khoảng cách siêu tiêu cự.",
+      },
+      "zh-CN": {
+        name: "景深模拟器",
+        description:
+          "调整光圈、焦距和对焦距离，预览前景和背景的虚化效果，并计算景深近界、景深远界和超焦距。",
+      },
+      "zh-TW": {
+        name: "景深模擬器",
+        description:
+          "調整光圈、焦距和對焦距離，預覽前景與背景的模糊程度，並計算景深近界、景深遠界和超焦距。",
+      },
+    },
+  },
+  {
     slug: "device-information",
     category: "misc",
     icon: "wrench",

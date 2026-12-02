@@ -1,0 +1,37 @@
+{
+  "sensor": "Format sensor",
+  "formats": {
+    "fullFrame": "Bingkai penuh",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "aperture": "Apertur",
+  "focalLength": "Panjang fokus",
+  "focusDistance": "Jarak fokus",
+  "preview": "Pratonton fokus",
+  "focusHint": "Pilih sasaran untuk memfokuskan lensa pada jarak itu.",
+  "targets": {
+    "foreground": "Latar depan",
+    "subject": "Subjek",
+    "background": "Latar belakang"
+  },
+  "withinRange": "Dalam julat ketajaman",
+  "outsideRange": "Di luar julat ketajaman",
+  "range": "Kedalaman medan",
+  "near": "Had dekat",
+  "far": "Had jauh",
+  "total": "Jumlah kedalaman",
+  "hyperfocal": "Jarak hiperfokal",
+  "infinity": "Infiniti",
+  "article": {
+    "apertureTitle": "Bandingkan kedalaman medan pada pelbagai apertur",
+    "apertureBody": "Pilih format sensor, panjang fokus dan apertur, kemudian tetapkan jarak fokus. Anda juga boleh memilih mana-mana daripada tiga sasaran untuk memfokuskan lensa padanya. Bagi lensa 50 mm pada kamera bingkai penuh yang difokuskan pada jarak 4 m, anggaran julat ketajaman pada f/2.8 ialah 3.53 m hingga 4.61 m. Pada f/11, julat ini meluas kepada kira-kira 2.63 m hingga 8.36 m dan merangkumi sasaran di latar belakang.",
+    "limitsTitle": "Cara membaca had fokus dekat dan jauh",
+    "limitsBody": "Had dekat ialah jarak paling hampir yang masih kelihatan cukup tajam, manakala had jauh ialah jarak paling jauh yang masih cukup tajam. Apertur yang lebih luas, ditunjukkan oleh nombor-f yang lebih kecil, mengecilkan julat ini. Jika tetapan lain kekal sama, panjang fokus yang lebih panjang atau jarak fokus yang lebih dekat turut mengecilkan julat.",
+    "sharpnessTitle": "Apakah yang dikira cukup tajam",
+    "sharpnessBody": "Ketajaman berkurang secara beransur-ansur semakin jauh sesuatu daripada jarak fokus. Pengiraan menggunakan model lensa nipis dan saiz bulatan kabur (circle of confusion) yang lazim bagi setiap format sensor. Saiz ini menentukan titik kabur terbesar yang masih dikira cukup tajam dalam pengiraan. Corak pada pratonton menunjukkan perbandingan kekaburan pada tiga jarak. Saiz cetakan dan jarak melihat foto turut mempengaruhi ketajaman yang kelihatan.",
+    "hyperfocalTitle": "Apabila had jauh mencapai infiniti",
+    "hyperfocalBody": "Jarak hiperfokal ialah jarak fokus paling dekat yang membolehkan objek pada jarak infiniti kekal dalam julat kedalaman medan bagi apertur, panjang fokus dan sensor yang dipilih. Apabila anda memfokuskan lensa pada jarak ini, had dekatnya kira-kira separuh daripada jarak hiperfokal. Gunakan bacaan ini untuk menilai sama ada latar depan dan pemandangan jauh boleh kelihatan tajam serentak dalam foto landskap."
+  }
+}
