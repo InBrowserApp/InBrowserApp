@@ -1,0 +1,4 @@
+{
+  "name": "Go SGF Editor",
+  "description": "Open and replay a Go SGF game, record moves and passes, explore variations, and edit comments. Copy or download the updated SGF file."
+}

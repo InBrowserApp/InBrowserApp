@@ -30872,6 +30872,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "go-sgf-editor",
+    category: "misc",
+    icon: "layout-grid",
+    tags: ["go", "SGF", "weiqi", "baduk", "kifu", "game record", "variations"],
+    locales: {
+      ar: {
+        name: "محرّر سجلات لعبة غو (SGF)",
+        description:
+          "افتح سجل مباراة غو بصيغة SGF واستعرضها نقلةً بنقلة. سجّل النقلات وتمرير الأدوار، وتصفّح التفرّعات وحرّر التعليقات. انسخ سجل SGF المحدّث أو نزّله.",
+      },
+      de: {
+        name: "SGF-Editor für Go",
+        description:
+          "Öffne eine Go-Partie als SGF-Datei und spiele sie nach. Zeichne Züge und Passzüge auf, erkunde Varianten und bearbeite Kommentare. Kopiere die bearbeitete SGF-Datei oder lade sie herunter.",
+      },
+      en: {
+        name: "Go SGF Editor",
+        description:
+          "Open and replay a Go SGF game, record moves and passes, explore variations, and edit comments. Copy or download the updated SGF file.",
+      },
+      es: {
+        name: "Editor de partidas de go (SGF)",
+        description:
+          "Abre y reproduce partidas de go en SGF. Registra jugadas y pases, explora variantes, edita comentarios y copia o descarga el archivo SGF actualizado.",
+      },
+      fr: {
+        name: "Éditeur de parties de go (SGF)",
+        description:
+          "Ouvrez et rejouez une partie de go au format SGF. Notez les coups et les passes, explorez les variantes, modifiez les commentaires et copiez ou téléchargez le SGF mis à jour.",
+      },
+      he: {
+        name: "עורך משחקי גו (SGF)",
+        description:
+          "פתחו ושחזרו משחקי גו שנשמרו בפורמט SGF. תעדו מהלכים ודילוגים, עיינו בהסתעפויות וערכו הערות. העתיקו או הורידו את ה־SGF המעודכן.",
+      },
+      hi: {
+        name: "गो SGF एडिटर",
+        description:
+          "गो की SGF बाज़ी खोलें और चालें दोबारा देखें। चालें और पास दर्ज करें, वैकल्पिक चालक्रम देखें और टिप्पणियाँ संपादित करें। बदली हुई SGF फ़ाइल कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor SGF Go (Weiqi)",
+        description:
+          "Buka dan putar ulang partai Go dari SGF. Catat langkah dan giliran yang dilewati, telusuri variasi, dan edit komentar. Salin atau unduh SGF yang telah diperbarui.",
+      },
+      it: {
+        name: "Editor di partite di Go (SGF)",
+        description:
+          "Apri e ripercorri una partita di Go in formato SGF. Registra mosse e passi, esplora le varianti, modifica i commenti e copia o scarica il file SGF aggiornato.",
+      },
+      ja: {
+        name: "囲碁棋譜エディター（SGF）",
+        description:
+          "囲碁の SGF 棋譜を開いて再生し、着手やパスの記録、変化の確認、コメントの編集ができます。編集した SGF はコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "바둑 기보 편집기 (SGF)",
+        description:
+          "바둑 SGF 기보를 열어 재생하고, 착수와 패스를 기록하며, 변화도를 살펴보고 주석을 편집하세요. 수정한 SGF를 복사하거나 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting SGF Go (Weiqi)",
+        description:
+          "Buka dan lihat semula permainan Go daripada SGF. Catat langkah dan giliran yang dilangkau, terokai variasi dan sunting ulasan. Salin atau muat turun SGF yang dikemas kini.",
+      },
+      nl: {
+        name: "SGF-editor voor go",
+        description:
+          "Open een go-partij als SGF-bestand en speel die na. Leg zetten en passen vast, bekijk varianten en bewerk opmerkingen. Kopieer of download de bijgewerkte SGF.",
+      },
+      no: {
+        name: "SGF-redigering for Go",
+        description:
+          "Åpne et Go-parti fra en SGF-fil og spill gjennom det. Registrer trekk og pass, følg varianter og rediger kommentarer. Kopier eller last ned den oppdaterte SGF-filen.",
+      },
+      pl: {
+        name: "Edytor partii go (SGF)",
+        description:
+          "Otwórz i odtwórz partię go z pliku SGF. Zapisuj ruchy i pasy, przeglądaj warianty i edytuj komentarze. Skopiuj lub pobierz zaktualizowany zapis SGF.",
+      },
+      pt: {
+        name: "Editor de partidas de Go (SGF)",
+        description:
+          "Abra e reveja partidas de Go em SGF. Registre lances e passes, explore variantes, edite comentários e copie ou baixe o arquivo SGF atualizado.",
+      },
+      ru: {
+        name: "Редактор партий го (SGF)",
+        description:
+          "Открывайте и просматривайте партии го из SGF. Записывайте ходы и пасы, разбирайте варианты и редактируйте комментарии. Копируйте или скачивайте обновлённую запись SGF.",
+      },
+      sv: {
+        name: "SGF-redigerare för go",
+        description:
+          "Öppna och spela igenom ett goparti från en SGF-fil. Registrera drag och pass, följ varianter och redigera kommentarer. Kopiera eller ladda ned den uppdaterade SGF-filen.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขบันทึกหมากล้อม SGF",
+        description:
+          "เปิดไฟล์ SGF เพื่อดูเกมหมากล้อมย้อนหลัง บันทึกการเดินหมากและการผ่านตา ดูแนวเดินทางเลือก และแก้ไขคำอธิบาย คัดลอกหรือดาวน์โหลดไฟล์ SGF ที่แก้ไขแล้ว",
+      },
+      tr: {
+        name: "Go SGF Düzenleyicisi",
+        description:
+          "SGF biçimindeki Go partilerini açıp adım adım izleyin. Hamleleri ve pasları kaydedin, varyantları inceleyin ve yorumları düzenleyin. Güncellenen SGF kaydını kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa kỳ phổ cờ vây (SGF)",
+        description:
+          "Mở và xem lại ván cờ vây từ tệp SGF, ghi các nước đi và lượt bỏ qua, theo dõi các biến và sửa chú thích. Sao chép hoặc tải tệp SGF đã chỉnh sửa.",
+      },
+      "zh-CN": {
+        name: "围棋棋谱编辑器（SGF）",
+        description:
+          "打开 SGF 棋谱并逐手回放，记录落子和停一手，查看变化并编辑注释。支持复制棋谱文本或下载更新后的 SGF 文件。",
+      },
+      "zh-TW": {
+        name: "圍棋棋譜編輯器（SGF）",
+        description:
+          "開啟 SGF 棋譜並逐手重播，記錄落子與停一手、瀏覽變化並編輯註解。可複製棋譜文字或下載更新後的 SGF 檔案。",
+      },
+    },
+  },
+  {
     slug: "gpu-information",
     category: "web",
     icon: "cpu",
@@ -75860,6 +75983,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "SVG 檢視器",
         description:
           "在本機開啟 SVG 與 SVGZ 向量圖。放大、平移向量圖像、檢查尺寸，並切換透明度背景。",
+      },
+    },
+  },
+  {
+    slug: "syntax-tree-generator",
+    category: "diagram",
+    icon: "list-tree",
+    tags: [
+      "syntax tree",
+      "constituency tree",
+      "phrase structure",
+      "labeled brackets",
+      "linguistics",
+      "tree diagram",
+      "svg",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أشجار التركيب النحوي",
+        description:
+          "ارسم شجرة تركيب نحوي من نص بتسميات بين أقواس مربّعة أو مستديرة. عدّل بنية المركّبات وعاين شجرة المكوّنات ونزّلها بصيغة SVG قابلة لتغيير الحجم.",
+      },
+      de: {
+        name: "Syntaxbaum-Generator",
+        description:
+          "Erstelle einen Syntaxbaum aus beschrifteten eckigen oder runden Klammern. Bearbeite die Phrasenstruktur, prüfe den Konstituentenbaum in der Vorschau und lade ihn als SVG herunter.",
+      },
+      en: {
+        name: "Syntax Tree Generator",
+        description:
+          "Draw a syntax tree from labeled brackets or parentheses. Edit your phrase structure, preview the constituency tree, and download it as a scalable SVG.",
+      },
+      es: {
+        name: "Generador de árboles sintácticos",
+        description:
+          "Dibuja un árbol sintáctico a partir de etiquetas entre corchetes o paréntesis. Edita la estructura de constituyentes, consulta la vista previa y descarga el árbol como SVG escalable.",
+      },
+      fr: {
+        name: "Générateur d’arbres syntaxiques",
+        description:
+          "Dessinez un arbre syntaxique à partir d’une notation étiquetée entre crochets ou parenthèses. Modifiez la structure en constituants, visualisez le résultat et téléchargez-le en SVG.",
+      },
+      he: {
+        name: "מחולל עצים תחביריים",
+        description:
+          "צרו עץ תחבירי מתוויות בסוגריים מרובעים או עגולים. ערכו את מבנה הצירופים, צפו בעץ הרכיבים והורידו אותו כקובץ SVG שאפשר לשנות את גודלו.",
+      },
+      hi: {
+        name: "वाक्यविन्यास वृक्ष जनरेटर",
+        description:
+          "वर्ग या गोल कोष्ठकों में लेबल देकर वाक्यविन्यास का वृक्ष आरेख बनाएँ। पदबंधों की संरचना संपादित करें, वाक्य के घटकों का आरेख देखें और उसे SVG वेक्टर फ़ाइल में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Pohon Sintaksis",
+        description:
+          "Gambar pohon sintaksis dari notasi kurung siku atau kurung biasa berlabel. Edit struktur frasa, lihat pratinjau pohon konstituen, lalu unduh gambar vektor SVG.",
+      },
+      it: {
+        name: "Generatore di alberi sintattici",
+        description:
+          "Disegna un albero sintattico a partire da parentesi quadre o tonde con etichette. Modifica la struttura dei costituenti, controlla l’anteprima e scarica il diagramma in SVG.",
+      },
+      ja: {
+        name: "構文木ジェネレーター",
+        description:
+          "ラベル付きの角括弧や丸括弧から構文木を作成。句構造を編集し、構成素の樹形図をプレビューして、拡大しても鮮明なSVGとしてダウンロードできます。",
+      },
+      ko: {
+        name: "통사 수형도 생성기",
+        description:
+          "라벨이 붙은 대괄호나 소괄호로 통사 수형도를 그립니다. 구 구조를 편집하고 구성소 수형도를 미리 본 뒤 크기를 조절할 수 있는 SVG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Rajah Pohon Sintaksis",
+        description:
+          "Lukis rajah pohon sintaksis daripada notasi kurungan siku atau kurungan bulat berlabel. Sunting struktur frasa, pratonton pohon konstituen dan muat turun imej vektor SVG.",
+      },
+      nl: {
+        name: "Generator voor syntactische bomen",
+        description:
+          "Teken een syntactische boom met labels tussen vierkante of ronde haakjes. Bewerk de zinsstructuur, bekijk de constituentenboom en download die als schaalbare SVG.",
+      },
+      no: {
+        name: "Generator for syntakstrær",
+        description:
+          "Tegn et syntakstre med etiketter i hakeparenteser eller vanlige parenteser. Rediger frasestrukturen, se treet og last det ned som en skalerbar SVG-fil.",
+      },
+      pl: {
+        name: "Generator drzew składniowych",
+        description:
+          "Rysuj drzewa składniowe na podstawie zapisu z etykietami w nawiasach kwadratowych lub okrągłych. Edytuj strukturę fraz, sprawdź podgląd drzewa składników i pobierz skalowalny plik SVG.",
+      },
+      pt: {
+        name: "Gerador de árvores sintáticas",
+        description:
+          "Desenhe uma árvore sintática a partir de rótulos entre colchetes ou parênteses. Edite a estrutura dos constituintes, confira a prévia e baixe o diagrama em SVG.",
+      },
+      ru: {
+        name: "Генератор синтаксических деревьев",
+        description:
+          "Стройте синтаксические деревья по записи с метками в квадратных или круглых скобках. Редактируйте структуру фраз, просматривайте дерево составляющих и скачивайте его как масштабируемое изображение SVG.",
+      },
+      sv: {
+        name: "Generator för syntaxträd",
+        description:
+          "Rita ett syntaxträd med etiketter inom hakparenteser eller vanliga parenteser. Redigera frasstrukturen, granska trädet och ladda ner det som en skalbar SVG-bild.",
+      },
+      th: {
+        name: "เครื่องมือวาดแผนภูมิต้นไม้ทางวากยสัมพันธ์",
+        description:
+          "วาดแผนภูมิต้นไม้ทางวากยสัมพันธ์จากวงเล็บเหลี่ยมหรือวงเล็บกลมที่มีป้ายกำกับ แก้ไขโครงสร้างวลี ดูแผนภูมิองค์ประกอบของประโยค แล้วดาวน์โหลดเป็นภาพเวกเตอร์ SVG",
+      },
+      tr: {
+        name: "Sözdizim Ağacı Oluşturucu",
+        description:
+          "Köşeli veya yuvarlak parantezlerle etiketlenmiş metinden sözdizim ağacı çizin. Öbek yapısını düzenleyin, ağacı önizleyin ve ölçeklenebilir SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ cây cú pháp",
+        description:
+          "Vẽ cây cú pháp từ ký pháp ngoặc vuông hoặc ngoặc tròn có nhãn. Chỉnh sửa cấu trúc cụm từ, xem trước cây cú pháp thành phần và tải ảnh vectơ SVG xuống.",
+      },
+      "zh-CN": {
+        name: "句法树生成器",
+        description:
+          "通过带标签的方括号或圆括号绘制句法树。编辑短语结构、预览成分句法树，并下载可缩放的 SVG 图片。",
+      },
+      "zh-TW": {
+        name: "句法樹產生器",
+        description:
+          "透過帶標籤的方括號或圓括號繪製句法樹。編輯詞組結構、預覽成分句法樹，並下載可縮放的 SVG 圖片。",
       },
     },
   },

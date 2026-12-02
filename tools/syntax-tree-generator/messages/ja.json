@@ -1,0 +1,17 @@
+{
+  "notation": "括弧表記",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "入力例を読み込む",
+  "clear": "テキストを消去",
+  "preview": "構文木",
+  "empty": "ラベル付きの木構造を入力すると、ここに図が表示されます。",
+  "download": "SVGをダウンロード",
+  "location": "{line} 行目、{column} 列目",
+  "errors": {
+    "missingLabel": "開き括弧の後にラベルを追加してください。",
+    "unclosed": "ここで開いたグループを閉じてください。",
+    "wrongClose": "このグループの開き括弧に対応する閉じ括弧を使ってください。",
+    "unexpectedClose": "この閉じ括弧を削除するか、対応する開き括弧を追加してください。",
+    "extraContent": "木全体を一組の括弧で囲んでください。"
+  }
+}

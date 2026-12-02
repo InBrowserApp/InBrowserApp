@@ -1,0 +1,17 @@
+{
+  "notation": "Klammerschreibweise",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Beispiel laden",
+  "clear": "Text löschen",
+  "preview": "Syntaxbaum",
+  "empty": "Gib einen beschrifteten Baum ein, um hier das Diagramm zu sehen.",
+  "download": "SVG herunterladen",
+  "location": "Zeile {line}, Spalte {column}",
+  "errors": {
+    "missingLabel": "Füge nach der öffnenden Klammer eine Bezeichnung hinzu.",
+    "unclosed": "Schließe die Gruppe, die hier beginnt.",
+    "wrongClose": "Verwende die passende schließende Klammer für diese Gruppe.",
+    "unexpectedClose": "Entferne diese schließende Klammer oder ergänze die passende öffnende Klammer.",
+    "extraContent": "Fasse den gesamten Baum in einem äußeren Klammerpaar zusammen."
+  }
+}

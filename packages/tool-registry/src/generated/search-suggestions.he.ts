@@ -1203,6 +1203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
+    category: "misc",
+    name: "עורך משחקי גו (SGF)",
+    slug: "go-sgf-editor",
+  },
+  {
     category: "web",
     name: "מידע על ה-GPU",
     slug: "gpu-information",
@@ -2961,6 +2966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "מציג SVG",
     slug: "svg-viewer",
+  },
+  {
+    category: "diagram",
+    name: "מחולל עצים תחביריים",
+    slug: "syntax-tree-generator",
   },
   {
     category: "geo",

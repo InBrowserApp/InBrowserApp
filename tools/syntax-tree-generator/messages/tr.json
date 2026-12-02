@@ -1,0 +1,17 @@
+{
+  "notation": "Parantezli gösterim",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Örnek yükle",
+  "clear": "Metni temizle",
+  "preview": "Sözdizim ağacı",
+  "empty": "Diyagramı burada görmek için etiketli bir ağaç girin.",
+  "download": "SVG indir",
+  "location": "Satır {line}, sütun {column}",
+  "errors": {
+    "missingLabel": "Açılış parantezinden sonra bir etiket ekleyin.",
+    "unclosed": "Burada başlayan grubu kapatın.",
+    "wrongClose": "Bu grubun açılış parantezine uygun kapanış parantezini kullanın.",
+    "unexpectedClose": "Bu kapanış parantezini kaldırın veya eşleşen açılış parantezini ekleyin.",
+    "extraContent": "Ağacın tamamını tek bir dış parantez çifti içine alın."
+  }
+}

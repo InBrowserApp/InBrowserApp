@@ -22082,6 +22082,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "go-sgf-editor",
+    language: "ar",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "de",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "en",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "es",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "fr",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "he",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "hi",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "id",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "it",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "ja",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "ko",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "ms",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "nl",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "no",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "pl",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "pt",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "ru",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "sv",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "th",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "tr",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "vi",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "gpu-information",
     language: "ar",
   },
@@ -54463,6 +54555,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "svg-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "ar",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "de",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "en",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "es",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "fr",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "he",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "hi",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "id",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "it",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "ja",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "ko",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "ms",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "nl",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "no",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "pl",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "pt",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "ru",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "sv",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "th",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "tr",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "vi",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "syntax-tree-generator",
     language: "zh-TW",
   },
   {

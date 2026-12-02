@@ -1203,6 +1203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
+    category: "misc",
+    name: "SGF-editor voor go",
+    slug: "go-sgf-editor",
+  },
+  {
     category: "web",
     name: "GPU-informatie",
     slug: "gpu-information",
@@ -2961,6 +2966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "SVG-viewer",
     slug: "svg-viewer",
+  },
+  {
+    category: "diagram",
+    name: "Generator voor syntactische bomen",
+    slug: "syntax-tree-generator",
   },
   {
     category: "geo",

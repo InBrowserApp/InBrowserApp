@@ -1203,6 +1203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
+    category: "misc",
+    name: "Trình chỉnh sửa kỳ phổ cờ vây (SGF)",
+    slug: "go-sgf-editor",
+  },
+  {
     category: "web",
     name: "Thông tin GPU",
     slug: "gpu-information",
@@ -2961,6 +2966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Trình xem SVG",
     slug: "svg-viewer",
+  },
+  {
+    category: "diagram",
+    name: "Công cụ vẽ cây cú pháp",
+    slug: "syntax-tree-generator",
   },
   {
     category: "geo",

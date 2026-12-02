@@ -1,0 +1,17 @@
+{
+  "notation": "Haakjesnotatie",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Voorbeeld laden",
+  "clear": "Tekst wissen",
+  "preview": "Syntactische boom",
+  "empty": "Voer een boom met labels in om hier het diagram te zien.",
+  "download": "SVG downloaden",
+  "location": "Regel {line}, kolom {column}",
+  "errors": {
+    "missingLabel": "Voeg na het openingshaakje een label toe.",
+    "unclosed": "Sluit de groep die hier begint.",
+    "wrongClose": "Kies een sluithaakje dat bij het openingshaakje van de groep past.",
+    "unexpectedClose": "Verwijder dit sluithaakje of voeg het bijbehorende openingshaakje toe.",
+    "extraContent": "Zet de volledige boom tussen één paar buitenste haakjes."
+  }
+}

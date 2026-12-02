@@ -1,0 +1,4 @@
+{
+  "name": "Generador de árboles sintácticos",
+  "description": "Dibuja un árbol sintáctico a partir de etiquetas entre corchetes o paréntesis. Edita la estructura de constituyentes, consulta la vista previa y descarga el árbol como SVG escalable."
+}

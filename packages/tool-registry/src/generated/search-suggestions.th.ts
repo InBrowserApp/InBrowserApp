@@ -1203,6 +1203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
+    category: "misc",
+    name: "เครื่องมือแก้ไขบันทึกหมากล้อม SGF",
+    slug: "go-sgf-editor",
+  },
+  {
     category: "web",
     name: "ข้อมูล GPU",
     slug: "gpu-information",
@@ -2961,6 +2966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "โปรแกรมดู SVG",
     slug: "svg-viewer",
+  },
+  {
+    category: "diagram",
+    name: "เครื่องมือวาดแผนภูมิต้นไม้ทางวากยสัมพันธ์",
+    slug: "syntax-tree-generator",
   },
   {
     category: "geo",

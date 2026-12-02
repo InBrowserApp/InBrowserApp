@@ -1,0 +1,4 @@
+{
+  "name": "Syntax Tree Generator",
+  "description": "Draw a syntax tree from labeled brackets or parentheses. Edit your phrase structure, preview the constituency tree, and download it as a scalable SVG."
+}

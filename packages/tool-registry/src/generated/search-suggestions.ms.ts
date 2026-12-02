@@ -1203,6 +1203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
+    category: "misc",
+    name: "Penyunting SGF Go (Weiqi)",
+    slug: "go-sgf-editor",
+  },
+  {
     category: "web",
     name: "Maklumat GPU",
     slug: "gpu-information",
@@ -2961,6 +2966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Pemapar SVG",
     slug: "svg-viewer",
+  },
+  {
+    category: "diagram",
+    name: "Penjana Rajah Pohon Sintaksis",
+    slug: "syntax-tree-generator",
   },
   {
     category: "geo",

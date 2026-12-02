@@ -1,0 +1,17 @@
+{
+  "notation": "Notasi kurungan",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan teks",
+  "preview": "Rajah pohon sintaksis",
+  "empty": "Masukkan notasi pohon berlabel untuk memaparkan rajah di sini.",
+  "download": "Muat turun SVG",
+  "location": "Baris {line}, lajur {column}",
+  "errors": {
+    "missingLabel": "Tambahkan label selepas tanda buka kurungan.",
+    "unclosed": "Tambahkan tanda tutup kurungan untuk kumpulan yang bermula di sini.",
+    "wrongClose": "Gunakan tanda tutup kurungan yang sepadan dengan tanda buka kumpulan ini.",
+    "unexpectedClose": "Buang tanda tutup kurungan ini atau tambahkan tanda bukanya.",
+    "extraContent": "Letakkan seluruh pohon dalam satu pasang kurungan paling luar."
+  }
+}

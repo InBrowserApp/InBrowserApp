@@ -1,0 +1,17 @@
+{
+  "notation": "Ký pháp ngoặc",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa văn bản",
+  "preview": "Cây cú pháp",
+  "empty": "Nhập ký pháp cây có nhãn để xem sơ đồ tại đây.",
+  "download": "Tải SVG xuống",
+  "location": "Dòng {line}, cột {column}",
+  "errors": {
+    "missingLabel": "Thêm nhãn ngay sau dấu mở ngoặc.",
+    "unclosed": "Thêm dấu đóng ngoặc cho nhóm bắt đầu ở đây.",
+    "wrongClose": "Dùng dấu đóng ngoặc cùng loại với dấu mở của nhóm này.",
+    "unexpectedClose": "Xóa dấu đóng ngoặc này hoặc thêm dấu mở ngoặc tương ứng.",
+    "extraContent": "Đặt toàn bộ cây trong một cặp dấu ngoặc ngoài cùng."
+  }
+}

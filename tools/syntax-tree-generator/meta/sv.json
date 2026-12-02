@@ -1,0 +1,4 @@
+{
+  "name": "Generator för syntaxträd",
+  "description": "Rita ett syntaxträd med etiketter inom hakparenteser eller vanliga parenteser. Redigera frasstrukturen, granska trädet och ladda ner det som en skalbar SVG-bild."
+}
