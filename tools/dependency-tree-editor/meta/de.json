@@ -1,0 +1,4 @@
+{
+  "name": "Dependenzbaum-Editor",
+  "description": "Zeichne und bearbeite den Dependenzbaum eines Satzes. Weise jedem Token einen Kopf und eine Relation zu, prüfe die beschrifteten Bögen und exportiere den Baum als SVG oder CoNLL-U."
+}

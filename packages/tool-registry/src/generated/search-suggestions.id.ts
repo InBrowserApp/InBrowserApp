@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "Editor Pohon Dependensi",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "Informasi Perangkat",
     slug: "device-information",

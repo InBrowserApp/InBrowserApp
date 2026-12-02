@@ -1,0 +1,4 @@
+{
+  "name": "Bağımlılık Ağacı Düzenleyici",
+  "description": "Bir tümce için bağımlılık ağacı çizin ve düzenleyin. Her birimin baş ögesini ve ilişkisini belirleyin, etiketli okları önizleyin ve SVG veya CoNLL-U olarak dışa aktarın."
+}

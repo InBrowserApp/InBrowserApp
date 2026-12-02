@@ -1,0 +1,32 @@
+{
+  "tokens": "문장 토큰",
+  "tokenHelp": "토큰과 문장 부호를 공백으로 구분하세요.",
+  "useTokens": "토큰 사용",
+  "example": "예제 불러오기",
+  "import": "CoNLL-U 가져오기",
+  "conllu": "CoNLL-U 문장",
+  "importHelp": "열이 탭으로 구분된 CoNLL-U 문장 하나를 붙여 넣으세요.",
+  "load": "문장 불러오기",
+  "token": "토큰",
+  "head": "지배소",
+  "relation": "의존 관계",
+  "chooseHead": "지배소 선택",
+  "root": "루트",
+  "relationPlaceholder": "예: nsubj",
+  "headFor": "{token}의 지배소",
+  "relationFor": "{token}의 의존 관계",
+  "diagram": "의존 구문 트리",
+  "svg": "SVG 다운로드",
+  "export": "CoNLL-U 다운로드",
+  "emptyDiagram": "지배소를 선택하면 트리에 의존 관계가 그려집니다.",
+  "errors": {
+    "empty": "토큰을 하나 이상 입력하세요.",
+    "badFormat": "각 CoNLL-U 행에 탭으로 구분된 필드 10개와 유효한 ID가 있는지 확인하세요.",
+    "multiple": "CoNLL-U 문장은 한 번에 하나씩 불러오세요.",
+    "head": "현재 토큰을 제외한 기존 토큰을 지배소로 선택하세요.",
+    "root": "루트를 하나 선택하고 해당 토큰에 root 관계를 지정하세요.",
+    "cycle": "지배소를 따라가면 순환이 생깁니다. 지배소를 변경하여 순환을 없애세요.",
+    "relation": "nsubj 또는 nsubj:pass처럼 의존 관계를 소문자로 입력하세요.",
+    "incomplete": "각 토큰의 지배소를 선택하고 의존 관계를 입력하세요."
+  }
+}

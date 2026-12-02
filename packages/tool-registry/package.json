@@ -162,6 +162,7 @@
     "@tool/date-age-calculator": "workspace:*",
     "@tool/dc-circuit-lab": "workspace:*",
     "@tool/dead-pixel-test": "workspace:*",
+    "@tool/dependency-tree-editor": "workspace:*",
     "@tool/device-information": "workspace:*",
     "@tool/dicom-viewer": "workspace:*",
     "@tool/djvu-to-pdf-converter": "workspace:*",

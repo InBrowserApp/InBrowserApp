@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "เครื่องมือแก้ไขแผนภูมิต้นไม้พึ่งพา",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "ข้อมูลอุปกรณ์",
     slug: "device-information",

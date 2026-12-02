@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "Penyunting Pohon Kebergantungan",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "Maklumat Peranti",
     slug: "device-information",

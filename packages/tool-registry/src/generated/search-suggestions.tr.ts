@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "Bağımlılık Ağacı Düzenleyici",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "Cihaz Bilgileri",
     slug: "device-information",

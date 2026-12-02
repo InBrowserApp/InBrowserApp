@@ -1,0 +1,4 @@
+{
+  "name": "Edytor drzew zależności składniowych",
+  "description": "Rysuj i edytuj drzewa zależności składniowych zdań. Wybierz nadrzędnik i relację dla każdego tokenu, obejrzyj opisane łuki i wyeksportuj wynik jako SVG lub CoNLL-U."
+}

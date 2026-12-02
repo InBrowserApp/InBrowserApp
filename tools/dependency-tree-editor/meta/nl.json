@@ -1,0 +1,4 @@
+{
+  "name": "Editor voor afhankelijkheidsbomen",
+  "description": "Teken en bewerk een syntactische afhankelijkheidsboom voor een zin. Kies voor elk token een hoofd en een relatie, bekijk de gelabelde pijlen en exporteer als SVG of CoNLL-U."
+}

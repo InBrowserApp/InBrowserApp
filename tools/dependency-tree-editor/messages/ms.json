@@ -1,0 +1,32 @@
+{
+  "tokens": "Token dalam ayat",
+  "tokenHelp": "Asingkan setiap token dan tanda baca dengan ruang.",
+  "useTokens": "Gunakan token",
+  "example": "Muatkan contoh",
+  "import": "Import CoNLL-U",
+  "conllu": "Ayat CoNLL-U",
+  "importHelp": "Tampal satu ayat CoNLL-U yang lajurnya dipisahkan dengan aksara tab.",
+  "load": "Muatkan ayat",
+  "token": "Token",
+  "head": "Token induk",
+  "relation": "Hubungan",
+  "chooseHead": "Pilih token induk",
+  "root": "Akar",
+  "relationPlaceholder": "cth. nsubj",
+  "headFor": "Token induk bagi {token}",
+  "relationFor": "Hubungan bagi {token}",
+  "diagram": "Pohon kebergantungan",
+  "svg": "Muat turun SVG",
+  "export": "Muat turun CoNLL-U",
+  "emptyDiagram": "Pilih token induk untuk memaparkan hubungannya pada pohon.",
+  "errors": {
+    "empty": "Masukkan sekurang-kurangnya satu token.",
+    "badFormat": "Pastikan setiap baris CoNLL-U mempunyai sepuluh medan yang dipisahkan dengan aksara tab serta ID yang sah.",
+    "multiple": "Muatkan satu ayat CoNLL-U pada satu masa.",
+    "head": "Pilih token lain yang sedia ada sebagai induk token ini.",
+    "root": "Pilih satu token sebagai akar dan gunakan hubungan root untuk token itu.",
+    "cycle": "Rantaian token induk kembali kepada token sebelumnya. Ubah salah satu induk untuk memutuskan gelung.",
+    "relation": "Gunakan huruf kecil untuk label hubungan, misalnya nsubj atau nsubj:pass.",
+    "incomplete": "Pilih token induk dan masukkan hubungan bagi setiap token."
+  }
+}
