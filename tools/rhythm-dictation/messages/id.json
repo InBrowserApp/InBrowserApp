@@ -1,0 +1,21 @@
+{
+  "listen": "Dengarkan",
+  "stop": "Berhenti",
+  "tempo": "Tempo (BPM)",
+  "newRhythm": "Soal baru",
+  "listenHint": "Dengarkan setelah empat klik aba-aba. Tandai setiap posisi tempat Anda mendengar pukulan.",
+  "answer": "Jawaban Anda",
+  "beat": "Ketukan {beat}",
+  "offbeat": "Pertengahan ketukan {beat}",
+  "check": "Periksa jawaban",
+  "show": "Tampilkan jawaban",
+  "hide": "Sembunyikan jawaban",
+  "solution": "Ritme yang benar",
+  "allCorrect": "Keempat ketukan cocok.",
+  "result": "{correct} dari 4 ketukan cocok.",
+  "beatCorrect": "Benar",
+  "beatIncorrect": "Coba lagi",
+  "hit": "Pukulan",
+  "rest": "Hening",
+  "audioError": "Ritme tidak dapat diputar. Pilih Dengarkan untuk mencoba lagi."
+}

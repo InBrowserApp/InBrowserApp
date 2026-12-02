@@ -1,0 +1,21 @@
+{
+  "signals": "Sinyal",
+  "name": "Nama",
+  "waveform": "Bentuk gelombang",
+  "nameLabel": "Nama sinyal {number}",
+  "waveLabel": "Bentuk gelombang {name}",
+  "defaultName": "Sinyal {number}",
+  "hint": "Gunakan 0, 1, x, dan z. Titik (.) meneruskan keadaan sebelumnya. Setiap karakter mewakili satu interval waktu.",
+  "invalid": "Gunakan 0, 1, x, z, dan tanda titik untuk bentuk gelombang ini.",
+  "add": "Tambahkan sinyal",
+  "example": "Muat contoh",
+  "undo": "Urungkan",
+  "remove": "Hapus {name}",
+  "diagram": "Diagram pewaktuan",
+  "time": "Interval waktu",
+  "unknown": "Keadaan tidak diketahui",
+  "impedance": "Impedansi tinggi",
+  "empty": "Tambahkan sinyal dan masukkan bentuk gelombangnya untuk membuat diagram.",
+  "svg": "Unduh SVG",
+  "wavejson": "Unduh WaveJSON"
+}

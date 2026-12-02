@@ -1,0 +1,21 @@
+{
+  "signals": "信号",
+  "name": "名前",
+  "waveform": "波形",
+  "nameLabel": "信号 {number} の名前",
+  "waveLabel": "{name} の波形",
+  "defaultName": "信号 {number}",
+  "hint": "状態を 0、1、x、z で入力し、前の状態を続けるには . を使います。1 文字が 1 つの時間枠に対応します。",
+  "invalid": "波形には 0、1、x、z、半角ピリオドを使用してください。",
+  "add": "信号を追加",
+  "example": "例を読み込む",
+  "undo": "元に戻す",
+  "remove": "{name} を削除",
+  "diagram": "タイミングチャート",
+  "time": "時間枠",
+  "unknown": "不定",
+  "impedance": "ハイインピーダンス",
+  "empty": "信号を追加し、波形を入力するとチャートが表示されます。",
+  "svg": "SVG をダウンロード",
+  "wavejson": "WaveJSON をダウンロード"
+}

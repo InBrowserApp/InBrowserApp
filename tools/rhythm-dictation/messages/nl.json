@@ -1,0 +1,21 @@
+{
+  "listen": "Luisteren",
+  "stop": "Stoppen",
+  "tempo": "Tempo (BPM)",
+  "newRhythm": "Nieuw ritme",
+  "listenHint": "Na vier korte tikken begint het ritme. Markeer elke plek waar je een slag hoort.",
+  "answer": "Jouw antwoord",
+  "beat": "Tel {beat}",
+  "offbeat": "Halverwege tel {beat}",
+  "check": "Antwoord controleren",
+  "show": "Antwoord tonen",
+  "hide": "Antwoord verbergen",
+  "solution": "Goed ritme",
+  "allCorrect": "Alle vier de tellen kloppen.",
+  "result": "Je hebt {correct} van de 4 tellen goed.",
+  "beatCorrect": "Goed",
+  "beatIncorrect": "Probeer opnieuw",
+  "hit": "Slag",
+  "rest": "Stilte",
+  "audioError": "Het ritme kon niet worden afgespeeld. Kies Luisteren om het opnieuw te proberen."
+}

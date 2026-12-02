@@ -1,0 +1,21 @@
+{
+  "listen": "Dinle",
+  "stop": "Durdur",
+  "tempo": "Tempo (BPM)",
+  "newRhythm": "Yeni ritim",
+  "listenHint": "Dört hazırlık tıklamasından sonra ritmi dinleyin. Ses duyduğunuz her yeri işaretleyin.",
+  "answer": "Yanıtınız",
+  "beat": "{beat}. vuruş",
+  "offbeat": "{beat}. vuruşun ortası",
+  "check": "Yanıtı kontrol et",
+  "show": "Yanıtı göster",
+  "hide": "Yanıtı gizle",
+  "solution": "Doğru ritim",
+  "allCorrect": "Dört vuruşun tamamı doğru.",
+  "result": "Dört vuruştan {correct} tanesi doğru.",
+  "beatCorrect": "Doğru",
+  "beatIncorrect": "Tekrar deneyin",
+  "hit": "Ses",
+  "rest": "Sessizlik",
+  "audioError": "Ritim çalınamadı. Tekrar denemek için Dinle düğmesine basın."
+}

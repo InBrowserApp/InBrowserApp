@@ -1,0 +1,21 @@
+{
+  "signals": "Sygnały",
+  "name": "Nazwa",
+  "waveform": "Przebieg",
+  "nameLabel": "Nazwa sygnału {number}",
+  "waveLabel": "Przebieg sygnału {name}",
+  "defaultName": "Sygnał {number}",
+  "hint": "Użyj 0, 1, x, z lub . do przedłużenia poprzedniego stanu. Każdy znak oznacza jeden przedział czasu.",
+  "invalid": "W tym przebiegu używaj 0, 1, x, z i kropek.",
+  "add": "Dodaj sygnał",
+  "example": "Wczytaj przykład",
+  "undo": "Cofnij",
+  "remove": "Usuń {name}",
+  "diagram": "Diagram czasowy",
+  "time": "Przedziały czasu",
+  "unknown": "Nieznany",
+  "impedance": "Wysoka impedancja",
+  "empty": "Dodaj sygnał i wprowadź jego przebieg, aby rozpocząć diagram.",
+  "svg": "Pobierz SVG",
+  "wavejson": "Pobierz WaveJSON"
+}

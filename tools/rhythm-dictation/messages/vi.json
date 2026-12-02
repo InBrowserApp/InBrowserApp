@@ -1,0 +1,21 @@
+{
+  "listen": "Nghe",
+  "stop": "Dừng",
+  "tempo": "Nhịp độ (BPM)",
+  "newRhythm": "Bài mới",
+  "listenHint": "Nghe sau bốn tiếng gõ lấy nhịp. Đánh dấu từng vị trí có tiếng gõ trong bài.",
+  "answer": "Câu trả lời của bạn",
+  "beat": "Phách {beat}",
+  "offbeat": "Giữa phách {beat}",
+  "check": "Kiểm tra",
+  "show": "Hiện đáp án",
+  "hide": "Ẩn đáp án",
+  "solution": "Tiết tấu đúng",
+  "allCorrect": "Đúng cả bốn phách.",
+  "result": "Đúng {correct} trên 4 phách.",
+  "beatCorrect": "Đúng",
+  "beatIncorrect": "Thử lại",
+  "hit": "Có tiếng gõ",
+  "rest": "Im lặng",
+  "audioError": "Không phát được tiết tấu. Chọn Nghe để thử lại."
+}

@@ -1,0 +1,21 @@
+{
+  "listen": "听节奏",
+  "stop": "停止",
+  "tempo": "速度（BPM）",
+  "newRhythm": "换一道题",
+  "listenHint": "四拍预备拍之后开始听节奏。每听到一次敲击声，就标出它的位置。",
+  "answer": "你的答案",
+  "beat": "第 {beat} 拍起点",
+  "offbeat": "第 {beat} 拍后半拍",
+  "check": "检查答案",
+  "show": "显示答案",
+  "hide": "隐藏答案",
+  "solution": "正确节奏",
+  "allCorrect": "四拍全部正确。",
+  "result": "四拍中答对了 {correct} 拍。",
+  "beatCorrect": "正确",
+  "beatIncorrect": "再试一次",
+  "hit": "有声",
+  "rest": "无声",
+  "audioError": "无法播放节奏，请点「听节奏」重试。"
+}

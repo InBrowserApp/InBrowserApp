@@ -1,0 +1,21 @@
+{
+  "signals": "訊號",
+  "name": "名稱",
+  "waveform": "波形",
+  "nameLabel": "訊號 {number} 的名稱",
+  "waveLabel": "{name} 的波形",
+  "defaultName": "訊號 {number}",
+  "hint": "用 0、1、x、z 表示訊號狀態，用 . 延續上一格的狀態。每個符號代表一個時間格。",
+  "invalid": "波形請使用 0、1、x、z 和半形句點。",
+  "add": "新增訊號",
+  "example": "載入範例",
+  "undo": "復原",
+  "remove": "移除 {name}",
+  "diagram": "時序圖",
+  "time": "時間格",
+  "unknown": "未知",
+  "impedance": "高阻抗",
+  "empty": "新增訊號並輸入波形，即可開始繪製時序圖。",
+  "svg": "下載 SVG",
+  "wavejson": "下載 WaveJSON"
+}

@@ -1,0 +1,21 @@
+{
+  "signals": "Sinyaller",
+  "name": "Ad",
+  "waveform": "Dalga biçimi",
+  "nameLabel": "{number} numaralı sinyalin adı",
+  "waveLabel": "{name} sinyalinin dalga biçimi",
+  "defaultName": "Sinyal {number}",
+  "hint": "0, 1, x ve z kullanın. Nokta (.) önceki durumu uzatır. Her karakter bir zaman aralığıdır.",
+  "invalid": "Dalga biçiminde 0, 1, x, z ve nokta kullanın.",
+  "add": "Sinyal ekle",
+  "example": "Örneği yükle",
+  "undo": "Geri al",
+  "remove": "{name} sinyalini kaldır",
+  "diagram": "Zamanlama diyagramı",
+  "time": "Zaman aralıkları",
+  "unknown": "Bilinmeyen durum",
+  "impedance": "Yüksek empedans",
+  "empty": "Diyagram oluşturmak için bir sinyal ekleyip dalga biçimini girin.",
+  "svg": "SVG indir",
+  "wavejson": "WaveJSON indir"
+}

@@ -1,0 +1,21 @@
+{
+  "signals": "信号",
+  "name": "名称",
+  "waveform": "波形",
+  "nameLabel": "信号 {number} 的名称",
+  "waveLabel": "{name} 的波形",
+  "defaultName": "信号 {number}",
+  "hint": "使用 0、1、x、z 或 .（延续前一个状态）。每个字符代表一个时间格。",
+  "invalid": "此波形只能使用 0、1、x、z 和英文句点。",
+  "add": "添加信号",
+  "example": "加载示例",
+  "undo": "撤销",
+  "remove": "移除 {name}",
+  "diagram": "时序图",
+  "time": "时间格",
+  "unknown": "未知",
+  "impedance": "高阻态",
+  "empty": "添加信号并输入波形，即可开始绘制时序图。",
+  "svg": "下载 SVG",
+  "wavejson": "下载 WaveJSON"
+}

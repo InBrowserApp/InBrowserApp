@@ -48946,6 +48946,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rhythm-dictation",
+    language: "ar",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "de",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "en",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "es",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "fr",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "he",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "hi",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "id",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "it",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "ja",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "ko",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "ms",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "nl",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "no",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "pl",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "pt",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "ru",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "sv",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "th",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "tr",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "vi",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "zh-CN",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "zh-TW",
+  },
+  {
     slug: "rich-text-cleaner",
     language: "ar",
   },
@@ -56766,6 +56858,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "textgrid-editor",
+    language: "ar",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "de",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "en",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "es",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "fr",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "he",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "hi",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "id",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "it",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "ja",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "ko",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "ms",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "nl",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "no",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "pl",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "pt",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "ru",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "sv",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "th",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "tr",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "vi",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "tile-layout-planner",
     language: "ar",
   },
@@ -57131,6 +57315,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "timer",
+    language: "zh-TW",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "ar",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "de",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "en",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "es",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "fr",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "he",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "hi",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "id",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "it",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "ja",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "ko",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "ms",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "nl",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "no",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "pl",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "pt",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "ru",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "sv",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "th",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "tr",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "vi",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "timing-diagram-editor",
     language: "zh-TW",
   },
   {

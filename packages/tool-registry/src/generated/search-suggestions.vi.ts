@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-ip-lookup",
   },
   {
+    category: "music",
+    name: "Luyện nghe chép tiết tấu",
+    slug: "rhythm-dictation",
+  },
+  {
     category: "text",
     name: "Công cụ làm sạch định dạng khi dán văn bản",
     slug: "rich-text-cleaner",
@@ -3088,6 +3093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "music",
+    name: "Trình chỉnh sửa TextGrid",
+    slug: "textgrid-editor",
+  },
+  {
     category: "3d-cad",
     name: "Công cụ lập sơ đồ ốp lát gạch",
     slug: "tile-layout-planner",
@@ -3106,6 +3116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Bộ hẹn giờ",
     slug: "timer",
+  },
+  {
+    category: "developer",
+    name: "Trình chỉnh sửa giản đồ thời gian tín hiệu số",
+    slug: "timing-diagram-editor",
   },
   {
     category: "developer",

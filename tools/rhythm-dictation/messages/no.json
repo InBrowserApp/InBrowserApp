@@ -1,0 +1,21 @@
+{
+  "listen": "Lytt",
+  "stop": "Stopp",
+  "tempo": "Tempo (BPM)",
+  "newRhythm": "Ny rytme",
+  "listenHint": "Lytt etter fire klikk som teller inn. Merk av hvert sted der du hører et anslag.",
+  "answer": "Svaret ditt",
+  "beat": "Taktslag {beat}",
+  "offbeat": "Halvveis i taktslag {beat}",
+  "check": "Sjekk svaret",
+  "show": "Vis svaret",
+  "hide": "Skjul svaret",
+  "solution": "Riktig rytme",
+  "allCorrect": "Alle fire taktslagene stemmer.",
+  "result": "{correct} av 4 taktslag stemmer.",
+  "beatCorrect": "Riktig",
+  "beatIncorrect": "Prøv igjen",
+  "hit": "Anslag",
+  "rest": "Stillhet",
+  "audioError": "Kunne ikke spille av rytmen. Velg Lytt for å prøve igjen."
+}

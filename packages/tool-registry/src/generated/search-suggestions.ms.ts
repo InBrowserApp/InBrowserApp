@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-ip-lookup",
   },
   {
+    category: "music",
+    name: "Latihan Dengar dan Catat Ritma",
+    slug: "rhythm-dictation",
+  },
+  {
     category: "text",
     name: "Pembersih Format Teks yang Ditampal",
     slug: "rich-text-cleaner",
@@ -3088,6 +3093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "music",
+    name: "Penyunting TextGrid",
+    slug: "textgrid-editor",
+  },
+  {
     category: "3d-cad",
     name: "Perancang Susun Atur Jubin",
     slug: "tile-layout-planner",
@@ -3106,6 +3116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Pemasa",
     slug: "timer",
+  },
+  {
+    category: "developer",
+    name: "Penyunting Rajah Pemasaan Digital",
+    slug: "timing-diagram-editor",
   },
   {
     category: "developer",

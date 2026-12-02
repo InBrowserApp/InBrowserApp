@@ -1,0 +1,21 @@
+{
+  "signals": "Tín hiệu",
+  "name": "Tên",
+  "waveform": "Dạng sóng",
+  "nameLabel": "Tên của tín hiệu {number}",
+  "waveLabel": "Dạng sóng của {name}",
+  "defaultName": "Tín hiệu {number}",
+  "hint": "Dùng 0, 1, x, z để nhập trạng thái và dấu . để giữ nguyên trạng thái trước. Mỗi ký tự ứng với một ô thời gian.",
+  "invalid": "Hãy dùng 0, 1, x, z và dấu chấm cho dạng sóng này.",
+  "add": "Thêm tín hiệu",
+  "example": "Mở ví dụ",
+  "undo": "Hoàn tác",
+  "remove": "Xóa {name}",
+  "diagram": "Giản đồ thời gian",
+  "time": "Ô thời gian",
+  "unknown": "Chưa xác định",
+  "impedance": "Trở kháng cao",
+  "empty": "Thêm một tín hiệu và nhập dạng sóng để bắt đầu vẽ giản đồ.",
+  "svg": "Tải SVG",
+  "wavejson": "Tải WaveJSON"
+}

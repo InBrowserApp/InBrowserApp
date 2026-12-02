@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-ip-lookup",
   },
   {
+    category: "music",
+    name: "节奏听写练习",
+    slug: "rhythm-dictation",
+  },
+  {
     category: "text",
     name: "富文本粘贴清理器",
     slug: "rich-text-cleaner",
@@ -3088,6 +3093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "music",
+    name: "TextGrid 编辑器",
+    slug: "textgrid-editor",
+  },
+  {
     category: "3d-cad",
     name: "瓷砖排版工具",
     slug: "tile-layout-planner",
@@ -3106,6 +3116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "倒计时器",
     slug: "timer",
+  },
+  {
+    category: "developer",
+    name: "数字时序图编辑器",
+    slug: "timing-diagram-editor",
   },
   {
     category: "developer",

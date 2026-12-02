@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-ip-lookup",
   },
   {
+    category: "music",
+    name: "Rytmediktat",
+    slug: "rhythm-dictation",
+  },
+  {
     category: "text",
     name: "Rydd opp i innlimt tekst",
     slug: "rich-text-cleaner",
@@ -3088,6 +3093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "music",
+    name: "TextGrid-redigerer",
+    slug: "textgrid-editor",
+  },
+  {
     category: "3d-cad",
     name: "Flisplanlegger",
     slug: "tile-layout-planner",
@@ -3106,6 +3116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Nedtelling",
     slug: "timer",
+  },
+  {
+    category: "developer",
+    name: "Rediger digitale tidsdiagrammer",
+    slug: "timing-diagram-editor",
   },
   {
     category: "developer",

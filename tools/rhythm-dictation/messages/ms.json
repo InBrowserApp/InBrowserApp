@@ -1,0 +1,21 @@
+{
+  "listen": "Dengar",
+  "stop": "Henti",
+  "tempo": "Tempo (BPM)",
+  "newRhythm": "Soalan baharu",
+  "listenHint": "Dengar selepas empat klik kiraan awal. Tandakan setiap kedudukan yang berbunyi.",
+  "answer": "Jawapan anda",
+  "beat": "Detik {beat}",
+  "offbeat": "Pertengahan detik {beat}",
+  "check": "Semak jawapan",
+  "show": "Tunjukkan jawapan",
+  "hide": "Sembunyikan jawapan",
+  "solution": "Ritma yang betul",
+  "allCorrect": "Keempat-empat detik betul.",
+  "result": "{correct} daripada 4 detik betul.",
+  "beatCorrect": "Betul",
+  "beatIncorrect": "Cuba lagi",
+  "hit": "Pukulan",
+  "rest": "Senyap",
+  "audioError": "Ritma tidak dapat dimainkan. Pilih Dengar untuk mencuba lagi."
+}

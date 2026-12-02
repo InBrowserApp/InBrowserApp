@@ -1,0 +1,4 @@
+{
+  "name": "Trình chỉnh sửa TextGrid",
+  "description": "Gán nhãn lời nói theo từng tầng, gồm khoảng thời gian và mốc thời gian. Mở bản ghi để xem dạng sóng, sửa nhãn trên dòng thời gian và nhập hoặc xuất tệp Praat TextGrid."
+}

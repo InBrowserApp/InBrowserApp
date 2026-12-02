@@ -69594,6 +69594,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["my-ip-address", "ip-info-lookup"],
   },
   {
+    slug: "rhythm-dictation",
+    category: "music",
+    icon: "ear",
+    tags: [
+      "rhythm dictation",
+      "ear training",
+      "eighth notes",
+      "rhythm practice",
+      "counting",
+    ],
+    locales: {
+      ar: {
+        name: "تدريب الإملاء الإيقاعي",
+        description:
+          "درّب أذنك على تمييز الإيقاع. استمع إلى إيقاع قصير بميزان 4/4، وحدّد مواضع الضربات على شبكة مقسّمة إلى أثمان، وتحقّق من النبضات المطابقة.",
+      },
+      de: {
+        name: "Rhythmusdiktat",
+        description:
+          "Trainiere dein Gehör mit einem Rhythmusdiktat. Höre einen kurzen Rhythmus im 4/4-Takt, markiere die Toneinsätze im Achtelraster und prüfe, welche Zählzeiten stimmen.",
+      },
+      en: {
+        name: "Rhythm Dictation",
+        description:
+          "Train your ear with rhythm dictation. Listen to a short 4/4 rhythm, mark the eighth-note hits on a grid, and check which beats you heard correctly.",
+      },
+      es: {
+        name: "Dictado rítmico",
+        description:
+          "Entrena el oído con un dictado rítmico. Escucha un ritmo breve en 4/4, marca los golpes en una cuadrícula de corcheas y comprueba qué tiempos has acertado.",
+      },
+      fr: {
+        name: "Dictée rythmique",
+        description:
+          "Exercez votre oreille avec une dictée rythmique. Écoutez un court rythme en 4/4, repérez les sons sur une grille à la croche et vérifiez quels temps vous avez bien entendus.",
+      },
+      he: {
+        name: "תרגול הכתבה קצבית",
+        description:
+          "פתחו את השמיעה עם הכתבה קצבית. האזינו למקצב קצר במשקל 4/4, סמנו את המכות ברשת של שמיניות ובדקו אילו פעימות זיהיתם נכון.",
+      },
+      hi: {
+        name: "रिदम डिक्टेशन",
+        description:
+          "सुनकर लय पहचानने का अभ्यास करें। 4/4 की छोटी लय सुनें, आठ बराबर खानों के ग्रिड में थापों की जगह चुनें और देखें कि कौन-सी बीट आपने सही सुनी।",
+      },
+      id: {
+        name: "Latihan Dikte Ritme",
+        description:
+          "Latih pendengaran dengan dikte ritme. Dengarkan ritme 4/4 singkat, tandai pukulan di grid dengan jarak setengah ketukan, lalu periksa ketukan yang Anda dengar dengan tepat.",
+      },
+      it: {
+        name: "Dettato ritmico",
+        description:
+          "Allena l’orecchio con un dettato ritmico. Ascolta un breve ritmo in 4/4, segna i colpi su una griglia in ottavi e verifica quali movimenti hai riconosciuto.",
+      },
+      ja: {
+        name: "リズム聴音練習",
+        description:
+          "4/4拍子の短いリズムを聴いて、音が鳴った位置を8分音符刻みのマスに記入します。どの拍を正しく聴き取れたか確認できます。",
+      },
+      ko: {
+        name: "리듬 청음 연습",
+        description:
+          "짧은 4/4박자 리듬을 듣고 8분음표 간격의 격자에 소리가 난 위치를 표시하세요. 어느 박을 정확히 들었는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Latihan Dengar dan Catat Ritma",
+        description:
+          "Latih telinga dengan mendengar ritma 4/4 yang pendek. Tandakan pukulan pada grid dengan dua petak bagi setiap detik dan semak jawapan anda.",
+      },
+      nl: {
+        name: "Ritmedictee",
+        description:
+          "Train je gehoor met een ritmedictee. Luister naar een kort ritme in 4/4, markeer de slagen op een raster van achtste noten en controleer welke tellen je goed hebt gehoord.",
+      },
+      no: {
+        name: "Rytmediktat",
+        description:
+          "Tren gehøret med rytmediktat. Lytt til en kort rytme i 4/4, merk av anslagene i et rutenett for åttedeler og sjekk hvilke taktslag du hørte riktig.",
+      },
+      pl: {
+        name: "Dyktando rytmiczne",
+        description:
+          "Ćwicz słuch muzyczny z dyktandem rytmicznym. Posłuchaj krótkiego rytmu w metrum 4/4, zaznacz uderzenia na siatce ósemkowej i sprawdź, które miary udało się poprawnie odtworzyć.",
+      },
+      pt: {
+        name: "Ditado rítmico",
+        description:
+          "Treine o ouvido com um ditado rítmico. Ouça um ritmo curto em 4/4, marque as batidas em uma grade de colcheias e confira quais tempos você acertou.",
+      },
+      ru: {
+        name: "Ритмический диктант",
+        description:
+          "Тренируйте музыкальный слух. Прослушайте короткий ритм в размере 4/4, отметьте удары на сетке с шагом в восьмую ноту и проверьте, какие доли вы определили верно.",
+      },
+      sv: {
+        name: "Rytmdiktat",
+        description:
+          "Träna gehöret med rytmdiktat. Lyssna på en kort rytm i 4/4, markera slagen i ett rutnät för åttondelar och se vilka taktslag du hörde rätt.",
+      },
+      th: {
+        name: "ฝึกฟังและบันทึกจังหวะ",
+        description:
+          "ฝึกหูด้วยแบบฝึกฟังและบันทึกจังหวะ ฟังจังหวะ 4/4 สั้น ๆ เลือกช่องที่ได้ยินเสียงในกริดที่แบ่งครึ่งจังหวะ แล้วตรวจว่าฟังถูกจังหวะใดบ้าง",
+      },
+      tr: {
+        name: "Ritim Diktesi",
+        description:
+          "Ritim diktesiyle müzik kulağınızı geliştirin. Kısa bir 4/4 ritim dinleyin, sekizlik adımlı ızgarada seslerin başladığı yerleri işaretleyin ve hangi vuruşları doğru duyduğunuzu görün.",
+      },
+      vi: {
+        name: "Luyện nghe chép tiết tấu",
+        description:
+          "Luyện tai với bài nghe chép tiết tấu. Nghe một ô nhịp 4/4, đánh dấu vị trí tiếng gõ trên lưới chia nửa phách và kiểm tra những phách bạn nghe đúng.",
+      },
+      "zh-CN": {
+        name: "节奏听写练习",
+        description:
+          "练习节奏听写。听一小节 4/4 拍节奏，在八分音符网格上标出听到敲击声的位置，再检查哪些拍答对了。",
+      },
+      "zh-TW": {
+        name: "節奏聽寫練習",
+        description:
+          "練習節奏聽寫。聽一小節 4/4 拍的節奏，在八分音符網格上標出聽到敲擊聲的位置，再確認答對了哪些拍。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["metronome", "drum-machine", "sheet-music-editor"],
+  },
+  {
     slug: "rich-text-cleaner",
     category: "text",
     icon: "eraser",
@@ -80792,6 +80923,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["case-converter", "unicode-invisible-character-checker"],
   },
   {
+    slug: "textgrid-editor",
+    category: "music",
+    icon: "audio-lines",
+    tags: [
+      "textgrid",
+      "praat",
+      "speech annotation",
+      "phonetics",
+      "audio waveform",
+      "interval tier",
+      "point tier",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر TextGrid",
+        description:
+          "أضف تسميات إلى الكلام في مسارات للفترات والنقاط الزمنية. افتح تسجيلًا واعرض موجته الصوتية، وعدّل التسميات على الخط الزمني، واستورد ملفات Praat TextGrid أو صدّرها.",
+      },
+      de: {
+        name: "TextGrid-Editor",
+        description:
+          "Annotiere Sprachaufnahmen mit Intervall- und Punktspuren. Zeige die Wellenform an, bearbeite Beschriftungen auf der Zeitleiste und importiere oder exportiere TextGrid-Dateien für Praat.",
+      },
+      en: {
+        name: "TextGrid Editor",
+        description:
+          "Annotate speech with interval and point tiers. Open a recording and its waveform, edit labels on a timeline, and import or export Praat TextGrid files.",
+      },
+      es: {
+        name: "Editor de TextGrid",
+        description:
+          "Anota grabaciones de habla en niveles de intervalos y de puntos. Consulta la forma de onda, edita etiquetas sobre la línea de tiempo e importa o exporta archivos TextGrid de Praat.",
+      },
+      fr: {
+        name: "Éditeur TextGrid",
+        description:
+          "Annotez la parole sur des pistes d’intervalles et de points. Affichez la forme d’onde, modifiez les étiquettes sur l’axe temporel et importez ou exportez des fichiers TextGrid de Praat.",
+      },
+      he: {
+        name: "עורך TextGrid",
+        description:
+          "תייגו הקלטות דיבור בשכבות של מקטעים ונקודות זמן. פתחו הקלטה וצפו בצורת הגל שלה, ערכו תוויות על ציר הזמן וייבאו או ייצאו קובצי Praat TextGrid.",
+      },
+      hi: {
+        name: "TextGrid संपादक",
+        description:
+          "रिकॉर्डिंग खोलें, उसका वेवफ़ॉर्म देखें और ध्वनि के अंतराल व बिंदुओं को अलग-अलग लेयर में लेबल करें। टाइमलाइन पर लेबल संपादित करें और Praat TextGrid फ़ाइलें इंपोर्ट या एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Editor TextGrid",
+        description:
+          "Beri anotasi pada tuturan dengan lapisan interval dan titik. Buka rekaman untuk melihat bentuk gelombangnya, edit label pada linimasa, serta impor atau ekspor berkas Praat TextGrid.",
+      },
+      it: {
+        name: "Editor TextGrid",
+        description:
+          "Annota il parlato su livelli a intervalli e a punti. Visualizza la forma d’onda, modifica le etichette sulla linea temporale e importa o esporta file TextGrid di Praat.",
+      },
+      ja: {
+        name: "TextGridエディター",
+        description:
+          "区間層と点層を使って音声にアノテーションを付けます。録音と波形を開き、タイムライン上でラベルを編集し、Praat TextGrid ファイルを入出力できます。",
+      },
+      ko: {
+        name: "TextGrid 편집기",
+        description:
+          "구간 계층과 지점 계층으로 음성에 주석을 답니다. 녹음과 파형을 열고 시간축에서 레이블을 편집하며 Praat TextGrid 파일을 가져오거나 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting TextGrid",
+        description:
+          "Buat anotasi pertuturan dengan lapisan selang dan titik masa. Buka rakaman untuk melihat bentuk gelombangnya, sunting label pada garis masa dan import atau eksport fail Praat TextGrid.",
+      },
+      nl: {
+        name: "TextGrid-editor",
+        description:
+          "Annoteer spraak op interval- en puntlagen. Bekijk de golfvorm van een opname, bewerk labels op de tijdlijn en importeer of exporteer TextGrid-bestanden van Praat.",
+      },
+      no: {
+        name: "TextGrid-redigerer",
+        description:
+          "Annoter tale på intervallag og punktlag. Se bølgeformen til et opptak, rediger etiketter på tidslinjen og importer eller eksporter TextGrid-filer for Praat.",
+      },
+      pl: {
+        name: "Edytor TextGrid",
+        description:
+          "Anotuj mowę na warstwach przedziałowych i punktowych. Przeglądaj przebieg fali nagrania, edytuj etykiety na osi czasu oraz importuj i eksportuj pliki TextGrid programu Praat.",
+      },
+      pt: {
+        name: "Editor de TextGrid",
+        description:
+          "Anote gravações de fala em camadas de intervalos e de pontos. Veja a forma de onda, edite rótulos na linha do tempo e importe ou exporte arquivos TextGrid do Praat.",
+      },
+      ru: {
+        name: "Редактор TextGrid",
+        description:
+          "Размечайте речь на интервальных и точечных слоях. Просматривайте осциллограмму записи, редактируйте метки на временной шкале и открывайте или сохраняйте файлы TextGrid для Praat.",
+      },
+      sv: {
+        name: "TextGrid-redigerare",
+        description:
+          "Annotera tal på intervall- och punktnivåer. Visa en inspelnings vågform, redigera etiketter på tidslinjen och importera eller exportera TextGrid-filer för Praat.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไข TextGrid",
+        description:
+          "กำกับเสียงพูดด้วยชั้นแบบช่วงเวลาและจุดเวลา เปิดไฟล์บันทึกเสียงเพื่อดูรูปคลื่น แก้ไขป้ายกำกับบนเส้นเวลา และนำเข้าหรือส่งออกไฟล์ Praat TextGrid",
+      },
+      tr: {
+        name: "TextGrid Düzenleyici",
+        description:
+          "Konuşma kayıtlarını aralık ve nokta katmanlarıyla etiketleyin. Bir kayıt açıp dalga biçimini görün, zaman çizelgesindeki etiketleri düzenleyin ve Praat TextGrid dosyalarını içe veya dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa TextGrid",
+        description:
+          "Gán nhãn lời nói theo từng tầng, gồm khoảng thời gian và mốc thời gian. Mở bản ghi để xem dạng sóng, sửa nhãn trên dòng thời gian và nhập hoặc xuất tệp Praat TextGrid.",
+      },
+      "zh-CN": {
+        name: "TextGrid 编辑器",
+        description:
+          "使用区间层和点层标注语音。打开录音并查看波形，在时间线上编辑标签，以及导入或导出 Praat TextGrid 文件。",
+      },
+      "zh-TW": {
+        name: "TextGrid 編輯器",
+        description:
+          "使用區間層和點層標註語音。開啟錄音並查看波形，在時間軸上編輯標籤，以及匯入或匯出 Praat TextGrid 檔案。",
+      },
+    },
+    relatedGroups: ["speech-annotation"],
+    relatedTools: ["audio-pitch-analyzer", "ipa-keyboard"],
+  },
+  {
     slug: "tile-layout-planner",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -81287,6 +81551,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["timers"],
     relatedTools: ["stopwatch", "duration-calculator"],
+  },
+  {
+    slug: "timing-diagram-editor",
+    category: "developer",
+    icon: "audio-lines",
+    tags: [
+      "digital timing",
+      "waveform",
+      "clock",
+      "logic signal",
+      "WaveJSON",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر مخططات توقيت الإشارات الرقمية",
+        description:
+          "حرّر أشكال موجات الإشارات الرقمية عبر الإنترنت وعاين توقيتها على محور زمني موحّد. نزّل المخطط بصيغة SVG أو WaveJSON لاستخدامه في ملاحظات التصميم والتوثيق.",
+      },
+      de: {
+        name: "Editor für digitale Zeitdiagramme",
+        description:
+          "Bearbeiten Sie digitale Signalverläufe online und vergleichen Sie sie auf einer gemeinsamen Zeitachse. Laden Sie das Zeitdiagramm als SVG oder WaveJSON für Schaltungsentwürfe und Dokumentation herunter.",
+      },
+      en: {
+        name: "Digital Timing Diagram Editor",
+        description:
+          "Edit digital signal waveforms online, preview their timing on a shared axis, and download an SVG diagram or WaveJSON for design notes and documentation.",
+      },
+      es: {
+        name: "Editor de diagramas de tiempos",
+        description:
+          "Edita las formas de onda de señales digitales, compara sus cambios en un eje común y descarga el diagrama en SVG o WaveJSON para documentar tus diseños.",
+      },
+      fr: {
+        name: "Éditeur de chronogrammes numériques",
+        description:
+          "Modifiez la forme d’onde de signaux numériques, comparez leurs transitions sur un axe commun et téléchargez le chronogramme en SVG ou WaveJSON pour votre documentation.",
+      },
+      he: {
+        name: "עורך תרשימי תזמון לאותות ספרתיים",
+        description:
+          "ערכו צורות גל של אותות ספרתיים בדפדפן וצפו בתזמון שלהם על ציר זמן משותף. הורידו תרשים SVG או קובץ WaveJSON לתיעוד ולמסמכי תכנון.",
+      },
+      hi: {
+        name: "डिजिटल टाइमिंग डायग्राम एडिटर",
+        description:
+          "डिजिटल सिग्नल के वेवफ़ॉर्म ऑनलाइन संपादित करें और एक ही समय अक्ष पर उनकी टाइमिंग देखें। डिज़ाइन नोट्स और दस्तावेज़ों के लिए SVG डायग्राम या WaveJSON डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Diagram Pewaktuan Digital",
+        description:
+          "Edit bentuk gelombang sinyal digital secara online dan lihat pewaktuannya pada satu sumbu waktu. Unduh diagram SVG atau WaveJSON untuk catatan desain dan dokumentasi.",
+      },
+      it: {
+        name: "Editor di diagrammi temporali digitali",
+        description:
+          "Modifica le forme d’onda di segnali digitali, confronta le transizioni su un asse comune e scarica il diagramma in SVG o WaveJSON per documentare i tuoi progetti.",
+      },
+      ja: {
+        name: "デジタルタイミングチャートエディター",
+        description:
+          "ブラウザーでデジタル信号の波形を編集し、共通の時間軸でタイミングを確認できます。設計メモや技術文書用に SVG または WaveJSON をダウンロードできます。",
+      },
+      ko: {
+        name: "디지털 타이밍 다이어그램 편집기",
+        description:
+          "브라우저에서 디지털 신호 파형을 편집하고 하나의 시간축에서 타이밍을 확인하세요. 설계 노트나 기술 문서에 쓸 SVG 또는 WaveJSON을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah Pemasaan Digital",
+        description:
+          "Edit bentuk gelombang isyarat digital dalam talian dan bandingkan pemasaannya pada paksi masa yang sama. Muat turun rajah SVG atau WaveJSON untuk nota reka bentuk dan dokumentasi.",
+      },
+      nl: {
+        name: "Editor voor digitale timingdiagrammen",
+        description:
+          "Bewerk digitale signaalverlopen online, vergelijk ze op één tijdas en download het timingdiagram als SVG of WaveJSON voor ontwerpnotities en documentatie.",
+      },
+      no: {
+        name: "Rediger digitale tidsdiagrammer",
+        description:
+          "Rediger digitale signalforløp på nett, sammenlign dem på en felles tidsakse og last ned et tidsdiagram som SVG eller WaveJSON til designnotater og dokumentasjon.",
+      },
+      pl: {
+        name: "Edytor cyfrowych diagramów czasowych",
+        description:
+          "Edytuj przebiegi sygnałów cyfrowych online, podglądaj ich czas na wspólnej osi i pobierz diagram SVG lub WaveJSON do notatek projektowych i dokumentacji.",
+      },
+      pt: {
+        name: "Editor de diagramas de temporização",
+        description:
+          "Edite as formas de onda de sinais digitais, compare as transições em um eixo comum e baixe o diagrama em SVG ou WaveJSON para documentar seus projetos.",
+      },
+      ru: {
+        name: "Редактор цифровых временных диаграмм",
+        description:
+          "Редактируйте цифровые сигналы онлайн и сравнивайте их изменения на общей оси времени. Скачайте диаграмму в SVG или WaveJSON для документации и проектных заметок.",
+      },
+      sv: {
+        name: "Redigerare för digitala tidsdiagram",
+        description:
+          "Redigera digitala signalformer online och jämför dem längs en gemensam tidsaxel. Ladda ned ett tidsdiagram som SVG eller WaveJSON för konstruktionsanteckningar och dokumentation.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขไทมิ่งไดอะแกรมดิจิทัล",
+        description:
+          "แก้ไขรูปคลื่นของสัญญาณดิจิทัลออนไลน์ ดูจังหวะการเปลี่ยนสัญญาณบนแกนเวลาร่วมกัน แล้วดาวน์โหลดไดอะแกรมเป็น SVG หรือ WaveJSON สำหรับบันทึกการออกแบบและเอกสาร",
+      },
+      tr: {
+        name: "Dijital Zamanlama Diyagramı Düzenleyicisi",
+        description:
+          "Dijital sinyallerin dalga biçimlerini çevrimiçi düzenleyin ve zamanlamalarını ortak bir eksende karşılaştırın. Tasarım notları veya belgeler için SVG diyagramı ya da WaveJSON dosyası indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa giản đồ thời gian tín hiệu số",
+        description:
+          "Chỉnh sửa dạng sóng tín hiệu số trực tuyến, xem trước thời điểm chuyển trạng thái trên cùng một trục thời gian và tải xuống giản đồ SVG hoặc WaveJSON để đưa vào ghi chú thiết kế và tài liệu kỹ thuật.",
+      },
+      "zh-CN": {
+        name: "数字时序图编辑器",
+        description:
+          "在线编辑数字信号波形，在共同时间轴上预览时序，并下载 SVG 图或 WaveJSON，用于设计笔记和文档。",
+      },
+      "zh-TW": {
+        name: "數位時序圖編輯器",
+        description:
+          "在線上編輯數位訊號波形，在同一條時間軸上預覽訊號的變化，並下載 SVG 圖檔或 WaveJSON，用於設計筆記和技術文件。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+    relatedTools: ["logic-circuit-simulator"],
   },
   {
     slug: "tldr",
@@ -160210,6 +160606,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["ip-address-lookup"],
     relatedTools: ["my-ip-address", "ip-info-lookup"],
   },
+  "rhythm-dictation": {
+    slug: "rhythm-dictation",
+    category: "music",
+    icon: "ear",
+    tags: [
+      "rhythm dictation",
+      "ear training",
+      "eighth notes",
+      "rhythm practice",
+      "counting",
+    ],
+    locales: {
+      ar: {
+        name: "تدريب الإملاء الإيقاعي",
+        description:
+          "درّب أذنك على تمييز الإيقاع. استمع إلى إيقاع قصير بميزان 4/4، وحدّد مواضع الضربات على شبكة مقسّمة إلى أثمان، وتحقّق من النبضات المطابقة.",
+      },
+      de: {
+        name: "Rhythmusdiktat",
+        description:
+          "Trainiere dein Gehör mit einem Rhythmusdiktat. Höre einen kurzen Rhythmus im 4/4-Takt, markiere die Toneinsätze im Achtelraster und prüfe, welche Zählzeiten stimmen.",
+      },
+      en: {
+        name: "Rhythm Dictation",
+        description:
+          "Train your ear with rhythm dictation. Listen to a short 4/4 rhythm, mark the eighth-note hits on a grid, and check which beats you heard correctly.",
+      },
+      es: {
+        name: "Dictado rítmico",
+        description:
+          "Entrena el oído con un dictado rítmico. Escucha un ritmo breve en 4/4, marca los golpes en una cuadrícula de corcheas y comprueba qué tiempos has acertado.",
+      },
+      fr: {
+        name: "Dictée rythmique",
+        description:
+          "Exercez votre oreille avec une dictée rythmique. Écoutez un court rythme en 4/4, repérez les sons sur une grille à la croche et vérifiez quels temps vous avez bien entendus.",
+      },
+      he: {
+        name: "תרגול הכתבה קצבית",
+        description:
+          "פתחו את השמיעה עם הכתבה קצבית. האזינו למקצב קצר במשקל 4/4, סמנו את המכות ברשת של שמיניות ובדקו אילו פעימות זיהיתם נכון.",
+      },
+      hi: {
+        name: "रिदम डिक्टेशन",
+        description:
+          "सुनकर लय पहचानने का अभ्यास करें। 4/4 की छोटी लय सुनें, आठ बराबर खानों के ग्रिड में थापों की जगह चुनें और देखें कि कौन-सी बीट आपने सही सुनी।",
+      },
+      id: {
+        name: "Latihan Dikte Ritme",
+        description:
+          "Latih pendengaran dengan dikte ritme. Dengarkan ritme 4/4 singkat, tandai pukulan di grid dengan jarak setengah ketukan, lalu periksa ketukan yang Anda dengar dengan tepat.",
+      },
+      it: {
+        name: "Dettato ritmico",
+        description:
+          "Allena l’orecchio con un dettato ritmico. Ascolta un breve ritmo in 4/4, segna i colpi su una griglia in ottavi e verifica quali movimenti hai riconosciuto.",
+      },
+      ja: {
+        name: "リズム聴音練習",
+        description:
+          "4/4拍子の短いリズムを聴いて、音が鳴った位置を8分音符刻みのマスに記入します。どの拍を正しく聴き取れたか確認できます。",
+      },
+      ko: {
+        name: "리듬 청음 연습",
+        description:
+          "짧은 4/4박자 리듬을 듣고 8분음표 간격의 격자에 소리가 난 위치를 표시하세요. 어느 박을 정확히 들었는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Latihan Dengar dan Catat Ritma",
+        description:
+          "Latih telinga dengan mendengar ritma 4/4 yang pendek. Tandakan pukulan pada grid dengan dua petak bagi setiap detik dan semak jawapan anda.",
+      },
+      nl: {
+        name: "Ritmedictee",
+        description:
+          "Train je gehoor met een ritmedictee. Luister naar een kort ritme in 4/4, markeer de slagen op een raster van achtste noten en controleer welke tellen je goed hebt gehoord.",
+      },
+      no: {
+        name: "Rytmediktat",
+        description:
+          "Tren gehøret med rytmediktat. Lytt til en kort rytme i 4/4, merk av anslagene i et rutenett for åttedeler og sjekk hvilke taktslag du hørte riktig.",
+      },
+      pl: {
+        name: "Dyktando rytmiczne",
+        description:
+          "Ćwicz słuch muzyczny z dyktandem rytmicznym. Posłuchaj krótkiego rytmu w metrum 4/4, zaznacz uderzenia na siatce ósemkowej i sprawdź, które miary udało się poprawnie odtworzyć.",
+      },
+      pt: {
+        name: "Ditado rítmico",
+        description:
+          "Treine o ouvido com um ditado rítmico. Ouça um ritmo curto em 4/4, marque as batidas em uma grade de colcheias e confira quais tempos você acertou.",
+      },
+      ru: {
+        name: "Ритмический диктант",
+        description:
+          "Тренируйте музыкальный слух. Прослушайте короткий ритм в размере 4/4, отметьте удары на сетке с шагом в восьмую ноту и проверьте, какие доли вы определили верно.",
+      },
+      sv: {
+        name: "Rytmdiktat",
+        description:
+          "Träna gehöret med rytmdiktat. Lyssna på en kort rytm i 4/4, markera slagen i ett rutnät för åttondelar och se vilka taktslag du hörde rätt.",
+      },
+      th: {
+        name: "ฝึกฟังและบันทึกจังหวะ",
+        description:
+          "ฝึกหูด้วยแบบฝึกฟังและบันทึกจังหวะ ฟังจังหวะ 4/4 สั้น ๆ เลือกช่องที่ได้ยินเสียงในกริดที่แบ่งครึ่งจังหวะ แล้วตรวจว่าฟังถูกจังหวะใดบ้าง",
+      },
+      tr: {
+        name: "Ritim Diktesi",
+        description:
+          "Ritim diktesiyle müzik kulağınızı geliştirin. Kısa bir 4/4 ritim dinleyin, sekizlik adımlı ızgarada seslerin başladığı yerleri işaretleyin ve hangi vuruşları doğru duyduğunuzu görün.",
+      },
+      vi: {
+        name: "Luyện nghe chép tiết tấu",
+        description:
+          "Luyện tai với bài nghe chép tiết tấu. Nghe một ô nhịp 4/4, đánh dấu vị trí tiếng gõ trên lưới chia nửa phách và kiểm tra những phách bạn nghe đúng.",
+      },
+      "zh-CN": {
+        name: "节奏听写练习",
+        description:
+          "练习节奏听写。听一小节 4/4 拍节奏，在八分音符网格上标出听到敲击声的位置，再检查哪些拍答对了。",
+      },
+      "zh-TW": {
+        name: "節奏聽寫練習",
+        description:
+          "練習節奏聽寫。聽一小節 4/4 拍的節奏，在八分音符網格上標出聽到敲擊聲的位置，再確認答對了哪些拍。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["metronome", "drum-machine", "sheet-music-editor"],
+  },
   "rich-text-cleaner": {
     slug: "rich-text-cleaner",
     category: "text",
@@ -171408,6 +171935,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["text-analysis"],
     relatedTools: ["case-converter", "unicode-invisible-character-checker"],
   },
+  "textgrid-editor": {
+    slug: "textgrid-editor",
+    category: "music",
+    icon: "audio-lines",
+    tags: [
+      "textgrid",
+      "praat",
+      "speech annotation",
+      "phonetics",
+      "audio waveform",
+      "interval tier",
+      "point tier",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر TextGrid",
+        description:
+          "أضف تسميات إلى الكلام في مسارات للفترات والنقاط الزمنية. افتح تسجيلًا واعرض موجته الصوتية، وعدّل التسميات على الخط الزمني، واستورد ملفات Praat TextGrid أو صدّرها.",
+      },
+      de: {
+        name: "TextGrid-Editor",
+        description:
+          "Annotiere Sprachaufnahmen mit Intervall- und Punktspuren. Zeige die Wellenform an, bearbeite Beschriftungen auf der Zeitleiste und importiere oder exportiere TextGrid-Dateien für Praat.",
+      },
+      en: {
+        name: "TextGrid Editor",
+        description:
+          "Annotate speech with interval and point tiers. Open a recording and its waveform, edit labels on a timeline, and import or export Praat TextGrid files.",
+      },
+      es: {
+        name: "Editor de TextGrid",
+        description:
+          "Anota grabaciones de habla en niveles de intervalos y de puntos. Consulta la forma de onda, edita etiquetas sobre la línea de tiempo e importa o exporta archivos TextGrid de Praat.",
+      },
+      fr: {
+        name: "Éditeur TextGrid",
+        description:
+          "Annotez la parole sur des pistes d’intervalles et de points. Affichez la forme d’onde, modifiez les étiquettes sur l’axe temporel et importez ou exportez des fichiers TextGrid de Praat.",
+      },
+      he: {
+        name: "עורך TextGrid",
+        description:
+          "תייגו הקלטות דיבור בשכבות של מקטעים ונקודות זמן. פתחו הקלטה וצפו בצורת הגל שלה, ערכו תוויות על ציר הזמן וייבאו או ייצאו קובצי Praat TextGrid.",
+      },
+      hi: {
+        name: "TextGrid संपादक",
+        description:
+          "रिकॉर्डिंग खोलें, उसका वेवफ़ॉर्म देखें और ध्वनि के अंतराल व बिंदुओं को अलग-अलग लेयर में लेबल करें। टाइमलाइन पर लेबल संपादित करें और Praat TextGrid फ़ाइलें इंपोर्ट या एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Editor TextGrid",
+        description:
+          "Beri anotasi pada tuturan dengan lapisan interval dan titik. Buka rekaman untuk melihat bentuk gelombangnya, edit label pada linimasa, serta impor atau ekspor berkas Praat TextGrid.",
+      },
+      it: {
+        name: "Editor TextGrid",
+        description:
+          "Annota il parlato su livelli a intervalli e a punti. Visualizza la forma d’onda, modifica le etichette sulla linea temporale e importa o esporta file TextGrid di Praat.",
+      },
+      ja: {
+        name: "TextGridエディター",
+        description:
+          "区間層と点層を使って音声にアノテーションを付けます。録音と波形を開き、タイムライン上でラベルを編集し、Praat TextGrid ファイルを入出力できます。",
+      },
+      ko: {
+        name: "TextGrid 편집기",
+        description:
+          "구간 계층과 지점 계층으로 음성에 주석을 답니다. 녹음과 파형을 열고 시간축에서 레이블을 편집하며 Praat TextGrid 파일을 가져오거나 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting TextGrid",
+        description:
+          "Buat anotasi pertuturan dengan lapisan selang dan titik masa. Buka rakaman untuk melihat bentuk gelombangnya, sunting label pada garis masa dan import atau eksport fail Praat TextGrid.",
+      },
+      nl: {
+        name: "TextGrid-editor",
+        description:
+          "Annoteer spraak op interval- en puntlagen. Bekijk de golfvorm van een opname, bewerk labels op de tijdlijn en importeer of exporteer TextGrid-bestanden van Praat.",
+      },
+      no: {
+        name: "TextGrid-redigerer",
+        description:
+          "Annoter tale på intervallag og punktlag. Se bølgeformen til et opptak, rediger etiketter på tidslinjen og importer eller eksporter TextGrid-filer for Praat.",
+      },
+      pl: {
+        name: "Edytor TextGrid",
+        description:
+          "Anotuj mowę na warstwach przedziałowych i punktowych. Przeglądaj przebieg fali nagrania, edytuj etykiety na osi czasu oraz importuj i eksportuj pliki TextGrid programu Praat.",
+      },
+      pt: {
+        name: "Editor de TextGrid",
+        description:
+          "Anote gravações de fala em camadas de intervalos e de pontos. Veja a forma de onda, edite rótulos na linha do tempo e importe ou exporte arquivos TextGrid do Praat.",
+      },
+      ru: {
+        name: "Редактор TextGrid",
+        description:
+          "Размечайте речь на интервальных и точечных слоях. Просматривайте осциллограмму записи, редактируйте метки на временной шкале и открывайте или сохраняйте файлы TextGrid для Praat.",
+      },
+      sv: {
+        name: "TextGrid-redigerare",
+        description:
+          "Annotera tal på intervall- och punktnivåer. Visa en inspelnings vågform, redigera etiketter på tidslinjen och importera eller exportera TextGrid-filer för Praat.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไข TextGrid",
+        description:
+          "กำกับเสียงพูดด้วยชั้นแบบช่วงเวลาและจุดเวลา เปิดไฟล์บันทึกเสียงเพื่อดูรูปคลื่น แก้ไขป้ายกำกับบนเส้นเวลา และนำเข้าหรือส่งออกไฟล์ Praat TextGrid",
+      },
+      tr: {
+        name: "TextGrid Düzenleyici",
+        description:
+          "Konuşma kayıtlarını aralık ve nokta katmanlarıyla etiketleyin. Bir kayıt açıp dalga biçimini görün, zaman çizelgesindeki etiketleri düzenleyin ve Praat TextGrid dosyalarını içe veya dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa TextGrid",
+        description:
+          "Gán nhãn lời nói theo từng tầng, gồm khoảng thời gian và mốc thời gian. Mở bản ghi để xem dạng sóng, sửa nhãn trên dòng thời gian và nhập hoặc xuất tệp Praat TextGrid.",
+      },
+      "zh-CN": {
+        name: "TextGrid 编辑器",
+        description:
+          "使用区间层和点层标注语音。打开录音并查看波形，在时间线上编辑标签，以及导入或导出 Praat TextGrid 文件。",
+      },
+      "zh-TW": {
+        name: "TextGrid 編輯器",
+        description:
+          "使用區間層和點層標註語音。開啟錄音並查看波形，在時間軸上編輯標籤，以及匯入或匯出 Praat TextGrid 檔案。",
+      },
+    },
+    relatedGroups: ["speech-annotation"],
+    relatedTools: ["audio-pitch-analyzer", "ipa-keyboard"],
+  },
   "tile-layout-planner": {
     slug: "tile-layout-planner",
     category: "3d-cad",
@@ -171904,6 +172564,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["timers"],
     relatedTools: ["stopwatch", "duration-calculator"],
+  },
+  "timing-diagram-editor": {
+    slug: "timing-diagram-editor",
+    category: "developer",
+    icon: "audio-lines",
+    tags: [
+      "digital timing",
+      "waveform",
+      "clock",
+      "logic signal",
+      "WaveJSON",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر مخططات توقيت الإشارات الرقمية",
+        description:
+          "حرّر أشكال موجات الإشارات الرقمية عبر الإنترنت وعاين توقيتها على محور زمني موحّد. نزّل المخطط بصيغة SVG أو WaveJSON لاستخدامه في ملاحظات التصميم والتوثيق.",
+      },
+      de: {
+        name: "Editor für digitale Zeitdiagramme",
+        description:
+          "Bearbeiten Sie digitale Signalverläufe online und vergleichen Sie sie auf einer gemeinsamen Zeitachse. Laden Sie das Zeitdiagramm als SVG oder WaveJSON für Schaltungsentwürfe und Dokumentation herunter.",
+      },
+      en: {
+        name: "Digital Timing Diagram Editor",
+        description:
+          "Edit digital signal waveforms online, preview their timing on a shared axis, and download an SVG diagram or WaveJSON for design notes and documentation.",
+      },
+      es: {
+        name: "Editor de diagramas de tiempos",
+        description:
+          "Edita las formas de onda de señales digitales, compara sus cambios en un eje común y descarga el diagrama en SVG o WaveJSON para documentar tus diseños.",
+      },
+      fr: {
+        name: "Éditeur de chronogrammes numériques",
+        description:
+          "Modifiez la forme d’onde de signaux numériques, comparez leurs transitions sur un axe commun et téléchargez le chronogramme en SVG ou WaveJSON pour votre documentation.",
+      },
+      he: {
+        name: "עורך תרשימי תזמון לאותות ספרתיים",
+        description:
+          "ערכו צורות גל של אותות ספרתיים בדפדפן וצפו בתזמון שלהם על ציר זמן משותף. הורידו תרשים SVG או קובץ WaveJSON לתיעוד ולמסמכי תכנון.",
+      },
+      hi: {
+        name: "डिजिटल टाइमिंग डायग्राम एडिटर",
+        description:
+          "डिजिटल सिग्नल के वेवफ़ॉर्म ऑनलाइन संपादित करें और एक ही समय अक्ष पर उनकी टाइमिंग देखें। डिज़ाइन नोट्स और दस्तावेज़ों के लिए SVG डायग्राम या WaveJSON डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Diagram Pewaktuan Digital",
+        description:
+          "Edit bentuk gelombang sinyal digital secara online dan lihat pewaktuannya pada satu sumbu waktu. Unduh diagram SVG atau WaveJSON untuk catatan desain dan dokumentasi.",
+      },
+      it: {
+        name: "Editor di diagrammi temporali digitali",
+        description:
+          "Modifica le forme d’onda di segnali digitali, confronta le transizioni su un asse comune e scarica il diagramma in SVG o WaveJSON per documentare i tuoi progetti.",
+      },
+      ja: {
+        name: "デジタルタイミングチャートエディター",
+        description:
+          "ブラウザーでデジタル信号の波形を編集し、共通の時間軸でタイミングを確認できます。設計メモや技術文書用に SVG または WaveJSON をダウンロードできます。",
+      },
+      ko: {
+        name: "디지털 타이밍 다이어그램 편집기",
+        description:
+          "브라우저에서 디지털 신호 파형을 편집하고 하나의 시간축에서 타이밍을 확인하세요. 설계 노트나 기술 문서에 쓸 SVG 또는 WaveJSON을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah Pemasaan Digital",
+        description:
+          "Edit bentuk gelombang isyarat digital dalam talian dan bandingkan pemasaannya pada paksi masa yang sama. Muat turun rajah SVG atau WaveJSON untuk nota reka bentuk dan dokumentasi.",
+      },
+      nl: {
+        name: "Editor voor digitale timingdiagrammen",
+        description:
+          "Bewerk digitale signaalverlopen online, vergelijk ze op één tijdas en download het timingdiagram als SVG of WaveJSON voor ontwerpnotities en documentatie.",
+      },
+      no: {
+        name: "Rediger digitale tidsdiagrammer",
+        description:
+          "Rediger digitale signalforløp på nett, sammenlign dem på en felles tidsakse og last ned et tidsdiagram som SVG eller WaveJSON til designnotater og dokumentasjon.",
+      },
+      pl: {
+        name: "Edytor cyfrowych diagramów czasowych",
+        description:
+          "Edytuj przebiegi sygnałów cyfrowych online, podglądaj ich czas na wspólnej osi i pobierz diagram SVG lub WaveJSON do notatek projektowych i dokumentacji.",
+      },
+      pt: {
+        name: "Editor de diagramas de temporização",
+        description:
+          "Edite as formas de onda de sinais digitais, compare as transições em um eixo comum e baixe o diagrama em SVG ou WaveJSON para documentar seus projetos.",
+      },
+      ru: {
+        name: "Редактор цифровых временных диаграмм",
+        description:
+          "Редактируйте цифровые сигналы онлайн и сравнивайте их изменения на общей оси времени. Скачайте диаграмму в SVG или WaveJSON для документации и проектных заметок.",
+      },
+      sv: {
+        name: "Redigerare för digitala tidsdiagram",
+        description:
+          "Redigera digitala signalformer online och jämför dem längs en gemensam tidsaxel. Ladda ned ett tidsdiagram som SVG eller WaveJSON för konstruktionsanteckningar och dokumentation.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขไทมิ่งไดอะแกรมดิจิทัล",
+        description:
+          "แก้ไขรูปคลื่นของสัญญาณดิจิทัลออนไลน์ ดูจังหวะการเปลี่ยนสัญญาณบนแกนเวลาร่วมกัน แล้วดาวน์โหลดไดอะแกรมเป็น SVG หรือ WaveJSON สำหรับบันทึกการออกแบบและเอกสาร",
+      },
+      tr: {
+        name: "Dijital Zamanlama Diyagramı Düzenleyicisi",
+        description:
+          "Dijital sinyallerin dalga biçimlerini çevrimiçi düzenleyin ve zamanlamalarını ortak bir eksende karşılaştırın. Tasarım notları veya belgeler için SVG diyagramı ya da WaveJSON dosyası indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa giản đồ thời gian tín hiệu số",
+        description:
+          "Chỉnh sửa dạng sóng tín hiệu số trực tuyến, xem trước thời điểm chuyển trạng thái trên cùng một trục thời gian và tải xuống giản đồ SVG hoặc WaveJSON để đưa vào ghi chú thiết kế và tài liệu kỹ thuật.",
+      },
+      "zh-CN": {
+        name: "数字时序图编辑器",
+        description:
+          "在线编辑数字信号波形，在共同时间轴上预览时序，并下载 SVG 图或 WaveJSON，用于设计笔记和文档。",
+      },
+      "zh-TW": {
+        name: "數位時序圖編輯器",
+        description:
+          "在線上編輯數位訊號波形，在同一條時間軸上預覽訊號的變化，並下載 SVG 圖檔或 WaveJSON，用於設計筆記和技術文件。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+    relatedTools: ["logic-circuit-simulator"],
   },
   tldr: {
     slug: "tldr",

@@ -1,0 +1,21 @@
+{
+  "listen": "リズムを聴く",
+  "stop": "停止",
+  "tempo": "テンポ（BPM）",
+  "newRhythm": "次の問題",
+  "listenHint": "4拍のカウントのあとにリズムが鳴ります。打音が聞こえた位置に印を付けましょう。",
+  "answer": "自分の回答",
+  "beat": "{beat}拍目の頭",
+  "offbeat": "{beat}拍目の裏",
+  "check": "答え合わせ",
+  "show": "正解を表示",
+  "hide": "正解を隠す",
+  "solution": "正しいリズム",
+  "allCorrect": "4拍すべて正解です。",
+  "result": "4拍中{correct}拍が正解です。",
+  "beatCorrect": "正解",
+  "beatIncorrect": "もう一度",
+  "hit": "打音あり",
+  "rest": "打音なし",
+  "audioError": "リズムを再生できませんでした。「リズムを聴く」を押してもう一度お試しください。"
+}

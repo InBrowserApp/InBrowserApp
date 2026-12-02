@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-ip-lookup",
   },
   {
+    category: "music",
+    name: "रिदम डिक्टेशन",
+    slug: "rhythm-dictation",
+  },
+  {
     category: "text",
     name: "पेस्ट किए गए टेक्स्ट की फ़ॉर्मैटिंग साफ़ करें",
     slug: "rich-text-cleaner",
@@ -3088,6 +3093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "music",
+    name: "TextGrid संपादक",
+    slug: "textgrid-editor",
+  },
+  {
     category: "3d-cad",
     name: "टाइल बिछाने का प्लानर",
     slug: "tile-layout-planner",
@@ -3106,6 +3116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "टाइमर",
     slug: "timer",
+  },
+  {
+    category: "developer",
+    name: "डिजिटल टाइमिंग डायग्राम एडिटर",
+    slug: "timing-diagram-editor",
   },
   {
     category: "developer",
