@@ -9,7 +9,14 @@ export async function openDiscImage(file: Blob) {
 }
 
 export { MissingCueFiles, openCueImage } from "./cue"
-export { openMdfImage } from "./mdf"
+export { IncompatibleMdfTrack, openMdfImage, prepareMdfIso } from "./mdf"
+export {
+  MissingMdfFile,
+  MultipleMdfImages,
+  selectMdfFiles,
+  resumeMdfSelection,
+} from "./mdf-selection"
+export type { IsoOutput } from "./iso-output"
 export { DiscError } from "./source"
 export type {
   DiscErrorCode,

@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Välj filer",
+  "dropFiles": "Släpp filerna här",
+  "replaceFiles": "Öppna en annan avbild",
+  "addFiles": "Lägg till filer",
+  "working": "Läser filen…",
+  "convert": "Konvertera till ISO",
+  "converting": "Konverterar…",
+  "saveIso": "Ladda ner ISO",
+  "audioOmitted": "ISO-filen innehåller dataspåret. Spara originalavbilden om du behöver de andra spåren.",
+  "unsupportedFile": "Välj en fil i något av formaten som anges.",
+  "missingMdf": "Lägg till den tillhörande .mdf-filen. .mds-filen beskriver skivans spår.",
+  "ambiguousInput": "Välj en skivavbild i taget.",
+  "invalidImage": "Filen kunde inte läsas som en skivavbild. Prova en annan avbild eller lägg till den tillhörande filen.",
+  "operationFailed": "Åtgärden kunde inte slutföras. Försök igen.",
+  "cancel": "Avbryt",
+  "written": "Filen har sparats.",
+  "incompatibleTrack": "Välj en MDF-skivavbild med ett enda dataspår som stöds och ligger först på skivan."
+}

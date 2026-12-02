@@ -1819,6 +1819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "MDF til ISO-konverterer",
+    slug: "mdf-to-iso-converter",
+  },
+  {
+    category: "developer",
     name: "Viser for MDF- og MDS-filer",
     slug: "mdf-viewer",
   },

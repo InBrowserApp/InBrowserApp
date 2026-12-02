@@ -33398,6 +33398,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mdf-to-iso-converter",
+    language: "ar",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "de",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "en",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "es",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "fr",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "he",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "hi",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "id",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "it",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "ja",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "ko",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "ms",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "nl",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "no",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "pl",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "pt",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "ru",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "sv",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "th",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "tr",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "vi",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mdf-to-iso-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "mdf-viewer",
     language: "ar",
   },

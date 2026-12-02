@@ -1,0 +1,4 @@
+{
+  "name": "MDF 转 ISO 转换器",
+  "description": "在线将 Alcohol 120% MDF 光盘镜像转换为 ISO。如有对应的 MDS 描述文件，请一并添加，然后将数据轨道保存为 .iso 文件。"
+}

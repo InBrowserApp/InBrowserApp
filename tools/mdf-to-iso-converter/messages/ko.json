@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "파일 선택",
+  "dropFiles": "여기에 파일을 끌어다 놓으세요",
+  "replaceFiles": "다른 이미지 열기",
+  "addFiles": "파일 추가",
+  "working": "파일 읽는 중…",
+  "convert": "ISO로 변환",
+  "converting": "변환 중…",
+  "saveIso": "ISO 다운로드",
+  "audioOmitted": "ISO에는 데이터 트랙이 저장됩니다. 다른 트랙이 필요하면 원본 이미지를 보관하세요.",
+  "unsupportedFile": "목록에 있는 형식의 파일을 선택하세요.",
+  "missingMdf": "짝이 되는 .mdf 파일을 추가하세요. .mds 파일은 트랙의 구성을 설명합니다.",
+  "ambiguousInput": "디스크 이미지는 한 번에 하나씩 선택하세요.",
+  "invalidImage": "이 파일을 디스크 이미지로 읽을 수 없습니다. 다른 이미지를 열거나 함께 제공된 파일을 추가하세요.",
+  "operationFailed": "작업을 완료할 수 없습니다. 다시 시도해 주세요.",
+  "cancel": "취소",
+  "written": "파일을 저장했습니다.",
+  "incompatibleTrack": "디스크 맨 앞에 지원되는 데이터 트랙이 하나만 있는 MDF 이미지를 선택하세요."
+}

@@ -6,6 +6,7 @@ import {
   mode2StripSync,
   trackSource,
 } from "./cd-track"
+import { isoOutput } from "./iso-output"
 import { openIso9660 } from "./iso9660"
 import {
   blobSource,
@@ -30,7 +31,7 @@ type MdfTrack = {
 export async function openMdfImage(file: Blob, descriptor?: Blob) {
   const image = blobSource(file)
   if (descriptor) {
-    const tracks = (await readMds(descriptor, file.size)).map(
+    const tracks = (await readMds(descriptor, file.size)).tracks.map(
       ({ start, sector, sectors, layout }) => ({
         sector,
         source: trackSource(image, start, sectors, layout),
@@ -100,6 +101,7 @@ async function readMds(file: Blob, payloadSize: number) {
   checkRange(bytes.length, sessionOffset, sessionCount * 24)
 
   const tracks: MdfTrack[] = []
+  let trackCount = 0
   for (let session = sessionCount - 1; session >= 0; session--) {
     const offset = sessionOffset + session * 24
     const count = bytes[offset + 10]!
@@ -110,15 +112,9 @@ async function readMds(file: Blob, payloadSize: number) {
       const mode = bytes[track]! & 7
       const number = bytes[track + 4]!
       const fileCount = view.getUint32(track + 44, true)
-      if (
-        number < 1 ||
-        number > 99 ||
-        fileCount !== 1 ||
-        mode === 1 ||
-        mode === 5 ||
-        mode === 6
-      )
-        continue
+      if (number < 1 || number > 99) continue
+      trackCount++
+      if (fileCount !== 1 || mode === 1 || mode === 5 || mode === 6) continue
 
       const stride = view.getUint16(track + 16, true)
       const subchannel = bytes[track + 1] === 8 ? 96 : 0
@@ -141,7 +137,7 @@ async function readMds(file: Blob, payloadSize: number) {
       }
     }
   }
-  return tracks
+  return { tracks, trackCount }
 }
 
 function layoutForMds(size: number, mode1: boolean) {
@@ -149,4 +145,42 @@ function layoutForMds(size: number, mode1: boolean) {
   if (size === 2352) return mode1 ? mode1Raw : mode2Raw
   if (size === 2336 && !mode1) return mode2StripSync
   return undefined
+}
+
+export class IncompatibleMdfTrack extends Error {}
+
+export async function prepareMdfIso(file: File, descriptor?: File) {
+  const image = blobSource(file)
+  const name = file.name.replace(/\.mdf$/i, ".iso")
+  if (descriptor) {
+    const { tracks, trackCount } = await readMds(descriptor, file.size)
+    const [track] = tracks
+    if (tracks.length !== 1 || track?.sector !== 0)
+      throw new IncompatibleMdfTrack()
+    const source = trackSource(
+      image,
+      track.start,
+      track.sectors,
+      track.layout,
+      true
+    )
+    if (await volumeIfReadable(() => openDiscVolume(source))) {
+      return isoOutput(source, name, trackCount > 1)
+    }
+  } else {
+    for (const layout of await inferLayouts(image)) {
+      if (image.size % layout.stride) continue
+      const source = trackSource(
+        image,
+        0,
+        image.size / layout.stride,
+        layout,
+        true
+      )
+      if (await volumeIfReadable(() => openDiscVolume(source))) {
+        return isoOutput(source, name)
+      }
+    }
+  }
+  throw new IncompatibleMdfTrack()
 }
