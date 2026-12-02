@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crc-checksum-calculator",
   },
   {
+    category: "pdf",
+    name: "建立可填寫的 PDF 表單",
+    slug: "create-fillable-pdf",
+  },
+  {
     category: "text",
     name: "信用卡號驗證器",
     slug: "credit-card-validator",

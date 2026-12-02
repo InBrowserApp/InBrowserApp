@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crc-checksum-calculator",
   },
   {
+    category: "pdf",
+    name: "Create Fillable PDF",
+    slug: "create-fillable-pdf",
+  },
+  {
     category: "text",
     name: "Credit Card Validator",
     slug: "credit-card-validator",

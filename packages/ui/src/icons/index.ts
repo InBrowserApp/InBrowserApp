@@ -94,6 +94,7 @@ export {
   Folder,
   FolderInput,
   FolderPlus,
+  FormInput,
   Gamepad2,
   Globe,
   Goal,
