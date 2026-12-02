@@ -10573,6 +10573,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["bpmn-to-pdf-converter"],
   },
   {
+    slug: "bridge-hand-editor",
+    category: "misc",
+    icon: "spade",
+    tags: [
+      "contract bridge",
+      "bridge hands",
+      "deal",
+      "hand diagram",
+      "PBN",
+      "high-card points",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر توزيعات البريدج",
+        description:
+          "أنشئ توزيعة في بريدج العقود للشمال والشرق والجنوب والغرب. حدّد الموزّع وحالة الخطر، واعرض نقاط الشرف، واستورد أو صدّر التوزيعة بصيغة PBN.",
+      },
+      de: {
+        name: "Bridge-Editor für Kartenverteilungen",
+        description:
+          "Erstelle eine Kartenverteilung für Kontraktbridge mit Nord, Ost, Süd und West. Lege Teiler und Gefahrenlage fest, prüfe die Figurenpunkte und importiere oder exportiere PBN.",
+      },
+      en: {
+        name: "Bridge Hand Editor",
+        description:
+          "Build a contract bridge deal for North, East, South, and West. Set dealer and vulnerability, see high-card points, and import or export PBN.",
+      },
+      es: {
+        name: "Editor de manos de bridge",
+        description:
+          "Prepara un reparto de bridge para Norte, Este, Sur y Oeste. Indica el dador y la vulnerabilidad, consulta los puntos de honor e importa o exporta en PBN.",
+      },
+      fr: {
+        name: "Éditeur de donnes de bridge",
+        description:
+          "Composez une donne de bridge pour Nord, Est, Sud et Ouest. Indiquez le donneur et la vulnérabilité, consultez les points d’honneur et importez ou exportez en PBN.",
+      },
+      he: {
+        name: "עורך חלוקות ברידג׳",
+        description:
+          "בנו חלוקת ברידג׳ לצפון, מזרח, דרום ומערב. קבעו את המחלק ואת הפגיעות, בדקו את הנקודות הגבוהות וייבאו או ייצאו PBN.",
+      },
+      hi: {
+        name: "ब्रिज हैंड एडिटर",
+        description:
+          "कॉन्ट्रैक्ट ब्रिज में उत्तर, पूर्व, दक्षिण और पश्चिम के पत्ते सजाएँ। डीलर और वल्नरेबिलिटी तय करें, हाई-कार्ड पॉइंट देखें और PBN आयात या निर्यात करें।",
+      },
+      id: {
+        name: "Editor Kartu Bridge",
+        description:
+          "Susun kartu bridge kontrak untuk Utara, Timur, Selatan, dan Barat. Atur pembagi kartu dan posisi bahaya, lihat poin kartu tinggi, serta impor atau ekspor PBN.",
+      },
+      it: {
+        name: "Editor di smazzate di bridge",
+        description:
+          "Componi una smazzata di bridge per Nord, Est, Sud e Ovest. Imposta mazziere e vulnerabilità, consulta i punti onori e importa o esporta in PBN.",
+      },
+      ja: {
+        name: "ブリッジ配牌図エディター",
+        description:
+          "コントラクトブリッジの東西南北の手札を配置できます。ディーラーとバルネラビリティの設定、ハイカードポイントの確認、PBN の読み込みや書き出しに対応しています。",
+      },
+      ko: {
+        name: "브리지 핸드·딜 편집기",
+        description:
+          "북·동·남·서 네 자리의 콘트랙트 브리지 딜을 구성하세요. 딜러와 벌너러빌리티를 설정하고, 하이 카드 포인트를 확인하거나 PBN을 불러오고 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Kad Bridge",
+        description:
+          "Susun kad bridge kontrak untuk Utara, Timur, Selatan dan Barat. Tetapkan pengagih kad dan status risiko, lihat mata kad tinggi serta import atau eksport PBN.",
+      },
+      nl: {
+        name: "Bridgehanden bewerken",
+        description:
+          "Maak een kaartverdeling voor contractbridge met Noord, Oost, Zuid en West. Stel de gever en kwetsbaarheid in, bekijk de honneurpunten en importeer of exporteer PBN.",
+      },
+      no: {
+        name: "Rediger bridgegiv",
+        description:
+          "Lag en kortfordeling for kontraktbridge med Nord, Øst, Syd og Vest. Angi giver og sone, se honnørpoeng og importer eller eksporter PBN.",
+      },
+      pl: {
+        name: "Edytor rozdań brydżowych",
+        description:
+          "Ułóż rozdanie brydża kontraktowego dla czterech graczy. Wskaż rozdającego i założenia, sprawdź punkty honorowe oraz wczytaj lub zapisz rozdanie w formacie PBN.",
+      },
+      pt: {
+        name: "Editor de mãos de bridge",
+        description:
+          "Monte uma distribuição de bridge para Norte, Leste, Sul e Oeste. Defina o dador e a vulnerabilidade, confira os pontos de honra e importe ou exporte em PBN.",
+      },
+      ru: {
+        name: "Редактор раскладов для бриджа",
+        description:
+          "Составьте бриджевую сдачу для Севера, Востока, Юга и Запада. Укажите сдающего и зональность, подсчитайте онёрные пункты, загрузите или сохраните расклад в формате PBN.",
+      },
+      sv: {
+        name: "Redigerare för bridgegivar",
+        description:
+          "Skapa en giv i kontraktsbridge för Nord, Öst, Syd och Väst. Ange givare och zon, se honnörspoäng och importera eller exportera PBN.",
+      },
+      th: {
+        name: "เครื่องมือจัดไพ่บริดจ์",
+        description:
+          "จัดไพ่คอนแทรกต์บริดจ์ให้ผู้เล่นฝั่งเหนือ ตะวันออก ใต้ และตะวันตก ระบุผู้แจกไพ่และสถานะความเสี่ยง ดูแต้มไพ่สูง (HCP) และนำเข้าหรือส่งออก PBN",
+      },
+      tr: {
+        name: "Briç Eli Düzenleyicisi",
+        description:
+          "Kuzey, Doğu, Güney ve Batı için kontrat briçi dağılımı oluşturun. Dağıtanı ve zon durumunu belirleyin, onör puanlarını görün ve PBN yükleyin veya dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa ván bài Bridge",
+        description:
+          "Xếp bài Bridge cho bốn ghế Bắc, Đông, Nam và Tây. Chọn người chia bài và bên vulnerable, xem điểm quân cao, nhập hoặc xuất PBN.",
+      },
+      "zh-CN": {
+        name: "桥牌牌例编辑器",
+        description:
+          "为北、东、南、西四家编排合约桥牌牌例，设置发牌人和局况，查看大牌点，并导入或导出 PBN。",
+      },
+      "zh-TW": {
+        name: "橋牌牌例編輯器",
+        description:
+          "為北、東、南、西四家編排合約橋牌牌例，設定發牌人與局況，查看大牌點，並匯入或匯出 PBN。",
+      },
+    },
+    relatedGroups: ["board-game-editors"],
+  },
+  {
     slug: "browser-media-codec-test",
     category: "video",
     secondaryCategories: ["audio"],
@@ -101727,6 +101858,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["bpmn"],
     relatedTools: ["bpmn-to-pdf-converter"],
+  },
+  "bridge-hand-editor": {
+    slug: "bridge-hand-editor",
+    category: "misc",
+    icon: "spade",
+    tags: [
+      "contract bridge",
+      "bridge hands",
+      "deal",
+      "hand diagram",
+      "PBN",
+      "high-card points",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر توزيعات البريدج",
+        description:
+          "أنشئ توزيعة في بريدج العقود للشمال والشرق والجنوب والغرب. حدّد الموزّع وحالة الخطر، واعرض نقاط الشرف، واستورد أو صدّر التوزيعة بصيغة PBN.",
+      },
+      de: {
+        name: "Bridge-Editor für Kartenverteilungen",
+        description:
+          "Erstelle eine Kartenverteilung für Kontraktbridge mit Nord, Ost, Süd und West. Lege Teiler und Gefahrenlage fest, prüfe die Figurenpunkte und importiere oder exportiere PBN.",
+      },
+      en: {
+        name: "Bridge Hand Editor",
+        description:
+          "Build a contract bridge deal for North, East, South, and West. Set dealer and vulnerability, see high-card points, and import or export PBN.",
+      },
+      es: {
+        name: "Editor de manos de bridge",
+        description:
+          "Prepara un reparto de bridge para Norte, Este, Sur y Oeste. Indica el dador y la vulnerabilidad, consulta los puntos de honor e importa o exporta en PBN.",
+      },
+      fr: {
+        name: "Éditeur de donnes de bridge",
+        description:
+          "Composez une donne de bridge pour Nord, Est, Sud et Ouest. Indiquez le donneur et la vulnérabilité, consultez les points d’honneur et importez ou exportez en PBN.",
+      },
+      he: {
+        name: "עורך חלוקות ברידג׳",
+        description:
+          "בנו חלוקת ברידג׳ לצפון, מזרח, דרום ומערב. קבעו את המחלק ואת הפגיעות, בדקו את הנקודות הגבוהות וייבאו או ייצאו PBN.",
+      },
+      hi: {
+        name: "ब्रिज हैंड एडिटर",
+        description:
+          "कॉन्ट्रैक्ट ब्रिज में उत्तर, पूर्व, दक्षिण और पश्चिम के पत्ते सजाएँ। डीलर और वल्नरेबिलिटी तय करें, हाई-कार्ड पॉइंट देखें और PBN आयात या निर्यात करें।",
+      },
+      id: {
+        name: "Editor Kartu Bridge",
+        description:
+          "Susun kartu bridge kontrak untuk Utara, Timur, Selatan, dan Barat. Atur pembagi kartu dan posisi bahaya, lihat poin kartu tinggi, serta impor atau ekspor PBN.",
+      },
+      it: {
+        name: "Editor di smazzate di bridge",
+        description:
+          "Componi una smazzata di bridge per Nord, Est, Sud e Ovest. Imposta mazziere e vulnerabilità, consulta i punti onori e importa o esporta in PBN.",
+      },
+      ja: {
+        name: "ブリッジ配牌図エディター",
+        description:
+          "コントラクトブリッジの東西南北の手札を配置できます。ディーラーとバルネラビリティの設定、ハイカードポイントの確認、PBN の読み込みや書き出しに対応しています。",
+      },
+      ko: {
+        name: "브리지 핸드·딜 편집기",
+        description:
+          "북·동·남·서 네 자리의 콘트랙트 브리지 딜을 구성하세요. 딜러와 벌너러빌리티를 설정하고, 하이 카드 포인트를 확인하거나 PBN을 불러오고 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Kad Bridge",
+        description:
+          "Susun kad bridge kontrak untuk Utara, Timur, Selatan dan Barat. Tetapkan pengagih kad dan status risiko, lihat mata kad tinggi serta import atau eksport PBN.",
+      },
+      nl: {
+        name: "Bridgehanden bewerken",
+        description:
+          "Maak een kaartverdeling voor contractbridge met Noord, Oost, Zuid en West. Stel de gever en kwetsbaarheid in, bekijk de honneurpunten en importeer of exporteer PBN.",
+      },
+      no: {
+        name: "Rediger bridgegiv",
+        description:
+          "Lag en kortfordeling for kontraktbridge med Nord, Øst, Syd og Vest. Angi giver og sone, se honnørpoeng og importer eller eksporter PBN.",
+      },
+      pl: {
+        name: "Edytor rozdań brydżowych",
+        description:
+          "Ułóż rozdanie brydża kontraktowego dla czterech graczy. Wskaż rozdającego i założenia, sprawdź punkty honorowe oraz wczytaj lub zapisz rozdanie w formacie PBN.",
+      },
+      pt: {
+        name: "Editor de mãos de bridge",
+        description:
+          "Monte uma distribuição de bridge para Norte, Leste, Sul e Oeste. Defina o dador e a vulnerabilidade, confira os pontos de honra e importe ou exporte em PBN.",
+      },
+      ru: {
+        name: "Редактор раскладов для бриджа",
+        description:
+          "Составьте бриджевую сдачу для Севера, Востока, Юга и Запада. Укажите сдающего и зональность, подсчитайте онёрные пункты, загрузите или сохраните расклад в формате PBN.",
+      },
+      sv: {
+        name: "Redigerare för bridgegivar",
+        description:
+          "Skapa en giv i kontraktsbridge för Nord, Öst, Syd och Väst. Ange givare och zon, se honnörspoäng och importera eller exportera PBN.",
+      },
+      th: {
+        name: "เครื่องมือจัดไพ่บริดจ์",
+        description:
+          "จัดไพ่คอนแทรกต์บริดจ์ให้ผู้เล่นฝั่งเหนือ ตะวันออก ใต้ และตะวันตก ระบุผู้แจกไพ่และสถานะความเสี่ยง ดูแต้มไพ่สูง (HCP) และนำเข้าหรือส่งออก PBN",
+      },
+      tr: {
+        name: "Briç Eli Düzenleyicisi",
+        description:
+          "Kuzey, Doğu, Güney ve Batı için kontrat briçi dağılımı oluşturun. Dağıtanı ve zon durumunu belirleyin, onör puanlarını görün ve PBN yükleyin veya dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa ván bài Bridge",
+        description:
+          "Xếp bài Bridge cho bốn ghế Bắc, Đông, Nam và Tây. Chọn người chia bài và bên vulnerable, xem điểm quân cao, nhập hoặc xuất PBN.",
+      },
+      "zh-CN": {
+        name: "桥牌牌例编辑器",
+        description:
+          "为北、东、南、西四家编排合约桥牌牌例，设置发牌人和局况，查看大牌点，并导入或导出 PBN。",
+      },
+      "zh-TW": {
+        name: "橋牌牌例編輯器",
+        description:
+          "為北、東、南、西四家編排合約橋牌牌例，設定發牌人與局況，查看大牌點，並匯入或匯出 PBN。",
+      },
+    },
+    relatedGroups: ["board-game-editors"],
   },
   "browser-media-codec-test": {
     slug: "browser-media-codec-test",

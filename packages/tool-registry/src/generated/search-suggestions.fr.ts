@@ -403,6 +403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "misc",
+    name: "Éditeur de donnes de bridge",
+    slug: "bridge-hand-editor",
+  },
+  {
     category: "video",
     name: "Test des codecs du navigateur",
     slug: "browser-media-codec-test",

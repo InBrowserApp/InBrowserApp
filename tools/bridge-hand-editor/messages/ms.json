@@ -1,0 +1,40 @@
+{
+  "board": "Agihan kad bridge",
+  "seats": { "N": "Utara", "E": "Timur", "S": "Selatan", "W": "Barat" },
+  "suits": {
+    "S": "Daun sped",
+    "H": "Daun lekuk",
+    "D": "Daun daiman",
+    "C": "Daun kelawar"
+  },
+  "vulnerabilities": {
+    "None": "Tiada pihak",
+    "NS": "Utara–Selatan",
+    "EW": "Timur–Barat",
+    "All": "Kedua-dua pihak",
+    "?": "Tidak dinyatakan"
+  },
+  "dealer": "Pengagih kad",
+  "vulnerability": "Status risiko",
+  "unspecified": "Tidak dinyatakan",
+  "count": "{count}/13 kad",
+  "points": "{points} HCP",
+  "card": "{rank} {suit}",
+  "pickingFor": "Kad untuk {seat}",
+  "pickHint": "Pilih tempat duduk, kemudian ketik kad untuk menambahkannya. Ketik kad yang sudah ada dalam pegangan itu untuk mengeluarkannya.",
+  "nothingAssigned": "Belum ada kad",
+  "handFull": "Pegangan ini sudah mempunyai 13 kad. Keluarkan satu kad atau pilih pegangan lain.",
+  "clear": "Kosongkan agihan",
+  "undo": "Buat asal",
+  "example": "Cuba contoh",
+  "openPbn": "Buka fail",
+  "loadPbn": "Muatkan PBN",
+  "discardDraft": "Buang perubahan teks",
+  "copyPbn": "Salin PBN",
+  "downloadPbn": "Muat turun PBN",
+  "pbnHint": "Tampal satu rekod PBN atau nilai Deal, kemudian muatkannya untuk mengemas kini susunan kad.",
+  "invalidPbn": "Pastikan PBN mengandungi satu agihan dan setiap kad muncul paling banyak sekali.",
+  "fileError": "Fail tidak dapat dibaca. Cuba buka fail sekali lagi atau tampal teks PBN.",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

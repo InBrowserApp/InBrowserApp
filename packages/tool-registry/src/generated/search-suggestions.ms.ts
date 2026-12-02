@@ -403,6 +403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "misc",
+    name: "Penyunting Kad Bridge",
+    slug: "bridge-hand-editor",
+  },
+  {
     category: "video",
     name: "Ujian Kodek Media Pelayar",
     slug: "browser-media-codec-test",
