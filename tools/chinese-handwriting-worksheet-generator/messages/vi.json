@@ -1,0 +1,18 @@
+{
+  "text": "Chữ Hán hoặc từ tiếng Trung",
+  "example": "Thử ví dụ",
+  "showPinyin": "Hiện phiên âm Pinyin",
+  "tracing": "Số ô tô chữ mỗi hàng",
+  "paper": "Khổ giấy",
+  "a4": "A4",
+  "letter": "US Letter",
+  "editPinyin": "Sửa phiên âm Pinyin",
+  "readingFor": "Phiên âm Pinyin của {character} ở hàng {row}",
+  "empty": "Nhập chữ Hán để tạo phiếu luyện viết.",
+  "preview": "Xem trước phiếu luyện viết",
+  "sheetPage": "Trang {page} trên {total}",
+  "previous": "Trang trước",
+  "next": "Trang sau",
+  "print": "In hoặc lưu PDF",
+  "printTitle": "Luyện viết chữ Hán"
+}

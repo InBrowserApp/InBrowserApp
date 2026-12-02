@@ -1,0 +1,139 @@
+.hanzi-paper {
+  aspect-ratio: 210 / 297;
+  background: #fff;
+  color: #161616;
+  container-type: inline-size;
+  overflow: hidden;
+  width: 100%;
+}
+
+.hanzi-paper[data-paper="letter"] {
+  aspect-ratio: 215.9 / 279.4;
+}
+
+.hanzi-paper-content {
+  padding: 5.5cqw 7cqw;
+}
+
+.hanzi-paper[data-paper="letter"] .hanzi-paper-content {
+  padding: 4cqw 9.5cqw;
+}
+
+.hanzi-paper-title {
+  font-size: 3.6cqw;
+  font-weight: 650;
+  line-height: 1.25;
+  margin-block-end: 2cqw;
+}
+
+.hanzi-practice-rows {
+  display: grid;
+  gap: 1.1cqw;
+}
+
+.hanzi-paper[data-paper="letter"] .hanzi-practice-rows {
+  gap: 0.85cqw;
+}
+
+.hanzi-reading {
+  block-size: 2.95cqw;
+  font-size: 2.2cqw;
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hanzi-boxes {
+  border-block-start: 1px solid #777;
+  border-inline-start: 1px solid #777;
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+
+.hanzi-box {
+  align-items: center;
+  aspect-ratio: 1;
+  border-block-end: 1px solid #777;
+  border-inline-end: 1px solid #777;
+  display: flex;
+  font-family: KaiTi, "Kaiti SC", STKaiti, DFKai-SB, "Noto Serif CJK SC", serif;
+  font-size: 7.6cqw;
+  justify-content: center;
+  line-height: 1;
+  position: relative;
+}
+
+.hanzi-boxes:lang(zh-Hant) .hanzi-box {
+  font-family: DFKai-SB, "Kaiti TC", KaiTi, STKaiti, "Noto Serif CJK TC", serif;
+}
+
+.hanzi-box::before,
+.hanzi-box::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+}
+
+.hanzi-box::before {
+  border-block-start: 1px dashed #bdbdbd;
+  inset: 50% 0 auto;
+}
+
+.hanzi-box::after {
+  border-inline-start: 1px dashed #bdbdbd;
+  inset: 0 auto 0 50%;
+}
+
+.hanzi-box span {
+  position: relative;
+  z-index: 1;
+}
+
+.hanzi-box[data-cell="trace"] {
+  color: #a1a1a1;
+}
+
+@media screen {
+  .hanzi-print {
+    display: none;
+  }
+}
+
+@media print {
+  @page hanzi-a4 {
+    size: A4;
+    margin: 0;
+  }
+
+  @page hanzi-letter {
+    size: letter;
+    margin: 0;
+  }
+
+  body:has(> .hanzi-print) {
+    background: white !important;
+    display: block !important;
+    margin: 0 !important;
+  }
+
+  body:has(> .hanzi-print) > :not(.hanzi-print) {
+    display: none !important;
+  }
+
+  .hanzi-print .hanzi-paper {
+    break-after: page;
+    break-inside: avoid;
+    page: hanzi-a4;
+    width: 210mm;
+  }
+
+  .hanzi-print .hanzi-paper[data-paper="letter"] {
+    page: hanzi-letter;
+    width: 215.9mm;
+  }
+
+  .hanzi-print .hanzi-paper:last-child {
+    break-after: auto;
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "text": "漢字または単語",
+  "example": "サンプルを使う",
+  "showPinyin": "漢語拼音を表示",
+  "tracing": "1行あたりのなぞり書きマス数",
+  "paper": "用紙サイズ",
+  "a4": "A4",
+  "letter": "US Letter",
+  "editPinyin": "ピンインの読みを編集",
+  "readingFor": "{row}行目の「{character}」のピンイン",
+  "empty": "漢字を入力すると練習プリントを作成できます。",
+  "preview": "練習プリントのプレビュー",
+  "sheetPage": "{page} / {total} ページ",
+  "previous": "前のページ",
+  "next": "次のページ",
+  "print": "印刷または PDF で保存",
+  "printTitle": "漢字の書き取り練習"
+}

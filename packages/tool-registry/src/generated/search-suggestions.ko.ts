@@ -518,6 +518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "병음 표기 한자 쓰기 연습지 만들기",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "중국 음력·양력 변환기",
     slug: "chinese-lunar-calendar-converter",

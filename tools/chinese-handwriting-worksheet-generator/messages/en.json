@@ -1,0 +1,18 @@
+{
+  "text": "Chinese characters or words",
+  "example": "Use example",
+  "showPinyin": "Show Hanyu Pinyin",
+  "tracing": "Tracing boxes per row",
+  "paper": "Paper size",
+  "a4": "A4",
+  "letter": "US Letter",
+  "editPinyin": "Edit pinyin readings",
+  "readingFor": "Pinyin for {character} in row {row}",
+  "empty": "Enter Chinese characters to build a worksheet.",
+  "preview": "Worksheet preview",
+  "sheetPage": "Sheet {page} of {total}",
+  "previous": "Previous sheet",
+  "next": "Next sheet",
+  "print": "Print or save as PDF",
+  "printTitle": "Chinese handwriting practice"
+}

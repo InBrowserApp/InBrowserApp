@@ -1,0 +1,18 @@
+{
+  "text": "Aksara atau perkataan bahasa Cina",
+  "example": "Cuba contoh",
+  "showPinyin": "Papar Hanyu Pinyin",
+  "tracing": "Bilangan petak surihan setiap baris",
+  "paper": "Saiz kertas",
+  "a4": "A4",
+  "letter": "US Letter",
+  "editPinyin": "Sunting bacaan pinyin",
+  "readingFor": "Pinyin bagi {character} pada baris {row}",
+  "empty": "Masukkan aksara Cina untuk menjana lembaran latihan.",
+  "preview": "Pratonton lembaran latihan",
+  "sheetPage": "Lembaran {page} daripada {total}",
+  "previous": "Lembaran sebelumnya",
+  "next": "Lembaran seterusnya",
+  "print": "Cetak atau simpan sebagai PDF",
+  "printTitle": "Latihan menulis aksara Cina"
+}
