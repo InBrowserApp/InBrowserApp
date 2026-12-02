@@ -1,11 +1,11 @@
 export type Fret = number | null
-export type Bar = Fret[][]
+type Bar = Fret[][]
 export type Tuning = "standard" | "dropD"
 export type Tab = { bars: Bar[]; tuning: Tuning; tempo: number }
 
 export const stringCount = 6
 export const stepsPerBar = 8
-export const maxFret = 24
+const maxFret = 24
 export const minTempo = 30
 export const maxTempo = 300
 
