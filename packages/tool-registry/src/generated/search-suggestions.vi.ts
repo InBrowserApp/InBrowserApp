@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "Trình chỉnh sửa cây cú pháp phụ thuộc",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "Thông tin thiết bị",
     slug: "device-information",
@@ -2128,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "Trình chuyển đổi MP4 sang MP3",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "Chuyển MSG và EMLX sang EML",
     slug: "msg-emlx-to-eml-converter",
@@ -2416,6 +2426,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Tính phần trăm tăng giảm",
     slug: "percentage-change-calculator",
+  },
+  {
+    category: "misc",
+    name: "Bảng tuần hoàn tương tác",
+    slug: "periodic-table",
   },
   {
     category: "network",

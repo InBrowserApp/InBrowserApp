@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "محرّر أشجار الاعتماد النحوي",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "معلومات الجهاز",
     slug: "device-information",
@@ -2128,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "تحويل MP4 إلى MP3",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "محول MSG وEMLX إلى EML",
     slug: "msg-emlx-to-eml-converter",
@@ -2416,6 +2426,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "حاسبة التغيّر المئوي",
     slug: "percentage-change-calculator",
+  },
+  {
+    category: "misc",
+    name: "الجدول الدوري التفاعلي",
+    slug: "periodic-table",
   },
   {
     category: "network",

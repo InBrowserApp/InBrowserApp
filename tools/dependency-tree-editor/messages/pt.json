@@ -1,0 +1,32 @@
+{
+  "tokens": "Tokens da frase",
+  "tokenHelp": "Separe os tokens e os sinais de pontuação com espaços.",
+  "useTokens": "Usar tokens",
+  "example": "Carregar exemplo",
+  "import": "Importar CoNLL-U",
+  "conllu": "Frase em CoNLL-U",
+  "importHelp": "Cole uma única frase em CoNLL-U com colunas separadas por tabulação.",
+  "load": "Carregar frase",
+  "token": "Token",
+  "head": "Núcleo",
+  "relation": "Relação",
+  "chooseHead": "Escolher núcleo",
+  "root": "Raiz",
+  "relationPlaceholder": "por ex., nsubj",
+  "headFor": "Núcleo de {token}",
+  "relationFor": "Relação de {token}",
+  "diagram": "Árvore de dependências",
+  "svg": "Baixar SVG",
+  "export": "Baixar CoNLL-U",
+  "emptyDiagram": "Escolha um núcleo para desenhar a relação na árvore.",
+  "errors": {
+    "empty": "Insira pelo menos um token.",
+    "badFormat": "Confira se cada linha do CoNLL-U tem dez campos separados por tabulação e um ID válido.",
+    "multiple": "Carregue uma frase em CoNLL-U de cada vez.",
+    "head": "Escolha outro token da frase como núcleo.",
+    "root": "Escolha uma única raiz e atribua a relação “root” a esse token.",
+    "cycle": "Uma cadeia de núcleos retorna a um token já percorrido. Altere um núcleo para desfazer o ciclo.",
+    "relation": "Use um rótulo de relação em letras minúsculas, como nsubj ou nsubj:pass.",
+    "incomplete": "Escolha um núcleo e informe uma relação para cada token."
+  }
+}

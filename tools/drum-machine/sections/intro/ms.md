@@ -9,3 +9,9 @@ Pilih **Kosongkan corak** untuk bermula dari awal. Untuk rentak backbeat yang mu
 ## Eksport corak dram sebagai MIDI
 
 Pilih **Muat turun MIDI** untuk menyimpan satu bar dalam meter 4/4 pada tempo yang dipilih. Fail menyimpan pukulan dram pada saluran 10 General MIDI. Buka fail dalam pemain MIDI atau seretnya ke aplikasi penghasilan muzik. Jika aplikasi memainkannya dengan alat muzik bernada, tetapkan kit dram atau trek perkusi. MIDI menyimpan corak dan pemasaan. Bunyi dram bergantung pada alat muzik yang dipilih.
+
+## Baca atau cetak skor dram
+
+Notasi dram dikemas kini semasa anda menyunting grid. Hi-hat menggunakan kepala not berbentuk X di atas baluk, tepukan menggunakan bentuk segi tiga, dram jerat berada dekat tengah dan dram bes dekat bahagian bawah. Not yang disusun pada lajur yang sama menunjukkan bunyi yang dimainkan serentak.
+
+Pilih **Muat turun skor muzik** dan pilih PDF untuk cetakan, PNG untuk berkongsi imej, atau SVG untuk meneruskan kerja susun atur. Skor mengandungi bar dan tempo yang sama seperti corak dram.

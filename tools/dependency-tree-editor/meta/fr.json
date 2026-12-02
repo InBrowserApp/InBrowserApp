@@ -1,0 +1,4 @@
+{
+  "name": "Éditeur d’arbres de dépendances",
+  "description": "Dessinez et modifiez l’arbre de dépendances d’une phrase. Associez un gouverneur et une relation à chaque unité, visualisez les arcs étiquetés et exportez en SVG ou CoNLL-U."
+}

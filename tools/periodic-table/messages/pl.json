@@ -1,0 +1,38 @@
+{
+  "search": "Znajdź pierwiastek",
+  "searchPlaceholder": "Nazwa, symbol lub liczba atomowa",
+  "clearSearch": "Wyczyść wyszukiwanie",
+  "table": "Tabela",
+  "list": "Lista",
+  "view": "Widok pierwiastków",
+  "board": "Układ okresowy pierwiastków",
+  "legend": "Rodziny pierwiastków",
+  "noResults": "Nie znaleziono pierwiastków pasujących do zapytania.",
+  "atomicNumber": "Liczba atomowa",
+  "atomicMass": "Masa atomowa",
+  "electronConfiguration": "Konfiguracja elektronowa",
+  "period": "Okres",
+  "group": "Grupa",
+  "predicted": "Przewidywana",
+  "families": {
+    "alkali": "Litowce",
+    "alkalineEarth": "Berylowce",
+    "transition": "Metale przejściowe",
+    "postTransition": "Metale postprzejściowe",
+    "metalloid": "Metaloidy",
+    "nonmetal": "Pozostałe niemetale",
+    "halogen": "Fluorowce",
+    "nobleGas": "Gazy szlachetne",
+    "lanthanoid": "Lantanowce",
+    "actinoid": "Aktynowce"
+  },
+  "article": {
+    "findTitle": "Znajdź dowolny ze 118 pierwiastków",
+    "findBody": "Wyszukuj według nazwy pierwiastka, symbolu chemicznego lub liczby atomowej. Wpisz na przykład Fe lub 26, aby znaleźć żelazo. Wybierz pierwiastek, aby sprawdzić jego masę atomową, grupę, okres i konfigurację elektronową. Widok listy ułatwia korzystanie z narzędzia na wąskim ekranie i przeglądanie wyników wyszukiwania.",
+    "readTitle": "Jak odczytywać grupy, okresy i rodziny pierwiastków",
+    "readBody": "Kolumny odpowiadają grupom, a wiersze okresom. Dwa wiersze pod główną tabelą przedstawiają lantanowce z 6. okresu i aktynowce z 7. okresu. Legenda kolorów pozwala rozróżnić rodziny pierwiastków, takie jak litowce, fluorowce i gazy szlachetne. Przechodź między pierwiastkami w tabeli za pomocą klawiszy strzałek.",
+    "dataTitle": "Jak interpretować dane o pierwiastkach",
+    "dataBody": "Masy atomowe podano w ujednoliconych jednostkach masy atomowej (u). Dla pierwiastków bez standardowej względnej masy atomowej podano masę wybranego izotopu. Konfiguracje elektronowe dotyczą atomów obojętnych. Przy konfiguracjach przewidywanych znajduje się odpowiednie oznaczenie.",
+    "sources": "Źródła danych"
+  }
+}

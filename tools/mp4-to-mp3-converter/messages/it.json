@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Scegli un video MP4",
+  "changeFile": "Cambia video",
+  "dropHint": "oppure trascina qui un video",
+  "privacy": "Il video rimane su questo dispositivo.",
+  "convert": "Converti in MP3",
+  "converting": "Conversione in MP3…",
+  "cancel": "Annulla",
+  "ready": "MP3 pronto",
+  "preview": "Ascolta l’audio estratto",
+  "download": "Scarica MP3",
+  "noAudio": "Questo video non contiene tracce audio. Scegli un video con l’audio.",
+  "failed": "Impossibile convertire il video. Prova con un altro file MP4 o M4V."
+}

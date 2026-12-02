@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "निर्भरता वृक्ष संपादक",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "डिवाइस की जानकारी",
     slug: "device-information",
@@ -2128,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "MP4 से MP3 कन्वर्टर",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "MSG और EMLX से EML कन्वर्टर",
     slug: "msg-emlx-to-eml-converter",
@@ -2416,6 +2426,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "प्रतिशत बदलाव कैलकुलेटर",
     slug: "percentage-change-calculator",
+  },
+  {
+    category: "misc",
+    name: "इंटरैक्टिव आवर्त सारणी",
+    slug: "periodic-table",
   },
   {
     category: "network",

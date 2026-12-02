@@ -1,0 +1,38 @@
+{
+  "search": "Zoek een element",
+  "searchPlaceholder": "Naam, symbool of atoomnummer",
+  "clearSearch": "Zoekveld wissen",
+  "table": "Tabel",
+  "list": "Lijst",
+  "view": "Weergave van elementen",
+  "board": "Periodiek systeem der elementen",
+  "legend": "Elementfamilies",
+  "noResults": "Geen elementen gevonden voor deze zoekopdracht.",
+  "atomicNumber": "Atoomnummer",
+  "atomicMass": "Atoommassa",
+  "electronConfiguration": "Elektronenconfiguratie",
+  "period": "Periode",
+  "group": "Groep",
+  "predicted": "Voorspeld",
+  "families": {
+    "alkali": "Alkalimetalen",
+    "alkalineEarth": "Aardalkalimetalen",
+    "transition": "Overgangsmetalen",
+    "postTransition": "Postovergangsmetalen",
+    "metalloid": "Halfmetalen",
+    "nonmetal": "Overige niet-metalen",
+    "halogen": "Halogenen",
+    "nobleGas": "Edelgassen",
+    "lanthanoid": "Lanthaniden",
+    "actinoid": "Actiniden"
+  },
+  "article": {
+    "findTitle": "Zoek een van de 118 elementen op",
+    "findBody": "Zoek op elementnaam, chemisch symbool of atoomnummer. Typ bijvoorbeeld Fe of 26 om ijzer te vinden. Selecteer een element om de atoommassa, groep, periode en elektronenconfiguratie te bekijken. De lijstweergave is handig op een smal scherm en om door zoekresultaten te bladeren.",
+    "readTitle": "Lees de groepen, perioden en elementfamilies af",
+    "readBody": "De kolommen stellen de groepen voor en de rijen de perioden. De twee rijen onder de hoofdtabel tonen de lanthaniden en actiniden uit perioden 6 en 7. In de kleurenlegenda zie je bij welke familie een element hoort, zoals de alkalimetalen, halogenen of edelgassen. Met de pijltjestoetsen ga je van het ene element naar het andere.",
+    "dataTitle": "Over de elementgegevens",
+    "dataBody": "Atoommassa’s staan in geünificeerde atomaire massa-eenheden (u). Als een element geen standaardatoomgewicht heeft, zie je de massa van een gekozen isotoop. De elektronenconfiguraties gelden voor neutrale atomen. Voorspelde configuraties zijn als zodanig aangeduid.",
+    "sources": "Gegevensbronnen"
+  }
+}

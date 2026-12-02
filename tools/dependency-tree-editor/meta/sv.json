@@ -1,0 +1,4 @@
+{
+  "name": "Redigerare för dependensträd",
+  "description": "Rita och redigera ett dependensträd för en mening. Ange huvud och relation för varje token, granska de märkta bågarna och exportera som SVG eller CoNLL-U."
+}

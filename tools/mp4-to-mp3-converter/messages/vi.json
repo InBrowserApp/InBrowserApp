@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Chọn video MP4",
+  "changeFile": "Đổi video",
+  "dropHint": "hoặc thả video vào đây",
+  "privacy": "Video luôn ở trên thiết bị của bạn.",
+  "convert": "Chuyển sang MP3",
+  "converting": "Đang chuyển sang MP3…",
+  "cancel": "Hủy",
+  "ready": "Tệp MP3 đã sẵn sàng",
+  "preview": "Nghe thử âm thanh đã trích xuất",
+  "download": "Tải MP3",
+  "noAudio": "Video này không có luồng âm thanh. Hãy chọn video có tiếng.",
+  "failed": "Không thể chuyển đổi video này. Hãy thử một tệp MP4 hoặc M4V khác."
+}

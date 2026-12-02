@@ -1,0 +1,38 @@
+{
+  "search": "查找元素",
+  "searchPlaceholder": "名称、符号或原子序数",
+  "clearSearch": "清除搜索",
+  "table": "周期表",
+  "list": "列表",
+  "view": "元素视图",
+  "board": "元素周期表",
+  "legend": "元素类别",
+  "noResults": "没有找到匹配的元素。",
+  "atomicNumber": "原子序数",
+  "atomicMass": "原子质量",
+  "electronConfiguration": "电子排布",
+  "period": "周期",
+  "group": "族",
+  "predicted": "预测值",
+  "families": {
+    "alkali": "碱金属",
+    "alkalineEarth": "碱土金属",
+    "transition": "过渡金属",
+    "postTransition": "后过渡金属",
+    "metalloid": "类金属",
+    "nonmetal": "其他非金属",
+    "halogen": "卤素",
+    "nobleGas": "稀有气体",
+    "lanthanoid": "镧系元素",
+    "actinoid": "锕系元素"
+  },
+  "article": {
+    "findTitle": "查询全部 118 种元素",
+    "findBody": "按元素名称、化学符号或原子序数搜索。例如，输入 Fe 或 26 可找到铁。选择元素后，可以查看其原子质量、族、周期和电子排布。列表视图便于在窄屏上浏览和查看搜索结果。",
+    "readTitle": "了解族、周期和元素类别",
+    "readBody": "周期表中的列称为族，行称为周期。主表下方的两行分别显示第 6 周期的镧系元素和第 7 周期的锕系元素。颜色图例标识碱金属、卤素、稀有气体等元素类别。使用方向键可在周期表中的元素之间移动。",
+    "dataTitle": "关于元素数据",
+    "dataBody": "原子质量以统一原子质量单位（u）表示。对于没有标准原子量的元素，显示的是所选同位素的质量。电子排布描述的是中性原子；预测的排布会有相应标记。",
+    "sources": "数据来源"
+  }
+}

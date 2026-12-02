@@ -205,6 +205,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "date-age-calculator": () => import("@tool/date-age-calculator/page"),
   "dc-circuit-lab": () => import("@tool/dc-circuit-lab/page"),
   "dead-pixel-test": () => import("@tool/dead-pixel-test/page"),
+  "dependency-tree-editor": () => import("@tool/dependency-tree-editor/page"),
   "device-information": () => import("@tool/device-information/page"),
   "dicom-viewer": () => import("@tool/dicom-viewer/page"),
   "djvu-to-pdf-converter": () => import("@tool/djvu-to-pdf-converter/page"),
@@ -528,6 +529,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mouse-tester": () => import("@tool/mouse-tester/page"),
   "mov-to-mp4-converter": () => import("@tool/mov-to-mp4-converter/page"),
   "mp3-tag-editor": () => import("@tool/mp3-tag-editor/page"),
+  "mp4-to-mp3-converter": () => import("@tool/mp4-to-mp3-converter/page"),
   "msg-emlx-to-eml-converter": () =>
     import("@tool/msg-emlx-to-eml-converter/page"),
   "multitouch-test": () => import("@tool/multitouch-test/page"),
@@ -600,6 +602,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-watermark": () => import("@tool/pdf-watermark/page"),
   "percentage-change-calculator": () =>
     import("@tool/percentage-change-calculator/page"),
+  "periodic-table": () => import("@tool/periodic-table/page"),
   "pgp-key-generator": () => import("@tool/pgp-key-generator/page"),
   "photo-contact-sheet-generator": () =>
     import("@tool/photo-contact-sheet-generator/page"),

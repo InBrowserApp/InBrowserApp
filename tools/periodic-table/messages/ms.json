@@ -1,0 +1,38 @@
+{
+  "search": "Cari unsur",
+  "searchPlaceholder": "Nama, simbol atau nombor atom",
+  "clearSearch": "Kosongkan carian",
+  "table": "Jadual",
+  "list": "Senarai",
+  "view": "Paparan unsur",
+  "board": "Jadual berkala unsur",
+  "legend": "Keluarga unsur",
+  "noResults": "Tiada unsur yang sepadan dengan carian anda.",
+  "atomicNumber": "Nombor atom",
+  "atomicMass": "Jisim atom",
+  "electronConfiguration": "Konfigurasi elektron",
+  "period": "Kala",
+  "group": "Kumpulan",
+  "predicted": "Diramalkan",
+  "families": {
+    "alkali": "Logam alkali",
+    "alkalineEarth": "Logam alkali bumi",
+    "transition": "Logam peralihan",
+    "postTransition": "Logam pascaperalihan",
+    "metalloid": "Metaloid",
+    "nonmetal": "Bukan logam lain",
+    "halogen": "Halogen",
+    "nobleGas": "Gas nadir",
+    "lanthanoid": "Lantanida",
+    "actinoid": "Aktinida"
+  },
+  "article": {
+    "findTitle": "Cari mana-mana daripada 118 unsur",
+    "findBody": "Cari mengikut nama unsur, simbol kimia atau nombor atom. Contohnya, masukkan Fe atau 26 untuk mencari besi. Pilih unsur untuk melihat jisim atom, kumpulan, kala dan konfigurasi elektronnya. Paparan senarai memudahkan anda melihat hasil carian dan menggunakan alat ini pada skrin sempit.",
+    "readTitle": "Baca kumpulan, kala dan keluarga unsur",
+    "readBody": "Lajur menunjukkan kumpulan, manakala baris menunjukkan kala. Dua baris di bawah jadual utama memaparkan siri lantanida dan aktinida daripada kala 6 dan 7. Petunjuk warna membezakan keluarga kimia seperti logam alkali, halogen dan gas nadir. Gunakan kekunci anak panah untuk beralih antara unsur dalam jadual.",
+    "dataTitle": "Perihal data unsur",
+    "dataBody": "Jisim atom dinyatakan dalam unit jisim atom bersatu (u). Bagi unsur yang tiada berat atom piawai, nilai yang dipaparkan ialah jisim isotop terpilih. Konfigurasi elektron menunjukkan susunan elektron bagi atom neutral. Konfigurasi yang diramalkan ditandakan.",
+    "sources": "Sumber data"
+  }
+}

@@ -1,0 +1,754 @@
+[
+  {
+    "symbol": "H",
+    "mass": "1.0080",
+    "configuration": "1s1",
+    "family": "nonmetal"
+  },
+  {
+    "symbol": "He",
+    "mass": "4.0026",
+    "configuration": "1s2",
+    "family": "nobleGas"
+  },
+  {
+    "symbol": "Li",
+    "mass": "6.94",
+    "configuration": "[He]2s1",
+    "family": "alkali"
+  },
+  {
+    "symbol": "Be",
+    "mass": "9.0122",
+    "configuration": "[He]2s2",
+    "family": "alkalineEarth"
+  },
+  {
+    "symbol": "B",
+    "mass": "10.81",
+    "configuration": "[He]2s2 2p1",
+    "family": "metalloid"
+  },
+  {
+    "symbol": "C",
+    "mass": "12.011",
+    "configuration": "[He]2s2 2p2",
+    "family": "nonmetal"
+  },
+  {
+    "symbol": "N",
+    "mass": "14.007",
+    "configuration": "[He] 2s2 2p3",
+    "family": "nonmetal"
+  },
+  {
+    "symbol": "O",
+    "mass": "15.999",
+    "configuration": "[He]2s2 2p4",
+    "family": "nonmetal"
+  },
+  {
+    "symbol": "F",
+    "mass": "18.998",
+    "configuration": "[He]2s2 2p5",
+    "family": "halogen"
+  },
+  {
+    "symbol": "Ne",
+    "mass": "20.180",
+    "configuration": "[He]2s2 2p6",
+    "family": "nobleGas"
+  },
+  {
+    "symbol": "Na",
+    "mass": "22.990",
+    "configuration": "[Ne]3s1",
+    "family": "alkali"
+  },
+  {
+    "symbol": "Mg",
+    "mass": "24.305",
+    "configuration": "[Ne]3s2",
+    "family": "alkalineEarth"
+  },
+  {
+    "symbol": "Al",
+    "mass": "26.982",
+    "configuration": "[Ne]3s2 3p1",
+    "family": "postTransition"
+  },
+  {
+    "symbol": "Si",
+    "mass": "28.085",
+    "configuration": "[Ne]3s2 3p2",
+    "family": "metalloid"
+  },
+  {
+    "symbol": "P",
+    "mass": "30.974",
+    "configuration": "[Ne]3s2 3p3",
+    "family": "nonmetal"
+  },
+  {
+    "symbol": "S",
+    "mass": "32.06",
+    "configuration": "[Ne]3s2 3p4",
+    "family": "nonmetal"
+  },
+  {
+    "symbol": "Cl",
+    "mass": "35.45",
+    "configuration": "[Ne]3s2 3p5",
+    "family": "halogen"
+  },
+  {
+    "symbol": "Ar",
+    "mass": "39.95",
+    "configuration": "[Ne]3s2 3p6",
+    "family": "nobleGas"
+  },
+  {
+    "symbol": "K",
+    "mass": "39.098",
+    "configuration": "[Ar]4s1",
+    "family": "alkali"
+  },
+  {
+    "symbol": "Ca",
+    "mass": "40.078",
+    "configuration": "[Ar]4s2",
+    "family": "alkalineEarth"
+  },
+  {
+    "symbol": "Sc",
+    "mass": "44.956",
+    "configuration": "[Ar]4s2 3d1",
+    "family": "transition"
+  },
+  {
+    "symbol": "Ti",
+    "mass": "47.867",
+    "configuration": "[Ar]4s2 3d2",
+    "family": "transition"
+  },
+  {
+    "symbol": "V",
+    "mass": "50.942",
+    "configuration": "[Ar]4s2 3d3",
+    "family": "transition"
+  },
+  {
+    "symbol": "Cr",
+    "mass": "51.996",
+    "configuration": "[Ar]3d5 4s1",
+    "family": "transition"
+  },
+  {
+    "symbol": "Mn",
+    "mass": "54.938",
+    "configuration": "[Ar]4s2 3d5",
+    "family": "transition"
+  },
+  {
+    "symbol": "Fe",
+    "mass": "55.845",
+    "configuration": "[Ar]4s2 3d6",
+    "family": "transition"
+  },
+  {
+    "symbol": "Co",
+    "mass": "58.933",
+    "configuration": "[Ar]4s2 3d7",
+    "family": "transition"
+  },
+  {
+    "symbol": "Ni",
+    "mass": "58.693",
+    "configuration": "[Ar]4s2 3d8",
+    "family": "transition"
+  },
+  {
+    "symbol": "Cu",
+    "mass": "63.546",
+    "configuration": "[Ar]4s1 3d10",
+    "family": "transition"
+  },
+  {
+    "symbol": "Zn",
+    "mass": "65.38",
+    "configuration": "[Ar]4s2 3d10",
+    "family": "transition"
+  },
+  {
+    "symbol": "Ga",
+    "mass": "69.723",
+    "configuration": "[Ar]4s2 3d10 4p1",
+    "family": "postTransition"
+  },
+  {
+    "symbol": "Ge",
+    "mass": "72.630",
+    "configuration": "[Ar]4s2 3d10 4p2",
+    "family": "metalloid"
+  },
+  {
+    "symbol": "As",
+    "mass": "74.922",
+    "configuration": "[Ar]4s2 3d10 4p3",
+    "family": "metalloid"
+  },
+  {
+    "symbol": "Se",
+    "mass": "78.971",
+    "configuration": "[Ar]4s2 3d10 4p4",
+    "family": "nonmetal"
+  },
+  {
+    "symbol": "Br",
+    "mass": "79.904",
+    "configuration": "[Ar]4s2 3d10 4p5",
+    "family": "halogen"
+  },
+  {
+    "symbol": "Kr",
+    "mass": "83.798",
+    "configuration": "[Ar]4s2 3d10 4p6",
+    "family": "nobleGas"
+  },
+  {
+    "symbol": "Rb",
+    "mass": "85.468",
+    "configuration": "[Kr]5s1",
+    "family": "alkali"
+  },
+  {
+    "symbol": "Sr",
+    "mass": "87.62",
+    "configuration": "[Kr]5s2",
+    "family": "alkalineEarth"
+  },
+  {
+    "symbol": "Y",
+    "mass": "88.906",
+    "configuration": "[Kr]5s2 4d1",
+    "family": "transition"
+  },
+  {
+    "symbol": "Zr",
+    "mass": "91.222",
+    "configuration": "[Kr]5s2 4d2",
+    "family": "transition"
+  },
+  {
+    "symbol": "Nb",
+    "mass": "92.906",
+    "configuration": "[Kr]5s1 4d4",
+    "family": "transition"
+  },
+  {
+    "symbol": "Mo",
+    "mass": "95.95",
+    "configuration": "[Kr]5s1 4d5",
+    "family": "transition"
+  },
+  {
+    "symbol": "Tc",
+    "mass": "96.9063667",
+    "configuration": "[Kr]5s2 4d5",
+    "family": "transition",
+    "isotope": 97
+  },
+  {
+    "symbol": "Ru",
+    "mass": "101.07",
+    "configuration": "[Kr]5s1 4d7",
+    "family": "transition"
+  },
+  {
+    "symbol": "Rh",
+    "mass": "102.91",
+    "configuration": "[Kr]5s1 4d8",
+    "family": "transition"
+  },
+  {
+    "symbol": "Pd",
+    "mass": "106.42",
+    "configuration": "[Kr]4d10",
+    "family": "transition"
+  },
+  {
+    "symbol": "Ag",
+    "mass": "107.87",
+    "configuration": "[Kr]5s1 4d10",
+    "family": "transition"
+  },
+  {
+    "symbol": "Cd",
+    "mass": "112.41",
+    "configuration": "[Kr]5s2 4d10",
+    "family": "transition"
+  },
+  {
+    "symbol": "In",
+    "mass": "114.82",
+    "configuration": "[Kr]5s2 4d10 5p1",
+    "family": "postTransition"
+  },
+  {
+    "symbol": "Sn",
+    "mass": "118.71",
+    "configuration": "[Kr]5s2 4d10 5p2",
+    "family": "postTransition"
+  },
+  {
+    "symbol": "Sb",
+    "mass": "121.76",
+    "configuration": "[Kr]5s2 4d10 5p3",
+    "family": "metalloid"
+  },
+  {
+    "symbol": "Te",
+    "mass": "127.60",
+    "configuration": "[Kr]5s2 4d10 5p4",
+    "family": "metalloid"
+  },
+  {
+    "symbol": "I",
+    "mass": "126.90",
+    "configuration": "[Kr]5s2 4d10 5p5",
+    "family": "halogen"
+  },
+  {
+    "symbol": "Xe",
+    "mass": "131.29",
+    "configuration": "[Kr]5s2 4d10 5p6",
+    "family": "nobleGas"
+  },
+  {
+    "symbol": "Cs",
+    "mass": "132.91",
+    "configuration": "[Xe]6s1",
+    "family": "alkali"
+  },
+  {
+    "symbol": "Ba",
+    "mass": "137.33",
+    "configuration": "[Xe]6s2",
+    "family": "alkalineEarth"
+  },
+  {
+    "symbol": "La",
+    "mass": "138.91",
+    "configuration": "[Xe]6s2 5d1",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Ce",
+    "mass": "140.12",
+    "configuration": "[Xe]6s2 4f1 5d1",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Pr",
+    "mass": "140.91",
+    "configuration": "[Xe]6s2 4f3",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Nd",
+    "mass": "144.24",
+    "configuration": "[Xe]6s2 4f4",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Pm",
+    "mass": "144.9127559",
+    "configuration": "[Xe]6s2 4f5",
+    "family": "lanthanoid",
+    "isotope": 145
+  },
+  {
+    "symbol": "Sm",
+    "mass": "150.36",
+    "configuration": "[Xe]6s2 4f6",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Eu",
+    "mass": "151.96",
+    "configuration": "[Xe]6s2 4f7",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Gd",
+    "mass": "157.25",
+    "configuration": "[Xe]6s2 4f7 5d1",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Tb",
+    "mass": "158.93",
+    "configuration": "[Xe]6s2 4f9",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Dy",
+    "mass": "162.50",
+    "configuration": "[Xe]6s2 4f10",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Ho",
+    "mass": "164.93",
+    "configuration": "[Xe]6s2 4f11",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Er",
+    "mass": "167.26",
+    "configuration": "[Xe]6s2 4f12",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Tm",
+    "mass": "168.93",
+    "configuration": "[Xe]6s2 4f13",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Yb",
+    "mass": "173.05",
+    "configuration": "[Xe]6s2 4f14",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Lu",
+    "mass": "174.97",
+    "configuration": "[Xe]6s2 4f14 5d1",
+    "family": "lanthanoid"
+  },
+  {
+    "symbol": "Hf",
+    "mass": "178.49",
+    "configuration": "[Xe]6s2 4f14 5d2",
+    "family": "transition"
+  },
+  {
+    "symbol": "Ta",
+    "mass": "180.95",
+    "configuration": "[Xe]6s2 4f14 5d3",
+    "family": "transition"
+  },
+  {
+    "symbol": "W",
+    "mass": "183.84",
+    "configuration": "[Xe]6s2 4f14 5d4",
+    "family": "transition"
+  },
+  {
+    "symbol": "Re",
+    "mass": "186.21",
+    "configuration": "[Xe]6s2 4f14 5d5",
+    "family": "transition"
+  },
+  {
+    "symbol": "Os",
+    "mass": "190.23",
+    "configuration": "[Xe]6s2 4f14 5d6",
+    "family": "transition"
+  },
+  {
+    "symbol": "Ir",
+    "mass": "192.22",
+    "configuration": "[Xe]6s2 4f14 5d7",
+    "family": "transition"
+  },
+  {
+    "symbol": "Pt",
+    "mass": "195.08",
+    "configuration": "[Xe]6s1 4f14 5d9",
+    "family": "transition"
+  },
+  {
+    "symbol": "Au",
+    "mass": "196.97",
+    "configuration": "[Xe]6s1 4f14 5d10",
+    "family": "transition"
+  },
+  {
+    "symbol": "Hg",
+    "mass": "200.59",
+    "configuration": "[Xe]6s2 4f14 5d10",
+    "family": "transition"
+  },
+  {
+    "symbol": "Tl",
+    "mass": "204.38",
+    "configuration": "[Xe]6s2 4f14 5d10 6p1",
+    "family": "postTransition"
+  },
+  {
+    "symbol": "Pb",
+    "mass": "207.2",
+    "configuration": "[Xe]6s2 4f14 5d10 6p2",
+    "family": "postTransition"
+  },
+  {
+    "symbol": "Bi",
+    "mass": "208.98",
+    "configuration": "[Xe]6s2 4f14 5d10 6p3",
+    "family": "postTransition"
+  },
+  {
+    "symbol": "Po",
+    "mass": "208.9824308",
+    "configuration": "[Xe]6s2 4f14 5d10 6p4",
+    "family": "metalloid",
+    "isotope": 209
+  },
+  {
+    "symbol": "At",
+    "mass": "209.9871479",
+    "configuration": "[Xe]6s2 4f14 5d10 6p5",
+    "family": "halogen",
+    "isotope": 210
+  },
+  {
+    "symbol": "Rn",
+    "mass": "222.0175782",
+    "configuration": "[Xe]6s2 4f14 5d10 6p6",
+    "family": "nobleGas",
+    "isotope": 222
+  },
+  {
+    "symbol": "Fr",
+    "mass": "223.0197360",
+    "configuration": "[Rn]7s1",
+    "family": "alkali",
+    "isotope": 223
+  },
+  {
+    "symbol": "Ra",
+    "mass": "226.0254103",
+    "configuration": "[Rn]7s2",
+    "family": "alkalineEarth",
+    "isotope": 226
+  },
+  {
+    "symbol": "Ac",
+    "mass": "227.0277523",
+    "configuration": "[Rn]7s2 6d1",
+    "family": "actinoid",
+    "isotope": 227
+  },
+  {
+    "symbol": "Th",
+    "mass": "232.04",
+    "configuration": "[Rn]7s2 6d2",
+    "family": "actinoid"
+  },
+  {
+    "symbol": "Pa",
+    "mass": "231.04",
+    "configuration": "[Rn]7s2 5f2 6d1",
+    "family": "actinoid"
+  },
+  {
+    "symbol": "U",
+    "mass": "238.03",
+    "configuration": "[Rn]7s2 5f3 6d1",
+    "family": "actinoid"
+  },
+  {
+    "symbol": "Np",
+    "mass": "237.0481736",
+    "configuration": "[Rn]7s2 5f4 6d1",
+    "family": "actinoid",
+    "isotope": 237
+  },
+  {
+    "symbol": "Pu",
+    "mass": "244.0642053",
+    "configuration": "[Rn]7s2 5f6",
+    "family": "actinoid",
+    "isotope": 244
+  },
+  {
+    "symbol": "Am",
+    "mass": "243.0613813",
+    "configuration": "[Rn]7s2 5f7",
+    "family": "actinoid",
+    "isotope": 243
+  },
+  {
+    "symbol": "Cm",
+    "mass": "247.0703541",
+    "configuration": "[Rn]7s2 5f7 6d1",
+    "family": "actinoid",
+    "isotope": 247
+  },
+  {
+    "symbol": "Bk",
+    "mass": "247.0703073",
+    "configuration": "[Rn]7s2 5f9",
+    "family": "actinoid",
+    "isotope": 247
+  },
+  {
+    "symbol": "Cf",
+    "mass": "251.0795886",
+    "configuration": "[Rn]7s2 5f10",
+    "family": "actinoid",
+    "isotope": 251
+  },
+  {
+    "symbol": "Es",
+    "mass": "252.082980",
+    "configuration": "[Rn]7s2 5f11",
+    "family": "actinoid",
+    "isotope": 252
+  },
+  {
+    "symbol": "Fm",
+    "mass": "257.0951061",
+    "configuration": "[Rn] 5f12 7s2",
+    "family": "actinoid",
+    "isotope": 257
+  },
+  {
+    "symbol": "Md",
+    "mass": "258.0984315",
+    "configuration": "[Rn]7s2 5f13",
+    "family": "actinoid",
+    "isotope": 258
+  },
+  {
+    "symbol": "No",
+    "mass": "259.10103",
+    "configuration": "[Rn]7s2 5f14",
+    "family": "actinoid",
+    "isotope": 259
+  },
+  {
+    "symbol": "Lr",
+    "mass": "262.10961",
+    "configuration": "[Rn]5f14 7s2 7p1",
+    "family": "actinoid",
+    "isotope": 262
+  },
+  {
+    "symbol": "Rf",
+    "mass": "267.12179",
+    "configuration": "[Rn]7s2 5f14 6d2",
+    "family": "transition",
+    "isotope": 267
+  },
+  {
+    "symbol": "Db",
+    "mass": "268.12567",
+    "configuration": "[Rn]7s2 5f14 6d3",
+    "family": "transition",
+    "isotope": 268
+  },
+  {
+    "symbol": "Sg",
+    "mass": "271.13393",
+    "configuration": "[Rn]7s2 5f14 6d4",
+    "family": "transition",
+    "isotope": 271
+  },
+  {
+    "symbol": "Bh",
+    "mass": "272.13826",
+    "configuration": "[Rn]7s2 5f14 6d5",
+    "family": "transition",
+    "isotope": 272
+  },
+  {
+    "symbol": "Hs",
+    "mass": "270.13429",
+    "configuration": "[Rn]7s2 5f14 6d6",
+    "family": "transition",
+    "isotope": 270
+  },
+  {
+    "symbol": "Mt",
+    "mass": "276.15159",
+    "configuration": "[Rn]7s2 5f14 6d7",
+    "family": "transition",
+    "isotope": 276,
+    "predicted": true
+  },
+  {
+    "symbol": "Ds",
+    "mass": "281.16451",
+    "configuration": "[Rn]7s2 5f14 6d8",
+    "family": "transition",
+    "predicted": true,
+    "isotope": 281
+  },
+  {
+    "symbol": "Rg",
+    "mass": "280.16514",
+    "configuration": "[Rn]7s2 5f14 6d9",
+    "family": "transition",
+    "predicted": true,
+    "isotope": 280
+  },
+  {
+    "symbol": "Cn",
+    "mass": "285.17712",
+    "configuration": "[Rn]7s2 5f14 6d10",
+    "family": "transition",
+    "predicted": true,
+    "isotope": 285
+  },
+  {
+    "symbol": "Nh",
+    "mass": "284.17873",
+    "configuration": "[Rn]5f14 6d10 7s2 7p1",
+    "family": "postTransition",
+    "predicted": true,
+    "isotope": 284
+  },
+  {
+    "symbol": "Fl",
+    "mass": "289.19042",
+    "configuration": "[Rn]7s2 7p2 5f14 6d10",
+    "family": "postTransition",
+    "predicted": true,
+    "isotope": 289
+  },
+  {
+    "symbol": "Mc",
+    "mass": "288.19274",
+    "configuration": "[Rn]7s2 7p3 5f14 6d10",
+    "family": "postTransition",
+    "predicted": true,
+    "isotope": 288
+  },
+  {
+    "symbol": "Lv",
+    "mass": "293.20449",
+    "configuration": "[Rn]7s2 7p4 5f14 6d10",
+    "family": "postTransition",
+    "predicted": true,
+    "isotope": 293
+  },
+  {
+    "symbol": "Ts",
+    "mass": "292.20746",
+    "configuration": "[Rn]7s2 7p5 5f14 6d10",
+    "family": "halogen",
+    "predicted": true,
+    "isotope": 292
+  },
+  {
+    "symbol": "Og",
+    "mass": "294.21392",
+    "configuration": "[Rn]7s2 7p6 5f14 6d10",
+    "family": "nobleGas",
+    "predicted": true,
+    "isotope": 294
+  }
+]

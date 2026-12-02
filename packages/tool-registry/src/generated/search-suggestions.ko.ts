@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "의존 구문 트리 편집기",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "기기 정보",
     slug: "device-information",
@@ -2128,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "MP4를 MP3로 변환",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "MSG·EMLX를 EML로 변환",
     slug: "msg-emlx-to-eml-converter",
@@ -2416,6 +2426,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "증감률 계산기",
     slug: "percentage-change-calculator",
+  },
+  {
+    category: "misc",
+    name: "대화형 원소 주기율표",
+    slug: "periodic-table",
   },
   {
     category: "network",

@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "Redigerare för dependensträd",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "Enhetsinformation",
     slug: "device-information",
@@ -2128,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "MP4 till MP3-konverterare",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "Konverterare från MSG och EMLX till EML",
     slug: "msg-emlx-to-eml-converter",
@@ -2416,6 +2426,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Räkna ut procentuell förändring",
     slug: "percentage-change-calculator",
+  },
+  {
+    category: "misc",
+    name: "Interaktivt periodiskt system",
+    slug: "periodic-table",
   },
   {
     category: "network",

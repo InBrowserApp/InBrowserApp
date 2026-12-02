@@ -1,0 +1,14 @@
+{
+  "chooseFile": "MP4 동영상 선택",
+  "changeFile": "동영상 바꾸기",
+  "dropHint": "또는 동영상을 여기에 놓으세요",
+  "privacy": "동영상은 이 기기에서 처리됩니다.",
+  "convert": "MP3로 변환",
+  "converting": "MP3로 변환 중…",
+  "cancel": "취소",
+  "ready": "MP3가 준비되었습니다",
+  "preview": "추출한 오디오 미리 듣기",
+  "download": "MP3 다운로드",
+  "noAudio": "이 동영상에 오디오 트랙이 없습니다. 소리가 있는 동영상을 선택하세요.",
+  "failed": "이 동영상을 변환할 수 없습니다. 다른 MP4 또는 M4V 파일을 사용해 보세요."
+}

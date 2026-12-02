@@ -14262,6 +14262,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dependency-tree-editor",
+    language: "ar",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "de",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "en",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "es",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "fr",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "he",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "hi",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "id",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "it",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ja",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ko",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ms",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "nl",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "no",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "pl",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "pt",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ru",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "sv",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "th",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "tr",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "vi",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "device-information",
     language: "ar",
   },
@@ -39102,6 +39194,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mp4-to-mp3-converter",
+    language: "ar",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "de",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "en",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "es",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "fr",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "he",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "hi",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "id",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "it",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "ja",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "ko",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "ms",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "nl",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "no",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "pl",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "pt",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "ru",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "sv",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "th",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "tr",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "vi",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "msg-emlx-to-eml-converter",
     language: "ar",
   },
@@ -44435,6 +44619,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "percentage-change-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "periodic-table",
+    language: "ar",
+  },
+  {
+    slug: "periodic-table",
+    language: "de",
+  },
+  {
+    slug: "periodic-table",
+    language: "en",
+  },
+  {
+    slug: "periodic-table",
+    language: "es",
+  },
+  {
+    slug: "periodic-table",
+    language: "fr",
+  },
+  {
+    slug: "periodic-table",
+    language: "he",
+  },
+  {
+    slug: "periodic-table",
+    language: "hi",
+  },
+  {
+    slug: "periodic-table",
+    language: "id",
+  },
+  {
+    slug: "periodic-table",
+    language: "it",
+  },
+  {
+    slug: "periodic-table",
+    language: "ja",
+  },
+  {
+    slug: "periodic-table",
+    language: "ko",
+  },
+  {
+    slug: "periodic-table",
+    language: "ms",
+  },
+  {
+    slug: "periodic-table",
+    language: "nl",
+  },
+  {
+    slug: "periodic-table",
+    language: "no",
+  },
+  {
+    slug: "periodic-table",
+    language: "pl",
+  },
+  {
+    slug: "periodic-table",
+    language: "pt",
+  },
+  {
+    slug: "periodic-table",
+    language: "ru",
+  },
+  {
+    slug: "periodic-table",
+    language: "sv",
+  },
+  {
+    slug: "periodic-table",
+    language: "th",
+  },
+  {
+    slug: "periodic-table",
+    language: "tr",
+  },
+  {
+    slug: "periodic-table",
+    language: "vi",
+  },
+  {
+    slug: "periodic-table",
+    language: "zh-CN",
+  },
+  {
+    slug: "periodic-table",
     language: "zh-TW",
   },
   {

@@ -11,5 +11,11 @@
   "example": "Örnek yükle",
   "clear": "Deseni temizle",
   "download": "MIDI indir",
-  "soundError": "Ses başlatılamadı. Döngüyü tekrar çalmayı deneyin."
+  "soundError": "Ses başlatılamadı. Döngüyü tekrar çalmayı deneyin.",
+  "notation": "Davul notaları",
+  "scoreLegend": "Nota başları yukarıdan aşağıya hi-hat, alkış, trampet ve bas davulu gösterir.",
+  "downloadScore": "Notaları indir",
+  "downloadBusy": "Notalar hazırlanıyor…",
+  "downloadError": "Notalar indirilemedi. Tekrar deneyin.",
+  "notationError": "Notalar çizilemedi. Davul ızgarasını kullanmaya devam edebilirsiniz."
 }

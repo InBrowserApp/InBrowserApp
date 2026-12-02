@@ -11,5 +11,11 @@
   "example": "Muatkan contoh",
   "clear": "Kosongkan corak",
   "download": "Muat turun MIDI",
-  "soundError": "Audio tidak dapat dimainkan. Cuba mainkan semula corak."
+  "soundError": "Audio tidak dapat dimainkan. Cuba mainkan semula corak.",
+  "notation": "Notasi dram",
+  "scoreLegend": "Dari atas ke bawah, kepala not mewakili hi-hat, tepukan, dram jerat dan dram bes.",
+  "downloadScore": "Muat turun skor muzik",
+  "downloadBusy": "Skor sedang disediakan…",
+  "downloadError": "Skor tidak dapat dimuat turun. Cuba lagi.",
+  "notationError": "Skor tidak dapat dipaparkan. Grid dram masih boleh digunakan."
 }

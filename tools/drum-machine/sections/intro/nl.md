@@ -9,3 +9,9 @@ Kies **Patroon wissen** om met een leeg raster te beginnen. Voor een eenvoudige 
 ## Exporteer het drumpatroon als MIDI
 
 Kies **MIDI downloaden** om één maat in 4/4 op het ingestelde tempo op te slaan. Het bestand bewaart de slagen op kanaal 10 van General MIDI. Open het in een MIDI-speler of sleep het naar je muziekproductieprogramma. Speelt je programma het bestand af met een melodisch instrument? Wijs dan een drumkit of percussiespoor toe. MIDI bevat het patroon en de timing. Het gekozen instrument bepaalt hoe de drums klinken.
+
+## Lees of print de drumnotatie
+
+De drumnotatie verandert mee als je het raster bewerkt. Een X boven de notenbalk staat voor de hi-hat, een driehoek voor de clap. De snare staat ongeveer in het midden en de kick onderaan. Noten recht onder elkaar staan voor geluiden die tegelijk klinken.
+
+Kies **Bladmuziek downloaden** en selecteer PDF om af te drukken, PNG om te delen als afbeelding of SVG om verder op te maken. De bladmuziek bevat dezelfde maat en hetzelfde tempo als het drumpatroon.

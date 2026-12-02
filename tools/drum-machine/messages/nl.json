@@ -11,5 +11,11 @@
   "example": "Voorbeeld laden",
   "clear": "Patroon wissen",
   "download": "MIDI downloaden",
-  "soundError": "Het geluid kon niet starten. Probeer de loop opnieuw af te spelen."
+  "soundError": "Het geluid kon niet starten. Probeer de loop opnieuw af te spelen.",
+  "notation": "Drumnotatie",
+  "scoreLegend": "Van boven naar beneden staan de notenkoppen voor hi-hat, clap, snare en kick.",
+  "downloadScore": "Bladmuziek downloaden",
+  "downloadBusy": "De bladmuziek wordt voorbereid…",
+  "downloadError": "Het downloaden van de bladmuziek is niet gelukt. Probeer het opnieuw.",
+  "notationError": "De drumnotatie kan niet worden weergegeven. Het drumraster blijft beschikbaar."
 }

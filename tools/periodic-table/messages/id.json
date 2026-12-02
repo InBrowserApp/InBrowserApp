@@ -1,0 +1,38 @@
+{
+  "search": "Cari unsur",
+  "searchPlaceholder": "Nama, lambang, atau nomor atom",
+  "clearSearch": "Kosongkan pencarian",
+  "table": "Tabel",
+  "list": "Daftar",
+  "view": "Tampilan unsur",
+  "board": "Tabel periodik unsur",
+  "legend": "Keluarga unsur",
+  "noResults": "Tidak ada unsur yang cocok dengan pencarian Anda.",
+  "atomicNumber": "Nomor atom",
+  "atomicMass": "Massa atom",
+  "electronConfiguration": "Konfigurasi elektron",
+  "period": "Periode",
+  "group": "Golongan",
+  "predicted": "Prediksi",
+  "families": {
+    "alkali": "Logam alkali",
+    "alkalineEarth": "Logam alkali tanah",
+    "transition": "Logam transisi",
+    "postTransition": "Logam pascatransisi",
+    "metalloid": "Metaloid",
+    "nonmetal": "Nonlogam lain",
+    "halogen": "Halogen",
+    "nobleGas": "Gas mulia",
+    "lanthanoid": "Lantanida",
+    "actinoid": "Aktinida"
+  },
+  "article": {
+    "findTitle": "Cari salah satu dari 118 unsur",
+    "findBody": "Cari berdasarkan nama unsur, lambang kimia, atau nomor atom. Misalnya, ketik Fe atau 26 untuk mencari besi. Pilih unsur untuk melihat massa atom, golongan, periode, dan konfigurasi elektronnya. Tampilan daftar memudahkan Anda menelusuri hasil pencarian dan membaca tabel di layar sempit.",
+    "readTitle": "Cara membaca golongan, periode, dan keluarga unsur",
+    "readBody": "Kolom menunjukkan golongan dan baris menunjukkan periode. Dua baris di bawah tabel utama memuat lantanida dan aktinida dari periode 6 dan 7. Legenda warna menunjukkan keluarga unsur seperti logam alkali, halogen, dan gas mulia. Gunakan tombol panah untuk berpindah antarunsur di tabel.",
+    "dataTitle": "Tentang data unsur",
+    "dataBody": "Massa atom ditampilkan dalam satuan massa atom terpadu (u). Untuk unsur yang tidak memiliki bobot atom standar, nilai yang ditampilkan adalah massa salah satu isotopnya. Konfigurasi elektron yang ditampilkan berlaku untuk atom netral. Konfigurasi yang masih berupa prediksi diberi penanda.",
+    "sources": "Sumber data"
+  }
+}

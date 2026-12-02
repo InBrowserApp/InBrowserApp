@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "เครื่องมือแก้ไขแผนภูมิต้นไม้พึ่งพา",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "ข้อมูลอุปกรณ์",
     slug: "device-information",
@@ -2128,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "แปลง MP4 เป็น MP3",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "แปลง MSG และ EMLX เป็น EML",
     slug: "msg-emlx-to-eml-converter",
@@ -2416,6 +2426,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "เครื่องคำนวณเปอร์เซ็นต์การเปลี่ยนแปลง",
     slug: "percentage-change-calculator",
+  },
+  {
+    category: "misc",
+    name: "ตารางธาตุแบบโต้ตอบ",
+    slug: "periodic-table",
   },
   {
     category: "network",

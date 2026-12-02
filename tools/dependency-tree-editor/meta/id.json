@@ -1,0 +1,4 @@
+{
+  "name": "Editor Pohon Dependensi",
+  "description": "Gambar dan edit pohon dependensi sebuah kalimat. Tentukan token induk dan relasi setiap token, lihat pratinjau panah berlabel, lalu ekspor ke SVG atau CoNLL-U."
+}

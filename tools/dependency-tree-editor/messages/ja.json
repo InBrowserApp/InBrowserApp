@@ -1,0 +1,32 @@
+{
+  "tokens": "文のトークン",
+  "tokenHelp": "トークンと句読点をスペースで区切ってください。",
+  "useTokens": "トークンを使用",
+  "example": "例を読み込む",
+  "import": "CoNLL-U をインポート",
+  "conllu": "CoNLL-U 形式の文",
+  "importHelp": "タブ区切りの列を持つ CoNLL-U 形式の文を1つ貼り付けてください。",
+  "load": "文を読み込む",
+  "token": "トークン",
+  "head": "主辞",
+  "relation": "依存関係",
+  "chooseHead": "主辞を選択",
+  "root": "根",
+  "relationPlaceholder": "例：nsubj",
+  "headFor": "{token} の主辞",
+  "relationFor": "{token} の依存関係",
+  "diagram": "依存構文木",
+  "svg": "SVG をダウンロード",
+  "export": "CoNLL-U をダウンロード",
+  "emptyDiagram": "主辞を選択すると、その依存関係が構文木に描画されます。",
+  "errors": {
+    "empty": "トークンを1つ以上入力してください。",
+    "badFormat": "CoNLL-U の各行にタブ区切りのフィールドが10個あり、有効な ID が含まれていることを確認してください。",
+    "multiple": "CoNLL-U の文は一度に1つずつ読み込んでください。",
+    "head": "現在のトークン以外の既存のトークンを主辞に選んでください。",
+    "root": "根を1つ選び、そのトークンに root 関係を指定してください。",
+    "cycle": "主辞をたどると循環しています。主辞を変更して循環を解消してください。",
+    "relation": "nsubj や nsubj:pass のように、依存関係を小文字で入力してください。",
+    "incomplete": "各トークンの主辞を選び、依存関係を入力してください。"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Trình chỉnh sửa cây cú pháp phụ thuộc",
+  "description": "Vẽ và chỉnh sửa cây cú pháp phụ thuộc của câu. Chọn từ trung tâm và nhãn quan hệ cho từng đơn vị, xem các cung có nhãn và xuất ra SVG hoặc CoNLL-U."
+}

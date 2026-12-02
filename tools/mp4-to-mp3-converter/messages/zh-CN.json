@@ -1,0 +1,14 @@
+{
+  "chooseFile": "选择 MP4 视频",
+  "changeFile": "更换视频",
+  "dropHint": "或将视频拖到这里",
+  "privacy": "视频始终保留在当前设备上。",
+  "convert": "转换为 MP3",
+  "converting": "正在转换为 MP3…",
+  "cancel": "取消",
+  "ready": "MP3 已就绪",
+  "preview": "试听提取的音频",
+  "download": "下载 MP3",
+  "noAudio": "此视频没有音轨。请选择带声音的视频。",
+  "failed": "无法转换此视频。请换一个 MP4 或 M4V 文件试试。"
+}

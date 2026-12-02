@@ -1,0 +1,32 @@
+{
+  "tokens": "Token dalam kalimat",
+  "tokenHelp": "Pisahkan setiap token dan tanda baca dengan spasi.",
+  "useTokens": "Gunakan token",
+  "example": "Muat contoh",
+  "import": "Impor CoNLL-U",
+  "conllu": "Kalimat CoNLL-U",
+  "importHelp": "Tempel satu kalimat CoNLL-U dengan kolom yang dipisahkan oleh tab.",
+  "load": "Muat kalimat",
+  "token": "Token",
+  "head": "Token induk",
+  "relation": "Relasi",
+  "chooseHead": "Pilih token induk",
+  "root": "Akar",
+  "relationPlaceholder": "misalnya nsubj",
+  "headFor": "Token induk untuk {token}",
+  "relationFor": "Relasi untuk {token}",
+  "diagram": "Pohon dependensi",
+  "svg": "Unduh SVG",
+  "export": "Unduh CoNLL-U",
+  "emptyDiagram": "Pilih token induk untuk menggambar relasinya di pohon.",
+  "errors": {
+    "empty": "Masukkan setidaknya satu token.",
+    "badFormat": "Pastikan setiap baris CoNLL-U berisi sepuluh kolom yang dipisahkan oleh tab dan memiliki ID yang valid.",
+    "multiple": "Muat satu kalimat CoNLL-U setiap kali.",
+    "head": "Pilih token lain yang sudah ada sebagai induk token ini.",
+    "root": "Tentukan satu token sebagai akar dan gunakan relasi root untuk token tersebut.",
+    "cycle": "Rangkaian token induk kembali ke token sebelumnya. Ubah salah satu induk untuk memutus siklus.",
+    "relation": "Gunakan label relasi dengan huruf kecil, seperti nsubj atau nsubj:pass.",
+    "incomplete": "Pilih token induk dan masukkan relasi untuk setiap token."
+  }
+}

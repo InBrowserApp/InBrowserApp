@@ -20359,6 +20359,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["monitor-gradient-test", "refresh-rate-test"],
   },
   {
+    slug: "dependency-tree-editor",
+    category: "diagram",
+    icon: "network",
+    tags: [
+      "dependency tree",
+      "dependency grammar",
+      "ConLL-U",
+      "universal dependencies",
+      "dependency graph",
+      "syntactic annotation",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر أشجار الاعتماد النحوي",
+        description:
+          "ارسم شجرة الاعتماد النحوي لجملة وعدّلها. عيّن لكل وحدة رأسًا وعلاقة اعتماد، وعاين الأسهم المسمّاة، وصدّر النتيجة بصيغة SVG أو CoNLL-U.",
+      },
+      de: {
+        name: "Dependenzbaum-Editor",
+        description:
+          "Zeichne und bearbeite den Dependenzbaum eines Satzes. Weise jedem Token einen Kopf und eine Relation zu, prüfe die beschrifteten Bögen und exportiere den Baum als SVG oder CoNLL-U.",
+      },
+      en: {
+        name: "Dependency Tree Editor",
+        description:
+          "Draw and edit a dependency tree for a sentence. Assign each token a head and relation, preview labeled arcs, and export SVG or CoNLL-U.",
+      },
+      es: {
+        name: "Editor de árboles de dependencias",
+        description:
+          "Dibuja y edita el árbol de dependencias de una oración. Asigna un núcleo y una relación a cada token, visualiza los arcos etiquetados y exporta en SVG o CoNLL-U.",
+      },
+      fr: {
+        name: "Éditeur d’arbres de dépendances",
+        description:
+          "Dessinez et modifiez l’arbre de dépendances d’une phrase. Associez un gouverneur et une relation à chaque unité, visualisez les arcs étiquetés et exportez en SVG ou CoNLL-U.",
+      },
+      he: {
+        name: "עורך עצי תלות",
+        description:
+          "צרו וערכו עץ תלות תחבירי למשפט. שייכו לכל יחידה ראש ויחס תלות, הציגו את הקשתות עם התוויות שלהן וייצאו בפורמט SVG או CoNLL-U.",
+      },
+      hi: {
+        name: "निर्भरता वृक्ष संपादक",
+        description:
+          "वाक्य का निर्भरता वृक्ष (डिपेंडेंसी ट्री) बनाएँ और संपादित करें। हर टोकन का प्रधान टोकन और संबंध तय करें, लेबल वाले तीर देखें और SVG या CoNLL-U में निर्यात करें।",
+      },
+      id: {
+        name: "Editor Pohon Dependensi",
+        description:
+          "Gambar dan edit pohon dependensi sebuah kalimat. Tentukan token induk dan relasi setiap token, lihat pratinjau panah berlabel, lalu ekspor ke SVG atau CoNLL-U.",
+      },
+      it: {
+        name: "Editor di alberi di dipendenze",
+        description:
+          "Disegna e modifica l’albero di dipendenze di una frase. Assegna una testa e una relazione a ogni token, visualizza gli archi etichettati ed esporta in SVG o CoNLL-U.",
+      },
+      ja: {
+        name: "依存構文木エディター",
+        description:
+          "文の依存構文木を描いて編集します。各トークンの主辞と依存関係を指定し、ラベル付きの弧を確認して、SVG または CoNLL-U で出力できます。",
+      },
+      ko: {
+        name: "의존 구문 트리 편집기",
+        description:
+          "문장의 의존 구문 트리를 그리고 편집합니다. 각 토큰의 지배소와 의존 관계를 지정하고, 관계 이름이 표시된 호를 미리 본 뒤 SVG 또는 CoNLL-U로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Pohon Kebergantungan",
+        description:
+          "Lukis dan sunting pohon kebergantungan bagi sesuatu ayat. Tetapkan token induk dan hubungan bagi setiap token, pratonton anak panah berlabel dan eksport sebagai SVG atau CoNLL-U.",
+      },
+      nl: {
+        name: "Editor voor afhankelijkheidsbomen",
+        description:
+          "Teken en bewerk een syntactische afhankelijkheidsboom voor een zin. Kies voor elk token een hoofd en een relatie, bekijk de gelabelde pijlen en exporteer als SVG of CoNLL-U.",
+      },
+      no: {
+        name: "Redigeringsverktøy for dependenstrær",
+        description:
+          "Tegn og rediger et dependenstre for en setning. Velg hode og relasjon for hvert token, se de merkede pilene og eksporter som SVG eller CoNLL-U.",
+      },
+      pl: {
+        name: "Edytor drzew zależności składniowych",
+        description:
+          "Rysuj i edytuj drzewa zależności składniowych zdań. Wybierz nadrzędnik i relację dla każdego tokenu, obejrzyj opisane łuki i wyeksportuj wynik jako SVG lub CoNLL-U.",
+      },
+      pt: {
+        name: "Editor de árvores de dependências",
+        description:
+          "Desenhe e edite a árvore de dependências de uma frase. Atribua um núcleo e uma relação a cada token, veja os arcos com rótulos e exporte em SVG ou CoNLL-U.",
+      },
+      ru: {
+        name: "Редактор деревьев зависимостей",
+        description:
+          "Стройте и редактируйте деревья синтаксических зависимостей. Выбирайте главное слово и отношение для каждого токена, просматривайте подписанные стрелки и сохраняйте результат в SVG или CoNLL-U.",
+      },
+      sv: {
+        name: "Redigerare för dependensträd",
+        description:
+          "Rita och redigera ett dependensträd för en mening. Ange huvud och relation för varje token, granska de märkta bågarna och exportera som SVG eller CoNLL-U.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขแผนภูมิต้นไม้พึ่งพา",
+        description:
+          "วาดและแก้ไขแผนภูมิต้นไม้พึ่งพาของประโยค กำหนดหน่วยหลักและความสัมพันธ์ของแต่ละหน่วย ดูลูกศรพร้อมป้ายกำกับ และส่งออกเป็น SVG หรือ CoNLL-U",
+      },
+      tr: {
+        name: "Bağımlılık Ağacı Düzenleyici",
+        description:
+          "Bir tümce için bağımlılık ağacı çizin ve düzenleyin. Her birimin baş ögesini ve ilişkisini belirleyin, etiketli okları önizleyin ve SVG veya CoNLL-U olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa cây cú pháp phụ thuộc",
+        description:
+          "Vẽ và chỉnh sửa cây cú pháp phụ thuộc của câu. Chọn từ trung tâm và nhãn quan hệ cho từng đơn vị, xem các cung có nhãn và xuất ra SVG hoặc CoNLL-U.",
+      },
+      "zh-CN": {
+        name: "依存句法树编辑器",
+        description:
+          "为句子绘制和编辑依存句法树。为每个词元指定中心词和依存关系，预览带标签的弧线，并导出 SVG 或 CoNLL-U。",
+      },
+      "zh-TW": {
+        name: "依存句法樹編輯器",
+        description:
+          "為句子繪製並編輯依存句法樹。為每個詞元指定中心語與依存關係，預覽帶標籤的弧線，並匯出 SVG 或 CoNLL-U。",
+      },
+    },
+    relatedGroups: ["linguistics-diagrams"],
+    relatedTools: ["syntax-tree-generator"],
+  },
+  {
     slug: "device-information",
     category: "misc",
     icon: "wrench",
@@ -22336,6 +22468,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "drum sequencer",
       "step sequencer",
       "drums",
+      "drum notation",
+      "drum sheet music",
       "midi",
       "rhythm",
     ],
@@ -22343,125 +22477,126 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ar: {
         name: "آلة طبول على الإنترنت",
         description:
-          "أنشئ إيقاع طبول على شبكة من 16 خطوة بأصوات الكيك والسنير والتصفيق والهاي هات. اضبط سرعة العزف وشغّل إيقاعك بتكرار ثم نزّله كملف MIDI للطبول.",
+          "أنشئ إيقاع طبول على شبكة من 16 خطوة، وشغّله بتكرار، واقرأ نوتة الطبول التي تتحدّث أثناء التعديل. نزّل النوتة أو ملف MIDI للطبول.",
       },
       de: {
         name: "Online-Drumcomputer",
         description:
-          "Baue einen Beat aus Kick, Snare, Clap und Hi-Hat auf einem Raster mit 16 Schritten. Stelle das Tempo ein, spiele den Beat als Loop ab und lade ihn als MIDI-Datei herunter.",
+          "Baue einen Beat auf einem Raster mit 16 Schritten, spiele ihn als Loop ab und verfolge die Schlagzeugnoten beim Bearbeiten. Lade das Notenblatt oder eine Schlagzeug-MIDI-Datei herunter.",
       },
       en: {
         name: "Online Drum Machine",
         description:
-          "Make a drum beat on a 16-step grid with kick, snare, clap, and hi-hat. Set the tempo, play your beat on a loop, and download a drum MIDI file.",
+          "Build a drum beat on a 16-step grid, play it on a loop, and read the live drum score. Download sheet music or a drum MIDI file.",
       },
       es: {
         name: "Caja de ritmos en línea",
         description:
-          "Crea un ritmo con bombo, caja, palmas y hi-hat en una cuadrícula de 16 pasos. Ajusta el tempo, reproduce el ritmo en bucle y descárgalo como MIDI.",
+          "Crea un ritmo de batería en una cuadrícula de 16 pasos, reprodúcelo en bucle y consulta la partitura que se actualiza al editar. Descarga la partitura o un archivo MIDI de batería.",
       },
       fr: {
         name: "Boîte à rythmes en ligne",
         description:
-          "Créez un rythme sur une grille de 16 pas avec grosse caisse, caisse claire, claquement de mains et charleston. Réglez le tempo, écoutez le rythme en boucle et exportez-le en MIDI.",
+          "Créez un rythme de batterie sur une grille de 16 pas, écoutez-le en boucle et suivez la partition qui se met à jour. Téléchargez la partition ou un fichier MIDI de batterie.",
       },
       he: {
         name: "מכונת תופים מקוונת",
         description:
-          "צרו מקצב תופים על רשת של 16 צעדים עם קיק, סנר, קלאפ והיי־האט. בחרו טמפו, נגנו את המקצב בלולאה והורידו קובץ MIDI לתופים.",
+          "בנו מקצב תופים על רשת של 16 צעדים, נגנו אותו בלולאה וקראו את התווים שמתעדכנים תוך כדי עריכה. הורידו את התווים או קובץ MIDI לתופים.",
       },
       hi: {
         name: "ऑनलाइन ड्रम मशीन",
         description:
-          "16 स्टेप के ग्रिड पर किक, स्नेयर, क्लैप और हाई-हैट से ड्रम बीट बनाएँ। टेम्पो चुनें, बीट को लूप में बजाएँ और ड्रम MIDI फ़ाइल डाउनलोड करें।",
+          "16 स्टेप के ग्रिड पर ड्रम बीट बनाएँ, उसे लूप में बजाएँ और बदलाव के साथ अपडेट होने वाला ड्रम स्कोर देखें। शीट म्यूज़िक या ड्रम MIDI फ़ाइल डाउनलोड करें।",
       },
       id: {
         name: "Mesin Drum Online",
         description:
-          "Buat beat drum di grid 16 langkah dengan kick, snare, tepuk tangan, dan hi-hat. Atur tempo, putar beat berulang, lalu unduh file MIDI drum.",
+          "Buat beat drum di grid 16 langkah, putar berulang, dan baca notasi drum yang diperbarui langsung. Unduh partitur atau file MIDI drum.",
       },
       it: {
         name: "Drum machine online",
         description:
-          "Crea un ritmo con cassa, rullante, clap e hi-hat su una griglia a 16 passi. Imposta il tempo, ascolta il ritmo in loop e scaricalo come file MIDI.",
+          "Crea un ritmo su una griglia a 16 passi, ascoltalo in loop e leggi lo spartito per batteria mentre si aggiorna. Scarica lo spartito o il file MIDI della batteria.",
       },
       ja: {
         name: "オンラインドラムマシン",
         description:
-          "16ステップのグリッドでキック、スネア、クラップ、ハイハットを組み合わせてドラムビートを作ります。テンポを設定してループ再生し、ドラムパターンを MIDI でダウンロードできます。",
+          "16ステップのグリッドでドラムビートを作り、ループ再生しながら、編集内容が反映されたドラム譜を確認できます。ドラム譜やドラム用 MIDI ファイルをダウンロードできます。",
       },
       ko: {
         name: "온라인 드럼 머신",
         description:
-          "16스텝 격자에서 킥, 스네어, 클랩, 하이햇으로 드럼 비트를 만드세요. 템포를 정하고 반복해서 들어 본 뒤 드럼 MIDI 파일을 다운로드할 수 있습니다.",
+          "16스텝 격자에서 드럼 비트를 만들고 반복 재생으로 들어보세요. 편집 내용을 악보에서 바로 확인하고 드럼 악보나 MIDI 파일을 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Mesin Dram Dalam Talian",
         description:
-          "Cipta rentak dram pada grid 16 langkah dengan dram bes, dram jerat, tepukan dan hi-hat. Tetapkan tempo, ulang main rentak dan muat turun fail MIDI dram.",
+          "Cipta rentak dram pada grid 16 langkah, mainkan secara berulang dan baca skor dram yang dikemas kini terus. Muat turun skor muzik atau fail MIDI dram.",
       },
       nl: {
         name: "Online drummachine",
         description:
-          "Maak een drumbeat op een raster met 16 stappen met kick, snare, clap en hi-hat. Stel het tempo in, speel de beat in een loop af en download een drum-MIDI-bestand.",
+          "Maak een drumbeat op een raster met 16 stappen, speel hem in een loop af en bekijk meteen de bijbehorende drumnotatie. Download de bladmuziek of een MIDI-bestand met de drumpartij.",
       },
       no: {
         name: "Trommemaskin på nett",
         description:
-          "Lag en trommerytme med 16 trinn, basstromme, skarptromme, klapp og hi-hat. Still inn tempoet, spill rytmen i sløyfe og last ned en MIDI-fil med trommepartiet.",
+          "Lag en trommerytme i et rutenett med 16 trinn, spill den i sløyfe og les trommenotene mens du redigerer. Last ned notearket eller en MIDI-fil med trommepartiet.",
       },
       pl: {
         name: "Automat perkusyjny online",
         description:
-          "Ułóż rytm na 16-krokowej siatce ze stopą, werblem, klaśnięciem i hi-hatem. Ustaw tempo, odtwórz rytm w pętli i pobierz partię perkusji w MIDI.",
+          "Ułóż rytm perkusyjny na 16-krokowej siatce, odtwarzaj go w pętli i śledź zapis nutowy aktualizowany na bieżąco. Pobierz nuty lub partię perkusji w pliku MIDI.",
       },
       pt: {
         name: "Máquina de ritmos online",
         description:
-          "Crie uma batida com bumbo, caixa, palmas e chimbal em uma grade de 16 passos. Ajuste o andamento, ouça a batida em loop e baixe um arquivo MIDI de bateria.",
+          "Crie uma batida em uma grade de 16 passos, ouça em loop e acompanhe a partitura de bateria enquanto ela se atualiza. Baixe a partitura ou um arquivo MIDI de bateria.",
       },
       ru: {
         name: "Драм-машина онлайн",
         description:
-          "Создайте ритм на сетке из 16 шагов с бочкой, малым барабаном, хлопком и хай-хэтом. Задайте темп, зациклите ритм и скачайте партию ударных в MIDI.",
+          "Соберите ритм на сетке из 16 шагов, слушайте его по кругу и следите за нотной записью, которая обновляется при правках. Скачайте ноты или MIDI-файл с партией ударных.",
       },
       sv: {
         name: "Trummaskin online",
         description:
-          "Skapa ett trumkomp med 16 steg och ljud för bastrumma, virvel, klapp och hi-hat. Ställ in tempot, spela upp kompet i loop och ladda ner en MIDI-fil med trummorna.",
+          "Bygg ett trumkomp i ett rutnät med 16 steg, spela upp det i loop och följ trumnoterna medan du redigerar. Ladda ner notbladet eller en MIDI-fil med trummorna.",
       },
       th: {
         name: "ดรัมแมชชีนออนไลน์",
         description:
-          "สร้างจังหวะกลองบนกริด 16 สเต็ปด้วยเสียงกระเดื่อง สแนร์ ตบมือ และไฮแฮต ตั้งเทมโป เล่นวนซ้ำ แล้วดาวน์โหลดไฟล์ MIDI สำหรับกลอง",
+          "สร้างจังหวะกลองบนกริด 16 สเต็ป เล่นวนซ้ำ และดูโน้ตกลองที่อัปเดตทันที ดาวน์โหลดได้ทั้งโน้ตเพลงและไฟล์ MIDI สำหรับกลอง",
       },
       tr: {
         name: "Çevrimiçi Davul Makinesi",
         description:
-          "Bas davul, trampet, alkış ve hi-hat ile 16 adımlı ızgarada bir davul ritmi oluşturun. Tempoyu ayarlayın, ritmi döngüde çalın ve davul MIDI dosyasını indirin.",
+          "16 adımlı ızgarada bir davul ritmi oluşturun, ritmi döngüde çalın ve anında güncellenen davul notalarını okuyun. Notaları veya davul MIDI dosyasını indirin.",
       },
       vi: {
         name: "Máy tạo nhịp trống trực tuyến",
         description:
-          "Tạo nhịp trống trên lưới 16 bước với tiếng trống kick, snare, vỗ tay và hi-hat. Đặt nhịp độ, phát lặp và tải tệp MIDI trống.",
+          "Tạo nhịp trống trên lưới 16 bước, phát lặp và xem bản nhạc trống cập nhật theo từng chỉnh sửa. Tải bản nhạc hoặc tệp MIDI trống.",
       },
       "zh-CN": {
         name: "在线鼓机",
         description:
-          "在 16 步网格上用底鼓、军鼓、拍手和踩镲制作鼓点。设置速度、循环播放节奏，并下载鼓组 MIDI 文件。",
+          "在 16 步网格上编排鼓点并循环试听，边编辑边查看鼓谱。支持下载鼓谱或鼓组 MIDI 文件。",
       },
       "zh-TW": {
         name: "線上鼓機",
         description:
-          "在 16 步網格上用大鼓、小鼓、拍手和踩鈸製作鼓點。設定速度、循環播放節奏，並下載鼓組 MIDI 檔案。",
+          "在 16 步網格上編排鼓點並循環試聽，編輯時即可查看鼓譜。可下載鼓譜或鼓組 MIDI 檔案。",
       },
     },
-    relatedGroups: ["music-practice"],
+    relatedGroups: ["music-practice", "music-notation"],
     relatedTools: [
-      "online-piano",
+      "sheet-music-editor",
       "metronome",
       "midi-player",
       "midi-to-wav-converter",
+      "online-piano",
     ],
   },
   {
@@ -55571,6 +55706,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["lossless-audio-converter", "media-info-viewer"],
   },
   {
+    slug: "mp4-to-mp3-converter",
+    category: "audio",
+    secondaryCategories: ["video"],
+    icon: "file-music",
+    tags: [
+      "mp4",
+      "mp3",
+      "m4v",
+      "video to audio",
+      "extract audio",
+      "soundtrack",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل MP4 إلى MP3",
+        description:
+          "حوّل فيديوهات MP4 وM4V إلى MP3 في متصفحك. استخرج الصوت واستمع إليه، ثم نزّل ملف MP3 على جهازك.",
+      },
+      de: {
+        name: "MP4 in MP3 umwandeln",
+        description:
+          "Wandle MP4- und M4V-Videos im Browser in MP3 um. Extrahiere die Tonspur, höre sie dir an und lade die MP3-Datei herunter.",
+      },
+      en: {
+        name: "MP4 to MP3 Converter",
+        description:
+          "Convert MP4 and M4V videos to MP3 in your browser. Extract the soundtrack, listen to the result, and download the MP3 to your device.",
+      },
+      es: {
+        name: "Convertir MP4 a MP3",
+        description:
+          "Convierte videos MP4 y M4V a MP3 en tu navegador. Extrae el audio, escucha el resultado y descarga el MP3 en tu dispositivo.",
+      },
+      fr: {
+        name: "Convertir MP4 en MP3",
+        description:
+          "Convertissez vos vidéos MP4 et M4V en MP3 dans votre navigateur. Extrayez la piste sonore, écoutez le résultat et téléchargez le MP3 sur votre appareil.",
+      },
+      he: {
+        name: "ממיר MP4 ל-MP3",
+        description:
+          "המירו סרטוני MP4 ו-M4V ל-MP3 בדפדפן. חלצו את רצועת השמע, האזינו לתוצאה והורידו את קובץ ה-MP3 למכשיר שלכם.",
+      },
+      hi: {
+        name: "MP4 से MP3 कन्वर्टर",
+        description:
+          "ब्राउज़र में MP4 और M4V वीडियो को MP3 में बदलें। वीडियो से ऑडियो निकालें, सुनें और MP3 अपने डिवाइस पर डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter MP4 ke MP3",
+        description:
+          "Konversi video MP4 dan M4V ke MP3 di browser. Ekstrak trek suara, dengarkan hasilnya, lalu unduh MP3 ke perangkat Anda.",
+      },
+      it: {
+        name: "Converti MP4 in MP3",
+        description:
+          "Converti video MP4 e M4V in MP3 nel browser. Estrai la traccia audio, ascolta il risultato e scarica il file MP3 sul tuo dispositivo.",
+      },
+      ja: {
+        name: "MP4をMP3に変換",
+        description:
+          "MP4やM4Vの動画をブラウザーでMP3に変換します。動画から音声を抽出し、試聴してからMP3を端末にダウンロードできます。",
+      },
+      ko: {
+        name: "MP4를 MP3로 변환",
+        description:
+          "브라우저에서 MP4 또는 M4V 동영상을 MP3로 변환하세요. 동영상에서 오디오를 추출해 미리 듣고, MP3 파일을 기기에 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MP4 ke MP3",
+        description:
+          "Tukar video MP4 dan M4V kepada MP3 dalam pelayar. Ekstrak trek bunyi, dengar hasilnya, kemudian muat turun MP3 ke peranti anda.",
+      },
+      nl: {
+        name: "MP4 naar MP3 converteren",
+        description:
+          "Zet MP4- en M4V-video’s in je browser om naar MP3. Haal het geluid uit de video, luister het terug en download het MP3-bestand.",
+      },
+      no: {
+        name: "Konverter MP4 til MP3",
+        description:
+          "Konverter MP4- og M4V-videoer til MP3 i nettleseren. Hent ut lydsporet, lytt til resultatet og last ned MP3-filen.",
+      },
+      pl: {
+        name: "Konwerter MP4 na MP3",
+        description:
+          "Konwertuj filmy MP4 i M4V na MP3 w przeglądarce. Wyodrębnij dźwięk, odsłuchaj wynik i pobierz plik MP3 na swoje urządzenie.",
+      },
+      pt: {
+        name: "Converter MP4 para MP3",
+        description:
+          "Converta vídeos MP4 e M4V para MP3 no navegador. Extraia a faixa de áudio, ouça o resultado e baixe o MP3 no seu dispositivo.",
+      },
+      ru: {
+        name: "Конвертер MP4 в MP3",
+        description:
+          "Конвертируйте видео MP4 и M4V в MP3 в браузере. Извлеките звук из видео, прослушайте результат и скачайте MP3 на устройство.",
+      },
+      sv: {
+        name: "MP4 till MP3-konverterare",
+        description:
+          "Konvertera MP4- och M4V-videor till MP3 i webbläsaren. Extrahera ljudet, lyssna på resultatet och ladda ned MP3-filen.",
+      },
+      th: {
+        name: "แปลง MP4 เป็น MP3",
+        description:
+          "แปลงวิดีโอ MP4 และ M4V เป็น MP3 ในเบราว์เซอร์ แยกแทร็กเสียง ฟังตัวอย่าง แล้วดาวน์โหลด MP3 ลงในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "MP4'ten MP3'e Dönüştürme",
+        description:
+          "MP4 ve M4V videolarını tarayıcınızda MP3'e dönüştürün. Videodan sesi çıkarın, sonucu dinleyin ve MP3 dosyasını cihazınıza indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi MP4 sang MP3",
+        description:
+          "Chuyển video MP4 và M4V sang MP3 ngay trong trình duyệt. Trích xuất âm thanh, nghe thử và tải tệp MP3 về thiết bị.",
+      },
+      "zh-CN": {
+        name: "MP4 转 MP3",
+        description:
+          "在浏览器中将 MP4 或 M4V 视频转为 MP3。提取视频中的音频，试听后将 MP3 下载到当前设备。",
+      },
+      "zh-TW": {
+        name: "MP4 轉 MP3",
+        description:
+          "在瀏覽器中將 MP4 或 M4V 影片轉成 MP3。擷取影片的音訊，試聽後將 MP3 下載到這部裝置。",
+      },
+    },
+    relatedGroups: ["video-track-extraction"],
+    relatedTools: [
+      "video-audio-extractor",
+      "audio-trimmer-merger",
+      "mov-to-mp4-converter",
+    ],
+  },
+  {
     slug: "msg-emlx-to-eml-converter",
     category: "document",
     icon: "mail",
@@ -63149,6 +63422,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["financial-calculators"],
     relatedTools: ["gross-margin-markup-calculator", "unit-price-calculator"],
+  },
+  {
+    slug: "periodic-table",
+    category: "misc",
+    icon: "table-2",
+    tags: [
+      "periodic table",
+      "chemical elements",
+      "atomic number",
+      "atomic mass",
+      "electron configuration",
+      "chemistry",
+    ],
+    locales: {
+      ar: {
+        name: "الجدول الدوري التفاعلي",
+        description:
+          "تصفّح العناصر الكيميائية الـ118. ابحث عن عنصر باسمه أو رمزه أو عدده الذري، ثم اطّلع على مجموعته ودورته وكتلته الذرية وتوزيعه الإلكتروني.",
+      },
+      de: {
+        name: "Interaktives Periodensystem",
+        description:
+          "Entdecke alle 118 chemischen Elemente. Suche nach Name, Symbol oder Ordnungszahl und sieh dir Gruppe, Periode, Atommasse und Elektronenkonfiguration an.",
+      },
+      en: {
+        name: "Interactive Periodic Table",
+        description:
+          "Explore all 118 chemical elements. Find an element by name, symbol, or atomic number, then see its group, period, atomic mass, and electron configuration.",
+      },
+      es: {
+        name: "Tabla periódica interactiva",
+        description:
+          "Explora los 118 elementos químicos. Busca por nombre, símbolo o número atómico y consulta el grupo, el período, la masa atómica y la configuración electrónica de cada elemento.",
+      },
+      fr: {
+        name: "Tableau périodique interactif",
+        description:
+          "Explorez les 118 éléments chimiques. Recherchez un élément par son nom, son symbole ou son numéro atomique, puis consultez son groupe, sa période, sa masse atomique et sa configuration électronique.",
+      },
+      he: {
+        name: "הטבלה המחזורית האינטראקטיבית",
+        description:
+          "הכירו את כל 118 היסודות הכימיים. חפשו יסוד לפי שם, סמל או מספר אטומי וגלו לאיזו קבוצה ומחזור הוא שייך ומהן המסה האטומית והתצורה האלקטרונית שלו.",
+      },
+      hi: {
+        name: "इंटरैक्टिव आवर्त सारणी",
+        description:
+          "सभी 118 रासायनिक तत्वों के बारे में जानें। नाम, प्रतीक या परमाणु क्रमांक से कोई तत्व खोजें और उसका वर्ग, आवर्त, परमाणु द्रव्यमान और इलेक्ट्रॉनिक विन्यास देखें।",
+      },
+      id: {
+        name: "Tabel Periodik Unsur Interaktif",
+        description:
+          "Jelajahi 118 unsur kimia. Cari unsur berdasarkan nama, lambang, atau nomor atom, lalu lihat golongan, periode, massa atom, dan konfigurasi elektronnya.",
+      },
+      it: {
+        name: "Tavola periodica interattiva",
+        description:
+          "Esplora tutti i 118 elementi chimici. Cerca un elemento per nome, simbolo o numero atomico e consulta gruppo, periodo, massa atomica e configurazione elettronica.",
+      },
+      ja: {
+        name: "インタラクティブ元素周期表",
+        description:
+          "118種類すべての元素を収録した周期表です。元素名・元素記号・原子番号で検索し、族、周期、原子質量、電子配置を確認できます。",
+      },
+      ko: {
+        name: "대화형 원소 주기율표",
+        description:
+          "118개 화학 원소를 한눈에 살펴보세요. 원소 이름, 기호, 원자 번호로 검색하고 각 원소의 족, 주기, 원자 질량, 전자 배치를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual Berkala Unsur Interaktif",
+        description:
+          "Terokai kesemua 118 unsur kimia. Cari unsur mengikut nama, simbol atau nombor atom untuk melihat kumpulan, kala, jisim atom dan konfigurasi elektronnya.",
+      },
+      nl: {
+        name: "Interactief periodiek systeem",
+        description:
+          "Verken alle 118 chemische elementen. Zoek op naam, symbool of atoomnummer en bekijk per element de groep, periode, atoommassa en elektronenconfiguratie.",
+      },
+      no: {
+        name: "Interaktivt periodesystem",
+        description:
+          "Utforsk alle de 118 grunnstoffene. Søk etter navn, symbol eller atomnummer, og se gruppe, periode, atommasse og elektronkonfigurasjon for hvert grunnstoff.",
+      },
+      pl: {
+        name: "Interaktywny układ okresowy pierwiastków",
+        description:
+          "Poznaj wszystkie 118 pierwiastków chemicznych. Wyszukaj pierwiastek według nazwy, symbolu lub liczby atomowej i sprawdź jego grupę, okres, masę atomową oraz konfigurację elektronową.",
+      },
+      pt: {
+        name: "Tabela periódica interativa",
+        description:
+          "Explore os 118 elementos químicos. Busque por nome, símbolo ou número atômico e consulte o grupo, o período, a massa atômica e a configuração eletrônica.",
+      },
+      ru: {
+        name: "Интерактивная таблица Менделеева",
+        description:
+          "Изучите все 118 химических элементов. Найдите элемент по названию, символу или атомному номеру и узнайте его группу, период, атомную массу и электронную конфигурацию.",
+      },
+      sv: {
+        name: "Interaktivt periodiskt system",
+        description:
+          "Utforska alla 118 grundämnen. Sök efter namn, kemisk symbol eller atomnummer och se grundämnets grupp, period, atommassa och elektronkonfiguration.",
+      },
+      th: {
+        name: "ตารางธาตุแบบโต้ตอบ",
+        description:
+          "สำรวจธาตุเคมีทั้ง 118 ธาตุ ค้นหาด้วยชื่อธาตุ สัญลักษณ์ หรือเลขอะตอม แล้วดูหมู่ คาบ มวลอะตอม และการจัดเรียงอิเล็กตรอน",
+      },
+      tr: {
+        name: "Etkileşimli Periyodik Tablo",
+        description:
+          "118 kimyasal elementin tamamını keşfedin. Elementi adı, simgesi veya atom numarasıyla bulun. Grubunu, periyodunu, atom kütlesini ve elektron dizilimini inceleyin.",
+      },
+      vi: {
+        name: "Bảng tuần hoàn tương tác",
+        description:
+          "Khám phá 118 nguyên tố hóa học. Tìm theo tên, ký hiệu hoặc số hiệu nguyên tử để xem nhóm, chu kỳ, khối lượng nguyên tử và cấu hình electron.",
+      },
+      "zh-CN": {
+        name: "交互式元素周期表",
+        description:
+          "探索全部 118 种化学元素。按名称、符号或原子序数查找元素，查看其族、周期、原子质量和电子排布。",
+      },
+      "zh-TW": {
+        name: "互動式元素週期表",
+        description:
+          "查詢全部 118 種化學元素。輸入元素名稱、符號或原子序，查看所屬的族與週期、原子質量及電子組態。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["molar-mass-calculator", "chemical-structure-editor"],
   },
   {
     slug: "pgp-key-generator",
@@ -110043,6 +110448,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["display-tests"],
     relatedTools: ["monitor-gradient-test", "refresh-rate-test"],
   },
+  "dependency-tree-editor": {
+    slug: "dependency-tree-editor",
+    category: "diagram",
+    icon: "network",
+    tags: [
+      "dependency tree",
+      "dependency grammar",
+      "ConLL-U",
+      "universal dependencies",
+      "dependency graph",
+      "syntactic annotation",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر أشجار الاعتماد النحوي",
+        description:
+          "ارسم شجرة الاعتماد النحوي لجملة وعدّلها. عيّن لكل وحدة رأسًا وعلاقة اعتماد، وعاين الأسهم المسمّاة، وصدّر النتيجة بصيغة SVG أو CoNLL-U.",
+      },
+      de: {
+        name: "Dependenzbaum-Editor",
+        description:
+          "Zeichne und bearbeite den Dependenzbaum eines Satzes. Weise jedem Token einen Kopf und eine Relation zu, prüfe die beschrifteten Bögen und exportiere den Baum als SVG oder CoNLL-U.",
+      },
+      en: {
+        name: "Dependency Tree Editor",
+        description:
+          "Draw and edit a dependency tree for a sentence. Assign each token a head and relation, preview labeled arcs, and export SVG or CoNLL-U.",
+      },
+      es: {
+        name: "Editor de árboles de dependencias",
+        description:
+          "Dibuja y edita el árbol de dependencias de una oración. Asigna un núcleo y una relación a cada token, visualiza los arcos etiquetados y exporta en SVG o CoNLL-U.",
+      },
+      fr: {
+        name: "Éditeur d’arbres de dépendances",
+        description:
+          "Dessinez et modifiez l’arbre de dépendances d’une phrase. Associez un gouverneur et une relation à chaque unité, visualisez les arcs étiquetés et exportez en SVG ou CoNLL-U.",
+      },
+      he: {
+        name: "עורך עצי תלות",
+        description:
+          "צרו וערכו עץ תלות תחבירי למשפט. שייכו לכל יחידה ראש ויחס תלות, הציגו את הקשתות עם התוויות שלהן וייצאו בפורמט SVG או CoNLL-U.",
+      },
+      hi: {
+        name: "निर्भरता वृक्ष संपादक",
+        description:
+          "वाक्य का निर्भरता वृक्ष (डिपेंडेंसी ट्री) बनाएँ और संपादित करें। हर टोकन का प्रधान टोकन और संबंध तय करें, लेबल वाले तीर देखें और SVG या CoNLL-U में निर्यात करें।",
+      },
+      id: {
+        name: "Editor Pohon Dependensi",
+        description:
+          "Gambar dan edit pohon dependensi sebuah kalimat. Tentukan token induk dan relasi setiap token, lihat pratinjau panah berlabel, lalu ekspor ke SVG atau CoNLL-U.",
+      },
+      it: {
+        name: "Editor di alberi di dipendenze",
+        description:
+          "Disegna e modifica l’albero di dipendenze di una frase. Assegna una testa e una relazione a ogni token, visualizza gli archi etichettati ed esporta in SVG o CoNLL-U.",
+      },
+      ja: {
+        name: "依存構文木エディター",
+        description:
+          "文の依存構文木を描いて編集します。各トークンの主辞と依存関係を指定し、ラベル付きの弧を確認して、SVG または CoNLL-U で出力できます。",
+      },
+      ko: {
+        name: "의존 구문 트리 편집기",
+        description:
+          "문장의 의존 구문 트리를 그리고 편집합니다. 각 토큰의 지배소와 의존 관계를 지정하고, 관계 이름이 표시된 호를 미리 본 뒤 SVG 또는 CoNLL-U로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Pohon Kebergantungan",
+        description:
+          "Lukis dan sunting pohon kebergantungan bagi sesuatu ayat. Tetapkan token induk dan hubungan bagi setiap token, pratonton anak panah berlabel dan eksport sebagai SVG atau CoNLL-U.",
+      },
+      nl: {
+        name: "Editor voor afhankelijkheidsbomen",
+        description:
+          "Teken en bewerk een syntactische afhankelijkheidsboom voor een zin. Kies voor elk token een hoofd en een relatie, bekijk de gelabelde pijlen en exporteer als SVG of CoNLL-U.",
+      },
+      no: {
+        name: "Redigeringsverktøy for dependenstrær",
+        description:
+          "Tegn og rediger et dependenstre for en setning. Velg hode og relasjon for hvert token, se de merkede pilene og eksporter som SVG eller CoNLL-U.",
+      },
+      pl: {
+        name: "Edytor drzew zależności składniowych",
+        description:
+          "Rysuj i edytuj drzewa zależności składniowych zdań. Wybierz nadrzędnik i relację dla każdego tokenu, obejrzyj opisane łuki i wyeksportuj wynik jako SVG lub CoNLL-U.",
+      },
+      pt: {
+        name: "Editor de árvores de dependências",
+        description:
+          "Desenhe e edite a árvore de dependências de uma frase. Atribua um núcleo e uma relação a cada token, veja os arcos com rótulos e exporte em SVG ou CoNLL-U.",
+      },
+      ru: {
+        name: "Редактор деревьев зависимостей",
+        description:
+          "Стройте и редактируйте деревья синтаксических зависимостей. Выбирайте главное слово и отношение для каждого токена, просматривайте подписанные стрелки и сохраняйте результат в SVG или CoNLL-U.",
+      },
+      sv: {
+        name: "Redigerare för dependensträd",
+        description:
+          "Rita och redigera ett dependensträd för en mening. Ange huvud och relation för varje token, granska de märkta bågarna och exportera som SVG eller CoNLL-U.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขแผนภูมิต้นไม้พึ่งพา",
+        description:
+          "วาดและแก้ไขแผนภูมิต้นไม้พึ่งพาของประโยค กำหนดหน่วยหลักและความสัมพันธ์ของแต่ละหน่วย ดูลูกศรพร้อมป้ายกำกับ และส่งออกเป็น SVG หรือ CoNLL-U",
+      },
+      tr: {
+        name: "Bağımlılık Ağacı Düzenleyici",
+        description:
+          "Bir tümce için bağımlılık ağacı çizin ve düzenleyin. Her birimin baş ögesini ve ilişkisini belirleyin, etiketli okları önizleyin ve SVG veya CoNLL-U olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa cây cú pháp phụ thuộc",
+        description:
+          "Vẽ và chỉnh sửa cây cú pháp phụ thuộc của câu. Chọn từ trung tâm và nhãn quan hệ cho từng đơn vị, xem các cung có nhãn và xuất ra SVG hoặc CoNLL-U.",
+      },
+      "zh-CN": {
+        name: "依存句法树编辑器",
+        description:
+          "为句子绘制和编辑依存句法树。为每个词元指定中心词和依存关系，预览带标签的弧线，并导出 SVG 或 CoNLL-U。",
+      },
+      "zh-TW": {
+        name: "依存句法樹編輯器",
+        description:
+          "為句子繪製並編輯依存句法樹。為每個詞元指定中心語與依存關係，預覽帶標籤的弧線，並匯出 SVG 或 CoNLL-U。",
+      },
+    },
+    relatedGroups: ["linguistics-diagrams"],
+    relatedTools: ["syntax-tree-generator"],
+  },
   "device-information": {
     slug: "device-information",
     category: "misc",
@@ -112021,6 +112558,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "drum sequencer",
       "step sequencer",
       "drums",
+      "drum notation",
+      "drum sheet music",
       "midi",
       "rhythm",
     ],
@@ -112028,125 +112567,126 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ar: {
         name: "آلة طبول على الإنترنت",
         description:
-          "أنشئ إيقاع طبول على شبكة من 16 خطوة بأصوات الكيك والسنير والتصفيق والهاي هات. اضبط سرعة العزف وشغّل إيقاعك بتكرار ثم نزّله كملف MIDI للطبول.",
+          "أنشئ إيقاع طبول على شبكة من 16 خطوة، وشغّله بتكرار، واقرأ نوتة الطبول التي تتحدّث أثناء التعديل. نزّل النوتة أو ملف MIDI للطبول.",
       },
       de: {
         name: "Online-Drumcomputer",
         description:
-          "Baue einen Beat aus Kick, Snare, Clap und Hi-Hat auf einem Raster mit 16 Schritten. Stelle das Tempo ein, spiele den Beat als Loop ab und lade ihn als MIDI-Datei herunter.",
+          "Baue einen Beat auf einem Raster mit 16 Schritten, spiele ihn als Loop ab und verfolge die Schlagzeugnoten beim Bearbeiten. Lade das Notenblatt oder eine Schlagzeug-MIDI-Datei herunter.",
       },
       en: {
         name: "Online Drum Machine",
         description:
-          "Make a drum beat on a 16-step grid with kick, snare, clap, and hi-hat. Set the tempo, play your beat on a loop, and download a drum MIDI file.",
+          "Build a drum beat on a 16-step grid, play it on a loop, and read the live drum score. Download sheet music or a drum MIDI file.",
       },
       es: {
         name: "Caja de ritmos en línea",
         description:
-          "Crea un ritmo con bombo, caja, palmas y hi-hat en una cuadrícula de 16 pasos. Ajusta el tempo, reproduce el ritmo en bucle y descárgalo como MIDI.",
+          "Crea un ritmo de batería en una cuadrícula de 16 pasos, reprodúcelo en bucle y consulta la partitura que se actualiza al editar. Descarga la partitura o un archivo MIDI de batería.",
       },
       fr: {
         name: "Boîte à rythmes en ligne",
         description:
-          "Créez un rythme sur une grille de 16 pas avec grosse caisse, caisse claire, claquement de mains et charleston. Réglez le tempo, écoutez le rythme en boucle et exportez-le en MIDI.",
+          "Créez un rythme de batterie sur une grille de 16 pas, écoutez-le en boucle et suivez la partition qui se met à jour. Téléchargez la partition ou un fichier MIDI de batterie.",
       },
       he: {
         name: "מכונת תופים מקוונת",
         description:
-          "צרו מקצב תופים על רשת של 16 צעדים עם קיק, סנר, קלאפ והיי־האט. בחרו טמפו, נגנו את המקצב בלולאה והורידו קובץ MIDI לתופים.",
+          "בנו מקצב תופים על רשת של 16 צעדים, נגנו אותו בלולאה וקראו את התווים שמתעדכנים תוך כדי עריכה. הורידו את התווים או קובץ MIDI לתופים.",
       },
       hi: {
         name: "ऑनलाइन ड्रम मशीन",
         description:
-          "16 स्टेप के ग्रिड पर किक, स्नेयर, क्लैप और हाई-हैट से ड्रम बीट बनाएँ। टेम्पो चुनें, बीट को लूप में बजाएँ और ड्रम MIDI फ़ाइल डाउनलोड करें।",
+          "16 स्टेप के ग्रिड पर ड्रम बीट बनाएँ, उसे लूप में बजाएँ और बदलाव के साथ अपडेट होने वाला ड्रम स्कोर देखें। शीट म्यूज़िक या ड्रम MIDI फ़ाइल डाउनलोड करें।",
       },
       id: {
         name: "Mesin Drum Online",
         description:
-          "Buat beat drum di grid 16 langkah dengan kick, snare, tepuk tangan, dan hi-hat. Atur tempo, putar beat berulang, lalu unduh file MIDI drum.",
+          "Buat beat drum di grid 16 langkah, putar berulang, dan baca notasi drum yang diperbarui langsung. Unduh partitur atau file MIDI drum.",
       },
       it: {
         name: "Drum machine online",
         description:
-          "Crea un ritmo con cassa, rullante, clap e hi-hat su una griglia a 16 passi. Imposta il tempo, ascolta il ritmo in loop e scaricalo come file MIDI.",
+          "Crea un ritmo su una griglia a 16 passi, ascoltalo in loop e leggi lo spartito per batteria mentre si aggiorna. Scarica lo spartito o il file MIDI della batteria.",
       },
       ja: {
         name: "オンラインドラムマシン",
         description:
-          "16ステップのグリッドでキック、スネア、クラップ、ハイハットを組み合わせてドラムビートを作ります。テンポを設定してループ再生し、ドラムパターンを MIDI でダウンロードできます。",
+          "16ステップのグリッドでドラムビートを作り、ループ再生しながら、編集内容が反映されたドラム譜を確認できます。ドラム譜やドラム用 MIDI ファイルをダウンロードできます。",
       },
       ko: {
         name: "온라인 드럼 머신",
         description:
-          "16스텝 격자에서 킥, 스네어, 클랩, 하이햇으로 드럼 비트를 만드세요. 템포를 정하고 반복해서 들어 본 뒤 드럼 MIDI 파일을 다운로드할 수 있습니다.",
+          "16스텝 격자에서 드럼 비트를 만들고 반복 재생으로 들어보세요. 편집 내용을 악보에서 바로 확인하고 드럼 악보나 MIDI 파일을 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Mesin Dram Dalam Talian",
         description:
-          "Cipta rentak dram pada grid 16 langkah dengan dram bes, dram jerat, tepukan dan hi-hat. Tetapkan tempo, ulang main rentak dan muat turun fail MIDI dram.",
+          "Cipta rentak dram pada grid 16 langkah, mainkan secara berulang dan baca skor dram yang dikemas kini terus. Muat turun skor muzik atau fail MIDI dram.",
       },
       nl: {
         name: "Online drummachine",
         description:
-          "Maak een drumbeat op een raster met 16 stappen met kick, snare, clap en hi-hat. Stel het tempo in, speel de beat in een loop af en download een drum-MIDI-bestand.",
+          "Maak een drumbeat op een raster met 16 stappen, speel hem in een loop af en bekijk meteen de bijbehorende drumnotatie. Download de bladmuziek of een MIDI-bestand met de drumpartij.",
       },
       no: {
         name: "Trommemaskin på nett",
         description:
-          "Lag en trommerytme med 16 trinn, basstromme, skarptromme, klapp og hi-hat. Still inn tempoet, spill rytmen i sløyfe og last ned en MIDI-fil med trommepartiet.",
+          "Lag en trommerytme i et rutenett med 16 trinn, spill den i sløyfe og les trommenotene mens du redigerer. Last ned notearket eller en MIDI-fil med trommepartiet.",
       },
       pl: {
         name: "Automat perkusyjny online",
         description:
-          "Ułóż rytm na 16-krokowej siatce ze stopą, werblem, klaśnięciem i hi-hatem. Ustaw tempo, odtwórz rytm w pętli i pobierz partię perkusji w MIDI.",
+          "Ułóż rytm perkusyjny na 16-krokowej siatce, odtwarzaj go w pętli i śledź zapis nutowy aktualizowany na bieżąco. Pobierz nuty lub partię perkusji w pliku MIDI.",
       },
       pt: {
         name: "Máquina de ritmos online",
         description:
-          "Crie uma batida com bumbo, caixa, palmas e chimbal em uma grade de 16 passos. Ajuste o andamento, ouça a batida em loop e baixe um arquivo MIDI de bateria.",
+          "Crie uma batida em uma grade de 16 passos, ouça em loop e acompanhe a partitura de bateria enquanto ela se atualiza. Baixe a partitura ou um arquivo MIDI de bateria.",
       },
       ru: {
         name: "Драм-машина онлайн",
         description:
-          "Создайте ритм на сетке из 16 шагов с бочкой, малым барабаном, хлопком и хай-хэтом. Задайте темп, зациклите ритм и скачайте партию ударных в MIDI.",
+          "Соберите ритм на сетке из 16 шагов, слушайте его по кругу и следите за нотной записью, которая обновляется при правках. Скачайте ноты или MIDI-файл с партией ударных.",
       },
       sv: {
         name: "Trummaskin online",
         description:
-          "Skapa ett trumkomp med 16 steg och ljud för bastrumma, virvel, klapp och hi-hat. Ställ in tempot, spela upp kompet i loop och ladda ner en MIDI-fil med trummorna.",
+          "Bygg ett trumkomp i ett rutnät med 16 steg, spela upp det i loop och följ trumnoterna medan du redigerar. Ladda ner notbladet eller en MIDI-fil med trummorna.",
       },
       th: {
         name: "ดรัมแมชชีนออนไลน์",
         description:
-          "สร้างจังหวะกลองบนกริด 16 สเต็ปด้วยเสียงกระเดื่อง สแนร์ ตบมือ และไฮแฮต ตั้งเทมโป เล่นวนซ้ำ แล้วดาวน์โหลดไฟล์ MIDI สำหรับกลอง",
+          "สร้างจังหวะกลองบนกริด 16 สเต็ป เล่นวนซ้ำ และดูโน้ตกลองที่อัปเดตทันที ดาวน์โหลดได้ทั้งโน้ตเพลงและไฟล์ MIDI สำหรับกลอง",
       },
       tr: {
         name: "Çevrimiçi Davul Makinesi",
         description:
-          "Bas davul, trampet, alkış ve hi-hat ile 16 adımlı ızgarada bir davul ritmi oluşturun. Tempoyu ayarlayın, ritmi döngüde çalın ve davul MIDI dosyasını indirin.",
+          "16 adımlı ızgarada bir davul ritmi oluşturun, ritmi döngüde çalın ve anında güncellenen davul notalarını okuyun. Notaları veya davul MIDI dosyasını indirin.",
       },
       vi: {
         name: "Máy tạo nhịp trống trực tuyến",
         description:
-          "Tạo nhịp trống trên lưới 16 bước với tiếng trống kick, snare, vỗ tay và hi-hat. Đặt nhịp độ, phát lặp và tải tệp MIDI trống.",
+          "Tạo nhịp trống trên lưới 16 bước, phát lặp và xem bản nhạc trống cập nhật theo từng chỉnh sửa. Tải bản nhạc hoặc tệp MIDI trống.",
       },
       "zh-CN": {
         name: "在线鼓机",
         description:
-          "在 16 步网格上用底鼓、军鼓、拍手和踩镲制作鼓点。设置速度、循环播放节奏，并下载鼓组 MIDI 文件。",
+          "在 16 步网格上编排鼓点并循环试听，边编辑边查看鼓谱。支持下载鼓谱或鼓组 MIDI 文件。",
       },
       "zh-TW": {
         name: "線上鼓機",
         description:
-          "在 16 步網格上用大鼓、小鼓、拍手和踩鈸製作鼓點。設定速度、循環播放節奏，並下載鼓組 MIDI 檔案。",
+          "在 16 步網格上編排鼓點並循環試聽，編輯時即可查看鼓譜。可下載鼓譜或鼓組 MIDI 檔案。",
       },
     },
-    relatedGroups: ["music-practice"],
+    relatedGroups: ["music-practice", "music-notation"],
     relatedTools: [
-      "online-piano",
+      "sheet-music-editor",
       "metronome",
       "midi-player",
       "midi-to-wav-converter",
+      "online-piano",
     ],
   },
   "duplicate-file-finder": {
@@ -145255,6 +145795,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["audio-file-preparation"],
     relatedTools: ["lossless-audio-converter", "media-info-viewer"],
   },
+  "mp4-to-mp3-converter": {
+    slug: "mp4-to-mp3-converter",
+    category: "audio",
+    secondaryCategories: ["video"],
+    icon: "file-music",
+    tags: [
+      "mp4",
+      "mp3",
+      "m4v",
+      "video to audio",
+      "extract audio",
+      "soundtrack",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل MP4 إلى MP3",
+        description:
+          "حوّل فيديوهات MP4 وM4V إلى MP3 في متصفحك. استخرج الصوت واستمع إليه، ثم نزّل ملف MP3 على جهازك.",
+      },
+      de: {
+        name: "MP4 in MP3 umwandeln",
+        description:
+          "Wandle MP4- und M4V-Videos im Browser in MP3 um. Extrahiere die Tonspur, höre sie dir an und lade die MP3-Datei herunter.",
+      },
+      en: {
+        name: "MP4 to MP3 Converter",
+        description:
+          "Convert MP4 and M4V videos to MP3 in your browser. Extract the soundtrack, listen to the result, and download the MP3 to your device.",
+      },
+      es: {
+        name: "Convertir MP4 a MP3",
+        description:
+          "Convierte videos MP4 y M4V a MP3 en tu navegador. Extrae el audio, escucha el resultado y descarga el MP3 en tu dispositivo.",
+      },
+      fr: {
+        name: "Convertir MP4 en MP3",
+        description:
+          "Convertissez vos vidéos MP4 et M4V en MP3 dans votre navigateur. Extrayez la piste sonore, écoutez le résultat et téléchargez le MP3 sur votre appareil.",
+      },
+      he: {
+        name: "ממיר MP4 ל-MP3",
+        description:
+          "המירו סרטוני MP4 ו-M4V ל-MP3 בדפדפן. חלצו את רצועת השמע, האזינו לתוצאה והורידו את קובץ ה-MP3 למכשיר שלכם.",
+      },
+      hi: {
+        name: "MP4 से MP3 कन्वर्टर",
+        description:
+          "ब्राउज़र में MP4 और M4V वीडियो को MP3 में बदलें। वीडियो से ऑडियो निकालें, सुनें और MP3 अपने डिवाइस पर डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter MP4 ke MP3",
+        description:
+          "Konversi video MP4 dan M4V ke MP3 di browser. Ekstrak trek suara, dengarkan hasilnya, lalu unduh MP3 ke perangkat Anda.",
+      },
+      it: {
+        name: "Converti MP4 in MP3",
+        description:
+          "Converti video MP4 e M4V in MP3 nel browser. Estrai la traccia audio, ascolta il risultato e scarica il file MP3 sul tuo dispositivo.",
+      },
+      ja: {
+        name: "MP4をMP3に変換",
+        description:
+          "MP4やM4Vの動画をブラウザーでMP3に変換します。動画から音声を抽出し、試聴してからMP3を端末にダウンロードできます。",
+      },
+      ko: {
+        name: "MP4를 MP3로 변환",
+        description:
+          "브라우저에서 MP4 또는 M4V 동영상을 MP3로 변환하세요. 동영상에서 오디오를 추출해 미리 듣고, MP3 파일을 기기에 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MP4 ke MP3",
+        description:
+          "Tukar video MP4 dan M4V kepada MP3 dalam pelayar. Ekstrak trek bunyi, dengar hasilnya, kemudian muat turun MP3 ke peranti anda.",
+      },
+      nl: {
+        name: "MP4 naar MP3 converteren",
+        description:
+          "Zet MP4- en M4V-video’s in je browser om naar MP3. Haal het geluid uit de video, luister het terug en download het MP3-bestand.",
+      },
+      no: {
+        name: "Konverter MP4 til MP3",
+        description:
+          "Konverter MP4- og M4V-videoer til MP3 i nettleseren. Hent ut lydsporet, lytt til resultatet og last ned MP3-filen.",
+      },
+      pl: {
+        name: "Konwerter MP4 na MP3",
+        description:
+          "Konwertuj filmy MP4 i M4V na MP3 w przeglądarce. Wyodrębnij dźwięk, odsłuchaj wynik i pobierz plik MP3 na swoje urządzenie.",
+      },
+      pt: {
+        name: "Converter MP4 para MP3",
+        description:
+          "Converta vídeos MP4 e M4V para MP3 no navegador. Extraia a faixa de áudio, ouça o resultado e baixe o MP3 no seu dispositivo.",
+      },
+      ru: {
+        name: "Конвертер MP4 в MP3",
+        description:
+          "Конвертируйте видео MP4 и M4V в MP3 в браузере. Извлеките звук из видео, прослушайте результат и скачайте MP3 на устройство.",
+      },
+      sv: {
+        name: "MP4 till MP3-konverterare",
+        description:
+          "Konvertera MP4- och M4V-videor till MP3 i webbläsaren. Extrahera ljudet, lyssna på resultatet och ladda ned MP3-filen.",
+      },
+      th: {
+        name: "แปลง MP4 เป็น MP3",
+        description:
+          "แปลงวิดีโอ MP4 และ M4V เป็น MP3 ในเบราว์เซอร์ แยกแทร็กเสียง ฟังตัวอย่าง แล้วดาวน์โหลด MP3 ลงในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "MP4'ten MP3'e Dönüştürme",
+        description:
+          "MP4 ve M4V videolarını tarayıcınızda MP3'e dönüştürün. Videodan sesi çıkarın, sonucu dinleyin ve MP3 dosyasını cihazınıza indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi MP4 sang MP3",
+        description:
+          "Chuyển video MP4 và M4V sang MP3 ngay trong trình duyệt. Trích xuất âm thanh, nghe thử và tải tệp MP3 về thiết bị.",
+      },
+      "zh-CN": {
+        name: "MP4 转 MP3",
+        description:
+          "在浏览器中将 MP4 或 M4V 视频转为 MP3。提取视频中的音频，试听后将 MP3 下载到当前设备。",
+      },
+      "zh-TW": {
+        name: "MP4 轉 MP3",
+        description:
+          "在瀏覽器中將 MP4 或 M4V 影片轉成 MP3。擷取影片的音訊，試聽後將 MP3 下載到這部裝置。",
+      },
+    },
+    relatedGroups: ["video-track-extraction"],
+    relatedTools: [
+      "video-audio-extractor",
+      "audio-trimmer-merger",
+      "mov-to-mp4-converter",
+    ],
+  },
   "msg-emlx-to-eml-converter": {
     slug: "msg-emlx-to-eml-converter",
     category: "document",
@@ -152834,6 +153512,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["financial-calculators"],
     relatedTools: ["gross-margin-markup-calculator", "unit-price-calculator"],
+  },
+  "periodic-table": {
+    slug: "periodic-table",
+    category: "misc",
+    icon: "table-2",
+    tags: [
+      "periodic table",
+      "chemical elements",
+      "atomic number",
+      "atomic mass",
+      "electron configuration",
+      "chemistry",
+    ],
+    locales: {
+      ar: {
+        name: "الجدول الدوري التفاعلي",
+        description:
+          "تصفّح العناصر الكيميائية الـ118. ابحث عن عنصر باسمه أو رمزه أو عدده الذري، ثم اطّلع على مجموعته ودورته وكتلته الذرية وتوزيعه الإلكتروني.",
+      },
+      de: {
+        name: "Interaktives Periodensystem",
+        description:
+          "Entdecke alle 118 chemischen Elemente. Suche nach Name, Symbol oder Ordnungszahl und sieh dir Gruppe, Periode, Atommasse und Elektronenkonfiguration an.",
+      },
+      en: {
+        name: "Interactive Periodic Table",
+        description:
+          "Explore all 118 chemical elements. Find an element by name, symbol, or atomic number, then see its group, period, atomic mass, and electron configuration.",
+      },
+      es: {
+        name: "Tabla periódica interactiva",
+        description:
+          "Explora los 118 elementos químicos. Busca por nombre, símbolo o número atómico y consulta el grupo, el período, la masa atómica y la configuración electrónica de cada elemento.",
+      },
+      fr: {
+        name: "Tableau périodique interactif",
+        description:
+          "Explorez les 118 éléments chimiques. Recherchez un élément par son nom, son symbole ou son numéro atomique, puis consultez son groupe, sa période, sa masse atomique et sa configuration électronique.",
+      },
+      he: {
+        name: "הטבלה המחזורית האינטראקטיבית",
+        description:
+          "הכירו את כל 118 היסודות הכימיים. חפשו יסוד לפי שם, סמל או מספר אטומי וגלו לאיזו קבוצה ומחזור הוא שייך ומהן המסה האטומית והתצורה האלקטרונית שלו.",
+      },
+      hi: {
+        name: "इंटरैक्टिव आवर्त सारणी",
+        description:
+          "सभी 118 रासायनिक तत्वों के बारे में जानें। नाम, प्रतीक या परमाणु क्रमांक से कोई तत्व खोजें और उसका वर्ग, आवर्त, परमाणु द्रव्यमान और इलेक्ट्रॉनिक विन्यास देखें।",
+      },
+      id: {
+        name: "Tabel Periodik Unsur Interaktif",
+        description:
+          "Jelajahi 118 unsur kimia. Cari unsur berdasarkan nama, lambang, atau nomor atom, lalu lihat golongan, periode, massa atom, dan konfigurasi elektronnya.",
+      },
+      it: {
+        name: "Tavola periodica interattiva",
+        description:
+          "Esplora tutti i 118 elementi chimici. Cerca un elemento per nome, simbolo o numero atomico e consulta gruppo, periodo, massa atomica e configurazione elettronica.",
+      },
+      ja: {
+        name: "インタラクティブ元素周期表",
+        description:
+          "118種類すべての元素を収録した周期表です。元素名・元素記号・原子番号で検索し、族、周期、原子質量、電子配置を確認できます。",
+      },
+      ko: {
+        name: "대화형 원소 주기율표",
+        description:
+          "118개 화학 원소를 한눈에 살펴보세요. 원소 이름, 기호, 원자 번호로 검색하고 각 원소의 족, 주기, 원자 질량, 전자 배치를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual Berkala Unsur Interaktif",
+        description:
+          "Terokai kesemua 118 unsur kimia. Cari unsur mengikut nama, simbol atau nombor atom untuk melihat kumpulan, kala, jisim atom dan konfigurasi elektronnya.",
+      },
+      nl: {
+        name: "Interactief periodiek systeem",
+        description:
+          "Verken alle 118 chemische elementen. Zoek op naam, symbool of atoomnummer en bekijk per element de groep, periode, atoommassa en elektronenconfiguratie.",
+      },
+      no: {
+        name: "Interaktivt periodesystem",
+        description:
+          "Utforsk alle de 118 grunnstoffene. Søk etter navn, symbol eller atomnummer, og se gruppe, periode, atommasse og elektronkonfigurasjon for hvert grunnstoff.",
+      },
+      pl: {
+        name: "Interaktywny układ okresowy pierwiastków",
+        description:
+          "Poznaj wszystkie 118 pierwiastków chemicznych. Wyszukaj pierwiastek według nazwy, symbolu lub liczby atomowej i sprawdź jego grupę, okres, masę atomową oraz konfigurację elektronową.",
+      },
+      pt: {
+        name: "Tabela periódica interativa",
+        description:
+          "Explore os 118 elementos químicos. Busque por nome, símbolo ou número atômico e consulte o grupo, o período, a massa atômica e a configuração eletrônica.",
+      },
+      ru: {
+        name: "Интерактивная таблица Менделеева",
+        description:
+          "Изучите все 118 химических элементов. Найдите элемент по названию, символу или атомному номеру и узнайте его группу, период, атомную массу и электронную конфигурацию.",
+      },
+      sv: {
+        name: "Interaktivt periodiskt system",
+        description:
+          "Utforska alla 118 grundämnen. Sök efter namn, kemisk symbol eller atomnummer och se grundämnets grupp, period, atommassa och elektronkonfiguration.",
+      },
+      th: {
+        name: "ตารางธาตุแบบโต้ตอบ",
+        description:
+          "สำรวจธาตุเคมีทั้ง 118 ธาตุ ค้นหาด้วยชื่อธาตุ สัญลักษณ์ หรือเลขอะตอม แล้วดูหมู่ คาบ มวลอะตอม และการจัดเรียงอิเล็กตรอน",
+      },
+      tr: {
+        name: "Etkileşimli Periyodik Tablo",
+        description:
+          "118 kimyasal elementin tamamını keşfedin. Elementi adı, simgesi veya atom numarasıyla bulun. Grubunu, periyodunu, atom kütlesini ve elektron dizilimini inceleyin.",
+      },
+      vi: {
+        name: "Bảng tuần hoàn tương tác",
+        description:
+          "Khám phá 118 nguyên tố hóa học. Tìm theo tên, ký hiệu hoặc số hiệu nguyên tử để xem nhóm, chu kỳ, khối lượng nguyên tử và cấu hình electron.",
+      },
+      "zh-CN": {
+        name: "交互式元素周期表",
+        description:
+          "探索全部 118 种化学元素。按名称、符号或原子序数查找元素，查看其族、周期、原子质量和电子排布。",
+      },
+      "zh-TW": {
+        name: "互動式元素週期表",
+        description:
+          "查詢全部 118 種化學元素。輸入元素名稱、符號或原子序，查看所屬的族與週期、原子質量及電子組態。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["molar-mass-calculator", "chemical-structure-editor"],
   },
   "pgp-key-generator": {
     slug: "pgp-key-generator",

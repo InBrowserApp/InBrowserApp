@@ -11,5 +11,11 @@
   "example": "載入範例",
   "clear": "清除節奏型",
   "download": "下載 MIDI",
-  "soundError": "無法啟動音訊，請試著重新播放循環。"
+  "soundError": "無法啟動音訊，請試著重新播放循環。",
+  "notation": "鼓譜",
+  "scoreLegend": "符頭從上到下依序代表踩鈸、拍手、小鼓和大鼓。",
+  "downloadScore": "下載鼓譜",
+  "downloadBusy": "正在準備鼓譜…",
+  "downloadError": "無法下載鼓譜，請再試一次。",
+  "notationError": "無法繪製鼓譜。仍可使用鼓點網格。"
 }

@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "Editor Pohon Dependensi",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "Informasi Perangkat",
     slug: "device-information",
@@ -2128,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "Konverter MP4 ke MP3",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "Konverter MSG dan EMLX ke EML",
     slug: "msg-emlx-to-eml-converter",
@@ -2416,6 +2426,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Kalkulator Perubahan Persentase",
     slug: "percentage-change-calculator",
+  },
+  {
+    category: "misc",
+    name: "Tabel Periodik Unsur Interaktif",
+    slug: "periodic-table",
   },
   {
     category: "network",

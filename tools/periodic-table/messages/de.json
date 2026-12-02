@@ -1,0 +1,38 @@
+{
+  "search": "Element suchen",
+  "searchPlaceholder": "Name, Symbol oder Ordnungszahl",
+  "clearSearch": "Suche leeren",
+  "table": "Tabelle",
+  "list": "Liste",
+  "view": "Ansicht der Elemente",
+  "board": "Periodensystem der Elemente",
+  "legend": "Elementfamilien",
+  "noResults": "Keine Elemente entsprechen deiner Suche.",
+  "atomicNumber": "Ordnungszahl",
+  "atomicMass": "Atommasse",
+  "electronConfiguration": "Elektronenkonfiguration",
+  "period": "Periode",
+  "group": "Gruppe",
+  "predicted": "Vorhergesagt",
+  "families": {
+    "alkali": "Alkalimetalle",
+    "alkalineEarth": "Erdalkalimetalle",
+    "transition": "Übergangsmetalle",
+    "postTransition": "Post-Übergangsmetalle",
+    "metalloid": "Halbmetalle",
+    "nonmetal": "Weitere Nichtmetalle",
+    "halogen": "Halogene",
+    "nobleGas": "Edelgase",
+    "lanthanoid": "Lanthanoide",
+    "actinoid": "Actinoide"
+  },
+  "article": {
+    "findTitle": "Alle 118 Elemente nachschlagen",
+    "findBody": "Suche nach Elementname, Elementsymbol oder Ordnungszahl. Gib zum Beispiel Fe oder 26 ein, um Eisen zu finden. Wähle ein Element aus, um seine Atommasse, Gruppe, Periode und Elektronenkonfiguration anzuzeigen. Auf schmalen Bildschirmen und für Suchergebnisse eignet sich die Listenansicht.",
+    "readTitle": "Gruppen, Perioden und Elementfamilien erkennen",
+    "readBody": "Die Spalten bilden die Gruppen, die Zeilen die Perioden. Die beiden Zeilen unter der Haupttabelle zeigen die Lanthanoide und Actinoide aus den Perioden 6 und 7. Die Farben in der Legende kennzeichnen Elementfamilien wie Alkalimetalle, Halogene und Edelgase. Mit den Pfeiltasten wechselst du zwischen den Elementen der Tabelle.",
+    "dataTitle": "Über die Elementdaten",
+    "dataBody": "Die Atommasse wird in der atomaren Masseneinheit u angegeben. Für Elemente ohne Standardatomgewicht steht dort die Masse eines ausgewählten Isotops. Die Elektronenkonfiguration beschreibt das neutrale Atom. Vorhergesagte Konfigurationen sind gekennzeichnet.",
+    "sources": "Datenquellen"
+  }
+}

@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "Editor de árvores de dependências",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "Informações do Dispositivo",
     slug: "device-information",
@@ -2128,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "Converter MP4 para MP3",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "Conversor de MSG e EMLX para EML",
     slug: "msg-emlx-to-eml-converter",
@@ -2416,6 +2426,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Calculadora de variação percentual",
     slug: "percentage-change-calculator",
+  },
+  {
+    category: "misc",
+    name: "Tabela periódica interativa",
+    slug: "periodic-table",
   },
   {
     category: "network",

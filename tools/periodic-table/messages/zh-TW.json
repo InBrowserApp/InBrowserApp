@@ -1,0 +1,38 @@
+{
+  "search": "查詢元素",
+  "searchPlaceholder": "名稱、符號或原子序",
+  "clearSearch": "清除搜尋條件",
+  "table": "週期表",
+  "list": "清單",
+  "view": "元素檢視方式",
+  "board": "元素週期表",
+  "legend": "元素分類",
+  "noResults": "找不到符合搜尋條件的元素。",
+  "atomicNumber": "原子序",
+  "atomicMass": "原子質量",
+  "electronConfiguration": "電子組態",
+  "period": "週期",
+  "group": "族",
+  "predicted": "預測值",
+  "families": {
+    "alkali": "鹼金屬",
+    "alkalineEarth": "鹼土金屬",
+    "transition": "過渡金屬",
+    "postTransition": "後過渡金屬",
+    "metalloid": "類金屬",
+    "nonmetal": "其他非金屬",
+    "halogen": "鹵素",
+    "nobleGas": "惰性氣體",
+    "lanthanoid": "鑭系元素",
+    "actinoid": "錒系元素"
+  },
+  "article": {
+    "findTitle": "查詢 118 種化學元素",
+    "findBody": "可依元素名稱、元素符號或原子序查詢。例如，輸入 Fe 或 26 就能找到鐵。選取元素後，即可查看原子質量、族、週期和電子組態。在小螢幕上操作或瀏覽搜尋結果時，可切換到「清單」檢視。",
+    "readTitle": "認識週期表的族、週期和元素分類",
+    "readBody": "週期表的直行是族，橫列是週期。主表下方的兩列分別是第 6 週期的鑭系元素與第 7 週期的錒系元素。可依圖例顏色辨識鹼金屬、鹵素、惰性氣體等元素分類。按方向鍵可在週期表的元素之間移動。",
+    "dataTitle": "關於元素資料",
+    "dataBody": "原子質量以統一原子質量單位（u）表示。若元素沒有標準原子量，會顯示所選同位素的質量。電子組態以中性原子為準，預測的組態會標示為「預測值」。",
+    "sources": "資料來源"
+  }
+}

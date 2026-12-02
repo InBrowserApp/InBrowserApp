@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "依存句法树编辑器",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "设备信息",
     slug: "device-information",
@@ -2128,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "MP4 转 MP3",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "MSG 和 EMLX 转 EML 转换器",
     slug: "msg-emlx-to-eml-converter",
@@ -2416,6 +2426,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "百分比变化计算器",
     slug: "percentage-change-calculator",
+  },
+  {
+    category: "misc",
+    name: "交互式元素周期表",
+    slug: "periodic-table",
   },
   {
     category: "network",

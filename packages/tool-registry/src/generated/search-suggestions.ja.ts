@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "diagram",
+    name: "依存構文木エディター",
+    slug: "dependency-tree-editor",
+  },
+  {
     category: "misc",
     name: "デバイス情報",
     slug: "device-information",
@@ -2128,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "MP4をMP3に変換",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "MSG・EMLX を EML に変換",
     slug: "msg-emlx-to-eml-converter",
@@ -2416,6 +2426,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "増減率計算ツール",
     slug: "percentage-change-calculator",
+  },
+  {
+    category: "misc",
+    name: "インタラクティブ元素周期表",
+    slug: "periodic-table",
   },
   {
     category: "network",
