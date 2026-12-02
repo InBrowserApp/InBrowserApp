@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "동영상 워터마크 추가",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "비디오 파형과 벡터스코프",
     slug: "video-waveform-vectorscope",
   },

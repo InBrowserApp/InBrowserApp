@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Wasserzeichen zu einem Video hinzufügen",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "Video-Wellenform und Vektorskop",
     slug: "video-waveform-vectorscope",
   },

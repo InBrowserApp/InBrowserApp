@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Thêm dấu bản quyền vào video",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "Dạng sóng và Vectorscope cho video",
     slug: "video-waveform-vectorscope",
   },

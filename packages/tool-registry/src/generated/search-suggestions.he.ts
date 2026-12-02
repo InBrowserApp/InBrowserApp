@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "הוספת סימן מים לסרטון",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "צורת גל ווקטורסקופ לווידאו",
     slug: "video-waveform-vectorscope",
   },

@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "ใส่ลายน้ำให้วิดีโอ",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "กราฟรูปคลื่นวิดีโอและเวกเตอร์สโคป",
     slug: "video-waveform-vectorscope",
   },

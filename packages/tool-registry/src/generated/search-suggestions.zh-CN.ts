@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "视频加水印",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "视频波形与矢量示波器",
     slug: "video-waveform-vectorscope",
   },

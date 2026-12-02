@@ -40,6 +40,31 @@ export async function inspectVideoTrack(ffmpeg: Engine, input: string) {
   return video
 }
 
+export async function mapPrimaryAudioToAAC(ffmpeg: Engine, input: string) {
+  const report = "audio.json"
+  await ffmpeg.ffprobe([
+    "-v",
+    "error",
+    "-select_streams",
+    "a",
+    "-show_entries",
+    "stream=index:stream_disposition=default",
+    "-of",
+    "json",
+    input,
+    "-o",
+    report,
+  ])
+  const { streams } = JSON.parse(
+    (await ffmpeg.readFile(report, "utf8")) as string
+  ) as { streams: { index: number; disposition?: { default?: number } }[] }
+  const audio =
+    streams.find((track) => track.disposition?.default) ?? streams[0]
+  return audio
+    ? ["-map", `0:${audio.index}`, "-c:a", "aac", "-b:a", "160k"]
+    : []
+}
+
 function displaySize(video: VideoTrack) {
   const [n = 1, d = 1] = (video.sample_aspect_ratio ?? "1:1")
     .split(":")

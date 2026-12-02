@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "إضافة علامة مائية إلى الفيديو",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "مخطط موجة الفيديو وراسم المتجهات",
     slug: "video-waveform-vectorscope",
   },

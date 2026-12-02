@@ -3514,6 +3514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Ajouter un filigrane à une vidéo",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "Forme d’onde vidéo et vectorscope",
     slug: "video-waveform-vectorscope",
   },
