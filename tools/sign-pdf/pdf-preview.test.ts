@@ -69,22 +69,28 @@ test("renders a bounded canvas and gives back the exact page viewport", async ()
 
 test("cancels an in-progress render and cleans up the page", async () => {
   const lifetime = new AbortController()
-  const started = Promise.withResolvers<void>()
-  const rendered = Promise.withResolvers<void>()
-  const cancel = vi.fn(() => rendered.reject(new Error("cancelled")))
+  let notifyStarted!: () => void
+  const started = new Promise<void>((resolve) => {
+    notifyStarted = resolve
+  })
+  let rejectRender!: (error: Error) => void
+  const rendered = new Promise<void>((_, reject) => {
+    rejectRender = reject
+  })
+  const cancel = vi.fn(() => rejectRender(new Error("cancelled")))
   const cleanup = vi.fn()
   const pdf = {
     getPage: async () => ({
       getViewport: () => ({ width: 400, height: 700 }),
       render: () => {
-        started.resolve()
-        return { promise: rendered.promise, cancel }
+        notifyStarted()
+        return { promise: rendered, cancel }
       },
       cleanup,
     }),
   } as unknown as PDFDocumentProxy
   const result = renderPage(pdf, 1, lifetime.signal)
-  await started.promise
+  await started
   lifetime.abort()
   await expect(result).rejects.toThrow("cancelled")
   expect(cancel).toHaveBeenCalledOnce()

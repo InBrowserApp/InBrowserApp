@@ -8,8 +8,9 @@ import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { sizeBox } from "./core/layout"
 import { openDocument } from "./pdf-preview"
 import { Preview, usePagePreview } from "./preview"
+import { SignatureControls } from "./signature-controls"
 import { SignatureEditor } from "./signature-editor"
-import type { Messages, Placement, SignatureImage } from "./types"
+import type { Box, Messages, Placement, SignatureImage } from "./types"
 
 type Session = { key: number; file: File; pdf: PDFDocumentProxy }
 
@@ -56,7 +57,7 @@ export default function SignPdf({ messages }: { messages: Messages }) {
         accept="application/pdf,.pdf"
         formats="PDF"
         icon={FileText}
-        name={session?.file.name}
+        name={session?.file.name ?? ""}
         onFile={(file) => void pick(file)}
         labels={{
           chooseFile: messages.choosePdf,
@@ -103,6 +104,13 @@ function Editor({
   const pageMarks = marks.filter((mark) => mark.page === page)
   const selected = pageMarks.find((mark) => mark.id === active)
 
+  function changeMark(id: number, box: Box) {
+    setMarks((previous) =>
+      previous.map((mark) => (mark.id === id ? { ...mark, box } : mark))
+    )
+    setStatus(undefined)
+  }
+
   function place(image: SignatureImage) {
     if (!rendered) return
     const { view } = rendered
@@ -117,6 +125,9 @@ function Editor({
     setMarks((previous) => [...previous, { id, page, view, image, box }])
     setActive(id)
     setStatus(undefined)
+    requestAnimationFrame(() => {
+      document.getElementById(`pdf-signature-placement-${id}`)?.focus()
+    })
   }
 
   async function save() {
@@ -141,13 +152,42 @@ function Editor({
   }
 
   return (
-    <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(0,19rem)_minmax(0,1fr)]">
-      <div className="flex min-w-0 flex-col gap-3">
-        <SignatureEditor
+    <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(0,19rem)_minmax(0,1fr)] lg:grid-rows-[auto_1fr]">
+      <SignatureEditor
+        messages={messages}
+        canPlace={Boolean(rendered)}
+        onPlace={place}
+      />
+      <div className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+        <Preview
+          page={page}
+          pageCount={pdf.numPages}
+          rendered={rendered}
+          marks={pageMarks}
+          selected={selected}
           messages={messages}
-          canPlace={Boolean(rendered)}
-          onPlace={place}
+          onPage={setPage}
+          onSelect={setActive}
+          onChange={changeMark}
         />
+      </div>
+      <div className="flex min-w-0 flex-col gap-3 lg:col-start-1 lg:row-start-2">
+        {selected && rendered && (
+          <SignatureControls
+            box={selected.box}
+            messages={messages}
+            onChange={(box) => changeMark(selected.id, box)}
+            onRemove={() => {
+              setMarks((previous) =>
+                previous.filter((mark) => mark.id !== selected.id)
+              )
+              setStatus(undefined)
+              requestAnimationFrame(() => {
+                document.getElementById("sign-pdf-page-number")?.focus()
+              })
+            }}
+          />
+        )}
         <Button
           type="button"
           className="min-h-11 whitespace-normal"
@@ -176,26 +216,6 @@ function Editor({
           </Alert>
         )}
       </div>
-      <Preview
-        page={page}
-        pageCount={pdf.numPages}
-        rendered={rendered}
-        marks={pageMarks}
-        selected={selected}
-        messages={messages}
-        onPage={setPage}
-        onSelect={setActive}
-        onChange={(id, box) => {
-          setMarks((previous) =>
-            previous.map((mark) => (mark.id === id ? { ...mark, box } : mark))
-          )
-          setStatus(undefined)
-        }}
-        onRemove={(id) => {
-          setMarks((previous) => previous.filter((mark) => mark.id !== id))
-          setStatus(undefined)
-        }}
-      />
     </div>
   )
 }

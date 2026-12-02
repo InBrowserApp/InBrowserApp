@@ -3,14 +3,9 @@ import type { PDFDocumentProxy } from "pdfjs-dist"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardHeader, CardTitle } from "@workspace/ui/components/ui/card"
 import { Input } from "@workspace/ui/components/ui/input"
-import {
-  ChevronLeft,
-  ChevronRight,
-  LoaderCircle,
-  Trash2,
-} from "@workspace/ui/icons"
+import { ChevronLeft, ChevronRight, LoaderCircle } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
-import { maxWidth, moveBox, sizeBox } from "./core/layout"
+import { moveBox } from "./core/layout"
 import { renderPage } from "./pdf-preview"
 import type { Box, Messages, Placement } from "./types"
 
@@ -30,14 +25,11 @@ export function usePagePreview(pdf: PDFDocumentProxy, page: number) {
 
   useEffect(() => {
     const request = new AbortController()
-    void renderPage(pdf, page, request.signal).then(
-      (rendered) => {
+    void renderPage(pdf, page, request.signal)
+      .catch(() => null)
+      .then((rendered) => {
         if (!request.signal.aborted) setResult({ page, rendered })
-      },
-      () => {
-        if (!request.signal.aborted) setResult({ page, rendered: null })
-      }
-    )
+      })
     return () => request.abort()
   }, [pdf, page])
 
@@ -54,7 +46,6 @@ export function Preview({
   onPage,
   onSelect,
   onChange,
-  onRemove,
 }: {
   page: number
   pageCount: number
@@ -65,9 +56,7 @@ export function Preview({
   onPage: (page: number) => void
   onSelect: (id: number) => void
   onChange: (id: number, box: Box) => void
-  onRemove: (id: number) => void
 }) {
-  const aspect = selected ? selected.box.width / selected.box.height : 1
   const mount = useCallback(
     (node: HTMLDivElement | null) => {
       if (node && rendered) node.replaceChildren(rendered.canvas)
@@ -75,6 +64,12 @@ export function Preview({
     [rendered]
   )
   const [pageDraft, setPageDraft] = useState<string | null>(null)
+
+  function commitPage(input: HTMLInputElement) {
+    const value = input.valueAsNumber
+    setPageDraft(null)
+    if (Number.isInteger(value)) onPage(Math.max(1, Math.min(pageCount, value)))
+  }
 
   return (
     <Card className="min-w-0 gap-0 overflow-hidden py-0">
@@ -94,7 +89,10 @@ export function Preview({
             <ChevronLeft className="rtl:rotate-180" aria-hidden="true" />
           </Button>
           <Input
+            id="sign-pdf-page-number"
             type="number"
+            inputMode="numeric"
+            dir="ltr"
             min={1}
             max={pageCount}
             aria-label={messages.page}
@@ -102,14 +100,9 @@ export function Preview({
             value={pageDraft ?? page}
             onFocus={(event) => event.currentTarget.select()}
             onChange={(event) => setPageDraft(event.currentTarget.value)}
-            onBlur={(event) => {
-              const value = event.currentTarget.valueAsNumber
-              if (Number.isInteger(value))
-                onPage(Math.max(1, Math.min(pageCount, value)))
-              setPageDraft(null)
-            }}
+            onBlur={(event) => commitPage(event.currentTarget)}
             onKeyDown={(event) => {
-              if (event.key === "Enter") event.currentTarget.blur()
+              if (event.key === "Enter") commitPage(event.currentTarget)
             }}
           />
           <span className="text-sm text-muted-foreground">
@@ -129,7 +122,7 @@ export function Preview({
           </Button>
         </div>
       </CardHeader>
-      <div className="grid min-h-56 place-items-center border-t bg-muted/55 p-3 sm:p-5">
+      <div className="grid min-h-56 grid-cols-1 place-items-center border-t bg-muted/55 p-3 sm:p-5">
         {rendered ? (
           <div
             dir="ltr"
@@ -177,50 +170,12 @@ export function Preview({
           </p>
         )}
       </div>
-      {selected && rendered && (
-        <div className="flex flex-wrap items-center gap-3 border-t px-4 py-3">
-          <label className="flex min-w-0 flex-1 basis-48 items-center gap-3 text-sm">
-            <span>{messages.size}</span>
-            <input
-              type="range"
-              min={5}
-              max={100}
-              value={Math.round((selected.box.width / maxWidth(aspect)) * 100)}
-              onChange={(event) =>
-                onChange(
-                  selected.id,
-                  sizeBox(
-                    selected.box.x,
-                    selected.box.y,
-                    event.currentTarget.valueAsNumber,
-                    aspect
-                  )
-                )
-              }
-              className="min-w-12 flex-1 accent-primary"
-            />
-          </label>
-          <Button
-            type="button"
-            variant="outline"
-            size="sm"
-            className="min-h-10"
-            onClick={() => onRemove(selected.id)}
-          >
-            <Trash2 data-icon="inline-start" aria-hidden="true" />
-            {messages.remove}
-          </Button>
-          <p className="basis-full text-xs text-muted-foreground">
-            {messages.moveHint}
-          </p>
-        </div>
-      )}
     </Card>
   )
 }
 
 function Mark({
-  mark: { image, box },
+  mark: { id, image, box },
   label,
   active,
   onSelect,
@@ -242,12 +197,13 @@ function Mark({
   } | null>(null)
   return (
     <button
+      id={`pdf-signature-placement-${id}`}
       type="button"
       aria-label={label}
       aria-pressed={active}
       className={cn(
         "absolute cursor-grab touch-none rounded-xs outline-2 -outline-offset-1 outline-transparent after:absolute after:-inset-2 hover:outline-blue-500 focus-visible:outline-blue-600 active:cursor-grabbing",
-        active && "z-10 outline-blue-500"
+        active && "outline-blue-500"
       )}
       style={{
         left: `${box.x * 100}%`,

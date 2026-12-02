@@ -236,14 +236,17 @@ test("draws, clears and moves a signature with a pointer", async () => {
 })
 
 test("ignores an older file finishing after its replacement", async () => {
-  const first = Promise.withResolvers<{ numPages: number }>()
+  let finishFirst!: (pdf: { numPages: number }) => void
+  const first = new Promise<{ numPages: number }>((resolve) => {
+    finishFirst = resolve
+  })
   const { container } = render(<SignPdf messages={messages} />)
-  mocks.open.mockReturnValueOnce(first.promise)
+  mocks.open.mockReturnValueOnce(first)
   pick(container, "first.pdf")
   await screen.findByText(messages.opening)
   pick(container, "latest.pdf")
   await screen.findByText("latest.pdf")
-  first.resolve({ numPages: 1 })
+  finishFirst({ numPages: 1 })
   await waitFor(() => expect(mocks.open.mock.calls[0]![1].aborted).toBe(true))
   expect(screen.queryByText("first.pdf")).toBeNull()
 })

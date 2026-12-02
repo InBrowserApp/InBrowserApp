@@ -24,6 +24,12 @@ import type { Messages, SignatureImage } from "./types"
 
 type Point = { x: number; y: number }
 
+const signatureMethods = [
+  { method: "draw", Icon: Pencil },
+  { method: "type", Icon: Text },
+  { method: "image", Icon: ImageUp },
+] as const
+
 function point(event: PointerEvent<HTMLCanvasElement>): Point {
   const canvas = event.currentTarget
   const bounds = canvas.getBoundingClientRect()
@@ -90,15 +96,10 @@ export function SignatureEditor({
   async function chooseImage(file: File) {
     setImageError(false)
     setReadingImage(true)
-    try {
-      const result = await uploadedSignature(file)
-      if (result) setImage(result)
-      else setImageError(true)
-    } catch {
-      setImageError(true)
-    } finally {
-      setReadingImage(false)
-    }
+    const result = await uploadedSignature(file).catch(() => null)
+    if (result) setImage(result)
+    setImageError(!result)
+    setReadingImage(false)
   }
 
   function place() {
@@ -111,7 +112,13 @@ export function SignatureEditor({
     if (signature) onPlace(signature)
   }
 
-  const ready = mode === "draw" ? drawn : mode === "type" ? name.trim() : image
+  const typedName = name.trim()
+  const ready =
+    mode === "draw"
+      ? drawn
+      : mode === "type"
+        ? typedName
+        : image && !readingImage
 
   return (
     <Card className="min-w-0 gap-4 py-4">
@@ -122,29 +129,23 @@ export function SignatureEditor({
         </CardTitle>
       </CardHeader>
       <CardContent className="flex flex-col gap-4 px-4">
-        <Tabs value={mode} onValueChange={setMode} className="gap-3">
-          <TabsList className="grid h-auto w-full grid-cols-3">
-            <TabsTrigger
-              className="h-auto min-h-10 flex-col px-1.5 py-1.5 whitespace-normal"
-              value="draw"
-            >
-              <Pencil className="size-4" aria-hidden="true" />
-              {messages.draw}
-            </TabsTrigger>
-            <TabsTrigger
-              className="h-auto min-h-10 flex-col px-1.5 py-1.5 whitespace-normal"
-              value="type"
-            >
-              <Text className="size-4" aria-hidden="true" />
-              {messages.type}
-            </TabsTrigger>
-            <TabsTrigger
-              className="h-auto min-h-10 flex-col px-1.5 py-1.5 whitespace-normal"
-              value="image"
-            >
-              <ImageUp className="size-4" aria-hidden="true" />
-              {messages.image}
-            </TabsTrigger>
+        <Tabs
+          dir={document.dir === "rtl" ? "rtl" : "ltr"}
+          value={mode}
+          onValueChange={setMode}
+          className="gap-3"
+        >
+          <TabsList className="grid w-full grid-cols-3 group-data-[orientation=horizontal]/tabs:h-auto">
+            {signatureMethods.map(({ method, Icon }) => (
+              <TabsTrigger
+                key={method}
+                className="h-auto min-h-11 flex-col px-1.5 py-1.5 whitespace-normal"
+                value={method}
+              >
+                <Icon className="size-4" aria-hidden="true" />
+                {messages[method]}
+              </TabsTrigger>
+            ))}
           </TabsList>
           <TabsContent
             forceMount
@@ -190,13 +191,13 @@ export function SignatureEditor({
               value={name}
               onChange={(event) => setName(event.currentTarget.value)}
             />
-            {name.trim() && (
+            {typedName && (
               <p
                 dir="auto"
                 className="grid min-h-16 place-items-center rounded-md border bg-white px-3 py-2 text-center text-xl break-all text-[#172033] italic"
                 style={{ fontFamily: "cursive" }}
               >
-                {name.trim()}
+                {typedName}
               </p>
             )}
           </TabsContent>
@@ -238,11 +239,7 @@ export function SignatureEditor({
             )}
           </TabsContent>
         </Tabs>
-        <Button
-          type="button"
-          disabled={!ready || !canPlace || readingImage}
-          onClick={place}
-        >
+        <Button type="button" disabled={!ready || !canPlace} onClick={place}>
           <Plus data-icon="inline-start" aria-hidden="true" />
           {messages.add}
         </Button>
