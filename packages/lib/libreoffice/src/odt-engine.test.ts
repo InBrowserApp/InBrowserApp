@@ -25,7 +25,8 @@ test("preloads eight threads only in the pinned ODT engine script", async () => 
     credentials: "omit",
     redirect: "error",
   })
-  expect(await makeUrl.mock.calls[0]![0].text()).toBe(
+  const blob = makeUrl.mock.calls[0]![0] as Blob
+  expect(await blob.text()).toBe(
     source.replace("var pthreadPoolSize=4;", "var pthreadPoolSize=8;")
   )
 })

@@ -10,6 +10,10 @@ const manifestNs = "urn:oasis:names:tc:opendocument:xmlns:manifest:1.0"
 const drawingNs = "urn:oasis:names:tc:opendocument:xmlns:drawing:1.0"
 const styleNs = "urn:oasis:names:tc:opendocument:xmlns:style:1.0"
 const xlinkNs = "http://www.w3.org/1999/xlink"
+const officeRelationships = new Set([
+  "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+  "http://purl.oclc.org/ooxml/officeDocument/relationships",
+])
 const relationshipsNs =
   "http://schemas.openxmlformats.org/package/2006/relationships"
 const contentTypesNs =
@@ -70,6 +74,7 @@ function inspectOdt(files: Record<string, Uint8Array>, names: Set<string>) {
     throw new Error("invalid")
   if (missingMember) throw new Error("unsupported")
 
+  const images = new Set<string>()
   function inspectImages(part: string) {
     readXml(files[part], (tag) => {
       const image =
@@ -77,19 +82,27 @@ function inspectOdt(files: Record<string, Uint8Array>, names: Set<string>) {
           ["image", "fill-image"].includes(tag.local)) ||
         (tag.uri === styleNs && tag.local === "background-image")
       const href = image && attribute(tag, "href", xlinkNs)
-      if (href && !names.has(resolvePart(href, part)))
-        throw new Error("unsupported")
+      if (href) images.add(resolvePart(href, part))
     })
   }
   inspectImages("content.xml")
   if (files["styles.xml"]) inspectImages("styles.xml")
+  return images
 }
 
-function inspectDocx(files: Record<string, Uint8Array>, names: Set<string>) {
+type ImageRelationship = { target: string | undefined; external: boolean }
+
+function inspectDocx(
+  bytes: Uint8Array,
+  files: Record<string, Uint8Array>,
+  names: Set<string>
+) {
   if (!files["_rels/.rels"]) throw new Error("invalid")
   let main = ""
+  const imageRelationships = new Map<string, Map<string, ImageRelationship>>()
   for (const [part, bytes] of Object.entries(files)) {
     if (!part.endsWith(".rels")) continue
+    const images = new Map<string, ImageRelationship>()
     const owner = part.replace(/(^|\/)_rels\/([^/]+)\.rels$/, "$1$2")
     readXml(bytes, (tag) => {
       if (tag.uri !== relationshipsNs || tag.local !== "Relationship") return
@@ -100,12 +113,10 @@ function inspectDocx(files: Record<string, Uint8Array>, names: Set<string>) {
         if (!target || external || main) throw new Error("invalid")
         main = resolvePart(target)
       }
-      if (
-        type.endsWith("/image") &&
-        (!target || external || !names.has(resolvePart(target, owner)))
-      )
-        throw new Error("unsupported")
+      const id = attribute(tag, "Id")
+      if (id && type.endsWith("/image")) images.set(id, { target, external })
     })
+    if (images.size && names.has(owner)) imageRelationships.set(owner, images)
   }
   if (!main || !names.has(main)) throw new Error("invalid")
 
@@ -127,6 +138,48 @@ function inspectDocx(files: Record<string, Uint8Array>, names: Set<string>) {
     }
   })
   if (!isDocument) throw new Error("invalid")
+
+  const owners = unzipSync(bytes, {
+    filter: ({ name }) => imageRelationships.has(name),
+  })
+  const images = new Set<string>()
+  for (const [owner, xml] of Object.entries(owners)) {
+    const relations = imageRelationships.get(owner)!
+    readXml(xml, (tag) => {
+      const attributes = Object.values(tag.attributes).filter(({ uri }) =>
+        officeRelationships.has(uri)
+      )
+      const embedded = attributes.some(({ local }) => local === "embed")
+      for (const { local, value } of attributes) {
+        // Word can save both an embedded copy and a link for the same image.
+        if (embedded && local === "link") continue
+        const image = relations.get(value)
+        if (!image) continue
+        if (!image.target || image.external) throw new Error("unsupported")
+        images.add(resolvePart(image.target, owner))
+      }
+    })
+  }
+  return images
+}
+
+const pngHeader = [137, 80, 78, 71, 13, 10, 26, 10]
+const jpegHeader = [255, 216, 255]
+
+function inspectPictures(bytes: Uint8Array, images: Set<string>) {
+  if (!images.size) return
+  const files = unzipSync(bytes, { filter: ({ name }) => images.has(name) })
+  for (const name of images) {
+    const picture = files[name]
+    if (!picture?.length) throw new Error("unsupported")
+    const signature = /\.png$/i.test(name)
+      ? pngHeader
+      : /\.jpe?g$/i.test(name)
+        ? jpegHeader
+        : undefined
+    if (signature && !signature.every((byte, index) => picture[index] === byte))
+      throw new Error("unsupported")
+  }
 }
 
 export function inspectWriterPackage(
@@ -145,13 +198,16 @@ export function inspectWriterPackage(
 
   const names = new Set<string>()
   const files = unzipSync(bytes, {
-    filter({ name, originalSize }) {
-      if (originalSize) names.add(name)
+    filter({ name }) {
+      names.add(name)
       return format === "odt"
         ? [manifest, "mimetype", "content.xml", "styles.xml"].includes(name)
         : name === "[Content_Types].xml" || name.endsWith(".rels")
     },
   })
-  if (format === "odt") inspectOdt(files, names)
-  else inspectDocx(files, names)
+  const images =
+    format === "odt"
+      ? inspectOdt(files, names)
+      : inspectDocx(bytes, files, names)
+  inspectPictures(bytes, images)
 }

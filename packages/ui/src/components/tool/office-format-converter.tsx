@@ -53,10 +53,10 @@ export function OfficeFormatConverter({
   const selectedFormat = formats.find(({ format }) =>
     lowerName.endsWith("." + format)
   )
-  const format = selectedFormat ?? formats[0]
+  const format =
+    selectedFormat ?? (formats.length === 1 ? formats[0] : undefined)
   const allowed = formats.map(({ format }) => "." + format)
-  const showAction = formats.length === 1 || Boolean(selectedFormat)
-  const outputName = format.output.toUpperCase()
+  const outputName = format?.output.toUpperCase() ?? ""
   const convertLabel = m.convert.replace("{format}", outputName)
   const downloadLabel = m.download.replace("{format}", outputName)
 
@@ -79,7 +79,7 @@ export function OfficeFormatConverter({
   }
 
   async function convert() {
-    if (!source || !showAction || job.current) return
+    if (!source || !format || job.current) return
     const controller = new AbortController()
     const { signal } = controller
     const update = (value: State) => {
@@ -111,11 +111,7 @@ export function OfficeFormatConverter({
   const busy = state?.kind === "working"
   const ready = state?.kind === "ready"
   const error =
-    state?.kind === "error"
-      ? m[state.code]
-      : source && !showAction
-        ? m.invalid
-        : ""
+    state?.kind === "error" ? m[state.code] : source && !format ? m.invalid : ""
 
   return (
     <div className="min-w-0 space-y-4">
@@ -132,42 +128,44 @@ export function OfficeFormatConverter({
         }}
         onFile={choose}
       />
-      <div className="flex flex-wrap gap-2 [&_a]:min-h-11 [&_a]:max-w-full [&_a]:whitespace-normal">
-        {ready ? (
-          <DocumentDownload
-            file={state.file}
-            filename={`${basename || "document"}.${format.output}`}
-            label={downloadLabel}
-            focusOnReady
-          />
-        ) : showAction ? (
-          <Button
-            ref={action}
-            type="button"
-            className="min-h-11 aria-disabled:opacity-50"
-            disabled={!source}
-            aria-disabled={busy || undefined}
-            onClick={() => void convert()}
-          >
-            {busy ? (
-              <Spinner aria-hidden="true" />
-            ) : (
-              <FilePenLine data-icon="inline-start" aria-hidden="true" />
-            )}
-            {convertLabel}
-          </Button>
-        ) : null}
-        {busy && (
-          <Button
-            type="button"
-            variant="outline"
-            className="min-h-11"
-            onClick={cancel}
-          >
-            {m.cancel}
-          </Button>
-        )}
-      </div>
+      {format && (
+        <div className="flex flex-wrap gap-2 [&_a]:min-h-11 [&_a]:max-w-full [&_a]:whitespace-normal">
+          {ready ? (
+            <DocumentDownload
+              file={state.file}
+              filename={`${basename || "document"}.${format.output}`}
+              label={downloadLabel}
+              focusOnReady
+            />
+          ) : (
+            <Button
+              ref={action}
+              type="button"
+              className="min-h-11 aria-disabled:opacity-50"
+              disabled={!source}
+              aria-disabled={busy || undefined}
+              onClick={() => void convert()}
+            >
+              {busy ? (
+                <Spinner aria-hidden="true" />
+              ) : (
+                <FilePenLine data-icon="inline-start" aria-hidden="true" />
+              )}
+              {convertLabel}
+            </Button>
+          )}
+          {busy && (
+            <Button
+              type="button"
+              variant="outline"
+              className="min-h-11"
+              onClick={cancel}
+            >
+              {m.cancel}
+            </Button>
+          )}
+        </div>
+      )}
       <p
         role="status"
         className={
