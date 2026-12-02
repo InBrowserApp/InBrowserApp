@@ -2918,6 +2918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sheet-music-editor",
   },
   {
+    category: "video",
+    name: "샷 리스트 편집기",
+    slug: "shot-list-editor",
+  },
+  {
     category: "pdf",
     name: "PDF에 서명",
     slug: "sign-pdf",

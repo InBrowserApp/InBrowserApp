@@ -590,6 +590,7 @@
     "@tool/shapefile-reprojector": "workspace:*",
     "@tool/shapefile-viewer": "workspace:*",
     "@tool/sheet-music-editor": "workspace:*",
+    "@tool/shot-list-editor": "workspace:*",
     "@tool/sign-pdf": "workspace:*",
     "@tool/significant-figures-calculator": "workspace:*",
     "@tool/siphash-128-2-4-hash-text-or-file": "workspace:*",

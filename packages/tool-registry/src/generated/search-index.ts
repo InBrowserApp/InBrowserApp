@@ -74784,6 +74784,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "shot-list-editor",
+    category: "video",
+    icon: "file-check",
+    tags: [
+      "shot list",
+      "shot list template",
+      "shooting checklist",
+      "film production",
+      "video planning",
+      "csv",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر قائمة اللقطات",
+        description:
+          "خطّط للقطات الكاميرا لفيلم أو فيديو. نظّم المشاهد وأحجام اللقطات وأوصافها، وتتبّع ما صوّرته، واستورد قائمة اللقطات أو صدّرها بصيغة CSV.",
+      },
+      de: {
+        name: "Shotlist-Editor",
+        description:
+          "Plane, welche Einstellungen du für einen Film oder ein Video drehen willst. Ordne Szenen, Einstellungsgrößen und Beschreibungen, markiere gedrehte Einstellungen und importiere oder exportiere deine Shotlist als CSV.",
+      },
+      en: {
+        name: "Shot List Editor",
+        description:
+          "Plan camera shots for a film or video. Organize scenes, shot sizes, and descriptions, track what you have filmed, and import or export a CSV shot list.",
+      },
+      es: {
+        name: "Editor de listas de planos",
+        description:
+          "Planifica los planos de un rodaje. Organiza escenas, tamaños de plano y descripciones, lleva un registro de lo grabado e importa o exporta tu lista en CSV.",
+      },
+      fr: {
+        name: "Éditeur de liste de plans",
+        description:
+          "Préparez les plans d’un film ou d’une vidéo. Organisez scènes, valeurs de plan et descriptions, suivez les plans tournés et importez ou exportez la liste en CSV.",
+      },
+      he: {
+        name: "עורך רשימת שוטים",
+        description:
+          "תכננו שוטים לסרט או לווידאו. סדרו סצנות, גדלי שוט ותיאורים, עקבו אחר מה שכבר צולם וייבאו או ייצאו רשימת שוטים בפורמט CSV.",
+      },
+      hi: {
+        name: "शॉट लिस्ट एडिटर",
+        description:
+          "फ़िल्म या वीडियो के लिए कैमरा शॉट की योजना बनाएँ। सीन, शॉट साइज़ और विवरण व्यवस्थित करें, शूट हो चुके शॉट का हिसाब रखें और शॉट लिस्ट CSV में इंपोर्ट या एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Editor Daftar Bidikan",
+        description:
+          "Rencanakan bidikan kamera untuk film atau video. Susun adegan, ukuran bidikan, dan deskripsi, pantau bidikan yang sudah direkam, serta impor atau ekspor daftar bidikan dalam format CSV.",
+      },
+      it: {
+        name: "Editor di liste di inquadrature",
+        description:
+          "Pianifica le inquadrature di un film o video. Organizza scene, campi e piani, aggiungi descrizioni, segna ciò che hai girato e importa o esporta la lista in CSV.",
+      },
+      ja: {
+        name: "ショットリストエディター",
+        description:
+          "映画や動画で撮るカットを計画。シーン番号、ショットサイズ、内容を整理し、撮影の進捗を記録できます。CSVの読み込みと書き出しにも対応。",
+      },
+      ko: {
+        name: "샷 리스트 편집기",
+        description:
+          "영화나 영상에 필요한 샷을 계획하세요. 장면과 샷 크기, 설명을 정리하고 촬영한 샷을 표시할 수 있습니다. 샷 리스트는 CSV로 가져오거나 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Senarai Syot",
+        description:
+          "Rancang syot kamera untuk filem atau video. Susun adegan, saiz syot dan penerangan, jejak syot yang sudah dirakam, serta import atau eksport senarai syot dalam format CSV.",
+      },
+      nl: {
+        name: "Opnamelijsteditor",
+        description:
+          "Plan shots voor film of video. Orden scènes, shotgroottes en beschrijvingen, houd bij wat je hebt gefilmd en importeer of exporteer de opnamelijst als CSV.",
+      },
+      no: {
+        name: "Rediger skuddliste",
+        description:
+          "Planlegg kamerabilder til film eller video. Organiser scener, utsnitt og beskrivelser, hold styr på hva du har filmet, og importer eller eksporter skuddlisten som CSV.",
+      },
+      pl: {
+        name: "Edytor listy ujęć",
+        description:
+          "Zaplanuj ujęcia do filmu lub wideo. Uporządkuj sceny, wielkości planów i opisy, oznacz nakręcone ujęcia oraz importuj i eksportuj listę w formacie CSV.",
+      },
+      pt: {
+        name: "Editor de lista de planos",
+        description:
+          "Planeje os planos de um filme ou vídeo. Organize cenas, tipos de plano e descrições, acompanhe o que já foi filmado e importe ou exporte a lista em CSV.",
+      },
+      ru: {
+        name: "Редактор шот-листа",
+        description:
+          "Спланируйте кадры для фильма или видео. Укажите сцены, крупность и описания, отмечайте снятые кадры и импортируйте или экспортируйте шот-лист в CSV.",
+      },
+      sv: {
+        name: "Redigerare för bildlistor",
+        description:
+          "Planera vilka bilder som ska filmas. Ordna scener, bildutsnitt och beskrivningar, följ upp vilka bilder som är filmade och importera eller exportera bildlistan som CSV.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขรายการช็อต",
+        description:
+          "วางแผนช็อตสำหรับภาพยนตร์หรือวิดีโอ จัดฉาก ขนาดภาพ และคำอธิบาย ติดตามว่าถ่ายช็อตไหนแล้ว และนำเข้าหรือส่งออกรายการช็อตเป็น CSV",
+      },
+      tr: {
+        name: "Çekim Listesi Düzenleyicisi",
+        description:
+          "Film veya video için çekimleri planlayın. Sahneleri, çekim ölçeklerini ve açıklamaları düzenleyin, çekilenleri takip edin ve çekim listesini CSV olarak içe veya dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa danh sách cảnh quay",
+        description:
+          "Lên kế hoạch các cảnh quay cho phim hoặc video. Sắp xếp cảnh, cỡ cảnh và mô tả, theo dõi những cảnh đã quay, rồi nhập hoặc xuất danh sách dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "镜头清单编辑器",
+        description:
+          "规划电影或视频要拍摄的镜头，整理场次、景别和镜头描述，跟踪拍摄进度，支持导入和导出 CSV 镜头清单。",
+      },
+      "zh-TW": {
+        name: "鏡頭清單編輯器",
+        description:
+          "規劃電影或影片要拍攝的鏡頭，整理場次、景別與鏡頭描述，追蹤拍攝進度，並匯入或匯出 CSV 鏡頭清單。",
+      },
+    },
+  },
+  {
     slug: "sign-pdf",
     category: "pdf",
     icon: "signature",

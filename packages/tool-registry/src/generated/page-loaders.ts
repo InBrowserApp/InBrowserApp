@@ -739,6 +739,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "shapefile-reprojector": () => import("@tool/shapefile-reprojector/page"),
   "shapefile-viewer": () => import("@tool/shapefile-viewer/page"),
   "sheet-music-editor": () => import("@tool/sheet-music-editor/page"),
+  "shot-list-editor": () => import("@tool/shot-list-editor/page"),
   "sign-pdf": () => import("@tool/sign-pdf/page"),
   "significant-figures-calculator": () =>
     import("@tool/significant-figures-calculator/page"),
