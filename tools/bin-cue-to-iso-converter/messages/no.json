@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Velg filer",
+  "dropFiles": "Slipp filene her",
+  "replaceFiles": "Åpne en annen avbildning",
+  "addFiles": "Legg til filer",
+  "working": "Leser filen …",
+  "convert": "Konverter til ISO",
+  "converting": "Konverterer …",
+  "saveIso": "Last ned ISO",
+  "audioOmitted": "ISO-filen inneholder datasporet. Behold den opprinnelige avbildningen hvis du trenger de andre sporene.",
+  "unsupportedFile": "Velg en fil i et av formatene som er oppført.",
+  "missingBin": "Legg til datafilene som er angitt i CUE-filen:",
+  "ambiguousInput": "Velg én diskavbildning om gangen.",
+  "unsupportedFilesystem": "En standard ISO krever et dataspor med 2048 byte brukerdata per sektor.",
+  "invalidImage": "Filen kunne ikke leses som en diskavbildning. Prøv en annen avbildning eller legg til den tilhørende filen.",
+  "operationFailed": "Handlingen kunne ikke fullføres. Prøv igjen.",
+  "cancel": "Avbryt",
+  "written": "Filen er lagret."
+}

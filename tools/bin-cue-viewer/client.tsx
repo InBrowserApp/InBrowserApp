@@ -1,42 +1,22 @@
-import { DiscError, MissingCueFiles, openCueImage } from "@workspace/disc-image"
+import {
+  DiscError,
+  MissingCueFiles,
+  MultipleCueImages,
+  openCueImage,
+  isCueFile,
+  listCueFilenames,
+  resumeCueSelection,
+  selectCueFiles,
+} from "@workspace/disc-image"
 import { DiscImageViewer } from "@workspace/ui/components/tool/disc-image-viewer"
 
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
 
-class MultipleImages extends Error {}
-
-function isCue(file: File) {
-  return /\.cue$/i.test(file.name)
-}
-
 async function loadFiles(files: File[]) {
-  const descriptors = files.filter(isCue)
-  if (descriptors.length > 1 || (!descriptors.length && files.length > 1)) {
-    throw new MultipleImages()
-  }
-  const [cue] = descriptors
-  return openCueImage(
-    files.filter((file) => file !== cue),
-    cue
-  )
-}
-
-function resumeSelection(current: File[], incoming: File[]) {
-  if (!current.some(isCue)) {
-    return incoming.length === 1 && incoming.some(isCue)
-      ? [...current, ...incoming]
-      : incoming
-  }
-  if (incoming.some(isCue)) return incoming
-  const files = new Map(
-    [...current, ...incoming].map((file) => [
-      file.name.normalize("NFC").toLowerCase(),
-      file,
-    ])
-  )
-  return [...files.values()]
+  const { bins, cue } = selectCueFiles(files)
+  return openCueImage(bins, cue)
 }
 
 export default function Client({
@@ -52,18 +32,16 @@ export default function Client({
       lang={lang}
       accept=".bin,.cue"
       loadFiles={loadFiles}
-      resumeSelection={resumeSelection}
+      resumeSelection={resumeCueSelection}
       errorMessage={(error, selection) => {
         if (error instanceof MissingCueFiles) {
-          const names = new Intl.ListFormat(lang, { style: "short" }).format(
-            error.filenames.map((name) => `\u2068${name}\u2069`)
-          )
+          const names = listCueFilenames(error.filenames, lang)
           return { message: `${messages.missingBin} ${names}`, addFiles: true }
         }
-        if (error instanceof MultipleImages)
+        if (error instanceof MultipleCueImages)
           return { message: messages.ambiguousInput }
         if (error instanceof DiscError) {
-          const addFiles = selection?.length === 1 && !isCue(selection[0]!)
+          const addFiles = selection?.length === 1 && !isCueFile(selection[0]!)
           return {
             message:
               !addFiles && error.code === "unsupportedFilesystem"

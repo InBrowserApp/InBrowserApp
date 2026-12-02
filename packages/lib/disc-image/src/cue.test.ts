@@ -3,7 +3,8 @@ import { join } from "node:path"
 import { gunzipSync } from "node:zlib"
 import { expect, test } from "vitest"
 
-import { openCueImage } from "./cue"
+import { openCueImage, prepareCueIso } from "./cue"
+import { resumeCueSelection, selectCueFiles } from "./cue-selection"
 import type { DiscFile, DiscVolume } from "./source"
 
 async function isoBytes() {
@@ -130,4 +131,156 @@ FILE "two/disc.bin" BINARY
   await expect(openCueImage([data], collision)).rejects.toMatchObject({
     code: "invalidImage",
   })
+})
+
+test("converts a standalone BIN to an identically sized and named ISO", async () => {
+  const data = await isoBytes()
+  const image = new File([data], "Backup.BIN")
+  const result = await prepareCueIso([image])
+  expect(result).toMatchObject({
+    name: "Backup.iso",
+    size: data.length,
+    hasOtherTracks: false,
+  })
+  expect(
+    new Uint8Array(await new Response(result.stream()).arrayBuffer())
+  ).toEqual(data)
+})
+
+test("converts only the CUE data track between audio and pregap bytes", async () => {
+  const data = await isoBytes()
+  const frames = 3 + data.length / 2048
+  const bin = new File(
+    [new Uint8Array(2 * 2352 + 2048), data, new Uint8Array(2352)],
+    "Mixed.bin"
+  )
+  const cue = new File(
+    [
+      `FILE "Mixed.bin" BINARY
+  TRACK 01 AUDIO
+    INDEX 01 00:00:00
+  TRACK 02 MODE1/2048
+    INDEX 00 00:00:02
+    INDEX 01 00:00:03
+  TRACK 03 AUDIO
+    INDEX 01 00:00:${String(frames).padStart(2, "0")}
+`,
+    ],
+    "Mixed Media.cue"
+  )
+  const result = await prepareCueIso([bin], cue)
+  expect(result).toMatchObject({
+    name: "Mixed Media.iso",
+    hasOtherTracks: true,
+  })
+  expect(
+    new Uint8Array(await new Response(result.stream()).arrayBuffer())
+  ).toEqual(data)
+})
+
+test("reports audio-only CUE media and missing data BINs", async () => {
+  const audio = new File(
+    ['FILE "audio.bin" BINARY\nTRACK 01 AUDIO\nINDEX 01 00:00:00'],
+    "Music.cue"
+  )
+  await expect(prepareCueIso([], audio)).rejects.toMatchObject({
+    code: "unsupportedFilesystem",
+  })
+  const missing = new File(
+    ['FILE "data.bin" BINARY\nTRACK 01 MODE1/2048\nINDEX 01 00:00:00'],
+    "Data.cue"
+  )
+  await expect(prepareCueIso([], missing)).rejects.toMatchObject({
+    filenames: ["data.bin"],
+  })
+})
+
+function rawMode2(data: Uint8Array) {
+  const sectors = data.length / 2048
+  const raw = new Uint8Array(sectors * 2352)
+  for (let sector = 0; sector < sectors; sector++) {
+    const offset = sector * 2352
+    raw.fill(255, offset + 1, offset + 11)
+    raw[offset + 15] = 2
+    raw.set(data.subarray(sector * 2048, (sector + 1) * 2048), offset + 24)
+  }
+  return raw
+}
+
+test("converts raw Mode 2 Form 1 BIN sectors to identical ISO bytes", async () => {
+  const data = await isoBytes()
+  const raw = rawMode2(data)
+  const result = await prepareCueIso([new File([raw], "Raw XA.bin")])
+  expect(
+    new Uint8Array(await new Response(result.stream()).arrayBuffer())
+  ).toEqual(data)
+})
+
+test("uses the first CUE session's explicit lead-out and leaves out the gap", async () => {
+  const data = await isoBytes()
+  const frames = data.length / 2048
+  const bin = new File(
+    [data, new Uint8Array(4096).fill(137), data],
+    "Session.bin"
+  )
+  const cue = new File(
+    [
+      `FILE "Session.bin" BINARY
+  TRACK 01 MODE1/2048
+    INDEX 01 00:00:00
+  REM LEAD-OUT 00:00:${String(frames).padStart(2, "0")} (*)
+  REM SESSION 02
+  TRACK 02 MODE1/2048
+    INDEX 01 00:00:${String(frames + 2).padStart(2, "0")}
+`,
+    ],
+    "Session.cue"
+  )
+  const output = await prepareCueIso([bin], cue)
+  expect(output.size).toBe(data.length)
+  expect(
+    new Uint8Array(await new Response(output.stream()).arrayBuffer())
+  ).toEqual(data)
+})
+
+test("keeps simultaneous BIN collisions visible when completing a CUE selection", async () => {
+  const cue = new File(
+    ['FILE "disc.bin" BINARY\nTRACK 01 MODE1/2048\nINDEX 01 00:00:00'],
+    "disc.cue"
+  )
+  const bins = [
+    new File([await isoBytes()], "disc.bin"),
+    new File([await isoBytes()], "DISC.BIN"),
+  ]
+  const selected = selectCueFiles(resumeCueSelection([cue], bins))
+  await expect(
+    prepareCueIso(selected.bins, selected.cue)
+  ).rejects.toMatchObject({ code: "invalidImage" })
+})
+
+test("picks the next compatible track when a readable raw track contains Form 2", async () => {
+  const first = rawMode2(await isoBytes())
+  first[18] = 0x20
+  first[22] = 0x20
+  const second = await isoBytes()
+  second[0] = 42
+  const cue = new File(
+    [
+      `FILE "Raw.bin" BINARY
+  TRACK 01 MODE2/2352
+    INDEX 01 00:00:00
+FILE "Cooked.bin" BINARY
+  TRACK 02 MODE1/2048
+    INDEX 01 00:00:00
+`,
+    ],
+    "Mixed Data.cue"
+  )
+  const output = await prepareCueIso(
+    [new File([first], "Raw.bin"), new File([second], "Cooked.bin")],
+    cue
+  )
+  expect(
+    new Uint8Array(await new Response(output.stream()).arrayBuffer())
+  ).toEqual(second)
 })

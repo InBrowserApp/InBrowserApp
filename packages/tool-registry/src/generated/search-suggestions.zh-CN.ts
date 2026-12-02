@@ -334,6 +334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "BIN/CUE 转 ISO 转换器",
+    slug: "bin-cue-to-iso-converter",
+  },
+  {
+    category: "developer",
     name: "BIN 和 CUE 查看器",
     slug: "bin-cue-viewer",
   },

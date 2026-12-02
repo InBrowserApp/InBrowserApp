@@ -1,0 +1,4 @@
+{
+  "name": "BIN/CUE→ISO変換ツール",
+  "description": "BIN/CUEディスクイメージをオンラインでISOに変換します。CUEシートとBINファイルの組み合わせや、単体のデータBINを変換できます。"
+}

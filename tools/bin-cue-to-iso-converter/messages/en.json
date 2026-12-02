@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Choose files",
+  "dropFiles": "Drop files here",
+  "replaceFiles": "Open another image",
+  "addFiles": "Add files",
+  "working": "Reading file…",
+  "convert": "Convert to ISO",
+  "converting": "Converting…",
+  "saveIso": "Download ISO",
+  "audioOmitted": "The ISO will contain the data track. Keep the source image for its other tracks.",
+  "unsupportedFile": "Choose a file in one of the listed formats.",
+  "missingBin": "Add the data files named in the CUE sheet:",
+  "ambiguousInput": "Choose one disc image at a time.",
+  "unsupportedFilesystem": "A standard ISO needs a data track with 2,048 bytes of user data per sector.",
+  "invalidImage": "This file could not be read as a disc image. Try another image or add its companion file.",
+  "operationFailed": "The operation could not finish. Try again.",
+  "cancel": "Cancel",
+  "written": "File saved."
+}

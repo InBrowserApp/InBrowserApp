@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Pilih fail",
+  "dropFiles": "Lepaskan fail di sini",
+  "replaceFiles": "Buka imej cakera lain",
+  "addFiles": "Tambah fail",
+  "working": "Membaca fail…",
+  "convert": "Tukar kepada ISO",
+  "converting": "Sedang menukar…",
+  "saveIso": "Muat turun ISO",
+  "audioOmitted": "Fail ISO akan mengandungi runut data. Simpan imej cakera asal untuk runut yang lain.",
+  "unsupportedFile": "Pilih fail dalam salah satu format yang disenaraikan.",
+  "missingBin": "Tambahkan fail data yang dinyatakan dalam fail CUE:",
+  "ambiguousInput": "Pilih satu imej cakera pada satu masa.",
+  "unsupportedFilesystem": "ISO standard memerlukan trek dengan 2,048 bait data pengguna bagi setiap sektor.",
+  "invalidImage": "Fail ini tidak dapat dibaca sebagai imej cakera. Cuba imej lain atau tambahkan fail yang sepadan.",
+  "operationFailed": "Operasi tidak dapat diselesaikan. Cuba lagi.",
+  "cancel": "Batal",
+  "written": "Fail disimpan."
+}

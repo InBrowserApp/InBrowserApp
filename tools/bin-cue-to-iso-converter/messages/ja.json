@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "ファイルを選択",
+  "dropFiles": "ここにファイルをドロップ",
+  "replaceFiles": "別のイメージを開く",
+  "addFiles": "ファイルを追加",
+  "working": "読み込み中…",
+  "convert": "ISOに変換",
+  "converting": "変換中…",
+  "saveIso": "ISOをダウンロード",
+  "audioOmitted": "ISOにはデータトラックが含まれます。ほかのトラックが必要な場合は元のイメージを残してください。",
+  "unsupportedFile": "一覧にある形式のファイルを選択してください。",
+  "missingBin": "CUEシートに記載されたデータファイルを追加してください：",
+  "ambiguousInput": "ディスクイメージは一度に1つ選択してください。",
+  "unsupportedFilesystem": "標準の ISO には、1 セクターあたり 2,048 バイトのユーザーデータを持つデータトラックが必要です。",
+  "invalidImage": "ディスクイメージとして読み込めませんでした。別のイメージを開くか、対応するファイルを追加してください。",
+  "operationFailed": "処理を完了できませんでした。もう一度お試しください。",
+  "cancel": "キャンセル",
+  "written": "ファイルを保存しました。"
+}

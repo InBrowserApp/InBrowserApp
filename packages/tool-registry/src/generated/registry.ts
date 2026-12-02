@@ -8747,6 +8747,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["compound-interest-calculator"],
   },
   {
+    slug: "bin-cue-to-iso-converter",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: ["bin", "cue", "iso", "cdrwin", "disc image", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل BIN/CUE إلى ISO",
+        description:
+          "حوّل صور أقراص BIN/CUE إلى ISO عبر الإنترنت. اختر ملف CUE وملفات BIN المرافقة، أو افتح ملف BIN يحتوي على صورة قرص بيانات بمفرده.",
+      },
+      de: {
+        name: "BIN/CUE-zu-ISO-Konverter",
+        description:
+          "Konvertiere BIN/CUE-Datenträgerabbilder online in ISO. Wähle die CUE-Datei und die zugehörigen BIN-Dateien aus oder öffne ein einzelnes BIN-Abbild mit Daten.",
+      },
+      en: {
+        name: "BIN/CUE to ISO Converter",
+        description:
+          "Convert BIN/CUE disc images to ISO online. Select the CUE sheet and its BIN files, or open a standalone BIN data image.",
+      },
+      es: {
+        name: "Conversor de BIN/CUE a ISO",
+        description:
+          "Convierte imágenes de disco BIN/CUE a ISO en línea. Selecciona la hoja CUE y los archivos BIN asociados o abre una imagen BIN de datos independiente.",
+      },
+      fr: {
+        name: "Convertisseur BIN/CUE en ISO",
+        description:
+          "Convertissez des images disque BIN/CUE en ISO en ligne. Sélectionnez le fichier CUE et les fichiers BIN associés ou ouvrez une image de données BIN autonome.",
+      },
+      he: {
+        name: "ממיר BIN/CUE ל־ISO",
+        description:
+          "המירו דימויי דיסק BIN/CUE ל־ISO באינטרנט. בחרו את קובץ ה־CUE ואת קובצי ה־BIN הנלווים, או פתחו דימוי נתונים BIN עצמאי.",
+      },
+      hi: {
+        name: "BIN/CUE से ISO कन्वर्टर",
+        description:
+          "BIN/CUE डिस्क इमेज को ऑनलाइन ISO में बदलें। CUE फ़ाइल और उसकी BIN फ़ाइलें चुनें या अलग से मौजूद BIN डेटा इमेज खोलें।",
+      },
+      id: {
+        name: "Konverter BIN/CUE ke ISO",
+        description:
+          "Konversi citra cakram BIN/CUE ke ISO secara online. Pilih berkas CUE beserta berkas BIN pasangannya, atau buka citra data BIN tunggal.",
+      },
+      it: {
+        name: "Convertitore da BIN/CUE a ISO",
+        description:
+          "Converti immagini disco BIN/CUE in ISO online. Seleziona il file CUE e i relativi file BIN oppure apri un’immagine dati BIN autonoma.",
+      },
+      ja: {
+        name: "BIN/CUE→ISO変換ツール",
+        description:
+          "BIN/CUEディスクイメージをオンラインでISOに変換します。CUEシートとBINファイルの組み合わせや、単体のデータBINを変換できます。",
+      },
+      ko: {
+        name: "BIN/CUE에서 ISO로 변환",
+        description:
+          "BIN/CUE 디스크 이미지를 온라인에서 ISO로 변환하세요. CUE 시트와 그에 해당하는 BIN 파일을 함께 선택하거나 데이터 BIN 파일만 열 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar BIN/CUE ke ISO",
+        description:
+          "Tukar imej cakera BIN/CUE kepada ISO dalam talian. Pilih fail CUE dan fail BIN yang sepadan atau buka imej data BIN yang berdiri sendiri.",
+      },
+      nl: {
+        name: "BIN/CUE-naar-ISO-converter",
+        description:
+          "Converteer BIN/CUE-schijfkopieën online naar ISO. Selecteer het CUE-bestand en de bijbehorende BIN-bestanden of open een los BIN-bestand met gegevens.",
+      },
+      no: {
+        name: "BIN/CUE til ISO-konverterer",
+        description:
+          "Konverter BIN/CUE-diskavbildninger til ISO på nett. Velg CUE-filen og de tilhørende BIN-filene, eller åpne en enkelt BIN-fil med data.",
+      },
+      pl: {
+        name: "Konwerter BIN/CUE na ISO",
+        description:
+          "Konwertuj obrazy płyt BIN/CUE na ISO online. Wybierz plik CUE wraz z odpowiadającymi mu plikami BIN albo otwórz sam plik BIN zawierający dane.",
+      },
+      pt: {
+        name: "Conversor de BIN/CUE para ISO",
+        description:
+          "Converta imagens de disco BIN/CUE em ISO online. Escolha o arquivo CUE e os arquivos BIN associados ou abra uma imagem BIN de dados independente.",
+      },
+      ru: {
+        name: "Конвертер BIN/CUE в ISO",
+        description:
+          "Конвертируйте образы дисков BIN/CUE в ISO онлайн. Выберите файл CUE вместе с файлами BIN или откройте отдельный файл BIN с данными.",
+      },
+      sv: {
+        name: "BIN/CUE till ISO-konverterare",
+        description:
+          "Konvertera BIN/CUE-skivavbilder till ISO online. Välj CUE-filen och de tillhörande BIN-filerna eller öppna en BIN-fil med data separat.",
+      },
+      th: {
+        name: "เครื่องมือแปลง BIN/CUE เป็น ISO",
+        description:
+          "แปลงอิมเมจดิสก์ BIN/CUE เป็น ISO ออนไลน์ เลือกไฟล์ CUE พร้อมไฟล์ BIN ที่ตรงกัน หรือเปิดไฟล์ BIN ที่มีข้อมูลเพียงไฟล์เดียว",
+      },
+      tr: {
+        name: "BIN/CUE'dan ISO'ya Dönüştürücü",
+        description:
+          "BIN/CUE disk kalıplarını çevrimiçi ISO'ya dönüştürün. CUE dosyasını ve eşlik eden BIN dosyalarını seçin veya tek başına bir BIN veri kalıbı açın.",
+      },
+      vi: {
+        name: "Trình chuyển BIN/CUE sang ISO",
+        description:
+          "Chuyển ảnh đĩa BIN/CUE sang ISO trực tuyến. Chọn tệp CUE cùng các tệp BIN tương ứng hoặc mở tệp ảnh đĩa BIN dữ liệu riêng lẻ.",
+      },
+      "zh-CN": {
+        name: "BIN/CUE 转 ISO 转换器",
+        description:
+          "在线将 BIN/CUE 光盘镜像转换为 ISO。选择 CUE 文件及其 BIN 文件，或打开单独的 BIN 数据镜像。",
+      },
+      "zh-TW": {
+        name: "BIN/CUE 轉 ISO 轉換器",
+        description:
+          "線上將 BIN/CUE 光碟映像檔轉換為 ISO。選擇 CUE 檔案及其 BIN 檔案，或開啟單獨的 BIN 資料映像檔。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: ["bin-cue-viewer", "iso-viewer", "mdf-to-iso-converter"],
+  },
+  {
     slug: "bin-cue-viewer",
     category: "developer",
     icon: "disc",
@@ -93547,6 +93672,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["financial-calculators"],
     relatedTools: ["compound-interest-calculator"],
+  },
+  "bin-cue-to-iso-converter": {
+    slug: "bin-cue-to-iso-converter",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: ["bin", "cue", "iso", "cdrwin", "disc image", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل BIN/CUE إلى ISO",
+        description:
+          "حوّل صور أقراص BIN/CUE إلى ISO عبر الإنترنت. اختر ملف CUE وملفات BIN المرافقة، أو افتح ملف BIN يحتوي على صورة قرص بيانات بمفرده.",
+      },
+      de: {
+        name: "BIN/CUE-zu-ISO-Konverter",
+        description:
+          "Konvertiere BIN/CUE-Datenträgerabbilder online in ISO. Wähle die CUE-Datei und die zugehörigen BIN-Dateien aus oder öffne ein einzelnes BIN-Abbild mit Daten.",
+      },
+      en: {
+        name: "BIN/CUE to ISO Converter",
+        description:
+          "Convert BIN/CUE disc images to ISO online. Select the CUE sheet and its BIN files, or open a standalone BIN data image.",
+      },
+      es: {
+        name: "Conversor de BIN/CUE a ISO",
+        description:
+          "Convierte imágenes de disco BIN/CUE a ISO en línea. Selecciona la hoja CUE y los archivos BIN asociados o abre una imagen BIN de datos independiente.",
+      },
+      fr: {
+        name: "Convertisseur BIN/CUE en ISO",
+        description:
+          "Convertissez des images disque BIN/CUE en ISO en ligne. Sélectionnez le fichier CUE et les fichiers BIN associés ou ouvrez une image de données BIN autonome.",
+      },
+      he: {
+        name: "ממיר BIN/CUE ל־ISO",
+        description:
+          "המירו דימויי דיסק BIN/CUE ל־ISO באינטרנט. בחרו את קובץ ה־CUE ואת קובצי ה־BIN הנלווים, או פתחו דימוי נתונים BIN עצמאי.",
+      },
+      hi: {
+        name: "BIN/CUE से ISO कन्वर्टर",
+        description:
+          "BIN/CUE डिस्क इमेज को ऑनलाइन ISO में बदलें। CUE फ़ाइल और उसकी BIN फ़ाइलें चुनें या अलग से मौजूद BIN डेटा इमेज खोलें।",
+      },
+      id: {
+        name: "Konverter BIN/CUE ke ISO",
+        description:
+          "Konversi citra cakram BIN/CUE ke ISO secara online. Pilih berkas CUE beserta berkas BIN pasangannya, atau buka citra data BIN tunggal.",
+      },
+      it: {
+        name: "Convertitore da BIN/CUE a ISO",
+        description:
+          "Converti immagini disco BIN/CUE in ISO online. Seleziona il file CUE e i relativi file BIN oppure apri un’immagine dati BIN autonoma.",
+      },
+      ja: {
+        name: "BIN/CUE→ISO変換ツール",
+        description:
+          "BIN/CUEディスクイメージをオンラインでISOに変換します。CUEシートとBINファイルの組み合わせや、単体のデータBINを変換できます。",
+      },
+      ko: {
+        name: "BIN/CUE에서 ISO로 변환",
+        description:
+          "BIN/CUE 디스크 이미지를 온라인에서 ISO로 변환하세요. CUE 시트와 그에 해당하는 BIN 파일을 함께 선택하거나 데이터 BIN 파일만 열 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar BIN/CUE ke ISO",
+        description:
+          "Tukar imej cakera BIN/CUE kepada ISO dalam talian. Pilih fail CUE dan fail BIN yang sepadan atau buka imej data BIN yang berdiri sendiri.",
+      },
+      nl: {
+        name: "BIN/CUE-naar-ISO-converter",
+        description:
+          "Converteer BIN/CUE-schijfkopieën online naar ISO. Selecteer het CUE-bestand en de bijbehorende BIN-bestanden of open een los BIN-bestand met gegevens.",
+      },
+      no: {
+        name: "BIN/CUE til ISO-konverterer",
+        description:
+          "Konverter BIN/CUE-diskavbildninger til ISO på nett. Velg CUE-filen og de tilhørende BIN-filene, eller åpne en enkelt BIN-fil med data.",
+      },
+      pl: {
+        name: "Konwerter BIN/CUE na ISO",
+        description:
+          "Konwertuj obrazy płyt BIN/CUE na ISO online. Wybierz plik CUE wraz z odpowiadającymi mu plikami BIN albo otwórz sam plik BIN zawierający dane.",
+      },
+      pt: {
+        name: "Conversor de BIN/CUE para ISO",
+        description:
+          "Converta imagens de disco BIN/CUE em ISO online. Escolha o arquivo CUE e os arquivos BIN associados ou abra uma imagem BIN de dados independente.",
+      },
+      ru: {
+        name: "Конвертер BIN/CUE в ISO",
+        description:
+          "Конвертируйте образы дисков BIN/CUE в ISO онлайн. Выберите файл CUE вместе с файлами BIN или откройте отдельный файл BIN с данными.",
+      },
+      sv: {
+        name: "BIN/CUE till ISO-konverterare",
+        description:
+          "Konvertera BIN/CUE-skivavbilder till ISO online. Välj CUE-filen och de tillhörande BIN-filerna eller öppna en BIN-fil med data separat.",
+      },
+      th: {
+        name: "เครื่องมือแปลง BIN/CUE เป็น ISO",
+        description:
+          "แปลงอิมเมจดิสก์ BIN/CUE เป็น ISO ออนไลน์ เลือกไฟล์ CUE พร้อมไฟล์ BIN ที่ตรงกัน หรือเปิดไฟล์ BIN ที่มีข้อมูลเพียงไฟล์เดียว",
+      },
+      tr: {
+        name: "BIN/CUE'dan ISO'ya Dönüştürücü",
+        description:
+          "BIN/CUE disk kalıplarını çevrimiçi ISO'ya dönüştürün. CUE dosyasını ve eşlik eden BIN dosyalarını seçin veya tek başına bir BIN veri kalıbı açın.",
+      },
+      vi: {
+        name: "Trình chuyển BIN/CUE sang ISO",
+        description:
+          "Chuyển ảnh đĩa BIN/CUE sang ISO trực tuyến. Chọn tệp CUE cùng các tệp BIN tương ứng hoặc mở tệp ảnh đĩa BIN dữ liệu riêng lẻ.",
+      },
+      "zh-CN": {
+        name: "BIN/CUE 转 ISO 转换器",
+        description:
+          "在线将 BIN/CUE 光盘镜像转换为 ISO。选择 CUE 文件及其 BIN 文件，或打开单独的 BIN 数据镜像。",
+      },
+      "zh-TW": {
+        name: "BIN/CUE 轉 ISO 轉換器",
+        description:
+          "線上將 BIN/CUE 光碟映像檔轉換為 ISO。選擇 CUE 檔案及其 BIN 檔案，或開啟單獨的 BIN 資料映像檔。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: ["bin-cue-viewer", "iso-viewer", "mdf-to-iso-converter"],
   },
   "bin-cue-viewer": {
     slug: "bin-cue-viewer",

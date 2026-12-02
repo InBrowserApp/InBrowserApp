@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "選擇檔案",
+  "dropFiles": "將檔案拖放至此",
+  "replaceFiles": "開啟其他映像檔",
+  "addFiles": "加入檔案",
+  "working": "正在讀取檔案…",
+  "convert": "轉換為 ISO",
+  "converting": "正在轉換…",
+  "saveIso": "下載 ISO",
+  "audioOmitted": "ISO 將包含資料軌。如需其他音軌，請保留來源映像檔。",
+  "unsupportedFile": "請選擇所列格式的檔案。",
+  "missingBin": "請加入 CUE 檔案中指定的資料檔案：",
+  "ambiguousInput": "請一次選擇一個光碟映像檔。",
+  "unsupportedFilesystem": "標準 ISO 需要一條每個磁區含有 2,048 位元組使用者資料的資料軌。",
+  "invalidImage": "無法將此檔案讀取為光碟映像檔。請嘗試其他映像檔或加入配套檔案。",
+  "operationFailed": "操作未能完成，請重試。",
+  "cancel": "取消",
+  "written": "檔案已儲存。"
+}

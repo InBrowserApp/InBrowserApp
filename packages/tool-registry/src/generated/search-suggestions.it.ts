@@ -334,6 +334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Convertitore da BIN/CUE a ISO",
+    slug: "bin-cue-to-iso-converter",
+  },
+  {
+    category: "developer",
     name: "Visualizzatore di immagini BIN e CUE",
     slug: "bin-cue-viewer",
   },

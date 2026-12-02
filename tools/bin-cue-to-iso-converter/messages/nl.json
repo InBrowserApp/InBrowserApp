@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Bestanden kiezen",
+  "dropFiles": "Sleep bestanden hierheen",
+  "replaceFiles": "Andere schijfkopie openen",
+  "addFiles": "Bestanden toevoegen",
+  "working": "Bestand lezen…",
+  "convert": "Converteren naar ISO",
+  "converting": "Converteren…",
+  "saveIso": "ISO downloaden",
+  "audioOmitted": "De ISO bevat het gegevensspoor. Bewaar de oorspronkelijke schijfkopie voor de overige sporen.",
+  "unsupportedFile": "Kies een bestand in een van de vermelde formaten.",
+  "missingBin": "Voeg de gegevensbestanden toe die in het CUE-bestand staan:",
+  "ambiguousInput": "Kies één schijfkopie tegelijk.",
+  "unsupportedFilesystem": "Een standaard ISO vereist een dataspoor met 2.048 bytes aan gebruikersgegevens per sector.",
+  "invalidImage": "Dit bestand kan niet als schijfkopie worden gelezen. Probeer een andere schijfkopie of voeg het bijbehorende bestand toe.",
+  "operationFailed": "De bewerking kon niet worden voltooid. Probeer het opnieuw.",
+  "cancel": "Annuleren",
+  "written": "Bestand opgeslagen."
+}
