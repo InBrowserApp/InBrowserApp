@@ -1,0 +1,21 @@
+{
+  "play": "टोन बजाएँ",
+  "stop": "रोकें",
+  "fundamental": "मूल फ़्रीक्वेंसी",
+  "presets": "वेवफ़ॉर्म प्रीसेट",
+  "sine": "साइन",
+  "square": "स्क्वेयर",
+  "triangle": "त्रिकोणीय",
+  "sawtooth": "सॉ-टूथ",
+  "waveform": "वेवफ़ॉर्म",
+  "oneCycle": "एक चक्र",
+  "spectrum": "हार्मोनिक स्पेक्ट्रम",
+  "spectrumCaption": "हर हार्मोनिक के लिए चुना गया आयाम",
+  "harmonics": "हार्मोनिक",
+  "amplitude": "आयाम",
+  "phase": "फ़ेज़",
+  "harmonic": "हार्मोनिक {number}",
+  "harmonicAmplitude": "हार्मोनिक {number} का आयाम",
+  "harmonicPhase": "हार्मोनिक {number} का फ़ेज़",
+  "audioError": "टोन बज नहीं सकी। फिर से कोशिश करने के लिए «टोन बजाएँ» दबाएँ।"
+}

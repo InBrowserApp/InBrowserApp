@@ -1128,6 +1128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
+    category: "audio",
+    name: "푸리에 파형 합성기",
+    slug: "fourier-waveform-synthesizer",
+  },
+  {
     category: "misc",
     name: "분수 계산기",
     slug: "fraction-calculator",

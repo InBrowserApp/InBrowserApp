@@ -20702,6 +20702,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fourier-waveform-synthesizer",
+    language: "ar",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "de",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "en",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "es",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "fr",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "he",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "hi",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "id",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "it",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "ja",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "ko",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "ms",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "nl",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "no",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "pl",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "pt",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "ru",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "sv",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "th",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "tr",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "vi",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "fourier-waveform-synthesizer",
+    language: "zh-TW",
+  },
+  {
     slug: "fraction-calculator",
     language: "ar",
   },

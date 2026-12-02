@@ -1,0 +1,21 @@
+{
+  "play": "Play tone",
+  "stop": "Stop",
+  "fundamental": "Fundamental frequency",
+  "presets": "Waveform presets",
+  "sine": "Sine",
+  "square": "Square",
+  "triangle": "Triangle",
+  "sawtooth": "Sawtooth",
+  "waveform": "Waveform",
+  "oneCycle": "One cycle",
+  "spectrum": "Harmonic spectrum",
+  "spectrumCaption": "Input amplitude by harmonic number",
+  "harmonics": "Harmonics",
+  "amplitude": "Amplitude",
+  "phase": "Phase",
+  "harmonic": "Harmonic {number}",
+  "harmonicAmplitude": "Amplitude of harmonic {number}",
+  "harmonicPhase": "Phase of harmonic {number}",
+  "audioError": "Couldn't play the tone. Select Play tone to try again."
+}

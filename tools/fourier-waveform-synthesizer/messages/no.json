@@ -1,0 +1,21 @@
+{
+  "play": "Spill tone",
+  "stop": "Stopp",
+  "fundamental": "Grunnfrekvens",
+  "presets": "Forhåndsinnstilte bølgeformer",
+  "sine": "Sinus",
+  "square": "Firkant",
+  "triangle": "Trekant",
+  "sawtooth": "Sagtann",
+  "waveform": "Bølgeform",
+  "oneCycle": "Én periode",
+  "spectrum": "Harmonisk spekter",
+  "spectrumCaption": "Innstilt amplitude per deltone",
+  "harmonics": "Harmoniske deltoner",
+  "amplitude": "Amplitude",
+  "phase": "Fase",
+  "harmonic": "Harmonisk deltone {number}",
+  "harmonicAmplitude": "Amplitude for deltone {number}",
+  "harmonicPhase": "Fase for deltone {number}",
+  "audioError": "Kunne ikke spille av tonen. Velg Spill tone for å prøve igjen."
+}

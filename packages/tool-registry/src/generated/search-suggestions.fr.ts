@@ -1128,6 +1128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
+    category: "audio",
+    name: "Synthétiseur de formes d’onde de Fourier",
+    slug: "fourier-waveform-synthesizer",
+  },
+  {
     category: "misc",
     name: "Calculatrice de fractions",
     slug: "fraction-calculator",

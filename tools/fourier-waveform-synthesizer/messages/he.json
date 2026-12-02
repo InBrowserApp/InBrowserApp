@@ -1,0 +1,21 @@
+{
+  "play": "ניגון הצליל",
+  "stop": "עצירה",
+  "fundamental": "תדר יסודי",
+  "presets": "צורות גל מוכנות",
+  "sine": "סינוס",
+  "square": "מרובע",
+  "triangle": "משולש",
+  "sawtooth": "שן מסור",
+  "waveform": "צורת הגל",
+  "oneCycle": "מחזור אחד",
+  "spectrum": "ספקטרום הרמוניות",
+  "spectrumCaption": "המשרעת שנקבעה לכל הרמוניה",
+  "harmonics": "הרמוניות",
+  "amplitude": "משרעת",
+  "phase": "מופע",
+  "harmonic": "הרמוניה {number}",
+  "harmonicAmplitude": "משרעת הרמוניה {number}",
+  "harmonicPhase": "מופע הרמוניה {number}",
+  "audioError": "לא ניתן להשמיע את הצליל. לחצו שוב על ״ניגון הצליל״."
+}

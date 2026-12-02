@@ -1,0 +1,4 @@
+{
+  "name": "Sintetizador de formas de onda de Fourier",
+  "description": "Crea y escucha una forma de onda mediante síntesis de Fourier. Ajusta la amplitud y la fase de ocho armónicos y observa en directo la forma de onda y el espectro."
+}

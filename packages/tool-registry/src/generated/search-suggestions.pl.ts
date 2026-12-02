@@ -1128,6 +1128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
+    category: "audio",
+    name: "Synteza przebiegów metodą Fouriera",
+    slug: "fourier-waveform-synthesizer",
+  },
+  {
     category: "misc",
     name: "Kalkulator ułamków",
     slug: "fraction-calculator",

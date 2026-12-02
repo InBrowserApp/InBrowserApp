@@ -1,0 +1,21 @@
+{
+  "play": "Tocar som",
+  "stop": "Parar",
+  "fundamental": "Frequência fundamental",
+  "presets": "Formas de onda predefinidas",
+  "sine": "Senoidal",
+  "square": "Quadrada",
+  "triangle": "Triangular",
+  "sawtooth": "Dente de serra",
+  "waveform": "Forma de onda",
+  "oneCycle": "Um ciclo",
+  "spectrum": "Espectro harmônico",
+  "spectrumCaption": "Amplitude ajustada para cada harmônico",
+  "harmonics": "Harmônicos",
+  "amplitude": "Amplitude",
+  "phase": "Fase",
+  "harmonic": "Harmônico {number}",
+  "harmonicAmplitude": "Amplitude do harmônico {number}",
+  "harmonicPhase": "Fase do harmônico {number}",
+  "audioError": "Não foi possível tocar o som. Selecione Tocar som para tentar de novo."
+}

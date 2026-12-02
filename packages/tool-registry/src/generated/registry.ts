@@ -29568,6 +29568,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["font-subset-generator", "local-font-book"],
   },
   {
+    slug: "fourier-waveform-synthesizer",
+    category: "audio",
+    icon: "activity",
+    tags: [
+      "fourier series",
+      "waveform synthesizer",
+      "harmonic spectrum",
+      "additive synthesis",
+      "oscillator",
+    ],
+    locales: {
+      ar: {
+        name: "مُركِّب الموجات بفورييه",
+        description:
+          "كوّن موجة مسموعة بتركيب فورييه. اضبط سعة ثمانية توافقيات وطور كلّ منها، وشاهد شكل الموجة وطيف الترددات يتغيّران فورًا.",
+      },
+      de: {
+        name: "Fourier-Wellenform-Synthesizer",
+        description:
+          "Erzeuge eine Wellenform per Fourier-Synthese und höre sie an. Stelle Amplitude und Phase von acht Harmonischen ein und verfolge Wellenform und Frequenzspektrum direkt.",
+      },
+      en: {
+        name: "Fourier Waveform Synthesizer",
+        description:
+          "Build and hear a waveform with Fourier synthesis. Adjust the amplitude and phase of eight harmonics, and see the waveform and frequency spectrum update live.",
+      },
+      es: {
+        name: "Sintetizador de formas de onda de Fourier",
+        description:
+          "Crea y escucha una forma de onda mediante síntesis de Fourier. Ajusta la amplitud y la fase de ocho armónicos y observa en directo la forma de onda y el espectro.",
+      },
+      fr: {
+        name: "Synthétiseur de formes d’onde de Fourier",
+        description:
+          "Créez et écoutez une forme d’onde par synthèse de Fourier. Réglez l’amplitude et la phase de huit harmoniques et observez la forme d’onde et le spectre en temps réel.",
+      },
+      he: {
+        name: "מסנתז צורות גל בשיטת פורייה",
+        description:
+          "צרו צורת גל בסינתזת פורייה והאזינו לה. כוונו את המשרעת והמופע של שמונה הרמוניות וצפו בשינויים מיידיים בצורת הגל ובספקטרום התדרים.",
+      },
+      hi: {
+        name: "फ़ूरिए वेवफ़ॉर्म सिंथेसाइज़र",
+        description:
+          "फ़ूरिए सिंथेसिस से वेवफ़ॉर्म बनाएँ और सुनें। आठ हार्मोनिक के आयाम और फ़ेज़ बदलें और वेवफ़ॉर्म व फ़्रीक्वेंसी स्पेक्ट्रम में बदलाव तुरंत देखें।",
+      },
+      id: {
+        name: "Sintesis Bentuk Gelombang Fourier",
+        description:
+          "Buat dan dengarkan bentuk gelombang dengan sintesis Fourier. Atur amplitudo dan fase delapan harmonik sambil melihat bentuk gelombang dan spektrum frekuensi langsung berubah.",
+      },
+      it: {
+        name: "Sintetizzatore di forme d’onda di Fourier",
+        description:
+          "Crea e ascolta una forma d’onda con la sintesi di Fourier. Regola l’ampiezza e la fase di otto armoniche e osserva la forma d’onda e lo spettro in tempo reale.",
+      },
+      ja: {
+        name: "フーリエ波形合成器",
+        description:
+          "フーリエ合成で波形を作り、音を聴けます。8つの高調波の振幅と位相を調整すると、波形と周波数スペクトルがリアルタイムで変化します。",
+      },
+      ko: {
+        name: "푸리에 파형 합성기",
+        description:
+          "푸리에 합성으로 파형을 만들고 들어보세요. 고조파 8개의 진폭과 위상을 조정하면 파형과 주파수 스펙트럼이 실시간으로 바뀝니다.",
+      },
+      ms: {
+        name: "Pensintesis Bentuk Gelombang Fourier",
+        description:
+          "Bina dan dengar bentuk gelombang dengan sintesis Fourier. Laraskan amplitud dan fasa bagi lapan harmonik sambil melihat perubahan bentuk gelombang dan spektrum frekuensi.",
+      },
+      nl: {
+        name: "Golfvormen maken met Fouriersynthese",
+        description:
+          "Maak een golfvorm met Fouriersynthese en luister naar het resultaat. Stel de amplitude en fase van acht harmonischen in en zie hoe de golfvorm en het frequentiespectrum meteen veranderen.",
+      },
+      no: {
+        name: "Fourier-syntese av bølgeformer",
+        description:
+          "Lag en bølgeform med Fourier-syntese og lytt til resultatet. Juster amplituden og fasen til åtte harmoniske deltoner og se hvordan bølgeformen og frekvensspekteret endres med én gang.",
+      },
+      pl: {
+        name: "Synteza przebiegów metodą Fouriera",
+        description:
+          "Zbuduj przebieg metodą syntezy Fouriera i posłuchaj rezultatu. Zmieniaj amplitudę i fazę ośmiu składowych harmonicznych i obserwuj na żywo przebieg oraz widmo częstotliwości.",
+      },
+      pt: {
+        name: "Sintetizador de formas de onda de Fourier",
+        description:
+          "Crie e ouça uma forma de onda com síntese de Fourier. Ajuste a amplitude e a fase de oito harmônicos e acompanhe a forma de onda e o espectro em tempo real.",
+      },
+      ru: {
+        name: "Синтез звуковых волн по Фурье",
+        description:
+          "Соберите сигнал методом синтеза Фурье и послушайте, как он звучит. Настраивайте амплитуду и фазу восьми гармоник и наблюдайте, как меняются форма волны и частотный спектр.",
+      },
+      sv: {
+        name: "Fouriersyntes av vågformer",
+        description:
+          "Bygg och lyssna på en vågform med Fouriersyntes. Ändra amplitud och fas för åtta harmoniska deltoner och se hur vågformen och frekvensspektrumet ändras direkt.",
+      },
+      th: {
+        name: "เครื่องสังเคราะห์รูปคลื่นด้วยฟูเรียร์",
+        description:
+          "สร้างและฟังเสียงด้วยการสังเคราะห์รูปคลื่นแบบฟูเรียร์ ปรับแอมพลิจูดและเฟสของฮาร์มอนิกแปดลำดับ แล้วดูรูปคลื่นและสเปกตรัมความถี่อัปเดตทันที",
+      },
+      tr: {
+        name: "Fourier Dalga Biçimi Sentezleyici",
+        description:
+          "Fourier senteziyle bir dalga oluşturup dinleyin. Sekiz harmoniğin genliğini ve fazını ayarlayın, dalga biçimiyle frekans spektrumundaki değişiklikleri anında görün.",
+      },
+      vi: {
+        name: "Tổng hợp dạng sóng Fourier",
+        description:
+          "Tạo dạng sóng và nghe âm thanh bằng phép tổng hợp Fourier. Chỉnh biên độ và pha của tám họa âm, đồng thời xem dạng sóng và phổ tần số cập nhật ngay.",
+      },
+      "zh-CN": {
+        name: "傅里叶波形合成器",
+        description:
+          "用傅里叶合成构建并试听波形。调整八个谐波的振幅和相位，实时查看波形与频谱的变化。",
+      },
+      "zh-TW": {
+        name: "傅立葉波形合成器",
+        description:
+          "用傅立葉合成建立並試聽波形。調整八個諧波的振幅和相位，即時查看波形與頻譜的變化。",
+      },
+    },
+    relatedTools: [
+      "audio-spectrum-analyzer",
+      "audio-test-signal-generator",
+      "audio-pitch-analyzer",
+    ],
+  },
+  {
     slug: "fraction-calculator",
     category: "misc",
     icon: "calculator",
@@ -121123,6 +121257,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["web-fonts"],
     relatedTools: ["font-subset-generator", "local-font-book"],
+  },
+  "fourier-waveform-synthesizer": {
+    slug: "fourier-waveform-synthesizer",
+    category: "audio",
+    icon: "activity",
+    tags: [
+      "fourier series",
+      "waveform synthesizer",
+      "harmonic spectrum",
+      "additive synthesis",
+      "oscillator",
+    ],
+    locales: {
+      ar: {
+        name: "مُركِّب الموجات بفورييه",
+        description:
+          "كوّن موجة مسموعة بتركيب فورييه. اضبط سعة ثمانية توافقيات وطور كلّ منها، وشاهد شكل الموجة وطيف الترددات يتغيّران فورًا.",
+      },
+      de: {
+        name: "Fourier-Wellenform-Synthesizer",
+        description:
+          "Erzeuge eine Wellenform per Fourier-Synthese und höre sie an. Stelle Amplitude und Phase von acht Harmonischen ein und verfolge Wellenform und Frequenzspektrum direkt.",
+      },
+      en: {
+        name: "Fourier Waveform Synthesizer",
+        description:
+          "Build and hear a waveform with Fourier synthesis. Adjust the amplitude and phase of eight harmonics, and see the waveform and frequency spectrum update live.",
+      },
+      es: {
+        name: "Sintetizador de formas de onda de Fourier",
+        description:
+          "Crea y escucha una forma de onda mediante síntesis de Fourier. Ajusta la amplitud y la fase de ocho armónicos y observa en directo la forma de onda y el espectro.",
+      },
+      fr: {
+        name: "Synthétiseur de formes d’onde de Fourier",
+        description:
+          "Créez et écoutez une forme d’onde par synthèse de Fourier. Réglez l’amplitude et la phase de huit harmoniques et observez la forme d’onde et le spectre en temps réel.",
+      },
+      he: {
+        name: "מסנתז צורות גל בשיטת פורייה",
+        description:
+          "צרו צורת גל בסינתזת פורייה והאזינו לה. כוונו את המשרעת והמופע של שמונה הרמוניות וצפו בשינויים מיידיים בצורת הגל ובספקטרום התדרים.",
+      },
+      hi: {
+        name: "फ़ूरिए वेवफ़ॉर्म सिंथेसाइज़र",
+        description:
+          "फ़ूरिए सिंथेसिस से वेवफ़ॉर्म बनाएँ और सुनें। आठ हार्मोनिक के आयाम और फ़ेज़ बदलें और वेवफ़ॉर्म व फ़्रीक्वेंसी स्पेक्ट्रम में बदलाव तुरंत देखें।",
+      },
+      id: {
+        name: "Sintesis Bentuk Gelombang Fourier",
+        description:
+          "Buat dan dengarkan bentuk gelombang dengan sintesis Fourier. Atur amplitudo dan fase delapan harmonik sambil melihat bentuk gelombang dan spektrum frekuensi langsung berubah.",
+      },
+      it: {
+        name: "Sintetizzatore di forme d’onda di Fourier",
+        description:
+          "Crea e ascolta una forma d’onda con la sintesi di Fourier. Regola l’ampiezza e la fase di otto armoniche e osserva la forma d’onda e lo spettro in tempo reale.",
+      },
+      ja: {
+        name: "フーリエ波形合成器",
+        description:
+          "フーリエ合成で波形を作り、音を聴けます。8つの高調波の振幅と位相を調整すると、波形と周波数スペクトルがリアルタイムで変化します。",
+      },
+      ko: {
+        name: "푸리에 파형 합성기",
+        description:
+          "푸리에 합성으로 파형을 만들고 들어보세요. 고조파 8개의 진폭과 위상을 조정하면 파형과 주파수 스펙트럼이 실시간으로 바뀝니다.",
+      },
+      ms: {
+        name: "Pensintesis Bentuk Gelombang Fourier",
+        description:
+          "Bina dan dengar bentuk gelombang dengan sintesis Fourier. Laraskan amplitud dan fasa bagi lapan harmonik sambil melihat perubahan bentuk gelombang dan spektrum frekuensi.",
+      },
+      nl: {
+        name: "Golfvormen maken met Fouriersynthese",
+        description:
+          "Maak een golfvorm met Fouriersynthese en luister naar het resultaat. Stel de amplitude en fase van acht harmonischen in en zie hoe de golfvorm en het frequentiespectrum meteen veranderen.",
+      },
+      no: {
+        name: "Fourier-syntese av bølgeformer",
+        description:
+          "Lag en bølgeform med Fourier-syntese og lytt til resultatet. Juster amplituden og fasen til åtte harmoniske deltoner og se hvordan bølgeformen og frekvensspekteret endres med én gang.",
+      },
+      pl: {
+        name: "Synteza przebiegów metodą Fouriera",
+        description:
+          "Zbuduj przebieg metodą syntezy Fouriera i posłuchaj rezultatu. Zmieniaj amplitudę i fazę ośmiu składowych harmonicznych i obserwuj na żywo przebieg oraz widmo częstotliwości.",
+      },
+      pt: {
+        name: "Sintetizador de formas de onda de Fourier",
+        description:
+          "Crie e ouça uma forma de onda com síntese de Fourier. Ajuste a amplitude e a fase de oito harmônicos e acompanhe a forma de onda e o espectro em tempo real.",
+      },
+      ru: {
+        name: "Синтез звуковых волн по Фурье",
+        description:
+          "Соберите сигнал методом синтеза Фурье и послушайте, как он звучит. Настраивайте амплитуду и фазу восьми гармоник и наблюдайте, как меняются форма волны и частотный спектр.",
+      },
+      sv: {
+        name: "Fouriersyntes av vågformer",
+        description:
+          "Bygg och lyssna på en vågform med Fouriersyntes. Ändra amplitud och fas för åtta harmoniska deltoner och se hur vågformen och frekvensspektrumet ändras direkt.",
+      },
+      th: {
+        name: "เครื่องสังเคราะห์รูปคลื่นด้วยฟูเรียร์",
+        description:
+          "สร้างและฟังเสียงด้วยการสังเคราะห์รูปคลื่นแบบฟูเรียร์ ปรับแอมพลิจูดและเฟสของฮาร์มอนิกแปดลำดับ แล้วดูรูปคลื่นและสเปกตรัมความถี่อัปเดตทันที",
+      },
+      tr: {
+        name: "Fourier Dalga Biçimi Sentezleyici",
+        description:
+          "Fourier senteziyle bir dalga oluşturup dinleyin. Sekiz harmoniğin genliğini ve fazını ayarlayın, dalga biçimiyle frekans spektrumundaki değişiklikleri anında görün.",
+      },
+      vi: {
+        name: "Tổng hợp dạng sóng Fourier",
+        description:
+          "Tạo dạng sóng và nghe âm thanh bằng phép tổng hợp Fourier. Chỉnh biên độ và pha của tám họa âm, đồng thời xem dạng sóng và phổ tần số cập nhật ngay.",
+      },
+      "zh-CN": {
+        name: "傅里叶波形合成器",
+        description:
+          "用傅里叶合成构建并试听波形。调整八个谐波的振幅和相位，实时查看波形与频谱的变化。",
+      },
+      "zh-TW": {
+        name: "傅立葉波形合成器",
+        description:
+          "用傅立葉合成建立並試聽波形。調整八個諧波的振幅和相位，即時查看波形與頻譜的變化。",
+      },
+    },
+    relatedTools: [
+      "audio-spectrum-analyzer",
+      "audio-test-signal-generator",
+      "audio-pitch-analyzer",
+    ],
   },
   "fraction-calculator": {
     slug: "fraction-calculator",

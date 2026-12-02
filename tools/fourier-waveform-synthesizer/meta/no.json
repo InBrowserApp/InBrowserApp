@@ -1,0 +1,4 @@
+{
+  "name": "Fourier-syntese av bølgeformer",
+  "description": "Lag en bølgeform med Fourier-syntese og lytt til resultatet. Juster amplituden og fasen til åtte harmoniske deltoner og se hvordan bølgeformen og frekvensspekteret endres med én gang."
+}

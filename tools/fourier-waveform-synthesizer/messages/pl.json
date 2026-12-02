@@ -1,0 +1,21 @@
+{
+  "play": "Odtwórz ton",
+  "stop": "Zatrzymaj",
+  "fundamental": "Częstotliwość podstawowa",
+  "presets": "Gotowe przebiegi",
+  "sine": "Sinusoidalny",
+  "square": "Prostokątny",
+  "triangle": "Trójkątny",
+  "sawtooth": "Piłokształtny",
+  "waveform": "Przebieg",
+  "oneCycle": "Jeden okres",
+  "spectrum": "Widmo harmonicznych",
+  "spectrumCaption": "Ustawiona amplituda każdej harmonicznej",
+  "harmonics": "Składowe harmoniczne",
+  "amplitude": "Amplituda",
+  "phase": "Faza",
+  "harmonic": "Harmoniczna {number}",
+  "harmonicAmplitude": "Amplituda harmonicznej {number}",
+  "harmonicPhase": "Faza harmonicznej {number}",
+  "audioError": "Nie udało się odtworzyć tonu. Wybierz Odtwórz ton, aby spróbować ponownie."
+}

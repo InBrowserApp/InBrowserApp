@@ -1128,6 +1128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
+    category: "audio",
+    name: "מסנתז צורות גל בשיטת פורייה",
+    slug: "fourier-waveform-synthesizer",
+  },
+  {
     category: "misc",
     name: "מחשבון שברים",
     slug: "fraction-calculator",

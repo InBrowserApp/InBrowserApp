@@ -1128,6 +1128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
+    category: "audio",
+    name: "Tổng hợp dạng sóng Fourier",
+    slug: "fourier-waveform-synthesizer",
+  },
+  {
     category: "misc",
     name: "Máy tính phân số",
     slug: "fraction-calculator",

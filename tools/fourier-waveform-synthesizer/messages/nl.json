@@ -1,0 +1,21 @@
+{
+  "play": "Toon afspelen",
+  "stop": "Stoppen",
+  "fundamental": "Grondfrequentie",
+  "presets": "Vooraf ingestelde golfvormen",
+  "sine": "Sinus",
+  "square": "Blok",
+  "triangle": "Driehoek",
+  "sawtooth": "Zaagtand",
+  "waveform": "Golfvorm",
+  "oneCycle": "Eén periode",
+  "spectrum": "Harmonisch spectrum",
+  "spectrumCaption": "Ingestelde amplitude per harmonische",
+  "harmonics": "Harmonischen",
+  "amplitude": "Amplitude",
+  "phase": "Fase",
+  "harmonic": "Harmonische {number}",
+  "harmonicAmplitude": "Amplitude van harmonische {number}",
+  "harmonicPhase": "Fase van harmonische {number}",
+  "audioError": "De toon kon niet worden afgespeeld. Kies Toon afspelen om het opnieuw te proberen."
+}
