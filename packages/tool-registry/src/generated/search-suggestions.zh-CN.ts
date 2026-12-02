@@ -693,6 +693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "misc",
+    name: "立方晶胞查看器",
+    slug: "crystal-unit-cell-viewer",
+  },
+  {
     category: "network",
     name: "CSR 生成器",
     slug: "csr-generator",

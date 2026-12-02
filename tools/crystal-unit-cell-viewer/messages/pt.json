@@ -1,0 +1,40 @@
+{
+  "structure": "Estrutura cristalina",
+  "structures": {
+    "simple": "Cúbica simples (CS)",
+    "body": "Cúbica de corpo centrado (CCC)",
+    "face": "Cúbica de faces centradas (CFC)",
+    "diamond": "Estrutura cúbica do diamante",
+    "salt": "Cloreto de sódio (sal-gema)"
+  },
+  "singleCell": "Uma célula",
+  "repeatCells": "Repetir 2 × 2 × 2",
+  "cellEdges": "Arestas da célula",
+  "neighbors": "Linhas entre vizinhos mais próximos",
+  "rotateLeft": "Girar para a esquerda",
+  "rotateRight": "Girar para a direita",
+  "rotateUp": "Inclinar para cima",
+  "rotateDown": "Inclinar para baixo",
+  "zoom": "Zoom",
+  "reset": "Restaurar vista",
+  "viewport": "Modelo giratório da célula unitária do cristal",
+  "hint": "Arraste o modelo para girá-lo ou use os botões de seta.",
+  "count": "Partículas por célula",
+  "coordination": "Número de coordenação",
+  "sites": {
+    "corner": "Sítio no vértice",
+    "face": "Centro da face",
+    "inner": "Sítio no interior",
+    "sodium": "Íon sódio",
+    "chloride": "Íon cloreto"
+  },
+  "article": {
+    "rotateTitle": "Explore estruturas cristalinas cúbicas em 3D",
+    "rotateBody": "Escolha uma estrutura e arraste o modelo ou use os botões de seta para examiná-lo. Ative as linhas entre vizinhos mais próximos para ver quais sítios ficam mais próximos uns dos outros no bloco exibido. O centro de cada esfera marca a posição da partícula. O tamanho das esferas é ilustrativo.",
+    "sharingTitle": "Conte os átomos compartilhados entre células unitárias",
+    "sharingBody": "Em uma célula cúbica, um átomo no vértice contribui com um oitavo, um na aresta com um quarto, um no centro da face com metade e um no interior conta por inteiro. O total é de um átomo na célula cúbica simples, dois na célula cúbica de corpo centrado e quatro na célula cúbica de faces centradas. Selecione Repetir 2 × 2 × 2 para ver como células vizinhas compartilham os mesmos sítios.",
+    "examplesTitle": "Compare o diamante e o cloreto de sódio",
+    "examplesBody": "O diamante tem oito átomos de carbono por célula cúbica convencional. Cada carbono tem quatro vizinhos mais próximos em um arranjo tetraédrico. O cloreto de sódio tem quatro íons sódio e quatro íons cloreto por célula cúbica convencional. Cada íon tem seis vizinhos mais próximos de carga oposta, e alguns estão em células vizinhas.",
+    "sources": "Referências"
+  }
+}

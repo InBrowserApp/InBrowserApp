@@ -1,0 +1,40 @@
+{
+  "structure": "Kristalstructuur",
+  "structures": {
+    "simple": "Eenvoudig kubisch (SC)",
+    "body": "Kubisch ruimtelijk gecentreerd (BCC)",
+    "face": "Kubisch vlakgecentreerd (FCC)",
+    "diamond": "Kubische diamantstructuur",
+    "salt": "Natriumchloride (steenzout)"
+  },
+  "singleCell": "Eén cel",
+  "repeatCells": "2 × 2 × 2 cellen",
+  "cellEdges": "Celranden",
+  "neighbors": "Lijnen naar naaste buren",
+  "rotateLeft": "Naar links draaien",
+  "rotateRight": "Naar rechts draaien",
+  "rotateUp": "Omhoog kantelen",
+  "rotateDown": "Omlaag kantelen",
+  "zoom": "Zoom",
+  "reset": "Beginweergave herstellen",
+  "viewport": "Draaibaar model van de eenheidscel",
+  "hint": "Sleep het model om het te draaien of gebruik de pijlknoppen.",
+  "count": "Deeltjes per cel",
+  "coordination": "Coördinatiegetal",
+  "sites": {
+    "corner": "Hoekpunt",
+    "face": "Vlakmiddelpunt",
+    "inner": "Positie binnen de cel",
+    "sodium": "Natriumion",
+    "chloride": "Chloride-ion"
+  },
+  "article": {
+    "rotateTitle": "Verken kubische kristalstructuren in 3D",
+    "rotateBody": "Kies een structuur en sleep het model of gebruik de pijlknoppen om het van verschillende kanten te bekijken. Schakel Lijnen naar naaste buren in om te zien welke posities binnen het getoonde blok het dichtst bij elkaar liggen. Het middelpunt van elke bol geeft de positie van een deeltje aan. De grootte van de bollen dient ter illustratie.",
+    "sharingTitle": "Bereken hoeveel atomen elke eenheidscel bevat",
+    "sharingBody": "Een atoom op een hoekpunt telt voor een achtste mee, een atoom op het midden van een ribbe voor een kwart en een atoom op een vlakmiddelpunt voor de helft. Een atoom binnen de cel telt volledig mee. Zo kom je uit op één atoom per eenvoudig kubische cel, twee per ruimtelijk gecentreerde kubische cel en vier per vlakgecentreerde kubische cel. Kies 2 × 2 × 2 cellen om te zien welke posities aangrenzende cellen delen.",
+    "examplesTitle": "Vergelijk diamant en natriumchloride",
+    "examplesBody": "Diamant heeft acht koolstofatomen per conventionele kubische eenheidscel. Elk koolstofatoom heeft vier naaste buren in een tetraëdrische rangschikking. Natriumchloride heeft vier natriumionen en vier chloride-ionen per conventionele kubische eenheidscel. Elk ion heeft zes naaste buren met tegengestelde lading. Sommige daarvan liggen in aangrenzende cellen.",
+    "sources": "Bronnen"
+  }
+}

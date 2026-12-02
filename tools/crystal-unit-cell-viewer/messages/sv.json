@@ -1,0 +1,40 @@
+{
+  "structure": "Kristallstruktur",
+  "structures": {
+    "simple": "Enkelkubisk (SC)",
+    "body": "Rymdcentrerad kubisk (BCC)",
+    "face": "Ytcentrerad kubisk (FCC)",
+    "diamond": "Kubisk diamantstruktur",
+    "salt": "Natriumklorid (bergsalt)"
+  },
+  "singleCell": "En cell",
+  "repeatCells": "Upprepa 2 × 2 × 2",
+  "cellEdges": "Cellens kanter",
+  "neighbors": "Linjer till närmaste grannar",
+  "rotateLeft": "Rotera åt vänster",
+  "rotateRight": "Rotera åt höger",
+  "rotateUp": "Luta uppåt",
+  "rotateDown": "Luta nedåt",
+  "zoom": "Zoom",
+  "reset": "Återställ vyn",
+  "viewport": "Roterbar modell av kristallens enhetscell",
+  "hint": "Rotera modellen genom att dra den eller använda pilknapparna.",
+  "count": "Partiklar per cell",
+  "coordination": "Koordinationstal",
+  "sites": {
+    "corner": "Hörnposition",
+    "face": "Ytcentrum",
+    "inner": "Position inuti cellen",
+    "sodium": "Natriumjon",
+    "chloride": "Kloridjon"
+  },
+  "article": {
+    "rotateTitle": "Utforska kubiska kristallstrukturer i 3D",
+    "rotateBody": "Välj en struktur och dra modellen eller använd pilknapparna för att undersöka den. Slå på Linjer till närmaste grannar för att se vilka positioner som ligger närmast varandra i det visade blocket. Kulornas mittpunkter visar var partiklarna finns och storlekarna är schematiska.",
+    "sharingTitle": "Räkna hur atomer delas mellan enhetsceller",
+    "sharingBody": "En hörnatom bidrar med en åttondel till en kubisk cell. En kantatom bidrar med en fjärdedel, en ytcentrerad atom med hälften och en atom inuti cellen räknas helt. Det ger en atom per enkelkubisk cell, två per rymdcentrerad kubisk cell och fyra per ytcentrerad kubisk cell. Välj Upprepa 2 × 2 × 2 för att se hur angränsande celler delar samma positioner.",
+    "examplesTitle": "Jämför diamant och natriumklorid",
+    "examplesBody": "Diamant har åtta kolatomer per konventionell kubisk enhetscell. Varje kolatom har fyra närmaste grannar i en tetraedrisk geometri. Natriumklorid har fyra natriumjoner och fyra kloridjoner per konventionell kubisk enhetscell. Varje jon har sex närmaste grannar med motsatt laddning, varav några finns i angränsande celler.",
+    "sources": "Källor"
+  }
+}

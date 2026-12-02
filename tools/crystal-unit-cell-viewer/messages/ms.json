@@ -1,0 +1,40 @@
+{
+  "structure": "Struktur hablur",
+  "structures": {
+    "simple": "Kiub ringkas (SC)",
+    "body": "Kiub berpusat jasad (BCC)",
+    "face": "Kiub berpusat muka (FCC)",
+    "diamond": "Berlian berstruktur kiub",
+    "salt": "Natrium klorida (garam batu)"
+  },
+  "singleCell": "Satu sel",
+  "repeatCells": "Ulang 2 × 2 × 2",
+  "cellEdges": "Sisi sel",
+  "neighbors": "Garis ke jiran terdekat",
+  "rotateLeft": "Putar ke kiri",
+  "rotateRight": "Putar ke kanan",
+  "rotateUp": "Condongkan ke atas",
+  "rotateDown": "Condongkan ke bawah",
+  "zoom": "Zum",
+  "reset": "Tetapkan semula paparan",
+  "viewport": "Model sel unit hablur yang boleh diputar",
+  "hint": "Seret model untuk memutarkannya atau gunakan butang anak panah.",
+  "count": "Bilangan zarah setiap sel",
+  "coordination": "Nombor koordinatan",
+  "sites": {
+    "corner": "Tapak di penjuru",
+    "face": "Pusat muka",
+    "inner": "Tapak di dalam sel",
+    "sodium": "Ion natrium",
+    "chloride": "Ion klorida"
+  },
+  "article": {
+    "rotateTitle": "Terokai struktur hablur kiub dalam 3D",
+    "rotateBody": "Pilih struktur, kemudian seret model atau gunakan butang anak panah untuk memeriksanya. Hidupkan Garis ke jiran terdekat untuk melihat tapak yang paling hampir antara satu sama lain dalam blok yang dipaparkan. Pusat setiap sfera menandakan kedudukan zarah. Saiz sfera digunakan sebagai ilustrasi.",
+    "sharingTitle": "Kira sumbangan atom yang dikongsi antara sel unit",
+    "sharingBody": "Bagi satu sel berbentuk kiub, atom di penjuru menyumbang satu perlapan, atom di sisi satu perempat, atom di pusat muka satu perdua dan atom di dalam sel menyumbang satu atom penuh. Maka setiap sel kiub ringkas mengandungi satu atom, setiap sel kiub berpusat jasad mengandungi dua atom dan setiap sel kiub berpusat muka mengandungi empat atom. Pilih Ulang 2 × 2 × 2 untuk melihat tapak yang dikongsi oleh sel bersebelahan.",
+    "examplesTitle": "Bandingkan berlian dengan natrium klorida",
+    "examplesBody": "Berlian mempunyai lapan atom karbon dalam setiap sel unit kiub konvensional. Setiap atom karbon mempunyai empat jiran terdekat dalam susunan tetrahedron. Natrium klorida mempunyai empat ion natrium dan empat ion klorida dalam setiap sel unit kiub konvensional. Setiap ion mempunyai enam jiran terdekat yang bercas bertentangan. Sebahagian daripadanya berada dalam sel bersebelahan.",
+    "sources": "Rujukan"
+  }
+}

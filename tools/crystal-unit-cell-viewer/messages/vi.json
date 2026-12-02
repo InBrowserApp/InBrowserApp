@@ -1,0 +1,40 @@
+{
+  "structure": "Cấu trúc tinh thể",
+  "structures": {
+    "simple": "Lập phương đơn giản (SC)",
+    "body": "Lập phương tâm khối (BCC)",
+    "face": "Lập phương tâm mặt (FCC)",
+    "diamond": "Lập phương kiểu kim cương",
+    "salt": "Natri clorua (muối mỏ)"
+  },
+  "singleCell": "Một ô mạng",
+  "repeatCells": "Lặp 2 × 2 × 2",
+  "cellEdges": "Cạnh ô mạng",
+  "neighbors": "Đường nối các hạt gần nhất",
+  "rotateLeft": "Xoay sang trái",
+  "rotateRight": "Xoay sang phải",
+  "rotateUp": "Nghiêng lên",
+  "rotateDown": "Nghiêng xuống",
+  "zoom": "Thu phóng",
+  "reset": "Khôi phục góc nhìn",
+  "viewport": "Mô hình ô mạng tinh thể có thể xoay",
+  "hint": "Kéo mô hình hoặc dùng các nút mũi tên để xoay.",
+  "count": "Số hạt trong mỗi ô",
+  "coordination": "Số phối trí",
+  "sites": {
+    "corner": "Vị trí ở đỉnh",
+    "face": "Tâm mặt",
+    "inner": "Vị trí bên trong",
+    "sodium": "Ion natri",
+    "chloride": "Ion clorua"
+  },
+  "article": {
+    "rotateTitle": "Khám phá cấu trúc tinh thể lập phương trong không gian 3D",
+    "rotateBody": "Chọn một cấu trúc rồi kéo mô hình hoặc dùng các nút mũi tên để quan sát. Bật Đường nối các hạt gần nhất để xem những vị trí nào gần nhau nhất trong khối đang hiển thị. Các hình cầu biểu thị tâm của các hạt, với kích thước dùng để minh họa.",
+    "sharingTitle": "Tính số nguyên tử trong mỗi ô mạng",
+    "sharingBody": "Một nguyên tử ở đỉnh đóng góp một phần tám vào một ô lập phương, ở cạnh đóng góp một phần tư, ở tâm mặt đóng góp một nửa và ở bên trong đóng góp trọn một nguyên tử. Như vậy, mỗi ô lập phương đơn giản có một nguyên tử, mỗi ô lập phương tâm khối có hai và mỗi ô lập phương tâm mặt có bốn. Chọn Lặp 2 × 2 × 2 để xem các ô kề nhau dùng chung những vị trí nào.",
+    "examplesTitle": "So sánh kim cương và natri clorua",
+    "examplesBody": "Mỗi ô mạng lập phương quy ước của kim cương có tám nguyên tử cacbon. Với mỗi nguyên tử cacbon, bốn nguyên tử gần nhất nằm ở bốn đỉnh của một tứ diện. Mỗi ô mạng lập phương quy ước của natri clorua có bốn ion natri và bốn ion clorua. Mỗi ion có sáu ion gần nhất mang điện tích trái dấu, một số nằm trong các ô mạng kề bên.",
+    "sources": "Tài liệu tham khảo"
+  }
+}

@@ -693,6 +693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "misc",
+    name: "Pemapar Sel Unit Hablur Kiub",
+    slug: "crystal-unit-cell-viewer",
+  },
+  {
     category: "network",
     name: "Penjana CSR",
     slug: "csr-generator",

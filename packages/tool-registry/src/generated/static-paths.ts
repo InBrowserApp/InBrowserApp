@@ -12698,6 +12698,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "crystal-unit-cell-viewer",
+    language: "ar",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "de",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "en",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "es",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "fr",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "he",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "hi",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "id",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "it",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "ja",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "ko",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "ms",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "nl",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "no",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "pl",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "pt",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "ru",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "sv",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "th",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "tr",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "vi",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "csr-generator",
     language: "ar",
   },

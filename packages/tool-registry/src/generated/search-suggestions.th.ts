@@ -693,6 +693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "misc",
+    name: "โปรแกรมดูเซลล์หน่วยผลึกลูกบาศก์",
+    slug: "crystal-unit-cell-viewer",
+  },
+  {
     category: "network",
     name: "เครื่องมือสร้าง CSR",
     slug: "csr-generator",
