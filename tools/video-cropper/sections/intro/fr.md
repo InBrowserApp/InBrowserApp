@@ -6,7 +6,7 @@
 
 ## Recadrer l’image sur toute la vidéo
 
-La zone de recadrage s’applique à chaque image. Placez-la autour du sujet ou déplacez ses bords pour retirer les bandes noires et les parties que vous souhaitez enlever. Si le navigateur peut lire la vidéo source, utilisez **Moment de l’aperçu** pour vérifier le cadrage à différents endroits. Pour raccourcir la vidéo en coupant son début ou sa fin, utilisez **Découper une vidéo**.
+La zone de recadrage s’applique à chaque image. Placez-la autour du sujet ou déplacez ses bords pour retirer les bandes noires et les parties que vous souhaitez enlever. Si le réglage **Moment de l’aperçu** est affiché, utilisez-le pour vérifier le cadrage à différents moments. Pour raccourcir la vidéo en coupant son début ou sa fin, utilisez **Découper une vidéo**.
 
 ## Quel effet sur la qualité vidéo et le son ?
 

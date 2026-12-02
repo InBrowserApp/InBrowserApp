@@ -6,7 +6,7 @@
 
 ## Recorta el encuadre de todo el video
 
-La selección se aplica a todos los fotogramas. Colócala alrededor del sujeto o ajústala para dejar fuera las franjas negras y los bordes que quieras quitar. Si el navegador puede reproducir el original, usa **Momento de la vista previa** para comprobar el recorte en distintos puntos. Para acortar el video o quitar tiempo al principio o al final, usa **Recortar video**.
+La selección se aplica a todos los fotogramas. Colócala alrededor del sujeto o ajústala para dejar fuera las franjas negras y los bordes que quieras quitar. Si aparece el control **Momento de la vista previa**, úsalo para comprobar el recorte en distintos puntos. Para acortar el video o quitar tiempo al principio o al final, usa **Recortar video**.
 
 ## ¿Qué pasa con la calidad y el audio?
 

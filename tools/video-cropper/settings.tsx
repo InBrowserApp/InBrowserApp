@@ -2,7 +2,13 @@ import { useId } from "react"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
-import { Crop, LoaderCircle, RotateCcw, RotateCw } from "@workspace/ui/icons"
+import {
+  Crop,
+  Download,
+  LoaderCircle,
+  RotateCcw,
+  RotateCw,
+} from "@workspace/ui/icons"
 import { ratios } from "./geometry"
 import type { Size } from "./geometry"
 import type englishMessages from "./messages/en.json"
@@ -12,6 +18,7 @@ export function CropSettings({
   ratio,
   pixels,
   status,
+  download,
   onRatio,
   onRotate,
   onReset,
@@ -23,6 +30,7 @@ export function CropSettings({
   ratio: string
   pixels: Size
   status?: "working" | "error" | "ready"
+  download?: { url: string; name: string }
   onRatio: (ratio: string) => void
   onRotate: (degrees: 90 | 270) => void
   onReset: () => void
@@ -89,11 +97,18 @@ export function CropSettings({
           </bdi>
         </p>
       </fieldset>
-      {status !== "ready" && (
+      {download ? (
+        <Button asChild className="min-h-11 w-full whitespace-normal">
+          <a href={download.url} download={download.name}>
+            <Download data-icon="inline-start" aria-hidden="true" />
+            {m.download}
+          </a>
+        </Button>
+      ) : (
         <Button
           type="button"
           className="min-h-11 w-full whitespace-normal"
-          disabled={busy}
+          disabled={busy || status === "ready"}
           onClick={onExport}
         >
           {busy ? (

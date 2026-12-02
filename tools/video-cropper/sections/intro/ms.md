@@ -6,7 +6,7 @@
 
 ## Pangkas bahagian gambar pada seluruh klip
 
-Kotak pangkasan digunakan pada setiap bingkai. Letakkan kotak di sekeliling subjek atau laraskannya supaya jalur hitam dan tepi yang ingin dibuang berada di luar kotak. Jika pelayar boleh memainkan video asal, gunakan **Masa pratonton** untuk menyemak pangkasan pada beberapa bahagian. Gunakan **Pemangkas Video** untuk memendekkan klip atau membuang bahagian awal atau akhir.
+Kotak pangkasan digunakan pada setiap bingkai. Letakkan kotak di sekeliling subjek atau laraskannya supaya jalur hitam dan tepi yang ingin dibuang berada di luar kotak. Jika **Masa pratonton** dipaparkan, gunakannya untuk menyemak pangkasan pada beberapa bahagian klip. Gunakan **Pemangkas Video** untuk memendekkan klip atau membuang bahagian awal atau akhir.
 
 ## Apakah kesannya pada kualiti video dan audio?
 

@@ -6,7 +6,7 @@
 
 ## Görüntüyü klibin tamamında kırpın
 
-Kırpma kutusu her kareye uygulanır. Kutuyu görüntünün ana konusu etrafına yerleştirin veya kaldırmak istediğiniz siyah şeritlerin ve kenarların içine taşıyın. Tarayıcı kaynak videoyu oynatabiliyorsa **Önizleme zamanı** ile farklı anlarda kadrajı kontrol edin. Klibi kısaltmak veya başından ya da sonundan bir bölümü çıkarmak için **Video Kırpıcı** aracını kullanın.
+Kırpma kutusu her kareye uygulanır. Kutuyu görüntünün ana konusu etrafına yerleştirin veya kaldırmak istediğiniz siyah şeritlerin ve kenarların içine taşıyın. **Önizleme zamanı** seçeneği görünüyorsa farklı anlarda kadrajı kontrol etmek için bu seçeneği kullanın. Klibi kısaltmak veya başından ya da sonundan bir bölümü çıkarmak için **Video Kırpıcı** aracını kullanın.
 
 ## Görüntü kalitesi ve ses nasıl etkilenir?
 

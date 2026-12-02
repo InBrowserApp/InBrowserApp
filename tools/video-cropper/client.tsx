@@ -80,6 +80,16 @@ function Editor({
   const [edits, setEdits] = useState<Edits>()
   const [time, setTime] = useState(0)
   const [result, setResult] = useState<Export>()
+  const resultURL = useObjectUrl(
+    result?.status === "ready" ? result.blob : null
+  )
+  const download =
+    result?.status === "ready" && resultURL
+      ? {
+          url: resultURL,
+          name: `${file.name.replace(/\.[^.]+$/, "") || "video"}-cropped.mp4`,
+        }
+      : undefined
   const id = useId()
   const seconds = new Intl.NumberFormat(language, { maximumFractionDigits: 1 })
   const busy = result?.status === "working"
@@ -87,18 +97,35 @@ function Editor({
 
   function showFrame(next: Frame) {
     setFrame(next)
-    setEdits(
-      (current) =>
-        current ?? { rotation: 0, ratio: "free", crop: centeredCrop(next.size) }
-    )
+    setEdits({ rotation: 0, ratio: "free", crop: centeredCrop(next.size) })
   }
 
-  async function fallback() {
+  async function loadFrame(video?: HTMLVideoElement) {
     if (frame || active.current) return
     const controller = new AbortController()
     active.current = controller
     try {
-      const { readFallbackFrame } = await import("./media")
+      const { hasSingleVideoTrack, readFallbackFrame } = await import("./media")
+      // A browser can choose a different stream when it cannot decode the default one.
+      if (
+        video?.videoWidth &&
+        video.videoHeight &&
+        (await hasSingleVideoTrack(file))
+      ) {
+        controller.signal.throwIfAborted()
+        showFrame({
+          picture: video,
+          size: evenSize({
+            width: video.videoWidth,
+            height: video.videoHeight,
+          }),
+          duration:
+            Number.isFinite(video.duration) && video.duration > 0
+              ? video.duration
+              : undefined,
+        })
+        return
+      }
       const { size, blob } = await readFallbackFrame(file, controller.signal)
       const url = URL.createObjectURL(blob)
       try {
@@ -114,22 +141,6 @@ function Editor({
     } finally {
       if (active.current === controller) active.current = null
     }
-  }
-
-  function browserFrame(video: HTMLVideoElement) {
-    if (!video.videoWidth || !video.videoHeight) {
-      void fallback()
-      return
-    }
-    if (frame || active.current) return
-    showFrame({
-      picture: video,
-      size: evenSize({ width: video.videoWidth, height: video.videoHeight }),
-      duration:
-        Number.isFinite(video.duration) && video.duration > 0
-          ? video.duration
-          : undefined,
-    })
   }
 
   function update(next: Edits) {
@@ -192,8 +203,8 @@ function Editor({
         muted
         playsInline
         preload="auto"
-        onLoadedData={(event) => browserFrame(event.currentTarget)}
-        onError={() => void fallback()}
+        onLoadedData={(event) => void loadFrame(event.currentTarget)}
+        onError={() => void loadFrame()}
         onSeeked={(event) => setTime(event.currentTarget.currentTime)}
       />
       <ToolPanelCard>
@@ -252,6 +263,7 @@ function Editor({
                 ratio={edits.ratio}
                 pixels={pixels}
                 status={result?.status}
+                download={download}
                 onRatio={(ratio) => fit(edits.rotation, ratio)}
                 onRotate={(degrees) => {
                   const rotation = ((edits.rotation + degrees) %
@@ -275,9 +287,7 @@ function Editor({
           )}
         </ToolPanelCardContent>
       </ToolPanelCard>
-      {result?.status === "ready" && (
-        <Output blob={result.blob} filename={file.name} messages={m} />
-      )}
+      {download && <Output url={download.url} messages={m} />}
     </>
   )
 }

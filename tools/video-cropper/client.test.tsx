@@ -8,12 +8,17 @@ import {
 } from "@testing-library/react"
 import { afterEach, beforeEach, expect, it, vi } from "vitest"
 import VideoCropper from "./client"
-import { exportCrop, readFallbackFrame } from "./media"
+import { exportCrop, hasSingleVideoTrack, readFallbackFrame } from "./media"
 import messages from "./messages/en.json"
 
-vi.mock("./media", () => ({ exportCrop: vi.fn(), readFallbackFrame: vi.fn() }))
+vi.mock("./media", () => ({
+  exportCrop: vi.fn(),
+  hasSingleVideoTrack: vi.fn(),
+  readFallbackFrame: vi.fn(),
+}))
 const encode = vi.mocked(exportCrop)
 const fallback = vi.mocked(readFallbackFrame)
+const singleTrack = vi.mocked(hasSingleVideoTrack)
 const file = new File(["video"], "clip.mov", { type: "video/quicktime" })
 const blob = new Blob(["result"], { type: "video/mp4" })
 const drawing = {
@@ -27,6 +32,7 @@ const drawing = {
 beforeEach(() => {
   vi.resetAllMocks()
   encode.mockResolvedValue(blob)
+  singleTrack.mockResolvedValue(true)
   vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(
     drawing as unknown as CanvasRenderingContext2D
   )
@@ -75,7 +81,9 @@ it("previews, scrubs, moves the crop, rotates it, and exports with the selected 
   expect(screen.getByRole("status").textContent).toBe(messages.loading)
   nativeFrame(video)
   fireEvent.loadedData(video)
-  expect(screen.getByRole("img", { name: messages.preview })).toBeTruthy()
+  expect(
+    await screen.findByRole("img", { name: messages.preview })
+  ).toBeTruthy()
   expect(drawing.drawImage).toHaveBeenCalledWith(video, -320, -180, 640, 360)
   const time = screen.getByRole("slider", { name: messages.frame })
   fireEvent.change(time, { target: { value: "2" } })
@@ -112,6 +120,7 @@ it("previews, scrubs, moves the crop, rotates it, and exports with the selected 
 it("cancels an export, shows a retryable error, and clears the workspace on replacement", async () => {
   const { pick } = setup()
   nativeFrame(pick(), Infinity)
+  await screen.findByRole("img", { name: messages.preview })
   expect(screen.queryByRole("slider")).toBeNull()
   let finish!: (result: Blob) => void
   encode.mockImplementationOnce(
@@ -136,7 +145,7 @@ it("cancels an export, shows a retryable error, and clears the workspace on repl
   expect(screen.queryByRole("img", { name: messages.preview })).toBeNull()
 })
 
-it("uses a still image for unsupported video playback and reports a bad source", async () => {
+it("uses the selected track's still image for multitrack video and reports a bad source", async () => {
   const { pick } = setup()
   fallback.mockResolvedValueOnce({ size: { width: 360, height: 640 }, blob })
   class StillImage {
@@ -145,13 +154,14 @@ it("uses a still image for unsupported video playback and reports a bad source",
   }
   vi.stubGlobal("Image", StillImage)
   const unsupported = pick()
-  fireEvent.error(unsupported)
-  fireEvent.error(unsupported)
+  singleTrack.mockResolvedValueOnce(false)
+  nativeFrame(unsupported)
+  fireEvent.loadedData(unsupported)
   expect(await screen.findByText("360 × 640 px")).toBeTruthy()
   expect(fallback).toHaveBeenCalledOnce()
   expect(screen.queryByRole("slider")).toBeNull()
   fallback.mockRejectedValueOnce(new Error("Bad input"))
-  fireEvent.loadedData(pick(new File([], "invalid.mov")))
+  fireEvent.error(pick(new File([], "invalid.mov")))
   expect((await screen.findByRole("alert")).textContent).toBe(
     messages.sourceError
   )

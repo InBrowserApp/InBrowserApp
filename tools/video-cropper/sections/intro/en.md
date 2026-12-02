@@ -6,7 +6,7 @@
 
 ## Crop the picture across the whole clip
 
-The box applies to every frame. Position it around the subject or move it inside any black borders or edges you want to remove. When the browser can play the source, use **Preview time** to check the crop at different moments. To shorten the clip or remove time at either end, use the related **Video Trimmer**.
+The box applies to every frame. Position it around the subject or move it inside any black borders or edges you want to remove. If you see **Preview time**, use it to check the crop at different moments. To shorten the clip or remove time at either end, use the related **Video Trimmer**.
 
 ## What happens to quality and audio?
 

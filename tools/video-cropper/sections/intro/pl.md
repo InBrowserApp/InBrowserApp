@@ -6,7 +6,7 @@
 
 ## Kadrowanie obrazu w całym klipie
 
-Ramka obejmuje ten sam obszar każdej klatki. Ustaw ją wokół głównego obiektu lub wewnątrz czarnych pasów czy innych krawędzi, które chcesz usunąć. Jeśli przeglądarka odtwarza plik źródłowy, użyj suwaka **Pozycja podglądu**, aby sprawdzić kadr w różnych momentach. Aby skrócić film lub usunąć fragment z początku albo końca, użyj narzędzia **Przycinanie wideo**.
+Ramka obejmuje ten sam obszar każdej klatki. Ustaw ją wokół głównego obiektu lub wewnątrz czarnych pasów czy innych krawędzi, które chcesz usunąć. Jeśli opcja **Pozycja podglądu** jest dostępna, użyj jej, aby sprawdzić kadr w różnych momentach. Aby skrócić film lub usunąć fragment z początku albo końca, użyj narzędzia **Przycinanie wideo**.
 
 ## Co się dzieje z jakością obrazu i dźwiękiem?
 

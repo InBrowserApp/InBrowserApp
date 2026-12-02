@@ -1,34 +1,59 @@
 import { openLocalMedia } from "@workspace/local-media"
+import { BlobSource, Input, MP4, QTFF, WEBM } from "mediabunny"
 import { cropPixels, evenSize, rotatedSize } from "./geometry"
 import type { Crop, Rotation, Size } from "./geometry"
 
 type VideoStream = Size & {
+  index: number
+  disposition?: { default?: number }
   sample_aspect_ratio?: string
   side_data_list?: { rotation?: number }[]
+}
+
+type Engine = Awaited<ReturnType<typeof openLocalMedia>>["ffmpeg"]
+
+export async function hasSingleVideoTrack(file: File) {
+  const input = new Input({
+    formats: [MP4, QTFF, WEBM],
+    source: new BlobSource(file),
+  })
+  try {
+    return (await input.getVideoTracks()).length === 1
+  } catch {
+    return false
+  } finally {
+    input.dispose()
+  }
+}
+
+async function videoTrack(ffmpeg: Engine, input: string) {
+  const report = "source.json"
+  await ffmpeg.ffprobe([
+    "-v",
+    "error",
+    "-select_streams",
+    "V",
+    "-show_entries",
+    "stream=index,width,height,sample_aspect_ratio:stream_disposition=default:stream_side_data=rotation",
+    "-of",
+    "json",
+    input,
+    "-o",
+    report,
+  ])
+  const { streams } = JSON.parse(
+    (await ffmpeg.readFile(report, "utf8")) as string
+  ) as { streams: VideoStream[] }
+  const video =
+    streams.find((track) => track.disposition?.default) ?? streams[0]
+  if (!video?.width || !video.height) throw new Error("Missing video track")
+  return video
 }
 
 export async function readFallbackFrame(file: File, signal: AbortSignal) {
   const { ffmpeg, input, close } = await openLocalMedia(file, signal)
   try {
-    const report = "source.json"
-    await ffmpeg.ffprobe([
-      "-v",
-      "error",
-      "-select_streams",
-      "V:0",
-      "-show_entries",
-      "stream=width,height,sample_aspect_ratio:stream_side_data=rotation",
-      "-of",
-      "json",
-      input,
-      "-o",
-      report,
-    ])
-    const { streams } = JSON.parse(
-      (await ffmpeg.readFile(report, "utf8")) as string
-    ) as { streams: VideoStream[] }
-    const video = streams[0]
-    if (!video?.width || !video.height) throw new Error("Missing video track")
+    const video = await videoTrack(ffmpeg, input)
     const [n = 1, d = 1] = (video.sample_aspect_ratio ?? "1:1")
       .split(":")
       .map(Number)
@@ -53,7 +78,7 @@ export async function readFallbackFrame(file: File, signal: AbortSignal) {
       "-i",
       input,
       "-map",
-      "0:V:0",
+      `0:${video.index}`,
       "-vf",
       `scale=${frame.width}:${frame.height},setsar=1`,
       "-frames:v",
@@ -89,6 +114,7 @@ export async function exportCrop(
 ) {
   const { ffmpeg, input, close } = await openLocalMedia(file, signal)
   try {
+    const video = await videoTrack(ffmpeg, input)
     const { width, height, x, y } = cropPixels(
       crop,
       rotatedSize(size, rotation)
@@ -106,7 +132,7 @@ export async function exportCrop(
       "-i",
       input,
       "-map",
-      "0:V:0",
+      `0:${video.index}`,
       "-map",
       "0:a:0?",
       "-vf",

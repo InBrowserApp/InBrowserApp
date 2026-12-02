@@ -6,7 +6,7 @@
 
 ## Ritaglia l’inquadratura per tutta la durata del video
 
-L’area di ritaglio si applica a tutti i fotogrammi. Posizionala attorno al soggetto o sposta i bordi per escludere le bande nere e le parti che vuoi rimuovere. Se il browser può riprodurre il file originale, usa **Momento dell’anteprima** per controllare il ritaglio in punti diversi. Per accorciare il video o rimuoverne l’inizio o la fine, usa **Taglia video**.
+L’area di ritaglio si applica a tutti i fotogrammi. Posizionala attorno al soggetto o sposta i bordi per escludere le bande nere e le parti che vuoi rimuovere. Se compare il controllo **Momento dell’anteprima**, usalo per controllare il ritaglio in punti diversi. Per accorciare il video o rimuoverne l’inizio o la fine, usa **Taglia video**.
 
 ## Come cambiano la qualità e l’audio?
 

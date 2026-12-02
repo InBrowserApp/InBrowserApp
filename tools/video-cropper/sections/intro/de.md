@@ -6,7 +6,7 @@
 
 ## Ein Bildausschnitt für den ganzen Clip
 
-Der Zuschneidebereich gilt für jedes Einzelbild. Lege ihn um das Motiv oder platziere ihn innerhalb der schwarzen Ränder, die du entfernen möchtest. Wenn der Browser das Ausgangsvideo abspielen kann, prüfe den Ausschnitt mit **Vorschauzeitpunkt** an verschiedenen Stellen. Um den Clip zu kürzen oder am Anfang oder Ende etwas zu entfernen, verwende **Video schneiden**.
+Der Zuschneidebereich gilt für jedes Einzelbild. Lege ihn um das Motiv oder platziere ihn innerhalb der schwarzen Ränder, die du entfernen möchtest. Wenn **Vorschauzeitpunkt** angezeigt wird, kannst du mit dem Regler den Ausschnitt an verschiedenen Stellen prüfen. Um den Clip zu kürzen oder am Anfang oder Ende etwas zu entfernen, verwende **Video schneiden**.
 
 ## Was passiert mit Bildqualität und Ton?
 

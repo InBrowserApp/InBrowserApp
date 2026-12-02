@@ -6,7 +6,7 @@
 
 ## Recorte a imagem ao longo de todo o vídeo
 
-A área de recorte vale para todos os quadros. Posicione-a em torno do que você quer destacar ou ajuste as bordas para excluir faixas pretas e partes indesejadas. Quando o navegador conseguir reproduzir o original, use **Momento da prévia** para conferir o recorte em diferentes pontos. Para encurtar o vídeo ou remover o começo ou o fim, use **Cortar vídeo**.
+A área de recorte vale para todos os quadros. Posicione-a em torno do que você quer destacar ou ajuste as bordas para excluir faixas pretas e partes indesejadas. Se o controle **Momento da prévia** aparecer, use-o para conferir o recorte em diferentes pontos. Para encurtar o vídeo ou remover o começo ou o fim, use **Cortar vídeo**.
 
 ## O que acontece com a qualidade e o áudio?
 

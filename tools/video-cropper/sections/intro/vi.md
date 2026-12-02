@@ -6,7 +6,7 @@
 
 ## Cắt khung hình cho toàn bộ video
 
-Vùng cắt áp dụng cho mọi khung hình. Hãy đặt vùng cắt quanh chủ thể hoặc dịch mép cắt vào phía trong viền đen hay các phần rìa bạn muốn bỏ. Nếu trình duyệt phát được video gốc, dùng **Thời điểm xem trước** để kiểm tra vùng cắt ở những đoạn khác nhau. Để rút ngắn video hoặc bỏ phần đầu hay cuối, hãy dùng công cụ **Cắt video**.
+Vùng cắt áp dụng cho mọi khung hình. Hãy đặt vùng cắt quanh chủ thể hoặc dịch mép cắt vào phía trong viền đen hay các phần rìa bạn muốn bỏ. Nếu thấy mục **Thời điểm xem trước**, hãy dùng mục này để kiểm tra vùng cắt ở những đoạn khác nhau. Để rút ngắn video hoặc bỏ phần đầu hay cuối, hãy dùng công cụ **Cắt video**.
 
 ## Chất lượng hình ảnh và âm thanh thay đổi thế nào?
 

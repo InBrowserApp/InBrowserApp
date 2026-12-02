@@ -6,7 +6,7 @@
 
 ## Beskjæringen gjelder hele klippet
 
-Beskjæringsutvalget gjelder for hvert bilde i videoen. Plasser det rundt motivet eller på innsiden av de svarte kantene du vil fjerne. Hvis nettleseren kan spille av kildevideoen, bruker du **Tidspunkt i videoen** til å sjekke beskjæringen på ulike steder i klippet. Bruk **Trim video** for å forkorte klippet eller fjerne noe i begynnelsen eller slutten.
+Beskjæringsutvalget gjelder for hvert bilde i videoen. Plasser det rundt motivet eller på innsiden av de svarte kantene du vil fjerne. Hvis du ser **Tidspunkt i videoen**, kan du bruke glidebryteren til å sjekke beskjæringen på ulike steder i klippet. Bruk **Trim video** for å forkorte klippet eller fjerne noe i begynnelsen eller slutten.
 
 ## Hva skjer med bildekvaliteten og lyden?
 

@@ -6,7 +6,7 @@
 
 ## Memotong area gambar di seluruh klip
 
-Kotak potong berlaku untuk setiap bingkai. Posisikan kotak mengelilingi subjek atau geser agar bilah hitam dan tepi yang tidak diinginkan berada di luar kotak. Jika browser dapat memutar video sumber, gunakan **Waktu pratinjau** untuk memeriksa potongan pada beberapa posisi. Untuk memperpendek klip atau membuang bagian awal atau akhir, gunakan **Pemotong Video**.
+Kotak potong berlaku untuk setiap bingkai. Posisikan kotak mengelilingi subjek atau geser agar bilah hitam dan tepi yang tidak diinginkan berada di luar kotak. Jika **Waktu pratinjau** muncul, gunakan kontrol itu untuk memeriksa potongan pada beberapa titik waktu. Untuk memperpendek klip atau membuang bagian awal atau akhir, gunakan **Pemotong Video**.
 
 ## Bagaimana pengaruhnya terhadap kualitas video dan audio?
 

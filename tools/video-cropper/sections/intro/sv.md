@@ -6,7 +6,7 @@
 
 ## Beskärningen gäller hela klippet
 
-Markeringen gäller för varje bildruta. Placera den runt motivet eller precis innanför de svarta kanter du vill ta bort. Om webbläsaren kan spela upp källvideon använder du **Tidpunkt i videon** för att kontrollera beskärningen vid olika tillfällen. Använd **Videotrimning** om du vill korta klippet eller ta bort en del i början eller slutet.
+Markeringen gäller för varje bildruta. Placera den runt motivet eller precis innanför de svarta kanter du vill ta bort. Om **Tidpunkt i videon** visas kan du använda reglaget för att kontrollera beskärningen vid olika tillfällen. Använd **Videotrimning** om du vill korta klippet eller ta bort en del i början eller slutet.
 
 ## Vad händer med bildkvaliteten och ljudet?
 

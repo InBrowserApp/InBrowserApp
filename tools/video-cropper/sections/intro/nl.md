@@ -6,7 +6,7 @@
 
 ## De uitsnede geldt voor het hele fragment
 
-De selectie geldt voor elk videobeeld. Plaats het kader rond het onderwerp of binnen de zwarte randen die je wilt verwijderen. Als de browser de bronvideo kan afspelen, gebruik je **Tijdstip in de video** om de uitsnede op verschillende momenten te controleren. Gebruik **Video inkorten** als je het fragment korter wilt maken of iets aan het begin of einde wilt weghalen.
+De selectie geldt voor elk videobeeld. Plaats het kader rond het onderwerp of binnen de zwarte randen die je wilt verwijderen. Als je **Tijdstip in de video** ziet, kun je die schuifregelaar gebruiken om de uitsnede op verschillende momenten te controleren. Gebruik **Video inkorten** als je het fragment korter wilt maken of iets aan het begin of einde wilt weghalen.
 
 ## Wat gebeurt er met de beeldkwaliteit en het geluid?
 
