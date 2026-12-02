@@ -2013,6 +2013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mouse-tester",
   },
   {
+    category: "video",
+    name: "แปลง MOV เป็น MP4",
+    slug: "mov-to-mp4-converter",
+  },
+  {
     category: "audio",
     name: "ตัวแก้ไขแท็ก MP3",
     slug: "mp3-tag-editor",

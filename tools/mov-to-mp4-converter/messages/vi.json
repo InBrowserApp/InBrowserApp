@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Chọn tệp MOV",
+  "changeFile": "Đổi video",
+  "dropHint": "hoặc thả video MOV vào đây",
+  "privacy": "Video luôn ở trên thiết bị của bạn.",
+  "convert": "Chuyển sang MP4",
+  "converting": "Đang chuyển sang MP4…",
+  "cancel": "Hủy",
+  "ready": "Tệp MP4 đã sẵn sàng",
+  "videoCopied": "Đã giữ chất lượng hình ảnh gốc.",
+  "preview": "Xem trước video đã chuyển đổi",
+  "previewUnavailable": "Trình duyệt này không phát được bản xem trước. Bạn vẫn có thể tải tệp MP4.",
+  "download": "Tải MP4",
+  "failed": "Không thể chuyển đổi tệp này. Hãy thử một video QuickTime MOV khác."
+}

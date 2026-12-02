@@ -2013,6 +2013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mouse-tester",
   },
   {
+    category: "video",
+    name: "MOV से MP4 कन्वर्टर",
+    slug: "mov-to-mp4-converter",
+  },
+  {
     category: "audio",
     name: "MP3 टैग एडिटर",
     slug: "mp3-tag-editor",

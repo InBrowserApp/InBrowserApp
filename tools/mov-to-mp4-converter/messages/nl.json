@@ -1,0 +1,15 @@
+{
+  "chooseFile": "MOV-bestand kiezen",
+  "changeFile": "Andere video kiezen",
+  "dropHint": "of sleep hier een MOV-video naartoe",
+  "privacy": "Je video blijft op dit apparaat.",
+  "convert": "Omzetten naar MP4",
+  "converting": "Bezig met omzetten naar MP4…",
+  "cancel": "Annuleren",
+  "ready": "MP4-bestand is klaar",
+  "videoCopied": "Oorspronkelijke beeldkwaliteit behouden.",
+  "preview": "Voorvertoning van de omgezette video",
+  "previewUnavailable": "Deze browser kan de voorvertoning niet afspelen. Je kunt het MP4-bestand wel downloaden.",
+  "download": "MP4 downloaden",
+  "failed": "Het bestand kon niet worden omgezet. Probeer een andere MOV-video in QuickTime-formaat."
+}

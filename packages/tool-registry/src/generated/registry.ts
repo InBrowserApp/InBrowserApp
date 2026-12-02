@@ -52551,6 +52551,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["keyboard-tester", "gamepad-tester", "multitouch-test"],
   },
   {
+    slug: "mov-to-mp4-converter",
+    category: "video",
+    icon: "arrow-left-right",
+    tags: [
+      "mov",
+      "mp4",
+      "quicktime",
+      "iphone",
+      "video",
+      "convert",
+      "h264",
+      "hevc",
+      "remux",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل MOV إلى MP4",
+        description:
+          "حوّل فيديوهات MOV من QuickTime وiPhone إلى MP4 في متصفحك. احتفظ بجودة مسارات الفيديو والصوت المتوافقة، ثم عاين ملف MP4 ونزّله.",
+      },
+      de: {
+        name: "MOV in MP4 umwandeln",
+        description:
+          "Wandle QuickTime- und iPhone-Videos im MOV-Format direkt im Browser in MP4 um. Kompatible Spuren behalten ihre Originalqualität. Spiele die Vorschau ab und lade die MP4-Datei herunter.",
+      },
+      en: {
+        name: "MOV to MP4 Converter",
+        description:
+          "Convert QuickTime and iPhone MOV videos to MP4 in your browser. Keep compatible video and audio tracks at their original quality, then preview and download the MP4.",
+      },
+      es: {
+        name: "Convertir MOV a MP4",
+        description:
+          "Convierte videos MOV de QuickTime o iPhone a MP4 en tu navegador. Conserva la calidad original de las pistas compatibles, previsualiza el resultado y descarga el MP4.",
+      },
+      fr: {
+        name: "Convertir MOV en MP4",
+        description:
+          "Convertissez vos vidéos MOV QuickTime ou iPhone en MP4 dans votre navigateur. Conservez la qualité d’origine des pistes compatibles, regardez l’aperçu et téléchargez le MP4.",
+      },
+      he: {
+        name: "ממיר MOV ל-MP4",
+        description:
+          "המירו סרטוני MOV מ-QuickTime או מ-iPhone ל-MP4 בדפדפן. שמרו על האיכות המקורית של רצועות וידאו ושמע תואמות, צפו בתוצאה והורידו את הקובץ.",
+      },
+      hi: {
+        name: "MOV से MP4 कन्वर्टर",
+        description:
+          "QuickTime और iPhone के MOV वीडियो को ब्राउज़र में MP4 में बदलें। संगत वीडियो और ऑडियो ट्रैक की मूल क्वालिटी बनाए रखें, फिर MP4 का पूर्वावलोकन करें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter MOV ke MP4",
+        description:
+          "Konversi video MOV dari QuickTime dan iPhone ke MP4 di browser. Pertahankan kualitas asli trek video dan audio yang kompatibel, lalu lihat pratinjau dan unduh MP4.",
+      },
+      it: {
+        name: "Converti MOV in MP4",
+        description:
+          "Converti video MOV di QuickTime o iPhone in MP4 nel browser. Mantieni la qualità originale delle tracce compatibili, guarda l’anteprima e scarica il file MP4.",
+      },
+      ja: {
+        name: "MOVをMP4に変換",
+        description:
+          "QuickTimeやiPhoneのMOV動画をブラウザーでMP4に変換します。互換性のある映像・音声は元の品質を保ったまま移し替え、変換後のMP4をプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "MOV를 MP4로 변환",
+        description:
+          "QuickTime 또는 iPhone의 MOV 동영상을 브라우저에서 MP4로 변환하세요. 호환되는 비디오와 오디오 트랙의 원본 화질과 음질을 유지하며 변환 후 MP4를 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MOV ke MP4",
+        description:
+          "Tukar video MOV daripada QuickTime dan iPhone kepada MP4 dalam pelayar. Kekalkan kualiti asal trek video dan audio yang serasi, kemudian pratonton dan muat turun MP4.",
+      },
+      nl: {
+        name: "MOV naar MP4 converteren",
+        description:
+          "Zet QuickTime- en iPhone-video’s in MOV-formaat om naar MP4 in je browser. Behoud de kwaliteit van compatibele beeld- en geluidssporen, bekijk het resultaat en download de MP4.",
+      },
+      no: {
+        name: "Konverter MOV til MP4",
+        description:
+          "Konverter MOV-videoer fra QuickTime og iPhone til MP4 i nettleseren. Behold kvaliteten på kompatible video- og lydspor, forhåndsvis resultatet og last ned MP4-filen.",
+      },
+      pl: {
+        name: "Konwerter MOV na MP4",
+        description:
+          "Konwertuj pliki MOV z QuickTime i iPhone’a na MP4 w przeglądarce. Zachowaj oryginalną jakość zgodnych ścieżek obrazu i dźwięku, obejrzyj podgląd i pobierz MP4.",
+      },
+      pt: {
+        name: "Converter MOV para MP4",
+        description:
+          "Converta vídeos MOV do QuickTime ou do iPhone para MP4 no navegador. Mantenha a qualidade original das faixas compatíveis, confira a prévia e baixe o MP4.",
+      },
+      ru: {
+        name: "Конвертер MOV в MP4",
+        description:
+          "Конвертируйте видео QuickTime и iPhone из MOV в MP4 в браузере. Сохраните исходное качество совместимых дорожек, просмотрите результат и скачайте MP4.",
+      },
+      sv: {
+        name: "MOV till MP4-konverterare",
+        description:
+          "Konvertera MOV-videor från QuickTime och iPhone till MP4 i webbläsaren. Behåll kvaliteten på kompatibla video- och ljudspår, förhandsvisa resultatet och ladda ned MP4-filen.",
+      },
+      th: {
+        name: "แปลง MOV เป็น MP4",
+        description:
+          "แปลงวิดีโอ MOV จาก QuickTime และ iPhone เป็น MP4 ในเบราว์เซอร์ คงคุณภาพเดิมของแทร็กวิดีโอและเสียงที่เข้ากันได้ แล้วดูตัวอย่างและดาวน์โหลด MP4",
+      },
+      tr: {
+        name: "MOV'dan MP4'e Dönüştürme",
+        description:
+          "QuickTime ve iPhone MOV videolarını tarayıcınızda MP4'e dönüştürün. Uyumlu görüntü ve ses izlerinin orijinal kalitesini koruyun, MP4'ü önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi MOV sang MP4",
+        description:
+          "Chuyển video MOV từ QuickTime hoặc iPhone sang MP4 ngay trong trình duyệt. Giữ chất lượng gốc của các luồng tương thích, xem trước rồi tải tệp MP4.",
+      },
+      "zh-CN": {
+        name: "MOV 转 MP4",
+        description:
+          "在浏览器中将 QuickTime MOV 视频转为 MP4，包括 iPhone 拍摄的 MOV。兼容的视频和音频轨道可保留原有画质和音质，转换后可直接预览和下载。",
+      },
+      "zh-TW": {
+        name: "MOV 轉 MP4",
+        description:
+          "在瀏覽器中將 QuickTime MOV 影片轉成 MP4，包含 iPhone 拍攝的 MOV。相容的視訊和音軌可保留原始畫質與音質，轉檔後可直接預覽並下載。",
+      },
+    },
+    relatedGroups: ["video-format-conversion"],
+    relatedTools: [
+      "video-compressor",
+      "media-info-viewer",
+      "browser-media-codec-test",
+    ],
+  },
+  {
     slug: "mp3-tag-editor",
     category: "audio",
     icon: "file-pen-line",
@@ -138400,6 +138539,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["input-device-tests"],
     relatedTools: ["keyboard-tester", "gamepad-tester", "multitouch-test"],
+  },
+  "mov-to-mp4-converter": {
+    slug: "mov-to-mp4-converter",
+    category: "video",
+    icon: "arrow-left-right",
+    tags: [
+      "mov",
+      "mp4",
+      "quicktime",
+      "iphone",
+      "video",
+      "convert",
+      "h264",
+      "hevc",
+      "remux",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل MOV إلى MP4",
+        description:
+          "حوّل فيديوهات MOV من QuickTime وiPhone إلى MP4 في متصفحك. احتفظ بجودة مسارات الفيديو والصوت المتوافقة، ثم عاين ملف MP4 ونزّله.",
+      },
+      de: {
+        name: "MOV in MP4 umwandeln",
+        description:
+          "Wandle QuickTime- und iPhone-Videos im MOV-Format direkt im Browser in MP4 um. Kompatible Spuren behalten ihre Originalqualität. Spiele die Vorschau ab und lade die MP4-Datei herunter.",
+      },
+      en: {
+        name: "MOV to MP4 Converter",
+        description:
+          "Convert QuickTime and iPhone MOV videos to MP4 in your browser. Keep compatible video and audio tracks at their original quality, then preview and download the MP4.",
+      },
+      es: {
+        name: "Convertir MOV a MP4",
+        description:
+          "Convierte videos MOV de QuickTime o iPhone a MP4 en tu navegador. Conserva la calidad original de las pistas compatibles, previsualiza el resultado y descarga el MP4.",
+      },
+      fr: {
+        name: "Convertir MOV en MP4",
+        description:
+          "Convertissez vos vidéos MOV QuickTime ou iPhone en MP4 dans votre navigateur. Conservez la qualité d’origine des pistes compatibles, regardez l’aperçu et téléchargez le MP4.",
+      },
+      he: {
+        name: "ממיר MOV ל-MP4",
+        description:
+          "המירו סרטוני MOV מ-QuickTime או מ-iPhone ל-MP4 בדפדפן. שמרו על האיכות המקורית של רצועות וידאו ושמע תואמות, צפו בתוצאה והורידו את הקובץ.",
+      },
+      hi: {
+        name: "MOV से MP4 कन्वर्टर",
+        description:
+          "QuickTime और iPhone के MOV वीडियो को ब्राउज़र में MP4 में बदलें। संगत वीडियो और ऑडियो ट्रैक की मूल क्वालिटी बनाए रखें, फिर MP4 का पूर्वावलोकन करें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter MOV ke MP4",
+        description:
+          "Konversi video MOV dari QuickTime dan iPhone ke MP4 di browser. Pertahankan kualitas asli trek video dan audio yang kompatibel, lalu lihat pratinjau dan unduh MP4.",
+      },
+      it: {
+        name: "Converti MOV in MP4",
+        description:
+          "Converti video MOV di QuickTime o iPhone in MP4 nel browser. Mantieni la qualità originale delle tracce compatibili, guarda l’anteprima e scarica il file MP4.",
+      },
+      ja: {
+        name: "MOVをMP4に変換",
+        description:
+          "QuickTimeやiPhoneのMOV動画をブラウザーでMP4に変換します。互換性のある映像・音声は元の品質を保ったまま移し替え、変換後のMP4をプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "MOV를 MP4로 변환",
+        description:
+          "QuickTime 또는 iPhone의 MOV 동영상을 브라우저에서 MP4로 변환하세요. 호환되는 비디오와 오디오 트랙의 원본 화질과 음질을 유지하며 변환 후 MP4를 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MOV ke MP4",
+        description:
+          "Tukar video MOV daripada QuickTime dan iPhone kepada MP4 dalam pelayar. Kekalkan kualiti asal trek video dan audio yang serasi, kemudian pratonton dan muat turun MP4.",
+      },
+      nl: {
+        name: "MOV naar MP4 converteren",
+        description:
+          "Zet QuickTime- en iPhone-video’s in MOV-formaat om naar MP4 in je browser. Behoud de kwaliteit van compatibele beeld- en geluidssporen, bekijk het resultaat en download de MP4.",
+      },
+      no: {
+        name: "Konverter MOV til MP4",
+        description:
+          "Konverter MOV-videoer fra QuickTime og iPhone til MP4 i nettleseren. Behold kvaliteten på kompatible video- og lydspor, forhåndsvis resultatet og last ned MP4-filen.",
+      },
+      pl: {
+        name: "Konwerter MOV na MP4",
+        description:
+          "Konwertuj pliki MOV z QuickTime i iPhone’a na MP4 w przeglądarce. Zachowaj oryginalną jakość zgodnych ścieżek obrazu i dźwięku, obejrzyj podgląd i pobierz MP4.",
+      },
+      pt: {
+        name: "Converter MOV para MP4",
+        description:
+          "Converta vídeos MOV do QuickTime ou do iPhone para MP4 no navegador. Mantenha a qualidade original das faixas compatíveis, confira a prévia e baixe o MP4.",
+      },
+      ru: {
+        name: "Конвертер MOV в MP4",
+        description:
+          "Конвертируйте видео QuickTime и iPhone из MOV в MP4 в браузере. Сохраните исходное качество совместимых дорожек, просмотрите результат и скачайте MP4.",
+      },
+      sv: {
+        name: "MOV till MP4-konverterare",
+        description:
+          "Konvertera MOV-videor från QuickTime och iPhone till MP4 i webbläsaren. Behåll kvaliteten på kompatibla video- och ljudspår, förhandsvisa resultatet och ladda ned MP4-filen.",
+      },
+      th: {
+        name: "แปลง MOV เป็น MP4",
+        description:
+          "แปลงวิดีโอ MOV จาก QuickTime และ iPhone เป็น MP4 ในเบราว์เซอร์ คงคุณภาพเดิมของแทร็กวิดีโอและเสียงที่เข้ากันได้ แล้วดูตัวอย่างและดาวน์โหลด MP4",
+      },
+      tr: {
+        name: "MOV'dan MP4'e Dönüştürme",
+        description:
+          "QuickTime ve iPhone MOV videolarını tarayıcınızda MP4'e dönüştürün. Uyumlu görüntü ve ses izlerinin orijinal kalitesini koruyun, MP4'ü önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi MOV sang MP4",
+        description:
+          "Chuyển video MOV từ QuickTime hoặc iPhone sang MP4 ngay trong trình duyệt. Giữ chất lượng gốc của các luồng tương thích, xem trước rồi tải tệp MP4.",
+      },
+      "zh-CN": {
+        name: "MOV 转 MP4",
+        description:
+          "在浏览器中将 QuickTime MOV 视频转为 MP4，包括 iPhone 拍摄的 MOV。兼容的视频和音频轨道可保留原有画质和音质，转换后可直接预览和下载。",
+      },
+      "zh-TW": {
+        name: "MOV 轉 MP4",
+        description:
+          "在瀏覽器中將 QuickTime MOV 影片轉成 MP4，包含 iPhone 拍攝的 MOV。相容的視訊和音軌可保留原始畫質與音質，轉檔後可直接預覽並下載。",
+      },
+    },
+    relatedGroups: ["video-format-conversion"],
+    relatedTools: [
+      "video-compressor",
+      "media-info-viewer",
+      "browser-media-codec-test",
+    ],
   },
   "mp3-tag-editor": {
     slug: "mp3-tag-editor",

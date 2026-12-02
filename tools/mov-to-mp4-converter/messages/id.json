@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih file MOV",
+  "changeFile": "Ganti video",
+  "dropHint": "atau seret video MOV ke sini",
+  "privacy": "Video Anda tetap di perangkat ini.",
+  "convert": "Konversi ke MP4",
+  "converting": "Mengonversi ke MP4…",
+  "cancel": "Batal",
+  "ready": "MP4 siap diunduh",
+  "videoCopied": "Kualitas video asli dipertahankan.",
+  "preview": "Pratinjau video hasil konversi",
+  "previewUnavailable": "Browser ini tidak dapat memutar pratinjau. Anda tetap bisa mengunduh MP4.",
+  "download": "Unduh MP4",
+  "failed": "File ini tidak dapat dikonversi. Coba video QuickTime MOV lain."
+}

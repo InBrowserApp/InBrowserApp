@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Velg MOV-fil",
+  "changeFile": "Bytt video",
+  "dropHint": "eller slipp en MOV-video her",
+  "privacy": "Videoen blir på denne enheten.",
+  "convert": "Konverter til MP4",
+  "converting": "Konverterer til MP4…",
+  "cancel": "Avbryt",
+  "ready": "MP4-filen er klar",
+  "videoCopied": "Den opprinnelige bildekvaliteten er bevart.",
+  "preview": "Forhåndsvisning av den konverterte videoen",
+  "previewUnavailable": "Nettleseren kan ikke spille av forhåndsvisningen. Du kan fortsatt laste ned MP4-filen.",
+  "download": "Last ned MP4",
+  "failed": "Filen kunne ikke konverteres. Prøv en annen MOV-video i QuickTime-format."
+}
