@@ -2573,6 +2573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "image",
+    name: "Конструктор раскладки лоскутного одеяла",
+    slug: "quilt-layout-designer",
+  },
+  {
     category: "time",
     name: "Синхронизация радиокода времени",
     slug: "radio-timecode",

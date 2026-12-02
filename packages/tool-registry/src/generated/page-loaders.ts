@@ -639,6 +639,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "px-rem-em-converter": () => import("@tool/px-rem-em-converter/page"),
   "qr-code-generator": () => import("@tool/qr-code-generator/page"),
   "qr-code-reader": () => import("@tool/qr-code-reader/page"),
+  "quilt-layout-designer": () => import("@tool/quilt-layout-designer/page"),
   "radio-timecode": () => import("@tool/radio-timecode/page"),
   "random-coordinate-generator": () =>
     import("@tool/random-coordinate-generator/page"),

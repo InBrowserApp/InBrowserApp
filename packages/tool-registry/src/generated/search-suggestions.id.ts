@@ -2573,6 +2573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "image",
+    name: "Perancang Tata Letak Selimut Perca",
+    slug: "quilt-layout-designer",
+  },
+  {
     category: "time",
     name: "Sinkronisasi kode waktu radio",
     slug: "radio-timecode",

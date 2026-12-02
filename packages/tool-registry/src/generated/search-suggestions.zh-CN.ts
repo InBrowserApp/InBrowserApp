@@ -2573,6 +2573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "image",
+    name: "拼布被面布局设计器",
+    slug: "quilt-layout-designer",
+  },
+  {
     category: "time",
     name: "无线电时间码同步",
     slug: "radio-timecode",

@@ -2573,6 +2573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "image",
+    name: "כלי לתכנון פריסת שמיכת טלאים",
+    slug: "quilt-layout-designer",
+  },
+  {
     category: "time",
     name: "סנכרון קוד זמן רדיו",
     slug: "radio-timecode",

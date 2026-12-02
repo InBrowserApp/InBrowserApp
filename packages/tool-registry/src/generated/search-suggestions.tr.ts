@@ -2573,6 +2573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "image",
+    name: "Kırkyama yorgan düzeni tasarım aracı",
+    slug: "quilt-layout-designer",
+  },
+  {
     category: "time",
     name: "Radyo Zaman Kodu Eşitleme",
     slug: "radio-timecode",

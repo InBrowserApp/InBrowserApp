@@ -41,6 +41,7 @@ export function GridDrawingViewport({
   const [cursor, setCursor] = useState<Point>({ x: 0, y: 0 })
   const x = Math.min(cursor.x, width - 1)
   const y = Math.min(cursor.y, height - 1)
+  const cursorPath = `M${x + 0.065} ${y + 0.065}h.87v.87h-.87z`
 
   function pointAt(event: PointerEvent<SVGSVGElement>) {
     const rect = event.currentTarget.getBoundingClientRect()
@@ -164,16 +165,13 @@ export function GridDrawingViewport({
           }}
         >
           {children}
-          <rect
-            x={x + 0.045}
-            y={y + 0.045}
-            width=".91"
-            height=".91"
+          <g
             fill="none"
-            stroke="#271f18"
-            strokeWidth=".09"
             className="invisible group-focus-visible/chart:visible"
-          />
+          >
+            <path d={cursorPath} stroke="#fff" strokeWidth=".125" />
+            <path d={cursorPath} stroke="#271f18" strokeWidth=".065" />
+          </g>
         </svg>
         <span aria-live="polite" aria-atomic="true" className="sr-only">
           {describeCell(x, y)}

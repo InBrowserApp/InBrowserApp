@@ -2573,6 +2573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "image",
+    name: "أداة تصميم مخطط لحاف الباتشورك",
+    slug: "quilt-layout-designer",
+  },
+  {
     category: "time",
     name: "مزامنة رموز التوقيت الراديوية",
     slug: "radio-timecode",
