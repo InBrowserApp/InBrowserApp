@@ -8,25 +8,31 @@ const GUTTER = 20
 const INK = "#18344a"
 const SURFACE = "#f4cf9b"
 const SERVE = "#ffe09a"
+const nameSegmenter =
+  typeof Intl.Segmenter === "function"
+    ? new Intl.Segmenter(undefined, { granularity: "grapheme" })
+    : null
+
+function isolateName(name: string) {
+  // First-strong isolation gives player names the same direction as the HTML tiles.
+  return `\u2068${name}\u2069`
+}
 
 function fittedName(
   context: CanvasRenderingContext2D,
   name: string,
   width: number
 ) {
-  if (context.measureText(name).width <= width) return name
-  const symbols = Array.from(name)
-  let low = 0
-  let high = symbols.length
-  while (low < high) {
-    const mid = Math.ceil((low + high) / 2)
-    if (
-      context.measureText(`${symbols.slice(0, mid).join("")}…`).width <= width
-    )
-      low = mid
-    else high = mid - 1
+  const fullName = isolateName(name)
+  if (context.measureText(fullName).width <= width) return fullName
+
+  let prefix = ""
+  for (const part of nameSegmenter?.segment(name) ?? name) {
+    const next = prefix + (typeof part === "string" ? part : part.segment)
+    if (context.measureText(isolateName(`${next}…`)).width > width) break
+    prefix = next
   }
-  return `${symbols.slice(0, low).join("")}…`
+  return isolateName(`${prefix}…`)
 }
 
 function drawRotation(
@@ -42,13 +48,15 @@ function drawRotation(
   const height = HEIGHT - 72
   const net = 32
   const rowHeight = (height - net) / 2
+  const tileWidth = (width - 48) / 3
+  const centerX = x + WIDTH / 2
   context.fillStyle = "#ffffff"
   context.fillRect(x, y, WIDTH, HEIGHT)
   context.fillStyle = INK
   context.font = "700 26px system-ui, sans-serif"
   context.fillText(
     m.rotation.replace("{rotation}", String(rotation.number)),
-    x + WIDTH / 2,
+    centerX,
     y + 28,
     WIDTH - 28
   )
@@ -59,7 +67,7 @@ function drawRotation(
   context.fillRect(left, top, width, net)
   context.fillStyle = "#ffffff"
   context.font = "600 17px system-ui, sans-serif"
-  context.fillText(m.net, x + WIDTH / 2, top + net / 2, width - 20)
+  context.fillText(m.net, centerX, top + net / 2, width - 20)
   context.strokeStyle = INK
   context.lineWidth = 2
   context.strokeRect(left, top, width, height)
@@ -70,40 +78,36 @@ function drawRotation(
 
   for (const [rowIndex, { row, positions }] of COURT_ROWS.entries()) {
     const rowY = top + net + rowHeight * rowIndex
+    const tileY = rowY + 56
     context.fillStyle = INK
     context.font = "600 18px system-ui, sans-serif"
-    context.fillText(m[row], x + WIDTH / 2, rowY + 31, width - 20)
-    const tileWidth = (width - 48) / 3
+    context.fillText(m[row], centerX, rowY + 31, width - 20)
     for (const [column, position] of positions.entries()) {
       const tileX = left + 12 + (tileWidth + 12) * column
-      const tileY = rowY + 56
-      context.fillStyle = position === 1 ? SERVE : "#fffaf0"
+      const tileCenter = tileX + tileWidth / 2
+      const isServer = position === 1
+      context.fillStyle = isServer ? SERVE : "#fffaf0"
       context.fillRect(tileX, tileY, tileWidth, 114)
       context.strokeStyle = INK
-      context.lineWidth = position === 1 ? 3 : 1
+      context.lineWidth = isServer ? 3 : 1
       context.strokeRect(tileX, tileY, tileWidth, 114)
       context.fillStyle = INK
       context.font = "600 15px system-ui, sans-serif"
       context.fillText(
         m.position.replace("{position}", String(position)),
-        tileX + tileWidth / 2,
+        tileCenter,
         tileY + 24,
         tileWidth - 14
       )
       context.font = "700 22px system-ui, sans-serif"
       context.fillText(
         fittedName(context, rotation.players[position - 1]!, tileWidth - 16),
-        tileX + tileWidth / 2,
+        tileCenter,
         tileY + 56
       )
-      if (position === 1) {
+      if (isServer) {
         context.font = "600 15px system-ui, sans-serif"
-        context.fillText(
-          m.server,
-          tileX + tileWidth / 2,
-          tileY + 88,
-          tileWidth - 14
-        )
+        context.fillText(m.server, tileCenter, tileY + 88, tileWidth - 14)
       }
     }
   }

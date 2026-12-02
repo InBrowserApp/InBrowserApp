@@ -168,10 +168,8 @@ export default function VolleyballRotationDiagram({
           ))}
         </div>
         <Court rotation={rotation} messages={m} />
-        <p
-          className="flex min-w-0 items-center gap-2 text-sm"
-          aria-live="polite"
-        >
+        <p className="flex min-w-0 items-center gap-2 text-sm" role="status">
+          <span className="sr-only">{rotationLabel}. </span>
           <Volleyball
             aria-hidden="true"
             className="size-4 shrink-0 text-muted-foreground"
@@ -230,7 +228,7 @@ export default function VolleyballRotationDiagram({
         <div className="flex flex-wrap gap-2">
           <Button
             type="button"
-            className="min-h-9"
+            className="h-auto min-h-9 max-w-full py-2 whitespace-normal"
             size="sm"
             onClick={() => download(false)}
           >
@@ -239,7 +237,7 @@ export default function VolleyballRotationDiagram({
           </Button>
           <Button
             type="button"
-            className="min-h-9"
+            className="h-auto min-h-9 max-w-full py-2 whitespace-normal"
             size="sm"
             variant="outline"
             onClick={() => download(true)}
