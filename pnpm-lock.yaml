@@ -19146,6 +19146,9 @@ importers:
       '@tool/pptx-to-pdf-converter':
         specifier: workspace:*
         version: link:../pptx-to-pdf-converter
+      '@workspace/pptx-markdown':
+        specifier: workspace:*
+        version: link:../../packages/lib/pptx-markdown
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk

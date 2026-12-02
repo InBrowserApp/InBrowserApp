@@ -3,6 +3,7 @@ import {
   loadPresentation,
   renderSlideImage,
 } from "@tool/pptx-to-pdf-converter/presentation"
+import { readSpeakerNotes } from "@workspace/pptx-markdown/notes"
 import {
   AlignmentType,
   BorderStyle,
@@ -104,6 +105,9 @@ export async function createHandout({
         (_, i) => i
       ).filter((i) => !source.isHidden(i))
       if (!slides.length) return { kind: "noSlides" }
+      const notes = includeNotes
+        ? readSpeakerNotes(new Uint8Array(await file.arrayBuffer()), slides)
+        : []
       const render = fit(source.slideWidth, source.slideHeight, 1600, 1600)
       const print = fit(source.slideWidth, source.slideHeight, 600, 480)
       const number = new Intl.NumberFormat(lang)
@@ -119,7 +123,6 @@ export async function createHandout({
           signal
         )
         const label = labels.slide.replace("{number}", number.format(slide + 1))
-        const notes = includeNotes ? source.getNotes(slide) : null
         pages.push(
           new Paragraph({
             text: label,
@@ -146,7 +149,7 @@ export async function createHandout({
             bidirectional,
             spacing: { after: 160 },
           }),
-          ...noteLines(notes)
+          ...noteLines(notes[index] ?? null)
         )
       }
     } finally {

@@ -1,5 +1,5 @@
 import { unzipSync } from "fflate"
-import { attr, children, is, parseXml, REL } from "./xml"
+import { attr, child, children, is, parseXml, P, R, REL } from "./xml"
 import type { Element } from "./xml"
 
 export type Relationship = { type: string; target: string; external: boolean }
@@ -98,3 +98,18 @@ export function openArchive(bytes: Uint8Array) {
   return { main, part, related }
 }
 export type Archive = ReturnType<typeof openArchive>
+
+export function slidePaths({ main }: Archive): string[] {
+  if (!is(main.root, "presentation", P)) throw new Error("invalid")
+  const paths = children(child(main.root, "sldIdLst", P))
+    .filter((node) => is(node, "sldId", P))
+    .map((node) => {
+      const id = attr(node, "id", R)
+      const relation = id && main.relationships.get(id)
+      if (!relation || relation.type !== "slide" || relation.external)
+        throw new Error("invalid")
+      return resolvePath(main.path, relation.target)
+    })
+  if (new Set(paths).size !== paths.length) throw new Error("invalid")
+  return paths
+}

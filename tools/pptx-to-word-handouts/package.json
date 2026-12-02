@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "@tool/pptx-to-pdf-converter": "workspace:*",
+    "@workspace/pptx-markdown": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
     "docx": "catalog:"
