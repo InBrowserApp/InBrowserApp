@@ -7,7 +7,7 @@ import {
   waitFor,
 } from "@testing-library/react"
 import { afterEach, beforeEach, expect, test, vi } from "vitest"
-import { ConversionError } from "./core/errors"
+import { ConversionError } from "@workspace/libreoffice/rtf"
 import Client from "./client"
 import m from "./messages/en.json"
 

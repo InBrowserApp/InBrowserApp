@@ -1,4 +1,4 @@
-import type { ConversionError } from "../core/errors"
+import type { ConversionError } from "@workspace/libreoffice/rtf"
 
 export type Progress = "engineLoading" | "converting" | "saving"
 

@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Wybierz plik RTF",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść plik tutaj",
+  "convert": "Konwertuj na DOCX",
+  "download": "Pobierz DOCX",
+  "cancel": "Anuluj",
+  "opening": "Otwieranie dokumentu…",
+  "engineLoading": "Wczytywanie konwertera…",
+  "converting": "Konwertowanie na DOCX…",
+  "invalid": "Nie udało się przekonwertować dokumentu. Wybierz prawidłowy plik .rtf.",
+  "protected": "Wybierz kopię dokumentu w formacie .rtf, którą można odczytać.",
+  "unsupported": "Dokument zawiera nieobsługiwane elementy. Zapisz kopię RTF ze wszystkimi potrzebnymi elementami w pliku i obrazami w formacie PNG lub JPEG. Spróbuj ponownie.",
+  "resource": "Podczas konwersji zabrakło pamięci w przeglądarce. Spróbuj użyć mniejszego dokumentu.",
+  "engineUnavailable": "Nie udało się wczytać konwertera. Spróbuj ponownie załadować tę stronę w aktualnej przeglądarce."
+}

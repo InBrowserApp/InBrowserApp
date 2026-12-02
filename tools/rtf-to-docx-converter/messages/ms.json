@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Pilih fail RTF",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini",
+  "convert": "Tukar kepada DOCX",
+  "download": "Muat turun DOCX",
+  "cancel": "Batal",
+  "opening": "Sedang membuka dokumen…",
+  "engineLoading": "Sedang memuatkan enjin penukaran…",
+  "converting": "Sedang menukar kepada DOCX…",
+  "invalid": "Dokumen ini tidak dapat ditukar. Pilih fail .rtf yang sah.",
+  "protected": "Pilih salinan dokumen dalam format .rtf yang boleh dibuka.",
+  "unsupported": "Dokumen ini mengandungi kandungan yang tidak disokong. Simpan RTF yang merangkumi semua kandungan yang diperlukan dengan imej PNG atau JPEG dan cuba lagi.",
+  "resource": "Pelayar kehabisan memori semasa menukar fail ini. Cuba dokumen yang lebih kecil.",
+  "engineUnavailable": "Penukar tidak dapat dimuatkan. Cuba muat semula halaman ini dalam pelayar versi terkini."
+}

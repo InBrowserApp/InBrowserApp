@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Pilih berkas RTF",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Atau seret berkas ke sini",
+  "convert": "Konversi ke DOCX",
+  "download": "Unduh DOCX",
+  "cancel": "Batal",
+  "opening": "Membuka dokumen…",
+  "engineLoading": "Memuat mesin konversi…",
+  "converting": "Mengonversi ke DOCX…",
+  "invalid": "Dokumen ini tidak dapat dikonversi. Pilih berkas .rtf yang valid.",
+  "protected": "Pilih salinan dokumen .rtf yang dapat dibuka.",
+  "unsupported": "Dokumen ini berisi konten yang tidak didukung. Simpan RTF yang memuat semua konten yang diperlukan dan menggunakan gambar PNG atau JPEG, lalu coba lagi.",
+  "resource": "Browser kehabisan memori saat mengonversi berkas ini. Coba dokumen yang lebih kecil.",
+  "engineUnavailable": "Konverter tidak dapat dimuat. Coba muat ulang halaman ini di browser versi terbaru."
+}

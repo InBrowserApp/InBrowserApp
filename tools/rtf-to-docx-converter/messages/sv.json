@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Välj en RTF-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp filen här",
+  "convert": "Konvertera till DOCX",
+  "download": "Ladda ner DOCX",
+  "cancel": "Avbryt",
+  "opening": "Öppnar dokumentet…",
+  "engineLoading": "Laddar konverteraren…",
+  "converting": "Konverterar till DOCX…",
+  "invalid": "Det gick inte att konvertera dokumentet. Välj en giltig .rtf-fil.",
+  "protected": "Välj en läsbar kopia av dokumentet i .rtf-format.",
+  "unsupported": "Dokumentet har delar som inte stöds. Spara en RTF-kopia med allt innehåll samlat i filen och bilder i PNG- eller JPEG-format. Försök sedan igen.",
+  "resource": "Webbläsaren hade inte tillräckligt med minne för att konvertera filen. Prova ett mindre dokument.",
+  "engineUnavailable": "Det gick inte att ladda konverteraren. Prova att ladda om sidan i en aktuell webbläsare."
+}

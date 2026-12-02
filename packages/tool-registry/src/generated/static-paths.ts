@@ -52166,6 +52166,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rtf-to-docx-converter",
+    language: "ar",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "de",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "en",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "es",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "fr",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "he",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "hi",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "id",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "it",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "ja",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "ko",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "ms",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "nl",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "no",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "pl",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "pt",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "ru",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "sv",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "th",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "tr",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "vi",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "rtf-to-pdf-converter",
     language: "ar",
   },

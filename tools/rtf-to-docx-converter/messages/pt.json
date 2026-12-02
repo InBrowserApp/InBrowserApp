@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Escolher arquivo RTF",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Ou arraste o arquivo até aqui",
+  "convert": "Converter para DOCX",
+  "download": "Baixar DOCX",
+  "cancel": "Cancelar",
+  "opening": "Abrindo o documento…",
+  "engineLoading": "Carregando o mecanismo de conversão…",
+  "converting": "Convertendo para DOCX…",
+  "invalid": "Não foi possível converter o documento. Escolha um arquivo .rtf válido.",
+  "protected": "Escolha uma cópia legível do documento em formato .rtf.",
+  "unsupported": "Este documento contém itens incompatíveis. Salve um RTF com todo o conteúdo incorporado e com imagens PNG ou JPEG e tente novamente.",
+  "resource": "O navegador ficou sem memória durante a conversão. Tente usar um documento menor.",
+  "engineUnavailable": "Não foi possível carregar o conversor. Tente recarregar a página em um navegador atualizado."
+}

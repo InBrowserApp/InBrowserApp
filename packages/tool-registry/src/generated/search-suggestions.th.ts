@@ -2839,6 +2839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "โปรแกรมแปลง RTF เป็น DOCX",
+    slug: "rtf-to-docx-converter",
+  },
+  {
+    category: "document",
     name: "ตัวแปลง RTF เป็น PDF",
     slug: "rtf-to-pdf-converter",
   },

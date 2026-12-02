@@ -1,4 +1,4 @@
-import { ConversionError, failure } from "./errors"
+import { ConversionError, failure } from "@workspace/libreoffice/rtf"
 import type { Reply, Progress } from "../runtime/types"
 
 export type Result = { pdf: Blob; pages: number }

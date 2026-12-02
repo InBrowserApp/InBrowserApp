@@ -1,0 +1,16 @@
+{
+  "chooseFile": "選擇 RTF 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖曳至此",
+  "convert": "轉換為 DOCX",
+  "download": "下載 DOCX",
+  "cancel": "取消",
+  "opening": "正在開啟文件…",
+  "engineLoading": "正在載入轉換引擎…",
+  "converting": "正在轉換為 DOCX…",
+  "invalid": "無法轉換此文件。請選擇有效的 .rtf 檔案。",
+  "protected": "請選擇此文件可讀取的 .rtf 副本。",
+  "unsupported": "此文件包含不支援的內容。請儲存一份包含所需內容、圖片為 PNG 或 JPEG 格式的 RTF，然後再試一次。",
+  "resource": "轉換此檔案時瀏覽器記憶體不足。請嘗試較小的文件。",
+  "engineUnavailable": "無法載入轉換器。請使用最新版瀏覽器重新載入此頁面。"
+}
