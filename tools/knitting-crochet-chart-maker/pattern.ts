@@ -15,25 +15,42 @@ export type Pattern = {
   cells: number[]
 }
 
-export const KNIT_STITCHES = [
-  { right: "knit", wrong: "purl", glyph: "" },
+const KNIT_STITCHES = [
+  { right: "knit", wrong: "purl", glyph: "", paint: "outline" },
   {
     right: "purl",
     wrong: "knit",
     glyph: "M.5 .43a.07 .07 0 1 1 0 .14a.07 .07 0 1 1 0 -.14",
+    paint: "solid",
   },
   {
     right: "yarnOver",
     wrong: "yarnOver",
     glyph: "M.5 .24a.26 .26 0 1 1 0 .52a.26 .26 0 1 1 0 -.52",
+    paint: "outline",
   },
-  { right: "k2tog", wrong: "p2tog", glyph: "M.25 .75l.5 -.5" },
-  { right: "ssk", wrong: "ssp", glyph: "M.25 .25l.5 .5" },
-  { right: "noStitch", wrong: "noStitch", glyph: "M.13 .13h.74v.74h-.74z" },
+  {
+    right: "k2tog",
+    wrong: "p2tog",
+    glyph: "M.25 .75l.5 -.5",
+    paint: "outline",
+  },
+  { right: "ssk", wrong: "ssp", glyph: "M.25 .25l.5 .5", paint: "outline" },
+  {
+    right: "noStitch",
+    wrong: "noStitch",
+    glyph: "M.13 .13h.74v.74h-.74z",
+    paint: "shade",
+  },
 ] as const
-export const FILET_MESHES = [
-  { right: "openMesh", wrong: "openMesh", glyph: "" },
-  { right: "filledMesh", wrong: "filledMesh", glyph: "M.14 .14h.72v.72h-.72z" },
+const FILET_MESHES = [
+  { right: "openMesh", wrong: "openMesh", glyph: "", paint: "solid" },
+  {
+    right: "filledMesh",
+    wrong: "filledMesh",
+    glyph: "M.14 .14h.72v.72h-.72z",
+    paint: "solid",
+  },
 ] as const
 
 export function symbols(mode: Mode) {
@@ -57,9 +74,15 @@ export function blankPattern(
   }
 }
 
+// Each motif row pairs its yarn overs with the same number of decreases.
+const LACE_DIAMOND = [
+  [0, 0, 2, 4, 0, 0],
+  [0, 3, 2, 2, 4, 0],
+  [3, 2, 0, 0, 2, 4],
+]
+
 function exampleKnitting() {
-  const p = blankPattern("knitting")
-  // Balanced yarn overs and decreases form five small lace diamonds.
+  const pattern = blankPattern("knitting")
   for (const [startX, startY] of [
     [2, 2],
     [9, 2],
@@ -67,19 +90,12 @@ function exampleKnitting() {
     [2, 12],
     [9, 12],
   ] as const) {
-    for (const [offset, left, right] of [
-      [0, 3, 4],
-      [1, 2, 5],
-      [2, 1, 6],
-    ] as const) {
-      const row = (startY + offset) * p.width
-      p.cells[row + startX + left - 1] = 3
-      p.cells[row + startX + left] = 2
-      p.cells[row + startX + right - 2] = 2
-      p.cells[row + startX + right - 1] = 4
+    for (const [offset, row] of LACE_DIAMOND.entries()) {
+      const start = (startY + offset) * pattern.width + startX
+      pattern.cells.splice(start, row.length, ...row)
     }
   }
-  return p
+  return pattern
 }
 
 const HEART = [
@@ -95,13 +111,12 @@ const HEART = [
 
 export function examplePattern(mode: Mode) {
   if (mode === "knitting") return exampleKnitting()
-  const p = blankPattern("filet")
-  HEART.forEach((row, y) => {
-    Array.from(row, (mark, x) => {
-      p.cells[(y + 4) * p.width + x + 3] = mark === "#" ? 1 : 0
-    })
-  })
-  return p
+  const pattern = blankPattern("filet")
+  for (const [y, row] of HEART.entries()) {
+    const cells = Array.from(row, (mark) => (mark === "#" ? 1 : 0))
+    pattern.cells.splice((y + 4) * pattern.width + 3, cells.length, ...cells)
+  }
+  return pattern
 }
 
 export function resizePattern(pattern: Pattern, width: number, height: number) {

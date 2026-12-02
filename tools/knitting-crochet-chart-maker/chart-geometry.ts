@@ -1,10 +1,13 @@
-import { readsFromRight, symbols, type Pattern } from "./pattern"
+import { readsFromRight, symbols, type Mode, type Pattern } from "./pattern"
 
 export const SIDE_GUTTER = 1.4
 
 type Panel = { x: number; y: number; width: number; height: number }
 
-export function rowLabels(pattern: Pattern, { y, width, height }: Panel) {
+export function rowLabels(
+  pattern: Pattern,
+  { y, width, height }: Pick<Panel, "y" | "width" | "height">
+) {
   return Array.from({ length: height }, (_, visualRow) => {
     const row = pattern.height - y - visualRow
     const isRight = readsFromRight(row, pattern.inRound)
@@ -16,18 +19,17 @@ export function rowLabels(pattern: Pattern, { y, width, height }: Panel) {
   })
 }
 
-export function glyphAttributes(mode: Pattern["mode"], index: number) {
-  const glyph = symbols(mode)[index]!.glyph
-  const fill =
-    mode === "filet" || index === 1 || index === 5
-      ? index === 5
-        ? "#778287"
-        : "#25303a"
-      : "none"
+const GLYPH_PAINT = {
+  outline: { fill: "none", stroke: "#25303a" },
+  solid: { fill: "#25303a", stroke: "none" },
+  shade: { fill: "#778287", stroke: "none" },
+}
+
+export function glyphAttributes(mode: Mode, index: number) {
+  const { glyph, paint } = symbols(mode)[index]!
   return {
     d: glyph,
-    fill,
-    stroke: fill === "none" ? "#25303a" : "none",
+    ...GLYPH_PAINT[paint],
     strokeWidth: 0.085,
     strokeLinecap: "round" as const,
   }

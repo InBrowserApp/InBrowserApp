@@ -57,6 +57,20 @@ function loadChart(mode: Mode) {
   }
 }
 
+function saveLocal(key: string, value: string) {
+  try {
+    window.localStorage.setItem(key, value)
+  } catch {
+    // Editable file downloads remain available without browser storage.
+  }
+}
+
+function useSaveChart(pattern: Pattern, ready: boolean) {
+  useEffect(() => {
+    if (ready) saveLocal(`${STORAGE}:${pattern.mode}`, JSON.stringify(pattern))
+  }, [pattern, ready])
+}
+
 export default function KnittingCrochetChartMaker({
   messages,
   lang,
@@ -92,18 +106,11 @@ export default function KnittingCrochetChartMaker({
   }, [])
 
   useEffect(() => {
-    if (!ready) return
-    try {
-      window.localStorage.setItem(STORAGE, mode)
-      for (const key of MODES)
-        window.localStorage.setItem(
-          `${STORAGE}:${key}`,
-          JSON.stringify(charts[key].present)
-        )
-    } catch {
-      // Editable file downloads remain available without browser storage.
-    }
-  }, [charts, mode, ready])
+    if (ready) saveLocal(STORAGE, mode)
+  }, [mode, ready])
+
+  useSaveChart(charts.knitting.present, ready)
+  useSaveChart(charts.filet.present, ready)
 
   function chooseMode(next: Mode) {
     setMode(next)
@@ -171,7 +178,9 @@ export default function KnittingCrochetChartMaker({
               type="button"
               variant={mode === entry ? "secondary" : "ghost"}
               aria-pressed={mode === entry}
-              onClick={() => chooseMode(entry)}
+              onClick={() => {
+                if (entry !== mode) chooseMode(entry)
+              }}
             >
               {messages[entry]}
             </Button>

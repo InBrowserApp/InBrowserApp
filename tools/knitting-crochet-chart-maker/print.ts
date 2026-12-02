@@ -5,7 +5,7 @@ import {
   rowLabels,
   SIDE_GUTTER,
 } from "./chart-geometry"
-import { symbols, type Pattern } from "./pattern"
+import { symbols, type Mode, type Pattern } from "./pattern"
 import type { Messages } from "./messages"
 
 const SVG = "http://www.w3.org/2000/svg"
@@ -21,9 +21,9 @@ function svg<K extends keyof SVGElementTagNameMap>(
   return node
 }
 
-function glyph(doc: Document, pattern: Pattern, value: number, x = 0, y = 0) {
+function glyph(doc: Document, mode: Mode, value: number, x = 0, y = 0) {
   const { fill, d, stroke, strokeLinecap, strokeWidth } = glyphAttributes(
-    pattern.mode,
+    mode,
     value
   )
   return svg(doc, "path", {
@@ -56,6 +56,7 @@ export function buildPrintDocument(
     svg { display: block; max-width: 100%; height: auto; }
     table { border-collapse: collapse; }
     th, td { border: 1px solid #888; padding: 1.2mm 3mm; text-align: start; }
+    @media print { section { break-inside: avoid; } section > svg { max-height: calc(100vh - 48mm); } }
     @media screen { body { padding: 12mm; } section + section { padding-block-start: 8mm; } }
   `
   doc.head.append(style)
@@ -67,12 +68,13 @@ export function buildPrintDocument(
       : `${formatter.format(start)}–${formatter.format(start + count - 1)}`
   }
 
-  for (const panel of chartPanels(pattern)) {
+  const panels = chartPanels(pattern)
+  for (const panel of panels) {
     const { width, height, x, y } = panel
     const pad = 2 * SIDE_GUTTER
     const section = doc.createElement("section")
     const heading = doc.createElement("h1")
-    heading.textContent = title
+    heading.textContent = `${title} · ${messages[pattern.mode]}`
     const label = doc.createElement("p")
     label.textContent = messages.printRange
       .replace("{column}", range(pattern.width - x - width + 1, width))
@@ -110,7 +112,8 @@ export function buildPrintDocument(
     for (let row = 0; row < height; row++) {
       for (let column = 0; column < width; column++) {
         const value = pattern.cells[(row + y) * pattern.width + x + column]!
-        if (value > 0) chart.append(glyph(doc, pattern, value, column, row))
+        if (value > 0)
+          chart.append(glyph(doc, pattern.mode, value, column, row))
       }
     }
     section.append(heading, label, chart)
@@ -118,7 +121,7 @@ export function buildPrintDocument(
   }
 
   const legend = doc.createElement(
-    pattern.width <= 33 && pattern.height <= 28 ? "div" : "section"
+    panels.length === 1 && pattern.height <= 28 ? "div" : "section"
   )
   const heading = doc.createElement("h1")
   heading.textContent = messages.legend
@@ -145,13 +148,15 @@ export function buildPrintDocument(
     })
     icon.append(
       svg(doc, "rect", {
-        width: 1,
-        height: 1,
+        x: 0.03,
+        y: 0.03,
+        width: 0.94,
+        height: 0.94,
         fill: "none",
         stroke: "#999",
         "stroke-width": ".06",
       }),
-      glyph(doc, pattern, index)
+      glyph(doc, pattern.mode, index)
     )
     row.insertCell().append(icon)
     row.insertCell().textContent = messages[mark.right]

@@ -15,6 +15,9 @@ it("includes stitch meanings for both sides and keeps global row numbers on prin
   buildPrintDocument(doc, pattern, messages, "Needle chart", "he")
   expect(doc.documentElement.dir).toBe("rtl")
   expect(doc.querySelectorAll("section > svg")).toHaveLength(4)
+  expect(doc.querySelector("section h1")?.textContent).toBe(
+    "Needle chart · Knitting"
+  )
   expect(doc.querySelectorAll("section p")[3]?.textContent).toBe(
     "Columns 34 · Rows 41"
   )
@@ -36,6 +39,16 @@ it("prints only the right side for circular knitting and uses mesh labels for fi
     )
     expect(doc.querySelector("table")?.textContent).toContain(
       pattern.mode === "filet" ? messages.filledMesh : messages.yarnOver
+    )
+    const border = doc.querySelector("table svg rect")!
+    const inset = Number(border.getAttribute("stroke-width")) / 2
+    expect(Number(border.getAttribute("x"))).toBeGreaterThanOrEqual(inset)
+    expect(Number(border.getAttribute("y"))).toBeGreaterThanOrEqual(inset)
+    expect(Number(border.getAttribute("width"))).toBeLessThanOrEqual(
+      1 - 2 * inset
+    )
+    expect(Number(border.getAttribute("height"))).toBeLessThanOrEqual(
+      1 - 2 * inset
     )
   }
 })

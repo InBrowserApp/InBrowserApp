@@ -127,3 +127,18 @@ it("opens saved projects and preserves edits when a project or pop-up fails", as
   fireEvent.click(button(english.print))
   expect(screen.getByRole("alert").textContent).toBe(english.printUnavailable)
 })
+
+it("leaves the other mode's saved chart alone when editing or switching", () => {
+  setup()
+  const otherTab = {
+    ...stored("filet"),
+    width: 4,
+    height: 4,
+    cells: Array<number>(16).fill(1),
+  }
+  localStorage.setItem(`${storage}:filet`, JSON.stringify(otherTab))
+  fireEvent.keyDown(chart(), { key: " " })
+  expect(stored("filet")).toEqual(otherTab)
+  fireEvent.click(button(english.filet))
+  expect(stored("filet")).toEqual(otherTab)
+})

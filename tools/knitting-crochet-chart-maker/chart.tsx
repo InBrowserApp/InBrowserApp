@@ -64,13 +64,11 @@ export function Chart({
         textAnchor="middle"
         dominantBaseline="central"
       >
-        {rowLabels(pattern, { x: 0, y: 0, width, height }).map(
-          ({ x, y, row }) => (
-            <text key={row} x={x} y={y}>
-              {numbers.format(row)}
-            </text>
-          )
-        )}
+        {rowLabels(pattern, { y: 0, width, height }).map(({ x, y, row }) => (
+          <text key={row} x={x} y={y}>
+            {numbers.format(row)}
+          </text>
+        ))}
       </g>
       {cells.map(
         (value, index) =>

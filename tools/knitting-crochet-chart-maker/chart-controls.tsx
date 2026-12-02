@@ -34,7 +34,7 @@ export function StitchPalette({
       <h3 className="text-sm font-medium">
         {mode === "knitting" ? messages.stitchPalette : messages.meshPalette}
       </h3>
-      <div className="flex flex-wrap items-center gap-1.5">
+      <div className="grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap sm:items-center">
         {symbols(mode).map(({ right }, index) => (
           <Button
             key={right}
@@ -46,7 +46,9 @@ export function StitchPalette({
             onClick={() => onSelect(index)}
           >
             <Glyph mode={mode} index={index} />
-            {messages[right]}
+            <span className="min-w-0 [overflow-wrap:anywhere]">
+              {messages[right]}
+            </span>
           </Button>
         ))}
       </div>
@@ -116,7 +118,7 @@ export function ChartSettings({
       )}
       <div className="grid gap-2.5 border-t pt-4">
         <h2 className="text-sm font-semibold">{messages.legend}</h2>
-        <table className="w-full text-sm">
+        <table className="w-full table-fixed text-sm [overflow-wrap:anywhere]">
           <thead className="text-xs text-muted-foreground">
             <tr>
               <th scope="col" className="pe-2 pb-1.5 text-start font-medium">
