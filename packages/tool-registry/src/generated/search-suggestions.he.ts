@@ -123,6 +123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animation-frame-extractor",
   },
   {
+    category: "pdf",
+    name: "הוספת הערות ל־PDF",
+    slug: "annotate-pdf",
+  },
+  {
     category: "developer",
     name: "מציג מניפסט APK",
     slug: "apk-manifest-viewer",

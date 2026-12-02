@@ -12,6 +12,18 @@ export type OutlineItem = {
   destination: string | unknown[] | null
   children: OutlineItem[]
 }
+export type ReaderAnnotationState = {
+  mode: number
+  canUndo: boolean
+  canRedo: boolean
+  hasSelection: boolean
+}
+type ReaderAnnotationEditor = {
+  setMode: (mode: number, isFromKeyboard: boolean) => void
+  setParameter: (type: number, value: string | number) => void
+  act: (name: "undo" | "redo" | "delete") => void
+  commit: () => void
+}
 export type Reader = {
   page: (page: number) => void
   zoom: (scale: number | "page-width" | "page-fit") => void
@@ -25,4 +37,5 @@ export type Reader = {
     signal: AbortSignal
   ) => Promise<void>
   dispose: () => void
+  editor?: ReaderAnnotationEditor
 }

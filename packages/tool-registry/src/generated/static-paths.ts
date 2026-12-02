@@ -2210,6 +2210,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "annotate-pdf",
+    language: "ar",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "de",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "en",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "es",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "fr",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "he",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "hi",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "id",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "it",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "ja",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "ko",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "ms",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "nl",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "no",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "pl",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "pt",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "ru",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "sv",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "th",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "tr",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "vi",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "zh-CN",
+  },
+  {
+    slug: "annotate-pdf",
+    language: "zh-TW",
+  },
+  {
     slug: "apk-manifest-viewer",
     language: "ar",
   },

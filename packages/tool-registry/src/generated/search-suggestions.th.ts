@@ -123,6 +123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animation-frame-extractor",
   },
   {
+    category: "pdf",
+    name: "ใส่คำอธิบายประกอบ PDF",
+    slug: "annotate-pdf",
+  },
+  {
     category: "developer",
     name: "โปรแกรมดู Manifest ของ APK",
     slug: "apk-manifest-viewer",

@@ -1,4 +1,5 @@
 import { beforeEach, expect, test, vi } from "vitest"
+import type { PDFDocumentProxy } from "pdfjs-dist"
 import { openReader } from "./reader"
 
 const mock = vi.hoisted(() => ({
@@ -302,4 +303,21 @@ test("refreshes a page revealed after a collapsed mobile reading pane", async ()
     mock.viewer.pdfDocument = null
     globalThis.ResizeObserver = original
   }
+})
+
+test("mounts an already opened PDF while leaving the document owned by its caller", async () => {
+  const { options, task } = setup(2)
+  const pdf = { numPages: 2, loadingTask: task } as unknown as PDFDocumentProxy
+  task.promise = Promise.resolve(pdf)
+  const reader = await openReader({
+    ...options,
+    pdf,
+    file: undefined,
+  })
+  expect(mock.getDocument).not.toHaveBeenCalled()
+  expect(mock.setDocument).toHaveBeenCalledWith(pdf)
+  expect(options.onChange).toHaveBeenCalledWith({ total: 2, page: 1 })
+  reader.dispose()
+  expect(mock.setDocument).toHaveBeenLastCalledWith(null)
+  expect(mock.destroy).not.toHaveBeenCalled()
 })

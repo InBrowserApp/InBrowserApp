@@ -6,27 +6,36 @@ import {
 import { openPdfDocument } from "./document"
 import { readOutline, renderThumbnail } from "./navigation"
 import { loadViewerStyles } from "./viewer-styles"
-import type { PDFDocumentProxy } from "pdfjs-dist"
-import type { Reader, ReaderState } from "./types"
+import type { AnnotationEditorUIManager, PDFDocumentProxy } from "pdfjs-dist"
+import type { Reader, ReaderAnnotationState, ReaderState } from "./types"
 
-type Options = {
-  file: Blob
+type Options = (
+  | { file: Blob; pdf?: never }
+  | { file?: never; pdf: PDFDocumentProxy }
+) & {
   container: HTMLDivElement
   signal: AbortSignal
   onChange: (state: Partial<ReaderState>) => void
   onPassword: (submit: (password: string) => void, incorrect: boolean) => void
   onError: () => void
   prepareForm?: (document: PDFDocumentProxy) => Promise<void>
+  editor?: {
+    modes: readonly number[]
+    onChange: (state: Partial<ReaderAnnotationState>) => void
+    onParams: (parameters: [number, unknown][]) => void
+  }
 }
 
 export async function openReader({
   file,
+  pdf: preloaded,
   container,
   signal: callerSignal,
   onChange,
   onPassword,
   onError,
   prepareForm,
+  editor,
 }: Options): Promise<Reader> {
   callerSignal.throwIfAborted()
   const lifetime = new AbortController()
@@ -38,7 +47,7 @@ export async function openReader({
       loadViewerStyles(),
     ])
   signal.throwIfAborted()
-  const data = new Uint8Array(await file.arrayBuffer())
+  const data = file && new Uint8Array(await file.arrayBuffer())
   signal.throwIfAborted()
   const bus = new EventBus()
   const links = new PDFLinkService({
@@ -57,7 +66,13 @@ export async function openReader({
       : AnnotationMode.ENABLE,
     ...(prepareForm
       ? { annotationEditorMode: AnnotationEditorType.DISABLE }
-      : {}),
+      : editor
+        ? {
+            annotationEditorMode: AnnotationEditorType.NONE,
+            annotationEditorHighlightColors:
+              "yellow=#fff066,green=#b2ef9f,blue=#a4d6ff,pink=#ffc8df,red=#ff9797",
+          }
+        : {}),
     maxCanvasPixels: 16_000_000,
     maxCanvasDim: 8192,
     enableAutoLinking: false,
@@ -79,7 +94,7 @@ export async function openReader({
   })
   resize.observe(container)
   links.setViewer(viewer)
-  const task = openPdfDocument(data)
+  const task = preloaded?.loadingTask ?? openPdfDocument(data!)
   let disposed = false
   const dispose = () => {
     if (disposed) return
@@ -90,11 +105,11 @@ export async function openReader({
     resize.disconnect()
     lifetime.abort()
     void viewer.l10n?.destroy().catch(() => {})
-    void task.destroy().catch(() => {})
+    if (!preloaded) void task.destroy().catch(() => {})
   }
   signal.addEventListener("abort", dispose, { once: true })
   bus.on("pagesinit", () => {
-    viewer.currentScaleValue = "page-width"
+    viewer.currentScaleValue = editor ? "page-fit" : "page-width"
   })
   bus.on("pagechanging", ({ pageNumber }: { pageNumber: number }) =>
     onChange({ page: pageNumber })
@@ -123,6 +138,52 @@ export async function openReader({
   bus.on("pagerendered", ({ error }: { error?: unknown }) => {
     if (error && !signal.aborted) onError()
   })
+  let annotationManager: AnnotationEditorUIManager | undefined
+  if (editor) {
+    bus.on(
+      "annotationeditoruimanager",
+      ({ uiManager }: { uiManager: AnnotationEditorUIManager }) => {
+        annotationManager = uiManager
+      }
+    )
+    bus.on(
+      "switchannotationeditormode",
+      (event: {
+        mode: number
+        editId?: string
+        mustEnterInEditMode?: boolean
+      }) => {
+        if (editor.modes.includes(event.mode))
+          viewer.annotationEditorMode = event
+      }
+    )
+    bus.on("annotationeditormodechanged", ({ mode }: { mode: number }) =>
+      editor.onChange({ mode })
+    )
+    bus.on(
+      "editingstateschanged",
+      ({
+        details,
+      }: {
+        details: {
+          hasSomethingToUndo: boolean
+          hasSomethingToRedo: boolean
+          hasSelectedEditor: boolean
+        }
+      }) => {
+        editor.onChange({
+          canUndo: details.hasSomethingToUndo,
+          canRedo: details.hasSomethingToRedo,
+          hasSelection: details.hasSelectedEditor,
+        })
+      }
+    )
+    bus.on(
+      "annotationeditorparamschanged",
+      ({ details }: { details: [number, unknown][] }) =>
+        editor.onParams(details)
+    )
+  }
   if (prepareForm) {
     bus.on(
       "annotationlayerrendered",
@@ -138,8 +199,10 @@ export async function openReader({
       }
     )
   }
-  task.onPassword = (submit: (password: string) => void, reason: number) =>
-    onPassword(submit, reason === PasswordResponses.INCORRECT_PASSWORD)
+  if (!preloaded) {
+    task.onPassword = (submit: (password: string) => void, reason: number) =>
+      onPassword(submit, reason === PasswordResponses.INCORRECT_PASSWORD)
+  }
   let document: PDFDocumentProxy
   try {
     document = await task.promise
@@ -152,6 +215,8 @@ export async function openReader({
     viewer.setDocument(document)
     await viewer.firstPagePromise
     signal.throwIfAborted()
+    if (editor && !annotationManager)
+      throw new Error("PDF annotation editor unavailable")
     onChange({ total: document.numPages, page: 1 })
   } catch (error) {
     dispose()
@@ -200,6 +265,19 @@ export async function openReader({
         canvas,
         AbortSignal.any([signal, thumbnailSignal])
       ),
+    editor: annotationManager && {
+      setMode: (mode, isFromKeyboard) => {
+        viewer.annotationEditorMode = { mode, isFromKeyboard }
+      },
+      setParameter: (type, value) =>
+        bus.dispatch("switchannotationeditorparams", {
+          source: viewer,
+          type,
+          value,
+        }),
+      act: (name) => bus.dispatch("editingaction", { source: viewer, name }),
+      commit: () => annotationManager!.commitOrRemove(),
+    },
     dispose,
   }
 }
