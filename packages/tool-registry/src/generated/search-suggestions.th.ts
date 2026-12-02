@@ -1178,6 +1178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
+    category: "misc",
+    name: "เครื่องมือแก้ไขบันทึกหมากล้อม SGF",
+    slug: "go-sgf-editor",
+  },
+  {
     category: "web",
     name: "ข้อมูล GPU",
     slug: "gpu-information",

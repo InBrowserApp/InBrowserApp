@@ -30231,6 +30231,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "go-sgf-editor",
+    category: "misc",
+    icon: "layout-grid",
+    tags: ["go", "SGF", "weiqi", "baduk", "kifu", "game record", "variations"],
+    locales: {
+      ar: {
+        name: "محرّر سجلات لعبة غو (SGF)",
+        description:
+          "افتح سجل مباراة غو بصيغة SGF واستعرضها نقلةً بنقلة. سجّل النقلات وتمرير الأدوار، وتصفّح التفرّعات وحرّر التعليقات. انسخ سجل SGF المحدّث أو نزّله.",
+      },
+      de: {
+        name: "SGF-Editor für Go",
+        description:
+          "Öffne eine Go-Partie als SGF-Datei und spiele sie nach. Zeichne Züge und Passzüge auf, erkunde Varianten und bearbeite Kommentare. Kopiere die bearbeitete SGF-Datei oder lade sie herunter.",
+      },
+      en: {
+        name: "Go SGF Editor",
+        description:
+          "Open and replay a Go SGF game, record moves and passes, explore variations, and edit comments. Copy or download the updated SGF file.",
+      },
+      es: {
+        name: "Editor de partidas de go (SGF)",
+        description:
+          "Abre y reproduce partidas de go en SGF. Registra jugadas y pases, explora variantes, edita comentarios y copia o descarga el archivo SGF actualizado.",
+      },
+      fr: {
+        name: "Éditeur de parties de go (SGF)",
+        description:
+          "Ouvrez et rejouez une partie de go au format SGF. Notez les coups et les passes, explorez les variantes, modifiez les commentaires et copiez ou téléchargez le SGF mis à jour.",
+      },
+      he: {
+        name: "עורך משחקי גו (SGF)",
+        description:
+          "פתחו ושחזרו משחקי גו שנשמרו בפורמט SGF. תעדו מהלכים ודילוגים, עיינו בהסתעפויות וערכו הערות. העתיקו או הורידו את ה־SGF המעודכן.",
+      },
+      hi: {
+        name: "गो SGF एडिटर",
+        description:
+          "गो की SGF बाज़ी खोलें और चालें दोबारा देखें। चालें और पास दर्ज करें, वैकल्पिक चालक्रम देखें और टिप्पणियाँ संपादित करें। बदली हुई SGF फ़ाइल कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor SGF Go (Weiqi)",
+        description:
+          "Buka dan putar ulang partai Go dari SGF. Catat langkah dan giliran yang dilewati, telusuri variasi, dan edit komentar. Salin atau unduh SGF yang telah diperbarui.",
+      },
+      it: {
+        name: "Editor di partite di Go (SGF)",
+        description:
+          "Apri e ripercorri una partita di Go in formato SGF. Registra mosse e passi, esplora le varianti, modifica i commenti e copia o scarica il file SGF aggiornato.",
+      },
+      ja: {
+        name: "囲碁棋譜エディター（SGF）",
+        description:
+          "囲碁の SGF 棋譜を開いて再生し、着手やパスの記録、変化の確認、コメントの編集ができます。編集した SGF はコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "바둑 기보 편집기 (SGF)",
+        description:
+          "바둑 SGF 기보를 열어 재생하고, 착수와 패스를 기록하며, 변화도를 살펴보고 주석을 편집하세요. 수정한 SGF를 복사하거나 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting SGF Go (Weiqi)",
+        description:
+          "Buka dan lihat semula permainan Go daripada SGF. Catat langkah dan giliran yang dilangkau, terokai variasi dan sunting ulasan. Salin atau muat turun SGF yang dikemas kini.",
+      },
+      nl: {
+        name: "SGF-editor voor go",
+        description:
+          "Open een go-partij als SGF-bestand en speel die na. Leg zetten en passen vast, bekijk varianten en bewerk opmerkingen. Kopieer of download de bijgewerkte SGF.",
+      },
+      no: {
+        name: "SGF-redigering for Go",
+        description:
+          "Åpne et Go-parti fra en SGF-fil og spill gjennom det. Registrer trekk og pass, følg varianter og rediger kommentarer. Kopier eller last ned den oppdaterte SGF-filen.",
+      },
+      pl: {
+        name: "Edytor partii go (SGF)",
+        description:
+          "Otwórz i odtwórz partię go z pliku SGF. Zapisuj ruchy i pasy, przeglądaj warianty i edytuj komentarze. Skopiuj lub pobierz zaktualizowany zapis SGF.",
+      },
+      pt: {
+        name: "Editor de partidas de Go (SGF)",
+        description:
+          "Abra e reveja partidas de Go em SGF. Registre lances e passes, explore variantes, edite comentários e copie ou baixe o arquivo SGF atualizado.",
+      },
+      ru: {
+        name: "Редактор партий го (SGF)",
+        description:
+          "Открывайте и просматривайте партии го из SGF. Записывайте ходы и пасы, разбирайте варианты и редактируйте комментарии. Копируйте или скачивайте обновлённую запись SGF.",
+      },
+      sv: {
+        name: "SGF-redigerare för go",
+        description:
+          "Öppna och spela igenom ett goparti från en SGF-fil. Registrera drag och pass, följ varianter och redigera kommentarer. Kopiera eller ladda ned den uppdaterade SGF-filen.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขบันทึกหมากล้อม SGF",
+        description:
+          "เปิดไฟล์ SGF เพื่อดูเกมหมากล้อมย้อนหลัง บันทึกการเดินหมากและการผ่านตา ดูแนวเดินทางเลือก และแก้ไขคำอธิบาย คัดลอกหรือดาวน์โหลดไฟล์ SGF ที่แก้ไขแล้ว",
+      },
+      tr: {
+        name: "Go SGF Düzenleyicisi",
+        description:
+          "SGF biçimindeki Go partilerini açıp adım adım izleyin. Hamleleri ve pasları kaydedin, varyantları inceleyin ve yorumları düzenleyin. Güncellenen SGF kaydını kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa kỳ phổ cờ vây (SGF)",
+        description:
+          "Mở và xem lại ván cờ vây từ tệp SGF, ghi các nước đi và lượt bỏ qua, theo dõi các biến và sửa chú thích. Sao chép hoặc tải tệp SGF đã chỉnh sửa.",
+      },
+      "zh-CN": {
+        name: "围棋棋谱编辑器（SGF）",
+        description:
+          "打开 SGF 棋谱并逐手回放，记录落子和停一手，查看变化并编辑注释。支持复制棋谱文本或下载更新后的 SGF 文件。",
+      },
+      "zh-TW": {
+        name: "圍棋棋譜編輯器（SGF）",
+        description:
+          "開啟 SGF 棋譜並逐手重播，記錄落子與停一手、瀏覽變化並編輯註解。可複製棋譜文字或下載更新後的 SGF 檔案。",
+      },
+    },
+  },
+  {
     slug: "gpu-information",
     category: "web",
     icon: "cpu",

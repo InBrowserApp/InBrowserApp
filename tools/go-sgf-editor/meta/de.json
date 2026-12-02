@@ -1,0 +1,4 @@
+{
+  "name": "SGF-Editor für Go",
+  "description": "Öffne eine Go-Partie als SGF-Datei und spiele sie nach. Zeichne Züge und Passzüge auf, erkunde Varianten und bearbeite Kommentare. Kopiere die bearbeitete SGF-Datei oder lade sie herunter."
+}

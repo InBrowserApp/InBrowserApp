@@ -1178,6 +1178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
+    category: "misc",
+    name: "圍棋棋譜編輯器（SGF）",
+    slug: "go-sgf-editor",
+  },
+  {
     category: "web",
     name: "GPU 資訊",
     slug: "gpu-information",

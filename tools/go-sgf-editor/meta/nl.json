@@ -1,0 +1,4 @@
+{
+  "name": "SGF-editor voor go",
+  "description": "Open een go-partij als SGF-bestand en speel die na. Leg zetten en passen vast, bekijk varianten en bewerk opmerkingen. Kopieer of download de bijgewerkte SGF."
+}

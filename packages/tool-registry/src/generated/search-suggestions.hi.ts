@@ -1178,6 +1178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
+    category: "misc",
+    name: "गो SGF एडिटर",
+    slug: "go-sgf-editor",
+  },
+  {
     category: "web",
     name: "GPU जानकारी",
     slug: "gpu-information",

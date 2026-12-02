@@ -1,0 +1,4 @@
+{
+  "name": "SGF-redigerare för go",
+  "description": "Öppna och spela igenom ett goparti från en SGF-fil. Registrera drag och pass, följ varianter och redigera kommentarer. Kopiera eller ladda ned den uppdaterade SGF-filen."
+}

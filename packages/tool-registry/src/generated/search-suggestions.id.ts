@@ -1178,6 +1178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
+    category: "misc",
+    name: "Editor SGF Go (Weiqi)",
+    slug: "go-sgf-editor",
+  },
+  {
     category: "web",
     name: "Informasi GPU",
     slug: "gpu-information",

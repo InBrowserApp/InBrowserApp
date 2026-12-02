@@ -21622,6 +21622,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "go-sgf-editor",
+    language: "ar",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "de",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "en",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "es",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "fr",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "he",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "hi",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "id",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "it",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "ja",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "ko",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "ms",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "nl",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "no",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "pl",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "pt",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "ru",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "sv",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "th",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "tr",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "vi",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "go-sgf-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "gpu-information",
     language: "ar",
   },
