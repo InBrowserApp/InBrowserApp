@@ -700,6 +700,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/ripemd320-hash-text-or-file/page"),
   "robots-txt-generator": () => import("@tool/robots-txt-generator/page"),
   "roman-numeral-converter": () => import("@tool/roman-numeral-converter/page"),
+  "room-mode-calculator": () => import("@tool/room-mode-calculator/page"),
   "rot-cipher": () => import("@tool/rot-cipher/page"),
   "rotating-shift-schedule-generator": () =>
     import("@tool/rotating-shift-schedule-generator/page"),

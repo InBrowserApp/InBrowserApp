@@ -51338,6 +51338,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "room-mode-calculator",
+    language: "ar",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "de",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "en",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "es",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "fr",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "he",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "hi",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "id",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "it",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "ja",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "ko",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "ms",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "nl",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "no",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "pl",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "pt",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "ru",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "sv",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "th",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "tr",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "vi",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "rot-cipher",
     language: "ar",
   },

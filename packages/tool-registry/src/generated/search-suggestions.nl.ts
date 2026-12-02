@@ -2793,6 +2793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "audio",
+    name: "Ruimtemodi berekenen",
+    slug: "room-mode-calculator",
+  },
+  {
     category: "web",
     name: "ROT-cijfer Versleutelen & Ontsleutelen",
     slug: "rot-cipher",

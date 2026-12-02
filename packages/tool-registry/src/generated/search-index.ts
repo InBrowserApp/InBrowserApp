@@ -71566,6 +71566,135 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "room-mode-calculator",
+    category: "audio",
+    icon: "box",
+    tags: [
+      "room mode calculator",
+      "room acoustics",
+      "standing waves",
+      "room resonances",
+      "acoustic treatment",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الأنماط الصوتية للغرفة",
+        description:
+          "احسب أدنى ترددات الرنين في غرفة مستطيلة. استكشف الأنماط المحورية والمماسية والمائلة على خريطة تفاعلية لضغط الموجات الواقفة.",
+      },
+      de: {
+        name: "Raummoden-Rechner",
+        description:
+          "Berechne die tiefsten Resonanzfrequenzen eines rechteckigen Raums. Untersuche axiale, tangentiale und schräge Raummoden auf einer interaktiven Schalldruckkarte für stehende Wellen.",
+      },
+      en: {
+        name: "Room Mode Calculator",
+        description:
+          "Calculate the lowest resonant frequencies of a rectangular room. Explore axial, tangential, and oblique modes on an interactive standing wave pressure map.",
+      },
+      es: {
+        name: "Calculadora de modos propios de una sala",
+        description:
+          "Calcula las frecuencias de resonancia más bajas de una sala rectangular. Explora los modos axiales, tangenciales y oblicuos en un mapa interactivo de presión de las ondas estacionarias.",
+      },
+      fr: {
+        name: "Calculateur des modes propres d’une pièce",
+        description:
+          "Calculez les fréquences de résonance les plus basses d’une pièce rectangulaire. Explorez les modes axiaux, tangentiels et obliques sur une carte interactive de pression des ondes stationnaires.",
+      },
+      he: {
+        name: "מחשבון אופני תהודה בחדר",
+        description:
+          "חשבו את תדרי התהודה הנמוכים של חדר מלבני. חקרו אופנים ציריים, משיקיים ואלכסוניים במפת לחץ אינטראקטיבית של גל עומד.",
+      },
+      hi: {
+        name: "रूम मोड कैलकुलेटर",
+        description:
+          "आयताकार कमरे की सबसे कम अनुनाद फ़्रीक्वेंसी निकालें। स्थायी तरंग के इंटरैक्टिव दबाव मानचित्र पर अक्षीय, स्पर्शरेखीय और तिर्यक मोड देखें।",
+      },
+      id: {
+        name: "Kalkulator Mode Akustik Ruangan",
+        description:
+          "Hitung frekuensi resonansi terendah pada ruangan berbentuk balok. Jelajahi mode aksial, tangensial, dan oblik pada peta tekanan bunyi gelombang berdiri yang interaktif.",
+      },
+      it: {
+        name: "Calcolatore dei modi acustici di una stanza",
+        description:
+          "Calcola le frequenze di risonanza più basse di una stanza rettangolare. Esplora i modi assiali, tangenziali e obliqui con una mappa interattiva della pressione delle onde stazionarie.",
+      },
+      ja: {
+        name: "ルームモード計算機",
+        description:
+          "直方体の部屋の低い共鳴周波数を計算します。定在波の音圧分布図を操作して、軸方向、接線方向、斜めの各モードを確認できます。",
+      },
+      ko: {
+        name: "룸 모드 계산기",
+        description:
+          "직육면체 방의 낮은 공진 주파수를 계산하세요. 대화형 정상파 음압 분포도에서 축, 접선, 경사 모드를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Mod Akustik Bilik",
+        description:
+          "Kira frekuensi resonans terendah dalam bilik berbentuk kuboid. Terokai mod paksi, tangen dan serong pada peta tekanan bunyi gelombang pegun interaktif.",
+      },
+      nl: {
+        name: "Ruimtemodi berekenen",
+        description:
+          "Bereken de laagste resonantiefrequenties van een rechthoekige ruimte. Bekijk axiale, tangentiële en schuine modi op een interactieve drukkaart van staande golven.",
+      },
+      no: {
+        name: "Beregn rommoder",
+        description:
+          "Beregn de laveste resonansfrekvensene i et rektangulært rom. Utforsk aksielle, tangentielle og oblike rommoder på et interaktivt trykkart over stående bølger.",
+      },
+      pl: {
+        name: "Kalkulator modów pomieszczenia",
+        description:
+          "Oblicz najniższe częstotliwości rezonansowe prostokątnego pomieszczenia. Zobacz mody osiowe, styczne i ukośne na interaktywnej mapie amplitudy ciśnienia fali stojącej.",
+      },
+      pt: {
+        name: "Calculadora de modos acústicos de uma sala",
+        description:
+          "Calcule as frequências de ressonância mais baixas de uma sala retangular. Explore os modos axiais, tangenciais e oblíquos em um mapa interativo da pressão das ondas estacionárias.",
+      },
+      ru: {
+        name: "Калькулятор мод помещения",
+        description:
+          "Рассчитайте низшие резонансные частоты прямоугольного помещения. Исследуйте осевые, тангенциальные и косые моды на интерактивной карте звукового давления стоячей волны.",
+      },
+      sv: {
+        name: "Beräkna rumsmoder",
+        description:
+          "Beräkna de lägsta resonansfrekvenserna i ett rektangulärt rum. Utforska axiella, tangentiella och sneda rumsmoder på en interaktiv tryckkarta över stående vågor.",
+      },
+      th: {
+        name: "เครื่องคำนวณโหมดเสียงในห้อง",
+        description:
+          "คำนวณความถี่สั่นพ้องต่ำสุดของห้องทรงสี่เหลี่ยมมุมฉาก สำรวจโหมดแนวแกน แนวสัมผัส และแนวเฉียงบนแผนที่ความดันเสียงของคลื่นนิ่งแบบโต้ตอบ",
+      },
+      tr: {
+        name: "Oda Modu Hesaplayıcısı",
+        description:
+          "Dikdörtgen bir odanın en düşük rezonans frekanslarını hesaplayın. Eksenel, teğetsel ve eğik modları etkileşimli duran dalga basınç haritasında inceleyin.",
+      },
+      vi: {
+        name: "Tính tần số cộng hưởng phòng",
+        description:
+          "Tính các tần số cộng hưởng thấp nhất của phòng hình hộp chữ nhật. Khảo sát mode dọc trục, tiếp tuyến và xiên trên bản đồ áp suất âm của sóng đứng.",
+      },
+      "zh-CN": {
+        name: "房间驻波计算器",
+        description:
+          "计算矩形房间的低频共振频率，在可交互的驻波声压分布图上查看轴向、切向和斜向模态。",
+      },
+      "zh-TW": {
+        name: "室內駐波計算器",
+        description:
+          "計算矩形房間的低頻共振頻率，透過互動式駐波聲壓分布圖探索軸向、切向與斜向模態。",
+      },
+    },
+  },
+  {
     slug: "rot-cipher",
     category: "web",
     icon: "lock",

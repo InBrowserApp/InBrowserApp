@@ -2793,6 +2793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "audio",
+    name: "Oda Modu Hesaplayıcısı",
+    slug: "room-mode-calculator",
+  },
+  {
     category: "web",
     name: "ROT Şifre Şifreleme & Şifre Çözme",
     slug: "rot-cipher",

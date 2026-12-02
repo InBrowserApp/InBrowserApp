@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de modos acústicos de uma sala",
+  "description": "Calcule as frequências de ressonância mais baixas de uma sala retangular. Explore os modos axiais, tangenciais e oblíquos em um mapa interativo da pressão das ondas estacionárias."
+}

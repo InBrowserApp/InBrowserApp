@@ -2793,6 +2793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "audio",
+    name: "Tính tần số cộng hưởng phòng",
+    slug: "room-mode-calculator",
+  },
+  {
     category: "web",
     name: "Mã hóa ROT Mã hóa & Giải mã",
     slug: "rot-cipher",
