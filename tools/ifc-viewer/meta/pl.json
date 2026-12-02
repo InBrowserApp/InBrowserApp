@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka plików IFC",
+  "description": "Otwieraj modele BIM w formacie IFC w przeglądarce. Obracaj, przesuwaj i powiększaj widok 3D, a potem wybieraj elementy budynku, aby sprawdzić ich typ IFC, GlobalId i właściwości."
+}

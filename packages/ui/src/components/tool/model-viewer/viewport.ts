@@ -198,6 +198,7 @@ export function createModelViewport(
       render()
     },
     pick: measurement.pick,
+    pickObject: measurement.pickObject,
     showMeasurement(points: Vector3[]) {
       measurement.show(points)
       render()

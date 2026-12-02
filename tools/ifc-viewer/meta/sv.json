@@ -1,0 +1,4 @@
+{
+  "name": "IFC-visare",
+  "description": "Öppna BIM-modeller i IFC-format i webbläsaren. Rotera, panorera och zooma i 3D-vyn. Välj byggdelar för att granska deras IFC-typ, GlobalId och egenskaper."
+}

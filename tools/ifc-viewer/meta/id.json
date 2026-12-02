@@ -1,0 +1,4 @@
+{
+  "name": "Penampil IFC",
+  "description": "Buka model BIM berformat IFC di browser. Putar, geser, dan perbesar atau perkecil tampilan 3D, lalu pilih elemen bangunan untuk memeriksa tipe IFC, GlobalId, dan propertinya."
+}

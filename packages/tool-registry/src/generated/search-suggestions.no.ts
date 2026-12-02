@@ -1309,6 +1309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "IFC-viser",
+    slug: "ifc-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "IGES til STEP-konverterer",
     slug: "iges-to-step-converter",
   },

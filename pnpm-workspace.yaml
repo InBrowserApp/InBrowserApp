@@ -423,6 +423,7 @@ catalog:
   upng-js: ^2.1.0
   verovio: 6.4.1
   vitest: ^5.1.0
+  web-ifc: 0.0.81
   vtracer-wasm: 0.1.0
   wanakana: ^5.3.1
   webrtc-ips: ^0.2.0
