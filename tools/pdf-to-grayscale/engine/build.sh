@@ -19,6 +19,7 @@ fetch fynepdf https://github.com/fynepdf/fynepdf-grayscale.git 8416134155cf9a207
 fetch qpdf https://github.com/qpdf/qpdf.git 4eba95899886e851cc41d76886483b347612f2a8
 fetch openjpeg https://github.com/uclouvain/openjpeg.git 6c4a29b00211eb0430fa0e5e890f1ce5c80f409f
 fetch lcms https://github.com/mm2/Little-CMS.git 7717fce0d85447ef3b2df0cca2e99207c15eeecd
+git -C "$work/fynepdf" apply --unidiff-zero "$engine/pdf-structure.patch"
 
 embuilder build zlib libjpeg
 sysroot="$(em-config CACHE)/sysroot"

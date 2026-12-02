@@ -15,7 +15,7 @@ import type { Messages } from "./types"
 type Source =
   | { status: "opening"; name: string }
   | { status: "failed"; name: string; error: "openError" | "protected" }
-  | { status: "ready"; file: File; pdf: PDFDocumentProxy }
+  | { status: "ready"; file: File; pdf: PDFDocumentProxy; sample: boolean }
 
 type Job =
   | { status: "working" }
@@ -55,6 +55,12 @@ export default function Client({
     []
   )
 
+  useEffect(() => {
+    if (ready?.sample && document.activeElement === document.body) {
+      startButton.current?.focus()
+    }
+  }, [ready])
+
   function clearConversion() {
     conversion.current?.abort()
     conversion.current = null
@@ -66,6 +72,7 @@ export default function Client({
     const reader = new AbortController()
     reading.current = reader
     const { signal } = reader
+    const sample = !file
     const name = file?.name ?? "sample-colors.pdf"
     clearConversion()
     setSource({ status: "opening", name })
@@ -81,7 +88,7 @@ export default function Client({
         })
       }
       const pdf = await openEditablePdf(file, signal)
-      if (!signal.aborted) setSource({ status: "ready", file, pdf })
+      if (!signal.aborted) setSource({ status: "ready", file, pdf, sample })
     } catch (error) {
       if (signal.aborted) return
       setSource({
@@ -104,6 +111,7 @@ export default function Client({
     const run = new AbortController()
     conversion.current = run
     const { signal } = run
+    startButton.current?.focus()
     setJob({ status: "working" })
     try {
       const { convertPdf } = await import("./engine/run")
@@ -197,6 +205,7 @@ export default function Client({
             }}
             rangeError={rangeError}
             busy={busy}
+            hasResult={Boolean(converted)}
             start={() => void start()}
             cancel={() => {
               clearConversion()

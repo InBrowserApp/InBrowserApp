@@ -1,0 +1,114 @@
+--- a/src/common.h
++++ b/src/common.h
+@@ -11,0 +12 @@
++#include <qpdf/QPDFFormFieldObjectHelper.hh>
+@@ -101 +102 @@
+-    if (IsName(field.getKey("/FT"), "/Sig") && field.getKey("/V").isDictionary())
++    if (field.getKey("/V").isDictionary() && QPDFFormFieldObjectHelper(field).getInheritableFieldValueAsName("/FT") == "/Sig")
+--- a/src/grayscale.cpp
++++ b/src/grayscale.cpp
+@@ -5,0 +6 @@
++#include <map>
+@@ -11,0 +13 @@
++#include <qpdf/QPDFFormFieldObjectHelper.hh>
+@@ -17,0 +20,67 @@
++
++// A selected widget needs its own appearance defaults when other widgets
++// continue using the original field or form defaults.
++static void LocalizeWidgetDefaults(QPDFPageObjectHelper &page) {
++  QPDFObjectHandle annotations = page.getObjectHandle().getKey("/Annots");
++  for (int index = 0; annotations.isArray() && index < annotations.getArrayNItems(); ++index) {
++    QPDFObjectHandle widget = annotations.getArrayItem(index);
++    if (!widget.isDictionary() || !IsName(widget.getKey("/Subtype"), "/Widget") || widget.getKey("/DA").isString())
++      continue;
++    const std::string appearance = QPDFFormFieldObjectHelper(widget).getDefaultAppearance();
++    if (!appearance.empty())
++      widget.replaceKey("/DA", QPDFObjectHandle::newString(appearance));
++  }
++}
++
++using LayerReferences = std::map<QPDFObjGen, QPDFObjectHandle>;
++
++// A copied resource must still refer to the original layer objects named by
++// the document's visibility configurations.
++static LayerReferences LayerCopies(QPDF &target, QPDF &source) {
++  LayerReferences copies;
++  QPDFObjectHandle properties = target.getRoot().getKey("/OCProperties");
++  if (!properties.isDictionary())
++    return copies;
++  QPDFObjectHandle groups = properties.getKey("/OCGs");
++  for (int index = 0; groups.isArray() && index < groups.getArrayNItems(); ++index) {
++    QPDFObjectHandle group = groups.getArrayItem(index);
++    if (!group.isIndirect())
++      continue;
++    QPDFObjectHandle other = source.getObject(group.getObjGen());
++    if (!other.isDictionary())
++      continue;
++    QPDFObjectHandle copy = target.copyForeignObject(other);
++    copies.emplace(copy.getObjGen(), group);
++  }
++  return copies;
++}
++
++static QPDFObjectHandle RestoreLayers(QPDFObjectHandle object, const LayerReferences &layers, std::set<QPDFObjGen> &seen) {
++  if (layers.empty())
++    return object;
++  if (object.isIndirect()) {
++    const QPDFObjGen id = object.getObjGen();
++    if (auto found = layers.find(id); found != layers.end())
++      return found->second;
++    if (!seen.insert(id).second)
++      return object;
++  }
++  if (object.isArray()) {
++    for (int index = 0; index < object.getArrayNItems(); ++index) {
++      QPDFObjectHandle child = object.getArrayItem(index);
++      QPDFObjectHandle restored = RestoreLayers(child, layers, seen);
++      if (!child.isSameObjectAs(restored))
++        object.setArrayItem(index, restored);
++    }
++  } else {
++    QPDFObjectHandle dict = object.isStream() ? object.getDict() : object;
++    if (dict.isDictionary())
++      for (const std::string &key : dict.getKeys()) {
++        QPDFObjectHandle child = dict.getKey(key);
++        QPDFObjectHandle restored = RestoreLayers(child, layers, seen);
++        if (!child.isSameObjectAs(restored))
++          dict.replaceKey(key, restored);
++      }
++  }
++  return object;
++}
+@@ -63,2 +132,11 @@
+-      for (const int index : chosen)
+-        converter.Page(gray_pages[static_cast<size_t>(index)]);
++      for (const int index : chosen) {
++        QPDFPageObjectHelper &page = gray_pages[static_cast<size_t>(index)];
++        if (options.drawings)
++          LocalizeWidgetDefaults(page);
++        converter.Page(page);
++      }
++      const LayerReferences layers = LayerCopies(q, gray_copy);
++      std::set<QPDFObjGen> restored;
++      const auto copy = [&](QPDFObjectHandle object) {
++        return RestoreLayers(Foreign(q, gray_copy, object), layers, restored);
++      };
+@@ -70 +148 @@
+-            target.replaceKey(key, Foreign(q, gray_copy, source.getKey(key)));
++            target.replaceKey(key, copy(source.getKey(key)));
+@@ -81 +159 @@
+-              annotation.replaceKey(key, Foreign(q, gray_copy, gray.getKey(key)));
++              annotation.replaceKey(key, copy(gray.getKey(key)));
+--- a/src/colour.cpp
++++ b/src/colour.cpp
+@@ -1184,0 +1185,8 @@
++    const Kind kind = KindOf(space, resources);
++    // Keep the original component count when a soft mask contains a matte.
++    // Reducing the image samples would leave the original matte invalid.
++    QPDFObjectHandle mask = dict.getKey("/SMask");
++    if (gray_ && kind != Kind::Gray && kind != Kind::Indexed && mask.isStream() && mask.getDict().getKey("/Matte").isArray()) {
++      Wrap(image, kind);
++      return;
++    }
+@@ -1189 +1196,0 @@
+-    const Kind kind = KindOf(space, resources);

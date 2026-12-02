@@ -16,6 +16,7 @@ export function ConvertControls({
   setRange,
   rangeError,
   busy,
+  hasResult,
   start,
   cancel,
   startButton,
@@ -25,6 +26,7 @@ export function ConvertControls({
   setRange: (value: string) => void
   rangeError?: string
   busy: boolean
+  hasResult: boolean
   start: () => void
   cancel: () => void
   startButton: RefObject<HTMLButtonElement | null>
@@ -67,6 +69,7 @@ export function ConvertControls({
         <Button
           ref={startButton}
           type="submit"
+          variant={hasResult ? "outline" : "default"}
           aria-disabled={busy}
           className="min-h-11 max-w-full whitespace-normal"
         >
