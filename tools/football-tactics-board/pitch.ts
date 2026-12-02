@@ -13,6 +13,8 @@ export const footballPitch: TacticsSurface = {
   padding: PADDING,
   background: "#104a35",
   pathColors: { run: "#ffd27a", pass: "#fffdf3", outline: "#16392e" },
+  focusColor: "#fff",
+  selectionColor: "#ffe6a3",
   drawField: drawPitch,
   drawBall,
 }

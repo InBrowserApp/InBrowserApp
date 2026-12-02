@@ -12,6 +12,8 @@ import type {
 export type TacticsSurface = BoardDimensions & {
   background: string
   pathColors: Record<ArrowKind, string> & { outline: string }
+  focusColor: string
+  selectionColor: string
   drawField: (context: CanvasRenderingContext2D) => void
   drawBall: (
     context: CanvasRenderingContext2D,
@@ -152,7 +154,7 @@ function drawMarker(
   const { x, y } = marker.point
   if (selected) {
     markerOutline(context, marker, radius + 0.55)
-    context.strokeStyle = "#ffe6a3"
+    context.strokeStyle = surface.selectionColor
     context.lineWidth = 0.34
     context.stroke()
   }

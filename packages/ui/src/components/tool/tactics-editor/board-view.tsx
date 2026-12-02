@@ -29,7 +29,7 @@ const KEYS: Record<string, Point> = {
   ArrowDown: { x: 0, y: 1 },
 }
 const TARGET =
-  "absolute grid size-6 -translate-x-1/2 -translate-y-1/2 cursor-grab touch-none place-items-center rounded-full outline-offset-1 active:cursor-grabbing focus-visible:outline-2 focus-visible:outline-white sm:size-8"
+  "absolute grid size-6 -translate-x-1/2 -translate-y-1/2 cursor-grab touch-none place-items-center rounded-full outline-offset-1 active:cursor-grabbing focus-visible:outline-2 sm:size-8"
 
 type Gesture = { pointer: number; preview: Point | null } & (
   | { type: "move"; marker: Marker; offset: Point }
@@ -42,6 +42,7 @@ function coordinates({ x, y }: Point, surface: TacticsSurface) {
   return {
     left: `${((x + surface.padding) / width) * 100}%`,
     top: `${((y + surface.padding) / height) * 100}%`,
+    outlineColor: surface.focusColor,
   }
 }
 

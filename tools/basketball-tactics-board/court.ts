@@ -63,9 +63,10 @@ function paintEnd(context: CanvasRenderingContext2D) {
   context.stroke()
 }
 
-function paintCourt(context: CanvasRenderingContext2D, full: boolean) {
-  const width = full ? LENGTH : WIDTH
-  const height = full ? WIDTH : HALF_LENGTH
+function paintCourt(
+  context: CanvasRenderingContext2D,
+  { full, width, height }: { full: boolean; width: number; height: number }
+) {
   const scale = BOARD_WIDTH / width
   const padding = PADDING / scale
   context.save()
@@ -85,14 +86,15 @@ function paintCourt(context: CanvasRenderingContext2D, full: boolean) {
   context.lineWidth = 0.055
 
   if (full) {
-    context.save()
-    context.transform(0, 1, 1, 0, 0, 0)
-    paintEnd(context)
-    context.restore()
-    context.save()
-    context.transform(0, 1, -1, 0, LENGTH, 0)
-    paintEnd(context)
-    context.restore()
+    for (const [direction, baseline] of [
+      [1, 0],
+      [-1, width],
+    ] as const) {
+      context.save()
+      context.transform(0, 1, direction, 0, baseline, 0)
+      paintEnd(context)
+      context.restore()
+    }
     context.beginPath()
     context.moveTo(HALF_LENGTH, -0.15)
     context.lineTo(HALF_LENGTH, WIDTH + 0.15)
@@ -145,25 +147,27 @@ function drawBall(
   context.stroke()
 }
 
-export const HALF_COURT: TacticsSurface = {
-  width: BOARD_WIDTH,
-  height: (BOARD_WIDTH * HALF_LENGTH) / WIDTH,
-  padding: PADDING,
-  background: BACKGROUND,
-  pathColors: PATH_COLORS,
-  drawField: (context) => paintCourt(context, false),
-  drawBall,
+function createCourt(full: boolean): TacticsSurface {
+  const dimensions = {
+    full,
+    width: full ? LENGTH : WIDTH,
+    height: full ? WIDTH : HALF_LENGTH,
+  }
+  return {
+    width: BOARD_WIDTH,
+    height: (BOARD_WIDTH * dimensions.height) / dimensions.width,
+    padding: PADDING,
+    background: BACKGROUND,
+    pathColors: PATH_COLORS,
+    focusColor: "#34224e",
+    selectionColor: "#503668",
+    drawField: (context) => paintCourt(context, dimensions),
+    drawBall,
+  }
 }
 
-export const FULL_COURT: TacticsSurface = {
-  width: BOARD_WIDTH,
-  height: (BOARD_WIDTH * WIDTH) / LENGTH,
-  padding: PADDING,
-  background: BACKGROUND,
-  pathColors: PATH_COLORS,
-  drawField: (context) => paintCourt(context, true),
-  drawBall,
-}
+export const HALF_COURT = createCourt(false)
+export const FULL_COURT = createCourt(true)
 
 export const HALF_EXAMPLE = exampleBoard(
   [
