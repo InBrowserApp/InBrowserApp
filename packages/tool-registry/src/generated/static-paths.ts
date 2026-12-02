@@ -42782,6 +42782,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "odt-docx-converter",
+    language: "ar",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "de",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "en",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "es",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "fr",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "he",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "hi",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "id",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "it",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "ja",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "ko",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "ms",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "nl",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "no",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "pl",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "pt",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "ru",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "sv",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "th",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "tr",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "vi",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "odt-docx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "odt-to-pdf-converter",
     language: "ar",
   },

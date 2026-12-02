@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Chọn tệp ODT hoặc DOCX",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây",
+  "convert": "Chuyển sang {format}",
+  "download": "Tải {format} xuống",
+  "cancel": "Hủy",
+  "opening": "Đang mở tài liệu…",
+  "engineLoading": "Đang tải bộ chuyển đổi…",
+  "converting": "Đang chuyển đổi tài liệu…",
+  "invalid": "Không chuyển đổi được tài liệu này. Hãy chọn tệp .odt hoặc .docx hợp lệ.",
+  "protected": "Tài liệu này cần mật khẩu để mở. Trước tiên, hãy lưu bản sao không mã hóa.",
+  "unsupported": "Tài liệu này có nội dung liên kết hoặc nội dung chưa được hỗ trợ. Hãy lưu bản sao ODT hoặc DOCX trên thiết bị rồi thử lại.",
+  "resource": "Trình duyệt đã hết bộ nhớ trong khi chuyển đổi tài liệu. Hãy thử tệp nhỏ hơn.",
+  "engineUnavailable": "Không tải được bộ chuyển đổi. Hãy thử tải lại trang bằng trình duyệt phiên bản mới."
+}

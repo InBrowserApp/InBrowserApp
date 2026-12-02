@@ -1,0 +1,16 @@
+{
+  "chooseFile": "ODT veya DOCX dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Ya da buraya sürükleyip bırakın",
+  "convert": "{format} biçimine dönüştür",
+  "download": "{format} indir",
+  "cancel": "İptal",
+  "opening": "Belge açılıyor…",
+  "engineLoading": "Dönüştürme motoru yükleniyor…",
+  "converting": "Belge dönüştürülüyor…",
+  "invalid": "Belge dönüştürülemedi. Geçerli bir .odt veya .docx dosyası seçin.",
+  "protected": "Bu belgeyi açmak için parola gerekiyor. Önce şifrelenmemiş bir kopya kaydedin.",
+  "unsupported": "Belgede desteklenmeyen veya bağlantılı içerik var. ODT ya da DOCX biçiminde yerel bir kopya kaydedip tekrar deneyin.",
+  "resource": "Belge dönüştürülürken tarayıcınızın belleği yetersiz kaldı. Daha küçük bir dosya deneyin.",
+  "engineUnavailable": "Dönüştürücü yüklenemedi. Sayfayı güncel bir tarayıcıda yeniden yüklemeyi deneyin."
+}

@@ -2,6 +2,8 @@ import { inspectDocument } from "@workspace/legacy-doc"
 import { failureCode } from "./editable-messages"
 import type { Reply, Request } from "./editable-messages"
 import { inspectLegacyPresentation } from "./inspect-ppt"
+import { inspectWriterPackage } from "./inspect-writer-package"
+import { createOdtEngineUrl } from "./odt-engine"
 import { loadAssets } from "./load-assets"
 import { bootstrap, guard } from "./scripts"
 
@@ -9,18 +11,25 @@ type EngineReply = Reply | { documentResourceBlocked: true }
 
 self.onmessage = async ({ data }: MessageEvent<Request>) => {
   let url: string | undefined
+  let odtEngineUrl: string | undefined
   let engine: Worker | undefined
   let loading = false
   try {
     if (data.format === "ppt")
       inspectLegacyPresentation(data.input, { includeNotes: true })
-    else inspectDocument(data.input, "document.doc", "binary")
+    else if (data.format === "doc")
+      inspectDocument(data.input, "document.doc", "binary")
+    else inspectWriterPackage(data.input, data.format)
     self.postMessage({
       type: "progress",
       stage: "engineLoading",
     } satisfies Reply)
     loading = true
     const assets = await loadAssets()
+    if (data.output === "odt") {
+      odtEngineUrl = await createOdtEngineUrl(assets.engine)
+      assets.engine = odtEngineUrl
+    }
     url = URL.createObjectURL(
       new Blob([guard, "\n", bootstrap], { type: "text/javascript" })
     )
@@ -60,5 +69,6 @@ self.onmessage = async ({ data }: MessageEvent<Request>) => {
   } finally {
     engine?.terminate()
     if (url) URL.revokeObjectURL(url)
+    if (odtEngineUrl) URL.revokeObjectURL(odtEngineUrl)
   }
 }

@@ -21,6 +21,7 @@ type State =
 const mime: Record<EditableFormat["output"], string> = {
   docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
   pptx: "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+  odt: "application/vnd.oasis.opendocument.text",
 }
 
 type Messages = Record<
@@ -37,17 +38,27 @@ type Messages = Record<
 >
 
 export function OfficeFormatConverter({
-  format,
+  formats,
   messages: m,
 }: {
-  format: EditableFormat
+  formats: readonly [EditableFormat, ...EditableFormat[]]
   messages: Messages
 }) {
-  const extension = `.${format.format}`
   const job = useRef<AbortController | null>(null)
   const action = useRef<HTMLButtonElement>(null)
   const [source, setSource] = useState<File | null>(null)
   const [state, setState] = useState<State | null>(null)
+  const sourceName = source?.name ?? ""
+  const lowerName = sourceName.toLowerCase()
+  const selectedFormat = formats.find(({ format }) =>
+    lowerName.endsWith("." + format)
+  )
+  const format =
+    selectedFormat ?? (formats.length === 1 ? formats[0] : undefined)
+  const allowed = formats.map(({ format }) => "." + format)
+  const outputName = format?.output.toUpperCase() ?? ""
+  const convertLabel = m.convert.replace("{format}", outputName)
+  const downloadLabel = m.download.replace("{format}", outputName)
 
   useEffect(() => () => job.current?.abort(), [])
 
@@ -68,7 +79,7 @@ export function OfficeFormatConverter({
   }
 
   async function convert() {
-    if (!source || job.current) return
+    if (!source || !format || job.current) return
     const controller = new AbortController()
     const { signal } = controller
     const update = (value: State) => {
@@ -94,20 +105,21 @@ export function OfficeFormatConverter({
     }
   }
 
-  const sourceName = source?.name ?? ""
-  const basename = sourceName.toLowerCase().endsWith(extension)
-    ? sourceName.slice(0, -extension.length)
+  const basename = selectedFormat
+    ? sourceName.slice(0, -selectedFormat.format.length - 1)
     : sourceName
   const busy = state?.kind === "working"
   const ready = state?.kind === "ready"
+  const error =
+    state?.kind === "error" ? m[state.code] : source && !format ? m.invalid : ""
 
   return (
     <div className="min-w-0 space-y-4">
       <FileDropPicker
         name={sourceName}
         compactName
-        accept={extension}
-        formats={extension}
+        accept={allowed.join(",")}
+        formats={allowed.join(", ")}
         icon={FileText}
         labels={{
           chooseFile: m.chooseFile,
@@ -116,53 +128,55 @@ export function OfficeFormatConverter({
         }}
         onFile={choose}
       />
-      <div className="flex flex-wrap gap-2 [&_a]:min-h-11 [&_a]:max-w-full [&_a]:whitespace-normal">
-        {ready ? (
-          <DocumentDownload
-            file={state.file}
-            filename={`${basename || "document"}.${format.output}`}
-            label={m.download}
-            focusOnReady
-          />
-        ) : (
-          <Button
-            ref={action}
-            type="button"
-            className="min-h-11 aria-disabled:opacity-50"
-            disabled={!source}
-            aria-disabled={busy || undefined}
-            onClick={() => void convert()}
-          >
-            {busy ? (
-              <Spinner aria-hidden="true" />
-            ) : (
-              <FilePenLine data-icon="inline-start" aria-hidden="true" />
-            )}
-            {m.convert}
-          </Button>
-        )}
-        {busy && (
-          <Button
-            type="button"
-            variant="outline"
-            className="min-h-11"
-            onClick={cancel}
-          >
-            {m.cancel}
-          </Button>
-        )}
-      </div>
+      {format && (
+        <div className="flex flex-wrap gap-2 [&_a]:min-h-11 [&_a]:max-w-full [&_a]:whitespace-normal">
+          {ready ? (
+            <DocumentDownload
+              file={state.file}
+              filename={`${basename || "document"}.${format.output}`}
+              label={downloadLabel}
+              focusOnReady
+            />
+          ) : (
+            <Button
+              ref={action}
+              type="button"
+              className="min-h-11 aria-disabled:opacity-50"
+              disabled={!source}
+              aria-disabled={busy || undefined}
+              onClick={() => void convert()}
+            >
+              {busy ? (
+                <Spinner aria-hidden="true" />
+              ) : (
+                <FilePenLine data-icon="inline-start" aria-hidden="true" />
+              )}
+              {convertLabel}
+            </Button>
+          )}
+          {busy && (
+            <Button
+              type="button"
+              variant="outline"
+              className="min-h-11"
+              onClick={cancel}
+            >
+              {m.cancel}
+            </Button>
+          )}
+        </div>
+      )}
       <p
         role="status"
         className={
           ready ? "sr-only" : "text-sm text-muted-foreground empty:sr-only"
         }
       >
-        {busy ? m[state.stage] : ready ? m.download : ""}
+        {busy ? m[state.stage] : ready ? downloadLabel : ""}
       </p>
-      {state?.kind === "error" && (
+      {error && (
         <Alert variant="destructive">
-          <AlertDescription>{m[state.code]}</AlertDescription>
+          <AlertDescription>{error}</AlertDescription>
         </Alert>
       )}
     </div>

@@ -59637,6 +59637,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "odt-docx-converter",
+    category: "document",
+    icon: "arrow-left-right",
+    tags: ["odt", "docx", "opendocument", "word", "libreoffice", "converter"],
+    locales: {
+      ar: {
+        name: "التحويل بين ODT وDOCX",
+        description:
+          "حوّل ODT إلى DOCX أو DOCX إلى ODT. نزّل نسخة Word أو OpenDocument قابلة للتحرير من متصفحك دون رفع الملف الأصلي.",
+      },
+      de: {
+        name: "ODT ↔ DOCX konvertieren",
+        description:
+          "Wandle ODT in DOCX oder DOCX in ODT um. Lade eine bearbeitbare Word- oder OpenDocument-Kopie im Browser herunter, ohne das Original hochzuladen.",
+      },
+      en: {
+        name: "ODT ↔ DOCX Converter",
+        description:
+          "Convert ODT to DOCX or DOCX to ODT. Download an editable Word or OpenDocument copy in your browser without uploading the original.",
+      },
+      es: {
+        name: "Conversor ODT ↔ DOCX",
+        description:
+          "Convierte ODT a DOCX o DOCX a ODT. Descarga una copia editable de Word u OpenDocument desde tu navegador, sin subir el archivo original.",
+      },
+      fr: {
+        name: "Convertisseur ODT ↔ DOCX",
+        description:
+          "Convertissez vos fichiers ODT en DOCX ou DOCX en ODT. Téléchargez une copie Word ou OpenDocument modifiable depuis votre navigateur, sans envoyer l’original à un serveur.",
+      },
+      he: {
+        name: "המרה בין ODT ל־DOCX",
+        description:
+          "המירו ODT ל־DOCX או DOCX ל־ODT. הורידו מהדפדפן עותק Word או OpenDocument שאפשר לערוך, בלי להעלות את הקובץ המקורי.",
+      },
+      hi: {
+        name: "ODT ↔ DOCX कन्वर्टर",
+        description:
+          "ODT को DOCX में या DOCX को ODT में बदलें। मूल फ़ाइल अपलोड किए बिना अपने ब्राउज़र में संपादन योग्य Word या OpenDocument कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter ODT ↔ DOCX",
+        description:
+          "Konversi ODT ke DOCX atau DOCX ke ODT. Unduh salinan Word atau OpenDocument yang dapat diedit di browser tanpa mengunggah berkas asli.",
+      },
+      it: {
+        name: "Convertitore ODT ↔ DOCX",
+        description:
+          "Converti file ODT in DOCX o DOCX in ODT. Scarica una copia Word o OpenDocument modificabile nel browser senza caricare l’originale.",
+      },
+      ja: {
+        name: "ODT ↔ DOCX変換ツール",
+        description:
+          "ODTをDOCXに、またはDOCXをODTに変換します。元のファイルをアップロードせずに、編集可能なWordまたはOpenDocumentのコピーをブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "ODT ↔ DOCX 변환기",
+        description:
+          "ODT를 DOCX로, DOCX를 ODT로 변환하세요. 원본을 업로드하지 않고 브라우저에서 편집 가능한 Word 또는 OpenDocument 사본을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar ODT ↔ DOCX",
+        description:
+          "Tukar ODT kepada DOCX atau DOCX kepada ODT. Muat turun salinan Word atau OpenDocument yang boleh disunting dalam pelayar tanpa memuat naik fail asal.",
+      },
+      nl: {
+        name: "ODT ↔ DOCX converteren",
+        description:
+          "Zet ODT om naar DOCX of DOCX naar ODT. Download een bewerkbare kopie in Word- of OpenDocument-formaat in je browser zonder het origineel te uploaden.",
+      },
+      no: {
+        name: "Konverter mellom ODT og DOCX",
+        description:
+          "Konverter ODT til DOCX eller DOCX til ODT. Last ned en redigerbar kopi i Word- eller OpenDocument-format i nettleseren uten å laste opp originalen.",
+      },
+      pl: {
+        name: "Konwerter ODT ↔ DOCX",
+        description:
+          "Konwertuj ODT na DOCX lub DOCX na ODT. Pobierz edytowalną kopię w formacie Word lub OpenDocument w przeglądarce, bez wysyłania oryginału.",
+      },
+      pt: {
+        name: "Conversor ODT ↔ DOCX",
+        description:
+          "Converta ODT em DOCX ou DOCX em ODT. Baixe uma cópia editável no formato Word ou OpenDocument pelo navegador, sem enviar o original.",
+      },
+      ru: {
+        name: "Конвертер ODT ↔ DOCX",
+        description:
+          "Преобразуйте ODT в DOCX или DOCX в ODT. Скачайте редактируемую копию Word или OpenDocument прямо в браузере без отправки исходного файла на сервер.",
+      },
+      sv: {
+        name: "Konvertera mellan ODT och DOCX",
+        description:
+          "Konvertera ODT till DOCX eller DOCX till ODT. Ladda ner en redigerbar kopia i Word- eller OpenDocument-format i webbläsaren utan att ladda upp originalet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง ODT ↔ DOCX",
+        description:
+          "แปลง ODT เป็น DOCX หรือ DOCX เป็น ODT ดาวน์โหลดสำเนา Word หรือ OpenDocument ที่แก้ไขได้ในเบราว์เซอร์โดยไม่ต้องอัปโหลดไฟล์ต้นฉบับ",
+      },
+      tr: {
+        name: "ODT ↔ DOCX Dönüştürücü",
+        description:
+          "ODT dosyalarını DOCX’e veya DOCX dosyalarını ODT’ye dönüştürün. Orijinal dosyayı yüklemeden düzenlenebilir bir Word veya OpenDocument kopyasını tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi ODT ↔ DOCX",
+        description:
+          "Chuyển ODT sang DOCX hoặc DOCX sang ODT. Tải bản Word hoặc OpenDocument có thể chỉnh sửa ngay trong trình duyệt mà không cần tải tệp gốc lên.",
+      },
+      "zh-CN": {
+        name: "ODT ↔ DOCX 转换器",
+        description:
+          "将 ODT 转换为 DOCX，或将 DOCX 转换为 ODT。无需上传原文件，即可在浏览器中下载可编辑的 Word 或 OpenDocument 副本。",
+      },
+      "zh-TW": {
+        name: "ODT ↔ DOCX 轉換器",
+        description:
+          "將 ODT 轉換為 DOCX，或將 DOCX 轉換為 ODT。無須上傳原始檔案，即可在瀏覽器中下載可編輯的 Word 或 OpenDocument 副本。",
+      },
+    },
+  },
+  {
     slug: "odt-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],

@@ -1,0 +1,16 @@
+{
+  "chooseFile": "选择 ODT 或 DOCX 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到此处",
+  "convert": "转换为 {format}",
+  "download": "下载 {format}",
+  "cancel": "取消",
+  "opening": "正在打开文档…",
+  "engineLoading": "正在加载转换引擎…",
+  "converting": "正在转换文档…",
+  "invalid": "无法转换此文档。请选择有效的 .odt 或 .docx 文件。",
+  "protected": "此文档需要密码才能打开。请先保存一份未加密的副本。",
+  "unsupported": "此文档包含不受支持的内容或链接内容。请在本地保存一份 ODT 或 DOCX 副本，然后重试。",
+  "resource": "转换此文档时浏览器内存不足。请尝试较小的文件。",
+  "engineUnavailable": "无法加载转换器。请使用最新版本的浏览器重新加载此页面。"
+}

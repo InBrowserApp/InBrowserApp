@@ -13,7 +13,9 @@
   "dependencies": {
     "@matbee/libreoffice-converter": "catalog:",
     "@workspace/legacy-doc": "workspace:*",
-    "cfb": "catalog:"
+    "cfb": "catalog:",
+    "fflate": "catalog:",
+    "saxes": "catalog:"
   },
   "devDependencies": {
     "vitest": "catalog:"

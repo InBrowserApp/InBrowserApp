@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Pilih berkas ODT atau DOCX",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Atau seret berkas ke sini",
+  "convert": "Konversi ke {format}",
+  "download": "Unduh {format}",
+  "cancel": "Batal",
+  "opening": "Membuka dokumen…",
+  "engineLoading": "Memuat mesin konversi…",
+  "converting": "Mengonversi dokumen…",
+  "invalid": "Dokumen ini tidak dapat dikonversi. Pilih berkas .odt atau .docx yang valid.",
+  "protected": "Dokumen ini memerlukan kata sandi untuk dibuka. Simpan salinan yang tidak dienkripsi terlebih dahulu.",
+  "unsupported": "Dokumen ini berisi konten tertaut atau konten yang tidak didukung. Simpan salinan ODT atau DOCX di perangkat, lalu coba lagi.",
+  "resource": "Browser kehabisan memori saat mengonversi dokumen ini. Coba berkas yang lebih kecil.",
+  "engineUnavailable": "Konverter tidak dapat dimuat. Coba muat ulang halaman ini di browser versi terbaru."
+}

@@ -2329,6 +2329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ODT ↔ DOCX 转换器",
+    slug: "odt-docx-converter",
+  },
+  {
+    category: "document",
     name: "ODT 转 PDF 转换器",
     slug: "odt-to-pdf-converter",
   },

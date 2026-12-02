@@ -73,7 +73,9 @@ async function run(
           return 2
         },
         _lok_documentGetDocumentType: () =>
-          ["writer", "rtf", "doc"].includes(format ?? "") ? 0 : 2,
+          ["writer", "rtf", "doc", "odt", "docx"].includes(format ?? "")
+            ? 0
+            : 2,
         _lok_documentSaveAs: (...args: Parameters<typeof save>) => {
           save(...args)
           return 1
@@ -173,6 +175,8 @@ test("loads RTF through Writer and checks native page geometry", async () => {
 test.each([
   ["doc", "docx"],
   ["ppt", "pptx"],
+  ["odt", "docx"],
+  ["docx", "odt"],
 ])(
   "exports a legacy %s file as editable %s without PDF page handling",
   async (format, output) => {

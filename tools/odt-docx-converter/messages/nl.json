@@ -1,0 +1,16 @@
+{
+  "chooseFile": "ODT- of DOCX-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of sleep het bestand hierheen",
+  "convert": "Omzetten naar {format}",
+  "download": "{format} downloaden",
+  "cancel": "Annuleren",
+  "opening": "Document openen…",
+  "engineLoading": "Converter laden…",
+  "converting": "Document omzetten…",
+  "invalid": "Dit document kon niet worden omgezet. Kies een geldig .odt- of .docx-bestand.",
+  "protected": "Om dit document te openen is een wachtwoord nodig. Sla eerst een onversleutelde kopie op.",
+  "unsupported": "Dit document bevat niet-ondersteunde of gekoppelde inhoud. Sla een lokale ODT- of DOCX-kopie op en probeer het opnieuw.",
+  "resource": "Je browser had tijdens het omzetten te weinig geheugen. Probeer een kleiner bestand.",
+  "engineUnavailable": "De converter kon niet worden geladen. Probeer de pagina opnieuw te laden in een recente browser."
+}
