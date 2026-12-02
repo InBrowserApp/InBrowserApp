@@ -1124,6 +1124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoTIFF 裁剪器",
+    slug: "geotiff-cropper",
+  },
+  {
+    category: "geo",
     name: "GeoTIFF 查看与 PNG 导出",
     slug: "geotiff-viewer",
   },

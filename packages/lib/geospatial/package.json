@@ -13,7 +13,9 @@
     "./crs": "./src/crs.ts",
     "./tile-archive": "./src/tile-archive.ts",
     "./geopackage": "./src/geopackage.ts",
-    "./geopackage-example": "./src/geopackage-example.ts"
+    "./geopackage-example": "./src/geopackage-example.ts",
+    "./geotiff": "./src/geotiff.ts",
+    "./geotiff-example": "./src/geotiff-example.ts"
   },
   "dependencies": {
     "@types/geojson": "catalog:",
@@ -24,6 +26,7 @@
     "@types/shpjs": "catalog:",
     "mapshaper": "catalog:",
     "@types/sql.js": "catalog:",
-    "@uwdata/wk-geojson": "catalog:"
+    "@uwdata/wk-geojson": "catalog:",
+    "geotiff": "catalog:"
   }
 }

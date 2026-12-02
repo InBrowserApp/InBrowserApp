@@ -1124,6 +1124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Beskär GeoTIFF",
+    slug: "geotiff-cropper",
+  },
+  {
+    category: "geo",
     name: "GeoTIFF-visare med PNG-export",
     slug: "geotiff-viewer",
   },

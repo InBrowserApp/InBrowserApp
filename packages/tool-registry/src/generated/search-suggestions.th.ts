@@ -1124,6 +1124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "โปรแกรมครอบตัด GeoTIFF",
+    slug: "geotiff-cropper",
+  },
+  {
+    category: "geo",
     name: "โปรแกรมดู GeoTIFF และส่งออก PNG",
     slug: "geotiff-viewer",
   },

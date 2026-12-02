@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ cắt GeoTIFF",
+  "description": "Cắt GeoTIFF theo phạm vi tọa độ hoặc vẽ một hình chữ nhật trên raster. Tải tệp TIFF có tham chiếu địa lý với độ phân giải, các kênh và hệ tọa độ gốc."
+}
