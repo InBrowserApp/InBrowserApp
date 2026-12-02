@@ -16,6 +16,7 @@
         "couldNotResolve": true,
         "pathNot": [
           "^astro:",
+          "^@embedpdf/pdfium/pdfium[.]wasm[?]url&no-inline$",
           "^@ffmpeg/core[?]url$",
           "^@ffmpeg/core/wasm[?]gzip-url$",
           "^@ffmpeg/ffmpeg/worker[?]worker&url$",
