@@ -39,6 +39,11 @@
     "popularToolsTitle": "כלים פופולריים",
     "popularToolsAction": "הצג את כל ה-{count}"
   },
+  "notFound": {
+    "title": "הדף לא נמצא",
+    "description": "ייתכן שהדף הועבר או הוסר.",
+    "backHome": "חזרה לדף הבית"
+  },
   "tools": {
     "title": "כל הכלים",
     "searchLabel": "חפש כלים",

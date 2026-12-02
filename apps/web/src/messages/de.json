@@ -39,6 +39,11 @@
     "popularToolsTitle": "Beliebte Tools",
     "popularToolsAction": "Alle {count} anzeigen"
   },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Diese Seite wurde möglicherweise verschoben oder gelöscht.",
+    "backHome": "Zurück zur Startseite"
+  },
   "tools": {
     "title": "Alle Tools",
     "searchLabel": "Tools suchen",

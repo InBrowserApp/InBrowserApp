@@ -12,7 +12,7 @@ import { loadSiteMessages } from "@/lib/site-messages"
 
 interface Props {
   language: SiteLanguage
-  current: "home" | "tools" | "install"
+  current?: "home" | "tools" | "install"
   pathname: string
   availableLanguages?: readonly SiteLanguage[]
 }

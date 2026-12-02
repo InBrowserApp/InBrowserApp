@@ -1,0 +1,54 @@
+---
+import { Button } from "@workspace/ui/components/ui/button"
+import { Input } from "@workspace/ui/components/ui/input"
+import { Search } from "@workspace/ui/icons"
+import MainLayout from "@/layouts/main.astro"
+import { localizePath, type SiteLanguage } from "@/lib/site"
+import { loadSiteMessages } from "@/lib/site-messages"
+
+interface Props {
+  language: SiteLanguage
+}
+
+const { language } = Astro.props
+const { catalog } = loadSiteMessages(language)
+const { title, description, backHome } = catalog.notFound
+const { searchLabel } = catalog.tools
+---
+
+<MainLayout
+  lang={language}
+  title={`${title} — ${catalog.site.name}`}
+  description={description}
+  pathname="/404"
+  noindex
+>
+  <section class="mx-auto flex w-full max-w-md flex-col items-center py-12 text-center sm:py-24">
+    <p aria-hidden="true" class="font-heading text-6xl leading-none font-semibold tracking-[var(--tracking-display)] text-muted-foreground">
+      404
+    </p>
+    <h1 class="mt-4 font-heading text-3xl font-semibold tracking-[var(--tracking-display)] text-balance sm:text-4xl">
+      {title}
+    </h1>
+    <p class="mt-3 text-base text-pretty text-muted-foreground">{description}</p>
+    <form action={localizePath("/tools", language)} role="search" aria-label={searchLabel} class="mt-7 flex w-full items-center gap-2">
+      <label for="not-found-search" class="sr-only">{searchLabel}</label>
+      <Input
+        id="not-found-search"
+        type="search"
+        name="query"
+        placeholder={searchLabel}
+        enterKeyHint="search"
+        autoComplete="off"
+        required
+        className="h-11 flex-1 px-3"
+      />
+      <Button type="submit" size="icon" aria-label={searchLabel} className="size-11 hover:bg-primary/85">
+        <Search aria-hidden="true" />
+      </Button>
+    </form>
+    <a href={localizePath("/", language)} class="mt-3 inline-flex min-h-11 items-center rounded-sm px-2 text-sm font-medium text-muted-foreground underline underline-offset-4 hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none">
+      {backHome}
+    </a>
+  </section>
+</MainLayout>

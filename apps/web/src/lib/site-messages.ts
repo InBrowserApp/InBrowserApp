@@ -43,6 +43,11 @@ type SiteMessageCatalog = Readonly<{
     popularToolsTitle: string
     popularToolsAction: string
   }>
+  notFound: Readonly<{
+    title: string
+    description: string
+    backHome: string
+  }>
   tools: Readonly<{
     title: string
     searchLabel: string

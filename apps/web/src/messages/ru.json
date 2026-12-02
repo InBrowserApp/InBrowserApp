@@ -39,6 +39,11 @@
     "popularToolsTitle": "Популярные инструменты",
     "popularToolsAction": "Показать все {count}"
   },
+  "notFound": {
+    "title": "Страница не найдена",
+    "description": "Возможно, эта страница была перемещена или удалена.",
+    "backHome": "На главную"
+  },
   "tools": {
     "title": "Все инструменты",
     "searchLabel": "Поиск инструментов",

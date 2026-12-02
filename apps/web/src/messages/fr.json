@@ -39,6 +39,11 @@
     "popularToolsTitle": "Outils populaires",
     "popularToolsAction": "Voir les {count} outils"
   },
+  "notFound": {
+    "title": "Page introuvable",
+    "description": "Cette page a peut-être été déplacée ou supprimée.",
+    "backHome": "Retour à l’accueil"
+  },
   "tools": {
     "title": "Tous les outils",
     "searchLabel": "Rechercher des outils",

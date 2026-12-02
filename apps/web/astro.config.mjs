@@ -5,6 +5,7 @@ import { defineConfig } from "astro/config"
 import mdx from "@astrojs/mdx"
 import react from "@astrojs/react"
 import sitemap from "@astrojs/sitemap"
+import { copyFile, mkdir } from "node:fs/promises"
 import { fileURLToPath } from "node:url"
 import { createRequire } from "node:module"
 import { dirname, join } from "node:path"
@@ -110,6 +111,29 @@ export default defineConfig({
       },
       serialize: addXDefaultHreflang,
     }),
+    {
+      name: "localized-404-pages",
+      hooks: {
+        "astro:build:done": async ({ dir }) => {
+          // Cloudflare serves the nearest 404.html for missing URLs.
+          for (const language of SUPPORTED_SITE_LANGUAGES) {
+            if (language === DEFAULT_SITE_LANGUAGE) continue
+            await copyFile(
+              new URL(`${language}/404/index.html`, dir),
+              new URL(`${language}/404.html`, dir)
+            )
+          }
+
+          // Astro emits the root 404 as a file. Provide the preview path used
+          // by the language switcher with the site's usual trailing slash.
+          await mkdir(new URL("404/", dir), { recursive: true })
+          await copyFile(
+            new URL("404.html", dir),
+            new URL("404/index.html", dir)
+          )
+        },
+      },
+    },
   ],
   prefetch: {
     prefetchAll: true,
