@@ -1,0 +1,22 @@
+{
+  "pitch": "축구장",
+  "move": "이동",
+  "home": "우리 팀",
+  "away": "상대 팀",
+  "ball": "공",
+  "run": "선수 이동",
+  "pass": "패스 화살표",
+  "moveHint": "선수나 공을 드래그하세요. 표시나 화살표를 선택하면 삭제할 수 있습니다.",
+  "placeHint": "경기장을 눌러 선택한 표시를 배치하세요.",
+  "drawHint": "드래그하거나 시작점과 끝점을 차례로 눌러 화살표를 그리세요.",
+  "endHint": "끝점을 눌러 화살표를 완성하세요.",
+  "keyboardHint": "표시에 초점을 맞춘 뒤 방향키로 옮기거나 Delete 키로 삭제할 수 있습니다.",
+  "playerName": "{team} {number}번",
+  "arrowName": "{kind} {number}번",
+  "example": "예제 불러오기",
+  "remove": "선택 항목 삭제",
+  "undo": "실행 취소",
+  "clear": "경기장 비우기",
+  "download": "PNG 다운로드",
+  "exportError": "이미지를 만들지 못했습니다. 다운로드를 다시 시도하세요."
+}

@@ -234,6 +234,7 @@
     "@tool/focal-length-simulator": "workspace:*",
     "@tool/font-subset-generator": "workspace:*",
     "@tool/font-to-woff2": "workspace:*",
+    "@tool/football-tactics-board": "workspace:*",
     "@tool/fourier-waveform-synthesizer": "workspace:*",
     "@tool/fraction-calculator": "workspace:*",
     "@tool/fuse-bead-pattern-maker": "workspace:*",

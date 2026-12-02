@@ -1,0 +1,22 @@
+{
+  "pitch": "Sân bóng đá",
+  "move": "Di chuyển",
+  "home": "Đội mình",
+  "away": "Đối phương",
+  "ball": "Bóng",
+  "run": "Đường chạy",
+  "pass": "Đường chuyền",
+  "moveHint": "Kéo cầu thủ hoặc bóng để đổi vị trí. Chọn ký hiệu hoặc mũi tên để xóa.",
+  "placeHint": "Chạm vào sân để đặt ký hiệu đã chọn.",
+  "drawHint": "Kéo để vẽ mũi tên hoặc chạm lần lượt vào điểm đầu và điểm cuối.",
+  "endHint": "Chạm vào điểm cuối để hoàn tất mũi tên.",
+  "keyboardHint": "Dùng các phím mũi tên để di chuyển ký hiệu đang có tiêu điểm. Nhấn Delete để xóa.",
+  "playerName": "{team} số {number}",
+  "arrowName": "{kind} số {number}",
+  "example": "Nạp ví dụ",
+  "remove": "Xóa mục đã chọn",
+  "undo": "Hoàn tác",
+  "clear": "Xóa hết trên sân",
+  "download": "Tải PNG",
+  "exportError": "Không tạo được ảnh. Hãy thử tải lại."
+}

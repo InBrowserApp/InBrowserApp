@@ -1,0 +1,22 @@
+{
+  "pitch": "Fußballfeld",
+  "move": "Verschieben",
+  "home": "Eigener Spieler",
+  "away": "Gegenspieler",
+  "ball": "Ball",
+  "run": "Laufweg",
+  "pass": "Passweg",
+  "moveHint": "Ziehe einen Spieler oder den Ball. Wähle eine Markierung oder einen Pfeil zum Entfernen aus.",
+  "placeHint": "Tippe auf das Spielfeld, um die gewählte Markierung zu setzen.",
+  "drawHint": "Ziehe den Pfeil oder tippe nacheinander auf Start- und Endpunkt.",
+  "endHint": "Tippe auf den Endpunkt, um den Pfeil fertigzustellen.",
+  "keyboardHint": "Verschiebe die fokussierte Markierung mit den Pfeiltasten. Drücke Entf, um sie zu entfernen.",
+  "playerName": "{team} {number}",
+  "arrowName": "{kind} {number}",
+  "example": "Beispiel laden",
+  "remove": "Auswahl entfernen",
+  "undo": "Rückgängig",
+  "clear": "Spielfeld leeren",
+  "download": "PNG herunterladen",
+  "exportError": "Das Bild konnte nicht erstellt werden. Versuche erneut, es herunterzuladen."
+}

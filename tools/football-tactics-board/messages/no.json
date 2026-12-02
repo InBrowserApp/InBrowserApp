@@ -1,0 +1,22 @@
+{
+  "pitch": "Fotballbane",
+  "move": "Flytt",
+  "home": "Egen spiller",
+  "away": "Motspiller",
+  "ball": "Ball",
+  "run": "Løp",
+  "pass": "Pasning",
+  "moveHint": "Dra en spiller eller ballen. Velg en markør eller pil for å fjerne den.",
+  "placeHint": "Trykk på banen for å plassere den valgte markøren.",
+  "drawHint": "Dra for å tegne en pil, eller trykk på start- og sluttpunktet.",
+  "endHint": "Trykk på sluttpunktet for å fullføre pilen.",
+  "keyboardHint": "Bruk piltastene til å flytte en markør som har fokus. Trykk på Delete for å fjerne den.",
+  "playerName": "{team} {number}",
+  "arrowName": "{kind} {number}",
+  "example": "Last inn eksempel",
+  "remove": "Fjern valgt",
+  "undo": "Angre",
+  "clear": "Tøm banen",
+  "download": "Last ned PNG",
+  "exportError": "Kunne ikke lage bildet. Prøv å laste det ned på nytt."
+}

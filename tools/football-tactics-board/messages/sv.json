@@ -1,0 +1,22 @@
+{
+  "pitch": "Fotbollsplan",
+  "move": "Flytta",
+  "home": "Egen spelare",
+  "away": "Motståndare",
+  "ball": "Boll",
+  "run": "Löpväg",
+  "pass": "Passningsväg",
+  "moveHint": "Dra en spelare eller bollen. Välj en markör eller pil för att ta bort den.",
+  "placeHint": "Tryck på planen för att placera den valda markören.",
+  "drawHint": "Dra för att rita en pil eller tryck på pilens start- och slutpunkt.",
+  "endHint": "Tryck på slutpunkten för att slutföra pilen.",
+  "keyboardHint": "Flytta en markör som har fokus med piltangenterna. Tryck på Delete för att ta bort den.",
+  "playerName": "{team} {number}",
+  "arrowName": "{kind} {number}",
+  "example": "Läs in exempel",
+  "remove": "Ta bort markerat",
+  "undo": "Ångra",
+  "clear": "Rensa planen",
+  "download": "Ladda ned PNG",
+  "exportError": "Det gick inte att skapa bilden. Försök att ladda ned den igen."
+}

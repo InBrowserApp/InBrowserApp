@@ -1138,6 +1138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
+    category: "misc",
+    name: "Taktikktavle for fotball",
+    slug: "football-tactics-board",
+  },
+  {
     category: "audio",
     name: "Fourier-syntese av bølgeformer",
     slug: "fourier-waveform-synthesizer",

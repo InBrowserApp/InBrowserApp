@@ -1,0 +1,22 @@
+{
+  "pitch": "Boisko piłkarskie",
+  "move": "Przesuń",
+  "home": "Nasz zawodnik",
+  "away": "Przeciwnik",
+  "ball": "Piłka",
+  "run": "Bieg bez piłki",
+  "pass": "Podanie",
+  "moveHint": "Przeciągnij zawodnika lub piłkę. Aby usunąć znacznik lub strzałkę, najpierw je zaznacz.",
+  "placeHint": "Kliknij boisko, aby umieścić wybrany znacznik.",
+  "drawHint": "Przeciągnij, aby narysować strzałkę, albo kliknij jej początek i koniec.",
+  "endHint": "Kliknij punkt końcowy, aby dokończyć strzałkę.",
+  "keyboardHint": "Przesuwaj aktywny znacznik klawiszami strzałek. Naciśnij Delete, aby go usunąć.",
+  "playerName": "{team} nr {number}",
+  "arrowName": "{kind} nr {number}",
+  "example": "Wczytaj przykład",
+  "remove": "Usuń zaznaczone",
+  "undo": "Cofnij",
+  "clear": "Wyczyść boisko",
+  "download": "Pobierz PNG",
+  "exportError": "Nie udało się utworzyć obrazu. Spróbuj pobrać go ponownie."
+}

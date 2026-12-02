@@ -293,6 +293,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "focal-length-simulator": () => import("@tool/focal-length-simulator/page"),
   "font-subset-generator": () => import("@tool/font-subset-generator/page"),
   "font-to-woff2": () => import("@tool/font-to-woff2/page"),
+  "football-tactics-board": () => import("@tool/football-tactics-board/page"),
   "fourier-waveform-synthesizer": () =>
     import("@tool/fourier-waveform-synthesizer/page"),
   "fraction-calculator": () => import("@tool/fraction-calculator/page"),

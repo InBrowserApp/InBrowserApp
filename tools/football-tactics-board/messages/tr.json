@@ -1,0 +1,22 @@
+{
+  "pitch": "Futbol sahası",
+  "move": "Yer değiştir",
+  "home": "Takım oyuncusu",
+  "away": "Rakip oyuncu",
+  "ball": "Top",
+  "run": "Topsuz koşu",
+  "pass": "Pas",
+  "moveHint": "Bir oyuncuyu veya topu sürükleyin. Bir işareti ya da oku kaldırmak için önce seçin.",
+  "placeHint": "Seçili işareti yerleştirmek için sahaya dokunun.",
+  "drawHint": "Bir ok çizmek için sürükleyin veya okun başlangıç ve bitiş noktalarına dokunun.",
+  "endHint": "Oku tamamlamak için bitiş noktasına dokunun.",
+  "keyboardHint": "Odaktaki işareti ok tuşlarıyla hareket ettirin. Kaldırmak için Delete tuşuna basın.",
+  "playerName": "{team} {number}",
+  "arrowName": "{kind} {number}",
+  "example": "Örneği yükle",
+  "remove": "Seçileni kaldır",
+  "undo": "Geri al",
+  "clear": "Sahayı temizle",
+  "download": "PNG indir",
+  "exportError": "Görsel oluşturulamadı. Yeniden indirmeyi deneyin."
+}

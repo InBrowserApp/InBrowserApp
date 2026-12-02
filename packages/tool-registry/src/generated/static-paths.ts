@@ -20886,6 +20886,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "football-tactics-board",
+    language: "ar",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "de",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "en",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "es",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "fr",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "he",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "hi",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "id",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "it",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "ja",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "ko",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "ms",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "nl",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "no",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "pl",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "pt",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "ru",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "sv",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "th",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "tr",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "vi",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "zh-CN",
+  },
+  {
+    slug: "football-tactics-board",
+    language: "zh-TW",
+  },
+  {
     slug: "fourier-waveform-synthesizer",
     language: "ar",
   },
