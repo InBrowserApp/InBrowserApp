@@ -42,15 +42,18 @@ export default function Client({
   const [state, setState] = useState<State | null>(null)
   useEffect(() => () => stop(job), [])
 
-  function select(file: File) {
+  function resetResult() {
     stop(job)
-    setSource(file)
     setState(null)
   }
 
+  function select(file: File) {
+    resetResult()
+    setSource(file)
+  }
+
   function cancel() {
-    stop(job)
-    setState(null)
+    resetResult()
     action.current?.focus()
   }
 
@@ -58,10 +61,10 @@ export default function Client({
     if (!source || job.current) return
     const controller = new AbortController()
     job.current = controller
-    const progress = (value: State) => {
+    const update = (value: State) => {
       if (job.current === controller) setState(value)
     }
-    progress({ kind: "opening" })
+    update({ kind: "opening" })
     try {
       const { createHandout } = await import("./handout")
       controller.signal.throwIfAborted()
@@ -71,11 +74,11 @@ export default function Client({
         lang,
         labels: { slide: m.slide, notes: m.notes },
         signal: controller.signal,
-        progress,
+        progress: update,
       })
-      progress(result)
+      update(result)
     } catch {
-      if (!controller.signal.aborted) progress({ kind: "failed" })
+      update({ kind: "failed" })
     } finally {
       if (job.current === controller) job.current = null
     }
@@ -112,23 +115,21 @@ export default function Client({
           checked={includeNotes}
           disabled={busy}
           onChange={(event) => {
+            resetResult()
             setIncludeNotes(event.currentTarget.checked)
-            setState(null)
           }}
         />
         {m.includeNotes}
       </Label>
-      {ready ? (
-        <div className="[&_a]:min-h-11 [&_a]:whitespace-normal">
+      <div className="flex flex-wrap gap-2 [&_a]:min-h-11 [&_a]:max-w-full [&_a]:whitespace-normal">
+        {ready ? (
           <DocumentDownload
             file={state.file}
             filename={`${source.name.replace(/\.pptx$/i, "") || "slides"}-handout.docx`}
             label={m.download}
             focusOnReady
           />
-        </div>
-      ) : (
-        <div className="flex flex-wrap gap-2">
+        ) : (
           <Button
             ref={action}
             type="button"
@@ -144,18 +145,18 @@ export default function Client({
             )}
             {m.create}
           </Button>
-          {busy && (
-            <Button
-              type="button"
-              variant="outline"
-              className="min-h-11"
-              onClick={cancel}
-            >
-              {m.cancel}
-            </Button>
-          )}
-        </div>
-      )}
+        )}
+        {busy && (
+          <Button
+            type="button"
+            variant="outline"
+            className="min-h-11"
+            onClick={cancel}
+          >
+            {m.cancel}
+          </Button>
+        )}
+      </div>
       <p
         role="status"
         className={

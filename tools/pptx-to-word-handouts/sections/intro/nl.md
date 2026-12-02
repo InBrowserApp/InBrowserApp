@@ -8,6 +8,6 @@ Standaard staan er schrijflijnen onder elke dia. Zet **Sprekersnotities opnemen*
 
 ## Wat kun je bewerken in het Word-bestand?
 
-Elke dia wordt een afbeelding waarin tekst, grafische elementen en indeling samen staan. In Word kun je de notities bewerken, de dia-afbeelding verplaatsen of vergroten en verkleinen, en de pagina-instellingen wijzigen. Bewerk onderdelen van een dia in PowerPoint en maak daarna een nieuwe hand-out. De statische dia-afbeeldingen zijn geschikt om af te drukken.
+Elke dia wordt een afbeelding waarin tekst, grafische elementen en indeling samen staan. In Word kun je de notities bewerken, de dia-afbeelding verplaatsen of vergroten en verkleinen, en de pagina-instellingen wijzigen. Bewerk onderdelen van een dia in PowerPoint en maak daarna een nieuwe hand-out. De statische dia-afbeeldingen zijn geschikt om af te drukken. Sluit gekoppelde media in het PPTX-bestand in voordat je de hand-out maakt.
 
 Je presentatie en hand-out blijven in je browser. Bekijk de oorspronkelijke dia’s in de [PowerPoint-viewer](../pptx-viewer/) of [zet PowerPoint om naar PDF](../pptx-to-pdf-converter/) voor een kopie met een vaste indeling.

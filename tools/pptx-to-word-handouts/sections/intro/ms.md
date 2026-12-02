@@ -8,6 +8,6 @@ Secara lalai, bahan edaran menyediakan baris untuk menulis di bawah setiap slaid
 
 ## Apakah yang boleh disunting dalam fail Word?
 
-Setiap slaid dijadikan imej yang mengandungi teks, grafik dan susun aturnya. Dalam Word, anda boleh menyunting nota, mengalihkan atau mengubah saiz imej slaid dan menukar tetapan halaman. Untuk menyunting objek dalam slaid, buat perubahan dalam PowerPoint dan buat bahan edaran baharu. Imej slaid ialah imej pegun yang sesuai untuk dicetak.
+Setiap slaid dijadikan imej yang mengandungi teks, grafik dan susun aturnya. Dalam Word, anda boleh menyunting nota, mengalihkan atau mengubah saiz imej slaid dan menukar tetapan halaman. Untuk menyunting objek dalam slaid, buat perubahan dalam PowerPoint dan buat bahan edaran baharu. Imej slaid ialah imej pegun yang sesuai untuk dicetak. Simpan media yang dipautkan di dalam fail PPTX sebelum membuat bahan edaran.
 
 Persembahan dan bahan edaran kekal dalam pelayar anda. Gunakan [Pemapar PowerPoint](../pptx-viewer/) untuk menyemak slaid asal atau [tukar PowerPoint kepada PDF](../pptx-to-pdf-converter/) jika anda mahu berkongsi salinan dengan susun atur tetap.

@@ -8,6 +8,6 @@ The handout leaves writing lines under each slide by default. Turn on **Include 
 
 ## What is editable in the Word file?
 
-Each slide is rendered as an image so its text, graphics, and layout appear together. Edit the notes, move or resize the slide image, or change page settings in Word. To edit objects inside a slide, make the change in PowerPoint and create a new handout. Slide images are still frames suitable for printing.
+Each slide is rendered as an image so its text, graphics, and layout appear together. Edit the notes, move or resize the slide image, or change page settings in Word. To edit objects inside a slide, make the change in PowerPoint and create a new handout. Slide images are still frames suitable for printing. Save any linked media inside the PPTX before creating the handout.
 
 Your presentation and handout stay in your browser. Use the [PowerPoint viewer](../pptx-viewer/) to check the original slides, or [convert PowerPoint to PDF](../pptx-to-pdf-converter/) when you need to share a fixed-layout copy.

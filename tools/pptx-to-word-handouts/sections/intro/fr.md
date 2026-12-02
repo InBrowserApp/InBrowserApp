@@ -8,6 +8,6 @@ Par défaut, des lignes sont prévues sous chaque diapositive pour écrire. Acti
 
 ## Que peut-on modifier dans le document Word ?
 
-Chaque diapositive devient une image qui réunit son texte, ses éléments graphiques et sa mise en page. Dans Word, vous pouvez modifier les notes, déplacer ou redimensionner l’image, ou changer les paramètres de la page. Pour modifier un élément dans une diapositive, faites le changement dans PowerPoint et créez un nouveau document. Les diapositives sont des images fixes adaptées à l’impression.
+Chaque diapositive devient une image qui réunit son texte, ses éléments graphiques et sa mise en page. Dans Word, vous pouvez modifier les notes, déplacer ou redimensionner l’image, ou changer les paramètres de la page. Pour modifier un élément dans une diapositive, faites le changement dans PowerPoint et créez un nouveau document. Les diapositives sont des images fixes adaptées à l’impression. Avant de créer le document, incorporez au fichier PPTX les médias liés.
 
 Votre présentation et votre document Word restent dans votre navigateur. Utilisez la [visionneuse PPTX](../pptx-viewer/) pour vérifier les diapositives d’origine ou [convertissez PowerPoint en PDF](../pptx-to-pdf-converter/) pour partager une copie à mise en page fixe.

@@ -8,6 +8,6 @@ Dinleyici notunda varsayılan olarak her slaydın altında not almak için satı
 
 ## Word dosyasında neler düzenlenebilir?
 
-Her slayt; metni, grafikleri ve düzeni bir arada gösteren bir görsel olarak eklenir. Word’de notları düzenleyebilir, slayt görselini taşıyabilir veya yeniden boyutlandırabilir ve sayfa ayarlarını değiştirebilirsiniz. Slaydın içindeki nesneleri düzenlemek için değişiklikleri PowerPoint’te yapıp yeni bir dinleyici notu oluşturun. Slayt görselleri yazdırmaya uygun sabit görüntülerdir.
+Her slayt; metni, grafikleri ve düzeni bir arada gösteren bir görsel olarak eklenir. Word’de notları düzenleyebilir, slayt görselini taşıyabilir veya yeniden boyutlandırabilir ve sayfa ayarlarını değiştirebilirsiniz. Slaydın içindeki nesneleri düzenlemek için değişiklikleri PowerPoint’te yapıp yeni bir dinleyici notu oluşturun. Slayt görselleri yazdırmaya uygun sabit görüntülerdir. Dinleyici notunu oluşturmadan önce bağlantılı medyayı PPTX dosyasının içine kaydedin.
 
 Sununuz ve dinleyici notu tarayıcınızda kalır. Asıl slaytları kontrol etmek için [PPTX Görüntüleyici](../pptx-viewer/) aracını açın. Sabit düzenli bir kopya paylaşmak için [PowerPoint dosyanızı PDF’ye dönüştürün](../pptx-to-pdf-converter/).

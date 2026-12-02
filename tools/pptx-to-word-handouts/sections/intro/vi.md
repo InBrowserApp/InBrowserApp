@@ -8,6 +8,6 @@ Theo mặc định, bản phân phát có dòng trống để viết bên dướ
 
 ## Có thể chỉnh sửa gì trong tệp Word?
 
-Mỗi trang chiếu được kết xuất thành một ảnh chứa văn bản, đồ họa và bố cục của trang chiếu. Trong Word, bạn có thể sửa ghi chú, di chuyển hoặc đổi kích thước ảnh trang chiếu và thay đổi thiết lập trang. Để sửa đối tượng bên trong một trang chiếu, hãy chỉnh sửa trong PowerPoint rồi tạo bản phân phát mới. Các ảnh trang chiếu là ảnh tĩnh phù hợp để in.
+Mỗi trang chiếu được kết xuất thành một ảnh chứa văn bản, đồ họa và bố cục của trang chiếu. Trong Word, bạn có thể sửa ghi chú, di chuyển hoặc đổi kích thước ảnh trang chiếu và thay đổi thiết lập trang. Để sửa đối tượng bên trong một trang chiếu, hãy chỉnh sửa trong PowerPoint rồi tạo bản phân phát mới. Các ảnh trang chiếu là ảnh tĩnh phù hợp để in. Hãy lưu các tệp đa phương tiện được liên kết vào trong tệp PPTX trước khi tạo bản phân phát.
 
 Bản trình bày và bản phân phát đều ở trong trình duyệt. Dùng [Trình xem PowerPoint](../pptx-viewer/) để kiểm tra các trang chiếu gốc, hoặc [chuyển PowerPoint sang PDF](../pptx-to-pdf-converter/) khi cần chia sẻ một bản có bố cục cố định.

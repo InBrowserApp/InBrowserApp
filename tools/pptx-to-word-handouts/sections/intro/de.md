@@ -8,6 +8,6 @@ Standardmäßig stehen unter jeder Folie Schreiblinien. Aktiviere **Referentenno
 
 ## Was lässt sich in Word bearbeiten?
 
-Jede Folie wird als Bild dargestellt, in dem Text, Grafiken und Layout zusammen zu sehen sind. In Word kannst du die Notizen bearbeiten, das Folienbild verschieben oder skalieren und die Seiteneinstellungen ändern. Ändere einzelne Objekte einer Folie in PowerPoint und erstelle den Handzettel anschließend neu. Die statischen Folienbilder eignen sich zum Drucken.
+Jede Folie wird als Bild dargestellt, in dem Text, Grafiken und Layout zusammen zu sehen sind. In Word kannst du die Notizen bearbeiten, das Folienbild verschieben oder skalieren und die Seiteneinstellungen ändern. Ändere einzelne Objekte einer Folie in PowerPoint und erstelle den Handzettel anschließend neu. Die statischen Folienbilder eignen sich zum Drucken. Bette verknüpfte Medien vor dem Erstellen des Handzettels in die PPTX-Datei ein.
 
 Die Präsentation und der Handzettel bleiben in deinem Browser. Prüfe die ursprünglichen Folien im [PowerPoint-Betrachter](../pptx-viewer/) oder [konvertiere PowerPoint in PDF](../pptx-to-pdf-converter/), um eine Kopie mit festem Layout zu teilen.

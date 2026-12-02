@@ -8,6 +8,6 @@ Secara bawaan, handout memiliki garis untuk menulis di bawah setiap slide. Aktif
 
 ## Bagian apa yang bisa diedit di berkas Word?
 
-Setiap slide dirender sebagai gambar yang memuat teks, grafis, dan tata letaknya. Di Word, Anda bisa menyunting catatan, memindahkan atau mengubah ukuran gambar slide, dan menyesuaikan pengaturan halaman. Untuk menyunting objek di dalam slide, ubah di PowerPoint lalu buat handout baru. Gambar slide bersifat statis dan cocok untuk dicetak.
+Setiap slide dirender sebagai gambar yang memuat teks, grafis, dan tata letaknya. Di Word, Anda bisa menyunting catatan, memindahkan atau mengubah ukuran gambar slide, dan menyesuaikan pengaturan halaman. Untuk menyunting objek di dalam slide, ubah di PowerPoint lalu buat handout baru. Gambar slide bersifat statis dan cocok untuk dicetak. Sebelum membuat handout, simpan semua media tertaut di dalam berkas PPTX.
 
 Presentasi dan handout tetap berada di browser Anda. Gunakan [Penampil PowerPoint](../pptx-viewer/) untuk memeriksa slide asli atau [konversi PowerPoint ke PDF](../pptx-to-pdf-converter/) untuk membagikan salinan dengan tata letak tetap.

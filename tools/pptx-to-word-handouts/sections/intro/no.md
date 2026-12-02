@@ -8,6 +8,6 @@ Støttearket har som standard skrivelinjer under hvert lysbilde. Slå på **Ta m
 
 ## Hva kan redigeres i Word-filen?
 
-Hvert lysbilde gjengis som et bilde der tekst, grafikk og oppsett vises samlet. I Word kan du redigere notatene, flytte bildet, endre bildestørrelsen eller justere sideinnstillingene. Rediger enkeltobjekter i PowerPoint og lag et nytt støtteark etterpå. Lysbildene gjengis som stillbilder som egner seg til utskrift.
+Hvert lysbilde gjengis som et bilde der tekst, grafikk og oppsett vises samlet. I Word kan du redigere notatene, flytte bildet, endre bildestørrelsen eller justere sideinnstillingene. Rediger enkeltobjekter i PowerPoint og lag et nytt støtteark etterpå. Lysbildene gjengis som stillbilder som egner seg til utskrift. Bygg koblede mediefiler inn i PPTX-filen før du lager støttearket.
 
 Presentasjonen og støttearket blir i nettleseren. Sjekk originalen i [PowerPoint-viseren](../pptx-viewer/), eller [konverter PowerPoint til PDF](../pptx-to-pdf-converter/) hvis du skal dele en kopi med fast oppsett.

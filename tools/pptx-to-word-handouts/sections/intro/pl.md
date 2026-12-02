@@ -8,6 +8,6 @@ Domyślnie pod każdym slajdem znajdują się linie do pisania. Włącz **Uwzgl�
 
 ## Co można edytować w pliku Word?
 
-Każdy slajd jest zapisywany jako obraz zawierający tekst, grafikę i układ slajdu. W Wordzie możesz edytować notatki, przesuwać obraz slajdu, zmieniać jego rozmiar i dostosowywać ustawienia strony. Aby zmienić pojedyncze elementy na slajdzie, edytuj je w PowerPoint i ponownie utwórz materiały. Statyczne obrazy slajdów nadają się do druku.
+Każdy slajd jest zapisywany jako obraz zawierający tekst, grafikę i układ slajdu. W Wordzie możesz edytować notatki, przesuwać obraz slajdu, zmieniać jego rozmiar i dostosowywać ustawienia strony. Aby zmienić pojedyncze elementy na slajdzie, edytuj je w PowerPoint i ponownie utwórz materiały. Statyczne obrazy slajdów nadają się do druku. Zanim utworzysz materiały, osadź połączone multimedia w pliku PPTX.
 
 Prezentacja i materiały pozostają w przeglądarce. Sprawdź oryginał w [przeglądarce prezentacji PowerPoint](../pptx-viewer/) lub [przekonwertuj PowerPoint na PDF](../pptx-to-pdf-converter/), aby udostępnić kopię o stałym układzie.

@@ -8,6 +8,6 @@ El documento deja líneas para escribir debajo de cada diapositiva. Activa **Inc
 
 ## Qué se puede editar en el archivo de Word
 
-Cada diapositiva se convierte en una imagen que reúne el texto, los gráficos y la disposición original. En Word puedes editar las notas, mover la imagen o cambiar su tamaño, y ajustar la configuración de la página. Para editar algún elemento de la diapositiva, haz el cambio en PowerPoint y vuelve a crear el documento. Las imágenes son estáticas y se pueden imprimir.
+Cada diapositiva se convierte en una imagen que reúne el texto, los gráficos y la disposición original. En Word puedes editar las notas, mover la imagen o cambiar su tamaño, y ajustar la configuración de la página. Para editar algún elemento de la diapositiva, haz el cambio en PowerPoint y vuelve a crear el documento. Las imágenes son estáticas y se pueden imprimir. Antes de crear el documento, guarda dentro del PPTX los archivos multimedia vinculados.
 
 La presentación y el documento de Word se quedan en tu navegador. Usa el [visor de PPTX](../pptx-viewer/) para revisar las diapositivas originales o [convierte PowerPoint a PDF](../pptx-to-pdf-converter/) si necesitas compartir una copia de diseño fijo.

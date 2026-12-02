@@ -8,6 +8,6 @@ Per impostazione predefinita, lo stampato lascia delle righe per scrivere sotto 
 
 ## Cosa puoi modificare nel file Word?
 
-Ogni diapositiva viene convertita in un’immagine che riunisce testo, grafica e impaginazione. In Word puoi modificare le note, spostare o ridimensionare l’immagine oppure cambiare le impostazioni della pagina. Per modificare un elemento della diapositiva, intervieni in PowerPoint e crea un nuovo stampato. Le diapositive sono immagini statiche adatte alla stampa.
+Ogni diapositiva viene convertita in un’immagine che riunisce testo, grafica e impaginazione. In Word puoi modificare le note, spostare o ridimensionare l’immagine oppure cambiare le impostazioni della pagina. Per modificare un elemento della diapositiva, intervieni in PowerPoint e crea un nuovo stampato. Le diapositive sono immagini statiche adatte alla stampa. Prima di creare lo stampato, incorpora nel PPTX eventuali file multimediali collegati.
 
 La presentazione e lo stampato restano nel browser. Usa il [visualizzatore PPTX](../pptx-viewer/) per controllare le diapositive originali oppure [converti PowerPoint in PDF](../pptx-to-pdf-converter/) per condividere una copia a impaginazione fissa.
