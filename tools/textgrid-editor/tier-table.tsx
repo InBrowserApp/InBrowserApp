@@ -1,5 +1,5 @@
 import { Button } from "@workspace/ui/components/ui/button"
-import { Input } from "@workspace/ui/components/ui/input"
+import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Merge, Trash2 } from "@workspace/ui/icons"
 import { removeAt, type Tier } from "./core/tiers"
 
@@ -30,14 +30,14 @@ export default function TierTable({
           <tr>
             <th
               scope="col"
-              className="w-px px-2 py-2 text-start font-medium sm:px-3"
+              className="w-px px-2 py-2 text-start font-medium whitespace-nowrap sm:px-3"
             >
               {interval ? m.start : m.time}
             </th>
             {interval && (
               <th
                 scope="col"
-                className="w-px px-2 py-2 text-start font-medium sm:px-3"
+                className="w-px px-2 py-2 text-start font-medium whitespace-nowrap sm:px-3"
               >
                 {m.end}
               </th>
@@ -68,10 +68,11 @@ export default function TierTable({
                   </td>
                 )}
                 <td className="px-1 py-1 sm:px-3">
-                  <Input
+                  <Textarea
                     aria-label={m.labelAt.replace("{time}", time)}
                     dir="auto"
-                    className="h-10 min-w-20"
+                    rows={1}
+                    className="max-h-40 min-h-10 min-w-20 resize-y"
                     value={entry.label}
                     onChange={(event) => {
                       const entries = [...tier.entries]

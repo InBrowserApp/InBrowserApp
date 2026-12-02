@@ -1,6 +1,7 @@
 {
   "openAudio": "打开音频",
   "openGrid": "打开 TextGrid",
+  "newGrid": "新建空白 TextGrid",
   "tryExample": "试用示例",
   "download": "下载 TextGrid",
   "empty": "打开录音开始新的标注，或打开 TextGrid 编辑已有标签。",

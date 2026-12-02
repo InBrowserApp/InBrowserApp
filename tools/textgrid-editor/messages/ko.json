@@ -1,6 +1,7 @@
 {
   "openAudio": "오디오 열기",
   "openGrid": "TextGrid 열기",
+  "newGrid": "빈 TextGrid 만들기",
   "tryExample": "예제 사용",
   "download": "TextGrid 다운로드",
   "empty": "녹음을 열어 새 주석을 시작하거나 TextGrid를 열어 기존 레이블을 편집하세요.",
@@ -12,7 +13,7 @@
   "cursorSlider": "시간축 커서",
   "tier": "현재 계층",
   "tierName": "계층 이름",
-  "removeTier": "선택한 계층 삭제",
+  "removeTier": "현재 계층 삭제",
   "intervalTier": "구간 계층 (interval tier)",
   "pointTier": "지점 계층 (point tier)",
   "addIntervalTier": "구간 계층 추가",

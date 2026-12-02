@@ -1,6 +1,7 @@
 {
   "openAudio": "Mở tệp âm thanh",
   "openGrid": "Mở TextGrid",
+  "newGrid": "Tạo TextGrid trống",
   "tryExample": "Thử ví dụ",
   "download": "Tải TextGrid xuống",
   "empty": "Mở bản ghi để bắt đầu gán nhãn, hoặc mở TextGrid để sửa các nhãn đã có.",

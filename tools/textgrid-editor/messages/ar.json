@@ -1,6 +1,7 @@
 {
   "openAudio": "فتح ملف صوتي",
   "openGrid": "فتح TextGrid",
+  "newGrid": "إنشاء TextGrid فارغ",
   "tryExample": "جرّب مثالًا",
   "download": "تنزيل TextGrid",
   "empty": "افتح تسجيلًا لبدء وسم جديد أو افتح ملف TextGrid لتعديل التسميات الموجودة فيه.",

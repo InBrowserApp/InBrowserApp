@@ -26,7 +26,7 @@ export default function TierEditor({
   active: number
   cursor: number
   onSelect: (index: number) => void
-  onEdit: (tiers: Tier[]) => void
+  onEdit: (tiers: Tier[], selected?: number) => void
   formatTime: (time: number) => string
   messages: typeof english
 }) {
@@ -46,13 +46,14 @@ export default function TierEditor({
     const name = grid.tiers.some((current) => current.name === label)
       ? `${label} ${grid.tiers.length + 1}`
       : label
-    onEdit([...grid.tiers, makeTier(grid, kind, name)])
-    onSelect(grid.tiers.length)
+    onEdit([...grid.tiers, makeTier(grid, kind, name)], grid.tiers.length)
   }
 
   function removeTier() {
-    onEdit(grid.tiers.filter((_, index) => index !== active))
-    onSelect(Math.max(0, Math.min(active, grid.tiers.length - 2)))
+    onEdit(
+      grid.tiers.filter((_, index) => index !== active),
+      Math.max(0, Math.min(active, grid.tiers.length - 2))
+    )
   }
 
   return (

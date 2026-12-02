@@ -1,6 +1,7 @@
 {
   "openAudio": "音声を開く",
   "openGrid": "TextGrid を開く",
+  "newGrid": "空の TextGrid を作成",
   "tryExample": "サンプルを試す",
   "download": "TextGrid をダウンロード",
   "empty": "録音を開いて新しいアノテーションを開始するか、TextGrid を開いて既存のラベルを編集します。",

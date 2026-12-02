@@ -1,6 +1,7 @@
 {
   "openAudio": "Открыть аудио",
   "openGrid": "Открыть TextGrid",
+  "newGrid": "Создать пустой TextGrid",
   "tryExample": "Попробовать на примере",
   "download": "Скачать TextGrid",
   "empty": "Откройте запись, чтобы начать разметку, или файл TextGrid, чтобы изменить имеющиеся метки.",

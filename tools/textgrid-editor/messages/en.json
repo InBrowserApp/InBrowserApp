@@ -1,6 +1,7 @@
 {
   "openAudio": "Open audio",
   "openGrid": "Open TextGrid",
+  "newGrid": "New blank TextGrid",
   "tryExample": "Try example",
   "download": "Download TextGrid",
   "empty": "Open a recording to start a new annotation or open a TextGrid to edit existing labels.",

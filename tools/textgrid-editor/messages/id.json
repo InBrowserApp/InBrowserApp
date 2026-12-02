@@ -1,6 +1,7 @@
 {
   "openAudio": "Buka audio",
   "openGrid": "Buka TextGrid",
+  "newGrid": "Buat TextGrid kosong",
   "tryExample": "Coba contoh",
   "download": "Unduh TextGrid",
   "empty": "Buka rekaman untuk memulai anotasi baru atau buka TextGrid untuk mengedit label yang sudah ada.",

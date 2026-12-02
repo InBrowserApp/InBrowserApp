@@ -1,6 +1,7 @@
 {
   "openAudio": "開啟音訊",
   "openGrid": "開啟 TextGrid",
+  "newGrid": "建立空白 TextGrid",
   "tryExample": "試用範例",
   "download": "下載 TextGrid",
   "empty": "開啟錄音以開始新的標註，或開啟 TextGrid 編輯既有標籤。",

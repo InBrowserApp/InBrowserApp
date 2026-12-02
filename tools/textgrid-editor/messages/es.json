@@ -1,6 +1,7 @@
 {
   "openAudio": "Abrir audio",
   "openGrid": "Abrir TextGrid",
+  "newGrid": "Crear TextGrid vacío",
   "tryExample": "Probar un ejemplo",
   "download": "Descargar TextGrid",
   "empty": "Abre una grabación para iniciar una anotación o un TextGrid para editar sus etiquetas.",

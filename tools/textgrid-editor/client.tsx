@@ -9,6 +9,7 @@ import {
   Download,
   FileText,
   FlaskConical,
+  Plus,
 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { readRecording, type Recording } from "./audio"
@@ -19,8 +20,27 @@ import Timeline from "./timeline"
 
 import type english from "./messages/en.json"
 
-type Project = { grid: TextGrid; source?: string }
+type Project = {
+  grid: TextGrid
+  kind: "example" | "blank" | "annotation"
+  source?: string
+}
+type Session = {
+  project?: Project
+  audio?: Recording
+  active: number
+  cursor: number
+  revision: number
+}
 type FileKind = "audio" | "grid"
+
+function emptyProject(duration: number, tierName: string): Project {
+  const grid: TextGrid = { start: 0, end: duration, tiers: [] }
+  return {
+    grid: { ...grid, tiers: [makeTier(grid, "interval", tierName)] },
+    kind: "blank",
+  }
+}
 
 function FileButton({
   label,
@@ -69,13 +89,11 @@ export default function TextGridEditor({
   messages: typeof english
 }) {
   const requests = useRef({ audio: 0, grid: 0 })
-  const [project, setProject] = useState<Project>()
-  const [audio, setAudio] = useState<Recording>()
+  const [{ project, audio, active, cursor, revision }, setSession] =
+    useState<Session>({ active: 0, cursor: 0, revision: 0 })
   const [status, setStatus] = useState<
     Partial<Record<FileKind, "reading" | "error">>
   >({})
-  const [active, setActive] = useState(0)
-  const [cursor, setCursor] = useState(0)
   const formatTime = useMemo(
     () =>
       new Intl.NumberFormat(lang, {
@@ -94,23 +112,30 @@ export default function TextGridEditor({
       if (kind === "audio") {
         const recording = await readRecording(file)
         if (request !== requests.current[kind]) return
-        setAudio(recording)
-        const blank: TextGrid = { start: 0, end: recording.duration, tiers: [] }
-        setProject(
-          (current) =>
-            current ?? {
-              grid: {
-                ...blank,
-                tiers: [makeTier(blank, "interval", m.intervalTier)],
-              },
-            }
-        )
+        setSession((current) => {
+          const { project } = current
+          const revision = current.revision + 1
+          if (project?.kind === "annotation") {
+            return { ...current, audio: recording, revision }
+          }
+          return {
+            project: emptyProject(recording.duration, m.intervalTier),
+            audio: recording,
+            active: 0,
+            cursor: 0,
+            revision,
+          }
+        })
       } else {
         const imported = decodeTextGrid(await file.arrayBuffer())
         if (request !== requests.current[kind]) return
-        setProject({ grid: imported, source: file.name })
-        setActive(0)
-        setCursor(imported.start)
+        setSession((current) => ({
+          ...current,
+          project: { grid: imported, kind: "annotation", source: file.name },
+          active: 0,
+          cursor: imported.start,
+          revision: current.revision + 1,
+        }))
       }
       setStatus((current) => ({ ...current, [kind]: undefined }))
     } catch {
@@ -119,19 +144,50 @@ export default function TextGridEditor({
     }
   }
 
-  function loadExample() {
+  function startProject() {
     requests.current.audio += 1
     requests.current.grid += 1
-    setProject({ grid: example })
-    setAudio(undefined)
     setStatus({})
-    setActive(0)
-    setCursor(example.start)
+    const project: Project = audio
+      ? emptyProject(audio.duration, m.intervalTier)
+      : { grid: example, kind: "example" }
+    setSession((current) => ({
+      project,
+      audio,
+      active: 0,
+      cursor: project.grid.start,
+      revision: current.revision + 1,
+    }))
   }
 
-  function editTiers(tiers: Tier[]) {
-    setProject(
-      (current) => current && { ...current, grid: { ...current.grid, tiers } }
+  function editTiers(tiers: Tier[], selected?: number) {
+    setSession((current) =>
+      current.revision === revision && current.project
+        ? {
+            ...current,
+            active: selected ?? current.active,
+            project: {
+              ...current.project,
+              kind:
+                current.project.kind === "blank"
+                  ? "annotation"
+                  : current.project.kind,
+              grid: { ...current.project.grid, tiers },
+            },
+          }
+        : current
+    )
+  }
+
+  function selectTier(index: number) {
+    setSession((current) =>
+      current.revision === revision ? { ...current, active: index } : current
+    )
+  }
+
+  function moveCursor(time: number) {
+    setSession((current) =>
+      current.revision === revision ? { ...current, cursor: time } : current
     )
   }
 
@@ -167,10 +223,14 @@ export default function TextGridEditor({
             type="button"
             variant="ghost"
             className="h-auto min-h-10 whitespace-normal"
-            onClick={loadExample}
+            onClick={startProject}
           >
-            <FlaskConical aria-hidden="true" data-icon="inline-start" />
-            {m.tryExample}
+            {audio ? (
+              <Plus aria-hidden="true" data-icon="inline-start" />
+            ) : (
+              <FlaskConical aria-hidden="true" data-icon="inline-start" />
+            )}
+            {audio ? m.newGrid : m.tryExample}
           </Button>
           {grid && (
             <Button
@@ -210,11 +270,12 @@ export default function TextGridEditor({
               </p>
             )}
             <Timeline
+              key={revision}
               grid={grid}
               tier={tier}
               audio={audio}
               cursor={cursor}
-              onMove={setCursor}
+              onMove={moveCursor}
               formatTime={formatTime}
               messages={m}
             />
@@ -222,7 +283,7 @@ export default function TextGridEditor({
               grid={grid}
               active={active}
               cursor={cursor}
-              onSelect={setActive}
+              onSelect={selectTier}
               onEdit={editTiers}
               formatTime={formatTime}
               messages={m}

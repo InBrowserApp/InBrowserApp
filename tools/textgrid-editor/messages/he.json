@@ -1,6 +1,7 @@
 {
   "openAudio": "פתיחת קובץ שמע",
   "openGrid": "פתיחת TextGrid",
+  "newGrid": "יצירת TextGrid ריק",
   "tryExample": "נסו דוגמה",
   "download": "הורדת TextGrid",
   "empty": "פתחו הקלטה כדי להתחיל תיוג חדש או קובץ TextGrid כדי לערוך תוויות קיימות.",

@@ -1,4 +1,4 @@
-import { useId, useMemo, useRef, useState } from "react"
+import { useCallback, useId, useMemo, useRef, useState } from "react"
 import { Input } from "@workspace/ui/components/ui/input"
 import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 
@@ -50,6 +50,14 @@ export default function Timeline({
   const cursorId = useId()
   const media = useRef<HTMLAudioElement>(null)
   const directedSeek = useRef<{ player: HTMLAudioElement; time: number }>(null)
+  const attachPlayer = useCallback((player: HTMLAudioElement | null) => {
+    media.current = player
+    if (!player) return
+    return () => {
+      media.current = null
+      player.pause()
+    }
+  }, [])
   const url = useObjectUrl(audio?.file ?? null)
   const [draft, setDraft] = useState<string | null>(null)
   const { start, end } = timelineDomain(grid, audio)
@@ -159,7 +167,7 @@ export default function Timeline({
             step={Math.max((end - start) / 1000, 0.001)}
             value={cursor}
             disabled={end <= start}
-            className="absolute inset-0 m-0 size-full cursor-crosshair opacity-0 disabled:cursor-default"
+            className="absolute inset-0 m-0 size-full cursor-crosshair appearance-none border-0 p-0 opacity-0 disabled:cursor-default [&::-moz-range-thumb]:size-0 [&::-moz-range-thumb]:border-0 [&::-webkit-slider-thumb]:size-0 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:border-0"
             onChange={(event) =>
               move(
                 Math.max(
@@ -194,7 +202,7 @@ export default function Timeline({
           <audio
             key={url}
             src={url}
-            ref={media}
+            ref={attachPlayer}
             aria-label={audio.file.name}
             controls
             preload="metadata"

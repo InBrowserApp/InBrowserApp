@@ -1,6 +1,7 @@
 {
   "openAudio": "Audio openen",
   "openGrid": "TextGrid openen",
+  "newGrid": "Nieuw leeg TextGrid",
   "tryExample": "Voorbeeld proberen",
   "download": "TextGrid downloaden",
   "empty": "Open een opname om te beginnen met annoteren of open een TextGrid om bestaande labels te bewerken.",

@@ -1,6 +1,7 @@
 {
   "openAudio": "เปิดไฟล์เสียง",
   "openGrid": "เปิด TextGrid",
+  "newGrid": "สร้าง TextGrid เปล่า",
   "tryExample": "ลองใช้ตัวอย่าง",
   "download": "ดาวน์โหลด TextGrid",
   "empty": "เปิดไฟล์เสียงเพื่อเริ่มกำกับเสียง หรือเปิด TextGrid เพื่อแก้ไขป้ายกำกับเดิม",

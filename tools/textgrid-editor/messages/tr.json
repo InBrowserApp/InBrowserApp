@@ -1,6 +1,7 @@
 {
   "openAudio": "Ses dosyası aç",
   "openGrid": "TextGrid aç",
+  "newGrid": "Boş TextGrid oluştur",
   "tryExample": "Örnek dene",
   "download": "TextGrid indir",
   "empty": "Yeni etiketleme için bir kayıt açın veya var olan etiketleri düzenlemek için bir TextGrid açın.",

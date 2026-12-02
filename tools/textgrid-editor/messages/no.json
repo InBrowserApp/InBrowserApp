@@ -1,6 +1,7 @@
 {
   "openAudio": "Åpne lydfil",
   "openGrid": "Åpne TextGrid",
+  "newGrid": "Nytt tomt TextGrid",
   "tryExample": "Prøv eksempel",
   "download": "Last ned TextGrid",
   "empty": "Åpne et lydopptak for å begynne å annotere, eller åpne en TextGrid-fil for å redigere eksisterende etiketter.",

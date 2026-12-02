@@ -1,6 +1,7 @@
 {
   "openAudio": "Otwórz plik audio",
   "openGrid": "Otwórz TextGrid",
+  "newGrid": "Utwórz pusty TextGrid",
   "tryExample": "Wypróbuj na przykładzie",
   "download": "Pobierz TextGrid",
   "empty": "Otwórz nagranie, aby rozpocząć anotację, lub plik TextGrid, aby edytować istniejące etykiety.",

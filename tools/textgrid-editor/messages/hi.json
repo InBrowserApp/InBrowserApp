@@ -1,6 +1,7 @@
 {
   "openAudio": "ऑडियो खोलें",
   "openGrid": "TextGrid खोलें",
+  "newGrid": "खाली TextGrid बनाएँ",
   "tryExample": "उदाहरण आज़माएँ",
   "download": "TextGrid डाउनलोड करें",
   "empty": "नया एनोटेशन शुरू करने के लिए रिकॉर्डिंग खोलें या मौजूदा लेबल संपादित करने के लिए TextGrid खोलें।",
