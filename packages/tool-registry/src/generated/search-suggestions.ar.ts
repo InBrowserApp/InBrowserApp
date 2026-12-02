@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "مولّد بطاقات الكانا التعليمية",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "محوّل الكانا والروماجي",
     slug: "kana-romaji-converter",
   },

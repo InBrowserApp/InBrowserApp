@@ -1,0 +1,20 @@
+{
+  "script": "Kana script",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Kana to include",
+  "basic": "Basic kana",
+  "voiced": "Voiced and semi-voiced kana",
+  "combined": "Common combinations",
+  "all": "All included kana",
+  "basicRows": "Individual basic rows",
+  "showRomaji": "Show romaji",
+  "paper": "Paper size",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "Card sheet preview",
+  "sheetPage": "Sheet {page} of {total}",
+  "previous": "Previous sheet",
+  "next": "Next sheet",
+  "print": "Print or save as PDF"
+}

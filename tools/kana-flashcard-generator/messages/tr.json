@@ -1,0 +1,20 @@
+{
+  "script": "Kana yazısı",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Eklenecek kana karakterleri",
+  "basic": "Temel kana",
+  "voiced": "Ötümlü ve yarı ötümlü kana",
+  "combined": "Yaygın birleşimler",
+  "all": "Eklenen tüm kana karakterleri",
+  "basicRows": "Ayrı temel satırlar",
+  "showRomaji": "Romaji göster",
+  "paper": "Kâğıt boyutu",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "Kart sayfası önizlemesi",
+  "sheetPage": "Sayfa {page} / {total}",
+  "previous": "Önceki sayfa",
+  "next": "Sonraki sayfa",
+  "print": "Yazdır veya PDF olarak kaydet"
+}

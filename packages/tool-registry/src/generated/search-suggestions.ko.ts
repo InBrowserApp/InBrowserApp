@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "히라가나·가타카나 플래시카드 만들기",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "가나·로마자 변환",
     slug: "kana-romaji-converter",
   },

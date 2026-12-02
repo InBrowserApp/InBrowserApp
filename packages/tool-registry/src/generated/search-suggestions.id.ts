@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Pembuat Kartu Belajar Kana",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "Konverter Kana dan Romaji",
     slug: "kana-romaji-converter",
   },

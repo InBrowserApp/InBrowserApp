@@ -46122,6 +46122,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "kana-flashcard-generator",
+    category: "text",
+    icon: "layers",
+    tags: [
+      "japanese",
+      "kana",
+      "hiragana",
+      "katakana",
+      "romaji",
+      "flashcards",
+      "printable",
+      "ひらがな",
+      "カタカナ",
+      "仮名",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد بطاقات الكانا التعليمية",
+        description:
+          "أنشئ بطاقات هيراغانا وكاتاكانا قابلة للطباعة. اختر الصفوف الأساسية أو الكانا المجهورة وشبه المجهورة أو التركيبات الشائعة، وأظهر الروماجي عند الحاجة، ثم اطبع البطاقات أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Lernkarten für Hiragana und Katakana",
+        description:
+          "Erstelle druckbare Lernkarten für Hiragana und Katakana. Wähle Grundzeichen, Varianten mit Dakuten und Handakuten oder häufige Kombinationen. Zeige Romaji an und drucke die Karten oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Kana Flashcard Generator",
+        description:
+          "Make printable hiragana and katakana flashcards. Pick basic rows, voiced kana, or common combinations, show optional romaji, and print or save as PDF.",
+      },
+      es: {
+        name: "Tarjetas de hiragana y katakana para imprimir",
+        description:
+          "Crea tarjetas de hiragana y katakana. Elige filas de kana básicos, kana sonoros y semisonoros o combinaciones. Añade romaji e imprime o guarda en PDF.",
+      },
+      fr: {
+        name: "Cartes de hiragana et de katakana à imprimer",
+        description:
+          "Créez des cartes de hiragana et de katakana. Choisissez les kana de base, les kana modifiés ou les combinaisons. Affichez le romaji, puis imprimez ou enregistrez en PDF.",
+      },
+      he: {
+        name: "מחולל כרטיסיות קאנה",
+        description:
+          "צרו כרטיסיות היראגנה וקטקנה להדפסה. בחרו שורות בסיסיות, תווים עם סימני הגייה או צירופים נפוצים, הוסיפו רומאג׳י לפי הצורך והדפיסו או שמרו כ־PDF.",
+      },
+      hi: {
+        name: "काना फ़्लैशकार्ड जनरेटर",
+        description:
+          "प्रिंट करने योग्य हिरागाना और काताकाना फ़्लैशकार्ड बनाएँ। मूल पंक्तियाँ, सघोष व अर्धसघोष काना या आम संयोजन चुनें। चाहें तो रोमाजी दिखाएँ और कार्ड प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Pembuat Kartu Belajar Kana",
+        description:
+          "Buat kartu belajar hiragana dan katakana siap cetak. Pilih deret dasar, dakuon dan handakuon, atau gabungan yōon. Tampilkan romaji jika perlu, lalu cetak atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Flashcard di hiragana e katakana",
+        description:
+          "Crea flashcard stampabili di hiragana e katakana. Scegli le righe di base, i kana con dakuten o handakuten o le combinazioni, mostra il romaji e stampa o salva in PDF.",
+      },
+      ja: {
+        name: "ひらがな・カタカナ フラッシュカード作成",
+        description:
+          "印刷できるひらがな・カタカナのフラッシュカードを作成。基本の行、濁音・半濁音、よく使う拗音を選び、ローマ字を表示して印刷または PDF 保存できます。",
+      },
+      ko: {
+        name: "히라가나·가타카나 플래시카드 만들기",
+        description:
+          "인쇄할 수 있는 히라가나·가타카나 플래시카드를 만드세요. 기본 행, 탁음·반탁음과 자주 쓰는 요음을 선택하고 로마자를 표시해 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Kad Imbas Kana",
+        description:
+          "Cipta kad imbas hiragana dan katakana sedia cetak. Pilih baris asas, dakuon dan handakuon atau gabungan yōon. Paparkan romaji jika perlu, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Flashcards voor hiragana en katakana",
+        description:
+          "Maak afdrukbare flashcards voor hiragana en katakana. Kies basisrijen, stemhebbende kana of veelvoorkomende combinaties. Toon desgewenst romaji en druk de kaarten af of sla ze op als PDF.",
+      },
+      no: {
+        name: "Øvingskort for hiragana og katakana",
+        description:
+          "Lag øvingskort for hiragana og katakana. Velg grunnrader, tegn med dakuten og handakuten eller vanlige kombinasjoner. Vis romaji om du vil, og skriv ut eller lagre som PDF.",
+      },
+      pl: {
+        name: "Generator fiszek z hiraganą i katakaną",
+        description:
+          "Twórz fiszki z hiraganą i katakaną do druku. Wybieraj rzędy podstawowe, znaki dźwięczne lub popularne połączenia. Włącz romaji, jeśli chcesz, i wydrukuj fiszki lub zapisz je w PDF.",
+      },
+      pt: {
+        name: "Cartões de hiragana e katakana para imprimir",
+        description:
+          "Crie cartões de hiragana e katakana. Escolha linhas de kana básicos, kana sonoros e semissonoros ou combinações, exiba romaji e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Генератор карточек хираганы и катаканы",
+        description:
+          "Создавайте карточки хираганы и катаканы для печати. Выбирайте основные ряды, звонкие знаки или частые сочетания. Добавляйте ромадзи по желанию и печатайте или сохраняйте в PDF.",
+      },
+      sv: {
+        name: "Övningskort för hiragana och katakana",
+        description:
+          "Skapa utskrivbara övningskort för hiragana och katakana. Välj grundtecken, tonande kana eller vanliga kombinationer. Visa romaji om du vill och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือสร้างบัตรคำคานะ",
+        description:
+          "สร้างบัตรคำฮิรางานะและคาตากานะพร้อมพิมพ์ เลือกแถวพื้นฐาน เสียงขุ่นและกึ่งขุ่น หรือเสียงควบที่ใช้บ่อย เลือกแสดงโรมาจิได้ แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Kana Öğrenme Kartı Oluşturucu",
+        description:
+          "Yazdırılabilir hiragana ve katakana kartları oluşturun. Temel satırları, ötümlü ve yarı ötümlü kanaları veya yaygın birleşimleri seçin. İsterseniz romaji ekleyin, ardından yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo thẻ học kana",
+        description:
+          "Tạo thẻ học hiragana và katakana để in. Chọn hàng chữ cơ bản, âm đục và bán đục hoặc âm ghép thường gặp. Bật romaji nếu cần rồi in hoặc lưu PDF.",
+      },
+      "zh-CN": {
+        name: "假名练习卡生成器",
+        description:
+          "制作可打印的日语平假名和片假名练习卡。选择基础假名行、浊音和半浊音或常见拗音，可显示罗马字，打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "假名練習卡產生器",
+        description:
+          "製作可列印的日語平假名與片假名練習卡。選擇基本假名行、濁音與半濁音或常見拗音，可顯示羅馬字，列印或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "kana-romaji-converter",
     category: "text",
     icon: "languages",

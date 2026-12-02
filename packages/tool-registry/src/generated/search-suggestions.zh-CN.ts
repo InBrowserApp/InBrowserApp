@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "假名练习卡生成器",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "日语假名与罗马字转换器",
     slug: "kana-romaji-converter",
   },

@@ -1,0 +1,20 @@
+{
+  "script": "假名类型",
+  "hiragana": "平假名",
+  "katakana": "片假名",
+  "include": "选择假名",
+  "basic": "基础假名",
+  "voiced": "浊音和半浊音",
+  "combined": "常见拗音",
+  "all": "所选的全部假名",
+  "basicRows": "按基础假名行选择",
+  "showRomaji": "显示罗马字",
+  "paper": "纸张大小",
+  "a4": "A4",
+  "letter": "美式 Letter",
+  "preview": "卡片页面预览",
+  "sheetPage": "第 {page} 页，共 {total} 页",
+  "previous": "上一页",
+  "next": "下一页",
+  "print": "打印或保存为 PDF"
+}

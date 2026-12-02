@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Генератор карточек хираганы и катаканы",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "Конвертер каны и ромадзи",
     slug: "kana-romaji-converter",
   },

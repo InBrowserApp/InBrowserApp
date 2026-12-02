@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "ひらがな・カタカナ フラッシュカード作成",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "かな・ローマ字変換",
     slug: "kana-romaji-converter",
   },

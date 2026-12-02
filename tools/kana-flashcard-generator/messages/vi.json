@@ -1,0 +1,20 @@
+{
+  "script": "Bộ chữ kana",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Kana đưa vào bộ thẻ",
+  "basic": "Kana cơ bản",
+  "voiced": "Âm đục và âm bán đục",
+  "combined": "Âm ghép thường gặp",
+  "all": "Bộ đầy đủ",
+  "basicRows": "Từng hàng kana cơ bản",
+  "showRomaji": "Hiện romaji",
+  "paper": "Khổ giấy",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "Xem trước trang thẻ",
+  "sheetPage": "Trang {page} trên {total}",
+  "previous": "Trang trước",
+  "next": "Trang sau",
+  "print": "In hoặc lưu PDF"
+}

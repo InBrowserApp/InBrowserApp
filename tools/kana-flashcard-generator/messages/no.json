@@ -1,0 +1,20 @@
+{
+  "script": "Kanaskrift",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Tegn som skal være med",
+  "basic": "Grunntegn",
+  "voiced": "Tegn med dakuten og handakuten",
+  "combined": "Vanlige kombinasjoner",
+  "all": "Alle tilgjengelige tegn",
+  "basicRows": "Enkeltrader med grunntegn",
+  "showRomaji": "Vis romaji",
+  "paper": "Papirformat",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "Forhåndsvisning av kortarket",
+  "sheetPage": "Ark {page} av {total}",
+  "previous": "Forrige ark",
+  "next": "Neste ark",
+  "print": "Skriv ut eller lagre som PDF"
+}

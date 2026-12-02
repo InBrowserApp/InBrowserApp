@@ -1,0 +1,20 @@
+{
+  "script": "かなの種類",
+  "hiragana": "ひらがな",
+  "katakana": "カタカナ",
+  "include": "カードに含めるかな",
+  "basic": "基本のかな",
+  "voiced": "濁音・半濁音",
+  "combined": "よく使う拗音",
+  "all": "含めるかなをすべて選択",
+  "basicRows": "基本の行を個別に選択",
+  "showRomaji": "ローマ字を表示",
+  "paper": "用紙サイズ",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "カードシートのプレビュー",
+  "sheetPage": "{page} / {total} ページ",
+  "previous": "前のページ",
+  "next": "次のページ",
+  "print": "印刷または PDF で保存"
+}

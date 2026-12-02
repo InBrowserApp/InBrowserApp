@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "מחולל כרטיסיות קאנה",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "ממיר קאנה ורומאג׳י",
     slug: "kana-romaji-converter",
   },

@@ -1804,6 +1804,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Övningskort för hiragana och katakana",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "Omvandlare för kana och romaji",
     slug: "kana-romaji-converter",
   },

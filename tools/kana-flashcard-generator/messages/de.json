@@ -1,0 +1,20 @@
+{
+  "script": "Silbenschrift",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Zeichenauswahl",
+  "basic": "Grundzeichen",
+  "voiced": "Kana mit Dakuten oder Handakuten",
+  "combined": "Häufige Kombinationen",
+  "all": "Alle verfügbaren Kana",
+  "basicRows": "Einzelne Reihen der Grundzeichen",
+  "showRomaji": "Romaji anzeigen",
+  "paper": "Papierformat",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "Lernkarten-Vorschau",
+  "sheetPage": "Blatt {page} von {total}",
+  "previous": "Vorheriges Blatt",
+  "next": "Nächstes Blatt",
+  "print": "Drucken oder als PDF speichern"
+}
