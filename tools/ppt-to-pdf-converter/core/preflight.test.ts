@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs"
 import * as CFB from "cfb"
 import { expect, test, vi } from "vitest"
+import { inspectLegacyPresentation } from "@workspace/libreoffice/inspect-ppt"
 import { preflight } from "./preflight"
 import { ConversionError, failure } from "./errors"
 
@@ -81,9 +82,8 @@ test("reports resource exhaustion while inspecting a container", () => {
 })
 
 test("rejects a missing referenced picture stream instead of exporting a partial slide", () => {
-  expect(() =>
-    preflight(mutate((cfb) => CFB.utils.cfb_del(cfb, "Pictures")))
-  ).toThrow("invalid")
+  const missingPictures = mutate((cfb) => CFB.utils.cfb_del(cfb, "Pictures"))
+  expect(() => preflight(missingPictures)).toThrow("invalid")
 })
 
 test("inspects a container without an image stream", () => {
@@ -95,4 +95,7 @@ test("inspects a container without an image stream", () => {
     CFB.write(container, { type: "array" }) as Uint8Array
   ).buffer
   expect(() => preflight(bytes)).toThrow("invalid")
+  expect(() =>
+    inspectLegacyPresentation(bytes, { includeNotes: true })
+  ).toThrow("invalid")
 })

@@ -94,13 +94,17 @@ export function OfficeFormatConverter({
     }
   }
 
+  const sourceName = source?.name ?? ""
+  const basename = sourceName.toLowerCase().endsWith(extension)
+    ? sourceName.slice(0, -extension.length)
+    : sourceName
   const busy = state?.kind === "working"
-  const ready = state?.kind === "ready" && source
+  const ready = state?.kind === "ready"
 
   return (
     <div className="min-w-0 space-y-4">
       <FileDropPicker
-        name={source?.name ?? ""}
+        name={sourceName}
         compactName
         accept={extension}
         formats={extension}
@@ -116,7 +120,7 @@ export function OfficeFormatConverter({
         {ready ? (
           <DocumentDownload
             file={state.file}
-            filename={`${source.name.replace(new RegExp(`\\.${format.format}$`, "i"), "") || "document"}.${format.output}`}
+            filename={`${basename || "document"}.${format.output}`}
             label={m.download}
             focusOnReady
           />
