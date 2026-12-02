@@ -25,6 +25,7 @@
   "inches": "Pollici (in)",
   "width": "Larghezza",
   "height": "Altezza",
+  "positiveDimension": "Inserisci un valore maggiore di zero.",
   "applyTo": "Applica a",
   "currentPage": "Pagina corrente",
   "allPages": "Tutte le pagine",

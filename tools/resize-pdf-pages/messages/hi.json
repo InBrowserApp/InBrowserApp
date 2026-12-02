@@ -25,6 +25,7 @@
   "inches": "इंच (in)",
   "width": "चौड़ाई",
   "height": "ऊँचाई",
+  "positiveDimension": "शून्य से बड़ा मान दर्ज करें।",
   "applyTo": "इन पेजों पर लागू करें",
   "currentPage": "मौजूदा पेज",
   "allPages": "सभी पेज",

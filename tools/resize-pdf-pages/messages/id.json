@@ -25,6 +25,7 @@
   "inches": "Inci (in)",
   "width": "Lebar",
   "height": "Tinggi",
+  "positiveDimension": "Masukkan nilai lebih besar dari nol.",
   "applyTo": "Terapkan ke",
   "currentPage": "Halaman ini",
   "allPages": "Semua halaman",

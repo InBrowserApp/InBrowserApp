@@ -25,6 +25,7 @@
   "inches": "Inches (in)",
   "width": "Width",
   "height": "Height",
+  "positiveDimension": "Enter a value greater than zero.",
   "applyTo": "Apply to",
   "currentPage": "Current page",
   "allPages": "All pages",

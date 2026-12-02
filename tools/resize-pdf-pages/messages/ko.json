@@ -25,6 +25,7 @@
   "inches": "인치(in)",
   "width": "너비",
   "height": "높이",
+  "positiveDimension": "0보다 큰 값을 입력하세요.",
   "applyTo": "적용 범위",
   "currentPage": "현재 페이지",
   "allPages": "모든 페이지",

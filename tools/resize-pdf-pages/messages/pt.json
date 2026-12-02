@@ -25,6 +25,7 @@
   "inches": "Polegadas (in)",
   "width": "Largura",
   "height": "Altura",
+  "positiveDimension": "Digite um valor maior que zero.",
   "applyTo": "Aplicar a",
   "currentPage": "Página atual",
   "allPages": "Todas as páginas",

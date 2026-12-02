@@ -25,6 +25,7 @@
   "inches": "Дюймы (in)",
   "width": "Ширина",
   "height": "Высота",
+  "positiveDimension": "Введите значение больше нуля.",
   "applyTo": "Выбор страниц",
   "currentPage": "Текущая страница",
   "allPages": "Все страницы",

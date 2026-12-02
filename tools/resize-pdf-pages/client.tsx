@@ -145,7 +145,9 @@ export default function ResizePdf({
             <ResizeOptions
               options={options}
               messages={messages}
-              ready={Boolean(target)}
+              original={preview?.view}
+              target={target}
+              format={format}
               busy={save === "saving"}
               download={() => void download()}
             />
@@ -172,7 +174,6 @@ export default function ResizePdf({
           <ResizePreview
             preview={preview}
             target={target}
-            unit={options.displayUnit}
             page={page}
             total={pdf.numPages}
             setPage={(next) => {

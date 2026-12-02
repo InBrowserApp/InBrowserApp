@@ -25,6 +25,7 @@
   "inches": "אינצ׳ים (in)",
   "width": "רוחב",
   "height": "גובה",
+  "positiveDimension": "הזינו ערך גדול מאפס.",
   "applyTo": "החלה על",
   "currentPage": "העמוד הנוכחי",
   "allPages": "כל העמודים",

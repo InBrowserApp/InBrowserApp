@@ -53,3 +53,25 @@ export function fit(source: Size, target: Size) {
     scale,
   }
 }
+
+export type Rectangle = Size & { x: number; y: number }
+
+export function orderedBox({ x, y, width, height }: Rectangle): Rectangle {
+  return {
+    x: Math.min(x, x + width),
+    y: Math.min(y, y + height),
+    width: Math.abs(width),
+    height: Math.abs(height),
+  }
+}
+
+export function intersectBoxes(
+  a: Rectangle,
+  b: Rectangle
+): Rectangle | undefined {
+  const x = Math.max(a.x, b.x)
+  const y = Math.max(a.y, b.y)
+  const width = Math.min(a.x + a.width, b.x + b.width) - x
+  const height = Math.min(a.y + a.height, b.y + b.height) - y
+  return width > 0 && height > 0 ? { x, y, width, height } : undefined
+}

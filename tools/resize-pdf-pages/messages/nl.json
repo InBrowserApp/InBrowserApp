@@ -25,6 +25,7 @@
   "inches": "Inches (in)",
   "width": "Breedte",
   "height": "Hoogte",
+  "positiveDimension": "Vul een waarde groter dan nul in.",
   "applyTo": "Toepassen op",
   "currentPage": "Huidige pagina",
   "allPages": "Alle pagina’s",

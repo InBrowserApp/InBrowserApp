@@ -25,6 +25,7 @@
   "inches": "Inch (in)",
   "width": "Chiều rộng",
   "height": "Chiều cao",
+  "positiveDimension": "Nhập giá trị lớn hơn 0.",
   "applyTo": "Áp dụng cho",
   "currentPage": "Trang hiện tại",
   "allPages": "Tất cả các trang",

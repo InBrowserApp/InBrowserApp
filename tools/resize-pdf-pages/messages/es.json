@@ -25,6 +25,7 @@
   "inches": "Pulgadas (in)",
   "width": "Ancho",
   "height": "Alto",
+  "positiveDimension": "Introduce un valor mayor que cero.",
   "applyTo": "Aplicar a",
   "currentPage": "Página actual",
   "allPages": "Todas las páginas",

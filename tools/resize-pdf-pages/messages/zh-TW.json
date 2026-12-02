@@ -25,6 +25,7 @@
   "inches": "英吋（in）",
   "width": "寬度",
   "height": "高度",
+  "positiveDimension": "請輸入大於零的值。",
   "applyTo": "套用至",
   "currentPage": "目前頁面",
   "allPages": "所有頁面",

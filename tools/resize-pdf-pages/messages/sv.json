@@ -25,6 +25,7 @@
   "inches": "Tum (in)",
   "width": "Bredd",
   "height": "Höjd",
+  "positiveDimension": "Ange ett värde som är större än noll.",
   "applyTo": "Tillämpa på",
   "currentPage": "Aktuell sida",
   "allPages": "Alla sidor",

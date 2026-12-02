@@ -13,9 +13,13 @@ import {
   type Orientation,
   type PaperSize,
   type Settings,
+  type Size,
   type Unit,
 } from "./core/layout"
 import type { Messages } from "./types"
+
+const axes = ["width", "height"] as const
+type Axis = (typeof axes)[number]
 
 export function useResizeOptions() {
   const [paper, setPaper] = useState<PaperSize>("A4")
@@ -23,16 +27,15 @@ export function useResizeOptions() {
     "originalOrientation"
   )
   const [unit, setUnit] = useState<Unit>("mm")
-  const [width, setWidth] = useState("210")
-  const [height, setHeight] = useState("297")
+  const [dimensions, setDimensions] = useState({ width: "210", height: "297" })
   const [scope, setScope] = useState<"allPages" | "currentPage">("allPages")
   const settings: Settings =
     paper === "custom"
       ? {
           paper,
           size: {
-            width: Number(width) * pointsPerUnit[unit],
-            height: Number(height) * pointsPerUnit[unit],
+            width: Number(dimensions.width) * pointsPerUnit[unit],
+            height: Number(dimensions.height) * pointsPerUnit[unit],
           },
         }
       : { paper, orientation }
@@ -48,9 +51,15 @@ export function useResizeOptions() {
     const factor = pointsPerUnit[unit] / pointsPerUnit[next]
     const convert = (value: string) =>
       value ? String(Number((Number(value) * factor).toFixed(4))) : value
-    setWidth(convert(width))
-    setHeight(convert(height))
+    setDimensions(({ width, height }) => ({
+      width: convert(width),
+      height: convert(height),
+    }))
     setUnit(next)
+  }
+
+  function setDimension(axis: Axis, value: string) {
+    setDimensions((current) => ({ ...current, [axis]: value }))
   }
 
   return {
@@ -61,10 +70,8 @@ export function useResizeOptions() {
     setOrientation,
     unit,
     changeUnit,
-    width,
-    setWidth,
-    height,
-    setHeight,
+    dimensions,
+    setDimension,
     displayUnit,
     scope,
     setScope,
@@ -74,23 +81,44 @@ export function useResizeOptions() {
 export function ResizeOptions({
   options,
   messages,
-  ready,
+  original,
+  target,
+  format,
   busy,
   download,
 }: {
   options: ReturnType<typeof useResizeOptions>
   messages: Messages
-  ready: boolean
+  original: Size | undefined
+  target: Size | undefined
+  format: (value: number) => string
   busy: boolean
   download: () => void
 }) {
+  const hint = useId()
+  const { settings, displayUnit } = options
+  const invalid =
+    settings.paper === "custom"
+      ? axes.filter((axis) => {
+          const value = settings.size[axis]
+          return !Number.isFinite(value) || value <= 0
+        })
+      : []
+  const sizeLabel = (size: Size | undefined) =>
+    size
+      ? messages.size
+          .replace("{width}", format(size.width / pointsPerUnit[displayUnit]))
+          .replace("{height}", format(size.height / pointsPerUnit[displayUnit]))
+          .replace("{unit}", displayUnit)
+      : "–"
+
   return (
     <Card className="min-w-0 gap-4 py-4">
       <CardHeader>
         <CardTitle>{messages.sizeSettings}</CardTitle>
       </CardHeader>
       <CardContent>
-        <fieldset disabled={busy} className="flex min-w-0 flex-col gap-4">
+        <fieldset disabled={busy} className="flex min-w-0 flex-col gap-3">
           <Select
             label={messages.paperSize}
             value={options.paper}
@@ -113,17 +141,21 @@ export function ResizeOptions({
                 <option value="mm">{messages.millimeters}</option>
                 <option value="in">{messages.inches}</option>
               </Select>
-              <div className="grid grid-cols-2 gap-3">
-                <Dimension
-                  label={messages.width}
-                  value={options.width}
-                  onChange={options.setWidth}
-                />
-                <Dimension
-                  label={messages.height}
-                  value={options.height}
-                  onChange={options.setHeight}
-                />
+              <div className="grid grid-cols-2 gap-2">
+                {axes.map((axis) => (
+                  <Dimension
+                    key={axis}
+                    label={messages[axis]}
+                    value={options.dimensions[axis]}
+                    onChange={(value) => options.setDimension(axis, value)}
+                    error={invalid.includes(axis) ? hint : undefined}
+                  />
+                ))}
+                {invalid.length > 0 && (
+                  <p id={hint} className="col-span-2 text-sm text-destructive">
+                    {messages.positiveDimension}
+                  </p>
+                )}
               </div>
             </>
           ) : (
@@ -151,10 +183,28 @@ export function ResizeOptions({
             <option value="allPages">{messages.allPages}</option>
             <option value="currentPage">{messages.currentPage}</option>
           </Select>
+          <dl className="grid grid-cols-2 gap-2 border-t pt-2 text-sm">
+            {(
+              [
+                ["originalSize", original],
+                ["newSize", target],
+              ] as const
+            ).map(([label, size]) => (
+              <div key={label} className="min-w-0">
+                <dt className="text-muted-foreground">{messages[label]}</dt>
+                <dd
+                  dir="ltr"
+                  className="w-fit max-w-full font-medium wrap-anywhere tabular-nums max-[360px]:text-xs"
+                >
+                  {sizeLabel(size)}
+                </dd>
+              </div>
+            ))}
+          </dl>
           <Button
             type="button"
             className="min-h-11 whitespace-normal"
-            disabled={!ready || busy}
+            disabled={!target || busy}
             onClick={download}
           >
             <Download data-icon="inline-start" aria-hidden="true" />
@@ -179,7 +229,7 @@ function Select({
 }) {
   const id = useId()
   return (
-    <div className="grid gap-2 text-sm font-medium">
+    <div className="grid gap-1.5 text-sm font-medium">
       <label htmlFor={id}>{label}</label>
       <select
         id={id}
@@ -197,13 +247,15 @@ function Dimension({
   label,
   value,
   onChange,
+  error,
 }: {
   label: string
   value: string
   onChange: (value: string) => void
+  error?: string
 }) {
   return (
-    <label className="grid min-w-0 gap-2 text-sm font-medium">
+    <label className="grid min-w-0 gap-1.5 text-sm font-medium">
       {label}
       <Input
         type="number"
@@ -211,6 +263,8 @@ function Dimension({
         min="0"
         step="any"
         required
+        aria-invalid={error ? true : undefined}
+        aria-describedby={error}
         value={value}
         onChange={(event) => onChange(event.currentTarget.value)}
         className="min-h-10 font-normal tabular-nums"

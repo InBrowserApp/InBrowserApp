@@ -25,6 +25,7 @@
   "inches": "Pouces (in)",
   "width": "Largeur",
   "height": "Hauteur",
+  "positiveDimension": "Saisissez une valeur strictement positive.",
   "applyTo": "Appliquer à",
   "currentPage": "Page actuelle",
   "allPages": "Toutes les pages",

@@ -3,14 +3,13 @@ import { DocumentNumberInput } from "@workspace/ui/components/tool/document-numb
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardHeader, CardTitle } from "@workspace/ui/components/ui/card"
 import { ChevronLeft, ChevronRight } from "@workspace/ui/icons"
-import { fit, pointsPerUnit, type Size, type Unit } from "./core/layout"
+import { fit, type Size } from "./core/layout"
 import type { Preview } from "./pdf"
 import type { Messages } from "./types"
 
 export function ResizePreview({
   preview,
   target,
-  unit,
   page,
   total,
   setPage,
@@ -19,7 +18,6 @@ export function ResizePreview({
 }: {
   preview: Preview | null | undefined
   target: Size | undefined
-  unit: Unit
   page: number
   total: number
   setPage: (page: number) => void
@@ -36,14 +34,7 @@ export function ResizePreview({
   const pageLabel = messages.page
     .replace("{page}", format(page))
     .replace("{total}", format(total))
-  const size = ({ width, height }: Size) =>
-    messages.size
-      .replace("{width}", format(width / pointsPerUnit[unit]))
-      .replace("{height}", format(height / pointsPerUnit[unit]))
-      .replace("{unit}", unit)
-
-  const frame = target ?? preview?.view
-  const placement = preview && frame ? fit(preview.view, frame) : undefined
+  const placement = preview && target ? fit(preview.view, target) : undefined
 
   return (
     <Card className="min-w-0 gap-0 overflow-hidden py-0">
@@ -86,54 +77,40 @@ export function ResizePreview({
           </Button>
         </div>
       </CardHeader>
-      <div className="grid min-h-44 min-w-0 place-items-center bg-muted/60 p-3 sm:p-4">
-        {preview && frame && placement ? (
-          <div
-            role="img"
-            aria-label={pageLabel}
-            className="relative w-full overflow-hidden bg-white shadow-sm"
-            style={{
-              maxWidth: Math.min(620, (600 * frame.width) / frame.height),
-              aspectRatio: `${frame.width} / ${frame.height}`,
-            }}
-          >
+      {(!preview || target) && (
+        <div className="grid min-h-44 min-w-0 place-items-center bg-muted/60 p-3 sm:p-4">
+          {target && placement ? (
             <div
-              ref={mount}
-              className="absolute outline outline-slate-200 [&>canvas]:block [&>canvas]:size-full"
+              role="img"
+              aria-label={pageLabel}
+              className="relative w-full overflow-hidden bg-white shadow-sm"
               style={{
-                left: `${(placement.x / frame.width) * 100}%`,
-                top: `${(placement.y / frame.height) * 100}%`,
-                width: `${(placement.width / frame.width) * 100}%`,
-                height: `${(placement.height / frame.height) * 100}%`,
+                maxWidth: Math.min(620, (600 * target.width) / target.height),
+                aspectRatio: `${target.width} / ${target.height}`,
               }}
-            />
-          </div>
-        ) : (
-          <p
-            role="status"
-            className="text-center text-sm text-muted-foreground"
-          >
-            {preview === null ? messages.previewError : messages.previewLoading}
-          </p>
-        )}
-      </div>
-      {preview && (
-        <dl className="grid grid-cols-2 gap-3 border-t px-4 py-3 text-sm">
-          <div>
-            <dt className="text-muted-foreground">{messages.originalSize}</dt>
-            <dd dir="ltr" className="w-fit tabular-nums">
-              {size(preview.view)}
-            </dd>
-          </div>
-          {target && (
-            <div>
-              <dt className="text-muted-foreground">{messages.newSize}</dt>
-              <dd dir="ltr" className="w-fit font-medium tabular-nums">
-                {size(target)}
-              </dd>
+            >
+              <div
+                ref={mount}
+                className="absolute outline outline-slate-200 [&>canvas]:block [&>canvas]:size-full"
+                style={{
+                  left: `${(placement.x / target.width) * 100}%`,
+                  top: `${(placement.y / target.height) * 100}%`,
+                  width: `${(placement.width / target.width) * 100}%`,
+                  height: `${(placement.height / target.height) * 100}%`,
+                }}
+              />
             </div>
+          ) : (
+            <p
+              role="status"
+              className="text-center text-sm text-muted-foreground"
+            >
+              {preview === null
+                ? messages.previewError
+                : messages.previewLoading}
+            </p>
           )}
-        </dl>
+        </div>
       )}
     </Card>
   )

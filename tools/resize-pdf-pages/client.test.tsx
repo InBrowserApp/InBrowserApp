@@ -43,13 +43,20 @@ test("downloads a custom paper size for the selected page", async () => {
     target: { value: "in" },
   })
   const width = screen.getByLabelText(messages.width)
+  const height = screen.getByLabelText(messages.height)
   const download = screen.getByRole("button", { name: messages.download })
   fireEvent.change(width, { target: { value: "0" } })
   expect(download.hasAttribute("disabled")).toBe(true)
+  const hint = screen.getByText(messages.positiveDimension)
+  expect(width.getAttribute("aria-invalid")).toBe("true")
+  expect(width.getAttribute("aria-describedby")).toBe(hint.id)
+  expect(height.getAttribute("aria-invalid")).toBeNull()
+  expect(screen.queryByRole("img", { name: "Page 2 of 2" })).toBeNull()
   fireEvent.change(width, { target: { value: "5.5" } })
-  fireEvent.change(screen.getByLabelText(messages.height), {
+  fireEvent.change(height, {
     target: { value: "8.25" },
   })
+  expect(screen.queryByText(messages.positiveDimension)).toBeNull()
   fireEvent.change(screen.getByLabelText(messages.applyTo), {
     target: { value: "currentPage" },
   })

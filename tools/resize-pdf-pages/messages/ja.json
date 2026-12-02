@@ -25,6 +25,7 @@
   "inches": "インチ（in）",
   "width": "幅",
   "height": "高さ",
+  "positiveDimension": "0より大きい値を入力してください。",
   "applyTo": "適用先",
   "currentPage": "このページ",
   "allPages": "すべてのページ",

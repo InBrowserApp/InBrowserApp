@@ -25,6 +25,7 @@
   "inches": "بوصة (in)",
   "width": "العرض",
   "height": "الارتفاع",
+  "positiveDimension": "أدخل قيمة أكبر من الصفر.",
   "applyTo": "تطبيق على",
   "currentPage": "الصفحة الحالية",
   "allPages": "كل الصفحات",

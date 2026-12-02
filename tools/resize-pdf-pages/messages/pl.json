@@ -25,6 +25,7 @@
   "inches": "Cale (in)",
   "width": "Szerokość",
   "height": "Wysokość",
+  "positiveDimension": "Wpisz wartość większą od zera.",
   "applyTo": "Zastosuj do",
   "currentPage": "Bieżąca strona",
   "allPages": "Wszystkie strony",

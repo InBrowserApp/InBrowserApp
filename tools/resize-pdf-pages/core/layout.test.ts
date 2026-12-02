@@ -1,8 +1,31 @@
 import { expect, test } from "vitest"
-import { fit, paperSize, pointsPerUnit } from "./layout"
+import {
+  fit,
+  intersectBoxes,
+  orderedBox,
+  paperSize,
+  pointsPerUnit,
+} from "./layout"
 
 const portrait = { width: 300, height: 600 }
 const landscape = { width: 600, height: 300 }
+
+test("orders PDF corners and intersects offset page boxes", () => {
+  const a = orderedBox({ x: 12, y: 20, width: -8, height: -12 })
+  expect(a).toEqual({ x: 4, y: 8, width: 8, height: 12 })
+  expect(intersectBoxes(a, { x: 1, y: 15, width: 8, height: 13 })).toEqual({
+    x: 4,
+    y: 15,
+    width: 5,
+    height: 5,
+  })
+  expect(
+    intersectBoxes(a, { x: 20, y: 15, width: 8, height: 13 })
+  ).toBeUndefined()
+  expect(
+    intersectBoxes(a, { x: 5, y: 30, width: 7, height: 10 })
+  ).toBeUndefined()
+})
 
 test("chooses standard paper dimensions using the displayed page orientation", () => {
   expect(

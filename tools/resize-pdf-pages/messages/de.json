@@ -25,6 +25,7 @@
   "inches": "Zoll (in)",
   "width": "Breite",
   "height": "Höhe",
+  "positiveDimension": "Gib einen Wert größer als null ein.",
   "applyTo": "Anwenden auf",
   "currentPage": "Aktuelle Seite",
   "allPages": "Alle Seiten",

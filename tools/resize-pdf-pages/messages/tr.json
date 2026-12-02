@@ -25,6 +25,7 @@
   "inches": "İnç (in)",
   "width": "Genişlik",
   "height": "Yükseklik",
+  "positiveDimension": "Sıfırdan büyük bir değer girin.",
   "applyTo": "Uygulanacak sayfalar",
   "currentPage": "Bu sayfa",
   "allPages": "Tüm sayfalar",

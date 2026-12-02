@@ -25,6 +25,7 @@
   "inches": "นิ้ว (in)",
   "width": "ความกว้าง",
   "height": "ความสูง",
+  "positiveDimension": "กรอกค่าที่มากกว่าศูนย์",
   "applyTo": "ใช้กับ",
   "currentPage": "หน้านี้",
   "allPages": "ทุกหน้า",

@@ -25,6 +25,7 @@
   "inches": "Tommer (in)",
   "width": "Bredde",
   "height": "Høyde",
+  "positiveDimension": "Oppgi en verdi større enn null.",
   "applyTo": "Bruk på",
   "currentPage": "Gjeldende side",
   "allPages": "Alle sider",
