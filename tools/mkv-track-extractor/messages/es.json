@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Elegir archivo MKV",
+  "changeFile": "Cambiar video",
+  "dropHint": "o arrastra un video MKV aquí",
+  "privacy": "Tu MKV y las pistas extraídas se quedan en este dispositivo.",
+  "loading": "Leyendo las pistas del MKV…",
+  "sourceError": "No se pudo leer este archivo. Prueba con un video MKV.",
+  "audio": "Pistas de audio",
+  "subtitle": "Pistas de subtítulos",
+  "track": "Pista {number}",
+  "empty": "No se encontraron pistas de audio ni de subtítulos.",
+  "extract": "Extraer {format}",
+  "download": "Descargar {format}",
+  "working": "Extrayendo la pista…",
+  "ready": "Pista lista para descargar",
+  "cancel": "Cancelar",
+  "failed": "No se pudo extraer esta pista. Inténtalo de nuevo o elige otra pista.",
+  "unsupported": "Este formato no se puede descargar por separado.",
+  "imageSubtitle": "Subtítulo en imagen"
+}

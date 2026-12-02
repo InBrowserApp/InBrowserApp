@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Chọn tệp MKV",
+  "changeFile": "Đổi tệp MKV",
+  "dropHint": "hoặc thả video MKV vào đây",
+  "privacy": "Tệp MKV và các luồng đã trích xuất vẫn nằm trên thiết bị của bạn.",
+  "loading": "Đang đọc các luồng trong MKV…",
+  "sourceError": "Không đọc được tệp này. Hãy thử một video MKV.",
+  "audio": "Luồng âm thanh",
+  "subtitle": "Luồng phụ đề",
+  "track": "Luồng {number}",
+  "empty": "Không tìm thấy luồng âm thanh hoặc phụ đề.",
+  "extract": "Trích xuất {format}",
+  "download": "Tải {format}",
+  "working": "Đang trích xuất luồng…",
+  "ready": "Luồng đã sẵn sàng để tải xuống",
+  "cancel": "Hủy",
+  "failed": "Không thể trích xuất luồng này. Hãy thử lại hoặc chọn luồng khác.",
+  "unsupported": "Không thể tải luồng ở định dạng này thành tệp riêng.",
+  "imageSubtitle": "Phụ đề dạng ảnh"
+}

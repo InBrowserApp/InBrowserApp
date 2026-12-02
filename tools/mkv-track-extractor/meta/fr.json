@@ -1,0 +1,4 @@
+{
+  "name": "Extraire l’audio et les sous-titres d’un MKV",
+  "description": "Extrayez l’audio et les sous-titres d’un MKV dans votre navigateur. Repérez la piste par sa langue, son nom et son codec, puis enregistrez un fichier audio ou des sous-titres SRT ou ASS."
+}

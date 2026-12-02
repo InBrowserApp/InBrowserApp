@@ -1,0 +1,20 @@
+{
+  "chooseFile": "选择 MKV 文件",
+  "changeFile": "更换 MKV 文件",
+  "dropHint": "或将 MKV 视频拖到这里",
+  "privacy": "MKV 和提取的轨道都保留在当前设备上。",
+  "loading": "正在读取 MKV 轨道…",
+  "sourceError": "无法读取此文件。请换一个 MKV 视频试试。",
+  "audio": "音轨",
+  "subtitle": "字幕轨道",
+  "track": "轨道 {number}",
+  "empty": "未找到音轨或字幕轨道。",
+  "extract": "提取 {format}",
+  "download": "下载 {format}",
+  "working": "正在提取轨道…",
+  "ready": "轨道已可下载",
+  "cancel": "取消",
+  "failed": "无法提取此轨道。请重试或选择其他轨道。",
+  "unsupported": "此格式无法单独下载。",
+  "imageSubtitle": "图像字幕"
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "MKV-Datei auswählen",
+  "changeFile": "Video wechseln",
+  "dropHint": "oder ein MKV-Video hierher ziehen",
+  "privacy": "Deine MKV-Datei und die extrahierten Spuren bleiben auf diesem Gerät.",
+  "loading": "MKV-Spuren werden gelesen…",
+  "sourceError": "Die Datei konnte nicht gelesen werden. Wähle ein MKV-Video.",
+  "audio": "Audiospuren",
+  "subtitle": "Untertitelspuren",
+  "track": "Spur {number}",
+  "empty": "Keine Audio- oder Untertitelspuren gefunden.",
+  "extract": "{format} extrahieren",
+  "download": "{format} herunterladen",
+  "working": "Spur wird extrahiert…",
+  "ready": "Spur steht zum Download bereit",
+  "cancel": "Abbrechen",
+  "failed": "Die Spur konnte nicht extrahiert werden. Versuche es erneut oder wähle eine andere Spur.",
+  "unsupported": "Dieses Format lässt sich nicht separat herunterladen.",
+  "imageSubtitle": "Bildbasierte Untertitel"
+}

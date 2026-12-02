@@ -1,0 +1,4 @@
+{
+  "name": "MKV Track Extractor",
+  "description": "Extract audio and subtitles from MKV. Choose tracks by language, name, and codec, then save separate audio, SRT, or ASS files in your browser."
+}

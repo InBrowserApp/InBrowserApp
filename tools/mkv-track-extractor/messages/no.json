@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Velg MKV-fil",
+  "changeFile": "Bytt video",
+  "dropHint": "eller slipp en MKV-video her",
+  "privacy": "MKV-filen og sporene du henter ut, blir på enheten din.",
+  "loading": "Leser spor i MKV-filen…",
+  "sourceError": "Filen kunne ikke leses. Prøv med en MKV-video.",
+  "audio": "Lydspor",
+  "subtitle": "Undertekstspor",
+  "track": "Spor {number}",
+  "empty": "Fant ingen lydspor eller undertekstspor.",
+  "extract": "Hent ut {format}",
+  "download": "Last ned {format}",
+  "working": "Henter ut spor…",
+  "ready": "Sporet er klart for nedlasting",
+  "cancel": "Avbryt",
+  "failed": "Kunne ikke hente ut sporet. Prøv igjen eller velg et annet spor.",
+  "unsupported": "Dette formatet kan ikke lastes ned som en egen fil.",
+  "imageSubtitle": "Bildebaserte undertekster"
+}

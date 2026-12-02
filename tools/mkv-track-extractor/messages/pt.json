@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Escolher arquivo MKV",
+  "changeFile": "Trocar vídeo",
+  "dropHint": "ou arraste um vídeo MKV até aqui",
+  "privacy": "Seu MKV e as faixas extraídas permanecem neste dispositivo.",
+  "loading": "Lendo as faixas do MKV…",
+  "sourceError": "Não foi possível ler este arquivo. Tente um vídeo MKV.",
+  "audio": "Faixas de áudio",
+  "subtitle": "Faixas de legendas",
+  "track": "Faixa {number}",
+  "empty": "Nenhuma faixa de áudio ou de legendas encontrada.",
+  "extract": "Extrair {format}",
+  "download": "Baixar {format}",
+  "working": "Extraindo a faixa…",
+  "ready": "Faixa pronta para baixar",
+  "cancel": "Cancelar",
+  "failed": "Não foi possível extrair esta faixa. Tente novamente ou escolha outra faixa.",
+  "unsupported": "Este formato não pode ser baixado separadamente.",
+  "imageSubtitle": "Legenda em imagem"
+}

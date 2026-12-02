@@ -6,6 +6,7 @@
   "exports": {
     ".": "./src/index.ts",
     "./frame": "./src/frame.ts",
+    "./matroska": "./src/matroska.ts",
     "./preview": "./src/preview.ts"
   },
   "dependencies": {
