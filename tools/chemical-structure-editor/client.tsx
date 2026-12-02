@@ -213,6 +213,19 @@ export default function Client({ messages: m }: { messages: Messages }) {
         isEmpty={graph.atoms.length === 0}
         download={download}
       />
+      <p
+        id={hintId}
+        className="bg-muted/20 px-4 pt-3 pb-2 text-sm text-muted-foreground"
+      >
+        {
+          {
+            atom: m.atomHint,
+            bond: m.bondHint,
+            move: m.moveHint,
+            erase: m.eraseHint,
+          }[mode.type]
+        }
+      </p>
       <svg
         aria-label={m.canvas}
         aria-describedby={`${hintId} ${keyboardHintId}`}
@@ -277,19 +290,6 @@ export default function Client({ messages: m }: { messages: Messages }) {
           </g>
         )}
       </svg>
-      <p
-        id={hintId}
-        className="border-t bg-card px-4 py-3 text-sm text-muted-foreground"
-      >
-        {
-          {
-            atom: m.atomHint,
-            bond: m.bondHint,
-            move: m.moveHint,
-            erase: m.eraseHint,
-          }[mode.type]
-        }
-      </p>
       <span id={keyboardHintId} className="sr-only">
         {m.keyboardHint}
       </span>
