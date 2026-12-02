@@ -1,0 +1,4 @@
+{
+  "name": "Validar PDF/A",
+  "description": "Comprueba la conformidad PDF/A con veraPDF. Valida de PDF/A-1 a PDF/A-4 en tu navegador, revisa las reglas ISO 19005 incumplidas y descarga un informe detallado."
+}

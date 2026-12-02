@@ -1,0 +1,4 @@
+{
+  "name": "Validera PDF/A",
+  "description": "Kontrollera med veraPDF om filen uppfyller PDF/A-standarden. Validera PDF/A-1 till PDF/A-4 i webbläsaren, granska vilka regler i ISO 19005 som inte uppfylls och ladda ner en detaljerad rapport."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kiểm tra tính tuân thủ PDF/A",
+  "description": "Dùng veraPDF để kiểm tra PDF/A-1 đến PDF/A-4 ngay trong trình duyệt. Xem các quy tắc ISO 19005 mà tệp chưa đáp ứng và tải báo cáo chi tiết."
+}

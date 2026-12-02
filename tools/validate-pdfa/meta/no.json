@@ -1,0 +1,4 @@
+{
+  "name": "Valider PDF/A",
+  "description": "Sjekk PDF/A-samsvar på nett med veraPDF. Valider PDF/A-1 til PDF/A-4 i nettleseren, se hvilke regler i ISO 19005 som ikke er oppfylt, og last ned en detaljert rapport."
+}

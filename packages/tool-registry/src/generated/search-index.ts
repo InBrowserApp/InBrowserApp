@@ -89173,6 +89173,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "validate-pdfa",
+    category: "pdf",
+    icon: "badge-check",
+    tags: [
+      "pdf",
+      "pdf/a",
+      "pdfa",
+      "iso 19005",
+      "validator",
+      "conformance",
+      "compliance",
+      "verapdf",
+      "archive",
+    ],
+    locales: {
+      ar: {
+        name: "التحقّق من مطابقة PDF/A",
+        description:
+          "افحص مطابقة ملفات الأرشفة لمعيار PDF/A باستخدام veraPDF. تحقّق من PDF/A-1 إلى PDF/A-4 في متصفحك، وراجع قواعد ISO 19005 التي لم يجتزها الملف، ونزّل تقريرًا مفصّلًا.",
+      },
+      de: {
+        name: "PDF/A prüfen",
+        description:
+          "Prüfe die PDF/A-Konformität online mit veraPDF. Überprüfe PDF/A-1 bis PDF/A-4 im Browser, sieh dir nicht erfüllte Regeln nach ISO 19005 an und lade einen detaillierten Bericht herunter.",
+      },
+      en: {
+        name: "Validate PDF/A",
+        description:
+          "Check PDF/A conformance online with veraPDF. Validate PDF/A-1 through PDF/A-4 in your browser, review failed ISO 19005 rules, and download a detailed report.",
+      },
+      es: {
+        name: "Validar PDF/A",
+        description:
+          "Comprueba la conformidad PDF/A con veraPDF. Valida de PDF/A-1 a PDF/A-4 en tu navegador, revisa las reglas ISO 19005 incumplidas y descarga un informe detallado.",
+      },
+      fr: {
+        name: "Valider un PDF/A",
+        description:
+          "Vérifiez la conformité PDF/A avec veraPDF. Validez de PDF/A-1 à PDF/A-4 dans votre navigateur, consultez les règles ISO 19005 non respectées et téléchargez un rapport détaillé.",
+      },
+      he: {
+        name: "בדיקת התאמה לתקן PDF/A",
+        description:
+          "בדקו התאמה לתקני הארכיון PDF/A-1 עד PDF/A-4 באמצעות veraPDF בדפדפן. עיינו בכללי ISO 19005 שקובץ ה־PDF לא עמד בהם והורידו דוח מפורט.",
+      },
+      hi: {
+        name: "PDF/A अनुपालन जाँचें",
+        description:
+          "veraPDF से ऑनलाइन PDF/A अनुपालन जाँचें। ब्राउज़र में PDF/A-1 से PDF/A-4 तक जाँचें, जो ISO 19005 नियम पूरे नहीं हुए उन्हें देखें और विस्तृत रिपोर्ट डाउनलोड करें।",
+      },
+      id: {
+        name: "Validasi PDF/A",
+        description:
+          "Periksa kesesuaian arsip PDF/A secara online dengan veraPDF. Validasi PDF/A-1 hingga PDF/A-4 di browser, tinjau aturan ISO 19005 yang tidak terpenuhi, dan unduh laporan terperinci.",
+      },
+      it: {
+        name: "Verifica la conformità PDF/A",
+        description:
+          "Verifica la conformità PDF/A con veraPDF. Convalida da PDF/A-1 a PDF/A-4 nel browser, esamina le regole ISO 19005 non rispettate e scarica un rapporto dettagliato.",
+      },
+      ja: {
+        name: "PDF/Aの適合性を検証",
+        description:
+          "veraPDFでPDF/Aへの適合性をオンラインで検証します。ブラウザーでPDF/A-1〜PDF/A-4をチェックし、不適合のISO 19005ルールを確認して詳細レポートをダウンロードできます。",
+      },
+      ko: {
+        name: "PDF/A 적합성 검증",
+        description:
+          "veraPDF로 PDF/A 적합성을 온라인에서 확인하세요. 브라우저에서 PDF/A-1부터 PDF/A-4까지 검증하고, 실패한 ISO 19005 규칙을 살펴본 뒤 상세 보고서를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Semak Pematuhan PDF/A",
+        description:
+          "Semak pematuhan arkib PDF/A dalam talian dengan veraPDF. Sahkan PDF/A-1 hingga PDF/A-4 dalam pelayar, semak peraturan ISO 19005 yang tidak dipenuhi dan muat turun laporan terperinci.",
+      },
+      nl: {
+        name: "PDF/A valideren",
+        description:
+          "Controleer online met veraPDF of een PDF voldoet aan PDF/A. Valideer PDF/A-1 tot en met PDF/A-4 in je browser, bekijk overtreden regels uit ISO 19005 en download een gedetailleerd rapport.",
+      },
+      no: {
+        name: "Valider PDF/A",
+        description:
+          "Sjekk PDF/A-samsvar på nett med veraPDF. Valider PDF/A-1 til PDF/A-4 i nettleseren, se hvilke regler i ISO 19005 som ikke er oppfylt, og last ned en detaljert rapport.",
+      },
+      pl: {
+        name: "Sprawdź zgodność z PDF/A",
+        description:
+          "Sprawdź zgodność pliku z profilami od PDF/A-1 do PDF/A-4 w przeglądarce za pomocą veraPDF. Przejrzyj naruszone reguły ISO 19005 i pobierz szczegółowy raport.",
+      },
+      pt: {
+        name: "Validar PDF/A",
+        description:
+          "Verifique a conformidade PDF/A com veraPDF. Valide de PDF/A-1 a PDF/A-4 no navegador, confira as regras da ISO 19005 não atendidas e baixe um relatório detalhado.",
+      },
+      ru: {
+        name: "Проверить соответствие PDF/A",
+        description:
+          "Проверьте соответствие PDF/A онлайн с помощью veraPDF. Поддерживаются профили от PDF/A-1 до PDF/A-4. Просмотрите нарушения правил ISO 19005 и скачайте подробный отчёт.",
+      },
+      sv: {
+        name: "Validera PDF/A",
+        description:
+          "Kontrollera med veraPDF om filen uppfyller PDF/A-standarden. Validera PDF/A-1 till PDF/A-4 i webbläsaren, granska vilka regler i ISO 19005 som inte uppfylls och ladda ner en detaljerad rapport.",
+      },
+      th: {
+        name: "ตรวจสอบ PDF/A",
+        description:
+          "ตรวจว่าไฟล์ตรงตามมาตรฐานการจัดเก็บ PDF/A ด้วย veraPDF รองรับ PDF/A-1 ถึง PDF/A-4 ในเบราว์เซอร์ ดูข้อกำหนด ISO 19005 ที่ไม่ผ่านและดาวน์โหลดรายงานโดยละเอียด",
+      },
+      tr: {
+        name: "PDF/A Uygunluğunu Doğrula",
+        description:
+          "veraPDF ile PDF/A uygunluğunu çevrimiçi kontrol edin. PDF/A-1’den PDF/A-4’e kadar profilleri tarayıcınızda doğrulayın, karşılanmayan ISO 19005 kurallarını inceleyin ve ayrıntılı raporu indirin.",
+      },
+      vi: {
+        name: "Kiểm tra tính tuân thủ PDF/A",
+        description:
+          "Dùng veraPDF để kiểm tra PDF/A-1 đến PDF/A-4 ngay trong trình duyệt. Xem các quy tắc ISO 19005 mà tệp chưa đáp ứng và tải báo cáo chi tiết.",
+      },
+      "zh-CN": {
+        name: "验证 PDF/A 合规性",
+        description:
+          "使用 veraPDF 在线验证 PDF/A 合规性。直接在浏览器中检查 PDF/A-1 至 PDF/A-4，查看未通过的 ISO 19005 规则并下载详细报告。",
+      },
+      "zh-TW": {
+        name: "驗證 PDF/A 合規性",
+        description:
+          "使用 veraPDF 線上驗證 PDF/A 合規性。直接在瀏覽器中檢查 PDF/A-1 到 PDF/A-4、查看未通過的 ISO 19005 規則並下載詳細報告。",
+      },
+    },
+  },
+  {
     slug: "vcard-csv-converter",
     category: "document",
     secondaryCategories: ["spreadsheet"],
