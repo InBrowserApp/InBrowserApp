@@ -39,6 +39,11 @@
     "popularToolsTitle": "热门工具",
     "popularToolsAction": "查看全部 {count} 个"
   },
+  "notFound": {
+    "title": "找不到页面",
+    "description": "你要找的页面可能已移动或删除。",
+    "backHome": "返回首页"
+  },
   "tools": {
     "title": "所有工具",
     "searchLabel": "搜索工具",

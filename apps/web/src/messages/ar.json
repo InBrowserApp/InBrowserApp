@@ -39,6 +39,11 @@
     "popularToolsTitle": "الأدوات الشائعة",
     "popularToolsAction": "عرض الكل ({count})"
   },
+  "notFound": {
+    "title": "الصفحة غير موجودة",
+    "description": "ربما نُقلت هذه الصفحة أو حُذفت.",
+    "backHome": "العودة إلى الصفحة الرئيسية"
+  },
   "tools": {
     "title": "جميع الأدوات",
     "searchLabel": "البحث في الأدوات",

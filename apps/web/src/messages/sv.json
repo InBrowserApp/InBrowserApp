@@ -39,6 +39,11 @@
     "popularToolsTitle": "Populära verktyg",
     "popularToolsAction": "Visa alla {count}"
   },
+  "notFound": {
+    "title": "Sidan hittades inte",
+    "description": "Sidan kan ha flyttats eller tagits bort.",
+    "backHome": "Tillbaka till startsidan"
+  },
   "tools": {
     "title": "Alla verktyg",
     "searchLabel": "Sök verktyg",

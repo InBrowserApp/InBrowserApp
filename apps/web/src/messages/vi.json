@@ -39,6 +39,11 @@
     "popularToolsTitle": "Công cụ phổ biến",
     "popularToolsAction": "Xem tất cả {count} công cụ"
   },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "description": "Trang này có thể đã được chuyển hoặc gỡ bỏ.",
+    "backHome": "Về trang chủ"
+  },
   "tools": {
     "title": "Tất cả công cụ",
     "searchLabel": "Tìm kiếm công cụ",

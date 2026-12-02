@@ -39,6 +39,11 @@
     "popularToolsTitle": "Populaire tools",
     "popularToolsAction": "Bekijk alle {count}"
   },
+  "notFound": {
+    "title": "Pagina niet gevonden",
+    "description": "Deze pagina is mogelijk verplaatst of verwijderd.",
+    "backHome": "Terug naar de startpagina"
+  },
   "tools": {
     "title": "Alle tools",
     "searchLabel": "Tools zoeken",

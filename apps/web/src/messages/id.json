@@ -39,6 +39,11 @@
     "popularToolsTitle": "Alat populer",
     "popularToolsAction": "Lihat semua {count}"
   },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "description": "Halaman ini mungkin telah dipindahkan atau dihapus.",
+    "backHome": "Kembali ke beranda"
+  },
   "tools": {
     "title": "Semua Alat",
     "searchLabel": "Cari alat",

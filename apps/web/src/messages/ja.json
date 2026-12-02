@@ -39,6 +39,11 @@
     "popularToolsTitle": "人気のツール",
     "popularToolsAction": "{count}個すべてを見る"
   },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "description": "このページは移動または削除された可能性があります。",
+    "backHome": "ホームに戻る"
+  },
   "tools": {
     "title": "すべてのツール",
     "searchLabel": "ツールを検索",

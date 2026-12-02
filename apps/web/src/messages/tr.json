@@ -39,6 +39,11 @@
     "popularToolsTitle": "Popüler araçlar",
     "popularToolsAction": "{count} aracın tamamını gör"
   },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "description": "Bu sayfa taşınmış veya kaldırılmış olabilir.",
+    "backHome": "Ana sayfaya dön"
+  },
   "tools": {
     "title": "Tüm Araçlar",
     "searchLabel": "Araçlarda ara",

@@ -18,9 +18,10 @@ interface Props {
   title: string
   description: string
   lang: string
-  canonicalUrl: string
+  canonicalUrl?: string
   alternateLinks?: readonly AlternateLink[]
-  current: "home" | "tools" | "install"
+  current?: "home" | "tools" | "install"
+  noindex?: boolean
   pathname: string
   availableLanguages?: readonly SiteLanguage[]
 }
@@ -30,6 +31,7 @@ const {
   canonicalUrl,
   description,
   lang,
+  noindex = false,
   title,
   current,
   pathname,
@@ -45,6 +47,7 @@ const dir = getSiteLanguageDirection(language)
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
     <link
       rel="icon"
       href="/favicon.ico"
@@ -63,7 +66,7 @@ const dir = getSiteLanguageDirection(language)
     />
     <link rel="mask-icon" href="/mask-icon.svg" color="#7e7e7e" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <link rel="canonical" href={canonicalUrl} />
+    {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
     {
       alternateLinks.map((link) => (
         <link rel="alternate" hreflang={link.hrefLang} href={link.href} />
@@ -71,7 +74,7 @@ const dir = getSiteLanguageDirection(language)
     }
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonicalUrl} />
+    {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
     <meta property="og:type" content="website" />
     <title>{title}</title>
     <script>

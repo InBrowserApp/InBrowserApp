@@ -39,6 +39,11 @@
     "popularToolsTitle": "Populære verktøy",
     "popularToolsAction": "Se alle {count}"
   },
+  "notFound": {
+    "title": "Finner ikke siden",
+    "description": "Siden kan ha blitt flyttet eller fjernet.",
+    "backHome": "Tilbake til forsiden"
+  },
   "tools": {
     "title": "Alle verktøy",
     "searchLabel": "Søk i verktøy",

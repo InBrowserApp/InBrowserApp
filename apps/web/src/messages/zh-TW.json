@@ -39,6 +39,11 @@
     "popularToolsTitle": "熱門工具",
     "popularToolsAction": "查看全部 {count} 個"
   },
+  "notFound": {
+    "title": "找不到頁面",
+    "description": "你要找的頁面可能已移動或移除。",
+    "backHome": "返回首頁"
+  },
   "tools": {
     "title": "所有工具",
     "searchLabel": "搜尋工具",

@@ -1,0 +1,10 @@
+---
+import NotFoundPage from "@/components/pages/not-found-page.astro"
+import { createNonDefaultLanguageStaticPaths } from "@/lib/site"
+
+export { createNonDefaultLanguageStaticPaths as getStaticPaths }
+
+const { language } = Astro.props
+---
+
+<NotFoundPage language={language} />

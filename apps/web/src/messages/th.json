@@ -39,6 +39,11 @@
     "popularToolsTitle": "เครื่องมือยอดนิยม",
     "popularToolsAction": "ดูทั้งหมด {count} รายการ"
   },
+  "notFound": {
+    "title": "ไม่พบหน้าเว็บ",
+    "description": "หน้านี้อาจถูกย้ายหรือลบไปแล้ว",
+    "backHome": "กลับหน้าแรก"
+  },
   "tools": {
     "title": "เครื่องมือทั้งหมด",
     "searchLabel": "ค้นหาเครื่องมือ",
