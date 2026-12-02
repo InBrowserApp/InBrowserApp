@@ -2643,6 +2643,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-ip-lookup",
   },
   {
+    category: "music",
+    name: "Dictado rítmico",
+    slug: "rhythm-dictation",
+  },
+  {
     category: "text",
     name: "Limpiador de formato al pegar",
     slug: "rich-text-cleaner",

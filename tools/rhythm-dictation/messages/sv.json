@@ -1,0 +1,21 @@
+{
+  "listen": "Lyssna",
+  "stop": "Stoppa",
+  "tempo": "Tempo (BPM)",
+  "newRhythm": "Ny rytm",
+  "listenHint": "Lyssna efter fyra inräkningsklick. Markera varje plats där du hör ett slag.",
+  "answer": "Ditt svar",
+  "beat": "Taktslag {beat}",
+  "offbeat": "Halvvägs genom taktslag {beat}",
+  "check": "Kontrollera svar",
+  "show": "Visa svaret",
+  "hide": "Dölj svaret",
+  "solution": "Rätt rytm",
+  "allCorrect": "Alla fyra taktslag stämmer.",
+  "result": "{correct} av 4 taktslag stämmer.",
+  "beatCorrect": "Rätt",
+  "beatIncorrect": "Försök igen",
+  "hit": "Slag",
+  "rest": "Tystnad",
+  "audioError": "Det gick inte att spela upp rytmen. Välj Lyssna för att försöka igen."
+}

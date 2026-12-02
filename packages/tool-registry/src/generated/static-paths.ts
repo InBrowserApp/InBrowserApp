@@ -48578,6 +48578,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rhythm-dictation",
+    language: "ar",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "de",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "en",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "es",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "fr",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "he",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "hi",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "id",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "it",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "ja",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "ko",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "ms",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "nl",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "no",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "pl",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "pt",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "ru",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "sv",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "th",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "tr",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "vi",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "zh-CN",
+  },
+  {
+    slug: "rhythm-dictation",
+    language: "zh-TW",
+  },
+  {
     slug: "rich-text-cleaner",
     language: "ar",
   },

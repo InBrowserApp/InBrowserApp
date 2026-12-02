@@ -1,0 +1,21 @@
+{
+  "listen": "Posłuchaj",
+  "stop": "Zatrzymaj",
+  "tempo": "Tempo (BPM)",
+  "newRhythm": "Nowy rytm",
+  "listenHint": "Posłuchaj po czterech kliknięciach wprowadzających. Zaznacz miejsca, w których słyszysz uderzenie.",
+  "answer": "Twoja odpowiedź",
+  "beat": "Miara {beat}",
+  "offbeat": "W połowie miary {beat}",
+  "check": "Sprawdź odpowiedź",
+  "show": "Pokaż odpowiedź",
+  "hide": "Ukryj odpowiedź",
+  "solution": "Prawidłowy rytm",
+  "allCorrect": "Wszystkie cztery miary się zgadzają.",
+  "result": "Liczba poprawnych miar to {correct} z 4.",
+  "beatCorrect": "Dobrze",
+  "beatIncorrect": "Spróbuj ponownie",
+  "hit": "Uderzenie",
+  "rest": "Cisza",
+  "audioError": "Nie udało się odtworzyć rytmu. Wybierz Posłuchaj, aby spróbować ponownie."
+}

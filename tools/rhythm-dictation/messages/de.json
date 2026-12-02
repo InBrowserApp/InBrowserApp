@@ -1,0 +1,21 @@
+{
+  "listen": "Anhören",
+  "stop": "Stopp",
+  "tempo": "Tempo (BPM)",
+  "newRhythm": "Neuer Rhythmus",
+  "listenHint": "Nach vier Einzählklicks beginnt der Rhythmus. Markiere jede Stelle, an der du einen Ton hörst.",
+  "answer": "Deine Antwort",
+  "beat": "Zählzeit {beat}",
+  "offbeat": "Mitte der Zählzeit {beat}",
+  "check": "Antwort prüfen",
+  "show": "Lösung anzeigen",
+  "hide": "Lösung ausblenden",
+  "solution": "Richtiger Rhythmus",
+  "allCorrect": "Alle vier Zählzeiten stimmen.",
+  "result": "Du hast {correct} von 4 Zählzeiten richtig erkannt.",
+  "beatCorrect": "Richtig",
+  "beatIncorrect": "Noch einmal versuchen",
+  "hit": "Ton",
+  "rest": "Stille",
+  "audioError": "Der Rhythmus konnte nicht abgespielt werden. Wähle erneut „Anhören“."
+}

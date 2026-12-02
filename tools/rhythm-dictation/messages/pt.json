@@ -1,0 +1,21 @@
+{
+  "listen": "Ouvir",
+  "stop": "Parar",
+  "tempo": "Andamento (BPM)",
+  "newRhythm": "Novo ritmo",
+  "listenHint": "O ritmo começa depois de quatro cliques de contagem. Marque cada posição em que ouvir uma batida.",
+  "answer": "Sua resposta",
+  "beat": "Tempo {beat}",
+  "offbeat": "Na metade do tempo {beat}",
+  "check": "Conferir resposta",
+  "show": "Mostrar resposta",
+  "hide": "Ocultar resposta",
+  "solution": "Ritmo correto",
+  "allCorrect": "Você acertou os quatro tempos.",
+  "result": "Você acertou {correct} de 4 tempos.",
+  "beatCorrect": "Correto",
+  "beatIncorrect": "Tente de novo",
+  "hit": "Batida",
+  "rest": "Silêncio",
+  "audioError": "Não foi possível tocar o ritmo. Selecione Ouvir para tentar de novo."
+}

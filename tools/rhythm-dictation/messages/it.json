@@ -1,0 +1,21 @@
+{
+  "listen": "Ascolta",
+  "stop": "Ferma",
+  "tempo": "Tempo (BPM)",
+  "newRhythm": "Nuovo ritmo",
+  "listenHint": "Dopo quattro clic di preparazione inizia il ritmo. Segna ogni posizione in cui senti un colpo.",
+  "answer": "La tua risposta",
+  "beat": "Movimento {beat}",
+  "offbeat": "A metà del movimento {beat}",
+  "check": "Verifica risposta",
+  "show": "Mostra risposta",
+  "hide": "Nascondi risposta",
+  "solution": "Ritmo corretto",
+  "allCorrect": "Tutti e quattro i movimenti corrispondono.",
+  "result": "Hai riconosciuto {correct} dei 4 movimenti.",
+  "beatCorrect": "Corretto",
+  "beatIncorrect": "Riprova",
+  "hit": "Colpo",
+  "rest": "Silenzio",
+  "audioError": "Impossibile riprodurre il ritmo. Seleziona Ascolta per riprovare."
+}

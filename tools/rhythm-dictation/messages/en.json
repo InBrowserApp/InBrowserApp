@@ -1,0 +1,21 @@
+{
+  "listen": "Listen",
+  "stop": "Stop",
+  "tempo": "Tempo (BPM)",
+  "newRhythm": "New rhythm",
+  "listenHint": "Listen after four count-in clicks. Mark each place where you hear a hit.",
+  "answer": "Your answer",
+  "beat": "Beat {beat}",
+  "offbeat": "Halfway through beat {beat}",
+  "check": "Check answer",
+  "show": "Show answer",
+  "hide": "Hide answer",
+  "solution": "Correct rhythm",
+  "allCorrect": "All four beats match.",
+  "result": "{correct} of 4 beats match.",
+  "beatCorrect": "Correct",
+  "beatIncorrect": "Try again",
+  "hit": "Hit",
+  "rest": "Silence",
+  "audioError": "Couldn't play the rhythm. Select Listen to try again."
+}

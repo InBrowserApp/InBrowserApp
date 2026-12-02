@@ -69059,6 +69059,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["my-ip-address", "ip-info-lookup"],
   },
   {
+    slug: "rhythm-dictation",
+    category: "music",
+    icon: "ear",
+    tags: [
+      "rhythm dictation",
+      "ear training",
+      "eighth notes",
+      "rhythm practice",
+      "counting",
+    ],
+    locales: {
+      ar: {
+        name: "تدريب الإملاء الإيقاعي",
+        description:
+          "درّب أذنك على تمييز الإيقاع. استمع إلى إيقاع قصير بميزان 4/4، وحدّد مواضع الضربات على شبكة مقسّمة إلى أثمان، وتحقّق من النبضات المطابقة.",
+      },
+      de: {
+        name: "Rhythmusdiktat",
+        description:
+          "Trainiere dein Gehör mit einem Rhythmusdiktat. Höre einen kurzen Rhythmus im 4/4-Takt, markiere die Toneinsätze im Achtelraster und prüfe, welche Zählzeiten stimmen.",
+      },
+      en: {
+        name: "Rhythm Dictation",
+        description:
+          "Train your ear with rhythm dictation. Listen to a short 4/4 rhythm, mark the eighth-note hits on a grid, and check which beats you heard correctly.",
+      },
+      es: {
+        name: "Dictado rítmico",
+        description:
+          "Entrena el oído con un dictado rítmico. Escucha un ritmo breve en 4/4, marca los golpes en una cuadrícula de corcheas y comprueba qué tiempos has acertado.",
+      },
+      fr: {
+        name: "Dictée rythmique",
+        description:
+          "Exercez votre oreille avec une dictée rythmique. Écoutez un court rythme en 4/4, repérez les sons sur une grille à la croche et vérifiez quels temps vous avez bien entendus.",
+      },
+      he: {
+        name: "תרגול הכתבה קצבית",
+        description:
+          "פתחו את השמיעה עם הכתבה קצבית. האזינו למקצב קצר במשקל 4/4, סמנו את המכות ברשת של שמיניות ובדקו אילו פעימות זיהיתם נכון.",
+      },
+      hi: {
+        name: "रिदम डिक्टेशन",
+        description:
+          "सुनकर लय पहचानने का अभ्यास करें। 4/4 की छोटी लय सुनें, आठ बराबर खानों के ग्रिड में थापों की जगह चुनें और देखें कि कौन-सी बीट आपने सही सुनी।",
+      },
+      id: {
+        name: "Latihan Dikte Ritme",
+        description:
+          "Latih pendengaran dengan dikte ritme. Dengarkan ritme 4/4 singkat, tandai pukulan di grid dengan jarak setengah ketukan, lalu periksa ketukan yang Anda dengar dengan tepat.",
+      },
+      it: {
+        name: "Dettato ritmico",
+        description:
+          "Allena l’orecchio con un dettato ritmico. Ascolta un breve ritmo in 4/4, segna i colpi su una griglia in ottavi e verifica quali movimenti hai riconosciuto.",
+      },
+      ja: {
+        name: "リズム聴音練習",
+        description:
+          "4/4拍子の短いリズムを聴いて、音が鳴った位置を8分音符刻みのマスに記入します。どの拍を正しく聴き取れたか確認できます。",
+      },
+      ko: {
+        name: "리듬 청음 연습",
+        description:
+          "짧은 4/4박자 리듬을 듣고 8분음표 간격의 격자에 소리가 난 위치를 표시하세요. 어느 박을 정확히 들었는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Latihan Dengar dan Catat Ritma",
+        description:
+          "Latih telinga dengan mendengar ritma 4/4 yang pendek. Tandakan pukulan pada grid dengan dua petak bagi setiap detik dan semak jawapan anda.",
+      },
+      nl: {
+        name: "Ritmedictee",
+        description:
+          "Train je gehoor met een ritmedictee. Luister naar een kort ritme in 4/4, markeer de slagen op een raster van achtste noten en controleer welke tellen je goed hebt gehoord.",
+      },
+      no: {
+        name: "Rytmediktat",
+        description:
+          "Tren gehøret med rytmediktat. Lytt til en kort rytme i 4/4, merk av anslagene i et rutenett for åttedeler og sjekk hvilke taktslag du hørte riktig.",
+      },
+      pl: {
+        name: "Dyktando rytmiczne",
+        description:
+          "Ćwicz słuch muzyczny z dyktandem rytmicznym. Posłuchaj krótkiego rytmu w metrum 4/4, zaznacz uderzenia na siatce ósemkowej i sprawdź, które miary udało się poprawnie odtworzyć.",
+      },
+      pt: {
+        name: "Ditado rítmico",
+        description:
+          "Treine o ouvido com um ditado rítmico. Ouça um ritmo curto em 4/4, marque as batidas em uma grade de colcheias e confira quais tempos você acertou.",
+      },
+      ru: {
+        name: "Ритмический диктант",
+        description:
+          "Тренируйте музыкальный слух. Прослушайте короткий ритм в размере 4/4, отметьте удары на сетке с шагом в восьмую ноту и проверьте, какие доли вы определили верно.",
+      },
+      sv: {
+        name: "Rytmdiktat",
+        description:
+          "Träna gehöret med rytmdiktat. Lyssna på en kort rytm i 4/4, markera slagen i ett rutnät för åttondelar och se vilka taktslag du hörde rätt.",
+      },
+      th: {
+        name: "ฝึกฟังและบันทึกจังหวะ",
+        description:
+          "ฝึกหูด้วยแบบฝึกฟังและบันทึกจังหวะ ฟังจังหวะ 4/4 สั้น ๆ เลือกช่องที่ได้ยินเสียงในกริดที่แบ่งครึ่งจังหวะ แล้วตรวจว่าฟังถูกจังหวะใดบ้าง",
+      },
+      tr: {
+        name: "Ritim Diktesi",
+        description:
+          "Ritim diktesiyle müzik kulağınızı geliştirin. Kısa bir 4/4 ritim dinleyin, sekizlik adımlı ızgarada seslerin başladığı yerleri işaretleyin ve hangi vuruşları doğru duyduğunuzu görün.",
+      },
+      vi: {
+        name: "Luyện nghe chép tiết tấu",
+        description:
+          "Luyện tai với bài nghe chép tiết tấu. Nghe một ô nhịp 4/4, đánh dấu vị trí tiếng gõ trên lưới chia nửa phách và kiểm tra những phách bạn nghe đúng.",
+      },
+      "zh-CN": {
+        name: "节奏听写练习",
+        description:
+          "练习节奏听写。听一小节 4/4 拍节奏，在八分音符网格上标出听到敲击声的位置，再检查哪些拍答对了。",
+      },
+      "zh-TW": {
+        name: "節奏聽寫練習",
+        description:
+          "練習節奏聽寫。聽一小節 4/4 拍的節奏，在八分音符網格上標出聽到敲擊聲的位置，再確認答對了哪些拍。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["metronome", "drum-machine", "sheet-music-editor"],
+  },
+  {
     slug: "rich-text-cleaner",
     category: "text",
     icon: "eraser",
@@ -159014,6 +159145,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["ip-address-lookup"],
     relatedTools: ["my-ip-address", "ip-info-lookup"],
+  },
+  "rhythm-dictation": {
+    slug: "rhythm-dictation",
+    category: "music",
+    icon: "ear",
+    tags: [
+      "rhythm dictation",
+      "ear training",
+      "eighth notes",
+      "rhythm practice",
+      "counting",
+    ],
+    locales: {
+      ar: {
+        name: "تدريب الإملاء الإيقاعي",
+        description:
+          "درّب أذنك على تمييز الإيقاع. استمع إلى إيقاع قصير بميزان 4/4، وحدّد مواضع الضربات على شبكة مقسّمة إلى أثمان، وتحقّق من النبضات المطابقة.",
+      },
+      de: {
+        name: "Rhythmusdiktat",
+        description:
+          "Trainiere dein Gehör mit einem Rhythmusdiktat. Höre einen kurzen Rhythmus im 4/4-Takt, markiere die Toneinsätze im Achtelraster und prüfe, welche Zählzeiten stimmen.",
+      },
+      en: {
+        name: "Rhythm Dictation",
+        description:
+          "Train your ear with rhythm dictation. Listen to a short 4/4 rhythm, mark the eighth-note hits on a grid, and check which beats you heard correctly.",
+      },
+      es: {
+        name: "Dictado rítmico",
+        description:
+          "Entrena el oído con un dictado rítmico. Escucha un ritmo breve en 4/4, marca los golpes en una cuadrícula de corcheas y comprueba qué tiempos has acertado.",
+      },
+      fr: {
+        name: "Dictée rythmique",
+        description:
+          "Exercez votre oreille avec une dictée rythmique. Écoutez un court rythme en 4/4, repérez les sons sur une grille à la croche et vérifiez quels temps vous avez bien entendus.",
+      },
+      he: {
+        name: "תרגול הכתבה קצבית",
+        description:
+          "פתחו את השמיעה עם הכתבה קצבית. האזינו למקצב קצר במשקל 4/4, סמנו את המכות ברשת של שמיניות ובדקו אילו פעימות זיהיתם נכון.",
+      },
+      hi: {
+        name: "रिदम डिक्टेशन",
+        description:
+          "सुनकर लय पहचानने का अभ्यास करें। 4/4 की छोटी लय सुनें, आठ बराबर खानों के ग्रिड में थापों की जगह चुनें और देखें कि कौन-सी बीट आपने सही सुनी।",
+      },
+      id: {
+        name: "Latihan Dikte Ritme",
+        description:
+          "Latih pendengaran dengan dikte ritme. Dengarkan ritme 4/4 singkat, tandai pukulan di grid dengan jarak setengah ketukan, lalu periksa ketukan yang Anda dengar dengan tepat.",
+      },
+      it: {
+        name: "Dettato ritmico",
+        description:
+          "Allena l’orecchio con un dettato ritmico. Ascolta un breve ritmo in 4/4, segna i colpi su una griglia in ottavi e verifica quali movimenti hai riconosciuto.",
+      },
+      ja: {
+        name: "リズム聴音練習",
+        description:
+          "4/4拍子の短いリズムを聴いて、音が鳴った位置を8分音符刻みのマスに記入します。どの拍を正しく聴き取れたか確認できます。",
+      },
+      ko: {
+        name: "리듬 청음 연습",
+        description:
+          "짧은 4/4박자 리듬을 듣고 8분음표 간격의 격자에 소리가 난 위치를 표시하세요. 어느 박을 정확히 들었는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Latihan Dengar dan Catat Ritma",
+        description:
+          "Latih telinga dengan mendengar ritma 4/4 yang pendek. Tandakan pukulan pada grid dengan dua petak bagi setiap detik dan semak jawapan anda.",
+      },
+      nl: {
+        name: "Ritmedictee",
+        description:
+          "Train je gehoor met een ritmedictee. Luister naar een kort ritme in 4/4, markeer de slagen op een raster van achtste noten en controleer welke tellen je goed hebt gehoord.",
+      },
+      no: {
+        name: "Rytmediktat",
+        description:
+          "Tren gehøret med rytmediktat. Lytt til en kort rytme i 4/4, merk av anslagene i et rutenett for åttedeler og sjekk hvilke taktslag du hørte riktig.",
+      },
+      pl: {
+        name: "Dyktando rytmiczne",
+        description:
+          "Ćwicz słuch muzyczny z dyktandem rytmicznym. Posłuchaj krótkiego rytmu w metrum 4/4, zaznacz uderzenia na siatce ósemkowej i sprawdź, które miary udało się poprawnie odtworzyć.",
+      },
+      pt: {
+        name: "Ditado rítmico",
+        description:
+          "Treine o ouvido com um ditado rítmico. Ouça um ritmo curto em 4/4, marque as batidas em uma grade de colcheias e confira quais tempos você acertou.",
+      },
+      ru: {
+        name: "Ритмический диктант",
+        description:
+          "Тренируйте музыкальный слух. Прослушайте короткий ритм в размере 4/4, отметьте удары на сетке с шагом в восьмую ноту и проверьте, какие доли вы определили верно.",
+      },
+      sv: {
+        name: "Rytmdiktat",
+        description:
+          "Träna gehöret med rytmdiktat. Lyssna på en kort rytm i 4/4, markera slagen i ett rutnät för åttondelar och se vilka taktslag du hörde rätt.",
+      },
+      th: {
+        name: "ฝึกฟังและบันทึกจังหวะ",
+        description:
+          "ฝึกหูด้วยแบบฝึกฟังและบันทึกจังหวะ ฟังจังหวะ 4/4 สั้น ๆ เลือกช่องที่ได้ยินเสียงในกริดที่แบ่งครึ่งจังหวะ แล้วตรวจว่าฟังถูกจังหวะใดบ้าง",
+      },
+      tr: {
+        name: "Ritim Diktesi",
+        description:
+          "Ritim diktesiyle müzik kulağınızı geliştirin. Kısa bir 4/4 ritim dinleyin, sekizlik adımlı ızgarada seslerin başladığı yerleri işaretleyin ve hangi vuruşları doğru duyduğunuzu görün.",
+      },
+      vi: {
+        name: "Luyện nghe chép tiết tấu",
+        description:
+          "Luyện tai với bài nghe chép tiết tấu. Nghe một ô nhịp 4/4, đánh dấu vị trí tiếng gõ trên lưới chia nửa phách và kiểm tra những phách bạn nghe đúng.",
+      },
+      "zh-CN": {
+        name: "节奏听写练习",
+        description:
+          "练习节奏听写。听一小节 4/4 拍节奏，在八分音符网格上标出听到敲击声的位置，再检查哪些拍答对了。",
+      },
+      "zh-TW": {
+        name: "節奏聽寫練習",
+        description:
+          "練習節奏聽寫。聽一小節 4/4 拍的節奏，在八分音符網格上標出聽到敲擊聲的位置，再確認答對了哪些拍。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: ["metronome", "drum-machine", "sheet-music-editor"],
   },
   "rich-text-cleaner": {
     slug: "rich-text-cleaner",
