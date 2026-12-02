@@ -1,7 +1,7 @@
 import type { Plane, Vector3 } from "three"
 
 export const axes = ["x", "y", "z"] as const
-export type Axis = (typeof axes)[number]
+type Axis = (typeof axes)[number]
 
 export function initialAxis(size: Vector3, zUp: boolean): Axis {
   const up = zUp ? "z" : "y"
