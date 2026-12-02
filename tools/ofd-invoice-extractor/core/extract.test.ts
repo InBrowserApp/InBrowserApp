@@ -310,6 +310,13 @@ const unusableParts: Record<string, string>[] = [
   },
   {
     ...tagParts,
+    "Doc_0/Pages/content.xml": tagParts["Doc_0/Pages/content.xml"].replace(
+      "2025年1月10日",
+      "Invoice Title"
+    ),
+  },
+  {
+    ...tagParts,
     [tagPath]: tagData.replace(ref(2), "<ObjectRef>2</ObjectRef>"),
   },
   { ...tagParts, [tagPath]: tagData.replace(ref(2), ref(2, 11)) },
@@ -346,3 +353,47 @@ test("ignores duplicate text objects that do not supply any invoice field", asyn
     totalAmount: "¥-135.70",
   })
 })
+
+const nonScalarParts: Record<string, string>[] = [
+  {
+    ...attachmentParts,
+    [invoicePart]: invoice.replace(
+      "-135.74",
+      '-135.7<foreign:Number xmlns:foreign="urn:foreign">4</foreign:Number>'
+    ),
+  },
+  {
+    ...tagParts,
+    "Doc_0/Pages/content.xml": tagParts["Doc_0/Pages/content.xml"].replace(
+      "-135.70",
+      '-135.7<foreign:Number xmlns:foreign="urn:foreign">0</foreign:Number>'
+    ),
+  },
+  {
+    ...tagParts,
+    [tagPath]: tagData.replace(
+      ref(2),
+      '<ObjectRef PageRef="9"><Other>2</Other></ObjectRef>'
+    ),
+  },
+  {
+    ...tagParts,
+    "Doc_0/Pages/content.xml": tagParts["Doc_0/Pages/content.xml"].replace(
+      "<Page>",
+      '<Page xmlns="urn:foreign">'
+    ),
+  },
+  {
+    ...tagParts,
+    "Doc_0/Pages/content.xml": tagParts["Doc_0/Pages/content.xml"].replaceAll(
+      "Page>",
+      "Other>"
+    ),
+  },
+]
+test.each(nonScalarParts)(
+  "rejects scalar fields with nested content or invalid page parts",
+  async (parts) => {
+    await expect(extractInvoiceDetails(ofd(parts))).rejects.toThrow("invalid")
+  }
+)

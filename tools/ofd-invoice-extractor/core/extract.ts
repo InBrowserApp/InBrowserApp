@@ -52,7 +52,12 @@ const child = (
   namespace = parent?.namespaceURI
 ) => single(children(parent, name, namespace))
 
-const text = (element?: Element) => element?.textContent?.trim() ?? ""
+function scalar(element?: Element) {
+  if (element?.childElementCount) throw new InvoiceReadError("invalid")
+  return element?.textContent ?? ""
+}
+
+const text = (element?: Element) => scalar(element).trim()
 
 function fieldNodes(root: Element, namespace = root.namespaceURI) {
   return Object.entries(fields).map(([key, path]) => {
@@ -69,10 +74,17 @@ function readDetails(nodes: ReturnType<typeof fieldNodes>, value: typeof text) {
   return details.invoiceNumber &&
     /^(?:[0-9]{8}|[0-9]{20})$/.test(details.invoiceNumber) &&
     details.issueDate &&
+    isIssueDate(details.issueDate) &&
     details.totalAmount &&
     isAmount(details.totalAmount)
     ? details
     : undefined
+}
+
+function isIssueDate(value: string) {
+  return /^(?:[0-9]{8}|[0-9]{4}(?:[-/.][0-9]{1,2}){2}|[0-9]{4}年[0-9]{1,2}月[0-9]{1,2}日)$/.test(
+    value.replace(/\s/g, "")
+  )
 }
 
 function isAmount(value: string) {
@@ -179,6 +191,11 @@ async function tagDetails(read: ReadPart, document: Part) {
       page.getAttribute("BaseLoc") ?? "",
       document.path
     )
+    if (
+      root.localName !== "Page" ||
+      root.namespaceURI !== document.root.namespaceURI
+    )
+      throw new InvoiceReadError("invalid")
     for (const object of root.getElementsByTagNameNS(
       root.namespaceURI,
       "TextObject"
@@ -186,9 +203,7 @@ async function tagDetails(read: ReadPart, document: Part) {
       const key = `${pageId}:${object.getAttribute("ID")}`
       if (!keys.has(key)) continue
       if (values.has(key)) throw new InvoiceReadError("invalid")
-      const value = children(object, "TextCode")
-        .map((node) => node.textContent)
-        .join("")
+      const value = children(object, "TextCode").map(scalar).join("")
       values.set(key, value)
     }
   }
