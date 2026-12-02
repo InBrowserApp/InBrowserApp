@@ -2573,6 +2573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "pdf",
+    name: "ปรับขนาดหน้า PDF",
+    slug: "resize-pdf-pages",
+  },
+  {
     category: "network",
     name: "ค้นหา Reverse IP",
     slug: "reverse-ip-lookup",

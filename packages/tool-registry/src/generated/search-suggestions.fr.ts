@@ -2573,6 +2573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "pdf",
+    name: "Modifier la taille des pages d’un PDF",
+    slug: "resize-pdf-pages",
+  },
+  {
     category: "network",
     name: "Recherche IP inversée",
     slug: "reverse-ip-lookup",

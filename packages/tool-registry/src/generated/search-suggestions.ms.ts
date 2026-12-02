@@ -2573,6 +2573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "pdf",
+    name: "Ubah Saiz Halaman PDF",
+    slug: "resize-pdf-pages",
+  },
+  {
     category: "network",
     name: "Carian IP Songsang",
     slug: "reverse-ip-lookup",
