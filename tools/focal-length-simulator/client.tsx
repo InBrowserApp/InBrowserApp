@@ -157,8 +157,11 @@ export default function FocalLengthSimulator({
           </dl>
         </div>
         <figure className="flex items-center gap-3 border-t pt-3">
-          <div className="relative aspect-3/2 w-28 shrink-0 overflow-hidden rounded-md bg-muted">
-            <img src={scene} alt="" className="h-full w-full object-cover" />
+          <div
+            aria-hidden="true"
+            className="relative aspect-3/2 w-28 shrink-0 overflow-hidden rounded-md bg-muted bg-cover bg-center"
+            style={{ backgroundImage: `url("${scene}")` }}
+          >
             <div
               className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 border border-amber-300 shadow-[0_0_0_8rem_#0005]"
               style={{
