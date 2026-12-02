@@ -3,7 +3,7 @@ import type English from "./messages/en.json"
 export type Messages = Omit<typeof English, "article">
 export type Preset = keyof Messages["presets"]
 export type Equipment = keyof Messages["equipment"]
-export type Role = keyof Messages["roles"]
+type Role = keyof Messages["roles"]
 export type Point = Readonly<{ x: number; y: number }>
 export type Item = Point &
   Readonly<{
