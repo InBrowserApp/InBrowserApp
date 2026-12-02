@@ -1,0 +1,34 @@
+{
+  "search": "Rechercher un emoji",
+  "clearSearch": "Effacer la recherche",
+  "categories": "Catégories d’emojis",
+  "groups": {
+    "smileys": "Smileys et émotions",
+    "people": "Personnes et corps",
+    "animals": "Animaux et nature",
+    "food": "Aliments et boissons",
+    "travel": "Voyages et lieux",
+    "activities": "Activités",
+    "objects": "Objets",
+    "symbols": "Symboles",
+    "flags": "Drapeaux",
+    "recent": "Copiés récemment"
+  },
+  "skinTone": "Couleur de peau",
+  "tones": [
+    "Par défaut",
+    "Claire",
+    "Assez claire",
+    "Intermédiaire",
+    "Assez foncée",
+    "Foncée"
+  ],
+  "results": "Résultats de recherche",
+  "noResults": "Aucun emoji trouvé",
+  "tryAnother": "Essayez un autre nom ou mot-clé, ou collez un emoji.",
+  "noRecent": "Les emojis que vous copiez apparaîtront ici.",
+  "copyHint": "Sélectionnez un emoji pour le copier.",
+  "keyboardHint": "Utilisez les touches fléchées pour parcourir les emojis.",
+  "copied": "{emoji} copié dans le presse-papiers",
+  "copyFailed": "Le presse-papiers est inaccessible. Sélectionnez l’emoji pour le copier manuellement."
+}

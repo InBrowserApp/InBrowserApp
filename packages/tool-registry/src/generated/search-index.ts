@@ -22808,6 +22808,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "emoji-picker",
+    category: "text",
+    icon: "smile",
+    tags: ["emoji", "emoji picker", "copy and paste", "unicode", "skin tone"],
+    locales: {
+      ar: {
+        name: "نسخ ولصق الرموز التعبيرية",
+        description:
+          "ابحث عن الرموز التعبيرية وانسخها بنقرة واحدة. تصفّح الوجوه والقلوب والحيوانات والأعلام، واختر لون البشرة، أو أعد استخدام الرموز التي نسختها مؤخرًا.",
+      },
+      de: {
+        name: "Emojis kopieren und einfügen",
+        description:
+          "Finde und kopiere Emojis mit einem Klick. Entdecke Smileys, Herzen, Tiere und Flaggen, wähle einen Hautton oder greife auf zuletzt kopierte Emojis zu.",
+      },
+      en: {
+        name: "Emoji Copy & Paste",
+        description:
+          "Search and copy emoji in one click. Browse smileys, hearts, animals, and flags, choose a skin tone, or reuse emoji you copied recently.",
+      },
+      es: {
+        name: "Copiar y pegar emojis",
+        description:
+          "Busca y copia emojis con un clic. Explora caras, corazones, animales y banderas, elige un tono de piel o vuelve a usar tus emojis recientes.",
+      },
+      fr: {
+        name: "Emojis à copier-coller",
+        description:
+          "Recherchez et copiez des emojis en un clic. Parcourez les smileys, cœurs, animaux et drapeaux, choisissez une couleur de peau ou retrouvez vos copies récentes.",
+      },
+      he: {
+        name: "העתקה והדבקה של אמוג׳י",
+        description:
+          "חפשו אמוג׳י והעתיקו בלחיצה אחת. עיינו בסמיילים, בלבבות, בחיות ובדגלים, בחרו גוון עור או השתמשו שוב באמוג׳י שהעתקתם לאחרונה.",
+      },
+      hi: {
+        name: "इमोजी कॉपी और पेस्ट करें",
+        description:
+          "इमोजी खोजें और एक क्लिक में कॉपी करें। स्माइली, दिल, जानवर और झंडे देखें, त्वचा का रंग चुनें या हाल में कॉपी किए इमोजी दोबारा इस्तेमाल करें।",
+      },
+      id: {
+        name: "Salin dan Tempel Emoji",
+        description:
+          "Cari dan salin emoji dengan sekali klik. Jelajahi emoji senyum, hati, hewan, dan bendera, pilih warna kulit, atau gunakan lagi emoji yang baru disalin.",
+      },
+      it: {
+        name: "Emoji da copiare e incollare",
+        description:
+          "Cerca e copia emoji con un clic. Esplora faccine, cuori, animali e bandiere, scegli una carnagione o ritrova le emoji che hai copiato di recente.",
+      },
+      ja: {
+        name: "絵文字コピペ",
+        description:
+          "絵文字を検索してワンクリックでコピー。顔やハート、動物、旗などを一覧から探したり、肌の色を選んだり、最近コピーした絵文字を再利用したりできます。",
+      },
+      ko: {
+        name: "이모지 복사·붙여넣기",
+        description:
+          "이모지를 검색하고 클릭 한 번으로 복사하세요. 표정, 하트, 동물, 깃발을 둘러보고 피부색을 선택하거나 최근 복사한 이모지를 다시 사용할 수 있습니다.",
+      },
+      ms: {
+        name: "Salin dan Tampal Emoji",
+        description:
+          "Cari dan salin emoji dengan sekali klik. Terokai emoji senyuman, hati, haiwan dan bendera, pilih tona kulit, atau gunakan semula emoji yang baru disalin.",
+      },
+      nl: {
+        name: "Emoji’s kopiëren en plakken",
+        description:
+          "Zoek en kopieer emoji’s met één klik. Blader door smileys, hartjes, dieren en vlaggen, kies een huidskleur of pak een eerder gekopieerde emoji.",
+      },
+      no: {
+        name: "Kopier og lim inn emojier",
+        description:
+          "Søk etter emojier og kopier dem med ett klikk. Finn smilefjes, hjerter, dyr og flagg, velg hudtone eller bruk emojier du nylig har kopiert.",
+      },
+      pl: {
+        name: "Emoji do kopiowania i wklejania",
+        description:
+          "Wyszukuj emoji i kopiuj je jednym kliknięciem. Przeglądaj buźki, serca, zwierzęta i flagi, wybieraj odcień skóry i wracaj do ostatnio skopiowanych emoji.",
+      },
+      pt: {
+        name: "Emojis para copiar e colar",
+        description:
+          "Busque e copie emojis com um clique. Explore rostos, corações, animais e bandeiras, escolha um tom de pele ou reutilize emojis copiados recentemente.",
+      },
+      ru: {
+        name: "Копирование и вставка эмодзи",
+        description:
+          "Находите и копируйте эмодзи в один клик. Выбирайте смайлики, сердечки, животных и флаги, меняйте оттенок кожи и находите недавно скопированные эмодзи.",
+      },
+      sv: {
+        name: "Kopiera och klistra in emojier",
+        description:
+          "Sök och kopiera emojier med ett klick. Hitta smileys, hjärtan, djur och flaggor, välj en hudton eller återanvänd emojier du nyligen kopierat.",
+      },
+      th: {
+        name: "คัดลอกและวางอีโมจิ",
+        description:
+          "ค้นหาและคัดลอกอีโมจิในคลิกเดียว เลือกดูหน้ายิ้ม หัวใจ สัตว์ และธง เปลี่ยนโทนสีผิว หรือใช้อีโมจิที่เพิ่งคัดลอกซ้ำได้",
+      },
+      tr: {
+        name: "Emoji Kopyala ve Yapıştır",
+        description:
+          "Emoji arayın ve tek tıklamayla kopyalayın. Yüzlere, kalplere, hayvanlara ve bayraklara göz atın, ten rengi seçin veya son kopyaladığınız emojileri yeniden kullanın.",
+      },
+      vi: {
+        name: "Sao chép và dán emoji",
+        description:
+          "Tìm và sao chép emoji chỉ với một lần nhấp. Duyệt mặt cười, trái tim, động vật và cờ, chọn tông da hoặc dùng lại emoji đã sao chép gần đây.",
+      },
+      "zh-CN": {
+        name: "Emoji 表情复制粘贴",
+        description:
+          "搜索表情，一键复制。浏览笑脸、爱心、动物和旗帜，选择肤色，或再次使用最近复制的表情。",
+      },
+      "zh-TW": {
+        name: "Emoji 表情符號複製與貼上",
+        description:
+          "搜尋表情符號並一鍵複製。瀏覽笑臉、愛心、動物和旗幟，選擇膚色，或再次使用最近複製的表情符號。",
+      },
+    },
+  },
+  {
     slug: "env-converter",
     category: "developer",
     icon: "file-cog",

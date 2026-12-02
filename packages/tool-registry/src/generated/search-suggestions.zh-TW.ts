@@ -888,6 +888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "text",
+    name: "Emoji 表情符號複製與貼上",
+    slug: "emoji-picker",
+  },
+  {
     category: "developer",
     name: ".env 轉換器",
     slug: "env-converter",

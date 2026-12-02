@@ -229,6 +229,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "email-to-pdf-converter": () => import("@tool/email-to-pdf-converter/page"),
   "email-validator": () => import("@tool/email-validator/page"),
   "email-viewer": () => import("@tool/email-viewer/page"),
+  "emoji-picker": () => import("@tool/emoji-picker/page"),
   "env-converter": () => import("@tool/env-converter/page"),
   "epsg-coordinate-transformer": () =>
     import("@tool/epsg-coordinate-transformer/page"),

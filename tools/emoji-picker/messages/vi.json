@@ -1,0 +1,27 @@
+{
+  "search": "Tìm emoji",
+  "clearSearch": "Xóa nội dung tìm kiếm",
+  "categories": "Danh mục emoji",
+  "groups": {
+    "smileys": "Mặt cười và cảm xúc",
+    "people": "Người và cơ thể",
+    "animals": "Động vật và thiên nhiên",
+    "food": "Đồ ăn và thức uống",
+    "travel": "Du lịch và địa điểm",
+    "activities": "Hoạt động",
+    "objects": "Đồ vật",
+    "symbols": "Ký hiệu",
+    "flags": "Cờ",
+    "recent": "Đã sao chép gần đây"
+  },
+  "skinTone": "Tông da",
+  "tones": ["Mặc định", "Sáng", "Sáng vừa", "Trung bình", "Tối vừa", "Tối"],
+  "results": "Kết quả tìm kiếm",
+  "noResults": "Không tìm thấy emoji",
+  "tryAnother": "Thử tên hoặc từ khóa khác, hoặc dán một emoji.",
+  "noRecent": "Emoji bạn sao chép sẽ hiện ở đây.",
+  "copyHint": "Chọn một emoji để sao chép.",
+  "keyboardHint": "Dùng các phím mũi tên để duyệt emoji.",
+  "copied": "Đã sao chép {emoji} vào bộ nhớ tạm",
+  "copyFailed": "Không thể truy cập bộ nhớ tạm. Hãy chọn và sao chép emoji theo cách thủ công."
+}

@@ -1,0 +1,27 @@
+{
+  "search": "Søk etter emojier",
+  "clearSearch": "Tøm søket",
+  "categories": "Emoji-kategorier",
+  "groups": {
+    "smileys": "Smilefjes og følelser",
+    "people": "Mennesker og kropp",
+    "animals": "Dyr og natur",
+    "food": "Mat og drikke",
+    "travel": "Reiser og steder",
+    "activities": "Aktiviteter",
+    "objects": "Gjenstander",
+    "symbols": "Symboler",
+    "flags": "Flagg",
+    "recent": "Nylig kopiert"
+  },
+  "skinTone": "Hudtone",
+  "tones": ["Standard", "Lys", "Mellomlys", "Middels", "Mellommørk", "Mørk"],
+  "results": "Søkeresultater",
+  "noResults": "Ingen emojier funnet",
+  "tryAnother": "Prøv et annet navn eller søkeord, eller lim inn en emoji.",
+  "noRecent": "Emojiene du kopierer, vises her.",
+  "copyHint": "Velg en emoji for å kopiere den.",
+  "keyboardHint": "Bruk piltastene til å bla gjennom emojiene.",
+  "copied": "{emoji} kopiert til utklippstavlen",
+  "copyFailed": "Ingen tilgang til utklippstavlen. Marker emojien og kopier den manuelt."
+}

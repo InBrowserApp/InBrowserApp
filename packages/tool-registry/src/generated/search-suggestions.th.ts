@@ -888,6 +888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "text",
+    name: "คัดลอกและวางอีโมจิ",
+    slug: "emoji-picker",
+  },
+  {
     category: "developer",
     name: "ตัวแปลง .env",
     slug: "env-converter",

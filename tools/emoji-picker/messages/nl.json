@@ -1,0 +1,34 @@
+{
+  "search": "Emoji’s zoeken",
+  "clearSearch": "Zoekopdracht wissen",
+  "categories": "Emoji-categorieën",
+  "groups": {
+    "smileys": "Smileys en emoties",
+    "people": "Mensen en lichaam",
+    "animals": "Dieren en natuur",
+    "food": "Eten en drinken",
+    "travel": "Reizen en plaatsen",
+    "activities": "Activiteiten",
+    "objects": "Voorwerpen",
+    "symbols": "Symbolen",
+    "flags": "Vlaggen",
+    "recent": "Recent gekopieerd"
+  },
+  "skinTone": "Huidskleur",
+  "tones": [
+    "Standaard",
+    "Licht",
+    "Lichtgetint",
+    "Getint",
+    "Donkergetint",
+    "Donker"
+  ],
+  "results": "Zoekresultaten",
+  "noResults": "Geen emoji’s gevonden",
+  "tryAnother": "Probeer een andere naam of zoekterm, of plak een emoji.",
+  "noRecent": "Hier verschijnen de emoji’s die je kopieert.",
+  "copyHint": "Kies een emoji om die te kopiëren.",
+  "keyboardHint": "Gebruik de pijltjestoetsen om door de emoji’s te bladeren.",
+  "copied": "{emoji} gekopieerd naar het klembord",
+  "copyFailed": "Geen toegang tot het klembord. Selecteer en kopieer de emoji handmatig."
+}

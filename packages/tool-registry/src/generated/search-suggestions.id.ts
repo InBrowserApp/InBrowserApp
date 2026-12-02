@@ -888,6 +888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "text",
+    name: "Salin dan Tempel Emoji",
+    slug: "emoji-picker",
+  },
+  {
     category: "developer",
     name: "Konverter .env",
     slug: "env-converter",
