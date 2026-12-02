@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Wybierz plik",
+  "dropFiles": "Upuść pliki tutaj",
+  "replaceFiles": "Otwórz inny obraz",
+  "working": "Odczytywanie pliku…",
+  "discContents": "Zawartość płyty",
+  "root": "Folder główny",
+  "empty": "Ten folder jest pusty.",
+  "download": "Pobierz",
+  "unsupportedFile": "Wybierz plik w jednym z podanych formatów.",
+  "invalidImage": "Nie można odczytać tego obrazu płyty. Spróbuj otworzyć inny plik ISO lub ISZ.",
+  "unsupportedFilesystem": "Ta ścieżka danych nie zawiera obsługiwanego systemu plików ISO 9660 ani UDF.",
+  "unsupportedIsz": "Wybierz obraz ISZ zapisany w jednym pliku i niezabezpieczony hasłem.",
+  "operationFailed": "Nie udało się zakończyć operacji. Spróbuj ponownie."
+}

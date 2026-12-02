@@ -38366,6 +38366,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "iso-viewer",
+    category: "developer",
+    icon: "disc",
+    tags: [
+      "iso",
+      "isz",
+      "disc image",
+      "iso 9660",
+      "udf",
+      "virtual drive",
+      "extract",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات ISO وISZ",
+        description:
+          "افتح صور الأقراص بصيغتَي ISO وISZ عبر الإنترنت. تصفّح المجلدات واستخرج الملفات التي تحتاجها مباشرةً في متصفحك دون تثبيت محرك أقراص افتراضي.",
+      },
+      de: {
+        name: "ISO- und ISZ-Betrachter",
+        description:
+          "Öffne ISO- und ISZ-Datenträgerabbilder online. Durchsuche Ordner und extrahiere einzelne Dateien direkt im Browser, ohne ein virtuelles Laufwerk zu installieren.",
+      },
+      en: {
+        name: "ISO and ISZ Viewer",
+        description:
+          "Open ISO and ISZ disc images online. Browse folders and extract individual files directly in your browser without installing a virtual drive.",
+      },
+      es: {
+        name: "Visor de imágenes ISO e ISZ",
+        description:
+          "Abre imágenes de disco ISO e ISZ en línea. Explora carpetas y extrae archivos individuales directamente en tu navegador sin instalar una unidad virtual.",
+      },
+      fr: {
+        name: "Visionneuse d’images ISO et ISZ",
+        description:
+          "Ouvrez des images disque ISO et ISZ en ligne. Parcourez les dossiers et extrayez les fichiers individuellement dans votre navigateur, sans installer de lecteur virtuel.",
+      },
+      he: {
+        name: "מציג קובצי ISO ו־ISZ",
+        description:
+          "פתחו דימויי דיסק מסוג ISO ו־ISZ באינטרנט. עיינו בתיקיות וחלצו קבצים בודדים ישירות בדפדפן בלי להתקין כונן וירטואלי.",
+      },
+      hi: {
+        name: "ISO और ISZ फ़ाइल व्यूअर",
+        description:
+          "ISO और ISZ डिस्क इमेज ऑनलाइन खोलें। वर्चुअल ड्राइव इंस्टॉल किए बिना अपने ब्राउज़र में फ़ोल्डर देखें और ज़रूरत की फ़ाइलें निकालें।",
+      },
+      id: {
+        name: "Penampil ISO dan ISZ",
+        description:
+          "Buka berkas citra cakram ISO dan ISZ secara online. Jelajahi folder dan ekstrak berkas yang dibutuhkan langsung di browser tanpa memasang drive virtual.",
+      },
+      it: {
+        name: "Visualizzatore di immagini ISO e ISZ",
+        description:
+          "Apri immagini disco ISO e ISZ online. Esplora le cartelle ed estrai singoli file direttamente nel browser, senza installare un’unità virtuale.",
+      },
+      ja: {
+        name: "ISO・ISZビューアー",
+        description:
+          "ISO・ISZ形式のディスクイメージをオンラインで開けます。仮想ドライブのインストール不要で、ブラウザーからフォルダーを閲覧し、必要なファイルだけを取り出せます。",
+      },
+      ko: {
+        name: "ISO 및 ISZ 뷰어",
+        description:
+          "ISO와 ISZ 디스크 이미지 파일을 온라인으로 여세요. 가상 드라이브를 설치할 필요 없이 브라우저에서 폴더를 둘러보고 필요한 파일만 추출할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Fail ISO dan ISZ",
+        description:
+          "Buka imej cakera ISO dan ISZ dalam talian. Semak imbas folder dan ekstrak fail yang diperlukan terus dalam penyemak imbas tanpa memasang pemacu maya.",
+      },
+      nl: {
+        name: "ISO- en ISZ-viewer",
+        description:
+          "Open ISO- en ISZ-bestanden online. Blader door mappen en pak afzonderlijke bestanden rechtstreeks in je browser uit, zonder een virtueel station te installeren.",
+      },
+      no: {
+        name: "Viser for ISO- og ISZ-filer",
+        description:
+          "Åpne ISO- og ISZ-diskavbildninger på nett. Bla i mapper og pakk ut enkeltfiler direkte i nettleseren uten å installere en virtuell stasjon.",
+      },
+      pl: {
+        name: "Przeglądarka obrazów ISO i ISZ",
+        description:
+          "Otwieraj obrazy płyt ISO i ISZ online. Przeglądaj foldery i wypakowuj pojedyncze pliki w przeglądarce bez instalowania wirtualnego napędu.",
+      },
+      pt: {
+        name: "Visualizador de imagens ISO e ISZ",
+        description:
+          "Abra imagens de disco ISO e ISZ online. Navegue pelas pastas e extraia arquivos individuais diretamente no navegador, sem instalar uma unidade virtual.",
+      },
+      ru: {
+        name: "Просмотр образов ISO и ISZ",
+        description:
+          "Открывайте образы дисков ISO и ISZ онлайн. Просматривайте папки и извлекайте отдельные файлы прямо в браузере без установки виртуального привода.",
+      },
+      sv: {
+        name: "Visare för ISO- och ISZ-filer",
+        description:
+          "Öppna ISO- och ISZ-skivavbilder online. Bläddra bland mappar och extrahera enskilda filer direkt i webbläsaren utan att installera en virtuell skivenhet.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ ISO และ ISZ",
+        description:
+          "เปิดไฟล์อิมเมจดิสก์ ISO และ ISZ ออนไลน์ เปิดดูโฟลเดอร์และแตกไฟล์ที่ต้องการได้จากเบราว์เซอร์โดยไม่ต้องติดตั้งไดรฟ์เสมือน",
+      },
+      tr: {
+        name: "ISO ve ISZ Dosya Görüntüleyici",
+        description:
+          "ISO ve ISZ disk kalıplarını çevrimiçi açın. Sanal sürücü kurmadan klasörlere göz atın ve dilediğiniz dosyaları doğrudan tarayıcınızda çıkarın.",
+      },
+      vi: {
+        name: "Trình xem ISO và ISZ",
+        description:
+          "Mở ảnh đĩa ISO và ISZ trực tuyến. Duyệt thư mục và giải nén từng tệp ngay trong trình duyệt mà không cần cài đặt ổ đĩa ảo.",
+      },
+      "zh-CN": {
+        name: "ISO 和 ISZ 查看器",
+        description:
+          "在线打开 ISO 和 ISZ 光盘镜像。无需安装虚拟光驱，直接在浏览器中浏览文件夹并提取单个文件。",
+      },
+      "zh-TW": {
+        name: "ISO 和 ISZ 檢視器",
+        description:
+          "線上開啟 ISO 和 ISZ 光碟映像檔。無須安裝虛擬光碟機，即可直接在瀏覽器中瀏覽資料夾並擷取個別檔案。",
+      },
+    },
+  },
+  {
     slug: "iso-week-number-calculator",
     category: "time",
     icon: "calendar-days",

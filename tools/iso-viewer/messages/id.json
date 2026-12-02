@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih berkas",
+  "dropFiles": "Letakkan berkas di sini",
+  "replaceFiles": "Buka citra lain",
+  "working": "Membaca berkas…",
+  "discContents": "Isi cakram",
+  "root": "Folder akar",
+  "empty": "Folder ini kosong.",
+  "download": "Unduh",
+  "unsupportedFile": "Pilih berkas dalam salah satu format yang tercantum.",
+  "invalidImage": "Citra cakram ini tidak bisa dibaca. Coba buka berkas ISO atau ISZ lain.",
+  "unsupportedFilesystem": "Trek data ini tidak berisi sistem berkas ISO 9660 atau UDF yang didukung.",
+  "unsupportedIsz": "Pilih ISZ satu berkas tanpa kata sandi.",
+  "operationFailed": "Proses gagal diselesaikan. Coba lagi."
+}

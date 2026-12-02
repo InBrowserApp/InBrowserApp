@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih fail",
+  "dropFiles": "Lepaskan fail di sini",
+  "replaceFiles": "Buka imej cakera lain",
+  "working": "Membaca fail…",
+  "discContents": "Kandungan cakera",
+  "root": "Folder akar",
+  "empty": "Folder ini kosong.",
+  "download": "Muat turun",
+  "unsupportedFile": "Pilih fail dalam salah satu format yang disenaraikan.",
+  "invalidImage": "Imej cakera ini tidak dapat dibaca. Cuba buka fail ISO atau ISZ yang lain.",
+  "unsupportedFilesystem": "Runut data ini tidak mengandungi sistem fail ISO 9660 atau UDF yang disokong.",
+  "unsupportedIsz": "Pilih imej ISZ yang terdiri daripada satu fail tanpa kata laluan.",
+  "operationFailed": "Operasi tidak dapat diselesaikan. Cuba lagi."
+}

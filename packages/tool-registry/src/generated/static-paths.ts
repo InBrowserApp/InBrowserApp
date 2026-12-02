@@ -27510,6 +27510,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "iso-viewer",
+    language: "ar",
+  },
+  {
+    slug: "iso-viewer",
+    language: "de",
+  },
+  {
+    slug: "iso-viewer",
+    language: "en",
+  },
+  {
+    slug: "iso-viewer",
+    language: "es",
+  },
+  {
+    slug: "iso-viewer",
+    language: "fr",
+  },
+  {
+    slug: "iso-viewer",
+    language: "he",
+  },
+  {
+    slug: "iso-viewer",
+    language: "hi",
+  },
+  {
+    slug: "iso-viewer",
+    language: "id",
+  },
+  {
+    slug: "iso-viewer",
+    language: "it",
+  },
+  {
+    slug: "iso-viewer",
+    language: "ja",
+  },
+  {
+    slug: "iso-viewer",
+    language: "ko",
+  },
+  {
+    slug: "iso-viewer",
+    language: "ms",
+  },
+  {
+    slug: "iso-viewer",
+    language: "nl",
+  },
+  {
+    slug: "iso-viewer",
+    language: "no",
+  },
+  {
+    slug: "iso-viewer",
+    language: "pl",
+  },
+  {
+    slug: "iso-viewer",
+    language: "pt",
+  },
+  {
+    slug: "iso-viewer",
+    language: "ru",
+  },
+  {
+    slug: "iso-viewer",
+    language: "sv",
+  },
+  {
+    slug: "iso-viewer",
+    language: "th",
+  },
+  {
+    slug: "iso-viewer",
+    language: "tr",
+  },
+  {
+    slug: "iso-viewer",
+    language: "vi",
+  },
+  {
+    slug: "iso-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "iso-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "iso-week-number-calculator",
     language: "ar",
   },
