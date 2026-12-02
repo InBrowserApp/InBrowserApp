@@ -2519,6 +2519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Convert PDF to Grayscale",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "PDF to Image Converter",
     slug: "pdf-to-image-converter",
   },

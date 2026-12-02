@@ -2519,6 +2519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "แปลง PDF เป็นระดับสีเทา",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "ตัวแปลง PDF เป็นรูปภาพ",
     slug: "pdf-to-image-converter",
   },

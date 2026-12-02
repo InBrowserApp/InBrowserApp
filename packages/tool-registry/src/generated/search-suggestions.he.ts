@@ -2519,6 +2519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "המרת PDF לגווני אפור",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "ממיר PDF לתמונות",
     slug: "pdf-to-image-converter",
   },

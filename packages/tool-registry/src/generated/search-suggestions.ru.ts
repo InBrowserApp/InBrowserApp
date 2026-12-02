@@ -2519,6 +2519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Преобразовать PDF в оттенки серого",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "Конвертер PDF в изображения",
     slug: "pdf-to-image-converter",
   },

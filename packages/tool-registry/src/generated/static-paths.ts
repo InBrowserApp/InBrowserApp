@@ -46278,6 +46278,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-to-grayscale",
+    language: "ar",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "de",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "en",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "es",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "fr",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "he",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "hi",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "id",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "it",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "ja",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "ko",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "ms",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "nl",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "no",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "pl",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "pt",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "ru",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "sv",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "th",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "tr",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "vi",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-to-grayscale",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-to-image-converter",
     language: "ar",
   },

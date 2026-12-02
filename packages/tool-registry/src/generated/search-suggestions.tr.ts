@@ -2519,6 +2519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF’yi Gri Tonlamaya Dönüştür",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "PDF'den Görüntüye Dönüştürücü",
     slug: "pdf-to-image-converter",
   },

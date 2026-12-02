@@ -78,6 +78,7 @@
     "coverage/**",
     "apps/web/public/dwg-engine/**",
     "tools/pdf-to-pdfa-converter/engine/generated/fynepdf.mjs",
+    "tools/pdf-to-grayscale/engine/generated/grayscale.mjs",
     "tools/github-actions-workflow-validator/engine/vendor/wasm_exec.js",
     "node_modules/**"
   ],

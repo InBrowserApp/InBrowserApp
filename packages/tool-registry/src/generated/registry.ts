@@ -65852,6 +65852,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["epub-reader", "epub-validator", "epub-to-pdf-converter"],
   },
   {
+    slug: "pdf-to-grayscale",
+    category: "pdf",
+    icon: "image",
+    tags: [
+      "pdf",
+      "grayscale",
+      "greyscale",
+      "black and white",
+      "monochrome",
+      "color",
+      "printing",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل PDF إلى درجات الرمادي",
+        description:
+          "حوّل ملف PDF ملوّنًا إلى درجات الرمادي في متصفحك. حوّل كل الصفحات أو صفحات محدّدة، وقارن المعاينتين، واحتفظ بإمكانية تحديد النص في الملف الناتج.",
+      },
+      de: {
+        name: "PDF in Graustufen umwandeln",
+        description:
+          "Wandle eine farbige PDF im Browser in Graustufen um. Wähle alle oder einzelne Seiten, vergleiche die Vorschau und lade die PDF mit weiterhin markierbarem Text herunter.",
+      },
+      en: {
+        name: "Convert PDF to Grayscale",
+        description:
+          "Turn a color PDF into grayscale in your browser. Convert all or selected pages, compare the preview, and keep text selectable in the downloaded PDF.",
+      },
+      es: {
+        name: "Convertir PDF a escala de grises",
+        description:
+          "Convierte un PDF en color a escala de grises desde tu navegador. Elige todas las páginas o un intervalo, compara las vistas previas y descarga un PDF con texto seleccionable.",
+      },
+      fr: {
+        name: "Convertir un PDF en niveaux de gris",
+        description:
+          "Convertissez un PDF couleur en niveaux de gris dans votre navigateur. Choisissez toutes les pages ou une plage, comparez les aperçus et téléchargez le PDF avec son texte sélectionnable.",
+      },
+      he: {
+        name: "המרת PDF לגווני אפור",
+        description:
+          "המירו קובץ PDF צבעוני לגווני אפור בדפדפן. בחרו עמודים מסוימים או את כל המסמך, השוו את התצוגות המקדימות והורידו PDF שבו עדיין אפשר לבחור את הטקסט.",
+      },
+      hi: {
+        name: "PDF को ग्रेस्केल में बदलें",
+        description:
+          "रंगीन PDF को ब्राउज़र में ग्रेस्केल में बदलें। सभी या चुनिंदा पेज बदलें, प्रीव्यू की तुलना करें और मूल PDF का चुना जा सकने वाला टेक्स्ट रखते हुए नई PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Konversi PDF ke Skala Abu-Abu",
+        description:
+          "Ubah PDF warna ke skala abu-abu di browser. Konversi semua halaman atau halaman tertentu, bandingkan pratinjau, lalu unduh PDF dengan teks yang tetap dapat dipilih.",
+      },
+      it: {
+        name: "Converti PDF in scala di grigi",
+        description:
+          "Converti un PDF a colori in scala di grigi nel browser. Scegli tutte le pagine o un intervallo, confronta le anteprime e scarica un PDF con testo selezionabile.",
+      },
+      ja: {
+        name: "PDFをグレースケールに変換",
+        description:
+          "カラーPDFをブラウザーでグレースケールに変換できます。すべてのページまたは指定したページを変換し、プレビューを比較して、文字を選択できるPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "PDF를 회색조로 변환",
+        description:
+          "브라우저에서 컬러 PDF의 전체 페이지나 선택한 페이지만 회색조로 변환하세요. 결과를 미리 비교하고 텍스트를 선택할 수 있는 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar PDF kepada Skala Kelabu",
+        description:
+          "Tukar PDF berwarna kepada skala kelabu dalam pelayar. Tukar semua halaman atau halaman terpilih, bandingkan pratonton dan muat turun PDF dengan teks yang masih boleh dipilih.",
+      },
+      nl: {
+        name: "PDF naar grijswaarden omzetten",
+        description:
+          "Zet een kleuren-PDF in je browser om naar grijswaarden. Kies alle pagina’s of een bereik, vergelijk de voorbeelden en download de PDF met selecteerbare tekst.",
+      },
+      no: {
+        name: "Konverter PDF til gråtoner",
+        description:
+          "Gjør om en PDF i farger til gråtoner i nettleseren. Konverter alle eller utvalgte sider, sammenlign forhåndsvisningene og behold tekst som kan merkes i den nedlastede PDF-filen.",
+      },
+      pl: {
+        name: "Konwertuj PDF do skali szarości",
+        description:
+          "Zmień wszystkie lub wybrane strony kolorowego PDF na skalę szarości. Porównaj podglądy w przeglądarce i pobierz PDF z zachowaną możliwością zaznaczania tekstu.",
+      },
+      pt: {
+        name: "Converter PDF em tons de cinza",
+        description:
+          "Converta um PDF colorido em tons de cinza no navegador. Escolha todas as páginas ou um intervalo, compare as prévias e baixe um PDF com texto selecionável.",
+      },
+      ru: {
+        name: "Преобразовать PDF в оттенки серого",
+        description:
+          "Преобразуйте все или выбранные страницы цветного PDF в оттенки серого. Сравните результат с оригиналом в браузере и скачайте PDF с сохранением выделяемого текста.",
+      },
+      sv: {
+        name: "Konvertera PDF till gråskala",
+        description:
+          "Gör om en färg-PDF till gråskala i webbläsaren. Konvertera alla eller utvalda sidor, jämför förhandsvisningarna och behåll markerbar text i den nedladdade PDF-filen.",
+      },
+      th: {
+        name: "แปลง PDF เป็นระดับสีเทา",
+        description:
+          "แปลง PDF สีเป็นระดับสีเทาในเบราว์เซอร์ เลือกแปลงทุกหน้าหรือเฉพาะหน้าที่ต้องการ ดูตัวอย่างเทียบกัน แล้วดาวน์โหลด PDF ที่ยังเลือกข้อความได้",
+      },
+      tr: {
+        name: "PDF’yi Gri Tonlamaya Dönüştür",
+        description:
+          "Renkli PDF’yi tarayıcınızda gri tonlamaya dönüştürün. Tüm sayfaları veya seçtiklerinizi dönüştürün, önizlemeleri karşılaştırın ve seçilebilir metni koruyarak PDF’yi indirin.",
+      },
+      vi: {
+        name: "Chuyển PDF sang thang độ xám",
+        description:
+          "Chuyển PDF màu sang thang độ xám ngay trong trình duyệt. Chuyển toàn bộ hoặc một số trang, so sánh bản xem trước rồi tải tệp PDF vẫn chọn được văn bản.",
+      },
+      "zh-CN": {
+        name: "将 PDF 转为灰度",
+        description:
+          "在浏览器中将彩色 PDF 转为灰度。转换全部或指定页面，对照预览，并在下载的 PDF 中保留可选中的文字。",
+      },
+      "zh-TW": {
+        name: "將 PDF 轉為灰階",
+        description:
+          "在瀏覽器中將彩色 PDF 轉為灰階。轉換所有頁面或指定頁面，比對轉換前後的預覽，並在下載的 PDF 中保留可選取的文字。",
+      },
+    },
+    relatedGroups: ["pdf-output"],
+    relatedTools: [
+      "pdf-booklet-pages-per-sheet",
+      "pdf-compressor",
+      "pdf-to-image-converter",
+    ],
+  },
+  {
     slug: "pdf-to-image-converter",
     category: "pdf",
     secondaryCategories: ["image"],
@@ -162714,6 +162851,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["epub-reading"],
     relatedTools: ["epub-reader", "epub-validator", "epub-to-pdf-converter"],
+  },
+  "pdf-to-grayscale": {
+    slug: "pdf-to-grayscale",
+    category: "pdf",
+    icon: "image",
+    tags: [
+      "pdf",
+      "grayscale",
+      "greyscale",
+      "black and white",
+      "monochrome",
+      "color",
+      "printing",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل PDF إلى درجات الرمادي",
+        description:
+          "حوّل ملف PDF ملوّنًا إلى درجات الرمادي في متصفحك. حوّل كل الصفحات أو صفحات محدّدة، وقارن المعاينتين، واحتفظ بإمكانية تحديد النص في الملف الناتج.",
+      },
+      de: {
+        name: "PDF in Graustufen umwandeln",
+        description:
+          "Wandle eine farbige PDF im Browser in Graustufen um. Wähle alle oder einzelne Seiten, vergleiche die Vorschau und lade die PDF mit weiterhin markierbarem Text herunter.",
+      },
+      en: {
+        name: "Convert PDF to Grayscale",
+        description:
+          "Turn a color PDF into grayscale in your browser. Convert all or selected pages, compare the preview, and keep text selectable in the downloaded PDF.",
+      },
+      es: {
+        name: "Convertir PDF a escala de grises",
+        description:
+          "Convierte un PDF en color a escala de grises desde tu navegador. Elige todas las páginas o un intervalo, compara las vistas previas y descarga un PDF con texto seleccionable.",
+      },
+      fr: {
+        name: "Convertir un PDF en niveaux de gris",
+        description:
+          "Convertissez un PDF couleur en niveaux de gris dans votre navigateur. Choisissez toutes les pages ou une plage, comparez les aperçus et téléchargez le PDF avec son texte sélectionnable.",
+      },
+      he: {
+        name: "המרת PDF לגווני אפור",
+        description:
+          "המירו קובץ PDF צבעוני לגווני אפור בדפדפן. בחרו עמודים מסוימים או את כל המסמך, השוו את התצוגות המקדימות והורידו PDF שבו עדיין אפשר לבחור את הטקסט.",
+      },
+      hi: {
+        name: "PDF को ग्रेस्केल में बदलें",
+        description:
+          "रंगीन PDF को ब्राउज़र में ग्रेस्केल में बदलें। सभी या चुनिंदा पेज बदलें, प्रीव्यू की तुलना करें और मूल PDF का चुना जा सकने वाला टेक्स्ट रखते हुए नई PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Konversi PDF ke Skala Abu-Abu",
+        description:
+          "Ubah PDF warna ke skala abu-abu di browser. Konversi semua halaman atau halaman tertentu, bandingkan pratinjau, lalu unduh PDF dengan teks yang tetap dapat dipilih.",
+      },
+      it: {
+        name: "Converti PDF in scala di grigi",
+        description:
+          "Converti un PDF a colori in scala di grigi nel browser. Scegli tutte le pagine o un intervallo, confronta le anteprime e scarica un PDF con testo selezionabile.",
+      },
+      ja: {
+        name: "PDFをグレースケールに変換",
+        description:
+          "カラーPDFをブラウザーでグレースケールに変換できます。すべてのページまたは指定したページを変換し、プレビューを比較して、文字を選択できるPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "PDF를 회색조로 변환",
+        description:
+          "브라우저에서 컬러 PDF의 전체 페이지나 선택한 페이지만 회색조로 변환하세요. 결과를 미리 비교하고 텍스트를 선택할 수 있는 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar PDF kepada Skala Kelabu",
+        description:
+          "Tukar PDF berwarna kepada skala kelabu dalam pelayar. Tukar semua halaman atau halaman terpilih, bandingkan pratonton dan muat turun PDF dengan teks yang masih boleh dipilih.",
+      },
+      nl: {
+        name: "PDF naar grijswaarden omzetten",
+        description:
+          "Zet een kleuren-PDF in je browser om naar grijswaarden. Kies alle pagina’s of een bereik, vergelijk de voorbeelden en download de PDF met selecteerbare tekst.",
+      },
+      no: {
+        name: "Konverter PDF til gråtoner",
+        description:
+          "Gjør om en PDF i farger til gråtoner i nettleseren. Konverter alle eller utvalgte sider, sammenlign forhåndsvisningene og behold tekst som kan merkes i den nedlastede PDF-filen.",
+      },
+      pl: {
+        name: "Konwertuj PDF do skali szarości",
+        description:
+          "Zmień wszystkie lub wybrane strony kolorowego PDF na skalę szarości. Porównaj podglądy w przeglądarce i pobierz PDF z zachowaną możliwością zaznaczania tekstu.",
+      },
+      pt: {
+        name: "Converter PDF em tons de cinza",
+        description:
+          "Converta um PDF colorido em tons de cinza no navegador. Escolha todas as páginas ou um intervalo, compare as prévias e baixe um PDF com texto selecionável.",
+      },
+      ru: {
+        name: "Преобразовать PDF в оттенки серого",
+        description:
+          "Преобразуйте все или выбранные страницы цветного PDF в оттенки серого. Сравните результат с оригиналом в браузере и скачайте PDF с сохранением выделяемого текста.",
+      },
+      sv: {
+        name: "Konvertera PDF till gråskala",
+        description:
+          "Gör om en färg-PDF till gråskala i webbläsaren. Konvertera alla eller utvalda sidor, jämför förhandsvisningarna och behåll markerbar text i den nedladdade PDF-filen.",
+      },
+      th: {
+        name: "แปลง PDF เป็นระดับสีเทา",
+        description:
+          "แปลง PDF สีเป็นระดับสีเทาในเบราว์เซอร์ เลือกแปลงทุกหน้าหรือเฉพาะหน้าที่ต้องการ ดูตัวอย่างเทียบกัน แล้วดาวน์โหลด PDF ที่ยังเลือกข้อความได้",
+      },
+      tr: {
+        name: "PDF’yi Gri Tonlamaya Dönüştür",
+        description:
+          "Renkli PDF’yi tarayıcınızda gri tonlamaya dönüştürün. Tüm sayfaları veya seçtiklerinizi dönüştürün, önizlemeleri karşılaştırın ve seçilebilir metni koruyarak PDF’yi indirin.",
+      },
+      vi: {
+        name: "Chuyển PDF sang thang độ xám",
+        description:
+          "Chuyển PDF màu sang thang độ xám ngay trong trình duyệt. Chuyển toàn bộ hoặc một số trang, so sánh bản xem trước rồi tải tệp PDF vẫn chọn được văn bản.",
+      },
+      "zh-CN": {
+        name: "将 PDF 转为灰度",
+        description:
+          "在浏览器中将彩色 PDF 转为灰度。转换全部或指定页面，对照预览，并在下载的 PDF 中保留可选中的文字。",
+      },
+      "zh-TW": {
+        name: "將 PDF 轉為灰階",
+        description:
+          "在瀏覽器中將彩色 PDF 轉為灰階。轉換所有頁面或指定頁面，比對轉換前後的預覽，並在下載的 PDF 中保留可選取的文字。",
+      },
+    },
+    relatedGroups: ["pdf-output"],
+    relatedTools: [
+      "pdf-booklet-pages-per-sheet",
+      "pdf-compressor",
+      "pdf-to-image-converter",
+    ],
   },
   "pdf-to-image-converter": {
     slug: "pdf-to-image-converter",

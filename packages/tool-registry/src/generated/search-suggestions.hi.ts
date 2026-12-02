@@ -2519,6 +2519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF को ग्रेस्केल में बदलें",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "PDF से इमेज कनवर्टर",
     slug: "pdf-to-image-converter",
   },

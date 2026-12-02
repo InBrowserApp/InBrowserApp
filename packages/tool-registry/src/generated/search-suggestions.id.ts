@@ -2519,6 +2519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Konversi PDF ke Skala Abu-Abu",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "Konverter PDF ke Gambar",
     slug: "pdf-to-image-converter",
   },
