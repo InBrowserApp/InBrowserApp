@@ -1028,6 +1028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "Öva på exponeringstriangeln",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "Extrahera tabeller från PDF",
     slug: "extract-pdf-tables",

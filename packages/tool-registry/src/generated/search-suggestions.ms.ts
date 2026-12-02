@@ -1028,6 +1028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "Latihan Segi Tiga Pendedahan",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "Ekstrak Jadual daripada PDF",
     slug: "extract-pdf-tables",

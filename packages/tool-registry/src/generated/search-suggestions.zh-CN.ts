@@ -1028,6 +1028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "曝光三要素练习",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "从 PDF 提取表格",
     slug: "extract-pdf-tables",

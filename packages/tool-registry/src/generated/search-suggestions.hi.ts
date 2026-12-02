@@ -1028,6 +1028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "एक्सपोज़र त्रिकोण का अभ्यास",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "PDF से टेबल निकालें",
     slug: "extract-pdf-tables",

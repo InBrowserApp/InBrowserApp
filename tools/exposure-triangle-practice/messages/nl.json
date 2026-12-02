@@ -1,0 +1,45 @@
+{
+  "scene": "Oefensituatie",
+  "aperture": "Diafragma",
+  "shutter": "Sluitertijd",
+  "iso": "ISO",
+  "preview": "Belichtingsvoorbeeld",
+  "meter": "Lichtmeter",
+  "meterStates": {
+    "under": "Onderbelicht",
+    "matched": "Komt overeen met de meting",
+    "over": "Overbelicht"
+  },
+  "check": "Instellingen controleren",
+  "reset": "Instellingen herstellen",
+  "success": "De belichting klopt en je hebt het opnamedoel bereikt.",
+  "adjustExposure": "Stel de belichting zo in dat de lichtmeter dichter bij nul staat.",
+  "adjustTechnique": "De belichting komt overeen met de meting. Pas de instelling uit het opnamedoel aan.",
+  "exercises": {
+    "sports": {
+      "title": "Sport in de zon",
+      "goal": "Bevries de beweging van de sporter. Gebruik 1/500 s of korter.",
+      "imageAlt": "Hardloper midden in een pas op een zonnige atletiekbaan"
+    },
+    "portrait": {
+      "title": "Portret binnenshuis",
+      "goal": "Houd de achtergrond zacht. Gebruik f/2,8 of een grotere diafragmaopening.",
+      "imageAlt": "Portret bij raamlicht met een onscherpe achtergrond"
+    },
+    "night": {
+      "title": "Skyline bij nacht",
+      "goal": "Fotografeer de skyline bij nacht met een statief en houd de ISO op 400 of lager.",
+      "imageAlt": "Verlichte stadsgebouwen weerspiegelen tijdens het blauwe uur in het water"
+    }
+  },
+  "article": {
+    "startTitle": "Oefen handmatig belichten met je camera",
+    "startBody": "Kies een situatie en stel het diafragma, de sluitertijd en de ISO in. Lees de lichtmeter af en controleer daarna je instellingen. Bij elke oefening mag je belichting maximaal een derde stop afwijken van de meting en moet je één opnamedoel halen. Probeer na je eerste oplossing ook een tweede combinatie.",
+    "meterTitle": "Zo lees je de lichtmeter af",
+    "meterBody": "Bij nul komt de belichting overeen met de meting voor de oefensituatie. Een positieve waarde geeft een lichter resultaat, een negatieve waarde een donkerder resultaat. In dit model verdubbelt of halveert één stop de helderheid. Op de voorbeeldfoto zie je ongeveer hoe de helderheid verandert terwijl je de instellingen aanpast.",
+    "tradeoffsTitle": "Kies welke belichtingsinstelling je aanpast",
+    "tradeoffsBody": "Een kortere sluitertijd helpt om beweging te bevriezen. Een grotere diafragmaopening, aangegeven met een lager f-getal, laat meer licht door en kan een kleinere scherptediepte geven. Een hogere ISO geeft een helderdere opname bij hetzelfde diafragma en dezelfde sluitertijd. Wil je ’s nachts een stilstaand onderwerp fotograferen, dan kun je met een statief langer belichten en de ISO laag houden.",
+    "examplesTitle": "Probeer deze instellingen per situatie",
+    "examplesBody": "Probeer voor sport in de zon f/8, 1/500 s en ISO 100. Gebruik voor het portret binnenshuis f/2,8, 1/60 s en ISO 100. Probeer voor de skyline bij nacht met statief f/5,6, 1/8 s en ISO 400. Verander één instelling met een stop en compenseer dat met een andere. Zo zie je hoe verschillende combinaties dezelfde meterstand kunnen geven."
+  }
+}

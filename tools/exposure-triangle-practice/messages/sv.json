@@ -1,0 +1,45 @@
+{
+  "scene": "Motiv för övningen",
+  "aperture": "Bländare",
+  "shutter": "Slutartid",
+  "iso": "ISO",
+  "preview": "Förhandsvisning av exponeringen",
+  "meter": "Exponeringsmätare",
+  "meterStates": {
+    "under": "Underexponerad",
+    "matched": "Stämmer med mätningen",
+    "over": "Överexponerad"
+  },
+  "check": "Kontrollera inställningarna",
+  "reset": "Återställ inställningarna",
+  "success": "Exponeringen stämmer och du har klarat övningens mål.",
+  "adjustExposure": "Justera exponeringen tills mätaren ligger närmare noll.",
+  "adjustTechnique": "Exponeringen stämmer med mätningen. Justera inställningen som anges i övningens mål.",
+  "exercises": {
+    "sports": {
+      "title": "Sport i solsken",
+      "goal": "Frys idrottarens rörelse. Använd 1/500 s eller kortare slutartid.",
+      "imageAlt": "Löpare mitt i ett steg på en solbelyst löparbana"
+    },
+    "portrait": {
+      "title": "Porträtt inomhus",
+      "goal": "Håll bakgrunden mjuk. Använd f/2,8 eller en större bländaröppning.",
+      "imageAlt": "Porträtt i fönsterljus med oskarp bakgrund"
+    },
+    "night": {
+      "title": "Stadssilhuett om natten",
+      "goal": "Fotografera stadssilhuetten om natten med stativ och håll ISO på högst 400.",
+      "imageAlt": "Upplysta byggnader speglar sig i vattnet under blå timmen"
+    }
+  },
+  "article": {
+    "startTitle": "Öva på manuell exponering med kameran",
+    "startBody": "Välj ett motiv och ställ in bländare, slutartid och ISO. Läs av exponeringsmätaren och kontrollera sedan dina inställningar. För varje övning får exponeringen avvika från mätvärdet med högst en tredjedel av ett exponeringssteg och du ska uppfylla ett mål för bilden. När du har klarat övningen kan du prova en annan kombination.",
+    "meterTitle": "Så läser du av exponeringsmätaren",
+    "meterBody": "Noll betyder att inställningarna stämmer med den uppmätta exponeringen för motivet. Ett positivt värde ger ett ljusare resultat och ett negativt värde ett mörkare. I den här modellen fördubblas eller halveras ljusstyrkan för varje exponeringssteg. Exempelbilden visar ungefär hur ljusstyrkan förändras när du justerar inställningarna.",
+    "tradeoffsTitle": "Välj vilken exponeringsinställning du vill ändra",
+    "tradeoffsBody": "En kortare slutartid hjälper dig att frysa rörelser. En större bländaröppning, som anges med ett lägre bländartal, släpper in mer ljus och kan ge mindre skärpedjup. Ett högre ISO-värde gör bilden ljusare vid samma bländare och slutartid. För stillastående motiv nattetid kan du med stativ exponera längre och hålla ISO-värdet lågt.",
+    "examplesTitle": "Prova de här inställningarna för varje motiv",
+    "examplesBody": "För sport i solsken kan du prova f/8, 1/500 s och ISO 100. För porträtt inomhus, prova f/2,8, 1/60 s och ISO 100. För stadssilhuetten om natten med stativ, prova f/5,6, 1/8 s och ISO 400. Ändra en inställning ett steg och kompensera med en annan för att se hur olika kombinationer kan ge samma mätvärde."
+  }
+}

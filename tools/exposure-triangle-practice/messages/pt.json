@@ -1,0 +1,45 @@
+{
+  "scene": "Cena do exercício",
+  "aperture": "Abertura",
+  "shutter": "Velocidade do obturador",
+  "iso": "ISO",
+  "preview": "Prévia da exposição",
+  "meter": "Fotômetro",
+  "meterStates": {
+    "under": "Subexposição",
+    "matched": "De acordo com o fotômetro",
+    "over": "Superexposição"
+  },
+  "check": "Conferir ajustes",
+  "reset": "Redefinir ajustes",
+  "success": "A exposição coincide com a leitura e o objetivo da foto foi atingido.",
+  "adjustExposure": "Aproxime de zero a leitura do fotômetro.",
+  "adjustTechnique": "A exposição coincide com a leitura do fotômetro. Ajuste o parâmetro indicado no objetivo da foto.",
+  "exercises": {
+    "sports": {
+      "title": "Esporte sob sol forte",
+      "goal": "Congele o movimento do atleta. Use 1/500 s ou uma velocidade mais rápida.",
+      "imageAlt": "Corredor em plena passada em uma pista iluminada pelo sol"
+    },
+    "portrait": {
+      "title": "Retrato em ambiente interno",
+      "goal": "Mantenha o fundo desfocado. Use f/2,8 ou uma abertura maior.",
+      "imageAlt": "Retrato iluminado por uma janela com o fundo desfocado"
+    },
+    "night": {
+      "title": "Cidade à noite",
+      "goal": "Use um tripé para fotografar a cidade à noite e mantenha o ISO em 400 ou menos.",
+      "imageAlt": "Prédios iluminados refletidos na água durante a hora azul"
+    }
+  },
+  "article": {
+    "startTitle": "Pratique a exposição manual da câmera",
+    "startBody": "Escolha uma cena e ajuste a abertura, a velocidade do obturador e o ISO. Acompanhe o fotômetro em tempo real e confira os ajustes. Em cada exercício, fique a até um terço de ponto da leitura de referência e cumpra um objetivo da foto. Depois de resolver a cena, experimente outra combinação.",
+    "meterTitle": "Como ler o fotômetro",
+    "meterBody": "Zero significa que seus ajustes coincidem com a exposição medida para a cena do exercício. Uma leitura positiva indica uma imagem mais clara, e uma negativa, uma imagem mais escura. Nesse modelo, um ponto dobra ou reduz pela metade o brilho. A foto de exemplo mostra aproximadamente como o brilho muda ao mexer nos controles.",
+    "tradeoffsTitle": "Escolha qual ajuste de exposição mudar",
+    "tradeoffsBody": "Uma velocidade mais alta do obturador ajuda a congelar o movimento. Uma abertura maior, indicada por um número f menor, deixa entrar mais luz e pode reduzir a profundidade de campo. Aumentar o ISO deixa a imagem registrada mais clara com a mesma abertura e velocidade do obturador. Para um assunto imóvel à noite, o tripé permite usar uma exposição mais longa e manter o ISO baixo.",
+    "examplesTitle": "Experimente estes ajustes em cada cena",
+    "examplesBody": "Para esporte sob sol forte, experimente f/8, 1/500 s e ISO 100. Para retrato em ambiente interno, experimente f/2,8, 1/60 s e ISO 100. Para a cidade à noite com tripé, experimente f/5,6, 1/8 s e ISO 400. Mude um ajuste em um ponto e compense com outro para ver como combinações diferentes podem dar a mesma leitura."
+  }
+}

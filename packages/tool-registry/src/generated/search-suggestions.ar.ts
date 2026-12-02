@@ -1028,6 +1028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "تمارين مثلث التعريض",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "استخراج الجداول من PDF",
     slug: "extract-pdf-tables",

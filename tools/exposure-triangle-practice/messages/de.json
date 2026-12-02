@@ -1,0 +1,45 @@
+{
+  "scene": "Übungsszene",
+  "aperture": "Blende",
+  "shutter": "Belichtungszeit",
+  "iso": "ISO-Empfindlichkeit",
+  "preview": "Belichtungsvorschau",
+  "meter": "Belichtungsanzeige",
+  "meterStates": {
+    "under": "Unterbelichtet",
+    "matched": "Entspricht der Messung",
+    "over": "Überbelichtet"
+  },
+  "check": "Einstellungen prüfen",
+  "reset": "Einstellungen zurücksetzen",
+  "success": "Belichtung und Aufnahmeziel stimmen.",
+  "adjustExposure": "Passe die Belichtung an, bis die Anzeige näher an null liegt.",
+  "adjustTechnique": "Die Belichtung entspricht der Messung. Passe die im Aufnahmeziel genannte Einstellung an.",
+  "exercises": {
+    "sports": {
+      "title": "Sport bei Sonnenschein",
+      "goal": "Friere die Bewegung beim Laufen ein. Wähle 1/500 s oder kürzer.",
+      "imageAlt": "Laufende Person auf einer sonnigen Laufbahn"
+    },
+    "portrait": {
+      "title": "Porträt in Innenräumen",
+      "goal": "Lass den Hintergrund unscharf wirken. Wähle f/2,8 oder eine größere Blendenöffnung.",
+      "imageAlt": "Porträt im Fensterlicht mit unscharfem Hintergrund"
+    },
+    "night": {
+      "title": "Nächtliche Skyline",
+      "goal": "Fotografiere die nächtliche Skyline mit Stativ und bleibe bei ISO 400 oder darunter.",
+      "imageAlt": "Beleuchtete Gebäude spiegeln sich zur blauen Stunde im Wasser"
+    }
+  },
+  "article": {
+    "startTitle": "Manuelle Belichtung an der Kamera üben",
+    "startBody": "Wähle eine Szene und passe Blende, Belichtungszeit und ISO an. Lies die Belichtungsanzeige ab und prüfe dann deine Einstellungen. In jeder Übung darfst du um höchstens ein Drittel einer Belichtungsstufe vom Messwert abweichen und musst ein Aufnahmeziel erfüllen. Probiere nach der ersten Lösung eine andere Kombination aus.",
+    "meterTitle": "So liest du die Belichtungsanzeige ab",
+    "meterBody": "Bei null entsprechen deine Einstellungen der gemessenen Belichtung für die Übungsszene. Ein positiver Wert bedeutet ein helleres Bild, ein negativer ein dunkleres. In diesem Modell verdoppelt oder halbiert eine Belichtungsstufe die Helligkeit. Das Beispielfoto zeigt näherungsweise, wie sich die Helligkeit beim Verstellen der Regler verändert.",
+    "tradeoffsTitle": "Die passende Belichtungseinstellung wählen",
+    "tradeoffsBody": "Eine kürzere Belichtungszeit hilft, Bewegungen einzufrieren. Eine größere Blendenöffnung, erkennbar an einer kleineren Blendenzahl, lässt mehr Licht hinein und kann die Schärfentiefe verringern. Ein höherer ISO-Wert macht die Aufnahme bei gleicher Blende und Belichtungszeit heller. Bei einem unbewegten Motiv in der Nacht kannst du mit einem Stativ länger belichten und den ISO-Wert niedrig halten.",
+    "examplesTitle": "Beispieleinstellungen für alle drei Szenen",
+    "examplesBody": "Probiere für Sport bei Sonnenschein f/8, 1/500 s und ISO 100. Für das Porträt in Innenräumen wähle f/2,8, 1/60 s und ISO 100. Für die nächtliche Skyline mit Stativ wähle f/5,6, 1/8 s und ISO 400. Ändere eine Einstellung um eine Stufe und gleiche sie mit einer anderen aus. So siehst du, wie verschiedene Kombinationen denselben Messwert ergeben."
+  }
+}

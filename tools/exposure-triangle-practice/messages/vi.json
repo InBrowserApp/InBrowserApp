@@ -1,0 +1,45 @@
+{
+  "scene": "Cảnh luyện tập",
+  "aperture": "Khẩu độ",
+  "shutter": "Tốc độ màn trập",
+  "iso": "ISO",
+  "preview": "Xem trước phơi sáng",
+  "meter": "Thang đo sáng",
+  "meterStates": {
+    "under": "Thiếu sáng",
+    "matched": "Khớp mức đo sáng",
+    "over": "Dư sáng"
+  },
+  "check": "Kiểm tra cài đặt",
+  "reset": "Đặt lại cài đặt",
+  "success": "Đã đạt mức phơi sáng và mục tiêu chụp.",
+  "adjustExposure": "Điều chỉnh để số chỉ trên thang đo gần 0 hơn.",
+  "adjustTechnique": "Mức phơi sáng đã khớp với mức đo sáng. Hãy điều chỉnh thông số theo mục tiêu chụp.",
+  "exercises": {
+    "sports": {
+      "title": "Thể thao trời nắng",
+      "goal": "Bắt dính chuyển động của vận động viên. Dùng tốc độ màn trập 1/500 giây hoặc nhanh hơn.",
+      "imageAlt": "Vận động viên đang sải bước trên đường chạy ngập nắng"
+    },
+    "portrait": {
+      "title": "Chân dung trong nhà",
+      "goal": "Giữ hậu cảnh mờ dịu. Dùng khẩu độ f/2.8 hoặc mở rộng hơn.",
+      "imageAlt": "Chân dung được chiếu sáng qua cửa sổ với hậu cảnh mờ dịu"
+    },
+    "night": {
+      "title": "Thành phố về đêm",
+      "goal": "Dùng chân máy để chụp đường chân trời thành phố về đêm và giữ ISO ở 400 hoặc thấp hơn.",
+      "imageAlt": "Các tòa nhà lên đèn phản chiếu trên mặt nước vào giờ xanh"
+    }
+  },
+  "article": {
+    "startTitle": "Luyện chỉnh phơi sáng thủ công trên máy ảnh",
+    "startBody": "Chọn cảnh rồi chỉnh khẩu độ, tốc độ màn trập và ISO. Xem thang đo sáng cập nhật theo cài đặt, rồi bấm kiểm tra. Mỗi bài yêu cầu mức phơi sáng chênh không quá 1/3 stop so với mức đo sáng và đáp ứng một mục tiêu chụp. Sau khi hoàn thành một cảnh, thử tìm thêm một bộ thông số khác.",
+    "meterTitle": "Cách đọc thang đo sáng",
+    "meterBody": "Số 0 nghĩa là cài đặt của bạn khớp mức phơi sáng đo được cho cảnh luyện tập. Chỉ số dương cho kết quả sáng hơn, còn chỉ số âm cho kết quả tối hơn. Trong mô hình này, tăng một stop làm độ sáng tăng gấp đôi và giảm một stop làm độ sáng giảm một nửa. Ảnh mẫu cho thấy độ sáng thay đổi gần đúng khi bạn chỉnh thông số.",
+    "tradeoffsTitle": "Nên chỉnh thông số phơi sáng nào?",
+    "tradeoffsBody": "Tốc độ màn trập nhanh hơn giúp bắt dính chuyển động. Khẩu độ lớn hơn, tức chỉ số f nhỏ hơn, cho phép nhiều ánh sáng đi vào và có thể làm độ sâu trường ảnh nông hơn. Khi giữ nguyên khẩu độ và tốc độ màn trập, tăng ISO làm ảnh ghi được sáng hơn. Với chủ thể đứng yên vào ban đêm, chân máy cho phép kéo dài thời gian phơi sáng mà vẫn giữ ISO thấp.",
+    "examplesTitle": "Thử các thông số sau cho từng cảnh",
+    "examplesBody": "Với cảnh thể thao trời nắng, thử f/8, 1/500 giây và ISO 100. Với chân dung trong nhà, thử f/2.8, 1/60 giây và ISO 100. Với cảnh thành phố về đêm trên chân máy, thử f/5.6, 1/8 giây và ISO 400. Đổi một thông số một stop rồi bù bằng thông số khác để xem cách các bộ thông số khác nhau cho cùng chỉ số trên thang đo."
+  }
+}

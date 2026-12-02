@@ -1,0 +1,45 @@
+{
+  "scene": "Scena do ćwiczenia",
+  "aperture": "Przysłona",
+  "shutter": "Czas migawki",
+  "iso": "ISO",
+  "preview": "Podgląd ekspozycji",
+  "meter": "Światłomierz",
+  "meterStates": {
+    "under": "Niedoświetlenie",
+    "matched": "Zgodność z pomiarem",
+    "over": "Prześwietlenie"
+  },
+  "check": "Sprawdź ustawienia",
+  "reset": "Zresetuj ustawienia",
+  "success": "Ekspozycja i ustawienia odpowiadają celowi ćwiczenia.",
+  "adjustExposure": "Dostosuj ekspozycję, aby wskazanie światłomierza zbliżyło się do zera.",
+  "adjustTechnique": "Ekspozycja jest zgodna z pomiarem. Zmień parametr wskazany w celu ćwiczenia.",
+  "exercises": {
+    "sports": {
+      "title": "Sport w słońcu",
+      "goal": "Zamroź ruch sportowca. Ustaw czas 1/500 s lub krótszy.",
+      "imageAlt": "Biegacz w połowie kroku na oświetlonej słońcem bieżni"
+    },
+    "portrait": {
+      "title": "Portret we wnętrzu",
+      "goal": "Uzyskaj miękkie tło. Ustaw f/2,8 lub większy otwór przysłony.",
+      "imageAlt": "Portret przy świetle z okna z rozmytym tłem"
+    },
+    "night": {
+      "title": "Nocna panorama miasta",
+      "goal": "Sfotografuj nocną panoramę miasta ze statywu. Ustaw ISO 400 lub niższe.",
+      "imageAlt": "Oświetlone budynki odbijają się w wodzie w niebieskiej godzinie"
+    }
+  },
+  "article": {
+    "startTitle": "Ćwicz ręczne ustawianie ekspozycji w aparacie",
+    "startBody": "Wybierz scenę i ustaw przysłonę, czas migawki i ISO. Odczytaj aktualne wskazanie światłomierza, a następnie sprawdź ustawienia. W każdym ćwiczeniu ekspozycja może różnić się od wskazania światłomierza najwyżej o jedną trzecią stopnia ekspozycji. Trzeba też spełnić jeden warunek dotyczący zdjęcia. Po ukończeniu ćwiczenia wypróbuj inną kombinację.",
+    "meterTitle": "Jak odczytać wskazania światłomierza",
+    "meterBody": "Zero oznacza, że ustawienia odpowiadają ekspozycji zmierzonej dla danej sceny. Wartość dodatnia oznacza jaśniejszy obraz, a ujemna ciemniejszy. W tym modelu zmiana ekspozycji o jeden stopień podwaja jasność lub zmniejsza ją o połowę. Przykładowe zdjęcie pokazuje przybliżoną zmianę jasności podczas zmiany ustawień.",
+    "tradeoffsTitle": "Wybierz parametr ekspozycji do zmiany",
+    "tradeoffsBody": "Krótszy czas migawki pomaga zamrozić ruch. Większy otwór przysłony, oznaczony mniejszą liczbą f, przepuszcza więcej światła i może zmniejszyć głębię ostrości. Podniesienie ISO rozjaśnia zapisany obraz przy niezmienionej przysłonie i czasie migawki. Przy fotografowaniu nieruchomego obiektu nocą statyw pozwala wydłużyć czas naświetlania i zachować niskie ISO.",
+    "examplesTitle": "Wypróbuj te ustawienia dla każdej sceny",
+    "examplesBody": "Do sportu w słońcu wypróbuj f/8, 1/500 s i ISO 100. Do portretu we wnętrzu wypróbuj f/2,8, 1/60 s i ISO 100. Do nocnej panoramy miasta ze statywu wypróbuj f/5,6, 1/8 s i ISO 400. Zmień jeden parametr o stopień i skompensuj to zmianą drugiego, aby zobaczyć, jak różne kombinacje dają to samo wskazanie."
+  }
+}

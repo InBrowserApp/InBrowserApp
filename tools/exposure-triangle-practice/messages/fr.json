@@ -1,0 +1,45 @@
+{
+  "scene": "Scène d’exercice",
+  "aperture": "Ouverture",
+  "shutter": "Vitesse d’obturation",
+  "iso": "ISO",
+  "preview": "Aperçu de l’exposition",
+  "meter": "Posemètre",
+  "meterStates": {
+    "under": "Sous-exposition",
+    "matched": "Conforme à la mesure",
+    "over": "Surexposition"
+  },
+  "check": "Vérifier les réglages",
+  "reset": "Réinitialiser les réglages",
+  "success": "La mesure est respectée et l’objectif de prise de vue est atteint.",
+  "adjustExposure": "Rapprochez de zéro l’indication du posemètre.",
+  "adjustTechnique": "L’exposition correspond à la mesure du posemètre. Ajustez le réglage indiqué dans l’objectif de prise de vue.",
+  "exercises": {
+    "sports": {
+      "title": "Sport en plein soleil",
+      "goal": "Figez le mouvement de l’athlète. Utilisez 1/500 s ou une vitesse plus rapide.",
+      "imageAlt": "Athlète en pleine foulée sur une piste ensoleillée"
+    },
+    "portrait": {
+      "title": "Portrait en intérieur",
+      "goal": "Gardez l’arrière-plan flou. Utilisez f/2,8 ou une ouverture plus grande.",
+      "imageAlt": "Portrait éclairé par une fenêtre avec un arrière-plan flou"
+    },
+    "night": {
+      "title": "Ville de nuit",
+      "goal": "Photographiez la ville de nuit sur trépied et restez à 400 ISO ou moins.",
+      "imageAlt": "Immeubles éclairés qui se reflètent dans l’eau à l’heure bleue"
+    }
+  },
+  "article": {
+    "startTitle": "S’exercer à l’exposition en mode manuel",
+    "startBody": "Choisissez une scène, puis réglez l’ouverture, la vitesse d’obturation et la sensibilité ISO. Lisez le posemètre en direct et vérifiez vos réglages. Pour chaque exercice, il faut s’approcher de la mesure à un tiers de stop près et remplir un objectif de prise de vue. Après avoir réussi l’exercice, essayez une autre combinaison.",
+    "meterTitle": "Comment lire le posemètre",
+    "meterBody": "Zéro signifie que vos réglages correspondent à l’exposition mesurée pour la scène d’exercice. Une indication positive donne une image plus claire, une indication négative une image plus sombre. Dans ce modèle, un stop double ou divise par deux la luminosité. La photo d’exemple donne une idée de la variation de luminosité quand vous changez les réglages.",
+    "tradeoffsTitle": "Choisir quel réglage modifier",
+    "tradeoffsBody": "Une vitesse d’obturation plus rapide aide à figer le mouvement. Une plus grande ouverture, indiquée par un nombre f plus petit, laisse passer plus de lumière et peut réduire la profondeur de champ. Augmenter la sensibilité ISO éclaircit l’image enregistrée à ouverture et vitesse égales. Pour un sujet immobile de nuit, le trépied permet d’allonger le temps de pose et de conserver une faible sensibilité ISO.",
+    "examplesTitle": "Essayer ces réglages dans chaque scène",
+    "examplesBody": "Pour le sport en plein soleil, essayez f/8, 1/500 s et 100 ISO. Pour le portrait en intérieur, essayez f/2,8, 1/60 s et 100 ISO. Pour la ville de nuit sur trépied, essayez f/5,6, 1/8 s et 400 ISO. Modifiez un réglage d’un stop et compensez avec un autre pour voir comment différentes combinaisons peuvent donner la même mesure."
+  }
+}

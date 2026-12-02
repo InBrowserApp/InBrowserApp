@@ -1028,6 +1028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "Bài tập tam giác phơi sáng",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "Trích xuất bảng từ PDF",
     slug: "extract-pdf-tables",

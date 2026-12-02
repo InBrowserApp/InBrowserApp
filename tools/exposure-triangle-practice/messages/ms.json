@@ -1,0 +1,45 @@
+{
+  "scene": "Adegan latihan",
+  "aperture": "Apertur",
+  "shutter": "Kelajuan pengatup",
+  "iso": "ISO",
+  "preview": "Pratonton pendedahan",
+  "meter": "Meter pendedahan",
+  "meterStates": {
+    "under": "Kurang pendedahan",
+    "matched": "Sepadan dengan meter",
+    "over": "Terlebih pendedahan"
+  },
+  "check": "Semak tetapan",
+  "reset": "Tetapkan semula",
+  "success": "Pendedahan sepadan dengan meter dan matlamat penggambaran tercapai.",
+  "adjustExposure": "Laras pendedahan supaya bacaan meter lebih hampir kepada sifar.",
+  "adjustTechnique": "Pendedahan sepadan dengan meter. Laraskan tetapan yang dinyatakan dalam matlamat penggambaran.",
+  "exercises": {
+    "sports": {
+      "title": "Sukan di bawah cahaya matahari",
+      "goal": "Bekukan pergerakan atlet. Gunakan kelajuan pengatup 1/500 saat atau lebih pantas.",
+      "imageAlt": "Pelari sedang melangkah di trek yang disinari cahaya matahari"
+    },
+    "portrait": {
+      "title": "Potret dalam bangunan",
+      "goal": "Pastikan latar belakang kekal sedikit kabur. Gunakan f/2.8 atau apertur yang lebih luas.",
+      "imageAlt": "Potret yang disinari cahaya dari tingkap dengan latar belakang sedikit kabur"
+    },
+    "night": {
+      "title": "Pemandangan bandar pada waktu malam",
+      "goal": "Gunakan tripod untuk merakam pemandangan bandar pada waktu malam dan kekalkan ISO pada 400 atau lebih rendah.",
+      "imageAlt": "Pantulan bangunan bandar yang bercahaya pada permukaan air ketika langit senja masih biru"
+    }
+  },
+  "article": {
+    "startTitle": "Berlatih melaras pendedahan kamera secara manual",
+    "startBody": "Pilih adegan dan laraskan apertur, kelajuan pengatup dan ISO. Lihat bacaan meter semasa, kemudian semak tetapan anda. Bagi setiap latihan, pastikan perbezaan daripada bacaan sasaran tidak melebihi satu pertiga hentian dan penuhi satu matlamat penggambaran. Selepas berjaya, cuba gabungan tetapan lain untuk adegan yang sama.",
+    "meterTitle": "Cara membaca meter pendedahan",
+    "meterBody": "Sifar bermakna tetapan anda sepadan dengan pendedahan yang diukur untuk adegan latihan itu. Bacaan positif menunjukkan hasil yang lebih cerah dan bacaan negatif menunjukkan hasil yang lebih gelap. Dalam model ini, peningkatan satu hentian menggandakan kecerahan dan pengurangan satu hentian mengurangkannya kepada separuh. Foto contoh menunjukkan anggaran perubahan kecerahan semasa anda melaraskan tetapan.",
+    "tradeoffsTitle": "Pilih tetapan pendedahan yang hendak diubah",
+    "tradeoffsBody": "Pengatup yang lebih pantas membantu membekukan pergerakan. Apertur yang lebih luas, ditunjukkan oleh nombor-f yang lebih kecil, membenarkan lebih banyak cahaya masuk dan boleh menghasilkan kedalaman medan yang lebih cetek. Menaikkan ISO menjadikan hasil rakaman lebih cerah pada apertur dan kelajuan pengatup yang sama. Untuk subjek pegun pada waktu malam, tripod membolehkan anda menggunakan pendedahan yang lebih lama dan mengekalkan ISO yang rendah.",
+    "examplesTitle": "Cuba tetapan ini untuk setiap adegan",
+    "examplesBody": "Untuk sukan di bawah cahaya matahari, cuba f/8, 1/500 saat dan ISO 100. Untuk potret dalam bangunan, cuba f/2.8, 1/60 saat dan ISO 100. Untuk pemandangan bandar pada waktu malam dengan tripod, cuba f/5.6, 1/8 saat dan ISO 400. Ubah satu tetapan sebanyak satu hentian dan imbangi perubahan itu dengan tetapan lain untuk melihat cara gabungan berbeza menghasilkan bacaan meter yang sama."
+  }
+}

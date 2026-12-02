@@ -26935,6 +26935,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-metadata-cleaner", "image-viewer"],
   },
   {
+    slug: "exposure-triangle-practice",
+    category: "image",
+    icon: "camera",
+    tags: [
+      "photography",
+      "exposure triangle",
+      "light meter",
+      "camera settings",
+      "aperture",
+      "shutter speed",
+      "iso",
+    ],
+    locales: {
+      ar: {
+        name: "تمارين مثلث التعريض",
+        description:
+          "تدرّب على ضبط تعريض الصورة يدويًا باستخدام فتحة العدسة وسرعة الغالق وISO. تابع مقياس التعريض مباشرةً وتحقّق من إعداداتك في ثلاثة تمارين تصوير.",
+      },
+      de: {
+        name: "Belichtungsdreieck üben",
+        description:
+          "Übe die manuelle Belichtung mit Blende, Belichtungszeit und ISO. Lies die Belichtungsanzeige ab und prüfe deine Einstellungen in drei Aufnahmesituationen.",
+      },
+      en: {
+        name: "Exposure Triangle Practice",
+        description:
+          "Practice manual photo exposure with aperture, shutter speed, and ISO. Read a live exposure meter and check your settings in three shooting exercises.",
+      },
+      es: {
+        name: "Práctica del triángulo de exposición",
+        description:
+          "Practica la exposición manual con la apertura, la velocidad de obturación y el ISO. Consulta el exposímetro en tiempo real y comprueba tus ajustes en tres ejercicios.",
+      },
+      fr: {
+        name: "Exercices sur le triangle d’exposition",
+        description:
+          "Entraînez-vous à exposer en mode manuel avec l’ouverture, la vitesse et les ISO. Lisez le posemètre en direct et vérifiez vos réglages dans trois exercices.",
+      },
+      he: {
+        name: "תרגול משולש החשיפה",
+        description:
+          "תרגלו חשיפה ידנית בעזרת הצמצם, מהירות התריס ו־ISO. עקבו אחר מד החשיפה בזמן אמת ובדקו את ההגדרות בשלושה תרגילי צילום.",
+      },
+      hi: {
+        name: "एक्सपोज़र त्रिकोण का अभ्यास",
+        description:
+          "अपर्चर, शटर स्पीड और ISO से फ़ोटो का एक्सपोज़र मैन्युअल रूप से सेट करने का अभ्यास करें। लाइव एक्सपोज़र मीटर पढ़ें और शूटिंग के तीन अभ्यासों में अपनी सेटिंग्स जाँचें।",
+      },
+      id: {
+        name: "Latihan Segitiga Eksposur",
+        description:
+          "Berlatih mengatur eksposur foto secara manual dengan apertur, kecepatan rana, dan ISO. Lihat perubahan pada meter eksposur dan periksa pengaturan Anda dalam tiga latihan pemotretan.",
+      },
+      it: {
+        name: "Esercizi sul triangolo dell’esposizione",
+        description:
+          "Esercitati con l’esposizione manuale usando apertura, tempo di scatto e ISO. Leggi l’esposimetro in tempo reale e verifica le impostazioni in tre esercizi.",
+      },
+      ja: {
+        name: "露出の三要素を練習",
+        description:
+          "絞り・シャッタースピード・ISO感度を調整して、マニュアル露出を練習できます。露出インジケーターを見ながら、3つの撮影シーンで設定を確認しましょう。",
+      },
+      ko: {
+        name: "노출의 3요소 연습",
+        description:
+          "조리개, 셔터 속도, ISO를 조절하며 사진의 수동 노출을 연습하세요. 실시간 노출계를 확인하고 세 가지 촬영 과제에서 설정을 점검할 수 있습니다.",
+      },
+      ms: {
+        name: "Latihan Segi Tiga Pendedahan",
+        description:
+          "Berlatih melaras pendedahan foto secara manual dengan apertur, kelajuan pengatup dan ISO. Lihat perubahan bacaan meter pendedahan dan semak tetapan anda dalam tiga latihan penggambaran.",
+      },
+      nl: {
+        name: "Belichtingsdriehoek oefenen",
+        description:
+          "Oefen handmatig belichten met diafragma, sluitertijd en ISO. Lees de lichtmeter af en controleer je instellingen in drie fotografieoefeningen.",
+      },
+      no: {
+        name: "Øv på eksponeringstrekanten",
+        description:
+          "Øv på manuell eksponering med blender, lukkertid og ISO. Les av lysmåleren fortløpende og sjekk innstillingene i tre fotoøvelser.",
+      },
+      pl: {
+        name: "Ćwiczenia z trójkąta ekspozycji",
+        description:
+          "Ćwicz ręczne ustawianie ekspozycji za pomocą przysłony, czasu migawki i ISO. Odczytuj wskazania światłomierza i sprawdź ustawienia w trzech ćwiczeniach.",
+      },
+      pt: {
+        name: "Exercícios do triângulo de exposição",
+        description:
+          "Pratique a exposição manual com abertura, velocidade do obturador e ISO. Acompanhe o fotômetro em tempo real e confira os ajustes em três exercícios.",
+      },
+      ru: {
+        name: "Тренажёр треугольника экспозиции",
+        description:
+          "Тренируйтесь настраивать экспозицию вручную с помощью диафрагмы, выдержки и ISO. Следите за экспонометром и проверяйте настройки в трёх упражнениях.",
+      },
+      sv: {
+        name: "Öva på exponeringstriangeln",
+        description:
+          "Öva på manuell exponering med bländare, slutartid och ISO. Läs av exponeringsmätaren i realtid och kontrollera dina inställningar i tre fotoövningar.",
+      },
+      th: {
+        name: "แบบฝึกสามเหลี่ยมการรับแสง",
+        description:
+          "ฝึกตั้งค่าการรับแสงด้วยตนเองผ่านรูรับแสง ความเร็วชัตเตอร์ และ ISO อ่านมาตรวัดแสงที่เปลี่ยนตามการตั้งค่า และตรวจคำตอบในแบบฝึกถ่ายภาพสามฉาก",
+      },
+      tr: {
+        name: "Pozlama Üçgeni Alıştırmaları",
+        description:
+          "Diyafram, enstantane ve ISO ile manuel pozlama pratiği yapın. Pozometrenin anlık değerini okuyun ve üç çekim alıştırmasında ayarlarınızı sınayın.",
+      },
+      vi: {
+        name: "Bài tập tam giác phơi sáng",
+        description:
+          "Luyện chỉnh phơi sáng thủ công bằng khẩu độ, tốc độ màn trập và ISO. Đọc thang đo sáng cập nhật tức thì và kiểm tra cài đặt qua ba bài tập chụp ảnh.",
+      },
+      "zh-CN": {
+        name: "曝光三要素练习",
+        description:
+          "动手调节光圈、快门速度和 ISO，练习手动曝光。查看实时曝光指示，并在三种拍摄场景中检验设置。",
+      },
+      "zh-TW": {
+        name: "曝光金三角練習",
+        description:
+          "調整光圈、快門速度與 ISO，練習手動曝光。查看即時曝光指示，並在三種拍攝情境中檢查設定。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+  },
+  {
     slug: "extract-pdf-tables",
     category: "pdf",
     secondaryCategories: ["spreadsheet"],
@@ -117021,6 +117153,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-metadata"],
     relatedTools: ["image-metadata-cleaner", "image-viewer"],
+  },
+  "exposure-triangle-practice": {
+    slug: "exposure-triangle-practice",
+    category: "image",
+    icon: "camera",
+    tags: [
+      "photography",
+      "exposure triangle",
+      "light meter",
+      "camera settings",
+      "aperture",
+      "shutter speed",
+      "iso",
+    ],
+    locales: {
+      ar: {
+        name: "تمارين مثلث التعريض",
+        description:
+          "تدرّب على ضبط تعريض الصورة يدويًا باستخدام فتحة العدسة وسرعة الغالق وISO. تابع مقياس التعريض مباشرةً وتحقّق من إعداداتك في ثلاثة تمارين تصوير.",
+      },
+      de: {
+        name: "Belichtungsdreieck üben",
+        description:
+          "Übe die manuelle Belichtung mit Blende, Belichtungszeit und ISO. Lies die Belichtungsanzeige ab und prüfe deine Einstellungen in drei Aufnahmesituationen.",
+      },
+      en: {
+        name: "Exposure Triangle Practice",
+        description:
+          "Practice manual photo exposure with aperture, shutter speed, and ISO. Read a live exposure meter and check your settings in three shooting exercises.",
+      },
+      es: {
+        name: "Práctica del triángulo de exposición",
+        description:
+          "Practica la exposición manual con la apertura, la velocidad de obturación y el ISO. Consulta el exposímetro en tiempo real y comprueba tus ajustes en tres ejercicios.",
+      },
+      fr: {
+        name: "Exercices sur le triangle d’exposition",
+        description:
+          "Entraînez-vous à exposer en mode manuel avec l’ouverture, la vitesse et les ISO. Lisez le posemètre en direct et vérifiez vos réglages dans trois exercices.",
+      },
+      he: {
+        name: "תרגול משולש החשיפה",
+        description:
+          "תרגלו חשיפה ידנית בעזרת הצמצם, מהירות התריס ו־ISO. עקבו אחר מד החשיפה בזמן אמת ובדקו את ההגדרות בשלושה תרגילי צילום.",
+      },
+      hi: {
+        name: "एक्सपोज़र त्रिकोण का अभ्यास",
+        description:
+          "अपर्चर, शटर स्पीड और ISO से फ़ोटो का एक्सपोज़र मैन्युअल रूप से सेट करने का अभ्यास करें। लाइव एक्सपोज़र मीटर पढ़ें और शूटिंग के तीन अभ्यासों में अपनी सेटिंग्स जाँचें।",
+      },
+      id: {
+        name: "Latihan Segitiga Eksposur",
+        description:
+          "Berlatih mengatur eksposur foto secara manual dengan apertur, kecepatan rana, dan ISO. Lihat perubahan pada meter eksposur dan periksa pengaturan Anda dalam tiga latihan pemotretan.",
+      },
+      it: {
+        name: "Esercizi sul triangolo dell’esposizione",
+        description:
+          "Esercitati con l’esposizione manuale usando apertura, tempo di scatto e ISO. Leggi l’esposimetro in tempo reale e verifica le impostazioni in tre esercizi.",
+      },
+      ja: {
+        name: "露出の三要素を練習",
+        description:
+          "絞り・シャッタースピード・ISO感度を調整して、マニュアル露出を練習できます。露出インジケーターを見ながら、3つの撮影シーンで設定を確認しましょう。",
+      },
+      ko: {
+        name: "노출의 3요소 연습",
+        description:
+          "조리개, 셔터 속도, ISO를 조절하며 사진의 수동 노출을 연습하세요. 실시간 노출계를 확인하고 세 가지 촬영 과제에서 설정을 점검할 수 있습니다.",
+      },
+      ms: {
+        name: "Latihan Segi Tiga Pendedahan",
+        description:
+          "Berlatih melaras pendedahan foto secara manual dengan apertur, kelajuan pengatup dan ISO. Lihat perubahan bacaan meter pendedahan dan semak tetapan anda dalam tiga latihan penggambaran.",
+      },
+      nl: {
+        name: "Belichtingsdriehoek oefenen",
+        description:
+          "Oefen handmatig belichten met diafragma, sluitertijd en ISO. Lees de lichtmeter af en controleer je instellingen in drie fotografieoefeningen.",
+      },
+      no: {
+        name: "Øv på eksponeringstrekanten",
+        description:
+          "Øv på manuell eksponering med blender, lukkertid og ISO. Les av lysmåleren fortløpende og sjekk innstillingene i tre fotoøvelser.",
+      },
+      pl: {
+        name: "Ćwiczenia z trójkąta ekspozycji",
+        description:
+          "Ćwicz ręczne ustawianie ekspozycji za pomocą przysłony, czasu migawki i ISO. Odczytuj wskazania światłomierza i sprawdź ustawienia w trzech ćwiczeniach.",
+      },
+      pt: {
+        name: "Exercícios do triângulo de exposição",
+        description:
+          "Pratique a exposição manual com abertura, velocidade do obturador e ISO. Acompanhe o fotômetro em tempo real e confira os ajustes em três exercícios.",
+      },
+      ru: {
+        name: "Тренажёр треугольника экспозиции",
+        description:
+          "Тренируйтесь настраивать экспозицию вручную с помощью диафрагмы, выдержки и ISO. Следите за экспонометром и проверяйте настройки в трёх упражнениях.",
+      },
+      sv: {
+        name: "Öva på exponeringstriangeln",
+        description:
+          "Öva på manuell exponering med bländare, slutartid och ISO. Läs av exponeringsmätaren i realtid och kontrollera dina inställningar i tre fotoövningar.",
+      },
+      th: {
+        name: "แบบฝึกสามเหลี่ยมการรับแสง",
+        description:
+          "ฝึกตั้งค่าการรับแสงด้วยตนเองผ่านรูรับแสง ความเร็วชัตเตอร์ และ ISO อ่านมาตรวัดแสงที่เปลี่ยนตามการตั้งค่า และตรวจคำตอบในแบบฝึกถ่ายภาพสามฉาก",
+      },
+      tr: {
+        name: "Pozlama Üçgeni Alıştırmaları",
+        description:
+          "Diyafram, enstantane ve ISO ile manuel pozlama pratiği yapın. Pozometrenin anlık değerini okuyun ve üç çekim alıştırmasında ayarlarınızı sınayın.",
+      },
+      vi: {
+        name: "Bài tập tam giác phơi sáng",
+        description:
+          "Luyện chỉnh phơi sáng thủ công bằng khẩu độ, tốc độ màn trập và ISO. Đọc thang đo sáng cập nhật tức thì và kiểm tra cài đặt qua ba bài tập chụp ảnh.",
+      },
+      "zh-CN": {
+        name: "曝光三要素练习",
+        description:
+          "动手调节光圈、快门速度和 ISO，练习手动曝光。查看实时曝光指示，并在三种拍摄场景中检验设置。",
+      },
+      "zh-TW": {
+        name: "曝光金三角練習",
+        description:
+          "調整光圈、快門速度與 ISO，練習手動曝光。查看即時曝光指示，並在三種拍攝情境中檢查設定。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
   },
   "extract-pdf-tables": {
     slug: "extract-pdf-tables",

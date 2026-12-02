@@ -1028,6 +1028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "Exercices sur le triangle d’exposition",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "Extraire les tableaux d’un PDF",
     slug: "extract-pdf-tables",

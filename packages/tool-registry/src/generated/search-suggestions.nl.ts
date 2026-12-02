@@ -1028,6 +1028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "image",
+    name: "Belichtingsdriehoek oefenen",
+    slug: "exposure-triangle-practice",
+  },
+  {
     category: "pdf",
     name: "Tabellen uit PDF halen",
     slug: "extract-pdf-tables",
