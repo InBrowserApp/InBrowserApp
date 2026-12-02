@@ -2633,6 +2633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "pdf",
+    name: "Signer PDF",
+    slug: "sign-pdf",
+  },
+  {
     category: "misc",
     name: "Kalkulator for gjeldende siffer",
     slug: "significant-figures-calculator",

@@ -2633,6 +2633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "pdf",
+    name: "Assinar PDF",
+    slug: "sign-pdf",
+  },
+  {
     category: "misc",
     name: "Calculadora de algarismos significativos",
     slug: "significant-figures-calculator",

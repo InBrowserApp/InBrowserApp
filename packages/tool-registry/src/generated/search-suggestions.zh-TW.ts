@@ -2633,6 +2633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "pdf",
+    name: "簽署 PDF",
+    slug: "sign-pdf",
+  },
+  {
     category: "misc",
     name: "有效數字計算機",
     slug: "significant-figures-calculator",

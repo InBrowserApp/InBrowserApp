@@ -2633,6 +2633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "pdf",
+    name: "Tandatangani PDF",
+    slug: "sign-pdf",
+  },
+  {
     category: "misc",
     name: "Kalkulator Angka Bererti",
     slug: "significant-figures-calculator",

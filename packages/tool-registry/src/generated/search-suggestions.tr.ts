@@ -2633,6 +2633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "pdf",
+    name: "PDF İmzala",
+    slug: "sign-pdf",
+  },
+  {
     category: "misc",
     name: "Anlamlı Basamak Hesaplayıcı",
     slug: "significant-figures-calculator",
