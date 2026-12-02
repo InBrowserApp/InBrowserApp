@@ -1,0 +1,4 @@
+{
+  "name": "Ta bort metadata från video",
+  "description": "Ta bort platsdata, kamerainformation, datum och annan metadata från MP4- och MOV-videor. Kopiera det ursprungliga bild- och ljudinnehållet utan omkodning."
+}

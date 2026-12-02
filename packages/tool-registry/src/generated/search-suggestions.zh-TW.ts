@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "影片元資料清理器",
+    slug: "video-metadata-cleaner",
+  },
+  {
+    category: "video",
     name: "影片局部馬賽克",
     slug: "video-pixelation",
   },
