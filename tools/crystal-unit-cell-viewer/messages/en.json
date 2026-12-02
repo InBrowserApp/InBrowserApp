@@ -1,0 +1,40 @@
+{
+  "structure": "Crystal structure",
+  "structures": {
+    "simple": "Simple cubic (SC)",
+    "body": "Body-centered cubic (BCC)",
+    "face": "Face-centered cubic (FCC)",
+    "diamond": "Diamond cubic",
+    "salt": "Sodium chloride (rock salt)"
+  },
+  "singleCell": "One cell",
+  "repeatCells": "Repeat 2 × 2 × 2",
+  "cellEdges": "Cell edges",
+  "neighbors": "Nearest-neighbor lines",
+  "rotateLeft": "Rotate left",
+  "rotateRight": "Rotate right",
+  "rotateUp": "Tilt up",
+  "rotateDown": "Tilt down",
+  "zoom": "Zoom",
+  "reset": "Reset view",
+  "viewport": "Rotatable model of the crystal unit cell",
+  "hint": "Drag the model to rotate it or use the arrow buttons.",
+  "count": "Particles per cell",
+  "coordination": "Coordination number",
+  "sites": {
+    "corner": "Corner site",
+    "face": "Face center",
+    "inner": "Interior site",
+    "sodium": "Sodium ion",
+    "chloride": "Chloride ion"
+  },
+  "article": {
+    "rotateTitle": "Explore cubic crystal structures in 3D",
+    "rotateBody": "Choose a structure and drag the model or use the arrow buttons to inspect it. Turn on nearest-neighbor lines to see which sites sit closest together within the displayed block. The spheres show where particles are centered and use illustrative sizes.",
+    "sharingTitle": "Count how atoms are shared between unit cells",
+    "sharingBody": "A corner atom contributes one eighth to a cubic cell, an edge atom one quarter, a face-centered atom one half, and an interior atom one. This gives one atom per simple cubic cell, two per body-centered cubic cell, and four per face-centered cubic cell. Select Repeat 2 × 2 × 2 to see adjacent cells share the same sites.",
+    "examplesTitle": "Compare diamond and sodium chloride",
+    "examplesBody": "Diamond has eight carbon atoms per conventional cubic cell. Each carbon has four nearest neighbors in a tetrahedral arrangement. Sodium chloride has four sodium ions and four chloride ions per conventional cubic cell. Each ion has six nearest neighbors of the opposite charge, with some neighbors in adjacent cells.",
+    "sources": "References"
+  }
+}

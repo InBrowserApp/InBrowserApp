@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "misc",
+    name: "3D-visare för kubiska enhetsceller",
+    slug: "crystal-unit-cell-viewer",
+  },
+  {
     category: "network",
     name: "CSR-generator",
     slug: "csr-generator",

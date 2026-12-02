@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "misc",
+    name: "מציג תאי יחידה של גבישים קוביים",
+    slug: "crystal-unit-cell-viewer",
+  },
+  {
     category: "network",
     name: "מחולל CSR",
     slug: "csr-generator",

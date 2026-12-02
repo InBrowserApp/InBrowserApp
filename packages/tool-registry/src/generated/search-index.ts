@@ -17533,6 +17533,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "crystal-unit-cell-viewer",
+    category: "misc",
+    icon: "box",
+    tags: [
+      "crystal structure",
+      "unit cell",
+      "crystal lattice",
+      "cubic lattice",
+      "BCC FCC",
+      "diamond cubic",
+      "sodium chloride",
+      "coordination number",
+    ],
+    locales: {
+      ar: {
+        name: "عارض خلية الوحدة للبلورات المكعّبة",
+        description:
+          "دوّر نماذج البنى البلورية ثلاثية الأبعاد للمكعّب البسيط والمكعّب المتمركز الجسم (BCC) والمكعّب المتمركز الوجوه (FCC) والألماس وكلوريد الصوديوم. كرّر خلية الوحدة لترى المواقع المشتركة وتفحص أقرب الجيران.",
+      },
+      de: {
+        name: "3D-Betrachter für kubische Elementarzellen",
+        description:
+          "Drehe kubisch primitive, raumzentrierte und flächenzentrierte Gitter sowie Diamant- und Natriumchloridstrukturen in 3D. Wiederhole die Elementarzelle, um gemeinsame Gitterplätze und nächste Nachbarn zu sehen.",
+      },
+      en: {
+        name: "Cubic Crystal Unit Cell Viewer",
+        description:
+          "Rotate simple cubic, BCC, FCC, diamond, and sodium chloride models in 3D. Repeat the unit cell to see shared sites and inspect nearest neighbors.",
+      },
+      es: {
+        name: "Visor de celdas unitarias cúbicas",
+        description:
+          "Gira en 3D estructuras cúbicas simples, BCC, FCC, de diamante y de cloruro de sodio. Repite la celda unitaria para ver las posiciones compartidas y los vecinos más próximos.",
+      },
+      fr: {
+        name: "Visionneuse 3D de mailles cristallines cubiques",
+        description:
+          "Faites tourner en 3D les mailles cubiques simple, centrée et à faces centrées, ainsi que celles du diamant et du chlorure de sodium. Répétez la maille pour voir les sites partagés et repérer les premiers voisins.",
+      },
+      he: {
+        name: "מציג תאי יחידה של גבישים קוביים",
+        description:
+          "סובבו בתלת־ממד מודלים של תא קובי פשוט, תא ממורכז גוף (BCC), תא ממורכז פאות (FCC), יהלום ונתרן כלורי. שכפלו את תא היחידה כדי לראות אילו אתרים משותפים לתאים סמוכים ולבחון את השכנים הקרובים ביותר.",
+      },
+      hi: {
+        name: "घनीय क्रिस्टल की एकक कोष्ठिका का व्यूअर",
+        description:
+          "सरल घनीय, BCC, FCC, हीरे और सोडियम क्लोराइड के मॉडल 3D में घुमाएँ। एकक कोष्ठिका दोहराकर साझा स्थानों और निकटतम पड़ोसियों को देखें।",
+      },
+      id: {
+        name: "Penampil Sel Satuan Kristal Kubik",
+        description:
+          "Putar model 3D kubik sederhana, BCC, FCC, intan, dan natrium klorida. Ulangi sel satuan untuk melihat posisi partikel pada batas antarsel dan memeriksa tetangga terdekat.",
+      },
+      it: {
+        name: "Visualizzatore di celle elementari cubiche",
+        description:
+          "Ruota in 3D i modelli cubici semplici, BCC, FCC, del diamante e del cloruro di sodio. Ripeti la cella elementare per vedere i siti condivisi e individuare i primi vicini.",
+      },
+      ja: {
+        name: "立方晶の単位格子ビューアー",
+        description:
+          "単純立方格子・体心立方格子・面心立方格子、ダイヤモンド構造、塩化ナトリウムの結晶を3Dで回転できます。単位格子を並べて共有位置や最近接粒子を確認できます。",
+      },
+      ko: {
+        name: "입방 결정 단위 격자 뷰어",
+        description:
+          "단순 입방, 체심 입방(BCC), 면심 입방(FCC), 다이아몬드, 염화 나트륨 구조를 3D로 회전해 보세요. 단위 격자를 반복해 이웃 격자와 공유하는 위치를 보고, 가장 가까운 이웃 입자를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Sel Unit Hablur Kiub",
+        description:
+          "Putar model kiub ringkas, BCC, FCC, berlian dan natrium klorida dalam 3D. Ulang sel unit untuk melihat tapak yang dikongsi dan periksa jiran terdekat.",
+      },
+      nl: {
+        name: "Kubische eenheidscellen bekijken",
+        description:
+          "Draai 3D-modellen van eenvoudig kubische, ruimtelijk gecentreerde en vlakgecentreerde roosters, diamant en natriumchloride. Herhaal de eenheidscel om gedeelde posities en naaste buren te zien.",
+      },
+      no: {
+        name: "3D-viser for kubiske enhetsceller",
+        description:
+          "Roter 3D-modeller av enkle kubiske, romsentrerte og flatesentrerte enhetsceller samt diamant og natriumklorid. Gjenta enhetscellen for å se hvordan cellene deler posisjoner, og undersøk de nærmeste naboene.",
+      },
+      pl: {
+        name: "Przeglądarka komórek elementarnych kryształów regularnych",
+        description:
+          "Obracaj modele 3D komórek regularnych prostych, BCC i FCC oraz struktur diamentu i chlorku sodu. Powiel komórkę elementarną, aby zobaczyć wspólne położenia i najbliższych sąsiadów.",
+      },
+      pt: {
+        name: "Visualizador de células unitárias cúbicas",
+        description:
+          "Gire modelos 3D de células cúbicas simples, de corpo centrado e de faces centradas, além de diamante e cloreto de sódio. Repita a célula unitária para ver os sítios compartilhados e os vizinhos mais próximos.",
+      },
+      ru: {
+        name: "Кубические элементарные ячейки в 3D",
+        description:
+          "Вращайте трёхмерные модели простой, объёмно-центрированной и гранецентрированной кубических решёток, а также структур алмаза и хлорида натрия. Повторяйте элементарную ячейку, чтобы увидеть общие узлы и ближайших соседей.",
+      },
+      sv: {
+        name: "3D-visare för kubiska enhetsceller",
+        description:
+          "Rotera modeller av enkelkubiska, rymdcentrerade (BCC) och ytcentrerade (FCC) kristaller samt diamant och natriumklorid i 3D. Upprepa enhetscellen för att se delade positioner och undersök de närmaste grannarna.",
+      },
+      th: {
+        name: "โปรแกรมดูเซลล์หน่วยผลึกลูกบาศก์",
+        description:
+          "หมุนแบบจำลอง 3 มิติของผลึกลูกบาศก์อย่างง่าย BCC, FCC, เพชร และโซเดียมคลอไรด์ ต่อเซลล์หน่วยซ้ำเพื่อดูตำแหน่งที่ใช้ร่วมกันและอนุภาคข้างเคียงที่ใกล้ที่สุด",
+      },
+      tr: {
+        name: "Kübik Kristal Birim Hücre Görüntüleyici",
+        description:
+          "Basit kübik, hacim merkezli kübik (BCC), yüzey merkezli kübik (FCC), elmas ve sodyum klorür yapılarını 3B olarak döndürün. Birim hücreyi çoğaltarak paylaşılan konumları ve en yakın komşuları inceleyin.",
+      },
+      vi: {
+        name: "Trình xem ô mạng tinh thể lập phương",
+        description:
+          "Xoay mô hình 3D của mạng lập phương đơn giản, lập phương tâm khối (BCC), lập phương tâm mặt (FCC), kim cương và natri clorua. Lặp ô mạng cơ sở để xem các vị trí dùng chung và các hạt gần nhất.",
+      },
+      "zh-CN": {
+        name: "立方晶胞查看器",
+        description:
+          "在三维空间中旋转简单立方、体心立方、面心立方、金刚石和氯化钠结构模型。重复显示晶胞，观察共享的位置和最近邻。",
+      },
+      "zh-TW": {
+        name: "立方晶胞檢視器",
+        description:
+          "旋轉簡單立方、體心立方（BCC）、面心立方（FCC）、鑽石和氯化鈉的 3D 晶體模型。重複排列晶胞，觀察相鄰晶胞共用的粒子位置與最近鄰關係。",
+      },
+    },
+  },
+  {
     slug: "csr-generator",
     category: "network",
     icon: "lock",

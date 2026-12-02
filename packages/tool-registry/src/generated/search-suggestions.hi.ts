@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "misc",
+    name: "घनीय क्रिस्टल की एकक कोष्ठिका का व्यूअर",
+    slug: "crystal-unit-cell-viewer",
+  },
+  {
     category: "network",
     name: "CSR जनरेटर",
     slug: "csr-generator",

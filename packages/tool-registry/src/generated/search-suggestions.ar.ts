@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "misc",
+    name: "عارض خلية الوحدة للبلورات المكعّبة",
+    slug: "crystal-unit-cell-viewer",
+  },
+  {
     category: "network",
     name: "مولّد CSR",
     slug: "csr-generator",

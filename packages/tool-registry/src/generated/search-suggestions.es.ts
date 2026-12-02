@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "misc",
+    name: "Visor de celdas unitarias cúbicas",
+    slug: "crystal-unit-cell-viewer",
+  },
+  {
     category: "network",
     name: "Generador de CSR",
     slug: "csr-generator",

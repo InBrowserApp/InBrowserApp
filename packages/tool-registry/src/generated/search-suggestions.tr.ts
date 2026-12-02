@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "misc",
+    name: "Kübik Kristal Birim Hücre Görüntüleyici",
+    slug: "crystal-unit-cell-viewer",
+  },
+  {
     category: "network",
     name: "CSR Oluşturucu",
     slug: "csr-generator",

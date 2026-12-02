@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
+    category: "misc",
+    name: "Penampil Sel Satuan Kristal Kubik",
+    slug: "crystal-unit-cell-viewer",
+  },
+  {
     category: "network",
     name: "Generator CSR",
     slug: "csr-generator",

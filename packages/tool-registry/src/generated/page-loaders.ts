@@ -181,6 +181,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "crop-pdf": () => import("@tool/crop-pdf/page"),
   "cross-stitch-pattern-maker": () =>
     import("@tool/cross-stitch-pattern-maker/page"),
+  "crystal-unit-cell-viewer": () =>
+    import("@tool/crystal-unit-cell-viewer/page"),
   "csr-generator": () => import("@tool/csr-generator/page"),
   "css-box-shadow-generator": () =>
     import("@tool/css-box-shadow-generator/page"),

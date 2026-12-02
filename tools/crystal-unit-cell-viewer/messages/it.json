@@ -1,0 +1,40 @@
+{
+  "structure": "Struttura cristallina",
+  "structures": {
+    "simple": "Cubica semplice (SC)",
+    "body": "Cubica a corpo centrato (BCC)",
+    "face": "Cubica a facce centrate (FCC)",
+    "diamond": "Diamante cubico",
+    "salt": "Cloruro di sodio (salgemma)"
+  },
+  "singleCell": "Cella singola",
+  "repeatCells": "Ripeti 2 × 2 × 2",
+  "cellEdges": "Spigoli della cella",
+  "neighbors": "Linee tra primi vicini",
+  "rotateLeft": "Ruota a sinistra",
+  "rotateRight": "Ruota a destra",
+  "rotateUp": "Inclina verso l’alto",
+  "rotateDown": "Inclina verso il basso",
+  "zoom": "Zoom",
+  "reset": "Ripristina la vista",
+  "viewport": "Modello ruotabile della cella elementare",
+  "hint": "Trascina il modello per ruotarlo o usa i pulsanti con le frecce.",
+  "count": "Particelle per cella",
+  "coordination": "Numero di coordinazione",
+  "sites": {
+    "corner": "Sito al vertice",
+    "face": "Centro della faccia",
+    "inner": "Sito interno",
+    "sodium": "Ione sodio",
+    "chloride": "Ione cloruro"
+  },
+  "article": {
+    "rotateTitle": "Esplorare le strutture cristalline cubiche in 3D",
+    "rotateBody": "Scegli una struttura, poi trascina il modello o usa i pulsanti con le frecce per osservarlo. Attiva Linee tra primi vicini per vedere quali siti sono più vicini tra loro nel blocco visualizzato. Il centro di ogni sfera indica la posizione di una particella. Le dimensioni delle sfere sono indicative.",
+    "sharingTitle": "Contare gli atomi condivisi tra celle elementari",
+    "sharingBody": "Un atomo su un vertice contribuisce per un ottavo a una cella cubica. Un atomo su uno spigolo contribuisce per un quarto, uno al centro di una faccia per metà e uno all’interno per intero. Si ottiene così un atomo per cella cubica semplice, due per cella cubica a corpo centrato e quattro per cella cubica a facce centrate. Seleziona Ripeti 2 × 2 × 2 per vedere i siti condivisi dalle celle adiacenti.",
+    "examplesTitle": "Confrontare il diamante e il cloruro di sodio",
+    "examplesBody": "Il diamante ha otto atomi di carbonio per cella cubica convenzionale. Ogni atomo di carbonio ha quattro primi vicini disposti a tetraedro. Il cloruro di sodio ha quattro ioni sodio e quattro ioni cloruro per cella cubica convenzionale. Ogni ione ha sei primi vicini di carica opposta, alcuni dei quali si trovano in celle adiacenti.",
+    "sources": "Riferimenti"
+  }
+}

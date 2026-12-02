@@ -143,6 +143,7 @@
     "@tool/cron-expression-parser": "workspace:*",
     "@tool/crop-pdf": "workspace:*",
     "@tool/cross-stitch-pattern-maker": "workspace:*",
+    "@tool/crystal-unit-cell-viewer": "workspace:*",
     "@tool/csr-generator": "workspace:*",
     "@tool/css-box-shadow-generator": "workspace:*",
     "@tool/css-clamp-calculator": "workspace:*",

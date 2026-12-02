@@ -1,0 +1,4 @@
+{
+  "name": "Visor de celdas unitarias cúbicas",
+  "description": "Gira en 3D estructuras cúbicas simples, BCC, FCC, de diamante y de cloruro de sodio. Repite la celda unitaria para ver las posiciones compartidas y los vecinos más próximos."
+}

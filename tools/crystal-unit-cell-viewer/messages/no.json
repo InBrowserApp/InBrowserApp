@@ -1,0 +1,40 @@
+{
+  "structure": "Krystallstruktur",
+  "structures": {
+    "simple": "Enkel kubisk (SC)",
+    "body": "Romsentrert kubisk (BCC)",
+    "face": "Flatesentrert kubisk (FCC)",
+    "diamond": "Kubisk diamantstruktur",
+    "salt": "Natriumklorid (steinsalt)"
+  },
+  "singleCell": "Én celle",
+  "repeatCells": "Gjenta 2 × 2 × 2",
+  "cellEdges": "Cellekanter",
+  "neighbors": "Linjer mellom nærmeste naboer",
+  "rotateLeft": "Roter mot venstre",
+  "rotateRight": "Roter mot høyre",
+  "rotateUp": "Vipp opp",
+  "rotateDown": "Vipp ned",
+  "zoom": "Zoom",
+  "reset": "Tilbakestill visningen",
+  "viewport": "Roterbar modell av enhetscellen",
+  "hint": "Dra modellen for å rotere den, eller bruk pilknappene.",
+  "count": "Partikler per enhetscelle",
+  "coordination": "Koordinasjonstall",
+  "sites": {
+    "corner": "Hjørneposisjon",
+    "face": "Midt på en flate",
+    "inner": "Inne i cellen",
+    "sodium": "Natriumion",
+    "chloride": "Kloridion"
+  },
+  "article": {
+    "rotateTitle": "Utforsk kubiske krystallstrukturer i 3D",
+    "rotateBody": "Velg en struktur og dra modellen, eller bruk pilknappene for å se den fra ulike vinkler. Slå på linjene mellom nærmeste naboer for å se hvilke posisjoner i blokken som ligger nærmest hverandre. Kulenes sentrum viser hvor partiklene er plassert. Størrelsene er illustrative.",
+    "sharingTitle": "Se hvordan enhetsceller deler atomer",
+    "sharingBody": "I en kubisk enhetscelle teller et atom i et hjørne som en åttedel, et atom på en kant som en firedel, et atom midt på en flate som et halvt atom og et atom inne i cellen som ett helt atom. Summen blir ett atom i en enkel kubisk celle, to i en romsentrert kubisk celle og fire i en flatesentrert kubisk celle. Velg Gjenta 2 × 2 × 2 for å se hvordan naboceller deler posisjoner.",
+    "examplesTitle": "Sammenlign diamant og natriumklorid",
+    "examplesBody": "Diamant har åtte karbonatomer per konvensjonell kubisk enhetscelle. Hvert karbonatom har fire nærmeste naboer i et tetraeder. Natriumklorid har fire natriumioner og fire kloridioner per konvensjonell kubisk enhetscelle. Hvert ion har seks nærmeste naboer med motsatt ladning, og noen av dem ligger i naboceller.",
+    "sources": "Kilder"
+  }
+}

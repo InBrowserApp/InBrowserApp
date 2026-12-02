@@ -1,0 +1,40 @@
+{
+  "structure": "Struktur kristal",
+  "structures": {
+    "simple": "Kubik sederhana (SC)",
+    "body": "Kubik berpusat badan (BCC)",
+    "face": "Kubik berpusat muka (FCC)",
+    "diamond": "Kubik intan",
+    "salt": "Natrium klorida (garam batu)"
+  },
+  "singleCell": "Satu sel",
+  "repeatCells": "Ulangi 2 × 2 × 2",
+  "cellEdges": "Rusuk sel",
+  "neighbors": "Garis ke tetangga terdekat",
+  "rotateLeft": "Putar ke kiri",
+  "rotateRight": "Putar ke kanan",
+  "rotateUp": "Miringkan ke atas",
+  "rotateDown": "Miringkan ke bawah",
+  "zoom": "Perbesaran",
+  "reset": "Pulihkan tampilan",
+  "viewport": "Model sel satuan kristal yang dapat diputar",
+  "hint": "Seret model untuk memutarnya atau gunakan tombol panah.",
+  "count": "Partikel per sel",
+  "coordination": "Bilangan koordinasi",
+  "sites": {
+    "corner": "Posisi sudut",
+    "face": "Pusat muka",
+    "inner": "Posisi di dalam sel",
+    "sodium": "Ion natrium",
+    "chloride": "Ion klorida"
+  },
+  "article": {
+    "rotateTitle": "Jelajahi struktur kristal kubik dalam 3D",
+    "rotateBody": "Pilih struktur, lalu seret model atau gunakan tombol panah untuk melihatnya dari berbagai arah. Aktifkan Garis ke tetangga terdekat untuk melihat posisi partikel yang paling berdekatan dalam blok yang ditampilkan. Bola menunjukkan letak pusat partikel dan ukurannya digunakan sebagai ilustrasi.",
+    "sharingTitle": "Hitung sumbangan atom pada batas antarsel satuan",
+    "sharingBody": "Dalam hitungan per sel kubik, atom pada sudut menyumbang seperdelapan atom, atom pada rusuk seperempat, atom pada pusat muka setengah, dan atom di dalam sel satu atom penuh. Hasilnya adalah satu atom per sel kubik sederhana, dua atom per sel kubik berpusat badan, dan empat atom per sel kubik berpusat muka. Pilih Ulangi 2 × 2 × 2 untuk melihat bagaimana sel yang bersebelahan berbagi posisi partikel.",
+    "examplesTitle": "Bandingkan intan dan natrium klorida",
+    "examplesBody": "Intan memiliki delapan atom karbon per sel satuan kubik konvensional. Setiap atom karbon memiliki empat tetangga terdekat yang tersusun secara tetrahedral. Natrium klorida memiliki empat ion natrium dan empat ion klorida per sel satuan kubik konvensional. Setiap ion memiliki enam tetangga terdekat dengan muatan berlawanan. Sebagian tetangganya berada di sel yang berdampingan.",
+    "sources": "Referensi"
+  }
+}
