@@ -7,18 +7,82 @@ import {
   PDFDict,
   PDFDocument,
   PDFName,
+  PDFStream,
   PDFString,
 } from "pdf-lib"
 import { describe, expect, test, vi } from "vitest"
 import { AnnotationType } from "pdfjs-dist"
 import type { PDFDocumentProxy } from "pdfjs-dist"
-import { flattenForm } from "./flatten-form"
+import { ensureEditableAppearances, flattenForm } from "./flatten-form"
 
 vi.mock("pdfjs-dist", async () => import("pdfjs-dist/legacy/build/pdf.mjs"))
 
 const acroForm = PDFName.of("AcroForm")
 const sample = join(dirname(fileURLToPath(import.meta.url)), "sample-form.pdf")
 const live = () => new AbortController().signal
+
+test("supplies the missing Unicode appearance while keeping the field editable", async () => {
+  const original = await readFile(sample)
+  const pdf = await PDFDocument.load(original)
+  const first = pdf.getPage(0)
+  const field = pdf.getForm().getTextField("Full name")
+  const widget = field.acroField.getWidgets()[0]!
+  const ref = first.node
+    .Annots()!
+    .asArray()
+    .find((entry) => pdf.context.lookup(entry) === widget.dict)!
+  const id = String(ref).split(" ")[0] + "R"
+  field.setText("北京")
+  widget.dict.delete(PDFName.of("AP"))
+  const needAppearances = PDFName.of("NeedAppearances")
+  pdf.catalog.lookup(acroForm, PDFDict).set(needAppearances, PDFBool.True)
+  const bytes = await pdf.save({ updateFieldAppearances: false })
+  const getContext = vi.spyOn(HTMLCanvasElement.prototype, "getContext")
+  getContext.mockReturnValue({} as CanvasRenderingContext2D)
+  const toBlob = vi.spyOn(HTMLCanvasElement.prototype, "toBlob")
+  toBlob.mockImplementation((callback) => {
+    const png = Uint8Array.from(
+      atob(
+        "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGNgYGBoAAAAhQCBmpSThwAAAABJRU5ErkJggg=="
+      ),
+      (char) => char.charCodeAt(0)
+    )
+    callback(new Blob([png], { type: "image/png" }))
+  })
+  const page = {
+    getAnnotations: vi.fn().mockResolvedValue([{ id, fieldType: "Tx" }]),
+    getViewport: vi.fn().mockReturnValue({
+      width: 612,
+      height: 792,
+      transform: [1, 0, 0, -1, 0, 792],
+    }),
+    render: vi.fn().mockReturnValue({ promise: Promise.resolve() }),
+  }
+  const source = {
+    getData: vi.fn().mockResolvedValue(original),
+    getSignatures: vi.fn().mockResolvedValue(null),
+    getPage: vi.fn().mockResolvedValue(page),
+    annotationStorage: {
+      getRawValue: vi.fn().mockReturnValue({ value: "北京" }),
+    },
+  } as unknown as PDFDocumentProxy
+  try {
+    const output = await PDFDocument.load(
+      await ensureEditableAppearances(bytes, source, live())
+    )
+    const filled = output.getForm().getTextField("Full name")
+    expect(filled.getText()).toBe("北京")
+    expect(output.catalog.lookup(acroForm, PDFDict).has(needAppearances)).toBe(
+      false
+    )
+    const normal = filled.acroField.getWidgets()[0]!.getAppearances()?.normal
+    expect(output.context.lookup(normal)).toBeInstanceOf(PDFStream)
+    expect(page.render).toHaveBeenCalledOnce()
+  } finally {
+    getContext.mockRestore()
+    toBlob.mockRestore()
+  }
+})
 
 describe("flattenForm", () => {
   test("preserves page content, checked appearances and links while removing the fields", async () => {

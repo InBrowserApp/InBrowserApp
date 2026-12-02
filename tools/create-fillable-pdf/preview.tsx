@@ -3,7 +3,7 @@ import type { KeyboardEvent, MouseEvent, PointerEvent } from "react"
 import { DocumentNumberInput } from "@workspace/ui/components/tool/document-number-input"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardHeader, CardTitle } from "@workspace/ui/components/ui/card"
-import { ChevronLeft, ChevronRight } from "@workspace/ui/icons"
+import { ChevronLeft, ChevronRight, List } from "@workspace/ui/icons"
 import { fitBox } from "./fields"
 import type {
   Box,
@@ -31,6 +31,7 @@ export function FormPreview({
   onSelect,
   onPlace,
   onMove,
+  onFields,
   messages: m,
 }: {
   preview: Display | null | undefined
@@ -43,8 +44,9 @@ export function FormPreview({
   format: (number: number) => string
   onPage: (number: number) => void
   onSelect: (selection: Selection) => void
-  onPlace: (point: Point) => void
+  onPlace: (point: Point, fromKeyboard?: boolean) => void
   onMove: (selection: Selection, box: Box) => void
+  onFields: () => void
   messages: Messages
 }) {
   const canvas = preview?.canvas
@@ -58,7 +60,7 @@ export function FormPreview({
 
   function place(event: MouseEvent<HTMLButtonElement>) {
     if (event.detail === 0) {
-      onPlace({ left: 50, top: 50 })
+      onPlace({ left: 50, top: 50 }, true)
       return
     }
     const rect = event.currentTarget.getBoundingClientRect()
@@ -70,9 +72,22 @@ export function FormPreview({
 
   return (
     <Card className="min-w-0 gap-0 overflow-hidden py-0">
-      <CardHeader className="flex flex-wrap items-center justify-between gap-2 border-b px-4 py-2">
+      <CardHeader className="flex flex-wrap items-center justify-between gap-2 border-b px-3 py-2 sm:px-4">
         <CardTitle>{m.preview}</CardTitle>
-        <div className="flex min-w-0 items-center gap-1 text-sm">
+        {fields.length > 0 && (
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            disabled={disabled}
+            onClick={onFields}
+            className="min-h-10 max-w-full touch-manipulation whitespace-normal lg:hidden"
+          >
+            <List aria-hidden="true" />
+            {m.fields}
+          </Button>
+        )}
+        <div className="ms-auto flex min-w-0 items-center gap-1 text-sm">
           <Button
             type="button"
             variant="ghost"
@@ -92,7 +107,7 @@ export function FormPreview({
             value={page}
             onCommit={onPage}
             disabled={disabled}
-            className="h-10 w-16 [appearance:textfield] px-1 text-center tabular-nums [&::-webkit-inner-spin-button]:appearance-none"
+            className="h-10 w-14 [appearance:textfield] px-1 text-center tabular-nums sm:w-16 [&::-webkit-inner-spin-button]:appearance-none"
           />
           <span className="whitespace-nowrap text-muted-foreground tabular-nums">
             {m.pageCount.replace("{total}", format(total))}

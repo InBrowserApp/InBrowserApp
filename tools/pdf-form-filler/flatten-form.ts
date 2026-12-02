@@ -18,6 +18,7 @@ import { AnnotationMode, AnnotationType, Util } from "pdfjs-dist"
 import type { PDFDocumentProxy, PDFPageProxy } from "pdfjs-dist"
 
 const ACRO_FORM = PDFName.of("AcroForm")
+const NEED_APPEARANCES = PDFName.of("NeedAppearances")
 const SUBTYPE = PDFName.of("Subtype")
 const WIDGET = PDFName.of("Widget")
 // PDF annotation flags: Invisible (1), Hidden (2), and NoView (32).
@@ -72,6 +73,117 @@ function appearanceFor(widget: PDFWidgetAnnotation) {
   }
 }
 
+function formWidgets(annotations: PDFArray) {
+  return annotations.asArray().flatMap((ref, index) => {
+    const entry = annotations.lookup(index)
+    return entry instanceof PDFDict && entry.get(SUBTYPE) === WIDGET
+      ? [{ ref, index, widget: PDFWidgetAnnotation.fromDict(entry) }]
+      : []
+  })
+}
+
+export async function ensureEditableAppearances(
+  bytes: Uint8Array,
+  source: PDFDocumentProxy,
+  signal: AbortSignal
+) {
+  const pdf = await PDFDocument.load(bytes, { updateMetadata: false }).catch(
+    () => null
+  )
+  const form = pdf?.catalog.lookup(ACRO_FORM)
+  if (
+    !pdf ||
+    !(form instanceof PDFDict) ||
+    form.lookup(NEED_APPEARANCES) !== PDFBool.True
+  )
+    return bytes
+  signal.throwIfAborted()
+
+  // Preserve files that already rely on generated appearances or have signatures.
+  const [originalBytes, signatures] = await Promise.all([
+    source.getData(),
+    source.getSignatures(),
+  ])
+  if (signatures?.length) return bytes
+  const original = await PDFDocument.load(originalBytes, {
+    updateMetadata: false,
+  })
+  const originalForm = original.catalog.lookup(ACRO_FORM)
+  if (
+    originalForm instanceof PDFDict &&
+    originalForm.lookup(NEED_APPEARANCES) === PDFBool.True
+  )
+    return bytes
+
+  const storage = source.annotationStorage
+  const imageName = PDFName.of("FieldAppearance")
+  let changed = false
+  for (const [index, page] of pdf.getPages().entries()) {
+    signal.throwIfAborted()
+    const annotations = page.node.Annots()
+    if (!annotations) continue
+    const missing = formWidgets(annotations).filter(
+      ({ ref, widget }) =>
+        ref instanceof PDFRef &&
+        !(widget.getFlags() & HIDDEN_ON_SCREEN) &&
+        !appearanceFor(widget)
+    )
+    if (!missing.length) continue
+    const livePage = await source.getPage(index + 1)
+    const liveWidgets = new Map(
+      (await livePage.getAnnotations({ intent: "display" })).map((item) => [
+        item.id,
+        item,
+      ])
+    )
+    for (const { ref, widget } of missing) {
+      if (!(ref instanceof PDFRef)) continue
+      const id = `${ref.objectNumber}R${ref.generationNumber || ""}`
+      const data = liveWidgets.get(id)
+      if (data?.fieldType !== "Tx" && data?.fieldType !== "Ch") continue
+      const edited = storage.getRawValue(id)
+      const value = edited && "value" in edited ? edited.value : data.fieldValue
+      if (!value?.length) continue
+      const rect = widget.getRectangle()
+      const width = Math.abs(rect.width)
+      const height = Math.abs(rect.height)
+      if (!width || !height) continue
+      const x = Math.min(rect.x, rect.x + rect.width)
+      const y = Math.min(rect.y, rect.y + rect.height)
+      if (!edited) storage.setValue(id, { value })
+      let png: ArrayBuffer
+      try {
+        // Keep the field itself editable and store only its visual appearance.
+        png = await renderAnnotationPng(livePage, new Set([id]), signal, {
+          annotationMode: AnnotationMode.ENABLE_STORAGE,
+          region: [x, y, x + width, y + height],
+        })
+      } finally {
+        if (!edited) storage.remove(id)
+      }
+      const image = await pdf.embedPng(png)
+      const appearance = pdf.context.formXObject(
+        [
+          pushGraphicsState(),
+          concatTransformationMatrix(width, 0, 0, height, 0, 0),
+          drawObject(imageName),
+          popGraphicsState(),
+        ],
+        {
+          BBox: [0, 0, width, height],
+          Resources: { XObject: { FieldAppearance: image.ref } },
+        }
+      )
+      widget.setNormalAppearance(pdf.context.register(appearance))
+      changed = true
+    }
+  }
+  signal.throwIfAborted()
+  if (!changed) return bytes
+  form.delete(NEED_APPEARANCES)
+  return pdf.save({ updateFieldAppearances: false })
+}
+
 async function renderWidgetLayer(
   page: PDFPageProxy,
   storage: PDFDocumentProxy["annotationStorage"],
@@ -114,22 +226,13 @@ export async function flattenForm(
   const acroForm = pdf.catalog.lookup(ACRO_FORM)
   const needsAppearances =
     acroForm instanceof PDFDict &&
-    acroForm.lookup(PDFName.of("NeedAppearances")) === PDFBool.True
+    acroForm.lookup(NEED_APPEARANCES) === PDFBool.True
 
   for (const [index, page] of pdf.getPages().entries()) {
     signal.throwIfAborted()
     const annotations = page.node.Annots()
     if (!annotations) continue
-    const widgets = []
-    for (let i = 0; i < annotations.size(); i++) {
-      const annotation = annotations.lookup(i)
-      if (annotation instanceof PDFDict && annotation.get(SUBTYPE) === WIDGET) {
-        widgets.push({
-          index: i,
-          widget: PDFWidgetAnnotation.fromDict(annotation),
-        })
-      }
-    }
+    const widgets = formWidgets(annotations)
     const visible = widgets.filter(
       ({ widget }) => !(widget.getFlags() & HIDDEN_ON_SCREEN)
     )

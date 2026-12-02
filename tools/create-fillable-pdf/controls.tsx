@@ -1,4 +1,4 @@
-import { useId } from "react"
+import { useEffect, useId, useRef, type Ref } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   Card,
@@ -13,7 +13,12 @@ import type { DraftField, Messages, Selection, Widget } from "./types"
 
 const dimensions = ["left", "top", "width", "height"] as const
 
+function roundPosition(value: number) {
+  return Math.round(value * 10) / 10
+}
+
 export function FieldProperties({
+  fieldListRef,
   fields,
   field,
   widget,
@@ -28,6 +33,7 @@ export function FieldProperties({
   remove,
   messages: m,
 }: {
+  fieldListRef: Ref<HTMLSelectElement>
   fields: DraftField[]
   field: DraftField | undefined
   widget: Widget | undefined
@@ -51,6 +57,7 @@ export function FieldProperties({
       <CardContent>
         <fieldset disabled={disabled} className="grid min-w-0 gap-3">
           <select
+            ref={fieldListRef}
             aria-label={m.fields}
             value={widget?.id ?? ""}
             onChange={(event) => {
@@ -204,35 +211,21 @@ export function FieldProperties({
                 <legend className="px-1 font-medium">{m.positionSize}</legend>
                 <p className="col-span-2 text-muted-foreground">{m.moveHint}</p>
                 {dimensions.map((key) => {
-                  const value = Math.round(widget.box[key] * 10) / 10
+                  const value = roundPosition(widget.box[key])
                   return (
-                    <label key={key} className="grid gap-1">
-                      {m[key]}
-                      <Input
-                        key={`${widget.id}-${value}`}
-                        dir="ltr"
-                        type="number"
-                        inputMode="decimal"
-                        step="0.1"
-                        min={key === "width" || key === "height" ? 1 : 0}
-                        max={100}
-                        defaultValue={value}
-                        className="min-h-10 tabular-nums"
-                        onBlur={(event) => {
-                          const next = event.currentTarget.valueAsNumber
-                          const box = Number.isFinite(next)
-                            ? fitBox({ ...widget.box, [key]: next })
-                            : widget.box
-                          event.currentTarget.value = String(
-                            Math.round(box[key] * 10) / 10
-                          )
-                          if (box !== widget.box) editWidget({ box })
-                        }}
-                        onKeyDown={(event) => {
-                          if (event.key === "Enter") event.currentTarget.blur()
-                        }}
-                      />
-                    </label>
+                    <PositionInput
+                      key={`${widget.id}-${key}`}
+                      label={m[key]}
+                      value={value}
+                      min={key === "width" || key === "height" ? 1 : 0}
+                      save={(next) => {
+                        if (!Number.isFinite(next) || next === value)
+                          return value
+                        const box = fitBox({ ...widget.box, [key]: next })
+                        editWidget({ box })
+                        return roundPosition(box[key])
+                      }}
+                    />
                   )
                 })}
               </fieldset>
@@ -251,5 +244,50 @@ export function FieldProperties({
         </fieldset>
       </CardContent>
     </Card>
+  )
+}
+
+function PositionInput({
+  label,
+  value,
+  min,
+  save,
+}: {
+  label: string
+  value: number
+  min: number
+  save: (next: number) => number
+}) {
+  const input = useRef<HTMLInputElement>(null)
+  useEffect(() => {
+    if (input.current) input.current.value = String(value)
+  }, [value])
+
+  function commit(element: HTMLInputElement) {
+    element.value = String(save(element.valueAsNumber))
+  }
+
+  return (
+    <label className="grid gap-1">
+      {label}
+      <Input
+        ref={input}
+        dir="ltr"
+        type="number"
+        inputMode="decimal"
+        step="0.1"
+        min={min}
+        max={100}
+        defaultValue={value}
+        className="min-h-10 tabular-nums"
+        onBlur={(event) => commit(event.currentTarget)}
+        onKeyDown={(event) => {
+          if (event.key === "Enter") {
+            event.preventDefault()
+            commit(event.currentTarget)
+          }
+        }}
+      />
+    </label>
   )
 }

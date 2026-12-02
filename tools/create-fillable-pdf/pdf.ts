@@ -98,11 +98,13 @@ function addField(
     const field = form.createDropdown(name)
     field.addOptions(choices(draft.choices))
     field.addToPage(target, placement)
+    field.setFontSize(0)
     return field
   }
   const field = form.createTextField(name)
   if (draft.multiline) field.enableMultiline()
   field.addToPage(target, placement)
+  field.setFontSize(0)
   return field
 }
 

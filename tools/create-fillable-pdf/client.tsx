@@ -1,11 +1,10 @@
-import { useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
-import { Button } from "@workspace/ui/components/ui/button"
-import { Download, FormInput, LoaderCircle } from "@workspace/ui/icons"
+import { FormInput } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { FieldProperties } from "./controls"
-import { FieldPalette } from "./palette"
+import { FieldPalette, FormDownload, type SaveState } from "./palette"
 import { availableName, fieldProblem, radioOptions, widgetBox } from "./fields"
 import { useFormSource } from "./use-form-source"
 import { FormPreview } from "./preview"
@@ -33,7 +32,9 @@ export default function Client({
   const [fields, setFields] = useState<DraftField[]>([])
   const [selected, setSelected] = useState<Selection | null>(null)
   const [placing, setPlacing] = useState<Placing>()
-  const [save, setSave] = useState<"saving" | "saved" | "error">()
+  const [save, setSave] = useState<SaveState>()
+  const fieldList = useRef<HTMLSelectElement>(null)
+  const focusFieldList = useRef(false)
   const nextId = useRef(1)
   const job = useRef<AbortSignal | null>(null)
   const field = fields.find((item) => item.id === selected?.field)
@@ -43,6 +44,13 @@ export default function Client({
     .map((draft) => fieldProblem(draft, fields, source?.existing ?? []))
     .find(Boolean)
   const saving = save === "saving"
+
+  useEffect(() => {
+    if (focusFieldList.current) {
+      focusFieldList.current = false
+      fieldList.current?.focus()
+    }
+  }, [selected])
 
   function resetDraft() {
     nextId.current = 1
@@ -63,8 +71,9 @@ export default function Client({
     setPlacing(undefined)
   }
 
-  function place(point: Point) {
+  function place(point: Point, fromKeyboard = false) {
     if (!source || !preview || !placing) return
+    focusFieldList.current = fromKeyboard
     const { kind, radioGroup } = placing
     const id = nextId.current++
     const choice = (index: number) =>
@@ -205,36 +214,13 @@ export default function Client({
       )}
       {source && (
         <>
-          <div className="flex flex-wrap items-center gap-2">
-            <Button
-              type="button"
-              disabled={!fields.length || Boolean(problem) || saving}
-              onClick={() => void download()}
-              className="min-h-11 whitespace-normal"
-            >
-              {saving ? (
-                <LoaderCircle className="animate-spin" aria-hidden="true" />
-              ) : (
-                <Download aria-hidden="true" />
-              )}
-              {m.download}
-            </Button>
-            {problem && (
-              <p role="status" className="text-sm text-destructive">
-                {m[problem]}
-              </p>
-            )}
-            {(save === "saving" || save === "saved") && (
-              <p role="status" className="text-sm text-muted-foreground">
-                {save === "saving" ? m.saving : m.saved}
-              </p>
-            )}
-          </div>
-          {save === "error" && (
-            <Alert variant="destructive">
-              <AlertDescription>{m.saveError}</AlertDescription>
-            </Alert>
-          )}
+          <FormDownload
+            hasFields={fields.length > 0}
+            problem={problem}
+            save={save}
+            download={() => void download()}
+            messages={m}
+          />
           <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,22rem)] lg:grid-rows-[auto_1fr]">
             <div className="min-w-0 lg:col-start-2 lg:row-start-1">
               <FieldPalette
@@ -264,12 +250,17 @@ export default function Client({
                 onSelect={select}
                 onPlace={place}
                 onMove={(selection, box) => editWidget(selection, { box })}
+                onFields={() => {
+                  setPlacing(undefined)
+                  fieldList.current?.focus()
+                }}
                 messages={m}
               />
             </div>
             {fields.length > 0 && (
               <div className="min-w-0 lg:col-start-2 lg:row-start-2">
                 <FieldProperties
+                  fieldListRef={fieldList}
                   fields={fields}
                   field={field}
                   widget={widget}

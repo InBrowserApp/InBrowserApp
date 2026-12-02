@@ -67,6 +67,12 @@ test("exports editable widgets while retaining existing fields and rotated page 
     expect(form.getTextField("existing").getText()).toBe("REQ-347")
     expect(form.getTextField("name").isRequired()).toBe(true)
     expect(form.getTextField("name").isMultiline()).toBe(true)
+    expect(
+      form.getTextField("name").acroField.getDefaultAppearance()
+    ).toContain("/Helvetica 0 Tf")
+    expect(
+      form.getDropdown("office").acroField.getDefaultAppearance()
+    ).toContain("/Helvetica 0 Tf")
     expect(form.getCheckBox("request-updates").isChecked()).toBe(false)
     expect(form.getDropdown("office").getOptions()).toEqual([
       "北京",
