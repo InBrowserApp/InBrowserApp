@@ -52921,6 +52921,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "nfo-viewer",
+    category: "document",
+    icon: "file-text",
+    tags: ["nfo", "diz", "ascii art", "cp437", "dos", "utf-8", "viewer"],
+    locales: {
+      ar: {
+        name: "عارض ملفات NFO",
+        description:
+          "افتح ملفات NFO عبر الإنترنت مع اكتشاف الترميز تلقائيًا. اعرض الرسومات النصية بترميز CP437 وASCII بمحاذاة ثابتة، أو اقرأ نصوص UTF-8 وUTF-16.",
+      },
+      de: {
+        name: "NFO-Dateibetrachter",
+        description:
+          "Öffne NFO-Dateien online mit automatischer Erkennung der Zeichenkodierung. Zeige CP437- und ASCII-Art mit fester Zeichenbreite an oder lies Text in UTF-8 und UTF-16.",
+      },
+      en: {
+        name: "NFO Viewer",
+        description:
+          "Open NFO files online with automatic encoding detection. View CP437 and ASCII art with fixed-width spacing, or read UTF-8 and UTF-16 text.",
+      },
+      es: {
+        name: "Visor de archivos NFO",
+        description:
+          "Abre archivos NFO en línea con detección automática de la codificación. Visualiza arte CP437 y ASCII con caracteres de ancho fijo o lee texto UTF-8 y UTF-16.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers NFO",
+        description:
+          "Ouvrez des fichiers NFO en ligne avec détection automatique de l’encodage. Affichez les dessins en CP437 et en ASCII avec des caractères de largeur fixe ou lisez du texte en UTF-8 et UTF-16.",
+      },
+      he: {
+        name: "מציג קובצי NFO",
+        description:
+          "פתחו קובצי NFO באינטרנט עם זיהוי קידוד אוטומטי. הציגו אמנות טקסטואלית ב־CP437 וב־ASCII עם תווים ברוחב קבוע, או קראו טקסט ב־UTF-8 וב־UTF-16.",
+      },
+      hi: {
+        name: "NFO फ़ाइल व्यूअर",
+        description:
+          "NFO फ़ाइलें ऑनलाइन खोलें। टूल अपने-आप एन्कोडिंग पहचानता है। एकसमान अक्षर चौड़ाई में CP437 और ASCII आर्ट देखें या UTF-8 और UTF-16 टेक्स्ट पढ़ें।",
+      },
+      id: {
+        name: "Penampil NFO",
+        description:
+          "Buka berkas NFO secara online dengan deteksi pengodean otomatis. Lihat seni CP437 dan ASCII dengan karakter berlebar tetap atau baca teks UTF-8 dan UTF-16.",
+      },
+      it: {
+        name: "Visualizzatore di file NFO",
+        description:
+          "Apri file NFO online con il rilevamento automatico della codifica. Visualizza le illustrazioni CP437 e ASCII a larghezza fissa o leggi testo in UTF-8 e UTF-16.",
+      },
+      ja: {
+        name: "NFOビューアー",
+        description:
+          "文字エンコーディングを自動判定してNFOファイルをオンラインで開きます。CP437・ASCIIアートを等幅で表示し、UTF-8・UTF-16のテキストも読めます。",
+      },
+      ko: {
+        name: "NFO 뷰어",
+        description:
+          "인코딩을 자동으로 감지해 NFO 파일을 온라인에서 여세요. CP437 및 ASCII 아트를 고정폭 글꼴로 보거나 UTF-8 및 UTF-16 텍스트를 읽을 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Fail NFO",
+        description:
+          "Buka fail NFO dalam talian dengan pengesanan pengekodan automatik. Lihat seni teks CP437 dan ASCII dalam paparan lebar tetap atau baca teks UTF-8 dan UTF-16.",
+      },
+      nl: {
+        name: "NFO-viewer",
+        description:
+          "Open NFO-bestanden online met automatische detectie van de tekencodering. Bekijk CP437- en ASCII-art met een vaste tekenbreedte of lees tekst in UTF-8 en UTF-16.",
+      },
+      no: {
+        name: "Viser for NFO-filer",
+        description:
+          "Åpne NFO-filer på nett med automatisk gjenkjenning av tegnkoding. Vis CP437- og ASCII-kunst med fast tegnbredde eller les tekst i UTF-8 og UTF-16.",
+      },
+      pl: {
+        name: "Przeglądarka plików NFO",
+        description:
+          "Otwieraj pliki NFO online z automatycznym wykrywaniem kodowania. Przeglądaj grafikę CP437 i ASCII o stałej szerokości znaków albo czytaj tekst w UTF-8 i UTF-16.",
+      },
+      pt: {
+        name: "Visualizador de arquivos NFO",
+        description:
+          "Abra arquivos NFO online com detecção automática de codificação. Veja arte em CP437 e ASCII com caracteres de largura fixa ou leia texto em UTF-8 e UTF-16.",
+      },
+      ru: {
+        name: "Просмотр файлов NFO",
+        description:
+          "Открывайте файлы NFO онлайн с автоматическим определением кодировки. Просматривайте рисунки в CP437 и ASCII с символами фиксированной ширины или читайте текст в UTF-8 и UTF-16.",
+      },
+      sv: {
+        name: "Visare för NFO-filer",
+        description:
+          "Öppna NFO-filer online med automatisk identifiering av teckenkodningen. Visa CP437- och ASCII-konst med fast teckenbredd eller läs text i UTF-8 och UTF-16.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ NFO",
+        description:
+          "เปิดไฟล์ NFO ออนไลน์พร้อมตรวจหาการเข้ารหัสอักขระอัตโนมัติ ดูภาพอักขระ CP437 และ ASCII โดยคงความกว้างตัวอักษรเท่ากัน หรืออ่านข้อความ UTF-8 และ UTF-16",
+      },
+      tr: {
+        name: "NFO Dosya Görüntüleyici",
+        description:
+          "NFO dosyalarını çevrimiçi açın ve kodlamayı otomatik algılayın. CP437 ve ASCII çizimlerini eşit genişlikli karakterlerle görüntüleyin veya UTF-8 ve UTF-16 metinlerini okuyun.",
+      },
+      vi: {
+        name: "Trình xem NFO",
+        description:
+          "Mở tệp NFO trực tuyến với tính năng tự nhận dạng mã hóa. Xem hình vẽ CP437 và ASCII với các ký tự có độ rộng bằng nhau hoặc đọc văn bản UTF-8 và UTF-16.",
+      },
+      "zh-CN": {
+        name: "NFO 查看器",
+        description:
+          "在线打开 NFO 和 DIZ 文件，自动检测 CP437、UTF-8 和 UTF-16 编码。用等宽字体保留 ASCII 字符画的排版和原始间距。",
+      },
+      "zh-TW": {
+        name: "NFO 檢視器",
+        description:
+          "線上開啟 NFO 和 DIZ 檔案，自動偵測 CP437、UTF-8 和 UTF-16 編碼。以等寬字型保留 ASCII 字元畫的排版和原始間距。",
+      },
+    },
+  },
+  {
     slug: "nft-metadata-batch-checker",
     category: "ipfs",
     icon: "file-check",

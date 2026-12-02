@@ -2068,6 +2068,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "document",
+    name: "NFOビューアー",
+    slug: "nfo-viewer",
+  },
+  {
     category: "ipfs",
     name: "NFT メタデータ一括チェックツール",
     slug: "nft-metadata-batch-checker",

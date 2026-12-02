@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Choisir un fichier",
+  "dropFiles": "Déposez les fichiers ici",
+  "replaceFile": "Ouvrir un autre fichier",
+  "working": "Lecture du fichier…",
+  "encoding": "Encodage",
+  "auto": "Automatique",
+  "copy": "Copier le texte",
+  "copied": "Copié",
+  "unsupportedFile": "Choisissez un fichier dans l’un des formats indiqués.",
+  "invalidNfo": "Impossible d’ouvrir ce fichier texte. Essayez de l’ouvrir à nouveau.",
+  "operationFailed": "L’opération n’a pas abouti. Réessayez.",
+  "empty": "Ce fichier ne contient pas de texte.",
+  "documentBody": "Contenu textuel"
+}

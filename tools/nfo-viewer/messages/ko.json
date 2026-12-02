@@ -1,0 +1,15 @@
+{
+  "chooseFile": "파일 선택",
+  "dropFiles": "여기에 파일을 끌어다 놓으세요",
+  "replaceFile": "다른 파일 열기",
+  "working": "파일 읽는 중…",
+  "encoding": "인코딩",
+  "auto": "자동 감지",
+  "copy": "텍스트 복사",
+  "copied": "복사됨",
+  "unsupportedFile": "목록에 있는 형식의 파일을 선택하세요.",
+  "invalidNfo": "텍스트 파일을 열 수 없습니다. 다시 열어 보세요.",
+  "operationFailed": "작업을 완료할 수 없습니다. 다시 시도해 주세요.",
+  "empty": "이 파일에는 텍스트가 없습니다.",
+  "documentBody": "텍스트 내용"
+}

@@ -1,0 +1,15 @@
+{
+  "chooseFile": "选择文件",
+  "dropFiles": "将文件拖到此处",
+  "replaceFile": "打开其他文件",
+  "working": "正在读取文件…",
+  "encoding": "编码",
+  "auto": "自动",
+  "copy": "复制文本",
+  "copied": "已复制",
+  "unsupportedFile": "请选择所列格式的文件。",
+  "invalidNfo": "无法打开此文本文件。请重试。",
+  "operationFailed": "操作未能完成，请重试。",
+  "empty": "此文件不含文本。",
+  "documentBody": "文本内容"
+}

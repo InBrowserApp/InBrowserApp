@@ -37998,6 +37998,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "nfo-viewer",
+    language: "ar",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "de",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "en",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "es",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "fr",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "he",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "hi",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "id",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "it",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "ja",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "ko",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "ms",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "nl",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "no",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "pl",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "pt",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "ru",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "sv",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "th",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "tr",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "vi",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "nfo-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "nft-metadata-batch-checker",
     language: "ar",
   },

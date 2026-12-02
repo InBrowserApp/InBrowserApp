@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Choose file",
+  "dropFiles": "Drop files here",
+  "replaceFile": "Open another file",
+  "working": "Reading file…",
+  "encoding": "Encoding",
+  "auto": "Automatic",
+  "copy": "Copy text",
+  "copied": "Copied",
+  "unsupportedFile": "Choose a file in one of the listed formats.",
+  "invalidNfo": "This text file could not be opened. Try opening it again.",
+  "operationFailed": "The operation could not finish. Try again.",
+  "empty": "This file contains no text.",
+  "documentBody": "Text content"
+}

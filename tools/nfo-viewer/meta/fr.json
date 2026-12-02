@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de fichiers NFO",
+  "description": "Ouvrez des fichiers NFO en ligne avec détection automatique de l’encodage. Affichez les dessins en CP437 et en ASCII avec des caractères de largeur fixe ou lisez du texte en UTF-8 et UTF-16."
+}

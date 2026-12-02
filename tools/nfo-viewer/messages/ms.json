@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih fail",
+  "dropFiles": "Lepaskan fail di sini",
+  "replaceFile": "Buka fail lain",
+  "working": "Membaca fail…",
+  "encoding": "Pengekodan",
+  "auto": "Automatik",
+  "copy": "Salin teks",
+  "copied": "Disalin",
+  "unsupportedFile": "Pilih fail dalam salah satu format yang disenaraikan.",
+  "invalidNfo": "Fail teks ini tidak dapat dibuka. Cuba buka semula.",
+  "operationFailed": "Operasi tidak dapat diselesaikan. Cuba lagi.",
+  "empty": "Fail ini tidak mengandungi teks.",
+  "documentBody": "Kandungan teks"
+}

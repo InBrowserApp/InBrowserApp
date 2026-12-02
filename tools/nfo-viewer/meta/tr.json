@@ -1,0 +1,4 @@
+{
+  "name": "NFO Dosya Görüntüleyici",
+  "description": "NFO dosyalarını çevrimiçi açın ve kodlamayı otomatik algılayın. CP437 ve ASCII çizimlerini eşit genişlikli karakterlerle görüntüleyin veya UTF-8 ve UTF-16 metinlerini okuyun."
+}

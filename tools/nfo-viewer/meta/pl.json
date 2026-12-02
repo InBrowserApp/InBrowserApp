@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka plików NFO",
+  "description": "Otwieraj pliki NFO online z automatycznym wykrywaniem kodowania. Przeglądaj grafikę CP437 i ASCII o stałej szerokości znaków albo czytaj tekst w UTF-8 i UTF-16."
+}
