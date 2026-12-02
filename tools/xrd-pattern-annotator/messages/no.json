@@ -1,0 +1,32 @@
+{
+  "open": "Åpne datafil",
+  "paste": "Lim inn data",
+  "example": "Last inn eksempel",
+  "exampleName": "Syntetisk eksempeldiffraktogram",
+  "pastedName": "Innlimt diffraktogram",
+  "pasteHint": "Lim inn kolonnene med vinkel og intensitet. Du kan ta med en overskriftsrad.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Tegn diagram",
+  "invalidData": "Bruk minst to forskjellige 2θ-vinkler og oppgi intensiteten som tall i den andre kolonnen.",
+  "invalidRow": "Kontroller vinkelen og intensiteten på linje {line}.",
+  "tooLarge": "Bruk en datafil på under 8 MB med høyst 200 000 punkter.",
+  "readFailed": "Filen kunne ikke leses. Prøv å lime inn dataene.",
+  "chart": "Røntgendiffraksjonsintensitet som funksjon av 2θ-vinkel",
+  "angle": "Vinkel",
+  "intensity": "Intensitet",
+  "angleHint": "Velg et punkt på kurven eller angi punktets 2θ-vinkel.",
+  "add": "Legg til etikett",
+  "labels": "Etiketter på topper",
+  "label": "Etikett ved {angle}",
+  "remove": "Fjern etiketten ved {angle}",
+  "download": "Last ned SVG",
+  "article": {
+    "importTitle": "Tegn et røntgendiffraktogram fra pulvermålinger",
+    "importBody": "Åpne en CSV-, XY-, XYE- eller ren tekstfil, eller lim inn kolonnene. Bruk 2θ i grader i første kolonne og intensitet i den andre. Du kan ta med en overskriftsrad for vinkel og intensitet. I en XYE-fil med tre kolonner inneholder den tredje måleusikkerheten, og diagrammet bruker de to første. Eksempeldiffraktogrammet er syntetisk og klart til å merkes.",
+    "labelTitle": "Merk topper ved målte vinkler",
+    "labelBody": "Velg et punkt på diagrammet eller angi 2θ-vinkelen for å velge et målepunkt. Les av intensiteten og velg Legg til etikett. Rediger etiketten i listen for å legge til prøvenavn, målt vinkel eller en kjent Miller-indeks som (111). Bruk etiketten til å skrive ned det du vet om punktet. Faseidentifisering og kurvetilpasning av topper krever en egen analyse.",
+    "exportTitle": "Last ned XRD-diffraktogrammet med etiketter",
+    "exportBody": "Med Last ned SVG får du linjediagrammet og de gjeldende etikettene som et vektorbilde til en rapport eller et lysbilde. Du kan redigere etiketteksten i et vektorprogram. Kontroller aksene, enheten for 2θ og etikettene før du bruker figuren.",
+    "sources": "Kilder"
+  }
+}

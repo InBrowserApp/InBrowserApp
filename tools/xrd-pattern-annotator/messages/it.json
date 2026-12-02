@@ -1,0 +1,32 @@
+{
+  "open": "Apri file di dati",
+  "paste": "Incolla dati",
+  "example": "Carica esempio",
+  "exampleName": "Diffrattogramma sintetico di esempio",
+  "pastedName": "Diffrattogramma da dati incollati",
+  "pasteHint": "Incolla le colonne con gli angoli e le intensità. La riga di intestazione è facoltativa.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Traccia il grafico",
+  "invalidData": "Inserisci almeno due angoli 2θ diversi e i corrispondenti valori numerici di intensità nella seconda colonna.",
+  "invalidRow": "Controlla l’angolo e l’intensità alla riga {line}.",
+  "tooLarge": "Usa un file di dati di dimensioni inferiori a 8 MB e con al massimo 200.000 punti.",
+  "readFailed": "Impossibile leggere il file. Prova a incollare i dati.",
+  "chart": "Intensità di diffrazione dei raggi X in funzione dell’angolo 2θ",
+  "angle": "Angolo",
+  "intensity": "Intensità",
+  "angleHint": "Seleziona un punto sulla curva o inserisci il suo angolo 2θ.",
+  "add": "Aggiungi etichetta",
+  "labels": "Etichette dei picchi",
+  "label": "Etichetta all’angolo {angle}",
+  "remove": "Rimuovi etichetta all’angolo {angle}",
+  "download": "Scarica SVG",
+  "article": {
+    "importTitle": "Tracciare un diffrattogramma a raggi X di un campione in polvere",
+    "importBody": "Apri un file CSV, XY, XYE o di testo semplice, oppure incollane le colonne. Inserisci l’angolo 2θ in gradi nella prima colonna e l’intensità nella seconda. Puoi aggiungere una riga di intestazione con i nomi delle due colonne. Nei file XYE a tre colonne, la terza contiene l’incertezza di misura e il grafico usa le prime due. Il diffrattogramma di esempio è sintetico e pronto da annotare.",
+    "labelTitle": "Etichettare i picchi agli angoli misurati",
+    "labelBody": "Seleziona un punto sul grafico o inserisci l’angolo 2θ per scegliere un punto misurato. Leggi la sua intensità e seleziona Aggiungi etichetta. Modifica l’etichetta nell’elenco dei picchi per indicare il nome del campione, un angolo misurato o indici di Miller noti come (111). L’etichetta riporta le informazioni che conosci sul punto. L’identificazione delle fasi e il fit dei picchi richiedono un’analisi separata.",
+    "exportTitle": "Scaricare il diffrattogramma XRD annotato",
+    "exportBody": "Scarica SVG salva la curva e le etichette presenti come immagine vettoriale da inserire in una relazione o in una diapositiva. Il testo delle etichette resta modificabile negli editor vettoriali. Controlla gli assi, le unità dell’angolo 2θ e le etichette prima di usare il grafico.",
+    "sources": "Riferimenti"
+  }
+}

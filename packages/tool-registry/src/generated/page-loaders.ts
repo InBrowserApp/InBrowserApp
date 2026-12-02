@@ -898,6 +898,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "xml-schema-validator": () => import("@tool/xml-schema-validator/page"),
   "xml-to-json-converter": () => import("@tool/xml-to-json-converter/page"),
   "xpath-tester": () => import("@tool/xpath-tester/page"),
+  "xrd-pattern-annotator": () => import("@tool/xrd-pattern-annotator/page"),
   "xxhash-xxh3-128-hash-text-or-file": () =>
     import("@tool/xxhash-xxh3-128-hash-text-or-file/page"),
   "xxhash-xxh3-64-hash-text-or-file": () =>

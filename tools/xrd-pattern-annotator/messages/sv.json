@@ -1,0 +1,32 @@
+{
+  "open": "Öppna datafil",
+  "paste": "Klistra in data",
+  "example": "Ladda exempel",
+  "exampleName": "Syntetiskt exempeldiffraktogram",
+  "pastedName": "Inklistrat diffraktogram",
+  "pasteHint": "Klistra in kolumnerna för vinkel och intensitet. Rubrikraden är valfri.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Rita diagram",
+  "invalidData": "Använd minst två olika 2θ-vinklar och ange intensiteten som tal i den andra kolumnen.",
+  "invalidRow": "Kontrollera vinkeln och intensiteten på rad {line}.",
+  "tooLarge": "Använd en datafil under 8 MB med högst 200 000 mätpunkter.",
+  "readFailed": "Filen kunde inte läsas. Prova att klistra in mätdata.",
+  "chart": "Röntgendiffraktionens intensitet som funktion av vinkeln 2θ",
+  "angle": "Vinkel",
+  "intensity": "Intensitet",
+  "angleHint": "Välj en punkt på kurvan eller ange dess 2θ-vinkel.",
+  "add": "Lägg till etikett",
+  "labels": "Etiketter för toppar",
+  "label": "Etikett vid {angle}",
+  "remove": "Ta bort etiketten vid {angle}",
+  "download": "Ladda ner SVG",
+  "article": {
+    "importTitle": "Rita ett pulverdiffraktogram från XRD-data",
+    "importBody": "Öppna en CSV-, XY-, XYE- eller vanlig textfil, eller klistra in filens kolumner. Ange 2θ i grader i den första kolumnen och intensiteten i den andra. En rad med kolumnrubriker är valfri. I XYE-data med tre kolumner är den tredje mätosäkerheten. Diagrammet använder de två första kolumnerna. Exemplet är ett syntetiskt diffraktogram där du direkt kan lägga till etiketter.",
+    "labelTitle": "Märk ut toppar vid uppmätta vinklar",
+    "labelBody": "Välj en punkt i diagrammet eller ange 2θ-vinkeln för att välja en uppmätt punkt. Läs av intensiteten och välj Lägg till etikett. Redigera etiketten i listan för att ange provnamnet, en uppmätt vinkel eller ett känt Millerindex som (111). Etiketten sparar det du vet om punkten. Fasidentifiering och toppanpassning kräver separata analyser.",
+    "exportTitle": "Ladda ner XRD-diagrammet med etiketter",
+    "exportBody": "Ladda ner SVG sparar kurvan och dess aktuella etiketter som en vektorbild för exempelvis en rapport eller presentation. Etiketternas text kan redigeras i ett vektorprogram. Kontrollera axlarna, enheten för 2θ och etiketterna innan du använder figuren.",
+    "sources": "Källor"
+  }
+}

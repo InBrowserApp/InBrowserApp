@@ -1,0 +1,4 @@
+{
+  "name": "Annotera röntgendiffraktogram (XRD)",
+  "description": "Rita ett röntgendiffraktogram från CSV-, XY- eller XYE-data. Välj uppmätta 2θ-punkter, märk ut diffraktionstoppar och ladda ner det kommenterade diagrammet som SVG."
+}

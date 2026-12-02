@@ -3588,6 +3588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
+    category: "misc",
+    name: "أداة وسم قمم حيود الأشعة السينية (XRD)",
+    slug: "xrd-pattern-annotator",
+  },
+  {
     category: "crypto",
     name: "تجزئة xxHash (XXH3 128) للنص أو الملف",
     slug: "xxhash-xxh3-128-hash-text-or-file",

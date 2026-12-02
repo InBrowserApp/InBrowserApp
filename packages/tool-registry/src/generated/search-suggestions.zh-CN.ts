@@ -3588,6 +3588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
+    category: "misc",
+    name: "X 射线衍射图谱标注工具",
+    slug: "xrd-pattern-annotator",
+  },
+  {
     category: "crypto",
     name: "xxHash (XXH3 128) 哈希文本或文件",
     slug: "xxhash-xxh3-128-hash-text-or-file",

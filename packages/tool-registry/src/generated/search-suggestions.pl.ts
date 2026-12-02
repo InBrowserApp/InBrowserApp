@@ -3588,6 +3588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
+    category: "misc",
+    name: "Oznaczanie pików na dyfraktogramie XRD",
+    slug: "xrd-pattern-annotator",
+  },
+  {
     category: "crypto",
     name: "Hash xxHash (XXH3 128) tekstu lub pliku",
     slug: "xxhash-xxh3-128-hash-text-or-file",

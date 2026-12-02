@@ -1,0 +1,4 @@
+{
+  "name": "Röntgendiffraktogramme beschriften",
+  "description": "Zeichne ein Röntgendiffraktogramm (XRD) aus CSV-, XY- oder XYE-Daten. Wähle gemessene 2θ-Werte aus, beschrifte Beugungsreflexe und lade das Diagramm als SVG herunter."
+}

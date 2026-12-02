@@ -1,0 +1,4 @@
+{
+  "name": "XRD Grafiği Etiketleme Aracı",
+  "description": "CSV, XY veya XYE verilerinden X ışını kırınım (XRD) grafiği çizin. Ölçülen 2θ noktalarını seçin, kırınım piklerini etiketleyin ve grafiği SVG olarak indirin."
+}

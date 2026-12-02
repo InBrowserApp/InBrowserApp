@@ -1,0 +1,32 @@
+{
+  "open": "Buka fail data",
+  "paste": "Tampal data",
+  "example": "Muatkan contoh",
+  "exampleName": "Contoh corak sintetik",
+  "pastedName": "Corak daripada data yang ditampal",
+  "pasteHint": "Tampal lajur sudut dan keamatan. Baris tajuk adalah pilihan.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Plot data",
+  "invalidData": "Gunakan sekurang-kurangnya dua sudut 2θ yang berbeza dengan nilai keamatan berangka dalam lajur kedua.",
+  "invalidRow": "Semak sudut dan keamatan pada baris {line}.",
+  "tooLarge": "Gunakan fail data bersaiz kurang daripada 8 MB dengan maksimum 200,000 titik.",
+  "readFailed": "Fail tidak dapat dibaca. Cuba tampal data.",
+  "chart": "Keamatan pembelauan sinar-X melawan sudut 2θ",
+  "angle": "Sudut",
+  "intensity": "Keamatan",
+  "angleHint": "Pilih titik pada lengkung atau masukkan sudut 2θ bagi titik itu.",
+  "add": "Tambah label",
+  "labels": "Label puncak",
+  "label": "Label pada {angle}",
+  "remove": "Buang label pada {angle}",
+  "download": "Muat turun SVG",
+  "article": {
+    "importTitle": "Plot corak pembelauan sinar-X bagi sampel serbuk",
+    "importBody": "Buka fail CSV, XY, XYE atau teks biasa, atau tampal lajur datanya. Masukkan sudut 2θ dalam darjah pada lajur pertama dan keamatan pada lajur kedua. Anda boleh menambah baris tajuk dengan nama lajur sudut dan keamatan. Bagi data XYE tiga lajur, lajur ketiga mengandungi ketidakpastian ukuran dan graf menggunakan dua lajur pertama. Anda boleh terus melabelkan puncak pada contoh corak sintetik.",
+    "labelTitle": "Labelkan puncak pada sudut yang diukur",
+    "labelBody": "Pilih titik pada graf atau masukkan sudut 2θ untuk memilih titik yang diukur. Baca nilai keamatannya, kemudian pilih Tambah label. Sunting label dalam senarai puncak untuk memasukkan nama sampel, sudut yang diukur atau indeks Miller yang diketahui seperti (111). Label merekodkan maklumat yang anda ketahui tentang titik tersebut. Pengenalpastian fasa dan pemadanan lengkung puncak memerlukan analisis berasingan.",
+    "exportTitle": "Muat turun graf XRD beranotasi",
+    "exportBody": "Gunakan Muat turun SVG untuk menyimpan graf garisan bersama label semasanya sebagai imej vektor bagi laporan atau slaid. Teks label masih boleh disunting dalam editor vektor. Semak paksi, unit 2θ dan label sebelum menggunakan rajah.",
+    "sources": "Rujukan"
+  }
+}

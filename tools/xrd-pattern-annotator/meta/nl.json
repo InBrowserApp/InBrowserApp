@@ -1,0 +1,4 @@
+{
+  "name": "XRD-diffractogram annoteren",
+  "description": "Maak een diffractogram van röntgendiffractiegegevens in CSV-, XY- of XYE-formaat. Selecteer gemeten 2θ-punten, label diffractiepieken en download de grafiek als SVG."
+}

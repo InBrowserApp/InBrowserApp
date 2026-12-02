@@ -1,0 +1,4 @@
+{
+  "name": "Alat Anotasi Corak XRD",
+  "description": "Plot corak pembelauan sinar-X daripada data CSV, XY atau XYE. Pilih titik ukuran 2θ, labelkan puncak pembelauan dan muat turun graf beranotasi sebagai SVG."
+}

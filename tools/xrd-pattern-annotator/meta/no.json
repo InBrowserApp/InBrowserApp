@@ -1,0 +1,4 @@
+{
+  "name": "Merking av XRD-diffraktogrammer",
+  "description": "Tegn et røntgendiffraktogram fra data i CSV-, XY- eller XYE-format. Velg målte 2θ-punkter, merk diffraksjonstopper og last ned diagrammet som SVG."
+}

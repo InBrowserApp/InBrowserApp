@@ -1,0 +1,32 @@
+{
+  "open": "Otwórz plik z danymi",
+  "paste": "Wklej dane",
+  "example": "Wczytaj przykład",
+  "exampleName": "Przykładowy dyfraktogram z danych syntetycznych",
+  "pastedName": "Dyfraktogram z wklejonych danych",
+  "pasteHint": "Wklej kolumnę z kątami i kolumnę z intensywnością. Nagłówek jest opcjonalny.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Utwórz wykres",
+  "invalidData": "Podaj co najmniej dwa różne kąty 2θ i wpisz odpowiadające im wartości liczbowe intensywności w drugiej kolumnie.",
+  "invalidRow": "Sprawdź kąt i intensywność w wierszu {line}.",
+  "tooLarge": "Użyj pliku mniejszego niż 8 MB, który zawiera najwyżej 200 000 punktów.",
+  "readFailed": "Nie udało się odczytać pliku. Spróbuj wkleić dane.",
+  "chart": "Intensywność dyfrakcji rentgenowskiej w zależności od kąta 2θ",
+  "angle": "Kąt",
+  "intensity": "Intensywność",
+  "angleHint": "Wybierz punkt na krzywej lub wpisz jego kąt 2θ.",
+  "add": "Dodaj etykietę",
+  "labels": "Etykiety pików",
+  "label": "Etykieta przy kącie {angle}",
+  "remove": "Usuń etykietę przy kącie {angle}",
+  "download": "Pobierz SVG",
+  "article": {
+    "importTitle": "Narysuj dyfraktogram rentgenowski z pomiaru proszkowego",
+    "importBody": "Otwórz plik CSV, XY, XYE lub zwykły plik tekstowy albo wklej dane w kolumnach. W pierwszej kolumnie podaj kąt 2θ w stopniach, a w drugiej intensywność. Możesz dodać wiersz nagłówka z nazwami kolumn. W trójkolumnowym pliku XYE trzecia kolumna zawiera niepewność pomiaru. Wykres powstaje na podstawie pierwszych dwóch kolumn. Przykładowy dyfraktogram zawiera dane syntetyczne i jest gotowy do oznaczania pików.",
+    "labelTitle": "Oznacz piki przy zmierzonych kątach",
+    "labelBody": "Wybierz punkt na wykresie lub wpisz kąt 2θ, aby wskazać punkt pomiarowy. Odczytaj jego intensywność i wybierz „Dodaj etykietę”. Edytuj etykietę na liście pików, aby wpisać nazwę próbki, zmierzony kąt lub znane wskaźniki Millera, np. (111). Etykieta pozwala zachować informacje o wybranym punkcie. Identyfikacja faz i dopasowanie profili pików wymagają osobnej analizy.",
+    "exportTitle": "Pobierz dyfraktogram XRD z etykietami",
+    "exportBody": "Przycisk „Pobierz SVG” zapisuje wykres liniowy z bieżącymi etykietami jako grafikę wektorową do raportu lub prezentacji. Tekst etykiet można dalej edytować w programach do grafiki wektorowej. Przed użyciem wykresu sprawdź osie, jednostkę kąta 2θ i treść etykiet.",
+    "sources": "Materiały źródłowe"
+  }
+}

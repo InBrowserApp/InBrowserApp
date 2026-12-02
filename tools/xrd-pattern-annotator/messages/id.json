@@ -1,0 +1,32 @@
+{
+  "open": "Buka file data",
+  "paste": "Tempel data",
+  "example": "Muat contoh",
+  "exampleName": "Contoh pola sintetis",
+  "pastedName": "Pola dari data yang ditempel",
+  "pasteHint": "Tempelkan kolom sudut dan intensitas. Baris judul kolom bersifat opsional.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Buat grafik",
+  "invalidData": "Gunakan setidaknya dua sudut 2θ yang berbeda dengan nilai intensitas berupa angka di kolom kedua.",
+  "invalidRow": "Periksa sudut dan intensitas pada baris {line}.",
+  "tooLarge": "Gunakan file data berukuran kurang dari 8 MB dan berisi paling banyak 200.000 titik.",
+  "readFailed": "File tidak dapat dibaca. Coba tempelkan datanya.",
+  "chart": "Intensitas difraksi sinar-X terhadap sudut 2θ",
+  "angle": "Sudut",
+  "intensity": "Intensitas",
+  "angleHint": "Pilih titik pada kurva atau masukkan sudut 2θ-nya.",
+  "add": "Tambahkan label",
+  "labels": "Label puncak",
+  "label": "Label pada {angle}",
+  "remove": "Hapus label pada {angle}",
+  "download": "Unduh SVG",
+  "article": {
+    "importTitle": "Buat grafik difraksi sinar-X untuk sampel serbuk",
+    "importBody": "Buka file CSV, XY, XYE, atau teks biasa. Anda juga dapat menempelkan kolom datanya. Gunakan 2θ dalam derajat di kolom pertama dan intensitas di kolom kedua. Judul kolom sudut dan intensitas boleh disertakan. Untuk data XYE dengan tiga kolom, kolom ketiga berisi ketidakpastian pengukuran dan grafik hanya menggunakan dua kolom pertama. Contoh pola menggunakan data sintetis dan siap diberi anotasi.",
+    "labelTitle": "Beri label puncak pada sudut hasil pengukuran",
+    "labelBody": "Pilih titik pada grafik atau masukkan sudut 2θ untuk memilih satu titik pengukuran. Baca intensitasnya, lalu pilih Tambahkan label. Edit teks di daftar label puncak untuk memasukkan nama sampel, sudut pengukuran, atau indeks Miller yang diketahui, misalnya (111). Label mencatat informasi yang Anda ketahui tentang titik tersebut. Identifikasi fasa dan pencocokan profil puncak memerlukan analisis tersendiri.",
+    "exportTitle": "Unduh grafik XRD beranotasi",
+    "exportBody": "Unduh SVG menyimpan grafik garis beserta labelnya sebagai gambar vektor untuk laporan atau slide. Teks label tetap dapat diedit dalam editor vektor. Periksa sumbu, satuan 2θ, dan label sebelum menggunakan gambar.",
+    "sources": "Referensi"
+  }
+}

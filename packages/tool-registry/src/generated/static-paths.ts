@@ -65966,6 +65966,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "xrd-pattern-annotator",
+    language: "ar",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "de",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "en",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "es",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "fr",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "he",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "hi",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "id",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "it",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "ja",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "ko",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "ms",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "nl",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "no",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "pl",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "pt",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "ru",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "sv",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "th",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "tr",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "vi",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "zh-CN",
+  },
+  {
+    slug: "xrd-pattern-annotator",
+    language: "zh-TW",
+  },
+  {
     slug: "xxhash-xxh3-128-hash-text-or-file",
     language: "ar",
   },

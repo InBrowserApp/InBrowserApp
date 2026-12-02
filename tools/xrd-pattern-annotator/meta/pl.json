@@ -1,0 +1,4 @@
+{
+  "name": "Oznaczanie pików na dyfraktogramie XRD",
+  "description": "Narysuj dyfraktogram rentgenowski z danych CSV, XY lub XYE. Wybierz punkty przy zmierzonych kątach 2θ, dodaj etykiety pików dyfrakcyjnych i pobierz wykres jako SVG."
+}

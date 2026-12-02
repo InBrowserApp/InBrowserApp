@@ -3588,6 +3588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
+    category: "misc",
+    name: "เครื่องมือใส่ป้ายกำกับพีก XRD",
+    slug: "xrd-pattern-annotator",
+  },
+  {
     category: "crypto",
     name: "แฮช xxHash (XXH3 128) ข้อความหรือไฟล์",
     slug: "xxhash-xxh3-128-hash-text-or-file",

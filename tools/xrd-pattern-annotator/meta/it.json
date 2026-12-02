@@ -1,0 +1,4 @@
+{
+  "name": "Annotatore di diffrattogrammi XRD",
+  "description": "Traccia un diffrattogramma a raggi X da dati CSV, XY o XYE. Seleziona i punti misurati a diversi angoli 2θ, etichetta i picchi di diffrazione e scarica il grafico annotato in formato SVG."
+}

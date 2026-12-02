@@ -1,0 +1,35 @@
+---
+import { resolveLocale, type ToolMeta } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import Client from "./client"
+import type English from "./messages/en.json"
+
+interface Props { lang: string }
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(
+  import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const { article, ...messages } = resolveLocale<typeof English>(
+  import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
+  lang
+)!
+---
+
+<ToolPageShell title={meta.name} description={meta.description}>
+  <Client client:load messages={messages} lang={lang} />
+  <ToolArticle>
+    <h2>{article.importTitle}</h2>
+    <p>{article.importBody}</p>
+    <h2>{article.labelTitle}</h2>
+    <p>{article.labelBody}</p>
+    <h2>{article.exportTitle}</h2>
+    <p>{article.exportBody}</p>
+    <h3>{article.sources}</h3>
+    <ul>
+      <li><a href="https://11bm.xray.aps.anl.gov/users/filetypes">Argonne 11-BM diffraction data formats</a></li>
+      <li><a href="https://it.iucr.org/Gb/ch4o6v0001/Ipd_background.x_coordinate.html">IUCr powder dictionary</a></li>
+    </ul>
+  </ToolArticle>
+</ToolPageShell>

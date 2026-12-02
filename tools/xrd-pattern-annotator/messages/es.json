@@ -1,0 +1,32 @@
+{
+  "open": "Abrir archivo de datos",
+  "paste": "Pegar datos",
+  "example": "Cargar ejemplo",
+  "exampleName": "Difractograma sintético de ejemplo",
+  "pastedName": "Difractograma de datos pegados",
+  "pasteHint": "Pega las columnas de ángulo e intensidad. La fila de encabezados es opcional.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Representar datos",
+  "invalidData": "Usa al menos dos ángulos 2θ distintos con intensidades numéricas en la segunda columna.",
+  "invalidRow": "Revisa el ángulo y la intensidad en la línea {line}.",
+  "tooLarge": "Usa un archivo de menos de 8 MB con un máximo de 200 000 puntos.",
+  "readFailed": "No se pudo leer el archivo. Prueba a pegar los datos.",
+  "chart": "Intensidad de difracción de rayos X en función del ángulo 2θ",
+  "angle": "Ángulo",
+  "intensity": "Intensidad",
+  "angleHint": "Selecciona un punto de la curva o introduce su ángulo 2θ.",
+  "add": "Añadir etiqueta",
+  "labels": "Etiquetas de picos",
+  "label": "Etiqueta en {angle}",
+  "remove": "Quitar etiqueta en {angle}",
+  "download": "Descargar SVG",
+  "article": {
+    "importTitle": "Traza un difractograma de rayos X de una muestra en polvo",
+    "importBody": "Abre un archivo CSV, XY, XYE o de texto sin formato, o pega sus columnas. Usa el ángulo 2θ en grados en la primera columna y la intensidad en la segunda. Puedes incluir una fila de encabezados con los nombres de las columnas. En los archivos XYE de tres columnas, la tercera contiene la incertidumbre de la medida y la gráfica usa las dos primeras. El difractograma de ejemplo contiene datos sintéticos y está listo para anotar.",
+    "labelTitle": "Etiqueta los picos en los ángulos medidos",
+    "labelBody": "Selecciona un punto de la gráfica o introduce el ángulo 2θ para elegir un punto medido. Consulta su intensidad y selecciona Añadir etiqueta. Edita la etiqueta en la lista de picos para incluir el nombre de la muestra, un ángulo medido o los índices de Miller de un plano conocido, por ejemplo (111). La etiqueta recoge la información que ya tienes sobre el punto. La identificación de fases y el ajuste de picos requieren un análisis aparte.",
+    "exportTitle": "Descarga el difractograma anotado",
+    "exportBody": "Descargar SVG guarda la curva y sus etiquetas actuales como imagen vectorial para un informe o una diapositiva. Puedes editar el texto de las etiquetas en editores vectoriales. Revisa los ejes, las unidades de 2θ y las etiquetas antes de usar la figura.",
+    "sources": "Referencias"
+  }
+}

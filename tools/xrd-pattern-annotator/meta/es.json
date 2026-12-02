@@ -1,0 +1,4 @@
+{
+  "name": "Anotador de difractogramas (DRX)",
+  "description": "Traza un difractograma de rayos X a partir de datos CSV, XY o XYE. Selecciona puntos medidos en 2θ, etiqueta los picos de difracción y descarga la gráfica anotada en SVG."
+}
