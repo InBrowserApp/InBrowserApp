@@ -233,6 +233,7 @@ export default function GoSgfEditor({ messages }: { messages: Messages }) {
             <Textarea
               id={commentId}
               rows={3}
+              className="field-sizing-fixed resize-y"
               placeholder={messages.commentPlaceholder}
               value={node.data.C?.[0] ?? ""}
               onChange={(event) =>

@@ -67,7 +67,7 @@ export function Board({
     >
       <div
         aria-hidden="true"
-        className="absolute inset-x-[5.5%] top-[1.55%] grid items-center text-center font-mono text-[clamp(6px,1.5vw,11px)] leading-none font-semibold"
+        className="absolute inset-x-[5.5%] top-[1.55%] grid items-center text-center font-mono text-[clamp(8px,1.8vw,11px)] leading-none font-semibold"
         style={{ gridTemplateColumns: grid.gridTemplateColumns }}
       >
         {Array.from(FILES.slice(0, size), (file) => (
@@ -76,7 +76,7 @@ export function Board({
       </div>
       <div
         aria-hidden="true"
-        className="absolute inset-y-[5.5%] left-[1.25%] grid items-center font-mono text-[clamp(6px,1.5vw,11px)] leading-none font-semibold"
+        className="absolute inset-y-[5.5%] left-[1.25%] grid items-center font-mono text-[clamp(8px,1.8vw,11px)] leading-none font-semibold"
         style={{ gridTemplateRows: grid.gridTemplateRows }}
       >
         {stones.map((_, index) => (

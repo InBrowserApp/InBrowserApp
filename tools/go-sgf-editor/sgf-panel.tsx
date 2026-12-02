@@ -73,7 +73,7 @@ export function SgfPanel({
         dir="ltr"
         spellCheck={false}
         aria-describedby={`${id}-hint`}
-        className="min-h-28 resize-y font-mono text-xs"
+        className="field-sizing-fixed min-h-28 resize-y font-mono text-xs"
         value={draft ?? source}
         onChange={(event) => onEdit(event.target.value)}
       />
