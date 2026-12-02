@@ -159,6 +159,7 @@ export {
   Shield,
   Signature,
   Sparkles,
+  Spade,
   Split,
   Square,
   Table2,

@@ -403,6 +403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "misc",
+    name: "브리지 핸드·딜 편집기",
+    slug: "bridge-hand-editor",
+  },
+  {
     category: "video",
     name: "브라우저 미디어 코덱 지원 확인",
     slug: "browser-media-codec-test",

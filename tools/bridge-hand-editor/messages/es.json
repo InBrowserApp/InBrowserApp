@@ -1,0 +1,40 @@
+{
+  "board": "Reparto de bridge",
+  "seats": { "N": "Norte", "E": "Este", "S": "Sur", "W": "Oeste" },
+  "suits": {
+    "S": "Picas",
+    "H": "Corazones",
+    "D": "Diamantes",
+    "C": "Tréboles"
+  },
+  "vulnerabilities": {
+    "None": "Ninguna pareja",
+    "NS": "Norte–Sur",
+    "EW": "Este–Oeste",
+    "All": "Ambas parejas",
+    "?": "Sin especificar"
+  },
+  "dealer": "Dador",
+  "vulnerability": "Vulnerabilidad",
+  "unspecified": "Sin especificar",
+  "count": "{count}/13 cartas",
+  "points": "{points} PH",
+  "card": "{rank} de {suit}",
+  "pickingFor": "Cartas para {seat}",
+  "pickHint": "Selecciona una mano y luego una carta para asignarla. Si la carta ya está en esa mano, selecciónala otra vez para quitarla.",
+  "nothingAssigned": "Sin cartas asignadas",
+  "handFull": "Esta mano ya tiene 13 cartas. Quita una carta o elige otra mano.",
+  "clear": "Vaciar reparto",
+  "undo": "Deshacer",
+  "example": "Probar ejemplo",
+  "openPbn": "Abrir archivo",
+  "loadPbn": "Cargar PBN",
+  "discardDraft": "Descartar cambios del texto",
+  "copyPbn": "Copiar PBN",
+  "downloadPbn": "Descargar PBN",
+  "pbnHint": "Pega un registro PBN o el valor de su etiqueta Deal y cárgalo para actualizar la mesa.",
+  "invalidPbn": "Comprueba que el PBN contiene un solo reparto y que ninguna carta aparece más de una vez.",
+  "fileError": "No se pudo leer el archivo. Intenta abrirlo de nuevo o pega el texto PBN.",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

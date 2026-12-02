@@ -87,6 +87,7 @@
     "@tool/bpmn-editor": "workspace:*",
     "@tool/bpmn-to-pdf-converter": "workspace:*",
     "@tool/bpmn-viewer": "workspace:*",
+    "@tool/bridge-hand-editor": "workspace:*",
     "@tool/browser-media-codec-test": "workspace:*",
     "@tool/business-days-calculator": "workspace:*",
     "@tool/cad-measurement": "workspace:*",

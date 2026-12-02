@@ -403,6 +403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "misc",
+    name: "محرّر توزيعات البريدج",
+    slug: "bridge-hand-editor",
+  },
+  {
     category: "video",
     name: "اختبار ترميزات الوسائط في المتصفّح",
     slug: "browser-media-codec-test",

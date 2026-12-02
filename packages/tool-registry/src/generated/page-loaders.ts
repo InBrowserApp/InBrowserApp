@@ -107,6 +107,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bpmn-editor": () => import("@tool/bpmn-editor/page"),
   "bpmn-to-pdf-converter": () => import("@tool/bpmn-to-pdf-converter/page"),
   "bpmn-viewer": () => import("@tool/bpmn-viewer/page"),
+  "bridge-hand-editor": () => import("@tool/bridge-hand-editor/page"),
   "browser-media-codec-test": () =>
     import("@tool/browser-media-codec-test/page"),
   "business-days-calculator": () =>

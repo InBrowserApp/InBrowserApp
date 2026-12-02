@@ -7362,6 +7362,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bridge-hand-editor",
+    language: "ar",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "de",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "en",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "es",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "fr",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "he",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "hi",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "id",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "it",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "ja",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "ko",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "ms",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "nl",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "no",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "pl",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "pt",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "ru",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "sv",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "th",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "tr",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "vi",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "bridge-hand-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "browser-media-codec-test",
     language: "ar",
   },
