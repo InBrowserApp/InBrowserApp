@@ -819,6 +819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "DWG SVG 変換",
+    slug: "dwg-to-svg-converter",
+  },
+  {
+    category: "3d-cad",
     name: "DWG ビューアー",
     slug: "dwg-viewer",
   },

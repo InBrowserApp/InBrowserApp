@@ -1,0 +1,4 @@
+{
+  "name": "DWG-zu-SVG-Konverter",
+  "description": "Wandle 2D-DWG-Zeichnungen im Browser in SVG um. Prüfe die Geometrie aus dem Modellbereich, wähle die gewünschten CAD-Layer und lade eine skalierbare Vektordatei herunter."
+}

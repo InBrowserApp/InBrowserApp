@@ -1,0 +1,18 @@
+{
+  "open": "Öppna DWG-fil",
+  "change": "Byt DWG-fil",
+  "drop": "Släpp en DWG-ritning här",
+  "example": "Prova ett exempel",
+  "privacy": "Din fil stannar på den här enheten.",
+  "reading": "Läser ritningen…",
+  "failed": "Det gick inte att läsa DWG-ritningen. Prova en annan kopia eller spara ritningen som en ny DWG-fil i ditt CAD-program.",
+  "empty": "Ritningen innehåller ingen geometri i modellutrymmet som stöds för export.",
+  "layers": "Lager",
+  "selectAll": "Markera alla",
+  "clear": "Rensa markering",
+  "preview": "Förhandsvisning av SVG",
+  "noLayers": "Markera minst ett lager för att förhandsgranska och ladda ner.",
+  "size": "Ritningens mått",
+  "fileUnits": "ritningsenheter",
+  "download": "Ladda ner SVG"
+}

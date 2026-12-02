@@ -1,0 +1,18 @@
+{
+  "open": "DWG dosyası aç",
+  "change": "DWG dosyasını değiştir",
+  "drop": "DWG çizimini buraya bırakın",
+  "example": "Örnek dene",
+  "privacy": "Dosyanız cihazınızda kalır.",
+  "reading": "Çizim okunuyor…",
+  "failed": "Bu DWG çizimi okunamadı. Başka bir kopyasını deneyin veya CAD yazılımınızda yeni bir DWG dosyası olarak kaydedin.",
+  "empty": "Bu çizimin model alanında dışa aktarılabilecek, desteklenen geometri yok.",
+  "layers": "Katmanlar",
+  "selectAll": "Tümünü seç",
+  "clear": "Seçimi temizle",
+  "preview": "SVG önizlemesi",
+  "noLayers": "Önizlemek ve indirmek için en az bir katman seçin.",
+  "size": "Çizim boyutları",
+  "fileUnits": "çizim birimi",
+  "download": "SVG indir"
+}

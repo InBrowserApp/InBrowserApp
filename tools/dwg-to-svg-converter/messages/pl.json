@@ -1,0 +1,18 @@
+{
+  "open": "Otwórz plik DWG",
+  "change": "Zmień plik DWG",
+  "drop": "Upuść tutaj rysunek DWG",
+  "example": "Wypróbuj przykład",
+  "privacy": "Plik pozostaje na Twoim urządzeniu.",
+  "reading": "Odczytywanie rysunku…",
+  "failed": "Nie udało się odczytać rysunku DWG. Wypróbuj inną kopię lub zapisz rysunek jako nowy plik DWG w programie CAD.",
+  "empty": "W obszarze modelu brakuje geometrii obsługiwanej podczas eksportu.",
+  "layers": "Warstwy",
+  "selectAll": "Zaznacz wszystko",
+  "clear": "Wyczyść zaznaczenie",
+  "preview": "Podgląd SVG",
+  "noLayers": "Zaznacz co najmniej jedną warstwę, aby wyświetlić podgląd i pobrać plik.",
+  "size": "Wymiary rysunku",
+  "fileUnits": "jednostki rysunku",
+  "download": "Pobierz SVG"
+}

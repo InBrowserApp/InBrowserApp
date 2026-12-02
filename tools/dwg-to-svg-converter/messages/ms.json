@@ -1,0 +1,18 @@
+{
+  "open": "Buka fail DWG",
+  "change": "Ganti fail DWG",
+  "drop": "Letakkan lukisan DWG di sini",
+  "example": "Cuba contoh",
+  "privacy": "Fail kekal pada peranti anda.",
+  "reading": "Membaca lukisan…",
+  "failed": "Lukisan DWG ini tidak dapat dibaca. Cuba salinan lain atau simpan sebagai fail DWG baharu dalam perisian CAD anda.",
+  "empty": "Lukisan ini tidak mempunyai geometri ruang model yang disokong untuk dieksport.",
+  "layers": "Lapisan",
+  "selectAll": "Pilih semua",
+  "clear": "Kosongkan pilihan",
+  "preview": "Pratonton SVG",
+  "noLayers": "Pilih sekurang-kurangnya satu lapisan untuk pratonton dan muat turun.",
+  "size": "Saiz lukisan",
+  "fileUnits": "unit lukisan",
+  "download": "Muat turun SVG"
+}

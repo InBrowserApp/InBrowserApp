@@ -213,6 +213,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "duration-calculator": () => import("@tool/duration-calculator/page"),
   "dwg-to-dxf-converter": () => import("@tool/dwg-to-dxf-converter/page"),
   "dwg-to-pdf-converter": () => import("@tool/dwg-to-pdf-converter/page"),
+  "dwg-to-svg-converter": () => import("@tool/dwg-to-svg-converter/page"),
   "dwg-viewer": () => import("@tool/dwg-viewer/page"),
   "dxf-drawing-comparison": () => import("@tool/dxf-drawing-comparison/page"),
   "dxf-to-pdf-converter": () => import("@tool/dxf-to-pdf-converter/page"),

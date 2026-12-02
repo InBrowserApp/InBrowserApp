@@ -1,0 +1,18 @@
+{
+  "open": "Open DWG file",
+  "change": "Change DWG file",
+  "drop": "Drop a DWG drawing here",
+  "example": "Try an example",
+  "privacy": "Your file stays on this device.",
+  "reading": "Reading drawing\u2026",
+  "failed": "Could not read this DWG drawing. Try another copy or save it as a new DWG in your CAD app.",
+  "empty": "This drawing has no supported model-space geometry to export.",
+  "layers": "Layers",
+  "selectAll": "Select all",
+  "clear": "Clear selection",
+  "preview": "SVG preview",
+  "noLayers": "Select at least one layer to preview and download.",
+  "size": "Drawing size",
+  "fileUnits": "drawing units",
+  "download": "Download SVG"
+}

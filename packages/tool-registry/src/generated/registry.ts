@@ -21435,6 +21435,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "dwg-to-svg-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "arrow-left-right",
+    tags: [
+      "dwg",
+      "svg",
+      "autocad",
+      "cad",
+      "vector",
+      "drawing",
+      "layers",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل DWG إلى SVG",
+        description:
+          "حوّل رسومات DWG ثنائية الأبعاد إلى SVG في متصفحك. عاين الأشكال من مساحة النموذج، واختر طبقات CAD التي تريد الاحتفاظ بها، ونزّل ملفًا متجهيًا يمكنك تكبيره دون فقدان الوضوح.",
+      },
+      de: {
+        name: "DWG-zu-SVG-Konverter",
+        description:
+          "Wandle 2D-DWG-Zeichnungen im Browser in SVG um. Prüfe die Geometrie aus dem Modellbereich, wähle die gewünschten CAD-Layer und lade eine skalierbare Vektordatei herunter.",
+      },
+      en: {
+        name: "DWG to SVG Converter",
+        description:
+          "Convert 2D DWG drawings to SVG in your browser. Preview model-space geometry, choose which CAD layers to keep, and download a scalable vector file.",
+      },
+      es: {
+        name: "Conversor de DWG a SVG",
+        description:
+          "Convierte dibujos DWG 2D a SVG en tu navegador. Revisa la geometría del espacio modelo, elige las capas CAD que quieres conservar y descarga un archivo vectorial escalable.",
+      },
+      fr: {
+        name: "Convertisseur DWG en SVG",
+        description:
+          "Convertissez des dessins DWG 2D en SVG dans votre navigateur. Prévisualisez la géométrie de l’espace objet, choisissez les calques de CAO à conserver et téléchargez un fichier vectoriel redimensionnable.",
+      },
+      he: {
+        name: "ממיר DWG ל־SVG",
+        description:
+          "המירו שרטוטי DWG דו־ממדיים ל־SVG בדפדפן. בדקו את הגאומטריה במרחב המודל בתצוגה מקדימה, בחרו אילו שכבות CAD לכלול והורידו קובץ וקטורי ששומר על חדות בכל קנה מידה.",
+      },
+      hi: {
+        name: "DWG से SVG कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में 2D DWG ड्रॉइंग को SVG में बदलें। मॉडल स्पेस की ज्यामिति का प्रीव्यू देखें, ज़रूरी CAD लेयर चुनें और स्केल बदलने योग्य वेक्टर फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DWG ke SVG",
+        description:
+          "Konversi gambar DWG 2D ke SVG di browser. Pratinjau geometri ruang model, pilih lapisan CAD yang ingin dipertahankan, lalu unduh file vektor yang dapat diubah ukurannya.",
+      },
+      it: {
+        name: "Convertitore da DWG a SVG",
+        description:
+          "Converti disegni DWG 2D in SVG nel browser. Visualizza in anteprima la geometria dello spazio modello, scegli i layer CAD da conservare e scarica un file vettoriale scalabile.",
+      },
+      ja: {
+        name: "DWG SVG 変換",
+        description:
+          "ブラウザーで 2D DWG 図面を SVG に変換します。モデル空間の図形をプレビューし、残す CAD 画層を選んで、拡大縮小可能なベクターファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "DWG SVG 변환기",
+        description:
+          "브라우저에서 2D DWG 도면을 SVG로 변환합니다. 모형 공간 형상을 미리 보고 유지할 CAD 도면층을 선택한 다음 크기를 조절할 수 있는 벡터 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar DWG kepada SVG",
+        description:
+          "Tukar lukisan DWG 2D kepada SVG dalam pelayar. Lihat pratonton geometri ruang model, pilih lapisan CAD yang ingin dikekalkan dan muat turun fail vektor yang boleh diskalakan.",
+      },
+      nl: {
+        name: "DWG naar SVG-converter",
+        description:
+          "Converteer 2D DWG-tekeningen naar SVG in je browser. Bekijk de geometrie uit de modelruimte, kies welke CAD-lagen je wilt behouden en download een schaalbaar vectorbestand.",
+      },
+      no: {
+        name: "DWG til SVG-konverterer",
+        description:
+          "Konverter 2D-tegninger fra DWG til SVG i nettleseren. Forhåndsvis geometrien i modellområdet, velg hvilke CAD-lag du vil beholde, og last ned en skalerbar vektorfil.",
+      },
+      pl: {
+        name: "Konwerter DWG na SVG",
+        description:
+          "Konwertuj rysunki 2D z DWG na SVG w przeglądarce. Obejrzyj geometrię z obszaru modelu, wybierz warstwy CAD do zachowania i pobierz skalowalny plik wektorowy.",
+      },
+      pt: {
+        name: "Conversor de DWG para SVG",
+        description:
+          "Converta desenhos DWG 2D em SVG no navegador. Veja a prévia da geometria do espaço do modelo, escolha as camadas CAD que deseja manter e baixe um arquivo vetorial redimensionável.",
+      },
+      ru: {
+        name: "Конвертер DWG в SVG",
+        description:
+          "Преобразуйте двумерные чертежи DWG в SVG прямо в браузере. Просмотрите геометрию из пространства модели, выберите нужные слои САПР и скачайте масштабируемый векторный файл.",
+      },
+      sv: {
+        name: "DWG till SVG-konverterare",
+        description:
+          "Konvertera 2D-ritningar från DWG till SVG i webbläsaren. Förhandsgranska geometrin i modellutrymmet, välj vilka CAD-lager du vill behålla och ladda ner en skalbar vektorfil.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DWG เป็น SVG",
+        description:
+          "แปลงแบบเขียน DWG 2 มิติเป็น SVG ในเบราว์เซอร์ ดูตัวอย่างรูปทรงในพื้นที่โมเดล เลือกเลเยอร์ CAD ที่ต้องการเก็บ แล้วดาวน์โหลดไฟล์เวกเตอร์ที่ปรับขนาดได้",
+      },
+      tr: {
+        name: "DWG’den SVG’ye Dönüştürücü",
+        description:
+          "2B DWG çizimlerini tarayıcınızda SVG’ye dönüştürün. Model alanındaki geometriyi önizleyin, istediğiniz CAD katmanlarını seçin ve ölçeklenebilir bir vektör dosyası indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DWG sang SVG",
+        description:
+          "Chuyển bản vẽ DWG 2D sang SVG ngay trong trình duyệt. Xem trước hình học trong không gian mô hình, chọn các lớp CAD cần giữ và tải xuống tệp vector có thể thay đổi kích thước.",
+      },
+      "zh-CN": {
+        name: "DWG 转 SVG 转换器",
+        description:
+          "在浏览器中将二维 DWG 图纸转换为 SVG。预览模型空间几何图形，选择要保留的 CAD 图层，然后下载可缩放的矢量文件。",
+      },
+      "zh-TW": {
+        name: "DWG 轉 SVG 轉換器",
+        description:
+          "在瀏覽器中將 2D DWG 圖面轉換為 SVG。預覽模型空間幾何圖形，選擇要保留的 CAD 圖層，然後下載可縮放的向量檔案。",
+      },
+    },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: [
+      "dwg-viewer",
+      "dxf-to-svg-converter",
+      "dwg-to-pdf-converter",
+    ],
+  },
+  {
     slug: "dwg-viewer",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -105971,6 +106110,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "dwg-viewer",
       "dwg-to-dxf-converter",
       "dxf-to-pdf-converter",
+    ],
+  },
+  "dwg-to-svg-converter": {
+    slug: "dwg-to-svg-converter",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "arrow-left-right",
+    tags: [
+      "dwg",
+      "svg",
+      "autocad",
+      "cad",
+      "vector",
+      "drawing",
+      "layers",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل DWG إلى SVG",
+        description:
+          "حوّل رسومات DWG ثنائية الأبعاد إلى SVG في متصفحك. عاين الأشكال من مساحة النموذج، واختر طبقات CAD التي تريد الاحتفاظ بها، ونزّل ملفًا متجهيًا يمكنك تكبيره دون فقدان الوضوح.",
+      },
+      de: {
+        name: "DWG-zu-SVG-Konverter",
+        description:
+          "Wandle 2D-DWG-Zeichnungen im Browser in SVG um. Prüfe die Geometrie aus dem Modellbereich, wähle die gewünschten CAD-Layer und lade eine skalierbare Vektordatei herunter.",
+      },
+      en: {
+        name: "DWG to SVG Converter",
+        description:
+          "Convert 2D DWG drawings to SVG in your browser. Preview model-space geometry, choose which CAD layers to keep, and download a scalable vector file.",
+      },
+      es: {
+        name: "Conversor de DWG a SVG",
+        description:
+          "Convierte dibujos DWG 2D a SVG en tu navegador. Revisa la geometría del espacio modelo, elige las capas CAD que quieres conservar y descarga un archivo vectorial escalable.",
+      },
+      fr: {
+        name: "Convertisseur DWG en SVG",
+        description:
+          "Convertissez des dessins DWG 2D en SVG dans votre navigateur. Prévisualisez la géométrie de l’espace objet, choisissez les calques de CAO à conserver et téléchargez un fichier vectoriel redimensionnable.",
+      },
+      he: {
+        name: "ממיר DWG ל־SVG",
+        description:
+          "המירו שרטוטי DWG דו־ממדיים ל־SVG בדפדפן. בדקו את הגאומטריה במרחב המודל בתצוגה מקדימה, בחרו אילו שכבות CAD לכלול והורידו קובץ וקטורי ששומר על חדות בכל קנה מידה.",
+      },
+      hi: {
+        name: "DWG से SVG कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में 2D DWG ड्रॉइंग को SVG में बदलें। मॉडल स्पेस की ज्यामिति का प्रीव्यू देखें, ज़रूरी CAD लेयर चुनें और स्केल बदलने योग्य वेक्टर फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DWG ke SVG",
+        description:
+          "Konversi gambar DWG 2D ke SVG di browser. Pratinjau geometri ruang model, pilih lapisan CAD yang ingin dipertahankan, lalu unduh file vektor yang dapat diubah ukurannya.",
+      },
+      it: {
+        name: "Convertitore da DWG a SVG",
+        description:
+          "Converti disegni DWG 2D in SVG nel browser. Visualizza in anteprima la geometria dello spazio modello, scegli i layer CAD da conservare e scarica un file vettoriale scalabile.",
+      },
+      ja: {
+        name: "DWG SVG 変換",
+        description:
+          "ブラウザーで 2D DWG 図面を SVG に変換します。モデル空間の図形をプレビューし、残す CAD 画層を選んで、拡大縮小可能なベクターファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "DWG SVG 변환기",
+        description:
+          "브라우저에서 2D DWG 도면을 SVG로 변환합니다. 모형 공간 형상을 미리 보고 유지할 CAD 도면층을 선택한 다음 크기를 조절할 수 있는 벡터 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar DWG kepada SVG",
+        description:
+          "Tukar lukisan DWG 2D kepada SVG dalam pelayar. Lihat pratonton geometri ruang model, pilih lapisan CAD yang ingin dikekalkan dan muat turun fail vektor yang boleh diskalakan.",
+      },
+      nl: {
+        name: "DWG naar SVG-converter",
+        description:
+          "Converteer 2D DWG-tekeningen naar SVG in je browser. Bekijk de geometrie uit de modelruimte, kies welke CAD-lagen je wilt behouden en download een schaalbaar vectorbestand.",
+      },
+      no: {
+        name: "DWG til SVG-konverterer",
+        description:
+          "Konverter 2D-tegninger fra DWG til SVG i nettleseren. Forhåndsvis geometrien i modellområdet, velg hvilke CAD-lag du vil beholde, og last ned en skalerbar vektorfil.",
+      },
+      pl: {
+        name: "Konwerter DWG na SVG",
+        description:
+          "Konwertuj rysunki 2D z DWG na SVG w przeglądarce. Obejrzyj geometrię z obszaru modelu, wybierz warstwy CAD do zachowania i pobierz skalowalny plik wektorowy.",
+      },
+      pt: {
+        name: "Conversor de DWG para SVG",
+        description:
+          "Converta desenhos DWG 2D em SVG no navegador. Veja a prévia da geometria do espaço do modelo, escolha as camadas CAD que deseja manter e baixe um arquivo vetorial redimensionável.",
+      },
+      ru: {
+        name: "Конвертер DWG в SVG",
+        description:
+          "Преобразуйте двумерные чертежи DWG в SVG прямо в браузере. Просмотрите геометрию из пространства модели, выберите нужные слои САПР и скачайте масштабируемый векторный файл.",
+      },
+      sv: {
+        name: "DWG till SVG-konverterare",
+        description:
+          "Konvertera 2D-ritningar från DWG till SVG i webbläsaren. Förhandsgranska geometrin i modellutrymmet, välj vilka CAD-lager du vill behålla och ladda ner en skalbar vektorfil.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DWG เป็น SVG",
+        description:
+          "แปลงแบบเขียน DWG 2 มิติเป็น SVG ในเบราว์เซอร์ ดูตัวอย่างรูปทรงในพื้นที่โมเดล เลือกเลเยอร์ CAD ที่ต้องการเก็บ แล้วดาวน์โหลดไฟล์เวกเตอร์ที่ปรับขนาดได้",
+      },
+      tr: {
+        name: "DWG’den SVG’ye Dönüştürücü",
+        description:
+          "2B DWG çizimlerini tarayıcınızda SVG’ye dönüştürün. Model alanındaki geometriyi önizleyin, istediğiniz CAD katmanlarını seçin ve ölçeklenebilir bir vektör dosyası indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DWG sang SVG",
+        description:
+          "Chuyển bản vẽ DWG 2D sang SVG ngay trong trình duyệt. Xem trước hình học trong không gian mô hình, chọn các lớp CAD cần giữ và tải xuống tệp vector có thể thay đổi kích thước.",
+      },
+      "zh-CN": {
+        name: "DWG 转 SVG 转换器",
+        description:
+          "在浏览器中将二维 DWG 图纸转换为 SVG。预览模型空间几何图形，选择要保留的 CAD 图层，然后下载可缩放的矢量文件。",
+      },
+      "zh-TW": {
+        name: "DWG 轉 SVG 轉換器",
+        description:
+          "在瀏覽器中將 2D DWG 圖面轉換為 SVG。預覽模型空間幾何圖形，選擇要保留的 CAD 圖層，然後下載可縮放的向量檔案。",
+      },
+    },
+    relatedGroups: ["cad-drawings"],
+    relatedTools: [
+      "dwg-viewer",
+      "dxf-to-svg-converter",
+      "dwg-to-pdf-converter",
     ],
   },
   "dwg-viewer": {

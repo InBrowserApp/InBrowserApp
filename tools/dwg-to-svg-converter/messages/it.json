@@ -1,0 +1,18 @@
+{
+  "open": "Apri file DWG",
+  "change": "Cambia file DWG",
+  "drop": "Trascina qui un disegno DWG",
+  "example": "Prova un esempio",
+  "privacy": "Il file resta sul tuo dispositivo.",
+  "reading": "Lettura del disegno…",
+  "failed": "Impossibile leggere questo disegno DWG. Prova con un’altra copia oppure salva il disegno in un nuovo file DWG nel tuo programma CAD.",
+  "empty": "Il disegno non contiene geometria dello spazio modello supportata per l’esportazione.",
+  "layers": "Layer",
+  "selectAll": "Seleziona tutto",
+  "clear": "Deseleziona tutto",
+  "preview": "Anteprima SVG",
+  "noLayers": "Seleziona almeno un layer per visualizzare l’anteprima e scaricare il file.",
+  "size": "Dimensioni del disegno",
+  "fileUnits": "unità del disegno",
+  "download": "Scarica SVG"
+}

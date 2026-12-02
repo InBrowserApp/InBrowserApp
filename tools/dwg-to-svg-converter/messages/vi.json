@@ -1,0 +1,18 @@
+{
+  "open": "Mở tệp DWG",
+  "change": "Đổi tệp DWG",
+  "drop": "Thả bản vẽ DWG vào đây",
+  "example": "Thử ví dụ",
+  "privacy": "Tệp được giữ trên thiết bị của bạn.",
+  "reading": "Đang đọc bản vẽ…",
+  "failed": "Không đọc được bản vẽ DWG này. Hãy thử một bản sao khác hoặc dùng phần mềm CAD để lưu bản vẽ thành tệp DWG mới.",
+  "empty": "Bản vẽ này không có hình học được hỗ trợ trong không gian mô hình để xuất.",
+  "layers": "Lớp",
+  "selectAll": "Chọn tất cả",
+  "clear": "Bỏ chọn",
+  "preview": "Bản xem trước SVG",
+  "noLayers": "Chọn ít nhất một lớp để xem trước và tải xuống.",
+  "size": "Kích thước bản vẽ",
+  "fileUnits": "đơn vị bản vẽ",
+  "download": "Tải xuống SVG"
+}

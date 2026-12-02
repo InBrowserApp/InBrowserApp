@@ -1,0 +1,18 @@
+{
+  "open": "DWG-Datei öffnen",
+  "change": "Andere DWG-Datei öffnen",
+  "drop": "DWG-Zeichnung hier ablegen",
+  "example": "Beispiel ausprobieren",
+  "privacy": "Deine Datei bleibt auf deinem Gerät.",
+  "reading": "Zeichnung wird gelesen …",
+  "failed": "Die DWG-Zeichnung ließ sich nicht lesen. Versuche es mit einer anderen Kopie oder speichere die Zeichnung in deinem CAD-Programm als neue DWG-Datei.",
+  "empty": "Die Zeichnung enthält keine unterstützte Geometrie aus dem Modellbereich, die sich exportieren lässt.",
+  "layers": "Layer",
+  "selectAll": "Alle auswählen",
+  "clear": "Auswahl aufheben",
+  "preview": "SVG-Vorschau",
+  "noLayers": "Wähle mindestens einen Layer für die Vorschau und den Download aus.",
+  "size": "Zeichnungsmaße",
+  "fileUnits": "Zeichnungseinheiten",
+  "download": "SVG herunterladen"
+}

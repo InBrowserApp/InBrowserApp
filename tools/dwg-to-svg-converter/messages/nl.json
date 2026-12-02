@@ -1,0 +1,18 @@
+{
+  "open": "DWG-bestand openen",
+  "change": "Ander DWG-bestand openen",
+  "drop": "Sleep een DWG-tekening hierheen",
+  "example": "Voorbeeld proberen",
+  "privacy": "Je bestand blijft op dit apparaat.",
+  "reading": "Tekening wordt gelezen…",
+  "failed": "De DWG-tekening kon niet worden gelezen. Probeer een andere kopie of sla de tekening in je CAD-programma op als een nieuw DWG-bestand.",
+  "empty": "Deze tekening bevat geen ondersteunde geometrie uit de modelruimte om te exporteren.",
+  "layers": "Lagen",
+  "selectAll": "Alles selecteren",
+  "clear": "Selectie wissen",
+  "preview": "SVG-voorbeeld",
+  "noLayers": "Selecteer ten minste één laag om een voorbeeld te zien en het bestand te downloaden.",
+  "size": "Tekeningafmetingen",
+  "fileUnits": "tekeneenheden",
+  "download": "SVG downloaden"
+}
