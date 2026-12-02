@@ -50418,6 +50418,94 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "ar",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "de",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "en",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "es",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "fr",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "hi",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "id",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "it",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "ja",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "ko",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "ms",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "nl",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "no",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "pl",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "pt",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "ru",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "sv",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "th",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "tr",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "vi",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "zh-TW",
+  },
+  {
     slug: "s3-file-manager",
     language: "ar",
   },

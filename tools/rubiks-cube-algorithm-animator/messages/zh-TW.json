@@ -1,0 +1,22 @@
+{
+  "algorithm": "魔術方塊公式",
+  "setup": "設定步驟（選填）",
+  "setupHint": "播放前，先在已復原的方塊上套用這些步驟。",
+  "apply": "套用步驟",
+  "example": "試用範例",
+  "cube": "魔術方塊預覽",
+  "dragHint": "拖曳方塊即可切換視角。",
+  "loading": "正在載入魔術方塊…",
+  "loadError": "無法載入魔術方塊。請重新載入頁面再試一次。",
+  "play": "播放",
+  "pause": "暫停",
+  "restart": "回到起點",
+  "previous": "上一步",
+  "next": "下一步",
+  "speed": "播放速度",
+  "position": "第 {current} 步，共 {total} 步",
+  "invalid": "請檢查公式記號，例如可輸入 R U R′ U′。",
+  "unsupported": "無法識別 3×3 魔術方塊轉動記號 {move}。",
+  "tooLong": "公式展開後的步驟過多，請先套用較短的一段。",
+  "source": "cubing.js 原始碼（MPL 2.0）"
+}

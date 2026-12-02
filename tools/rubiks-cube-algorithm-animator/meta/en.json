@@ -1,0 +1,4 @@
+{
+  "name": "Rubik’s Cube Algorithm Animator",
+  "description": "Paste a 3×3 Rubik’s Cube algorithm and watch each turn on a draggable 3D cube. Play, pause, step through the moves, or enter setup moves to start from a specific position."
+}

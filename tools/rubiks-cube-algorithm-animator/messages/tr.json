@@ -1,0 +1,22 @@
+{
+  "algorithm": "Algoritma",
+  "setup": "Başlangıç hamleleri (isteğe bağlı)",
+  "setupHint": "Oynatmadan önce çözülmüş küpe uygulanır.",
+  "apply": "Hamleleri uygula",
+  "example": "Örneği dene",
+  "cube": "Küp önizlemesi",
+  "dragHint": "Bakış açısını değiştirmek için küpü sürükleyin.",
+  "loading": "Küp yükleniyor…",
+  "loadError": "Küp yüklenemedi. Yeniden denemek için sayfayı yenileyin.",
+  "play": "Oynat",
+  "pause": "Duraklat",
+  "restart": "Başa dön",
+  "previous": "Önceki hamle",
+  "next": "Sonraki hamle",
+  "speed": "Hız",
+  "position": "Hamle {current} / {total}",
+  "invalid": "Hamle gösterimini kontrol edin. Örneğin R U R′ U′ yazın.",
+  "unsupported": "3×3 küpte {move} hamlesi tanınmıyor.",
+  "tooLong": "Tekrarlar açıldığında hamle dizisi çok uzun oluyor. Daha kısa bir bölüm uygulayın.",
+  "source": "cubing.js kaynak kodu (MPL 2.0)"
+}

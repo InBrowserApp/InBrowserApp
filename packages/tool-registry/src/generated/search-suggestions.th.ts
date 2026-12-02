@@ -2743,6 +2743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
+    category: "misc",
+    name: "แอนิเมชันสูตรรูบิค",
+    slug: "rubiks-cube-algorithm-animator",
+  },
+  {
     category: "developer",
     name: "โปรแกรมจัดการไฟล์ S3",
     slug: "s3-file-manager",

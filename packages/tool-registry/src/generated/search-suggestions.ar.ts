@@ -2743,6 +2743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
+    category: "misc",
+    name: "محاكي خوارزميات مكعب روبيك",
+    slug: "rubiks-cube-algorithm-animator",
+  },
+  {
     category: "developer",
     name: "مدير ملفات S3",
     slug: "s3-file-manager",

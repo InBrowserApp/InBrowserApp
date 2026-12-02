@@ -1,0 +1,22 @@
+{
+  "algorithm": "Algoritmo",
+  "setup": "Movimentos de preparação (opcionais)",
+  "setupHint": "São aplicados ao cubo resolvido antes da reprodução.",
+  "apply": "Aplicar movimentos",
+  "example": "Testar exemplo",
+  "cube": "Prévia do cubo",
+  "dragHint": "Arraste o cubo para mudar o ângulo de visão.",
+  "loading": "Carregando cubo…",
+  "loadError": "Não foi possível carregar o cubo. Recarregue a página para tentar de novo.",
+  "play": "Reproduzir",
+  "pause": "Pausar",
+  "restart": "Voltar ao início",
+  "previous": "Movimento anterior",
+  "next": "Próximo movimento",
+  "speed": "Velocidade",
+  "position": "Movimento {current} de {total}",
+  "invalid": "Confira a notação. Por exemplo, digite R U R′ U′.",
+  "unsupported": "O movimento {move} não é reconhecido no cubo 3×3.",
+  "tooLong": "A sequência fica longa demais com todas as repetições. Aplique um trecho mais curto.",
+  "source": "Código-fonte do cubing.js (MPL 2.0)"
+}

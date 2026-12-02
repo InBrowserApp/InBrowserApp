@@ -1,0 +1,22 @@
+{
+  "algorithm": "Algoritme",
+  "setup": "Trekk for startstillingen (valgfritt)",
+  "setupHint": "Disse trekkene utføres på en løst kube før avspilling.",
+  "apply": "Bruk trekkene",
+  "example": "Prøv et eksempel",
+  "cube": "Kubevisning",
+  "dragHint": "Dra i kuben for å se den fra en annen vinkel.",
+  "loading": "Laster kuben …",
+  "loadError": "Kunne ikke laste inn kuben. Last inn siden på nytt for å prøve igjen.",
+  "play": "Spill av",
+  "pause": "Sett på pause",
+  "restart": "Til startstillingen",
+  "previous": "Forrige trekk",
+  "next": "Neste trekk",
+  "speed": "Hastighet",
+  "position": "Trekk {current} av {total}",
+  "invalid": "Sjekk notasjonen. Skriv for eksempel R U R′ U′.",
+  "unsupported": "{move} er ikke et gyldig trekk for 3×3-kuben.",
+  "tooLong": "Trekkfølgen blir for lang når alle gjentakelsene tas med. Bruk en kortere del.",
+  "source": "Kildekoden til cubing.js (MPL 2.0)"
+}
