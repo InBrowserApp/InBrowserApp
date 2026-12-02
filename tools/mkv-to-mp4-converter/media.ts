@@ -1,6 +1,6 @@
 import { openLocalMedia } from "@workspace/local-media"
 
-export type TrackKind = "video" | "audio" | "subtitle" | "other"
+type TrackKind = "video" | "audio" | "subtitle" | "other"
 export type Track = {
   index: number
   kind: TrackKind
