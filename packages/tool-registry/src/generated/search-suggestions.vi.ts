@@ -3503,6 +3503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vlsm-calculator",
   },
   {
+    category: "misc",
+    name: "Sơ đồ xoay vòng bóng chuyền",
+    slug: "volleyball-rotation-diagram",
+  },
+  {
     category: "document",
     name: "Trình xem WARC",
     slug: "warc-viewer",

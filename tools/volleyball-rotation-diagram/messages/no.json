@@ -1,0 +1,16 @@
+{
+  "lineup": "Startoppstilling",
+  "lineupHint": "Skriv inn navn eller draktnumre i startposisjonenes rekkefølge.",
+  "position": "Posisjon {position}",
+  "rotation": "Rotasjon {rotation}",
+  "rotations": "Velg en rotasjon",
+  "next": "Neste rotasjon",
+  "net": "Nett",
+  "front": "Fremre rekke",
+  "back": "Bakre rekke",
+  "server": "Server",
+  "clear": "Fjern navn",
+  "currentPng": "Gjeldende diagram som PNG",
+  "allPng": "Alle seks som PNG",
+  "exportError": "Kunne ikke lage bildet. Prøv å laste det ned på nytt."
+}

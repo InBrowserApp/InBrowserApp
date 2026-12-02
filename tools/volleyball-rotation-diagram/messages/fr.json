@@ -1,0 +1,16 @@
+{
+  "lineup": "Composition de départ",
+  "lineupHint": "Saisissez les noms ou les numéros de maillot dans l’ordre des positions de départ.",
+  "position": "Position {position}",
+  "rotation": "Rotation {rotation}",
+  "rotations": "Choisir une rotation",
+  "next": "Rotation suivante",
+  "net": "Filet",
+  "front": "Joueurs avant",
+  "back": "Joueurs arrière",
+  "server": "Au service",
+  "clear": "Effacer les noms",
+  "currentPng": "Télécharger ce PNG",
+  "allPng": "Télécharger les six en PNG",
+  "exportError": "Impossible de créer l’image. Réessayez de la télécharger."
+}

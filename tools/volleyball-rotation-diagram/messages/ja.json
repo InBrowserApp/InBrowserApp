@@ -1,0 +1,16 @@
+{
+  "lineup": "先発ラインアップ",
+  "lineupHint": "最初のポジション順に選手名または背番号を入力します。",
+  "position": "ポジション {position}",
+  "rotation": "ローテーション {rotation}",
+  "rotations": "ローテーションを選択",
+  "next": "次のローテーション",
+  "net": "ネット",
+  "front": "前衛",
+  "back": "後衛",
+  "server": "サーバー",
+  "clear": "選手名・背番号をクリア",
+  "currentPng": "表示中の図を保存（PNG）",
+  "allPng": "全 6 ローテーションを保存（PNG）",
+  "exportError": "画像を作成できませんでした。ダウンロードをやり直してください。"
+}

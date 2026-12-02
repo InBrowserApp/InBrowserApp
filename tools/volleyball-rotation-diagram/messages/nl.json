@@ -1,0 +1,16 @@
+{
+  "lineup": "Beginopstelling",
+  "lineupHint": "Voer namen of rugnummers in de volgorde van de beginposities in.",
+  "position": "Positie {position}",
+  "rotation": "Rotatie {rotation}",
+  "rotations": "Kies een rotatie",
+  "next": "Volgende rotatie",
+  "net": "Net",
+  "front": "Voorste rij",
+  "back": "Achterste rij",
+  "server": "Serveerder",
+  "clear": "Namen wissen",
+  "currentPng": "Huidig diagram als PNG",
+  "allPng": "Alle zes als PNG",
+  "exportError": "De afbeelding kon niet worden gemaakt. Probeer die opnieuw te downloaden."
+}

@@ -1,0 +1,16 @@
+{
+  "lineup": "Başlangıç dizilişi",
+  "lineupHint": "Oyuncu adlarını veya forma numaralarını başlangıç pozisyonlarına göre girin.",
+  "position": "Pozisyon {position}",
+  "rotation": "Rotasyon {rotation}",
+  "rotations": "Rotasyon seçin",
+  "next": "Sonraki rotasyon",
+  "net": "File",
+  "front": "Ön hat",
+  "back": "Arka hat",
+  "server": "Servis atan oyuncu",
+  "clear": "Adları temizle",
+  "currentPng": "Bu şemayı PNG olarak indir",
+  "allPng": "Altı şemayı PNG olarak indir",
+  "exportError": "Görsel oluşturulamadı. Yeniden indirmeyi deneyin."
+}

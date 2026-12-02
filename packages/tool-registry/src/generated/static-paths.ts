@@ -64402,6 +64402,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "volleyball-rotation-diagram",
+    language: "ar",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "de",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "en",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "es",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "fr",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "he",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "hi",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "id",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "it",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "ja",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "ko",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "ms",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "nl",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "no",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "pl",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "pt",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "ru",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "sv",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "th",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "tr",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "vi",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "zh-CN",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "zh-TW",
+  },
+  {
     slug: "warc-viewer",
     language: "ar",
   },

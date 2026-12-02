@@ -3503,6 +3503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vlsm-calculator",
   },
   {
+    category: "misc",
+    name: "แผนผังการหมุนตำแหน่งวอลเลย์บอล",
+    slug: "volleyball-rotation-diagram",
+  },
+  {
     category: "document",
     name: "โปรแกรมดู WARC",
     slug: "warc-viewer",

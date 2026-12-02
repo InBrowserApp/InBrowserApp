@@ -3503,6 +3503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vlsm-calculator",
   },
   {
+    category: "misc",
+    name: "Schemat rotacji w siatkówce",
+    slug: "volleyball-rotation-diagram",
+  },
+  {
     category: "document",
     name: "Przeglądarka WARC",
     slug: "warc-viewer",

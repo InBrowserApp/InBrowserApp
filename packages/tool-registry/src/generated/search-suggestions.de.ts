@@ -3503,6 +3503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vlsm-calculator",
   },
   {
+    category: "misc",
+    name: "Volleyball-Rotationsplan",
+    slug: "volleyball-rotation-diagram",
+  },
+  {
     category: "document",
     name: "WARC-Betrachter",
     slug: "warc-viewer",

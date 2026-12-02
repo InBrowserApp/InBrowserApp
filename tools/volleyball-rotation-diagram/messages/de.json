@@ -1,0 +1,16 @@
+{
+  "lineup": "Startaufstellung",
+  "lineupHint": "Gib Namen oder Rückennummern in der Reihenfolge der Startpositionen ein.",
+  "position": "Position {position}",
+  "rotation": "Rotation {rotation}",
+  "rotations": "Rotation auswählen",
+  "next": "Nächste Rotation",
+  "net": "Netz",
+  "front": "Vorderreihe",
+  "back": "Hinterreihe",
+  "server": "Aufschlag",
+  "clear": "Namen löschen",
+  "currentPng": "Aktuelles Diagramm als PNG",
+  "allPng": "Alle sechs als PNG",
+  "exportError": "Das Bild konnte nicht erstellt werden. Versuche erneut, es herunterzuladen."
+}

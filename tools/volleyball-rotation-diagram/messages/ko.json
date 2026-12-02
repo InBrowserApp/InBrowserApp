@@ -1,0 +1,16 @@
+{
+  "lineup": "선발 라인업",
+  "lineupHint": "시작 위치 순서대로 이름이나 등번호를 입력하세요.",
+  "position": "{position}번 위치",
+  "rotation": "로테이션 {rotation}",
+  "rotations": "로테이션 선택",
+  "next": "다음 로테이션",
+  "net": "네트",
+  "front": "전위",
+  "back": "후위",
+  "server": "서브 선수",
+  "clear": "선수 명단 비우기",
+  "currentPng": "현재 배치도 PNG 다운로드",
+  "allPng": "여섯 배치도 전체 PNG 다운로드",
+  "exportError": "이미지를 만들지 못했습니다. 다운로드를 다시 시도하세요."
+}

@@ -1,0 +1,16 @@
+{
+  "lineup": "Alineación inicial",
+  "lineupHint": "Introduce los nombres o dorsales en el orden de las posiciones iniciales.",
+  "position": "Posición {position}",
+  "rotation": "Rotación {rotation}",
+  "rotations": "Elegir rotación",
+  "next": "Siguiente rotación",
+  "net": "Red",
+  "front": "Delanteros",
+  "back": "Zagueros",
+  "server": "Sacador",
+  "clear": "Borrar nombres",
+  "currentPng": "Descargar PNG actual",
+  "allPng": "Descargar las seis en PNG",
+  "exportError": "No se pudo crear la imagen. Intenta descargarla de nuevo."
+}
