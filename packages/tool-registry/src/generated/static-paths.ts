@@ -24106,6 +24106,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ifc-viewer",
+    language: "ar",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "de",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "en",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "es",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "fr",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "he",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "hi",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "id",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "it",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "ja",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "ko",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "ms",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "nl",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "no",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "pl",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "pt",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "ru",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "sv",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "th",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "tr",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "vi",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "iges-to-step-converter",
     language: "ar",
   },
@@ -48391,6 +48483,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "shapefile-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "sign-pdf",
+    language: "ar",
+  },
+  {
+    slug: "sign-pdf",
+    language: "de",
+  },
+  {
+    slug: "sign-pdf",
+    language: "en",
+  },
+  {
+    slug: "sign-pdf",
+    language: "es",
+  },
+  {
+    slug: "sign-pdf",
+    language: "fr",
+  },
+  {
+    slug: "sign-pdf",
+    language: "he",
+  },
+  {
+    slug: "sign-pdf",
+    language: "hi",
+  },
+  {
+    slug: "sign-pdf",
+    language: "id",
+  },
+  {
+    slug: "sign-pdf",
+    language: "it",
+  },
+  {
+    slug: "sign-pdf",
+    language: "ja",
+  },
+  {
+    slug: "sign-pdf",
+    language: "ko",
+  },
+  {
+    slug: "sign-pdf",
+    language: "ms",
+  },
+  {
+    slug: "sign-pdf",
+    language: "nl",
+  },
+  {
+    slug: "sign-pdf",
+    language: "no",
+  },
+  {
+    slug: "sign-pdf",
+    language: "pl",
+  },
+  {
+    slug: "sign-pdf",
+    language: "pt",
+  },
+  {
+    slug: "sign-pdf",
+    language: "ru",
+  },
+  {
+    slug: "sign-pdf",
+    language: "sv",
+  },
+  {
+    slug: "sign-pdf",
+    language: "th",
+  },
+  {
+    slug: "sign-pdf",
+    language: "tr",
+  },
+  {
+    slug: "sign-pdf",
+    language: "vi",
+  },
+  {
+    slug: "sign-pdf",
+    language: "zh-CN",
+  },
+  {
+    slug: "sign-pdf",
     language: "zh-TW",
   },
   {

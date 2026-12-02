@@ -1,0 +1,4 @@
+{
+  "name": "Visor de IFC",
+  "description": "Abre modelos BIM en formato IFC en tu navegador. Gira, desplaza y amplía el modelo 3D, y selecciona elementos constructivos para consultar su tipo IFC, su GlobalId y sus propiedades."
+}

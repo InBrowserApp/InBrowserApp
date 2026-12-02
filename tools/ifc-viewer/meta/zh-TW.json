@@ -1,0 +1,4 @@
+{
+  "name": "IFC 檢視器",
+  "description": "在瀏覽器中開啟 IFC BIM 模型。旋轉、平移和縮放 3D 模型，然後選取建築元素以檢查其 IFC 類型、GlobalId 和性質。"
+}

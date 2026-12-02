@@ -148,6 +148,7 @@ export {
   Search,
   Scissors,
   Shield,
+  Signature,
   Sparkles,
   Split,
   Square,

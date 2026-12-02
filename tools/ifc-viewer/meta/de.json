@@ -1,0 +1,4 @@
+{
+  "name": "IFC-Betrachter",
+  "description": "Öffne IFC-BIM-Modelle direkt im Browser. Drehe, verschiebe und zoome das 3D-Modell. Wähle Bauteile aus, um ihren IFC-Typ, ihre GlobalId und ihre Eigenschaften zu prüfen."
+}

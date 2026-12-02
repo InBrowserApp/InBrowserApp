@@ -329,6 +329,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ics-csv-converter": () => import("@tool/ics-csv-converter/page"),
   "ics-merger": () => import("@tool/ics-merger/page"),
   "id-photo-maker": () => import("@tool/id-photo-maker/page"),
+  "ifc-viewer": () => import("@tool/ifc-viewer/page"),
   "iges-to-step-converter": () => import("@tool/iges-to-step-converter/page"),
   "iges-viewer": () => import("@tool/iges-viewer/page"),
   "image-background-remover": () =>
@@ -665,6 +666,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/shapefile-geojson-converter/page"),
   "shapefile-reprojector": () => import("@tool/shapefile-reprojector/page"),
   "shapefile-viewer": () => import("@tool/shapefile-viewer/page"),
+  "sign-pdf": () => import("@tool/sign-pdf/page"),
   "significant-figures-calculator": () =>
     import("@tool/significant-figures-calculator/page"),
   "siphash-128-2-4-hash-text-or-file": () =>

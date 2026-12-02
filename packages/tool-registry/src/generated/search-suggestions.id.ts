@@ -1314,6 +1314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Penampil IFC",
+    slug: "ifc-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Konverter IGES ke STEP",
     slug: "iges-to-step-converter",
   },
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Penampil Shapefile",
     slug: "shapefile-viewer",
+  },
+  {
+    category: "pdf",
+    name: "Tanda Tangani PDF",
+    slug: "sign-pdf",
   },
   {
     category: "misc",

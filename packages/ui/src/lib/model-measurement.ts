@@ -51,25 +51,28 @@ export function createModelMeasurement(
     return meshes
   }
 
+  function hitTest(x: number, y: number) {
+    const bounds = canvas.getBoundingClientRect()
+    pointer.set(
+      ((x - bounds.left) / bounds.width) * 2 - 1,
+      1 - ((y - bounds.top) / bounds.height) * 2
+    )
+    ray.setFromCamera(pointer, camera)
+    return ray.intersectObjects(visibleMeshes(), false).find((hit) => {
+      const { material } = hit.object as Mesh
+      const surface = Array.isArray(material)
+        ? material[hit.face?.materialIndex ?? 0]
+        : material
+      return isVisible(surface)
+    })
+  }
+
   return {
     canMeasure: visibleMeshes().some(({ material }) =>
       Array.isArray(material) ? material.some(isVisible) : isVisible(material)
     ),
-    pick(x: number, y: number) {
-      const bounds = canvas.getBoundingClientRect()
-      pointer.set(
-        ((x - bounds.left) / bounds.width) * 2 - 1,
-        1 - ((y - bounds.top) / bounds.height) * 2
-      )
-      ray.setFromCamera(pointer, camera)
-      return ray.intersectObjects(visibleMeshes(), false).find((hit) => {
-        const { material } = hit.object as Mesh
-        const surface = Array.isArray(material)
-          ? material[hit.face?.materialIndex ?? 0]
-          : material
-        return isVisible(surface)
-      })?.point
-    },
+    pick: (x: number, y: number) => hitTest(x, y)?.point,
+    pickObject: (x: number, y: number) => hitTest(x, y)?.object,
     show(points: Vector3[]) {
       dots.forEach((dot, index) => {
         const point = points[index]

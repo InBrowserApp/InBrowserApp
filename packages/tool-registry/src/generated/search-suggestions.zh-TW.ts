@@ -1314,6 +1314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "IFC 檢視器",
+    slug: "ifc-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "IGES 轉 STEP 轉換器",
     slug: "iges-to-step-converter",
   },
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Shapefile 檢視器",
     slug: "shapefile-viewer",
+  },
+  {
+    category: "pdf",
+    name: "簽署 PDF",
+    slug: "sign-pdf",
   },
   {
     category: "misc",

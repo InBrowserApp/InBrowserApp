@@ -1314,6 +1314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "IFC Görüntüleyici",
+    slug: "ifc-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "IGES’ten STEP’e Dönüştürücü",
     slug: "iges-to-step-converter",
   },
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Shapefile Görüntüleyici",
     slug: "shapefile-viewer",
+  },
+  {
+    category: "pdf",
+    name: "PDF İmzala",
+    slug: "sign-pdf",
   },
   {
     category: "misc",

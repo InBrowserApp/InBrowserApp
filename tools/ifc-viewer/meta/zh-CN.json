@@ -1,0 +1,4 @@
+{
+  "name": "IFC 查看器",
+  "description": "在浏览器中打开 IFC BIM 模型。旋转、平移和缩放三维模型，然后选择建筑构件以查看其 IFC 类型、GlobalId 和属性。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem IFC",
+  "description": "Mở mô hình BIM định dạng IFC trong trình duyệt. Xoay, di chuyển góc nhìn và thu phóng mô hình 3D, rồi chọn cấu kiện để xem loại IFC, GlobalId và các thuộc tính."
+}
