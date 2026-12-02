@@ -16122,6 +16122,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cross-stitch-pattern-maker",
+    category: "image",
+    icon: "layout-grid",
+    tags: ["cross stitch", "embroidery", "floss", "chart", "pattern", "print"],
+    locales: {
+      ar: {
+        name: "مصمّم أنماط التطريز بغرزة الصليب",
+        description:
+          "صمّم أنماط التطريز بغرزة الصليب في متصفحك. ارسم على شبكة الغرز، واحسب عدد الغرز بكل لون، واطبع مخططًا بالرموز مع دليل لألوان الخيوط.",
+      },
+      de: {
+        name: "Kreuzstichmuster erstellen",
+        description:
+          "Entwirf Kreuzstichmuster online. Zeichne im Stickraster, zähle die Stiche je Garnfarbe und drucke eine Stickvorlage mit Symbolen und Garnlegende.",
+      },
+      en: {
+        name: "Cross Stitch Pattern Maker",
+        description:
+          "Design cross stitch patterns online. Draw on a stitch grid, count stitches by floss color, and print a symbol chart with a thread key.",
+      },
+      es: {
+        name: "Creador de patrones de punto de cruz",
+        description:
+          "Diseña patrones de punto de cruz en línea. Dibuja en una cuadrícula, cuenta las puntadas por color de hilo e imprime un esquema con símbolos y su leyenda.",
+      },
+      fr: {
+        name: "Générateur de grilles de point de croix",
+        description:
+          "Créez vos grilles de point de croix en ligne. Dessinez votre motif, comptez les points par couleur de fil et imprimez la grille avec ses symboles et sa légende.",
+      },
+      he: {
+        name: "יצירת דוגמאות לרקמת צלבים",
+        description:
+          "עצבו דוגמאות לרקמת צלבים בדפדפן. ציירו על רשת משבצות, ספרו תכים לפי צבע החוט והדפיסו תרשים סמלים עם מקרא חוטים.",
+      },
+      hi: {
+        name: "क्रॉस स्टिच पैटर्न बनाएँ",
+        description:
+          "ऑनलाइन क्रॉस स्टिच पैटर्न बनाएँ। ग्रिड पर टाँके बनाएँ, हर रंग के टाँके गिनें और धागों की संकेत-सूची के साथ चार्ट प्रिंट करें।",
+      },
+      id: {
+        name: "Pembuat Pola Tusuk Silang (Kristik)",
+        description:
+          "Rancang pola tusuk silang secara online. Gambar pada kisi, hitung tusukan per warna benang, dan cetak bagan simbol beserta legenda benang.",
+      },
+      it: {
+        name: "Crea schemi a punto croce",
+        description:
+          "Crea schemi a punto croce online. Disegna sulla griglia, conta i punti per colore del filato e stampa lo schema con i simboli e la legenda dei colori.",
+      },
+      ja: {
+        name: "クロスステッチ図案メーカー",
+        description:
+          "クロスステッチの図案をオンラインで作成。マス目に描いて刺繍糸の色ごとの目数を数え、糸色の凡例が付いた記号図案を印刷できます。",
+      },
+      ko: {
+        name: "십자수 도안 만들기",
+        description:
+          "온라인에서 십자수 도안을 만들어 보세요. 격자에 도안을 그리고 자수실 색상별 땀 수를 확인한 뒤, 기호와 실 색상표가 포함된 도안을 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Corak Sulaman Silang Pangkah",
+        description:
+          "Reka corak sulaman silang pangkah dalam talian. Lukis pada grid, kira jahitan mengikut warna benang dan cetak carta simbol bersama petunjuk benang.",
+      },
+      nl: {
+        name: "Kruissteekpatroon maken",
+        description:
+          "Ontwerp online een kruissteekpatroon. Teken op een raster, tel de steken per garenkleur en print een telpatroon met symbolen en een garenlegenda.",
+      },
+      no: {
+        name: "Lag mønstre til korssting",
+        description:
+          "Lag korsstingmønstre på nett. Tegn i et rutenett, tell sting per garnfarge og skriv ut et symboldiagram med tegnforklaring for garnfargene.",
+      },
+      pl: {
+        name: "Kreator wzorów haftu krzyżykowego",
+        description:
+          "Projektuj wzory haftu krzyżykowego online. Rysuj na siatce, licz krzyżyki w każdym kolorze muliny i drukuj schemat z symbolami i legendą kolorów.",
+      },
+      pt: {
+        name: "Criador de gráficos de ponto de cruz",
+        description:
+          "Crie gráficos de ponto de cruz online. Desenhe numa grelha, conte os pontos por cor de linha e imprima o gráfico com símbolos e legenda de cores.",
+      },
+      ru: {
+        name: "Редактор схем вышивки крестом",
+        description:
+          "Создавайте схемы для вышивки крестом онлайн. Рисуйте по клеткам, считайте крестики по цветам мулине и печатайте схемы с условными обозначениями.",
+      },
+      sv: {
+        name: "Skapa korsstygnsmönster",
+        description:
+          "Skapa korsstygnsmönster online. Rita på ett rutnät, räkna stygn per garnfärg och skriv ut mönstret med symboler och en färgnyckel.",
+      },
+      th: {
+        name: "เครื่องมือออกแบบลายปักครอสติช",
+        description:
+          "ออกแบบลายปักครอสติชออนไลน์ วาดบนตาราง นับจำนวนฝีเข็มแยกตามสีไหมปัก และพิมพ์ผังสัญลักษณ์พร้อมตารางเทียบสีไหม",
+      },
+      tr: {
+        name: "Kanaviçe Desen Oluşturucu",
+        description:
+          "Çevrimiçi kanaviçe deseni tasarlayın. Izgara üzerinde çizin, ilmekleri iplik rengine göre sayın ve renk anahtarıyla birlikte sembollü şemanızı yazdırın.",
+      },
+      vi: {
+        name: "Công cụ tạo mẫu thêu chữ thập",
+        description:
+          "Thiết kế mẫu thêu chữ thập trực tuyến. Vẽ trên lưới ô thêu, đếm số mũi theo màu chỉ và in sơ đồ ký hiệu kèm bảng chú giải màu chỉ.",
+      },
+      "zh-CN": {
+        name: "十字绣图案制作器",
+        description:
+          "在线制作十字绣图案。逐格绘制绣图，按颜色统计针数，并打印带绣线图例的符号图纸。",
+      },
+      "zh-TW": {
+        name: "十字繡圖案設計器",
+        description:
+          "在線上設計專屬的十字繡圖案。在格線上繪圖、統計各色繡線的針數，並列印附繡線對照表的符號圖稿。",
+      },
+    },
+  },
+  {
     slug: "csr-generator",
     category: "network",
     icon: "lock",

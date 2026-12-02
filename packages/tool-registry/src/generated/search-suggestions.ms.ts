@@ -628,6 +628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cron-expression-parser",
   },
   {
+    category: "image",
+    name: "Pembuat Corak Sulaman Silang Pangkah",
+    slug: "cross-stitch-pattern-maker",
+  },
+  {
     category: "network",
     name: "Penjana CSR",
     slug: "csr-generator",

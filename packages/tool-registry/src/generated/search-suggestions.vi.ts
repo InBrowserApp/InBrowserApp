@@ -628,6 +628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cron-expression-parser",
   },
   {
+    category: "image",
+    name: "Công cụ tạo mẫu thêu chữ thập",
+    slug: "cross-stitch-pattern-maker",
+  },
+  {
     category: "network",
     name: "Công cụ tạo CSR",
     slug: "csr-generator",

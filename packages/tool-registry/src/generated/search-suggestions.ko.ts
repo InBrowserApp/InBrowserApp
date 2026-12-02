@@ -628,6 +628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cron-expression-parser",
   },
   {
+    category: "image",
+    name: "십자수 도안 만들기",
+    slug: "cross-stitch-pattern-maker",
+  },
+  {
     category: "network",
     name: "CSR 생성기",
     slug: "csr-generator",

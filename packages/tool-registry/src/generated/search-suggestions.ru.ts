@@ -628,6 +628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cron-expression-parser",
   },
   {
+    category: "image",
+    name: "Редактор схем вышивки крестом",
+    slug: "cross-stitch-pattern-maker",
+  },
+  {
     category: "network",
     name: "Генератор CSR",
     slug: "csr-generator",

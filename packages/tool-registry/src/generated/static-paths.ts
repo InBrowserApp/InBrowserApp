@@ -11502,6 +11502,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cross-stitch-pattern-maker",
+    language: "ar",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "de",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "en",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "es",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "fr",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "he",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "hi",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "id",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "it",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "ja",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "ko",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "ms",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "nl",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "no",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "pl",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "pt",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "ru",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "sv",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "th",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "tr",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "vi",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "csr-generator",
     language: "ar",
   },
