@@ -11,6 +11,7 @@
   "emptyTitle": "No digital signatures found",
   "emptyBody": "A drawn signature, image, or blank signature field can appear in a PDF without certificate-based signing.",
   "results": "Signature results ({count})",
+  "previousResult": "Previous check",
   "trust": "Certificate trust and revocation are unchecked.",
   "signature": "Digital signature {number}",
   "timestamp": "Document timestamp {number}",

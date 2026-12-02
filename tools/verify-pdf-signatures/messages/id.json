@@ -11,6 +11,7 @@
   "emptyTitle": "Tanda tangan digital tidak ditemukan",
   "emptyBody": "Tanda tangan yang digambar, gambar tanda tangan, atau bidang tanda tangan kosong dapat muncul di PDF tanpa penandatanganan berbasis sertifikat.",
   "results": "Hasil pemeriksaan tanda tangan ({count})",
+  "previousResult": "Pemeriksaan sebelumnya",
   "trust": "Kepercayaan dan status pencabutan sertifikat perlu diperiksa secara terpisah.",
   "signature": "Tanda tangan digital {number}",
   "timestamp": "Cap waktu dokumen {number}",

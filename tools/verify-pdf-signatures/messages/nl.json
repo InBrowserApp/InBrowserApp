@@ -11,6 +11,7 @@
   "emptyTitle": "Geen digitale handtekeningen gevonden",
   "emptyBody": "Een PDF kan ook zonder certificaatgebaseerde ondertekening een getekende handtekening, een afbeelding of een leeg handtekeningveld bevatten.",
   "results": "Handtekeningresultaten ({count})",
+  "previousResult": "Vorige controle",
   "trust": "Vertrouwen in het certificaat en eventuele intrekking zijn niet gecontroleerd.",
   "signature": "Digitale handtekening {number}",
   "timestamp": "Documenttijdstempel {number}",

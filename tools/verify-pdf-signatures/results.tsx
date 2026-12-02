@@ -1,4 +1,4 @@
-import type { ReactNode } from "react"
+import { useEffect, useId, useRef, type ReactNode } from "react"
 
 import {
   ChevronDown,
@@ -129,30 +129,56 @@ export function SignatureResults({
   lang,
   messages: m,
   results,
+  title,
   sample,
+  previous,
 }: {
   lang: string
   messages: Messages
   results: SignatureResult[]
+  title: string
   sample: boolean
+  previous: boolean
 }) {
+  const heading = useRef<HTMLHeadingElement>(null)
+  const headingId = useId()
+  const trustId = `${headingId}-trust`
   const numbers = new Intl.NumberFormat(lang)
   const dates = new Intl.DateTimeFormat(lang, {
     dateStyle: "medium",
     timeStyle: "short",
   })
+  useEffect(() => {
+    if (sample && document.activeElement === document.body) {
+      heading.current?.focus()
+    }
+  }, [sample])
 
   return (
-    <section className="grid min-w-0 gap-3">
+    <section aria-labelledby={headingId} className="grid min-w-0 gap-3">
       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-        <h2 className="text-base font-semibold">
-          {m.results.replace("{count}", numbers.format(results.length))}
+        <h2
+          ref={heading}
+          id={headingId}
+          aria-describedby={trustId}
+          tabIndex={sample ? -1 : undefined}
+          className="text-base font-semibold"
+        >
+          {title}
         </h2>
         {sample && (
           <span className="text-sm text-muted-foreground">{m.sampleBadge}</span>
         )}
+        {previous && (
+          <span className="text-sm font-medium text-muted-foreground">
+            {m.previousResult}
+          </span>
+        )}
       </div>
-      <p className="flex items-start gap-2 text-sm text-muted-foreground">
+      <p
+        id={trustId}
+        className="flex items-start gap-2 text-sm text-muted-foreground"
+      >
         <Shield className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
         <span>{m.trust}</span>
       </p>

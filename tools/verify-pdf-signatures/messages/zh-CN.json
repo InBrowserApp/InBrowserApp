@@ -11,6 +11,7 @@
   "emptyTitle": "未找到数字签名",
   "emptyBody": "未使用证书签署的 PDF 仍可能含有手绘签名、签名图片或空白签名字段。",
   "results": "签名结果（{count}）",
+  "previousResult": "上次检查结果",
   "trust": "未检查证书信任状态和吊销状态。",
   "signature": "数字签名 {number}",
   "timestamp": "文档时间戳 {number}",

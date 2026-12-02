@@ -79,3 +79,20 @@ it("distinguishes an empty signature field and an encrypted file", async () => {
     error: "protectedError",
   })
 })
+
+it("reads a PDF 2.0 UTF-8 field name and reports its certification once", async () => {
+  const result = await check("fixtures/nested-utf8.pdf")
+  expect(result.results).toMatchObject([
+    { field: "Review.审批-फ़ाइल", status: "intact" },
+  ])
+})
+
+it("finds the signing certificate by its embedded short key identifier", async () => {
+  const result = await check("fixtures/short-key-id.pdf")
+  expect(result.results).toMatchObject([{ status: "intact" }])
+})
+
+it("reports CMS containing multiple signer records as unsupported", async () => {
+  const result = await check("fixtures/two-cms-signers.pdf")
+  expect(result.results).toMatchObject([{ status: "unsupported" }])
+})

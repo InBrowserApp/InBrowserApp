@@ -11,6 +11,7 @@
   "emptyTitle": "Inga digitala signaturer hittades",
   "emptyBody": "En PDF kan innehålla en ritad signatur, en bild eller ett tomt signaturfält även utan certifikatbaserad signering.",
   "results": "Signaturresultat ({count})",
+  "previousResult": "Föregående kontroll",
   "trust": "Certifikatets tillförlitlighet och spärrstatus har inte kontrollerats.",
   "signature": "Digital signatur {number}",
   "timestamp": "Dokumenttidsstämpel {number}",

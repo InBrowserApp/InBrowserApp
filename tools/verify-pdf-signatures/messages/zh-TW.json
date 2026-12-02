@@ -11,6 +11,7 @@
   "emptyTitle": "找不到數位簽章",
   "emptyBody": "未使用憑證簽署的 PDF 仍可能包含手寫簽名、簽名圖片或空白簽名欄位。",
   "results": "簽章結果（{count}）",
+  "previousResult": "上次檢查結果",
   "trust": "未檢查憑證的信任狀態與撤銷狀態。",
   "signature": "數位簽章 {number}",
   "timestamp": "文件時間戳記 {number}",

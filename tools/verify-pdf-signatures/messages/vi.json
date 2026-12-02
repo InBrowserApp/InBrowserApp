@@ -11,6 +11,7 @@
   "emptyTitle": "Không tìm thấy chữ ký số",
   "emptyBody": "PDF chưa được ký bằng chứng thư số vẫn có thể chứa chữ ký vẽ tay, ảnh chữ ký hoặc trường chữ ký bỏ trống.",
   "results": "Kết quả kiểm tra chữ ký ({count})",
+  "previousResult": "Lần kiểm tra trước",
   "trust": "Chưa xác minh độ tin cậy và trạng thái thu hồi của chứng thư số.",
   "signature": "Chữ ký số {number}",
   "timestamp": "Dấu thời gian tài liệu {number}",

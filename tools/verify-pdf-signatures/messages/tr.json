@@ -11,6 +11,7 @@
   "emptyTitle": "Dijital imza bulunamadı",
   "emptyBody": "Sertifikayla imzalanmamış bir PDF’de elle çizilmiş imza, imza görseli veya boş imza alanı bulunabilir.",
   "results": "İmza sonuçları ({count})",
+  "previousResult": "Önceki kontrol",
   "trust": "Sertifikanın güvenilirliği ve iptal durumu kontrol edilmedi.",
   "signature": "{number}. dijital imza",
   "timestamp": "{number}. belge zaman damgası",

@@ -11,6 +11,7 @@
   "emptyTitle": "Keine digitalen Signaturen gefunden",
   "emptyBody": "Eine PDF kann auch ohne zertifikatsbasierte Signatur eine gezeichnete Unterschrift, ein Bild oder ein leeres Unterschriftsfeld enthalten.",
   "results": "Prüfergebnisse ({count})",
+  "previousResult": "Vorherige Prüfung",
   "trust": "Zertifikatsvertrauen und Widerruf nicht geprüft.",
   "signature": "Digitale Signatur {number}",
   "timestamp": "Dokumentzeitstempel {number}",

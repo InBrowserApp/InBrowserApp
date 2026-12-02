@@ -11,6 +11,7 @@
   "emptyTitle": "Nessuna firma digitale trovata",
   "emptyBody": "Un PDF può contenere una firma disegnata, un’immagine o un campo firma vuoto anche senza una firma basata su certificato.",
   "results": "Risultati della verifica ({count})",
+  "previousResult": "Verifica precedente",
   "trust": "L’attendibilità e lo stato di revoca del certificato richiedono una verifica separata.",
   "signature": "Firma digitale {number}",
   "timestamp": "Marca temporale del documento {number}",

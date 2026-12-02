@@ -18,10 +18,16 @@ export type SignatureField = {
 }
 
 function text(value?: PDFObject) {
-  if (value instanceof PDFString || value instanceof PDFHexString) {
-    return value.decodeText().trim() || undefined
-  }
-  return undefined
+  if (!(value instanceof PDFString || value instanceof PDFHexString))
+    return undefined
+
+  const bytes = value.asBytes()
+  // PDF 2.0 permits a UTF-8 text string when it starts with a byte-order mark.
+  const decoded =
+    bytes[0] === 0xef && bytes[1] === 0xbb && bytes[2] === 0xbf
+      ? new TextDecoder().decode(bytes)
+      : value.decodeText()
+  return decoded.trim() || undefined
 }
 
 function date(value?: PDFObject) {

@@ -11,6 +11,7 @@
   "emptyTitle": "デジタル署名が見つかりません",
   "emptyBody": "証明書による署名がなくても、PDFには手書きの署名、署名画像、空の署名欄が含まれていることがあります。",
   "results": "署名の検証結果（{count}件）",
+  "previousResult": "前回の検証",
   "trust": "証明書の信頼性と失効状態は未確認です。",
   "signature": "デジタル署名 {number}",
   "timestamp": "文書タイムスタンプ {number}",

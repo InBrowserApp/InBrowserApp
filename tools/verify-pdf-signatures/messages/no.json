@@ -11,6 +11,7 @@
   "emptyTitle": "Fant ingen digitale signaturer",
   "emptyBody": "En PDF kan inneholde en tegnet signatur, et bilde eller et tomt signaturfelt også uten sertifikatbasert signering.",
   "results": "Signaturresultater ({count})",
+  "previousResult": "Forrige kontroll",
   "trust": "Tillit til sertifikatet og eventuell tilbakekalling er ikke kontrollert.",
   "signature": "Digital signatur {number}",
   "timestamp": "Dokumenttidsstempel {number}",

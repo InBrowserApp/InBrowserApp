@@ -11,7 +11,12 @@ import { SignatureResults } from "./results"
 import exampleUrl from "./sample-signed.pdf?url"
 import type { Messages, SignatureResult } from "./types"
 
-type Source = { name: string; sample: boolean; results: SignatureResult[] }
+type Source = {
+  id: number
+  name: string
+  sample: boolean
+  results: SignatureResult[]
+}
 type Request = {
   name: string
   state: "checking" | "openError" | "protectedError"
@@ -53,7 +58,12 @@ export default function Client({
         setRequest({ name, state: result.error })
         return
       }
-      setSource({ name, sample, results: result.results })
+      setSource((previous) => ({
+        id: (previous?.id ?? 0) + 1,
+        name,
+        sample,
+        results: result.results,
+      }))
       setRequest(undefined)
     } catch {
       if (!signal.aborted) setRequest({ name, state: "openError" })
@@ -64,11 +74,10 @@ export default function Client({
 
   const checking = request?.state === "checking"
   const numbers = new Intl.NumberFormat(lang)
-  const summary =
-    source &&
-    (source.results.length
-      ? m.results.replace("{count}", numbers.format(source.results.length))
-      : m.emptyTitle)
+  const count = source?.results.length ?? 0
+  const title = m.results.replace("{count}", numbers.format(count))
+  const summary = count > 0 ? title : m.emptyTitle
+  const announce = source && !request && (!source.sample || count === 0)
 
   return (
     <div className="grid min-w-0 gap-4">
@@ -106,11 +115,11 @@ export default function Client({
             </span>
           </>
         ) : (
-          summary
+          announce && summary
         )}
       </p>
       {request && request.state !== "checking" && (
-        <Alert variant="destructive">
+        <Alert variant="destructive" className="text-start">
           <AlertTitle className="wrap-anywhere">
             <bdi>{request.name}</bdi>
           </AlertTitle>
@@ -118,17 +127,27 @@ export default function Client({
         </Alert>
       )}
       {source &&
-        (source.results.length ? (
+        (count > 0 ? (
           <SignatureResults
+            key={source.id}
             lang={lang}
             messages={m}
             results={source.results}
+            title={title}
             sample={source.sample}
+            previous={Boolean(request)}
           />
         ) : (
-          <Alert>
+          <Alert role={undefined} className="text-start">
             <Search aria-hidden="true" />
-            <AlertTitle>{m.emptyTitle}</AlertTitle>
+            <AlertTitle>
+              <span>{m.emptyTitle}</span>
+              {request && (
+                <span className="ms-2 text-xs font-normal text-muted-foreground">
+                  {m.previousResult}
+                </span>
+              )}
+            </AlertTitle>
             <AlertDescription>{m.emptyBody}</AlertDescription>
           </Alert>
         ))}

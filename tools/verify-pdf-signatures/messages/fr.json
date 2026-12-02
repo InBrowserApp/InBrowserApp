@@ -11,6 +11,7 @@
   "emptyTitle": "Aucune signature numérique trouvée",
   "emptyBody": "Un PDF peut contenir une signature dessinée, une image ou un champ de signature vide sans avoir été signé par certificat.",
   "results": "Résultats de vérification ({count})",
+  "previousResult": "Vérification précédente",
   "trust": "La confiance accordée au certificat et son statut de révocation nécessitent une vérification distincte.",
   "signature": "Signature numérique {number}",
   "timestamp": "Horodatage du document {number}",

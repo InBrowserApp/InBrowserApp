@@ -11,6 +11,7 @@
   "emptyTitle": "Nenhuma assinatura digital encontrada",
   "emptyBody": "Um PDF pode ter uma assinatura desenhada, uma imagem ou um campo de assinatura vazio sem ter sido assinado com certificado.",
   "results": "Resultados da verificação ({count})",
+  "previousResult": "Verificação anterior",
   "trust": "A confiança no certificado e o status de revogação exigem uma verificação separada.",
   "signature": "Assinatura digital {number}",
   "timestamp": "Carimbo de data e hora do documento {number}",
