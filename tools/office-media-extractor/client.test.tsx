@@ -76,3 +76,30 @@ it("keeps individual media available if the ZIP cannot be made", () => {
   fireEvent.click(screen.getByRole("button", { name: /Download.*voice\.mp3/ }))
   expect(downloadBlob).toHaveBeenCalledWith(clip, "voice.mp3")
 })
+
+it("announces ZIP progress and downloads the named archive once", () => {
+  const { select } = open()
+  const first = select("Demo.PPTX")
+  const clip = new File([new Uint8Array(1536)], "clip.mp4", {
+    type: "video/mp4",
+  })
+  first.send({ kind: "media", media: [{ kind: "video", file: clip }] })
+  expect(screen.getByText("1.5 KiB")).toBeTruthy()
+
+  const download = screen.getByRole("button", { name: messages.downloadAll })
+  download.focus()
+  fireEvent.click(download)
+  fireEvent.click(download)
+  expect(TestWorker.instances).toHaveLength(2)
+  expect(screen.getByRole("status").textContent).toBe(messages.preparingZip)
+  expect(download.getAttribute("aria-disabled")).toBe("true")
+  expect(document.activeElement).toBe(download)
+
+  const archive = new Blob(["zip"])
+  TestWorker.instances[1]!.send({ kind: "archive", archive })
+  expect(downloadBlob).toHaveBeenCalledExactlyOnceWith(
+    archive,
+    "Demo-media.zip"
+  )
+  expect(download.getAttribute("aria-disabled")).toBeNull()
+})

@@ -41,7 +41,7 @@ describe("extractOfficeMedia", () => {
         {
           [`${directory}/media/image10.png`]: "photo 10",
           [`${directory}/media/image2.png`]: "photo 2",
-          [`${directory}/media/archive/inside.png`]: "skip nested paths",
+          [`${directory}/assets/unrelated.png`]: "skip unrelated parts",
           [`${directory}/embeddings/another.xlsx`]:
             "skip embedded Office objects",
           [`${directory}/media/readme.xml`]: "skip non-media",
@@ -104,5 +104,48 @@ describe("extractOfficeMedia", () => {
     await expect(
       extractOfficeMedia(new File(["not a document"], "wrong.docx"))
     ).rejects.toThrow("File format is not recognized")
+  })
+
+  it("follows only internal media relationships and keeps both files when part names match", async () => {
+    const sample = await officePackage(
+      "sample.docx",
+      "word/document.xml",
+      "wordprocessingml.document",
+      {
+        "word/media/image.png": "ordinary media",
+        "assets/image.png": "custom media folder",
+        "word/assets/image%20name.png": "escaped part name",
+        "external.png": "external target",
+        "word/_rels/document.xml.rels": `<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+         <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="../assets/image.png"/>
+         <Relationship Id="rId2" Type="http://purl.oclc.org/ooxml/officeDocument/relationships/image" Target="assets/image%20name.png"/>
+         <Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="../external.png" TargetMode="External"/>
+        </Relationships>`,
+      }
+    )
+    const media = await extractOfficeMedia(sample)
+    expect(
+      Object.fromEntries(
+        await Promise.all(
+          media.map(async ({ file }) => [file.name, await file.text()])
+        )
+      )
+    ).toEqual({
+      "image.png": "ordinary media",
+      "image (2).png": "custom media folder",
+      "image%20name.png": "escaped part name",
+    })
+  })
+
+  it("keeps a stored part name from becoming a path when saved", async () => {
+    const sample = await officePackage(
+      "sample.docx",
+      "word/document.xml",
+      "wordprocessingml.document",
+      { "word/media/C:assets\\image.png": "bytes" }
+    )
+    const media = await extractOfficeMedia(sample)
+    expect(media[0]?.file.name).toBe("C_assets_image.png")
+    expect(await media[0]?.file.text()).toBe("bytes")
   })
 })

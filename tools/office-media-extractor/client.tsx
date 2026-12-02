@@ -5,15 +5,17 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { Download, FileImage, Music, Video } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { fileSizeFormatter } from "@workspace/ui/lib/format-file-size"
 import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 import type { MediaFile } from "./media"
 import type { Reply, Request } from "./worker"
 import type English from "./messages/en.json"
 
 type Messages = typeof English
-type Listing =
+type State = { source: File } & (
   | { kind: "reading" | "error" }
-  | { kind: "media"; media: MediaFile[] }
+  | { kind: "media"; media: MediaFile[]; zip: "packing" | "error" | null }
+)
 const icons = { image: FileImage, audio: Music, video: Video }
 const previews = new Set([
   "image/png",
@@ -30,28 +32,13 @@ function stopWorker(worker: RefObject<Worker | null>) {
   active?.terminate()
 }
 
-function sizeLabel(bytes: number, lang: string) {
-  const [unit, divisor]: [string, number] =
-    bytes >= 1024 ** 2
-      ? ["megabyte", 1024 ** 2]
-      : bytes >= 1024
-        ? ["kilobyte", 1024]
-        : ["byte", 1]
-  return new Intl.NumberFormat(lang, {
-    style: "unit",
-    unit,
-    unitDisplay: "short",
-    maximumFractionDigits: 1,
-  }).format(bytes / divisor)
-}
-
 function MediaItem({
   item,
-  lang,
+  size,
   messages: m,
 }: {
   item: MediaFile
-  lang: string
+  size: string
   messages: Messages
 }) {
   const { file, kind } = item
@@ -87,14 +74,13 @@ function MediaItem({
           <bdi>{file.name}</bdi>
         </p>
         <p className="text-xs text-muted-foreground">
-          {m[kind]} <span aria-hidden="true">·</span>{" "}
-          <bdi>{sizeLabel(file.size, lang)}</bdi>
+          {m[kind]} <span aria-hidden="true">·</span> <bdi>{size}</bdi>
         </p>
       </div>
       <Button
         type="button"
         variant="outline"
-        className="min-h-11 shrink-0"
+        className="min-h-11 shrink-0 max-[360px]:size-11 max-[360px]:p-0"
         aria-label={m.downloadFile.replace(
           "{name}",
           () => `\u2068${file.name}\u2069`
@@ -102,7 +88,7 @@ function MediaItem({
         onClick={() => downloadBlob(file, file.name)}
       >
         <Download data-icon="inline-start" aria-hidden="true" />
-        {m.download}
+        <span className="max-[360px]:sr-only">{m.download}</span>
       </Button>
     </li>
   )
@@ -116,9 +102,7 @@ export default function Client({
   lang: string
 }) {
   const worker = useRef<Worker | null>(null)
-  const [source, setSource] = useState<File | null>(null)
-  const [listing, setListing] = useState<Listing | null>(null)
-  const [zip, setZip] = useState<"packing" | "error" | null>(null)
+  const [state, setState] = useState<State | null>(null)
 
   useEffect(() => () => stopWorker(worker), [])
 
@@ -146,38 +130,55 @@ export default function Client({
   }
 
   function select(file: File) {
-    setSource(file)
-    setListing({ kind: "reading" })
-    setZip(null)
+    setState({ kind: "reading", source: file })
     run({ kind: "extract", file }, (reply) =>
-      setListing(reply.kind === "media" ? reply : { kind: "error" })
+      setState(
+        reply.kind === "media"
+          ? { ...reply, source: file, zip: null }
+          : { kind: "error", source: file }
+      )
     )
   }
 
-  const media = listing?.kind === "media" ? listing.media : undefined
+  const reading = state?.kind === "reading"
+  const listing = state?.kind === "media" ? state : null
+  const media = listing?.media
+  const packing = listing?.zip === "packing"
   const resultLabel = media?.length
     ? m.results.replace(
         "{count}",
         new Intl.NumberFormat(lang).format(media.length)
       )
     : m.noMedia
+  const status = reading
+    ? m.reading
+    : packing
+      ? m.preparingZip
+      : media && resultLabel
+  const formatSize = fileSizeFormatter(lang)
 
   function downloadAll() {
-    if (!source || !media?.length || worker.current) return
-    const basename = source.name.replace(/\.(?:docx|pptx|xlsx)$/i, "")
-    setZip("packing")
-    run({ kind: "zip", files: media.map(({ file }) => file) }, (reply) => {
-      if (reply.kind === "archive") {
-        setZip(null)
-        downloadBlob(reply.archive, `${basename || "office"}-media.zip`)
-      } else setZip("error")
-    })
+    if (!listing?.media.length || worker.current) return
+    setState({ ...listing, zip: "packing" })
+    run(
+      { kind: "zip", files: listing.media.map(({ file }) => file) },
+      (reply) => {
+        setState({ ...listing, zip: reply.kind === "archive" ? null : "error" })
+        if (reply.kind === "archive") {
+          const basename = listing.source.name.replace(
+            /\.(?:docx|pptx|xlsx)$/i,
+            ""
+          )
+          downloadBlob(reply.archive, `${basename || "office"}-media.zip`)
+        }
+      }
+    )
   }
 
   return (
     <div className="min-w-0 space-y-4">
       <FileDropPicker
-        name={source?.name ?? ""}
+        name={state?.source.name ?? ""}
         compactName
         accept=".docx,.pptx,.xlsx"
         formats="DOCX · PPTX · XLSX"
@@ -192,21 +193,15 @@ export default function Client({
       <div
         role="status"
         className={
-          listing?.kind === "reading" || media?.length === 0
+          reading || media?.length === 0
             ? "flex items-center gap-2 text-sm text-muted-foreground"
             : "sr-only"
         }
       >
-        {listing?.kind === "reading" && (
-          <>
-            <Spinner aria-hidden="true" />
-            {m.reading}
-          </>
-        )}
-        {media && resultLabel}
-        {zip === "packing" && <span className="sr-only">{m.preparingZip}</span>}
+        {reading && <Spinner aria-hidden="true" />}
+        {status}
       </div>
-      {listing?.kind === "error" && (
+      {state?.kind === "error" && (
         <Alert variant="destructive">
           <AlertDescription>{m.failed}</AlertDescription>
         </Alert>
@@ -223,18 +218,18 @@ export default function Client({
             <Button
               type="button"
               className="min-h-11"
-              aria-disabled={zip === "packing" || undefined}
+              aria-disabled={packing || undefined}
               onClick={downloadAll}
             >
-              {zip === "packing" ? (
+              {packing ? (
                 <Spinner aria-hidden="true" />
               ) : (
                 <Download data-icon="inline-start" aria-hidden="true" />
               )}
-              {zip === "packing" ? m.preparingZip : m.downloadAll}
+              {packing ? m.preparingZip : m.downloadAll}
             </Button>
           </div>
-          {zip === "error" && (
+          {listing?.zip === "error" && (
             <Alert variant="destructive">
               <AlertDescription>{m.zipFailed}</AlertDescription>
             </Alert>
@@ -244,7 +239,7 @@ export default function Client({
               <MediaItem
                 key={item.file.name}
                 item={item}
-                lang={lang}
+                size={formatSize(item.file.size)}
                 messages={m}
               />
             ))}
