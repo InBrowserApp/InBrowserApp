@@ -95,6 +95,7 @@ export {
   FolderInput,
   FolderPlus,
   Gamepad2,
+  Gauge,
   Globe,
   Goal,
   Guitar,

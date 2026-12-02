@@ -1,0 +1,18 @@
+{
+  "chooseFile": "選擇影片",
+  "changeFile": "更換影片",
+  "dropHint": "或將影片拖放至此",
+  "privacy": "影片會留在這部裝置上。",
+  "speed": "播放速度",
+  "original": "原始速度（1×）",
+  "estimated": "預估長度",
+  "sourcePreview": "預覽播放速度",
+  "sourcePreviewError": "這個瀏覽器無法預覽原影片，你仍可匯出 MP4。",
+  "export": "匯出 MP4",
+  "working": "正在調整影片速度…",
+  "cancel": "取消",
+  "failed": "無法匯出 MP4。請重試或選擇其他影片。",
+  "ready": "MP4 已準備好",
+  "preview": "預覽匯出的影片",
+  "download": "下載 MP4"
+}

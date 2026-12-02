@@ -3469,6 +3469,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "調整影片速度",
+    slug: "video-speed-changer",
+  },
+  {
+    category: "video",
     name: "影片字幕產生器",
     slug: "video-subtitle-generator",
   },

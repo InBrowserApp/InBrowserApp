@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Velg video",
+  "changeFile": "Bytt video",
+  "dropHint": "eller slipp en video her",
+  "privacy": "Videoen blir på denne enheten.",
+  "speed": "Avspillingshastighet",
+  "original": "Opprinnelig hastighet (1×)",
+  "estimated": "Anslått varighet",
+  "sourcePreview": "Prøv avspillingshastigheten",
+  "sourcePreviewError": "Nettleseren kan ikke forhåndsvise kildevideoen. Du kan fortsatt eksportere en MP4-fil.",
+  "export": "Eksporter MP4",
+  "working": "Endrer videohastigheten…",
+  "cancel": "Avbryt",
+  "failed": "Kunne ikke eksportere MP4-filen. Prøv på nytt eller velg en annen video.",
+  "ready": "MP4-filen er klar",
+  "preview": "Forhåndsvisning av den eksporterte videoen",
+  "download": "Last ned MP4"
+}

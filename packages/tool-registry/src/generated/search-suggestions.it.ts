@@ -3469,6 +3469,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Modifica la velocità di un video",
+    slug: "video-speed-changer",
+  },
+  {
+    category: "video",
     name: "Generatore di sottotitoli per video",
     slug: "video-subtitle-generator",
   },

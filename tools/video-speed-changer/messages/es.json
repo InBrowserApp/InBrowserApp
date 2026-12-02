@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Elegir video",
+  "changeFile": "Cambiar video",
+  "dropHint": "o arrastra un video aquí",
+  "privacy": "Tu video se queda en este dispositivo.",
+  "speed": "Velocidad de reproducción",
+  "original": "Velocidad original (1×)",
+  "estimated": "Duración estimada",
+  "sourcePreview": "Previsualizar la velocidad de reproducción",
+  "sourcePreviewError": "Tu navegador no puede previsualizar este archivo. Puedes exportarlo como MP4.",
+  "export": "Exportar MP4",
+  "working": "Cambiando la velocidad del video…",
+  "cancel": "Cancelar",
+  "failed": "No se pudo exportar el MP4. Inténtalo de nuevo o elige otro video.",
+  "ready": "MP4 listo",
+  "preview": "Vista previa del video exportado",
+  "download": "Descargar MP4"
+}

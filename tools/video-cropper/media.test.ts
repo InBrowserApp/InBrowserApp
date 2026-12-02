@@ -1,25 +1,13 @@
 import { beforeEach, expect, it, vi } from "vitest"
 import { centeredCrop, cropPixels, rotateCrop } from "./geometry"
-import { exportCrop, hasSingleVideoTrack, readFallbackFrame } from "./media"
+import { exportCrop, readFallbackFrame } from "./media"
 
 const fake = vi.hoisted(() => ({
   input: "/input/source",
   ffmpeg: { ffprobe: vi.fn(), exec: vi.fn(), readFile: vi.fn() },
   close: vi.fn(),
-  getVideoTracks: vi.fn(),
-  dispose: vi.fn(),
 }))
 vi.mock("@workspace/local-media", () => ({ openLocalMedia: async () => fake }))
-vi.mock("mediabunny", () => ({
-  Input: class {
-    getVideoTracks = fake.getVideoTracks
-    dispose = fake.dispose
-  },
-  BlobSource: class {},
-  MP4: {},
-  QTFF: {},
-  WEBM: {},
-}))
 
 const file = new File([], "clip.mov")
 const signal = new AbortController().signal
@@ -151,15 +139,4 @@ it("uses the same default video track for a fallback frame and MP4 export", asyn
     2,
     expect.arrayContaining(["0:3", "cropped.mp4"])
   )
-})
-
-it("enables native scrubbing only for a source with one video track", async () => {
-  fake.getVideoTracks
-    .mockResolvedValueOnce([{}])
-    .mockResolvedValueOnce([{}, {}])
-    .mockRejectedValueOnce(new Error("Unreadable container"))
-  expect(await hasSingleVideoTrack(file)).toBe(true)
-  expect(await hasSingleVideoTrack(file)).toBe(false)
-  expect(await hasSingleVideoTrack(file)).toBe(false)
-  expect(fake.dispose).toHaveBeenCalledTimes(3)
 })

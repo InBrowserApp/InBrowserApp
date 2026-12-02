@@ -3469,6 +3469,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "वीडियो की स्पीड बदलें",
+    slug: "video-speed-changer",
+  },
+  {
+    category: "video",
     name: "वीडियो उपशीर्षक जनरेटर",
     slug: "video-subtitle-generator",
   },

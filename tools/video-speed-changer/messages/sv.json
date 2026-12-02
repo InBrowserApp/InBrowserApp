@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Välj video",
+  "changeFile": "Byt video",
+  "dropHint": "eller släpp en video här",
+  "privacy": "Videon stannar på den här enheten.",
+  "speed": "Uppspelningshastighet",
+  "original": "Ursprunglig hastighet (1×)",
+  "estimated": "Beräknad längd",
+  "sourcePreview": "Prova uppspelningshastigheten",
+  "sourcePreviewError": "Webbläsaren kan inte förhandsvisa källvideon. Du kan fortfarande exportera en MP4-fil.",
+  "export": "Exportera MP4",
+  "working": "Ändrar videohastigheten…",
+  "cancel": "Avbryt",
+  "failed": "Det gick inte att exportera MP4-filen. Försök igen eller välj en annan video.",
+  "ready": "MP4-filen är klar",
+  "preview": "Förhandsvisning av exporterad video",
+  "download": "Ladda ned MP4"
+}

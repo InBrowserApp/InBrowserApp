@@ -3469,6 +3469,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Ubah Kelajuan Video",
+    slug: "video-speed-changer",
+  },
+  {
+    category: "video",
     name: "Penjana Sari Kata Video",
     slug: "video-subtitle-generator",
   },

@@ -1,5 +1,4 @@
 import { openLocalMedia } from "@workspace/local-media"
-import { BlobSource, Input, MP4, QTFF, WEBM } from "mediabunny"
 import { cropPixels, evenSize, rotatedSize } from "./geometry"
 import type { Crop, Rotation, Size } from "./geometry"
 
@@ -12,19 +11,7 @@ type VideoStream = Size & {
 
 type Engine = Awaited<ReturnType<typeof openLocalMedia>>["ffmpeg"]
 
-export async function hasSingleVideoTrack(file: File) {
-  const input = new Input({
-    formats: [MP4, QTFF, WEBM],
-    source: new BlobSource(file),
-  })
-  try {
-    return (await input.getVideoTracks()).length === 1
-  } catch {
-    return false
-  } finally {
-    input.dispose()
-  }
-}
+export { hasSingleVideoTrack } from "@workspace/local-media/preview"
 
 async function videoTrack(ffmpeg: Engine, input: string) {
   const report = "source.json"

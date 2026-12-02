@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Wybierz film",
+  "changeFile": "Zmień film",
+  "dropHint": "lub przeciągnij tutaj plik wideo",
+  "privacy": "Film pozostaje na Twoim urządzeniu.",
+  "speed": "Prędkość odtwarzania",
+  "original": "Oryginalna prędkość (1×)",
+  "estimated": "Szacowany czas trwania",
+  "sourcePreview": "Podgląd z wybraną prędkością",
+  "sourcePreviewError": "Przeglądarka nie może odtworzyć pliku źródłowego. Nadal możesz wyeksportować MP4.",
+  "export": "Eksportuj MP4",
+  "working": "Zmienianie prędkości filmu…",
+  "cancel": "Anuluj",
+  "failed": "Nie udało się wyeksportować pliku MP4. Spróbuj ponownie lub wybierz inny film.",
+  "ready": "Plik MP4 jest gotowy",
+  "preview": "Podgląd wyeksportowanego filmu",
+  "download": "Pobierz MP4"
+}

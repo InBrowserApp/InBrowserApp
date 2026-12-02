@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Choose video",
+  "changeFile": "Change video",
+  "dropHint": "or drop a video here",
+  "privacy": "Your video stays on this device.",
+  "speed": "Playback speed",
+  "original": "Original speed (1×)",
+  "estimated": "Estimated duration",
+  "sourcePreview": "Preview playback speed",
+  "sourcePreviewError": "Your browser cannot preview this source. You can still export an MP4.",
+  "export": "Export MP4",
+  "working": "Changing video speed…",
+  "cancel": "Cancel",
+  "failed": "Could not export the MP4. Try again or choose another video.",
+  "ready": "MP4 ready",
+  "preview": "Preview exported video",
+  "download": "Download MP4"
+}
