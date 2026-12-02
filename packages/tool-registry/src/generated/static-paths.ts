@@ -37814,6 +37814,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mov-to-mp4-converter",
+    language: "ar",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "de",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "en",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "es",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "fr",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "he",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "hi",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "id",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "it",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "ja",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "ko",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "ms",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "nl",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "no",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "pl",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "pt",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "ru",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "sv",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "th",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "tr",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "vi",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "mp3-tag-editor",
     language: "ar",
   },

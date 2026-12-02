@@ -510,6 +510,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "monitor-gradient-test": () => import("@tool/monitor-gradient-test/page"),
   "morse-code-converter": () => import("@tool/morse-code-converter/page"),
   "mouse-tester": () => import("@tool/mouse-tester/page"),
+  "mov-to-mp4-converter": () => import("@tool/mov-to-mp4-converter/page"),
   "mp3-tag-editor": () => import("@tool/mp3-tag-editor/page"),
   "msg-emlx-to-eml-converter": () =>
     import("@tool/msg-emlx-to-eml-converter/page"),

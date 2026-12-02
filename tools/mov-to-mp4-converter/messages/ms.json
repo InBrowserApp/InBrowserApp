@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih fail MOV",
+  "changeFile": "Gantikan video",
+  "dropHint": "atau seret dan lepaskan video MOV di sini",
+  "privacy": "Video anda kekal pada peranti ini.",
+  "convert": "Tukar kepada MP4",
+  "converting": "Menukar kepada MP4…",
+  "cancel": "Batal",
+  "ready": "MP4 sedia dimuat turun",
+  "videoCopied": "Kualiti asal video dikekalkan.",
+  "preview": "Pratonton video yang ditukar",
+  "previewUnavailable": "Pelayar ini tidak dapat memainkan pratonton. Anda masih boleh memuat turun MP4.",
+  "download": "Muat turun MP4",
+  "failed": "Fail ini tidak dapat ditukar. Cuba video QuickTime MOV lain."
+}

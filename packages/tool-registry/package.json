@@ -418,6 +418,7 @@
     "@tool/monitor-gradient-test": "workspace:*",
     "@tool/morse-code-converter": "workspace:*",
     "@tool/mouse-tester": "workspace:*",
+    "@tool/mov-to-mp4-converter": "workspace:*",
     "@tool/mp3-tag-editor": "workspace:*",
     "@tool/msg-emlx-to-eml-converter": "workspace:*",
     "@tool/multitouch-test": "workspace:*",

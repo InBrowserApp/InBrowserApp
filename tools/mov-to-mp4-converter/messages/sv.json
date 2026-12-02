@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Välj MOV-fil",
+  "changeFile": "Byt video",
+  "dropHint": "eller släpp en MOV-video här",
+  "privacy": "Videon stannar på den här enheten.",
+  "convert": "Konvertera till MP4",
+  "converting": "Konverterar till MP4…",
+  "cancel": "Avbryt",
+  "ready": "MP4-filen är klar",
+  "videoCopied": "Den ursprungliga bildkvaliteten är bevarad.",
+  "preview": "Förhandsvisning av konverterad video",
+  "previewUnavailable": "Webbläsaren kan inte spela upp förhandsvisningen. Du kan fortfarande ladda ned MP4-filen.",
+  "download": "Ladda ned MP4",
+  "failed": "Filen gick inte att konvertera. Prova med en annan MOV-video i QuickTime-format."
+}

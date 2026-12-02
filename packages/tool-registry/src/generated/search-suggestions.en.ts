@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mouse-tester",
   },
   {
+    category: "video",
+    name: "MOV to MP4 Converter",
+    slug: "mov-to-mp4-converter",
+  },
+  {
     category: "audio",
     name: "MP3 Tag Editor",
     slug: "mp3-tag-editor",

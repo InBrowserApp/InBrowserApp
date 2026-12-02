@@ -1,0 +1,15 @@
+{
+  "chooseFile": "選擇 MOV 檔案",
+  "changeFile": "更換影片",
+  "dropHint": "或將 MOV 影片拖放至此",
+  "privacy": "影片會留在這部裝置上。",
+  "convert": "轉成 MP4",
+  "converting": "正在轉成 MP4…",
+  "cancel": "取消",
+  "ready": "MP4 已準備好",
+  "videoCopied": "已保留原始畫質。",
+  "preview": "預覽轉檔後的影片",
+  "previewUnavailable": "這個瀏覽器無法播放預覽，你仍可下載 MP4 檔案。",
+  "download": "下載 MP4",
+  "failed": "無法轉換這個檔案。請試試其他 QuickTime MOV 影片。"
+}

@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Choose MOV file",
+  "changeFile": "Change video",
+  "dropHint": "or drop a MOV video here",
+  "privacy": "Your video stays on this device.",
+  "convert": "Convert to MP4",
+  "converting": "Converting to MP4…",
+  "cancel": "Cancel",
+  "ready": "MP4 ready",
+  "videoCopied": "Original video quality kept.",
+  "preview": "Preview converted video",
+  "previewUnavailable": "This browser cannot play the preview. You can still download the MP4.",
+  "download": "Download MP4",
+  "failed": "Could not convert this file. Try another QuickTime MOV video."
+}

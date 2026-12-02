@@ -1,0 +1,15 @@
+{
+  "chooseFile": "选择 MOV 文件",
+  "changeFile": "更换视频",
+  "dropHint": "或将 MOV 视频拖到这里",
+  "privacy": "视频始终保留在当前设备上。",
+  "convert": "转换为 MP4",
+  "converting": "正在转换为 MP4…",
+  "cancel": "取消",
+  "ready": "MP4 已就绪",
+  "videoCopied": "已保留原始画质。",
+  "preview": "预览转换后的视频",
+  "previewUnavailable": "当前浏览器无法播放预览，你仍可以下载 MP4 文件。",
+  "download": "下载 MP4",
+  "failed": "无法转换此文件。请换一个 QuickTime MOV 视频试试。"
+}

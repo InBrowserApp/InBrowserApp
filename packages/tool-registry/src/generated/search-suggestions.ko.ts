@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mouse-tester",
   },
   {
+    category: "video",
+    name: "MOV를 MP4로 변환",
+    slug: "mov-to-mp4-converter",
+  },
+  {
     category: "audio",
     name: "MP3 태그 편집기",
     slug: "mp3-tag-editor",
