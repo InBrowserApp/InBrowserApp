@@ -17,12 +17,13 @@ const decimal = /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i
 const maxSize = 65
 
 function readNumbers(parts: string[], count: number) {
-  if (parts.length !== count || parts.some((part) => !decimal.test(part)))
-    throw new CubeError("invalidLut")
-  const values = parts.map(Number)
-  if (values.some((value) => !Number.isFinite(value)))
-    throw new CubeError("invalidLut")
-  return values
+  if (parts.length !== count) throw new CubeError("invalidLut")
+  return parts.map((part) => {
+    const value = Number(part)
+    if (!decimal.test(part) || !Number.isFinite(value))
+      throw new CubeError("invalidLut")
+    return value
+  })
 }
 
 export function parseCube(text: string): CubeLut {
@@ -36,15 +37,15 @@ export function parseCube(text: string): CubeLut {
     const line = entry[0].split("#", 1)[0]!.trim()
     if (!line) continue
 
-    const [code, ...parts] = line.split(/\s+/)
-    const declaration = code?.toUpperCase()
+    const tokens = line.split(/\s+/)
+    const declaration = tokens[0]?.toUpperCase()
     if (declaration === "LUT_1D_SIZE" || declaration === "LUT_1D_INPUT_RANGE")
       throw new CubeError("unsupportedLut")
     if (declaration === "TITLE") continue
 
     if (declaration === "LUT_3D_SIZE") {
       if (table) throw new CubeError("invalidLut")
-      size = readNumbers(parts, 1)[0]!
+      size = readNumbers(tokens.slice(1), 1)[0]!
       if (!Number.isInteger(size)) throw new CubeError("invalidLut")
       if (size < 2 || size > maxSize) throw new CubeError("unsupportedLut")
       table = new Float32Array(size ** 3 * 3)
@@ -53,7 +54,7 @@ export function parseCube(text: string): CubeLut {
 
     if (declaration === "DOMAIN_MIN" || declaration === "DOMAIN_MAX") {
       if (offset) throw new CubeError("invalidLut")
-      const domain = readNumbers(parts, 3) as Rgb
+      const domain = readNumbers(tokens.slice(1), 3) as Rgb
       if (declaration === "DOMAIN_MIN" && !minimum) minimum = domain
       else if (declaration === "DOMAIN_MAX" && !maximum) maximum = domain
       else throw new CubeError("invalidLut")
@@ -62,14 +63,14 @@ export function parseCube(text: string): CubeLut {
 
     if (declaration === "LUT_3D_INPUT_RANGE") {
       if (offset || minimum || maximum) throw new CubeError("invalidLut")
-      const [low, high] = readNumbers(parts, 2) as [number, number]
+      const [low, high] = readNumbers(tokens.slice(1), 2) as [number, number]
       minimum = [low, low, low]
       maximum = [high, high, high]
       continue
     }
 
     if (!table || offset >= table.length) throw new CubeError("invalidLut")
-    const rgb = readNumbers([code!, ...parts], 3)
+    const rgb = readNumbers(tokens, 3)
     if (rgb.some((value) => !Number.isFinite(Math.fround(value))))
       throw new CubeError("invalidLut")
     table.set(rgb, offset)

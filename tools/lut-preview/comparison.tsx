@@ -27,6 +27,9 @@ export function Comparison({
   const original = useRef<HTMLCanvasElement>(null)
   const after = useRef<HTMLCanvasElement>(null)
   const output = useRef<ImageData | null>(null)
+  const aspect = photo
+    ? Math.max(0.25, Math.min(4, photo.width / photo.height))
+    : 1
 
   useEffect(() => {
     if (photo) original.current?.getContext("2d")?.putImageData(photo, 0, 0)
@@ -50,17 +53,32 @@ export function Comparison({
 
   return (
     <figure className="min-w-0 overflow-hidden rounded-xl border bg-card">
-      <figcaption className="flex items-center gap-2 border-b px-4 py-3 text-sm font-semibold">
-        <Split className="size-4 shrink-0" aria-hidden="true" />
-        {m.preview}
+      <figcaption className="border-b px-4 py-3 text-sm font-semibold">
+        {photo ? (
+          <>
+            <span className="sr-only">{m.preview}</span>
+            <div
+              className="flex flex-wrap justify-between gap-x-2 gap-y-1"
+              dir="ltr"
+            >
+              <span dir="auto">{!pixels || split > 0 ? m.original : ""}</span>
+              {pixels && split < 100 && <span dir="auto">{m.graded}</span>}
+            </div>
+          </>
+        ) : (
+          <span className="flex items-center gap-2">
+            <Split className="size-4 shrink-0" aria-hidden="true" />
+            {m.preview}
+          </span>
+        )}
       </figcaption>
       {photo ? (
         <div className="flex min-w-0 justify-center bg-muted/50 p-2 sm:p-3">
           <div
             className="group relative overflow-hidden rounded-md bg-[repeating-conic-gradient(var(--muted)_0%_25%,var(--background)_0%_50%)] bg-size-[20px_20px]"
             style={{
-              aspectRatio: `${photo.width} / ${photo.height}`,
-              width: `min(100%, ${photo.width}px, ${(photo.width / photo.height) * 62}svh)`,
+              aspectRatio: aspect,
+              width: `min(100%, ${aspect * 62}svh)`,
             }}
           >
             <canvas
@@ -69,7 +87,7 @@ export function Comparison({
               height={photo.height}
               aria-hidden="true"
               data-view="original"
-              className="absolute inset-0 size-full"
+              className="absolute inset-0 size-full object-contain"
               style={
                 pixels
                   ? { clipPath: `inset(0 ${100 - split}% 0 0)` }
@@ -84,7 +102,7 @@ export function Comparison({
                   height={photo.height}
                   aria-hidden="true"
                   data-view="graded"
-                  className="absolute inset-0 size-full"
+                  className="absolute inset-0 size-full object-contain"
                   style={{ clipPath: `inset(0 0 0 ${split}%)` }}
                 />
                 <span
@@ -95,7 +113,7 @@ export function Comparison({
                 <span
                   aria-hidden="true"
                   className="pointer-events-none absolute top-1/2 grid size-8 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/80 bg-black/70 text-white group-focus-within:ring-2 group-focus-within:ring-ring group-focus-within:ring-offset-2"
-                  style={{ left: `${Math.max(3, Math.min(97, split))}%` }}
+                  style={{ left: `clamp(1rem, ${split}%, calc(100% - 1rem))` }}
                 >
                   <ArrowLeftRight className="size-4" />
                 </span>
@@ -114,25 +132,6 @@ export function Comparison({
                 />
               </>
             )}
-            <div
-              className="pointer-events-none absolute inset-x-2 top-2 flex items-start justify-between gap-2"
-              dir="ltr"
-            >
-              <span
-                dir="auto"
-                className="rounded-md bg-black/75 px-2 py-1 text-xs text-white"
-              >
-                {m.original}
-              </span>
-              {pixels && (
-                <span
-                  dir="auto"
-                  className="rounded-md bg-black/75 px-2 py-1 text-xs text-white"
-                >
-                  {m.graded}
-                </span>
-              )}
-            </div>
           </div>
         </div>
       ) : (

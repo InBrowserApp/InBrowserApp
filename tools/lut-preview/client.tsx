@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react"
 
 import { Button } from "@workspace/ui/components/ui/button"
 import { Slider } from "@workspace/ui/components/ui/slider"
-import { FileText, ImageUp, Sparkles } from "@workspace/ui/icons"
+import { FileText, ImageIcon, ImageUp } from "@workspace/ui/icons"
 
 import { Comparison } from "./comparison"
 import { exampleCube } from "./cube"
@@ -28,6 +28,7 @@ export default function LutPreview({
   messages: Omit<typeof English, "article">
   sampleUrl: string
 }) {
+  const [ready, setReady] = useState(false)
   const [photo, setPhoto] = useState<Photo | null>(null)
   const [lut, setLut] = useState<Lut | null>(null)
   const [preview, setPreview] = useState<Preview | null>(null)
@@ -37,22 +38,21 @@ export default function LutPreview({
   const [readingLut, setReadingLut] = useState(false)
   const [photoError, setPhotoError] = useState(false)
   const [lutError, setLutError] = useState<LutError>("")
-  const photoRevision = useRef(0)
-  const lutRevision = useRef(0)
-  const stopParse = useRef<() => void>(() => {})
+  const jobs = useRef({ photoRevision: 0, lutRevision: 0, stopParse: () => {} })
   const percent = new Intl.NumberFormat(lang, { style: "percent" })
   const matching =
     preview?.photo === photo && preview.lut === lut ? preview : null
   const graded = matching?.pixels ?? null
 
-  useEffect(
-    () => () => {
-      photoRevision.current++
-      lutRevision.current++
-      stopParse.current()
-    },
-    []
-  )
+  useEffect(() => {
+    setReady(true)
+    const running = jobs.current
+    return () => {
+      running.photoRevision++
+      running.lutRevision++
+      running.stopParse()
+    }
+  }, [])
 
   useEffect(() => {
     if (!photo || !lut) return
@@ -70,19 +70,19 @@ export default function LutPreview({
     )
   }, [photo, lut])
 
-  async function openPhoto(source: Promise<File>, sample = false) {
-    const revision = ++photoRevision.current
-    const lutAtStart = lutRevision.current
+  async function openPhoto(source: File | Promise<File>, sample = false) {
+    const revision = ++jobs.current.photoRevision
+    const lutAtStart = jobs.current.lutRevision
     setPhotoError(false)
     setReadingPhoto(true)
     try {
       const file = await source
       const image = await readPhoto(file)
-      if (revision !== photoRevision.current) return
+      if (revision !== jobs.current.photoRevision) return
 
       setPhoto({ name: file.name, image })
-      if (sample && lutAtStart === lutRevision.current) {
-        stopParse.current()
+      if (sample && lutAtStart === jobs.current.lutRevision) {
+        jobs.current.stopParse()
         setReadingLut(false)
         setLutError("")
         setLut({ name: "warm-example.cube", cube: exampleCube() })
@@ -90,15 +90,15 @@ export default function LutPreview({
         setSplit(50)
       }
     } catch {
-      if (revision === photoRevision.current) setPhotoError(true)
+      if (revision === jobs.current.photoRevision) setPhotoError(true)
     } finally {
-      if (revision === photoRevision.current) setReadingPhoto(false)
+      if (revision === jobs.current.photoRevision) setReadingPhoto(false)
     }
   }
 
   function openLut(file: File) {
-    const revision = ++lutRevision.current
-    stopParse.current()
+    const revision = ++jobs.current.lutRevision
+    jobs.current.stopParse()
     setLutError("")
     if (file.size > maxLutBytes) {
       setLutError("unsupportedLut")
@@ -106,8 +106,8 @@ export default function LutPreview({
       return
     }
     setReadingLut(true)
-    stopParse.current = runWorker({ type: "parse", file }, (reply) => {
-      if (revision !== lutRevision.current) return
+    jobs.current.stopParse = runWorker({ type: "parse", file }, (reply) => {
+      if (revision !== jobs.current.lutRevision) return
       if (reply.type === "parsed") setLut({ name: file.name, cube: reply.lut })
       else setLutError(reply.type === "error" ? reply.code : "invalidLut")
       setReadingLut(false)
@@ -147,9 +147,10 @@ export default function LutPreview({
             formats={m.photoFormats}
             name={photo?.name}
             accept={photoAccept}
+            ready={ready}
             error={photoError ? m.photoError : ""}
             icon={<ImageUp data-icon="inline-start" aria-hidden="true" />}
-            onFile={(file) => void openPhoto(Promise.resolve(file))}
+            onFile={(file) => void openPhoto(file)}
           />
           <FileControl
             label={m.lut}
@@ -157,6 +158,7 @@ export default function LutPreview({
             formats={m.lutFormats}
             name={lut?.name}
             accept=".cube,text/plain"
+            ready={ready}
             error={lutError ? m[lutError] : ""}
             icon={<FileText data-icon="inline-start" aria-hidden="true" />}
             onFile={openLut}
@@ -186,10 +188,11 @@ export default function LutPreview({
         <Button
           type="button"
           variant="ghost"
+          disabled={!ready}
           className="h-auto min-h-10 justify-self-start whitespace-normal"
           onClick={tryExample}
         >
-          <Sparkles data-icon="inline-start" aria-hidden="true" />
+          <ImageIcon data-icon="inline-start" aria-hidden="true" />
           {m.example}
         </Button>
       </div>

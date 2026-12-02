@@ -11,6 +11,7 @@ export function FileControl({
   accept,
   error,
   icon,
+  ready,
   onFile,
 }: {
   label: string
@@ -20,6 +21,7 @@ export function FileControl({
   accept: string
   error: string
   icon: ReactNode
+  ready: boolean
   onFile: (file: File) => void
 }) {
   const id = useId()
@@ -30,14 +32,14 @@ export function FileControl({
       aria-labelledby={id}
       className="grid min-w-0 gap-2 rounded-lg border bg-card p-3"
       onDragOver={(event) => {
-        if (!event.dataTransfer.types.includes("Files")) return
+        if (!ready || !event.dataTransfer.types.includes("Files")) return
         event.preventDefault()
         event.dataTransfer.dropEffect = "copy"
       }}
       onDrop={(event) => {
         event.preventDefault()
         const file = event.dataTransfer.files[0]
-        if (file) onFile(file)
+        if (ready && file) onFile(file)
       }}
     >
       <h2 id={id} className="text-sm font-semibold">
@@ -58,6 +60,7 @@ export function FileControl({
       <Button
         type="button"
         variant="outline"
+        disabled={!ready}
         className="h-auto min-h-10 w-full whitespace-normal"
         onClick={() => picker.current?.click()}
       >
