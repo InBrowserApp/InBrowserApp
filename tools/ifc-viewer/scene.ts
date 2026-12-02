@@ -15,14 +15,13 @@ import {
 import { disposeModel } from "@workspace/model-mesh/dispose"
 import type { Model } from "./types"
 
+type Part = { mesh: Mesh; material: MeshStandardMaterial }
+
 export function buildScene(model: Model) {
   const object = new Group()
   const geometries = new Map<number, BufferGeometry>()
   const materials = new Map<string, MeshStandardMaterial>()
-  const elements = new Map<
-    number,
-    { mesh: Mesh; material: MeshStandardMaterial }[]
-  >()
+  const elements = new Map<number, Part[]>()
   for (const [id, { vertices, indices }] of model.geometries) {
     const geometry = new BufferGeometry()
     const attributes = new InterleavedBuffer(vertices, 6)
@@ -69,16 +68,11 @@ export function buildScene(model: Model) {
     color: 0x2a73cf,
     side: DoubleSide,
   })
-  let selected: number | undefined
+  let selected: Part[] | undefined
   function select(id?: number) {
-    if (selected !== undefined) {
-      for (const { mesh, material } of elements.get(selected)!)
-        mesh.material = material
-    }
-    selected = id
-    if (id !== undefined) {
-      for (const { mesh } of elements.get(id)!) mesh.material = highlight
-    }
+    for (const { mesh, material } of selected ?? []) mesh.material = material
+    selected = id === undefined ? undefined : elements.get(id)
+    for (const { mesh } of selected ?? []) mesh.material = highlight
   }
   return {
     object,

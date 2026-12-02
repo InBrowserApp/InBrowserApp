@@ -7,7 +7,6 @@
   "drop": "将 IFC 文件拖放到这里",
   "privacy": "模型始终保留在此设备上。",
   "example": "试用示例",
-  "exampleError": "无法加载示例。请重试或打开您自己的 IFC 文件。",
   "loading": "正在打开 BIM 模型…",
   "invalid": "无法读取三维几何体。请尝试其他 .ifc 文件，或从 BIM 软件重新导出模型。",
   "renderError": "无法启动三维视图。请尝试使用支持 WebGL 2 的浏览器。",

@@ -7,7 +7,6 @@
   "drop": "IFC-Datei hier ablegen",
   "privacy": "Dein Modell bleibt auf deinem Gerät.",
   "example": "Beispiel ausprobieren",
-  "exampleError": "Das Beispiel ließ sich nicht laden. Versuche es erneut oder öffne eine eigene IFC-Datei.",
   "loading": "BIM-Modell wird geöffnet …",
   "invalid": "Die Datei enthält keine lesbare 3D-Geometrie. Wähle eine andere .ifc-Datei oder exportiere das Modell erneut aus deinem BIM-Programm.",
   "renderError": "Die 3D-Ansicht ließ sich nicht starten. Versuche es mit einem Browser, in dem WebGL 2 verfügbar ist.",

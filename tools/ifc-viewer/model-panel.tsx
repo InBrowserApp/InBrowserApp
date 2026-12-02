@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, useState } from "react"
 import { DocumentIconButton } from "@workspace/ui/components/tool/document-icon-button"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
-import { Scan, ZoomIn, ZoomOut } from "@workspace/ui/icons"
+import { Plus, Scan, ZoomIn, ZoomOut } from "@workspace/ui/icons"
 import { createModelViewport } from "@workspace/ui/model-viewport"
 import { buildScene } from "./scene"
 import type { KeyboardEvent, PointerEvent } from "react"
@@ -211,7 +211,7 @@ export default function ModelPanel({
           </Button>
         )}
       </div>
-      <div className="grid min-h-0 flex-1 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,30%)] lg:group-data-focus/workspace:min-h-0">
+      <div className="grid min-h-0 flex-1 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,30%)]">
         <div className="flex min-h-0 min-w-0 flex-col">
           <div
             ref={host}
@@ -222,7 +222,7 @@ export default function ModelPanel({
             // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The 3D view has keyboard controls.
             tabIndex={0}
             dir="ltr"
-            className="relative h-[clamp(17rem,47dvh,37rem)] min-h-56 flex-1 touch-none overflow-hidden bg-slate-100 focus-visible:z-10 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring dark:bg-slate-900"
+            className="group/view relative h-[clamp(17rem,47dvh,37rem)] min-h-56 flex-1 touch-none overflow-hidden bg-slate-100 focus-visible:z-10 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring dark:bg-slate-900"
             onPointerDown={(event) => {
               press.current =
                 event.isPrimary && event.button === 0
@@ -240,7 +240,12 @@ export default function ModelPanel({
               press.current = null
             }}
             onKeyDown={handleKey}
-          />
+          >
+            <Plus
+              aria-hidden="true"
+              className="pointer-events-none absolute top-1/2 left-1/2 z-10 hidden -translate-1/2 text-sky-700 drop-shadow-sm group-focus-visible/view:block dark:text-sky-200"
+            />
+          </div>
           <div className="shrink-0 border-t px-3 py-2 text-xs text-muted-foreground">
             <p className="pointer-coarse:hidden">{m.controls}</p>
             <p className="hidden pointer-coarse:block">{m.touchControls}</p>

@@ -7,7 +7,6 @@
   "drop": "Lepaskan fail IFC di sini",
   "privacy": "Model kekal pada peranti anda.",
   "example": "Cuba model contoh",
-  "exampleError": "Model contoh tidak dapat dimuatkan. Cuba lagi atau buka fail IFC anda sendiri.",
   "loading": "Membuka model BIM…",
   "invalid": "Geometri 3D tidak dapat dibaca. Cuba fail .ifc lain atau eksport semula model daripada perisian BIM anda.",
   "renderError": "Paparan 3D tidak dapat dimulakan. Cuba pelayar yang menyokong WebGL 2.",

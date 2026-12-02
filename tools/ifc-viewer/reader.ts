@@ -55,6 +55,7 @@ type IfcField = {
   NominalValue?: IfcValue
   EnumerationValues?: IfcValue[]
   ListValues?: IfcValue[]
+  Unit?: { Name?: { value: string }; Prefix?: { value: string } }
 } & Partial<Record<`${string}Value`, IfcValue>>
 
 const quantityFields = [
@@ -77,9 +78,10 @@ function readSet(set: IfcField): PropertyGroup[] {
       quantityFields
         .map((key) => item[key]?.value)
         .find((entry) => entry !== undefined)
-    return name && value != null && value !== ""
-      ? [{ name, value: String(value) }]
-      : []
+    if (!name || value == null || value === "") return []
+    const unit = item.Unit?.Name?.value
+    const prefix = item.Unit?.Prefix?.value ?? ""
+    return [{ name, value: unit ? `${value} ${prefix}${unit}` : String(value) }]
   })
   const name = set.Name?.value
   return name && values.length ? [{ name, values }] : []
@@ -102,10 +104,20 @@ export async function readElement(
       ({ value }) => api.GetLine(modelId, value, true) as IfcField
     )
   )
+  // An occurrence's same-name properties take precedence over its type's defaults.
+  const groups = new Map<string, Map<string, string>>()
+  for (const { name, values } of [...inherited, ...sets].flatMap(readSet)) {
+    const group = groups.get(name) ?? new Map<string, string>()
+    for (const { name: property, value } of values) group.set(property, value)
+    groups.set(name, group)
+  }
   return {
     type: api.GetNameFromTypeCode(api.GetLineType(modelId, id)),
     name: item.Name?.value,
     globalId: item.GlobalId?.value,
-    sets: [...sets, ...inherited].flatMap(readSet),
+    sets: Array.from(groups, ([name, values]) => ({
+      name,
+      values: Array.from(values, ([name, value]) => ({ name, value })),
+    })),
   }
 }

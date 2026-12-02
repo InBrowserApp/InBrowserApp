@@ -85,7 +85,6 @@ function open(filename: string) {
 }
 
 test("opens the example and keeps properties in sync with the latest selection", async () => {
-  vi.stubGlobal("fetch", vi.fn().mockResolvedValueOnce(new Response("IFC")))
   render(<Client messages={messages} lang="en" />)
   fireEvent.click(button(m.example))
   await waitFor(() =>
@@ -167,15 +166,4 @@ test("allows file replacement after read and WebGL failures", async () => {
   const success = open("working.ifc")
   success.deliver(model)
   await screen.findByRole("region", { name: m.viewport })
-})
-
-test("keeps file upload available when the example fails to load", async () => {
-  vi.stubGlobal(
-    "fetch",
-    vi.fn().mockResolvedValueOnce(new Response(null, { status: 404 }))
-  )
-  render(<Client messages={messages} lang="en" />)
-  fireEvent.click(button(m.example))
-  expect(await screen.findByText(m.exampleError)).toBeTruthy()
-  expect(button(m.open)).toBeTruthy()
 })

@@ -7,7 +7,6 @@
   "drop": "Slipp en IFC-fil her",
   "privacy": "Modellen blir på enheten din.",
   "example": "Prøv et eksempel",
-  "exampleError": "Kunne ikke laste inn eksempelet. Prøv på nytt eller åpne din egen IFC-fil.",
   "loading": "Åpner BIM-modellen …",
   "invalid": "Kunne ikke lese 3D-geometri fra filen. Prøv en annen .ifc-fil, eller eksporter modellen på nytt fra BIM-programmet.",
   "renderError": "Kunne ikke starte 3D-visningen. Prøv en nettleser der WebGL 2 er tilgjengelig.",

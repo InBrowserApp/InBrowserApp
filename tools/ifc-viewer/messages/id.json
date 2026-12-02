@@ -7,7 +7,6 @@
   "drop": "Letakkan file IFC di sini",
   "privacy": "Model tetap di perangkat Anda.",
   "example": "Coba model contoh",
-  "exampleError": "Model contoh tidak dapat dimuat. Coba lagi atau buka file IFC Anda sendiri.",
   "loading": "Membuka model BIM…",
   "invalid": "Geometri 3D tidak dapat dibaca. Coba file .ifc lain atau ekspor ulang model dari aplikasi BIM Anda.",
   "renderError": "Tampilan 3D tidak dapat dimuat. Coba browser yang mendukung WebGL 2.",

@@ -7,7 +7,6 @@
   "drop": "IFC dosyasını buraya bırakın",
   "privacy": "Modeliniz cihazınızda kalır.",
   "example": "Örnek dene",
-  "exampleError": "Örnek yüklenemedi. Tekrar deneyin veya kendi IFC dosyanızı açın.",
   "loading": "BIM modeli açılıyor…",
   "invalid": "3B geometri okunamadı. Başka bir .ifc dosyası deneyin veya modeli BIM yazılımınızdan yeniden dışa aktarın.",
   "renderError": "3B görünüm açılamadı. WebGL 2 destekleyen bir tarayıcı deneyin.",

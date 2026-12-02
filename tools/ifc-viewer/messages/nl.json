@@ -7,7 +7,6 @@
   "drop": "Sleep hier een IFC-bestand naartoe",
   "privacy": "Je model blijft op dit apparaat.",
   "example": "Voorbeeld proberen",
-  "exampleError": "Het voorbeeld kon niet worden geladen. Probeer het opnieuw of open je eigen IFC-bestand.",
   "loading": "BIM-model wordt geopend…",
   "invalid": "Er kon geen 3D-geometrie worden gelezen. Probeer een ander .ifc-bestand of exporteer het model opnieuw vanuit je BIM-software.",
   "renderError": "De 3D-weergave kon niet worden gestart. Probeer een browser waarin WebGL 2 beschikbaar is.",

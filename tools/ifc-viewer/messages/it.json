@@ -7,7 +7,6 @@
   "drop": "Trascina qui un file IFC",
   "privacy": "Il modello resta sul tuo dispositivo.",
   "example": "Prova un esempio",
-  "exampleError": "Impossibile caricare l’esempio. Riprova o apri un tuo file IFC.",
   "loading": "Apertura del modello BIM…",
   "invalid": "Impossibile leggere la geometria 3D. Prova un altro file .ifc o esporta di nuovo il modello dal tuo software BIM.",
   "renderError": "Impossibile avviare la vista 3D. Prova con un browser che supporta WebGL 2.",

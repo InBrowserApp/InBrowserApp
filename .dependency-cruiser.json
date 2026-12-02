@@ -30,7 +30,8 @@
           "^onnxruntime-web/ort-wasm-simd-threaded[.]asyncify[.]wasm[?]gzip-url$",
           "^@huggingface/transformers/dist/ort-wasm-simd-threaded[.]jsep[.](mjs|wasm)[?]url$",
           "^onnxruntime-web/webgpu[?]url$",
-          "^wasm-media-encoders/wasm/(mp3|ogg)[?]url$"
+          "^wasm-media-encoders/wasm/(mp3|ogg)[?]url$",
+          "^web-ifc/web-ifc[.]wasm[?]url$"
         ]
       }
     },

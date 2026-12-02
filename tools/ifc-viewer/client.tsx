@@ -11,7 +11,7 @@ import {
 } from "@workspace/ui/components/ui/empty"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { Building2, Folder } from "@workspace/ui/icons"
-import exampleUrl from "./garden-studio.ifc?url"
+import example from "./garden-studio.ifc?raw"
 import type Messages from "./messages/en.json"
 import type { Model, WorkerRequest, WorkerResponse } from "./types"
 import type { Selection } from "./model-panel"
@@ -108,53 +108,28 @@ function Welcome({
   onExample: (file: File) => void
   messages: Copy
 }) {
-  const example = useRef<AbortController | null>(null)
-  const [status, setStatus] = useState<"idle" | "loading" | "error">("idle")
-  useEffect(() => () => example.current?.abort(), [])
-  async function loadExample() {
-    const controller = new AbortController()
-    example.current = controller
-    setStatus("loading")
-    try {
-      const response = await fetch(exampleUrl, { signal: controller.signal })
-      if (!response.ok) throw new Error("Could not load IFC example")
-      const blob = await response.blob()
-      if (!controller.signal.aborted)
-        onExample(new File([blob], "garden-studio.ifc"))
-    } catch {
-      if (!controller.signal.aborted) setStatus("error")
-    }
-  }
-
   return (
-    <>
-      <Empty className="min-h-72">
-        <EmptyHeader>
-          <EmptyMedia variant="icon">
-            <Building2 aria-hidden="true" />
-          </EmptyMedia>
-          <EmptyTitle>{m.drop}</EmptyTitle>
-          <EmptyDescription>{m.privacy}</EmptyDescription>
-        </EmptyHeader>
-        <div className="flex flex-wrap justify-center gap-2">
-          <Button data-file-open onClick={chooseFile}>
-            <Folder data-icon="inline-start" aria-hidden="true" />
-            {m.open}
-          </Button>
-          <Button
-            variant="outline"
-            disabled={status === "loading"}
-            onClick={() => void loadExample()}
-          >
-            {status === "loading" && (
-              <Spinner data-icon="inline-start" aria-hidden="true" />
-            )}
-            {m.example}
-          </Button>
-        </div>
-      </Empty>
-      {status === "error" && <ErrorNotice>{m.exampleError}</ErrorNotice>}
-    </>
+    <Empty className="min-h-72">
+      <EmptyHeader>
+        <EmptyMedia variant="icon">
+          <Building2 aria-hidden="true" />
+        </EmptyMedia>
+        <EmptyTitle>{m.drop}</EmptyTitle>
+        <EmptyDescription>{m.privacy}</EmptyDescription>
+      </EmptyHeader>
+      <div className="flex flex-wrap justify-center gap-2">
+        <Button data-file-open onClick={chooseFile}>
+          <Folder data-icon="inline-start" aria-hidden="true" />
+          {m.open}
+        </Button>
+        <Button
+          variant="outline"
+          onClick={() => onExample(new File([example], "garden-studio.ifc"))}
+        >
+          {m.example}
+        </Button>
+      </div>
+    </Empty>
   )
 }
 

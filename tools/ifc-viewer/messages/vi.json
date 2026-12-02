@@ -7,7 +7,6 @@
   "drop": "Thả tệp IFC vào đây",
   "privacy": "Mô hình được giữ trên thiết bị của bạn.",
   "example": "Thử mô hình mẫu",
-  "exampleError": "Không tải được mô hình mẫu. Hãy thử lại hoặc mở tệp IFC của bạn.",
   "loading": "Đang mở mô hình BIM…",
   "invalid": "Không đọc được hình học 3D. Hãy thử một tệp .ifc khác hoặc xuất lại mô hình từ phần mềm BIM.",
   "renderError": "Không mở được khung xem 3D. Hãy thử trình duyệt có hỗ trợ WebGL 2.",

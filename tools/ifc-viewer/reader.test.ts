@@ -67,3 +67,42 @@ test("reads an IFC4 model and its named elements, property sets and quantities",
     api.CloseModel(handle)
   }
 })
+
+test("shows occurrence values over same-name type defaults and keeps inherited properties", async () => {
+  const api = new IfcAPI()
+  await api.Init()
+  const fixture = await readFile(
+    new URL("./garden-studio.ifc", import.meta.url),
+    "utf8"
+  )
+  const withType = fixture.replace(
+    "ENDSEC;\nEND-ISO-10303-21;",
+    `
+#158=IFCSIUNIT(*,.LENGTHUNIT.,.MILLI.,.METRE.);
+#159=IFCPROPERTYSINGLEVALUE('Thickness',$,IFCLENGTHMEASURE(180.),#158);
+#160=IFCPROPERTYSINGLEVALUE('IsExternal',$,IFCBOOLEAN(.F.),$);
+#161=IFCPROPERTYSET('0PDNWZTYL9lOXtexC0003A',$,'Pset_WallCommon',$,(#159,#160));
+#162=IFCWALLTYPE('0PDNWZTYL9lOXtexC0003B',$,'Wall Type',$,$,(#161),$,$,$,.STANDARD.);
+#163=IFCRELDEFINESBYTYPE('0PDNWZTYL9lOXtexC0003C',$,$,$,(#74),#162);
+ENDSEC;
+END-ISO-10303-21;`
+  )
+  const handle = api.OpenModel(new TextEncoder().encode(withType))
+  try {
+    expect(await readElement(api, handle, 74)).toMatchObject({
+      name: "West wall",
+      sets: [
+        {
+          name: "Pset_WallCommon",
+          values: [
+            { name: "Thickness", value: "180 MILLIMETRE" },
+            { name: "IsExternal", value: "true" },
+            { name: "LoadBearing", value: "false" },
+          ],
+        },
+      ],
+    })
+  } finally {
+    api.CloseModel(handle)
+  }
+})
