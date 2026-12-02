@@ -1118,6 +1118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
+    category: "audio",
+    name: "Sintesis Bentuk Gelombang Fourier",
+    slug: "fourier-waveform-synthesizer",
+  },
+  {
     category: "misc",
     name: "Kalkulator Pecahan",
     slug: "fraction-calculator",

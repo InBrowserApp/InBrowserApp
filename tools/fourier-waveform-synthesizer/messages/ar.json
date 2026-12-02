@@ -1,0 +1,21 @@
+{
+  "play": "تشغيل النغمة",
+  "stop": "إيقاف",
+  "fundamental": "التردد الأساسي",
+  "presets": "أشكال موجية جاهزة",
+  "sine": "جيبية",
+  "square": "مربّعة",
+  "triangle": "مثلثية",
+  "sawtooth": "سنّ المنشار",
+  "waveform": "شكل الموجة",
+  "oneCycle": "دورة واحدة",
+  "spectrum": "طيف التوافقيات",
+  "spectrumCaption": "السعة المضبوطة لكل توافقي",
+  "harmonics": "التوافقيات",
+  "amplitude": "السعة",
+  "phase": "الطور",
+  "harmonic": "التوافقي {number}",
+  "harmonicAmplitude": "سعة التوافقي {number}",
+  "harmonicPhase": "طور التوافقي {number}",
+  "audioError": "تعذّر تشغيل النغمة. اختر «تشغيل النغمة» للمحاولة مرة أخرى."
+}

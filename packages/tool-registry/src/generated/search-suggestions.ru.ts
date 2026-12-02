@@ -1118,6 +1118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
+    category: "audio",
+    name: "Синтез звуковых волн по Фурье",
+    slug: "fourier-waveform-synthesizer",
+  },
+  {
     category: "misc",
     name: "Калькулятор дробей",
     slug: "fraction-calculator",

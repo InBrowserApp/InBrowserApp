@@ -1,0 +1,21 @@
+{
+  "play": "Sesi çal",
+  "stop": "Durdur",
+  "fundamental": "Temel frekans",
+  "presets": "Hazır dalga biçimleri",
+  "sine": "Sinüs",
+  "square": "Kare",
+  "triangle": "Üçgen",
+  "sawtooth": "Testere dişi",
+  "waveform": "Dalga biçimi",
+  "oneCycle": "Bir periyot",
+  "spectrum": "Harmonik spektrumu",
+  "spectrumCaption": "Harmonik numarasına göre ayarlanan genlik",
+  "harmonics": "Harmonikler",
+  "amplitude": "Genlik",
+  "phase": "Faz",
+  "harmonic": "{number}. harmonik",
+  "harmonicAmplitude": "{number}. harmoniğin genliği",
+  "harmonicPhase": "{number}. harmoniğin fazı",
+  "audioError": "Ses çalınamadı. Tekrar denemek için Sesi çal düğmesine basın."
+}

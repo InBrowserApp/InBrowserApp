@@ -1,0 +1,21 @@
+{
+  "play": "Putar nada",
+  "stop": "Berhenti",
+  "fundamental": "Frekuensi dasar",
+  "presets": "Prasetel gelombang",
+  "sine": "Sinus",
+  "square": "Persegi",
+  "triangle": "Segitiga",
+  "sawtooth": "Gigi gergaji",
+  "waveform": "Bentuk gelombang",
+  "oneCycle": "Satu siklus",
+  "spectrum": "Spektrum harmonik",
+  "spectrumCaption": "Amplitudo masukan menurut orde harmonik",
+  "harmonics": "Harmonik",
+  "amplitude": "Amplitudo",
+  "phase": "Fase",
+  "harmonic": "Harmonik ke-{number}",
+  "harmonicAmplitude": "Amplitudo harmonik ke-{number}",
+  "harmonicPhase": "Fase harmonik ke-{number}",
+  "audioError": "Nada tidak dapat diputar. Pilih Putar nada untuk mencoba lagi."
+}

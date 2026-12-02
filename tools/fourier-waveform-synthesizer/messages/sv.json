@@ -1,0 +1,21 @@
+{
+  "play": "Spela ton",
+  "stop": "Stoppa",
+  "fundamental": "Grundfrekvens",
+  "presets": "Förinställda vågformer",
+  "sine": "Sinus",
+  "square": "Fyrkant",
+  "triangle": "Triangel",
+  "sawtooth": "Sågtand",
+  "waveform": "Vågform",
+  "oneCycle": "En period",
+  "spectrum": "Harmoniskt spektrum",
+  "spectrumCaption": "Inställd amplitud per delton",
+  "harmonics": "Harmoniska deltoner",
+  "amplitude": "Amplitud",
+  "phase": "Fas",
+  "harmonic": "Harmonisk delton {number}",
+  "harmonicAmplitude": "Amplitud för delton {number}",
+  "harmonicPhase": "Fas för delton {number}",
+  "audioError": "Det gick inte att spela upp tonen. Välj Spela ton för att försöka igen."
+}

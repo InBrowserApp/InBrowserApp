@@ -1,0 +1,21 @@
+{
+  "play": "播放聲音",
+  "stop": "停止",
+  "fundamental": "基頻",
+  "presets": "波形預設",
+  "sine": "正弦波",
+  "square": "方波",
+  "triangle": "三角波",
+  "sawtooth": "鋸齒波",
+  "waveform": "波形",
+  "oneCycle": "一個週期",
+  "spectrum": "諧波頻譜",
+  "spectrumCaption": "各次諧波設定的振幅",
+  "harmonics": "諧波",
+  "amplitude": "振幅",
+  "phase": "相位",
+  "harmonic": "第 {number} 次諧波",
+  "harmonicAmplitude": "第 {number} 次諧波的振幅",
+  "harmonicPhase": "第 {number} 次諧波的相位",
+  "audioError": "無法播放聲音，請按「播放聲音」再試一次。"
+}

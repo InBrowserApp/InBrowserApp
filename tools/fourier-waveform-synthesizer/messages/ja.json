@@ -1,0 +1,21 @@
+{
+  "play": "音を再生",
+  "stop": "停止",
+  "fundamental": "基本周波数",
+  "presets": "波形プリセット",
+  "sine": "正弦波",
+  "square": "矩形波",
+  "triangle": "三角波",
+  "sawtooth": "のこぎり波",
+  "waveform": "波形",
+  "oneCycle": "1周期",
+  "spectrum": "高調波スペクトル",
+  "spectrumCaption": "高調波の次数ごとに設定した振幅",
+  "harmonics": "高調波",
+  "amplitude": "振幅",
+  "phase": "位相",
+  "harmonic": "第{number}高調波",
+  "harmonicAmplitude": "第{number}高調波の振幅",
+  "harmonicPhase": "第{number}高調波の位相",
+  "audioError": "音を再生できませんでした。「音を再生」を押してもう一度お試しください。"
+}

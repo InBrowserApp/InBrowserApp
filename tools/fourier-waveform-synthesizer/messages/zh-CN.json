@@ -1,0 +1,21 @@
+{
+  "play": "播放声音",
+  "stop": "停止",
+  "fundamental": "基频",
+  "presets": "波形预设",
+  "sine": "正弦波",
+  "square": "方波",
+  "triangle": "三角波",
+  "sawtooth": "锯齿波",
+  "waveform": "波形",
+  "oneCycle": "一个周期",
+  "spectrum": "谐波频谱",
+  "spectrumCaption": "各次谐波设定的振幅",
+  "harmonics": "谐波",
+  "amplitude": "振幅",
+  "phase": "相位",
+  "harmonic": "第 {number} 次谐波",
+  "harmonicAmplitude": "第 {number} 次谐波的振幅",
+  "harmonicPhase": "第 {number} 次谐波的相位",
+  "audioError": "无法播放声音，请点「播放声音」重试。"
+}

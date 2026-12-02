@@ -1118,6 +1118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
+    category: "audio",
+    name: "مُركِّب الموجات بفورييه",
+    slug: "fourier-waveform-synthesizer",
+  },
+  {
     category: "misc",
     name: "حاسبة الكسور",
     slug: "fraction-calculator",

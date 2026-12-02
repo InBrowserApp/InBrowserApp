@@ -1,0 +1,21 @@
+{
+  "play": "Phát âm thanh",
+  "stop": "Dừng",
+  "fundamental": "Tần số cơ bản",
+  "presets": "Dạng sóng mẫu",
+  "sine": "Sin",
+  "square": "Vuông",
+  "triangle": "Tam giác",
+  "sawtooth": "Răng cưa",
+  "waveform": "Dạng sóng",
+  "oneCycle": "Một chu kỳ",
+  "spectrum": "Phổ họa âm",
+  "spectrumCaption": "Biên độ đã đặt theo bậc họa âm",
+  "harmonics": "Họa âm",
+  "amplitude": "Biên độ",
+  "phase": "Pha",
+  "harmonic": "Họa âm bậc {number}",
+  "harmonicAmplitude": "Biên độ họa âm bậc {number}",
+  "harmonicPhase": "Pha của họa âm bậc {number}",
+  "audioError": "Không phát được âm thanh. Chọn Phát âm thanh để thử lại."
+}

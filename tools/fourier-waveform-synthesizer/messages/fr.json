@@ -1,0 +1,21 @@
+{
+  "play": "Écouter le son",
+  "stop": "Arrêter",
+  "fundamental": "Fréquence fondamentale",
+  "presets": "Formes d’onde préréglées",
+  "sine": "Sinusoïdale",
+  "square": "Carrée",
+  "triangle": "Triangulaire",
+  "sawtooth": "Dents de scie",
+  "waveform": "Forme d’onde",
+  "oneCycle": "Une période",
+  "spectrum": "Spectre harmonique",
+  "spectrumCaption": "Amplitude réglée pour chaque harmonique",
+  "harmonics": "Harmoniques",
+  "amplitude": "Amplitude",
+  "phase": "Phase",
+  "harmonic": "Harmonique {number}",
+  "harmonicAmplitude": "Amplitude de l’harmonique {number}",
+  "harmonicPhase": "Phase de l’harmonique {number}",
+  "audioError": "Impossible de jouer le son. Sélectionnez Écouter le son pour réessayer."
+}

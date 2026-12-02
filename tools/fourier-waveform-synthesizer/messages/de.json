@@ -1,0 +1,21 @@
+{
+  "play": "Ton abspielen",
+  "stop": "Stopp",
+  "fundamental": "Grundfrequenz",
+  "presets": "Wellenform-Vorlagen",
+  "sine": "Sinus",
+  "square": "Rechteck",
+  "triangle": "Dreieck",
+  "sawtooth": "Sägezahn",
+  "waveform": "Wellenform",
+  "oneCycle": "Eine Periode",
+  "spectrum": "Harmonisches Spektrum",
+  "spectrumCaption": "Eingestellte Amplitude jeder Harmonischen",
+  "harmonics": "Harmonische",
+  "amplitude": "Amplitude",
+  "phase": "Phase",
+  "harmonic": "{number}. Harmonische",
+  "harmonicAmplitude": "Amplitude der {number}. Harmonischen",
+  "harmonicPhase": "Phase der {number}. Harmonischen",
+  "audioError": "Der Ton konnte nicht abgespielt werden. Wähle erneut „Ton abspielen“."
+}

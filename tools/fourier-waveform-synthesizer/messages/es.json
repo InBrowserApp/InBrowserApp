@@ -1,0 +1,21 @@
+{
+  "play": "Reproducir tono",
+  "stop": "Detener",
+  "fundamental": "Frecuencia fundamental",
+  "presets": "Formas de onda predefinidas",
+  "sine": "Senoidal",
+  "square": "Cuadrada",
+  "triangle": "Triangular",
+  "sawtooth": "Diente de sierra",
+  "waveform": "Forma de onda",
+  "oneCycle": "Un ciclo",
+  "spectrum": "Espectro armónico",
+  "spectrumCaption": "Amplitud ajustada para cada armónico",
+  "harmonics": "Armónicos",
+  "amplitude": "Amplitud",
+  "phase": "Fase",
+  "harmonic": "Armónico {number}",
+  "harmonicAmplitude": "Amplitud del armónico {number}",
+  "harmonicPhase": "Fase del armónico {number}",
+  "audioError": "No se pudo reproducir el tono. Selecciona Reproducir tono para volver a intentarlo."
+}

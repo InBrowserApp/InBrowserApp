@@ -1,0 +1,4 @@
+{
+  "name": "Fourier-Wellenform-Synthesizer",
+  "description": "Erzeuge eine Wellenform per Fourier-Synthese und höre sie an. Stelle Amplitude und Phase von acht Harmonischen ein und verfolge Wellenform und Frequenzspektrum direkt."
+}

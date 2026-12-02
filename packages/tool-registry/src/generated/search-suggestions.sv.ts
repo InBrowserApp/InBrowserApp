@@ -1118,6 +1118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
+    category: "audio",
+    name: "Fouriersyntes av vågformer",
+    slug: "fourier-waveform-synthesizer",
+  },
+  {
     category: "misc",
     name: "Bråkkalkylator",
     slug: "fraction-calculator",

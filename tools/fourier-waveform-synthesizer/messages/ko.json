@@ -1,0 +1,21 @@
+{
+  "play": "소리 재생",
+  "stop": "정지",
+  "fundamental": "기본 주파수",
+  "presets": "파형 프리셋",
+  "sine": "사인파",
+  "square": "구형파",
+  "triangle": "삼각파",
+  "sawtooth": "톱니파",
+  "waveform": "파형",
+  "oneCycle": "한 주기",
+  "spectrum": "고조파 스펙트럼",
+  "spectrumCaption": "차수별로 설정한 진폭",
+  "harmonics": "고조파",
+  "amplitude": "진폭",
+  "phase": "위상",
+  "harmonic": "{number}차 고조파",
+  "harmonicAmplitude": "{number}차 고조파의 진폭",
+  "harmonicPhase": "{number}차 고조파의 위상",
+  "audioError": "소리를 재생하지 못했습니다. 소리 재생을 눌러 다시 시도하세요."
+}

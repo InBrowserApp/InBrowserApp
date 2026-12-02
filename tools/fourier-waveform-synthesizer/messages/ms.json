@@ -1,0 +1,21 @@
+{
+  "play": "Mainkan nada",
+  "stop": "Henti",
+  "fundamental": "Frekuensi asas",
+  "presets": "Pratetap gelombang",
+  "sine": "Sinus",
+  "square": "Segi empat",
+  "triangle": "Segi tiga",
+  "sawtooth": "Gigi gergaji",
+  "waveform": "Bentuk gelombang",
+  "oneCycle": "Satu kitaran",
+  "spectrum": "Spektrum harmonik",
+  "spectrumCaption": "Amplitud input mengikut nombor harmonik",
+  "harmonics": "Harmonik",
+  "amplitude": "Amplitud",
+  "phase": "Fasa",
+  "harmonic": "Harmonik ke-{number}",
+  "harmonicAmplitude": "Amplitud harmonik ke-{number}",
+  "harmonicPhase": "Fasa harmonik ke-{number}",
+  "audioError": "Nada tidak dapat dimainkan. Pilih Mainkan nada untuk mencuba lagi."
+}

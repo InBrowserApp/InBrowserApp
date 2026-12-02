@@ -1118,6 +1118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
+    category: "audio",
+    name: "Fourier Dalga Biçimi Sentezleyici",
+    slug: "fourier-waveform-synthesizer",
+  },
+  {
     category: "misc",
     name: "Kesir Hesaplayıcı",
     slug: "fraction-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Fourier Waveform Synthesizer",
+  "description": "Build and hear a waveform with Fourier synthesis. Adjust the amplitude and phase of eight harmonics, and see the waveform and frequency spectrum update live."
+}
