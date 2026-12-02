@@ -30,4 +30,4 @@ function waveJson(signals: Signal[]) {
 }
 
 export { parseWaveform, waveJson }
-export type { Signal, State }
+export type { Signal }
