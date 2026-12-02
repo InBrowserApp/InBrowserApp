@@ -843,6 +843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dnslink-generator-checker",
   },
   {
+    category: "document",
+    name: "โปรแกรมแปลง DOC เป็น DOCX",
+    slug: "doc-to-docx-converter",
+  },
+  {
     category: "developer",
     name: "ตัวตรวจสอบ Docker Compose",
     slug: "docker-compose-validator",

@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Choose a DOC file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop it here",
+  "convert": "Convert to DOCX",
+  "download": "Download DOCX",
+  "cancel": "Cancel",
+  "opening": "Opening document…",
+  "engineLoading": "Loading the conversion engine…",
+  "converting": "Converting to DOCX…",
+  "invalid": "Could not convert this document. Choose a valid Word 97–2003 .doc file.",
+  "protected": "This document needs a password to open. Save an unencrypted copy first.",
+  "unsupported": "This file uses an unsupported format or linked content. Save a local Word 97–2003 .doc copy and try again.",
+  "resource": "Your browser ran out of memory while converting this file. Try a smaller document.",
+  "engineUnavailable": "Could not load the converter. Try reloading this page in a current browser."
+}

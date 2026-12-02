@@ -2,14 +2,11 @@
 self.onmessage = async ({ data }) => {
   const urls = []
   try {
-    const { input, assets, guard } = data
-    const writer = ["writer", "rtf"].includes(data.format)
-    const inputPath =
-      data.format === "rtf"
-        ? "/tmp/input.rtf"
-        : writer
-          ? "/tmp/input.odt"
-          : "/tmp/input.ppt"
+    const { input, assets, guard, format = "ppt", output = "pdf" } = data
+    const extension = format === "writer" ? "odt" : format
+    const writer = extension !== "ppt"
+    const inputPath = "/tmp/input." + extension
+    const outputPath = "/tmp/output." + output
     const NativeWorker = self.Worker
     self.Worker = class extends NativeWorker {
       constructor(...args) {
@@ -90,22 +87,29 @@ self.onmessage = async ({ data }) => {
     const saved = call(
       "_lok_documentSaveAs",
       document,
-      "file:///tmp/output.pdf",
-      "pdf",
-      JSON.stringify({
-        ExportHiddenSlides: { type: "boolean", value: "true" },
-        ExportBookmarks: { type: "boolean", value: "false" },
-        ExportNotesPages: { type: "boolean", value: "false" },
-        ExportFormFields: { type: "boolean", value: "false" },
-        ...(writer
-          ? {
-              IsSkipEmptyPages: { type: "boolean", value: "false" },
-              ExportNotes: { type: "boolean", value: "false" },
-            }
-          : {}),
-      })
+      "file://" + outputPath,
+      output,
+      output === "pdf"
+        ? JSON.stringify({
+            ExportHiddenSlides: { type: "boolean", value: "true" },
+            ExportBookmarks: { type: "boolean", value: "false" },
+            ExportNotesPages: { type: "boolean", value: "false" },
+            ExportFormFields: { type: "boolean", value: "false" },
+            ...(writer
+              ? {
+                  IsSkipEmptyPages: { type: "boolean", value: "false" },
+                  ExportNotes: { type: "boolean", value: "false" },
+                }
+              : {}),
+          })
+        : ""
     )
-    if (!saved) throw new Error("PDF export failed")
+    if (!saved) throw new Error("Export failed")
+    const bytes = module.FS.readFile(outputPath).slice().buffer
+    if (output !== "pdf") {
+      self.postMessage({ type: "result", bytes }, [bytes])
+      return
+    }
     let dimensions
     if (writer) {
       // Writer has no parts contract. Its page rectangles are in twips.
@@ -136,7 +140,6 @@ self.onmessage = async ({ data }) => {
       ? dimensions.length
       : call("_lok_documentGetParts", document)
     if (!Number.isInteger(pages) || pages < 1) throw new Error("Empty document")
-    const bytes = module.FS.readFile("/tmp/output.pdf").slice().buffer
     self.postMessage(
       { type: "result", bytes, pages, ...(writer ? { dimensions } : {}) },
       [bytes]

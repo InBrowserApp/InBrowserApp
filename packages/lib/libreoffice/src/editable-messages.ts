@@ -1,0 +1,22 @@
+export type EditableFormat = { format: "doc"; output: "docx" }
+export type Progress = "engineLoading" | "converting"
+export type Failure =
+  | "invalid"
+  | "unsupported"
+  | "protected"
+  | "resource"
+  | "engineUnavailable"
+
+export type Request = EditableFormat & { input: ArrayBuffer }
+export type Reply =
+  | { type: "progress"; stage: Progress }
+  | { type: "result"; bytes: ArrayBuffer }
+  | { type: "error"; code: Failure }
+
+export function failureCode(error: unknown): Failure {
+  const message = error instanceof Error ? error.message : String(error)
+  if (message === "protected" || message === "unsupported") return message
+  return /memory|allocat|array buffer|array length|out of bounds/i.test(message)
+    ? "resource"
+    : "invalid"
+}

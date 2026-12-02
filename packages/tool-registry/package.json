@@ -175,6 +175,7 @@
     "@tool/dns-lookup": "workspace:*",
     "@tool/dns-zone-file-parser": "workspace:*",
     "@tool/dnslink-generator-checker": "workspace:*",
+    "@tool/doc-to-docx-converter": "workspace:*",
     "@tool/docker-compose-validator": "workspace:*",
     "@tool/docker-run-to-compose-converter": "workspace:*",
     "@tool/dockerfile-checker": "workspace:*",
