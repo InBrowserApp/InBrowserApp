@@ -953,6 +953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "Éditeur de diagrammes entité-association",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "Validateur de numéro de TVA intracommunautaire",
     slug: "eu-vat-number-validator",

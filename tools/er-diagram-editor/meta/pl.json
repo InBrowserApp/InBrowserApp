@@ -1,0 +1,4 @@
+{
+  "name": "Edytor diagramów ER",
+  "description": "Zaprojektuj diagram encji i związków (ERD) dla bazy danych w przeglądarce. Dodawaj tabele i kolumny, oznaczaj klucze główne, twórz powiązania przez klucze obce i eksportuj diagram do SVG."
+}

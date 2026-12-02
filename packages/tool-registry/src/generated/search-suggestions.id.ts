@@ -953,6 +953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "Editor Diagram ER",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "Validator Nomor PPN Uni Eropa",
     slug: "eu-vat-number-validator",

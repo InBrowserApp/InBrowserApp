@@ -1,0 +1,40 @@
+---
+import { resolveLocale } from "@workspace/tool-sdk"
+import type { ToolMeta } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import Editor from "./client"
+import type { Messages } from "./messages"
+
+interface Props {
+  lang: string
+}
+
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(
+  import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const messages = resolveLocale<Messages>(
+  import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const { aboutHeading, aboutBody, stepsHeading, step1, step2, step3,
+  privacyHeading, privacyBody, ...editorMessages } = messages
+---
+
+<ToolPageShell title={meta.name} description={meta.description}>
+  <Editor client:load messages={editorMessages} />
+  <ToolArticle>
+    <h2>{aboutHeading}</h2>
+    <p>{aboutBody}</p>
+    <h2>{stepsHeading}</h2>
+    <ol class="my-5 list-decimal ps-6">
+      <li>{step1}</li>
+      <li>{step2}</li>
+      <li>{step3}</li>
+    </ol>
+    <h2>{privacyHeading}</h2>
+    <p>{privacyBody}</p>
+  </ToolArticle>
+</ToolPageShell>

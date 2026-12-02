@@ -953,6 +953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "Penyunting Rajah ER",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "Pengesah Nombor VAT EU",
     slug: "eu-vat-number-validator",

@@ -1,0 +1,4 @@
+{
+  "name": "ER-Diagramm-Editor",
+  "description": "Entwirf im Browser ein Entity-Relationship-Diagramm (ERD) für deine Datenbank. Füge Tabellen und Spalten hinzu, lege Primärschlüssel fest, verknüpfe Fremdschlüssel und exportiere das Diagramm als SVG."
+}

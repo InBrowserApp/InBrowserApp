@@ -953,6 +953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "ER図エディター",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "EU VAT番号バリデーター",
     slug: "eu-vat-number-validator",

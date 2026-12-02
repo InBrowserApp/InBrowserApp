@@ -1,0 +1,4 @@
+{
+  "name": "Editor de diagramas entidade-relacionamento",
+  "description": "Crie diagramas entidade-relacionamento (DER) para bancos de dados no navegador. Adicione tabelas e colunas, marque chaves primárias, conecte chaves estrangeiras e exporte o diagrama em SVG."
+}

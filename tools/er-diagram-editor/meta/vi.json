@@ -1,0 +1,4 @@
+{
+  "name": "Trình chỉnh sửa sơ đồ ER",
+  "description": "Thiết kế sơ đồ thực thể–mối quan hệ (ERD) cho cơ sở dữ liệu ngay trong trình duyệt. Thêm bảng và cột, đánh dấu khóa chính, nối các khóa ngoại và xuất sơ đồ dưới dạng SVG."
+}

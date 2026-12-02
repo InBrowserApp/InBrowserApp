@@ -1,0 +1,4 @@
+{
+  "name": "ER Diagram Editor",
+  "description": "Design a database entity-relationship diagram (ERD) in your browser. Add tables and columns, mark primary keys, connect foreign keys, and export your diagram as SVG."
+}
