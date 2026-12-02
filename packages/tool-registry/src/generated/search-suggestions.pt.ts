@@ -3158,6 +3158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "3d-cad",
+    name: "Planeador de colocação de ladrilhos",
+    slug: "tile-layout-planner",
+  },
+  {
     category: "time",
     name: "Calculadora de diferença de tempo",
     slug: "time-diff-calculator",

@@ -58054,6 +58054,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tile-layout-planner",
+    language: "ar",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "de",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "en",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "es",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "fr",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "he",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "hi",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "id",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "it",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "ja",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "ko",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "ms",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "nl",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "no",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "pl",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "pt",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "ru",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "sv",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "th",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "tr",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "vi",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "zh-CN",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "zh-TW",
+  },
+  {
     slug: "time-diff-calculator",
     language: "ar",
   },

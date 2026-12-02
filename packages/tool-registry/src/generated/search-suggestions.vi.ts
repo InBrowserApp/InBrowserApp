@@ -3158,6 +3158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "3d-cad",
+    name: "Công cụ lập sơ đồ ốp lát gạch",
+    slug: "tile-layout-planner",
+  },
+  {
     category: "time",
     name: "Trình tính chênh lệch thời gian",
     slug: "time-diff-calculator",
