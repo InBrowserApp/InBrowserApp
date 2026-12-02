@@ -1,0 +1,22 @@
+{
+  "open": "Ouvrir un GeoJSON",
+  "replace": "Remplacer le fichier",
+  "clear": "Fermer le fichier",
+  "reader": "Convertisseur GeoJSON en CSV",
+  "privacy": "Vos données restent sur cet appareil.",
+  "focus": "Mode concentration",
+  "exitFocus": "Quitter le mode concentration",
+  "releaseFile": "Relâchez le fichier pour l’ouvrir",
+  "input": "Données GeoJSON",
+  "paste": "Collez un objet GeoJSON Feature ou FeatureCollection",
+  "example": "Essayer un exemple",
+  "convert": "Convertir en CSV",
+  "converting": "Lecture des propriétés des entités…",
+  "invalid": "Saisissez un objet GeoJSON Feature ou FeatureCollection avec des propriétés valides.",
+  "noProperties": "Aucune propriété d’entité trouvée. Ouvrez un GeoJSON contenant des attributs à exporter.",
+  "preview": "Aperçu de la table attributaire",
+  "rows": "Lignes",
+  "columns": "Colonnes",
+  "limited": "Affichage des {count} premières lignes. Le fichier téléchargé contient toutes les lignes.",
+  "download": "Télécharger le CSV"
+}

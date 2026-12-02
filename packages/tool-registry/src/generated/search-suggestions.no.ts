@@ -1164,6 +1164,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoJSON til CSV-konverterer",
+    slug: "geojson-to-csv-converter",
+  },
+  {
+    category: "geo",
     name: "GeoJSON-validator",
     slug: "geojson-validator",
   },

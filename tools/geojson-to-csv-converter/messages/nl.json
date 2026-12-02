@@ -1,0 +1,22 @@
+{
+  "open": "GeoJSON openen",
+  "replace": "Bestand vervangen",
+  "clear": "Bestand sluiten",
+  "reader": "GeoJSON naar CSV-converter",
+  "privacy": "Je gegevens blijven op dit apparaat.",
+  "focus": "Focusmodus",
+  "exitFocus": "Focusmodus sluiten",
+  "releaseFile": "Laat los om dit bestand te openen",
+  "input": "GeoJSON-invoer",
+  "paste": "Plak een GeoJSON Feature of FeatureCollection",
+  "example": "Voorbeeld proberen",
+  "convert": "Naar CSV converteren",
+  "converting": "Objecteigenschappen worden gelezen…",
+  "invalid": "Voer een GeoJSON Feature of FeatureCollection met geldige eigenschappen in.",
+  "noProperties": "Er zijn geen objecteigenschappen gevonden. Open een GeoJSON-bestand met attributen om te exporteren.",
+  "preview": "Voorbeeld van de attributentabel",
+  "rows": "Rijen",
+  "columns": "Kolommen",
+  "limited": "De eerste {count} rijen zijn zichtbaar. Het downloadbestand bevat alle rijen.",
+  "download": "CSV downloaden"
+}

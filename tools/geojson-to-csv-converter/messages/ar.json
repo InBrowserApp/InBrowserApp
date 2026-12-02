@@ -1,0 +1,22 @@
+{
+  "open": "فتح ملف GeoJSON",
+  "replace": "استبدال الملف",
+  "clear": "إغلاق الملف",
+  "reader": "محوّل GeoJSON إلى CSV",
+  "privacy": "تبقى بياناتك على هذا الجهاز.",
+  "focus": "وضع التركيز",
+  "exitFocus": "الخروج من وضع التركيز",
+  "releaseFile": "أفلِت الملف لفتحه",
+  "input": "بيانات GeoJSON الأصلية",
+  "paste": "ألصق بيانات GeoJSON من نوع Feature أو FeatureCollection",
+  "example": "تجربة مثال",
+  "convert": "التحويل إلى CSV",
+  "converting": "جارٍ قراءة خصائص المعالم…",
+  "invalid": "أدخل بيانات GeoJSON من نوع Feature أو FeatureCollection تحتوي على خصائص صالحة.",
+  "noProperties": "لا تتضمّن هذه البيانات خصائص للمعالم. افتح ملف GeoJSON يحتوي على سمات لتصديرها.",
+  "preview": "معاينة جدول السمات",
+  "rows": "الصفوف",
+  "columns": "الأعمدة",
+  "limited": "تعرض المعاينة الصفوف الأولى وعددها {count}. يحتوي ملف CSV على جميع الصفوف.",
+  "download": "تنزيل CSV"
+}

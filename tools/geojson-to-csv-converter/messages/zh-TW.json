@@ -1,0 +1,22 @@
+{
+  "open": "開啟 GeoJSON",
+  "replace": "更換檔案",
+  "clear": "關閉檔案",
+  "reader": "GeoJSON 轉 CSV 轉換器",
+  "privacy": "資料會留在此裝置上。",
+  "focus": "專注模式",
+  "exitFocus": "結束專注模式",
+  "releaseFile": "放開以開啟此檔案",
+  "input": "GeoJSON 輸入",
+  "paste": "貼上 GeoJSON Feature 或 FeatureCollection",
+  "example": "試用範例",
+  "convert": "轉換為 CSV",
+  "converting": "正在讀取圖徵屬性…",
+  "invalid": "請輸入含有有效屬性的 GeoJSON Feature 或 FeatureCollection。",
+  "noProperties": "找不到圖徵屬性。請開啟包含可匯出屬性的 GeoJSON。",
+  "preview": "屬性表預覽",
+  "rows": "列",
+  "columns": "欄",
+  "limited": "顯示前 {count} 列。下載檔案包含所有列。",
+  "download": "下載 CSV"
+}

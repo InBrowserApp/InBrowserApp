@@ -1,0 +1,22 @@
+{
+  "open": "เปิด GeoJSON",
+  "replace": "เปลี่ยนไฟล์",
+  "clear": "ปิดไฟล์",
+  "reader": "เครื่องมือแปลง GeoJSON เป็น CSV",
+  "privacy": "ข้อมูลของคุณจะอยู่ในอุปกรณ์นี้",
+  "focus": "โหมดโฟกัส",
+  "exitFocus": "ออกจากโหมดโฟกัส",
+  "releaseFile": "ปล่อยเพื่อเปิดไฟล์นี้",
+  "input": "ข้อมูล GeoJSON",
+  "paste": "วาง GeoJSON แบบ Feature หรือ FeatureCollection",
+  "example": "ลองใช้ตัวอย่าง",
+  "convert": "แปลงเป็น CSV",
+  "converting": "กำลังอ่านแอตทริบิวต์ของฟีเจอร์…",
+  "invalid": "ป้อน GeoJSON แบบ Feature หรือ FeatureCollection ที่มีแอตทริบิวต์ถูกต้อง",
+  "noProperties": "ไม่พบแอตทริบิวต์ของฟีเจอร์ เปิด GeoJSON ที่มีแอตทริบิวต์ให้ส่งออก",
+  "preview": "ตัวอย่างตารางแอตทริบิวต์",
+  "rows": "จำนวนแถว",
+  "columns": "จำนวนคอลัมน์",
+  "limited": "แสดง {count} แถวแรก ไฟล์ที่ดาวน์โหลดมีข้อมูลทุกแถว",
+  "download": "ดาวน์โหลด CSV"
+}

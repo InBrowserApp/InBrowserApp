@@ -1,0 +1,22 @@
+{
+  "open": "Buka GeoJSON",
+  "replace": "Ganti berkas",
+  "clear": "Tutup berkas",
+  "reader": "Konverter GeoJSON ke CSV",
+  "privacy": "Data Anda tetap berada di perangkat ini.",
+  "focus": "Mode fokus",
+  "exitFocus": "Keluar dari mode fokus",
+  "releaseFile": "Lepas untuk membuka berkas ini",
+  "input": "Masukan GeoJSON",
+  "paste": "Tempel Feature atau FeatureCollection GeoJSON",
+  "example": "Coba contoh",
+  "convert": "Konversi ke CSV",
+  "converting": "Membaca atribut fitur…",
+  "invalid": "Masukkan Feature atau FeatureCollection GeoJSON dengan atribut yang valid.",
+  "noProperties": "Tidak ditemukan atribut fitur. Buka GeoJSON yang memiliki atribut untuk diekspor.",
+  "preview": "Pratinjau tabel atribut",
+  "rows": "Jumlah baris",
+  "columns": "Jumlah kolom",
+  "limited": "Menampilkan {count} baris pertama. Berkas unduhan mencakup semua baris.",
+  "download": "Unduh CSV"
+}

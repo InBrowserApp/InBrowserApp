@@ -1,0 +1,22 @@
+{
+  "open": "GeoJSON 열기",
+  "replace": "파일 변경",
+  "clear": "파일 닫기",
+  "reader": "GeoJSON → CSV 변환기",
+  "privacy": "데이터는 이 기기에 보관됩니다.",
+  "focus": "집중 모드",
+  "exitFocus": "집중 모드 종료",
+  "releaseFile": "놓아서 파일 열기",
+  "input": "GeoJSON 입력",
+  "paste": "GeoJSON Feature 또는 FeatureCollection 붙여넣기",
+  "example": "예제 사용하기",
+  "convert": "CSV로 변환",
+  "converting": "피처 속성을 읽는 중…",
+  "invalid": "유효한 속성이 있는 GeoJSON Feature 또는 FeatureCollection을 입력하세요.",
+  "noProperties": "피처 속성을 찾지 못했습니다. 내보낼 속성이 포함된 GeoJSON을 여세요.",
+  "preview": "속성 테이블 미리보기",
+  "rows": "행",
+  "columns": "열",
+  "limited": "처음 {count}개 행을 표시합니다. 다운로드에는 모든 행이 포함됩니다.",
+  "download": "CSV 다운로드"
+}

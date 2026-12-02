@@ -1,0 +1,22 @@
+{
+  "open": "Buka GeoJSON",
+  "replace": "Gantikan fail",
+  "clear": "Tutup fail",
+  "reader": "Penukar GeoJSON kepada CSV",
+  "privacy": "Data anda kekal pada peranti ini.",
+  "focus": "Mod fokus",
+  "exitFocus": "Keluar daripada mod fokus",
+  "releaseFile": "Lepaskan untuk membuka fail ini",
+  "input": "Input GeoJSON",
+  "paste": "Tampal Feature atau FeatureCollection GeoJSON",
+  "example": "Cuba contoh",
+  "convert": "Tukar kepada CSV",
+  "converting": "Membaca atribut ciri…",
+  "invalid": "Masukkan Feature atau FeatureCollection GeoJSON yang mempunyai atribut yang sah.",
+  "noProperties": "Tiada atribut ciri ditemui. Buka GeoJSON yang mempunyai atribut untuk dieksport.",
+  "preview": "Pratonton jadual atribut",
+  "rows": "Bilangan baris",
+  "columns": "Bilangan lajur",
+  "limited": "Memaparkan {count} baris pertama. Fail muat turun mengandungi semua baris.",
+  "download": "Muat turun CSV"
+}

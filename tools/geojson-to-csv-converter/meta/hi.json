@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON से CSV कन्वर्टर",
+  "description": "GeoJSON Feature या FeatureCollection की विशेषताएँ CSV में निर्यात करें। तालिका का पूर्वावलोकन देखें और हर फ़ीचर के लिए एक पंक्ति वाली UTF-8 फ़ाइल डाउनलोड करें।"
+}

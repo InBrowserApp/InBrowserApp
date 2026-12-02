@@ -239,6 +239,7 @@
     "@tool/geojson-geometry-editor": "workspace:*",
     "@tool/geojson-reprojector": "workspace:*",
     "@tool/geojson-simplifier": "workspace:*",
+    "@tool/geojson-to-csv-converter": "workspace:*",
     "@tool/geojson-validator": "workspace:*",
     "@tool/geojson-viewer": "workspace:*",
     "@tool/geopackage-geojson-converter": "workspace:*",
