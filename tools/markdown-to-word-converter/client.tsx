@@ -111,7 +111,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
           id="markdown-word-source"
           ref={editor}
           className="field-sizing-fixed h-64 resize-y font-mono sm:h-72"
-          dir="auto"
+          dir={source ? "auto" : undefined}
           value={source}
           placeholder={m.placeholder}
           spellCheck={false}
