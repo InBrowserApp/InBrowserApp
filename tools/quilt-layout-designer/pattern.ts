@@ -21,14 +21,9 @@ export type Pattern = {
   palette: string[]
   cells: number[]
 }
-export type Square = { shape: "square"; first: number }
-export type Triangle = {
-  shape: "hst"
-  first: number
-  second: number
-  rotation: number
-}
-export type Block = Square | Triangle
+export type Block =
+  | { shape: "square"; first: number }
+  | { shape: "hst"; first: number; second: number; rotation: number }
 
 const FABRICS = [
   "#f7e9cd",
