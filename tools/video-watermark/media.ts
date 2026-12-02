@@ -62,6 +62,9 @@ export async function watermarkVideo(
       "19",
       "-pix_fmt",
       "yuv420p",
+      // Keep short variable-rate frame intervals when encoding a filtered stream.
+      "-enc_time_base",
+      video.time_base ?? "1:90000",
       "-fps_mode",
       "vfr",
       ...audio,

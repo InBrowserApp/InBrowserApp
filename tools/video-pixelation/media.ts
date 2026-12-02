@@ -59,6 +59,8 @@ export async function pixelateVideo(
       "19",
       "-pix_fmt",
       "yuv420p",
+      "-enc_time_base",
+      video.time_base ?? "1:90000",
       "-fps_mode",
       "vfr",
       ...audio,

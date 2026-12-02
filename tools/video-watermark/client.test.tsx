@@ -115,13 +115,33 @@ it("recovers from invalid video, logo and export without losing the settings", a
     screen.getByRole("combobox", { name: messages.position })
   ).toHaveProperty("value", "bottomRight")
   fireEvent.click(button(messages.export))
-  expect(await download()).toHaveProperty("download", "second-watermarked.mp4")
+  const ready = await download()
+  expect(ready).toHaveProperty("download", "second-watermarked.mp4")
+  const href = ready.getAttribute("href")
+  decode.mockRejectedValueOnce(new Error("Bad replacement"))
+  pick.logo(new File(["bad"], "invalid.png"))
+  expect((await screen.findByRole("alert")).textContent).toBe(
+    messages.logoError
+  )
+  expect(screen.getByText("logo.png")).toBeTruthy()
+  expect((await download()).getAttribute("href")).toBe(href)
+  expect(screen.getByLabelText(messages.preview)).toHaveProperty(
+    "controls",
+    true
+  )
 })
 
 it("ignores superseded logo and cancelled worker results", async () => {
   const pick = setup()
+  let resolveFrame!: (result: Awaited<ReturnType<typeof readFrame>>) => void
+  prepare.mockImplementationOnce(
+    () =>
+      new Promise((resolve) => {
+        resolveFrame = resolve
+      })
+  )
   pick.video()
-  await preview()
+  expect(button(messages.chooseLogo)).toHaveProperty("disabled", false)
   let resolveLogo!: (value: Logo) => void
   decode.mockImplementationOnce(
     () =>
@@ -131,10 +151,12 @@ it("ignores superseded logo and cancelled worker results", async () => {
   )
   pick.logo(new File(["old"], "obsolete.png"))
   pick.logo()
-  await screen.findByRole("button", { name: messages.export })
+  await screen.findByText("logo.png")
+  expect(screen.queryByRole("button", { name: messages.export })).toBeNull()
   await act(async () => resolveLogo({ ...asset, width: 100, height: 200 }))
   expect(screen.queryByText("obsolete.png")).toBeNull()
-  expect(screen.getByText("logo.png")).toBeTruthy()
+  await act(async () => resolveFrame({ size, blob }))
+  await screen.findByRole("button", { name: messages.export })
   let resolveVideo!: (value: Blob) => void
   encode.mockImplementationOnce(
     () =>

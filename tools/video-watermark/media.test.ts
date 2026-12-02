@@ -22,7 +22,9 @@ beforeEach(() => {
   worker.ffmpeg.exec.mockResolvedValue(0)
   worker.ffmpeg.readFile.mockImplementation(async (name: string) => {
     if (name === "source.json") {
-      return JSON.stringify({ streams: [{ index: 2, ...size }] })
+      return JSON.stringify({
+        streams: [{ index: 2, ...size, time_base: "1/1000" }],
+      })
     }
     if (name === "audio.json") {
       return JSON.stringify({
@@ -100,6 +102,8 @@ it("composites a single alpha image across the video and keeps the default sound
       "libx264",
       "-bf",
       "0",
+      "-enc_time_base",
+      "1/1000",
       "vfr",
       "0:4",
       "aac",

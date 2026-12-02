@@ -3,6 +3,7 @@ import type { openLocalMedia } from "./index"
 export type FrameSize = { width: number; height: number }
 type VideoTrack = FrameSize & {
   index: number
+  time_base?: string
   disposition?: { default?: number }
   sample_aspect_ratio?: string
   side_data_list?: { rotation?: number }[]
@@ -24,7 +25,7 @@ export async function inspectVideoTrack(ffmpeg: Engine, input: string) {
     "-select_streams",
     "V",
     "-show_entries",
-    "stream=index,width,height,sample_aspect_ratio:stream_disposition=default:stream_side_data=rotation",
+    "stream=index,width,height,sample_aspect_ratio,time_base:stream_disposition=default:stream_side_data=rotation",
     "-of",
     "json",
     input,

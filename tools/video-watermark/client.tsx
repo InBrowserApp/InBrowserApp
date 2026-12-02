@@ -6,17 +6,12 @@ import {
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
-import {
-  Download,
-  Film,
-  ImageUp,
-  Layers,
-  LoaderCircle,
-} from "@workspace/ui/icons"
+import { Download, Film, Layers, LoaderCircle } from "@workspace/ui/icons"
 import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 import { WatermarkControls, defaultSettings } from "./controls"
 import { watermarkPlacement } from "./geometry"
 import { readLogo } from "./logo"
+import { LogoPicker } from "./logo-picker"
 import { WatermarkPreview } from "./preview"
 import type { Settings } from "./controls"
 import type { Logo } from "./logo"
@@ -25,10 +20,6 @@ import type messages from "./messages/en.json"
 
 type Messages = typeof messages
 type Frame = Awaited<ReturnType<typeof readFrame>>
-type LogoState = { name: string } & (
-  | { status: "loading" | "error" }
-  | { status: "ready"; asset: Logo }
-)
 type Result = { status: "working" | "error" } | { status: "ready"; blob: Blob }
 
 export default function VideoWatermark({
@@ -76,15 +67,15 @@ function Editor({
   language: string
   messages: Messages
 }) {
-  const logoInput = useRef<HTMLInputElement>(null)
   const logoRequest = useRef(0)
   const active = useRef<AbortController>(null)
   const [frame, setFrame] = useState<Frame | "error">()
-  const [logo, setLogo] = useState<LogoState>()
+  const [logo, setLogo] = useState<{ name: string; asset: Logo }>()
+  const [logoStatus, setLogoStatus] = useState<"loading" | "error">()
   const [settings, setSettings] = useState(defaultSettings)
   const [result, setResult] = useState<Result>()
 
-  const asset = logo?.status === "ready" ? logo.asset : undefined
+  const asset = logo?.asset
   const frameURL = useObjectUrl(frame && frame !== "error" ? frame.blob : null)
   const logoURL = useObjectUrl(asset?.file ?? null)
   const resultURL = useObjectUrl(
@@ -118,15 +109,15 @@ function Editor({
 
   async function chooseLogo(file: File) {
     const request = ++logoRequest.current
-    setLogo({ status: "loading", name: file.name })
-    setResult(undefined)
+    setLogoStatus("loading")
     try {
       const asset = await readLogo(file)
-      if (request === logoRequest.current)
-        setLogo({ status: "ready", name: file.name, asset })
+      if (request !== logoRequest.current) return
+      setLogo({ name: file.name, asset })
+      setLogoStatus(undefined)
+      setResult(undefined)
     } catch {
-      if (request === logoRequest.current)
-        setLogo({ status: "error", name: file.name })
+      if (request === logoRequest.current) setLogoStatus("error")
     }
   }
 
@@ -167,72 +158,40 @@ function Editor({
   return (
     <ToolPanelCard>
       <ToolPanelCardContent className="gap-4">
-        {!frame && (
-          <p role="status" className="text-sm text-muted-foreground">
-            {m.loading}
-          </p>
-        )}
-        {frame === "error" && (
+        {frame === "error" ? (
           <Alert variant="destructive" className="text-start">
             <AlertDescription>{m.sourceError}</AlertDescription>
           </Alert>
-        )}
-        {size && frameURL && (
+        ) : (
           <div className="grid min-w-0 items-start gap-4 lg:grid-cols-[minmax(0,1fr)_16rem] lg:grid-rows-[auto_1fr]">
-            <div className="grid min-w-0 gap-2 lg:col-start-2 lg:row-start-1">
-              <p className="text-sm leading-none font-medium">{m.logo}</p>
-              <input
-                ref={logoInput}
-                type="file"
-                accept="image/png,image/jpeg,image/webp,.png,.jpeg,.jpg,.webp"
-                className="hidden"
-                onChange={(event) => {
-                  const selected = event.currentTarget.files?.[0]
-                  if (selected) void chooseLogo(selected)
-                  event.currentTarget.value = ""
-                }}
-              />
-              <Button
-                type="button"
-                variant="outline"
-                className="min-h-11 w-full whitespace-normal"
-                disabled={working}
-                onClick={() => logoInput.current?.click()}
-              >
-                <ImageUp data-icon="inline-start" aria-hidden="true" />
-                {logo ? m.changeLogo : m.chooseLogo}
-              </Button>
-              {logo && (
-                <p
-                  className="truncate text-sm text-muted-foreground"
-                  title={logo.name}
-                >
-                  <bdi>{logo.name}</bdi>
-                </p>
-              )}
-              {logo?.status === "loading" && (
-                <p role="status" className="text-sm text-muted-foreground">
-                  {m.logoLoading}
-                </p>
-              )}
-              {logo?.status === "error" && (
-                <Alert variant="destructive" className="text-start">
-                  <AlertDescription>{m.logoError}</AlertDescription>
-                </Alert>
-              )}
-            </div>
-            <WatermarkPreview
-              size={size}
-              frameURL={frameURL}
-              logo={
-                logoURL && mark
-                  ? { ...mark, url: logoURL, opacity: settings.opacity / 100 }
-                  : undefined
-              }
-              resultURL={resultURL}
+            <LogoPicker
+              name={logo?.name}
+              status={logoStatus}
+              disabled={working}
+              onFile={(file) => void chooseLogo(file)}
               messages={m}
             />
-            {asset && (
+            {size && frameURL ? (
+              <WatermarkPreview
+                size={size}
+                frameURL={frameURL}
+                logo={
+                  logoURL && mark
+                    ? { ...mark, url: logoURL, opacity: settings.opacity / 100 }
+                    : undefined
+                }
+                resultURL={resultURL}
+                messages={m}
+              />
+            ) : (
+              <p
+                role="status"
+                className="text-sm text-muted-foreground lg:col-start-1 lg:row-start-1"
+              >
+                {m.loading}
+              </p>
+            )}
+            {asset && size && frameURL && (
               <div className="grid min-w-0 gap-4 lg:col-start-2 lg:row-start-2">
                 <WatermarkControls
                   value={settings}
@@ -264,7 +223,11 @@ function Editor({
                     type="button"
                     className="min-h-11 w-full whitespace-normal"
                     onClick={() => void exportVideo()}
-                    disabled={working || result?.status === "ready"}
+                    disabled={
+                      working ||
+                      logoStatus === "loading" ||
+                      result?.status === "ready"
+                    }
                   >
                     {working ? (
                       <LoaderCircle
