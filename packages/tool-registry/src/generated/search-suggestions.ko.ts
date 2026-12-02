@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GeoTIFF 자르기",
+    slug: "geotiff-cropper",
+  },
+  {
+    category: "geo",
     name: "GeoTIFF 뷰어 및 PNG 내보내기",
     slug: "geotiff-viewer",
   },

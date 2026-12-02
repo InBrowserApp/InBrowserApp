@@ -30380,6 +30380,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geojson-viewer", "epsg-coordinate-transformer"],
   },
   {
+    slug: "geotiff-cropper",
+    category: "geo",
+    secondaryCategories: ["image"],
+    icon: "crop",
+    tags: [
+      "geotiff",
+      "tiff",
+      "raster",
+      "gis",
+      "crop",
+      "bounds",
+      "extent",
+      "cog",
+    ],
+    locales: {
+      ar: {
+        name: "قصّ GeoTIFF",
+        description:
+          "قصّ ملف GeoTIFF بإدخال الحدود الإحداثية أو برسم مستطيل على الصورة النقطية. نزّل ملف TIFF بإسناد جغرافي يحتفظ بالدقة الأصلية والنطاقات ونظام الإحداثيات.",
+      },
+      de: {
+        name: "GeoTIFF zuschneiden",
+        description:
+          "Schneide ein GeoTIFF per Koordinaten oder Rechteck zu. Lade den georeferenzierten TIFF-Ausschnitt mit Originalauflösung, Bändern und Koordinatensystem herunter.",
+      },
+      en: {
+        name: "GeoTIFF Cropper",
+        description:
+          "Crop a GeoTIFF by coordinate bounds or draw a rectangle on the raster. Download a georeferenced TIFF with its original resolution, bands, and coordinate system.",
+      },
+      es: {
+        name: "Recortar GeoTIFF",
+        description:
+          "Recorta un GeoTIFF a partir de coordenadas o dibuja un rectángulo sobre el ráster. Descarga un TIFF georreferenciado con la resolución, las bandas y el sistema de coordenadas originales.",
+      },
+      fr: {
+        name: "Découper un GeoTIFF",
+        description:
+          "Découpez un GeoTIFF en saisissant les coordonnées de l’emprise souhaitée ou en traçant un rectangle sur le raster. Téléchargez un TIFF géoréférencé qui conserve la résolution, les bandes et le système de coordonnées d’origine.",
+      },
+      he: {
+        name: "חיתוך GeoTIFF",
+        description:
+          "חתכו קובץ GeoTIFF לפי גבולות בקואורדינטות או ציירו מלבן על הרסטר. הורידו קובץ TIFF עם ייחוס גאוגרפי, ברזולוציה המקורית ועם הערוצים ומערכת הקואורדינטות של המקור.",
+      },
+      hi: {
+        name: "GeoTIFF क्रॉपर",
+        description:
+          "निर्देशांक सीमाओं से GeoTIFF क्रॉप करें या रास्टर पर आयत बनाएँ। मूल रिज़ॉल्यूशन, बैंड और निर्देशांक प्रणाली के साथ जियोरेफ़रेंस वाली TIFF डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemotong GeoTIFF",
+        description:
+          "Potong GeoTIFF berdasarkan batas koordinat atau gambar persegi panjang pada raster. Unduh TIFF bergeoreferensi dengan resolusi, kanal, dan sistem koordinat aslinya.",
+      },
+      it: {
+        name: "Ritaglia GeoTIFF",
+        description:
+          "Ritaglia un GeoTIFF usando le coordinate dell’estensione o tracciando un rettangolo sul raster. Scarica un TIFF georeferenziato con la risoluzione, le bande e il sistema di coordinate originali.",
+      },
+      ja: {
+        name: "GeoTIFF 切り抜き",
+        description:
+          "座標範囲を指定するか、ラスター上に矩形を描いて GeoTIFF を切り抜きます。元の解像度、バンド、座標系を保持した地理参照付き TIFF をダウンロードできます。",
+      },
+      ko: {
+        name: "GeoTIFF 자르기",
+        description:
+          "좌표 경계로 GeoTIFF를 자르거나 래스터에 사각형을 그리세요. 원래 해상도, 밴드 및 좌표계를 유지한 지리 참조 TIFF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Alat Pangkas GeoTIFF",
+        description:
+          "Pangkas GeoTIFF mengikut sempadan koordinat atau lukis segi empat tepat pada raster. Muat turun TIFF dengan georujukan serta resolusi, jalur dan sistem koordinat asal.",
+      },
+      nl: {
+        name: "GeoTIFF uitsnijden",
+        description:
+          "Snijd een GeoTIFF uit met coördinaten of een rechthoek op het raster. Download een gegeorefereerde TIFF met de oorspronkelijke resolutie, banden en het oorspronkelijke coördinatensysteem.",
+      },
+      no: {
+        name: "Beskjær GeoTIFF",
+        description:
+          "Beskjær en GeoTIFF-fil med koordinater eller ved å tegne et rektangel på rasteret. Last ned en georeferert TIFF med samme oppløsning, bånd og koordinatsystem som originalen.",
+      },
+      pl: {
+        name: "Przycinanie GeoTIFF",
+        description:
+          "Przytnij GeoTIFF według współrzędnych granic lub narysuj prostokąt na rastrze. Pobierz plik TIFF z georeferencją, oryginalną rozdzielczością, pasmami i układem współrzędnych.",
+      },
+      pt: {
+        name: "Recortar GeoTIFF",
+        description:
+          "Recorte um GeoTIFF pelas coordenadas da extensão ou desenhe um retângulo sobre o raster. Baixe um TIFF georreferenciado com a resolução, as bandas e o sistema de coordenadas originais.",
+      },
+      ru: {
+        name: "Обрезка GeoTIFF",
+        description:
+          "Обрежьте GeoTIFF по координатам границ или выделите прямоугольник на растре. Скачайте TIFF с геопривязкой, исходным разрешением, каналами и системой координат.",
+      },
+      sv: {
+        name: "Beskär GeoTIFF",
+        description:
+          "Beskär en GeoTIFF-fil med koordinater eller genom att rita en rektangel på rastret. Ladda ned en georefererad TIFF-fil med ursprunglig upplösning, ursprungliga band och samma koordinatsystem.",
+      },
+      th: {
+        name: "โปรแกรมครอบตัด GeoTIFF",
+        description:
+          "ครอบตัด GeoTIFF ตามขอบเขตพิกัดหรือวาดกรอบสี่เหลี่ยมบนราสเตอร์ ดาวน์โหลดไฟล์ TIFF ที่มีข้อมูลอ้างอิงทางภูมิศาสตร์ พร้อมความละเอียด แบนด์ และระบบพิกัดเดิม",
+      },
+      tr: {
+        name: "GeoTIFF Kırpıcı",
+        description:
+          "GeoTIFF dosyasını koordinat sınırlarına göre kırpın veya raster üzerinde bir dikdörtgen çizin. Özgün çözünürlüğü, bantları ve koordinat sistemi korunan coğrafi referanslı bir TIFF indirin.",
+      },
+      vi: {
+        name: "Công cụ cắt GeoTIFF",
+        description:
+          "Cắt GeoTIFF theo phạm vi tọa độ hoặc vẽ một hình chữ nhật trên raster. Tải tệp TIFF có tham chiếu địa lý với độ phân giải, các kênh và hệ tọa độ gốc.",
+      },
+      "zh-CN": {
+        name: "GeoTIFF 裁剪器",
+        description:
+          "按坐标边界裁剪 GeoTIFF，或在栅格上绘制矩形。下载保留原始分辨率、波段和坐标系的地理配准 TIFF。",
+      },
+      "zh-TW": {
+        name: "GeoTIFF 裁切工具",
+        description:
+          "依座標邊界裁切 GeoTIFF，或在網格上繪製矩形。下載保留原始解析度、波段及座標系統的地理定位 TIFF。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geotiff-viewer", "epsg-coordinate-transformer"],
+  },
+  {
     slug: "geotiff-viewer",
     category: "geo",
     secondaryCategories: ["image"],
@@ -119128,6 +119263,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geospatial-file-viewing"],
     relatedTools: ["geojson-viewer", "epsg-coordinate-transformer"],
+  },
+  "geotiff-cropper": {
+    slug: "geotiff-cropper",
+    category: "geo",
+    secondaryCategories: ["image"],
+    icon: "crop",
+    tags: [
+      "geotiff",
+      "tiff",
+      "raster",
+      "gis",
+      "crop",
+      "bounds",
+      "extent",
+      "cog",
+    ],
+    locales: {
+      ar: {
+        name: "قصّ GeoTIFF",
+        description:
+          "قصّ ملف GeoTIFF بإدخال الحدود الإحداثية أو برسم مستطيل على الصورة النقطية. نزّل ملف TIFF بإسناد جغرافي يحتفظ بالدقة الأصلية والنطاقات ونظام الإحداثيات.",
+      },
+      de: {
+        name: "GeoTIFF zuschneiden",
+        description:
+          "Schneide ein GeoTIFF per Koordinaten oder Rechteck zu. Lade den georeferenzierten TIFF-Ausschnitt mit Originalauflösung, Bändern und Koordinatensystem herunter.",
+      },
+      en: {
+        name: "GeoTIFF Cropper",
+        description:
+          "Crop a GeoTIFF by coordinate bounds or draw a rectangle on the raster. Download a georeferenced TIFF with its original resolution, bands, and coordinate system.",
+      },
+      es: {
+        name: "Recortar GeoTIFF",
+        description:
+          "Recorta un GeoTIFF a partir de coordenadas o dibuja un rectángulo sobre el ráster. Descarga un TIFF georreferenciado con la resolución, las bandas y el sistema de coordenadas originales.",
+      },
+      fr: {
+        name: "Découper un GeoTIFF",
+        description:
+          "Découpez un GeoTIFF en saisissant les coordonnées de l’emprise souhaitée ou en traçant un rectangle sur le raster. Téléchargez un TIFF géoréférencé qui conserve la résolution, les bandes et le système de coordonnées d’origine.",
+      },
+      he: {
+        name: "חיתוך GeoTIFF",
+        description:
+          "חתכו קובץ GeoTIFF לפי גבולות בקואורדינטות או ציירו מלבן על הרסטר. הורידו קובץ TIFF עם ייחוס גאוגרפי, ברזולוציה המקורית ועם הערוצים ומערכת הקואורדינטות של המקור.",
+      },
+      hi: {
+        name: "GeoTIFF क्रॉपर",
+        description:
+          "निर्देशांक सीमाओं से GeoTIFF क्रॉप करें या रास्टर पर आयत बनाएँ। मूल रिज़ॉल्यूशन, बैंड और निर्देशांक प्रणाली के साथ जियोरेफ़रेंस वाली TIFF डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemotong GeoTIFF",
+        description:
+          "Potong GeoTIFF berdasarkan batas koordinat atau gambar persegi panjang pada raster. Unduh TIFF bergeoreferensi dengan resolusi, kanal, dan sistem koordinat aslinya.",
+      },
+      it: {
+        name: "Ritaglia GeoTIFF",
+        description:
+          "Ritaglia un GeoTIFF usando le coordinate dell’estensione o tracciando un rettangolo sul raster. Scarica un TIFF georeferenziato con la risoluzione, le bande e il sistema di coordinate originali.",
+      },
+      ja: {
+        name: "GeoTIFF 切り抜き",
+        description:
+          "座標範囲を指定するか、ラスター上に矩形を描いて GeoTIFF を切り抜きます。元の解像度、バンド、座標系を保持した地理参照付き TIFF をダウンロードできます。",
+      },
+      ko: {
+        name: "GeoTIFF 자르기",
+        description:
+          "좌표 경계로 GeoTIFF를 자르거나 래스터에 사각형을 그리세요. 원래 해상도, 밴드 및 좌표계를 유지한 지리 참조 TIFF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Alat Pangkas GeoTIFF",
+        description:
+          "Pangkas GeoTIFF mengikut sempadan koordinat atau lukis segi empat tepat pada raster. Muat turun TIFF dengan georujukan serta resolusi, jalur dan sistem koordinat asal.",
+      },
+      nl: {
+        name: "GeoTIFF uitsnijden",
+        description:
+          "Snijd een GeoTIFF uit met coördinaten of een rechthoek op het raster. Download een gegeorefereerde TIFF met de oorspronkelijke resolutie, banden en het oorspronkelijke coördinatensysteem.",
+      },
+      no: {
+        name: "Beskjær GeoTIFF",
+        description:
+          "Beskjær en GeoTIFF-fil med koordinater eller ved å tegne et rektangel på rasteret. Last ned en georeferert TIFF med samme oppløsning, bånd og koordinatsystem som originalen.",
+      },
+      pl: {
+        name: "Przycinanie GeoTIFF",
+        description:
+          "Przytnij GeoTIFF według współrzędnych granic lub narysuj prostokąt na rastrze. Pobierz plik TIFF z georeferencją, oryginalną rozdzielczością, pasmami i układem współrzędnych.",
+      },
+      pt: {
+        name: "Recortar GeoTIFF",
+        description:
+          "Recorte um GeoTIFF pelas coordenadas da extensão ou desenhe um retângulo sobre o raster. Baixe um TIFF georreferenciado com a resolução, as bandas e o sistema de coordenadas originais.",
+      },
+      ru: {
+        name: "Обрезка GeoTIFF",
+        description:
+          "Обрежьте GeoTIFF по координатам границ или выделите прямоугольник на растре. Скачайте TIFF с геопривязкой, исходным разрешением, каналами и системой координат.",
+      },
+      sv: {
+        name: "Beskär GeoTIFF",
+        description:
+          "Beskär en GeoTIFF-fil med koordinater eller genom att rita en rektangel på rastret. Ladda ned en georefererad TIFF-fil med ursprunglig upplösning, ursprungliga band och samma koordinatsystem.",
+      },
+      th: {
+        name: "โปรแกรมครอบตัด GeoTIFF",
+        description:
+          "ครอบตัด GeoTIFF ตามขอบเขตพิกัดหรือวาดกรอบสี่เหลี่ยมบนราสเตอร์ ดาวน์โหลดไฟล์ TIFF ที่มีข้อมูลอ้างอิงทางภูมิศาสตร์ พร้อมความละเอียด แบนด์ และระบบพิกัดเดิม",
+      },
+      tr: {
+        name: "GeoTIFF Kırpıcı",
+        description:
+          "GeoTIFF dosyasını koordinat sınırlarına göre kırpın veya raster üzerinde bir dikdörtgen çizin. Özgün çözünürlüğü, bantları ve koordinat sistemi korunan coğrafi referanslı bir TIFF indirin.",
+      },
+      vi: {
+        name: "Công cụ cắt GeoTIFF",
+        description:
+          "Cắt GeoTIFF theo phạm vi tọa độ hoặc vẽ một hình chữ nhật trên raster. Tải tệp TIFF có tham chiếu địa lý với độ phân giải, các kênh và hệ tọa độ gốc.",
+      },
+      "zh-CN": {
+        name: "GeoTIFF 裁剪器",
+        description:
+          "按坐标边界裁剪 GeoTIFF，或在栅格上绘制矩形。下载保留原始分辨率、波段和坐标系的地理配准 TIFF。",
+      },
+      "zh-TW": {
+        name: "GeoTIFF 裁切工具",
+        description:
+          "依座標邊界裁切 GeoTIFF，或在網格上繪製矩形。下載保留原始解析度、波段及座標系統的地理定位 TIFF。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geotiff-viewer", "epsg-coordinate-transformer"],
   },
   "geotiff-viewer": {
     slug: "geotiff-viewer",

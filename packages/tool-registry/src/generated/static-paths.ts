@@ -21254,6 +21254,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "geotiff-cropper",
+    language: "ar",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "de",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "en",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "es",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "fr",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "he",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "hi",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "id",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "it",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "ja",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "ko",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "ms",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "nl",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "no",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "pl",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "pt",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "ru",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "sv",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "th",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "tr",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "vi",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "zh-CN",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "zh-TW",
+  },
+  {
     slug: "geotiff-viewer",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Découper un GeoTIFF",
+  "description": "Découpez un GeoTIFF en saisissant les coordonnées de l’emprise souhaitée ou en traçant un rectangle sur le raster. Téléchargez un TIFF géoréférencé qui conserve la résolution, les bandes et le système de coordonnées d’origine."
+}

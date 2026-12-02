@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Przycinanie GeoTIFF",
+    slug: "geotiff-cropper",
+  },
+  {
+    category: "geo",
     name: "Przeglądarka GeoTIFF i eksport do PNG",
     slug: "geotiff-viewer",
   },

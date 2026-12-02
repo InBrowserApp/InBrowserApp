@@ -3,7 +3,7 @@ import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { afterEach, beforeEach, expect, test, vi } from "vitest"
 import Client from "./client"
 import m from "./messages/en.json"
-import type { RasterPreview } from "./raster"
+import type { RasterPreview } from "@workspace/geospatial/geotiff"
 
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 

@@ -1159,6 +1159,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Pemotong GeoTIFF",
+    slug: "geotiff-cropper",
+  },
+  {
+    category: "geo",
     name: "Penampil GeoTIFF & Ekspor PNG",
     slug: "geotiff-viewer",
   },

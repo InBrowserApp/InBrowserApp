@@ -1,0 +1,4 @@
+{
+  "name": "Przycinanie GeoTIFF",
+  "description": "Przytnij GeoTIFF według współrzędnych granic lub narysuj prostokąt na rastrze. Pobierz plik TIFF z georeferencją, oryginalną rozdzielczością, pasmami i układem współrzędnych."
+}

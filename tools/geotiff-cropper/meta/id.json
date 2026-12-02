@@ -1,0 +1,4 @@
+{
+  "name": "Pemotong GeoTIFF",
+  "description": "Potong GeoTIFF berdasarkan batas koordinat atau gambar persegi panjang pada raster. Unduh TIFF bergeoreferensi dengan resolusi, kanal, dan sistem koordinat aslinya."
+}

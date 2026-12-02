@@ -1,10 +1,12 @@
 import { readFileSync } from "node:fs"
 import { expect, test } from "vitest"
 import { writeArrayBuffer } from "geotiff"
-import { readRaster } from "./raster"
+import { readRaster } from "@workspace/geospatial/geotiff"
 
 test("opens the compressed example with its embedded coordinates", async () => {
-  const bytes = readFileSync("tools/geotiff-viewer/elevation-example.tif")
+  const bytes = readFileSync(
+    "packages/lib/geospatial/src/elevation-example.tif"
+  )
   const image = await readRaster(new Blob([new Uint8Array(bytes)]))
   expect(image.details).toEqual({
     width: 320,

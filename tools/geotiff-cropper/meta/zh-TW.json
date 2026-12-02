@@ -1,0 +1,4 @@
+{
+  "name": "GeoTIFF 裁切工具",
+  "description": "依座標邊界裁切 GeoTIFF，或在網格上繪製矩形。下載保留原始解析度、波段及座標系統的地理定位 TIFF。"
+}

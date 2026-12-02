@@ -1,0 +1,4 @@
+{
+  "name": "GeoTIFF uitsnijden",
+  "description": "Snijd een GeoTIFF uit met coördinaten of een rechthoek op het raster. Download een gegeorefereerde TIFF met de oorspronkelijke resolutie, banden en het oorspronkelijke coördinatensysteem."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "GeoTIFF Cropper",
+  "description": "Crop a GeoTIFF by coordinate bounds or draw a rectangle on the raster. Download a georeferenced TIFF with its original resolution, bands, and coordinate system."
+}

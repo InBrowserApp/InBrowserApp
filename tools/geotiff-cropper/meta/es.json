@@ -1,0 +1,4 @@
+{
+  "name": "Recortar GeoTIFF",
+  "description": "Recorta un GeoTIFF a partir de coordenadas o dibuja un rectángulo sobre el ráster. Descarga un TIFF georreferenciado con la resolución, las bandas y el sistema de coordenadas originales."
+}

@@ -238,6 +238,7 @@
     "@tool/geojson-viewer": "workspace:*",
     "@tool/geopackage-geojson-converter": "workspace:*",
     "@tool/geopackage-viewer": "workspace:*",
+    "@tool/geotiff-cropper": "workspace:*",
     "@tool/geotiff-viewer": "workspace:*",
     "@tool/gif-compressor": "workspace:*",
     "@tool/gif-maker": "workspace:*",

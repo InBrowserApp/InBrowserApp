@@ -1,0 +1,4 @@
+{
+  "name": "GeoTIFF Kırpıcı",
+  "description": "GeoTIFF dosyasını koordinat sınırlarına göre kırpın veya raster üzerinde bir dikdörtgen çizin. Özgün çözünürlüğü, bantları ve koordinat sistemi korunan coğrafi referanslı bir TIFF indirin."
+}

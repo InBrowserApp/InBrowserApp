@@ -1,0 +1,4 @@
+{
+  "name": "Ritaglia GeoTIFF",
+  "description": "Ritaglia un GeoTIFF usando le coordinate dell’estensione o tracciando un rettangolo sul raster. Scarica un TIFF georeferenziato con la risoluzione, le bande e il sistema di coordinate originali."
+}
