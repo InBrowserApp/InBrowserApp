@@ -56858,6 +56858,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "textgrid-editor",
+    language: "ar",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "de",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "en",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "es",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "fr",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "he",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "hi",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "id",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "it",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "ja",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "ko",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "ms",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "nl",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "no",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "pl",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "pt",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "ru",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "sv",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "th",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "tr",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "vi",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "textgrid-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "time-diff-calculator",
     language: "ar",
   },

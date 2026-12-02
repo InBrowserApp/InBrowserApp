@@ -3093,6 +3093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "music",
+    name: "Penyunting TextGrid",
+    slug: "textgrid-editor",
+  },
+  {
     category: "time",
     name: "Kalkulator perbezaan masa",
     slug: "time-diff-calculator",

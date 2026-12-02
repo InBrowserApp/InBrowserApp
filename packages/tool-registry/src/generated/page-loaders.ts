@@ -777,6 +777,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "text-log-viewer": () => import("@tool/text-log-viewer/page"),
   "text-redactor": () => import("@tool/text-redactor/page"),
   "text-statistics": () => import("@tool/text-statistics/page"),
+  "textgrid-editor": () => import("@tool/textgrid-editor/page"),
   "time-diff-calculator": () => import("@tool/time-diff-calculator/page"),
   "time-zone-converter": () => import("@tool/time-zone-converter/page"),
   timer: () => import("@tool/timer/page"),

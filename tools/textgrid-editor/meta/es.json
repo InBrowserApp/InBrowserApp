@@ -1,0 +1,4 @@
+{
+  "name": "Editor de TextGrid",
+  "description": "Anota grabaciones de habla en niveles de intervalos y de puntos. Consulta la forma de onda, edita etiquetas sobre la línea de tiempo e importa o exporta archivos TextGrid de Praat."
+}

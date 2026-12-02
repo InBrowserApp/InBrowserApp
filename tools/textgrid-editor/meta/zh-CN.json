@@ -1,0 +1,4 @@
+{
+  "name": "TextGrid 编辑器",
+  "description": "使用区间层和点层标注语音。打开录音并查看波形，在时间线上编辑标签，以及导入或导出 Praat TextGrid 文件。"
+}

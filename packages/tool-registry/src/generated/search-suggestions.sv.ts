@@ -3093,6 +3093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "music",
+    name: "TextGrid-redigerare",
+    slug: "textgrid-editor",
+  },
+  {
     category: "time",
     name: "Tidsdifferenskalkylator",
     slug: "time-diff-calculator",
