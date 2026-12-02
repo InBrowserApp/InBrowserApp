@@ -1,0 +1,4 @@
+{
+  "name": "KML・KMZ 変換",
+  "description": "KML を関連ファイルとともに KMZ に変換したり、KMZ アーカイブから KML 文書を取り出したりできます。Google Earth のファイルをブラウザーで直接処理します。"
+}

@@ -13,12 +13,15 @@ type ZipEntryLike = Readonly<{
   getData: (writer: unknown) => Promise<Blob>
 }>
 
-async function openZipArchive(file: File): Promise<ArchiveHandle> {
+async function openZipArchive(
+  file: File,
+  order: "path" | "archive" = "path"
+): Promise<ArchiveHandle> {
   const { BlobReader, BlobWriter, ZipReader } = await import("@zip.js/zip.js")
 
   const reader = new ZipReader(new BlobReader(file))
   const zipEntries = (await reader.getEntries()) as ZipEntryLike[]
-  const index = buildZipIndex(zipEntries)
+  const index = buildZipIndex(zipEntries, order)
 
   return {
     format: "zip",
@@ -44,7 +47,10 @@ async function openZipArchive(file: File): Promise<ArchiveHandle> {
   }
 }
 
-function buildZipIndex(zipEntries: readonly ZipEntryLike[]) {
+function buildZipIndex(
+  zipEntries: readonly ZipEntryLike[],
+  order: "path" | "archive" = "path"
+) {
   const entryByPath = new Map<string, ZipEntryLike>()
   const entries: ArchiveEntry[] = []
   for (const entry of zipEntries) {
@@ -65,7 +71,7 @@ function buildZipIndex(zipEntries: readonly ZipEntryLike[]) {
   }
 
   return {
-    entries: sortEntries(entries),
+    entries: order === "path" ? sortEntries(entries) : entries,
     entryByPath,
   }
 }

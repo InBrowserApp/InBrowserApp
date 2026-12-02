@@ -1783,6 +1783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "geo",
+    name: "Konverter KML dan KMZ",
+    slug: "kml-kmz-converter",
+  },
+  {
     category: "image",
     name: "Pembuat Bagan Rajut Dua Jarum dan Crochet Filet",
     slug: "knitting-crochet-chart-maker",

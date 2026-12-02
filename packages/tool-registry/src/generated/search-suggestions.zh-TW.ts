@@ -1783,6 +1783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "geo",
+    name: "KML 和 KMZ 轉換器",
+    slug: "kml-kmz-converter",
+  },
+  {
     category: "image",
     name: "棒針與方格鉤針圖解編輯器",
     slug: "knitting-crochet-chart-maker",

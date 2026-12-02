@@ -11,7 +11,8 @@
     "./path": "./src/core/path.ts",
     "./types": "./src/core/types.ts",
     "./worker": "./src/workers/open-worker-archive.ts",
-    "./write-zip": "./src/core/write-zip.ts"
+    "./write-zip": "./src/core/write-zip.ts",
+    "./zip": "./src/core/zip.ts"
   },
   "dependencies": {
     "@zip.js/zip.js": "catalog:"

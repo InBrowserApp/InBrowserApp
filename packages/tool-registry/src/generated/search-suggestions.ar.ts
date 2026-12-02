@@ -1783,6 +1783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "geo",
+    name: "محوّل بين KML وKMZ",
+    slug: "kml-kmz-converter",
+  },
+  {
     category: "image",
     name: "منشئ مخططات التريكو وكروشيه الفيليه",
     slug: "knitting-crochet-chart-maker",

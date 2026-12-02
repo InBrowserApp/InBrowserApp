@@ -1783,6 +1783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "geo",
+    name: "KML ↔ KMZ कन्वर्टर",
+    slug: "kml-kmz-converter",
+  },
+  {
     category: "image",
     name: "सलाई की बुनाई और फ़िले क्रोशिया का चार्ट बनाएँ",
     slug: "knitting-crochet-chart-maker",
