@@ -592,6 +592,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "odt-docx-converter": () => import("@tool/odt-docx-converter/page"),
   "odt-to-pdf-converter": () => import("@tool/odt-to-pdf-converter/page"),
   "odt-viewer": () => import("@tool/odt-viewer/page"),
+  "ofd-invoice-extractor": () => import("@tool/ofd-invoice-extractor/page"),
   "ofd-to-pdf-converter": () => import("@tool/ofd-to-pdf-converter/page"),
   "ofd-viewer": () => import("@tool/ofd-viewer/page"),
   "office-media-extractor": () => import("@tool/office-media-extractor/page"),
@@ -832,6 +833,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/topojson-geojson-converter/page"),
   "torrent-downloader": () => import("@tool/torrent-downloader/page"),
   "torrent-file-viewer": () => import("@tool/torrent-file-viewer/page"),
+  "tournament-bracket-scheduler": () =>
+    import("@tool/tournament-bracket-scheduler/page"),
   "transparent-image-trimmer": () =>
     import("@tool/transparent-image-trimmer/page"),
   "typst-to-pdf-converter": () => import("@tool/typst-to-pdf-converter/page"),

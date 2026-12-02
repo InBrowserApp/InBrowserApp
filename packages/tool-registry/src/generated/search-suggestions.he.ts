@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "חילוץ נתונים מחשבוניות OFD",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "ממיר OFD ל־PDF",
     slug: "ofd-to-pdf-converter",
   },
@@ -3301,6 +3306,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "מציג קובצי טורנט",
     slug: "torrent-file-viewer",
+  },
+  {
+    category: "misc",
+    name: "מחולל עץ טורניר ולוח משחקים",
+    slug: "tournament-bracket-scheduler",
   },
   {
     category: "image",

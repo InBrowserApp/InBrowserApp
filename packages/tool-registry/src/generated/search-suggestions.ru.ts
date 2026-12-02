@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Извлечение данных счетов-фактур OFD",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "Конвертер OFD в PDF",
     slug: "ofd-to-pdf-converter",
   },
@@ -3301,6 +3306,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Просмотр торрент-файлов",
     slug: "torrent-file-viewer",
+  },
+  {
+    category: "misc",
+    name: "Генератор турнирной сетки и расписания",
+    slug: "tournament-bracket-scheduler",
   },
   {
     category: "image",

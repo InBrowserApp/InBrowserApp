@@ -1,0 +1,23 @@
+{
+  "chooseFile": "OFD-Rechnung auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder ziehe die Datei hierher",
+  "reading": "Rechnungsdaten werden gelesen …",
+  "invalid": "Die OFD-Datei konnte nicht geöffnet werden. Lade das Original erneut herunter.",
+  "unsupported": "Es wurden keine unterstützten Rechnungsdaten gefunden. Wähle eine OFD-Originalrechnung mit strukturierten Daten.",
+  "results": "Rechnungsdaten",
+  "invoiceNumber": "Rechnungsnummer",
+  "invoiceCode": "Rechnungscode",
+  "issueDate": "Ausstellungsdatum",
+  "buyerName": "Name des Käufers",
+  "buyerTaxId": "Steuernummer des Käufers",
+  "sellerName": "Name des Verkäufers",
+  "sellerTaxId": "Steuernummer des Verkäufers",
+  "netAmount": "Nettobetrag",
+  "taxAmount": "Steuerbetrag",
+  "totalAmount": "Gesamtbetrag inkl. Steuer",
+  "copyDetails": "Rechnungsdaten kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Die Rechnungsdaten konnten nicht kopiert werden.",
+  "downloadJson": "JSON herunterladen"
+}

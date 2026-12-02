@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Elegir una factura OFD",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "O arrástralo aquí",
+  "reading": "Leyendo los datos de la factura…",
+  "invalid": "No se pudo abrir este archivo OFD. Prueba a descargar de nuevo el original.",
+  "unsupported": "No se encontraron datos de factura compatibles. Elige una factura OFD original con datos estructurados.",
+  "results": "Datos de la factura",
+  "invoiceNumber": "Número de factura",
+  "invoiceCode": "Código de factura",
+  "issueDate": "Fecha de emisión",
+  "buyerName": "Nombre del comprador",
+  "buyerTaxId": "Identificación fiscal del comprador",
+  "sellerName": "Nombre del vendedor",
+  "sellerTaxId": "Identificación fiscal del vendedor",
+  "netAmount": "Importe sin impuestos",
+  "taxAmount": "Importe del impuesto",
+  "totalAmount": "Total con impuestos",
+  "copyDetails": "Copiar datos",
+  "copied": "Copiado",
+  "copyFailed": "No se pudieron copiar los datos de la factura",
+  "downloadJson": "Descargar JSON"
+}

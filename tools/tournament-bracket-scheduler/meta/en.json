@@ -1,0 +1,4 @@
+{
+  "name": "Tournament Bracket & Schedule Maker",
+  "description": "Generate a seeded single-elimination bracket or a round-robin schedule for 2–32 teams or players. Assign match times and playing areas, account for byes, and download the full fixture list as a CSV."
+}

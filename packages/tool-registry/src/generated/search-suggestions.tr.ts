@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "OFD Fatura Verilerini Çıkarma",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "OFD’den PDF’ye Dönüştürücü",
     slug: "ofd-to-pdf-converter",
   },
@@ -3301,6 +3306,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Torrent Dosyası Görüntüleyicisi",
     slug: "torrent-file-viewer",
+  },
+  {
+    category: "misc",
+    name: "Turnuva Ağacı ve Fikstür Oluşturucu",
+    slug: "tournament-bracket-scheduler",
   },
   {
     category: "image",

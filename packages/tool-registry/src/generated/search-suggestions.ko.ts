@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "OFD 파피아오(중국 세금계산서) 정보 추출",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "OFD → PDF 변환기",
     slug: "ofd-to-pdf-converter",
   },
@@ -3301,6 +3306,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "토렌트 파일 뷰어",
     slug: "torrent-file-viewer",
+  },
+  {
+    category: "misc",
+    name: "대진표·경기 일정 만들기",
+    slug: "tournament-bracket-scheduler",
   },
   {
     category: "image",

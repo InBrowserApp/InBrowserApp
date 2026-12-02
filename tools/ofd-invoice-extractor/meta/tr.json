@@ -1,0 +1,4 @@
+{
+  "name": "OFD Fatura Verilerini Çıkarma",
+  "description": "Çin’de düzenlenen OFD biçimindeki KDV faturalarından fatura numarasını, tarihi, alıcıyı, satıcıyı, vergiyi ve toplam tutarı çıkarın. Dosyayı yüklemeden alanları kopyalayın veya JSON indirin."
+}

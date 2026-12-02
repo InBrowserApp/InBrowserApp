@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj en OFD-faktura",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp filen här",
+  "reading": "Läser fakturauppgifter…",
+  "invalid": "Det gick inte att öppna OFD-filen. Prova att ladda ner originalet igen.",
+  "unsupported": "Det gick inte att hitta fakturauppgifter som stöds. Välj en OFD-faktura i original med strukturerade data.",
+  "results": "Fakturauppgifter",
+  "invoiceNumber": "Fakturanummer",
+  "invoiceCode": "Fakturakod",
+  "issueDate": "Fakturadatum",
+  "buyerName": "Köparens namn",
+  "buyerTaxId": "Köparens skatteregistreringsnummer",
+  "sellerName": "Säljarens namn",
+  "sellerTaxId": "Säljarens skatteregistreringsnummer",
+  "netAmount": "Belopp exkl. moms",
+  "taxAmount": "Momsbelopp",
+  "totalAmount": "Totalt inkl. moms",
+  "copyDetails": "Kopiera uppgifterna",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera fakturauppgifterna.",
+  "downloadJson": "Ladda ner JSON"
+}

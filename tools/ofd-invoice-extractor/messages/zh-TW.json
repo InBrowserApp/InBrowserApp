@@ -1,0 +1,23 @@
+{
+  "chooseFile": "選擇 OFD 發票",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖曳至此",
+  "reading": "正在讀取發票資訊…",
+  "invalid": "無法開啟此 OFD 檔案。請嘗試重新下載原始檔案。",
+  "unsupported": "找不到支援的發票資料。請選擇包含結構化資料的原始 OFD 發票。",
+  "results": "發票詳情",
+  "invoiceNumber": "發票號碼",
+  "invoiceCode": "發票代碼",
+  "issueDate": "開票日期",
+  "buyerName": "購買方名稱",
+  "buyerTaxId": "購買方納稅人識別號",
+  "sellerName": "銷售方名稱",
+  "sellerTaxId": "銷售方納稅人識別號",
+  "netAmount": "不含稅金額",
+  "taxAmount": "稅額",
+  "totalAmount": "價稅合計",
+  "copyDetails": "複製詳情",
+  "copied": "已複製",
+  "copyFailed": "無法複製發票詳情",
+  "downloadJson": "下載 JSON"
+}

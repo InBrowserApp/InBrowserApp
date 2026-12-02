@@ -1,0 +1,23 @@
+{
+  "chooseFile": "OFD faturası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Ya da buraya sürükleyip bırakın",
+  "reading": "Fatura verileri okunuyor…",
+  "invalid": "OFD dosyası açılamadı. Orijinal dosyayı yeniden indirmeyi deneyin.",
+  "unsupported": "Desteklenen fatura verisi bulunamadı. Yapılandırılmış veri içeren orijinal bir OFD faturası seçin.",
+  "results": "Fatura ayrıntıları",
+  "invoiceNumber": "Fatura numarası",
+  "invoiceCode": "Fatura kodu",
+  "issueDate": "Düzenleme tarihi",
+  "buyerName": "Alıcı adı",
+  "buyerTaxId": "Alıcının vergi kimlik numarası",
+  "sellerName": "Satıcı adı",
+  "sellerTaxId": "Satıcının vergi kimlik numarası",
+  "netAmount": "Vergi hariç tutar",
+  "taxAmount": "Vergi tutarı",
+  "totalAmount": "Vergi dâhil toplam tutar",
+  "copyDetails": "Ayrıntıları kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Fatura ayrıntıları kopyalanamadı",
+  "downloadJson": "JSON indir"
+}

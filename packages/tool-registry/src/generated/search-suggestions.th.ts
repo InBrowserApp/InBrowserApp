@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ดึงข้อมูลใบกำกับภาษี OFD",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "โปรแกรมแปลง OFD เป็น PDF",
     slug: "ofd-to-pdf-converter",
   },
@@ -3301,6 +3306,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "โปรแกรมดูไฟล์ Torrent",
     slug: "torrent-file-viewer",
+  },
+  {
+    category: "misc",
+    name: "เครื่องมือสร้างสายและตารางการแข่งขัน",
+    slug: "tournament-bracket-scheduler",
   },
   {
     category: "image",

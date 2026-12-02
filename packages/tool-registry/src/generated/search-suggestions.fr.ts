@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Extraire les données des factures OFD",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "Convertisseur OFD en PDF",
     slug: "ofd-to-pdf-converter",
   },
@@ -3301,6 +3306,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Visionneuse de fichiers torrent",
     slug: "torrent-file-viewer",
+  },
+  {
+    category: "misc",
+    name: "Générateur de tableau et de calendrier de tournoi",
+    slug: "tournament-bracket-scheduler",
   },
   {
     category: "image",

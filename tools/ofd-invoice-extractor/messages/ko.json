@@ -1,0 +1,23 @@
+{
+  "chooseFile": "OFD 파피아오 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 파일 놓기",
+  "reading": "파피아오 정보 읽는 중…",
+  "invalid": "이 OFD 파일을 열 수 없습니다. 원본을 다시 다운로드해 보세요.",
+  "unsupported": "지원되는 파피아오 데이터를 찾을 수 없습니다. 구조화된 데이터가 포함된 원본 OFD 파피아오를 선택하세요.",
+  "results": "파피아오 상세 정보",
+  "invoiceNumber": "파피아오 번호",
+  "invoiceCode": "파피아오 코드",
+  "issueDate": "발행일",
+  "buyerName": "구매자 이름",
+  "buyerTaxId": "구매자 납세자 식별번호",
+  "sellerName": "판매자 이름",
+  "sellerTaxId": "판매자 납세자 식별번호",
+  "netAmount": "세금 제외 금액",
+  "taxAmount": "세액",
+  "totalAmount": "세금 포함 합계",
+  "copyDetails": "상세 정보 복사",
+  "copied": "복사됨",
+  "copyFailed": "파피아오 상세 정보를 복사할 수 없습니다",
+  "downloadJson": "JSON 다운로드"
+}

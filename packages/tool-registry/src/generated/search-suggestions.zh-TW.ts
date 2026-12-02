@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "OFD 發票資訊擷取",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "OFD 轉 PDF 轉換器",
     slug: "ofd-to-pdf-converter",
   },
@@ -3301,6 +3306,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Torrent 檔案檢視器",
     slug: "torrent-file-viewer",
+  },
+  {
+    category: "misc",
+    name: "比賽對戰表與賽程產生器",
+    slug: "tournament-bracket-scheduler",
   },
   {
     category: "image",

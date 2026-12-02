@@ -1,0 +1,4 @@
+{
+  "name": "Turneringsträd och spelschema",
+  "description": "Skapa ett seedat turneringsträd med direkt utslagning eller ett schema där alla möter alla, för 2–32 lag eller spelare. Fördela matchtider och spelplatser, hantera frironder och ladda ned hela spelschemat som CSV."
+}

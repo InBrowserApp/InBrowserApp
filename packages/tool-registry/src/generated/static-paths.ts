@@ -43242,6 +43242,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ofd-invoice-extractor",
+    language: "ar",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "de",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "en",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "es",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "fr",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "he",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "hi",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "id",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "it",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "ja",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "ko",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "ms",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "nl",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "no",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "pl",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "pt",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "ru",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "sv",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "th",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "tr",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "vi",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "ofd-to-pdf-converter",
     language: "ar",
   },
@@ -60719,6 +60811,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "torrent-file-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "ar",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "de",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "en",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "es",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "fr",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "he",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "hi",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "id",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "it",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "ja",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "ko",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "ms",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "nl",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "no",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "pl",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "pt",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "ru",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "sv",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "th",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "tr",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "vi",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "zh-CN",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
     language: "zh-TW",
   },
   {

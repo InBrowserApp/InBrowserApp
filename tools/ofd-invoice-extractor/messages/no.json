@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Velg en OFD-faktura",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp filen her",
+  "reading": "Leser fakturaopplysningene …",
+  "invalid": "Kunne ikke åpne OFD-filen. Prøv å laste ned originalen på nytt.",
+  "unsupported": "Fant ingen fakturaopplysninger som støttes. Velg en original OFD-faktura med strukturerte data.",
+  "results": "Fakturaopplysninger",
+  "invoiceNumber": "Fakturanummer",
+  "invoiceCode": "Fakturakode",
+  "issueDate": "Fakturadato",
+  "buyerName": "Kjøperens navn",
+  "buyerTaxId": "Kjøperens skatte-ID",
+  "sellerName": "Selgerens navn",
+  "sellerTaxId": "Selgerens skatte-ID",
+  "netAmount": "Beløp ekskl. mva.",
+  "taxAmount": "Merverdiavgift",
+  "totalAmount": "Totalt inkl. mva.",
+  "copyDetails": "Kopier opplysninger",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere fakturaopplysningene.",
+  "downloadJson": "Last ned JSON"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Extrahera fakturauppgifter från OFD",
+  "description": "Hämta fakturanummer, datum, köpare, säljare, moms och totalbelopp från kinesiska momsfakturor i OFD-format. Kopiera uppgifterna eller ladda ner JSON utan att ladda upp filen."
+}

@@ -61539,6 +61539,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["odt-to-pdf-converter"],
   },
   {
+    slug: "ofd-invoice-extractor",
+    category: "document",
+    icon: "file-text",
+    tags: [
+      "ofd",
+      "invoice",
+      "vat",
+      "chinese",
+      "tax",
+      "invoice number",
+      "extract",
+      "json",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج بيانات فواتير OFD",
+        description:
+          "استخرج رقم الفاتورة وتاريخها وبيانات المشتري والبائع والضريبة والإجمالي من فواتير ضريبة القيمة المضافة الصادرة في الصين بصيغة OFD. انسخ الحقول أو نزّل ملف JSON دون رفع الفاتورة.",
+      },
+      de: {
+        name: "Rechnungsdaten aus OFD extrahieren",
+        description:
+          "Lies Rechnungsnummer, Datum, Käufer, Verkäufer, Steuer und Gesamtbetrag aus chinesischen Mehrwertsteuerrechnungen im OFD-Format aus. Kopiere die Felder oder lade eine JSON-Datei herunter. Kein Upload nötig.",
+      },
+      en: {
+        name: "OFD Invoice Data Extractor",
+        description:
+          "Extract the invoice number, date, buyer, seller, tax and total from Chinese VAT invoices in OFD format. Copy fields or download JSON without uploading the file.",
+      },
+      es: {
+        name: "Extraer datos de facturas OFD",
+        description:
+          "Extrae el número, la fecha, el comprador, el vendedor, el impuesto y el total de facturas chinas de IVA en formato OFD. Copia los datos o descarga un JSON sin subir el archivo.",
+      },
+      fr: {
+        name: "Extraire les données des factures OFD",
+        description:
+          "Extrayez le numéro, la date, l’acheteur, le vendeur, la taxe et le total des factures de TVA chinoises au format OFD. Copiez les données ou téléchargez un fichier JSON sans envoyer l’original.",
+      },
+      he: {
+        name: "חילוץ נתונים מחשבוניות OFD",
+        description:
+          "חלצו את מספר החשבונית, התאריך, פרטי הקונה והמוכר, המס והסכום הכולל מחשבוניות מע״מ שהונפקו בסין בפורמט OFD. העתיקו שדות או הורידו קובץ JSON בלי להעלות את החשבונית.",
+      },
+      hi: {
+        name: "OFD चालान से डेटा निकालें",
+        description:
+          "चीन के मूल्य वर्धित कर (VAT) वाले OFD चालान से चालान नंबर, तारीख, खरीदार, विक्रेता, टैक्स और कुल राशि निकालें। फ़ाइल अपलोड किए बिना फ़ील्ड कॉपी करें या JSON डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak Data Faktur OFD",
+        description:
+          "Ekstrak nomor faktur, tanggal, pembeli, penjual, pajak, dan total dari faktur pajak PPN Tiongkok berformat OFD. Salin data atau unduh JSON tanpa mengunggah berkas.",
+      },
+      it: {
+        name: "Estrai dati dalle fatture OFD",
+        description:
+          "Estrai numero, data, acquirente, venditore, imposta e totale dalle fatture IVA cinesi in formato OFD. Copia i dati o scarica un file JSON senza caricare l’originale.",
+      },
+      ja: {
+        name: "OFD発票データ抽出",
+        description:
+          "中国の増値税発票（OFD形式）から発票番号、発行日、買い手、売り手、税額、税込合計を抽出します。ファイルをアップロードせずに項目をコピーするか、JSONをダウンロードできます。",
+      },
+      ko: {
+        name: "OFD 파피아오(중국 세금계산서) 정보 추출",
+        description:
+          "OFD 형식의 중국 증치세 파피아오에서 파피아오 번호, 발행일, 구매자, 판매자, 세액과 세금 포함 합계를 추출하세요. 파일을 업로드하지 않고 항목을 복사하거나 JSON으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Data Invois OFD",
+        description:
+          "Ekstrak nombor invois, tarikh, pembeli, penjual, cukai dan jumlah daripada invois cukai nilai tambah China dalam format OFD. Salin butiran atau muat turun JSON tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "Factuurgegevens uit OFD halen",
+        description:
+          "Haal het factuurnummer, de datum, koper, verkoper, btw en het totaal uit Chinese btw-facturen in OFD-formaat. Kopieer de velden of download JSON zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "Hent fakturaopplysninger fra OFD",
+        description:
+          "Hent fakturanummer, dato, kjøper, selger, merverdiavgift og totalbeløp fra kinesiske mva-fakturaer i OFD-format. Kopier feltene eller last ned JSON uten å laste opp filen.",
+      },
+      pl: {
+        name: "Wyodrębnij dane faktury OFD",
+        description:
+          "Odczytaj numer faktury, datę, dane nabywcy i sprzedawcy, podatek oraz kwotę łączną z chińskich faktur VAT w formacie OFD. Skopiuj dane lub pobierz JSON bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Extrair dados de faturas OFD",
+        description:
+          "Extraia número, data, comprador, vendedor, imposto e total de faturas chinesas de IVA no formato OFD. Copie os dados ou baixe um JSON sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Извлечение данных счетов-фактур OFD",
+        description:
+          "Извлекайте номер, дату, данные покупателя и продавца, сумму налога и итог из китайских счетов-фактур по НДС в формате OFD. Копируйте данные или скачивайте JSON без отправки файла на сервер.",
+      },
+      sv: {
+        name: "Extrahera fakturauppgifter från OFD",
+        description:
+          "Hämta fakturanummer, datum, köpare, säljare, moms och totalbelopp från kinesiska momsfakturor i OFD-format. Kopiera uppgifterna eller ladda ner JSON utan att ladda upp filen.",
+      },
+      th: {
+        name: "ดึงข้อมูลใบกำกับภาษี OFD",
+        description:
+          "ดึงเลขที่ใบกำกับภาษี วันที่ออก ผู้ซื้อ ผู้ขาย ภาษี และยอดรวมจากใบกำกับภาษีมูลค่าเพิ่มของจีนรูปแบบ OFD คัดลอกข้อมูลหรือดาวน์โหลด JSON โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "OFD Fatura Verilerini Çıkarma",
+        description:
+          "Çin’de düzenlenen OFD biçimindeki KDV faturalarından fatura numarasını, tarihi, alıcıyı, satıcıyı, vergiyi ve toplam tutarı çıkarın. Dosyayı yüklemeden alanları kopyalayın veya JSON indirin.",
+      },
+      vi: {
+        name: "Trích xuất dữ liệu hóa đơn OFD",
+        description:
+          "Trích xuất số hóa đơn, ngày lập, bên mua, bên bán, tiền thuế và tổng tiền từ hóa đơn thuế GTGT của Trung Quốc ở định dạng OFD. Sao chép dữ liệu hoặc tải JSON mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "OFD 发票信息提取",
+        description:
+          "从 OFD 格式的中国增值税发票中提取发票号码、开票日期、购买方、销售方、税额和价税合计。无需上传文件，即可复制信息或下载 JSON。",
+      },
+      "zh-TW": {
+        name: "OFD 發票資訊擷取",
+        description:
+          "從 OFD 格式的中國增值稅發票擷取發票號碼、開票日期、購買方、銷售方、稅額和價稅合計。無須上傳檔案，即可複製欄位或下載 JSON。",
+      },
+    },
+    relatedGroups: ["ofd-document"],
+    relatedTools: ["ofd-viewer", "ofd-to-pdf-converter"],
+  },
+  {
     slug: "ofd-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -86426,6 +86560,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["peer-file-transfer"],
     relatedTools: ["magnet-link-viewer", "torrent-downloader"],
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    category: "misc",
+    icon: "list-tree",
+    tags: [
+      "tournament bracket generator",
+      "tournament schedule maker",
+      "single elimination bracket",
+      "round robin schedule generator",
+      "knockout bracket",
+      "fixture generator",
+      "match schedule csv",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ مخطّط البطولة وجدول المباريات",
+        description:
+          "أنشئ مخطّط خروج المغلوب حسب التصنيف أو جدول دوري من دور واحد لعدد من 2 إلى 32 فريقًا أو لاعبًا. حدّد مواعيد المباريات ومساحات اللعب، وراعِ التأهّل المباشر والراحة، ثم نزّل الجدول الكامل بصيغة CSV.",
+      },
+      de: {
+        name: "Turnierbaum- und Spielplan-Generator",
+        description:
+          "Erstelle für 2–32 Teams oder Spieler einen K.-o.-Turnierbaum mit Setzliste oder einen Spielplan nach dem Modus Jeder gegen jeden. Plane Spielzeiten, Spielflächen und Freilose und lade alle Begegnungen als CSV herunter.",
+      },
+      en: {
+        name: "Tournament Bracket & Schedule Maker",
+        description:
+          "Generate a seeded single-elimination bracket or a round-robin schedule for 2–32 teams or players. Assign match times and playing areas, account for byes, and download the full fixture list as a CSV.",
+      },
+      es: {
+        name: "Generador de cuadros y calendarios de torneos",
+        description:
+          "Crea un cuadro de eliminación directa con cabezas de serie o un calendario de todos contra todos a una vuelta para 2–32 equipos o jugadores. Asigna horarios y espacios de juego, contempla pases directos y descansos y descarga todos los partidos en CSV.",
+      },
+      fr: {
+        name: "Générateur de tableau et de calendrier de tournoi",
+        description:
+          "Créez un tableau à élimination directe avec têtes de série ou un calendrier toutes rondes en aller simple pour 2 à 32 équipes ou joueurs. Attribuez les horaires et les aires de jeu, prévoyez les exemptions et téléchargez tous les matchs en CSV.",
+      },
+      he: {
+        name: "מחולל עץ טורניר ולוח משחקים",
+        description:
+          "צרו עץ נוקאאוט לפי דירוג או לוח משחקים לליגה בסיבוב אחד ל־2 עד 32 קבוצות או שחקנים. קבעו זמני משחק ועמדות משחק, הביאו בחשבון מנוחה והעפלה אוטומטית והורידו את הלוח המלא כ־CSV.",
+      },
+      hi: {
+        name: "टूर्नामेंट ब्रैकेट और मैच शेड्यूल मेकर",
+        description:
+          "2–32 टीमों या खिलाड़ियों के लिए वरीयता वाला नॉकआउट ब्रैकेट या राउंड रॉबिन शेड्यूल बनाएँ। मैचों के समय और खेलने की जगहें तय करें, बाई का ध्यान रखें और पूरी मैच सूची CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Bagan dan Jadwal Turnamen",
+        description:
+          "Buat bagan gugur tunggal berunggulan atau jadwal setengah kompetisi untuk 2–32 tim atau pemain. Atur waktu dan tempat bermain, perhitungkan bye, lalu unduh daftar pertandingan lengkap sebagai CSV.",
+      },
+      it: {
+        name: "Generatore di tabelloni e calendari per tornei",
+        description:
+          "Crea un tabellone a eliminazione diretta con teste di serie o un girone all’italiana di sola andata per 2–32 squadre o giocatori. Assegna orari e postazioni di gioco, gestisci qualificazioni dirette e riposi e scarica il calendario completo in CSV.",
+      },
+      ja: {
+        name: "トーナメント表・対戦日程作成",
+        description:
+          "2〜32 件のチーム名や選手名を入力し、シード付きの勝ち抜き戦の組み合わせや総当たり戦の日程を作れます。試合時間や会場を指定し、対戦のない枠を含めて組み合わせを作り、全試合の日程を CSV で保存できます。",
+      },
+      ko: {
+        name: "대진표·경기 일정 만들기",
+        description:
+          "팀 또는 선수 이름을 2~32개 입력해 시드를 배정한 싱글 엘리미네이션 대진표나 풀리그 일정을 만드세요. 경기 시간과 장소를 배정하고 부전승이나 휴식을 반영한 전체 일정을 CSV로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Carta dan Jadual Kejohanan",
+        description:
+          "Jana carta kalah mati dengan peserta pilihan atau jadual liga satu pusingan untuk 2–32 pasukan atau pemain. Tetapkan masa dan ruang permainan, ambil kira bye dan muat turun jadual lengkap sebagai CSV.",
+      },
+      nl: {
+        name: "Toernooischema en wedstrijdplanner",
+        description:
+          "Maak een knock-outschema met plaatsing of een schema waarin iedereen één keer tegen elkaar speelt, voor 2–32 teams of spelers. Plan speeltijden en speelplekken, verwerk vrije rondes en download alle wedstrijden als CSV.",
+      },
+      no: {
+        name: "Turneringsplanlegger med cupskjema",
+        description:
+          "Lag et seedet cupskjema eller kampoppsett der alle møter alle, for 2–32 lag eller spillere. Fordel kamptider og spilleområder, håndter frirunder og last ned hele kampoppsettet som CSV.",
+      },
+      pl: {
+        name: "Generator drabinki i terminarza turnieju",
+        description:
+          "Utwórz drabinkę pucharową z rozstawieniem lub terminarz każdy z każdym dla 2–32 drużyn albo graczy. Przydziel godziny i stanowiska, uwzględnij wolne losy i pobierz pełny terminarz w formacie CSV.",
+      },
+      pt: {
+        name: "Gerador de chaveamento e calendário de torneios",
+        description:
+          "Crie chaves de mata-mata com cabeças de chave ou um calendário de todos contra todos em turno único para 2 a 32 times ou jogadores. Defina horários e áreas de jogo, organize avanços diretos e folgas e baixe a tabela completa em CSV.",
+      },
+      ru: {
+        name: "Генератор турнирной сетки и расписания",
+        description:
+          "Составьте турнирную сетку с посевом или расписание кругового турнира для 2–32 команд или игроков. Назначьте время и площадки, учтите проходы без игры и скачайте полное расписание в CSV.",
+      },
+      sv: {
+        name: "Turneringsträd och spelschema",
+        description:
+          "Skapa ett seedat turneringsträd med direkt utslagning eller ett schema där alla möter alla, för 2–32 lag eller spelare. Fördela matchtider och spelplatser, hantera frironder och ladda ned hela spelschemat som CSV.",
+      },
+      th: {
+        name: "เครื่องมือสร้างสายและตารางการแข่งขัน",
+        description:
+          "สร้างสายแข่งแบบแพ้คัดออกตามอันดับมือวาง หรือตารางแบบพบกันหมดสำหรับ 2–32 ทีมหรือผู้เล่น จัดเวลาและพื้นที่แข่ง คำนวณรอบบาย แล้วดาวน์โหลดตารางการแข่งขันฉบับเต็มเป็น CSV",
+      },
+      tr: {
+        name: "Turnuva Ağacı ve Fikstür Oluşturucu",
+        description:
+          "2–32 takım veya oyuncu için seri başlı tek eleme ağacı ya da tek devreli lig fikstürü hazırlayın. Maç saatlerini ve oyun alanlarını belirleyin, bay geçilen turları hesaba katın ve tüm fikstürü CSV olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo sơ đồ và lịch thi đấu",
+        description:
+          "Tạo sơ đồ loại trực tiếp có hạt giống hoặc lịch vòng tròn một lượt cho 2–32 đội hay người chơi. Xếp giờ và khu thi đấu, tính lượt miễn đấu hoặc nghỉ, rồi tải toàn bộ lịch dạng CSV.",
+      },
+      "zh-CN": {
+        name: "比赛对阵表与赛程生成器",
+        description:
+          "输入 2–32 个队名或选手姓名，生成按种子顺序编排的单败淘汰对阵表或单循环赛程。设置比赛时间和场地，自动安排轮空，并下载完整赛程 CSV。",
+      },
+      "zh-TW": {
+        name: "比賽對戰表與賽程產生器",
+        description:
+          "輸入 2–32 個隊名或選手姓名，依種子順序建立單敗淘汰對戰表，或安排單循環賽程。排定比賽時間與場地、自動安排輪空，並下載完整賽程 CSV。",
+      },
+    },
+    relatedGroups: ["sports-diagrams"],
   },
   {
     slug: "transparent-image-trimmer",
@@ -157726,6 +157992,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["odt"],
     relatedTools: ["odt-to-pdf-converter"],
   },
+  "ofd-invoice-extractor": {
+    slug: "ofd-invoice-extractor",
+    category: "document",
+    icon: "file-text",
+    tags: [
+      "ofd",
+      "invoice",
+      "vat",
+      "chinese",
+      "tax",
+      "invoice number",
+      "extract",
+      "json",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج بيانات فواتير OFD",
+        description:
+          "استخرج رقم الفاتورة وتاريخها وبيانات المشتري والبائع والضريبة والإجمالي من فواتير ضريبة القيمة المضافة الصادرة في الصين بصيغة OFD. انسخ الحقول أو نزّل ملف JSON دون رفع الفاتورة.",
+      },
+      de: {
+        name: "Rechnungsdaten aus OFD extrahieren",
+        description:
+          "Lies Rechnungsnummer, Datum, Käufer, Verkäufer, Steuer und Gesamtbetrag aus chinesischen Mehrwertsteuerrechnungen im OFD-Format aus. Kopiere die Felder oder lade eine JSON-Datei herunter. Kein Upload nötig.",
+      },
+      en: {
+        name: "OFD Invoice Data Extractor",
+        description:
+          "Extract the invoice number, date, buyer, seller, tax and total from Chinese VAT invoices in OFD format. Copy fields or download JSON without uploading the file.",
+      },
+      es: {
+        name: "Extraer datos de facturas OFD",
+        description:
+          "Extrae el número, la fecha, el comprador, el vendedor, el impuesto y el total de facturas chinas de IVA en formato OFD. Copia los datos o descarga un JSON sin subir el archivo.",
+      },
+      fr: {
+        name: "Extraire les données des factures OFD",
+        description:
+          "Extrayez le numéro, la date, l’acheteur, le vendeur, la taxe et le total des factures de TVA chinoises au format OFD. Copiez les données ou téléchargez un fichier JSON sans envoyer l’original.",
+      },
+      he: {
+        name: "חילוץ נתונים מחשבוניות OFD",
+        description:
+          "חלצו את מספר החשבונית, התאריך, פרטי הקונה והמוכר, המס והסכום הכולל מחשבוניות מע״מ שהונפקו בסין בפורמט OFD. העתיקו שדות או הורידו קובץ JSON בלי להעלות את החשבונית.",
+      },
+      hi: {
+        name: "OFD चालान से डेटा निकालें",
+        description:
+          "चीन के मूल्य वर्धित कर (VAT) वाले OFD चालान से चालान नंबर, तारीख, खरीदार, विक्रेता, टैक्स और कुल राशि निकालें। फ़ाइल अपलोड किए बिना फ़ील्ड कॉपी करें या JSON डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak Data Faktur OFD",
+        description:
+          "Ekstrak nomor faktur, tanggal, pembeli, penjual, pajak, dan total dari faktur pajak PPN Tiongkok berformat OFD. Salin data atau unduh JSON tanpa mengunggah berkas.",
+      },
+      it: {
+        name: "Estrai dati dalle fatture OFD",
+        description:
+          "Estrai numero, data, acquirente, venditore, imposta e totale dalle fatture IVA cinesi in formato OFD. Copia i dati o scarica un file JSON senza caricare l’originale.",
+      },
+      ja: {
+        name: "OFD発票データ抽出",
+        description:
+          "中国の増値税発票（OFD形式）から発票番号、発行日、買い手、売り手、税額、税込合計を抽出します。ファイルをアップロードせずに項目をコピーするか、JSONをダウンロードできます。",
+      },
+      ko: {
+        name: "OFD 파피아오(중국 세금계산서) 정보 추출",
+        description:
+          "OFD 형식의 중국 증치세 파피아오에서 파피아오 번호, 발행일, 구매자, 판매자, 세액과 세금 포함 합계를 추출하세요. 파일을 업로드하지 않고 항목을 복사하거나 JSON으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Data Invois OFD",
+        description:
+          "Ekstrak nombor invois, tarikh, pembeli, penjual, cukai dan jumlah daripada invois cukai nilai tambah China dalam format OFD. Salin butiran atau muat turun JSON tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "Factuurgegevens uit OFD halen",
+        description:
+          "Haal het factuurnummer, de datum, koper, verkoper, btw en het totaal uit Chinese btw-facturen in OFD-formaat. Kopieer de velden of download JSON zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "Hent fakturaopplysninger fra OFD",
+        description:
+          "Hent fakturanummer, dato, kjøper, selger, merverdiavgift og totalbeløp fra kinesiske mva-fakturaer i OFD-format. Kopier feltene eller last ned JSON uten å laste opp filen.",
+      },
+      pl: {
+        name: "Wyodrębnij dane faktury OFD",
+        description:
+          "Odczytaj numer faktury, datę, dane nabywcy i sprzedawcy, podatek oraz kwotę łączną z chińskich faktur VAT w formacie OFD. Skopiuj dane lub pobierz JSON bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Extrair dados de faturas OFD",
+        description:
+          "Extraia número, data, comprador, vendedor, imposto e total de faturas chinesas de IVA no formato OFD. Copie os dados ou baixe um JSON sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Извлечение данных счетов-фактур OFD",
+        description:
+          "Извлекайте номер, дату, данные покупателя и продавца, сумму налога и итог из китайских счетов-фактур по НДС в формате OFD. Копируйте данные или скачивайте JSON без отправки файла на сервер.",
+      },
+      sv: {
+        name: "Extrahera fakturauppgifter från OFD",
+        description:
+          "Hämta fakturanummer, datum, köpare, säljare, moms och totalbelopp från kinesiska momsfakturor i OFD-format. Kopiera uppgifterna eller ladda ner JSON utan att ladda upp filen.",
+      },
+      th: {
+        name: "ดึงข้อมูลใบกำกับภาษี OFD",
+        description:
+          "ดึงเลขที่ใบกำกับภาษี วันที่ออก ผู้ซื้อ ผู้ขาย ภาษี และยอดรวมจากใบกำกับภาษีมูลค่าเพิ่มของจีนรูปแบบ OFD คัดลอกข้อมูลหรือดาวน์โหลด JSON โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "OFD Fatura Verilerini Çıkarma",
+        description:
+          "Çin’de düzenlenen OFD biçimindeki KDV faturalarından fatura numarasını, tarihi, alıcıyı, satıcıyı, vergiyi ve toplam tutarı çıkarın. Dosyayı yüklemeden alanları kopyalayın veya JSON indirin.",
+      },
+      vi: {
+        name: "Trích xuất dữ liệu hóa đơn OFD",
+        description:
+          "Trích xuất số hóa đơn, ngày lập, bên mua, bên bán, tiền thuế và tổng tiền từ hóa đơn thuế GTGT của Trung Quốc ở định dạng OFD. Sao chép dữ liệu hoặc tải JSON mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "OFD 发票信息提取",
+        description:
+          "从 OFD 格式的中国增值税发票中提取发票号码、开票日期、购买方、销售方、税额和价税合计。无需上传文件，即可复制信息或下载 JSON。",
+      },
+      "zh-TW": {
+        name: "OFD 發票資訊擷取",
+        description:
+          "從 OFD 格式的中國增值稅發票擷取發票號碼、開票日期、購買方、銷售方、稅額和價稅合計。無須上傳檔案，即可複製欄位或下載 JSON。",
+      },
+    },
+    relatedGroups: ["ofd-document"],
+    relatedTools: ["ofd-viewer", "ofd-to-pdf-converter"],
+  },
   "ofd-to-pdf-converter": {
     slug: "ofd-to-pdf-converter",
     category: "document",
@@ -182614,6 +183014,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["peer-file-transfer"],
     relatedTools: ["magnet-link-viewer", "torrent-downloader"],
+  },
+  "tournament-bracket-scheduler": {
+    slug: "tournament-bracket-scheduler",
+    category: "misc",
+    icon: "list-tree",
+    tags: [
+      "tournament bracket generator",
+      "tournament schedule maker",
+      "single elimination bracket",
+      "round robin schedule generator",
+      "knockout bracket",
+      "fixture generator",
+      "match schedule csv",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ مخطّط البطولة وجدول المباريات",
+        description:
+          "أنشئ مخطّط خروج المغلوب حسب التصنيف أو جدول دوري من دور واحد لعدد من 2 إلى 32 فريقًا أو لاعبًا. حدّد مواعيد المباريات ومساحات اللعب، وراعِ التأهّل المباشر والراحة، ثم نزّل الجدول الكامل بصيغة CSV.",
+      },
+      de: {
+        name: "Turnierbaum- und Spielplan-Generator",
+        description:
+          "Erstelle für 2–32 Teams oder Spieler einen K.-o.-Turnierbaum mit Setzliste oder einen Spielplan nach dem Modus Jeder gegen jeden. Plane Spielzeiten, Spielflächen und Freilose und lade alle Begegnungen als CSV herunter.",
+      },
+      en: {
+        name: "Tournament Bracket & Schedule Maker",
+        description:
+          "Generate a seeded single-elimination bracket or a round-robin schedule for 2–32 teams or players. Assign match times and playing areas, account for byes, and download the full fixture list as a CSV.",
+      },
+      es: {
+        name: "Generador de cuadros y calendarios de torneos",
+        description:
+          "Crea un cuadro de eliminación directa con cabezas de serie o un calendario de todos contra todos a una vuelta para 2–32 equipos o jugadores. Asigna horarios y espacios de juego, contempla pases directos y descansos y descarga todos los partidos en CSV.",
+      },
+      fr: {
+        name: "Générateur de tableau et de calendrier de tournoi",
+        description:
+          "Créez un tableau à élimination directe avec têtes de série ou un calendrier toutes rondes en aller simple pour 2 à 32 équipes ou joueurs. Attribuez les horaires et les aires de jeu, prévoyez les exemptions et téléchargez tous les matchs en CSV.",
+      },
+      he: {
+        name: "מחולל עץ טורניר ולוח משחקים",
+        description:
+          "צרו עץ נוקאאוט לפי דירוג או לוח משחקים לליגה בסיבוב אחד ל־2 עד 32 קבוצות או שחקנים. קבעו זמני משחק ועמדות משחק, הביאו בחשבון מנוחה והעפלה אוטומטית והורידו את הלוח המלא כ־CSV.",
+      },
+      hi: {
+        name: "टूर्नामेंट ब्रैकेट और मैच शेड्यूल मेकर",
+        description:
+          "2–32 टीमों या खिलाड़ियों के लिए वरीयता वाला नॉकआउट ब्रैकेट या राउंड रॉबिन शेड्यूल बनाएँ। मैचों के समय और खेलने की जगहें तय करें, बाई का ध्यान रखें और पूरी मैच सूची CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Bagan dan Jadwal Turnamen",
+        description:
+          "Buat bagan gugur tunggal berunggulan atau jadwal setengah kompetisi untuk 2–32 tim atau pemain. Atur waktu dan tempat bermain, perhitungkan bye, lalu unduh daftar pertandingan lengkap sebagai CSV.",
+      },
+      it: {
+        name: "Generatore di tabelloni e calendari per tornei",
+        description:
+          "Crea un tabellone a eliminazione diretta con teste di serie o un girone all’italiana di sola andata per 2–32 squadre o giocatori. Assegna orari e postazioni di gioco, gestisci qualificazioni dirette e riposi e scarica il calendario completo in CSV.",
+      },
+      ja: {
+        name: "トーナメント表・対戦日程作成",
+        description:
+          "2〜32 件のチーム名や選手名を入力し、シード付きの勝ち抜き戦の組み合わせや総当たり戦の日程を作れます。試合時間や会場を指定し、対戦のない枠を含めて組み合わせを作り、全試合の日程を CSV で保存できます。",
+      },
+      ko: {
+        name: "대진표·경기 일정 만들기",
+        description:
+          "팀 또는 선수 이름을 2~32개 입력해 시드를 배정한 싱글 엘리미네이션 대진표나 풀리그 일정을 만드세요. 경기 시간과 장소를 배정하고 부전승이나 휴식을 반영한 전체 일정을 CSV로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Carta dan Jadual Kejohanan",
+        description:
+          "Jana carta kalah mati dengan peserta pilihan atau jadual liga satu pusingan untuk 2–32 pasukan atau pemain. Tetapkan masa dan ruang permainan, ambil kira bye dan muat turun jadual lengkap sebagai CSV.",
+      },
+      nl: {
+        name: "Toernooischema en wedstrijdplanner",
+        description:
+          "Maak een knock-outschema met plaatsing of een schema waarin iedereen één keer tegen elkaar speelt, voor 2–32 teams of spelers. Plan speeltijden en speelplekken, verwerk vrije rondes en download alle wedstrijden als CSV.",
+      },
+      no: {
+        name: "Turneringsplanlegger med cupskjema",
+        description:
+          "Lag et seedet cupskjema eller kampoppsett der alle møter alle, for 2–32 lag eller spillere. Fordel kamptider og spilleområder, håndter frirunder og last ned hele kampoppsettet som CSV.",
+      },
+      pl: {
+        name: "Generator drabinki i terminarza turnieju",
+        description:
+          "Utwórz drabinkę pucharową z rozstawieniem lub terminarz każdy z każdym dla 2–32 drużyn albo graczy. Przydziel godziny i stanowiska, uwzględnij wolne losy i pobierz pełny terminarz w formacie CSV.",
+      },
+      pt: {
+        name: "Gerador de chaveamento e calendário de torneios",
+        description:
+          "Crie chaves de mata-mata com cabeças de chave ou um calendário de todos contra todos em turno único para 2 a 32 times ou jogadores. Defina horários e áreas de jogo, organize avanços diretos e folgas e baixe a tabela completa em CSV.",
+      },
+      ru: {
+        name: "Генератор турнирной сетки и расписания",
+        description:
+          "Составьте турнирную сетку с посевом или расписание кругового турнира для 2–32 команд или игроков. Назначьте время и площадки, учтите проходы без игры и скачайте полное расписание в CSV.",
+      },
+      sv: {
+        name: "Turneringsträd och spelschema",
+        description:
+          "Skapa ett seedat turneringsträd med direkt utslagning eller ett schema där alla möter alla, för 2–32 lag eller spelare. Fördela matchtider och spelplatser, hantera frironder och ladda ned hela spelschemat som CSV.",
+      },
+      th: {
+        name: "เครื่องมือสร้างสายและตารางการแข่งขัน",
+        description:
+          "สร้างสายแข่งแบบแพ้คัดออกตามอันดับมือวาง หรือตารางแบบพบกันหมดสำหรับ 2–32 ทีมหรือผู้เล่น จัดเวลาและพื้นที่แข่ง คำนวณรอบบาย แล้วดาวน์โหลดตารางการแข่งขันฉบับเต็มเป็น CSV",
+      },
+      tr: {
+        name: "Turnuva Ağacı ve Fikstür Oluşturucu",
+        description:
+          "2–32 takım veya oyuncu için seri başlı tek eleme ağacı ya da tek devreli lig fikstürü hazırlayın. Maç saatlerini ve oyun alanlarını belirleyin, bay geçilen turları hesaba katın ve tüm fikstürü CSV olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo sơ đồ và lịch thi đấu",
+        description:
+          "Tạo sơ đồ loại trực tiếp có hạt giống hoặc lịch vòng tròn một lượt cho 2–32 đội hay người chơi. Xếp giờ và khu thi đấu, tính lượt miễn đấu hoặc nghỉ, rồi tải toàn bộ lịch dạng CSV.",
+      },
+      "zh-CN": {
+        name: "比赛对阵表与赛程生成器",
+        description:
+          "输入 2–32 个队名或选手姓名，生成按种子顺序编排的单败淘汰对阵表或单循环赛程。设置比赛时间和场地，自动安排轮空，并下载完整赛程 CSV。",
+      },
+      "zh-TW": {
+        name: "比賽對戰表與賽程產生器",
+        description:
+          "輸入 2–32 個隊名或選手姓名，依種子順序建立單敗淘汰對戰表，或安排單循環賽程。排定比賽時間與場地、自動安排輪空，並下載完整賽程 CSV。",
+      },
+    },
+    relatedGroups: ["sports-diagrams"],
   },
   "transparent-image-trimmer": {
     slug: "transparent-image-trimmer",

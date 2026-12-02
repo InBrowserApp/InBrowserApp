@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Ekstrak Data Invois OFD",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "Penukar OFD kepada PDF",
     slug: "ofd-to-pdf-converter",
   },
@@ -3301,6 +3306,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Pemapar Fail Torrent",
     slug: "torrent-file-viewer",
+  },
+  {
+    category: "misc",
+    name: "Pembuat Carta dan Jadual Kejohanan",
+    slug: "tournament-bracket-scheduler",
   },
   {
     category: "image",
