@@ -12,4 +12,5 @@ export const tool = defineTool({
     "csv",
   ],
   relatedGroups: ["photography-planning"],
+  relatedTools: ["storyboard-editor", "csv-editor"],
 })

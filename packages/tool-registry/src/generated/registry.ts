@@ -75995,6 +75995,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["photography-planning"],
+    relatedTools: ["storyboard-editor", "csv-editor"],
   },
   {
     slug: "sign-pdf",
@@ -168622,6 +168623,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["photography-planning"],
+    relatedTools: ["storyboard-editor", "csv-editor"],
   },
   "sign-pdf": {
     slug: "sign-pdf",
