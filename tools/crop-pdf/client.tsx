@@ -11,11 +11,7 @@ import type { Preview } from "./pdf"
 import { CropPreview } from "./preview"
 import { InvalidMargins, type Messages } from "./types"
 
-type Source = { file: File } & (
-  | { state: "opening" }
-  | { state: "error" }
-  | { state: "ready"; pdf: PDFDocumentProxy }
-)
+type Source = { file: File; pdf: PDFDocumentProxy }
 
 type Feedback = { kind: "done" | "error" } | { kind: "margins"; page: number }
 
@@ -27,6 +23,8 @@ export default function CropPdf({
   messages: Messages
 }) {
   const [source, setSource] = useState<Source>()
+  const [opening, setOpening] = useState(false)
+  const [openError, setOpenError] = useState(false)
   const [page, setPage] = useState(1)
   const [rendered, setRendered] = useState<{
     page: number
@@ -34,6 +32,7 @@ export default function CropPdf({
   }>()
   const [progress, setProgress] = useState<{ page: number; total: number }>()
   const [feedback, setFeedback] = useState<Feedback>()
+  const pendingReader = useRef<AbortController | null>(null)
   const reader = useRef<AbortController | null>(null)
   const exportJob = useRef<AbortController | null>(null)
   const options = useCropOptions()
@@ -42,10 +41,11 @@ export default function CropPdf({
   const preview = rendered?.page === page ? rendered.preview : undefined
   const rectangle =
     preview && cropRectangle(preview.view, options.settings, preview.content)
-  const pdf = source?.state === "ready" ? source.pdf : undefined
+  const pdf = source?.pdf
 
   useEffect(
     () => () => {
+      pendingReader.current?.abort()
       reader.current?.abort()
       exportJob.current?.abort()
     },
@@ -71,25 +71,34 @@ export default function CropPdf({
   }
 
   async function open(file: File) {
-    reader.current?.abort()
-    cancelCrop()
-    setRendered(undefined)
-    setFeedback(undefined)
-    setPage(1)
-    setSource({ file, state: "opening" })
+    pendingReader.current?.abort()
     const request = new AbortController()
-    reader.current = request
+    pendingReader.current = request
+    setOpening(true)
+    setOpenError(false)
     try {
       const { openDocument } = await import("./pdf")
       const pdf = await openDocument(file, request.signal)
-      if (!request.signal.aborted) setSource({ file, pdf, state: "ready" })
+      if (request.signal.aborted) return
+      cancelCrop()
+      reader.current?.abort()
+      reader.current = request
+      setRendered(undefined)
+      setFeedback(undefined)
+      setPage(1)
+      setSource({ file, pdf })
     } catch {
-      if (!request.signal.aborted) setSource({ file, state: "error" })
+      if (!request.signal.aborted) setOpenError(true)
+    } finally {
+      if (pendingReader.current === request) {
+        pendingReader.current = null
+        setOpening(false)
+      }
     }
   }
 
   async function download() {
-    if (!source || source.state !== "ready" || !preview || !rectangle) return
+    if (!source || !preview || !rectangle) return
     const selected = options.scope === "currentPage" ? page : undefined
     const request = new AbortController()
     exportJob.current = request
@@ -135,8 +144,7 @@ export default function CropPdf({
   const invalid = (page: number) =>
     messages.invalidMargins.replace("{page}", format(page))
   let error: string | undefined
-  if (source?.state === "error") error = messages.openError
-  else if (feedback?.kind === "error") error = messages.exportError
+  if (feedback?.kind === "error") error = messages.exportError
   else if (feedback?.kind === "margins") error = invalid(feedback.page)
   else if (preview && !rectangle) error = invalid(page)
   const notice = error && (
@@ -161,22 +169,18 @@ export default function CropPdf({
         }}
       />
       <p
-        role={source?.state === "opening" ? "status" : undefined}
+        role={opening ? "status" : undefined}
         className="text-sm text-muted-foreground"
       >
-        {source?.state === "opening" ? messages.opening : messages.localOnly}
+        {opening ? messages.opening : messages.localOnly}
       </p>
+      {openError && (
+        <Alert variant="destructive">
+          <AlertDescription>{messages.openError}</AlertDescription>
+        </Alert>
+      )}
       {pdf && (
-        <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(0,1.55fr)_minmax(17rem,1fr)]">
-          <CropPreview
-            preview={preview}
-            crop={rectangle || undefined}
-            page={page}
-            total={pdf.numPages}
-            setPage={changePage}
-            format={format}
-            messages={messages}
-          />
+        <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(17rem,1fr)_minmax(0,1.55fr)]">
           <div className="flex min-w-0 flex-col gap-3">
             <CropOptions
               options={options}
@@ -216,9 +220,17 @@ export default function CropPdf({
             )}
             {notice}
           </div>
+          <CropPreview
+            preview={preview}
+            crop={rectangle || undefined}
+            page={page}
+            total={pdf.numPages}
+            setPage={changePage}
+            format={format}
+            messages={messages}
+          />
         </div>
       )}
-      {!pdf && notice}
     </div>
   )
 }

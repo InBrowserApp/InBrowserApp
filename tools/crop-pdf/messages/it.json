@@ -6,6 +6,8 @@
   "opening": "Apertura del PDF…",
   "preview": "Anteprima del ritaglio",
   "page": "Pagina {page} di {total}",
+  "pageNumber": "Pagina",
+  "pageCount": "di {total}",
   "previous": "Pagina precedente",
   "next": "Pagina successiva",
   "previewLoading": "Preparazione dell’anteprima…",

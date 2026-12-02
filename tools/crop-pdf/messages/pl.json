@@ -6,6 +6,8 @@
   "opening": "Otwieranie PDF…",
   "preview": "Podgląd przycięcia",
   "page": "Strona {page} z {total}",
+  "pageNumber": "Strona",
+  "pageCount": "z {total}",
   "previous": "Poprzednia strona",
   "next": "Następna strona",
   "previewLoading": "Przygotowywanie podglądu strony…",

@@ -6,6 +6,8 @@
   "opening": "PDF wird geöffnet…",
   "preview": "Vorschau",
   "page": "Seite {page} von {total}",
+  "pageNumber": "Seite",
+  "pageCount": "von {total}",
   "previous": "Vorherige Seite",
   "next": "Nächste Seite",
   "previewLoading": "Seitenvorschau wird vorbereitet…",

@@ -6,6 +6,8 @@
   "opening": "Opening PDF…",
   "preview": "Crop preview",
   "page": "Page {page} of {total}",
+  "pageNumber": "Page",
+  "pageCount": "of {total}",
   "previous": "Previous page",
   "next": "Next page",
   "previewLoading": "Preparing page preview…",

@@ -6,6 +6,8 @@
   "opening": "PDF wordt geopend…",
   "preview": "Voorbeeld van uitsnede",
   "page": "Pagina {page} van {total}",
+  "pageNumber": "Pagina",
+  "pageCount": "van {total}",
   "previous": "Vorige pagina",
   "next": "Volgende pagina",
   "previewLoading": "Paginavoorbeeld wordt voorbereid…",

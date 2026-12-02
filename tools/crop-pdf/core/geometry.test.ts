@@ -12,10 +12,22 @@ function image(width: number, height: number): ImageData {
 
 test("finds colored and dark content within a bright margin", () => {
   const page = image(7, 6)
-  page.data.set([255, 250, 245, 255], 0)
   page.data.set([250, 100, 0, 255], (7 + 2) * 4)
   page.data.set([0, 0, 0, 255], (4 * 7 + 4) * 4)
   expect(visibleContent(page)).toEqual({ x: 2, y: 1, width: 3, height: 4 })
+})
+
+test("preserves pale art on white pages and tolerates a light scan background", () => {
+  const paleArt = image(10, 8)
+  paleArt.data.set([248, 251, 253, 255], (10 + 2) * 4)
+  paleArt.data.set([40, 41, 42, 255], (6 * 10 + 7) * 4)
+  expect(visibleContent(paleArt)).toEqual({ x: 2, y: 1, width: 6, height: 6 })
+
+  const scan = image(10, 8)
+  scan.data.fill(252)
+  scan.data.set([248, 249, 251, 255], 0)
+  scan.data.set([64, 70, 80, 255], (4 * 10 + 5) * 4)
+  expect(visibleContent(scan)).toEqual({ x: 5, y: 4, width: 1, height: 1 })
 })
 
 test("keeps a white page at its original size", () => {

@@ -6,6 +6,8 @@
   "opening": "Abriendo PDF…",
   "preview": "Vista previa del recorte",
   "page": "Página {page} de {total}",
+  "pageNumber": "Página",
+  "pageCount": "de {total}",
   "previous": "Página anterior",
   "next": "Página siguiente",
   "previewLoading": "Preparando vista previa…",

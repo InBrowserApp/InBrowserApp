@@ -6,6 +6,8 @@
   "opening": "פתיחת PDF…",
   "preview": "תצוגת החיתוך",
   "page": "עמוד {page} מתוך {total}",
+  "pageNumber": "עמוד",
+  "pageCount": "מתוך {total}",
   "previous": "העמוד הקודם",
   "next": "העמוד הבא",
   "previewLoading": "הכנת תצוגה מקדימה של העמוד…",

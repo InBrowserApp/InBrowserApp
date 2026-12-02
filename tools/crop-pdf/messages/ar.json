@@ -6,6 +6,8 @@
   "opening": "جارٍ فتح PDF…",
   "preview": "معاينة القص",
   "page": "الصفحة {page} من {total}",
+  "pageNumber": "الصفحة",
+  "pageCount": "من {total}",
   "previous": "الصفحة السابقة",
   "next": "الصفحة التالية",
   "previewLoading": "جارٍ تجهيز معاينة الصفحة…",

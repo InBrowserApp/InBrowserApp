@@ -6,6 +6,8 @@
   "opening": "Đang mở PDF…",
   "preview": "Xem trước vùng cắt",
   "page": "Trang {page}/{total}",
+  "pageNumber": "Trang",
+  "pageCount": "trên {total}",
   "previous": "Trang trước",
   "next": "Trang sau",
   "previewLoading": "Đang chuẩn bị bản xem trước…",

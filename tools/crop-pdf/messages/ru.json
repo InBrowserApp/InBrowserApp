@@ -6,6 +6,8 @@
   "opening": "Открываем PDF…",
   "preview": "Предпросмотр обрезки",
   "page": "Страница {page} из {total}",
+  "pageNumber": "Страница",
+  "pageCount": "из {total}",
   "previous": "Предыдущая страница",
   "next": "Следующая страница",
   "previewLoading": "Готовим предпросмотр страницы…",

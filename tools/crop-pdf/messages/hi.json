@@ -6,6 +6,8 @@
   "opening": "PDF खुल रही है…",
   "preview": "क्रॉप का प्रीव्यू",
   "page": "पेज {page} / {total}",
+  "pageNumber": "पेज",
+  "pageCount": "कुल {total}",
   "previous": "पिछला पेज",
   "next": "अगला पेज",
   "previewLoading": "पेज का प्रीव्यू तैयार हो रहा है…",

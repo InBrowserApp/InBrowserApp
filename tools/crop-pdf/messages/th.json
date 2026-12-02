@@ -6,6 +6,8 @@
   "opening": "กำลังเปิด PDF…",
   "preview": "ตัวอย่างการครอบตัด",
   "page": "หน้า {page} จาก {total}",
+  "pageNumber": "หน้า",
+  "pageCount": "จาก {total}",
   "previous": "หน้าก่อนหน้า",
   "next": "หน้าถัดไป",
   "previewLoading": "กำลังเตรียมตัวอย่างหน้า…",

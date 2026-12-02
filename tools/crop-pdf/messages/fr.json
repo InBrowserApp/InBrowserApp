@@ -6,6 +6,8 @@
   "opening": "Ouverture du PDF…",
   "preview": "Aperçu du recadrage",
   "page": "Page {page} sur {total}",
+  "pageNumber": "Page",
+  "pageCount": "sur {total}",
   "previous": "Page précédente",
   "next": "Page suivante",
   "previewLoading": "Préparation de l’aperçu…",

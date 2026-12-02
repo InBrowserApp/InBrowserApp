@@ -6,6 +6,8 @@
   "opening": "PDF를 여는 중…",
   "preview": "자르기 미리보기",
   "page": "{page} / {total}페이지",
+  "pageNumber": "페이지",
+  "pageCount": "/ {total}",
   "previous": "이전 페이지",
   "next": "다음 페이지",
   "previewLoading": "페이지 미리보기를 준비하는 중…",

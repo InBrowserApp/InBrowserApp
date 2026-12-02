@@ -6,6 +6,8 @@
   "opening": "PDFを開いています…",
   "preview": "トリミングのプレビュー",
   "page": "{page}ページ目／全{total}ページ",
+  "pageNumber": "ページ",
+  "pageCount": "/ {total}",
   "previous": "前のページ",
   "next": "次のページ",
   "previewLoading": "ページのプレビューを準備しています…",

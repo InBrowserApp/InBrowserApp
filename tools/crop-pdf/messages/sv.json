@@ -6,6 +6,8 @@
   "opening": "Öppnar PDF…",
   "preview": "Förhandsvisning",
   "page": "Sida {page} av {total}",
+  "pageNumber": "Sida",
+  "pageCount": "av {total}",
   "previous": "Föregående sida",
   "next": "Nästa sida",
   "previewLoading": "Förbereder sidans förhandsvisning…",

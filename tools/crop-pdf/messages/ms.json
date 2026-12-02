@@ -6,6 +6,8 @@
   "opening": "Membuka PDF…",
   "preview": "Pratonton pangkasan",
   "page": "Halaman {page} daripada {total}",
+  "pageNumber": "Halaman",
+  "pageCount": "daripada {total}",
   "previous": "Halaman sebelumnya",
   "next": "Halaman seterusnya",
   "previewLoading": "Menyediakan pratonton halaman…",
