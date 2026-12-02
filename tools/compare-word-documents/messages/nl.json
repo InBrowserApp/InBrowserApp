@@ -1,0 +1,17 @@
+{
+  "original": "Oorspronkelijk document",
+  "revised": "Herzien document",
+  "chooseFile": "DOCX-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of sleep het bestand hierheen",
+  "compare": "Documenten vergelijken",
+  "working": "Documenten worden vergeleken…",
+  "result": "Tekstverschillen",
+  "added": "Toegevoegd",
+  "removed": "Verwijderd",
+  "same": "De hoofdtekst van beide documenten is gelijk.",
+  "invalid": "{file} kon niet worden gelezen. Kies een onversleuteld .docx-bestand.",
+  "noText": "Geen hoofdtekst gevonden in {file}. Kies een DOCX-bestand met leesbare tekst.",
+  "tooDifferent": "De teksten verschillen te veel om in één keer te vergelijken. Vergelijk een korter gedeelte.",
+  "failed": "De documenten konden niet worden vergeleken. Probeer het opnieuw."
+}

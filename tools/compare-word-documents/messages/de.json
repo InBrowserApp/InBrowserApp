@@ -1,0 +1,17 @@
+{
+  "original": "Originaldokument",
+  "revised": "Überarbeitetes Dokument",
+  "chooseFile": "DOCX-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder ziehe sie hierher",
+  "compare": "Dokumente vergleichen",
+  "working": "Dokumente werden verglichen …",
+  "result": "Textunterschiede",
+  "added": "Hinzugefügt",
+  "removed": "Entfernt",
+  "same": "Der Text im Hauptteil beider Dokumente ist gleich.",
+  "invalid": "{file} konnte nicht gelesen werden. Wähle eine unverschlüsselte .docx-Datei.",
+  "noText": "In {file} wurde kein Text im Hauptteil gefunden. Wähle eine DOCX-Datei mit lesbarem Text.",
+  "tooDifferent": "Die Texte unterscheiden sich zu stark, um sie auf einmal zu vergleichen. Vergleiche stattdessen einen kürzeren Abschnitt.",
+  "failed": "Die Dokumente konnten nicht verglichen werden. Versuche es erneut."
+}

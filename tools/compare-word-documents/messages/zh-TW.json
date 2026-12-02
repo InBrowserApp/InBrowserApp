@@ -1,0 +1,17 @@
+{
+  "original": "原始文件",
+  "revised": "修訂後的文件",
+  "chooseFile": "選擇 DOCX 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖曳至此",
+  "compare": "比較文件",
+  "working": "正在比較文件…",
+  "result": "文字差異",
+  "added": "已新增",
+  "removed": "已刪除",
+  "same": "兩份文件的本文相同。",
+  "invalid": "無法讀取 {file}。請選擇未加密的 .docx 檔案。",
+  "noText": "在 {file} 中找不到本文。請選擇包含可讀取文字的 DOCX 檔案。",
+  "tooDifferent": "這兩個檔案的文字差異過多，無法一次比較。請試著比較較短的段落。",
+  "failed": "無法比較文件。請再試一次。"
+}

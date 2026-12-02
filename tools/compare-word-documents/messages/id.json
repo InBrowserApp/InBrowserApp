@@ -1,0 +1,17 @@
+{
+  "original": "Dokumen asli",
+  "revised": "Dokumen revisi",
+  "chooseFile": "Pilih berkas DOCX",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Atau seret berkas ke sini",
+  "compare": "Bandingkan dokumen",
+  "working": "Sedang membandingkan dokumen…",
+  "result": "Perbedaan teks",
+  "added": "Ditambahkan",
+  "removed": "Dihapus",
+  "same": "Teks utama kedua dokumen sama.",
+  "invalid": "Tidak dapat membaca {file}. Pilih berkas .docx yang tidak dienkripsi.",
+  "noText": "Tidak ada teks di bagian isi {file}. Pilih DOCX dengan teks yang dapat dibaca.",
+  "tooDifferent": "Perbedaan teks kedua berkas terlalu banyak untuk dibandingkan sekaligus. Coba bandingkan bagian yang lebih pendek.",
+  "failed": "Dokumen tidak dapat dibandingkan. Coba lagi."
+}

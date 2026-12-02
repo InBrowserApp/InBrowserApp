@@ -588,6 +588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "document",
+    name: "مقارنة مستندات Word",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "حاسبة الفائدة المركبة",
     slug: "compound-interest-calculator",
