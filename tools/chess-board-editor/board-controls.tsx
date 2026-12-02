@@ -8,8 +8,8 @@ import {
   ChevronsRight,
 } from "@workspace/ui/icons"
 import { ChessPiece } from "./board"
-import type { Messages } from "./client"
 import type { PieceCode } from "./core/position"
+import type { Messages } from "./messages"
 
 type Props = {
   messages: Messages

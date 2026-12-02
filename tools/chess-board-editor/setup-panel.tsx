@@ -8,7 +8,7 @@ import { Eraser, MousePointer2, Play, RotateCcw } from "@workspace/ui/icons"
 import { ChessPiece } from "./board"
 import { CASTLING, hasCastlingPieces, writeFen } from "./core/position"
 import type { Castling, PieceCode, Position } from "./core/position"
-import type { Messages } from "./client"
+import type { Messages } from "./messages"
 
 const PALETTE = [
   "K",

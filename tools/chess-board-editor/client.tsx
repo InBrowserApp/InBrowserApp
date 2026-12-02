@@ -17,10 +17,9 @@ import {
 } from "./core/position"
 import type { Castling, Position } from "./core/position"
 import { GamePanel } from "./game-panel"
+import type { Messages } from "./messages"
 import { SetupPanel } from "./setup-panel"
 import type { SetupTool } from "./setup-panel"
-
-export type Messages = typeof import("./messages/en.json")
 
 export default function ChessBoardEditor({ messages }: { messages: Messages }) {
   const [mode, setMode] = useState<"game" | "setup">("game")

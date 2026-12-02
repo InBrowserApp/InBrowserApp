@@ -6,7 +6,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Download, RotateCcw, Upload } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import type { Game } from "./core/game"
-import type { Messages } from "./client"
+import type { Messages } from "./messages"
 
 type Props = {
   messages: Messages

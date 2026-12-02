@@ -12,7 +12,7 @@ import {
 } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 import type { PieceCode, Position } from "./core/position"
-import type { Messages } from "./client"
+import type { Messages } from "./messages"
 
 const FILES = "abcdefgh"
 const REVERSED_SQUARES = [...SQUARES].reverse()
