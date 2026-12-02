@@ -1,4 +1,4 @@
 {
   "name": "Censurar PDF",
-  "description": "Censura un PDF en línea. Traza recuadros negros sobre nombres, direcciones, importes de contratos o firmas y descarga una copia con esos datos eliminados de forma permanente. Todo se procesa en tu navegador."
+  "description": "Censura texto en PDF desde tu navegador. Busca palabras o frases en todas las páginas o dibuja recuadros sobre otros datos. Descarga una copia con el contenido marcado eliminado de forma permanente."
 }

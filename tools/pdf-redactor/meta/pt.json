@@ -1,4 +1,4 @@
 {
   "name": "Censurar PDF",
-  "description": "Censure PDFs online. Desenhe retângulos pretos sobre nomes, endereços, valores de contratos ou assinaturas e baixe um PDF com o conteúdo selecionado removido de forma permanente. Todo o processamento ocorre no navegador."
+  "description": "Censure texto em PDF no navegador. Encontre palavras ou frases em todas as páginas ou desenhe retângulos sobre outros detalhes. Baixe um PDF com o conteúdo marcado removido de forma permanente."
 }

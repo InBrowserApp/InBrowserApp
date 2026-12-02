@@ -1,15 +1,15 @@
 ## Como censurar um PDF online
 
 1. Escolha um PDF ou arraste o arquivo para a ferramenta. O PDF é aberto localmente no navegador.
-2. Desenhe um retângulo sobre cada nome, endereço, valor de contrato, assinatura ou outro detalhe que deseja remover. Amplie para ver os detalhes e use **Deslocar** para se mover pela página ampliada.
-3. Use os controles de navegação para conferir o restante do documento. Use **Desfazer** para remover o retângulo mais recente da página atual.
-4. Selecione **Baixar PDF censurado** para salvar uma cópia separada. Abra a cópia e verifique se cada retângulo cobre toda a informação confidencial.
+2. Em **Buscar palavras-chave**, digite uma palavra ou frase por linha. Selecione **Buscar ocorrências** para marcar os resultados em todo o PDF. Ative **Diferenciar maiúsculas de minúsculas** se quiser tratar `ID` e `id` como termos diferentes, por exemplo.
+3. Abra a página de um resultado para conferir a posição. Desmarque a caixa se quiser manter aquela ocorrência. Desenhe retângulos sobre assinaturas, imagens ou outros dados que deseja remover. Amplie a página para conferir os detalhes, use **Deslocar** para navegar e **Desfazer** para remover o último retângulo desenhado na página atual.
+4. Selecione **Baixar PDF censurado** para salvar uma cópia separada. Abra a cópia e confira os dados cobertos antes de compartilhá-la.
 
 ## Como funciona a censura permanente de um PDF
 
 A ferramenta pinta os retângulos diretamente nas imagens renderizadas das páginas e cria um PDF a partir dessas imagens. Os pixels de cada área marcada são substituídos por preto sólido. Os objetos de texto e de imagem do original, as camadas de texto ocultas, os anexos e os metadados ficam fora da exportação. Pesquisar ou selecionar texto, extrair objetos do PDF ou remover uma sobreposição não permite recuperar o conteúdo coberto.
 
-Use a ferramenta de retângulo para censurar texto digitado, documentos digitalizados com uma camada de OCR, assinaturas e figuras. Se uma informação confidencial aparecer mais de uma vez, marque cada ocorrência visível.
+A busca de palavras-chave usa a camada de texto do PDF, incluindo o texto reconhecido por OCR quando o arquivo o contém. Por exemplo, digite um endereço de e-mail que aparece várias vezes e o nome de um cliente em linhas separadas, confira as ocorrências marcadas e use a ferramenta de retângulo para censurar uma assinatura. Se a digitalização tiver apenas imagens, desenhe retângulos ao redor do texto visível.
 
 ## O que o PDF exportado contém
 

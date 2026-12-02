@@ -23,6 +23,6 @@ const Intro = resolveLocale<AstroComponentFactory>(
 ---
 
 <ToolPageShell title={meta.name} description={meta.description}>
-  <PdfRedactor client:load messages={messages} />
+  <PdfRedactor client:load messages={messages} lang={lang} />
   <ToolArticle><Intro /></ToolArticle>
 </ToolPageShell>

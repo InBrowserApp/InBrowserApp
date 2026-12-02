@@ -5,7 +5,7 @@ import { cn } from "@workspace/ui/lib/utils"
 
 import { rectangle, relativePoint } from "./geometry"
 import { renderPage } from "./render-page"
-import type { KeyboardEvent, PointerEvent } from "react"
+import type { KeyboardEvent, PointerEvent, RefObject } from "react"
 import type { PDFDocumentProxy, PDFPageProxy, RenderTask } from "pdfjs-dist"
 import type { Messages, Point, Region } from "./types"
 
@@ -13,6 +13,7 @@ type Props = {
   document: PDFDocumentProxy
   page: number
   regions: readonly Region[]
+  focused?: { region: Region }
   zoom: number
   pan: boolean
   busy: boolean
@@ -36,6 +37,7 @@ export function Preview({
   document,
   page,
   regions,
+  focused,
   zoom,
   pan,
   busy,
@@ -44,6 +46,7 @@ export function Preview({
 }: Props) {
   const hintId = useId()
   const cursorElement = useRef<HTMLDivElement>(null)
+  const focusMark = useRef<HTMLDivElement>(null)
   const [cursor, setCursor] = useState<Point | null>(null)
   const [anchor, setAnchor] = useState<Point | null>(null)
   const scroll = useRef<HTMLDivElement>(null)
@@ -90,6 +93,15 @@ export function Preview({
       inline: "nearest",
     })
   }, [cursor])
+
+  useEffect(() => {
+    if (focused && preview && preview !== "error") {
+      focusMark.current?.scrollIntoView?.({
+        block: "nearest",
+        inline: "nearest",
+      })
+    }
+  }, [focused, preview])
 
   function clearKeyboard() {
     setCursor(null)
@@ -186,6 +198,7 @@ export function Preview({
   }
 
   const selection = draft ?? (anchor && cursor && rectangle(anchor, cursor))
+  const target = focused?.region
   const ready = preview && preview !== "error"
   const ratio = ready ? preview.width / preview.height : 1
 
@@ -253,8 +266,15 @@ export function Preview({
           aria-hidden="true"
         >
           {regions.map((region, index) => (
-            <Mark key={index} region={region} />
+            <Mark
+              key={index}
+              region={region}
+              focusRef={region === target ? focusMark : undefined}
+            />
           ))}
+          {target && !regions.includes(target) && (
+            <Mark region={target} focusRef={focusMark} revealOnly />
+          )}
           {selection && <Mark region={selection} draft />}
           {cursor && (
             <div
@@ -269,12 +289,24 @@ export function Preview({
   )
 }
 
-function Mark({ region, draft }: { region: Region; draft?: boolean }) {
+function Mark({
+  region,
+  draft,
+  focusRef,
+  revealOnly,
+}: {
+  region: Region
+  draft?: boolean
+  focusRef?: RefObject<HTMLDivElement | null>
+  revealOnly?: boolean
+}) {
   return (
     <div
+      ref={focusRef}
       className={cn(
-        "absolute bg-black",
-        draft && "bg-black/75 ring-1 ring-primary"
+        "absolute",
+        !revealOnly && (draft ? "bg-black/75 ring-1 ring-primary" : "bg-black"),
+        focusRef && !revealOnly && "z-10 ring-2 ring-sky-500 ring-offset-1"
       )}
       style={{
         left: `${region.left * 100}%`,

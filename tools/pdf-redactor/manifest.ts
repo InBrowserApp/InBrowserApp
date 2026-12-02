@@ -7,6 +7,8 @@ export const tool = defineTool({
     "pdf",
     "redact",
     "black out",
+    "redact text",
+    "find keywords",
     "privacy",
     "sensitive information",
     "offline",

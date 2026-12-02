@@ -285,6 +285,7 @@ catalog:
   "@terraformer/wkt": ^2.2.2
   "@testing-library/react": ^16.3.3
   "@types/crypto-js": ^4.2.2
+  "@types/emscripten": 1.41.6
   "@types/jmespath": ^0.15.2
   "@types/mime-db": ^1.43.6
   "@types/murmurhash3js-revisited": ^3.0.3
@@ -392,6 +393,7 @@ catalog:
   papaparse: ^5.7.1
   parse5: ^8.1.1
   pdf-lib: ^1.17.1
+  "@embedpdf/pdfium": 2.15.1
   pdfkit: 0.21.0
   "@types/pdfkit": 0.17.7
   svg-to-pdfkit: 0.1.8

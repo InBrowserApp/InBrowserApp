@@ -9,3 +9,5 @@ export type Region = Readonly<{
   bottom: number
 }>
 export type Redactions = Readonly<Partial<Record<number, readonly Region[]>>>
+export type KeywordMatch = { page: number; text: string; regions: Region[] }
+export type SearchMark = KeywordMatch & { included: boolean }
