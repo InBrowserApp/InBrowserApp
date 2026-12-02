@@ -160,8 +160,10 @@ export default function VideoMerger({
               </div>
             )}
             {error && (
-              <Alert variant="destructive">
-                <AlertDescription>{error}</AlertDescription>
+              <Alert variant="destructive" className="text-start">
+                <AlertDescription className="wrap-anywhere">
+                  {error}
+                </AlertDescription>
               </Alert>
             )}
           </ToolPanelCardContent>

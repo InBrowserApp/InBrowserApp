@@ -158,7 +158,7 @@ function fitFilter(video: Stream & { width: number; height: number }) {
   const wider = `gte(dar,${width}/${height})`
   const w = `if(${wider},${width},max(2,trunc(${height}*dar/2)*2))`
   const h = `if(${wider},max(2,trunc(${width}/dar/2)*2),${height})`
-  return `scale=w='${w}':h='${h}',setsar=1,pad=${width}:${height}:(ow-iw)/2:(oh-ih)/2,fps=30`
+  return `scale=w='${w}':h='${h}',setsar=1,pad=${width}:${height}:(ow-iw)/2:(oh-ih)/2,fps=30:eof_action=pass`
 }
 
 async function normalizeClip(
@@ -185,6 +185,9 @@ async function normalizeClip(
     filter,
     "-c:v",
     "libx264",
+    // Clips must share the same decode delay, even when a clip has one frame.
+    "-bf",
+    "0",
     "-preset",
     "veryfast",
     "-crf",

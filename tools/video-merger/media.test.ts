@@ -48,11 +48,13 @@ it("fits clips to the first frame, fills silent clips, and encodes joined audio 
   expect(first).toEqual(
     expect.arrayContaining(["0:a:0", "pcm_s16le", "-shortest"])
   )
+  expect(first[first.indexOf("-bf") + 1]).toBe("0")
   expect(second).toEqual(
     expect.arrayContaining(["anullsrc=r=48000:cl=stereo", "1:a:0", "pcm_s16le"])
   )
   const filter = first[first.indexOf("-vf") + 1]
   expect(filter).toContain("pad=640:360")
+  expect(filter).toContain("fps=30:eof_action=pass")
   expect(second).toContain(filter)
   expect(fake.ffmpeg.writeFile).toHaveBeenCalledWith(
     "clips.txt",
