@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Tắt tiếng hoặc thay âm thanh video",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "Trình trích xuất âm thanh từ video",
     slug: "video-audio-extractor",
   },

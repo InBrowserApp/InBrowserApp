@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Video Sesini Kaldırma veya Değiştirme",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "Videodan Ses Çıkarma",
     slug: "video-audio-extractor",
   },

@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "वीडियो का ऑडियो हटाएँ या बदलें",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "वीडियो ऑडियो एक्सट्रैक्टर",
     slug: "video-audio-extractor",
   },

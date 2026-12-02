@@ -88659,6 +88659,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["vcard-generator", "vcard-csv-converter"],
   },
   {
+    slug: "video-audio-editor",
+    category: "video",
+    icon: "volume-x",
+    tags: [
+      "video",
+      "audio",
+      "mute",
+      "remove",
+      "replace",
+      "sound",
+      "soundtrack",
+      "mp4",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة صوت الفيديو أو استبداله",
+        description:
+          "اجعل فيديو MP4 أو MOV أو WebM أو MKV صامتًا بإزالة صوته، أو استبدله بملف صوتي من جهازك. عاين ملف MP4 الناتج ونزّله مباشرةً من متصفحك.",
+      },
+      de: {
+        name: "Videoton entfernen oder ersetzen",
+        description:
+          "Entferne den Ton aus MP4-, MOV-, WebM- oder MKV-Videos oder ersetze ihn durch eine eigene Audiodatei. Spiele die Vorschau ab und lade die MP4-Datei direkt im Browser herunter.",
+      },
+      en: {
+        name: "Remove or Replace Video Audio",
+        description:
+          "Mute an MP4, MOV, WebM, or MKV by removing its sound, or replace it with your own audio file. Preview and download an MP4 directly in your browser.",
+      },
+      es: {
+        name: "Eliminar o reemplazar el audio de un video",
+        description:
+          "Elimina las pistas de audio de un video MP4, MOV, WebM o MKV para silenciarlo, o sustitúyelas por tu propio archivo de audio. Previsualiza y descarga el MP4 en tu navegador.",
+      },
+      fr: {
+        name: "Supprimer ou remplacer le son d’une vidéo",
+        description:
+          "Supprimez le son d’une vidéo MP4, MOV, WebM ou MKV ou remplacez-le par votre propre fichier audio. Regardez l’aperçu et téléchargez le MP4 dans votre navigateur.",
+      },
+      he: {
+        name: "הסרה או החלפה של שמע בווידאו",
+        description:
+          "הסירו את רצועות השמע מסרטון MP4, MOV, WebM או MKV, או החליפו אותן בקובץ שמע משלכם. צפו בתוצאה והורידו MP4 ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "वीडियो का ऑडियो हटाएँ या बदलें",
+        description:
+          "MP4, MOV, WebM या MKV से ऑडियो हटाकर वीडियो को बिना आवाज़ का बनाएँ, या उसकी जगह अपनी ऑडियो फ़ाइल लगाएँ। सीधे ब्राउज़र में पूर्वावलोकन देखें और MP4 डाउनलोड करें।",
+      },
+      id: {
+        name: "Hapus atau Ganti Audio pada Video",
+        description:
+          "Hilangkan trek audio dari video MP4, MOV, WebM, atau MKV, atau ganti suaranya dengan file audio Anda sendiri. Lihat pratinjau dan unduh MP4 langsung dari browser.",
+      },
+      it: {
+        name: "Rimuovi o sostituisci l’audio di un video",
+        description:
+          "Rimuovi l’audio da un video MP4, MOV, WebM o MKV oppure sostituiscilo con un tuo file audio. Guarda l’anteprima e scarica il file MP4 direttamente dal browser.",
+      },
+      ja: {
+        name: "動画の音声を削除・差し替え",
+        description:
+          "MP4、MOV、WebM、MKVから音声を削除して無音にしたり、手持ちの音声ファイルに差し替えたりできます。ブラウザーでプレビューしてMP4をダウンロードできます。",
+      },
+      ko: {
+        name: "동영상 오디오 제거 및 교체",
+        description:
+          "MP4, MOV, WebM, MKV의 오디오 트랙을 제거해 무음 동영상을 만들거나, 원하는 오디오 파일로 교체하세요. 브라우저에서 미리 보고 MP4로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Buang atau Gantikan Audio dalam Video",
+        description:
+          "Buang trek audio daripada video MP4, MOV, WebM atau MKV, atau gantikan bunyinya dengan fail audio anda sendiri. Pratonton dan muat turun MP4 terus dalam pelayar.",
+      },
+      nl: {
+        name: "Videogeluid verwijderen of vervangen",
+        description:
+          "Verwijder het geluid van een MP4-, MOV-, WebM- of MKV-video of vervang het door een eigen audiobestand. Bekijk het resultaat en download de MP4 in je browser.",
+      },
+      no: {
+        name: "Fjern eller bytt ut lyd i video",
+        description:
+          "Fjern lyden fra en MP4-, MOV-, WebM- eller MKV-video eller erstatt den med en egen lydfil. Forhåndsvis resultatet og last ned en MP4-fil direkte i nettleseren.",
+      },
+      pl: {
+        name: "Usuń lub zastąp dźwięk w filmie",
+        description:
+          "Wycisz film MP4, MOV, WebM lub MKV, usuwając ścieżki dźwiękowe, albo zastąp je własnym plikiem audio. Obejrzyj podgląd i pobierz MP4 w przeglądarce.",
+      },
+      pt: {
+        name: "Remover ou substituir o áudio de um vídeo",
+        description:
+          "Remova o som de um vídeo MP4, MOV, WebM ou MKV ou substitua o áudio por um arquivo seu. Assista à prévia e baixe o MP4 diretamente no navegador.",
+      },
+      ru: {
+        name: "Удаление и замена звука в видео",
+        description:
+          "Уберите звук из видео MP4, MOV, WebM или MKV либо замените его своим аудиофайлом. Просмотрите результат и скачайте MP4 прямо в браузере.",
+      },
+      sv: {
+        name: "Ta bort eller byt ljud i en video",
+        description:
+          "Ta bort ljudet från en MP4-, MOV-, WebM- eller MKV-video eller byt ut det mot en egen ljudfil. Förhandsvisa resultatet och ladda ned en MP4 direkt i webbläsaren.",
+      },
+      th: {
+        name: "ลบหรือเปลี่ยนเสียงวิดีโอ",
+        description:
+          "ลบแทร็กเสียงจากวิดีโอ MP4, MOV, WebM หรือ MKV หรือใช้ไฟล์เสียงของคุณแทน ดูตัวอย่างและดาวน์โหลด MP4 ได้จากเบราว์เซอร์โดยตรง",
+      },
+      tr: {
+        name: "Video Sesini Kaldırma veya Değiştirme",
+        description:
+          "MP4, MOV, WebM veya MKV biçimindeki videonun sesini kaldırın ya da kendi ses dosyanızla değiştirin. Sonucu doğrudan tarayıcınızda önizleyin ve MP4 olarak indirin.",
+      },
+      vi: {
+        name: "Tắt tiếng hoặc thay âm thanh video",
+        description:
+          "Tắt tiếng video MP4, MOV, WebM hoặc MKV bằng cách xóa âm thanh, hoặc dùng tệp âm thanh khác để thay thế. Xem trước rồi tải MP4 ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "移除或替换视频音频",
+        description:
+          "移除 MP4、MOV、WebM 或 MKV 的音轨，让视频静音，也可以用自己的音频文件替换原声。直接在浏览器中预览并下载 MP4。",
+      },
+      "zh-TW": {
+        name: "移除或替換影片音訊",
+        description:
+          "移除 MP4、MOV、WebM 或 MKV 的音軌，讓影片靜音，也可以用自己的音訊檔替換原聲。直接在瀏覽器中預覽並下載 MP4。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: [
+      "video-audio-extractor",
+      "mp4-to-mp3-converter",
+      "video-trimmer",
+    ],
+  },
+  {
     slug: "video-audio-extractor",
     category: "video",
     secondaryCategories: ["audio"],
@@ -181805,6 +181943,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["vcard-contacts"],
     relatedTools: ["vcard-generator", "vcard-csv-converter"],
+  },
+  "video-audio-editor": {
+    slug: "video-audio-editor",
+    category: "video",
+    icon: "volume-x",
+    tags: [
+      "video",
+      "audio",
+      "mute",
+      "remove",
+      "replace",
+      "sound",
+      "soundtrack",
+      "mp4",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة صوت الفيديو أو استبداله",
+        description:
+          "اجعل فيديو MP4 أو MOV أو WebM أو MKV صامتًا بإزالة صوته، أو استبدله بملف صوتي من جهازك. عاين ملف MP4 الناتج ونزّله مباشرةً من متصفحك.",
+      },
+      de: {
+        name: "Videoton entfernen oder ersetzen",
+        description:
+          "Entferne den Ton aus MP4-, MOV-, WebM- oder MKV-Videos oder ersetze ihn durch eine eigene Audiodatei. Spiele die Vorschau ab und lade die MP4-Datei direkt im Browser herunter.",
+      },
+      en: {
+        name: "Remove or Replace Video Audio",
+        description:
+          "Mute an MP4, MOV, WebM, or MKV by removing its sound, or replace it with your own audio file. Preview and download an MP4 directly in your browser.",
+      },
+      es: {
+        name: "Eliminar o reemplazar el audio de un video",
+        description:
+          "Elimina las pistas de audio de un video MP4, MOV, WebM o MKV para silenciarlo, o sustitúyelas por tu propio archivo de audio. Previsualiza y descarga el MP4 en tu navegador.",
+      },
+      fr: {
+        name: "Supprimer ou remplacer le son d’une vidéo",
+        description:
+          "Supprimez le son d’une vidéo MP4, MOV, WebM ou MKV ou remplacez-le par votre propre fichier audio. Regardez l’aperçu et téléchargez le MP4 dans votre navigateur.",
+      },
+      he: {
+        name: "הסרה או החלפה של שמע בווידאו",
+        description:
+          "הסירו את רצועות השמע מסרטון MP4, MOV, WebM או MKV, או החליפו אותן בקובץ שמע משלכם. צפו בתוצאה והורידו MP4 ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "वीडियो का ऑडियो हटाएँ या बदलें",
+        description:
+          "MP4, MOV, WebM या MKV से ऑडियो हटाकर वीडियो को बिना आवाज़ का बनाएँ, या उसकी जगह अपनी ऑडियो फ़ाइल लगाएँ। सीधे ब्राउज़र में पूर्वावलोकन देखें और MP4 डाउनलोड करें।",
+      },
+      id: {
+        name: "Hapus atau Ganti Audio pada Video",
+        description:
+          "Hilangkan trek audio dari video MP4, MOV, WebM, atau MKV, atau ganti suaranya dengan file audio Anda sendiri. Lihat pratinjau dan unduh MP4 langsung dari browser.",
+      },
+      it: {
+        name: "Rimuovi o sostituisci l’audio di un video",
+        description:
+          "Rimuovi l’audio da un video MP4, MOV, WebM o MKV oppure sostituiscilo con un tuo file audio. Guarda l’anteprima e scarica il file MP4 direttamente dal browser.",
+      },
+      ja: {
+        name: "動画の音声を削除・差し替え",
+        description:
+          "MP4、MOV、WebM、MKVから音声を削除して無音にしたり、手持ちの音声ファイルに差し替えたりできます。ブラウザーでプレビューしてMP4をダウンロードできます。",
+      },
+      ko: {
+        name: "동영상 오디오 제거 및 교체",
+        description:
+          "MP4, MOV, WebM, MKV의 오디오 트랙을 제거해 무음 동영상을 만들거나, 원하는 오디오 파일로 교체하세요. 브라우저에서 미리 보고 MP4로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Buang atau Gantikan Audio dalam Video",
+        description:
+          "Buang trek audio daripada video MP4, MOV, WebM atau MKV, atau gantikan bunyinya dengan fail audio anda sendiri. Pratonton dan muat turun MP4 terus dalam pelayar.",
+      },
+      nl: {
+        name: "Videogeluid verwijderen of vervangen",
+        description:
+          "Verwijder het geluid van een MP4-, MOV-, WebM- of MKV-video of vervang het door een eigen audiobestand. Bekijk het resultaat en download de MP4 in je browser.",
+      },
+      no: {
+        name: "Fjern eller bytt ut lyd i video",
+        description:
+          "Fjern lyden fra en MP4-, MOV-, WebM- eller MKV-video eller erstatt den med en egen lydfil. Forhåndsvis resultatet og last ned en MP4-fil direkte i nettleseren.",
+      },
+      pl: {
+        name: "Usuń lub zastąp dźwięk w filmie",
+        description:
+          "Wycisz film MP4, MOV, WebM lub MKV, usuwając ścieżki dźwiękowe, albo zastąp je własnym plikiem audio. Obejrzyj podgląd i pobierz MP4 w przeglądarce.",
+      },
+      pt: {
+        name: "Remover ou substituir o áudio de um vídeo",
+        description:
+          "Remova o som de um vídeo MP4, MOV, WebM ou MKV ou substitua o áudio por um arquivo seu. Assista à prévia e baixe o MP4 diretamente no navegador.",
+      },
+      ru: {
+        name: "Удаление и замена звука в видео",
+        description:
+          "Уберите звук из видео MP4, MOV, WebM или MKV либо замените его своим аудиофайлом. Просмотрите результат и скачайте MP4 прямо в браузере.",
+      },
+      sv: {
+        name: "Ta bort eller byt ljud i en video",
+        description:
+          "Ta bort ljudet från en MP4-, MOV-, WebM- eller MKV-video eller byt ut det mot en egen ljudfil. Förhandsvisa resultatet och ladda ned en MP4 direkt i webbläsaren.",
+      },
+      th: {
+        name: "ลบหรือเปลี่ยนเสียงวิดีโอ",
+        description:
+          "ลบแทร็กเสียงจากวิดีโอ MP4, MOV, WebM หรือ MKV หรือใช้ไฟล์เสียงของคุณแทน ดูตัวอย่างและดาวน์โหลด MP4 ได้จากเบราว์เซอร์โดยตรง",
+      },
+      tr: {
+        name: "Video Sesini Kaldırma veya Değiştirme",
+        description:
+          "MP4, MOV, WebM veya MKV biçimindeki videonun sesini kaldırın ya da kendi ses dosyanızla değiştirin. Sonucu doğrudan tarayıcınızda önizleyin ve MP4 olarak indirin.",
+      },
+      vi: {
+        name: "Tắt tiếng hoặc thay âm thanh video",
+        description:
+          "Tắt tiếng video MP4, MOV, WebM hoặc MKV bằng cách xóa âm thanh, hoặc dùng tệp âm thanh khác để thay thế. Xem trước rồi tải MP4 ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "移除或替换视频音频",
+        description:
+          "移除 MP4、MOV、WebM 或 MKV 的音轨，让视频静音，也可以用自己的音频文件替换原声。直接在浏览器中预览并下载 MP4。",
+      },
+      "zh-TW": {
+        name: "移除或替換影片音訊",
+        description:
+          "移除 MP4、MOV、WebM 或 MKV 的音軌，讓影片靜音，也可以用自己的音訊檔替換原聲。直接在瀏覽器中預覽並下載 MP4。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: [
+      "video-audio-extractor",
+      "mp4-to-mp3-converter",
+      "video-trimmer",
+    ],
   },
   "video-audio-extractor": {
     slug: "video-audio-extractor",

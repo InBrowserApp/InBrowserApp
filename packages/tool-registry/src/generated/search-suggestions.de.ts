@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Videoton entfernen oder ersetzen",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "Audio aus Video extrahieren",
     slug: "video-audio-extractor",
   },

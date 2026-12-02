@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "הסרה או החלפה של שמע בווידאו",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "חילוץ שמע מווידאו",
     slug: "video-audio-extractor",
   },

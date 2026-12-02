@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "動画の音声を削除・差し替え",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "動画から音声を抽出",
     slug: "video-audio-extractor",
   },

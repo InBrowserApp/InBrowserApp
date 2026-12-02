@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "동영상 오디오 제거 및 교체",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "동영상 오디오 추출기",
     slug: "video-audio-extractor",
   },

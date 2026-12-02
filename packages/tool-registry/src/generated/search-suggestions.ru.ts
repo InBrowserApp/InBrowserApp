@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Удаление и замена звука в видео",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "Извлечение звука из видео",
     slug: "video-audio-extractor",
   },

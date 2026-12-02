@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Buang atau Gantikan Audio dalam Video",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "Pengekstrak Audio daripada Video",
     slug: "video-audio-extractor",
   },
