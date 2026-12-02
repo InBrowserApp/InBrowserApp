@@ -1,0 +1,4 @@
+{
+  "name": "Animador de algoritmos do cubo mágico",
+  "description": "Cole um algoritmo do cubo de Rubik 3×3 e acompanhe cada giro em uma prévia 3D interativa. Reproduza a sequência, pause, avance passo a passo ou defina uma posição inicial."
+}

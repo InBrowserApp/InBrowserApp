@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
+    category: "misc",
+    name: "Zauberwürfel-Algorithmen animieren",
+    slug: "rubiks-cube-algorithm-animator",
+  },
+  {
     category: "developer",
     name: "S3-Dateimanager",
     slug: "s3-file-manager",

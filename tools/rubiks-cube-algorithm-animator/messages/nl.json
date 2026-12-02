@@ -1,0 +1,22 @@
+{
+  "algorithm": "Algoritme",
+  "setup": "Voorbereidende zetten (optioneel)",
+  "setupHint": "Deze zetten worden vóór het afspelen toegepast op een opgeloste kubus.",
+  "apply": "Zetten toepassen",
+  "example": "Probeer een voorbeeld",
+  "cube": "Kubusweergave",
+  "dragHint": "Sleep de kubus om hem van een andere kant te bekijken.",
+  "loading": "Kubus wordt geladen…",
+  "loadError": "De kubus kon niet worden geladen. Laad de pagina opnieuw om het nog eens te proberen.",
+  "play": "Afspelen",
+  "pause": "Pauzeren",
+  "restart": "Naar de beginstand",
+  "previous": "Vorige zet",
+  "next": "Volgende zet",
+  "speed": "Snelheid",
+  "position": "Zet {current} van {total}",
+  "invalid": "Controleer de notatie. Voer bijvoorbeeld R U R′ U′ in.",
+  "unsupported": "{move} is geen geldige zet voor de 3×3-kubus.",
+  "tooLong": "Met alle herhalingen is de zettenreeks te lang. Gebruik een korter deel.",
+  "source": "Broncode van cubing.js (MPL 2.0)"
+}

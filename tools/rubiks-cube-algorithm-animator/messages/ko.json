@@ -1,0 +1,22 @@
+{
+  "algorithm": "공식",
+  "setup": "설정 동작(선택 사항)",
+  "setupHint": "재생 전에 맞춰진 상태의 큐브에 적용합니다.",
+  "apply": "동작 적용",
+  "example": "예제 사용",
+  "cube": "큐브 미리보기",
+  "dragHint": "큐브를 드래그하면 보는 방향이 바뀝니다.",
+  "loading": "큐브 불러오는 중…",
+  "loadError": "큐브를 불러오지 못했습니다. 페이지를 새로 고친 뒤 다시 시도하세요.",
+  "play": "재생",
+  "pause": "일시 정지",
+  "restart": "처음으로",
+  "previous": "이전 단계",
+  "next": "다음 단계",
+  "speed": "재생 속도",
+  "position": "전체 {total}단계 중 {current}단계",
+  "invalid": "회전 기호를 확인하세요. 예를 들어 R U R′ U′를 입력할 수 있습니다.",
+  "unsupported": "3×3 큐브에서 {move} 기호를 인식할 수 없습니다.",
+  "tooLong": "반복을 풀면 동작이 너무 많습니다. 더 짧은 구간으로 나눠 적용하세요.",
+  "source": "cubing.js 소스 코드(MPL 2.0)"
+}

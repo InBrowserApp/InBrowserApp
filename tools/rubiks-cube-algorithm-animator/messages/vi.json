@@ -1,0 +1,22 @@
+{
+  "algorithm": "Công thức",
+  "setup": "Các bước thiết lập (không bắt buộc)",
+  "setupHint": "Áp dụng cho khối Rubik đã giải xong trước khi phát.",
+  "apply": "Áp dụng các bước",
+  "example": "Thử ví dụ",
+  "cube": "Xem trước khối Rubik",
+  "dragHint": "Kéo khối Rubik để đổi góc nhìn.",
+  "loading": "Đang tải khối Rubik…",
+  "loadError": "Không tải được khối Rubik. Hãy tải lại trang để thử lại.",
+  "play": "Phát",
+  "pause": "Tạm dừng",
+  "restart": "Về đầu",
+  "previous": "Bước trước",
+  "next": "Bước tiếp theo",
+  "speed": "Tốc độ phát",
+  "position": "Bước {current} trên {total}",
+  "invalid": "Hãy kiểm tra ký hiệu. Ví dụ, nhập R U R′ U′.",
+  "unsupported": "Không nhận dạng được ký hiệu xoay {move} trên khối 3×3.",
+  "tooLong": "Chuỗi quá dài sau khi triển khai các bước lặp. Hãy áp dụng một đoạn ngắn hơn.",
+  "source": "Mã nguồn cubing.js (MPL 2.0)"
+}

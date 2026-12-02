@@ -1,0 +1,22 @@
+{
+  "algorithm": "Algoritm",
+  "setup": "Drag för startläget (valfritt)",
+  "setupHint": "De här dragen utförs på en löst kub före uppspelningen.",
+  "apply": "Använd dragen",
+  "example": "Prova ett exempel",
+  "cube": "Kubvy",
+  "dragHint": "Dra i kuben för att se den från en annan vinkel.",
+  "loading": "Läser in kuben …",
+  "loadError": "Det gick inte att läsa in kuben. Ladda om sidan och försök igen.",
+  "play": "Spela upp",
+  "pause": "Pausa",
+  "restart": "Till startläget",
+  "previous": "Föregående drag",
+  "next": "Nästa drag",
+  "speed": "Hastighet",
+  "position": "Drag {current} av {total}",
+  "invalid": "Kontrollera notationen. Skriv till exempel R U R′ U′.",
+  "unsupported": "{move} är inget giltigt drag för 3×3-kuben.",
+  "tooLong": "Dragföljden blir för lång när alla upprepningar räknas med. Använd ett kortare avsnitt.",
+  "source": "Källkod för cubing.js (MPL 2.0)"
+}

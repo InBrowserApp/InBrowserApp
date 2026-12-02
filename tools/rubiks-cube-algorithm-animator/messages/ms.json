@@ -1,0 +1,22 @@
+{
+  "algorithm": "Algoritma",
+  "setup": "Gerakan persediaan (pilihan)",
+  "setupHint": "Dijalankan pada kiub yang sudah selesai disusun sebelum animasi dimainkan.",
+  "apply": "Gunakan gerakan",
+  "example": "Cuba contoh",
+  "cube": "Pratonton kiub",
+  "dragHint": "Seret kiub untuk menukar sudut pandangan.",
+  "loading": "Memuatkan kiub…",
+  "loadError": "Kiub tidak dapat dimuatkan. Muat semula halaman untuk mencuba lagi.",
+  "play": "Mainkan",
+  "pause": "Jeda",
+  "restart": "Kembali ke awal",
+  "previous": "Gerakan sebelumnya",
+  "next": "Gerakan seterusnya",
+  "speed": "Kelajuan",
+  "position": "Gerakan {current} daripada {total}",
+  "invalid": "Semak notasi. Sebagai contoh, masukkan R U R′ U′.",
+  "unsupported": "{move} tidak dikenali sebagai gerakan 3×3.",
+  "tooLong": "Urutan yang dikembangkan terlalu panjang. Gunakan bahagian yang lebih pendek.",
+  "source": "Kod sumber cubing.js (MPL 2.0)"
+}

@@ -1,0 +1,22 @@
+{
+  "algorithm": "Algorithm",
+  "setup": "Setup moves (optional)",
+  "setupHint": "Applied to a solved cube before playback.",
+  "apply": "Apply moves",
+  "example": "Try example",
+  "cube": "Cube preview",
+  "dragHint": "Drag the cube to rotate the view.",
+  "loading": "Loading cube…",
+  "loadError": "The cube could not load. Reload the page to try again.",
+  "play": "Play",
+  "pause": "Pause",
+  "restart": "Back to start",
+  "previous": "Previous move",
+  "next": "Next move",
+  "speed": "Speed",
+  "position": "Move {current} of {total}",
+  "invalid": "Check the notation. For example, enter R U R′ U′.",
+  "unsupported": "{move} is not a recognized 3×3 move.",
+  "tooLong": "The expanded sequence is too long. Apply a shorter section.",
+  "source": "cubing.js source code (MPL 2.0)"
+}

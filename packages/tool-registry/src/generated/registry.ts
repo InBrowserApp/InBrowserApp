@@ -72254,6 +72254,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["rtf-to-pdf-converter"],
   },
   {
+    slug: "rubiks-cube-algorithm-animator",
+    category: "misc",
+    icon: "box",
+    tags: [
+      "Rubik's Cube",
+      "3x3 cube",
+      "cube algorithm",
+      "move notation",
+      "Singmaster notation",
+      "3D cube animation",
+      "speedcubing",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي خوارزميات مكعب روبيك",
+        description:
+          "ألصق خوارزمية مكعب روبيك 3×3 وشاهد كل لفّة على نموذج ثلاثي الأبعاد قابل للتدوير. شغّل الحركات أو أوقفها مؤقتًا أو تتبّعها واحدةً تلو الأخرى. أدخل حركات الإعداد للبدء من ترتيب معيّن.",
+      },
+      de: {
+        name: "Zauberwürfel-Algorithmen animieren",
+        description:
+          "Füge einen Algorithmus für den 3×3-Zauberwürfel ein und verfolge die Züge am drehbaren 3D-Würfel. Spiele die Folge ab, pausiere oder gehe Zug für Zug vor. Mit zusätzlichen Zügen legst du die Startstellung fest.",
+      },
+      en: {
+        name: "Rubik’s Cube Algorithm Animator",
+        description:
+          "Paste a 3×3 Rubik’s Cube algorithm and watch each turn on a draggable 3D cube. Play, pause, step through the moves, or enter setup moves to start from a specific position.",
+      },
+      es: {
+        name: "Animador de algoritmos del cubo de Rubik",
+        description:
+          "Pega un algoritmo del cubo de Rubik 3×3 y observa cada giro en una vista 3D interactiva. Reproduce la secuencia, páusala, avanza paso a paso o define una posición de partida.",
+      },
+      fr: {
+        name: "Animation d’algorithmes de Rubik’s Cube",
+        description:
+          "Collez un algorithme de Rubik’s Cube 3×3 et observez les rotations sur un cube 3D orientable. Lancez la lecture, mettez-la en pause, avancez pas à pas ou définissez une position de départ.",
+      },
+      he: {
+        name: "הדמיית אלגוריתמים לקובייה הונגרית",
+        description:
+          "הדביקו אלגוריתם לקובייה הונגרית 3×3 וצפו בכל סיבוב על מודל תלת־ממדי שאפשר לסובב. הפעילו, השהו או עברו מהלך אחר מהלך. הזינו מהלכי הכנה כדי להתחיל ממצב מסוים.",
+      },
+      hi: {
+        name: "रूबिक क्यूब एल्गोरिदम ऐनिमेटर",
+        description:
+          "3×3 रूबिक क्यूब का एल्गोरिदम पेस्ट करें और 3D क्यूब पर हर घुमाव देखें। क्यूब को खींचकर दूसरे कोण से देखें, ऐनिमेशन चलाएँ या रोकें, एक-एक चाल देखें या शुरुआती स्थिति तय करें।",
+      },
+      id: {
+        name: "Animasi Rumus Kubus Rubik",
+        description:
+          "Tempel rumus Rubik 3×3 dan lihat setiap putaran pada kubus 3D yang bisa diseret. Putar, jeda, telusuri gerakan satu per satu, atau masukkan gerakan persiapan untuk memulai dari posisi tertentu.",
+      },
+      it: {
+        name: "Animatore di algoritmi per il cubo di Rubik",
+        description:
+          "Incolla un algoritmo per il cubo di Rubik 3×3 e osserva ogni rotazione su un cubo 3D orientabile. Avvia la riproduzione, mettila in pausa, procedi mossa per mossa o imposta una posizione di partenza.",
+      },
+      ja: {
+        name: "ルービックキューブ手順アニメーション",
+        description:
+          "3×3 ルービックキューブの手順を貼り付け、ドラッグで視点を変えられる 3D キューブで確認できます。再生、一時停止、1 手ずつの確認に対応し、任意の初期状態から始められます。",
+      },
+      ko: {
+        name: "루빅스 큐브 공식 애니메이션",
+        description:
+          "3×3 루빅스 큐브 공식을 붙여넣고 드래그할 수 있는 3D 큐브에서 회전을 확인하세요. 재생, 일시 정지, 단계 이동을 지원하며 원하는 시작 상태도 설정할 수 있습니다.",
+      },
+      ms: {
+        name: "Animasi Algoritma Kiub Rubik",
+        description:
+          "Tampal algoritma Kiub Rubik 3×3 dan lihat setiap putaran pada kiub 3D yang boleh diseret. Mainkan, jeda, ikuti gerakan satu demi satu, atau tetapkan gerakan persediaan untuk bermula dari kedudukan tertentu.",
+      },
+      nl: {
+        name: "Algoritmes voor de Rubiks kubus afspelen",
+        description:
+          "Plak een algoritme voor de 3×3 Rubiks kubus en bekijk elke draai op een draaibare 3D-kubus. Speel de reeks af, pauzeer, doorloop de zetten of geef voorbereidende zetten op voor een eigen beginstand.",
+      },
+      no: {
+        name: "Animer algoritmer for Rubiks kube",
+        description:
+          "Lim inn en algoritme for Rubiks kube 3×3 og følg hvert trekk på en dreibar 3D-kube. Spill av, sett på pause eller gå gjennom trekkene ett om gangen. Angi egne trekk for å velge startstilling.",
+      },
+      pl: {
+        name: "Animacja algorytmów kostki Rubika",
+        description:
+          "Wklej algorytm dla kostki Rubika 3×3 i zobacz każdy ruch na obracanym modelu 3D. Odtwarzaj, wstrzymuj i przewijaj ruch po ruchu. Podaj ruchy początkowe, aby zacząć od wybranego układu.",
+      },
+      pt: {
+        name: "Animador de algoritmos do cubo mágico",
+        description:
+          "Cole um algoritmo do cubo de Rubik 3×3 e acompanhe cada giro em uma prévia 3D interativa. Reproduza a sequência, pause, avance passo a passo ou defina uma posição inicial.",
+      },
+      ru: {
+        name: "Анимация алгоритмов кубика Рубика",
+        description:
+          "Вставьте алгоритм для кубика Рубика 3×3 и проследите каждый поворот на 3D-модели. Меняйте ракурс, ставьте анимацию на паузу и разбирайте её по ходам. Задайте начальные ходы, чтобы начать с нужной позиции.",
+      },
+      sv: {
+        name: "Animera algoritmer för Rubiks kub",
+        description:
+          "Klistra in en algoritm för Rubiks kub 3×3 och följ varje drag på en vridbar 3D-kub. Spela upp, pausa eller stega genom dragen. Ange egna drag för att välja startläge.",
+      },
+      th: {
+        name: "แอนิเมชันสูตรรูบิค",
+        description:
+          "วางสูตรรูบิค 3×3 เพื่อดูการหมุนทีละท่าบนลูกบาศก์ 3 มิติที่ลากเปลี่ยนมุมมองได้ เล่น หยุดชั่วคราว ไล่ดูทีละท่า หรือใส่ท่าหมุนตั้งต้นเพื่อเริ่มจากการจัดสีแบบที่ต้องการ",
+      },
+      tr: {
+        name: "Rubik Küpü Algoritma Animasyonu",
+        description:
+          "Bir 3×3 Rubik küpü algoritması yapıştırın ve her dönüşü çevrilebilir 3D küpte izleyin. Hamleleri oynatın, duraklatın veya tek tek inceleyin. Belirli bir konumdan başlamak için başlangıç hamlelerini girin.",
+      },
+      vi: {
+        name: "Trình mô phỏng công thức Rubik 3×3",
+        description:
+          "Dán công thức Rubik 3×3 và xem từng phép xoay trên khối 3D có thể kéo để đổi góc nhìn. Phát, tạm dừng, xem từng bước hoặc thiết lập trạng thái bắt đầu.",
+      },
+      "zh-CN": {
+        name: "三阶魔方公式动画演示",
+        description:
+          "粘贴三阶魔方公式，在可拖动的 3D 魔方上逐步查看转动。支持播放、暂停、单步演示，也可输入起始设置步骤，从指定状态开始。",
+      },
+      "zh-TW": {
+        name: "魔術方塊公式動畫",
+        description:
+          "貼上 3×3 魔術方塊公式，在可拖曳的 3D 方塊上逐步查看轉動。可以播放、暫停、逐步操作，也可輸入設定步驟，從指定狀態開始。",
+      },
+    },
+    relatedGroups: ["board-game-editors"],
+  },
+  {
     slug: "s3-file-manager",
     category: "developer",
     icon: "database",
@@ -164346,6 +164478,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["rtf"],
     relatedTools: ["rtf-to-pdf-converter"],
+  },
+  "rubiks-cube-algorithm-animator": {
+    slug: "rubiks-cube-algorithm-animator",
+    category: "misc",
+    icon: "box",
+    tags: [
+      "Rubik's Cube",
+      "3x3 cube",
+      "cube algorithm",
+      "move notation",
+      "Singmaster notation",
+      "3D cube animation",
+      "speedcubing",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي خوارزميات مكعب روبيك",
+        description:
+          "ألصق خوارزمية مكعب روبيك 3×3 وشاهد كل لفّة على نموذج ثلاثي الأبعاد قابل للتدوير. شغّل الحركات أو أوقفها مؤقتًا أو تتبّعها واحدةً تلو الأخرى. أدخل حركات الإعداد للبدء من ترتيب معيّن.",
+      },
+      de: {
+        name: "Zauberwürfel-Algorithmen animieren",
+        description:
+          "Füge einen Algorithmus für den 3×3-Zauberwürfel ein und verfolge die Züge am drehbaren 3D-Würfel. Spiele die Folge ab, pausiere oder gehe Zug für Zug vor. Mit zusätzlichen Zügen legst du die Startstellung fest.",
+      },
+      en: {
+        name: "Rubik’s Cube Algorithm Animator",
+        description:
+          "Paste a 3×3 Rubik’s Cube algorithm and watch each turn on a draggable 3D cube. Play, pause, step through the moves, or enter setup moves to start from a specific position.",
+      },
+      es: {
+        name: "Animador de algoritmos del cubo de Rubik",
+        description:
+          "Pega un algoritmo del cubo de Rubik 3×3 y observa cada giro en una vista 3D interactiva. Reproduce la secuencia, páusala, avanza paso a paso o define una posición de partida.",
+      },
+      fr: {
+        name: "Animation d’algorithmes de Rubik’s Cube",
+        description:
+          "Collez un algorithme de Rubik’s Cube 3×3 et observez les rotations sur un cube 3D orientable. Lancez la lecture, mettez-la en pause, avancez pas à pas ou définissez une position de départ.",
+      },
+      he: {
+        name: "הדמיית אלגוריתמים לקובייה הונגרית",
+        description:
+          "הדביקו אלגוריתם לקובייה הונגרית 3×3 וצפו בכל סיבוב על מודל תלת־ממדי שאפשר לסובב. הפעילו, השהו או עברו מהלך אחר מהלך. הזינו מהלכי הכנה כדי להתחיל ממצב מסוים.",
+      },
+      hi: {
+        name: "रूबिक क्यूब एल्गोरिदम ऐनिमेटर",
+        description:
+          "3×3 रूबिक क्यूब का एल्गोरिदम पेस्ट करें और 3D क्यूब पर हर घुमाव देखें। क्यूब को खींचकर दूसरे कोण से देखें, ऐनिमेशन चलाएँ या रोकें, एक-एक चाल देखें या शुरुआती स्थिति तय करें।",
+      },
+      id: {
+        name: "Animasi Rumus Kubus Rubik",
+        description:
+          "Tempel rumus Rubik 3×3 dan lihat setiap putaran pada kubus 3D yang bisa diseret. Putar, jeda, telusuri gerakan satu per satu, atau masukkan gerakan persiapan untuk memulai dari posisi tertentu.",
+      },
+      it: {
+        name: "Animatore di algoritmi per il cubo di Rubik",
+        description:
+          "Incolla un algoritmo per il cubo di Rubik 3×3 e osserva ogni rotazione su un cubo 3D orientabile. Avvia la riproduzione, mettila in pausa, procedi mossa per mossa o imposta una posizione di partenza.",
+      },
+      ja: {
+        name: "ルービックキューブ手順アニメーション",
+        description:
+          "3×3 ルービックキューブの手順を貼り付け、ドラッグで視点を変えられる 3D キューブで確認できます。再生、一時停止、1 手ずつの確認に対応し、任意の初期状態から始められます。",
+      },
+      ko: {
+        name: "루빅스 큐브 공식 애니메이션",
+        description:
+          "3×3 루빅스 큐브 공식을 붙여넣고 드래그할 수 있는 3D 큐브에서 회전을 확인하세요. 재생, 일시 정지, 단계 이동을 지원하며 원하는 시작 상태도 설정할 수 있습니다.",
+      },
+      ms: {
+        name: "Animasi Algoritma Kiub Rubik",
+        description:
+          "Tampal algoritma Kiub Rubik 3×3 dan lihat setiap putaran pada kiub 3D yang boleh diseret. Mainkan, jeda, ikuti gerakan satu demi satu, atau tetapkan gerakan persediaan untuk bermula dari kedudukan tertentu.",
+      },
+      nl: {
+        name: "Algoritmes voor de Rubiks kubus afspelen",
+        description:
+          "Plak een algoritme voor de 3×3 Rubiks kubus en bekijk elke draai op een draaibare 3D-kubus. Speel de reeks af, pauzeer, doorloop de zetten of geef voorbereidende zetten op voor een eigen beginstand.",
+      },
+      no: {
+        name: "Animer algoritmer for Rubiks kube",
+        description:
+          "Lim inn en algoritme for Rubiks kube 3×3 og følg hvert trekk på en dreibar 3D-kube. Spill av, sett på pause eller gå gjennom trekkene ett om gangen. Angi egne trekk for å velge startstilling.",
+      },
+      pl: {
+        name: "Animacja algorytmów kostki Rubika",
+        description:
+          "Wklej algorytm dla kostki Rubika 3×3 i zobacz każdy ruch na obracanym modelu 3D. Odtwarzaj, wstrzymuj i przewijaj ruch po ruchu. Podaj ruchy początkowe, aby zacząć od wybranego układu.",
+      },
+      pt: {
+        name: "Animador de algoritmos do cubo mágico",
+        description:
+          "Cole um algoritmo do cubo de Rubik 3×3 e acompanhe cada giro em uma prévia 3D interativa. Reproduza a sequência, pause, avance passo a passo ou defina uma posição inicial.",
+      },
+      ru: {
+        name: "Анимация алгоритмов кубика Рубика",
+        description:
+          "Вставьте алгоритм для кубика Рубика 3×3 и проследите каждый поворот на 3D-модели. Меняйте ракурс, ставьте анимацию на паузу и разбирайте её по ходам. Задайте начальные ходы, чтобы начать с нужной позиции.",
+      },
+      sv: {
+        name: "Animera algoritmer för Rubiks kub",
+        description:
+          "Klistra in en algoritm för Rubiks kub 3×3 och följ varje drag på en vridbar 3D-kub. Spela upp, pausa eller stega genom dragen. Ange egna drag för att välja startläge.",
+      },
+      th: {
+        name: "แอนิเมชันสูตรรูบิค",
+        description:
+          "วางสูตรรูบิค 3×3 เพื่อดูการหมุนทีละท่าบนลูกบาศก์ 3 มิติที่ลากเปลี่ยนมุมมองได้ เล่น หยุดชั่วคราว ไล่ดูทีละท่า หรือใส่ท่าหมุนตั้งต้นเพื่อเริ่มจากการจัดสีแบบที่ต้องการ",
+      },
+      tr: {
+        name: "Rubik Küpü Algoritma Animasyonu",
+        description:
+          "Bir 3×3 Rubik küpü algoritması yapıştırın ve her dönüşü çevrilebilir 3D küpte izleyin. Hamleleri oynatın, duraklatın veya tek tek inceleyin. Belirli bir konumdan başlamak için başlangıç hamlelerini girin.",
+      },
+      vi: {
+        name: "Trình mô phỏng công thức Rubik 3×3",
+        description:
+          "Dán công thức Rubik 3×3 và xem từng phép xoay trên khối 3D có thể kéo để đổi góc nhìn. Phát, tạm dừng, xem từng bước hoặc thiết lập trạng thái bắt đầu.",
+      },
+      "zh-CN": {
+        name: "三阶魔方公式动画演示",
+        description:
+          "粘贴三阶魔方公式，在可拖动的 3D 魔方上逐步查看转动。支持播放、暂停、单步演示，也可输入起始设置步骤，从指定状态开始。",
+      },
+      "zh-TW": {
+        name: "魔術方塊公式動畫",
+        description:
+          "貼上 3×3 魔術方塊公式，在可拖曳的 3D 方塊上逐步查看轉動。可以播放、暫停、逐步操作，也可輸入設定步驟，從指定狀態開始。",
+      },
+    },
+    relatedGroups: ["board-game-editors"],
   },
   "s3-file-manager": {
     slug: "s3-file-manager",
