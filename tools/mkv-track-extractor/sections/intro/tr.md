@@ -6,8 +6,8 @@
 
 ## Ses izini yeniden kodlamadan kaydetme
 
-İndirdiğiniz her ses dosyası, seçtiğiniz izi orijinal ses kalitesiyle içerir. Yaygın indirme biçimleri arasında AAC için M4A ile MP3, FLAC, Opus ve Ogg bulunur. Matroska kapsayıcısı gerektiren ses izleri MKA dosyası olarak kaydedilir. Dosyanın oynatılabilmesi kodeke ve kullandığınız oynatıcıya bağlıdır.
+İndirdiğiniz her ses dosyası, seçtiğiniz izi orijinal ses kalitesiyle içerir. AAC, M4A dosyası olarak kaydedilir. FLAC kendi biçiminde, Vorbis ise Ogg dosyası olarak kaydedilir. MP3, Opus ve diğer desteklenen ses izleri, orijinal zamanlamayı korumak için Matroska kapsayıcısında MKA dosyası olarak kaydedilir. Dosyanın oynatılabilmesi kodeke ve kullandığınız oynatıcıya bağlıdır.
 
 ## Altyazıyı ayrı bir dosya olarak çıkarma
 
-Metin tabanlı altyazıları orijinal izin biçimine göre SRT, ASS veya WebVTT dosyası olarak kaydedebilirsiniz. Alternatif bir altyazıyı veya yorum izini çıkarmadan önce izin adını ve dilini kontrol edin. Görüntü tabanlı altyazılar ve ekli yazı tipleri MKV dosyasında kalır. Uyumlu görüntü ve sesi MP4'e kopyalamak için **MKV'den MP4'e Dönüştürme** aracını kullanın.
+SRT ve ASS altyazı izleri orijinal biçiminde kaydedilir. Aracın tanıdığı WebVTT izlerini de kaydedebilirsiniz. Alternatif bir altyazıyı veya yorum izini çıkarmadan önce izin adını ve dilini kontrol edin. Görüntü tabanlı altyazılar ve ekli yazı tipleri MKV dosyasında kalır. Uyumlu görüntü ve sesi MP4'e kopyalamak için **MKV'den MP4'e Dönüştürme** aracını kullanın.

@@ -6,8 +6,8 @@
 
 ## Enregistrer une piste audio sans réencodage
 
-Chaque fichier audio conserve la qualité de la piste d’origine. L’audio AAC est enregistré en M4A. Les autres formats courants sont MP3, FLAC, Opus et Ogg. Les pistes audio qui nécessitent un conteneur Matroska sont enregistrées en MKA. La lecture dépend du codec et de votre lecteur.
+Chaque fichier audio conserve la qualité de la piste d’origine. L’audio AAC est enregistré en M4A, le FLAC en FLAC et le Vorbis en Ogg. Les pistes MP3, Opus et celles utilisant d’autres codecs sont enregistrées en MKA (Matroska) pour préserver leur minutage d’origine. La lecture dépend du codec et de votre lecteur.
 
 ## Extraire les sous-titres dans un fichier séparé
 
-Les sous-titres textuels peuvent être enregistrés en SRT, ASS ou WebVTT selon la piste d’origine. Vérifiez le titre et la langue si vous cherchez une autre version ou une piste de commentaires. Les sous-titres en images et les polices jointes restent dans le MKV. Pour copier la vidéo et l’audio compatibles dans un MP4, utilisez **Convertir MKV en MP4**.
+Les sous-titres SRT et ASS sont enregistrés dans leur format d’origine. Les pistes WebVTT reconnues par l’outil peuvent aussi être enregistrées. Vérifiez le titre et la langue si vous cherchez une autre version ou une piste de commentaires. Les sous-titres en images et les polices jointes restent dans le MKV. Pour copier la vidéo et l’audio compatibles dans un MP4, utilisez **Convertir MKV en MP4**.

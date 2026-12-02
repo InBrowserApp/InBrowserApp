@@ -1,4 +1,4 @@
 {
   "name": "MKV'den Ses ve Altyazı Çıkarma",
-  "description": "MKV dosyasından ses ve altyazıları tarayıcınızda çıkarın. Dil, ad ve kodek bilgisine göre bir iz seçin. Ayrı bir ses dosyası ya da SRT, ASS veya WebVTT altyazısı olarak kaydedin."
+  "description": "MKV dosyasından ses ve altyazıları tarayıcınızda çıkarın. Dil, ad ve kodek bilgisine göre bir iz seçin. Ayrı bir ses dosyası ya da SRT veya ASS altyazısı olarak kaydedin."
 }

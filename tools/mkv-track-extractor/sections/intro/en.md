@@ -6,8 +6,8 @@
 
 ## Save a soundtrack without re-encoding
 
-Each audio download contains the selected track at its original encoded quality. Common outputs include M4A for AAC, MP3, FLAC, Opus, and Ogg. Audio that needs a Matroska container is saved as MKA. Playback support depends on the codec and your player.
+Each audio download contains the selected track at its original encoded quality. AAC, FLAC, and Vorbis audio are available as M4A, FLAC, and Ogg respectively. Other codecs, including MP3 and Opus, are saved as MKA to preserve their original timing. Playback support depends on the codec and your player.
 
 ## Extract a separate subtitle file
 
-Text subtitles can be saved as SRT, ASS, or WebVTT according to the original track. Read the track name and language before extracting an alternate or commentary track. Image-based subtitles and attached fonts stay in the MKV. To copy compatible picture and sound into an MP4, use the related **MKV to MP4 Converter**.
+SRT and ASS subtitles are saved in their original format. Recognized WebVTT tracks can also be saved separately. Read the track name and language before extracting an alternate or commentary track. Image-based subtitles and attached fonts stay in the MKV. To copy compatible picture and sound into an MP4, use the related **MKV to MP4 Converter**.

@@ -4,9 +4,7 @@ import type { MatroskaTrack } from "@workspace/local-media/matroska"
 
 const formats = {
   m4a: { muxer: "ipod", mime: "audio/mp4" },
-  mp3: { muxer: "mp3", mime: "audio/mpeg" },
   flac: { muxer: "flac", mime: "audio/flac" },
-  opus: { muxer: "opus", mime: "audio/ogg" },
   ogg: { muxer: "ogg", mime: "audio/ogg" },
   mka: { muxer: "matroska", mime: "audio/x-matroska" },
   srt: { muxer: "srt", mime: "text/plain;charset=utf-8" },
@@ -19,9 +17,7 @@ export type ExtractableTrack = MatroskaTrack & { format?: Format }
 
 const audioFormats = new Map<string, Format>([
   ["aac", "m4a"],
-  ["mp3", "mp3"],
   ["flac", "flac"],
-  ["opus", "opus"],
   ["vorbis", "ogg"],
 ])
 const subtitleFormats = new Map<string, Format>([
@@ -33,6 +29,7 @@ const subtitleFormats = new Map<string, Format>([
 
 function trackOutput({ kind, codec }: MatroskaTrack) {
   if (!codec) return undefined
+  // Matroska keeps the original MP3 and Opus decoder padding.
   return kind === "audio"
     ? (audioFormats.get(codec) ?? "mka")
     : subtitleFormats.get(codec)

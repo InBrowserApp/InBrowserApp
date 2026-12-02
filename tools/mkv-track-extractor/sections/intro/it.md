@@ -6,8 +6,8 @@
 
 ## Salva una traccia audio senza ricodifica
 
-Ogni file audio mantiene la qualità della traccia originale. L’audio AAC viene salvato in M4A. Altri formati comuni sono MP3, FLAC, Opus e Ogg. Le tracce audio che richiedono un contenitore Matroska vengono salvate in MKA. La riproduzione dipende dal codec e dal lettore.
+Ogni file audio mantiene la qualità della traccia originale. L’audio AAC viene salvato in M4A, il FLAC in FLAC e il Vorbis in Ogg. Le tracce MP3, Opus e quelle con altri codec vengono salvate in MKA (Matroska) per preservare la temporizzazione originale. La riproduzione dipende dal codec e dal lettore.
 
 ## Estrai i sottotitoli in un file separato
 
-I sottotitoli testuali si possono salvare in SRT, ASS o WebVTT a seconda della traccia originale. Controlla il nome e la lingua se cerchi una versione alternativa o con commento. I sottotitoli grafici e i font allegati rimangono nel file MKV. Per copiare video e audio compatibili in un MP4, usa **Converti MKV in MP4**.
+I sottotitoli SRT e ASS vengono salvati nel formato originale. Si possono salvare anche le tracce WebVTT riconosciute dallo strumento. Controlla il nome e la lingua se cerchi una versione alternativa o con commento. I sottotitoli grafici e i font allegati rimangono nel file MKV. Per copiare video e audio compatibili in un MP4, usa **Converti MKV in MP4**.

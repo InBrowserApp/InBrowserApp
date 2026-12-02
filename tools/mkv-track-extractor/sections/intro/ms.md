@@ -6,8 +6,8 @@
 
 ## Simpan trek audio tanpa pengekodan semula
 
-Fail audio yang dimuat turun mengekalkan kualiti asal trek yang dipilih. Trek AAC disimpan sebagai M4A. Format lain yang lazim termasuk MP3, FLAC, Opus dan Ogg. Audio yang memerlukan bekas Matroska disimpan sebagai MKA. Sokongan main balik bergantung pada kodek dan pemain yang anda gunakan.
+Fail audio yang dimuat turun mengekalkan kualiti asal trek yang dipilih. AAC disimpan sebagai M4A, FLAC kekal dalam format FLAC dan Vorbis disimpan sebagai Ogg. Trek audio lain, termasuk MP3 dan Opus, disimpan sebagai MKA (audio Matroska) untuk mengekalkan pemasaan asal. Sokongan main balik bergantung pada kodek dan pemain yang anda gunakan.
 
 ## Ekstrak sari kata ke fail berasingan
 
-Sari kata berasaskan teks boleh disimpan sebagai SRT, ASS atau WebVTT mengikut format trek asal. Semak nama dan bahasa trek untuk mencari sari kata alternatif atau sari kata untuk ulasan audio. Sari kata berasaskan imej dan fon terbenam kekal dalam fail MKV. Untuk menyalin video dan audio yang serasi ke MP4, gunakan **Penukar MKV ke MP4**.
+Trek sari kata SRT dan ASS disimpan dalam format asalnya. Trek WebVTT yang dikenal pasti juga boleh disimpan. Semak nama dan bahasa trek untuk mencari sari kata alternatif atau sari kata untuk ulasan audio. Sari kata berasaskan imej dan fon terbenam kekal dalam fail MKV. Untuk menyalin video dan audio yang serasi ke MP4, gunakan **Penukar MKV ke MP4**.

@@ -6,8 +6,8 @@
 
 ## Zapisz ścieżkę dźwiękową bez ponownego kodowania
 
-Pobrany plik audio zawiera wybraną ścieżkę dźwiękową w oryginalnej jakości. Dźwięk AAC jest zapisywany jako M4A. Inne typowe formaty to MP3, FLAC, Opus i Ogg. Dźwięk wymagający kontenera Matroska jest zapisywany w pliku MKA. Możliwość odtwarzania zależy od kodeka i odtwarzacza.
+Pobrany plik audio zawiera wybraną ścieżkę dźwiękową w oryginalnej jakości. Dźwięk AAC zapisywany jest jako M4A, FLAC jako FLAC, a Vorbis jako Ogg. MP3, Opus i ścieżki z pozostałymi kodekami są zapisywane w kontenerze Matroska (MKA), aby zachować oryginalny początek i koniec dźwięku. Możliwość odtwarzania zależy od kodeka i odtwarzacza.
 
 ## Zapisz napisy jako osobny plik
 
-Napisy tekstowe można zapisać jako SRT, ASS lub WebVTT, zależnie od formatu oryginalnej ścieżki. Sprawdź nazwę i język ścieżki, aby znaleźć alternatywną wersję napisów lub komentarz. Napisy w postaci obrazów oraz dołączone czcionki pozostają w MKV. Aby skopiować zgodny obraz i dźwięk do MP4, użyj narzędzia **Konwerter MKV na MP4**.
+Napisy SRT i ASS są zapisywane w formacie źródłowym. Możesz też zapisać ścieżki, które narzędzie rozpozna jako WebVTT. Sprawdź nazwę i język ścieżki, aby znaleźć alternatywną wersję napisów lub komentarz. Napisy w postaci obrazów oraz dołączone czcionki pozostają w MKV. Aby skopiować zgodny obraz i dźwięk do MP4, użyj narzędzia **Konwerter MKV na MP4**.

@@ -6,8 +6,8 @@
 
 ## Simpan trek audio tanpa pengodean ulang
 
-Audio yang diunduh mempertahankan kualitas asli trek yang dipilih. Trek AAC disimpan sebagai M4A. Format lain yang umum adalah MP3, FLAC, Opus, dan Ogg. Audio yang memerlukan kontainer Matroska disimpan sebagai MKA. Pemutaran bergantung pada kodek dan pemutar yang Anda gunakan.
+Audio yang diunduh mempertahankan kualitas asli trek yang dipilih. AAC disimpan sebagai M4A, FLAC tetap dalam format FLAC, dan Vorbis disimpan sebagai Ogg. Trek audio lainnya, termasuk MP3 dan Opus, disimpan sebagai MKA (audio Matroska) untuk mempertahankan waktu pemutaran aslinya. Pemutaran bergantung pada kodek dan pemutar yang Anda gunakan.
 
 ## Ekstrak subtitle ke file terpisah
 
-Subtitle berbasis teks dapat disimpan sebagai SRT, ASS, atau WebVTT sesuai format trek aslinya. Periksa nama dan bahasa trek untuk menemukan subtitle alternatif atau komentar. Subtitle berbasis gambar dan font yang disematkan tetap di file MKV. Untuk menyalin video dan audio yang kompatibel ke MP4, gunakan **Konverter MKV ke MP4**.
+Trek subtitle SRT dan ASS disimpan dalam format aslinya. Trek WebVTT yang dikenali juga dapat disimpan. Periksa nama dan bahasa trek untuk menemukan subtitle alternatif atau komentar. Subtitle berbasis gambar dan font yang disematkan tetap di file MKV. Untuk menyalin video dan audio yang kompatibel ke MP4, gunakan **Konverter MKV ke MP4**.

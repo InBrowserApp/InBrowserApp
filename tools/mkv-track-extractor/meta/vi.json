@@ -1,4 +1,4 @@
 {
   "name": "Trích xuất âm thanh và phụ đề từ MKV",
-  "description": "Trích xuất âm thanh và phụ đề từ MKV trong trình duyệt. Chọn luồng theo ngôn ngữ, tên và codec, rồi lưu riêng tệp âm thanh hoặc phụ đề SRT, ASS hay WebVTT."
+  "description": "Trích xuất âm thanh và phụ đề từ MKV trong trình duyệt. Chọn luồng theo ngôn ngữ, tên và codec, rồi lưu riêng tệp âm thanh hoặc tệp phụ đề SRT hay ASS."
 }

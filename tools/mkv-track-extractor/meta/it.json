@@ -1,4 +1,4 @@
 {
   "name": "Estrai audio e sottotitoli da MKV",
-  "description": "Estrai audio e sottotitoli da MKV nel browser. Individua la traccia per lingua, nome e codec, poi salvala come file audio, SRT, ASS o WebVTT."
+  "description": "Estrai audio e sottotitoli da MKV nel browser. Individua la traccia per lingua, nome e codec, poi salvala come file audio, SRT o ASS."
 }

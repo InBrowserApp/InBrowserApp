@@ -1,11 +1,11 @@
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useId, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import {
   ToolPanelCard,
   ToolPanelCardContent,
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
-import { Film } from "@workspace/ui/icons"
+import { ChevronDown, Film } from "@workspace/ui/icons"
 import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 import { TrackList } from "./track-list"
 import type { ExtractableTrack } from "./media"
@@ -62,6 +62,7 @@ function Extractor({
   const [tracks, setTracks] = useState<ExtractableTrack[] | "error">()
   const [result, setResult] = useState<ExtractionResult>()
   const active = useRef<AbortController>(null)
+  const subtitleHeading = useId()
   const downloadURL = useObjectUrl(
     result?.status === "ready" ? result.blob : null
   )
@@ -109,14 +110,22 @@ function Extractor({
     setResult(undefined)
   }
 
+  const availableTracks = tracks === "error" ? [] : (tracks ?? [])
+  const audio = availableTracks.filter((track) => track.kind === "audio")
+  const subtitles = availableTracks.filter((track) => track.kind === "subtitle")
+  let status = tracks ? "" : m.loading
+  if (result?.status === "working") status = m.working
+  if (result?.status === "ready" && downloadURL) status = m.ready
+
   return (
     <ToolPanelCard>
       <ToolPanelCardContent>
-        {!tracks && (
-          <p role="status" className="text-sm text-muted-foreground">
-            {m.loading}
-          </p>
-        )}
+        <p
+          role="status"
+          className={tracks ? "sr-only" : "text-sm text-muted-foreground"}
+        >
+          {status}
+        </p>
         {tracks === "error" && (
           <Alert variant="destructive">
             <AlertDescription>{m.sourceError}</AlertDescription>
@@ -124,30 +133,47 @@ function Extractor({
         )}
         {tracks &&
           tracks !== "error" &&
-          (tracks.length === 0 ? (
+          (availableTracks.length === 0 ? (
             <p className="text-sm text-muted-foreground">{m.empty}</p>
           ) : (
-            <div className="grid min-w-0 gap-5 lg:grid-cols-[repeat(auto-fit,minmax(22rem,1fr))]">
-              {(["audio", "subtitle"] as const).map((kind) => {
-                const group = tracks.filter((track) => track.kind === kind)
-                return (
-                  group.length > 0 && (
-                    <TrackList
-                      key={kind}
-                      title={m[kind]}
-                      tracks={group}
-                      language={language}
-                      baseName={baseName}
-                      result={result}
-                      downloadURL={downloadURL}
-                      onExtract={(track) => void run(track)}
-                      onCancel={cancel}
-                      messages={m}
-                    />
-                  )
-                )
-              })}
-            </div>
+            <>
+              {audio.length > 3 && subtitles.length > 0 && (
+                <a
+                  href={`#${subtitleHeading}`}
+                  className="mb-2 inline-flex min-h-11 w-fit items-center gap-2 text-sm font-medium text-primary underline-offset-4 hover:underline lg:hidden"
+                >
+                  {m.subtitle}
+                  <ChevronDown aria-hidden="true" className="size-4" />
+                </a>
+              )}
+              <div className="grid min-w-0 gap-5 lg:grid-cols-[repeat(auto-fit,minmax(22rem,1fr))]">
+                {(
+                  [
+                    ["audio", audio],
+                    ["subtitle", subtitles],
+                  ] as const
+                ).map(
+                  ([kind, group]) =>
+                    group.length > 0 && (
+                      <TrackList
+                        key={kind}
+                        title={m[kind]}
+                        headingId={
+                          kind === "subtitle" ? subtitleHeading : undefined
+                        }
+                        tracks={group}
+                        language={language}
+                        baseName={baseName}
+                        result={result}
+                        downloadURL={downloadURL}
+                        onExtract={(track) => void run(track)}
+                        onCancel={cancel}
+                        messages={m}
+                      />
+                    )
+                )}
+              </div>
+            </>
           ))}
       </ToolPanelCardContent>
     </ToolPanelCard>

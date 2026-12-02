@@ -6,8 +6,8 @@
 
 ## Eine Audiospur ohne Neukodierung speichern
 
-Die heruntergeladene Datei enthält die ausgewählte Audiospur in Originalqualität. Typische Ausgabeformate sind M4A für AAC sowie MP3, FLAC, Opus und Ogg. Audiospuren, die einen Matroska-Container benötigen, werden als MKA gespeichert. Die Wiedergabe hängt vom Codec und deinem Abspielprogramm ab.
+Die heruntergeladene Datei enthält die ausgewählte Audiospur in Originalqualität. AAC-Spuren werden als M4A gespeichert, FLAC-Spuren als FLAC und Vorbis-Spuren als Ogg. Andere Codecs wie MP3 und Opus werden als MKA gespeichert, damit der zeitliche Verlauf erhalten bleibt. Die Wiedergabe hängt vom Codec und deinem Abspielprogramm ab.
 
 ## Untertitel als separate Datei extrahieren
 
-Textbasierte Untertitel lassen sich je nach Originalspur als SRT, ASS oder WebVTT speichern. Prüfe den Spurnamen und die Sprache, um etwa eine andere Sprachfassung oder einen Kommentar zu finden. Bildbasierte Untertitel und eingebettete Schriftarten bleiben in der MKV-Datei. Mit **MKV in MP4 umwandeln** kannst du kompatible Video- und Audiospuren in eine MP4-Datei kopieren.
+SRT- und ASS-Untertitel werden im ursprünglichen Format gespeichert. Erkannte WebVTT-Spuren lassen sich ebenfalls einzeln speichern. Prüfe den Spurnamen und die Sprache, um etwa eine andere Sprachfassung oder einen Kommentar zu finden. Bildbasierte Untertitel und eingebettete Schriftarten bleiben in der MKV-Datei. Mit **MKV in MP4 umwandeln** kannst du kompatible Video- und Audiospuren in eine MP4-Datei kopieren.

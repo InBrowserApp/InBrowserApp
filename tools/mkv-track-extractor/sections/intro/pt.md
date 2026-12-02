@@ -6,8 +6,8 @@
 
 ## Salve uma faixa de áudio sem recodificar
 
-Cada arquivo de áudio mantém a qualidade da faixa original. O áudio AAC é salvo em M4A. Outros formatos comuns são MP3, FLAC, Opus e Ogg. As faixas de áudio que precisam de um contêiner Matroska são salvas em MKA. A reprodução depende do codec e do player.
+Cada arquivo de áudio mantém a qualidade da faixa original. O áudio AAC é salvo em M4A, o FLAC em FLAC e o Vorbis em Ogg. As faixas em MP3, Opus e outros codecs são salvas em MKA (Matroska) para preservar a temporização original do áudio. A reprodução depende do codec e do player.
 
 ## Extraia as legendas em um arquivo separado
 
-As legendas de texto podem ser salvas em SRT, ASS ou WebVTT, de acordo com a faixa original. Confira o nome e o idioma se estiver procurando uma versão alternativa ou com comentários. As legendas em imagem e as fontes anexadas ficam no MKV. Para copiar vídeo e áudio compatíveis para um MP4, use **Converter MKV para MP4**.
+As legendas SRT e ASS são salvas no formato original. As faixas WebVTT reconhecidas pela ferramenta também podem ser salvas. Confira o nome e o idioma se estiver procurando uma versão alternativa ou com comentários. As legendas em imagem e as fontes anexadas ficam no MKV. Para copiar vídeo e áudio compatíveis para um MP4, use **Converter MKV para MP4**.

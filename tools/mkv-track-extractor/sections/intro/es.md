@@ -6,8 +6,8 @@
 
 ## Guarda una pista de audio sin recodificar
 
-Cada archivo de audio conserva la calidad de la pista original. El audio AAC se guarda en M4A. Otros formatos habituales son MP3, FLAC, Opus y Ogg. Las pistas de audio que necesitan un contenedor Matroska se guardan en MKA. La reproducción depende del códec y del reproductor.
+Cada archivo de audio conserva la calidad de la pista original. El audio AAC se guarda en M4A, el FLAC en FLAC y el Vorbis en Ogg. Las pistas MP3, Opus y las que usan otros códecs se guardan en MKA (Matroska) para conservar su temporización original. La reproducción depende del códec y del reproductor.
 
 ## Extrae los subtítulos en un archivo separado
 
-Los subtítulos de texto se pueden guardar en SRT, ASS o WebVTT, según la pista original. Comprueba el nombre y el idioma si buscas una versión alternativa o con comentarios. Los subtítulos en imagen y las fuentes tipográficas adjuntas se quedan en el MKV. Para copiar el video y el audio compatibles a un MP4, usa **Convertir MKV a MP4**.
+Los subtítulos SRT y ASS se guardan en su formato original. También se pueden guardar las pistas WebVTT que la herramienta reconoce. Comprueba el nombre y el idioma si buscas una versión alternativa o con comentarios. Los subtítulos en imagen y las fuentes tipográficas adjuntas se quedan en el MKV. Para copiar el video y el audio compatibles a un MP4, usa **Convertir MKV a MP4**.

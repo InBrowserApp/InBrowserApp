@@ -6,8 +6,8 @@
 
 ## Lagre et lydspor uten omkoding
 
-Hver lydfil du laster ned, inneholder det valgte sporet i opprinnelig kvalitet. Vanlige utdataformater er M4A for AAC samt MP3, FLAC, Opus og Ogg. Lydspor som trenger en Matroska-beholder, lagres som MKA. Avspilling avhenger av kodeken og hvilken spiller du bruker.
+Hver lydfil du laster ned, inneholder det valgte sporet i opprinnelig kvalitet. AAC lagres som M4A, FLAC som FLAC og Vorbis som Ogg. Andre kodeker, blant annet MP3 og Opus, lagres som MKA for å beholde den opprinnelige timingen. Avspilling avhenger av kodeken og hvilken spiller du bruker.
 
 ## Lagre undertekster som en egen fil
 
-Tekstbaserte undertekster kan lagres som SRT, ASS eller WebVTT, avhengig av formatet til originalsporet. Sjekk navnet på sporet og språket for å finne for eksempel en annen språkversjon eller et kommentarspor. Bildebaserte undertekster og vedlagte skrifttyper blir i MKV-filen. Med **Konverter MKV til MP4** kan du kopiere kompatible video- og lydspor til MP4.
+SRT- og ASS-undertekster lagres i opprinnelig format. WebVTT-spor som verktøyet gjenkjenner, kan også lagres separat. Sjekk navnet på sporet og språket for å finne for eksempel en annen språkversjon eller et kommentarspor. Bildebaserte undertekster og vedlagte skrifttyper blir i MKV-filen. Med **Konverter MKV til MP4** kan du kopiere kompatible video- og lydspor til MP4.

@@ -46,9 +46,9 @@ it("exposes audio and subtitles with their source tags and supported separate fo
   const tracks = await readTracks(file, signal)
   expect(tracks.map(({ format }) => format)).toEqual([
     "m4a",
-    "mp3",
+    "mka",
     "flac",
-    "opus",
+    "mka",
     "ogg",
     "mka",
     undefined,

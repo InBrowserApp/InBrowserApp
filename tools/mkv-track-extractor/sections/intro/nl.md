@@ -6,8 +6,8 @@
 
 ## Een audiospoor opslaan zonder opnieuw te coderen
 
-Elk gedownload audiobestand bevat het gekozen spoor in de oorspronkelijke kwaliteit. Gangbare uitvoerformaten zijn M4A voor AAC, MP3, FLAC, Opus en Ogg. Audiosporen die een Matroska-container nodig hebben, worden opgeslagen als MKA. Of je het bestand kunt afspelen hangt af van de codec en je speler.
+Elk gedownload audiobestand bevat het gekozen spoor in de oorspronkelijke kwaliteit. AAC wordt opgeslagen als M4A, FLAC als FLAC en Vorbis als Ogg. Andere codecs, waaronder MP3 en Opus, worden opgeslagen als MKA om de oorspronkelijke timing te behouden. Of je het bestand kunt afspelen hangt af van de codec en je speler.
 
 ## Ondertitels als apart bestand opslaan
 
-Je kunt tekstgebaseerde ondertitels opslaan als SRT, ASS of WebVTT, afhankelijk van het oorspronkelijke spoor. Controleer de naam en taal om bijvoorbeeld een andere taalversie of een commentaarspoor te vinden. Ondertitels als afbeeldingen en ingesloten lettertypen blijven in het MKV-bestand. Met **MKV naar MP4 converteren** kopieer je compatibele video- en audiosporen naar MP4.
+SRT- en ASS-ondertitels blijven in hun oorspronkelijke formaat. Herkende WebVTT-sporen kun je ook apart opslaan. Controleer de naam en taal om bijvoorbeeld een andere taalversie of een commentaarspoor te vinden. Ondertitels als afbeeldingen en ingesloten lettertypen blijven in het MKV-bestand. Met **MKV naar MP4 converteren** kopieer je compatibele video- en audiosporen naar MP4.

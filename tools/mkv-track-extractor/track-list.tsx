@@ -1,4 +1,4 @@
-import { useId } from "react"
+import { useId, useRef } from "react"
 import { matroskaTrackDetail } from "@workspace/local-media/matroska"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -24,6 +24,7 @@ const imageSubtitles = new Set([
 
 export function TrackList({
   title,
+  headingId,
   tracks,
   language,
   baseName,
@@ -34,6 +35,7 @@ export function TrackList({
   messages: m,
 }: {
   title: string
+  headingId?: string
   tracks: ExtractableTrack[]
   language: string
   baseName: string
@@ -44,6 +46,7 @@ export function TrackList({
   messages: typeof englishMessages
 }) {
   const id = useId()
+  const lastExtractButton = useRef<HTMLButtonElement>(null)
   const languages = new Intl.DisplayNames([language], {
     type: "language",
     fallback: "none",
@@ -52,7 +55,13 @@ export function TrackList({
   const busy = result?.status === "working"
   return (
     <section className="grid min-w-0 content-start gap-2">
-      <h2 className="font-heading text-base font-medium">{title}</h2>
+      <h2
+        id={headingId}
+        tabIndex={headingId ? -1 : undefined}
+        className="scroll-mt-4 font-heading text-base font-medium"
+      >
+        {title}
+      </h2>
       <ul className="divide-y">
         {tracks.map((track) => {
           const selected = result?.index === track.index
@@ -94,27 +103,22 @@ export function TrackList({
                 {format && (
                   <div className="flex min-w-0 flex-wrap justify-end gap-2">
                     {ready && downloadURL ? (
-                      <>
-                        <span role="status" className="sr-only">
-                          {m.ready}
-                        </span>
-                        <Button
-                          asChild
-                          className="min-h-11 flex-1 whitespace-normal"
+                      <Button
+                        asChild
+                        className="min-h-11 flex-1 whitespace-normal"
+                      >
+                        <a
+                          href={downloadURL}
+                          download={`${baseName}-${track.kind}-${track.index + 1}.${track.format}`}
+                          aria-describedby={label}
                         >
-                          <a
-                            href={downloadURL}
-                            download={`${baseName}-${track.kind}-${track.index + 1}.${track.format}`}
-                            aria-describedby={label}
-                          >
-                            <Download
-                              data-icon="inline-start"
-                              aria-hidden="true"
-                            />
-                            {m.download.replace("{format}", format)}
-                          </a>
-                        </Button>
-                      </>
+                          <Download
+                            data-icon="inline-start"
+                            aria-hidden="true"
+                          />
+                          {m.download.replace("{format}", format)}
+                        </a>
+                      </Button>
                     ) : (
                       <Button
                         type="button"
@@ -122,7 +126,10 @@ export function TrackList({
                         className="min-h-11 flex-1 whitespace-normal"
                         aria-describedby={label}
                         disabled={busy || ready}
-                        onClick={() => onExtract(track)}
+                        onClick={(event) => {
+                          lastExtractButton.current = event.currentTarget
+                          onExtract(track)
+                        }}
                       >
                         {working && (
                           <LoaderCircle
@@ -137,19 +144,19 @@ export function TrackList({
                       </Button>
                     )}
                     {working && (
-                      <>
-                        <span role="status" className="sr-only">
-                          {m.working}
-                        </span>
-                        <Button
-                          type="button"
-                          variant="outline"
-                          className="min-h-11"
-                          onClick={onCancel}
-                        >
-                          {m.cancel}
-                        </Button>
-                      </>
+                      <Button
+                        type="button"
+                        variant="outline"
+                        className="min-h-11"
+                        onClick={() => {
+                          onCancel()
+                          requestAnimationFrame(() =>
+                            lastExtractButton.current?.focus()
+                          )
+                        }}
+                      >
+                        {m.cancel}
+                      </Button>
                     )}
                   </div>
                 )}
