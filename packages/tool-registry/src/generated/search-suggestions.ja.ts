@@ -2503,6 +2503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ppt-viewer",
   },
   {
+    category: "document",
+    name: "PowerPoint（PPTX）を圧縮",
+    slug: "pptx-compressor",
+  },
+  {
     category: "image",
     name: "PPTXを画像に変換",
     slug: "pptx-to-image-converter",

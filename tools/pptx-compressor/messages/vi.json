@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn tệp PowerPoint",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây",
+  "imageQuality": "Chất lượng ảnh",
+  "high": "Chất lượng cao",
+  "balanced": "Cân bằng",
+  "small": "Tệp nhỏ hơn",
+  "compress": "Nén PPTX",
+  "working": "Đang nén ảnh…",
+  "progress": "Đang kiểm tra ảnh {done}/{total}",
+  "download": "Tải PPTX đã nén xuống",
+  "originalSize": "Dung lượng ban đầu",
+  "compressedSize": "Dung lượng sau khi nén",
+  "sizeSaved": "Mức giảm dung lượng",
+  "noPictures": "Bản trình bày này không có ảnh JPEG hoặc PNG để nén.",
+  "noSavings": "Thiết lập này không làm giảm dung lượng tệp PPTX.",
+  "invalid": "Hãy chọn bản trình bày PowerPoint định dạng .pptx không mã hóa.",
+  "signed": "Bản trình bày này có chữ ký số. Hãy lưu một bản sao chưa ký trước khi nén.",
+  "failed": "Không nén được bản trình bày này. Hãy thử mở và lưu lại tệp trong PowerPoint."
+}

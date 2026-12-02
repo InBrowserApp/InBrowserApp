@@ -65410,6 +65410,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["ppt-to-pdf-converter"],
   },
   {
+    slug: "pptx-compressor",
+    category: "document",
+    icon: "minimize-2",
+    tags: [
+      "powerpoint",
+      "pptx",
+      "compress",
+      "reduce",
+      "file size",
+      "images",
+      "jpg",
+      "png",
+      "presentation",
+    ],
+    locales: {
+      ar: {
+        name: "ضغط ملفات PowerPoint ‏(PPTX)",
+        description:
+          "قلّل حجم ملف PowerPoint بضغط صور JPEG وPNG المضمّنة. اختر جودة الصور، وقارن حجم الملف قبل الضغط وبعده، ونزّل ملف PPTX قابلًا للتحرير من متصفحك.",
+      },
+      de: {
+        name: "PowerPoint komprimieren (PPTX)",
+        description:
+          "Verkleinere PowerPoint-Dateien, indem du eingebettete JPEG- und PNG-Bilder komprimierst. Wähle die Bildqualität, vergleiche die Dateigrößen und lade eine bearbeitbare PPTX herunter.",
+      },
+      en: {
+        name: "Compress PowerPoint (PPTX)",
+        description:
+          "Reduce PowerPoint file size by compressing embedded JPEG and PNG pictures. Choose image quality, compare file sizes, and download an editable PPTX in your browser.",
+      },
+      es: {
+        name: "Comprimir PowerPoint (PPTX)",
+        description:
+          "Reduce el tamaño de un archivo de PowerPoint comprimiendo las imágenes JPEG y PNG incrustadas. Elige la calidad, compara los tamaños y descarga un PPTX editable desde tu navegador.",
+      },
+      fr: {
+        name: "Compresser un fichier PowerPoint (PPTX)",
+        description:
+          "Réduisez la taille d’un fichier PowerPoint en compressant ses images JPEG et PNG incorporées. Choisissez la qualité, comparez la taille des fichiers et téléchargez un PPTX modifiable depuis votre navigateur.",
+      },
+      he: {
+        name: "דחיסת קובצי PowerPoint ‏(PPTX)",
+        description:
+          "הקטינו קובצי PowerPoint באמצעות דחיסת תמונות JPEG ו־PNG מוטמעות. בחרו איכות תמונה, השוו את גודל הקבצים והורידו קובץ PPTX שאפשר לערוך, ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "PowerPoint (PPTX) कंप्रेसर",
+        description:
+          "एम्बेड की गई JPEG और PNG इमेज कंप्रेस करके PowerPoint फ़ाइल का साइज़ घटाएँ। इमेज क्वालिटी चुनें, फ़ाइल साइज़ की तुलना करें और संपादन योग्य PPTX अपने ब्राउज़र में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompres PowerPoint (PPTX)",
+        description:
+          "Perkecil ukuran berkas PowerPoint dengan mengompres gambar JPEG dan PNG yang disematkan. Pilih kualitas gambar, bandingkan ukuran berkas, dan unduh PPTX yang dapat diedit di browser.",
+      },
+      it: {
+        name: "Comprimi PowerPoint (PPTX)",
+        description:
+          "Riduci le dimensioni dei file PowerPoint comprimendo le immagini JPEG e PNG incorporate. Scegli la qualità, confronta le dimensioni e scarica un PPTX modificabile dal browser.",
+      },
+      ja: {
+        name: "PowerPoint（PPTX）を圧縮",
+        description:
+          "埋め込みのJPEG・PNG画像を圧縮してPowerPointのファイルサイズを小さくします。画質を選び、サイズを比較して、編集可能なPPTXをブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "PowerPoint(PPTX) 압축",
+        description:
+          "포함된 JPEG 및 PNG 이미지를 압축해 PowerPoint 파일 크기를 줄이세요. 이미지 품질을 선택하고 파일 크기를 비교한 뒤 브라우저에서 편집 가능한 PPTX를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Mampatkan PowerPoint (PPTX)",
+        description:
+          "Kecilkan saiz fail PowerPoint dengan memampatkan imej JPEG dan PNG yang dibenamkan. Pilih kualiti imej, bandingkan saiz fail dan muat turun PPTX yang boleh disunting dalam pelayar.",
+      },
+      nl: {
+        name: "PowerPoint comprimeren (PPTX)",
+        description:
+          "Verklein PowerPoint-bestanden door ingesloten JPEG- en PNG-afbeeldingen te comprimeren. Kies de beeldkwaliteit, vergelijk bestandsgroottes en download een bewerkbaar PPTX-bestand.",
+      },
+      no: {
+        name: "Komprimer PowerPoint (PPTX)",
+        description:
+          "Reduser størrelsen på PowerPoint-filer ved å komprimere innebygde JPEG- og PNG-bilder. Velg bildekvalitet, sammenlign filstørrelser og last ned en redigerbar PPTX-fil.",
+      },
+      pl: {
+        name: "Kompresuj prezentacje PowerPoint (PPTX)",
+        description:
+          "Zmniejsz rozmiar pliku PowerPoint przez kompresję osadzonych obrazów JPEG i PNG. Wybierz jakość obrazów, porównaj rozmiary i pobierz edytowalny plik PPTX.",
+      },
+      pt: {
+        name: "Comprimir PowerPoint (PPTX)",
+        description:
+          "Reduza o tamanho de arquivos do PowerPoint compactando as imagens JPEG e PNG incorporadas. Escolha a qualidade, compare os tamanhos e baixe um PPTX editável pelo navegador.",
+      },
+      ru: {
+        name: "Сжатие PowerPoint (PPTX)",
+        description:
+          "Уменьшите размер файла PowerPoint, сжав встроенные изображения JPEG и PNG. Выберите качество, сравните размеры и скачайте редактируемый PPTX прямо в браузере.",
+      },
+      sv: {
+        name: "Komprimera PowerPoint (PPTX)",
+        description:
+          "Minska storleken på en PowerPoint-fil genom att komprimera inbäddade JPEG- och PNG-bilder. Välj bildkvalitet, jämför filstorlekar och ladda ner en redigerbar PPTX-fil.",
+      },
+      th: {
+        name: "บีบอัด PowerPoint (PPTX)",
+        description:
+          "ลดขนาดไฟล์ PowerPoint ด้วยการบีบอัดรูปภาพ JPEG และ PNG ที่ฝังอยู่ เลือกคุณภาพรูปภาพ เปรียบเทียบขนาดไฟล์ และดาวน์โหลด PPTX ที่แก้ไขได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PowerPoint (PPTX) Sıkıştırma",
+        description:
+          "Gömülü JPEG ve PNG görsellerini sıkıştırarak PowerPoint dosyanızın boyutunu küçültün. Görsel kalitesini seçin, dosya boyutlarını karşılaştırın ve düzenlenebilir PPTX dosyasını tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Nén PowerPoint (PPTX)",
+        description:
+          "Giảm dung lượng tệp PowerPoint bằng cách nén ảnh JPEG và PNG được nhúng. Chọn chất lượng ảnh, so sánh dung lượng và tải tệp PPTX có thể chỉnh sửa ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "压缩 PowerPoint（PPTX）",
+        description:
+          "压缩嵌入的 JPEG 和 PNG 图片，减小 PowerPoint 文件大小。选择图片质量、比较文件大小，并在浏览器中下载可编辑的 PPTX。",
+      },
+      "zh-TW": {
+        name: "壓縮 PowerPoint（PPTX）",
+        description:
+          "壓縮內嵌的 JPEG 和 PNG 圖片，縮小 PowerPoint 檔案大小。選擇圖片品質、比較檔案大小，並在瀏覽器中下載可編輯的 PPTX。",
+      },
+    },
+    relatedGroups: ["pptx-presentation"],
+    relatedTools: [
+      "pptx-viewer",
+      "office-media-extractor",
+      "image-size-compressor",
+    ],
+  },
+  {
     slug: "pptx-to-image-converter",
     category: "image",
     secondaryCategories: ["document"],
@@ -155630,6 +155769,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["ppt-presentation"],
     relatedTools: ["ppt-to-pdf-converter"],
+  },
+  "pptx-compressor": {
+    slug: "pptx-compressor",
+    category: "document",
+    icon: "minimize-2",
+    tags: [
+      "powerpoint",
+      "pptx",
+      "compress",
+      "reduce",
+      "file size",
+      "images",
+      "jpg",
+      "png",
+      "presentation",
+    ],
+    locales: {
+      ar: {
+        name: "ضغط ملفات PowerPoint ‏(PPTX)",
+        description:
+          "قلّل حجم ملف PowerPoint بضغط صور JPEG وPNG المضمّنة. اختر جودة الصور، وقارن حجم الملف قبل الضغط وبعده، ونزّل ملف PPTX قابلًا للتحرير من متصفحك.",
+      },
+      de: {
+        name: "PowerPoint komprimieren (PPTX)",
+        description:
+          "Verkleinere PowerPoint-Dateien, indem du eingebettete JPEG- und PNG-Bilder komprimierst. Wähle die Bildqualität, vergleiche die Dateigrößen und lade eine bearbeitbare PPTX herunter.",
+      },
+      en: {
+        name: "Compress PowerPoint (PPTX)",
+        description:
+          "Reduce PowerPoint file size by compressing embedded JPEG and PNG pictures. Choose image quality, compare file sizes, and download an editable PPTX in your browser.",
+      },
+      es: {
+        name: "Comprimir PowerPoint (PPTX)",
+        description:
+          "Reduce el tamaño de un archivo de PowerPoint comprimiendo las imágenes JPEG y PNG incrustadas. Elige la calidad, compara los tamaños y descarga un PPTX editable desde tu navegador.",
+      },
+      fr: {
+        name: "Compresser un fichier PowerPoint (PPTX)",
+        description:
+          "Réduisez la taille d’un fichier PowerPoint en compressant ses images JPEG et PNG incorporées. Choisissez la qualité, comparez la taille des fichiers et téléchargez un PPTX modifiable depuis votre navigateur.",
+      },
+      he: {
+        name: "דחיסת קובצי PowerPoint ‏(PPTX)",
+        description:
+          "הקטינו קובצי PowerPoint באמצעות דחיסת תמונות JPEG ו־PNG מוטמעות. בחרו איכות תמונה, השוו את גודל הקבצים והורידו קובץ PPTX שאפשר לערוך, ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "PowerPoint (PPTX) कंप्रेसर",
+        description:
+          "एम्बेड की गई JPEG और PNG इमेज कंप्रेस करके PowerPoint फ़ाइल का साइज़ घटाएँ। इमेज क्वालिटी चुनें, फ़ाइल साइज़ की तुलना करें और संपादन योग्य PPTX अपने ब्राउज़र में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompres PowerPoint (PPTX)",
+        description:
+          "Perkecil ukuran berkas PowerPoint dengan mengompres gambar JPEG dan PNG yang disematkan. Pilih kualitas gambar, bandingkan ukuran berkas, dan unduh PPTX yang dapat diedit di browser.",
+      },
+      it: {
+        name: "Comprimi PowerPoint (PPTX)",
+        description:
+          "Riduci le dimensioni dei file PowerPoint comprimendo le immagini JPEG e PNG incorporate. Scegli la qualità, confronta le dimensioni e scarica un PPTX modificabile dal browser.",
+      },
+      ja: {
+        name: "PowerPoint（PPTX）を圧縮",
+        description:
+          "埋め込みのJPEG・PNG画像を圧縮してPowerPointのファイルサイズを小さくします。画質を選び、サイズを比較して、編集可能なPPTXをブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "PowerPoint(PPTX) 압축",
+        description:
+          "포함된 JPEG 및 PNG 이미지를 압축해 PowerPoint 파일 크기를 줄이세요. 이미지 품질을 선택하고 파일 크기를 비교한 뒤 브라우저에서 편집 가능한 PPTX를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Mampatkan PowerPoint (PPTX)",
+        description:
+          "Kecilkan saiz fail PowerPoint dengan memampatkan imej JPEG dan PNG yang dibenamkan. Pilih kualiti imej, bandingkan saiz fail dan muat turun PPTX yang boleh disunting dalam pelayar.",
+      },
+      nl: {
+        name: "PowerPoint comprimeren (PPTX)",
+        description:
+          "Verklein PowerPoint-bestanden door ingesloten JPEG- en PNG-afbeeldingen te comprimeren. Kies de beeldkwaliteit, vergelijk bestandsgroottes en download een bewerkbaar PPTX-bestand.",
+      },
+      no: {
+        name: "Komprimer PowerPoint (PPTX)",
+        description:
+          "Reduser størrelsen på PowerPoint-filer ved å komprimere innebygde JPEG- og PNG-bilder. Velg bildekvalitet, sammenlign filstørrelser og last ned en redigerbar PPTX-fil.",
+      },
+      pl: {
+        name: "Kompresuj prezentacje PowerPoint (PPTX)",
+        description:
+          "Zmniejsz rozmiar pliku PowerPoint przez kompresję osadzonych obrazów JPEG i PNG. Wybierz jakość obrazów, porównaj rozmiary i pobierz edytowalny plik PPTX.",
+      },
+      pt: {
+        name: "Comprimir PowerPoint (PPTX)",
+        description:
+          "Reduza o tamanho de arquivos do PowerPoint compactando as imagens JPEG e PNG incorporadas. Escolha a qualidade, compare os tamanhos e baixe um PPTX editável pelo navegador.",
+      },
+      ru: {
+        name: "Сжатие PowerPoint (PPTX)",
+        description:
+          "Уменьшите размер файла PowerPoint, сжав встроенные изображения JPEG и PNG. Выберите качество, сравните размеры и скачайте редактируемый PPTX прямо в браузере.",
+      },
+      sv: {
+        name: "Komprimera PowerPoint (PPTX)",
+        description:
+          "Minska storleken på en PowerPoint-fil genom att komprimera inbäddade JPEG- och PNG-bilder. Välj bildkvalitet, jämför filstorlekar och ladda ner en redigerbar PPTX-fil.",
+      },
+      th: {
+        name: "บีบอัด PowerPoint (PPTX)",
+        description:
+          "ลดขนาดไฟล์ PowerPoint ด้วยการบีบอัดรูปภาพ JPEG และ PNG ที่ฝังอยู่ เลือกคุณภาพรูปภาพ เปรียบเทียบขนาดไฟล์ และดาวน์โหลด PPTX ที่แก้ไขได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PowerPoint (PPTX) Sıkıştırma",
+        description:
+          "Gömülü JPEG ve PNG görsellerini sıkıştırarak PowerPoint dosyanızın boyutunu küçültün. Görsel kalitesini seçin, dosya boyutlarını karşılaştırın ve düzenlenebilir PPTX dosyasını tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Nén PowerPoint (PPTX)",
+        description:
+          "Giảm dung lượng tệp PowerPoint bằng cách nén ảnh JPEG và PNG được nhúng. Chọn chất lượng ảnh, so sánh dung lượng và tải tệp PPTX có thể chỉnh sửa ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "压缩 PowerPoint（PPTX）",
+        description:
+          "压缩嵌入的 JPEG 和 PNG 图片，减小 PowerPoint 文件大小。选择图片质量、比较文件大小，并在浏览器中下载可编辑的 PPTX。",
+      },
+      "zh-TW": {
+        name: "壓縮 PowerPoint（PPTX）",
+        description:
+          "壓縮內嵌的 JPEG 和 PNG 圖片，縮小 PowerPoint 檔案大小。選擇圖片品質、比較檔案大小，並在瀏覽器中下載可編輯的 PPTX。",
+      },
+    },
+    relatedGroups: ["pptx-presentation"],
+    relatedTools: [
+      "pptx-viewer",
+      "office-media-extractor",
+      "image-size-compressor",
+    ],
   },
   "pptx-to-image-converter": {
     slug: "pptx-to-image-converter",

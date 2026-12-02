@@ -2503,6 +2503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ppt-viewer",
   },
   {
+    category: "document",
+    name: "PowerPoint(PPTX) 압축",
+    slug: "pptx-compressor",
+  },
+  {
     category: "image",
     name: "PPTX 이미지 변환기",
     slug: "pptx-to-image-converter",

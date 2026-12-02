@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj en PowerPoint-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp filen här",
+  "imageQuality": "Bildkvalitet",
+  "high": "Hög kvalitet",
+  "balanced": "Balanserad",
+  "small": "Mindre fil",
+  "compress": "Komprimera PPTX",
+  "working": "Komprimerar bilder…",
+  "progress": "Kontrollerar bild {done} av {total}",
+  "download": "Ladda ner komprimerad PPTX",
+  "originalSize": "Ursprunglig storlek",
+  "compressedSize": "Komprimerad storlek",
+  "sizeSaved": "Sparat utrymme",
+  "noPictures": "Presentationen innehåller inga JPEG- eller PNG-bilder att komprimera.",
+  "noSavings": "Inställningen gav ingen mindre PPTX-fil.",
+  "invalid": "Välj en okrypterad PowerPoint-presentation i .pptx-format.",
+  "signed": "Presentationen innehåller en digital signatur. Spara en osignerad kopia innan du komprimerar den.",
+  "failed": "Det gick inte att komprimera presentationen. Öppna den i PowerPoint och försök att spara den på nytt."
+}

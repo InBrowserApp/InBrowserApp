@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih fail PowerPoint",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini",
+  "imageQuality": "Kualiti imej",
+  "high": "Kualiti tinggi",
+  "balanced": "Seimbang",
+  "small": "Fail lebih kecil",
+  "compress": "Mampatkan PPTX",
+  "working": "Sedang memampatkan imej…",
+  "progress": "Sedang menyemak imej {done} daripada {total}",
+  "download": "Muat turun PPTX termampat",
+  "originalSize": "Saiz asal",
+  "compressedSize": "Saiz selepas pemampatan",
+  "sizeSaved": "Pengurangan saiz",
+  "noPictures": "Persembahan ini tidak mengandungi imej JPEG atau PNG untuk dimampatkan.",
+  "noSavings": "Tetapan ini tidak mengurangkan saiz fail PPTX.",
+  "invalid": "Pilih persembahan PowerPoint dalam format .pptx yang tidak disulitkan.",
+  "signed": "Persembahan ini mempunyai tandatangan digital. Simpan salinan tanpa tandatangan sebelum memampatkannya.",
+  "failed": "Persembahan ini tidak dapat dimampatkan. Cuba buka dan simpan semula dalam PowerPoint."
+}

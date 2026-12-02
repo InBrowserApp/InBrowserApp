@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PowerPoint-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder ziehe die Datei hierher",
+  "imageQuality": "Bildqualität",
+  "high": "Hohe Qualität",
+  "balanced": "Ausgewogen",
+  "small": "Kleinere Datei",
+  "compress": "PPTX komprimieren",
+  "working": "Bilder werden komprimiert …",
+  "progress": "Bild {done} von {total} wird geprüft",
+  "download": "Komprimierte PPTX herunterladen",
+  "originalSize": "Ursprüngliche Größe",
+  "compressedSize": "Komprimierte Größe",
+  "sizeSaved": "Einsparung",
+  "noPictures": "Diese Präsentation enthält keine JPEG- oder PNG-Bilder, die sich komprimieren lassen.",
+  "noSavings": "Mit dieser Einstellung wird die PPTX-Datei nicht kleiner.",
+  "invalid": "Wähle eine unverschlüsselte PowerPoint-Präsentation im .pptx-Format.",
+  "signed": "Diese Präsentation enthält eine digitale Signatur. Speichere vor dem Komprimieren eine Kopie ohne Signatur.",
+  "failed": "Die Präsentation konnte nicht komprimiert werden. Öffne sie in PowerPoint und speichere sie erneut."
+}

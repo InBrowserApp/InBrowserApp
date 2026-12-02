@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PowerPointファイルを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "またはここにドロップ",
+  "imageQuality": "画質",
+  "high": "高画質",
+  "balanced": "バランス",
+  "small": "ファイルサイズ優先",
+  "compress": "PPTXを圧縮",
+  "working": "画像を圧縮中…",
+  "progress": "画像を確認中（{done} / {total}）",
+  "download": "圧縮したPPTXをダウンロード",
+  "originalSize": "元のサイズ",
+  "compressedSize": "圧縮後のサイズ",
+  "sizeSaved": "削減サイズ",
+  "noPictures": "このプレゼンテーションに圧縮できるJPEGまたはPNG画像はありません。",
+  "noSavings": "この設定ではPPTXのサイズを小さくできませんでした。",
+  "invalid": "暗号化されていない .pptx 形式のPowerPointプレゼンテーションを選択してください。",
+  "signed": "このプレゼンテーションにはデジタル署名が付いています。圧縮する前に、署名のないコピーを保存してください。",
+  "failed": "プレゼンテーションを圧縮できませんでした。PowerPointで開き直して保存してから、もう一度お試しください。"
+}

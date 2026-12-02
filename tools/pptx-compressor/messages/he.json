@@ -1,0 +1,21 @@
+{
+  "chooseFile": "בחירת קובץ PowerPoint",
+  "changeFile": "החלפת קובץ",
+  "dropHint": "או גררו לכאן קובץ",
+  "imageQuality": "איכות תמונה",
+  "high": "איכות גבוהה",
+  "balanced": "מאוזנת",
+  "small": "קובץ קטן יותר",
+  "compress": "דחיסת PPTX",
+  "working": "התמונות נדחסות…",
+  "progress": "בדיקת תמונה {done} מתוך {total}",
+  "download": "הורדת PPTX דחוס",
+  "originalSize": "גודל מקורי",
+  "compressedSize": "גודל לאחר הדחיסה",
+  "sizeSaved": "חיסכון בגודל הקובץ",
+  "noPictures": "אין במצגת תמונות JPEG או PNG שאפשר לדחוס.",
+  "noSavings": "ההגדרה הזאת לא הקטינה את קובץ ה־PPTX.",
+  "invalid": "בחרו מצגת PowerPoint בפורמט PPTX שאינה מוצפנת.",
+  "signed": "המצגת כוללת חתימה דיגיטלית. שמרו עותק ללא חתימה לפני הדחיסה.",
+  "failed": "לא ניתן לדחוס את המצגת. נסו לפתוח אותה ב־PowerPoint ולשמור אותה מחדש."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇 PowerPoint 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖曳至此",
+  "imageQuality": "圖片品質",
+  "high": "高畫質",
+  "balanced": "平衡",
+  "small": "較小檔案",
+  "compress": "壓縮 PPTX",
+  "working": "正在壓縮圖片…",
+  "progress": "正在檢查第 {done} 張圖片，共 {total} 張",
+  "download": "下載壓縮後的 PPTX",
+  "originalSize": "原始大小",
+  "compressedSize": "壓縮後大小",
+  "sizeSaved": "節省的空間",
+  "noPictures": "此簡報沒有可壓縮的 JPEG 或 PNG 圖片。",
+  "noSavings": "此設定未能縮小 PPTX 檔案。",
+  "invalid": "請選擇未加密的 .pptx 格式 PowerPoint 簡報。",
+  "signed": "此簡報包含數位簽章。請先儲存一份未簽署的副本，再進行壓縮。",
+  "failed": "無法壓縮此簡報。請嘗試在 PowerPoint 中重新開啟並儲存。"
+}

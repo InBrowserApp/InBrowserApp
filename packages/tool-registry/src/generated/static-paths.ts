@@ -46002,6 +46002,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pptx-compressor",
+    language: "ar",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "de",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "en",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "es",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "fr",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "he",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "hi",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "id",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "it",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "ja",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "ko",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "ms",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "nl",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "no",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "pl",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "pt",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "ru",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "sv",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "th",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "tr",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "vi",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "zh-CN",
+  },
+  {
+    slug: "pptx-compressor",
+    language: "zh-TW",
+  },
+  {
     slug: "pptx-to-image-converter",
     language: "ar",
   },
