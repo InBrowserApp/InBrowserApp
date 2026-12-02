@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Trích xuất dữ liệu hóa đơn OFD",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "Trình chuyển đổi OFD sang PDF",
     slug: "ofd-to-pdf-converter",
   },

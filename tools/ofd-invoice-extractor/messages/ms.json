@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih invois OFD",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini",
+  "reading": "Sedang membaca data invois…",
+  "invalid": "Fail OFD ini tidak dapat dibuka. Cuba muat turun semula fail asal.",
+  "unsupported": "Data invois yang disokong tidak ditemui. Pilih invois OFD asal dengan data berstruktur.",
+  "results": "Butiran invois",
+  "invoiceNumber": "Nombor invois",
+  "invoiceCode": "Kod invois",
+  "issueDate": "Tarikh dikeluarkan",
+  "buyerName": "Nama pembeli",
+  "buyerTaxId": "Nombor pengenalan cukai pembeli",
+  "sellerName": "Nama penjual",
+  "sellerTaxId": "Nombor pengenalan cukai penjual",
+  "netAmount": "Amaun sebelum cukai",
+  "taxAmount": "Amaun cukai",
+  "totalAmount": "Jumlah termasuk cukai",
+  "copyDetails": "Salin butiran",
+  "copied": "Disalin",
+  "copyFailed": "Butiran invois tidak dapat disalin",
+  "downloadJson": "Muat turun JSON"
+}

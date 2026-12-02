@@ -60278,6 +60278,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ofd-invoice-extractor",
+    category: "document",
+    icon: "file-text",
+    tags: [
+      "ofd",
+      "invoice",
+      "vat",
+      "chinese",
+      "tax",
+      "invoice number",
+      "extract",
+      "json",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج بيانات فواتير OFD",
+        description:
+          "استخرج رقم الفاتورة وتاريخها وبيانات المشتري والبائع والضريبة والإجمالي من فواتير ضريبة القيمة المضافة الصادرة في الصين بصيغة OFD. انسخ الحقول أو نزّل ملف JSON دون رفع الفاتورة.",
+      },
+      de: {
+        name: "Rechnungsdaten aus OFD extrahieren",
+        description:
+          "Lies Rechnungsnummer, Datum, Käufer, Verkäufer, Steuer und Gesamtbetrag aus chinesischen Mehrwertsteuerrechnungen im OFD-Format aus. Kopiere die Felder oder lade eine JSON-Datei herunter. Kein Upload nötig.",
+      },
+      en: {
+        name: "OFD Invoice Data Extractor",
+        description:
+          "Extract the invoice number, date, buyer, seller, tax and total from Chinese VAT invoices in OFD format. Copy fields or download JSON without uploading the file.",
+      },
+      es: {
+        name: "Extraer datos de facturas OFD",
+        description:
+          "Extrae el número, la fecha, el comprador, el vendedor, el impuesto y el total de facturas chinas de IVA en formato OFD. Copia los datos o descarga un JSON sin subir el archivo.",
+      },
+      fr: {
+        name: "Extraire les données des factures OFD",
+        description:
+          "Extrayez le numéro, la date, l’acheteur, le vendeur, la taxe et le total des factures de TVA chinoises au format OFD. Copiez les données ou téléchargez un fichier JSON sans envoyer l’original.",
+      },
+      he: {
+        name: "חילוץ נתונים מחשבוניות OFD",
+        description:
+          "חלצו את מספר החשבונית, התאריך, פרטי הקונה והמוכר, המס והסכום הכולל מחשבוניות מע״מ שהונפקו בסין בפורמט OFD. העתיקו שדות או הורידו קובץ JSON בלי להעלות את החשבונית.",
+      },
+      hi: {
+        name: "OFD चालान से डेटा निकालें",
+        description:
+          "चीन के मूल्य वर्धित कर (VAT) वाले OFD चालान से चालान नंबर, तारीख, खरीदार, विक्रेता, टैक्स और कुल राशि निकालें। फ़ाइल अपलोड किए बिना फ़ील्ड कॉपी करें या JSON डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak Data Faktur OFD",
+        description:
+          "Ekstrak nomor faktur, tanggal, pembeli, penjual, pajak, dan total dari faktur pajak PPN Tiongkok berformat OFD. Salin data atau unduh JSON tanpa mengunggah berkas.",
+      },
+      it: {
+        name: "Estrai dati dalle fatture OFD",
+        description:
+          "Estrai numero, data, acquirente, venditore, imposta e totale dalle fatture IVA cinesi in formato OFD. Copia i dati o scarica un file JSON senza caricare l’originale.",
+      },
+      ja: {
+        name: "OFD発票データ抽出",
+        description:
+          "中国の増値税発票（OFD形式）から発票番号、発行日、買い手、売り手、税額、税込合計を抽出します。ファイルをアップロードせずに項目をコピーするか、JSONをダウンロードできます。",
+      },
+      ko: {
+        name: "OFD 파피아오(중국 세금계산서) 정보 추출",
+        description:
+          "OFD 형식의 중국 증치세 파피아오에서 파피아오 번호, 발행일, 구매자, 판매자, 세액과 세금 포함 합계를 추출하세요. 파일을 업로드하지 않고 항목을 복사하거나 JSON으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Data Invois OFD",
+        description:
+          "Ekstrak nombor invois, tarikh, pembeli, penjual, cukai dan jumlah daripada invois cukai nilai tambah China dalam format OFD. Salin butiran atau muat turun JSON tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "Factuurgegevens uit OFD halen",
+        description:
+          "Haal het factuurnummer, de datum, koper, verkoper, btw en het totaal uit Chinese btw-facturen in OFD-formaat. Kopieer de velden of download JSON zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "Hent fakturaopplysninger fra OFD",
+        description:
+          "Hent fakturanummer, dato, kjøper, selger, merverdiavgift og totalbeløp fra kinesiske mva-fakturaer i OFD-format. Kopier feltene eller last ned JSON uten å laste opp filen.",
+      },
+      pl: {
+        name: "Wyodrębnij dane faktury OFD",
+        description:
+          "Odczytaj numer faktury, datę, dane nabywcy i sprzedawcy, podatek oraz kwotę łączną z chińskich faktur VAT w formacie OFD. Skopiuj dane lub pobierz JSON bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Extrair dados de faturas OFD",
+        description:
+          "Extraia número, data, comprador, vendedor, imposto e total de faturas chinesas de IVA no formato OFD. Copie os dados ou baixe um JSON sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Извлечение данных счетов-фактур OFD",
+        description:
+          "Извлекайте номер, дату, данные покупателя и продавца, сумму налога и итог из китайских счетов-фактур по НДС в формате OFD. Копируйте данные или скачивайте JSON без отправки файла на сервер.",
+      },
+      sv: {
+        name: "Extrahera fakturauppgifter från OFD",
+        description:
+          "Hämta fakturanummer, datum, köpare, säljare, moms och totalbelopp från kinesiska momsfakturor i OFD-format. Kopiera uppgifterna eller ladda ner JSON utan att ladda upp filen.",
+      },
+      th: {
+        name: "ดึงข้อมูลใบกำกับภาษี OFD",
+        description:
+          "ดึงเลขที่ใบกำกับภาษี วันที่ออก ผู้ซื้อ ผู้ขาย ภาษี และยอดรวมจากใบกำกับภาษีมูลค่าเพิ่มของจีนรูปแบบ OFD คัดลอกข้อมูลหรือดาวน์โหลด JSON โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "OFD Fatura Verilerini Çıkarma",
+        description:
+          "Çin’de düzenlenen OFD biçimindeki KDV faturalarından fatura numarasını, tarihi, alıcıyı, satıcıyı, vergiyi ve toplam tutarı çıkarın. Dosyayı yüklemeden alanları kopyalayın veya JSON indirin.",
+      },
+      vi: {
+        name: "Trích xuất dữ liệu hóa đơn OFD",
+        description:
+          "Trích xuất số hóa đơn, ngày lập, bên mua, bên bán, tiền thuế và tổng tiền từ hóa đơn thuế GTGT của Trung Quốc ở định dạng OFD. Sao chép dữ liệu hoặc tải JSON mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "OFD 发票信息提取",
+        description:
+          "从 OFD 格式的中国增值税发票中提取发票号码、开票日期、购买方、销售方、税额和价税合计。无需上传文件，即可复制信息或下载 JSON。",
+      },
+      "zh-TW": {
+        name: "OFD 發票資訊擷取",
+        description:
+          "從 OFD 格式的中國增值稅發票擷取發票號碼、開票日期、購買方、銷售方、稅額和價稅合計。無須上傳檔案，即可複製欄位或下載 JSON。",
+      },
+    },
+  },
+  {
     slug: "ofd-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],

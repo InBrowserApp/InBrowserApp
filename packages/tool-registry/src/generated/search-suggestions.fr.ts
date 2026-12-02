@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Extraire les données des factures OFD",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "Convertisseur OFD en PDF",
     slug: "ofd-to-pdf-converter",
   },

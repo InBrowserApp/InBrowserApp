@@ -1,0 +1,4 @@
+{
+  "name": "Ekstrak Data Faktur OFD",
+  "description": "Ekstrak nomor faktur, tanggal, pembeli, penjual, pajak, dan total dari faktur pajak PPN Tiongkok berformat OFD. Salin data atau unduh JSON tanpa mengunggah berkas."
+}

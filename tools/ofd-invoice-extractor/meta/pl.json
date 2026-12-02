@@ -1,0 +1,4 @@
+{
+  "name": "Wyodrębnij dane faktury OFD",
+  "description": "Odczytaj numer faktury, datę, dane nabywcy i sprzedawcy, podatek oraz kwotę łączną z chińskich faktur VAT w formacie OFD. Skopiuj dane lub pobierz JSON bez przesyłania pliku."
+}

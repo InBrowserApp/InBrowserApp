@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choose an OFD invoice",
+  "changeFile": "Change file",
+  "dropHint": "Or drop it here",
+  "reading": "Reading invoice data…",
+  "invalid": "Could not open this OFD file. Try downloading the original again.",
+  "unsupported": "No supported invoice data was found. Choose an original OFD invoice with structured data.",
+  "results": "Invoice details",
+  "invoiceNumber": "Invoice number",
+  "invoiceCode": "Invoice code",
+  "issueDate": "Issue date",
+  "buyerName": "Buyer name",
+  "buyerTaxId": "Buyer tax ID",
+  "sellerName": "Seller name",
+  "sellerTaxId": "Seller tax ID",
+  "netAmount": "Amount before tax",
+  "taxAmount": "Tax amount",
+  "totalAmount": "Total with tax",
+  "copyDetails": "Copy details",
+  "copied": "Copied",
+  "copyFailed": "Could not copy the invoice details",
+  "downloadJson": "Download JSON"
+}

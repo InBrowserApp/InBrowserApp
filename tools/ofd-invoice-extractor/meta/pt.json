@@ -1,0 +1,4 @@
+{
+  "name": "Extrair dados de faturas OFD",
+  "description": "Extraia número, data, comprador, vendedor, imposto e total de faturas chinesas de IVA no formato OFD. Copie os dados ou baixe um JSON sem enviar o arquivo."
+}

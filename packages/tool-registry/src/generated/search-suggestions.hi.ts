@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "OFD चालान से डेटा निकालें",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "OFD से PDF कन्वर्टर",
     slug: "ofd-to-pdf-converter",
   },

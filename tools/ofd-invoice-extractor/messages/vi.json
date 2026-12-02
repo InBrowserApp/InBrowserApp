@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Chọn hóa đơn OFD",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây",
+  "reading": "Đang đọc dữ liệu hóa đơn…",
+  "invalid": "Không mở được tệp OFD này. Hãy thử tải lại tệp gốc.",
+  "unsupported": "Không tìm thấy dữ liệu hóa đơn được hỗ trợ. Hãy chọn tệp hóa đơn OFD gốc chứa dữ liệu có cấu trúc.",
+  "results": "Chi tiết hóa đơn",
+  "invoiceNumber": "Số hóa đơn",
+  "invoiceCode": "Mã hóa đơn",
+  "issueDate": "Ngày lập hóa đơn",
+  "buyerName": "Tên bên mua",
+  "buyerTaxId": "Mã số thuế bên mua",
+  "sellerName": "Tên bên bán",
+  "sellerTaxId": "Mã số thuế bên bán",
+  "netAmount": "Số tiền trước thuế",
+  "taxAmount": "Tiền thuế",
+  "totalAmount": "Tổng tiền đã gồm thuế",
+  "copyDetails": "Sao chép chi tiết",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được chi tiết hóa đơn",
+  "downloadJson": "Tải JSON xuống"
+}

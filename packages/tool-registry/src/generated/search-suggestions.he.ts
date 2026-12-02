@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "חילוץ נתונים מחשבוניות OFD",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "ממיר OFD ל־PDF",
     slug: "ofd-to-pdf-converter",
   },

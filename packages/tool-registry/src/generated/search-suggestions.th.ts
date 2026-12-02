@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ดึงข้อมูลใบกำกับภาษี OFD",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "โปรแกรมแปลง OFD เป็น PDF",
     slug: "ofd-to-pdf-converter",
   },

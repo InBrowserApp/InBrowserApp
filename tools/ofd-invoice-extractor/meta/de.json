@@ -1,0 +1,4 @@
+{
+  "name": "Rechnungsdaten aus OFD extrahieren",
+  "description": "Lies Rechnungsnummer, Datum, Käufer, Verkäufer, Steuer und Gesamtbetrag aus chinesischen Mehrwertsteuerrechnungen im OFD-Format aus. Kopiere die Felder oder lade eine JSON-Datei herunter. Kein Upload nötig."
+}

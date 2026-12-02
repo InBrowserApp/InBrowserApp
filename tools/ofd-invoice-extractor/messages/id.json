@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih faktur OFD",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Atau seret berkas ke sini",
+  "reading": "Membaca data faktur…",
+  "invalid": "Berkas OFD ini tidak dapat dibuka. Coba unduh ulang berkas asli.",
+  "unsupported": "Data faktur yang didukung tidak ditemukan. Pilih faktur OFD asli yang berisi data terstruktur.",
+  "results": "Detail faktur",
+  "invoiceNumber": "Nomor faktur",
+  "invoiceCode": "Kode faktur",
+  "issueDate": "Tanggal penerbitan",
+  "buyerName": "Nama pembeli",
+  "buyerTaxId": "Nomor identifikasi pajak pembeli",
+  "sellerName": "Nama penjual",
+  "sellerTaxId": "Nomor identifikasi pajak penjual",
+  "netAmount": "Jumlah sebelum pajak",
+  "taxAmount": "Jumlah pajak",
+  "totalAmount": "Total termasuk pajak",
+  "copyDetails": "Salin detail",
+  "copied": "Disalin",
+  "copyFailed": "Detail faktur tidak dapat disalin",
+  "downloadJson": "Unduh JSON"
+}

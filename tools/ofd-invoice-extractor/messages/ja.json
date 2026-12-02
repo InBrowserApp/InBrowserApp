@@ -1,0 +1,23 @@
+{
+  "chooseFile": "OFD発票を選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "またはここにドロップ",
+  "reading": "発票データを読み込み中…",
+  "invalid": "このOFDファイルを開けませんでした。元のファイルをもう一度ダウンロードしてください。",
+  "unsupported": "対応する発票データが見つかりませんでした。構造化データを含む元のOFD発票を選択してください。",
+  "results": "発票の詳細",
+  "invoiceNumber": "発票番号",
+  "invoiceCode": "発票コード",
+  "issueDate": "発行日",
+  "buyerName": "買い手の名称",
+  "buyerTaxId": "買い手の納税者識別番号",
+  "sellerName": "売り手の名称",
+  "sellerTaxId": "売り手の納税者識別番号",
+  "netAmount": "税抜金額",
+  "taxAmount": "税額",
+  "totalAmount": "税込合計",
+  "copyDetails": "詳細をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "発票の詳細をコピーできませんでした",
+  "downloadJson": "JSONをダウンロード"
+}

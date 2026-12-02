@@ -477,6 +477,7 @@
     "@tool/odt-docx-converter": "workspace:*",
     "@tool/odt-to-pdf-converter": "workspace:*",
     "@tool/odt-viewer": "workspace:*",
+    "@tool/ofd-invoice-extractor": "workspace:*",
     "@tool/ofd-to-pdf-converter": "workspace:*",
     "@tool/ofd-viewer": "workspace:*",
     "@tool/office-media-extractor": "workspace:*",

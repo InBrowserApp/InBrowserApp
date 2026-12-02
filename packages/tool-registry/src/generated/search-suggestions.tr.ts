@@ -2354,6 +2354,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "OFD Fatura Verilerini Çıkarma",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "OFD’den PDF’ye Dönüştürücü",
     slug: "ofd-to-pdf-converter",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Hent fakturaopplysninger fra OFD",
+  "description": "Hent fakturanummer, dato, kjøper, selger, merverdiavgift og totalbeløp fra kinesiske mva-fakturaer i OFD-format. Kopier feltene eller last ned JSON uten å laste opp filen."
+}

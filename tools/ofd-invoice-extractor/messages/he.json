@@ -1,0 +1,23 @@
+{
+  "chooseFile": "בחירת חשבונית OFD",
+  "changeFile": "החלפת קובץ",
+  "dropHint": "או גררו לכאן קובץ",
+  "reading": "נתוני החשבונית נקראים…",
+  "invalid": "לא ניתן לפתוח את קובץ ה־OFD. נסו להוריד שוב את הקובץ המקורי.",
+  "unsupported": "לא נמצאו נתוני חשבונית נתמכים. בחרו חשבונית OFD מקורית עם נתונים מובנים.",
+  "results": "פרטי החשבונית",
+  "invoiceNumber": "מספר חשבונית",
+  "invoiceCode": "קוד חשבונית",
+  "issueDate": "תאריך הנפקה",
+  "buyerName": "שם הקונה",
+  "buyerTaxId": "מספר זיהוי מס של הקונה",
+  "sellerName": "שם המוכר",
+  "sellerTaxId": "מספר זיהוי מס של המוכר",
+  "netAmount": "סכום לפני מס",
+  "taxAmount": "סכום המס",
+  "totalAmount": "סך הכול כולל מס",
+  "copyDetails": "העתקת פרטים",
+  "copied": "הועתק",
+  "copyFailed": "לא ניתן להעתיק את פרטי החשבונית",
+  "downloadJson": "הורדת JSON"
+}
