@@ -1,0 +1,22 @@
+{
+  "algorithm": "Algorytm",
+  "setup": "Ruchy początkowe (opcjonalnie)",
+  "setupHint": "Narzędzie wykonuje je na ułożonej kostce przed odtworzeniem algorytmu.",
+  "apply": "Zastosuj ruchy",
+  "example": "Wypróbuj przykład",
+  "cube": "Podgląd kostki",
+  "dragHint": "Przeciągnij kostkę, aby zmienić kąt widzenia.",
+  "loading": "Wczytywanie kostki…",
+  "loadError": "Nie udało się wczytać kostki. Odśwież stronę, aby spróbować ponownie.",
+  "play": "Odtwórz",
+  "pause": "Wstrzymaj",
+  "restart": "Wróć do początku",
+  "previous": "Poprzedni ruch",
+  "next": "Następny ruch",
+  "speed": "Prędkość",
+  "position": "Ruch {current} z {total}",
+  "invalid": "Sprawdź notację. Możesz wpisać na przykład R U R′ U′.",
+  "unsupported": "Nie rozpoznano ruchu {move} dla kostki 3×3.",
+  "tooLong": "Sekwencja po rozwinięciu jest za długa. Zastosuj krótszy fragment.",
+  "source": "Kod źródłowy cubing.js (MPL 2.0)"
+}

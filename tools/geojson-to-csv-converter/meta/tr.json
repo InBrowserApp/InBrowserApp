@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON’dan CSV’ye Dönüştürücü",
+  "description": "GeoJSON Feature veya FeatureCollection özniteliklerini CSV’ye aktarın. Öznitelik tablosunu önizleyin ve her coğrafi detay için bir satır içeren UTF-8 dosyasını indirin."
+}

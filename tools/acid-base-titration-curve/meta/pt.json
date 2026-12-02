@@ -1,0 +1,4 @@
+{
+  "name": "Simulador de curvas de titulação ácido-base",
+  "description": "Veja como o pH varia com o volume de titulante adicionado a ácidos ou bases fortes e fracos. Ajuste os volumes e as concentrações, encontre o ponto de equivalência e baixe a curva em CSV."
+}

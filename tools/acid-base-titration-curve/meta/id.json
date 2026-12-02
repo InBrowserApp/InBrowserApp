@@ -1,0 +1,4 @@
+{
+  "name": "Simulator Kurva Titrasi Asam-Basa",
+  "description": "Buat kurva pH terhadap volume titran untuk titrasi asam atau basa kuat maupun lemah. Ubah volume dan konsentrasi, temukan titik ekuivalen, lalu unduh kurva sebagai CSV."
+}

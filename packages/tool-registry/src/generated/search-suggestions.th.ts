@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "ตัวจำลองกราฟไทเทรตกรด–เบส",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "แฮช Adler-32 ข้อความหรือไฟล์",
     slug: "adler32-hash-text-or-file",
@@ -848,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dnslink-generator-checker",
   },
   {
+    category: "document",
+    name: "โปรแกรมแปลง DOC เป็น DOCX",
+    slug: "doc-to-docx-converter",
+  },
+  {
     category: "developer",
     name: "ตัวตรวจสอบ Docker Compose",
     slug: "docker-compose-validator",
@@ -1171,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "ลดความซับซ้อน GeoJSON",
     slug: "geojson-simplifier",
+  },
+  {
+    category: "geo",
+    name: "เครื่องมือแปลง GeoJSON เป็น CSV",
+    slug: "geojson-to-csv-converter",
   },
   {
     category: "geo",
@@ -2314,6 +2329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "เครื่องมือคำนวณอัตราขยายออปแอมป์",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "เครื่องมือเปรียบเทียบ OpenAPI",
     slug: "openapi-diff",
   },
@@ -2768,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
+    category: "misc",
+    name: "แอนิเมชันสูตรรูบิค",
+    slug: "rubiks-cube-algorithm-animator",
+  },
+  {
     category: "developer",
     name: "โปรแกรมจัดการไฟล์ S3",
     slug: "s3-file-manager",
@@ -3048,6 +3073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "เครื่องมือแก้ไขสตอรี่บอร์ด",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "โปรแกรมแปลงคำบรรยาย",
     slug: "subtitle-converter",
@@ -3141,6 +3171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "เครื่องมือแก้ไข TextGrid",
     slug: "textgrid-editor",
+  },
+  {
+    category: "3d-cad",
+    name: "เครื่องมือวางผังปูกระเบื้อง",
+    slug: "tile-layout-planner",
   },
   {
     category: "time",
@@ -3366,6 +3401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "บีบอัดวิดีโอ",
     slug: "video-compressor",
+  },
+  {
+    category: "video",
+    name: "ครอบตัดและหมุนวิดีโอ",
+    slug: "video-cropper",
   },
   {
     category: "video",

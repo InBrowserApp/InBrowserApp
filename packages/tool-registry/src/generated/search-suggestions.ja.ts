@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "酸塩基滴定曲線シミュレーター",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "Adler-32 ハッシュ テキストまたはファイル",
     slug: "adler32-hash-text-or-file",
@@ -848,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dnslink-generator-checker",
   },
   {
+    category: "document",
+    name: "DOCからDOCXへの変換ツール",
+    slug: "doc-to-docx-converter",
+  },
+  {
     category: "developer",
     name: "Docker Compose バリデーター",
     slug: "docker-compose-validator",
@@ -1171,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoJSONジオメトリの簡素化",
     slug: "geojson-simplifier",
+  },
+  {
+    category: "geo",
+    name: "GeoJSON → CSV 変換",
+    slug: "geojson-to-csv-converter",
   },
   {
     category: "geo",
@@ -2314,6 +2329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "オペアンプ利得計算ツール",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "OpenAPI 差分比較",
     slug: "openapi-diff",
   },
@@ -2768,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
+    category: "misc",
+    name: "ルービックキューブ手順アニメーション",
+    slug: "rubiks-cube-algorithm-animator",
+  },
+  {
     category: "developer",
     name: "S3 ファイルマネージャー",
     slug: "s3-file-manager",
@@ -3048,6 +3073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "絵コンテエディター",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "字幕コンバーター",
     slug: "subtitle-converter",
@@ -3141,6 +3171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "TextGridエディター",
     slug: "textgrid-editor",
+  },
+  {
+    category: "3d-cad",
+    name: "タイル割り付けプランナー",
+    slug: "tile-layout-planner",
   },
   {
     category: "time",
@@ -3366,6 +3401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "動画圧縮",
     slug: "video-compressor",
+  },
+  {
+    category: "video",
+    name: "動画の画面切り抜き・回転",
+    slug: "video-cropper",
   },
   {
     category: "video",

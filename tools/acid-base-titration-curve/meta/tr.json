@@ -1,0 +1,4 @@
+{
+  "name": "Asit-Baz Titrasyon Eğrisi Simülatörü",
+  "description": "Kuvvetli ve zayıf asitlerin veya bazların pH eğrisini eklenen titrant hacmine göre çizin. Hacimleri ve derişimleri değiştirin, eşdeğerlik noktasını bulun ve eğriyi CSV olarak indirin."
+}

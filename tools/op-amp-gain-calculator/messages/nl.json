@@ -1,0 +1,39 @@
+{
+  "circuit": "Versterkerschakeling",
+  "topology": "Schakeling",
+  "topologies": {
+    "inverting": "Inverterende versterker",
+    "nonInverting": "Niet-inverterende versterker",
+    "follower": "Spanningsvolger"
+  },
+  "reset": "Terugzetten",
+  "mode": "Berekenen",
+  "modes": {
+    "gain": "Versterking met terugkoppeling",
+    "feedback": "Terugkoppelweerstand"
+  },
+  "inputResistor": "Ingangsweerstand",
+  "groundResistor": "Referentieweerstand",
+  "feedbackResistor": "Terugkoppelweerstand",
+  "unit": "Eenheid voor {quantity}",
+  "targetGain": "Gewenste versterking",
+  "inputVoltage": "Ingangsspanning",
+  "referenceVoltage": "Referentiespanning",
+  "swing": "Uitgangsspanningsbereik",
+  "low": "Ondergrens",
+  "high": "Bovengrens",
+  "invalidResistors": "Voer een positieve ingangs- of referentieweerstand in en een terugkoppelweerstand van nul of hoger.",
+  "invalidInvertingGain": "Voer voor de inverterende schakeling een versterking van nul of lager in.",
+  "invalidNonInvertingGain": "Voer voor de niet-inverterende schakeling een versterking van minstens 1 in.",
+  "invalidVoltages": "Voer voor elke spanning een getal in.",
+  "invalidLimits": "De ondergrens van de uitgangsspanning moet lager zijn dan de bovengrens.",
+  "calculationRange": "De waarden vallen buiten het rekenbereik.",
+  "results": "Versterking en uitgangsspanning",
+  "gain": "Versterking met terugkoppeling",
+  "idealOutput": "Ideale uitgangsspanning",
+  "limitedOutput": "Begrensde uitgangsspanning",
+  "withinLimits": "Binnen het uitgangsspanningsbereik",
+  "clipsLow": "Begrensd op de ondergrens",
+  "clipsHigh": "Begrensd op de bovengrens",
+  "exactFeedback": "Benodigde terugkoppelweerstand"
+}

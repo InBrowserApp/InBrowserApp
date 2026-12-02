@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON 转 CSV 转换器",
+  "description": "将 GeoJSON Feature 或 FeatureCollection 的属性导出为 CSV。预览属性表并下载 UTF-8 文件，每个要素占一行。"
+}

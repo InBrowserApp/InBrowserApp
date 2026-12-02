@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Chọn tệp DOC",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây",
+  "convert": "Chuyển sang DOCX",
+  "download": "Tải DOCX xuống",
+  "cancel": "Hủy",
+  "opening": "Đang mở tài liệu…",
+  "engineLoading": "Đang tải bộ chuyển đổi…",
+  "converting": "Đang chuyển sang DOCX…",
+  "invalid": "Không chuyển đổi được tài liệu này. Hãy chọn tệp .doc hợp lệ của Word 97–2003.",
+  "protected": "Tài liệu này cần mật khẩu để mở. Trước tiên, hãy lưu bản sao không mã hóa.",
+  "unsupported": "Tệp này dùng định dạng hoặc nội dung liên kết chưa được hỗ trợ. Hãy lưu bản sao .doc ở định dạng Word 97–2003 trên thiết bị rồi thử lại.",
+  "resource": "Trình duyệt đã hết bộ nhớ trong khi chuyển đổi tệp. Hãy thử tài liệu nhỏ hơn.",
+  "engineUnavailable": "Không tải được bộ chuyển đổi. Hãy thử tải lại trang bằng trình duyệt phiên bản mới."
+}

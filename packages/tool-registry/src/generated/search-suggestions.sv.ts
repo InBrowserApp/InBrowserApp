@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "Simulator för syra-bastitrering",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "Adler-32-hash text eller fil",
     slug: "adler32-hash-text-or-file",
@@ -848,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dnslink-generator-checker",
   },
   {
+    category: "document",
+    name: "Konvertera DOC till DOCX",
+    slug: "doc-to-docx-converter",
+  },
+  {
     category: "developer",
     name: "Docker Compose-validerare",
     slug: "docker-compose-validator",
@@ -1171,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Förenkla GeoJSON",
     slug: "geojson-simplifier",
+  },
+  {
+    category: "geo",
+    name: "GeoJSON till CSV-konverterare",
+    slug: "geojson-to-csv-converter",
   },
   {
     category: "geo",
@@ -2314,6 +2329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Beräkna förstärkning för operationsförstärkare",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "OpenAPI-jämförelse",
     slug: "openapi-diff",
   },
@@ -2768,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
+    category: "misc",
+    name: "Animera algoritmer för Rubiks kub",
+    slug: "rubiks-cube-algorithm-animator",
+  },
+  {
     category: "developer",
     name: "Filhanterare för S3",
     slug: "s3-file-manager",
@@ -3048,6 +3073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "Redigerare för storyboard",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "Undertextkonverterare",
     slug: "subtitle-converter",
@@ -3141,6 +3171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "TextGrid-redigerare",
     slug: "textgrid-editor",
+  },
+  {
+    category: "3d-cad",
+    name: "Kakel- och klinkerplanerare",
+    slug: "tile-layout-planner",
   },
   {
     category: "time",
@@ -3366,6 +3401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Videokomprimering",
     slug: "video-compressor",
+  },
+  {
+    category: "video",
+    name: "Beskär och rotera video",
+    slug: "video-cropper",
   },
   {
     category: "video",

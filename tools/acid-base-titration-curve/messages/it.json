@@ -1,0 +1,33 @@
+{
+  "mode": "Tipo di titolazione",
+  "presets": {
+    "strongAcid": "Acido forte con base forte",
+    "weakAcid": "Acido debole con base forte",
+    "weakBase": "Base debole con acido forte"
+  },
+  "sampleVolume": "Volume del campione",
+  "sampleConcentration": "Concentrazione del campione",
+  "titrantConcentration": "Concentrazione del titolante",
+  "acidPKa": "pKₐ dell’acido",
+  "basePKb": "pKᵦ della base",
+  "invalid": "Inserisci un valore compreso tra {min} e {max}.",
+  "addedVolume": "Volume di titolante aggiunto",
+  "currentPh": "pH attuale",
+  "equivalence": "Punto di equivalenza",
+  "halfEquivalence": "Punto di semiequivalenza",
+  "start": "Inizio",
+  "chart": "Curva di titolazione con il pH in funzione del volume di titolante aggiunto",
+  "download": "Scarica CSV",
+  "reset": "Ripristina i valori iniziali",
+  "article": {
+    "plotTitle": "Tracciare una curva di titolazione acido-base",
+    "plotBody": "Scegli il tipo di titolazione. La prima sostanza è il campione e la seconda è il titolante. Modifica il volume del campione o una delle due concentrazioni molari per osservare come cambia la curva. Puoi variare anche il pKₐ di un acido debole o il pKᵦ di una base debole. Sposta il cursore o seleziona un punto sulla curva per leggere il pH a quel volume. Scarica CSV salva la curva in due colonne di valori numerici da usare in un foglio di calcolo.",
+    "equivalenceTitle": "Leggere il punto di equivalenza e la zona tampone",
+    "equivalenceBody": "Al punto di equivalenza, le moli di titolante aggiunte coincidono con le moli iniziali di campione perché la reazione avviene in rapporto 1:1. Un acido forte e una base forte danno un pH di 7 a 25 °C. La base coniugata di un acido debole fa aumentare il pH all’equivalenza, mentre l’acido coniugato di una base debole lo fa diminuire. In una tipica zona tampone, al punto di semiequivalenza il pH è circa pari al pKₐ per un acido debole e a 14 meno il pKᵦ per una base debole. Il punto finale corrisponde al viraggio di colore dell’indicatore e può verificarsi a un volume diverso.",
+    "exampleTitle": "Provare con acido acetico e idrossido di sodio",
+    "exampleBody": "Scegli Acido debole con base forte e mantieni i valori predefiniti di 25 mL per il volume del campione e di 0,100 mol/L per entrambe le soluzioni. A 12,5 mL il pH è circa 4,75. La curva raggiunge il punto di equivalenza a 25 mL, con un pH di circa 8,72. Seleziona Acido forte con base forte per ritrovare lo stesso volume di equivalenza, con pH 7.",
+    "modelTitle": "Su quali ipotesi si basa il calcolo",
+    "modelBody": "Il simulatore risolve le equazioni del bilancio di carica e dell’equilibrio acido-base in una soluzione acquosa ideale a 25 °C. Tiene conto della diluizione e dell’autoionizzazione dell’acqua. Ogni specie del campione ha un solo sito in grado di cedere o accettare un protone. La curva usa le concentrazioni al posto delle attività, quindi le soluzioni concentrate e gli effetti sperimentali possono dare valori diversi.",
+    "sources": "Riferimenti"
+  }
+}

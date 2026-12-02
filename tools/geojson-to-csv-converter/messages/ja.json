@@ -1,0 +1,23 @@
+{
+  "open": "GeoJSON を開く",
+  "replace": "ファイルを変更",
+  "clear": "ファイルを閉じる",
+  "reader": "GeoJSON → CSV 変換",
+  "privacy": "データはこのデバイス内に留まります。",
+  "focus": "集中モード",
+  "exitFocus": "集中モードを終了",
+  "releaseFile": "ドロップしてファイルを開く",
+  "input": "GeoJSON 入力",
+  "paste": "GeoJSON の Feature または FeatureCollection を貼り付け",
+  "example": "サンプルを試す",
+  "convert": "CSV に変換",
+  "converting": "フィーチャの属性を読み取っています…",
+  "invalid": "有効な属性を持つ GeoJSON の Feature または FeatureCollection を入力してください。",
+  "noProperties": "フィーチャの属性が見つかりませんでした。出力する属性を含む GeoJSON を開いてください。",
+  "preview": "属性テーブルのプレビュー",
+  "rows": "行",
+  "columns": "列",
+  "limited": "最初の {count} 行を表示しています。ダウンロードにはすべての行が含まれます。",
+  "download": "CSV をダウンロード",
+  "escapeFormulas": "表計算の数式をエスケープ"
+}

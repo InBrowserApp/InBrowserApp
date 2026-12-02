@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "محاكي منحنى معايرة الأحماض والقواعد",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "تجزئة Adler-32 للنص أو الملف",
     slug: "adler32-hash-text-or-file",
@@ -848,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dnslink-generator-checker",
   },
   {
+    category: "document",
+    name: "محوّل DOC إلى DOCX",
+    slug: "doc-to-docx-converter",
+  },
+  {
     category: "developer",
     name: "مدقق Docker Compose",
     slug: "docker-compose-validator",
@@ -1171,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "أداة تبسيط GeoJSON",
     slug: "geojson-simplifier",
+  },
+  {
+    category: "geo",
+    name: "محوّل GeoJSON إلى CSV",
+    slug: "geojson-to-csv-converter",
   },
   {
     category: "geo",
@@ -2314,6 +2329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "حاسبة كسب المضخّم التشغيلي",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "مقارنة مواصفات OpenAPI",
     slug: "openapi-diff",
   },
@@ -2768,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
+    category: "misc",
+    name: "محاكي خوارزميات مكعب روبيك",
+    slug: "rubiks-cube-algorithm-animator",
+  },
+  {
     category: "developer",
     name: "مدير ملفات S3",
     slug: "s3-file-manager",
@@ -3048,6 +3073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "محرّر لوحات القصة المصوّرة",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "محوّل ملفات الترجمة",
     slug: "subtitle-converter",
@@ -3141,6 +3171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "محرّر TextGrid",
     slug: "textgrid-editor",
+  },
+  {
+    category: "3d-cad",
+    name: "مخطط توزيع البلاط",
+    slug: "tile-layout-planner",
   },
   {
     category: "time",
@@ -3366,6 +3401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "ضغط الفيديو",
     slug: "video-compressor",
+  },
+  {
+    category: "video",
+    name: "اقتصاص إطار الفيديو وتدويره",
+    slug: "video-cropper",
   },
   {
     category: "video",

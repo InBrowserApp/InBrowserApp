@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "산·염기 적정 곡선 시뮬레이터",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "Adler-32 해시 텍스트 또는 파일",
     slug: "adler32-hash-text-or-file",
@@ -848,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dnslink-generator-checker",
   },
   {
+    category: "document",
+    name: "DOC → DOCX 변환기",
+    slug: "doc-to-docx-converter",
+  },
+  {
     category: "developer",
     name: "Docker Compose 검증기",
     slug: "docker-compose-validator",
@@ -1171,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoJSON 단순화",
     slug: "geojson-simplifier",
+  },
+  {
+    category: "geo",
+    name: "GeoJSON → CSV 변환기",
+    slug: "geojson-to-csv-converter",
   },
   {
     category: "geo",
@@ -2314,6 +2329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "연산 증폭기 이득 계산기",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "OpenAPI 변경 사항 비교",
     slug: "openapi-diff",
   },
@@ -2768,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
+    category: "misc",
+    name: "루빅스 큐브 공식 애니메이션",
+    slug: "rubiks-cube-algorithm-animator",
+  },
+  {
     category: "developer",
     name: "S3 파일 관리자",
     slug: "s3-file-manager",
@@ -3048,6 +3073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "스토리보드 편집기",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "자막 변환기",
     slug: "subtitle-converter",
@@ -3141,6 +3171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "TextGrid 편집기",
     slug: "textgrid-editor",
+  },
+  {
+    category: "3d-cad",
+    name: "타일 배치 플래너",
+    slug: "tile-layout-planner",
   },
   {
     category: "time",
@@ -3366,6 +3401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "동영상 압축",
     slug: "video-compressor",
+  },
+  {
+    category: "video",
+    name: "동영상 화면 자르기 및 회전",
+    slug: "video-cropper",
   },
   {
     category: "video",

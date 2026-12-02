@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "Simulador de curvas de titulación ácido-base",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "Hash Adler-32 de Texto o Archivo",
     slug: "adler32-hash-text-or-file",
@@ -848,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dnslink-generator-checker",
   },
   {
+    category: "document",
+    name: "Conversor de DOC a DOCX",
+    slug: "doc-to-docx-converter",
+  },
+  {
     category: "developer",
     name: "Validador de Docker Compose",
     slug: "docker-compose-validator",
@@ -1171,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Simplificador de GeoJSON",
     slug: "geojson-simplifier",
+  },
+  {
+    category: "geo",
+    name: "Conversor de GeoJSON a CSV",
+    slug: "geojson-to-csv-converter",
   },
   {
     category: "geo",
@@ -2314,6 +2329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Calculadora de ganancia de amplificadores operacionales",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "Comparador de especificaciones OpenAPI",
     slug: "openapi-diff",
   },
@@ -2768,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
+    category: "misc",
+    name: "Animador de algoritmos del cubo de Rubik",
+    slug: "rubiks-cube-algorithm-animator",
+  },
+  {
     category: "developer",
     name: "Gestor de archivos S3",
     slug: "s3-file-manager",
@@ -3048,6 +3073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "Editor de guiones gráficos",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "Conversor de subtítulos",
     slug: "subtitle-converter",
@@ -3141,6 +3171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Editor de TextGrid",
     slug: "textgrid-editor",
+  },
+  {
+    category: "3d-cad",
+    name: "Planificador de colocación de baldosas",
+    slug: "tile-layout-planner",
   },
   {
     category: "time",
@@ -3366,6 +3401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Comprimir video",
     slug: "video-compressor",
+  },
+  {
+    category: "video",
+    name: "Recortar encuadre y girar video",
+    slug: "video-cropper",
   },
   {
     category: "video",

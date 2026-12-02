@@ -1,0 +1,39 @@
+{
+  "circuit": "Litar penguat",
+  "topology": "Litar",
+  "topologies": {
+    "inverting": "Penguat songsang",
+    "nonInverting": "Penguat tak songsang",
+    "follower": "Pengikut voltan"
+  },
+  "reset": "Tetapkan semula",
+  "mode": "Kira",
+  "modes": {
+    "gain": "Gandaan gelung tertutup",
+    "feedback": "Rintangan suap balik"
+  },
+  "inputResistor": "Perintang masukan",
+  "groundResistor": "Perintang rujukan",
+  "feedbackResistor": "Perintang suap balik",
+  "unit": "Unit bagi {quantity}",
+  "targetGain": "Gandaan sasaran",
+  "inputVoltage": "Voltan masukan",
+  "referenceVoltage": "Voltan rujukan",
+  "swing": "Had ayunan keluaran",
+  "low": "Had bawah",
+  "high": "Had atas",
+  "invalidResistors": "Masukkan nilai positif bagi rintangan masukan atau rujukan, serta nilai sifar atau positif bagi rintangan suap balik.",
+  "invalidInvertingGain": "Masukkan gandaan songsang 0 atau kurang.",
+  "invalidNonInvertingGain": "Masukkan gandaan tak songsang sekurang-kurangnya 1.",
+  "invalidVoltages": "Masukkan nombor bagi setiap voltan.",
+  "invalidLimits": "Had bawah keluaran mesti lebih kecil daripada had atas.",
+  "calculationRange": "Nilai berada di luar julat pengiraan.",
+  "results": "Gandaan dan keluaran",
+  "gain": "Gandaan gelung tertutup",
+  "idealOutput": "Keluaran unggul",
+  "limitedOutput": "Keluaran selepas dikenakan had",
+  "withinLimits": "Dalam had ayunan keluaran",
+  "clipsLow": "Diklip pada had bawah",
+  "clipsHigh": "Diklip pada had atas",
+  "exactFeedback": "Rintangan suap balik yang diperlukan"
+}

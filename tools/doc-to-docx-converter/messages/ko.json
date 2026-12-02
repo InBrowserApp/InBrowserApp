@@ -1,0 +1,16 @@
+{
+  "chooseFile": "DOC 파일 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 파일 놓기",
+  "convert": "DOCX로 변환",
+  "download": "DOCX 다운로드",
+  "cancel": "취소",
+  "opening": "문서 여는 중…",
+  "engineLoading": "변환 엔진 불러오는 중…",
+  "converting": "DOCX로 변환 중…",
+  "invalid": "문서를 변환할 수 없습니다. 유효한 Word 97–2003 .doc 파일을 선택하세요.",
+  "protected": "이 문서를 열려면 암호가 필요합니다. 먼저 암호화되지 않은 사본을 저장하세요.",
+  "unsupported": "이 파일은 지원되지 않는 형식이나 연결된 콘텐츠를 사용합니다. 로컬에 Word 97–2003 .doc 사본을 저장하고 다시 시도하세요.",
+  "resource": "이 파일을 변환하는 중 브라우저 메모리가 부족했습니다. 더 작은 문서를 사용해 보세요.",
+  "engineUnavailable": "변환기를 불러올 수 없습니다. 최신 브라우저에서 이 페이지를 다시 불러오세요."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Simulator für Säure-Base-Titrationskurven",
+  "description": "Zeichne den pH-Verlauf bei Zugabe der Maßlösung für starke und schwache Säuren oder Basen. Ändere Volumen und Konzentrationen, bestimme den Äquivalenzpunkt und lade die Kurve als CSV herunter."
+}

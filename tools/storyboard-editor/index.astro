@@ -1,0 +1,37 @@
+---
+import { resolveLocale } from "@workspace/tool-sdk"
+import type { ToolMeta } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import StoryboardEditor from "./client"
+import type English from "./messages/en.json"
+import "./print.css"
+
+interface Props {
+  lang: string
+}
+
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(
+  import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const { article, ...messages } = resolveLocale<typeof English>(
+  import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
+  lang
+)!
+---
+
+<ToolPageShell title={meta.name} description={meta.description}>
+  <StoryboardEditor client:load lang={lang} messages={messages} />
+  <ToolArticle>
+    <h2>{article.planTitle}</h2>
+    <p>{article.planBody}</p>
+    <h2>{article.notesTitle}</h2>
+    <p>{article.notesBody}</p>
+    <h2>{article.printTitle}</h2>
+    <p>{article.printBody}</p>
+    <h2>{article.draftTitle}</h2>
+    <p>{article.draftBody}</p>
+  </ToolArticle>
+</ToolPageShell>

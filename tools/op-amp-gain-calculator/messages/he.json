@@ -1,0 +1,39 @@
+{
+  "circuit": "מעגל המגבר",
+  "topology": "מעגל",
+  "topologies": {
+    "inverting": "מגבר מהפך",
+    "nonInverting": "מגבר לא־מהפך",
+    "follower": "עוקב מתח"
+  },
+  "reset": "איפוס",
+  "mode": "חישוב",
+  "modes": {
+    "gain": "הגבר בחוג סגור",
+    "feedback": "התנגדות המשוב"
+  },
+  "inputResistor": "נגד הכניסה",
+  "groundResistor": "נגד הייחוס",
+  "feedbackResistor": "נגד המשוב",
+  "unit": "יחידת מידה עבור {quantity}",
+  "targetGain": "הגבר רצוי",
+  "inputVoltage": "מתח כניסה",
+  "referenceVoltage": "מתח ייחוס",
+  "swing": "גבולות מתח המוצא",
+  "low": "גבול תחתון",
+  "high": "גבול עליון",
+  "invalidResistors": "הזינו התנגדות חיובית לנגד הכניסה או לנגד הייחוס, והתנגדות של אפס ומעלה לנגד המשוב.",
+  "invalidInvertingGain": "הזינו הגבר של 0 או פחות למגבר המהפך.",
+  "invalidNonInvertingGain": "הזינו הגבר של 1 ומעלה למגבר הלא־מהפך.",
+  "invalidVoltages": "הזינו ערך מספרי לכל מתח.",
+  "invalidLimits": "גבול מתח המוצא התחתון חייב להיות נמוך מהגבול העליון.",
+  "calculationRange": "הערכים נמצאים מחוץ לטווח החישוב.",
+  "results": "הגבר ומתח מוצא",
+  "gain": "הגבר בחוג סגור",
+  "idealOutput": "מתח מוצא אידיאלי",
+  "limitedOutput": "מתח מוצא לאחר הגבלה",
+  "withinLimits": "מתח המוצא בטווח",
+  "clipsLow": "מתח המוצא נקטם בגבול התחתון",
+  "clipsHigh": "מתח המוצא נקטם בגבול העליון",
+  "exactFeedback": "התנגדות המשוב הדרושה"
+}

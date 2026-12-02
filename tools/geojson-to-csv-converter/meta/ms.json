@@ -1,0 +1,4 @@
+{
+  "name": "Penukar GeoJSON kepada CSV",
+  "description": "Eksport atribut daripada Feature atau FeatureCollection GeoJSON kepada CSV. Pratonton jadual atribut dan muat turun fail UTF-8 dengan satu baris bagi setiap ciri."
+}

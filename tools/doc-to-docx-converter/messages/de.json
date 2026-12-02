@@ -1,0 +1,16 @@
+{
+  "chooseFile": "DOC-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder ziehe die Datei hierher",
+  "convert": "In DOCX umwandeln",
+  "download": "DOCX herunterladen",
+  "cancel": "Abbrechen",
+  "opening": "Dokument wird geöffnet …",
+  "engineLoading": "Konverter wird geladen …",
+  "converting": "Datei wird in DOCX umgewandelt …",
+  "invalid": "Das Dokument konnte nicht umgewandelt werden. Wähle eine gültige .doc-Datei aus Word 97–2003.",
+  "protected": "Zum Öffnen des Dokuments ist ein Kennwort erforderlich. Speichere zuerst eine unverschlüsselte Kopie.",
+  "unsupported": "Die Datei verwendet ein nicht unterstütztes Format oder verknüpfte Inhalte. Speichere eine lokale .doc-Kopie im Format Word 97–2003 und versuche es erneut.",
+  "resource": "Für die Umwandlung reicht der Arbeitsspeicher des Browsers nicht aus. Versuche es mit einem kleineren Dokument.",
+  "engineUnavailable": "Der Konverter konnte nicht geladen werden. Lade diese Seite in einem aktuellen Browser neu."
+}

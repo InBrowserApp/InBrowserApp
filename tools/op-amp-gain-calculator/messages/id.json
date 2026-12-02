@@ -1,0 +1,39 @@
+{
+  "circuit": "Rangkaian penguat",
+  "topology": "Rangkaian",
+  "topologies": {
+    "inverting": "Penguat pembalik",
+    "nonInverting": "Penguat nonpembalik",
+    "follower": "Pengikut tegangan"
+  },
+  "reset": "Reset",
+  "mode": "Hitung",
+  "modes": {
+    "gain": "Penguatan loop tertutup",
+    "feedback": "Resistansi umpan balik"
+  },
+  "inputResistor": "Resistor masukan",
+  "groundResistor": "Resistor referensi",
+  "feedbackResistor": "Resistor umpan balik",
+  "unit": "Satuan untuk {quantity}",
+  "targetGain": "Penguatan target",
+  "inputVoltage": "Tegangan masukan",
+  "referenceVoltage": "Tegangan referensi",
+  "swing": "Batas ayunan keluaran",
+  "low": "Batas bawah",
+  "high": "Batas atas",
+  "invalidResistors": "Masukkan resistansi masukan atau referensi yang positif dan resistansi umpan balik nol atau lebih.",
+  "invalidInvertingGain": "Masukkan penguatan pembalik sebesar 0 atau kurang.",
+  "invalidNonInvertingGain": "Masukkan penguatan nonpembalik minimal 1.",
+  "invalidVoltages": "Masukkan angka untuk setiap tegangan.",
+  "invalidLimits": "Batas bawah keluaran harus lebih kecil daripada batas atas.",
+  "calculationRange": "Nilai berada di luar rentang perhitungan.",
+  "results": "Penguatan dan keluaran",
+  "gain": "Penguatan loop tertutup",
+  "idealOutput": "Keluaran ideal",
+  "limitedOutput": "Keluaran setelah pembatasan",
+  "withinLimits": "Dalam batas ayunan keluaran",
+  "clipsLow": "Terpangkas pada batas bawah",
+  "clipsHigh": "Terpangkas pada batas atas",
+  "exactFeedback": "Resistansi umpan balik yang diperlukan"
+}

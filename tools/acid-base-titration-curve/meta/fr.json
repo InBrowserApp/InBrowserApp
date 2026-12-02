@@ -1,0 +1,4 @@
+{
+  "name": "Simulateur de courbe de titrage acido-basique",
+  "description": "Tracez le pH en fonction du volume de titrant ajouté pour des acides ou des bases forts et faibles. Modifiez les volumes et les concentrations, repérez le point d’équivalence et téléchargez la courbe en CSV."
+}

@@ -1,0 +1,33 @@
+{
+  "mode": "Syra och bas",
+  "presets": {
+    "strongAcid": "Stark syra med stark bas",
+    "weakAcid": "Svag syra med stark bas",
+    "weakBase": "Svag bas med stark syra"
+  },
+  "sampleVolume": "Provvolym",
+  "sampleConcentration": "Provets koncentration",
+  "titrantConcentration": "Titrerlösningens koncentration",
+  "acidPKa": "Syrans pKₐ",
+  "basePKb": "Basens pKᵦ",
+  "invalid": "Ange ett värde mellan {min} och {max}.",
+  "addedVolume": "Tillsatt volym",
+  "currentPh": "Aktuellt pH",
+  "equivalence": "Ekvivalenspunkt",
+  "halfEquivalence": "Halvtitrerpunkt",
+  "start": "Start",
+  "chart": "Titrerkurva med pH som funktion av tillsatt volym titrerlösning",
+  "download": "Ladda ner CSV",
+  "reset": "Återställ värdena",
+  "article": {
+    "plotTitle": "Rita en titrerkurva för syra-bastitrering",
+    "plotBody": "Välj en kombination av syra och bas. Det första ämnet finns i provet och det andra i titrerlösningen. Ändra provvolymen, någon av molkoncentrationerna eller den svaga syrans pKₐ eller basens pKᵦ för att se hur kurvan ändras. Flytta reglaget eller välj en punkt på kurvan för att läsa av pH vid den volymen. Med Ladda ner CSV sparar du kurvan som två kolumner med tal för ett kalkylblad.",
+    "equivalenceTitle": "Läs av ekvivalenspunkten och buffertområdet",
+    "equivalenceBody": "Vid ekvivalenspunkten är den tillsatta substansmängden lika stor som provets ursprungliga substansmängd, eftersom reaktionen sker i förhållandet 1:1. En stark syra med en stark bas ger då pH 7 vid 25 °C. En svag syras korresponderande bas höjer pH vid ekvivalenspunkten, medan en svag bas korresponderande syra sänker det. I ett typiskt buffertområde ligger pH vid halvtitrerpunkten nära pKₐ för en svag syra och nära 14 minus pKᵦ för en svag bas. Indikatorns omslagspunkt är där färgen skiftar och kan ligga vid en annan volym.",
+    "exampleTitle": "Prova att titrera ättiksyra med natriumhydroxid",
+    "exampleBody": "Välj Svag syra med stark bas och behåll standardvärdena 25 mL för provvolymen och 0,100 mol/L för båda lösningarna. Kurvan ligger nära pH 4,75 vid 12,5 mL och når ekvivalenspunkten vid 25 mL, nära pH 8,72. Byt till Stark syra med stark bas för att se samma ekvivalensvolym vid pH 7.",
+    "modelTitle": "Antaganden i beräkningen",
+    "modelBody": "Simulatorn löser ekvationerna för laddningsbalans och syra-basjämvikt i en ideal vattenlösning vid 25 °C. Beräkningen tar hänsyn till utspädning och vattnets autoprotolys. Syran i provet antas kunna avge en proton, och en bas antas kunna ta upp en proton. Kurvan bygger på koncentrationer i stället för aktiviteter. Koncentrerade lösningar och andra effekter i ett experiment kan därför ge avvikande mätvärden.",
+    "sources": "Källor"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Penguatan Op-Amp",
+  "description": "Hitung penguatan op-amp pembalik atau nonpembalik, cari nilai resistor umpan balik untuk penguatan target, dan periksa tegangan keluaran terhadap batas ayunannya."
+}

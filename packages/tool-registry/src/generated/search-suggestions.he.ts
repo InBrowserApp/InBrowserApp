@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "סימולטור לעקומות טיטרציה של חומצה ובסיס",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "האש Adler-32 טקסט או קובץ",
     slug: "adler32-hash-text-or-file",
@@ -848,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dnslink-generator-checker",
   },
   {
+    category: "document",
+    name: "ממיר DOC ל־DOCX",
+    slug: "doc-to-docx-converter",
+  },
+  {
     category: "developer",
     name: "מאמת Docker Compose",
     slug: "docker-compose-validator",
@@ -1171,6 +1181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "פישוט גאומטריה של GeoJSON",
     slug: "geojson-simplifier",
+  },
+  {
+    category: "geo",
+    name: "ממיר GeoJSON ל־CSV",
+    slug: "geojson-to-csv-converter",
   },
   {
     category: "geo",
@@ -2314,6 +2329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "מחשבון הגבר למגבר שרת",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "השוואת מפרטי OpenAPI",
     slug: "openapi-diff",
   },
@@ -2768,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
+    category: "misc",
+    name: "הדמיית אלגוריתמים לקובייה הונגרית",
+    slug: "rubiks-cube-algorithm-animator",
+  },
+  {
     category: "developer",
     name: "מנהל קבצים ל-S3",
     slug: "s3-file-manager",
@@ -3048,6 +3073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "עורך סטוריבורד",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "ממיר כתוביות",
     slug: "subtitle-converter",
@@ -3141,6 +3171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "עורך TextGrid",
     slug: "textgrid-editor",
+  },
+  {
+    category: "3d-cad",
+    name: "מתכנן פריסת אריחים",
+    slug: "tile-layout-planner",
   },
   {
     category: "time",
@@ -3366,6 +3401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "דחיסת וידאו",
     slug: "video-compressor",
+  },
+  {
+    category: "video",
+    name: "חיתוך המסגרת וסיבוב הווידאו",
+    slug: "video-cropper",
   },
   {
     category: "video",

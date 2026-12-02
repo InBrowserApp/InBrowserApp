@@ -22,6 +22,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/abc-notation-to-midi-converter/page"),
   "abc-notation-to-pdf-converter": () =>
     import("@tool/abc-notation-to-pdf-converter/page"),
+  "acid-base-titration-curve": () =>
+    import("@tool/acid-base-titration-curve/page"),
   "adler32-hash-text-or-file": () =>
     import("@tool/adler32-hash-text-or-file/page"),
   "aes-decryptor": () => import("@tool/aes-decryptor/page"),
@@ -222,6 +224,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dns-zone-file-parser": () => import("@tool/dns-zone-file-parser/page"),
   "dnslink-generator-checker": () =>
     import("@tool/dnslink-generator-checker/page"),
+  "doc-to-docx-converter": () => import("@tool/doc-to-docx-converter/page"),
   "docker-compose-validator": () =>
     import("@tool/docker-compose-validator/page"),
   "docker-run-to-compose-converter": () =>
@@ -300,6 +303,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "geojson-geometry-editor": () => import("@tool/geojson-geometry-editor/page"),
   "geojson-reprojector": () => import("@tool/geojson-reprojector/page"),
   "geojson-simplifier": () => import("@tool/geojson-simplifier/page"),
+  "geojson-to-csv-converter": () =>
+    import("@tool/geojson-to-csv-converter/page"),
   "geojson-validator": () => import("@tool/geojson-validator/page"),
   "geojson-viewer": () => import("@tool/geojson-viewer/page"),
   "geopackage-geojson-converter": () =>
@@ -578,6 +583,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ofd-viewer": () => import("@tool/ofd-viewer/page"),
   "office-media-extractor": () => import("@tool/office-media-extractor/page"),
   "online-piano": () => import("@tool/online-piano/page"),
+  "op-amp-gain-calculator": () => import("@tool/op-amp-gain-calculator/page"),
   "openapi-diff": () => import("@tool/openapi-diff/page"),
   "openapi-to-typescript-converter": () =>
     import("@tool/openapi-to-typescript-converter/page"),
@@ -692,6 +698,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/rotating-shift-schedule-generator/page"),
   "rtf-to-pdf-converter": () => import("@tool/rtf-to-pdf-converter/page"),
   "rtf-viewer": () => import("@tool/rtf-viewer/page"),
+  "rubiks-cube-algorithm-animator": () =>
+    import("@tool/rubiks-cube-algorithm-animator/page"),
   "s3-file-manager": () => import("@tool/s3-file-manager/page"),
   "safetensors-viewer": () => import("@tool/safetensors-viewer/page"),
   "sales-tax-calculator": () => import("@tool/sales-tax-calculator/page"),
@@ -770,6 +778,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "stl-to-obj-converter": () => import("@tool/stl-to-obj-converter/page"),
   "stl-viewer": () => import("@tool/stl-viewer/page"),
   stopwatch: () => import("@tool/stopwatch/page"),
+  "storyboard-editor": () => import("@tool/storyboard-editor/page"),
   "subtitle-converter": () => import("@tool/subtitle-converter/page"),
   "survey-sample-size-calculator": () =>
     import("@tool/survey-sample-size-calculator/page"),
@@ -791,6 +800,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "text-redactor": () => import("@tool/text-redactor/page"),
   "text-statistics": () => import("@tool/text-statistics/page"),
   "textgrid-editor": () => import("@tool/textgrid-editor/page"),
+  "tile-layout-planner": () => import("@tool/tile-layout-planner/page"),
   "time-diff-calculator": () => import("@tool/time-diff-calculator/page"),
   "time-zone-converter": () => import("@tool/time-zone-converter/page"),
   timer: () => import("@tool/timer/page"),
@@ -843,6 +853,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "vcf-merger": () => import("@tool/vcf-merger/page"),
   "video-audio-extractor": () => import("@tool/video-audio-extractor/page"),
   "video-compressor": () => import("@tool/video-compressor/page"),
+  "video-cropper": () => import("@tool/video-cropper/page"),
   "video-frame-extractor": () => import("@tool/video-frame-extractor/page"),
   "video-merger": () => import("@tool/video-merger/page"),
   "video-subtitle-generator": () =>

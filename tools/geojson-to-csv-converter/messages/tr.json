@@ -1,0 +1,23 @@
+{
+  "open": "GeoJSON aç",
+  "replace": "Dosyayı değiştir",
+  "clear": "Dosyayı kapat",
+  "reader": "GeoJSON’dan CSV’ye dönüştürücü",
+  "privacy": "Verileriniz bu cihazda kalır.",
+  "focus": "Odak modu",
+  "exitFocus": "Odak modundan çık",
+  "releaseFile": "Dosyayı açmak için bırakın",
+  "input": "GeoJSON girdisi",
+  "paste": "Bir GeoJSON Feature veya FeatureCollection yapıştırın",
+  "example": "Örneği dene",
+  "convert": "CSV’ye dönüştür",
+  "converting": "Detay öznitelikleri okunuyor…",
+  "invalid": "Geçerli öznitelikler içeren bir GeoJSON Feature veya FeatureCollection girin.",
+  "noProperties": "Detay özniteliği bulunamadı. Dışa aktarılacak öznitelikler içeren bir GeoJSON dosyası açın.",
+  "preview": "Öznitelik tablosu önizlemesi",
+  "rows": "Satırlar",
+  "columns": "Sütunlar",
+  "limited": "İlk {count} satır gösteriliyor. İndirilen dosya tüm satırları içerir.",
+  "download": "CSV indir",
+  "escapeFormulas": "Formülleri metin olarak işle"
+}

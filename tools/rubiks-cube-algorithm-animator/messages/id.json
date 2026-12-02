@@ -1,0 +1,22 @@
+{
+  "algorithm": "Rumus",
+  "setup": "Gerakan persiapan (opsional)",
+  "setupHint": "Diterapkan pada kubus yang sudah tersusun sebelum animasi dimulai.",
+  "apply": "Terapkan gerakan",
+  "example": "Coba contoh",
+  "cube": "Pratinjau kubus",
+  "dragHint": "Seret kubus untuk mengubah sudut pandang.",
+  "loading": "Memuat kubus…",
+  "loadError": "Kubus tidak dapat dimuat. Muat ulang halaman untuk mencoba lagi.",
+  "play": "Putar",
+  "pause": "Jeda",
+  "restart": "Kembali ke awal",
+  "previous": "Gerakan sebelumnya",
+  "next": "Gerakan berikutnya",
+  "speed": "Kecepatan",
+  "position": "Gerakan {current} dari {total}",
+  "invalid": "Periksa notasinya. Sebagai contoh, masukkan R U R′ U′.",
+  "unsupported": "{move} tidak dikenali sebagai gerakan 3×3.",
+  "tooLong": "Urutan gerakan terlalu panjang setelah dijabarkan. Terapkan bagian yang lebih pendek.",
+  "source": "Kode sumber cubing.js (MPL 2.0)"
+}

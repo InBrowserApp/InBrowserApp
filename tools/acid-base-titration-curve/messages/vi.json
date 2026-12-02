@@ -1,0 +1,33 @@
+{
+  "mode": "Cặp chất chuẩn độ",
+  "presets": {
+    "strongAcid": "Axit mạnh với bazơ mạnh",
+    "weakAcid": "Axit yếu với bazơ mạnh",
+    "weakBase": "Bazơ yếu với axit mạnh"
+  },
+  "sampleVolume": "Thể tích mẫu",
+  "sampleConcentration": "Nồng độ mẫu",
+  "titrantConcentration": "Nồng độ dung dịch chuẩn",
+  "acidPKa": "pKₐ của axit",
+  "basePKb": "pKᵦ của bazơ",
+  "invalid": "Nhập giá trị từ {min} đến {max}.",
+  "addedVolume": "Thể tích dung dịch chuẩn đã thêm",
+  "currentPh": "pH hiện tại",
+  "equivalence": "Điểm tương đương",
+  "halfEquivalence": "Điểm nửa tương đương",
+  "start": "Ban đầu",
+  "chart": "Đường cong chuẩn độ biểu diễn pH theo thể tích dung dịch chuẩn đã thêm",
+  "download": "Tải CSV",
+  "reset": "Khôi phục thông số ban đầu",
+  "article": {
+    "plotTitle": "Vẽ đường cong chuẩn độ axit–bazơ",
+    "plotBody": "Chọn một cặp chất chuẩn độ. Chất thứ nhất là mẫu, chất thứ hai là chất dùng để chuẩn độ. Thay đổi thể tích mẫu, nồng độ mol của một trong hai dung dịch hoặc pKₐ hay pKᵦ của mẫu yếu để xem đường cong thay đổi ra sao. Kéo thanh trượt hoặc chọn một điểm trên đường cong để đọc pH ứng với thể tích đó. Chọn Tải CSV để lưu đường cong thành hai cột số dùng trong bảng tính.",
+    "equivalenceTitle": "Xác định điểm tương đương và vùng đệm",
+    "equivalenceBody": "Với phản ứng theo tỉ lệ 1:1 này, tại điểm tương đương, số mol chất chuẩn đã thêm bằng số mol chất trong mẫu ban đầu. Khi chuẩn độ axit mạnh bằng bazơ mạnh ở 25 °C, pH tại điểm tương đương bằng 7. Bazơ liên hợp của axit yếu làm pH tại điểm tương đương tăng, còn axit liên hợp của bazơ yếu làm pH giảm. Trong vùng đệm điển hình, pH tại điểm nửa tương đương của mẫu axit yếu gần bằng pKₐ, còn của mẫu bazơ yếu gần bằng 14 trừ pKᵦ. Điểm kết thúc là lúc quan sát thấy chất chỉ thị đổi màu và có thể ứng với một thể tích khác.",
+    "exampleTitle": "Thử chuẩn độ axit axetic bằng natri hiđroxit",
+    "exampleBody": "Chọn cặp Axit yếu với bazơ mạnh và giữ giá trị mặc định là 25 mL mẫu và nồng độ 0,100 mol/L cho cả hai dung dịch. Đường cong cho pH khoảng 4,75 ở 12,5 mL và đạt điểm tương đương ở 25 mL với pH khoảng 8,72. Chuyển sang cặp Axit mạnh với bazơ mạnh để xem điểm tương đương ở cùng thể tích với pH 7.",
+    "modelTitle": "Các giả định khi tính toán",
+    "modelBody": "Công cụ giải các phương trình cân bằng điện tích và cân bằng axit–bazơ trong dung dịch nước lý tưởng ở 25 °C. Phép tính xét đến sự pha loãng và sự tự ion hóa của nước. Mỗi chất trong mẫu có một vị trí có thể cho hoặc nhận proton. Đường cong được tính theo nồng độ thay cho hoạt độ, vì vậy dung dịch đậm đặc và điều kiện thí nghiệm có thể cho kết quả khác.",
+    "sources": "Tài liệu tham khảo"
+  }
+}

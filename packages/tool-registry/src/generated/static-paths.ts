@@ -1198,6 +1198,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "acid-base-titration-curve",
+    language: "ar",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "de",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "en",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "es",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "fr",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "he",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "hi",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "id",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "it",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "ja",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "ko",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "ms",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "nl",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "no",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "pl",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "pt",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "ru",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "sv",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "th",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "tr",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "vi",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "zh-CN",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "zh-TW",
+  },
+  {
     slug: "adler32-hash-text-or-file",
     language: "ar",
   },
@@ -15550,6 +15642,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "doc-to-docx-converter",
+    language: "ar",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "de",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "en",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "es",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "fr",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "he",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "hi",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "id",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "it",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "ja",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "ko",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "ms",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "nl",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "no",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "pl",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "pt",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "ru",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "sv",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "th",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "tr",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "vi",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "doc-to-docx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "docker-compose-validator",
     language: "ar",
   },
@@ -21527,6 +21711,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "geojson-simplifier",
+    language: "zh-TW",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "geojson-to-csv-converter",
     language: "zh-TW",
   },
   {
@@ -42506,6 +42782,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "op-amp-gain-calculator",
+    language: "ar",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "de",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "en",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "es",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "fr",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "he",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "hi",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "id",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "it",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "ja",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "ko",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "ms",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "nl",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "no",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "pl",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "pt",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "ru",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "sv",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "th",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "tr",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "vi",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "openapi-diff",
     language: "ar",
   },
@@ -50878,6 +51246,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "ar",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "de",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "en",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "es",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "fr",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "he",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "hi",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "id",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "it",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "ja",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "ko",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "ms",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "nl",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "no",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "pl",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "pt",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "ru",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "sv",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "th",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "tr",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "vi",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
+    language: "zh-TW",
+  },
+  {
     slug: "s3-file-manager",
     language: "ar",
   },
@@ -56030,6 +56490,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "storyboard-editor",
+    language: "ar",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "de",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "en",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "es",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "fr",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "he",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "hi",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "id",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "it",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "ja",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "ko",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "ms",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "nl",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "no",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "pl",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "pt",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "ru",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "sv",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "th",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "tr",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "vi",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "subtitle-converter",
     language: "ar",
   },
@@ -57775,6 +58327,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "textgrid-editor",
+    language: "zh-TW",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "ar",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "de",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "en",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "es",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "fr",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "he",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "hi",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "id",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "it",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "ja",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "ko",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "ms",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "nl",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "no",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "pl",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "pt",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "ru",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "sv",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "th",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "tr",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "vi",
+  },
+  {
+    slug: "tile-layout-planner",
+    language: "zh-CN",
+  },
+  {
+    slug: "tile-layout-planner",
     language: "zh-TW",
   },
   {
@@ -61915,6 +62559,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "video-compressor",
+    language: "zh-TW",
+  },
+  {
+    slug: "video-cropper",
+    language: "ar",
+  },
+  {
+    slug: "video-cropper",
+    language: "de",
+  },
+  {
+    slug: "video-cropper",
+    language: "en",
+  },
+  {
+    slug: "video-cropper",
+    language: "es",
+  },
+  {
+    slug: "video-cropper",
+    language: "fr",
+  },
+  {
+    slug: "video-cropper",
+    language: "he",
+  },
+  {
+    slug: "video-cropper",
+    language: "hi",
+  },
+  {
+    slug: "video-cropper",
+    language: "id",
+  },
+  {
+    slug: "video-cropper",
+    language: "it",
+  },
+  {
+    slug: "video-cropper",
+    language: "ja",
+  },
+  {
+    slug: "video-cropper",
+    language: "ko",
+  },
+  {
+    slug: "video-cropper",
+    language: "ms",
+  },
+  {
+    slug: "video-cropper",
+    language: "nl",
+  },
+  {
+    slug: "video-cropper",
+    language: "no",
+  },
+  {
+    slug: "video-cropper",
+    language: "pl",
+  },
+  {
+    slug: "video-cropper",
+    language: "pt",
+  },
+  {
+    slug: "video-cropper",
+    language: "ru",
+  },
+  {
+    slug: "video-cropper",
+    language: "sv",
+  },
+  {
+    slug: "video-cropper",
+    language: "th",
+  },
+  {
+    slug: "video-cropper",
+    language: "tr",
+  },
+  {
+    slug: "video-cropper",
+    language: "vi",
+  },
+  {
+    slug: "video-cropper",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-cropper",
     language: "zh-TW",
   },
   {

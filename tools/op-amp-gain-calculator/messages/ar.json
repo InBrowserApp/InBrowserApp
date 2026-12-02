@@ -1,0 +1,39 @@
+{
+  "circuit": "دائرة المضخّم",
+  "topology": "الدائرة",
+  "topologies": {
+    "inverting": "مضخّم عاكس",
+    "nonInverting": "مضخّم غير عاكس",
+    "follower": "متابع الجهد"
+  },
+  "reset": "إعادة ضبط",
+  "mode": "الحساب",
+  "modes": {
+    "gain": "الكسب في الحلقة المغلقة",
+    "feedback": "مقاومة التغذية الراجعة"
+  },
+  "inputResistor": "مقاومة الدخل",
+  "groundResistor": "مقاومة المرجع",
+  "feedbackResistor": "مقاومة التغذية الراجعة",
+  "unit": "وحدة {quantity}",
+  "targetGain": "الكسب المطلوب",
+  "inputVoltage": "جهد الدخل",
+  "referenceVoltage": "الجهد المرجعي",
+  "swing": "حدود تأرجح جهد الخرج",
+  "low": "الحد الأدنى",
+  "high": "الحد الأعلى",
+  "invalidResistors": "أدخل قيمة موجبة لمقاومة الدخل أو المرجع، وصفرًا أو قيمة موجبة لمقاومة التغذية الراجعة.",
+  "invalidInvertingGain": "أدخل كسبًا عاكسًا قيمته 0 أو أقل.",
+  "invalidNonInvertingGain": "أدخل كسبًا غير عاكس قيمته 1 أو أكثر.",
+  "invalidVoltages": "أدخل قيمة عددية لكل جهد.",
+  "invalidLimits": "يجب أن يكون الحد الأدنى للخرج أقل من الحد الأعلى.",
+  "calculationRange": "القيم خارج نطاق الحساب.",
+  "results": "الكسب وجهد الخرج",
+  "gain": "الكسب في الحلقة المغلقة",
+  "idealOutput": "جهد الخرج المثالي",
+  "limitedOutput": "جهد الخرج بعد التقييد",
+  "withinLimits": "ضمن حدود تأرجح الخرج",
+  "clipsLow": "يُقصّ الخرج عند الحد الأدنى",
+  "clipsHigh": "يُقصّ الخرج عند الحد الأعلى",
+  "exactFeedback": "مقاومة التغذية الراجعة المطلوبة"
+}

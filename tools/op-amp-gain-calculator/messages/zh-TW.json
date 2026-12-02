@@ -1,0 +1,39 @@
+{
+  "circuit": "放大器電路",
+  "topology": "電路",
+  "topologies": {
+    "inverting": "反相放大器",
+    "nonInverting": "非反相放大器",
+    "follower": "電壓追隨器"
+  },
+  "reset": "重設",
+  "mode": "計算項目",
+  "modes": {
+    "gain": "閉迴路增益",
+    "feedback": "回授電阻值"
+  },
+  "inputResistor": "輸入電阻",
+  "groundResistor": "參考電阻",
+  "feedbackResistor": "回授電阻",
+  "unit": "{quantity}的單位",
+  "targetGain": "目標增益",
+  "inputVoltage": "輸入電壓",
+  "referenceVoltage": "參考電壓",
+  "swing": "輸出擺幅限制",
+  "low": "下限",
+  "high": "上限",
+  "invalidResistors": "輸入或參考電阻值必須大於 0，回授電阻值則可為 0 或正數。",
+  "invalidInvertingGain": "請輸入小於或等於 0 的反相增益。",
+  "invalidNonInvertingGain": "請輸入大於或等於 1 的非反相增益。",
+  "invalidVoltages": "請為每個電壓欄位輸入數值。",
+  "invalidLimits": "輸出下限必須低於上限。",
+  "calculationRange": "數值超出可計算範圍。",
+  "results": "增益與輸出",
+  "gain": "閉迴路增益",
+  "idealOutput": "理想輸出",
+  "limitedOutput": "受限輸出",
+  "withinLimits": "在輸出擺幅範圍內",
+  "clipsLow": "在下限削波",
+  "clipsHigh": "在上限削波",
+  "exactFeedback": "所需回授電阻值"
+}

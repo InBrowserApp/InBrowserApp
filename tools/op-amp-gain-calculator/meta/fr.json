@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de gain pour amplificateur opérationnel",
+  "description": "Calculez le gain d’un amplificateur inverseur ou non inverseur, trouvez la résistance de contre-réaction adaptée au gain voulu et vérifiez les limites de la tension de sortie."
+}

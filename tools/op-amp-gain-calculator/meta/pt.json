@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ganho de amplificadores operacionais",
+  "description": "Calcule o ganho inversor e não inversor, encontre o resistor de realimentação para o ganho desejado e confira os limites da tensão de saída."
+}

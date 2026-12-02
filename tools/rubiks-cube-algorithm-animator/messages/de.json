@@ -1,0 +1,22 @@
+{
+  "algorithm": "Algorithmus",
+  "setup": "Züge für die Startstellung (optional)",
+  "setupHint": "Diese Züge werden vor der Wiedergabe am gelösten Würfel ausgeführt.",
+  "apply": "Züge übernehmen",
+  "example": "Beispiel testen",
+  "cube": "Würfelansicht",
+  "dragHint": "Ziehe am Würfel, um ihn aus einem anderen Winkel zu sehen.",
+  "loading": "Würfel wird geladen …",
+  "loadError": "Der Würfel konnte nicht geladen werden. Lade die Seite neu und versuche es erneut.",
+  "play": "Abspielen",
+  "pause": "Pausieren",
+  "restart": "Zur Startstellung",
+  "previous": "Vorheriger Zug",
+  "next": "Nächster Zug",
+  "speed": "Geschwindigkeit",
+  "position": "Zug {current} von {total}",
+  "invalid": "Prüfe die Notation. Gib zum Beispiel R U R′ U′ ein.",
+  "unsupported": "{move} ist kein gültiger Zug für den 3×3-Würfel.",
+  "tooLong": "Mit allen Wiederholungen ist die Zugfolge zu lang. Verwende einen kürzeren Abschnitt.",
+  "source": "Quellcode von cubing.js (MPL 2.0)"
+}

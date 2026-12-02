@@ -87,6 +87,25 @@ test("handles HTML-in-OLE with more than 1,000 paragraphs without truncating", (
   expect(source.html).toContain("Observation 1101")
   expect(source.limited).toBe(true)
   expect(source.template).toBe(false)
+  expect(() => inspectDocument(bytes, "notes.doc", "binary")).toThrow(
+    "unsupported"
+  )
+})
+
+test("binary import keeps footnotes and requires the table stream selected in the Word header", () => {
+  const bytes = fixture("river-survey.doc")
+  expect(inspectDocument(bytes, "river.doc", "binary").limited).toBe(true)
+  const original = read(new Uint8Array(bytes), { type: "array" })
+  const word = Uint8Array.from(find(original, "/WordDocument")!.content)
+  const selectedTable = word[11]! & 2 ? "1Table" : "0Table"
+  const otherTable = selectedTable === "1Table" ? "0Table" : "1Table"
+  const wrongTable = container({
+    WordDocument: word,
+    [otherTable]: Uint8Array.from(find(original, "/" + selectedTable)!.content),
+  })
+  expect(() => inspectDocument(wrongTable, "river.doc", "binary")).toThrow(
+    "invalid"
+  )
 })
 
 test.each([0x0100, 0x8100])(

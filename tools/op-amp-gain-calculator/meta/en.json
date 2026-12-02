@@ -1,0 +1,4 @@
+{
+  "name": "Op-Amp Gain Calculator",
+  "description": "Calculate inverting and non-inverting op-amp gain, find a feedback resistor for a target gain, and check the output voltage against swing limits."
+}

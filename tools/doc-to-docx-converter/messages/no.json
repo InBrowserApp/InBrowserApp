@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Velg en DOC-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp filen her",
+  "convert": "Konverter til DOCX",
+  "download": "Last ned DOCX",
+  "cancel": "Avbryt",
+  "opening": "Åpner dokumentet …",
+  "engineLoading": "Laster konvertereren …",
+  "converting": "Konverterer til DOCX …",
+  "invalid": "Kunne ikke konvertere dokumentet. Velg en gyldig .doc-fil fra Word 97–2003.",
+  "protected": "Dokumentet krever et passord for å åpnes. Lagre en ukryptert kopi først.",
+  "unsupported": "Filen bruker et format som ikke støttes, eller inneholder koblet innhold. Lagre en lokal .doc-kopi i Word 97–2003-format og prøv på nytt.",
+  "resource": "Nettleseren gikk tom for minne under konverteringen. Prøv et mindre dokument.",
+  "engineUnavailable": "Kunne ikke laste konvertereren. Prøv å laste siden på nytt i en oppdatert nettleser."
+}

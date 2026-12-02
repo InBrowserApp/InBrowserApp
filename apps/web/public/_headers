@@ -7,7 +7,7 @@
 /_astro/transcribe.worker-*.js
   Referrer-Policy: no-referrer
 
-# Shared WebAssembly memory is isolated only on native office PDF converters.
+# Shared WebAssembly memory is isolated on native office converters.
 /tools/ppt-to-pdf-converter/
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Embedder-Policy: require-corp
@@ -29,6 +29,14 @@
   Cross-Origin-Embedder-Policy: require-corp
 
 /:language/tools/rtf-to-pdf-converter/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+
+/tools/doc-to-docx-converter/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+
+/:language/tools/doc-to-docx-converter/
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Embedder-Policy: require-corp
 

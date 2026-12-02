@@ -1,0 +1,4 @@
+{
+  "name": "Acid–Base Titration Curve Simulator",
+  "description": "Plot pH against added titrant for strong and weak acids or bases. Change volumes and concentrations, find the equivalence point, and download the curve as CSV."
+}

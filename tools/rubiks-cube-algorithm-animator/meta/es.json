@@ -1,0 +1,4 @@
+{
+  "name": "Animador de algoritmos del cubo de Rubik",
+  "description": "Pega un algoritmo del cubo de Rubik 3×3 y observa cada giro en una vista 3D interactiva. Reproduce la secuencia, páusala, avanza paso a paso o define una posición de partida."
+}

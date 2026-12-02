@@ -1,0 +1,4 @@
+{
+  "name": "Recortar encuadre y girar video",
+  "description": "Recorta el encuadre de un video MP4, MOV o WebM, gíralo en pasos de 90° y descarga el MP4. Elige un encuadre cuadrado, vertical, horizontal o libre desde tu navegador."
+}

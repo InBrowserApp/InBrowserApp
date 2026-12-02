@@ -1732,6 +1732,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["musicxml-to-pdf-converter", "pdf-viewer"],
   },
   {
+    slug: "acid-base-titration-curve",
+    category: "misc",
+    icon: "activity",
+    tags: [
+      "chemistry",
+      "acid base titration",
+      "pH curve",
+      "equivalence point",
+      "titrant",
+      "weak acid",
+      "buffer",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي منحنى معايرة الأحماض والقواعد",
+        description:
+          "ارسم تغيّر الرقم الهيدروجيني (pH) مع إضافة المحلول المُعايِر للأحماض والقواعد القوية والضعيفة. غيّر الحجوم والتراكيز، وحدّد نقطة التكافؤ، ونزّل بيانات المنحنى بصيغة CSV.",
+      },
+      de: {
+        name: "Simulator für Säure-Base-Titrationskurven",
+        description:
+          "Zeichne den pH-Verlauf bei Zugabe der Maßlösung für starke und schwache Säuren oder Basen. Ändere Volumen und Konzentrationen, bestimme den Äquivalenzpunkt und lade die Kurve als CSV herunter.",
+      },
+      en: {
+        name: "Acid–Base Titration Curve Simulator",
+        description:
+          "Plot pH against added titrant for strong and weak acids or bases. Change volumes and concentrations, find the equivalence point, and download the curve as CSV.",
+      },
+      es: {
+        name: "Simulador de curvas de titulación ácido-base",
+        description:
+          "Grafica el pH según el volumen de titulante añadido para ácidos y bases fuertes o débiles. Ajusta los volúmenes y las concentraciones, encuentra el punto de equivalencia y descarga la curva en CSV.",
+      },
+      fr: {
+        name: "Simulateur de courbe de titrage acido-basique",
+        description:
+          "Tracez le pH en fonction du volume de titrant ajouté pour des acides ou des bases forts et faibles. Modifiez les volumes et les concentrations, repérez le point d’équivalence et téléchargez la courbe en CSV.",
+      },
+      he: {
+        name: "סימולטור לעקומות טיטרציה של חומצה ובסיס",
+        description:
+          "שרטטו את ה־pH כתלות בנפח הטיטרנט שנוסף ובדקו חומצות ובסיסים חזקים וחלשים. שנו נפחים וריכוזים, מצאו את נקודת השקילות והורידו את העקומה כקובץ CSV.",
+      },
+      hi: {
+        name: "अम्ल–क्षार अनुमापन वक्र सिम्युलेटर",
+        description:
+          "प्रबल और दुर्बल अम्लों या क्षारों के अनुमापन में देखें कि अनुमापक डालने पर pH कैसे बदलता है। आयतन और सांद्रता बदलें, समतुल्यता बिंदु पता करें और वक्र के आँकड़े CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Simulator Kurva Titrasi Asam-Basa",
+        description:
+          "Buat kurva pH terhadap volume titran untuk titrasi asam atau basa kuat maupun lemah. Ubah volume dan konsentrasi, temukan titik ekuivalen, lalu unduh kurva sebagai CSV.",
+      },
+      it: {
+        name: "Simulatore di curve di titolazione acido-base",
+        description:
+          "Traccia il pH in funzione del volume di titolante aggiunto per acidi e basi forti o deboli. Modifica volumi e concentrazioni, individua il punto di equivalenza e scarica la curva in formato CSV.",
+      },
+      ja: {
+        name: "酸塩基滴定曲線シミュレーター",
+        description:
+          "強酸・弱酸・強塩基・弱塩基の組み合わせで中和滴定をシミュレーションできます。体積や濃度を変えて滴定液の添加量に対するpHを調べ、当量点を確認し、曲線データをCSVで保存できます。",
+      },
+      ko: {
+        name: "산·염기 적정 곡선 시뮬레이터",
+        description:
+          "강산, 약산, 강염기, 약염기의 적정에서 첨가한 적정액의 부피에 따른 pH를 그래프로 살펴보세요. 부피와 농도를 바꿔 당량점을 확인하고 곡선 데이터를 CSV로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Simulator Lengkung Pentitratan Asid–Bes",
+        description:
+          "Plot pH melawan isi padu titran yang ditambah bagi asid atau bes kuat dan lemah. Ubah isi padu dan kepekatan, cari titik kesetaraan dan muat turun data lengkung sebagai CSV.",
+      },
+      nl: {
+        name: "Zuur-basetitratie simuleren",
+        description:
+          "Bekijk hoe de pH verandert bij titraties met sterke en zwakke zuren en basen. Pas volumes en concentraties aan, bepaal het equivalentiepunt en download de titratiecurve als CSV.",
+      },
+      no: {
+        name: "Simulator for syre-base-titrering",
+        description:
+          "Tegn titrerkurver for sterke og svake syrer eller baser. Endre volum og konsentrasjoner, finn ekvivalenspunktet og last ned kurven som CSV.",
+      },
+      pl: {
+        name: "Symulator krzywych miareczkowania kwasowo-zasadowego",
+        description:
+          "Wykreśl pH w zależności od objętości dodanego titranta dla mocnych i słabych kwasów lub zasad. Zmieniaj objętości i stężenia, wyznacz punkt równoważnikowy i pobierz dane krzywej w pliku CSV.",
+      },
+      pt: {
+        name: "Simulador de curvas de titulação ácido-base",
+        description:
+          "Veja como o pH varia com o volume de titulante adicionado a ácidos ou bases fortes e fracos. Ajuste os volumes e as concentrações, encontre o ponto de equivalência e baixe a curva em CSV.",
+      },
+      ru: {
+        name: "Кривые кислотно-основного титрования",
+        description:
+          "Постройте зависимость pH от объёма добавленного титранта для сильных и слабых кислот и оснований. Меняйте объём и концентрации, находите точку эквивалентности и скачивайте данные кривой в CSV.",
+      },
+      sv: {
+        name: "Simulator för syra-bastitrering",
+        description:
+          "Rita titrerkurvor som visar pH mot tillsatt volym för starka och svaga syror eller baser. Ändra volymer och koncentrationer, hitta ekvivalenspunkten och ladda ner kurvan som CSV.",
+      },
+      th: {
+        name: "ตัวจำลองกราฟไทเทรตกรด–เบส",
+        description:
+          "สร้างกราฟ pH เทียบกับปริมาตรสารไทเทรตที่เติมสำหรับกรดและเบสทั้งชนิดแก่และอ่อน ปรับปริมาตรกับความเข้มข้น หาจุดสมมูล แล้วดาวน์โหลดข้อมูลกราฟเป็น CSV",
+      },
+      tr: {
+        name: "Asit-Baz Titrasyon Eğrisi Simülatörü",
+        description:
+          "Kuvvetli ve zayıf asitlerin veya bazların pH eğrisini eklenen titrant hacmine göre çizin. Hacimleri ve derişimleri değiştirin, eşdeğerlik noktasını bulun ve eğriyi CSV olarak indirin.",
+      },
+      vi: {
+        name: "Mô phỏng đường cong chuẩn độ axit–bazơ",
+        description:
+          "Vẽ đồ thị pH theo thể tích dung dịch chuẩn đã thêm khi chuẩn độ axit hoặc bazơ mạnh và yếu. Thay đổi thể tích và nồng độ, xác định điểm tương đương rồi tải đường cong dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "酸碱滴定曲线模拟器",
+        description:
+          "绘制强酸、弱酸或强碱、弱碱滴定时 pH 随滴定剂加入量变化的曲线。调整体积和浓度，查看化学计量点，并将曲线下载为 CSV。",
+      },
+      "zh-TW": {
+        name: "酸鹼滴定曲線模擬器",
+        description:
+          "繪製強酸、弱酸或弱鹼滴定時，pH 隨滴定液體積變化的曲線。調整體積和濃度、查看當量點，並將曲線資料下載為 CSV。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: [
+      "chemistry-lab-diagram-maker",
+      "solution-concentration-calculator",
+    ],
+  },
+  {
     slug: "adler32-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -22182,6 +22318,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dns-lookup", "ipfs-cid-calculator"],
   },
   {
+    slug: "doc-to-docx-converter",
+    category: "document",
+    icon: "file-pen-line",
+    tags: ["word", "doc", "docx", "legacy", "office", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل DOC إلى DOCX",
+        description:
+          "حوّل ملفات Microsoft Word 97–2003 القديمة بصيغة DOC إلى ملفات DOCX قابلة للتحرير. نزّل مستند Word بالصيغة الحديثة دون رفع الملف الأصلي.",
+      },
+      de: {
+        name: "DOC-zu-DOCX-Konverter",
+        description:
+          "Wandle alte DOC-Dateien aus Microsoft Word 97–2003 in bearbeitbare DOCX-Dateien um. Lade ein aktuelles Word-Dokument herunter, ohne die Originaldatei hochzuladen.",
+      },
+      en: {
+        name: "DOC to DOCX Converter",
+        description:
+          "Convert legacy Microsoft Word 97–2003 DOC files to editable DOCX. Download a modern Word document without uploading the original.",
+      },
+      es: {
+        name: "Conversor de DOC a DOCX",
+        description:
+          "Convierte archivos DOC de Microsoft Word 97–2003 a DOCX editable. Descarga un documento en el formato actual de Word sin subir el original.",
+      },
+      fr: {
+        name: "Convertisseur DOC en DOCX",
+        description:
+          "Convertissez les fichiers DOC de Microsoft Word 97–2003 en DOCX modifiable. Téléchargez un document Word au format actuel sans envoyer l’original à un serveur.",
+      },
+      he: {
+        name: "ממיר DOC ל־DOCX",
+        description:
+          "המירו קובצי DOC ישנים של Microsoft Word 97–2003 ל־DOCX שאפשר לערוך. הורידו מסמך Word בפורמט עדכני בלי להעלות את הקובץ המקורי.",
+      },
+      hi: {
+        name: "DOC से DOCX कन्वर्टर",
+        description:
+          "Microsoft Word 97–2003 की पुरानी DOC फ़ाइलों को संपादन योग्य DOCX में बदलें। मूल फ़ाइल अपलोड किए बिना नए Word फ़ॉर्मैट में दस्तावेज़ डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DOC ke DOCX",
+        description:
+          "Konversi berkas DOC lama dari Microsoft Word 97–2003 menjadi DOCX yang dapat diedit. Unduh dokumen Word dalam format modern tanpa mengunggah berkas asli.",
+      },
+      it: {
+        name: "Convertitore da DOC a DOCX",
+        description:
+          "Converti i file DOC di Microsoft Word 97–2003 in DOCX modificabili. Scarica un documento nel formato Word attuale senza caricare il file originale.",
+      },
+      ja: {
+        name: "DOCからDOCXへの変換ツール",
+        description:
+          "旧形式のMicrosoft Word 97–2003 DOCファイルを編集可能なDOCXに変換します。元のファイルをアップロードせずに、新しいWord文書をダウンロードできます。",
+      },
+      ko: {
+        name: "DOC → DOCX 변환기",
+        description:
+          "이전 형식인 Microsoft Word 97–2003 DOC 파일을 편집 가능한 DOCX로 변환하세요. 원본을 업로드하지 않고 최신 Word 문서를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar DOC kepada DOCX",
+        description:
+          "Tukar fail DOC lama daripada Microsoft Word 97–2003 kepada DOCX yang boleh disunting. Muat turun dokumen Word dalam format semasa tanpa memuat naik fail asal.",
+      },
+      nl: {
+        name: "DOC-naar-DOCX-converter",
+        description:
+          "Zet oudere DOC-bestanden van Microsoft Word 97–2003 om naar bewerkbare DOCX-bestanden. Download een Word-document in het huidige formaat zonder het origineel te uploaden.",
+      },
+      no: {
+        name: "Konverter DOC til DOCX",
+        description:
+          "Konverter eldre DOC-filer fra Microsoft Word 97–2003 til redigerbare DOCX-filer. Last ned et Word-dokument i dagens format uten å laste opp originalen.",
+      },
+      pl: {
+        name: "Konwerter DOC na DOCX",
+        description:
+          "Konwertuj starsze pliki DOC z programu Microsoft Word 97–2003 na edytowalne pliki DOCX. Pobierz dokument Word w aktualnym formacie bez wysyłania oryginału.",
+      },
+      pt: {
+        name: "Conversor de DOC para DOCX",
+        description:
+          "Converta arquivos DOC do Microsoft Word 97–2003 em DOCX editáveis. Baixe um documento no formato atual do Word sem enviar o original.",
+      },
+      ru: {
+        name: "Конвертер DOC в DOCX",
+        description:
+          "Преобразуйте старые файлы Microsoft Word 97–2003 из DOC в редактируемый DOCX. Скачайте документ Word в современном формате без отправки исходного файла на сервер.",
+      },
+      sv: {
+        name: "Konvertera DOC till DOCX",
+        description:
+          "Konvertera äldre DOC-filer från Microsoft Word 97–2003 till redigerbara DOCX-filer. Ladda ner ett Word-dokument i aktuellt format utan att ladda upp originalet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DOC เป็น DOCX",
+        description:
+          "แปลงไฟล์ DOC รุ่นเก่าของ Microsoft Word 97–2003 เป็น DOCX ที่แก้ไขได้ ดาวน์โหลดเอกสาร Word รูปแบบปัจจุบันโดยไม่ต้องอัปโหลดไฟล์ต้นฉบับ",
+      },
+      tr: {
+        name: "DOC’tan DOCX’e Dönüştürücü",
+        description:
+          "Eski Microsoft Word 97–2003 DOC dosyalarını düzenlenebilir DOCX biçimine dönüştürün. Orijinal dosyayı yüklemeden güncel bir Word belgesi indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DOC sang DOCX",
+        description:
+          "Chuyển tệp DOC của Microsoft Word 97–2003 sang DOCX có thể chỉnh sửa. Tải tài liệu Word ở định dạng mới mà không cần tải tệp gốc lên.",
+      },
+      "zh-CN": {
+        name: "DOC 转 DOCX 转换器",
+        description:
+          "将旧版 Microsoft Word 97–2003 DOC 文件转换为可编辑的 DOCX。无需上传原文件，即可下载新版 Word 文档。",
+      },
+      "zh-TW": {
+        name: "DOC 轉 DOCX 轉換器",
+        description:
+          "將舊版 Microsoft Word 97–2003 DOC 檔案轉換為可編輯的 DOCX。無須上傳原始檔案，即可下載新版 Word 文件。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: ["microsoft-word-viewer", "microsoft-word-to-pdf-converter"],
+  },
+  {
     slug: "docker-compose-validator",
     category: "developer",
     icon: "file-check",
@@ -30759,6 +31020,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "geojson-viewer",
       "geojson-validator",
       "shapefile-geojson-converter",
+    ],
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "geojson",
+      "csv",
+      "attribute table",
+      "feature properties",
+      "convert",
+      "export",
+      "gis",
+      "spreadsheet",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل GeoJSON إلى CSV",
+        description:
+          "صدّر خصائص معلم أو مجموعة معالم بتنسيق GeoJSON إلى CSV. عاين جدول السمات ونزّل ملفًا بترميز UTF-8 يحتوي على صف لكل معلم.",
+      },
+      de: {
+        name: "GeoJSON-zu-CSV-Konverter",
+        description:
+          "Exportiere die Eigenschaften eines GeoJSON-Features oder einer FeatureCollection als CSV. Prüfe die Attributtabelle und lade eine UTF-8-Datei mit einer Zeile je Objekt herunter.",
+      },
+      en: {
+        name: "GeoJSON to CSV Converter",
+        description:
+          "Export properties from a GeoJSON Feature or FeatureCollection to CSV. Preview the attribute table and download a UTF-8 file with one row per feature.",
+      },
+      es: {
+        name: "Conversor de GeoJSON a CSV",
+        description:
+          "Exporta a CSV las propiedades de un objeto GeoJSON Feature o FeatureCollection. Revisa la vista previa de la tabla de atributos y descarga un archivo UTF-8 con una fila por entidad.",
+      },
+      fr: {
+        name: "Convertisseur GeoJSON en CSV",
+        description:
+          "Exportez les propriétés d’un objet GeoJSON Feature ou FeatureCollection en CSV. Affichez la table attributaire et téléchargez un fichier UTF-8 avec une ligne par entité.",
+      },
+      he: {
+        name: "ממיר GeoJSON ל־CSV",
+        description:
+          "ייצאו מאפיינים מישות או מאוסף ישויות בפורמט GeoJSON לקובץ CSV. בדקו את התצוגה המקדימה של טבלת המאפיינים והורידו קובץ בקידוד UTF-8 עם שורה לכל ישות.",
+      },
+      hi: {
+        name: "GeoJSON से CSV कन्वर्टर",
+        description:
+          "GeoJSON Feature या FeatureCollection की विशेषताएँ CSV में निर्यात करें। तालिका का पूर्वावलोकन देखें और हर फ़ीचर के लिए एक पंक्ति वाली UTF-8 फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter GeoJSON ke CSV",
+        description:
+          "Ekspor atribut dari Feature atau FeatureCollection GeoJSON ke CSV. Lihat pratinjau tabel atribut dan unduh berkas UTF-8 dengan satu baris per fitur.",
+      },
+      it: {
+        name: "Convertitore da GeoJSON a CSV",
+        description:
+          "Esporta in CSV le proprietà di un oggetto GeoJSON Feature o FeatureCollection. Controlla l’anteprima della tabella degli attributi e scarica un file UTF-8 con una riga per elemento.",
+      },
+      ja: {
+        name: "GeoJSON → CSV 変換",
+        description:
+          "GeoJSON の Feature または FeatureCollection のプロパティを CSV に出力します。属性テーブルをプレビューし、フィーチャごとに 1 行の UTF-8 ファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "GeoJSON → CSV 변환기",
+        description:
+          "GeoJSON Feature 또는 FeatureCollection의 속성을 CSV로 내보냅니다. 속성 테이블을 미리 보고 피처마다 한 행씩 포함된 UTF-8 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar GeoJSON kepada CSV",
+        description:
+          "Eksport atribut daripada Feature atau FeatureCollection GeoJSON kepada CSV. Pratonton jadual atribut dan muat turun fail UTF-8 dengan satu baris bagi setiap ciri.",
+      },
+      nl: {
+        name: "GeoJSON naar CSV-converter",
+        description:
+          "Exporteer de eigenschappen van een GeoJSON Feature of FeatureCollection naar CSV. Bekijk de attributentabel en download een UTF-8-bestand met één rij per object.",
+      },
+      no: {
+        name: "GeoJSON til CSV-konverterer",
+        description:
+          "Eksporter egenskaper fra et GeoJSON-objekt av typen Feature eller FeatureCollection til CSV. Forhåndsvis attributtabellen, og last ned en UTF-8-fil med én rad per objekt.",
+      },
+      pl: {
+        name: "Konwerter GeoJSON na CSV",
+        description:
+          "Eksportuj atrybuty obiektu Feature lub kolekcji FeatureCollection z GeoJSON do CSV. Sprawdź tabelę atrybutów i pobierz plik UTF-8 z jednym wierszem na obiekt.",
+      },
+      pt: {
+        name: "Conversor de GeoJSON para CSV",
+        description:
+          "Exporte as propriedades de um objeto GeoJSON Feature ou FeatureCollection para CSV. Confira a prévia da tabela de atributos e baixe um arquivo UTF-8 com uma linha por feição.",
+      },
+      ru: {
+        name: "Конвертер GeoJSON в CSV",
+        description:
+          "Экспортируйте атрибуты объекта Feature или коллекции FeatureCollection из GeoJSON в CSV. Проверьте таблицу атрибутов и скачайте файл UTF-8 с одной строкой на объект.",
+      },
+      sv: {
+        name: "GeoJSON till CSV-konverterare",
+        description:
+          "Exportera attribut från ett GeoJSON-objekt av typen Feature eller FeatureCollection till CSV. Förhandsgranska attributtabellen och ladda ned en UTF-8-fil med en rad per objekt.",
+      },
+      th: {
+        name: "เครื่องมือแปลง GeoJSON เป็น CSV",
+        description:
+          "ส่งออกแอตทริบิวต์จาก GeoJSON แบบ Feature หรือ FeatureCollection เป็น CSV ดูตัวอย่างตารางแอตทริบิวต์แล้วดาวน์โหลดไฟล์ UTF-8 ที่มีหนึ่งแถวต่อฟีเจอร์",
+      },
+      tr: {
+        name: "GeoJSON’dan CSV’ye Dönüştürücü",
+        description:
+          "GeoJSON Feature veya FeatureCollection özniteliklerini CSV’ye aktarın. Öznitelik tablosunu önizleyin ve her coğrafi detay için bir satır içeren UTF-8 dosyasını indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi GeoJSON sang CSV",
+        description:
+          "Xuất thuộc tính từ GeoJSON Feature hoặc FeatureCollection sang CSV. Xem trước bảng thuộc tính và tải tệp UTF-8, với mỗi đối tượng trên một hàng.",
+      },
+      "zh-CN": {
+        name: "GeoJSON 转 CSV 转换器",
+        description:
+          "将 GeoJSON Feature 或 FeatureCollection 的属性导出为 CSV。预览属性表并下载 UTF-8 文件，每个要素占一行。",
+      },
+      "zh-TW": {
+        name: "GeoJSON 轉 CSV 轉換器",
+        description:
+          "將 GeoJSON Feature 或 FeatureCollection 的屬性匯出為 CSV。預覽屬性表並下載 UTF-8 檔案，每個圖徵佔一列。",
+      },
+    },
+    relatedGroups: ["geojson-data", "geospatial-conversion"],
+    relatedTools: [
+      "geojson-viewer",
+      "json-to-csv-converter",
+      "geojson-validator",
     ],
   },
   {
@@ -60466,6 +60866,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "op-amp-gain-calculator",
+    category: "developer",
+    icon: "calculator",
+    tags: [
+      "op amp",
+      "operational amplifier",
+      "inverting amplifier",
+      "non-inverting amplifier",
+      "voltage follower",
+      "feedback resistor",
+      "output clipping",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كسب المضخّم التشغيلي",
+        description:
+          "احسب كسب المضخّم التشغيلي العاكس أو غير العاكس، وأوجد مقاومة التغذية الراجعة للكسب المطلوب، وتحقّق من جهد الخرج ضمن حدود التأرجح.",
+      },
+      de: {
+        name: "Verstärkungsrechner für Operationsverstärker",
+        description:
+          "Berechnen Sie die Verstärkung invertierender und nichtinvertierender Operationsverstärker. Finden Sie den Rückkopplungswiderstand für eine Zielverstärkung und prüfen Sie den Ausgangsspannungsbereich.",
+      },
+      en: {
+        name: "Op-Amp Gain Calculator",
+        description:
+          "Calculate inverting and non-inverting op-amp gain, find a feedback resistor for a target gain, and check the output voltage against swing limits.",
+      },
+      es: {
+        name: "Calculadora de ganancia de amplificadores operacionales",
+        description:
+          "Calcula la ganancia inversora y no inversora, encuentra la resistencia de realimentación para la ganancia que necesitas y comprueba los límites de la tensión de salida.",
+      },
+      fr: {
+        name: "Calculateur de gain pour amplificateur opérationnel",
+        description:
+          "Calculez le gain d’un amplificateur inverseur ou non inverseur, trouvez la résistance de contre-réaction adaptée au gain voulu et vérifiez les limites de la tension de sortie.",
+      },
+      he: {
+        name: "מחשבון הגבר למגבר שרת",
+        description:
+          "חשבו הגבר של מגבר שרת מהפך או לא־מהפך, מצאו את נגד המשוב הדרוש להגבר הרצוי ובדקו אם מתח המוצא נמצא בטווח שקבעתם.",
+      },
+      hi: {
+        name: "ऑप-एम्प गेन कैलकुलेटर",
+        description:
+          "इनवर्टिंग और नॉन-इनवर्टिंग ऑप-एम्प का गेन निकालें, मनचाहे गेन के लिए फ़ीडबैक प्रतिरोधक चुनें और आउटपुट वोल्टेज को स्विंग की सीमाओं से मिलाएँ।",
+      },
+      id: {
+        name: "Kalkulator Penguatan Op-Amp",
+        description:
+          "Hitung penguatan op-amp pembalik atau nonpembalik, cari nilai resistor umpan balik untuk penguatan target, dan periksa tegangan keluaran terhadap batas ayunannya.",
+      },
+      it: {
+        name: "Calcolatore di guadagno per amplificatori operazionali",
+        description:
+          "Calcola il guadagno invertente e non invertente, trova la resistenza di retroazione per il guadagno desiderato e verifica l’escursione della tensione di uscita.",
+      },
+      ja: {
+        name: "オペアンプ利得計算ツール",
+        description:
+          "オペアンプの反転・非反転利得を計算し、目標利得に必要な帰還抵抗を求めます。出力電圧がスイング範囲内に収まるかも確認できます。",
+      },
+      ko: {
+        name: "연산 증폭기 이득 계산기",
+        description:
+          "연산 증폭기의 반전·비반전 이득을 계산하고, 목표 이득에 필요한 피드백 저항을 구하세요. 출력 전압이 출력 스윙 범위 안에 드는지도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Gandaan Penguat Kendalian",
+        description:
+          "Kira gandaan penguat kendalian (op-amp) songsang atau tak songsang, cari perintang suap balik bagi gandaan sasaran dan semak voltan keluaran terhadap had ayunannya.",
+      },
+      nl: {
+        name: "Versterking van een opamp berekenen",
+        description:
+          "Bereken de versterking van inverterende en niet-inverterende opamps. Vind de terugkoppelweerstand voor de gewenste versterking en controleer of de uitgangsspanning binnen het bereik blijft.",
+      },
+      no: {
+        name: "Beregn forsterkning for operasjonsforsterkere",
+        description:
+          "Beregn forsterkningen til inverterende og ikke-inverterende operasjonsforsterkere. Finn tilbakekoblingsmotstanden for ønsket forsterkning og sjekk utgangsspenningen mot grenseverdiene.",
+      },
+      pl: {
+        name: "Kalkulator wzmocnienia wzmacniacza operacyjnego",
+        description:
+          "Oblicz wzmocnienie układu odwracającego lub nieodwracającego, dobierz rezystor sprzężenia zwrotnego i sprawdź zakres napięcia wyjściowego.",
+      },
+      pt: {
+        name: "Calculadora de ganho de amplificadores operacionais",
+        description:
+          "Calcule o ganho inversor e não inversor, encontre o resistor de realimentação para o ganho desejado e confira os limites da tensão de saída.",
+      },
+      ru: {
+        name: "Калькулятор усиления ОУ",
+        description:
+          "Рассчитайте коэффициент усиления инвертирующей или неинвертирующей схемы на операционном усилителе. Подберите резистор обратной связи и проверьте, укладывается ли выходное напряжение в заданные пределы.",
+      },
+      sv: {
+        name: "Beräkna förstärkning för operationsförstärkare",
+        description:
+          "Beräkna förstärkningen i inverterande och icke-inverterande op-förstärkarkretsar. Hitta återkopplingsresistansen för önskad förstärkning och kontrollera utspänningen mot gränsvärdena.",
+      },
+      th: {
+        name: "เครื่องมือคำนวณอัตราขยายออปแอมป์",
+        description:
+          "คำนวณอัตราขยายของออปแอมป์แบบกลับเฟสและไม่กลับเฟส หาค่าตัวต้านทานป้อนกลับสำหรับอัตราขยายเป้าหมาย และตรวจสอบว่าแรงดันเอาต์พุตอยู่ในช่วงที่กำหนดหรือไม่",
+      },
+      tr: {
+        name: "İşlemsel Yükselteç Kazanç Hesaplayıcısı",
+        description:
+          "Eviren ve evirmeyen işlemsel yükselteçlerin kazancını hesaplayın, hedef kazanca uygun geri besleme direncini bulun ve çıkış geriliminin salınım sınırlarına uyup uymadığını kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ tính độ lợi op-amp",
+        description:
+          "Tính độ lợi của mạch khuếch đại đảo và không đảo dùng op-amp, tìm điện trở hồi tiếp cho độ lợi mục tiêu và kiểm tra giới hạn điện áp đầu ra.",
+      },
+      "zh-CN": {
+        name: "运放增益计算器",
+        description:
+          "计算运算放大器反相、同相和跟随电路的闭环增益。按目标增益反推反馈电阻，并根据输出摆幅检查电压是否削顶。",
+      },
+      "zh-TW": {
+        name: "運算放大器增益計算器",
+        description:
+          "計算運算放大器的反相與非反相增益，依目標增益求出回授電阻值，並檢查輸出電壓是否超出擺幅限制。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+  },
+  {
     slug: "openapi-diff",
     category: "developer",
     icon: "split",
@@ -72379,6 +72911,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["rtf-to-pdf-converter"],
   },
   {
+    slug: "rubiks-cube-algorithm-animator",
+    category: "misc",
+    icon: "box",
+    tags: [
+      "Rubik's Cube",
+      "3x3 cube",
+      "cube algorithm",
+      "move notation",
+      "Singmaster notation",
+      "3D cube animation",
+      "speedcubing",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي خوارزميات مكعب روبيك",
+        description:
+          "ألصق خوارزمية مكعب روبيك 3×3 وشاهد كل لفّة على نموذج ثلاثي الأبعاد قابل للتدوير. شغّل الحركات أو أوقفها مؤقتًا أو تتبّعها واحدةً تلو الأخرى. أدخل حركات الإعداد للبدء من ترتيب معيّن.",
+      },
+      de: {
+        name: "Zauberwürfel-Algorithmen animieren",
+        description:
+          "Füge einen Algorithmus für den 3×3-Zauberwürfel ein und verfolge die Züge am drehbaren 3D-Würfel. Spiele die Folge ab, pausiere oder gehe Zug für Zug vor. Mit zusätzlichen Zügen legst du die Startstellung fest.",
+      },
+      en: {
+        name: "Rubik’s Cube Algorithm Animator",
+        description:
+          "Paste a 3×3 Rubik’s Cube algorithm and watch each turn on a draggable 3D cube. Play, pause, step through the moves, or enter setup moves to start from a specific position.",
+      },
+      es: {
+        name: "Animador de algoritmos del cubo de Rubik",
+        description:
+          "Pega un algoritmo del cubo de Rubik 3×3 y observa cada giro en una vista 3D interactiva. Reproduce la secuencia, páusala, avanza paso a paso o define una posición de partida.",
+      },
+      fr: {
+        name: "Animation d’algorithmes de Rubik’s Cube",
+        description:
+          "Collez un algorithme de Rubik’s Cube 3×3 et observez les rotations sur un cube 3D orientable. Lancez la lecture, mettez-la en pause, avancez pas à pas ou définissez une position de départ.",
+      },
+      he: {
+        name: "הדמיית אלגוריתמים לקובייה הונגרית",
+        description:
+          "הדביקו אלגוריתם לקובייה הונגרית 3×3 וצפו בכל סיבוב על מודל תלת־ממדי שאפשר לסובב. הפעילו, השהו או עברו מהלך אחר מהלך. הזינו מהלכי הכנה כדי להתחיל ממצב מסוים.",
+      },
+      hi: {
+        name: "रूबिक क्यूब एल्गोरिदम ऐनिमेटर",
+        description:
+          "3×3 रूबिक क्यूब का एल्गोरिदम पेस्ट करें और 3D क्यूब पर हर घुमाव देखें। क्यूब को खींचकर दूसरे कोण से देखें, ऐनिमेशन चलाएँ या रोकें, एक-एक चाल देखें या शुरुआती स्थिति तय करें।",
+      },
+      id: {
+        name: "Animasi Rumus Kubus Rubik",
+        description:
+          "Tempel rumus Rubik 3×3 dan lihat setiap putaran pada kubus 3D yang bisa diseret. Putar, jeda, telusuri gerakan satu per satu, atau masukkan gerakan persiapan untuk memulai dari posisi tertentu.",
+      },
+      it: {
+        name: "Animatore di algoritmi per il cubo di Rubik",
+        description:
+          "Incolla un algoritmo per il cubo di Rubik 3×3 e osserva ogni rotazione su un cubo 3D orientabile. Avvia la riproduzione, mettila in pausa, procedi mossa per mossa o imposta una posizione di partenza.",
+      },
+      ja: {
+        name: "ルービックキューブ手順アニメーション",
+        description:
+          "3×3 ルービックキューブの手順を貼り付け、ドラッグで視点を変えられる 3D キューブで確認できます。再生、一時停止、1 手ずつの確認に対応し、任意の初期状態から始められます。",
+      },
+      ko: {
+        name: "루빅스 큐브 공식 애니메이션",
+        description:
+          "3×3 루빅스 큐브 공식을 붙여넣고 드래그할 수 있는 3D 큐브에서 회전을 확인하세요. 재생, 일시 정지, 단계 이동을 지원하며 원하는 시작 상태도 설정할 수 있습니다.",
+      },
+      ms: {
+        name: "Animasi Algoritma Kiub Rubik",
+        description:
+          "Tampal algoritma Kiub Rubik 3×3 dan lihat setiap putaran pada kiub 3D yang boleh diseret. Mainkan, jeda, ikuti gerakan satu demi satu, atau tetapkan gerakan persediaan untuk bermula dari kedudukan tertentu.",
+      },
+      nl: {
+        name: "Algoritmes voor de Rubiks kubus afspelen",
+        description:
+          "Plak een algoritme voor de 3×3 Rubiks kubus en bekijk elke draai op een draaibare 3D-kubus. Speel de reeks af, pauzeer, doorloop de zetten of geef voorbereidende zetten op voor een eigen beginstand.",
+      },
+      no: {
+        name: "Animer algoritmer for Rubiks kube",
+        description:
+          "Lim inn en algoritme for Rubiks kube 3×3 og følg hvert trekk på en dreibar 3D-kube. Spill av, sett på pause eller gå gjennom trekkene ett om gangen. Angi egne trekk for å velge startstilling.",
+      },
+      pl: {
+        name: "Animacja algorytmów kostki Rubika",
+        description:
+          "Wklej algorytm dla kostki Rubika 3×3 i zobacz każdy ruch na obracanym modelu 3D. Odtwarzaj, wstrzymuj i przewijaj ruch po ruchu. Podaj ruchy początkowe, aby zacząć od wybranego układu.",
+      },
+      pt: {
+        name: "Animador de algoritmos do cubo mágico",
+        description:
+          "Cole um algoritmo do cubo de Rubik 3×3 e acompanhe cada giro em uma prévia 3D interativa. Reproduza a sequência, pause, avance passo a passo ou defina uma posição inicial.",
+      },
+      ru: {
+        name: "Анимация алгоритмов кубика Рубика",
+        description:
+          "Вставьте алгоритм для кубика Рубика 3×3 и проследите каждый поворот на 3D-модели. Меняйте ракурс, ставьте анимацию на паузу и разбирайте её по ходам. Задайте начальные ходы, чтобы начать с нужной позиции.",
+      },
+      sv: {
+        name: "Animera algoritmer för Rubiks kub",
+        description:
+          "Klistra in en algoritm för Rubiks kub 3×3 och följ varje drag på en vridbar 3D-kub. Spela upp, pausa eller stega genom dragen. Ange egna drag för att välja startläge.",
+      },
+      th: {
+        name: "แอนิเมชันสูตรรูบิค",
+        description:
+          "วางสูตรรูบิค 3×3 เพื่อดูการหมุนทีละท่าบนลูกบาศก์ 3 มิติที่ลากเปลี่ยนมุมมองได้ เล่น หยุดชั่วคราว ไล่ดูทีละท่า หรือใส่ท่าหมุนตั้งต้นเพื่อเริ่มจากการจัดสีแบบที่ต้องการ",
+      },
+      tr: {
+        name: "Rubik Küpü Algoritma Animasyonu",
+        description:
+          "Bir 3×3 Rubik küpü algoritması yapıştırın ve her dönüşü çevrilebilir 3D küpte izleyin. Hamleleri oynatın, duraklatın veya tek tek inceleyin. Belirli bir konumdan başlamak için başlangıç hamlelerini girin.",
+      },
+      vi: {
+        name: "Trình mô phỏng công thức Rubik 3×3",
+        description:
+          "Dán công thức Rubik 3×3 và xem từng phép xoay trên khối 3D có thể kéo để đổi góc nhìn. Phát, tạm dừng, xem từng bước hoặc thiết lập trạng thái bắt đầu.",
+      },
+      "zh-CN": {
+        name: "三阶魔方公式动画演示",
+        description:
+          "粘贴三阶魔方公式，在可拖动的 3D 魔方上逐步查看转动。支持播放、暂停、单步演示，也可输入起始设置步骤，从指定状态开始。",
+      },
+      "zh-TW": {
+        name: "魔術方塊公式動畫",
+        description:
+          "貼上 3×3 魔術方塊公式，在可拖曳的 3D 方塊上逐步查看轉動。可以播放、暫停、逐步操作，也可輸入設定步驟，從指定狀態開始。",
+      },
+    },
+    relatedGroups: ["board-game-editors"],
+  },
+  {
     slug: "s3-file-manager",
     category: "developer",
     icon: "database",
@@ -79800,6 +80464,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["timer", "duration-calculator"],
   },
   {
+    slug: "storyboard-editor",
+    category: "video",
+    icon: "film",
+    tags: [
+      "storyboard",
+      "storyboard template",
+      "film production",
+      "video planning",
+      "preproduction",
+      "shot planning",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر لوحات القصة المصوّرة",
+        description:
+          "أنشئ لوحة قصة مصوّرة لفيلم أو فيديو. رتّب الرسومات والصور المرجعية، وأضف ملاحظات عن الأحداث والتصوير، ثم اطبع اللوحة أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Storyboard-Editor",
+        description:
+          "Erstelle ein Storyboard für Film oder Video. Ordne Skizzen und Referenzfotos an, notiere Handlung und Kameraführung und drucke das Storyboard oder speichere es als PDF.",
+      },
+      en: {
+        name: "Storyboard Editor",
+        description:
+          "Create a storyboard for film or video. Arrange sketches and reference photos, add action and camera notes, then print or save the board as a PDF.",
+      },
+      es: {
+        name: "Editor de guiones gráficos",
+        description:
+          "Crea un guion gráfico o storyboard para cine y video. Ordena bocetos y fotos de referencia, añade notas de acción y cámara, e imprime o guarda el resultado en PDF.",
+      },
+      fr: {
+        name: "Éditeur de storyboard",
+        description:
+          "Créez un storyboard pour un film ou une vidéo. Organisez croquis et photos de référence, notez l’action et les mouvements de caméra, puis imprimez ou enregistrez en PDF.",
+      },
+      he: {
+        name: "עורך סטוריבורד",
+        description:
+          "צרו סטוריבורד לסרט או לווידאו. סדרו סקיצות ותמונות ייחוס, הוסיפו הערות על ההתרחשות והצילום, והדפיסו את הסטוריבורד או שמרו אותו כ־PDF.",
+      },
+      hi: {
+        name: "स्टोरीबोर्ड एडिटर",
+        description:
+          "फ़िल्म या वीडियो के लिए स्टोरीबोर्ड बनाएँ। स्केच और संदर्भ फ़ोटो क्रम में रखें, ऐक्शन और कैमरे के नोट जोड़ें, फिर स्टोरीबोर्ड प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Editor Papan Cerita",
+        description:
+          "Buat papan cerita (storyboard) untuk film atau video. Susun sketsa dan foto referensi, tambahkan catatan aksi dan kamera, lalu cetak atau simpan dalam format PDF.",
+      },
+      it: {
+        name: "Editor di storyboard",
+        description:
+          "Crea uno storyboard per un film o un video. Disponi bozzetti e foto di riferimento, annota azione e riprese, poi stampa lo storyboard o salvalo in PDF.",
+      },
+      ja: {
+        name: "絵コンテエディター",
+        description:
+          "映画や動画の絵コンテを作成。スケッチや参考写真を並べ、動きや撮影のメモを添えて、印刷またはPDFに保存できます。",
+      },
+      ko: {
+        name: "스토리보드 편집기",
+        description:
+          "영화나 영상 촬영용 스토리보드를 만드세요. 스케치와 참고 사진을 배치하고 동작과 카메라 메모를 적은 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Papan Cerita",
+        description:
+          "Cipta papan cerita (storyboard) untuk filem atau video. Susun lakaran dan foto rujukan, tambah nota aksi dan kamera, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Storyboardeditor",
+        description:
+          "Maak een storyboard voor film of video. Orden schetsen en referentiefoto’s, voeg notities over actie en camera toe en druk het storyboard af of sla het op als PDF.",
+      },
+      no: {
+        name: "Rediger storyboard",
+        description:
+          "Lag et storyboard for film eller video. Ordne skisser og referansebilder, legg til notater om handling og kamera, og skriv ut eller lagre storyboardet som PDF.",
+      },
+      pl: {
+        name: "Edytor storyboardów",
+        description:
+          "Stwórz storyboard do filmu lub wideo. Ułóż szkice i zdjęcia referencyjne, dodaj notatki o akcji i pracy kamery, a potem wydrukuj storyboard lub zapisz go jako PDF.",
+      },
+      pt: {
+        name: "Editor de storyboard",
+        description:
+          "Crie um storyboard para filme ou vídeo. Organize esboços e fotos de referência, anote ações e instruções de câmera e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Редактор раскадровки",
+        description:
+          "Создайте раскадровку для фильма или видео. Расставьте эскизы и референсы, добавьте заметки о действии и камере, затем распечатайте или сохраните в PDF.",
+      },
+      sv: {
+        name: "Redigerare för storyboard",
+        description:
+          "Skapa ett storyboard för film eller video. Ordna skisser och referensfoton, lägg till anteckningar om handling och kamera och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขสตอรี่บอร์ด",
+        description:
+          "สร้างสตอรี่บอร์ดสำหรับภาพยนตร์หรือวิดีโอ เรียงภาพร่างและภาพอ้างอิง จดสิ่งที่เกิดขึ้นในภาพและวิธีถ่าย แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Görsel Senaryo Taslağı Düzenleyicisi",
+        description:
+          "Film veya video için görsel senaryo taslağı hazırlayın. Eskizleri ve referans fotoğraflarını sıralayın, aksiyon ve kamera notları ekleyin, ardından taslağı yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bảng phân cảnh",
+        description:
+          "Tạo bảng phân cảnh cho phim hoặc video. Sắp xếp bản phác thảo và ảnh tham chiếu, ghi chú hành động và cách quay, rồi in hoặc lưu bảng dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "分镜图编辑器",
+        description:
+          "为电影或视频制作分镜图。排列草图和参考照片，添加动作与拍摄备注，然后打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "分鏡圖編輯器",
+        description:
+          "為電影或影片製作分鏡圖。排列草圖和參考照片，加入動作與拍攝備註，再列印或儲存為 PDF。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+  },
+  {
     slug: "subtitle-converter",
     category: "text",
     secondaryCategories: ["video"],
@@ -82249,6 +83044,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["speech-annotation"],
     relatedTools: ["audio-pitch-analyzer", "ipa-keyboard"],
+  },
+  {
+    slug: "tile-layout-planner",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "layout-grid",
+    tags: ["tile", "floor", "wall", "grout", "layout", "cut list"],
+    locales: {
+      ar: {
+        name: "مخطط توزيع البلاط",
+        description:
+          "خطّط لتوزيع بلاط الأرضيات أو الجدران بمقياس رسم. أدخل مقاسات السطح والبلاطة وعرض الفاصل بين البلاطات، وقارن بين الصفوف المتحاذية والصفوف المزاحة، واطبع قائمة قصّ بلاط الحواف.",
+      },
+      de: {
+        name: "Fliesen-Verlegeplaner",
+        description:
+          "Plane Boden- und Wandfliesen maßstabsgetreu. Gib Flächenmaß, Fliesengröße und Fugenbreite ein, vergleiche Kreuzverband und versetzte Verlegung und drucke die Zuschnittliste für die Randstücke.",
+      },
+      en: {
+        name: "Tile Layout Planner",
+        description:
+          "Plan floor or wall tile layouts to scale. Enter the surface, tile and grout dimensions, compare straight and staggered layouts, and print a list of edge cuts.",
+      },
+      es: {
+        name: "Planificador de colocación de baldosas",
+        description:
+          "Diseña a escala la colocación de baldosas en suelos o paredes. Introduce las medidas de la superficie, las baldosas y las juntas, compara juntas alineadas y colocación a matajuntas, e imprime la lista de cortes de los bordes.",
+      },
+      fr: {
+        name: "Plan de pose du carrelage",
+        description:
+          "Tracez à l’échelle un plan de pose pour un sol ou un mur. Saisissez les dimensions de la surface, des carreaux et des joints, comparez les poses droite et décalée, puis imprimez la liste des découpes en bordure.",
+      },
+      he: {
+        name: "מתכנן פריסת אריחים",
+        description:
+          "תכננו פריסת אריחי רצפה או קיר בקנה מידה. הזינו את מידות המשטח והאריחים ואת רוחב הפוגות, השוו בין פריסה ישרה לפריסה מדורגת והדפיסו רשימת חיתוכים לקצוות.",
+      },
+      hi: {
+        name: "टाइल बिछाने का प्लानर",
+        description:
+          "फर्श या दीवार पर टाइल लगाने का सही अनुपात वाला नक्शा बनाएँ। सतह और टाइल के माप और ग्राउट जोड़ की चौड़ाई डालें, सीधी और खिसकी हुई कतारों की तुलना करें, और किनारों पर लगने वाले कटे टुकड़ों की सूची प्रिंट करें।",
+      },
+      id: {
+        name: "Perencana Tata Letak Ubin",
+        description:
+          "Rancang pola pemasangan ubin lantai atau dinding sesuai skala. Masukkan ukuran bidang, ubin, dan lebar nat, lalu bandingkan pola lurus dan selang-seling serta cetak daftar potongan di tepi.",
+      },
+      it: {
+        name: "Pianificatore di posa delle piastrelle",
+        description:
+          "Progetta in scala la posa di piastrelle su pavimenti o pareti. Inserisci le misure di superficie, piastrelle e fughe, confronta la posa dritta e quella sfalsata e stampa la lista dei tagli ai bordi.",
+      },
+      ja: {
+        name: "タイル割り付けプランナー",
+        description:
+          "床や壁のタイル割り付けを縮尺どおりに作成できます。施工面とタイルの寸法、目地幅を入力し、通し目地とずらし貼りを比較して、端部のカット寸法一覧を印刷します。",
+      },
+      ko: {
+        name: "타일 배치 플래너",
+        description:
+          "바닥과 벽의 타일 배치를 축척에 맞춰 계획하세요. 시공 영역과 타일의 치수, 줄눈 너비를 입력하고 일자와 엇갈림 배치를 비교해 가장자리 타일의 재단 목록을 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Perancang Susun Atur Jubin",
+        description:
+          "Rancang susun atur jubin lantai atau dinding mengikut skala. Masukkan ukuran permukaan, jubin dan lebar celah antara jubin, bandingkan susunan lurus dengan susunan berselang, kemudian cetak senarai potongan tepi.",
+      },
+      nl: {
+        name: "Tegelplanner",
+        description:
+          "Maak een legplan op schaal voor vloer- of wandtegels. Vul de afmetingen van het oppervlak, de tegelmaat en de voegbreedte in. Vergelijk rechte en verspringende patronen en druk een snijlijst voor de randstukken af.",
+      },
+      no: {
+        name: "Flisplanlegger",
+        description:
+          "Planlegg flisleggingen på gulv eller vegg i målestokk. Oppgi mål for flaten og flisene samt fugebredden, sammenlign rette og forskjøvne mønstre og skriv ut en kappeliste for kantbitene.",
+      },
+      pl: {
+        name: "Planer układu płytek",
+        description:
+          "Zaplanuj układ płytek na podłodze lub ścianie w skali. Podaj wymiary powierzchni i płytek oraz szerokość fugi, porównaj układ prosty z przesuniętym i wydrukuj listę docinek przy krawędziach.",
+      },
+      pt: {
+        name: "Planeador de colocação de ladrilhos",
+        description:
+          "Planeie à escala a colocação de ladrilhos em pavimentos ou paredes. Indique as medidas da superfície, dos ladrilhos e das juntas, compare esquemas alinhados ou desfasados e imprima a lista de cortes nos bordos.",
+      },
+      ru: {
+        name: "Планировщик раскладки плитки",
+        description:
+          "Спланируйте раскладку плитки на полу или стене в масштабе. Укажите размеры поверхности, плитки и ширину шва, сравните прямую укладку и укладку со смещением, распечатайте список подрезок по краям.",
+      },
+      sv: {
+        name: "Kakel- och klinkerplanerare",
+        description:
+          "Planera kakel och klinker på golv eller vägg i skala. Ange ytans och plattornas mått samt fogbredden, jämför raka och förskjutna mönster och skriv ut en kaplista för kantbitarna.",
+      },
+      th: {
+        name: "เครื่องมือวางผังปูกระเบื้อง",
+        description:
+          "วางผังปูกระเบื้องพื้นหรือผนังตามมาตราส่วน ระบุขนาดพื้นที่ ขนาดกระเบื้อง และความกว้างร่องยาแนว เปรียบเทียบการปูตรงกับปูสลับ แล้วพิมพ์รายการชิ้นที่ต้องตัดตามขอบ",
+      },
+      tr: {
+        name: "Karo döşeme planlayıcısı",
+        description:
+          "Yer veya duvar karolarını ölçekli olarak planlayın. Yüzey ve karo ölçüleriyle derz genişliğini girin, düz ve kaydırmalı döşemeyi karşılaştırın ve kenar kesimlerinin listesini yazdırın.",
+      },
+      vi: {
+        name: "Công cụ lập sơ đồ ốp lát gạch",
+        description:
+          "Lập sơ đồ ốp lát sàn hoặc tường theo đúng tỷ lệ. Nhập kích thước bề mặt, viên gạch và độ rộng ron gạch, so sánh kiểu xếp thẳng với kiểu so le rồi in danh sách mảnh cắt ở mép.",
+      },
+      "zh-CN": {
+        name: "瓷砖排版工具",
+        description:
+          "按比例规划地砖或墙砖铺贴。输入铺贴区域、瓷砖尺寸和砖缝宽度，对比直缝与错缝铺法，并打印边缘切砖清单。",
+      },
+      "zh-TW": {
+        name: "磁磚排版工具",
+        description:
+          "按比例規劃地磚或壁磚的鋪貼。輸入鋪貼範圍、磁磚尺寸和磚縫寬度，比較齊縫與錯縫貼法，並列印邊緣的切磚清單。",
+      },
+    },
+    relatedTools: ["floor-plan-measurement", "cad-measurement"],
   },
   {
     slug: "time-diff-calculator",
@@ -88139,6 +89059,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["video-trimmer", "media-info-viewer"],
   },
   {
+    slug: "video-cropper",
+    category: "video",
+    icon: "crop",
+    tags: [
+      "video",
+      "crop",
+      "rotate",
+      "frame",
+      "aspect ratio",
+      "mp4",
+      "portrait",
+      "landscape",
+    ],
+    locales: {
+      ar: {
+        name: "اقتصاص إطار الفيديو وتدويره",
+        description:
+          "اقتصص الصورة الظاهرة في فيديو MP4 أو MOV أو WebM، ودوّرها بزاوية 90° في كل مرة، ثم نزّل ملف MP4. اختر اقتصاصًا مربعًا أو عموديًا أو أفقيًا أو حرًا في متصفحك.",
+      },
+      de: {
+        name: "Videobild zuschneiden und drehen",
+        description:
+          "Schneide den sichtbaren Bildausschnitt eines MP4-, MOV- oder WebM-Videos zu, drehe das Bild in 90°-Schritten und lade es als MP4 herunter. Wähle direkt im Browser Hochformat, Querformat, Quadrat oder einen freien Ausschnitt.",
+      },
+      en: {
+        name: "Video Crop and Rotate",
+        description:
+          "Crop the visible frame of an MP4, MOV, or WebM video, rotate it in 90° steps, and download an MP4. Choose a square, portrait, landscape, or free crop in your browser.",
+      },
+      es: {
+        name: "Recortar encuadre y girar video",
+        description:
+          "Recorta el encuadre de un video MP4, MOV o WebM, gíralo en pasos de 90° y descarga el MP4. Elige un encuadre cuadrado, vertical, horizontal o libre desde tu navegador.",
+      },
+      fr: {
+        name: "Recadrer et faire pivoter une vidéo",
+        description:
+          "Recadrez une vidéo MP4, MOV ou WebM, faites-la pivoter par quarts de tour et téléchargez le MP4. Choisissez un cadrage carré, vertical, horizontal ou libre dans votre navigateur.",
+      },
+      he: {
+        name: "חיתוך המסגרת וסיבוב הווידאו",
+        description:
+          "חתכו את התמונה בתוך סרטון MP4, MOV או WebM, סובבו אותה בקפיצות של 90° והורידו MP4. בחרו חיתוך ריבועי, אנכי, אופקי או חופשי בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो क्रॉप और रोटेट करें",
+        description:
+          "MP4, MOV या WebM वीडियो के दिखने वाले हिस्से को क्रॉप करें, उसे 90° के चरणों में घुमाएँ और MP4 डाउनलोड करें। ब्राउज़र में वर्गाकार, पोर्ट्रेट, लैंडस्केप या मनचाहा क्रॉप चुनें।",
+      },
+      id: {
+        name: "Potong Bingkai dan Putar Video",
+        description:
+          "Potong area gambar video MP4, MOV, atau WebM, putar dalam kelipatan 90°, lalu unduh MP4. Pilih potongan persegi, vertikal, horizontal, atau bebas di browser.",
+      },
+      it: {
+        name: "Ritaglia e ruota video",
+        description:
+          "Ritaglia l’inquadratura di un video MP4, MOV o WebM, ruotalo di 90° alla volta e scarica un MP4. Nel browser puoi scegliere un ritaglio quadrato, verticale, orizzontale o libero.",
+      },
+      ja: {
+        name: "動画の画面切り抜き・回転",
+        description:
+          "MP4、MOV、WebM動画の画面を切り抜き、90°ずつ回転してMP4でダウンロードできます。正方形、縦長、横長、自由な範囲をブラウザーで選べます。",
+      },
+      ko: {
+        name: "동영상 화면 자르기 및 회전",
+        description:
+          "브라우저에서 MP4, MOV, WebM 동영상의 화면을 자르고 90°씩 회전한 뒤 MP4로 다운로드하세요. 정사각형, 세로, 가로 또는 자유 비율로 자를 수 있습니다.",
+      },
+      ms: {
+        name: "Pangkas Bingkai dan Putar Video",
+        description:
+          "Pangkas bahagian gambar video MP4, MOV atau WebM, putar dalam langkah 90°, kemudian muat turun MP4. Pilih pangkasan segi empat sama, menegak, mendatar atau bebas dalam pelayar.",
+      },
+      nl: {
+        name: "Videobeeld bijsnijden en draaien",
+        description:
+          "Snijd het beeld van een MP4-, MOV- of WebM-video bij, draai het in stappen van 90° en download een MP4. Kies een vierkante, staande, liggende of vrije uitsnede in je browser.",
+      },
+      no: {
+        name: "Beskjær og roter video",
+        description:
+          "Beskjær bildet i en MP4-, MOV- eller WebM-video, roter det i trinn på 90°, og last ned en MP4-fil. Velg kvadratisk, stående, liggende eller fri beskjæring i nettleseren.",
+      },
+      pl: {
+        name: "Kadrowanie i obracanie wideo",
+        description:
+          "Kadruj i obracaj obraz w plikach MP4, MOV lub WebM w przeglądarce. Wybierz obrót co 90° oraz kadr kwadratowy, pionowy, poziomy lub o dowolnych proporcjach i pobierz MP4.",
+      },
+      pt: {
+        name: "Recortar o enquadramento e girar vídeo",
+        description:
+          "Recorte o enquadramento de um vídeo MP4, MOV ou WebM, gire a imagem em passos de 90° e baixe um MP4. Escolha um recorte quadrado, vertical, horizontal ou livre no navegador.",
+      },
+      ru: {
+        name: "Кадрирование и поворот видео",
+        description:
+          "Кадрируйте видео MP4, MOV или WebM, поворачивайте его на 90° и скачивайте MP4. Выберите квадратный, вертикальный, горизонтальный кадр или свои пропорции прямо в браузере.",
+      },
+      sv: {
+        name: "Beskär och rotera video",
+        description:
+          "Beskär bilden i en MP4-, MOV- eller WebM-video, rotera den i steg om 90° och ladda ned en MP4-fil. Välj kvadratisk, stående, liggande eller fri beskärning i webbläsaren.",
+      },
+      th: {
+        name: "ครอบตัดและหมุนวิดีโอ",
+        description:
+          "ครอบตัดภาพในวิดีโอ MP4, MOV หรือ WebM หมุนครั้งละ 90° แล้วดาวน์โหลด MP4 เลือกพื้นที่ครอบตัดแบบสี่เหลี่ยมจัตุรัส แนวตั้ง แนวนอน หรืออิสระในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Video Kadrajını Kırpma ve Döndürme",
+        description:
+          "MP4, MOV veya WebM videonuzun görünen alanını kırpın, 90° adımlarla döndürün ve MP4 olarak indirin. Tarayıcınızda kare, dikey, yatay veya serbest kırpma seçin.",
+      },
+      vi: {
+        name: "Cắt khung hình và xoay video",
+        description:
+          "Cắt khung hình của video MP4, MOV hoặc WebM, xoay từng góc 90° rồi tải tệp MP4. Chọn khung vuông, dọc, ngang hoặc tự do ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频画面裁剪与旋转",
+        description:
+          "在浏览器中裁剪 MP4、MOV 或 WebM 的画面，按 90° 旋转并下载 MP4。可选正方形、竖屏、横屏或自由裁剪。",
+      },
+      "zh-TW": {
+        name: "影片畫面裁剪與旋轉",
+        description:
+          "在瀏覽器中裁剪 MP4、MOV 或 WebM 的畫面，每次旋轉 90°，再下載 MP4。可選擇正方形、直式、橫式或自由裁剪。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["video-trimmer", "image-cropper", "video-merger"],
+  },
+  {
     slug: "video-frame-extractor",
     category: "video",
     secondaryCategories: ["image"],
@@ -93949,6 +95003,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["abc-notation", "music-score-pdf"],
     relatedTools: ["musicxml-to-pdf-converter", "pdf-viewer"],
+  },
+  "acid-base-titration-curve": {
+    slug: "acid-base-titration-curve",
+    category: "misc",
+    icon: "activity",
+    tags: [
+      "chemistry",
+      "acid base titration",
+      "pH curve",
+      "equivalence point",
+      "titrant",
+      "weak acid",
+      "buffer",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي منحنى معايرة الأحماض والقواعد",
+        description:
+          "ارسم تغيّر الرقم الهيدروجيني (pH) مع إضافة المحلول المُعايِر للأحماض والقواعد القوية والضعيفة. غيّر الحجوم والتراكيز، وحدّد نقطة التكافؤ، ونزّل بيانات المنحنى بصيغة CSV.",
+      },
+      de: {
+        name: "Simulator für Säure-Base-Titrationskurven",
+        description:
+          "Zeichne den pH-Verlauf bei Zugabe der Maßlösung für starke und schwache Säuren oder Basen. Ändere Volumen und Konzentrationen, bestimme den Äquivalenzpunkt und lade die Kurve als CSV herunter.",
+      },
+      en: {
+        name: "Acid–Base Titration Curve Simulator",
+        description:
+          "Plot pH against added titrant for strong and weak acids or bases. Change volumes and concentrations, find the equivalence point, and download the curve as CSV.",
+      },
+      es: {
+        name: "Simulador de curvas de titulación ácido-base",
+        description:
+          "Grafica el pH según el volumen de titulante añadido para ácidos y bases fuertes o débiles. Ajusta los volúmenes y las concentraciones, encuentra el punto de equivalencia y descarga la curva en CSV.",
+      },
+      fr: {
+        name: "Simulateur de courbe de titrage acido-basique",
+        description:
+          "Tracez le pH en fonction du volume de titrant ajouté pour des acides ou des bases forts et faibles. Modifiez les volumes et les concentrations, repérez le point d’équivalence et téléchargez la courbe en CSV.",
+      },
+      he: {
+        name: "סימולטור לעקומות טיטרציה של חומצה ובסיס",
+        description:
+          "שרטטו את ה־pH כתלות בנפח הטיטרנט שנוסף ובדקו חומצות ובסיסים חזקים וחלשים. שנו נפחים וריכוזים, מצאו את נקודת השקילות והורידו את העקומה כקובץ CSV.",
+      },
+      hi: {
+        name: "अम्ल–क्षार अनुमापन वक्र सिम्युलेटर",
+        description:
+          "प्रबल और दुर्बल अम्लों या क्षारों के अनुमापन में देखें कि अनुमापक डालने पर pH कैसे बदलता है। आयतन और सांद्रता बदलें, समतुल्यता बिंदु पता करें और वक्र के आँकड़े CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Simulator Kurva Titrasi Asam-Basa",
+        description:
+          "Buat kurva pH terhadap volume titran untuk titrasi asam atau basa kuat maupun lemah. Ubah volume dan konsentrasi, temukan titik ekuivalen, lalu unduh kurva sebagai CSV.",
+      },
+      it: {
+        name: "Simulatore di curve di titolazione acido-base",
+        description:
+          "Traccia il pH in funzione del volume di titolante aggiunto per acidi e basi forti o deboli. Modifica volumi e concentrazioni, individua il punto di equivalenza e scarica la curva in formato CSV.",
+      },
+      ja: {
+        name: "酸塩基滴定曲線シミュレーター",
+        description:
+          "強酸・弱酸・強塩基・弱塩基の組み合わせで中和滴定をシミュレーションできます。体積や濃度を変えて滴定液の添加量に対するpHを調べ、当量点を確認し、曲線データをCSVで保存できます。",
+      },
+      ko: {
+        name: "산·염기 적정 곡선 시뮬레이터",
+        description:
+          "강산, 약산, 강염기, 약염기의 적정에서 첨가한 적정액의 부피에 따른 pH를 그래프로 살펴보세요. 부피와 농도를 바꿔 당량점을 확인하고 곡선 데이터를 CSV로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Simulator Lengkung Pentitratan Asid–Bes",
+        description:
+          "Plot pH melawan isi padu titran yang ditambah bagi asid atau bes kuat dan lemah. Ubah isi padu dan kepekatan, cari titik kesetaraan dan muat turun data lengkung sebagai CSV.",
+      },
+      nl: {
+        name: "Zuur-basetitratie simuleren",
+        description:
+          "Bekijk hoe de pH verandert bij titraties met sterke en zwakke zuren en basen. Pas volumes en concentraties aan, bepaal het equivalentiepunt en download de titratiecurve als CSV.",
+      },
+      no: {
+        name: "Simulator for syre-base-titrering",
+        description:
+          "Tegn titrerkurver for sterke og svake syrer eller baser. Endre volum og konsentrasjoner, finn ekvivalenspunktet og last ned kurven som CSV.",
+      },
+      pl: {
+        name: "Symulator krzywych miareczkowania kwasowo-zasadowego",
+        description:
+          "Wykreśl pH w zależności od objętości dodanego titranta dla mocnych i słabych kwasów lub zasad. Zmieniaj objętości i stężenia, wyznacz punkt równoważnikowy i pobierz dane krzywej w pliku CSV.",
+      },
+      pt: {
+        name: "Simulador de curvas de titulação ácido-base",
+        description:
+          "Veja como o pH varia com o volume de titulante adicionado a ácidos ou bases fortes e fracos. Ajuste os volumes e as concentrações, encontre o ponto de equivalência e baixe a curva em CSV.",
+      },
+      ru: {
+        name: "Кривые кислотно-основного титрования",
+        description:
+          "Постройте зависимость pH от объёма добавленного титранта для сильных и слабых кислот и оснований. Меняйте объём и концентрации, находите точку эквивалентности и скачивайте данные кривой в CSV.",
+      },
+      sv: {
+        name: "Simulator för syra-bastitrering",
+        description:
+          "Rita titrerkurvor som visar pH mot tillsatt volym för starka och svaga syror eller baser. Ändra volymer och koncentrationer, hitta ekvivalenspunkten och ladda ner kurvan som CSV.",
+      },
+      th: {
+        name: "ตัวจำลองกราฟไทเทรตกรด–เบส",
+        description:
+          "สร้างกราฟ pH เทียบกับปริมาตรสารไทเทรตที่เติมสำหรับกรดและเบสทั้งชนิดแก่และอ่อน ปรับปริมาตรกับความเข้มข้น หาจุดสมมูล แล้วดาวน์โหลดข้อมูลกราฟเป็น CSV",
+      },
+      tr: {
+        name: "Asit-Baz Titrasyon Eğrisi Simülatörü",
+        description:
+          "Kuvvetli ve zayıf asitlerin veya bazların pH eğrisini eklenen titrant hacmine göre çizin. Hacimleri ve derişimleri değiştirin, eşdeğerlik noktasını bulun ve eğriyi CSV olarak indirin.",
+      },
+      vi: {
+        name: "Mô phỏng đường cong chuẩn độ axit–bazơ",
+        description:
+          "Vẽ đồ thị pH theo thể tích dung dịch chuẩn đã thêm khi chuẩn độ axit hoặc bazơ mạnh và yếu. Thay đổi thể tích và nồng độ, xác định điểm tương đương rồi tải đường cong dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "酸碱滴定曲线模拟器",
+        description:
+          "绘制强酸、弱酸或强碱、弱碱滴定时 pH 随滴定剂加入量变化的曲线。调整体积和浓度，查看化学计量点，并将曲线下载为 CSV。",
+      },
+      "zh-TW": {
+        name: "酸鹼滴定曲線模擬器",
+        description:
+          "繪製強酸、弱酸或弱鹼滴定時，pH 隨滴定液體積變化的曲線。調整體積和濃度、查看當量點，並將曲線資料下載為 CSV。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: [
+      "chemistry-lab-diagram-maker",
+      "solution-concentration-calculator",
+    ],
   },
   "adler32-hash-text-or-file": {
     slug: "adler32-hash-text-or-file",
@@ -114400,6 +115590,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["dns-records"],
     relatedTools: ["dns-lookup", "ipfs-cid-calculator"],
   },
+  "doc-to-docx-converter": {
+    slug: "doc-to-docx-converter",
+    category: "document",
+    icon: "file-pen-line",
+    tags: ["word", "doc", "docx", "legacy", "office", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل DOC إلى DOCX",
+        description:
+          "حوّل ملفات Microsoft Word 97–2003 القديمة بصيغة DOC إلى ملفات DOCX قابلة للتحرير. نزّل مستند Word بالصيغة الحديثة دون رفع الملف الأصلي.",
+      },
+      de: {
+        name: "DOC-zu-DOCX-Konverter",
+        description:
+          "Wandle alte DOC-Dateien aus Microsoft Word 97–2003 in bearbeitbare DOCX-Dateien um. Lade ein aktuelles Word-Dokument herunter, ohne die Originaldatei hochzuladen.",
+      },
+      en: {
+        name: "DOC to DOCX Converter",
+        description:
+          "Convert legacy Microsoft Word 97–2003 DOC files to editable DOCX. Download a modern Word document without uploading the original.",
+      },
+      es: {
+        name: "Conversor de DOC a DOCX",
+        description:
+          "Convierte archivos DOC de Microsoft Word 97–2003 a DOCX editable. Descarga un documento en el formato actual de Word sin subir el original.",
+      },
+      fr: {
+        name: "Convertisseur DOC en DOCX",
+        description:
+          "Convertissez les fichiers DOC de Microsoft Word 97–2003 en DOCX modifiable. Téléchargez un document Word au format actuel sans envoyer l’original à un serveur.",
+      },
+      he: {
+        name: "ממיר DOC ל־DOCX",
+        description:
+          "המירו קובצי DOC ישנים של Microsoft Word 97–2003 ל־DOCX שאפשר לערוך. הורידו מסמך Word בפורמט עדכני בלי להעלות את הקובץ המקורי.",
+      },
+      hi: {
+        name: "DOC से DOCX कन्वर्टर",
+        description:
+          "Microsoft Word 97–2003 की पुरानी DOC फ़ाइलों को संपादन योग्य DOCX में बदलें। मूल फ़ाइल अपलोड किए बिना नए Word फ़ॉर्मैट में दस्तावेज़ डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DOC ke DOCX",
+        description:
+          "Konversi berkas DOC lama dari Microsoft Word 97–2003 menjadi DOCX yang dapat diedit. Unduh dokumen Word dalam format modern tanpa mengunggah berkas asli.",
+      },
+      it: {
+        name: "Convertitore da DOC a DOCX",
+        description:
+          "Converti i file DOC di Microsoft Word 97–2003 in DOCX modificabili. Scarica un documento nel formato Word attuale senza caricare il file originale.",
+      },
+      ja: {
+        name: "DOCからDOCXへの変換ツール",
+        description:
+          "旧形式のMicrosoft Word 97–2003 DOCファイルを編集可能なDOCXに変換します。元のファイルをアップロードせずに、新しいWord文書をダウンロードできます。",
+      },
+      ko: {
+        name: "DOC → DOCX 변환기",
+        description:
+          "이전 형식인 Microsoft Word 97–2003 DOC 파일을 편집 가능한 DOCX로 변환하세요. 원본을 업로드하지 않고 최신 Word 문서를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar DOC kepada DOCX",
+        description:
+          "Tukar fail DOC lama daripada Microsoft Word 97–2003 kepada DOCX yang boleh disunting. Muat turun dokumen Word dalam format semasa tanpa memuat naik fail asal.",
+      },
+      nl: {
+        name: "DOC-naar-DOCX-converter",
+        description:
+          "Zet oudere DOC-bestanden van Microsoft Word 97–2003 om naar bewerkbare DOCX-bestanden. Download een Word-document in het huidige formaat zonder het origineel te uploaden.",
+      },
+      no: {
+        name: "Konverter DOC til DOCX",
+        description:
+          "Konverter eldre DOC-filer fra Microsoft Word 97–2003 til redigerbare DOCX-filer. Last ned et Word-dokument i dagens format uten å laste opp originalen.",
+      },
+      pl: {
+        name: "Konwerter DOC na DOCX",
+        description:
+          "Konwertuj starsze pliki DOC z programu Microsoft Word 97–2003 na edytowalne pliki DOCX. Pobierz dokument Word w aktualnym formacie bez wysyłania oryginału.",
+      },
+      pt: {
+        name: "Conversor de DOC para DOCX",
+        description:
+          "Converta arquivos DOC do Microsoft Word 97–2003 em DOCX editáveis. Baixe um documento no formato atual do Word sem enviar o original.",
+      },
+      ru: {
+        name: "Конвертер DOC в DOCX",
+        description:
+          "Преобразуйте старые файлы Microsoft Word 97–2003 из DOC в редактируемый DOCX. Скачайте документ Word в современном формате без отправки исходного файла на сервер.",
+      },
+      sv: {
+        name: "Konvertera DOC till DOCX",
+        description:
+          "Konvertera äldre DOC-filer från Microsoft Word 97–2003 till redigerbara DOCX-filer. Ladda ner ett Word-dokument i aktuellt format utan att ladda upp originalet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง DOC เป็น DOCX",
+        description:
+          "แปลงไฟล์ DOC รุ่นเก่าของ Microsoft Word 97–2003 เป็น DOCX ที่แก้ไขได้ ดาวน์โหลดเอกสาร Word รูปแบบปัจจุบันโดยไม่ต้องอัปโหลดไฟล์ต้นฉบับ",
+      },
+      tr: {
+        name: "DOC’tan DOCX’e Dönüştürücü",
+        description:
+          "Eski Microsoft Word 97–2003 DOC dosyalarını düzenlenebilir DOCX biçimine dönüştürün. Orijinal dosyayı yüklemeden güncel bir Word belgesi indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi DOC sang DOCX",
+        description:
+          "Chuyển tệp DOC của Microsoft Word 97–2003 sang DOCX có thể chỉnh sửa. Tải tài liệu Word ở định dạng mới mà không cần tải tệp gốc lên.",
+      },
+      "zh-CN": {
+        name: "DOC 转 DOCX 转换器",
+        description:
+          "将旧版 Microsoft Word 97–2003 DOC 文件转换为可编辑的 DOCX。无需上传原文件，即可下载新版 Word 文档。",
+      },
+      "zh-TW": {
+        name: "DOC 轉 DOCX 轉換器",
+        description:
+          "將舊版 Microsoft Word 97–2003 DOC 檔案轉換為可編輯的 DOCX。無須上傳原始檔案，即可下載新版 Word 文件。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: ["microsoft-word-viewer", "microsoft-word-to-pdf-converter"],
+  },
   "docker-compose-validator": {
     slug: "docker-compose-validator",
     category: "developer",
@@ -122978,6 +124293,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "geojson-viewer",
       "geojson-validator",
       "shapefile-geojson-converter",
+    ],
+  },
+  "geojson-to-csv-converter": {
+    slug: "geojson-to-csv-converter",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "geojson",
+      "csv",
+      "attribute table",
+      "feature properties",
+      "convert",
+      "export",
+      "gis",
+      "spreadsheet",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل GeoJSON إلى CSV",
+        description:
+          "صدّر خصائص معلم أو مجموعة معالم بتنسيق GeoJSON إلى CSV. عاين جدول السمات ونزّل ملفًا بترميز UTF-8 يحتوي على صف لكل معلم.",
+      },
+      de: {
+        name: "GeoJSON-zu-CSV-Konverter",
+        description:
+          "Exportiere die Eigenschaften eines GeoJSON-Features oder einer FeatureCollection als CSV. Prüfe die Attributtabelle und lade eine UTF-8-Datei mit einer Zeile je Objekt herunter.",
+      },
+      en: {
+        name: "GeoJSON to CSV Converter",
+        description:
+          "Export properties from a GeoJSON Feature or FeatureCollection to CSV. Preview the attribute table and download a UTF-8 file with one row per feature.",
+      },
+      es: {
+        name: "Conversor de GeoJSON a CSV",
+        description:
+          "Exporta a CSV las propiedades de un objeto GeoJSON Feature o FeatureCollection. Revisa la vista previa de la tabla de atributos y descarga un archivo UTF-8 con una fila por entidad.",
+      },
+      fr: {
+        name: "Convertisseur GeoJSON en CSV",
+        description:
+          "Exportez les propriétés d’un objet GeoJSON Feature ou FeatureCollection en CSV. Affichez la table attributaire et téléchargez un fichier UTF-8 avec une ligne par entité.",
+      },
+      he: {
+        name: "ממיר GeoJSON ל־CSV",
+        description:
+          "ייצאו מאפיינים מישות או מאוסף ישויות בפורמט GeoJSON לקובץ CSV. בדקו את התצוגה המקדימה של טבלת המאפיינים והורידו קובץ בקידוד UTF-8 עם שורה לכל ישות.",
+      },
+      hi: {
+        name: "GeoJSON से CSV कन्वर्टर",
+        description:
+          "GeoJSON Feature या FeatureCollection की विशेषताएँ CSV में निर्यात करें। तालिका का पूर्वावलोकन देखें और हर फ़ीचर के लिए एक पंक्ति वाली UTF-8 फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter GeoJSON ke CSV",
+        description:
+          "Ekspor atribut dari Feature atau FeatureCollection GeoJSON ke CSV. Lihat pratinjau tabel atribut dan unduh berkas UTF-8 dengan satu baris per fitur.",
+      },
+      it: {
+        name: "Convertitore da GeoJSON a CSV",
+        description:
+          "Esporta in CSV le proprietà di un oggetto GeoJSON Feature o FeatureCollection. Controlla l’anteprima della tabella degli attributi e scarica un file UTF-8 con una riga per elemento.",
+      },
+      ja: {
+        name: "GeoJSON → CSV 変換",
+        description:
+          "GeoJSON の Feature または FeatureCollection のプロパティを CSV に出力します。属性テーブルをプレビューし、フィーチャごとに 1 行の UTF-8 ファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "GeoJSON → CSV 변환기",
+        description:
+          "GeoJSON Feature 또는 FeatureCollection의 속성을 CSV로 내보냅니다. 속성 테이블을 미리 보고 피처마다 한 행씩 포함된 UTF-8 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar GeoJSON kepada CSV",
+        description:
+          "Eksport atribut daripada Feature atau FeatureCollection GeoJSON kepada CSV. Pratonton jadual atribut dan muat turun fail UTF-8 dengan satu baris bagi setiap ciri.",
+      },
+      nl: {
+        name: "GeoJSON naar CSV-converter",
+        description:
+          "Exporteer de eigenschappen van een GeoJSON Feature of FeatureCollection naar CSV. Bekijk de attributentabel en download een UTF-8-bestand met één rij per object.",
+      },
+      no: {
+        name: "GeoJSON til CSV-konverterer",
+        description:
+          "Eksporter egenskaper fra et GeoJSON-objekt av typen Feature eller FeatureCollection til CSV. Forhåndsvis attributtabellen, og last ned en UTF-8-fil med én rad per objekt.",
+      },
+      pl: {
+        name: "Konwerter GeoJSON na CSV",
+        description:
+          "Eksportuj atrybuty obiektu Feature lub kolekcji FeatureCollection z GeoJSON do CSV. Sprawdź tabelę atrybutów i pobierz plik UTF-8 z jednym wierszem na obiekt.",
+      },
+      pt: {
+        name: "Conversor de GeoJSON para CSV",
+        description:
+          "Exporte as propriedades de um objeto GeoJSON Feature ou FeatureCollection para CSV. Confira a prévia da tabela de atributos e baixe um arquivo UTF-8 com uma linha por feição.",
+      },
+      ru: {
+        name: "Конвертер GeoJSON в CSV",
+        description:
+          "Экспортируйте атрибуты объекта Feature или коллекции FeatureCollection из GeoJSON в CSV. Проверьте таблицу атрибутов и скачайте файл UTF-8 с одной строкой на объект.",
+      },
+      sv: {
+        name: "GeoJSON till CSV-konverterare",
+        description:
+          "Exportera attribut från ett GeoJSON-objekt av typen Feature eller FeatureCollection till CSV. Förhandsgranska attributtabellen och ladda ned en UTF-8-fil med en rad per objekt.",
+      },
+      th: {
+        name: "เครื่องมือแปลง GeoJSON เป็น CSV",
+        description:
+          "ส่งออกแอตทริบิวต์จาก GeoJSON แบบ Feature หรือ FeatureCollection เป็น CSV ดูตัวอย่างตารางแอตทริบิวต์แล้วดาวน์โหลดไฟล์ UTF-8 ที่มีหนึ่งแถวต่อฟีเจอร์",
+      },
+      tr: {
+        name: "GeoJSON’dan CSV’ye Dönüştürücü",
+        description:
+          "GeoJSON Feature veya FeatureCollection özniteliklerini CSV’ye aktarın. Öznitelik tablosunu önizleyin ve her coğrafi detay için bir satır içeren UTF-8 dosyasını indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi GeoJSON sang CSV",
+        description:
+          "Xuất thuộc tính từ GeoJSON Feature hoặc FeatureCollection sang CSV. Xem trước bảng thuộc tính và tải tệp UTF-8, với mỗi đối tượng trên một hàng.",
+      },
+      "zh-CN": {
+        name: "GeoJSON 转 CSV 转换器",
+        description:
+          "将 GeoJSON Feature 或 FeatureCollection 的属性导出为 CSV。预览属性表并下载 UTF-8 文件，每个要素占一行。",
+      },
+      "zh-TW": {
+        name: "GeoJSON 轉 CSV 轉換器",
+        description:
+          "將 GeoJSON Feature 或 FeatureCollection 的屬性匯出為 CSV。預覽屬性表並下載 UTF-8 檔案，每個圖徵佔一列。",
+      },
+    },
+    relatedGroups: ["geojson-data", "geospatial-conversion"],
+    relatedTools: [
+      "geojson-viewer",
+      "json-to-csv-converter",
+      "geojson-validator",
     ],
   },
   "geojson-validator": {
@@ -152684,6 +154138,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "metronome",
     ],
   },
+  "op-amp-gain-calculator": {
+    slug: "op-amp-gain-calculator",
+    category: "developer",
+    icon: "calculator",
+    tags: [
+      "op amp",
+      "operational amplifier",
+      "inverting amplifier",
+      "non-inverting amplifier",
+      "voltage follower",
+      "feedback resistor",
+      "output clipping",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كسب المضخّم التشغيلي",
+        description:
+          "احسب كسب المضخّم التشغيلي العاكس أو غير العاكس، وأوجد مقاومة التغذية الراجعة للكسب المطلوب، وتحقّق من جهد الخرج ضمن حدود التأرجح.",
+      },
+      de: {
+        name: "Verstärkungsrechner für Operationsverstärker",
+        description:
+          "Berechnen Sie die Verstärkung invertierender und nichtinvertierender Operationsverstärker. Finden Sie den Rückkopplungswiderstand für eine Zielverstärkung und prüfen Sie den Ausgangsspannungsbereich.",
+      },
+      en: {
+        name: "Op-Amp Gain Calculator",
+        description:
+          "Calculate inverting and non-inverting op-amp gain, find a feedback resistor for a target gain, and check the output voltage against swing limits.",
+      },
+      es: {
+        name: "Calculadora de ganancia de amplificadores operacionales",
+        description:
+          "Calcula la ganancia inversora y no inversora, encuentra la resistencia de realimentación para la ganancia que necesitas y comprueba los límites de la tensión de salida.",
+      },
+      fr: {
+        name: "Calculateur de gain pour amplificateur opérationnel",
+        description:
+          "Calculez le gain d’un amplificateur inverseur ou non inverseur, trouvez la résistance de contre-réaction adaptée au gain voulu et vérifiez les limites de la tension de sortie.",
+      },
+      he: {
+        name: "מחשבון הגבר למגבר שרת",
+        description:
+          "חשבו הגבר של מגבר שרת מהפך או לא־מהפך, מצאו את נגד המשוב הדרוש להגבר הרצוי ובדקו אם מתח המוצא נמצא בטווח שקבעתם.",
+      },
+      hi: {
+        name: "ऑप-एम्प गेन कैलकुलेटर",
+        description:
+          "इनवर्टिंग और नॉन-इनवर्टिंग ऑप-एम्प का गेन निकालें, मनचाहे गेन के लिए फ़ीडबैक प्रतिरोधक चुनें और आउटपुट वोल्टेज को स्विंग की सीमाओं से मिलाएँ।",
+      },
+      id: {
+        name: "Kalkulator Penguatan Op-Amp",
+        description:
+          "Hitung penguatan op-amp pembalik atau nonpembalik, cari nilai resistor umpan balik untuk penguatan target, dan periksa tegangan keluaran terhadap batas ayunannya.",
+      },
+      it: {
+        name: "Calcolatore di guadagno per amplificatori operazionali",
+        description:
+          "Calcola il guadagno invertente e non invertente, trova la resistenza di retroazione per il guadagno desiderato e verifica l’escursione della tensione di uscita.",
+      },
+      ja: {
+        name: "オペアンプ利得計算ツール",
+        description:
+          "オペアンプの反転・非反転利得を計算し、目標利得に必要な帰還抵抗を求めます。出力電圧がスイング範囲内に収まるかも確認できます。",
+      },
+      ko: {
+        name: "연산 증폭기 이득 계산기",
+        description:
+          "연산 증폭기의 반전·비반전 이득을 계산하고, 목표 이득에 필요한 피드백 저항을 구하세요. 출력 전압이 출력 스윙 범위 안에 드는지도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Gandaan Penguat Kendalian",
+        description:
+          "Kira gandaan penguat kendalian (op-amp) songsang atau tak songsang, cari perintang suap balik bagi gandaan sasaran dan semak voltan keluaran terhadap had ayunannya.",
+      },
+      nl: {
+        name: "Versterking van een opamp berekenen",
+        description:
+          "Bereken de versterking van inverterende en niet-inverterende opamps. Vind de terugkoppelweerstand voor de gewenste versterking en controleer of de uitgangsspanning binnen het bereik blijft.",
+      },
+      no: {
+        name: "Beregn forsterkning for operasjonsforsterkere",
+        description:
+          "Beregn forsterkningen til inverterende og ikke-inverterende operasjonsforsterkere. Finn tilbakekoblingsmotstanden for ønsket forsterkning og sjekk utgangsspenningen mot grenseverdiene.",
+      },
+      pl: {
+        name: "Kalkulator wzmocnienia wzmacniacza operacyjnego",
+        description:
+          "Oblicz wzmocnienie układu odwracającego lub nieodwracającego, dobierz rezystor sprzężenia zwrotnego i sprawdź zakres napięcia wyjściowego.",
+      },
+      pt: {
+        name: "Calculadora de ganho de amplificadores operacionais",
+        description:
+          "Calcule o ganho inversor e não inversor, encontre o resistor de realimentação para o ganho desejado e confira os limites da tensão de saída.",
+      },
+      ru: {
+        name: "Калькулятор усиления ОУ",
+        description:
+          "Рассчитайте коэффициент усиления инвертирующей или неинвертирующей схемы на операционном усилителе. Подберите резистор обратной связи и проверьте, укладывается ли выходное напряжение в заданные пределы.",
+      },
+      sv: {
+        name: "Beräkna förstärkning för operationsförstärkare",
+        description:
+          "Beräkna förstärkningen i inverterande och icke-inverterande op-förstärkarkretsar. Hitta återkopplingsresistansen för önskad förstärkning och kontrollera utspänningen mot gränsvärdena.",
+      },
+      th: {
+        name: "เครื่องมือคำนวณอัตราขยายออปแอมป์",
+        description:
+          "คำนวณอัตราขยายของออปแอมป์แบบกลับเฟสและไม่กลับเฟส หาค่าตัวต้านทานป้อนกลับสำหรับอัตราขยายเป้าหมาย และตรวจสอบว่าแรงดันเอาต์พุตอยู่ในช่วงที่กำหนดหรือไม่",
+      },
+      tr: {
+        name: "İşlemsel Yükselteç Kazanç Hesaplayıcısı",
+        description:
+          "Eviren ve evirmeyen işlemsel yükselteçlerin kazancını hesaplayın, hedef kazanca uygun geri besleme direncini bulun ve çıkış geriliminin salınım sınırlarına uyup uymadığını kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ tính độ lợi op-amp",
+        description:
+          "Tính độ lợi của mạch khuếch đại đảo và không đảo dùng op-amp, tìm điện trở hồi tiếp cho độ lợi mục tiêu và kiểm tra giới hạn điện áp đầu ra.",
+      },
+      "zh-CN": {
+        name: "运放增益计算器",
+        description:
+          "计算运算放大器反相、同相和跟随电路的闭环增益。按目标增益反推反馈电阻，并根据输出摆幅检查电压是否削顶。",
+      },
+      "zh-TW": {
+        name: "運算放大器增益計算器",
+        description:
+          "計算運算放大器的反相與非反相增益，依目標增益求出回授電阻值，並檢查輸出電壓是否超出擺幅限制。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+  },
   "openapi-diff": {
     slug: "openapi-diff",
     category: "developer",
@@ -164597,6 +166183,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["rtf"],
     relatedTools: ["rtf-to-pdf-converter"],
   },
+  "rubiks-cube-algorithm-animator": {
+    slug: "rubiks-cube-algorithm-animator",
+    category: "misc",
+    icon: "box",
+    tags: [
+      "Rubik's Cube",
+      "3x3 cube",
+      "cube algorithm",
+      "move notation",
+      "Singmaster notation",
+      "3D cube animation",
+      "speedcubing",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي خوارزميات مكعب روبيك",
+        description:
+          "ألصق خوارزمية مكعب روبيك 3×3 وشاهد كل لفّة على نموذج ثلاثي الأبعاد قابل للتدوير. شغّل الحركات أو أوقفها مؤقتًا أو تتبّعها واحدةً تلو الأخرى. أدخل حركات الإعداد للبدء من ترتيب معيّن.",
+      },
+      de: {
+        name: "Zauberwürfel-Algorithmen animieren",
+        description:
+          "Füge einen Algorithmus für den 3×3-Zauberwürfel ein und verfolge die Züge am drehbaren 3D-Würfel. Spiele die Folge ab, pausiere oder gehe Zug für Zug vor. Mit zusätzlichen Zügen legst du die Startstellung fest.",
+      },
+      en: {
+        name: "Rubik’s Cube Algorithm Animator",
+        description:
+          "Paste a 3×3 Rubik’s Cube algorithm and watch each turn on a draggable 3D cube. Play, pause, step through the moves, or enter setup moves to start from a specific position.",
+      },
+      es: {
+        name: "Animador de algoritmos del cubo de Rubik",
+        description:
+          "Pega un algoritmo del cubo de Rubik 3×3 y observa cada giro en una vista 3D interactiva. Reproduce la secuencia, páusala, avanza paso a paso o define una posición de partida.",
+      },
+      fr: {
+        name: "Animation d’algorithmes de Rubik’s Cube",
+        description:
+          "Collez un algorithme de Rubik’s Cube 3×3 et observez les rotations sur un cube 3D orientable. Lancez la lecture, mettez-la en pause, avancez pas à pas ou définissez une position de départ.",
+      },
+      he: {
+        name: "הדמיית אלגוריתמים לקובייה הונגרית",
+        description:
+          "הדביקו אלגוריתם לקובייה הונגרית 3×3 וצפו בכל סיבוב על מודל תלת־ממדי שאפשר לסובב. הפעילו, השהו או עברו מהלך אחר מהלך. הזינו מהלכי הכנה כדי להתחיל ממצב מסוים.",
+      },
+      hi: {
+        name: "रूबिक क्यूब एल्गोरिदम ऐनिमेटर",
+        description:
+          "3×3 रूबिक क्यूब का एल्गोरिदम पेस्ट करें और 3D क्यूब पर हर घुमाव देखें। क्यूब को खींचकर दूसरे कोण से देखें, ऐनिमेशन चलाएँ या रोकें, एक-एक चाल देखें या शुरुआती स्थिति तय करें।",
+      },
+      id: {
+        name: "Animasi Rumus Kubus Rubik",
+        description:
+          "Tempel rumus Rubik 3×3 dan lihat setiap putaran pada kubus 3D yang bisa diseret. Putar, jeda, telusuri gerakan satu per satu, atau masukkan gerakan persiapan untuk memulai dari posisi tertentu.",
+      },
+      it: {
+        name: "Animatore di algoritmi per il cubo di Rubik",
+        description:
+          "Incolla un algoritmo per il cubo di Rubik 3×3 e osserva ogni rotazione su un cubo 3D orientabile. Avvia la riproduzione, mettila in pausa, procedi mossa per mossa o imposta una posizione di partenza.",
+      },
+      ja: {
+        name: "ルービックキューブ手順アニメーション",
+        description:
+          "3×3 ルービックキューブの手順を貼り付け、ドラッグで視点を変えられる 3D キューブで確認できます。再生、一時停止、1 手ずつの確認に対応し、任意の初期状態から始められます。",
+      },
+      ko: {
+        name: "루빅스 큐브 공식 애니메이션",
+        description:
+          "3×3 루빅스 큐브 공식을 붙여넣고 드래그할 수 있는 3D 큐브에서 회전을 확인하세요. 재생, 일시 정지, 단계 이동을 지원하며 원하는 시작 상태도 설정할 수 있습니다.",
+      },
+      ms: {
+        name: "Animasi Algoritma Kiub Rubik",
+        description:
+          "Tampal algoritma Kiub Rubik 3×3 dan lihat setiap putaran pada kiub 3D yang boleh diseret. Mainkan, jeda, ikuti gerakan satu demi satu, atau tetapkan gerakan persediaan untuk bermula dari kedudukan tertentu.",
+      },
+      nl: {
+        name: "Algoritmes voor de Rubiks kubus afspelen",
+        description:
+          "Plak een algoritme voor de 3×3 Rubiks kubus en bekijk elke draai op een draaibare 3D-kubus. Speel de reeks af, pauzeer, doorloop de zetten of geef voorbereidende zetten op voor een eigen beginstand.",
+      },
+      no: {
+        name: "Animer algoritmer for Rubiks kube",
+        description:
+          "Lim inn en algoritme for Rubiks kube 3×3 og følg hvert trekk på en dreibar 3D-kube. Spill av, sett på pause eller gå gjennom trekkene ett om gangen. Angi egne trekk for å velge startstilling.",
+      },
+      pl: {
+        name: "Animacja algorytmów kostki Rubika",
+        description:
+          "Wklej algorytm dla kostki Rubika 3×3 i zobacz każdy ruch na obracanym modelu 3D. Odtwarzaj, wstrzymuj i przewijaj ruch po ruchu. Podaj ruchy początkowe, aby zacząć od wybranego układu.",
+      },
+      pt: {
+        name: "Animador de algoritmos do cubo mágico",
+        description:
+          "Cole um algoritmo do cubo de Rubik 3×3 e acompanhe cada giro em uma prévia 3D interativa. Reproduza a sequência, pause, avance passo a passo ou defina uma posição inicial.",
+      },
+      ru: {
+        name: "Анимация алгоритмов кубика Рубика",
+        description:
+          "Вставьте алгоритм для кубика Рубика 3×3 и проследите каждый поворот на 3D-модели. Меняйте ракурс, ставьте анимацию на паузу и разбирайте её по ходам. Задайте начальные ходы, чтобы начать с нужной позиции.",
+      },
+      sv: {
+        name: "Animera algoritmer för Rubiks kub",
+        description:
+          "Klistra in en algoritm för Rubiks kub 3×3 och följ varje drag på en vridbar 3D-kub. Spela upp, pausa eller stega genom dragen. Ange egna drag för att välja startläge.",
+      },
+      th: {
+        name: "แอนิเมชันสูตรรูบิค",
+        description:
+          "วางสูตรรูบิค 3×3 เพื่อดูการหมุนทีละท่าบนลูกบาศก์ 3 มิติที่ลากเปลี่ยนมุมมองได้ เล่น หยุดชั่วคราว ไล่ดูทีละท่า หรือใส่ท่าหมุนตั้งต้นเพื่อเริ่มจากการจัดสีแบบที่ต้องการ",
+      },
+      tr: {
+        name: "Rubik Küpü Algoritma Animasyonu",
+        description:
+          "Bir 3×3 Rubik küpü algoritması yapıştırın ve her dönüşü çevrilebilir 3D küpte izleyin. Hamleleri oynatın, duraklatın veya tek tek inceleyin. Belirli bir konumdan başlamak için başlangıç hamlelerini girin.",
+      },
+      vi: {
+        name: "Trình mô phỏng công thức Rubik 3×3",
+        description:
+          "Dán công thức Rubik 3×3 và xem từng phép xoay trên khối 3D có thể kéo để đổi góc nhìn. Phát, tạm dừng, xem từng bước hoặc thiết lập trạng thái bắt đầu.",
+      },
+      "zh-CN": {
+        name: "三阶魔方公式动画演示",
+        description:
+          "粘贴三阶魔方公式，在可拖动的 3D 魔方上逐步查看转动。支持播放、暂停、单步演示，也可输入起始设置步骤，从指定状态开始。",
+      },
+      "zh-TW": {
+        name: "魔術方塊公式動畫",
+        description:
+          "貼上 3×3 魔術方塊公式，在可拖曳的 3D 方塊上逐步查看轉動。可以播放、暫停、逐步操作，也可輸入設定步驟，從指定狀態開始。",
+      },
+    },
+    relatedGroups: ["board-game-editors"],
+  },
   "s3-file-manager": {
     slug: "s3-file-manager",
     category: "developer",
@@ -172018,6 +173736,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["timers"],
     relatedTools: ["timer", "duration-calculator"],
   },
+  "storyboard-editor": {
+    slug: "storyboard-editor",
+    category: "video",
+    icon: "film",
+    tags: [
+      "storyboard",
+      "storyboard template",
+      "film production",
+      "video planning",
+      "preproduction",
+      "shot planning",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر لوحات القصة المصوّرة",
+        description:
+          "أنشئ لوحة قصة مصوّرة لفيلم أو فيديو. رتّب الرسومات والصور المرجعية، وأضف ملاحظات عن الأحداث والتصوير، ثم اطبع اللوحة أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Storyboard-Editor",
+        description:
+          "Erstelle ein Storyboard für Film oder Video. Ordne Skizzen und Referenzfotos an, notiere Handlung und Kameraführung und drucke das Storyboard oder speichere es als PDF.",
+      },
+      en: {
+        name: "Storyboard Editor",
+        description:
+          "Create a storyboard for film or video. Arrange sketches and reference photos, add action and camera notes, then print or save the board as a PDF.",
+      },
+      es: {
+        name: "Editor de guiones gráficos",
+        description:
+          "Crea un guion gráfico o storyboard para cine y video. Ordena bocetos y fotos de referencia, añade notas de acción y cámara, e imprime o guarda el resultado en PDF.",
+      },
+      fr: {
+        name: "Éditeur de storyboard",
+        description:
+          "Créez un storyboard pour un film ou une vidéo. Organisez croquis et photos de référence, notez l’action et les mouvements de caméra, puis imprimez ou enregistrez en PDF.",
+      },
+      he: {
+        name: "עורך סטוריבורד",
+        description:
+          "צרו סטוריבורד לסרט או לווידאו. סדרו סקיצות ותמונות ייחוס, הוסיפו הערות על ההתרחשות והצילום, והדפיסו את הסטוריבורד או שמרו אותו כ־PDF.",
+      },
+      hi: {
+        name: "स्टोरीबोर्ड एडिटर",
+        description:
+          "फ़िल्म या वीडियो के लिए स्टोरीबोर्ड बनाएँ। स्केच और संदर्भ फ़ोटो क्रम में रखें, ऐक्शन और कैमरे के नोट जोड़ें, फिर स्टोरीबोर्ड प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Editor Papan Cerita",
+        description:
+          "Buat papan cerita (storyboard) untuk film atau video. Susun sketsa dan foto referensi, tambahkan catatan aksi dan kamera, lalu cetak atau simpan dalam format PDF.",
+      },
+      it: {
+        name: "Editor di storyboard",
+        description:
+          "Crea uno storyboard per un film o un video. Disponi bozzetti e foto di riferimento, annota azione e riprese, poi stampa lo storyboard o salvalo in PDF.",
+      },
+      ja: {
+        name: "絵コンテエディター",
+        description:
+          "映画や動画の絵コンテを作成。スケッチや参考写真を並べ、動きや撮影のメモを添えて、印刷またはPDFに保存できます。",
+      },
+      ko: {
+        name: "스토리보드 편집기",
+        description:
+          "영화나 영상 촬영용 스토리보드를 만드세요. 스케치와 참고 사진을 배치하고 동작과 카메라 메모를 적은 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Papan Cerita",
+        description:
+          "Cipta papan cerita (storyboard) untuk filem atau video. Susun lakaran dan foto rujukan, tambah nota aksi dan kamera, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Storyboardeditor",
+        description:
+          "Maak een storyboard voor film of video. Orden schetsen en referentiefoto’s, voeg notities over actie en camera toe en druk het storyboard af of sla het op als PDF.",
+      },
+      no: {
+        name: "Rediger storyboard",
+        description:
+          "Lag et storyboard for film eller video. Ordne skisser og referansebilder, legg til notater om handling og kamera, og skriv ut eller lagre storyboardet som PDF.",
+      },
+      pl: {
+        name: "Edytor storyboardów",
+        description:
+          "Stwórz storyboard do filmu lub wideo. Ułóż szkice i zdjęcia referencyjne, dodaj notatki o akcji i pracy kamery, a potem wydrukuj storyboard lub zapisz go jako PDF.",
+      },
+      pt: {
+        name: "Editor de storyboard",
+        description:
+          "Crie um storyboard para filme ou vídeo. Organize esboços e fotos de referência, anote ações e instruções de câmera e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Редактор раскадровки",
+        description:
+          "Создайте раскадровку для фильма или видео. Расставьте эскизы и референсы, добавьте заметки о действии и камере, затем распечатайте или сохраните в PDF.",
+      },
+      sv: {
+        name: "Redigerare för storyboard",
+        description:
+          "Skapa ett storyboard för film eller video. Ordna skisser och referensfoton, lägg till anteckningar om handling och kamera och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขสตอรี่บอร์ด",
+        description:
+          "สร้างสตอรี่บอร์ดสำหรับภาพยนตร์หรือวิดีโอ เรียงภาพร่างและภาพอ้างอิง จดสิ่งที่เกิดขึ้นในภาพและวิธีถ่าย แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Görsel Senaryo Taslağı Düzenleyicisi",
+        description:
+          "Film veya video için görsel senaryo taslağı hazırlayın. Eskizleri ve referans fotoğraflarını sıralayın, aksiyon ve kamera notları ekleyin, ardından taslağı yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bảng phân cảnh",
+        description:
+          "Tạo bảng phân cảnh cho phim hoặc video. Sắp xếp bản phác thảo và ảnh tham chiếu, ghi chú hành động và cách quay, rồi in hoặc lưu bảng dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "分镜图编辑器",
+        description:
+          "为电影或视频制作分镜图。排列草图和参考照片，添加动作与拍摄备注，然后打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "分鏡圖編輯器",
+        description:
+          "為電影或影片製作分鏡圖。排列草圖和參考照片，加入動作與拍攝備註，再列印或儲存為 PDF。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+  },
   "subtitle-converter": {
     slug: "subtitle-converter",
     category: "text",
@@ -174468,6 +176317,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["speech-annotation"],
     relatedTools: ["audio-pitch-analyzer", "ipa-keyboard"],
+  },
+  "tile-layout-planner": {
+    slug: "tile-layout-planner",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "layout-grid",
+    tags: ["tile", "floor", "wall", "grout", "layout", "cut list"],
+    locales: {
+      ar: {
+        name: "مخطط توزيع البلاط",
+        description:
+          "خطّط لتوزيع بلاط الأرضيات أو الجدران بمقياس رسم. أدخل مقاسات السطح والبلاطة وعرض الفاصل بين البلاطات، وقارن بين الصفوف المتحاذية والصفوف المزاحة، واطبع قائمة قصّ بلاط الحواف.",
+      },
+      de: {
+        name: "Fliesen-Verlegeplaner",
+        description:
+          "Plane Boden- und Wandfliesen maßstabsgetreu. Gib Flächenmaß, Fliesengröße und Fugenbreite ein, vergleiche Kreuzverband und versetzte Verlegung und drucke die Zuschnittliste für die Randstücke.",
+      },
+      en: {
+        name: "Tile Layout Planner",
+        description:
+          "Plan floor or wall tile layouts to scale. Enter the surface, tile and grout dimensions, compare straight and staggered layouts, and print a list of edge cuts.",
+      },
+      es: {
+        name: "Planificador de colocación de baldosas",
+        description:
+          "Diseña a escala la colocación de baldosas en suelos o paredes. Introduce las medidas de la superficie, las baldosas y las juntas, compara juntas alineadas y colocación a matajuntas, e imprime la lista de cortes de los bordes.",
+      },
+      fr: {
+        name: "Plan de pose du carrelage",
+        description:
+          "Tracez à l’échelle un plan de pose pour un sol ou un mur. Saisissez les dimensions de la surface, des carreaux et des joints, comparez les poses droite et décalée, puis imprimez la liste des découpes en bordure.",
+      },
+      he: {
+        name: "מתכנן פריסת אריחים",
+        description:
+          "תכננו פריסת אריחי רצפה או קיר בקנה מידה. הזינו את מידות המשטח והאריחים ואת רוחב הפוגות, השוו בין פריסה ישרה לפריסה מדורגת והדפיסו רשימת חיתוכים לקצוות.",
+      },
+      hi: {
+        name: "टाइल बिछाने का प्लानर",
+        description:
+          "फर्श या दीवार पर टाइल लगाने का सही अनुपात वाला नक्शा बनाएँ। सतह और टाइल के माप और ग्राउट जोड़ की चौड़ाई डालें, सीधी और खिसकी हुई कतारों की तुलना करें, और किनारों पर लगने वाले कटे टुकड़ों की सूची प्रिंट करें।",
+      },
+      id: {
+        name: "Perencana Tata Letak Ubin",
+        description:
+          "Rancang pola pemasangan ubin lantai atau dinding sesuai skala. Masukkan ukuran bidang, ubin, dan lebar nat, lalu bandingkan pola lurus dan selang-seling serta cetak daftar potongan di tepi.",
+      },
+      it: {
+        name: "Pianificatore di posa delle piastrelle",
+        description:
+          "Progetta in scala la posa di piastrelle su pavimenti o pareti. Inserisci le misure di superficie, piastrelle e fughe, confronta la posa dritta e quella sfalsata e stampa la lista dei tagli ai bordi.",
+      },
+      ja: {
+        name: "タイル割り付けプランナー",
+        description:
+          "床や壁のタイル割り付けを縮尺どおりに作成できます。施工面とタイルの寸法、目地幅を入力し、通し目地とずらし貼りを比較して、端部のカット寸法一覧を印刷します。",
+      },
+      ko: {
+        name: "타일 배치 플래너",
+        description:
+          "바닥과 벽의 타일 배치를 축척에 맞춰 계획하세요. 시공 영역과 타일의 치수, 줄눈 너비를 입력하고 일자와 엇갈림 배치를 비교해 가장자리 타일의 재단 목록을 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Perancang Susun Atur Jubin",
+        description:
+          "Rancang susun atur jubin lantai atau dinding mengikut skala. Masukkan ukuran permukaan, jubin dan lebar celah antara jubin, bandingkan susunan lurus dengan susunan berselang, kemudian cetak senarai potongan tepi.",
+      },
+      nl: {
+        name: "Tegelplanner",
+        description:
+          "Maak een legplan op schaal voor vloer- of wandtegels. Vul de afmetingen van het oppervlak, de tegelmaat en de voegbreedte in. Vergelijk rechte en verspringende patronen en druk een snijlijst voor de randstukken af.",
+      },
+      no: {
+        name: "Flisplanlegger",
+        description:
+          "Planlegg flisleggingen på gulv eller vegg i målestokk. Oppgi mål for flaten og flisene samt fugebredden, sammenlign rette og forskjøvne mønstre og skriv ut en kappeliste for kantbitene.",
+      },
+      pl: {
+        name: "Planer układu płytek",
+        description:
+          "Zaplanuj układ płytek na podłodze lub ścianie w skali. Podaj wymiary powierzchni i płytek oraz szerokość fugi, porównaj układ prosty z przesuniętym i wydrukuj listę docinek przy krawędziach.",
+      },
+      pt: {
+        name: "Planeador de colocação de ladrilhos",
+        description:
+          "Planeie à escala a colocação de ladrilhos em pavimentos ou paredes. Indique as medidas da superfície, dos ladrilhos e das juntas, compare esquemas alinhados ou desfasados e imprima a lista de cortes nos bordos.",
+      },
+      ru: {
+        name: "Планировщик раскладки плитки",
+        description:
+          "Спланируйте раскладку плитки на полу или стене в масштабе. Укажите размеры поверхности, плитки и ширину шва, сравните прямую укладку и укладку со смещением, распечатайте список подрезок по краям.",
+      },
+      sv: {
+        name: "Kakel- och klinkerplanerare",
+        description:
+          "Planera kakel och klinker på golv eller vägg i skala. Ange ytans och plattornas mått samt fogbredden, jämför raka och förskjutna mönster och skriv ut en kaplista för kantbitarna.",
+      },
+      th: {
+        name: "เครื่องมือวางผังปูกระเบื้อง",
+        description:
+          "วางผังปูกระเบื้องพื้นหรือผนังตามมาตราส่วน ระบุขนาดพื้นที่ ขนาดกระเบื้อง และความกว้างร่องยาแนว เปรียบเทียบการปูตรงกับปูสลับ แล้วพิมพ์รายการชิ้นที่ต้องตัดตามขอบ",
+      },
+      tr: {
+        name: "Karo döşeme planlayıcısı",
+        description:
+          "Yer veya duvar karolarını ölçekli olarak planlayın. Yüzey ve karo ölçüleriyle derz genişliğini girin, düz ve kaydırmalı döşemeyi karşılaştırın ve kenar kesimlerinin listesini yazdırın.",
+      },
+      vi: {
+        name: "Công cụ lập sơ đồ ốp lát gạch",
+        description:
+          "Lập sơ đồ ốp lát sàn hoặc tường theo đúng tỷ lệ. Nhập kích thước bề mặt, viên gạch và độ rộng ron gạch, so sánh kiểu xếp thẳng với kiểu so le rồi in danh sách mảnh cắt ở mép.",
+      },
+      "zh-CN": {
+        name: "瓷砖排版工具",
+        description:
+          "按比例规划地砖或墙砖铺贴。输入铺贴区域、瓷砖尺寸和砖缝宽度，对比直缝与错缝铺法，并打印边缘切砖清单。",
+      },
+      "zh-TW": {
+        name: "磁磚排版工具",
+        description:
+          "按比例規劃地磚或壁磚的鋪貼。輸入鋪貼範圍、磁磚尺寸和磚縫寬度，比較齊縫與錯縫貼法，並列印邊緣的切磚清單。",
+      },
+    },
+    relatedTools: ["floor-plan-measurement", "cad-measurement"],
   },
   "time-diff-calculator": {
     slug: "time-diff-calculator",
@@ -180356,6 +182330,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["video-editing"],
     relatedTools: ["video-trimmer", "media-info-viewer"],
+  },
+  "video-cropper": {
+    slug: "video-cropper",
+    category: "video",
+    icon: "crop",
+    tags: [
+      "video",
+      "crop",
+      "rotate",
+      "frame",
+      "aspect ratio",
+      "mp4",
+      "portrait",
+      "landscape",
+    ],
+    locales: {
+      ar: {
+        name: "اقتصاص إطار الفيديو وتدويره",
+        description:
+          "اقتصص الصورة الظاهرة في فيديو MP4 أو MOV أو WebM، ودوّرها بزاوية 90° في كل مرة، ثم نزّل ملف MP4. اختر اقتصاصًا مربعًا أو عموديًا أو أفقيًا أو حرًا في متصفحك.",
+      },
+      de: {
+        name: "Videobild zuschneiden und drehen",
+        description:
+          "Schneide den sichtbaren Bildausschnitt eines MP4-, MOV- oder WebM-Videos zu, drehe das Bild in 90°-Schritten und lade es als MP4 herunter. Wähle direkt im Browser Hochformat, Querformat, Quadrat oder einen freien Ausschnitt.",
+      },
+      en: {
+        name: "Video Crop and Rotate",
+        description:
+          "Crop the visible frame of an MP4, MOV, or WebM video, rotate it in 90° steps, and download an MP4. Choose a square, portrait, landscape, or free crop in your browser.",
+      },
+      es: {
+        name: "Recortar encuadre y girar video",
+        description:
+          "Recorta el encuadre de un video MP4, MOV o WebM, gíralo en pasos de 90° y descarga el MP4. Elige un encuadre cuadrado, vertical, horizontal o libre desde tu navegador.",
+      },
+      fr: {
+        name: "Recadrer et faire pivoter une vidéo",
+        description:
+          "Recadrez une vidéo MP4, MOV ou WebM, faites-la pivoter par quarts de tour et téléchargez le MP4. Choisissez un cadrage carré, vertical, horizontal ou libre dans votre navigateur.",
+      },
+      he: {
+        name: "חיתוך המסגרת וסיבוב הווידאו",
+        description:
+          "חתכו את התמונה בתוך סרטון MP4, MOV או WebM, סובבו אותה בקפיצות של 90° והורידו MP4. בחרו חיתוך ריבועי, אנכי, אופקי או חופשי בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो क्रॉप और रोटेट करें",
+        description:
+          "MP4, MOV या WebM वीडियो के दिखने वाले हिस्से को क्रॉप करें, उसे 90° के चरणों में घुमाएँ और MP4 डाउनलोड करें। ब्राउज़र में वर्गाकार, पोर्ट्रेट, लैंडस्केप या मनचाहा क्रॉप चुनें।",
+      },
+      id: {
+        name: "Potong Bingkai dan Putar Video",
+        description:
+          "Potong area gambar video MP4, MOV, atau WebM, putar dalam kelipatan 90°, lalu unduh MP4. Pilih potongan persegi, vertikal, horizontal, atau bebas di browser.",
+      },
+      it: {
+        name: "Ritaglia e ruota video",
+        description:
+          "Ritaglia l’inquadratura di un video MP4, MOV o WebM, ruotalo di 90° alla volta e scarica un MP4. Nel browser puoi scegliere un ritaglio quadrato, verticale, orizzontale o libero.",
+      },
+      ja: {
+        name: "動画の画面切り抜き・回転",
+        description:
+          "MP4、MOV、WebM動画の画面を切り抜き、90°ずつ回転してMP4でダウンロードできます。正方形、縦長、横長、自由な範囲をブラウザーで選べます。",
+      },
+      ko: {
+        name: "동영상 화면 자르기 및 회전",
+        description:
+          "브라우저에서 MP4, MOV, WebM 동영상의 화면을 자르고 90°씩 회전한 뒤 MP4로 다운로드하세요. 정사각형, 세로, 가로 또는 자유 비율로 자를 수 있습니다.",
+      },
+      ms: {
+        name: "Pangkas Bingkai dan Putar Video",
+        description:
+          "Pangkas bahagian gambar video MP4, MOV atau WebM, putar dalam langkah 90°, kemudian muat turun MP4. Pilih pangkasan segi empat sama, menegak, mendatar atau bebas dalam pelayar.",
+      },
+      nl: {
+        name: "Videobeeld bijsnijden en draaien",
+        description:
+          "Snijd het beeld van een MP4-, MOV- of WebM-video bij, draai het in stappen van 90° en download een MP4. Kies een vierkante, staande, liggende of vrije uitsnede in je browser.",
+      },
+      no: {
+        name: "Beskjær og roter video",
+        description:
+          "Beskjær bildet i en MP4-, MOV- eller WebM-video, roter det i trinn på 90°, og last ned en MP4-fil. Velg kvadratisk, stående, liggende eller fri beskjæring i nettleseren.",
+      },
+      pl: {
+        name: "Kadrowanie i obracanie wideo",
+        description:
+          "Kadruj i obracaj obraz w plikach MP4, MOV lub WebM w przeglądarce. Wybierz obrót co 90° oraz kadr kwadratowy, pionowy, poziomy lub o dowolnych proporcjach i pobierz MP4.",
+      },
+      pt: {
+        name: "Recortar o enquadramento e girar vídeo",
+        description:
+          "Recorte o enquadramento de um vídeo MP4, MOV ou WebM, gire a imagem em passos de 90° e baixe um MP4. Escolha um recorte quadrado, vertical, horizontal ou livre no navegador.",
+      },
+      ru: {
+        name: "Кадрирование и поворот видео",
+        description:
+          "Кадрируйте видео MP4, MOV или WebM, поворачивайте его на 90° и скачивайте MP4. Выберите квадратный, вертикальный, горизонтальный кадр или свои пропорции прямо в браузере.",
+      },
+      sv: {
+        name: "Beskär och rotera video",
+        description:
+          "Beskär bilden i en MP4-, MOV- eller WebM-video, rotera den i steg om 90° och ladda ned en MP4-fil. Välj kvadratisk, stående, liggande eller fri beskärning i webbläsaren.",
+      },
+      th: {
+        name: "ครอบตัดและหมุนวิดีโอ",
+        description:
+          "ครอบตัดภาพในวิดีโอ MP4, MOV หรือ WebM หมุนครั้งละ 90° แล้วดาวน์โหลด MP4 เลือกพื้นที่ครอบตัดแบบสี่เหลี่ยมจัตุรัส แนวตั้ง แนวนอน หรืออิสระในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Video Kadrajını Kırpma ve Döndürme",
+        description:
+          "MP4, MOV veya WebM videonuzun görünen alanını kırpın, 90° adımlarla döndürün ve MP4 olarak indirin. Tarayıcınızda kare, dikey, yatay veya serbest kırpma seçin.",
+      },
+      vi: {
+        name: "Cắt khung hình và xoay video",
+        description:
+          "Cắt khung hình của video MP4, MOV hoặc WebM, xoay từng góc 90° rồi tải tệp MP4. Chọn khung vuông, dọc, ngang hoặc tự do ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频画面裁剪与旋转",
+        description:
+          "在浏览器中裁剪 MP4、MOV 或 WebM 的画面，按 90° 旋转并下载 MP4。可选正方形、竖屏、横屏或自由裁剪。",
+      },
+      "zh-TW": {
+        name: "影片畫面裁剪與旋轉",
+        description:
+          "在瀏覽器中裁剪 MP4、MOV 或 WebM 的畫面，每次旋轉 90°，再下載 MP4。可選擇正方形、直式、橫式或自由裁剪。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["video-trimmer", "image-cropper", "video-merger"],
   },
   "video-frame-extractor": {
     slug: "video-frame-extractor",

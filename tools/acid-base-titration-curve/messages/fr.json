@@ -1,0 +1,33 @@
+{
+  "mode": "Réactifs du titrage",
+  "presets": {
+    "strongAcid": "Acide fort par une base forte",
+    "weakAcid": "Acide faible par une base forte",
+    "weakBase": "Base faible par un acide fort"
+  },
+  "sampleVolume": "Volume de la solution titrée",
+  "sampleConcentration": "Concentration de la solution titrée",
+  "titrantConcentration": "Concentration du titrant",
+  "acidPKa": "pKₐ de l’acide",
+  "basePKb": "pKᵦ de la base",
+  "invalid": "Saisissez une valeur comprise entre {min} et {max}.",
+  "addedVolume": "Volume de titrant ajouté",
+  "currentPh": "pH à ce volume",
+  "equivalence": "Point d’équivalence",
+  "halfEquivalence": "Demi-équivalence",
+  "start": "Début du titrage",
+  "chart": "Courbe de titrage du pH en fonction du volume de titrant ajouté",
+  "download": "Télécharger le CSV",
+  "reset": "Réinitialiser les paramètres",
+  "article": {
+    "plotTitle": "Tracer une courbe de titrage acido-basique",
+    "plotBody": "Choisissez les réactifs du titrage. La première espèce est l’espèce titrée et la seconde est le titrant. Modifiez le volume de la solution titrée, l’une des concentrations molaires ou le pKₐ ou pKᵦ de l’espèce faible pour voir l’effet sur la courbe. Déplacez le curseur ou sélectionnez un point sur la courbe pour lire le pH au volume correspondant. Le bouton Télécharger le CSV enregistre les deux colonnes de valeurs numériques pour les ouvrir dans un tableur.",
+    "equivalenceTitle": "Repérer l’équivalence et la zone tampon",
+    "equivalenceBody": "Pour cette réaction de stœchiométrie 1:1, la quantité de titrant ajoutée à l’équivalence est égale à la quantité initiale d’espèce titrée. Dans un titrage entre un acide fort et une base forte, le pH à l’équivalence vaut 7 à 25 °C. La base conjuguée d’un acide faible augmente ce pH et l’acide conjugué d’une base faible l’abaisse. Dans une zone tampon typique, le pH à la demi-équivalence est proche du pKₐ pour un acide faible et de 14 moins le pKᵦ pour une base faible. Le virage d’un indicateur coloré correspond au changement de couleur observé et peut se produire à un volume différent.",
+    "exampleTitle": "Essayer l’acide acétique avec l’hydroxyde de sodium",
+    "exampleBody": "Choisissez Acide faible par une base forte et conservez les valeurs par défaut, soit 25 mL de solution titrée et 0,100 mol/L pour les deux solutions. On obtient un pH voisin de 4,75 à 12,5 mL. L’équivalence est atteinte à 25 mL, à un pH voisin de 8,72. Choisissez ensuite Acide fort par une base forte pour retrouver le même volume à l’équivalence, à pH 7.",
+    "modelTitle": "Hypothèses du calcul",
+    "modelBody": "Le simulateur résout les équations du bilan de charge et de l’équilibre acido-basique en solution aqueuse idéale à 25 °C. Il tient compte de la dilution et de l’auto-ionisation de l’eau. Selon le couple choisi, chaque espèce titrée peut céder ou capter un seul proton. Le calcul utilise les concentrations comme approximation des activités, ce qui peut donner des résultats différents en solution concentrée ou en conditions expérimentales.",
+    "sources": "Références"
+  }
+}

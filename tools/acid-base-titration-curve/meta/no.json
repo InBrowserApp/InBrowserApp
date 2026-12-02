@@ -1,0 +1,4 @@
+{
+  "name": "Simulator for syre-base-titrering",
+  "description": "Tegn titrerkurver for sterke og svake syrer eller baser. Endre volum og konsentrasjoner, finn ekvivalenspunktet og last ned kurven som CSV."
+}
