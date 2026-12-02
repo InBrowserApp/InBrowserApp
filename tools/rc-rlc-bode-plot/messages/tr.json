@@ -1,0 +1,32 @@
+{
+  "circuit": "Filtre devresi",
+  "filter": "Filtre",
+  "filters": {
+    "rcLow": "RC alçak geçiren",
+    "rcHigh": "RC yüksek geçiren",
+    "rlcLow": "RLC alçak geçiren",
+    "rlcBand": "RLC bant geçiren",
+    "rlcHigh": "RLC yüksek geçiren"
+  },
+  "resistance": "Direnç",
+  "capacitance": "Kapasitans",
+  "inductance": "Endüktans",
+  "unit": "{quantity} birimi",
+  "outputAcross": "Çıkış gerilimi {symbol} uçlarında",
+  "reset": "Sıfırla",
+  "invalidComponent": "Tüm devre bileşenleri için pozitif değerler girin.",
+  "calculationRange": "Bileşen değerleri hesaplama aralığının dışında.",
+  "cutoff": "Kesim frekansı",
+  "resonance": "Rezonans frekansı",
+  "qualityFactor": "Kalite faktörü Q",
+  "bandwidth": "−3 dB bant genişliği",
+  "response": "Frekans tepkisi",
+  "magnitude": "Kazanç (dB)",
+  "phase": "Faz (°)",
+  "frequency": "Frekans",
+  "atFrequency": "Seçilen frekanstaki değerler",
+  "marker": "Frekans işaretçisi",
+  "goToCorner": "Kesim frekansına git",
+  "goToResonance": "Rezonans frekansına git",
+  "invalidFrequency": "Kazanç ve fazı görmek için pozitif bir frekans girin."
+}

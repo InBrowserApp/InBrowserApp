@@ -1,0 +1,32 @@
+{
+  "circuit": "Filterkrets",
+  "filter": "Filter",
+  "filters": {
+    "rcLow": "RC-lågpass",
+    "rcHigh": "RC-högpass",
+    "rlcLow": "RLC-lågpass",
+    "rlcBand": "RLC-bandpass",
+    "rlcHigh": "RLC-högpass"
+  },
+  "resistance": "Resistans",
+  "capacitance": "Kapacitans",
+  "inductance": "Induktans",
+  "unit": "Enhet för {quantity}",
+  "outputAcross": "Utspänning över {symbol}",
+  "reset": "Återställ",
+  "invalidComponent": "Ange positiva värden för alla komponenter.",
+  "calculationRange": "Komponentvärdena ligger utanför beräkningsområdet.",
+  "cutoff": "Gränsfrekvens",
+  "resonance": "Resonansfrekvens",
+  "qualityFactor": "Kvalitetsfaktor Q",
+  "bandwidth": "Bandbredd vid −3 dB",
+  "response": "Frekvenssvar",
+  "magnitude": "Förstärkning (dB)",
+  "phase": "Fas (°)",
+  "frequency": "Frekvens",
+  "atFrequency": "Läs av vid en frekvens",
+  "marker": "Frekvensmarkör",
+  "goToCorner": "Använd gränsfrekvensen",
+  "goToResonance": "Använd resonansfrekvensen",
+  "invalidFrequency": "Ange en positiv frekvens för att se förstärkning och fas."
+}

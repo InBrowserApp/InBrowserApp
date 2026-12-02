@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Plot Bode RC / RLC",
+  "description": "Plot gandaan dan fasa penapis RC serta RLC siri. Masukkan nilai rintangan, kapasitans dan kearuhan untuk mencari frekuensi potongan, resonans dan gandaan pada frekuensi pilihan."
+}

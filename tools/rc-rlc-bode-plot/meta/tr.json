@@ -1,0 +1,4 @@
+{
+  "name": "RC / RLC Bode Diyagramı Hesaplayıcısı",
+  "description": "RC ve seri RLC filtrelerin kazanç ve faz grafiklerini çizin. Direnç, kapasitans ve endüktans değerlerini girerek kesim ve rezonans frekanslarını, ayrıca istediğiniz frekanstaki kazancı bulun."
+}

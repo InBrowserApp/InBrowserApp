@@ -656,6 +656,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "random-upc-generator": () => import("@tool/random-upc-generator/page"),
   "random-vin-generator": () => import("@tool/random-vin-generator/page"),
   "rar-to-zip-converter": () => import("@tool/rar-to-zip-converter/page"),
+  "rc-rlc-bode-plot": () => import("@tool/rc-rlc-bode-plot/page"),
   "refresh-rate-test": () => import("@tool/refresh-rate-test/page"),
   "regex-tester-replacer": () => import("@tool/regex-tester-replacer/page"),
   "remove-pdf-owner-password": () =>

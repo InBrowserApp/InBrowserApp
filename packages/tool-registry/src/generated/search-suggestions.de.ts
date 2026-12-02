@@ -2638,6 +2638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "Bode-Diagramm-Rechner für RC- und RLC-Filter",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "Bildwiederholrate testen",
     slug: "refresh-rate-test",

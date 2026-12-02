@@ -1,0 +1,4 @@
+{
+  "name": "Bode-diagram for RC- og RLC-filtre",
+  "description": "Tegn forsterkning og fase for RC-filtre og seriekoblede RLC-filtre. Oppgi resistans, kapasitans og induktans for å finne grensefrekvens, resonans og forsterkning ved en valgfri frekvens."
+}

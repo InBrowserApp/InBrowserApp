@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de diagramas de Bode RC e RLC",
+  "description": "Trace o ganho e a fase de filtros RC e RLC em série. Insira os valores dos componentes para calcular o corte, a ressonância e o ganho na frequência escolhida."
+}

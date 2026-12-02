@@ -1,0 +1,32 @@
+{
+  "circuit": "Filterschaltung",
+  "filter": "Filter",
+  "filters": {
+    "rcLow": "RC-Tiefpass",
+    "rcHigh": "RC-Hochpass",
+    "rlcLow": "RLC-Tiefpass",
+    "rlcBand": "RLC-Bandpass",
+    "rlcHigh": "RLC-Hochpass"
+  },
+  "resistance": "Widerstand",
+  "capacitance": "Kapazität",
+  "inductance": "Induktivität",
+  "unit": "Einheit für {quantity}",
+  "outputAcross": "Ausgangsspannung an {symbol}",
+  "reset": "Zurücksetzen",
+  "invalidComponent": "Geben Sie für alle Bauteile positive Werte ein.",
+  "calculationRange": "Die Bauteilwerte liegen außerhalb des Berechnungsbereichs.",
+  "cutoff": "Grenzfrequenz",
+  "resonance": "Resonanzfrequenz",
+  "qualityFactor": "Gütefaktor Q",
+  "bandwidth": "−3-dB-Bandbreite",
+  "response": "Frequenzgang",
+  "magnitude": "Verstärkung (dB)",
+  "phase": "Phase (°)",
+  "frequency": "Frequenz",
+  "atFrequency": "Werte bei einer Frequenz ablesen",
+  "marker": "Frequenzmarkierung",
+  "goToCorner": "Grenzfrequenz wählen",
+  "goToResonance": "Resonanzfrequenz wählen",
+  "invalidFrequency": "Geben Sie eine positive Frequenz ein, um Verstärkung und Phase anzuzeigen."
+}

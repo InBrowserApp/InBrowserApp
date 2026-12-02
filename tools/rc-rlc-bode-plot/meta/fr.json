@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de diagrammes de Bode RC et RLC",
+  "description": "Tracez le gain et la phase des filtres RC et RLC série. Saisissez les valeurs des composants pour trouver la fréquence de coupure, la résonance et le gain à la fréquence de votre choix."
+}

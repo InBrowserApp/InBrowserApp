@@ -2638,6 +2638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "RC / RLC बोडे प्लॉट कैलकुलेटर",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "स्क्रीन रिफ़्रेश रेट टेस्ट",
     slug: "refresh-rate-test",

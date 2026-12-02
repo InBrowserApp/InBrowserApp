@@ -1,0 +1,32 @@
+{
+  "circuit": "Rangkaian filter",
+  "filter": "Filter",
+  "filters": {
+    "rcLow": "RC lolos rendah",
+    "rcHigh": "RC lolos tinggi",
+    "rlcLow": "RLC lolos rendah",
+    "rlcBand": "RLC lolos pita",
+    "rlcHigh": "RLC lolos tinggi"
+  },
+  "resistance": "Resistansi",
+  "capacitance": "Kapasitansi",
+  "inductance": "Induktansi",
+  "unit": "Satuan untuk {quantity}",
+  "outputAcross": "Keluaran pada kedua terminal {symbol}",
+  "reset": "Reset",
+  "invalidComponent": "Masukkan nilai positif untuk semua komponen rangkaian.",
+  "calculationRange": "Nilai komponen berada di luar rentang perhitungan.",
+  "cutoff": "Frekuensi potong",
+  "resonance": "Frekuensi resonansi",
+  "qualityFactor": "Faktor kualitas Q",
+  "bandwidth": "Lebar pita −3 dB",
+  "response": "Respons frekuensi",
+  "magnitude": "Penguatan (dB)",
+  "phase": "Fase (°)",
+  "frequency": "Frekuensi",
+  "atFrequency": "Nilai pada frekuensi terpilih",
+  "marker": "Penanda frekuensi",
+  "goToCorner": "Gunakan frekuensi potong",
+  "goToResonance": "Gunakan frekuensi resonansi",
+  "invalidFrequency": "Masukkan frekuensi positif untuk melihat penguatan dan fase."
+}

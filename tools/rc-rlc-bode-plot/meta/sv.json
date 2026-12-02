@@ -1,0 +1,4 @@
+{
+  "name": "Bodediagram för RC- och RLC-filter",
+  "description": "Rita förstärkning och fas för RC-filter och seriekopplade RLC-filter. Ange resistans, kapacitans och induktans för att se gränsfrekvens, resonans och förstärkning vid valfri frekvens."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ vẽ đồ thị Bode RC / RLC",
+  "description": "Vẽ đồ thị độ lợi và pha của bộ lọc RC và RLC nối tiếp. Nhập điện trở, điện dung và điện cảm để tìm tần số cắt, tần số cộng hưởng và độ lợi tại tần số bạn chọn."
+}

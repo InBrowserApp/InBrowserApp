@@ -2638,6 +2638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "Calculadora de diagramas de Bode RC e RLC",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "Teste da taxa de atualização do ecrã",
     slug: "refresh-rate-test",

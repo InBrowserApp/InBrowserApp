@@ -2638,6 +2638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "حاسبة مخطط بود لمرشّحات RC وRLC",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "اختبار معدل تحديث الشاشة",
     slug: "refresh-rate-test",

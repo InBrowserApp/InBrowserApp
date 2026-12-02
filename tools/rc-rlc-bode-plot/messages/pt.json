@@ -1,0 +1,32 @@
+{
+  "circuit": "Circuito do filtro",
+  "filter": "Filtro",
+  "filters": {
+    "rcLow": "RC passa-baixas",
+    "rcHigh": "RC passa-altas",
+    "rlcLow": "RLC passa-baixas",
+    "rlcBand": "RLC passa-faixa",
+    "rlcHigh": "RLC passa-altas"
+  },
+  "resistance": "Resistência",
+  "capacitance": "Capacitância",
+  "inductance": "Indutância",
+  "unit": "Unidade de {quantity}",
+  "outputAcross": "Saída entre os terminais de {symbol}",
+  "reset": "Redefinir",
+  "invalidComponent": "Informe valores positivos para todos os componentes do circuito.",
+  "calculationRange": "Os valores dos componentes estão fora da faixa de cálculo.",
+  "cutoff": "Frequência de corte",
+  "resonance": "Frequência de ressonância",
+  "qualityFactor": "Fator de qualidade Q",
+  "bandwidth": "Largura de banda a −3 dB",
+  "response": "Resposta em frequência",
+  "magnitude": "Ganho (dB)",
+  "phase": "Fase (°)",
+  "frequency": "Frequência",
+  "atFrequency": "Leitura em uma frequência",
+  "marker": "Marcador de frequência",
+  "goToCorner": "Ir para o corte",
+  "goToResonance": "Ir para a ressonância",
+  "invalidFrequency": "Informe uma frequência positiva para ver o ganho e a fase."
+}

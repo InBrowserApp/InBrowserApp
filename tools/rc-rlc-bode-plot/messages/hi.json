@@ -1,0 +1,32 @@
+{
+  "circuit": "फ़िल्टर सर्किट",
+  "filter": "फ़िल्टर",
+  "filters": {
+    "rcLow": "RC लो-पास",
+    "rcHigh": "RC हाई-पास",
+    "rlcLow": "RLC लो-पास",
+    "rlcBand": "RLC बैंड-पास",
+    "rlcHigh": "RLC हाई-पास"
+  },
+  "resistance": "प्रतिरोध",
+  "capacitance": "धारिता",
+  "inductance": "प्रेरकत्व",
+  "unit": "{quantity} की इकाई",
+  "outputAcross": "{symbol} के सिरों पर आउटपुट",
+  "reset": "रीसेट करें",
+  "invalidComponent": "सर्किट के सभी घटकों के लिए धनात्मक मान भरें।",
+  "calculationRange": "घटकों के मान गणना की सीमा से बाहर हैं।",
+  "cutoff": "कटऑफ़ आवृत्ति",
+  "resonance": "अनुनाद आवृत्ति",
+  "qualityFactor": "क्वालिटी फ़ैक्टर Q",
+  "bandwidth": "−3 dB बैंडविड्थ",
+  "response": "आवृत्ति प्रतिक्रिया",
+  "magnitude": "गेन (dB)",
+  "phase": "फ़ेज़ (°)",
+  "frequency": "आवृत्ति",
+  "atFrequency": "चुनी गई आवृत्ति पर मान",
+  "marker": "आवृत्ति मार्कर",
+  "goToCorner": "कटऑफ़ पर जाएँ",
+  "goToResonance": "अनुनाद पर जाएँ",
+  "invalidFrequency": "गेन और फ़ेज़ देखने के लिए धनात्मक आवृत्ति भरें।"
+}

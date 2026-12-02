@@ -1,0 +1,32 @@
+{
+  "circuit": "دائرة المرشّح",
+  "filter": "المرشّح",
+  "filters": {
+    "rcLow": "تمرير منخفض (RC)",
+    "rcHigh": "تمرير عالٍ (RC)",
+    "rlcLow": "تمرير منخفض (RLC)",
+    "rlcBand": "تمرير نطاق (RLC)",
+    "rlcHigh": "تمرير عالٍ (RLC)"
+  },
+  "resistance": "المقاومة",
+  "capacitance": "السعة",
+  "inductance": "المحاثّة",
+  "unit": "وحدة {quantity}",
+  "outputAcross": "جهد الخرج بين طرفَي {symbol}",
+  "reset": "إعادة ضبط",
+  "invalidComponent": "أدخل قيمًا موجبة لجميع مكوّنات الدائرة.",
+  "calculationRange": "قيم المكوّنات خارج نطاق الحساب.",
+  "cutoff": "تردّد القطع",
+  "resonance": "تردّد الرنين",
+  "qualityFactor": "معامل الجودة Q",
+  "bandwidth": "عرض النطاق عند \u2066−3 dB\u2069",
+  "response": "الاستجابة التردّدية",
+  "magnitude": "الكسب (dB)",
+  "phase": "الطور (°)",
+  "frequency": "التردّد",
+  "atFrequency": "القراءة عند تردّد محدّد",
+  "marker": "مؤشّر التردّد",
+  "goToCorner": "استخدم تردّد القطع",
+  "goToResonance": "استخدم تردّد الرنين",
+  "invalidFrequency": "أدخل تردّدًا موجبًا لعرض الكسب والطور."
+}

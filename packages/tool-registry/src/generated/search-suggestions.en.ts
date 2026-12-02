@@ -2638,6 +2638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "RC / RLC Bode Plot Calculator",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "Refresh Rate Test",
     slug: "refresh-rate-test",

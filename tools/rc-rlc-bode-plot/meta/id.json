@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Diagram Bode RC / RLC",
+  "description": "Plot penguatan dan fase filter RC serta RLC seri. Masukkan nilai resistansi, kapasitansi, dan induktansi untuk menghitung frekuensi potong, resonansi, dan penguatan pada frekuensi pilihan."
+}

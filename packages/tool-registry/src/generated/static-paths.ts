@@ -48486,6 +48486,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rc-rlc-bode-plot",
+    language: "ar",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "de",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "en",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "es",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "fr",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "he",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "hi",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "id",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "it",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "ja",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "ko",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "ms",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "nl",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "no",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "pl",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "pt",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "ru",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "sv",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "th",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "tr",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "vi",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "zh-CN",
+  },
+  {
+    slug: "rc-rlc-bode-plot",
+    language: "zh-TW",
+  },
+  {
     slug: "refresh-rate-test",
     language: "ar",
   },

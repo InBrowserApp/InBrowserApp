@@ -1,0 +1,32 @@
+{
+  "circuit": "Filterkrets",
+  "filter": "Filter",
+  "filters": {
+    "rcLow": "RC-lavpass",
+    "rcHigh": "RC-høypass",
+    "rlcLow": "RLC-lavpass",
+    "rlcBand": "RLC-båndpass",
+    "rlcHigh": "RLC-høypass"
+  },
+  "resistance": "Resistans",
+  "capacitance": "Kapasitans",
+  "inductance": "Induktans",
+  "unit": "Enhet for {quantity}",
+  "outputAcross": "Utgangsspenning over {symbol}",
+  "reset": "Tilbakestill",
+  "invalidComponent": "Oppgi positive verdier for alle komponentene.",
+  "calculationRange": "Komponentverdiene ligger utenfor beregningsområdet.",
+  "cutoff": "Grensefrekvens",
+  "resonance": "Resonansfrekvens",
+  "qualityFactor": "Q-faktor",
+  "bandwidth": "Båndbredde ved −3 dB",
+  "response": "Frekvensrespons",
+  "magnitude": "Forsterkning (dB)",
+  "phase": "Fase (°)",
+  "frequency": "Frekvens",
+  "atFrequency": "Les av ved en frekvens",
+  "marker": "Frekvensmarkør",
+  "goToCorner": "Bruk grensefrekvensen",
+  "goToResonance": "Bruk resonansfrekvensen",
+  "invalidFrequency": "Oppgi en positiv frekvens for å se forsterkning og fase."
+}
