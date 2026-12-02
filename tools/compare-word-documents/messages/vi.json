@@ -1,0 +1,17 @@
+{
+  "original": "Tài liệu gốc",
+  "revised": "Tài liệu đã sửa đổi",
+  "chooseFile": "Chọn tệp DOCX",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây",
+  "compare": "So sánh tài liệu",
+  "working": "Đang so sánh tài liệu…",
+  "result": "Khác biệt về văn bản",
+  "added": "Thêm",
+  "removed": "Xóa",
+  "same": "Phần văn bản chính của hai tài liệu giống nhau.",
+  "invalid": "Không đọc được {file}. Hãy chọn tệp .docx không mã hóa.",
+  "noText": "Không tìm thấy văn bản trong phần nội dung chính của {file}. Hãy chọn tệp DOCX có văn bản đọc được.",
+  "tooDifferent": "Hai tệp có quá nhiều chỗ khác nhau để so sánh cùng lúc. Hãy thử so sánh một đoạn ngắn hơn.",
+  "failed": "Không thể so sánh hai tài liệu. Hãy thử lại."
+}

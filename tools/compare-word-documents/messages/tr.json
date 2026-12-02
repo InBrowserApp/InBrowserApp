@@ -1,0 +1,17 @@
+{
+  "original": "Orijinal belge",
+  "revised": "Düzenlenmiş belge",
+  "chooseFile": "DOCX dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Ya da buraya sürükleyip bırakın",
+  "compare": "Belgeleri karşılaştır",
+  "working": "Belgeler karşılaştırılıyor…",
+  "result": "Metin farkları",
+  "added": "Eklenen",
+  "removed": "Silinen",
+  "same": "İki belgenin gövde metni aynı.",
+  "invalid": "{file} okunamadı. Şifrelenmemiş bir DOCX dosyası seçin.",
+  "noText": "{file} içinde gövde metni bulunamadı. Okunabilir metin içeren bir DOCX dosyası seçin.",
+  "tooDifferent": "Dosyalardaki metinler tek seferde karşılaştırılamayacak kadar farklı. Daha kısa bir bölümü karşılaştırmayı deneyin.",
+  "failed": "Belgeler karşılaştırılamadı. Tekrar deneyin."
+}

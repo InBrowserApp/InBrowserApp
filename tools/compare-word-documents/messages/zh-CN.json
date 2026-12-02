@@ -1,0 +1,17 @@
+{
+  "original": "原始文档",
+  "revised": "修订后的文档",
+  "chooseFile": "选择 DOCX 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到此处",
+  "compare": "比较文档",
+  "working": "正在比较文档…",
+  "result": "文本差异",
+  "added": "已添加",
+  "removed": "已删除",
+  "same": "两个文档的正文相同。",
+  "invalid": "无法读取 {file}。请选择未加密的 .docx 文件。",
+  "noText": "在 {file} 中未找到正文。请选择包含可读取文本的 DOCX 文件。",
+  "tooDifferent": "这两个文件的文本差异太多，无法一次比较。请尝试比较较短的部分。",
+  "failed": "无法比较文档。请重试。"
+}

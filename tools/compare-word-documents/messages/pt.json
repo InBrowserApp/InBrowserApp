@@ -1,0 +1,17 @@
+{
+  "original": "Documento original",
+  "revised": "Documento revisado",
+  "chooseFile": "Escolher um arquivo DOCX",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Ou arraste o arquivo até aqui",
+  "compare": "Comparar documentos",
+  "working": "Comparando documentos…",
+  "result": "Diferenças no texto",
+  "added": "Adicionado",
+  "removed": "Removido",
+  "same": "Os dois documentos têm o mesmo texto no corpo.",
+  "invalid": "Não foi possível ler {file}. Escolha um arquivo .docx sem criptografia.",
+  "noText": "Nenhum texto foi encontrado no corpo de {file}. Escolha um DOCX com texto selecionável.",
+  "tooDifferent": "Os textos são diferentes demais para comparar de uma só vez. Tente comparar um trecho mais curto.",
+  "failed": "Não foi possível comparar os documentos. Tente novamente."
+}

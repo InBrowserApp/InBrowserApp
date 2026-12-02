@@ -1,0 +1,4 @@
+{
+  "name": "Word-Dokumente vergleichen",
+  "description": "Vergleiche zwei Word-Dokumente (.docx) und sieh, welcher Text hinzugefügt oder entfernt wurde, auch in Tabellen. Beide Dateien bleiben im Browser."
+}

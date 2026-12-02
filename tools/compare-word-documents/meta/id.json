@@ -1,0 +1,4 @@
+{
+  "name": "Bandingkan Dokumen Word",
+  "description": "Bandingkan dua dokumen Word (.docx) untuk melihat teks yang ditambahkan dan dihapus, termasuk teks di tabel. Kedua berkas diproses di browser Anda."
+}

@@ -125,6 +125,7 @@
     "@tool/color-converter": "workspace:*",
     "@tool/color-picker": "workspace:*",
     "@tool/comic-image-extractor": "workspace:*",
+    "@tool/compare-word-documents": "workspace:*",
     "@tool/compound-interest-calculator": "workspace:*",
     "@tool/cookie-parser": "workspace:*",
     "@tool/crc-checksum-calculator": "workspace:*",

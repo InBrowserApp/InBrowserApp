@@ -10858,6 +10858,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "compare-word-documents",
+    language: "ar",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "de",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "en",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "es",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "fr",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "he",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "hi",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "id",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "it",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "ja",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "ko",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "ms",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "nl",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "no",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "pl",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "pt",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "ru",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "sv",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "th",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "tr",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "vi",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "zh-CN",
+  },
+  {
+    slug: "compare-word-documents",
+    language: "zh-TW",
+  },
+  {
     slug: "compound-interest-calculator",
     language: "ar",
   },

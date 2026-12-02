@@ -593,6 +593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "document",
+    name: "Comparar documentos de Word",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "Calculadora de interés compuesto",
     slug: "compound-interest-calculator",

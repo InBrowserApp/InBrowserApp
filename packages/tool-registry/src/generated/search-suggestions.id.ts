@@ -593,6 +593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "document",
+    name: "Bandingkan Dokumen Word",
+    slug: "compare-word-documents",
+  },
+  {
     category: "misc",
     name: "Kalkulator bunga majemuk",
     slug: "compound-interest-calculator",

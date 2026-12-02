@@ -1,0 +1,17 @@
+{
+  "original": "Originaldokument",
+  "revised": "Revidert dokument",
+  "chooseFile": "Velg en DOCX-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp filen her",
+  "compare": "Sammenlign dokumenter",
+  "working": "Sammenligner dokumentene …",
+  "result": "Tekstforskjeller",
+  "added": "Lagt til",
+  "removed": "Fjernet",
+  "same": "Dokumentene har samme brødtekst.",
+  "invalid": "Kunne ikke lese {file}. Velg en ukryptert .docx-fil.",
+  "noText": "Fant ingen brødtekst i {file}. Velg en DOCX-fil med lesbar tekst.",
+  "tooDifferent": "Tekstene er for forskjellige til å sammenlignes på én gang. Prøv å sammenligne en kortere del.",
+  "failed": "Kunne ikke sammenligne dokumentene. Prøv på nytt."
+}

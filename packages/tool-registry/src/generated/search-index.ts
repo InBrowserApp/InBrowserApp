@@ -15245,6 +15245,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "compare-word-documents",
+    category: "document",
+    icon: "file-diff",
+    tags: ["docx", "word", "document", "diff", "compare", "revision", "text"],
+    locales: {
+      ar: {
+        name: "مقارنة مستندات Word",
+        description:
+          "قارن مستندَي Word بصيغة DOCX واعرف ما أُضيف وما حُذف من النص، بما في ذلك نص الجداول. يبقى الملفان في متصفحك.",
+      },
+      de: {
+        name: "Word-Dokumente vergleichen",
+        description:
+          "Vergleiche zwei Word-Dokumente (.docx) und sieh, welcher Text hinzugefügt oder entfernt wurde, auch in Tabellen. Beide Dateien bleiben im Browser.",
+      },
+      en: {
+        name: "Compare Word Documents",
+        description:
+          "Compare two Word documents (.docx) and see added and removed text, including text in tables. Both files stay in your browser.",
+      },
+      es: {
+        name: "Comparar documentos de Word",
+        description:
+          "Compara dos documentos de Word (.docx) y revisa el texto añadido y eliminado, también en las tablas. Los dos archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Comparer des documents Word",
+        description:
+          "Comparez deux documents Word (.docx) pour repérer les ajouts et les suppressions de texte, y compris dans les tableaux. Les deux fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "השוואת מסמכי Word",
+        description:
+          "השוו שני מסמכי Word מסוג DOCX וגלו מה נוסף ומה נמחק, גם בטבלאות. שני הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "Word दस्तावेज़ों की तुलना",
+        description:
+          "दो Word (DOCX) दस्तावेज़ों की तुलना करके देखें कि कौन-सा टेक्स्ट जोड़ा या हटाया गया है। इसमें टेबल का टेक्स्ट भी शामिल है। दोनों फ़ाइलें आपके ब्राउज़र में रहती हैं।",
+      },
+      id: {
+        name: "Bandingkan Dokumen Word",
+        description:
+          "Bandingkan dua dokumen Word (.docx) untuk melihat teks yang ditambahkan dan dihapus, termasuk teks di tabel. Kedua berkas diproses di browser Anda.",
+      },
+      it: {
+        name: "Confronta documenti Word",
+        description:
+          "Confronta due documenti Word (.docx) per vedere il testo aggiunto e rimosso, anche nelle tabelle. Entrambi i file restano nel browser.",
+      },
+      ja: {
+        name: "Word文書を比較",
+        description:
+          "2つのWord文書（.docx）を比較し、表内のテキストを含む追加・削除箇所を確認できます。両方のファイルはブラウザー内にとどまります。",
+      },
+      ko: {
+        name: "Word 문서 비교",
+        description:
+          "두 Word 문서(.docx)를 비교하여 표 안의 텍스트를 포함해 추가되거나 삭제된 텍스트를 확인하세요. 두 파일은 모두 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Bandingkan Dokumen Word",
+        description:
+          "Bandingkan dua dokumen Word (.docx) untuk melihat teks yang ditambah dan dipadam, termasuk teks dalam jadual. Kedua-dua fail diproses dalam pelayar anda.",
+      },
+      nl: {
+        name: "Word-documenten vergelijken",
+        description:
+          "Vergelijk twee Word-documenten (.docx) en zie welke tekst is toegevoegd of verwijderd, ook in tabellen. Beide bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Sammenlign Word-dokumenter",
+        description:
+          "Sammenlign to Word-dokumenter (.docx) og se hvilken tekst som er lagt til eller fjernet, også i tabeller. Begge filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Porównaj dokumenty Word",
+        description:
+          "Porównaj dwa dokumenty Word (.docx) i zobacz dodany oraz usunięty tekst, także w tabelach. Oba pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Comparar documentos do Word",
+        description:
+          "Compare dois documentos do Word (.docx) e veja o texto adicionado e removido, inclusive em tabelas. Os dois arquivos ficam no seu navegador.",
+      },
+      ru: {
+        name: "Сравнение документов Word",
+        description:
+          "Сравните два документа Word (.docx) и найдите добавленный и удалённый текст, в том числе в таблицах. Оба файла обрабатываются в браузере.",
+      },
+      sv: {
+        name: "Jämför Word-dokument",
+        description:
+          "Jämför två Word-dokument (.docx) och se vilken text som har lagts till eller tagits bort, även i tabeller. Båda filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "เปรียบเทียบเอกสาร Word",
+        description:
+          "เปรียบเทียบเอกสาร Word (.docx) สองไฟล์เพื่อดูข้อความที่เพิ่มและลบ รวมถึงข้อความในตาราง ประมวลผลทั้งสองไฟล์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Word Belgelerini Karşılaştır",
+        description:
+          "İki Word (DOCX) belgesini karşılaştırın. Tablo metinleri de dâhil olmak üzere eklenen ve silinen metinleri görün. İki dosya da tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "So sánh tài liệu Word",
+        description:
+          "So sánh hai tài liệu Word (.docx) để xem phần văn bản được thêm hoặc xóa, kể cả trong bảng. Cả hai tệp đều được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "比较 Word 文档",
+        description:
+          "比较两个 Word 文档（.docx），查看添加和删除的文本，包括表格中的文本。两个文件均留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "比較 Word 文件",
+        description:
+          "比較兩份 Word 文件（.docx），查看新增和刪除的文字，包括表格中的文字。兩個檔案都留在瀏覽器中。",
+      },
+    },
+  },
+  {
     slug: "compound-interest-calculator",
     category: "misc",
     icon: "chart-no-axes-column-increasing",

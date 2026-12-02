@@ -1,0 +1,17 @@
+{
+  "original": "Dokumen asal",
+  "revised": "Dokumen semakan",
+  "chooseFile": "Pilih fail DOCX",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini",
+  "compare": "Bandingkan dokumen",
+  "working": "Sedang membandingkan dokumen…",
+  "result": "Perbezaan teks",
+  "added": "Ditambah",
+  "removed": "Dipadam",
+  "same": "Teks utama kedua-dua dokumen adalah sama.",
+  "invalid": "{file} tidak dapat dibaca. Pilih fail .docx yang tidak disulitkan.",
+  "noText": "Tiada teks dalam kandungan utama {file}. Pilih DOCX yang mengandungi teks yang boleh dibaca.",
+  "tooDifferent": "Terlalu banyak perbezaan teks untuk membandingkan kedua-dua fail sekali gus. Cuba bandingkan bahagian yang lebih pendek.",
+  "failed": "Dokumen tidak dapat dibandingkan. Cuba lagi."
+}

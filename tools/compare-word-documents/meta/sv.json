@@ -1,0 +1,4 @@
+{
+  "name": "Jämför Word-dokument",
+  "description": "Jämför två Word-dokument (.docx) och se vilken text som har lagts till eller tagits bort, även i tabeller. Båda filerna stannar i webbläsaren."
+}
