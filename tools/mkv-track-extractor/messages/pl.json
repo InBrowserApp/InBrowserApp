@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Wybierz plik MKV",
+  "changeFile": "Zmień plik MKV",
+  "dropHint": "lub przeciągnij tutaj plik MKV",
+  "privacy": "Plik MKV i wyodrębnione ścieżki pozostają na Twoim urządzeniu.",
+  "loading": "Odczytywanie ścieżek MKV…",
+  "sourceError": "Nie udało się odczytać pliku. Spróbuj użyć pliku wideo MKV.",
+  "audio": "Ścieżki dźwiękowe",
+  "subtitle": "Ścieżki napisów",
+  "track": "Ścieżka {number}",
+  "empty": "Nie znaleziono ścieżek dźwiękowych ani napisów.",
+  "extract": "Wyodrębnij {format}",
+  "download": "Pobierz {format}",
+  "working": "Wyodrębnianie ścieżki…",
+  "ready": "Ścieżka jest gotowa do pobrania",
+  "cancel": "Anuluj",
+  "failed": "Nie udało się wyodrębnić ścieżki. Spróbuj ponownie lub wybierz inną.",
+  "unsupported": "Ścieżki w tym formacie nie można pobrać jako osobnego pliku.",
+  "imageSubtitle": "Napisy w postaci obrazów"
+}

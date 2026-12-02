@@ -15,6 +15,7 @@ export const tool = defineTool({
   ],
   relatedGroups: ["video-format-conversion"],
   relatedTools: [
+    "mkv-track-extractor",
     "mov-to-mp4-converter",
     "video-metadata-cleaner",
     "video-audio-editor",

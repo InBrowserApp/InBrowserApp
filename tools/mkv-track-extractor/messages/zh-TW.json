@@ -1,0 +1,20 @@
+{
+  "chooseFile": "選擇 MKV 檔案",
+  "changeFile": "更換 MKV 檔案",
+  "dropHint": "或將 MKV 影片拖放至此",
+  "privacy": "MKV 和擷取的軌道都會留在這部裝置上。",
+  "loading": "正在讀取 MKV 軌道…",
+  "sourceError": "無法讀取這個檔案。請試試其他 MKV 影片。",
+  "audio": "音軌",
+  "subtitle": "字幕軌",
+  "track": "軌道 {number}",
+  "empty": "找不到音軌或字幕軌。",
+  "extract": "擷取 {format}",
+  "download": "下載 {format}",
+  "working": "正在擷取軌道…",
+  "ready": "軌道已可下載",
+  "cancel": "取消",
+  "failed": "無法擷取這條軌道。請重試或選擇其他軌道。",
+  "unsupported": "這種格式無法單獨下載。",
+  "imageSubtitle": "影像字幕"
+}

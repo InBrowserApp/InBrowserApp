@@ -1,0 +1,20 @@
+{
+  "chooseFile": "MKVファイルを選択",
+  "changeFile": "MKVファイルを変更",
+  "dropHint": "またはMKV動画をここにドロップ",
+  "privacy": "元のMKVと抽出したファイルは、この端末内だけで処理されます。",
+  "loading": "MKVのトラックを読み込んでいます…",
+  "sourceError": "このファイルを読み込めませんでした。別のMKV動画をお試しください。",
+  "audio": "オーディオトラック",
+  "subtitle": "字幕トラック",
+  "track": "トラック {number}",
+  "empty": "オーディオトラックや字幕トラックが見つかりませんでした。",
+  "extract": "{format}を抽出",
+  "download": "{format}をダウンロード",
+  "working": "トラックを抽出しています…",
+  "ready": "ダウンロードの準備ができました",
+  "cancel": "キャンセル",
+  "failed": "このトラックを抽出できませんでした。もう一度試すか、別のトラックを選んでください。",
+  "unsupported": "この形式は個別にダウンロードできません。",
+  "imageSubtitle": "画像字幕"
+}

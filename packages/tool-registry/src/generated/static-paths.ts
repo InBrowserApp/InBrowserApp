@@ -40022,6 +40022,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mkv-track-extractor",
+    language: "ar",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "de",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "en",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "es",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "fr",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "he",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "hi",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "id",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "it",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "ja",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "ko",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "ms",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "nl",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "no",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "pl",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "pt",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "ru",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "sv",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "th",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "tr",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "vi",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "mkv-track-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "mobi-reader",
     language: "ar",
   },

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Välj MKV-fil",
+  "changeFile": "Byt video",
+  "dropHint": "eller släpp en MKV-video här",
+  "privacy": "MKV-filen och de extraherade spåren stannar på din enhet.",
+  "loading": "Läser spår i MKV-filen…",
+  "sourceError": "Filen gick inte att läsa. Prova med en MKV-video.",
+  "audio": "Ljudspår",
+  "subtitle": "Undertextspår",
+  "track": "Spår {number}",
+  "empty": "Inga ljudspår eller undertextspår hittades.",
+  "extract": "Extrahera {format}",
+  "download": "Ladda ned {format}",
+  "working": "Extraherar spår…",
+  "ready": "Spåret är klart att ladda ned",
+  "cancel": "Avbryt",
+  "failed": "Det gick inte att extrahera spåret. Försök igen eller välj ett annat spår.",
+  "unsupported": "Formatet går inte att ladda ned som en separat fil.",
+  "imageSubtitle": "Bildbaserad undertext"
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "MKV-bestand kiezen",
+  "changeFile": "Andere video kiezen",
+  "dropHint": "of sleep hier een MKV-video naartoe",
+  "privacy": "Je MKV-bestand en de geëxtraheerde sporen blijven op dit apparaat.",
+  "loading": "MKV-sporen worden gelezen…",
+  "sourceError": "Dit bestand kon niet worden gelezen. Probeer een MKV-video.",
+  "audio": "Audiosporen",
+  "subtitle": "Ondertitelsporen",
+  "track": "Spoor {number}",
+  "empty": "Geen audio- of ondertitelsporen gevonden.",
+  "extract": "{format} extraheren",
+  "download": "{format} downloaden",
+  "working": "Spoor wordt geëxtraheerd…",
+  "ready": "Spoor is klaar om te downloaden",
+  "cancel": "Annuleren",
+  "failed": "Dit spoor kon niet worden geëxtraheerd. Probeer het opnieuw of kies een ander spoor.",
+  "unsupported": "Voor dit formaat is geen aparte download beschikbaar.",
+  "imageSubtitle": "Ondertitels als afbeeldingen"
+}

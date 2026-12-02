@@ -1,33 +1,12 @@
 import { openLocalMedia } from "@workspace/local-media"
+import { inspectMatroskaTracks } from "@workspace/local-media/matroska"
+import type { MatroskaTrack } from "@workspace/local-media/matroska"
 
-type TrackKind = "video" | "audio" | "subtitle" | "other"
-export type Track = {
-  index: number
-  kind: TrackKind
-  codec?: string
-  language?: string
-  title?: string
-}
-type ProbedTrack = {
-  index: number
-  codec_type?: string
-  codec_name?: string
-  disposition?: { attached_pic?: number }
-  tags?: { language?: string; title?: string }
-}
-
-export type TrackPlan = { included: Track[]; excluded: Track[] }
+export type TrackPlan = { included: MatroskaTrack[]; excluded: MatroskaTrack[] }
 
 const videoCodecs = new Set(["h264", "hevc", "av1", "vp9"])
 // These formats retain their full packet payload in the bundled MP4 muxer.
 const audioCodecs = new Set(["aac", "mp3", "ac3", "eac3", "opus"])
-
-function trackKind(track: ProbedTrack): TrackKind {
-  const kind = track.codec_type
-  if (kind === "video" && !track.disposition?.attached_pic) return kind
-  if (kind === "audio" || kind === "subtitle") return kind
-  return "other"
-}
 
 export async function readTrackPlan(
   file: File,
@@ -35,37 +14,10 @@ export async function readTrackPlan(
 ): Promise<TrackPlan> {
   const { ffmpeg, input, close } = await openLocalMedia(file, signal)
   try {
-    const path = "tracks.json"
-    await ffmpeg.ffprobe([
-      "-v",
-      "error",
-      "-show_entries",
-      "format=format_name:stream=index,codec_type,codec_name:stream_tags=language,title:stream_disposition=attached_pic",
-      "-of",
-      "json",
-      input,
-      "-o",
-      path,
-    ])
-    const { format, streams } = JSON.parse(
-      (await ffmpeg.readFile(path, "utf8")) as string
-    ) as {
-      format?: { format_name: string }
-      streams: ProbedTrack[]
-    }
-    if (!format?.format_name.split(",").includes("matroska")) {
-      throw new Error("A Matroska video is required")
-    }
-    const included: Track[] = []
-    const excluded: Track[] = []
-    for (const source of streams) {
-      const track: Track = {
-        index: source.index,
-        kind: trackKind(source),
-        codec: source.codec_name,
-        language: source.tags?.language,
-        title: source.tags?.title,
-      }
+    const tracks = await inspectMatroskaTracks(ffmpeg, input)
+    const included: MatroskaTrack[] = []
+    const excluded: MatroskaTrack[] = []
+    for (const track of tracks) {
       const codecs =
         track.kind === "video"
           ? videoCodecs

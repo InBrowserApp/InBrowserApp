@@ -1,0 +1,20 @@
+{
+  "chooseFile": "MKV dosyası seç",
+  "changeFile": "MKV dosyasını değiştir",
+  "dropHint": "veya MKV videosunu buraya bırakın",
+  "privacy": "MKV dosyanız ve çıkarılan izler cihazınızda kalır.",
+  "loading": "MKV izleri okunuyor…",
+  "sourceError": "Bu dosya okunamadı. Bir MKV videosu deneyin.",
+  "audio": "Ses izleri",
+  "subtitle": "Altyazı izleri",
+  "track": "{number}. iz",
+  "empty": "Ses veya altyazı izi bulunamadı.",
+  "extract": "{format} olarak çıkar",
+  "download": "{format} indir",
+  "working": "İz çıkarılıyor…",
+  "ready": "İz indirilmeye hazır",
+  "cancel": "İptal",
+  "failed": "Bu iz çıkarılamadı. Tekrar deneyin veya başka bir iz seçin.",
+  "unsupported": "Bu biçim ayrı bir dosya olarak indirilemiyor.",
+  "imageSubtitle": "Görüntü tabanlı altyazı"
+}
