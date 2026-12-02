@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "Kreator schematów na druty i do szydełkowania filetowego",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "Konwerter koreańskiego na alfabet łaciński",
     slug: "korean-romanization",

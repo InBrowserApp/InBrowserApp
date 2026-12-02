@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "เครื่องมือสร้างผังลายนิตติ้งและโครเชต์ฟิเลต์",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "ตัวแปลงภาษาเกาหลีเป็นอักษรโรมัน",
     slug: "korean-romanization",

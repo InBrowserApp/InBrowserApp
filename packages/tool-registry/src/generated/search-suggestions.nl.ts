@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "Breischema en filethaakpatroon maken",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "Koreaans naar Latijnse letters omzetten",
     slug: "korean-romanization",

@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "Pembuat Bagan Rajut Dua Jarum dan Crochet Filet",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "Konverter Romanisasi Bahasa Korea",
     slug: "korean-romanization",

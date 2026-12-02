@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "Cipta Carta Kait Dua Jarum dan Kait Filet",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "Penukar Hangul kepada Huruf Rumi",
     slug: "korean-romanization",

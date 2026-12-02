@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "Tạo sơ đồ đan len và móc filet",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "Chuyển tiếng Hàn sang chữ Latinh",
     slug: "korean-romanization",

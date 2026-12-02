@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "सलाई की बुनाई और फ़िले क्रोशिया का चार्ट बनाएँ",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "कोरियाई रोमन लिप्यंतरण",
     slug: "korean-romanization",

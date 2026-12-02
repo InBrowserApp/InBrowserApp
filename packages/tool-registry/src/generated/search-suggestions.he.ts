@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "מחולל תרשימים לסריגה בשתי מסרגות ולקרושה פילה",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "ממיר מקוריאנית לאותיות לטיניות",
     slug: "korean-romanization",

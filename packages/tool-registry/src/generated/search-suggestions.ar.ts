@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "منشئ مخططات التريكو وكروشيه الفيليه",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "محوّل الكورية إلى الحروف اللاتينية",
     slug: "korean-romanization",
