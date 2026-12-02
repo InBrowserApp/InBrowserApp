@@ -17758,6 +17758,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "er-diagram-editor",
+    language: "ar",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "de",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "en",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "es",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "fr",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "he",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "hi",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "id",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "it",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "ja",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "ko",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "ms",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "nl",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "no",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "pl",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "pt",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "ru",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "sv",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "th",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "tr",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "vi",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "eu-vat-number-validator",
     language: "ar",
   },

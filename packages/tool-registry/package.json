@@ -200,6 +200,7 @@
     "@tool/epub-to-word-converter": "workspace:*",
     "@tool/epub-validator": "workspace:*",
     "@tool/equation-editor": "workspace:*",
+    "@tool/er-diagram-editor": "workspace:*",
     "@tool/eu-vat-number-validator": "workspace:*",
     "@tool/exif-viewer": "workspace:*",
     "@tool/extract-pdf-tables": "workspace:*",

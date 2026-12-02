@@ -968,6 +968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "ER 다이어그램 편집기",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "EU 부가가치세 번호 검증기",
     slug: "eu-vat-number-validator",

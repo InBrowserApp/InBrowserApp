@@ -968,6 +968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "Редактор ER-диаграмм",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "Валидатор НДС-номеров ЕС",
     slug: "eu-vat-number-validator",

@@ -1,0 +1,4 @@
+{
+  "name": "ER-diagrameditor",
+  "description": "Ontwerp een entiteit-relatiediagram (ERD) voor je database in de browser. Voeg tabellen en kolommen toe, stel primaire sleutels in, leg relaties met vreemde sleutels en exporteer je diagram als SVG."
+}

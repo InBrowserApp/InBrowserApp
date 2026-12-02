@@ -25352,6 +25352,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["latex-to-mathml-converter", "latex-previewer"],
   },
   {
+    slug: "er-diagram-editor",
+    category: "diagram",
+    secondaryCategories: ["developer"],
+    icon: "database",
+    tags: [
+      "erd",
+      "er diagram",
+      "entity relationship",
+      "database schema",
+      "data model",
+      "foreign key",
+    ],
+    locales: {
+      ar: {
+        name: "محرر مخططات الكيانات والعلاقات",
+        description:
+          "صمّم مخطط الكيانات والعلاقات (ERD) لقاعدة بياناتك في المتصفح. أضف الجداول والأعمدة، وحدّد المفاتيح الأساسية، واربط المفاتيح الخارجية، وصدّر المخطط بصيغة SVG.",
+      },
+      de: {
+        name: "ER-Diagramm-Editor",
+        description:
+          "Entwirf im Browser ein Entity-Relationship-Diagramm (ERD) für deine Datenbank. Füge Tabellen und Spalten hinzu, lege Primärschlüssel fest, verknüpfe Fremdschlüssel und exportiere das Diagramm als SVG.",
+      },
+      en: {
+        name: "ER Diagram Editor",
+        description:
+          "Design a database entity-relationship diagram (ERD) in your browser. Add tables and columns, mark primary keys, connect foreign keys, and export your diagram as SVG.",
+      },
+      es: {
+        name: "Editor de diagramas entidad-relación",
+        description:
+          "Diseña diagramas entidad-relación (ERD) para bases de datos en tu navegador. Añade tablas y columnas, marca claves primarias, conecta claves foráneas y exporta el diagrama como SVG.",
+      },
+      fr: {
+        name: "Éditeur de diagrammes entité-association",
+        description:
+          "Créez un diagramme entité-association (ERD) pour votre base de données dans le navigateur. Ajoutez des tables et des colonnes, définissez les clés primaires et étrangères, puis exportez le diagramme en SVG.",
+      },
+      he: {
+        name: "עורך תרשימי ישויות וקשרים",
+        description:
+          "צרו תרשים ישויות וקשרים (ERD) למסד נתונים ישירות בדפדפן. הוסיפו טבלאות ועמודות, סמנו מפתחות ראשיים, הגדירו קשרים באמצעות מפתחות זרים וייצאו את התרשים ל־SVG.",
+      },
+      hi: {
+        name: "ER डायग्राम एडिटर",
+        description:
+          "ब्राउज़र में डेटाबेस का एंटिटी-रिलेशनशिप डायग्राम (ERD) बनाएँ। टेबल और कॉलम जोड़ें, प्राइमरी की चिह्नित करें, फ़ॉरेन की से संबंध बनाएँ और डायग्राम SVG में निर्यात करें।",
+      },
+      id: {
+        name: "Editor Diagram ER",
+        description:
+          "Rancang diagram entitas-relasi (ERD) untuk basis data di browser. Tambahkan tabel dan kolom, tandai kunci primer, hubungkan kunci asing, dan ekspor diagram sebagai SVG.",
+      },
+      it: {
+        name: "Editor di diagrammi entità-relazione",
+        description:
+          "Progetta diagrammi entità-relazione (ER) per database nel browser. Aggiungi tabelle e colonne, indica le chiavi primarie, collega le chiavi esterne ed esporta il diagramma in SVG.",
+      },
+      ja: {
+        name: "ER図エディター",
+        description:
+          "ブラウザーでデータベースのER図（実体関連図）を作成できます。テーブルと列を追加し、主キーを設定して外部キーで関連付け、図を SVG 形式で書き出せます。",
+      },
+      ko: {
+        name: "ER 다이어그램 편집기",
+        description:
+          "브라우저에서 데이터베이스의 개체 관계 다이어그램(ERD)을 설계하세요. 테이블과 열을 추가하고, 기본 키를 지정하고, 외래 키 관계를 연결한 뒤 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah ER",
+        description:
+          "Reka bentuk rajah hubungan entiti (ERD) untuk pangkalan data dalam pelayar. Tambah jadual dan lajur, tandakan kunci primer, hubungkan kunci asing dan eksport rajah sebagai SVG.",
+      },
+      nl: {
+        name: "ER-diagrameditor",
+        description:
+          "Ontwerp een entiteit-relatiediagram (ERD) voor je database in de browser. Voeg tabellen en kolommen toe, stel primaire sleutels in, leg relaties met vreemde sleutels en exporteer je diagram als SVG.",
+      },
+      no: {
+        name: "ER-diagramredigering",
+        description:
+          "Lag et entitetsrelasjonsdiagram (ER-diagram) for databasen din i nettleseren. Legg til tabeller og kolonner, merk primærnøkler, opprett relasjoner med fremmednøkler og eksporter diagrammet som SVG.",
+      },
+      pl: {
+        name: "Edytor diagramów ER",
+        description:
+          "Zaprojektuj diagram encji i związków (ERD) dla bazy danych w przeglądarce. Dodawaj tabele i kolumny, oznaczaj klucze główne, twórz powiązania przez klucze obce i eksportuj diagram do SVG.",
+      },
+      pt: {
+        name: "Editor de diagramas entidade-relacionamento",
+        description:
+          "Crie diagramas entidade-relacionamento (DER) para bancos de dados no navegador. Adicione tabelas e colunas, marque chaves primárias, conecte chaves estrangeiras e exporte o diagrama em SVG.",
+      },
+      ru: {
+        name: "Редактор ER-диаграмм",
+        description:
+          "Создавайте ER-диаграммы баз данных в браузере. Добавляйте таблицы и столбцы, отмечайте первичные ключи, задавайте связи по внешним ключам и экспортируйте диаграмму в SVG.",
+      },
+      sv: {
+        name: "ER-diagramredigerare",
+        description:
+          "Skapa ett ER-diagram för din databas i webbläsaren. Lägg till tabeller och kolumner, markera primärnycklar, skapa relationer med främmande nycklar och exportera diagrammet som SVG.",
+      },
+      th: {
+        name: "โปรแกรมแก้ไขแผนภาพ ER",
+        description:
+          "ออกแบบแผนภาพความสัมพันธ์ระหว่างเอนทิตี (ERD) ของฐานข้อมูลในเบราว์เซอร์ เพิ่มตารางและคอลัมน์ ระบุคีย์หลัก เชื่อมโยงคีย์นอก และส่งออกแผนภาพเป็น SVG",
+      },
+      tr: {
+        name: "ER Diyagramı Düzenleyici",
+        description:
+          "Tarayıcınızda veritabanı için bir varlık-ilişki diyagramı (ERD) tasarlayın. Tablo ve sütun ekleyin, birincil anahtarları belirleyin, yabancı anahtarlarla ilişki kurun ve diyagramı SVG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa sơ đồ ER",
+        description:
+          "Thiết kế sơ đồ thực thể–mối quan hệ (ERD) cho cơ sở dữ liệu ngay trong trình duyệt. Thêm bảng và cột, đánh dấu khóa chính, nối các khóa ngoại và xuất sơ đồ dưới dạng SVG.",
+      },
+      "zh-CN": {
+        name: "实体关系图编辑器",
+        description:
+          "在浏览器中设计数据库实体关系图（ER 图）。添加表和列、标记主键、连接外键，并将关系图导出为 SVG。",
+      },
+      "zh-TW": {
+        name: "實體關係圖編輯器",
+        description:
+          "在瀏覽器中繪製資料庫實體關係圖（ERD）。新增資料表和欄位、標記主鍵、建立外鍵關係，並將圖表匯出為 SVG。",
+      },
+    },
+    relatedTools: [
+      "mermaid-previewer",
+      "graphql-schema-explorer",
+      "sqlite-viewer",
+    ],
+  },
+  {
     slug: "eu-vat-number-validator",
     category: "text",
     icon: "file-text",
@@ -112103,6 +112239,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["math-notation"],
     relatedTools: ["latex-to-mathml-converter", "latex-previewer"],
+  },
+  "er-diagram-editor": {
+    slug: "er-diagram-editor",
+    category: "diagram",
+    secondaryCategories: ["developer"],
+    icon: "database",
+    tags: [
+      "erd",
+      "er diagram",
+      "entity relationship",
+      "database schema",
+      "data model",
+      "foreign key",
+    ],
+    locales: {
+      ar: {
+        name: "محرر مخططات الكيانات والعلاقات",
+        description:
+          "صمّم مخطط الكيانات والعلاقات (ERD) لقاعدة بياناتك في المتصفح. أضف الجداول والأعمدة، وحدّد المفاتيح الأساسية، واربط المفاتيح الخارجية، وصدّر المخطط بصيغة SVG.",
+      },
+      de: {
+        name: "ER-Diagramm-Editor",
+        description:
+          "Entwirf im Browser ein Entity-Relationship-Diagramm (ERD) für deine Datenbank. Füge Tabellen und Spalten hinzu, lege Primärschlüssel fest, verknüpfe Fremdschlüssel und exportiere das Diagramm als SVG.",
+      },
+      en: {
+        name: "ER Diagram Editor",
+        description:
+          "Design a database entity-relationship diagram (ERD) in your browser. Add tables and columns, mark primary keys, connect foreign keys, and export your diagram as SVG.",
+      },
+      es: {
+        name: "Editor de diagramas entidad-relación",
+        description:
+          "Diseña diagramas entidad-relación (ERD) para bases de datos en tu navegador. Añade tablas y columnas, marca claves primarias, conecta claves foráneas y exporta el diagrama como SVG.",
+      },
+      fr: {
+        name: "Éditeur de diagrammes entité-association",
+        description:
+          "Créez un diagramme entité-association (ERD) pour votre base de données dans le navigateur. Ajoutez des tables et des colonnes, définissez les clés primaires et étrangères, puis exportez le diagramme en SVG.",
+      },
+      he: {
+        name: "עורך תרשימי ישויות וקשרים",
+        description:
+          "צרו תרשים ישויות וקשרים (ERD) למסד נתונים ישירות בדפדפן. הוסיפו טבלאות ועמודות, סמנו מפתחות ראשיים, הגדירו קשרים באמצעות מפתחות זרים וייצאו את התרשים ל־SVG.",
+      },
+      hi: {
+        name: "ER डायग्राम एडिटर",
+        description:
+          "ब्राउज़र में डेटाबेस का एंटिटी-रिलेशनशिप डायग्राम (ERD) बनाएँ। टेबल और कॉलम जोड़ें, प्राइमरी की चिह्नित करें, फ़ॉरेन की से संबंध बनाएँ और डायग्राम SVG में निर्यात करें।",
+      },
+      id: {
+        name: "Editor Diagram ER",
+        description:
+          "Rancang diagram entitas-relasi (ERD) untuk basis data di browser. Tambahkan tabel dan kolom, tandai kunci primer, hubungkan kunci asing, dan ekspor diagram sebagai SVG.",
+      },
+      it: {
+        name: "Editor di diagrammi entità-relazione",
+        description:
+          "Progetta diagrammi entità-relazione (ER) per database nel browser. Aggiungi tabelle e colonne, indica le chiavi primarie, collega le chiavi esterne ed esporta il diagramma in SVG.",
+      },
+      ja: {
+        name: "ER図エディター",
+        description:
+          "ブラウザーでデータベースのER図（実体関連図）を作成できます。テーブルと列を追加し、主キーを設定して外部キーで関連付け、図を SVG 形式で書き出せます。",
+      },
+      ko: {
+        name: "ER 다이어그램 편집기",
+        description:
+          "브라우저에서 데이터베이스의 개체 관계 다이어그램(ERD)을 설계하세요. 테이블과 열을 추가하고, 기본 키를 지정하고, 외래 키 관계를 연결한 뒤 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah ER",
+        description:
+          "Reka bentuk rajah hubungan entiti (ERD) untuk pangkalan data dalam pelayar. Tambah jadual dan lajur, tandakan kunci primer, hubungkan kunci asing dan eksport rajah sebagai SVG.",
+      },
+      nl: {
+        name: "ER-diagrameditor",
+        description:
+          "Ontwerp een entiteit-relatiediagram (ERD) voor je database in de browser. Voeg tabellen en kolommen toe, stel primaire sleutels in, leg relaties met vreemde sleutels en exporteer je diagram als SVG.",
+      },
+      no: {
+        name: "ER-diagramredigering",
+        description:
+          "Lag et entitetsrelasjonsdiagram (ER-diagram) for databasen din i nettleseren. Legg til tabeller og kolonner, merk primærnøkler, opprett relasjoner med fremmednøkler og eksporter diagrammet som SVG.",
+      },
+      pl: {
+        name: "Edytor diagramów ER",
+        description:
+          "Zaprojektuj diagram encji i związków (ERD) dla bazy danych w przeglądarce. Dodawaj tabele i kolumny, oznaczaj klucze główne, twórz powiązania przez klucze obce i eksportuj diagram do SVG.",
+      },
+      pt: {
+        name: "Editor de diagramas entidade-relacionamento",
+        description:
+          "Crie diagramas entidade-relacionamento (DER) para bancos de dados no navegador. Adicione tabelas e colunas, marque chaves primárias, conecte chaves estrangeiras e exporte o diagrama em SVG.",
+      },
+      ru: {
+        name: "Редактор ER-диаграмм",
+        description:
+          "Создавайте ER-диаграммы баз данных в браузере. Добавляйте таблицы и столбцы, отмечайте первичные ключи, задавайте связи по внешним ключам и экспортируйте диаграмму в SVG.",
+      },
+      sv: {
+        name: "ER-diagramredigerare",
+        description:
+          "Skapa ett ER-diagram för din databas i webbläsaren. Lägg till tabeller och kolumner, markera primärnycklar, skapa relationer med främmande nycklar och exportera diagrammet som SVG.",
+      },
+      th: {
+        name: "โปรแกรมแก้ไขแผนภาพ ER",
+        description:
+          "ออกแบบแผนภาพความสัมพันธ์ระหว่างเอนทิตี (ERD) ของฐานข้อมูลในเบราว์เซอร์ เพิ่มตารางและคอลัมน์ ระบุคีย์หลัก เชื่อมโยงคีย์นอก และส่งออกแผนภาพเป็น SVG",
+      },
+      tr: {
+        name: "ER Diyagramı Düzenleyici",
+        description:
+          "Tarayıcınızda veritabanı için bir varlık-ilişki diyagramı (ERD) tasarlayın. Tablo ve sütun ekleyin, birincil anahtarları belirleyin, yabancı anahtarlarla ilişki kurun ve diyagramı SVG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa sơ đồ ER",
+        description:
+          "Thiết kế sơ đồ thực thể–mối quan hệ (ERD) cho cơ sở dữ liệu ngay trong trình duyệt. Thêm bảng và cột, đánh dấu khóa chính, nối các khóa ngoại và xuất sơ đồ dưới dạng SVG.",
+      },
+      "zh-CN": {
+        name: "实体关系图编辑器",
+        description:
+          "在浏览器中设计数据库实体关系图（ER 图）。添加表和列、标记主键、连接外键，并将关系图导出为 SVG。",
+      },
+      "zh-TW": {
+        name: "實體關係圖編輯器",
+        description:
+          "在瀏覽器中繪製資料庫實體關係圖（ERD）。新增資料表和欄位、標記主鍵、建立外鍵關係，並將圖表匯出為 SVG。",
+      },
+    },
+    relatedTools: [
+      "mermaid-previewer",
+      "graphql-schema-explorer",
+      "sqlite-viewer",
+    ],
   },
   "eu-vat-number-validator": {
     slug: "eu-vat-number-validator",

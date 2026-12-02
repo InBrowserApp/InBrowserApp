@@ -1,0 +1,4 @@
+{
+  "name": "Editor di diagrammi entità-relazione",
+  "description": "Progetta diagrammi entità-relazione (ER) per database nel browser. Aggiungi tabelle e colonne, indica le chiavi primarie, collega le chiavi esterne ed esporta il diagramma in SVG."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Penyunting Rajah ER",
+  "description": "Reka bentuk rajah hubungan entiti (ERD) untuk pangkalan data dalam pelayar. Tambah jadual dan lajur, tandakan kunci primer, hubungkan kunci asing dan eksport rajah sebagai SVG."
+}
