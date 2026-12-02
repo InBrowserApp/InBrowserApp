@@ -40,29 +40,18 @@ export function QuiltTop({
 }) {
   const { width, height, cells, palette } = pattern
   function describeCell(x: number, y: number) {
+    const position = messages.position
+      .replace("{column}", numbers.format(x + 1))
+      .replace("{row}", numbers.format(y + 1))
     const block = decodeBlock(cells[y * width + x]!)
-    return (
-      <>
-        {messages.position
-          .replace("{column}", numbers.format(x + 1))
-          .replace("{row}", numbers.format(y + 1))}
-        {". "}
-        {block ? (
-          <>
-            {messages[block.shape]} ·{" "}
-            {messages.fabric.replace("{id}", fabricCode(block.first))}
-            {block.shape === "hst" && (
-              <>
-                {" "}
-                · {messages.fabric.replace("{id}", fabricCode(block.second))}
-              </>
-            )}
-          </>
-        ) : (
-          messages.emptyCell
-        )}
-      </>
+    if (!block) return `${position}. ${messages.emptyCell}`
+
+    const fabrics =
+      block.shape === "square" ? [block.first] : [block.first, block.second]
+    const details = fabrics.map((index) =>
+      messages.fabric.replace("{id}", fabricCode(index))
     )
+    return `${position}. ${[messages[block.shape], ...details].join(" · ")}`
   }
 
   return (

@@ -92,11 +92,11 @@ it("edits a used fabric, adds a custom fabric once, and applies dimensions", () 
   fireEvent.change(screen.getByLabelText(english.width), {
     target: { value: "8" },
   })
-  fireEvent.change(screen.getByLabelText(english.size), {
-    target: { value: "12.5" },
-  })
   fireEvent.change(screen.getByLabelText(english.unit), {
     target: { value: "centimeter" },
+  })
+  fireEvent.change(screen.getByLabelText(english.size), {
+    target: { value: "12.5" },
   })
   fireEvent.click(button(english.resize))
   expect(screen.getByText("100 × 100 cm")).toBeDefined()
@@ -134,4 +134,20 @@ it("keeps the existing layout after a failed import and reopens an exported proj
   vi.spyOn(window, "open").mockReturnValue(null)
   fireEvent.click(button(english.print))
   expect(screen.getByRole("alert").textContent).toBe(english.printUnavailable)
+})
+
+it("preserves the physical size when switching between inches and centimeters", () => {
+  setup()
+  fireEvent.change(screen.getByLabelText(english.unit), {
+    target: { value: "centimeter" },
+  })
+  expect(screen.getByLabelText(english.size)).toHaveProperty("value", "15.24")
+  fireEvent.click(button(english.resize))
+  expect(screen.getByText("91.44 × 121.92 cm")).toBeDefined()
+  fireEvent.change(screen.getByLabelText(english.unit), {
+    target: { value: "inch" },
+  })
+  expect(screen.getByLabelText(english.size)).toHaveProperty("value", "6")
+  fireEvent.click(button(english.resize))
+  expect(screen.getByText("36 × 48 in")).toBeDefined()
 })

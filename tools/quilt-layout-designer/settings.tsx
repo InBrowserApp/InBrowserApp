@@ -1,8 +1,9 @@
-import type { FormEvent } from "react"
+import { useState, type FormEvent } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import {
+  BLOCK_SIZE_LIMITS,
   MAX_BLOCKS,
   UNITS,
   fabricCode,
@@ -13,19 +14,27 @@ import {
 } from "./pattern"
 import type { Messages } from "./messages"
 
-export function QuiltSettings({
-  pattern,
-  messages,
-  lang,
-  onResize,
-}: {
+type SettingsProps = {
   pattern: Pattern
   messages: Messages
   lang: string
   onResize: (width: number, height: number, size: number, unit: Unit) => void
-}) {
-  const items = fabricCounts(pattern)
-  const numbers = new Intl.NumberFormat(lang)
+}
+
+function DimensionsForm({ pattern, messages, lang, onResize }: SettingsProps) {
+  const [unit, setUnit] = useState(pattern.unit)
+  const [size, setSize] = useState(String(pattern.size))
+
+  function changeUnit(next: Unit) {
+    if (next === unit) return
+    const value = Number(size)
+    if (size && Number.isFinite(value)) {
+      const converted = unit === "inch" ? value * 2.54 : value / 2.54
+      setSize(String(Number(converted.toPrecision(12))))
+    }
+    setUnit(next)
+  }
+
   function changeSize(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     const fields = new FormData(event.currentTarget)
@@ -38,68 +47,85 @@ export function QuiltSettings({
   }
 
   return (
-    <aside className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 text-card-foreground">
-      <form
-        key={`${pattern.width}x${pattern.height}/${pattern.size}${pattern.unit}`}
-        className="grid gap-2.5"
-        onSubmit={changeSize}
-      >
-        <div className="grid grid-cols-2 gap-2.5">
-          {(["width", "height"] as const).map((axis) => (
-            <div key={axis} className="grid min-w-0 content-start gap-1.5">
-              <Label htmlFor={`quilt-${axis}`}>{messages[axis]}</Label>
-              <Input
-                id={`quilt-${axis}`}
-                name={axis}
-                type="number"
-                min={1}
-                max={MAX_BLOCKS}
-                defaultValue={pattern[axis]}
-                required
-              />
-            </div>
-          ))}
-          <div className="grid min-w-0 content-start gap-1.5">
-            <Label htmlFor="quilt-size">{messages.size}</Label>
+    <form className="grid gap-2.5" onSubmit={changeSize}>
+      <div className="grid grid-cols-2 items-end gap-2.5">
+        {(["width", "height"] as const).map((axis) => (
+          <div key={axis} className="grid min-w-0 content-start gap-1.5">
+            <Label htmlFor={`quilt-${axis}`}>{messages[axis]}</Label>
             <Input
-              id="quilt-size"
-              name="size"
+              id={`quilt-${axis}`}
+              name={axis}
               type="number"
               min={1}
-              max={200}
-              step="any"
-              defaultValue={pattern.size}
+              max={MAX_BLOCKS}
+              defaultValue={pattern[axis]}
               required
             />
           </div>
-          <div className="grid min-w-0 content-start gap-1.5">
-            <Label htmlFor="quilt-unit">{messages.unit}</Label>
-            <select
-              id="quilt-unit"
-              name="unit"
-              defaultValue={pattern.unit}
-              className="min-h-9 min-w-0 rounded-md border bg-background px-2 text-sm focus-visible:outline-2"
-            >
-              {UNITS.map((unit) => (
-                <option key={unit} value={unit}>
-                  {
-                    new Intl.NumberFormat(lang, {
-                      style: "unit",
-                      unit,
-                      unitDisplay: "short",
-                    })
-                      .formatToParts(1)
-                      .find((part) => part.type === "unit")!.value
-                  }
-                </option>
-              ))}
-            </select>
-          </div>
+        ))}
+        <div className="grid min-w-0 content-start gap-1.5">
+          <Label htmlFor="quilt-size">{messages.size}</Label>
+          <Input
+            id="quilt-size"
+            name="size"
+            type="number"
+            min={BLOCK_SIZE_LIMITS[unit].min}
+            max={BLOCK_SIZE_LIMITS[unit].max}
+            step="any"
+            value={size}
+            onChange={(event) => setSize(event.target.value)}
+            required
+          />
         </div>
-        <Button type="submit" variant="outline">
-          {messages.resize}
-        </Button>
-      </form>
+        <div className="grid min-w-0 content-start gap-1.5">
+          <Label htmlFor="quilt-unit">{messages.unit}</Label>
+          <select
+            id="quilt-unit"
+            name="unit"
+            value={unit}
+            onChange={(event) => changeUnit(event.target.value as Unit)}
+            className="min-h-9 min-w-0 rounded-md border bg-background px-2 text-sm focus-visible:outline-2"
+          >
+            {UNITS.map((unit) => (
+              <option key={unit} value={unit}>
+                {
+                  new Intl.NumberFormat(lang, {
+                    style: "unit",
+                    unit,
+                    unitDisplay: "short",
+                  })
+                    .formatToParts(1)
+                    .find((part) => part.type === "unit")!.value
+                }
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+      <Button type="submit" variant="outline">
+        {messages.resize}
+      </Button>
+    </form>
+  )
+}
+
+export function QuiltSettings({
+  pattern,
+  messages,
+  lang,
+  onResize,
+}: SettingsProps) {
+  const items = fabricCounts(pattern)
+  const numbers = new Intl.NumberFormat(lang)
+  return (
+    <aside className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 text-card-foreground">
+      <DimensionsForm
+        key={`${pattern.width}x${pattern.height}/${pattern.size}${pattern.unit}`}
+        pattern={pattern}
+        messages={messages}
+        lang={lang}
+        onResize={onResize}
+      />
       <div className="grid gap-1 rounded-md border bg-muted/50 px-3 py-2.5">
         <p className="text-xs font-medium text-muted-foreground">
           {messages.finishedSize}

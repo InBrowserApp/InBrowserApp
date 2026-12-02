@@ -221,9 +221,11 @@ export default function QuiltLayoutDesigner({
               setBrush({ ...brush, shape })
               setDrawingTool("pencil")
             }}
-            onRotate={() =>
+            onRotate={() => {
               setBrush({ ...brush, rotation: (brush.rotation + 1) % 4 })
-            }
+              if (drawingTool === "eraser" || drawingTool === "pan")
+                setDrawingTool("pencil")
+            }}
             onFabric={(which, index) => {
               setBrush({ ...brush, [which]: index })
               if (drawingTool === "eraser" || drawingTool === "pan")

@@ -3,6 +3,13 @@ import { fillArea, paintLine, type Point } from "@workspace/grid-drawing"
 export const MAX_FABRICS = 16
 export const MAX_BLOCKS = 32
 export const UNITS = ["inch", "centimeter"] as const
+export const BLOCK_SIZE_LIMITS = {
+  inch: { min: 0.1, max: 200 },
+  centimeter: { min: 0.254, max: 508 },
+}
+// Version 1 reserves codes 1–16 for squares and one range per triangle rotation.
+const FIRST_TRIANGLE = MAX_FABRICS + 1
+const FABRIC_PAIRS = MAX_FABRICS ** 2
 export type Unit = (typeof UNITS)[number]
 export type Pattern = {
   format: "inbrowser-quilt-layout"
@@ -39,22 +46,23 @@ export function fabricCode(index: number) {
 export function encodeBlock(block: Block) {
   if (block.shape === "square") return block.first + 1
   return (
-    MAX_FABRICS +
-    1 +
-    (block.rotation * MAX_FABRICS + block.first) * MAX_FABRICS +
+    FIRST_TRIANGLE +
+    block.rotation * FABRIC_PAIRS +
+    block.first * MAX_FABRICS +
     block.second
   )
 }
 
 export function decodeBlock(value: number): Block | null {
   if (value === 0) return null
-  if (value <= MAX_FABRICS) return { shape: "square", first: value - 1 }
-  const encoded = value - MAX_FABRICS - 1
+  if (value < FIRST_TRIANGLE) return { shape: "square", first: value - 1 }
+  const encoded = value - FIRST_TRIANGLE
+  const pair = encoded % FABRIC_PAIRS
   return {
     shape: "hst",
-    first: Math.floor(encoded / MAX_FABRICS) % MAX_FABRICS,
-    second: encoded % MAX_FABRICS,
-    rotation: Math.floor(encoded / MAX_FABRICS ** 2),
+    first: Math.floor(pair / MAX_FABRICS),
+    second: pair % MAX_FABRICS,
+    rotation: Math.floor(encoded / FABRIC_PAIRS),
   }
 }
 
@@ -79,16 +87,24 @@ export function blankPattern(
 
 export function examplePattern() {
   const project = blankPattern()
-  const rotations = [1, 2, 0, 3]
-  const colors = [1, 2, 3, 4, 1, 5, 2, 5, 3, 1, 4, 2]
+  const rotations = [
+    [1, 2],
+    [0, 3],
+  ] as const
+  const colors = [
+    [1, 2, 3],
+    [4, 1, 5],
+    [2, 5, 3],
+    [1, 4, 2],
+  ]
   project.cells = project.cells.map((_, index) => {
     const x = index % project.width
     const y = Math.floor(index / project.width)
     return encodeBlock({
       shape: "hst",
-      first: colors[Math.floor(y / 2) * 3 + Math.floor(x / 2)]!,
+      first: colors[Math.floor(y / 2)]![Math.floor(x / 2)]!,
       second: 0,
-      rotation: rotations[(y % 2) * 2 + (x % 2)]!,
+      rotation: rotations[y % 2]![x % 2]!,
     })
   })
   return project
@@ -107,8 +123,10 @@ export function resizePattern(
       : { ...pattern, size, unit }
   }
   const next = blankPattern(width, height, size, unit, pattern.palette)
-  for (let y = 0; y < Math.min(height, pattern.height); y++) {
-    for (let x = 0; x < Math.min(width, pattern.width); x++)
+  const keptRows = Math.min(height, pattern.height)
+  const keptColumns = Math.min(width, pattern.width)
+  for (let y = 0; y < keptRows; y++) {
+    for (let x = 0; x < keptColumns; x++)
       next.cells[y * width + x] = pattern.cells[y * pattern.width + x]!
   }
   return next
@@ -174,9 +192,12 @@ export function parsePattern(text: string): Pattern {
     project.version !== 1 ||
     !isGridSize(project.width) ||
     !isGridSize(project.height) ||
-    typeof project.size !== "number" ||
-    !(project.size >= 1 && project.size <= 200) ||
     (project.unit !== "inch" && project.unit !== "centimeter") ||
+    typeof project.size !== "number" ||
+    !(
+      project.size >= BLOCK_SIZE_LIMITS[project.unit].min &&
+      project.size <= BLOCK_SIZE_LIMITS[project.unit].max
+    ) ||
     !Array.isArray(project.palette) ||
     project.palette.length < 2 ||
     project.palette.length > MAX_FABRICS ||

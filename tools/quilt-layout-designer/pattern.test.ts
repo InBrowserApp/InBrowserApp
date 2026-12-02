@@ -25,6 +25,28 @@ it("round trips solid squares and four triangle orientations", () => {
   )
 })
 
+it("preserves the saved version 1 square and triangle codes", () => {
+  const cells = [0, 16, 17, 273, 529, 785]
+  const project = parsePattern(
+    JSON.stringify({
+      ...blankPattern(6, 1, 6, "inch", Array<string>(16).fill("#ffffff")),
+      cells,
+    })
+  )
+  const [empty, square, ...triangles] = project.cells.map(decodeBlock)
+  expect(empty).toBeNull()
+  expect(square).toEqual({ shape: "square", first: 15 })
+  expect(triangles).toEqual(
+    [0, 1, 2, 3].map((rotation) => ({
+      shape: "hst",
+      first: 0,
+      second: 0,
+      rotation,
+    }))
+  )
+  expect(triangles.map((block) => encodeBlock(block!))).toEqual(cells.slice(2))
+})
+
 it("counts triangle pieces and solid squares separately", () => {
   const square = encodeBlock({ shape: "square", first: 1 })
   const half = encodeBlock({ shape: "hst", first: 1, second: 1, rotation: 3 })
@@ -71,7 +93,7 @@ it("resizes a layout without losing its top-left blocks and applies finished siz
   ).toEqual(Array(6).fill(3))
 })
 
-it("rotates both fabrics around the same geometric diagonal and chooses contrasting labels", () => {
+it("rotates both fabrics around the same geometric diagonal", () => {
   const initial = patches({ shape: "hst", first: 0, second: 1, rotation: 0 })
   const rotated = patches({ shape: "hst", first: 0, second: 1, rotation: 1 })
   expect(initial[0]?.points).toBe("0,0 1,0 0,1")
@@ -81,9 +103,36 @@ it("rotates both fabrics around the same geometric diagonal and chooses contrast
     x: 0.5,
     y: 0.5,
   })
-  expect(ink("#ffffff")).toBe("#171717")
-  expect(ink("#145a61")).toBe("#ffffff")
 })
+
+it.each([
+  ["#ffffff", "#000000"],
+  ["#ff5f00", "#000000"],
+  ["#767676", "#000000"],
+  ["#757575", "#ffffff"],
+  ["#145a61", "#ffffff"],
+])("chooses the higher-contrast ink for %s fabric", (color, expected) => {
+  expect(ink(color)).toBe(expected)
+})
+
+it.each([
+  ["inch", 0.1, 200],
+  ["centimeter", 0.254, 508],
+] as const)(
+  "uses equivalent physical block size limits in %s",
+  (unit, min, max) => {
+    const project = blankPattern(1, 1, min, unit)
+    expect(parsePattern(JSON.stringify(project)).size).toBe(min)
+    expect(parsePattern(JSON.stringify({ ...project, size: max })).size).toBe(
+      max
+    )
+    for (const size of [min / 2, max * 2]) {
+      expect(() => parsePattern(JSON.stringify({ ...project, size }))).toThrow(
+        "Invalid quilt layout"
+      )
+    }
+  }
+)
 
 it.each([
   null,
