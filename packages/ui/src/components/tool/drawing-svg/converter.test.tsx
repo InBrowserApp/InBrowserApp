@@ -116,6 +116,7 @@ test("converts DWG input before reading layers and downloads using the original 
     target: { files: [broken] },
   })
   expect(await screen.findByText(messages.failed)).toBeDefined()
+  expect(screen.getByText("Bad.dwg")).toBeDefined()
   expect(
     screen
       .getByRole("link", { name: messages.download })

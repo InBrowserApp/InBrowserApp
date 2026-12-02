@@ -93,7 +93,7 @@ function DrawingPanel({
     <section className="min-w-0 overflow-hidden rounded-lg border bg-background">
       <div className="grid min-w-0 md:grid-cols-[15rem_minmax(0,1fr)]">
         <fieldset
-          className="min-w-0 border-b p-4 md:border-e md:border-b-0"
+          className="order-last min-w-0 border-t p-4 md:order-first md:border-e md:border-t-0"
           aria-label={m.layers}
         >
           <div className="flex flex-wrap items-center gap-2 font-medium">
@@ -205,7 +205,10 @@ export function DrawingSvgConverter({
     (file) => ({ file, lang }),
     prepare
   )
-  const [focusOnReady, setFocusOnReady] = useState(false)
+  const [attempt, setAttempt] = useState<{
+    filename?: string
+    focusOnReady: boolean
+  }>({ focusOnReady: false })
   const [loaded, setLoaded] = useState<{
     id: number
     name: string
@@ -225,9 +228,11 @@ export function DrawingSvgConverter({
       : undefined
 
   function open(file?: File) {
-    setFocusOnReady(
-      !file && document.activeElement instanceof HTMLButtonElement
-    )
+    setAttempt({
+      filename: file?.name,
+      focusOnReady:
+        !file && document.activeElement instanceof HTMLButtonElement,
+    })
     void run(file)
   }
 
@@ -263,7 +268,14 @@ export function DrawingSvgConverter({
       )}
       {error && (
         <Alert variant="destructive">
-          <AlertDescription>{error}</AlertDescription>
+          <AlertDescription>
+            {attempt.filename && (
+              <p className="font-medium wrap-anywhere">
+                <bdi>{attempt.filename}</bdi>
+              </p>
+            )}
+            <p>{error}</p>
+          </AlertDescription>
         </Alert>
       )}
       {loaded && (
@@ -272,7 +284,7 @@ export function DrawingSvgConverter({
           drawing={loaded.drawing}
           filename={`${stem || "drawing"}.svg`}
           lang={lang}
-          focusOnReady={focusOnReady}
+          focusOnReady={attempt.focusOnReady}
           messages={m}
         />
       )}
