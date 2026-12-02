@@ -35,11 +35,12 @@ export async function convertMov(file: File, signal: AbortSignal) {
     if (!format?.format_name?.split(",").includes("mov") || !video)
       throw new Error("Missing QuickTime video")
 
-    const hevc = video.codec_name === "hevc"
     const videoCopied =
-      hevc || (video.codec_name === "h264" && video.pix_fmt === "yuv420p")
+      video.codec_name === "hevc" ||
+      (video.codec_name === "h264" && video.pix_fmt === "yuv420p")
+    // Let the muxer preserve the source's HEVC sample entry (hvc1 or hev1).
     const videoArgs = videoCopied
-      ? ["-c:v", "copy", ...(hevc ? ["-tag:v", "hvc1"] : [])]
+      ? ["-c:v", "copy"]
       : [
           "-c:v",
           "libx264",

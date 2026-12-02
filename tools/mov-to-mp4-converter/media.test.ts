@@ -55,12 +55,13 @@ it("copies compatible H.264 video and AAC audio into MP4", async () => {
   expect(fake.close).toHaveBeenCalledOnce()
 })
 
-it("copies HEVC with an MP4-compatible tag, including a silent clip", async () => {
+it("copies HEVC without overriding its sample entry, including a silent clip", async () => {
   probe([{ ...video, codec_name: "hevc", pix_fmt: "yuv420p10le" }])
   expect((await convertMov(file, signal)).videoCopied).toBe(true)
   expect(fake.ffmpeg.exec).toHaveBeenCalledWith(
-    expect.arrayContaining(["-tag:v", "hvc1"])
+    expect.arrayContaining(["-c:v", "copy"])
   )
+  expect(fake.ffmpeg.exec.mock.calls[0]![0]).not.toContain("-tag:v")
 })
 
 it("encodes editing codecs while keeping compatible audio streams", async () => {
