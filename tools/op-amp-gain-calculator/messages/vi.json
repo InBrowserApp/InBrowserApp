@@ -1,0 +1,39 @@
+{
+  "circuit": "Mạch khuếch đại",
+  "topology": "Kiểu mạch",
+  "topologies": {
+    "inverting": "Mạch khuếch đại đảo",
+    "nonInverting": "Mạch khuếch đại không đảo",
+    "follower": "Mạch theo điện áp"
+  },
+  "reset": "Đặt lại",
+  "mode": "Đại lượng cần tính",
+  "modes": {
+    "gain": "Độ lợi vòng kín",
+    "feedback": "Giá trị điện trở hồi tiếp"
+  },
+  "inputResistor": "Điện trở đầu vào",
+  "groundResistor": "Điện trở tham chiếu",
+  "feedbackResistor": "Điện trở hồi tiếp",
+  "unit": "Đơn vị của {quantity}",
+  "targetGain": "Độ lợi mục tiêu",
+  "inputVoltage": "Điện áp đầu vào",
+  "referenceVoltage": "Điện áp tham chiếu",
+  "swing": "Giới hạn dao động điện áp đầu ra",
+  "low": "Giới hạn dưới",
+  "high": "Giới hạn trên",
+  "invalidResistors": "Hãy nhập giá trị dương cho điện trở đầu vào hoặc điện trở tham chiếu và giá trị không âm cho điện trở hồi tiếp.",
+  "invalidInvertingGain": "Hãy nhập độ lợi đảo nhỏ hơn hoặc bằng 0.",
+  "invalidNonInvertingGain": "Hãy nhập độ lợi không đảo lớn hơn hoặc bằng 1.",
+  "invalidVoltages": "Hãy nhập số vào từng ô điện áp.",
+  "invalidLimits": "Giới hạn dưới của đầu ra phải nhỏ hơn giới hạn trên.",
+  "calculationRange": "Các giá trị nằm ngoài phạm vi tính toán.",
+  "results": "Độ lợi và đầu ra",
+  "gain": "Độ lợi vòng kín",
+  "idealOutput": "Đầu ra lý tưởng",
+  "limitedOutput": "Đầu ra sau khi giới hạn",
+  "withinLimits": "Nằm trong dải điện áp đầu ra",
+  "clipsLow": "Bị xén ở giới hạn dưới",
+  "clipsHigh": "Bị xén ở giới hạn trên",
+  "exactFeedback": "Giá trị điện trở hồi tiếp cần dùng"
+}

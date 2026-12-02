@@ -42598,6 +42598,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "op-amp-gain-calculator",
+    language: "ar",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "de",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "en",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "es",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "fr",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "he",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "hi",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "id",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "it",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "ja",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "ko",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "ms",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "nl",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "no",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "pl",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "pt",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "ru",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "sv",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "th",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "tr",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "vi",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "op-amp-gain-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "openapi-diff",
     language: "ar",
   },

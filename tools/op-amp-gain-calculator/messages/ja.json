@@ -1,0 +1,39 @@
+{
+  "circuit": "増幅回路",
+  "topology": "回路方式",
+  "topologies": {
+    "inverting": "反転増幅回路",
+    "nonInverting": "非反転増幅回路",
+    "follower": "ボルテージフォロワ"
+  },
+  "reset": "リセット",
+  "mode": "計算する項目",
+  "modes": {
+    "gain": "閉ループ利得",
+    "feedback": "帰還抵抗値"
+  },
+  "inputResistor": "入力抵抗",
+  "groundResistor": "基準側抵抗",
+  "feedbackResistor": "帰還抵抗",
+  "unit": "{quantity}の単位",
+  "targetGain": "目標利得",
+  "inputVoltage": "入力電圧",
+  "referenceVoltage": "基準電圧",
+  "swing": "出力電圧スイングの範囲",
+  "low": "下限",
+  "high": "上限",
+  "invalidResistors": "入力抵抗または基準側抵抗には正の値を、帰還抵抗には 0 以上の値を入力してください。",
+  "invalidInvertingGain": "反転利得は 0 以下の値を入力してください。",
+  "invalidNonInvertingGain": "非反転利得は 1 以上の値を入力してください。",
+  "invalidVoltages": "すべての電圧欄に数値を入力してください。",
+  "invalidLimits": "出力の下限は上限より小さくしてください。",
+  "calculationRange": "入力値が計算可能な範囲を超えています。",
+  "results": "利得と出力",
+  "gain": "閉ループ利得",
+  "idealOutput": "理想出力",
+  "limitedOutput": "制限後の出力",
+  "withinLimits": "出力電圧スイングの範囲内",
+  "clipsLow": "下限でクリップ",
+  "clipsHigh": "上限でクリップ",
+  "exactFeedback": "必要な帰還抵抗値"
+}

@@ -2319,6 +2319,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Kalkulator Gandaan Penguat Kendalian",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "Perbandingan Perubahan OpenAPI",
     slug: "openapi-diff",
   },

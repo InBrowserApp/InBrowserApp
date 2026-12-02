@@ -1,0 +1,39 @@
+{
+  "circuit": "Circuito amplificador",
+  "topology": "Circuito",
+  "topologies": {
+    "inverting": "Amplificador inversor",
+    "nonInverting": "Amplificador no inversor",
+    "follower": "Seguidor de tensión"
+  },
+  "reset": "Restablecer",
+  "mode": "Calcular",
+  "modes": {
+    "gain": "Ganancia en lazo cerrado",
+    "feedback": "Resistencia de realimentación"
+  },
+  "inputResistor": "Resistencia de entrada",
+  "groundResistor": "Resistencia de referencia",
+  "feedbackResistor": "Resistencia de realimentación",
+  "unit": "Unidad de {quantity}",
+  "targetGain": "Ganancia deseada",
+  "inputVoltage": "Tensión de entrada",
+  "referenceVoltage": "Tensión de referencia",
+  "swing": "Límites de excursión de salida",
+  "low": "Límite inferior",
+  "high": "Límite superior",
+  "invalidResistors": "Introduce una resistencia de entrada o de referencia positiva y una resistencia de realimentación mayor o igual que cero.",
+  "invalidInvertingGain": "Introduce una ganancia inversora menor o igual que 0.",
+  "invalidNonInvertingGain": "Introduce una ganancia no inversora mayor o igual que 1.",
+  "invalidVoltages": "Introduce un valor numérico para cada tensión.",
+  "invalidLimits": "El límite inferior de salida debe ser menor que el superior.",
+  "calculationRange": "Los valores están fuera del intervalo de cálculo.",
+  "results": "Ganancia y salida",
+  "gain": "Ganancia en lazo cerrado",
+  "idealOutput": "Salida ideal",
+  "limitedOutput": "Salida limitada",
+  "withinLimits": "Dentro de los límites de salida",
+  "clipsLow": "Recorte en el límite inferior",
+  "clipsHigh": "Recorte en el límite superior",
+  "exactFeedback": "Resistencia de realimentación necesaria"
+}

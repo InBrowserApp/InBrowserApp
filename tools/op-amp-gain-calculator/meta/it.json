@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di guadagno per amplificatori operazionali",
+  "description": "Calcola il guadagno invertente e non invertente, trova la resistenza di retroazione per il guadagno desiderato e verifica l’escursione della tensione di uscita."
+}

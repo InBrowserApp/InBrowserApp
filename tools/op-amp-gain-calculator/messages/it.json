@@ -1,0 +1,39 @@
+{
+  "circuit": "Circuito amplificatore",
+  "topology": "Circuito",
+  "topologies": {
+    "inverting": "Amplificatore invertente",
+    "nonInverting": "Amplificatore non invertente",
+    "follower": "Inseguitore di tensione"
+  },
+  "reset": "Ripristina",
+  "mode": "Calcola",
+  "modes": {
+    "gain": "Guadagno ad anello chiuso",
+    "feedback": "Resistenza di retroazione"
+  },
+  "inputResistor": "Resistenza d’ingresso",
+  "groundResistor": "Resistenza di riferimento",
+  "feedbackResistor": "Resistenza di retroazione",
+  "unit": "Unità per {quantity}",
+  "targetGain": "Guadagno desiderato",
+  "inputVoltage": "Tensione d’ingresso",
+  "referenceVoltage": "Tensione di riferimento",
+  "swing": "Limiti di escursione dell’uscita",
+  "low": "Limite inferiore",
+  "high": "Limite superiore",
+  "invalidResistors": "Inserisci una resistenza d’ingresso o di riferimento positiva e una resistenza di retroazione maggiore o uguale a zero.",
+  "invalidInvertingGain": "Inserisci un guadagno invertente minore o uguale a 0.",
+  "invalidNonInvertingGain": "Inserisci un guadagno non invertente maggiore o uguale a 1.",
+  "invalidVoltages": "Inserisci un valore numerico per ogni tensione.",
+  "invalidLimits": "Il limite inferiore dell’uscita deve essere minore di quello superiore.",
+  "calculationRange": "I valori sono fuori dall’intervallo di calcolo.",
+  "results": "Guadagno e uscita",
+  "gain": "Guadagno ad anello chiuso",
+  "idealOutput": "Uscita ideale",
+  "limitedOutput": "Uscita limitata",
+  "withinLimits": "Entro i limiti di uscita",
+  "clipsLow": "Saturazione al limite inferiore",
+  "clipsHigh": "Saturazione al limite superiore",
+  "exactFeedback": "Resistenza di retroazione necessaria"
+}

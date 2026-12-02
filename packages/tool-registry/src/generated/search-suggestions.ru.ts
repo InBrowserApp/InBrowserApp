@@ -2319,6 +2319,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Калькулятор усиления ОУ",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "Сравнение спецификаций OpenAPI",
     slug: "openapi-diff",
   },

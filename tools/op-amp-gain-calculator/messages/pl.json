@@ -1,0 +1,39 @@
+{
+  "circuit": "Układ wzmacniacza",
+  "topology": "Układ",
+  "topologies": {
+    "inverting": "Wzmacniacz odwracający",
+    "nonInverting": "Wzmacniacz nieodwracający",
+    "follower": "Wtórnik napięciowy"
+  },
+  "reset": "Przywróć ustawienia",
+  "mode": "Oblicz",
+  "modes": {
+    "gain": "Wzmocnienie w pętli zamkniętej",
+    "feedback": "Rezystancja sprzężenia zwrotnego"
+  },
+  "inputResistor": "Rezystor wejściowy",
+  "groundResistor": "Rezystor do napięcia odniesienia",
+  "feedbackResistor": "Rezystor sprzężenia zwrotnego",
+  "unit": "Jednostka pola {quantity}",
+  "targetGain": "Docelowe wzmocnienie",
+  "inputVoltage": "Napięcie wejściowe",
+  "referenceVoltage": "Napięcie odniesienia",
+  "swing": "Zakres napięcia wyjściowego",
+  "low": "Dolna granica",
+  "high": "Górna granica",
+  "invalidResistors": "Podaj dodatnią rezystancję wejściową lub rezystancję do napięcia odniesienia oraz nieujemną rezystancję sprzężenia zwrotnego.",
+  "invalidInvertingGain": "Wpisz wzmocnienie odwracające nie większe niż 0.",
+  "invalidNonInvertingGain": "Wpisz wzmocnienie nieodwracające co najmniej 1.",
+  "invalidVoltages": "Wpisz wartość każdego napięcia.",
+  "invalidLimits": "Dolna granica napięcia wyjściowego musi być niższa od górnej.",
+  "calculationRange": "Wartości wykraczają poza zakres obliczeń.",
+  "results": "Wzmocnienie i wyjście",
+  "gain": "Wzmocnienie w pętli zamkniętej",
+  "idealOutput": "Idealne napięcie wyjściowe",
+  "limitedOutput": "Napięcie wyjściowe po ograniczeniu",
+  "withinLimits": "Napięcie wyjściowe mieści się w zakresie",
+  "clipsLow": "Napięcie ograniczone do dolnej granicy",
+  "clipsHigh": "Napięcie ograniczone do górnej granicy",
+  "exactFeedback": "Wymagana rezystancja sprzężenia zwrotnego"
+}

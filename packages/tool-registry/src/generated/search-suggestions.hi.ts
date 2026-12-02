@@ -2319,6 +2319,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "ऑप-एम्प गेन कैलकुलेटर",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "OpenAPI डिफ़ टूल",
     slug: "openapi-diff",
   },

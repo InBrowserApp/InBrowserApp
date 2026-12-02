@@ -2319,6 +2319,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "İşlemsel Yükselteç Kazanç Hesaplayıcısı",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "OpenAPI Belirtim Karşılaştırıcısı",
     slug: "openapi-diff",
   },

@@ -1,0 +1,39 @@
+{
+  "circuit": "Förstärkarkrets",
+  "topology": "Krets",
+  "topologies": {
+    "inverting": "Inverterande förstärkare",
+    "nonInverting": "Icke-inverterande förstärkare",
+    "follower": "Spänningsföljare"
+  },
+  "reset": "Återställ",
+  "mode": "Beräkna",
+  "modes": {
+    "gain": "Återkopplad förstärkning",
+    "feedback": "Återkopplingsresistans"
+  },
+  "inputResistor": "Ingångsresistor",
+  "groundResistor": "Referensresistor",
+  "feedbackResistor": "Återkopplingsresistor",
+  "unit": "Enhet för {quantity}",
+  "targetGain": "Önskad förstärkning",
+  "inputVoltage": "Inspänning",
+  "referenceVoltage": "Referensspänning",
+  "swing": "Gränser för utspänning",
+  "low": "Nedre gräns",
+  "high": "Övre gräns",
+  "invalidResistors": "Ange en positiv ingångs- eller referensresistans och en återkopplingsresistans på minst noll.",
+  "invalidInvertingGain": "Ange en förstärkning på noll eller mindre för den inverterande kopplingen.",
+  "invalidNonInvertingGain": "Ange en förstärkning på minst 1 för den icke-inverterande kopplingen.",
+  "invalidVoltages": "Ange ett tal för varje spänning.",
+  "invalidLimits": "Den nedre gränsen för utspänningen måste vara lägre än den övre.",
+  "calculationRange": "Värdena ligger utanför beräkningsområdet.",
+  "results": "Förstärkning och utspänning",
+  "gain": "Återkopplad förstärkning",
+  "idealOutput": "Ideal utspänning",
+  "limitedOutput": "Begränsad utspänning",
+  "withinLimits": "Inom utspänningens gränser",
+  "clipsLow": "Begränsas vid den nedre gränsen",
+  "clipsHigh": "Begränsas vid den övre gränsen",
+  "exactFeedback": "Nödvändig återkopplingsresistans"
+}

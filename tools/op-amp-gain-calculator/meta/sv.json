@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna förstärkning för operationsförstärkare",
+  "description": "Beräkna förstärkningen i inverterande och icke-inverterande op-förstärkarkretsar. Hitta återkopplingsresistansen för önskad förstärkning och kontrollera utspänningen mot gränsvärdena."
+}

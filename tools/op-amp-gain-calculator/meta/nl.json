@@ -1,0 +1,4 @@
+{
+  "name": "Versterking van een opamp berekenen",
+  "description": "Bereken de versterking van inverterende en niet-inverterende opamps. Vind de terugkoppelweerstand voor de gewenste versterking en controleer of de uitgangsspanning binnen het bereik blijft."
+}

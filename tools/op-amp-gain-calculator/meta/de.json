@@ -1,0 +1,4 @@
+{
+  "name": "Verstärkungsrechner für Operationsverstärker",
+  "description": "Berechnen Sie die Verstärkung invertierender und nichtinvertierender Operationsverstärker. Finden Sie den Rückkopplungswiderstand für eine Zielverstärkung und prüfen Sie den Ausgangsspannungsbereich."
+}

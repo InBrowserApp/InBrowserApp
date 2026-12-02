@@ -1,0 +1,39 @@
+{
+  "circuit": "Forsterkerkrets",
+  "topology": "Krets",
+  "topologies": {
+    "inverting": "Inverterende forsterker",
+    "nonInverting": "Ikke-inverterende forsterker",
+    "follower": "Spenningsfølger"
+  },
+  "reset": "Tilbakestill",
+  "mode": "Beregn",
+  "modes": {
+    "gain": "Forsterkning med tilbakekobling",
+    "feedback": "Tilbakekoblingsmotstand"
+  },
+  "inputResistor": "Inngangsmotstand",
+  "groundResistor": "Referansemotstand",
+  "feedbackResistor": "Tilbakekoblingsmotstand",
+  "unit": "Enhet for {quantity}",
+  "targetGain": "Ønsket forsterkning",
+  "inputVoltage": "Inngangsspenning",
+  "referenceVoltage": "Referansespenning",
+  "swing": "Grenser for utgangsspenning",
+  "low": "Nedre grense",
+  "high": "Øvre grense",
+  "invalidResistors": "Oppgi en positiv inngangs- eller referanseresistans og en tilbakekoblingsresistans på minst null.",
+  "invalidInvertingGain": "Oppgi en forsterkning på null eller mindre for den inverterende koblingen.",
+  "invalidNonInvertingGain": "Oppgi en forsterkning på minst 1 for den ikke-inverterende koblingen.",
+  "invalidVoltages": "Oppgi et tall for hver spenning.",
+  "invalidLimits": "Den nedre grensen for utgangsspenningen må være lavere enn den øvre.",
+  "calculationRange": "Verdiene ligger utenfor beregningsområdet.",
+  "results": "Forsterkning og utgangsspenning",
+  "gain": "Forsterkning med tilbakekobling",
+  "idealOutput": "Ideell utgangsspenning",
+  "limitedOutput": "Begrenset utgangsspenning",
+  "withinLimits": "Innenfor grensene for utgangsspenning",
+  "clipsLow": "Begrenses ved nedre grense",
+  "clipsHigh": "Begrenses ved øvre grense",
+  "exactFeedback": "Nødvendig tilbakekoblingsmotstand"
+}

@@ -1,0 +1,39 @@
+{
+  "circuit": "放大电路",
+  "topology": "电路类型",
+  "topologies": {
+    "inverting": "反相放大器",
+    "nonInverting": "同相放大器",
+    "follower": "电压跟随器"
+  },
+  "reset": "重置",
+  "mode": "计算项目",
+  "modes": {
+    "gain": "闭环增益",
+    "feedback": "反馈电阻"
+  },
+  "inputResistor": "输入电阻",
+  "groundResistor": "参考电阻",
+  "feedbackResistor": "反馈电阻",
+  "unit": "{quantity}单位",
+  "targetGain": "目标增益",
+  "inputVoltage": "输入电压",
+  "referenceVoltage": "参考电压",
+  "swing": "输出电压摆幅",
+  "low": "下限",
+  "high": "上限",
+  "invalidResistors": "输入电阻或参考电阻必须大于 0，反馈电阻可以为 0。",
+  "invalidInvertingGain": "请输入小于或等于 0 的反相增益。",
+  "invalidNonInvertingGain": "请输入大于或等于 1 的同相增益。",
+  "invalidVoltages": "请为每个电压填写数值。",
+  "invalidLimits": "输出下限必须低于上限。",
+  "calculationRange": "数值超出计算范围。",
+  "results": "增益与输出",
+  "gain": "闭环增益",
+  "idealOutput": "理想输出",
+  "limitedOutput": "限幅后的输出",
+  "withinLimits": "在输出电压摆幅内",
+  "clipsLow": "输出被限制在下限",
+  "clipsHigh": "输出被限制在上限",
+  "exactFeedback": "所需反馈电阻"
+}

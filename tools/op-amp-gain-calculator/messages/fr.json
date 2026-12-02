@@ -1,0 +1,39 @@
+{
+  "circuit": "Circuit amplificateur",
+  "topology": "Montage",
+  "topologies": {
+    "inverting": "Amplificateur inverseur",
+    "nonInverting": "Amplificateur non inverseur",
+    "follower": "Suiveur de tension"
+  },
+  "reset": "Réinitialiser",
+  "mode": "Calculer",
+  "modes": {
+    "gain": "Gain en boucle fermée",
+    "feedback": "Résistance de contre-réaction"
+  },
+  "inputResistor": "Résistance d’entrée",
+  "groundResistor": "Résistance de référence",
+  "feedbackResistor": "Résistance de contre-réaction",
+  "unit": "Unité pour {quantity}",
+  "targetGain": "Gain souhaité",
+  "inputVoltage": "Tension d’entrée",
+  "referenceVoltage": "Tension de référence",
+  "swing": "Limites d’excursion de la sortie",
+  "low": "Limite inférieure",
+  "high": "Limite supérieure",
+  "invalidResistors": "Saisissez une résistance d’entrée ou de référence strictement positive et une résistance de contre-réaction positive ou nulle.",
+  "invalidInvertingGain": "Saisissez un gain inverseur inférieur ou égal à 0.",
+  "invalidNonInvertingGain": "Saisissez un gain non inverseur supérieur ou égal à 1.",
+  "invalidVoltages": "Saisissez une valeur numérique pour chaque tension.",
+  "invalidLimits": "La limite inférieure doit être en dessous de la limite supérieure.",
+  "calculationRange": "Les valeurs sont hors de la plage de calcul.",
+  "results": "Gain et sortie",
+  "gain": "Gain en boucle fermée",
+  "idealOutput": "Sortie idéale",
+  "limitedOutput": "Sortie limitée",
+  "withinLimits": "Dans les limites de la sortie",
+  "clipsLow": "Écrêtage à la limite inférieure",
+  "clipsHigh": "Écrêtage à la limite supérieure",
+  "exactFeedback": "Résistance de contre-réaction requise"
+}
