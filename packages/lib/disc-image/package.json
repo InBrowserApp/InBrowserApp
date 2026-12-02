@@ -1,0 +1,15 @@
+{
+  "name": "@workspace/disc-image",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "seek-bzip": "catalog:"
+  },
+  "devDependencies": {
+    "vitest": "catalog:"
+  }
+}

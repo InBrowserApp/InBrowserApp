@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Välj fil",
+  "dropFiles": "Släpp filerna här",
+  "replaceFiles": "Öppna en annan avbild",
+  "working": "Läser filen…",
+  "discContents": "Skivans innehåll",
+  "root": "Rotmapp",
+  "empty": "Mappen är tom.",
+  "download": "Ladda ner",
+  "unsupportedFile": "Välj en fil i något av formaten som anges.",
+  "invalidImage": "Skivavbilden kunde inte läsas. Prova att öppna en annan ISO- eller ISZ-fil.",
+  "unsupportedFilesystem": "Dataspåret innehåller inget ISO 9660- eller UDF-filsystem som stöds.",
+  "unsupportedIsz": "Välj en ISZ-avbild som består av en enda fil och saknar lösenord.",
+  "operationFailed": "Åtgärden kunde inte slutföras. Försök igen."
+}

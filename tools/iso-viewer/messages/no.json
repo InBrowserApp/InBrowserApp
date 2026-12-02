@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Velg fil",
+  "dropFiles": "Slipp filene her",
+  "replaceFiles": "Åpne en annen avbildning",
+  "working": "Leser filen …",
+  "discContents": "Innhold på platen",
+  "root": "Rotmappe",
+  "empty": "Denne mappen er tom.",
+  "download": "Last ned",
+  "unsupportedFile": "Velg en fil i et av formatene som er oppført.",
+  "invalidImage": "Diskavbildningen kunne ikke leses. Prøv å åpne en annen ISO- eller ISZ-fil.",
+  "unsupportedFilesystem": "Dette datasporet inneholder ikke et ISO 9660- eller UDF-filsystem som støttes.",
+  "unsupportedIsz": "Velg en ISZ-avbildning som består av én fil og ikke er passordbeskyttet.",
+  "operationFailed": "Handlingen kunne ikke fullføres. Prøv igjen."
+}

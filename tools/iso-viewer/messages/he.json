@@ -1,0 +1,15 @@
+{
+  "chooseFile": "בחירת קובץ",
+  "dropFiles": "גררו קבצים לכאן",
+  "replaceFiles": "פתיחת דימוי דיסק אחר",
+  "working": "הקובץ נקרא…",
+  "discContents": "תוכן הדיסק",
+  "root": "תיקיית השורש",
+  "empty": "התיקייה ריקה.",
+  "download": "הורדה",
+  "unsupportedFile": "בחרו קובץ באחד הפורמטים המפורטים.",
+  "invalidImage": "לא ניתן לקרוא את תמונת התקליטור. נסו לפתוח קובץ ISO או ISZ אחר.",
+  "unsupportedFilesystem": "ברצועת הנתונים לא נמצאה מערכת קבצים נתמכת מסוג ISO 9660 או UDF.",
+  "unsupportedIsz": "בחרו דימוי ISZ בקובץ יחיד וללא סיסמה.",
+  "operationFailed": "לא ניתן להשלים את הפעולה. נסו שוב."
+}

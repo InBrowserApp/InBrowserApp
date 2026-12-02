@@ -1498,6 +1498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "isbn-validator",
   },
   {
+    category: "developer",
+    name: "ISO・ISZビューアー",
+    slug: "iso-viewer",
+  },
+  {
     category: "time",
     name: "ISO週番号計算ツール",
     slug: "iso-week-number-calculator",

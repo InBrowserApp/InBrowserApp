@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Scegli un file",
+  "dropFiles": "Trascina qui i file",
+  "replaceFiles": "Apri un’altra immagine",
+  "working": "Lettura del file…",
+  "discContents": "Contenuto del disco",
+  "root": "Cartella principale",
+  "empty": "Questa cartella è vuota.",
+  "download": "Scarica",
+  "unsupportedFile": "Scegli un file in uno dei formati indicati.",
+  "invalidImage": "Impossibile leggere questa immagine disco. Prova ad aprire un altro file ISO o ISZ.",
+  "unsupportedFilesystem": "Questa traccia dati non contiene un file system ISO 9660 o UDF supportato.",
+  "unsupportedIsz": "Scegli un’immagine ISZ in un singolo file senza password.",
+  "operationFailed": "Impossibile completare l’operazione. Riprova."
+}

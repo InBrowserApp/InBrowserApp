@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Choose file",
+  "dropFiles": "Drop files here",
+  "replaceFiles": "Open another image",
+  "working": "Reading file…",
+  "discContents": "Disc contents",
+  "root": "Root folder",
+  "empty": "This folder is empty.",
+  "download": "Download",
+  "unsupportedFile": "Choose a file in one of the listed formats.",
+  "invalidImage": "This disc image could not be read. Try opening another ISO or ISZ file.",
+  "unsupportedFilesystem": "This data track does not contain a supported ISO 9660 or UDF file system.",
+  "unsupportedIsz": "Choose a single-file ISZ image without a password.",
+  "operationFailed": "The operation could not finish. Try again."
+}

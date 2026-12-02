@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Bestand kiezen",
+  "dropFiles": "Sleep bestanden hierheen",
+  "replaceFiles": "Andere schijfkopie openen",
+  "working": "Bestand lezen…",
+  "discContents": "Inhoud van de schijf",
+  "root": "Hoofdmap",
+  "empty": "Deze map is leeg.",
+  "download": "Downloaden",
+  "unsupportedFile": "Kies een bestand in een van de vermelde formaten.",
+  "invalidImage": "Deze schijfkopie kan niet worden gelezen. Probeer een ander ISO- of ISZ-bestand te openen.",
+  "unsupportedFilesystem": "Dit gegevensspoor bevat geen ondersteund ISO 9660- of UDF-bestandssysteem.",
+  "unsupportedIsz": "Kies een ISZ-schijfkopie die uit één bestand bestaat en geen wachtwoord heeft.",
+  "operationFailed": "De bewerking kon niet worden voltooid. Probeer het opnieuw."
+}

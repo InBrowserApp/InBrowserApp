@@ -56,6 +56,7 @@ export {
   Database,
   Compass,
   Copy,
+  Disc3,
   Download,
   Drum,
   Eraser,

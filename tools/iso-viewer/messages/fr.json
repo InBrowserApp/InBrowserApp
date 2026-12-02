@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Choisir un fichier",
+  "dropFiles": "Déposez les fichiers ici",
+  "replaceFiles": "Ouvrir une autre image",
+  "working": "Lecture du fichier…",
+  "discContents": "Contenu du disque",
+  "root": "Dossier racine",
+  "empty": "Ce dossier est vide.",
+  "download": "Télécharger",
+  "unsupportedFile": "Choisissez un fichier dans l’un des formats indiqués.",
+  "invalidImage": "Cette image disque n’a pas pu être lue. Essayez d’ouvrir un autre fichier ISO ou ISZ.",
+  "unsupportedFilesystem": "Cette piste de données ne contient aucun système de fichiers ISO 9660 ou UDF compatible.",
+  "unsupportedIsz": "Choisissez une image ISZ en un seul fichier sans mot de passe.",
+  "operationFailed": "L’opération n’a pas abouti. Réessayez."
+}

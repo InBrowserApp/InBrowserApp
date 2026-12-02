@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Dosya seç",
+  "dropFiles": "Dosyaları buraya bırakın",
+  "replaceFiles": "Başka bir disk kalıbı aç",
+  "working": "Dosya okunuyor…",
+  "discContents": "Disk içeriği",
+  "root": "Kök klasör",
+  "empty": "Bu klasör boş.",
+  "download": "İndir",
+  "unsupportedFile": "Listelenen biçimlerden birinde dosya seçin.",
+  "invalidImage": "Bu disk kalıbı okunamadı. Başka bir ISO veya ISZ dosyası açmayı deneyin.",
+  "unsupportedFilesystem": "Bu veri izi, desteklenen bir ISO 9660 veya UDF dosya sistemi içermiyor.",
+  "unsupportedIsz": "Tek dosyadan oluşan, parola korumasız bir ISZ kalıbı seçin.",
+  "operationFailed": "İşlem tamamlanamadı. Yeniden deneyin."
+}
