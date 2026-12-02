@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON till CSV-konverterare",
+  "description": "Exportera attribut från ett GeoJSON-objekt av typen Feature eller FeatureCollection till CSV. Förhandsgranska attributtabellen och ladda ned en UTF-8-fil med en rad per objekt."
+}

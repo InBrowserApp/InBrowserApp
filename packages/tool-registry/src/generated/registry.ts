@@ -30637,6 +30637,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "geojson-to-csv-converter",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "geojson",
+      "csv",
+      "attribute table",
+      "feature properties",
+      "convert",
+      "export",
+      "gis",
+      "spreadsheet",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل GeoJSON إلى CSV",
+        description:
+          "صدّر خصائص معلم أو مجموعة معالم بتنسيق GeoJSON إلى CSV. عاين جدول السمات ونزّل ملفًا بترميز UTF-8 يحتوي على صف لكل معلم.",
+      },
+      de: {
+        name: "GeoJSON-zu-CSV-Konverter",
+        description:
+          "Exportiere die Eigenschaften eines GeoJSON-Features oder einer FeatureCollection als CSV. Prüfe die Attributtabelle und lade eine UTF-8-Datei mit einer Zeile je Objekt herunter.",
+      },
+      en: {
+        name: "GeoJSON to CSV Converter",
+        description:
+          "Export properties from a GeoJSON Feature or FeatureCollection to CSV. Preview the attribute table and download a UTF-8 file with one row per feature.",
+      },
+      es: {
+        name: "Conversor de GeoJSON a CSV",
+        description:
+          "Exporta a CSV las propiedades de un objeto GeoJSON Feature o FeatureCollection. Revisa la vista previa de la tabla de atributos y descarga un archivo UTF-8 con una fila por entidad.",
+      },
+      fr: {
+        name: "Convertisseur GeoJSON en CSV",
+        description:
+          "Exportez les propriétés d’un objet GeoJSON Feature ou FeatureCollection en CSV. Affichez la table attributaire et téléchargez un fichier UTF-8 avec une ligne par entité.",
+      },
+      he: {
+        name: "ממיר GeoJSON ל־CSV",
+        description:
+          "ייצאו מאפיינים מישות או מאוסף ישויות בפורמט GeoJSON לקובץ CSV. בדקו את התצוגה המקדימה של טבלת המאפיינים והורידו קובץ בקידוד UTF-8 עם שורה לכל ישות.",
+      },
+      hi: {
+        name: "GeoJSON से CSV कन्वर्टर",
+        description:
+          "GeoJSON Feature या FeatureCollection की विशेषताएँ CSV में निर्यात करें। तालिका का पूर्वावलोकन देखें और हर फ़ीचर के लिए एक पंक्ति वाली UTF-8 फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter GeoJSON ke CSV",
+        description:
+          "Ekspor atribut dari Feature atau FeatureCollection GeoJSON ke CSV. Lihat pratinjau tabel atribut dan unduh berkas UTF-8 dengan satu baris per fitur.",
+      },
+      it: {
+        name: "Convertitore da GeoJSON a CSV",
+        description:
+          "Esporta in CSV le proprietà di un oggetto GeoJSON Feature o FeatureCollection. Controlla l’anteprima della tabella degli attributi e scarica un file UTF-8 con una riga per elemento.",
+      },
+      ja: {
+        name: "GeoJSON → CSV 変換",
+        description:
+          "GeoJSON の Feature または FeatureCollection のプロパティを CSV に出力します。属性テーブルをプレビューし、フィーチャごとに 1 行の UTF-8 ファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "GeoJSON → CSV 변환기",
+        description:
+          "GeoJSON Feature 또는 FeatureCollection의 속성을 CSV로 내보냅니다. 속성 테이블을 미리 보고 피처마다 한 행씩 포함된 UTF-8 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar GeoJSON kepada CSV",
+        description:
+          "Eksport atribut daripada Feature atau FeatureCollection GeoJSON kepada CSV. Pratonton jadual atribut dan muat turun fail UTF-8 dengan satu baris bagi setiap ciri.",
+      },
+      nl: {
+        name: "GeoJSON naar CSV-converter",
+        description:
+          "Exporteer de eigenschappen van een GeoJSON Feature of FeatureCollection naar CSV. Bekijk de attributentabel en download een UTF-8-bestand met één rij per object.",
+      },
+      no: {
+        name: "GeoJSON til CSV-konverterer",
+        description:
+          "Eksporter egenskaper fra et GeoJSON-objekt av typen Feature eller FeatureCollection til CSV. Forhåndsvis attributtabellen, og last ned en UTF-8-fil med én rad per objekt.",
+      },
+      pl: {
+        name: "Konwerter GeoJSON na CSV",
+        description:
+          "Eksportuj atrybuty obiektu Feature lub kolekcji FeatureCollection z GeoJSON do CSV. Sprawdź tabelę atrybutów i pobierz plik UTF-8 z jednym wierszem na obiekt.",
+      },
+      pt: {
+        name: "Conversor de GeoJSON para CSV",
+        description:
+          "Exporte as propriedades de um objeto GeoJSON Feature ou FeatureCollection para CSV. Confira a prévia da tabela de atributos e baixe um arquivo UTF-8 com uma linha por feição.",
+      },
+      ru: {
+        name: "Конвертер GeoJSON в CSV",
+        description:
+          "Экспортируйте атрибуты объекта Feature или коллекции FeatureCollection из GeoJSON в CSV. Проверьте таблицу атрибутов и скачайте файл UTF-8 с одной строкой на объект.",
+      },
+      sv: {
+        name: "GeoJSON till CSV-konverterare",
+        description:
+          "Exportera attribut från ett GeoJSON-objekt av typen Feature eller FeatureCollection till CSV. Förhandsgranska attributtabellen och ladda ned en UTF-8-fil med en rad per objekt.",
+      },
+      th: {
+        name: "เครื่องมือแปลง GeoJSON เป็น CSV",
+        description:
+          "ส่งออกแอตทริบิวต์จาก GeoJSON แบบ Feature หรือ FeatureCollection เป็น CSV ดูตัวอย่างตารางแอตทริบิวต์แล้วดาวน์โหลดไฟล์ UTF-8 ที่มีหนึ่งแถวต่อฟีเจอร์",
+      },
+      tr: {
+        name: "GeoJSON’dan CSV’ye Dönüştürücü",
+        description:
+          "GeoJSON Feature veya FeatureCollection özniteliklerini CSV’ye aktarın. Öznitelik tablosunu önizleyin ve her coğrafi detay için bir satır içeren UTF-8 dosyasını indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi GeoJSON sang CSV",
+        description:
+          "Xuất thuộc tính từ GeoJSON Feature hoặc FeatureCollection sang CSV. Xem trước bảng thuộc tính và tải tệp UTF-8, với mỗi đối tượng trên một hàng.",
+      },
+      "zh-CN": {
+        name: "GeoJSON 转 CSV 转换器",
+        description:
+          "将 GeoJSON Feature 或 FeatureCollection 的属性导出为 CSV。预览属性表并下载 UTF-8 文件，每个要素占一行。",
+      },
+      "zh-TW": {
+        name: "GeoJSON 轉 CSV 轉換器",
+        description:
+          "將 GeoJSON Feature 或 FeatureCollection 的屬性匯出為 CSV。預覽屬性表並下載 UTF-8 檔案，每個圖徵佔一列。",
+      },
+    },
+    relatedGroups: ["geojson-data", "geospatial-conversion"],
+    relatedTools: [
+      "geojson-viewer",
+      "json-to-csv-converter",
+      "geojson-validator",
+    ],
+  },
+  {
     slug: "geojson-validator",
     category: "geo",
     secondaryCategories: ["json"],
@@ -122860,6 +122999,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "geojson-viewer",
       "geojson-validator",
       "shapefile-geojson-converter",
+    ],
+  },
+  "geojson-to-csv-converter": {
+    slug: "geojson-to-csv-converter",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "geojson",
+      "csv",
+      "attribute table",
+      "feature properties",
+      "convert",
+      "export",
+      "gis",
+      "spreadsheet",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل GeoJSON إلى CSV",
+        description:
+          "صدّر خصائص معلم أو مجموعة معالم بتنسيق GeoJSON إلى CSV. عاين جدول السمات ونزّل ملفًا بترميز UTF-8 يحتوي على صف لكل معلم.",
+      },
+      de: {
+        name: "GeoJSON-zu-CSV-Konverter",
+        description:
+          "Exportiere die Eigenschaften eines GeoJSON-Features oder einer FeatureCollection als CSV. Prüfe die Attributtabelle und lade eine UTF-8-Datei mit einer Zeile je Objekt herunter.",
+      },
+      en: {
+        name: "GeoJSON to CSV Converter",
+        description:
+          "Export properties from a GeoJSON Feature or FeatureCollection to CSV. Preview the attribute table and download a UTF-8 file with one row per feature.",
+      },
+      es: {
+        name: "Conversor de GeoJSON a CSV",
+        description:
+          "Exporta a CSV las propiedades de un objeto GeoJSON Feature o FeatureCollection. Revisa la vista previa de la tabla de atributos y descarga un archivo UTF-8 con una fila por entidad.",
+      },
+      fr: {
+        name: "Convertisseur GeoJSON en CSV",
+        description:
+          "Exportez les propriétés d’un objet GeoJSON Feature ou FeatureCollection en CSV. Affichez la table attributaire et téléchargez un fichier UTF-8 avec une ligne par entité.",
+      },
+      he: {
+        name: "ממיר GeoJSON ל־CSV",
+        description:
+          "ייצאו מאפיינים מישות או מאוסף ישויות בפורמט GeoJSON לקובץ CSV. בדקו את התצוגה המקדימה של טבלת המאפיינים והורידו קובץ בקידוד UTF-8 עם שורה לכל ישות.",
+      },
+      hi: {
+        name: "GeoJSON से CSV कन्वर्टर",
+        description:
+          "GeoJSON Feature या FeatureCollection की विशेषताएँ CSV में निर्यात करें। तालिका का पूर्वावलोकन देखें और हर फ़ीचर के लिए एक पंक्ति वाली UTF-8 फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter GeoJSON ke CSV",
+        description:
+          "Ekspor atribut dari Feature atau FeatureCollection GeoJSON ke CSV. Lihat pratinjau tabel atribut dan unduh berkas UTF-8 dengan satu baris per fitur.",
+      },
+      it: {
+        name: "Convertitore da GeoJSON a CSV",
+        description:
+          "Esporta in CSV le proprietà di un oggetto GeoJSON Feature o FeatureCollection. Controlla l’anteprima della tabella degli attributi e scarica un file UTF-8 con una riga per elemento.",
+      },
+      ja: {
+        name: "GeoJSON → CSV 変換",
+        description:
+          "GeoJSON の Feature または FeatureCollection のプロパティを CSV に出力します。属性テーブルをプレビューし、フィーチャごとに 1 行の UTF-8 ファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "GeoJSON → CSV 변환기",
+        description:
+          "GeoJSON Feature 또는 FeatureCollection의 속성을 CSV로 내보냅니다. 속성 테이블을 미리 보고 피처마다 한 행씩 포함된 UTF-8 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar GeoJSON kepada CSV",
+        description:
+          "Eksport atribut daripada Feature atau FeatureCollection GeoJSON kepada CSV. Pratonton jadual atribut dan muat turun fail UTF-8 dengan satu baris bagi setiap ciri.",
+      },
+      nl: {
+        name: "GeoJSON naar CSV-converter",
+        description:
+          "Exporteer de eigenschappen van een GeoJSON Feature of FeatureCollection naar CSV. Bekijk de attributentabel en download een UTF-8-bestand met één rij per object.",
+      },
+      no: {
+        name: "GeoJSON til CSV-konverterer",
+        description:
+          "Eksporter egenskaper fra et GeoJSON-objekt av typen Feature eller FeatureCollection til CSV. Forhåndsvis attributtabellen, og last ned en UTF-8-fil med én rad per objekt.",
+      },
+      pl: {
+        name: "Konwerter GeoJSON na CSV",
+        description:
+          "Eksportuj atrybuty obiektu Feature lub kolekcji FeatureCollection z GeoJSON do CSV. Sprawdź tabelę atrybutów i pobierz plik UTF-8 z jednym wierszem na obiekt.",
+      },
+      pt: {
+        name: "Conversor de GeoJSON para CSV",
+        description:
+          "Exporte as propriedades de um objeto GeoJSON Feature ou FeatureCollection para CSV. Confira a prévia da tabela de atributos e baixe um arquivo UTF-8 com uma linha por feição.",
+      },
+      ru: {
+        name: "Конвертер GeoJSON в CSV",
+        description:
+          "Экспортируйте атрибуты объекта Feature или коллекции FeatureCollection из GeoJSON в CSV. Проверьте таблицу атрибутов и скачайте файл UTF-8 с одной строкой на объект.",
+      },
+      sv: {
+        name: "GeoJSON till CSV-konverterare",
+        description:
+          "Exportera attribut från ett GeoJSON-objekt av typen Feature eller FeatureCollection till CSV. Förhandsgranska attributtabellen och ladda ned en UTF-8-fil med en rad per objekt.",
+      },
+      th: {
+        name: "เครื่องมือแปลง GeoJSON เป็น CSV",
+        description:
+          "ส่งออกแอตทริบิวต์จาก GeoJSON แบบ Feature หรือ FeatureCollection เป็น CSV ดูตัวอย่างตารางแอตทริบิวต์แล้วดาวน์โหลดไฟล์ UTF-8 ที่มีหนึ่งแถวต่อฟีเจอร์",
+      },
+      tr: {
+        name: "GeoJSON’dan CSV’ye Dönüştürücü",
+        description:
+          "GeoJSON Feature veya FeatureCollection özniteliklerini CSV’ye aktarın. Öznitelik tablosunu önizleyin ve her coğrafi detay için bir satır içeren UTF-8 dosyasını indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi GeoJSON sang CSV",
+        description:
+          "Xuất thuộc tính từ GeoJSON Feature hoặc FeatureCollection sang CSV. Xem trước bảng thuộc tính và tải tệp UTF-8, với mỗi đối tượng trên một hàng.",
+      },
+      "zh-CN": {
+        name: "GeoJSON 转 CSV 转换器",
+        description:
+          "将 GeoJSON Feature 或 FeatureCollection 的属性导出为 CSV。预览属性表并下载 UTF-8 文件，每个要素占一行。",
+      },
+      "zh-TW": {
+        name: "GeoJSON 轉 CSV 轉換器",
+        description:
+          "將 GeoJSON Feature 或 FeatureCollection 的屬性匯出為 CSV。預覽屬性表並下載 UTF-8 檔案，每個圖徵佔一列。",
+      },
+    },
+    relatedGroups: ["geojson-data", "geospatial-conversion"],
+    relatedTools: [
+      "geojson-viewer",
+      "json-to-csv-converter",
+      "geojson-validator",
     ],
   },
   "geojson-validator": {

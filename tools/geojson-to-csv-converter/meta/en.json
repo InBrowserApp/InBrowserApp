@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON to CSV Converter",
+  "description": "Export properties from a GeoJSON Feature or FeatureCollection to CSV. Preview the attribute table and download a UTF-8 file with one row per feature."
+}

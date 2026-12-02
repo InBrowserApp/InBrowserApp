@@ -1,0 +1,23 @@
+{
+  "open": "打开 GeoJSON",
+  "replace": "更换文件",
+  "clear": "关闭文件",
+  "reader": "GeoJSON 转 CSV 转换器",
+  "privacy": "数据始终保留在此设备上。",
+  "focus": "专注模式",
+  "exitFocus": "退出专注模式",
+  "releaseFile": "松开以打开此文件",
+  "input": "GeoJSON 输入",
+  "paste": "粘贴 GeoJSON Feature 或 FeatureCollection",
+  "example": "试用示例",
+  "convert": "转换为 CSV",
+  "converting": "正在读取要素属性…",
+  "invalid": "请输入包含有效属性的 GeoJSON Feature 或 FeatureCollection。",
+  "noProperties": "未找到要素属性。请打开包含待导出属性的 GeoJSON。",
+  "preview": "属性表预览",
+  "rows": "行",
+  "columns": "列",
+  "limited": "显示前 {count} 行。下载文件包含所有行。",
+  "download": "下载 CSV",
+  "escapeFormulas": "转义电子表格公式"
+}

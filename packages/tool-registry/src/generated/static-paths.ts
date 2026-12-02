@@ -21438,6 +21438,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "geojson-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "geojson-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "geojson-validator",
     language: "ar",
   },

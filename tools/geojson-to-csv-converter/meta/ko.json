@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON → CSV 변환기",
+  "description": "GeoJSON Feature 또는 FeatureCollection의 속성을 CSV로 내보냅니다. 속성 테이블을 미리 보고 피처마다 한 행씩 포함된 UTF-8 파일을 다운로드하세요."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi GeoJSON sang CSV",
+  "description": "Xuất thuộc tính từ GeoJSON Feature hoặc FeatureCollection sang CSV. Xem trước bảng thuộc tính và tải tệp UTF-8, với mỗi đối tượng trên một hàng."
+}

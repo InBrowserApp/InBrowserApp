@@ -1,0 +1,23 @@
+{
+  "open": "Mở GeoJSON",
+  "replace": "Thay tệp",
+  "clear": "Đóng tệp",
+  "reader": "Trình chuyển đổi GeoJSON sang CSV",
+  "privacy": "Dữ liệu được giữ trên thiết bị của bạn.",
+  "focus": "Chế độ tập trung",
+  "exitFocus": "Thoát chế độ tập trung",
+  "releaseFile": "Thả để mở tệp này",
+  "input": "Dữ liệu GeoJSON",
+  "paste": "Dán Feature hoặc FeatureCollection của GeoJSON",
+  "example": "Dùng thử ví dụ",
+  "convert": "Chuyển sang CSV",
+  "converting": "Đang đọc thuộc tính của các đối tượng…",
+  "invalid": "Nhập Feature hoặc FeatureCollection của GeoJSON có thuộc tính hợp lệ.",
+  "noProperties": "Không tìm thấy thuộc tính nào. Hãy mở GeoJSON có thuộc tính để xuất.",
+  "preview": "Bản xem trước bảng thuộc tính",
+  "rows": "Số hàng",
+  "columns": "Số cột",
+  "limited": "Đang hiển thị {count} hàng đầu tiên. Tệp tải xuống chứa tất cả các hàng.",
+  "download": "Tải CSV",
+  "escapeFormulas": "Ngăn bảng tính thực thi công thức"
+}

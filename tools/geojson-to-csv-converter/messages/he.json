@@ -1,0 +1,23 @@
+{
+  "open": "פתיחת GeoJSON",
+  "replace": "החלפת קובץ",
+  "clear": "סגירת קובץ",
+  "reader": "ממיר GeoJSON ל־CSV",
+  "privacy": "הנתונים נשארים במכשיר שלכם.",
+  "focus": "מצב מיקוד",
+  "exitFocus": "יציאה ממצב מיקוד",
+  "releaseFile": "שחררו את הקובץ כדי לפתוח אותו",
+  "input": "נתוני GeoJSON להמרה",
+  "paste": "הדביקו GeoJSON מסוג Feature או FeatureCollection",
+  "example": "טעינת דוגמה",
+  "convert": "המרה ל־CSV",
+  "converting": "מאפייני הישויות נטענים…",
+  "invalid": "הזינו GeoJSON מסוג Feature או FeatureCollection עם מאפיינים תקינים.",
+  "noProperties": "לא נמצאו מאפיינים בישויות. פתחו קובץ GeoJSON עם מאפיינים לייצוא.",
+  "preview": "תצוגה מקדימה של טבלת המאפיינים",
+  "rows": "שורות",
+  "columns": "עמודות",
+  "limited": "מוצגות השורות הראשונות של הטבלה, {count} בסך הכול. קובץ ההורדה כולל את כל השורות.",
+  "download": "הורדת CSV",
+  "escapeFormulas": "ייצוא נוסחאות כטקסט"
+}

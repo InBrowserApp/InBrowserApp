@@ -117,6 +117,22 @@ export function parseCsv(
   }
 }
 
+export function serializeCsvRow(
+  fields: readonly (string | undefined)[],
+  delimiter: string
+) {
+  return fields
+    .map((field = "") => {
+      // Quoting other common separators also keeps dialect detection stable on reimport.
+      const quote =
+        (fields.length === 1 && field === "") ||
+        /[,;|\t"\r\n]/.test(field) ||
+        field !== field.trim()
+      return quote ? `"${field.replaceAll('"', '""')}"` : field
+    })
+    .join(delimiter)
+}
+
 export function serializeCsv(
   rows: string[][],
   columns: number[] | undefined,
@@ -126,16 +142,7 @@ export function serializeCsv(
   const records = rows.map((row) => {
     const fields = columns ? columns.map((column) => row[column]) : row
     while (fields.at(-1) === undefined && fields.length > 1) fields.pop()
-    return fields
-      .map((field = "") => {
-        // Quoting other common separators also keeps dialect detection stable on reimport.
-        const quote =
-          (fields.length === 1 && field === "") ||
-          /[,;|\t"\r\n]/.test(field) ||
-          field !== field.trim()
-        return quote ? `"${field.replaceAll('"', '""')}"` : field
-      })
-      .join(delimiter)
+    return serializeCsvRow(fields, delimiter)
   })
   return (
     directive +

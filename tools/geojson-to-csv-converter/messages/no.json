@@ -1,0 +1,23 @@
+{
+  "open": "Åpne GeoJSON",
+  "replace": "Bytt fil",
+  "clear": "Lukk fil",
+  "reader": "GeoJSON til CSV-konverterer",
+  "privacy": "Dataene blir på denne enheten.",
+  "focus": "Fokusmodus",
+  "exitFocus": "Avslutt fokusmodus",
+  "releaseFile": "Slipp for å åpne filen",
+  "input": "GeoJSON-inndata",
+  "paste": "Lim inn et GeoJSON-objekt av typen Feature eller FeatureCollection",
+  "example": "Prøv et eksempel",
+  "convert": "Konverter til CSV",
+  "converting": "Leser objektegenskaper …",
+  "invalid": "Angi et GeoJSON-objekt av typen Feature eller FeatureCollection med gyldige egenskaper.",
+  "noProperties": "Fant ingen objektegenskaper. Åpne en GeoJSON-fil med attributter som kan eksporteres.",
+  "preview": "Forhåndsvisning av attributtabell",
+  "rows": "Rader",
+  "columns": "Kolonner",
+  "limited": "Viser de første {count} radene. Den nedlastede filen inneholder alle radene.",
+  "download": "Last ned CSV",
+  "escapeFormulas": "Behandle formler som tekst"
+}

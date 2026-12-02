@@ -1,0 +1,23 @@
+{
+  "open": "GeoJSON खोलें",
+  "replace": "फ़ाइल बदलें",
+  "clear": "फ़ाइल बंद करें",
+  "reader": "GeoJSON से CSV कन्वर्टर",
+  "privacy": "आपका डेटा इसी डिवाइस पर रहता है।",
+  "focus": "फ़ोकस मोड",
+  "exitFocus": "फ़ोकस मोड से बाहर निकलें",
+  "releaseFile": "फ़ाइल खोलने के लिए छोड़ें",
+  "input": "GeoJSON इनपुट",
+  "paste": "GeoJSON Feature या FeatureCollection पेस्ट करें",
+  "example": "उदाहरण आज़माएँ",
+  "convert": "CSV में बदलें",
+  "converting": "फ़ीचर की विशेषताएँ पढ़ी जा रही हैं…",
+  "invalid": "मान्य विशेषताओं वाला GeoJSON Feature या FeatureCollection डालें।",
+  "noProperties": "फ़ीचर की कोई विशेषता नहीं मिली। ऐसा GeoJSON खोलें जिसमें निर्यात करने के लिए विशेषताएँ हों।",
+  "preview": "विशेषताओं की तालिका का पूर्वावलोकन",
+  "rows": "पंक्तियाँ",
+  "columns": "कॉलम",
+  "limited": "पूर्वावलोकन में सिर्फ़ शुरुआती पंक्तियाँ दिखती हैं (कुल {count})। डाउनलोड में सभी पंक्तियाँ हैं।",
+  "download": "CSV डाउनलोड करें",
+  "escapeFormulas": "स्प्रेडशीट फ़ॉर्मूले निष्क्रिय करें"
+}

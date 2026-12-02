@@ -1,0 +1,4 @@
+{
+  "name": "GeoJSON → CSV 変換",
+  "description": "GeoJSON の Feature または FeatureCollection のプロパティを CSV に出力します。属性テーブルをプレビューし、フィーチャごとに 1 行の UTF-8 ファイルをダウンロードできます。"
+}
