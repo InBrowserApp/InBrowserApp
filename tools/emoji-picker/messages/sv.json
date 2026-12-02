@@ -1,0 +1,27 @@
+{
+  "search": "Sök emojier",
+  "clearSearch": "Rensa sökningen",
+  "categories": "Emojikategorier",
+  "groups": {
+    "smileys": "Smileys och känslor",
+    "people": "Människor och kropp",
+    "animals": "Djur och natur",
+    "food": "Mat och dryck",
+    "travel": "Resor och platser",
+    "activities": "Aktiviteter",
+    "objects": "Föremål",
+    "symbols": "Symboler",
+    "flags": "Flaggor",
+    "recent": "Nyligen kopierade"
+  },
+  "skinTone": "Hudton",
+  "tones": ["Standard", "Ljus", "Mellanljus", "Mellan", "Mellanmörk", "Mörk"],
+  "results": "Sökresultat",
+  "noResults": "Inga emojier hittades",
+  "tryAnother": "Prova ett annat namn eller sökord, eller klistra in en emoji.",
+  "noRecent": "Här visas emojier som du kopierar.",
+  "copyHint": "Välj en emoji för att kopiera den.",
+  "keyboardHint": "Använd piltangenterna för att bläddra bland emojierna.",
+  "copied": "{emoji} kopierades till urklipp",
+  "copyFailed": "Det går inte att komma åt urklipp. Markera och kopiera emojin manuellt."
+}

@@ -1,0 +1,34 @@
+{
+  "search": "Buscar emojis",
+  "clearSearch": "Borrar búsqueda",
+  "categories": "Categorías de emojis",
+  "groups": {
+    "smileys": "Caras y emociones",
+    "people": "Personas y cuerpo",
+    "animals": "Animales y naturaleza",
+    "food": "Comida y bebida",
+    "travel": "Viajes y lugares",
+    "activities": "Actividades",
+    "objects": "Objetos",
+    "symbols": "Símbolos",
+    "flags": "Banderas",
+    "recent": "Copiados recientemente"
+  },
+  "skinTone": "Tono de piel",
+  "tones": [
+    "Predeterminado",
+    "Claro",
+    "Medio claro",
+    "Medio",
+    "Medio oscuro",
+    "Oscuro"
+  ],
+  "results": "Resultados de búsqueda",
+  "noResults": "No se encontraron emojis",
+  "tryAnother": "Prueba con otro nombre o palabra clave, o pega un emoji.",
+  "noRecent": "Los emojis que copies aparecerán aquí.",
+  "copyHint": "Selecciona un emoji para copiarlo.",
+  "keyboardHint": "Usa las teclas de flecha para moverte entre los emojis.",
+  "copied": "{emoji} copiado al portapapeles",
+  "copyFailed": "El portapapeles no está disponible. Selecciona y copia el emoji manualmente."
+}

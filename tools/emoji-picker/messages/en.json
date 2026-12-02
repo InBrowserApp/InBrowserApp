@@ -1,0 +1,34 @@
+{
+  "search": "Search emoji",
+  "clearSearch": "Clear search",
+  "categories": "Emoji categories",
+  "groups": {
+    "smileys": "Smileys & emotion",
+    "people": "People & body",
+    "animals": "Animals & nature",
+    "food": "Food & drink",
+    "travel": "Travel & places",
+    "activities": "Activities",
+    "objects": "Objects",
+    "symbols": "Symbols",
+    "flags": "Flags",
+    "recent": "Recently copied"
+  },
+  "skinTone": "Skin tone",
+  "tones": [
+    "Default",
+    "Light",
+    "Medium-light",
+    "Medium",
+    "Medium-dark",
+    "Dark"
+  ],
+  "results": "Search results",
+  "noResults": "No emoji found",
+  "tryAnother": "Try a different name or keyword, or paste an emoji.",
+  "noRecent": "Emoji you copy will appear here.",
+  "copyHint": "Select an emoji to copy it.",
+  "keyboardHint": "Use the arrow keys to browse emoji.",
+  "copied": "{emoji} copied to clipboard",
+  "copyFailed": "Clipboard unavailable. Select and copy the emoji manually."
+}

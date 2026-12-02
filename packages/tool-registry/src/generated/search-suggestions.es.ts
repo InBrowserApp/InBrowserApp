@@ -893,6 +893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "text",
+    name: "Copiar y pegar emojis",
+    slug: "emoji-picker",
+  },
+  {
     category: "developer",
     name: "Conversor de .env",
     slug: "env-converter",

@@ -881,6 +881,12 @@ catalogs:
     class-variance-authority:
       specifier: ^0.7.1
       version: 0.7.1
+    cldr-annotations-derived-full:
+      specifier: 49.0.0
+      version: 49.0.0
+    cldr-annotations-full:
+      specifier: 49.0.0
+      version: 49.0.0
     clsx:
       specifier: ^2.1.1
       version: 2.1.1
@@ -935,6 +941,9 @@ catalogs:
     dxf-viewer:
       specifier: 1.0.51
       version: 1.0.51
+    emojibase-data:
+      specifier: 18.0.0
+      version: 18.0.0
     entities:
       specifier: ^9.0.0
       version: 9.0.0
@@ -3113,6 +3122,9 @@ importers:
       '@tool/email-viewer':
         specifier: workspace:*
         version: link:../../tools/email-viewer
+      '@tool/emoji-picker':
+        specifier: workspace:*
+        version: link:../../tools/emoji-picker
       '@tool/env-converter':
         specifier: workspace:*
         version: link:../../tools/env-converter
@@ -9494,6 +9506,40 @@ importers:
       astro:
         specifier: 'catalog:'
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@testing-library/react':
+        specifier: 'catalog:'
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/emoji-picker:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      cldr-annotations-derived-full:
+        specifier: 'catalog:'
+        version: 49.0.0
+      cldr-annotations-full:
+        specifier: 'catalog:'
+        version: 49.0.0
+      emojibase-data:
+        specifier: 'catalog:'
+        version: 18.0.0(emojibase@18.0.0)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -28275,6 +28321,12 @@ packages:
   class-variance-authority@0.7.1:
     resolution: {integrity: sha512-Ka+9Trutv7G8M6WT6SeiRWz792K5qEqIGEGzXKhAE6xOWAY6pPH8U+9IY3oCMv6kqTmLsv7Xh/2w2RigkePMsg==}
 
+  cldr-annotations-derived-full@49.0.0:
+    resolution: {integrity: sha512-dao837mPbiEytwUeJSEBs6lE/83mWf6v5fE/9SUMLDttkHMr0M8TPjsixkTeKSHA0u5nDGeoHOBoGzlEHAG7Aw==}
+
+  cldr-annotations-full@49.0.0:
+    resolution: {integrity: sha512-AYFll+64o58nWlCq+EEmQE1G+zyw6avVdYlsr4edLEQ3tTb7tVldu2ICD4bbCyx62cchP4j5lUtXLbFqajqgbg==}
+
   clear-cut@2.0.2:
     resolution: {integrity: sha512-WVgn/gSejQ+0aoR8ucbKIdo6icduPZW6AbWwyUmAUgxy63rUYjwa5rj/HeoNPhf0/XPrl82X8bO/hwBkSmsFtg==}
 
@@ -29018,6 +29070,15 @@ packages:
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
+
+  emojibase-data@18.0.0:
+    resolution: {integrity: sha512-TPPRRYv2zPd0jKI+pTpMquwWNZXYAsC3IVsCMeg2X8y8fEzKwOks4/5bz0YavF5r6d71aGPpb6oDnUEwSLLMoA==}
+    peerDependencies:
+      emojibase: '*'
+
+  emojibase@18.0.0:
+    resolution: {integrity: sha512-5PG+EEt5zQ9qvqdHZw61+T9iz96g+r621QS/w8jEzPg+3mjzAdjl8LPLc+e9ABv/yboNfMwEair7aK9qKnwAbQ==}
+    engines: {node: '>=20.0.0'}
 
   encodeurl@2.0.3:
     resolution: {integrity: sha512-mIteYONiEfc4xWf2F1WXovh1c8npzS00vNeiUPdwFF+QlVJni+gNvpQltLMQhob8rew/bWWc/bGTuUr0EUGt0w==}
@@ -38540,6 +38601,10 @@ snapshots:
     dependencies:
       clsx: 2.1.1
 
+  cldr-annotations-derived-full@49.0.0: {}
+
+  cldr-annotations-full@49.0.0: {}
+
   clear-cut@2.0.2: {}
 
   cli-cursor@3.1.0:
@@ -39298,6 +39363,12 @@ snapshots:
   emoji-regex@10.6.0: {}
 
   emoji-regex@8.0.0: {}
+
+  emojibase-data@18.0.0(emojibase@18.0.0):
+    dependencies:
+      emojibase: 18.0.0
+
+  emojibase@18.0.0: {}
 
   encodeurl@2.0.3: {}
 

@@ -1,0 +1,27 @@
+{
+  "search": "Cari emoji",
+  "clearSearch": "Hapus pencarian",
+  "categories": "Kategori emoji",
+  "groups": {
+    "smileys": "Wajah & emosi",
+    "people": "Orang & tubuh",
+    "animals": "Hewan & alam",
+    "food": "Makanan & minuman",
+    "travel": "Perjalanan & tempat",
+    "activities": "Aktivitas",
+    "objects": "Benda",
+    "symbols": "Simbol",
+    "flags": "Bendera",
+    "recent": "Baru disalin"
+  },
+  "skinTone": "Warna kulit",
+  "tones": ["Bawaan", "Terang", "Agak terang", "Sedang", "Agak gelap", "Gelap"],
+  "results": "Hasil pencarian",
+  "noResults": "Emoji tidak ditemukan",
+  "tryAnother": "Coba nama atau kata kunci lain, atau tempel emoji.",
+  "noRecent": "Emoji yang Anda salin akan muncul di sini.",
+  "copyHint": "Pilih emoji untuk menyalinnya.",
+  "keyboardHint": "Gunakan tombol panah untuk menelusuri emoji.",
+  "copied": "{emoji} disalin ke papan klip",
+  "copyFailed": "Papan klip tidak dapat diakses. Pilih dan salin emoji secara manual."
+}

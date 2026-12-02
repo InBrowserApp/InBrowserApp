@@ -16378,6 +16378,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "emoji-picker",
+    language: "ar",
+  },
+  {
+    slug: "emoji-picker",
+    language: "de",
+  },
+  {
+    slug: "emoji-picker",
+    language: "en",
+  },
+  {
+    slug: "emoji-picker",
+    language: "es",
+  },
+  {
+    slug: "emoji-picker",
+    language: "fr",
+  },
+  {
+    slug: "emoji-picker",
+    language: "he",
+  },
+  {
+    slug: "emoji-picker",
+    language: "hi",
+  },
+  {
+    slug: "emoji-picker",
+    language: "id",
+  },
+  {
+    slug: "emoji-picker",
+    language: "it",
+  },
+  {
+    slug: "emoji-picker",
+    language: "ja",
+  },
+  {
+    slug: "emoji-picker",
+    language: "ko",
+  },
+  {
+    slug: "emoji-picker",
+    language: "ms",
+  },
+  {
+    slug: "emoji-picker",
+    language: "nl",
+  },
+  {
+    slug: "emoji-picker",
+    language: "no",
+  },
+  {
+    slug: "emoji-picker",
+    language: "pl",
+  },
+  {
+    slug: "emoji-picker",
+    language: "pt",
+  },
+  {
+    slug: "emoji-picker",
+    language: "ru",
+  },
+  {
+    slug: "emoji-picker",
+    language: "sv",
+  },
+  {
+    slug: "emoji-picker",
+    language: "th",
+  },
+  {
+    slug: "emoji-picker",
+    language: "tr",
+  },
+  {
+    slug: "emoji-picker",
+    language: "vi",
+  },
+  {
+    slug: "emoji-picker",
+    language: "zh-CN",
+  },
+  {
+    slug: "emoji-picker",
+    language: "zh-TW",
+  },
+  {
     slug: "env-converter",
     language: "ar",
   },

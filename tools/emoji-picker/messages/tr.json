@@ -1,0 +1,27 @@
+{
+  "search": "Emoji ara",
+  "clearSearch": "Aramayı temizle",
+  "categories": "Emoji kategorileri",
+  "groups": {
+    "smileys": "Yüzler ve duygular",
+    "people": "İnsanlar ve vücut",
+    "animals": "Hayvanlar ve doğa",
+    "food": "Yiyecek ve içecek",
+    "travel": "Seyahat ve yerler",
+    "activities": "Etkinlikler",
+    "objects": "Nesneler",
+    "symbols": "Semboller",
+    "flags": "Bayraklar",
+    "recent": "Son kopyalananlar"
+  },
+  "skinTone": "Ten rengi",
+  "tones": ["Varsayılan", "Açık", "Açık orta", "Orta", "Koyu orta", "Koyu"],
+  "results": "Arama sonuçları",
+  "noResults": "Emoji bulunamadı",
+  "tryAnother": "Başka bir ad veya kelime deneyin ya da bir emoji yapıştırın.",
+  "noRecent": "Kopyaladığınız emojiler burada görünür.",
+  "copyHint": "Kopyalamak için bir emoji seçin.",
+  "keyboardHint": "Emojiler arasında gezinmek için ok tuşlarını kullanın.",
+  "copied": "{emoji} panoya kopyalandı",
+  "copyFailed": "Panoya erişilemedi. Emojiyi seçip elle kopyalayın."
+}
