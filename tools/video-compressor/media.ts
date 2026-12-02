@@ -69,9 +69,13 @@ export async function compressVideo(
     if (!Number.isFinite(duration) || duration <= 0)
       throw new Error("Missing video duration")
 
-    // Leave space for MP4 indexes and bitrate variation. Cap the bitrate at
-    // 16 Mbps so an unusually generous limit cannot inflate the encoder settings.
-    let budget = Math.min(16_000_000, (maximumBytes * 8 * 0.95) / duration)
+    // Leave space for MP4 indexes and avoid inflating small non-MP4 sources.
+    const budgetPerByte = (8 * 0.95) / duration
+    let budget = Math.min(
+      16_000_000,
+      maximumBytes * budgetPerByte,
+      Math.max(64_000, file.size * budgetPerByte)
+    )
     const output = "compressed.mp4"
     for (let attempt = 0; attempt < 2; attempt++) {
       const audioRate = audio
@@ -94,6 +98,9 @@ export async function compressVideo(
         "veryfast",
         "-pix_fmt",
         "yuv420p",
+        // The null and MP4 muxers otherwise choose different frame sync for VFR.
+        "-fps_mode",
+        "vfr",
         "-b:v",
         String(videoRate),
       ]

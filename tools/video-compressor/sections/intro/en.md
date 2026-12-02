@@ -6,7 +6,7 @@
 
 ## What happens to video quality?
 
-The tool adjusts the video bitrate to fit the full clip into your size limit. It can reduce the resolution as the target gets smaller. Longer clips need more space to hold the same detail. If the preview looks too soft, try a larger target or trim the clip before compressing it again. The exported video uses H.264 and keeps the first audio track as AAC when present.
+The tool adjusts the video bitrate to fit the full clip into your size limit. It can reduce the resolution as the target gets smaller. Longer clips need more space to hold the same detail. If the preview looks too soft, try a larger target or trim the clip before compressing it again. A newly encoded export uses H.264 and keeps the first audio track as AAC when present.
 
 ## Does the video get uploaded?
 

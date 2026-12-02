@@ -52,6 +52,11 @@ it("uses localized decimals and downloads the current MP4", async () => {
   run()
   const link = await screen.findByRole("link", { name: messages.download })
   expect(link.getAttribute("download")).toBe("vacation.2026-compressed.mp4")
+  expect(
+    screen.getByRole<HTMLButtonElement>("button", { name: messages.compress })
+      .disabled
+  ).toBe(true)
+  expect(target.disabled).toBe(false)
   expect(process).toHaveBeenCalledWith(file, 1_500_000, expect.any(AbortSignal))
   setTarget("2")
   expect(screen.queryByRole("link", { name: messages.download })).toBeNull()

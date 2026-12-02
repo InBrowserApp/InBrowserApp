@@ -9,6 +9,7 @@ import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Download, Film, LoaderCircle, Minimize2 } from "@workspace/ui/icons"
+import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 
 import type { CompressionResult } from "./media"
 import type englishMessages from "./messages/en.json"
@@ -51,10 +52,7 @@ export default function VideoCompressor({
 
   function open(file: File) {
     active.current?.abort()
-    const suggestion = Math.min(
-      25,
-      Math.max(0.01, Math.floor(file.size / 20_000) / 100)
-    )
+    const suggestion = Math.min(25, Math.max(0.01, file.size / (2 * MB)))
     const target = new Intl.NumberFormat(language, {
       maximumFractionDigits: 2,
     }).format(suggestion)
@@ -85,6 +83,7 @@ export default function VideoCompressor({
 
   const status = selection?.result?.status
   const busy = status === "processing"
+  const canCompress = !busy && status !== "ready"
   const error = status === "failed" || status === "tooSmall" ? m[status] : null
 
   return (
@@ -108,7 +107,7 @@ export default function VideoCompressor({
               className="grid gap-4"
               onSubmit={(event) => {
                 event.preventDefault()
-                if (!busy) void run(selection)
+                if (canCompress) void run(selection)
               }}
             >
               <div className="flex flex-wrap justify-between gap-x-6 gap-y-4">
@@ -154,7 +153,7 @@ export default function VideoCompressor({
               <div className="flex flex-wrap items-center gap-2 border-t pt-4">
                 <Button
                   type="submit"
-                  disabled={busy}
+                  disabled={!canCompress}
                   className="min-h-11 w-full sm:w-auto"
                 >
                   {busy ? (
@@ -221,12 +220,7 @@ function ResultCard({
   language: string
   messages: Messages
 }) {
-  const [url, setUrl] = useState<string>()
-  useEffect(() => {
-    const objectUrl = URL.createObjectURL(result.blob)
-    setUrl(objectUrl)
-    return () => URL.revokeObjectURL(objectUrl)
-  }, [result.blob])
+  const url = useObjectUrl(result.blob)
   const name = result.unchanged
     ? file.name
     : `${file.name.replace(/\.[^.]+$/, "") || "video"}-compressed.mp4`
@@ -259,7 +253,7 @@ function ResultCard({
           playsInline
           preload="metadata"
           aria-label={m.preview}
-          src={url}
+          src={url ?? undefined}
           className="max-h-[28rem] w-full rounded-md bg-black"
         />
       </ToolPanelCardContent>

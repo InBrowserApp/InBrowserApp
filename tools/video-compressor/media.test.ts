@@ -73,11 +73,11 @@ it("lowers the video budget after a measured overshoot and keeps the audio", asy
   expect(fake.ffmpeg.exec).toHaveBeenCalledTimes(4)
   expect(fake.ffmpeg.exec).toHaveBeenNthCalledWith(
     1,
-    expect.arrayContaining(["0:V:0", "-pass", "1", "-an"])
+    expect.arrayContaining(["0:V:0", "-fps_mode", "vfr", "-pass", "1", "-an"])
   )
   expect(fake.ffmpeg.exec).toHaveBeenNthCalledWith(
     2,
-    expect.arrayContaining(["0:a:0", "aac", "2", "632000"])
+    expect.arrayContaining(["0:a:0", "aac", "-fps_mode", "vfr", "2", "632000"])
   )
   expect(fake.ffmpeg.exec).toHaveBeenNthCalledWith(
     4,
@@ -124,7 +124,7 @@ it("measures the duration of recorder output without decoding frames", async () 
     )
     .mockResolvedValueOnce(new Uint8Array(450_000))
   const result = await compressVideo(
-    new File([], "capture.webm"),
+    new File([new Uint8Array(600_000)], "capture.webm"),
     500_000,
     signal
   )
@@ -136,6 +136,18 @@ it("measures the duration of recorder output without decoding frames", async () 
   expect(fake.ffmpeg.exec).toHaveBeenNthCalledWith(
     2,
     expect.arrayContaining(["1266666"])
+  )
+})
+
+it("bases the initial bitrate on a smaller source when the target is generous", async () => {
+  source([{ ...video, codec_name: "vp8" }], "3")
+  fake.ffmpeg.readFile.mockResolvedValueOnce(new Uint8Array(80_000))
+  const webm = new File([new Uint8Array(88_075)], "capture.webm")
+  const result = await compressVideo(webm, 1_000_000, signal)
+  expect(result.status).toBe("ready")
+  expect(fake.ffmpeg.exec).toHaveBeenNthCalledWith(
+    1,
+    expect.arrayContaining(["-b:v", "223123"])
   )
 })
 
