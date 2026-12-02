@@ -1,0 +1,11 @@
+{
+  "inputLabel": "कोरियाई टेक्स्ट",
+  "inputPlaceholder": "कोरियाई टेक्स्ट टाइप या पेस्ट करें",
+  "outputLabel": "रोमन लिपि में टेक्स्ट",
+  "outputPlaceholder": "रोमन लिपि में नतीजा यहाँ दिखेगा",
+  "exampleLabel": "उदाहरण आज़माएँ",
+  "clearLabel": "साफ़ करें",
+  "copyLabel": "कॉपी करें",
+  "copiedLabel": "कॉपी हो गया",
+  "copyFailedLabel": "कॉपी नहीं हो सका"
+}

@@ -29994,6 +29994,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "korean-romanization",
+    language: "ar",
+  },
+  {
+    slug: "korean-romanization",
+    language: "de",
+  },
+  {
+    slug: "korean-romanization",
+    language: "en",
+  },
+  {
+    slug: "korean-romanization",
+    language: "es",
+  },
+  {
+    slug: "korean-romanization",
+    language: "fr",
+  },
+  {
+    slug: "korean-romanization",
+    language: "he",
+  },
+  {
+    slug: "korean-romanization",
+    language: "hi",
+  },
+  {
+    slug: "korean-romanization",
+    language: "id",
+  },
+  {
+    slug: "korean-romanization",
+    language: "it",
+  },
+  {
+    slug: "korean-romanization",
+    language: "ja",
+  },
+  {
+    slug: "korean-romanization",
+    language: "ko",
+  },
+  {
+    slug: "korean-romanization",
+    language: "ms",
+  },
+  {
+    slug: "korean-romanization",
+    language: "nl",
+  },
+  {
+    slug: "korean-romanization",
+    language: "no",
+  },
+  {
+    slug: "korean-romanization",
+    language: "pl",
+  },
+  {
+    slug: "korean-romanization",
+    language: "pt",
+  },
+  {
+    slug: "korean-romanization",
+    language: "ru",
+  },
+  {
+    slug: "korean-romanization",
+    language: "sv",
+  },
+  {
+    slug: "korean-romanization",
+    language: "th",
+  },
+  {
+    slug: "korean-romanization",
+    language: "tr",
+  },
+  {
+    slug: "korean-romanization",
+    language: "vi",
+  },
+  {
+    slug: "korean-romanization",
+    language: "zh-CN",
+  },
+  {
+    slug: "korean-romanization",
+    language: "zh-TW",
+  },
+  {
     slug: "ksuid-generator",
     language: "ar",
   },

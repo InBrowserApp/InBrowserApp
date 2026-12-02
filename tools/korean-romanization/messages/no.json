@@ -1,0 +1,11 @@
+{
+  "inputLabel": "Koreansk tekst",
+  "inputPlaceholder": "Skriv eller lim inn koreansk tekst",
+  "outputLabel": "Tekst med latinske bokstaver",
+  "outputPlaceholder": "Her vises teksten med latinske bokstaver",
+  "exampleLabel": "Prøv et eksempel",
+  "clearLabel": "Tøm",
+  "copyLabel": "Kopier",
+  "copiedLabel": "Kopiert",
+  "copyFailedLabel": "Kunne ikke kopiere"
+}

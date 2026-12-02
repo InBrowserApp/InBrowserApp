@@ -1,0 +1,11 @@
+{
+  "inputLabel": "韓文",
+  "inputPlaceholder": "輸入或貼上韓文",
+  "outputLabel": "羅馬字",
+  "outputPlaceholder": "羅馬字轉換結果會顯示在這裡",
+  "exampleLabel": "試用範例",
+  "clearLabel": "清除",
+  "copyLabel": "複製",
+  "copiedLabel": "已複製",
+  "copyFailedLabel": "複製失敗"
+}

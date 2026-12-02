@@ -333,6 +333,7 @@
     "@tool/keccak-hash-text-or-file": "workspace:*",
     "@tool/keyboard-tester": "workspace:*",
     "@tool/kml-geojson-converter": "workspace:*",
+    "@tool/korean-romanization": "workspace:*",
     "@tool/ksuid-generator": "workspace:*",
     "@tool/kubernetes-yaml-validator": "workspace:*",
     "@tool/las-laz-point-cloud-thinner": "workspace:*",

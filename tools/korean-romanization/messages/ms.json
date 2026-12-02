@@ -1,0 +1,11 @@
+{
+  "inputLabel": "Teks bahasa Korea",
+  "inputPlaceholder": "Taip atau tampal teks bahasa Korea",
+  "outputLabel": "Teks dalam huruf Rumi",
+  "outputPlaceholder": "Hasil dalam huruf Rumi akan dipaparkan di sini",
+  "exampleLabel": "Cuba contoh",
+  "clearLabel": "Kosongkan",
+  "copyLabel": "Salin",
+  "copiedLabel": "Disalin",
+  "copyFailedLabel": "Gagal menyalin"
+}

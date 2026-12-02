@@ -1,0 +1,11 @@
+{
+  "inputLabel": "Texto en coreano",
+  "inputPlaceholder": "Escribe o pega texto en coreano",
+  "outputLabel": "Texto romanizado",
+  "outputPlaceholder": "Aquí aparecerá el texto romanizado",
+  "exampleLabel": "Probar un ejemplo",
+  "clearLabel": "Limpiar",
+  "copyLabel": "Copiar",
+  "copiedLabel": "Copiado",
+  "copyFailedLabel": "No se pudo copiar"
+}

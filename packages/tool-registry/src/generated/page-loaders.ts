@@ -401,6 +401,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/keccak-hash-text-or-file/page"),
   "keyboard-tester": () => import("@tool/keyboard-tester/page"),
   "kml-geojson-converter": () => import("@tool/kml-geojson-converter/page"),
+  "korean-romanization": () => import("@tool/korean-romanization/page"),
   "ksuid-generator": () => import("@tool/ksuid-generator/page"),
   "kubernetes-yaml-validator": () =>
     import("@tool/kubernetes-yaml-validator/page"),

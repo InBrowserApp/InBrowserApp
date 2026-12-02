@@ -1633,6 +1633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "text",
+    name: "Convertitore dal coreano all’alfabeto latino",
+    slug: "korean-romanization",
+  },
+  {
     category: "developer",
     name: "Generatore di KSUID",
     slug: "ksuid-generator",

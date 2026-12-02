@@ -42638,6 +42638,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geojson-viewer", "geojson-validator"],
   },
   {
+    slug: "korean-romanization",
+    category: "text",
+    icon: "languages",
+    tags: [
+      "korean",
+      "hangul",
+      "romanization",
+      "revised romanization",
+      "pronunciation",
+      "transliteration",
+      "한글",
+      "로마자 표기",
+      "韩语罗马音",
+      "韓文羅馬字",
+      "韓国語 ローマ字",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل الكورية إلى الحروف اللاتينية",
+        description:
+          "حوّل نص الهانغول الكوري إلى حروف لاتينية فورًا وفق قواعد الرومنة المنقّحة في كوريا الجنوبية. اكتب النص أو الصقه ثم انسخ النتيجة.",
+      },
+      de: {
+        name: "Koreanisch in lateinische Schrift umwandeln",
+        description:
+          "Koreanischen Hangul-Text bei der Eingabe nach der revidierten Romanisierung in lateinische Schrift umwandeln. Text einfügen und Ergebnis kopieren.",
+      },
+      en: {
+        name: "Korean Romanization Converter",
+        description:
+          "Convert Korean Hangul to Latin letters as you type using South Korea’s Revised Romanization rules. Paste Korean text and copy the result.",
+      },
+      es: {
+        name: "Conversor de coreano a letras latinas",
+        description:
+          "Convierte el hangul en letras latinas en tiempo real según la romanización revisada del coreano. Pega el texto en coreano y copia el resultado.",
+      },
+      fr: {
+        name: "Convertisseur de coréen en alphabet latin",
+        description:
+          "Convertissez le hangeul en lettres latines au fil de la saisie avec la romanisation révisée du coréen. Collez votre texte et copiez le résultat.",
+      },
+      he: {
+        name: "ממיר מקוריאנית לאותיות לטיניות",
+        description:
+          "המירו כתב קוריאני (האנגול) לאותיות לטיניות בזמן ההקלדה לפי כללי התעתיק המתוקן של דרום קוריאה. הדביקו טקסט והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "कोरियाई रोमन लिप्यंतरण",
+        description:
+          "दक्षिण कोरिया के संशोधित रोमन लिप्यंतरण के नियमों से हंगुल को रोमन अक्षरों में बदलें। कोरियाई टेक्स्ट टाइप या पेस्ट करें और तुरंत नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Romanisasi Bahasa Korea",
+        description:
+          "Ubah Hangul ke huruf Latin seketika dengan aturan Romanisasi Revisi Korea Selatan. Tempel teks bahasa Korea dan salin hasilnya.",
+      },
+      it: {
+        name: "Convertitore dal coreano all’alfabeto latino",
+        description:
+          "Converti l’hangul in lettere latine mentre scrivi con la romanizzazione riveduta del coreano. Incolla il testo in coreano e copia il risultato.",
+      },
+      ja: {
+        name: "韓国語ローマ字変換",
+        description:
+          "韓国のローマ字表記法（文化観光部2000年式）に沿って、ハングルを入力しながらローマ字に変換。韓国語のテキストを貼り付けて、結果をコピーできます。",
+      },
+      ko: {
+        name: "한글 로마자 변환기",
+        description:
+          "국어의 로마자 표기법에 따라 한글을 입력하는 즉시 로마자로 변환합니다. 한국어를 붙여 넣고 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Penukar Hangul kepada Huruf Rumi",
+        description:
+          "Tukar tulisan Korea (Hangul) kepada huruf Rumi serta-merta mengikut sistem perumian Korea Selatan yang disemak. Tampal teks dan salin hasilnya.",
+      },
+      nl: {
+        name: "Koreaans naar Latijnse letters omzetten",
+        description:
+          "Zet Koreaanse tekst in hangul tijdens het typen om naar Latijnse letters volgens de herziene romanisatie van Zuid-Korea. Plak je tekst en kopieer het resultaat.",
+      },
+      no: {
+        name: "Konverter koreansk til latinske bokstaver",
+        description:
+          "Gjør om koreansk hangul til latinske bokstaver mens du skriver, etter sørkoreanske regler for revidert romanisering. Lim inn teksten og kopier resultatet.",
+      },
+      pl: {
+        name: "Konwerter koreańskiego na alfabet łaciński",
+        description:
+          "Zapisuj koreański hangul alfabetem łacińskim na bieżąco, zgodnie z zasadami zrewidowanej latynizacji Korei Południowej. Wklej tekst i skopiuj wynik.",
+      },
+      pt: {
+        name: "Conversor de coreano para o alfabeto latino",
+        description:
+          "Converta hangul em letras latinas enquanto digita, conforme a romanização revisada do coreano. Cole o texto em coreano e copie o resultado.",
+      },
+      ru: {
+        name: "Конвертер корейского текста в латиницу",
+        description:
+          "Преобразуйте корейский текст на хангыле в латиницу по правилам новой романизации Южной Кореи. Вставьте текст и скопируйте результат.",
+      },
+      sv: {
+        name: "Konvertera koreanska till latinska bokstäver",
+        description:
+          "Omvandla koreansk text i hangul till latinska bokstäver medan du skriver enligt Sydkoreas reviderade romanisering. Klistra in texten och kopiera resultatet.",
+      },
+      th: {
+        name: "ตัวแปลงภาษาเกาหลีเป็นอักษรโรมัน",
+        description:
+          "แปลงอักษรฮันกึลเป็นอักษรโรมันขณะพิมพ์ตามระบบการถอดเสียงฉบับปรับปรุงของเกาหลีใต้ วางข้อความภาษาเกาหลีแล้วคัดลอกผลได้ทันที",
+      },
+      tr: {
+        name: "Koreceyi Latin Harflerine Dönüştürme",
+        description:
+          "Korece Hangıl metnini Güney Kore’nin güncellenmiş romanizasyon kurallarına göre anında Latin harflerine aktarın. Metni yapıştırıp sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Chuyển tiếng Hàn sang chữ Latinh",
+        description:
+          "Chuyển Hangul sang chữ Latinh ngay khi nhập theo quy tắc phiên âm Latinh sửa đổi của Hàn Quốc. Dán văn bản tiếng Hàn rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "韩文罗马字转换器",
+        description:
+          "按照韩国现行的国语罗马字标记法，将输入的韩文实时转换为拉丁字母。粘贴韩文并复制转换结果。",
+      },
+      "zh-TW": {
+        name: "韓文羅馬字轉換器",
+        description:
+          "依照南韓的修訂羅馬字表記法，即時將韓文（Hangul）轉成羅馬字。貼上韓文後即可複製結果。",
+      },
+    },
+    relatedTools: ["chinese-to-pinyin", "slug-generator"],
+  },
+  {
     slug: "ksuid-generator",
     category: "developer",
     icon: "lock",
@@ -126396,6 +126532,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geojson-data"],
     relatedTools: ["geojson-viewer", "geojson-validator"],
+  },
+  "korean-romanization": {
+    slug: "korean-romanization",
+    category: "text",
+    icon: "languages",
+    tags: [
+      "korean",
+      "hangul",
+      "romanization",
+      "revised romanization",
+      "pronunciation",
+      "transliteration",
+      "한글",
+      "로마자 표기",
+      "韩语罗马音",
+      "韓文羅馬字",
+      "韓国語 ローマ字",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل الكورية إلى الحروف اللاتينية",
+        description:
+          "حوّل نص الهانغول الكوري إلى حروف لاتينية فورًا وفق قواعد الرومنة المنقّحة في كوريا الجنوبية. اكتب النص أو الصقه ثم انسخ النتيجة.",
+      },
+      de: {
+        name: "Koreanisch in lateinische Schrift umwandeln",
+        description:
+          "Koreanischen Hangul-Text bei der Eingabe nach der revidierten Romanisierung in lateinische Schrift umwandeln. Text einfügen und Ergebnis kopieren.",
+      },
+      en: {
+        name: "Korean Romanization Converter",
+        description:
+          "Convert Korean Hangul to Latin letters as you type using South Korea’s Revised Romanization rules. Paste Korean text and copy the result.",
+      },
+      es: {
+        name: "Conversor de coreano a letras latinas",
+        description:
+          "Convierte el hangul en letras latinas en tiempo real según la romanización revisada del coreano. Pega el texto en coreano y copia el resultado.",
+      },
+      fr: {
+        name: "Convertisseur de coréen en alphabet latin",
+        description:
+          "Convertissez le hangeul en lettres latines au fil de la saisie avec la romanisation révisée du coréen. Collez votre texte et copiez le résultat.",
+      },
+      he: {
+        name: "ממיר מקוריאנית לאותיות לטיניות",
+        description:
+          "המירו כתב קוריאני (האנגול) לאותיות לטיניות בזמן ההקלדה לפי כללי התעתיק המתוקן של דרום קוריאה. הדביקו טקסט והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "कोरियाई रोमन लिप्यंतरण",
+        description:
+          "दक्षिण कोरिया के संशोधित रोमन लिप्यंतरण के नियमों से हंगुल को रोमन अक्षरों में बदलें। कोरियाई टेक्स्ट टाइप या पेस्ट करें और तुरंत नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Romanisasi Bahasa Korea",
+        description:
+          "Ubah Hangul ke huruf Latin seketika dengan aturan Romanisasi Revisi Korea Selatan. Tempel teks bahasa Korea dan salin hasilnya.",
+      },
+      it: {
+        name: "Convertitore dal coreano all’alfabeto latino",
+        description:
+          "Converti l’hangul in lettere latine mentre scrivi con la romanizzazione riveduta del coreano. Incolla il testo in coreano e copia il risultato.",
+      },
+      ja: {
+        name: "韓国語ローマ字変換",
+        description:
+          "韓国のローマ字表記法（文化観光部2000年式）に沿って、ハングルを入力しながらローマ字に変換。韓国語のテキストを貼り付けて、結果をコピーできます。",
+      },
+      ko: {
+        name: "한글 로마자 변환기",
+        description:
+          "국어의 로마자 표기법에 따라 한글을 입력하는 즉시 로마자로 변환합니다. 한국어를 붙여 넣고 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Penukar Hangul kepada Huruf Rumi",
+        description:
+          "Tukar tulisan Korea (Hangul) kepada huruf Rumi serta-merta mengikut sistem perumian Korea Selatan yang disemak. Tampal teks dan salin hasilnya.",
+      },
+      nl: {
+        name: "Koreaans naar Latijnse letters omzetten",
+        description:
+          "Zet Koreaanse tekst in hangul tijdens het typen om naar Latijnse letters volgens de herziene romanisatie van Zuid-Korea. Plak je tekst en kopieer het resultaat.",
+      },
+      no: {
+        name: "Konverter koreansk til latinske bokstaver",
+        description:
+          "Gjør om koreansk hangul til latinske bokstaver mens du skriver, etter sørkoreanske regler for revidert romanisering. Lim inn teksten og kopier resultatet.",
+      },
+      pl: {
+        name: "Konwerter koreańskiego na alfabet łaciński",
+        description:
+          "Zapisuj koreański hangul alfabetem łacińskim na bieżąco, zgodnie z zasadami zrewidowanej latynizacji Korei Południowej. Wklej tekst i skopiuj wynik.",
+      },
+      pt: {
+        name: "Conversor de coreano para o alfabeto latino",
+        description:
+          "Converta hangul em letras latinas enquanto digita, conforme a romanização revisada do coreano. Cole o texto em coreano e copie o resultado.",
+      },
+      ru: {
+        name: "Конвертер корейского текста в латиницу",
+        description:
+          "Преобразуйте корейский текст на хангыле в латиницу по правилам новой романизации Южной Кореи. Вставьте текст и скопируйте результат.",
+      },
+      sv: {
+        name: "Konvertera koreanska till latinska bokstäver",
+        description:
+          "Omvandla koreansk text i hangul till latinska bokstäver medan du skriver enligt Sydkoreas reviderade romanisering. Klistra in texten och kopiera resultatet.",
+      },
+      th: {
+        name: "ตัวแปลงภาษาเกาหลีเป็นอักษรโรมัน",
+        description:
+          "แปลงอักษรฮันกึลเป็นอักษรโรมันขณะพิมพ์ตามระบบการถอดเสียงฉบับปรับปรุงของเกาหลีใต้ วางข้อความภาษาเกาหลีแล้วคัดลอกผลได้ทันที",
+      },
+      tr: {
+        name: "Koreceyi Latin Harflerine Dönüştürme",
+        description:
+          "Korece Hangıl metnini Güney Kore’nin güncellenmiş romanizasyon kurallarına göre anında Latin harflerine aktarın. Metni yapıştırıp sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Chuyển tiếng Hàn sang chữ Latinh",
+        description:
+          "Chuyển Hangul sang chữ Latinh ngay khi nhập theo quy tắc phiên âm Latinh sửa đổi của Hàn Quốc. Dán văn bản tiếng Hàn rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "韩文罗马字转换器",
+        description:
+          "按照韩国现行的国语罗马字标记法，将输入的韩文实时转换为拉丁字母。粘贴韩文并复制转换结果。",
+      },
+      "zh-TW": {
+        name: "韓文羅馬字轉換器",
+        description:
+          "依照南韓的修訂羅馬字表記法，即時將韓文（Hangul）轉成羅馬字。貼上韓文後即可複製結果。",
+      },
+    },
+    relatedTools: ["chinese-to-pinyin", "slug-generator"],
   },
   "ksuid-generator": {
     slug: "ksuid-generator",

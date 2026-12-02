@@ -1,0 +1,11 @@
+{
+  "inputLabel": "Teks bahasa Korea",
+  "inputPlaceholder": "Ketik atau tempel teks bahasa Korea",
+  "outputLabel": "Hasil romanisasi",
+  "outputPlaceholder": "Hasil romanisasi akan muncul di sini",
+  "exampleLabel": "Coba contoh",
+  "clearLabel": "Hapus",
+  "copyLabel": "Salin",
+  "copiedLabel": "Tersalin",
+  "copyFailedLabel": "Gagal menyalin"
+}

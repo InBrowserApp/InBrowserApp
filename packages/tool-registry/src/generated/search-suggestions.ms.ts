@@ -1633,6 +1633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "text",
+    name: "Penukar Hangul kepada Huruf Rumi",
+    slug: "korean-romanization",
+  },
+  {
     category: "developer",
     name: "Penjana KSUID",
     slug: "ksuid-generator",

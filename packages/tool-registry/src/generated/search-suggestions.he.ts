@@ -1633,6 +1633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "text",
+    name: "ממיר מקוריאנית לאותיות לטיניות",
+    slug: "korean-romanization",
+  },
+  {
     category: "developer",
     name: "מחולל KSUID",
     slug: "ksuid-generator",

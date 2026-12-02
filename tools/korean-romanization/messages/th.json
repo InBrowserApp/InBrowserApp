@@ -1,0 +1,11 @@
+{
+  "inputLabel": "ข้อความภาษาเกาหลี",
+  "inputPlaceholder": "พิมพ์หรือวางข้อความภาษาเกาหลี",
+  "outputLabel": "ข้อความอักษรโรมัน",
+  "outputPlaceholder": "ผลการถอดเสียงจะปรากฏที่นี่",
+  "exampleLabel": "ลองตัวอย่าง",
+  "clearLabel": "ล้าง",
+  "copyLabel": "คัดลอก",
+  "copiedLabel": "คัดลอกแล้ว",
+  "copyFailedLabel": "คัดลอกไม่สำเร็จ"
+}
