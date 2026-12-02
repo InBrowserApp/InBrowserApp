@@ -1,0 +1,4 @@
+{
+  "name": "Editor de pixel art y animación",
+  "description": "Dibuja pixel art y anima sprites fotograma a fotograma. Usa un lienzo transparente, previsualiza el bucle y exporta una hoja de sprites PNG, un GIF animado o un APNG."
+}

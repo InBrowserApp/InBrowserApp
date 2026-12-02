@@ -2509,6 +2509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Penyunting Seni Piksel dan Animasi",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "Penjana Imej Pemegang Tempat",
     slug: "placeholder-image-generator",
   },

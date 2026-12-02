@@ -64221,6 +64221,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pixel-art-editor",
+    category: "image",
+    icon: "film",
+    tags: [
+      "pixel art",
+      "sprite",
+      "animation",
+      "frame-by-frame",
+      "sprite sheet",
+      "gif",
+      "apng",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر فن البكسل والرسوم المتحركة",
+        description:
+          "ارسم فن البكسل وحرّك صور السبرايت إطارًا تلو الآخر. استخدم لوحة رسم شفافة، وعاين دورة الحركة، وصدّر لوحة سبرايت بصيغة PNG أو ملف GIF متحرك أو APNG.",
+      },
+      de: {
+        name: "Pixel-Art- und Animationseditor",
+        description:
+          "Zeichne Pixel-Art und animiere Sprites Frame für Frame. Nutze eine transparente Zeichenfläche, prüfe die Animationsschleife und exportiere ein PNG-Sprite-Sheet, ein animiertes GIF oder eine APNG.",
+      },
+      en: {
+        name: "Pixel Art & Animation Editor",
+        description:
+          "Draw pixel art and animate sprites frame by frame. Use a transparent canvas, preview the loop, and export a PNG sprite sheet, animated GIF, or APNG.",
+      },
+      es: {
+        name: "Editor de pixel art y animación",
+        description:
+          "Dibuja pixel art y anima sprites fotograma a fotograma. Usa un lienzo transparente, previsualiza el bucle y exporta una hoja de sprites PNG, un GIF animado o un APNG.",
+      },
+      fr: {
+        name: "Éditeur de pixel art et d’animation",
+        description:
+          "Dessinez en pixel art et animez des sprites image par image. Travaillez sur un fond transparent, prévisualisez la boucle et exportez une planche de sprites PNG, un GIF animé ou un APNG.",
+      },
+      he: {
+        name: "עורך פיקסל ארט ואנימציה",
+        description:
+          "ציירו פיקסל ארט והנפישו ספרייטים פריים אחר פריים. עבדו על משטח שקוף, צפו בלולאת האנימציה וייצאו גיליון ספרייטים כ־PNG,‏ GIF מונפש או APNG.",
+      },
+      hi: {
+        name: "पिक्सेल आर्ट और एनिमेशन एडिटर",
+        description:
+          "पिक्सेल आर्ट बनाएँ और स्प्राइट को एक-एक फ़्रेम से एनिमेट करें। पारदर्शी कैनवस पर काम करें, लूप का प्रीव्यू देखें और PNG स्प्राइट शीट, एनिमेटेड GIF या APNG एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Editor Pixel Art dan Animasi",
+        description:
+          "Gambar pixel art dan animasikan sprite frame demi frame. Gunakan kanvas transparan, lihat pratinjau putaran animasi, lalu ekspor sprite sheet PNG, GIF animasi, atau APNG.",
+      },
+      it: {
+        name: "Editor di pixel art e animazione",
+        description:
+          "Disegna in pixel art e anima gli sprite fotogramma per fotogramma. Usa un’area di disegno trasparente, guarda l’anteprima in loop ed esporta uno sprite sheet PNG, una GIF animata o un APNG.",
+      },
+      ja: {
+        name: "ドット絵・アニメーションエディター",
+        description:
+          "透明なキャンバスにドット絵を描き、1コマずつスプライトを動かせます。ループ再生で確認し、PNG スプライトシート、アニメーション GIF、APNG に書き出せます。",
+      },
+      ko: {
+        name: "픽셀 아트 및 애니메이션 편집기",
+        description:
+          "투명 캔버스에 픽셀 아트를 그리고 프레임마다 스프라이트를 움직여 보세요. 반복 재생을 미리 보고 PNG 스프라이트 시트, 움직이는 GIF 또는 APNG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Seni Piksel dan Animasi",
+        description:
+          "Lukis seni piksel dan animasikan sprite bingkai demi bingkai. Gunakan kanvas lutsinar, pratonton gelung dan eksport helaian sprite PNG, GIF animasi atau APNG.",
+      },
+      nl: {
+        name: "Pixelart- en animatie-editor",
+        description:
+          "Teken pixelart en animeer sprites frame voor frame. Gebruik een transparant tekenvlak, speel de animatie in een lus af en exporteer een PNG-spritesheet, geanimeerde GIF of APNG.",
+      },
+      no: {
+        name: "Rediger pikselgrafikk og animasjon",
+        description:
+          "Tegn pikselgrafikk og animer spritebilder rute for rute. Bruk en gjennomsiktig tegneflate, forhåndsvis animasjonen i en løkke og eksporter som PNG-spriteark, animert GIF eller APNG.",
+      },
+      pl: {
+        name: "Edytor grafiki pikselowej i animacji",
+        description:
+          "Rysuj grafikę pikselową i animuj sprite’y klatka po klatce. Użyj przezroczystego płótna, obejrzyj animację w pętli i wyeksportuj arkusz sprite’ów PNG, animowany GIF lub APNG.",
+      },
+      pt: {
+        name: "Editor de pixel art e animação",
+        description:
+          "Desenhe em pixel art e anime sprites fotograma a fotograma. Use uma área de desenho transparente, veja a animação em ciclo e exporte uma folha de sprites PNG, um GIF animado ou um APNG.",
+      },
+      ru: {
+        name: "Редактор пиксель-арта и анимации",
+        description:
+          "Рисуйте пиксель-арт и анимируйте спрайты по кадрам. Работайте на прозрачном холсте, просматривайте цикл анимации и экспортируйте лист спрайтов в PNG, анимированный GIF или APNG.",
+      },
+      sv: {
+        name: "Redigerare för pixelgrafik och animation",
+        description:
+          "Rita pixelgrafik och animera sprites bildruta för bildruta. Använd en genomskinlig rityta, förhandsgranska animationen i en loop och exportera som PNG-spriteark, animerad GIF eller APNG.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขพิกเซลอาร์ตและแอนิเมชัน",
+        description:
+          "วาดพิกเซลอาร์ตและทำสไปรต์เคลื่อนไหวทีละเฟรม วาดบนผืนผ้าใบโปร่งใส ดูตัวอย่างการเล่นวนซ้ำ แล้วส่งออกสไปรต์ชีต PNG, GIF เคลื่อนไหว หรือ APNG",
+      },
+      tr: {
+        name: "Piksel Sanatı ve Animasyon Düzenleyicisi",
+        description:
+          "Piksel sanatı çizin ve sprite’ları kare kare canlandırın. Saydam tuvalde çalışın, animasyon döngüsünü önizleyin ve PNG sprite sayfası, animasyonlu GIF veya APNG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa pixel art và ảnh động",
+        description:
+          "Vẽ pixel art và tạo ảnh động sprite theo từng khung hình. Dùng khung vẽ trong suốt, xem trước vòng lặp và xuất sprite sheet PNG, GIF động hoặc APNG.",
+      },
+      "zh-CN": {
+        name: "像素画与逐帧动画编辑器",
+        description:
+          "在透明画布上绘制像素画，逐帧制作精灵图动画并预览循环效果。可导出 PNG 精灵图集、动态 GIF 或 APNG。",
+      },
+      "zh-TW": {
+        name: "像素畫與逐格動畫編輯器",
+        description:
+          "在透明畫布上繪製像素畫，逐格製作精靈圖動畫並預覽循環效果。可匯出 PNG 精靈圖集、動態 GIF 或 APNG。",
+      },
+    },
+  },
+  {
     slug: "placeholder-image-generator",
     category: "image",
     icon: "image",

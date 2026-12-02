@@ -2509,6 +2509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "픽셀 아트 및 애니메이션 편집기",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "플레이스홀더 이미지 생성기",
     slug: "placeholder-image-generator",
   },

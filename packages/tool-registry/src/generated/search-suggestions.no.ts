@@ -2509,6 +2509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Rediger pikselgrafikk og animasjon",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "Plassholder-bildegenerator",
     slug: "placeholder-image-generator",
   },

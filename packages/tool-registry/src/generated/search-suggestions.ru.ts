@@ -2509,6 +2509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Редактор пиксель-арта и анимации",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "Генератор изображений-заполнителей",
     slug: "placeholder-image-generator",
   },

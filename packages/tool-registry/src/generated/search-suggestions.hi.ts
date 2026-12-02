@@ -2509,6 +2509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "पिक्सेल आर्ट और एनिमेशन एडिटर",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "प्लेसहोल्डर छवि जनरेटर",
     slug: "placeholder-image-generator",
   },

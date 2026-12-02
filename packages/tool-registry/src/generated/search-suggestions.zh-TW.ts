@@ -2509,6 +2509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "像素畫與逐格動畫編輯器",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "佔位圖產生器",
     slug: "placeholder-image-generator",
   },

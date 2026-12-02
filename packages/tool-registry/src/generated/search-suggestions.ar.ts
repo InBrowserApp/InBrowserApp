@@ -2509,6 +2509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "محرّر فن البكسل والرسوم المتحركة",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "مولد الصور النائبة",
     slug: "placeholder-image-generator",
   },
