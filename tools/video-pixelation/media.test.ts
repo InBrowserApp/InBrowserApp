@@ -24,7 +24,12 @@ beforeEach(() => {
       return JSON.stringify({
         streams: [
           { index: 0, ...size },
-          { index: 2, ...size, disposition: { default: 1 } },
+          {
+            index: 2,
+            ...size,
+            time_base: "1/30000",
+            disposition: { default: 1 },
+          },
         ],
       })
     }
@@ -63,6 +68,8 @@ it("preserves displayed size, overlays the rectangle and keeps default audio", a
       "[out]",
       "0:3",
       "libx264",
+      "-enc_time_base",
+      "1/30000",
       "aac",
       "vfr",
       "mosaic.mp4",

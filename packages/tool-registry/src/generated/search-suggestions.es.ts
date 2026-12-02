@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Añadir marca de agua a un video",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "Forma de onda de video y vectorscopio",
     slug: "video-waveform-vectorscope",
   },

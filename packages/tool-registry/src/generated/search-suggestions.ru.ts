@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Добавить водяной знак на видео",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "Осциллограмма видео и вектороскоп",
     slug: "video-waveform-vectorscope",
   },

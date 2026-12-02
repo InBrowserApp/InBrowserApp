@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "वीडियो में वॉटरमार्क जोड़ें",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "वीडियो वेवफ़ॉर्म और वेक्टरस्कोप",
     slug: "video-waveform-vectorscope",
   },

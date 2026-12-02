@@ -92116,6 +92116,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["video-to-gif", "video-audio-extractor"],
   },
   {
+    slug: "video-watermark",
+    category: "video",
+    icon: "layers",
+    tags: ["video", "watermark", "logo", "overlay", "branding", "mp4"],
+    locales: {
+      ar: {
+        name: "إضافة علامة مائية إلى الفيديو",
+        description:
+          "أضف صورة أو شعارًا كعلامة مائية إلى فيديو MP4 أو MOV أو WebM أو MKV. عاين الموضع والحجم والتعتيم، ثم نزّل ملف MP4 من متصفحك.",
+      },
+      de: {
+        name: "Wasserzeichen zu einem Video hinzufügen",
+        description:
+          "Füge einem MP4-, MOV-, WebM- oder MKV-Video ein Bild oder Logo als Wasserzeichen hinzu. Prüfe Position, Größe und Deckkraft und lade das Video als MP4 herunter.",
+      },
+      en: {
+        name: "Add Watermark to Video",
+        description:
+          "Add an image or logo watermark to MP4, MOV, WebM, or MKV video. Preview the position, size, and opacity before downloading an MP4 from your browser.",
+      },
+      es: {
+        name: "Añadir marca de agua a un video",
+        description:
+          "Añade un logotipo o una imagen como marca de agua a un video MP4, MOV, WebM o MKV. Ajusta la posición, el tamaño y la opacidad en la vista previa y descarga un MP4 desde el navegador.",
+      },
+      fr: {
+        name: "Ajouter un filigrane à une vidéo",
+        description:
+          "Ajoutez un logo ou une image en filigrane à une vidéo MP4, MOV, WebM ou MKV. Ajustez la position, la taille et l’opacité dans l’aperçu, puis téléchargez le MP4 depuis votre navigateur.",
+      },
+      he: {
+        name: "הוספת סימן מים לסרטון",
+        description:
+          "הוסיפו תמונה או לוגו כסימן מים לסרטון MP4, MOV, WebM או MKV. בדקו את המיקום, הגודל והאטימות בתצוגה המקדימה והורידו MP4 מהדפדפן.",
+      },
+      hi: {
+        name: "वीडियो में वॉटरमार्क जोड़ें",
+        description:
+          "MP4, MOV, WebM या MKV वीडियो पर इमेज या लोगो का वॉटरमार्क लगाएँ। ब्राउज़र से MP4 डाउनलोड करने से पहले जगह, आकार और अपारदर्शिता का पूर्वावलोकन देखें।",
+      },
+      id: {
+        name: "Tambahkan Tanda Air ke Video",
+        description:
+          "Pasang tanda air (watermark) berupa gambar atau logo pada video MP4, MOV, WebM, atau MKV. Periksa posisi, ukuran, dan opasitasnya sebelum mengunduh MP4 dari browser.",
+      },
+      it: {
+        name: "Aggiungi una filigrana al video",
+        description:
+          "Aggiungi un logo o un’immagine come filigrana a un video MP4, MOV, WebM o MKV. Regola posizione, dimensione e opacità nell’anteprima e scarica il file MP4 dal browser.",
+      },
+      ja: {
+        name: "動画に透かしを入れる",
+        description:
+          "MP4、MOV、WebM、MKVの動画にロゴや画像を透かしとして追加します。位置、サイズ、不透明度を調整して仕上がりを確認し、ブラウザーからMP4をダウンロードできます。",
+      },
+      ko: {
+        name: "동영상 워터마크 추가",
+        description:
+          "MP4, MOV, WebM, MKV 동영상에 로고나 이미지를 워터마크로 추가하세요. 위치, 크기, 불투명도를 조절하고 미리 본 뒤 브라우저에서 MP4를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tambah Tanda Air pada Video",
+        description:
+          "Tambahkan tanda air berbentuk imej atau logo pada video MP4, MOV, WebM atau MKV. Pratonton kedudukan, saiz dan kelegapan sebelum memuat turun MP4 daripada pelayar.",
+      },
+      nl: {
+        name: "Watermerk aan video toevoegen",
+        description:
+          "Voeg een afbeelding of logo als watermerk toe aan een MP4-, MOV-, WebM- of MKV-video. Bekijk de positie, grootte en dekking en download het resultaat als MP4.",
+      },
+      no: {
+        name: "Legg til vannmerke på video",
+        description:
+          "Legg til et bilde eller en logo som vannmerke på en MP4-, MOV-, WebM- eller MKV-video. Sjekk plassering, størrelse og ugjennomsiktighet før du laster ned videoen som MP4.",
+      },
+      pl: {
+        name: "Dodaj znak wodny do filmu",
+        description:
+          "Nałóż logo lub obraz jako znak wodny na film MP4, MOV, WebM lub MKV. Sprawdź położenie, rozmiar i krycie, a następnie pobierz MP4 z przeglądarki.",
+      },
+      pt: {
+        name: "Adicionar marca d’água a um vídeo",
+        description:
+          "Adicione um logotipo ou uma imagem como marca d’água a um vídeo MP4, MOV, WebM ou MKV. Ajuste a posição, o tamanho e a opacidade na prévia e baixe o MP4 pelo navegador.",
+      },
+      ru: {
+        name: "Добавить водяной знак на видео",
+        description:
+          "Наложите логотип или другое изображение на видео MP4, MOV, WebM или MKV. Проверьте положение, размер и непрозрачность знака и скачайте MP4 из браузера.",
+      },
+      sv: {
+        name: "Lägg till vattenmärke på video",
+        description:
+          "Lägg till en bild eller logotyp som vattenmärke i en MP4-, MOV-, WebM- eller MKV-video. Förhandsgranska position, storlek och opacitet och ladda ned videon som MP4.",
+      },
+      th: {
+        name: "ใส่ลายน้ำให้วิดีโอ",
+        description:
+          "ใส่รูปภาพหรือโลโก้เป็นลายน้ำในวิดีโอ MP4, MOV, WebM หรือ MKV ดูตัวอย่างตำแหน่ง ขนาด และความทึบ แล้วดาวน์โหลด MP4 จากเบราว์เซอร์",
+      },
+      tr: {
+        name: "Videoya Filigran Ekleme",
+        description:
+          "MP4, MOV, WebM veya MKV videolarına görsel ya da logo filigranı ekleyin. Konumu, boyutu ve opaklığı önizleyin, ardından MP4 dosyasını tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Thêm dấu bản quyền vào video",
+        description:
+          "Chèn ảnh hoặc logo làm dấu bản quyền cho video MP4, MOV, WebM hoặc MKV. Xem trước vị trí, kích thước và độ đục rồi tải MP4 ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频加水印",
+        description:
+          "在浏览器里为 MP4、MOV、WebM 或 MKV 视频添加标志或图片水印。调整水印的位置、大小和不透明度，预览效果后下载 MP4。",
+      },
+      "zh-TW": {
+        name: "影片加浮水印",
+        description:
+          "在瀏覽器為 MP4、MOV、WebM 或 MKV 影片加上標誌或圖片浮水印。調整浮水印的位置、大小與不透明度，預覽效果後即可下載 MP4。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["image-watermark", "video-pixelation", "video-cropper"],
+  },
+  {
     slug: "video-waveform-vectorscope",
     category: "video",
     icon: "activity",
@@ -188038,6 +188163,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["video-editing", "video-track-extraction"],
     relatedTools: ["video-to-gif", "video-audio-extractor"],
+  },
+  "video-watermark": {
+    slug: "video-watermark",
+    category: "video",
+    icon: "layers",
+    tags: ["video", "watermark", "logo", "overlay", "branding", "mp4"],
+    locales: {
+      ar: {
+        name: "إضافة علامة مائية إلى الفيديو",
+        description:
+          "أضف صورة أو شعارًا كعلامة مائية إلى فيديو MP4 أو MOV أو WebM أو MKV. عاين الموضع والحجم والتعتيم، ثم نزّل ملف MP4 من متصفحك.",
+      },
+      de: {
+        name: "Wasserzeichen zu einem Video hinzufügen",
+        description:
+          "Füge einem MP4-, MOV-, WebM- oder MKV-Video ein Bild oder Logo als Wasserzeichen hinzu. Prüfe Position, Größe und Deckkraft und lade das Video als MP4 herunter.",
+      },
+      en: {
+        name: "Add Watermark to Video",
+        description:
+          "Add an image or logo watermark to MP4, MOV, WebM, or MKV video. Preview the position, size, and opacity before downloading an MP4 from your browser.",
+      },
+      es: {
+        name: "Añadir marca de agua a un video",
+        description:
+          "Añade un logotipo o una imagen como marca de agua a un video MP4, MOV, WebM o MKV. Ajusta la posición, el tamaño y la opacidad en la vista previa y descarga un MP4 desde el navegador.",
+      },
+      fr: {
+        name: "Ajouter un filigrane à une vidéo",
+        description:
+          "Ajoutez un logo ou une image en filigrane à une vidéo MP4, MOV, WebM ou MKV. Ajustez la position, la taille et l’opacité dans l’aperçu, puis téléchargez le MP4 depuis votre navigateur.",
+      },
+      he: {
+        name: "הוספת סימן מים לסרטון",
+        description:
+          "הוסיפו תמונה או לוגו כסימן מים לסרטון MP4, MOV, WebM או MKV. בדקו את המיקום, הגודל והאטימות בתצוגה המקדימה והורידו MP4 מהדפדפן.",
+      },
+      hi: {
+        name: "वीडियो में वॉटरमार्क जोड़ें",
+        description:
+          "MP4, MOV, WebM या MKV वीडियो पर इमेज या लोगो का वॉटरमार्क लगाएँ। ब्राउज़र से MP4 डाउनलोड करने से पहले जगह, आकार और अपारदर्शिता का पूर्वावलोकन देखें।",
+      },
+      id: {
+        name: "Tambahkan Tanda Air ke Video",
+        description:
+          "Pasang tanda air (watermark) berupa gambar atau logo pada video MP4, MOV, WebM, atau MKV. Periksa posisi, ukuran, dan opasitasnya sebelum mengunduh MP4 dari browser.",
+      },
+      it: {
+        name: "Aggiungi una filigrana al video",
+        description:
+          "Aggiungi un logo o un’immagine come filigrana a un video MP4, MOV, WebM o MKV. Regola posizione, dimensione e opacità nell’anteprima e scarica il file MP4 dal browser.",
+      },
+      ja: {
+        name: "動画に透かしを入れる",
+        description:
+          "MP4、MOV、WebM、MKVの動画にロゴや画像を透かしとして追加します。位置、サイズ、不透明度を調整して仕上がりを確認し、ブラウザーからMP4をダウンロードできます。",
+      },
+      ko: {
+        name: "동영상 워터마크 추가",
+        description:
+          "MP4, MOV, WebM, MKV 동영상에 로고나 이미지를 워터마크로 추가하세요. 위치, 크기, 불투명도를 조절하고 미리 본 뒤 브라우저에서 MP4를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tambah Tanda Air pada Video",
+        description:
+          "Tambahkan tanda air berbentuk imej atau logo pada video MP4, MOV, WebM atau MKV. Pratonton kedudukan, saiz dan kelegapan sebelum memuat turun MP4 daripada pelayar.",
+      },
+      nl: {
+        name: "Watermerk aan video toevoegen",
+        description:
+          "Voeg een afbeelding of logo als watermerk toe aan een MP4-, MOV-, WebM- of MKV-video. Bekijk de positie, grootte en dekking en download het resultaat als MP4.",
+      },
+      no: {
+        name: "Legg til vannmerke på video",
+        description:
+          "Legg til et bilde eller en logo som vannmerke på en MP4-, MOV-, WebM- eller MKV-video. Sjekk plassering, størrelse og ugjennomsiktighet før du laster ned videoen som MP4.",
+      },
+      pl: {
+        name: "Dodaj znak wodny do filmu",
+        description:
+          "Nałóż logo lub obraz jako znak wodny na film MP4, MOV, WebM lub MKV. Sprawdź położenie, rozmiar i krycie, a następnie pobierz MP4 z przeglądarki.",
+      },
+      pt: {
+        name: "Adicionar marca d’água a um vídeo",
+        description:
+          "Adicione um logotipo ou uma imagem como marca d’água a um vídeo MP4, MOV, WebM ou MKV. Ajuste a posição, o tamanho e a opacidade na prévia e baixe o MP4 pelo navegador.",
+      },
+      ru: {
+        name: "Добавить водяной знак на видео",
+        description:
+          "Наложите логотип или другое изображение на видео MP4, MOV, WebM или MKV. Проверьте положение, размер и непрозрачность знака и скачайте MP4 из браузера.",
+      },
+      sv: {
+        name: "Lägg till vattenmärke på video",
+        description:
+          "Lägg till en bild eller logotyp som vattenmärke i en MP4-, MOV-, WebM- eller MKV-video. Förhandsgranska position, storlek och opacitet och ladda ned videon som MP4.",
+      },
+      th: {
+        name: "ใส่ลายน้ำให้วิดีโอ",
+        description:
+          "ใส่รูปภาพหรือโลโก้เป็นลายน้ำในวิดีโอ MP4, MOV, WebM หรือ MKV ดูตัวอย่างตำแหน่ง ขนาด และความทึบ แล้วดาวน์โหลด MP4 จากเบราว์เซอร์",
+      },
+      tr: {
+        name: "Videoya Filigran Ekleme",
+        description:
+          "MP4, MOV, WebM veya MKV videolarına görsel ya da logo filigranı ekleyin. Konumu, boyutu ve opaklığı önizleyin, ardından MP4 dosyasını tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Thêm dấu bản quyền vào video",
+        description:
+          "Chèn ảnh hoặc logo làm dấu bản quyền cho video MP4, MOV, WebM hoặc MKV. Xem trước vị trí, kích thước và độ đục rồi tải MP4 ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频加水印",
+        description:
+          "在浏览器里为 MP4、MOV、WebM 或 MKV 视频添加标志或图片水印。调整水印的位置、大小和不透明度，预览效果后下载 MP4。",
+      },
+      "zh-TW": {
+        name: "影片加浮水印",
+        description:
+          "在瀏覽器為 MP4、MOV、WebM 或 MKV 影片加上標誌或圖片浮水印。調整浮水印的位置、大小與不透明度，預覽效果後即可下載 MP4。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["image-watermark", "video-pixelation", "video-cropper"],
   },
   "video-waveform-vectorscope": {
     slug: "video-waveform-vectorscope",

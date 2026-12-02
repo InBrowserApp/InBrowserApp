@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "動画に透かしを入れる",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "映像波形・ベクトルスコープ",
     slug: "video-waveform-vectorscope",
   },

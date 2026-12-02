@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Dodaj znak wodny do filmu",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "Wykres luma i wektoroskop wideo",
     slug: "video-waveform-vectorscope",
   },

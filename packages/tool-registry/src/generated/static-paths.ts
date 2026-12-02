@@ -64678,6 +64678,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-watermark",
+    language: "ar",
+  },
+  {
+    slug: "video-watermark",
+    language: "de",
+  },
+  {
+    slug: "video-watermark",
+    language: "en",
+  },
+  {
+    slug: "video-watermark",
+    language: "es",
+  },
+  {
+    slug: "video-watermark",
+    language: "fr",
+  },
+  {
+    slug: "video-watermark",
+    language: "he",
+  },
+  {
+    slug: "video-watermark",
+    language: "hi",
+  },
+  {
+    slug: "video-watermark",
+    language: "id",
+  },
+  {
+    slug: "video-watermark",
+    language: "it",
+  },
+  {
+    slug: "video-watermark",
+    language: "ja",
+  },
+  {
+    slug: "video-watermark",
+    language: "ko",
+  },
+  {
+    slug: "video-watermark",
+    language: "ms",
+  },
+  {
+    slug: "video-watermark",
+    language: "nl",
+  },
+  {
+    slug: "video-watermark",
+    language: "no",
+  },
+  {
+    slug: "video-watermark",
+    language: "pl",
+  },
+  {
+    slug: "video-watermark",
+    language: "pt",
+  },
+  {
+    slug: "video-watermark",
+    language: "ru",
+  },
+  {
+    slug: "video-watermark",
+    language: "sv",
+  },
+  {
+    slug: "video-watermark",
+    language: "th",
+  },
+  {
+    slug: "video-watermark",
+    language: "tr",
+  },
+  {
+    slug: "video-watermark",
+    language: "vi",
+  },
+  {
+    slug: "video-watermark",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-watermark",
+    language: "zh-TW",
+  },
+  {
     slug: "video-waveform-vectorscope",
     language: "ar",
   },

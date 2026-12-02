@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Videoya Filigran Ekleme",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "Video Dalga Biçimi ve Vektörskop",
     slug: "video-waveform-vectorscope",
   },

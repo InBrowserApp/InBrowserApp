@@ -710,6 +710,7 @@
     "@tool/video-subtitle-generator": "workspace:*",
     "@tool/video-to-gif": "workspace:*",
     "@tool/video-trimmer": "workspace:*",
+    "@tool/video-watermark": "workspace:*",
     "@tool/video-waveform-vectorscope": "workspace:*",
     "@tool/vin-validator": "workspace:*",
     "@tool/vlsm-calculator": "workspace:*",

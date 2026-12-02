@@ -3,6 +3,7 @@ import type { openLocalMedia } from "./index"
 export type FrameSize = { width: number; height: number }
 type VideoTrack = FrameSize & {
   index: number
+  time_base?: string
   disposition?: { default?: number }
   sample_aspect_ratio?: string
   side_data_list?: { rotation?: number }[]
@@ -24,7 +25,7 @@ export async function inspectVideoTrack(ffmpeg: Engine, input: string) {
     "-select_streams",
     "V",
     "-show_entries",
-    "stream=index,width,height,sample_aspect_ratio:stream_disposition=default:stream_side_data=rotation",
+    "stream=index,width,height,sample_aspect_ratio,time_base:stream_disposition=default:stream_side_data=rotation",
     "-of",
     "json",
     input,
@@ -38,6 +39,31 @@ export async function inspectVideoTrack(ffmpeg: Engine, input: string) {
     streams.find((track) => track.disposition?.default) ?? streams[0]
   if (!video?.width || !video.height) throw new Error("Missing video track")
   return video
+}
+
+export async function mapPrimaryAudioToAAC(ffmpeg: Engine, input: string) {
+  const report = "audio.json"
+  await ffmpeg.ffprobe([
+    "-v",
+    "error",
+    "-select_streams",
+    "a",
+    "-show_entries",
+    "stream=index:stream_disposition=default",
+    "-of",
+    "json",
+    input,
+    "-o",
+    report,
+  ])
+  const { streams } = JSON.parse(
+    (await ffmpeg.readFile(report, "utf8")) as string
+  ) as { streams: { index: number; disposition?: { default?: number } }[] }
+  const audio =
+    streams.find((track) => track.disposition?.default) ?? streams[0]
+  return audio
+    ? ["-map", `0:${audio.index}`, "-c:a", "aac", "-b:a", "160k"]
+    : []
 }
 
 function displaySize(video: VideoTrack) {

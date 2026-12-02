@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Tambah Tanda Air pada Video",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "Bentuk Gelombang Video dan Vectorscope",
     slug: "video-waveform-vectorscope",
   },

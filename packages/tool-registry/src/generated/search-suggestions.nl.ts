@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Watermerk aan video toevoegen",
+    slug: "video-watermark",
+  },
+  {
+    category: "video",
     name: "Videogolfvorm en vectorscoop",
     slug: "video-waveform-vectorscope",
   },

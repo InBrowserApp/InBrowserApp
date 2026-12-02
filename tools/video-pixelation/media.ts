@@ -2,37 +2,11 @@ import { openLocalMedia } from "@workspace/local-media"
 import {
   extractVideoFrame,
   inspectVideoTrack,
+  mapPrimaryAudioToAAC,
 } from "@workspace/local-media/frame"
 import { mosaicRegion } from "./geometry"
 import type { FrameSize } from "@workspace/local-media/frame"
 import type { Box } from "./geometry"
-
-type Engine = Awaited<ReturnType<typeof openLocalMedia>>["ffmpeg"]
-
-async function audioMap(ffmpeg: Engine, input: string) {
-  const report = "audio.json"
-  await ffmpeg.ffprobe([
-    "-v",
-    "error",
-    "-select_streams",
-    "a",
-    "-show_entries",
-    "stream=index:stream_disposition=default",
-    "-of",
-    "json",
-    input,
-    "-o",
-    report,
-  ])
-  const { streams } = JSON.parse(
-    (await ffmpeg.readFile(report, "utf8")) as string
-  ) as { streams: { index: number; disposition?: { default?: number } }[] }
-  const audio =
-    streams.find((track) => track.disposition?.default) ?? streams[0]
-  return audio
-    ? ["-map", `0:${audio.index}`, "-c:a", "aac", "-b:a", "160k"]
-    : []
-}
 
 export async function readFrame(file: File, signal: AbortSignal) {
   const { ffmpeg, input, close } = await openLocalMedia(file, signal)
@@ -53,7 +27,7 @@ export async function pixelateVideo(
   const { ffmpeg, input, close } = await openLocalMedia(file, signal)
   try {
     const video = await inspectVideoTrack(ffmpeg, input)
-    const audio = await audioMap(ffmpeg, input)
+    const audio = await mapPrimaryAudioToAAC(ffmpeg, input)
     const { x, y, width, height, columns, rows } = mosaicRegion(
       box,
       size,
@@ -85,6 +59,8 @@ export async function pixelateVideo(
       "19",
       "-pix_fmt",
       "yuv420p",
+      "-enc_time_base",
+      video.time_base ?? "1:90000",
       "-fps_mode",
       "vfr",
       ...audio,

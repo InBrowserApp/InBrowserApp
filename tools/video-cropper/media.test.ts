@@ -24,7 +24,9 @@ beforeEach(() => {
   fake.ffmpeg.ffprobe.mockResolvedValue(-1)
   fake.ffmpeg.exec.mockResolvedValue(0)
   fake.ffmpeg.readFile.mockImplementation(async (path: string) =>
-    path === "source.json" ? probe(size) : Uint8Array.of(1, 2, 3)
+    path === "source.json"
+      ? probe({ ...size, time_base: "1/30000" })
+      : Uint8Array.of(1, 2, 3)
   )
 })
 
@@ -101,6 +103,10 @@ it.each([
         `scale=640:360,setsar=1,${tail}`,
         "0:0",
         "0:a:0?",
+        "-bf",
+        "0",
+        "-enc_time_base",
+        "1/30000",
         "vfr",
         "aac",
         "cropped.mp4",
