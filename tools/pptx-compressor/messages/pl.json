@@ -16,5 +16,6 @@
   "noPictures": "Prezentacja nie zawiera obrazów JPEG ani PNG do skompresowania.",
   "noSavings": "To ustawienie nie zmniejszyło pliku PPTX.",
   "invalid": "Wybierz niezaszyfrowaną prezentację PowerPoint w formacie .pptx.",
+  "signed": "Ta prezentacja zawiera podpis cyfrowy. Przed kompresją zapisz kopię bez podpisu.",
   "failed": "Nie udało się skompresować prezentacji. Spróbuj otworzyć ją w programie PowerPoint i ponownie zapisać."
 }

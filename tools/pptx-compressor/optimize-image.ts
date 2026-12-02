@@ -8,7 +8,7 @@ const presets = {
   small: { edge: 1280, quality: 0.7 },
 } satisfies Record<Preset, { edge: number; quality: number }>
 
-type PictureMime = "image/jpeg" | "image/png"
+export type PictureMime = "image/jpeg" | "image/png"
 
 export async function optimizeImage(
   source: Blob,

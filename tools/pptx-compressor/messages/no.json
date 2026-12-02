@@ -16,5 +16,6 @@
   "noPictures": "Presentasjonen inneholder ingen JPEG- eller PNG-bilder som kan komprimeres.",
   "noSavings": "Denne innstillingen ga ingen mindre PPTX-fil.",
   "invalid": "Velg en ukryptert PowerPoint-presentasjon i .pptx-format.",
+  "signed": "Presentasjonen har en digital signatur. Lagre en usignert kopi før du komprimerer den.",
   "failed": "Kunne ikke komprimere presentasjonen. Åpne den i PowerPoint og prøv å lagre den på nytt."
 }

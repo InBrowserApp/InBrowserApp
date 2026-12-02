@@ -16,5 +16,6 @@
   "noPictures": "This presentation has no JPEG or PNG pictures to compress.",
   "noSavings": "This setting produced no smaller PPTX.",
   "invalid": "Choose an unencrypted PowerPoint presentation in .pptx format.",
+  "signed": "This presentation has a digital signature. Save an unsigned copy before compressing.",
   "failed": "Could not compress this presentation. Try opening and saving it again in PowerPoint."
 }

@@ -1,13 +1,9 @@
-import { useEffect, useRef, useState, type RefObject } from "react"
+import { useEffect, useId, useRef, useState, type RefObject } from "react"
 import { DocumentDownload } from "@workspace/ui/components/tool/document-download"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
-import {
-  RadioGroup,
-  RadioGroupItem,
-} from "@workspace/ui/components/ui/radio-group"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { FileText, Minimize2 } from "@workspace/ui/icons"
 import { fileSizeFormatter } from "@workspace/ui/lib/format-file-size"
@@ -24,6 +20,16 @@ function stopWorker(worker: RefObject<Worker | null>) {
   active?.terminate()
 }
 
+function stateMessage(state: State, m: Messages, lang: string) {
+  if (state.kind === "progress") {
+    const count = new Intl.NumberFormat(lang)
+    return m.progress
+      .replace("{done}", count.format(state.done))
+      .replace("{total}", count.format(state.total))
+  }
+  return state.kind === "ready" ? m.download : m[state.kind]
+}
+
 export default function Client({
   messages: m,
   lang,
@@ -31,6 +37,7 @@ export default function Client({
   messages: Messages
   lang: string
 }) {
+  const qualityName = useId()
   const worker = useRef<Worker | null>(null)
   const [file, setFile] = useState<File | null>(null)
   const [preset, setPreset] = useState<Preset>("balanced")
@@ -75,24 +82,15 @@ export default function Client({
   const ready =
     state?.kind === "ready" && file ? { output: state.output, file } : null
   const error =
-    state?.kind === "failed" || state?.kind === "invalid" ? m[state.kind] : null
+    state?.kind === "failed" ||
+    state?.kind === "invalid" ||
+    state?.kind === "signed"
+  const message = state && stateMessage(state, m, lang)
   const sizes = fileSizeFormatter(lang)
-  const count = new Intl.NumberFormat(lang)
   const percentage = new Intl.NumberFormat(lang, {
     style: "percent",
     maximumFractionDigits: 1,
   })
-  let status = ""
-  if (state?.kind === "progress")
-    status = m.progress
-      .replace("{done}", count.format(state.done))
-      .replace("{total}", count.format(state.total))
-  else if (
-    state?.kind === "working" ||
-    state?.kind === "noPictures" ||
-    state?.kind === "noSavings"
-  )
-    status = m[state.kind]
 
   return (
     <div className="min-w-0 space-y-4">
@@ -109,36 +107,31 @@ export default function Client({
         }}
         onFile={select}
       />
-      <div className="space-y-2">
-        <h2 className="text-sm font-medium" id="pptx-compression-quality">
-          {m.imageQuality}
-        </h2>
-        <RadioGroup
-          aria-labelledby="pptx-compression-quality"
-          value={preset}
-          onValueChange={(value) => {
-            clearResult()
-            setPreset(value as Preset)
-          }}
-          className="grid gap-2 sm:grid-cols-3"
-        >
+      <fieldset className="min-w-0">
+        <legend className="mb-2 text-sm font-medium">{m.imageQuality}</legend>
+        <div className="grid gap-2 sm:grid-cols-3">
           {presets.map((option) => (
             <Label
               key={option}
-              htmlFor={`pptx-quality-${option}`}
               data-selected={preset === option || undefined}
-              className="flex min-h-11 cursor-pointer items-center gap-2 rounded-lg border bg-card px-3 py-2 wrap-anywhere data-[selected=true]:border-primary"
+              className="flex min-h-11 cursor-pointer items-center gap-2 rounded-lg border bg-card px-3 py-2 wrap-anywhere focus-within:ring-2 focus-within:ring-ring data-[selected=true]:border-primary"
             >
-              <RadioGroupItem
-                id={`pptx-quality-${option}`}
+              <input
+                type="radio"
+                name={qualityName}
                 value={option}
-                className="shrink-0"
+                checked={preset === option}
+                onChange={() => {
+                  clearResult()
+                  setPreset(option)
+                }}
+                className="size-4 shrink-0 accent-primary"
               />
               {m[option]}
             </Label>
           ))}
-        </RadioGroup>
-      </div>
+        </div>
+      </fieldset>
       {ready ? (
         <div className="space-y-3 rounded-xl border bg-card p-4">
           <dl className="grid grid-cols-3 gap-3 text-sm">
@@ -190,12 +183,17 @@ export default function Client({
           {m.compress}
         </Button>
       )}
-      <p role="status" className="text-sm text-muted-foreground empty:sr-only">
-        {status}
+      <p
+        role="status"
+        className={
+          ready ? "sr-only" : "text-sm text-muted-foreground empty:sr-only"
+        }
+      >
+        {!error && message}
       </p>
       {error && (
         <Alert variant="destructive">
-          <AlertDescription>{error}</AlertDescription>
+          <AlertDescription>{message}</AlertDescription>
         </Alert>
       )}
     </div>

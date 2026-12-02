@@ -28,7 +28,7 @@ async function deck(
   }
   for (const [path, data] of Object.entries(files))
     await writer.add(path, new TextReader(data), {
-      level: path.endsWith(".xml") ? 6 : 0,
+      level: /\.(xml|png)$/.test(path) ? 6 : 0,
     })
   return new File([await writer.close()], "Slides.pptx")
 }
@@ -76,6 +76,12 @@ describe("compressPresentation", () => {
       ...(await unpack(source)),
       "ppt/assets/photo.jpg": "smaller JPEG",
     })
+    const outputZip = new ZipReader(new BlobReader(result.output))
+    const editedPicture = (await outputZip.getEntries()).find(
+      (entry) => entry.filename === "ppt/assets/photo.jpg"
+    )
+    expect(editedPicture?.bitFlag?.dataDescriptor).toBe(false)
+    await outputZip.close()
     expect(progress.mock.calls).toEqual([
       [1, 2],
       [2, 2],
@@ -134,7 +140,36 @@ describe("compressPresentation", () => {
     ).toEqual({ kind: "invalid" })
     const signed = await deck({ "_xmlsignatures/sig1.xml": "<Signed />" })
     expect(await compressPresentation(signed, "balanced", vi.fn())).toEqual({
-      kind: "failed",
+      kind: "signed",
+    })
+    const customSignature = await deck(
+      { "signing/origin.sign": "signature origin" },
+      declaration.replace(
+        "</Types>",
+        '<Default Extension="sign" ContentType="application/vnd.openxmlformats-package.digital-signature-origin"/></Types>'
+      )
+    )
+    expect(
+      await compressPresentation(customSignature, "balanced", vi.fn())
+    ).toEqual({ kind: "signed" })
+  })
+
+  it("keeps an image whose original ZIP member is smaller than the replacement", async () => {
+    const source = await deck({
+      "ppt/media/large.jpg": "original jpeg ".repeat(2000),
+      "ppt/media/figure.png": "compressible PNG data ".repeat(2000),
+    })
+    vi.mocked(optimizeImage)
+      .mockResolvedValueOnce(new Blob(["smaller JPEG"], { type: "image/jpeg" }))
+      .mockResolvedValueOnce(
+        new Blob(["larger in ZIP ".repeat(500)], { type: "image/png" })
+      )
+    const result = await compressPresentation(source, "balanced", vi.fn())
+    expect(result.kind).toBe("ready")
+    if (result.kind !== "ready") return
+    expect(await unpack(result.output)).toEqual({
+      ...(await unpack(source)),
+      "ppt/media/large.jpg": "smaller JPEG",
     })
   })
 })

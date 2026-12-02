@@ -7,7 +7,7 @@ import {
   ZipWriter,
   type Entry,
 } from "@zip.js/zip.js"
-import { optimizeImage } from "./optimize-image"
+import { optimizeImage, type PictureMime } from "./optimize-image"
 import type { Preset, Result } from "./types"
 
 const namespace = "http://schemas.openxmlformats.org/package/2006/content-types"
@@ -15,18 +15,20 @@ const pptxMime =
   "application/vnd.openxmlformats-officedocument.presentationml.presentation"
 const mainType = `${pptxMime}.main+xml`
 
-function pictureType(path: string) {
+function pictureType(path: string): PictureMime | undefined {
   if (path.startsWith("docProps/")) return undefined
   if (/\.jpe?g$/i.test(path)) return "image/jpeg"
   if (/\.png$/i.test(path)) return "image/png"
   return undefined
 }
 
-async function isPresentation(entries: Entry[]) {
+async function packageKind(
+  entries: Entry[]
+): Promise<"presentation" | "invalid" | "signed"> {
   const manifest = entries.find(
     ({ filename }) => filename === "[Content_Types].xml"
   )
-  if (!manifest || manifest.directory) return false
+  if (!manifest || manifest.directory) return "invalid"
   const bytes = await manifest.getData(new Uint8ArrayWriter(), {
     checkSignature: true,
   })
@@ -42,16 +44,30 @@ async function isPresentation(entries: Entry[]) {
       throw new Error(message)
     },
   }).parseFromString(contents, "application/xml")
-  const main = Array.from(
-    root.getElementsByTagNameNS(namespace, "Override")
-  ).find((node) => node.getAttribute("ContentType") === mainType)
+  const declarations = Array.from(root.getElementsByTagNameNS(namespace, "*"))
+  const main = declarations.find(
+    (node) =>
+      node.localName === "Override" &&
+      node.getAttribute("ContentType") === mainType
+  )
   const partName = main?.getAttribute("PartName")?.slice(1)
-  return Boolean(
-    partName &&
-    entries.some(
+  if (
+    !partName ||
+    !entries.some(
       ({ filename, directory }) => !directory && filename === partName
     )
   )
+    return "invalid"
+  const signed =
+    entries.some(({ filename }) => filename.startsWith("_xmlsignatures/")) ||
+    declarations.some((node) =>
+      node
+        .getAttribute("ContentType")
+        ?.startsWith(
+          "application/vnd.openxmlformats-package.digital-signature-"
+        )
+    )
+  return signed ? "signed" : "presentation"
 }
 
 export async function compressPresentation(
@@ -65,17 +81,12 @@ export async function compressPresentation(
     let entries: Entry[]
     try {
       entries = await reader.getEntries()
-      if (
-        entries.some((entry) => entry.encrypted) ||
-        !(await isPresentation(entries))
-      )
-        return { kind: "invalid" }
+      if (entries.some((entry) => entry.encrypted)) return { kind: "invalid" }
+      const kind = await packageKind(entries)
+      if (kind !== "presentation") return { kind }
     } catch {
       return { kind: "invalid" }
     }
-    if (entries.some(({ filename }) => filename.startsWith("_xmlsignatures/")))
-      return { kind: "failed" }
-
     const pictures = entries.flatMap((entry) => {
       const type = pictureType(entry.filename)
       return !entry.directory && type ? [{ entry, type }] : []
@@ -87,7 +98,8 @@ export async function compressPresentation(
         checkSignature: true,
       })
       const output = await optimizeImage(original, type, preset)
-      if (output) replacements.set(entry.filename, output)
+      if (output && output.size < entry.compressedSize)
+        replacements.set(entry.filename, output)
       progress(index + 1, pictures.length)
     }
     if (!replacements.size) return { kind: "noSavings" }
@@ -99,9 +111,12 @@ export async function compressPresentation(
       const { filename } = entry
       const replacement = replacements.get(filename)
       if (replacement) {
+        // Some Office readers need the CRC and sizes in stored image headers.
         await writer.add(filename, new BlobReader(replacement), {
           entry,
           level: 0,
+          bufferedWrite: true,
+          dataDescriptor: false,
         })
       } else if (entry.directory) {
         await writer.add(filename, undefined, { entry, directory: true })

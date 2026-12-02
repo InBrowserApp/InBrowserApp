@@ -16,5 +16,6 @@
   "noPictures": "Deze presentatie bevat geen JPEG- of PNG-afbeeldingen om te comprimeren.",
   "noSavings": "Met deze instelling wordt het PPTX-bestand niet kleiner.",
   "invalid": "Kies een onversleutelde PowerPoint-presentatie in .pptx-formaat.",
+  "signed": "Deze presentatie bevat een digitale handtekening. Sla een kopie zonder handtekening op voordat je de presentatie comprimeert.",
   "failed": "Deze presentatie kon niet worden gecomprimeerd. Open het bestand in PowerPoint en sla het opnieuw op."
 }

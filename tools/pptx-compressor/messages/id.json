@@ -16,5 +16,6 @@
   "noPictures": "Presentasi ini tidak berisi gambar JPEG atau PNG yang dapat dikompres.",
   "noSavings": "Pengaturan ini tidak memperkecil ukuran PPTX.",
   "invalid": "Pilih presentasi PowerPoint berformat .pptx yang tidak dienkripsi.",
+  "signed": "Presentasi ini memiliki tanda tangan digital. Simpan salinan tanpa tanda tangan sebelum mengompresnya.",
   "failed": "Presentasi ini tidak dapat dikompres. Coba buka dan simpan kembali di PowerPoint."
 }

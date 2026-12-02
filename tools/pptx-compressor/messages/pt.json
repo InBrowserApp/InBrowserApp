@@ -16,5 +16,6 @@
   "noPictures": "Esta apresentação não tem imagens JPEG ou PNG para comprimir.",
   "noSavings": "Essa configuração não reduziu o tamanho do PPTX.",
   "invalid": "Escolha uma apresentação do PowerPoint no formato .pptx e sem criptografia.",
+  "signed": "Esta apresentação tem uma assinatura digital. Salve uma cópia sem assinatura antes de comprimi-la.",
   "failed": "Não foi possível comprimir a apresentação. Tente abri-la e salvá-la novamente no PowerPoint."
 }

@@ -16,5 +16,6 @@
   "noPictures": "Persembahan ini tidak mengandungi imej JPEG atau PNG untuk dimampatkan.",
   "noSavings": "Tetapan ini tidak mengurangkan saiz fail PPTX.",
   "invalid": "Pilih persembahan PowerPoint dalam format .pptx yang tidak disulitkan.",
+  "signed": "Persembahan ini mempunyai tandatangan digital. Simpan salinan tanpa tandatangan sebelum memampatkannya.",
   "failed": "Persembahan ini tidak dapat dimampatkan. Cuba buka dan simpan semula dalam PowerPoint."
 }

@@ -16,5 +16,6 @@
   "noPictures": "此簡報沒有可壓縮的 JPEG 或 PNG 圖片。",
   "noSavings": "此設定未能縮小 PPTX 檔案。",
   "invalid": "請選擇未加密的 .pptx 格式 PowerPoint 簡報。",
+  "signed": "此簡報包含數位簽章。請先儲存一份未簽署的副本，再進行壓縮。",
   "failed": "無法壓縮此簡報。請嘗試在 PowerPoint 中重新開啟並儲存。"
 }

@@ -16,5 +16,6 @@
   "noPictures": "Bu sunuda sıkıştırılabilecek JPEG veya PNG görseli yok.",
   "noSavings": "Bu ayar PPTX dosyasının boyutunu küçültmedi.",
   "invalid": "PPTX biçiminde, şifrelenmemiş bir PowerPoint sunusu seçin.",
+  "signed": "Bu sunu dijital imza içeriyor. Sıkıştırmadan önce imzasız bir kopya kaydedin.",
   "failed": "Sunu sıkıştırılamadı. PowerPoint’te açıp yeniden kaydetmeyi deneyin."
 }
