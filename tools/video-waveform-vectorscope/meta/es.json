@@ -1,0 +1,4 @@
+{
+  "name": "Forma de onda de video y vectorscopio",
+  "description": "Analiza el brillo y el color de un video SDR de tu dispositivo. Consulta la forma de onda de luminancia y el vectorscopio Cb/Cr mientras reproduces el video o cambias de posición."
+}

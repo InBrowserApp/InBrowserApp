@@ -1,0 +1,26 @@
+{
+  "video": "Video",
+  "chooseVideo": "Elegir video",
+  "example": "Probar barras de color y rampa de grises",
+  "formats": "MP4, WebM y otros formatos de video compatibles con tu navegador",
+  "empty": "Elige un video para ver su forma de onda y su vectorscopio.",
+  "loading": "Leyendo el primer fotograma…",
+  "videoError": "No se pudo reproducir este video. Prueba con un video SDR en MP4 o WebM.",
+  "analysisError": "No se pudo leer el fotograma. Prueba a cambiar de posición o a abrir otro video.",
+  "waveform": "Forma de onda de luminancia",
+  "vectorscope": "Vectorscopio",
+  "level": "Nivel de luminancia (%)",
+  "targets": "Referencias de color al 75%",
+  "range": "Intervalo de luminancia {min}–{max}",
+  "position": "Posición {time}",
+  "article": {
+    "useTitle": "Comprueba el brillo y el color de un fotograma",
+    "useBody": "Abre un video SDR de tu dispositivo y usa los controles para reproducirlo, pausarlo o saltar a otro punto. Ambos instrumentos siguen el fotograma actual. En el ejemplo, las barras de color forman grupos separados en el vectorscopio. Avanza más allá de la mitad del video para ver una rampa de grises neutros que dibuja una línea en la forma de onda y se concentra cerca del centro del vectorscopio.",
+    "waveTitle": "Cómo leer una forma de onda de luminancia",
+    "waveBody": "El eje horizontal sigue la imagen de izquierda a derecha. El eje vertical muestra el nivel de la imagen decodificada, del negro al 0% al blanco al 100%. Usa la forma de onda para localizar las altas luces, las sombras profundas o los cambios de brillo dentro del fotograma. Un trazo más brillante indica que más píxeles de la muestra comparten esa posición y ese nivel.",
+    "vectorTitle": "Cómo leer el vectorscopio",
+    "vectorBody": "El vectorscopio representa Cb en el eje horizontal y Cr en el vertical. La dirección de cada grupo indica su tono y la distancia al centro indica su croma. Los colores neutros se agrupan cerca del centro. Las seis marcas señalan las posiciones del rojo, magenta, azul, cian, verde y amarillo con una amplitud de señal del 75%.",
+    "limitsTitle": "Qué mide la vista previa del navegador",
+    "limitsBody": "Los instrumentos toman muestras del fotograma que decodifica el navegador y aplican los coeficientes de luma y croma de Rec.709. Así puedes evaluar la imagen SDR. El navegador puede convertir los colores y los niveles al decodificar. Para la masterización HDR o la comprobación de niveles de emisión, usa los instrumentos de medición de señal de tu editor de video. Los archivos de video se procesan localmente."
+  }
+}

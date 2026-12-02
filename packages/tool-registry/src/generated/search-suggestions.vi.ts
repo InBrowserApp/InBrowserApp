@@ -3503,6 +3503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "video-trimmer",
   },
   {
+    category: "video",
+    name: "Dạng sóng và Vectorscope cho video",
+    slug: "video-waveform-vectorscope",
+  },
+  {
     category: "text",
     name: "Kiểm tra VIN",
     slug: "vin-validator",

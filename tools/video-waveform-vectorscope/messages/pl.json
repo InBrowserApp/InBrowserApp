@@ -1,0 +1,26 @@
+{
+  "video": "Wideo",
+  "chooseVideo": "Wybierz wideo",
+  "example": "Wypróbuj pasy barwne i gradient szarości",
+  "formats": "MP4, WebM i inne formaty wideo obsługiwane przez przeglądarkę",
+  "empty": "Wybierz wideo, aby zobaczyć wykres luma i wektoroskop.",
+  "loading": "Odczytywanie pierwszej klatki…",
+  "videoError": "Nie udało się odtworzyć tego wideo. Wypróbuj klip SDR w formacie MP4 lub WebM.",
+  "analysisError": "Nie udało się odczytać klatki wideo. Przejdź do innego miejsca lub otwórz inny klip.",
+  "waveform": "Wykres luma",
+  "vectorscope": "Wektoroskop",
+  "level": "Poziom luma (%)",
+  "targets": "Znaczniki kolorów przy 75%",
+  "range": "Zakres luma {min}–{max}",
+  "position": "Czas {time}",
+  "article": {
+    "useTitle": "Sprawdź jasność i kolory klatki wideo",
+    "useBody": "Otwórz lokalny klip SDR i użyj odtwarzacza, aby odtworzyć lub wstrzymać film albo przejść do innego momentu. Oba wykresy pokazują bieżącą klatkę. W przykładzie pasy barwne tworzą osobne skupiska punktów na wektoroskopie. Przejdź do miejsca za połową klipu, aby zobaczyć neutralny gradient szarości. Tworzy linię na wykresie luma i skupia się w pobliżu środka wektoroskopu.",
+    "waveTitle": "Jak czytać wykres przebiegu luma",
+    "waveBody": "Oś pozioma odpowiada położeniu w obrazie od lewej do prawej. Oś pionowa pokazuje poziom zdekodowanego obrazu, od czerni przy 0% do bieli przy 100%. Na wykresie znajdziesz najjaśniejsze partie, głębokie cienie i zmiany jasności na szerokości kadru. Im jaśniejszy ślad, tym więcej analizowanych pikseli ma to samo położenie i poziom.",
+    "vectorTitle": "Jak czytać wektoroskop",
+    "vectorBody": "Wektoroskop pokazuje składową Cb na osi poziomej, a Cr na pionowej. Kierunek skupiska punktów wskazuje odcień, a odległość od środka określa wielkość wektora chrominancji. Neutralne kolory grupują się w pobliżu środka. Sześć znaczników pokazuje położenie czerwieni, magenty, koloru niebieskiego, cyjanu, zieleni i żółci przy 75% amplitudy zakodowanego sygnału.",
+    "limitsTitle": "Co mierzy podgląd w przeglądarce",
+    "limitsBody": "Narzędzia analizują próbki pikseli z klatki zdekodowanej przez przeglądarkę i stosują współczynniki luma i chrominancji według Rec.709. Daje to podgląd obrazu SDR. Przeglądarka może konwertować kolory i poziomy podczas dekodowania. Do masteringu HDR lub kontroli poziomów emisji użyj mierników sygnału w edytorze wideo. Pliki wideo są przetwarzane lokalnie."
+  }
+}

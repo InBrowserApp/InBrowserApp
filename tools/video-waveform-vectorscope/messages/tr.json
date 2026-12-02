@@ -1,0 +1,26 @@
+{
+  "video": "Video",
+  "chooseVideo": "Video seç",
+  "example": "Renk çubuklarını ve gri geçişi dene",
+  "formats": "MP4, WebM ve tarayıcınızın desteklediği diğer video biçimleri",
+  "empty": "Dalga biçimini ve vektörskopu görmek için bir video seçin.",
+  "loading": "İlk kare okunuyor…",
+  "videoError": "Bu video oynatılamadı. MP4 veya WebM biçiminde bir SDR video deneyin.",
+  "analysisError": "Video karesi okunamadı. Videoda başka bir noktaya atlayın veya başka bir klip açın.",
+  "waveform": "Luma dalga biçimi",
+  "vectorscope": "Vektörskop",
+  "level": "Luma seviyesi (%)",
+  "targets": "%75 renk referansları",
+  "range": "Luma aralığı {min}–{max}",
+  "position": "Oynatma konumu {time}",
+  "article": {
+    "useTitle": "Video karesinin parlaklığını ve renklerini kontrol edin",
+    "useBody": "Cihazınızdaki bir SDR klibi açın. Video kontrolleriyle oynatın, duraklatın veya videoda başka bir noktaya atlayın. Her iki skop da ekrandaki kareyi takip eder. Örnekteki renk çubukları vektörskopta ayrı kümeler oluşturur. Videonun ikinci yarısına geçerek nötr gri geçişi görebilirsiniz. Bu geçiş dalga biçiminde bir çizgi oluşturur ve vektörskopun merkezine yakın toplanır.",
+    "waveTitle": "Luma dalga biçimi nasıl okunur?",
+    "waveBody": "Yatay eksen görüntüyü soldan sağa takip eder. Dikey eksen, kodu çözülmüş görüntünün parlaklık seviyesini %0'daki siyahtan %100'deki beyaza kadar gösterir. Dalga biçimiyle parlak alanları, koyu gölgeleri veya kare boyunca değişen parlaklığı saptayabilirsiniz. İzin daha parlak olması, aynı yatay konumda daha çok pikselin o seviyede örneklendiğini gösterir.",
+    "vectorTitle": "Vektörskop nasıl okunur?",
+    "vectorBody": "Vektörskop Cb bileşenini yatay eksende, Cr bileşenini dikey eksende yukarı doğru gösterir. Kümenin yönü renk tonunu, merkezden uzaklığı kroma değerini gösterir. Nötr renkler merkeze yakın kümelenir. Altı işaret, kodlanmış sinyal genliği %75 düzeyindeyken kırmızı, macenta, mavi, camgöbeği, yeşil ve sarının konumlarını gösterir.",
+    "limitsTitle": "Tarayıcı önizlemesi neyi ölçer?",
+    "limitsBody": "Skoplar, tarayıcınızın kodunu çözdüğü kareyi örnekler ve Rec.709 luma ve kroma katsayılarını kullanır. Böylece SDR görüntünün pratik bir önizlemesini sunar. Tarayıcı, kod çözme sırasında renkleri ve sinyal seviyelerini dönüştürebilir. HDR ana kopyası hazırlarken veya yayın seviyelerini denetlerken video düzenleyicinizin sinyal ölçüm araçlarını kullanın. Video dosyaları cihazınızda işlenir."
+  }
+}

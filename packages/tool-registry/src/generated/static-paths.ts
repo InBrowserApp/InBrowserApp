@@ -64402,6 +64402,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-waveform-vectorscope",
+    language: "ar",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "de",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "en",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "es",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "fr",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "he",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "hi",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "id",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "it",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "ja",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "ko",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "ms",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "nl",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "no",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "pl",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "pt",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "ru",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "sv",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "th",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "tr",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "vi",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-waveform-vectorscope",
+    language: "zh-TW",
+  },
+  {
     slug: "vin-validator",
     language: "ar",
   },

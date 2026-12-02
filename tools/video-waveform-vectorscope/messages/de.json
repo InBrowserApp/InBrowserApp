@@ -1,0 +1,26 @@
+{
+  "video": "Video",
+  "chooseVideo": "Video auswählen",
+  "example": "Farbbalken und Graustufenverlauf ausprobieren",
+  "formats": "MP4, WebM und weitere Videoformate, die dein Browser unterstützt",
+  "empty": "Wähle ein Video aus, um seine Wellenform und sein Vektorskop zu sehen.",
+  "loading": "Erstes Videobild wird gelesen…",
+  "videoError": "Das Video ließ sich nicht abspielen. Probiere einen SDR-Clip im Format MP4 oder WebM.",
+  "analysisError": "Das Videobild ließ sich nicht lesen. Springe zu einer anderen Stelle oder öffne einen anderen Clip.",
+  "waveform": "Luma-Wellenform",
+  "vectorscope": "Vektorskop",
+  "level": "Luma-Pegel (%)",
+  "targets": "75%-Farbmarken",
+  "range": "Luma-Bereich {min}–{max}",
+  "position": "Position {time}",
+  "article": {
+    "useTitle": "Helligkeit und Farbe eines Videobilds prüfen",
+    "useBody": "Öffne einen lokalen SDR-Clip und nutze die Bedienelemente, um ihn abzuspielen, anzuhalten oder zu einer anderen Stelle zu springen. Beide Anzeigen folgen dem aktuellen Videobild. Im Beispiel bilden die Farbbalken getrennte Gruppen im Vektorskop. Springe über die Mitte hinaus, um einen neutralen Graustufenverlauf zu sehen. Er erscheint als Linie in der Wellenform und sammelt sich nahe der Mitte des Vektorskops.",
+    "waveTitle": "Eine Luma-Wellenform lesen",
+    "waveBody": "Die horizontale Achse folgt dem Bild von links nach rechts. Die vertikale Achse zeigt den decodierten Bildpegel von Schwarz bei 0% bis Weiß bei 100%. Mit der Wellenform findest du helle Bildpartien, dunkle Schatten oder Helligkeitsänderungen über die Bildbreite. Je heller die Spur, desto mehr ausgewertete Pixel haben dieselbe horizontale Position und denselben Pegel.",
+    "vectorTitle": "Das Vektorskop lesen",
+    "vectorBody": "Das Vektorskop zeigt Cb auf der horizontalen Achse und Cr auf der vertikalen Achse. Die Richtung einer Punktgruppe gibt den Farbton an, ihr Abstand zur Mitte die Farbstärke (Chroma). Neutrale Farben liegen nahe der Mitte. Die sechs Marken zeigen die Positionen von Rot, Magenta, Blau, Cyan, Grün und Gelb bei 75% der codierten Signalamplitude.",
+    "limitsTitle": "Was die Browservorschau misst",
+    "limitsBody": "Die Anzeigen werten das vom Browser decodierte Videobild anhand der Luma- und Chromakoeffizienten nach Rec.709 aus. So erhältst du eine praktische SDR-Bildvorschau. Der Browser kann Farben und Pegel beim Decodieren umwandeln. Nutze für HDR-Mastering oder die Prüfung von Sendepegeln die Signalanzeigen deines Videoschnittprogramms. Videodateien werden lokal verarbeitet."
+  }
+}

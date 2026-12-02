@@ -1,0 +1,26 @@
+{
+  "video": "Vidéo",
+  "chooseVideo": "Choisir une vidéo",
+  "example": "Essayer les barres de couleur et le dégradé de gris",
+  "formats": "MP4, WebM et autres formats vidéo pris en charge par votre navigateur",
+  "empty": "Choisissez une vidéo pour afficher sa forme d’onde et son vectorscope.",
+  "loading": "Lecture de la première image…",
+  "videoError": "Impossible de lire cette vidéo. Essayez un clip SDR au format MP4 ou WebM.",
+  "analysisError": "Impossible de lire cette image. Déplacez la tête de lecture ou ouvrez un autre clip.",
+  "waveform": "Forme d’onde de luminance",
+  "vectorscope": "Vectorscope",
+  "level": "Niveau de luminance (%)",
+  "targets": "Repères de couleur à 75%",
+  "range": "Plage de luminance {min}–{max}",
+  "position": "Position {time}",
+  "article": {
+    "useTitle": "Inspecter la luminosité et les couleurs d’une image vidéo",
+    "useBody": "Ouvrez un clip SDR depuis votre appareil et utilisez les commandes vidéo pour le lire, le mettre en pause ou vous déplacer dans le clip. Les deux instruments suivent l’image courante. Dans l’exemple, les barres de couleur forment des groupes distincts sur le vectorscope. Passez au-delà de la moitié du clip pour voir un dégradé de gris neutres. Il trace une ligne sur la forme d’onde et se concentre près du centre du vectorscope.",
+    "waveTitle": "Lire une forme d’onde de luminance",
+    "waveBody": "L’axe horizontal suit l’image de gauche à droite. L’axe vertical indique le niveau de l’image décodée, du noir à 0% au blanc à 100%. La forme d’onde aide à repérer les hautes lumières, les ombres profondes ou une variation de luminosité dans l’image. Une trace plus lumineuse signifie qu’un plus grand nombre de pixels échantillonnés partagent cette position et ce niveau.",
+    "vectorTitle": "Lire le vectorscope",
+    "vectorBody": "Le vectorscope place Cb sur l’axe horizontal et Cr sur l’axe vertical. La direction d’un groupe correspond à sa teinte, tandis que sa distance au centre indique sa chrominance. Les couleurs neutres se regroupent près du centre. Les six repères montrent les positions du rouge, du magenta, du bleu, du cyan, du vert et du jaune pour une amplitude de signal de 75%.",
+    "limitsTitle": "Ce que mesure l’aperçu dans le navigateur",
+    "limitsBody": "Les instruments échantillonnent l’image décodée par le navigateur et utilisent les coefficients de luma et de chrominance de la norme Rec.709. Vous obtenez ainsi un aperçu de l’image SDR. Le navigateur peut convertir les couleurs et les niveaux au décodage. Pour le mastering HDR ou la vérification des niveaux de diffusion, utilisez les instruments de mesure du signal de votre logiciel de montage. Les vidéos sont traitées localement."
+  }
+}

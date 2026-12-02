@@ -1,0 +1,4 @@
+{
+  "name": "Dạng sóng và Vectorscope cho video",
+  "description": "Kiểm tra độ sáng và màu sắc của video SDR trên thiết bị. Xem dạng sóng luma và Vectorscope Cb/Cr cập nhật theo khung hình khi phát hoặc tua video."
+}

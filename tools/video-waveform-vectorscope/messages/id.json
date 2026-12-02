@@ -1,0 +1,26 @@
+{
+  "video": "Video",
+  "chooseVideo": "Pilih video",
+  "example": "Coba bilah warna dan gradien abu-abu",
+  "formats": "MP4, WebM, dan format video lain yang didukung browser Anda",
+  "empty": "Pilih video untuk melihat bentuk gelombang dan vectorscope-nya.",
+  "loading": "Membaca frame pertama…",
+  "videoError": "Video ini tidak dapat diputar. Coba klip SDR MP4 atau WebM.",
+  "analysisError": "Frame video tidak dapat dibaca. Coba pindah ke bagian lain atau buka klip lain.",
+  "waveform": "Bentuk gelombang luma",
+  "vectorscope": "Vectorscope",
+  "level": "Level luma (%)",
+  "targets": "Penanda warna sinyal 75%",
+  "range": "Rentang luma {min}–{max}",
+  "position": "Posisi {time}",
+  "article": {
+    "useTitle": "Periksa kecerahan dan warna pada frame video",
+    "useBody": "Buka klip SDR dari perangkat Anda. Gunakan kontrol video untuk memutar, menjeda, atau berpindah posisi. Kedua skop mengikuti gambar yang sedang ditampilkan. Pada video contoh, bilah warna membentuk kelompok terpisah di vectorscope. Lewati titik tengah video untuk melihat gradien abu-abu netral. Gradien ini membentuk garis pada bentuk gelombang dan terkumpul di dekat pusat vectorscope.",
+    "waveTitle": "Cara membaca bentuk gelombang luma",
+    "waveBody": "Sumbu horizontal mengikuti gambar dari kiri ke kanan. Sumbu vertikal menunjukkan level gambar yang telah didekode, dari hitam pada 0% hingga putih pada 100%. Gunakan bentuk gelombang untuk menemukan area terang, bayangan gelap, atau perubahan kecerahan di sepanjang frame. Jejak yang lebih terang berarti lebih banyak piksel sampel berada pada posisi horizontal dan level luma yang sama.",
+    "vectorTitle": "Cara membaca vectorscope",
+    "vectorBody": "Vectorscope memetakan Cb pada sumbu horizontal dan Cr pada sumbu vertikal. Arah kelompok titik menunjukkan rona warnanya, sedangkan jaraknya dari pusat menunjukkan kroma. Warna netral mengelompok di dekat pusat. Enam penanda menunjukkan posisi merah, magenta, biru, sian, hijau, dan kuning saat amplitudo sinyal yang dikodekan mencapai 75%.",
+    "limitsTitle": "Apa yang diukur oleh pratinjau di browser",
+    "limitsBody": "Kedua skop mengambil sampel frame hasil dekode browser dan menggunakan koefisien luma serta kroma Rec.709. Hasilnya memberikan pratinjau praktis untuk gambar SDR. Browser dapat mengubah warna dan level saat mendekode video. Gunakan skop sinyal pada editor video untuk mastering HDR atau pemeriksaan level siaran. File video diproses secara lokal."
+  }
+}

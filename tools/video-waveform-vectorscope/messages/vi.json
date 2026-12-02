@@ -1,0 +1,26 @@
+{
+  "video": "Video",
+  "chooseVideo": "Chọn video",
+  "example": "Thử dải màu và dải xám chuyển sắc",
+  "formats": "MP4, WebM và các định dạng video khác mà trình duyệt hỗ trợ",
+  "empty": "Chọn video để xem dạng sóng và Vectorscope.",
+  "loading": "Đang đọc khung hình đầu tiên…",
+  "videoError": "Không phát được video này. Hãy thử video SDR định dạng MP4 hoặc WebM.",
+  "analysisError": "Không đọc được khung hình. Hãy tua đến vị trí khác hoặc mở video khác.",
+  "waveform": "Dạng sóng luma",
+  "vectorscope": "Vectorscope",
+  "level": "Mức luma (%)",
+  "targets": "Mốc màu 75%",
+  "range": "Dải luma {min}–{max}",
+  "position": "Vị trí phát {time}",
+  "article": {
+    "useTitle": "Kiểm tra độ sáng và màu của một khung hình video",
+    "useBody": "Mở video SDR trên thiết bị rồi dùng trình phát để phát, tạm dừng hoặc tua. Cả hai biểu đồ đều cập nhật theo khung hình hiện tại. Trong video mẫu, các thanh màu tạo thành những cụm riêng trên Vectorscope. Tua qua nửa video để xem dải xám trung tính chuyển dần từ tối sang sáng. Dải này tạo một đường trên dạng sóng và gom các điểm gần tâm Vectorscope.",
+    "waveTitle": "Cách đọc dạng sóng luma",
+    "waveBody": "Trục ngang tương ứng với vị trí từ trái sang phải trong ảnh. Trục dọc biểu thị mức sáng của hình ảnh đã giải mã, từ đen ở 0% đến trắng ở 100%. Dùng dạng sóng để xác định vị trí vùng sáng, vùng tối hoặc nơi độ sáng thay đổi trong khung hình. Vệt càng sáng thì càng có nhiều điểm ảnh được lấy mẫu có cùng vị trí và mức sáng.",
+    "vectorTitle": "Cách đọc Vectorscope",
+    "vectorBody": "Vectorscope đặt Cb trên trục ngang và Cr trên trục dọc. Hướng của một cụm điểm cho biết sắc độ, còn khoảng cách từ cụm đó đến tâm cho biết độ lớn của thành phần màu (chroma). Các màu trung tính tập trung gần tâm. Sáu mốc biểu thị vị trí của màu đỏ, magenta, lam, cyan, lục và vàng khi tín hiệu đã mã hóa có biên độ 75%.",
+    "limitsTitle": "Trình duyệt đo những gì khi xem trước?",
+    "limitsBody": "Các biểu đồ lấy mẫu khung hình do trình duyệt giải mã và dùng các hệ số luma và chroma của Rec.709 để phân tích hình ảnh SDR. Trình duyệt có thể chuyển đổi màu và mức tín hiệu trong quá trình giải mã. Hãy dùng các công cụ đo tín hiệu của phần mềm dựng video khi hoàn thiện bản HDR hoặc kiểm tra mức tín hiệu theo chuẩn phát sóng. Tệp video được xử lý ngay trên thiết bị."
+  }
+}
