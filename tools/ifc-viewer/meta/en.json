@@ -1,0 +1,4 @@
+{
+  "name": "IFC Viewer",
+  "description": "Open IFC BIM models in your browser. Rotate, pan, and zoom the 3D model, then select building elements to inspect their IFC type, GlobalId, and properties."
+}

@@ -33295,6 +33295,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ifc-viewer",
+    category: "3d-cad",
+    icon: "building-2",
+    tags: ["ifc", "bim", "building", "architecture", "3d", "model", "viewer"],
+    locales: {
+      ar: {
+        name: "عارض IFC",
+        description:
+          "افتح نماذج معلومات البناء (BIM) بصيغة IFC في متصفحك. دوّر العرض ثلاثي الأبعاد وحرّكه وكبّره، ثم حدّد عناصر المبنى لفحص نوع IFC والمعرّف GlobalId والخصائص لكل عنصر.",
+      },
+      de: {
+        name: "IFC-Betrachter",
+        description:
+          "Öffne IFC-BIM-Modelle direkt im Browser. Drehe, verschiebe und zoome das 3D-Modell. Wähle Bauteile aus, um ihren IFC-Typ, ihre GlobalId und ihre Eigenschaften zu prüfen.",
+      },
+      en: {
+        name: "IFC Viewer",
+        description:
+          "Open IFC BIM models in your browser. Rotate, pan, and zoom the 3D model, then select building elements to inspect their IFC type, GlobalId, and properties.",
+      },
+      es: {
+        name: "Visor de IFC",
+        description:
+          "Abre modelos BIM en formato IFC en tu navegador. Gira, desplaza y amplía el modelo 3D, y selecciona elementos constructivos para consultar su tipo IFC, su GlobalId y sus propiedades.",
+      },
+      fr: {
+        name: "Visionneuse IFC",
+        description:
+          "Ouvrez des modèles BIM au format IFC dans votre navigateur. Faites pivoter, déplacez et zoomez la vue 3D, puis sélectionnez des éléments pour consulter leur type IFC, leur GlobalId et leurs propriétés.",
+      },
+      he: {
+        name: "מציג IFC",
+        description:
+          "פתחו מודלי BIM בפורמט IFC בדפדפן. סובבו את המודל התלת־ממדי, הזיזו את התצוגה ושנו את הזום. בחרו רכיבי בניין כדי לבדוק את סוג ה־IFC, את המזהה GlobalId ואת המאפיינים שלהם.",
+      },
+      hi: {
+        name: "IFC व्यूअर",
+        description:
+          "अपने ब्राउज़र में IFC फ़ॉर्मैट के BIM मॉडल खोलें। 3D दृश्य को घुमाएँ, खिसकाएँ और ज़ूम करें। इमारत के हिस्से चुनकर उनका IFC प्रकार, GlobalId और गुण देखें।",
+      },
+      id: {
+        name: "Penampil IFC",
+        description:
+          "Buka model BIM berformat IFC di browser. Putar, geser, dan perbesar atau perkecil tampilan 3D, lalu pilih elemen bangunan untuk memeriksa tipe IFC, GlobalId, dan propertinya.",
+      },
+      it: {
+        name: "Visualizzatore IFC",
+        description:
+          "Apri modelli BIM in formato IFC nel browser. Ruota, sposta e ingrandisci la vista 3D, poi seleziona gli elementi dell’edificio per consultarne tipo IFC, GlobalId e proprietà.",
+      },
+      ja: {
+        name: "IFC ビューアー",
+        description:
+          "ブラウザーで IFC BIM モデルを開きます。3D モデルを回転、パン、ズームし、建物要素を選択して IFC タイプ、GlobalId、プロパティを確認できます。",
+      },
+      ko: {
+        name: "IFC 뷰어",
+        description:
+          "브라우저에서 IFC BIM 모델을 엽니다. 3D 모델을 회전, 이동 및 확대·축소한 다음 건물 요소를 선택하여 IFC 유형, GlobalId 및 특성을 확인합니다.",
+      },
+      ms: {
+        name: "Pemapar IFC",
+        description:
+          "Buka model BIM berformat IFC dalam pelayar. Putar, alih pandangan dan zum model 3D, kemudian pilih elemen bangunan untuk memeriksa jenis IFC, GlobalId dan sifatnya.",
+      },
+      nl: {
+        name: "IFC-viewer",
+        description:
+          "Open IFC-BIM-modellen in je browser. Draai, verschuif en zoom in de 3D-weergave. Selecteer bouwelementen om hun IFC-type, GlobalId en eigenschappen te bekijken.",
+      },
+      no: {
+        name: "IFC-viser",
+        description:
+          "Åpne BIM-modeller i IFC-format i nettleseren. Roter, panorer og zoom i 3D-visningen. Velg bygningsdeler for å se IFC-type, GlobalId og egenskaper.",
+      },
+      pl: {
+        name: "Przeglądarka plików IFC",
+        description:
+          "Otwieraj modele BIM w formacie IFC w przeglądarce. Obracaj, przesuwaj i powiększaj widok 3D, a potem wybieraj elementy budynku, aby sprawdzić ich typ IFC, GlobalId i właściwości.",
+      },
+      pt: {
+        name: "Visualizador de IFC",
+        description:
+          "Abra modelos BIM em formato IFC no navegador. Gire, mova e ajuste o zoom da vista 3D e selecione elementos da construção para consultar o tipo IFC, o GlobalId e as propriedades.",
+      },
+      ru: {
+        name: "Просмотр IFC",
+        description:
+          "Открывайте BIM-модели в формате IFC прямо в браузере. Вращайте, сдвигайте и масштабируйте 3D-вид, выбирайте элементы здания и проверяйте их тип IFC, GlobalId и свойства.",
+      },
+      sv: {
+        name: "IFC-visare",
+        description:
+          "Öppna BIM-modeller i IFC-format i webbläsaren. Rotera, panorera och zooma i 3D-vyn. Välj byggdelar för att granska deras IFC-typ, GlobalId och egenskaper.",
+      },
+      th: {
+        name: "โปรแกรมดู IFC",
+        description:
+          "เปิดโมเดล BIM รูปแบบ IFC ในเบราว์เซอร์ หมุน เลื่อน และซูมโมเดล 3 มิติ แล้วเลือกองค์ประกอบอาคารเพื่อดูประเภท IFC, GlobalId และคุณสมบัติ",
+      },
+      tr: {
+        name: "IFC Görüntüleyici",
+        description:
+          "IFC biçimindeki BIM modellerini tarayıcınızda açın. 3B görünümü döndürün, kaydırın veya yakınlaştırın. Yapı elemanlarını seçerek IFC türünü, GlobalId değerini ve özelliklerini inceleyin.",
+      },
+      vi: {
+        name: "Trình xem IFC",
+        description:
+          "Mở mô hình BIM định dạng IFC trong trình duyệt. Xoay, di chuyển góc nhìn và thu phóng mô hình 3D, rồi chọn cấu kiện để xem loại IFC, GlobalId và các thuộc tính.",
+      },
+      "zh-CN": {
+        name: "IFC 查看器",
+        description:
+          "在浏览器中打开 IFC BIM 模型。旋转、平移和缩放三维模型，然后选择建筑构件以查看其 IFC 类型、GlobalId 和属性。",
+      },
+      "zh-TW": {
+        name: "IFC 檢視器",
+        description:
+          "在瀏覽器中開啟 IFC BIM 模型。旋轉、平移和縮放 3D 模型，然後選取建築元素以檢查其 IFC 類型、GlobalId 和性質。",
+      },
+    },
+  },
+  {
     slug: "iges-to-step-converter",
     category: "3d-cad",
     icon: "arrow-left-right",

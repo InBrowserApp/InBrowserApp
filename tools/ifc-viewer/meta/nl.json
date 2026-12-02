@@ -1,0 +1,4 @@
+{
+  "name": "IFC-viewer",
+  "description": "Open IFC-BIM-modellen in je browser. Draai, verschuif en zoom in de 3D-weergave. Selecteer bouwelementen om hun IFC-type, GlobalId en eigenschappen te bekijken."
+}

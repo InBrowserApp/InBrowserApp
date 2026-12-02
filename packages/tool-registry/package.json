@@ -266,6 +266,7 @@
     "@tool/ics-csv-converter": "workspace:*",
     "@tool/ics-merger": "workspace:*",
     "@tool/id-photo-maker": "workspace:*",
+    "@tool/ifc-viewer": "workspace:*",
     "@tool/iges-to-step-converter": "workspace:*",
     "@tool/iges-viewer": "workspace:*",
     "@tool/image-background-remover": "workspace:*",

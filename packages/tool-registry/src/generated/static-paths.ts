@@ -23830,6 +23830,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ifc-viewer",
+    language: "ar",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "de",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "en",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "es",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "fr",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "he",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "hi",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "id",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "it",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "ja",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "ko",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "ms",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "nl",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "no",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "pl",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "pt",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "ru",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "sv",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "th",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "tr",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "vi",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "ifc-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "iges-to-step-converter",
     language: "ar",
   },
