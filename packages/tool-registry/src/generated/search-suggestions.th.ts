@@ -2538,6 +2538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "image",
+    name: "ออกแบบลายผ้าควิลต์แบบผ้าต่อ",
+    slug: "quilt-layout-designer",
+  },
+  {
     category: "time",
     name: "ซิงก์ไทม์โค้ดวิทยุ",
     slug: "radio-timecode",

@@ -46646,6 +46646,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "quilt-layout-designer",
+    language: "ar",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "de",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "en",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "es",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "fr",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "he",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "hi",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "id",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "it",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "ja",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "ko",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "ms",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "nl",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "no",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "pl",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "pt",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "ru",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "sv",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "th",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "tr",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "vi",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "zh-CN",
+  },
+  {
+    slug: "quilt-layout-designer",
+    language: "zh-TW",
+  },
+  {
     slug: "radio-timecode",
     language: "ar",
   },

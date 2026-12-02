@@ -64989,6 +64989,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "quilt-layout-designer",
+    category: "image",
+    icon: "layout-grid",
+    tags: [
+      "quilt",
+      "patchwork",
+      "fabric",
+      "half-square triangle",
+      "pattern",
+      "layout",
+    ],
+    locales: {
+      ar: {
+        name: "أداة تصميم مخطط لحاف الباتشورك",
+        description:
+          "خطّط لوجه لحاف مرقّع باستخدام مربعات ووحدات مربعة من مثلثين. جرّب ألوان الأقمشة وتحقّق من المقاسات بعد الخياطة وعدد القطع، ثم اطبع المخطط.",
+      },
+      de: {
+        name: "Quilt-Layout-Designer",
+        description:
+          "Plane ein Patchwork-Top aus Quadraten und Halbquadrat-Dreiecken. Probiere Stofffarben aus, prüfe Fertigmaße und Stückzahlen und drucke den Entwurf aus.",
+      },
+      en: {
+        name: "Quilt Layout Designer",
+        description:
+          "Plan a patchwork quilt top with squares and half-square triangles. Try fabric colors, check the finished dimensions and piece counts, and print the layout.",
+      },
+      es: {
+        name: "Diseñador de colchas de patchwork",
+        description:
+          "Diseña el top de una colcha de patchwork con cuadrados y bloques de triángulos de medio cuadrado. Prueba colores, consulta las medidas finales y el número de piezas e imprime el diseño.",
+      },
+      fr: {
+        name: "Concepteur de quilts en patchwork",
+        description:
+          "Composez un dessus de quilt en carrés et en blocs de triangles demi-carrés. Testez les couleurs des tissus, vérifiez les dimensions finies et le nombre de pièces, puis imprimez le plan.",
+      },
+      he: {
+        name: "כלי לתכנון פריסת שמיכת טלאים",
+        description:
+          "עצבו את חזית שמיכת הטלאים מריבועים ומבלוקים מרובעים משני משולשים. נסו צבעי בדים, בדקו את המידות לאחר התפירה ואת מספר החלקים והדפיסו את הפריסה.",
+      },
+      hi: {
+        name: "पैचवर्क रजाई लेआउट डिज़ाइनर",
+        description:
+          "चौकोर और त्रिकोण वाले ब्लॉकों से पैचवर्क रजाई का ऊपरी भाग डिज़ाइन करें। कपड़ों के रंग आज़माएँ, सिलाई के बाद का माप और टुकड़ों की गिनती देखें, और लेआउट प्रिंट करें।",
+      },
+      id: {
+        name: "Perancang Tata Letak Selimut Perca",
+        description:
+          "Rancang bagian atas selimut perca dengan blok persegi dan blok dua segitiga. Coba paduan warna kain, cek ukuran jadi dan jumlah potongan, lalu cetak tata letaknya.",
+      },
+      it: {
+        name: "Progetta trapunte patchwork",
+        description:
+          "Progetta il top di una trapunta patchwork con quadrati e blocchi HST a due triangoli. Prova i colori dei tessuti, controlla le misure finite e il numero di pezzi, poi stampa lo schema.",
+      },
+      ja: {
+        name: "パッチワークキルト配置デザイナー",
+        description:
+          "正方形とハーフスクエアトライアングルを並べて、キルトトップをデザイン。生地の配色を試し、仕上がり寸法とピースの枚数を確認して配置図を印刷できます。",
+      },
+      ko: {
+        name: "퀼트 배치 디자이너",
+        description:
+          "정사각형과 하프 스퀘어 트라이앵글로 패치워크 퀼트 탑을 디자인하세요. 원단 색을 조합하고 완성 크기와 조각 수를 확인한 뒤 배치도를 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Pereka Susun Atur Kuilt Tampal Cantum",
+        description:
+          "Rancang lapisan atas kuilt tampal cantum menggunakan blok segi empat sama dan blok dua segi tiga. Cuba padanan warna kain, semak ukuran siap dan bilangan potongan, kemudian cetak susun atur.",
+      },
+      nl: {
+        name: "Quiltindeling ontwerpen",
+        description:
+          "Ontwerp een quilttop van patchwork met vierkanten en HST-blokken van twee driehoeken. Probeer stofkleuren, bekijk de afgewerkte maten en aantallen en druk het ontwerp af.",
+      },
+      no: {
+        name: "Lappeteppeplanlegger",
+        description:
+          "Planlegg en quilttopp med kvadrater og trekantblokker (HST). Prøv ulike stoffarger, se ferdige mål og antall stoffbiter, og skriv ut oppsettet.",
+      },
+      pl: {
+        name: "Projektant patchworku",
+        description:
+          "Zaplanuj wierzch narzuty patchworkowej z kwadratów i bloków HST. Wypróbuj kolory tkanin, sprawdź gotowe wymiary i liczbę elementów, a następnie wydrukuj układ.",
+      },
+      pt: {
+        name: "Planificador de colchas de patchwork",
+        description:
+          "Planeie a frente de uma colcha de patchwork com quadrados e blocos de dois triângulos. Experimente cores, consulte as medidas finais e o número de peças e imprima o esquema.",
+      },
+      ru: {
+        name: "Конструктор раскладки лоскутного одеяла",
+        description:
+          "Составьте лоскутный верх из квадратов и квадратных блоков из двух треугольников. Подберите цвета тканей, проверьте размеры готового верха и количество деталей, затем распечатайте схему.",
+      },
+      sv: {
+        name: "Quiltplanerare",
+        description:
+          "Planera en quiltöverdel i lappteknik med kvadrater och triangelblock (HST). Prova olika tygfärger, se färdiga mått och antal tygbitar och skriv ut layouten.",
+      },
+      th: {
+        name: "ออกแบบลายผ้าควิลต์แบบผ้าต่อ",
+        description:
+          "วางลายผ้าชั้นบนของผ้าควิลต์ด้วยบล็อกสี่เหลี่ยมและบล็อกสามเหลี่ยมครึ่งสี่เหลี่ยม ลองจับคู่สีผ้า ดูขนาดหลังเย็บและจำนวนชิ้นผ้า แล้วพิมพ์แบบ",
+      },
+      tr: {
+        name: "Kırkyama yorgan düzeni tasarım aracı",
+        description:
+          "Karelerle ve iki üçgenden oluşan kare bloklarla yorganın kırkyama üst yüzünü tasarlayın. Kumaş renklerini deneyin, bitmiş ölçüleri ve parça sayılarını kontrol edin, düzeni yazdırın.",
+      },
+      vi: {
+        name: "Thiết kế bố cục chăn ghép vải",
+        description:
+          "Lên bố cục mặt chăn ghép vải bằng các khối vuông và khối vuông ghép hai tam giác. Thử màu vải, xem kích thước hoàn thiện và số mảnh vải rồi in bố cục.",
+      },
+      "zh-CN": {
+        name: "拼布被面布局设计器",
+        description:
+          "用正方形和半方三角拼块设计拼布被面。搭配布料颜色，查看成品尺寸和所需布片数量，并打印布局图。",
+      },
+      "zh-TW": {
+        name: "拼布被面設計器",
+        description:
+          "用正方形與半方三角布塊設計拼布被面。試搭布料顏色、查看完成尺寸及布片數量，並列印配置圖。",
+      },
+    },
+  },
+  {
     slug: "radio-timecode",
     category: "time",
     icon: "clock3",

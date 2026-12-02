@@ -2538,6 +2538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "image",
+    name: "पैचवर्क रजाई लेआउट डिज़ाइनर",
+    slug: "quilt-layout-designer",
+  },
+  {
     category: "time",
     name: "रेडियो टाइमकोड सिंक",
     slug: "radio-timecode",

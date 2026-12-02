@@ -2538,6 +2538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "image",
+    name: "Pereka Susun Atur Kuilt Tampal Cantum",
+    slug: "quilt-layout-designer",
+  },
+  {
     category: "time",
     name: "Penyegerakan kod masa radio",
     slug: "radio-timecode",

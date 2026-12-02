@@ -2538,6 +2538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "image",
+    name: "Thiết kế bố cục chăn ghép vải",
+    slug: "quilt-layout-designer",
+  },
+  {
     category: "time",
     name: "Đồng bộ mã thời gian vô tuyến",
     slug: "radio-timecode",

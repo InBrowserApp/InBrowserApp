@@ -2538,6 +2538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "image",
+    name: "Diseñador de colchas de patchwork",
+    slug: "quilt-layout-designer",
+  },
+  {
     category: "time",
     name: "Sincronización de códigos horarios de radio",
     slug: "radio-timecode",
