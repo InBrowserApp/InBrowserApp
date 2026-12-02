@@ -31650,6 +31650,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "knitting-crochet-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "korean-romanization",
     language: "ar",
   },

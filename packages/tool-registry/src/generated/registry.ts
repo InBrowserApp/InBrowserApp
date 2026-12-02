@@ -44969,6 +44969,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geojson-viewer", "geojson-validator"],
   },
   {
+    slug: "knitting-crochet-chart-maker",
+    category: "image",
+    icon: "layout-grid",
+    tags: [
+      "knitting",
+      "filet crochet",
+      "stitch chart",
+      "mesh",
+      "pattern",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ مخططات التريكو وكروشيه الفيليه",
+        description:
+          "ارسم مخططات غرز التريكو أو شبكات كروشيه الفيليه بمربعات فارغة ومملوءة. رقّم الصفوف وعاين الرموز واطبع المخطط أو احفظه كمشروع قابل للتعديل.",
+      },
+      de: {
+        name: "Strickschriften und Filethäkelmuster erstellen",
+        description:
+          "Zeichne druckbare Strickschriften oder Filethäkelmuster mit offenen und gefüllten Kästchen. Nummeriere die Reihen, prüfe die Symbole und speichere dein bearbeitbares Projekt.",
+      },
+      en: {
+        name: "Knitting & Filet Crochet Chart Maker",
+        description:
+          "Draw printable knitting stitch charts or open and filled filet crochet grids. Number rows, preview symbols, and save an editable project.",
+      },
+      es: {
+        name: "Creador de gráficos de punto y ganchillo filet",
+        description:
+          "Dibuja gráficos imprimibles de punto o cuadrículas de ganchillo filet con casillas abiertas y rellenas. Numera las filas, revisa los símbolos y guarda un proyecto editable.",
+      },
+      fr: {
+        name: "Créateur de grilles de tricot et de crochet filet",
+        description:
+          "Dessinez des grilles de tricot ou de crochet filet à imprimer. Alternez cases vides et pleines, numérotez les rangs, vérifiez les symboles et gardez un projet modifiable.",
+      },
+      he: {
+        name: "מחולל תרשימים לסריגה בשתי מסרגות ולקרושה פילה",
+        description:
+          "צרו תרשימי עיניים להדפסה או רשתות קרושה פילה עם משבצות פתוחות ומלאות. מספרו שורות, בדקו סימנים ושמרו את התרשים כפרויקט שניתן לערוך.",
+      },
+      hi: {
+        name: "सलाई की बुनाई और फ़िले क्रोशिया का चार्ट बनाएँ",
+        description:
+          "सलाई की बुनाई के फंदों या फ़िले क्रोशिया के खुले और भरे खानों का प्रिंट करने योग्य चार्ट बनाएँ। पंक्तियों को नंबर दें, चिह्न देखें और संपादन के लिए प्रोजेक्ट सहेजें।",
+      },
+      id: {
+        name: "Pembuat Bagan Rajut Dua Jarum dan Crochet Filet",
+        description:
+          "Gambar bagan tusuk rajut atau kisi petak terbuka dan terisi untuk crochet filet, siap dicetak. Beri nomor pada baris, lihat simbol, dan simpan proyek untuk diedit lagi.",
+      },
+      it: {
+        name: "Creatore di schemi per maglia e uncinetto filet",
+        description:
+          "Disegna schemi stampabili con i punti della maglia o griglie per uncinetto filet con quadretti vuoti e pieni. Numera le righe, controlla i simboli e salva un progetto modificabile.",
+      },
+      ja: {
+        name: "棒針編み・方眼編みの編み図メーカー",
+        description:
+          "棒針編みの記号図や、かぎ針で編む方眼編みの図案を作成できます。段番号と記号を確認して印刷し、編集できるプロジェクトも保存できます。",
+      },
+      ko: {
+        name: "대바늘뜨기·코바늘 방안뜨기 도안 만들기",
+        description:
+          "인쇄할 수 있는 대바늘 기호 도안이나 빈 칸과 채운 칸으로 구성된 코바늘 방안뜨기 도안을 그리세요. 단 번호와 기호를 확인하고 편집 가능한 프로젝트를 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Cipta Carta Kait Dua Jarum dan Kait Filet",
+        description:
+          "Lukis carta mata kait dua jarum atau grid petak terbuka dan penuh untuk kait filet yang boleh dicetak. Nomborkan baris, pratonton simbol dan simpan projek untuk disunting.",
+      },
+      nl: {
+        name: "Breischema en filethaakpatroon maken",
+        description:
+          "Teken een afdrukbaar breischema of een filethaakpatroon met open en dichte vakjes. Nummer de toeren, bekijk de symbolen en sla je project op om het later te bewerken.",
+      },
+      no: {
+        name: "Lag diagrammer for strikking og filethekling",
+        description:
+          "Tegn strikkediagrammer eller åpne og fylte ruter til filethekling. Nummerer radene, se symbolene og lagre et redigerbart prosjekt.",
+      },
+      pl: {
+        name: "Kreator schematów na druty i do szydełkowania filetowego",
+        description:
+          "Twórz schematy oczek na druty i siatki do szydełkowania filetowego. Numeruj rzędy, sprawdzaj symbole i zapisuj projekt do edycji lub wydruku.",
+      },
+      pt: {
+        name: "Criador de gráficos de tricot e croché filet",
+        description:
+          "Desenhe gráficos de tricot para imprimir ou grelhas de croché filet com quadrículas abertas e preenchidas. Numere as carreiras, reveja os símbolos e guarde um projeto editável.",
+      },
+      ru: {
+        name: "Редактор схем для спиц и филейного вязания",
+        description:
+          "Рисуйте схемы петель для спиц и сетки из пустых и заполненных клеток для филейного вязания крючком. Нумеруйте ряды, проверяйте обозначения, печатайте схемы и сохраняйте редактируемые проекты.",
+      },
+      sv: {
+        name: "Diagramskapare för stickning och filetvirkning",
+        description:
+          "Rita utskrivbara stickdiagram och rutor för filetvirkning. Numrera varven, se masksymbolerna och spara ett redigerbart projekt.",
+      },
+      th: {
+        name: "เครื่องมือสร้างผังลายนิตติ้งและโครเชต์ฟิเลต์",
+        description:
+          "วาดผังสัญลักษณ์นิตติ้งหรือผังโครเชต์ฟิเลต์แบบช่องโปร่งและช่องทึบเพื่อพิมพ์ใช้งาน ใส่เลขแถว ดูตัวอย่างสัญลักษณ์ และบันทึกโปรเจกต์ไว้แก้ไขต่อ",
+      },
+      tr: {
+        name: "Şiş örgüsü ve file tığ işi şeması oluşturucu",
+        description:
+          "Şiş örgüsü için ilmek şemaları veya file tığ işi için boş ve dolu karelerden desenler çizin. Sıraları numaralandırın, sembolleri önizleyin, şemayı yazdırın ve düzenlenebilir bir proje olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo sơ đồ đan len và móc filet",
+        description:
+          "Vẽ sơ đồ mũi đan hoặc lưới ô trống và ô đặc để móc filet, sẵn sàng in. Đánh số hàng, xem trước ký hiệu và lưu dự án để chỉnh sửa tiếp.",
+      },
+      "zh-CN": {
+        name: "棒针与方格钩针图解编辑器",
+        description:
+          "绘制可打印的棒针编织图解，或用空格和实格设计方格钩针图案。标注行号，预览针法符号，并保存可继续编辑的项目。",
+      },
+      "zh-TW": {
+        name: "棒針與方格鉤針圖解編輯器",
+        description:
+          "繪製可列印的棒針編織圖解，或用空格和實格設計方格鉤針圖案。標示行號、預覽針法符號，並儲存可編輯的專案。",
+      },
+    },
+    relatedGroups: ["craft-pattern-design"],
+  },
+  {
     slug: "korean-romanization",
     category: "text",
     icon: "languages",
@@ -132794,6 +132925,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geojson-data"],
     relatedTools: ["geojson-viewer", "geojson-validator"],
+  },
+  "knitting-crochet-chart-maker": {
+    slug: "knitting-crochet-chart-maker",
+    category: "image",
+    icon: "layout-grid",
+    tags: [
+      "knitting",
+      "filet crochet",
+      "stitch chart",
+      "mesh",
+      "pattern",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ مخططات التريكو وكروشيه الفيليه",
+        description:
+          "ارسم مخططات غرز التريكو أو شبكات كروشيه الفيليه بمربعات فارغة ومملوءة. رقّم الصفوف وعاين الرموز واطبع المخطط أو احفظه كمشروع قابل للتعديل.",
+      },
+      de: {
+        name: "Strickschriften und Filethäkelmuster erstellen",
+        description:
+          "Zeichne druckbare Strickschriften oder Filethäkelmuster mit offenen und gefüllten Kästchen. Nummeriere die Reihen, prüfe die Symbole und speichere dein bearbeitbares Projekt.",
+      },
+      en: {
+        name: "Knitting & Filet Crochet Chart Maker",
+        description:
+          "Draw printable knitting stitch charts or open and filled filet crochet grids. Number rows, preview symbols, and save an editable project.",
+      },
+      es: {
+        name: "Creador de gráficos de punto y ganchillo filet",
+        description:
+          "Dibuja gráficos imprimibles de punto o cuadrículas de ganchillo filet con casillas abiertas y rellenas. Numera las filas, revisa los símbolos y guarda un proyecto editable.",
+      },
+      fr: {
+        name: "Créateur de grilles de tricot et de crochet filet",
+        description:
+          "Dessinez des grilles de tricot ou de crochet filet à imprimer. Alternez cases vides et pleines, numérotez les rangs, vérifiez les symboles et gardez un projet modifiable.",
+      },
+      he: {
+        name: "מחולל תרשימים לסריגה בשתי מסרגות ולקרושה פילה",
+        description:
+          "צרו תרשימי עיניים להדפסה או רשתות קרושה פילה עם משבצות פתוחות ומלאות. מספרו שורות, בדקו סימנים ושמרו את התרשים כפרויקט שניתן לערוך.",
+      },
+      hi: {
+        name: "सलाई की बुनाई और फ़िले क्रोशिया का चार्ट बनाएँ",
+        description:
+          "सलाई की बुनाई के फंदों या फ़िले क्रोशिया के खुले और भरे खानों का प्रिंट करने योग्य चार्ट बनाएँ। पंक्तियों को नंबर दें, चिह्न देखें और संपादन के लिए प्रोजेक्ट सहेजें।",
+      },
+      id: {
+        name: "Pembuat Bagan Rajut Dua Jarum dan Crochet Filet",
+        description:
+          "Gambar bagan tusuk rajut atau kisi petak terbuka dan terisi untuk crochet filet, siap dicetak. Beri nomor pada baris, lihat simbol, dan simpan proyek untuk diedit lagi.",
+      },
+      it: {
+        name: "Creatore di schemi per maglia e uncinetto filet",
+        description:
+          "Disegna schemi stampabili con i punti della maglia o griglie per uncinetto filet con quadretti vuoti e pieni. Numera le righe, controlla i simboli e salva un progetto modificabile.",
+      },
+      ja: {
+        name: "棒針編み・方眼編みの編み図メーカー",
+        description:
+          "棒針編みの記号図や、かぎ針で編む方眼編みの図案を作成できます。段番号と記号を確認して印刷し、編集できるプロジェクトも保存できます。",
+      },
+      ko: {
+        name: "대바늘뜨기·코바늘 방안뜨기 도안 만들기",
+        description:
+          "인쇄할 수 있는 대바늘 기호 도안이나 빈 칸과 채운 칸으로 구성된 코바늘 방안뜨기 도안을 그리세요. 단 번호와 기호를 확인하고 편집 가능한 프로젝트를 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Cipta Carta Kait Dua Jarum dan Kait Filet",
+        description:
+          "Lukis carta mata kait dua jarum atau grid petak terbuka dan penuh untuk kait filet yang boleh dicetak. Nomborkan baris, pratonton simbol dan simpan projek untuk disunting.",
+      },
+      nl: {
+        name: "Breischema en filethaakpatroon maken",
+        description:
+          "Teken een afdrukbaar breischema of een filethaakpatroon met open en dichte vakjes. Nummer de toeren, bekijk de symbolen en sla je project op om het later te bewerken.",
+      },
+      no: {
+        name: "Lag diagrammer for strikking og filethekling",
+        description:
+          "Tegn strikkediagrammer eller åpne og fylte ruter til filethekling. Nummerer radene, se symbolene og lagre et redigerbart prosjekt.",
+      },
+      pl: {
+        name: "Kreator schematów na druty i do szydełkowania filetowego",
+        description:
+          "Twórz schematy oczek na druty i siatki do szydełkowania filetowego. Numeruj rzędy, sprawdzaj symbole i zapisuj projekt do edycji lub wydruku.",
+      },
+      pt: {
+        name: "Criador de gráficos de tricot e croché filet",
+        description:
+          "Desenhe gráficos de tricot para imprimir ou grelhas de croché filet com quadrículas abertas e preenchidas. Numere as carreiras, reveja os símbolos e guarde um projeto editável.",
+      },
+      ru: {
+        name: "Редактор схем для спиц и филейного вязания",
+        description:
+          "Рисуйте схемы петель для спиц и сетки из пустых и заполненных клеток для филейного вязания крючком. Нумеруйте ряды, проверяйте обозначения, печатайте схемы и сохраняйте редактируемые проекты.",
+      },
+      sv: {
+        name: "Diagramskapare för stickning och filetvirkning",
+        description:
+          "Rita utskrivbara stickdiagram och rutor för filetvirkning. Numrera varven, se masksymbolerna och spara ett redigerbart projekt.",
+      },
+      th: {
+        name: "เครื่องมือสร้างผังลายนิตติ้งและโครเชต์ฟิเลต์",
+        description:
+          "วาดผังสัญลักษณ์นิตติ้งหรือผังโครเชต์ฟิเลต์แบบช่องโปร่งและช่องทึบเพื่อพิมพ์ใช้งาน ใส่เลขแถว ดูตัวอย่างสัญลักษณ์ และบันทึกโปรเจกต์ไว้แก้ไขต่อ",
+      },
+      tr: {
+        name: "Şiş örgüsü ve file tığ işi şeması oluşturucu",
+        description:
+          "Şiş örgüsü için ilmek şemaları veya file tığ işi için boş ve dolu karelerden desenler çizin. Sıraları numaralandırın, sembolleri önizleyin, şemayı yazdırın ve düzenlenebilir bir proje olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo sơ đồ đan len và móc filet",
+        description:
+          "Vẽ sơ đồ mũi đan hoặc lưới ô trống và ô đặc để móc filet, sẵn sàng in. Đánh số hàng, xem trước ký hiệu và lưu dự án để chỉnh sửa tiếp.",
+      },
+      "zh-CN": {
+        name: "棒针与方格钩针图解编辑器",
+        description:
+          "绘制可打印的棒针编织图解，或用空格和实格设计方格钩针图案。标注行号，预览针法符号，并保存可继续编辑的项目。",
+      },
+      "zh-TW": {
+        name: "棒針與方格鉤針圖解編輯器",
+        description:
+          "繪製可列印的棒針編織圖解，或用空格和實格設計方格鉤針圖案。標示行號、預覽針法符號，並儲存可編輯的專案。",
+      },
+    },
+    relatedGroups: ["craft-pattern-design"],
   },
   "korean-romanization": {
     slug: "korean-romanization",

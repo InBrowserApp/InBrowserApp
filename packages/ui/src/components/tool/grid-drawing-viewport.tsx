@@ -8,6 +8,7 @@ type Props = {
   label: string
   helpId: string
   cellSize: number
+  sideGutter?: number
   surfaceClass: string
   zoom: number
   panning: boolean
@@ -26,6 +27,7 @@ export function GridDrawingViewport({
   label,
   helpId,
   cellSize,
+  sideGutter = 0,
   surfaceClass,
   zoom,
   panning,
@@ -33,6 +35,7 @@ export function GridDrawingViewport({
   describeCell,
   children,
 }: Props) {
+  const viewWidth = width + 2 * sideGutter
   const viewport = useRef<HTMLDivElement>(null)
   const pointer = useRef<Drag | null>(null)
   const [cursor, setCursor] = useState<Point>({ x: 0, y: 0 })
@@ -41,7 +44,9 @@ export function GridDrawingViewport({
 
   function pointAt(event: PointerEvent<SVGSVGElement>) {
     const rect = event.currentTarget.getBoundingClientRect()
-    const x = Math.floor(((event.clientX - rect.left) * width) / rect.width)
+    const x = Math.floor(
+      ((event.clientX - rect.left) * viewWidth) / rect.width - sideGutter
+    )
     const y = Math.floor(((event.clientY - rect.top) * height) / rect.height)
     return x >= 0 && x < width && y >= 0 && y < height ? { x, y } : null
   }
@@ -89,7 +94,8 @@ export function GridDrawingViewport({
     const scroller = viewport.current!
     const area = scroller.getBoundingClientRect()
     const chart = board.getBoundingClientRect()
-    const cellX = chart.left + ((next.x + 0.5) * chart.width) / width
+    const cellX =
+      chart.left + ((next.x + sideGutter + 0.5) * chart.width) / viewWidth
     const cellY = chart.top + ((next.y + 0.5) * chart.height) / height
     const inset = 12
     scroller.scrollLeft +=
@@ -139,13 +145,13 @@ export function GridDrawingViewport({
         style={{
           width:
             zoom === 1
-              ? `min(100%, ${width * cellSize}px, calc((68vh - 2 * var(--grid-padding) - 2px) * ${width / height}))`
+              ? `min(100%, ${viewWidth * cellSize}px, calc((68vh - 2 * var(--grid-padding) - 2px) * ${viewWidth / height}))`
               : `${zoom * 100}%`,
         }}
       >
         <svg
           aria-hidden="true"
-          viewBox={`0 0 ${width} ${height}`}
+          viewBox={`${-sideGutter} 0 ${viewWidth} ${height}`}
           className={`${surfaceClass} block w-full ring-1 ring-stone-400 ${
             panning
               ? "cursor-grab touch-auto active:cursor-grabbing"

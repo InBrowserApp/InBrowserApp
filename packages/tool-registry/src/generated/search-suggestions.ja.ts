@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "棒針編み・方眼編みの編み図メーカー",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "韓国語ローマ字変換",
     slug: "korean-romanization",

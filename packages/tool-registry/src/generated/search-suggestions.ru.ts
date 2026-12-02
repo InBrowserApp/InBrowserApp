@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "Редактор схем для спиц и филейного вязания",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "Конвертер корейского текста в латиницу",
     slug: "korean-romanization",

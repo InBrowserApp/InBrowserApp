@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "Strickschriften und Filethäkelmuster erstellen",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "Koreanisch in lateinische Schrift umwandeln",
     slug: "korean-romanization",

@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "image",
+    name: "Créateur de grilles de tricot et de crochet filet",
+    slug: "knitting-crochet-chart-maker",
+  },
+  {
     category: "text",
     name: "Convertisseur de coréen en alphabet latin",
     slug: "korean-romanization",
