@@ -1,0 +1,11 @@
+{
+  "inputLabel": "韓国語テキスト",
+  "inputPlaceholder": "韓国語を入力または貼り付け",
+  "outputLabel": "ローマ字表記",
+  "outputPlaceholder": "ここにローマ字表記が表示されます",
+  "exampleLabel": "例を試す",
+  "clearLabel": "クリア",
+  "copyLabel": "コピー",
+  "copiedLabel": "コピーしました",
+  "copyFailedLabel": "コピーできませんでした"
+}

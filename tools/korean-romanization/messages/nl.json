@@ -1,0 +1,11 @@
+{
+  "inputLabel": "Koreaanse tekst",
+  "inputPlaceholder": "Typ of plak Koreaanse tekst",
+  "outputLabel": "Tekst in Latijnse letters",
+  "outputPlaceholder": "Hier verschijnt je tekst in Latijnse letters",
+  "exampleLabel": "Voorbeeld laden",
+  "clearLabel": "Wissen",
+  "copyLabel": "Kopiëren",
+  "copiedLabel": "Gekopieerd",
+  "copyFailedLabel": "Kopiëren mislukt"
+}

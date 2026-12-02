@@ -1,0 +1,11 @@
+{
+  "inputLabel": "טקסט בקוריאנית",
+  "inputPlaceholder": "הקלידו או הדביקו טקסט בקוריאנית",
+  "outputLabel": "תעתיק באותיות לטיניות",
+  "outputPlaceholder": "התעתיק באותיות לטיניות יופיע כאן",
+  "exampleLabel": "נסו דוגמה",
+  "clearLabel": "ניקוי",
+  "copyLabel": "העתקה",
+  "copiedLabel": "הועתק",
+  "copyFailedLabel": "ההעתקה נכשלה"
+}

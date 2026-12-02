@@ -1,0 +1,11 @@
+{
+  "inputLabel": "Корейский текст",
+  "inputPlaceholder": "Введите или вставьте корейский текст",
+  "outputLabel": "Текст латиницей",
+  "outputPlaceholder": "Здесь появится текст латиницей",
+  "exampleLabel": "Вставить пример",
+  "clearLabel": "Очистить",
+  "copyLabel": "Копировать",
+  "copiedLabel": "Скопировано",
+  "copyFailedLabel": "Не удалось скопировать"
+}

@@ -1,0 +1,11 @@
+{
+  "inputLabel": "한국어 입력",
+  "inputPlaceholder": "한국어를 입력하거나 붙여 넣으세요",
+  "outputLabel": "로마자 표기",
+  "outputPlaceholder": "변환된 로마자 표기가 여기에 표시됩니다",
+  "exampleLabel": "예시 보기",
+  "clearLabel": "지우기",
+  "copyLabel": "복사",
+  "copiedLabel": "복사됨",
+  "copyFailedLabel": "복사 실패"
+}

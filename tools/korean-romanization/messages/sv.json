@@ -1,0 +1,11 @@
+{
+  "inputLabel": "Koreansk text",
+  "inputPlaceholder": "Skriv eller klistra in koreansk text",
+  "outputLabel": "Text med latinska bokstäver",
+  "outputPlaceholder": "Här visas texten med latinska bokstäver",
+  "exampleLabel": "Prova ett exempel",
+  "clearLabel": "Rensa",
+  "copyLabel": "Kopiera",
+  "copiedLabel": "Kopierat",
+  "copyFailedLabel": "Det gick inte att kopiera"
+}

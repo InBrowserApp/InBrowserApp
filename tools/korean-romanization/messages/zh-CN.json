@@ -1,0 +1,11 @@
+{
+  "inputLabel": "韩文",
+  "inputPlaceholder": "输入或粘贴韩文",
+  "outputLabel": "罗马字",
+  "outputPlaceholder": "转换后的罗马字将显示在这里",
+  "exampleLabel": "试用示例",
+  "clearLabel": "清空",
+  "copyLabel": "复制",
+  "copiedLabel": "已复制",
+  "copyFailedLabel": "复制失败"
+}

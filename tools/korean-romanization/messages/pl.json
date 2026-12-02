@@ -1,0 +1,11 @@
+{
+  "inputLabel": "Tekst po koreańsku",
+  "inputPlaceholder": "Wpisz lub wklej tekst po koreańsku",
+  "outputLabel": "Tekst alfabetem łacińskim",
+  "outputPlaceholder": "Tutaj pojawi się tekst zapisany alfabetem łacińskim",
+  "exampleLabel": "Wypróbuj przykład",
+  "clearLabel": "Wyczyść",
+  "copyLabel": "Kopiuj",
+  "copiedLabel": "Skopiowano",
+  "copyFailedLabel": "Nie udało się skopiować"
+}

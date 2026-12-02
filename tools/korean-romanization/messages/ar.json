@@ -1,0 +1,11 @@
+{
+  "inputLabel": "النص الكوري",
+  "inputPlaceholder": "اكتب نصًا كوريًا أو الصقه",
+  "outputLabel": "النص بالحروف اللاتينية",
+  "outputPlaceholder": "سيظهر النص بالحروف اللاتينية هنا",
+  "exampleLabel": "جرّب مثالًا",
+  "clearLabel": "مسح",
+  "copyLabel": "نسخ",
+  "copiedLabel": "تم النسخ",
+  "copyFailedLabel": "تعذّر النسخ"
+}

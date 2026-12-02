@@ -1,0 +1,11 @@
+{
+  "inputLabel": "Văn bản tiếng Hàn",
+  "inputPlaceholder": "Nhập hoặc dán văn bản tiếng Hàn",
+  "outputLabel": "Phiên âm Latinh",
+  "outputPlaceholder": "Kết quả phiên âm sẽ hiện ở đây",
+  "exampleLabel": "Thử ví dụ",
+  "clearLabel": "Xóa",
+  "copyLabel": "Sao chép",
+  "copiedLabel": "Đã sao chép",
+  "copyFailedLabel": "Sao chép thất bại"
+}

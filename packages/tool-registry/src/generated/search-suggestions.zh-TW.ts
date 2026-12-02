@@ -1628,6 +1628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "text",
+    name: "韓文羅馬字轉換器",
+    slug: "korean-romanization",
+  },
+  {
     category: "developer",
     name: "KSUID 產生器",
     slug: "ksuid-generator",

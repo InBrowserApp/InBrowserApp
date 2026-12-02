@@ -1,0 +1,11 @@
+{
+  "inputLabel": "Korece metin",
+  "inputPlaceholder": "Korece metin yazın veya yapıştırın",
+  "outputLabel": "Latin harfleriyle metin",
+  "outputPlaceholder": "Latin harfleriyle yazılan metin burada görünecek",
+  "exampleLabel": "Örneği dene",
+  "clearLabel": "Temizle",
+  "copyLabel": "Kopyala",
+  "copiedLabel": "Kopyalandı",
+  "copyFailedLabel": "Kopyalanamadı"
+}
