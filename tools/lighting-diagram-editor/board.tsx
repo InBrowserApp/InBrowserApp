@@ -1,5 +1,5 @@
 import { useId, useRef, useState } from "react"
-import type { PointerEvent, RefObject } from "react"
+import type { ComponentType, PointerEvent, RefObject, SVGProps } from "react"
 
 import {
   Camera,
@@ -13,30 +13,22 @@ import {
 import { constrainPoint, HEIGHT, itemLabel, WIDTH } from "./diagram"
 import type { Diagram, Equipment, Item, Messages, Point } from "./diagram"
 
-export const equipmentIcons = {
-  camera: Camera,
-  subject: ContactRound,
-  light: Sun,
-  softbox: Scan,
-  reflector: FlipHorizontal2,
-  backdrop: RectangleHorizontal,
-}
-
-const colors: Record<Equipment, string> = {
-  camera: "#75dbee",
-  subject: "#f0f4fa",
-  light: "#ffd481",
-  softbox: "#ffd481",
-  reflector: "#a1e0bd",
-  backdrop: "#adb9ce",
+export const equipmentStyles: Record<
+  Equipment,
+  {
+    icon: ComponentType<SVGProps<SVGSVGElement>>
+    color: string
+    beam?: readonly [length: number, spread: number]
+  }
+> = {
+  camera: { icon: Camera, color: "#75dbee", beam: [118, 37] },
+  subject: { icon: ContactRound, color: "#f0f4fa" },
+  light: { icon: Sun, color: "#ffd481", beam: [140, 32] },
+  softbox: { icon: Scan, color: "#ffd481", beam: [155, 54] },
+  reflector: { icon: FlipHorizontal2, color: "#a1e0bd", beam: [84, 26] },
+  backdrop: { icon: RectangleHorizontal, color: "#adb9ce" },
 }
 const roleColors = { key: "#ffd481", fill: "#aab7ff", rim: "#f8a9c8" }
-const beams = {
-  camera: [118, 37],
-  light: [140, 32],
-  softbox: [155, 54],
-  reflector: [84, 26],
-} as const
 
 const steps: Record<string, Point> = {
   ArrowLeft: { x: -1, y: 0 },
@@ -46,13 +38,14 @@ const steps: Record<string, Point> = {
 }
 
 function itemColor(item: Item) {
-  return item.role ? roleColors[item.role] : colors[item.kind]
+  return item.role ? roleColors[item.role] : equipmentStyles[item.kind].color
 }
 
 function Beam({ item }: { item: Item }) {
-  if (item.kind === "subject" || item.kind === "backdrop") return null
+  const beam = equipmentStyles[item.kind].beam
+  if (!beam) return null
 
-  const [length, spread] = beams[item.kind]
+  const [length, spread] = beam
   const color = itemColor(item)
   return (
     <g
@@ -79,6 +72,53 @@ function Beam({ item }: { item: Item }) {
         strokeOpacity=".8"
       />
     </g>
+  )
+}
+
+function fitMarkerLine(element: SVGTSpanElement | null) {
+  if (element?.getComputedTextLength && element.getComputedTextLength() > 240) {
+    element.setAttribute("textLength", "240")
+  }
+}
+
+function MarkerLabel({ x, label }: { x: number; label: string }) {
+  const characters = Array.from(label)
+  const wordBreak = characters.slice(0, 28).lastIndexOf(" ")
+  const split = wordBreak >= 14 ? wordBreak : 27
+  const lines =
+    characters.length > 27
+      ? [
+          characters.slice(0, split).join(""),
+          characters.slice(split).join("").trimStart(),
+        ]
+      : [label]
+  const anchor = x < 145 ? "start" : x > WIDTH - 145 ? "end" : "middle"
+  const offset = anchor === "start" ? -13 : anchor === "end" ? 13 : 0
+
+  return (
+    <text
+      textAnchor={anchor}
+      fontSize="18"
+      fontWeight="600"
+      fill="#f0f4fa"
+      stroke="#131c2b"
+      strokeWidth="5"
+      strokeLinejoin="round"
+      paintOrder="stroke"
+      style={{ unicodeBidi: "plaintext" }}
+    >
+      {lines.map((line, index) => (
+        <tspan
+          key={`${index}:${line}`}
+          ref={fitMarkerLine}
+          x={offset}
+          y={41 + index * 21}
+          lengthAdjust="spacingAndGlyphs"
+        >
+          {line}
+        </tspan>
+      ))}
+    </text>
   )
 }
 
@@ -180,12 +220,10 @@ export function LightingBoard({
         ))}
       </g>
       {shown.map((item) => {
-        const Icon = equipmentIcons[item.kind]
+        const Icon = equipmentStyles[item.kind].icon
         const color = itemColor(item)
         const label = itemLabel(item, messages)
         const selected = selectedId === item.id
-        const anchor =
-          item.x < 145 ? "start" : item.x > WIDTH - 145 ? "end" : "middle"
         const step = 4
         return (
           <g
@@ -197,6 +235,7 @@ export function LightingBoard({
             className="group cursor-grab outline-none active:cursor-grabbing"
             transform={`translate(${item.x} ${item.y})`}
             onFocus={() => onSelect(item.id)}
+            onClick={() => onSelect(item.id)}
             onPointerDown={(event) => {
               event.stopPropagation()
               if (event.button !== 0 || drag.current) return
@@ -248,7 +287,7 @@ export function LightingBoard({
             <circle
               data-selection=""
               r="25"
-              fill="none"
+              fill="transparent"
               stroke="#fff"
               strokeWidth="2"
               opacity={selected ? 1 : 0}
@@ -263,21 +302,7 @@ export function LightingBoard({
               height={24}
               color={color}
             />
-            <text
-              x={anchor === "start" ? -13 : anchor === "end" ? 13 : 0}
-              y="41"
-              fontSize="18"
-              fontWeight="600"
-              textAnchor={anchor}
-              fill="#f0f4fa"
-              stroke="#131c2b"
-              strokeWidth="5"
-              strokeLinejoin="round"
-              paintOrder="stroke"
-              style={{ unicodeBidi: "plaintext" }}
-            >
-              {label}
-            </text>
+            <MarkerLabel x={item.x} label={label} />
           </g>
         )
       })}

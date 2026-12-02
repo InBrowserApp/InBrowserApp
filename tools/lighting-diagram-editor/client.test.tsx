@@ -88,3 +88,19 @@ test("keeps the diagram intact on export failure and supports retry", async () =
     screen.getByRole("group", { name: messages.diagram })
   )
 })
+
+test("activates equipment with a synthesized click and wraps long labels", () => {
+  render(<LightingDiagramEditor messages={messages} />)
+  fireEvent.click(marker(messages.equipment.camera))
+  expect(marker(messages.equipment.camera).getAttribute("aria-pressed")).toBe(
+    "true"
+  )
+
+  const label = "Camera A with a 35 mm lens and diffusion filter"
+  fireEvent.change(screen.getByLabelText(messages.label), {
+    target: { value: label + "\u000B" },
+  })
+  const lines = [...marker(label).querySelectorAll("tspan")]
+  expect(lines.map((line) => line.textContent).join(" ")).toBe(label)
+  expect(lines).toHaveLength(2)
+})

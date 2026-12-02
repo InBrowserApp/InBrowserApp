@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from "react"
+import { useRef, useState } from "react"
 
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -20,7 +20,7 @@ import {
   Undo2,
 } from "@workspace/ui/icons"
 
-import { equipmentIcons, LightingBoard } from "./board"
+import { equipmentStyles, LightingBoard } from "./board"
 import { createItem, itemLabel, presets, updateItem } from "./diagram"
 import type {
   Diagram,
@@ -52,8 +52,6 @@ export default function LightingDiagramEditor({
   const [exportFailed, setExportFailed] = useState(false)
   const editor = useRef<string | null>(null)
   const boardRef = useRef<SVGSVGElement>(null)
-  const labelId = useId()
-  const angleId = useId()
   const { items, past, future } = history
   const selected = items.find((item) => item.id === selectedId)
 
@@ -212,8 +210,8 @@ export default function LightingDiagramEditor({
               {m.addEquipment}
             </legend>
             <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2">
-              {(Object.keys(equipmentIcons) as Equipment[]).map((kind) => {
-                const Icon = equipmentIcons[kind]
+              {(Object.keys(equipmentStyles) as Equipment[]).map((kind) => {
+                const Icon = equipmentStyles[kind].icon
                 return (
                   <Button
                     key={kind}
@@ -235,20 +233,21 @@ export default function LightingDiagramEditor({
               <legend className="max-w-full px-1 text-sm font-semibold break-words">
                 {itemLabel(selected, m)}
               </legend>
-              <label
-                htmlFor={labelId}
-                className="flex flex-col gap-1.5 text-sm"
-              >
+              <label className="flex flex-col gap-1.5 text-sm">
                 {m.label}
                 <Input
-                  id={labelId}
                   dir="auto"
                   value={selected.label ?? ""}
                   placeholder={itemLabel({ ...selected, label: "" }, m)}
                   onChange={(event) =>
                     edit(
                       selected,
-                      { label: event.currentTarget.value },
+                      {
+                        label: event.currentTarget.value.replace(
+                          /[\p{Cc}\uFFFE\uFFFF]/gu,
+                          ""
+                        ),
+                      },
                       "label"
                     )
                   }
@@ -258,7 +257,7 @@ export default function LightingDiagramEditor({
               {selected.kind !== "subject" && (
                 <div className="flex flex-col gap-1">
                   <div className="flex items-center justify-between gap-2 text-sm">
-                    <span id={angleId}>{m.angle}</span>
+                    <span>{m.angle}</span>
                     <span
                       dir="ltr"
                       className="font-mono text-xs text-muted-foreground tabular-nums"
@@ -267,7 +266,7 @@ export default function LightingDiagramEditor({
                     </span>
                   </div>
                   <Slider
-                    aria-labelledby={angleId}
+                    aria-label={m.angle}
                     aria-valuetext={`${selected.angle}°`}
                     dir="ltr"
                     min={0}

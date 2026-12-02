@@ -18,6 +18,16 @@ export type Diagram = readonly Item[]
 export const WIDTH = 640
 export const HEIGHT = 416
 
+// Add new equipment at the closest open position on this grid.
+const spawnPositions = Array.from({ length: 35 }, (_, index) => ({
+  x: 80 + (index % 7) * 80,
+  y: 56 + Math.floor(index / 7) * 72,
+})).sort(
+  (a, b) =>
+    Math.hypot(a.x - WIDTH / 2, a.y - HEIGHT / 2) -
+    Math.hypot(b.x - WIDTH / 2, b.y - HEIGHT / 2)
+)
+
 const portrait: Diagram = [
   { id: 1, kind: "camera", x: 320, y: 346, angle: 0 },
   { id: 2, kind: "subject", x: 320, y: 204, angle: 0 },
@@ -37,23 +47,13 @@ export const presets: Record<Preset, Diagram> = {
 export function constrainPoint({ x, y }: Point): Point {
   return {
     x: Math.round(Math.max(27, Math.min(WIDTH - 27, x))),
-    y: Math.round(Math.max(27, Math.min(HEIGHT - 52, y))),
+    y: Math.round(Math.max(27, Math.min(HEIGHT - 70, y))),
   }
 }
 
 export function createItem(items: Diagram, kind: Equipment): Item {
   const id = Math.max(0, ...items.map((item) => item.id)) + 1
-  // Fill the nearest open grid position so a new item does not hide an existing one.
-  const positions = Array.from({ length: 35 }, (_, index) => ({
-    x: 80 + (index % 7) * 80,
-    y: 56 + Math.floor(index / 7) * 74,
-  }))
-  positions.sort(
-    (a, b) =>
-      Math.hypot(a.x - WIDTH / 2, a.y - HEIGHT / 2) -
-      Math.hypot(b.x - WIDTH / 2, b.y - HEIGHT / 2)
-  )
-  const position = positions.find(({ x, y }) =>
+  const position = spawnPositions.find(({ x, y }) =>
     items.every((item) => Math.hypot(item.x - x, item.y - y) >= 58)
   ) ?? { x: WIDTH / 2, y: HEIGHT / 2 }
   return { id, kind, angle: 0, ...position }
