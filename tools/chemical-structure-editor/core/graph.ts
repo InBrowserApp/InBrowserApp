@@ -47,12 +47,12 @@ export function bondPadding(atom: Atom, length: number) {
 
 export function nearestBond(graph: Graph, point: Point, atom: number) {
   const radius =
-    atom < 0 ? 15 : Math.min(15, distance(graph.atoms[atom], point) / 2)
+    atom < 0 ? 15 : Math.min(15, distance(graph.atoms[atom]!, point) / 2)
   return nearest(
     graph.bonds,
     ({ from, to }) => {
-      const a = graph.atoms[from]
-      const b = graph.atoms[to]
+      const a = graph.atoms[from]!
+      const b = graph.atoms[to]!
       const dx = b.x - a.x
       const dy = b.y - a.y
       const ratio =
@@ -85,21 +85,23 @@ export function placeAtom(graph: Graph, point: Point, element: Element): Graph {
   const index = nearestAtom(graph, point)
   if (index < 0)
     return { ...graph, atoms: [...graph.atoms, { ...point, element }] }
-  if (graph.atoms[index].element === element) return graph
+  const atom = graph.atoms[index]!
+  if (atom.element === element) return graph
   const atoms = [...graph.atoms]
-  atoms[index] = { ...atoms[index], element }
+  atoms[index] = { ...atom, element }
   return { ...graph, atoms }
 }
 
 export function moveAtom(graph: Graph, index: number, point: Point): Graph {
   const { atoms } = graph
+  const atom = atoms[index]!
   if (
-    distance(atoms[index], point) < 1 ||
+    distance(atom, point) < 1 ||
     atoms.some((atom, other) => other !== index && distance(atom, point) <= 24)
   )
     return graph
   const moved = [...atoms]
-  moved[index] = { ...moved[index], ...point }
+  moved[index] = { ...atom, ...point }
   return { ...graph, atoms: moved }
 }
 
@@ -133,9 +135,10 @@ export function changeBondOrder(
   index: number,
   order: Order
 ): Graph {
-  if (graph.bonds[index].order === order) return graph
+  const bond = graph.bonds[index]!
+  if (bond.order === order) return graph
   const bonds = [...graph.bonds]
-  bonds[index] = { ...bonds[index], order }
+  bonds[index] = { ...bond, order }
   return { ...graph, bonds }
 }
 
@@ -149,8 +152,8 @@ export function connect(
   const to = nearestAtom(graph, end)
   if (
     distance(
-      from < 0 ? start : graph.atoms[from],
-      to < 0 ? end : graph.atoms[to]
+      from < 0 ? start : graph.atoms[from]!,
+      to < 0 ? end : graph.atoms[to]!
     ) <= 24
   )
     return graph

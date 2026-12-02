@@ -172,7 +172,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
       cancel()
     } else if (Object.hasOwn(keyboardSteps, key)) {
       event.preventDefault()
-      const step = keyboardSteps[key]
+      const step = keyboardSteps[key]!
       const point = cursor ?? center
       setCursor(constrain({ x: point.x + step.x, y: point.y + step.y }))
     } else if (key === "Enter" || key === " ") {
@@ -220,9 +220,8 @@ export default function Client({ messages: m }: { messages: Messages }) {
         aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Enter Space Escape"
         // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The canvas supports keyboard drawing.
         tabIndex={0}
-        dir="ltr"
         viewBox={`0 0 ${width} ${height}`}
-        className="block h-auto w-full touch-none bg-muted/20 outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset"
+        className="block h-auto w-full touch-none bg-muted/20 outline-none select-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset"
         onPointerDown={pointerDown}
         onPointerMove={pointerMove}
         onPointerUp={pointerUp}
@@ -233,6 +232,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
         onKeyDown={keyDown}
         onBlur={() => setCursor(null)}
         style={{
+          direction: "ltr",
           cursor:
             mode.type === "move" ? (drag ? "grabbing" : "grab") : "crosshair",
         }}

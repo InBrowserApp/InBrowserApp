@@ -32,8 +32,8 @@ export function Drawing({
       <g stroke="currentColor" strokeWidth={3} strokeLinecap="round">
         {graph.bonds.map(({ from, to, order }) => {
           const { x1, y1, x2, y2, dx, dy } = bondEnds(
-            graph.atoms[from],
-            graph.atoms[to]
+            graph.atoms[from]!,
+            graph.atoms[to]!
           )
           return (
             <g key={`${from}-${to}`}>

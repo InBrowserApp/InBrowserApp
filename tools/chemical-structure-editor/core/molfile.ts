@@ -10,14 +10,14 @@ export function toMolfile(graph: Graph) {
     molecule.setAtomX(index, x / 55)
     molecule.setAtomY(index, y / 55)
   })
-  const bondTypes = [
-    Molecule.cBondTypeSingle,
-    Molecule.cBondTypeDouble,
-    Molecule.cBondTypeTriple,
-  ]
+  const bondTypes = {
+    1: Molecule.cBondTypeSingle,
+    2: Molecule.cBondTypeDouble,
+    3: Molecule.cBondTypeTriple,
+  }
   graph.bonds.forEach(({ from, to, order }) => {
     const index = molecule.addBond(from, to)
-    molecule.setBondType(index, bondTypes[order - 1])
+    molecule.setBondType(index, bondTypes[order])
   })
   return molecule.toMolfileV3()
 }
