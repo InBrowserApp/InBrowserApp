@@ -62,6 +62,7 @@ function Editor({
 }) {
   const sourceURL = useObjectUrl(file)
   const sourcePlayer = useRef<HTMLVideoElement>(null)
+  const sourceTime = useRef(0)
   const active = useRef<AbortController>(null)
   const [speed, setSpeed] = useState<Speed>(1)
   const [duration, setDuration] = useState<number>()
@@ -96,15 +97,20 @@ function Editor({
     const single =
       player.videoWidth > 0 &&
       (await import("@workspace/local-media/preview")
-        .then(({ hasSingleVideoTrack }) => hasSingleVideoTrack(file))
+        .then(({ hasSingleVideoTrack }) =>
+          hasSingleVideoTrack(file, { requireSingleAudioTrack: true })
+        )
         .catch(() => false))
     if (sourcePlayer.current !== player) return
     if (!single) {
       setSourceUnavailable(true)
       return
     }
-    if (Number.isFinite(player.duration) && player.duration > 0)
+    if (Number.isFinite(player.duration) && player.duration > 0) {
       setDuration(player.duration)
+      if (sourceTime.current > 0 && sourceTime.current < player.duration)
+        player.currentTime = sourceTime.current
+    }
   }
 
   async function run() {
@@ -116,7 +122,10 @@ function Editor({
     try {
       const { changeSpeed } = await import("./media")
       const blob = await changeSpeed(file, speed, controller.signal)
-      if (!controller.signal.aborted) setResult({ status: "ready", blob })
+      if (!controller.signal.aborted) {
+        sourceTime.current = sourcePlayer.current?.currentTime ?? 0
+        setResult({ status: "ready", blob })
+      }
     } catch {
       if (!controller.signal.aborted) setResult({ status: "error" })
     } finally {

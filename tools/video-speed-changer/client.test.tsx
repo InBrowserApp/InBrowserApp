@@ -63,12 +63,14 @@ it("starts at the original speed and previews, estimates, and exports a selected
     maximumFractionDigits: 2,
   })
   expect(await screen.findByText(unit.format(3))).toBeTruthy()
+  expect(single).toHaveBeenCalledWith(file, { requireSingleAudioTrack: true })
   expect(button(messages.original).getAttribute("aria-pressed")).toBe("true")
   expect(screen.queryByRole("button", { name: messages.export })).toBeNull()
   click("0.5×")
   expect(player.playbackRate).toBe(0.5)
   expect(player.preservesPitch).toBe(true)
   expect(screen.getByText(unit.format(6))).toBeTruthy()
+  player.currentTime = 2
   click(messages.export)
   const download = await screen.findByRole("link", { name: messages.download })
   expect(download.getAttribute("download")).toBe("clip-0.5x.mp4")
@@ -78,6 +80,7 @@ it("starts at the original speed and previews, estimates, and exports a selected
   click(messages.original)
   const restored = loadSource()
   expect(restored.playbackRate).toBe(1)
+  await waitFor(() => expect(restored.currentTime).toBe(2))
   expect(screen.queryByRole("link", { name: messages.download })).toBeNull()
 })
 
