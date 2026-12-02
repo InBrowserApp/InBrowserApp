@@ -3088,6 +3088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "3d-cad",
+    name: "Perencana Tata Letak Ubin",
+    slug: "tile-layout-planner",
+  },
+  {
     category: "time",
     name: "Kalkulator selisih waktu",
     slug: "time-diff-calculator",

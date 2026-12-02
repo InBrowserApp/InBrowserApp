@@ -3088,6 +3088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "3d-cad",
+    name: "टाइल बिछाने का प्लानर",
+    slug: "tile-layout-planner",
+  },
+  {
     category: "time",
     name: "समय अंतर कैलकुलेटर",
     slug: "time-diff-calculator",

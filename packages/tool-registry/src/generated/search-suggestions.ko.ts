@@ -3088,6 +3088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "3d-cad",
+    name: "타일 배치 플래너",
+    slug: "tile-layout-planner",
+  },
+  {
     category: "time",
     name: "시간 차이 계산기",
     slug: "time-diff-calculator",

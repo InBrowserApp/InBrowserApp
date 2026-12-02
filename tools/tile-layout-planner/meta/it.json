@@ -1,0 +1,4 @@
+{
+  "name": "Pianificatore di posa delle piastrelle",
+  "description": "Progetta in scala la posa di piastrelle su pavimenti o pareti. Inserisci le misure di superficie, piastrelle e fughe, confronta la posa dritta e quella sfalsata e stampa la lista dei tagli ai bordi."
+}

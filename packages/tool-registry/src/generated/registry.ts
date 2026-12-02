@@ -80792,6 +80792,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["case-converter", "unicode-invisible-character-checker"],
   },
   {
+    slug: "tile-layout-planner",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "layout-grid",
+    tags: ["tile", "floor", "wall", "grout", "layout", "cut list"],
+    locales: {
+      ar: {
+        name: "مخطط توزيع البلاط",
+        description:
+          "خطّط لتوزيع بلاط الأرضيات أو الجدران بمقياس رسم. أدخل مقاسات السطح والبلاطة وعرض الفاصل بين البلاطات، وقارن بين الصفوف المتحاذية والصفوف المزاحة، واطبع قائمة قصّ بلاط الحواف.",
+      },
+      de: {
+        name: "Fliesen-Verlegeplaner",
+        description:
+          "Plane Boden- und Wandfliesen maßstabsgetreu. Gib Flächenmaß, Fliesengröße und Fugenbreite ein, vergleiche Kreuzverband und versetzte Verlegung und drucke die Zuschnittliste für die Randstücke.",
+      },
+      en: {
+        name: "Tile Layout Planner",
+        description:
+          "Plan floor or wall tile layouts to scale. Enter the surface, tile and grout dimensions, compare straight and staggered layouts, and print a list of edge cuts.",
+      },
+      es: {
+        name: "Planificador de colocación de baldosas",
+        description:
+          "Diseña a escala la colocación de baldosas en suelos o paredes. Introduce las medidas de la superficie, las baldosas y las juntas, compara juntas alineadas y colocación a matajuntas, e imprime la lista de cortes de los bordes.",
+      },
+      fr: {
+        name: "Plan de pose du carrelage",
+        description:
+          "Tracez à l’échelle un plan de pose pour un sol ou un mur. Saisissez les dimensions de la surface, des carreaux et des joints, comparez les poses droite et décalée, puis imprimez la liste des découpes en bordure.",
+      },
+      he: {
+        name: "מתכנן פריסת אריחים",
+        description:
+          "תכננו פריסת אריחי רצפה או קיר בקנה מידה. הזינו את מידות המשטח והאריחים ואת רוחב הפוגות, השוו בין פריסה ישרה לפריסה מדורגת והדפיסו רשימת חיתוכים לקצוות.",
+      },
+      hi: {
+        name: "टाइल बिछाने का प्लानर",
+        description:
+          "फर्श या दीवार पर टाइल लगाने का सही अनुपात वाला नक्शा बनाएँ। सतह और टाइल के माप और ग्राउट जोड़ की चौड़ाई डालें, सीधी और खिसकी हुई कतारों की तुलना करें, और किनारों पर लगने वाले कटे टुकड़ों की सूची प्रिंट करें।",
+      },
+      id: {
+        name: "Perencana Tata Letak Ubin",
+        description:
+          "Rancang pola pemasangan ubin lantai atau dinding sesuai skala. Masukkan ukuran bidang, ubin, dan lebar nat, lalu bandingkan pola lurus dan selang-seling serta cetak daftar potongan di tepi.",
+      },
+      it: {
+        name: "Pianificatore di posa delle piastrelle",
+        description:
+          "Progetta in scala la posa di piastrelle su pavimenti o pareti. Inserisci le misure di superficie, piastrelle e fughe, confronta la posa dritta e quella sfalsata e stampa la lista dei tagli ai bordi.",
+      },
+      ja: {
+        name: "タイル割り付けプランナー",
+        description:
+          "床や壁のタイル割り付けを縮尺どおりに作成できます。施工面とタイルの寸法、目地幅を入力し、通し目地とずらし貼りを比較して、端部のカット寸法一覧を印刷します。",
+      },
+      ko: {
+        name: "타일 배치 플래너",
+        description:
+          "바닥과 벽의 타일 배치를 축척에 맞춰 계획하세요. 시공 영역과 타일의 치수, 줄눈 너비를 입력하고 일자와 엇갈림 배치를 비교해 가장자리 타일의 재단 목록을 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Perancang Susun Atur Jubin",
+        description:
+          "Rancang susun atur jubin lantai atau dinding mengikut skala. Masukkan ukuran permukaan, jubin dan lebar celah antara jubin, bandingkan susunan lurus dengan susunan berselang, kemudian cetak senarai potongan tepi.",
+      },
+      nl: {
+        name: "Tegelplanner",
+        description:
+          "Maak een legplan op schaal voor vloer- of wandtegels. Vul de afmetingen van het oppervlak, de tegelmaat en de voegbreedte in. Vergelijk rechte en verspringende patronen en druk een snijlijst voor de randstukken af.",
+      },
+      no: {
+        name: "Flisplanlegger",
+        description:
+          "Planlegg flisleggingen på gulv eller vegg i målestokk. Oppgi mål for flaten og flisene samt fugebredden, sammenlign rette og forskjøvne mønstre og skriv ut en kappeliste for kantbitene.",
+      },
+      pl: {
+        name: "Planer układu płytek",
+        description:
+          "Zaplanuj układ płytek na podłodze lub ścianie w skali. Podaj wymiary powierzchni i płytek oraz szerokość fugi, porównaj układ prosty z przesuniętym i wydrukuj listę docinek przy krawędziach.",
+      },
+      pt: {
+        name: "Planeador de colocação de ladrilhos",
+        description:
+          "Planeie à escala a colocação de ladrilhos em pavimentos ou paredes. Indique as medidas da superfície, dos ladrilhos e das juntas, compare esquemas alinhados ou desfasados e imprima a lista de cortes nos bordos.",
+      },
+      ru: {
+        name: "Планировщик раскладки плитки",
+        description:
+          "Спланируйте раскладку плитки на полу или стене в масштабе. Укажите размеры поверхности, плитки и ширину шва, сравните прямую укладку и укладку со смещением, распечатайте список подрезок по краям.",
+      },
+      sv: {
+        name: "Kakel- och klinkerplanerare",
+        description:
+          "Planera kakel och klinker på golv eller vägg i skala. Ange ytans och plattornas mått samt fogbredden, jämför raka och förskjutna mönster och skriv ut en kaplista för kantbitarna.",
+      },
+      th: {
+        name: "เครื่องมือวางผังปูกระเบื้อง",
+        description:
+          "วางผังปูกระเบื้องพื้นหรือผนังตามมาตราส่วน ระบุขนาดพื้นที่ ขนาดกระเบื้อง และความกว้างร่องยาแนว เปรียบเทียบการปูตรงกับปูสลับ แล้วพิมพ์รายการชิ้นที่ต้องตัดตามขอบ",
+      },
+      tr: {
+        name: "Karo döşeme planlayıcısı",
+        description:
+          "Yer veya duvar karolarını ölçekli olarak planlayın. Yüzey ve karo ölçüleriyle derz genişliğini girin, düz ve kaydırmalı döşemeyi karşılaştırın ve kenar kesimlerinin listesini yazdırın.",
+      },
+      vi: {
+        name: "Công cụ lập sơ đồ ốp lát gạch",
+        description:
+          "Lập sơ đồ ốp lát sàn hoặc tường theo đúng tỷ lệ. Nhập kích thước bề mặt, viên gạch và độ rộng ron gạch, so sánh kiểu xếp thẳng với kiểu so le rồi in danh sách mảnh cắt ở mép.",
+      },
+      "zh-CN": {
+        name: "瓷砖排版工具",
+        description:
+          "按比例规划地砖或墙砖铺贴。输入铺贴区域、瓷砖尺寸和砖缝宽度，对比直缝与错缝铺法，并打印边缘切砖清单。",
+      },
+      "zh-TW": {
+        name: "磁磚排版工具",
+        description:
+          "按比例規劃地磚或壁磚的鋪貼。輸入鋪貼範圍、磁磚尺寸和磚縫寬度，比較齊縫與錯縫貼法，並列印邊緣的切磚清單。",
+      },
+    },
+    relatedTools: ["floor-plan-measurement", "cad-measurement"],
+  },
+  {
     slug: "time-diff-calculator",
     category: "time",
     icon: "clock3",
@@ -171282,6 +171407,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["text-analysis"],
     relatedTools: ["case-converter", "unicode-invisible-character-checker"],
+  },
+  "tile-layout-planner": {
+    slug: "tile-layout-planner",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "layout-grid",
+    tags: ["tile", "floor", "wall", "grout", "layout", "cut list"],
+    locales: {
+      ar: {
+        name: "مخطط توزيع البلاط",
+        description:
+          "خطّط لتوزيع بلاط الأرضيات أو الجدران بمقياس رسم. أدخل مقاسات السطح والبلاطة وعرض الفاصل بين البلاطات، وقارن بين الصفوف المتحاذية والصفوف المزاحة، واطبع قائمة قصّ بلاط الحواف.",
+      },
+      de: {
+        name: "Fliesen-Verlegeplaner",
+        description:
+          "Plane Boden- und Wandfliesen maßstabsgetreu. Gib Flächenmaß, Fliesengröße und Fugenbreite ein, vergleiche Kreuzverband und versetzte Verlegung und drucke die Zuschnittliste für die Randstücke.",
+      },
+      en: {
+        name: "Tile Layout Planner",
+        description:
+          "Plan floor or wall tile layouts to scale. Enter the surface, tile and grout dimensions, compare straight and staggered layouts, and print a list of edge cuts.",
+      },
+      es: {
+        name: "Planificador de colocación de baldosas",
+        description:
+          "Diseña a escala la colocación de baldosas en suelos o paredes. Introduce las medidas de la superficie, las baldosas y las juntas, compara juntas alineadas y colocación a matajuntas, e imprime la lista de cortes de los bordes.",
+      },
+      fr: {
+        name: "Plan de pose du carrelage",
+        description:
+          "Tracez à l’échelle un plan de pose pour un sol ou un mur. Saisissez les dimensions de la surface, des carreaux et des joints, comparez les poses droite et décalée, puis imprimez la liste des découpes en bordure.",
+      },
+      he: {
+        name: "מתכנן פריסת אריחים",
+        description:
+          "תכננו פריסת אריחי רצפה או קיר בקנה מידה. הזינו את מידות המשטח והאריחים ואת רוחב הפוגות, השוו בין פריסה ישרה לפריסה מדורגת והדפיסו רשימת חיתוכים לקצוות.",
+      },
+      hi: {
+        name: "टाइल बिछाने का प्लानर",
+        description:
+          "फर्श या दीवार पर टाइल लगाने का सही अनुपात वाला नक्शा बनाएँ। सतह और टाइल के माप और ग्राउट जोड़ की चौड़ाई डालें, सीधी और खिसकी हुई कतारों की तुलना करें, और किनारों पर लगने वाले कटे टुकड़ों की सूची प्रिंट करें।",
+      },
+      id: {
+        name: "Perencana Tata Letak Ubin",
+        description:
+          "Rancang pola pemasangan ubin lantai atau dinding sesuai skala. Masukkan ukuran bidang, ubin, dan lebar nat, lalu bandingkan pola lurus dan selang-seling serta cetak daftar potongan di tepi.",
+      },
+      it: {
+        name: "Pianificatore di posa delle piastrelle",
+        description:
+          "Progetta in scala la posa di piastrelle su pavimenti o pareti. Inserisci le misure di superficie, piastrelle e fughe, confronta la posa dritta e quella sfalsata e stampa la lista dei tagli ai bordi.",
+      },
+      ja: {
+        name: "タイル割り付けプランナー",
+        description:
+          "床や壁のタイル割り付けを縮尺どおりに作成できます。施工面とタイルの寸法、目地幅を入力し、通し目地とずらし貼りを比較して、端部のカット寸法一覧を印刷します。",
+      },
+      ko: {
+        name: "타일 배치 플래너",
+        description:
+          "바닥과 벽의 타일 배치를 축척에 맞춰 계획하세요. 시공 영역과 타일의 치수, 줄눈 너비를 입력하고 일자와 엇갈림 배치를 비교해 가장자리 타일의 재단 목록을 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Perancang Susun Atur Jubin",
+        description:
+          "Rancang susun atur jubin lantai atau dinding mengikut skala. Masukkan ukuran permukaan, jubin dan lebar celah antara jubin, bandingkan susunan lurus dengan susunan berselang, kemudian cetak senarai potongan tepi.",
+      },
+      nl: {
+        name: "Tegelplanner",
+        description:
+          "Maak een legplan op schaal voor vloer- of wandtegels. Vul de afmetingen van het oppervlak, de tegelmaat en de voegbreedte in. Vergelijk rechte en verspringende patronen en druk een snijlijst voor de randstukken af.",
+      },
+      no: {
+        name: "Flisplanlegger",
+        description:
+          "Planlegg flisleggingen på gulv eller vegg i målestokk. Oppgi mål for flaten og flisene samt fugebredden, sammenlign rette og forskjøvne mønstre og skriv ut en kappeliste for kantbitene.",
+      },
+      pl: {
+        name: "Planer układu płytek",
+        description:
+          "Zaplanuj układ płytek na podłodze lub ścianie w skali. Podaj wymiary powierzchni i płytek oraz szerokość fugi, porównaj układ prosty z przesuniętym i wydrukuj listę docinek przy krawędziach.",
+      },
+      pt: {
+        name: "Planeador de colocação de ladrilhos",
+        description:
+          "Planeie à escala a colocação de ladrilhos em pavimentos ou paredes. Indique as medidas da superfície, dos ladrilhos e das juntas, compare esquemas alinhados ou desfasados e imprima a lista de cortes nos bordos.",
+      },
+      ru: {
+        name: "Планировщик раскладки плитки",
+        description:
+          "Спланируйте раскладку плитки на полу или стене в масштабе. Укажите размеры поверхности, плитки и ширину шва, сравните прямую укладку и укладку со смещением, распечатайте список подрезок по краям.",
+      },
+      sv: {
+        name: "Kakel- och klinkerplanerare",
+        description:
+          "Planera kakel och klinker på golv eller vägg i skala. Ange ytans och plattornas mått samt fogbredden, jämför raka och förskjutna mönster och skriv ut en kaplista för kantbitarna.",
+      },
+      th: {
+        name: "เครื่องมือวางผังปูกระเบื้อง",
+        description:
+          "วางผังปูกระเบื้องพื้นหรือผนังตามมาตราส่วน ระบุขนาดพื้นที่ ขนาดกระเบื้อง และความกว้างร่องยาแนว เปรียบเทียบการปูตรงกับปูสลับ แล้วพิมพ์รายการชิ้นที่ต้องตัดตามขอบ",
+      },
+      tr: {
+        name: "Karo döşeme planlayıcısı",
+        description:
+          "Yer veya duvar karolarını ölçekli olarak planlayın. Yüzey ve karo ölçüleriyle derz genişliğini girin, düz ve kaydırmalı döşemeyi karşılaştırın ve kenar kesimlerinin listesini yazdırın.",
+      },
+      vi: {
+        name: "Công cụ lập sơ đồ ốp lát gạch",
+        description:
+          "Lập sơ đồ ốp lát sàn hoặc tường theo đúng tỷ lệ. Nhập kích thước bề mặt, viên gạch và độ rộng ron gạch, so sánh kiểu xếp thẳng với kiểu so le rồi in danh sách mảnh cắt ở mép.",
+      },
+      "zh-CN": {
+        name: "瓷砖排版工具",
+        description:
+          "按比例规划地砖或墙砖铺贴。输入铺贴区域、瓷砖尺寸和砖缝宽度，对比直缝与错缝铺法，并打印边缘切砖清单。",
+      },
+      "zh-TW": {
+        name: "磁磚排版工具",
+        description:
+          "按比例規劃地磚或壁磚的鋪貼。輸入鋪貼範圍、磁磚尺寸和磚縫寬度，比較齊縫與錯縫貼法，並列印邊緣的切磚清單。",
+      },
+    },
+    relatedTools: ["floor-plan-measurement", "cad-measurement"],
   },
   "time-diff-calculator": {
     slug: "time-diff-calculator",
