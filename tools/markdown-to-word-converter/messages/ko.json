@@ -1,0 +1,14 @@
+{
+  "source": "Markdown 원본",
+  "placeholder": "여기에 Markdown을 붙여 넣거나 입력하세요…",
+  "openFile": "Markdown 파일 열기",
+  "example": "예제 사용",
+  "exampleSource": "# 프로젝트 메모\n\n팀과 **초안**을 공유합니다.\n\n- 개요 검토\n- 일정 업데이트\n\n| 작업 | 담당자 |\n| --- | --- |\n| 초안 | 민수 |",
+  "download": "DOCX 다운로드",
+  "working": "Word 문서를 만드는 중…",
+  "ready": "Word 문서를 만들었습니다.",
+  "imagesOmitted": "Word 문서를 만들었습니다. 삽입할 수 없는 이미지는 대체 텍스트로 바뀌었습니다.",
+  "fileError": "파일을 읽을 수 없습니다. UTF-8 Markdown 파일을 열거나 텍스트를 붙여 넣으세요.",
+  "empty": "Word 문서를 만들려면 Markdown 내용을 입력하세요.",
+  "failed": "Word 문서를 만들 수 없습니다. Markdown을 수정하거나 다시 시도하세요."
+}

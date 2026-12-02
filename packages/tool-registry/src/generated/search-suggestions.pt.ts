@@ -1768,6 +1768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-to-pdf-converter",
   },
   {
+    category: "document",
+    name: "Conversor de Markdown para Word",
+    slug: "markdown-to-word-converter",
+  },
+  {
     category: "text",
     name: "Gerador de sumário Markdown",
     slug: "markdown-toc-generator",

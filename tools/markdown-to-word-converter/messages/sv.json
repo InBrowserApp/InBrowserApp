@@ -1,0 +1,14 @@
+{
+  "source": "Markdown-källtext",
+  "placeholder": "Klistra in eller skriv Markdown här…",
+  "openFile": "Öppna Markdown-fil",
+  "example": "Prova ett exempel",
+  "exampleSource": "# Projektanteckningar\n\nDela ett **utkast** med teamet.\n\n- Granska dispositionen\n- Uppdatera tidsplanen\n\n| Uppgift | Ansvarig |\n| --- | --- |\n| Utkast | Alex |",
+  "download": "Ladda ner DOCX",
+  "working": "Skapar Word-dokument…",
+  "ready": "Word-dokumentet är klart.",
+  "imagesOmitted": "Word-dokumentet är klart. Bilder som inte kunde bäddas in ersattes med sin alternativtext.",
+  "fileError": "Det gick inte att läsa filen. Öppna en Markdown-fil kodad i UTF-8 eller klistra in texten.",
+  "empty": "Lägg till Markdown-text för att skapa ett Word-dokument.",
+  "failed": "Det gick inte att skapa Word-dokumentet. Redigera Markdown-texten eller försök igen."
+}

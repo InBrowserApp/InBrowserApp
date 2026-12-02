@@ -1,0 +1,14 @@
+{
+  "source": "Teks sumber Markdown",
+  "placeholder": "Tampal atau taip Markdown di sini…",
+  "openFile": "Buka fail Markdown",
+  "example": "Cuba contoh",
+  "exampleSource": "# Nota projek\n\nKongsi **draf** dengan pasukan.\n\n- Semak rangka\n- Kemas kini garis masa\n\n| Tugas | Orang yang bertanggungjawab |\n| --- | --- |\n| Sediakan draf | Alex |",
+  "download": "Muat turun DOCX",
+  "working": "Sedang menghasilkan dokumen Word…",
+  "ready": "Dokumen Word telah dihasilkan.",
+  "imagesOmitted": "Dokumen Word telah dihasilkan. Imej yang tidak dapat dibenamkan diganti dengan teks alternatifnya.",
+  "fileError": "Fail ini tidak dapat dibaca. Buka fail Markdown yang dikodkan dalam UTF-8 atau tampal teksnya.",
+  "empty": "Tambah kandungan Markdown untuk menghasilkan dokumen Word.",
+  "failed": "Dokumen Word tidak dapat dihasilkan. Sunting Markdown atau cuba lagi."
+}

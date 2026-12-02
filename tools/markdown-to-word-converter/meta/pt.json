@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de Markdown para Word",
+  "description": "Cole um texto em Markdown ou abra um arquivo .md e baixe um documento editável do Word (.docx) com títulos, listas, tabelas e links. A conversão acontece no navegador."
+}

@@ -1768,6 +1768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-to-pdf-converter",
   },
   {
+    category: "document",
+    name: "โปรแกรมแปลง Markdown เป็น Word",
+    slug: "markdown-to-word-converter",
+  },
+  {
     category: "text",
     name: "เครื่องมือสร้างสารบัญ Markdown",
     slug: "markdown-toc-generator",

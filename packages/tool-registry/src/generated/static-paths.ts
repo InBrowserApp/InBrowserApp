@@ -32478,6 +32478,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "markdown-to-word-converter",
+    language: "ar",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "de",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "en",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "es",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "fr",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "he",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "hi",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "id",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "it",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "ja",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "ko",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "ms",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "nl",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "no",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "pl",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "pt",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "ru",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "sv",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "th",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "tr",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "vi",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "markdown-to-word-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "markdown-toc-generator",
     language: "ar",
   },

@@ -45169,6 +45169,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "markdown-to-word-converter",
+    category: "document",
+    icon: "file-pen-line",
+    tags: [
+      "markdown",
+      "md",
+      "word",
+      "docx",
+      "microsoft word",
+      "editable",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل Markdown إلى Word",
+        description:
+          "الصق نص Markdown أو افتح ملف ‎.md‎ ونزّل مستند Word (DOCX) قابلًا للتحرير مع العناوين والقوائم والجداول والروابط. يجري التحويل محليًا في متصفحك.",
+      },
+      de: {
+        name: "Markdown-zu-Word-Konverter",
+        description:
+          "Füge Markdown ein oder öffne eine .md-Datei und lade ein bearbeitbares Word-Dokument (.docx) mit Überschriften, Listen, Tabellen und Links herunter. Die Umwandlung läuft lokal im Browser.",
+      },
+      en: {
+        name: "Markdown to Word Converter",
+        description:
+          "Paste Markdown or open an .md file and download an editable Word document (.docx) with headings, lists, tables, and links. Convert locally in your browser.",
+      },
+      es: {
+        name: "Conversor de Markdown a Word",
+        description:
+          "Pega texto Markdown o abre un archivo .md y descarga un documento editable de Word (.docx) con títulos, listas, tablas y enlaces. La conversión se realiza en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur Markdown en Word",
+        description:
+          "Collez du Markdown ou ouvrez un fichier .md. Téléchargez un document Word (.docx) modifiable avec ses titres, listes, tableaux et liens. La conversion se fait dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר Markdown ל־Word",
+        description:
+          "הדביקו Markdown או פתחו קובץ ‎.md‎ והורידו מסמך Word ‏(DOCX) שאפשר לערוך, עם כותרות, רשימות, טבלאות וקישורים. ההמרה מתבצעת בדפדפן.",
+      },
+      hi: {
+        name: "Markdown से Word कन्वर्टर",
+        description:
+          "Markdown पेस्ट करें या .md फ़ाइल खोलें और हेडिंग, सूचियों, टेबल और लिंक वाला संपादन योग्य Word (DOCX) दस्तावेज़ डाउनलोड करें। कन्वर्ज़न आपके ब्राउज़र में होता है।",
+      },
+      id: {
+        name: "Konverter Markdown ke Word",
+        description:
+          "Tempel Markdown atau buka berkas .md, lalu unduh dokumen Word (.docx) yang dapat diedit, lengkap dengan judul, daftar, tabel, dan tautan. Konversi langsung di peramban.",
+      },
+      it: {
+        name: "Convertitore da Markdown a Word",
+        description:
+          "Incolla testo Markdown o apri un file .md e scarica un documento Word (.docx) modificabile con titoli, elenchi, tabelle e link. La conversione avviene nel browser.",
+      },
+      ja: {
+        name: "MarkdownからWordへの変換ツール",
+        description:
+          "Markdownを貼り付けるか .md ファイルを開き、見出し、リスト、表、リンクを含む編集可能なWord文書（.docx）をダウンロードできます。ブラウザー内でローカルに変換します。",
+      },
+      ko: {
+        name: "Markdown → Word 변환기",
+        description:
+          "Markdown을 붙여 넣거나 .md 파일을 열어 제목, 목록, 표, 링크가 포함된 편집 가능한 Word 문서(.docx)를 다운로드하세요. 브라우저에서 로컬로 변환합니다.",
+      },
+      ms: {
+        name: "Penukar Markdown kepada Word",
+        description:
+          "Tampal Markdown atau buka fail .md dan muat turun dokumen Word (.docx) yang boleh disunting, lengkap dengan tajuk, senarai, jadual dan pautan. Tukar terus dalam pelayar.",
+      },
+      nl: {
+        name: "Markdown naar Word (DOCX) converteren",
+        description:
+          "Plak Markdown of open een .md-bestand en download een bewerkbaar Word-document (.docx) met koppen, lijsten, tabellen en links. Alles gebeurt lokaal in je browser.",
+      },
+      no: {
+        name: "Konverter Markdown til Word (DOCX)",
+        description:
+          "Lim inn Markdown eller åpne en .md-fil og last ned et redigerbart Word-dokument (.docx) med overskrifter, lister, tabeller og lenker. Konverteringen skjer lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter Markdown na Word (DOCX)",
+        description:
+          "Wklej Markdown lub otwórz plik .md i pobierz edytowalny dokument Word (.docx) z nagłówkami, listami, tabelami i linkami. Konwersja odbywa się lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de Markdown para Word",
+        description:
+          "Cole um texto em Markdown ou abra um arquivo .md e baixe um documento editável do Word (.docx) com títulos, listas, tabelas e links. A conversão acontece no navegador.",
+      },
+      ru: {
+        name: "Конвертер Markdown в Word",
+        description:
+          "Вставьте Markdown или откройте файл .md и скачайте редактируемый документ Word (.docx) с заголовками, списками, таблицами и ссылками. Конвертация прямо в браузере.",
+      },
+      sv: {
+        name: "Konvertera Markdown till Word (DOCX)",
+        description:
+          "Klistra in Markdown eller öppna en .md-fil och ladda ner ett redigerbart Word-dokument (.docx) med rubriker, listor, tabeller och länkar. Konverteringen sker lokalt i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมแปลง Markdown เป็น Word",
+        description:
+          "วาง Markdown หรือเปิดไฟล์ .md แล้วดาวน์โหลดเอกสาร Word (.docx) ที่แก้ไขได้ พร้อมหัวเรื่อง รายการ ตาราง และลิงก์ แปลงไฟล์ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Markdown’dan Word’e Dönüştürücü",
+        description:
+          "Markdown metnini yapıştırın veya bir .md dosyası açın. Başlık, liste, tablo ve bağlantıları koruyan, düzenlenebilir bir Word (DOCX) belgesi indirin. Dönüştürme tarayıcınızda yapılır.",
+      },
+      vi: {
+        name: "Trình chuyển đổi Markdown sang Word",
+        description:
+          "Dán Markdown hoặc mở tệp .md để tải xuống tài liệu Word (.docx) có thể chỉnh sửa, với tiêu đề, danh sách, bảng và liên kết. Chuyển đổi ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Markdown 转 Word 转换器",
+        description:
+          "粘贴 Markdown 或打开 .md 文件，下载包含标题、列表、表格和链接的可编辑 Word 文档（.docx）。在浏览器中本地转换。",
+      },
+      "zh-TW": {
+        name: "Markdown 轉 Word 轉換器",
+        description:
+          "貼上 Markdown 或開啟 .md 檔案，下載含有標題、清單、表格和連結的可編輯 Word 文件（.docx）。在瀏覽器中於本機轉換。",
+      },
+    },
+  },
+  {
     slug: "markdown-toc-generator",
     category: "text",
     icon: "list-tree",

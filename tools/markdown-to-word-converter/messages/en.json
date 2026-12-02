@@ -1,0 +1,14 @@
+{
+  "source": "Markdown source",
+  "placeholder": "Paste or type Markdown here…",
+  "openFile": "Open Markdown file",
+  "example": "Try an example",
+  "exampleSource": "# Project notes\n\nShare a **draft** with your team.\n\n- Review the outline\n- Update the timeline\n\n| Task | Owner |\n| --- | --- |\n| Draft | Alex |",
+  "download": "Download DOCX",
+  "working": "Creating Word document…",
+  "ready": "Word document created.",
+  "imagesOmitted": "Word document created. Images that could not be embedded were replaced with their alt text.",
+  "fileError": "Couldn’t read this file. Open a UTF-8 Markdown file or paste the text.",
+  "empty": "Add some Markdown content to create a Word document.",
+  "failed": "Couldn’t create the Word document. Edit the Markdown or try again."
+}

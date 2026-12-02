@@ -1,0 +1,14 @@
+{
+  "source": "Markdown-Quelltext",
+  "placeholder": "Markdown hier einfügen oder eingeben …",
+  "openFile": "Markdown-Datei öffnen",
+  "example": "Beispiel ausprobieren",
+  "exampleSource": "# Projektnotizen\n\nTeile einen **Entwurf** mit deinem Team.\n\n- Gliederung prüfen\n- Zeitplan aktualisieren\n\n| Aufgabe | Zuständig |\n| --- | --- |\n| Entwurf | Alex |",
+  "download": "DOCX herunterladen",
+  "working": "Word-Dokument wird erstellt …",
+  "ready": "Das Word-Dokument ist fertig.",
+  "imagesOmitted": "Das Word-Dokument ist fertig. Für Bilder, die sich nicht einbetten ließen, wurde der Alternativtext übernommen.",
+  "fileError": "Die Datei konnte nicht gelesen werden. Öffne eine Markdown-Datei in UTF-8 oder füge den Text ein.",
+  "empty": "Füge Markdown-Text hinzu, um ein Word-Dokument zu erstellen.",
+  "failed": "Das Word-Dokument konnte nicht erstellt werden. Bearbeite den Markdown-Text oder versuche es erneut."
+}

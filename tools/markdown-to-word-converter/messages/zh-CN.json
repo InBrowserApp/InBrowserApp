@@ -1,0 +1,14 @@
+{
+  "source": "Markdown 源文本",
+  "placeholder": "在此粘贴或输入 Markdown…",
+  "openFile": "打开 Markdown 文件",
+  "example": "试用示例",
+  "exampleSource": "# 项目笔记\n\n与团队分享一份**草稿**。\n\n- 审阅大纲\n- 更新时间表\n\n| 任务 | 负责人 |\n| --- | --- |\n| 草稿 | 小林 |",
+  "download": "下载 DOCX",
+  "working": "正在创建 Word 文档…",
+  "ready": "Word 文档已创建。",
+  "imagesOmitted": "Word 文档已创建。无法嵌入的图片已替换为其替代文本。",
+  "fileError": "无法读取此文件。请打开 UTF-8 编码的 Markdown 文件或粘贴文本。",
+  "empty": "请添加 Markdown 内容以创建 Word 文档。",
+  "failed": "无法创建 Word 文档。请修改 Markdown 或重试。"
+}

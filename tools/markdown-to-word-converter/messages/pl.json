@@ -1,0 +1,14 @@
+{
+  "source": "Tekst źródłowy Markdown",
+  "placeholder": "Wklej lub wpisz tutaj tekst Markdown…",
+  "openFile": "Otwórz plik Markdown",
+  "example": "Wypróbuj przykład",
+  "exampleSource": "# Notatki projektowe\n\nUdostępnij zespołowi **wersję roboczą**.\n\n- Sprawdź konspekt\n- Zaktualizuj harmonogram\n\n| Zadanie | Kto odpowiada |\n| --- | --- |\n| Wersja robocza | Alex |",
+  "download": "Pobierz DOCX",
+  "working": "Tworzenie dokumentu Word…",
+  "ready": "Dokument Word jest gotowy.",
+  "imagesOmitted": "Dokument Word jest gotowy. Obrazy, których nie można było osadzić, zastąpiono ich tekstem alternatywnym.",
+  "fileError": "Nie udało się odczytać pliku. Otwórz plik Markdown w kodowaniu UTF-8 lub wklej tekst.",
+  "empty": "Dodaj tekst Markdown, aby utworzyć dokument Word.",
+  "failed": "Nie udało się utworzyć dokumentu Word. Zmień tekst Markdown lub spróbuj ponownie."
+}
