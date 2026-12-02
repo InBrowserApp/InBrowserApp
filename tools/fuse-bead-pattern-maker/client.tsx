@@ -195,12 +195,46 @@ export default function FuseBeadPatternMaker({
               messages={messages}
               onSelect={setActiveTool}
             />
-            <DrawingHistory
-              messages={messages}
-              canUndo={history.past.length > 0}
-              canRedo={history.future.length > 0}
-              onTravel={travel}
-            />
+            <div className="flex flex-wrap items-center gap-2">
+              <DrawingHistory
+                messages={messages}
+                canUndo={history.past.length > 0}
+                canRedo={history.future.length > 0}
+                onTravel={travel}
+              />
+              <div className="flex items-center gap-1">
+                <Button
+                  type="button"
+                  size="icon"
+                  variant="ghost"
+                  disabled={zoom === 0}
+                  title={messages.zoomOut}
+                  aria-label={messages.zoomOut}
+                  onClick={() => setZoom(zoom - 1)}
+                >
+                  <ZoomOut aria-hidden="true" />
+                </Button>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="ghost"
+                  onClick={() => setZoom(0)}
+                >
+                  {messages.fit}
+                </Button>
+                <Button
+                  type="button"
+                  size="icon"
+                  variant="ghost"
+                  disabled={zoom === ZOOM.length - 1}
+                  title={messages.zoomIn}
+                  aria-label={messages.zoomIn}
+                  onClick={() => setZoom(zoom + 1)}
+                >
+                  <ZoomIn aria-hidden="true" />
+                </Button>
+              </div>
+            </div>
           </div>
           <Palette
             pattern={pattern}
@@ -221,46 +255,12 @@ export default function FuseBeadPatternMaker({
             panning={activeTool === "pan"}
             onPaint={paint}
           />
-          <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 sm:px-4">
-            <p
-              id="fuse-board-help"
-              className="max-w-sm text-xs leading-5 text-muted-foreground"
-            >
-              {messages.chartHelp}
-            </p>
-            <div className="flex items-center gap-1">
-              <Button
-                type="button"
-                size="icon"
-                variant="ghost"
-                disabled={zoom === 0}
-                title={messages.zoomOut}
-                aria-label={messages.zoomOut}
-                onClick={() => setZoom(zoom - 1)}
-              >
-                <ZoomOut aria-hidden="true" />
-              </Button>
-              <Button
-                type="button"
-                size="sm"
-                variant="ghost"
-                onClick={() => setZoom(0)}
-              >
-                {messages.fit}
-              </Button>
-              <Button
-                type="button"
-                size="icon"
-                variant="ghost"
-                disabled={zoom === ZOOM.length - 1}
-                title={messages.zoomIn}
-                aria-label={messages.zoomIn}
-                onClick={() => setZoom(zoom + 1)}
-              >
-                <ZoomIn aria-hidden="true" />
-              </Button>
-            </div>
-          </div>
+          <p
+            id="fuse-board-help"
+            className="px-3 py-2 text-xs leading-5 text-muted-foreground sm:px-4"
+          >
+            {messages.chartHelp}
+          </p>
         </section>
         <PatternSettings
           pattern={pattern}

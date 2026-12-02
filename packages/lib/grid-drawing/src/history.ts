@@ -1,5 +1,5 @@
-export type History<T> = { past: T[]; present: T; future: T[] }
-export type HistoryAction<T> =
+type History<T> = { past: T[]; present: T; future: T[] }
+type HistoryAction<T> =
   | { type: "replace" | "update" | "continue"; pattern: T }
   | { type: "undo" | "redo" }
 

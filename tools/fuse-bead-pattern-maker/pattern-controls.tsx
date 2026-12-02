@@ -50,7 +50,7 @@ export function Palette({
           </Button>
         </div>
       </div>
-      <div className="flex flex-wrap gap-1.5">
+      <div className="grid grid-cols-8 gap-1 sm:flex sm:flex-wrap sm:gap-1.5">
         {pattern.palette.map((thread, index) => {
           const active = value === index + 1
           return (
@@ -60,7 +60,7 @@ export function Palette({
               aria-pressed={active}
               aria-label={colorName(thread)}
               title={colorName(thread)}
-              className="grid size-9 shrink-0 place-items-center rounded-md border bg-background focus-visible:outline-2 aria-pressed:border-foreground aria-pressed:ring-1 aria-pressed:ring-foreground"
+              className="grid h-9 w-full shrink-0 place-items-center rounded-md border bg-background focus-visible:outline-2 aria-pressed:border-foreground aria-pressed:ring-1 aria-pressed:ring-foreground sm:w-9"
               onClick={() => onSelect(index + 1)}
             >
               <span

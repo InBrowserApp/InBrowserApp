@@ -19,8 +19,16 @@ it("prints each board at the same physical scale and explains how to verify it",
   expect(charts[0]?.querySelectorAll("circle")).toHaveLength(0)
   expect(charts[1]?.querySelectorAll("circle")).toHaveLength(2)
   expect(charts[1]?.getAttribute("width")).toBe("145mm")
+  expect(charts[1]?.getAttribute("height")).toBe("145mm")
+  expect(charts[1]?.getAttribute("viewBox")).toBe("0 0 29 29")
   expect(charts[1]?.querySelector("circle")?.getAttribute("cx")).toBe("0.5")
-  expect(doc.querySelectorAll(".guide")).toHaveLength(2)
+  const templates = Array.from(doc.querySelectorAll(".template"))
+  expect(templates.map((template) => template.querySelector("svg"))).toEqual(
+    Array.from(charts)
+  )
+  expect(
+    templates.map((template) => template.querySelector(".guide")?.textContent)
+  ).toEqual(["50 mm", "50 mm"])
   expect(doc.querySelector("table")?.textContent).toContain("Hama 04")
 })
 

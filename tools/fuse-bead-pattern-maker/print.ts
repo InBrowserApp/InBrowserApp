@@ -3,6 +3,20 @@ import { PEGS, colorName, usedColors, type Pattern } from "./pattern"
 import type { Messages } from "./messages"
 
 const SVG = "http://www.w3.org/2000/svg"
+const BOARD_MM = PEGS * 5
+const CALIBRATION_MM = 50
+
+function svgElement<Tag extends keyof SVGElementTagNameMap>(
+  doc: Document,
+  tag: Tag,
+  attributes: Record<string, string | number>
+) {
+  const element = doc.createElementNS(SVG, tag)
+  for (const [name, value] of Object.entries(attributes)) {
+    element.setAttribute(name, String(value))
+  }
+  return element
+}
 
 function buildBoard(
   doc: Document,
@@ -10,37 +24,41 @@ function buildBoard(
   column: number,
   row: number
 ) {
-  const svg = doc.createElementNS(SVG, "svg")
-  svg.setAttribute("width", "145mm")
-  svg.setAttribute("height", "145mm")
-  svg.setAttribute("viewBox", `0 0 ${PEGS} ${PEGS}`)
-  svg.setAttribute("direction", "ltr")
-  const grid = doc.createElementNS(SVG, "path")
-  grid.setAttribute("d", `M0 0H${PEGS}V${PEGS}H0Z${gridPath(PEGS, PEGS)}`)
-  grid.setAttribute("fill", "none")
-  grid.setAttribute("stroke", "#999")
-  grid.setAttribute("stroke-width", ".04")
-  svg.append(grid)
+  const svg = svgElement(doc, "svg", {
+    width: `${BOARD_MM}mm`,
+    height: `${BOARD_MM}mm`,
+    viewBox: `0 0 ${PEGS} ${PEGS}`,
+    direction: "ltr",
+    fill: "none",
+  })
+  svg.append(
+    svgElement(doc, "path", {
+      d: `M0 0H${PEGS}V${PEGS}H0Z${gridPath(PEGS, PEGS)}`,
+      stroke: "#999",
+      "stroke-width": ".04",
+    })
+  )
   const width = pattern.columns * PEGS
   for (let y = 0; y < PEGS; y++) {
+    const offset = (row * PEGS + y) * width + column * PEGS
     for (let x = 0; x < PEGS; x++) {
-      const bead = pattern.cells[(row * PEGS + y) * width + column * PEGS + x]!
+      const bead = pattern.cells[offset + x]!
       if (bead === 0) continue
-      const circle = doc.createElementNS(SVG, "circle")
-      circle.setAttribute("cx", String(x + 0.5))
-      circle.setAttribute("cy", String(y + 0.5))
-      circle.setAttribute("r", ".30")
-      circle.setAttribute("fill", "none")
-      circle.setAttribute("stroke", pattern.palette[bead - 1]!.hex)
-      circle.setAttribute("stroke-width", ".25")
-      const border = doc.createElementNS(SVG, "circle")
-      border.setAttribute("cx", String(x + 0.5))
-      border.setAttribute("cy", String(y + 0.5))
-      border.setAttribute("r", ".43")
-      border.setAttribute("fill", "none")
-      border.setAttribute("stroke", "#333")
-      border.setAttribute("stroke-width", ".035")
-      svg.append(circle, border)
+      const center = { cx: x + 0.5, cy: y + 0.5 }
+      svg.append(
+        svgElement(doc, "circle", {
+          ...center,
+          r: ".30",
+          stroke: pattern.palette[bead - 1]!.hex,
+          "stroke-width": ".25",
+        }),
+        svgElement(doc, "circle", {
+          ...center,
+          r: ".43",
+          stroke: "#333",
+          "stroke-width": ".035",
+        })
+      )
     }
   }
   return svg
@@ -64,8 +82,10 @@ export function buildPrintDocument(
     section { break-inside: avoid; }
     h1 { font-size: 20px; margin: 0 0 3mm; }
     p { margin: 0 0 4mm; }
-    svg { display: block; max-width: 100%; }
-    .guide { width: 50mm; border-block-start: 1px solid black; text-align: center; margin-block: 5mm; }
+    .template { width: ${BOARD_MM}mm; max-width: 100%; }
+    .template svg { display: block; width: 100%; height: auto; }
+    .guide { width: ${(CALIBRATION_MM / BOARD_MM) * 100}%; border-block-start: 1px solid black; text-align: center; margin-block: 5mm; }
+    .swatch { display: inline-block; width: 9px; height: 9px; margin-inline-end: 6px; border: 1px solid #666; print-color-adjust: exact; }
     th,td { text-align: start; border-bottom: 1px solid #bbb; padding: 1.5mm 5mm 1.5mm 0; }
     @media screen { body { padding: 12mm; } section + section { padding-block-start: 8mm; } }
   `
@@ -83,16 +103,13 @@ export function buildPrintDocument(
       const guide = doc.createElement("p")
       guide.className = "guide"
       guide.dir = "ltr"
-      guide.textContent = "50 mm"
+      guide.textContent = `${CALIBRATION_MM} mm`
+      const template = doc.createElement("div")
+      template.className = "template"
+      template.append(buildBoard(doc, pattern, column, row), guide)
       const note = doc.createElement("p")
       note.textContent = messages.printScale
-      section.append(
-        heading,
-        label,
-        buildBoard(doc, pattern, column, row),
-        guide,
-        note
-      )
+      section.append(heading, label, template, note)
       doc.body.append(section)
     }
   }
@@ -116,7 +133,8 @@ export function buildPrintDocument(
     for (const { color, count } of colors) {
       const row = table.insertRow()
       const swatch = doc.createElement("span")
-      swatch.style.cssText = `display:inline-block;width:9px;height:9px;margin-inline-end:6px;border:1px solid #666;background:${color.hex};print-color-adjust:exact`
+      swatch.className = "swatch"
+      swatch.style.backgroundColor = color.hex
       const code = doc.createElement("bdi")
       code.textContent = colorName(color)
       row.insertCell().append(swatch, code)

@@ -125,7 +125,7 @@ export function GridDrawingViewport({
   return (
     <div
       ref={viewport}
-      className="max-h-[68vh] overflow-auto border-y bg-muted/60 p-3 sm:p-6"
+      className="max-h-[68vh] overflow-auto border-y bg-muted/60 p-[var(--grid-padding)] [--grid-padding:0.75rem] sm:[--grid-padding:1.5rem]"
       dir="ltr"
     >
       <div
@@ -138,7 +138,9 @@ export function GridDrawingViewport({
         className="group/chart relative mx-auto shadow-sm outline-offset-4 focus-visible:outline-2"
         style={{
           width:
-            zoom === 1 ? `min(100%, ${width * cellSize}px)` : `${zoom * 100}%`,
+            zoom === 1
+              ? `min(100%, ${width * cellSize}px, calc((68vh - 2 * var(--grid-padding) - 2px) * ${width / height}))`
+              : `${zoom * 100}%`,
         }}
       >
         <svg
