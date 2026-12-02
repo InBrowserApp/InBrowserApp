@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi PLY sang STL hoặc OBJ",
+  "description": "Chuyển tệp PLY dạng ASCII hoặc nhị phân sang STL hay OBJ ngay trong trình duyệt. Xuất lưới bề mặt để cắt lớp hoặc dựng mô hình, hoặc lưu đám mây điểm dưới dạng các điểm OBJ."
+}

@@ -2299,6 +2299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "PLY’den STL veya OBJ’ye Dönüştürücü",
+    slug: "ply-to-stl-obj-converter",
+  },
+  {
+    category: "3d-cad",
     name: "PLY Görüntüleyici",
     slug: "ply-viewer",
   },

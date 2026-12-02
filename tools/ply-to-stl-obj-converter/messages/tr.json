@@ -1,0 +1,15 @@
+{
+  "chooseFile": "PLY dosyası aç",
+  "changeFile": "PLY dosyasını değiştir",
+  "dropHint": "veya bir PLY dosyasını buraya bırakın",
+  "privacy": "Dosyanız cihazınızda kalır.",
+  "example": "Örnek dene",
+  "format": "Çıktı biçimi",
+  "converting": "PLY dosyası dönüştürülüyor…",
+  "failed": "Bu PLY dosyası okunamadı. Başka bir kopyasını deneyin veya modeli yeniden PLY olarak dışa aktarın.",
+  "pointCloud": "Bu PLY dosyası bir nokta bulutu içeriyor. Noktaları korumak için OBJ’yi seçin. STL için yüzlerden oluşan bir yüzey ağı gerekir.",
+  "useObj": "OBJ’ye dönüştür",
+  "ready": "Dönüştürülen dosya",
+  "previous": "Önceki dönüştürme",
+  "download": "{format} indir"
+}

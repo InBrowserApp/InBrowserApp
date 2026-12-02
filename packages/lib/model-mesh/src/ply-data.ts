@@ -72,6 +72,7 @@ function appendPolygon(
 }
 
 export type PlyData = {
+  origin: Float64Array<ArrayBuffer>
   positions: Float32Array<ArrayBuffer>
   normals?: Float32Array<ArrayBuffer>
   colors?: Float32Array<ArrayBuffer>
@@ -197,6 +198,7 @@ export function parsePly(buffer: ArrayBuffer): PlyData {
   }
   if (hasFaces && !indices.length) throw new Error("No drawable PLY faces")
   return {
+    origin,
     positions,
     normals: normalsValid ? normals : undefined,
     colors: colorsValid ? colors : undefined,

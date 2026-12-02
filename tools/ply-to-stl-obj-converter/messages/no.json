@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Åpne PLY-fil",
+  "changeFile": "Bytt PLY-fil",
+  "dropHint": "eller slipp en PLY-fil her",
+  "privacy": "Filen blir på enheten din.",
+  "example": "Prøv et eksempel",
+  "format": "Utdataformat",
+  "converting": "Konverterer PLY-filen …",
+  "failed": "Kunne ikke lese PLY-filen. Prøv en annen kopi, eller eksporter modellen på nytt som PLY.",
+  "pointCloud": "PLY-filen inneholder en punktsky. Velg OBJ for å beholde punktene. STL krever et nett med flater.",
+  "useObj": "Konverter til OBJ",
+  "ready": "Konvertert fil",
+  "previous": "Forrige konvertering",
+  "download": "Last ned {format}"
+}

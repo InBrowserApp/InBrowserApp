@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Ouvrir un fichier PLY",
+  "changeFile": "Changer de fichier PLY",
+  "dropHint": "ou déposez un fichier PLY ici",
+  "privacy": "Votre fichier reste sur votre appareil.",
+  "example": "Essayer un exemple",
+  "format": "Format de sortie",
+  "converting": "Conversion du fichier PLY…",
+  "failed": "Impossible de lire ce fichier PLY. Essayez une autre copie ou exportez de nouveau le modèle au format PLY.",
+  "pointCloud": "Ce PLY contient un nuage de points. Choisissez OBJ pour conserver les points. Le format STL exige un maillage de surface avec des faces.",
+  "useObj": "Convertir en OBJ",
+  "ready": "Fichier converti",
+  "previous": "Conversion précédente",
+  "download": "Télécharger le {format}"
+}

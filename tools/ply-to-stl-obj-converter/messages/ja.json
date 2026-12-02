@@ -1,0 +1,15 @@
+{
+  "chooseFile": "PLY ファイルを開く",
+  "changeFile": "PLY ファイルを変更",
+  "dropHint": "または PLY ファイルをここにドロップ",
+  "privacy": "ファイルはこのデバイス内に留まります。",
+  "example": "サンプルを試す",
+  "format": "出力形式",
+  "converting": "PLY ファイルを変換しています…",
+  "failed": "この PLY ファイルを読み取れませんでした。別のコピーを試すか、モデルを PLY として再出力してください。",
+  "pointCloud": "この PLY は点群です。点を保持するには OBJ を選択してください。STL には面を持つサーフェスメッシュが必要です。",
+  "useObj": "OBJ に変換",
+  "ready": "変換後のファイル",
+  "previous": "前回の変換",
+  "download": "{format} をダウンロード"
+}

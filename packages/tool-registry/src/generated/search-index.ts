@@ -58790,6 +58790,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ply-to-stl-obj-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "ply",
+      "stl",
+      "obj",
+      "ply to stl",
+      "ply to obj",
+      "mesh",
+      "point cloud",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل PLY إلى STL أو OBJ",
+        description:
+          "حوّل ملفات PLY النصية (ASCII) أو الثنائية إلى STL أو OBJ في متصفحك. صدّر شبكة سطحية لبرامج التقطيع أو النمذجة، أو احتفظ بسحابة النقاط في ملف OBJ.",
+      },
+      de: {
+        name: "PLY-Konverter für STL und OBJ",
+        description:
+          "Wandle ASCII- oder binäre PLY-Dateien im Browser in STL oder OBJ um. Exportiere ein Oberflächennetz für den Slicer oder die 3D-Modellierung oder speichere eine Punktwolke als OBJ-Punkte.",
+      },
+      en: {
+        name: "PLY to STL or OBJ Converter",
+        description:
+          "Convert ASCII or binary PLY files to STL or OBJ in your browser. Export a surface mesh for slicing or modeling, or keep a point cloud as OBJ points.",
+      },
+      es: {
+        name: "Conversor de PLY a STL u OBJ",
+        description:
+          "Convierte archivos PLY ASCII o binarios a STL u OBJ en tu navegador. Exporta una malla de superficie para impresión 3D o modelado, o conserva la nube de puntos en un archivo OBJ.",
+      },
+      fr: {
+        name: "Convertisseur PLY en STL ou OBJ",
+        description:
+          "Convertissez des fichiers PLY ASCII ou binaires en STL ou OBJ dans votre navigateur. Exportez un maillage de surface pour le tranchage ou la modélisation, ou conservez un nuage de points au format OBJ.",
+      },
+      he: {
+        name: "ממיר PLY ל־STL או ל־OBJ",
+        description:
+          "המירו בדפדפן קובצי PLY בקידוד ASCII או בפורמט בינארי ל־STL או ל־OBJ. ייצאו רשת משטח לתוכנות חיתוך או מידול, או שמרו ענן נקודות כנקודות בקובץ OBJ.",
+      },
+      hi: {
+        name: "PLY से STL या OBJ कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में ASCII या बाइनरी PLY फ़ाइलों को STL या OBJ में बदलें। स्लाइसिंग या मॉडलिंग के लिए सतह का मेश निर्यात करें या पॉइंट क्लाउड को OBJ पॉइंट के रूप में रखें।",
+      },
+      id: {
+        name: "Konverter PLY ke STL atau OBJ",
+        description:
+          "Konversi file PLY ASCII atau biner ke STL atau OBJ di browser. Ekspor mesh permukaan untuk pemodelan atau aplikasi slicer, atau simpan awan titik sebagai titik OBJ.",
+      },
+      it: {
+        name: "Convertitore da PLY a STL o OBJ",
+        description:
+          "Converti file PLY ASCII o binari in STL o OBJ nel browser. Esporta una mesh di superficie per lo slicing o la modellazione, oppure conserva una nuvola di punti in formato OBJ.",
+      },
+      ja: {
+        name: "PLY → STL・OBJ 変換",
+        description:
+          "ASCII またはバイナリの PLY ファイルをブラウザーで STL または OBJ に変換します。スライスやモデリング用にサーフェスメッシュを出力したり、点群を OBJ の点として保持したりできます。",
+      },
+      ko: {
+        name: "PLY → STL 또는 OBJ 변환기",
+        description:
+          "브라우저에서 ASCII 또는 바이너리 PLY 파일을 STL 또는 OBJ로 변환합니다. 슬라이싱이나 모델링을 위한 표면 메시를 내보내거나 점 구름을 OBJ 점으로 유지하세요.",
+      },
+      ms: {
+        name: "Penukar PLY kepada STL atau OBJ",
+        description:
+          "Tukar fail PLY ASCII atau binari kepada STL atau OBJ dalam pelayar. Eksport jejaring permukaan untuk penghirisan atau pemodelan, atau simpan awan titik sebagai titik OBJ.",
+      },
+      nl: {
+        name: "PLY naar STL- of OBJ-converter",
+        description:
+          "Converteer ASCII- of binaire PLY-bestanden naar STL of OBJ in je browser. Exporteer een polygoonnet voor een slicer of 3D-modelleersoftware, of behoud een puntenwolk als OBJ-punten.",
+      },
+      no: {
+        name: "PLY til STL- eller OBJ-konverterer",
+        description:
+          "Konverter PLY-filer i ASCII- eller binærformat til STL eller OBJ i nettleseren. Eksporter et overflatenett til et slicerprogram eller til 3D-modellering, eller behold en punktsky som OBJ-punkter.",
+      },
+      pl: {
+        name: "Konwerter PLY na STL lub OBJ",
+        description:
+          "Konwertuj pliki PLY w formacie ASCII lub binarnym na STL albo OBJ w przeglądarce. Eksportuj siatkę powierzchni do druku 3D lub modelowania albo zapisz chmurę punktów w pliku OBJ.",
+      },
+      pt: {
+        name: "Conversor de PLY para STL ou OBJ",
+        description:
+          "Converta arquivos PLY ASCII ou binários para STL ou OBJ no navegador. Exporte uma malha de superfície para fatiamento ou modelagem, ou preserve uma nuvem de pontos no formato OBJ.",
+      },
+      ru: {
+        name: "Конвертер PLY в STL или OBJ",
+        description:
+          "Преобразуйте текстовые файлы PLY в кодировке ASCII и двоичные файлы PLY в STL или OBJ прямо в браузере. Экспортируйте сетку поверхности для слайсера или 3D-редактора либо сохраните облако точек в OBJ.",
+      },
+      sv: {
+        name: "PLY till STL- eller OBJ-konverterare",
+        description:
+          "Konvertera PLY-filer i ASCII- eller binärformat till STL eller OBJ i webbläsaren. Exportera ett ytnät för slicerprogram eller 3D-modellering, eller behåll ett punktmoln som OBJ-punkter.",
+      },
+      th: {
+        name: "โปรแกรมแปลง PLY เป็น STL หรือ OBJ",
+        description:
+          "แปลงไฟล์ PLY แบบ ASCII หรือไบนารีเป็น STL หรือ OBJ ในเบราว์เซอร์ ส่งออกเมชพื้นผิวเพื่อตัดชั้นหรือสร้างโมเดล หรือเก็บกลุ่มจุดเป็นข้อมูลจุดใน OBJ",
+      },
+      tr: {
+        name: "PLY’den STL veya OBJ’ye Dönüştürücü",
+        description:
+          "ASCII veya ikili PLY dosyalarını tarayıcınızda STL ya da OBJ’ye dönüştürün. Dilimleme veya modelleme için yüzey ağını dışa aktarın ya da nokta bulutunu OBJ noktaları olarak saklayın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi PLY sang STL hoặc OBJ",
+        description:
+          "Chuyển tệp PLY dạng ASCII hoặc nhị phân sang STL hay OBJ ngay trong trình duyệt. Xuất lưới bề mặt để cắt lớp hoặc dựng mô hình, hoặc lưu đám mây điểm dưới dạng các điểm OBJ.",
+      },
+      "zh-CN": {
+        name: "PLY 转 STL 或 OBJ 转换器",
+        description:
+          "在浏览器中将 ASCII 或二进制 PLY 文件转换为 STL 或 OBJ。导出曲面网格用于切片或建模，或将点云保留为 OBJ 点。",
+      },
+      "zh-TW": {
+        name: "PLY 轉 STL 或 OBJ 轉換器",
+        description:
+          "在瀏覽器中將 ASCII 或二進位 PLY 檔案轉換為 STL 或 OBJ。匯出曲面網格以供切片或建模，或將點雲保留為 OBJ 點。",
+      },
+    },
+  },
+  {
     slug: "ply-viewer",
     category: "3d-cad",
     icon: "box",

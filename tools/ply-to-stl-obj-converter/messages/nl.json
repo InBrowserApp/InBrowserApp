@@ -1,0 +1,15 @@
+{
+  "chooseFile": "PLY-bestand openen",
+  "changeFile": "Ander PLY-bestand openen",
+  "dropHint": "of sleep hier een PLY-bestand naartoe",
+  "privacy": "Je bestand blijft op dit apparaat.",
+  "example": "Voorbeeld proberen",
+  "format": "Uitvoerformaat",
+  "converting": "PLY-bestand wordt geconverteerd…",
+  "failed": "Het PLY-bestand kon niet worden gelezen. Probeer een andere kopie of exporteer het model opnieuw als PLY.",
+  "pointCloud": "Dit PLY-bestand bevat een puntenwolk. Kies OBJ om de punten te behouden. STL heeft een polygoonnet met vlakken nodig.",
+  "useObj": "Naar OBJ converteren",
+  "ready": "Geconverteerd bestand",
+  "previous": "Vorige conversie",
+  "download": "{format} downloaden"
+}

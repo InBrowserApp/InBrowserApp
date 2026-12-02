@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Otwórz plik PLY",
+  "changeFile": "Zmień plik PLY",
+  "dropHint": "lub upuść tutaj plik PLY",
+  "privacy": "Plik pozostaje na Twoim urządzeniu.",
+  "example": "Wypróbuj przykład",
+  "format": "Format wyjściowy",
+  "converting": "Konwertowanie pliku PLY…",
+  "failed": "Nie udało się odczytać pliku PLY. Wypróbuj inną kopię lub ponownie wyeksportuj model do formatu PLY.",
+  "pointCloud": "Ten plik PLY zawiera chmurę punktów. Wybierz OBJ, aby zachować punkty. STL wymaga siatki z zapisanymi ścianami.",
+  "useObj": "Konwertuj na OBJ",
+  "ready": "Przekonwertowany plik",
+  "previous": "Poprzednia konwersja",
+  "download": "Pobierz {format}"
+}

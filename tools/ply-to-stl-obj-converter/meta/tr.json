@@ -1,0 +1,4 @@
+{
+  "name": "PLY’den STL veya OBJ’ye Dönüştürücü",
+  "description": "ASCII veya ikili PLY dosyalarını tarayıcınızda STL ya da OBJ’ye dönüştürün. Dilimleme veya modelleme için yüzey ağını dışa aktarın ya da nokta bulutunu OBJ noktaları olarak saklayın."
+}

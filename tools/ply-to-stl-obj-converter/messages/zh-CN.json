@@ -1,0 +1,15 @@
+{
+  "chooseFile": "打开 PLY 文件",
+  "changeFile": "更换 PLY 文件",
+  "dropHint": "或将 PLY 文件拖放到此处",
+  "privacy": "文件始终保留在此设备上。",
+  "example": "试用示例",
+  "format": "输出格式",
+  "converting": "正在转换 PLY 文件…",
+  "failed": "无法读取此 PLY 文件。请尝试其他副本或重新将模型导出为 PLY。",
+  "pointCloud": "此 PLY 是点云。请选择 OBJ 以保留其点。STL 需要包含面的曲面网格。",
+  "useObj": "转换为 OBJ",
+  "ready": "转换后的文件",
+  "previous": "先前的转换",
+  "download": "下载 {format}"
+}

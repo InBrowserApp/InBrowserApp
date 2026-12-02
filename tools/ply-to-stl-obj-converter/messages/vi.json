@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Mở tệp PLY",
+  "changeFile": "Đổi tệp PLY",
+  "dropHint": "hoặc thả tệp PLY vào đây",
+  "privacy": "Tệp được giữ trên thiết bị của bạn.",
+  "example": "Thử ví dụ",
+  "format": "Định dạng đầu ra",
+  "converting": "Đang chuyển đổi tệp PLY…",
+  "failed": "Không đọc được tệp PLY này. Hãy thử bản sao khác hoặc xuất lại mô hình dưới dạng PLY.",
+  "pointCloud": "Đây là một đám mây điểm PLY. Chọn OBJ để giữ các điểm. STL cần lưới bề mặt gồm các đa giác.",
+  "useObj": "Chuyển sang OBJ",
+  "ready": "Tệp đã chuyển đổi",
+  "previous": "Kết quả chuyển đổi trước",
+  "download": "Tải xuống {format}"
+}
