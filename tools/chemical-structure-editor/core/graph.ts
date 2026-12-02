@@ -18,7 +18,7 @@ export type Element = (typeof elements)[number]
 export type Order = (typeof bondOrders)[number]
 export type Point = { x: number; y: number }
 export type Atom = Point & { element: Element }
-export type Bond = { from: number; to: number; order: Order }
+type Bond = { from: number; to: number; order: Order }
 export type Graph = { atoms: Atom[]; bonds: Bond[] }
 
 export const width = 720
