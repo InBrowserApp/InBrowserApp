@@ -635,6 +635,7 @@
     "@tool/vcard-generator": "workspace:*",
     "@tool/vcf-merger": "workspace:*",
     "@tool/video-audio-extractor": "workspace:*",
+    "@tool/video-compressor": "workspace:*",
     "@tool/video-frame-extractor": "workspace:*",
     "@tool/video-subtitle-generator": "workspace:*",
     "@tool/video-to-gif": "workspace:*",

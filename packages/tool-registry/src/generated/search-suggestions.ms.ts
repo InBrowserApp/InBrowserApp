@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Mampatkan Video",
+    slug: "video-compressor",
+  },
+  {
+    category: "video",
     name: "Pengekstrak Bingkai Video",
     slug: "video-frame-extractor",
   },

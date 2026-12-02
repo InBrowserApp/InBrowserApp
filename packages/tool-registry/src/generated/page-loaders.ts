@@ -787,6 +787,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "vcard-generator": () => import("@tool/vcard-generator/page"),
   "vcf-merger": () => import("@tool/vcf-merger/page"),
   "video-audio-extractor": () => import("@tool/video-audio-extractor/page"),
+  "video-compressor": () => import("@tool/video-compressor/page"),
   "video-frame-extractor": () => import("@tool/video-frame-extractor/page"),
   "video-subtitle-generator": () =>
     import("@tool/video-subtitle-generator/page"),

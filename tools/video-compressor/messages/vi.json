@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn video",
+  "changeFile": "Đổi video",
+  "dropHint": "hoặc thả video vào đây",
+  "privacy": "Video chỉ được xử lý trên thiết bị của bạn.",
+  "target": "Dung lượng mục tiêu",
+  "megabytes": "MB",
+  "targetHint": "Tệp MP4 xuất ra sẽ nằm trong giới hạn này.",
+  "original": "Dung lượng ban đầu",
+  "output": "Dung lượng sau khi xuất",
+  "compress": "Nén video",
+  "processing": "Đang nén video…",
+  "cancel": "Hủy",
+  "ready": "Tệp MP4 đã sẵn sàng",
+  "unchanged": "Tệp MP4 này đã nằm trong giới hạn dung lượng.",
+  "preview": "Xem trước video đã xuất",
+  "download": "Tải MP4",
+  "invalidTarget": "Nhập dung lượng tệp lớn hơn 0.",
+  "tooSmall": "Không thể nén video xuống dung lượng đã chọn. Hãy tăng giới hạn hoặc cắt ngắn video trước.",
+  "failed": "Không thể nén video này. Hãy thử một tệp MP4, MOV, WebM, MKV hoặc AVI khác."
+}

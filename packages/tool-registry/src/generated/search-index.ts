@@ -80463,6 +80463,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "video-compressor",
+    category: "video",
+    icon: "minimize-2",
+    tags: [
+      "video",
+      "compress",
+      "target file size",
+      "smaller",
+      "mb",
+      "mp4",
+      "mov",
+      "webm",
+      "mkv",
+      "avi",
+    ],
+    locales: {
+      ar: {
+        name: "ضغط الفيديو",
+        description:
+          "اضغط ملفات الفيديو بصيغ MP4 وMOV وWebM وMKV وAVI إلى حجم تحدده بالميغابايت. عاين ملف MP4 الناتج ونزّله مباشرةً من متصفحك.",
+      },
+      de: {
+        name: "Video komprimieren",
+        description:
+          "Komprimiere MP4-, MOV-, WebM-, MKV- und AVI-Videos auf eine gewünschte Dateigröße in MB. Sieh dir die Vorschau an und lade die MP4-Datei direkt im Browser herunter.",
+      },
+      en: {
+        name: "Video Compressor",
+        description:
+          "Compress MP4, MOV, WebM, MKV, and AVI videos to a target file size in MB. Preview and download an MP4 directly from your browser.",
+      },
+      es: {
+        name: "Comprimir video",
+        description:
+          "Comprime videos MP4, MOV, WebM, MKV y AVI al tamaño que elijas en MB. Previsualiza y descarga el MP4 directamente desde tu navegador.",
+      },
+      fr: {
+        name: "Compresser une vidéo",
+        description:
+          "Compressez vos vidéos MP4, MOV, WebM, MKV et AVI à la taille souhaitée en Mo. Prévisualisez et téléchargez le MP4 directement dans votre navigateur.",
+      },
+      he: {
+        name: "דחיסת וידאו",
+        description:
+          "דחסו סרטוני MP4, MOV, WebM, MKV ו-AVI לגודל שתבחרו ב-MB. צפו בתוצאה והורידו קובץ MP4 ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "वीडियो कंप्रेसर",
+        description:
+          "MP4, MOV, WebM, MKV और AVI वीडियो को MB में तय फ़ाइल साइज़ तक कंप्रेस करें। अपने ब्राउज़र में MP4 का पूर्वावलोकन करें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompres Video",
+        description:
+          "Kompres video MP4, MOV, WebM, MKV, dan AVI hingga batas ukuran file dalam MB. Lihat pratinjau dan unduh hasilnya sebagai MP4 langsung dari browser.",
+      },
+      it: {
+        name: "Comprimi video",
+        description:
+          "Comprimi video MP4, MOV, WebM, MKV e AVI entro il limite di peso che scegli in MB. Guarda l’anteprima e scarica il file MP4 direttamente dal browser.",
+      },
+      ja: {
+        name: "動画圧縮",
+        description:
+          "MP4、MOV、WebM、MKV、AVIの動画を指定したファイルサイズ（MB）以下に圧縮できます。ブラウザーでプレビューし、MP4をダウンロードできます。",
+      },
+      ko: {
+        name: "동영상 압축",
+        description:
+          "MP4, MOV, WebM, MKV, AVI 동영상을 원하는 파일 크기(MB) 이하로 압축하세요. 브라우저에서 미리 보고 MP4로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Mampatkan Video",
+        description:
+          "Mampatkan video MP4, MOV, WebM, MKV dan AVI mengikut had saiz fail dalam MB. Pratonton dan muat turun hasilnya sebagai MP4 terus daripada pelayar.",
+      },
+      nl: {
+        name: "Video comprimeren",
+        description:
+          "Comprimeer MP4-, MOV-, WebM-, MKV- en AVI-video’s tot een zelfgekozen bestandsgrootte in MB. Bekijk het resultaat en download het als MP4 vanuit je browser.",
+      },
+      no: {
+        name: "Komprimer video",
+        description:
+          "Komprimer MP4-, MOV-, WebM-, MKV- og AVI-videoer til en valgt filstørrelse i MB. Forhåndsvis resultatet og last ned en MP4-fil direkte i nettleseren.",
+      },
+      pl: {
+        name: "Kompresja wideo",
+        description:
+          "Kompresuj filmy MP4, MOV, WebM, MKV i AVI do wybranego rozmiaru w MB. Obejrzyj wynik i pobierz plik MP4 bezpośrednio z przeglądarki.",
+      },
+      pt: {
+        name: "Comprimir vídeo",
+        description:
+          "Comprima vídeos MP4, MOV, WebM, MKV e AVI para o tamanho desejado em MB. Pré-visualize e baixe o MP4 diretamente no navegador.",
+      },
+      ru: {
+        name: "Сжатие видео",
+        description:
+          "Сожмите видео MP4, MOV, WebM, MKV или AVI до заданного размера в МБ. Просмотрите результат и скачайте MP4 прямо из браузера.",
+      },
+      sv: {
+        name: "Videokomprimering",
+        description:
+          "Komprimera MP4-, MOV-, WebM-, MKV- och AVI-videor till valfri filstorlek i MB. Förhandsvisa resultatet och ladda ned en MP4-fil direkt i webbläsaren.",
+      },
+      th: {
+        name: "บีบอัดวิดีโอ",
+        description:
+          "ลดขนาดไฟล์วิดีโอ MP4, MOV, WebM, MKV และ AVI ให้ไม่เกินขนาดที่กำหนดเป็น MB ดูตัวอย่างและดาวน์โหลดเป็น MP4 ได้จากเบราว์เซอร์โดยตรง",
+      },
+      tr: {
+        name: "Video Sıkıştırıcı",
+        description:
+          "MP4, MOV, WebM, MKV ve AVI videolarını MB cinsinden belirlediğiniz boyuta sıkıştırın. MP4 çıktısını doğrudan tarayıcınızda önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Nén video",
+        description:
+          "Nén video MP4, MOV, WebM, MKV và AVI theo dung lượng mong muốn tính bằng MB. Xem trước kết quả và tải tệp MP4 ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频压缩",
+        description:
+          "将 MP4、MOV、WebM、MKV 或 AVI 视频压缩到指定大小（MB），直接在浏览器中预览并下载 MP4。",
+      },
+      "zh-TW": {
+        name: "影片壓縮",
+        description:
+          "將 MP4、MOV、WebM、MKV 或 AVI 影片壓縮到指定大小（MB），直接在瀏覽器中預覽並下載 MP4。",
+      },
+    },
+  },
+  {
     slug: "video-frame-extractor",
     category: "video",
     secondaryCategories: ["image"],
