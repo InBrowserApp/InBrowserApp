@@ -1,0 +1,4 @@
+{
+  "name": "Rediger sjakkbrett (FEN og PGN)",
+  "description": "Sett opp en sjakkstilling og importer eller kopier FEN. Spill gjennom et parti eller registrer trekk, rediger PGN-teksten og last ned partiet som en PGN-fil."
+}

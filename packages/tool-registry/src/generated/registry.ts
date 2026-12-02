@@ -12918,6 +12918,130 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["latex-previewer", "svg-to-image-converter"],
   },
   {
+    slug: "chess-board-editor",
+    category: "misc",
+    icon: "chess-knight",
+    tags: ["chess", "chessboard", "position", "game record", "FEN", "PGN"],
+    locales: {
+      ar: {
+        name: "محرّر رقعة الشطرنج (FEN وPGN)",
+        description:
+          "رتّب القطع على رقعة الشطرنج، وحمّل وضعية بصيغة FEN أو انسخها، واستعرض مباراة أو سجّل نقلاتها. حرّر نص PGN ونزّل المباراة كملف.",
+      },
+      de: {
+        name: "Schachbrett-Editor (FEN und PGN)",
+        description:
+          "Baue Schachstellungen auf und importiere oder kopiere ihre FEN. Spiele Partien nach, zeichne Züge auf, bearbeite PGN-Text und lade Partien als PGN-Datei herunter.",
+      },
+      en: {
+        name: "Chess Board Editor (FEN & PGN)",
+        description:
+          "Set up a chess position, import or copy FEN, and replay or record a game. Edit PGN as text and download the game as a PGN file.",
+      },
+      es: {
+        name: "Editor de tablero de ajedrez (FEN y PGN)",
+        description:
+          "Prepara una posición de ajedrez, importa o copia su FEN y reproduce o registra una partida. Edita la notación PGN y descarga la partida como archivo PGN.",
+      },
+      fr: {
+        name: "Éditeur d’échiquier (FEN et PGN)",
+        description:
+          "Composez une position, importez ou copiez sa notation FEN et rejouez ou notez une partie d’échecs. Modifiez le texte PGN et téléchargez la partie au format PGN.",
+      },
+      he: {
+        name: "עורך לוח שחמט (FEN ו־PGN)",
+        description:
+          "ערכו עמדת שחמט, טענו או העתיקו FEN, ושחזרו או תעדו משחק. ערכו את הטקסט של PGN והורידו את המשחק כקובץ.",
+      },
+      hi: {
+        name: "शतरंज बोर्ड एडिटर (FEN और PGN)",
+        description:
+          "शतरंज की स्थिति बनाएँ, FEN आयात या कॉपी करें और बाज़ी दोबारा देखें या दर्ज करें। PGN टेक्स्ट संपादित करें और बाज़ी की PGN फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Papan Catur (FEN & PGN)",
+        description:
+          "Atur posisi catur, impor atau salin FEN, serta putar ulang atau catat partai. Edit teks PGN dan unduh catatan partai sebagai file PGN.",
+      },
+      it: {
+        name: "Editor della scacchiera (FEN e PGN)",
+        description:
+          "Imposta una posizione di scacchi, importa o copia la FEN e ripercorri o annota una partita. Modifica il testo PGN e scarica la partita come file PGN.",
+      },
+      ja: {
+        name: "チェス盤面エディター（FEN / PGN）",
+        description:
+          "チェスの局面を作成し、FEN の読み込みやコピー、対局の再生や記録ができます。PGN をテキストで編集し、棋譜を PGN ファイルとして保存できます。",
+      },
+      ko: {
+        name: "체스 보드 편집기 (FEN / PGN)",
+        description:
+          "체스 포지션을 설정하고 FEN을 불러오거나 복사하세요. 대국을 재생하거나 기록하고, PGN 텍스트를 편집해 기보를 PGN 파일로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Papan Catur (FEN dan PGN)",
+        description:
+          "Susun kedudukan catur, import atau salin FEN, serta ulang tayang atau catat permainan. Sunting teks PGN dan muat turun rekod permainan sebagai fail PGN.",
+      },
+      nl: {
+        name: "Schaakbordeditor (FEN en PGN)",
+        description:
+          "Zet een schaakstelling op en importeer of kopieer de FEN. Speel een partij na, leg zetten vast en bewerk of download de PGN.",
+      },
+      no: {
+        name: "Rediger sjakkbrett (FEN og PGN)",
+        description:
+          "Sett opp en sjakkstilling og importer eller kopier FEN. Spill gjennom et parti eller registrer trekk, rediger PGN-teksten og last ned partiet som en PGN-fil.",
+      },
+      pl: {
+        name: "Edytor szachownicy (FEN i PGN)",
+        description:
+          "Ustaw pozycję na szachownicy, wczytaj lub skopiuj FEN, odtwórz albo zapisz partię. Edytuj zapis PGN jako tekst i pobierz plik z partią.",
+      },
+      pt: {
+        name: "Editor de tabuleiro de xadrez (FEN e PGN)",
+        description:
+          "Monte uma posição de xadrez, importe ou copie a FEN e reveja ou registre uma partida. Edite o texto PGN e baixe a partida como arquivo PGN.",
+      },
+      ru: {
+        name: "Редактор шахматной доски (FEN и PGN)",
+        description:
+          "Расставляйте фигуры, загружайте и копируйте позиции в формате FEN, записывайте и просматривайте шахматные партии. Редактируйте текст PGN и скачивайте партию в файл.",
+      },
+      sv: {
+        name: "Schackbrädeditor (FEN och PGN)",
+        description:
+          "Ställ in schackbrädet och importera eller kopiera FEN. Spela igenom eller spela in ett parti, redigera PGN-texten och ladda ned partiet som PGN-fil.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขกระดานหมากรุกสากล (FEN และ PGN)",
+        description:
+          "จัดตำแหน่งหมากรุกสากล นำเข้าหรือคัดลอก FEN และดูตาเดินย้อนหลังหรือบันทึกเกม แก้ไขข้อความ PGN แล้วดาวน์โหลดเกมเป็นไฟล์ PGN",
+      },
+      tr: {
+        name: "Satranç Tahtası Düzenleyicisi (FEN ve PGN)",
+        description:
+          "Satranç konumu oluşturun, FEN yükleyin veya kopyalayın, partileri izleyin ya da kaydedin. PGN metnini düzenleyin ve partiyi dosya olarak indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bàn cờ vua (FEN / PGN)",
+        description:
+          "Thiết lập thế cờ, nhập hoặc sao chép FEN, phát lại hoặc ghi ván cờ. Chỉnh sửa nội dung PGN và tải biên bản ván cờ dưới dạng tệp PGN.",
+      },
+      "zh-CN": {
+        name: "国际象棋棋盘编辑器（FEN / PGN）",
+        description:
+          "摆设国际象棋局面，导入或复制 FEN，回放或记录对局。支持编辑 PGN 文本，并将棋谱下载为 PGN 文件。",
+      },
+      "zh-TW": {
+        name: "西洋棋棋盤編輯器（FEN / PGN）",
+        description:
+          "擺設西洋棋局面、匯入或複製 FEN，並重播或記錄對局。可直接編輯 PGN 文字，並將棋譜下載為 PGN 檔案。",
+      },
+    },
+    relatedGroups: ["board-game-editors"],
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     category: "time",
     icon: "calendar-days",
@@ -99156,6 +99280,130 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["math-notation", "chemistry"],
     relatedTools: ["latex-previewer", "svg-to-image-converter"],
+  },
+  "chess-board-editor": {
+    slug: "chess-board-editor",
+    category: "misc",
+    icon: "chess-knight",
+    tags: ["chess", "chessboard", "position", "game record", "FEN", "PGN"],
+    locales: {
+      ar: {
+        name: "محرّر رقعة الشطرنج (FEN وPGN)",
+        description:
+          "رتّب القطع على رقعة الشطرنج، وحمّل وضعية بصيغة FEN أو انسخها، واستعرض مباراة أو سجّل نقلاتها. حرّر نص PGN ونزّل المباراة كملف.",
+      },
+      de: {
+        name: "Schachbrett-Editor (FEN und PGN)",
+        description:
+          "Baue Schachstellungen auf und importiere oder kopiere ihre FEN. Spiele Partien nach, zeichne Züge auf, bearbeite PGN-Text und lade Partien als PGN-Datei herunter.",
+      },
+      en: {
+        name: "Chess Board Editor (FEN & PGN)",
+        description:
+          "Set up a chess position, import or copy FEN, and replay or record a game. Edit PGN as text and download the game as a PGN file.",
+      },
+      es: {
+        name: "Editor de tablero de ajedrez (FEN y PGN)",
+        description:
+          "Prepara una posición de ajedrez, importa o copia su FEN y reproduce o registra una partida. Edita la notación PGN y descarga la partida como archivo PGN.",
+      },
+      fr: {
+        name: "Éditeur d’échiquier (FEN et PGN)",
+        description:
+          "Composez une position, importez ou copiez sa notation FEN et rejouez ou notez une partie d’échecs. Modifiez le texte PGN et téléchargez la partie au format PGN.",
+      },
+      he: {
+        name: "עורך לוח שחמט (FEN ו־PGN)",
+        description:
+          "ערכו עמדת שחמט, טענו או העתיקו FEN, ושחזרו או תעדו משחק. ערכו את הטקסט של PGN והורידו את המשחק כקובץ.",
+      },
+      hi: {
+        name: "शतरंज बोर्ड एडिटर (FEN और PGN)",
+        description:
+          "शतरंज की स्थिति बनाएँ, FEN आयात या कॉपी करें और बाज़ी दोबारा देखें या दर्ज करें। PGN टेक्स्ट संपादित करें और बाज़ी की PGN फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Papan Catur (FEN & PGN)",
+        description:
+          "Atur posisi catur, impor atau salin FEN, serta putar ulang atau catat partai. Edit teks PGN dan unduh catatan partai sebagai file PGN.",
+      },
+      it: {
+        name: "Editor della scacchiera (FEN e PGN)",
+        description:
+          "Imposta una posizione di scacchi, importa o copia la FEN e ripercorri o annota una partita. Modifica il testo PGN e scarica la partita come file PGN.",
+      },
+      ja: {
+        name: "チェス盤面エディター（FEN / PGN）",
+        description:
+          "チェスの局面を作成し、FEN の読み込みやコピー、対局の再生や記録ができます。PGN をテキストで編集し、棋譜を PGN ファイルとして保存できます。",
+      },
+      ko: {
+        name: "체스 보드 편집기 (FEN / PGN)",
+        description:
+          "체스 포지션을 설정하고 FEN을 불러오거나 복사하세요. 대국을 재생하거나 기록하고, PGN 텍스트를 편집해 기보를 PGN 파일로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Papan Catur (FEN dan PGN)",
+        description:
+          "Susun kedudukan catur, import atau salin FEN, serta ulang tayang atau catat permainan. Sunting teks PGN dan muat turun rekod permainan sebagai fail PGN.",
+      },
+      nl: {
+        name: "Schaakbordeditor (FEN en PGN)",
+        description:
+          "Zet een schaakstelling op en importeer of kopieer de FEN. Speel een partij na, leg zetten vast en bewerk of download de PGN.",
+      },
+      no: {
+        name: "Rediger sjakkbrett (FEN og PGN)",
+        description:
+          "Sett opp en sjakkstilling og importer eller kopier FEN. Spill gjennom et parti eller registrer trekk, rediger PGN-teksten og last ned partiet som en PGN-fil.",
+      },
+      pl: {
+        name: "Edytor szachownicy (FEN i PGN)",
+        description:
+          "Ustaw pozycję na szachownicy, wczytaj lub skopiuj FEN, odtwórz albo zapisz partię. Edytuj zapis PGN jako tekst i pobierz plik z partią.",
+      },
+      pt: {
+        name: "Editor de tabuleiro de xadrez (FEN e PGN)",
+        description:
+          "Monte uma posição de xadrez, importe ou copie a FEN e reveja ou registre uma partida. Edite o texto PGN e baixe a partida como arquivo PGN.",
+      },
+      ru: {
+        name: "Редактор шахматной доски (FEN и PGN)",
+        description:
+          "Расставляйте фигуры, загружайте и копируйте позиции в формате FEN, записывайте и просматривайте шахматные партии. Редактируйте текст PGN и скачивайте партию в файл.",
+      },
+      sv: {
+        name: "Schackbrädeditor (FEN och PGN)",
+        description:
+          "Ställ in schackbrädet och importera eller kopiera FEN. Spela igenom eller spela in ett parti, redigera PGN-texten och ladda ned partiet som PGN-fil.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขกระดานหมากรุกสากล (FEN และ PGN)",
+        description:
+          "จัดตำแหน่งหมากรุกสากล นำเข้าหรือคัดลอก FEN และดูตาเดินย้อนหลังหรือบันทึกเกม แก้ไขข้อความ PGN แล้วดาวน์โหลดเกมเป็นไฟล์ PGN",
+      },
+      tr: {
+        name: "Satranç Tahtası Düzenleyicisi (FEN ve PGN)",
+        description:
+          "Satranç konumu oluşturun, FEN yükleyin veya kopyalayın, partileri izleyin ya da kaydedin. PGN metnini düzenleyin ve partiyi dosya olarak indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bàn cờ vua (FEN / PGN)",
+        description:
+          "Thiết lập thế cờ, nhập hoặc sao chép FEN, phát lại hoặc ghi ván cờ. Chỉnh sửa nội dung PGN và tải biên bản ván cờ dưới dạng tệp PGN.",
+      },
+      "zh-CN": {
+        name: "国际象棋棋盘编辑器（FEN / PGN）",
+        description:
+          "摆设国际象棋局面，导入或复制 FEN，回放或记录对局。支持编辑 PGN 文本，并将棋谱下载为 PGN 文件。",
+      },
+      "zh-TW": {
+        name: "西洋棋棋盤編輯器（FEN / PGN）",
+        description:
+          "擺設西洋棋局面、匯入或複製 FEN，並重播或記錄對局。可直接編輯 PGN 文字，並將棋譜下載為 PGN 檔案。",
+      },
+    },
+    relatedGroups: ["board-game-editors"],
   },
   "chinese-lunar-calendar-converter": {
     slug: "chinese-lunar-calendar-converter",

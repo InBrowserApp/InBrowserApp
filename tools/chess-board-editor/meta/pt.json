@@ -1,0 +1,4 @@
+{
+  "name": "Editor de tabuleiro de xadrez (FEN e PGN)",
+  "description": "Monte uma posição de xadrez, importe ou copie a FEN e reveja ou registre uma partida. Edite o texto PGN e baixe a partida como arquivo PGN."
+}

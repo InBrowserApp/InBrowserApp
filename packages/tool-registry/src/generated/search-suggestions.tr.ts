@@ -493,6 +493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-equation-editor",
   },
   {
+    category: "misc",
+    name: "Satranç Tahtası Düzenleyicisi (FEN ve PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Çin Ay Takvimi Dönüştürücüsü",
     slug: "chinese-lunar-calendar-converter",

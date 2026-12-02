@@ -493,6 +493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-equation-editor",
   },
   {
+    category: "misc",
+    name: "Trình chỉnh sửa bàn cờ vua (FEN / PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Đổi ngày dương lịch và âm lịch Trung Quốc",
     slug: "chinese-lunar-calendar-converter",

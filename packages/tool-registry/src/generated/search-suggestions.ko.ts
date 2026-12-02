@@ -493,6 +493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-equation-editor",
   },
   {
+    category: "misc",
+    name: "체스 보드 편집기 (FEN / PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "중국 음력·양력 변환기",
     slug: "chinese-lunar-calendar-converter",

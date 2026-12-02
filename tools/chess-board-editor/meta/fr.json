@@ -1,0 +1,4 @@
+{
+  "name": "Éditeur d’échiquier (FEN et PGN)",
+  "description": "Composez une position, importez ou copiez sa notation FEN et rejouez ou notez une partie d’échecs. Modifiez le texte PGN et téléchargez la partie au format PGN."
+}

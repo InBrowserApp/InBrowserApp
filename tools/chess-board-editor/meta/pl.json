@@ -1,0 +1,4 @@
+{
+  "name": "Edytor szachownicy (FEN i PGN)",
+  "description": "Ustaw pozycję na szachownicy, wczytaj lub skopiuj FEN, odtwórz albo zapisz partię. Edytuj zapis PGN jako tekst i pobierz plik z partią."
+}
