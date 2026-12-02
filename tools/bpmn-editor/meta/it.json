@@ -1,0 +1,4 @@
+{
+  "name": "Editor BPMN",
+  "description": "Crea e modifica diagrammi di processo BPMN 2.0 nel browser. Collega attività, eventi e gateway e salva un file BPMN modificabile o esporta il diagramma in SVG."
+}

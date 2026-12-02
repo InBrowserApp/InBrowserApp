@@ -1,0 +1,4 @@
+{
+  "name": "Editor de BPMN",
+  "description": "Crie e edite diagramas de processos BPMN 2.0 no navegador. Conecte tarefas, eventos e gateways e salve um arquivo BPMN editável ou exporte o diagrama em SVG."
+}

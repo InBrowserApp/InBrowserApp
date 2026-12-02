@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "BPMN 편집기",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "BPMN PDF 변환기",
     slug: "bpmn-to-pdf-converter",
   },

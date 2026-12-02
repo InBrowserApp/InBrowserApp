@@ -1,0 +1,34 @@
+.bpmn-editor-canvas {
+  background-color: #fff;
+}
+
+.bpmn-editor-canvas .djs-parent {
+  background-image: radial-gradient(#dce3ea 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.dark .bpmn-editor-canvas .djs-parent {
+  --bio-surface-subtle: #e9ecf2;
+  --bio-surface-medium: #e4e9f0;
+  --bio-border: #acb8c9;
+}
+
+.bpmn-editor-canvas .djs-popup {
+  max-width: min(300px, calc(100vw - 12px));
+}
+
+.bpmn-editor-canvas .djs-popup-results {
+  max-height: min(280px, calc(100dvh - 120px));
+}
+
+@media (pointer: coarse) {
+  .bpmn-editor-canvas .djs-context-pad {
+    width: 114px;
+  }
+
+  .bpmn-editor-canvas .djs-context-pad .entry {
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+  }
+}

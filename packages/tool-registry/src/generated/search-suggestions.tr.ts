@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "BPMN Düzenleyici",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "BPMN’den PDF’ye Dönüştürücü",
     slug: "bpmn-to-pdf-converter",
   },

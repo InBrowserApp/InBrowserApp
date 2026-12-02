@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "BPMN 编辑器",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "BPMN 转 PDF",
     slug: "bpmn-to-pdf-converter",
   },

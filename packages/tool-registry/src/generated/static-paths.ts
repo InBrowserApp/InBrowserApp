@@ -7086,6 +7086,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bpmn-editor",
+    language: "ar",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "de",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "en",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "es",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "fr",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "he",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "hi",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "id",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "it",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "ja",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "ko",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "ms",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "nl",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "no",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "pl",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "pt",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "ru",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "sv",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "th",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "tr",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "vi",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "bpmn-to-pdf-converter",
     language: "ar",
   },
