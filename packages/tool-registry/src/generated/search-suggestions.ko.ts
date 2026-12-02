@@ -3053,6 +3053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "스토리보드 편집기",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "자막 변환기",
     slug: "subtitle-converter",

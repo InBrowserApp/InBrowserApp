@@ -56122,6 +56122,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "storyboard-editor",
+    language: "ar",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "de",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "en",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "es",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "fr",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "he",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "hi",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "id",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "it",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "ja",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "ko",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "ms",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "nl",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "no",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "pl",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "pt",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "ru",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "sv",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "th",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "tr",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "vi",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "storyboard-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "subtitle-converter",
     language: "ar",
   },

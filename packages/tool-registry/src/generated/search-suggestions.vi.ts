@@ -3053,6 +3053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "Trình chỉnh sửa bảng phân cảnh",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "Trình chuyển đổi phụ đề",
     slug: "subtitle-converter",

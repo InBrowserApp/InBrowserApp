@@ -3053,6 +3053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "Görsel Senaryo Taslağı Düzenleyicisi",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "Altyazı Dönüştürücü",
     slug: "subtitle-converter",

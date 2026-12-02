@@ -617,6 +617,7 @@
     "@tool/stl-to-obj-converter": "workspace:*",
     "@tool/stl-viewer": "workspace:*",
     "@tool/stopwatch": "workspace:*",
+    "@tool/storyboard-editor": "workspace:*",
     "@tool/subtitle-converter": "workspace:*",
     "@tool/survey-sample-size-calculator": "workspace:*",
     "@tool/svg-optimizer": "workspace:*",

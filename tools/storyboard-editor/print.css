@@ -1,0 +1,69 @@
+.storyboard-print {
+  display: none;
+}
+
+@media print {
+  @page storyboard-document {
+    margin: 14mm;
+  }
+
+  body:has(> .storyboard-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+
+  body:has(> .storyboard-print) > :not(.storyboard-print) {
+    display: none !important;
+  }
+
+  .storyboard-print {
+    display: block;
+    page: storyboard-document;
+    color: #18181b;
+    background: white;
+    font-size: 10pt;
+  }
+
+  .storyboard-print h1 {
+    margin-block-end: 5mm;
+    overflow-wrap: anywhere;
+    break-after: avoid-page;
+    font-size: 19pt;
+    font-weight: 700;
+  }
+
+  .storyboard-print ol {
+    display: grid;
+    align-items: start;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5mm;
+  }
+
+  .storyboard-print li {
+    padding: 2.5mm;
+    break-inside: avoid;
+    border: 0.25mm solid #b8b8bc;
+  }
+
+  .storyboard-print .storyboard-frame {
+    box-sizing: border-box;
+    width: 100%;
+    margin-block-start: 2mm;
+    aspect-ratio: 16 / 9;
+    border: 0.25mm solid #c8c8cc;
+  }
+
+  .storyboard-print img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .storyboard-print p {
+    margin-block-start: 2mm;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+}

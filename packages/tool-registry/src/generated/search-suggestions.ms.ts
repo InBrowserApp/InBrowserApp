@@ -3053,6 +3053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "Penyunting Papan Cerita",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "Penukar Sari Kata",
     slug: "subtitle-converter",
