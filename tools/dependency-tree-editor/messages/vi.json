@@ -26,6 +26,7 @@
     "head": "Chọn một đơn vị khác đã có trong câu làm từ trung tâm của đơn vị này.",
     "root": "Chọn một đơn vị làm gốc và gán quan hệ root cho đơn vị đó.",
     "cycle": "Chuỗi từ trung tâm quay lại một đơn vị đã đi qua. Hãy đổi một từ trung tâm để phá vòng lặp.",
+    "relation": "Dùng nhãn quan hệ viết thường, chẳng hạn nsubj hoặc nsubj:pass.",
     "incomplete": "Chọn từ trung tâm và nhập quan hệ cho từng đơn vị."
   }
 }

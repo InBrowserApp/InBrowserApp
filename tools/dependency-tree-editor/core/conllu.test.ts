@@ -75,6 +75,7 @@ describe("CoNLL-U sentences", () => {
 describe("basic tree validation", () => {
   it("accepts one root with paths to it", () => {
     expect(checkTree(getWords(example))).toBeNull()
+    expect(checkTree(getWords(setWord(example, 1, 2, "nsubj:pass")))).toBeNull()
   })
 
   it.each([
@@ -86,7 +87,10 @@ describe("basic tree validation", () => {
     [setWord(example, 2, 1, "dep"), "cycle"],
     [setWord(example, 1, null, "nsubj"), "incomplete"],
     [setWord(example, 1, 2, ""), "incomplete"],
-    [setWord(example, 1, 2, "two words"), "incomplete"],
+    [setWord(example, 1, 2, "two words"), "relation"],
+    [setWord(example, 1, 2, "Nsubj"), "relation"],
+    [setWord(example, 1, 2, "nsubj:"), "relation"],
+    [setWord(example, 1, 2, "nsubj:pass:extra"), "relation"],
   ])(
     "reports the next correction when the tree is unfinished",
     (sentence, error) => {
@@ -126,5 +130,27 @@ describe("dependency arcs", () => {
     )
     expect(diagram.width).toBeGreaterThan(300)
     expect(diagram.arcs.map(({ id }) => id)).toEqual([2])
+  })
+
+  it("puts overlapping arc labels on different lanes", () => {
+    const relation = "dependency".repeat(3)
+    const diagram = layoutTree([
+      { id: 1, form: "a", head: 2, relation },
+      { id: 2, form: "b", head: 0, relation: "root" },
+      { id: 3, form: "c", head: 2, relation },
+    ])
+    expect(diagram.arcs.map(({ lane }) => lane)).toEqual([0, 1])
+  })
+
+  it("expands the SVG bounds when an arc label extends past its parent", () => {
+    const relation = "dependency".repeat(3)
+    const diagram = layoutTree([
+      { id: 1, form: "a", head: 0, relation: "root" },
+      { id: 2, form: "b", head: 1, relation },
+    ])
+    const { from, to } = diagram.arcs[0]!
+    const labelLeft = (from + to) / 2 - (relation.length * 9) / 2
+    expect(labelLeft).toBeLessThan(0)
+    expect(diagram.minX).toBeLessThan(labelLeft)
   })
 })

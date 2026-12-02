@@ -26,6 +26,7 @@
     "head": "Bu birimin baş ögesi olarak listedeki başka bir birimi seçin.",
     "root": "Tek bir kök seçin ve o birimin ilişkisi olarak root kullanın.",
     "cycle": "Baş öge zinciri daha önceki bir birime dönüyor. Döngüyü kırmak için bir baş ögeyi değiştirin.",
+    "relation": "nsubj veya nsubj:pass gibi küçük harfli bir ilişki etiketi kullanın.",
     "incomplete": "Her birim için bir baş öge seçip ilişki girin."
   }
 }

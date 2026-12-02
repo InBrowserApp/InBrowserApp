@@ -26,6 +26,7 @@
     "head": "Kies een ander bestaand token als hoofd.",
     "root": "Kies één wortel en gebruik de relatie root voor dat token.",
     "cycle": "Een reeks hoofden komt weer bij een eerder token uit. Wijzig een hoofd om de lus te doorbreken.",
+    "relation": "Gebruik een relatielabel met kleine letters, zoals nsubj of nsubj:pass.",
     "incomplete": "Kies voor elk token een hoofd en voer een relatie in."
   }
 }

@@ -20,13 +20,14 @@ export type Word = {
   relation: string
 }
 
-type ImportResult =
-  | { sentence: Sentence }
-  | { error: "empty" | "badFormat" | "multiple" }
+type ImportResult = { sentence: Sentence } | { error: ImportError }
+
+export type ImportError = "empty" | "badFormat" | "multiple"
 
 const wordId = /^[1-9]\d*$/u
 const extraId = /^(?:[1-9]\d*-[1-9]\d*|(?:0|[1-9]\d*)\.[1-9]\d*)$/u
 const headId = /^(?:_|0|[1-9]\d*)$/u
+const basicRelation = /^[a-z]+(?::[a-z]+)?$/u
 
 export const example: Sentence = {
   comments: ["# text = She reads books."],
@@ -156,11 +157,9 @@ export function checkTree(words: readonly Word[]) {
   ) {
     return "root"
   }
-  if (
-    words.some(
-      ({ head, relation }) => head === null || !relation || /\s/u.test(relation)
-    )
-  )
+  if (words.some(({ relation }) => relation && !basicRelation.test(relation)))
+    return "relation"
+  if (words.some(({ head, relation }) => head === null || !relation))
     return "incomplete"
   return roots.length === 1 ? null : "root"
 }

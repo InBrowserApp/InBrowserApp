@@ -26,6 +26,7 @@
     "head": "Pilih token lain yang sedia ada sebagai induk token ini.",
     "root": "Pilih satu token sebagai akar dan gunakan hubungan root untuk token itu.",
     "cycle": "Rantaian token induk kembali kepada token sebelumnya. Ubah salah satu induk untuk memutuskan gelung.",
+    "relation": "Gunakan huruf kecil untuk label hubungan, misalnya nsubj atau nsubj:pass.",
     "incomplete": "Pilih token induk dan masukkan hubungan bagi setiap token."
   }
 }

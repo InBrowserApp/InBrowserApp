@@ -26,6 +26,7 @@
     "head": "Escolha outro token da frase como núcleo.",
     "root": "Escolha uma única raiz e atribua a relação “root” a esse token.",
     "cycle": "Uma cadeia de núcleos retorna a um token já percorrido. Altere um núcleo para desfazer o ciclo.",
+    "relation": "Use um rótulo de relação em letras minúsculas, como nsubj ou nsubj:pass.",
     "incomplete": "Escolha um núcleo e informe uma relação para cada token."
   }
 }

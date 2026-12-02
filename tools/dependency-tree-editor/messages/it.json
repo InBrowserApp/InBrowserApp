@@ -26,6 +26,7 @@
     "head": "Scegli un altro token della frase come testa.",
     "root": "Scegli una sola radice e assegna la relazione «root» a quel token.",
     "cycle": "Una catena di teste torna a un token già incontrato. Cambia una testa per interrompere il ciclo.",
+    "relation": "Usa un’etichetta di relazione in minuscolo, come nsubj o nsubj:pass.",
     "incomplete": "Scegli una testa e inserisci una relazione per ogni token."
   }
 }

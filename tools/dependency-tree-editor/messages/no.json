@@ -26,6 +26,7 @@
     "head": "Velg et annet eksisterende token som hode.",
     "root": "Velg én rot og bruk relasjonen root for dette tokenet.",
     "cycle": "En kjede av hoder går tilbake til et tidligere token. Endre et hode for å bryte løkken.",
+    "relation": "Skriv relasjonsetiketten med små bokstaver, for eksempel nsubj eller nsubj:pass.",
     "incomplete": "Velg hode og oppgi en relasjon for hvert token."
   }
 }

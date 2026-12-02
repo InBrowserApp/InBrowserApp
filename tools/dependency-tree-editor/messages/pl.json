@@ -26,6 +26,7 @@
     "head": "Wybierz inny istniejący token jako nadrzędnik.",
     "root": "Wybierz jeden korzeń i przypisz temu tokenowi relację root.",
     "cycle": "Łańcuch nadrzędników wraca do wcześniejszego tokenu. Zmień nadrzędnik, aby przerwać cykl.",
+    "relation": "Wpisz etykietę relacji małymi literami, na przykład nsubj lub nsubj:pass.",
     "incomplete": "Wybierz nadrzędnik i wpisz relację dla każdego tokenu."
   }
 }

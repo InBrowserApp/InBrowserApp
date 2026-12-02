@@ -33,15 +33,19 @@ describe("Dependency Tree Editor", () => {
     fireEvent.change(screen.getByRole("combobox", { name: "Head for 1 雪" }), {
       target: { value: "2" },
     })
-    fireEvent.change(screen.getByLabelText("Relation for 1 雪"), {
-      target: { value: "nsubj" },
-    })
+    const relation = screen.getByLabelText("Relation for 1 雪")
+    fireEvent.change(relation, { target: { value: "NSUBJ" } })
+    expect(exportConllu.disabled).toBe(true)
+    expect(screen.getByRole("status").textContent).toBe(
+      messages.errors.relation
+    )
+    fireEvent.change(relation, { target: { value: "nsubj:pass" } })
     expect(exportConllu.disabled).toBe(false)
     fireEvent.click(exportConllu)
     const [file, name] = vi.mocked(downloadBlob).mock.calls[0]!
     expect(name).toBe("dependency-tree.conllu")
     expect(await file.text()).toContain(
-      "1\t雪\t_\t_\t_\t_\t2\tnsubj\t_\t_\n2\t降る\t_\t_\t_\t_\t0\troot\t_\t_"
+      "1\t雪\t_\t_\t_\t_\t2\tnsubj:pass\t_\t_\n2\t降る\t_\t_\t_\t_\t0\troot\t_\t_"
     )
     fireEvent.click(screen.getByRole("button", { name: messages.svg }))
     const [svg] = vi.mocked(downloadBlob).mock.calls[1]!

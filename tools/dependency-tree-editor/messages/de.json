@@ -26,6 +26,7 @@
     "head": "Wähle ein anderes Token aus dem Satz als Kopf.",
     "root": "Wähle genau eine Wurzel und verwende für dieses Token die Relation „root“.",
     "cycle": "Eine Kette von Köpfen führt zu einem bereits besuchten Token zurück. Ändere einen Kopf, um den Zyklus aufzulösen.",
+    "relation": "Schreibe das Relationskürzel klein, zum Beispiel nsubj oder nsubj:pass.",
     "incomplete": "Wähle für jedes Token einen Kopf und gib eine Relation ein."
   }
 }

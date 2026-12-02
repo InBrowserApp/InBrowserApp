@@ -26,6 +26,7 @@
     "head": "Choisissez une autre unité de la phrase comme gouverneur.",
     "root": "Choisissez une seule racine et attribuez la relation « root » à cette unité.",
     "cycle": "Une chaîne de gouverneurs revient à une unité déjà parcourue. Changez un gouverneur pour rompre le cycle.",
+    "relation": "Utilisez une étiquette de relation en minuscules, comme nsubj ou nsubj:pass.",
     "incomplete": "Choisissez un gouverneur et saisissez une relation pour chaque unité."
   }
 }

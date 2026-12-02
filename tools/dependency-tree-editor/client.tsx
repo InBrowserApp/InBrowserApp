@@ -18,6 +18,7 @@ import {
 } from "./core/conllu"
 import Diagram from "./diagram"
 
+import type { ImportError } from "./core/conllu"
 import type Messages from "./messages/en.json"
 
 const EXAMPLE_TOKENS = "She reads books ."
@@ -36,11 +37,6 @@ const COMMON_RELATIONS = [
   "punct",
   "root",
 ]
-type InputError = keyof Pick<
-  typeof Messages.errors,
-  "empty" | "badFormat" | "multiple"
->
-
 export default function DependencyTreeEditor({
   messages,
 }: Readonly<{ messages: typeof Messages }>) {
@@ -48,7 +44,7 @@ export default function DependencyTreeEditor({
   const [tokens, setTokens] = useState("")
   const [conllu, setConllu] = useState("")
   const [sentence, setSentence] = useState(example)
-  const [importError, setImportError] = useState<InputError | null>(null)
+  const [importError, setImportError] = useState<ImportError | null>(null)
   const words = useMemo(() => getWords(sentence), [sentence])
   const issue = useMemo(() => checkTree(words), [words])
 
@@ -181,7 +177,7 @@ export default function DependencyTreeEditor({
                   </th>
                   <th
                     scope="col"
-                    className="w-[34%] px-1 py-2 text-start font-medium"
+                    className="w-[38%] px-1 py-2 text-start font-medium sm:w-[34%]"
                   >
                     {messages.head}
                   </th>

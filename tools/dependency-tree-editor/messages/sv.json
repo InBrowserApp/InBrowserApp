@@ -26,6 +26,7 @@
     "head": "Välj ett annat befintligt token som huvud.",
     "root": "Välj en rot och ange relationen root för detta token.",
     "cycle": "Kedjan av huvuden leder tillbaka till ett tidigare token. Ändra ett huvud för att bryta cykeln.",
+    "relation": "Skriv relationsetiketten med små bokstäver, till exempel nsubj eller nsubj:pass.",
     "incomplete": "Välj huvud och ange en relation för varje token."
   }
 }

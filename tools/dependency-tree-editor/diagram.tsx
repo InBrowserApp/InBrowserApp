@@ -21,7 +21,7 @@ export default function Diagram({
   const id = useId()
   const svg = useRef<SVGSVGElement>(null)
   const [measure, setMeasure] = useState<(label: string) => number>()
-  const { width, baseline, nodes, arcs, laneSpacing } = useMemo(
+  const { minX, width, baseline, nodes, arcs, laneSpacing } = useMemo(
     () => layoutTree(words, measure),
     [words, measure]
   )
@@ -86,7 +86,7 @@ export default function Diagram({
           role="img"
           xmlns="http://www.w3.org/2000/svg"
           aria-labelledby={`${id}-title`}
-          viewBox={`0 0 ${width} ${height}`}
+          viewBox={`${minX} 0 ${width} ${height}`}
           width={width}
           height={height}
           color="#18181b"

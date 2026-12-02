@@ -10,17 +10,20 @@ export function layoutTree(
 ) {
   let width = padding
   const nodes = words.map((word) => {
+    const labelWidth = Math.max(
+      Array.from(word.relation).length * 9,
+      measure(word.relation) * 0.75
+    )
     const span =
       Math.max(
         44,
         Array.from(word.form).length * 11,
-        Array.from(word.relation).length * 9,
         measure(word.form),
-        measure(word.relation) * 0.75
+        labelWidth
       ) + 16
     const x = width + span / 2
     width += span
-    return { ...word, x }
+    return { ...word, x, labelWidth }
   })
   width += padding
 
@@ -29,14 +32,28 @@ export function layoutTree(
     .flatMap((node) => {
       const parent = byId.get(node.head ?? 0)
       if (!parent || parent.id === node.id) return []
-      return [{ from: parent.x, to: node.x, id: node.id, label: node.relation }]
+      return [
+        {
+          from: parent.x,
+          to: node.x,
+          id: node.id,
+          label: node.relation,
+          labelWidth: node.labelWidth,
+        },
+      ]
     })
     .sort((a, b) => Math.abs(a.from - a.to) - Math.abs(b.from - b.to))
 
   const occupied: { left: number; right: number }[][] = []
-  const arcs = links.map((link) => {
-    const left = Math.min(link.from, link.to)
-    const right = Math.max(link.from, link.to)
+  let minX = 0
+  const arcs = links.map(({ labelWidth, ...link }) => {
+    const center = (link.from + link.to) / 2
+    const labelLeft = center - labelWidth / 2
+    const labelRight = center + labelWidth / 2
+    const left = Math.min(link.from, link.to, labelLeft)
+    const right = Math.max(link.from, link.to, labelRight)
+    minX = Math.min(minX, labelLeft - padding)
+    width = Math.max(width, labelRight + padding)
     let lane = occupied.findIndex((segments) =>
       segments.every(
         (segment) => left >= segment.right || right <= segment.left
@@ -51,7 +68,8 @@ export function layoutTree(
   })
 
   return {
-    width,
+    minX,
+    width: width - minX,
     baseline: occupied.length * laneSpacing + 36,
     nodes,
     arcs,
