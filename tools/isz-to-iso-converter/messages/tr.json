@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Dosya seç",
+  "dropFiles": "Dosyaları buraya bırakın",
+  "replaceFiles": "Başka bir disk kalıbı aç",
+  "working": "Dosya okunuyor…",
+  "convert": "ISO'ya dönüştür",
+  "converting": "Dönüştürülüyor…",
+  "saveIso": "ISO'yu indir",
+  "unsupportedFile": "Listelenen biçimlerden birinde dosya seçin.",
+  "invalidImage": "Bu ISZ kalıbı okunamadı. Başka bir ISZ dosyası açmayı deneyin.",
+  "unsupportedIsz": "Tek dosyadan oluşan, parola korumasız bir ISZ kalıbı seçin.",
+  "operationFailed": "İşlem tamamlanamadı. Yeniden deneyin.",
+  "cancel": "İptal",
+  "written": "Dosya kaydedildi."
+}

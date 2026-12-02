@@ -1,0 +1,15 @@
+{
+  "chooseFile": "اختر ملفًا",
+  "dropFiles": "أسقط الملفات هنا",
+  "replaceFiles": "فتح صورة قرص أخرى",
+  "working": "جارٍ قراءة الملف…",
+  "convert": "تحويل إلى ISO",
+  "converting": "جارٍ التحويل…",
+  "saveIso": "تنزيل ISO",
+  "unsupportedFile": "اختر ملفًا بإحدى الصيغ المُدرجة.",
+  "invalidImage": "تعذّرت قراءة صورة ISZ هذه. جرّب فتح ملف ISZ آخر.",
+  "unsupportedIsz": "اختر صورة ISZ مكوّنة من ملف واحد وغير محمية بكلمة مرور.",
+  "operationFailed": "تعذّر إتمام العملية. أعد المحاولة.",
+  "cancel": "إلغاء",
+  "written": "تم حفظ الملف."
+}

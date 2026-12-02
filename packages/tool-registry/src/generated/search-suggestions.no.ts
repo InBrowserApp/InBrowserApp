@@ -1538,6 +1538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "developer",
+    name: "ISZ til ISO-konverterer",
+    slug: "isz-to-iso-converter",
+  },
+  {
     category: "json",
     name: "JMESPath-tester",
     slug: "jmespath-tester",

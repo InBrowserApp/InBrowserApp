@@ -314,6 +314,7 @@
     "@tool/isbn-validator": "workspace:*",
     "@tool/iso-viewer": "workspace:*",
     "@tool/iso-week-number-calculator": "workspace:*",
+    "@tool/isz-to-iso-converter": "workspace:*",
     "@tool/jmespath-tester": "workspace:*",
     "@tool/json-diff-path": "workspace:*",
     "@tool/json-formatter": "workspace:*",

@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Pilih berkas",
+  "dropFiles": "Letakkan berkas di sini",
+  "replaceFiles": "Buka citra lain",
+  "working": "Membaca berkas…",
+  "convert": "Konversi ke ISO",
+  "converting": "Mengonversi…",
+  "saveIso": "Unduh ISO",
+  "unsupportedFile": "Pilih berkas dalam salah satu format yang tercantum.",
+  "invalidImage": "Citra ISZ ini tidak dapat dibaca. Coba buka berkas ISZ lain.",
+  "unsupportedIsz": "Pilih ISZ satu berkas tanpa kata sandi.",
+  "operationFailed": "Proses gagal diselesaikan. Coba lagi.",
+  "cancel": "Batalkan",
+  "written": "File tersimpan."
+}

@@ -40055,7 +40055,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["optical-disc-images"],
-    relatedTools: ["archive-viewer", "file-checksum-verifier"],
+    relatedTools: [
+      "isz-to-iso-converter",
+      "archive-viewer",
+      "file-checksum-verifier",
+    ],
   },
   {
     slug: "iso-week-number-calculator",
@@ -40190,6 +40194,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "date-age-calculator",
       "business-days-calculator",
       "work-hours-calculator",
+    ],
+  },
+  {
+    slug: "isz-to-iso-converter",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: [
+      "isz",
+      "iso",
+      "ultraiso",
+      "compressed disc image",
+      "decompress",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل ISZ إلى ISO",
+        description:
+          "فكّ ضغط صورة قرص .isz من UltraISO لتحصل على ملف .iso عبر الإنترنت. حوّل صور ISZ المكوّنة من ملف واحد وغير المحمية بكلمة مرور على جهازك مباشرةً من المتصفح.",
+      },
+      de: {
+        name: "ISZ-zu-ISO-Konverter",
+        description:
+          "Entpacke ein .isz-Datenträgerabbild von UltraISO online als .iso-Datei. Konvertiere ISZ-Abbilder, die aus einer einzigen Datei ohne Passwortschutz bestehen, lokal im Browser.",
+      },
+      en: {
+        name: "ISZ to ISO Converter",
+        description:
+          "Decompress an UltraISO .isz disc image into an .iso file online. Convert a single-file ISZ image without a password, locally in your browser.",
+      },
+      es: {
+        name: "Conversor de ISZ a ISO",
+        description:
+          "Descomprime una imagen .isz de UltraISO y obtén un archivo .iso en línea. Convierte un ISZ de un solo archivo sin contraseña en tu propio navegador.",
+      },
+      fr: {
+        name: "Convertisseur ISZ en ISO",
+        description:
+          "Décompressez une image disque .isz d’UltraISO en fichier .iso en ligne. Convertissez une image ISZ en un seul fichier sans mot de passe, localement dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר ISZ ל־ISO",
+        description:
+          "חלצו דימוי דיסק ISZ של UltraISO לקובץ ISO באינטרנט. ההמרה מתבצעת בדפדפן עבור דימויי ISZ בקובץ יחיד וללא סיסמה.",
+      },
+      hi: {
+        name: "ISZ से ISO कन्वर्टर",
+        description:
+          "UltraISO की .isz डिस्क इमेज को डिकंप्रेस करके ऑनलाइन .iso फ़ाइल बनाएँ। बिना पासवर्ड वाली एकल ISZ फ़ाइल को सीधे अपने ब्राउज़र में कन्वर्ट करें।",
+      },
+      id: {
+        name: "Konverter ISZ ke ISO",
+        description:
+          "Dekompresi citra cakram .isz UltraISO menjadi berkas .iso secara online. Konversi ISZ satu berkas tanpa kata sandi langsung di browser.",
+      },
+      it: {
+        name: "Convertitore da ISZ a ISO",
+        description:
+          "Decomprimi online un’immagine disco .isz di UltraISO in un file .iso. Converti un’immagine ISZ in un singolo file senza password, in locale nel browser.",
+      },
+      ja: {
+        name: "ISZ→ISO変換ツール",
+        description:
+          "UltraISOの.iszディスクイメージをオンラインで展開して.isoファイルに変換します。パスワードのない単一ISZファイルをブラウザー内で処理できます。",
+      },
+      ko: {
+        name: "ISZ에서 ISO로 변환",
+        description:
+          "UltraISO .isz 디스크 이미지의 압축을 풀어 .iso 파일로 변환하세요. 비밀번호가 없고 분할되지 않은 ISZ 파일을 브라우저에서 처리할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar ISZ ke ISO",
+        description:
+          "Nyahmampat imej cakera .isz daripada UltraISO kepada fail .iso dalam talian. Tukar imej ISZ yang terdiri daripada satu fail tanpa kata laluan terus dalam penyemak imbas.",
+      },
+      nl: {
+        name: "ISZ-naar-ISO-converter",
+        description:
+          "Pak een .isz-schijfkopie van UltraISO online uit naar een .iso-bestand. Converteer een enkel ISZ-bestand zonder wachtwoord lokaal in je browser.",
+      },
+      no: {
+        name: "ISZ til ISO-konverterer",
+        description:
+          "Pakk ut en .isz-diskavbildning fra UltraISO til en .iso-fil på nett. Konverter en enkelt ISZ-fil uten passord direkte i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter ISZ na ISO",
+        description:
+          "Rozpakuj obraz płyty .isz z programu UltraISO do pliku .iso online. Konwertuj obrazy ISZ zapisane w jednym pliku i niezabezpieczone hasłem bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de ISZ para ISO",
+        description:
+          "Descompacte uma imagem de disco .isz do UltraISO para obter um arquivo .iso online. Converta uma imagem ISZ em um único arquivo sem senha, diretamente no navegador.",
+      },
+      ru: {
+        name: "Конвертер ISZ в ISO",
+        description:
+          "Распакуйте образ диска .isz из UltraISO в файл .iso онлайн. Конвертируйте однофайловый образ ISZ без пароля прямо в браузере.",
+      },
+      sv: {
+        name: "ISZ till ISO-konverterare",
+        description:
+          "Packa upp en .isz-skivavbild från UltraISO till en .iso-fil online. Konvertera en ISZ-avbild som består av en enda fil och saknar lösenord direkt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแปลง ISZ เป็น ISO",
+        description:
+          "คลายการบีบอัดอิมเมจดิสก์ .isz ของ UltraISO เป็นไฟล์ .iso ออนไลน์ แปลง ISZ แบบไฟล์เดียวที่ไม่มีรหัสผ่านได้จากเบราว์เซอร์",
+      },
+      tr: {
+        name: "ISZ'den ISO'ya Dönüştürücü",
+        description:
+          "UltraISO .isz disk kalıbının sıkıştırmasını çevrimiçi açıp bir .iso dosyası alın. Tek dosyadan oluşan, parola korumasız ISZ kalıplarını doğrudan tarayıcınızda dönüştürün.",
+      },
+      vi: {
+        name: "Trình chuyển ISZ sang ISO",
+        description:
+          "Giải nén ảnh đĩa .isz của UltraISO thành tệp .iso trực tuyến. Chuyển đổi ISZ không phân đoạn và không có mật khẩu ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "ISZ 转 ISO 转换器",
+        description:
+          "在线将 UltraISO .isz 光盘镜像解压为 .iso 文件。在浏览器本地转换无密码的单文件 ISZ 镜像。",
+      },
+      "zh-TW": {
+        name: "ISZ 轉 ISO 轉換器",
+        description:
+          "線上將 UltraISO .isz 光碟映像檔解壓縮為 .iso 檔案。在瀏覽器中於本機轉換未設密碼的單一 ISZ 檔案。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: [
+      "iso-viewer",
+      "mdf-to-iso-converter",
+      "bin-cue-to-iso-converter",
     ],
   },
   {
@@ -124982,7 +125122,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["optical-disc-images"],
-    relatedTools: ["archive-viewer", "file-checksum-verifier"],
+    relatedTools: [
+      "isz-to-iso-converter",
+      "archive-viewer",
+      "file-checksum-verifier",
+    ],
   },
   "iso-week-number-calculator": {
     slug: "iso-week-number-calculator",
@@ -125117,6 +125261,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "date-age-calculator",
       "business-days-calculator",
       "work-hours-calculator",
+    ],
+  },
+  "isz-to-iso-converter": {
+    slug: "isz-to-iso-converter",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: [
+      "isz",
+      "iso",
+      "ultraiso",
+      "compressed disc image",
+      "decompress",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل ISZ إلى ISO",
+        description:
+          "فكّ ضغط صورة قرص .isz من UltraISO لتحصل على ملف .iso عبر الإنترنت. حوّل صور ISZ المكوّنة من ملف واحد وغير المحمية بكلمة مرور على جهازك مباشرةً من المتصفح.",
+      },
+      de: {
+        name: "ISZ-zu-ISO-Konverter",
+        description:
+          "Entpacke ein .isz-Datenträgerabbild von UltraISO online als .iso-Datei. Konvertiere ISZ-Abbilder, die aus einer einzigen Datei ohne Passwortschutz bestehen, lokal im Browser.",
+      },
+      en: {
+        name: "ISZ to ISO Converter",
+        description:
+          "Decompress an UltraISO .isz disc image into an .iso file online. Convert a single-file ISZ image without a password, locally in your browser.",
+      },
+      es: {
+        name: "Conversor de ISZ a ISO",
+        description:
+          "Descomprime una imagen .isz de UltraISO y obtén un archivo .iso en línea. Convierte un ISZ de un solo archivo sin contraseña en tu propio navegador.",
+      },
+      fr: {
+        name: "Convertisseur ISZ en ISO",
+        description:
+          "Décompressez une image disque .isz d’UltraISO en fichier .iso en ligne. Convertissez une image ISZ en un seul fichier sans mot de passe, localement dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר ISZ ל־ISO",
+        description:
+          "חלצו דימוי דיסק ISZ של UltraISO לקובץ ISO באינטרנט. ההמרה מתבצעת בדפדפן עבור דימויי ISZ בקובץ יחיד וללא סיסמה.",
+      },
+      hi: {
+        name: "ISZ से ISO कन्वर्टर",
+        description:
+          "UltraISO की .isz डिस्क इमेज को डिकंप्रेस करके ऑनलाइन .iso फ़ाइल बनाएँ। बिना पासवर्ड वाली एकल ISZ फ़ाइल को सीधे अपने ब्राउज़र में कन्वर्ट करें।",
+      },
+      id: {
+        name: "Konverter ISZ ke ISO",
+        description:
+          "Dekompresi citra cakram .isz UltraISO menjadi berkas .iso secara online. Konversi ISZ satu berkas tanpa kata sandi langsung di browser.",
+      },
+      it: {
+        name: "Convertitore da ISZ a ISO",
+        description:
+          "Decomprimi online un’immagine disco .isz di UltraISO in un file .iso. Converti un’immagine ISZ in un singolo file senza password, in locale nel browser.",
+      },
+      ja: {
+        name: "ISZ→ISO変換ツール",
+        description:
+          "UltraISOの.iszディスクイメージをオンラインで展開して.isoファイルに変換します。パスワードのない単一ISZファイルをブラウザー内で処理できます。",
+      },
+      ko: {
+        name: "ISZ에서 ISO로 변환",
+        description:
+          "UltraISO .isz 디스크 이미지의 압축을 풀어 .iso 파일로 변환하세요. 비밀번호가 없고 분할되지 않은 ISZ 파일을 브라우저에서 처리할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar ISZ ke ISO",
+        description:
+          "Nyahmampat imej cakera .isz daripada UltraISO kepada fail .iso dalam talian. Tukar imej ISZ yang terdiri daripada satu fail tanpa kata laluan terus dalam penyemak imbas.",
+      },
+      nl: {
+        name: "ISZ-naar-ISO-converter",
+        description:
+          "Pak een .isz-schijfkopie van UltraISO online uit naar een .iso-bestand. Converteer een enkel ISZ-bestand zonder wachtwoord lokaal in je browser.",
+      },
+      no: {
+        name: "ISZ til ISO-konverterer",
+        description:
+          "Pakk ut en .isz-diskavbildning fra UltraISO til en .iso-fil på nett. Konverter en enkelt ISZ-fil uten passord direkte i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter ISZ na ISO",
+        description:
+          "Rozpakuj obraz płyty .isz z programu UltraISO do pliku .iso online. Konwertuj obrazy ISZ zapisane w jednym pliku i niezabezpieczone hasłem bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de ISZ para ISO",
+        description:
+          "Descompacte uma imagem de disco .isz do UltraISO para obter um arquivo .iso online. Converta uma imagem ISZ em um único arquivo sem senha, diretamente no navegador.",
+      },
+      ru: {
+        name: "Конвертер ISZ в ISO",
+        description:
+          "Распакуйте образ диска .isz из UltraISO в файл .iso онлайн. Конвертируйте однофайловый образ ISZ без пароля прямо в браузере.",
+      },
+      sv: {
+        name: "ISZ till ISO-konverterare",
+        description:
+          "Packa upp en .isz-skivavbild från UltraISO till en .iso-fil online. Konvertera en ISZ-avbild som består av en enda fil och saknar lösenord direkt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแปลง ISZ เป็น ISO",
+        description:
+          "คลายการบีบอัดอิมเมจดิสก์ .isz ของ UltraISO เป็นไฟล์ .iso ออนไลน์ แปลง ISZ แบบไฟล์เดียวที่ไม่มีรหัสผ่านได้จากเบราว์เซอร์",
+      },
+      tr: {
+        name: "ISZ'den ISO'ya Dönüştürücü",
+        description:
+          "UltraISO .isz disk kalıbının sıkıştırmasını çevrimiçi açıp bir .iso dosyası alın. Tek dosyadan oluşan, parola korumasız ISZ kalıplarını doğrudan tarayıcınızda dönüştürün.",
+      },
+      vi: {
+        name: "Trình chuyển ISZ sang ISO",
+        description:
+          "Giải nén ảnh đĩa .isz của UltraISO thành tệp .iso trực tuyến. Chuyển đổi ISZ không phân đoạn và không có mật khẩu ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "ISZ 转 ISO 转换器",
+        description:
+          "在线将 UltraISO .isz 光盘镜像解压为 .iso 文件。在浏览器本地转换无密码的单文件 ISZ 镜像。",
+      },
+      "zh-TW": {
+        name: "ISZ 轉 ISO 轉換器",
+        description:
+          "線上將 UltraISO .isz 光碟映像檔解壓縮為 .iso 檔案。在瀏覽器中於本機轉換未設密碼的單一 ISZ 檔案。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: [
+      "iso-viewer",
+      "mdf-to-iso-converter",
+      "bin-cue-to-iso-converter",
     ],
   },
   "jmespath-tester": {

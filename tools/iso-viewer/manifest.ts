@@ -13,5 +13,9 @@ export const tool = defineTool({
     "extract",
   ],
   relatedGroups: ["optical-disc-images"],
-  relatedTools: ["archive-viewer", "file-checksum-verifier"],
+  relatedTools: [
+    "isz-to-iso-converter",
+    "archive-viewer",
+    "file-checksum-verifier",
+  ],
 })

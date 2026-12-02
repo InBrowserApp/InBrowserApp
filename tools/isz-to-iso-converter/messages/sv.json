@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Välj fil",
+  "dropFiles": "Släpp filerna här",
+  "replaceFiles": "Öppna en annan avbild",
+  "working": "Läser filen…",
+  "convert": "Konvertera till ISO",
+  "converting": "Konverterar…",
+  "saveIso": "Ladda ner ISO",
+  "unsupportedFile": "Välj en fil i något av formaten som anges.",
+  "invalidImage": "Det gick inte att läsa den här ISZ-skivavbilden. Prova en annan ISZ-fil.",
+  "unsupportedIsz": "Välj en ISZ-avbild som består av en enda fil och saknar lösenord.",
+  "operationFailed": "Åtgärden kunde inte slutföras. Försök igen.",
+  "cancel": "Avbryt",
+  "written": "Filen har sparats."
+}

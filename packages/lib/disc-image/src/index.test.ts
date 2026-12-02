@@ -1,9 +1,9 @@
 import { readFile } from "node:fs/promises"
 import { join } from "node:path"
-import { gunzipSync } from "node:zlib"
-import { describe, expect, test } from "vitest"
+import { crc32, gunzipSync } from "node:zlib"
+import { describe, expect, test, vi } from "vitest"
 
-import { openDiscImage } from "./index"
+import { openDiscImage, prepareIszIso } from "./index"
 import { openIsz } from "./isz"
 import { blobSource } from "./source"
 
@@ -92,4 +92,111 @@ describe("optical disc images", () => {
       code: "unsupportedFilesystem",
     })
   })
+})
+
+test("streams all ISZ blocks into the original ISO with the correct filename", async () => {
+  const original = await fixture("joliet.iso")
+  const isz = new File([await fixture("joliet.isz")], "Archive.ISZ")
+  const output = await prepareIszIso(isz)
+  expect(output).toMatchObject({
+    name: "Archive.iso",
+    size: original.length,
+    hasOtherTracks: false,
+  })
+  expect(
+    new Uint8Array(await new Response(output.stream()).arrayBuffer())
+  ).toEqual(original)
+})
+
+function storedIszHeader(original: Uint8Array, length: 48 | 64) {
+  const header = new Uint8Array(length)
+  header.set(new Uint8Array([0x49, 0x73, 0x5a, 0x21, length, 1]))
+  const view = new DataView(header.buffer)
+  view.setUint16(10, 2048, true)
+  view.setUint32(12, original.length / 2048, true)
+  view.setUint32(25, 1, true)
+  view.setUint32(29, original.length, true)
+  view.setUint32(43, length, true)
+  if (length === 64) view.setUint32(48, ~crc32(original), true)
+  return header
+}
+
+test.each([48, 64] as const)(
+  "converts a stored ISZ with a %i-byte header",
+  async (length) => {
+    const original = await fixture("joliet.iso")
+    const header = storedIszHeader(original, length)
+    const output = await prepareIszIso(
+      new File([header, original], "Stored.isz")
+    )
+    expect(
+      new Uint8Array(await new Response(output.stream()).arrayBuffer())
+    ).toEqual(original)
+  }
+)
+
+test("rejects corruption before closing a checksummed ISO output", async () => {
+  const original = await fixture("joliet.iso")
+  const header = storedIszHeader(original, 64)
+  original[0] = 42
+  const output = await prepareIszIso(
+    new File([header, original], "Corrupt.isz")
+  )
+  const close = vi.fn()
+  await expect(
+    output.stream().pipeTo(new WritableStream({ close }))
+  ).rejects.toMatchObject({
+    code: "invalidImage",
+  })
+  expect(close).not.toHaveBeenCalled()
+})
+
+test("rejects unknown ISZ versions", async () => {
+  const original = await fixture("joliet.iso")
+  const header = storedIszHeader(original, 48)
+  header[5] = 2
+  await expect(
+    prepareIszIso(new File([header, original], "Unknown.isz"))
+  ).rejects.toMatchObject({
+    code: "invalidImage",
+  })
+})
+
+test("validates the segment table's start block and data offset", async () => {
+  const original = await fixture("joliet.iso")
+  const header = storedIszHeader(original, 48)
+  const dataStart = 48 + 24
+  const headerView = new DataView(header.buffer)
+  headerView.setUint32(39, 48, true)
+  headerView.setUint32(43, dataStart, true)
+  function segment(firstBlock: number, start: number) {
+    const bytes = new Uint8Array(24)
+    const view = new DataView(bytes.buffer)
+    view.setBigUint64(0, BigInt(original.length), true)
+    view.setUint32(8, 1, true)
+    view.setUint32(12, firstBlock, true)
+    view.setUint32(16, start, true)
+    const key = [0xb6, 0x8c, 0xa5, 0xde]
+    return bytes.map((byte, index) => byte ^ key[index % key.length]!)
+  }
+  const output = await prepareIszIso(
+    new File([header, segment(0, dataStart), original], "One.isz")
+  )
+  expect(
+    new Uint8Array(await new Response(output.stream()).arrayBuffer())
+  ).toEqual(original)
+  for (const invalid of [segment(1, dataStart), segment(0, 0)]) {
+    await expect(
+      prepareIszIso(new File([header, invalid, original], "Broken.isz"))
+    ).rejects.toMatchObject({ code: "invalidImage" })
+  }
+})
+
+test("recognizes implicit split declarations in ISZ headers", async () => {
+  const original = await fixture("joliet.iso")
+  const header = storedIszHeader(original, 48)
+  new DataView(header.buffer).setBigUint64(17, 4096n, true)
+  await expect(
+    prepareIszIso(new File([header, original], "Split.isz"))
+  ).rejects.toMatchObject({ code: "unsupportedIsz" })
 })

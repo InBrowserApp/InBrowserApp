@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Selecionar arquivo",
+  "dropFiles": "Solte os arquivos aqui",
+  "replaceFiles": "Abrir outra imagem",
+  "working": "Lendo o arquivo…",
+  "convert": "Converter para ISO",
+  "converting": "Convertendo…",
+  "saveIso": "Baixar ISO",
+  "unsupportedFile": "Selecione um arquivo em um dos formatos indicados.",
+  "invalidImage": "Não foi possível ler esta imagem ISZ. Tente abrir outro arquivo ISZ.",
+  "unsupportedIsz": "Selecione uma imagem ISZ em um único arquivo sem senha.",
+  "operationFailed": "Não foi possível concluir a operação. Tente novamente.",
+  "cancel": "Cancelar",
+  "written": "Arquivo salvo."
+}
