@@ -5,6 +5,7 @@ export const tool = defineTool({
   secondaryCategories: ["video"],
   relatedGroups: ["video-subtitles"],
   relatedTools: [
+    "subtitle-drift-fixer",
     "bilingual-subtitle-merger",
     "video-subtitle-generator",
     "text-encoding-converter",

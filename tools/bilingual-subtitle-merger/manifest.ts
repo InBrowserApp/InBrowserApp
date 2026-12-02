@@ -6,6 +6,7 @@ export const tool = defineTool({
   icon: "captions",
   relatedGroups: ["video-subtitles"],
   relatedTools: [
+    "subtitle-drift-fixer",
     "subtitle-converter",
     "mkv-track-extractor",
     "video-subtitle-generator",

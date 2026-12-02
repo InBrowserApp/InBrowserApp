@@ -3183,6 +3183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "video",
+    name: "Synkronisera undertexter",
+    slug: "subtitle-drift-fixer",
+  },
+  {
     category: "misc",
     name: "Kalkylator för stickprovsstorlek i enkäter",
     slug: "survey-sample-size-calculator",

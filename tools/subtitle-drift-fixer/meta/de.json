@@ -1,0 +1,4 @@
+{
+  "name": "Untertitel synchronisieren",
+  "description": "Korrigiere Untertitel, deren Zeitversatz sich im Lauf des Videos ändert. Ordne zwei Untertitelzeiten den passenden Videozeiten zu. Prüfe die Vorschau und lade die korrigierte SRT- oder WebVTT-Datei herunter."
+}

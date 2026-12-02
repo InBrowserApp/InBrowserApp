@@ -3183,6 +3183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "video",
+    name: "ปรับเวลาซับไตเติลให้ตรงกับวิดีโอ",
+    slug: "subtitle-drift-fixer",
+  },
+  {
     category: "misc",
     name: "เครื่องคำนวณขนาดตัวอย่างสำหรับการสำรวจ",
     slug: "survey-sample-size-calculator",

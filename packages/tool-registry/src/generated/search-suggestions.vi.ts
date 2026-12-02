@@ -3183,6 +3183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "video",
+    name: "Đồng bộ phụ đề",
+    slug: "subtitle-drift-fixer",
+  },
+  {
     category: "misc",
     name: "Máy tính cỡ mẫu khảo sát",
     slug: "survey-sample-size-calculator",

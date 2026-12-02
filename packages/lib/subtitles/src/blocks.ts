@@ -2,10 +2,17 @@ import { SubtitleError, type Cue } from "./model"
 import { assText, cleanMarkup, escapeXml, plainText } from "./text"
 import { parseTime } from "./time"
 
-export function parseBlocks(
+type SubtitleBlock = { lines: string[] } & (
+  | { cue?: undefined }
+  | { cue: Cue; timingLine: number; settings: string }
+)
+
+export const inlineVttTimestamp = /<(?:\d{2,}:)?\d{2}:\d{2}\.\d{3}>/g
+
+export function readBlocks(
   content: string,
   format: "srt" | "vtt" | "sbv" | "subviewer"
-): Cue[] {
+): SubtitleBlock[] {
   const text =
     format === "subviewer"
       ? content
@@ -15,19 +22,21 @@ export function parseBlocks(
           .trim()
       : content
   const blocks = text.split(/\n\s*\n/)
-  const cues: Cue[] = []
-  for (const [blockIndex, block] of blocks.entries()) {
+  return blocks.map((block, blockIndex) => {
     const lines = block.split("\n")
     if (format === "vtt") {
       const firstLine = lines[0]!
-      if (blockIndex === 0 && /^WEBVTT(?:[ \t]|$)/.test(firstLine)) continue
-      if (/^NOTE(?:[ \t]|$)/.test(firstLine)) continue
+      if (
+        (blockIndex === 0 && /^WEBVTT(?:[ \t]|$)/.test(firstLine)) ||
+        /^NOTE(?:[ \t]|$)/.test(firstLine)
+      )
+        return { lines }
       // STYLE and REGION can also be IDs on an ordinary timed cue.
       if (
         /^(?:STYLE|REGION)(?:[ \t]|$)/.test(firstLine) &&
         !lines[1]?.includes("-->")
       )
-        continue
+        return { lines }
     }
     const index = lines.findIndex((line) =>
       format === "srt" || format === "vtt"
@@ -40,25 +49,28 @@ export function parseBlocks(
     ).map((time) => time.trim())
     if (times.length !== 2 || index > 1) throw new SubtitleError("invalid")
     const start = parseTime(times[0]!)
-    const end = parseTime(times[1]!.trim().split(/\s+/)[0]!)
+    const endTime = times[1]!.split(/\s+/)[0]!
+    const end = parseTime(endTime)
+    const settings = times[1]!.slice(endTime.length)
     const body = lines.slice(index + 1).join("\n")
     const caption =
-      format === "vtt"
-        ? body.replace(/<(?:\d{2,}:)?\d{2}:\d{2}\.\d{3}>/g, "")
-        : body
-    cues.push({
-      start,
-      end,
-      text: cleanMarkup(
-        format === "subviewer"
-          ? escapeXml(caption.replace(/\[br\]/gi, "\n"))
-          : format === "sbv"
-            ? escapeXml(caption)
-            : caption
-      ),
-    })
-  }
-  return cues
+      format === "vtt" ? body.replace(inlineVttTimestamp, "") : body
+    const text = cleanMarkup(
+      format === "subviewer"
+        ? escapeXml(caption.replace(/\[br\]/gi, "\n"))
+        : format === "sbv"
+          ? escapeXml(caption)
+          : caption
+    )
+    return { lines, cue: { start, end, text }, timingLine: index, settings }
+  })
+}
+
+export function parseBlocks(
+  content: string,
+  format: Parameters<typeof readBlocks>[1]
+): Cue[] {
+  return readBlocks(content, format).flatMap(({ cue }) => (cue ? [cue] : []))
 }
 
 export function parseAss(content: string): Cue[] {
