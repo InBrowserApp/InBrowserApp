@@ -9,7 +9,7 @@ export const defaultTempo = 110
 export const minTempo = 30
 export const maxTempo = 240
 
-const midiNote: Record<Drum, number> = {
+export const midiNote: Record<Drum, number> = {
   kick: 36,
   snare: 38,
   clap: 39,

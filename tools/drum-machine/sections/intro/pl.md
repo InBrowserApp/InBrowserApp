@@ -9,3 +9,9 @@ Wybierz **Wyczyść rytm**, aby zacząć od pustej siatki. Dla prostego rytmu z 
 ## Wyeksportuj rytm perkusji jako MIDI
 
 Wybierz **Pobierz MIDI**, aby zapisać jeden takt w metrum 4/4 i wybranym tempie. Plik zapisuje uderzenia na kanale 10 w standardzie General MIDI. Otwórz go w odtwarzaczu MIDI lub przeciągnij do programu do produkcji muzyki. Jeśli program odtworzy plik instrumentem melodycznym, przypisz zestaw perkusyjny lub ścieżkę perkusji. MIDI przechowuje układ i czas uderzeń, a brzmienie zależy od wybranego instrumentu.
+
+## Odczytaj lub wydrukuj nuty perkusji
+
+Zapis nutowy aktualizuje się przy każdej zmianie w siatce. Hi-hat oznaczono krzyżykiem nad pięciolinią, a klaśnięcie trójkątem. Werbel znajduje się blisko środka pięciolinii, a stopa nisko. Nuty w tej samej kolumnie pokazują, które dźwięki zabrzmią jednocześnie.
+
+W menu **Pobierz nuty** wybierz PDF do druku, PNG, aby udostępnić zapis jako obraz, lub SVG do dalszej pracy nad układem. Zapis nutowy zawiera ten sam takt i tempo co rytm perkusji.

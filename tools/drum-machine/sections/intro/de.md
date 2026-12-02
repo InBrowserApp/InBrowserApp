@@ -9,3 +9,9 @@ Wähle **Muster leeren**, um von vorn zu beginnen. Für einen einfachen Backbeat
 ## Das Schlagzeugmuster als MIDI exportieren
 
 Wähle **MIDI herunterladen**, um einen 4/4-Takt im eingestellten Tempo zu speichern. Die Datei speichert die Schläge auf Kanal 10 von General MIDI. Öffne sie in einem MIDI-Player oder ziehe sie in dein Musikprogramm. Falls das Programm ein Instrument mit Tonhöhen abspielt, weise der Spur ein Drumkit oder ein Percussion-Instrument zu. MIDI enthält das Muster und die Zeitpunkte der Schläge. Welchen Klang du hörst, hängt vom gewählten Instrument ab.
+
+## Schlagzeugnoten lesen oder drucken
+
+Die Noten passen sich automatisch an, wenn du das Raster bearbeitest. Die Hi-Hat erscheint als X über den Notenlinien, der Clap als Dreieck. Die Snare steht etwa in der Mitte, die Kick weiter unten. Übereinanderstehende Noten werden gleichzeitig gespielt.
+
+Wähle **Noten herunterladen** und dann PDF zum Drucken, PNG zum Teilen als Bild oder SVG für die weitere Gestaltung. Das Notenblatt zeigt denselben Takt und dasselbe Tempo wie das Schlagzeugmuster.

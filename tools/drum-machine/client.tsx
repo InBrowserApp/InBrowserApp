@@ -22,6 +22,7 @@ import {
   type Drum,
 } from "./core/pattern"
 import { DrumGrid } from "./grid"
+import { DrumNotation } from "./notation"
 
 import type English from "./messages/en.json"
 
@@ -215,6 +216,13 @@ export default function DrumMachine({
             {m.clear}
           </Button>
         </div>
+        <DrumNotation
+          pattern={pattern}
+          tempo={tempo}
+          canDownload={hydrated && hasNotes}
+          language={language}
+          messages={m}
+        />
       </ToolPanelCardContent>
     </ToolPanelCard>
   )

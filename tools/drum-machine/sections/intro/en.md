@@ -9,3 +9,9 @@ Select **Clear pattern** to start from scratch. For a simple backbeat, put the k
 ## Export the drum pattern as MIDI
 
 Select **Download MIDI** to save one bar in 4/4 at the selected tempo. The file stores the drum hits on General MIDI channel 10. Open it in a MIDI player or drag it into your music production app. If your app opens it with a pitched instrument, assign a drum kit or percussion track. MIDI carries the pattern and timing, so the instrument you choose controls how the drums sound.
+
+## Read or print the drum score
+
+The drum notation updates as you edit the grid. The hi-hat uses an X above the staff, the clap uses a triangle, the snare sits near the middle, and the kick near the bottom. Notes stacked in the same column show sounds that play together.
+
+Select **Download sheet music** and choose PDF for printing, PNG for sharing as an image, or SVG for further layout work. The score contains the same bar and tempo as the drum pattern.

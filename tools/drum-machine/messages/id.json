@@ -11,5 +11,11 @@
   "example": "Muat contoh",
   "clear": "Kosongkan pola",
   "download": "Unduh MIDI",
-  "soundError": "Audio tidak dapat diputar. Coba putar pola lagi."
+  "soundError": "Audio tidak dapat diputar. Coba putar pola lagi.",
+  "notation": "Notasi drum",
+  "scoreLegend": "Dari atas ke bawah, kepala not mewakili hi-hat, tepuk tangan, snare, dan kick.",
+  "downloadScore": "Unduh partitur",
+  "downloadBusy": "Menyiapkan partitur…",
+  "downloadError": "Partitur tidak dapat diunduh. Coba lagi.",
+  "notationError": "Partitur tidak dapat ditampilkan. Grid drum masih bisa digunakan."
 }

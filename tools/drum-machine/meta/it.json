@@ -1,4 +1,4 @@
 {
   "name": "Drum machine online",
-  "description": "Crea un ritmo con cassa, rullante, clap e hi-hat su una griglia a 16 passi. Imposta il tempo, ascolta il ritmo in loop e scaricalo come file MIDI."
+  "description": "Crea un ritmo su una griglia a 16 passi, ascoltalo in loop e leggi lo spartito per batteria mentre si aggiorna. Scarica lo spartito o il file MIDI della batteria."
 }

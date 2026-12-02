@@ -11,5 +11,11 @@
   "example": "예제 불러오기",
   "clear": "패턴 지우기",
   "download": "MIDI 다운로드",
-  "soundError": "소리를 재생할 수 없습니다. 반복 재생을 다시 시도하세요."
+  "soundError": "소리를 재생할 수 없습니다. 반복 재생을 다시 시도하세요.",
+  "notation": "드럼 악보",
+  "scoreLegend": "음표 머리는 위에서부터 하이햇, 클랩, 스네어, 킥을 나타냅니다.",
+  "downloadScore": "악보 다운로드",
+  "downloadBusy": "악보를 준비하는 중…",
+  "downloadError": "악보를 다운로드하지 못했습니다. 다시 시도하세요.",
+  "notationError": "악보를 표시하지 못했습니다. 드럼 격자는 계속 사용할 수 있습니다."
 }

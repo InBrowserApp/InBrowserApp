@@ -1,4 +1,4 @@
 {
   "name": "Caja de ritmos en línea",
-  "description": "Crea un ritmo con bombo, caja, palmas y hi-hat en una cuadrícula de 16 pasos. Ajusta el tempo, reproduce el ritmo en bucle y descárgalo como MIDI."
+  "description": "Crea un ritmo de batería en una cuadrícula de 16 pasos, reprodúcelo en bucle y consulta la partitura que se actualiza al editar. Descarga la partitura o un archivo MIDI de batería."
 }

@@ -11,5 +11,11 @@
   "example": "Carica esempio",
   "clear": "Svuota pattern",
   "download": "Scarica MIDI",
-  "soundError": "Impossibile avviare l’audio. Prova a riprodurre di nuovo il loop."
+  "soundError": "Impossibile avviare l’audio. Prova a riprodurre di nuovo il loop.",
+  "notation": "Spartito per batteria",
+  "scoreLegend": "Dall’alto verso il basso, le teste delle note rappresentano hi-hat, clap, rullante e cassa.",
+  "downloadScore": "Scarica spartito",
+  "downloadBusy": "Preparazione dello spartito…",
+  "downloadError": "Impossibile scaricare lo spartito. Riprova.",
+  "notationError": "Impossibile visualizzare lo spartito. La griglia della batteria è ancora disponibile."
 }
