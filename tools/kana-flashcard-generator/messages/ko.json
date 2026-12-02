@@ -1,0 +1,20 @@
+{
+  "script": "가나 종류",
+  "hiragana": "히라가나",
+  "katakana": "가타카나",
+  "include": "포함할 가나",
+  "basic": "기본 가나",
+  "voiced": "탁음과 반탁음",
+  "combined": "자주 쓰는 요음",
+  "all": "포함할 가나 전체",
+  "basicRows": "기본 행 개별 선택",
+  "showRomaji": "로마자 표시",
+  "paper": "용지 크기",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "카드 시트 미리보기",
+  "sheetPage": "{total}페이지 중 {page}페이지",
+  "previous": "이전 페이지",
+  "next": "다음 페이지",
+  "print": "인쇄 또는 PDF로 저장"
+}

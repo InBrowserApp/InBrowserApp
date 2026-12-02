@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Flashcards voor hiragana en katakana",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "Kana en romaji omzetten",
     slug: "kana-romaji-converter",
   },

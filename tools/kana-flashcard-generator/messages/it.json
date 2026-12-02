@@ -1,0 +1,20 @@
+{
+  "script": "Sillabario",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Kana da includere",
+  "basic": "Kana di base",
+  "voiced": "Kana con dakuten o handakuten",
+  "combined": "Combinazioni comuni",
+  "all": "Tutti i kana disponibili",
+  "basicRows": "Righe dei kana di base",
+  "showRomaji": "Mostra il romaji",
+  "paper": "Formato della carta",
+  "a4": "A4",
+  "letter": "Lettera USA",
+  "preview": "Anteprima delle flashcard",
+  "sheetPage": "Pagina {page} di {total}",
+  "previous": "Pagina precedente",
+  "next": "Pagina successiva",
+  "print": "Stampa o salva come PDF"
+}

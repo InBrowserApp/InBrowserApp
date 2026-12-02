@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Cartões de hiragana e katakana para imprimir",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "Conversor de kana e romaji",
     slug: "kana-romaji-converter",
   },

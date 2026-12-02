@@ -365,6 +365,7 @@
     "@tool/jwk-pem-converter": "workspace:*",
     "@tool/jwt-decoder-verifier": "workspace:*",
     "@tool/jwt-signer": "workspace:*",
+    "@tool/kana-flashcard-generator": "workspace:*",
     "@tool/kana-romaji-converter": "workspace:*",
     "@tool/karnaugh-map-solver": "workspace:*",
     "@tool/keccak-hash-text-or-file": "workspace:*",

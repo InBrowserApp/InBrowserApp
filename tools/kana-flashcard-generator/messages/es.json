@@ -1,0 +1,20 @@
+{
+  "script": "Silabario",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Kana que quieres incluir",
+  "basic": "Kana básicos",
+  "voiced": "Kana sonoros y semisonoros",
+  "combined": "Combinaciones habituales",
+  "all": "Todos los kana disponibles",
+  "basicRows": "Filas de kana básicos",
+  "showRomaji": "Mostrar romaji",
+  "paper": "Tamaño del papel",
+  "a4": "A4",
+  "letter": "Carta (EE. UU.)",
+  "preview": "Vista previa de las tarjetas",
+  "sheetPage": "Hoja {page} de {total}",
+  "previous": "Hoja anterior",
+  "next": "Hoja siguiente",
+  "print": "Imprimir o guardar como PDF"
+}

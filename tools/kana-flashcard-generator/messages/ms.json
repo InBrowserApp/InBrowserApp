@@ -1,0 +1,20 @@
+{
+  "script": "Tulisan kana",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Kana dalam set kad",
+  "basic": "Kana asas",
+  "voiced": "Dakuon dan handakuon",
+  "combined": "Gabungan yōon yang lazim",
+  "all": "Set lengkap",
+  "basicRows": "Pilihan baris kana asas",
+  "showRomaji": "Papar romaji",
+  "paper": "Saiz kertas",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "Pratonton lembaran kad",
+  "sheetPage": "Lembaran {page} daripada {total}",
+  "previous": "Lembaran sebelumnya",
+  "next": "Lembaran seterusnya",
+  "print": "Cetak atau simpan sebagai PDF"
+}

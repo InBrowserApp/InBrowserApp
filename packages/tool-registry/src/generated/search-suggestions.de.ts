@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Lernkarten für Hiragana und Katakana",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "Kana-Romaji-Konverter",
     slug: "kana-romaji-converter",
   },

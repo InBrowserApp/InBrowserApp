@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Kana Öğrenme Kartı Oluşturucu",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "Kana ve Romaji Dönüştürücüsü",
     slug: "kana-romaji-converter",
   },

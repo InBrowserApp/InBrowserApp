@@ -1,0 +1,20 @@
+{
+  "script": "Kanaschrift",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Kana op de kaarten",
+  "basic": "Basiskana",
+  "voiced": "Stemhebbende en halfstemhebbende kana",
+  "combined": "Veelvoorkomende combinaties",
+  "all": "Alle beschikbare kana",
+  "basicRows": "Afzonderlijke basisrijen",
+  "showRomaji": "Romaji tonen",
+  "paper": "Papierformaat",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "Voorbeeld van het kaartblad",
+  "sheetPage": "Blad {page} van {total}",
+  "previous": "Vorig blad",
+  "next": "Volgend blad",
+  "print": "Afdrukken of opslaan als PDF"
+}

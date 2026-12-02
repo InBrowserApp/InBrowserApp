@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Penjana Kad Imbas Kana",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "Penukar Kana dan Romaji",
     slug: "kana-romaji-converter",
   },

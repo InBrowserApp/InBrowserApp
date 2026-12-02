@@ -1,0 +1,20 @@
+{
+  "script": "Jenis tulisan kana",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Kana dalam set kartu",
+  "basic": "Kana dasar",
+  "voiced": "Dakuon dan handakuon",
+  "combined": "Gabungan yōon yang umum",
+  "all": "Set lengkap",
+  "basicRows": "Pilihan deret kana dasar",
+  "showRomaji": "Tampilkan romaji",
+  "paper": "Ukuran kertas",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "Pratinjau lembar kartu",
+  "sheetPage": "Lembar {page} dari {total}",
+  "previous": "Lembar sebelumnya",
+  "next": "Lembar berikutnya",
+  "print": "Cetak atau simpan sebagai PDF"
+}

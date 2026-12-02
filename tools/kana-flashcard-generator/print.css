@@ -1,0 +1,97 @@
+.kana-sheet {
+  aspect-ratio: 210 / 297;
+  background: #fff;
+  color: #161616;
+  container-type: inline-size;
+  overflow: hidden;
+  width: 100%;
+}
+
+.kana-sheet[data-paper="letter"] {
+  aspect-ratio: 215.9 / 279.4;
+}
+
+.kana-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 7cqw 6cqw;
+}
+
+.kana-card {
+  align-items: center;
+  block-size: 28cqw;
+  border-block-end: 1px dashed #777;
+  border-inline-end: 1px dashed #777;
+  display: flex;
+  flex-direction: column;
+  gap: 2.2cqw;
+  justify-content: center;
+}
+
+.kana-card:nth-child(-n + 3) {
+  border-block-start: 1px dashed #777;
+}
+
+.kana-card:nth-child(3n + 1) {
+  border-inline-start: 1px dashed #777;
+}
+
+.kana-card-character {
+  font-family:
+    "Hiragino Sans", "Yu Gothic", Meiryo, "Noto Sans CJK JP", sans-serif;
+  font-size: 12cqw;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.kana-card-romaji {
+  color: #444;
+  font-size: 3.4cqw;
+  line-height: 1.12;
+}
+
+@media screen {
+  .kana-print {
+    display: none;
+  }
+}
+
+@media print {
+  @page kana-a4 {
+    size: A4;
+    margin: 0;
+  }
+
+  @page kana-letter {
+    size: letter;
+    margin: 0;
+  }
+
+  body:has(> .kana-print) {
+    background: white !important;
+    display: block !important;
+    margin: 0 !important;
+  }
+
+  body:has(> .kana-print) > :not(.kana-print) {
+    display: none !important;
+  }
+
+  .kana-print .kana-sheet {
+    break-after: page;
+    break-inside: avoid;
+    page: kana-a4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    width: 210mm;
+  }
+
+  .kana-print .kana-sheet[data-paper="letter"] {
+    page: kana-letter;
+    width: 215.9mm;
+  }
+
+  .kana-print .kana-sheet:last-child {
+    break-after: auto;
+  }
+}

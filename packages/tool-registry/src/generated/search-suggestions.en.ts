@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Kana Flashcard Generator",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "Kana and Romaji Converter",
     slug: "kana-romaji-converter",
   },

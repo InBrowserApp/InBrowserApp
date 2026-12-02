@@ -1,0 +1,20 @@
+{
+  "script": "Syllabaire",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Kana à inclure",
+  "basic": "Kana de base",
+  "voiced": "Kana avec dakuten ou handakuten",
+  "combined": "Combinaisons courantes",
+  "all": "Tous les kana proposés",
+  "basicRows": "Rangées de kana de base",
+  "showRomaji": "Afficher le romaji",
+  "paper": "Format du papier",
+  "a4": "A4",
+  "letter": "Lettre US",
+  "preview": "Aperçu des cartes",
+  "sheetPage": "Page {page} sur {total}",
+  "previous": "Page précédente",
+  "next": "Page suivante",
+  "print": "Imprimer ou enregistrer en PDF"
+}

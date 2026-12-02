@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Generator fiszek z hiraganą i katakaną",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "Konwerter kany i romaji",
     slug: "kana-romaji-converter",
   },

@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "काना फ़्लैशकार्ड जनरेटर",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "काना और रोमाजी कनवर्टर",
     slug: "kana-romaji-converter",
   },

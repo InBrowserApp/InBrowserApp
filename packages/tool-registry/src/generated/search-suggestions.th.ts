@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "เครื่องมือสร้างบัตรคำคานะ",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "เครื่องมือแปลงคานะและโรมาจิ",
     slug: "kana-romaji-converter",
   },

@@ -1,0 +1,20 @@
+{
+  "script": "Sylabariusz",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Znaki na fiszkach",
+  "basic": "Znaki podstawowe",
+  "voiced": "Znaki dźwięczne i półdźwięczne",
+  "combined": "Popularne połączenia",
+  "all": "Pełny zestaw znaków",
+  "basicRows": "Poszczególne rzędy znaków podstawowych",
+  "showRomaji": "Pokaż romaji",
+  "paper": "Format papieru",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "Podgląd arkusza z fiszkami",
+  "sheetPage": "Arkusz {page} z {total}",
+  "previous": "Poprzedni arkusz",
+  "next": "Następny arkusz",
+  "print": "Drukuj lub zapisz w PDF"
+}

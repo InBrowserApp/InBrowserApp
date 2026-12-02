@@ -1,0 +1,20 @@
+{
+  "script": "Kanaskrift",
+  "hiragana": "Hiragana",
+  "katakana": "Katakana",
+  "include": "Tecken att ta med",
+  "basic": "Grundtecken",
+  "voiced": "Tonande och halvtonande kana",
+  "combined": "Vanliga kombinationer",
+  "all": "Hela uppsättningen",
+  "basicRows": "Enskilda rader med grundtecken",
+  "showRomaji": "Visa romaji",
+  "paper": "Pappersformat",
+  "a4": "A4",
+  "letter": "US Letter",
+  "preview": "Förhandsvisning av kortbladet",
+  "sheetPage": "Blad {page} av {total}",
+  "previous": "Föregående blad",
+  "next": "Nästa blad",
+  "print": "Skriv ut eller spara som PDF"
+}

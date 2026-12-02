@@ -32938,6 +32938,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "kana-flashcard-generator",
+    language: "ar",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "de",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "en",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "es",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "fr",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "he",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "hi",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "id",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "it",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "ja",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "ko",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "ms",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "nl",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "no",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "pl",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "pt",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "ru",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "sv",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "th",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "tr",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "vi",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "kana-flashcard-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "kana-romaji-converter",
     language: "ar",
   },

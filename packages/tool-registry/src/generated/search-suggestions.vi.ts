@@ -1794,6 +1794,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Công cụ tạo thẻ học kana",
+    slug: "kana-flashcard-generator",
+  },
+  {
+    category: "text",
     name: "Công cụ chuyển đổi kana và romaji tiếng Nhật",
     slug: "kana-romaji-converter",
   },
