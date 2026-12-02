@@ -10,8 +10,7 @@
   "dependencies": {
     "@workspace/local-media": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*",
-    "mediabunny": "catalog:"
+    "@workspace/ui": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",

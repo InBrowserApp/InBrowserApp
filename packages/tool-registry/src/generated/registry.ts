@@ -90141,6 +90141,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["video-trimmer", "video-compressor", "mov-to-mp4-converter"],
   },
   {
+    slug: "video-speed-changer",
+    category: "video",
+    icon: "gauge",
+    tags: [
+      "video",
+      "speed",
+      "slow",
+      "fast",
+      "playback",
+      "tempo",
+      "pitch",
+      "mp4",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير سرعة الفيديو",
+        description:
+          "أبطئ فيديوهات MP4 وMOV وWebM وMKV أو سرّعها من 0.25× إلى 4× مع الحفاظ على طبقة الصوت. عاين السرعة وصدّر ملف MP4 جديدًا في متصفحك.",
+      },
+      de: {
+        name: "Videogeschwindigkeit ändern",
+        description:
+          "Spiele MP4-, MOV-, WebM- und MKV-Videos mit 0,25× bis 4× Tempo ab und behalte die Tonhöhe bei. Prüfe die Geschwindigkeit und exportiere eine neue MP4 im Browser.",
+      },
+      en: {
+        name: "Change Video Speed",
+        description:
+          "Slow down or speed up MP4, MOV, WebM, and MKV videos from 0.25× to 4× while keeping audio pitch. Preview the speed and export a new MP4 in your browser.",
+      },
+      es: {
+        name: "Cambiar la velocidad del video",
+        description:
+          "Acelera o ralentiza videos MP4, MOV, WebM y MKV de 0,25× a 4× manteniendo el tono del audio. Previsualiza la velocidad y exporta un nuevo MP4 en tu navegador.",
+      },
+      fr: {
+        name: "Modifier la vitesse d’une vidéo",
+        description:
+          "Ralentissez ou accélérez une vidéo MP4, MOV, WebM ou MKV de 0,25× à 4× en conservant la hauteur du son. Vérifiez la vitesse dans l’aperçu et exportez un nouveau MP4 dans votre navigateur.",
+      },
+      he: {
+        name: "שינוי מהירות וידאו",
+        description:
+          "האטו או האיצו סרטוני MP4, MOV, WebM ו-MKV בין 0.25× ל-4× תוך שמירה על גובה הצליל. בדקו את המהירות בתצוגה המקדימה וייצאו MP4 חדש בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो की स्पीड बदलें",
+        description:
+          "ऑडियो की पिच बरकरार रखते हुए MP4, MOV, WebM और MKV वीडियो की स्पीड 0.25× से 4× तक बदलें। ब्राउज़र में स्पीड का पूर्वावलोकन करें और नया MP4 एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Ubah Kecepatan Video",
+        description:
+          "Perlambat atau percepat video MP4, MOV, WebM, dan MKV dari 0,25× hingga 4× sambil mempertahankan tinggi nada audio. Lihat pratinjau dan ekspor MP4 baru di browser.",
+      },
+      it: {
+        name: "Modifica la velocità di un video",
+        description:
+          "Rallenta o velocizza i video MP4, MOV, WebM e MKV da 0,25× a 4× mantenendo l’altezza del suono. Guarda l’anteprima ed esporta un nuovo MP4 nel browser.",
+      },
+      ja: {
+        name: "動画の速度変更",
+        description:
+          "MP4、MOV、WebM、MKVの動画を、音程を保ったまま0.25×から4×までの速度に変更できます。ブラウザーで再生速度を確認し、新しいMP4を書き出せます。",
+      },
+      ko: {
+        name: "동영상 속도 조절",
+        description:
+          "음높이를 유지하면서 MP4, MOV, WebM, MKV 동영상을 0.25×에서 4×까지 느리게 또는 빠르게 재생하도록 바꾸세요. 브라우저에서 속도를 미리 보고 새 MP4로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Ubah Kelajuan Video",
+        description:
+          "Perlahankan atau percepatkan video MP4, MOV, WebM dan MKV daripada 0.25× hingga 4× sambil mengekalkan pic audio. Pratonton kelajuan dan eksport MP4 baharu dalam pelayar.",
+      },
+      nl: {
+        name: "Videosnelheid aanpassen",
+        description:
+          "Vertraag of versnel MP4-, MOV-, WebM- en MKV-video’s van 0,25× tot 4× met behoud van de toonhoogte. Test de snelheid en exporteer een nieuwe MP4 in je browser.",
+      },
+      no: {
+        name: "Endre videohastighet",
+        description:
+          "Spill av MP4-, MOV-, WebM- og MKV-videoer med 0,25× til 4× hastighet og behold tonehøyden. Prøv hastigheten og eksporter en ny MP4-fil i nettleseren.",
+      },
+      pl: {
+        name: "Zmiana prędkości wideo",
+        description:
+          "Spowolnij lub przyspiesz film MP4, MOV, WebM albo MKV w zakresie od 0,25× do 4× z zachowaniem wysokości dźwięku. Odtwórz podgląd i wyeksportuj MP4 w przeglądarce.",
+      },
+      pt: {
+        name: "Alterar a velocidade de um vídeo",
+        description:
+          "Acelere ou desacelere vídeos MP4, MOV, WebM e MKV de 0,25× a 4× mantendo o tom do áudio. Confira a velocidade na prévia e exporte um novo MP4 no navegador.",
+      },
+      ru: {
+        name: "Изменение скорости видео",
+        description:
+          "Замедлите или ускорьте видео MP4, MOV, WebM и MKV от 0,25× до 4× с сохранением высоты звука. Проверьте скорость и сохраните новый MP4 в браузере.",
+      },
+      sv: {
+        name: "Ändra videohastighet",
+        description:
+          "Spela upp MP4-, MOV-, WebM- och MKV-videor i 0,25× till 4× hastighet med bibehållen tonhöjd. Prova hastigheten och exportera en ny MP4-fil i webbläsaren.",
+      },
+      th: {
+        name: "ปรับความเร็ววิดีโอ",
+        description:
+          "ปรับวิดีโอ MP4, MOV, WebM และ MKV ให้เล่นช้าลงหรือเร็วขึ้นได้ตั้งแต่ 0.25× ถึง 4× โดยคงความสูงต่ำของเสียงเดิมไว้ ดูตัวอย่างแล้วส่งออก MP4 ไฟล์ใหม่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Video Hızını Değiştirme",
+        description:
+          "MP4, MOV, WebM ve MKV videolarını ses perdesini koruyarak 0,25× ile 4× arasında yavaşlatın veya hızlandırın. Hızı tarayıcınızda önizleyin ve yeni bir MP4 olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Thay đổi tốc độ video",
+        description:
+          "Làm chậm hoặc tăng tốc video MP4, MOV, WebM và MKV từ 0,25× đến 4× mà vẫn giữ cao độ âm thanh. Xem trước tốc độ và xuất tệp MP4 mới ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "调整视频速度",
+        description:
+          "在 0.25× 到 4× 的范围内加速或减速 MP4、MOV、WebM 或 MKV 视频，同时保留音调。在浏览器中预览播放速度并导出新的 MP4。",
+      },
+      "zh-TW": {
+        name: "調整影片速度",
+        description:
+          "將 MP4、MOV、WebM 或 MKV 影片的播放速度調整為 0.25× 至 4×，同時保留原本的音高。可在瀏覽器中預覽播放速度並匯出新的 MP4。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["video-trimmer", "video-audio-editor", "video-merger"],
+  },
+  {
     slug: "video-subtitle-generator",
     category: "video",
     secondaryCategories: ["text"],
@@ -184087,6 +184221,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["video-editing"],
     relatedTools: ["video-trimmer", "video-compressor", "mov-to-mp4-converter"],
+  },
+  "video-speed-changer": {
+    slug: "video-speed-changer",
+    category: "video",
+    icon: "gauge",
+    tags: [
+      "video",
+      "speed",
+      "slow",
+      "fast",
+      "playback",
+      "tempo",
+      "pitch",
+      "mp4",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير سرعة الفيديو",
+        description:
+          "أبطئ فيديوهات MP4 وMOV وWebM وMKV أو سرّعها من 0.25× إلى 4× مع الحفاظ على طبقة الصوت. عاين السرعة وصدّر ملف MP4 جديدًا في متصفحك.",
+      },
+      de: {
+        name: "Videogeschwindigkeit ändern",
+        description:
+          "Spiele MP4-, MOV-, WebM- und MKV-Videos mit 0,25× bis 4× Tempo ab und behalte die Tonhöhe bei. Prüfe die Geschwindigkeit und exportiere eine neue MP4 im Browser.",
+      },
+      en: {
+        name: "Change Video Speed",
+        description:
+          "Slow down or speed up MP4, MOV, WebM, and MKV videos from 0.25× to 4× while keeping audio pitch. Preview the speed and export a new MP4 in your browser.",
+      },
+      es: {
+        name: "Cambiar la velocidad del video",
+        description:
+          "Acelera o ralentiza videos MP4, MOV, WebM y MKV de 0,25× a 4× manteniendo el tono del audio. Previsualiza la velocidad y exporta un nuevo MP4 en tu navegador.",
+      },
+      fr: {
+        name: "Modifier la vitesse d’une vidéo",
+        description:
+          "Ralentissez ou accélérez une vidéo MP4, MOV, WebM ou MKV de 0,25× à 4× en conservant la hauteur du son. Vérifiez la vitesse dans l’aperçu et exportez un nouveau MP4 dans votre navigateur.",
+      },
+      he: {
+        name: "שינוי מהירות וידאו",
+        description:
+          "האטו או האיצו סרטוני MP4, MOV, WebM ו-MKV בין 0.25× ל-4× תוך שמירה על גובה הצליל. בדקו את המהירות בתצוגה המקדימה וייצאו MP4 חדש בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो की स्पीड बदलें",
+        description:
+          "ऑडियो की पिच बरकरार रखते हुए MP4, MOV, WebM और MKV वीडियो की स्पीड 0.25× से 4× तक बदलें। ब्राउज़र में स्पीड का पूर्वावलोकन करें और नया MP4 एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Ubah Kecepatan Video",
+        description:
+          "Perlambat atau percepat video MP4, MOV, WebM, dan MKV dari 0,25× hingga 4× sambil mempertahankan tinggi nada audio. Lihat pratinjau dan ekspor MP4 baru di browser.",
+      },
+      it: {
+        name: "Modifica la velocità di un video",
+        description:
+          "Rallenta o velocizza i video MP4, MOV, WebM e MKV da 0,25× a 4× mantenendo l’altezza del suono. Guarda l’anteprima ed esporta un nuovo MP4 nel browser.",
+      },
+      ja: {
+        name: "動画の速度変更",
+        description:
+          "MP4、MOV、WebM、MKVの動画を、音程を保ったまま0.25×から4×までの速度に変更できます。ブラウザーで再生速度を確認し、新しいMP4を書き出せます。",
+      },
+      ko: {
+        name: "동영상 속도 조절",
+        description:
+          "음높이를 유지하면서 MP4, MOV, WebM, MKV 동영상을 0.25×에서 4×까지 느리게 또는 빠르게 재생하도록 바꾸세요. 브라우저에서 속도를 미리 보고 새 MP4로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Ubah Kelajuan Video",
+        description:
+          "Perlahankan atau percepatkan video MP4, MOV, WebM dan MKV daripada 0.25× hingga 4× sambil mengekalkan pic audio. Pratonton kelajuan dan eksport MP4 baharu dalam pelayar.",
+      },
+      nl: {
+        name: "Videosnelheid aanpassen",
+        description:
+          "Vertraag of versnel MP4-, MOV-, WebM- en MKV-video’s van 0,25× tot 4× met behoud van de toonhoogte. Test de snelheid en exporteer een nieuwe MP4 in je browser.",
+      },
+      no: {
+        name: "Endre videohastighet",
+        description:
+          "Spill av MP4-, MOV-, WebM- og MKV-videoer med 0,25× til 4× hastighet og behold tonehøyden. Prøv hastigheten og eksporter en ny MP4-fil i nettleseren.",
+      },
+      pl: {
+        name: "Zmiana prędkości wideo",
+        description:
+          "Spowolnij lub przyspiesz film MP4, MOV, WebM albo MKV w zakresie od 0,25× do 4× z zachowaniem wysokości dźwięku. Odtwórz podgląd i wyeksportuj MP4 w przeglądarce.",
+      },
+      pt: {
+        name: "Alterar a velocidade de um vídeo",
+        description:
+          "Acelere ou desacelere vídeos MP4, MOV, WebM e MKV de 0,25× a 4× mantendo o tom do áudio. Confira a velocidade na prévia e exporte um novo MP4 no navegador.",
+      },
+      ru: {
+        name: "Изменение скорости видео",
+        description:
+          "Замедлите или ускорьте видео MP4, MOV, WebM и MKV от 0,25× до 4× с сохранением высоты звука. Проверьте скорость и сохраните новый MP4 в браузере.",
+      },
+      sv: {
+        name: "Ändra videohastighet",
+        description:
+          "Spela upp MP4-, MOV-, WebM- och MKV-videor i 0,25× till 4× hastighet med bibehållen tonhöjd. Prova hastigheten och exportera en ny MP4-fil i webbläsaren.",
+      },
+      th: {
+        name: "ปรับความเร็ววิดีโอ",
+        description:
+          "ปรับวิดีโอ MP4, MOV, WebM และ MKV ให้เล่นช้าลงหรือเร็วขึ้นได้ตั้งแต่ 0.25× ถึง 4× โดยคงความสูงต่ำของเสียงเดิมไว้ ดูตัวอย่างแล้วส่งออก MP4 ไฟล์ใหม่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Video Hızını Değiştirme",
+        description:
+          "MP4, MOV, WebM ve MKV videolarını ses perdesini koruyarak 0,25× ile 4× arasında yavaşlatın veya hızlandırın. Hızı tarayıcınızda önizleyin ve yeni bir MP4 olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Thay đổi tốc độ video",
+        description:
+          "Làm chậm hoặc tăng tốc video MP4, MOV, WebM và MKV từ 0,25× đến 4× mà vẫn giữ cao độ âm thanh. Xem trước tốc độ và xuất tệp MP4 mới ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "调整视频速度",
+        description:
+          "在 0.25× 到 4× 的范围内加速或减速 MP4、MOV、WebM 或 MKV 视频，同时保留音调。在浏览器中预览播放速度并导出新的 MP4。",
+      },
+      "zh-TW": {
+        name: "調整影片速度",
+        description:
+          "將 MP4、MOV、WebM 或 MKV 影片的播放速度調整為 0.25× 至 4×，同時保留原本的音高。可在瀏覽器中預覽播放速度並匯出新的 MP4。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["video-trimmer", "video-audio-editor", "video-merger"],
   },
   "video-subtitle-generator": {
     slug: "video-subtitle-generator",

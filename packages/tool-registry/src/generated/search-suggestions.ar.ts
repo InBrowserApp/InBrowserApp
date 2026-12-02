@@ -3444,6 +3444,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "تغيير سرعة الفيديو",
+    slug: "video-speed-changer",
+  },
+  {
+    category: "video",
     name: "مولّد ترجمة الفيديو",
     slug: "video-subtitle-generator",
   },

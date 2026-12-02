@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Video kiezen",
+  "changeFile": "Andere video kiezen",
+  "dropHint": "of sleep hier een video naartoe",
+  "privacy": "Je video blijft op dit apparaat.",
+  "speed": "Afspeelsnelheid",
+  "original": "Oorspronkelijke snelheid (1×)",
+  "estimated": "Geschatte duur",
+  "sourcePreview": "Afspeelsnelheid testen",
+  "sourcePreviewError": "Je browser kan dit bronbestand niet afspelen. Je kunt de video wel als MP4 exporteren.",
+  "export": "MP4 exporteren",
+  "working": "Videosnelheid wordt aangepast…",
+  "cancel": "Annuleren",
+  "failed": "Het MP4-bestand kon niet worden geëxporteerd. Probeer het opnieuw of kies een andere video.",
+  "ready": "MP4-bestand is klaar",
+  "preview": "Voorvertoning van de geëxporteerde video",
+  "download": "MP4 downloaden"
+}

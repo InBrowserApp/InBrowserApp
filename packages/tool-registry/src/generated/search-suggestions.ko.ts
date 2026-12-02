@@ -3444,6 +3444,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "동영상 속도 조절",
+    slug: "video-speed-changer",
+  },
+  {
+    category: "video",
     name: "동영상 자막 생성기",
     slug: "video-subtitle-generator",
   },

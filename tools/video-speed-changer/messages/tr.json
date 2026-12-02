@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Video seç",
+  "changeFile": "Videoyu değiştir",
+  "dropHint": "veya videoyu buraya bırakın",
+  "privacy": "Videonuz bu cihazda kalır.",
+  "speed": "Oynatma hızı",
+  "original": "Özgün hız (1×)",
+  "estimated": "Tahmini süre",
+  "sourcePreview": "Oynatma hızını önizle",
+  "sourcePreviewError": "Tarayıcınız kaynak videonun önizlemesini oynatamıyor. Yine de MP4 olarak dışa aktarabilirsiniz.",
+  "export": "MP4 olarak dışa aktar",
+  "working": "Video hızı değiştiriliyor…",
+  "cancel": "İptal",
+  "failed": "MP4 dışa aktarılamadı. Tekrar deneyin veya başka bir video seçin.",
+  "ready": "MP4 hazır",
+  "preview": "Dışa aktarılan videoyu önizle",
+  "download": "MP4 indir"
+}

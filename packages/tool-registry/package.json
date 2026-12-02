@@ -695,6 +695,7 @@
     "@tool/video-cropper": "workspace:*",
     "@tool/video-frame-extractor": "workspace:*",
     "@tool/video-merger": "workspace:*",
+    "@tool/video-speed-changer": "workspace:*",
     "@tool/video-subtitle-generator": "workspace:*",
     "@tool/video-to-gif": "workspace:*",
     "@tool/video-trimmer": "workspace:*",

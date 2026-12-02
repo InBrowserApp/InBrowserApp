@@ -3444,6 +3444,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "動画の速度変更",
+    slug: "video-speed-changer",
+  },
+  {
+    category: "video",
     name: "動画字幕生成ツール",
     slug: "video-subtitle-generator",
   },

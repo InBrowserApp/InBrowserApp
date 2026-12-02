@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih video",
+  "changeFile": "Gantikan video",
+  "dropHint": "atau seret dan lepaskan video di sini",
+  "privacy": "Video anda kekal pada peranti ini.",
+  "speed": "Kelajuan main balik",
+  "original": "Kelajuan asal (1×)",
+  "estimated": "Anggaran tempoh",
+  "sourcePreview": "Pratonton kelajuan main balik",
+  "sourcePreviewError": "Pelayar anda tidak dapat memainkan pratonton video asal ini. Anda masih boleh mengeksport MP4.",
+  "export": "Eksport MP4",
+  "working": "Mengubah kelajuan video…",
+  "cancel": "Batal",
+  "failed": "MP4 tidak dapat dieksport. Cuba lagi atau pilih video lain.",
+  "ready": "MP4 sedia dimuat turun",
+  "preview": "Pratonton video yang dieksport",
+  "download": "Muat turun MP4"
+}

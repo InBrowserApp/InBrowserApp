@@ -63298,6 +63298,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-speed-changer",
+    language: "ar",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "de",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "en",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "es",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "fr",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "he",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "hi",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "id",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "it",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "ja",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "ko",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "ms",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "nl",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "no",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "pl",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "pt",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "ru",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "sv",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "th",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "tr",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "vi",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-speed-changer",
+    language: "zh-TW",
+  },
+  {
     slug: "video-subtitle-generator",
     language: "ar",
   },

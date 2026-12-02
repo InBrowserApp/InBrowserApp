@@ -1,0 +1,18 @@
+{
+  "chooseFile": "動画を選択",
+  "changeFile": "動画を変更",
+  "dropHint": "または動画をここにドロップ",
+  "privacy": "動画はこの端末内で処理されます。",
+  "speed": "再生速度",
+  "original": "元の速度（1×）",
+  "estimated": "推定再生時間",
+  "sourcePreview": "再生速度をプレビュー",
+  "sourcePreviewError": "このブラウザーでは元の動画をプレビューできません。MP4の書き出しはできます。",
+  "export": "MP4を書き出す",
+  "working": "動画の速度を変更しています…",
+  "cancel": "キャンセル",
+  "failed": "MP4を書き出せませんでした。もう一度試すか、別の動画を選んでください。",
+  "ready": "MP4の準備ができました",
+  "preview": "書き出した動画をプレビュー",
+  "download": "MP4をダウンロード"
+}

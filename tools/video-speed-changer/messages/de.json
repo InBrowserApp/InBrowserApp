@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Video auswählen",
+  "changeFile": "Video wechseln",
+  "dropHint": "oder ein Video hierher ziehen",
+  "privacy": "Dein Video bleibt auf diesem Gerät.",
+  "speed": "Wiedergabegeschwindigkeit",
+  "original": "Originalgeschwindigkeit (1×)",
+  "estimated": "Geschätzte Dauer",
+  "sourcePreview": "Wiedergabegeschwindigkeit in der Vorschau prüfen",
+  "sourcePreviewError": "Dieser Browser kann das Ausgangsvideo nicht abspielen. Du kannst es trotzdem als MP4 exportieren.",
+  "export": "MP4 exportieren",
+  "working": "Videogeschwindigkeit wird geändert…",
+  "cancel": "Abbrechen",
+  "failed": "Die MP4-Datei konnte nicht exportiert werden. Versuche es erneut oder wähle ein anderes Video.",
+  "ready": "MP4-Datei ist fertig",
+  "preview": "Vorschau des exportierten Videos",
+  "download": "MP4 herunterladen"
+}

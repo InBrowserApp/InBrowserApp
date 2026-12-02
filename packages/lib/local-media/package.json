@@ -4,10 +4,15 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./preview": "./src/preview.ts"
   },
   "dependencies": {
     "@ffmpeg/core": "catalog:",
-    "@ffmpeg/ffmpeg": "catalog:"
+    "@ffmpeg/ffmpeg": "catalog:",
+    "mediabunny": "catalog:"
+  },
+  "devDependencies": {
+    "vitest": "catalog:"
   }
 }

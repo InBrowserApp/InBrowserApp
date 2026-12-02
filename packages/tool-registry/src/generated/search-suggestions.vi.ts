@@ -3444,6 +3444,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Thay đổi tốc độ video",
+    slug: "video-speed-changer",
+  },
+  {
+    category: "video",
     name: "Trình tạo phụ đề video",
     slug: "video-subtitle-generator",
   },

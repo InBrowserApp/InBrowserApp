@@ -3444,6 +3444,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Endre videohastighet",
+    slug: "video-speed-changer",
+  },
+  {
+    category: "video",
     name: "Lag undertekster til video",
     slug: "video-subtitle-generator",
   },
