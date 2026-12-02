@@ -4,7 +4,7 @@ Open a PDF and choose **Highlight**. Select the words you want to mark on a text
 
 ## Write on the page or draw a mark
 
-Choose **Add text**, click or tap the page, and type a note where it belongs. Use **Draw** to underline part of a chart, circle a detail, or make a handwritten mark with a mouse, pen, or finger. Adjust the text size or stroke width for the page. Zoom in for small details. Use **Undo** and **Redo** as you work, or select an annotation to remove it.
+Choose **Add text**, click or tap the page, and type a note where it belongs. Use **Draw** to underline part of a chart, circle a detail, or make a handwritten mark with a mouse, pen, or finger. Adjust the text size or stroke width for the page. Zoom in for small details. Use **Undo** and **Redo** as you work. To remove a mark, switch to an annotation tool, select the mark, and use the trash button.
 
 ## Save an annotated copy
 

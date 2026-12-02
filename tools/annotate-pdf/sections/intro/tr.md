@@ -4,7 +4,7 @@ PDF’yi açın ve **Vurgula** seçeneğini kullanın. Seçilebilir metin içere
 
 ## Sayfaya yazma veya çizme
 
-**Metin ekle** seçeneğini kullanın, sayfada istediğiniz yere tıklayın veya dokunun ve notunuzu yazın. Bir grafiğin altını çizmek, bir ayrıntıyı daire içine almak veya fare, kalem ya da parmağınızla serbestçe işaretlemek için **Çiz** seçeneğini kullanın. Metin boyutunu veya çizgi kalınlığını sayfaya göre ayarlayın. Küçük ayrıntıları görmek için yakınlaştırın. Çalışırken **Geri al** ve **Yinele** seçeneklerini kullanabilirsiniz. Bir notu veya işareti kaldırmak için onu seçin.
+**Metin ekle** seçeneğini kullanın, sayfada istediğiniz yere tıklayın veya dokunun ve notunuzu yazın. Bir grafiğin altını çizmek, bir ayrıntıyı daire içine almak veya fare, kalem ya da parmağınızla serbestçe işaretlemek için **Çiz** seçeneğini kullanın. Metin boyutunu veya çizgi kalınlığını sayfaya göre ayarlayın. Küçük ayrıntıları görmek için yakınlaştırın. Çalışırken **Geri al** ve **Yinele** seçeneklerini kullanabilirsiniz. Bir notu veya işareti kaldırmak için not ve işaretleme araçlarından birine geçin, kaldırmak istediğiniz öğeyi seçin ve çöp kutusu simgeli düğmeye basın.
 
 ## Notları içeren bir kopya kaydetme
 

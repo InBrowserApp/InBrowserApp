@@ -4,7 +4,7 @@ Mở tệp PDF rồi chọn **Tô sáng**. Với PDF có văn bản chọn đư�
 
 ## Viết ghi chú hoặc vẽ trực tiếp trên trang
 
-Chọn **Thêm văn bản**, nhấp hoặc chạm vào trang rồi nhập ghi chú tại vị trí cần hiển thị. Dùng **Vẽ tay** với chuột, bút hoặc ngón tay để gạch dưới một phần biểu đồ, khoanh tròn một chi tiết hoặc đánh dấu bằng nét vẽ. Chỉnh cỡ chữ hoặc độ dày nét cho phù hợp với trang. Phóng to để xem chi tiết nhỏ. Dùng **Hoàn tác** và **Làm lại** khi chỉnh sửa, hoặc chọn một chú thích để xóa.
+Chọn **Thêm văn bản**, nhấp hoặc chạm vào trang rồi nhập ghi chú tại vị trí cần hiển thị. Dùng **Vẽ tay** với chuột, bút hoặc ngón tay để gạch dưới một phần biểu đồ, khoanh tròn một chi tiết hoặc đánh dấu bằng nét vẽ. Chỉnh cỡ chữ hoặc độ dày nét cho phù hợp với trang. Phóng to để xem chi tiết nhỏ. Dùng **Hoàn tác** và **Làm lại** khi chỉnh sửa. Để xóa một chú thích, chuyển sang một công cụ chú thích, chọn mục đó rồi nhấn nút thùng rác.
 
 ## Lưu bản PDF có chú thích
 

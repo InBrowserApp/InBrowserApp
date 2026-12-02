@@ -4,7 +4,7 @@ Buka PDF dan pilih **Sorot**. Pada PDF yang berisi teks, pilih kata yang ingin A
 
 ## Tulis atau gambar langsung di halaman
 
-Pilih **Tambah teks**, klik atau ketuk halaman, lalu ketik catatan di tempat yang diinginkan. Gunakan **Gambar** untuk menggarisbawahi bagian bagan, melingkari detail, atau membuat tanda dengan mouse, pena digital, atau jari. Sesuaikan ukuran teks atau ketebalan garis dengan halaman. Perbesar tampilan untuk detail kecil. Gunakan **Urungkan** dan **Ulangi** selama bekerja, atau pilih anotasi untuk menghapusnya.
+Pilih **Tambah teks**, klik atau ketuk halaman, lalu ketik catatan di tempat yang diinginkan. Gunakan **Gambar** untuk menggarisbawahi bagian bagan, melingkari detail, atau membuat tanda dengan mouse, pena digital, atau jari. Sesuaikan ukuran teks atau ketebalan garis dengan halaman. Perbesar tampilan untuk detail kecil. Gunakan **Urungkan** dan **Ulangi** selama bekerja. Untuk menghapus tanda, beralihlah ke salah satu alat anotasi, pilih tanda itu, lalu klik tombol bergambar tempat sampah.
 
 ## Simpan salinan beranotasi
 

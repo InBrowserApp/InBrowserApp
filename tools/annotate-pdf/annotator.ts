@@ -47,6 +47,17 @@ export async function openAnnotator({
   const pdf = await openEditablePdf(file, signal)
   signal.throwIfAborted()
   if (pdf.isPureXfa) throw new Error("Expected an editable PDF")
+  // The native editor measures pointer placement in PDF units. Keep the
+  // preview's viewport in those units, including pages with a custom UserUnit.
+  // The worker still saves the original page geometry and physical dimensions.
+  const getPage = pdf.getPage.bind(pdf)
+  pdf.getPage = async (number) => {
+    const page = await getPage(number)
+    if (page.userUnit !== 1) {
+      Object.defineProperty(page, "userUnit", { value: 1 })
+    }
+    return page
+  }
   beforeMount()
   let usedText = false
   const reader = await openReader({

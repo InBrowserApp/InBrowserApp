@@ -4,7 +4,7 @@ Abre un PDF y elige **Resaltar**. Si el PDF contiene texto, selecciona las palab
 
 ## Escribir o dibujar sobre la página
 
-Elige **Añadir texto** y haz clic en la página o tócala donde quieras escribir la nota. Usa **Dibujar** para subrayar parte de un gráfico, rodear un detalle o hacer una marca a mano con el ratón, un lápiz digital o el dedo. Ajusta el tamaño del texto o el grosor del trazo y amplía la página para ver los detalles. Usa **Deshacer** y **Rehacer** mientras trabajas o selecciona una anotación para eliminarla.
+Elige **Añadir texto** y haz clic en la página o tócala donde quieras escribir la nota. Usa **Dibujar** para subrayar parte de un gráfico, rodear un detalle o hacer una marca a mano con el ratón, un lápiz digital o el dedo. Ajusta el tamaño del texto o el grosor del trazo y amplía la página para ver los detalles. Usa **Deshacer** y **Rehacer** mientras trabajas. Para eliminar una marca, cambia a una herramienta de anotación, selecciona la marca y pulsa el icono de la papelera.
 
 ## Guardar una copia anotada
 

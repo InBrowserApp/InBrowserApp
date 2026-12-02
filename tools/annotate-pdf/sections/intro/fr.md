@@ -4,7 +4,7 @@ Ouvrez un PDF et choisissez **Surligner**. Si le PDF contient du texte, sélecti
 
 ## Écrire ou dessiner sur la page
 
-Choisissez **Ajouter du texte**, cliquez sur la page ou touchez-la, puis saisissez votre note à l’endroit voulu. Utilisez **Dessiner** pour souligner une partie d’un graphique, entourer un détail ou tracer une marque à la souris, au stylet ou au doigt. Réglez la taille du texte ou l’épaisseur du trait et agrandissez la page pour voir les détails. Utilisez **Annuler** et **Rétablir** pendant l’édition, ou sélectionnez une annotation pour la supprimer.
+Choisissez **Ajouter du texte**, cliquez sur la page ou touchez-la, puis saisissez votre note à l’endroit voulu. Utilisez **Dessiner** pour souligner une partie d’un graphique, entourer un détail ou tracer une marque à la souris, au stylet ou au doigt. Réglez la taille du texte ou l’épaisseur du trait et agrandissez la page pour voir les détails. Utilisez **Annuler** et **Rétablir** pendant l’édition. Pour supprimer une marque, activez un outil d’annotation, sélectionnez la marque, puis cliquez sur l’icône de corbeille.
 
 ## Enregistrer une copie annotée
 

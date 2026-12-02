@@ -4,7 +4,7 @@
 
 ## Skriv eller rita direkt på sidan
 
-Välj **Lägg till text**, klicka eller tryck på sidan och skriv din anteckning där den behövs. Använd **Rita** för att stryka under en del av ett diagram, ringa in en detalj eller göra en markering för hand med en mus, digital penna eller ett finger. Anpassa textstorleken eller linjetjockleken efter sidan. Zooma in på små detaljer. Använd **Ångra** och **Gör om** när du arbetar eller välj en anteckning för att ta bort den.
+Välj **Lägg till text**, klicka eller tryck på sidan och skriv din anteckning där den behövs. Använd **Rita** för att stryka under en del av ett diagram, ringa in en detalj eller göra en markering för hand med en mus, digital penna eller ett finger. Anpassa textstorleken eller linjetjockleken efter sidan. Zooma in på små detaljer. Använd **Ångra** och **Gör om** när du arbetar. Byt till ett kommentarverktyg, välj anteckningen och använd papperskorgsknappen för att ta bort den.
 
 ## Spara en kommenterad kopia
 

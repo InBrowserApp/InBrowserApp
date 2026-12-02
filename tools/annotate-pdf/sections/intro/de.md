@@ -4,7 +4,7 @@
 
 ## Auf der Seite schreiben und zeichnen
 
-Wähle **Text hinzufügen**, klicke oder tippe auf die Seite und schreibe die Anmerkung dorthin, wo sie hingehört. Mit **Zeichnen** kannst du einen Teil eines Diagramms unterstreichen, Details einkreisen oder mit Maus, Eingabestift oder Finger eine handschriftliche Markierung hinzufügen. Passe Textgröße oder Strichstärke an die Seite an. Vergrößere die Ansicht für kleine Details. Nutze beim Bearbeiten **Rückgängig** und **Wiederholen** oder wähle eine Anmerkung aus, um sie zu löschen.
+Wähle **Text hinzufügen**, klicke oder tippe auf die Seite und schreibe die Anmerkung dorthin, wo sie hingehört. Mit **Zeichnen** kannst du einen Teil eines Diagramms unterstreichen, Details einkreisen oder mit Maus, Eingabestift oder Finger eine handschriftliche Markierung hinzufügen. Passe Textgröße oder Strichstärke an die Seite an. Vergrößere die Ansicht für kleine Details. Nutze beim Bearbeiten **Rückgängig** und **Wiederholen**. Um eine Anmerkung zu löschen, wechsle zu einem Anmerkungswerkzeug, wähle die Anmerkung aus und nutze das Papierkorbsymbol.
 
 ## Eine kommentierte Kopie speichern
 

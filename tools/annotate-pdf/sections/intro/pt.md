@@ -4,7 +4,7 @@ Abra um PDF e escolha **Realçar**. Se o PDF tiver texto, selecione as palavras 
 
 ## Como escrever ou desenhar na página
 
-Escolha **Adicionar texto** e clique ou toque no ponto da página em que quer digitar a nota. Use **Desenhar** para sublinhar parte de um gráfico, circular um detalhe ou fazer uma marca à mão com o mouse, uma caneta digital ou o dedo. Ajuste o tamanho do texto ou a espessura do traço e amplie a página para ver os detalhes. Use **Desfazer** e **Refazer** enquanto trabalha ou selecione uma anotação para removê-la.
+Escolha **Adicionar texto** e clique ou toque no ponto da página em que quer digitar a nota. Use **Desenhar** para sublinhar parte de um gráfico, circular um detalhe ou fazer uma marca à mão com o mouse, uma caneta digital ou o dedo. Ajuste o tamanho do texto ou a espessura do traço e amplie a página para ver os detalhes. Use **Desfazer** e **Refazer** enquanto trabalha. Para remover uma marcação, mude para uma ferramenta de anotação, selecione a marcação e clique no botão da lixeira.
 
 ## Como salvar uma cópia anotada
 

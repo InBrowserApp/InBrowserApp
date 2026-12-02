@@ -4,7 +4,7 @@ Open een PDF en kies **Markeren**. Selecteer de woorden die je wilt markeren in 
 
 ## Op de pagina schrijven of tekenen
 
-Kies **Tekst toevoegen**, klik of tik op de pagina en typ je opmerking op de gewenste plek. Gebruik **Tekenen** om een deel van een grafiek te onderstrepen, een detail te omcirkelen of een handgeschreven markering toe te voegen met je muis, stylus of vinger. Pas de tekstgrootte of lijndikte aan de pagina aan. Zoom in op kleine details. Gebruik **Ongedaan maken** en **Opnieuw uitvoeren** tijdens het werken of selecteer een annotatie om die te verwijderen.
+Kies **Tekst toevoegen**, klik of tik op de pagina en typ je opmerking op de gewenste plek. Gebruik **Tekenen** om een deel van een grafiek te onderstrepen, een detail te omcirkelen of een handgeschreven markering toe te voegen met je muis, stylus of vinger. Pas de tekstgrootte of lijndikte aan de pagina aan. Zoom in op kleine details. Gebruik **Ongedaan maken** en **Opnieuw uitvoeren** tijdens het werken. Schakel over naar een annotatietool, selecteer de annotatie en gebruik de prullenbakknop om die te verwijderen.
 
 ## Een geannoteerde kopie opslaan
 

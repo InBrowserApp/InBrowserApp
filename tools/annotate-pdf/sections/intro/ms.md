@@ -4,7 +4,7 @@ Buka PDF dan pilih **Serlahkan**. Jika fail mengandungi teks yang boleh dipilih,
 
 ## Tulis atau lukis terus pada halaman
 
-Pilih **Tambah teks**, klik atau ketik halaman dan taip nota di tempat yang dikehendaki. Gunakan **Lukis** untuk menggariskan bahagian carta, membulatkan butiran atau membuat tanda dengan tetikus, stilus atau jari. Laraskan saiz teks atau ketebalan garisan mengikut halaman. Zum masuk untuk melihat butiran kecil. Gunakan **Buat asal** dan **Buat semula** semasa menyunting, atau pilih anotasi untuk memadamkannya.
+Pilih **Tambah teks**, klik atau ketik halaman dan taip nota di tempat yang dikehendaki. Gunakan **Lukis** untuk menggariskan bahagian carta, membulatkan butiran atau membuat tanda dengan tetikus, stilus atau jari. Laraskan saiz teks atau ketebalan garisan mengikut halaman. Zum masuk untuk melihat butiran kecil. Gunakan **Buat asal** dan **Buat semula** semasa menyunting. Untuk memadam tanda, beralih kepada salah satu alat anotasi, pilih tanda itu, kemudian gunakan butang berikon tong sampah.
 
 ## Simpan salinan beranotasi
 

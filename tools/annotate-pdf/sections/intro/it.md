@@ -4,7 +4,7 @@ Apri un PDF e scegli **Evidenzia**. Se il PDF contiene testo, seleziona le parol
 
 ## Scrivere o disegnare sulla pagina
 
-Scegli **Aggiungi testo** e fai clic sulla pagina o toccala nel punto in cui vuoi digitare la nota. Usa **Disegna** per sottolineare una parte di un grafico, cerchiare un dettaglio o tracciare un segno con il mouse, una penna digitale o il dito. Regola la dimensione del testo o lo spessore del tratto e ingrandisci la pagina per vedere i particolari. Usa **Annulla** e **Ripeti** mentre lavori oppure seleziona un’annotazione per eliminarla.
+Scegli **Aggiungi testo** e fai clic sulla pagina o toccala nel punto in cui vuoi digitare la nota. Usa **Disegna** per sottolineare una parte di un grafico, cerchiare un dettaglio o tracciare un segno con il mouse, una penna digitale o il dito. Regola la dimensione del testo o lo spessore del tratto e ingrandisci la pagina per vedere i particolari. Usa **Annulla** e **Ripeti** mentre lavori. Per rimuovere un segno, passa a uno strumento di annotazione, seleziona il segno e premi il pulsante con il cestino.
 
 ## Salvare una copia annotata
 

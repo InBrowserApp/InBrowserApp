@@ -4,7 +4,7 @@
 
 ## Skriv rett på siden eller tegn en markering
 
-Velg **Legg til tekst**, klikk eller trykk på siden, og skriv merknaden der den hører hjemme. Bruk **Tegn** for å understreke en del av et diagram, sette en ring rundt en detalj eller lage en håndskrevet markering med mus, digital penn eller finger. Tilpass tekststørrelsen eller strektykkelsen til siden. Zoom inn på små detaljer. Bruk **Angre** og **Gjør om** mens du arbeider, eller velg en merknad for å fjerne den.
+Velg **Legg til tekst**, klikk eller trykk på siden, og skriv merknaden der den hører hjemme. Bruk **Tegn** for å understreke en del av et diagram, sette en ring rundt en detalj eller lage en håndskrevet markering med mus, digital penn eller finger. Tilpass tekststørrelsen eller strektykkelsen til siden. Zoom inn på små detaljer. Bruk **Angre** og **Gjør om** mens du arbeider. For å fjerne en merknad bytter du til et merknadsverktøy, velger merknaden og trykker på papirkurven.
 
 ## Lagre en kopi med merknader
 

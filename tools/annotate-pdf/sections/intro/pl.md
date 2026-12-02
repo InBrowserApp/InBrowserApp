@@ -4,7 +4,7 @@ Otwórz PDF i wybierz **Podświetl**. Na stronie, na której można zaznaczyć t
 
 ## Pisanie i rysowanie na stronie
 
-Wybierz **Dodaj tekst**, kliknij lub dotknij strony i wpisz notatkę w odpowiednim miejscu. Wybierz **Rysuj**, aby podkreślić fragment wykresu, otoczyć szczegół kółkiem lub dodać odręczne oznaczenie myszą, rysikiem albo palcem. Dostosuj rozmiar tekstu lub grubość linii. Powiększ stronę, aby zobaczyć drobne szczegóły. Podczas pracy używaj opcji **Cofnij** i **Ponów**. Zaznacz adnotację, jeśli chcesz ją usunąć.
+Wybierz **Dodaj tekst**, kliknij lub dotknij strony i wpisz notatkę w odpowiednim miejscu. Wybierz **Rysuj**, aby podkreślić fragment wykresu, otoczyć szczegół kółkiem lub dodać odręczne oznaczenie myszą, rysikiem albo palcem. Dostosuj rozmiar tekstu lub grubość linii. Powiększ stronę, aby zobaczyć drobne szczegóły. Podczas pracy używaj opcji **Cofnij** i **Ponów**. Aby usunąć adnotację, przełącz się na jedno z narzędzi do adnotacji, zaznacz ją i naciśnij przycisk z ikoną kosza.
 
 ## Zapisywanie kopii z adnotacjami
 
