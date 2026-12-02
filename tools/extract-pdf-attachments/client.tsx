@@ -12,14 +12,18 @@ import sampleUrl from "./sample-attachments.pdf?url"
 import type { Attachment } from "./attachments"
 import type { Messages } from "./types"
 
-type Source =
-  | { name: string; state: "loading" | "openError" | "protectedError" }
-  | {
-      name: string
-      state: "ready"
-      attachments: Attachment[]
-      unreadable: number
-    }
+type Source = {
+  name: string
+  sample: boolean
+  signal: AbortSignal
+  attachments: Attachment[]
+  unreadable: number
+}
+
+type Attempt = {
+  name: string
+  state: "loading" | "openError" | "protectedError"
+}
 
 export default function Client({
   lang,
@@ -29,18 +33,29 @@ export default function Client({
   messages: Messages
 }) {
   const [source, setSource] = useState<Source>()
+  const [attempt, setAttempt] = useState<Attempt>()
   const [zip, setZip] = useState<"loading" | "error">()
+  const opening = useRef<AbortController>(null)
   const active = useRef<AbortController>(null)
-  useEffect(() => () => active.current?.abort(), [])
+  const reading = attempt?.state === "loading"
+  const count = source?.attachments.length ?? 0
+  const numbers = new Intl.NumberFormat(lang)
+  useEffect(
+    () => () => {
+      opening.current?.abort()
+      active.current?.abort()
+    },
+    []
+  )
 
   async function open(file?: File) {
-    active.current?.abort()
+    opening.current?.abort()
     const run = new AbortController()
-    active.current = run
+    opening.current = run
     const { signal } = run
+    const sample = !file
     const name = file?.name ?? "sample-invoice.pdf"
-    setSource({ name, state: "loading" })
-    setZip(undefined)
+    setAttempt({ name, state: "loading" })
     try {
       const { extractAttachments } = await import("./attachments")
       if (!file) {
@@ -52,20 +67,25 @@ export default function Client({
       }
       const result = await extractAttachments(file, signal)
       if (signal.aborted) return
-      setSource(
-        "error" in result
-          ? { name, state: result.error }
-          : { name, state: "ready", ...result }
-      )
+      if ("error" in result) {
+        setAttempt({ name, state: result.error })
+        return
+      }
+      active.current?.abort()
+      active.current = run
+      setZip(undefined)
+      setSource({ name, sample, signal, ...result })
+      setAttempt(undefined)
     } catch {
-      if (!signal.aborted) setSource({ name, state: "openError" })
+      if (!signal.aborted) setAttempt({ name, state: "openError" })
+    } finally {
+      if (opening.current === run) opening.current = null
     }
   }
 
   async function downloadAll() {
-    if (source?.state !== "ready" || zip === "loading" || !active.current)
-      return
-    const { signal } = active.current
+    if (!source || source.signal.aborted || zip === "loading") return
+    const { signal } = source
     setZip("loading")
     try {
       const { createZip } = await import("@workspace/archive/write-zip")
@@ -86,9 +106,9 @@ export default function Client({
   }
 
   return (
-    <div className="space-y-4">
+    <div className="flex flex-col gap-4">
       <FileDropPicker
-        name={source?.name ?? ""}
+        name={source?.name ?? (reading ? attempt.name : "")}
         compactName
         accept=".pdf,application/pdf"
         formats="PDF"
@@ -102,44 +122,69 @@ export default function Client({
         example={{ label: m.sample, onClick: () => void open() }}
         onFile={(file) => void open(file)}
       />
-      {source?.state === "loading" && (
-        <p
-          role="status"
-          className="flex items-center gap-2 p-3 text-sm text-muted-foreground"
-        >
-          <LoaderCircle className="size-4 animate-spin" aria-hidden="true" />
-          {m.reading}
-        </p>
-      )}
-      {(source?.state === "openError" ||
-        source?.state === "protectedError") && (
-        <Alert variant="destructive">
-          <AlertDescription>{m[source.state]}</AlertDescription>
+      <p
+        role="status"
+        className={
+          reading
+            ? "flex items-center gap-2 p-3 text-sm text-muted-foreground"
+            : "sr-only"
+        }
+      >
+        {reading ? (
+          <>
+            <LoaderCircle
+              className="size-4 shrink-0 animate-spin"
+              aria-hidden="true"
+            />
+            <span className="min-w-0 wrap-anywhere">
+              {m.reading} {source && <bdi>{attempt.name}</bdi>}
+            </span>
+          </>
+        ) : (
+          source &&
+          !source.sample &&
+          count > 0 && (
+            <>
+              <bdi>{source.name}</bdi> ·{" "}
+              {m.attachments.replace("{count}", numbers.format(count))}
+            </>
+          )
+        )}
+      </p>
+      {attempt && attempt.state !== "loading" && (
+        <Alert variant="destructive" className="text-start">
+          <AlertDescription>
+            <bdi className="mb-1 block font-medium wrap-anywhere">
+              {attempt.name}
+            </bdi>
+            <p>{m[attempt.state]}</p>
+          </AlertDescription>
         </Alert>
       )}
-      {source?.state === "ready" && (
+      {source && (
         <>
           {source.unreadable > 0 && (
-            <Alert>
+            <Alert role="status" className="text-start">
               <AlertDescription>
                 {m.unreadable.replace(
                   "{count}",
-                  new Intl.NumberFormat(lang).format(source.unreadable)
+                  numbers.format(source.unreadable)
                 )}
               </AlertDescription>
             </Alert>
           )}
-          {source.attachments.length > 0 ? (
+          {count > 0 ? (
             <AttachmentResults
               items={source.attachments}
               busy={zip === "loading"}
+              focusHeading={source.sample}
               downloadAll={() => void downloadAll()}
               lang={lang}
               messages={m}
             />
           ) : (
             !source.unreadable && (
-              <Alert>
+              <Alert role="status" className="text-start">
                 <Search aria-hidden="true" />
                 <AlertTitle>{m.noAttachments}</AlertTitle>
                 <AlertDescription>{m.noAttachmentsHint}</AlertDescription>
@@ -147,7 +192,7 @@ export default function Client({
             )
           )}
           {zip === "error" && (
-            <Alert variant="destructive">
+            <Alert variant="destructive" className="text-start">
               <AlertDescription>{m.zipError}</AlertDescription>
             </Alert>
           )}

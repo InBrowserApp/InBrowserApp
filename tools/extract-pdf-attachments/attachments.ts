@@ -1,5 +1,4 @@
 import {
-  decodePDFRawStream,
   PDFArray,
   PDFDict,
   PDFDocument,
@@ -8,6 +7,7 @@ import {
   PDFRawStream,
   PDFString,
 } from "pdf-lib"
+import { decodeAttachment } from "./stream"
 
 const Names = PDFName.of("Names")
 const EmbeddedFiles = PDFName.of("EmbeddedFiles")
@@ -22,6 +22,7 @@ const Desc = PDFName.of("Desc")
 const fileKeys = ["UF", "F", "Unix", "Mac", "DOS"].map(PDFName.of)
 
 type Candidate = {
+  stream: PDFRawStream
   name: string
   description: string
   document: boolean
@@ -29,9 +30,12 @@ type Candidate = {
 }
 
 function text(value: unknown) {
-  return value instanceof PDFString || value instanceof PDFHexString
-    ? value.decodeText()
-    : ""
+  if (!(value instanceof PDFString || value instanceof PDFHexString)) return ""
+  const bytes = value.asBytes()
+  // PDF 2.0 also permits UTF-8 text strings with a byte-order mark.
+  return bytes[0] === 0xef && bytes[1] === 0xbb && bytes[2] === 0xbf
+    ? new TextDecoder().decode(bytes)
+    : value.decodeText()
 }
 
 function filename(value: string, fallback: string) {
@@ -39,7 +43,7 @@ function filename(value: string, fallback: string) {
     .normalize("NFC")
     .replace(/[\p{Cc}\u202a-\u202e\u2066-\u2069<>:"|?*]/gu, "_")
     .trim()
-    .replace(/^[. ]+|[. ]+$/g, "")
+    .replace(/[. ]+$/g, "")
   if (!basename) return fallback
   return /^(?:con|prn|aux|nul|com[1-9¹²³]|lpt[1-9¹²³])(?:\.|$)/i.test(basename)
     ? `_${basename}`
@@ -65,7 +69,7 @@ function eachArray(value: unknown, visit: (entry: unknown) => void) {
 }
 
 function collectAttachments(pdf: PDFDocument) {
-  const files = new Map<PDFRawStream, Candidate>()
+  const files = new Map<PDFDict, Candidate>()
   function add(spec: unknown, page?: number, fallback = "") {
     if (!(spec instanceof PDFDict)) return
     const embedded = spec.lookup(EF)
@@ -74,16 +78,17 @@ function collectAttachments(pdf: PDFDocument) {
       .map((key) => embedded.lookup(key))
       .find((value) => value instanceof PDFRawStream)
     if (!stream) return
-    let entry = files.get(stream)
+    let entry = files.get(spec)
     if (!entry) {
       const name = fileKeys.map((key) => text(spec.lookup(key))).find(Boolean)
       entry = {
+        stream,
         name: name || fallback,
         description: text(spec.lookup(Desc)),
         document: false,
         pages: new Set(),
       }
-      files.set(stream, entry)
+      files.set(spec, entry)
     }
     if (page === undefined) entry.document = true
     else entry.pages.add(page)
@@ -122,7 +127,7 @@ function collectAttachments(pdf: PDFDocument) {
       eachArray(annotation.lookup(AF), (spec) => add(spec, pageNumber))
     })
   }
-  return files
+  return files.values()
 }
 
 export type Attachment = {
@@ -149,17 +154,22 @@ export async function extractAttachments(
   signal.throwIfAborted()
   const attachments: Attachment[] = []
   const used = new Set<string>()
+  const decoded = new Map<PDFRawStream, Blob>()
   let unreadable = 0
-  for (const [stream, entry] of collectAttachments(pdf)) {
+  for (const entry of collectAttachments(pdf)) {
     signal.throwIfAborted()
     try {
-      const data = decodePDFRawStream(stream).decode()
+      let data = decoded.get(entry.stream)
+      if (!data) {
+        data = new Blob([decodeAttachment(entry.stream).slice()])
+        decoded.set(entry.stream, data)
+      }
       const name = uniqueName(
         filename(entry.name, `attachment-${attachments.length + 1}`),
         used
       )
       attachments.push({
-        file: new File([data.slice()], name, {
+        file: new File([data], name, {
           lastModified: file.lastModified,
         }),
         description: entry.description,

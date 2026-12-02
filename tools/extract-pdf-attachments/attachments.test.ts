@@ -1,6 +1,13 @@
 import { readFile } from "node:fs/promises"
 import { join } from "node:path"
-import { PDFArray, PDFDict, PDFDocument, PDFName, PDFRawStream } from "pdf-lib"
+import {
+  PDFArray,
+  PDFDict,
+  PDFDocument,
+  PDFHexString,
+  PDFName,
+  PDFRawStream,
+} from "pdf-lib"
 import { expect, test } from "vitest"
 import { extractAttachments } from "./attachments"
 
@@ -64,4 +71,71 @@ test("walks name-tree children, cleans download names, and counts unreadable str
   expect(
     new Uint8Array(await result.attachments[0]!.file.arrayBuffer())
   ).toEqual(new Uint8Array([0, 255, 128]))
+})
+
+test("decodes PDF 2.0 attachment names and descriptions marked as UTF-8", async () => {
+  const original = await PDFDocument.create()
+  original.addPage()
+  await original.attach(new Uint8Array([42]), "invoice.xml")
+  const pdf = await PDFDocument.load(await original.save())
+  const name = PDFName.of
+  pdf.catalog.set(name("Version"), name("2.0"))
+  const spec = pdf.catalog
+    .lookup(name("Names"), PDFDict)
+    .lookup(name("EmbeddedFiles"), PDFDict)
+    .lookup(name("Names"), PDFArray)
+    .lookup(1, PDFDict)
+  const utf8 = (value: string) =>
+    PDFHexString.of("EFBBBF" + Buffer.from(value).toString("hex"))
+  spec.set(name("UF"), utf8("請求書-फ़ाइल.xml"))
+  spec.set(name("Desc"), utf8("電子發票"))
+  const result = await extractAttachments(
+    new File([Uint8Array.from(await pdf.save())], "utf8.pdf"),
+    signal()
+  )
+  if ("error" in result) throw new Error(result.error)
+  expect(result.attachments[0]?.file.name).toBe("請求書-फ़ाइल.xml")
+  expect(result.attachments[0]?.description).toBe("電子發票")
+})
+
+test("keeps separately named attachments that share a payload stream", async () => {
+  const original = await PDFDocument.create()
+  original.addPage()
+  await original.attach(new Uint8Array([42]), "approved.csv", {
+    description: "Approved",
+  })
+  await original.attach(new Uint8Array([7]), ".audit.csv", {
+    description: "Audit",
+  })
+  const pdf = await PDFDocument.load(await original.save())
+  const name = PDFName.of
+  const specs = pdf.catalog
+    .lookup(name("Names"), PDFDict)
+    .lookup(name("EmbeddedFiles"), PDFDict)
+    .lookup(name("Names"), PDFArray)
+  specs
+    .lookup(3, PDFDict)
+    .set(name("EF"), specs.lookup(1, PDFDict).get(name("EF"))!)
+  const annotation = pdf.context.obj({
+    Type: "Annot",
+    Subtype: "FileAttachment",
+    Rect: [0, 0, 12, 12],
+    FS: specs.get(3),
+  })
+  pdf.getPage(0).node.addAnnot(pdf.context.register(annotation))
+  const result = await extractAttachments(
+    new File([Uint8Array.from(await pdf.save())], "aliases.pdf"),
+    signal()
+  )
+  if ("error" in result) throw new Error(result.error)
+  const { attachments } = result
+  expect(attachments.map(({ file }) => file.name)).toEqual([
+    "approved.csv",
+    ".audit.csv",
+  ])
+  expect(attachments[0]).toMatchObject({ description: "Approved", pages: [] })
+  expect(attachments[1]).toMatchObject({ description: "Audit", pages: [1] })
+  expect(new Uint8Array(await attachments[1]!.file.arrayBuffer())).toEqual(
+    new Uint8Array([42])
+  )
 })

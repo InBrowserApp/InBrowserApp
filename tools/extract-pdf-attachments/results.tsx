@@ -1,4 +1,4 @@
-import { useId } from "react"
+import { useEffect, useId, useRef } from "react"
 import {
   ToolPanelCard,
   ToolPanelCardContent,
@@ -20,32 +20,42 @@ function sizeLabel(bytes: number, numbers: Intl.NumberFormat) {
 export function AttachmentResults({
   items,
   busy,
+  focusHeading,
   downloadAll,
   lang,
   messages: m,
 }: {
   items: Attachment[]
   busy: boolean
+  focusHeading: boolean
   downloadAll: () => void
   lang: string
   messages: Messages
 }) {
   const heading = useId()
+  const title = useRef<HTMLHeadingElement>(null)
+  const multiple = items.length > 1
   const numbers = new Intl.NumberFormat(lang, { maximumFractionDigits: 1 })
   const list = new Intl.ListFormat(lang, { type: "conjunction" })
+  useEffect(() => {
+    if (focusHeading && document.activeElement === document.body) {
+      title.current?.focus()
+    }
+  }, [focusHeading])
 
   return (
     <ToolPanelCard aria-labelledby={heading}>
       <ToolPanelCardContent padding="none">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b p-4">
-          <h2 id={heading} className="font-semibold">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b p-3 sm:gap-3 sm:p-4">
+          <h2 ref={title} tabIndex={-1} id={heading} className="font-semibold">
             {m.attachments.replace("{count}", numbers.format(items.length))}
           </h2>
           <Button
             type="button"
-            disabled={busy}
+            variant={multiple ? "default" : "outline"}
+            aria-disabled={busy || undefined}
             onClick={downloadAll}
-            className="min-h-11 max-w-full whitespace-normal"
+            className="min-h-11 max-w-full touch-manipulation whitespace-normal aria-disabled:opacity-60"
           >
             {busy ? (
               <LoaderCircle aria-hidden="true" className="animate-spin" />
@@ -76,15 +86,15 @@ export function AttachmentResults({
             return (
               <li
                 key={file.name}
-                className="flex min-w-0 items-center gap-3 p-4"
+                className="flex min-w-0 items-start gap-2 p-3 sm:gap-3 sm:p-4"
               >
-                <Icon
-                  className="size-5 shrink-0 text-muted-foreground"
-                  aria-hidden="true"
-                />
                 <div className="min-w-0 flex-1 space-y-1">
-                  <p className="font-medium wrap-anywhere">
-                    <bdi>{file.name}</bdi>
+                  <p className="flex items-start gap-2 font-medium">
+                    <Icon
+                      className="mt-0.5 size-4 shrink-0 text-muted-foreground"
+                      aria-hidden="true"
+                    />
+                    <bdi className="min-w-0 wrap-anywhere">{file.name}</bdi>
                   </p>
                   {description && (
                     <p
@@ -94,17 +104,24 @@ export function AttachmentResults({
                       {description}
                     </p>
                   )}
-                  <p className="flex flex-wrap items-baseline gap-x-2 text-xs text-muted-foreground">
-                    <bdi>{sizeLabel(file.size, numbers)}</bdi>
+                  <p className="flex flex-wrap items-baseline gap-x-1.5 text-xs text-muted-foreground">
+                    <bdi className="whitespace-nowrap">
+                      {sizeLabel(file.size, numbers)}
+                    </bdi>
                     {source.map((location) => (
-                      <span key={location}>{location}</span>
+                      <span key={location} className="min-w-0 wrap-anywhere">
+                        <span aria-hidden="true" className="me-1.5">
+                          ·
+                        </span>
+                        {location}
+                      </span>
                     ))}
                   </p>
                 </div>
                 <Button
-                  variant="outline"
+                  variant={multiple ? "outline" : "default"}
                   type="button"
-                  className="min-h-11 shrink-0 max-sm:w-11 max-sm:px-0"
+                  className="min-h-11 shrink-0 touch-manipulation max-sm:w-11 max-sm:px-0"
                   aria-label={m.downloadFile.replace("{name}", file.name)}
                   title={m.download}
                   onClick={() => downloadBlob(file, file.name)}
