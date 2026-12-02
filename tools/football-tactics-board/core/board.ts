@@ -93,17 +93,26 @@ export function removeItem(board: Board, id: number): Board {
 }
 
 export function hitArrow(arrows: Arrow[], point: Point, tolerance: number) {
-  return arrows.findLast(({ from, to }) => {
+  let nearest: Arrow | undefined
+  let bestDistance = Infinity
+  for (let index = arrows.length - 1; index >= 0; index--) {
+    const arrow = arrows[index]!
+    const { from, to } = arrow
     const dx = to.x - from.x
     const dy = to.y - from.y
     const projection =
       ((point.x - from.x) * dx + (point.y - from.y) * dy) / (dx * dx + dy * dy)
     const t = Math.max(0, Math.min(1, projection))
-    return (
-      Math.hypot(point.x - from.x - t * dx, point.y - from.y - t * dy) <=
-      tolerance
+    const distance = Math.hypot(
+      point.x - from.x - t * dx,
+      point.y - from.y - t * dy
     )
-  })
+    if (distance <= tolerance && distance < bestDistance) {
+      nearest = arrow
+      bestDistance = distance
+    }
+  }
+  return nearest
 }
 
 const home = [

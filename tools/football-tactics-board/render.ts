@@ -13,11 +13,12 @@ export const TEAM_COLORS: Record<Team, string> = {
   home: "#204ab4",
   away: "#b92342",
 }
-export const ARROW_COLORS: Record<ArrowKind, string> = {
+const ARROW_COLORS: Record<ArrowKind, string> = {
   run: "#ffd27a",
   pass: "#fffdf3",
 }
 const FIELD_LINE = "#eef7eb"
+const BALL_RADIUS_RATIO = 0.65
 
 function circle(
   context: CanvasRenderingContext2D,
@@ -90,12 +91,50 @@ function drawPitch(context: CanvasRenderingContext2D) {
 
 export type Path = Pick<Arrow, "kind" | "from" | "to">
 
+export function visibleArrowEnd(
+  path: Path,
+  markers: readonly Marker[],
+  radius: number
+): Point {
+  const { from, to } = path
+  const length = Math.hypot(to.x - from.x, to.y - from.y)
+  if (length <= MIN_ARROW_LENGTH) return to
+  const dx = (to.x - from.x) / length
+  const dy = (to.y - from.y) / length
+  let retreat = 0
+
+  for (const marker of markers) {
+    const x = to.x - marker.point.x
+    const y = to.y - marker.point.y
+    let edge: number
+    if (marker.kind === "away") {
+      if (Math.max(Math.abs(x), Math.abs(y)) >= radius) continue
+      const horizontal = dx ? (x + Math.sign(dx) * radius) / dx : Infinity
+      const vertical = dy ? (y + Math.sign(dy) * radius) / dy : Infinity
+      edge = Math.min(horizontal, vertical)
+    } else {
+      const size = marker.kind === "ball" ? radius * BALL_RADIUS_RATIO : radius
+      if (Math.hypot(x, y) >= size) continue
+      const perpendicular = x * dy - y * dx
+      edge =
+        x * dx + y * dy + Math.sqrt(size * size - perpendicular * perpendicular)
+    }
+    retreat = Math.max(retreat, edge + 0.35)
+  }
+
+  const amount = Math.min(retreat, length - MIN_ARROW_LENGTH)
+  return { x: to.x - amount * dx, y: to.y - amount * dy }
+}
+
 function drawArrow(
   context: CanvasRenderingContext2D,
   path: Path,
-  selected: boolean
+  selected: boolean,
+  markers: Marker[],
+  radius: number
 ) {
-  const { from, to, kind } = path
+  const { from, kind } = path
+  const to = visibleArrowEnd(path, markers, radius)
   const distance = Math.hypot(to.x - from.x, to.y - from.y)
   if (distance < MIN_ARROW_LENGTH) return
   const angle = Math.atan2(to.y - from.y, to.x - from.x)
@@ -168,7 +207,7 @@ function drawMarker(
     context.stroke()
   }
   if (marker.kind === "ball") {
-    const ballRadius = radius * 0.65
+    const ballRadius = radius * BALL_RADIUS_RATIO
     circle(context, x, y, ballRadius)
     context.fillStyle = "#fffdf3"
     context.strokeStyle = "#152c22"
@@ -220,8 +259,8 @@ export function drawBoard(
   context.setTransform(scale, 0, 0, scale, PADDING * scale, PADDING * scale)
   drawPitch(context)
   for (const arrow of board.arrows)
-    drawArrow(context, arrow, selected === arrow.id)
-  if (preview) drawArrow(context, preview, true)
+    drawArrow(context, arrow, selected === arrow.id, board.markers, radius)
+  if (preview) drawArrow(context, preview, true, board.markers, radius)
   for (const marker of board.markers)
     drawMarker(context, marker, radius, selected === marker.id)
   if (anchor) {

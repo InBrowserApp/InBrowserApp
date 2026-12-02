@@ -65,10 +65,6 @@ export default function FootballTacticsBoard({
   const [error, setError] = useState(false)
   const nextId = useRef(26)
   const board = history.at(-1)!
-  const selectedItem =
-    selected !== null &&
-    (board.markers.some((marker) => marker.id === selected) ||
-      board.arrows.some((arrow) => arrow.id === selected))
 
   function commit(edit: (current: Board) => Board) {
     setHistory((past) => {
@@ -164,7 +160,7 @@ export default function FootballTacticsBoard({
             variant="outline"
             size="sm"
             className="min-h-9"
-            disabled={!selectedItem}
+            disabled={selected === null}
             onClick={() => {
               if (selected !== null) remove(selected)
             }}

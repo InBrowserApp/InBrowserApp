@@ -60,7 +60,7 @@ test("positions the same ball and skips unchanged marker edits", () => {
   expect(removeItem(first, 99)).toBe(first)
 })
 
-test("clamps drawn objects, rejects tiny arrows, and hits the most recent line first", () => {
+test("clamps drawn objects, rejects tiny arrows, and chooses the nearest line", () => {
   const line: Arrow = {
     id: 2,
     kind: "run",
@@ -76,6 +76,9 @@ test("clamps drawn objects, rejects tiny arrows, and hits the most recent line f
   expect(hitArrow(both.arrows, point(-1, 10), 2)?.id).toBe(3)
   expect(hitArrow(both.arrows, point(106, 10), 2)?.id).toBe(3)
   expect(removeItem(both, 3)).toEqual(run)
+  const parallel = { ...line, id: 4, from: point(0, 12), to: point(104, 12) }
+  expect(hitArrow([...run.arrows, parallel], point(50, 10), 3)?.id).toBe(2)
+  expect(hitArrow([...run.arrows, parallel], point(50, 11), 3)?.id).toBe(4)
 })
 
 test("starts with 11 players per side, one ball, and two demonstration paths", () => {
