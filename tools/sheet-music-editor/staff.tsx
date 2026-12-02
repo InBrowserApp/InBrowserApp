@@ -23,7 +23,7 @@ export function Staff({
 
   useEffect(() => {
     const observer = new ResizeObserver(([entry]) => {
-      setWidth(Math.max(320, Math.round(entry!.contentRect.width)))
+      setWidth(Math.max(220, Math.round(entry!.contentRect.width)))
     })
     observer.observe(container.current!)
     return () => observer.disconnect()
