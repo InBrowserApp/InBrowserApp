@@ -30,13 +30,13 @@ export default function IpaKeyboard({
 
   function insert(symbol: string) {
     const input = editor.current!
+    // Range edits bypass React's change tracking, so native edits use onInput.
     input.setRangeText(symbol, input.selectionStart, input.selectionEnd, "end")
     setText(input.value)
   }
 
   function clear() {
-    const input = editor.current!
-    input.setRangeText("", 0, input.value.length, "end")
+    editor.current!.value = ""
     setText("")
   }
 
@@ -71,7 +71,7 @@ export default function IpaKeyboard({
             spellCheck={false}
             autoCapitalize="off"
             autoCorrect="off"
-            onChange={(event) => setText(event.currentTarget.value)}
+            onInput={(event) => setText(event.currentTarget.value)}
             placeholder={messages.placeholder}
             data-placeholder-dir={dir}
             className={`field-sizing-fixed min-h-28 text-xl leading-relaxed placeholder:font-sans placeholder:text-base data-[placeholder-dir=rtl]:placeholder:text-right md:text-xl ${symbolFont}`}
@@ -122,7 +122,6 @@ export default function IpaKeyboard({
                             "{symbol}",
                             glyph
                           )}
-                          title={glyph}
                           className={`size-11 p-0 text-xl font-normal hover:border-foreground/30 ${symbolFont}`}
                           onMouseDown={(event) => event.preventDefault()}
                           onClick={() => insert(symbol)}
