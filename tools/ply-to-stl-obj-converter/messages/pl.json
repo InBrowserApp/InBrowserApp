@@ -8,6 +8,7 @@
   "converting": "Konwertowanie pliku PLY…",
   "failed": "Nie udało się odczytać pliku PLY. Wypróbuj inną kopię lub ponownie wyeksportuj model do formatu PLY.",
   "pointCloud": "Ten plik PLY zawiera chmurę punktów. Wybierz OBJ, aby zachować punkty. STL wymaga siatki z zapisanymi ścianami.",
+  "stlRange": "Niektóre współrzędne wykraczają poza zakres zapisu formatu STL. Wybierz OBJ, aby zachować pierwotne położenie punktów.",
   "useObj": "Konwertuj na OBJ",
   "ready": "Przekonwertowany plik",
   "previous": "Poprzednia konwersja",

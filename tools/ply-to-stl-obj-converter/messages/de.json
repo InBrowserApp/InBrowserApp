@@ -8,6 +8,7 @@
   "converting": "PLY-Datei wird konvertiert …",
   "failed": "Die PLY-Datei ließ sich nicht lesen. Versuche es mit einer anderen Kopie oder exportiere das Modell erneut als PLY.",
   "pointCloud": "Diese PLY-Datei enthält eine Punktwolke. Wähle OBJ, um die Punkte zu behalten. STL benötigt ein Netz mit Flächen.",
+  "stlRange": "Einige Koordinaten liegen außerhalb des Wertebereichs von STL. Wähle OBJ, um die ursprünglichen Positionen zu behalten.",
   "useObj": "In OBJ umwandeln",
   "ready": "Konvertierte Datei",
   "previous": "Vorherige Konvertierung",

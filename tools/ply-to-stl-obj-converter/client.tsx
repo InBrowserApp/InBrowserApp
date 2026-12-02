@@ -19,6 +19,10 @@ import type English from "./messages/en.json"
 
 const formats = ["stl", "obj"] as const
 
+function exampleFile() {
+  return new File([sample], "ramp-block.ply")
+}
+
 function createWorker() {
   return new Worker(new URL("./convert.worker.ts", import.meta.url), {
     type: "module",
@@ -32,7 +36,7 @@ export default function PlyConverter({
 }) {
   const formatId = useId()
   const [format, setFormat] = useState<PlyOutput>("stl")
-  const [selection, setSelection] = useState<{ file?: File }>()
+  const [source, setSource] = useState<File>()
   const [ready, setReady] = useState<{
     id: number
     blob: Blob
@@ -40,7 +44,7 @@ export default function PlyConverter({
     format: PlyOutput
   }>()
   const { result, status, run } = useMeshWorker<PlyConversion, PlyOutput>(
-    async () => new File([sample], "ramp-block.ply"),
+    async () => exampleFile(),
     createWorker,
     (file, format) => ({ file, format })
   )
@@ -50,28 +54,29 @@ export default function PlyConverter({
     setReady({ id: result.id, blob, filename: `${stem}.${format}`, format })
   }
 
-  function open(file?: File) {
-    setSelection({ file })
+  function open(file: File) {
+    setSource(file)
     void run(file, format)
   }
 
   function changeFormat(next: PlyOutput) {
     setFormat(next)
-    if (selection) void run(selection.file, next)
+    if (source) void run(source, next)
   }
 
-  const pointCloud = !status && result?.data.kind === "pointCloud"
+  const limitation =
+    !status && result && result.data.kind !== "ready" && m[result.data.kind]
   const previous = Boolean(status) || result?.id !== ready?.id
   return (
     <div className="grid min-w-0 gap-3">
       <FileDropPicker
-        name={selection?.file?.name ?? result?.file.name ?? ""}
+        name={source?.name ?? ""}
         accept=".ply"
         formats=".ply"
         icon={Box}
         labels={m}
         onFile={open}
-        example={{ label: m.example, onClick: () => open() }}
+        example={{ label: m.example, onClick: () => open(exampleFile()) }}
       />
       <fieldset className="flex min-w-0 flex-wrap items-center gap-2">
         <legend className="sr-only">{m.format}</legend>
@@ -108,10 +113,10 @@ export default function PlyConverter({
           <AlertDescription>{m.failed}</AlertDescription>
         </Alert>
       )}
-      {pointCloud && (
+      {limitation && (
         <Alert>
           <AlertDescription className="items-start">
-            <p>{m.pointCloud}</p>
+            <p>{limitation}</p>
             <Button
               variant="outline"
               size="sm"

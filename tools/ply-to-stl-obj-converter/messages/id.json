@@ -8,6 +8,7 @@
   "converting": "Mengonversi file PLY…",
   "failed": "File PLY ini tidak dapat dibaca. Coba salinan lain atau ekspor ulang model sebagai PLY.",
   "pointCloud": "File PLY ini berisi awan titik. Pilih OBJ untuk menyimpan titiknya. STL memerlukan mesh permukaan dengan muka poligon.",
+  "stlRange": "Beberapa koordinat berada di luar rentang yang dapat disimpan oleh STL. Pilih OBJ untuk mempertahankan posisi aslinya.",
   "useObj": "Konversi ke OBJ",
   "ready": "File hasil konversi",
   "previous": "Hasil konversi sebelumnya",

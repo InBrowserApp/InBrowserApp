@@ -8,6 +8,7 @@
   "converting": "Konverterar PLY-filen…",
   "failed": "Det gick inte att läsa PLY-filen. Prova en annan kopia eller exportera modellen på nytt som PLY.",
   "pointCloud": "PLY-filen innehåller ett punktmoln. Välj OBJ för att behålla punkterna. STL kräver ett nät med ytor.",
+  "stlRange": "Vissa koordinater ligger utanför det intervall som STL kan lagra. Välj OBJ för att behålla de ursprungliga positionerna.",
   "useObj": "Konvertera till OBJ",
   "ready": "Konverterad fil",
   "previous": "Föregående konvertering",

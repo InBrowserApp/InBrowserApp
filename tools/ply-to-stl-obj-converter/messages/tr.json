@@ -8,6 +8,7 @@
   "converting": "PLY dosyası dönüştürülüyor…",
   "failed": "Bu PLY dosyası okunamadı. Başka bir kopyasını deneyin veya modeli yeniden PLY olarak dışa aktarın.",
   "pointCloud": "Bu PLY dosyası bir nokta bulutu içeriyor. Noktaları korumak için OBJ’yi seçin. STL için yüzlerden oluşan bir yüzey ağı gerekir.",
+  "stlRange": "Bazı koordinatlar STL’nin saklayabileceği aralığın dışında. Özgün konumları korumak için OBJ’yi seçin.",
   "useObj": "OBJ’ye dönüştür",
   "ready": "Dönüştürülen dosya",
   "previous": "Önceki dönüştürme",

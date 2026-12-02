@@ -5,15 +5,27 @@ import { exportStl } from "./stl-export"
 
 export type PlyOutput = "stl" | "obj"
 export type PlyConversion =
-  | { kind: "pointCloud" }
+  | { kind: "pointCloud" | "stlRange" }
   | { kind: "ready"; format: PlyOutput; blob: Blob }
 
 export function convertPly(
   buffer: ArrayBuffer,
   format: PlyOutput
 ): PlyConversion {
-  const { origin, positions, normals, indices } = parsePly(buffer)
-  if (format === "stl" && !indices) return { kind: "pointCloud" }
+  const { positions, normals, indices } = parsePly(buffer, "source")
+  if (format === "stl") {
+    if (!indices) return { kind: "pointCloud" }
+    const fitsStl = (value: number) => Number.isFinite(Math.fround(value))
+    const fits = indices.every((index) => {
+      const offset = index * 3
+      return (
+        fitsStl(positions[offset]!) &&
+        fitsStl(positions[offset + 1]!) &&
+        fitsStl(positions[offset + 2]!)
+      )
+    })
+    if (!fits) return { kind: "stlRange" }
+  }
 
   const geometry = new BufferGeometry()
   geometry.setAttribute("position", new BufferAttribute(positions, 3))
@@ -22,9 +34,6 @@ export function convertPly(
 
   const model = indices ? new Mesh(geometry) : new Points(geometry)
   model.name = "PLY geometry"
-  // The PLY reader keeps offsets local for display. Restore the source basis on export.
-  model.position.fromArray(origin)
-  model.updateMatrixWorld(true)
   const blob =
     format === "stl"
       ? exportStl(model)

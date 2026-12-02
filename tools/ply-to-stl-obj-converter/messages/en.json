@@ -8,6 +8,7 @@
   "converting": "Converting PLY file…",
   "failed": "Could not read this PLY file. Try another copy or export the model as PLY again.",
   "pointCloud": "This PLY is a point cloud. Choose OBJ to keep its points. STL needs a surface mesh with faces.",
+  "stlRange": "Some coordinates are outside the range STL can store. Choose OBJ to keep the original positions.",
   "useObj": "Convert to OBJ",
   "ready": "Converted file",
   "previous": "Previous conversion",

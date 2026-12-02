@@ -8,6 +8,7 @@
   "converting": "Đang chuyển đổi tệp PLY…",
   "failed": "Không đọc được tệp PLY này. Hãy thử bản sao khác hoặc xuất lại mô hình dưới dạng PLY.",
   "pointCloud": "Đây là một đám mây điểm PLY. Chọn OBJ để giữ các điểm. STL cần lưới bề mặt gồm các đa giác.",
+  "stlRange": "Một số tọa độ vượt ngoài phạm vi giá trị mà STL có thể lưu. Hãy chọn OBJ để giữ vị trí gốc.",
   "useObj": "Chuyển sang OBJ",
   "ready": "Tệp đã chuyển đổi",
   "previous": "Kết quả chuyển đổi trước",

@@ -8,6 +8,7 @@
   "converting": "PLY-bestand wordt geconverteerd…",
   "failed": "Het PLY-bestand kon niet worden gelezen. Probeer een andere kopie of exporteer het model opnieuw als PLY.",
   "pointCloud": "Dit PLY-bestand bevat een puntenwolk. Kies OBJ om de punten te behouden. STL heeft een polygoonnet met vlakken nodig.",
+  "stlRange": "Sommige coördinaten vallen buiten het bereik dat STL kan opslaan. Kies OBJ om de oorspronkelijke posities te behouden.",
   "useObj": "Naar OBJ converteren",
   "ready": "Geconverteerd bestand",
   "previous": "Vorige conversie",
