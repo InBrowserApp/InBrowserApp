@@ -1,4 +1,5 @@
 import type { PDFPageProxy } from "pdfjs-dist"
+import { normalizeGlyphs } from "@workspace/pdf-reader/text-layout"
 import type { PageView, TextBox } from "../types"
 
 type TextContent = Awaited<ReturnType<PDFPageProxy["getTextContent"]>>
@@ -28,11 +29,12 @@ export function readTextBoxes(content: TextContent, view: PageView): TextBox[] {
       y + (d / up) * item.height
     )
     boxes.push({
-      text: item.str.trim(),
+      text: normalizeGlyphs(item.str.trim()),
       left: (Math.min(left, right) / view.width) * 100,
       right: (Math.max(left, right) / view.width) * 100,
       y: ((baseline + top) / 2 / view.height) * 100,
       height: Math.max(0.1, (Math.abs(baseline - top) / view.height) * 100),
+      ...(item.dir === "rtl" && { rtl: true }),
     })
   }
   return boxes

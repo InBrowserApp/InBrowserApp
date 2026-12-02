@@ -9,3 +9,5 @@ Consultez l’**Aperçu du tableau** pour voir comment les données s’afficher
 L’outil lit le texte sélectionnable dans la zone choisie et le répartit en lignes et en colonnes. Les tableaux à quadrillage visible ou au texte bien aligné donnent les meilleurs résultats. Pour un PDF numérisé, appliquez d’abord l’OCR afin de rendre son texte sélectionnable. Vérifiez les totaux et les identifiants dans l’aperçu avant de les utiliser dans un tableur.
 
 Vous pouvez sélectionner un autre tableau et l’exporter séparément sans rouvrir le PDF. Le PDF et les données extraites sont traités dans votre navigateur.
+
+Le fichier Excel conserve sous forme de texte les identifiants qui commencent par un zéro. Le CSV ajoute une apostrophe devant les valeurs qui ressemblent à des formules pour que les tableurs les lisent comme des données.

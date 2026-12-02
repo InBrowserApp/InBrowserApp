@@ -9,3 +9,5 @@ In het **Tabelvoorbeeld** zie je hoe de gegevens er in een spreadsheet uitzien. 
 De tool leest de selecteerbare tekst in het gekozen gebied en zet die in rijen en kolommen. Tabellen met zichtbare rasterlijnen of gelijkmatig uitgelijnde tekst werken het best. Gebruik bij een gescande PDF eerst PDF OCR om de tekst selecteerbaar te maken. Controleer totalen en identificatienummers in het voorbeeld voordat je ze in een spreadsheet gebruikt.
 
 Je kunt een andere tabel selecteren en apart exporteren zonder de PDF opnieuw te openen. Je browser verwerkt de PDF en de gegevens uit de tabel.
+
+Bij export naar Excel blijven identificatienummers met voorloopnullen tekst. De CSV-export zet een apostrof voor tekst die op een formule lijkt, zodat spreadsheetprogramma’s die als gewone gegevens inlezen.

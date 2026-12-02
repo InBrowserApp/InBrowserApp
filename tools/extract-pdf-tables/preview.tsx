@@ -4,10 +4,14 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { ImageCrop } from "@workspace/ui/components/ui/image-crop"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ChevronLeft, ChevronRight, LoaderCircle } from "@workspace/ui/icons"
+import { cn } from "@workspace/ui/lib/utils"
 import type { Area, Messages } from "./types"
 import type { TablePage } from "./pdf"
 
-export const wholePage: Area = { x: 0, y: 0, width: 100, height: 100 }
+const wholePage: Area = { x: 0, y: 0, width: 100, height: 100 }
+
+// Keep the handles operable while a drag inside the whole page starts a new box.
+const wholePageCrop = String.raw`[&_.ReactCrop\_\_crop-selection]:pointer-events-none pointer-fine:[&_.ReactCrop\_\_drag-bar]:pointer-events-auto pointer-fine:[&_.ReactCrop\_\_drag-handle]:pointer-events-auto`
 
 export function Preview({
   page,
@@ -29,6 +33,7 @@ export function Preview({
   onSelect: (area: Area) => void
 }) {
   const [draft, setDraft] = useState<Area>()
+  const area = draft ?? selection
   const mount = useCallback(
     (element: HTMLDivElement | null) => {
       if (element && current) element.replaceChildren(current.canvas)
@@ -78,12 +83,12 @@ export function Preview({
             }}
           >
             <ImageCrop
-              className="block w-full"
-              crop={
-                draft || selection
-                  ? { unit: "%", ...(draft ?? selection!) }
-                  : undefined
-              }
+              className={cn(
+                "block w-full",
+                current.boxes.length > 0 && "touch-none",
+                area?.width === 100 && area.height === 100 && wholePageCrop
+              )}
+              crop={area && { unit: "%", ...area }}
               disabled={!current.boxes.length}
               ariaLabels={{
                 cropArea: messages.moveSelection,

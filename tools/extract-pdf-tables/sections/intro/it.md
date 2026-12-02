@@ -9,3 +9,5 @@ Controlla l’**Anteprima della tabella** per vedere come appariranno i dati nel
 Lo strumento legge il testo selezionabile nell’area scelta e lo raggruppa in righe e colonne. Le tabelle con una griglia visibile o con testo ben allineato danno i risultati migliori. Se il PDF è una scansione, applica prima l’OCR per rendere il testo selezionabile. Verifica i totali e gli identificativi nell’anteprima prima di usarli in un foglio di calcolo.
 
 Puoi selezionare un’altra tabella ed esportarla a parte senza riaprire il PDF. Il PDF e i dati estratti vengono elaborati nel tuo browser.
+
+Il file Excel conserva come testo gli identificativi che iniziano con uno zero. Il CSV aggiunge un apostrofo davanti ai valori che assomigliano a formule, così i fogli di calcolo li leggono come dati.

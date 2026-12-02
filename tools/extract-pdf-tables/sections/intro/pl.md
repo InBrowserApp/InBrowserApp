@@ -9,3 +9,5 @@ Sprawdź w sekcji **Podgląd tabeli**, jak dane będą wyglądać w arkuszu kalk
 Narzędzie odczytuje tekst, który można zaznaczyć w wybranym obszarze, i układa go w wiersze i kolumny. Najlepiej działają tabele z widoczną siatką lub równo ułożonym tekstem. Jeśli pracujesz ze skanem, najpierw rozpoznaj tekst za pomocą narzędzia OCR PDF. Przed użyciem danych w arkuszu sprawdź w podglądzie sumy i identyfikatory.
 
 Jeśli chcesz wyeksportować kolejną tabelę, zaznacz ją w tym samym PDF-ie. PDF i wyodrębnione dane są przetwarzane w Twojej przeglądarce.
+
+W pliku Excel identyfikatory z zerami wiodącymi są zapisywane jako tekst. Podczas eksportu do CSV przed tekstem przypominającym formułę dodawany jest apostrof, dzięki czemu arkusze kalkulacyjne odczytują go jako dane.

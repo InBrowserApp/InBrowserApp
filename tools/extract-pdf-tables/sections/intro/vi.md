@@ -9,3 +9,5 @@ Trong phần **Xem trước bảng**, hãy kiểm tra dữ liệu sẽ hiển th
 Công cụ đọc phần văn bản có thể chọn trong vùng đã khoanh rồi sắp xếp thành các hàng và cột. Bảng có đường kẻ rõ hoặc văn bản căn đều thường cho kết quả tốt nhất. Với bản quét PDF, hãy chạy OCR trước để có thể chọn văn bản. Kiểm tra tổng số và mã định danh trong bản xem trước rồi mới dùng dữ liệu trong bảng tính.
 
 Bạn có thể chọn bảng khác và xuất riêng mà không cần mở lại tệp PDF. Tệp PDF và dữ liệu trích xuất được xử lý trong trình duyệt.
+
+Trong tệp Excel, các mã bắt đầu bằng số 0 được giữ dưới dạng văn bản. Khi xuất CSV, công cụ thêm một dấu nháy đơn (`'`) vào đầu văn bản có dạng công thức để ứng dụng bảng tính có thể đọc nội dung đó như dữ liệu.

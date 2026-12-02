@@ -30,6 +30,13 @@ test("reads positioned Unicode text in the same coordinates as the PDF preview",
         transform: [10, 0, 0, 10, 12, 70],
       },
       { str: "–", width: 0, height: 0, transform: [0, 0, 0, 0, 50, 50] },
+      {
+        str: "ﻋ",
+        dir: "rtl",
+        width: 5,
+        height: 8,
+        transform: [10, 0, 0, 10, 60, 70],
+      },
     ],
   } as unknown as Content
   const viewport = {
@@ -40,6 +47,7 @@ test("reads positioned Unicode text in the same coordinates as the PDF preview",
   expect(readTextBoxes(content, viewport)).toEqual([
     { text: "支出", left: 12, right: 36, y: 26, height: 8 },
     { text: "–", left: 50, right: 50, y: 50, height: 0.1 },
+    { text: "ع", left: 60, right: 65, y: 26, height: 8, rtl: true },
   ])
 })
 
@@ -108,6 +116,103 @@ test("keeps tightly spaced words in the same cell", () => {
   const columns = suggestColumns(text, area, noGrid)
   expect(columns).toEqual([])
   expect(buildTable(text, columns, noGrid)).toEqual([["Fiscal year"]])
+})
+
+test("preserves a sparse middle column instead of merging adjacent gaps", () => {
+  const text = [
+    box("Item", 10, 25, 16),
+    box("Qty", 41, 52, 16),
+    box("Total", 72, 86, 16),
+    box("Case", 10, 24, 27),
+    box("2", 46, 49, 27),
+    box("12", 72, 80, 27),
+    box("Kit", 10, 22, 39),
+    box("8", 72, 77, 39),
+    box("Towel", 10, 24, 51),
+    box("3", 72, 76, 51),
+  ]
+  const columns = suggestColumns(text, area, noGrid)
+  expect(columns).toHaveLength(2)
+  expect(buildTable(text, columns, noGrid)).toEqual([
+    ["Item", "Qty", "Total"],
+    ["Case", "2", "12"],
+    ["Kit", "", "8"],
+    ["Towel", "", "3"],
+  ])
+})
+
+test("separates merged runs across dividers and joins styled decimals and RTL glyphs", () => {
+  const text = [
+    box("Item Qty", 10, 65, 20),
+    box("31", 62, 69, 20),
+    box(".", 69.01, 70, 20),
+    box("70", 70, 89, 20),
+    { ...box("كم ١", 10, 65, 44), rtl: true },
+    box("EUR", 66, 71, 44),
+    { ...box("ع", 73, 77, 44), rtl: true },
+    { ...box("م", 77, 80, 44), rtl: true },
+  ]
+  expect(buildTable(text, [39, 64], noGrid)).toEqual([
+    ["Item", "Qty", "31.70"],
+    ["١", "كم", "مع EUR"],
+  ])
+})
+
+test("preserves empty ruled cells and rows while splitting records inside a ledger band", () => {
+  const grid = { columns: [5, 35, 65, 95], rows: [9, 30, 78, 88] }
+  const text = [
+    box("Item", 42, 56, 18),
+    box("Amount", 73, 87, 18),
+    box("Cleaning", 42, 60, 38),
+    box("4", 73, 80, 38),
+    box("Supplies", 42, 62, 51),
+    box("11", 73, 82, 51),
+    box("Equipment", 42, 62, 65),
+    box("23", 73, 80, 65),
+    box("Hire", 42, 52, 72),
+  ]
+  const columns = suggestColumns(text, area, grid)
+  expect(columns).toEqual([35, 65])
+  expect(buildTable(text, columns, grid)).toEqual([
+    ["", "Item", "Amount"],
+    ["", "Cleaning", "4"],
+    ["", "Supplies", "11"],
+    ["", "Equipment\nHire", "23"],
+    ["", "", ""],
+  ])
+})
+
+test("preserves the surrounding LTR order when an inline RTL word has many glyph runs", () => {
+  const text = [
+    box("INV", 10, 18, 20),
+    ...["ة", "ز", "ه", "ج", "أ", "ل", "ا"].map((glyph, index) => ({
+      ...box(glyph, 21 + index * 2, 23 + index * 2, 20),
+      rtl: true,
+    })),
+    box("24", 44, 52, 20),
+  ]
+  expect(buildTable(text, [], noGrid)).toEqual([["INV الأجهزة 24"]])
+})
+
+test("keeps two wrapped columns together within a ruled row", () => {
+  const grid = { columns: [5, 45, 95], rows: [10, 23, 52, 78] }
+  const text = [
+    box("Company", 10, 30, 17),
+    box("Address", 55, 80, 17),
+    { ...box("Rockwood", 10, 32, 31), height: 6 },
+    { ...box("210 River Avenue", 55, 87, 31), height: 6 },
+    { ...box("Services", 10, 30, 41), height: 6 },
+    { ...box("Suite 14", 55, 77, 41), height: 6 },
+    box("Hillside", 10, 30, 58),
+    box("West Street", 55, 84, 58),
+    box("Electric", 10, 29, 64),
+    box("Floor 2", 55, 75, 64),
+  ]
+  expect(buildTable(text, [45], grid)).toEqual([
+    ["Company", "Address"],
+    ["Rockwood\nServices", "210 River Avenue\nSuite 14"],
+    ["Hillside\nElectric", "West Street\nFloor 2"],
+  ])
 })
 
 test("discards thick background bars and detects rules in large selections", () => {

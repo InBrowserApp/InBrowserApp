@@ -32,6 +32,11 @@ export function TablePanel({
   onColumns: (columns: number[] | undefined) => void
   onExport: (format: Format) => void
 }) {
+  const downloads = [
+    { format: "xlsx", label: messages.downloadExcel, variant: "default" },
+    { format: "csv", label: messages.downloadCsv, variant: "outline" },
+  ] as const
+
   return (
     <Card className="min-w-0 gap-4 py-4">
       <CardHeader className="px-4">
@@ -43,12 +48,12 @@ export function TablePanel({
             <div
               role="region"
               aria-label={messages.tablePreview}
-              className="max-h-[34rem] overflow-auto rounded-lg border"
+              // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling in the table preview.
+              tabIndex={0}
+              dir="ltr"
+              className="max-h-[34rem] overflow-auto rounded-lg border focus-visible:outline-2 focus-visible:outline-ring"
             >
-              <table
-                dir="ltr"
-                className="min-w-full border-separate border-spacing-0 text-sm"
-              >
+              <table className="min-w-full border-separate border-spacing-0 text-sm">
                 <tbody>
                   {rows.map((row, index) => (
                     <tr key={index} className="odd:bg-muted/35">
@@ -67,33 +72,23 @@ export function TablePanel({
               </table>
             </div>
             <div className="flex flex-wrap gap-2">
-              <Button
-                type="button"
-                disabled={Boolean(saving)}
-                onClick={() => onExport("xlsx")}
-                className="min-h-10"
-              >
-                {saving === "xlsx" ? (
-                  <LoaderCircle className="animate-spin" aria-hidden="true" />
-                ) : (
-                  <Download data-icon="inline-start" aria-hidden="true" />
-                )}
-                {messages.downloadExcel}
-              </Button>
-              <Button
-                type="button"
-                variant="outline"
-                disabled={Boolean(saving)}
-                onClick={() => onExport("csv")}
-                className="min-h-10"
-              >
-                {saving === "csv" ? (
-                  <LoaderCircle className="animate-spin" aria-hidden="true" />
-                ) : (
-                  <Download data-icon="inline-start" aria-hidden="true" />
-                )}
-                {messages.downloadCsv}
-              </Button>
+              {downloads.map(({ format, label, variant }) => (
+                <Button
+                  key={format}
+                  type="button"
+                  variant={variant}
+                  disabled={Boolean(saving)}
+                  onClick={() => onExport(format)}
+                  className="min-h-10"
+                >
+                  {saving === format ? (
+                    <LoaderCircle className="animate-spin" aria-hidden="true" />
+                  ) : (
+                    <Download data-icon="inline-start" aria-hidden="true" />
+                  )}
+                  {label}
+                </Button>
+              ))}
             </div>
             {exportError && (
               <p role="alert" className="text-sm text-destructive">

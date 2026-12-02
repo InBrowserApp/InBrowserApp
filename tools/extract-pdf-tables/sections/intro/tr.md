@@ -9,3 +9,5 @@ Verilerin elektronik tabloda nasıl görüneceğini **Tablo önizlemesi** bölü
 Araç, seçtiğiniz alandaki seçilebilir metni okuyup satır ve sütunlara ayırır. Izgara çizgileri görünen veya metni düzgün hizalanmış tablolar daha iyi sonuç verir. PDF taranmışsa önce PDF OCR ile metni seçilebilir hâle getirin. Verileri elektronik tabloda kullanmadan önce önizlemede toplamları ve kimlik numaralarını kontrol edin.
 
 PDF’yi yeniden açmaya gerek kalmadan başka bir tablo seçip ayrı olarak dışa aktarabilirsiniz. PDF dosyanız ve çıkarılan veriler tarayıcınızda işlenir.
+
+Excel dosyasında başında sıfır bulunan kimlik numaraları metin olarak saklanır. CSV’ye aktarılırken formüle benzeyen metnin başına kesme işareti eklenir. Böylece elektronik tablo uygulamaları bu metni veri olarak okuyabilir.

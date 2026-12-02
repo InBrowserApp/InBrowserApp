@@ -9,3 +9,5 @@ Consulta la **Vista previa de la tabla** para ver cómo quedarán los datos en u
 La herramienta lee el texto seleccionable dentro del área elegida y lo agrupa en filas y columnas. Las tablas con una cuadrícula visible o con texto bien alineado son las más fáciles de extraer. Si el PDF está escaneado, aplica primero OCR al PDF para que puedas seleccionar el texto. Revisa los totales y los identificadores en la vista previa antes de usarlos en una hoja de cálculo.
 
 Puedes seleccionar otra tabla y exportarla por separado sin volver a abrir el PDF. El PDF y los datos extraídos se procesan en tu navegador.
+
+El archivo de Excel guarda como texto los identificadores que empiezan por cero. El CSV añade un apóstrofo delante de los valores que parecen fórmulas para que las aplicaciones de hoja de cálculo los abran como datos.

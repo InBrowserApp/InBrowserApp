@@ -11,5 +11,6 @@ export type TextBox = {
   right: number
   y: number
   height: number
+  rtl?: boolean
 }
 export type Grid = { columns: number[]; rows: number[] }

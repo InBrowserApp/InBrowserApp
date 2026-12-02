@@ -7,6 +7,7 @@ test("writes a spreadsheet-safe, quoted UTF-8 CSV", async () => {
     [
       ["部門", "Name, Inc.", 'Clause "a"', "line\nnext", ""],
       ["=A1", "-12.50", "00018", "+SUM(B1)", "@handle"],
+      ["-1,234.56", "-", "+42.00", "+44 20 7000 0000", ""],
     ],
     "csv"
   )
@@ -16,7 +17,7 @@ test("writes a spreadsheet-safe, quoted UTF-8 CSV", async () => {
       await blob.arrayBuffer()
     )
   ).toBe(
-    '\ufeff部門,"Name, Inc.","Clause ""a""","line\nnext",\r\n\'=A1,-12.50,00018,\'+SUM(B1),\'@handle\r\n'
+    '\ufeff部門,"Name, Inc.","Clause ""a""","line\nnext",\r\n\'=A1,-12.50,00018,\'+SUM(B1),\'@handle\r\n"-1,234.56",-,+42.00,\'+44 20 7000 0000,\r\n'
   )
 })
 
@@ -25,6 +26,7 @@ test("writes real Excel cells without losing leading zeros, long IDs or Unicode 
     [
       ["项目", "Qty", "Code", "Reference", "Formula-like text"],
       ["取扱説明書", "-12.50", "00018", "12345678901234567", "=A1"],
+      ["Case", "2", "", "", ""],
     ],
     "xlsx"
   )
@@ -33,5 +35,7 @@ test("writes real Excel cells without losing leading zeros, long IDs or Unicode 
   expect(utils.sheet_to_json(sheet, { header: 1, raw: true })).toEqual([
     ["项目", "Qty", "Code", "Reference", "Formula-like text"],
     ["取扱説明書", -12.5, "00018", "12345678901234567", "=A1"],
+    ["Case", 2, "", "", ""],
   ])
+  expect(sheet.B2.w).toBe("-12.50")
 })

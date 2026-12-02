@@ -9,3 +9,5 @@ Under **Forhåndsvisning av tabellen** ser du hvordan dataene vil se ut i et reg
 Verktøyet leser tekst som kan merkes i området du velger, og ordner den i rader og kolonner. Tabeller med tydelige rutenett eller tekst som er jevnt justert, fungerer best. Hvis PDF-filen er skannet, bruker du PDF-OCR først for å gjøre teksten mulig å merke. Kontroller summer og identifikatorer i forhåndsvisningen før du bruker dem i et regneark.
 
 Du kan velge en annen tabell og eksportere den separat uten å åpne PDF-filen på nytt. PDF-filen og dataene fra tabellen behandles i nettleseren.
+
+I Excel-filen lagres identifikatorer med innledende nuller som tekst. CSV-eksporten setter en apostrof foran tekst som ligner på en formel, slik at regnearkprogrammer kan lese den som data.

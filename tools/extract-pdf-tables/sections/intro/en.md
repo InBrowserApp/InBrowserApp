@@ -9,3 +9,5 @@ Check the **Table preview** to see how the data will look in a spreadsheet. If t
 The tool reads selectable text in the area you choose and groups it into rows and columns. Tables with visible grid lines or consistently aligned text work best. If the PDF is a scan, make its text selectable with PDF OCR first. Review totals and identifiers in the preview before you use them in a spreadsheet.
 
 You can select another table and export it separately without reopening the PDF. The PDF and extracted data are processed in your browser.
+
+Excel keeps identifiers with leading zeros as text. CSV adds a leading apostrophe to formula-like text so spreadsheet apps can open it as data.

@@ -9,3 +9,5 @@ In der **Tabellenvorschau** siehst du, wie die Daten in einer Tabellenkalkulatio
 Das Werkzeug liest markierbaren Text im gewählten Bereich und ordnet ihn in Zeilen und Spalten an. Tabellen mit sichtbaren Rasterlinien oder gleichmäßig ausgerichtetem Text eignen sich am besten. Verwende bei gescannten PDFs zuerst PDF-OCR, damit der Text markierbar wird. Prüfe Summen und Kennnummern in der Vorschau, bevor du sie in einer Tabellenkalkulation verwendest.
 
 Du kannst eine weitere Tabelle auswählen und separat exportieren, ohne die PDF erneut zu öffnen. Die PDF und die extrahierten Daten werden in deinem Browser verarbeitet.
+
+Beim Excel-Export bleiben Kennnummern mit führenden Nullen als Text erhalten. Der CSV-Export setzt einen Apostroph vor Text, der wie eine Formel aussieht. So können Tabellenkalkulationen den Text als Daten einlesen.

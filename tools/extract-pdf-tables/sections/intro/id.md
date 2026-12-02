@@ -9,3 +9,5 @@ Periksa **Pratinjau tabel** untuk melihat bagaimana data akan tampil di spreadsh
 Alat ini membaca teks yang dapat dipilih di area yang Anda tandai, lalu menyusunnya menjadi baris dan kolom. Hasilnya lebih baik jika tabel memiliki garis pemisah yang terlihat atau teksnya sejajar secara konsisten. Jika PDF merupakan hasil pindai, jalankan OCR terlebih dahulu agar teksnya dapat dipilih. Periksa total dan kode pengenal di pratinjau sebelum menggunakannya di spreadsheet.
 
 Anda dapat memilih tabel lain dan mengekspornya secara terpisah tanpa perlu membuka ulang PDF. PDF dan data yang diekstrak diproses di browser Anda.
+
+File Excel menyimpan kode pengenal yang diawali nol sebagai teks. Pada file CSV, tanda petik tunggal ditambahkan di depan teks yang menyerupai rumus agar aplikasi spreadsheet dapat membukanya sebagai data.

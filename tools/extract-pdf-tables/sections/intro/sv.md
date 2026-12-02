@@ -9,3 +9,5 @@ I **Förhandsvisning av tabellen** ser du hur uppgifterna kommer att se ut i ett
 Verktyget läser text som går att markera i det valda området och delar in den i rader och kolumner. Tabeller med synliga rutnätslinjer eller jämnt justerad text fungerar bäst. Om PDF-filen är skannad kan du först göra texten markerbar med PDF OCR. Kontrollera totalsummor och identifierare i förhandsvisningen innan du använder dem i ett kalkylblad.
 
 Du kan markera en annan tabell och exportera den separat utan att öppna PDF-filen igen. PDF-filen och tabelluppgifterna bearbetas i webbläsaren.
+
+I Excel-filen sparas identifierare med inledande nollor som text. Vid CSV-export sätts en apostrof före text som ser ut som en formel, så att kalkylprogram kan läsa den som data.

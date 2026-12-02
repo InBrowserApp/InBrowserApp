@@ -75,7 +75,7 @@ function lineText(line: Line) {
     .trim()
 }
 
-function normalizeGlyphs(text: string) {
+export function normalizeGlyphs(text: string) {
   // Unshape presentation forms without changing symbols such as ² or ½.
   return text.replace(
     /[\u2e80-\u2fdf\uf900-\ufaff\ufb50-\ufdff\ufe70-\ufefc]/g,
