@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "Kalkulator Plot Bode RC / RLC",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "Ujian Kadar Segar Semula Skrin",
     slug: "refresh-rate-test",

@@ -1,0 +1,32 @@
+{
+  "circuit": "מעגל המסנן",
+  "filter": "מסנן",
+  "filters": {
+    "rcLow": "מעביר נמוכים (RC)",
+    "rcHigh": "מעביר גבוהים (RC)",
+    "rlcLow": "מעביר נמוכים (RLC)",
+    "rlcBand": "מעביר פס (RLC)",
+    "rlcHigh": "מעביר גבוהים (RLC)"
+  },
+  "resistance": "התנגדות",
+  "capacitance": "קיבול",
+  "inductance": "השראות",
+  "unit": "יחידת מידה עבור {quantity}",
+  "outputAcross": "מתח מוצא על פני {symbol}",
+  "reset": "איפוס",
+  "invalidComponent": "הזינו ערכים חיוביים לכל הרכיבים במעגל.",
+  "calculationRange": "ערכי הרכיבים נמצאים מחוץ לטווח החישוב.",
+  "cutoff": "תדר חיתוך",
+  "resonance": "תדר תהודה",
+  "qualityFactor": "מקדם האיכות Q",
+  "bandwidth": "רוחב פס ב־\u2066−3 dB\u2069",
+  "response": "תגובת תדר",
+  "magnitude": "הגבר (dB)",
+  "phase": "מופע (°)",
+  "frequency": "תדר",
+  "atFrequency": "קריאה בתדר נבחר",
+  "marker": "סמן תדר",
+  "goToCorner": "לתדר החיתוך",
+  "goToResonance": "לתדר התהודה",
+  "invalidFrequency": "הזינו תדר חיובי כדי לראות את ההגבר והמופע."
+}

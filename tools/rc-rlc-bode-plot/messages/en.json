@@ -1,0 +1,32 @@
+{
+  "circuit": "Filter circuit",
+  "filter": "Filter",
+  "filters": {
+    "rcLow": "RC low-pass",
+    "rcHigh": "RC high-pass",
+    "rlcLow": "RLC low-pass",
+    "rlcBand": "RLC band-pass",
+    "rlcHigh": "RLC high-pass"
+  },
+  "resistance": "Resistance",
+  "capacitance": "Capacitance",
+  "inductance": "Inductance",
+  "unit": "Unit for {quantity}",
+  "outputAcross": "Output across {symbol}",
+  "reset": "Reset",
+  "invalidComponent": "Enter positive values for all circuit components.",
+  "calculationRange": "The component values are outside the calculation range.",
+  "cutoff": "Cutoff frequency",
+  "resonance": "Resonant frequency",
+  "qualityFactor": "Quality factor Q",
+  "bandwidth": "−3 dB bandwidth",
+  "response": "Frequency response",
+  "magnitude": "Gain (dB)",
+  "phase": "Phase (°)",
+  "frequency": "Frequency",
+  "atFrequency": "Read at frequency",
+  "marker": "Frequency marker",
+  "goToCorner": "Use cutoff",
+  "goToResonance": "Use resonance",
+  "invalidFrequency": "Enter a positive frequency to see the gain and phase."
+}

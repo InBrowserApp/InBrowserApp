@@ -1,0 +1,32 @@
+{
+  "circuit": "Litar penapis",
+  "filter": "Penapis",
+  "filters": {
+    "rcLow": "RC laluan rendah",
+    "rcHigh": "RC laluan tinggi",
+    "rlcLow": "RLC laluan rendah",
+    "rlcBand": "RLC laluan jalur",
+    "rlcHigh": "RLC laluan tinggi"
+  },
+  "resistance": "Rintangan",
+  "capacitance": "Kapasitans",
+  "inductance": "Kearuhan",
+  "unit": "Unit bagi {quantity}",
+  "outputAcross": "Keluaran merentasi {symbol}",
+  "reset": "Tetapkan semula",
+  "invalidComponent": "Masukkan nilai positif untuk semua komponen litar.",
+  "calculationRange": "Nilai komponen berada di luar julat pengiraan.",
+  "cutoff": "Frekuensi potongan",
+  "resonance": "Frekuensi resonans",
+  "qualityFactor": "Faktor kualiti Q",
+  "bandwidth": "Lebar jalur −3 dB",
+  "response": "Sambutan frekuensi",
+  "magnitude": "Gandaan (dB)",
+  "phase": "Fasa (°)",
+  "frequency": "Frekuensi",
+  "atFrequency": "Bacaan pada frekuensi pilihan",
+  "marker": "Penanda frekuensi",
+  "goToCorner": "Guna frekuensi potongan",
+  "goToResonance": "Guna frekuensi resonans",
+  "invalidFrequency": "Masukkan frekuensi positif untuk melihat gandaan dan fasa."
+}

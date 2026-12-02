@@ -1,0 +1,32 @@
+{
+  "circuit": "Filterschakeling",
+  "filter": "Filter",
+  "filters": {
+    "rcLow": "RC-laagdoorlaatfilter",
+    "rcHigh": "RC-hoogdoorlaatfilter",
+    "rlcLow": "RLC-laagdoorlaatfilter",
+    "rlcBand": "RLC-banddoorlaatfilter",
+    "rlcHigh": "RLC-hoogdoorlaatfilter"
+  },
+  "resistance": "Weerstand",
+  "capacitance": "Capaciteit",
+  "inductance": "Inductantie",
+  "unit": "Eenheid voor {quantity}",
+  "outputAcross": "Uitgangsspanning over {symbol}",
+  "reset": "Terugzetten",
+  "invalidComponent": "Voer voor alle onderdelen een positieve waarde in.",
+  "calculationRange": "De waarden van de onderdelen vallen buiten het rekenbereik.",
+  "cutoff": "Afsnijfrequentie",
+  "resonance": "Resonantiefrequentie",
+  "qualityFactor": "Kwaliteitsfactor Q",
+  "bandwidth": "Bandbreedte bij −3 dB",
+  "response": "Frequentierespons",
+  "magnitude": "Versterking (dB)",
+  "phase": "Fase (°)",
+  "frequency": "Frequentie",
+  "atFrequency": "Aflezen bij een frequentie",
+  "marker": "Frequentiemarkering",
+  "goToCorner": "Gebruik afsnijfrequentie",
+  "goToResonance": "Gebruik resonantiefrequentie",
+  "invalidFrequency": "Voer een positieve frequentie in om de versterking en fase te zien."
+}

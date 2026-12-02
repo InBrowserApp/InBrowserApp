@@ -1,0 +1,4 @@
+{
+  "name": "Bode-Diagramm-Rechner für RC- und RLC-Filter",
+  "description": "Zeichnen Sie Verstärkung und Phase von RC-Filtern und RLC-Reihenschaltungen. Geben Sie Widerstand, Kapazität und Induktivität ein, um Grenzfrequenz, Resonanz und Verstärkung bei einer beliebigen Frequenz zu ermitteln."
+}

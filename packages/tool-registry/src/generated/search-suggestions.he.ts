@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "מחשבון דיאגרמות בודה למסנני RC ו־RLC",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "בדיקת קצב הרענון של המסך",
     slug: "refresh-rate-test",

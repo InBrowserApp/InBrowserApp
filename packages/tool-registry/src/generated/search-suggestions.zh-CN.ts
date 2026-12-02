@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "RC / RLC 波特图计算器",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "屏幕刷新率测试",
     slug: "refresh-rate-test",

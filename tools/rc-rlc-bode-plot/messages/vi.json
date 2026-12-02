@@ -1,0 +1,32 @@
+{
+  "circuit": "Mạch lọc",
+  "filter": "Bộ lọc",
+  "filters": {
+    "rcLow": "RC thông thấp",
+    "rcHigh": "RC thông cao",
+    "rlcLow": "RLC thông thấp",
+    "rlcBand": "RLC thông dải",
+    "rlcHigh": "RLC thông cao"
+  },
+  "resistance": "Điện trở",
+  "capacitance": "Điện dung",
+  "inductance": "Điện cảm",
+  "unit": "Đơn vị của {quantity}",
+  "outputAcross": "Lấy điện áp ra ở hai đầu {symbol}",
+  "reset": "Đặt lại",
+  "invalidComponent": "Hãy nhập giá trị dương cho mọi linh kiện trong mạch.",
+  "calculationRange": "Giá trị linh kiện nằm ngoài phạm vi tính toán.",
+  "cutoff": "Tần số cắt",
+  "resonance": "Tần số cộng hưởng",
+  "qualityFactor": "Hệ số phẩm chất Q",
+  "bandwidth": "Băng thông −3 dB",
+  "response": "Đáp ứng tần số",
+  "magnitude": "Độ lợi (dB)",
+  "phase": "Pha (°)",
+  "frequency": "Tần số",
+  "atFrequency": "Giá trị tại tần số đã chọn",
+  "marker": "Vạch đánh dấu tần số",
+  "goToCorner": "Dùng tần số cắt",
+  "goToResonance": "Dùng tần số cộng hưởng",
+  "invalidFrequency": "Hãy nhập tần số dương để xem độ lợi và pha."
+}

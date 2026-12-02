@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "เครื่องมือวาดแผนภาพโบด RC / RLC",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "ทดสอบอัตรารีเฟรชหน้าจอ",
     slug: "refresh-rate-test",

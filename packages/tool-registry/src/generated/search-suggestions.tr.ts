@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "RC / RLC Bode Diyagramı Hesaplayıcısı",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "Ekran Yenileme Hızı Testi",
     slug: "refresh-rate-test",

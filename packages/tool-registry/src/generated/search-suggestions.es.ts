@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "Calculadora de diagramas de Bode RC y RLC",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "Prueba de frecuencia de actualización",
     slug: "refresh-rate-test",

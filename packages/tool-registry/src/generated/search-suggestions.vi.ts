@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "Công cụ vẽ đồ thị Bode RC / RLC",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "Kiểm tra tần số quét màn hình",
     slug: "refresh-rate-test",

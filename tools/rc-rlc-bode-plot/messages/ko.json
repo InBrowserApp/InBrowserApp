@@ -1,0 +1,32 @@
+{
+  "circuit": "필터 회로",
+  "filter": "필터",
+  "filters": {
+    "rcLow": "RC 저역 통과",
+    "rcHigh": "RC 고역 통과",
+    "rlcLow": "RLC 저역 통과",
+    "rlcBand": "RLC 대역 통과",
+    "rlcHigh": "RLC 고역 통과"
+  },
+  "resistance": "저항값",
+  "capacitance": "정전 용량",
+  "inductance": "인덕턴스",
+  "unit": "{quantity} 단위",
+  "outputAcross": "{symbol} 양단에서 출력 측정",
+  "reset": "초기화",
+  "invalidComponent": "모든 회로 부품에 양수 값을 입력하세요.",
+  "calculationRange": "부품의 값이 계산 범위를 벗어났습니다.",
+  "cutoff": "차단 주파수",
+  "resonance": "공진 주파수",
+  "qualityFactor": "품질 계수 Q",
+  "bandwidth": "−3 dB 대역폭",
+  "response": "주파수 응답",
+  "magnitude": "이득 (dB)",
+  "phase": "위상 (°)",
+  "frequency": "주파수",
+  "atFrequency": "지정 주파수에서의 값",
+  "marker": "주파수 마커",
+  "goToCorner": "차단 주파수 사용",
+  "goToResonance": "공진 주파수 사용",
+  "invalidFrequency": "이득과 위상을 보려면 양수 주파수를 입력하세요."
+}

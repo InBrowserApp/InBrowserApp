@@ -1,0 +1,32 @@
+{
+  "circuit": "フィルター回路",
+  "filter": "フィルター",
+  "filters": {
+    "rcLow": "RC ローパス",
+    "rcHigh": "RC ハイパス",
+    "rlcLow": "RLC ローパス",
+    "rlcBand": "RLC バンドパス",
+    "rlcHigh": "RLC ハイパス"
+  },
+  "resistance": "抵抗値",
+  "capacitance": "静電容量",
+  "inductance": "インダクタンス",
+  "unit": "{quantity}の単位",
+  "outputAcross": "出力は {symbol} の両端電圧",
+  "reset": "リセット",
+  "invalidComponent": "各部品に正の値を入力してください。",
+  "calculationRange": "部品の値が計算できる範囲を超えています。",
+  "cutoff": "遮断周波数",
+  "resonance": "共振周波数",
+  "qualityFactor": "Q 値",
+  "bandwidth": "−3 dB 帯域幅",
+  "response": "周波数応答",
+  "magnitude": "利得 (dB)",
+  "phase": "位相 (°)",
+  "frequency": "周波数",
+  "atFrequency": "指定周波数での値",
+  "marker": "周波数マーカー",
+  "goToCorner": "遮断周波数を使う",
+  "goToResonance": "共振周波数を使う",
+  "invalidFrequency": "利得と位相を確認するには、正の周波数を入力してください。"
+}

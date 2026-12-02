@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "Bode-diagram for RC- og RLC-filtre",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "Test av skjermens oppdateringsfrekvens",
     slug: "refresh-rate-test",

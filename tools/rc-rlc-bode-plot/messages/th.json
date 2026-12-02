@@ -1,0 +1,32 @@
+{
+  "circuit": "วงจรกรอง",
+  "filter": "ตัวกรอง",
+  "filters": {
+    "rcLow": "RC ผ่านความถี่ต่ำ",
+    "rcHigh": "RC ผ่านความถี่สูง",
+    "rlcLow": "RLC ผ่านความถี่ต่ำ",
+    "rlcBand": "RLC ผ่านแถบความถี่",
+    "rlcHigh": "RLC ผ่านความถี่สูง"
+  },
+  "resistance": "ความต้านทาน",
+  "capacitance": "ความจุไฟฟ้า",
+  "inductance": "ความเหนี่ยวนำ",
+  "unit": "หน่วยของ{quantity}",
+  "outputAcross": "วัดเอาต์พุตคร่อม {symbol}",
+  "reset": "คืนค่าเริ่มต้น",
+  "invalidComponent": "ป้อนค่าที่มากกว่า 0 สำหรับอุปกรณ์ทุกตัวในวงจร",
+  "calculationRange": "ค่าอุปกรณ์อยู่นอกช่วงที่คำนวณได้",
+  "cutoff": "ความถี่ตัด",
+  "resonance": "ความถี่เรโซแนนซ์",
+  "qualityFactor": "ตัวประกอบคุณภาพ Q",
+  "bandwidth": "แบนด์วิดท์ −3 dB",
+  "response": "การตอบสนองความถี่",
+  "magnitude": "อัตราขยาย (dB)",
+  "phase": "เฟส (°)",
+  "frequency": "ความถี่",
+  "atFrequency": "อ่านค่าที่ความถี่",
+  "marker": "ตัวทำเครื่องหมายความถี่",
+  "goToCorner": "ใช้ความถี่ตัด",
+  "goToResonance": "ใช้ความถี่เรโซแนนซ์",
+  "invalidFrequency": "ป้อนความถี่ที่มากกว่า 0 เพื่อดูอัตราขยายและเฟส"
+}

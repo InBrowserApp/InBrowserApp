@@ -1,0 +1,4 @@
+{
+  "name": "RC / RLC Bode Plot Calculator",
+  "description": "Plot the gain and phase of RC and series RLC filters. Enter resistor, capacitor, and inductor values to find cutoff, resonance, and gain at any frequency."
+}

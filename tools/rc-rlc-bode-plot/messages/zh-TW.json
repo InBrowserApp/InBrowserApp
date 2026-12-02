@@ -1,0 +1,32 @@
+{
+  "circuit": "濾波電路",
+  "filter": "濾波器",
+  "filters": {
+    "rcLow": "RC 低通",
+    "rcHigh": "RC 高通",
+    "rlcLow": "RLC 低通",
+    "rlcBand": "RLC 帶通",
+    "rlcHigh": "RLC 高通"
+  },
+  "resistance": "電阻值",
+  "capacitance": "電容值",
+  "inductance": "電感值",
+  "unit": "{quantity}的單位",
+  "outputAcross": "輸出取自 {symbol} 兩端",
+  "reset": "重設",
+  "invalidComponent": "請將每個電路元件的值設為正數。",
+  "calculationRange": "元件數值超出可計算範圍。",
+  "cutoff": "截止頻率",
+  "resonance": "共振頻率",
+  "qualityFactor": "品質因數 Q",
+  "bandwidth": "−3 dB 頻寬",
+  "response": "頻率響應",
+  "magnitude": "增益 (dB)",
+  "phase": "相位 (°)",
+  "frequency": "頻率",
+  "atFrequency": "查詢指定頻率",
+  "marker": "頻率標記",
+  "goToCorner": "使用截止頻率",
+  "goToResonance": "使用共振頻率",
+  "invalidFrequency": "請輸入正的頻率值以查看增益和相位。"
+}

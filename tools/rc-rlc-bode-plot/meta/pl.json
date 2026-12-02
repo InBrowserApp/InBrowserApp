@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wykresów Bodego RC i RLC",
+  "description": "Rysuj charakterystyki amplitudowe i fazowe filtrów RC oraz szeregowych filtrów RLC. Podaj wartości R, C i L, aby obliczyć częstotliwość graniczną, rezonansową i wzmocnienie."
+}

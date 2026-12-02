@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "developer",
+    name: "Bodediagram berekenen voor RC- en RLC-filters",
+    slug: "rc-rlc-bode-plot",
+  },
+  {
     category: "misc",
     name: "Vernieuwingsfrequentie meten",
     slug: "refresh-rate-test",

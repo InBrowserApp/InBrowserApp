@@ -1,0 +1,32 @@
+{
+  "circuit": "Układ filtra",
+  "filter": "Filtr",
+  "filters": {
+    "rcLow": "Dolnoprzepustowy RC",
+    "rcHigh": "Górnoprzepustowy RC",
+    "rlcLow": "Dolnoprzepustowy RLC",
+    "rlcBand": "Pasmowoprzepustowy RLC",
+    "rlcHigh": "Górnoprzepustowy RLC"
+  },
+  "resistance": "Rezystancja",
+  "capacitance": "Pojemność",
+  "inductance": "Indukcyjność",
+  "unit": "Jednostka dla pola {quantity}",
+  "outputAcross": "Napięcie wyjściowe na elemencie {symbol}",
+  "reset": "Przywróć ustawienia",
+  "invalidComponent": "Wpisz dodatnie wartości wszystkich elementów.",
+  "calculationRange": "Wartości elementów wykraczają poza zakres obliczeń.",
+  "cutoff": "Częstotliwość graniczna",
+  "resonance": "Częstotliwość rezonansowa",
+  "qualityFactor": "Dobroć Q",
+  "bandwidth": "Szerokość pasma przy −3 dB",
+  "response": "Charakterystyka częstotliwościowa",
+  "magnitude": "Wzmocnienie (dB)",
+  "phase": "Faza (°)",
+  "frequency": "Częstotliwość",
+  "atFrequency": "Częstotliwość odczytu",
+  "marker": "Znacznik częstotliwości",
+  "goToCorner": "Ustaw graniczną",
+  "goToResonance": "Ustaw rezonansową",
+  "invalidFrequency": "Wpisz dodatnią częstotliwość, aby odczytać wzmocnienie i fazę."
+}

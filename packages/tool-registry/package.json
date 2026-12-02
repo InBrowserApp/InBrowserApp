@@ -539,6 +539,7 @@
     "@tool/random-upc-generator": "workspace:*",
     "@tool/random-vin-generator": "workspace:*",
     "@tool/rar-to-zip-converter": "workspace:*",
+    "@tool/rc-rlc-bode-plot": "workspace:*",
     "@tool/refresh-rate-test": "workspace:*",
     "@tool/regex-tester-replacer": "workspace:*",
     "@tool/remove-pdf-owner-password": "workspace:*",

@@ -69628,6 +69628,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["archive-viewer", "7z-to-zip-converter"],
   },
   {
+    slug: "rc-rlc-bode-plot",
+    category: "developer",
+    icon: "activity",
+    tags: [
+      "Bode plot",
+      "frequency response",
+      "RC filter",
+      "RLC filter",
+      "cutoff frequency",
+      "resonant frequency",
+      "quality factor",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مخطط بود لمرشّحات RC وRLC",
+        description:
+          "ارسم الكسب والطور لمرشّحات RC ومرشّحات RLC الموصولة على التوالي. أدخل قيم المقاومة والمكثّف والمحثّ لحساب تردّد القطع وتردّد الرنين والكسب عند أي تردّد.",
+      },
+      de: {
+        name: "Bode-Diagramm-Rechner für RC- und RLC-Filter",
+        description:
+          "Zeichnen Sie Verstärkung und Phase von RC-Filtern und RLC-Reihenschaltungen. Geben Sie Widerstand, Kapazität und Induktivität ein, um Grenzfrequenz, Resonanz und Verstärkung bei einer beliebigen Frequenz zu ermitteln.",
+      },
+      en: {
+        name: "RC / RLC Bode Plot Calculator",
+        description:
+          "Plot the gain and phase of RC and series RLC filters. Enter resistor, capacitor, and inductor values to find cutoff, resonance, and gain at any frequency.",
+      },
+      es: {
+        name: "Calculadora de diagramas de Bode RC y RLC",
+        description:
+          "Traza la ganancia y la fase de filtros RC y RLC en serie. Introduce los valores de los componentes para calcular el corte, la resonancia y la ganancia a la frecuencia que elijas.",
+      },
+      fr: {
+        name: "Calculateur de diagrammes de Bode RC et RLC",
+        description:
+          "Tracez le gain et la phase des filtres RC et RLC série. Saisissez les valeurs des composants pour trouver la fréquence de coupure, la résonance et le gain à la fréquence de votre choix.",
+      },
+      he: {
+        name: "מחשבון דיאגרמות בודה למסנני RC ו־RLC",
+        description:
+          "שרטטו את ההגבר והמופע של מסנני RC ומסנני RLC טוריים. הזינו ערכי נגד, קבל וסליל כדי למצוא את תדר החיתוך, תדר התהודה וההגבר בכל תדר.",
+      },
+      hi: {
+        name: "RC / RLC बोडे प्लॉट कैलकुलेटर",
+        description:
+          "RC और सीरीज़ RLC फ़िल्टर का गेन और फ़ेज़ प्लॉट करें। प्रतिरोध, धारिता और प्रेरकत्व भरकर कटऑफ़, अनुनाद और किसी भी आवृत्ति पर गेन की गणना करें।",
+      },
+      id: {
+        name: "Kalkulator Diagram Bode RC / RLC",
+        description:
+          "Plot penguatan dan fase filter RC serta RLC seri. Masukkan nilai resistansi, kapasitansi, dan induktansi untuk menghitung frekuensi potong, resonansi, dan penguatan pada frekuensi pilihan.",
+      },
+      it: {
+        name: "Calcolatore di diagrammi di Bode RC e RLC",
+        description:
+          "Traccia il guadagno e la fase dei filtri RC e RLC in serie. Inserisci i valori dei componenti per trovare la frequenza di taglio, la risonanza e il guadagno alla frequenza scelta.",
+      },
+      ja: {
+        name: "RC / RLC ボード線図計算ツール",
+        description:
+          "RC フィルターと直列 RLC フィルターの利得と位相を作図します。抵抗、容量、インダクタンスを入力して、遮断周波数、共振周波数、指定周波数での利得を求められます。",
+      },
+      ko: {
+        name: "RC / RLC 보드 선도 계산기",
+        description:
+          "RC 및 직렬 RLC 필터의 이득과 위상을 그래프로 확인하세요. 저항, 정전 용량, 인덕턴스를 입력하면 차단 주파수, 공진 주파수, 지정 주파수에서의 이득을 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Plot Bode RC / RLC",
+        description:
+          "Plot gandaan dan fasa penapis RC serta RLC siri. Masukkan nilai rintangan, kapasitans dan kearuhan untuk mencari frekuensi potongan, resonans dan gandaan pada frekuensi pilihan.",
+      },
+      nl: {
+        name: "Bodediagram berekenen voor RC- en RLC-filters",
+        description:
+          "Teken de versterking en fase van RC-filters en RLC-serieschakelingen. Voer weerstand, capaciteit en inductantie in om de afsnijfrequentie, resonantiefrequentie en versterking bij elke frequentie te bepalen.",
+      },
+      no: {
+        name: "Bode-diagram for RC- og RLC-filtre",
+        description:
+          "Tegn forsterkning og fase for RC-filtre og seriekoblede RLC-filtre. Oppgi resistans, kapasitans og induktans for å finne grensefrekvens, resonans og forsterkning ved en valgfri frekvens.",
+      },
+      pl: {
+        name: "Kalkulator wykresów Bodego RC i RLC",
+        description:
+          "Rysuj charakterystyki amplitudowe i fazowe filtrów RC oraz szeregowych filtrów RLC. Podaj wartości R, C i L, aby obliczyć częstotliwość graniczną, rezonansową i wzmocnienie.",
+      },
+      pt: {
+        name: "Calculadora de diagramas de Bode RC e RLC",
+        description:
+          "Trace o ganho e a fase de filtros RC e RLC em série. Insira os valores dos componentes para calcular o corte, a ressonância e o ganho na frequência escolhida.",
+      },
+      ru: {
+        name: "Калькулятор диаграмм Боде для RC- и RLC-фильтров",
+        description:
+          "Постройте диаграммы усиления и фазы RC-фильтра или последовательного RLC-фильтра. Задайте номиналы компонентов, чтобы найти частоту среза, резонансную частоту и усиление на выбранной частоте.",
+      },
+      sv: {
+        name: "Bodediagram för RC- och RLC-filter",
+        description:
+          "Rita förstärkning och fas för RC-filter och seriekopplade RLC-filter. Ange resistans, kapacitans och induktans för att se gränsfrekvens, resonans och förstärkning vid valfri frekvens.",
+      },
+      th: {
+        name: "เครื่องมือวาดแผนภาพโบด RC / RLC",
+        description:
+          "วาดกราฟอัตราขยายและเฟสของวงจรกรอง RC และ RLC แบบอนุกรม ป้อนค่าความต้านทาน ความจุไฟฟ้า และความเหนี่ยวนำ เพื่อหาความถี่ตัด ความถี่เรโซแนนซ์ และอัตราขยายที่ความถี่ที่เลือก",
+      },
+      tr: {
+        name: "RC / RLC Bode Diyagramı Hesaplayıcısı",
+        description:
+          "RC ve seri RLC filtrelerin kazanç ve faz grafiklerini çizin. Direnç, kapasitans ve endüktans değerlerini girerek kesim ve rezonans frekanslarını, ayrıca istediğiniz frekanstaki kazancı bulun.",
+      },
+      vi: {
+        name: "Công cụ vẽ đồ thị Bode RC / RLC",
+        description:
+          "Vẽ đồ thị độ lợi và pha của bộ lọc RC và RLC nối tiếp. Nhập điện trở, điện dung và điện cảm để tìm tần số cắt, tần số cộng hưởng và độ lợi tại tần số bạn chọn.",
+      },
+      "zh-CN": {
+        name: "RC / RLC 波特图计算器",
+        description:
+          "在线绘制 RC 和串联 RLC 滤波器的波特图。输入电阻、电容和电感，查看截止频率、谐振频率和任意频率下的增益与相位。",
+      },
+      "zh-TW": {
+        name: "RC / RLC 波德圖計算器",
+        description:
+          "繪出 RC 與串聯 RLC 濾波器的增益和相位。輸入電阻、電容和電感值，即可求得截止頻率、共振頻率，以及指定頻率的增益。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+  },
+  {
     slug: "refresh-rate-test",
     category: "misc",
     icon: "activity",
@@ -161317,6 +161449,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["archive-files"],
     relatedTools: ["archive-viewer", "7z-to-zip-converter"],
+  },
+  "rc-rlc-bode-plot": {
+    slug: "rc-rlc-bode-plot",
+    category: "developer",
+    icon: "activity",
+    tags: [
+      "Bode plot",
+      "frequency response",
+      "RC filter",
+      "RLC filter",
+      "cutoff frequency",
+      "resonant frequency",
+      "quality factor",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مخطط بود لمرشّحات RC وRLC",
+        description:
+          "ارسم الكسب والطور لمرشّحات RC ومرشّحات RLC الموصولة على التوالي. أدخل قيم المقاومة والمكثّف والمحثّ لحساب تردّد القطع وتردّد الرنين والكسب عند أي تردّد.",
+      },
+      de: {
+        name: "Bode-Diagramm-Rechner für RC- und RLC-Filter",
+        description:
+          "Zeichnen Sie Verstärkung und Phase von RC-Filtern und RLC-Reihenschaltungen. Geben Sie Widerstand, Kapazität und Induktivität ein, um Grenzfrequenz, Resonanz und Verstärkung bei einer beliebigen Frequenz zu ermitteln.",
+      },
+      en: {
+        name: "RC / RLC Bode Plot Calculator",
+        description:
+          "Plot the gain and phase of RC and series RLC filters. Enter resistor, capacitor, and inductor values to find cutoff, resonance, and gain at any frequency.",
+      },
+      es: {
+        name: "Calculadora de diagramas de Bode RC y RLC",
+        description:
+          "Traza la ganancia y la fase de filtros RC y RLC en serie. Introduce los valores de los componentes para calcular el corte, la resonancia y la ganancia a la frecuencia que elijas.",
+      },
+      fr: {
+        name: "Calculateur de diagrammes de Bode RC et RLC",
+        description:
+          "Tracez le gain et la phase des filtres RC et RLC série. Saisissez les valeurs des composants pour trouver la fréquence de coupure, la résonance et le gain à la fréquence de votre choix.",
+      },
+      he: {
+        name: "מחשבון דיאגרמות בודה למסנני RC ו־RLC",
+        description:
+          "שרטטו את ההגבר והמופע של מסנני RC ומסנני RLC טוריים. הזינו ערכי נגד, קבל וסליל כדי למצוא את תדר החיתוך, תדר התהודה וההגבר בכל תדר.",
+      },
+      hi: {
+        name: "RC / RLC बोडे प्लॉट कैलकुलेटर",
+        description:
+          "RC और सीरीज़ RLC फ़िल्टर का गेन और फ़ेज़ प्लॉट करें। प्रतिरोध, धारिता और प्रेरकत्व भरकर कटऑफ़, अनुनाद और किसी भी आवृत्ति पर गेन की गणना करें।",
+      },
+      id: {
+        name: "Kalkulator Diagram Bode RC / RLC",
+        description:
+          "Plot penguatan dan fase filter RC serta RLC seri. Masukkan nilai resistansi, kapasitansi, dan induktansi untuk menghitung frekuensi potong, resonansi, dan penguatan pada frekuensi pilihan.",
+      },
+      it: {
+        name: "Calcolatore di diagrammi di Bode RC e RLC",
+        description:
+          "Traccia il guadagno e la fase dei filtri RC e RLC in serie. Inserisci i valori dei componenti per trovare la frequenza di taglio, la risonanza e il guadagno alla frequenza scelta.",
+      },
+      ja: {
+        name: "RC / RLC ボード線図計算ツール",
+        description:
+          "RC フィルターと直列 RLC フィルターの利得と位相を作図します。抵抗、容量、インダクタンスを入力して、遮断周波数、共振周波数、指定周波数での利得を求められます。",
+      },
+      ko: {
+        name: "RC / RLC 보드 선도 계산기",
+        description:
+          "RC 및 직렬 RLC 필터의 이득과 위상을 그래프로 확인하세요. 저항, 정전 용량, 인덕턴스를 입력하면 차단 주파수, 공진 주파수, 지정 주파수에서의 이득을 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Plot Bode RC / RLC",
+        description:
+          "Plot gandaan dan fasa penapis RC serta RLC siri. Masukkan nilai rintangan, kapasitans dan kearuhan untuk mencari frekuensi potongan, resonans dan gandaan pada frekuensi pilihan.",
+      },
+      nl: {
+        name: "Bodediagram berekenen voor RC- en RLC-filters",
+        description:
+          "Teken de versterking en fase van RC-filters en RLC-serieschakelingen. Voer weerstand, capaciteit en inductantie in om de afsnijfrequentie, resonantiefrequentie en versterking bij elke frequentie te bepalen.",
+      },
+      no: {
+        name: "Bode-diagram for RC- og RLC-filtre",
+        description:
+          "Tegn forsterkning og fase for RC-filtre og seriekoblede RLC-filtre. Oppgi resistans, kapasitans og induktans for å finne grensefrekvens, resonans og forsterkning ved en valgfri frekvens.",
+      },
+      pl: {
+        name: "Kalkulator wykresów Bodego RC i RLC",
+        description:
+          "Rysuj charakterystyki amplitudowe i fazowe filtrów RC oraz szeregowych filtrów RLC. Podaj wartości R, C i L, aby obliczyć częstotliwość graniczną, rezonansową i wzmocnienie.",
+      },
+      pt: {
+        name: "Calculadora de diagramas de Bode RC e RLC",
+        description:
+          "Trace o ganho e a fase de filtros RC e RLC em série. Insira os valores dos componentes para calcular o corte, a ressonância e o ganho na frequência escolhida.",
+      },
+      ru: {
+        name: "Калькулятор диаграмм Боде для RC- и RLC-фильтров",
+        description:
+          "Постройте диаграммы усиления и фазы RC-фильтра или последовательного RLC-фильтра. Задайте номиналы компонентов, чтобы найти частоту среза, резонансную частоту и усиление на выбранной частоте.",
+      },
+      sv: {
+        name: "Bodediagram för RC- och RLC-filter",
+        description:
+          "Rita förstärkning och fas för RC-filter och seriekopplade RLC-filter. Ange resistans, kapacitans och induktans för att se gränsfrekvens, resonans och förstärkning vid valfri frekvens.",
+      },
+      th: {
+        name: "เครื่องมือวาดแผนภาพโบด RC / RLC",
+        description:
+          "วาดกราฟอัตราขยายและเฟสของวงจรกรอง RC และ RLC แบบอนุกรม ป้อนค่าความต้านทาน ความจุไฟฟ้า และความเหนี่ยวนำ เพื่อหาความถี่ตัด ความถี่เรโซแนนซ์ และอัตราขยายที่ความถี่ที่เลือก",
+      },
+      tr: {
+        name: "RC / RLC Bode Diyagramı Hesaplayıcısı",
+        description:
+          "RC ve seri RLC filtrelerin kazanç ve faz grafiklerini çizin. Direnç, kapasitans ve endüktans değerlerini girerek kesim ve rezonans frekanslarını, ayrıca istediğiniz frekanstaki kazancı bulun.",
+      },
+      vi: {
+        name: "Công cụ vẽ đồ thị Bode RC / RLC",
+        description:
+          "Vẽ đồ thị độ lợi và pha của bộ lọc RC và RLC nối tiếp. Nhập điện trở, điện dung và điện cảm để tìm tần số cắt, tần số cộng hưởng và độ lợi tại tần số bạn chọn.",
+      },
+      "zh-CN": {
+        name: "RC / RLC 波特图计算器",
+        description:
+          "在线绘制 RC 和串联 RLC 滤波器的波特图。输入电阻、电容和电感，查看截止频率、谐振频率和任意频率下的增益与相位。",
+      },
+      "zh-TW": {
+        name: "RC / RLC 波德圖計算器",
+        description:
+          "繪出 RC 與串聯 RLC 濾波器的增益和相位。輸入電阻、電容和電感值，即可求得截止頻率、共振頻率，以及指定頻率的增益。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
   },
   "refresh-rate-test": {
     slug: "refresh-rate-test",

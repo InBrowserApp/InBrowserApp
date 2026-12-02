@@ -1,0 +1,32 @@
+{
+  "circuit": "滤波电路",
+  "filter": "滤波器",
+  "filters": {
+    "rcLow": "RC 低通",
+    "rcHigh": "RC 高通",
+    "rlcLow": "RLC 低通",
+    "rlcBand": "RLC 带通",
+    "rlcHigh": "RLC 高通"
+  },
+  "resistance": "电阻",
+  "capacitance": "电容",
+  "inductance": "电感",
+  "unit": "{quantity}单位",
+  "outputAcross": "取 {symbol} 两端的电压作为输出",
+  "reset": "重置",
+  "invalidComponent": "请输入大于 0 的元件值。",
+  "calculationRange": "元件值超出计算范围。",
+  "cutoff": "截止频率",
+  "resonance": "谐振频率",
+  "qualityFactor": "品质因数 Q",
+  "bandwidth": "−3 dB 带宽",
+  "response": "频率响应",
+  "magnitude": "增益（dB）",
+  "phase": "相位（°）",
+  "frequency": "频率",
+  "atFrequency": "读数频率",
+  "marker": "频率标记",
+  "goToCorner": "使用截止频率",
+  "goToResonance": "使用谐振频率",
+  "invalidFrequency": "请输入大于 0 的频率以查看增益和相位。"
+}

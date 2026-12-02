@@ -1,0 +1,4 @@
+{
+  "name": "Bodediagram berekenen voor RC- en RLC-filters",
+  "description": "Teken de versterking en fase van RC-filters en RLC-serieschakelingen. Voer weerstand, capaciteit en inductantie in om de afsnijfrequentie, resonantiefrequentie en versterking bij elke frequentie te bepalen."
+}
