@@ -1,0 +1,22 @@
+{
+  "pitch": "Terrain de football",
+  "move": "Déplacer",
+  "home": "Joueur de l’équipe",
+  "away": "Adversaire",
+  "ball": "Ballon",
+  "run": "Flèche de course",
+  "pass": "Flèche de passe",
+  "moveHint": "Faites glisser un joueur ou le ballon. Sélectionnez le marqueur ou la flèche à retirer.",
+  "placeHint": "Touchez le terrain pour placer le marqueur choisi.",
+  "drawHint": "Faites glisser le pointeur pour tracer une flèche ou touchez ses deux extrémités.",
+  "endHint": "Touchez le point d’arrivée pour terminer la flèche.",
+  "keyboardHint": "Lorsqu’un marqueur a le focus, utilisez les flèches du clavier pour le déplacer. Appuyez sur Suppr pour le retirer.",
+  "playerName": "{team} {number}",
+  "arrowName": "{kind} {number}",
+  "example": "Charger un exemple",
+  "remove": "Supprimer la sélection",
+  "undo": "Annuler",
+  "clear": "Vider le terrain",
+  "download": "Télécharger le PNG",
+  "exportError": "Impossible de créer l’image. Réessayez de la télécharger."
+}

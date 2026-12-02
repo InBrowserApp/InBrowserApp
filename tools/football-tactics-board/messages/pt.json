@@ -1,0 +1,22 @@
+{
+  "pitch": "Campo de futebol",
+  "move": "Mover",
+  "home": "Jogador do time",
+  "away": "Adversário",
+  "ball": "Bola",
+  "run": "Seta de movimentação",
+  "pass": "Seta de passe",
+  "moveHint": "Arraste um jogador ou a bola. Selecione um marcador ou uma seta para remover.",
+  "placeHint": "Toque no campo para colocar o marcador escolhido.",
+  "drawHint": "Arraste para desenhar uma seta ou toque nos pontos inicial e final.",
+  "endHint": "Toque no ponto de chegada para concluir a seta.",
+  "keyboardHint": "Com um marcador em foco, use as teclas de seta para movê-lo. Pressione Delete para removê-lo.",
+  "playerName": "{team} {number}",
+  "arrowName": "{kind} {number}",
+  "example": "Carregar exemplo",
+  "remove": "Remover seleção",
+  "undo": "Desfazer",
+  "clear": "Limpar campo",
+  "download": "Baixar PNG",
+  "exportError": "Não foi possível criar a imagem. Tente baixá-la novamente."
+}

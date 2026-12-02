@@ -29829,6 +29829,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["font-subset-generator", "local-font-book"],
   },
   {
+    slug: "football-tactics-board",
+    category: "misc",
+    icon: "goal",
+    tags: [
+      "football tactics board",
+      "soccer tactics board",
+      "soccer lineup",
+      "football formation",
+      "passing drill",
+      "coach whiteboard",
+      "pitch diagram",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة تكتيكية لكرة القدم",
+        description:
+          "ارسم تشكيلة كرة قدم على ملعب كامل. حرّك اللاعبين والكرة، ووضّح التحركات والتمريرات بالأسهم، ونزّل المخطّط التكتيكي بصيغة PNG.",
+      },
+      de: {
+        name: "Fußball-Taktiktafel",
+        description:
+          "Zeichne eine Fußballaufstellung auf dem ganzen Spielfeld. Verschiebe Spieler und Ball, markiere Laufwege und Pässe mit Pfeilen und speichere das Taktikdiagramm als PNG.",
+      },
+      en: {
+        name: "Football Tactics Board",
+        description:
+          "Draw a football or soccer formation on a full pitch. Move players and the ball, show runs and passes with arrows, and download a PNG tactics diagram.",
+      },
+      es: {
+        name: "Pizarra táctica de fútbol",
+        description:
+          "Dibuja una formación de fútbol en un campo completo. Mueve a los jugadores y el balón, marca desplazamientos y pases con flechas y descarga el esquema táctico en PNG.",
+      },
+      fr: {
+        name: "Tableau tactique de football",
+        description:
+          "Dessinez une formation de football sur un terrain entier. Déplacez les joueurs et le ballon, tracez les courses et les passes, puis téléchargez le schéma tactique en PNG.",
+      },
+      he: {
+        name: "לוח טקטי לכדורגל",
+        description:
+          "שרטטו מערך כדורגל על מגרש שלם. הזיזו שחקנים ואת הכדור, סמנו תנועות ומסירות בחצים, והורידו את התרשים הטקטי כתמונת PNG.",
+      },
+      hi: {
+        name: "फ़ुटबॉल टैक्टिक्स बोर्ड",
+        description:
+          "पूरे फ़ुटबॉल मैदान पर टीम का फ़ॉर्मेशन बनाएँ। खिलाड़ियों और गेंद की जगह बदलें, दौड़ और पास को तीरों से दिखाएँ और रणनीति का चित्र PNG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Papan Taktik Sepak Bola",
+        description:
+          "Gambar formasi sepak bola di lapangan penuh. Pindahkan pemain dan bola, tandai pergerakan dan operan dengan panah, lalu unduh diagram taktik sebagai PNG.",
+      },
+      it: {
+        name: "Lavagna tattica di calcio",
+        description:
+          "Disegna una formazione di calcio su un campo intero. Sposta i giocatori e il pallone, traccia movimenti e passaggi con le frecce e scarica lo schema tattico in PNG.",
+      },
+      ja: {
+        name: "サッカー戦術ボード",
+        description:
+          "ピッチ全体にサッカーのフォーメーションを配置できます。選手やボールを動かし、走るコースやパスを矢印で示して、戦術図を PNG で保存できます。",
+      },
+      ko: {
+        name: "축구 전술판",
+        description:
+          "축구장 전체에 포메이션을 배치하세요. 선수와 공을 옮기고, 선수 이동과 패스 경로를 화살표로 표시해 전술도를 PNG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Taktik Bola Sepak",
+        description:
+          "Lakar formasi bola sepak pada padang bersaiz penuh. Alih pemain dan bola, tandakan larian dan hantaran dengan anak panah, lalu muat turun gambar rajah taktik sebagai PNG.",
+      },
+      nl: {
+        name: "Tactiekbord voor voetbal",
+        description:
+          "Teken een voetbalopstelling op een heel veld. Verplaats spelers en de bal, geef loopacties en passes aan met pijlen en download het tactiekdiagram als PNG.",
+      },
+      no: {
+        name: "Taktikktavle for fotball",
+        description:
+          "Tegn en fotballformasjon på en hel bane. Flytt spillere og ball, vis løp og pasninger med piler, og last ned taktikkdiagrammet som PNG.",
+      },
+      pl: {
+        name: "Piłkarska tablica taktyczna",
+        description:
+          "Ustaw drużynę na całym boisku piłkarskim. Przesuwaj zawodników i piłkę, rysuj strzałki podań i ruchów bez piłki oraz pobierz schemat taktyczny jako PNG.",
+      },
+      pt: {
+        name: "Quadro tático de futebol",
+        description:
+          "Desenhe uma formação de futebol no campo inteiro. Mova jogadores e a bola, indique movimentações e passes com setas e baixe o esquema tático em PNG.",
+      },
+      ru: {
+        name: "Футбольная тактическая доска",
+        description:
+          "Расставьте игроков на схеме всего футбольного поля. Перемещайте игроков и мяч, рисуйте стрелки для передач и рывков без мяча и скачивайте тактическую схему в PNG.",
+      },
+      sv: {
+        name: "Taktiktavla för fotboll",
+        description:
+          "Rita en laguppställning på en hel fotbollsplan. Flytta spelare och boll, visa löpvägar och passningar med pilar och ladda ned taktikdiagrammet som PNG.",
+      },
+      th: {
+        name: "กระดานแทคติกฟุตบอล",
+        description:
+          "จัดแผนการเล่นฟุตบอลบนสนามเต็มรูปแบบ ย้ายผู้เล่นและลูกบอล วาดลูกศรแสดงการวิ่งและการจ่ายบอล แล้วดาวน์โหลดภาพแผนการเล่นเป็น PNG",
+      },
+      tr: {
+        name: "Futbol Taktik Tahtası",
+        description:
+          "Tam sahada futbol dizilişi oluşturun. Oyuncuları ve topu taşıyın, koşuları ve pasları oklarla gösterin, taktik diyagramını PNG olarak indirin.",
+      },
+      vi: {
+        name: "Bảng chiến thuật bóng đá",
+        description:
+          "Xếp đội hình bóng đá trên sơ đồ toàn sân. Di chuyển cầu thủ và bóng, vẽ mũi tên chỉ đường chạy và đường chuyền, rồi tải sơ đồ chiến thuật dưới dạng PNG.",
+      },
+      "zh-CN": {
+        name: "足球战术板",
+        description:
+          "在全场示意图上布置足球阵型，移动球员和足球，用箭头标注跑位与传球路线，并下载 PNG 战术图。",
+      },
+      "zh-TW": {
+        name: "足球戰術板",
+        description:
+          "在全場示意圖上安排足球陣型，移動球員與足球，以箭頭標示跑位和傳球路線，並下載 PNG 戰術圖。",
+      },
+    },
+    relatedGroups: ["sports-diagrams"],
+  },
+  {
     slug: "fourier-waveform-synthesizer",
     category: "audio",
     icon: "activity",
@@ -122975,6 +123107,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["web-fonts"],
     relatedTools: ["font-subset-generator", "local-font-book"],
+  },
+  "football-tactics-board": {
+    slug: "football-tactics-board",
+    category: "misc",
+    icon: "goal",
+    tags: [
+      "football tactics board",
+      "soccer tactics board",
+      "soccer lineup",
+      "football formation",
+      "passing drill",
+      "coach whiteboard",
+      "pitch diagram",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة تكتيكية لكرة القدم",
+        description:
+          "ارسم تشكيلة كرة قدم على ملعب كامل. حرّك اللاعبين والكرة، ووضّح التحركات والتمريرات بالأسهم، ونزّل المخطّط التكتيكي بصيغة PNG.",
+      },
+      de: {
+        name: "Fußball-Taktiktafel",
+        description:
+          "Zeichne eine Fußballaufstellung auf dem ganzen Spielfeld. Verschiebe Spieler und Ball, markiere Laufwege und Pässe mit Pfeilen und speichere das Taktikdiagramm als PNG.",
+      },
+      en: {
+        name: "Football Tactics Board",
+        description:
+          "Draw a football or soccer formation on a full pitch. Move players and the ball, show runs and passes with arrows, and download a PNG tactics diagram.",
+      },
+      es: {
+        name: "Pizarra táctica de fútbol",
+        description:
+          "Dibuja una formación de fútbol en un campo completo. Mueve a los jugadores y el balón, marca desplazamientos y pases con flechas y descarga el esquema táctico en PNG.",
+      },
+      fr: {
+        name: "Tableau tactique de football",
+        description:
+          "Dessinez une formation de football sur un terrain entier. Déplacez les joueurs et le ballon, tracez les courses et les passes, puis téléchargez le schéma tactique en PNG.",
+      },
+      he: {
+        name: "לוח טקטי לכדורגל",
+        description:
+          "שרטטו מערך כדורגל על מגרש שלם. הזיזו שחקנים ואת הכדור, סמנו תנועות ומסירות בחצים, והורידו את התרשים הטקטי כתמונת PNG.",
+      },
+      hi: {
+        name: "फ़ुटबॉल टैक्टिक्स बोर्ड",
+        description:
+          "पूरे फ़ुटबॉल मैदान पर टीम का फ़ॉर्मेशन बनाएँ। खिलाड़ियों और गेंद की जगह बदलें, दौड़ और पास को तीरों से दिखाएँ और रणनीति का चित्र PNG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Papan Taktik Sepak Bola",
+        description:
+          "Gambar formasi sepak bola di lapangan penuh. Pindahkan pemain dan bola, tandai pergerakan dan operan dengan panah, lalu unduh diagram taktik sebagai PNG.",
+      },
+      it: {
+        name: "Lavagna tattica di calcio",
+        description:
+          "Disegna una formazione di calcio su un campo intero. Sposta i giocatori e il pallone, traccia movimenti e passaggi con le frecce e scarica lo schema tattico in PNG.",
+      },
+      ja: {
+        name: "サッカー戦術ボード",
+        description:
+          "ピッチ全体にサッカーのフォーメーションを配置できます。選手やボールを動かし、走るコースやパスを矢印で示して、戦術図を PNG で保存できます。",
+      },
+      ko: {
+        name: "축구 전술판",
+        description:
+          "축구장 전체에 포메이션을 배치하세요. 선수와 공을 옮기고, 선수 이동과 패스 경로를 화살표로 표시해 전술도를 PNG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Taktik Bola Sepak",
+        description:
+          "Lakar formasi bola sepak pada padang bersaiz penuh. Alih pemain dan bola, tandakan larian dan hantaran dengan anak panah, lalu muat turun gambar rajah taktik sebagai PNG.",
+      },
+      nl: {
+        name: "Tactiekbord voor voetbal",
+        description:
+          "Teken een voetbalopstelling op een heel veld. Verplaats spelers en de bal, geef loopacties en passes aan met pijlen en download het tactiekdiagram als PNG.",
+      },
+      no: {
+        name: "Taktikktavle for fotball",
+        description:
+          "Tegn en fotballformasjon på en hel bane. Flytt spillere og ball, vis løp og pasninger med piler, og last ned taktikkdiagrammet som PNG.",
+      },
+      pl: {
+        name: "Piłkarska tablica taktyczna",
+        description:
+          "Ustaw drużynę na całym boisku piłkarskim. Przesuwaj zawodników i piłkę, rysuj strzałki podań i ruchów bez piłki oraz pobierz schemat taktyczny jako PNG.",
+      },
+      pt: {
+        name: "Quadro tático de futebol",
+        description:
+          "Desenhe uma formação de futebol no campo inteiro. Mova jogadores e a bola, indique movimentações e passes com setas e baixe o esquema tático em PNG.",
+      },
+      ru: {
+        name: "Футбольная тактическая доска",
+        description:
+          "Расставьте игроков на схеме всего футбольного поля. Перемещайте игроков и мяч, рисуйте стрелки для передач и рывков без мяча и скачивайте тактическую схему в PNG.",
+      },
+      sv: {
+        name: "Taktiktavla för fotboll",
+        description:
+          "Rita en laguppställning på en hel fotbollsplan. Flytta spelare och boll, visa löpvägar och passningar med pilar och ladda ned taktikdiagrammet som PNG.",
+      },
+      th: {
+        name: "กระดานแทคติกฟุตบอล",
+        description:
+          "จัดแผนการเล่นฟุตบอลบนสนามเต็มรูปแบบ ย้ายผู้เล่นและลูกบอล วาดลูกศรแสดงการวิ่งและการจ่ายบอล แล้วดาวน์โหลดภาพแผนการเล่นเป็น PNG",
+      },
+      tr: {
+        name: "Futbol Taktik Tahtası",
+        description:
+          "Tam sahada futbol dizilişi oluşturun. Oyuncuları ve topu taşıyın, koşuları ve pasları oklarla gösterin, taktik diyagramını PNG olarak indirin.",
+      },
+      vi: {
+        name: "Bảng chiến thuật bóng đá",
+        description:
+          "Xếp đội hình bóng đá trên sơ đồ toàn sân. Di chuyển cầu thủ và bóng, vẽ mũi tên chỉ đường chạy và đường chuyền, rồi tải sơ đồ chiến thuật dưới dạng PNG.",
+      },
+      "zh-CN": {
+        name: "足球战术板",
+        description:
+          "在全场示意图上布置足球阵型，移动球员和足球，用箭头标注跑位与传球路线，并下载 PNG 战术图。",
+      },
+      "zh-TW": {
+        name: "足球戰術板",
+        description:
+          "在全場示意圖上安排足球陣型，移動球員與足球，以箭頭標示跑位和傳球路線，並下載 PNG 戰術圖。",
+      },
+    },
+    relatedGroups: ["sports-diagrams"],
   },
   "fourier-waveform-synthesizer": {
     slug: "fourier-waveform-synthesizer",

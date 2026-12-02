@@ -1,0 +1,22 @@
+{
+  "pitch": "Campo da calcio",
+  "move": "Sposta",
+  "home": "Giocatore della squadra",
+  "away": "Avversario",
+  "ball": "Pallone",
+  "run": "Freccia di movimento",
+  "pass": "Freccia di passaggio",
+  "moveHint": "Trascina un giocatore o il pallone. Seleziona un indicatore o una freccia per rimuoverli.",
+  "placeHint": "Tocca il campo per posizionare l’indicatore scelto.",
+  "drawHint": "Trascina per disegnare una freccia oppure tocca il punto iniziale e quello finale.",
+  "endHint": "Tocca il punto di arrivo per completare la freccia.",
+  "keyboardHint": "Sposta l’indicatore attivo con i tasti freccia. Premi Canc per rimuoverlo.",
+  "playerName": "{team} {number}",
+  "arrowName": "{kind} {number}",
+  "example": "Carica esempio",
+  "remove": "Rimuovi selezione",
+  "undo": "Annulla",
+  "clear": "Svuota campo",
+  "download": "Scarica PNG",
+  "exportError": "Impossibile creare l’immagine. Prova a scaricarla di nuovo."
+}

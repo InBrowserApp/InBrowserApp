@@ -1,0 +1,22 @@
+{
+  "pitch": "Padang bola sepak",
+  "move": "Alih",
+  "home": "Pemain pasukan",
+  "away": "Pemain lawan",
+  "ball": "Bola",
+  "run": "Anak panah larian",
+  "pass": "Anak panah hantaran",
+  "moveHint": "Seret pemain atau bola. Pilih penanda atau anak panah untuk membuangnya.",
+  "placeHint": "Ketik padang untuk meletakkan penanda yang dipilih.",
+  "drawHint": "Seret untuk melukis anak panah, atau ketik titik mula dan titik akhir.",
+  "endHint": "Ketik titik akhir untuk melengkapkan anak panah.",
+  "keyboardHint": "Gunakan kekunci anak panah untuk mengalih penanda yang difokuskan. Tekan Delete untuk membuangnya.",
+  "playerName": "{team} {number}",
+  "arrowName": "{kind} {number}",
+  "example": "Muatkan contoh",
+  "remove": "Buang pilihan",
+  "undo": "Buat asal",
+  "clear": "Kosongkan padang",
+  "download": "Muat turun PNG",
+  "exportError": "Imej tidak dapat dihasilkan. Cuba muat turun sekali lagi."
+}

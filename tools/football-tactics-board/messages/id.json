@@ -1,0 +1,22 @@
+{
+  "pitch": "Lapangan sepak bola",
+  "move": "Pindahkan",
+  "home": "Pemain tim",
+  "away": "Pemain lawan",
+  "ball": "Bola",
+  "run": "Panah pergerakan",
+  "pass": "Panah operan",
+  "moveHint": "Seret pemain atau bola. Pilih penanda atau panah untuk menghapusnya.",
+  "placeHint": "Ketuk lapangan untuk menempatkan penanda yang dipilih.",
+  "drawHint": "Seret untuk menggambar panah, atau ketuk titik awal lalu titik akhirnya.",
+  "endHint": "Ketuk titik akhir untuk menyelesaikan panah.",
+  "keyboardHint": "Gunakan tombol panah untuk menggeser penanda yang sedang difokuskan. Tekan Delete untuk menghapusnya.",
+  "playerName": "{team} {number}",
+  "arrowName": "{kind} {number}",
+  "example": "Muat contoh",
+  "remove": "Hapus yang dipilih",
+  "undo": "Urungkan",
+  "clear": "Kosongkan lapangan",
+  "download": "Unduh PNG",
+  "exportError": "Gambar tidak dapat dibuat. Coba unduh kembali."
+}

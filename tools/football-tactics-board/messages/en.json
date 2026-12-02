@@ -1,0 +1,22 @@
+{
+  "pitch": "Football pitch",
+  "move": "Move",
+  "home": "Team player",
+  "away": "Opponent",
+  "ball": "Ball",
+  "run": "Run arrow",
+  "pass": "Pass arrow",
+  "moveHint": "Drag a player or the ball. Select a marker or arrow to remove it.",
+  "placeHint": "Tap the pitch to place the selected marker.",
+  "drawHint": "Drag to draw an arrow, or tap its start and end points.",
+  "endHint": "Tap the end point to finish the arrow.",
+  "keyboardHint": "Use the arrow keys to move a focused marker. Press Delete to remove it.",
+  "playerName": "{team} {number}",
+  "arrowName": "{kind} {number}",
+  "example": "Load example",
+  "remove": "Remove selected",
+  "undo": "Undo",
+  "clear": "Clear pitch",
+  "download": "Download PNG",
+  "exportError": "The image could not be created. Try downloading it again."
+}
