@@ -1,0 +1,14 @@
+.bpmn-editor-canvas {
+  background-color: #fff;
+}
+
+.bpmn-editor-canvas .djs-parent {
+  background-image: radial-gradient(#dce3ea 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.dark .bpmn-editor-canvas .djs-parent {
+  --bio-surface-subtle: #e9ecf2;
+  --bio-surface-medium: #e4e9f0;
+  --bio-border: #acb8c9;
+}

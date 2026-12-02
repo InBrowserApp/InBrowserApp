@@ -384,6 +384,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "Trình chỉnh sửa BPMN",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "Trình chuyển BPMN sang PDF",
     slug: "bpmn-to-pdf-converter",
   },

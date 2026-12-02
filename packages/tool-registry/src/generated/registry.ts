@@ -10035,6 +10035,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["metronome", "audio-spectrum-analyzer"],
   },
   {
+    slug: "bpmn-editor",
+    category: "diagram",
+    secondaryCategories: ["developer"],
+    icon: "workflow",
+    tags: [
+      "bpmn",
+      "process diagram",
+      "workflow",
+      "modeler",
+      "xml",
+      "editor",
+      "svg",
+    ],
+    locales: {
+      ar: {
+        name: "محرر BPMN",
+        description:
+          "أنشئ مخططات العمليات بتنسيق BPMN 2.0 وعدّلها في متصفحك. اربط المهام والأحداث والبوابات، ثم احفظ ملف BPMN قابلًا للتعديل أو صدّر المخطط بصيغة SVG.",
+      },
+      de: {
+        name: "BPMN-Editor",
+        description:
+          "Erstelle und bearbeite BPMN-2.0-Prozessdiagramme im Browser. Verbinde Aufgaben, Ereignisse und Gateways und speichere das Modell als bearbeitbare BPMN-Datei oder exportiere es als SVG.",
+      },
+      en: {
+        name: "BPMN Editor",
+        description:
+          "Create and edit BPMN 2.0 process diagrams in your browser. Connect tasks, events, and gateways, then save an editable BPMN file or export an SVG.",
+      },
+      es: {
+        name: "Editor BPMN",
+        description:
+          "Crea y edita diagramas de procesos BPMN 2.0 en tu navegador. Conecta tareas, eventos y compuertas y guarda un archivo BPMN editable o exporta el diagrama como SVG.",
+      },
+      fr: {
+        name: "Éditeur BPMN",
+        description:
+          "Créez et modifiez des diagrammes de processus BPMN 2.0 dans votre navigateur. Reliez les tâches, les événements et les passerelles, puis enregistrez un fichier BPMN modifiable ou exportez le diagramme en SVG.",
+      },
+      he: {
+        name: "עורך BPMN",
+        description:
+          "צרו וערכו תרשימי תהליכים בפורמט BPMN 2.0 בדפדפן. חברו משימות, אירועים ושערים, ושמרו קובץ BPMN שניתן לעריכה או ייצאו את התרשים ל־SVG.",
+      },
+      hi: {
+        name: "BPMN एडिटर",
+        description:
+          "ब्राउज़र में BPMN 2.0 के प्रोसेस डायग्राम बनाएँ और संपादित करें। टास्क, इवेंट और गेटवे जोड़कर उन्हें कनेक्ट करें, फिर संपादन योग्य BPMN फ़ाइल सहेजें या SVG में निर्यात करें।",
+      },
+      id: {
+        name: "Editor BPMN",
+        description:
+          "Buat dan edit diagram proses BPMN 2.0 di browser. Hubungkan tugas, peristiwa, dan gerbang, lalu simpan file BPMN yang dapat diedit atau ekspor sebagai SVG.",
+      },
+      it: {
+        name: "Editor BPMN",
+        description:
+          "Crea e modifica diagrammi di processo BPMN 2.0 nel browser. Collega attività, eventi e gateway e salva un file BPMN modificabile o esporta il diagramma in SVG.",
+      },
+      ja: {
+        name: "BPMNエディター",
+        description:
+          "ブラウザーでBPMN 2.0のプロセス図を作成・編集できます。タスク、イベント、ゲートウェイを接続し、編集可能なBPMNファイルの保存やSVGのエクスポートができます。",
+      },
+      ko: {
+        name: "BPMN 편집기",
+        description:
+          "브라우저에서 BPMN 2.0 프로세스 다이어그램을 만들고 편집하세요. 작업, 이벤트, 게이트웨이를 연결한 다음 편집 가능한 BPMN 파일로 저장하거나 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting BPMN",
+        description:
+          "Cipta dan sunting rajah proses BPMN 2.0 dalam pelayar. Hubungkan tugas, peristiwa dan gerbang, kemudian simpan fail BPMN yang boleh disunting atau eksport sebagai SVG.",
+      },
+      nl: {
+        name: "BPMN-editor",
+        description:
+          "Maak en bewerk BPMN 2.0-procesdiagrammen in je browser. Verbind taken, gebeurtenissen en gateways en sla je diagram op als bewerkbaar BPMN-bestand of exporteer het als SVG.",
+      },
+      no: {
+        name: "BPMN-redigering",
+        description:
+          "Opprett og rediger BPMN 2.0-prosessdiagrammer i nettleseren. Koble sammen oppgaver, hendelser og gatewayer. Lagre diagrammet som en redigerbar BPMN-fil eller eksporter det som SVG.",
+      },
+      pl: {
+        name: "Edytor BPMN",
+        description:
+          "Twórz i edytuj diagramy procesów BPMN 2.0 w przeglądarce. Łącz zadania, zdarzenia i bramki, a następnie zapisz edytowalny plik BPMN lub wyeksportuj diagram do SVG.",
+      },
+      pt: {
+        name: "Editor de BPMN",
+        description:
+          "Crie e edite diagramas de processos BPMN 2.0 no navegador. Conecte tarefas, eventos e gateways e salve um arquivo BPMN editável ou exporte o diagrama em SVG.",
+      },
+      ru: {
+        name: "Редактор BPMN",
+        description:
+          "Создавайте и редактируйте диаграммы процессов BPMN 2.0 в браузере. Соединяйте задачи, события и шлюзы, сохраняйте редактируемые файлы BPMN и экспортируйте диаграммы в SVG.",
+      },
+      sv: {
+        name: "BPMN-redigerare",
+        description:
+          "Skapa och redigera BPMN 2.0-processdiagram i webbläsaren. Koppla ihop uppgifter, händelser och gateways. Spara diagrammet som en redigerbar BPMN-fil eller exportera det som SVG.",
+      },
+      th: {
+        name: "โปรแกรมแก้ไข BPMN",
+        description:
+          "สร้างและแก้ไขแผนภาพกระบวนการ BPMN 2.0 ในเบราว์เซอร์ เชื่อมโยงงาน เหตุการณ์ และเกตเวย์ แล้วบันทึกเป็นไฟล์ BPMN ที่แก้ไขต่อได้หรือส่งออกเป็น SVG",
+      },
+      tr: {
+        name: "BPMN Düzenleyici",
+        description:
+          "Tarayıcınızda BPMN 2.0 süreç diyagramları oluşturun ve düzenleyin. Görevleri, olayları ve geçitleri bağlayın. Diyagramı düzenlenebilir bir BPMN dosyası olarak kaydedin veya SVG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa BPMN",
+        description:
+          "Tạo và chỉnh sửa sơ đồ quy trình BPMN 2.0 trong trình duyệt. Kết nối tác vụ, sự kiện và cổng, rồi lưu tệp BPMN có thể chỉnh sửa hoặc xuất sang SVG.",
+      },
+      "zh-CN": {
+        name: "BPMN 编辑器",
+        description:
+          "在浏览器中创建和编辑 BPMN 2.0 流程图。连接任务、事件和网关，然后保存可编辑的 BPMN 文件或导出 SVG。",
+      },
+      "zh-TW": {
+        name: "BPMN 編輯器",
+        description:
+          "在瀏覽器中建立和編輯 BPMN 2.0 流程圖。連接工作、事件和閘道，然後儲存可編輯的 BPMN 檔案或匯出 SVG。",
+      },
+    },
+    relatedGroups: ["bpmn"],
+    relatedTools: ["bpmn-viewer", "bpmn-to-pdf-converter"],
+  },
+  {
     slug: "bpmn-to-pdf-converter",
     category: "diagram",
     secondaryCategories: ["pdf"],
@@ -96922,6 +97056,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["music-practice"],
     relatedTools: ["metronome", "audio-spectrum-analyzer"],
+  },
+  "bpmn-editor": {
+    slug: "bpmn-editor",
+    category: "diagram",
+    secondaryCategories: ["developer"],
+    icon: "workflow",
+    tags: [
+      "bpmn",
+      "process diagram",
+      "workflow",
+      "modeler",
+      "xml",
+      "editor",
+      "svg",
+    ],
+    locales: {
+      ar: {
+        name: "محرر BPMN",
+        description:
+          "أنشئ مخططات العمليات بتنسيق BPMN 2.0 وعدّلها في متصفحك. اربط المهام والأحداث والبوابات، ثم احفظ ملف BPMN قابلًا للتعديل أو صدّر المخطط بصيغة SVG.",
+      },
+      de: {
+        name: "BPMN-Editor",
+        description:
+          "Erstelle und bearbeite BPMN-2.0-Prozessdiagramme im Browser. Verbinde Aufgaben, Ereignisse und Gateways und speichere das Modell als bearbeitbare BPMN-Datei oder exportiere es als SVG.",
+      },
+      en: {
+        name: "BPMN Editor",
+        description:
+          "Create and edit BPMN 2.0 process diagrams in your browser. Connect tasks, events, and gateways, then save an editable BPMN file or export an SVG.",
+      },
+      es: {
+        name: "Editor BPMN",
+        description:
+          "Crea y edita diagramas de procesos BPMN 2.0 en tu navegador. Conecta tareas, eventos y compuertas y guarda un archivo BPMN editable o exporta el diagrama como SVG.",
+      },
+      fr: {
+        name: "Éditeur BPMN",
+        description:
+          "Créez et modifiez des diagrammes de processus BPMN 2.0 dans votre navigateur. Reliez les tâches, les événements et les passerelles, puis enregistrez un fichier BPMN modifiable ou exportez le diagramme en SVG.",
+      },
+      he: {
+        name: "עורך BPMN",
+        description:
+          "צרו וערכו תרשימי תהליכים בפורמט BPMN 2.0 בדפדפן. חברו משימות, אירועים ושערים, ושמרו קובץ BPMN שניתן לעריכה או ייצאו את התרשים ל־SVG.",
+      },
+      hi: {
+        name: "BPMN एडिटर",
+        description:
+          "ब्राउज़र में BPMN 2.0 के प्रोसेस डायग्राम बनाएँ और संपादित करें। टास्क, इवेंट और गेटवे जोड़कर उन्हें कनेक्ट करें, फिर संपादन योग्य BPMN फ़ाइल सहेजें या SVG में निर्यात करें।",
+      },
+      id: {
+        name: "Editor BPMN",
+        description:
+          "Buat dan edit diagram proses BPMN 2.0 di browser. Hubungkan tugas, peristiwa, dan gerbang, lalu simpan file BPMN yang dapat diedit atau ekspor sebagai SVG.",
+      },
+      it: {
+        name: "Editor BPMN",
+        description:
+          "Crea e modifica diagrammi di processo BPMN 2.0 nel browser. Collega attività, eventi e gateway e salva un file BPMN modificabile o esporta il diagramma in SVG.",
+      },
+      ja: {
+        name: "BPMNエディター",
+        description:
+          "ブラウザーでBPMN 2.0のプロセス図を作成・編集できます。タスク、イベント、ゲートウェイを接続し、編集可能なBPMNファイルの保存やSVGのエクスポートができます。",
+      },
+      ko: {
+        name: "BPMN 편집기",
+        description:
+          "브라우저에서 BPMN 2.0 프로세스 다이어그램을 만들고 편집하세요. 작업, 이벤트, 게이트웨이를 연결한 다음 편집 가능한 BPMN 파일로 저장하거나 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting BPMN",
+        description:
+          "Cipta dan sunting rajah proses BPMN 2.0 dalam pelayar. Hubungkan tugas, peristiwa dan gerbang, kemudian simpan fail BPMN yang boleh disunting atau eksport sebagai SVG.",
+      },
+      nl: {
+        name: "BPMN-editor",
+        description:
+          "Maak en bewerk BPMN 2.0-procesdiagrammen in je browser. Verbind taken, gebeurtenissen en gateways en sla je diagram op als bewerkbaar BPMN-bestand of exporteer het als SVG.",
+      },
+      no: {
+        name: "BPMN-redigering",
+        description:
+          "Opprett og rediger BPMN 2.0-prosessdiagrammer i nettleseren. Koble sammen oppgaver, hendelser og gatewayer. Lagre diagrammet som en redigerbar BPMN-fil eller eksporter det som SVG.",
+      },
+      pl: {
+        name: "Edytor BPMN",
+        description:
+          "Twórz i edytuj diagramy procesów BPMN 2.0 w przeglądarce. Łącz zadania, zdarzenia i bramki, a następnie zapisz edytowalny plik BPMN lub wyeksportuj diagram do SVG.",
+      },
+      pt: {
+        name: "Editor de BPMN",
+        description:
+          "Crie e edite diagramas de processos BPMN 2.0 no navegador. Conecte tarefas, eventos e gateways e salve um arquivo BPMN editável ou exporte o diagrama em SVG.",
+      },
+      ru: {
+        name: "Редактор BPMN",
+        description:
+          "Создавайте и редактируйте диаграммы процессов BPMN 2.0 в браузере. Соединяйте задачи, события и шлюзы, сохраняйте редактируемые файлы BPMN и экспортируйте диаграммы в SVG.",
+      },
+      sv: {
+        name: "BPMN-redigerare",
+        description:
+          "Skapa och redigera BPMN 2.0-processdiagram i webbläsaren. Koppla ihop uppgifter, händelser och gateways. Spara diagrammet som en redigerbar BPMN-fil eller exportera det som SVG.",
+      },
+      th: {
+        name: "โปรแกรมแก้ไข BPMN",
+        description:
+          "สร้างและแก้ไขแผนภาพกระบวนการ BPMN 2.0 ในเบราว์เซอร์ เชื่อมโยงงาน เหตุการณ์ และเกตเวย์ แล้วบันทึกเป็นไฟล์ BPMN ที่แก้ไขต่อได้หรือส่งออกเป็น SVG",
+      },
+      tr: {
+        name: "BPMN Düzenleyici",
+        description:
+          "Tarayıcınızda BPMN 2.0 süreç diyagramları oluşturun ve düzenleyin. Görevleri, olayları ve geçitleri bağlayın. Diyagramı düzenlenebilir bir BPMN dosyası olarak kaydedin veya SVG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa BPMN",
+        description:
+          "Tạo và chỉnh sửa sơ đồ quy trình BPMN 2.0 trong trình duyệt. Kết nối tác vụ, sự kiện và cổng, rồi lưu tệp BPMN có thể chỉnh sửa hoặc xuất sang SVG.",
+      },
+      "zh-CN": {
+        name: "BPMN 编辑器",
+        description:
+          "在浏览器中创建和编辑 BPMN 2.0 流程图。连接任务、事件和网关，然后保存可编辑的 BPMN 文件或导出 SVG。",
+      },
+      "zh-TW": {
+        name: "BPMN 編輯器",
+        description:
+          "在瀏覽器中建立和編輯 BPMN 2.0 流程圖。連接工作、事件和閘道，然後儲存可編輯的 BPMN 檔案或匯出 SVG。",
+      },
+    },
+    relatedGroups: ["bpmn"],
+    relatedTools: ["bpmn-viewer", "bpmn-to-pdf-converter"],
   },
   "bpmn-to-pdf-converter": {
     slug: "bpmn-to-pdf-converter",

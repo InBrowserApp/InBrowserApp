@@ -1,0 +1,4 @@
+{
+  "name": "Editor BPMN",
+  "description": "Buat dan edit diagram proses BPMN 2.0 di browser. Hubungkan tugas, peristiwa, dan gerbang, lalu simpan file BPMN yang dapat diedit atau ekspor sebagai SVG."
+}

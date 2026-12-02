@@ -1,0 +1,4 @@
+{
+  "name": "BPMN-Editor",
+  "description": "Erstelle und bearbeite BPMN-2.0-Prozessdiagramme im Browser. Verbinde Aufgaben, Ereignisse und Gateways und speichere das Modell als bearbeitbare BPMN-Datei oder exportiere es als SVG."
+}

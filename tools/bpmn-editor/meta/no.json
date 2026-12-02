@@ -1,0 +1,4 @@
+{
+  "name": "BPMN-redigering",
+  "description": "Opprett og rediger BPMN 2.0-prosessdiagrammer i nettleseren. Koble sammen oppgaver, hendelser og gatewayer. Lagre diagrammet som en redigerbar BPMN-fil eller eksporter det som SVG."
+}

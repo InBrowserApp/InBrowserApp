@@ -83,6 +83,7 @@
     "@tool/blake3-hash-text-or-file": "workspace:*",
     "@tool/bluetooth-le-explorer": "workspace:*",
     "@tool/bpm-detector": "workspace:*",
+    "@tool/bpmn-editor": "workspace:*",
     "@tool/bpmn-to-pdf-converter": "workspace:*",
     "@tool/bpmn-viewer": "workspace:*",
     "@tool/browser-media-codec-test": "workspace:*",

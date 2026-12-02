@@ -1,0 +1,113 @@
+import type Modeler from "bpmn-js/lib/Modeler"
+
+import "bpmn-js/dist/assets/diagram-js.css"
+import "bpmn-js/dist/assets/bpmn-js.css"
+import "bpmn-js/dist/assets/bpmn-font/css/bpmn.css"
+import "./canvas.css"
+
+type Bounds = { x: number; y: number; width: number; height: number }
+type Canvas = {
+  resized(): void
+  viewbox(): { inner: Bounds; outer: Bounds }
+  viewbox(box: Bounds): void
+  zoom(): number
+  zoom(scale: number, center: "auto"): number
+}
+type CommandStack = {
+  canUndo(): boolean
+  canRedo(): boolean
+  undo(): void
+  redo(): void
+}
+
+export function translateLabel(
+  labels: Readonly<Record<string, string>>,
+  template: string,
+  replacements: Readonly<Record<string, string>> = {}
+) {
+  const label = labels[template] ?? template
+  return label.replace(
+    /\{([^}]+)\}/g,
+    (token, key: string) => replacements[key] ?? token
+  )
+}
+
+export async function createModeler(
+  container: HTMLElement,
+  labels: Readonly<Record<string, string>>
+) {
+  const { default: BpmnModeler } = await import("bpmn-js/lib/Modeler")
+  const modeler = new BpmnModeler({
+    container,
+    zoomScroll: { enabled: false },
+    additionalModules: [
+      {
+        translate: [
+          "value",
+          (template: string, replacements?: Record<string, string>) =>
+            translateLabel(labels, template, replacements),
+        ],
+      },
+    ],
+  })
+  keepContextPadVisible(modeler, container)
+  return {
+    modeler,
+    canvas: modeler.get<Canvas>("canvas"),
+    stack: modeler.get<CommandStack>("commandStack"),
+  }
+}
+
+export type EditorEngine = Awaited<ReturnType<typeof createModeler>>
+
+export function fitDiagram(canvas: Canvas, paletteWidth: number) {
+  const { inner, outer } = canvas.viewbox()
+  const margin = 20
+  const width = outer.width - paletteWidth - 2 * margin
+  const height = outer.height - 2 * margin
+  if (!inner.width || !inner.height || width <= 0 || height <= 0) return
+  const scale = Math.min(1, width / inner.width, height / inner.height)
+  const viewWidth = outer.width / scale
+  const viewHeight = outer.height / scale
+  canvas.viewbox({
+    x: inner.x + (inner.width - viewWidth - paletteWidth / scale) / 2,
+    y: inner.y + (inner.height - viewHeight) / 2,
+    width: viewWidth,
+    height: viewHeight,
+  })
+}
+
+export async function exportXml(modeler: Pick<Modeler, "saveXML">) {
+  const { xml } = await modeler.saveXML({ format: true })
+  if (xml === undefined) throw new Error("Missing BPMN XML")
+  return xml
+}
+
+function keepContextPadVisible(modeler: Modeler, container: HTMLElement) {
+  let frame = 0
+  modeler.on(["contextPad.open", "canvas.viewbox.changed"], () => {
+    cancelAnimationFrame(frame)
+    frame = requestAnimationFrame(() => {
+      const pad = container.querySelector<HTMLElement>(".djs-context-pad.open")
+      if (!pad) return
+      const x = padOffset(
+        pad.offsetLeft,
+        pad.offsetWidth,
+        container.clientWidth
+      )
+      const y = padOffset(
+        pad.offsetTop,
+        pad.offsetHeight,
+        container.clientHeight
+      )
+      pad.style.translate = `${x}px ${y}px`
+    })
+  })
+  modeler.on("diagram.destroy", () => cancelAnimationFrame(frame))
+}
+
+function padOffset(position: number, size: number, available: number) {
+  const inset = 6
+  const closest = Math.max(inset, Math.min(available - size - inset, position))
+  return closest - position
+}

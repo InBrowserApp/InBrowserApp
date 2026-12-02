@@ -384,6 +384,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "โปรแกรมแก้ไข BPMN",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "เครื่องมือแปลงไฟล์ BPMN เป็น PDF",
     slug: "bpmn-to-pdf-converter",
   },
