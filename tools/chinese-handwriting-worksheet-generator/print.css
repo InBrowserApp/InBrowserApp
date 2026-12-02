@@ -125,6 +125,8 @@
     break-after: page;
     break-inside: avoid;
     page: hanzi-a4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
     width: 210mm;
   }
 

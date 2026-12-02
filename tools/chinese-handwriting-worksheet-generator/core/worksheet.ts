@@ -4,41 +4,30 @@ import { addTraditionalDict, pinyin } from "pinyin-pro"
 addTraditionalDict(traditionalDictionary)
 
 const ideograph = /\p{Script=Han}/u
-const variationSelector = /\p{Variation_Selector}/u
+const hanCluster = /\p{Script=Han}\p{Variation_Selector}*/gu
+const variationSelectors = /\p{Variation_Selector}/gu
 const rowsPerSheet = 8
 export const boxesPerRow = 8
 export const tracingOptions = [0, 1, 2, 3, 4] as const
 export type Paper = "a4" | "letter"
 
-export type PracticeRow = { id: string; character: string; reading: string }
+export type PracticeRow = { character: string; reading: string }
 
 export function practiceRows(text: string): PracticeRow[] {
-  const syllables = pinyin(text, {
+  const characters = text.match(hanCluster) ?? []
+  // Normalize only the lookup so glyph variants do not interrupt phrase context.
+  const lookupText = text.replace(variationSelectors, "").normalize("NFC")
+  const syllables = pinyin(lookupText, {
     type: "all",
     nonZh: "spaced",
     traditional: true,
     segmentit: 1,
-  })
-  const characters: { character: string; reading: string }[] = []
-  let previous: (typeof characters)[number] | undefined
-  for (const syllable of syllables) {
-    if (ideograph.test(syllable.origin)) {
-      previous = { character: syllable.origin, reading: syllable.pinyin }
-      characters.push(previous)
-    } else if (previous && variationSelector.test(syllable.origin)) {
-      previous.character += syllable.origin
-    } else {
-      previous = undefined
-    }
-  }
+  }).filter(({ origin }) => ideograph.test(origin))
 
-  const occurrences = new Map<string, number>()
-  return characters.map((row) => {
-    const key = JSON.stringify([row.character, row.reading])
-    const occurrence = (occurrences.get(key) ?? 0) + 1
-    occurrences.set(key, occurrence)
-    return { ...row, id: `${key}:${occurrence}` }
-  })
+  return characters.map((character, index) => ({
+    character,
+    reading: syllables[index]!.pinyin,
+  }))
 }
 
 export function worksheets(rows: PracticeRow[]) {

@@ -22,8 +22,8 @@ export function HandwritingSheet({
           {title}
         </p>
         <div className="hanzi-practice-rows">
-          {rows.map(({ id, character, reading }) => (
-            <div className="hanzi-practice-row" key={id}>
+          {rows.map(({ character, reading }, index) => (
+            <div className="hanzi-practice-row" key={index}>
               {showPinyin && (
                 <p className="hanzi-reading" lang="zh-Latn" dir="ltr">
                   {reading}

@@ -33,7 +33,21 @@ describe("Chinese handwriting practice rows", () => {
     expect(practiceRows("English 123 🎉\uFE0F")).toEqual([])
   })
 
-  it("has stable identifiers for repeated characters and their contextual readings", () => {
+  it("uses phrase context around variation selectors and compatibility Han", () => {
+    const rows = practiceRows("銀\u{E0100}行，重\u{E0100}慶；銀行、音樂")
+    expect(rows.map(({ character, reading }) => [character, reading])).toEqual([
+      ["銀\u{E0100}", "yín"],
+      ["行", "háng"],
+      ["重\u{E0100}", "chóng"],
+      ["慶", "qìng"],
+      ["銀", "yín"],
+      ["行", "háng"],
+      ["音", "yīn"],
+      ["樂", "yuè"],
+    ])
+  })
+
+  it("returns repeated characters in order with their own phrase readings", () => {
     const rows = practiceRows("银行行走银行")
     const readings = rows.filter(({ character }) => character === "行")
     expect(readings.map(({ reading }) => reading)).toEqual([
@@ -41,7 +55,6 @@ describe("Chinese handwriting practice rows", () => {
       "xíng",
       "háng",
     ])
-    expect(new Set(readings.map(({ id }) => id)).size).toBe(3)
     expect(practiceRows("字、银行行走银行").slice(1)).toEqual(rows)
   })
 

@@ -38,7 +38,7 @@ export default function ChineseHandwritingWorksheetGenerator({
   const textId = useId()
   const example = lang === "zh-TW" ? traditionalSample : sample
   const [text, setText] = useState(example)
-  const [edits, setEdits] = useState(new Map<string, string>())
+  const [edits, setEdits] = useState(new Map<number, string>())
   const [tracing, setTracing] = useState(2)
   const [paper, setPaper] = useState<Paper>("a4")
   const [showPinyin, setShowPinyin] = useState(true)
@@ -47,9 +47,9 @@ export default function ChineseHandwritingWorksheetGenerator({
   useEffect(() => setMounted(true), [])
 
   const rows = useMemo(() => practiceRows(text), [text])
-  const readings = rows.map((row) => ({
+  const readings = rows.map((row, index) => ({
     ...row,
-    reading: edits.get(row.id) ?? row.reading,
+    reading: edits.get(index) ?? row.reading,
   }))
   const sheets = worksheets(readings)
   const displayed = sheets[page]
@@ -64,6 +64,7 @@ export default function ChineseHandwritingWorksheetGenerator({
 
   function changeText(value: string) {
     setText(value)
+    setEdits(new Map())
     setPage(0)
   }
 
@@ -80,10 +81,7 @@ export default function ChineseHandwritingWorksheetGenerator({
                 type="button"
                 variant="ghost"
                 className="h-auto min-h-10 whitespace-normal"
-                onClick={() => {
-                  changeText(example)
-                  setEdits(new Map())
-                }}
+                onClick={() => changeText(example)}
               >
                 <FlaskConical aria-hidden="true" data-icon="inline-start" />
                 {m.example}
@@ -146,8 +144,8 @@ export default function ChineseHandwritingWorksheetGenerator({
                 {m.editPinyin}
               </summary>
               <div className="grid grid-cols-2 gap-2 pb-3">
-                {readings.map(({ id, character, reading }, index) => (
-                  <div key={id} className="flex min-w-0 items-center gap-2">
+                {readings.map(({ character, reading }, index) => (
+                  <div key={index} className="flex min-w-0 items-center gap-2">
                     <span className="shrink-0 text-base" aria-hidden="true">
                       {character}
                     </span>
@@ -161,7 +159,9 @@ export default function ChineseHandwritingWorksheetGenerator({
                       className="h-10"
                       onChange={(event) => {
                         const value = event.currentTarget.value
-                        setEdits((current) => new Map(current).set(id, value))
+                        setEdits((current) =>
+                          new Map(current).set(index, value)
+                        )
                       }}
                     />
                   </div>
