@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da STEP a OBJ",
+  "description": "Converti parti e assiemi CAD in formato STEP o STP in Wavefront OBJ nel browser. Esporta una mesh triangolare con i nomi e le posizioni delle parti per i programmi di modellazione 3D."
+}

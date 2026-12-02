@@ -1,0 +1,4 @@
+{
+  "name": "STEP → OBJ 변환기",
+  "description": "브라우저에서 STEP 또는 STP CAD 부품과 조립품을 Wavefront OBJ로 변환합니다. 부품 이름과 배치를 유지한 삼각형 메시를 내보내 3D 모델링 도구에서 사용하세요."
+}

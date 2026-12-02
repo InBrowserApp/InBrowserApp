@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter STEP na OBJ",
+  "description": "Konwertuj części i zespoły CAD z formatu STEP lub STP na Wavefront OBJ w przeglądarce. Eksportuj siatkę trójkątów z nazwami i położeniem części do programów do modelowania 3D."
+}

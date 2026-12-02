@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi STEP sang OBJ",
+  "description": "Chuyển chi tiết và cụm lắp ráp CAD từ STEP hoặc STP sang Wavefront OBJ ngay trong trình duyệt. Xuất lưới tam giác, giữ tên và vị trí của các chi tiết để dùng trong phần mềm dựng mô hình 3D."
+}

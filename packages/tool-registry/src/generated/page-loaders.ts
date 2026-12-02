@@ -698,6 +698,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "standard-deviation-percentile-calculator": () =>
     import("@tool/standard-deviation-percentile-calculator/page"),
   "step-to-glb-converter": () => import("@tool/step-to-glb-converter/page"),
+  "step-to-obj-converter": () => import("@tool/step-to-obj-converter/page"),
   "step-to-stl-converter": () => import("@tool/step-to-stl-converter/page"),
   "step-viewer": () => import("@tool/step-viewer/page"),
   "stereo-channel-splitter": () => import("@tool/stereo-channel-splitter/page"),

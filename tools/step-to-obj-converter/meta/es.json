@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de STEP a OBJ",
+  "description": "Convierte piezas y ensamblajes CAD en formato STEP o STP a Wavefront OBJ en tu navegador. Exporta una malla triangular con los nombres y las posiciones de las piezas para usarla en herramientas de modelado 3D."
+}

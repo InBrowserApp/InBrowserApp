@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur STEP en OBJ",
+  "description": "Convertissez des pièces et assemblages CAO STEP ou STP en Wavefront OBJ dans votre navigateur. Exportez un maillage triangulaire qui conserve le nom et la position des pièces pour vos outils de modélisation 3D."
+}

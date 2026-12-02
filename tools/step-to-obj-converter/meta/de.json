@@ -1,0 +1,4 @@
+{
+  "name": "STEP-zu-OBJ-Konverter",
+  "description": "Wandle CAD-Bauteile und -Baugruppen aus STEP oder STP im Browser in Wavefront OBJ um. Exportiere ein Dreiecksnetz mit den Namen und Positionen der Bauteile für 3D-Modellierungsprogramme."
+}

@@ -50602,6 +50602,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "step-to-obj-converter",
+    language: "ar",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "de",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "en",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "es",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "fr",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "he",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "hi",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "id",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "it",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "ja",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "ko",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "ms",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "nl",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "no",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "pl",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "pt",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "ru",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "sv",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "th",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "tr",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "vi",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "step-to-obj-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "step-to-stl-converter",
     language: "ar",
   },

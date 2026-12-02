@@ -1,0 +1,4 @@
+{
+  "failed": "Impossibile convertire il file. Apri un modello STEP o STP con superfici 3D.",
+  "unitHint": "Scegli i millimetri quando importi l’OBJ. Le coordinate sono espresse in millimetri e il formato OBJ non prevede un’unità di misura."
+}

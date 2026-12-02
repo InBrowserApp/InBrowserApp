@@ -1,0 +1,4 @@
+{
+  "failed": "File ini tidak dapat dikonversi. Buka model STEP atau STP yang memiliki permukaan 3D.",
+  "unitHint": "Pilih milimeter saat mengimpor OBJ. Koordinatnya dinyatakan dalam milimeter dan file OBJ tidak menyimpan satuan."
+}

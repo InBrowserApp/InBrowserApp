@@ -1,0 +1,4 @@
+{
+  "name": "Konverter STEP ke OBJ",
+  "description": "Konversi komponen dan rakitan CAD dari STEP atau STP ke Wavefront OBJ di browser. Ekspor mesh segitiga dengan nama dan posisi komponen untuk digunakan dalam aplikasi pemodelan 3D."
+}

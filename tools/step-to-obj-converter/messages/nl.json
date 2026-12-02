@@ -1,0 +1,4 @@
+{
+  "failed": "Het bestand kon niet worden geconverteerd. Open een STEP- of STP-model met 3D-oppervlakken.",
+  "unitHint": "Kies millimeters bij het importeren van het OBJ-bestand. De coördinaten zijn uitgedrukt in millimeters. OBJ-bestanden slaan de eenheid niet op."
+}
