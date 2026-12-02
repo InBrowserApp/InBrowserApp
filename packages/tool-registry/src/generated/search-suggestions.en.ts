@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Video Metadata Cleaner",
+    slug: "video-metadata-cleaner",
+  },
+  {
+    category: "video",
     name: "Pixelate Video",
     slug: "video-pixelation",
   },

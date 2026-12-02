@@ -1,0 +1,4 @@
+{
+  "name": "Videometadaten-Bereiniger",
+  "description": "Entferne Aufnahmeort, Kameradaten, Datum und weitere Metadaten aus MP4- und MOV-Videos. Bild und Ton bleiben ohne Neukodierung erhalten."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Limpiador de metadatos de video",
+  "description": "Elimina los datos de ubicación, las fechas, la información de la cámara y otros metadatos de videos MP4 y MOV. Conserva la imagen y el audio originales sin recodificar."
+}

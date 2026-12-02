@@ -89964,6 +89964,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "video-metadata-cleaner",
+    category: "video",
+    icon: "file-cog",
+    tags: [
+      "video",
+      "metadata",
+      "remove",
+      "privacy",
+      "gps",
+      "location",
+      "mp4",
+      "mov",
+    ],
+    locales: {
+      ar: {
+        name: "منظف البيانات الوصفية للفيديو",
+        description:
+          "أزل بيانات الموقع ومعلومات الكاميرا والتواريخ وغيرها من البيانات الوصفية من فيديوهات MP4 وMOV. احتفظ بالصورة والصوت الأصليين دون إعادة ترميز.",
+      },
+      de: {
+        name: "Videometadaten-Bereiniger",
+        description:
+          "Entferne Aufnahmeort, Kameradaten, Datum und weitere Metadaten aus MP4- und MOV-Videos. Bild und Ton bleiben ohne Neukodierung erhalten.",
+      },
+      en: {
+        name: "Video Metadata Cleaner",
+        description:
+          "Remove location, camera information, dates, and other metadata from MP4 and MOV videos. Keep the original picture and audio without re-encoding.",
+      },
+      es: {
+        name: "Limpiador de metadatos de video",
+        description:
+          "Elimina los datos de ubicación, las fechas, la información de la cámara y otros metadatos de videos MP4 y MOV. Conserva la imagen y el audio originales sin recodificar.",
+      },
+      fr: {
+        name: "Nettoyeur de métadonnées vidéo",
+        description:
+          "Supprimez les données de localisation, les dates, les informations sur l’appareil et d’autres métadonnées des vidéos MP4 et MOV. Conservez l’image et le son d’origine sans réencodage.",
+      },
+      he: {
+        name: "מנקה מטא-נתונים לסרטונים",
+        description:
+          "הסירו פרטי מיקום, מידע על המצלמה, תאריכים ומטא-נתונים נוספים מסרטוני MP4 ו-MOV. התמונה והקול המקוריים נשמרים ללא קידוד מחדש.",
+      },
+      hi: {
+        name: "वीडियो मेटाडेटा क्लीनर",
+        description:
+          "MP4 और MOV वीडियो से लोकेशन, कैमरे की जानकारी, तारीखें और अन्य मेटाडेटा हटाएँ। मूल वीडियो और ऑडियो बिना दोबारा एन्कोड किए बरकरार रहते हैं।",
+      },
+      id: {
+        name: "Pembersih Metadata Video",
+        description:
+          "Hapus data lokasi, informasi kamera, tanggal pembuatan, dan metadata lain dari video MP4 dan MOV. Pertahankan gambar dan audio asli tanpa pengodean ulang.",
+      },
+      it: {
+        name: "Rimuovi i metadati da un video",
+        description:
+          "Rimuovi la posizione, le date, i dati della fotocamera e altri metadati dai video MP4 e MOV. Mantieni le immagini e l’audio originali senza ricodifica.",
+      },
+      ja: {
+        name: "動画メタデータクリーナー",
+        description:
+          "MP4やMOVの動画から位置情報、カメラ情報、日付などのメタデータを削除します。再エンコードせずに元の映像と音声を保持します。",
+      },
+      ko: {
+        name: "동영상 메타데이터 클리너",
+        description:
+          "MP4, MOV 동영상의 위치, 카메라 정보, 날짜 등 메타데이터를 제거합니다. 재인코딩 없이 원본 영상과 오디오를 유지합니다.",
+      },
+      ms: {
+        name: "Pembersih Metadata Video",
+        description:
+          "Buang data lokasi, butiran kamera, tarikh penciptaan dan metadata lain daripada video MP4 dan MOV. Kekalkan paparan dan audio asal tanpa pengekodan semula.",
+      },
+      nl: {
+        name: "Metadata uit video verwijderen",
+        description:
+          "Verwijder locatiegegevens, cameragegevens, datums en andere metadata uit MP4- en MOV-video’s. Behoud het oorspronkelijke beeld en geluid zonder hercodering.",
+      },
+      no: {
+        name: "Fjern metadata fra video",
+        description:
+          "Fjern stedsdata, kamerainformasjon, datoer og andre metadata fra MP4- og MOV-videoer. Behold det opprinnelige bildet og lyden uten omkoding.",
+      },
+      pl: {
+        name: "Usuwanie metadanych z filmów",
+        description:
+          "Usuń dane o lokalizacji, informacje o kamerze, daty i inne metadane z plików MP4 i MOV. Zachowaj oryginalny obraz i dźwięk bez ponownego kodowania.",
+      },
+      pt: {
+        name: "Remover metadados de vídeo",
+        description:
+          "Remova dados de localização, datas, informações da câmera e outros metadados de vídeos MP4 e MOV. Mantenha a imagem e o áudio originais sem recodificar.",
+      },
+      ru: {
+        name: "Очистка метаданных видео",
+        description:
+          "Удалите сведения о местоположении и камере, даты создания и другие метаданные из видео MP4 и MOV. Изображение и звук сохраняются без перекодирования.",
+      },
+      sv: {
+        name: "Ta bort metadata från video",
+        description:
+          "Ta bort platsdata, kamerainformation, datum och annan metadata från MP4- och MOV-videor. Kopiera det ursprungliga bild- och ljudinnehållet utan omkodning.",
+      },
+      th: {
+        name: "เครื่องมือลบข้อมูลเมตาของวิดีโอ",
+        description:
+          "ลบข้อมูลตำแหน่ง วันที่สร้าง ข้อมูลกล้อง และข้อมูลเมตาอื่น ๆ จากวิดีโอ MP4 และ MOV คงภาพและเสียงต้นฉบับไว้ได้โดยไม่ต้องเข้ารหัสใหม่",
+      },
+      tr: {
+        name: "Video Meta Verisi Temizleyici",
+        description:
+          "MP4 ve MOV videolarından konum, kamera bilgileri, tarihler ve diğer meta verileri kaldırın. Orijinal görüntüyü ve sesi yeniden kodlamadan koruyun.",
+      },
+      vi: {
+        name: "Xóa siêu dữ liệu video",
+        description:
+          "Xóa dữ liệu vị trí, thông tin máy ảnh, ngày tạo và các siêu dữ liệu khác khỏi video MP4 và MOV. Giữ nguyên hình ảnh và âm thanh mà không cần mã hóa lại.",
+      },
+      "zh-CN": {
+        name: "视频元数据清理器",
+        description:
+          "移除 MP4 和 MOV 视频中的位置信息、相机信息、日期等元数据。无需重新编码即可保留原始画面和音频。",
+      },
+      "zh-TW": {
+        name: "影片元資料清理器",
+        description:
+          "移除 MP4 和 MOV 影片中的位置資訊、相機資訊、日期等元資料。無需重新編碼即可保留原始畫面和音訊。",
+      },
+    },
+  },
+  {
     slug: "video-pixelation",
     category: "video",
     icon: "layout-grid",

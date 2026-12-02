@@ -64494,6 +64494,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-metadata-cleaner",
+    language: "ar",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "de",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "en",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "es",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "fr",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "he",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "hi",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "id",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "it",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "ja",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "ko",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "ms",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "nl",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "no",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "pl",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "pt",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "ru",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "sv",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "th",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "tr",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "vi",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-metadata-cleaner",
+    language: "zh-TW",
+  },
+  {
     slug: "video-pixelation",
     language: "ar",
   },

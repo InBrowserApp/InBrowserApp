@@ -1,0 +1,4 @@
+{
+  "name": "Pembersih Metadata Video",
+  "description": "Buang data lokasi, butiran kamera, tarikh penciptaan dan metadata lain daripada video MP4 dan MOV. Kekalkan paparan dan audio asal tanpa pengekodan semula."
+}
