@@ -2314,6 +2314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Konwerter ODT ↔ DOCX",
+    slug: "odt-docx-converter",
+  },
+  {
+    category: "document",
     name: "Konwerter ODT na PDF",
     slug: "odt-to-pdf-converter",
   },

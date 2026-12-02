@@ -2314,6 +2314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "التحويل بين ODT وDOCX",
+    slug: "odt-docx-converter",
+  },
+  {
+    category: "document",
     name: "محول ODT إلى PDF",
     slug: "odt-to-pdf-converter",
   },

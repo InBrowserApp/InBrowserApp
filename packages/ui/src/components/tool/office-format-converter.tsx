@@ -21,6 +21,7 @@ type State =
 const mime: Record<EditableFormat["output"], string> = {
   docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
   pptx: "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+  odt: "application/vnd.oasis.opendocument.text",
 }
 
 type Messages = Record<
@@ -37,17 +38,27 @@ type Messages = Record<
 >
 
 export function OfficeFormatConverter({
-  format,
+  formats,
   messages: m,
 }: {
-  format: EditableFormat
+  formats: readonly [EditableFormat, ...EditableFormat[]]
   messages: Messages
 }) {
-  const extension = `.${format.format}`
   const job = useRef<AbortController | null>(null)
   const action = useRef<HTMLButtonElement>(null)
   const [source, setSource] = useState<File | null>(null)
   const [state, setState] = useState<State | null>(null)
+  const sourceName = source?.name ?? ""
+  const lowerName = sourceName.toLowerCase()
+  const selectedFormat = formats.find(({ format }) =>
+    lowerName.endsWith("." + format)
+  )
+  const format = selectedFormat ?? formats[0]
+  const allowed = formats.map(({ format }) => "." + format)
+  const showAction = formats.length === 1 || Boolean(selectedFormat)
+  const outputName = format.output.toUpperCase()
+  const convertLabel = m.convert.replace("{format}", outputName)
+  const downloadLabel = m.download.replace("{format}", outputName)
 
   useEffect(() => () => job.current?.abort(), [])
 
@@ -68,7 +79,7 @@ export function OfficeFormatConverter({
   }
 
   async function convert() {
-    if (!source || job.current) return
+    if (!source || !showAction || job.current) return
     const controller = new AbortController()
     const { signal } = controller
     const update = (value: State) => {
@@ -94,20 +105,25 @@ export function OfficeFormatConverter({
     }
   }
 
-  const sourceName = source?.name ?? ""
-  const basename = sourceName.toLowerCase().endsWith(extension)
-    ? sourceName.slice(0, -extension.length)
+  const basename = selectedFormat
+    ? sourceName.slice(0, -selectedFormat.format.length - 1)
     : sourceName
   const busy = state?.kind === "working"
   const ready = state?.kind === "ready"
+  const error =
+    state?.kind === "error"
+      ? m[state.code]
+      : source && !showAction
+        ? m.invalid
+        : ""
 
   return (
     <div className="min-w-0 space-y-4">
       <FileDropPicker
         name={sourceName}
         compactName
-        accept={extension}
-        formats={extension}
+        accept={allowed.join(",")}
+        formats={allowed.join(", ")}
         icon={FileText}
         labels={{
           chooseFile: m.chooseFile,
@@ -121,10 +137,10 @@ export function OfficeFormatConverter({
           <DocumentDownload
             file={state.file}
             filename={`${basename || "document"}.${format.output}`}
-            label={m.download}
+            label={downloadLabel}
             focusOnReady
           />
-        ) : (
+        ) : showAction ? (
           <Button
             ref={action}
             type="button"
@@ -138,9 +154,9 @@ export function OfficeFormatConverter({
             ) : (
               <FilePenLine data-icon="inline-start" aria-hidden="true" />
             )}
-            {m.convert}
+            {convertLabel}
           </Button>
-        )}
+        ) : null}
         {busy && (
           <Button
             type="button"
@@ -158,11 +174,11 @@ export function OfficeFormatConverter({
           ready ? "sr-only" : "text-sm text-muted-foreground empty:sr-only"
         }
       >
-        {busy ? m[state.stage] : ready ? m.download : ""}
+        {busy ? m[state.stage] : ready ? downloadLabel : ""}
       </p>
-      {state?.kind === "error" && (
+      {error && (
         <Alert variant="destructive">
-          <AlertDescription>{m[state.code]}</AlertDescription>
+          <AlertDescription>{error}</AlertDescription>
         </Alert>
       )}
     </div>

@@ -2314,6 +2314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "โปรแกรมแปลง ODT ↔ DOCX",
+    slug: "odt-docx-converter",
+  },
+  {
+    category: "document",
     name: "โปรแกรมแปลง ODT เป็น PDF",
     slug: "odt-to-pdf-converter",
   },

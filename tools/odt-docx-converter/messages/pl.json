@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Wybierz plik ODT lub DOCX",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść plik tutaj",
+  "convert": "Konwertuj na {format}",
+  "download": "Pobierz {format}",
+  "cancel": "Anuluj",
+  "opening": "Otwieranie dokumentu…",
+  "engineLoading": "Wczytywanie konwertera…",
+  "converting": "Konwertowanie dokumentu…",
+  "invalid": "Nie udało się przekonwertować dokumentu. Wybierz prawidłowy plik .odt lub .docx.",
+  "protected": "Do otwarcia dokumentu potrzebne jest hasło. Najpierw zapisz niezaszyfrowaną kopię.",
+  "unsupported": "Dokument zawiera nieobsługiwane lub połączone elementy. Zapisz lokalną kopię w formacie ODT lub DOCX i spróbuj ponownie.",
+  "resource": "Podczas konwersji zabrakło pamięci w przeglądarce. Spróbuj użyć mniejszego pliku.",
+  "engineUnavailable": "Nie udało się wczytać konwertera. Spróbuj ponownie załadować tę stronę w aktualnej przeglądarce."
+}

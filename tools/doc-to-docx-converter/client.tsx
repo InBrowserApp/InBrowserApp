@@ -4,7 +4,7 @@ import type English from "./messages/en.json"
 export default function Client({ messages }: { messages: typeof English }) {
   return (
     <OfficeFormatConverter
-      format={{ format: "doc", output: "docx" }}
+      formats={[{ format: "doc", output: "docx" }]}
       messages={messages}
     />
   )

@@ -582,6 +582,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "obj-to-stl-converter": () => import("@tool/obj-to-stl-converter/page"),
   "obj-viewer": () => import("@tool/obj-viewer/page"),
   "ods-to-xlsx-converter": () => import("@tool/ods-to-xlsx-converter/page"),
+  "odt-docx-converter": () => import("@tool/odt-docx-converter/page"),
   "odt-to-pdf-converter": () => import("@tool/odt-to-pdf-converter/page"),
   "odt-viewer": () => import("@tool/odt-viewer/page"),
   "ofd-to-pdf-converter": () => import("@tool/ofd-to-pdf-converter/page"),

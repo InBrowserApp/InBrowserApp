@@ -2314,6 +2314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ODT ↔ DOCX 변환기",
+    slug: "odt-docx-converter",
+  },
+  {
+    category: "document",
     name: "ODT → PDF 변환기",
     slug: "odt-to-pdf-converter",
   },

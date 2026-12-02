@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Velg en ODT- eller DOCX-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp filen her",
+  "convert": "Konverter til {format}",
+  "download": "Last ned {format}",
+  "cancel": "Avbryt",
+  "opening": "Åpner dokumentet …",
+  "engineLoading": "Laster konvertereren …",
+  "converting": "Konverterer dokumentet …",
+  "invalid": "Kunne ikke konvertere dokumentet. Velg en gyldig .odt- eller .docx-fil.",
+  "protected": "Dokumentet krever et passord for å åpnes. Lagre en ukryptert kopi først.",
+  "unsupported": "Dokumentet inneholder koblet innhold eller innhold som ikke støttes. Lagre en lokal ODT- eller DOCX-kopi og prøv på nytt.",
+  "resource": "Nettleseren gikk tom for minne under konverteringen. Prøv en mindre fil.",
+  "engineUnavailable": "Kunne ikke laste konvertereren. Prøv å laste siden på nytt i en oppdatert nettleser."
+}

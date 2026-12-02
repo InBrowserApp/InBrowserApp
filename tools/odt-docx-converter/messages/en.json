@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Choose an ODT or DOCX file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop it here",
+  "convert": "Convert to {format}",
+  "download": "Download {format}",
+  "cancel": "Cancel",
+  "opening": "Opening document…",
+  "engineLoading": "Loading the conversion engine…",
+  "converting": "Converting document…",
+  "invalid": "Could not convert this document. Choose a valid .odt or .docx file.",
+  "protected": "This document needs a password to open. Save an unencrypted copy first.",
+  "unsupported": "This document contains unsupported or linked content. Save a local ODT or DOCX copy and try again.",
+  "resource": "Your browser ran out of memory while converting this document. Try a smaller file.",
+  "engineUnavailable": "Could not load the converter. Try reloading this page in a current browser."
+}

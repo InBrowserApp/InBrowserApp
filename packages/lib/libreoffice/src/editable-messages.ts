@@ -1,6 +1,8 @@
 export type EditableFormat =
   | { format: "doc"; output: "docx" }
   | { format: "ppt"; output: "pptx" }
+  | { format: "odt"; output: "docx" }
+  | { format: "docx"; output: "odt" }
 export type Progress = "engineLoading" | "converting"
 export type Failure =
   | "invalid"

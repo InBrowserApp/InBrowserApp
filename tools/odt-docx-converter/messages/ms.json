@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Pilih fail ODT atau DOCX",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini",
+  "convert": "Tukar kepada {format}",
+  "download": "Muat turun {format}",
+  "cancel": "Batal",
+  "opening": "Sedang membuka dokumen…",
+  "engineLoading": "Sedang memuatkan enjin penukaran…",
+  "converting": "Sedang menukar dokumen…",
+  "invalid": "Dokumen ini tidak dapat ditukar. Pilih fail .odt atau .docx yang sah.",
+  "protected": "Dokumen ini memerlukan kata laluan untuk dibuka. Simpan salinan yang tidak disulitkan dahulu.",
+  "unsupported": "Dokumen ini mengandungi kandungan berpaut atau kandungan yang tidak disokong. Simpan salinan ODT atau DOCX pada peranti anda dan cuba lagi.",
+  "resource": "Pelayar kehabisan memori semasa menukar dokumen ini. Cuba fail yang lebih kecil.",
+  "engineUnavailable": "Penukar tidak dapat dimuatkan. Cuba muat semula halaman ini dalam pelayar versi terkini."
+}

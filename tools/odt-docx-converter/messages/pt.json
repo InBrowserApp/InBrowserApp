@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Escolher arquivo ODT ou DOCX",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Ou arraste o arquivo até aqui",
+  "convert": "Converter para {format}",
+  "download": "Baixar {format}",
+  "cancel": "Cancelar",
+  "opening": "Abrindo o documento…",
+  "engineLoading": "Carregando o mecanismo de conversão…",
+  "converting": "Convertendo o documento…",
+  "invalid": "Não foi possível converter o documento. Escolha um arquivo .odt ou .docx válido.",
+  "protected": "Este documento exige uma senha para ser aberto. Salve primeiro uma cópia sem criptografia.",
+  "unsupported": "Este documento contém itens incompatíveis ou vinculados. Salve uma cópia local em ODT ou DOCX e tente novamente.",
+  "resource": "O navegador ficou sem memória durante a conversão. Tente usar um arquivo menor.",
+  "engineUnavailable": "Não foi possível carregar o conversor. Tente recarregar a página em um navegador atualizado."
+}
