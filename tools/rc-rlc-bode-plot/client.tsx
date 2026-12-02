@@ -74,6 +74,8 @@ export default function Client({
     : null
   const marker = ratioPosition(ratio)
   const number = new Intl.NumberFormat(locale, { maximumFractionDigits: 2 })
+  const formatReading = (value: number) =>
+    number.format(Math.abs(value) < 0.005 ? 0 : value)
   const position = Number.isNaN(marker) ? 0.5 : Math.min(1, Math.max(0, marker))
   const outputLabel = messages.outputAcross.replace(
     "{symbol}",
@@ -238,11 +240,11 @@ export default function Client({
                 <dl className="grid grid-cols-2 gap-3">
                   <Metric
                     label={messages.magnitude}
-                    value={`${number.format(reading.magnitude)} dB`}
+                    value={`${formatReading(reading.magnitude)} dB`}
                   />
                   <Metric
                     label={messages.phase}
-                    value={`${number.format(reading.phase)}°`}
+                    value={`${formatReading(reading.phase)}°`}
                   />
                 </dl>
               ) : (
