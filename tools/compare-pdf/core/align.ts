@@ -54,36 +54,88 @@ function preparePages(original: Fingerprint[], revised: Fingerprint[]) {
   }
 }
 
-function findMatch(
-  page: Fingerprint,
-  candidates: Fingerprint[],
-  start: number,
-  count: number,
-  threshold: number,
-  canSkip: (offset: number) => boolean
+function alignSpan(
+  original: Fingerprint[],
+  revised: Fingerprint[],
+  originalOffset: number,
+  revisedOffset: number
 ) {
-  let best = threshold
-  let skip = 0
-  for (let i = 1; i < count; i++) {
-    const score = similarity(page, candidates[start + i]!)
-    if (score > best && canSkip(i)) {
-      skip = i
-      best = score
+  // Pair unrelated pages by order when evidence is weak. An insertion and
+  // deletion together cost more than replacing one page, but strong matches
+  // can justify the gaps. Store only the choices and two rows of scores.
+  const replacement = 1000
+  const gap = 550
+  const match = 0
+  const insert = 1
+  const remove = 2
+  const width = revised.length
+  const choices = new Uint8Array(original.length * width)
+  let following = new Float64Array(width + 1)
+  let current = new Float64Array(width + 1)
+  for (let column = 0; column < width; column++) {
+    following[column] = (width - column) * gap
+  }
+  for (let row = original.length - 1; row >= 0; row--) {
+    const before = original[row]!
+    current[width] = (original.length - row) * gap
+    for (let column = width - 1; column >= 0; column--) {
+      const after = revised[column]!
+      let difference: number
+      if (before.key === after.key) {
+        // A white spacer is weaker evidence than nearby matching content.
+        difference = before.blank ? gap : 0
+      } else {
+        difference = Math.max(
+          1,
+          replacement - Math.round(replacement * similarity(before, after))
+        )
+      }
+      let cost = following[column + 1]! + difference
+      let choice = match
+      if (current[column + 1]! + gap < cost) {
+        cost = current[column + 1]! + gap
+        choice = insert
+      }
+      if (following[column]! + gap < cost) {
+        cost = following[column]! + gap
+        choice = remove
+      }
+      current[column] = cost
+      choices[row * width + column] = choice
+    }
+    const previous = following
+    following = current
+    current = previous
+  }
+
+  const pairs: PagePair[] = []
+  let left = 0
+  let right = 0
+  while (left < original.length || right < width) {
+    const choice = choices[left * width + right]
+    if (left === original.length || (right < width && choice === insert)) {
+      pairs.push({
+        original: undefined,
+        revised: revisedOffset + ++right,
+        status: "added",
+      })
+    } else if (right === width || choice === remove) {
+      pairs.push({
+        original: originalOffset + ++left,
+        revised: undefined,
+        status: "removed",
+      })
+    } else {
+      const status =
+        original[left]!.key === revised[right]!.key ? "same" : "changed"
+      pairs.push({
+        original: originalOffset + ++left,
+        revised: revisedOffset + ++right,
+        status,
+      })
     }
   }
-  return { skip, score: best }
-}
-
-function exactOffset(
-  page: Fingerprint,
-  candidates: Fingerprint[],
-  start: number,
-  surplus: number
-) {
-  for (let i = 1; i <= surplus; i++) {
-    if (candidates[start + i]!.key === page.key) return i
-  }
-  return 0
+  return pairs
 }
 
 export function alignPages(
@@ -97,69 +149,17 @@ export function alignPages(
   let removed = 0
   let added = 0
 
-  function removePage() {
-    pairs.push({ original: ++left, revised: undefined, status: "removed" })
-    removed--
-  }
-
-  function addPage() {
-    pairs.push({ original: undefined, revised: ++right, status: "added" })
-    added--
-  }
-
-  function canSkip(offset: number) {
-    // In an equal-length span, keep an exact repeated page at its current
-    // position instead of trading an adjacent edit for an insertion/removal.
-    return (
-      removed !== added ||
-      original[left + offset]!.key !== revised[right + offset]!.key
-    )
-  }
-
   function flushChanges() {
-    while (removed && added) {
-      const a = leftPages[left]!
-      const b = rightPages[right]!
-      if (a.key !== b.key) {
-        // Keep an exact repeated page when the span contains spare pages.
-        let skipOriginal = exactOffset(b, original, left, removed - added)
-        let skipRevised = exactOffset(a, revised, right, added - removed)
-        const currentScore = similarity(a, b)
-        if (!skipOriginal && !skipRevised && currentScore < 0.82) {
-          // Match an edited page across an insertion or removal when text
-          // or visual structure is a clearer match than page order alone.
-          const threshold = Math.max(0.35, currentScore + 0.18)
-          const nextRevised = findMatch(
-            a,
-            rightPages,
-            right,
-            added,
-            threshold,
-            canSkip
-          )
-          const nextOriginal = findMatch(
-            b,
-            leftPages,
-            left,
-            removed,
-            threshold,
-            canSkip
-          )
-          if (nextOriginal.score > nextRevised.score)
-            skipOriginal = nextOriginal.skip
-          else skipRevised = nextRevised.skip
-        }
-        for (let i = 0; i < skipOriginal; i++) removePage()
-        for (let i = 0; i < skipRevised; i++) addPage()
-      }
-      const status =
-        original[left]!.key === revised[right]!.key ? "same" : "changed"
-      pairs.push({ original: ++left, revised: ++right, status })
-      removed--
-      added--
-    }
-    while (removed) removePage()
-    while (added) addPage()
+    const span = alignSpan(
+      leftPages.slice(left, left + removed),
+      rightPages.slice(right, right + added),
+      left,
+      right
+    )
+    for (const pair of span) pairs.push(pair)
+    left += removed
+    right += added
+    removed = added = 0
   }
 
   for (const chunk of diffArrays(original, revised, {

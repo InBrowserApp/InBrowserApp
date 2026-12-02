@@ -55,9 +55,10 @@ async function hash(bytes: Uint8Array<ArrayBuffer>) {
 }
 
 function pageInk(image: HTMLCanvasElement) {
-  const edge = 16
+  const edge = 32
   const thumbnail = canvas(edge, edge)
   const context = thumbnail.getContext("2d")!
+  context.imageSmoothingQuality = "high"
   context.drawImage(image, 0, 0, edge, edge)
   const { data } = context.getImageData(0, 0, edge, edge)
   thumbnail.width = thumbnail.height = 0

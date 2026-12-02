@@ -171,4 +171,15 @@ test("retains an edited page next to an identical copy at the original position"
     { original: 4, revised: 3, status: "same" },
     { original: 5, revised: 4, status: "same" },
   ])
+  const addedForm = page("payment", "", false, [188, 0, 2])
+  const editedScan = page("edited scan", "", false, [217, 0, 4])
+  expect(
+    alignPages(original, [cover, addedForm, editedScan, scanned, end])
+  ).toEqual([
+    { original: 1, revised: 1, status: "same" },
+    { original: undefined, revised: 2, status: "added" },
+    { original: 2, revised: 3, status: "changed" },
+    { original: 3, revised: 4, status: "same" },
+    { original: 4, revised: 5, status: "same" },
+  ])
 })
