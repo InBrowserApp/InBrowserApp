@@ -3183,6 +3183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "video",
+    name: "Altyazı Senkronizasyonu",
+    slug: "subtitle-drift-fixer",
+  },
+  {
     category: "misc",
     name: "Anket Örneklem Büyüklüğü Hesaplayıcı",
     slug: "survey-sample-size-calculator",

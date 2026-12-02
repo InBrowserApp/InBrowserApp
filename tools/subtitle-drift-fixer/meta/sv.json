@@ -1,0 +1,4 @@
+{
+  "name": "Synkronisera undertexter",
+  "description": "Justera undertexter som gradvis hamnar ur synk. Matcha två tider i undertexterna med rätt tider i videon. Förhandsgranska och ladda ned den justerade SRT- eller WebVTT-filen."
+}

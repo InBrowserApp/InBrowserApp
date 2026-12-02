@@ -1,0 +1,4 @@
+{
+  "name": "Sincronizar subtítulos",
+  "description": "Corrige subtítulos que se desincronizan con el tiempo. Vincula dos tiempos de los subtítulos con los del video, revisa la vista previa y descarga el SRT o WebVTT corregido."
+}

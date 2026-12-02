@@ -58514,6 +58514,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "subtitle-drift-fixer",
+    language: "ar",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "de",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "en",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "es",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "fr",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "he",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "hi",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "id",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "it",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "ja",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "ko",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "ms",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "nl",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "no",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "pl",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "pt",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "ru",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "sv",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "th",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "tr",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "vi",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "zh-CN",
+  },
+  {
+    slug: "subtitle-drift-fixer",
+    language: "zh-TW",
+  },
+  {
     slug: "survey-sample-size-calculator",
     language: "ar",
   },

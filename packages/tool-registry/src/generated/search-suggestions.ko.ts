@@ -3183,6 +3183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "video",
+    name: "자막 싱크 맞추기",
+    slug: "subtitle-drift-fixer",
+  },
+  {
     category: "misc",
     name: "설문 표본 크기 계산기",
     slug: "survey-sample-size-calculator",

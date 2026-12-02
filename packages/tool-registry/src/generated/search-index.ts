@@ -81663,6 +81663,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "subtitle-drift-fixer",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "clock3",
+    tags: [
+      "subtitle",
+      "sync",
+      "drift",
+      "timing",
+      "resync",
+      "srt",
+      "vtt",
+      "webvtt",
+    ],
+    locales: {
+      ar: {
+        name: "مزامنة توقيت الترجمة",
+        description:
+          "صحّح توقيت الترجمة عندما يزداد فرق التوقيت بينها وبين الفيديو تدريجيًا. حدّد وقتين من الترجمة والوقت الصحيح لكلٍّ منهما في الفيديو، ثم عاين ملف SRT أو WebVTT المصحّح ونزّله.",
+      },
+      de: {
+        name: "Untertitel synchronisieren",
+        description:
+          "Korrigiere Untertitel, deren Zeitversatz sich im Lauf des Videos ändert. Ordne zwei Untertitelzeiten den passenden Videozeiten zu. Prüfe die Vorschau und lade die korrigierte SRT- oder WebVTT-Datei herunter.",
+      },
+      en: {
+        name: "Subtitle Timing Sync",
+        description:
+          "Fix subtitles that drift out of sync. Match two subtitle times to their correct video times, then preview and download the adjusted SRT or WebVTT.",
+      },
+      es: {
+        name: "Sincronizar subtítulos",
+        description:
+          "Corrige subtítulos que se desincronizan con el tiempo. Vincula dos tiempos de los subtítulos con los del video, revisa la vista previa y descarga el SRT o WebVTT corregido.",
+      },
+      fr: {
+        name: "Synchroniser les sous-titres",
+        description:
+          "Recalez les sous-titres qui se décalent au fil de la vidéo. Associez deux horodatages aux bons instants, vérifiez l’aperçu et téléchargez le SRT ou le WebVTT corrigé.",
+      },
+      he: {
+        name: "סנכרון כתוביות",
+        description:
+          "תקנו כתוביות שהפער בינן לבין הסרטון גדל בהדרגה. התאימו שני זמני כתוביות לזמנים הנכונים בסרטון, בדקו את התוצאה והורידו קובץ SRT או WebVTT מתוקן.",
+      },
+      hi: {
+        name: "सबटाइटल की टाइमिंग ठीक करें",
+        description:
+          "वीडियो और सबटाइटल के बीच बढ़ते समय के अंतर को ठीक करें। सबटाइटल के दो समय बिंदु वीडियो के सही समय से मिलाएँ, प्रीव्यू देखें और ठीक की गई SRT या WebVTT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Sinkronisasi Waktu Subtitle",
+        description:
+          "Sinkronkan subtitle yang selisih waktunya berubah sepanjang video. Cocokkan dua waktu subtitle dengan waktu yang sesuai di video, lalu tinjau dan unduh SRT atau WebVTT hasil koreksi.",
+      },
+      it: {
+        name: "Sincronizza sottotitoli",
+        description:
+          "Correggi i sottotitoli che perdono la sincronizzazione. Abbina due tempi dei sottotitoli a quelli corretti nel video, controlla l’anteprima e scarica il file SRT o WebVTT.",
+      },
+      ja: {
+        name: "字幕の同期",
+        description:
+          "再生するほどずれる字幕のタイミングを調整します。2 つの字幕時刻を動画の正しい時刻に合わせ、結果を確認して SRT または WebVTT で保存できます。",
+      },
+      ko: {
+        name: "자막 싱크 맞추기",
+        description:
+          "재생할수록 어긋나는 자막 시간을 보정합니다. 자막 시점 두 곳에 맞는 동영상 시간을 입력하고 결과를 확인한 뒤 SRT 또는 WebVTT로 저장하세요.",
+      },
+      ms: {
+        name: "Selaraskan Masa Sari Kata",
+        description:
+          "Betulkan sari kata yang semakin tidak sepadan dengan masa video. Padankan dua masa sari kata dengan masa yang sepatutnya dalam video, kemudian pratonton dan muat turun hasil SRT atau WebVTT.",
+      },
+      nl: {
+        name: "Ondertitels synchroniseren",
+        description:
+          "Corrigeer ondertitels die gaandeweg uit de pas lopen. Koppel twee ondertiteltijden aan de juiste tijden in de video. Bekijk het resultaat en download het aangepaste SRT- of WebVTT-bestand.",
+      },
+      no: {
+        name: "Synkroniser undertekster",
+        description:
+          "Korriger undertekster som gradvis kommer ut av synk. Koble to tidspunkter i undertekstene til riktige tidspunkter i videoen. Se en forhåndsvisning og last ned den justerte SRT- eller WebVTT-filen.",
+      },
+      pl: {
+        name: "Synchronizacja napisów",
+        description:
+          "Popraw narastające przesunięcie napisów względem filmu. Ustaw właściwy czas w filmie dla dwóch fragmentów napisów, sprawdź podgląd i pobierz poprawiony plik SRT lub WebVTT.",
+      },
+      pt: {
+        name: "Sincronizar legendas",
+        description:
+          "Corrija legendas que perdem a sincronia ao longo do vídeo. Associe dois tempos das legendas aos tempos corretos do vídeo, confira a prévia e baixe o SRT ou WebVTT ajustado.",
+      },
+      ru: {
+        name: "Синхронизация субтитров",
+        description:
+          "Исправьте рассинхрон субтитров, который нарастает по ходу видео. Укажите правильное время для двух реплик, проверьте результат и скачайте исправленный SRT или WebVTT.",
+      },
+      sv: {
+        name: "Synkronisera undertexter",
+        description:
+          "Justera undertexter som gradvis hamnar ur synk. Matcha två tider i undertexterna med rätt tider i videon. Förhandsgranska och ladda ned den justerade SRT- eller WebVTT-filen.",
+      },
+      th: {
+        name: "ปรับเวลาซับไตเติลให้ตรงกับวิดีโอ",
+        description:
+          "แก้ซับไตเติลที่ค่อย ๆ คลาดจากวิดีโอ จับคู่เวลาซับไตเติลสองจุดกับเวลาที่ควรแสดงในวิดีโอ แล้วดูตัวอย่างและดาวน์โหลดไฟล์ SRT หรือ WebVTT ที่ปรับแล้ว",
+      },
+      tr: {
+        name: "Altyazı Senkronizasyonu",
+        description:
+          "Videoyla zaman farkı giderek artan altyazıları düzeltin. İki altyazı zamanını videodaki doğru zamanlarla eşleştirin, sonucu önizleyin ve düzeltilmiş SRT veya WebVTT dosyasını indirin.",
+      },
+      vi: {
+        name: "Đồng bộ phụ đề",
+        description:
+          "Sửa phụ đề bị lệch dần so với video. Nhập thời điểm hiển thị đúng trong video cho hai đoạn phụ đề, rồi xem trước và tải tệp SRT hoặc WebVTT đã chỉnh.",
+      },
+      "zh-CN": {
+        name: "字幕漂移校准",
+        description:
+          "修正播放时逐渐不同步的字幕。为两个字幕时刻填写正确的视频时间，预览校准后的时间轴，再下载 SRT 或 WebVTT。",
+      },
+      "zh-TW": {
+        name: "字幕時間軸校正",
+        description:
+          "修正播放時越來越不同步的字幕。填入兩個字幕時刻所對應的影片時間，預覽校正結果後下載 SRT 或 WebVTT。",
+      },
+    },
+  },
+  {
     slug: "survey-sample-size-calculator",
     category: "misc",
     icon: "contact-round",

@@ -3183,6 +3183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "video",
+    name: "Ondertitels synchroniseren",
+    slug: "subtitle-drift-fixer",
+  },
+  {
     category: "misc",
     name: "Steekproefgrootte voor enquêtes berekenen",
     slug: "survey-sample-size-calculator",

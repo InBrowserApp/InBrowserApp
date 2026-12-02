@@ -3183,6 +3183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "video",
+    name: "Sincronizza sottotitoli",
+    slug: "subtitle-drift-fixer",
+  },
+  {
     category: "misc",
     name: "Calcolatore della dimensione del campione per sondaggi",
     slug: "survey-sample-size-calculator",

@@ -3183,6 +3183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "video",
+    name: "सबटाइटल की टाइमिंग ठीक करें",
+    slug: "subtitle-drift-fixer",
+  },
+  {
     category: "misc",
     name: "सर्वेक्षण नमूना आकार कैलकुलेटर",
     slug: "survey-sample-size-calculator",

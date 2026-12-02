@@ -12,4 +12,5 @@ export {
   toAss,
 } from "./text"
 export { clock, frameClock, parseTime } from "./time"
+export { readTimedSubtitle, retimeSubtitle } from "./timed-document"
 export { cueTimeline } from "./timeline"

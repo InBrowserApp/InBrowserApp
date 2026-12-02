@@ -3183,6 +3183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-converter",
   },
   {
+    category: "video",
+    name: "字幕の同期",
+    slug: "subtitle-drift-fixer",
+  },
+  {
     category: "misc",
     name: "アンケートのサンプルサイズ計算機",
     slug: "survey-sample-size-calculator",

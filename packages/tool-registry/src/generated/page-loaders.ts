@@ -806,6 +806,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   stopwatch: () => import("@tool/stopwatch/page"),
   "storyboard-editor": () => import("@tool/storyboard-editor/page"),
   "subtitle-converter": () => import("@tool/subtitle-converter/page"),
+  "subtitle-drift-fixer": () => import("@tool/subtitle-drift-fixer/page"),
   "survey-sample-size-calculator": () =>
     import("@tool/survey-sample-size-calculator/page"),
   "svg-optimizer": () => import("@tool/svg-optimizer/page"),

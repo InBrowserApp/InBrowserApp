@@ -1,0 +1,4 @@
+{
+  "name": "Subtitle Timing Sync",
+  "description": "Fix subtitles that drift out of sync. Match two subtitle times to their correct video times, then preview and download the adjusted SRT or WebVTT."
+}
