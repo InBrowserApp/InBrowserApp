@@ -170,13 +170,19 @@ test("loads RTF through Writer and checks native page geometry", async () => {
   expect(result.options.IsSkipEmptyPages.value).toBe("false")
 })
 
-test("exports a legacy Word document as editable DOCX without PDF page handling", async () => {
-  const result = await run("doc", undefined, "docx")
-  expect(result.post).toHaveBeenLastCalledWith(
-    { type: "result", bytes: expect.any(ArrayBuffer) },
-    [expect.any(ArrayBuffer)]
-  )
-  expect(result.options).toBe("")
-  expect(result.parts).not.toHaveBeenCalled()
-  expect(result.pageRectangles).not.toHaveBeenCalled()
-})
+test.each([
+  ["doc", "docx"],
+  ["ppt", "pptx"],
+])(
+  "exports a legacy %s file as editable %s without PDF page handling",
+  async (format, output) => {
+    const result = await run(format, undefined, output)
+    expect(result.post).toHaveBeenLastCalledWith(
+      { type: "result", bytes: expect.any(ArrayBuffer) },
+      [expect.any(ArrayBuffer)]
+    )
+    expect(result.options).toBe("")
+    expect(result.parts).not.toHaveBeenCalled()
+    expect(result.pageRectangles).not.toHaveBeenCalled()
+  }
+)

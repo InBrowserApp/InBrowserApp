@@ -2549,6 +2549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "PPT → PPTX 변환기",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "PPT 및 DPS 뷰어",
     slug: "ppt-viewer",
   },

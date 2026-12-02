@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Pilih berkas PPT",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Atau seret berkas ke sini",
+  "convert": "Konversi ke PPTX",
+  "download": "Unduh PPTX",
+  "cancel": "Batal",
+  "opening": "Membuka presentasi…",
+  "engineLoading": "Memuat mesin konversi…",
+  "converting": "Mengonversi ke PPTX…",
+  "invalid": "Presentasi ini tidak dapat dikonversi. Pilih berkas .ppt PowerPoint 97–2003 yang valid.",
+  "protected": "Presentasi ini memerlukan kata sandi untuk dibuka. Simpan salinan yang tidak dienkripsi terlebih dahulu.",
+  "unsupported": "Berkas ini memakai format atau konten tertaut yang tidak didukung. Simpan salinan .ppt PowerPoint 97–2003 di perangkat, lalu coba lagi.",
+  "resource": "Browser kehabisan memori saat mengonversi berkas ini. Coba presentasi yang lebih kecil.",
+  "engineUnavailable": "Konverter tidak dapat dimuat. Coba muat ulang halaman ini di browser versi terbaru."
+}

@@ -1,6 +1,7 @@
 import { inspectDocument } from "@workspace/legacy-doc"
 import { failureCode } from "./editable-messages"
 import type { Reply, Request } from "./editable-messages"
+import { readLegacyPresentation } from "./inspect-ppt"
 import { loadAssets } from "./load-assets"
 import { bootstrap, guard } from "./scripts"
 
@@ -11,7 +12,8 @@ self.onmessage = async ({ data }: MessageEvent<Request>) => {
   let engine: Worker | undefined
   let loading = false
   try {
-    inspectDocument(data.input, "document.doc", "binary")
+    if (data.format === "ppt") readLegacyPresentation(data.input)
+    else inspectDocument(data.input, "document.doc", "binary")
     self.postMessage({
       type: "progress",
       stage: "engineLoading",

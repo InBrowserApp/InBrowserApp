@@ -516,6 +516,7 @@
     "@tool/polygon-area-perimeter-calculator": "workspace:*",
     "@tool/port-number-lookup": "workspace:*",
     "@tool/ppt-to-pdf-converter": "workspace:*",
+    "@tool/ppt-to-pptx-converter": "workspace:*",
     "@tool/ppt-viewer": "workspace:*",
     "@tool/pptx-compressor": "workspace:*",
     "@tool/pptx-to-image-converter": "workspace:*",

@@ -7,7 +7,7 @@ import type {
   Request,
 } from "./editable-messages"
 
-export type { Failure, Progress }
+export type { EditableFormat, Failure, Progress }
 
 export class EditableConversionError extends Error {
   constructor(readonly code: Failure) {

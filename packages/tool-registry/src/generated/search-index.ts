@@ -65240,6 +65240,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ppt-to-pptx-converter",
+    category: "document",
+    icon: "monitor",
+    tags: ["powerpoint", "ppt", "pptx", "legacy", "presentation", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل PPT إلى PPTX",
+        description:
+          "حوّل عروض PowerPoint 97–2003 القديمة بصيغة PPT إلى ملفات PPTX قابلة للتحرير. نزّل عرض PowerPoint بالصيغة الحديثة دون رفع الملف الأصلي.",
+      },
+      de: {
+        name: "PPT-zu-PPTX-Konverter",
+        description:
+          "Wandle alte PPT-Präsentationen aus PowerPoint 97–2003 in bearbeitbare PPTX-Dateien um. Lade eine aktuelle PowerPoint-Datei herunter, ohne das Original hochzuladen.",
+      },
+      en: {
+        name: "PPT to PPTX Converter",
+        description:
+          "Convert legacy PowerPoint 97–2003 PPT presentations to editable PPTX. Download a modern PowerPoint file without uploading the original.",
+      },
+      es: {
+        name: "Conversor de PPT a PPTX",
+        description:
+          "Convierte presentaciones PPT de PowerPoint 97–2003 a PPTX editable. Descarga un archivo en el formato actual de PowerPoint sin subir el original.",
+      },
+      fr: {
+        name: "Convertisseur PPT en PPTX",
+        description:
+          "Convertissez les présentations PPT de PowerPoint 97–2003 en PPTX modifiable. Téléchargez un fichier PowerPoint au format actuel sans envoyer l’original à un serveur.",
+      },
+      he: {
+        name: "ממיר PPT ל־PPTX",
+        description:
+          "המירו מצגות PPT ישנות של PowerPoint 97–2003 ל־PPTX שאפשר לערוך. הורידו קובץ PowerPoint בפורמט עדכני בלי להעלות את הקובץ המקורי.",
+      },
+      hi: {
+        name: "PPT से PPTX कन्वर्टर",
+        description:
+          "PowerPoint 97–2003 के पुराने PPT प्रेज़ेंटेशन को संपादन योग्य PPTX में बदलें। मूल फ़ाइल अपलोड किए बिना नए PowerPoint फ़ॉर्मैट में फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter PPT ke PPTX",
+        description:
+          "Konversi presentasi PPT lama dari PowerPoint 97–2003 menjadi PPTX yang dapat diedit. Unduh berkas PowerPoint dalam format modern tanpa mengunggah berkas asli.",
+      },
+      it: {
+        name: "Convertitore da PPT a PPTX",
+        description:
+          "Converti le presentazioni PPT di PowerPoint 97–2003 in PPTX modificabili. Scarica un file nel formato PowerPoint attuale senza caricare l’originale.",
+      },
+      ja: {
+        name: "PPTからPPTXへの変換ツール",
+        description:
+          "旧形式のPowerPoint 97–2003 PPTプレゼンテーションを編集可能なPPTXに変換します。元のファイルをアップロードせずに、新しいPowerPointファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "PPT → PPTX 변환기",
+        description:
+          "이전 형식인 PowerPoint 97–2003 PPT 프레젠테이션을 편집 가능한 PPTX로 변환하세요. 원본을 업로드하지 않고 최신 PowerPoint 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar PPT kepada PPTX",
+        description:
+          "Tukar persembahan PPT lama daripada PowerPoint 97–2003 kepada PPTX yang boleh disunting. Muat turun fail PowerPoint dalam format semasa tanpa memuat naik fail asal.",
+      },
+      nl: {
+        name: "PPT-naar-PPTX-converter",
+        description:
+          "Zet oudere PPT-presentaties van PowerPoint 97–2003 om naar bewerkbare PPTX-bestanden. Download een PowerPoint-bestand in het huidige formaat zonder het origineel te uploaden.",
+      },
+      no: {
+        name: "Konverter PPT til PPTX",
+        description:
+          "Konverter eldre PPT-presentasjoner fra PowerPoint 97–2003 til redigerbare PPTX-filer. Last ned en PowerPoint-fil i dagens format uten å laste opp originalen.",
+      },
+      pl: {
+        name: "Konwerter PPT na PPTX",
+        description:
+          "Konwertuj starsze prezentacje PPT z programu PowerPoint 97–2003 na edytowalne pliki PPTX. Pobierz plik PowerPoint w aktualnym formacie bez wysyłania oryginału.",
+      },
+      pt: {
+        name: "Conversor de PPT para PPTX",
+        description:
+          "Converta apresentações PPT do PowerPoint 97–2003 em PPTX editáveis. Baixe um arquivo no formato atual do PowerPoint sem enviar o original.",
+      },
+      ru: {
+        name: "Конвертер PPT в PPTX",
+        description:
+          "Преобразуйте старые презентации PowerPoint 97–2003 из PPT в редактируемый PPTX. Скачайте файл PowerPoint в современном формате без отправки исходного файла на сервер.",
+      },
+      sv: {
+        name: "Konvertera PPT till PPTX",
+        description:
+          "Konvertera äldre PPT-presentationer från PowerPoint 97–2003 till redigerbara PPTX-filer. Ladda ner en PowerPoint-fil i aktuellt format utan att ladda upp originalet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง PPT เป็น PPTX",
+        description:
+          "แปลงงานนำเสนอ PPT รุ่นเก่าของ PowerPoint 97–2003 เป็น PPTX ที่แก้ไขได้ ดาวน์โหลดไฟล์ PowerPoint รูปแบบปัจจุบันโดยไม่ต้องอัปโหลดไฟล์ต้นฉบับ",
+      },
+      tr: {
+        name: "PPT’den PPTX’e Dönüştürücü",
+        description:
+          "Eski PowerPoint 97–2003 PPT sunularını düzenlenebilir PPTX biçimine dönüştürün. Orijinal dosyayı yüklemeden güncel bir PowerPoint dosyası indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi PPT sang PPTX",
+        description:
+          "Chuyển bản trình bày PPT của PowerPoint 97–2003 sang PPTX có thể chỉnh sửa. Tải tệp PowerPoint ở định dạng mới mà không cần tải bản gốc lên.",
+      },
+      "zh-CN": {
+        name: "PPT 转 PPTX 转换器",
+        description:
+          "将旧版 PowerPoint 97–2003 PPT 演示文稿转换为可编辑的 PPTX。无需上传原文件，即可下载新版 PowerPoint 文件。",
+      },
+      "zh-TW": {
+        name: "PPT 轉 PPTX 轉換器",
+        description:
+          "將舊版 PowerPoint 97–2003 PPT 簡報轉換為可編輯的 PPTX。無須上傳原始檔案，即可下載新版 PowerPoint 檔案。",
+      },
+    },
+  },
+  {
     slug: "ppt-viewer",
     category: "document",
     icon: "file-text",

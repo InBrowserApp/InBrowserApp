@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Pilih fail PPT",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini",
+  "convert": "Tukar kepada PPTX",
+  "download": "Muat turun PPTX",
+  "cancel": "Batal",
+  "opening": "Sedang membuka persembahan…",
+  "engineLoading": "Sedang memuatkan enjin penukaran…",
+  "converting": "Sedang menukar kepada PPTX…",
+  "invalid": "Persembahan ini tidak dapat ditukar. Pilih fail .ppt PowerPoint 97–2003 yang sah.",
+  "protected": "Persembahan ini memerlukan kata laluan untuk dibuka. Simpan salinan yang tidak disulitkan dahulu.",
+  "unsupported": "Fail ini menggunakan format atau kandungan berpaut yang tidak disokong. Simpan salinan .ppt PowerPoint 97–2003 pada peranti anda dan cuba lagi.",
+  "resource": "Pelayar kehabisan memori semasa menukar fail ini. Cuba persembahan yang lebih kecil.",
+  "engineUnavailable": "Penukar tidak dapat dimuatkan. Cuba muat semula halaman ini dalam pelayar versi terkini."
+}
