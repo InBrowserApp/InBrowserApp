@@ -43,17 +43,14 @@ export function cardOwner(deal: Deal, card: Card) {
 export function assignCard(deal: Deal, seat: Seat, card: Card): Deal | null {
   const current = deal.hands[seat] ?? []
   const previous = cardOwner(deal, card)
-  if (previous === seat) {
-    return {
-      ...deal,
-      hands: { ...deal.hands, [seat]: current.filter((item) => item !== card) },
-    }
-  }
-  if (current.length >= 13) return null
+  if (previous !== seat && current.length >= 13) return null
 
-  const hands = { ...deal.hands, [seat]: [...current, card] }
-  if (previous)
-    hands[previous] = hands[previous]!.filter((item) => item !== card)
+  const hands = { ...deal.hands }
+  if (previous) {
+    const remaining = hands[previous]!.filter((item) => item !== card)
+    hands[previous] = remaining.length ? remaining : null
+  }
+  if (previous !== seat) hands[seat] = [...current, card]
   return { ...deal, hands }
 }
 
@@ -105,8 +102,8 @@ function readHands(value: string): Deal["hands"] | null {
   return hands
 }
 
-const TAGS =
-  /\{[^}]*\}|^[ \t]*%[^\r\n]*|;[^\r\n]*|\[\s*([A-Za-z][A-Za-z0-9_]*)\s*"((?:\\.|[^"\\])*)"\s*\]/gm
+const PBN_TOKENS =
+  /\{[^}]*\}|^[ \t]*%[^\n]*|;[^\n]*|\[\s*([A-Za-z][A-Za-z0-9_]*)\s*"((?:\\.|[^"\\])*)"\s*\]|\n[ \t]*\n/gm
 const VULNERABILITY: Record<string, Vulnerability> = {
   NONE: "None",
   LOVE: "None",
@@ -119,8 +116,15 @@ const VULNERABILITY: Record<string, Vulnerability> = {
 
 export function readPbn(input: string): Deal | null {
   const tags = new Map<string, string>()
-  for (const [, name, value] of input.trim().matchAll(TAGS)) {
-    if (!name) continue
+  let ended = false
+  const source = input.trim().replace(/\r\n?/g, "\n")
+  for (const [token, name, value] of source.matchAll(PBN_TOKENS)) {
+    if (!name) {
+      // A blank line separates games unless consumed inside a brace comment.
+      if (token.startsWith("\n") && tags.size > 0) ended = true
+      continue
+    }
+    if (ended) return null
     const key = name.toLowerCase()
     if (tags.has(key)) {
       if (key === "deal") return null
@@ -130,10 +134,10 @@ export function readPbn(input: string): Deal | null {
   }
   const hands = readHands(tags.get("deal") ?? input)
   if (!hands) return null
+  const dealer = tags.get("dealer")?.toUpperCase()
   return {
     hands,
-    dealer:
-      SEATS.find((seat) => seat === tags.get("dealer")?.toUpperCase()) ?? "?",
+    dealer: SEATS.find((seat) => seat === dealer) ?? "?",
     vulnerability:
       VULNERABILITY[tags.get("vulnerable")?.toUpperCase() ?? ""] ?? "?",
   }
@@ -173,6 +177,6 @@ export function writePbn(deal: Deal) {
   const line = (name: string) => `[${name} "${tags[name] ?? ""}"]`
   return {
     preview: Object.keys(tags).map(line).join("\n"),
-    file: `${MANDATORY_TAGS.map(line).join("\n")}\n\n`,
+    file: `${MANDATORY_TAGS.map(line).join("\r\n")}\r\n\r\n`,
   }
 }

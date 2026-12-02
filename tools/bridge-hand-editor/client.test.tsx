@@ -15,7 +15,7 @@ vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 afterEach(cleanup)
 
 function button(name: string) {
-  return screen.getByRole("button", { name, exact: true })
+  return screen.getByRole("button", { name })
 }
 
 function click(name: string) {

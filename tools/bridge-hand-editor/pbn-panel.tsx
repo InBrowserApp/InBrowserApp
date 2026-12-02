@@ -30,13 +30,14 @@ export function PbnPanel({
 }) {
   const field = useId()
   const picker = useRef<HTMLInputElement>(null)
-  const pending = draft !== null && draft !== preview
+  const text = draft ?? preview
+  const pending = text !== preview
   return (
     <form
       className="grid min-w-0 gap-2.5 border-t pt-4"
       onSubmit={(event) => {
         event.preventDefault()
-        onLoad(draft ?? preview)
+        onLoad(text)
       }}
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
@@ -68,7 +69,7 @@ export function PbnPanel({
         rows={4}
         spellCheck={false}
         className="field-sizing-fixed min-h-24 resize-y font-mono text-xs"
-        value={draft ?? preview}
+        value={text}
         onChange={(event) => onEdit(event.target.value)}
         aria-describedby={`${field}-hint`}
       />

@@ -66,8 +66,15 @@ export function HandTable({
               className="flex min-w-0 flex-wrap items-start justify-between gap-x-2 gap-y-0.5"
               dir="auto"
             >
-              <span className="text-sm font-semibold">
-                {messages.seats[seat]}
+              <span className="inline-flex flex-wrap items-baseline gap-x-1.5 text-sm font-semibold">
+                <span>{messages.seats[seat]}</span>
+                <span
+                  aria-hidden="true"
+                  dir="ltr"
+                  className="font-mono text-[10px] font-medium text-[#dbece2]"
+                >
+                  {seat}
+                </span>
               </span>
               <span className="text-xs text-[#dbece2]">{points}</span>
             </span>
@@ -213,7 +220,7 @@ export function CardPicker({
                     <span
                       aria-hidden="true"
                       className={cn(
-                        "h-2.5 text-[8px] leading-2.5 font-normal",
+                        "h-3 text-[10px] leading-3 font-medium",
                         !selected && "text-muted-foreground"
                       )}
                     >
