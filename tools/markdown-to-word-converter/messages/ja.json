@@ -1,0 +1,14 @@
+{
+  "source": "Markdownのソース",
+  "placeholder": "ここにMarkdownを貼り付けるか入力…",
+  "openFile": "Markdownファイルを開く",
+  "example": "サンプルを試す",
+  "exampleSource": "# プロジェクトメモ\n\n**下書き**をチームと共有する。\n\n- 構成を確認する\n- スケジュールを更新する\n\n| タスク | 担当者 |\n| --- | --- |\n| 下書き | 田中 |",
+  "download": "DOCXをダウンロード",
+  "working": "Word文書を作成中…",
+  "ready": "Word文書を作成しました。",
+  "imagesOmitted": "Word文書を作成しました。埋め込めなかった画像は代替テキストに置き換えました。",
+  "fileError": "ファイルを読み込めませんでした。UTF-8のMarkdownファイルを開くか、テキストを貼り付けてください。",
+  "empty": "Word文書を作成するにはMarkdownの内容を入力してください。",
+  "failed": "Word文書を作成できませんでした。Markdownを編集するか、もう一度お試しください。"
+}

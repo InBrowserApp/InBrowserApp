@@ -1,0 +1,14 @@
+{
+  "source": "Testo Markdown",
+  "placeholder": "Incolla o scrivi qui il testo Markdown…",
+  "openFile": "Apri file Markdown",
+  "example": "Prova un esempio",
+  "exampleSource": "# Appunti di progetto\n\nCondividi una **bozza** con il tuo team.\n\n- Rivedi la scaletta\n- Aggiorna il calendario\n\n| Attività | Responsabile |\n| --- | --- |\n| Bozza | Alex |",
+  "download": "Scarica DOCX",
+  "working": "Creazione del documento Word…",
+  "ready": "Documento Word creato.",
+  "imagesOmitted": "Documento Word creato. Al posto delle immagini che non è stato possibile incorporare compare il relativo testo alternativo.",
+  "fileError": "Impossibile leggere il file. Apri un file Markdown con codifica UTF-8 o incolla il testo.",
+  "empty": "Scrivi o incolla del testo Markdown per creare un documento Word.",
+  "failed": "Impossibile creare il documento Word. Modifica il testo Markdown o riprova."
+}

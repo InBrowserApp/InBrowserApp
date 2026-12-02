@@ -1,0 +1,14 @@
+{
+  "source": "Teks Markdown",
+  "placeholder": "Tempel atau ketik Markdown di sini…",
+  "openFile": "Buka berkas Markdown",
+  "example": "Coba contoh",
+  "exampleSource": "# Catatan proyek\n\nBagikan **draf** kepada tim.\n\n- Tinjau kerangka\n- Perbarui jadwal\n\n| Tugas | Penanggung jawab |\n| --- | --- |\n| Susun draf | Alex |",
+  "download": "Unduh DOCX",
+  "working": "Sedang membuat dokumen Word…",
+  "ready": "Dokumen Word telah dibuat.",
+  "imagesOmitted": "Dokumen Word telah dibuat. Gambar yang tidak bisa disematkan diganti dengan teks alternatifnya.",
+  "fileError": "Berkas ini tidak dapat dibaca. Buka berkas Markdown berformat UTF-8 atau tempel teksnya.",
+  "empty": "Tambahkan konten Markdown untuk membuat dokumen Word.",
+  "failed": "Dokumen Word tidak dapat dibuat. Edit Markdown atau coba lagi."
+}

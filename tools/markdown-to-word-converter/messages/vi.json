@@ -1,0 +1,14 @@
+{
+  "source": "Nội dung Markdown",
+  "placeholder": "Dán hoặc nhập Markdown tại đây…",
+  "openFile": "Mở tệp Markdown",
+  "example": "Thử ví dụ",
+  "exampleSource": "# Ghi chú dự án\n\nChia sẻ **bản nháp** với nhóm.\n\n- Xem lại dàn ý\n- Cập nhật lịch trình\n\n| Công việc | Phụ trách |\n| --- | --- |\n| Soạn bản nháp | Alex |",
+  "download": "Tải DOCX xuống",
+  "working": "Đang tạo tài liệu Word…",
+  "ready": "Đã tạo tài liệu Word.",
+  "imagesOmitted": "Đã tạo tài liệu Word. Những hình ảnh không thể nhúng được thay bằng văn bản thay thế.",
+  "fileError": "Không đọc được tệp này. Hãy mở tệp Markdown mã hóa UTF-8 hoặc dán nội dung vào ô nhập.",
+  "empty": "Thêm nội dung Markdown để tạo tài liệu Word.",
+  "failed": "Không tạo được tài liệu Word. Hãy chỉnh sửa Markdown hoặc thử lại."
+}

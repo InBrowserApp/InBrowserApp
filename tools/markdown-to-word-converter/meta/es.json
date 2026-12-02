@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de Markdown a Word",
+  "description": "Pega texto Markdown o abre un archivo .md y descarga un documento editable de Word (.docx) con títulos, listas, tablas y enlaces. La conversión se realiza en tu navegador."
+}

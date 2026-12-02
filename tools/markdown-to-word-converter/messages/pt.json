@@ -1,0 +1,14 @@
+{
+  "source": "Texto em Markdown",
+  "placeholder": "Cole ou digite seu texto em Markdown aqui…",
+  "openFile": "Abrir arquivo Markdown",
+  "example": "Testar com um exemplo",
+  "exampleSource": "# Notas do projeto\n\nCompartilhe um **rascunho** com sua equipe.\n\n- Revise a estrutura\n- Atualize o cronograma\n\n| Tarefa | Responsável |\n| --- | --- |\n| Rascunho | Alex |",
+  "download": "Baixar DOCX",
+  "working": "Criando o documento do Word…",
+  "ready": "Documento do Word criado.",
+  "imagesOmitted": "Documento do Word criado. O texto alternativo aparece no lugar das imagens que não puderam ser incorporadas.",
+  "fileError": "Não foi possível ler o arquivo. Abra um arquivo Markdown em UTF-8 ou cole o texto.",
+  "empty": "Digite ou cole um texto em Markdown para criar um documento do Word.",
+  "failed": "Não foi possível criar o documento do Word. Edite o texto em Markdown ou tente novamente."
+}

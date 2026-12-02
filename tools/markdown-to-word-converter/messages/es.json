@@ -1,0 +1,14 @@
+{
+  "source": "Texto Markdown",
+  "placeholder": "Pega o escribe aquí tu texto Markdown…",
+  "openFile": "Abrir archivo Markdown",
+  "example": "Probar un ejemplo",
+  "exampleSource": "# Notas del proyecto\n\nComparte un **borrador** con tu equipo.\n\n- Revisa el esquema\n- Actualiza el calendario\n\n| Tarea | Responsable |\n| --- | --- |\n| Borrador | Alex |",
+  "download": "Descargar DOCX",
+  "working": "Creando el documento de Word…",
+  "ready": "Se ha creado el documento de Word.",
+  "imagesOmitted": "Se ha creado el documento de Word. En lugar de las imágenes que no se pudieron insertar, se muestra su texto alternativo.",
+  "fileError": "No se pudo leer el archivo. Abre un archivo Markdown codificado en UTF-8 o pega el texto.",
+  "empty": "Escribe o pega texto Markdown para crear un documento de Word.",
+  "failed": "No se pudo crear el documento de Word. Edita el texto Markdown o vuelve a intentarlo."
+}

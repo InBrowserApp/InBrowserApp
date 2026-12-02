@@ -1,0 +1,14 @@
+{
+  "source": "Markdown-kildetekst",
+  "placeholder": "Lim inn eller skriv Markdown her …",
+  "openFile": "Åpne Markdown-fil",
+  "example": "Prøv et eksempel",
+  "exampleSource": "# Prosjektnotater\n\nDel et **utkast** med teamet.\n\n- Gå gjennom disposisjonen\n- Oppdater tidsplanen\n\n| Oppgave | Ansvarlig |\n| --- | --- |\n| Utkast | Alex |",
+  "download": "Last ned DOCX",
+  "working": "Oppretter Word-dokument …",
+  "ready": "Word-dokumentet er klart.",
+  "imagesOmitted": "Word-dokumentet er klart. Bilder som ikke kunne bygges inn, er erstattet med alternativteksten.",
+  "fileError": "Kunne ikke lese filen. Åpne en Markdown-fil kodet i UTF-8, eller lim inn teksten.",
+  "empty": "Legg til Markdown-tekst for å opprette et Word-dokument.",
+  "failed": "Kunne ikke opprette Word-dokumentet. Rediger Markdown-teksten eller prøv på nytt."
+}

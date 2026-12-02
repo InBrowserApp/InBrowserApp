@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera Markdown till Word (DOCX)",
+  "description": "Klistra in Markdown eller öppna en .md-fil och ladda ner ett redigerbart Word-dokument (.docx) med rubriker, listor, tabeller och länkar. Konverteringen sker lokalt i webbläsaren."
+}

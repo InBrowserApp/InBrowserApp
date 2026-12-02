@@ -1,0 +1,14 @@
+{
+  "source": "Markdown-brontekst",
+  "placeholder": "Plak of typ hier Markdown…",
+  "openFile": "Markdown-bestand openen",
+  "example": "Voorbeeld proberen",
+  "exampleSource": "# Projectnotities\n\nDeel een **concept** met je team.\n\n- Bekijk de opzet\n- Werk de planning bij\n\n| Taak | Verantwoordelijke |\n| --- | --- |\n| Concept | Alex |",
+  "download": "DOCX downloaden",
+  "working": "Word-document wordt gemaakt…",
+  "ready": "Het Word-document is klaar.",
+  "imagesOmitted": "Het Word-document is klaar. Afbeeldingen die niet konden worden ingesloten, zijn vervangen door hun alternatieve tekst.",
+  "fileError": "Dit bestand kon niet worden gelezen. Open een Markdown-bestand in UTF-8 of plak de tekst.",
+  "empty": "Voeg Markdown-tekst toe om een Word-document te maken.",
+  "failed": "Het Word-document kon niet worden gemaakt. Pas de Markdown-tekst aan of probeer het opnieuw."
+}

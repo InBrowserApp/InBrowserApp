@@ -1,0 +1,14 @@
+{
+  "source": "Markdown metni",
+  "placeholder": "Markdown metnini buraya yapıştırın veya yazın…",
+  "openFile": "Markdown dosyası aç",
+  "example": "Bir örnek dene",
+  "exampleSource": "# Proje notları\n\nEkibinizle bir **taslak** paylaşın.\n\n- Ana hatları gözden geçirin\n- Takvimi güncelleyin\n\n| Görev | Sorumlu |\n| --- | --- |\n| Taslak | Alex |",
+  "download": "DOCX indir",
+  "working": "Word belgesi oluşturuluyor…",
+  "ready": "Word belgesi oluşturuldu.",
+  "imagesOmitted": "Word belgesi oluşturuldu. Belgeye eklenemeyen görsellerin yerine alternatif metinleri kondu.",
+  "fileError": "Bu dosya okunamadı. UTF-8 kodlamalı bir Markdown dosyası açın veya metni yapıştırın.",
+  "empty": "Word belgesi oluşturmak için Markdown metni ekleyin.",
+  "failed": "Word belgesi oluşturulamadı. Markdown metnini düzenleyin veya tekrar deneyin."
+}

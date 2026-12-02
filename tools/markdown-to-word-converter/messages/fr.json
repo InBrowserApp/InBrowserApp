@@ -1,0 +1,14 @@
+{
+  "source": "Texte Markdown",
+  "placeholder": "Collez ou saisissez votre texte Markdown ici…",
+  "openFile": "Ouvrir un fichier Markdown",
+  "example": "Essayer un exemple",
+  "exampleSource": "# Notes de projet\n\nPartagez un **brouillon** avec votre équipe.\n\n- Relire le plan\n- Mettre à jour le calendrier\n\n| Tâche | Responsable |\n| --- | --- |\n| Brouillon | Alex |",
+  "download": "Télécharger le DOCX",
+  "working": "Création du document Word…",
+  "ready": "Le document Word a été créé.",
+  "imagesOmitted": "Le document Word a été créé. Le texte de remplacement a été utilisé pour les images qui n’ont pas pu être intégrées.",
+  "fileError": "Impossible de lire ce fichier. Ouvrez un fichier Markdown encodé en UTF-8 ou collez le texte.",
+  "empty": "Saisissez ou collez du Markdown pour créer un document Word.",
+  "failed": "Impossible de créer le document Word. Modifiez le texte Markdown ou réessayez."
+}
