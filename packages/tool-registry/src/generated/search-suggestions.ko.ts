@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "촬영 조명 배치도 편집기",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "선형 회귀 계산기",
     slug: "linear-regression-calculator",

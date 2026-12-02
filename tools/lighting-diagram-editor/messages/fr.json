@@ -1,0 +1,39 @@
+{
+  "setup": "Configuration d’éclairage",
+  "presets": {
+    "threePoint": "Éclairage à trois points",
+    "oneLight": "Portrait à une seule source",
+    "blank": "Schéma vierge"
+  },
+  "undo": "Annuler",
+  "redo": "Rétablir",
+  "download": "Télécharger le PNG",
+  "downloadFailed": "Le schéma n’a pas pu être exporté. Relancez le téléchargement.",
+  "diagram": "Schéma d’éclairage vu de dessus",
+  "addEquipment": "Ajouter un élément",
+  "equipment": {
+    "camera": "Appareil photo",
+    "subject": "Sujet",
+    "light": "Source lumineuse",
+    "softbox": "Boîte à lumière",
+    "reflector": "Réflecteur",
+    "backdrop": "Fond"
+  },
+  "roles": {
+    "key": "Lumière principale",
+    "fill": "Lumière d’appoint",
+    "rim": "Lumière de contour"
+  },
+  "label": "Nom",
+  "angle": "Rotation",
+  "delete": "Supprimer",
+  "dragHint": "Faites glisser un élément pour le déplacer. Au clavier, atteignez-le avec la touche Tab, puis utilisez les flèches.",
+  "article": {
+    "planTitle": "Préparer l’éclairage d’une séance photo",
+    "planBody": "Un schéma d’éclairage représente le plateau vu de dessus. Placez d’abord le sujet et l’appareil photo, puis ajoutez les sources, les modeleurs et le fond. Faites pivoter chaque source pour indiquer sa direction. Nommez-la pour que l’équipe puisse rapidement identifier le matériel ou lire le réglage de puissance.",
+    "threePointTitle": "Comment fonctionne l’éclairage à trois points",
+    "threePointBody": "La lumière principale est la source dominante et donne du relief au sujet. À l’opposé, une lumière d’appoint plus douce ou moins intense atténue les ombres. Placée derrière le sujet, la lumière de contour souligne sa silhouette et l’aide à se détacher du fond. Partez du modèle à trois points ou essayez le portrait à une seule source pour voir où placer la boîte à lumière.",
+    "shareTitle": "Partager un schéma avec l’équipe",
+    "shareBody": "Téléchargez le schéma en PNG pour l’ajouter à une feuille de service, à des notes de production ou à un message à l’équipe. Le plan indique la position relative et l’orientation des éléments. Au moment de l’installation, vérifiez sur place les distances, la hauteur des sources et leur puissance. L’édition et l’export en PNG s’effectuent dans votre navigateur."
+  }
+}

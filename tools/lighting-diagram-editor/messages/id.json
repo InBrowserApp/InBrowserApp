@@ -1,0 +1,39 @@
+{
+  "setup": "Penataan lampu",
+  "presets": {
+    "threePoint": "Pencahayaan tiga titik",
+    "oneLight": "Potret satu lampu",
+    "blank": "Denah kosong"
+  },
+  "undo": "Urungkan",
+  "redo": "Ulangi",
+  "download": "Unduh PNG",
+  "downloadFailed": "Denah gagal diekspor. Coba unduh lagi.",
+  "diagram": "Denah pencahayaan tampak atas",
+  "addEquipment": "Tambah peralatan",
+  "equipment": {
+    "camera": "Kamera",
+    "subject": "Subjek",
+    "light": "Lampu",
+    "softbox": "Softbox",
+    "reflector": "Reflektor",
+    "backdrop": "Latar"
+  },
+  "roles": {
+    "key": "Lampu utama",
+    "fill": "Lampu pengisi",
+    "rim": "Lampu belakang"
+  },
+  "label": "Label",
+  "angle": "Rotasi",
+  "delete": "Hapus",
+  "dragHint": "Seret item untuk memindahkannya. Saat item mendapat fokus keyboard, gunakan tombol panah.",
+  "article": {
+    "planTitle": "Rencanakan pencahayaan untuk pemotretan",
+    "planBody": "Denah pencahayaan memperlihatkan set dari atas. Tempatkan subjek dan kamera terlebih dahulu, lalu tambahkan lampu, pengubah cahaya seperti softbox, dan latar. Putar setiap lampu untuk menunjukkan arah sorotnya. Beri label agar kru dapat mengenali lampu atau membaca pengaturan dayanya dengan cepat.",
+    "threePointTitle": "Cara kerja pencahayaan tiga titik",
+    "threePointBody": "Lampu utama adalah sumber cahaya pokok yang mempertegas bentuk subjek. Lampu pengisi yang lebih lembut atau redup mencerahkan bayangan dari sisi seberang. Lampu belakang menyinari tepi subjek sehingga subjek terlihat jelas di depan latar. Mulailah dengan preset pencahayaan tiga titik atau coba potret satu lampu untuk melihat penempatan satu softbox.",
+    "shareTitle": "Bagikan denah kepada kru",
+    "shareBody": "Unduh denah dalam format PNG untuk disertakan dalam jadwal syuting, catatan produksi, atau pesan kepada kru. Denah memperlihatkan posisi relatif dan arah tiap peralatan. Saat menata set, periksa jarak sebenarnya, tinggi lampu, dan pengaturan dayanya di lokasi. Editor dan ekspor PNG berjalan di browser Anda."
+  }
+}

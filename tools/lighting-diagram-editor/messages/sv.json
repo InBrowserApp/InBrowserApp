@@ -1,0 +1,39 @@
+{
+  "setup": "Ljussättning",
+  "presets": {
+    "threePoint": "Trepunktsbelysning",
+    "oneLight": "Porträtt med en lampa",
+    "blank": "Tomt diagram"
+  },
+  "undo": "Ångra",
+  "redo": "Gör om",
+  "download": "Ladda ner PNG",
+  "downloadFailed": "Det gick inte att exportera diagrammet. Försök ladda ner det igen.",
+  "diagram": "Ljussättningsdiagram sett uppifrån",
+  "addEquipment": "Lägg till utrustning",
+  "equipment": {
+    "camera": "Kamera",
+    "subject": "Motiv",
+    "light": "Lampa",
+    "softbox": "Softbox",
+    "reflector": "Reflexskärm",
+    "backdrop": "Bakgrund"
+  },
+  "roles": {
+    "key": "Huvudljus",
+    "fill": "Fyllnadsljus",
+    "rim": "Kantljus"
+  },
+  "label": "Etikett",
+  "angle": "Rotation",
+  "delete": "Ta bort",
+  "dragHint": "Dra ett objekt för att flytta det. Du kan också gå till objektet med Tab och använda piltangenterna.",
+  "article": {
+    "planTitle": "Planera ljussättningen för en fotografering",
+    "planBody": "Ett ljussättningsdiagram visar inspelningsplatsen uppifrån. Placera först motivet och kameran, och lägg sedan till lampor, ljusformare och bakgrund. Vrid lamporna för att visa vart de är riktade. Ge varje lampa en etikett så att teamet snabbt kan se vilken lampa det är eller vilken effekt den ska ställas in på.",
+    "threePointTitle": "Så fungerar trepunktsbelysning",
+    "threePointBody": "Huvudljuset är den viktigaste ljuskällan och formar motivet. Ett mjukare eller svagare fyllnadsljus lättar upp skuggorna på motsatt sida. Kantljuset placeras bakom motivet och lyser upp konturerna så att motivet framträder mot bakgrunden. Börja med förvalet för trepunktsbelysning, eller prova porträtt med en lampa för att se hur en ensam softbox kan placeras.",
+    "shareTitle": "Dela diagrammet med teamet",
+    "shareBody": "Ladda ner diagrammet som PNG för att lägga in det i ett körschema, i produktionsanteckningar eller i ett meddelande till teamet. Diagrammet visar utrustningens placering och riktning i förhållande till varandra. Kontrollera avstånd, lamphöjder och effekt när du ställer upp utrustningen på plats. Du redigerar och exporterar diagrammet i webbläsaren."
+  }
+}

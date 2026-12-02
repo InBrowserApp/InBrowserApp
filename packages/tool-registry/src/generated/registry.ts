@@ -45360,6 +45360,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["hex-editor"],
   },
   {
+    slug: "lighting-diagram-editor",
+    category: "image",
+    secondaryCategories: ["diagram"],
+    icon: "camera",
+    tags: [
+      "photography",
+      "lighting",
+      "lighting diagram",
+      "studio",
+      "three-point lighting",
+      "portrait",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر مخططات إضاءة التصوير",
+        description:
+          "أنشئ عبر الإنترنت مخطط إضاءة لجلسة تصوير فوتوغرافي. حدّد مواقع الكاميرات والعناصر المصوَّرة ومصادر الضوء، وجرّب الإضاءة ثلاثية النقاط، ثم نزّل المخطط بصيغة PNG.",
+      },
+      de: {
+        name: "Lichtplan-Editor",
+        description:
+          "Erstelle online einen Lichtplan fürs Fotoshooting. Platziere Kamera, Motiv und Leuchten, teste die Dreipunktbeleuchtung und lade den Plan als PNG herunter.",
+      },
+      en: {
+        name: "Lighting Diagram Editor",
+        description:
+          "Create a photography lighting diagram online. Place cameras, subjects, and lights, try a three-point lighting setup, and download your plan as a PNG.",
+      },
+      es: {
+        name: "Editor de esquemas de iluminación",
+        description:
+          "Crea un esquema de iluminación fotográfica en línea. Coloca cámaras, sujetos y luces, prueba la iluminación de tres puntos y descarga el plano en PNG.",
+      },
+      fr: {
+        name: "Éditeur de schémas d’éclairage",
+        description:
+          "Créez un schéma d’éclairage photo en ligne. Placez appareils photo, sujets et lumières, essayez l’éclairage à trois points et exportez le schéma en PNG.",
+      },
+      he: {
+        name: "עורך תרשימי תאורה",
+        description:
+          "צרו באינטרנט תרשים תאורה לצילום. מקמו מצלמות, נושאי צילום וגופי תאורה, נסו תאורה בשלוש נקודות והורידו את התרשים בפורמט PNG.",
+      },
+      hi: {
+        name: "लाइटिंग डायग्राम एडिटर",
+        description:
+          "फ़ोटोग्राफ़ी के लिए ऑनलाइन लाइटिंग डायग्राम बनाएँ। कैमरे, सब्जेक्ट और लाइटों की जगह तय करें, थ्री-पॉइंट लाइटिंग आज़माएँ और अपना प्लान PNG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Denah Pencahayaan",
+        description:
+          "Buat denah pencahayaan untuk fotografi secara online. Atur posisi kamera, subjek, dan lampu, coba pencahayaan tiga titik, lalu unduh denah dalam format PNG.",
+      },
+      it: {
+        name: "Editor di schemi di illuminazione",
+        description:
+          "Crea uno schema di illuminazione fotografica online. Posiziona fotocamere, soggetti e luci, prova uno schema a tre punti e scaricalo in PNG.",
+      },
+      ja: {
+        name: "ライティング図エディター",
+        description:
+          "撮影用のライティング図をブラウザーで作成。カメラ、被写体、照明を配置し、3点ライティングを試せます。作成した配置図はPNGで保存できます。",
+      },
+      ko: {
+        name: "촬영 조명 배치도 편집기",
+        description:
+          "온라인에서 사진 촬영용 조명 배치도를 만드세요. 카메라, 피사체, 조명을 배치하고 3점 조명을 적용한 뒤 배치도를 PNG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah Pencahayaan",
+        description:
+          "Cipta rajah pencahayaan fotografi dalam talian. Susun kamera, subjek dan lampu, cuba pencahayaan tiga titik dan muat turun pelan dalam format PNG.",
+      },
+      nl: {
+        name: "Lichtschema-editor",
+        description:
+          "Maak online een lichtschema voor fotografie. Plaats camera’s, onderwerpen en lampen, probeer driepuntsbelichting en download je lichtschema als PNG.",
+      },
+      no: {
+        name: "Rediger lysskjema",
+        description:
+          "Lag et lysskjema for fotografering på nett. Plasser kameraer, motiver og lamper, prøv trepunktsbelysning og last ned skjemaet som PNG.",
+      },
+      pl: {
+        name: "Edytor schematów oświetlenia",
+        description:
+          "Twórz schematy oświetlenia fotograficznego online. Rozmieść aparaty, obiekty i lampy, wypróbuj oświetlenie trzypunktowe i pobierz schemat w formacie PNG.",
+      },
+      pt: {
+        name: "Editor de esquemas de iluminação",
+        description:
+          "Crie um esquema de iluminação fotográfica online. Posicione câmeras, luzes e o assunto da foto, teste a iluminação de três pontos e baixe o esquema em PNG.",
+      },
+      ru: {
+        name: "Редактор схем света",
+        description:
+          "Создайте схему освещения для фотосъёмки онлайн. Расставьте камеры, объекты и источники света, попробуйте трёхточечное освещение и скачайте схему в PNG.",
+      },
+      sv: {
+        name: "Redigerare för ljussättningsdiagram",
+        description:
+          "Skapa ett ljussättningsdiagram för fotografering online. Placera ut kameror, motiv och lampor, prova trepunktsbelysning och ladda ner diagrammet som PNG.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขผังจัดไฟถ่ายภาพ",
+        description:
+          "สร้างผังจัดไฟถ่ายภาพออนไลน์ วางกล้อง ตัวแบบ และไฟ ลองจัดแสงสามจุด แล้วดาวน์โหลดผังเป็นไฟล์ PNG",
+      },
+      tr: {
+        name: "Aydınlatma Şeması Düzenleyicisi",
+        description:
+          "Fotoğraf çekimleri için çevrimiçi aydınlatma şeması hazırlayın. Fotoğraf makinelerini, konuları ve ışıkları yerleştirin, üç noktalı aydınlatmayı deneyin ve planınızı PNG olarak indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa sơ đồ bố trí đèn chụp ảnh",
+        description:
+          "Tạo sơ đồ bố trí đèn chụp ảnh trực tuyến. Đặt máy ảnh, chủ thể và các đèn, thử cách bố trí đèn ba điểm rồi tải sơ đồ xuống dưới dạng PNG.",
+      },
+      "zh-CN": {
+        name: "摄影布光图编辑器",
+        description:
+          "在线绘制摄影布光图，自由摆放相机、拍摄主体和灯具，试用三点布光预设，并将布光方案下载为 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "攝影佈光圖編輯器",
+        description:
+          "線上繪製攝影佈光圖。安排相機、拍攝主體與燈具的位置，試用三點佈光配置，再將你的佈光圖下載為 PNG。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+  },
+  {
     slug: "linear-regression-calculator",
     category: "misc",
     icon: "activity",
@@ -131979,6 +132111,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["legacy-radio-system-keys"],
     relatedTools: ["hex-editor"],
+  },
+  "lighting-diagram-editor": {
+    slug: "lighting-diagram-editor",
+    category: "image",
+    secondaryCategories: ["diagram"],
+    icon: "camera",
+    tags: [
+      "photography",
+      "lighting",
+      "lighting diagram",
+      "studio",
+      "three-point lighting",
+      "portrait",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر مخططات إضاءة التصوير",
+        description:
+          "أنشئ عبر الإنترنت مخطط إضاءة لجلسة تصوير فوتوغرافي. حدّد مواقع الكاميرات والعناصر المصوَّرة ومصادر الضوء، وجرّب الإضاءة ثلاثية النقاط، ثم نزّل المخطط بصيغة PNG.",
+      },
+      de: {
+        name: "Lichtplan-Editor",
+        description:
+          "Erstelle online einen Lichtplan fürs Fotoshooting. Platziere Kamera, Motiv und Leuchten, teste die Dreipunktbeleuchtung und lade den Plan als PNG herunter.",
+      },
+      en: {
+        name: "Lighting Diagram Editor",
+        description:
+          "Create a photography lighting diagram online. Place cameras, subjects, and lights, try a three-point lighting setup, and download your plan as a PNG.",
+      },
+      es: {
+        name: "Editor de esquemas de iluminación",
+        description:
+          "Crea un esquema de iluminación fotográfica en línea. Coloca cámaras, sujetos y luces, prueba la iluminación de tres puntos y descarga el plano en PNG.",
+      },
+      fr: {
+        name: "Éditeur de schémas d’éclairage",
+        description:
+          "Créez un schéma d’éclairage photo en ligne. Placez appareils photo, sujets et lumières, essayez l’éclairage à trois points et exportez le schéma en PNG.",
+      },
+      he: {
+        name: "עורך תרשימי תאורה",
+        description:
+          "צרו באינטרנט תרשים תאורה לצילום. מקמו מצלמות, נושאי צילום וגופי תאורה, נסו תאורה בשלוש נקודות והורידו את התרשים בפורמט PNG.",
+      },
+      hi: {
+        name: "लाइटिंग डायग्राम एडिटर",
+        description:
+          "फ़ोटोग्राफ़ी के लिए ऑनलाइन लाइटिंग डायग्राम बनाएँ। कैमरे, सब्जेक्ट और लाइटों की जगह तय करें, थ्री-पॉइंट लाइटिंग आज़माएँ और अपना प्लान PNG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Denah Pencahayaan",
+        description:
+          "Buat denah pencahayaan untuk fotografi secara online. Atur posisi kamera, subjek, dan lampu, coba pencahayaan tiga titik, lalu unduh denah dalam format PNG.",
+      },
+      it: {
+        name: "Editor di schemi di illuminazione",
+        description:
+          "Crea uno schema di illuminazione fotografica online. Posiziona fotocamere, soggetti e luci, prova uno schema a tre punti e scaricalo in PNG.",
+      },
+      ja: {
+        name: "ライティング図エディター",
+        description:
+          "撮影用のライティング図をブラウザーで作成。カメラ、被写体、照明を配置し、3点ライティングを試せます。作成した配置図はPNGで保存できます。",
+      },
+      ko: {
+        name: "촬영 조명 배치도 편집기",
+        description:
+          "온라인에서 사진 촬영용 조명 배치도를 만드세요. 카메라, 피사체, 조명을 배치하고 3점 조명을 적용한 뒤 배치도를 PNG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah Pencahayaan",
+        description:
+          "Cipta rajah pencahayaan fotografi dalam talian. Susun kamera, subjek dan lampu, cuba pencahayaan tiga titik dan muat turun pelan dalam format PNG.",
+      },
+      nl: {
+        name: "Lichtschema-editor",
+        description:
+          "Maak online een lichtschema voor fotografie. Plaats camera’s, onderwerpen en lampen, probeer driepuntsbelichting en download je lichtschema als PNG.",
+      },
+      no: {
+        name: "Rediger lysskjema",
+        description:
+          "Lag et lysskjema for fotografering på nett. Plasser kameraer, motiver og lamper, prøv trepunktsbelysning og last ned skjemaet som PNG.",
+      },
+      pl: {
+        name: "Edytor schematów oświetlenia",
+        description:
+          "Twórz schematy oświetlenia fotograficznego online. Rozmieść aparaty, obiekty i lampy, wypróbuj oświetlenie trzypunktowe i pobierz schemat w formacie PNG.",
+      },
+      pt: {
+        name: "Editor de esquemas de iluminação",
+        description:
+          "Crie um esquema de iluminação fotográfica online. Posicione câmeras, luzes e o assunto da foto, teste a iluminação de três pontos e baixe o esquema em PNG.",
+      },
+      ru: {
+        name: "Редактор схем света",
+        description:
+          "Создайте схему освещения для фотосъёмки онлайн. Расставьте камеры, объекты и источники света, попробуйте трёхточечное освещение и скачайте схему в PNG.",
+      },
+      sv: {
+        name: "Redigerare för ljussättningsdiagram",
+        description:
+          "Skapa ett ljussättningsdiagram för fotografering online. Placera ut kameror, motiv och lampor, prova trepunktsbelysning och ladda ner diagrammet som PNG.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขผังจัดไฟถ่ายภาพ",
+        description:
+          "สร้างผังจัดไฟถ่ายภาพออนไลน์ วางกล้อง ตัวแบบ และไฟ ลองจัดแสงสามจุด แล้วดาวน์โหลดผังเป็นไฟล์ PNG",
+      },
+      tr: {
+        name: "Aydınlatma Şeması Düzenleyicisi",
+        description:
+          "Fotoğraf çekimleri için çevrimiçi aydınlatma şeması hazırlayın. Fotoğraf makinelerini, konuları ve ışıkları yerleştirin, üç noktalı aydınlatmayı deneyin ve planınızı PNG olarak indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa sơ đồ bố trí đèn chụp ảnh",
+        description:
+          "Tạo sơ đồ bố trí đèn chụp ảnh trực tuyến. Đặt máy ảnh, chủ thể và các đèn, thử cách bố trí đèn ba điểm rồi tải sơ đồ xuống dưới dạng PNG.",
+      },
+      "zh-CN": {
+        name: "摄影布光图编辑器",
+        description:
+          "在线绘制摄影布光图，自由摆放相机、拍摄主体和灯具，试用三点布光预设，并将布光方案下载为 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "攝影佈光圖編輯器",
+        description:
+          "線上繪製攝影佈光圖。安排相機、拍攝主體與燈具的位置，試用三點佈光配置，再將你的佈光圖下載為 PNG。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
   },
   "linear-regression-calculator": {
     slug: "linear-regression-calculator",

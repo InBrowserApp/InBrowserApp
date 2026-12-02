@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "محرّر مخططات إضاءة التصوير",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "حاسبة الانحدار الخطي",
     slug: "linear-regression-calculator",

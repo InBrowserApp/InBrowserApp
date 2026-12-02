@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "Redigerare för ljussättningsdiagram",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "Kalkylator för linjär regression",
     slug: "linear-regression-calculator",

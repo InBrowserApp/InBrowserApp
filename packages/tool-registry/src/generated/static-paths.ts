@@ -31926,6 +31926,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "lighting-diagram-editor",
+    language: "ar",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "de",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "en",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "es",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "fr",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "he",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "hi",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "id",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "it",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "ja",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "ko",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "ms",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "nl",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "no",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "pl",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "pt",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "ru",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "sv",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "th",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "tr",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "vi",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "linear-regression-calculator",
     language: "ar",
   },

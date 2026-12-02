@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "Aydınlatma Şeması Düzenleyicisi",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "Doğrusal Regresyon Hesaplayıcı",
     slug: "linear-regression-calculator",

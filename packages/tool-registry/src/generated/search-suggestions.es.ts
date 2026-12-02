@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "Editor de esquemas de iluminación",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "Calculadora de regresión lineal",
     slug: "linear-regression-calculator",
