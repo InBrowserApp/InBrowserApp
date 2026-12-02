@@ -6,7 +6,7 @@ const signature = [0xd0, 0xcf, 0x11, 0xe0, 0xa1, 0xb1, 0x1a, 0xe1]
 export function inspectDocument(
   buffer: ArrayBuffer,
   name: string,
-  complete = false
+  mode: "preview" | "binary" | "complete" = "preview"
 ) {
   const bytes = new Uint8Array(buffer)
   if (!signature.every((value, index) => bytes[index] === value))
@@ -29,7 +29,7 @@ export function inspectDocument(
   const word = new Uint8Array(stream)
   const preview = new TextDecoder().decode(word.subarray(0, 1024)).trimStart()
   if (/^(?:<!doctype\s+html\b|<html\b|<body\b)/i.test(preview)) {
-    if (complete) throw new Error("unsupported")
+    if (mode !== "preview") throw new Error("unsupported")
     return { template: /\.wpt$/i.test(name), limited: true }
   }
   if (word.length < 34) throw new Error("invalid")
@@ -38,6 +38,12 @@ export function inspectDocument(
   if (flags & 0x0100) throw new Error("protected")
   if (fib.getUint16(0, true) !== 0xa5ec || fib.getUint16(2, true) < 0xbf)
     throw new Error("unsupported")
+  if (
+    mode === "binary" &&
+    !find(container, flags & 0x0200 ? "/1Table" : "/0Table")
+  )
+    throw new Error("invalid")
+  const complete = mode === "complete"
   const words = fib.getUint16(32, true)
   const longsOffset = 34 + words * 2
   if (longsOffset + 2 > word.length) throw new Error("invalid")

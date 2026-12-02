@@ -3,7 +3,7 @@ import type { ParagraphBlock } from "@file-viewer/doc"
 import { inspectDocument } from "../index"
 
 export function parseDocument(buffer: ArrayBuffer, name: string) {
-  inspectDocument(buffer, name, true)
+  inspectDocument(buffer, name, "complete")
   const parsed = parseMsDoc(buffer, { maxPictureBytes: buffer.byteLength })
   if (
     parsed.warnings.length ||

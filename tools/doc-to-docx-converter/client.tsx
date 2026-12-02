@@ -1,3 +1,9 @@
+import {
+  convertEditable,
+  EditableConversionError,
+  type Failure,
+  type Progress,
+} from "@workspace/libreoffice/convert-editable"
 import { useEffect, useRef, useState } from "react"
 import { DocumentDownload } from "@workspace/ui/components/tool/document-download"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
@@ -5,7 +11,6 @@ import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { FilePenLine, FileText } from "@workspace/ui/icons"
-import type { Failure, Progress } from "@workspace/libreoffice/convert-editable"
 import type English from "./messages/en.json"
 
 type State =
@@ -48,27 +53,20 @@ export default function Client({ messages: m }: { messages: typeof English }) {
       if (!signal.aborted) setState(value)
     }
     job.current = controller
-    update({ kind: "working", stage: "opening" })
+    setState({ kind: "working", stage: "opening" })
     try {
-      const { convertEditable, EditableConversionError } =
-        await import("@workspace/libreoffice/convert-editable")
-      try {
-        const bytes = await convertEditable(
-          source,
-          { format: "doc", output: "docx" },
-          signal,
-          (stage) => update({ kind: "working", stage })
-        )
-        update({ kind: "ready", file: new Blob([bytes], { type: docxMime }) })
-      } catch (error) {
-        update({
-          kind: "error",
-          code:
-            error instanceof EditableConversionError ? error.code : "invalid",
-        })
-      }
-    } catch {
-      update({ kind: "error", code: "engineUnavailable" })
+      const bytes = await convertEditable(
+        source,
+        { format: "doc", output: "docx" },
+        signal,
+        (stage) => update({ kind: "working", stage })
+      )
+      update({ kind: "ready", file: new Blob([bytes], { type: docxMime }) })
+    } catch (error) {
+      update({
+        kind: "error",
+        code: error instanceof EditableConversionError ? error.code : "invalid",
+      })
     } finally {
       if (job.current === controller) job.current = null
     }

@@ -11,7 +11,7 @@ self.onmessage = async ({ data }: MessageEvent<Request>) => {
   let engine: Worker | undefined
   let loading = false
   try {
-    inspectDocument(data.input, "document.doc")
+    inspectDocument(data.input, "document.doc", "binary")
     self.postMessage({
       type: "progress",
       stage: "engineLoading",
@@ -26,7 +26,7 @@ self.onmessage = async ({ data }: MessageEvent<Request>) => {
     loading = false
 
     const reply = await new Promise<Exclude<Reply, { type: "progress" }>>(
-      (resolve, reject) => {
+      (resolve) => {
         nativeWorker.onmessage = ({
           data: message,
         }: MessageEvent<EngineReply>) => {
@@ -37,16 +37,12 @@ self.onmessage = async ({ data }: MessageEvent<Request>) => {
         }
         nativeWorker.onerror = nativeWorker.onmessageerror = () =>
           resolve({ type: "error", code: "engineUnavailable" })
-        try {
-          nativeWorker.postMessage({ ...data, assets, guard }, [
-            data.input,
-            assets.binary,
-            assets.archive,
-            ...assets.fonts,
-          ])
-        } catch (error) {
-          reject(error)
-        }
+        nativeWorker.postMessage({ ...data, assets, guard }, [
+          data.input,
+          assets.binary,
+          assets.archive,
+          ...assets.fonts,
+        ])
       }
     )
     if (reply.type === "result")
