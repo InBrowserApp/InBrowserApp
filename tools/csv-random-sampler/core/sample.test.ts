@@ -39,6 +39,11 @@ describe("CSV random sampling", () => {
     expect(rows).toEqual([...rows].sort((a, b) => Number(a) - Number(b)))
   })
 
+  it("keeps the sampled positions distinct when a seeded draw repeats one", () => {
+    const source = "id\n0\n1\n2\n3"
+    expect(sample(source, { seed: "collision-1" }).csv).toBe("id\n1\n2\n3")
+  })
+
   it("keeps quoted delimiters, multiline fields, blank cells, and duplicate rows", () => {
     const input =
       '\ufeffCode,Description\r\n001,"comma, here"\r\n002,"line\r\nbreak"\r\n,\r\n001,"comma, here"\r\n'
