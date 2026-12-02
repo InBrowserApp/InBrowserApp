@@ -1,0 +1,18 @@
+{
+  "text": "Chińskie znaki lub słowa",
+  "example": "Użyj przykładu",
+  "showPinyin": "Pokaż Hanyu Pinyin",
+  "tracing": "Pola do pisania po śladzie w wierszu",
+  "paper": "Format papieru",
+  "a4": "A4",
+  "letter": "US Letter",
+  "editPinyin": "Edytuj zapis pinyin",
+  "readingFor": "Pinyin dla znaku {character} w wierszu {row}",
+  "empty": "Wpisz chińskie znaki, aby utworzyć arkusz ćwiczeń.",
+  "preview": "Podgląd arkusza ćwiczeń",
+  "sheetPage": "Arkusz {page} z {total}",
+  "previous": "Poprzedni arkusz",
+  "next": "Następny arkusz",
+  "print": "Drukuj lub zapisz w PDF",
+  "printTitle": "Ćwiczenie pisania chińskich znaków"
+}

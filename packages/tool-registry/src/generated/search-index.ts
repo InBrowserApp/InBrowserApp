@@ -13694,6 +13694,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "chinese-handwriting-worksheet-generator",
+    category: "text",
+    icon: "layout-grid",
+    tags: [
+      "chinese handwriting",
+      "worksheet",
+      "tian zi ge",
+      "hanzi",
+      "pinyin",
+      "mandarin",
+      "printable",
+      "田字格",
+      "字帖",
+      "拼音",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أوراق تدريب على كتابة الحروف الصينية",
+        description:
+          "أنشئ أوراق تدريب قابلة للطباعة بمربعات Tian Zi Ge للصينية المبسّطة أو التقليدية مع هانيو بينيين. عدّل النطق، وأضف مربعات للتتبّع، ثم اطبع الأوراق أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Übungsblätter für chinesische Schriftzeichen",
+        description:
+          "Erstelle druckbare Tian-Zi-Ge-Übungsblätter für chinesische Kurz- oder Langzeichen mit Hanyu Pinyin. Bearbeite die Pinyin-Angaben, füge Felder zum Nachspuren hinzu und drucke das Blatt oder speichere es als PDF.",
+      },
+      en: {
+        name: "Chinese Handwriting Worksheet Generator",
+        description:
+          "Create printable Tian Zi Ge worksheets with simplified or traditional Chinese and Hanyu Pinyin. Edit readings, add tracing boxes, and print or save as PDF.",
+      },
+      es: {
+        name: "Generador de fichas de escritura china",
+        description:
+          "Crea fichas imprimibles con cuadrícula Tian Zi Ge, caracteres chinos simplificados o tradicionales y Hanyu Pinyin. Corrige las lecturas, añade casillas para calcar e imprime o guarda en PDF.",
+      },
+      fr: {
+        name: "Générateur de fiches d’écriture chinoise",
+        description:
+          "Créez des fiches à imprimer avec une grille Tian Zi Ge, des caractères chinois simplifiés ou traditionnels et le Hanyu Pinyin. Modifiez les lectures, ajoutez des cases à repasser et imprimez ou enregistrez en PDF.",
+      },
+      he: {
+        name: "מחולל דפי תרגול לכתיבה בסינית",
+        description:
+          "צרו דפי תרגול להדפסה עם משבצות Tian Zi Ge ותווים בסינית מפושטת או מסורתית לצד האניו פיניין. ערכו את ההגייה, הוסיפו משבצות למעבר על הדוגמה והדפיסו או שמרו כ־PDF.",
+      },
+      hi: {
+        name: "चीनी अक्षर अभ्यास पत्रक जनरेटर",
+        description:
+          "सरलीकृत या पारंपरिक चीनी अक्षरों और हान्यू पिनयिन के साथ प्रिंट करने योग्य Tian Zi Ge अभ्यास पत्रक बनाएँ। उच्चारण बदलें, ट्रेसिंग वाले खाने जोड़ें और प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Pembuat Lembar Latihan Menulis Hanzi",
+        description:
+          "Buat lembar latihan kotak Tian Zi Ge siap cetak untuk aksara Han sederhana atau tradisional, lengkap dengan Hanyu Pinyin. Edit bacaan, tambah kotak jiplak, lalu cetak atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di schede di scrittura cinese",
+        description:
+          "Crea schede stampabili con griglia Tian Zi Ge, caratteri cinesi semplificati o tradizionali e Hanyu Pinyin. Modifica le letture, aggiungi caselle da ricalcare e stampa o salva in PDF.",
+      },
+      ja: {
+        name: "ピンイン付き漢字練習プリント作成",
+        description:
+          "簡体字・繁体字と漢語拼音に対応した田字格の練習プリントを作成。読みを修正し、なぞり書きのマスを設定して、印刷や PDF 保存ができます。",
+      },
+      ko: {
+        name: "병음 표기 한자 쓰기 연습지 만들기",
+        description:
+          "간체자와 번체자, 한어병음을 담은 인쇄용 전자격(田字格) 연습지를 만드세요. 독음을 수정하고 따라 쓰기 칸을 설정한 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Latihan Menulis Aksara Cina",
+        description:
+          "Cipta lembaran Tian Zi Ge sedia cetak untuk aksara Cina ringkas atau tradisional dengan Hanyu Pinyin. Sunting bacaan, tambah petak surihan, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Oefenbladen voor Chinese tekens maken",
+        description:
+          "Maak afdrukbare oefenbladen met Tian Zi Ge-vakjes, vereenvoudigde of traditionele Chinese tekens en Hanyu Pinyin. Pas pinyin aan, voeg overtrekvakjes toe en druk het blad af of sla het op als PDF.",
+      },
+      no: {
+        name: "Lag øvingsark for kinesiske tegn",
+        description:
+          "Lag øvingsark med Tian Zi Ge-ruter, forenklede eller tradisjonelle kinesiske tegn og Hanyu Pinyin. Juster pinyin, legg til tegn du kan skrive over, og skriv ut eller lagre som PDF.",
+      },
+      pl: {
+        name: "Generator arkuszy do pisania chińskich znaków",
+        description:
+          "Twórz arkusze Tian Zi Ge do druku z uproszczonymi lub tradycyjnymi znakami chińskimi i zapisem Hanyu Pinyin. Edytuj wymowę, dodaj pola do pisania po śladzie i wydrukuj arkusze lub zapisz je w PDF.",
+      },
+      pt: {
+        name: "Gerador de folhas para praticar caracteres chineses",
+        description:
+          "Crie folhas para imprimir com grade Tian Zi Ge, caracteres chineses simplificados ou tradicionais e Hanyu Pinyin. Edite as leituras, adicione quadrados para cobrir os traços e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Генератор прописей китайских иероглифов",
+        description:
+          "Создавайте прописи в клетку тяньцзыгэ (田字格) с упрощёнными или традиционными иероглифами и пиньинем. Редактируйте чтения, добавляйте образцы для обводки и печатайте или сохраняйте в PDF.",
+      },
+      sv: {
+        name: "Skapa skrivövningsblad för kinesiska tecken",
+        description:
+          "Skapa utskrivbara övningsblad med Tian Zi Ge-rutor, förenklade eller traditionella kinesiska tecken och Hanyu Pinyin. Ändra pinyin, lägg till tecken att skriva över och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแบบฝึกคัดอักษรจีน",
+        description:
+          "สร้างแบบฝึกคัดอักษรจีนตัวย่อหรือตัวเต็มพร้อมพิมพ์ด้วยตาราง Tian Zi Ge และฮั่นอวี่พินอิน แก้ไขคำอ่าน เพิ่มช่องคัดตามรอย แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Çince Yazı Alıştırma Kâğıdı Oluşturucu",
+        description:
+          "Basitleştirilmiş veya geleneksel Çince karakterlerle ve Hanyu Pinyin’le yazdırılabilir Tian Zi Ge alıştırma kâğıtları oluşturun. Okunuşları düzenleyin, üzerinden yazmak için silik örnekler ekleyin, ardından yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo phiếu luyện viết chữ Hán",
+        description:
+          "Tạo phiếu luyện viết chữ Hán giản thể hoặc phồn thể có ô chữ điền và phiên âm Hanyu Pinyin. Sửa phiên âm, thêm ô tô chữ rồi in hoặc lưu PDF.",
+      },
+      "zh-CN": {
+        name: "拼音田字格字帖生成器",
+        description:
+          "在线制作可打印的田字格字帖，支持简体、繁体汉字和汉语拼音。修改读音、设置描红格，并打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "漢語拼音田字格字帖產生器",
+        description:
+          "製作可列印的田字格字帖，支援繁體、簡體漢字和漢語拼音。修改讀音、設定描紅格，並列印或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     category: "time",
     icon: "calendar-days",

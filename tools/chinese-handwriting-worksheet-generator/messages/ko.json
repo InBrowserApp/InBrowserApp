@@ -1,0 +1,18 @@
+{
+  "text": "한자 또는 단어",
+  "example": "예제 사용",
+  "showPinyin": "한어병음 표시",
+  "tracing": "행마다 따라 쓰기 칸 수",
+  "paper": "용지 크기",
+  "a4": "A4",
+  "letter": "US Letter",
+  "editPinyin": "병음 독음 편집",
+  "readingFor": "{row}행의 ‘{character}’ 병음",
+  "empty": "한자를 입력하여 연습지를 만드세요.",
+  "preview": "연습지 미리보기",
+  "sheetPage": "{total}페이지 중 {page}페이지",
+  "previous": "이전 페이지",
+  "next": "다음 페이지",
+  "print": "인쇄 또는 PDF로 저장",
+  "printTitle": "한자 쓰기 연습"
+}

@@ -1,0 +1,18 @@
+{
+  "text": "Caratteri o parole in cinese",
+  "example": "Usa un esempio",
+  "showPinyin": "Mostra Hanyu Pinyin",
+  "tracing": "Caselle da ricalcare per riga",
+  "paper": "Formato della carta",
+  "a4": "A4",
+  "letter": "Lettera USA",
+  "editPinyin": "Modifica le letture in pinyin",
+  "readingFor": "Pinyin di {character} alla riga {row}",
+  "empty": "Inserisci caratteri cinesi per creare una scheda.",
+  "preview": "Anteprima della scheda",
+  "sheetPage": "Pagina {page} di {total}",
+  "previous": "Pagina precedente",
+  "next": "Pagina successiva",
+  "print": "Stampa o salva come PDF",
+  "printTitle": "Esercizi di scrittura cinese"
+}

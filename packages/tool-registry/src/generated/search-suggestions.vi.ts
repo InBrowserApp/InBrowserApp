@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "Công cụ tạo phiếu luyện viết chữ Hán",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "Đổi ngày dương lịch và âm lịch Trung Quốc",
     slug: "chinese-lunar-calendar-converter",

@@ -1,0 +1,18 @@
+{
+  "text": "Chinese tekens of woorden",
+  "example": "Voorbeeld gebruiken",
+  "showPinyin": "Hanyu Pinyin tonen",
+  "tracing": "Overtrekvakjes per rij",
+  "paper": "Papierformaat",
+  "a4": "A4",
+  "letter": "US Letter",
+  "editPinyin": "Pinyin aanpassen",
+  "readingFor": "Pinyin voor {character} op rij {row}",
+  "empty": "Voer Chinese tekens in om een oefenblad te maken.",
+  "preview": "Voorbeeld van het oefenblad",
+  "sheetPage": "Blad {page} van {total}",
+  "previous": "Vorig blad",
+  "next": "Volgend blad",
+  "print": "Afdrukken of opslaan als PDF",
+  "printTitle": "Chinese tekens schrijven"
+}

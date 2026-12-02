@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "Chinese Handwriting Worksheet Generator",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "Chinese Lunar Calendar Converter",
     slug: "chinese-lunar-calendar-converter",

@@ -9754,6 +9754,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "ar",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "de",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "en",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "es",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "fr",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "he",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "hi",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "id",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "it",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "ja",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "ko",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "ms",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "nl",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "no",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "pl",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "pt",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "ru",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "sv",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "th",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "tr",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "vi",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     language: "ar",
   },

@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "Penjana Lembaran Latihan Menulis Aksara Cina",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "Penukar Kalendar Lunar Cina",
     slug: "chinese-lunar-calendar-converter",
