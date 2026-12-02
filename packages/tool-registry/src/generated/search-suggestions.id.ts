@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "Pembuat Lembar Latihan Menulis Hanzi",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "Konverter Kalender Imlek",
     slug: "chinese-lunar-calendar-converter",
@@ -691,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Pembuat Pola Tusuk Silang (Kristik)",
     slug: "cross-stitch-pattern-maker",
+  },
+  {
+    category: "misc",
+    name: "Penampil Sel Satuan Kristal Kubik",
+    slug: "crystal-unit-cell-viewer",
   },
   {
     category: "network",
@@ -2569,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Konverter PPT ke PPTX",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "Penampil PPT dan DPS",
     slug: "ppt-viewer",
   },
@@ -2781,6 +2796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Konverter Arab ↔ Romawi",
     slug: "roman-numeral-converter",
+  },
+  {
+    category: "audio",
+    name: "Kalkulator Mode Akustik Ruangan",
+    slug: "room-mode-calculator",
   },
   {
     category: "web",

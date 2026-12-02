@@ -1,0 +1,18 @@
+{
+  "text": "Chinesische Schriftzeichen oder Wörter",
+  "example": "Beispiel verwenden",
+  "showPinyin": "Hanyu Pinyin anzeigen",
+  "tracing": "Felder zum Nachspuren pro Zeile",
+  "paper": "Papierformat",
+  "a4": "A4",
+  "letter": "US Letter",
+  "editPinyin": "Pinyin-Angaben bearbeiten",
+  "readingFor": "Pinyin für {character} in Zeile {row}",
+  "empty": "Gib chinesische Schriftzeichen ein, um ein Übungsblatt zu erstellen.",
+  "preview": "Vorschau des Übungsblatts",
+  "sheetPage": "Blatt {page} von {total}",
+  "previous": "Vorheriges Blatt",
+  "next": "Nächstes Blatt",
+  "print": "Drucken oder als PDF speichern",
+  "printTitle": "Schreibübungen für chinesische Schriftzeichen"
+}

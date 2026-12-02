@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "מחולל דפי תרגול לכתיבה בסינית",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "ממיר תאריכים ללוח הסיני הירחי",
     slug: "chinese-lunar-calendar-converter",
@@ -691,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "יצירת דוגמאות לרקמת צלבים",
     slug: "cross-stitch-pattern-maker",
+  },
+  {
+    category: "misc",
+    name: "מציג תאי יחידה של גבישים קוביים",
+    slug: "crystal-unit-cell-viewer",
   },
   {
     category: "network",
@@ -2569,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ממיר PPT ל־PPTX",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "מציג PPT ו-DPS",
     slug: "ppt-viewer",
   },
@@ -2781,6 +2796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "ממיר ערבי ↔ רומי",
     slug: "roman-numeral-converter",
+  },
+  {
+    category: "audio",
+    name: "מחשבון אופני תהודה בחדר",
+    slug: "room-mode-calculator",
   },
   {
     category: "web",

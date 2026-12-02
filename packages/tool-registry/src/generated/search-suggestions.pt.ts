@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "Gerador de folhas para praticar caracteres chineses",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "Conversor do calendário lunar chinês",
     slug: "chinese-lunar-calendar-converter",
@@ -691,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Criador de gráficos de ponto de cruz",
     slug: "cross-stitch-pattern-maker",
+  },
+  {
+    category: "misc",
+    name: "Visualizador de células unitárias cúbicas",
+    slug: "crystal-unit-cell-viewer",
   },
   {
     category: "network",
@@ -2569,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Conversor de PPT para PPTX",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "Visualizador de PPT e DPS",
     slug: "ppt-viewer",
   },
@@ -2781,6 +2796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Conversor Arábico ↔ Romano",
     slug: "roman-numeral-converter",
+  },
+  {
+    category: "audio",
+    name: "Calculadora de modos acústicos de uma sala",
+    slug: "room-mode-calculator",
   },
   {
     category: "web",

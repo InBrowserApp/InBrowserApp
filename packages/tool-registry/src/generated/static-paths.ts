@@ -9754,6 +9754,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "ar",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "de",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "en",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "es",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "fr",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "he",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "hi",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "id",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "it",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "ja",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "ko",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "ms",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "nl",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "no",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "pl",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "pt",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "ru",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "sv",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "th",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "tr",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "vi",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "chinese-handwriting-worksheet-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     language: "ar",
   },
@@ -12695,6 +12787,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "cross-stitch-pattern-maker",
+    language: "zh-TW",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "ar",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "de",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "en",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "es",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "fr",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "he",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "hi",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "id",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "it",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "ja",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "ko",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "ms",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "nl",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "no",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "pl",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "pt",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "ru",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "sv",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "th",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "tr",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "vi",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
     language: "zh-TW",
   },
   {
@@ -47198,6 +47382,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ppt-to-pptx-converter",
+    language: "ar",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "de",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "en",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "es",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "fr",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "he",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "hi",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "id",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "it",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "ja",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "ko",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "ms",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "nl",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "no",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "pl",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "pt",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "ru",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "sv",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "th",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "tr",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "vi",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "ppt-to-pptx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "ppt-viewer",
     language: "ar",
   },
@@ -51151,6 +51427,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "roman-numeral-converter",
+    language: "zh-TW",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "ar",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "de",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "en",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "es",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "fr",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "he",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "hi",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "id",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "it",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "ja",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "ko",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "ms",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "nl",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "no",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "pl",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "pt",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "ru",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "sv",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "th",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "tr",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "vi",
+  },
+  {
+    slug: "room-mode-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "room-mode-calculator",
     language: "zh-TW",
   },
   {

@@ -1,0 +1,18 @@
+{
+  "text": "Aksara Han atau kata dalam bahasa Mandarin",
+  "example": "Coba contoh",
+  "showPinyin": "Tampilkan Hanyu Pinyin",
+  "tracing": "Jumlah kotak jiplak per baris",
+  "paper": "Ukuran kertas",
+  "a4": "A4",
+  "letter": "US Letter",
+  "editPinyin": "Edit bacaan pinyin",
+  "readingFor": "Pinyin untuk {character} pada baris {row}",
+  "empty": "Masukkan aksara Han untuk membuat lembar latihan.",
+  "preview": "Pratinjau lembar latihan",
+  "sheetPage": "Lembar {page} dari {total}",
+  "previous": "Lembar sebelumnya",
+  "next": "Lembar berikutnya",
+  "print": "Cetak atau simpan sebagai PDF",
+  "printTitle": "Latihan menulis Hanzi"
+}

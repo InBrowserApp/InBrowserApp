@@ -1,4 +1,6 @@
-export type EditableFormat = { format: "doc"; output: "docx" }
+export type EditableFormat =
+  | { format: "doc"; output: "docx" }
+  | { format: "ppt"; output: "pptx" }
 export type Progress = "engineLoading" | "converting"
 export type Failure =
   | "invalid"

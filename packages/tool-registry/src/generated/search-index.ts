@@ -13694,6 +13694,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "chinese-handwriting-worksheet-generator",
+    category: "text",
+    icon: "layout-grid",
+    tags: [
+      "chinese handwriting",
+      "worksheet",
+      "tian zi ge",
+      "hanzi",
+      "pinyin",
+      "mandarin",
+      "printable",
+      "田字格",
+      "字帖",
+      "拼音",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أوراق تدريب على كتابة الحروف الصينية",
+        description:
+          "أنشئ أوراق تدريب قابلة للطباعة بمربعات Tian Zi Ge للصينية المبسّطة أو التقليدية مع هانيو بينيين. عدّل النطق، وأضف مربعات للتتبّع، ثم اطبع الأوراق أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Übungsblätter für chinesische Schriftzeichen",
+        description:
+          "Erstelle druckbare Tian-Zi-Ge-Übungsblätter für chinesische Kurz- oder Langzeichen mit Hanyu Pinyin. Bearbeite die Pinyin-Angaben, füge Felder zum Nachspuren hinzu und drucke das Blatt oder speichere es als PDF.",
+      },
+      en: {
+        name: "Chinese Handwriting Worksheet Generator",
+        description:
+          "Create printable Tian Zi Ge worksheets with simplified or traditional Chinese and Hanyu Pinyin. Edit readings, add tracing boxes, and print or save as PDF.",
+      },
+      es: {
+        name: "Generador de fichas de escritura china",
+        description:
+          "Crea fichas imprimibles con cuadrícula Tian Zi Ge, caracteres chinos simplificados o tradicionales y Hanyu Pinyin. Corrige las lecturas, añade casillas para calcar e imprime o guarda en PDF.",
+      },
+      fr: {
+        name: "Générateur de fiches d’écriture chinoise",
+        description:
+          "Créez des fiches à imprimer avec une grille Tian Zi Ge, des caractères chinois simplifiés ou traditionnels et le Hanyu Pinyin. Modifiez les lectures, ajoutez des cases à repasser et imprimez ou enregistrez en PDF.",
+      },
+      he: {
+        name: "מחולל דפי תרגול לכתיבה בסינית",
+        description:
+          "צרו דפי תרגול להדפסה עם משבצות Tian Zi Ge ותווים בסינית מפושטת או מסורתית לצד האניו פיניין. ערכו את ההגייה, הוסיפו משבצות למעבר על הדוגמה והדפיסו או שמרו כ־PDF.",
+      },
+      hi: {
+        name: "चीनी अक्षर अभ्यास पत्रक जनरेटर",
+        description:
+          "सरलीकृत या पारंपरिक चीनी अक्षरों और हान्यू पिनयिन के साथ प्रिंट करने योग्य Tian Zi Ge अभ्यास पत्रक बनाएँ। उच्चारण बदलें, ट्रेसिंग वाले खाने जोड़ें और प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Pembuat Lembar Latihan Menulis Hanzi",
+        description:
+          "Buat lembar latihan kotak Tian Zi Ge siap cetak untuk aksara Han sederhana atau tradisional, lengkap dengan Hanyu Pinyin. Edit bacaan, tambah kotak jiplak, lalu cetak atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di schede di scrittura cinese",
+        description:
+          "Crea schede stampabili con griglia Tian Zi Ge, caratteri cinesi semplificati o tradizionali e Hanyu Pinyin. Modifica le letture, aggiungi caselle da ricalcare e stampa o salva in PDF.",
+      },
+      ja: {
+        name: "ピンイン付き漢字練習プリント作成",
+        description:
+          "簡体字・繁体字と漢語拼音に対応した田字格の練習プリントを作成。読みを修正し、なぞり書きのマスを設定して、印刷や PDF 保存ができます。",
+      },
+      ko: {
+        name: "병음 표기 한자 쓰기 연습지 만들기",
+        description:
+          "간체자와 번체자, 한어병음을 담은 인쇄용 전자격(田字格) 연습지를 만드세요. 독음을 수정하고 따라 쓰기 칸을 설정한 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Latihan Menulis Aksara Cina",
+        description:
+          "Cipta lembaran Tian Zi Ge sedia cetak untuk aksara Cina ringkas atau tradisional dengan Hanyu Pinyin. Sunting bacaan, tambah petak surihan, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Oefenbladen voor Chinese tekens maken",
+        description:
+          "Maak afdrukbare oefenbladen met Tian Zi Ge-vakjes, vereenvoudigde of traditionele Chinese tekens en Hanyu Pinyin. Pas pinyin aan, voeg overtrekvakjes toe en druk het blad af of sla het op als PDF.",
+      },
+      no: {
+        name: "Lag øvingsark for kinesiske tegn",
+        description:
+          "Lag øvingsark med Tian Zi Ge-ruter, forenklede eller tradisjonelle kinesiske tegn og Hanyu Pinyin. Juster pinyin, legg til tegn du kan skrive over, og skriv ut eller lagre som PDF.",
+      },
+      pl: {
+        name: "Generator arkuszy do pisania chińskich znaków",
+        description:
+          "Twórz arkusze Tian Zi Ge do druku z uproszczonymi lub tradycyjnymi znakami chińskimi i zapisem Hanyu Pinyin. Edytuj wymowę, dodaj pola do pisania po śladzie i wydrukuj arkusze lub zapisz je w PDF.",
+      },
+      pt: {
+        name: "Gerador de folhas para praticar caracteres chineses",
+        description:
+          "Crie folhas para imprimir com grade Tian Zi Ge, caracteres chineses simplificados ou tradicionais e Hanyu Pinyin. Edite as leituras, adicione quadrados para cobrir os traços e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Генератор прописей китайских иероглифов",
+        description:
+          "Создавайте прописи в клетку тяньцзыгэ (田字格) с упрощёнными или традиционными иероглифами и пиньинем. Редактируйте чтения, добавляйте образцы для обводки и печатайте или сохраняйте в PDF.",
+      },
+      sv: {
+        name: "Skapa skrivövningsblad för kinesiska tecken",
+        description:
+          "Skapa utskrivbara övningsblad med Tian Zi Ge-rutor, förenklade eller traditionella kinesiska tecken och Hanyu Pinyin. Ändra pinyin, lägg till tecken att skriva över och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแบบฝึกคัดอักษรจีน",
+        description:
+          "สร้างแบบฝึกคัดอักษรจีนตัวย่อหรือตัวเต็มพร้อมพิมพ์ด้วยตาราง Tian Zi Ge และฮั่นอวี่พินอิน แก้ไขคำอ่าน เพิ่มช่องคัดตามรอย แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Çince Yazı Alıştırma Kâğıdı Oluşturucu",
+        description:
+          "Basitleştirilmiş veya geleneksel Çince karakterlerle ve Hanyu Pinyin’le yazdırılabilir Tian Zi Ge alıştırma kâğıtları oluşturun. Okunuşları düzenleyin, üzerinden yazmak için silik örnekler ekleyin, ardından yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo phiếu luyện viết chữ Hán",
+        description:
+          "Tạo phiếu luyện viết chữ Hán giản thể hoặc phồn thể có ô chữ điền và phiên âm Hanyu Pinyin. Sửa phiên âm, thêm ô tô chữ rồi in hoặc lưu PDF.",
+      },
+      "zh-CN": {
+        name: "拼音田字格字帖生成器",
+        description:
+          "在线制作可打印的田字格字帖，支持简体、繁体汉字和汉语拼音。修改读音、设置描红格，并打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "漢語拼音田字格字帖產生器",
+        description:
+          "製作可列印的田字格字帖，支援繁體、簡體漢字和漢語拼音。修改讀音、設定描紅格，並列印或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     category: "time",
     icon: "calendar-days",
@@ -17784,6 +17918,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "十字繡圖案設計器",
         description:
           "在線上設計專屬的十字繡圖案。在格線上繪圖、統計各色繡線的針數，並列印附繡線對照表的符號圖稿。",
+      },
+    },
+  },
+  {
+    slug: "crystal-unit-cell-viewer",
+    category: "misc",
+    icon: "box",
+    tags: [
+      "crystal structure",
+      "unit cell",
+      "crystal lattice",
+      "cubic lattice",
+      "BCC FCC",
+      "diamond cubic",
+      "sodium chloride",
+      "coordination number",
+    ],
+    locales: {
+      ar: {
+        name: "عارض خلية الوحدة للبلورات المكعّبة",
+        description:
+          "دوّر نماذج البنى البلورية ثلاثية الأبعاد للمكعّب البسيط والمكعّب المتمركز الجسم (BCC) والمكعّب المتمركز الوجوه (FCC) والألماس وكلوريد الصوديوم. كرّر خلية الوحدة لترى المواقع المشتركة وتفحص أقرب الجيران.",
+      },
+      de: {
+        name: "3D-Betrachter für kubische Elementarzellen",
+        description:
+          "Drehe kubisch primitive, raumzentrierte und flächenzentrierte Gitter sowie Diamant- und Natriumchloridstrukturen in 3D. Wiederhole die Elementarzelle, um gemeinsame Gitterplätze und nächste Nachbarn zu sehen.",
+      },
+      en: {
+        name: "Cubic Crystal Unit Cell Viewer",
+        description:
+          "Rotate simple cubic, BCC, FCC, diamond, and sodium chloride models in 3D. Repeat the unit cell to see shared sites and inspect nearest neighbors.",
+      },
+      es: {
+        name: "Visor de celdas unitarias cúbicas",
+        description:
+          "Gira en 3D estructuras cúbicas simples, BCC, FCC, de diamante y de cloruro de sodio. Repite la celda unitaria para ver las posiciones compartidas y los vecinos más próximos.",
+      },
+      fr: {
+        name: "Visionneuse 3D de mailles cristallines cubiques",
+        description:
+          "Faites tourner en 3D les mailles cubiques simple, centrée et à faces centrées, ainsi que celles du diamant et du chlorure de sodium. Répétez la maille pour voir les sites partagés et repérer les premiers voisins.",
+      },
+      he: {
+        name: "מציג תאי יחידה של גבישים קוביים",
+        description:
+          "סובבו בתלת־ממד מודלים של תא קובי פשוט, תא ממורכז גוף (BCC), תא ממורכז פאות (FCC), יהלום ונתרן כלורי. שכפלו את תא היחידה כדי לראות אילו אתרים משותפים לתאים סמוכים ולבחון את השכנים הקרובים ביותר.",
+      },
+      hi: {
+        name: "घनीय क्रिस्टल की एकक कोष्ठिका का व्यूअर",
+        description:
+          "सरल घनीय, BCC, FCC, हीरे और सोडियम क्लोराइड के मॉडल 3D में घुमाएँ। एकक कोष्ठिका दोहराकर साझा स्थानों और निकटतम पड़ोसियों को देखें।",
+      },
+      id: {
+        name: "Penampil Sel Satuan Kristal Kubik",
+        description:
+          "Putar model 3D kubik sederhana, BCC, FCC, intan, dan natrium klorida. Ulangi sel satuan untuk melihat posisi partikel pada batas antarsel dan memeriksa tetangga terdekat.",
+      },
+      it: {
+        name: "Visualizzatore di celle elementari cubiche",
+        description:
+          "Ruota in 3D i modelli cubici semplici, BCC, FCC, del diamante e del cloruro di sodio. Ripeti la cella elementare per vedere i siti condivisi e individuare i primi vicini.",
+      },
+      ja: {
+        name: "立方晶の単位格子ビューアー",
+        description:
+          "単純立方格子・体心立方格子・面心立方格子、ダイヤモンド構造、塩化ナトリウムの結晶を3Dで回転できます。単位格子を並べて共有位置や最近接粒子を確認できます。",
+      },
+      ko: {
+        name: "입방 결정 단위 격자 뷰어",
+        description:
+          "단순 입방, 체심 입방(BCC), 면심 입방(FCC), 다이아몬드, 염화 나트륨 구조를 3D로 회전해 보세요. 단위 격자를 반복해 이웃 격자와 공유하는 위치를 보고, 가장 가까운 이웃 입자를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Sel Unit Hablur Kiub",
+        description:
+          "Putar model kiub ringkas, BCC, FCC, berlian dan natrium klorida dalam 3D. Ulang sel unit untuk melihat tapak yang dikongsi dan periksa jiran terdekat.",
+      },
+      nl: {
+        name: "Kubische eenheidscellen bekijken",
+        description:
+          "Draai 3D-modellen van eenvoudig kubische, ruimtelijk gecentreerde en vlakgecentreerde roosters, diamant en natriumchloride. Herhaal de eenheidscel om gedeelde posities en naaste buren te zien.",
+      },
+      no: {
+        name: "3D-viser for kubiske enhetsceller",
+        description:
+          "Roter 3D-modeller av enkle kubiske, romsentrerte og flatesentrerte enhetsceller samt diamant og natriumklorid. Gjenta enhetscellen for å se hvordan cellene deler posisjoner, og undersøk de nærmeste naboene.",
+      },
+      pl: {
+        name: "Przeglądarka komórek elementarnych kryształów regularnych",
+        description:
+          "Obracaj modele 3D komórek regularnych prostych, BCC i FCC oraz struktur diamentu i chlorku sodu. Powiel komórkę elementarną, aby zobaczyć wspólne położenia i najbliższych sąsiadów.",
+      },
+      pt: {
+        name: "Visualizador de células unitárias cúbicas",
+        description:
+          "Gire modelos 3D de células cúbicas simples, de corpo centrado e de faces centradas, além de diamante e cloreto de sódio. Repita a célula unitária para ver os sítios compartilhados e os vizinhos mais próximos.",
+      },
+      ru: {
+        name: "Кубические элементарные ячейки в 3D",
+        description:
+          "Вращайте трёхмерные модели простой, объёмно-центрированной и гранецентрированной кубических решёток, а также структур алмаза и хлорида натрия. Повторяйте элементарную ячейку, чтобы увидеть общие узлы и ближайших соседей.",
+      },
+      sv: {
+        name: "3D-visare för kubiska enhetsceller",
+        description:
+          "Rotera modeller av enkelkubiska, rymdcentrerade (BCC) och ytcentrerade (FCC) kristaller samt diamant och natriumklorid i 3D. Upprepa enhetscellen för att se delade positioner och undersök de närmaste grannarna.",
+      },
+      th: {
+        name: "โปรแกรมดูเซลล์หน่วยผลึกลูกบาศก์",
+        description:
+          "หมุนแบบจำลอง 3 มิติของผลึกลูกบาศก์อย่างง่าย BCC, FCC, เพชร และโซเดียมคลอไรด์ ต่อเซลล์หน่วยซ้ำเพื่อดูตำแหน่งที่ใช้ร่วมกันและอนุภาคข้างเคียงที่ใกล้ที่สุด",
+      },
+      tr: {
+        name: "Kübik Kristal Birim Hücre Görüntüleyici",
+        description:
+          "Basit kübik, hacim merkezli kübik (BCC), yüzey merkezli kübik (FCC), elmas ve sodyum klorür yapılarını 3B olarak döndürün. Birim hücreyi çoğaltarak paylaşılan konumları ve en yakın komşuları inceleyin.",
+      },
+      vi: {
+        name: "Trình xem ô mạng tinh thể lập phương",
+        description:
+          "Xoay mô hình 3D của mạng lập phương đơn giản, lập phương tâm khối (BCC), lập phương tâm mặt (FCC), kim cương và natri clorua. Lặp ô mạng cơ sở để xem các vị trí dùng chung và các hạt gần nhất.",
+      },
+      "zh-CN": {
+        name: "立方晶胞查看器",
+        description:
+          "在三维空间中旋转简单立方、体心立方、面心立方、金刚石和氯化钠结构模型。重复显示晶胞，观察共享的位置和最近邻。",
+      },
+      "zh-TW": {
+        name: "立方晶胞檢視器",
+        description:
+          "旋轉簡單立方、體心立方（BCC）、面心立方（FCC）、鑽石和氯化鈉的 3D 晶體模型。重複排列晶胞，觀察相鄰晶胞共用的粒子位置與最近鄰關係。",
       },
     },
   },
@@ -65757,6 +66023,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ppt-to-pptx-converter",
+    category: "document",
+    icon: "monitor",
+    tags: ["powerpoint", "ppt", "pptx", "legacy", "presentation", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل PPT إلى PPTX",
+        description:
+          "حوّل عروض PowerPoint 97–2003 القديمة بصيغة PPT إلى ملفات PPTX قابلة للتحرير. نزّل عرض PowerPoint بالصيغة الحديثة دون رفع الملف الأصلي.",
+      },
+      de: {
+        name: "PPT-zu-PPTX-Konverter",
+        description:
+          "Wandle alte PPT-Präsentationen aus PowerPoint 97–2003 in bearbeitbare PPTX-Dateien um. Lade eine aktuelle PowerPoint-Datei herunter, ohne das Original hochzuladen.",
+      },
+      en: {
+        name: "PPT to PPTX Converter",
+        description:
+          "Convert legacy PowerPoint 97–2003 PPT presentations to editable PPTX. Download a modern PowerPoint file without uploading the original.",
+      },
+      es: {
+        name: "Conversor de PPT a PPTX",
+        description:
+          "Convierte presentaciones PPT de PowerPoint 97–2003 a PPTX editable. Descarga un archivo en el formato actual de PowerPoint sin subir el original.",
+      },
+      fr: {
+        name: "Convertisseur PPT en PPTX",
+        description:
+          "Convertissez les présentations PPT de PowerPoint 97–2003 en PPTX modifiable. Téléchargez un fichier PowerPoint au format actuel sans envoyer l’original à un serveur.",
+      },
+      he: {
+        name: "ממיר PPT ל־PPTX",
+        description:
+          "המירו מצגות PPT ישנות של PowerPoint 97–2003 ל־PPTX שאפשר לערוך. הורידו קובץ PowerPoint בפורמט עדכני בלי להעלות את הקובץ המקורי.",
+      },
+      hi: {
+        name: "PPT से PPTX कन्वर्टर",
+        description:
+          "PowerPoint 97–2003 के पुराने PPT प्रेज़ेंटेशन को संपादन योग्य PPTX में बदलें। मूल फ़ाइल अपलोड किए बिना नए PowerPoint फ़ॉर्मैट में फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter PPT ke PPTX",
+        description:
+          "Konversi presentasi PPT lama dari PowerPoint 97–2003 menjadi PPTX yang dapat diedit. Unduh berkas PowerPoint dalam format modern tanpa mengunggah berkas asli.",
+      },
+      it: {
+        name: "Convertitore da PPT a PPTX",
+        description:
+          "Converti le presentazioni PPT di PowerPoint 97–2003 in PPTX modificabili. Scarica un file nel formato PowerPoint attuale senza caricare l’originale.",
+      },
+      ja: {
+        name: "PPTからPPTXへの変換ツール",
+        description:
+          "旧形式のPowerPoint 97–2003 PPTプレゼンテーションを編集可能なPPTXに変換します。元のファイルをアップロードせずに、新しいPowerPointファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "PPT → PPTX 변환기",
+        description:
+          "이전 형식인 PowerPoint 97–2003 PPT 프레젠테이션을 편집 가능한 PPTX로 변환하세요. 원본을 업로드하지 않고 최신 PowerPoint 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar PPT kepada PPTX",
+        description:
+          "Tukar persembahan PPT lama daripada PowerPoint 97–2003 kepada PPTX yang boleh disunting. Muat turun fail PowerPoint dalam format semasa tanpa memuat naik fail asal.",
+      },
+      nl: {
+        name: "PPT-naar-PPTX-converter",
+        description:
+          "Zet oudere PPT-presentaties van PowerPoint 97–2003 om naar bewerkbare PPTX-bestanden. Download een PowerPoint-bestand in het huidige formaat zonder het origineel te uploaden.",
+      },
+      no: {
+        name: "Konverter PPT til PPTX",
+        description:
+          "Konverter eldre PPT-presentasjoner fra PowerPoint 97–2003 til redigerbare PPTX-filer. Last ned en PowerPoint-fil i dagens format uten å laste opp originalen.",
+      },
+      pl: {
+        name: "Konwerter PPT na PPTX",
+        description:
+          "Konwertuj starsze prezentacje PPT z programu PowerPoint 97–2003 na edytowalne pliki PPTX. Pobierz plik PowerPoint w aktualnym formacie bez wysyłania oryginału.",
+      },
+      pt: {
+        name: "Conversor de PPT para PPTX",
+        description:
+          "Converta apresentações PPT do PowerPoint 97–2003 em PPTX editáveis. Baixe um arquivo no formato atual do PowerPoint sem enviar o original.",
+      },
+      ru: {
+        name: "Конвертер PPT в PPTX",
+        description:
+          "Преобразуйте старые презентации PowerPoint 97–2003 из PPT в редактируемый PPTX. Скачайте файл PowerPoint в современном формате без отправки исходного файла на сервер.",
+      },
+      sv: {
+        name: "Konvertera PPT till PPTX",
+        description:
+          "Konvertera äldre PPT-presentationer från PowerPoint 97–2003 till redigerbara PPTX-filer. Ladda ner en PowerPoint-fil i aktuellt format utan att ladda upp originalet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง PPT เป็น PPTX",
+        description:
+          "แปลงงานนำเสนอ PPT รุ่นเก่าของ PowerPoint 97–2003 เป็น PPTX ที่แก้ไขได้ ดาวน์โหลดไฟล์ PowerPoint รูปแบบปัจจุบันโดยไม่ต้องอัปโหลดไฟล์ต้นฉบับ",
+      },
+      tr: {
+        name: "PPT’den PPTX’e Dönüştürücü",
+        description:
+          "Eski PowerPoint 97–2003 PPT sunularını düzenlenebilir PPTX biçimine dönüştürün. Orijinal dosyayı yüklemeden güncel bir PowerPoint dosyası indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi PPT sang PPTX",
+        description:
+          "Chuyển bản trình bày PPT của PowerPoint 97–2003 sang PPTX có thể chỉnh sửa. Tải tệp PowerPoint ở định dạng mới mà không cần tải bản gốc lên.",
+      },
+      "zh-CN": {
+        name: "PPT 转 PPTX 转换器",
+        description:
+          "将旧版 PowerPoint 97–2003 PPT 演示文稿转换为可编辑的 PPTX。无需上传原文件，即可下载新版 PowerPoint 文件。",
+      },
+      "zh-TW": {
+        name: "PPT 轉 PPTX 轉換器",
+        description:
+          "將舊版 PowerPoint 97–2003 PPT 簡報轉換為可編輯的 PPTX。無須上傳原始檔案，即可下載新版 PowerPoint 檔案。",
+      },
+    },
+  },
+  {
     slug: "ppt-viewer",
     category: "document",
     icon: "file-text",
@@ -71305,6 +71694,135 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "羅馬數字 ↔ 阿拉伯數字轉換器",
         description:
           "羅馬數字與阿拉伯數字雙向轉換。支援標準羅馬數字 1 到 3999（I 到 MMMCMXCIX）。",
+      },
+    },
+  },
+  {
+    slug: "room-mode-calculator",
+    category: "audio",
+    icon: "box",
+    tags: [
+      "room mode calculator",
+      "room acoustics",
+      "standing waves",
+      "room resonances",
+      "acoustic treatment",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الأنماط الصوتية للغرفة",
+        description:
+          "احسب أدنى ترددات الرنين في غرفة مستطيلة. استكشف الأنماط المحورية والمماسية والمائلة على خريطة تفاعلية لضغط الموجات الواقفة.",
+      },
+      de: {
+        name: "Raummoden-Rechner",
+        description:
+          "Berechne die tiefsten Resonanzfrequenzen eines rechteckigen Raums. Untersuche axiale, tangentiale und schräge Raummoden auf einer interaktiven Schalldruckkarte für stehende Wellen.",
+      },
+      en: {
+        name: "Room Mode Calculator",
+        description:
+          "Calculate the lowest resonant frequencies of a rectangular room. Explore axial, tangential, and oblique modes on an interactive standing wave pressure map.",
+      },
+      es: {
+        name: "Calculadora de modos propios de una sala",
+        description:
+          "Calcula las frecuencias de resonancia más bajas de una sala rectangular. Explora los modos axiales, tangenciales y oblicuos en un mapa interactivo de presión de las ondas estacionarias.",
+      },
+      fr: {
+        name: "Calculateur des modes propres d’une pièce",
+        description:
+          "Calculez les fréquences de résonance les plus basses d’une pièce rectangulaire. Explorez les modes axiaux, tangentiels et obliques sur une carte interactive de pression des ondes stationnaires.",
+      },
+      he: {
+        name: "מחשבון אופני תהודה בחדר",
+        description:
+          "חשבו את תדרי התהודה הנמוכים של חדר מלבני. חקרו אופנים ציריים, משיקיים ואלכסוניים במפת לחץ אינטראקטיבית של גל עומד.",
+      },
+      hi: {
+        name: "रूम मोड कैलकुलेटर",
+        description:
+          "आयताकार कमरे की सबसे कम अनुनाद फ़्रीक्वेंसी निकालें। स्थायी तरंग के इंटरैक्टिव दबाव मानचित्र पर अक्षीय, स्पर्शरेखीय और तिर्यक मोड देखें।",
+      },
+      id: {
+        name: "Kalkulator Mode Akustik Ruangan",
+        description:
+          "Hitung frekuensi resonansi terendah pada ruangan berbentuk balok. Jelajahi mode aksial, tangensial, dan oblik pada peta tekanan bunyi gelombang berdiri yang interaktif.",
+      },
+      it: {
+        name: "Calcolatore dei modi acustici di una stanza",
+        description:
+          "Calcola le frequenze di risonanza più basse di una stanza rettangolare. Esplora i modi assiali, tangenziali e obliqui con una mappa interattiva della pressione delle onde stazionarie.",
+      },
+      ja: {
+        name: "ルームモード計算機",
+        description:
+          "直方体の部屋の低い共鳴周波数を計算します。定在波の音圧分布図を操作して、軸方向、接線方向、斜めの各モードを確認できます。",
+      },
+      ko: {
+        name: "룸 모드 계산기",
+        description:
+          "직육면체 방의 낮은 공진 주파수를 계산하세요. 대화형 정상파 음압 분포도에서 축, 접선, 경사 모드를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Mod Akustik Bilik",
+        description:
+          "Kira frekuensi resonans terendah dalam bilik berbentuk kuboid. Terokai mod paksi, tangen dan serong pada peta tekanan bunyi gelombang pegun interaktif.",
+      },
+      nl: {
+        name: "Ruimtemodi berekenen",
+        description:
+          "Bereken de laagste resonantiefrequenties van een rechthoekige ruimte. Bekijk axiale, tangentiële en schuine modi op een interactieve drukkaart van staande golven.",
+      },
+      no: {
+        name: "Beregn rommoder",
+        description:
+          "Beregn de laveste resonansfrekvensene i et rektangulært rom. Utforsk aksielle, tangentielle og oblike rommoder på et interaktivt trykkart over stående bølger.",
+      },
+      pl: {
+        name: "Kalkulator modów pomieszczenia",
+        description:
+          "Oblicz najniższe częstotliwości rezonansowe prostokątnego pomieszczenia. Zobacz mody osiowe, styczne i ukośne na interaktywnej mapie amplitudy ciśnienia fali stojącej.",
+      },
+      pt: {
+        name: "Calculadora de modos acústicos de uma sala",
+        description:
+          "Calcule as frequências de ressonância mais baixas de uma sala retangular. Explore os modos axiais, tangenciais e oblíquos em um mapa interativo da pressão das ondas estacionárias.",
+      },
+      ru: {
+        name: "Калькулятор мод помещения",
+        description:
+          "Рассчитайте низшие резонансные частоты прямоугольного помещения. Исследуйте осевые, тангенциальные и косые моды на интерактивной карте звукового давления стоячей волны.",
+      },
+      sv: {
+        name: "Beräkna rumsmoder",
+        description:
+          "Beräkna de lägsta resonansfrekvenserna i ett rektangulärt rum. Utforska axiella, tangentiella och sneda rumsmoder på en interaktiv tryckkarta över stående vågor.",
+      },
+      th: {
+        name: "เครื่องคำนวณโหมดเสียงในห้อง",
+        description:
+          "คำนวณความถี่สั่นพ้องต่ำสุดของห้องทรงสี่เหลี่ยมมุมฉาก สำรวจโหมดแนวแกน แนวสัมผัส และแนวเฉียงบนแผนที่ความดันเสียงของคลื่นนิ่งแบบโต้ตอบ",
+      },
+      tr: {
+        name: "Oda Modu Hesaplayıcısı",
+        description:
+          "Dikdörtgen bir odanın en düşük rezonans frekanslarını hesaplayın. Eksenel, teğetsel ve eğik modları etkileşimli duran dalga basınç haritasında inceleyin.",
+      },
+      vi: {
+        name: "Tính tần số cộng hưởng phòng",
+        description:
+          "Tính các tần số cộng hưởng thấp nhất của phòng hình hộp chữ nhật. Khảo sát mode dọc trục, tiếp tuyến và xiên trên bản đồ áp suất âm của sóng đứng.",
+      },
+      "zh-CN": {
+        name: "房间驻波计算器",
+        description:
+          "计算矩形房间的低频共振频率，在可交互的驻波声压分布图上查看轴向、切向和斜向模态。",
+      },
+      "zh-TW": {
+        name: "室內駐波計算器",
+        description:
+          "計算矩形房間的低頻共振頻率，透過互動式駐波聲壓分布圖探索軸向、切向與斜向模態。",
       },
     },
   },

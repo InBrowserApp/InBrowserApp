@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "Çince Yazı Alıştırma Kâğıdı Oluşturucu",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "Çin Ay Takvimi Dönüştürücüsü",
     slug: "chinese-lunar-calendar-converter",
@@ -691,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Kanaviçe Desen Oluşturucu",
     slug: "cross-stitch-pattern-maker",
+  },
+  {
+    category: "misc",
+    name: "Kübik Kristal Birim Hücre Görüntüleyici",
+    slug: "crystal-unit-cell-viewer",
   },
   {
     category: "network",
@@ -2569,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "PPT’den PPTX’e Dönüştürücü",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "PPT ve DPS Görüntüleyici",
     slug: "ppt-viewer",
   },
@@ -2781,6 +2796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Arap ↔ Roma Rakamları Dönüştürücü",
     slug: "roman-numeral-converter",
+  },
+  {
+    category: "audio",
+    name: "Oda Modu Hesaplayıcısı",
+    slug: "room-mode-calculator",
   },
   {
     category: "web",

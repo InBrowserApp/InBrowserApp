@@ -1,0 +1,18 @@
+{
+  "text": "Caractères ou mots chinois",
+  "example": "Utiliser un exemple",
+  "showPinyin": "Afficher le Hanyu Pinyin",
+  "tracing": "Cases à repasser par ligne",
+  "paper": "Format du papier",
+  "a4": "A4",
+  "letter": "Lettre US",
+  "editPinyin": "Modifier les lectures en pinyin",
+  "readingFor": "Pinyin de {character}, ligne {row}",
+  "empty": "Saisissez des caractères chinois pour créer une fiche.",
+  "preview": "Aperçu de la fiche",
+  "sheetPage": "Page {page} sur {total}",
+  "previous": "Page précédente",
+  "next": "Page suivante",
+  "print": "Imprimer ou enregistrer en PDF",
+  "printTitle": "Exercices d’écriture chinoise"
+}

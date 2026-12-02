@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "เครื่องมือสร้างแบบฝึกคัดอักษรจีน",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "แปลงวันที่ปฏิทินจันทรคติจีน",
     slug: "chinese-lunar-calendar-converter",
@@ -691,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "เครื่องมือออกแบบลายปักครอสติช",
     slug: "cross-stitch-pattern-maker",
+  },
+  {
+    category: "misc",
+    name: "โปรแกรมดูเซลล์หน่วยผลึกลูกบาศก์",
+    slug: "crystal-unit-cell-viewer",
   },
   {
     category: "network",
@@ -2569,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "โปรแกรมแปลง PPT เป็น PPTX",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "โปรแกรมดู PPT และ DPS",
     slug: "ppt-viewer",
   },
@@ -2781,6 +2796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "ตัวแปลงอารบิก ↔ โรมัน",
     slug: "roman-numeral-converter",
+  },
+  {
+    category: "audio",
+    name: "เครื่องคำนวณโหมดเสียงในห้อง",
+    slug: "room-mode-calculator",
   },
   {
     category: "web",

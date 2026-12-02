@@ -142,6 +142,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "chemistry-lab-diagram-maker": () =>
     import("@tool/chemistry-lab-diagram-maker/page"),
   "chess-board-editor": () => import("@tool/chess-board-editor/page"),
+  "chinese-handwriting-worksheet-generator": () =>
+    import("@tool/chinese-handwriting-worksheet-generator/page"),
   "chinese-lunar-calendar-converter": () =>
     import("@tool/chinese-lunar-calendar-converter/page"),
   "chinese-text-converter": () => import("@tool/chinese-text-converter/page"),
@@ -183,6 +185,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "crop-pdf": () => import("@tool/crop-pdf/page"),
   "cross-stitch-pattern-maker": () =>
     import("@tool/cross-stitch-pattern-maker/page"),
+  "crystal-unit-cell-viewer": () =>
+    import("@tool/crystal-unit-cell-viewer/page"),
   "csr-generator": () => import("@tool/csr-generator/page"),
   "css-box-shadow-generator": () =>
     import("@tool/css-box-shadow-generator/page"),
@@ -641,6 +645,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/polygon-area-perimeter-calculator/page"),
   "port-number-lookup": () => import("@tool/port-number-lookup/page"),
   "ppt-to-pdf-converter": () => import("@tool/ppt-to-pdf-converter/page"),
+  "ppt-to-pptx-converter": () => import("@tool/ppt-to-pptx-converter/page"),
   "ppt-viewer": () => import("@tool/ppt-viewer/page"),
   "pptx-compressor": () => import("@tool/pptx-compressor/page"),
   "pptx-to-image-converter": () => import("@tool/pptx-to-image-converter/page"),
@@ -696,6 +701,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/ripemd320-hash-text-or-file/page"),
   "robots-txt-generator": () => import("@tool/robots-txt-generator/page"),
   "roman-numeral-converter": () => import("@tool/roman-numeral-converter/page"),
+  "room-mode-calculator": () => import("@tool/room-mode-calculator/page"),
   "rot-cipher": () => import("@tool/rot-cipher/page"),
   "rotating-shift-schedule-generator": () =>
     import("@tool/rotating-shift-schedule-generator/page"),

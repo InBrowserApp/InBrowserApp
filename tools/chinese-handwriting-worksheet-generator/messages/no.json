@@ -1,0 +1,18 @@
+{
+  "text": "Kinesiske tegn eller ord",
+  "example": "Bruk eksempel",
+  "showPinyin": "Vis Hanyu Pinyin",
+  "tracing": "Ruter med lyse tegn per rad",
+  "paper": "Papirformat",
+  "a4": "A4",
+  "letter": "US Letter",
+  "editPinyin": "Rediger pinyin",
+  "readingFor": "Pinyin for {character} på rad {row}",
+  "empty": "Skriv inn kinesiske tegn for å lage et øvingsark.",
+  "preview": "Forhåndsvisning av øvingsarket",
+  "sheetPage": "Ark {page} av {total}",
+  "previous": "Forrige ark",
+  "next": "Neste ark",
+  "print": "Skriv ut eller lagre som PDF",
+  "printTitle": "Skriveøving med kinesiske tegn"
+}

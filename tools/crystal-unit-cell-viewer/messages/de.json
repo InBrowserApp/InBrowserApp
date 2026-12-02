@@ -1,0 +1,40 @@
+{
+  "structure": "Kristallstruktur",
+  "structures": {
+    "simple": "Kubisch primitiv (SC)",
+    "body": "Kubisch raumzentriert (krz, BCC)",
+    "face": "Kubisch flächenzentriert (kfz, FCC)",
+    "diamond": "Kubische Diamantstruktur",
+    "salt": "Natriumchlorid (Steinsalz)"
+  },
+  "singleCell": "Eine Zelle",
+  "repeatCells": "2 × 2 × 2 wiederholen",
+  "cellEdges": "Zellkanten",
+  "neighbors": "Nächste Nachbarn",
+  "rotateLeft": "Nach links drehen",
+  "rotateRight": "Nach rechts drehen",
+  "rotateUp": "Nach oben kippen",
+  "rotateDown": "Nach unten kippen",
+  "zoom": "Zoom",
+  "reset": "Ansicht zurücksetzen",
+  "viewport": "Drehbares Modell der Elementarzelle",
+  "hint": "Ziehe das Modell, um es zu drehen, oder verwende die Pfeiltasten auf dem Bildschirm.",
+  "count": "Teilchen pro Zelle",
+  "coordination": "Koordinationszahl",
+  "sites": {
+    "corner": "Eckposition",
+    "face": "Flächenmitte",
+    "inner": "Position im Inneren",
+    "sodium": "Natriumion",
+    "chloride": "Chloridion"
+  },
+  "article": {
+    "rotateTitle": "Kubische Kristallstrukturen in 3D erkunden",
+    "rotateBody": "Wähle eine Struktur und drehe das Modell durch Ziehen oder mit den Pfeiltasten auf dem Bildschirm. Aktiviere „Nächste Nachbarn“, um die kürzesten Abstände zwischen Teilchen im angezeigten Block als Linien zu sehen. Die Kugelmittelpunkte markieren die Positionen der Teilchen. Die Kugelgrößen dienen der Veranschaulichung.",
+    "sharingTitle": "Den Anteil der Atome an einer Elementarzelle bestimmen",
+    "sharingBody": "Zu einer kubischen Elementarzelle trägt ein Eckatom ein Achtel bei, ein Atom auf einer Kante ein Viertel, ein Atom in der Flächenmitte die Hälfte und ein Atom im Inneren ein Ganzes. Damit enthält eine kubisch primitive Zelle rechnerisch ein Atom, eine kubisch raumzentrierte zwei und eine kubisch flächenzentrierte vier. Wähle „2 × 2 × 2 wiederholen“, um zu sehen, welche Gitterplätze sich benachbarte Zellen teilen.",
+    "examplesTitle": "Diamant und Natriumchlorid vergleichen",
+    "examplesBody": "Diamant enthält acht Kohlenstoffatome pro konventioneller kubischer Elementarzelle. Jedes Kohlenstoffatom hat vier nächste Nachbarn in tetraedrischer Anordnung. Natriumchlorid enthält vier Natriumionen und vier Chloridionen pro konventioneller kubischer Elementarzelle. Jedes Ion hat sechs nächste Nachbarn mit entgegengesetzter Ladung. Einige davon liegen in benachbarten Zellen.",
+    "sources": "Quellen"
+  }
+}

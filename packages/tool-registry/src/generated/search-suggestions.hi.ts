@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "चीनी अक्षर अभ्यास पत्रक जनरेटर",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "चीनी चंद्र कैलेंडर कन्वर्टर",
     slug: "chinese-lunar-calendar-converter",
@@ -691,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "क्रॉस स्टिच पैटर्न बनाएँ",
     slug: "cross-stitch-pattern-maker",
+  },
+  {
+    category: "misc",
+    name: "घनीय क्रिस्टल की एकक कोष्ठिका का व्यूअर",
+    slug: "crystal-unit-cell-viewer",
   },
   {
     category: "network",
@@ -2569,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "PPT से PPTX कन्वर्टर",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "PPT और DPS व्यूअर",
     slug: "ppt-viewer",
   },
@@ -2781,6 +2796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "अरबी ↔ रोमन अंक कनवर्टर",
     slug: "roman-numeral-converter",
+  },
+  {
+    category: "audio",
+    name: "रूम मोड कैलकुलेटर",
+    slug: "room-mode-calculator",
   },
   {
     category: "web",

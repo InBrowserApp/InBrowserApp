@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "拼音田字格字帖生成器",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "农历公历转换器",
     slug: "chinese-lunar-calendar-converter",
@@ -691,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "十字绣图案制作器",
     slug: "cross-stitch-pattern-maker",
+  },
+  {
+    category: "misc",
+    name: "立方晶胞查看器",
+    slug: "crystal-unit-cell-viewer",
   },
   {
     category: "network",
@@ -2569,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "PPT 转 PPTX 转换器",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "PPT 和 DPS 查看器",
     slug: "ppt-viewer",
   },
@@ -2781,6 +2796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "罗马数字 ↔ 阿拉伯数字转换器",
     slug: "roman-numeral-converter",
+  },
+  {
+    category: "audio",
+    name: "房间驻波计算器",
+    slug: "room-mode-calculator",
   },
   {
     category: "web",

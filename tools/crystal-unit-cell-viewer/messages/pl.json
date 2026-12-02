@@ -1,0 +1,40 @@
+{
+  "structure": "Struktura krystaliczna",
+  "structures": {
+    "simple": "Regularna prosta (SC)",
+    "body": "Regularna przestrzennie centrowana (BCC)",
+    "face": "Regularna ściennie centrowana (FCC)",
+    "diamond": "Regularna struktura diamentu",
+    "salt": "Chlorek sodu (sól kamienna)"
+  },
+  "singleCell": "Jedna komórka",
+  "repeatCells": "Układ 2 × 2 × 2",
+  "cellEdges": "Krawędzie komórki",
+  "neighbors": "Linie do najbliższych sąsiadów",
+  "rotateLeft": "Obróć w lewo",
+  "rotateRight": "Obróć w prawo",
+  "rotateUp": "Pochyl w górę",
+  "rotateDown": "Pochyl w dół",
+  "zoom": "Powiększenie",
+  "reset": "Przywróć widok",
+  "viewport": "Obracany model komórki elementarnej kryształu",
+  "hint": "Przeciągnij model, aby go obrócić, lub użyj przycisków ze strzałkami.",
+  "count": "Liczba cząstek na komórkę",
+  "coordination": "Liczba koordynacyjna",
+  "sites": {
+    "corner": "Położenie w narożu",
+    "face": "Środek ściany",
+    "inner": "Położenie wewnątrz komórki",
+    "sodium": "Jon sodowy",
+    "chloride": "Jon chlorkowy"
+  },
+  "article": {
+    "rotateTitle": "Obejrzyj struktury kryształów regularnych w 3D",
+    "rotateBody": "Wybierz strukturę i przeciągnij model lub użyj przycisków ze strzałkami, aby obejrzeć go z różnych stron. Włącz „Linie do najbliższych sąsiadów”, aby zobaczyć, które położenia w wyświetlanym fragmencie sieci leżą najbliżej siebie. Środki kul wskazują położenia cząstek, a rozmiary kul są poglądowe.",
+    "sharingTitle": "Policz atomy przypadające na komórkę elementarną",
+    "sharingBody": "Przy zliczaniu atomów w komórce regularnej atom w narożu liczy się jako jedna ósma, atom na krawędzi jako jedna czwarta, atom w środku ściany jako połowa, a atom wewnątrz komórki wlicza się w całości. Na komórkę regularną prostą przypada więc jeden atom, na przestrzennie centrowaną dwa, a na ściennie centrowaną cztery. Wybierz „Układ 2 × 2 × 2”, aby zobaczyć położenia wspólne dla sąsiednich komórek.",
+    "examplesTitle": "Porównaj diament i chlorek sodu",
+    "examplesBody": "Na konwencjonalną komórkę regularną diamentu przypada osiem atomów węgla. Każdy atom węgla ma czterech najbliższych sąsiadów rozmieszczonych w wierzchołkach czworościanu. Na konwencjonalną komórkę regularną chlorku sodu przypadają cztery jony sodowe i cztery jony chlorkowe. Każdy jon ma sześciu najbliższych sąsiadów o przeciwnym ładunku, z których część znajduje się w sąsiednich komórkach.",
+    "sources": "Materiały źródłowe"
+  }
+}

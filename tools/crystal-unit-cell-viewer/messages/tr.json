@@ -1,0 +1,40 @@
+{
+  "structure": "Kristal yapısı",
+  "structures": {
+    "simple": "Basit kübik (SC)",
+    "body": "Hacim merkezli kübik (BCC)",
+    "face": "Yüzey merkezli kübik (FCC)",
+    "diamond": "Kübik elmas",
+    "salt": "Sodyum klorür (kaya tuzu)"
+  },
+  "singleCell": "Tek hücre",
+  "repeatCells": "2 × 2 × 2 çoğalt",
+  "cellEdges": "Hücre kenarları",
+  "neighbors": "En yakın komşu çizgileri",
+  "rotateLeft": "Sola döndür",
+  "rotateRight": "Sağa döndür",
+  "rotateUp": "Yukarı eğ",
+  "rotateDown": "Aşağı eğ",
+  "zoom": "Yakınlaştırma",
+  "reset": "Görünümü sıfırla",
+  "viewport": "Döndürülebilir kristal birim hücre modeli",
+  "hint": "Modeli döndürmek için sürükleyin veya ok düğmelerini kullanın.",
+  "count": "Hücre başına tanecik sayısı",
+  "coordination": "Koordinasyon sayısı",
+  "sites": {
+    "corner": "Köşe konumu",
+    "face": "Yüzey merkezi",
+    "inner": "Hücre içi konum",
+    "sodium": "Sodyum iyonu",
+    "chloride": "Klorür iyonu"
+  },
+  "article": {
+    "rotateTitle": "Kübik kristal yapılarını 3B inceleyin",
+    "rotateBody": "Bir yapı seçin. Modeli incelemek için sürükleyin veya ok düğmelerini kullanın. Görüntülenen blokta hangi konumların birbirine en yakın olduğunu görmek için En yakın komşu çizgileri seçeneğini açın. Kürelerin merkezleri taneciklerin konumlarını gösterir. Kürelerin boyutları temsilîdir.",
+    "sharingTitle": "Birim hücrelerin paylaştığı atomları sayın",
+    "sharingBody": "Kübik birim hücrede köşedeki atomun sekizde biri, kenardaki atomun dörtte biri, yüzey merkezindeki atomun yarısı ve hücre içindeki atomun tamamı o hücreye ait sayılır. Böylece hücre başına basit kübik yapıda bir, hacim merkezli kübik yapıda iki ve yüzey merkezli kübik yapıda dört atom düşer. Komşu hücrelerin aynı konumları nasıl paylaştığını görmek için 2 × 2 × 2 çoğalt seçeneğini kullanın.",
+    "examplesTitle": "Elmas ve sodyum klorürü karşılaştırın",
+    "examplesBody": "Elmasta konvansiyonel kübik birim hücre başına sekiz karbon atomu düşer. Her karbon atomunun en yakın dört komşusu dörtyüzlü biçiminde dizilir. Sodyum klorürün konvansiyonel kübik birim hücresinde dört sodyum ve dört klorür iyonu bulunur. Her iyonun en yakın altı komşusu zıt yüklüdür. Bu komşuların bir kısmı bitişik hücrelerde yer alır.",
+    "sources": "Kaynaklar"
+  }
+}

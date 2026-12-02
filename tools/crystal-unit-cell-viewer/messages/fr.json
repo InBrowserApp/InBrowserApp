@@ -1,0 +1,40 @@
+{
+  "structure": "Structure cristalline",
+  "structures": {
+    "simple": "Cubique simple (CS)",
+    "body": "Cubique centrée (CC)",
+    "face": "Cubique à faces centrées (CFC)",
+    "diamond": "Cubique de type diamant",
+    "salt": "Chlorure de sodium (halite)"
+  },
+  "singleCell": "Une maille",
+  "repeatCells": "Répéter 2 × 2 × 2",
+  "cellEdges": "Arêtes de la maille",
+  "neighbors": "Traits entre premiers voisins",
+  "rotateLeft": "Tourner vers la gauche",
+  "rotateRight": "Tourner vers la droite",
+  "rotateUp": "Incliner vers le haut",
+  "rotateDown": "Incliner vers le bas",
+  "zoom": "Zoom",
+  "reset": "Réinitialiser la vue",
+  "viewport": "Modèle orientable de la maille cristalline",
+  "hint": "Faites glisser le modèle ou utilisez les boutons fléchés pour le faire tourner.",
+  "count": "Particules par maille",
+  "coordination": "Nombre de coordination",
+  "sites": {
+    "corner": "Sommet",
+    "face": "Centre d’une face",
+    "inner": "Site intérieur",
+    "sodium": "Ion sodium",
+    "chloride": "Ion chlorure"
+  },
+  "article": {
+    "rotateTitle": "Explorer les structures cristallines cubiques en 3D",
+    "rotateBody": "Choisissez une structure, puis faites glisser le modèle ou utilisez les boutons fléchés pour l’examiner. Affichez les traits entre premiers voisins pour repérer les sites les plus proches dans le bloc de mailles affiché. Les sphères indiquent le centre des particules et leur taille est indicative.",
+    "sharingTitle": "Compter les atomes partagés entre mailles",
+    "sharingBody": "Dans une maille cubique, un atome au sommet compte pour un huitième, un atome sur une arête pour un quart, un atome au centre d’une face pour une moitié et un atome à l’intérieur pour un entier. On obtient ainsi un atome par maille cubique simple, deux par maille cubique centrée et quatre par maille cubique à faces centrées. Sélectionnez Répéter 2 × 2 × 2 pour voir les sites que partagent des mailles adjacentes.",
+    "examplesTitle": "Comparer le diamant et le chlorure de sodium",
+    "examplesBody": "Le diamant compte huit atomes de carbone par maille cubique conventionnelle. Chaque atome de carbone a quatre premiers voisins disposés en tétraèdre. Le chlorure de sodium compte quatre ions sodium et quatre ions chlorure par maille cubique conventionnelle. Chaque ion a six premiers voisins de charge opposée, dont certains se trouvent dans des mailles adjacentes.",
+    "sources": "Références"
+  }
+}

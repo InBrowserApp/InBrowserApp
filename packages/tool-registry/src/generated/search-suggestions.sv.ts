@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "Skapa skrivövningsblad för kinesiska tecken",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "Datumomvandlare för den kinesiska månkalendern",
     slug: "chinese-lunar-calendar-converter",
@@ -691,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Skapa korsstygnsmönster",
     slug: "cross-stitch-pattern-maker",
+  },
+  {
+    category: "misc",
+    name: "3D-visare för kubiska enhetsceller",
+    slug: "crystal-unit-cell-viewer",
   },
   {
     category: "network",
@@ -2569,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Konvertera PPT till PPTX",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "PPT- och DPS-visare",
     slug: "ppt-viewer",
   },
@@ -2781,6 +2796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Arabiska ↔ Romerska Konverterare",
     slug: "roman-numeral-converter",
+  },
+  {
+    category: "audio",
+    name: "Beräkna rumsmoder",
+    slug: "room-mode-calculator",
   },
   {
     category: "web",

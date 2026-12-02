@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs"
 import * as CFB from "cfb"
 import { expect, test, vi } from "vitest"
+import { inspectLegacyPresentation } from "@workspace/libreoffice/inspect-ppt"
 import { preflight } from "./preflight"
 import { ConversionError, failure } from "./errors"
 
@@ -21,6 +22,16 @@ function mutate(change: (container: CFB.CFB$Container) => void) {
 
 test("accepts the original binary presentation and all legacy aliases by content", () => {
   expect(() => preflight(source)).not.toThrow()
+})
+test("leaves native vector pictures out of the browser bitmap checks", () => {
+  const input = mutate((cfb) => {
+    const entry = CFB.find(cfb, "Pictures")!
+    const bytes = Uint8Array.from(entry.content)
+    // The header selects the native EMF path instead of the PNG decoder.
+    new DataView(bytes.buffer).setUint16(2, 0xf01a, true)
+    entry.content = bytes
+  })
+  expect(preflight(input)).toEqual({ pages: 3, images: [] })
 })
 test.each([new ArrayBuffer(0), new ArrayBuffer(512), source.slice(0, 513)])(
   "rejects unrelated and truncated input",
@@ -81,9 +92,8 @@ test("reports resource exhaustion while inspecting a container", () => {
 })
 
 test("rejects a missing referenced picture stream instead of exporting a partial slide", () => {
-  expect(() =>
-    preflight(mutate((cfb) => CFB.utils.cfb_del(cfb, "Pictures")))
-  ).toThrow("invalid")
+  const missingPictures = mutate((cfb) => CFB.utils.cfb_del(cfb, "Pictures"))
+  expect(() => preflight(missingPictures)).toThrow("invalid")
 })
 
 test("inspects a container without an image stream", () => {
@@ -95,4 +105,7 @@ test("inspects a container without an image stream", () => {
     CFB.write(container, { type: "array" }) as Uint8Array
   ).buffer
   expect(() => preflight(bytes)).toThrow("invalid")
+  expect(() =>
+    inspectLegacyPresentation(bytes, { includeNotes: true })
+  ).toThrow("invalid")
 })

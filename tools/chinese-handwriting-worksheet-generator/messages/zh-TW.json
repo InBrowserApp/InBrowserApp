@@ -1,0 +1,18 @@
+{
+  "text": "漢字或詞語",
+  "example": "使用範例",
+  "showPinyin": "顯示漢語拼音",
+  "tracing": "每列描紅格數",
+  "paper": "紙張大小",
+  "a4": "A4",
+  "letter": "美式 Letter",
+  "editPinyin": "編輯拼音讀音",
+  "readingFor": "第 {row} 列中「{character}」的拼音",
+  "empty": "輸入漢字以產生字帖。",
+  "preview": "字帖預覽",
+  "sheetPage": "第 {page} 頁，共 {total} 頁",
+  "previous": "上一頁",
+  "next": "下一頁",
+  "print": "列印或儲存為 PDF",
+  "printTitle": "漢字書寫練習"
+}

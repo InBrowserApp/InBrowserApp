@@ -1,5 +1,38 @@
-import { rasterImage } from "./images"
-import { ConversionError } from "./errors"
+import { find, read } from "cfb"
+
+const signature = [0xd0, 0xcf, 0x11, 0xe0, 0xa1, 0xb1, 0x1a, 0xe1]
+
+/** Check the legacy PowerPoint container before loading the office engine. */
+function readLegacyPresentation(input: ArrayBuffer) {
+  const bytes = new Uint8Array(input)
+  if (
+    bytes.length < 512 ||
+    signature.some((byte, index) => bytes[index] !== byte)
+  )
+    throw new Error("invalid")
+
+  const container = read(bytes, { type: "array" })
+  if (
+    find(container, "EncryptedSummary") ||
+    find(container, "EncryptedPackage")
+  )
+    throw new Error("protected")
+
+  const current = find(container, "Current User")?.content
+  const document = find(container, "PowerPoint Document")?.content
+  if (!current || current.length < 20 || !document?.length)
+    throw new Error("invalid")
+  const user = new Uint8Array(current)
+  if (new DataView(user.buffer).getUint32(12, true) === 0xf3d1c4df)
+    throw new Error("protected")
+
+  const pictures = find(container, "Pictures")?.content
+  return {
+    document: new Uint8Array(document),
+    user,
+    pictures: pictures ? new Uint8Array(pictures) : new Uint8Array(),
+  }
+}
 
 type Record = {
   type: number
@@ -9,7 +42,7 @@ type Record = {
   end: number
 }
 function invalid(): never {
-  throw new ConversionError("invalid")
+  throw new Error("invalid")
 }
 function uint(bytes: Uint8Array, offset: number) {
   if (offset + 4 > bytes.length) invalid()
@@ -52,14 +85,15 @@ function descend(records: Record[]) {
 
 // Follow the current persist directory, not deleted slides from earlier saves.
 // MS-PPT 2.3.3–2.3.5, 2.4.14; MS-ODRAW 2.2.32 and 2.3.23.5.
-export function inspect(
-  document: Uint8Array,
-  current: Uint8Array,
-  pictures: Uint8Array
+export function inspectLegacyPresentation(
+  input: ArrayBuffer,
+  { includeNotes = false }: { includeNotes?: boolean } = {}
 ) {
+  const { document, user, pictures } = readLegacyPresentation(input)
+  const lastList = includeNotes ? 2 : 1
   const offsets = new Map<number, number>()
   const seen = new Set<number>()
-  let editOffset = uint(current, 16)
+  let editOffset = uint(user, 16)
   let documentId: number | undefined
   while (true) {
     if (seen.has(editOffset)) invalid()
@@ -68,7 +102,7 @@ export function inspect(
     if (edit.type !== 4085) invalid()
     documentId ??= uint(edit.bytes, 16)
     const directory = record(document, uint(edit.bytes, 12))
-    if (directory.type !== 6002) throw new ConversionError("unsupported")
+    if (directory.type !== 6002) throw new Error("unsupported")
     for (let offset = 0; offset < directory.bytes.length;) {
       const header = uint(directory.bytes, offset)
       const start = header & 0xfffff
@@ -92,7 +126,7 @@ export function inspect(
   const live = [root]
   let pages = 0
   for (const list of children(root.bytes)) {
-    if (list.type !== 4080 || list.instance > 1) continue
+    if (list.type !== 4080 || list.instance > lastList) continue
     for (const entry of children(list.bytes)) {
       if (entry.type !== 1011) continue
       live.push(persisted(uint(entry.bytes, 0)))
@@ -113,11 +147,11 @@ export function inspect(
       if ((property & 0xc000) === 0x4000 && value) required.add(value)
     }
   }
-  const images: Blob[] = []
+  const images: Array<{ type: number; bytes: Uint8Array }> = []
   for (const index of required) {
     const entry = blips[index - 1]
     if (!entry || entry.type !== 0xf007 || entry.bytes.length < 36)
-      throw new ConversionError("unsupported")
+      throw new Error("unsupported")
     const embedded = 36 + entry.bytes[33]!
     const size = uint(entry.bytes, 20)
     const image =
@@ -131,9 +165,8 @@ export function inspect(
       image.bytes.length < 17 ||
       size !== image.bytes.length + 8
     )
-      throw new ConversionError("unsupported")
-    const raster = rasterImage(image.type, image.bytes)
-    if (raster) images.push(raster)
+      throw new Error("unsupported")
+    images.push({ type: image.type, bytes: image.bytes })
   }
   return { pages, images }
 }

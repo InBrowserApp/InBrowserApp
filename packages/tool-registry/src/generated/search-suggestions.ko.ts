@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "병음 표기 한자 쓰기 연습지 만들기",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "중국 음력·양력 변환기",
     slug: "chinese-lunar-calendar-converter",
@@ -691,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "십자수 도안 만들기",
     slug: "cross-stitch-pattern-maker",
+  },
+  {
+    category: "misc",
+    name: "입방 결정 단위 격자 뷰어",
+    slug: "crystal-unit-cell-viewer",
   },
   {
     category: "network",
@@ -2569,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "PPT → PPTX 변환기",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "PPT 및 DPS 뷰어",
     slug: "ppt-viewer",
   },
@@ -2781,6 +2796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "아라비아 ↔ 로마 숫자 변환기",
     slug: "roman-numeral-converter",
+  },
+  {
+    category: "audio",
+    name: "룸 모드 계산기",
+    slug: "room-mode-calculator",
   },
   {
     category: "web",

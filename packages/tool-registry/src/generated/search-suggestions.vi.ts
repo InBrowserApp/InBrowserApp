@@ -533,6 +533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "text",
+    name: "Công cụ tạo phiếu luyện viết chữ Hán",
+    slug: "chinese-handwriting-worksheet-generator",
+  },
+  {
     category: "time",
     name: "Đổi ngày dương lịch và âm lịch Trung Quốc",
     slug: "chinese-lunar-calendar-converter",
@@ -691,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Công cụ tạo mẫu thêu chữ thập",
     slug: "cross-stitch-pattern-maker",
+  },
+  {
+    category: "misc",
+    name: "Trình xem ô mạng tinh thể lập phương",
+    slug: "crystal-unit-cell-viewer",
   },
   {
     category: "network",
@@ -2569,6 +2579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Trình chuyển đổi PPT sang PPTX",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "Trình xem PPT và DPS",
     slug: "ppt-viewer",
   },
@@ -2781,6 +2796,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Trình Chuyển Đổi Ả Rập ↔ La Mã",
     slug: "roman-numeral-converter",
+  },
+  {
+    category: "audio",
+    name: "Tính tần số cộng hưởng phòng",
+    slug: "room-mode-calculator",
   },
   {
     category: "web",

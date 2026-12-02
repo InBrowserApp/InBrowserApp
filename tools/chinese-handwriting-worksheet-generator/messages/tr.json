@@ -1,0 +1,18 @@
+{
+  "text": "Çince karakterler veya sözcükler",
+  "example": "Örneği kullan",
+  "showPinyin": "Hanyu Pinyin’i göster",
+  "tracing": "Satır başına silik örnek",
+  "paper": "Kâğıt boyutu",
+  "a4": "A4",
+  "letter": "US Letter",
+  "editPinyin": "Pinyin okunuşlarını düzenle",
+  "readingFor": "{row}. satırdaki {character} karakterinin pinyin okunuşu",
+  "empty": "Alıştırma kâğıdı oluşturmak için Çince karakterler girin.",
+  "preview": "Alıştırma kâğıdı önizlemesi",
+  "sheetPage": "Sayfa {page} / {total}",
+  "previous": "Önceki sayfa",
+  "next": "Sonraki sayfa",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "printTitle": "Çince yazı alıştırması"
+}
