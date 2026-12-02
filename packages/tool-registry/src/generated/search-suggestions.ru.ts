@@ -2349,6 +2349,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Извлечение данных счетов-фактур OFD",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "Конвертер OFD в PDF",
     slug: "ofd-to-pdf-converter",
   },

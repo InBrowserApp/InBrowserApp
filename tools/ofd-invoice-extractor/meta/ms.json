@@ -1,0 +1,4 @@
+{
+  "name": "Ekstrak Data Invois OFD",
+  "description": "Ekstrak nombor invois, tarikh, pembeli, penjual, cukai dan jumlah daripada invois cukai nilai tambah China dalam format OFD. Salin butiran atau muat turun JSON tanpa memuat naik fail."
+}

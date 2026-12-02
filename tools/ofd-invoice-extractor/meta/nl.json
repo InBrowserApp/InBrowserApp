@@ -1,0 +1,4 @@
+{
+  "name": "Factuurgegevens uit OFD halen",
+  "description": "Haal het factuurnummer, de datum, koper, verkoper, btw en het totaal uit Chinese btw-facturen in OFD-formaat. Kopieer de velden of download JSON zonder het bestand te uploaden."
+}

@@ -2349,6 +2349,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Hent fakturaopplysninger fra OFD",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "Konverterer fra OFD til PDF",
     slug: "ofd-to-pdf-converter",
   },

@@ -2349,6 +2349,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "OFD 發票資訊擷取",
+    slug: "ofd-invoice-extractor",
+  },
+  {
+    category: "document",
     name: "OFD 轉 PDF 轉換器",
     slug: "ofd-to-pdf-converter",
   },

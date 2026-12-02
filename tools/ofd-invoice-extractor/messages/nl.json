@@ -1,0 +1,23 @@
+{
+  "chooseFile": "OFD-factuur kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of sleep het bestand hierheen",
+  "reading": "Factuurgegevens lezen…",
+  "invalid": "Dit OFD-bestand kon niet worden geopend. Probeer het origineel opnieuw te downloaden.",
+  "unsupported": "Geen ondersteunde factuurgegevens gevonden. Kies een originele OFD-factuur met gestructureerde gegevens.",
+  "results": "Factuurgegevens",
+  "invoiceNumber": "Factuurnummer",
+  "invoiceCode": "Factuurcode",
+  "issueDate": "Factuurdatum",
+  "buyerName": "Naam van de koper",
+  "buyerTaxId": "Fiscaal nummer van de koper",
+  "sellerName": "Naam van de verkoper",
+  "sellerTaxId": "Fiscaal nummer van de verkoper",
+  "netAmount": "Bedrag excl. btw",
+  "taxAmount": "Btw-bedrag",
+  "totalAmount": "Totaal incl. btw",
+  "copyDetails": "Gegevens kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "De factuurgegevens konden niet worden gekopieerd.",
+  "downloadJson": "JSON downloaden"
+}

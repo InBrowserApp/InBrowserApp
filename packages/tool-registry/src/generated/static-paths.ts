@@ -43150,6 +43150,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ofd-invoice-extractor",
+    language: "ar",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "de",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "en",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "es",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "fr",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "he",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "hi",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "id",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "it",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "ja",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "ko",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "ms",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "nl",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "no",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "pl",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "pt",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "ru",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "sv",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "th",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "tr",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "vi",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "ofd-invoice-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "ofd-to-pdf-converter",
     language: "ar",
   },

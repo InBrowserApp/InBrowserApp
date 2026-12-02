@@ -1,0 +1,4 @@
+{
+  "name": "Extraire les données des factures OFD",
+  "description": "Extrayez le numéro, la date, l’acheteur, le vendeur, la taxe et le total des factures de TVA chinoises au format OFD. Copiez les données ou téléchargez un fichier JSON sans envoyer l’original."
+}

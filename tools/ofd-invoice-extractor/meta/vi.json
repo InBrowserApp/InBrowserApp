@@ -1,0 +1,4 @@
+{
+  "name": "Trích xuất dữ liệu hóa đơn OFD",
+  "description": "Trích xuất số hóa đơn, ngày lập, bên mua, bên bán, tiền thuế và tổng tiền từ hóa đơn thuế GTGT của Trung Quốc ở định dạng OFD. Sao chép dữ liệu hoặc tải JSON mà không cần tải tệp lên."
+}

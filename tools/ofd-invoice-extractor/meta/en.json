@@ -1,0 +1,4 @@
+{
+  "name": "OFD Invoice Data Extractor",
+  "description": "Extract the invoice number, date, buyer, seller, tax and total from Chinese VAT invoices in OFD format. Copy fields or download JSON without uploading the file."
+}

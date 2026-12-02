@@ -1,0 +1,4 @@
+{
+  "name": "Estrai dati dalle fatture OFD",
+  "description": "Estrai numero, data, acquirente, venditore, imposta e totale dalle fatture IVA cinesi in formato OFD. Copia i dati o scarica un file JSON senza caricare l’originale."
+}
