@@ -499,6 +499,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Kimyasal Yapı Editörü",
+    slug: "chemical-structure-editor",
+  },
+  {
+    category: "misc",
     name: "Satranç Tahtası Düzenleyicisi (FEN ve PGN)",
     slug: "chess-board-editor",
   },

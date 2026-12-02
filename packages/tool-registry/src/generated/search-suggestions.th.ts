@@ -499,6 +499,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "เครื่องมือวาดและแก้ไขโครงสร้างเคมี",
+    slug: "chemical-structure-editor",
+  },
+  {
+    category: "misc",
     name: "เครื่องมือแก้ไขกระดานหมากรุกสากล (FEN และ PGN)",
     slug: "chess-board-editor",
   },

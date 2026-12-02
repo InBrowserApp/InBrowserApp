@@ -499,6 +499,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Editor Struktur Kimia",
+    slug: "chemical-structure-editor",
+  },
+  {
+    category: "misc",
     name: "Editor Papan Catur (FEN & PGN)",
     slug: "chess-board-editor",
   },

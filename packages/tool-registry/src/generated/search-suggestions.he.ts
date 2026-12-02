@@ -499,6 +499,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "עורך מבנים כימיים",
+    slug: "chemical-structure-editor",
+  },
+  {
+    category: "misc",
     name: "עורך לוח שחמט (FEN ו־PGN)",
     slug: "chess-board-editor",
   },

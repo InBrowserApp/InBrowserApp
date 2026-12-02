@@ -499,6 +499,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Trình chỉnh sửa cấu trúc hóa học",
+    slug: "chemical-structure-editor",
+  },
+  {
+    category: "misc",
     name: "Trình chỉnh sửa bàn cờ vua (FEN / PGN)",
     slug: "chess-board-editor",
   },

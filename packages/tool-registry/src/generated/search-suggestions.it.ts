@@ -499,6 +499,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Editor di strutture chimiche",
+    slug: "chemical-structure-editor",
+  },
+  {
+    category: "misc",
     name: "Editor della scacchiera (FEN e PGN)",
     slug: "chess-board-editor",
   },

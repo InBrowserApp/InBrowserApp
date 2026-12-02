@@ -499,6 +499,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "محرّر البنى الكيميائية",
+    slug: "chemical-structure-editor",
+  },
+  {
+    category: "misc",
     name: "محرّر رقعة الشطرنج (FEN وPGN)",
     slug: "chess-board-editor",
   },

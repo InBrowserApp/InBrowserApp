@@ -499,6 +499,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "化學結構式編輯器",
+    slug: "chemical-structure-editor",
+  },
+  {
+    category: "misc",
     name: "西洋棋棋盤編輯器（FEN / PGN）",
     slug: "chess-board-editor",
   },

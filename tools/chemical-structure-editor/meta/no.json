@@ -1,0 +1,4 @@
+{
+  "name": "Redigering av kjemiske strukturer",
+  "description": "Tegn kjemiske strukturer i 2D på nettet. Plasser atomer, koble dem sammen med enkelt-, dobbelt- og trippelbindinger, og last ned molekyltegningen som SVG eller i Molfile-format."
+}

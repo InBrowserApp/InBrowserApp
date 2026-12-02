@@ -499,6 +499,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
+    name: "Redigerare för kemiska strukturformler",
+    slug: "chemical-structure-editor",
+  },
+  {
+    category: "misc",
     name: "Schackbrädeditor (FEN och PGN)",
     slug: "chess-board-editor",
   },
