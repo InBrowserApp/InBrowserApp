@@ -88,7 +88,9 @@ export function parsePly(
 export function parsePly(
   buffer: ArrayBuffer,
   coordinates?: "source"
-): PlyData | PlySourceData {
+): PlyAttributes & {
+  positions: PlyData["positions"] | PlySourceData["positions"]
+} {
   const bytes = new Uint8Array(buffer)
   const { encoding, elements, start } = readPlyHeader(bytes)
   const body = bytes.subarray(start)
