@@ -1,4 +1,5 @@
 import {
+  act,
   cleanup,
   fireEvent,
   render,
@@ -11,6 +12,7 @@ import m from "./messages/en.json"
 
 const viewer = vi.hoisted(() => ({
   fail: false,
+  animateMove: vi.fn(),
   visualization: undefined as string | undefined,
   source: { alg: "", setup: "", speed: 1 },
 }))
@@ -46,6 +48,7 @@ vi.mock("cubing/twisty", () => {
     controller = {
       animationController: {
         play: ({ direction }: { direction: number }) => {
+          viewer.animateMove(direction)
           this.timestamp = (this.#position + direction) * 1000
         },
       },
@@ -96,6 +99,7 @@ vi.mock("cubing/twisty", () => {
 
 beforeEach(() => {
   viewer.fail = false
+  viewer.animateMove.mockClear()
   viewer.source = { alg: "", setup: "", speed: 1 }
   vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(null)
 })
@@ -155,11 +159,12 @@ test("seeks directly between moves when reduced motion is enabled", async () => 
     matches: true,
   } as MediaQueryList)
   const { progress } = await setup()
-  click(m.next)
-  await waitFor(() => expect(progress.value).toBe("1"))
+  await act(async () => click(m.next))
+  expect(progress.value).toBe("1")
   expect(button(m.play)).toBeTruthy()
   click(m.previous)
   expect(progress.value).toBe("0")
+  expect(viewer.animateMove).not.toHaveBeenCalled()
 })
 
 test("applies a separate setup, preserves invalid text, and restores the example", async () => {

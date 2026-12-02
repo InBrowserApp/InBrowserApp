@@ -1,0 +1,16 @@
+{
+  "chooseFile": "RTF-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder ziehe die Datei hierher",
+  "convert": "In DOCX umwandeln",
+  "download": "DOCX herunterladen",
+  "cancel": "Abbrechen",
+  "opening": "Dokument wird geöffnet …",
+  "engineLoading": "Konverter wird geladen …",
+  "converting": "Datei wird in DOCX umgewandelt …",
+  "invalid": "Das Dokument konnte nicht umgewandelt werden. Wähle eine gültige .rtf-Datei.",
+  "protected": "Wähle eine lesbare Kopie des Dokuments im .rtf-Format.",
+  "unsupported": "Das Dokument enthält nicht unterstützte Inhalte. Speichere eine RTF-Kopie mit allen benötigten Inhalten und Bildern im PNG- oder JPEG-Format. Versuche es dann erneut.",
+  "resource": "Für die Umwandlung reicht der Arbeitsspeicher des Browsers nicht aus. Versuche es mit einem kleineren Dokument.",
+  "engineUnavailable": "Der Konverter konnte nicht geladen werden. Lade diese Seite in einem aktuellen Browser neu."
+}

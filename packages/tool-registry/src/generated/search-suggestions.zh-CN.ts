@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "RTF 转 DOCX 转换器",
+    slug: "rtf-to-docx-converter",
+  },
+  {
+    category: "document",
     name: "RTF 转 PDF 转换器",
     slug: "rtf-to-pdf-converter",
   },
@@ -3531,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "IPv4 VLSM 子网计算器",
     slug: "vlsm-calculator",
+  },
+  {
+    category: "misc",
+    name: "排球轮转站位图",
+    slug: "volleyball-rotation-diagram",
   },
   {
     category: "document",

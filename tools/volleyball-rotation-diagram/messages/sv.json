@@ -1,0 +1,16 @@
+{
+  "lineup": "Startuppställning",
+  "lineupHint": "Ange namn eller tröjnummer i startpositionernas ordning.",
+  "position": "Position {position}",
+  "rotation": "Rotation {rotation}",
+  "rotations": "Välj en rotation",
+  "next": "Nästa rotation",
+  "net": "Nät",
+  "front": "Främre raden",
+  "back": "Bakre raden",
+  "server": "Servare",
+  "clear": "Rensa namn",
+  "currentPng": "Aktuellt diagram som PNG",
+  "allPng": "Alla sex som PNG",
+  "exportError": "Det gick inte att skapa bilden. Försök att ladda ned den igen."
+}

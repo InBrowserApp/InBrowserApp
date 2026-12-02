@@ -1,0 +1,16 @@
+{
+  "lineup": "Formação inicial",
+  "lineupHint": "Digite os nomes ou os números das camisas na ordem das posições iniciais.",
+  "position": "Posição {position}",
+  "rotation": "Rotação {rotation}",
+  "rotations": "Escolher rotação",
+  "next": "Próxima rotação",
+  "net": "Rede",
+  "front": "Linha de frente",
+  "back": "Linha de trás",
+  "server": "Sacador",
+  "clear": "Limpar nomes",
+  "currentPng": "Baixar PNG atual",
+  "allPng": "Baixar as seis em PNG",
+  "exportError": "Não foi possível criar a imagem. Tente baixá-la novamente."
+}

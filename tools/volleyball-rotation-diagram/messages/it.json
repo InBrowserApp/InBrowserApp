@@ -1,0 +1,16 @@
+{
+  "lineup": "Formazione iniziale",
+  "lineupHint": "Inserisci nomi o numeri di maglia nell’ordine delle posizioni iniziali.",
+  "position": "Posizione {position}",
+  "rotation": "Rotazione {rotation}",
+  "rotations": "Scegli una rotazione",
+  "next": "Rotazione successiva",
+  "net": "Rete",
+  "front": "Prima linea",
+  "back": "Seconda linea",
+  "server": "Al servizio",
+  "clear": "Cancella nomi",
+  "currentPng": "Scarica questo PNG",
+  "allPng": "Scarica tutte e sei in PNG",
+  "exportError": "Impossibile creare l’immagine. Prova a scaricarla di nuovo."
+}

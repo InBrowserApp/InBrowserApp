@@ -1,0 +1,16 @@
+{
+  "lineup": "Susunan pemain awal",
+  "lineupHint": "Masukkan nama atau nomor punggung sesuai urutan posisi awal.",
+  "position": "Posisi {position}",
+  "rotation": "Rotasi {rotation}",
+  "rotations": "Pilih rotasi",
+  "next": "Rotasi berikutnya",
+  "net": "Net",
+  "front": "Baris depan",
+  "back": "Baris belakang",
+  "server": "Pelaku servis",
+  "clear": "Hapus nama",
+  "currentPng": "Unduh PNG rotasi ini",
+  "allPng": "Unduh PNG keenam rotasi",
+  "exportError": "Gambar tidak dapat dibuat. Coba unduh kembali."
+}

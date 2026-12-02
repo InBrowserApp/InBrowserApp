@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Velg en RTF-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp filen her",
+  "convert": "Konverter til DOCX",
+  "download": "Last ned DOCX",
+  "cancel": "Avbryt",
+  "opening": "Åpner dokumentet …",
+  "engineLoading": "Laster konvertereren …",
+  "converting": "Konverterer til DOCX …",
+  "invalid": "Kunne ikke konvertere dokumentet. Velg en gyldig .rtf-fil.",
+  "protected": "Velg en lesbar kopi av dokumentet i .rtf-format.",
+  "unsupported": "Dokumentet har innhold som ikke støttes. Lagre en RTF-kopi med alt innholdet i filen og bilder i PNG- eller JPEG-format. Prøv så på nytt.",
+  "resource": "Nettleseren gikk tom for minne under konverteringen. Prøv et mindre dokument.",
+  "engineUnavailable": "Kunne ikke laste konvertereren. Prøv å laste siden på nytt i en oppdatert nettleser."
+}

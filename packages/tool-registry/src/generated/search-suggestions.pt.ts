@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Conversor de RTF para DOCX",
+    slug: "rtf-to-docx-converter",
+  },
+  {
+    category: "document",
     name: "Conversor de RTF para PDF",
     slug: "rtf-to-pdf-converter",
   },
@@ -3531,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Calculadora VLSM para IPv4",
     slug: "vlsm-calculator",
+  },
+  {
+    category: "misc",
+    name: "Diagrama de rodízio de vôlei",
+    slug: "volleyball-rotation-diagram",
   },
   {
     category: "document",

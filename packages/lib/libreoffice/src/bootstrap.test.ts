@@ -177,6 +177,7 @@ test.each([
   ["ppt", "pptx"],
   ["odt", "docx"],
   ["docx", "odt"],
+  ["rtf", "docx"],
 ])(
   "exports a legacy %s file as editable %s without PDF page handling",
   async (format, output) => {

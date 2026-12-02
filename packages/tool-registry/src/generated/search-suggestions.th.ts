@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "โปรแกรมแปลง RTF เป็น DOCX",
+    slug: "rtf-to-docx-converter",
+  },
+  {
+    category: "document",
     name: "ตัวแปลง RTF เป็น PDF",
     slug: "rtf-to-pdf-converter",
   },
@@ -3531,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "เครื่องคำนวณ IPv4 VLSM",
     slug: "vlsm-calculator",
+  },
+  {
+    category: "misc",
+    name: "แผนผังการหมุนตำแหน่งวอลเลย์บอล",
+    slug: "volleyball-rotation-diagram",
   },
   {
     category: "document",

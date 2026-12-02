@@ -52258,6 +52258,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rtf-to-docx-converter",
+    language: "ar",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "de",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "en",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "es",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "fr",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "he",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "hi",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "id",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "it",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "ja",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "ko",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "ms",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "nl",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "no",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "pl",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "pt",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "ru",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "sv",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "th",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "tr",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "vi",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "rtf-to-docx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "rtf-to-pdf-converter",
     language: "ar",
   },
@@ -64951,6 +65043,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "vlsm-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "ar",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "de",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "en",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "es",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "fr",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "he",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "hi",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "id",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "it",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "ja",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "ko",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "ms",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "nl",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "no",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "pl",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "pt",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "ru",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "sv",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "th",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "tr",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "vi",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    language: "zh-CN",
+  },
+  {
+    slug: "volleyball-rotation-diagram",
     language: "zh-TW",
   },
   {

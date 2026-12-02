@@ -714,6 +714,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "rot-cipher": () => import("@tool/rot-cipher/page"),
   "rotating-shift-schedule-generator": () =>
     import("@tool/rotating-shift-schedule-generator/page"),
+  "rtf-to-docx-converter": () => import("@tool/rtf-to-docx-converter/page"),
   "rtf-to-pdf-converter": () => import("@tool/rtf-to-pdf-converter/page"),
   "rtf-viewer": () => import("@tool/rtf-viewer/page"),
   "rubiks-cube-algorithm-animator": () =>
@@ -886,6 +887,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/video-waveform-vectorscope/page"),
   "vin-validator": () => import("@tool/vin-validator/page"),
   "vlsm-calculator": () => import("@tool/vlsm-calculator/page"),
+  "volleyball-rotation-diagram": () =>
+    import("@tool/volleyball-rotation-diagram/page"),
   "warc-viewer": () => import("@tool/warc-viewer/page"),
   "webarchive-to-html-converter": () =>
     import("@tool/webarchive-to-html-converter/page"),

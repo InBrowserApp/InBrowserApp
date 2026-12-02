@@ -5,6 +5,7 @@ import { inspectLegacyPresentation } from "./inspect-ppt"
 import { inspectWriterPackage } from "./inspect-writer-package"
 import { createOdtEngineUrl } from "./odt-engine"
 import { loadAssets } from "./load-assets"
+import { checkImages, preflight as preflightRtf } from "./rtf/preflight"
 import { bootstrap, guard } from "./scripts"
 
 type EngineReply = Reply | { documentResourceBlocked: true }
@@ -19,6 +20,10 @@ self.onmessage = async ({ data }: MessageEvent<Request>) => {
       inspectLegacyPresentation(data.input, { includeNotes: true })
     else if (data.format === "doc")
       inspectDocument(data.input, "document.doc", "binary")
+    else if (data.format === "rtf")
+      await checkImages(
+        preflightRtf(data.input, { allowWmfFallback: true }).images
+      )
     else inspectWriterPackage(data.input, data.format)
     self.postMessage({
       type: "progress",

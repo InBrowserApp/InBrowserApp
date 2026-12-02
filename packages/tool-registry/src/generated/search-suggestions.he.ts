@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ממיר RTF ל־DOCX",
+    slug: "rtf-to-docx-converter",
+  },
+  {
+    category: "document",
     name: "ממיר RTF ל־PDF",
     slug: "rtf-to-pdf-converter",
   },
@@ -3531,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "מחשבון VLSM לתת־רשתות IPv4",
     slug: "vlsm-calculator",
+  },
+  {
+    category: "misc",
+    name: "תרשים רוטציה בכדורעף",
+    slug: "volleyball-rotation-diagram",
   },
   {
     category: "document",

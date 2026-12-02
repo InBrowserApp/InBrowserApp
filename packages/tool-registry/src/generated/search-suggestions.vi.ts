@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Trình chuyển đổi RTF sang DOCX",
+    slug: "rtf-to-docx-converter",
+  },
+  {
+    category: "document",
     name: "Trình chuyển đổi RTF sang PDF",
     slug: "rtf-to-pdf-converter",
   },
@@ -3531,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Công cụ tính mạng con IPv4 theo VLSM",
     slug: "vlsm-calculator",
+  },
+  {
+    category: "misc",
+    name: "Sơ đồ xoay vòng bóng chuyền",
+    slug: "volleyball-rotation-diagram",
   },
   {
     category: "document",

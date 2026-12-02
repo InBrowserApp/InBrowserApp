@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "RTF → DOCX 변환기",
+    slug: "rtf-to-docx-converter",
+  },
+  {
+    category: "document",
     name: "RTF → PDF 변환기",
     slug: "rtf-to-pdf-converter",
   },
@@ -3531,6 +3536,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "IPv4 VLSM 서브넷 계산기",
     slug: "vlsm-calculator",
+  },
+  {
+    category: "misc",
+    name: "배구 로테이션 표",
+    slug: "volleyball-rotation-diagram",
   },
   {
     category: "document",

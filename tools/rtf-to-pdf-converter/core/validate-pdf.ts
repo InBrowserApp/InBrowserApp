@@ -1,5 +1,5 @@
 import { PDFDocument } from "pdf-lib"
-import { ConversionError } from "./errors"
+import { ConversionError } from "@workspace/libreoffice/rtf"
 
 export async function validatePdf(
   bytes: ArrayBuffer,

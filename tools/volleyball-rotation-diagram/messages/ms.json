@@ -1,0 +1,16 @@
+{
+  "lineup": "Susunan pemain awal",
+  "lineupHint": "Masukkan nama atau nombor jersi mengikut turutan kedudukan awal.",
+  "position": "Kedudukan {position}",
+  "rotation": "Putaran {rotation}",
+  "rotations": "Pilih putaran",
+  "next": "Putaran seterusnya",
+  "net": "Jaring",
+  "front": "Barisan hadapan",
+  "back": "Barisan belakang",
+  "server": "Pemain servis",
+  "clear": "Kosongkan nama",
+  "currentPng": "Muat turun PNG putaran ini",
+  "allPng": "Muat turun PNG keenam-enam putaran",
+  "exportError": "Imej tidak dapat dihasilkan. Cuba muat turun sekali lagi."
+}

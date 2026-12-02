@@ -72859,6 +72859,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "rtf-to-docx-converter",
+    category: "document",
+    icon: "file-pen-line",
+    tags: ["rtf", "rich-text", "docx", "word", "document", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل RTF إلى DOCX",
+        description:
+          "حوّل ملفات تنسيق النص الغني (RTF) إلى مستندات Word قابلة للتحرير بصيغة DOCX. نزّل نسخة تحتفظ بتنسيق النص والجداول والصور المدعومة دون رفع الأصل.",
+      },
+      de: {
+        name: "RTF-zu-DOCX-Konverter",
+        description:
+          "Wandle Rich-Text-Dateien (RTF) in bearbeitbare Word-Dokumente (DOCX) um. Lade eine Kopie mit unterstützten Formatierungen, Tabellen und Bildern herunter, ohne das Original hochzuladen.",
+      },
+      en: {
+        name: "RTF to DOCX Converter",
+        description:
+          "Convert Rich Text Format files to editable Word DOCX. Download a copy with supported text formatting, tables and pictures without uploading the original.",
+      },
+      es: {
+        name: "Conversor de RTF a DOCX",
+        description:
+          "Convierte archivos de texto con formato RTF a DOCX editable de Word. Descarga una copia que conserva el formato de texto, las tablas y las imágenes compatibles sin subir el original.",
+      },
+      fr: {
+        name: "Convertisseur RTF en DOCX",
+        description:
+          "Convertissez vos fichiers RTF en documents Word DOCX modifiables. Téléchargez une copie qui conserve la mise en forme, les tableaux et les images pris en charge sans envoyer l’original à un serveur.",
+      },
+      he: {
+        name: "ממיר RTF ל־DOCX",
+        description:
+          "המירו קובצי טקסט עשיר (RTF) למסמכי Word מסוג DOCX שאפשר לערוך. הורידו עותק עם עיצוב הטקסט, הטבלאות והתמונות הנתמכים, בלי להעלות את המקור.",
+      },
+      hi: {
+        name: "RTF से DOCX कन्वर्टर",
+        description:
+          "रिच टेक्स्ट फ़ॉर्मैट की फ़ाइलों को संपादन योग्य Word DOCX में बदलें। मूल फ़ाइल अपलोड किए बिना, समर्थित टेक्स्ट फ़ॉर्मैटिंग, टेबल और इमेज वाली कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter RTF ke DOCX",
+        description:
+          "Konversi berkas Rich Text Format menjadi DOCX yang dapat diedit di Word. Unduh salinan dengan format teks, tabel, dan gambar yang didukung tanpa mengunggah berkas asli.",
+      },
+      it: {
+        name: "Convertitore da RTF a DOCX",
+        description:
+          "Converti i file RTF in documenti Word DOCX modificabili. Scarica una copia con la formattazione del testo, le tabelle e le immagini supportate senza caricare l’originale.",
+      },
+      ja: {
+        name: "RTFからDOCXへの変換ツール",
+        description:
+          "リッチテキスト形式のファイルを編集可能なWord DOCXに変換します。元のファイルをアップロードせずに、対応するテキストの書式、表、画像を含むコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "RTF → DOCX 변환기",
+        description:
+          "서식 있는 텍스트 형식 파일을 편집 가능한 Word DOCX로 변환하세요. 원본을 업로드하지 않고 지원되는 텍스트 서식, 표와 그림이 담긴 사본을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar RTF kepada DOCX",
+        description:
+          "Tukar fail Rich Text Format kepada DOCX yang boleh disunting dalam Word. Muat turun salinan yang mengandungi pemformatan teks, jadual dan imej yang disokong tanpa memuat naik fail asal.",
+      },
+      nl: {
+        name: "RTF-naar-DOCX-converter",
+        description:
+          "Zet RTF-bestanden om naar bewerkbare Word-documenten in DOCX-formaat. Download een kopie met ondersteunde tekstopmaak, tabellen en afbeeldingen zonder het origineel te uploaden.",
+      },
+      no: {
+        name: "Konverter RTF til DOCX",
+        description:
+          "Konverter Rich Text Format-filer til redigerbare Word-dokumenter i DOCX-format. Last ned en kopi med støttet tekstformatering, tabeller og bilder uten å laste opp originalen.",
+      },
+      pl: {
+        name: "Konwerter RTF na DOCX",
+        description:
+          "Konwertuj pliki Rich Text Format na edytowalne pliki Word DOCX. Pobierz kopię z obsługiwanym formatowaniem tekstu, tabelami i obrazami, bez wysyłania oryginału.",
+      },
+      pt: {
+        name: "Conversor de RTF para DOCX",
+        description:
+          "Converta arquivos de texto formatado RTF em documentos DOCX editáveis do Word. Baixe uma cópia com a formatação de texto, as tabelas e as imagens compatíveis sem enviar o original.",
+      },
+      ru: {
+        name: "Конвертер RTF в DOCX",
+        description:
+          "Преобразуйте файлы Rich Text Format в редактируемый DOCX. Скачайте копию с поддерживаемым форматированием текста, таблицами и изображениями без отправки исходного файла на сервер.",
+      },
+      sv: {
+        name: "Konvertera RTF till DOCX",
+        description:
+          "Konvertera filer i Rich Text Format till redigerbara Word-dokument i DOCX-format. Ladda ner en kopia med textformatering, tabeller och bilder som stöds, utan att ladda upp originalet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง RTF เป็น DOCX",
+        description:
+          "แปลงไฟล์ Rich Text Format เป็น DOCX สำหรับแก้ไขใน Word ดาวน์โหลดสำเนาที่คงรูปแบบข้อความ ตาราง และรูปภาพที่รองรับ โดยไม่ต้องอัปโหลดไฟล์ต้นฉบับ",
+      },
+      tr: {
+        name: "RTF’den DOCX’e Dönüştürücü",
+        description:
+          "Zengin metin biçimindeki dosyaları düzenlenebilir Word DOCX belgelerine dönüştürün. Orijinali yüklemeden desteklenen metin biçimlendirmesini, tabloları ve görselleri içeren bir kopya indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi RTF sang DOCX",
+        description:
+          "Chuyển tệp Rich Text Format sang DOCX có thể chỉnh sửa trong Word. Tải bản sao giữ lại định dạng văn bản, bảng và ảnh được hỗ trợ mà không cần tải tệp gốc lên.",
+      },
+      "zh-CN": {
+        name: "RTF 转 DOCX 转换器",
+        description:
+          "将富文本格式文件转换为可编辑的 Word DOCX。无需上传原文件，即可下载保留受支持文本格式、表格和图片的副本。",
+      },
+      "zh-TW": {
+        name: "RTF 轉 DOCX 轉換器",
+        description:
+          "將 RTF 格式檔案轉換為可編輯的 Word DOCX。無須上傳原始檔案，即可下載保留支援的文字格式、表格和圖片的副本。",
+      },
+    },
+  },
+  {
     slug: "rtf-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -90598,6 +90721,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "IPv4 VLSM 子網路計算機",
         description:
           "依主機數規劃 IPv4 子網路。輸入基礎網路的 CIDR 區塊，即可算出子網路遮罩、可用 IP 位址範圍、廣播位址及剩餘位址空間。",
+      },
+    },
+  },
+  {
+    slug: "volleyball-rotation-diagram",
+    category: "misc",
+    icon: "volleyball",
+    tags: [
+      "volleyball rotation diagram",
+      "volleyball rotation chart",
+      "volleyball positions",
+      "starting lineup",
+      "serve order",
+      "six player indoor volleyball",
+      "rotation sheet",
+    ],
+    locales: {
+      ar: {
+        name: "مخطّط الدوران في الكرة الطائرة",
+        description:
+          "أدخل تشكيلة من ستة لاعبين للكرة الطائرة داخل الصالات، وتتبّع حالات الدوران الست مع عقارب الساعة. تعرّف على المُرسِل والصفّين الأمامي والخلفي في كل خطوة، ونزّل مخطّطًا واحدًا أو ورقة تضمّ المخطّطات الستة بصيغة PNG.",
+      },
+      de: {
+        name: "Volleyball-Rotationsplan",
+        description:
+          "Gib eine Hallenvolleyball-Aufstellung mit sechs Spielern ein und verfolge alle sechs Rotationen im Uhrzeigersinn. Sieh, wer aufschlägt und wer vorne oder hinten steht. Lade ein einzelnes Diagramm oder alle sechs als PNG herunter.",
+      },
+      en: {
+        name: "Volleyball Rotation Diagram",
+        description:
+          "Enter a six-player indoor volleyball lineup and see all six clockwise rotations. Find the server and front or back row at each step, then download a diagram or a PNG sheet.",
+      },
+      es: {
+        name: "Diagrama de rotación de voleibol",
+        description:
+          "Introduce una alineación de seis jugadores de voleibol de pista y consulta las seis rotaciones en sentido horario. Identifica al sacador, los delanteros y los zagueros en cada paso y descarga un diagrama o una lámina en PNG.",
+      },
+      fr: {
+        name: "Schéma des rotations au volley-ball",
+        description:
+          "Saisissez la composition de votre équipe de volley-ball en salle et suivez les six rotations dans le sens des aiguilles d’une montre. Repérez qui sert et qui joue à l’avant ou à l’arrière, puis téléchargez un schéma ou une planche PNG.",
+      },
+      he: {
+        name: "תרשים רוטציה בכדורעף",
+        description:
+          "הזינו מערך של שישה שחקנים לכדורעף באולמות ועברו על כל שש הרוטציות בכיוון השעון. ראו מי מבצע את מכת הפתיחה ומי בקו הקדמי או האחורי בכל שלב, והורידו תרשים או דף PNG.",
+      },
+      hi: {
+        name: "वॉलीबॉल रोटेशन चार्ट",
+        description:
+          "इनडोर वॉलीबॉल की छह खिलाड़ियों वाली लाइनअप डालें और घड़ी की दिशा में सभी छह रोटेशन देखें। हर रोटेशन में सर्व करने वाले खिलाड़ी और आगे-पीछे की पंक्तियाँ पहचानें। एक चार्ट या सभी छह का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Diagram Rotasi Bola Voli",
+        description:
+          "Masukkan susunan enam pemain voli indoor dan lihat keenam rotasi searah jarum jam. Temukan pelaku servis serta baris depan dan belakang di setiap rotasi, lalu unduh satu diagram atau satu lembar PNG.",
+      },
+      it: {
+        name: "Schema delle rotazioni di pallavolo",
+        description:
+          "Inserisci una formazione di sei giocatori di pallavolo indoor e segui tutte le rotazioni in senso orario. Individua chi serve e chi è in prima o seconda linea, poi scarica uno schema o la scheda completa in PNG.",
+      },
+      ja: {
+        name: "バレーボールローテーション表",
+        description:
+          "6 人制バレーボールの先発ラインアップを入力し、時計回りの全 6 ローテーションを確認できます。各ローテーションのサーバー、前衛、後衛を確認し、配置図を 1 枚または一覧表の PNG として保存できます。",
+      },
+      ko: {
+        name: "배구 로테이션 표",
+        description:
+          "6인제 실내 배구의 선발 라인업을 입력하고 시계 방향 로테이션 여섯 단계를 확인하세요. 각 단계의 서브 선수와 전위·후위 선수를 보고 한 장 또는 전체 표를 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Rajah Putaran Bola Tampar",
+        description:
+          "Masukkan susunan enam pemain bola tampar dalam dewan dan lihat keenam-enam putaran mengikut arah jam. Kenal pasti pemain servis serta barisan hadapan dan belakang, kemudian muat turun rajah atau helaian PNG.",
+      },
+      nl: {
+        name: "Rotatieschema voor volleybal",
+        description:
+          "Voer een zaalvolleybalopstelling met zes spelers in en bekijk alle zes rotaties met de klok mee. Zie wie serveert en wie voor- of achterspeler is. Download één diagram of een PNG met alle zes.",
+      },
+      no: {
+        name: "Rotasjonsskjema for volleyball",
+        description:
+          "Skriv inn en oppstilling med seks spillere for innendørs volleyball og se alle seks rotasjoner med klokka. Finn serveren og spillerne foran og bak i hver rotasjon. Last ned ett diagram eller et ark som PNG.",
+      },
+      pl: {
+        name: "Schemat rotacji w siatkówce",
+        description:
+          "Wprowadź sześcioosobowe ustawienie do siatkówki halowej i prześledź wszystkie sześć ustawień zgodnie z ruchem wskazówek zegara. Sprawdź, kto zagrywa i kto jest w linii ataku lub obrony. Pobierz schemat albo arkusz PNG.",
+      },
+      pt: {
+        name: "Diagrama de rodízio de vôlei",
+        description:
+          "Monte uma formação de seis jogadores de vôlei de quadra e acompanhe as seis rotações no sentido horário. Veja quem saca e quem fica na linha de frente ou de trás e baixe um diagrama ou uma folha em PNG.",
+      },
+      ru: {
+        name: "Схема переходов в волейболе",
+        description:
+          "Введите состав из шести игроков для классического волейбола и просмотрите все шесть расстановок при переходах по часовой стрелке. Проверьте, кто подаёт и кто стоит на передней и задней линии. Скачайте одну схему или лист со всеми шестью в формате PNG.",
+      },
+      sv: {
+        name: "Rotationsdiagram för volleyboll",
+        description:
+          "Ange en laguppställning med sex spelare för inomhusvolleyboll. Följ alla sex rotationer medsols och se vem som servar och vilka som står fram eller bak. Ladda ned ett diagram eller ett blad i PNG-format.",
+      },
+      th: {
+        name: "แผนผังการหมุนตำแหน่งวอลเลย์บอล",
+        description:
+          "ใส่รายชื่อผู้เล่นวอลเลย์บอลในร่ม 6 คนเพื่อดูการหมุนตามเข็มนาฬิกาครบทั้ง 6 รอบ ดูว่าใครเสิร์ฟ ใครอยู่แถวหน้าหรือแถวหลัง แล้วดาวน์โหลดภาพ PNG แผนผังรอบเดียวหรือรวมทั้ง 6 รอบ",
+      },
+      tr: {
+        name: "Voleybol Rotasyon Şeması",
+        description:
+          "Salon voleybolu için altı kişilik bir diziliş girin ve saat yönündeki altı rotasyonu görün. Her adımda servis atanı, ön ve arka hattı bulun. Tek bir şemayı veya tüm dizilişleri bir PNG sayfası olarak indirin.",
+      },
+      vi: {
+        name: "Sơ đồ xoay vòng bóng chuyền",
+        description:
+          "Nhập đội hình xuất phát bóng chuyền trong nhà 6 người và xem sáu lượt xoay theo chiều kim đồng hồ. Xem người phát bóng và các vị trí hàng trước, hàng sau rồi tải một sơ đồ hoặc cả bảng PNG.",
+      },
+      "zh-CN": {
+        name: "排球轮转站位图",
+        description:
+          "输入室内六人制排球的首发阵容，查看顺时针轮转的六轮站位，找出每轮的发球队员和前后排球员，并下载单轮或六轮 PNG 站位图。",
+      },
+      "zh-TW": {
+        name: "排球輪轉站位圖",
+        description:
+          "輸入室內六人制排球的先發陣容，查看順時針輪轉的六輪站位，找出每輪的發球員和前後排球員，並下載單輪或六輪 PNG 站位圖。",
       },
     },
   },

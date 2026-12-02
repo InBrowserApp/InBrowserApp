@@ -3,6 +3,7 @@ export type EditableFormat =
   | { format: "ppt"; output: "pptx" }
   | { format: "odt"; output: "docx" }
   | { format: "docx"; output: "odt" }
+  | { format: "rtf"; output: "docx" }
 export type Progress = "engineLoading" | "converting"
 export type Failure =
   | "invalid"
@@ -19,7 +20,12 @@ export type Reply =
 
 export function failureCode(error: unknown): Failure {
   const message = error instanceof Error ? error.message : String(error)
-  if (message === "protected" || message === "unsupported") return message
+  if (
+    message === "protected" ||
+    message === "unsupported" ||
+    message === "resource"
+  )
+    return message
   return /memory|allocat|array buffer|array length|out of bounds/i.test(message)
     ? "resource"
     : "invalid"

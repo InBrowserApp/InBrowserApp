@@ -1,0 +1,16 @@
+{
+  "lineup": "Starting lineup",
+  "lineupHint": "Enter names or jersey numbers in starting position order.",
+  "position": "Position {position}",
+  "rotation": "Rotation {rotation}",
+  "rotations": "Choose a rotation",
+  "next": "Next rotation",
+  "net": "Net",
+  "front": "Front row",
+  "back": "Back row",
+  "server": "Server",
+  "clear": "Clear names",
+  "currentPng": "Download current PNG",
+  "allPng": "Download all six as PNG",
+  "exportError": "The image could not be created. Try downloading it again."
+}
