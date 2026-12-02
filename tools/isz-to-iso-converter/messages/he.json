@@ -1,0 +1,15 @@
+{
+  "chooseFile": "בחירת קובץ",
+  "dropFiles": "גררו קבצים לכאן",
+  "replaceFiles": "פתיחת דימוי דיסק אחר",
+  "working": "הקובץ נקרא…",
+  "convert": "המרה ל־ISO",
+  "converting": "ההמרה מתבצעת…",
+  "saveIso": "הורדת ISO",
+  "unsupportedFile": "בחרו קובץ באחד הפורמטים המפורטים.",
+  "invalidImage": "לא ניתן לקרוא את תמונת ISZ הזו. נסו לפתוח קובץ ISZ אחר.",
+  "unsupportedIsz": "בחרו דימוי ISZ בקובץ יחיד וללא סיסמה.",
+  "operationFailed": "לא ניתן להשלים את הפעולה. נסו שוב.",
+  "cancel": "ביטול",
+  "written": "הקובץ נשמר."
+}

@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Wybierz plik",
+  "dropFiles": "Upuść pliki tutaj",
+  "replaceFiles": "Otwórz inny obraz",
+  "working": "Odczytywanie pliku…",
+  "convert": "Konwertuj na ISO",
+  "converting": "Konwertowanie…",
+  "saveIso": "Pobierz ISO",
+  "unsupportedFile": "Wybierz plik w jednym z podanych formatów.",
+  "invalidImage": "Nie udało się odczytać tego obrazu ISZ. Spróbuj otworzyć inny plik ISZ.",
+  "unsupportedIsz": "Wybierz obraz ISZ zapisany w jednym pliku i niezabezpieczony hasłem.",
+  "operationFailed": "Nie udało się zakończyć operacji. Spróbuj ponownie.",
+  "cancel": "Anuluj",
+  "written": "Plik zapisany."
+}

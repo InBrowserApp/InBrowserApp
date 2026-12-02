@@ -23,6 +23,7 @@ export {
   selectMdfFiles,
   resumeMdfSelection,
 } from "./mdf-selection"
+export { prepareIszIso } from "./isz"
 export type { IsoOutput } from "./iso-output"
 export { DiscError } from "./source"
 export type {

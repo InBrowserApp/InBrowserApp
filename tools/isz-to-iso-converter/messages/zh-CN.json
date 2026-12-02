@@ -1,0 +1,15 @@
+{
+  "chooseFile": "选择文件",
+  "dropFiles": "将文件拖到此处",
+  "replaceFiles": "打开其他镜像",
+  "working": "正在读取文件…",
+  "convert": "转换为 ISO",
+  "converting": "正在转换…",
+  "saveIso": "下载 ISO",
+  "unsupportedFile": "请选择所列格式的文件。",
+  "invalidImage": "无法读取此 ISZ 镜像。请尝试选择其他 ISZ 文件。",
+  "unsupportedIsz": "请选择无密码的单文件 ISZ 镜像。",
+  "operationFailed": "操作未能完成，请重试。",
+  "cancel": "取消",
+  "written": "文件已保存。"
+}

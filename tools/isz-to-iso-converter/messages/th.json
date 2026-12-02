@@ -1,0 +1,15 @@
+{
+  "chooseFile": "เลือกไฟล์",
+  "dropFiles": "วางไฟล์ที่นี่",
+  "replaceFiles": "เปิดอิมเมจอื่น",
+  "working": "กำลังอ่านไฟล์…",
+  "convert": "แปลงเป็น ISO",
+  "converting": "กำลังแปลง…",
+  "saveIso": "ดาวน์โหลด ISO",
+  "unsupportedFile": "เลือกไฟล์ในรูปแบบที่ระบุไว้",
+  "invalidImage": "ไม่สามารถอ่านอิมเมจ ISZ นี้ได้ ลองเปิดไฟล์ ISZ อื่น",
+  "unsupportedIsz": "เลือก ISZ แบบไฟล์เดียวที่ไม่มีรหัสผ่าน",
+  "operationFailed": "ดำเนินการไม่สำเร็จ โปรดลองอีกครั้ง",
+  "cancel": "ยกเลิก",
+  "written": "บันทึกไฟล์แล้ว"
+}

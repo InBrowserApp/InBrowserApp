@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de ISZ a ISO",
+  "description": "Descomprime una imagen .isz de UltraISO y obtén un archivo .iso en línea. Convierte un ISZ de un solo archivo sin contraseña en tu propio navegador."
+}

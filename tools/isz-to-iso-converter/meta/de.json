@@ -1,0 +1,4 @@
+{
+  "name": "ISZ-zu-ISO-Konverter",
+  "description": "Entpacke ein .isz-Datenträgerabbild von UltraISO online als .iso-Datei. Konvertiere ISZ-Abbilder, die aus einer einzigen Datei ohne Passwortschutz bestehen, lokal im Browser."
+}

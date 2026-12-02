@@ -1,4 +1,5 @@
-import { checkRange, dataView, DiscError, utf8 } from "./source"
+import { isoOutput } from "./iso-output"
+import { blobSource, checkRange, dataView, DiscError, utf8 } from "./source"
 
 import type { DiscSource } from "./source"
 
@@ -6,10 +7,55 @@ const xorKey = [0xb6, 0x8c, 0xa5, 0xde]
 
 type Chunk = { offset: number; length: number; type: number }
 
+const crcTable = Uint32Array.from({ length: 256 }, (_, value) => {
+  let remainder = value
+  for (let bit = 0; bit < 8; bit++) {
+    remainder = (remainder >>> 1) ^ (remainder & 1 ? 0xedb88320 : 0)
+  }
+  return remainder
+})
+
+export async function prepareIszIso(file: File) {
+  const input = blobSource(file)
+  const source = await openIsz(input)
+  const output = isoOutput(source, file.name.replace(/\.isz$/i, ".iso"))
+  const [length] = await input.read(4, 1)
+  if (length! < 64) return output
+  const checksum = dataView(await input.read(48, 4)).getUint32(0, true)
+  if (!checksum) return output
+
+  return {
+    ...output,
+    stream() {
+      // UltraISO stores the bitwise complement of the uncompressed CRC32.
+      let remainder = 0xffffffff
+      return output.stream().pipeThrough(
+        new TransformStream<Uint8Array<ArrayBuffer>, Uint8Array<ArrayBuffer>>({
+          transform(bytes, controller) {
+            for (const byte of bytes) {
+              remainder =
+                (remainder >>> 8) ^ crcTable[(remainder ^ byte) & 0xff]!
+            }
+            controller.enqueue(bytes)
+          },
+          flush() {
+            if (remainder >>> 0 !== checksum)
+              throw new DiscError("invalidImage")
+          },
+        })
+      )
+    },
+  }
+}
+
 export async function openIsz(source: DiscSource): Promise<DiscSource> {
   const header = await source.read(0, 48)
   const view = dataView(header)
-  if (utf8.decode(header.subarray(0, 4)) !== "IsZ!" || header[4]! < 48) {
+  if (
+    utf8.decode(header.subarray(0, 4)) !== "IsZ!" ||
+    header[4]! < 48 ||
+    header[5]! > 1
+  ) {
     throw new DiscError("invalidImage")
   }
   if (header[16] || header[34]) throw new DiscError("unsupportedIsz")
@@ -44,6 +90,14 @@ export async function openIsz(source: DiscSource): Promise<DiscSource> {
       throw new DiscError("unsupportedIsz")
     }
     dataOffset = segment.getUint32(16, true)
+    if (segment.getUint32(12, true) !== 0 || dataOffset < header[4]!) {
+      throw new DiscError("invalidImage")
+    }
+  } else {
+    const segmentSize = view.getBigUint64(17, true)
+    if (segmentSize && BigInt(size + header[4]!) > segmentSize) {
+      throw new DiscError("unsupportedIsz")
+    }
   }
   if (!tableOffset) {
     checkRange(source.size, dataOffset, size)

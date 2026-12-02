@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Datei auswählen",
+  "dropFiles": "Dateien hier ablegen",
+  "replaceFiles": "Anderes Abbild öffnen",
+  "working": "Datei wird gelesen…",
+  "convert": "In ISO konvertieren",
+  "converting": "Wird konvertiert…",
+  "saveIso": "ISO herunterladen",
+  "unsupportedFile": "Wähle eine Datei in einem der angegebenen Formate aus.",
+  "invalidImage": "Dieses ISZ-Abbild konnte nicht gelesen werden. Wähle eine andere ISZ-Datei.",
+  "unsupportedIsz": "Wähle ein ISZ-Abbild aus, das aus einer einzigen Datei ohne Passwortschutz besteht.",
+  "operationFailed": "Der Vorgang konnte nicht abgeschlossen werden. Versuche es erneut.",
+  "cancel": "Abbrechen",
+  "written": "Datei gespeichert."
+}

@@ -28246,6 +28246,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "isz-to-iso-converter",
+    language: "ar",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "de",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "en",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "es",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "fr",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "he",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "hi",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "id",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "it",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "ja",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "ko",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "ms",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "nl",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "no",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "pl",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "pt",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "ru",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "sv",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "th",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "tr",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "vi",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "isz-to-iso-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "jmespath-tester",
     language: "ar",
   },
