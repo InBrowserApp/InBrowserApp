@@ -71,6 +71,7 @@ export function BoardControls({
               type="button"
               variant="outline"
               size="icon"
+              className="size-11 sm:size-8"
               aria-label={text}
               title={text}
               disabled={disabled}

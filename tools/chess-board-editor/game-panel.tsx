@@ -1,4 +1,4 @@
-import { Fragment, useId, useRef } from "react"
+import { Fragment, useEffect, useId, useRef } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
@@ -37,6 +37,21 @@ export function GamePanel({
 }: Props) {
   const pgnId = useId()
   const filePicker = useRef<HTMLInputElement>(null)
+  const moveList = useRef<HTMLDivElement>(null)
+  const pending = pgn !== game.source
+
+  useEffect(() => {
+    const list = moveList.current
+    if (!list) return
+    const current = list.querySelector<HTMLElement>('[aria-current="step"]')
+    const first = current
+      ? current.offsetTop + current.offsetHeight - list.clientHeight
+      : 0
+    list.scrollTop = Math.max(
+      first,
+      Math.min(list.scrollTop, current?.offsetTop ?? 0)
+    )
+  }, [cursor, game.moves.length])
 
   return (
     <div className="grid min-w-0 gap-4">
@@ -54,8 +69,9 @@ export function GamePanel({
           </p>
         ) : (
           <div
+            ref={moveList}
             dir="ltr"
-            className="grid max-h-40 grid-cols-[2.25rem_minmax(0,1fr)_minmax(0,1fr)] items-center gap-1 overflow-y-auto font-mono text-sm"
+            className="relative grid max-h-40 grid-cols-[2.25rem_minmax(0,1fr)_minmax(0,1fr)] items-center gap-1 overflow-y-auto font-mono text-sm"
           >
             {game.moves.map((move, index) => {
               const white = move.color === "w"
@@ -144,23 +160,28 @@ export function GamePanel({
           </p>
         )}
         <div className="flex flex-wrap gap-2">
-          <Button type="submit" size="sm">
+          <Button
+            type="submit"
+            size="sm"
+            variant={pending ? "default" : "outline"}
+          >
             {messages.loadPgn}
           </Button>
           <ToolCopyButton
-            value={pgn}
+            value={game.source}
             copyLabel={messages.copyPgn}
             copiedLabel={messages.copied}
             failedLabel={messages.copyFailed}
+            disabled={pending}
           />
           <Button
             type="button"
             size="sm"
             variant="outline"
-            disabled={!pgn.trim()}
+            disabled={pending}
             onClick={() =>
               downloadBlob(
-                new Blob([pgn], { type: "application/x-chess-pgn" }),
+                new Blob([game.source], { type: "application/x-chess-pgn" }),
                 "game.pgn"
               )
             }

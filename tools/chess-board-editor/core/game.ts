@@ -1,5 +1,5 @@
 import { Chess, DEFAULT_POSITION, SQUARES, validateFen } from "chess.js"
-import type { Move } from "chess.js"
+import type { Move, Square } from "chess.js"
 import { CASTLING, hasCastlingPieces, readFen, writeFen } from "./position"
 import type { Position } from "./position"
 
@@ -28,6 +28,17 @@ function isPlayable(position: Position) {
   ) {
     return false
   }
+  if (position.enPassant !== "-") {
+    const target = SQUARES.indexOf(position.enPassant as Square)
+    const direction = position.turn === "w" ? 8 : -8
+    const pawn = position.turn === "w" ? "p" : "P"
+    if (
+      position.squares[target] ||
+      position.squares[target + direction] !== pawn ||
+      position.squares[target - direction]
+    )
+      return false
+  }
   const oppositeKing =
     SQUARES[position.squares.indexOf(position.turn === "w" ? "k" : "K")]!
   return !new Chess(fen).isAttacked(oppositeKing, position.turn)
@@ -46,33 +57,69 @@ export function startGame(position: Position): Game | null {
   }
 }
 
-export function readPgn(input: string): Game | null {
-  const source = input.trim().replace(/\r\n?/g, "\n")
-  if (!source) return null
+// Keep source spans for export and give the rules engine only the main line.
+const PGN_STRUCTURE =
+  /\[\s*([A-Za-z0-9_]+)\s*"((?:\\["\\]|[^"\\\r\n])*)"\s*\]|(?:^\uFEFF?%|;)[^\r\n]*|\{[^}]*\}|([()])|(1\/2-1\/2|1-0|0-1|\*)/gm
 
+function scanPgn(source: string) {
+  const tags = new Map<string, { value: string; start: number }>()
+  const mainLine: string[] = []
+  let result: { start: number; end: number } | undefined
+  let depth = 0
+  let offset = 0
+
+  for (const token of source.matchAll(PGN_STRUCTURE)) {
+    const [literal, name, value, parenthesis, marker] = token
+    const start = token.index
+    const text = source.slice(offset, start).trim()
+    if (!depth && text) mainLine.push(text)
+    offset = start + literal.length
+
+    if (parenthesis === "(") {
+      if (!mainLine.length || result) return null
+      depth++
+    } else if (parenthesis === ")") {
+      if (!depth) return null
+      depth--
+    } else if (!depth) {
+      if (name) {
+        if (mainLine.length) return null
+        tags.set(name.toLowerCase(), {
+          value: value!,
+          start: start + literal.indexOf('"') + 1,
+        })
+      } else if (marker) {
+        mainLine.push(marker)
+        result = { start, end: offset }
+      }
+    }
+  }
+
+  if (depth) return null
+  const tail = source.slice(offset).trim()
+  if (tail) mainLine.push(tail)
+  return { tags, mainLine: mainLine.join(" "), result }
+}
+
+export function readPgn(source: string): Game | null {
+  const parsed = scanPgn(source)
+  if (!parsed || (!parsed.mainLine && !parsed.tags.size)) return null
+
+  const variant = parsed.tags.get("variant")?.value
+  if (variant && !/^(?:standard|chess)$/i.test(variant)) return null
+
+  const position = readFen(parsed.tags.get("fen")?.value ?? DEFAULT_POSITION)
+  if (!position || !isPlayable(position)) return null
+
+  const initialFen = writeFen(position)
   const chess = new Chess()
   try {
-    chess.loadPgn(source)
+    chess.loadPgn(`[FEN "${initialFen}"]\n${parsed.mainLine}`)
   } catch {
     return null
   }
-  const headers = chess.getHeaders()
-  const variant = Object.entries(headers).find(
-    ([key]) => key.toLowerCase() === "variant"
-  )?.[1]
-  if (variant && !/^(?:standard|chess)$/i.test(variant)) return null
 
-  const initialFen =
-    Object.entries(headers).find(([key]) => key.toLowerCase() === "fen")?.[1] ??
-    DEFAULT_POSITION
-  const position = readFen(initialFen)
-  if (!position || !isPlayable(position)) return null
-
-  return {
-    initialFen: writeFen(position),
-    moves: chess.history({ verbose: true }),
-    source,
-  }
+  return { initialFen, moves: chess.history({ verbose: true }), source }
 }
 
 export function fenAt(game: Game, cursor: number) {
@@ -86,30 +133,24 @@ export function fenAt(game: Game, cursor: number) {
   return fields.join(" ")
 }
 
-// The input has already parsed as a single game. Skip headers and comments so
-// tokens such as "1-0" within them cannot be mistaken for the game result.
-const PGN_TOKENS =
-  /\[\s*([A-Za-z]+)\s*"[^"]*"\s*\]|\{[^}]*\}|;[^\n]*|(1\/2-1\/2|1-0|0-1|\*)/g
-
 export function appendMove(game: Game, move: Move): Game {
   const number = move.before.split(" ")[5]
   const prefix = move.color === "w" ? `${number}.` : `${number}...`
+  const { tags, result } = scanPgn(game.source)!
+  const before = game.source.slice(0, result?.start ?? game.source.length)
+  const after = game.source.slice(result?.end ?? game.source.length)
   // A newline also keeps a move added after a semicolon comment out of that comment.
-  const nextMove = `\n${prefix} ${move.san} *`
-  let inserted = false
-  const updated = game.source.replace(
-    PGN_TOKENS,
-    (token, tag: string | undefined, result: string | undefined) => {
-      if (tag?.toLowerCase() === "result")
-        return token.replace(/"[^"]*"/, '"*"')
-      if (!result) return token
-      inserted = true
-      return nextMove
-    }
-  )
+  const newline = game.source.includes("\r\n") ? "\r\n" : "\n"
+  const nextMove = `${before ? newline : ""}${prefix} ${move.san} *`
+  const tag = tags.get("result")
+  const header = tag
+    ? before.slice(0, tag.start) +
+      "*" +
+      before.slice(tag.start + tag.value.length)
+    : before
   return {
     ...game,
     moves: [...game.moves, move],
-    source: (inserted ? updated : updated + nextMove).trim(),
+    source: header + nextMove + after,
   }
 }

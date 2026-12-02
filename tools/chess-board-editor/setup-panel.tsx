@@ -143,7 +143,10 @@ export function SetupPanel({
                 type="checkbox"
                 className="mt-1 accent-primary"
                 checked={position.castling.includes(right)}
-                disabled={!hasCastlingPieces(position.squares, right)}
+                disabled={
+                  !position.castling.includes(right) &&
+                  !hasCastlingPieces(position.squares, right)
+                }
                 onChange={() => onCastling(right)}
               />
               <span>

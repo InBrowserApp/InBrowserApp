@@ -24,11 +24,20 @@ const Guide = resolveLocale<AstroComponentFactory>(
   import.meta.glob("./sections/intro/*.md", { eager: true, import: "default" }),
   lang
 )!
+const title = meta.name.replace(/[（(][^）)]+[）)]$/, (formats) =>
+  formats.replaceAll(" ", "\u00a0")
+)
 ---
 
-<ToolPageShell title={meta.name} description={meta.description}>
+<ToolPageShell
+  title={title}
+  description={meta.description}
+  className="[&_h1]:text-wrap"
+>
   <ChessBoardEditor client:load messages={messages} />
-  <ToolArticle className="[&_pre]:[direction:ltr]">
+  <ToolArticle
+    className="[&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate] [&_pre]:[direction:ltr]"
+  >
     <Guide />
   </ToolArticle>
 </ToolPageShell>

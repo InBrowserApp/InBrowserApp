@@ -70,10 +70,16 @@ test("loads a PGN example, keeps failed edits, and exports a valid correction", 
   expect(screen.getByRole("alert").textContent).toContain(messages.invalidPgn)
   expect(pgn.value).toBe("1. e5 *")
   expect(square("f3").getAttribute("aria-label")).toContain(messages.pieces.N)
+  expect((button(messages.downloadPgn) as HTMLButtonElement).disabled).toBe(
+    true
+  )
   fireEvent.change(pgn, { target: { value: "1. e4 c5 *" } })
   click(messages.loadPgn)
   click(messages.last)
   expect(square("c5").getAttribute("aria-label")).toContain(messages.pieces.p)
+  expect((button(messages.downloadPgn) as HTMLButtonElement).disabled).toBe(
+    false
+  )
   click(messages.downloadPgn)
   expect(downloadBlob).toHaveBeenCalledWith(expect.any(Blob), "game.pgn")
 })
