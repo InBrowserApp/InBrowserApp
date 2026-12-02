@@ -1,0 +1,20 @@
+{
+  "top": "Legendas de cima",
+  "bottom": "Legendas de baixo",
+  "chooseTop": "Escolher arquivo de cima",
+  "chooseBottom": "Escolher arquivo de baixo",
+  "changeTop": "Trocar arquivo de cima",
+  "changeBottom": "Trocar arquivo de baixo",
+  "dropHint": "ou solte um arquivo de legendas aqui",
+  "privacy": "Suas legendas permanecem neste dispositivo.",
+  "reading": "Lendo as legendas…",
+  "invalid": "Não foi possível ler este arquivo. Escolha um arquivo SRT ou WebVTT válido.",
+  "encoding": "Escolha um arquivo de legendas em UTF-8 ou um arquivo UTF-16 com marca de ordem de bytes (BOM).",
+  "swap": "Inverter a ordem das legendas",
+  "preview": "Prévia das legendas bilíngues",
+  "download": "Baixar SRT",
+  "ready": "SRT bilíngue pronto",
+  "cues": "Legendas",
+  "previewLimit": "A prévia exibe as primeiras 40 legendas. O arquivo baixado inclui todas.",
+  "noOverlap": "Os tempos das legendas não se sobrepõem. Verifique se os dois arquivos correspondem ao mesmo vídeo."
+}

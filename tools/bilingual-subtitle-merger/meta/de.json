@@ -1,0 +1,4 @@
+{
+  "name": "Zweisprachige Untertitel zusammenführen",
+  "description": "Führe zwei SRT- oder WebVTT-Dateien anhand ihrer Zeitstempel zusammen. Wähle, welche Sprache oben steht, prüfe überlappende Untertitel in der Vorschau und lade eine zweisprachige SRT-Datei herunter."
+}

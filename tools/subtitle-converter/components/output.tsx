@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react"
+import { clock, plainText } from "@workspace/subtitles"
 import { DocumentDownload } from "@workspace/ui/components/tool/document-download"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -19,8 +20,6 @@ import {
   TriangleAlert,
 } from "@workspace/ui/icons"
 import { FORMATS } from "../core/formats"
-import { clock } from "../core/time"
-import { plainText } from "../core/text"
 import { batchZip, type Conversion } from "../batch"
 import type { Messages } from "../types"
 import { SubtitleSelect } from "./subtitle-select"

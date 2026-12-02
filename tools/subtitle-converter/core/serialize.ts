@@ -1,32 +1,14 @@
 import Papa from "papaparse"
 import type { Cue, Format } from "./formats"
-import { clock, frameClock } from "./time"
-import { escapeXml, plainText, toAss } from "./text"
-
-function timeline(cues: Cue[]) {
-  const events = cues
-    .flatMap((cue, index) => [
-      { time: cue.start, index, start: true },
-      { time: cue.end, index, start: false },
-    ])
-    .sort((a, b) => a.time - b.time)
-  const active = new Map<number, string>()
-  const entries: { time: number; text: string }[] = []
-  for (let index = 0; index < events.length; index++) {
-    const event = events[index]!
-    if (event.start) active.set(event.index, cues[event.index]!.text)
-    else active.delete(event.index)
-    if (events[index + 1]?.time === event.time) continue
-    entries.push({
-      time: event.time,
-      text: [...active.entries()]
-        .sort((a, b) => a[0] - b[0])
-        .map((entry) => entry[1])
-        .join("\n"),
-    })
-  }
-  return entries
-}
+import {
+  clock,
+  cueTimeline,
+  escapeXml,
+  frameClock,
+  plainText,
+  serializeSrt,
+  toAss,
+} from "@workspace/subtitles"
 
 function ttmlMarkup(text: string) {
   const styles: Record<string, string> = {
@@ -42,6 +24,7 @@ function ttmlMarkup(text: string) {
 }
 
 export function serialize(cues: Cue[], format: Format, fps: number): string {
+  if (format === "srt") return serializeSrt(cues)
   const precision = ["ass", "ssa", "subviewer", "lrc"].includes(format)
     ? 10
     : format === "mpl2"
@@ -61,13 +44,6 @@ export function serialize(cues: Cue[], format: Format, fps: number): string {
     }
   })
   switch (format) {
-    case "srt":
-      return cues
-        .map(
-          (cue, i) =>
-            `${i + 1}\n${clock(cue.start, ",")} --> ${clock(cue.end, ",")}\n${cue.text}\n`
-        )
-        .join("\n")
     case "vtt":
       return `WEBVTT\n\n${cues.map((cue) => `${clock(cue.start)} --> ${clock(cue.end)}\n${cue.text}\n`).join("\n")}`
     case "sbv":
@@ -119,7 +95,7 @@ export function serialize(cues: Cue[], format: Format, fps: number): string {
         })
         .join("\n")}\n`
     case "sami":
-      return `<SAMI>\n<HEAD><TITLE>Subtitles</TITLE></HEAD>\n<BODY>\n${timeline(
+      return `<SAMI>\n<HEAD><TITLE>Subtitles</TITLE></HEAD>\n<BODY>\n${cueTimeline(
         cues
       )
         .map(
@@ -128,7 +104,7 @@ export function serialize(cues: Cue[], format: Format, fps: number): string {
         )
         .join("\n")}\n</BODY>\n</SAMI>\n`
     case "qt":
-      return `{QTtext}{timescale:1000}\n${timeline(cues)
+      return `{QTtext}{timescale:1000}\n${cueTimeline(cues)
         .map((entry) => `[${clock(entry.time)}]\n${plainText(entry.text)}`)
         .join("\n")}\n`
     case "ttml":

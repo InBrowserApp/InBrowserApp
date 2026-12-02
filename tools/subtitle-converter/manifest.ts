@@ -4,7 +4,11 @@ export const tool = defineTool({
   category: "text",
   secondaryCategories: ["video"],
   relatedGroups: ["video-subtitles"],
-  relatedTools: ["video-subtitle-generator", "text-encoding-converter"],
+  relatedTools: [
+    "bilingual-subtitle-merger",
+    "video-subtitle-generator",
+    "text-encoding-converter",
+  ],
   icon: "captions",
   tags: [
     "subtitle",

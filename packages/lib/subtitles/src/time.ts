@@ -1,4 +1,4 @@
-import { SubtitleError } from "./formats"
+import { SubtitleError } from "./model"
 
 export function parseTime(value: string, fps = 25, tickRate = 1): number {
   const text = value.trim().replace(",", ".")

@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bic-swift-validator",
   },
   {
+    category: "video",
+    name: "Slå ihop undertexter på två språk",
+    slug: "bilingual-subtitle-merger",
+  },
+  {
     category: "misc",
     name: "Dela notan – kostnadskalkylator",
     slug: "bill-splitter",

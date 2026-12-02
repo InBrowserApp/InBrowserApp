@@ -1,0 +1,4 @@
+{
+  "name": "Tweetalige ondertitels samenvoegen",
+  "description": "Voeg twee SRT- of WebVTT-bestanden samen op basis van hun tijdcodes. Kies welke taal bovenaan staat, bekijk overlappende ondertitels en download één tweetalig SRT-bestand."
+}

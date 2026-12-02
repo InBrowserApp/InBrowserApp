@@ -1,0 +1,4 @@
+{
+  "name": "Bilingual Subtitle Merger",
+  "description": "Merge two SRT or WebVTT subtitle files by their cue times. Choose which language appears above, preview overlapping lines, and download one bilingual SRT."
+}

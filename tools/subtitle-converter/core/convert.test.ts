@@ -3,14 +3,16 @@ import { describe, expect, it } from "vitest"
 import { FORMATS, SubtitleError, type Options } from "./formats"
 import { convertSubtitle, decodeFile, outputFilename } from "./convert"
 import { parseSubtitle, detectFormat } from "./parse"
-import { parseTime, clock, frameClock } from "./time"
 import {
   cleanMarkup,
   decodeEntities,
   escapeXml,
   plainText,
   assText,
-} from "./text"
+  clock,
+  frameClock,
+  parseTime,
+} from "@workspace/subtitles"
 
 const options: Options = { source: "auto", target: "vtt", fps: 25, offset: 0 }
 const sample =

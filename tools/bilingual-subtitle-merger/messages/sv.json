@@ -1,0 +1,20 @@
+{
+  "top": "Övre undertexter",
+  "bottom": "Nedre undertexter",
+  "chooseTop": "Välj övre fil",
+  "chooseBottom": "Välj nedre fil",
+  "changeTop": "Byt övre fil",
+  "changeBottom": "Byt nedre fil",
+  "dropHint": "eller släpp en undertextfil här",
+  "privacy": "Undertexterna stannar på den här enheten.",
+  "reading": "Läser in undertexter…",
+  "invalid": "Filen kunde inte läsas. Välj en giltig SRT- eller WebVTT-fil.",
+  "encoding": "Välj en undertextfil i UTF-8 eller en UTF-16-fil med byteordningsmarkering (BOM).",
+  "swap": "Byt ordning på undertexterna",
+  "preview": "Förhandsvisning av tvåspråkiga undertexter",
+  "download": "Ladda ned SRT",
+  "ready": "Den tvåspråkiga SRT-filen är klar",
+  "cues": "Textblock",
+  "previewLimit": "Förhandsvisningen visar de första 40 textblocken. Den nedladdade filen innehåller samtliga block.",
+  "noOverlap": "Undertexternas tider överlappar inte. Kontrollera att båda filerna hör till samma video."
+}

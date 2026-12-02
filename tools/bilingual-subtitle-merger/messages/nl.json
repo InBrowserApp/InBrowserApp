@@ -1,0 +1,20 @@
+{
+  "top": "Bovenste ondertitels",
+  "bottom": "Onderste ondertitels",
+  "chooseTop": "Bovenste bestand kiezen",
+  "chooseBottom": "Onderste bestand kiezen",
+  "changeTop": "Bovenste bestand vervangen",
+  "changeBottom": "Onderste bestand vervangen",
+  "dropHint": "of sleep een ondertitelbestand hierheen",
+  "privacy": "Je ondertitels blijven op dit apparaat.",
+  "reading": "Ondertitels lezen…",
+  "invalid": "Dit bestand kon niet worden gelezen. Kies een geldig SRT- of WebVTT-bestand.",
+  "encoding": "Kies een UTF-8-ondertitelbestand of een UTF-16-bestand met een bytevolgordemarkering (BOM).",
+  "swap": "Volgorde omwisselen",
+  "preview": "Voorbeeld van tweetalige ondertitels",
+  "download": "SRT downloaden",
+  "ready": "Tweetalig SRT-bestand klaar",
+  "cues": "Ondertitelblokken",
+  "previewLimit": "Het voorbeeld toont de eerste 40 ondertitelblokken. Het gedownloade bestand bevat alle blokken.",
+  "noOverlap": "De ondertiteltijden overlappen niet. Controleer of beide bestanden bij dezelfde video horen."
+}

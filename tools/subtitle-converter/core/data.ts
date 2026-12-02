@@ -1,7 +1,6 @@
 import Papa from "papaparse"
 import { SubtitleError, type Cue } from "./formats"
-import { cleanMarkup } from "./text"
-import { parseTime } from "./time"
+import { cleanMarkup, parseTime } from "@workspace/subtitles"
 
 function dataTime(value: unknown) {
   if (typeof value === "number") return value

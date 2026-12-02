@@ -6350,6 +6350,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bilingual-subtitle-merger",
+    language: "ar",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "de",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "en",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "es",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "fr",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "he",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "hi",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "id",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "it",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "ja",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "ko",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "ms",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "nl",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "no",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "pl",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "pt",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "ru",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "sv",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "th",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "tr",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "vi",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "zh-CN",
+  },
+  {
+    slug: "bilingual-subtitle-merger",
+    language: "zh-TW",
+  },
+  {
     slug: "bill-splitter",
     language: "ar",
   },

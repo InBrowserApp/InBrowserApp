@@ -14,9 +14,11 @@ export function decodeEntities(text: string) {
     quot: '"',
     apos: "'",
     nbsp: " ",
+    lrm: "\u200e",
+    rlm: "\u200f",
   }
   return text.replace(
-    /&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,
+    /&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos|nbsp|lrm|rlm);/gi,
     (entity, key: string) => {
       if (!key.startsWith("#")) return entities[key.toLowerCase()]!
       const point =

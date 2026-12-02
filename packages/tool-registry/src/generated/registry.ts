@@ -9139,6 +9139,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["iban-validator"],
   },
   {
+    slug: "bilingual-subtitle-merger",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "captions",
+    tags: [
+      "subtitle",
+      "caption",
+      "bilingual",
+      "dual-language",
+      "merge",
+      "combine",
+      "srt",
+      "webvtt",
+    ],
+    locales: {
+      ar: {
+        name: "دمج ملفات الترجمة بلغتين",
+        description:
+          "ادمج ملفَي ترجمة بصيغة SRT أو WebVTT حسب توقيت المقاطع. حدّد اللغة التي تظهر فوق الأخرى، وعاين النصوص المتزامنة، ثم نزّل ملف SRT واحدًا باللغتين.",
+      },
+      de: {
+        name: "Zweisprachige Untertitel zusammenführen",
+        description:
+          "Führe zwei SRT- oder WebVTT-Dateien anhand ihrer Zeitstempel zusammen. Wähle, welche Sprache oben steht, prüfe überlappende Untertitel in der Vorschau und lade eine zweisprachige SRT-Datei herunter.",
+      },
+      en: {
+        name: "Bilingual Subtitle Merger",
+        description:
+          "Merge two SRT or WebVTT subtitle files by their cue times. Choose which language appears above, preview overlapping lines, and download one bilingual SRT.",
+      },
+      es: {
+        name: "Combinar subtítulos en dos idiomas",
+        description:
+          "Combina dos archivos SRT o WebVTT según sus marcas de tiempo. Elige qué idioma va arriba, previsualiza los subtítulos superpuestos y descarga un solo SRT bilingüe.",
+      },
+      fr: {
+        name: "Fusionner des sous-titres bilingues",
+        description:
+          "Fusionnez deux fichiers SRT ou WebVTT selon leurs horodatages. Choisissez la langue à afficher en haut, vérifiez les chevauchements et téléchargez un SRT bilingue.",
+      },
+      he: {
+        name: "מיזוג כתוביות משתי שפות",
+        description:
+          "מזגו שני קובצי כתוביות בפורמט SRT או WebVTT לפי תזמון המקטעים. בחרו איזו שפה תופיע למעלה, בדקו את השורות החופפות והורידו קובץ SRT דו-לשוני אחד.",
+      },
+      hi: {
+        name: "दो भाषाओं के सबटाइटल मिलाएँ",
+        description:
+          "SRT या WebVTT फ़ॉर्मैट की दो सबटाइटल फ़ाइलें उनकी टाइमिंग के आधार पर मिलाएँ। ऊपर दिखने वाली भाषा चुनें, साथ दिखने वाली पंक्तियों का प्रीव्यू देखें और दोनों भाषाओं वाली एक SRT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Gabungkan Subtitle Dua Bahasa",
+        description:
+          "Gabungkan dua file subtitle SRT atau WebVTT berdasarkan waktu tampilnya. Pilih bahasa yang muncul di atas, tinjau baris yang tampil bersamaan, lalu unduh satu file SRT dua bahasa.",
+      },
+      it: {
+        name: "Unisci sottotitoli bilingui",
+        description:
+          "Unisci due file di sottotitoli SRT o WebVTT in base ai tempi. Scegli quale lingua mostrare in alto, controlla le sovrapposizioni e scarica un unico SRT bilingue.",
+      },
+      ja: {
+        name: "バイリンガル字幕を結合",
+        description:
+          "2 つの SRT または WebVTT 字幕を表示時刻に合わせて結合します。上に置く言語を選び、重なる字幕を確認して、1 つのバイリンガル SRT を保存できます。",
+      },
+      ko: {
+        name: "이중언어 자막 합치기",
+        description:
+          "SRT 또는 WebVTT 자막 파일 두 개를 표시 시간에 맞춰 합칩니다. 위에 표시할 언어를 선택하고 겹치는 자막을 미리 본 뒤 한 개의 이중언어 SRT로 저장하세요.",
+      },
+      ms: {
+        name: "Gabungkan Sari Kata Dwibahasa",
+        description:
+          "Gabungkan dua fail sari kata SRT atau WebVTT mengikut masa paparan setiap segmen. Pilih bahasa yang dipaparkan di atas, pratonton teks yang muncul serentak dan muat turun satu fail SRT dwibahasa.",
+      },
+      nl: {
+        name: "Tweetalige ondertitels samenvoegen",
+        description:
+          "Voeg twee SRT- of WebVTT-bestanden samen op basis van hun tijdcodes. Kies welke taal bovenaan staat, bekijk overlappende ondertitels en download één tweetalig SRT-bestand.",
+      },
+      no: {
+        name: "Slå sammen undertekster på to språk",
+        description:
+          "Slå sammen to SRT- eller WebVTT-filer etter tidspunktene i undertekstene. Velg hvilket språk som vises øverst, forhåndsvis overlappende tekster og last ned én tospråklig SRT-fil.",
+      },
+      pl: {
+        name: "Łączenie napisów dwujęzycznych",
+        description:
+          "Połącz dwa pliki napisów SRT lub WebVTT według czasu wyświetlania. Wybierz język, który będzie u góry, sprawdź nakładające się fragmenty i pobierz jeden dwujęzyczny plik SRT.",
+      },
+      pt: {
+        name: "Combinar legendas bilíngues",
+        description:
+          "Combine dois arquivos de legendas SRT ou WebVTT pelos tempos de exibição. Escolha o idioma de cima, confira as legendas sobrepostas e baixe um único SRT bilíngue.",
+      },
+      ru: {
+        name: "Объединение двуязычных субтитров",
+        description:
+          "Объедините два файла субтитров SRT или WebVTT по времени показа. Выберите, какой язык будет сверху, проверьте совпадающие по времени реплики и скачайте один двуязычный SRT.",
+      },
+      sv: {
+        name: "Slå ihop undertexter på två språk",
+        description:
+          "Slå ihop två SRT- eller WebVTT-filer utifrån undertexternas tider. Välj språket som visas överst, förhandsgranska överlappande texter och ladda ned en tvåspråkig SRT-fil.",
+      },
+      th: {
+        name: "รวมซับไตเติลสองภาษา",
+        description:
+          "รวมซับไตเติล SRT หรือ WebVTT สองไฟล์ตามเวลาที่แต่ละช่วงแสดง เลือกภาษาที่จะอยู่ด้านบน ดูตัวอย่างข้อความที่แสดงพร้อมกัน แล้วดาวน์โหลด SRT สองภาษาเป็นไฟล์เดียว",
+      },
+      tr: {
+        name: "İki Dilli Altyazı Birleştirme",
+        description:
+          "İki SRT veya WebVTT altyazı dosyasını zamanlamalarına göre birleştirin. Üstte görünecek dili seçin, örtüşen satırları önizleyin ve tek bir iki dilli SRT dosyası indirin.",
+      },
+      vi: {
+        name: "Ghép phụ đề song ngữ",
+        description:
+          "Ghép hai tệp phụ đề SRT hoặc WebVTT theo mốc thời gian hiển thị. Chọn ngôn ngữ sẽ hiện ở trên, xem trước các đoạn phụ đề hiển thị cùng lúc và tải một tệp SRT song ngữ.",
+      },
+      "zh-CN": {
+        name: "双语字幕合并",
+        description:
+          "按时间合并两份 SRT 或 WebVTT 字幕。选择哪种语言显示在上方，预览重叠时段的字幕，并下载一份双语 SRT 文件。",
+      },
+      "zh-TW": {
+        name: "雙語字幕合併",
+        description:
+          "依字幕時間合併兩份 SRT 或 WebVTT 檔案。選擇顯示在上方的語言，預覽時間重疊的字幕，再下載一份雙語 SRT。",
+      },
+    },
+    relatedGroups: ["video-subtitles"],
+    relatedTools: [
+      "subtitle-converter",
+      "mkv-track-extractor",
+      "video-subtitle-generator",
+    ],
+  },
+  {
     slug: "bill-splitter",
     category: "misc",
     icon: "credit-card",
@@ -83282,7 +83421,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["video-subtitles"],
-    relatedTools: ["video-subtitle-generator", "text-encoding-converter"],
+    relatedTools: [
+      "bilingual-subtitle-merger",
+      "video-subtitle-generator",
+      "text-encoding-converter",
+    ],
   },
   {
     slug: "survey-sample-size-calculator",
@@ -106562,6 +106705,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["bank-identifiers"],
     relatedTools: ["iban-validator"],
+  },
+  "bilingual-subtitle-merger": {
+    slug: "bilingual-subtitle-merger",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "captions",
+    tags: [
+      "subtitle",
+      "caption",
+      "bilingual",
+      "dual-language",
+      "merge",
+      "combine",
+      "srt",
+      "webvtt",
+    ],
+    locales: {
+      ar: {
+        name: "دمج ملفات الترجمة بلغتين",
+        description:
+          "ادمج ملفَي ترجمة بصيغة SRT أو WebVTT حسب توقيت المقاطع. حدّد اللغة التي تظهر فوق الأخرى، وعاين النصوص المتزامنة، ثم نزّل ملف SRT واحدًا باللغتين.",
+      },
+      de: {
+        name: "Zweisprachige Untertitel zusammenführen",
+        description:
+          "Führe zwei SRT- oder WebVTT-Dateien anhand ihrer Zeitstempel zusammen. Wähle, welche Sprache oben steht, prüfe überlappende Untertitel in der Vorschau und lade eine zweisprachige SRT-Datei herunter.",
+      },
+      en: {
+        name: "Bilingual Subtitle Merger",
+        description:
+          "Merge two SRT or WebVTT subtitle files by their cue times. Choose which language appears above, preview overlapping lines, and download one bilingual SRT.",
+      },
+      es: {
+        name: "Combinar subtítulos en dos idiomas",
+        description:
+          "Combina dos archivos SRT o WebVTT según sus marcas de tiempo. Elige qué idioma va arriba, previsualiza los subtítulos superpuestos y descarga un solo SRT bilingüe.",
+      },
+      fr: {
+        name: "Fusionner des sous-titres bilingues",
+        description:
+          "Fusionnez deux fichiers SRT ou WebVTT selon leurs horodatages. Choisissez la langue à afficher en haut, vérifiez les chevauchements et téléchargez un SRT bilingue.",
+      },
+      he: {
+        name: "מיזוג כתוביות משתי שפות",
+        description:
+          "מזגו שני קובצי כתוביות בפורמט SRT או WebVTT לפי תזמון המקטעים. בחרו איזו שפה תופיע למעלה, בדקו את השורות החופפות והורידו קובץ SRT דו-לשוני אחד.",
+      },
+      hi: {
+        name: "दो भाषाओं के सबटाइटल मिलाएँ",
+        description:
+          "SRT या WebVTT फ़ॉर्मैट की दो सबटाइटल फ़ाइलें उनकी टाइमिंग के आधार पर मिलाएँ। ऊपर दिखने वाली भाषा चुनें, साथ दिखने वाली पंक्तियों का प्रीव्यू देखें और दोनों भाषाओं वाली एक SRT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Gabungkan Subtitle Dua Bahasa",
+        description:
+          "Gabungkan dua file subtitle SRT atau WebVTT berdasarkan waktu tampilnya. Pilih bahasa yang muncul di atas, tinjau baris yang tampil bersamaan, lalu unduh satu file SRT dua bahasa.",
+      },
+      it: {
+        name: "Unisci sottotitoli bilingui",
+        description:
+          "Unisci due file di sottotitoli SRT o WebVTT in base ai tempi. Scegli quale lingua mostrare in alto, controlla le sovrapposizioni e scarica un unico SRT bilingue.",
+      },
+      ja: {
+        name: "バイリンガル字幕を結合",
+        description:
+          "2 つの SRT または WebVTT 字幕を表示時刻に合わせて結合します。上に置く言語を選び、重なる字幕を確認して、1 つのバイリンガル SRT を保存できます。",
+      },
+      ko: {
+        name: "이중언어 자막 합치기",
+        description:
+          "SRT 또는 WebVTT 자막 파일 두 개를 표시 시간에 맞춰 합칩니다. 위에 표시할 언어를 선택하고 겹치는 자막을 미리 본 뒤 한 개의 이중언어 SRT로 저장하세요.",
+      },
+      ms: {
+        name: "Gabungkan Sari Kata Dwibahasa",
+        description:
+          "Gabungkan dua fail sari kata SRT atau WebVTT mengikut masa paparan setiap segmen. Pilih bahasa yang dipaparkan di atas, pratonton teks yang muncul serentak dan muat turun satu fail SRT dwibahasa.",
+      },
+      nl: {
+        name: "Tweetalige ondertitels samenvoegen",
+        description:
+          "Voeg twee SRT- of WebVTT-bestanden samen op basis van hun tijdcodes. Kies welke taal bovenaan staat, bekijk overlappende ondertitels en download één tweetalig SRT-bestand.",
+      },
+      no: {
+        name: "Slå sammen undertekster på to språk",
+        description:
+          "Slå sammen to SRT- eller WebVTT-filer etter tidspunktene i undertekstene. Velg hvilket språk som vises øverst, forhåndsvis overlappende tekster og last ned én tospråklig SRT-fil.",
+      },
+      pl: {
+        name: "Łączenie napisów dwujęzycznych",
+        description:
+          "Połącz dwa pliki napisów SRT lub WebVTT według czasu wyświetlania. Wybierz język, który będzie u góry, sprawdź nakładające się fragmenty i pobierz jeden dwujęzyczny plik SRT.",
+      },
+      pt: {
+        name: "Combinar legendas bilíngues",
+        description:
+          "Combine dois arquivos de legendas SRT ou WebVTT pelos tempos de exibição. Escolha o idioma de cima, confira as legendas sobrepostas e baixe um único SRT bilíngue.",
+      },
+      ru: {
+        name: "Объединение двуязычных субтитров",
+        description:
+          "Объедините два файла субтитров SRT или WebVTT по времени показа. Выберите, какой язык будет сверху, проверьте совпадающие по времени реплики и скачайте один двуязычный SRT.",
+      },
+      sv: {
+        name: "Slå ihop undertexter på två språk",
+        description:
+          "Slå ihop två SRT- eller WebVTT-filer utifrån undertexternas tider. Välj språket som visas överst, förhandsgranska överlappande texter och ladda ned en tvåspråkig SRT-fil.",
+      },
+      th: {
+        name: "รวมซับไตเติลสองภาษา",
+        description:
+          "รวมซับไตเติล SRT หรือ WebVTT สองไฟล์ตามเวลาที่แต่ละช่วงแสดง เลือกภาษาที่จะอยู่ด้านบน ดูตัวอย่างข้อความที่แสดงพร้อมกัน แล้วดาวน์โหลด SRT สองภาษาเป็นไฟล์เดียว",
+      },
+      tr: {
+        name: "İki Dilli Altyazı Birleştirme",
+        description:
+          "İki SRT veya WebVTT altyazı dosyasını zamanlamalarına göre birleştirin. Üstte görünecek dili seçin, örtüşen satırları önizleyin ve tek bir iki dilli SRT dosyası indirin.",
+      },
+      vi: {
+        name: "Ghép phụ đề song ngữ",
+        description:
+          "Ghép hai tệp phụ đề SRT hoặc WebVTT theo mốc thời gian hiển thị. Chọn ngôn ngữ sẽ hiện ở trên, xem trước các đoạn phụ đề hiển thị cùng lúc và tải một tệp SRT song ngữ.",
+      },
+      "zh-CN": {
+        name: "双语字幕合并",
+        description:
+          "按时间合并两份 SRT 或 WebVTT 字幕。选择哪种语言显示在上方，预览重叠时段的字幕，并下载一份双语 SRT 文件。",
+      },
+      "zh-TW": {
+        name: "雙語字幕合併",
+        description:
+          "依字幕時間合併兩份 SRT 或 WebVTT 檔案。選擇顯示在上方的語言，預覽時間重疊的字幕，再下載一份雙語 SRT。",
+      },
+    },
+    relatedGroups: ["video-subtitles"],
+    relatedTools: [
+      "subtitle-converter",
+      "mkv-track-extractor",
+      "video-subtitle-generator",
+    ],
   },
   "bill-splitter": {
     slug: "bill-splitter",
@@ -180707,7 +180989,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["video-subtitles"],
-    relatedTools: ["video-subtitle-generator", "text-encoding-converter"],
+    relatedTools: [
+      "bilingual-subtitle-merger",
+      "video-subtitle-generator",
+      "text-encoding-converter",
+    ],
   },
   "survey-sample-size-calculator": {
     slug: "survey-sample-size-calculator",

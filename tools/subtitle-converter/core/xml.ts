@@ -1,6 +1,5 @@
 import { SubtitleError, type Cue } from "./formats"
-import { cleanMarkup, escapeXml } from "./text"
-import { parseTime } from "./time"
+import { cleanMarkup, escapeXml, parseTime } from "@workspace/subtitles"
 
 function attribute(node: Element, name: string) {
   return Array.from(node.attributes).find(

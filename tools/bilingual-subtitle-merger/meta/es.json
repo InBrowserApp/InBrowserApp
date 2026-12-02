@@ -1,0 +1,4 @@
+{
+  "name": "Combinar subtítulos en dos idiomas",
+  "description": "Combina dos archivos SRT o WebVTT según sus marcas de tiempo. Elige qué idioma va arriba, previsualiza los subtítulos superpuestos y descarga un solo SRT bilingüe."
+}

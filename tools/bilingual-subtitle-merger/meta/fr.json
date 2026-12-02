@@ -1,0 +1,4 @@
+{
+  "name": "Fusionner des sous-titres bilingues",
+  "description": "Fusionnez deux fichiers SRT ou WebVTT selon leurs horodatages. Choisissez la langue à afficher en haut, vérifiez les chevauchements et téléchargez un SRT bilingue."
+}

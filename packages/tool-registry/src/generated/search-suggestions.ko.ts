@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bic-swift-validator",
   },
   {
+    category: "video",
+    name: "이중언어 자막 합치기",
+    slug: "bilingual-subtitle-merger",
+  },
+  {
     category: "misc",
     name: "더치페이 계산기",
     slug: "bill-splitter",

@@ -76,6 +76,7 @@
     "@tool/bcrypt-hash-password-verifier": "workspace:*",
     "@tool/bibliography-converter": "workspace:*",
     "@tool/bic-swift-validator": "workspace:*",
+    "@tool/bilingual-subtitle-merger": "workspace:*",
     "@tool/bill-splitter": "workspace:*",
     "@tool/bin-cue-to-iso-converter": "workspace:*",
     "@tool/bin-cue-viewer": "workspace:*",

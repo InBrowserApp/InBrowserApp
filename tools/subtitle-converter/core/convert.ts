@@ -71,19 +71,4 @@ export function outputFilename(name: string, target: Options["target"]) {
   return `${base || "subtitles"}.${FORMATS.find((format) => format.id === target)!.extension}`
 }
 
-export function decodeFile(bytes: ArrayBuffer, encoding: string) {
-  const data = new Uint8Array(bytes)
-  const selected =
-    encoding === "auto"
-      ? data[0] === 0xff && data[1] === 0xfe
-        ? "utf-16le"
-        : data[0] === 0xfe && data[1] === 0xff
-          ? "utf-16be"
-          : "utf-8"
-      : encoding
-  try {
-    return new TextDecoder(selected, { fatal: true }).decode(data)
-  } catch {
-    throw new SubtitleError("encodingError")
-  }
-}
+export { decodeFile } from "@workspace/subtitles"

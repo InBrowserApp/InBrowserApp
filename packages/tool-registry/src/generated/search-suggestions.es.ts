@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bic-swift-validator",
   },
   {
+    category: "video",
+    name: "Combinar subtítulos en dos idiomas",
+    slug: "bilingual-subtitle-merger",
+  },
+  {
     category: "misc",
     name: "Calculadora para dividir la cuenta",
     slug: "bill-splitter",
