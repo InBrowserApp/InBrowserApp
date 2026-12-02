@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Velg fil",
+  "dropFiles": "Slipp filene her",
+  "replaceFile": "Åpne en annen fil",
+  "working": "Leser filen …",
+  "encoding": "Tegnkoding",
+  "auto": "Automatisk",
+  "copy": "Kopier tekst",
+  "copied": "Kopiert",
+  "unsupportedFile": "Velg en fil i et av formatene som er oppført.",
+  "invalidNfo": "Tekstfilen kunne ikke åpnes. Prøv å åpne den på nytt.",
+  "operationFailed": "Handlingen kunne ikke fullføres. Prøv igjen.",
+  "empty": "Filen inneholder ingen tekst.",
+  "documentBody": "Tekstinnhold"
+}

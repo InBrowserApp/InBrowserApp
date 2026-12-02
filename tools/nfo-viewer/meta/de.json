@@ -1,0 +1,4 @@
+{
+  "name": "NFO-Dateibetrachter",
+  "description": "Öffne NFO-Dateien online mit automatischer Erkennung der Zeichenkodierung. Zeige CP437- und ASCII-Art mit fester Zeichenbreite an oder lies Text in UTF-8 und UTF-16."
+}

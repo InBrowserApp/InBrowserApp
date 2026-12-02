@@ -1,0 +1,4 @@
+{
+  "name": "Visor de archivos NFO",
+  "description": "Abre archivos NFO en línea con detección automática de la codificación. Visualiza arte CP437 y ASCII con caracteres de ancho fijo o lee texto UTF-8 y UTF-16."
+}

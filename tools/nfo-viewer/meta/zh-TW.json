@@ -1,0 +1,4 @@
+{
+  "name": "NFO 檢視器",
+  "description": "線上開啟 NFO 和 DIZ 檔案，自動偵測 CP437、UTF-8 和 UTF-16 編碼。以等寬字型保留 ASCII 字元畫的排版和原始間距。"
+}

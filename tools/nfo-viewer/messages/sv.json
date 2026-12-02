@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Välj fil",
+  "dropFiles": "Släpp filerna här",
+  "replaceFile": "Öppna en annan fil",
+  "working": "Läser filen…",
+  "encoding": "Teckenkodning",
+  "auto": "Automatisk",
+  "copy": "Kopiera text",
+  "copied": "Kopierat",
+  "unsupportedFile": "Välj en fil i något av formaten som anges.",
+  "invalidNfo": "Textfilen kunde inte öppnas. Försök öppna den igen.",
+  "operationFailed": "Åtgärden kunde inte slutföras. Försök igen.",
+  "empty": "Filen innehåller ingen text.",
+  "documentBody": "Textinnehåll"
+}

@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Bestand kiezen",
+  "dropFiles": "Sleep bestanden hierheen",
+  "replaceFile": "Ander bestand openen",
+  "working": "Bestand lezen…",
+  "encoding": "Codering",
+  "auto": "Automatisch",
+  "copy": "Tekst kopiëren",
+  "copied": "Gekopieerd",
+  "unsupportedFile": "Kies een bestand in een van de vermelde formaten.",
+  "invalidNfo": "Dit tekstbestand kan niet worden geopend. Probeer het opnieuw te openen.",
+  "operationFailed": "De bewerking kon niet worden voltooid. Probeer het opnieuw.",
+  "empty": "Dit bestand bevat geen tekst.",
+  "documentBody": "Tekstinhoud"
+}

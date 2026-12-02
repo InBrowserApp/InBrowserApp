@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem NFO",
+  "description": "Mở tệp NFO trực tuyến với tính năng tự nhận dạng mã hóa. Xem hình vẽ CP437 và ASCII với các ký tự có độ rộng bằng nhau hoặc đọc văn bản UTF-8 và UTF-16."
+}

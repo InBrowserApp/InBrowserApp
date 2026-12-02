@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Dosya seç",
+  "dropFiles": "Dosyaları buraya bırakın",
+  "replaceFile": "Başka bir dosya aç",
+  "working": "Dosya okunuyor…",
+  "encoding": "Kodlama",
+  "auto": "Otomatik",
+  "copy": "Metni kopyala",
+  "copied": "Kopyalandı",
+  "unsupportedFile": "Listelenen biçimlerden birinde dosya seçin.",
+  "invalidNfo": "Metin dosyası açılamadı. Yeniden açmayı deneyin.",
+  "operationFailed": "İşlem tamamlanamadı. Yeniden deneyin.",
+  "empty": "Bu dosya metin içermiyor.",
+  "documentBody": "Metin içeriği"
+}

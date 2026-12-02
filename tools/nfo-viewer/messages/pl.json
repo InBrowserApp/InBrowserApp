@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Wybierz plik",
+  "dropFiles": "Upuść pliki tutaj",
+  "replaceFile": "Otwórz inny plik",
+  "working": "Odczytywanie pliku…",
+  "encoding": "Kodowanie",
+  "auto": "Automatyczne",
+  "copy": "Kopiuj tekst",
+  "copied": "Skopiowano",
+  "unsupportedFile": "Wybierz plik w jednym z podanych formatów.",
+  "invalidNfo": "Nie można otworzyć tego pliku tekstowego. Spróbuj otworzyć go ponownie.",
+  "operationFailed": "Nie udało się zakończyć operacji. Spróbuj ponownie.",
+  "empty": "Ten plik nie zawiera tekstu.",
+  "documentBody": "Treść tekstowa"
+}
