@@ -65,15 +65,22 @@ test("uses the viewport to keep context actions reachable at the right and botto
     offsetHeight: { value: 45 },
   })
   host.appendChild(contextPad)
+  const schedule = vi.fn(async (task: () => void) => task())
+  modeler.get.mockImplementation((name: string) =>
+    name === "scheduler" ? { schedule } : undefined
+  )
   await createModeler(host, { "Create task": "Créer une tâche" })
   expect(modeler.options).toHaveBeenCalledWith(
     expect.objectContaining({ container: host })
   )
   const listener = modeler.on.mock.calls.find(([events]) =>
     Array.isArray(events)
-  )?.[1]
+  )?.[2]
   listener()
-  await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()))
+  expect(schedule).toHaveBeenCalledWith(
+    expect.any(Function),
+    "bpmnEditor.contextPad"
+  )
   expect(contextPad.style.translate).toBe("-48px -21px")
 })
 

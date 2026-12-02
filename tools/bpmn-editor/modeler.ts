@@ -84,10 +84,12 @@ export async function exportXml(modeler: Pick<Modeler, "saveXML">) {
 }
 
 function keepContextPadVisible(modeler: Modeler, container: HTMLElement) {
-  let frame = 0
-  modeler.on(["contextPad.open", "canvas.viewbox.changed"], () => {
-    cancelAnimationFrame(frame)
-    frame = requestAnimationFrame(() => {
+  const scheduler = modeler.get<{
+    schedule(task: () => void, id: string): Promise<unknown>
+  }>("scheduler")
+  // Use the modeler's scheduler so the native position is written first.
+  modeler.on(["contextPad.open", "canvas.viewbox.changed"], 500, () => {
+    void scheduler.schedule(() => {
       const pad = container.querySelector<HTMLElement>(".djs-context-pad.open")
       if (!pad) return
       const x = padOffset(
@@ -101,9 +103,8 @@ function keepContextPadVisible(modeler: Modeler, container: HTMLElement) {
         container.clientHeight
       )
       pad.style.translate = `${x}px ${y}px`
-    })
+    }, "bpmnEditor.contextPad")
   })
-  modeler.on("diagram.destroy", () => cancelAnimationFrame(frame))
 }
 
 function padOffset(position: number, size: number, available: number) {
