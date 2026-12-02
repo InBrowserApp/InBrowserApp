@@ -92,7 +92,7 @@ export function buildPrintDocument(
     @page { margin: 12mm; }
     body { font: 14px system-ui, sans-serif; color: #151515; max-width: 182mm; margin: auto; }
     h1 { font-size: 20px; margin: 0 0 3mm; }
-    h2 { font-size: 16px; }
+    h2 { font-size: 16px; break-after: avoid; }
     p { margin: 0 0 4mm; }
     section { break-inside: avoid; }
     svg { display: block; height: auto; max-width: 100%; max-height: 150mm; }
