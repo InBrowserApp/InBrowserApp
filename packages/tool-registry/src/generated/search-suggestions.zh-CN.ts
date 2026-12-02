@@ -1703,6 +1703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "卡诺图化简工具",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "Keccak 哈希文本或文件",
     slug: "keccak-hash-text-or-file",

@@ -31282,6 +31282,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "karnaugh-map-solver",
+    language: "ar",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "de",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "en",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "es",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "fr",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "he",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "hi",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "id",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "it",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "ja",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "ko",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "ms",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "nl",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "no",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "pl",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "pt",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "ru",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "sv",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "th",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "tr",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "vi",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "zh-CN",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "zh-TW",
+  },
+  {
     slug: "keccak-hash-text-or-file",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Semplificatore di mappe di Karnaugh",
+  "description": "Modifica una tabella di verità o una mappa di Karnaugh da due a quattro variabili. Raggruppa 0, 1 e valori indifferenti, poi copia l’espressione booleana minima in forma SOP o POS."
+}

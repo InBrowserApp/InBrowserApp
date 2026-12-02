@@ -1,0 +1,22 @@
+{
+  "variables": "Pemboleh ubah",
+  "form": "Bentuk ungkapan",
+  "sop": "Jumlah hasil darab",
+  "pos": "Darab hasil tambah",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "undo": "Buat asal",
+  "result": "Ungkapan ringkas",
+  "map": "Peta Karnaugh",
+  "table": "Jadual kebenaran",
+  "cycle": "Pilih keluaran untuk menukarkan nilainya mengikut turutan 0, 1 dan X (nilai bebas).",
+  "groups": "Kumpulan",
+  "groupRows": "Baris yang diserlahkan",
+  "group": "Serlahkan kumpulan {term}",
+  "output": "Keluaran",
+  "cell": "Baris {index}, keluaran {value}",
+  "dontCare": "X (nilai bebas)",
+  "copy": "Salin ungkapan",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

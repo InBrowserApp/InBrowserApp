@@ -1,0 +1,22 @@
+{
+  "variables": "Variabelen",
+  "form": "Vorm van de uitdrukking",
+  "sop": "Som van producten",
+  "pos": "Product van sommen",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "undo": "Ongedaan maken",
+  "result": "Vereenvoudigde uitdrukking",
+  "map": "Karnaughkaart",
+  "table": "Waarheidstabel",
+  "cycle": "Kies een uitvoerwaarde om te wisselen tussen 0, 1 en X (vrije waarde).",
+  "groups": "Groepen",
+  "groupRows": "Gemarkeerde rijen",
+  "group": "Groep {term} markeren",
+  "output": "Uitvoer",
+  "cell": "Rij {index}, uitvoer {value}",
+  "dontCare": "X (vrije waarde)",
+  "copy": "Uitdrukking kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

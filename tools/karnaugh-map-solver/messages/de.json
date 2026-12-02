@@ -1,0 +1,22 @@
+{
+  "variables": "Variablen",
+  "form": "Ausdrucksform",
+  "sop": "Summe von Produkten",
+  "pos": "Produkt von Summen",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "undo": "Rückgängig",
+  "result": "Vereinfachter Ausdruck",
+  "map": "Karnaugh-Diagramm",
+  "table": "Wahrheitstabelle",
+  "cycle": "Wählen Sie einen Ausgabewert, um zwischen 0, 1 und X (Don't Care) zu wechseln.",
+  "groups": "Gruppen",
+  "groupRows": "Hervorgehobene Zeilen",
+  "group": "Gruppe {term} hervorheben",
+  "output": "Ausgabe",
+  "cell": "Zeile {index}, Ausgabe {value}",
+  "dontCare": "X (Don't Care)",
+  "copy": "Ausdruck kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

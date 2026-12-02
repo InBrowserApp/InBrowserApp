@@ -1,0 +1,4 @@
+{
+  "name": "Forenkling med Karnaugh-diagram",
+  "description": "Rediger en sannhetstabell eller et Karnaugh-diagram for to til fire variabler. Grupper nuller, enere og valgfrie verdier for å finne og kopiere et minimalt boolsk uttrykk på SOP- eller POS-form."
+}

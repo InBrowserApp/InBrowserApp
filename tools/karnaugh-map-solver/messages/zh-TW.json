@@ -1,0 +1,22 @@
+{
+  "variables": "變數",
+  "form": "表示式形式",
+  "sop": "乘積之和",
+  "pos": "和項之積",
+  "example": "載入範例",
+  "clear": "清除",
+  "undo": "復原",
+  "result": "化簡後的表示式",
+  "map": "卡諾圖",
+  "table": "真值表",
+  "cycle": "選取輸出儲存格，可依序切換 0、1 和 X（無關項）。",
+  "groups": "群組",
+  "groupRows": "醒目標示的列編號",
+  "group": "醒目標示群組 {term}",
+  "output": "輸出",
+  "cell": "第 {index} 列，輸出為 {value}",
+  "dontCare": "X（無關項）",
+  "copy": "複製表示式",
+  "copied": "已複製",
+  "copyFailed": "複製失敗"
+}

@@ -1,0 +1,22 @@
+{
+  "variables": "变量数",
+  "form": "表达式形式",
+  "sop": "积之和",
+  "pos": "和之积",
+  "example": "加载示例",
+  "clear": "清空",
+  "undo": "撤销",
+  "result": "化简后的表达式",
+  "map": "卡诺图",
+  "table": "真值表",
+  "cycle": "选择一个输出，在 0、1 和 X（无关项）之间切换。",
+  "groups": "分组",
+  "groupRows": "高亮显示的行",
+  "group": "高亮显示分组 {term}",
+  "output": "输出",
+  "cell": "第 {index} 行，输出 {value}",
+  "dontCare": "X（无关项）",
+  "copy": "复制表达式",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}

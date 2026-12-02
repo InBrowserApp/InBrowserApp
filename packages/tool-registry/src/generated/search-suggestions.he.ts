@@ -1703,6 +1703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "מחשבון מפות קרנו",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "האש Keccak טקסט או קובץ",
     slug: "keccak-hash-text-or-file",

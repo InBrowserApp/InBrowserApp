@@ -1,0 +1,22 @@
+{
+  "variables": "Variables",
+  "form": "Expression form",
+  "sop": "Sum of products",
+  "pos": "Product of sums",
+  "example": "Load example",
+  "clear": "Clear",
+  "undo": "Undo",
+  "result": "Simplified expression",
+  "map": "Karnaugh map",
+  "table": "Truth table",
+  "cycle": "Select an output to cycle through 0, 1, and X (don't care).",
+  "groups": "Groups",
+  "groupRows": "Highlighted rows",
+  "group": "Highlight group {term}",
+  "output": "Output",
+  "cell": "Row {index}, output {value}",
+  "dontCare": "X (don't care)",
+  "copy": "Copy expression",
+  "copied": "Copied",
+  "copyFailed": "Copy failed"
+}
