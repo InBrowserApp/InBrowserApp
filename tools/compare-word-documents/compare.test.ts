@@ -74,6 +74,45 @@ it("keeps surrounding words in Chinese when a phrase changes", async () => {
   })
 })
 
+it("matches accepted text after tracked deletions of a row, cell, and paragraph break", async () => {
+  const tracked = docx(`
+    <w:p><w:pPr><w:rPr><w:del w:id="1"/></w:rPr></w:pPr>
+      <w:r><w:t xml:space="preserve">This line </w:t></w:r>
+    </w:p>
+    ${paragraph("continues.")}
+    <w:tbl>
+      <w:tr><w:trPr><w:del w:id="2"/></w:trPr><w:tc>${paragraph("Deleted row")}</w:tc></w:tr>
+      <w:tr>
+        <w:tc><w:tcPr><w:cellDel w:id="3"/></w:tcPr>${paragraph("Deleted cell")}</w:tc>
+        <w:tc>${paragraph("Kept cell")}</w:tc>
+      </w:tr>
+    </w:tbl>
+  `)
+  const accepted = docx(`${paragraph("This line continues.")}
+    <w:tbl><w:tr><w:tc>${paragraph("Kept cell")}</w:tc></w:tr></w:tbl>`)
+  await expect(compareFiles(tracked, accepted)).resolves.toEqual({
+    kind: "same",
+  })
+})
+
+it("follows the document relationship to a renamed internal part", async () => {
+  const bytes = zipSync({
+    "_rels/.rels":
+      strToU8(`<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+      <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/main.xml"/>
+    </Relationships>`),
+    "word/main.xml": strToU8(
+      `<w:document xmlns:w="${wordNamespace}"><w:body>${paragraph("Main text")}</w:body></w:document>`
+    ),
+    "word/document.xml": strToU8(
+      `<w:document xmlns:w="${wordNamespace}"><w:body>${paragraph("Unused part")}</w:body></w:document>`
+    ),
+  })
+  await expect(
+    readDocx(new File([bytes.slice().buffer], "renamed.docx"))
+  ).resolves.toBe("Main text")
+})
+
 it("distinguishes matching text, unreadable files, and documents without text", async () => {
   const same = docx(paragraph("Same body"))
   await expect(compareFiles(same, same)).resolves.toEqual({ kind: "same" })

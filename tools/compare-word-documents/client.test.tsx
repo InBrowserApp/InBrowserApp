@@ -28,7 +28,7 @@ afterEach(() => {
 
 function openFiles() {
   vi.stubGlobal("Worker", TestWorker)
-  const { container } = render(<Client messages={messages} />)
+  const { container, unmount } = render(<Client messages={messages} />)
   const inputs =
     container.querySelectorAll<HTMLInputElement>('input[type="file"]')
   const button = screen.getByRole<HTMLButtonElement>("button", {
@@ -44,7 +44,7 @@ function openFiles() {
   expect(button.disabled).toBe(true)
   select(1, revised)
   expect(button.disabled).toBe(false)
-  return { original, revised, button, select, container }
+  return { original, revised, button, select, container, unmount }
 }
 
 it("shows wording changes and clears the result when either file is replaced", () => {
@@ -63,6 +63,12 @@ it("shows wording changes and clears the result when either file is replaced", (
     ],
   })
   expect(worker.terminate).toHaveBeenCalledOnce()
+  expect(container.querySelector("del bdi.sr-only")?.textContent).toContain(
+    messages.removed
+  )
+  expect(container.querySelector("ins bdi.sr-only")?.textContent).toContain(
+    messages.added
+  )
   expect(container.querySelector("del")?.textContent).toContain("Friday")
   expect(container.querySelector("ins")?.textContent).toContain("Monday")
   select(1, new File([], "Next.docx"))
@@ -79,6 +85,8 @@ it("keeps files on failure and ignores obsolete results", () => {
   expect(screen.getByRole("status").textContent).toBe("")
 
   fireEvent.click(button)
+  old.finish({ kind: "same" })
+  expect(screen.getByRole("status").textContent).toBe(messages.working)
   TestWorker.instances[1]!.finish({ kind: "invalid", name: "Next.docx" })
   expect(screen.getByRole("alert").textContent).toContain("Next.docx")
   expect(screen.getByText("Original.docx")).toBeTruthy()
@@ -87,4 +95,13 @@ it("keeps files on failure and ignores obsolete results", () => {
   fireEvent.click(button)
   TestWorker.instances[2]!.finish({ kind: "same" })
   expect(screen.getByRole("status").textContent).toBe(messages.same)
+})
+
+it("discards comparison results after leaving the tool", () => {
+  const { button, unmount } = openFiles()
+  fireEvent.click(button)
+  const worker = TestWorker.instances[0]!
+  unmount()
+  worker.finish({ kind: "same" })
+  expect(worker.terminate).toHaveBeenCalledOnce()
 })

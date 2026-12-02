@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useRef, useState, type RefObject } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Alert, AlertTitle } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -16,6 +16,12 @@ const addedStyle =
 const removedStyle =
   "bg-rose-100 text-rose-950 line-through dark:bg-rose-950 dark:text-rose-100"
 
+function stopWorker(worker: RefObject<Worker | null>) {
+  const active = worker.current
+  worker.current = null
+  active?.terminate()
+}
+
 function Differences({
   parts,
   m,
@@ -32,7 +38,7 @@ function Differences({
           <span className={removedStyle}>{m.removed}</span>
         </div>
         <div
-          className="leading-relaxed wrap-anywhere whitespace-pre-wrap"
+          className="leading-relaxed wrap-anywhere whitespace-pre-wrap [unicode-bidi:plaintext]"
           dir="auto"
         >
           {parts.map(({ added, removed, value }, index) => {
@@ -43,9 +49,7 @@ function Differences({
                   key={index}
                   className={added ? addedStyle : removedStyle}
                 >
-                  <span className="sr-only">
-                    {added ? m.added : m.removed}{" "}
-                  </span>
+                  <bdi className="sr-only">{added ? m.added : m.removed} </bdi>
                   {value}
                 </Change>
               )
@@ -69,11 +73,10 @@ export default function Client({ messages: m }: { messages: Messages }) {
   const working = state?.kind === "working"
   const hasFiles = Boolean(original && revised)
 
-  useEffect(() => () => worker.current?.terminate(), [])
+  useEffect(() => () => stopWorker(worker), [])
 
   function selectFile(side: 0 | 1, file: File) {
-    worker.current?.terminate()
-    worker.current = null
+    stopWorker(worker)
     setFiles(([previousOriginal, previousRevised]) =>
       side === 0 ? [file, previousRevised] : [previousOriginal, file]
     )
@@ -82,16 +85,14 @@ export default function Client({ messages: m }: { messages: Messages }) {
 
   function compare() {
     if (!original || !revised || worker.current) return
-    let active: Worker | undefined
     try {
-      active = new Worker(new URL("./worker.ts", import.meta.url), {
+      const active = new Worker(new URL("./worker.ts", import.meta.url), {
         type: "module",
       })
       worker.current = active
       const finish = (result: Result) => {
         if (worker.current !== active) return
-        worker.current.terminate()
-        worker.current = null
+        stopWorker(worker)
         setState(result)
       }
       active.onmessage = (event: MessageEvent<Result>) => finish(event.data)
@@ -99,8 +100,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
       setState({ kind: "working" })
       active.postMessage([original, revised])
     } catch {
-      active?.terminate()
-      worker.current = null
+      stopWorker(worker)
       setState({ kind: "failed" })
     }
   }
