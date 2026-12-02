@@ -43,6 +43,8 @@ export function readFen(input: string): Position | null {
     full = "1",
     extra,
   ] = input.trim().split(/\s+/)
+  const halfmove = Number(half)
+  const fullmove = Number(full)
   if (
     extra !== undefined ||
     (turn !== "w" && turn !== "r" && turn !== "b") ||
@@ -50,9 +52,8 @@ export function readFen(input: string): Position | null {
     flagTwo !== "-" ||
     !/^\d+$/.test(half) ||
     !/^\d+$/.test(full) ||
-    !Number.isSafeInteger(Number(half)) ||
-    !Number.isSafeInteger(Number(full)) ||
-    Number(full) < 1
+    !Number.isSafeInteger(halfmove) ||
+    !Number.isSafeInteger(fullmove)
   )
     return null
   const ranks = board.split("/")
@@ -63,7 +64,7 @@ export function readFen(input: string): Position | null {
     const row: Position["squares"] = []
     for (const symbol of rank) {
       if (/^[1-9]$/.test(symbol)) {
-        for (let count = Number(symbol); count > 0; count--) row.push(null)
+        row.push(...Array<null>(Number(symbol)).fill(null))
       } else {
         const piece = ALIASES[symbol] ?? symbol
         if (!Object.hasOwn(GLYPHS, piece)) return null
@@ -76,8 +77,8 @@ export function readFen(input: string): Position | null {
   return {
     squares,
     side: turn === "b" ? "black" : "red",
-    halfmove: Number(half),
-    fullmove: Number(full),
+    halfmove,
+    fullmove,
   }
 }
 

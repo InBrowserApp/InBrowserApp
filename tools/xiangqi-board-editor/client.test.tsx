@@ -107,6 +107,14 @@ test("recovers from invalid FEN and exports the board in its current orientation
   render(<XiangqiBoardEditor messages={messages} />)
   const fen = screen.getByLabelText<HTMLTextAreaElement>("FEN")
   const opening = fen.value
+  click(messages.loadFen)
+  expect((button(messages.undo) as HTMLButtonElement).disabled).toBe(true)
+  fireEvent.change(fen, {
+    target: { value: ` ${opening.replaceAll("N", "H")} ` },
+  })
+  click(messages.loadFen)
+  expect(fen.value).toBe(opening)
+  expect((button(messages.undo) as HTMLButtonElement).disabled).toBe(true)
   fireEvent.change(fen, { target: { value: "invalid" } })
   click(messages.loadFen)
   expect(screen.getByRole("alert").textContent).toContain(messages.invalidFen)

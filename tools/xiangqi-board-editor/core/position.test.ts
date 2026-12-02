@@ -16,6 +16,13 @@ test("preserves valid fields and canonicalizes the horse and elephant aliases", 
 })
 
 test.each([
+  "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 0",
+  "9/n3a3P/1P1a1k1c1/2N3n2/9/P3P1BcP/1r1C2C2/2p3RR1/1p1K2p2/p3r1B2 w - - 0 0",
+])("round-trips a zero fullmove count from a CCBridge FEN", (fen) => {
+  expect(writeFen(readFen(fen)!)).toBe(fen)
+})
+
+test.each([
   "",
   `${emptyBoard} w - - 0 1 extra`,
   `${emptyBoard} x - - 0 1`,
@@ -25,7 +32,7 @@ test.each([
   `${emptyBoard} w - - 0 1x`,
   `${emptyBoard} w - - 9007199254740992 1`,
   `${emptyBoard} w - - 0 9007199254740992`,
-  `${emptyBoard} w - - 0 0`,
+  `${emptyBoard} w - - 0 -1`,
   "9/9/9/9/9/9/9/9/99/9",
   "9/9/9/9/9/9/9/9/9/8",
   "9/9/9/9/9/9/9/9/9/8Q",

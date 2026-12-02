@@ -59,7 +59,7 @@ export default function XiangqiBoardEditor({
       setFenError(true)
       return
     }
-    edit(next)
+    if (writeFen(next) !== fen) edit(next)
     discardDraft()
   }
 
@@ -91,45 +91,34 @@ export default function XiangqiBoardEditor({
 
   return (
     <div className="grid min-w-0 gap-4 rounded-2xl border bg-card p-3 shadow-sm sm:p-5">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-2">
-          <Button
-            type="button"
-            size="sm"
-            variant="outline"
-            onClick={() => edit(START)}
-          >
-            <RotateCcw aria-hidden="true" />
-            {messages.start}
-          </Button>
-          <Button
-            type="button"
-            size="sm"
-            variant="outline"
-            onClick={() => edit(EMPTY)}
-          >
-            <Trash2 aria-hidden="true" />
-            {messages.clear}
-          </Button>
-          <Button
-            type="button"
-            size="sm"
-            variant="outline"
-            disabled={history.length === 1}
-            onClick={undo}
-          >
-            <Undo2 aria-hidden="true" />
-            {messages.undo}
-          </Button>
-        </div>
+      <div className="flex flex-wrap items-center gap-2">
         <Button
           type="button"
           size="sm"
           variant="outline"
-          onClick={() => setFlipped((value) => !value)}
+          onClick={() => edit(START)}
         >
-          <RotateCw aria-hidden="true" />
-          {messages.flip}
+          <RotateCcw aria-hidden="true" />
+          {messages.start}
+        </Button>
+        <Button
+          type="button"
+          size="sm"
+          variant="outline"
+          onClick={() => edit(EMPTY)}
+        >
+          <Trash2 aria-hidden="true" />
+          {messages.clear}
+        </Button>
+        <Button
+          type="button"
+          size="sm"
+          variant="outline"
+          disabled={history.length === 1}
+          onClick={undo}
+        >
+          <Undo2 aria-hidden="true" />
+          {messages.undo}
         </Button>
       </div>
 
@@ -151,6 +140,14 @@ export default function XiangqiBoardEditor({
             >
               <Download aria-hidden="true" />
               {messages.downloadPng}
+            </Button>
+            <Button
+              type="button"
+              variant="outline"
+              onClick={() => setFlipped((value) => !value)}
+            >
+              <RotateCw aria-hidden="true" />
+              {messages.flip}
             </Button>
             {pngError && (
               <p role="alert" className="text-sm text-destructive">
