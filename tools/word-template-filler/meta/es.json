@@ -1,0 +1,4 @@
+{
+  "name": "Rellenar plantillas de Word",
+  "description": "Rellena una plantilla de Word con datos de un CSV. Genera un DOCX editable por fila y descarga todos los documentos en un ZIP desde tu navegador."
+}

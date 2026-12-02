@@ -1,0 +1,4 @@
+{
+  "name": "Word 模板填充工具",
+  "description": "用 CSV 数据填充 Word 模板，为每行生成一份可编辑的 DOCX，并打包下载为 ZIP。整个过程在浏览器中完成。"
+}

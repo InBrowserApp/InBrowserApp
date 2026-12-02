@@ -1,0 +1,19 @@
+{
+  "template": "Modèle Word",
+  "data": "Données du CSV",
+  "chooseTemplate": "Choisir un modèle Word",
+  "chooseData": "Choisir un fichier CSV",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Ou déposez-le ici",
+  "generate": "Générer les fichiers Word",
+  "working": "Préparation des documents…",
+  "progress": "{done} sur {total} documents créés.",
+  "ready": "Les fichiers Word sont prêts",
+  "download": "Télécharger le ZIP",
+  "invalidTemplate": "Impossible de lire le modèle. Choisissez un fichier DOCX non chiffré.",
+  "noPlaceholders": "Ajoutez un champ à remplir, par exemple {{Name}}, dans le modèle Word.",
+  "unsupportedPlaceholders": "Insérez les champs à remplir dans des paragraphes, tableaux, en-têtes ou pieds de page.",
+  "invalidCsv": "Impossible de lire le CSV. Utilisez un CSV encodé en UTF-8 avec des noms de colonnes distincts et le même nombre de cellules sur chaque ligne.",
+  "missingFields": "Ajoutez les colonnes manquantes au CSV ({fields}).",
+  "failed": "Impossible de créer les fichiers Word. Vérifiez les fichiers fournis ou essayez avec moins de lignes."
+}

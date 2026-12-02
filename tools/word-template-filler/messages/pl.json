@@ -1,0 +1,19 @@
+{
+  "template": "Szablon Word",
+  "data": "Dane CSV",
+  "chooseTemplate": "Wybierz szablon Word",
+  "chooseData": "Wybierz plik CSV",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść plik tutaj",
+  "generate": "Utwórz pliki Word",
+  "working": "Przygotowywanie dokumentów…",
+  "progress": "Utworzone dokumenty ({done} z {total}).",
+  "ready": "Pliki Word są gotowe.",
+  "download": "Pobierz ZIP",
+  "invalidTemplate": "Nie udało się odczytać szablonu. Wybierz niezaszyfrowany plik DOCX.",
+  "noPlaceholders": "Dodaj w szablonie Word symbol zastępczy, na przykład {{Name}}.",
+  "unsupportedPlaceholders": "Umieszczaj symbole zastępcze tekstu w akapitach, tabelach, nagłówkach lub stopkach.",
+  "invalidCsv": "Nie udało się odczytać pliku CSV. Użyj pliku CSV w kodowaniu UTF-8 z unikatowymi nazwami kolumn i taką samą liczbą komórek w każdym wierszu.",
+  "missingFields": "Dodaj brakujące kolumny w pliku CSV ({fields}).",
+  "failed": "Nie udało się utworzyć plików Word. Sprawdź pliki wejściowe lub spróbuj użyć mniejszej liczby wierszy."
+}

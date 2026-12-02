@@ -1,0 +1,19 @@
+{
+  "template": "Plantilla de Word",
+  "data": "Datos del CSV",
+  "chooseTemplate": "Elegir plantilla de Word",
+  "chooseData": "Elegir archivo CSV",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "O arrástralo aquí",
+  "generate": "Generar archivos de Word",
+  "working": "Preparando documentos…",
+  "progress": "{done} de {total} documentos creados.",
+  "ready": "Los archivos de Word están listos",
+  "download": "Descargar ZIP",
+  "invalidTemplate": "No se pudo leer la plantilla. Elige un archivo DOCX sin cifrar.",
+  "noPlaceholders": "Añade a la plantilla de Word un marcador de posición de texto como {{Name}}.",
+  "unsupportedPlaceholders": "Usa los marcadores de posición de texto en párrafos, tablas, encabezados o pies de página.",
+  "invalidCsv": "No se pudo leer el CSV. Usa un archivo CSV codificado en UTF-8, con nombres de columna únicos y el mismo número de celdas en cada fila.",
+  "missingFields": "Añade al CSV las columnas que faltan ({fields}).",
+  "failed": "No se pudieron crear los archivos de Word. Revisa los archivos de entrada o prueba con menos filas."
+}

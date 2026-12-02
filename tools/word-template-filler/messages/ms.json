@@ -1,0 +1,19 @@
+{
+  "template": "Templat Word",
+  "data": "Data CSV",
+  "chooseTemplate": "Pilih templat Word",
+  "chooseData": "Pilih fail CSV",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini",
+  "generate": "Hasilkan fail Word",
+  "working": "Sedang menyediakan dokumen…",
+  "progress": "{done} daripada {total} dokumen telah dihasilkan.",
+  "ready": "Fail Word sudah sedia",
+  "download": "Muat turun ZIP",
+  "invalidTemplate": "Templat tidak dapat dibaca. Pilih fail DOCX yang tidak disulitkan.",
+  "noPlaceholders": "Tambah penanda teks seperti {{Name}} pada templat Word.",
+  "unsupportedPlaceholders": "Letakkan penanda teks dalam perenggan, jadual, pengepala atau pengaki.",
+  "invalidCsv": "CSV tidak dapat dibaca. Gunakan CSV berkod UTF-8 dengan nama lajur yang unik dan bilangan sel yang sama dalam setiap baris.",
+  "missingFields": "Tambah lajur yang tiada dalam CSV ({fields}).",
+  "failed": "Fail Word tidak dapat dihasilkan. Semak fail yang dipilih atau cuba gunakan bilangan baris yang lebih kecil."
+}

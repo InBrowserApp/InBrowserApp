@@ -59710,6 +59710,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "word-template-filler",
+    language: "ar",
+  },
+  {
+    slug: "word-template-filler",
+    language: "de",
+  },
+  {
+    slug: "word-template-filler",
+    language: "en",
+  },
+  {
+    slug: "word-template-filler",
+    language: "es",
+  },
+  {
+    slug: "word-template-filler",
+    language: "fr",
+  },
+  {
+    slug: "word-template-filler",
+    language: "he",
+  },
+  {
+    slug: "word-template-filler",
+    language: "hi",
+  },
+  {
+    slug: "word-template-filler",
+    language: "id",
+  },
+  {
+    slug: "word-template-filler",
+    language: "it",
+  },
+  {
+    slug: "word-template-filler",
+    language: "ja",
+  },
+  {
+    slug: "word-template-filler",
+    language: "ko",
+  },
+  {
+    slug: "word-template-filler",
+    language: "ms",
+  },
+  {
+    slug: "word-template-filler",
+    language: "nl",
+  },
+  {
+    slug: "word-template-filler",
+    language: "no",
+  },
+  {
+    slug: "word-template-filler",
+    language: "pl",
+  },
+  {
+    slug: "word-template-filler",
+    language: "pt",
+  },
+  {
+    slug: "word-template-filler",
+    language: "ru",
+  },
+  {
+    slug: "word-template-filler",
+    language: "sv",
+  },
+  {
+    slug: "word-template-filler",
+    language: "th",
+  },
+  {
+    slug: "word-template-filler",
+    language: "tr",
+  },
+  {
+    slug: "word-template-filler",
+    language: "vi",
+  },
+  {
+    slug: "word-template-filler",
+    language: "zh-CN",
+  },
+  {
+    slug: "word-template-filler",
+    language: "zh-TW",
+  },
+  {
     slug: "work-hours-calculator",
     language: "ar",
   },

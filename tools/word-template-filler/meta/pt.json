@@ -1,0 +1,4 @@
+{
+  "name": "Preencher modelos do Word",
+  "description": "Preencha um modelo do Word com dados de um CSV. Crie um DOCX editável por linha e baixe todos os documentos em um ZIP pelo navegador."
+}

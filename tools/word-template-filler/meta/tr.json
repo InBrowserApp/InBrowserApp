@@ -1,0 +1,4 @@
+{
+  "name": "Word Şablonu Doldur",
+  "description": "Word şablonunu CSV verileriyle doldurun. Her satır için düzenlenebilir bir DOCX oluşturun ve tüm dosyaları tarayıcınızdan tek bir ZIP olarak indirin."
+}

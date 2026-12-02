@@ -3248,6 +3248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wkt-geojson-converter",
   },
   {
+    category: "document",
+    name: "Pengisi Templat Word",
+    slug: "word-template-filler",
+  },
+  {
     category: "time",
     name: "Kalkulator Jam Bekerja",
     slug: "work-hours-calculator",

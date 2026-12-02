@@ -1,0 +1,4 @@
+{
+  "name": "Compila modelli Word",
+  "description": "Compila un modello Word con i dati di un CSV. Crea un DOCX modificabile per ogni riga e scarica tutti i documenti in uno ZIP dal browser."
+}

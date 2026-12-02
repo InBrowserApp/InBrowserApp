@@ -1,0 +1,19 @@
+{
+  "template": "Word-mal",
+  "data": "CSV-data",
+  "chooseTemplate": "Velg en Word-mal",
+  "chooseData": "Velg en CSV-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp filen her",
+  "generate": "Opprett Word-filer",
+  "working": "Klargjør dokumentene …",
+  "progress": "Har opprettet {done} av {total} dokumenter.",
+  "ready": "Word-filene er klare.",
+  "download": "Last ned ZIP",
+  "invalidTemplate": "Kunne ikke lese malen. Velg en ukryptert DOCX-fil.",
+  "noPlaceholders": "Legg til en plassholder for tekst, for eksempel {{Name}}, i Word-malen.",
+  "unsupportedPlaceholders": "Bruk plassholdere for tekst i avsnitt, tabeller, topptekster eller bunntekster.",
+  "invalidCsv": "Kunne ikke lese CSV-filen. Bruk en CSV-fil kodet i UTF-8 med unike kolonnenavn og like mange celler i hver rad.",
+  "missingFields": "Legg til CSV-kolonnene som mangler ({fields}).",
+  "failed": "Kunne ikke opprette Word-filene. Kontroller filene eller prøv med færre rader."
+}

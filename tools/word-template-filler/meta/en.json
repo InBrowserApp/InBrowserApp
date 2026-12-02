@@ -1,0 +1,4 @@
+{
+  "name": "Word Template Filler",
+  "description": "Fill a Word template from CSV data. Create one editable DOCX per row and download the batch as a ZIP, right in your browser."
+}

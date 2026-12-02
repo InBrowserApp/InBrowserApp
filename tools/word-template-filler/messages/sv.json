@@ -1,0 +1,19 @@
+{
+  "template": "Word-mall",
+  "data": "CSV-data",
+  "chooseTemplate": "Välj en Word-mall",
+  "chooseData": "Välj en CSV-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp filen här",
+  "generate": "Skapa Word-filer",
+  "working": "Förbereder dokument…",
+  "progress": "{done} av {total} dokument har skapats.",
+  "ready": "Word-filerna är klara.",
+  "download": "Ladda ner ZIP",
+  "invalidTemplate": "Det gick inte att läsa mallen. Välj en okrypterad DOCX-fil.",
+  "noPlaceholders": "Lägg till en platshållare för text, till exempel {{Name}}, i Word-mallen.",
+  "unsupportedPlaceholders": "Använd platshållare för text i stycken, tabeller, sidhuvuden eller sidfötter.",
+  "invalidCsv": "Det gick inte att läsa CSV-filen. Använd en UTF-8-kodad CSV-fil med unika kolumnnamn och lika många celler på varje rad.",
+  "missingFields": "Lägg till de CSV-kolumner som saknas ({fields}).",
+  "failed": "Det gick inte att skapa Word-filerna. Kontrollera underlaget eller prova med färre rader."
+}

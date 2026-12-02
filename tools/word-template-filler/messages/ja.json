@@ -1,0 +1,19 @@
+{
+  "template": "Wordテンプレート",
+  "data": "CSVデータ",
+  "chooseTemplate": "Wordテンプレートを選択",
+  "chooseData": "CSVファイルを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "またはここにドロップ",
+  "generate": "Wordファイルを生成",
+  "working": "文書を準備中…",
+  "progress": "{total}件中{done}件の文書を作成しました。",
+  "ready": "Wordファイルの準備ができました",
+  "download": "ZIPをダウンロード",
+  "invalidTemplate": "テンプレートを読み込めませんでした。暗号化されていないDOCXファイルを選択してください。",
+  "noPlaceholders": "Wordテンプレートに{{Name}}のようなテキストのプレースホルダーを追加してください。",
+  "unsupportedPlaceholders": "テキストのプレースホルダーは段落、表、ヘッダー、フッターに配置してください。",
+  "invalidCsv": "CSVを読み込めませんでした。UTF-8のCSVを使用し、列名が重複せず、各行のセル数が同じであることを確認してください。",
+  "missingFields": "不足しているCSV列（{fields}）を追加してください。",
+  "failed": "Wordファイルを作成できませんでした。入力内容を確認するか、行数を減らしてお試しください。"
+}
