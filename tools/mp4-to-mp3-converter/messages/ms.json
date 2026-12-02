@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Pilih video MP4",
+  "changeFile": "Gantikan video",
+  "dropHint": "atau seret dan lepaskan video di sini",
+  "privacy": "Video anda kekal pada peranti ini.",
+  "convert": "Tukar kepada MP3",
+  "converting": "Menukar kepada MP3…",
+  "cancel": "Batal",
+  "ready": "MP3 sedia dimuat turun",
+  "preview": "Pratonton audio yang diekstrak",
+  "download": "Muat turun MP3",
+  "noAudio": "Video ini tiada trek audio. Pilih video yang mempunyai bunyi.",
+  "failed": "Video ini tidak dapat ditukar. Cuba fail MP4 atau M4V yang lain."
+}

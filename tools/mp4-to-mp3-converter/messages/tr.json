@@ -1,0 +1,14 @@
+{
+  "chooseFile": "MP4 videosu seç",
+  "changeFile": "Videoyu değiştir",
+  "dropHint": "veya videoyu buraya bırakın",
+  "privacy": "Videonuz bu cihazda kalır.",
+  "convert": "MP3'e dönüştür",
+  "converting": "MP3'e dönüştürülüyor…",
+  "cancel": "İptal",
+  "ready": "MP3 hazır",
+  "preview": "Çıkarılan sesi dinle",
+  "download": "MP3 indir",
+  "noAudio": "Bu videoda ses izi yok. Ses içeren bir video seçin.",
+  "failed": "Bu video dönüştürülemedi. Başka bir MP4 veya M4V dosyası deneyin."
+}

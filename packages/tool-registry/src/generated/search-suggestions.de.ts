@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "MP4 in MP3 umwandeln",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "MSG und EMLX in EML umwandeln",
     slug: "msg-emlx-to-eml-converter",

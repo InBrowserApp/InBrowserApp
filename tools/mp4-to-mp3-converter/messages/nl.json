@@ -1,0 +1,14 @@
+{
+  "chooseFile": "MP4-video kiezen",
+  "changeFile": "Andere video kiezen",
+  "dropHint": "of sleep hier een video naartoe",
+  "privacy": "Je video blijft op dit apparaat.",
+  "convert": "Omzetten naar MP3",
+  "converting": "Bezig met omzetten naar MP3…",
+  "cancel": "Annuleren",
+  "ready": "MP3-bestand is klaar",
+  "preview": "Geëxtraheerde audio beluisteren",
+  "download": "MP3 downloaden",
+  "noAudio": "Deze video bevat geen audiospoor. Kies een video met geluid.",
+  "failed": "De video kon niet worden omgezet. Probeer een ander MP4- of M4V-bestand."
+}

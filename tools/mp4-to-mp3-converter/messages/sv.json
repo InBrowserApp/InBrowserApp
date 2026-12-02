@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Välj MP4-video",
+  "changeFile": "Byt video",
+  "dropHint": "eller släpp en video här",
+  "privacy": "Videon stannar på den här enheten.",
+  "convert": "Konvertera till MP3",
+  "converting": "Konverterar till MP3…",
+  "cancel": "Avbryt",
+  "ready": "MP3-filen är klar",
+  "preview": "Lyssna på det extraherade ljudet",
+  "download": "Ladda ned MP3",
+  "noAudio": "Videon saknar ljudspår. Välj en video med ljud.",
+  "failed": "Videon gick inte att konvertera. Prova med en annan MP4- eller M4V-fil."
+}

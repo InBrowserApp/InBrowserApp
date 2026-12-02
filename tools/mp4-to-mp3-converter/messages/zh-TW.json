@@ -1,0 +1,14 @@
+{
+  "chooseFile": "選擇 MP4 影片",
+  "changeFile": "更換影片",
+  "dropHint": "或將影片拖放至此",
+  "privacy": "影片會留在這部裝置上。",
+  "convert": "轉成 MP3",
+  "converting": "正在轉成 MP3…",
+  "cancel": "取消",
+  "ready": "MP3 已準備好",
+  "preview": "試聽擷取的音訊",
+  "download": "下載 MP3",
+  "noAudio": "這部影片沒有音軌。請選擇有聲音的影片。",
+  "failed": "無法轉換這部影片。請試試其他 MP4 或 M4V 檔案。"
+}

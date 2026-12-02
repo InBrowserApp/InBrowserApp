@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Wybierz film MP4",
+  "changeFile": "Zmień film",
+  "dropHint": "lub przeciągnij tutaj plik wideo",
+  "privacy": "Film pozostaje na Twoim urządzeniu.",
+  "convert": "Konwertuj na MP3",
+  "converting": "Konwertowanie na MP3…",
+  "cancel": "Anuluj",
+  "ready": "Plik MP3 jest gotowy",
+  "preview": "Odsłuch wyodrębnionego dźwięku",
+  "download": "Pobierz MP3",
+  "noAudio": "Ten film nie zawiera ścieżki audio. Wybierz film z dźwiękiem.",
+  "failed": "Nie udało się przekonwertować filmu. Spróbuj z innym plikiem MP4 lub M4V."
+}

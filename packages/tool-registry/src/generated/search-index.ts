@@ -54575,6 +54575,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mp4-to-mp3-converter",
+    category: "audio",
+    secondaryCategories: ["video"],
+    icon: "file-music",
+    tags: [
+      "mp4",
+      "mp3",
+      "m4v",
+      "video to audio",
+      "extract audio",
+      "soundtrack",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل MP4 إلى MP3",
+        description:
+          "حوّل فيديوهات MP4 وM4V إلى MP3 في متصفحك. استخرج الصوت واستمع إليه، ثم نزّل ملف MP3 على جهازك.",
+      },
+      de: {
+        name: "MP4 in MP3 umwandeln",
+        description:
+          "Wandle MP4- und M4V-Videos im Browser in MP3 um. Extrahiere die Tonspur, höre sie dir an und lade die MP3-Datei herunter.",
+      },
+      en: {
+        name: "MP4 to MP3 Converter",
+        description:
+          "Convert MP4 and M4V videos to MP3 in your browser. Extract the soundtrack, listen to the result, and download the MP3 to your device.",
+      },
+      es: {
+        name: "Convertir MP4 a MP3",
+        description:
+          "Convierte videos MP4 y M4V a MP3 en tu navegador. Extrae el audio, escucha el resultado y descarga el MP3 en tu dispositivo.",
+      },
+      fr: {
+        name: "Convertir MP4 en MP3",
+        description:
+          "Convertissez vos vidéos MP4 et M4V en MP3 dans votre navigateur. Extrayez la piste sonore, écoutez le résultat et téléchargez le MP3 sur votre appareil.",
+      },
+      he: {
+        name: "ממיר MP4 ל-MP3",
+        description:
+          "המירו סרטוני MP4 ו-M4V ל-MP3 בדפדפן. חלצו את רצועת השמע, האזינו לתוצאה והורידו את קובץ ה-MP3 למכשיר שלכם.",
+      },
+      hi: {
+        name: "MP4 से MP3 कन्वर्टर",
+        description:
+          "ब्राउज़र में MP4 और M4V वीडियो को MP3 में बदलें। वीडियो से ऑडियो निकालें, सुनें और MP3 अपने डिवाइस पर डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter MP4 ke MP3",
+        description:
+          "Konversi video MP4 dan M4V ke MP3 di browser. Ekstrak trek suara, dengarkan hasilnya, lalu unduh MP3 ke perangkat Anda.",
+      },
+      it: {
+        name: "Converti MP4 in MP3",
+        description:
+          "Converti video MP4 e M4V in MP3 nel browser. Estrai la traccia audio, ascolta il risultato e scarica il file MP3 sul tuo dispositivo.",
+      },
+      ja: {
+        name: "MP4をMP3に変換",
+        description:
+          "MP4やM4Vの動画をブラウザーでMP3に変換します。動画から音声を抽出し、試聴してからMP3を端末にダウンロードできます。",
+      },
+      ko: {
+        name: "MP4를 MP3로 변환",
+        description:
+          "브라우저에서 MP4 또는 M4V 동영상을 MP3로 변환하세요. 동영상에서 오디오를 추출해 미리 듣고, MP3 파일을 기기에 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MP4 ke MP3",
+        description:
+          "Tukar video MP4 dan M4V kepada MP3 dalam pelayar. Ekstrak trek bunyi, dengar hasilnya, kemudian muat turun MP3 ke peranti anda.",
+      },
+      nl: {
+        name: "MP4 naar MP3 converteren",
+        description:
+          "Zet MP4- en M4V-video’s in je browser om naar MP3. Haal het geluid uit de video, luister het terug en download het MP3-bestand.",
+      },
+      no: {
+        name: "Konverter MP4 til MP3",
+        description:
+          "Konverter MP4- og M4V-videoer til MP3 i nettleseren. Hent ut lydsporet, lytt til resultatet og last ned MP3-filen.",
+      },
+      pl: {
+        name: "Konwerter MP4 na MP3",
+        description:
+          "Konwertuj filmy MP4 i M4V na MP3 w przeglądarce. Wyodrębnij dźwięk, odsłuchaj wynik i pobierz plik MP3 na swoje urządzenie.",
+      },
+      pt: {
+        name: "Converter MP4 para MP3",
+        description:
+          "Converta vídeos MP4 e M4V para MP3 no navegador. Extraia a faixa de áudio, ouça o resultado e baixe o MP3 no seu dispositivo.",
+      },
+      ru: {
+        name: "Конвертер MP4 в MP3",
+        description:
+          "Конвертируйте видео MP4 и M4V в MP3 в браузере. Извлеките звук из видео, прослушайте результат и скачайте MP3 на устройство.",
+      },
+      sv: {
+        name: "MP4 till MP3-konverterare",
+        description:
+          "Konvertera MP4- och M4V-videor till MP3 i webbläsaren. Extrahera ljudet, lyssna på resultatet och ladda ned MP3-filen.",
+      },
+      th: {
+        name: "แปลง MP4 เป็น MP3",
+        description:
+          "แปลงวิดีโอ MP4 และ M4V เป็น MP3 ในเบราว์เซอร์ แยกแทร็กเสียง ฟังตัวอย่าง แล้วดาวน์โหลด MP3 ลงในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "MP4'ten MP3'e Dönüştürme",
+        description:
+          "MP4 ve M4V videolarını tarayıcınızda MP3'e dönüştürün. Videodan sesi çıkarın, sonucu dinleyin ve MP3 dosyasını cihazınıza indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi MP4 sang MP3",
+        description:
+          "Chuyển video MP4 và M4V sang MP3 ngay trong trình duyệt. Trích xuất âm thanh, nghe thử và tải tệp MP3 về thiết bị.",
+      },
+      "zh-CN": {
+        name: "MP4 转 MP3",
+        description:
+          "在浏览器中将 MP4 或 M4V 视频转为 MP3。提取视频中的音频，试听后将 MP3 下载到当前设备。",
+      },
+      "zh-TW": {
+        name: "MP4 轉 MP3",
+        description:
+          "在瀏覽器中將 MP4 或 M4V 影片轉成 MP3。擷取影片的音訊，試聽後將 MP3 下載到這部裝置。",
+      },
+    },
+  },
+  {
     slug: "msg-emlx-to-eml-converter",
     category: "document",
     icon: "mail",
