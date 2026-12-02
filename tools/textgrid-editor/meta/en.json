@@ -1,0 +1,4 @@
+{
+  "name": "TextGrid Editor",
+  "description": "Annotate speech with interval and point tiers. Open a recording and its waveform, edit labels on a timeline, and import or export Praat TextGrid files."
+}

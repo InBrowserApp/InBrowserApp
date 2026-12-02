@@ -3058,6 +3058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "music",
+    name: "TextGrid 編輯器",
+    slug: "textgrid-editor",
+  },
+  {
     category: "time",
     name: "時間差計算器",
     slug: "time-diff-calculator",

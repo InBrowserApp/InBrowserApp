@@ -1,0 +1,4 @@
+{
+  "name": "TextGrid 編輯器",
+  "description": "使用區間層和點層標註語音。開啟錄音並查看波形，在時間軸上編輯標籤，以及匯入或匯出 Praat TextGrid 檔案。"
+}

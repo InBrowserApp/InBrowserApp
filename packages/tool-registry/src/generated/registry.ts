@@ -79984,6 +79984,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["case-converter", "unicode-invisible-character-checker"],
   },
   {
+    slug: "textgrid-editor",
+    category: "music",
+    icon: "audio-lines",
+    tags: [
+      "textgrid",
+      "praat",
+      "speech annotation",
+      "phonetics",
+      "audio waveform",
+      "interval tier",
+      "point tier",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر TextGrid",
+        description:
+          "أضف تسميات إلى الكلام في مسارات للفترات والنقاط الزمنية. افتح تسجيلًا واعرض موجته الصوتية، وعدّل التسميات على الخط الزمني، واستورد ملفات Praat TextGrid أو صدّرها.",
+      },
+      de: {
+        name: "TextGrid-Editor",
+        description:
+          "Annotiere Sprachaufnahmen mit Intervall- und Punktspuren. Zeige die Wellenform an, bearbeite Beschriftungen auf der Zeitleiste und importiere oder exportiere TextGrid-Dateien für Praat.",
+      },
+      en: {
+        name: "TextGrid Editor",
+        description:
+          "Annotate speech with interval and point tiers. Open a recording and its waveform, edit labels on a timeline, and import or export Praat TextGrid files.",
+      },
+      es: {
+        name: "Editor de TextGrid",
+        description:
+          "Anota grabaciones de habla en niveles de intervalos y de puntos. Consulta la forma de onda, edita etiquetas sobre la línea de tiempo e importa o exporta archivos TextGrid de Praat.",
+      },
+      fr: {
+        name: "Éditeur TextGrid",
+        description:
+          "Annotez la parole sur des pistes d’intervalles et de points. Affichez la forme d’onde, modifiez les étiquettes sur l’axe temporel et importez ou exportez des fichiers TextGrid de Praat.",
+      },
+      he: {
+        name: "עורך TextGrid",
+        description:
+          "תייגו הקלטות דיבור בשכבות של מקטעים ונקודות זמן. פתחו הקלטה וצפו בצורת הגל שלה, ערכו תוויות על ציר הזמן וייבאו או ייצאו קובצי Praat TextGrid.",
+      },
+      hi: {
+        name: "TextGrid संपादक",
+        description:
+          "रिकॉर्डिंग खोलें, उसका वेवफ़ॉर्म देखें और ध्वनि के अंतराल व बिंदुओं को अलग-अलग लेयर में लेबल करें। टाइमलाइन पर लेबल संपादित करें और Praat TextGrid फ़ाइलें इंपोर्ट या एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Editor TextGrid",
+        description:
+          "Beri anotasi pada tuturan dengan lapisan interval dan titik. Buka rekaman untuk melihat bentuk gelombangnya, edit label pada linimasa, serta impor atau ekspor berkas Praat TextGrid.",
+      },
+      it: {
+        name: "Editor TextGrid",
+        description:
+          "Annota il parlato su livelli a intervalli e a punti. Visualizza la forma d’onda, modifica le etichette sulla linea temporale e importa o esporta file TextGrid di Praat.",
+      },
+      ja: {
+        name: "TextGridエディター",
+        description:
+          "区間層と点層を使って音声にアノテーションを付けます。録音と波形を開き、タイムライン上でラベルを編集し、Praat TextGrid ファイルを入出力できます。",
+      },
+      ko: {
+        name: "TextGrid 편집기",
+        description:
+          "구간 계층과 지점 계층으로 음성에 주석을 답니다. 녹음과 파형을 열고 시간축에서 레이블을 편집하며 Praat TextGrid 파일을 가져오거나 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting TextGrid",
+        description:
+          "Buat anotasi pertuturan dengan lapisan selang dan titik masa. Buka rakaman untuk melihat bentuk gelombangnya, sunting label pada garis masa dan import atau eksport fail Praat TextGrid.",
+      },
+      nl: {
+        name: "TextGrid-editor",
+        description:
+          "Annoteer spraak op interval- en puntlagen. Bekijk de golfvorm van een opname, bewerk labels op de tijdlijn en importeer of exporteer TextGrid-bestanden van Praat.",
+      },
+      no: {
+        name: "TextGrid-redigerer",
+        description:
+          "Annoter tale på intervallag og punktlag. Se bølgeformen til et opptak, rediger etiketter på tidslinjen og importer eller eksporter TextGrid-filer for Praat.",
+      },
+      pl: {
+        name: "Edytor TextGrid",
+        description:
+          "Anotuj mowę na warstwach przedziałowych i punktowych. Przeglądaj przebieg fali nagrania, edytuj etykiety na osi czasu oraz importuj i eksportuj pliki TextGrid programu Praat.",
+      },
+      pt: {
+        name: "Editor de TextGrid",
+        description:
+          "Anote gravações de fala em camadas de intervalos e de pontos. Veja a forma de onda, edite rótulos na linha do tempo e importe ou exporte arquivos TextGrid do Praat.",
+      },
+      ru: {
+        name: "Редактор TextGrid",
+        description:
+          "Размечайте речь на интервальных и точечных слоях. Просматривайте осциллограмму записи, редактируйте метки на временной шкале и открывайте или сохраняйте файлы TextGrid для Praat.",
+      },
+      sv: {
+        name: "TextGrid-redigerare",
+        description:
+          "Annotera tal på intervall- och punktnivåer. Visa en inspelnings vågform, redigera etiketter på tidslinjen och importera eller exportera TextGrid-filer för Praat.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไข TextGrid",
+        description:
+          "กำกับเสียงพูดด้วยชั้นแบบช่วงเวลาและจุดเวลา เปิดไฟล์บันทึกเสียงเพื่อดูรูปคลื่น แก้ไขป้ายกำกับบนเส้นเวลา และนำเข้าหรือส่งออกไฟล์ Praat TextGrid",
+      },
+      tr: {
+        name: "TextGrid Düzenleyici",
+        description:
+          "Konuşma kayıtlarını aralık ve nokta katmanlarıyla etiketleyin. Bir kayıt açıp dalga biçimini görün, zaman çizelgesindeki etiketleri düzenleyin ve Praat TextGrid dosyalarını içe veya dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa TextGrid",
+        description:
+          "Gán nhãn lời nói theo từng tầng, gồm khoảng thời gian và mốc thời gian. Mở bản ghi để xem dạng sóng, sửa nhãn trên dòng thời gian và nhập hoặc xuất tệp Praat TextGrid.",
+      },
+      "zh-CN": {
+        name: "TextGrid 编辑器",
+        description:
+          "使用区间层和点层标注语音。打开录音并查看波形，在时间线上编辑标签，以及导入或导出 Praat TextGrid 文件。",
+      },
+      "zh-TW": {
+        name: "TextGrid 編輯器",
+        description:
+          "使用區間層和點層標註語音。開啟錄音並查看波形，在時間軸上編輯標籤，以及匯入或匯出 Praat TextGrid 檔案。",
+      },
+    },
+    relatedGroups: ["speech-annotation"],
+    relatedTools: ["audio-pitch-analyzer", "ipa-keyboard"],
+  },
+  {
     slug: "time-diff-calculator",
     category: "time",
     icon: "clock3",
@@ -169666,6 +169799,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["text-analysis"],
     relatedTools: ["case-converter", "unicode-invisible-character-checker"],
+  },
+  "textgrid-editor": {
+    slug: "textgrid-editor",
+    category: "music",
+    icon: "audio-lines",
+    tags: [
+      "textgrid",
+      "praat",
+      "speech annotation",
+      "phonetics",
+      "audio waveform",
+      "interval tier",
+      "point tier",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر TextGrid",
+        description:
+          "أضف تسميات إلى الكلام في مسارات للفترات والنقاط الزمنية. افتح تسجيلًا واعرض موجته الصوتية، وعدّل التسميات على الخط الزمني، واستورد ملفات Praat TextGrid أو صدّرها.",
+      },
+      de: {
+        name: "TextGrid-Editor",
+        description:
+          "Annotiere Sprachaufnahmen mit Intervall- und Punktspuren. Zeige die Wellenform an, bearbeite Beschriftungen auf der Zeitleiste und importiere oder exportiere TextGrid-Dateien für Praat.",
+      },
+      en: {
+        name: "TextGrid Editor",
+        description:
+          "Annotate speech with interval and point tiers. Open a recording and its waveform, edit labels on a timeline, and import or export Praat TextGrid files.",
+      },
+      es: {
+        name: "Editor de TextGrid",
+        description:
+          "Anota grabaciones de habla en niveles de intervalos y de puntos. Consulta la forma de onda, edita etiquetas sobre la línea de tiempo e importa o exporta archivos TextGrid de Praat.",
+      },
+      fr: {
+        name: "Éditeur TextGrid",
+        description:
+          "Annotez la parole sur des pistes d’intervalles et de points. Affichez la forme d’onde, modifiez les étiquettes sur l’axe temporel et importez ou exportez des fichiers TextGrid de Praat.",
+      },
+      he: {
+        name: "עורך TextGrid",
+        description:
+          "תייגו הקלטות דיבור בשכבות של מקטעים ונקודות זמן. פתחו הקלטה וצפו בצורת הגל שלה, ערכו תוויות על ציר הזמן וייבאו או ייצאו קובצי Praat TextGrid.",
+      },
+      hi: {
+        name: "TextGrid संपादक",
+        description:
+          "रिकॉर्डिंग खोलें, उसका वेवफ़ॉर्म देखें और ध्वनि के अंतराल व बिंदुओं को अलग-अलग लेयर में लेबल करें। टाइमलाइन पर लेबल संपादित करें और Praat TextGrid फ़ाइलें इंपोर्ट या एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Editor TextGrid",
+        description:
+          "Beri anotasi pada tuturan dengan lapisan interval dan titik. Buka rekaman untuk melihat bentuk gelombangnya, edit label pada linimasa, serta impor atau ekspor berkas Praat TextGrid.",
+      },
+      it: {
+        name: "Editor TextGrid",
+        description:
+          "Annota il parlato su livelli a intervalli e a punti. Visualizza la forma d’onda, modifica le etichette sulla linea temporale e importa o esporta file TextGrid di Praat.",
+      },
+      ja: {
+        name: "TextGridエディター",
+        description:
+          "区間層と点層を使って音声にアノテーションを付けます。録音と波形を開き、タイムライン上でラベルを編集し、Praat TextGrid ファイルを入出力できます。",
+      },
+      ko: {
+        name: "TextGrid 편집기",
+        description:
+          "구간 계층과 지점 계층으로 음성에 주석을 답니다. 녹음과 파형을 열고 시간축에서 레이블을 편집하며 Praat TextGrid 파일을 가져오거나 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting TextGrid",
+        description:
+          "Buat anotasi pertuturan dengan lapisan selang dan titik masa. Buka rakaman untuk melihat bentuk gelombangnya, sunting label pada garis masa dan import atau eksport fail Praat TextGrid.",
+      },
+      nl: {
+        name: "TextGrid-editor",
+        description:
+          "Annoteer spraak op interval- en puntlagen. Bekijk de golfvorm van een opname, bewerk labels op de tijdlijn en importeer of exporteer TextGrid-bestanden van Praat.",
+      },
+      no: {
+        name: "TextGrid-redigerer",
+        description:
+          "Annoter tale på intervallag og punktlag. Se bølgeformen til et opptak, rediger etiketter på tidslinjen og importer eller eksporter TextGrid-filer for Praat.",
+      },
+      pl: {
+        name: "Edytor TextGrid",
+        description:
+          "Anotuj mowę na warstwach przedziałowych i punktowych. Przeglądaj przebieg fali nagrania, edytuj etykiety na osi czasu oraz importuj i eksportuj pliki TextGrid programu Praat.",
+      },
+      pt: {
+        name: "Editor de TextGrid",
+        description:
+          "Anote gravações de fala em camadas de intervalos e de pontos. Veja a forma de onda, edite rótulos na linha do tempo e importe ou exporte arquivos TextGrid do Praat.",
+      },
+      ru: {
+        name: "Редактор TextGrid",
+        description:
+          "Размечайте речь на интервальных и точечных слоях. Просматривайте осциллограмму записи, редактируйте метки на временной шкале и открывайте или сохраняйте файлы TextGrid для Praat.",
+      },
+      sv: {
+        name: "TextGrid-redigerare",
+        description:
+          "Annotera tal på intervall- och punktnivåer. Visa en inspelnings vågform, redigera etiketter på tidslinjen och importera eller exportera TextGrid-filer för Praat.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไข TextGrid",
+        description:
+          "กำกับเสียงพูดด้วยชั้นแบบช่วงเวลาและจุดเวลา เปิดไฟล์บันทึกเสียงเพื่อดูรูปคลื่น แก้ไขป้ายกำกับบนเส้นเวลา และนำเข้าหรือส่งออกไฟล์ Praat TextGrid",
+      },
+      tr: {
+        name: "TextGrid Düzenleyici",
+        description:
+          "Konuşma kayıtlarını aralık ve nokta katmanlarıyla etiketleyin. Bir kayıt açıp dalga biçimini görün, zaman çizelgesindeki etiketleri düzenleyin ve Praat TextGrid dosyalarını içe veya dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa TextGrid",
+        description:
+          "Gán nhãn lời nói theo từng tầng, gồm khoảng thời gian và mốc thời gian. Mở bản ghi để xem dạng sóng, sửa nhãn trên dòng thời gian và nhập hoặc xuất tệp Praat TextGrid.",
+      },
+      "zh-CN": {
+        name: "TextGrid 编辑器",
+        description:
+          "使用区间层和点层标注语音。打开录音并查看波形，在时间线上编辑标签，以及导入或导出 Praat TextGrid 文件。",
+      },
+      "zh-TW": {
+        name: "TextGrid 編輯器",
+        description:
+          "使用區間層和點層標註語音。開啟錄音並查看波形，在時間軸上編輯標籤，以及匯入或匯出 Praat TextGrid 檔案。",
+      },
+    },
+    relatedGroups: ["speech-annotation"],
+    relatedTools: ["audio-pitch-analyzer", "ipa-keyboard"],
   },
   "time-diff-calculator": {
     slug: "time-diff-calculator",
