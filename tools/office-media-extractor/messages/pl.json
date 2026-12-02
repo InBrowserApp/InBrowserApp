@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Wybierz plik Office",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść plik tutaj",
+  "reading": "Odczytywanie osadzonych multimediów…",
+  "failed": "Nie udało się otworzyć pliku. Wybierz niezaszyfrowany plik DOCX, PPTX lub XLSX.",
+  "noMedia": "Plik nie zawiera osadzonych obrazów, nagrań dźwiękowych ani filmów.",
+  "results": "Osadzone multimedia ({count})",
+  "download": "Pobierz",
+  "downloadFile": "Pobierz {name}",
+  "downloadAll": "Pobierz wszystko jako ZIP",
+  "preparingZip": "Przygotowywanie archiwum ZIP…",
+  "zipFailed": "Nie udało się utworzyć archiwum ZIP. Nadal możesz pobrać pliki pojedynczo.",
+  "image": "Obraz",
+  "audio": "Dźwięk",
+  "video": "Wideo"
+}

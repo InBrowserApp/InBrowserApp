@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Chọn tệp Office",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây",
+  "reading": "Đang đọc tệp đa phương tiện nhúng…",
+  "failed": "Không mở được tệp này. Hãy chọn tệp DOCX, PPTX hoặc XLSX không mã hóa.",
+  "noMedia": "Tệp này không có hình ảnh, âm thanh hoặc video nhúng.",
+  "results": "Tệp đa phương tiện nhúng ({count})",
+  "download": "Tải xuống",
+  "downloadFile": "Tải {name} xuống",
+  "downloadAll": "Tải tất cả dưới dạng ZIP",
+  "preparingZip": "Đang chuẩn bị tệp ZIP…",
+  "zipFailed": "Không tạo được tệp ZIP. Bạn vẫn có thể tải từng tệp xuống.",
+  "image": "Hình ảnh",
+  "audio": "Âm thanh",
+  "video": "Video"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Estrai contenuti multimediali dai file Office",
+  "description": "Estrai immagini, audio e video incorporati nei file DOCX di Word, PPTX di PowerPoint e XLSX di Excel. Visualizza le immagini in anteprima e scarica i file originali singolarmente o in uno ZIP, senza caricarli su un server."
+}

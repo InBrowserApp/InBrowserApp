@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Escolher arquivo do Office",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Ou arraste o arquivo até aqui",
+  "reading": "Lendo a mídia incorporada…",
+  "failed": "Não foi possível abrir o arquivo. Escolha um arquivo DOCX, PPTX ou XLSX sem criptografia.",
+  "noMedia": "Este arquivo não contém imagens, áudios ou vídeos incorporados.",
+  "results": "Mídia incorporada ({count})",
+  "download": "Baixar",
+  "downloadFile": "Baixar {name}",
+  "downloadAll": "Baixar tudo em ZIP",
+  "preparingZip": "Preparando o ZIP…",
+  "zipFailed": "Não foi possível criar o ZIP. Você ainda pode baixar os arquivos separadamente.",
+  "image": "Imagem",
+  "audio": "Áudio",
+  "video": "Vídeo"
+}

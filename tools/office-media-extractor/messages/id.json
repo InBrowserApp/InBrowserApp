@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih berkas Office",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Atau seret berkas ke sini",
+  "reading": "Sedang membaca media yang disematkan…",
+  "failed": "Berkas ini tidak dapat dibuka. Pilih berkas DOCX, PPTX, atau XLSX yang tidak dienkripsi.",
+  "noMedia": "Berkas ini tidak berisi gambar, audio, atau video yang disematkan.",
+  "results": "Media yang disematkan ({count})",
+  "download": "Unduh",
+  "downloadFile": "Unduh {name}",
+  "downloadAll": "Unduh semua sebagai ZIP",
+  "preparingZip": "Sedang menyiapkan ZIP…",
+  "zipFailed": "ZIP tidak dapat dibuat. Anda masih dapat mengunduh berkas satu per satu.",
+  "image": "Gambar",
+  "audio": "Audio",
+  "video": "Video"
+}

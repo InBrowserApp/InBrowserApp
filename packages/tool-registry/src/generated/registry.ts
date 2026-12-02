@@ -58450,6 +58450,149 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["ofd-to-pdf-converter"],
   },
   {
+    slug: "office-media-extractor",
+    category: "document",
+    icon: "file-image",
+    tags: [
+      "office",
+      "word",
+      "powerpoint",
+      "excel",
+      "docx",
+      "pptx",
+      "xlsx",
+      "extract",
+      "embedded",
+      "images",
+      "audio",
+      "video",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الوسائط من ملفات Office",
+        description:
+          "استخرج الصور والصوت والفيديو المضمّنة في ملفات Word ‏(DOCX) وPowerPoint ‏(PPTX) وExcel ‏(XLSX). عاين الصور ونزّل ملفات الوسائط الأصلية كلًّا على حدة أو مجمّعة في ZIP. لا حاجة إلى رفع الملفات.",
+      },
+      de: {
+        name: "Medien aus Office-Dateien extrahieren",
+        description:
+          "Extrahiere eingebettete Bilder, Audio und Video aus Word (DOCX), PowerPoint (PPTX) und Excel (XLSX). Sieh dir Bilder an und lade die Mediendateien einzeln oder als ZIP herunter. Kein Upload nötig.",
+      },
+      en: {
+        name: "Extract Media from Office Files",
+        description:
+          "Extract embedded images, audio, and video from Word DOCX, PowerPoint PPTX, and Excel XLSX files. Preview pictures and download the original media individually or in a ZIP. No upload required.",
+      },
+      es: {
+        name: "Extraer archivos multimedia de Office",
+        description:
+          "Extrae imágenes, audio y vídeo incrustados en archivos DOCX de Word, PPTX de PowerPoint y XLSX de Excel. Previsualiza las imágenes y descarga los archivos originales por separado o en un ZIP, sin subir nada a un servidor.",
+      },
+      fr: {
+        name: "Extraire les médias des fichiers Office",
+        description:
+          "Extrayez les images, les fichiers audio et les vidéos intégrés aux fichiers Word DOCX, PowerPoint PPTX et Excel XLSX. Prévisualisez les images et téléchargez les fichiers d’origine séparément ou dans un ZIP, sans envoi à un serveur.",
+      },
+      he: {
+        name: "חילוץ מדיה מקובצי Office",
+        description:
+          "חלצו תמונות, שמע ווידאו שמוטמעים בקובצי Word ‏(DOCX), PowerPoint ‏(PPTX) ו־Excel ‏(XLSX). צפו בתמונות והורידו את קובצי המדיה המקוריים בנפרד או בקובץ ZIP אחד, ללא העלאה.",
+      },
+      hi: {
+        name: "Office फ़ाइलों से मीडिया निकालें",
+        description:
+          "Word (DOCX), PowerPoint (PPTX) और Excel (XLSX) फ़ाइलों से एम्बेड की गई इमेज, ऑडियो और वीडियो निकालें। इमेज की झलक देखें और मूल मीडिया अलग-अलग या एक ZIP में डाउनलोड करें। फ़ाइल अपलोड करने की ज़रूरत नहीं है।",
+      },
+      id: {
+        name: "Ekstrak Media dari Berkas Office",
+        description:
+          "Ekstrak gambar, audio, dan video yang disematkan dalam berkas Word DOCX, PowerPoint PPTX, dan Excel XLSX. Lihat pratinjau gambar, lalu unduh media asli satu per satu atau sekaligus sebagai ZIP. Tanpa unggah berkas.",
+      },
+      it: {
+        name: "Estrai contenuti multimediali dai file Office",
+        description:
+          "Estrai immagini, audio e video incorporati nei file DOCX di Word, PPTX di PowerPoint e XLSX di Excel. Visualizza le immagini in anteprima e scarica i file originali singolarmente o in uno ZIP, senza caricarli su un server.",
+      },
+      ja: {
+        name: "Officeファイルからメディアを抽出",
+        description:
+          "WordのDOCX、PowerPointのPPTX、ExcelのXLSXファイルから埋め込み画像、音声、動画を抽出します。画像をプレビューし、元のメディアを個別またはZIPでまとめてダウンロードできます。アップロードは不要です。",
+      },
+      ko: {
+        name: "Office 파일에서 미디어 추출",
+        description:
+          "Word DOCX, PowerPoint PPTX, Excel XLSX 파일에 포함된 이미지, 오디오, 비디오를 추출하세요. 이미지를 미리 보고 원본 미디어를 개별 파일이나 ZIP으로 다운로드할 수 있습니다. 업로드가 필요 없습니다.",
+      },
+      ms: {
+        name: "Ekstrak Media daripada Fail Office",
+        description:
+          "Ekstrak imej, audio dan video yang dibenamkan dalam fail Word DOCX, PowerPoint PPTX dan Excel XLSX. Pratonton gambar dan muat turun media asal satu demi satu atau serentak dalam ZIP. Fail tidak perlu dimuat naik.",
+      },
+      nl: {
+        name: "Media uit Office-bestanden halen",
+        description:
+          "Haal ingesloten afbeeldingen, audio en video uit Word (DOCX), PowerPoint (PPTX) en Excel (XLSX). Bekijk afbeeldingen en download de oorspronkelijke media los of als ZIP. Uploaden is niet nodig.",
+      },
+      no: {
+        name: "Trekk ut medier fra Office-filer",
+        description:
+          "Trekk ut innebygde bilder, lyd og video fra Word (DOCX), PowerPoint (PPTX) og Excel (XLSX). Forhåndsvis bilder og last ned originalfilene enkeltvis eller som ZIP. Ingen opplasting trengs.",
+      },
+      pl: {
+        name: "Wyodrębnij multimedia z plików Office",
+        description:
+          "Wyodrębnij osadzone obrazy, dźwięk i wideo z plików Word (DOCX), PowerPoint (PPTX) i Excel (XLSX). Obejrzyj obrazy i pobierz oryginalne multimedia osobno lub w ZIP. Bez przesyłania plików.",
+      },
+      pt: {
+        name: "Extrair mídia de arquivos do Office",
+        description:
+          "Extraia imagens, áudios e vídeos incorporados a arquivos DOCX do Word, PPTX do PowerPoint e XLSX do Excel. Veja as imagens e baixe os arquivos de mídia originais separadamente ou em um ZIP, sem enviá-los a um servidor.",
+      },
+      ru: {
+        name: "Извлечение медиафайлов из документов Office",
+        description:
+          "Извлекайте встроенные изображения, звук и видео из файлов Word DOCX, PowerPoint PPTX и Excel XLSX. Просматривайте изображения и скачивайте исходные медиафайлы по одному или архивом ZIP. Обработка прямо в браузере.",
+      },
+      sv: {
+        name: "Extrahera media från Office-filer",
+        description:
+          "Extrahera inbäddade bilder, ljud och video från Word (DOCX), PowerPoint (PPTX) och Excel (XLSX). Förhandsvisa bilder och ladda ner originalfilerna var för sig eller som ZIP. Ingen uppladdning behövs.",
+      },
+      th: {
+        name: "แยกสื่อจากไฟล์ Office",
+        description:
+          "แยกรูปภาพ เสียง และวิดีโอที่ฝังในไฟล์ Word DOCX, PowerPoint PPTX และ Excel XLSX ดูตัวอย่างรูปภาพ แล้วดาวน์โหลดไฟล์ต้นฉบับทีละไฟล์หรือรวมเป็น ZIP โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "Office Dosyalarından Medya Çıkarma",
+        description:
+          "Word (DOCX), PowerPoint (PPTX) ve Excel (XLSX) dosyalarına gömülü görselleri, sesleri ve videoları çıkarın. Görselleri önizleyin, özgün dosyaları tek tek veya ZIP olarak indirin. Dosya yüklemeniz gerekmez.",
+      },
+      vi: {
+        name: "Trích xuất tệp đa phương tiện từ Office",
+        description:
+          "Trích xuất hình ảnh, âm thanh và video nhúng trong tệp Word DOCX, PowerPoint PPTX và Excel XLSX. Xem trước ảnh rồi tải từng tệp gốc hoặc tải tất cả dưới dạng ZIP. Không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "提取 Office 文件中的媒体",
+        description:
+          "从 Word DOCX、PowerPoint PPTX 和 Excel XLSX 文件中提取嵌入的图片、音频和视频。预览图片，单独下载原始媒体文件或打包下载为 ZIP。无需上传。",
+      },
+      "zh-TW": {
+        name: "擷取 Office 檔案中的媒體",
+        description:
+          "從 Word DOCX、PowerPoint PPTX 和 Excel XLSX 檔案中擷取內嵌的圖片、音訊及影片。預覽圖片，個別下載原始媒體檔案或打包下載為 ZIP。無須上傳。",
+      },
+    },
+    relatedTools: [
+      "microsoft-word-viewer",
+      "pptx-viewer",
+      "xlsx-viewer",
+      "pdf-image-extractor",
+    ],
+  },
+  {
     slug: "online-piano",
     category: "music",
     icon: "piano",
@@ -147055,6 +147198,149 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["ofd-document"],
     relatedTools: ["ofd-to-pdf-converter"],
+  },
+  "office-media-extractor": {
+    slug: "office-media-extractor",
+    category: "document",
+    icon: "file-image",
+    tags: [
+      "office",
+      "word",
+      "powerpoint",
+      "excel",
+      "docx",
+      "pptx",
+      "xlsx",
+      "extract",
+      "embedded",
+      "images",
+      "audio",
+      "video",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الوسائط من ملفات Office",
+        description:
+          "استخرج الصور والصوت والفيديو المضمّنة في ملفات Word ‏(DOCX) وPowerPoint ‏(PPTX) وExcel ‏(XLSX). عاين الصور ونزّل ملفات الوسائط الأصلية كلًّا على حدة أو مجمّعة في ZIP. لا حاجة إلى رفع الملفات.",
+      },
+      de: {
+        name: "Medien aus Office-Dateien extrahieren",
+        description:
+          "Extrahiere eingebettete Bilder, Audio und Video aus Word (DOCX), PowerPoint (PPTX) und Excel (XLSX). Sieh dir Bilder an und lade die Mediendateien einzeln oder als ZIP herunter. Kein Upload nötig.",
+      },
+      en: {
+        name: "Extract Media from Office Files",
+        description:
+          "Extract embedded images, audio, and video from Word DOCX, PowerPoint PPTX, and Excel XLSX files. Preview pictures and download the original media individually or in a ZIP. No upload required.",
+      },
+      es: {
+        name: "Extraer archivos multimedia de Office",
+        description:
+          "Extrae imágenes, audio y vídeo incrustados en archivos DOCX de Word, PPTX de PowerPoint y XLSX de Excel. Previsualiza las imágenes y descarga los archivos originales por separado o en un ZIP, sin subir nada a un servidor.",
+      },
+      fr: {
+        name: "Extraire les médias des fichiers Office",
+        description:
+          "Extrayez les images, les fichiers audio et les vidéos intégrés aux fichiers Word DOCX, PowerPoint PPTX et Excel XLSX. Prévisualisez les images et téléchargez les fichiers d’origine séparément ou dans un ZIP, sans envoi à un serveur.",
+      },
+      he: {
+        name: "חילוץ מדיה מקובצי Office",
+        description:
+          "חלצו תמונות, שמע ווידאו שמוטמעים בקובצי Word ‏(DOCX), PowerPoint ‏(PPTX) ו־Excel ‏(XLSX). צפו בתמונות והורידו את קובצי המדיה המקוריים בנפרד או בקובץ ZIP אחד, ללא העלאה.",
+      },
+      hi: {
+        name: "Office फ़ाइलों से मीडिया निकालें",
+        description:
+          "Word (DOCX), PowerPoint (PPTX) और Excel (XLSX) फ़ाइलों से एम्बेड की गई इमेज, ऑडियो और वीडियो निकालें। इमेज की झलक देखें और मूल मीडिया अलग-अलग या एक ZIP में डाउनलोड करें। फ़ाइल अपलोड करने की ज़रूरत नहीं है।",
+      },
+      id: {
+        name: "Ekstrak Media dari Berkas Office",
+        description:
+          "Ekstrak gambar, audio, dan video yang disematkan dalam berkas Word DOCX, PowerPoint PPTX, dan Excel XLSX. Lihat pratinjau gambar, lalu unduh media asli satu per satu atau sekaligus sebagai ZIP. Tanpa unggah berkas.",
+      },
+      it: {
+        name: "Estrai contenuti multimediali dai file Office",
+        description:
+          "Estrai immagini, audio e video incorporati nei file DOCX di Word, PPTX di PowerPoint e XLSX di Excel. Visualizza le immagini in anteprima e scarica i file originali singolarmente o in uno ZIP, senza caricarli su un server.",
+      },
+      ja: {
+        name: "Officeファイルからメディアを抽出",
+        description:
+          "WordのDOCX、PowerPointのPPTX、ExcelのXLSXファイルから埋め込み画像、音声、動画を抽出します。画像をプレビューし、元のメディアを個別またはZIPでまとめてダウンロードできます。アップロードは不要です。",
+      },
+      ko: {
+        name: "Office 파일에서 미디어 추출",
+        description:
+          "Word DOCX, PowerPoint PPTX, Excel XLSX 파일에 포함된 이미지, 오디오, 비디오를 추출하세요. 이미지를 미리 보고 원본 미디어를 개별 파일이나 ZIP으로 다운로드할 수 있습니다. 업로드가 필요 없습니다.",
+      },
+      ms: {
+        name: "Ekstrak Media daripada Fail Office",
+        description:
+          "Ekstrak imej, audio dan video yang dibenamkan dalam fail Word DOCX, PowerPoint PPTX dan Excel XLSX. Pratonton gambar dan muat turun media asal satu demi satu atau serentak dalam ZIP. Fail tidak perlu dimuat naik.",
+      },
+      nl: {
+        name: "Media uit Office-bestanden halen",
+        description:
+          "Haal ingesloten afbeeldingen, audio en video uit Word (DOCX), PowerPoint (PPTX) en Excel (XLSX). Bekijk afbeeldingen en download de oorspronkelijke media los of als ZIP. Uploaden is niet nodig.",
+      },
+      no: {
+        name: "Trekk ut medier fra Office-filer",
+        description:
+          "Trekk ut innebygde bilder, lyd og video fra Word (DOCX), PowerPoint (PPTX) og Excel (XLSX). Forhåndsvis bilder og last ned originalfilene enkeltvis eller som ZIP. Ingen opplasting trengs.",
+      },
+      pl: {
+        name: "Wyodrębnij multimedia z plików Office",
+        description:
+          "Wyodrębnij osadzone obrazy, dźwięk i wideo z plików Word (DOCX), PowerPoint (PPTX) i Excel (XLSX). Obejrzyj obrazy i pobierz oryginalne multimedia osobno lub w ZIP. Bez przesyłania plików.",
+      },
+      pt: {
+        name: "Extrair mídia de arquivos do Office",
+        description:
+          "Extraia imagens, áudios e vídeos incorporados a arquivos DOCX do Word, PPTX do PowerPoint e XLSX do Excel. Veja as imagens e baixe os arquivos de mídia originais separadamente ou em um ZIP, sem enviá-los a um servidor.",
+      },
+      ru: {
+        name: "Извлечение медиафайлов из документов Office",
+        description:
+          "Извлекайте встроенные изображения, звук и видео из файлов Word DOCX, PowerPoint PPTX и Excel XLSX. Просматривайте изображения и скачивайте исходные медиафайлы по одному или архивом ZIP. Обработка прямо в браузере.",
+      },
+      sv: {
+        name: "Extrahera media från Office-filer",
+        description:
+          "Extrahera inbäddade bilder, ljud och video från Word (DOCX), PowerPoint (PPTX) och Excel (XLSX). Förhandsvisa bilder och ladda ner originalfilerna var för sig eller som ZIP. Ingen uppladdning behövs.",
+      },
+      th: {
+        name: "แยกสื่อจากไฟล์ Office",
+        description:
+          "แยกรูปภาพ เสียง และวิดีโอที่ฝังในไฟล์ Word DOCX, PowerPoint PPTX และ Excel XLSX ดูตัวอย่างรูปภาพ แล้วดาวน์โหลดไฟล์ต้นฉบับทีละไฟล์หรือรวมเป็น ZIP โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "Office Dosyalarından Medya Çıkarma",
+        description:
+          "Word (DOCX), PowerPoint (PPTX) ve Excel (XLSX) dosyalarına gömülü görselleri, sesleri ve videoları çıkarın. Görselleri önizleyin, özgün dosyaları tek tek veya ZIP olarak indirin. Dosya yüklemeniz gerekmez.",
+      },
+      vi: {
+        name: "Trích xuất tệp đa phương tiện từ Office",
+        description:
+          "Trích xuất hình ảnh, âm thanh và video nhúng trong tệp Word DOCX, PowerPoint PPTX và Excel XLSX. Xem trước ảnh rồi tải từng tệp gốc hoặc tải tất cả dưới dạng ZIP. Không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "提取 Office 文件中的媒体",
+        description:
+          "从 Word DOCX、PowerPoint PPTX 和 Excel XLSX 文件中提取嵌入的图片、音频和视频。预览图片，单独下载原始媒体文件或打包下载为 ZIP。无需上传。",
+      },
+      "zh-TW": {
+        name: "擷取 Office 檔案中的媒體",
+        description:
+          "從 Word DOCX、PowerPoint PPTX 和 Excel XLSX 檔案中擷取內嵌的圖片、音訊及影片。預覽圖片，個別下載原始媒體檔案或打包下載為 ZIP。無須上傳。",
+      },
+    },
+    relatedTools: [
+      "microsoft-word-viewer",
+      "pptx-viewer",
+      "xlsx-viewer",
+      "pdf-image-extractor",
+    ],
   },
   "online-piano": {
     slug: "online-piano",

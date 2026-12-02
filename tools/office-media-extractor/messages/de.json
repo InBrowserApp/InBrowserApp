@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Office-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder ziehe die Datei hierher",
+  "reading": "Eingebettete Medien werden gelesen …",
+  "failed": "Die Datei konnte nicht geöffnet werden. Wähle eine unverschlüsselte DOCX-, PPTX- oder XLSX-Datei.",
+  "noMedia": "Diese Datei enthält keine eingebetteten Bilder, Audio- oder Videodateien.",
+  "results": "Eingebettete Medien ({count})",
+  "download": "Herunterladen",
+  "downloadFile": "{name} herunterladen",
+  "downloadAll": "Alle als ZIP herunterladen",
+  "preparingZip": "ZIP wird erstellt …",
+  "zipFailed": "Die ZIP-Datei konnte nicht erstellt werden. Du kannst die Dateien weiterhin einzeln herunterladen.",
+  "image": "Bild",
+  "audio": "Audio",
+  "video": "Video"
+}
