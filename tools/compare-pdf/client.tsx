@@ -7,7 +7,8 @@ import { Comparison } from "./comparison"
 import type { Messages, Session } from "./types"
 
 type Work =
-  | { state: "opening" | "error" }
+  | { state: "opening" }
+  | { state: "error" }
   | { state: "comparing"; done: number; total: number }
   | { state: "ready"; session: Session }
 
@@ -17,6 +18,22 @@ export default function ComparePdf({ messages }: { messages: Messages }) {
   const [work, setWork] = useState<Work>()
   const active = useRef<AbortController | null>(null)
   const running = work?.state === "opening" || work?.state === "comparing"
+  const inputs = [
+    {
+      key: "original",
+      label: messages.original,
+      choose: messages.chooseOriginal,
+      file: original,
+      setFile: setOriginal,
+    },
+    {
+      key: "revised",
+      label: messages.revised,
+      choose: messages.chooseRevised,
+      file: revised,
+      setFile: setRevised,
+    },
+  ]
 
   useEffect(() => () => active.current?.abort(), [])
 
@@ -51,47 +68,28 @@ export default function ComparePdf({ messages }: { messages: Messages }) {
 
   return (
     <div className="flex min-w-0 flex-col gap-3">
-      <div className="grid gap-3 md:grid-cols-2">
-        <fieldset className="min-w-0">
-          <legend className="mb-2 text-sm font-medium">
-            {messages.original}
-          </legend>
-          <FileDropPicker
-            name={original?.name ?? ""}
-            accept="application/pdf,.pdf"
-            formats="PDF"
-            icon={FileText}
-            onFile={(file) => {
-              cancel()
-              setOriginal(file)
-            }}
-            labels={{
-              chooseFile: messages.chooseOriginal,
-              changeFile: messages.changePdf,
-              dropHint: messages.dropPdf,
-            }}
-          />
-        </fieldset>
-        <fieldset className="min-w-0">
-          <legend className="mb-2 text-sm font-medium">
-            {messages.revised}
-          </legend>
-          <FileDropPicker
-            name={revised?.name ?? ""}
-            accept="application/pdf,.pdf"
-            formats="PDF"
-            icon={FileText}
-            onFile={(file) => {
-              cancel()
-              setRevised(file)
-            }}
-            labels={{
-              chooseFile: messages.chooseRevised,
-              changeFile: messages.changePdf,
-              dropHint: messages.dropPdf,
-            }}
-          />
-        </fieldset>
+      <div className="grid gap-3 sm:grid-cols-2">
+        {inputs.map(({ key, label, choose, file, setFile }) => (
+          <fieldset key={key} className="min-w-0">
+            <legend className="mb-2 text-sm font-medium">{label}</legend>
+            <FileDropPicker
+              name={file?.name ?? ""}
+              compactName
+              accept="application/pdf,.pdf"
+              formats="PDF"
+              icon={FileText}
+              onFile={(selected) => {
+                cancel()
+                setFile(selected)
+              }}
+              labels={{
+                chooseFile: choose,
+                changeFile: messages.changePdf,
+                dropHint: messages.dropPdf,
+              }}
+            />
+          </fieldset>
+        ))}
       </div>
       <div className="flex flex-wrap items-center gap-3">
         <Button

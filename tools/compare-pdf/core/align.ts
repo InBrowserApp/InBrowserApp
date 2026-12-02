@@ -11,10 +11,41 @@ export function words(text: string) {
   )
 }
 
-function similarity(a: ReadonlySet<string>, b: ReadonlySet<string>) {
+function textSimilarity(a: ReadonlySet<string>, b: ReadonlySet<string>) {
   let overlap = 0
   for (const word of a) if (b.has(word)) overlap++
-  return overlap / (a.size + b.size - overlap || 1)
+  return overlap / (a.size + b.size - overlap)
+}
+
+function similarity(a: Fingerprint, b: Fingerprint) {
+  if (a.terms.size && b.terms.size) return textSimilarity(a.terms, b.terms)
+
+  let overlap = 0
+  let union = 0
+  for (let i = 0; i < a.ink.length; i++) {
+    overlap += Math.min(a.ink[i]!, b.ink[i]!)
+    union += Math.max(a.ink[i]!, b.ink[i]!)
+  }
+  return overlap / (union || 1)
+}
+
+function withoutBoilerplate(original: Fingerprint[], revised: Fingerprint[]) {
+  const pageCount = original.length + revised.length
+  const frequencies = new Map<string, number>()
+  for (const page of [...original, ...revised]) {
+    for (const term of page.terms) {
+      frequencies.set(term, (frequencies.get(term) ?? 0) + 1)
+    }
+  }
+  // Terms repeated across most pages should not outweigh a page's body.
+  const threshold = Math.max(4, Math.ceil(0.7 * pageCount))
+  const clean = (page: Fingerprint) => ({
+    ...page,
+    terms: new Set(
+      [...page.terms].filter((term) => frequencies.get(term)! < threshold)
+    ),
+  })
+  return [original.map(clean), revised.map(clean)] as const
 }
 
 function findMatch(
@@ -27,7 +58,7 @@ function findMatch(
   let best = threshold
   let skip = 0
   for (let i = 1; i < count; i++) {
-    const score = similarity(page.terms, candidates[start + i]!.terms)
+    const score = similarity(page, candidates[start + i]!)
     if (score > best) {
       skip = i
       best = score
@@ -41,6 +72,7 @@ export function alignPages(
   revised: Fingerprint[]
 ): PagePair[] {
   const pairs: PagePair[] = []
+  const [leftPages, rightPages] = withoutBoilerplate(original, revised)
   let left = 0
   let right = 0
   let removed = 0
@@ -58,22 +90,24 @@ export function alignPages(
 
   function flushChanges() {
     while (removed && added) {
-      const a = original[left]!
-      const b = revised[right]!
-      const currentScore = similarity(a.terms, b.terms)
-      if (currentScore < 0.65) {
+      const a = leftPages[left]!
+      const b = rightPages[right]!
+      const currentScore = similarity(a, b)
+      if (a.key !== b.key && currentScore < 0.82) {
         // Match an edited page across an insertion or removal when its
-        // selectable text provides a clearer match than page order alone.
+        // text or visual structure is a clearer match than page order alone.
         const threshold = Math.max(0.35, currentScore + 0.18)
-        const nextRevised = findMatch(a, revised, right, added, threshold)
-        const nextOriginal = findMatch(b, original, left, removed, threshold)
+        const nextRevised = findMatch(a, rightPages, right, added, threshold)
+        const nextOriginal = findMatch(b, leftPages, left, removed, threshold)
         if (nextOriginal.score > nextRevised.score) {
           for (let i = 0; i < nextOriginal.skip; i++) removePage()
         } else {
           for (let i = 0; i < nextRevised.skip; i++) addPage()
         }
       }
-      pairs.push({ original: ++left, revised: ++right, status: "changed" })
+      const status =
+        original[left]!.key === revised[right]!.key ? "same" : "changed"
+      pairs.push({ original: ++left, revised: ++right, status })
       removed--
       added--
     }
@@ -82,7 +116,9 @@ export function alignPages(
   }
 
   for (const chunk of diffArrays(original, revised, {
-    comparator: (a, b) => a.key === b.key,
+    // White spacers can move across edited pages. Match them inside the span
+    // between unchanged content anchors.
+    comparator: (a, b) => !a.blank && !b.blank && a.key === b.key,
   })) {
     if (chunk.removed) removed += chunk.value.length
     else if (chunk.added) added += chunk.value.length

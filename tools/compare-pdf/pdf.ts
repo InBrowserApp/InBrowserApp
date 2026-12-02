@@ -54,6 +54,25 @@ async function hash(bytes: Uint8Array<ArrayBuffer>) {
   ).join("")
 }
 
+function pageInk(image: HTMLCanvasElement) {
+  const edge = 16
+  const thumbnail = canvas(edge, edge)
+  const context = thumbnail.getContext("2d")!
+  context.drawImage(image, 0, 0, edge, edge)
+  const { data } = context.getImageData(0, 0, edge, edge)
+  thumbnail.width = thumbnail.height = 0
+  const ink = new Uint8Array(data.length / 4)
+  for (let offset = 0; offset < data.length; offset += 4) {
+    const light =
+      0.2126 * data[offset]! +
+      0.7152 * data[offset + 1]! +
+      0.0722 * data[offset + 2]!
+    // Treat faint scan background as white when matching page structure.
+    ink[offset / 4] = Math.max(0, 246 - Math.round(light))
+  }
+  return ink
+}
+
 async function fingerprints(
   pdf: PDFDocumentProxy,
   signal: AbortSignal,
@@ -76,10 +95,20 @@ async function fingerprints(
       hash(new Uint8Array(pixels.data)),
       hash(new TextEncoder().encode(text)),
     ])
+    const blank =
+      !text &&
+      new Uint32Array(
+        pixels.data.buffer,
+        pixels.data.byteOffset,
+        pixels.data.byteLength / 4
+      ).every((pixel) => pixel === 0xffffffff)
+    const ink = pageInk(image)
     image.width = image.height = 0
     result.push({
       key: `${width}:${height}:${visual}:${selectable}`,
       terms: words(text),
+      ink,
+      blank,
     })
     tick()
   }

@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useState } from "react"
-import { diffWordsWithSpace } from "diff"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardHeader, CardTitle } from "@workspace/ui/components/ui/card"
 import {
@@ -15,6 +14,7 @@ import {
   Eye,
   Text,
 } from "@workspace/ui/icons"
+import { diffPageText } from "./core/text-changes"
 import type { PairPreview } from "./pdf"
 import type { Messages, PagePair, Session } from "./types"
 
@@ -72,57 +72,58 @@ export function Comparison({
       className="flex min-w-0 flex-col gap-3"
       aria-label={messages.pages}
     >
-      <div className="flex flex-wrap items-center gap-2 text-sm">
+      <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-muted-foreground">
         {statuses.map((status) => (
-          <span
-            key={status}
-            className="inline-flex items-center gap-2 rounded-md border bg-muted/35 px-3 py-1.5"
-          >
+          <span key={status} className="inline-flex items-baseline gap-1.5">
             {messages[status]}{" "}
-            <strong className="tabular-nums">{counts[status]}</strong>
+            <strong className="font-medium text-foreground tabular-nums">
+              {counts[status]}
+            </strong>
           </span>
         ))}
       </div>
-      <div className="flex flex-wrap items-center gap-2 rounded-lg border bg-card p-3">
-        <Button
-          type="button"
-          variant="ghost"
-          size="icon-sm"
-          className="max-sm:size-10"
-          aria-label={messages.previous}
-          disabled={position === 0}
-          onClick={() => setSelected(shown[position - 1]!.index)}
-        >
-          <ChevronLeft className="rtl:rotate-180" aria-hidden="true" />
-        </Button>
-        <select
-          aria-label={messages.pages}
-          value={selected}
-          onChange={(event) => setSelected(Number(event.currentTarget.value))}
-          className="h-10 min-w-0 flex-1 rounded-md border bg-background px-2 text-sm sm:max-w-72"
-        >
-          {shown.map(({ pair, index }) => (
-            <option key={index} value={index}>
-              {label(pair, messages)}
-            </option>
-          ))}
-        </select>
-        <Button
-          type="button"
-          variant="ghost"
-          size="icon-sm"
-          className="max-sm:size-10"
-          aria-label={messages.next}
-          disabled={position === shown.length - 1}
-          onClick={() => setSelected(shown[position + 1]!.index)}
-        >
-          <ChevronRight className="rtl:rotate-180" aria-hidden="true" />
-        </Button>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 rounded-lg border bg-card p-2 sm:p-3">
+        <div className="flex min-w-0 grow basis-72 items-center gap-1 sm:max-w-sm">
+          <Button
+            type="button"
+            variant="ghost"
+            size="icon-sm"
+            className="size-10 shrink-0"
+            aria-label={messages.previous}
+            disabled={position === 0}
+            onClick={() => setSelected(shown[position - 1]!.index)}
+          >
+            <ChevronLeft className="rtl:rotate-180" aria-hidden="true" />
+          </Button>
+          <select
+            aria-label={messages.pages}
+            value={selected}
+            onChange={(event) => setSelected(Number(event.currentTarget.value))}
+            className="h-10 min-w-0 flex-1 rounded-md border bg-background px-2 text-sm"
+          >
+            {shown.map(({ pair, index }) => (
+              <option key={index} value={index}>
+                {label(pair, messages)}
+              </option>
+            ))}
+          </select>
+          <Button
+            type="button"
+            variant="ghost"
+            size="icon-sm"
+            className="size-10 shrink-0"
+            aria-label={messages.next}
+            disabled={position === shown.length - 1}
+            onClick={() => setSelected(shown[position + 1]!.index)}
+          >
+            <ChevronRight className="rtl:rotate-180" aria-hidden="true" />
+          </Button>
+        </div>
         {firstChange !== -1 && (
-          <label className="flex items-center gap-2 px-2 py-2 text-sm">
+          <label className="flex min-h-10 max-w-full items-center gap-2 px-2 text-sm">
             <input
               type="checkbox"
-              className="size-4 accent-primary"
+              className="size-4 shrink-0 accent-primary"
               checked={changesOnly}
               onChange={(event) => {
                 const checked = event.currentTarget.checked
@@ -160,15 +161,15 @@ function PairViews({
       dir={document.documentElement.dir === "rtl" ? "rtl" : "ltr"}
       className="min-w-0"
     >
-      <TabsList className="h-auto max-w-full flex-wrap gap-1 group-data-[orientation=horizontal]/tabs:h-auto">
+      <TabsList className="flex w-full max-w-full flex-wrap gap-1 group-data-[orientation=horizontal]/tabs:h-auto sm:w-fit">
         {modes.map(({ key, icon: Icon }) => (
           <TabsTrigger
             key={key}
             value={key}
-            className="min-h-10 whitespace-normal"
+            className="h-auto min-h-11 min-w-0 flex-[1_1_min-content] flex-col self-stretch px-2 whitespace-normal sm:flex-none sm:flex-row"
           >
             <Icon aria-hidden="true" />
-            {messages[key]}
+            <span className="min-w-0 wrap-break-word">{messages[key]}</span>
           </TabsTrigger>
         ))}
       </TabsList>
@@ -183,7 +184,7 @@ function PairViews({
         <>
           <TabsContent
             value="sideBySide"
-            className="grid min-w-0 items-start gap-3 md:grid-cols-2"
+            className="grid min-w-0 items-start gap-3 sm:grid-cols-2"
           >
             <PageCard
               title={original}
@@ -271,11 +272,11 @@ function TextChanges({
       </p>
     )
   }
-  const changes = diffWordsWithSpace(before, after)
+  const changes = diffPageText(before, after)
   return (
     <pre
       dir="auto"
-      className="min-w-0 rounded-xl border bg-card p-4 text-sm leading-7 wrap-anywhere whitespace-pre-wrap"
+      className="min-w-0 rounded-xl border bg-card p-4 text-sm leading-7 wrap-anywhere whitespace-pre-wrap [&>del+ins]:ms-1"
     >
       {changes.map((change, index) =>
         change.added ? (
