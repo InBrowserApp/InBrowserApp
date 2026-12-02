@@ -503,6 +503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "Scheikundige proefopstellingen tekenen",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "Schaakbordeditor (FEN en PGN)",
     slug: "chess-board-editor",

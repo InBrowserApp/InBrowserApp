@@ -9202,6 +9202,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chemistry-lab-diagram-maker",
+    language: "ar",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "de",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "en",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "es",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "fr",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "he",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "hi",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "id",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "it",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "ja",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "ko",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "ms",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "nl",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "no",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "pl",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "pt",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "ru",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "sv",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "th",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "tr",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "vi",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "chess-board-editor",
     language: "ar",
   },

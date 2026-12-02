@@ -503,6 +503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "Editor di schemi per il laboratorio di chimica",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "Editor della scacchiera (FEN e PGN)",
     slug: "chess-board-editor",

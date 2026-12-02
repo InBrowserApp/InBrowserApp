@@ -1,0 +1,33 @@
+{
+  "equipment": "Matériel",
+  "beaker": "Bécher",
+  "flask": "Erlenmeyer",
+  "testTube": "Tube à essai",
+  "funnel": "Entonnoir de filtration",
+  "stand": "Support universel",
+  "clamp": "Pince",
+  "burette": "Burette",
+  "burner": "Bec Bunsen",
+  "cylinder": "Éprouvette graduée",
+  "templates": "Modèles",
+  "filtration": "Filtration par gravité",
+  "titration": "Titrage acido-basique",
+  "undo": "Annuler",
+  "redo": "Rétablir",
+  "clear": "Effacer le schéma",
+  "download": "Télécharger le SVG",
+  "board": "Zone de dessin du montage expérimental",
+  "hint": "Ajoutez du matériel et faites-le glisser à l’endroit voulu. Sélectionnez un élément pour le faire pivoter ou le légender.",
+  "keyboardHint": "Utilisez les flèches pour déplacer l’élément qui a le focus. Appuyez sur Suppr pour le retirer.",
+  "label": "Légende",
+  "rotate": "Pivoter de 90°",
+  "remove": "Retirer",
+  "article": {
+    "drawTitle": "Dessiner un montage expérimental de chimie",
+    "drawBody": "Ajoutez un bécher, un erlenmeyer, une burette, un entonnoir de filtration, un support ou un autre élément depuis la palette de matériel. Placez chaque élément à l’endroit voulu, puis sélectionnez-le pour le faire pivoter ou ajouter une légende. Les légendes permettent de nommer le matériel ou de repérer les différentes parties du montage. Le bouton Annuler permet de revenir sur une modification à la fois.",
+    "templatesTitle": "Partir d’un schéma de filtration ou de titrage",
+    "templatesBody": "Le modèle de filtration par gravité montre un entonnoir maintenu au-dessus d’un erlenmeyer qui recueille le filtrat. Le modèle de titrage acido-basique montre une burette fixée par une pince au-dessus d’un erlenmeyer. Dans les deux modèles, vous pouvez déplacer les éléments, en retirer et modifier les légendes.",
+    "downloadTitle": "Exporter un SVG pour un compte rendu de TP ou une fiche d’exercices",
+    "downloadBody": "Téléchargez un SVG pour insérer le schéma de montage dans un compte rendu, une présentation ou une fiche d’exercices. Au format SVG, les traits et le texte restent nets lorsque vous redimensionnez le schéma, et le fond reste transparent. Le dessin et l’exportation s’effectuent dans votre navigateur."
+  }
+}

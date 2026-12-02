@@ -134,6 +134,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/chemical-equation-editor/page"),
   "chemical-structure-editor": () =>
     import("@tool/chemical-structure-editor/page"),
+  "chemistry-lab-diagram-maker": () =>
+    import("@tool/chemistry-lab-diagram-maker/page"),
   "chess-board-editor": () => import("@tool/chess-board-editor/page"),
   "chinese-lunar-calendar-converter": () =>
     import("@tool/chinese-lunar-calendar-converter/page"),

@@ -1,0 +1,33 @@
+{
+  "equipment": "Utstyr",
+  "beaker": "Begerglass",
+  "flask": "Erlenmeyerkolbe",
+  "testTube": "Reagensrør",
+  "funnel": "Filtertrakt",
+  "stand": "Laboratoriestativ",
+  "clamp": "Klemme",
+  "burette": "Byrette",
+  "burner": "Bunsenbrenner",
+  "cylinder": "Målesylinder",
+  "templates": "Maler",
+  "filtration": "Filtrering med tyngdekraft",
+  "titration": "Syre-base-titrering",
+  "undo": "Angre",
+  "redo": "Gjør om",
+  "clear": "Tøm tegningen",
+  "download": "Last ned SVG",
+  "board": "Tegneflate for laboratorieoppsett",
+  "hint": "Legg til utstyr og dra det på plass. Velg en del for å legge til en etikett eller rotere den.",
+  "keyboardHint": "Bruk piltastene til å flytte utstyret som har fokus. Trykk på Delete for å fjerne det.",
+  "label": "Etikett",
+  "rotate": "Roter 90°",
+  "remove": "Fjern",
+  "article": {
+    "drawTitle": "Tegn et forsøksoppsett i kjemi",
+    "drawBody": "Legg til begerglass, erlenmeyerkolber, byretter, filtertrakter, stativer eller annet fra utstyrslisten. Dra hver del på plass. Velg den for å rotere den eller legge til en etikett. Bruk etiketter til å navngi utstyret eller merke deler av oppsettet. Med Angre går du tilbake én endring om gangen.",
+    "templatesTitle": "Start med en mal for filtrering eller titrering",
+    "templatesBody": "Malen for filtrering med tyngdekraft viser en filtertrakt over en kolbe som samler opp væsken. Malen for syre-base-titrering viser en byrette festet med en klemme over en erlenmeyerkolbe. I begge malene kan du flytte delene, fjerne utstyr og endre etikettene.",
+    "downloadTitle": "Eksporter som SVG til en laboratorierapport eller et arbeidsark",
+    "downloadBody": "Last ned tegningen som SVG for å sette den inn i en rapport, en presentasjon eller et arbeidsark. I SVG-format holder linjer og tekst seg skarpe når du endrer størrelsen, og bakgrunnen er gjennomsiktig. Du tegner og eksporterer i nettleseren."
+  }
+}

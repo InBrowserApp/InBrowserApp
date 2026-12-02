@@ -1,0 +1,33 @@
+{
+  "equipment": "Sprzęt laboratoryjny",
+  "beaker": "Zlewka",
+  "flask": "Kolba stożkowa",
+  "testTube": "Probówka",
+  "funnel": "Lejek do sączenia",
+  "stand": "Statyw laboratoryjny",
+  "clamp": "Łapa statywowa",
+  "burette": "Biureta",
+  "burner": "Palnik Bunsena",
+  "cylinder": "Cylinder miarowy",
+  "templates": "Szablony",
+  "filtration": "Sączenie grawitacyjne",
+  "titration": "Miareczkowanie kwasowo-zasadowe",
+  "undo": "Cofnij",
+  "redo": "Ponów",
+  "clear": "Wyczyść schemat",
+  "download": "Pobierz SVG",
+  "board": "Obszar rysowania schematu aparatury laboratoryjnej",
+  "hint": "Dodaj sprzęt i przeciągnij go w odpowiednie miejsce. Wybierz element, aby go opisać lub obrócić.",
+  "keyboardHint": "Gdy element ma fokus, możesz przesuwać go strzałkami i usunąć klawiszem Delete.",
+  "label": "Opis",
+  "rotate": "Obróć o 90°",
+  "remove": "Usuń",
+  "article": {
+    "drawTitle": "Narysuj schemat stanowiska do doświadczenia chemicznego",
+    "drawBody": "Z palety sprzętu dodaj zlewkę, kolbę stożkową, biuretę, lejek do sączenia, statyw lub inne elementy aparatury. Rozmieść je na schemacie, a następnie wybierz dowolny element, aby go obrócić lub dodać opis. W opisach możesz podawać nazwy sprzętu lub oznaczać poszczególne części zestawu. Przycisk „Cofnij” pozwala cofać zmiany po jednej.",
+    "templatesTitle": "Zacznij od schematu sączenia lub miareczkowania",
+    "templatesBody": "Szablon „Sączenie grawitacyjne” pokazuje lejek zamocowany nad kolbą odbierającą przesącz. W szablonie „Miareczkowanie kwasowo-zasadowe” biuretę umieszczono nad kolbą stożkową i zamocowano łapą statywową. W obu schematach możesz przesuwać i usuwać elementy oraz zmieniać ich opisy.",
+    "downloadTitle": "Pobierz schemat jako SVG do sprawozdania lub karty pracy",
+    "downloadBody": "Pobierz plik SVG, aby wstawić schemat aparatury do sprawozdania, prezentacji lub karty pracy. Linie i napisy pozostają ostre po zmianie rozmiaru grafiki, a tło jest przezroczyste. Rysowanie i pobieranie schematu odbywa się w przeglądarce."
+  }
+}

@@ -12924,6 +12924,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "chemistry-lab-diagram-maker",
+    category: "diagram",
+    icon: "flask-conical",
+    tags: [
+      "chemistry",
+      "lab diagram",
+      "laboratory apparatus",
+      "glassware",
+      "filtration",
+      "titration",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "أداة رسم مخططات التجارب الكيميائية",
+        description:
+          "ارسم مخططات الأجهزة المستخدمة في تجارب الكيمياء عبر الإنترنت. رتّب الأدوات الزجاجية والحوامل، وأضف التسميات، ثم نزّل الرسم بصيغة SVG لاستخدامه في تقرير مختبر أو ورقة عمل أو عرض تقديمي.",
+      },
+      de: {
+        name: "Chemische Versuchsaufbauten zeichnen",
+        description:
+          "Zeichne online Skizzen für Chemieversuche. Ordne Glasgeräte und Stative an, beschrifte den Aufbau und lade ihn als SVG für ein Versuchsprotokoll, Arbeitsblatt oder eine Präsentation herunter.",
+      },
+      en: {
+        name: "Chemistry Lab Diagram Maker",
+        description:
+          "Draw chemistry lab setup diagrams online. Arrange glassware and stands, add labels, and download an SVG for a lab report, worksheet, or presentation.",
+      },
+      es: {
+        name: "Editor de esquemas de laboratorio",
+        description:
+          "Dibuja montajes de laboratorio de química en línea. Coloca material de vidrio y soportes, añade etiquetas y descarga un SVG para un informe, una hoja de ejercicios o una presentación.",
+      },
+      fr: {
+        name: "Éditeur de schémas de montage de chimie",
+        description:
+          "Dessinez en ligne des schémas de montages expérimentaux de chimie. Disposez la verrerie et les supports, ajoutez des légendes et téléchargez un SVG pour un compte rendu de TP, une fiche d’exercices ou une présentation.",
+      },
+      he: {
+        name: "עורך תרשימים למעבדת כימיה",
+        description:
+          "שרטטו תרשימים של מערכי ניסוי בכימיה באינטרנט. סדרו כלי זכוכית ומעמדים, הוסיפו תוויות והורידו קובץ SVG לדוח מעבדה, לדף עבודה או למצגת.",
+      },
+      hi: {
+        name: "रसायन प्रयोगशाला आरेख संपादक",
+        description:
+          "रसायन प्रयोगशाला के प्रयोगों के आरेख ऑनलाइन बनाएँ। काँच के उपकरण और स्टैंड जमाएँ, लेबल जोड़ें और लैब रिपोर्ट, वर्कशीट या प्रस्तुति के लिए SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Praktikum Kimia",
+        description:
+          "Gambar rangkaian alat laboratorium kimia secara online. Atur alat gelas dan statif, tambahkan label, lalu unduh SVG untuk laporan praktikum, lembar kerja, atau presentasi.",
+      },
+      it: {
+        name: "Editor di schemi per il laboratorio di chimica",
+        description:
+          "Disegna online schemi di apparati per il laboratorio di chimica. Disponi vetreria e supporti, aggiungi etichette e scarica un SVG per una relazione, una scheda didattica o una presentazione.",
+      },
+      ja: {
+        name: "化学実験装置図メーカー",
+        description:
+          "化学実験の装置図をオンラインで作成できます。ガラス器具やスタンドを配置し、ラベルを付けて、実験レポートやワークシート、発表資料用のSVGをダウンロードできます。",
+      },
+      ko: {
+        name: "화학 실험 장치도 그리기",
+        description:
+          "화학 실험 장치도를 온라인에서 그려 보세요. 유리 기구와 스탠드를 배치하고 이름표를 붙인 뒤 실험 보고서, 학습지, 발표 자료에 넣을 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pelukis Rajah Radas Makmal Kimia",
+        description:
+          "Lukis rajah susunan radas makmal kimia dalam talian. Susun radas kaca dan penyangga, tambah label, kemudian muat turun SVG untuk laporan makmal, lembaran kerja atau pembentangan.",
+      },
+      nl: {
+        name: "Scheikundige proefopstellingen tekenen",
+        description:
+          "Teken online scheikundige proefopstellingen. Plaats glaswerk en statieven, voeg labels toe en download de tekening als SVG voor een practicumverslag, werkblad of presentatie.",
+      },
+      no: {
+        name: "Tegneverktøy for forsøksoppsett i kjemi",
+        description:
+          "Tegn forsøksoppsett i kjemi på nettet. Plasser glassutstyr og stativer, legg til etiketter og last ned tegningen som SVG til en laboratorierapport, et arbeidsark eller en presentasjon.",
+      },
+      pl: {
+        name: "Kreator schematów aparatury laboratoryjnej",
+        description:
+          "Rysuj online schematy stanowisk do doświadczeń chemicznych. Rozmieść szkło laboratoryjne i statywy, dodaj opisy i pobierz plik SVG do sprawozdania, karty pracy lub prezentacji.",
+      },
+      pt: {
+        name: "Criador de diagramas para laboratório de química",
+        description:
+          "Desenhe montagens de laboratório de química online. Organize vidrarias e suportes, adicione rótulos e baixe um SVG para seu relatório, atividade ou apresentação.",
+      },
+      ru: {
+        name: "Редактор схем химических установок",
+        description:
+          "Рисуйте схемы химических установок онлайн. Расставляйте лабораторную посуду и штативы, добавляйте подписи и скачивайте SVG для лабораторного отчёта, учебного задания или презентации.",
+      },
+      sv: {
+        name: "Rita uppställningar för kemilaborationer",
+        description:
+          "Rita laborationsuppställningar för kemi direkt i webbläsaren. Placera glasutrustning och stativ, lägg till etiketter och ladda ner en SVG-bild till labbrapporten, arbetsbladet eller presentationen.",
+      },
+      th: {
+        name: "เครื่องมือวาดแผนภาพการทดลองเคมี",
+        description:
+          "วาดแผนภาพการจัดอุปกรณ์ทดลองเคมีออนไลน์ จัดวางเครื่องแก้วและขาตั้ง เพิ่มป้ายกำกับ แล้วดาวน์โหลดเป็น SVG สำหรับรายงานการทดลอง ใบงาน หรืองานนำเสนอ",
+      },
+      tr: {
+        name: "Kimya Deney Düzeneği Çizim Aracı",
+        description:
+          "Kimya laboratuvarı düzeneklerini çevrimiçi çizin. Cam malzemeleri ve statifleri yerleştirin, etiket ekleyin ve çizimi deney raporu, çalışma kâğıdı veya sunum için SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ sơ đồ thí nghiệm hóa học",
+        description:
+          "Vẽ sơ đồ bố trí dụng cụ thí nghiệm hóa học trực tuyến. Sắp xếp dụng cụ thủy tinh và giá đỡ, thêm nhãn rồi tải SVG để dùng trong báo cáo, phiếu bài tập hoặc bài thuyết trình.",
+      },
+      "zh-CN": {
+        name: "化学实验装置图绘制工具",
+        description:
+          "在线绘制化学实验装置图。摆放玻璃仪器和支架、添加标注，并下载 SVG 图片，用于实验报告、练习或演示文稿。",
+      },
+      "zh-TW": {
+        name: "化學實驗裝置繪圖工具",
+        description:
+          "線上繪製化學實驗裝置圖。排列玻璃器皿與鐵架、加上標註，再下載 SVG，用於實驗報告、學習單或簡報。",
+      },
+    },
+  },
+  {
     slug: "chess-board-editor",
     category: "misc",
     icon: "chess-knight",

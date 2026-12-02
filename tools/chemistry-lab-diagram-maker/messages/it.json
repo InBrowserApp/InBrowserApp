@@ -1,0 +1,33 @@
+{
+  "equipment": "Attrezzatura",
+  "beaker": "Becher",
+  "flask": "Beuta",
+  "testTube": "Provetta",
+  "funnel": "Imbuto da filtrazione",
+  "stand": "Supporto da laboratorio",
+  "clamp": "Pinza",
+  "burette": "Buretta",
+  "burner": "Becco Bunsen",
+  "cylinder": "Cilindro graduato",
+  "templates": "Modelli",
+  "filtration": "Filtrazione per gravità",
+  "titration": "Titolazione acido-base",
+  "undo": "Annulla",
+  "redo": "Ripeti",
+  "clear": "Svuota lo schema",
+  "download": "Scarica SVG",
+  "board": "Area di disegno degli apparati da laboratorio",
+  "hint": "Aggiungi gli strumenti e trascinali in posizione. Selezionane uno per etichettarlo o ruotarlo.",
+  "keyboardHint": "Usa i tasti freccia per spostare lo strumento che ha il focus. Premi Canc per rimuoverlo.",
+  "label": "Etichetta",
+  "rotate": "Ruota di 90°",
+  "remove": "Rimuovi",
+  "article": {
+    "drawTitle": "Disegnare un apparato per il laboratorio di chimica",
+    "drawBody": "Aggiungi un becher, una beuta, una buretta, un imbuto da filtrazione, un supporto o un altro strumento dal pannello Attrezzatura. Disponi ogni elemento, poi selezionalo per ruotarlo o aggiungere un’etichetta. Usa le etichette per indicare il nome degli strumenti o identificare i componenti dell’apparato. Con Annulla puoi tornare indietro di una modifica alla volta.",
+    "templatesTitle": "Partire da uno schema di filtrazione o titolazione",
+    "templatesBody": "Il modello Filtrazione per gravità mostra un imbuto sostenuto sopra una beuta di raccolta. Il modello Titolazione acido-base mostra una buretta fissata con una pinza sopra una beuta. In entrambi gli schemi puoi riposizionare gli elementi, rimuovere gli strumenti e modificare le etichette.",
+    "downloadTitle": "Esportare uno schema SVG per una relazione o una scheda didattica",
+    "downloadBody": "Scarica lo schema dell’apparato in SVG per inserirlo in una relazione, una presentazione o una scheda didattica. Il formato SVG mantiene nitidi linee e testo al variare delle dimensioni e lascia lo sfondo trasparente. Il disegno e l’esportazione avvengono nel browser."
+  }
+}

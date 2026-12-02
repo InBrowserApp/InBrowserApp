@@ -503,6 +503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "Pelukis Rajah Radas Makmal Kimia",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "Penyunting Papan Catur (FEN dan PGN)",
     slug: "chess-board-editor",

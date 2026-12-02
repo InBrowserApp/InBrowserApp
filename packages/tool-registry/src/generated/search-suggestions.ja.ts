@@ -503,6 +503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "化学実験装置図メーカー",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "チェス盤面エディター（FEN / PGN）",
     slug: "chess-board-editor",

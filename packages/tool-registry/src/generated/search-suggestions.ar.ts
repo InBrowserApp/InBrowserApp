@@ -503,6 +503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "أداة رسم مخططات التجارب الكيميائية",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "محرّر رقعة الشطرنج (FEN وPGN)",
     slug: "chess-board-editor",

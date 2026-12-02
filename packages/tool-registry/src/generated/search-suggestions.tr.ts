@@ -503,6 +503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "Kimya Deney Düzeneği Çizim Aracı",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "Satranç Tahtası Düzenleyicisi (FEN ve PGN)",
     slug: "chess-board-editor",
