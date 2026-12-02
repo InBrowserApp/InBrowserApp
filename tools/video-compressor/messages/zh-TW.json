@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇影片",
+  "changeFile": "更換影片",
+  "dropHint": "或將影片拖放至此",
+  "privacy": "影片會留在這部裝置上。",
+  "target": "目標大小",
+  "megabytes": "MB",
+  "targetHint": "匯出的 MP4 不會超過這個大小。",
+  "original": "原始大小",
+  "output": "匯出大小",
+  "compress": "壓縮影片",
+  "processing": "正在壓縮影片…",
+  "cancel": "取消",
+  "ready": "MP4 已準備好",
+  "unchanged": "這部 MP4 影片已符合目標大小。",
+  "preview": "預覽匯出的影片",
+  "download": "下載 MP4",
+  "invalidTarget": "請輸入大於 0 的檔案大小。",
+  "tooSmall": "無法將影片壓縮到這個大小。請提高目標大小，或先縮短影片。",
+  "failed": "無法壓縮這部影片。請試試其他 MP4、MOV、WebM、MKV 或 AVI 檔案。"
+}

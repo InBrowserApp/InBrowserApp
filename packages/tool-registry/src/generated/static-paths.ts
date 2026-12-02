@@ -57686,6 +57686,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-compressor",
+    language: "ar",
+  },
+  {
+    slug: "video-compressor",
+    language: "de",
+  },
+  {
+    slug: "video-compressor",
+    language: "en",
+  },
+  {
+    slug: "video-compressor",
+    language: "es",
+  },
+  {
+    slug: "video-compressor",
+    language: "fr",
+  },
+  {
+    slug: "video-compressor",
+    language: "he",
+  },
+  {
+    slug: "video-compressor",
+    language: "hi",
+  },
+  {
+    slug: "video-compressor",
+    language: "id",
+  },
+  {
+    slug: "video-compressor",
+    language: "it",
+  },
+  {
+    slug: "video-compressor",
+    language: "ja",
+  },
+  {
+    slug: "video-compressor",
+    language: "ko",
+  },
+  {
+    slug: "video-compressor",
+    language: "ms",
+  },
+  {
+    slug: "video-compressor",
+    language: "nl",
+  },
+  {
+    slug: "video-compressor",
+    language: "no",
+  },
+  {
+    slug: "video-compressor",
+    language: "pl",
+  },
+  {
+    slug: "video-compressor",
+    language: "pt",
+  },
+  {
+    slug: "video-compressor",
+    language: "ru",
+  },
+  {
+    slug: "video-compressor",
+    language: "sv",
+  },
+  {
+    slug: "video-compressor",
+    language: "th",
+  },
+  {
+    slug: "video-compressor",
+    language: "tr",
+  },
+  {
+    slug: "video-compressor",
+    language: "vi",
+  },
+  {
+    slug: "video-compressor",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-compressor",
+    language: "zh-TW",
+  },
+  {
     slug: "video-frame-extractor",
     language: "ar",
   },

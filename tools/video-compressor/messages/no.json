@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg video",
+  "changeFile": "Bytt video",
+  "dropHint": "eller slipp en video her",
+  "privacy": "Videoen blir på denne enheten.",
+  "target": "Ønsket filstørrelse",
+  "megabytes": "MB",
+  "targetHint": "Den eksporterte MP4-filen holder seg innenfor grensen.",
+  "original": "Opprinnelig størrelse",
+  "output": "Størrelse etter eksport",
+  "compress": "Komprimer video",
+  "processing": "Komprimerer videoen…",
+  "cancel": "Avbryt",
+  "ready": "MP4-filen er klar",
+  "unchanged": "Denne MP4-filen er allerede liten nok.",
+  "preview": "Forhåndsvisning av den eksporterte videoen",
+  "download": "Last ned MP4",
+  "invalidTarget": "Angi en filstørrelse som er større enn null.",
+  "tooSmall": "Videoen kunne ikke komprimeres til den størrelsen. Øk grensen eller forkort videoen først.",
+  "failed": "Kunne ikke komprimere videoen. Prøv en annen MP4-, MOV-, WebM-, MKV- eller AVI-fil."
+}

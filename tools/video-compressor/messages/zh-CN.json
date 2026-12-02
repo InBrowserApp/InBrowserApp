@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择视频",
+  "changeFile": "更换视频",
+  "dropHint": "或将视频拖到这里",
+  "privacy": "视频始终保留在当前设备上。",
+  "target": "目标大小",
+  "megabytes": "MB",
+  "targetHint": "导出的 MP4 不会超过此大小。",
+  "original": "原始大小",
+  "output": "导出大小",
+  "compress": "压缩视频",
+  "processing": "正在压缩视频…",
+  "cancel": "取消",
+  "ready": "MP4 已就绪",
+  "unchanged": "此 MP4 已符合目标大小。",
+  "preview": "预览导出的视频",
+  "download": "下载 MP4",
+  "invalidTarget": "请输入大于 0 的文件大小。",
+  "tooSmall": "无法将视频压缩到这个大小。请调高目标大小，或先缩短视频。",
+  "failed": "无法压缩此视频。请换一个 MP4、MOV、WebM、MKV 或 AVI 文件试试。"
+}

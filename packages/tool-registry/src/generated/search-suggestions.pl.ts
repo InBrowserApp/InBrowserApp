@@ -3139,6 +3139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Kompresja wideo",
+    slug: "video-compressor",
+  },
+  {
+    category: "video",
     name: "Wyodrębnianie klatek wideo",
     slug: "video-frame-extractor",
   },

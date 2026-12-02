@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih video",
+  "changeFile": "Ganti video",
+  "dropHint": "atau seret video ke sini",
+  "privacy": "Video Anda tetap di perangkat ini.",
+  "target": "Target ukuran file",
+  "megabytes": "MB",
+  "targetHint": "Ukuran MP4 hasil ekspor tidak akan melebihi batas ini.",
+  "original": "Ukuran asli",
+  "output": "Ukuran hasil ekspor",
+  "compress": "Kompres video",
+  "processing": "Mengompresi video…",
+  "cancel": "Batal",
+  "ready": "MP4 siap diunduh",
+  "unchanged": "Ukuran MP4 ini sudah sesuai batas yang ditentukan.",
+  "preview": "Pratinjau video hasil ekspor",
+  "download": "Unduh MP4",
+  "invalidTarget": "Masukkan ukuran file yang lebih besar dari nol.",
+  "tooSmall": "Video ini tidak bisa dikompres hingga ukuran tersebut. Naikkan target ukuran atau potong videonya terlebih dahulu.",
+  "failed": "Video ini tidak dapat dikompres. Coba file MP4, MOV, WebM, MKV, atau AVI lain."
+}
