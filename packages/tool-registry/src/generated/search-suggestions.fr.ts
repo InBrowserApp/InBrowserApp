@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Extraire les pièces jointes d’un PDF",
+    slug: "extract-pdf-attachments",
+  },
+  {
+    category: "pdf",
     name: "Extraire les tableaux d’un PDF",
     slug: "extract-pdf-tables",
   },

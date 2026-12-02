@@ -1,0 +1,4 @@
+{
+  "name": "Extrair anexos de PDF",
+  "description": "Extraia arquivos incorporados ao PDF ou anexados às páginas, como XML de notas fiscais eletrônicas e documentos de apoio. Baixe os arquivos separados ou em um ZIP no navegador."
+}

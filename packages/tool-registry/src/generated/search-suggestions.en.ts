@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Extract PDF Attachments",
+    slug: "extract-pdf-attachments",
+  },
+  {
+    category: "pdf",
     name: "Extract PDF Tables",
     slug: "extract-pdf-tables",
   },

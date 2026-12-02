@@ -1,0 +1,22 @@
+{
+  "open": "PDF aç",
+  "change": "PDF’yi değiştir",
+  "drop": "Ekleri bulmak için bir PDF bırakın",
+  "privacy": "PDF dosyanız ve ekleri tarayıcınızda kalır.",
+  "sample": "Bir örnek deneyin",
+  "reading": "Ekler okunuyor…",
+  "attachments": "Ekler ({count})",
+  "document": "Belge eki",
+  "page": "{page}. sayfa",
+  "pages": "Sayfalar {pages}",
+  "download": "İndir",
+  "downloadFile": "“{name}” dosyasını indir",
+  "downloadAll": "Tümünü indir (ZIP)",
+  "zipping": "ZIP hazırlanıyor…",
+  "noAttachments": "Gömülü ek bulunamadı",
+  "noAttachmentsHint": "Ekler panelinde dosyalar bulunan veya sayfalarına dosya eklenmiş bir PDF deneyin.",
+  "unreadable": "Okunamayan ekler ({count})",
+  "openError": "Bu PDF okunamadı. Başka bir kopyasını deneyin.",
+  "protectedError": "Bu PDF şifreli. Eklerini çıkarmak için şifresiz bir kopya açın.",
+  "zipError": "ZIP oluşturulamadı. Tekrar deneyin veya dosyaları tek tek indirin."
+}

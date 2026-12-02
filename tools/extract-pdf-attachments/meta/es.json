@@ -1,0 +1,4 @@
+{
+  "name": "Extraer archivos adjuntos de PDF",
+  "description": "Extrae archivos incrustados y adjuntos de las páginas de un PDF, como XML de facturas electrónicas o documentos de respaldo. Descárgalos por separado o en un ZIP desde tu navegador."
+}

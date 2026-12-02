@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Trích xuất tệp đính kèm từ PDF",
+    slug: "extract-pdf-attachments",
+  },
+  {
+    category: "pdf",
     name: "Trích xuất bảng từ PDF",
     slug: "extract-pdf-tables",
   },

@@ -1,0 +1,22 @@
+{
+  "open": "Otwórz PDF",
+  "change": "Zmień PDF",
+  "drop": "Upuść PDF, aby znaleźć jego załączniki",
+  "privacy": "PDF i załączniki pozostają w Twojej przeglądarce.",
+  "sample": "Wypróbuj przykład",
+  "reading": "Odczytywanie załączników…",
+  "attachments": "Załączniki ({count})",
+  "document": "Załącznik dokumentu",
+  "page": "Strona {page}",
+  "pages": "Strony {pages}",
+  "download": "Pobierz",
+  "downloadFile": "Pobierz {name}",
+  "downloadAll": "Pobierz wszystko (ZIP)",
+  "zipping": "Przygotowywanie ZIP-u…",
+  "noAttachments": "Brak osadzonych załączników",
+  "noAttachmentsHint": "Otwórz PDF z plikami wymienionymi w panelu załączników lub przypiętymi do strony.",
+  "unreadable": "Nieczytelne załączniki ({count})",
+  "openError": "Nie udało się odczytać tego pliku PDF. Spróbuj otworzyć inną kopię.",
+  "protectedError": "Ten PDF jest zaszyfrowany. Otwórz odblokowaną kopię, aby wyodrębnić załączniki.",
+  "zipError": "Nie udało się utworzyć archiwum ZIP. Spróbuj ponownie lub pobierz pliki pojedynczo."
+}

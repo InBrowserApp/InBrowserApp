@@ -19690,6 +19690,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "extract-pdf-attachments",
+    language: "ar",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "de",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "en",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "es",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "fr",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "he",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "hi",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "id",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "it",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "ja",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "ko",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "ms",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "nl",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "no",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "pl",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "pt",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "ru",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "sv",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "th",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "tr",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "vi",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "zh-CN",
+  },
+  {
+    slug: "extract-pdf-attachments",
+    language: "zh-TW",
+  },
+  {
     slug: "extract-pdf-tables",
     language: "ar",
   },

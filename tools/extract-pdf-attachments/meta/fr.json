@@ -1,0 +1,4 @@
+{
+  "name": "Extraire les pièces jointes d’un PDF",
+  "description": "Extrayez les fichiers intégrés à un PDF ou joints à ses pages, comme le XML d’une facture et les justificatifs. Téléchargez-les séparément ou dans un ZIP depuis votre navigateur."
+}

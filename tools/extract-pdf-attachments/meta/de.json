@@ -1,0 +1,4 @@
+{
+  "name": "PDF-Anhänge extrahieren",
+  "description": "Extrahiere eingebettete Dateien und Seitenanhänge aus PDFs, etwa Rechnungs-XML und Begleitdokumente. Lade einzelne Dateien oder alle zusammen als ZIP direkt im Browser herunter."
+}

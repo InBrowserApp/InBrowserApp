@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "ดึงไฟล์แนบจาก PDF",
+    slug: "extract-pdf-attachments",
+  },
+  {
+    category: "pdf",
     name: "ดึงตารางจาก PDF",
     slug: "extract-pdf-tables",
   },

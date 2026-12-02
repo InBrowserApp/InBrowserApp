@@ -1,0 +1,22 @@
+{
+  "open": "Open PDF",
+  "change": "Change PDF",
+  "drop": "Drop a PDF to find its attachments",
+  "privacy": "Your PDF and attachments stay in your browser.",
+  "sample": "Try a sample",
+  "reading": "Reading attachments…",
+  "attachments": "Attachments ({count})",
+  "document": "Document attachment",
+  "page": "Page {page}",
+  "pages": "Pages {pages}",
+  "download": "Download",
+  "downloadFile": "Download {name}",
+  "downloadAll": "Download all (ZIP)",
+  "zipping": "Preparing ZIP…",
+  "noAttachments": "No embedded attachments found",
+  "noAttachmentsHint": "Try a PDF with files listed in its attachments panel or pinned to a page.",
+  "unreadable": "Unreadable attachments ({count})",
+  "openError": "Could not read this PDF. Try another copy.",
+  "protectedError": "This PDF is encrypted. Open an unlocked copy to extract its attachments.",
+  "zipError": "Could not create the ZIP. Try again or download the files individually."
+}

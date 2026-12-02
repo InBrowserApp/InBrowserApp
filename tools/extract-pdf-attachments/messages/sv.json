@@ -1,0 +1,22 @@
+{
+  "open": "Öppna PDF",
+  "change": "Byt PDF",
+  "drop": "Släpp en PDF här för att se bilagorna",
+  "privacy": "PDF-filen och bilagorna stannar i webbläsaren.",
+  "sample": "Prova ett exempel",
+  "reading": "Läser bilagor…",
+  "attachments": "Bilagor ({count})",
+  "document": "Dokumentbilaga",
+  "page": "Sida {page}",
+  "pages": "Sidor {pages}",
+  "download": "Ladda ner",
+  "downloadFile": "Ladda ner {name}",
+  "downloadAll": "Ladda ner alla (ZIP)",
+  "zipping": "Förbereder ZIP-fil…",
+  "noAttachments": "Inga inbäddade bilagor hittades",
+  "noAttachmentsHint": "Prova en PDF med filer i bilagepanelen eller bilagor som är fästa på en sida.",
+  "unreadable": "Oläsliga bilagor ({count})",
+  "openError": "Det gick inte att läsa PDF-filen. Prova en annan kopia.",
+  "protectedError": "PDF-filen är krypterad. Öppna en olåst kopia för att extrahera bilagorna.",
+  "zipError": "Det gick inte att skapa ZIP-filen. Försök igen eller ladda ner filerna var för sig."
+}

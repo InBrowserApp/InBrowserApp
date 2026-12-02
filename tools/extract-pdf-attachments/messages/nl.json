@@ -1,0 +1,22 @@
+{
+  "open": "PDF openen",
+  "change": "PDF vervangen",
+  "drop": "Sleep een PDF hierheen om de bijlagen te bekijken",
+  "privacy": "Je PDF en bijlagen blijven in je browser.",
+  "sample": "Voorbeeld proberen",
+  "reading": "Bijlagen worden gelezen…",
+  "attachments": "Bijlagen ({count})",
+  "document": "Documentbijlage",
+  "page": "Pagina {page}",
+  "pages": "Pagina’s {pages}",
+  "download": "Downloaden",
+  "downloadFile": "{name} downloaden",
+  "downloadAll": "Alles downloaden (ZIP)",
+  "zipping": "ZIP wordt voorbereid…",
+  "noAttachments": "Geen ingesloten bijlagen gevonden",
+  "noAttachmentsHint": "Probeer een PDF met bestanden in het bijlagenvenster of met bijlagen op een pagina.",
+  "unreadable": "Onleesbare bijlagen ({count})",
+  "openError": "Deze PDF kan niet worden gelezen. Probeer een andere kopie.",
+  "protectedError": "Deze PDF is versleuteld. Open een ontgrendelde kopie om de bijlagen op te halen.",
+  "zipError": "Het ZIP-bestand kan niet worden gemaakt. Probeer het opnieuw of download de bestanden afzonderlijk."
+}
