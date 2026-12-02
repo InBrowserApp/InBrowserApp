@@ -1,0 +1,4 @@
+{
+  "name": "Forme d’onde vidéo et vectorscope",
+  "description": "Analysez la luminosité et les couleurs d’une vidéo SDR locale. Suivez la forme d’onde de luminance et le vectorscope Cb/Cr pendant la lecture ou en parcourant le clip."
+}

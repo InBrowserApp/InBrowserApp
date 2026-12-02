@@ -1,0 +1,4 @@
+{
+  "name": "Forma de onda de vídeo e vetorscópio",
+  "description": "Analise o brilho e as cores de um vídeo SDR local. Acompanhe a forma de onda de luminância e o vetorscópio Cb/Cr ao reproduzir ou navegar pelo clipe."
+}

@@ -1,0 +1,26 @@
+{
+  "video": "Video",
+  "chooseVideo": "Välj video",
+  "example": "Prova färgbalkar och en gråskalegradient",
+  "formats": "MP4, WebM och andra videoformat som stöds av webbläsaren",
+  "empty": "Välj en video för att se vågformen och vektorskopet.",
+  "loading": "Läser den första bildrutan…",
+  "videoError": "Det gick inte att spela upp videon. Prova ett SDR-klipp i MP4- eller WebM-format.",
+  "analysisError": "Det gick inte att läsa bildrutan. Hoppa till en annan tidpunkt eller öppna ett annat klipp.",
+  "waveform": "Lumavågform",
+  "vectorscope": "Vektorskop",
+  "level": "Lumanivå (%)",
+  "targets": "Färgreferenser vid 75%",
+  "range": "Lumaintervall {min}–{max}",
+  "position": "Tid {time}",
+  "article": {
+    "useTitle": "Kontrollera ljusstyrka och färg i en videobildruta",
+    "useBody": "Öppna ett lokalt SDR-klipp och använd videokontrollerna för att spela upp, pausa eller hoppa till en annan tidpunkt. Båda mätarna följer den aktuella bildrutan. I exemplet bildar färgbalkarna separata grupper i vektorskopet. Hoppa förbi mitten av klippet för att se en neutral gråskalegradient. Den syns som en linje i vågformen och samlas nära mitten av vektorskopet.",
+    "waveTitle": "Så läser du en lumavågform",
+    "waveBody": "Den horisontella axeln följer bilden från vänster till höger. Den vertikala axeln visar den avkodade bildnivån, från svart vid 0% till vitt vid 100%. Med vågformen kan du hitta högdagrar, mörka skuggor och förändringar i ljusstyrka över bildrutan. Ju ljusare spåret är, desto fler av de provtagna pixlarna har samma position och nivå.",
+    "vectorTitle": "Så läser du vektorskopet",
+    "vectorBody": "Vektorskopet visar Cb på den horisontella axeln och Cr på den vertikala. En punktgrupps riktning visar färgtonen. Avståndet från mitten visar hur stark färgen är (kroma). Neutrala färger samlas nära mitten. De sex markeringarna visar var rött, magenta, blått, cyan, grönt och gult ligger vid 75% av den kodade signalens amplitud.",
+    "limitsTitle": "Vad förhandsvisningen i webbläsaren mäter",
+    "limitsBody": "Mätarna hämtar pixelvärden från bildrutan som webbläsaren har avkodat och använder luma- och kromakoefficienter enligt Rec.709. Det ger en SDR-förhandsvisning av bilden. Webbläsaren kan ändra färger och signalnivåer vid avkodningen. Använd videoredigerarens signalmätare för HDR-mastring eller kontroll av sändningsnivåer. Videofiler bearbetas lokalt."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "video": "Video",
+  "chooseVideo": "Video kiezen",
+  "example": "Probeer kleurbalken en grijsverloop",
+  "formats": "MP4, WebM en andere videoformaten die je browser ondersteunt",
+  "empty": "Kies een video om de golfvorm en vectorscoop te bekijken.",
+  "loading": "Eerste videoframe lezen…",
+  "videoError": "Deze video kon niet worden afgespeeld. Probeer een SDR-clip in MP4- of WebM-formaat.",
+  "analysisError": "Dit videoframe kon niet worden gelezen. Spring naar een ander moment of open een andere clip.",
+  "waveform": "Luma-golfvorm",
+  "vectorscope": "Vectorscoop",
+  "level": "Luma-niveau (%)",
+  "targets": "Kleurmarkeringen op 75%",
+  "range": "Luma-bereik {min}–{max}",
+  "position": "Positie {time}",
+  "article": {
+    "useTitle": "Controleer de helderheid en kleur van een videoframe",
+    "useBody": "Open een lokale SDR-clip en gebruik de videobediening om af te spelen, te pauzeren of naar een ander moment te springen. Beide meters volgen het huidige beeld. In het voorbeeld vormen de kleurbalken aparte groepen in de vectorscoop. Spring naar een moment voorbij de helft voor een neutraal grijsverloop. Dat vormt een lijn in de golfvorm en ligt in de vectorscoop dicht bij het midden.",
+    "waveTitle": "Lees een luma-golfvorm",
+    "waveBody": "De horizontale as volgt het beeld van links naar rechts. De verticale as toont het gedecodeerde beeldniveau, van zwart op 0% tot wit op 100%. Gebruik de golfvorm om hooglichten, donkere schaduwen of veranderingen in helderheid over de breedte van het frame te vinden. Hoe helderder het spoor, hoe meer bemonsterde pixels die positie en dat niveau delen.",
+    "vectorTitle": "Lees de vectorscoop",
+    "vectorBody": "De vectorscoop zet Cb uit langs de horizontale as en Cr langs de verticale as. De richting van een groep punten geeft de kleurtint aan. De afstand tot het midden geeft de chroma aan. Neutrale kleuren liggen dicht bij het midden. De zes markeringen tonen de posities van rood, magenta, blauw, cyaan, groen en geel bij 75% van de gecodeerde signaalamplitude.",
+    "limitsTitle": "Wat meet de browserweergave?",
+    "limitsBody": "De meters nemen monsters uit het door je browser gedecodeerde videoframe en gebruiken de luma- en chromacoëfficiënten van Rec.709. Zo krijg je een SDR-voorvertoning. Je browser kan kleuren en signaalniveaus tijdens het decoderen omzetten. Gebruik de signaalmeters van je video-editor voor HDR-mastering of controle van uitzendniveaus. Videobestanden worden lokaal verwerkt."
+  }
+}

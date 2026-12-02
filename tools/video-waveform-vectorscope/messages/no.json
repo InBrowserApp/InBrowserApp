@@ -1,0 +1,26 @@
+{
+  "video": "Video",
+  "chooseVideo": "Velg video",
+  "example": "Prøv fargefelter og gråtonegradient",
+  "formats": "MP4, WebM og andre videoformater nettleseren støtter",
+  "empty": "Velg en video for å se bølgeformen og vektorskopet.",
+  "loading": "Leser første videobilde…",
+  "videoError": "Kunne ikke spille av videoen. Prøv et SDR-klipp i MP4- eller WebM-format.",
+  "analysisError": "Kunne ikke lese videobildet. Hopp til et annet tidspunkt eller åpne et annet klipp.",
+  "waveform": "Lumabølgeform",
+  "vectorscope": "Vektorskop",
+  "level": "Lumanivå (%)",
+  "targets": "Fargemarkører ved 75%",
+  "range": "Lumaområde {min}–{max}",
+  "position": "Tidspunkt {time}",
+  "article": {
+    "useTitle": "Sjekk lysstyrken og fargene i et videobilde",
+    "useBody": "Åpne et lokalt SDR-klipp og bruk videokontrollene til å spille av, sette på pause eller hoppe til et annet tidspunkt. Begge målerne viser data for gjeldende videobilde. I eksempelet danner fargefeltene separate grupper i vektorskopet. Hopp forbi midten av klippet for å se en nøytral gråtonegradient. Den vises som en linje i bølgeformen og samler seg nær midten av vektorskopet.",
+    "waveTitle": "Slik leser du en lumabølgeform",
+    "waveBody": "Den horisontale aksen følger bildet fra venstre mot høyre. Den vertikale aksen viser det dekodede bildenivået, fra svart ved 0% til hvitt ved 100%. Bruk bølgeformen til å finne høylys, mørke skygger og endringer i lysstyrke på tvers av bildet. Jo lysere sporet er, desto flere av de analyserte pikslene har samme posisjon og nivå.",
+    "vectorTitle": "Slik leser du vektorskopet",
+    "vectorBody": "Vektorskopet viser Cb langs den horisontale aksen og Cr langs den vertikale. Retningen til en punktgruppe viser fargetonen. Avstanden fra midten viser kroma. Nøytrale farger samler seg nær midten. De seks markørene viser plasseringen til rødt, magenta, blått, cyan, grønt og gult ved 75% av den kodede signalamplituden.",
+    "limitsTitle": "Hva måler forhåndsvisningen i nettleseren?",
+    "limitsBody": "Målerne henter pikselverdier fra videobildet nettleseren har dekodet, og bruker luma- og kromakoeffisientene fra Rec.709. Dette gir en SDR-forhåndsvisning av bildet. Nettleseren kan endre farger og signalnivåer under dekoding. Bruk signalmålerne i videoredigeringsprogrammet til HDR-mastering eller kontroll av kringkastingsnivåer. Videofiler behandles lokalt."
+  }
+}

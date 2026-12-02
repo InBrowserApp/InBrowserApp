@@ -1,0 +1,26 @@
+{
+  "video": "Vídeo",
+  "chooseVideo": "Escolher vídeo",
+  "example": "Testar barras de cor e gradiente de cinza",
+  "formats": "MP4, WebM e outros formatos de vídeo compatíveis com seu navegador",
+  "empty": "Escolha um vídeo para ver a forma de onda e o vetorscópio.",
+  "loading": "Lendo o primeiro quadro…",
+  "videoError": "Não foi possível reproduzir este vídeo. Tente um clipe SDR em MP4 ou WebM.",
+  "analysisError": "Não foi possível ler o quadro. Tente ir a outro ponto do vídeo ou abrir outro clipe.",
+  "waveform": "Forma de onda de luminância",
+  "vectorscope": "Vetorscópio",
+  "level": "Nível de luminância (%)",
+  "targets": "Referências de cor a 75%",
+  "range": "Faixa de luminância {min}–{max}",
+  "position": "Posição {time}",
+  "article": {
+    "useTitle": "Confira o brilho e as cores de um quadro de vídeo",
+    "useBody": "Abra um clipe SDR do seu dispositivo e use os controles para reproduzir, pausar ou ir a outro ponto. Os dois instrumentos acompanham o quadro atual. No exemplo, as barras de cor formam grupos separados no vetorscópio. Avance até depois da metade do clipe para ver um gradiente de cinzas neutros, que traça uma linha na forma de onda e se concentra perto do centro do vetorscópio.",
+    "waveTitle": "Como ler uma forma de onda de luminância",
+    "waveBody": "O eixo horizontal acompanha a imagem da esquerda para a direita. O eixo vertical mostra o nível da imagem decodificada, do preto a 0% ao branco a 100%. Use a forma de onda para localizar áreas claras, sombras escuras ou mudanças de brilho no quadro. Um traço mais brilhante indica que mais pixels da amostra compartilham a mesma posição e o mesmo nível.",
+    "vectorTitle": "Como ler o vetorscópio",
+    "vectorBody": "O vetorscópio mostra Cb no eixo horizontal e Cr no vertical. A direção de um grupo indica a matiz da cor, e a distância até o centro indica o croma. As cores neutras se concentram perto do centro. Os seis marcadores mostram as posições do vermelho, magenta, azul, ciano, verde e amarelo com amplitude de sinal de 75%.",
+    "limitsTitle": "O que a prévia no navegador mede",
+    "limitsBody": "Os instrumentos coletam amostras do quadro decodificado pelo navegador e usam os coeficientes de luma e croma da norma Rec.709. Assim você pode avaliar a imagem SDR. O navegador pode converter as cores e os níveis durante a decodificação. Para masterização HDR ou verificação dos níveis de transmissão, use os instrumentos de análise de sinal do seu editor de vídeo. Os arquivos de vídeo são processados localmente."
+  }
+}

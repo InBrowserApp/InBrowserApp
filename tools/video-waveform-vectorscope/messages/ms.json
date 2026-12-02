@@ -1,0 +1,26 @@
+{
+  "video": "Video",
+  "chooseVideo": "Pilih video",
+  "example": "Cuba bar warna dan kecerunan kelabu",
+  "formats": "MP4, WebM dan format video lain yang disokong oleh pelayar anda",
+  "empty": "Pilih video untuk melihat bentuk gelombang dan vectorscope.",
+  "loading": "Membaca bingkai pertama…",
+  "videoError": "Video ini tidak dapat dimainkan. Cuba klip SDR MP4 atau WebM.",
+  "analysisError": "Bingkai video tidak dapat dibaca. Cuba beralih ke bahagian lain atau buka klip lain.",
+  "waveform": "Bentuk gelombang luma",
+  "vectorscope": "Vectorscope",
+  "level": "Aras luma (%)",
+  "targets": "Penanda warna isyarat 75%",
+  "range": "Julat luma {min}–{max}",
+  "position": "Kedudukan {time}",
+  "article": {
+    "useTitle": "Periksa kecerahan dan warna bingkai video",
+    "useBody": "Buka klip SDR daripada peranti anda, kemudian gunakan kawalan video untuk memainkan, menjeda atau beralih ke bahagian lain. Kedua-dua skop mengikut imej yang sedang dipaparkan. Dalam klip contoh, bar warna menghasilkan kelompok berasingan pada vectorscope. Lompat ke bahagian selepas titik tengah untuk melihat kecerunan kelabu neutral. Kecerunan itu membentuk garisan pada bentuk gelombang dan tertumpu berhampiran pusat vectorscope.",
+    "waveTitle": "Cara membaca bentuk gelombang luma",
+    "waveBody": "Paksi mendatar mengikut imej dari kiri ke kanan. Paksi menegak menunjukkan aras imej selepas dinyahkod, daripada hitam pada 0% hingga putih pada 100%. Gunakan bentuk gelombang untuk mencari sorotan terang, bayang gelap atau perubahan kecerahan merentasi bingkai. Jejak yang lebih terang bermakna lebih banyak piksel sampel berada pada kedudukan mendatar dan aras luma yang sama.",
+    "vectorTitle": "Cara membaca vectorscope",
+    "vectorBody": "Vectorscope memplot Cb pada paksi mendatar dan Cr pada paksi menegak. Arah kelompok menunjukkan rona warna, manakala jaraknya dari pusat menunjukkan kroma. Warna neutral berkumpul berhampiran pusat. Enam penanda menunjukkan kedudukan merah, magenta, biru, sian, hijau dan kuning apabila amplitud isyarat yang dikodkan ialah 75%.",
+    "limitsTitle": "Perkara yang diukur oleh pratonton pelayar",
+    "limitsBody": "Kedua-dua skop mengambil sampel daripada bingkai yang dinyahkod oleh pelayar dan menggunakan pekali luma dan kroma Rec.709. Ini memberikan pratonton praktikal untuk imej SDR. Pelayar boleh menukar warna dan aras semasa menyahkod video. Gunakan skop isyarat dalam penyunting video anda untuk pemasteran HDR atau semakan aras siaran. Fail video diproses pada peranti anda."
+  }
+}

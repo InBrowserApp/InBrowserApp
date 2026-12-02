@@ -3478,6 +3478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "video-trimmer",
   },
   {
+    category: "video",
+    name: "مخطط موجة الفيديو وراسم المتجهات",
+    slug: "video-waveform-vectorscope",
+  },
+  {
     category: "text",
     name: "مدقق رقم VIN",
     slug: "vin-validator",

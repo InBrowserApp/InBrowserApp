@@ -871,6 +871,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/video-subtitle-generator/page"),
   "video-to-gif": () => import("@tool/video-to-gif/page"),
   "video-trimmer": () => import("@tool/video-trimmer/page"),
+  "video-waveform-vectorscope": () =>
+    import("@tool/video-waveform-vectorscope/page"),
   "vin-validator": () => import("@tool/vin-validator/page"),
   "vlsm-calculator": () => import("@tool/vlsm-calculator/page"),
   "warc-viewer": () => import("@tool/warc-viewer/page"),

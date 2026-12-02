@@ -91062,6 +91062,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["video-to-gif", "video-audio-extractor"],
   },
   {
+    slug: "video-waveform-vectorscope",
+    category: "video",
+    icon: "activity",
+    tags: [
+      "video scopes",
+      "waveform monitor",
+      "luma waveform",
+      "vectorscope",
+      "chroma",
+      "color grading",
+      "rec.709",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط موجة الفيديو وراسم المتجهات",
+        description:
+          "افحص السطوع والألوان في فيديو SDR على جهازك. تابع موجة السطوع وراسم المتجهات Cb/Cr لحظيًا أثناء تشغيل المقطع أو التنقّل بين إطاراته.",
+      },
+      de: {
+        name: "Video-Wellenform und Vektorskop",
+        description:
+          "Prüfe Helligkeit und Farbe eines lokalen SDR-Videos. Sieh die Luma-Wellenform und das Cb/Cr-Vektorskop beim Abspielen oder Springen zu einer anderen Stelle.",
+      },
+      en: {
+        name: "Video Waveform & Vectorscope",
+        description:
+          "Inspect brightness and color in a local SDR video. See a live luma waveform and Cb/Cr vectorscope while playing or seeking through your clip.",
+      },
+      es: {
+        name: "Forma de onda de video y vectorscopio",
+        description:
+          "Analiza el brillo y el color de un video SDR de tu dispositivo. Consulta la forma de onda de luminancia y el vectorscopio Cb/Cr mientras reproduces el video o cambias de posición.",
+      },
+      fr: {
+        name: "Forme d’onde vidéo et vectorscope",
+        description:
+          "Analysez la luminosité et les couleurs d’une vidéo SDR locale. Suivez la forme d’onde de luminance et le vectorscope Cb/Cr pendant la lecture ou en parcourant le clip.",
+      },
+      he: {
+        name: "צורת גל ווקטורסקופ לווידאו",
+        description:
+          "בדקו בהירות וצבע בקובץ וידאו SDR מהמכשיר. צפו בצורת גל של לומה ובווקטורסקופ Cb/Cr בזמן ניגון הקטע או מעבר לנקודה אחרת בו.",
+      },
+      hi: {
+        name: "वीडियो वेवफ़ॉर्म और वेक्टरस्कोप",
+        description:
+          "अपने डिवाइस पर मौजूद SDR वीडियो की चमक और रंग जाँचें। वीडियो चलाते हुए या उसके किसी और हिस्से पर जाकर लूमा वेवफ़ॉर्म और Cb/Cr वेक्टरस्कोप देखें।",
+      },
+      id: {
+        name: "Bentuk Gelombang Video dan Vectorscope",
+        description:
+          "Periksa kecerahan dan warna video SDR dari perangkat Anda. Lihat bentuk gelombang luma dan vectorscope Cb/Cr saat video diputar atau dipindah ke posisi lain.",
+      },
+      it: {
+        name: "Forma d’onda video e vettorscopio",
+        description:
+          "Analizza luminosità e colore in un video SDR locale. Segui la forma d’onda di luminanza e il vettorscopio Cb/Cr mentre riproduci o scorri la clip.",
+      },
+      ja: {
+        name: "映像波形・ベクトルスコープ",
+        description:
+          "端末にあるSDR動画の明るさと色を確認。再生中やシーク時に、輝度波形とCb/Crベクトルスコープをリアルタイムで表示します。",
+      },
+      ko: {
+        name: "비디오 파형과 벡터스코프",
+        description:
+          "기기에 있는 SDR 영상의 밝기와 색을 확인하세요. 영상을 재생하거나 재생 위치를 옮기면서 루마 파형과 Cb/Cr 벡터스코프를 실시간으로 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Bentuk Gelombang Video dan Vectorscope",
+        description:
+          "Periksa kecerahan dan warna video SDR daripada peranti anda. Lihat bentuk gelombang luma dan vectorscope Cb/Cr semasa memainkan klip atau beralih ke bahagian lain.",
+      },
+      nl: {
+        name: "Videogolfvorm en vectorscoop",
+        description:
+          "Bekijk helderheid en kleur in een lokale SDR-video. Volg de luma-golfvorm en Cb/Cr-vectorscoop terwijl je de video afspeelt of naar een ander moment springt.",
+      },
+      no: {
+        name: "Videobølgeform og vektorskop",
+        description:
+          "Sjekk lysstyrke og farge i en lokal SDR-video. Se lumabølgeformen og Cb/Cr-vektorskopet mens du spiller av eller hopper i klippet.",
+      },
+      pl: {
+        name: "Wykres luma i wektoroskop wideo",
+        description:
+          "Sprawdź jasność i kolory w lokalnym wideo SDR. Obserwuj wykres luma i wektoroskop Cb/Cr w trakcie odtwarzania lub przewijania klipu.",
+      },
+      pt: {
+        name: "Forma de onda de vídeo e vetorscópio",
+        description:
+          "Analise o brilho e as cores de um vídeo SDR local. Acompanhe a forma de onda de luminância e o vetorscópio Cb/Cr ao reproduzir ou navegar pelo clipe.",
+      },
+      ru: {
+        name: "Осциллограмма видео и вектороскоп",
+        description:
+          "Проверяйте яркость и цвет локального SDR-видео. Следите за осциллограммой яркости и вектороскопом Cb/Cr при воспроизведении или перемотке клипа.",
+      },
+      sv: {
+        name: "Videovågform och vektorskop",
+        description:
+          "Granska ljusstyrka och färg i en lokal SDR-video. Följ en lumavågform och ett Cb/Cr-vektorskop när du spelar upp eller hoppar i klippet.",
+      },
+      th: {
+        name: "กราฟรูปคลื่นวิดีโอและเวกเตอร์สโคป",
+        description:
+          "ตรวจความสว่างและสีของวิดีโอ SDR ในอุปกรณ์ ดูรูปคลื่นลูมาและเวกเตอร์สโคป Cb/Cr ที่อัปเดตตามภาพขณะเล่นหรือเลื่อนไปยังช่วงอื่นในคลิป",
+      },
+      tr: {
+        name: "Video Dalga Biçimi ve Vektörskop",
+        description:
+          "Cihazınızdaki bir SDR videonun parlaklığını ve renklerini inceleyin. Videoyu oynatırken veya başka bir noktaya atlarken luma dalga biçimini ve Cb/Cr vektörskopunu anlık izleyin.",
+      },
+      vi: {
+        name: "Dạng sóng và Vectorscope cho video",
+        description:
+          "Kiểm tra độ sáng và màu sắc của video SDR trên thiết bị. Xem dạng sóng luma và Vectorscope Cb/Cr cập nhật theo khung hình khi phát hoặc tua video.",
+      },
+      "zh-CN": {
+        name: "视频波形与矢量示波器",
+        description:
+          "检查本地 SDR 视频的亮度和色彩。播放视频或拖动进度条时，实时查看亮度波形和 Cb/Cr 矢量示波器。",
+      },
+      "zh-TW": {
+        name: "影片波形與向量示波器",
+        description:
+          "檢查本機 SDR 影片的亮度與色彩。播放影片或拖曳播放進度時，即時查看亮度波形和 Cb/Cr 向量示波器。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+    relatedTools: ["lut-preview", "image-histogram", "video-frame-extractor"],
+  },
+  {
     slug: "vin-validator",
     category: "text",
     icon: "car",
@@ -185530,6 +185663,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["video-editing", "video-track-extraction"],
     relatedTools: ["video-to-gif", "video-audio-extractor"],
+  },
+  "video-waveform-vectorscope": {
+    slug: "video-waveform-vectorscope",
+    category: "video",
+    icon: "activity",
+    tags: [
+      "video scopes",
+      "waveform monitor",
+      "luma waveform",
+      "vectorscope",
+      "chroma",
+      "color grading",
+      "rec.709",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط موجة الفيديو وراسم المتجهات",
+        description:
+          "افحص السطوع والألوان في فيديو SDR على جهازك. تابع موجة السطوع وراسم المتجهات Cb/Cr لحظيًا أثناء تشغيل المقطع أو التنقّل بين إطاراته.",
+      },
+      de: {
+        name: "Video-Wellenform und Vektorskop",
+        description:
+          "Prüfe Helligkeit und Farbe eines lokalen SDR-Videos. Sieh die Luma-Wellenform und das Cb/Cr-Vektorskop beim Abspielen oder Springen zu einer anderen Stelle.",
+      },
+      en: {
+        name: "Video Waveform & Vectorscope",
+        description:
+          "Inspect brightness and color in a local SDR video. See a live luma waveform and Cb/Cr vectorscope while playing or seeking through your clip.",
+      },
+      es: {
+        name: "Forma de onda de video y vectorscopio",
+        description:
+          "Analiza el brillo y el color de un video SDR de tu dispositivo. Consulta la forma de onda de luminancia y el vectorscopio Cb/Cr mientras reproduces el video o cambias de posición.",
+      },
+      fr: {
+        name: "Forme d’onde vidéo et vectorscope",
+        description:
+          "Analysez la luminosité et les couleurs d’une vidéo SDR locale. Suivez la forme d’onde de luminance et le vectorscope Cb/Cr pendant la lecture ou en parcourant le clip.",
+      },
+      he: {
+        name: "צורת גל ווקטורסקופ לווידאו",
+        description:
+          "בדקו בהירות וצבע בקובץ וידאו SDR מהמכשיר. צפו בצורת גל של לומה ובווקטורסקופ Cb/Cr בזמן ניגון הקטע או מעבר לנקודה אחרת בו.",
+      },
+      hi: {
+        name: "वीडियो वेवफ़ॉर्म और वेक्टरस्कोप",
+        description:
+          "अपने डिवाइस पर मौजूद SDR वीडियो की चमक और रंग जाँचें। वीडियो चलाते हुए या उसके किसी और हिस्से पर जाकर लूमा वेवफ़ॉर्म और Cb/Cr वेक्टरस्कोप देखें।",
+      },
+      id: {
+        name: "Bentuk Gelombang Video dan Vectorscope",
+        description:
+          "Periksa kecerahan dan warna video SDR dari perangkat Anda. Lihat bentuk gelombang luma dan vectorscope Cb/Cr saat video diputar atau dipindah ke posisi lain.",
+      },
+      it: {
+        name: "Forma d’onda video e vettorscopio",
+        description:
+          "Analizza luminosità e colore in un video SDR locale. Segui la forma d’onda di luminanza e il vettorscopio Cb/Cr mentre riproduci o scorri la clip.",
+      },
+      ja: {
+        name: "映像波形・ベクトルスコープ",
+        description:
+          "端末にあるSDR動画の明るさと色を確認。再生中やシーク時に、輝度波形とCb/Crベクトルスコープをリアルタイムで表示します。",
+      },
+      ko: {
+        name: "비디오 파형과 벡터스코프",
+        description:
+          "기기에 있는 SDR 영상의 밝기와 색을 확인하세요. 영상을 재생하거나 재생 위치를 옮기면서 루마 파형과 Cb/Cr 벡터스코프를 실시간으로 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Bentuk Gelombang Video dan Vectorscope",
+        description:
+          "Periksa kecerahan dan warna video SDR daripada peranti anda. Lihat bentuk gelombang luma dan vectorscope Cb/Cr semasa memainkan klip atau beralih ke bahagian lain.",
+      },
+      nl: {
+        name: "Videogolfvorm en vectorscoop",
+        description:
+          "Bekijk helderheid en kleur in een lokale SDR-video. Volg de luma-golfvorm en Cb/Cr-vectorscoop terwijl je de video afspeelt of naar een ander moment springt.",
+      },
+      no: {
+        name: "Videobølgeform og vektorskop",
+        description:
+          "Sjekk lysstyrke og farge i en lokal SDR-video. Se lumabølgeformen og Cb/Cr-vektorskopet mens du spiller av eller hopper i klippet.",
+      },
+      pl: {
+        name: "Wykres luma i wektoroskop wideo",
+        description:
+          "Sprawdź jasność i kolory w lokalnym wideo SDR. Obserwuj wykres luma i wektoroskop Cb/Cr w trakcie odtwarzania lub przewijania klipu.",
+      },
+      pt: {
+        name: "Forma de onda de vídeo e vetorscópio",
+        description:
+          "Analise o brilho e as cores de um vídeo SDR local. Acompanhe a forma de onda de luminância e o vetorscópio Cb/Cr ao reproduzir ou navegar pelo clipe.",
+      },
+      ru: {
+        name: "Осциллограмма видео и вектороскоп",
+        description:
+          "Проверяйте яркость и цвет локального SDR-видео. Следите за осциллограммой яркости и вектороскопом Cb/Cr при воспроизведении или перемотке клипа.",
+      },
+      sv: {
+        name: "Videovågform och vektorskop",
+        description:
+          "Granska ljusstyrka och färg i en lokal SDR-video. Följ en lumavågform och ett Cb/Cr-vektorskop när du spelar upp eller hoppar i klippet.",
+      },
+      th: {
+        name: "กราฟรูปคลื่นวิดีโอและเวกเตอร์สโคป",
+        description:
+          "ตรวจความสว่างและสีของวิดีโอ SDR ในอุปกรณ์ ดูรูปคลื่นลูมาและเวกเตอร์สโคป Cb/Cr ที่อัปเดตตามภาพขณะเล่นหรือเลื่อนไปยังช่วงอื่นในคลิป",
+      },
+      tr: {
+        name: "Video Dalga Biçimi ve Vektörskop",
+        description:
+          "Cihazınızdaki bir SDR videonun parlaklığını ve renklerini inceleyin. Videoyu oynatırken veya başka bir noktaya atlarken luma dalga biçimini ve Cb/Cr vektörskopunu anlık izleyin.",
+      },
+      vi: {
+        name: "Dạng sóng và Vectorscope cho video",
+        description:
+          "Kiểm tra độ sáng và màu sắc của video SDR trên thiết bị. Xem dạng sóng luma và Vectorscope Cb/Cr cập nhật theo khung hình khi phát hoặc tua video.",
+      },
+      "zh-CN": {
+        name: "视频波形与矢量示波器",
+        description:
+          "检查本地 SDR 视频的亮度和色彩。播放视频或拖动进度条时，实时查看亮度波形和 Cb/Cr 矢量示波器。",
+      },
+      "zh-TW": {
+        name: "影片波形與向量示波器",
+        description:
+          "檢查本機 SDR 影片的亮度與色彩。播放影片或拖曳播放進度時，即時查看亮度波形和 Cb/Cr 向量示波器。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+    relatedTools: ["lut-preview", "image-histogram", "video-frame-extractor"],
   },
   "vin-validator": {
     slug: "vin-validator",

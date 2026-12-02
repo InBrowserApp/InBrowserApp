@@ -3478,6 +3478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "video-trimmer",
   },
   {
+    category: "video",
+    name: "Video-Wellenform und Vektorskop",
+    slug: "video-waveform-vectorscope",
+  },
+  {
     category: "text",
     name: "VIN-Validator",
     slug: "vin-validator",

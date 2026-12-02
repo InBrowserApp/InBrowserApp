@@ -1,0 +1,26 @@
+{
+  "video": "Video",
+  "chooseVideo": "Scegli video",
+  "example": "Prova barre colore e gradiente di grigio",
+  "formats": "MP4, WebM e altri formati video supportati dal browser",
+  "empty": "Scegli un video per vederne la forma d’onda e il vettorscopio.",
+  "loading": "Lettura del primo fotogramma…",
+  "videoError": "Impossibile riprodurre il video. Prova una clip SDR in formato MP4 o WebM.",
+  "analysisError": "Impossibile leggere il fotogramma. Spostati in un altro punto del video o apri un’altra clip.",
+  "waveform": "Forma d’onda di luminanza",
+  "vectorscope": "Vettorscopio",
+  "level": "Livello di luminanza (%)",
+  "targets": "Riferimenti colore al 75%",
+  "range": "Intervallo di luminanza {min}–{max}",
+  "position": "Posizione {time}",
+  "article": {
+    "useTitle": "Controlla luminosità e colore di un fotogramma",
+    "useBody": "Apri una clip SDR dal tuo dispositivo e usa i controlli video per riprodurla, metterla in pausa o spostarti in un altro punto. Entrambi gli strumenti seguono il fotogramma corrente. Nell’esempio, le barre colore formano gruppi distinti nel vettorscopio. Vai oltre metà della clip per vedere un gradiente di grigio neutro, che traccia una linea nella forma d’onda e si concentra vicino al centro del vettorscopio.",
+    "waveTitle": "Come leggere una forma d’onda di luminanza",
+    "waveBody": "L’asse orizzontale segue l’immagine da sinistra a destra. L’asse verticale mostra il livello dell’immagine decodificata, dal nero a 0% al bianco a 100%. Usa la forma d’onda per individuare le alte luci, le ombre profonde o variazioni di luminosità all’interno del fotogramma. Una traccia più luminosa indica che più pixel campionati condividono quella posizione e quel livello.",
+    "vectorTitle": "Come leggere il vettorscopio",
+    "vectorBody": "Il vettorscopio riporta Cb sull’asse orizzontale e Cr su quello verticale. La direzione di ogni gruppo indica la tonalità, mentre la distanza dal centro indica la crominanza. I colori neutri si concentrano vicino al centro. I sei riferimenti indicano le posizioni di rosso, magenta, blu, ciano, verde e giallo con un’ampiezza del segnale del 75%.",
+    "limitsTitle": "Che cosa misura l’anteprima nel browser",
+    "limitsBody": "Gli strumenti campionano il fotogramma decodificato dal browser e usano i coefficienti di luma e crominanza di Rec.709. In questo modo puoi valutare l’immagine SDR. Durante la decodifica il browser può convertire i colori e i livelli. Per il mastering HDR o la verifica dei livelli di trasmissione, usa gli strumenti di analisi del segnale del tuo software di montaggio. I file video sono elaborati in locale."
+  }
+}

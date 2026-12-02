@@ -1,0 +1,26 @@
+{
+  "video": "Video",
+  "chooseVideo": "Choose video",
+  "example": "Try color bars and gray ramp",
+  "formats": "MP4, WebM, and other video formats your browser supports",
+  "empty": "Choose a video to see its waveform and vectorscope.",
+  "loading": "Reading the first frame…",
+  "videoError": "This video could not be played. Try an SDR MP4 or WebM clip.",
+  "analysisError": "Could not read the video frame. Try seeking or opening another clip.",
+  "waveform": "Luma waveform",
+  "vectorscope": "Vectorscope",
+  "level": "Luma level (%)",
+  "targets": "75% color targets",
+  "range": "Luma range {min}–{max}",
+  "position": "Position {time}",
+  "article": {
+    "useTitle": "Check the brightness and color of a video frame",
+    "useBody": "Open a local SDR clip and use the video controls to play, pause, or seek. Both scopes follow the current picture. In the example, color bars create separate clusters in the vectorscope. Seek past halfway to see a neutral gray ramp, which draws a line in the waveform and concentrates near the center of the vectorscope.",
+    "waveTitle": "Read a luma waveform",
+    "waveBody": "The horizontal axis follows the picture from left to right. The vertical axis shows the decoded picture level, from black at 0% to white at 100%. Use the waveform to locate bright highlights, dark shadows, or a brightness change across the frame. A brighter trace means more sampled pixels share that position and level.",
+    "vectorTitle": "Read the vectorscope",
+    "vectorBody": "The vectorscope plots Cb across and Cr up. The direction of a cluster shows the color's hue, while its distance from the center shows chroma. Neutral colors cluster near the center. The six markers show the positions of red, magenta, blue, cyan, green, and yellow at 75% signal amplitude.",
+    "limitsTitle": "What the browser preview measures",
+    "limitsBody": "The scopes sample the frame decoded by your browser and use the Rec.709 luma and chroma coefficients. This gives a practical SDR picture preview. The browser can convert color and levels while decoding, so use your video editor's signal scopes for HDR mastering or broadcast-level checks. Video files are processed locally."
+  }
+}

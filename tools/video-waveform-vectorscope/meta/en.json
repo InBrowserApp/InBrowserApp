@@ -1,0 +1,4 @@
+{
+  "name": "Video Waveform & Vectorscope",
+  "description": "Inspect brightness and color in a local SDR video. See a live luma waveform and Cb/Cr vectorscope while playing or seeking through your clip."
+}
