@@ -76,7 +76,7 @@ export function PrintOptions({
       </CardHeader>
       <CardContent>
         <fieldset disabled={busy} className="flex min-w-0 flex-col gap-3">
-          <div className="grid grid-cols-2 gap-1 rounded-lg bg-muted p-1">
+          <div className="grid grid-cols-[minmax(min-content,2fr)_minmax(0,3fr)] gap-1 rounded-lg bg-muted p-1">
             {(
               [
                 ["booklet", BookOpen],
@@ -89,7 +89,7 @@ export function PrintOptions({
                 variant={options.mode === mode ? "outline" : "ghost"}
                 aria-pressed={options.mode === mode}
                 onClick={() => options.setMode(mode)}
-                className="h-auto min-h-11 whitespace-normal"
+                className="h-auto min-h-11 px-1.5 leading-tight whitespace-normal"
               >
                 <Icon aria-hidden="true" />
                 <span className="min-w-0">{messages[mode]}</span>
@@ -116,29 +116,31 @@ export function PrintOptions({
             </Select>
           ) : (
             <>
-              <Select
-                label={messages.pagesPerSheet}
-                value={String(options.pagesPerSheet)}
-                onChange={(value) =>
-                  options.setPagesPerSheet(Number(value) as PagesPerSheet)
-                }
-              >
-                {[2, 4, 6, 9].map((count) => (
-                  <option key={count} value={count}>
-                    {count}
-                  </option>
-                ))}
-              </Select>
-              <Select
-                label={messages.orientation}
-                value={options.orientation}
-                onChange={(value) =>
-                  options.setOrientation(value as Orientation)
-                }
-              >
-                <option value="landscape">{messages.landscape}</option>
-                <option value="portrait">{messages.portrait}</option>
-              </Select>
+              <div className="grid grid-cols-2 items-end gap-3">
+                <Select
+                  label={messages.pagesPerSheet}
+                  value={String(options.pagesPerSheet)}
+                  onChange={(value) =>
+                    options.setPagesPerSheet(Number(value) as PagesPerSheet)
+                  }
+                >
+                  {[2, 4, 6, 9].map((count) => (
+                    <option key={count} value={count}>
+                      {count}
+                    </option>
+                  ))}
+                </Select>
+                <Select
+                  label={messages.orientation}
+                  value={options.orientation}
+                  onChange={(value) =>
+                    options.setOrientation(value as Orientation)
+                  }
+                >
+                  <option value="landscape">{messages.landscape}</option>
+                  <option value="portrait">{messages.portrait}</option>
+                </Select>
+              </div>
               <Select
                 label={messages.order}
                 value={options.order}
@@ -160,6 +162,10 @@ export function PrintOptions({
               aria-invalid={!valid}
               aria-describedby={valid ? undefined : hint}
               onChange={(event) => options.setMargin(event.currentTarget.value)}
+              onBlur={(event) => {
+                const { value, valueAsNumber } = event.currentTarget
+                if (value === "" || valueAsNumber < 0) options.setMargin("0")
+              }}
               className="min-h-10 font-normal tabular-nums"
             />
           </label>
@@ -199,7 +205,7 @@ function Select({
 }) {
   const id = useId()
   return (
-    <div className="grid gap-1.5 text-sm font-medium">
+    <div className="grid min-w-0 gap-1.5 text-sm font-medium">
       <label htmlFor={id}>{label}</label>
       <select
         id={id}

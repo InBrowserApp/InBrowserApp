@@ -110,7 +110,12 @@ export default function BookletPdf({
     setSave("saving")
     try {
       const { makePrintPdf } = await import("./pdf")
-      const result = await makePrintPdf(source.file, plan, request.signal)
+      const result = await makePrintPdf(
+        source.file,
+        source.pdf,
+        plan,
+        request.signal
+      )
       if (request.signal.aborted) return
       const stem = source.file.name.replace(/\.pdf$/i, "")
       const suffix = options.mode === "booklet" ? "booklet" : "pages-per-sheet"

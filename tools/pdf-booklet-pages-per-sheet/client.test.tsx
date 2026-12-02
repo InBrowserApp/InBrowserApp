@@ -58,6 +58,7 @@ test("previews both sides and exports the same booklet arrangement", async () =>
   await screen.findByText(messages.done)
   expect(makePrintPdf).toHaveBeenCalledExactlyOnceWith(
     expect.any(File),
+    expect.objectContaining({ numPages: 8 }),
     expect.objectContaining({
       sheets: [
         { front: [8, 1], back: [2, 7] },

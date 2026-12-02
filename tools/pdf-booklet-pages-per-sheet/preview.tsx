@@ -37,6 +37,7 @@ export function PrintPreview({
 }) {
   const total = plan.sheets.length
   const doubleSided = Boolean(plan.sheets[sheetNumber - 1]!.back)
+  const compactBadges = plan.frames.length > 4
   const title = messages.sheet
     .replace("{sheet}", format(sheetNumber))
     .replace("{total}", format(total))
@@ -109,19 +110,24 @@ export function PrintPreview({
               maxWidth: Math.min(820, (630 * plan.width) / plan.height),
             }}
           >
-            {plan.frames.map((frame, index) => (
-              <Tile
-                key={index}
-                sheet={plan}
-                frame={frame}
-                preview={preview[index]}
-                label={
-                  pages[index] === undefined
-                    ? messages.blank
-                    : messages.page.replace("{page}", format(pages[index]!))
-                }
-              />
-            ))}
+            {plan.frames.map((frame, index) => {
+              const page = pages[index]
+              const number = page === undefined ? undefined : format(page)
+              return (
+                <Tile
+                  key={index}
+                  sheet={plan}
+                  frame={frame}
+                  preview={preview[index]}
+                  label={
+                    number === undefined
+                      ? messages.blank
+                      : messages.page.replace("{page}", number)
+                  }
+                  badge={compactBadges ? number : undefined}
+                />
+              )
+            })}
           </div>
         ) : (
           <p
@@ -150,11 +156,13 @@ function Tile({
   frame,
   preview,
   label,
+  badge,
 }: {
   sheet: PointSize
   frame: Frame
   preview: SidePreview[number]
   label: string
+  badge?: string
 }) {
   const canvas = preview?.canvas
   const mount = useCallback(
@@ -185,9 +193,9 @@ function Tile({
       )}
       <span
         aria-hidden={Boolean(preview)}
-        className="pointer-events-none absolute start-0 top-0 max-w-full rounded-br bg-slate-100/95 px-1 py-0.5 text-[10px] leading-none font-medium wrap-anywhere text-slate-700 sm:text-xs"
+        className="pointer-events-none absolute start-0 top-0 max-w-full rounded-ee bg-slate-100/95 px-1 py-0.5 text-xs leading-none font-medium wrap-anywhere text-slate-700 tabular-nums"
       >
-        {label}
+        {badge ?? label}
       </span>
     </div>
   )

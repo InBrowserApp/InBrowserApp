@@ -1,3 +1,4 @@
+import { renderAnnotationPng } from "@workspace/pdf-reader/editing"
 import {
   concatTransformationMatrix,
   drawObject,
@@ -13,7 +14,7 @@ import {
   popGraphicsState,
   pushGraphicsState,
 } from "pdf-lib"
-import { AnnotationMode, AnnotationType, OPS, Util } from "pdfjs-dist"
+import { AnnotationMode, AnnotationType, Util } from "pdfjs-dist"
 import type { PDFDocumentProxy, PDFPageProxy } from "pdfjs-dist"
 
 const ACRO_FORM = PDFName.of("AcroForm")
@@ -83,20 +84,6 @@ async function renderWidgetLayer(
   )
   const widgets = new Set(annotations.map(({ id }) => id))
   signal.throwIfAborted()
-  const size = page.getViewport({ scale: 1, rotation: 0 })
-  const scale = Math.min(
-    3,
-    8192 / Math.max(size.width, size.height),
-    Math.sqrt(16_000_000 / (size.width * size.height))
-  )
-  const viewport = page.getViewport({ scale, rotation: 0 })
-  const canvas = document.createElement("canvas")
-  canvas.width = Math.ceil(viewport.width)
-  canvas.height = Math.ceil(viewport.height)
-  // PDF.js creates an opaque context by default, which would cover the page.
-  const canvasContext = canvas.getContext("2d", { alpha: true })
-  if (!canvasContext)
-    throw new Error("Could not create a transparent field layer")
   // Some form producers write a value without an appearance or NeedAppearances.
   // Let PDF.js render those existing values through the same path as live edits.
   const seeded = annotations.filter(
@@ -106,51 +93,15 @@ async function renderWidgetLayer(
       fieldValue?.length &&
       !storage.getRawValue(id)
   )
-  let insideWidget = false
   try {
     for (const { id, fieldValue } of seeded) {
       storage.setValue(id, { value: fieldValue })
     }
-    const task = page.render({
-      canvas: null,
-      canvasContext,
-      viewport,
-      transform: [
-        canvas.width / viewport.width,
-        0,
-        0,
-        canvas.height / viewport.height,
-        0,
-        0,
-      ],
+    return await renderAnnotationPng(page, widgets, signal, {
       annotationMode: AnnotationMode.ENABLE_STORAGE,
-      background: "transparent",
-      operationsFilter: (index, { fnArray, argsArray }) => {
-        if (fnArray[index] === OPS.beginAnnotation) {
-          insideWidget = widgets.has(argsArray[index][0])
-        }
-        const include = insideWidget
-        if (fnArray[index] === OPS.endAnnotation) insideWidget = false
-        return include
-      },
     })
-    const cancel = () => task.cancel()
-    signal.addEventListener("abort", cancel, { once: true })
-    try {
-      await task.promise
-    } finally {
-      signal.removeEventListener("abort", cancel)
-    }
-    const png = await new Promise<Blob>((resolve, reject) => {
-      canvas.toBlob((blob) => {
-        if (blob) resolve(blob)
-        else reject(new Error("Could not render form fields"))
-      }, "image/png")
-    })
-    return png.arrayBuffer()
   } finally {
     for (const { id } of seeded) storage.remove(id)
-    canvas.width = canvas.height = 0
   }
 }
 

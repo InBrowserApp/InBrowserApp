@@ -1,7 +1,10 @@
 import { appearanceTransform } from "@workspace/pdf-reader/appearance"
-import { renderEditablePage } from "@workspace/pdf-reader/editing"
-import type { PDFPage } from "pdf-lib"
-import type { PDFDocumentProxy } from "pdfjs-dist"
+import {
+  renderAnnotationPng,
+  renderEditablePage,
+} from "@workspace/pdf-reader/editing"
+import type { PDFDict, PDFPage } from "pdf-lib"
+import type { PDFDocumentProxy, PDFPageProxy } from "pdfjs-dist"
 import { pdfPlacement, type Frame, type PrintPlan } from "./core/layout"
 
 export { openEditablePdf as openDocument } from "@workspace/pdf-reader/editing"
@@ -50,7 +53,85 @@ function visibleBounds(page: PDFPage) {
     : media
 }
 
-function addPrintableAppearances(page: PDFPage, engine: Engine) {
+function addHighlight(page: PDFPage, entry: PDFDict, engine: Engine) {
+  const { BlendMode, PDFArray, PDFName, PDFNumber, cmyk, grayscale, rgb } =
+    engine
+  const readArray = (name: string) => {
+    const array = entry.lookupMaybe(PDFName.of(name), PDFArray)
+    return array
+      ?.asArray()
+      .map((value) => entry.context.lookupMaybe(value, PDFNumber)?.asNumber())
+  }
+  const points = readArray("QuadPoints")
+  if (!points?.length || points.length % 8 || points.includes(undefined)) return
+  const unit = (value: number) => Math.max(0, Math.min(1, value))
+  const components = readArray("C")?.map((value) => unit(value ?? 0)) ?? []
+  const [a = 0, b = 0, c = 0, d = 0] = components
+  const color =
+    components.length === 1
+      ? grayscale(a)
+      : components.length === 3
+        ? rgb(a, b, c)
+        : components.length === 4
+          ? cmyk(a, b, c, d)
+          : rgb(1, 1, 0)
+  const opacity = unit(
+    entry.lookupMaybe(PDFName.of("CA"), PDFNumber)?.asNumber() ?? 1
+  )
+  for (let index = 0; index < points.length; index += 8) {
+    const [x1, y1, x2, y2, x3, y3, x4, y4] = points.slice(index, index + 8) as [
+      number,
+      number,
+      number,
+      number,
+      number,
+      number,
+      number,
+      number,
+    ]
+    const x = Math.min(x1, x2, x3, x4)
+    const y = Math.min(y1, y2, y3, y4)
+    page.drawRectangle({
+      x,
+      y,
+      width: Math.max(x1, x2, x3, x4) - x,
+      height: Math.max(y1, y2, y3, y4) - y,
+      color,
+      opacity,
+      blendMode: BlendMode.Multiply,
+    })
+  }
+}
+
+async function drawGeneratedWidgets(
+  page: PDFPage,
+  preview: PDFPageProxy,
+  signal: AbortSignal
+) {
+  const { AnnotationType } = await import("pdfjs-dist")
+  const annotations = await preview.getAnnotations({ intent: "print" })
+  const ids = new Set<string>(
+    annotations
+      .filter(({ annotationType }) => annotationType === AnnotationType.WIDGET)
+      .map(({ id }) => id)
+  )
+  if (!ids.size) return
+  const png = await renderAnnotationPng(preview, ids, signal, {
+    intent: "print",
+  })
+  const image = await page.doc.embedPng(png)
+  await image.embed()
+  const [x, y, right, top] = preview.view as [number, number, number, number]
+  page.drawImage(image, { x, y, width: right - x, height: top - y })
+}
+
+async function addPrintableAppearances(
+  page: PDFPage,
+  preview: () => Promise<PDFPageProxy>,
+  needsAppearances: boolean,
+  signal: AbortSignal,
+  engine: Engine
+) {
   const {
     AnnotationFlags,
     PDFAnnotation,
@@ -65,21 +146,38 @@ function addPrintableAppearances(page: PDFPage, engine: Engine) {
   const annotations = page.node.Annots()
   if (!annotations) return
   const { context } = page.doc
-  for (let index = 0; index < annotations.size(); index++) {
-    const entry = annotations.lookup(index)
-    if (!(entry instanceof PDFDict)) continue
+  const widgetType = PDFName.of("Widget")
+  const highlightType = PDFName.of("Highlight")
+  const marks = annotations.asArray().flatMap((object) => {
+    const entry = context.lookup(object)
+    if (!(entry instanceof PDFDict)) return []
     const annotation = PDFAnnotation.fromDict(entry)
     if (
       !annotation.hasFlag(AnnotationFlags.Print) ||
       annotation.hasFlag(AnnotationFlags.Hidden | AnnotationFlags.Invisible)
     )
-      continue
+      return []
+    const subtype = entry.lookup(PDFName.of("Subtype"))
     const normal = annotation.AP()?.lookup(PDFName.of("N"))
     const stream =
       normal instanceof PDFDict
         ? normal.lookup(annotation.getAppearanceState() ?? PDFName.of("Off"))
         : normal
-    if (!(stream instanceof PDFStream)) continue
+    return [{ annotation, subtype, stream }]
+  })
+  const widgets = marks.filter(({ subtype }) => subtype === widgetType)
+  const rasterWidgets =
+    widgets.length > 0 &&
+    (needsAppearances ||
+      widgets.some(({ stream }) => !(stream instanceof PDFStream)))
+  // Place widgets above the page marks, as in the print preview.
+  const ordered = marks.filter(({ subtype }) => subtype !== widgetType)
+  if (!rasterWidgets) ordered.push(...widgets)
+  for (const { annotation, subtype, stream } of ordered) {
+    if (!(stream instanceof PDFStream)) {
+      if (subtype === highlightType) addHighlight(page, annotation.dict, engine)
+      continue
+    }
     const { left, bottom, right, top } = orderlyBounds(
       annotation.getRectangle()
     )
@@ -106,10 +204,12 @@ function addPrintableAppearances(page: PDFPage, engine: Engine) {
       popGraphicsState()
     )
   }
+  if (rasterWidgets) await drawGeneratedWidgets(page, await preview(), signal)
 }
 
 export async function makePrintPdf(
   file: File,
+  preview: Pick<PDFDocumentProxy, "getPage">,
   plan: PrintPlan,
   signal: AbortSignal
 ) {
@@ -118,21 +218,30 @@ export async function makePrintPdf(
     file.arrayBuffer(),
   ])
   signal.throwIfAborted()
-  const { PDFDocument, degrees } = engine
+  const { PDFBool, PDFDict, PDFDocument, PDFName, degrees } = engine
   const source = await PDFDocument.load(bytes, { updateMetadata: false })
   const output = await PDFDocument.create()
   const title = source.getTitle()
   const author = source.getAuthor()
   if (title) output.setTitle(title)
   if (author) output.setAuthor(author)
-  const originalPages = source.getPages()
-  const candidates = originalPages.flatMap((page, index) => {
+  const acroForm = source.catalog.lookupMaybe(PDFName.of("AcroForm"), PDFDict)
+  const needsAppearances =
+    acroForm?.lookup(PDFName.of("NeedAppearances")) === PDFBool.True
+  const candidates = []
+  for (const [index, page] of source.getPages().entries()) {
     signal.throwIfAborted()
-    addPrintableAppearances(page, engine)
-    return page.node.Contents()
-      ? [{ page, number: index + 1, box: visibleBounds(page) }]
-      : []
-  })
+    const number = index + 1
+    await addPrintableAppearances(
+      page,
+      () => preview.getPage(number),
+      needsAppearances,
+      signal,
+      engine
+    )
+    if (page.node.Contents())
+      candidates.push({ page, number, box: visibleBounds(page) })
+  }
   const embedded = await output.embedPages(
     candidates.map(({ page }) => page),
     candidates.map(({ box }) => box)
