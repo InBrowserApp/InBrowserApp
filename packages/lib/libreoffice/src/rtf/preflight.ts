@@ -9,6 +9,15 @@ type Group = {
   field?: Field
   ownsField?: boolean
   unicodeFallback: number
+  destination?: string
+  hasDirectPicture?: boolean
+  previousPrimary?: boolean
+  followsPrimary?: boolean
+}
+
+function beginContent(group: Group, destination = "") {
+  group.destination ??= destination
+  group.previousPrimary = false
 }
 
 function checkField({ text }: Field) {
@@ -43,7 +52,10 @@ function checkField({ text }: Field) {
   }
 }
 
-export function preflight(input: ArrayBuffer) {
+export function preflight(
+  input: ArrayBuffer,
+  { allowWmfFallback = false } = {}
+) {
   try {
     const groups: Group[] = []
     const images: Blob[] = []
@@ -60,15 +72,26 @@ export function preflight(input: ArrayBuffer) {
         groups.push({
           field: parent?.field,
           unicodeFallback: parent?.unicodeFallback ?? 1,
+          followsPrimary: parent?.previousPrimary,
         })
+        if (parent) beginContent(parent)
       },
       close() {
         const group = groups.pop()!
-        if (group.picture) images.push(finishPicture(group.picture))
+        const parent = groups.at(-1)
+        if (group.picture) {
+          images.push(finishPicture(group.picture))
+          if (parent) parent.hasDirectPicture = group.destination === "pict"
+        }
+        if (allowWmfFallback && parent) {
+          parent.previousPrimary =
+            group.destination === "shppict" && group.hasDirectPicture === true
+        }
         if (group.ownsField) checkField(group.field!)
       },
       word(name, value) {
         const group = current()
+        beginContent(group, name)
         if (
           [
             "object",
@@ -87,10 +110,20 @@ export function preflight(input: ArrayBuffer) {
             ["wmetafile", "emfblip", "macpict", "dibitmap", "wbitmap"].includes(
               name
             )
-          )
-            throw new ConversionError("unsupported")
-          if (name === "pngblip") group.picture.format = "png"
-          if (name === "jpegblip") group.picture.format = "jpeg"
+          ) {
+            const parent = groups.at(-2)
+            // Word writes a compatibility copy immediately after the main
+            // picture. Writer reads the PNG or JPEG in the first wrapper.
+            if (
+              name !== "wmetafile" ||
+              group.destination !== "pict" ||
+              parent?.destination !== "nonshppict" ||
+              !parent.followsPrimary
+            )
+              throw new ConversionError("unsupported")
+            group.picture = undefined
+          } else if (name === "pngblip") group.picture.format = "png"
+          else if (name === "jpegblip") group.picture.format = "jpeg"
         }
         if (name === "fldinst") {
           group.field = { text: "", skip: 0 }
@@ -113,6 +146,8 @@ export function preflight(input: ArrayBuffer) {
       },
       text(bytes) {
         const group = current()
+        if (bytes.some((code) => code !== 10 && code !== 13))
+          beginContent(group)
         if (group.picture) pictureText(group.picture, bytes)
         if (group.field)
           for (const code of bytes) {
@@ -121,15 +156,19 @@ export function preflight(input: ArrayBuffer) {
           }
       },
       character(code) {
-        if (current().picture) throw new ConversionError("unsupported")
+        const group = current()
+        beginContent(group)
+        if (group.picture) throw new ConversionError("unsupported")
         fieldCharacter(code)
       },
       binary(bytes) {
-        const picture = current().picture
+        const group = current()
+        beginContent(group)
+        const picture = group.picture
         if (picture) {
           if (picture.nibble !== undefined) throw new ConversionError("invalid")
           picture.chunks.push(bytes)
-        } else if (current().field) throw new ConversionError("unsupported")
+        } else if (group.field) throw new ConversionError("unsupported")
       },
     })
     return { images }

@@ -21,7 +21,9 @@ self.onmessage = async ({ data }: MessageEvent<Request>) => {
     else if (data.format === "doc")
       inspectDocument(data.input, "document.doc", "binary")
     else if (data.format === "rtf")
-      await checkImages(preflightRtf(data.input).images)
+      await checkImages(
+        preflightRtf(data.input, { allowWmfFallback: true }).images
+      )
     else inspectWriterPackage(data.input, data.format)
     self.postMessage({
       type: "progress",

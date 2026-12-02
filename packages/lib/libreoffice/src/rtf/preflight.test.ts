@@ -118,6 +118,35 @@ test.each(["wmetafile8", "emfblip", "macpict", "dibitmap0", "wbitmap0", ""])(
     )
   }
 )
+
+const primaryPicture = "{\\*\\shppict{\\pict\\pngblip 89504e470d0a1a0a}}"
+const fallbackPicture = "{\\nonshppict{\\pict\\wmetafile8 0102}}"
+const docxOptions = { allowWmfFallback: true }
+
+test("only the DOCX path accepts the adjacent WMF compatibility copy", () => {
+  const bytes = rtf(`${primaryPicture}\r\n${fallbackPicture}`)
+  expect(
+    preflight(bytes, docxOptions).images.map((image) => image.type)
+  ).toEqual(["image/png"])
+  expect(() => preflight(bytes)).toThrow("unsupported")
+})
+
+test.each([
+  fallbackPicture,
+  `${primaryPicture} visible ${fallbackPicture}`,
+  `${primaryPicture}\\par${fallbackPicture}`,
+  `${primaryPicture}\\'20${fallbackPicture}`,
+  `${primaryPicture}\\bin1 x${fallbackPicture}`,
+  `${primaryPicture}{}${fallbackPicture}`,
+  `{\\*\\shppict}{\\nonshppict{\\pict\\wmetafile8 0102}}`,
+  `${primaryPicture}{\\b\\nonshppict{\\pict\\wmetafile8 0102}}`,
+  `${primaryPicture}{\\nonshppict{\\b\\pict\\wmetafile8 0102}}`,
+  `${primaryPicture}{\\nonshppict{\\pict\\emfblip 0102}}`,
+  `${primaryPicture}{\\nonshppict{\\pict\\wmetafile8 0102}{\\object data}}`,
+])("keeps unsupported pictures and objects rejected in %s", (body) => {
+  expect(() => preflight(rtf(body), docxOptions)).toThrow("unsupported")
+})
+
 test.each(["00", "89504e470d0a1a0", "89504e47xy", "8950\\'4e47", "8\\bin1 x"])(
   "rejects bad picture payload %s",
   (picture) => {
