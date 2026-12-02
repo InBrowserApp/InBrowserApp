@@ -192,7 +192,7 @@ function EmojiPicker({ language, catalog, messages }: Props) {
             {messages.keyboardHint}
           </span>
           <div
-            key={term || category}
+            key={term ? `search:${term}` : category}
             className="h-[17rem] overflow-y-auto overscroll-y-contain sm:h-[21rem]"
           >
             {choices.length > 0 ? (
@@ -202,6 +202,7 @@ function EmojiPicker({ language, catalog, messages }: Props) {
                 labelledBy={resultsTitleId}
                 describedBy={keyboardHintId}
                 copiedGlyph={copyStatus?.success ? copyStatus.glyph : undefined}
+                toneLabels={messages.tones}
                 onCopy={(emoji) => {
                   void copyEmoji(emoji)
                 }}

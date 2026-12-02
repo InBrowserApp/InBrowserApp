@@ -3,7 +3,7 @@ import { useState, type KeyboardEvent, type RefObject } from "react"
 import { Check } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 
-import type { EmojiChoice } from "../core/emoji"
+import { SKIN_MODIFIERS, type EmojiChoice } from "../core/emoji"
 
 function moveFocus(event: KeyboardEvent<HTMLDivElement>) {
   const grid = event.currentTarget
@@ -35,6 +35,7 @@ type GridProps = Readonly<{
   labelledBy: string
   describedBy: string
   copiedGlyph?: string
+  toneLabels: readonly string[]
   onCopy: (emoji: EmojiChoice) => void
 }>
 
@@ -44,6 +45,7 @@ function EmojiGrid({
   labelledBy,
   describedBy,
   copiedGlyph,
+  toneLabels,
   onCopy,
 }: GridProps) {
   const [focusedGlyph, setFocusedGlyph] = useState<string>()
@@ -62,13 +64,19 @@ function EmojiGrid({
     >
       {items.map((item) => {
         const copied = item.glyph === copiedGlyph
+        const tones = SKIN_MODIFIERS.flatMap((modifier, index) =>
+          modifier && item.glyph.includes(modifier) ? toneLabels[index] : []
+        )
+        const name = tones.length
+          ? `${item.name} (${tones.join(" · ")})`
+          : item.name
 
         return (
           <button
             key={item.glyph}
             type="button"
-            aria-label={item.name}
-            title={item.name}
+            aria-label={name}
+            title={name}
             tabIndex={item.glyph === tabStop ? 0 : -1}
             onFocus={() => setFocusedGlyph(item.glyph)}
             onClick={() => onCopy(item)}

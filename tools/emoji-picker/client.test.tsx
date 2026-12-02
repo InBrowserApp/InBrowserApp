@@ -35,7 +35,7 @@ function searchFor(query: string) {
 }
 
 function choose(name: string) {
-  return screen.getByRole("button", { name, exact: true })
+  return screen.getByRole("button", { name })
 }
 
 describe("Emoji Copy & Paste", () => {
@@ -71,7 +71,7 @@ describe("Emoji Copy & Paste", () => {
       screen.getByRole("combobox", { name: messages.skinTone }),
       { target: { value: "3" } }
     )
-    fireEvent.click(choose("thumbs up"))
+    fireEvent.click(choose("thumbs up (Medium)"))
 
     expect(write).toHaveBeenCalledExactlyOnceWith("👍🏽")
     await screen.findByText("👍🏽 copied to clipboard")
@@ -79,7 +79,7 @@ describe("Emoji Copy & Paste", () => {
     unmount()
     mountPicker()
     fireEvent.click(choose(messages.groups.recent))
-    expect(choose("thumbs up").textContent).toBe("👍🏽")
+    expect(choose("thumbs up (Medium)").textContent).toBe("👍🏽")
     searchFor("❤")
     expect(choose("red heart").textContent).toBe("❤️")
   })
