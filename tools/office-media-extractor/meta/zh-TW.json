@@ -1,0 +1,4 @@
+{
+  "name": "擷取 Office 檔案中的媒體",
+  "description": "從 Word DOCX、PowerPoint PPTX 和 Excel XLSX 檔案中擷取內嵌的圖片、音訊及影片。預覽圖片，個別下載原始媒體檔案或打包下載為 ZIP。無須上傳。"
+}

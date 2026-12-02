@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Office-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of sleep het bestand hierheen",
+  "reading": "Ingesloten media lezen…",
+  "failed": "Dit bestand kon niet worden geopend. Kies een onversleuteld DOCX-, PPTX- of XLSX-bestand.",
+  "noMedia": "Dit bestand bevat geen ingesloten afbeeldingen, audio of video.",
+  "results": "Ingesloten media ({count})",
+  "download": "Downloaden",
+  "downloadFile": "{name} downloaden",
+  "downloadAll": "Alles als ZIP downloaden",
+  "preparingZip": "ZIP-bestand voorbereiden…",
+  "zipFailed": "Het ZIP-bestand kon niet worden gemaakt. Je kunt de bestanden nog steeds afzonderlijk downloaden.",
+  "image": "Afbeelding",
+  "audio": "Audio",
+  "video": "Video"
+}

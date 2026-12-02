@@ -1,0 +1,4 @@
+{
+  "name": "Extrair mídia de arquivos do Office",
+  "description": "Extraia imagens, áudios e vídeos incorporados a arquivos DOCX do Word, PPTX do PowerPoint e XLSX do Excel. Veja as imagens e baixe os arquivos de mídia originais separadamente ou em um ZIP, sem enviá-los a um servidor."
+}

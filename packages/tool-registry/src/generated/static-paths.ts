@@ -40390,6 +40390,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "office-media-extractor",
+    language: "ar",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "de",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "en",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "es",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "fr",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "he",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "hi",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "id",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "it",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "ja",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "ko",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "ms",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "nl",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "no",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "pl",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "pt",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "ru",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "sv",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "th",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "tr",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "vi",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "online-piano",
     language: "ar",
   },

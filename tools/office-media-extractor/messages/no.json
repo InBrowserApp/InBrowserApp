@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Velg en Office-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp filen her",
+  "reading": "Leser innebygde mediefiler …",
+  "failed": "Kunne ikke åpne filen. Velg en ukryptert DOCX-, PPTX- eller XLSX-fil.",
+  "noMedia": "Filen inneholder ingen innebygde bilder, lydfiler eller videoer.",
+  "results": "Innebygde mediefiler ({count})",
+  "download": "Last ned",
+  "downloadFile": "Last ned {name}",
+  "downloadAll": "Last ned alt som ZIP",
+  "preparingZip": "Klargjør ZIP-filen …",
+  "zipFailed": "Kunne ikke opprette ZIP-filen. Du kan fortsatt laste ned filene enkeltvis.",
+  "image": "Bilde",
+  "audio": "Lyd",
+  "video": "Video"
+}

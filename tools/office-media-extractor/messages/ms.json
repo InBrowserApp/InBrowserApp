@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih fail Office",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini",
+  "reading": "Sedang membaca media yang dibenamkan…",
+  "failed": "Fail ini tidak dapat dibuka. Pilih fail DOCX, PPTX atau XLSX yang tidak disulitkan.",
+  "noMedia": "Fail ini tidak mengandungi imej, audio atau video yang dibenamkan.",
+  "results": "Media yang dibenamkan ({count})",
+  "download": "Muat turun",
+  "downloadFile": "Muat turun {name}",
+  "downloadAll": "Muat turun semua sebagai ZIP",
+  "preparingZip": "Sedang menyediakan ZIP…",
+  "zipFailed": "ZIP tidak dapat dihasilkan. Anda masih boleh memuat turun setiap fail secara berasingan.",
+  "image": "Imej",
+  "audio": "Audio",
+  "video": "Video"
+}

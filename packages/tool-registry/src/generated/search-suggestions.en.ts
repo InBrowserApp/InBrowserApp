@@ -2198,6 +2198,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "Extract Media from Office Files",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "Online Piano",
     slug: "online-piano",

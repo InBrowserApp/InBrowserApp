@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Elegir archivo de Office",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "O arrástralo aquí",
+  "reading": "Leyendo archivos multimedia incrustados…",
+  "failed": "No se pudo abrir el archivo. Elige un archivo DOCX, PPTX o XLSX sin cifrar.",
+  "noMedia": "Este archivo no tiene imágenes, audio ni vídeo incrustados.",
+  "results": "Archivos multimedia incrustados ({count})",
+  "download": "Descargar",
+  "downloadFile": "Descargar {name}",
+  "downloadAll": "Descargar todo en ZIP",
+  "preparingZip": "Preparando el ZIP…",
+  "zipFailed": "No se pudo crear el ZIP. Puedes descargar los archivos por separado.",
+  "image": "Imagen",
+  "audio": "Audio",
+  "video": "Vídeo"
+}

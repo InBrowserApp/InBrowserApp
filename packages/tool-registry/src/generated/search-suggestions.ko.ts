@@ -2198,6 +2198,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "Office 파일에서 미디어 추출",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "온라인 피아노",
     slug: "online-piano",

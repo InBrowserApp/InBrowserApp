@@ -1,0 +1,4 @@
+{
+  "name": "Extract Media from Office Files",
+  "description": "Extract embedded images, audio, and video from Word DOCX, PowerPoint PPTX, and Excel XLSX files. Preview pictures and download the original media individually or in a ZIP. No upload required."
+}

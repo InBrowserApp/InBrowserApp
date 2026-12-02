@@ -1,0 +1,4 @@
+{
+  "name": "Officeファイルからメディアを抽出",
+  "description": "WordのDOCX、PowerPointのPPTX、ExcelのXLSXファイルから埋め込み画像、音声、動画を抽出します。画像をプレビューし、元のメディアを個別またはZIPでまとめてダウンロードできます。アップロードは不要です。"
+}

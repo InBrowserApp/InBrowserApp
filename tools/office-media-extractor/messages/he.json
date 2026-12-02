@@ -1,0 +1,17 @@
+{
+  "chooseFile": "בחירת קובץ Office",
+  "changeFile": "החלפת קובץ",
+  "dropHint": "או גררו לכאן קובץ",
+  "reading": "קובצי המדיה המוטמעים נקראים…",
+  "failed": "לא ניתן לפתוח את הקובץ. בחרו קובץ DOCX, PPTX או XLSX שאינו מוצפן.",
+  "noMedia": "בקובץ הזה אין תמונות, שמע או וידאו מוטמעים.",
+  "results": "קובצי מדיה מוטמעים ({count})",
+  "download": "הורדה",
+  "downloadFile": "הורדת {name}",
+  "downloadAll": "הורדת הכול כ־ZIP",
+  "preparingZip": "קובץ ZIP בהכנה…",
+  "zipFailed": "לא ניתן ליצור את קובץ ה־ZIP. אפשר להוריד את הקבצים בנפרד.",
+  "image": "תמונה",
+  "audio": "שמע",
+  "video": "וידאו"
+}

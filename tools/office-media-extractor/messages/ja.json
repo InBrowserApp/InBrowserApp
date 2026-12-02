@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Officeファイルを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "またはここにドロップ",
+  "reading": "埋め込みメディアを読み込み中…",
+  "failed": "ファイルを開けませんでした。暗号化されていないDOCX、PPTX、XLSXファイルを選択してください。",
+  "noMedia": "このファイルには埋め込み画像、音声、動画がありません。",
+  "results": "埋め込みメディア（{count}）",
+  "download": "ダウンロード",
+  "downloadFile": "{name}をダウンロード",
+  "downloadAll": "すべてZIPでダウンロード",
+  "preparingZip": "ZIPを準備中…",
+  "zipFailed": "ZIPを作成できませんでした。ファイルは個別にダウンロードできます。",
+  "image": "画像",
+  "audio": "音声",
+  "video": "動画"
+}
