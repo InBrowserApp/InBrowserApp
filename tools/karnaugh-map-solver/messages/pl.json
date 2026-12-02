@@ -1,0 +1,22 @@
+{
+  "variables": "Liczba zmiennych",
+  "form": "Postać wyrażenia",
+  "sop": "Suma iloczynów",
+  "pos": "Iloczyn sum",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "undo": "Cofnij",
+  "result": "Uproszczone wyrażenie",
+  "map": "Mapa Karnaugha",
+  "table": "Tablica prawdy",
+  "cycle": "Wybierz wyjście, aby przełączać kolejno 0, 1 i X (stan obojętny).",
+  "groups": "Grupy",
+  "groupRows": "Podświetlone wiersze",
+  "group": "Podświetl grupę {term}",
+  "output": "Wyjście",
+  "cell": "Wiersz {index}, wyjście {value}",
+  "dontCare": "X (stan obojętny)",
+  "copy": "Kopiuj wyrażenie",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

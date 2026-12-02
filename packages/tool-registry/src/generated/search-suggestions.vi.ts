@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "Trình chỉnh sửa BPMN",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "Trình chuyển BPMN sang PDF",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "Công cụ vẽ sơ đồ thí nghiệm hóa học",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "Trình chỉnh sửa bàn cờ vua (FEN / PGN)",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Máy tính Chmod",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "Trình tạo vòng hợp âm",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Kiểm tra điểm chết màn hình",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "Trình chỉnh sửa cây cú pháp phụ thuộc",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Trình xem GeoPackage",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "Công cụ cắt GeoTIFF",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "Rút gọn biểu thức bằng bìa Karnaugh",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "Hash Keccak văn bản hoặc tệp",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Trình chuyển đổi KML ↔ GeoJSON",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "Tạo sơ đồ đan len và móc filet",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "Trích xuất tệp đa phương tiện từ Office",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "Piano trực tuyến",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Gỡ mật khẩu chủ sở hữu PDF",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "Đổi kích thước trang PDF",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Trình phân tích chuỗi chứng chỉ X.509",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "Trình chỉnh sửa bàn cờ tướng",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "עורך BPMN",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "ממיר BPMN ל-PDF",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "עורך תרשימים למעבדת כימיה",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "עורך לוח שחמט (FEN ו־PGN)",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "מחשבון Chmod",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "בונה מהלכי אקורדים",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "בדיקת פיקסלים מתים",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "עורך עצי תלות",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "מציג GeoPackage",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "חיתוך GeoTIFF",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "מחשבון מפות קרנו",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "האש Keccak טקסט או קובץ",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "ממיר KML ↔ GeoJSON",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "מחולל תרשימים לסריגה בשתי מסרגות ולקרושה פילה",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "חילוץ מדיה מקובצי Office",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "פסנתר מקוון",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "הסרת מגבלות סיסמת בעלים מ-PDF",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "שינוי גודל עמודי PDF",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "מנתח שרשראות אישורי X.509",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "עורך לוח שחמט סיני (שיאנג־צ׳י)",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

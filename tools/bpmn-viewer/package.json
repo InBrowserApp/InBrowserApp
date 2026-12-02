@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./example": "./example.ts",
     "./client": "./client.tsx",
     "./manifest": "./manifest.ts",
     "./messages": "./locales.ts",

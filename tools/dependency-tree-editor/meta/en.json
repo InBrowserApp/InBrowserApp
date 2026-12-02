@@ -1,0 +1,4 @@
+{
+  "name": "Dependency Tree Editor",
+  "description": "Draw and edit a dependency tree for a sentence. Assign each token a head and relation, preview labeled arcs, and export SVG or CoNLL-U."
+}

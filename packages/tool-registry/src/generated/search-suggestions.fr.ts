@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "Éditeur BPMN",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "Convertisseur BPMN en PDF",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "Éditeur de schémas de montage de chimie",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "Éditeur d’échiquier (FEN et PGN)",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Calculateur Chmod",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "Créateur de progressions d’accords",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Test de pixels morts",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "Éditeur d’arbres de dépendances",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Visionneuse GeoPackage",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "Découper un GeoTIFF",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "Simplificateur de tables de Karnaugh",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "Hash Keccak de Texte ou Fichier",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Convertisseur KML ↔ GeoJSON",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "Créateur de grilles de tricot et de crochet filet",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "Extraire les médias des fichiers Office",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "Piano en ligne",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Supprimer le mot de passe propriétaire d'un PDF",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "Modifier la taille des pages d’un PDF",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Analyseur de chaînes de certificats X.509",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "Éditeur de positions de xiangqi",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

@@ -1,0 +1,32 @@
+{
+  "tokens": "Sentence tokens",
+  "tokenHelp": "Separate tokens and punctuation with spaces.",
+  "useTokens": "Use tokens",
+  "example": "Load example",
+  "import": "Import CoNLL-U",
+  "conllu": "CoNLL-U sentence",
+  "importHelp": "Paste one CoNLL-U sentence with tab-separated columns.",
+  "load": "Load sentence",
+  "token": "Token",
+  "head": "Head",
+  "relation": "Relation",
+  "chooseHead": "Choose a head",
+  "root": "Root",
+  "relationPlaceholder": "e.g. nsubj",
+  "headFor": "Head for {token}",
+  "relationFor": "Relation for {token}",
+  "diagram": "Dependency tree",
+  "svg": "Download SVG",
+  "export": "Download CoNLL-U",
+  "emptyDiagram": "Choose a head to draw its relation in the tree.",
+  "errors": {
+    "empty": "Enter at least one token.",
+    "badFormat": "Check that each CoNLL-U row has ten tab-separated fields and a valid ID.",
+    "multiple": "Load one CoNLL-U sentence at a time.",
+    "head": "Choose an existing token other than the current token as its head.",
+    "root": "Choose one root and use the root relation for that token.",
+    "cycle": "A chain of heads loops back to an earlier token. Change a head to break the cycle.",
+    "relation": "Use a lowercase relation such as nsubj or nsubj:pass.",
+    "incomplete": "Choose a head and enter a relation for each token."
+  }
+}

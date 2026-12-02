@@ -1,0 +1,22 @@
+{
+  "variables": "변수",
+  "form": "식의 형태",
+  "sop": "곱의 합",
+  "pos": "합의 곱",
+  "example": "예제 불러오기",
+  "clear": "지우기",
+  "undo": "실행 취소",
+  "result": "간소화한 식",
+  "map": "카르노 맵",
+  "table": "진리표",
+  "cycle": "출력을 선택하면 0, 1, X(무관항) 순서로 바뀝니다.",
+  "groups": "그룹",
+  "groupRows": "강조 표시된 행 번호",
+  "group": "{term} 그룹 강조 표시",
+  "output": "출력",
+  "cell": "행 {index}, 출력 {value}",
+  "dontCare": "X(무관항)",
+  "copy": "식 복사",
+  "copied": "복사했습니다",
+  "copyFailed": "복사하지 못했습니다"
+}

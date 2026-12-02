@@ -7,6 +7,7 @@
     ".": "./src/index.ts",
     "./assets": "./src/pdf-assets.ts",
     "./document": "./src/document.ts",
+    "./editing": "./src/editing.ts",
     "./conversion": "./src/conversion.ts",
     "./text-layout": "./src/text-layout.ts",
     "./original-images": "./src/original-images.ts"

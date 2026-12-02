@@ -1,0 +1,4 @@
+{
+  "name": "Trình chỉnh sửa BPMN",
+  "description": "Tạo và chỉnh sửa sơ đồ quy trình BPMN 2.0 trong trình duyệt. Kết nối tác vụ, sự kiện và cổng, rồi lưu tệp BPMN có thể chỉnh sửa hoặc xuất sang SVG."
+}

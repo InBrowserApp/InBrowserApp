@@ -1,0 +1,4 @@
+{
+  "name": "GeoTIFF zuschneiden",
+  "description": "Schneide ein GeoTIFF per Koordinaten oder Rechteck zu. Lade den georeferenzierten TIFF-Ausschnitt mit Originalauflösung, Bändern und Koordinatensystem herunter."
+}

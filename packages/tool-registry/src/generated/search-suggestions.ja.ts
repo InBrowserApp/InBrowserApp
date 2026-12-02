@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "BPMNエディター",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "BPMNからPDFへのコンバーター",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "化学実験装置図メーカー",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "チェス盤面エディター（FEN / PGN）",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Chmod 計算機",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "コード進行エディター",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "ドット抜けテスト",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "依存構文木エディター",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoPackage ビューアー",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "GeoTIFF 切り抜き",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "カルノー図簡単化ツール",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "Keccak ハッシュ テキストまたはファイル",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "KML ↔ GeoJSON 変換",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "棒針編み・方眼編みの編み図メーカー",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "Officeファイルからメディアを抽出",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "オンラインピアノ",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF 所有者パスワード制限解除ツール",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "PDFのページサイズを変更",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 証明書チェーン分析ツール",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "シャンチー（中国将棋）盤面エディター",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

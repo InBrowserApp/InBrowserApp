@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "BPMN एडिटर",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "BPMN से PDF कन्वर्टर",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "रसायन प्रयोगशाला आरेख संपादक",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "शतरंज बोर्ड एडिटर (FEN और PGN)",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Chmod कैलकुलेटर",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "कॉर्ड प्रोग्रेशन बिल्डर",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "डेड पिक्सेल टेस्ट",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "निर्भरता वृक्ष संपादक",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoPackage व्यूअर",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "GeoTIFF क्रॉपर",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "कार्नो मैप सॉल्वर",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "Keccak हैश टेक्स्ट या फ़ाइल",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "KML ↔ GeoJSON कन्वर्टर",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "सलाई की बुनाई और फ़िले क्रोशिया का चार्ट बनाएँ",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "Office फ़ाइलों से मीडिया निकालें",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "ऑनलाइन पियानो",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF स्वामी पासवर्ड हटाएं",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "PDF पेज का आकार बदलें",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 प्रमाणपत्र चेन विश्लेषक",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "चीनी शतरंज बोर्ड एडिटर (Xiangqi)",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

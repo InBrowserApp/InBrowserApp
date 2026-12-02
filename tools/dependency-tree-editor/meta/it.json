@@ -1,0 +1,4 @@
+{
+  "name": "Editor di alberi di dipendenze",
+  "description": "Disegna e modifica l’albero di dipendenze di una frase. Assegna una testa e una relazione a ogni token, visualizza gli archi etichettati ed esporta in SVG o CoNLL-U."
+}

@@ -1,0 +1,22 @@
+{
+  "variables": "Số biến",
+  "form": "Dạng biểu thức",
+  "sop": "Tổng các tích",
+  "pos": "Tích các tổng",
+  "example": "Mở ví dụ",
+  "clear": "Xóa",
+  "undo": "Hoàn tác",
+  "result": "Biểu thức rút gọn",
+  "map": "Bìa Karnaugh",
+  "table": "Bảng chân trị",
+  "cycle": "Chọn một ô đầu ra để chuyển lần lượt qua 0, 1 và X (không quan tâm).",
+  "groups": "Nhóm",
+  "groupRows": "Chỉ số hàng được làm nổi bật",
+  "group": "Làm nổi bật nhóm {term}",
+  "output": "Đầu ra",
+  "cell": "Hàng {index}, đầu ra {value}",
+  "dontCare": "X (không quan tâm)",
+  "copy": "Sao chép biểu thức",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép"
+}

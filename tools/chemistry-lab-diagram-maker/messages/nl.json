@@ -1,0 +1,33 @@
+{
+  "equipment": "Labmateriaal",
+  "beaker": "Bekerglas",
+  "flask": "Erlenmeyer",
+  "testTube": "Reageerbuis",
+  "funnel": "Filtreertrechter",
+  "stand": "Statief",
+  "clamp": "Klem",
+  "burette": "Buret",
+  "burner": "Bunsenbrander",
+  "cylinder": "Maatcilinder",
+  "templates": "Sjablonen",
+  "filtration": "Filtratie door zwaartekracht",
+  "titration": "Zuur-basetitratie",
+  "undo": "Ongedaan maken",
+  "redo": "Opnieuw uitvoeren",
+  "clear": "Tekening wissen",
+  "download": "SVG downloaden",
+  "board": "Tekengebied voor proefopstellingen",
+  "hint": "Voeg labmateriaal toe en sleep het op zijn plaats. Selecteer een onderdeel om het te labelen of te draaien.",
+  "keyboardHint": "Verplaats het geselecteerde onderdeel met de pijltjestoetsen. Druk op Delete om het te verwijderen.",
+  "label": "Label",
+  "rotate": "90° draaien",
+  "remove": "Verwijderen",
+  "article": {
+    "drawTitle": "Teken een scheikundige proefopstelling",
+    "drawBody": "Voeg een bekerglas, erlenmeyer, buret, filtreertrechter, statief of ander labmateriaal toe. Sleep de onderdelen op hun plaats. Selecteer een onderdeel om het te draaien of een label toe te voegen. Met labels geef je materiaalnamen of onderdelen van de opstelling aan. Met Ongedaan maken draai je telkens één bewerking terug.",
+    "templatesTitle": "Begin met een opstelling voor filtratie of titratie",
+    "templatesBody": "Het sjabloon Filtratie door zwaartekracht toont een trechter boven een opvangkolf. Het sjabloon Zuur-basetitratie toont een buret die boven een erlenmeyer is vastgeklemd. In beide tekeningen kun je onderdelen verplaatsen of verwijderen en de labels aanpassen.",
+    "downloadTitle": "Exporteer een SVG voor een practicumverslag of werkblad",
+    "downloadBody": "Download de proefopstelling als SVG en voeg de tekening toe aan een verslag, presentatie of werkblad. Lijnen en tekst blijven scherp als je de afbeelding schaalt en de achtergrond blijft transparant. Je browser verwerkt zowel de tekening als de export."
+  }
+}

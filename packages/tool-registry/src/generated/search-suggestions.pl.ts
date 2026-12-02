@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "Edytor BPMN",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "Konwerter BPMN na PDF",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "Kreator schematów aparatury laboratoryjnej",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "Edytor szachownicy (FEN i PGN)",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Kalkulator Chmod",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "Kreator progresji akordów",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Test martwych pikseli",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "Edytor drzew zależności składniowych",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Przeglądarka GeoPackage",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "Przycinanie GeoTIFF",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "Kalkulator map Karnaugha",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "Hash Keccak tekstu lub pliku",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Konwerter KML ↔ GeoJSON",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "Kreator schematów na druty i do szydełkowania filetowego",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "Wyodrębnij multimedia z plików Office",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "Pianino online",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Usuń hasło właściciela PDF",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "Zmień rozmiar stron PDF",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Analizator łańcuchów certyfikatów X.509",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "Edytor planszy do szachów chińskich",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

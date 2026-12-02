@@ -1,0 +1,4 @@
+{
+  "name": "Simplificador de mapas de Karnaugh",
+  "description": "Edita una tabla de verdad o un mapa de Karnaugh de dos a cuatro variables. Agrupa ceros, unos y valores indiferentes para obtener y copiar la expresión booleana mínima en forma SOP o POS."
+}

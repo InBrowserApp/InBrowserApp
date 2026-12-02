@@ -1,0 +1,4 @@
+{
+  "name": "Rút gọn biểu thức bằng bìa Karnaugh",
+  "description": "Chỉnh sửa bảng chân trị hoặc bìa Karnaugh cho hai đến bốn biến. Gom nhóm các ô 0, 1 và ô không quan tâm để tìm và sao chép biểu thức Boole tối giản dạng SOP hoặc POS."
+}

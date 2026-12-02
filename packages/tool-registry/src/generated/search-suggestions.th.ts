@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "โปรแกรมแก้ไข BPMN",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "เครื่องมือแปลงไฟล์ BPMN เป็น PDF",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "เครื่องมือวาดแผนภาพการทดลองเคมี",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "เครื่องมือแก้ไขกระดานหมากรุกสากล (FEN และ PGN)",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "เครื่องคำนวณ Chmod",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "โปรแกรมจัดลำดับคอร์ด",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "ทดสอบพิกเซลเสีย",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "เครื่องมือแก้ไขแผนภูมิต้นไม้พึ่งพา",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "โปรแกรมดู GeoPackage",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "โปรแกรมครอบตัด GeoTIFF",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "ลดรูปสมการด้วยแผนผังคาร์โนห์",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "แฮช Keccak ข้อความหรือไฟล์",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "เครื่องมือแปลง KML ↔ GeoJSON",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "เครื่องมือสร้างผังลายนิตติ้งและโครเชต์ฟิเลต์",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "แยกสื่อจากไฟล์ Office",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "เปียโนออนไลน์",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "ลบข้อจำกัดรหัสผ่านเจ้าของ PDF",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "ปรับขนาดหน้า PDF",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "เครื่องมือวิเคราะห์สายโซ่ใบรับรอง X.509",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "เครื่องมือแก้ไขกระดานหมากรุกจีน (Xiangqi)",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "BPMN Düzenleyici",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "BPMN’den PDF’ye Dönüştürücü",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "Kimya Deney Düzeneği Çizim Aracı",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "Satranç Tahtası Düzenleyicisi (FEN ve PGN)",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Chmod Hesaplayıcı",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "Akor Dizisi Oluşturucu",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Ölü Piksel Testi",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "Bağımlılık Ağacı Düzenleyici",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoPackage Görüntüleyici",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "GeoTIFF Kırpıcı",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "Karnaugh Haritasıyla Sadeleştirme",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "Keccak Hash Metin veya Dosya",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "KML ↔ GeoJSON Dönüştürücü",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "Şiş örgüsü ve file tığ işi şeması oluşturucu",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "Office Dosyalarından Medya Çıkarma",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "Çevrimiçi Piyano",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF Sahip Parolasını Kaldır",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "PDF Sayfa Boyutunu Değiştir",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 Sertifika Zinciri Analizörü",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "Xiangqi Tahtası Düzenleyicisi",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

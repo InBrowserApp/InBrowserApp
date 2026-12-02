@@ -1,0 +1,22 @@
+{
+  "variables": "Variabler",
+  "form": "Uttrycksform",
+  "sop": "Summa av produkter",
+  "pos": "Produkt av summor",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "undo": "Ångra",
+  "result": "Förenklat uttryck",
+  "map": "Karnaughdiagram",
+  "table": "Sanningstabell",
+  "cycle": "Välj ett utvärde för att växla mellan 0, 1 och X (valfritt värde).",
+  "groups": "Grupper",
+  "groupRows": "Markerade rader",
+  "group": "Markera gruppen {term}",
+  "output": "Utvärde",
+  "cell": "Rad {index}, utvärde {value}",
+  "dontCare": "X (valfritt värde)",
+  "copy": "Kopiera uttryck",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

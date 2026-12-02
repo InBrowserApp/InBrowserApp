@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Office dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Ya da buraya sürükleyip bırakın",
+  "reading": "Gömülü medya okunuyor…",
+  "failed": "Dosya açılamadı. Şifrelenmemiş bir DOCX, PPTX veya XLSX dosyası seçin.",
+  "noMedia": "Bu dosyada gömülü görsel, ses veya video yok.",
+  "results": "Gömülü medya ({count})",
+  "download": "İndir",
+  "downloadFile": "{name} dosyasını indir",
+  "downloadAll": "Tümünü ZIP olarak indir",
+  "preparingZip": "ZIP hazırlanıyor…",
+  "zipFailed": "ZIP oluşturulamadı. Dosyaları tek tek indirebilirsiniz.",
+  "image": "Görsel",
+  "audio": "Ses",
+  "video": "Video"
+}

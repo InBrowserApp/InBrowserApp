@@ -3,7 +3,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import type english from "./messages/en.json"
-import type { RasterPreview } from "./raster"
+import type { RasterPreview } from "@workspace/geospatial/geotiff"
 
 type PreviewMessages = Pick<
   typeof english,

@@ -1,0 +1,33 @@
+{
+  "equipment": "Laborgeräte",
+  "beaker": "Becherglas",
+  "flask": "Erlenmeyerkolben",
+  "testTube": "Reagenzglas",
+  "funnel": "Filtertrichter",
+  "stand": "Laborstativ",
+  "clamp": "Stativklemme",
+  "burette": "Bürette",
+  "burner": "Bunsenbrenner",
+  "cylinder": "Messzylinder",
+  "templates": "Vorlagen",
+  "filtration": "Schwerkraftfiltration",
+  "titration": "Säure-Base-Titration",
+  "undo": "Rückgängig",
+  "redo": "Wiederholen",
+  "clear": "Zeichnung leeren",
+  "download": "SVG herunterladen",
+  "board": "Zeichenfläche für Versuchsaufbauten",
+  "hint": "Füge Laborgeräte ein und ziehe sie an die gewünschte Position. Wähle ein Gerät aus, um es zu beschriften oder zu drehen.",
+  "keyboardHint": "Verschiebe das fokussierte Gerät mit den Pfeiltasten. Mit Entf entfernst du es.",
+  "label": "Beschriftung",
+  "rotate": "Um 90° drehen",
+  "remove": "Entfernen",
+  "article": {
+    "drawTitle": "Einen Versuchsaufbau für Chemie zeichnen",
+    "drawBody": "Füge aus der Geräteauswahl ein Becherglas, einen Erlenmeyerkolben, eine Bürette, einen Filtertrichter, ein Laborstativ oder andere Geräte hinzu. Ziehe jedes Gerät an die gewünschte Position. Wähle es aus, um es zu drehen oder zu beschriften. Beschriftungen helfen dir, Geräte zu benennen und Teile des Aufbaus zu kennzeichnen. Mit Rückgängig nimmst du Änderungen schrittweise zurück.",
+    "templatesTitle": "Mit einer Vorlage für Filtration oder Titration beginnen",
+    "templatesBody": "Die Vorlage Schwerkraftfiltration zeigt einen Trichter über einem Auffangkolben. Die Vorlage Säure-Base-Titration zeigt eine Bürette, die über einem Erlenmeyerkolben eingespannt ist. In beiden Vorlagen kannst du die Anordnung ändern, Geräte entfernen und die Beschriftungen bearbeiten.",
+    "downloadTitle": "SVG für ein Versuchsprotokoll oder Arbeitsblatt exportieren",
+    "downloadBody": "Lade die Versuchsskizze als SVG herunter, um sie in ein Protokoll, eine Präsentation oder ein Arbeitsblatt einzufügen. SVG hält Linien und Text auch beim Vergrößern scharf und lässt den Hintergrund transparent. Du zeichnest und exportierst direkt im Browser."
+  }
+}

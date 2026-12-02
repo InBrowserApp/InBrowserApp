@@ -15,6 +15,7 @@ catalog:
   rork-plist: 0.7.0
   warcio: 2.4.12
   geotiff: 3.0.5
+  gdal3.js: 2.8.1
   fit-file-parser: 6.2.10
   "@types/parse-torrent": 11.0.1
   "@types/webtorrent": 3.0.0
@@ -483,6 +484,7 @@ publicHoistPattern:
   - "@types/*"
 
 patchedDependencies:
+  gdal3.js@2.8.1: patches/gdal3.js@2.8.1.patch
   dockerfile-ast@0.7.1: patches/dockerfile-ast@0.7.1.patch
   dockerfile-utils@0.16.3: patches/dockerfile-utils@0.16.3.patch
   svg-to-pdfkit@0.1.8: patches/svg-to-pdfkit@0.1.8.patch

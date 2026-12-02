@@ -1,0 +1,4 @@
+{
+  "name": "Beskjær GeoTIFF",
+  "description": "Beskjær en GeoTIFF-fil med koordinater eller ved å tegne et rektangel på rasteret. Last ned en georeferert TIFF med samme oppløsning, bånd og koordinatsystem som originalen."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "GeoTIFF 裁剪器",
+  "description": "按坐标边界裁剪 GeoTIFF，或在栅格上绘制矩形。下载保留原始分辨率、波段和坐标系的地理配准 TIFF。"
+}

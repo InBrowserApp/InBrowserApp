@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "BPMN 编辑器",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "BPMN 转 PDF",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "化学实验装置图绘制工具",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "国际象棋棋盘编辑器（FEN / PGN）",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Chmod 计算器",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "和弦进行编辑器",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "屏幕坏点测试",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "依存句法树编辑器",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoPackage 查看器",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "GeoTIFF 裁剪器",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "卡诺图化简工具",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "Keccak 哈希文本或文件",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "KML ↔ GeoJSON 转换器",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "棒针与方格钩针图解编辑器",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "提取 Office 文件中的媒体",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "在线钢琴",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "移除 PDF 所有者密码",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "调整 PDF 页面大小",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 证书链分析器",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "中国象棋棋盘编辑器",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

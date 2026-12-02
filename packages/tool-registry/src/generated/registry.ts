@@ -10169,6 +10169,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["metronome", "audio-spectrum-analyzer"],
   },
   {
+    slug: "bpmn-editor",
+    category: "diagram",
+    secondaryCategories: ["developer"],
+    icon: "workflow",
+    tags: [
+      "bpmn",
+      "process diagram",
+      "workflow",
+      "modeler",
+      "xml",
+      "editor",
+      "svg",
+    ],
+    locales: {
+      ar: {
+        name: "محرر BPMN",
+        description:
+          "أنشئ مخططات العمليات بتنسيق BPMN 2.0 وعدّلها في متصفحك. اربط المهام والأحداث والبوابات، ثم احفظ ملف BPMN قابلًا للتعديل أو صدّر المخطط بصيغة SVG.",
+      },
+      de: {
+        name: "BPMN-Editor",
+        description:
+          "Erstelle und bearbeite BPMN-2.0-Prozessdiagramme im Browser. Verbinde Aufgaben, Ereignisse und Gateways und speichere das Modell als bearbeitbare BPMN-Datei oder exportiere es als SVG.",
+      },
+      en: {
+        name: "BPMN Editor",
+        description:
+          "Create and edit BPMN 2.0 process diagrams in your browser. Connect tasks, events, and gateways, then save an editable BPMN file or export an SVG.",
+      },
+      es: {
+        name: "Editor BPMN",
+        description:
+          "Crea y edita diagramas de procesos BPMN 2.0 en tu navegador. Conecta tareas, eventos y compuertas y guarda un archivo BPMN editable o exporta el diagrama como SVG.",
+      },
+      fr: {
+        name: "Éditeur BPMN",
+        description:
+          "Créez et modifiez des diagrammes de processus BPMN 2.0 dans votre navigateur. Reliez les tâches, les événements et les passerelles, puis enregistrez un fichier BPMN modifiable ou exportez le diagramme en SVG.",
+      },
+      he: {
+        name: "עורך BPMN",
+        description:
+          "צרו וערכו תרשימי תהליכים בפורמט BPMN 2.0 בדפדפן. חברו משימות, אירועים ושערים, ושמרו קובץ BPMN שניתן לעריכה או ייצאו את התרשים ל־SVG.",
+      },
+      hi: {
+        name: "BPMN एडिटर",
+        description:
+          "ब्राउज़र में BPMN 2.0 के प्रोसेस डायग्राम बनाएँ और संपादित करें। टास्क, इवेंट और गेटवे जोड़कर उन्हें कनेक्ट करें, फिर संपादन योग्य BPMN फ़ाइल सहेजें या SVG में निर्यात करें।",
+      },
+      id: {
+        name: "Editor BPMN",
+        description:
+          "Buat dan edit diagram proses BPMN 2.0 di browser. Hubungkan tugas, peristiwa, dan gerbang, lalu simpan file BPMN yang dapat diedit atau ekspor sebagai SVG.",
+      },
+      it: {
+        name: "Editor BPMN",
+        description:
+          "Crea e modifica diagrammi di processo BPMN 2.0 nel browser. Collega attività, eventi e gateway e salva un file BPMN modificabile o esporta il diagramma in SVG.",
+      },
+      ja: {
+        name: "BPMNエディター",
+        description:
+          "ブラウザーでBPMN 2.0のプロセス図を作成・編集できます。タスク、イベント、ゲートウェイを接続し、編集可能なBPMNファイルの保存やSVGのエクスポートができます。",
+      },
+      ko: {
+        name: "BPMN 편집기",
+        description:
+          "브라우저에서 BPMN 2.0 프로세스 다이어그램을 만들고 편집하세요. 작업, 이벤트, 게이트웨이를 연결한 다음 편집 가능한 BPMN 파일로 저장하거나 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting BPMN",
+        description:
+          "Cipta dan sunting rajah proses BPMN 2.0 dalam pelayar. Hubungkan tugas, peristiwa dan gerbang, kemudian simpan fail BPMN yang boleh disunting atau eksport sebagai SVG.",
+      },
+      nl: {
+        name: "BPMN-editor",
+        description:
+          "Maak en bewerk BPMN 2.0-procesdiagrammen in je browser. Verbind taken, gebeurtenissen en gateways en sla je diagram op als bewerkbaar BPMN-bestand of exporteer het als SVG.",
+      },
+      no: {
+        name: "BPMN-redigering",
+        description:
+          "Opprett og rediger BPMN 2.0-prosessdiagrammer i nettleseren. Koble sammen oppgaver, hendelser og gatewayer. Lagre diagrammet som en redigerbar BPMN-fil eller eksporter det som SVG.",
+      },
+      pl: {
+        name: "Edytor BPMN",
+        description:
+          "Twórz i edytuj diagramy procesów BPMN 2.0 w przeglądarce. Łącz zadania, zdarzenia i bramki, a następnie zapisz edytowalny plik BPMN lub wyeksportuj diagram do SVG.",
+      },
+      pt: {
+        name: "Editor de BPMN",
+        description:
+          "Crie e edite diagramas de processos BPMN 2.0 no navegador. Conecte tarefas, eventos e gateways e salve um arquivo BPMN editável ou exporte o diagrama em SVG.",
+      },
+      ru: {
+        name: "Редактор BPMN",
+        description:
+          "Создавайте и редактируйте диаграммы процессов BPMN 2.0 в браузере. Соединяйте задачи, события и шлюзы, сохраняйте редактируемые файлы BPMN и экспортируйте диаграммы в SVG.",
+      },
+      sv: {
+        name: "BPMN-redigerare",
+        description:
+          "Skapa och redigera BPMN 2.0-processdiagram i webbläsaren. Koppla ihop uppgifter, händelser och gateways. Spara diagrammet som en redigerbar BPMN-fil eller exportera det som SVG.",
+      },
+      th: {
+        name: "โปรแกรมแก้ไข BPMN",
+        description:
+          "สร้างและแก้ไขแผนภาพกระบวนการ BPMN 2.0 ในเบราว์เซอร์ เชื่อมโยงงาน เหตุการณ์ และเกตเวย์ แล้วบันทึกเป็นไฟล์ BPMN ที่แก้ไขต่อได้หรือส่งออกเป็น SVG",
+      },
+      tr: {
+        name: "BPMN Düzenleyici",
+        description:
+          "Tarayıcınızda BPMN 2.0 süreç diyagramları oluşturun ve düzenleyin. Görevleri, olayları ve geçitleri bağlayın. Diyagramı düzenlenebilir bir BPMN dosyası olarak kaydedin veya SVG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa BPMN",
+        description:
+          "Tạo và chỉnh sửa sơ đồ quy trình BPMN 2.0 trong trình duyệt. Kết nối tác vụ, sự kiện và cổng, rồi lưu tệp BPMN có thể chỉnh sửa hoặc xuất sang SVG.",
+      },
+      "zh-CN": {
+        name: "BPMN 编辑器",
+        description:
+          "在浏览器中创建和编辑 BPMN 2.0 流程图。连接任务、事件和网关，然后保存可编辑的 BPMN 文件或导出 SVG。",
+      },
+      "zh-TW": {
+        name: "BPMN 編輯器",
+        description:
+          "在瀏覽器中建立和編輯 BPMN 2.0 流程圖。連接工作、事件和閘道，然後儲存可編輯的 BPMN 檔案或匯出 SVG。",
+      },
+    },
+    relatedGroups: ["bpmn"],
+    relatedTools: ["bpmn-viewer", "bpmn-to-pdf-converter"],
+  },
+  {
     slug: "bpmn-to-pdf-converter",
     category: "diagram",
     secondaryCategories: ["pdf"],
@@ -13186,6 +13320,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["molecular-structure-viewer", "chemical-equation-editor"],
   },
   {
+    slug: "chemistry-lab-diagram-maker",
+    category: "diagram",
+    icon: "flask-conical",
+    tags: [
+      "chemistry",
+      "lab diagram",
+      "laboratory apparatus",
+      "glassware",
+      "filtration",
+      "titration",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "أداة رسم مخططات التجارب الكيميائية",
+        description:
+          "ارسم مخططات الأجهزة المستخدمة في تجارب الكيمياء عبر الإنترنت. رتّب الأدوات الزجاجية والحوامل، وأضف التسميات، ثم نزّل الرسم بصيغة SVG لاستخدامه في تقرير مختبر أو ورقة عمل أو عرض تقديمي.",
+      },
+      de: {
+        name: "Chemische Versuchsaufbauten zeichnen",
+        description:
+          "Zeichne online Skizzen für Chemieversuche. Ordne Glasgeräte und Stative an, beschrifte den Aufbau und lade ihn als SVG für ein Versuchsprotokoll, Arbeitsblatt oder eine Präsentation herunter.",
+      },
+      en: {
+        name: "Chemistry Lab Diagram Maker",
+        description:
+          "Draw chemistry lab setup diagrams online. Arrange glassware and stands, add labels, and download an SVG for a lab report, worksheet, or presentation.",
+      },
+      es: {
+        name: "Editor de esquemas de laboratorio",
+        description:
+          "Dibuja montajes de laboratorio de química en línea. Coloca material de vidrio y soportes, añade etiquetas y descarga un SVG para un informe, una hoja de ejercicios o una presentación.",
+      },
+      fr: {
+        name: "Éditeur de schémas de montage de chimie",
+        description:
+          "Dessinez en ligne des schémas de montages expérimentaux de chimie. Disposez la verrerie et les supports, ajoutez des légendes et téléchargez un SVG pour un compte rendu de TP, une fiche d’exercices ou une présentation.",
+      },
+      he: {
+        name: "עורך תרשימים למעבדת כימיה",
+        description:
+          "שרטטו תרשימים של מערכי ניסוי בכימיה באינטרנט. סדרו כלי זכוכית ומעמדים, הוסיפו תוויות והורידו קובץ SVG לדוח מעבדה, לדף עבודה או למצגת.",
+      },
+      hi: {
+        name: "रसायन प्रयोगशाला आरेख संपादक",
+        description:
+          "रसायन प्रयोगशाला के प्रयोगों के आरेख ऑनलाइन बनाएँ। काँच के उपकरण और स्टैंड जमाएँ, लेबल जोड़ें और लैब रिपोर्ट, वर्कशीट या प्रस्तुति के लिए SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Praktikum Kimia",
+        description:
+          "Gambar rangkaian alat laboratorium kimia secara online. Atur alat gelas dan statif, tambahkan label, lalu unduh SVG untuk laporan praktikum, lembar kerja, atau presentasi.",
+      },
+      it: {
+        name: "Editor di schemi per il laboratorio di chimica",
+        description:
+          "Disegna online schemi di apparati per il laboratorio di chimica. Disponi vetreria e supporti, aggiungi etichette e scarica un SVG per una relazione, una scheda didattica o una presentazione.",
+      },
+      ja: {
+        name: "化学実験装置図メーカー",
+        description:
+          "化学実験の装置図をオンラインで作成できます。ガラス器具やスタンドを配置し、ラベルを付けて、実験レポートやワークシート、発表資料用のSVGをダウンロードできます。",
+      },
+      ko: {
+        name: "화학 실험 장치도 그리기",
+        description:
+          "화학 실험 장치도를 온라인에서 그려 보세요. 유리 기구와 스탠드를 배치하고 이름표를 붙인 뒤 실험 보고서, 학습지, 발표 자료에 넣을 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pelukis Rajah Radas Makmal Kimia",
+        description:
+          "Lukis rajah susunan radas makmal kimia dalam talian. Susun radas kaca dan penyangga, tambah label, kemudian muat turun SVG untuk laporan makmal, lembaran kerja atau pembentangan.",
+      },
+      nl: {
+        name: "Scheikundige proefopstellingen tekenen",
+        description:
+          "Teken online scheikundige proefopstellingen. Plaats glaswerk en statieven, voeg labels toe en download de tekening als SVG voor een practicumverslag, werkblad of presentatie.",
+      },
+      no: {
+        name: "Tegneverktøy for forsøksoppsett i kjemi",
+        description:
+          "Tegn forsøksoppsett i kjemi på nettet. Plasser glassutstyr og stativer, legg til etiketter og last ned tegningen som SVG til en laboratorierapport, et arbeidsark eller en presentasjon.",
+      },
+      pl: {
+        name: "Kreator schematów aparatury laboratoryjnej",
+        description:
+          "Rysuj online schematy stanowisk do doświadczeń chemicznych. Rozmieść szkło laboratoryjne i statywy, dodaj opisy i pobierz plik SVG do sprawozdania, karty pracy lub prezentacji.",
+      },
+      pt: {
+        name: "Criador de diagramas para laboratório de química",
+        description:
+          "Desenhe montagens de laboratório de química online. Organize vidrarias e suportes, adicione rótulos e baixe um SVG para seu relatório, atividade ou apresentação.",
+      },
+      ru: {
+        name: "Редактор схем химических установок",
+        description:
+          "Рисуйте схемы химических установок онлайн. Расставляйте лабораторную посуду и штативы, добавляйте подписи и скачивайте SVG для лабораторного отчёта, учебного задания или презентации.",
+      },
+      sv: {
+        name: "Rita uppställningar för kemilaborationer",
+        description:
+          "Rita laborationsuppställningar för kemi direkt i webbläsaren. Placera glasutrustning och stativ, lägg till etiketter och ladda ner en SVG-bild till labbrapporten, arbetsbladet eller presentationen.",
+      },
+      th: {
+        name: "เครื่องมือวาดแผนภาพการทดลองเคมี",
+        description:
+          "วาดแผนภาพการจัดอุปกรณ์ทดลองเคมีออนไลน์ จัดวางเครื่องแก้วและขาตั้ง เพิ่มป้ายกำกับ แล้วดาวน์โหลดเป็น SVG สำหรับรายงานการทดลอง ใบงาน หรืองานนำเสนอ",
+      },
+      tr: {
+        name: "Kimya Deney Düzeneği Çizim Aracı",
+        description:
+          "Kimya laboratuvarı düzeneklerini çevrimiçi çizin. Cam malzemeleri ve statifleri yerleştirin, etiket ekleyin ve çizimi deney raporu, çalışma kâğıdı veya sunum için SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ sơ đồ thí nghiệm hóa học",
+        description:
+          "Vẽ sơ đồ bố trí dụng cụ thí nghiệm hóa học trực tuyến. Sắp xếp dụng cụ thủy tinh và giá đỡ, thêm nhãn rồi tải SVG để dùng trong báo cáo, phiếu bài tập hoặc bài thuyết trình.",
+      },
+      "zh-CN": {
+        name: "化学实验装置图绘制工具",
+        description:
+          "在线绘制化学实验装置图。摆放玻璃仪器和支架、添加标注，并下载 SVG 图片，用于实验报告、练习或演示文稿。",
+      },
+      "zh-TW": {
+        name: "化學實驗裝置繪圖工具",
+        description:
+          "線上繪製化學實驗裝置圖。排列玻璃器皿與鐵架、加上標註，再下載 SVG，用於實驗報告、學習單或簡報。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["chemical-structure-editor", "chemical-equation-editor"],
+  },
+  {
     slug: "chess-board-editor",
     category: "misc",
     icon: "chess-knight",
@@ -14368,6 +14635,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["file-permissions"],
     relatedTools: ["tldr"],
+  },
+  {
+    slug: "chord-progression-builder",
+    category: "music",
+    icon: "list-music",
+    tags: [
+      "chord progression",
+      "songwriting",
+      "chords",
+      "harmony",
+      "transposition",
+      "midi",
+      "roman numerals",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ تتابعات الكوردات",
+        description:
+          "رتّب الكوردات على أيّ سلّم كبير أو صغير طبيعي. انقل التتابع إلى طبقة أخرى واستمع إليه بتكرار، ثم صدّره كملف MIDI أو انسخ أسماء الكوردات.",
+      },
+      de: {
+        name: "Akkordfolgen-Editor",
+        description:
+          "Stelle Akkordfolgen in jeder Durtonart oder in natürlichem Moll zusammen. Transponiere sie, höre sie in einer Schleife und lade eine MIDI-Datei herunter oder kopiere die Akkordnamen.",
+      },
+      en: {
+        name: "Chord Progression Builder",
+        description:
+          "Arrange chords in any major or natural minor key, transpose the progression, hear it on a loop, and export a MIDI file or copy the chord names.",
+      },
+      es: {
+        name: "Editor de progresiones de acordes",
+        description:
+          "Crea progresiones de acordes en cualquier tonalidad mayor o menor natural. Transpón la progresión, escúchala en bucle y exporta un archivo MIDI o copia los nombres de los acordes.",
+      },
+      fr: {
+        name: "Créateur de progressions d’accords",
+        description:
+          "Enchaînez des accords dans toute tonalité majeure ou mineure naturelle. Transposez la progression, écoutez-la en boucle et exportez un fichier MIDI ou copiez les noms des accords.",
+      },
+      he: {
+        name: "בונה מהלכי אקורדים",
+        description:
+          "סדרו אקורדים בכל סולם מז׳ורי או מינורי טבעי, העבירו את המהלך לסולם אחר, האזינו לו בלולאה וייצאו MIDI או העתיקו את שמות האקורדים.",
+      },
+      hi: {
+        name: "कॉर्ड प्रोग्रेशन बिल्डर",
+        description:
+          "किसी भी मेजर या नेचुरल माइनर की में कॉर्ड का क्रम बनाएँ, उसे दूसरी की में बदलें और लूप में सुनें। कॉर्ड के नाम कॉपी करें या MIDI फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyusun Progresi Akor",
+        description:
+          "Susun akor dalam nada dasar mayor atau minor natural, transposisikan progresi, lalu dengarkan berulang kali. Unduh file MIDI atau salin nama akor.",
+      },
+      it: {
+        name: "Editor di progressioni di accordi",
+        description:
+          "Crea progressioni di accordi in qualsiasi tonalità maggiore o minore naturale. Trasponi la progressione, ascoltala in loop ed esportala in MIDI o copia i nomi degli accordi.",
+      },
+      ja: {
+        name: "コード進行エディター",
+        description:
+          "好きなメジャーキーやナチュラルマイナーキーでコード進行を作成。移調やループ再生のほか、MIDIのダウンロードやコード名のコピーができます。",
+      },
+      ko: {
+        name: "코드 진행 편집기",
+        description:
+          "원하는 장음계나 자연단음계로 코드 진행을 만들고 조를 바꾸거나 반복 재생으로 들어보세요. MIDI 파일을 받거나 코드 이름을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyusun Urutan Kord",
+        description:
+          "Susun kord dalam nada major atau minor semula jadi, alih nada urutan kord dan dengar secara berulang. Muat turun fail MIDI atau salin nama kord.",
+      },
+      nl: {
+        name: "Akkoordprogressies maken",
+        description:
+          "Zet akkoorden in elke majeur- of natuurlijke mineurtoonsoort achter elkaar. Transponeer de reeks, speel deze in een lus af en download MIDI of kopieer de akkoordnamen.",
+      },
+      no: {
+        name: "Lag akkordrekker",
+        description:
+          "Sett sammen akkorder i valgfri toneart i dur eller naturlig moll. Transponer akkordrekken, lytt i sløyfe, og last ned en MIDI-fil eller kopier akkordnavnene.",
+      },
+      pl: {
+        name: "Kreator progresji akordów",
+        description:
+          "Układaj akordy w dowolnej tonacji durowej lub molowej naturalnej. Transponuj progresję, odsłuchuj ją w pętli oraz pobierz plik MIDI lub skopiuj nazwy akordów.",
+      },
+      pt: {
+        name: "Editor de progressões de acordes",
+        description:
+          "Crie progressões de acordes em qualquer tonalidade maior ou menor natural. Transponha a sequência, ouça em loop e baixe um arquivo MIDI ou copie os nomes dos acordes.",
+      },
+      ru: {
+        name: "Редактор последовательностей аккордов",
+        description:
+          "Составляйте последовательности аккордов в любой мажорной или натуральной минорной тональности, транспонируйте их, слушайте по кругу и скачивайте MIDI либо копируйте названия аккордов.",
+      },
+      sv: {
+        name: "Skapa ackordföljder",
+        description:
+          "Bygg en ackordföljd i valfri tonart i dur eller naturlig moll. Transponera följden, spela upp den i loop och ladda ner en MIDI-fil eller kopiera ackordnamnen.",
+      },
+      th: {
+        name: "โปรแกรมจัดลำดับคอร์ด",
+        description:
+          "จัดลำดับคอร์ดในคีย์เมเจอร์หรือไมเนอร์ธรรมชาติ ย้ายคีย์และฟังวนซ้ำ แล้วส่งออกไฟล์ MIDI หรือคัดลอกชื่อคอร์ด",
+      },
+      tr: {
+        name: "Akor Dizisi Oluşturucu",
+        description:
+          "Herhangi bir majör veya doğal minör tonda akorları sıralayın, diziyi başka bir tona aktarın ve döngüde dinleyin. Akor adlarını kopyalayın veya MIDI dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo vòng hợp âm",
+        description:
+          "Sắp xếp hợp âm theo bất kỳ giọng trưởng hoặc thứ tự nhiên nào, chuyển giọng và nghe lặp lại. Tải tệp MIDI hoặc sao chép tên hợp âm.",
+      },
+      "zh-CN": {
+        name: "和弦进行编辑器",
+        description:
+          "在任意大调或自然小调中编排和弦进行，移调并循环试听，还可以下载 MIDI 文件或复制和弦名称。",
+      },
+      "zh-TW": {
+        name: "和弦進行編輯器",
+        description:
+          "在任意大調或自然小調編排和弦進行，可移調與循環試聽，也可以下載 MIDI 檔或複製和弦名稱。",
+      },
+    },
+    relatedGroups: ["music-practice", "music-notation"],
+    relatedTools: [
+      "guitar-chord-finder",
+      "online-piano",
+      "midi-player",
+      "sheet-music-editor",
+    ],
   },
   {
     slug: "chromatic-tuner",
@@ -19952,6 +20357,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["display-tests"],
     relatedTools: ["monitor-gradient-test", "refresh-rate-test"],
+  },
+  {
+    slug: "dependency-tree-editor",
+    category: "diagram",
+    icon: "network",
+    tags: [
+      "dependency tree",
+      "dependency grammar",
+      "ConLL-U",
+      "universal dependencies",
+      "dependency graph",
+      "syntactic annotation",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر أشجار الاعتماد النحوي",
+        description:
+          "ارسم شجرة الاعتماد النحوي لجملة وعدّلها. عيّن لكل وحدة رأسًا وعلاقة اعتماد، وعاين الأسهم المسمّاة، وصدّر النتيجة بصيغة SVG أو CoNLL-U.",
+      },
+      de: {
+        name: "Dependenzbaum-Editor",
+        description:
+          "Zeichne und bearbeite den Dependenzbaum eines Satzes. Weise jedem Token einen Kopf und eine Relation zu, prüfe die beschrifteten Bögen und exportiere den Baum als SVG oder CoNLL-U.",
+      },
+      en: {
+        name: "Dependency Tree Editor",
+        description:
+          "Draw and edit a dependency tree for a sentence. Assign each token a head and relation, preview labeled arcs, and export SVG or CoNLL-U.",
+      },
+      es: {
+        name: "Editor de árboles de dependencias",
+        description:
+          "Dibuja y edita el árbol de dependencias de una oración. Asigna un núcleo y una relación a cada token, visualiza los arcos etiquetados y exporta en SVG o CoNLL-U.",
+      },
+      fr: {
+        name: "Éditeur d’arbres de dépendances",
+        description:
+          "Dessinez et modifiez l’arbre de dépendances d’une phrase. Associez un gouverneur et une relation à chaque unité, visualisez les arcs étiquetés et exportez en SVG ou CoNLL-U.",
+      },
+      he: {
+        name: "עורך עצי תלות",
+        description:
+          "צרו וערכו עץ תלות תחבירי למשפט. שייכו לכל יחידה ראש ויחס תלות, הציגו את הקשתות עם התוויות שלהן וייצאו בפורמט SVG או CoNLL-U.",
+      },
+      hi: {
+        name: "निर्भरता वृक्ष संपादक",
+        description:
+          "वाक्य का निर्भरता वृक्ष (डिपेंडेंसी ट्री) बनाएँ और संपादित करें। हर टोकन का प्रधान टोकन और संबंध तय करें, लेबल वाले तीर देखें और SVG या CoNLL-U में निर्यात करें।",
+      },
+      id: {
+        name: "Editor Pohon Dependensi",
+        description:
+          "Gambar dan edit pohon dependensi sebuah kalimat. Tentukan token induk dan relasi setiap token, lihat pratinjau panah berlabel, lalu ekspor ke SVG atau CoNLL-U.",
+      },
+      it: {
+        name: "Editor di alberi di dipendenze",
+        description:
+          "Disegna e modifica l’albero di dipendenze di una frase. Assegna una testa e una relazione a ogni token, visualizza gli archi etichettati ed esporta in SVG o CoNLL-U.",
+      },
+      ja: {
+        name: "依存構文木エディター",
+        description:
+          "文の依存構文木を描いて編集します。各トークンの主辞と依存関係を指定し、ラベル付きの弧を確認して、SVG または CoNLL-U で出力できます。",
+      },
+      ko: {
+        name: "의존 구문 트리 편집기",
+        description:
+          "문장의 의존 구문 트리를 그리고 편집합니다. 각 토큰의 지배소와 의존 관계를 지정하고, 관계 이름이 표시된 호를 미리 본 뒤 SVG 또는 CoNLL-U로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Pohon Kebergantungan",
+        description:
+          "Lukis dan sunting pohon kebergantungan bagi sesuatu ayat. Tetapkan token induk dan hubungan bagi setiap token, pratonton anak panah berlabel dan eksport sebagai SVG atau CoNLL-U.",
+      },
+      nl: {
+        name: "Editor voor afhankelijkheidsbomen",
+        description:
+          "Teken en bewerk een syntactische afhankelijkheidsboom voor een zin. Kies voor elk token een hoofd en een relatie, bekijk de gelabelde pijlen en exporteer als SVG of CoNLL-U.",
+      },
+      no: {
+        name: "Redigeringsverktøy for dependenstrær",
+        description:
+          "Tegn og rediger et dependenstre for en setning. Velg hode og relasjon for hvert token, se de merkede pilene og eksporter som SVG eller CoNLL-U.",
+      },
+      pl: {
+        name: "Edytor drzew zależności składniowych",
+        description:
+          "Rysuj i edytuj drzewa zależności składniowych zdań. Wybierz nadrzędnik i relację dla każdego tokenu, obejrzyj opisane łuki i wyeksportuj wynik jako SVG lub CoNLL-U.",
+      },
+      pt: {
+        name: "Editor de árvores de dependências",
+        description:
+          "Desenhe e edite a árvore de dependências de uma frase. Atribua um núcleo e uma relação a cada token, veja os arcos com rótulos e exporte em SVG ou CoNLL-U.",
+      },
+      ru: {
+        name: "Редактор деревьев зависимостей",
+        description:
+          "Стройте и редактируйте деревья синтаксических зависимостей. Выбирайте главное слово и отношение для каждого токена, просматривайте подписанные стрелки и сохраняйте результат в SVG или CoNLL-U.",
+      },
+      sv: {
+        name: "Redigerare för dependensträd",
+        description:
+          "Rita och redigera ett dependensträd för en mening. Ange huvud och relation för varje token, granska de märkta bågarna och exportera som SVG eller CoNLL-U.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขแผนภูมิต้นไม้พึ่งพา",
+        description:
+          "วาดและแก้ไขแผนภูมิต้นไม้พึ่งพาของประโยค กำหนดหน่วยหลักและความสัมพันธ์ของแต่ละหน่วย ดูลูกศรพร้อมป้ายกำกับ และส่งออกเป็น SVG หรือ CoNLL-U",
+      },
+      tr: {
+        name: "Bağımlılık Ağacı Düzenleyici",
+        description:
+          "Bir tümce için bağımlılık ağacı çizin ve düzenleyin. Her birimin baş ögesini ve ilişkisini belirleyin, etiketli okları önizleyin ve SVG veya CoNLL-U olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa cây cú pháp phụ thuộc",
+        description:
+          "Vẽ và chỉnh sửa cây cú pháp phụ thuộc của câu. Chọn từ trung tâm và nhãn quan hệ cho từng đơn vị, xem các cung có nhãn và xuất ra SVG hoặc CoNLL-U.",
+      },
+      "zh-CN": {
+        name: "依存句法树编辑器",
+        description:
+          "为句子绘制和编辑依存句法树。为每个词元指定中心词和依存关系，预览带标签的弧线，并导出 SVG 或 CoNLL-U。",
+      },
+      "zh-TW": {
+        name: "依存句法樹編輯器",
+        description:
+          "為句子繪製並編輯依存句法樹。為每個詞元指定中心語與依存關係，預覽帶標籤的弧線，並匯出 SVG 或 CoNLL-U。",
+      },
+    },
+    relatedGroups: ["linguistics-diagrams"],
+    relatedTools: ["syntax-tree-generator"],
   },
   {
     slug: "depth-of-field-simulator",
@@ -30242,6 +30779,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["geospatial-file-viewing"],
     relatedTools: ["geojson-viewer", "epsg-coordinate-transformer"],
+  },
+  {
+    slug: "geotiff-cropper",
+    category: "geo",
+    secondaryCategories: ["image"],
+    icon: "crop",
+    tags: [
+      "geotiff",
+      "tiff",
+      "raster",
+      "gis",
+      "crop",
+      "bounds",
+      "extent",
+      "cog",
+    ],
+    locales: {
+      ar: {
+        name: "قصّ GeoTIFF",
+        description:
+          "قصّ ملف GeoTIFF بإدخال الحدود الإحداثية أو برسم مستطيل على الصورة النقطية. نزّل ملف TIFF بإسناد جغرافي يحتفظ بالدقة الأصلية والنطاقات ونظام الإحداثيات.",
+      },
+      de: {
+        name: "GeoTIFF zuschneiden",
+        description:
+          "Schneide ein GeoTIFF per Koordinaten oder Rechteck zu. Lade den georeferenzierten TIFF-Ausschnitt mit Originalauflösung, Bändern und Koordinatensystem herunter.",
+      },
+      en: {
+        name: "GeoTIFF Cropper",
+        description:
+          "Crop a GeoTIFF by coordinate bounds or draw a rectangle on the raster. Download a georeferenced TIFF with its original resolution, bands, and coordinate system.",
+      },
+      es: {
+        name: "Recortar GeoTIFF",
+        description:
+          "Recorta un GeoTIFF a partir de coordenadas o dibuja un rectángulo sobre el ráster. Descarga un TIFF georreferenciado con la resolución, las bandas y el sistema de coordenadas originales.",
+      },
+      fr: {
+        name: "Découper un GeoTIFF",
+        description:
+          "Découpez un GeoTIFF en saisissant les coordonnées de l’emprise souhaitée ou en traçant un rectangle sur le raster. Téléchargez un TIFF géoréférencé qui conserve la résolution, les bandes et le système de coordonnées d’origine.",
+      },
+      he: {
+        name: "חיתוך GeoTIFF",
+        description:
+          "חתכו קובץ GeoTIFF לפי גבולות בקואורדינטות או ציירו מלבן על הרסטר. הורידו קובץ TIFF עם ייחוס גאוגרפי, ברזולוציה המקורית ועם הערוצים ומערכת הקואורדינטות של המקור.",
+      },
+      hi: {
+        name: "GeoTIFF क्रॉपर",
+        description:
+          "निर्देशांक सीमाओं से GeoTIFF क्रॉप करें या रास्टर पर आयत बनाएँ। मूल रिज़ॉल्यूशन, बैंड और निर्देशांक प्रणाली के साथ जियोरेफ़रेंस वाली TIFF डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemotong GeoTIFF",
+        description:
+          "Potong GeoTIFF berdasarkan batas koordinat atau gambar persegi panjang pada raster. Unduh TIFF bergeoreferensi dengan resolusi, kanal, dan sistem koordinat aslinya.",
+      },
+      it: {
+        name: "Ritaglia GeoTIFF",
+        description:
+          "Ritaglia un GeoTIFF usando le coordinate dell’estensione o tracciando un rettangolo sul raster. Scarica un TIFF georeferenziato con la risoluzione, le bande e il sistema di coordinate originali.",
+      },
+      ja: {
+        name: "GeoTIFF 切り抜き",
+        description:
+          "座標範囲を指定するか、ラスター上に矩形を描いて GeoTIFF を切り抜きます。元の解像度、バンド、座標系を保持した地理参照付き TIFF をダウンロードできます。",
+      },
+      ko: {
+        name: "GeoTIFF 자르기",
+        description:
+          "좌표 경계로 GeoTIFF를 자르거나 래스터에 사각형을 그리세요. 원래 해상도, 밴드 및 좌표계를 유지한 지리 참조 TIFF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Alat Pangkas GeoTIFF",
+        description:
+          "Pangkas GeoTIFF mengikut sempadan koordinat atau lukis segi empat tepat pada raster. Muat turun TIFF dengan georujukan serta resolusi, jalur dan sistem koordinat asal.",
+      },
+      nl: {
+        name: "GeoTIFF uitsnijden",
+        description:
+          "Snijd een GeoTIFF uit met coördinaten of een rechthoek op het raster. Download een gegeorefereerde TIFF met de oorspronkelijke resolutie, banden en het oorspronkelijke coördinatensysteem.",
+      },
+      no: {
+        name: "Beskjær GeoTIFF",
+        description:
+          "Beskjær en GeoTIFF-fil med koordinater eller ved å tegne et rektangel på rasteret. Last ned en georeferert TIFF med samme oppløsning, bånd og koordinatsystem som originalen.",
+      },
+      pl: {
+        name: "Przycinanie GeoTIFF",
+        description:
+          "Przytnij GeoTIFF według współrzędnych granic lub narysuj prostokąt na rastrze. Pobierz plik TIFF z georeferencją, oryginalną rozdzielczością, pasmami i układem współrzędnych.",
+      },
+      pt: {
+        name: "Recortar GeoTIFF",
+        description:
+          "Recorte um GeoTIFF pelas coordenadas da extensão ou desenhe um retângulo sobre o raster. Baixe um TIFF georreferenciado com a resolução, as bandas e o sistema de coordenadas originais.",
+      },
+      ru: {
+        name: "Обрезка GeoTIFF",
+        description:
+          "Обрежьте GeoTIFF по координатам границ или выделите прямоугольник на растре. Скачайте TIFF с геопривязкой, исходным разрешением, каналами и системой координат.",
+      },
+      sv: {
+        name: "Beskär GeoTIFF",
+        description:
+          "Beskär en GeoTIFF-fil med koordinater eller genom att rita en rektangel på rastret. Ladda ned en georefererad TIFF-fil med ursprunglig upplösning, ursprungliga band och samma koordinatsystem.",
+      },
+      th: {
+        name: "โปรแกรมครอบตัด GeoTIFF",
+        description:
+          "ครอบตัด GeoTIFF ตามขอบเขตพิกัดหรือวาดกรอบสี่เหลี่ยมบนราสเตอร์ ดาวน์โหลดไฟล์ TIFF ที่มีข้อมูลอ้างอิงทางภูมิศาสตร์ พร้อมความละเอียด แบนด์ และระบบพิกัดเดิม",
+      },
+      tr: {
+        name: "GeoTIFF Kırpıcı",
+        description:
+          "GeoTIFF dosyasını koordinat sınırlarına göre kırpın veya raster üzerinde bir dikdörtgen çizin. Özgün çözünürlüğü, bantları ve koordinat sistemi korunan coğrafi referanslı bir TIFF indirin.",
+      },
+      vi: {
+        name: "Công cụ cắt GeoTIFF",
+        description:
+          "Cắt GeoTIFF theo phạm vi tọa độ hoặc vẽ một hình chữ nhật trên raster. Tải tệp TIFF có tham chiếu địa lý với độ phân giải, các kênh và hệ tọa độ gốc.",
+      },
+      "zh-CN": {
+        name: "GeoTIFF 裁剪器",
+        description:
+          "按坐标边界裁剪 GeoTIFF，或在栅格上绘制矩形。下载保留原始分辨率、波段和坐标系的地理配准 TIFF。",
+      },
+      "zh-TW": {
+        name: "GeoTIFF 裁切工具",
+        description:
+          "依座標邊界裁切 GeoTIFF，或在網格上繪製矩形。下載保留原始解析度、波段及座標系統的地理定位 TIFF。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geotiff-viewer", "epsg-coordinate-transformer"],
   },
   {
     slug: "geotiff-viewer",
@@ -45085,6 +45757,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["unicode-normalizer"],
   },
   {
+    slug: "karnaugh-map-solver",
+    category: "developer",
+    icon: "layout-grid",
+    tags: [
+      "Karnaugh map",
+      "K-map",
+      "truth table",
+      "Boolean algebra",
+      "logic minimization",
+      "SOP",
+      "POS",
+    ],
+    locales: {
+      ar: {
+        name: "أداة تبسيط خرائط كارنوف",
+        description:
+          "حرّر جدول الحقيقة أو خريطة كارنوف لدالة من متغيرين إلى أربعة. جمّع خلايا الصفر والواحد والقيم غير المقيّدة لتحصل على أبسط تعبير بولياني بصيغة SOP أو POS وتنسخه.",
+      },
+      de: {
+        name: "Karnaugh-Diagramm-Rechner",
+        description:
+          "Bearbeiten Sie eine Wahrheitstabelle oder ein Karnaugh-Diagramm für zwei bis vier Variablen. Gruppieren Sie Nullen, Einsen und Don't-Care-Werte, um einen minimalen booleschen Ausdruck in SOP- oder POS-Form zu finden und zu kopieren.",
+      },
+      en: {
+        name: "Karnaugh Map Solver",
+        description:
+          "Edit a truth table or Karnaugh map for two to four variables. Group 0s, 1s, and don't-cares to find and copy the minimal SOP or POS Boolean expression.",
+      },
+      es: {
+        name: "Simplificador de mapas de Karnaugh",
+        description:
+          "Edita una tabla de verdad o un mapa de Karnaugh de dos a cuatro variables. Agrupa ceros, unos y valores indiferentes para obtener y copiar la expresión booleana mínima en forma SOP o POS.",
+      },
+      fr: {
+        name: "Simplificateur de tables de Karnaugh",
+        description:
+          "Modifiez une table de vérité ou une table de Karnaugh à deux, trois ou quatre variables. Regroupez les 0, les 1 et les valeurs indifférentes pour obtenir et copier une expression booléenne minimale en forme SOP ou POS.",
+      },
+      he: {
+        name: "מחשבון מפות קרנו",
+        description:
+          "ערכו טבלת אמת או מפת קרנו עם שניים עד ארבעה משתנים. קבצו תאים עם 0, 1 או מצב ״לא אכפת״ כדי למצוא ולהעתיק ביטוי בוליאני מינימלי בצורת SOP או POS.",
+      },
+      hi: {
+        name: "कार्नो मैप सॉल्वर",
+        description:
+          "दो से चार चरों की सत्य सारणी या कार्नो मैप में मान बदलें। 0, 1 और X वाले खानों के समूह बनाकर सबसे सरल SOP या POS बूलियन व्यंजक पाएँ और कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Peta Karnaugh",
+        description:
+          "Edit tabel kebenaran atau peta Karnaugh untuk dua hingga empat variabel. Kelompokkan sel 0, 1, dan X untuk menemukan dan menyalin ekspresi Boolean SOP atau POS minimal.",
+      },
+      it: {
+        name: "Semplificatore di mappe di Karnaugh",
+        description:
+          "Modifica una tabella di verità o una mappa di Karnaugh da due a quattro variabili. Raggruppa 0, 1 e valori indifferenti, poi copia l’espressione booleana minima in forma SOP o POS.",
+      },
+      ja: {
+        name: "カルノー図簡単化ツール",
+        description:
+          "2～4 変数の真理値表やカルノー図を編集できます。0、1、ドントケアをグループ化し、最小の積和形（SOP）または和積形（POS）の論理式を求めてコピーできます。",
+      },
+      ko: {
+        name: "카르노 맵 간소화 도구",
+        description:
+          "변수가 2~4개인 진리표나 카르노 맵을 편집하세요. 0, 1, 무관항을 묶어 최소 SOP 또는 POS 형태의 부울식을 구하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Peta Karnaugh",
+        description:
+          "Edit jadual kebenaran atau peta Karnaugh untuk dua hingga empat pemboleh ubah. Kumpulkan sel 0, 1 dan X untuk mendapatkan dan menyalin ungkapan Boolean SOP atau POS yang paling ringkas.",
+      },
+      nl: {
+        name: "Karnaughkaart berekenen",
+        description:
+          "Bewerk een waarheidstabel of Karnaughkaart voor twee tot vier variabelen. Groepeer nullen, enen en vrije waarden om de minimale booleaanse uitdrukking in SOP- of POS-vorm te vinden en te kopiëren.",
+      },
+      no: {
+        name: "Forenkling med Karnaugh-diagram",
+        description:
+          "Rediger en sannhetstabell eller et Karnaugh-diagram for to til fire variabler. Grupper nuller, enere og valgfrie verdier for å finne og kopiere et minimalt boolsk uttrykk på SOP- eller POS-form.",
+      },
+      pl: {
+        name: "Kalkulator map Karnaugha",
+        description:
+          "Edytuj tablicę prawdy lub mapę Karnaugha dla dwóch do czterech zmiennych. Grupuj wartości 0, 1 i stany obojętne, aby wyznaczyć i skopiować minimalne wyrażenie boolowskie SOP lub POS.",
+      },
+      pt: {
+        name: "Simplificador de mapas de Karnaugh",
+        description:
+          "Edite uma tabela-verdade ou um mapa de Karnaugh de duas a quatro variáveis. Agrupe zeros, uns e valores indiferentes para obter e copiar a expressão booleana mínima na forma SOP ou POS.",
+      },
+      ru: {
+        name: "Минимизация по карте Карно",
+        description:
+          "Редактируйте таблицу истинности или карту Карно для двух, трёх или четырёх переменных. Группируйте нули, единицы и безразличные значения, чтобы найти и скопировать минимальное булево выражение в форме SOP или POS.",
+      },
+      sv: {
+        name: "Förenkla logik med Karnaughdiagram",
+        description:
+          "Redigera en sanningstabell eller ett Karnaughdiagram för två till fyra variabler. Gruppera nollor, ettor och valfria värden för att hitta och kopiera ett minimalt booleskt uttryck i SOP- eller POS-form.",
+      },
+      th: {
+        name: "ลดรูปสมการด้วยแผนผังคาร์โนห์",
+        description:
+          "แก้ไขตารางความจริงหรือแผนผังคาร์โนห์สำหรับ 2 ถึง 4 ตัวแปร จัดกลุ่มช่อง 0, 1 และช่องที่ใช้ค่าใดก็ได้ เพื่อหาและคัดลอกนิพจน์บูลีนรูป SOP หรือ POS ที่ลดรูปแล้ว",
+      },
+      tr: {
+        name: "Karnaugh Haritasıyla Sadeleştirme",
+        description:
+          "İki, üç veya dört değişkenli doğruluk tablosunu ya da Karnaugh haritasını düzenleyin. Sıfırları, birleri ve değeri fark etmeyen hücreleri gruplayarak en sade SOP veya POS biçimindeki Boole ifadesini bulun ve kopyalayın.",
+      },
+      vi: {
+        name: "Rút gọn biểu thức bằng bìa Karnaugh",
+        description:
+          "Chỉnh sửa bảng chân trị hoặc bìa Karnaugh cho hai đến bốn biến. Gom nhóm các ô 0, 1 và ô không quan tâm để tìm và sao chép biểu thức Boole tối giản dạng SOP hoặc POS.",
+      },
+      "zh-CN": {
+        name: "卡诺图化简工具",
+        description:
+          "编辑二至四变量的真值表或卡诺图。利用 0、1 和无关项分组，求出并复制最简积之和或和之积布尔表达式。",
+      },
+      "zh-TW": {
+        name: "卡諾圖化簡工具",
+        description:
+          "編輯二至四個變數的真值表或卡諾圖，將 0、1 和無關項分組，找出並複製最簡的 SOP 或 POS 布林表示式。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+    relatedTools: ["logic-circuit-simulator"],
+  },
+  {
     slug: "keccak-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -45479,6 +46284,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["geojson-data"],
     relatedTools: ["geojson-viewer", "geojson-validator"],
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    category: "image",
+    icon: "layout-grid",
+    tags: [
+      "knitting",
+      "filet crochet",
+      "stitch chart",
+      "mesh",
+      "pattern",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ مخططات التريكو وكروشيه الفيليه",
+        description:
+          "ارسم مخططات غرز التريكو أو شبكات كروشيه الفيليه بمربعات فارغة ومملوءة. رقّم الصفوف وعاين الرموز واطبع المخطط أو احفظه كمشروع قابل للتعديل.",
+      },
+      de: {
+        name: "Strickschriften und Filethäkelmuster erstellen",
+        description:
+          "Zeichne druckbare Strickschriften oder Filethäkelmuster mit offenen und gefüllten Kästchen. Nummeriere die Reihen, prüfe die Symbole und speichere dein bearbeitbares Projekt.",
+      },
+      en: {
+        name: "Knitting & Filet Crochet Chart Maker",
+        description:
+          "Draw printable knitting stitch charts or open and filled filet crochet grids. Number rows, preview symbols, and save an editable project.",
+      },
+      es: {
+        name: "Creador de gráficos de punto y ganchillo filet",
+        description:
+          "Dibuja gráficos imprimibles de punto o cuadrículas de ganchillo filet con casillas abiertas y rellenas. Numera las filas, revisa los símbolos y guarda un proyecto editable.",
+      },
+      fr: {
+        name: "Créateur de grilles de tricot et de crochet filet",
+        description:
+          "Dessinez des grilles de tricot ou de crochet filet à imprimer. Alternez cases vides et pleines, numérotez les rangs, vérifiez les symboles et gardez un projet modifiable.",
+      },
+      he: {
+        name: "מחולל תרשימים לסריגה בשתי מסרגות ולקרושה פילה",
+        description:
+          "צרו תרשימי עיניים להדפסה או רשתות קרושה פילה עם משבצות פתוחות ומלאות. מספרו שורות, בדקו סימנים ושמרו את התרשים כפרויקט שניתן לערוך.",
+      },
+      hi: {
+        name: "सलाई की बुनाई और फ़िले क्रोशिया का चार्ट बनाएँ",
+        description:
+          "सलाई की बुनाई के फंदों या फ़िले क्रोशिया के खुले और भरे खानों का प्रिंट करने योग्य चार्ट बनाएँ। पंक्तियों को नंबर दें, चिह्न देखें और संपादन के लिए प्रोजेक्ट सहेजें।",
+      },
+      id: {
+        name: "Pembuat Bagan Rajut Dua Jarum dan Crochet Filet",
+        description:
+          "Gambar bagan tusuk rajut atau kisi petak terbuka dan terisi untuk crochet filet, siap dicetak. Beri nomor pada baris, lihat simbol, dan simpan proyek untuk diedit lagi.",
+      },
+      it: {
+        name: "Creatore di schemi per maglia e uncinetto filet",
+        description:
+          "Disegna schemi stampabili con i punti della maglia o griglie per uncinetto filet con quadretti vuoti e pieni. Numera le righe, controlla i simboli e salva un progetto modificabile.",
+      },
+      ja: {
+        name: "棒針編み・方眼編みの編み図メーカー",
+        description:
+          "棒針編みの記号図や、かぎ針で編む方眼編みの図案を作成できます。段番号と記号を確認して印刷し、編集できるプロジェクトも保存できます。",
+      },
+      ko: {
+        name: "대바늘뜨기·코바늘 방안뜨기 도안 만들기",
+        description:
+          "인쇄할 수 있는 대바늘 기호 도안이나 빈 칸과 채운 칸으로 구성된 코바늘 방안뜨기 도안을 그리세요. 단 번호와 기호를 확인하고 편집 가능한 프로젝트를 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Cipta Carta Kait Dua Jarum dan Kait Filet",
+        description:
+          "Lukis carta mata kait dua jarum atau grid petak terbuka dan penuh untuk kait filet yang boleh dicetak. Nomborkan baris, pratonton simbol dan simpan projek untuk disunting.",
+      },
+      nl: {
+        name: "Breischema en filethaakpatroon maken",
+        description:
+          "Teken een afdrukbaar breischema of een filethaakpatroon met open en dichte vakjes. Nummer de toeren, bekijk de symbolen en sla je project op om het later te bewerken.",
+      },
+      no: {
+        name: "Lag diagrammer for strikking og filethekling",
+        description:
+          "Tegn strikkediagrammer eller åpne og fylte ruter til filethekling. Nummerer radene, se symbolene og lagre et redigerbart prosjekt.",
+      },
+      pl: {
+        name: "Kreator schematów na druty i do szydełkowania filetowego",
+        description:
+          "Twórz schematy oczek na druty i siatki do szydełkowania filetowego. Numeruj rzędy, sprawdzaj symbole i zapisuj projekt do edycji lub wydruku.",
+      },
+      pt: {
+        name: "Criador de gráficos de tricot e croché filet",
+        description:
+          "Desenhe gráficos de tricot para imprimir ou grelhas de croché filet com quadrículas abertas e preenchidas. Numere as carreiras, reveja os símbolos e guarde um projeto editável.",
+      },
+      ru: {
+        name: "Редактор схем для спиц и филейного вязания",
+        description:
+          "Рисуйте схемы петель для спиц и сетки из пустых и заполненных клеток для филейного вязания крючком. Нумеруйте ряды, проверяйте обозначения, печатайте схемы и сохраняйте редактируемые проекты.",
+      },
+      sv: {
+        name: "Diagramskapare för stickning och filetvirkning",
+        description:
+          "Rita utskrivbara stickdiagram och rutor för filetvirkning. Numrera varven, se masksymbolerna och spara ett redigerbart projekt.",
+      },
+      th: {
+        name: "เครื่องมือสร้างผังลายนิตติ้งและโครเชต์ฟิเลต์",
+        description:
+          "วาดผังสัญลักษณ์นิตติ้งหรือผังโครเชต์ฟิเลต์แบบช่องโปร่งและช่องทึบเพื่อพิมพ์ใช้งาน ใส่เลขแถว ดูตัวอย่างสัญลักษณ์ และบันทึกโปรเจกต์ไว้แก้ไขต่อ",
+      },
+      tr: {
+        name: "Şiş örgüsü ve file tığ işi şeması oluşturucu",
+        description:
+          "Şiş örgüsü için ilmek şemaları veya file tığ işi için boş ve dolu karelerden desenler çizin. Sıraları numaralandırın, sembolleri önizleyin, şemayı yazdırın ve düzenlenebilir bir proje olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo sơ đồ đan len và móc filet",
+        description:
+          "Vẽ sơ đồ mũi đan hoặc lưới ô trống và ô đặc để móc filet, sẵn sàng in. Đánh số hàng, xem trước ký hiệu và lưu dự án để chỉnh sửa tiếp.",
+      },
+      "zh-CN": {
+        name: "棒针与方格钩针图解编辑器",
+        description:
+          "绘制可打印的棒针编织图解，或用空格和实格设计方格钩针图案。标注行号，预览针法符号，并保存可继续编辑的项目。",
+      },
+      "zh-TW": {
+        name: "棒針與方格鉤針圖解編輯器",
+        description:
+          "繪製可列印的棒針編織圖解，或用空格和實格設計方格鉤針圖案。標示行號、預覽針法符號，並儲存可編輯的專案。",
+      },
+    },
+    relatedGroups: ["craft-pattern-design"],
   },
   {
     slug: "korean-romanization",
@@ -58314,6 +59250,149 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["ofd-to-pdf-converter"],
   },
   {
+    slug: "office-media-extractor",
+    category: "document",
+    icon: "file-image",
+    tags: [
+      "office",
+      "word",
+      "powerpoint",
+      "excel",
+      "docx",
+      "pptx",
+      "xlsx",
+      "extract",
+      "embedded",
+      "images",
+      "audio",
+      "video",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الوسائط من ملفات Office",
+        description:
+          "استخرج الصور والصوت والفيديو المضمّنة في ملفات Word ‏(DOCX) وPowerPoint ‏(PPTX) وExcel ‏(XLSX). عاين الصور ونزّل ملفات الوسائط الأصلية كلًّا على حدة أو مجمّعة في ZIP. لا حاجة إلى رفع الملفات.",
+      },
+      de: {
+        name: "Medien aus Office-Dateien extrahieren",
+        description:
+          "Extrahiere eingebettete Bilder, Audio und Video aus Word (DOCX), PowerPoint (PPTX) und Excel (XLSX). Sieh dir Bilder an und lade die Mediendateien einzeln oder als ZIP herunter. Kein Upload nötig.",
+      },
+      en: {
+        name: "Extract Media from Office Files",
+        description:
+          "Extract embedded images, audio, and video from Word DOCX, PowerPoint PPTX, and Excel XLSX files. Preview pictures and download the original media individually or in a ZIP. No upload required.",
+      },
+      es: {
+        name: "Extraer archivos multimedia de Office",
+        description:
+          "Extrae imágenes, audio y vídeo incrustados en archivos DOCX de Word, PPTX de PowerPoint y XLSX de Excel. Previsualiza las imágenes y descarga los archivos originales por separado o en un ZIP, sin subir nada a un servidor.",
+      },
+      fr: {
+        name: "Extraire les médias des fichiers Office",
+        description:
+          "Extrayez les images, les fichiers audio et les vidéos intégrés aux fichiers Word DOCX, PowerPoint PPTX et Excel XLSX. Prévisualisez les images et téléchargez les fichiers d’origine séparément ou dans un ZIP, sans envoi à un serveur.",
+      },
+      he: {
+        name: "חילוץ מדיה מקובצי Office",
+        description:
+          "חלצו תמונות, שמע ווידאו שמוטמעים בקובצי Word ‏(DOCX), PowerPoint ‏(PPTX) ו־Excel ‏(XLSX). צפו בתמונות והורידו את קובצי המדיה המקוריים בנפרד או בקובץ ZIP אחד, ללא העלאה.",
+      },
+      hi: {
+        name: "Office फ़ाइलों से मीडिया निकालें",
+        description:
+          "Word (DOCX), PowerPoint (PPTX) और Excel (XLSX) फ़ाइलों से एम्बेड की गई इमेज, ऑडियो और वीडियो निकालें। इमेज की झलक देखें और मूल मीडिया अलग-अलग या एक ZIP में डाउनलोड करें। फ़ाइल अपलोड करने की ज़रूरत नहीं है।",
+      },
+      id: {
+        name: "Ekstrak Media dari Berkas Office",
+        description:
+          "Ekstrak gambar, audio, dan video yang disematkan dalam berkas Word DOCX, PowerPoint PPTX, dan Excel XLSX. Lihat pratinjau gambar, lalu unduh media asli satu per satu atau sekaligus sebagai ZIP. Tanpa unggah berkas.",
+      },
+      it: {
+        name: "Estrai contenuti multimediali dai file Office",
+        description:
+          "Estrai immagini, audio e video incorporati nei file DOCX di Word, PPTX di PowerPoint e XLSX di Excel. Visualizza le immagini in anteprima e scarica i file originali singolarmente o in uno ZIP, senza caricarli su un server.",
+      },
+      ja: {
+        name: "Officeファイルからメディアを抽出",
+        description:
+          "WordのDOCX、PowerPointのPPTX、ExcelのXLSXファイルから埋め込み画像、音声、動画を抽出します。画像をプレビューし、元のメディアを個別またはZIPでまとめてダウンロードできます。アップロードは不要です。",
+      },
+      ko: {
+        name: "Office 파일에서 미디어 추출",
+        description:
+          "Word DOCX, PowerPoint PPTX, Excel XLSX 파일에 포함된 이미지, 오디오, 비디오를 추출하세요. 이미지를 미리 보고 원본 미디어를 개별 파일이나 ZIP으로 다운로드할 수 있습니다. 업로드가 필요 없습니다.",
+      },
+      ms: {
+        name: "Ekstrak Media daripada Fail Office",
+        description:
+          "Ekstrak imej, audio dan video yang dibenamkan dalam fail Word DOCX, PowerPoint PPTX dan Excel XLSX. Pratonton gambar dan muat turun media asal satu demi satu atau serentak dalam ZIP. Fail tidak perlu dimuat naik.",
+      },
+      nl: {
+        name: "Media uit Office-bestanden halen",
+        description:
+          "Haal ingesloten afbeeldingen, audio en video uit Word (DOCX), PowerPoint (PPTX) en Excel (XLSX). Bekijk afbeeldingen en download de oorspronkelijke media los of als ZIP. Uploaden is niet nodig.",
+      },
+      no: {
+        name: "Trekk ut medier fra Office-filer",
+        description:
+          "Trekk ut innebygde bilder, lyd og video fra Word (DOCX), PowerPoint (PPTX) og Excel (XLSX). Forhåndsvis bilder og last ned originalfilene enkeltvis eller som ZIP. Ingen opplasting trengs.",
+      },
+      pl: {
+        name: "Wyodrębnij multimedia z plików Office",
+        description:
+          "Wyodrębnij osadzone obrazy, dźwięk i wideo z plików Word (DOCX), PowerPoint (PPTX) i Excel (XLSX). Obejrzyj obrazy i pobierz oryginalne multimedia osobno lub w ZIP. Bez przesyłania plików.",
+      },
+      pt: {
+        name: "Extrair mídia de arquivos do Office",
+        description:
+          "Extraia imagens, áudios e vídeos incorporados a arquivos DOCX do Word, PPTX do PowerPoint e XLSX do Excel. Veja as imagens e baixe os arquivos de mídia originais separadamente ou em um ZIP, sem enviá-los a um servidor.",
+      },
+      ru: {
+        name: "Извлечение медиафайлов из документов Office",
+        description:
+          "Извлекайте встроенные изображения, звук и видео из файлов Word DOCX, PowerPoint PPTX и Excel XLSX. Просматривайте изображения и скачивайте исходные медиафайлы по одному или архивом ZIP. Обработка прямо в браузере.",
+      },
+      sv: {
+        name: "Extrahera media från Office-filer",
+        description:
+          "Extrahera inbäddade bilder, ljud och video från Word (DOCX), PowerPoint (PPTX) och Excel (XLSX). Förhandsvisa bilder och ladda ner originalfilerna var för sig eller som ZIP. Ingen uppladdning behövs.",
+      },
+      th: {
+        name: "แยกสื่อจากไฟล์ Office",
+        description:
+          "แยกรูปภาพ เสียง และวิดีโอที่ฝังในไฟล์ Word DOCX, PowerPoint PPTX และ Excel XLSX ดูตัวอย่างรูปภาพ แล้วดาวน์โหลดไฟล์ต้นฉบับทีละไฟล์หรือรวมเป็น ZIP โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "Office Dosyalarından Medya Çıkarma",
+        description:
+          "Word (DOCX), PowerPoint (PPTX) ve Excel (XLSX) dosyalarına gömülü görselleri, sesleri ve videoları çıkarın. Görselleri önizleyin, özgün dosyaları tek tek veya ZIP olarak indirin. Dosya yüklemeniz gerekmez.",
+      },
+      vi: {
+        name: "Trích xuất tệp đa phương tiện từ Office",
+        description:
+          "Trích xuất hình ảnh, âm thanh và video nhúng trong tệp Word DOCX, PowerPoint PPTX và Excel XLSX. Xem trước ảnh rồi tải từng tệp gốc hoặc tải tất cả dưới dạng ZIP. Không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "提取 Office 文件中的媒体",
+        description:
+          "从 Word DOCX、PowerPoint PPTX 和 Excel XLSX 文件中提取嵌入的图片、音频和视频。预览图片，单独下载原始媒体文件或打包下载为 ZIP。无需上传。",
+      },
+      "zh-TW": {
+        name: "擷取 Office 檔案中的媒體",
+        description:
+          "從 Word DOCX、PowerPoint PPTX 和 Excel XLSX 檔案中擷取內嵌的圖片、音訊及影片。預覽圖片，個別下載原始媒體檔案或打包下載為 ZIP。無須上傳。",
+      },
+    },
+    relatedTools: [
+      "microsoft-word-viewer",
+      "pptx-viewer",
+      "xlsx-viewer",
+      "pdf-image-extractor",
+    ],
+  },
+  {
     slug: "online-piano",
     category: "music",
     icon: "piano",
@@ -67578,6 +68657,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["pdf-protection"],
     relatedTools: ["protect-pdf", "pdf-viewer"],
+  },
+  {
+    slug: "resize-pdf-pages",
+    category: "pdf",
+    icon: "ruler",
+    tags: [
+      "pdf",
+      "resize",
+      "page size",
+      "paper size",
+      "a4",
+      "letter",
+      "printing",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير مقاس صفحات PDF",
+        description:
+          "غيّر مقاس صفحات PDF إلى A4 أو Letter أو Legal أو مقاس مخصّص. عاين ملاءمة الصفحة دون تشويه نسبها، ثم غيّر مقاس صفحة واحدة أو كل الصفحات ونزّل الملف من متصفحك.",
+      },
+      de: {
+        name: "PDF-Seitengröße ändern",
+        description:
+          "Ändere das Seitenformat einer PDF auf A4, Letter, Legal oder eine eigene Größe. Prüfe die proportionale Skalierung, passe eine oder alle Seiten an und lade die PDF im Browser herunter.",
+      },
+      en: {
+        name: "Resize PDF Pages",
+        description:
+          "Change PDF page size to A4, Letter, Legal, or a custom size. Preview the proportional fit, resize one or all pages, and download the PDF in your browser.",
+      },
+      es: {
+        name: "Cambiar el tamaño de las páginas PDF",
+        description:
+          "Cambia el tamaño de las páginas de un PDF a A4, Carta, Legal o un formato personalizado. Comprueba el ajuste proporcional, cambia una página o todas y descarga el PDF desde tu navegador.",
+      },
+      fr: {
+        name: "Modifier la taille des pages d’un PDF",
+        description:
+          "Redimensionnez les pages d’un PDF au format A4, Letter, Legal ou selon vos dimensions. Vérifiez l’ajustement proportionnel, modifiez une ou plusieurs pages et téléchargez le PDF depuis votre navigateur.",
+      },
+      he: {
+        name: "שינוי גודל עמודי PDF",
+        description:
+          "התאימו את גודל עמודי ה־PDF ל־A4, ל־Letter, ל־Legal או למידות לפי בחירה. בדקו בתצוגה מקדימה איך העמוד משתלב תוך שמירה על יחס המידות, החילו את הגודל על עמוד אחד או על כולם והורידו את הקובץ מהדפדפן.",
+      },
+      hi: {
+        name: "PDF पेज का आकार बदलें",
+        description:
+          "PDF के पेजों का आकार A4, Letter, Legal या अपनी माप के अनुसार बदलें। देखें कि पेज नए आकार में अपने अनुपात के साथ कैसे फ़िट होगा। बदलाव एक या सभी पेजों पर लागू करें और ब्राउज़र में PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah Ukuran Halaman PDF",
+        description:
+          "Ubah ukuran halaman PDF ke A4, Letter, Legal, atau ukuran sendiri. Lihat pratinjau yang mempertahankan proporsi halaman, ubah satu atau semua halaman, lalu unduh PDF dari browser.",
+      },
+      it: {
+        name: "Ridimensiona le pagine PDF",
+        description:
+          "Ridimensiona le pagine di un PDF in formato A4, Letter, Legal o personalizzato. Controlla l’adattamento proporzionale, ridimensiona una pagina o tutte e scarica il PDF dal browser.",
+      },
+      ja: {
+        name: "PDFのページサイズを変更",
+        description:
+          "PDFの用紙サイズをA4、レター、リーガル、または任意のサイズに変更できます。縦横比を保った仕上がりをプレビューし、1ページまたは全ページを変更して、ブラウザーでPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "PDF 페이지 크기 변경",
+        description:
+          "PDF 페이지를 A4, Letter, Legal 또는 사용자 지정 크기로 변경하세요. 원본 비율을 유지한 배치를 미리 보고, 한 페이지나 모든 페이지에 적용한 뒤 브라우저에서 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ubah Saiz Halaman PDF",
+        description:
+          "Ubah saiz halaman PDF kepada A4, Letter, Legal atau saiz tersuai. Pratonton halaman dengan nisbah asal dikekalkan, ubah satu atau semua halaman dan muat turun PDF dalam pelayar.",
+      },
+      nl: {
+        name: "PDF-paginaformaat wijzigen",
+        description:
+          "Wijzig het paginaformaat van je PDF naar A4, Letter, Legal of een aangepast formaat. Bekijk het resultaat van evenredig schalen, pas een of alle pagina’s aan en download de PDF in je browser.",
+      },
+      no: {
+        name: "Endre sidestørrelse i PDF",
+        description:
+          "Endre sidestørrelsen i en PDF til A4, Letter, Legal eller et eget format. Forhåndsvis den proporsjonale skaleringen, tilpass én eller alle sider og last ned PDF-filen i nettleseren.",
+      },
+      pl: {
+        name: "Zmień rozmiar stron PDF",
+        description:
+          "Zmień format stron PDF na A4, Letter, Legal lub własny. Sprawdź w podglądzie, jak strony zmieszczą się na papierze z zachowaniem proporcji. Zmień rozmiar jednej lub wszystkich stron i pobierz PDF w przeglądarce.",
+      },
+      pt: {
+        name: "Alterar tamanho das páginas do PDF",
+        description:
+          "Mude o tamanho das páginas do PDF para A4, Carta, Legal ou um formato personalizado. Confira o ajuste proporcional, altere uma página ou todas e baixe o PDF no navegador.",
+      },
+      ru: {
+        name: "Изменить размер страниц PDF",
+        description:
+          "Измените формат страниц PDF на A4, Letter, Legal или укажите свои размеры. Проверьте размещение содержимого с сохранением пропорций, примените размер к одной или всем страницам и скачайте PDF в браузере.",
+      },
+      sv: {
+        name: "Ändra sidstorlek i PDF",
+        description:
+          "Ändra sidstorleken i en PDF till A4, Letter, Legal eller ett eget format. Förhandsgranska den proportionella skalningen, ändra en eller alla sidor och ladda ner PDF-filen i webbläsaren.",
+      },
+      th: {
+        name: "ปรับขนาดหน้า PDF",
+        description:
+          "เปลี่ยนขนาดหน้า PDF เป็น A4, Letter, Legal หรือขนาดที่กำหนดเอง ดูตัวอย่างที่คงสัดส่วนเดิม ปรับขนาดทีละหน้าหรือทุกหน้า แล้วดาวน์โหลด PDF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PDF Sayfa Boyutunu Değiştir",
+        description:
+          "PDF sayfalarının boyutunu A4, Letter, Legal veya özel bir ölçüye ayarlayın. İçeriğin orantılı olarak nasıl sığdığını önizleyin, boyutu bir sayfaya veya tüm sayfalara uygulayın ve PDF’yi tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Đổi kích thước trang PDF",
+        description:
+          "Đổi kích thước trang PDF thành khổ A4, Letter, Legal hoặc kích thước tùy chỉnh. Xem trước bố cục giữ nguyên tỷ lệ, áp dụng cho một trang hoặc tất cả các trang rồi tải PDF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "调整 PDF 页面大小",
+        description:
+          "将 PDF 页面调整为 A4、Letter、Legal 或自定义纸张尺寸。预览等比缩放的效果，调整单页或所有页面，再在浏览器中下载新的 PDF。",
+      },
+      "zh-TW": {
+        name: "調整 PDF 頁面大小",
+        description:
+          "將 PDF 頁面改為 A4、Letter、Legal 或自訂的紙張尺寸。在瀏覽器中預覽等比例縮放的效果，調整單頁或所有頁面，並下載新的 PDF。",
+      },
+    },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["crop-pdf", "pdf-page-organizer", "pdf-merger"],
   },
   {
     slug: "reverse-ip-lookup",
@@ -86748,6 +87960,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["certificate-public-key-parser", "csr-generator"],
   },
   {
+    slug: "xiangqi-board-editor",
+    category: "misc",
+    icon: "chess-rook",
+    tags: [
+      "xiangqi",
+      "chinese chess",
+      "cờ tướng",
+      "position",
+      "diagram",
+      "FEN",
+      "PNG",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر رقعة الشطرنج الصيني",
+        description:
+          "رتّب القطع في الشطرنج الصيني (شيانغ تشي)، واستورد وضعية بصيغة FEN أو انسخها، ثم صدّر الرقعة كصورة PNG من جهة الأحمر أو الأسود.",
+      },
+      de: {
+        name: "Xiangqi-Bretteditor",
+        description:
+          "Baue eine Stellung im chinesischen Schach auf, lade oder kopiere Xiangqi-FEN und speichere ein PNG-Diagramm mit Rot oder Schwarz unten.",
+      },
+      en: {
+        name: "Xiangqi Board Editor",
+        description:
+          "Arrange a Chinese chess position, import or copy Xiangqi FEN, and export the flipped or upright board as a PNG diagram.",
+      },
+      es: {
+        name: "Editor de tablero de ajedrez chino (xiangqi)",
+        description:
+          "Prepara una posición de ajedrez chino, importa o copia su FEN de xiangqi y exporta el diagrama del tablero en PNG con la orientación que elijas.",
+      },
+      fr: {
+        name: "Éditeur de positions de xiangqi",
+        description:
+          "Composez une position d’échecs chinois, importez ou copiez sa notation FEN de xiangqi et exportez un diagramme PNG dans l’orientation de votre choix.",
+      },
+      he: {
+        name: "עורך לוח שחמט סיני (שיאנג־צ׳י)",
+        description:
+          "סדרו עמדה בשחמט סיני, ייבאו או העתיקו FEN ושמרו תרשים PNG של הלוח כשהאדום או השחור בתחתית.",
+      },
+      hi: {
+        name: "चीनी शतरंज बोर्ड एडिटर (Xiangqi)",
+        description:
+          "चीनी शतरंज की स्थिति बनाएँ, Xiangqi FEN आयात या कॉपी करें और बोर्ड को सामान्य या पलटे हुए रूप में PNG चित्र के तौर पर सहेजें।",
+      },
+      id: {
+        name: "Editor Papan Catur Cina (Xiangqi)",
+        description:
+          "Atur posisi catur Cina, impor atau salin FEN Xiangqi, lalu ekspor diagram papan sebagai PNG dari sisi merah atau hitam.",
+      },
+      it: {
+        name: "Editor della scacchiera di xiangqi",
+        description:
+          "Componi una posizione di scacchi cinesi, importa o copia la FEN di xiangqi ed esporta il diagramma in PNG nell’orientamento che preferisci.",
+      },
+      ja: {
+        name: "シャンチー（中国将棋）盤面エディター",
+        description:
+          "シャンチーの局面を作成し、FEN の読み込みやコピーができます。盤の向きを選んで、局面図を PNG 画像として書き出せます。",
+      },
+      ko: {
+        name: "샹치(중국 장기) 판 편집기",
+        description:
+          "샹치의 기물을 배치하고 샹치 FEN을 불러오거나 복사하세요. 원하는 방향으로 판을 놓고 국면을 PNG 이미지로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Papan Catur Cina (Xiangqi)",
+        description:
+          "Susun kedudukan catur Cina, import atau salin FEN Xiangqi, dan eksport gambar rajah papan sebagai PNG dari sisi merah atau hitam.",
+      },
+      nl: {
+        name: "Xiangqi-bordeditor",
+        description:
+          "Zet een stelling voor Chinees schaken op, importeer of kopieer Xiangqi-FEN en sla een PNG-diagram op met rood of zwart onderaan.",
+      },
+      no: {
+        name: "Rediger Xiangqi-brett",
+        description:
+          "Sett opp en stilling i kinesisk sjakk, importer eller kopier Xiangqi-FEN og lagre et PNG-diagram med rød eller svart side nederst.",
+      },
+      pl: {
+        name: "Edytor planszy do szachów chińskich",
+        description:
+          "Ustaw pozycję w szachach chińskich (xiangqi), wczytaj lub skopiuj zapis FEN i zapisz diagram PNG z wybraną stroną u dołu.",
+      },
+      pt: {
+        name: "Editor de tabuleiro de xadrez chinês (xiangqi)",
+        description:
+          "Monte uma posição de xadrez chinês, importe ou copie a FEN de xiangqi e exporte o diagrama do tabuleiro em PNG com a orientação que preferir.",
+      },
+      ru: {
+        name: "Редактор доски сянци",
+        description:
+          "Расставьте фигуры для китайских шахмат, загрузите или скопируйте позицию в формате FEN и сохраните диаграмму PNG с красными или чёрными внизу.",
+      },
+      sv: {
+        name: "Brädeditor för Xiangqi",
+        description:
+          "Skapa en ställning i kinesiskt schack, läs in eller kopiera Xiangqi-FEN och spara ett PNG-diagram med röd eller svart sida nedtill.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขกระดานหมากรุกจีน (Xiangqi)",
+        description:
+          "จัดตำแหน่งหมากรุกจีน นำเข้าหรือคัดลอก FEN ของ Xiangqi และส่งออกภาพกระดานเป็น PNG โดยเลือกให้ฝ่ายแดงหรือฝ่ายดำอยู่ด้านล่างได้",
+      },
+      tr: {
+        name: "Xiangqi Tahtası Düzenleyicisi",
+        description:
+          "Çin satrancı konumu oluşturun, Xiangqi FEN kodu yükleyin veya kopyalayın ve tahtayı istediğiniz yönde PNG diyagramı olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bàn cờ tướng",
+        description:
+          "Sắp xếp thế cờ tướng, nhập hoặc sao chép FEN và xuất sơ đồ bàn cờ dưới dạng PNG theo hướng ban đầu hoặc sau khi lật bàn.",
+      },
+      "zh-CN": {
+        name: "中国象棋棋盘编辑器",
+        description:
+          "摆设中国象棋局面，导入或复制象棋 FEN，并将正向或翻转后的棋盘导出为 PNG 棋图。",
+      },
+      "zh-TW": {
+        name: "中國象棋棋盤編輯器",
+        description:
+          "擺設中國象棋局面，匯入或複製象棋 FEN，並將原方向或翻轉後的棋盤匯出為 PNG 棋圖。",
+      },
+    },
+    relatedGroups: ["board-game-editors"],
+  },
+  {
     slug: "xls-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",
@@ -98639,6 +99983,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["music-practice"],
     relatedTools: ["metronome", "audio-spectrum-analyzer"],
   },
+  "bpmn-editor": {
+    slug: "bpmn-editor",
+    category: "diagram",
+    secondaryCategories: ["developer"],
+    icon: "workflow",
+    tags: [
+      "bpmn",
+      "process diagram",
+      "workflow",
+      "modeler",
+      "xml",
+      "editor",
+      "svg",
+    ],
+    locales: {
+      ar: {
+        name: "محرر BPMN",
+        description:
+          "أنشئ مخططات العمليات بتنسيق BPMN 2.0 وعدّلها في متصفحك. اربط المهام والأحداث والبوابات، ثم احفظ ملف BPMN قابلًا للتعديل أو صدّر المخطط بصيغة SVG.",
+      },
+      de: {
+        name: "BPMN-Editor",
+        description:
+          "Erstelle und bearbeite BPMN-2.0-Prozessdiagramme im Browser. Verbinde Aufgaben, Ereignisse und Gateways und speichere das Modell als bearbeitbare BPMN-Datei oder exportiere es als SVG.",
+      },
+      en: {
+        name: "BPMN Editor",
+        description:
+          "Create and edit BPMN 2.0 process diagrams in your browser. Connect tasks, events, and gateways, then save an editable BPMN file or export an SVG.",
+      },
+      es: {
+        name: "Editor BPMN",
+        description:
+          "Crea y edita diagramas de procesos BPMN 2.0 en tu navegador. Conecta tareas, eventos y compuertas y guarda un archivo BPMN editable o exporta el diagrama como SVG.",
+      },
+      fr: {
+        name: "Éditeur BPMN",
+        description:
+          "Créez et modifiez des diagrammes de processus BPMN 2.0 dans votre navigateur. Reliez les tâches, les événements et les passerelles, puis enregistrez un fichier BPMN modifiable ou exportez le diagramme en SVG.",
+      },
+      he: {
+        name: "עורך BPMN",
+        description:
+          "צרו וערכו תרשימי תהליכים בפורמט BPMN 2.0 בדפדפן. חברו משימות, אירועים ושערים, ושמרו קובץ BPMN שניתן לעריכה או ייצאו את התרשים ל־SVG.",
+      },
+      hi: {
+        name: "BPMN एडिटर",
+        description:
+          "ब्राउज़र में BPMN 2.0 के प्रोसेस डायग्राम बनाएँ और संपादित करें। टास्क, इवेंट और गेटवे जोड़कर उन्हें कनेक्ट करें, फिर संपादन योग्य BPMN फ़ाइल सहेजें या SVG में निर्यात करें।",
+      },
+      id: {
+        name: "Editor BPMN",
+        description:
+          "Buat dan edit diagram proses BPMN 2.0 di browser. Hubungkan tugas, peristiwa, dan gerbang, lalu simpan file BPMN yang dapat diedit atau ekspor sebagai SVG.",
+      },
+      it: {
+        name: "Editor BPMN",
+        description:
+          "Crea e modifica diagrammi di processo BPMN 2.0 nel browser. Collega attività, eventi e gateway e salva un file BPMN modificabile o esporta il diagramma in SVG.",
+      },
+      ja: {
+        name: "BPMNエディター",
+        description:
+          "ブラウザーでBPMN 2.0のプロセス図を作成・編集できます。タスク、イベント、ゲートウェイを接続し、編集可能なBPMNファイルの保存やSVGのエクスポートができます。",
+      },
+      ko: {
+        name: "BPMN 편집기",
+        description:
+          "브라우저에서 BPMN 2.0 프로세스 다이어그램을 만들고 편집하세요. 작업, 이벤트, 게이트웨이를 연결한 다음 편집 가능한 BPMN 파일로 저장하거나 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting BPMN",
+        description:
+          "Cipta dan sunting rajah proses BPMN 2.0 dalam pelayar. Hubungkan tugas, peristiwa dan gerbang, kemudian simpan fail BPMN yang boleh disunting atau eksport sebagai SVG.",
+      },
+      nl: {
+        name: "BPMN-editor",
+        description:
+          "Maak en bewerk BPMN 2.0-procesdiagrammen in je browser. Verbind taken, gebeurtenissen en gateways en sla je diagram op als bewerkbaar BPMN-bestand of exporteer het als SVG.",
+      },
+      no: {
+        name: "BPMN-redigering",
+        description:
+          "Opprett og rediger BPMN 2.0-prosessdiagrammer i nettleseren. Koble sammen oppgaver, hendelser og gatewayer. Lagre diagrammet som en redigerbar BPMN-fil eller eksporter det som SVG.",
+      },
+      pl: {
+        name: "Edytor BPMN",
+        description:
+          "Twórz i edytuj diagramy procesów BPMN 2.0 w przeglądarce. Łącz zadania, zdarzenia i bramki, a następnie zapisz edytowalny plik BPMN lub wyeksportuj diagram do SVG.",
+      },
+      pt: {
+        name: "Editor de BPMN",
+        description:
+          "Crie e edite diagramas de processos BPMN 2.0 no navegador. Conecte tarefas, eventos e gateways e salve um arquivo BPMN editável ou exporte o diagrama em SVG.",
+      },
+      ru: {
+        name: "Редактор BPMN",
+        description:
+          "Создавайте и редактируйте диаграммы процессов BPMN 2.0 в браузере. Соединяйте задачи, события и шлюзы, сохраняйте редактируемые файлы BPMN и экспортируйте диаграммы в SVG.",
+      },
+      sv: {
+        name: "BPMN-redigerare",
+        description:
+          "Skapa och redigera BPMN 2.0-processdiagram i webbläsaren. Koppla ihop uppgifter, händelser och gateways. Spara diagrammet som en redigerbar BPMN-fil eller exportera det som SVG.",
+      },
+      th: {
+        name: "โปรแกรมแก้ไข BPMN",
+        description:
+          "สร้างและแก้ไขแผนภาพกระบวนการ BPMN 2.0 ในเบราว์เซอร์ เชื่อมโยงงาน เหตุการณ์ และเกตเวย์ แล้วบันทึกเป็นไฟล์ BPMN ที่แก้ไขต่อได้หรือส่งออกเป็น SVG",
+      },
+      tr: {
+        name: "BPMN Düzenleyici",
+        description:
+          "Tarayıcınızda BPMN 2.0 süreç diyagramları oluşturun ve düzenleyin. Görevleri, olayları ve geçitleri bağlayın. Diyagramı düzenlenebilir bir BPMN dosyası olarak kaydedin veya SVG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa BPMN",
+        description:
+          "Tạo và chỉnh sửa sơ đồ quy trình BPMN 2.0 trong trình duyệt. Kết nối tác vụ, sự kiện và cổng, rồi lưu tệp BPMN có thể chỉnh sửa hoặc xuất sang SVG.",
+      },
+      "zh-CN": {
+        name: "BPMN 编辑器",
+        description:
+          "在浏览器中创建和编辑 BPMN 2.0 流程图。连接任务、事件和网关，然后保存可编辑的 BPMN 文件或导出 SVG。",
+      },
+      "zh-TW": {
+        name: "BPMN 編輯器",
+        description:
+          "在瀏覽器中建立和編輯 BPMN 2.0 流程圖。連接工作、事件和閘道，然後儲存可編輯的 BPMN 檔案或匯出 SVG。",
+      },
+    },
+    relatedGroups: ["bpmn"],
+    relatedTools: ["bpmn-viewer", "bpmn-to-pdf-converter"],
+  },
   "bpmn-to-pdf-converter": {
     slug: "bpmn-to-pdf-converter",
     category: "diagram",
@@ -101656,6 +103134,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["chemistry"],
     relatedTools: ["molecular-structure-viewer", "chemical-equation-editor"],
   },
+  "chemistry-lab-diagram-maker": {
+    slug: "chemistry-lab-diagram-maker",
+    category: "diagram",
+    icon: "flask-conical",
+    tags: [
+      "chemistry",
+      "lab diagram",
+      "laboratory apparatus",
+      "glassware",
+      "filtration",
+      "titration",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "أداة رسم مخططات التجارب الكيميائية",
+        description:
+          "ارسم مخططات الأجهزة المستخدمة في تجارب الكيمياء عبر الإنترنت. رتّب الأدوات الزجاجية والحوامل، وأضف التسميات، ثم نزّل الرسم بصيغة SVG لاستخدامه في تقرير مختبر أو ورقة عمل أو عرض تقديمي.",
+      },
+      de: {
+        name: "Chemische Versuchsaufbauten zeichnen",
+        description:
+          "Zeichne online Skizzen für Chemieversuche. Ordne Glasgeräte und Stative an, beschrifte den Aufbau und lade ihn als SVG für ein Versuchsprotokoll, Arbeitsblatt oder eine Präsentation herunter.",
+      },
+      en: {
+        name: "Chemistry Lab Diagram Maker",
+        description:
+          "Draw chemistry lab setup diagrams online. Arrange glassware and stands, add labels, and download an SVG for a lab report, worksheet, or presentation.",
+      },
+      es: {
+        name: "Editor de esquemas de laboratorio",
+        description:
+          "Dibuja montajes de laboratorio de química en línea. Coloca material de vidrio y soportes, añade etiquetas y descarga un SVG para un informe, una hoja de ejercicios o una presentación.",
+      },
+      fr: {
+        name: "Éditeur de schémas de montage de chimie",
+        description:
+          "Dessinez en ligne des schémas de montages expérimentaux de chimie. Disposez la verrerie et les supports, ajoutez des légendes et téléchargez un SVG pour un compte rendu de TP, une fiche d’exercices ou une présentation.",
+      },
+      he: {
+        name: "עורך תרשימים למעבדת כימיה",
+        description:
+          "שרטטו תרשימים של מערכי ניסוי בכימיה באינטרנט. סדרו כלי זכוכית ומעמדים, הוסיפו תוויות והורידו קובץ SVG לדוח מעבדה, לדף עבודה או למצגת.",
+      },
+      hi: {
+        name: "रसायन प्रयोगशाला आरेख संपादक",
+        description:
+          "रसायन प्रयोगशाला के प्रयोगों के आरेख ऑनलाइन बनाएँ। काँच के उपकरण और स्टैंड जमाएँ, लेबल जोड़ें और लैब रिपोर्ट, वर्कशीट या प्रस्तुति के लिए SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Praktikum Kimia",
+        description:
+          "Gambar rangkaian alat laboratorium kimia secara online. Atur alat gelas dan statif, tambahkan label, lalu unduh SVG untuk laporan praktikum, lembar kerja, atau presentasi.",
+      },
+      it: {
+        name: "Editor di schemi per il laboratorio di chimica",
+        description:
+          "Disegna online schemi di apparati per il laboratorio di chimica. Disponi vetreria e supporti, aggiungi etichette e scarica un SVG per una relazione, una scheda didattica o una presentazione.",
+      },
+      ja: {
+        name: "化学実験装置図メーカー",
+        description:
+          "化学実験の装置図をオンラインで作成できます。ガラス器具やスタンドを配置し、ラベルを付けて、実験レポートやワークシート、発表資料用のSVGをダウンロードできます。",
+      },
+      ko: {
+        name: "화학 실험 장치도 그리기",
+        description:
+          "화학 실험 장치도를 온라인에서 그려 보세요. 유리 기구와 스탠드를 배치하고 이름표를 붙인 뒤 실험 보고서, 학습지, 발표 자료에 넣을 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pelukis Rajah Radas Makmal Kimia",
+        description:
+          "Lukis rajah susunan radas makmal kimia dalam talian. Susun radas kaca dan penyangga, tambah label, kemudian muat turun SVG untuk laporan makmal, lembaran kerja atau pembentangan.",
+      },
+      nl: {
+        name: "Scheikundige proefopstellingen tekenen",
+        description:
+          "Teken online scheikundige proefopstellingen. Plaats glaswerk en statieven, voeg labels toe en download de tekening als SVG voor een practicumverslag, werkblad of presentatie.",
+      },
+      no: {
+        name: "Tegneverktøy for forsøksoppsett i kjemi",
+        description:
+          "Tegn forsøksoppsett i kjemi på nettet. Plasser glassutstyr og stativer, legg til etiketter og last ned tegningen som SVG til en laboratorierapport, et arbeidsark eller en presentasjon.",
+      },
+      pl: {
+        name: "Kreator schematów aparatury laboratoryjnej",
+        description:
+          "Rysuj online schematy stanowisk do doświadczeń chemicznych. Rozmieść szkło laboratoryjne i statywy, dodaj opisy i pobierz plik SVG do sprawozdania, karty pracy lub prezentacji.",
+      },
+      pt: {
+        name: "Criador de diagramas para laboratório de química",
+        description:
+          "Desenhe montagens de laboratório de química online. Organize vidrarias e suportes, adicione rótulos e baixe um SVG para seu relatório, atividade ou apresentação.",
+      },
+      ru: {
+        name: "Редактор схем химических установок",
+        description:
+          "Рисуйте схемы химических установок онлайн. Расставляйте лабораторную посуду и штативы, добавляйте подписи и скачивайте SVG для лабораторного отчёта, учебного задания или презентации.",
+      },
+      sv: {
+        name: "Rita uppställningar för kemilaborationer",
+        description:
+          "Rita laborationsuppställningar för kemi direkt i webbläsaren. Placera glasutrustning och stativ, lägg till etiketter och ladda ner en SVG-bild till labbrapporten, arbetsbladet eller presentationen.",
+      },
+      th: {
+        name: "เครื่องมือวาดแผนภาพการทดลองเคมี",
+        description:
+          "วาดแผนภาพการจัดอุปกรณ์ทดลองเคมีออนไลน์ จัดวางเครื่องแก้วและขาตั้ง เพิ่มป้ายกำกับ แล้วดาวน์โหลดเป็น SVG สำหรับรายงานการทดลอง ใบงาน หรืองานนำเสนอ",
+      },
+      tr: {
+        name: "Kimya Deney Düzeneği Çizim Aracı",
+        description:
+          "Kimya laboratuvarı düzeneklerini çevrimiçi çizin. Cam malzemeleri ve statifleri yerleştirin, etiket ekleyin ve çizimi deney raporu, çalışma kâğıdı veya sunum için SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ sơ đồ thí nghiệm hóa học",
+        description:
+          "Vẽ sơ đồ bố trí dụng cụ thí nghiệm hóa học trực tuyến. Sắp xếp dụng cụ thủy tinh và giá đỡ, thêm nhãn rồi tải SVG để dùng trong báo cáo, phiếu bài tập hoặc bài thuyết trình.",
+      },
+      "zh-CN": {
+        name: "化学实验装置图绘制工具",
+        description:
+          "在线绘制化学实验装置图。摆放玻璃仪器和支架、添加标注，并下载 SVG 图片，用于实验报告、练习或演示文稿。",
+      },
+      "zh-TW": {
+        name: "化學實驗裝置繪圖工具",
+        description:
+          "線上繪製化學實驗裝置圖。排列玻璃器皿與鐵架、加上標註，再下載 SVG，用於實驗報告、學習單或簡報。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["chemical-structure-editor", "chemical-equation-editor"],
+  },
   "chess-board-editor": {
     slug: "chess-board-editor",
     category: "misc",
@@ -102839,6 +104450,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["file-permissions"],
     relatedTools: ["tldr"],
+  },
+  "chord-progression-builder": {
+    slug: "chord-progression-builder",
+    category: "music",
+    icon: "list-music",
+    tags: [
+      "chord progression",
+      "songwriting",
+      "chords",
+      "harmony",
+      "transposition",
+      "midi",
+      "roman numerals",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ تتابعات الكوردات",
+        description:
+          "رتّب الكوردات على أيّ سلّم كبير أو صغير طبيعي. انقل التتابع إلى طبقة أخرى واستمع إليه بتكرار، ثم صدّره كملف MIDI أو انسخ أسماء الكوردات.",
+      },
+      de: {
+        name: "Akkordfolgen-Editor",
+        description:
+          "Stelle Akkordfolgen in jeder Durtonart oder in natürlichem Moll zusammen. Transponiere sie, höre sie in einer Schleife und lade eine MIDI-Datei herunter oder kopiere die Akkordnamen.",
+      },
+      en: {
+        name: "Chord Progression Builder",
+        description:
+          "Arrange chords in any major or natural minor key, transpose the progression, hear it on a loop, and export a MIDI file or copy the chord names.",
+      },
+      es: {
+        name: "Editor de progresiones de acordes",
+        description:
+          "Crea progresiones de acordes en cualquier tonalidad mayor o menor natural. Transpón la progresión, escúchala en bucle y exporta un archivo MIDI o copia los nombres de los acordes.",
+      },
+      fr: {
+        name: "Créateur de progressions d’accords",
+        description:
+          "Enchaînez des accords dans toute tonalité majeure ou mineure naturelle. Transposez la progression, écoutez-la en boucle et exportez un fichier MIDI ou copiez les noms des accords.",
+      },
+      he: {
+        name: "בונה מהלכי אקורדים",
+        description:
+          "סדרו אקורדים בכל סולם מז׳ורי או מינורי טבעי, העבירו את המהלך לסולם אחר, האזינו לו בלולאה וייצאו MIDI או העתיקו את שמות האקורדים.",
+      },
+      hi: {
+        name: "कॉर्ड प्रोग्रेशन बिल्डर",
+        description:
+          "किसी भी मेजर या नेचुरल माइनर की में कॉर्ड का क्रम बनाएँ, उसे दूसरी की में बदलें और लूप में सुनें। कॉर्ड के नाम कॉपी करें या MIDI फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyusun Progresi Akor",
+        description:
+          "Susun akor dalam nada dasar mayor atau minor natural, transposisikan progresi, lalu dengarkan berulang kali. Unduh file MIDI atau salin nama akor.",
+      },
+      it: {
+        name: "Editor di progressioni di accordi",
+        description:
+          "Crea progressioni di accordi in qualsiasi tonalità maggiore o minore naturale. Trasponi la progressione, ascoltala in loop ed esportala in MIDI o copia i nomi degli accordi.",
+      },
+      ja: {
+        name: "コード進行エディター",
+        description:
+          "好きなメジャーキーやナチュラルマイナーキーでコード進行を作成。移調やループ再生のほか、MIDIのダウンロードやコード名のコピーができます。",
+      },
+      ko: {
+        name: "코드 진행 편집기",
+        description:
+          "원하는 장음계나 자연단음계로 코드 진행을 만들고 조를 바꾸거나 반복 재생으로 들어보세요. MIDI 파일을 받거나 코드 이름을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyusun Urutan Kord",
+        description:
+          "Susun kord dalam nada major atau minor semula jadi, alih nada urutan kord dan dengar secara berulang. Muat turun fail MIDI atau salin nama kord.",
+      },
+      nl: {
+        name: "Akkoordprogressies maken",
+        description:
+          "Zet akkoorden in elke majeur- of natuurlijke mineurtoonsoort achter elkaar. Transponeer de reeks, speel deze in een lus af en download MIDI of kopieer de akkoordnamen.",
+      },
+      no: {
+        name: "Lag akkordrekker",
+        description:
+          "Sett sammen akkorder i valgfri toneart i dur eller naturlig moll. Transponer akkordrekken, lytt i sløyfe, og last ned en MIDI-fil eller kopier akkordnavnene.",
+      },
+      pl: {
+        name: "Kreator progresji akordów",
+        description:
+          "Układaj akordy w dowolnej tonacji durowej lub molowej naturalnej. Transponuj progresję, odsłuchuj ją w pętli oraz pobierz plik MIDI lub skopiuj nazwy akordów.",
+      },
+      pt: {
+        name: "Editor de progressões de acordes",
+        description:
+          "Crie progressões de acordes em qualquer tonalidade maior ou menor natural. Transponha a sequência, ouça em loop e baixe um arquivo MIDI ou copie os nomes dos acordes.",
+      },
+      ru: {
+        name: "Редактор последовательностей аккордов",
+        description:
+          "Составляйте последовательности аккордов в любой мажорной или натуральной минорной тональности, транспонируйте их, слушайте по кругу и скачивайте MIDI либо копируйте названия аккордов.",
+      },
+      sv: {
+        name: "Skapa ackordföljder",
+        description:
+          "Bygg en ackordföljd i valfri tonart i dur eller naturlig moll. Transponera följden, spela upp den i loop och ladda ner en MIDI-fil eller kopiera ackordnamnen.",
+      },
+      th: {
+        name: "โปรแกรมจัดลำดับคอร์ด",
+        description:
+          "จัดลำดับคอร์ดในคีย์เมเจอร์หรือไมเนอร์ธรรมชาติ ย้ายคีย์และฟังวนซ้ำ แล้วส่งออกไฟล์ MIDI หรือคัดลอกชื่อคอร์ด",
+      },
+      tr: {
+        name: "Akor Dizisi Oluşturucu",
+        description:
+          "Herhangi bir majör veya doğal minör tonda akorları sıralayın, diziyi başka bir tona aktarın ve döngüde dinleyin. Akor adlarını kopyalayın veya MIDI dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo vòng hợp âm",
+        description:
+          "Sắp xếp hợp âm theo bất kỳ giọng trưởng hoặc thứ tự nhiên nào, chuyển giọng và nghe lặp lại. Tải tệp MIDI hoặc sao chép tên hợp âm.",
+      },
+      "zh-CN": {
+        name: "和弦进行编辑器",
+        description:
+          "在任意大调或自然小调中编排和弦进行，移调并循环试听，还可以下载 MIDI 文件或复制和弦名称。",
+      },
+      "zh-TW": {
+        name: "和弦進行編輯器",
+        description:
+          "在任意大調或自然小調編排和弦進行，可移調與循環試聽，也可以下載 MIDI 檔或複製和弦名稱。",
+      },
+    },
+    relatedGroups: ["music-practice", "music-notation"],
+    relatedTools: [
+      "guitar-chord-finder",
+      "online-piano",
+      "midi-player",
+      "sheet-music-editor",
+    ],
   },
   "chromatic-tuner": {
     slug: "chromatic-tuner",
@@ -108423,6 +110172,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["display-tests"],
     relatedTools: ["monitor-gradient-test", "refresh-rate-test"],
+  },
+  "dependency-tree-editor": {
+    slug: "dependency-tree-editor",
+    category: "diagram",
+    icon: "network",
+    tags: [
+      "dependency tree",
+      "dependency grammar",
+      "ConLL-U",
+      "universal dependencies",
+      "dependency graph",
+      "syntactic annotation",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر أشجار الاعتماد النحوي",
+        description:
+          "ارسم شجرة الاعتماد النحوي لجملة وعدّلها. عيّن لكل وحدة رأسًا وعلاقة اعتماد، وعاين الأسهم المسمّاة، وصدّر النتيجة بصيغة SVG أو CoNLL-U.",
+      },
+      de: {
+        name: "Dependenzbaum-Editor",
+        description:
+          "Zeichne und bearbeite den Dependenzbaum eines Satzes. Weise jedem Token einen Kopf und eine Relation zu, prüfe die beschrifteten Bögen und exportiere den Baum als SVG oder CoNLL-U.",
+      },
+      en: {
+        name: "Dependency Tree Editor",
+        description:
+          "Draw and edit a dependency tree for a sentence. Assign each token a head and relation, preview labeled arcs, and export SVG or CoNLL-U.",
+      },
+      es: {
+        name: "Editor de árboles de dependencias",
+        description:
+          "Dibuja y edita el árbol de dependencias de una oración. Asigna un núcleo y una relación a cada token, visualiza los arcos etiquetados y exporta en SVG o CoNLL-U.",
+      },
+      fr: {
+        name: "Éditeur d’arbres de dépendances",
+        description:
+          "Dessinez et modifiez l’arbre de dépendances d’une phrase. Associez un gouverneur et une relation à chaque unité, visualisez les arcs étiquetés et exportez en SVG ou CoNLL-U.",
+      },
+      he: {
+        name: "עורך עצי תלות",
+        description:
+          "צרו וערכו עץ תלות תחבירי למשפט. שייכו לכל יחידה ראש ויחס תלות, הציגו את הקשתות עם התוויות שלהן וייצאו בפורמט SVG או CoNLL-U.",
+      },
+      hi: {
+        name: "निर्भरता वृक्ष संपादक",
+        description:
+          "वाक्य का निर्भरता वृक्ष (डिपेंडेंसी ट्री) बनाएँ और संपादित करें। हर टोकन का प्रधान टोकन और संबंध तय करें, लेबल वाले तीर देखें और SVG या CoNLL-U में निर्यात करें।",
+      },
+      id: {
+        name: "Editor Pohon Dependensi",
+        description:
+          "Gambar dan edit pohon dependensi sebuah kalimat. Tentukan token induk dan relasi setiap token, lihat pratinjau panah berlabel, lalu ekspor ke SVG atau CoNLL-U.",
+      },
+      it: {
+        name: "Editor di alberi di dipendenze",
+        description:
+          "Disegna e modifica l’albero di dipendenze di una frase. Assegna una testa e una relazione a ogni token, visualizza gli archi etichettati ed esporta in SVG o CoNLL-U.",
+      },
+      ja: {
+        name: "依存構文木エディター",
+        description:
+          "文の依存構文木を描いて編集します。各トークンの主辞と依存関係を指定し、ラベル付きの弧を確認して、SVG または CoNLL-U で出力できます。",
+      },
+      ko: {
+        name: "의존 구문 트리 편집기",
+        description:
+          "문장의 의존 구문 트리를 그리고 편집합니다. 각 토큰의 지배소와 의존 관계를 지정하고, 관계 이름이 표시된 호를 미리 본 뒤 SVG 또는 CoNLL-U로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Pohon Kebergantungan",
+        description:
+          "Lukis dan sunting pohon kebergantungan bagi sesuatu ayat. Tetapkan token induk dan hubungan bagi setiap token, pratonton anak panah berlabel dan eksport sebagai SVG atau CoNLL-U.",
+      },
+      nl: {
+        name: "Editor voor afhankelijkheidsbomen",
+        description:
+          "Teken en bewerk een syntactische afhankelijkheidsboom voor een zin. Kies voor elk token een hoofd en een relatie, bekijk de gelabelde pijlen en exporteer als SVG of CoNLL-U.",
+      },
+      no: {
+        name: "Redigeringsverktøy for dependenstrær",
+        description:
+          "Tegn og rediger et dependenstre for en setning. Velg hode og relasjon for hvert token, se de merkede pilene og eksporter som SVG eller CoNLL-U.",
+      },
+      pl: {
+        name: "Edytor drzew zależności składniowych",
+        description:
+          "Rysuj i edytuj drzewa zależności składniowych zdań. Wybierz nadrzędnik i relację dla każdego tokenu, obejrzyj opisane łuki i wyeksportuj wynik jako SVG lub CoNLL-U.",
+      },
+      pt: {
+        name: "Editor de árvores de dependências",
+        description:
+          "Desenhe e edite a árvore de dependências de uma frase. Atribua um núcleo e uma relação a cada token, veja os arcos com rótulos e exporte em SVG ou CoNLL-U.",
+      },
+      ru: {
+        name: "Редактор деревьев зависимостей",
+        description:
+          "Стройте и редактируйте деревья синтаксических зависимостей. Выбирайте главное слово и отношение для каждого токена, просматривайте подписанные стрелки и сохраняйте результат в SVG или CoNLL-U.",
+      },
+      sv: {
+        name: "Redigerare för dependensträd",
+        description:
+          "Rita och redigera ett dependensträd för en mening. Ange huvud och relation för varje token, granska de märkta bågarna och exportera som SVG eller CoNLL-U.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขแผนภูมิต้นไม้พึ่งพา",
+        description:
+          "วาดและแก้ไขแผนภูมิต้นไม้พึ่งพาของประโยค กำหนดหน่วยหลักและความสัมพันธ์ของแต่ละหน่วย ดูลูกศรพร้อมป้ายกำกับ และส่งออกเป็น SVG หรือ CoNLL-U",
+      },
+      tr: {
+        name: "Bağımlılık Ağacı Düzenleyici",
+        description:
+          "Bir tümce için bağımlılık ağacı çizin ve düzenleyin. Her birimin baş ögesini ve ilişkisini belirleyin, etiketli okları önizleyin ve SVG veya CoNLL-U olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa cây cú pháp phụ thuộc",
+        description:
+          "Vẽ và chỉnh sửa cây cú pháp phụ thuộc của câu. Chọn từ trung tâm và nhãn quan hệ cho từng đơn vị, xem các cung có nhãn và xuất ra SVG hoặc CoNLL-U.",
+      },
+      "zh-CN": {
+        name: "依存句法树编辑器",
+        description:
+          "为句子绘制和编辑依存句法树。为每个词元指定中心词和依存关系，预览带标签的弧线，并导出 SVG 或 CoNLL-U。",
+      },
+      "zh-TW": {
+        name: "依存句法樹編輯器",
+        description:
+          "為句子繪製並編輯依存句法樹。為每個詞元指定中心語與依存關係，預覽帶標籤的弧線，並匯出 SVG 或 CoNLL-U。",
+      },
+    },
+    relatedGroups: ["linguistics-diagrams"],
+    relatedTools: ["syntax-tree-generator"],
   },
   "depth-of-field-simulator": {
     slug: "depth-of-field-simulator",
@@ -118713,6 +120594,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geospatial-file-viewing"],
     relatedTools: ["geojson-viewer", "epsg-coordinate-transformer"],
+  },
+  "geotiff-cropper": {
+    slug: "geotiff-cropper",
+    category: "geo",
+    secondaryCategories: ["image"],
+    icon: "crop",
+    tags: [
+      "geotiff",
+      "tiff",
+      "raster",
+      "gis",
+      "crop",
+      "bounds",
+      "extent",
+      "cog",
+    ],
+    locales: {
+      ar: {
+        name: "قصّ GeoTIFF",
+        description:
+          "قصّ ملف GeoTIFF بإدخال الحدود الإحداثية أو برسم مستطيل على الصورة النقطية. نزّل ملف TIFF بإسناد جغرافي يحتفظ بالدقة الأصلية والنطاقات ونظام الإحداثيات.",
+      },
+      de: {
+        name: "GeoTIFF zuschneiden",
+        description:
+          "Schneide ein GeoTIFF per Koordinaten oder Rechteck zu. Lade den georeferenzierten TIFF-Ausschnitt mit Originalauflösung, Bändern und Koordinatensystem herunter.",
+      },
+      en: {
+        name: "GeoTIFF Cropper",
+        description:
+          "Crop a GeoTIFF by coordinate bounds or draw a rectangle on the raster. Download a georeferenced TIFF with its original resolution, bands, and coordinate system.",
+      },
+      es: {
+        name: "Recortar GeoTIFF",
+        description:
+          "Recorta un GeoTIFF a partir de coordenadas o dibuja un rectángulo sobre el ráster. Descarga un TIFF georreferenciado con la resolución, las bandas y el sistema de coordenadas originales.",
+      },
+      fr: {
+        name: "Découper un GeoTIFF",
+        description:
+          "Découpez un GeoTIFF en saisissant les coordonnées de l’emprise souhaitée ou en traçant un rectangle sur le raster. Téléchargez un TIFF géoréférencé qui conserve la résolution, les bandes et le système de coordonnées d’origine.",
+      },
+      he: {
+        name: "חיתוך GeoTIFF",
+        description:
+          "חתכו קובץ GeoTIFF לפי גבולות בקואורדינטות או ציירו מלבן על הרסטר. הורידו קובץ TIFF עם ייחוס גאוגרפי, ברזולוציה המקורית ועם הערוצים ומערכת הקואורדינטות של המקור.",
+      },
+      hi: {
+        name: "GeoTIFF क्रॉपर",
+        description:
+          "निर्देशांक सीमाओं से GeoTIFF क्रॉप करें या रास्टर पर आयत बनाएँ। मूल रिज़ॉल्यूशन, बैंड और निर्देशांक प्रणाली के साथ जियोरेफ़रेंस वाली TIFF डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemotong GeoTIFF",
+        description:
+          "Potong GeoTIFF berdasarkan batas koordinat atau gambar persegi panjang pada raster. Unduh TIFF bergeoreferensi dengan resolusi, kanal, dan sistem koordinat aslinya.",
+      },
+      it: {
+        name: "Ritaglia GeoTIFF",
+        description:
+          "Ritaglia un GeoTIFF usando le coordinate dell’estensione o tracciando un rettangolo sul raster. Scarica un TIFF georeferenziato con la risoluzione, le bande e il sistema di coordinate originali.",
+      },
+      ja: {
+        name: "GeoTIFF 切り抜き",
+        description:
+          "座標範囲を指定するか、ラスター上に矩形を描いて GeoTIFF を切り抜きます。元の解像度、バンド、座標系を保持した地理参照付き TIFF をダウンロードできます。",
+      },
+      ko: {
+        name: "GeoTIFF 자르기",
+        description:
+          "좌표 경계로 GeoTIFF를 자르거나 래스터에 사각형을 그리세요. 원래 해상도, 밴드 및 좌표계를 유지한 지리 참조 TIFF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Alat Pangkas GeoTIFF",
+        description:
+          "Pangkas GeoTIFF mengikut sempadan koordinat atau lukis segi empat tepat pada raster. Muat turun TIFF dengan georujukan serta resolusi, jalur dan sistem koordinat asal.",
+      },
+      nl: {
+        name: "GeoTIFF uitsnijden",
+        description:
+          "Snijd een GeoTIFF uit met coördinaten of een rechthoek op het raster. Download een gegeorefereerde TIFF met de oorspronkelijke resolutie, banden en het oorspronkelijke coördinatensysteem.",
+      },
+      no: {
+        name: "Beskjær GeoTIFF",
+        description:
+          "Beskjær en GeoTIFF-fil med koordinater eller ved å tegne et rektangel på rasteret. Last ned en georeferert TIFF med samme oppløsning, bånd og koordinatsystem som originalen.",
+      },
+      pl: {
+        name: "Przycinanie GeoTIFF",
+        description:
+          "Przytnij GeoTIFF według współrzędnych granic lub narysuj prostokąt na rastrze. Pobierz plik TIFF z georeferencją, oryginalną rozdzielczością, pasmami i układem współrzędnych.",
+      },
+      pt: {
+        name: "Recortar GeoTIFF",
+        description:
+          "Recorte um GeoTIFF pelas coordenadas da extensão ou desenhe um retângulo sobre o raster. Baixe um TIFF georreferenciado com a resolução, as bandas e o sistema de coordenadas originais.",
+      },
+      ru: {
+        name: "Обрезка GeoTIFF",
+        description:
+          "Обрежьте GeoTIFF по координатам границ или выделите прямоугольник на растре. Скачайте TIFF с геопривязкой, исходным разрешением, каналами и системой координат.",
+      },
+      sv: {
+        name: "Beskär GeoTIFF",
+        description:
+          "Beskär en GeoTIFF-fil med koordinater eller genom att rita en rektangel på rastret. Ladda ned en georefererad TIFF-fil med ursprunglig upplösning, ursprungliga band och samma koordinatsystem.",
+      },
+      th: {
+        name: "โปรแกรมครอบตัด GeoTIFF",
+        description:
+          "ครอบตัด GeoTIFF ตามขอบเขตพิกัดหรือวาดกรอบสี่เหลี่ยมบนราสเตอร์ ดาวน์โหลดไฟล์ TIFF ที่มีข้อมูลอ้างอิงทางภูมิศาสตร์ พร้อมความละเอียด แบนด์ และระบบพิกัดเดิม",
+      },
+      tr: {
+        name: "GeoTIFF Kırpıcı",
+        description:
+          "GeoTIFF dosyasını koordinat sınırlarına göre kırpın veya raster üzerinde bir dikdörtgen çizin. Özgün çözünürlüğü, bantları ve koordinat sistemi korunan coğrafi referanslı bir TIFF indirin.",
+      },
+      vi: {
+        name: "Công cụ cắt GeoTIFF",
+        description:
+          "Cắt GeoTIFF theo phạm vi tọa độ hoặc vẽ một hình chữ nhật trên raster. Tải tệp TIFF có tham chiếu địa lý với độ phân giải, các kênh và hệ tọa độ gốc.",
+      },
+      "zh-CN": {
+        name: "GeoTIFF 裁剪器",
+        description:
+          "按坐标边界裁剪 GeoTIFF，或在栅格上绘制矩形。下载保留原始分辨率、波段和坐标系的地理配准 TIFF。",
+      },
+      "zh-TW": {
+        name: "GeoTIFF 裁切工具",
+        description:
+          "依座標邊界裁切 GeoTIFF，或在網格上繪製矩形。下載保留原始解析度、波段及座標系統的地理定位 TIFF。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geotiff-viewer", "epsg-coordinate-transformer"],
   },
   "geotiff-viewer": {
     slug: "geotiff-viewer",
@@ -133555,6 +135571,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["japanese-text-tools"],
     relatedTools: ["unicode-normalizer"],
   },
+  "karnaugh-map-solver": {
+    slug: "karnaugh-map-solver",
+    category: "developer",
+    icon: "layout-grid",
+    tags: [
+      "Karnaugh map",
+      "K-map",
+      "truth table",
+      "Boolean algebra",
+      "logic minimization",
+      "SOP",
+      "POS",
+    ],
+    locales: {
+      ar: {
+        name: "أداة تبسيط خرائط كارنوف",
+        description:
+          "حرّر جدول الحقيقة أو خريطة كارنوف لدالة من متغيرين إلى أربعة. جمّع خلايا الصفر والواحد والقيم غير المقيّدة لتحصل على أبسط تعبير بولياني بصيغة SOP أو POS وتنسخه.",
+      },
+      de: {
+        name: "Karnaugh-Diagramm-Rechner",
+        description:
+          "Bearbeiten Sie eine Wahrheitstabelle oder ein Karnaugh-Diagramm für zwei bis vier Variablen. Gruppieren Sie Nullen, Einsen und Don't-Care-Werte, um einen minimalen booleschen Ausdruck in SOP- oder POS-Form zu finden und zu kopieren.",
+      },
+      en: {
+        name: "Karnaugh Map Solver",
+        description:
+          "Edit a truth table or Karnaugh map for two to four variables. Group 0s, 1s, and don't-cares to find and copy the minimal SOP or POS Boolean expression.",
+      },
+      es: {
+        name: "Simplificador de mapas de Karnaugh",
+        description:
+          "Edita una tabla de verdad o un mapa de Karnaugh de dos a cuatro variables. Agrupa ceros, unos y valores indiferentes para obtener y copiar la expresión booleana mínima en forma SOP o POS.",
+      },
+      fr: {
+        name: "Simplificateur de tables de Karnaugh",
+        description:
+          "Modifiez une table de vérité ou une table de Karnaugh à deux, trois ou quatre variables. Regroupez les 0, les 1 et les valeurs indifférentes pour obtenir et copier une expression booléenne minimale en forme SOP ou POS.",
+      },
+      he: {
+        name: "מחשבון מפות קרנו",
+        description:
+          "ערכו טבלת אמת או מפת קרנו עם שניים עד ארבעה משתנים. קבצו תאים עם 0, 1 או מצב ״לא אכפת״ כדי למצוא ולהעתיק ביטוי בוליאני מינימלי בצורת SOP או POS.",
+      },
+      hi: {
+        name: "कार्नो मैप सॉल्वर",
+        description:
+          "दो से चार चरों की सत्य सारणी या कार्नो मैप में मान बदलें। 0, 1 और X वाले खानों के समूह बनाकर सबसे सरल SOP या POS बूलियन व्यंजक पाएँ और कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Peta Karnaugh",
+        description:
+          "Edit tabel kebenaran atau peta Karnaugh untuk dua hingga empat variabel. Kelompokkan sel 0, 1, dan X untuk menemukan dan menyalin ekspresi Boolean SOP atau POS minimal.",
+      },
+      it: {
+        name: "Semplificatore di mappe di Karnaugh",
+        description:
+          "Modifica una tabella di verità o una mappa di Karnaugh da due a quattro variabili. Raggruppa 0, 1 e valori indifferenti, poi copia l’espressione booleana minima in forma SOP o POS.",
+      },
+      ja: {
+        name: "カルノー図簡単化ツール",
+        description:
+          "2～4 変数の真理値表やカルノー図を編集できます。0、1、ドントケアをグループ化し、最小の積和形（SOP）または和積形（POS）の論理式を求めてコピーできます。",
+      },
+      ko: {
+        name: "카르노 맵 간소화 도구",
+        description:
+          "변수가 2~4개인 진리표나 카르노 맵을 편집하세요. 0, 1, 무관항을 묶어 최소 SOP 또는 POS 형태의 부울식을 구하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Peta Karnaugh",
+        description:
+          "Edit jadual kebenaran atau peta Karnaugh untuk dua hingga empat pemboleh ubah. Kumpulkan sel 0, 1 dan X untuk mendapatkan dan menyalin ungkapan Boolean SOP atau POS yang paling ringkas.",
+      },
+      nl: {
+        name: "Karnaughkaart berekenen",
+        description:
+          "Bewerk een waarheidstabel of Karnaughkaart voor twee tot vier variabelen. Groepeer nullen, enen en vrije waarden om de minimale booleaanse uitdrukking in SOP- of POS-vorm te vinden en te kopiëren.",
+      },
+      no: {
+        name: "Forenkling med Karnaugh-diagram",
+        description:
+          "Rediger en sannhetstabell eller et Karnaugh-diagram for to til fire variabler. Grupper nuller, enere og valgfrie verdier for å finne og kopiere et minimalt boolsk uttrykk på SOP- eller POS-form.",
+      },
+      pl: {
+        name: "Kalkulator map Karnaugha",
+        description:
+          "Edytuj tablicę prawdy lub mapę Karnaugha dla dwóch do czterech zmiennych. Grupuj wartości 0, 1 i stany obojętne, aby wyznaczyć i skopiować minimalne wyrażenie boolowskie SOP lub POS.",
+      },
+      pt: {
+        name: "Simplificador de mapas de Karnaugh",
+        description:
+          "Edite uma tabela-verdade ou um mapa de Karnaugh de duas a quatro variáveis. Agrupe zeros, uns e valores indiferentes para obter e copiar a expressão booleana mínima na forma SOP ou POS.",
+      },
+      ru: {
+        name: "Минимизация по карте Карно",
+        description:
+          "Редактируйте таблицу истинности или карту Карно для двух, трёх или четырёх переменных. Группируйте нули, единицы и безразличные значения, чтобы найти и скопировать минимальное булево выражение в форме SOP или POS.",
+      },
+      sv: {
+        name: "Förenkla logik med Karnaughdiagram",
+        description:
+          "Redigera en sanningstabell eller ett Karnaughdiagram för två till fyra variabler. Gruppera nollor, ettor och valfria värden för att hitta och kopiera ett minimalt booleskt uttryck i SOP- eller POS-form.",
+      },
+      th: {
+        name: "ลดรูปสมการด้วยแผนผังคาร์โนห์",
+        description:
+          "แก้ไขตารางความจริงหรือแผนผังคาร์โนห์สำหรับ 2 ถึง 4 ตัวแปร จัดกลุ่มช่อง 0, 1 และช่องที่ใช้ค่าใดก็ได้ เพื่อหาและคัดลอกนิพจน์บูลีนรูป SOP หรือ POS ที่ลดรูปแล้ว",
+      },
+      tr: {
+        name: "Karnaugh Haritasıyla Sadeleştirme",
+        description:
+          "İki, üç veya dört değişkenli doğruluk tablosunu ya da Karnaugh haritasını düzenleyin. Sıfırları, birleri ve değeri fark etmeyen hücreleri gruplayarak en sade SOP veya POS biçimindeki Boole ifadesini bulun ve kopyalayın.",
+      },
+      vi: {
+        name: "Rút gọn biểu thức bằng bìa Karnaugh",
+        description:
+          "Chỉnh sửa bảng chân trị hoặc bìa Karnaugh cho hai đến bốn biến. Gom nhóm các ô 0, 1 và ô không quan tâm để tìm và sao chép biểu thức Boole tối giản dạng SOP hoặc POS.",
+      },
+      "zh-CN": {
+        name: "卡诺图化简工具",
+        description:
+          "编辑二至四变量的真值表或卡诺图。利用 0、1 和无关项分组，求出并复制最简积之和或和之积布尔表达式。",
+      },
+      "zh-TW": {
+        name: "卡諾圖化簡工具",
+        description:
+          "編輯二至四個變數的真值表或卡諾圖，將 0、1 和無關項分組，找出並複製最簡的 SOP 或 POS 布林表示式。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+    relatedTools: ["logic-circuit-simulator"],
+  },
   "keccak-hash-text-or-file": {
     slug: "keccak-hash-text-or-file",
     category: "crypto",
@@ -133950,6 +136099,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geojson-data"],
     relatedTools: ["geojson-viewer", "geojson-validator"],
+  },
+  "knitting-crochet-chart-maker": {
+    slug: "knitting-crochet-chart-maker",
+    category: "image",
+    icon: "layout-grid",
+    tags: [
+      "knitting",
+      "filet crochet",
+      "stitch chart",
+      "mesh",
+      "pattern",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ مخططات التريكو وكروشيه الفيليه",
+        description:
+          "ارسم مخططات غرز التريكو أو شبكات كروشيه الفيليه بمربعات فارغة ومملوءة. رقّم الصفوف وعاين الرموز واطبع المخطط أو احفظه كمشروع قابل للتعديل.",
+      },
+      de: {
+        name: "Strickschriften und Filethäkelmuster erstellen",
+        description:
+          "Zeichne druckbare Strickschriften oder Filethäkelmuster mit offenen und gefüllten Kästchen. Nummeriere die Reihen, prüfe die Symbole und speichere dein bearbeitbares Projekt.",
+      },
+      en: {
+        name: "Knitting & Filet Crochet Chart Maker",
+        description:
+          "Draw printable knitting stitch charts or open and filled filet crochet grids. Number rows, preview symbols, and save an editable project.",
+      },
+      es: {
+        name: "Creador de gráficos de punto y ganchillo filet",
+        description:
+          "Dibuja gráficos imprimibles de punto o cuadrículas de ganchillo filet con casillas abiertas y rellenas. Numera las filas, revisa los símbolos y guarda un proyecto editable.",
+      },
+      fr: {
+        name: "Créateur de grilles de tricot et de crochet filet",
+        description:
+          "Dessinez des grilles de tricot ou de crochet filet à imprimer. Alternez cases vides et pleines, numérotez les rangs, vérifiez les symboles et gardez un projet modifiable.",
+      },
+      he: {
+        name: "מחולל תרשימים לסריגה בשתי מסרגות ולקרושה פילה",
+        description:
+          "צרו תרשימי עיניים להדפסה או רשתות קרושה פילה עם משבצות פתוחות ומלאות. מספרו שורות, בדקו סימנים ושמרו את התרשים כפרויקט שניתן לערוך.",
+      },
+      hi: {
+        name: "सलाई की बुनाई और फ़िले क्रोशिया का चार्ट बनाएँ",
+        description:
+          "सलाई की बुनाई के फंदों या फ़िले क्रोशिया के खुले और भरे खानों का प्रिंट करने योग्य चार्ट बनाएँ। पंक्तियों को नंबर दें, चिह्न देखें और संपादन के लिए प्रोजेक्ट सहेजें।",
+      },
+      id: {
+        name: "Pembuat Bagan Rajut Dua Jarum dan Crochet Filet",
+        description:
+          "Gambar bagan tusuk rajut atau kisi petak terbuka dan terisi untuk crochet filet, siap dicetak. Beri nomor pada baris, lihat simbol, dan simpan proyek untuk diedit lagi.",
+      },
+      it: {
+        name: "Creatore di schemi per maglia e uncinetto filet",
+        description:
+          "Disegna schemi stampabili con i punti della maglia o griglie per uncinetto filet con quadretti vuoti e pieni. Numera le righe, controlla i simboli e salva un progetto modificabile.",
+      },
+      ja: {
+        name: "棒針編み・方眼編みの編み図メーカー",
+        description:
+          "棒針編みの記号図や、かぎ針で編む方眼編みの図案を作成できます。段番号と記号を確認して印刷し、編集できるプロジェクトも保存できます。",
+      },
+      ko: {
+        name: "대바늘뜨기·코바늘 방안뜨기 도안 만들기",
+        description:
+          "인쇄할 수 있는 대바늘 기호 도안이나 빈 칸과 채운 칸으로 구성된 코바늘 방안뜨기 도안을 그리세요. 단 번호와 기호를 확인하고 편집 가능한 프로젝트를 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Cipta Carta Kait Dua Jarum dan Kait Filet",
+        description:
+          "Lukis carta mata kait dua jarum atau grid petak terbuka dan penuh untuk kait filet yang boleh dicetak. Nomborkan baris, pratonton simbol dan simpan projek untuk disunting.",
+      },
+      nl: {
+        name: "Breischema en filethaakpatroon maken",
+        description:
+          "Teken een afdrukbaar breischema of een filethaakpatroon met open en dichte vakjes. Nummer de toeren, bekijk de symbolen en sla je project op om het later te bewerken.",
+      },
+      no: {
+        name: "Lag diagrammer for strikking og filethekling",
+        description:
+          "Tegn strikkediagrammer eller åpne og fylte ruter til filethekling. Nummerer radene, se symbolene og lagre et redigerbart prosjekt.",
+      },
+      pl: {
+        name: "Kreator schematów na druty i do szydełkowania filetowego",
+        description:
+          "Twórz schematy oczek na druty i siatki do szydełkowania filetowego. Numeruj rzędy, sprawdzaj symbole i zapisuj projekt do edycji lub wydruku.",
+      },
+      pt: {
+        name: "Criador de gráficos de tricot e croché filet",
+        description:
+          "Desenhe gráficos de tricot para imprimir ou grelhas de croché filet com quadrículas abertas e preenchidas. Numere as carreiras, reveja os símbolos e guarde um projeto editável.",
+      },
+      ru: {
+        name: "Редактор схем для спиц и филейного вязания",
+        description:
+          "Рисуйте схемы петель для спиц и сетки из пустых и заполненных клеток для филейного вязания крючком. Нумеруйте ряды, проверяйте обозначения, печатайте схемы и сохраняйте редактируемые проекты.",
+      },
+      sv: {
+        name: "Diagramskapare för stickning och filetvirkning",
+        description:
+          "Rita utskrivbara stickdiagram och rutor för filetvirkning. Numrera varven, se masksymbolerna och spara ett redigerbart projekt.",
+      },
+      th: {
+        name: "เครื่องมือสร้างผังลายนิตติ้งและโครเชต์ฟิเลต์",
+        description:
+          "วาดผังสัญลักษณ์นิตติ้งหรือผังโครเชต์ฟิเลต์แบบช่องโปร่งและช่องทึบเพื่อพิมพ์ใช้งาน ใส่เลขแถว ดูตัวอย่างสัญลักษณ์ และบันทึกโปรเจกต์ไว้แก้ไขต่อ",
+      },
+      tr: {
+        name: "Şiş örgüsü ve file tığ işi şeması oluşturucu",
+        description:
+          "Şiş örgüsü için ilmek şemaları veya file tığ işi için boş ve dolu karelerden desenler çizin. Sıraları numaralandırın, sembolleri önizleyin, şemayı yazdırın ve düzenlenebilir bir proje olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo sơ đồ đan len và móc filet",
+        description:
+          "Vẽ sơ đồ mũi đan hoặc lưới ô trống và ô đặc để móc filet, sẵn sàng in. Đánh số hàng, xem trước ký hiệu và lưu dự án để chỉnh sửa tiếp.",
+      },
+      "zh-CN": {
+        name: "棒针与方格钩针图解编辑器",
+        description:
+          "绘制可打印的棒针编织图解，或用空格和实格设计方格钩针图案。标注行号，预览针法符号，并保存可继续编辑的项目。",
+      },
+      "zh-TW": {
+        name: "棒針與方格鉤針圖解編輯器",
+        description:
+          "繪製可列印的棒針編織圖解，或用空格和實格設計方格鉤針圖案。標示行號、預覽針法符號，並儲存可編輯的專案。",
+      },
+    },
+    relatedGroups: ["craft-pattern-design"],
   },
   "korean-romanization": {
     slug: "korean-romanization",
@@ -146784,6 +149064,149 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["ofd-document"],
     relatedTools: ["ofd-to-pdf-converter"],
   },
+  "office-media-extractor": {
+    slug: "office-media-extractor",
+    category: "document",
+    icon: "file-image",
+    tags: [
+      "office",
+      "word",
+      "powerpoint",
+      "excel",
+      "docx",
+      "pptx",
+      "xlsx",
+      "extract",
+      "embedded",
+      "images",
+      "audio",
+      "video",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الوسائط من ملفات Office",
+        description:
+          "استخرج الصور والصوت والفيديو المضمّنة في ملفات Word ‏(DOCX) وPowerPoint ‏(PPTX) وExcel ‏(XLSX). عاين الصور ونزّل ملفات الوسائط الأصلية كلًّا على حدة أو مجمّعة في ZIP. لا حاجة إلى رفع الملفات.",
+      },
+      de: {
+        name: "Medien aus Office-Dateien extrahieren",
+        description:
+          "Extrahiere eingebettete Bilder, Audio und Video aus Word (DOCX), PowerPoint (PPTX) und Excel (XLSX). Sieh dir Bilder an und lade die Mediendateien einzeln oder als ZIP herunter. Kein Upload nötig.",
+      },
+      en: {
+        name: "Extract Media from Office Files",
+        description:
+          "Extract embedded images, audio, and video from Word DOCX, PowerPoint PPTX, and Excel XLSX files. Preview pictures and download the original media individually or in a ZIP. No upload required.",
+      },
+      es: {
+        name: "Extraer archivos multimedia de Office",
+        description:
+          "Extrae imágenes, audio y vídeo incrustados en archivos DOCX de Word, PPTX de PowerPoint y XLSX de Excel. Previsualiza las imágenes y descarga los archivos originales por separado o en un ZIP, sin subir nada a un servidor.",
+      },
+      fr: {
+        name: "Extraire les médias des fichiers Office",
+        description:
+          "Extrayez les images, les fichiers audio et les vidéos intégrés aux fichiers Word DOCX, PowerPoint PPTX et Excel XLSX. Prévisualisez les images et téléchargez les fichiers d’origine séparément ou dans un ZIP, sans envoi à un serveur.",
+      },
+      he: {
+        name: "חילוץ מדיה מקובצי Office",
+        description:
+          "חלצו תמונות, שמע ווידאו שמוטמעים בקובצי Word ‏(DOCX), PowerPoint ‏(PPTX) ו־Excel ‏(XLSX). צפו בתמונות והורידו את קובצי המדיה המקוריים בנפרד או בקובץ ZIP אחד, ללא העלאה.",
+      },
+      hi: {
+        name: "Office फ़ाइलों से मीडिया निकालें",
+        description:
+          "Word (DOCX), PowerPoint (PPTX) और Excel (XLSX) फ़ाइलों से एम्बेड की गई इमेज, ऑडियो और वीडियो निकालें। इमेज की झलक देखें और मूल मीडिया अलग-अलग या एक ZIP में डाउनलोड करें। फ़ाइल अपलोड करने की ज़रूरत नहीं है।",
+      },
+      id: {
+        name: "Ekstrak Media dari Berkas Office",
+        description:
+          "Ekstrak gambar, audio, dan video yang disematkan dalam berkas Word DOCX, PowerPoint PPTX, dan Excel XLSX. Lihat pratinjau gambar, lalu unduh media asli satu per satu atau sekaligus sebagai ZIP. Tanpa unggah berkas.",
+      },
+      it: {
+        name: "Estrai contenuti multimediali dai file Office",
+        description:
+          "Estrai immagini, audio e video incorporati nei file DOCX di Word, PPTX di PowerPoint e XLSX di Excel. Visualizza le immagini in anteprima e scarica i file originali singolarmente o in uno ZIP, senza caricarli su un server.",
+      },
+      ja: {
+        name: "Officeファイルからメディアを抽出",
+        description:
+          "WordのDOCX、PowerPointのPPTX、ExcelのXLSXファイルから埋め込み画像、音声、動画を抽出します。画像をプレビューし、元のメディアを個別またはZIPでまとめてダウンロードできます。アップロードは不要です。",
+      },
+      ko: {
+        name: "Office 파일에서 미디어 추출",
+        description:
+          "Word DOCX, PowerPoint PPTX, Excel XLSX 파일에 포함된 이미지, 오디오, 비디오를 추출하세요. 이미지를 미리 보고 원본 미디어를 개별 파일이나 ZIP으로 다운로드할 수 있습니다. 업로드가 필요 없습니다.",
+      },
+      ms: {
+        name: "Ekstrak Media daripada Fail Office",
+        description:
+          "Ekstrak imej, audio dan video yang dibenamkan dalam fail Word DOCX, PowerPoint PPTX dan Excel XLSX. Pratonton gambar dan muat turun media asal satu demi satu atau serentak dalam ZIP. Fail tidak perlu dimuat naik.",
+      },
+      nl: {
+        name: "Media uit Office-bestanden halen",
+        description:
+          "Haal ingesloten afbeeldingen, audio en video uit Word (DOCX), PowerPoint (PPTX) en Excel (XLSX). Bekijk afbeeldingen en download de oorspronkelijke media los of als ZIP. Uploaden is niet nodig.",
+      },
+      no: {
+        name: "Trekk ut medier fra Office-filer",
+        description:
+          "Trekk ut innebygde bilder, lyd og video fra Word (DOCX), PowerPoint (PPTX) og Excel (XLSX). Forhåndsvis bilder og last ned originalfilene enkeltvis eller som ZIP. Ingen opplasting trengs.",
+      },
+      pl: {
+        name: "Wyodrębnij multimedia z plików Office",
+        description:
+          "Wyodrębnij osadzone obrazy, dźwięk i wideo z plików Word (DOCX), PowerPoint (PPTX) i Excel (XLSX). Obejrzyj obrazy i pobierz oryginalne multimedia osobno lub w ZIP. Bez przesyłania plików.",
+      },
+      pt: {
+        name: "Extrair mídia de arquivos do Office",
+        description:
+          "Extraia imagens, áudios e vídeos incorporados a arquivos DOCX do Word, PPTX do PowerPoint e XLSX do Excel. Veja as imagens e baixe os arquivos de mídia originais separadamente ou em um ZIP, sem enviá-los a um servidor.",
+      },
+      ru: {
+        name: "Извлечение медиафайлов из документов Office",
+        description:
+          "Извлекайте встроенные изображения, звук и видео из файлов Word DOCX, PowerPoint PPTX и Excel XLSX. Просматривайте изображения и скачивайте исходные медиафайлы по одному или архивом ZIP. Обработка прямо в браузере.",
+      },
+      sv: {
+        name: "Extrahera media från Office-filer",
+        description:
+          "Extrahera inbäddade bilder, ljud och video från Word (DOCX), PowerPoint (PPTX) och Excel (XLSX). Förhandsvisa bilder och ladda ner originalfilerna var för sig eller som ZIP. Ingen uppladdning behövs.",
+      },
+      th: {
+        name: "แยกสื่อจากไฟล์ Office",
+        description:
+          "แยกรูปภาพ เสียง และวิดีโอที่ฝังในไฟล์ Word DOCX, PowerPoint PPTX และ Excel XLSX ดูตัวอย่างรูปภาพ แล้วดาวน์โหลดไฟล์ต้นฉบับทีละไฟล์หรือรวมเป็น ZIP โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "Office Dosyalarından Medya Çıkarma",
+        description:
+          "Word (DOCX), PowerPoint (PPTX) ve Excel (XLSX) dosyalarına gömülü görselleri, sesleri ve videoları çıkarın. Görselleri önizleyin, özgün dosyaları tek tek veya ZIP olarak indirin. Dosya yüklemeniz gerekmez.",
+      },
+      vi: {
+        name: "Trích xuất tệp đa phương tiện từ Office",
+        description:
+          "Trích xuất hình ảnh, âm thanh và video nhúng trong tệp Word DOCX, PowerPoint PPTX và Excel XLSX. Xem trước ảnh rồi tải từng tệp gốc hoặc tải tất cả dưới dạng ZIP. Không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "提取 Office 文件中的媒体",
+        description:
+          "从 Word DOCX、PowerPoint PPTX 和 Excel XLSX 文件中提取嵌入的图片、音频和视频。预览图片，单独下载原始媒体文件或打包下载为 ZIP。无需上传。",
+      },
+      "zh-TW": {
+        name: "擷取 Office 檔案中的媒體",
+        description:
+          "從 Word DOCX、PowerPoint PPTX 和 Excel XLSX 檔案中擷取內嵌的圖片、音訊及影片。預覽圖片，個別下載原始媒體檔案或打包下載為 ZIP。無須上傳。",
+      },
+    },
+    relatedTools: [
+      "microsoft-word-viewer",
+      "pptx-viewer",
+      "xlsx-viewer",
+      "pdf-image-extractor",
+    ],
+  },
   "online-piano": {
     slug: "online-piano",
     category: "music",
@@ -156049,6 +158472,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pdf-protection"],
     relatedTools: ["protect-pdf", "pdf-viewer"],
+  },
+  "resize-pdf-pages": {
+    slug: "resize-pdf-pages",
+    category: "pdf",
+    icon: "ruler",
+    tags: [
+      "pdf",
+      "resize",
+      "page size",
+      "paper size",
+      "a4",
+      "letter",
+      "printing",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير مقاس صفحات PDF",
+        description:
+          "غيّر مقاس صفحات PDF إلى A4 أو Letter أو Legal أو مقاس مخصّص. عاين ملاءمة الصفحة دون تشويه نسبها، ثم غيّر مقاس صفحة واحدة أو كل الصفحات ونزّل الملف من متصفحك.",
+      },
+      de: {
+        name: "PDF-Seitengröße ändern",
+        description:
+          "Ändere das Seitenformat einer PDF auf A4, Letter, Legal oder eine eigene Größe. Prüfe die proportionale Skalierung, passe eine oder alle Seiten an und lade die PDF im Browser herunter.",
+      },
+      en: {
+        name: "Resize PDF Pages",
+        description:
+          "Change PDF page size to A4, Letter, Legal, or a custom size. Preview the proportional fit, resize one or all pages, and download the PDF in your browser.",
+      },
+      es: {
+        name: "Cambiar el tamaño de las páginas PDF",
+        description:
+          "Cambia el tamaño de las páginas de un PDF a A4, Carta, Legal o un formato personalizado. Comprueba el ajuste proporcional, cambia una página o todas y descarga el PDF desde tu navegador.",
+      },
+      fr: {
+        name: "Modifier la taille des pages d’un PDF",
+        description:
+          "Redimensionnez les pages d’un PDF au format A4, Letter, Legal ou selon vos dimensions. Vérifiez l’ajustement proportionnel, modifiez une ou plusieurs pages et téléchargez le PDF depuis votre navigateur.",
+      },
+      he: {
+        name: "שינוי גודל עמודי PDF",
+        description:
+          "התאימו את גודל עמודי ה־PDF ל־A4, ל־Letter, ל־Legal או למידות לפי בחירה. בדקו בתצוגה מקדימה איך העמוד משתלב תוך שמירה על יחס המידות, החילו את הגודל על עמוד אחד או על כולם והורידו את הקובץ מהדפדפן.",
+      },
+      hi: {
+        name: "PDF पेज का आकार बदलें",
+        description:
+          "PDF के पेजों का आकार A4, Letter, Legal या अपनी माप के अनुसार बदलें। देखें कि पेज नए आकार में अपने अनुपात के साथ कैसे फ़िट होगा। बदलाव एक या सभी पेजों पर लागू करें और ब्राउज़र में PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah Ukuran Halaman PDF",
+        description:
+          "Ubah ukuran halaman PDF ke A4, Letter, Legal, atau ukuran sendiri. Lihat pratinjau yang mempertahankan proporsi halaman, ubah satu atau semua halaman, lalu unduh PDF dari browser.",
+      },
+      it: {
+        name: "Ridimensiona le pagine PDF",
+        description:
+          "Ridimensiona le pagine di un PDF in formato A4, Letter, Legal o personalizzato. Controlla l’adattamento proporzionale, ridimensiona una pagina o tutte e scarica il PDF dal browser.",
+      },
+      ja: {
+        name: "PDFのページサイズを変更",
+        description:
+          "PDFの用紙サイズをA4、レター、リーガル、または任意のサイズに変更できます。縦横比を保った仕上がりをプレビューし、1ページまたは全ページを変更して、ブラウザーでPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "PDF 페이지 크기 변경",
+        description:
+          "PDF 페이지를 A4, Letter, Legal 또는 사용자 지정 크기로 변경하세요. 원본 비율을 유지한 배치를 미리 보고, 한 페이지나 모든 페이지에 적용한 뒤 브라우저에서 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ubah Saiz Halaman PDF",
+        description:
+          "Ubah saiz halaman PDF kepada A4, Letter, Legal atau saiz tersuai. Pratonton halaman dengan nisbah asal dikekalkan, ubah satu atau semua halaman dan muat turun PDF dalam pelayar.",
+      },
+      nl: {
+        name: "PDF-paginaformaat wijzigen",
+        description:
+          "Wijzig het paginaformaat van je PDF naar A4, Letter, Legal of een aangepast formaat. Bekijk het resultaat van evenredig schalen, pas een of alle pagina’s aan en download de PDF in je browser.",
+      },
+      no: {
+        name: "Endre sidestørrelse i PDF",
+        description:
+          "Endre sidestørrelsen i en PDF til A4, Letter, Legal eller et eget format. Forhåndsvis den proporsjonale skaleringen, tilpass én eller alle sider og last ned PDF-filen i nettleseren.",
+      },
+      pl: {
+        name: "Zmień rozmiar stron PDF",
+        description:
+          "Zmień format stron PDF na A4, Letter, Legal lub własny. Sprawdź w podglądzie, jak strony zmieszczą się na papierze z zachowaniem proporcji. Zmień rozmiar jednej lub wszystkich stron i pobierz PDF w przeglądarce.",
+      },
+      pt: {
+        name: "Alterar tamanho das páginas do PDF",
+        description:
+          "Mude o tamanho das páginas do PDF para A4, Carta, Legal ou um formato personalizado. Confira o ajuste proporcional, altere uma página ou todas e baixe o PDF no navegador.",
+      },
+      ru: {
+        name: "Изменить размер страниц PDF",
+        description:
+          "Измените формат страниц PDF на A4, Letter, Legal или укажите свои размеры. Проверьте размещение содержимого с сохранением пропорций, примените размер к одной или всем страницам и скачайте PDF в браузере.",
+      },
+      sv: {
+        name: "Ändra sidstorlek i PDF",
+        description:
+          "Ändra sidstorleken i en PDF till A4, Letter, Legal eller ett eget format. Förhandsgranska den proportionella skalningen, ändra en eller alla sidor och ladda ner PDF-filen i webbläsaren.",
+      },
+      th: {
+        name: "ปรับขนาดหน้า PDF",
+        description:
+          "เปลี่ยนขนาดหน้า PDF เป็น A4, Letter, Legal หรือขนาดที่กำหนดเอง ดูตัวอย่างที่คงสัดส่วนเดิม ปรับขนาดทีละหน้าหรือทุกหน้า แล้วดาวน์โหลด PDF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PDF Sayfa Boyutunu Değiştir",
+        description:
+          "PDF sayfalarının boyutunu A4, Letter, Legal veya özel bir ölçüye ayarlayın. İçeriğin orantılı olarak nasıl sığdığını önizleyin, boyutu bir sayfaya veya tüm sayfalara uygulayın ve PDF’yi tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Đổi kích thước trang PDF",
+        description:
+          "Đổi kích thước trang PDF thành khổ A4, Letter, Legal hoặc kích thước tùy chỉnh. Xem trước bố cục giữ nguyên tỷ lệ, áp dụng cho một trang hoặc tất cả các trang rồi tải PDF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "调整 PDF 页面大小",
+        description:
+          "将 PDF 页面调整为 A4、Letter、Legal 或自定义纸张尺寸。预览等比缩放的效果，调整单页或所有页面，再在浏览器中下载新的 PDF。",
+      },
+      "zh-TW": {
+        name: "調整 PDF 頁面大小",
+        description:
+          "將 PDF 頁面改為 A4、Letter、Legal 或自訂的紙張尺寸。在瀏覽器中預覽等比例縮放的效果，調整單頁或所有頁面，並下載新的 PDF。",
+      },
+    },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["crop-pdf", "pdf-page-organizer", "pdf-merger"],
   },
   "reverse-ip-lookup": {
     slug: "reverse-ip-lookup",
@@ -175217,6 +177773,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["public-key-inspection"],
     relatedTools: ["certificate-public-key-parser", "csr-generator"],
+  },
+  "xiangqi-board-editor": {
+    slug: "xiangqi-board-editor",
+    category: "misc",
+    icon: "chess-rook",
+    tags: [
+      "xiangqi",
+      "chinese chess",
+      "cờ tướng",
+      "position",
+      "diagram",
+      "FEN",
+      "PNG",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر رقعة الشطرنج الصيني",
+        description:
+          "رتّب القطع في الشطرنج الصيني (شيانغ تشي)، واستورد وضعية بصيغة FEN أو انسخها، ثم صدّر الرقعة كصورة PNG من جهة الأحمر أو الأسود.",
+      },
+      de: {
+        name: "Xiangqi-Bretteditor",
+        description:
+          "Baue eine Stellung im chinesischen Schach auf, lade oder kopiere Xiangqi-FEN und speichere ein PNG-Diagramm mit Rot oder Schwarz unten.",
+      },
+      en: {
+        name: "Xiangqi Board Editor",
+        description:
+          "Arrange a Chinese chess position, import or copy Xiangqi FEN, and export the flipped or upright board as a PNG diagram.",
+      },
+      es: {
+        name: "Editor de tablero de ajedrez chino (xiangqi)",
+        description:
+          "Prepara una posición de ajedrez chino, importa o copia su FEN de xiangqi y exporta el diagrama del tablero en PNG con la orientación que elijas.",
+      },
+      fr: {
+        name: "Éditeur de positions de xiangqi",
+        description:
+          "Composez une position d’échecs chinois, importez ou copiez sa notation FEN de xiangqi et exportez un diagramme PNG dans l’orientation de votre choix.",
+      },
+      he: {
+        name: "עורך לוח שחמט סיני (שיאנג־צ׳י)",
+        description:
+          "סדרו עמדה בשחמט סיני, ייבאו או העתיקו FEN ושמרו תרשים PNG של הלוח כשהאדום או השחור בתחתית.",
+      },
+      hi: {
+        name: "चीनी शतरंज बोर्ड एडिटर (Xiangqi)",
+        description:
+          "चीनी शतरंज की स्थिति बनाएँ, Xiangqi FEN आयात या कॉपी करें और बोर्ड को सामान्य या पलटे हुए रूप में PNG चित्र के तौर पर सहेजें।",
+      },
+      id: {
+        name: "Editor Papan Catur Cina (Xiangqi)",
+        description:
+          "Atur posisi catur Cina, impor atau salin FEN Xiangqi, lalu ekspor diagram papan sebagai PNG dari sisi merah atau hitam.",
+      },
+      it: {
+        name: "Editor della scacchiera di xiangqi",
+        description:
+          "Componi una posizione di scacchi cinesi, importa o copia la FEN di xiangqi ed esporta il diagramma in PNG nell’orientamento che preferisci.",
+      },
+      ja: {
+        name: "シャンチー（中国将棋）盤面エディター",
+        description:
+          "シャンチーの局面を作成し、FEN の読み込みやコピーができます。盤の向きを選んで、局面図を PNG 画像として書き出せます。",
+      },
+      ko: {
+        name: "샹치(중국 장기) 판 편집기",
+        description:
+          "샹치의 기물을 배치하고 샹치 FEN을 불러오거나 복사하세요. 원하는 방향으로 판을 놓고 국면을 PNG 이미지로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Papan Catur Cina (Xiangqi)",
+        description:
+          "Susun kedudukan catur Cina, import atau salin FEN Xiangqi, dan eksport gambar rajah papan sebagai PNG dari sisi merah atau hitam.",
+      },
+      nl: {
+        name: "Xiangqi-bordeditor",
+        description:
+          "Zet een stelling voor Chinees schaken op, importeer of kopieer Xiangqi-FEN en sla een PNG-diagram op met rood of zwart onderaan.",
+      },
+      no: {
+        name: "Rediger Xiangqi-brett",
+        description:
+          "Sett opp en stilling i kinesisk sjakk, importer eller kopier Xiangqi-FEN og lagre et PNG-diagram med rød eller svart side nederst.",
+      },
+      pl: {
+        name: "Edytor planszy do szachów chińskich",
+        description:
+          "Ustaw pozycję w szachach chińskich (xiangqi), wczytaj lub skopiuj zapis FEN i zapisz diagram PNG z wybraną stroną u dołu.",
+      },
+      pt: {
+        name: "Editor de tabuleiro de xadrez chinês (xiangqi)",
+        description:
+          "Monte uma posição de xadrez chinês, importe ou copie a FEN de xiangqi e exporte o diagrama do tabuleiro em PNG com a orientação que preferir.",
+      },
+      ru: {
+        name: "Редактор доски сянци",
+        description:
+          "Расставьте фигуры для китайских шахмат, загрузите или скопируйте позицию в формате FEN и сохраните диаграмму PNG с красными или чёрными внизу.",
+      },
+      sv: {
+        name: "Brädeditor för Xiangqi",
+        description:
+          "Skapa en ställning i kinesiskt schack, läs in eller kopiera Xiangqi-FEN och spara ett PNG-diagram med röd eller svart sida nedtill.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขกระดานหมากรุกจีน (Xiangqi)",
+        description:
+          "จัดตำแหน่งหมากรุกจีน นำเข้าหรือคัดลอก FEN ของ Xiangqi และส่งออกภาพกระดานเป็น PNG โดยเลือกให้ฝ่ายแดงหรือฝ่ายดำอยู่ด้านล่างได้",
+      },
+      tr: {
+        name: "Xiangqi Tahtası Düzenleyicisi",
+        description:
+          "Çin satrancı konumu oluşturun, Xiangqi FEN kodu yükleyin veya kopyalayın ve tahtayı istediğiniz yönde PNG diyagramı olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bàn cờ tướng",
+        description:
+          "Sắp xếp thế cờ tướng, nhập hoặc sao chép FEN và xuất sơ đồ bàn cờ dưới dạng PNG theo hướng ban đầu hoặc sau khi lật bàn.",
+      },
+      "zh-CN": {
+        name: "中国象棋棋盘编辑器",
+        description:
+          "摆设中国象棋局面，导入或复制象棋 FEN，并将正向或翻转后的棋盘导出为 PNG 棋图。",
+      },
+      "zh-TW": {
+        name: "中國象棋棋盤編輯器",
+        description:
+          "擺設中國象棋局面，匯入或複製象棋 FEN，並將原方向或翻轉後的棋盤匯出為 PNG 棋圖。",
+      },
+    },
+    relatedGroups: ["board-game-editors"],
   },
   "xls-to-xlsx-converter": {
     slug: "xls-to-xlsx-converter",

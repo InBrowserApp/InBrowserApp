@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "محرر BPMN",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "محوّل BPMN إلى PDF",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "أداة رسم مخططات التجارب الكيميائية",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "محرّر رقعة الشطرنج (FEN وPGN)",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "حاسبة Chmod",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "منشئ تتابعات الكوردات",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "اختبار البكسلات الميتة",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "محرّر أشجار الاعتماد النحوي",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "عارض GeoPackage",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "قصّ GeoTIFF",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "أداة تبسيط خرائط كارنوف",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "تجزئة Keccak للنص أو الملف",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "محوّل بين KML وGeoJSON",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "منشئ مخططات التريكو وكروشيه الفيليه",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "استخراج الوسائط من ملفات Office",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "بيانو على الإنترنت",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "إزالة كلمة مرور مالك PDF",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "تغيير مقاس صفحات PDF",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "محلّل سلاسل شهادات X.509",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "محرّر رقعة الشطرنج الصيني",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

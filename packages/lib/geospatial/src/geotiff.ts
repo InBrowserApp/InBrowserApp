@@ -13,36 +13,51 @@ const colorModels: readonly number[] = [
 const photometricOf = (image: GeoTIFFImage) =>
   image.getFileDirectory().getValue("PhotometricInterpretation")
 
-function boundsOf(image: GeoTIFFImage, point: boolean): number[] | null {
+function transformOf(image: GeoTIFFImage, point: boolean) {
   const tags = image.getFileDirectory()
   const matrix = tags.getValue("ModelTransformation")
   const tie = tags.getValue("ModelTiepoint")
   const scale = tags.getValue("ModelPixelScale")
   const shift = point ? -0.5 : 0
-  const left = shift
-  const top = shift
-  const right = image.getWidth() + shift
-  const bottom = image.getHeight() + shift
-  let corners: number[][]
   if (matrix?.length === 16) {
-    const [xx, xy, , x0, yx, yy, , y0] = matrix as ArrayLike<number> &
-      Iterable<number>
-    corners = [
-      [left, top],
-      [right, top],
-      [left, bottom],
-      [right, bottom],
-    ].map(([x, y]) => [xx! * x! + xy! * y! + x0!, yx! * x! + yy! * y! + y0!])
-  } else if (tie && tie.length >= 6 && scale && scale.length >= 2) {
-    const x = (i: number) => tie[3]! + (i - tie[0]!) * scale[0]!
-    const y = (j: number) => tie[4]! - (j - tie[1]!) * scale[1]!
-    corners = [
-      [x(left), y(top)],
-      [x(right), y(bottom)],
-    ]
-  } else {
-    return null
+    const xx = matrix[0]!
+    const xy = matrix[1]!
+    const yx = matrix[4]!
+    const yy = matrix[5]!
+    return {
+      xx,
+      xy,
+      yx,
+      yy,
+      x0: matrix[3]! + (xx + xy) * shift,
+      y0: matrix[7]! + (yx + yy) * shift,
+    }
   }
+  if (tie && tie.length >= 6 && scale && scale.length >= 2) {
+    return {
+      xx: scale[0]!,
+      xy: 0,
+      yx: 0,
+      yy: -scale[1]!,
+      x0: tie[3]! + (shift - tie[0]!) * scale[0]!,
+      y0: tie[4]! - (shift - tie[1]!) * scale[1]!,
+    }
+  }
+  return null
+}
+
+function boundsOf(image: GeoTIFFImage, point: boolean): number[] | null {
+  const transform = transformOf(image, point)
+  if (!transform) return null
+  const { x0, y0, xx, xy, yx, yy } = transform
+  const width = image.getWidth()
+  const height = image.getHeight()
+  const corners = [
+    [x0, y0],
+    [x0 + xx * width, y0 + yx * width],
+    [x0 + xy * height, y0 + yy * height],
+    [x0 + xx * width + xy * height, y0 + yx * width + yy * height],
+  ]
   const xs = corners.map(([x]) => x!)
   const ys = corners.map(([, y]) => y!)
   const bounds = [
@@ -52,6 +67,37 @@ function boundsOf(image: GeoTIFFImage, point: boolean): number[] | null {
     Math.max(...ys),
   ]
   return bounds.every(Number.isFinite) ? bounds : null
+}
+
+export function northUpGrid(image: GeoTIFFImage) {
+  const keys = image.getGeoKeys()
+  if (!keys || !(keys.ProjectedCSTypeGeoKey || keys.GeographicTypeGeoKey))
+    return null
+  const transform = transformOf(image, keys.GTRasterTypeGeoKey === 2)
+  if (!transform) return null
+  const { x0, y0, xx, xy, yx, yy } = transform
+  const width = image.getWidth()
+  const height = image.getHeight()
+  if (
+    xy !== 0 ||
+    yx !== 0 ||
+    xx <= 0 ||
+    yy >= 0 ||
+    ![x0, y0, xx, yy, width, height, x0 + width * xx, y0 + height * yy].every(
+      Number.isFinite
+    ) ||
+    width <= 0 ||
+    height <= 0
+  )
+    return null
+  return {
+    west: x0,
+    north: y0,
+    pixelWidth: xx,
+    pixelHeight: -yy,
+    width,
+    height,
+  }
 }
 
 async function overviewOf(
@@ -166,13 +212,20 @@ function grayscale(
   return pixels
 }
 
-export async function readRaster(
-  file: Blob,
+export async function inspectRaster(file: Blob) {
+  const tiff = await fromBlob(file)
+  const image = await tiff.getImage()
+  return { tiff, image, details: detailsOf(image) }
+}
+
+export async function readRaster(file: Blob, selected?: number) {
+  return previewRaster(await inspectRaster(file), selected)
+}
+
+export async function previewRaster(
+  { tiff, image: original, details }: Awaited<ReturnType<typeof inspectRaster>>,
   selected?: number
 ): Promise<RasterPreview> {
-  const tiff = await fromBlob(file)
-  const original = await tiff.getImage()
-  const details = detailsOf(original)
   const band = selected ?? (details.color ? -1 : 0)
   const image = await overviewOf(tiff, original, previewEdge)
   const imageWidth = image.getWidth()

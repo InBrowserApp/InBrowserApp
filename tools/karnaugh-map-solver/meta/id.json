@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Peta Karnaugh",
+  "description": "Edit tabel kebenaran atau peta Karnaugh untuk dua hingga empat variabel. Kelompokkan sel 0, 1, dan X untuk menemukan dan menyalin ekspresi Boolean SOP atau POS minimal."
+}

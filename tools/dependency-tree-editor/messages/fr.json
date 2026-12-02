@@ -1,0 +1,32 @@
+{
+  "tokens": "Unités de la phrase",
+  "tokenHelp": "Séparez les unités et les signes de ponctuation par des espaces.",
+  "useTokens": "Utiliser les unités",
+  "example": "Charger un exemple",
+  "import": "Importer du CoNLL-U",
+  "conllu": "Phrase au format CoNLL-U",
+  "importHelp": "Collez une seule phrase au format CoNLL-U, avec des colonnes séparées par des tabulations.",
+  "load": "Charger la phrase",
+  "token": "Unité",
+  "head": "Gouverneur",
+  "relation": "Relation",
+  "chooseHead": "Choisir le gouverneur",
+  "root": "Racine",
+  "relationPlaceholder": "p. ex. nsubj",
+  "headFor": "Gouverneur de {token}",
+  "relationFor": "Relation de {token}",
+  "diagram": "Arbre de dépendances",
+  "svg": "Télécharger le SVG",
+  "export": "Télécharger le CoNLL-U",
+  "emptyDiagram": "Choisissez un gouverneur pour afficher la relation dans l’arbre.",
+  "errors": {
+    "empty": "Saisissez au moins une unité.",
+    "badFormat": "Vérifiez que chaque ligne du CoNLL-U contient dix champs séparés par des tabulations et un identifiant valide.",
+    "multiple": "Chargez une seule phrase CoNLL-U à la fois.",
+    "head": "Choisissez une autre unité de la phrase comme gouverneur.",
+    "root": "Choisissez une seule racine et attribuez la relation « root » à cette unité.",
+    "cycle": "Une chaîne de gouverneurs revient à une unité déjà parcourue. Changez un gouverneur pour rompre le cycle.",
+    "relation": "Utilisez une étiquette de relation en minuscules, comme nsubj ou nsubj:pass.",
+    "incomplete": "Choisissez un gouverneur et saisissez une relation pour chaque unité."
+  }
+}

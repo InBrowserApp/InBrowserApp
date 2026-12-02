@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "BPMN-redigering",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "BPMN til PDF-konverterer",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "Tegneverktøy for forsøksoppsett i kjemi",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "Rediger sjakkbrett (FEN og PGN)",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Chmod-kalkulator",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "Lag akkordrekker",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Test av døde piksler",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "Redigeringsverktøy for dependenstrær",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoPackage-viser",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "Beskjær GeoTIFF",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "Forenkling med Karnaugh-diagram",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "Keccak-hash tekst eller fil",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "KML ↔ GeoJSON-omformer",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "Lag diagrammer for strikking og filethekling",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "Trekk ut medier fra Office-filer",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "Piano på nett",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Fjern PDF-eierpassord",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "Endre sidestørrelse i PDF",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Analyse av X.509-sertifikatkjeder",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "Rediger Xiangqi-brett",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

@@ -1,0 +1,12 @@
+diff --git a/dist/package/gdal3.dev.js b/dist/package/gdal3.dev.js
+--- a/dist/package/gdal3.dev.js
++++ b/dist/package/gdal3.dev.js
+@@ -3878 +3878 @@
+-	                if (!isNode && output.substring(0, 4) !== 'http' && output[0] !== '/') output = `/${output}`;
++	                if (!isNode && !(/^(?:https?:|blob:|\/)/).test(output)) output = `/${output}`;
+diff --git a/src/index.js b/src/index.js
+--- a/src/index.js
++++ b/src/index.js
+@@ -117 +117 @@
+-                if (!isNode && output.substring(0, 4) !== 'http' && output[0] !== '/') output = `/${output}`;
++                if (!isNode && !(/^(?:https?:|blob:|\/)/).test(output)) output = `/${output}`;

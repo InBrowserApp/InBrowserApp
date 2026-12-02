@@ -1,0 +1,33 @@
+{
+  "equipment": "Malzemeler",
+  "beaker": "Beher",
+  "flask": "Erlenmayer",
+  "testTube": "Deney tüpü",
+  "funnel": "Süzme hunisi",
+  "stand": "Statif",
+  "clamp": "Kıskaç",
+  "burette": "Büret",
+  "burner": "Bunzen beki",
+  "cylinder": "Mezür",
+  "templates": "Şablonlar",
+  "filtration": "Yerçekimiyle süzme",
+  "titration": "Asit-baz titrasyonu",
+  "undo": "Geri al",
+  "redo": "Yinele",
+  "clear": "Çizimi temizle",
+  "download": "SVG indir",
+  "board": "Laboratuvar düzeneği çizim alanı",
+  "hint": "Malzeme ekleyin ve sürükleyerek yerleştirin. Bir parçayı etiketlemek veya döndürmek için seçin.",
+  "keyboardHint": "Klavye odağındaki parçayı ok tuşlarıyla taşıyın. Parçayı kaldırmak için Delete tuşuna basın.",
+  "label": "Etiket",
+  "rotate": "90° döndür",
+  "remove": "Kaldır",
+  "article": {
+    "drawTitle": "Kimya deney düzeneği çizin",
+    "drawBody": "Malzemeler bölümünden beher, erlenmayer, büret, süzme hunisi, statif veya başka bir araç ekleyin. Parçaları yerlerine taşıyın. Döndürmek veya etiket eklemek istediğiniz parçayı seçin. Etiketleri, malzemelerin adlarını yazmak veya düzeneğin bölümlerini belirtmek için kullanabilirsiniz. Geri al düğmesiyle düzenlemeleri birer birer geri alın.",
+    "templatesTitle": "Süzme veya titrasyon şablonuyla başlayın",
+    "templatesBody": "Yerçekimiyle süzme şablonunda huni, süzüntünün toplandığı erlenmayerin üzerinde durur. Asit-baz titrasyonu şablonunda büret, erlenmayerin üzerine kıskaçla sabitlenmiştir. Her iki çizimde de parçaların yerini değiştirebilir, malzemeleri kaldırabilir ve etiketleri düzenleyebilirsiniz.",
+    "downloadTitle": "Deney raporu veya çalışma kâğıdı için SVG olarak dışa aktarın",
+    "downloadBody": "Düzenek çizimini bir rapora, sunuma veya çalışma kâğıdına eklemek için SVG olarak indirin. SVG biçimi, çizimin boyutu değişse de çizgileri ve yazıları net tutar. Arka plan saydamdır. Çizim ve dışa aktarma işlemleri tarayıcınızda gerçekleşir."
+  }
+}

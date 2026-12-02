@@ -389,6 +389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "diagram",
+    name: "BPMN 편집기",
+    slug: "bpmn-editor",
+  },
+  {
+    category: "diagram",
     name: "BPMN PDF 변환기",
     slug: "bpmn-to-pdf-converter",
   },
@@ -503,6 +508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "화학 실험 장치도 그리기",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "체스 보드 편집기 (FEN / PGN)",
     slug: "chess-board-editor",
@@ -546,6 +556,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Chmod 계산기",
     slug: "chmod-calculator",
+  },
+  {
+    category: "music",
+    name: "코드 진행 편집기",
+    slug: "chord-progression-builder",
   },
   {
     category: "music",
@@ -761,6 +776,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "불량 화소 테스트",
     slug: "dead-pixel-test",
+  },
+  {
+    category: "diagram",
+    name: "의존 구문 트리 편집기",
+    slug: "dependency-tree-editor",
   },
   {
     category: "image",
@@ -1151,6 +1171,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GeoPackage 뷰어",
     slug: "geopackage-viewer",
+  },
+  {
+    category: "geo",
+    name: "GeoTIFF 자르기",
+    slug: "geotiff-cropper",
   },
   {
     category: "geo",
@@ -1728,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "카르노 맵 간소화 도구",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "Keccak 해시 텍스트 또는 파일",
     slug: "keccak-hash-text-or-file",
@@ -1741,6 +1771,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "KML ↔ GeoJSON 변환기",
     slug: "kml-geojson-converter",
+  },
+  {
+    category: "image",
+    name: "대바늘뜨기·코바늘 방안뜨기 도안 만들기",
+    slug: "knitting-crochet-chart-maker",
   },
   {
     category: "text",
@@ -2233,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofd-viewer",
   },
   {
+    category: "document",
+    name: "Office 파일에서 미디어 추출",
+    slug: "office-media-extractor",
+  },
+  {
     category: "music",
     name: "온라인 피아노",
     slug: "online-piano",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF 소유자 비밀번호 제거",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "pdf",
+    name: "PDF 페이지 크기 변경",
+    slug: "resize-pdf-pages",
   },
   {
     category: "network",
@@ -3316,6 +3361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 인증서 체인 분석기",
     slug: "x509-certificate-chain-analyzer",
+  },
+  {
+    category: "misc",
+    name: "샹치(중국 장기) 판 편집기",
+    slug: "xiangqi-board-editor",
   },
   {
     category: "spreadsheet",

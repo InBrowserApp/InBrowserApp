@@ -12,7 +12,7 @@ import {
 import { Folder, Scan, Workflow, ZoomIn, ZoomOut } from "@workspace/ui/icons"
 import type { PdfPageSizeLabels } from "@workspace/ui/components/tool/pdf-page-size-select"
 import { DiagramDownloads } from "./diagram-downloads"
-import example from "./example.bpmn?raw"
+import example from "./example"
 
 import "bpmn-js/dist/assets/diagram-js.css"
 import "bpmn-js/dist/assets/bpmn-js.css"

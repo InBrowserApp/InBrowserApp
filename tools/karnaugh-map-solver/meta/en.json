@@ -1,0 +1,4 @@
+{
+  "name": "Karnaugh Map Solver",
+  "description": "Edit a truth table or Karnaugh map for two to four variables. Group 0s, 1s, and don't-cares to find and copy the minimal SOP or POS Boolean expression."
+}

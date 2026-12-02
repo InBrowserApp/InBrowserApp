@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Choose an Office file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop it here",
+  "reading": "Reading embedded media…",
+  "failed": "Could not open this file. Choose an unencrypted DOCX, PPTX, or XLSX file.",
+  "noMedia": "This file contains no embedded images, audio, or video.",
+  "results": "Embedded media ({count})",
+  "download": "Download",
+  "downloadFile": "Download {name}",
+  "downloadAll": "Download all as ZIP",
+  "preparingZip": "Preparing ZIP…",
+  "zipFailed": "Could not create the ZIP. You can still download the files individually.",
+  "image": "Image",
+  "audio": "Audio",
+  "video": "Video"
+}

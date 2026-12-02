@@ -21,7 +21,10 @@ import {
 } from "@workspace/ui/icons"
 import { Preview } from "./preview"
 import type english from "./messages/en.json"
-import type { RasterDetails, RasterPreview } from "./raster"
+import type {
+  RasterDetails,
+  RasterPreview,
+} from "@workspace/geospatial/geotiff"
 
 export type Messages = { readonly [Key in keyof typeof english]: string }
 

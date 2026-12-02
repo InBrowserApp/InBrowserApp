@@ -1,0 +1,4 @@
+{
+  "name": "Penyunting Pohon Kebergantungan",
+  "description": "Lukis dan sunting pohon kebergantungan bagi sesuatu ayat. Tetapkan token induk dan hubungan bagi setiap token, pratonton anak panah berlabel dan eksport sebagai SVG atau CoNLL-U."
+}

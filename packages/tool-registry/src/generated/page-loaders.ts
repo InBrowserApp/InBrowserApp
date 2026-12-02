@@ -104,6 +104,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/blake3-hash-text-or-file/page"),
   "bluetooth-le-explorer": () => import("@tool/bluetooth-le-explorer/page"),
   "bpm-detector": () => import("@tool/bpm-detector/page"),
+  "bpmn-editor": () => import("@tool/bpmn-editor/page"),
   "bpmn-to-pdf-converter": () => import("@tool/bpmn-to-pdf-converter/page"),
   "bpmn-viewer": () => import("@tool/bpmn-viewer/page"),
   "browser-media-codec-test": () =>
@@ -134,6 +135,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/chemical-equation-editor/page"),
   "chemical-structure-editor": () =>
     import("@tool/chemical-structure-editor/page"),
+  "chemistry-lab-diagram-maker": () =>
+    import("@tool/chemistry-lab-diagram-maker/page"),
   "chess-board-editor": () => import("@tool/chess-board-editor/page"),
   "chinese-lunar-calendar-converter": () =>
     import("@tool/chinese-lunar-calendar-converter/page"),
@@ -145,6 +148,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "chm-to-pdf-converter": () => import("@tool/chm-to-pdf-converter/page"),
   "chm-viewer": () => import("@tool/chm-viewer/page"),
   "chmod-calculator": () => import("@tool/chmod-calculator/page"),
+  "chord-progression-builder": () =>
+    import("@tool/chord-progression-builder/page"),
   "chromatic-tuner": () => import("@tool/chromatic-tuner/page"),
   "cidr-parser": () => import("@tool/cidr-parser/page"),
   "cidrs-merger-excluder": () => import("@tool/cidrs-merger-excluder/page"),
@@ -200,6 +205,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "date-age-calculator": () => import("@tool/date-age-calculator/page"),
   "dc-circuit-lab": () => import("@tool/dc-circuit-lab/page"),
   "dead-pixel-test": () => import("@tool/dead-pixel-test/page"),
+  "dependency-tree-editor": () => import("@tool/dependency-tree-editor/page"),
   "depth-of-field-simulator": () =>
     import("@tool/depth-of-field-simulator/page"),
   "device-information": () => import("@tool/device-information/page"),
@@ -293,6 +299,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "geopackage-geojson-converter": () =>
     import("@tool/geopackage-geojson-converter/page"),
   "geopackage-viewer": () => import("@tool/geopackage-viewer/page"),
+  "geotiff-cropper": () => import("@tool/geotiff-cropper/page"),
   "geotiff-viewer": () => import("@tool/geotiff-viewer/page"),
   "gif-compressor": () => import("@tool/gif-compressor/page"),
   "gif-maker": () => import("@tool/gif-maker/page"),
@@ -423,10 +430,13 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "jwt-decoder-verifier": () => import("@tool/jwt-decoder-verifier/page"),
   "jwt-signer": () => import("@tool/jwt-signer/page"),
   "kana-romaji-converter": () => import("@tool/kana-romaji-converter/page"),
+  "karnaugh-map-solver": () => import("@tool/karnaugh-map-solver/page"),
   "keccak-hash-text-or-file": () =>
     import("@tool/keccak-hash-text-or-file/page"),
   "keyboard-tester": () => import("@tool/keyboard-tester/page"),
   "kml-geojson-converter": () => import("@tool/kml-geojson-converter/page"),
+  "knitting-crochet-chart-maker": () =>
+    import("@tool/knitting-crochet-chart-maker/page"),
   "korean-romanization": () => import("@tool/korean-romanization/page"),
   "ksuid-generator": () => import("@tool/ksuid-generator/page"),
   "kubernetes-yaml-validator": () =>
@@ -556,6 +566,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "odt-viewer": () => import("@tool/odt-viewer/page"),
   "ofd-to-pdf-converter": () => import("@tool/ofd-to-pdf-converter/page"),
   "ofd-viewer": () => import("@tool/ofd-viewer/page"),
+  "office-media-extractor": () => import("@tool/office-media-extractor/page"),
   "online-piano": () => import("@tool/online-piano/page"),
   "openapi-diff": () => import("@tool/openapi-diff/page"),
   "openapi-to-typescript-converter": () =>
@@ -643,6 +654,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "regex-tester-replacer": () => import("@tool/regex-tester-replacer/page"),
   "remove-pdf-owner-password": () =>
     import("@tool/remove-pdf-owner-password/page"),
+  "resize-pdf-pages": () => import("@tool/resize-pdf-pages/page"),
   "reverse-ip-lookup": () => import("@tool/reverse-ip-lookup/page"),
   "rich-text-cleaner": () => import("@tool/rich-text-cleaner/page"),
   "ripemd128-hash-text-or-file": () =>
@@ -829,6 +841,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "wps-viewer": () => import("@tool/wps-viewer/page"),
   "x509-certificate-chain-analyzer": () =>
     import("@tool/x509-certificate-chain-analyzer/page"),
+  "xiangqi-board-editor": () => import("@tool/xiangqi-board-editor/page"),
   "xls-to-xlsx-converter": () => import("@tool/xls-to-xlsx-converter/page"),
   "xlsx-to-ods-converter": () => import("@tool/xlsx-to-ods-converter/page"),
   "xlsx-viewer": () => import("@tool/xlsx-viewer/page"),

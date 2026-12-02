@@ -1,0 +1,22 @@
+{
+  "variables": "Variabler",
+  "form": "Uttrykksform",
+  "sop": "Sum av produkter",
+  "pos": "Produkt av summer",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "undo": "Angre",
+  "result": "Forenklet uttrykk",
+  "map": "Karnaugh-diagram",
+  "table": "Sannhetstabell",
+  "cycle": "Velg en utgangsverdi for å veksle mellom 0, 1 og X (valgfri verdi).",
+  "groups": "Grupper",
+  "groupRows": "Fremhevede rader",
+  "group": "Merk gruppen {term}",
+  "output": "Utgang",
+  "cell": "Rad {index}, utgangsverdi {value}",
+  "dontCare": "X (valgfri verdi)",
+  "copy": "Kopier uttrykk",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

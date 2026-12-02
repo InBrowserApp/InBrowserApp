@@ -7086,6 +7086,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bpmn-editor",
+    language: "ar",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "de",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "en",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "es",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "fr",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "he",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "hi",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "id",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "it",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "ja",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "ko",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "ms",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "nl",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "no",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "pl",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "pt",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "ru",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "sv",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "th",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "tr",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "vi",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "bpmn-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "bpmn-to-pdf-converter",
     language: "ar",
   },
@@ -9202,6 +9294,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chemistry-lab-diagram-maker",
+    language: "ar",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "de",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "en",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "es",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "fr",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "he",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "hi",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "id",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "it",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "ja",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "ko",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "ms",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "nl",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "no",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "pl",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "pt",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "ru",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "sv",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "th",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "tr",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "vi",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "chemistry-lab-diagram-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "chess-board-editor",
     language: "ar",
   },
@@ -10027,6 +10211,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "chmod-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "ar",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "de",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "en",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "es",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "fr",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "he",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "hi",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "id",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "it",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "ja",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "ko",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "ms",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "nl",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "no",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "pl",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "pt",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "ru",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "sv",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "th",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "tr",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "vi",
+  },
+  {
+    slug: "chord-progression-builder",
+    language: "zh-CN",
+  },
+  {
+    slug: "chord-progression-builder",
     language: "zh-TW",
   },
   {
@@ -13983,6 +14259,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "dead-pixel-test",
+    language: "zh-TW",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ar",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "de",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "en",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "es",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "fr",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "he",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "hi",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "id",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "it",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ja",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ko",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ms",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "nl",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "no",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "pl",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "pt",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "ru",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "sv",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "th",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "tr",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "vi",
+  },
+  {
+    slug: "dependency-tree-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "dependency-tree-editor",
     language: "zh-TW",
   },
   {
@@ -21159,6 +21527,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "geopackage-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "ar",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "de",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "en",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "es",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "fr",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "he",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "hi",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "id",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "it",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "ja",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "ko",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "ms",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "nl",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "no",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "pl",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "pt",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "ru",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "sv",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "th",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "tr",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "vi",
+  },
+  {
+    slug: "geotiff-cropper",
+    language: "zh-CN",
+  },
+  {
+    slug: "geotiff-cropper",
     language: "zh-TW",
   },
   {
@@ -31742,6 +32202,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "karnaugh-map-solver",
+    language: "ar",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "de",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "en",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "es",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "fr",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "he",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "hi",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "id",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "it",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "ja",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "ko",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "ms",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "nl",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "no",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "pl",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "pt",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "ru",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "sv",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "th",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "tr",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "vi",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "zh-CN",
+  },
+  {
+    slug: "karnaugh-map-solver",
+    language: "zh-TW",
+  },
+  {
     slug: "keccak-hash-text-or-file",
     language: "ar",
   },
@@ -32015,6 +32567,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "kml-geojson-converter",
+    language: "zh-TW",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "knitting-crochet-chart-maker",
     language: "zh-TW",
   },
   {
@@ -41034,6 +41678,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "office-media-extractor",
+    language: "ar",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "de",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "en",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "es",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "fr",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "he",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "hi",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "id",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "it",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "ja",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "ko",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "ms",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "nl",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "no",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "pl",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "pt",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "ru",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "sv",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "th",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "tr",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "vi",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "office-media-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "online-piano",
     language: "ar",
   },
@@ -47563,6 +48299,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "remove-pdf-owner-password",
+    language: "zh-TW",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "ar",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "de",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "en",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "es",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "fr",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "he",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "hi",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "id",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "it",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "ja",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "ko",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "ms",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "nl",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "no",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "pl",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "pt",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "ru",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "sv",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "th",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "tr",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "vi",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "zh-CN",
+  },
+  {
+    slug: "resize-pdf-pages",
     language: "zh-TW",
   },
   {
@@ -60995,6 +61823,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "x509-certificate-chain-analyzer",
+    language: "zh-TW",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "ar",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "de",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "en",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "es",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "fr",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "he",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "hi",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "id",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "it",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "ja",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "ko",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "ms",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "nl",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "no",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "pl",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "pt",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "ru",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "sv",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "th",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "tr",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "vi",
+  },
+  {
+    slug: "xiangqi-board-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "xiangqi-board-editor",
     language: "zh-TW",
   },
   {

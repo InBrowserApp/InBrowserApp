@@ -1,0 +1,17 @@
+{
+  "chooseFile": "選擇 Office 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖曳至此",
+  "reading": "正在讀取內嵌媒體…",
+  "failed": "無法開啟此檔案。請選擇未加密的 DOCX、PPTX 或 XLSX 檔案。",
+  "noMedia": "此檔案沒有內嵌的圖片、音訊或影片。",
+  "results": "內嵌媒體（{count}）",
+  "download": "下載",
+  "downloadFile": "下載 {name}",
+  "downloadAll": "全部下載為 ZIP",
+  "preparingZip": "正在準備 ZIP…",
+  "zipFailed": "無法建立 ZIP。你仍可個別下載檔案。",
+  "image": "圖片",
+  "audio": "音訊",
+  "video": "影片"
+}
