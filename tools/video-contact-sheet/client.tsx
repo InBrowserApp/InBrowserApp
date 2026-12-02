@@ -15,7 +15,7 @@ import {
   SelectValue,
 } from "@workspace/ui/components/ui/select"
 import { Switch } from "@workspace/ui/components/ui/switch"
-import { Download, Film } from "@workspace/ui/icons"
+import { Download, Film, Maximize2 } from "@workspace/ui/icons"
 import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 import { grids } from "./layout"
 import type { Settings } from "./layout"
@@ -57,8 +57,8 @@ export default function VideoContactSheet({
       <FileDropPicker
         name={source?.file.name ?? ""}
         compactName
-        accept="video/*,.mp4,.m4v,.webm,.mov,.ogv,.mkv"
-        formats="MP4 · WebM · MOV"
+        accept=".mp4,.m4v,.webm,.mov,.mkv,video/mp4,video/webm,video/quicktime,video/x-matroska"
+        formats="MP4 · WebM · MOV · MKV"
         icon={Film}
         labels={m}
         onFile={(file) =>
@@ -101,6 +101,7 @@ export default function VideoContactSheet({
                 </FieldLabel>
                 <Switch
                   id={timestampsId}
+                  dir="ltr"
                   checked={settings.timestamps}
                   onCheckedChange={(timestamps) =>
                     setSettings((current) => ({ ...current, timestamps }))
@@ -207,13 +208,25 @@ function Preview({
           </Alert>
         )}
         {ready && (
-          <img
-            src={url}
-            width={sheet.width}
-            height={sheet.height}
-            alt={m.image}
-            className="mx-auto h-auto max-h-[38rem] w-auto max-w-full rounded-md object-contain"
-          />
+          <a
+            href={url}
+            target="_blank"
+            rel="noopener"
+            aria-label={m.openPreview}
+            title={m.openPreview}
+            className="relative mx-auto w-fit max-w-full cursor-zoom-in rounded-md focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+          >
+            <img
+              src={url}
+              width={sheet.width}
+              height={sheet.height}
+              alt={m.image}
+              className="h-auto max-h-[38rem] w-auto max-w-full rounded-md object-contain"
+            />
+            <span className="absolute end-2 top-2 rounded-md bg-background/90 p-2 shadow-sm">
+              <Maximize2 aria-hidden="true" className="size-4" />
+            </span>
+          </a>
         )}
       </ToolPanelCardContent>
     </ToolPanelCard>

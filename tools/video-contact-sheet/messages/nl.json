@@ -8,6 +8,7 @@
   "working": "Contactblad maken…",
   "preview": "Voorbeeld van het contactblad",
   "image": "Raster met videoframes",
+  "openPreview": "Open het voorbeeld op ware grootte",
   "ready": "Contactblad klaar",
   "download": "PNG downloaden",
   "failed": "Het contactblad kon niet worden gemaakt. Kies een MP4, WebM of ander videobestand dat je browser kan afspelen."

@@ -10,4 +10,4 @@
 
 ## Định dạng video và xử lý trên thiết bị
 
-Hãy thử với video MP4 hoặc WebM. MOV và các định dạng khác cũng dùng được nếu trình duyệt hỗ trợ codec video của tệp. Video và ảnh PNG luôn ở trên thiết bị của bạn. Để lưu từng ảnh tại các mốc cụ thể hoặc tải dưới dạng ZIP, hãy dùng **Trình trích xuất khung hình từ video**.
+Hãy thử với video MP4 hoặc WebM. Bạn cũng có thể dùng MOV và MKV nếu trình duyệt giải mã được luồng video. Video và ảnh PNG luôn ở trên thiết bị của bạn. Để lưu từng ảnh tại các mốc cụ thể hoặc tải dưới dạng ZIP, hãy dùng **Trình trích xuất khung hình từ video**.

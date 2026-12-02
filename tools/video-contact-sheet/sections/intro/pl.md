@@ -10,4 +10,4 @@ Siatka klatek, nazywana też stykówką wideo, pokazuje kilka scen na jednym obr
 
 ## Formaty wideo i przetwarzanie na urządzeniu
 
-Zacznij od pliku MP4 lub WebM. Pliki MOV i inne formaty działają, jeśli przeglądarka obsługuje użyty kodek wideo. Plik wideo i obraz PNG pozostają na tym urządzeniu. Aby zapisać klatki z wybranych momentów jako osobne obrazy lub archiwum ZIP, użyj narzędzia **Wyodrębnianie klatek wideo**.
+Zacznij od pliku MP4 lub WebM. Pliki MOV i MKV też działają, jeśli przeglądarka potrafi zdekodować ścieżkę wideo. Plik wideo i obraz PNG pozostają na tym urządzeniu. Aby zapisać klatki z wybranych momentów jako osobne obrazy lub archiwum ZIP, użyj narzędzia **Wyodrębnianie klatek wideo**.

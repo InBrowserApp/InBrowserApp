@@ -10,4 +10,4 @@ Une planche contact réunit plusieurs scènes sur une page. Elle permet de parco
 
 ## Formats vidéo et traitement sur votre appareil
 
-Les formats MP4 et WebM sont de bons choix pour commencer. Les fichiers MOV et les autres formats fonctionnent si votre navigateur peut lire le codec vidéo. Votre vidéo et le fichier PNG restent sur votre appareil. Pour enregistrer des images individuelles à des instants précis ou dans un ZIP, utilisez **Extracteur d’images vidéo**.
+Les formats MP4 et WebM sont de bons choix pour commencer. Les fichiers MOV et MKV fonctionnent également si votre navigateur peut décoder la piste vidéo. Votre vidéo et le fichier PNG restent sur votre appareil. Pour enregistrer des images individuelles à des instants précis ou dans un ZIP, utilisez **Extracteur d’images vidéo**.

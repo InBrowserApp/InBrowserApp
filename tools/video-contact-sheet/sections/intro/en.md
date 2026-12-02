@@ -10,4 +10,4 @@ A video contact sheet puts several scenes on one page. Use it to skim a recordin
 
 ## Video formats and local processing
 
-MP4 and WebM are good starting points. MOV and other formats work when your browser can play the video codec. Your video and PNG stay on your device. To save individual images at specific moments or as a ZIP, use the related **Video Frame Extractor**.
+MP4 and WebM are good starting points. MOV and MKV also work when your browser can decode the video track. Your video and PNG stay on your device. To save individual images at specific moments or as a ZIP, use the related **Video Frame Extractor**.

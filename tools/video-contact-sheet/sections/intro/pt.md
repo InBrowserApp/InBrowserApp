@@ -10,4 +10,4 @@ Uma folha de contato reúne várias cenas em uma página. Use-a para revisar rap
 
 ## Formatos de vídeo e processamento local
 
-MP4 e WebM são boas opções para começar. Arquivos MOV e de outros formatos funcionam quando o navegador consegue reproduzir o codec de vídeo. Seu vídeo e o PNG permanecem no seu dispositivo. Para salvar imagens individuais em momentos específicos ou em um arquivo ZIP, use **Extrator de quadros de vídeo**.
+MP4 e WebM são boas opções para começar. Arquivos MOV e MKV também funcionam quando o navegador consegue decodificar a faixa de vídeo. Seu vídeo e o PNG permanecem no seu dispositivo. Para salvar imagens individuais em momentos específicos ou em um arquivo ZIP, use **Extrator de quadros de vídeo**.

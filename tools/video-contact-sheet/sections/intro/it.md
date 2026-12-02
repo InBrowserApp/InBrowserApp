@@ -10,4 +10,4 @@ Un provino a contatto raccoglie più scene su una pagina. Usalo per rivedere rap
 
 ## Formati video ed elaborazione locale
 
-Puoi iniziare con un file MP4 o WebM. I file MOV e di altri formati funzionano se il browser può riprodurre il codec video. Il video e il PNG rimangono sul tuo dispositivo. Per salvare immagini singole in punti precisi o in un archivio ZIP, usa **Estrattore di fotogrammi video**.
+Puoi iniziare con un file MP4 o WebM. Anche i file MOV e MKV funzionano se il browser riesce a decodificare la traccia video. Il video e il PNG rimangono sul tuo dispositivo. Per salvare immagini singole in punti precisi o in un archivio ZIP, usa **Estrattore di fotogrammi video**.

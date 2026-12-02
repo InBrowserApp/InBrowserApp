@@ -10,4 +10,4 @@ En kontaktkarta visar flera bildrutor från videon på en sida. Med den kan du �
 
 ## Videoformat och lokal bearbetning
 
-Prova gärna MP4 eller WebM i första hand. MOV och andra format fungerar om webbläsaren stöder videokodeken. Videon och PNG-bilden stannar på enheten. Använd **Extrahera bildrutor från video** för att spara bilder vid valda tidpunkter, enskilt eller tillsammans i en ZIP-fil.
+Prova gärna MP4 eller WebM i första hand. MOV och MKV fungerar också om webbläsaren kan avkoda videospåret. Videon och PNG-bilden stannar på enheten. Använd **Extrahera bildrutor från video** för att spara bilder vid valda tidpunkter, enskilt eller tillsammans i en ZIP-fil.

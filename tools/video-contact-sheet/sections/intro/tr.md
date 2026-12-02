@@ -10,4 +10,4 @@ Izgara, videonun farklı anlarından alınan kareleri tek bir görüntüde topla
 
 ## Video biçimleri ve cihazda işleme
 
-MP4 ve WebM iyi bir başlangıçtır. Tarayıcınız videoyu oynatabiliyorsa MOV ve diğer biçimleri de kullanabilirsiniz. Video ve PNG dosyası cihazınızda kalır. Belirli anlara ait kareleri ayrı görüntüler olarak kaydetmek veya bir ZIP dosyasında indirmek için **Videodan Kare Çıkarma** aracını kullanın.
+MP4 ve WebM iyi bir başlangıçtır. Tarayıcınız video izinin kodekini destekliyorsa MOV ve MKV dosyalarını da kullanabilirsiniz. Video ve PNG dosyası cihazınızda kalır. Belirli anlara ait kareleri ayrı görüntüler olarak kaydetmek veya bir ZIP dosyasında indirmek için **Videodan Kare Çıkarma** aracını kullanın.

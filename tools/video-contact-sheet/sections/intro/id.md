@@ -10,4 +10,4 @@ Kisi thumbnail menampilkan beberapa adegan dalam satu gambar. Gunakan kisi untuk
 
 ## Format video dan pemrosesan di perangkat
 
-Coba gunakan MP4 atau WebM. MOV dan format lain juga bisa digunakan jika browser Anda mendukung kodek videonya. Video dan PNG tetap di perangkat Anda. Untuk menyimpan gambar satu per satu pada waktu tertentu atau mengunduhnya sebagai ZIP, gunakan **Pengekstrak Bingkai Video**.
+Coba gunakan MP4 atau WebM. File MOV dan MKV juga bisa digunakan jika browser Anda dapat mendekode trek videonya. Video dan PNG tetap di perangkat Anda. Untuk menyimpan gambar satu per satu pada waktu tertentu atau mengunduhnya sebagai ZIP, gunakan **Pengekstrak Bingkai Video**.

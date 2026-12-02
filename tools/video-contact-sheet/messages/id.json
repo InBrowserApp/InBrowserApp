@@ -8,6 +8,7 @@
   "working": "Membuat kisi thumbnail…",
   "preview": "Pratinjau kisi thumbnail",
   "image": "Kisi bingkai yang diambil dari video",
+  "openPreview": "Buka pratinjau ukuran penuh",
   "ready": "Kisi thumbnail siap diunduh",
   "download": "Unduh PNG",
   "failed": "Kisi thumbnail tidak dapat dibuat. Pilih MP4, WebM, atau video lain yang bisa diputar di browser Anda."

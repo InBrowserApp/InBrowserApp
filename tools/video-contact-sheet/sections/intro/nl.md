@@ -10,4 +10,4 @@ Op een videocontactblad zie je verschillende beelden op één pagina. Zo kun je 
 
 ## Videoformaten en lokale verwerking
 
-Probeer om te beginnen MP4 of WebM. MOV en andere formaten werken als je browser de videocodec ondersteunt. Je video en PNG blijven op je apparaat. Gebruik **Videoframes extraheren** om beelden op precieze tijdstippen afzonderlijk of samen als ZIP op te slaan.
+Probeer om te beginnen MP4 of WebM. MOV en MKV werken ook als je browser het videospoor kan decoderen. Je video en PNG blijven op je apparaat. Gebruik **Videoframes extraheren** om beelden op precieze tijdstippen afzonderlijk of samen als ZIP op te slaan.

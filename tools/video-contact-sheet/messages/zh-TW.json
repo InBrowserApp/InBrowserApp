@@ -8,6 +8,7 @@
   "working": "正在產生影片拼圖…",
   "preview": "拼圖預覽",
   "image": "由影片影格組成的縮圖拼圖",
+  "openPreview": "開啟原尺寸預覽",
   "ready": "影片拼圖已產生",
   "download": "下載 PNG",
   "failed": "無法產生拼圖。請試試瀏覽器能播放的 MP4、WebM 或其他影片。"

@@ -10,4 +10,4 @@ Et kontaktark viser flere stillbilder fra videoen på én side. Bruk det til å 
 
 ## Videoformater og lokal behandling
 
-Prøv gjerne MP4 eller WebM først. MOV og andre formater fungerer hvis nettleseren støtter videokodeken. Videoen og PNG-bildet blir værende på enheten din. Med **Stillbilder fra video** kan du lagre bilder fra valgte tidspunkter enkeltvis eller samlet i en ZIP-fil.
+Prøv gjerne MP4 eller WebM først. MOV og MKV fungerer også hvis nettleseren kan dekode videosporet. Videoen og PNG-bildet blir værende på enheten din. Med **Stillbilder fra video** kan du lagre bilder fra valgte tidspunkter enkeltvis eller samlet i en ZIP-fil.

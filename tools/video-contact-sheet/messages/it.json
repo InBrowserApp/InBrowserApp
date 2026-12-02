@@ -8,6 +8,7 @@
   "working": "Creazione del provino a contatto…",
   "preview": "Anteprima del provino a contatto",
   "image": "Griglia di fotogrammi estratti dal video",
+  "openPreview": "Apri l’anteprima a grandezza naturale",
   "ready": "Provino a contatto pronto",
   "download": "Scarica PNG",
   "failed": "Impossibile creare il provino a contatto. Scegli un video MP4, WebM o un altro video che il tuo browser può riprodurre."

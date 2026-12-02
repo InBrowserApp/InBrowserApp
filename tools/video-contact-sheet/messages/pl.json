@@ -8,6 +8,7 @@
   "working": "Tworzenie siatki klatek…",
   "preview": "Podgląd siatki klatek",
   "image": "Siatka klatek z różnych fragmentów filmu",
+  "openPreview": "Otwórz podgląd w pełnym rozmiarze",
   "ready": "Siatka klatek jest gotowa",
   "download": "Pobierz PNG",
   "failed": "Nie udało się utworzyć siatki klatek. Wybierz plik MP4, WebM lub inny plik wideo, który można odtworzyć w przeglądarce."

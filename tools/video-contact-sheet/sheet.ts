@@ -1,5 +1,13 @@
 import { canvasBlob } from "@workspace/raster-image/browser-canvas"
-import { seekVideo, waitForVideo } from "@workspace/raster-image/video"
+import {
+  BlobSource,
+  CanvasSink,
+  Input,
+  MATROSKA,
+  MP4,
+  QTFF,
+  WEBM,
+} from "mediabunny"
 import { sampleTimes, sheetLayout, timestamp } from "./layout"
 import type { Settings } from "./layout"
 
@@ -12,24 +20,27 @@ export async function renderContactSheet(
   onFrame: (done: number) => void
 ): Promise<Sheet> {
   signal.throwIfAborted()
-  const video = document.createElement("video")
-  video.preload = "auto"
-  video.muted = true
-  video.playsInline = true
+  const input = new Input({
+    source: new BlobSource(file),
+    formats: [MP4, WEBM, QTFF, MATROSKA],
+  })
+  const dispose = () => input.dispose()
+  signal.addEventListener("abort", dispose, { once: true })
   const canvas = document.createElement("canvas")
-  const source = URL.createObjectURL(file)
 
   try {
-    video.src = source
-    await waitForVideo(video, "loadedmetadata", signal)
-    const { duration, videoWidth, videoHeight } = video
-    if (
-      !Number.isFinite(duration) ||
-      duration <= 0 ||
-      !videoWidth ||
-      !videoHeight
-    )
+    const track = await input.getPrimaryVideoTrack()
+    if (!track || !(await track.canDecode()))
       throw new Error("A playable video track is required")
+    const [firstTimestamp, end, videoWidth, videoHeight] = await Promise.all([
+      track.getFirstTimestamp(),
+      track.computeDuration(),
+      track.getDisplayWidth(),
+      track.getDisplayHeight(),
+    ])
+    const start = Math.max(0, firstTimestamp)
+    if (!(end > start) || !Number.isFinite(end))
+      throw new Error("The video track has no usable duration")
 
     const { width, height, frameWidth, frameHeight, cells } = sheetLayout(
       videoWidth,
@@ -49,34 +60,36 @@ export async function renderContactSheet(
     context.textAlign = "left"
     context.textBaseline = "middle"
 
-    const times = sampleTimes(duration, cells.length)
-    for (const [index, cell] of cells.entries()) {
-      const time = times[index]!
-      await seekVideo(video, time, signal)
+    const times = sampleTimes(end - start, cells.length).map(
+      (time) => start + time
+    )
+    const frames = new CanvasSink(track, {
+      width: frameWidth,
+      height: frameHeight,
+      fit: "fill",
+      poolSize: 1,
+    })
+    let index = 0
+    for await (const frame of frames.canvasesAtTimestamps(times)) {
       signal.throwIfAborted()
-      context.drawImage(
-        video,
-        cell.frameLeft,
-        cell.top,
-        frameWidth,
-        frameHeight
-      )
+      if (!frame) throw new Error("Could not read a video frame")
+      const cell = cells[index]!
+      context.drawImage(frame.canvas, cell.frameLeft, cell.top)
       if (settings.timestamps)
         context.fillText(
-          timestamp(time),
+          timestamp(times[index]!),
           cell.left,
           cell.top + frameHeight + 12
         )
-      onFrame(index + 1)
+      onFrame(++index)
     }
     const blob = await canvasBlob(canvas, "image/png", 1)
     signal.throwIfAborted()
     if (!blob) throw new Error("PNG encoding failed")
     return { blob, width, height }
   } finally {
-    video.removeAttribute("src")
-    video.load()
-    URL.revokeObjectURL(source)
+    signal.removeEventListener("abort", dispose)
+    dispose()
     canvas.width = canvas.height = 0
   }
 }

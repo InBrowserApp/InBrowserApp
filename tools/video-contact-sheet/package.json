@@ -10,7 +10,8 @@
   "dependencies": {
     "@workspace/raster-image": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*"
+    "@workspace/ui": "workspace:*",
+    "mediabunny": "catalog:"
   },
   "peerDependencies": {
     "astro": "catalog:",

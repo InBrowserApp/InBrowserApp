@@ -10,4 +10,4 @@ Helaian indeks video menghimpunkan beberapa babak dalam satu imej. Gunakannya un
 
 ## Format video dan pemprosesan pada peranti
 
-Cuba gunakan MP4 atau WebM. MOV dan format lain juga boleh digunakan jika pelayar anda menyokong kodek video tersebut. Video dan PNG kekal pada peranti anda. Untuk menyimpan imej satu demi satu pada masa tertentu atau memuat turunnya sebagai ZIP, gunakan **Pengekstrak Bingkai Video**.
+Cuba gunakan MP4 atau WebM. Fail MOV dan MKV juga berfungsi jika pelayar anda dapat menyahkod trek video. Video dan PNG kekal pada peranti anda. Untuk menyimpan imej satu demi satu pada masa tertentu atau memuat turunnya sebagai ZIP, gunakan **Pengekstrak Bingkai Video**.

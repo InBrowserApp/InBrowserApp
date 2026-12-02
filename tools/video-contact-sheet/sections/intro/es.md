@@ -10,4 +10,4 @@ Una hoja de contactos reúne varias escenas en una página. Úsala para revisar 
 
 ## Formatos de video y procesamiento local
 
-MP4 y WebM son buenas opciones para empezar. Los archivos MOV y otros formatos funcionan si tu navegador puede reproducir el códec del video. Tu video y el PNG permanecen en tu dispositivo. Para guardar imágenes individuales en momentos concretos o agruparlas en un ZIP, usa **Extractor de fotogramas de video**.
+MP4 y WebM son buenas opciones para empezar. Los archivos MOV y MKV también funcionan si tu navegador puede decodificar la pista de video. Tu video y el PNG permanecen en tu dispositivo. Para guardar imágenes individuales en momentos concretos o agruparlas en un ZIP, usa **Extractor de fotogramas de video**.

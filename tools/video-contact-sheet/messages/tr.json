@@ -8,6 +8,7 @@
   "working": "Küçük resim ızgarası oluşturuluyor…",
   "preview": "Küçük resim ızgarası önizlemesi",
   "image": "Videodan eşit aralıklarla alınan karelerin ızgarası",
+  "openPreview": "Önizlemeyi tam boyutta aç",
   "ready": "Küçük resim ızgarası hazır",
   "download": "PNG indir",
   "failed": "Küçük resim ızgarası oluşturulamadı. Tarayıcınızın oynatabildiği bir MP4, WebM veya başka bir video seçin."

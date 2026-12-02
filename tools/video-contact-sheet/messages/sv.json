@@ -8,6 +8,7 @@
   "working": "Skapar kontaktkarta…",
   "preview": "Förhandsvisning av kontaktkartan",
   "image": "Rutnät med bildrutor från videon",
+  "openPreview": "Öppna förhandsvisning i full storlek",
   "ready": "Kontaktkartan är klar",
   "download": "Ladda ned PNG",
   "failed": "Det gick inte att skapa kontaktkartan. Välj en MP4-, WebM- eller annan videofil som kan spelas upp i webbläsaren."

@@ -10,4 +10,4 @@ Ein Video-Kontaktabzug zeigt mehrere Einzelbilder auf einer Seite. Damit kannst 
 
 ## Videoformate und lokale Verarbeitung
 
-Beginne am besten mit MP4 oder WebM. MOV und andere Formate funktionieren, wenn dein Browser den Videocodec unterstützt. Video und PNG bleiben auf deinem Gerät. Mit **Video-Einzelbilder extrahieren** kannst du Bilder an bestimmten Stellen einzeln oder gemeinsam als ZIP speichern.
+Beginne am besten mit MP4 oder WebM. MOV und MKV funktionieren ebenfalls, wenn dein Browser die Videospur decodieren kann. Video und PNG bleiben auf deinem Gerät. Mit **Video-Einzelbilder extrahieren** kannst du Bilder an bestimmten Stellen einzeln oder gemeinsam als ZIP speichern.

@@ -8,6 +8,7 @@
   "working": "Đang tạo ảnh ghép…",
   "preview": "Xem trước ảnh ghép",
   "image": "Lưới các khung hình lấy từ nhiều đoạn của video",
+  "openPreview": "Mở bản xem trước ở kích thước đầy đủ",
   "ready": "Ảnh ghép đã sẵn sàng",
   "download": "Tải PNG",
   "failed": "Không tạo được ảnh ghép. Hãy chọn tệp MP4, WebM hoặc video khác phát được trong trình duyệt."

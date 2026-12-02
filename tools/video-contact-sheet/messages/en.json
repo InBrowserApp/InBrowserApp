@@ -8,6 +8,7 @@
   "working": "Creating contact sheet…",
   "preview": "Contact sheet preview",
   "image": "Grid of sampled video frames",
+  "openPreview": "Open full-size preview",
   "ready": "Contact sheet ready",
   "download": "Download PNG",
   "failed": "Could not make a contact sheet. Choose a playable MP4, WebM, or another video your browser supports."

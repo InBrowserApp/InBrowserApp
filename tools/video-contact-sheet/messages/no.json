@@ -8,6 +8,7 @@
   "working": "Lager kontaktark…",
   "preview": "Forhåndsvisning av kontaktarket",
   "image": "Rutenett med stillbilder fra videoen",
+  "openPreview": "Åpne forhåndsvisning i full størrelse",
   "ready": "Kontaktarket er klart",
   "download": "Last ned PNG",
   "failed": "Kunne ikke lage kontaktarket. Velg en MP4-, WebM- eller annen videofil som kan spilles av i nettleseren."

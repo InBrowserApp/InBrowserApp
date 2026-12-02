@@ -8,6 +8,7 @@
   "working": "正在生成视频拼图…",
   "preview": "拼图预览",
   "image": "由视频帧组成的缩略图拼图",
+  "openPreview": "打开原尺寸预览",
   "ready": "视频拼图已生成",
   "download": "下载 PNG",
   "failed": "无法生成拼图。请尝试浏览器可播放的 MP4、WebM 或其他视频。"
