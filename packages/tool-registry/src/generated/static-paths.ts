@@ -33122,6 +33122,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mdf-viewer",
+    language: "ar",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "de",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "en",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "es",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "fr",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "he",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "hi",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "id",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "it",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "ja",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "ko",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "ms",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "nl",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "no",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "pl",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "pt",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "ru",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "sv",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "th",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "tr",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "vi",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "mdf-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "media-info-viewer",
     language: "ar",
   },

@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Dosya seç",
+  "dropFiles": "Dosyaları buraya bırakın",
+  "replaceFiles": "Başka bir disk kalıbı aç",
+  "addFiles": "Dosya ekle",
+  "working": "Dosya okunuyor…",
+  "discContents": "Disk içeriği",
+  "root": "Kök klasör",
+  "empty": "Bu klasör boş.",
+  "download": "İndir",
+  "unsupportedFile": "Listelenen biçimlerden birinde dosya seçin.",
+  "missingMdf": "Eşleşen .mdf dosyasını ekleyin. .mds dosyası izleri tanımlar.",
+  "ambiguousInput": "Aynı anda yalnızca bir disk kalıbı seçin.",
+  "unsupportedFilesystem": "Bu veri izi, desteklenen bir ISO 9660 veya UDF dosya sistemi içermiyor.",
+  "invalidImage": "Bu dosya bir disk kalıbı olarak okunamadı. Başka bir kalıp deneyin veya eşlik eden dosyayı ekleyin.",
+  "operationFailed": "İşlem tamamlanamadı. Yeniden deneyin."
+}

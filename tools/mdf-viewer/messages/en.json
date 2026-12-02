@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Choose files",
+  "dropFiles": "Drop files here",
+  "replaceFiles": "Open another image",
+  "addFiles": "Add files",
+  "working": "Reading file…",
+  "discContents": "Disc contents",
+  "root": "Root folder",
+  "empty": "This folder is empty.",
+  "download": "Download",
+  "unsupportedFile": "Choose a file in one of the listed formats.",
+  "missingMdf": "Add the matching .mdf file. The .mds file describes the tracks.",
+  "ambiguousInput": "Choose one disc image at a time.",
+  "unsupportedFilesystem": "This data track does not contain a supported ISO 9660 or UDF file system.",
+  "invalidImage": "This file could not be read as a disc image. Try another image or add its companion file.",
+  "operationFailed": "The operation could not finish. Try again."
+}

@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Bestanden kiezen",
+  "dropFiles": "Sleep bestanden hierheen",
+  "replaceFiles": "Andere schijfkopie openen",
+  "addFiles": "Bestanden toevoegen",
+  "working": "Bestand lezen…",
+  "discContents": "Inhoud van de schijf",
+  "root": "Hoofdmap",
+  "empty": "Deze map is leeg.",
+  "download": "Downloaden",
+  "unsupportedFile": "Kies een bestand in een van de vermelde formaten.",
+  "missingMdf": "Voeg het bijbehorende .mdf-bestand toe. In het .mds-bestand staat de indeling van de sporen.",
+  "ambiguousInput": "Kies één schijfkopie tegelijk.",
+  "unsupportedFilesystem": "Dit gegevensspoor bevat geen ondersteund ISO 9660- of UDF-bestandssysteem.",
+  "invalidImage": "Dit bestand kan niet als schijfkopie worden gelezen. Probeer een andere schijfkopie of voeg het bijbehorende bestand toe.",
+  "operationFailed": "De bewerking kon niet worden voltooid. Probeer het opnieuw."
+}
