@@ -50,8 +50,9 @@ function readDetails(nodes: ReturnType<typeof fieldNodes>, value: typeof text) {
   const details: InvoiceDetails = Object.fromEntries(
     nodes.map(([key, node]) => [key, value(node)]).filter(([, value]) => value)
   )
-  if (details.invoiceNumber && details.issueDate && details.totalAmount)
-    return details
+  return details.invoiceNumber && details.issueDate && details.totalAmount
+    ? details
+    : undefined
 }
 
 function packagePath(location: string, source: string) {
@@ -101,6 +102,7 @@ async function attachmentDetails(read: ReadPart, document: Part) {
     if (root.localName === "eInvoice")
       return readDetails(fieldNodes(root), text)
   }
+  return undefined
 }
 
 async function tagDetails(read: ReadPart, document: Part) {

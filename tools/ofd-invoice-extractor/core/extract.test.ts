@@ -120,7 +120,7 @@ test.each([true, false])(
   }
 )
 
-test.each([
+const unsupportedParts: Record<string, string>[] = [
   { "Doc_0/Document.xml": "<Document/>" },
   { "OFD.xml": "<OFD/>" },
   {
@@ -143,7 +143,8 @@ test.each([
     "Doc_0/Tags/CustomTags.xml":
       '<CustomTags><CustomTag TypeID="other"/></CustomTags>',
   },
-])(
+]
+test.each(unsupportedParts)(
   "reports unsupported OFD without complete structured invoice data",
   async (parts) => {
     await expect(extractInvoiceDetails(ofd(parts))).rejects.toThrow(
@@ -152,7 +153,7 @@ test.each([
   }
 )
 
-test.each([
+const invalidParts: Record<string, string>[] = [
   { "OFD.xml": "<notofD/>" },
   { "OFD.xml": "<OFD><DocBody/></OFD>" },
   {
@@ -182,7 +183,8 @@ test.each([
       ""
     ),
   },
-])(
+]
+test.each(invalidParts)(
   "reports malformed or nonlocal OFD parts as an invalid file",
   async (parts) => {
     await expect(extractInvoiceDetails(ofd(parts))).rejects.toThrow("invalid")
